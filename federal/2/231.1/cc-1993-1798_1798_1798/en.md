@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798"
 title: "Federal Act of 9 October 1992 on Copyright and Related Rights (Copyright Act, CopA)"
 short: "CopA"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20220101/en/xml/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20220101-en-xml-5.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20230701/en/xml/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20230701-en-xml-4.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act on Copyright and Related Rights
 
 (Copyright Act, CopA)
 
-of 9 October 1992 (Status as of 1 January 2022)
+of 9 October 1992 (Status as of 1 July 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -914,7 +914,7 @@ On the complaint of the person whose rights have been infringed, any person who 
 - k.[^68] refuses to notify the authority concerned of the origin and quantity of items in his possession that have been unlawfully manufactured or placed on the market, and to name the recipients and disclose the extent of any distribution to commercial and industrial consumers;
 - l. rents out a computer program.
 
-<sup>2</sup> Any person who has committed any act mentioned in paragraph 1 for commercial gain shall be prosecuted *ex officio.* The penalty is a custodial sentence not exceeding five years or a monetary penalty. The custodial sentence must be combined with a monetary penalty.[^69]
+<sup>2</sup> Any person who has committed any act mentioned in paragraph 1 for commercial gain shall be prosecuted *ex officio.* The penalty is a custodial sentence not exceeding five years or a monetary penalty. …[^69].[^70]
 
 ###### Art. 68 Omission of source
 
@@ -924,24 +924,24 @@ Any person who intentionally omits to indicate the source used where required by
 
 <sup>1</sup>
 
-On the complaint of the person whose rights have been infringed, any person who wilfully and unlawfully commits any of the following acts is liable to a custodial sentence not exceeding one year or a monetary penalty:[^70]
+On the complaint of the person whose rights have been infringed, any person who wilfully and unlawfully commits any of the following acts is liable to a custodial sentence not exceeding one year or a monetary penalty:[^71]
 
 - a. broadcasts the performance of a work by radio, television or similar means, including by wire;
 - b. fixes a performance of a work on blank media;
 - c. offers, transfers or otherwise distributes copies of a performance of a work;
 - d. retransmits a broadcast performance of a work by means of technical equipment, the operator of which is not the original broadcasting organisation;
-- e.[^71] makes a performance of a work made available, a broadcast performance of a work or a retransmitted performance of a work perceptible;
-- e<sup>bis</sup>.[^72] uses a performance of a work under a false name or under a name other than the artist name designated by the performer;
-- e<sup>ter</sup>.[^73] makes a performance of a work, a phonogram or audio-visual fixation or a broadcast available through any kind of medium in such a way that persons may access them from a place and at a time individually chosen by them;
+- e.[^72] makes a performance of a work made available, a broadcast performance of a work or a retransmitted performance of a work perceptible;
+- e<sup>bis</sup>.[^73] uses a performance of a work under a false name or under a name other than the artist name designated by the performer;
+- e<sup>ter</sup>.[^74] makes a performance of a work, a phonogram or audio-visual fixation or a broadcast available through any kind of medium in such a way that persons may access them from a place and at a time individually chosen by them;
 - f. reproduces a phonogram or audio-visual fixation and offers, transfers or otherwise distributes the reproductions;
 - g. retransmits a broadcast;
 - h. fixes a broadcast on blank media;
 - i. reproduces a broadcast fixed on blank media or distributes copies of such reproductions;
-- k.[^74] refuses to notify the responsible authority concerned of the origin and quantity of the carriers of a performance protected under Articles 33, 36 or 37 in his possession that have been unlawfully manufactured or placed on the market, or to name the recipients and disclose the extent of any distribution to commercial and industrial customers.
+- k.[^75] refuses to notify the responsible authority concerned of the origin and quantity of the carriers of a performance protected under Articles 33, 36 or 37 in his possession that have been unlawfully manufactured or placed on the market, or to name the recipients and disclose the extent of any distribution to commercial and industrial customers.
 
-<sup>2</sup> Any person who has committed any act mentioned in paragraph 1 for commercial gain shall be prosecuted *ex officio.* The penalty is a custodial sentence not exceeding five years or a monetary penalty. The custodial sentence must be combined with a monetary penalty.[^75]
+<sup>2</sup> Any person who has committed any act mentioned in paragraph 1 for commercial gain shall be prosecuted *ex officio.* The penalty is a custodial sentence not exceeding five years or a monetary penalty. …[^76].[^77]
 
-###### Art. 69a[^76] Offences relating to technical protection measures and to rights- management information
+###### Art. 69a[^78] Offences relating to technical protection measures and to rights- management information
 
 <sup>1</sup>
 
@@ -960,25 +960,25 @@ On the complaint of the person whose protection has been violated, any person wh
 
 <sup>3</sup> Acts under paragraph 1 letter c and d are only liable to prosecution where they are carried out by a person who is known or, under the circumstances, should be known, for instigating, enabling, facilitating or concealing infringements of copyright or related rights.
 
-###### Art. 70[^77] Unauthorised assertion of rights
+###### Art. 70[^79] Unauthorised assertion of rights
 
 Any person who, without the required authorisation (Art. 41), asserts copyright or related rights, the exploitation of which is subject to federal supervision (Art. 40), is liable to a fine.
 
 ###### Art. 71 Offences in business activities
 
-Articles 6 and 7 of the Federal Act of 22 March 1974[^78] on Administrative Criminal Law apply to offences committed in business activities by agents or similar persons.
+Articles 6 and 7 of the Federal Act of 22 March 1974[^80] on Administrative Criminal Law apply to offences committed in business activities by agents or similar persons.
 
-###### Art. 72[^79] Forfeiture in criminal proceedings
+###### Art. 72[^81] Forfeiture in criminal proceedings
 
-Works of architecture that have been constructed may not be forfeited under Article 69 of the Swiss Criminal Code[^80].
+Works of architecture that have been constructed may not be forfeited under Article 69 of the Swiss Criminal Code[^82].
 
 ###### Art. 73 Prosecution
 
 <sup>1</sup> Prosecution is the responsibility of the cantons.
 
-<sup>2</sup> Offences under Article 70 are prosecuted and judged by the IPI in accordance with the Federal Act of 22 March 1974[^81] on Administrative Criminal Law.
+<sup>2</sup> Offences under Article 70 are prosecuted and judged by the IPI in accordance with the Federal Act of 22 March 1974[^83] on Administrative Criminal Law.
 
-## Chapter 3[^82] Appeals to the Federal Administrative Court
+## Chapter 3[^84] Appeals to the Federal Administrative Court
 
 ###### Art. 74
 
@@ -986,38 +986,38 @@ Works of architecture that have been constructed may not be forfeited under Arti
 
 <sup>2</sup>
 
-The procedure for appeals before the Federal Administrative Court is subject to the Federal Act of 17 June 2005[^83] on the Federal Administrative Court and the Federal Act of 20 December 1968[^84] on Administrative Procedure (APA). The foregoing is without prejudice to the following exceptions:
+The procedure for appeals before the Federal Administrative Court is subject to the Federal Act of 17 June 2005[^85] on the Federal Administrative Court and the Federal Act of 20 December 1968[^86] on Administrative Procedure (APA). The foregoing is without prejudice to the following exceptions:
 
 - a. Appeals against decisions of the Arbitration Commission do not have suspensive effect; the granting of suspensive effect is excluded in individual cases.
 - b. Article 53 APA is not applicable.
 - c. For filing a response, the Federal Administrative Court sets a time limit of a maximum 30 days, which cannot be extended.
-- d. An exchange of written submissions under Article 57 paragraph 2 APA generally does not take place.[^85]
+- d. An exchange of written submissions under Article 57 paragraph 2 APA generally does not take place.[^87]
 
-## Chapter 4 Assistance provided by the Federal Office for Customs and Border Security[^86]
+## Chapter 4 Assistance provided by the Federal Office for Customs and Border Security[^88]
 
-###### Art. 75[^87] Notification of suspicious goods
+###### Art. 75[^89] Notification of suspicious goods
 
-<sup>1</sup> The Federal Office for Customs and Border Security (FOCBS) is authorised to notify the owners of copyright or related rights as well as the authorised collective rights management organisations if there is any suspicion that goods the distribution of which would violate legislation applicable in Switzerland on copyright or related rights may be imported, exported or carried in transit.[^88]
+<sup>1</sup> The Federal Office for Customs and Border Security (FOCBS) is authorised to notify the owners of copyright or related rights as well as the authorised collective rights management organisations if there is any suspicion that goods the distribution of which would violate legislation applicable in Switzerland on copyright or related rights may be imported, exported or carried in transit.[^90]
 
-<sup>2</sup> In such cases, the FOCBS[^89] is authorised to withhold the goods for three working days in order that the persons entitled may file an application in accordance with Article 76 paragraph 1.
+<sup>2</sup> In such cases, the FOCBS[^91] is authorised to withhold the goods for three working days in order that the persons entitled may file an application in accordance with Article 76 paragraph 1.
 
 ###### Art. 76 Application for assistance
 
-<sup>1</sup> If owners or licensees of copyright or related rights entitled to institute proceedings or an authorised collective rights management organisation have clear indications that goods the distribution of which would violate legislation applicable in Switzerland on copyright or related rights may imminently be brought into or taken out of Swiss customs territory, they may request the FOCBS in writing to refuse the release of the goods.[^90]
+<sup>1</sup> If owners or licensees of copyright or related rights entitled to institute proceedings or an authorised collective rights management organisation have clear indications that goods the distribution of which would violate legislation applicable in Switzerland on copyright or related rights may imminently be brought into or taken out of Swiss customs territory, they may request the FOCBS in writing to refuse the release of the goods.[^92]
 
 <sup>2</sup> The applicants must provide all the relevant information available to them that is required by the FOCBS in order to decide on the application. In particular, they shall provide a precise description of the goods.
 
-<sup>3</sup> The FOCBS makes the final decision on the application. It may charge a fee to cover the administrative costs.[^91]
+<sup>3</sup> The FOCBS makes the final decision on the application. It may charge a fee to cover the administrative costs.[^93]
 
-###### Art. 77[^92] Withholding of goods
+###### Art. 77[^94] Withholding of goods
 
-<sup>1</sup> If the FOCBS, as a result of an application under Article 76 paragraph 1, has grounds to suspect that certain goods that violate legislation applicable in Switzerland on copyright or related rights may be brought into or taken out of Swiss customs territory, then it shall notify the applicant and the declarant, holder or owner of the goods accordingly.[^93]
+<sup>1</sup> If the FOCBS, as a result of an application under Article 76 paragraph 1, has grounds to suspect that certain goods that violate legislation applicable in Switzerland on copyright or related rights may be brought into or taken out of Swiss customs territory, then it shall notify the applicant and the declarant, holder or owner of the goods accordingly.[^95]
 
 <sup>2</sup> The FOCBS shall withhold the goods for a maximum of ten working days from the time of notification pursuant to paragraph 1 so that the applicant may obtain preliminary measures.
 
 <sup>3</sup> Where justified by the circumstances, it may withhold the goods for a maximum of ten additional working days.
 
-###### Art. 77a[^94] Samples
+###### Art. 77a[^96] Samples
 
 <sup>1</sup> While the goods are being withheld, the FOCBS is authorised to hand over or deliver to the applicant, on request, samples for examination or to permit the applicant to inspect the goods being withheld.
 
@@ -1025,7 +1025,7 @@ The procedure for appeals before the Federal Administrative Court is subject to 
 
 <sup>3</sup> They must be returned after the examination has been carried out, if this is reasonable. If samples are retained by the applicant, they are subject to the provisions of customs legislation.
 
-###### Art. 77b[^95] Safeguarding manufacturing and trade secrets
+###### Art. 77b[^97] Safeguarding manufacturing and trade secrets
 
 <sup>1</sup> At the same time as notification is made in accordance with Article 77 paragraph 1, the FOCBS shall inform the declarant, holder or owner of the goods of the possible handover of samples or the opportunity to inspect them in accordance with Article 77*a* paragraph 1.
 
@@ -1033,7 +1033,7 @@ The procedure for appeals before the Federal Administrative Court is subject to 
 
 <sup>3</sup> The FOCBS may refuse to hand over samples on a reasoned request from the declarant, holder or owner.
 
-###### Art. 77c[^96] Application for destruction of the goods
+###### Art. 77c[^98] Application for destruction of the goods
 
 <sup>1</sup> When making an application under Article 76 paragraph 1, the applicant may submit a written request for the FOCBS to destroy the goods.
 
@@ -1041,35 +1041,35 @@ The procedure for appeals before the Federal Administrative Court is subject to 
 
 <sup>3</sup> The application for destruction does not result in the time limits for obtaining preliminary measures under Article 77 paragraphs 2 and 3 being extended.
 
-###### Art. 77d[^97] Consent
+###### Art. 77d[^99] Consent
 
 <sup>1</sup> The destruction of the goods requires the consent of the declarant, holder or owner.
 
 <sup>2</sup> Consent is deemed to be given if the declarant, holder or owner does not expressly object to the destruction within the time limits given under Article 77 paragraphs 2 and 3.
 
-###### Art. 77e[^98] Evidence
+###### Art. 77e[^100] Evidence
 
 Before the destruction of the goods, the FOCBS shall remove samples and hold them in safekeeping as evidence in any actions for damages.
 
-###### Art. 77f[^99] Damages
+###### Art. 77f[^101] Damages
 
 <sup>1</sup> If the destruction of the goods proves to be unjustified, the applicant is exclusively liable for the resultant loss.
 
 <sup>2</sup> If the declarant, holder or owner has given express written consent for the destruction, no claims for damages may be made against the applicant if the destruction later proves to be unjustified.
 
-###### Art. 77g[^100] Costs
+###### Art. 77g[^102] Costs
 
 <sup>1</sup> The destruction of the goods is carried out at the expense of the applicant.
 
 <sup>2</sup> The costs for collecting and safekeeping samples under Article 77*e* are decided by the court in connection with the assessment of claims for damages in accordance with Article 77*f* paragraph 1.
 
-###### Art. 77h[^101] Accountability statement and damages
+###### Art. 77h[^103] Accountability statement and damages
 
 <sup>1</sup> If it is anticipated that withholding the goods may lead to a loss being incurred, the FOCBS may make the withholding of the goods dependent on the applicant providing them with an accountability statement. As an alternative to this statement and where justified by the circumstances, the FOCBS may request the applicant to provide appropriate security.
 
 <sup>2</sup> The applicant is liable for any losses incurred from withholding the goods and from collecting the samples if preliminary measures are not ordered or prove to be unjustified.
 
-# Title 5a[^102] Processing of Personal Data for the purpose of Filing a Criminal Complaint or Reporting a Criminal Offence
+# Title 5a[^104] Processing of Personal Data for the purpose of Filing a Criminal Complaint or Reporting a Criminal Offence
 
 ###### Art. 77i
 
@@ -1091,8 +1091,8 @@ The Federal Council enacts the implementing provisions.
 
 The following are repealed:
 
-- a. the Federal Act of 7 December 1922[^103] on Copyright in Literary and Artistic Works;
-- b. the Federal Act of 25 September 1940[^104] on the Collection of Copyright Royalties.
+- a. the Federal Act of 7 December 1922[^105] on Copyright in Literary and Artistic Works;
+- b. the Federal Act of 25 September 1940[^106] on the Collection of Copyright Royalties.
 
 ## Chapter 2 Transitional Provisions
 
@@ -1108,15 +1108,15 @@ The following are repealed:
 
 <sup>2</sup> Unless otherwise agreed, such contracts do not apply to rights first created by this Act.
 
-<sup>3</sup> Articles 13*a* and 35*a* do not apply to agreements concluded before the Amendment of 27 September 2019 came into force.[^105]
+<sup>3</sup> Articles 13*a* and 35*a* do not apply to agreements concluded before the Amendment of 27 September 2019 came into force.[^107]
 
-###### Art. 81a[^106] Licensees’ right of action
+###### Art. 81a[^108] Licensees’ right of action
 
 Article 62 paragraph 3 and Article 65 paragraph 5 apply only to licence agreements that have been concluded or confirmed after the Amendment to this Act dated 22 June 2007 comes into force.
 
 ###### Art. 82 Authorisation for the exploitation of copyright
 
-The collective rights management organisations authorised under the Federal Act of 25 September 1940[^107] on the Collection of Copyright Royalties must request reauthorisation (Art. 41) within six months of the commencement of this Act.
+The collective rights management organisations authorised under the Federal Act of 25 September 1940[^109] on the Collection of Copyright Royalties must request reauthorisation (Art. 41) within six months of the commencement of this Act.
 
 ###### Art. 83 Tariffs
 
@@ -1132,7 +1132,7 @@ The collective rights management organisations authorised under the Federal Act 
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date:[^108] 1 July 1993 <br>Art. 74 para. 1: 1 January 1994.
+Commencement date:[^110] 1 July 1993 <br>Art. 74 para. 1: 1 January 1994.
 
 [^1]: SR 101
 [^2]: Amended by Annex No 3 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
@@ -1202,43 +1202,45 @@ Commencement date:[^108] 1 July 1993 <br>Art. 74 para. 1: 1 January 1994.
 [^66]: Inserted by Art. 2 of the FD of 5 Oct. 2007, in force since 1 July 2008 (AS 2008 2497; BBl 2006 3389).
 [^67]: Amended by Art. 2 of the FD of 5 Oct. 2007, in force since 1 July 2008 (AS 2008 2497; BBl 2006 3389).
 [^68]: Amended by Annex No 2 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2251; BBl 2006 1).
-[^69]: Amended by Art. 2 of the FD of 5 October 2007, in force since 1 July 2008 (AS 2008 2497; BBl 2006 3389).
-[^70]: Amended by Art. 2 of the FD of 5 Oct. 2007, in force since 1 July 2008 (AS 2008 2497; BB1 2006 3389).
-[^71]: Amended by Art. 2 of the FD of 5 Oct. 2007, in force since 1 July 2008 (AS 2008 2497; BBl 2006 3389).
-[^72]: Inserted by Art. 2 of the FD of 5 Oct. 2007, in force since 1 July 2008 (AS 2008 2497; BBl 2006 3389).
+[^69]: Third sentence repealed by No I 4 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^70]: Amended by Art. 2 of the FD of 5 October 2007, in force since 1 July 2008 (AS 2008 2497; BBl 2006 3389).
+[^71]: Amended by Art. 2 of the FD of 5 Oct. 2007, in force since 1 July 2008 (AS 2008 2497; BB1 2006 3389).
+[^72]: Amended by Art. 2 of the FD of 5 Oct. 2007, in force since 1 July 2008 (AS 2008 2497; BBl 2006 3389).
 [^73]: Inserted by Art. 2 of the FD of 5 Oct. 2007, in force since 1 July 2008 (AS 2008 2497; BBl 2006 3389).
-[^74]: Amended by Annex No 1 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^75]: Amended by Art. 2 of the FD of 5 Oct. 2007, in force since 1 July 2008 (AS 2008 2497; BBl 2006 3389).
-[^76]: Inserted by Art. 2 of the FD of 5 Oct. 2007, in force since 1 July 2008 (AS 2008 2497; BBl 2006 3389).
-[^77]: Amended by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^78]: SR 313.0
+[^74]: Inserted by Art. 2 of the FD of 5 Oct. 2007, in force since 1 July 2008 (AS 2008 2497; BBl 2006 3389).
+[^75]: Amended by Annex No 1 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^76]: Third sentence repealed by No I 4 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^77]: Amended by Art. 2 of the FD of 5 Oct. 2007, in force since 1 July 2008 (AS 2008 2497; BBl 2006 3389).
+[^78]: Inserted by Art. 2 of the FD of 5 Oct. 2007, in force since 1 July 2008 (AS 2008 2497; BBl 2006 3389).
 [^79]: Amended by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^80]: SR 311.0
-[^81]: SR 313.0
-[^82]: Amended by Annex No 19 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197;BB1 2001 4202).
-[^83]: SR 173.32
-[^84]: SR 172.021
-[^85]: Amended by No I of the FA of 27 Sept. 2019, in force since 1 April 2020 (AS 2020 1003; BBl 2018 591).
-[^86]: Amended by No I 1 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
-[^87]: Amended by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^80]: SR 313.0
+[^81]: Amended by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^82]: SR 311.0
+[^83]: SR 313.0
+[^84]: Amended by Annex No 19 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197;BB1 2001 4202).
+[^85]: SR 173.32
+[^86]: SR 172.021
+[^87]: Amended by No I of the FA of 27 Sept. 2019, in force since 1 April 2020 (AS 2020 1003; BBl 2018 591).
 [^88]: Amended by No I 1 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
-[^89]: Name in accordance with No I 1 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743). This change has been made throughout the text.
-[^90]: Amended by Annex No 3 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^91]: Amended by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^92]: Amended by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^93]: Amended by Annex No 3 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^94]: Inserted by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^95]: Inserted by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^89]: Amended by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^90]: Amended by No I 1 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^91]: Name in accordance with No I 1 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743). This change has been made throughout the text.
+[^92]: Amended by Annex No 3 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^93]: Amended by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^94]: Amended by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^95]: Amended by Annex No 3 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^96]: Inserted by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^97]: Inserted by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^98]: Inserted by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^99]: Inserted by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^100]: Inserted by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^101]: Inserted by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^102]: Inserted by No I of the FA of 27 Sept. 2019, in force since 1 April 2020 (AS 2020 1003; BBl 2018 591).
-[^103]: [BS 2 817; AS 1955 855]
-[^104]: [BS 2 834]
-[^105]: Inserted by No I of the FA of 27 Sept. 2019, in force since 1 April 2020 (AS 2020 1003; BBl 2018 591).
-[^106]: Inserted by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^107]: [BS 2 834]
-[^108]: FCD of 26 April 1993.
+[^102]: Inserted by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^103]: Inserted by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^104]: Inserted by No I of the FA of 27 Sept. 2019, in force since 1 April 2020 (AS 2020 1003; BBl 2018 591).
+[^105]: [BS 2 817; AS 1955 855]
+[^106]: [BS 2 834]
+[^107]: Inserted by No I of the FA of 27 Sept. 2019, in force since 1 April 2020 (AS 2020 1003; BBl 2018 591).
+[^108]: Inserted by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^109]: [BS 2 834]
+[^110]: FCD of 26 April 1993.
