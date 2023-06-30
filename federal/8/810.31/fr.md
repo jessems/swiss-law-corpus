@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/104"
 title: "Loi fédérale du 19 décembre 2003 relative à la recherche sur les cellules souches embryonnaires (Loi relative à la recherche sur les cellules souches, LRCS)"
 short: "LRCS"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/104/20140101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-104-20140101-fr-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/104/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2005-104-20230701-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>relative à la recherche sur les cellules souches embryonnaire
 
 (Loi relative à la recherche sur les cellules souches, LRCS)
 
-du 19 décembre 2003 (Etat le 1<sup>er</sup> janvier 2014)
+du 19 décembre 2003 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -72,7 +72,10 @@ Il est également interdit:
 
 <sup>3</sup> Sont également considérés comme rémunération l’octroi ou l’acceptation d’avantages non pécuniaires.
 
-- [tab] <sup>4</sup> Peuvent donner lieu à une indemnisation les frais liés:
+<sup>4</sup>
+
+Peuvent donner lieu à une indemnisation les frais liés:
+
 - a. à la conservation ou à la remise d’embryons surnuméraires;
 - b. à la production, au traitement, à la conservation ou à la remise de cellules souches.
 
@@ -195,7 +198,7 @@ Elle est également tenue:
 
 ###### Art. 14 Attributions de l’office
 
-- [tab] L’office peut interdire un projet de recherche pour lequel des cellules souches embryonnaires seront utilisées ou l’assortir de charges s’il ne satisfait pas intégralement aux exigences de la présente loi.
+L’office peut interdire un projet de recherche pour lequel des cellules souches embryonnaires seront utilisées ou l’assortir de charges s’il ne satisfait pas intégralement aux exigences de la présente loi.
 
 ###### Art. 15 Autorisation d’importation et d’exportation de cellules souches embryonnaires
 
@@ -238,7 +241,7 @@ L’office tient un registre public recensant les cellules souches embryonnaires
 
 ###### Art. 19 Contrôle
 
-<sup>1</sup> L’office vérifie que la présente loi est respectée. A cet effet, il procède notamment à des inspections périodiques.
+<sup>1</sup> L’office vérifie que la présente loi est respectée. À cet effet, il procède notamment à des inspections périodiques.
 
 <sup>2</sup>
 
@@ -272,7 +275,7 @@ Il a notamment qualité pour:
 
 <sup>4</sup> Lorsqu’ils soupçonnent qu’il y a infraction à la présente loi, les services douaniers sont habilités à retenir à la frontière ou dans les entrepôts des douanes les embryons, cellules souches embryonnaires, clones, chimères, hybrides et parthénotes concernés et à solliciter le concours de l’office. Celui-ci procède ensuite aux investigations ultérieures nécessaires et prend les mesures qui s’imposent.
 
-###### Art. 22 Emoluments
+###### Art. 22 Émoluments
 
 Des émoluments sont perçus pour:
 
@@ -280,45 +283,35 @@ Des émoluments sont perçus pour:
 - b. l’exécution des contrôles;
 - c. la prescription et l’exécution des mesures prévues à l’art. 21.
 
-###### Art. 23 Evaluation
+###### Art. 23 Évaluation
 
 <sup>1</sup> L’office veille à faire évaluer l’efficacité de la présente loi.
 
 <sup>2</sup> Le Département fédéral de l’intérieur présente un rapport au Conseil fédéral lorsque l’évaluation est terminée, mais au plus tard cinq ans après l’entrée en vigueur de la présente loi, et lui soumet des propositions sur la suite à donner à cette évaluation.
 
-# Section 5 Dispositions pénales[^8]
+# Section 5 Dispositions pénales
 
-###### Art. 24 Délits
+###### Art. 24[^8] Crimes et délits
 
 <sup>1</sup>
 
-Est passible de l’emprisonnement quiconque, intentionnellement:
+Est passible d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:
 
-- a. a produit des cellules souches embryonnaires à partir d’un embryon créé à des fins de recherche, d’un embryon dont le patrimoine héréditaire a été modifié ou d’un clone, d’une chimère, d’un hybride ou d’un parthénote, a utilisé de telles cellules ou a importé ou exporté un tel embryon, un clone, une chimère, un hybride ou un parthénote (art. 3, al. 1);
-- b. a utilisé un embryon surnuméraire à des fins autres que la production de cellules souches embryonnaires, l’a importé ou exporté, a produit des cellules souches embryonnaires à partir d’un embryon surnuméraire au-delà de son septième jour de développement, ou a implanté chez une femme un embryon surnuméraire utilisé en vue de la production de cellules souches embryonnaires (art. 3, al. 2).
+- a. produit des cellules souches embryonnaires à partir d’un embryon créé à des fins de recherche, d’un embryon dont le patrimoine héréditaire a été modifié ou d’un clone, d’une chimère, d’un hybride ou d’un parthénote, utilise de telles cellules ou importe ou exporte un tel embryon, un clone, une chimère, un hybride ou un parthénote (art. 3, al. 1);
+- b. utilise un embryon surnuméraire à des fins autres que la production de cellules souches embryonnaires, l’importe ou l’exporte, produit des cellules souches embryonnaires à partir d’un embryon surnuméraire au-delà de son septième jour de développement, ou implante chez une femme un embryon surnuméraire utilisé en vue de la production de cellules souches embryonnaires (art. 3, al. 2);
+- c. acquiert ou cède des embryons ou des cellules souches embryonnaires surnuméraires contre rémunération, ou utilise des embryons ou des cellules souches embryonnaires surnuméraires acquis contre rémunération (art. 4);
+- d. contrevient aux prescriptions régissant le consentement du couple concerné (art. 5);
+- e. se livre à des actes soumis à autorisation sans être en possession d’une telle autorisation (art. 7, 8, 10 et 15).
 
-<sup>2</sup>
+<sup>2</sup> L’auteur est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire s’il agit par métier.
 
-Est passible de l’emprisonnement ou d’une amende de 200 000 francs au plus, quiconque, intentionnellement:
-
-- a. a acquis ou cédé des embryons surnuméraires ou des cellules souches embryonnaires contre rémunération, ou a utilisé des embryons surnuméraires ou des cellules souches embryonnaires acquis contre rémunération (art. 4);
-- b. a contrevenu aux prescriptions régissant le consentement du couple concerné (art. 5);
-- c. s’est livré à des actes soumis à autorisation sans être titulaire d’une autorisation (art. 7, 8, 10 et 15).
-
-<sup>3</sup>
-
-Si l’auteur a agi par métier, il est passible:
-
-- a. d’une peine d’emprisonnement de cinq ans au plus et d’une amende de 500 000 francs au plus dans le cas visé à l’al. 1;
-- b. d’une peine d’emprisonnement de cinq ans au plus ou d’une amende de 500 000 francs au plus dans le cas visé à l’al. 2.
-
-<sup>4</sup> Si l’auteur a agi par négligence, la peine d’emprisonnement est de six mois au plus ou l’amende de 100 000 francs au plus.
+<sup>3</sup> L’auteur est puni d’une peine pécuniaire s’il agit par négligence.
 
 ###### Art. 25 Contraventions
 
 <sup>1</sup>
 
-Est passible des arrêts ou d’une amende de 50 000 francs au plus quiconque, intentionnellement ou par négligence, sans avoir commis de délit au sens de l’art. 24:
+Est passible d’une amende de 50 000 francs au plus quiconque, intentionnellement:[^9]
 
 - a. a contrevenu aux prescriptions régissant l’indépendance des personnes participant à la recherche (art. 6);
 - b. n’a pas rempli les obligations qui lui incombaient en sa qualité de titulaire de l’autorisation, n’a pas rempli les charges liées à l’autorisation, n’a pas rempli les obligations qui incombaient à la direction du projet ou a enfreint l’obligation de déclarer (art. 9, 10, 13, 15 et 16);
@@ -326,23 +319,25 @@ Est passible des arrêts ou d’une amende de 50 000 francs au plus quiconque, i
 - d. a contrevenu à l’obligation de collaborer (art. 20);
 - e. a contrevenu à une prescription d’exécution dont l’inobservation est déclarée punissable par le Conseil fédéral ou ne s’est pas conformé à une décision qui lui avait été signifiée sous la menace de la peine prévue au présent article.
 
+<sup>1bis</sup> L’auteur est puni d’une amende de 20 000 francs au plus s’il agit par négligence.[^10]
+
 <sup>2</sup> La tentative et la complicité sont punissables.
 
 <sup>3</sup> La contravention et la peine se prescrivent par cinq ans.
 
-<sup>4</sup> Dans les cas de très peu de gravité, il peut être renoncé à la plainte pénale, à la poursuite pénale et à la sanction.
+<sup>4</sup> ...[^11]
 
 ###### Art. 26 Compétence et droit pénal administratif
 
 <sup>1</sup> La poursuite et le jugement des infractions sont du ressort des cantons.
 
-<sup>2</sup> Les art. 6 et 7 (infractions commises dans une entreprise) et 15 (faux dans les titres, obtention frauduleuse d’une constatation fausse) de la loi fédérale du 22 mars 1974 sur le droit pénal administratif [^9] sont applicables.
+<sup>2</sup> Les art. 6 et 7 (infractions commises dans une entreprise) et 15 (faux dans les titres, obtention frauduleuse d’une constatation fausse) de la loi fédérale du 22 mars 1974 sur le droit pénal administratif [^12] sont applicables.
 
 # Section 6 Dispositions finales
 
 ###### Art. 27 Modification du droit en vigueur
 
-…[^10]
+…[^13]
 
 ###### Art. 28 Disposition transitoire
 
@@ -354,16 +349,19 @@ Quiconque a déjà commencé un projet de recherche pour lequel des cellules sou
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> mars 2005[^11]
+Date de l’entrée en vigueur: 1<sup>er</sup> mars 2005[^14]
 
 [^1]: RS 101
 [^2]: FF 2003 1065
 [^3]: RS 810.11
-[^4]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 30 sept. 2011 relative à la recherche sur l’être humain, en vigueur depuis le 1er janv. 2014 (RO 2013 3215; FF 2009 7259).
-[^5]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 30 sept. 2011 relative à la recherche sur l’être humain, en vigueur depuis le 1er janv. 2014 (RO 2013 3215; FF 2009 7259).
-[^6]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 30 sept. 2011 relative à la recherche sur l’être humain, en vigueur depuis le 1er janv. 2014 (RO 2013 3215; FF 2009 7259).
+[^4]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 30 sept. 2011 relative à la recherche sur l’être humain, en vigueur depuis le 1er janv. 2014 (RO 2013 3215; FF 2009 7259).
+[^5]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 30 sept. 2011 relative à la recherche sur l’être humain, en vigueur depuis le 1er janv. 2014 (RO 2013 3215; FF 2009 7259).
+[^6]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 30 sept. 2011 relative à la recherche sur l’être humain, en vigueur depuis le 1er janv. 2014 (RO 2013 3215; FF 2009 7259).
 [^7]: RS 810.30
-[^8]: A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l'art. 333 al. 2 à 6 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459).
-[^9]: RS 313.0
-[^10]: La mod. peut être consultée au RO 2005 947.
-[^11]: ACF du 2 fév. 2005
+[^8]: Nouvelle teneur selon le ch. I 28 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^9]: Nouvelle teneur selon le ch. I 28 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^10]: Introduit par le ch. I 28 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^11]: Abrogé par le ch. I 28 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^12]: RS 313.0
+[^13]: La mod. peut être consultée au RO 2005 947.
+[^14]: ACF du 2 fév. 2005
