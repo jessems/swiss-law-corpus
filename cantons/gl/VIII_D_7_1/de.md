@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/7/1"
 title: "Gesetz über Erwerbsersatzleistungen für einkommensschwache Eltern"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/7/1/versions/1605/show_as_json"
+version: "2023-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/7/1/versions/2427/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6746"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über Erwerbsersatzleistungen für einkommensschwache Eltern
 
 (GEEL)
 
-Vom 04.05.2014 (Stand 01.09.2014)
+Vom 04.05.2014 (Stand 01.07.2023)
 
 (Erlassen von der Landsgemeinde am 4. Mai 2014)
 
@@ -112,11 +112,9 @@ Vom 04.05.2014 (Stand 01.09.2014)
 
 ###### Art. 17 Finanzierung
 
-<sup>1</sup> Die Finanzierung der Erwerbsersatzleistungen erfolgt durch den kantonalen Fonds der Arbeitslosenfürsorge sowie dessen Zinsen und, wenn notwendig, durch einen jährlichen paritätischen Arbeitnehmer- und Arbeitgeberbeitrag aller im Kanton Glarus tätigen Arbeitnehmer und Arbeitgeber von gesamthaft mindestens 0,3 Promille und höchstens 2 Promille der AHV-beitragsberechtigten Lohnsumme.
+<sup>1</sup> Die Mittel werden über einen Budgetkredit bereitgestellt. \*
 
-<sup>2</sup> Als Arbeitgeber gelten alle natürlichen und juristischen Personen, die im Kanton Glarus Wohn- oder Geschäftssitz haben, eine Zweigniederlassung oder Betriebsstätte unterhalten und Löhne an dauernd oder vorübergehend tätige Arbeitnehmer ausrichten.
-
-<sup>3</sup> Die Höhe des Beitrages wird vom Regierungsrat festgesetzt.
+<sup>2–3</sup> … \*
 
 # 6. Rechtsschutzbestimmungen
 
@@ -139,9 +137,15 @@ SBE 2014 35
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 04.05.2014 | 01.09.2014 | Erlass | Erstfassung | SBE 2014 35 |
+| 07.05.2023 | 01.07.2023 | Art. 17 Abs. 1 | geändert | SBE 2023 19 |
+| 07.05.2023 | 01.07.2023 | Art. 17 Abs. 2 | aufgehoben | SBE 2023 19 |
+| 07.05.2023 | 01.07.2023 | Art. 17 Abs. 3 | aufgehoben | SBE 2023 19 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.05.2014 | 01.09.2014 | Erstfassung | SBE 2014 35 |
+| Art. 17 Abs. 1 | 07.05.2023 | 01.07.2023 | geändert | SBE 2023 19 |
+| Art. 17 Abs. 2 | 07.05.2023 | 01.07.2023 | aufgehoben | SBE 2023 19 |
+| Art. 17 Abs. 3 | 07.05.2023 | 01.07.2023 | aufgehoben | SBE 2023 19 |
