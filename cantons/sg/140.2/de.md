@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SG"
 number: "140.2"
-title: "Gesetzüber das Öffentlichkeitsprinzip der Verwaltung"
+title: "Öffentlichkeitsgesetz"
 lang: "de"
-version: "2014-11-18"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/140.2/versions/1796/show_as_json"
+version: "2023-07-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/140.2/versions/3516/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17215"
 format: "lexwork"
 ---
 
 140.2
 
-Gesetz<br>über das Öffentlichkeitsprinzip der Verwaltung (Öffentlichkeitsgesetz)
+Öffentlichkeitsgesetz\*
 
 (OeffG)
 
-vom 18.11.2014 (Stand 18.11.2014)
+vom 18.11.2014 (Stand 01.07.2023)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -31,7 +31,7 @@ als Gesetz:[^3]
 
 ###### Art. 1 Zweck und Geltungsbereich a) Grundsatz
 
-<sup>1</sup> Dieser Erlass fördert die Transparenz über den Auftrag, die Organisation und die Tätigkeit der Verwaltung. Zu diesem Zweck regelt er die Information der Öffentlichkeit durch die öffentlichen Organe und gewährleistet den Zugang zu amtlichen Dokumenten.
+<sup>1</sup> Dieser Erlass fördert die Transparenz über den Auftrag, die Organisation und die Tätigkeit der öffentlichen Organe. Zu diesem Zweck regelt er die Information der Öffentlichkeit durch die öffentlichen Organe und gewährleistet den Zugang zu amtlichen Dokumenten.\*
 
 <sup>2</sup> Öffentliche Organe sind Organe, Behörden und Dienststellen:
 
@@ -43,13 +43,28 @@ als Gesetz:[^3]
 
 <sup>3</sup> Den öffentlichen Organen sind Private gleichgestellt, wenn sie Staatsaufgaben erfüllen.
 
+###### Art. 1a\* a<sup>bis</sup>) Kantonsrat und Gemeindeparlament
+
+<sup>1</sup> Kantonsrat und Gemeindeparlament regeln im Geschäftsreglement[^4] für sich und ihre Organe die Information der Öffentlichkeit über ihre Tätigkeit und den Zugang zu amtlichen Dokumenten.
+
+<sup>2</sup> Dieser Erlass gilt sachgemäss, soweit das Geschäftsreglement keine Regelung enthält.
+
+###### Art. 1b\* a<sup>ter</sup>) Zuständigkeit
+
+<sup>1</sup> Nach dem vorliegenden Erlass handelt:
+
+- a) für den Kantonsrat und seine Organe: die Leiterin oder der Leiter der Parlamentsdienste;
+- b) für das Gemeindeparlament und seine Organe: die im Geschäftsreglement be-zeichnete Stelle;
+- c) für die Regierung: die Staatskanzlei;
+- d) im Übrigen das öffentliche Organ nach Massgabe der in Gesetz, Reglement oder Organisationsvorschriften festgelegten Zeichnungsberechtigung.
+
 ###### Art. 2 b) Ausnahmen
 
 <sup>1</sup> Dieser Erlass wird in Verfahren der Zivil-, der Straf- und der Verwaltungsrechtspflege einschliesslich Schlichtungs-, Schieds- und Rechtshilfeverfahren nicht angewendet.
 
-<sup>2</sup> Der Zugang zu Personendaten nach Art. 1 Bst. a des Datenschutzgesetzes vom 20. Januar 2009[^4] richtet sich nach jenem Gesetz.
+<sup>2</sup> Der Zugang zu Personendaten nach Art. 1 Bst. a des Datenschutzgesetzes vom 20. Januar 2009[^5] richtet sich nach jenem Gesetz.
 
-<sup>3</sup> Die Veröffentlichung von und der Zugang zu statistischen Daten und Informationen richten sich nach dem Statistikgesetz vom 16. November 2010[^5].
+<sup>3</sup> Die Veröffentlichung von und der Zugang zu statistischen Daten und Informationen richten sich nach dem Statistikgesetz vom 16. November 2010[^6].
 
 <sup>4</sup> Dieser Erlass verschafft keinen Anspruch auf Zugang zu nicht öffentlichen Verhandlungen öffentlicher Organe.
 
@@ -60,7 +75,7 @@ als Gesetz:[^3]
 - a) die Geheimhaltung von bestimmten Geschäften, Dokumenten oder Sachverhalten vorschreiben;
 - b) den Zugang zu bestimmten Geschäften, Dokumenten oder Sachverhalten regeln.
 
-<sup>2</sup> Den kantonalen Gesetzen gleichgestellt sind rechtsetzende Erlasse von Gemeinden im Sinn von Art. 3 Abs. 1 des Gemeindegesetzes vom 21. April 2009[^6].
+<sup>2</sup> Den kantonalen Gesetzen gleichgestellt sind rechtsetzende Erlasse von Gemeinden im Sinn von Art. 3 Abs. 1 des Gemeindegesetzes vom 21. April 2009[^7].
 
 # (2.) II. Informationsverbreitung
 
@@ -83,7 +98,7 @@ als Gesetz:[^3]
 
 ###### Art. 6 Einschränkungen a) öffentliche oder schützenswerte private Interessen
 
-<sup>1</sup> Das öffentliche Organ informiert und gewährt Zugang zu amtlichen Dokumenten, soweit nicht öffentliche oder schützenswerte private Interessen entgegenstehen.[^7]
+<sup>1</sup> Das öffentliche Organ informiert und gewährt Zugang zu amtlichen Dokumenten, soweit nicht öffentliche oder schützenswerte private Interessen entgegenstehen.[^8]
 
 <sup>2</sup> Ein öffentliches Interesse steht insbesondere entgegen, wenn die Information:
 
@@ -107,7 +122,7 @@ als Gesetz:[^3]
 - b) über nicht öffentliche Verhandlungen, insbesondere Sitzungsunterlagen und Aufzeichnungen;
 - c) soweit das Gemeinwesen am wirtschaftlichen Wettbewerb teilnimmt und nicht hoheitlich handelt.
 
-<sup>2</sup> Das öffentliche Organ kann im Interesse der Rechtsanwendung oder der Wissenschaft von Abs. 1 dieser Bestimmung abweichen. Vorbehalten bleiben die Einschränkungen nach Art. 6 dieses Erlasses.
+<sup>2</sup> …\*
 
 ## (3.2) 2. Information über die Tätigkeit öffentlicher Organe
 
@@ -129,7 +144,7 @@ als Gesetz:[^3]
 
 <sup>2</sup> Lässt sie die Frist unbenutzt verstreichen, kann sie die gleiche Anfrage nicht erneut einreichen.
 
-<sup>3</sup> Der Rechtsschutz richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^8].
+<sup>3</sup> Der Rechtsschutz richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^9].
 
 ## (3.3) 3. Zugang zu amtlichen Dokumenten
 
@@ -143,7 +158,7 @@ als Gesetz:[^3]
 
 <sup>2</sup> Ist das amtliche Dokument in einem amtlichen Publikationsorgan, im Amts- oder Geschäftsbericht oder elektronisch veröffentlicht, gilt der Zugang als gewahrt.
 
-<sup>3</sup> Der Zugang zu archivierten Dokumenten richtet sich nach dem Gesetz über die Aktenführung und Archivierung vom 19. April 2011[^9].
+<sup>3</sup> Der Zugang zu archivierten Dokumenten richtet sich nach dem Gesetz über die Aktenführung und Archivierung vom 19. April 2011[^10].
 
 ###### Art. 12 Amtliches Dokument
 
@@ -158,7 +173,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Wer Zugang zu einem amtlichen Dokument will, richtet ein schriftliches Gesuch an das öffentliche Organ, welches das amtliche Dokument besitzt.
 
-<sup>2</sup> Elektronische Eingaben im Sinn von Art. 11bis des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^10] sind der Schriftlichkeit gleichgestellt.
+<sup>2</sup> Elektronische Eingaben im Sinn von Art. 11bis des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^11] sind der Schriftlichkeit gleichgestellt.
 
 <sup>3</sup> Das Gesuch enthält:
 
@@ -194,7 +209,7 @@ als Gesetz:[^3]
 
 ###### Art. 18 e) Rechtsschutz
 
-<sup>1</sup> Der Rechtsschutz richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^11].
+<sup>1</sup> Der Rechtsschutz richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^12].
 
 <sup>2</sup> Die Rechtsmittelinstanz hat Zugang zum amtlichen Dokument, das Gegenstand des Gesuchs ist.
 
@@ -206,17 +221,17 @@ als Gesetz:[^3]
 
 <sup>2</sup> Gebühren werden erhoben für Verfügungen sowie Rekurs- und Beschwerdeentscheide nach Art. 10, 17 und 18 dieses Erlasses.
 
-<sup>3</sup> Die Gebührenerhebung richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^12].
+<sup>3</sup> Die Gebührenerhebung richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^13].
 
 # (4.) IV. Schlussbestimmungen
 
-###### Art. 20 [^13]
+###### Art. 20 [^14]
 
-###### Art. 21 [^14]
+###### Art. 21 [^15]
 
-###### Art. 22 [^15]
+###### Art. 22 [^16]
 
-###### Art. 23 [^16]
+###### Art. 23 [^17]
 
 nGS 2015-003
 
@@ -225,26 +240,37 @@ nGS 2015-003
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2015-003 | 18.11.2014 | 18.11.2014 |
+| Erlasstitel | geändert | 2023-037 | 14.06.2022 | 01.07.2023 |
+| Art. 1, Abs. 1 | geändert | 2023-037 | 14.06.2022 | 01.07.2023 |
+| Art. 1a | eingefügt | 2023-037 | 14.06.2022 | 01.07.2023 |
+| Art. 1b | eingefügt | 2023-037 | 14.06.2022 | 01.07.2023 |
+| Art. 7, Abs. 2 | aufgehoben | 2023-037 | 14.06.2022 | 01.07.2023 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 18.11.2014 | 18.11.2014 | Erlass | Grunderlass | 2015-003 |
+| 14.06.2022 | 01.07.2023 | Erlasstitel | geändert | 2023-037 |
+| 14.06.2022 | 01.07.2023 | Art. 1, Abs. 1 | geändert | 2023-037 |
+| 14.06.2022 | 01.07.2023 | Art. 1a | eingefügt | 2023-037 |
+| 14.06.2022 | 01.07.2023 | Art. 1b | eingefügt | 2023-037 |
+| 14.06.2022 | 01.07.2023 | Art. 7, Abs. 2 | aufgehoben | 2023-037 |
 
 [^1]: ABl 2013, 1474 ff. (Titel von Botschaft und Entwurf der Regierung: Informationsgesetz).
 [^2]: sGS 111.1.
 [^3]: Abgekürzt OeffG. Vom Kantonsrat erlassen am 16. September 2014; nach unbenützter Referendumsfrist rechtsgültig geworden am 18. November 2014; in Vollzug ab 18. November 2014.
-[^4]: sGS 142.1.
-[^5]: sGS 146.1.
-[^6]: sGS 151.2.
-[^7]: Art. 60 Abs. 1 KV, sGS 111.1.
-[^8]: sGS 951.1.
-[^9]: sGS 147.1.
-[^10]: sGS 951.1.
+[^4]: Geschäftsreglement des Kantonsrates, sGS 131.11; Art. 60 des Gemeindegesetzes, sGS 151.2.
+[^5]: sGS 142.1.
+[^6]: sGS 146.1.
+[^7]: sGS 151.2.
+[^8]: Art. 60 Abs. 1 KV, sGS 111.1.
+[^9]: sGS 951.1.
+[^10]: sGS 147.1.
 [^11]: sGS 951.1.
 [^12]: sGS 951.1.
-[^13]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^13]: sGS 951.1.
 [^14]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^15]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^16]: Der Vollzugsbeginn wird nicht aufgeführt.
+[^16]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^17]: Der Vollzugsbeginn wird nicht aufgeführt.
