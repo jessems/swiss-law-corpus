@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 30"
 title: "Loi sur l'université"
 lang: "fr"
-version: "2022-12-10"
-source: "https://www.lexfind.ch/tolv/223499/fr"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230981/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30877"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 30: Loi sur l'université (LU)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 10 décembre 2022
+Dernières modifications au 1er juillet 2023
 
 Loi sur l'université
 (LU)
@@ -54,6 +54,10 @@ Egalité
 1 L’université contribue à la démocratisation du savoir et promeut l’égalité des chances.
 2 L’université garantit l’égalité des femmes et des hommes. Elle encourage la parité dans les fonctions
 représentatives et de responsabilité. A cette fin, elle prend les mesures adéquates en faveur du sexe sousreprésenté.
+3 L’université interdit toutes les formes de discriminations directes ou indirectes fondées sur une caractéristique
+personnelle, notamment l’origine, l’âge, le sexe, l’orientation affective et sexuelle, l’identité de genre,
+l’expression de genre, l’intersexuation, les incapacités, les particularités physiques, la situation sociale ou
+familiale, les convictions religieuses ou politiques.(12)
 Art. 4
 Collaborations et réseaux
 1 L’université participe aux efforts de collaboration, de coordination et de planification déployés dans l’espace
@@ -66,15 +70,14 @@ Art. 5
 Liberté académique
 1 La liberté de l’enseignement et de la recherche est garantie aux membres de la communauté universitaire
 dans les limites des devoirs inhérents aux différentes fonctions.
-2 Le libre choix des études est garanti dans les limites des règlements et programmes d’études.
-Art. 6
-
-Ethique et déontologie
 Source SILGENEVE PUBLIC, 1
 
 rsGE C 1 30: Loi sur l'université (LU)
-1 L’université se donne des règles d’éthique et de déontologie conformes à sa mission et les moyens de veiller
+2 Le libre choix des études est garanti dans les limites des règlements et programmes d’études.
 
+Art. 6
+Ethique et déontologie
+1 L’université se donne des règles d’éthique et de déontologie conformes à sa mission et les moyens de veiller
 à leur respect.
 2 En cas de violation ou de soupçon fondé de violation des règles en matière d’intégrité scientifique ou de
 bonnes pratiques scientifiques, l’université peut demander et transmettre à des établissements de recherche et
@@ -135,12 +138,14 @@ avec leur collaboration; les postes et leurs titulaires font l’objet d’éval
 Art. 13
 Règlement sur le personnel
 1 L’université est l’employeur de son personnel.
-2 Pour ce qui a trait au personnel de l’université, les compétences qui appartiennent au Conseil d’Etat,
-respectivement à l’office du personnel, à teneur de la loi sur l’instruction publique, du 17 septembre 2015, de la
-loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements
 Source SILGENEVE PUBLIC, 2
 
 rsGE C 1 30: Loi sur l'université (LU)
+2 Pour
+
+ce qui a trait au personnel de l’université, les compétences qui appartiennent au Conseil d’Etat,
+respectivement à l’office du personnel, à teneur de la loi sur l’instruction publique, du 17 septembre 2015, de la
+loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements
 publics médicaux, du 4 décembre 1997, et de la loi concernant le traitement et les diverses prestations alloués
 aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre
 1973, sont transférées aux organes de l’université selon les modalités définies par le règlement interne sur le
@@ -196,12 +201,12 @@ recherche ou des autres unités d’enseignement et de recherche. (6)
 8 L’université offre également des activités destinées à différents publics sans que les conditions de
 l’immatriculation aient à être remplies. Elle peut percevoir des émoluments qui tiennent compte des coûts induits
 par ces activités.(6)
-Art. 17(5) Restriction d’accès
-1 En cas de nécessité, lorsque le nombre de places l’exige, le Conseil d’Etat peut limiter, à la demande de
-l’université, par un arrêté valable pour une seule rentrée universitaire, l’accès aux études dans une unité
 Source SILGENEVE PUBLIC, 3
 
 rsGE C 1 30: Loi sur l'université (LU)
+Art. 17(5) Restriction d’accès
+1 En cas de nécessité, lorsque le nombre de places l’exige, le Conseil d’Etat peut limiter, à la demande de
+l’université, par un arrêté valable pour une seule rentrée universitaire, l’accès aux études dans une unité
 principale d’enseignement et de recherche, sous réserve de l’alinéa 2. Dans ce cas, le Conseil d’Etat et
 l’université veillent à atténuer dans toute la mesure du possible les conséquences de cette limitation, notamment
 dans le cadre de l’espace suisse de formation et en tenant compte des modalités d’accès fixées d’un commun
@@ -249,7 +254,7 @@ Convention d’objectifs
 Cette évaluation est distincte du plan d’assurance qualité au sens de l’article 25. (6)
 2 Ces éléments sont consignés dans une convention d’objectifs pluriannuelle, en principe quadriennale, qui
 comprend les indemnités monétaires et non monétaires allouées par l’Etat en vue de son fonctionnement, les
-subventions d’investissements nécessaires à l’université, ainsi que les autres engagements à charge de l’Etat. (6)
+subventions d’investissements nécessaires à l’université, ainsi que les autres engagements à charge de l’Etat.(6)
 3 La convention d'objectifs et ses avenants éventuels sont soumis à la procédure prévue par la loi sur les
 indemnités et les aides financières, du 15 décembre 2005.(3)
 Art. 22(6) Immeubles et équipements
@@ -260,14 +265,15 @@ Art. 23
 Planification et gestion
 1 L’université se dote des outils nécessaires à sa gestion et informe les autorités, le public et la communauté
 universitaire sur ses orientations, sa gestion et ses résultats.
-2 L’université gère ses ressources et en règle dans son budget la répartition entre les différentes unités
-d’enseignement et de recherche et les services centraux. Le budget est inscrit dans un plan financier
-pluriannuel.(6)
 Source SILGENEVE PUBLIC, 4
 
 rsGE C 1 30: Loi sur l'université (LU)
-3 L’université dispose d’un système de contrôle interne comprenant au moins un service d’audit interne et un
+2 L’université
 
+gère ses ressources et en règle dans son budget la répartition entre les différentes unités
+d’enseignement et de recherche et les services centraux. Le budget est inscrit dans un plan financier
+pluriannuel.(6)
+3 L’université dispose d’un système de contrôle interne comprenant au moins un service d’audit interne et un
 contrôle de gestion, conforme aux normes et principes édictés par le Conseil d’Etat. Le service d’audit interne
 est rattaché administrativement au rectorat et hiérarchiquement au comité d’audit.
 4 Elle établit et publie un plan stratégique à long terme, périodiquement actualisé, qui est transmis pour
@@ -328,11 +334,11 @@ b) le conseil participatif.
 pour les étudiants qui sont mis au bénéfice d’un mandat de deux ans, renouvelable.
 5 L’université comprend :
 a) des unités principales d’enseignement et de recherche, qui correspondent notamment aux facultés, ellesmêmes susceptibles de comporter des subdivisions;
-b) d’autres unités d’enseignement et/ou de recherche;
-c) des services et subdivisions.
 Source SILGENEVE PUBLIC, 5
 
 rsGE C 1 30: Loi sur l'université (LU)
+b) d’autres unités d’enseignement et/ou de recherche;
+c) des services et subdivisions.
 
 Section 2
 
@@ -395,11 +401,11 @@ q) approuver les règlements des unités principales d’enseignement et de rech
 adoptés par leur conseil participatif;
 r) adopter les règlements et programmes d’études, sur proposition des unités principales d’enseignement et
 de recherche;
-s) décider la création et la suppression des unités principales d’enseignement et de recherche, en vue de
-leur ratification par le Conseil d’Etat;
 Source SILGENEVE PUBLIC, 6
 
 rsGE C 1 30: Loi sur l'université (LU)
+s) décider la création et la suppression des unités principales d’enseignement et de recherche, en vue de
+leur ratification par le Conseil d’Etat;
 t) nommer et mettre fin aux rapports de service des fonctionnaires. Cette compétence ne peut pas être
 déléguée, sous quelque forme que ce soit.(6)
 
@@ -468,10 +474,10 @@ Organe de révision externe
 Art. 33
 Organe de révision
 1 L’organe de révision est nommé, en principe, pour une période initiale de deux ans, renouvelable deux fois.
-2 Il révise les comptes de l’université annuellement.
 Source SILGENEVE PUBLIC, 7
 
 rsGE C 1 30: Loi sur l'université (LU)
+2 Il révise les comptes de l’université annuellement.
 3 Il s’acquitte de ses tâches selon les directives et le cahier des charges édictés à son intention par le comité
 
 d’audit, et collabore de manière appropriée avec les personnes responsables du contrôle interne.
@@ -491,7 +497,7 @@ Ses membres sont nommés par le Conseil d’Etat, qui fixe leur rémunération, 
 3 Le rectorat sollicite l’avis du conseil d’orientation stratégique en particulier sur :
 a) le plan stratégique à long terme;
 b) la négociation de la convention d’objectifs avec l’Etat, le contenu du mandat de l’évaluation externe de la
-convention d’objectifs et les conclusions à tirer de cette évaluation externe; (6)
+convention d’objectifs et les conclusions à tirer de cette évaluation externe;(6)
 c) le budget inscrit dans un plan financier pluriannuel;
 d) la création et la suppression des unités principales d’enseignement et de recherche; (6)
 e) les collaborations institutionnelles.(6)
@@ -528,7 +534,7 @@ Art. 36
 Comité d’audit
 1 Le comité d’audit est composé de 5 à 9 personnalités des deux sexes, dont un représentant du rectorat. Deux
 au moins ont des compétences avérées en matière de système de contrôle interne financier et/ou non financier.
-Ses membres sont nommés par le Conseil d’Etat, qui fixe leur rémunération, sur proposition du rectorat. (6)
+Ses membres sont nommés par le Conseil d’Etat, qui fixe leur rémunération, sur proposition du rectorat.(6)
 2 Le comité d’audit :
 a) approuve la charte d’audit interne de l'université ainsi que les révisions ultérieures de celle-ci;
 b) approuve le plan pluriannuel et le programme annuel du service d’audit interne et fait régulièrement le point
@@ -602,7 +608,7 @@ c) les membres du comité d’éthique et de déontologie;
 d) les membres du comité d’audit.
 2 Le Conseil d’Etat négocie avec le rectorat la convention d’objectifs soumise à ratification du Grand Conseil,
 puis la met en œuvre pour ce qui concerne l’Etat. Il mandate une évaluation externe de sa mise en œuvre à
-laquelle l’université est associée. Cette évaluation est transmise pour information au Grand Conseil.(6)
+laquelle l’université est associée. Cette évaluation est transmise pour information au Grand Conseil. (6)
 3 Le Conseil d’Etat approuve, sur proposition de l’université :
 Source SILGENEVE PUBLIC, 9
 
@@ -642,7 +648,7 @@ de la Cour de justice(2).
 3 En matière de fin des rapports de service des membres du corps professoral et du corps des collaborateurs
 de l’enseignement et de la recherche, si la chambre administrative de la Cour de justice retient que la résiliation
 des rapports de service ne repose pas sur un motif fondé ou que le non-renouvellement ne repose pas sur un
-motif de non-renouvellement prévu par le règlement interne sur le personnel, elle ordonne la réintégration.(6)
+motif de non-renouvellement prévu par le règlement interne sur le personnel, elle ordonne la réintégration. (6)
 4 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le nonrenouvellement est contraire au droit, elle peut proposer à l’autorité de nomination la réintégration. En cas de
 refus de l’autorité de nomination ou du recourant, la chambre administrative de la Cour de justice fixe une
 indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut, à
@@ -650,7 +656,7 @@ l’exclusion de tout autre élément de rémunération.(6)
 5 Les autorités en charge du traitement des oppositions internes d’étudiantes et d’étudiants statuent dans les 3
 mois dès leur saisine. Exceptionnellement, ce délai peut faire l’objet d’une unique prolongation d’un mois si les
 circonstances particulières du cas l’exigent. Une telle prolongation est communiquée par écrit avec l’indication
-des motifs à l’étudiante ou à l’étudiant avant l’expiration du premier délai.(10)
+des motifs à l’étudiante ou à l’étudiant avant l’expiration du premier délai. (10)
 6 Lorsque l’étudiante ou l’étudiant obtient l’extension d’un délai qu’elle ou il a sollicité, le délai imparti à l’autorité
 pour statuer en application de l’alinéa 5 est prolongé d’autant.(10)
 7 L’étudiant éliminé peut continuer sa formation universitaire au moins aussi longtemps que l’opposition interne
@@ -729,6 +735,7 @@ a. : 34/3d, 34/3e (d. : 34/3f-g >> 34/3d-e),
 9. n.t. : rectification selon 7C/1, B 2 05 (48)
 10. n. : 43/5, 43/6, 43/7
 11. n. : 18A
+12. n. : 3/3
 
 Date
 d'adoption
@@ -763,11 +770,13 @@ vigueur
 18.02.2019
 10.04.2019
 14.10.2022
+23.03.2023
 
 01.05.2018
 26.01.2019
 18.02.2019
 08.06.2019
 10.12.2022
+01.07.2023
 
 Source SILGENEVE PUBLIC, 11
