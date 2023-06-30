@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148"
 title: "Legge federale del 16 dicembre 1983 sull'acquisto di fondi da parte di persone all'estero (LAFE)"
 short: "LAFE"
 lang: "it"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148/20210301/it/xml/fedlex-data-admin-ch-eli-cc-1984-1148_1148_1148-20210301-it-xml-4.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1984-1148_1148_1148-20230701-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Legge federale<br>sull’acquisto di fondi da parte di persone all’estero
 
 (LAFE)
 
-del 16 dicembre 1983 (Stato 1° marzo 2021)
+del 16 dicembre 1983 (Stato 1° luglio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 54 capoverso 1, 122 capoverso 1 e 123 capoverso 1 della Costituzione federale (Cost.)[^1];[^2]<sup><br></sup>visto il messaggio del Consiglio federale del 16 settembre 1981[^3],
+visti gli articoli 54 capoverso 1, 122 capoverso 1 e 123 capoverso 1 della Costituzione federale[^1],[^2]<sup><br></sup>visto il messaggio del Consiglio federale del 16 settembre 1981[^3],
 
 decreta:
 
@@ -412,7 +412,7 @@ Le due azioni devono essere promosse:
 
 <sup>1</sup> Chiunque, intenzionalmente, esegue un negozio giuridico nullo per mancanza d’autorizzazione oppure, come erede sottostante all’obbligo dell’autorizzazione, non la chiede entro il termine prescritto è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^51]
 
-<sup>2</sup> Se l’autore ha agito per mestiere, la pena è una pena detentiva sino a tre anni o una pena pecuniaria non inferiore a 180 aliquote giornaliere.[^52]
+<sup>2</sup> Se l’autore ha agito per mestiere, la pena è una pena detentiva da sei mesi a tre anni.[^52]
 
 <sup>3</sup> Se l’autore ha agito per negligenza, la pena è della multa sino a 50 000 franchi.
 
@@ -571,7 +571,7 @@ Data dell’entrata in vigore: 1° gennaio 1985[^73]
 [^49]: Nuovo testo giusta l’all. n. 4 della L del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 [^50]: RS 210
 [^51]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-[^52]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+[^52]: Nuovo testo giusta il n. I 2 della LF del 17 dic. 2021 che adegua il diritto penale accessorio alla nuova disciplina delle sanzioni, in vigore dal 1° lug. 2023 (RU 2023 254; FF 2018 2345).
 [^53]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
 [^54]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
 [^55]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).

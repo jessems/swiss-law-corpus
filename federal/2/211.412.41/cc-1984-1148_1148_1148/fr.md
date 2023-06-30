@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148"
 title: "Loi fédérale du 16 décembre 1983 sur l'acquisition d'immeubles par des personnes à l'étranger (LFAIE)"
 short: "LFAIE"
 lang: "fr"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148/20210301/fr/xml/fedlex-data-admin-ch-eli-cc-1984-1148_1148_1148-20210301-fr-xml-4.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1984-1148_1148_1148-20230701-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Loi fédérale<br>sur l’acquisition d’immeubles <br>par des personnes à l�
 
 (LFAIE)
 
-du 16 décembre 1983 (Etat le 1<sup>er</sup> mars 2021)
+du 16 décembre 1983 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu la compétence de la Confédération en matière de politique étrangère[^1],[^2] <br>vu les art. 54, al. 1, 122, al. 1, et 123, al. 1, de la Constitution[^3],[^4] <sup><br></sup>vu le message du Conseil fédéral du 16 septembre 1981[^5],
+vu les art. 54, al. 1, 122, al. 1, et 123, al. 1, de la Constitution[^1],[^2] <sup><br></sup>vu le message du Conseil fédéral du 16 septembre 1981[^3],
 
 arrête:
 
@@ -40,9 +40,9 @@ L’autorisation n’est pas nécessaire:
 
 - a. si l’immeuble sert d’établissement stable pour faire le commerce, exploiter une fabrique ou exercer en la forme commerciale quelqu’autre industrie ainsi que pour exercer une activité artisanale ou une profession libérale;
 - b. si l’immeuble sert de résidence principale à la personne physique qui l’acquiert, au lieu de son domicile légal et effectif;
-- c. s’il existe une autre exception au sens de l’art. 7.[^6]
+- c. s’il existe une autre exception au sens de l’art. 7.[^4]
 
-<sup>3</sup> En cas d’acquisition d’un immeuble conformément à l’al. 2, let. a, les logements imposés par les prescriptions relatives aux quotas de logements, ainsi que les surfaces réservées à cet effet, peuvent être acquis simultanément.[^7]
+<sup>3</sup> En cas d’acquisition d’un immeuble conformément à l’al. 2, let. a, les logements imposés par les prescriptions relatives aux quotas de logements, ainsi que les surfaces réservées à cet effet, peuvent être acquis simultanément.[^5]
 
 ###### Art. 3 Droit fédéral et droit cantonal
 
@@ -59,15 +59,15 @@ L’autorisation n’est pas nécessaire:
 Par acquisition d’immeubles on entend:
 
 - a. l’acquisition d’un droit de propriété, de superficie, d’habitation ou d’usufruit sur un immeuble;
-- b.[^8] la participation à une société sans personnalité juridique mais ayant la capacité d’acquérir et dont le but réel est l’acquisition d’immeubles;
-- c.[^9] l’acquisition d’un droit de propriété ou d’usufruit sur une part d’un fonds immobilier lorsque celle-ci ne fait pas l’objet d’un marché régulier, ou sur une part d’un patrimoine analogue;
-- c<sup>bis</sup>.[^10] l’acquisition d’un droit de propriété ou d’usufruit sur une action d’une SICAV immobilière dont les actions ne font pas l’objet d’un marché régulier, ou sur une action d’un patrimoine analogue.
-- d.[^11] …
-- e.[^12] l’acquisition d’un droit de propriété ou d’usufruit sur une part d’une personne morale dont le but réel est l’acquisition d’immeubles, si les parts de cette personne morale ne sont pas cotées auprès d’une bourse en Suisse;
-- f.[^13] la constitution et l’exercice d’un droit d’emption, de préemption ou de réméré sur un immeuble ou une part au sens des let. b, c et e;
+- b.[^6] la participation à une société sans personnalité juridique mais ayant la capacité d’acquérir et dont le but réel est l’acquisition d’immeubles;
+- c.[^7] l’acquisition d’un droit de propriété ou d’usufruit sur une part d’un fonds immobilier lorsque celle-ci ne fait pas l’objet d’un marché régulier, ou sur une part d’un patrimoine analogue;
+- c<sup>bis</sup>.[^8] l’acquisition d’un droit de propriété ou d’usufruit sur une action d’une SICAV immobilière dont les actions ne font pas l’objet d’un marché régulier, ou sur une action d’un patrimoine analogue.
+- d.[^9] …
+- e.[^10] l’acquisition d’un droit de propriété ou d’usufruit sur une part d’une personne morale dont le but réel est l’acquisition d’immeubles, si les parts de cette personne morale ne sont pas cotées auprès d’une bourse en Suisse;
+- f.[^11] la constitution et l’exercice d’un droit d’emption, de préemption ou de réméré sur un immeuble ou une part au sens des let. b, c et e;
 - g. l’acquisition d’autres droits, qui confèrent à leur titulaire une position analogue à celle du propriétaire d’un immeuble.
 
-<sup>2</sup> Est assimilé à une acquisition d’immeubles le fait, pour une personne morale ou une société sans personnalité juridique mais ayant la capacité d’acquérir, de conserver, lors du transfert à l’étranger de son siège statutaire ou réel, un droit sur un immeuble dont l’acquisition n’est pas soustraite au régime de l’autorisation en vertu de l’art. 2, al. 2, let. a.[^14]
+<sup>2</sup> Est assimilé à une acquisition d’immeubles le fait, pour une personne morale ou une société sans personnalité juridique mais ayant la capacité d’acquérir, de conserver, lors du transfert à l’étranger de son siège statutaire ou réel, un droit sur un immeuble dont l’acquisition n’est pas soustraite au régime de l’autorisation en vertu de l’art. 2, al. 2, let. a.[^12]
 
 ###### Art. 5 Personnes à l’étranger
 
@@ -75,16 +75,16 @@ Par acquisition d’immeubles on entend:
 
 Par personnes à l’étranger on entend:
 
-- a.[^15]
+- a.[^13]
   les ressortissants suivants qui n’ont pas leur domicile légalement constitué et effectif en Suisse:
   - 1. les ressortissants des États membres de l’Union européenne ou de l’Association européenne de libre-échange,
-  - 2. les ressortissants du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord auxquels s’applique l’art. 22, ch. 2, de l’Accord du 25 février 2019 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord relatif aux droits des citoyens à la suite du retrait du Royaume-Uni de l’Union européenne et de la fin de l’applicabilité de l’Accord sur la libre circulation des personnes[^16];
-- a<sup>bis</sup>.[^17] les ressortissants des autres États étrangers qui n’ont pas le droit de s’établir en Suisse;
+  - 2. les ressortissants du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord auxquels s’applique l’art. 22, ch. 2, de l’Accord du 25 février 2019 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord relatif aux droits des citoyens à la suite du retrait du Royaume-Uni de l’Union européenne et de la fin de l’applicabilité de l’Accord sur la libre circulation des personnes[^14];
+- a<sup>bis</sup>.[^15] les ressortissants des autres États étrangers qui n’ont pas le droit de s’établir en Suisse;
 - b. les personnes morales ou les sociétés sans personnalité juridique, mais ayant la capacité d’acquérir, qui ont leur siège statutaire ou réel à l’étranger;
 - c. les personnes morales ou les sociétés sans personnalité juridique, mais ayant la capacité d’acquérir, qui ont leur siège statutaire et réel en Suisse, et dans lesquelles des personnes à l’étranger ont une position dominante;
-- d.[^18] les personnes physiques ainsi que, les personnes morales ou les sociétés sans personnalité juridique, mais ayant la capacité d’acquérir, qui ne sont pas des personnes à l’étranger au sens des let. a, a<sup>bis</sup> et c, lorsqu’elles acquièrent un immeuble pour le compte de personnes à l’étranger.[^19]
+- d.[^16] les personnes physiques ainsi que, les personnes morales ou les sociétés sans personnalité juridique, mais ayant la capacité d’acquérir, qui ne sont pas des personnes à l’étranger au sens des let. a, a<sup>bis</sup> et c, lorsqu’elles acquièrent un immeuble pour le compte de personnes à l’étranger.[^17]
 
-<sup>2</sup> …[^20]
+<sup>2</sup> …[^18]
 
 ###### Art. 6 Position dominante
 
@@ -94,7 +94,7 @@ Par personnes à l’étranger on entend:
 
 Une personne morale est présumée être dominée par des personnes à l’étranger lorsque celles-ci:
 
-- a.[^21] possèdent plus d’un tiers du capital-actions ou du capital social;
+- a.[^19] possèdent plus d’un tiers du capital-actions ou du capital social;
 - b. disposent de plus du tiers des voix pouvant être exprimées à l’assemblée générale ou à l’assemblée des associés;
 - c. constituent la majorité des membres du conseil ou des bénéficiaires d’une fondation de droit privé;
 - d. ont mis à la disposition de la personne morale des fonds remboursables dont la somme excède la moitié de la différence entre l’ensemble des actifs de la personne morale et l’ensemble des dettes contractées par celle-ci auprès de personnes non assujetties au régime de l’autorisation.
@@ -107,7 +107,7 @@ Une société en nom collectif ou en commandite est présumée être dominée pa
 - b. ont, en tant que commanditaires, mis à la disposition de la société des moyens supérieurs au tiers des fonds propres de celle-ci;
 - c. ont mis à la disposition de la société ou des associés indéfiniment responsables des fonds remboursables dont la somme excède la moitié de la différence entre l’ensemble des actifs de la société et l’ensemble des dettes contractées par celle-ci auprès de personnes non assujetties au régime de l’autorisation.
 
-<sup>4</sup> Un fonds immobilier est présumé être dominé par des personnes à l’étranger lorsque sa gestion au sens de la présente loi est assumée par une personne à l’étranger et que la direction du fonds est une personne à l’étranger.[^22]
+<sup>4</sup> Un fonds immobilier est présumé être dominé par des personnes à l’étranger lorsque sa gestion au sens de la présente loi est assumée par une personne à l’étranger et que la direction du fonds est une personne à l’étranger.[^20]
 
 <sup>5</sup>
 
@@ -115,29 +115,29 @@ Une SICAV immobilière est présumée être dominée par des personnes à l’é
 
 - a. elles disposent de plus du tiers des voix liées au capital-actions des entrepreneurs;
 - b. elles constituent la majorité des membres du conseil d’administration;
-- c. elle mettent à disposition des fonds remboursables dont la somme excède la moitié de la différence entre l’ensemble des actifs du capital-actions des investisseurs de la SICAV immobilière et l’ensemble des dettes contractées par celle-ci auprès de personnes non assujetties au régime de l’autorisation.[^23]
+- c. elle mettent à disposition des fonds remboursables dont la somme excède la moitié de la différence entre l’ensemble des actifs du capital-actions des investisseurs de la SICAV immobilière et l’ensemble des dettes contractées par celle-ci auprès de personnes non assujetties au régime de l’autorisation.[^21]
 
-###### Art. 7 Autres exceptions à l’assujettissement[^24]
+###### Art. 7 Autres exceptions à l’assujettissement[^22]
 
 Ne sont pas assujettis au régime de l’autorisation:
 
 - a. les héritiers légaux, au sens du droit suisse, dans la dévolution d’une succession;
-- b.[^25] les parents en ligne ascendante ou descendante de l’aliénateur ainsi que son conjoint ou son partenaire enregistré;
-- c.[^26] l’acquéreur, lorsqu’il est déjà copropriétaire ou propriétaire commun de l’immeuble;
+- b.[^23] les parents en ligne ascendante ou descendante de l’aliénateur ainsi que son conjoint ou son partenaire enregistré;
+- c.[^24] l’acquéreur, lorsqu’il est déjà copropriétaire ou propriétaire commun de l’immeuble;
 - d. les titulaires d’un droit de propriété par étages pour l’échange, dans le même immeuble, de leurs parts de propriété;
 - e. l’acquéreur d’un immeuble de remplacement lors d’une expropriation, d’un remembrement ou d’un remaniement parcellaire selon le droit fédéral ou cantonal;
 - f. l’acquéreur d’un immeuble acquis en remplacement de celui qu’il a aliéné à une corporation ou à un établissement de droit public;
 - g. l’acquéreur d’une surface de faible importance par suite d’une rectification de limite ou, en cas de propriété par étages, d’une augmentation de la valeur de la quote-part;
-- h.[^27] l’acquéreur lorsque l’intérêt supérieur de la Confédération le commande; la surface ne doit cependant pas être supérieure à ce qu’exige l’affectation de l’immeuble;
-- i.[^28] les personnes physiques qui acquièrent un logement à la suite de la liquidation d’une personne morale dont le but réel est l’acquisition d’immeubles et qui a été fondée avant le 1<sup>er</sup> février 1974, si elles ont acquis, conformément aux dispositions légales qui étaient alors en vigueur, des parts de la personne morale qui correspondent à ce logement;
-- j.[^29]
+- h.[^25] l’acquéreur lorsque l’intérêt supérieur de la Confédération le commande; la surface ne doit cependant pas être supérieure à ce qu’exige l’affectation de l’immeuble;
+- i.[^26] les personnes physiques qui acquièrent un logement à la suite de la liquidation d’une personne morale dont le but réel est l’acquisition d’immeubles et qui a été fondée avant le 1<sup>er</sup> février 1974, si elles ont acquis, conformément aux dispositions légales qui étaient alors en vigueur, des parts de la personne morale qui correspondent à ce logement;
+- j.[^27]
   les ressortissants suivants qui, en tant que frontaliers, acquièrent une résidence secondaire dans la région de leur lieu de travail:
   - 1. les ressortissants des États membres de l’Union européenne ou de l’Association européenne de libre-échange,
-  - 2. les ressortissants du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord auxquels s’applique l’art. 22, ch. 3, de l’Accord du 25 février 2019 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord relatif aux droits des citoyens à la suite du retrait du Royaume-Uni de l’Union européenne et de la fin de l’applicabilité de l’Accord sur la libre circulation des personnes[^30].
+  - 2. les ressortissants du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord auxquels s’applique l’art. 22, ch. 3, de l’Accord du 25 février 2019 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord relatif aux droits des citoyens à la suite du retrait du Royaume-Uni de l’Union européenne et de la fin de l’applicabilité de l’Accord sur la libre circulation des personnes[^28].
 
-###### Art. 7a[^31] Bénéficiaires institutionnels de privilèges, d’immunités et de facilités
+###### Art. 7a[^29] Bénéficiaires institutionnels de privilèges, d’immunités et de facilités
 
-L’acquisition d’un immeuble effectuée à des fins officielles par des bénéficiaires institutionnels de privilèges, d’immunités et de facilités visés à l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’État hôte[^32] est régie exclusivement par le chapitre 3 de la loi précitée.
+L’acquisition d’un immeuble effectuée à des fins officielles par des bénéficiaires institutionnels de privilèges, d’immunités et de facilités visés à l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’État hôte[^30] est régie exclusivement par le chapitre 3 de la loi précitée.
 
 # Chapitre 3 Motifs d’autorisation et de refus
 
@@ -147,28 +147,28 @@ L’acquisition d’un immeuble effectuée à des fins officielles par des bén�
 
 L’autorisation est accordée lorsque l’immeuble doit:
 
-- a.[^33] …
+- a.[^31] …
 - b. servir au placement de capitaux provenant de l’activité d’une institution d’assurance étrangère ou sous domination étrangère autorisée à pratiquer en Suisse, pour autant que soient respectés les principes de placement généralement reconnus et que la valeur de l’ensemble des immeubles de l’acquéreur ne dépasse pas les réserves que l’autorité de surveillance des assurances juge techniquement nécessaires pour les activités suisses;
 - c. être affecté à un but de prévoyance en faveur du personnel d’établissements stables en Suisse ou exclusivement à des buts d’intérêt public, lorsque l’acquéreur est exonéré, pour l’immeuble en cause, de l’impôt fédéral direct;
-- d.[^34] être affecté à la couverture de créances, garanties par gage, de banques ou d’institutions d’assurance étrangères ou sous domination étrangère autorisées à pratiquer en Suisse, lors d’exécutions forcées ou de liquidations concordataires.
+- d.[^32] être affecté à la couverture de créances, garanties par gage, de banques ou d’institutions d’assurance étrangères ou sous domination étrangère autorisées à pratiquer en Suisse, lors d’exécutions forcées ou de liquidations concordataires.
 
-<sup>2</sup> L’héritier assujetti au régime de l’autorisation, qui ne peut invoquer aucun motif pour obtenir celle-ci, est autorisé cependant à acquérir l’immeuble, à charge pour lui de l’aliéner dans les deux ans. S’il apporte la preuve qu’il a des liens étroits et dignes d’être protégés avec l’immeuble, l’autorisation peut être accordée sans cette charge.[^35]
+<sup>2</sup> L’héritier assujetti au régime de l’autorisation, qui ne peut invoquer aucun motif pour obtenir celle-ci, est autorisé cependant à acquérir l’immeuble, à charge pour lui de l’aliéner dans les deux ans. S’il apporte la preuve qu’il a des liens étroits et dignes d’être protégés avec l’immeuble, l’autorisation peut être accordée sans cette charge.[^33]
 
-<sup>3</sup> En cas de rigueur, une personne physique qui n’a pas de motif d’autorisation, faute de dispositions cantonales ou par suite d’un blocage local des autorisations, est autorisée à acquérir d’une autre personne physique une résidence principale, une résidence secondaire ou de vacances, ou un appartement dans un apparthôtel. Il y a cas de rigueur lorsque l’aliénateur se trouve dans une situation de détresse survenue après coup et imprévisible, qui ne peut être écartée que par l’aliénation de l’immeuble à une personne à l’étranger. …[^36].
+<sup>3</sup> En cas de rigueur, une personne physique qui n’a pas de motif d’autorisation, faute de dispositions cantonales ou par suite d’un blocage local des autorisations, est autorisée à acquérir d’une autre personne physique une résidence principale, une résidence secondaire ou de vacances, ou un appartement dans un apparthôtel. Il y a cas de rigueur lorsque l’aliénateur se trouve dans une situation de détresse survenue après coup et imprévisible, qui ne peut être écartée que par l’aliénation de l’immeuble à une personne à l’étranger. …[^34].
 
-###### Art. 9 Motifs d’autorisation dans les cantons[^37]
+###### Art. 9 Motifs d’autorisation dans les cantons[^35]
 
 <sup>1</sup>
 
 Les cantons peuvent disposer, par la voie législative, que l’autorisation est accordée lorsque l’immeuble:
 
 - a. est destiné à la construction, sans aide fédérale, de logements à caractère social au sens de la législation cantonale dans les lieux où sévit la pénurie de logements, ou comprend de tels logements s’ils sont de construction récente;
-- b.[^38] …
+- b.[^36] …
 - c. sert de résidence secondaire à une personne physique dans un lieu avec lequel elle entretient des relations extrêmement étroites et dignes d’être protégées, tant que celles-ci subsistent.
 
 <sup>2</sup> Les cantons peuvent en outre disposer, par la voie législative, que l’autorisation peut être accordée, dans les limites de leur contingent, à une personne physique qui acquiert un immeuble en tant que logement de vacances ou appartement dans un apparthôtel.
 
-<sup>3</sup> Les cantons déterminent les lieux où l’acquisition de logements de vacances ou d’appartements dans des apparthôtels par des personnes à l’étranger est nécessaire au développement du tourisme.[^39]
+<sup>3</sup> Les cantons déterminent les lieux où l’acquisition de logements de vacances ou d’appartements dans des apparthôtels par des personnes à l’étranger est nécessaire au développement du tourisme.[^37]
 
 <sup>4</sup>
 
@@ -176,7 +176,7 @@ L’autorisation n’est pas imputée sur le contingent:
 
 - a. lorsque l’aliénateur a déjà été mis au bénéfice d’une autorisation d’acquérir le logement de vacances ou l’appartement dans un apparthôtel;
 - b. lorsqu’elle a été octroyée en vertu de l’art. 8, al. 3;
-- c. en cas d’acquisition d’une part de copropriété d’un logement de vacances ou d’un appartement dans un apparthôtel lorsque l’acquisition d’une autre part de copropriété du même logement ou appartement dans un apparthôtel a déjà été imputée sur le contingent.[^40]
+- c. en cas d’acquisition d’une part de copropriété d’un logement de vacances ou d’un appartement dans un apparthôtel lorsque l’acquisition d’une autre part de copropriété du même logement ou appartement dans un apparthôtel a déjà été imputée sur le contingent.[^38]
 
 ###### Art. 10 Apparthôtels
 
@@ -186,7 +186,7 @@ Est réputé apparthôtel l’hôtel nouveau ou à rénover soumis au régime de
 - b. l’exploitation durable de 65 % au moins des quote-parts afférentes aux logements y compris ceux qui appartiennent à l’hôtelier, est assurée en la forme hôtelière;
 - c. l’offre de prestations, la construction et l’exploitation hôtelières appropriées ainsi que la rentabilité probable de l’hôtel sont confirmées par un rapport d’expertise de la Société suisse de crédit hôtelier.
 
-###### Art. 11[^41] Contingents d’autorisations
+###### Art. 11[^39] Contingents d’autorisations
 
 <sup>1</sup>  Le Conseil fédéral fixe, dans les limites d’un nombre maximum prévu pour l’ensemble du pays, les contingents cantonaux annuels d’autorisations portant sur l’acquisition de logements de vacances et d’appartements dans des apparthôtels; ce faisant, il tient compte de l’intérêt supérieur du pays et de ses intérêts économiques.
 
@@ -203,8 +203,8 @@ L’autorisation d’acquérir est refusée en tout état de cause, lorsque:
 - a. l’immeuble sert à un placement de capitaux que la présente loi n’autorise pas;
 - b. la surface de l’immeuble est supérieure à ce qu’exige l’affectation de celui-ci;
 - c. l’acquéreur a tenté d’éluder la loi;
-- d.[^42] l’acquéreur d’une résidence secondaire au sens de l’art. 9, al. 1, let. c, d’un logement de vacances ou d’un appartement dans un apparthôtel, son conjoint, son partenaire enregistré ou ses enfants de moins de 18 ans sont déjà propriétaires d’un immeuble de ce genre en Suisse;
-- e.[^43] …
+- d.[^40] l’acquéreur d’une résidence secondaire au sens de l’art. 9, al. 1, let. c, d’un logement de vacances ou d’un appartement dans un apparthôtel, son conjoint, son partenaire enregistré ou ses enfants de moins de 18 ans sont déjà propriétaires d’un immeuble de ce genre en Suisse;
+- e.[^41] …
 - f. l’acquisition est contraire aux intérêts supérieurs du pays.
 
 ###### Art. 13 Restrictions plus sévères dans les cantons
@@ -258,9 +258,9 @@ Après avoir consulté le gouvernement cantonal intéressé, le Conseil fédéra
 - a. s’il s’agit d’une acquisition pour laquelle l’acquéreur est dispensé d’une autorisation en raison de l’intérêt supérieur de la Confédération;
 - b. si l’acquisition est contraire aux intérêts supérieurs du pays; si tel est le cas, il refuse l’autorisation.
 
-<sup>2</sup> …[^44]
+<sup>2</sup> …[^42]
 
-<sup>3</sup> …[^45]
+<sup>3</sup> …[^43]
 
 <sup>4</sup> Sont compétents dans les autres cas, le Département fédéral de justice et police et, pour autant que la présente loi le prévoit, l’Office fédéral de la justice.
 
@@ -280,7 +280,7 @@ Après avoir consulté le gouvernement cantonal intéressé, le Conseil fédéra
 
 <sup>3</sup> La décision d’écarter la réquisition prise par le conservateur du registre foncier ou par le préposé au registre du commerce peut faire l’objet d’un recours devant l’autorité cantonale de recours compétente au sens de la présente loi; ce recours remplace le recours devant l’autorité de surveillance du registre foncier ou du registre du commerce.
 
-<sup>4</sup> …[^46]
+<sup>4</sup> …[^44]
 
 ###### Art. 19 Enchères forcées
 
@@ -316,7 +316,7 @@ Ont qualité pour recourir:
 
 <sup>4</sup> L’autorité cantonale de recours notifie sa décision, en la motivant et en indiquant les voies de recours, aux personnes ayant qualité pour recourir, à l’autorité de première instance et, sans frais, aux autorités habilitées à recourir.
 
-###### Art. 21[^47] Recours devant les autorités fédérales
+###### Art. 21[^45] Recours devant les autorités fédérales
 
 <sup>1</sup> Le recours devant les autorités fédérales est régi par les dispositions générales de la procédure fédérale.
 
@@ -326,7 +326,7 @@ Ont qualité pour recourir:
 
 <sup>1</sup> L’autorité de première instance et l’autorité cantonale de recours constatent d’office les faits. Elles ne peuvent se fonder que sur des allégués qu’elles ont vérifiés et sur lesquels elles ont, le cas échéant, réuni les preuves.
 
-<sup>2</sup> L’autorité de première instance, l’autorité cantonale de recours, les tribunaux fédéraux et, à défaut d’une procédure devant ces autorités, l’autorité cantonale habilitée à recourir et l’Office fédéral de la justice peuvent exiger des informations sur tous les faits dont pourrait dépendre l’assujettissement au régime de l’autorisation ou l’octroi de celle-ci.[^48]
+<sup>2</sup> L’autorité de première instance, l’autorité cantonale de recours, les tribunaux fédéraux et, à défaut d’une procédure devant ces autorités, l’autorité cantonale habilitée à recourir et l’Office fédéral de la justice peuvent exiger des informations sur tous les faits dont pourrait dépendre l’assujettissement au régime de l’autorisation ou l’octroi de celle-ci.[^46]
 
 <sup>3</sup> L’obligation de fournir ces renseignements incombe à celui qui, en raison de ses fonctions, à titre professionnel, par contrat, en tant qu’organe d’une personne morale, d’une société sans personnalité juridique, ou d’un fonds de placement, participe par le financement ou de toute autre manière à la préparation, à la conclusion ou à l’exécution d’un acte juridique ayant pour objet l’acquisition d’un immeuble; sur demande, il doit aussi permettre à l’autorité de consulter les livres d’affaires, la correspondance ou autres documents et produire ceux-ci.
 
@@ -350,11 +350,11 @@ Ont qualité pour recourir:
 
 ## Section 1 Droit administratif
 
-###### Art. 25 Révocation de l’autorisation et constatation ultérieure de l’assujettissement[^49]
+###### Art. 25 Révocation de l’autorisation et constatation ultérieure de l’assujettissement[^47]
 
 <sup>1</sup> L’autorisation est révoquée d’office, lorsque l’acquéreur l’a obtenue frauduleusement en fournissant des indications inexactes ou lorsque, malgré une mise en demeure, il ne respecte pas une charge.
 
-<sup>1bis</sup> L’assujettissement au régime de l’autorisation est constaté d’office ultérieurement lorsque l’acquéreur a fourni à l’autorité compétente, au conservateur du registre foncier ou au préposé au registre du commerce des indications inexactes ou incomplètes sur des faits dont pourrait dépendre cet assujettissement.[^50]
+<sup>1bis</sup> L’assujettissement au régime de l’autorisation est constaté d’office ultérieurement lorsque l’acquéreur a fourni à l’autorité compétente, au conservateur du registre foncier ou au préposé au registre du commerce des indications inexactes ou incomplètes sur des faits dont pourrait dépendre cet assujettissement.[^48]
 
 <sup>2</sup> Les sanctions prévues par la législation sur les étrangers sont réservées.
 
@@ -387,10 +387,10 @@ Elles ont les conséquences suivantes:
 
 <sup>1</sup>
 
-L’autorité cantonale habilitée à recourir ou, si elle n’agit pas, l’Office fédéral de la justice, intente contre les parties:[^51]
+L’autorité cantonale habilitée à recourir ou, si elle n’agit pas, l’Office fédéral de la justice, intente contre les parties:[^49]
 
 - a. une action en rétablissement de l’état antérieur lorsque l’immeuble a été acquis sur la base d’un acte juridique nul en raison du défaut d’autorisation;
-- b. une action en dissolution d’une personne morale et en dévolution de son patrimoine à la corporation publique, dans le cas particulier visé à l’art. 57, al. 3, du code civil suisse[^52].
+- b. une action en dissolution d’une personne morale et en dévolution de son patrimoine à la corporation publique, dans le cas particulier visé à l’art. 57, al. 3, du code civil suisse[^50].
 
 <sup>2</sup> Si le rétablissement de l’état antérieur se révèle impossible ou inopportun, le juge ordonne les enchères publiques conformément aux prescriptions sur la réalisation forcée des immeubles. L’acquéreur ne peut prétendre qu’au remboursement du prix de revient; l’excédent revient au canton.
 
@@ -410,9 +410,9 @@ Les deux actions doivent être intentées:
 
 ###### Art. 28 Actes visant à éluder le régime de l’autorisation
 
-<sup>1</sup> Quiconque, intentionnellement, met à exécution un acte juridique nul en raison du défaut d’autorisation ou, en sa qualité d’héritier tenu de requérir une autorisation, ne demande pas celle-ci dans le délai prescrit, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^53]
+<sup>1</sup> Quiconque, intentionnellement, met à exécution un acte juridique nul en raison du défaut d’autorisation ou, en sa qualité d’héritier tenu de requérir une autorisation, ne demande pas celle-ci dans le délai prescrit, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^51]
 
-<sup>2</sup> Si l’auteur agit par métier, la peine est une peine privative de liberté de trois ans au plus ou une peine pécuniaire de 180 jours-amende au moins.[^54]
+<sup>2</sup> L’auteur qui agit par métier est puni d’une peine privative de liberté de six mois à trois ans.[^52]
 
 <sup>3</sup> Si l’auteur a agi par négligence, la peine sera l’amende jusqu’à 50 000 francs.
 
@@ -420,13 +420,13 @@ Les deux actions doivent être intentées:
 
 ###### Art. 29 Indications inexactes
 
-<sup>1</sup> Quiconque, intentionnellement, fournit à l’autorité compétente, au conservateur du registre foncier ou au préposé au registre du commerce des indications inexactes ou incomplètes sur des faits dont pourrait dépendre l’assujettissement au régime de l’autorisation ou l’octroi de celle-ci, ou exploite astucieusement une erreur de l’autorité, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^55]
+<sup>1</sup> Quiconque, intentionnellement, fournit à l’autorité compétente, au conservateur du registre foncier ou au préposé au registre du commerce des indications inexactes ou incomplètes sur des faits dont pourrait dépendre l’assujettissement au régime de l’autorisation ou l’octroi de celle-ci, ou exploite astucieusement une erreur de l’autorité, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^53]
 
 <sup>2</sup> Quiconque, par négligence, fournit des indications inexactes ou incomplètes, est puni de l’amende jusqu’à 50 000 francs.
 
 ###### Art. 30 Inobservation des charges
 
-<sup>1</sup> Quiconque, intentionnellement, ne respecte pas une charge, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^56]
+<sup>1</sup> Quiconque, intentionnellement, ne respecte pas une charge, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^54]
 
 <sup>2</sup> Si l’auteur a agi par négligence, la peine sera l’amende jusqu’à 50 000 francs.
 
@@ -434,9 +434,9 @@ Les deux actions doivent être intentées:
 
 <sup>4</sup> Le juge pénal ne peut statuer avant l’issue d’une procédure en révocation de la charge.
 
-###### Art. 31[^57] Refus de fournir des renseignements ou de produire des documents
+###### Art. 31[^55] Refus de fournir des renseignements ou de produire des documents
 
-Quiconque ne donne pas suite à l’injonction de fournir des renseignements ou de produire des documents à lui notifiée par l’autorité compétente sous la menace des peines prévues par le présent article, est puni de l’amende jusqu’à 50 000 francs. Il n’encourt aucune peine, s’il peut se prévaloir du secret professionnel au sens de l’art. 321 du code pénal[^58].
+Quiconque ne donne pas suite à l’injonction de fournir des renseignements ou de produire des documents à lui notifiée par l’autorité compétente sous la menace des peines prévues par le présent article, est puni de l’amende jusqu’à 50 000 francs. Il n’encourt aucune peine, s’il peut se prévaloir du secret professionnel au sens de l’art. 321 du code pénal[^56].
 
 ###### Art. 32 Prescription
 
@@ -454,11 +454,11 @@ L’action pénale se prescrit:
 
 <sup>1</sup> Celui qui, par l’effet d’une infraction, aura obtenu un avantage illicite qui n’est pas supprimé ensuite d’une action, doit être tenu, avant l’expiration du délai de prescription de l’action pénale et alors même qu’aucune personne déterminée ne peut être poursuivie ou condamnée, de payer au canton un montant correspondant à cet avantage.
 
-<sup>2</sup> Les dons et autres avantages sont dévolus conformément aux art. 70 à 72 du code pénal[^59].[^60]
+<sup>2</sup> Les dons et autres avantages sont dévolus conformément aux art. 70 à 72 du code pénal[^57].[^58]
 
 ###### Art. 34 Infractions commises dans la gestion d’une entreprise
 
-Les dispositions des art. 6 et 7 de la loi fédérale 22 mars 1974 sur le droit pénal administratif[^61] s’appliquent par analogie aux infractions commises dans la gestion d’une entreprise.
+Les dispositions des art. 6 et 7 de la loi fédérale 22 mars 1974 sur le droit pénal administratif[^59] s’appliquent par analogie aux infractions commises dans la gestion d’une entreprise.
 
 ###### Art. 35 Poursuite pénale
 
@@ -466,7 +466,7 @@ Les dispositions des art. 6 et 7 de la loi fédérale 22 mars 1974 sur le droit 
 
 <sup>2</sup> Toutes les décisions d’ouverture ainsi que les décisions de classement de procédure pénale, ou les ordonnances de non-lieu, les prononcés administratifs et les jugements pénaux doivent être communiqués immédiatement et gratuitement au Ministère public de la Confédération; celui-ci peut en tout temps exiger d’être renseigné sur l’état d’une procédure.
 
-<sup>3</sup> …[^62]
+<sup>3</sup> …[^60]
 
 # Chapitre 6 Dispositions finales
 
@@ -476,17 +476,17 @@ Les dispositions des art. 6 et 7 de la loi fédérale 22 mars 1974 sur le droit 
 
 <sup>2</sup> Les cantons peuvent arrêter provisoirement par voie d’ordonnance non sujette au référendum, en sus des dispositions d’exécution nécessaires, les dispositions législatives complémentaires qu’ils ont la compétence d’édicter en vertu de la présente loi; ces ordonnances cessent d’être applicables à l’entrée en vigueur de dispositions législatives, mais au plus tard trois ans après l’entrée en vigueur de la présente loi.
 
-<sup>3</sup> Les cantons et les communes informent l’Office fédéral de la justice des dispositions qu’ils édictent.[^63]
+<sup>3</sup> Les cantons et les communes informent l’Office fédéral de la justice des dispositions qu’ils édictent.[^61]
 
 ###### Art. 37 Abrogation et modification d’autres dispositions
 
-<sup>1</sup> L’arrêté fédéral du 23 mars 1961[^64] sur l’acquisition d’immeubles par des personnes domiciliées à l’étranger est abrogé.
+<sup>1</sup> L’arrêté fédéral du 23 mars 1961[^62] sur l’acquisition d’immeubles par des personnes domiciliées à l’étranger est abrogé.
 
-<sup>2</sup> …[^65]
+<sup>2</sup> …[^63]
 
 ###### Art. 38 Dispositions transitoires
 
-La présente loi et ses dispositions d’exécution s’appliquent aux autorisations accordées en première instance après l’entrée en vigueur de la présente loi, dans la mesure où elles ne reposent pas sur des autorisations de principe entrées en force conformément au droit antérieur[^66].
+La présente loi et ses dispositions d’exécution s’appliquent aux autorisations accordées en première instance après l’entrée en vigueur de la présente loi, dans la mesure où elles ne reposent pas sur des autorisations de principe entrées en force conformément au droit antérieur[^64].
 
 ###### Art. 39 Contingents d’autorisations
 
@@ -496,9 +496,9 @@ Pour la première période de deux ans, le Conseil fédéral fixe le nombre maxi
 
 <sup>1</sup> La présente loi est sujette au référendum facultatif.
 
-<sup>2</sup> Elle entre en vigueur le 1<sup>er</sup> janvier 1985 si, avant cette date, l’initiative populaire «contre le bradage du sol national» est retirée ou rejetée[^67]. Dans la négative, le Conseil fédéral fixe la date de l’entrée en vigueur
+<sup>2</sup> Elle entre en vigueur le 1<sup>er</sup> janvier 1985 si, avant cette date, l’initiative populaire «contre le bradage du sol national» est retirée ou rejetée[^65]. Dans la négative, le Conseil fédéral fixe la date de l’entrée en vigueur
 
-## Dispositions finales de la modification du 30 avril 1997[^68]
+## Dispositions finales de la modification du 30 avril 1997[^66]
 
 <sup>1</sup> La présente modification s’applique aux actes juridiques qui ont été conclus avant son entrée en vigueur, mais qui n’ont pas encore été exécutés ou n’ont pas encore fait l’objet d’une décision entrée en force.
 
@@ -506,88 +506,86 @@ Pour la première période de deux ans, le Conseil fédéral fixe le nombre maxi
 
 <sup>3</sup> Lorsque le conservateur du registre foncier ne peut d’emblée déterminer si une charge est ou non caduque de par la loi, il renvoie le requérant devant l’autorité de première instance; l’art. 18, al. 1, est applicable par analogie.
 
-## Dispositions finales de la modification du 8 octobre 1999[^69]
+## Dispositions finales de la modification du 8 octobre 1999[^67]
 
-Les dispositions finales de la modification du 30 avril 1997[^70] sont applicables par analogie à la présente modification.
+Les dispositions finales de la modification du 30 avril 1997[^68] sont applicables par analogie à la présente modification.
 
-## Dispositions finales de la modification du 14 décembre 2001[^71]
+## Dispositions finales de la modification du 14 décembre 2001[^69]
 
 La présente modification s’applique aussi aux actes juridiques qui ont été conclus avant son entrée en vigueur, mais qui n’ont pas encore été exécutés ou n’ont pas encore fait l’objet d’une décision entrée en force.
 
-# Disposition finale relative à la modification du 25 septembre 2020[^72]
+# Disposition finale relative à la modification du 25 septembre 2020[^70]
 
-Les dispositions finales de la modification du 30 avril 1997[^73] sont applicables par analogie à la modification du 25 septembre 2020.
+Les dispositions finales de la modification du 30 avril 1997[^71] sont applicables par analogie à la modification du 25 septembre 2020.
 
-[^1]: Cette compétence correspond à l’art. 54, al. 1 de la Cst. du 18 avril 1999 (RS 101).
-[^2]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
-[^3]: RS 101
-[^4]: Nouvelle teneur selon l’annexe ch. 1 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de l’Ac. entre la Suisse et le Royaume-Uni relatif aux droits des citoyens à la suite du retrait du Royaume-Uni de l’UE et de la fin de l’applicabilité de l’accord sur la libre circulation des personnes, en vigueur depuis le 1er mars 2021 (RO 2021 85; FF 2020 989).
-[^5]: FF 1981 III 553
-[^6]: Introduit par le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
-[^7]: Introduit par le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
-[^8]: Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
-[^9]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^10]: Introduite par l’annexe ch. 1 de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^11]: Abrogée par le ch. I de la LF du 30 avril 1997, avec effet au 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
-[^12]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er avril 2005 (RO 2005 1337; FF 2003 3900).
-[^13]: Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
-[^14]: Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
-[^15]: Nouvelle teneur selon l’annexe ch. 1 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de l’Ac. entre la Suisse et le Royaume-Uni relatif aux droits des citoyens à la suite du retrait du Royaume-Uni de l’UE et de la fin de l’applicabilité de l’accord sur la libre circulation des personnes, en vigueur depuis le 1er mars 2021 (RO 2021 85; FF 2020 989). Voir aussi la disp. fin. de cette mod. à la fin du texte.
-[^16]: RS 0.142.113.672; FF 2020 1041
-[^17]: Introduite par le ch. I 2 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la Suisse et, d’autre part, la CE et ses États membres sur la libre circulation des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701; FF 1999 5440).
-[^18]: Nouvelle teneur selon le ch. I 2 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la Suisse et, d’autre part, la CE et ses États membres sur la libre circulation des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701; FF 1999 5440).
-[^19]: Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC; RO 1974 1051].
-[^20]: Abrogé par le ch. I de la LF du 30 avril 1997, avec effet au 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
-[^21]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er avril 2005 (RO 2005 1337; FF 2003 3900).
-[^22]: Introduit par l’annexe ch. 1 de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^23]: Introduit par l’annexe ch. 1 de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^24]: Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
-[^25]: Nouvelle teneur selon l’annexe ch. 10 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^26]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er avril 2005 (RO 2005 1337; FF 2003 3900).
-[^27]: Nouvelle teneur selon le ch. II 3 de la LF du 22 juin 2007 sur l’État hôte, en vigueur depuis le 1er janv. 2008 (RO 2007 6637; FF 2006 7603).
-[^28]: Introduite par le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
-[^29]: Introduite par le ch. I 2 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la Suisse et, d’autre part, la CE et ses États membres sur la libre circulation des personnes (RO 2002 701; FF 1999 5440). Nouvelle teneur selon l’annexe ch. 1 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de l’Ac. entre la Suisse et le Royaume-Uni relatif aux droits des citoyens à la suite du retrait du Royaume-Uni de l’UE et de la fin de l’applicabilité de l’accord sur la libre circulation des personnes, en vigueur depuis le 1er mars 2021 (RO 2021 85; FF 2020 989).
-[^30]: RS 0.142.113.672; FF 2020 1041
-[^31]: Introduit par le ch. II 3 de la LF du 22 juin 2007 sur l’État hôte, en vigueur depuis le 1er janv. 2008 (RO 2007 6637; FF 2006 7603).
-[^32]: RS 192.12
-[^33]: Abrogée par le ch. I de la LF du 30 avril 1997, avec effet au 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
-[^34]: Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
-[^35]: Phrase introduite par le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er avril 2005 (RO 2005 1337; FF 2003 3900).
-[^36]: Phrase abrogée par le ch. I de la LF du 22 mars 2002, avec effet au 1er sept. 2002 (RO 2002 2467; FF 2002 1012 2509).
-[^37]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er sept. 2002 (RO 2002 2467; FF 2002 1012 2509).
-[^38]: Abrogée par le ch. I de la LF du 30 avril 1997, avec effet au 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
-[^39]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er avril 2005 (RO 2005 1337; FF 2003 3900).
-[^40]: Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er sept. 2002 (RO 2002 2467; FF 2002 1012 2509).
-[^41]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er sept. 2002 (RO 2002 2467; FF 2002 1012 2509).
-[^42]: Nouvelle teneur selon l’annexe ch. 10 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^43]: Abrogée par le ch. I de la LF du 30 avril 1997, avec effet au 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
-[^44]: Abrogé par le ch. II 3 de la LF du 22 juin 2007 sur l’État hôte, avec effet au 1er janv. 2008 (RO 2007 6637; FF 2006 7603).
-[^45]: Abrogé par le ch. I de la LF du 30 avril 1997, avec effet au 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
-[^46]: Abrogé par le ch. I de la LF du 30 avril 1997, avec effet au 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
-[^47]: Nouvelle teneur selon l’annexe ch. 17 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^48]: Nouvelle teneur selon l’annexe ch. 17 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^49]: Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
-[^50]: Introduit par le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
-[^51]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
-[^52]: RS 210
+[^1]: RS 101
+[^2]: Nouvelle teneur selon l’annexe ch. 1 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de l’Ac. entre la Suisse et le Royaume-Uni relatif aux droits des citoyens à la suite du retrait du Royaume-Uni de l’UE et de la fin de l’applicabilité de l’accord sur la libre circulation des personnes, en vigueur depuis le 1er mars 2021 (RO 2021 85; FF 2020 989).
+[^3]: FF 1981 III 553
+[^4]: Introduit par le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
+[^5]: Introduit par le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
+[^6]: Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
+[^7]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^8]: Introduite par l’annexe ch. 1 de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^9]: Abrogée par le ch. I de la LF du 30 avril 1997, avec effet au 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
+[^10]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er avril 2005 (RO 2005 1337; FF 2003 3900).
+[^11]: Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
+[^12]: Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
+[^13]: Nouvelle teneur selon l’annexe ch. 1 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de l’Ac. entre la Suisse et le Royaume-Uni relatif aux droits des citoyens à la suite du retrait du Royaume-Uni de l’UE et de la fin de l’applicabilité de l’accord sur la libre circulation des personnes, en vigueur depuis le 1er mars 2021 (RO 2021 85; FF 2020 989). Voir aussi la disp. fin. de cette mod. à la fin du texte.
+[^14]: RS 0.142.113.672
+[^15]: Introduite par le ch. I 2 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la Suisse et, d’autre part, la CE et ses États membres sur la libre circulation des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701; FF 1999 5440).
+[^16]: Nouvelle teneur selon le ch. I 2 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la Suisse et, d’autre part, la CE et ses États membres sur la libre circulation des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701; FF 1999 5440).
+[^17]: Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC; RO 1974 1051].
+[^18]: Abrogé par le ch. I de la LF du 30 avril 1997, avec effet au 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
+[^19]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er avril 2005 (RO 2005 1337; FF 2003 3900).
+[^20]: Introduit par l’annexe ch. 1 de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^21]: Introduit par l’annexe ch. 1 de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^22]: Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
+[^23]: Nouvelle teneur selon l’annexe ch. 10 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^24]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er avril 2005 (RO 2005 1337; FF 2003 3900).
+[^25]: Nouvelle teneur selon le ch. II 3 de la LF du 22 juin 2007 sur l’État hôte, en vigueur depuis le 1er janv. 2008 (RO 2007 6637; FF 2006 7603).
+[^26]: Introduite par le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
+[^27]: Introduite par le ch. I 2 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la Suisse et, d’autre part, la CE et ses États membres sur la libre circulation des personnes (RO 2002 701; FF 1999 5440). Nouvelle teneur selon l’annexe ch. 1 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de l’Ac. entre la Suisse et le Royaume-Uni relatif aux droits des citoyens à la suite du retrait du Royaume-Uni de l’UE et de la fin de l’applicabilité de l’accord sur la libre circulation des personnes, en vigueur depuis le 1er mars 2021 (RO 2021 85; FF 2020 989).
+[^28]: RS 0.142.113.672
+[^29]: Introduit par le ch. II 3 de la LF du 22 juin 2007 sur l’État hôte, en vigueur depuis le 1er janv. 2008 (RO 2007 6637; FF 2006 7603).
+[^30]: RS 192.12
+[^31]: Abrogée par le ch. I de la LF du 30 avril 1997, avec effet au 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
+[^32]: Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
+[^33]: Phrase introduite par le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er avril 2005 (RO 2005 1337; FF 2003 3900).
+[^34]: Phrase abrogée par le ch. I de la LF du 22 mars 2002, avec effet au 1er sept. 2002 (RO 2002 2467; FF 2002 1012 2509).
+[^35]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er sept. 2002 (RO 2002 2467; FF 2002 1012 2509).
+[^36]: Abrogée par le ch. I de la LF du 30 avril 1997, avec effet au 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
+[^37]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er avril 2005 (RO 2005 1337; FF 2003 3900).
+[^38]: Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er sept. 2002 (RO 2002 2467; FF 2002 1012 2509).
+[^39]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er sept. 2002 (RO 2002 2467; FF 2002 1012 2509).
+[^40]: Nouvelle teneur selon l’annexe ch. 10 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^41]: Abrogée par le ch. I de la LF du 30 avril 1997, avec effet au 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
+[^42]: Abrogé par le ch. II 3 de la LF du 22 juin 2007 sur l’État hôte, avec effet au 1er janv. 2008 (RO 2007 6637; FF 2006 7603).
+[^43]: Abrogé par le ch. I de la LF du 30 avril 1997, avec effet au 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
+[^44]: Abrogé par le ch. I de la LF du 30 avril 1997, avec effet au 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
+[^45]: Nouvelle teneur selon l’annexe ch. 17 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^46]: Nouvelle teneur selon l’annexe ch. 17 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^47]: Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
+[^48]: Introduit par le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
+[^49]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
+[^50]: RS 210
+[^51]: Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^52]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
 [^53]: Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 [^54]: Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^55]: Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^56]: Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^57]: Nouvelle teneur selon l’art. 333 du CP, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^58]: RS 311.0
-[^59]: RS 311.0
-[^60]: Nouvelle teneur selon l’art. 334 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459); FF 1999 1787
-[^61]: RS 313.0
-[^62]: Abrogé par le ch. II 6 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^63]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er avril 2005 (RO 2005 1337; FF 2003 3900).
-[^64]: [RO 1961 209, 1965 1252, 1970 1195, 1974 83, 1977 1689 ch. II, 1982 1914]
-[^65]: La mod. peut être consultée au RO 1984 1148.
-[^66]: [RO 1972 1074. RO 1974 94 art. 26] [RO 1974 109, 1975 1303, 1976 607. RO 1976 2389 art. 5 al. 3] [RO 1976 2389, 1979 806, 1980 1875, 1981 2070, 1982 2235, 1983 1614]
-[^67]: L’initiative a été rejetée le 20 mai 1984 (FF 1984 II 1019).
-[^68]: RO 1997 2086; FF 1997 II 1115
-[^69]: RO 2002 701; FF 1999 5440
-[^70]: RO 1997 2086
-[^71]: RO 2002 685; FF 2001 4729
-[^72]: RO 2021 85; FF 2020 989
-[^73]: RO 1997 2086
+[^55]: Nouvelle teneur selon l’art. 333 du CP, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^56]: RS 311.0
+[^57]: RS 311.0
+[^58]: Nouvelle teneur selon l’art. 334 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459); FF 1999 1787
+[^59]: RS 313.0
+[^60]: Abrogé par le ch. II 6 de l’annexe 1 au code de procédure pénale du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^61]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er avril 2005 (RO 2005 1337; FF 2003 3900).
+[^62]: [RO 1961 209, 1965 1252, 1970 1195, 1974 83, 1977 1689 ch. II, 1982 1914]
+[^63]: La mod. peut être consultée au RO 1984 1148.
+[^64]: [RO 1972 1074. RO 1974 94 art. 26] [RO 1974 109, 1975 1303, 1976 607. RO 1976 2389 art. 5 al. 3] [RO 1976 2389, 1979 806, 1980 1875, 1981 2070, 1982 2235, 1983 1614]
+[^65]: L’initiative a été rejetée le 20 mai 1984 (FF 1984 II 1019).
+[^66]: RO 1997 2086; FF 1997 II 1115
+[^67]: RO 2002 701; FF 1999 5440
+[^68]: RO 1997 2086
+[^69]: RO 2002 685; FF 2001 4729
+[^70]: RO 2021 85; FF 2020 989
+[^71]: RO 1997 2086
