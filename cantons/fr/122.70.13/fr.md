@@ -1,654 +1,333 @@
 ---
 jurisdiction: "FR"
 number: "122.70.13"
-title: "Verordnung über die Weiterbildung des Staatspersonals"
+title: "Verordnung über die Aus- und Weiterbildung des Staatspersonals"
 lang: "fr"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/220549/fr"
+version: "2023-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.70.13/versions/8293/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6518"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.70.13
-Ordonnance relative à la formation continue du personnel
-de l'Etat
-du 30.05.2012 (version entrée en vigueur le 01.06.2015)
+
+Ordonnance sur la formation du personnel de l'Etat
+
+(ODF)
+
+du 26.06.2023 (version entrée en vigueur le 01.07.2023)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu les articles 20, 73, 118 al. 2 et 121 de la loi du 17 octobre 2001 sur le personnel de l'Etat (LPers);
+
+Vu les articles 8 al. 1 let. a et 20 al. 1 de la loi du 17 octobre 2001 sur le personnel de l'Etat (LPers);
+
 Sur la proposition de la Direction des finances,
 
 Arrête:
-1
-
-Dispositions générales
-
-Art. 1
-But
-1
-La présente ordonnance règle l'organisation, les processus principaux et le
-financement des mesures nécessaires à la mise en œuvre des concepts de formation continue du personnel, arrêtés par le Conseil d'Etat.
-2
-Elle précise en outre les droits et obligations du personnel en matière de formation continue et fixe les principes permettant:
-a) d'établir des partenariats avec des organismes internes ou externes à
-l'Etat en matière de formation continue;
-b) de proposer des prestations en matière de formation continue à d'autres
-collectivités publiques ou à des institutions subventionnées.
-Art. 2
-Champ d'application
-1
-La présente ordonnance s'applique à la formation continue de l'ensemble du
-personnel de l'Etat soumis à la LPers.
-2
-La formation continue propre à certaines catégories de personnel est régie
-par des dispositions et concepts spécifiques édictés par les Directions et établissements concernés et approuvés par le Conseil d'Etat, conformément à
-l'article 20 al. 2 LPers.
-
-1
-
-122.70.13
-
-Personnel de l'Etat, formation continue – O
-
-La formation continue du personnel de l'hôpital fribourgeois (HFR) et du
-Réseau fribourgeois de soins en santé mentale (RFSM) est régie par des ordonnances et des concepts spécifiques adoptés par les conseils d'administration de ces établissements et soumis au Conseil d'Etat pour approbation.
-3
-
-Art. 3
-Définition
-1
-La formation continue, au sens de la présente ordonnance, couvre l'ensemble des activités favorisant:
-a) la mise à jour permanente des compétences du personnel, nécessaires à
-l'exécution du cahier des charges;
-b) le développement des compétences afin que soient assurées la mobilité
-et l'employabilité du personnel en fonction des besoins de l'Etat-employeur;
-c) l'application conforme par le personnel des principes de la sécurité et de
-la protection de la santé au travail.
-Art. 4
-Concepts
-1
-Le Conseil d'Etat adopte un concept de formation continue du personnel et
-un concept de formation continue des cadres.
-2
-Les concepts fixent les lignes directrices concernant:
-a) la planification des besoins en formation continue en fonction des besoins recensés avec la collaboration des autorités d'engagement et des
-unités administratives;
-b) la couverture des besoins recensés, par des programmes de formation
-continue standardisés ou sur mesure, en fonction des ressources financières et organisationnelles octroyées;
-c) l'évaluation périodique de l'adaptation des programmes de formation
-continue aux besoins recensés et la mesure des résultats obtenus à la
-place de travail;
-d) les processus de collaboration entre les acteurs de la formation continue
-et les règles comptables, notamment en ce qui concerne l'établissement
-du plan financier, du budget et des comptes, la facturation interne et externe des prestations.
-
-2
-
-122.70.13
-
-Personnel de l'Etat, formation continue – O
-
-2
-
-Acteurs de la formation continue
-
-Art. 5
-Collaborateurs et collaboratrices
-1
-Les collaborateurs et collaboratrices sont responsables de la mise à jour régulière et du développement de leurs compétences professionnelles, dans la
-mesure nécessitée par l'exécution de leur cahier des charges.
-2
-A cet effet, ils proposent à leur supérieur-e hiérarchique les formations
-continues adaptées à leurs besoins.
-Art. 6
-Supérieur-e-s hiérarchiques
-1
-Les supérieur-e-s hiérarchiques identifient les besoins de formation continue, notamment sur la base de l'évaluation des prestations de leurs subordonné-e-s et des requêtes formulées par ceux-ci.
-2
-Les besoins en formation continue identifiés et, le cas échéant, les requêtes
-de formation continue des collaborateurs et collaboratrices sont transmis par
-les supérieur-e-s hiérarchiques aux chef-fe-s de service.
-Art. 7
-Autorités d'engagement et chef-fe-s de service
-1
-Les autorités d'engagement et les chef-fe-s de service définissent périodiquement les besoins généraux en formation continue pour le personnel et les
-cadres, en tenant compte des exigences des concepts du Conseil d'Etat, de la
-mission, des résultats obtenus et de l'évolution des prestations de leurs unités
-administratives.
-2
-La communication des besoins est faite à l'organisme de formation déterminé à l'article 8, selon les modalités fixées par les concepts.
-Art. 8
-Organisme de formation
-1
-Le Service du personnel et d'organisation (SPO), spécifiquement son entité
-chargée de la formation continue (SPO-F), est l'organisme de formation chargé de veiller à l'application des mesures préconisées par le Conseil d'Etat
-dans les concepts de formation continue.
-2
-A cet effet, le SPO:
-a) s'enquiert des besoins en formation continue transmis par les autorités
-d'engagement et les enregistre;
-b) planifie, établit, réalise le programme de formation continue répondant
-aux besoins communs en fonction des besoins enregistrés et effectue
-périodiquement un rapport d'évaluation à ce sujet;
-
-3
-
-122.70.13
-
-Personnel de l'Etat, formation continue – O
-
-c)
-d)
-e)
-f)
-g)
-
-h)
-i)
-
-soutient les autorités d'engagement et les chef-fe-s de service dans le
-domaine de la formation continue en général et, s'agissant de la formation spécifique, dans leur secteur d'activité;
-établit le budget général, conformément à l'article 31;
-conclut les contrats nécessaires avec les intervenants externes et les intervenants internes au sens de l'article 14 al. 3;
-conseille, sur requête, le personnel dans le domaine de la formation
-continue;
-conclut les contrats de collaboration, sous forme de contrats de mandat
-conformément à l'article 11, sous réserve de leur soumission à la Direction des finances lorsqu'ils portent sur un montant supérieur à 100'000
-francs;
-décide de l'offre de services à d'autres employeurs, conformément à l'article 12, et en fixe les modalités;
-collabore avec les réseaux intercantonaux en matière de formation
-continue et cherche des synergies dans la constitution de l'offre de formation continue et de la participation aux cours.
-
-Art. 9
-Entités de gestion
-1
-Les entités de gestion au sens de l'article 6 du règlement du 17 décembre
-2002 du personnel de l'Etat ou, à défaut, les responsables de gestion de ressources humaines au sein des Directions et des établissements collaborent
-avec l'organisme de formation.
-Art. 10
-Consultation des partenaires sociaux
-1
-L'organisme de formation consulte régulièrement la Fédération des associations du personnel du service public du canton de Fribourg (FEDE) et l'Association des cadres supérieurs et magistrats, magistrates de l'Etat de Fribourg
-sur l'orientation stratégique de la formation continue du personnel de l'Etat et
-sur les besoins généraux en formation du personnel et des cadres.
-3
-
-Partenariat et offres de prestations
-
-Art. 11
-Contrats de mandat
-1
-Des partenariats avec des centres de formation reconnus ou d'autres instituts
-de formation peuvent être conclus sous la forme de contrats de mandat,
-lorsque les conditions suivantes sont remplies:
-a) les coûts sont entièrement couverts par le budget;
-b) la qualité de la formation est garantie.
-4
-
-122.70.13
-
-Personnel de l'Etat, formation continue – O
-
-Par le contrat de mandat, l'organisme de formation peut charger le ou la
-mandataire de l'exécution des tâches citées à l'article 8 al. 2, à l'exclusion de
-celles qui sont prévues aux lettres a, d, f, g, h et i.
-2
-
-Art. 12
-Offres de prestations
-1
-L'Etat peut proposer des prestations en matière de formation continue à
-d'autres collectivités publiques ou institutions subventionnées, à la condition
-que les coûts pour l'Etat soient entièrement couverts par les employeurs bénéficiaires de ces prestations.
-2
-Le Conseil d'Etat établit la liste des institutions subventionnées qui peuvent
-bénéficier des prestations visées à l'alinéa 1.
-4
-
-Rémunération des formateurs et formatrices
-
-Art. 13
-Formateurs et formatrices externes
-1
-Les formateurs et formatrices externes sont rémunérés selon les prix du
-marché. La législation sur les marchés publics demeure réservée.
-Art. 14
-Formateurs et formatrices internes
-1
-Sont considérés comme formateurs et formatrices internes les collaborateurs
-et collaboratrices de l'Etat qui sont sollicités, par l'organisme de formation ou
-par le ou la mandataire de celui-ci, pour donner une formation continue.
-2
-Les formateurs et formatrices internes qui, avec l'autorisation de leur chef-fe
-de service, donnent une formation en comptant le temps y relatif dans leur
-temps de travail (temps de préparation, temps du cours et temps de correction) sont rémunérés selon le tarif forfaitaire suivant:
-a) 250 francs pour un jour de cours (sept heures et plus);
-b) 125 francs pour un demi-jour de cours (plus de deux heures et moins de
-sept heures);
-c) 80 francs pour une heure mais au plus 125 francs dès deux heures de
-cours.
-3
-Les formateurs et formatrices internes qui ne comptent pas le temps de la
-formation dans leur temps de travail sont rémunérés conformément à l'article
-13. Ils doivent avoir une autorisation de leur chef-fe de service et, lorsqu'ils
-exercent leur activité principale auprès de l'Etat à 100 %, une autorisation de
-l'autorité d'engagement pour l'exercice d'une activité accessoire au sens de
-l'article 67 LPers.
-
-5
-
-122.70.13
-
-Personnel de l'Etat, formation continue – O
-
-La rémunération des formateurs et formatrices internes est soumise aux cotisations aux assurances sociales, à l'exception de celles qui sont afférentes au
-fonds de la garantie de la rémunération et à la Caisse de prévoyance du personnel de l'Etat. L'alinéa 5 est réservé.
-5
-Dans le cas où le collaborateur ou la collaboratrice se considère, pour son
-activité en tant que formateur ou formatrice, comme indépendant ou indépendante, l'avis de la Caisse de compensation est requis.
-4
-
-5 Types de formation
-Art. 15
-Formation continue obligatoire
-1
-Une formation continue peut être imposée par l'autorité d'engagement à des
-catégories de personnel en vue de l'atteinte d'objectifs spécifiques.
-2
-Elle peut également être imposée à un collaborateur ou une collaboratrice en
-fonction de nouvelles compétences professionnelles jugées indispensables
-pour l'exécution conforme de sa fonction à son poste de travail.
-3
-Dans la mesure du possible, la formation continue a lieu pendant l'horaire de
-travail de la personne concernée.
-Art. 16
-Formation continue volontaire – Formation de courte durée
-1
-Constitue une formation continue volontaire de courte durée la formation
-s'étendant au plus sur une durée de trois jours.
-2
-Les collaborateurs et collaboratrices ont droit à trois jours de congé payé par
-an (25,2 heures) pour la participation à des cours figurant dans le programme
-de formation établi par l'organisme de formation. Ils jouissent du libre choix
-des cours qu'ils désirent suivre, dans la mesure des publics cibles désignés
-par le programme de formation pour les cours choisis.
-3
-Les collaborateurs et collaboratrices peuvent présenter à leur chef-fe de service une demande pour une formation de courte durée en dehors du programme de formation, notamment la participation à des colloques ou congrès
-scientifiques. Si la demande correspond à un besoin identifié, les personnes
-concernées bénéficient de trois jours au plus de congé payé qui remplacent
-les jours de congé prévus à l'alinéa 2.
-4
-Pour les personnes engagées à temps partiel, le congé payé auquel elles ont
-droit est calculé au prorata du taux d'activité, mais il est égal au minimum à
-un jour entier (8,4 heures) par an. Le SPO édicte des directives relatives à la
-prise en compte du congé dans le temps de travail.
-
-6
-
-122.70.13
-
-Personnel de l'Etat, formation continue – O
-
-Jusqu'à trois jours de congé payé par année peuvent être utilisés pour une
-formation continue volontaire de longue durée selon l'article 17; à cet effet,
-sur la base d'une planification approuvée par l'autorité d'engagement, ces
-jours de congé peuvent être cumulés sur une période de trois ans. Les jours
-de congé non pris après trois ans sont supprimés sans compensation.
-6
-En cas de formation continue obligatoire selon l'article 15, prévue dans le
-cadre du programme de formation et s'étendant sur une durée égale ou supérieure à cinq jours par an, les collaborateurs et collaboratrices n'ont plus droit
-à des jours supplémentaires de congé payé pour leur formation volontaire,
-l'article 17 demeurant réservé. Leur droit est réduit à un jour lorsque cette formation obligatoire s'étend sur quatre jours et à deux jours lorsqu'elle s'étend
-sur trois jours.
-7
-Les collaborateurs et collaboratrices engagés par contrat de durée déterminée inférieure à une année n'ont pas droit à des jours de congé pour la formation continue volontaire, sauf décision expresse et exceptionnelle de l'autorité
-d'engagement.
-5
-
-Art. 17
-Formation continue volontaire – Formation de longue durée
-1
-Les collaborateurs et collaboratrices peuvent solliciter auprès de leur chef-fe
-de service, ou se voir proposer par cette personne, une formation de plus
-longue durée que celle qui est prévue à l'article 16.
-2
-Si la formation continue présente un intérêt pour l'Etat, celui-ci participe à la
-prise en charge de la formation, conformément à l'article 24. Dans tous les
-cas, les jours de congé octroyés pour cette formation sont calculés au prorata
-du taux d'activité.
-Art. 18
-Formation continue dans la langue partenaire
-1
-L'Etat offre au personnel des possibilités de parfaire ses compétences en
-matière linguistique dans les langues officielles (français et allemand). L'organisme de formation est disponible pour orienter et proposer des solutions
-pour le suivi de formations dans les langues partenaires.
-2
-Le temps consacré à cette formation continue compte comme temps de travail, jusqu'à concurrence de trois jours par année. Il est imputé sur le droit au
-congé prévu à l'article 16. Au-delà de trois jours, il ne compte pas comme
-temps de travail.
-
-7
-
-122.70.13
-
-Personnel de l'Etat, formation continue – O
-
-6
-
-Procédure
-
-Art. 19
-Compétence de décision
-1
-La compétence d'autoriser le suivi d'une formation continue ainsi que de décider de l'octroi des congés et de la prise en charge des coûts de formation
-continue (art. 22) appartient:
-a) aux chef-fe-s de service pour l'octroi de congés payés jusqu'à cinq jours
-par année civile et pour l'octroi de congés non payés, avec le préavis de
-l'entité de gestion, jusqu'à vingt jours par année civile;
-b) aux autorités d'engagement, sur la proposition des chef-fe-s de service
-et sur le préavis de l'entité de gestion, pour les durées supérieures à cinq
-jours de congé payé par année civile, pour les durées supérieures à vingt
-jours de congé non payé, pour la formation à l'étranger et, dans tous les
-cas, pour la formation dont les coûts à la charge de l'Etat dépassent
-3000 francs pour la mesure de formation complète.
-2
-L'organisme de formation préavise les demandes de prise en charge des
-coûts de formation relevant de la compétence de l'autorité d'engagement.
-Art. 20
-Inscription
-1
-Avant d'obliger ou d'autoriser un collaborateur ou une collaboratrice à
-suivre une formation continue, l'autorité compétente peut solliciter conseil ou
-assistance auprès de l'organisme de formation.
-2
-Lorsque la formation continue est organisée par l'intermédiaire de l'organisme de formation, le collaborateur ou la collaboratrice s'inscrit selon les
-modalités prévues par cet organisme.
-3
-Lors de l'inscription au cours, le ou la chef-fe de service ou, le cas échéant,
-l'autorité d'engagement atteste du caractère obligatoire ou non obligatoire de
-la formation envisagée.
-4
-Toutes les décisions relatives à la formation sont transmises à l'organisme
-de formation, y compris lorsque celui-ci n'est pas requis pour l'organisation
-de ladite formation.
-Art. 21
-Validation du suivi
-1
-Le collaborateur ou la collaboratrice fournit à son ou sa chef-fe de service
-une attestation du suivi de la formation continue et, le cas échéant, des résultats d'examens obtenus et/ou des niveaux de compétences atteints. Ces données peuvent être saisies par voie informatique et font partie du dossier du
-collaborateur ou de la collaboratrice.
-
-8
-
-122.70.13
-
-Personnel de l'Etat, formation continue – O
-
-7
-7.1
-
-Règles financières
-Prise en charge des coûts
-
-Art. 22
-Coûts de la formation continue
-1
-Sont considérés comme coûts de la formation continue:
-a) les coûts salariaux correspondant au temps consacré à la formation, jusqu'à concurrence de la totalité des heures de cours, séminaires ou ateliers, ainsi qu'aux examens;
-b) les frais de formation, soit les frais d'inscription, les frais d'écolage ou
-d'honoraires, les frais de transport et de subsistance ainsi que les frais
-de matériel et de fournitures appropriés (ci-après: frais de formation).
-Art. 23
-Prise en charge totale par l'Etat-employeur
-1
-Sont pris en charge par l'Etat-employeur les coûts de formation afférents:
-a) à la formation obligatoire (art. 15);
-b) à la formation volontaire de courte durée accomplie dans le cadre du
-programme de formation (art. 16 al. 1), sous réserve des éventuels frais
-de transport et de subsistance ainsi que des frais d'achat de livres et de
-matériel, qui restent à la charge du collaborateur ou de la collaboratrice;
-c) à la formation dans la langue partenaire au sens de l'article 18, jusqu'à
-concurrence de trois jours de congé payé et de 3000 francs de frais de
-formation.
-2
-L'article 24 al. 2 let. d in fine demeure réservé.
-Art. 24
-Prise en charge partagée
-1
-Les coûts de la formation continue volontaire de longue durée (art. 17), de
-la formation continue de courte durée accomplie en dehors du programme de
-formation (art. 16 al. 3) et de la formation dans la langue partenaire au-delà
-de ce que prévoit l'article 18 font l'objet d'une prise en charge partagée et proportionnelle au taux d'activité du collaborateur ou de la collaboratrice concerné-e.
-2
-La part des coûts de la formation continue prise en charge par l'Etat est déterminée selon les règles suivantes, l'octroi de jours de congé payé selon les
-articles 16 et 18 restant réservé:
-a) si la formation continue correspond à un intérêt personnel de l'employée: pas de participation de l'Etat;
-b)
-
-si la formation continue correspond à un intérêt prépondérant de l'employé-e: participation de l'Etat-employeur à raison de 25 %;
-9
-
-122.70.13
-
-Personnel de l'Etat, formation continue – O
-
-c)
-
-si la formation continue correspond à un intérêt partagé entre employeur et employé-e: participation de l'Etat-employeur à raison de
-50 %;
-d) si la formation continue correspond à un intérêt prépondérant de l'employeur: participation de l'Etat-employeur à raison de 75 %. Toutefois,
-lorsque la formation s'inscrit dans le cadre d'un plan de relève, de mesures de prévention en matière de santé et sécurité au travail ou en fonction de l'évolution planifiée de l'unité administrative concernée, la participation de l'Etat-employeur peut s'étendre jusqu'à 100 %.
-3
-Dans tous les cas, les mesures de formation et de formation continue prévues pour des personnes qui ne sont pas titulaires de la formation minimale
-exigée, ou qui ne possèdent pas, en sus de cette formation, les connaissances
-exigées lors de l'engagement, ne peuvent être financées par l'Etat.
-Art. 25
-Inscription sur le certificat de salaire
-1
-Le montant des coûts de la formation continue pris en charge par l'employeur font l'objet d'une déclaration dans le certificat de salaire, conformément aux directives de la Conférence suisse des impôts.
-Art. 26
-Obligation de remboursement – Principe
-1
-Sous réserve de l'article 27, le collaborateur ou la collaboratrice est tenu-e
-de rembourser tout ou partie des coûts liés à sa formation continue dans les
-cas suivants:
-a) démission avant l'expiration du temps de redevance prévu à l'article 30;
-b) interruption avant terme de la formation continue, sans motifs justifiés;
-c) renvoi pour de justes motifs au sens de l'article 44 LPers avant l'expiration du temps de redevance;
-d) échec aux examens à la suite d'une faute grave.
-2
-En fonction de la part des coûts de la formation continue prise en charge par
-l'Etat, l'obligation de remboursement se détermine comme il suit:
-a) en cas de formation volontaire (art. 24): remboursement de la totalité
-des coûts pris en charge par l'Etat;
-b) en cas de formation obligatoire (art. 23 al. 1 let. a): remboursement jusqu'à concurrence de 10 % du montant pris en charge par l'Etat, mais au
-maximum 3000 francs.
-
-10
-
-122.70.13
-
-Personnel de l'Etat, formation continue – O
-
-Art. 27
-Obligation de remboursement – Exceptions
-1
-Ne sont pas soumises à l'obligation de remboursement:
-a) la formation de courte durée lorsqu'elle est effectuée sur la base du programme de formation (art. 16 al. 1);
-b) la participation à des colloques scientifiques ou à des congrès lorsque le
-nombre de jours de congé octroyés ne dépasse pas trois jours par année;
-c) la formation volontaire dont les coûts pris en charge par l'Etat sont inférieurs à 500 francs;
-d) la formation obligatoire dont les coûts pris en charge par l'Etat sont inférieurs à 5000 francs;
-e) la formation obligatoire collective.
-2
-Dans tous les cas, les jours de congé octroyés en vertu des articles 16 ou 18
-ne font pas l'objet d'un remboursement.
-7.2
-
-Convention de formation
-
-Art. 28
-Contenu
-1
-Une convention de formation est nécessaire dans le cas où le collaborateur
-ou la collaboratrice doit rembourser en totalité ou partiellement les coûts de
-formation.
-2
-La convention de formation règle:
-a) le descriptif de la formation continue et la durée de celle-ci;
-b) le montant total des coûts de la formation continue;
-c) le montant des coûts de la formation continue pris en charge selon l'article 24 al. 2;
-d) le temps de redevance selon l'article 30;
-e) l'obligation de remboursement selon l'article 26.
-Art. 29
-Procédure
-1
-Le ou la chef-fe de service concerné-e soumet à l'autorité d'engagement un
-dossier de demande de prise en charge des coûts de la formation continue,
-comprenant notamment le projet de convention et le préavis de l'organisme
-de formation, sous réserve des compétences des entités de gestion. La
-convention est signée par l'autorité d'engagement.
-2
-Le collaborateur ou la collaboratrice signe la convention. A défaut, la participation de l'Etat au financement de la formation continue est refusée.
-
-11
-
-122.70.13
-
-Personnel de l'Etat, formation continue – O
-
-Une copie de la convention est remise à l'organisme de formation et au
-centre de gestion de la paie pour suite à donner.
-4
-Le SPO édicte des directives concernant les conventions de formation et
-fournit les modèles y relatifs.
-3
-
-Art. 30
-Temps de redevance
-1
-Le temps de redevance est la période pendant laquelle le collaborateur ou la
-collaboratrice s'engage, dans le cadre de la convention de formation, à poursuivre son activité professionnelle au sein de l'Etat dès la fin de sa formation
-continue. Le temps de redevance se situe entre un et cinq ans au plus, en
-fonction du coût et de l'étendue de la participation de l'Etat aux coûts de la
-formation continue.
-2
-Le temps de redevance est fixé en fonction du montant à rembourser, selon
-l'échelle suivante:
-a) de 500 à 3000 francs:
-1 an
-b) de 3001 à 7000 francs:
-2 ans
-c) de 7001 à 10'500 francs:
-3 ans
-d) de 10'501 à 14'000 francs:
-4 ans
-e) dès 14'001 francs:
-5 ans
-3
-Dans le cadre fixé à l'alinéa 2, le montant à rembourser est régulièrement
-dégressif en fonction du nombre de mois d'activité accomplis depuis la fin de
-la formation continue. En cas de modification du taux d'activité à l'issue de la
-formation, le montant à rembourser est adapté proportionnellement.
-7.3 Budget
-Art. 31
-1
-Le budget relatif à la formation continue dispensée par l'intermédiaire de
-l'organisme de formation est centralisé au SPO. Toutefois, en fonction du développement des programmes de formation continue prévus à l'article 8 al. 2
-let. b et c, ce budget, sur le préavis de l'organisme de formation, pourra être
-inscrit au sein des unités administratives respectives.
-2
-Lorsque le budget inscrit au sein des unités administratives ne suffit pas à
-couvrir les coûts de la formation continue sur mesure pour laquelle les prestations de l'organisme de formation ont été sollicitées, le budget centralisé au
-SPO peut servir à financer tout ou partie de ces formations dans la mesure du
-disponible.
-
-12
-
-122.70.13
-
-Personnel de l'Etat, formation continue – O
-
-Les budgets relatifs à la formation continue effectuée sans l'intermédiaire de
-l'organisme de formation ou selon un programme spécifique sont inscrits
-dans les unités administratives respectives concernées et communiqués à l'organisme de formation.
-4
-Dans le cadre de la procédure budgétaire, l'organisme de formation peut être
-requis par la Direction des finances pour donner son préavis, procéder à des
-contrôles et effectuer la consolidation globale du budget de la formation
-continue du personnel de l'Etat.
-3
-
-8
-
-Dispositions finales
-
-Art. 32
-Modifications et abrogations
-1
-Le règlement du 17 décembre 2002 du personnel de l'Etat (RPers) est modifié comme il suit:
-...
-2
-Les articles 135 à 142 du règlement du 10 juillet 1985 du personnel de
-l'Etat, figurant en annexe au règlement actuellement en vigueur, sont abrogés.
-Art. 33
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er janvier 2013.
-
-13
-
-122.70.13
-
-Personnel de l'Etat, formation continue – O
-Tableau des modifications – Par date d'adoption
-Adoption
-
-Elément touché
-
-30.05.2012
-10.07.2015
-
-Acte
-Art. 10
-
-Type de
-modification
-acte de base
-modifié
-
-Entrée en
-vigueur
-01.01.2013
-01.06.2015
-
-Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.01.2013
-01.06.2015
-
-Source (ROF depuis 2002)
-
-2012_047
-2015_076
-
-Tableau des modifications – Par article
-Elément touché
-Acte
-Art. 10
-
-Type de
-modification
-acte de base
-modifié
-
-Adoption
-30.05.2012
-10.07.2015
-
-14
-
-2012_047
-2015_076
+
+# 1 Dispositions générales
+
+###### Art. 1 But
+
+<sup>1</sup> La présente ordonnance règle l'organisation et le financement de la formation nécessaire au développement des compétences.
+
+<sup>2</sup> Elle précise en outre les droits et obligations des collaborateurs et des collaboratrices en matière de formation et fixe les principes d'application.
+
+###### Art. 2 Champ d'application
+
+<sup>1</sup> La présente ordonnance s'applique à l'ensemble du personnel de l'Etat de Fribourg soumis à la LPers[^1], sous réserve de dispositions réglementaires spécifiques applicables à certaines catégories de personnel. Ces dernières ne peuvent toutefois pas être plus restrictives à l'égard du personnel que la présente ordonnance. Elles sont soumises à l'approbation du Conseil d'Etat sur préavis du Service du personnel et d'organisation.
+
+<sup>2</sup> La présente ordonnance s'applique aux collaborateurs et collaboratrices sous contrat à durée indéterminée ou à durée déterminée d'un an ou plus, quel que soit leur taux d'activité. Elle ne s'applique pas aux collaborateurs et collaboratrices sous contrat à durée déterminée de moins d'un an, sauf exception liée à un impératif de l'unité administrative.
+
+###### Art. 3 Principe de base
+
+<sup>1</sup> L'Etat-employeur (ci-après: employeur) soutient son personnel afin de maintenir et de développer les compétences requises pour le bon fonctionnement de l'Etat et met à cet effet les moyens nécessaires à disposition.
+
+###### Art. 4 Définition
+
+<sup>1</sup> La formation, au sens de la présente ordonnance, couvre l'ensemble des activités favorisant:
+
+- a) l'acquisition et le développement des compétences nécessaires à l'exécution du cahier des charges;
+- b) le développement et la mise à jour des compétences afin que soit assurée la mobilité professionnelle des collaborateurs et des collaboratrices en fonction des besoins de l'employeur.
+
+<sup>2</sup> La formation comprend tout type de perfectionnement formel ou non formel qui amène à développer ou acquérir une compétence.
+
+# 2 Parties prenantes et compétences
+
+###### Art. 5 Collaborateurs et collaboratrices
+
+<sup>1</sup> Les collaborateurs et collaboratrices sont responsables de la mise à jour régulière et du développement des compétences contribuant à la bonne exécution de leur cahier des charges et à leur mobilité professionnelle.
+
+<sup>2</sup> Ils soumettent à leur supérieur‑e hiérarchique leurs besoins et souhaits en termes de développement des compétences.
+
+###### Art. 6 Supérieur‑e‑s hiérarchiques
+
+<sup>1</sup> Les supérieur‑e‑s hiérarchiques identifient les besoins de formation avec leurs collaborateurs et collaboratrices lors des entretiens de fixation des objectifs, de développement et d'évaluation (ODE), sur la base des besoins identifiés au sein de l'unité administrative.
+
+###### Art. 7 Responsables d'unités administratives
+
+<sup>1</sup> Les responsables des unités administratives analysent les besoins de leur unité administrative et identifient les compétences à développer.
+
+<sup>2</sup> A ce titre, ils soutiennent les demandes de formation de leurs collaborateurs et collaboratrices.
+
+<sup>3</sup> Ils veillent à ce que la comptabilisation des frais de formation soit conforme aux dispositions en vigueur.
+
+<sup>4</sup> Sur la base d'indicateurs fixés par le Service du personnel et d'organisation, ils mettent à disposition de ce dernier les données relatives aux formations suivies par leurs collaborateurs et collaboratrices.
+
+###### Art. 8 Entités de gestion
+
+<sup>1</sup> Les entités de gestion au sens de l'article 6 du règlement du 17 décembre 2002 du personnel de l'Etat[^2] ou, à défaut, les responsables des ressources humaines au sein des Directions et des établissements, soutiennent et conseillent les unités administratives qui relèvent de leur compétence et veillent à la bonne application de la présente ordonnance.
+
+<sup>2</sup> Elles sont compétentes pour l'établissement de préavis quant à la prise en charge financière de formations par l'employeur.
+
+###### Art. 9 Autorités d'engagement
+
+<sup>1</sup> Les autorités d'engagement définissent périodiquement les besoins généraux en formation pour les collaborateurs et les collaboratrices, en tenant compte des exigences des concepts du Conseil d'Etat, de la mission, des résultats obtenus et de l'évolution des prestations de leurs unités administratives.
+
+<sup>2</sup> Elles sont compétentes pour soutenir une demande de formation d'un ou d'une responsable d'unité administrative.
+
+<sup>3</sup> Elles sont compétentes pour signer toute convention de formation, sur la base du préavis de l'entité de gestion.
+
+###### Art. 10 Service du personnel et d'organisation
+
+<sup>1</sup> Le Service du personnel et d'organisation (ci-après: SPO) soutient les services dans l'établissement des objectifs de formation et les conseille pour toute thématique relative à la formation.
+
+<sup>2</sup> Il propose des formations pour le développement des compétences transversales et ainsi assure la planification, la coordination, l'organisation, la réalisation et le suivi de ces prestations.
+
+<sup>3</sup> Il forme les spécialistes RH qui sont amenés à se prononcer sur des prises en charge de formation, notamment les entités de gestion, et met à disposition des guides pratiques.
+
+<sup>4</sup> Il assure un monitoring général relatif au développement des compétences et établit des statistiques ayant trait aux formations prises en charge par l'Etat, sur la base des informations mises à disposition par les responsables des unités administratives.
+
+<sup>5</sup> Il veille à l'égalité de traitement et, à ce titre, est l'autorité compétente pour préaviser certains types de formation (art. 24).
+
+# 3 Offres et types de formation
+
+## 3.1 Offres de formation
+
+###### Art. 11 Offre interne
+
+<sup>1</sup> Est considéré comme offre interne l'ensemble des formations organisées par l'employeur.
+
+<sup>2</sup> Le SPO propose une offre de formations pour les collaborateurs et les collaboratrices de l'Etat. Les besoins de formation des unités administratives et du personnel sont pris en considération.
+
+<sup>3</sup> Afin d'assurer le développement de compétences spécifiques de son personnel et de son organisation, une unité administrative peut mettre en place des formations internes spécifiques.
+
+###### Art. 12 Offre externe
+
+<sup>1</sup> Est considéré comme offre externe l'ensemble des formations organisées par des entreprises privées et des institutions publiques (hors employeur).
+
+## 3.2 Types de formation
+
+###### Art. 13 Formation prescrite par l'employeur
+
+<sup>1</sup> Est considérée comme prescrite toute formation exigée explicitement par l'employeur alors que le collaborateur ou la collaboratrice est déjà en fonction.
+
+###### Art. 14 Formation nécessaire à l'exercice d'une profession
+
+<sup>1</sup> Est considérée comme nécessaire à l'exercice d'une profession toute formation rendue obligatoire par la législation y relative ou par des organisations professionnelles reconnues pour l'exercice de la profession. Le collaborateur ou la collaboratrice ne dispose pas de la formation exigée avant son entrée en fonction.
+
+###### Art. 15 Formation d'intérêt partagé
+
+<sup>1</sup> Est considérée comme étant d'intérêt partagé toute formation qui profite à la fois au collaborateur ou à la collaboratrice et à l'employeur.
+
+###### Art. 16 Formation d'intérêt exclusif pour le collaborateur ou la collaboratrice
+
+<sup>1</sup> Est considérée comme étant d'intérêt exclusif toute formation qui ne sert que les intérêts du collaborateur ou de la collaboratrice.
+
+## 3.3 Formation des langues partenaires
+
+###### Art. 17 Langues partenaires
+
+<sup>1</sup> Chaque unité administrative s'assure que ses collaborateurs et collaboratrices disposent des compétences orales et écrites dans la langue partenaire nécessaires à l'exercice de leur fonction.
+
+<sup>2</sup> Est considéré comme formation des langues partenaires le maintien de compétences existantes ou le développement de compétences attendues dans une langue.
+
+<sup>3</sup> Sont considérés comme langues partenaires le français et l'allemand.
+
+<sup>4</sup> Les modalités de la présente ordonnance s'appliquent à la formation des langues partenaires.
+
+<sup>5</sup> Un soutien particulier aux langues partenaires fait l'objet d'un concept du Conseil d'Etat.
+
+# 4 Financement
+
+## 4.1 Budget
+
+###### Art. 18 Budget
+
+<sup>1</sup> Le SPO dispose d'un budget spécifique lui permettant de mettre en œuvre différentes mesures de développement des compétences, notamment l'offre de formation interne transversale.
+
+<sup>2</sup> Les unités administratives ont leur propre budget pour leurs formations internes spécifiques ou externes.
+
+## 4.2 Prise en charge
+
+###### Art. 19 Coûts de formation
+
+<sup>1</sup> Sont considérés comme coûts de formation:
+
+- a) les charges salariales correspondant au temps consacré à la formation, jusqu'à concurrence de la totalité des heures de cours, séminaires ou ateliers, ainsi qu'aux examens;
+- b) les frais de formation directs, soit les frais d'inscription, les frais d'écolage ou d'honoraires, ainsi que les frais de matériel et de fournitures appropriés;
+- c) les frais de formation indirects, soit les frais de transport et de subsistance.
+
+<sup>2</sup> Le calcul des frais de transport et de subsistance est réglé par les directives relatives aux déplacements de service.
+
+###### Art. 20 Congé formation
+
+<sup>1</sup> En sus des formations prescrites, le collaborateur ou la collaboratrice a droit, indépendamment de son taux d'activité, à trois jours de congé formation par an (25,2 heures), pour suivre une formation interne ou externe (aux conditions de l'art. 4).
+
+<sup>2</sup> En complément aux jours de congé conformément à l'alinéa 1, le collaborateur ou la collaboratrice a droit à deux jours de congé formation par an (16,8 heures), pour la formation des langues partenaires.
+
+<sup>3</sup> Les congés conformément aux alinéas 1 et 2 peuvent être intégrés, le cas échéant, dans la convention de formation et ne sont pas soumis à remboursement.
+
+<sup>4</sup> Le droit au congé formation peut être cumulé sur trois ans au maximum.
+
+<sup>5</sup> Dans le cadre d'une formation interne ou externe, les journées de formation ou de présence aux examens prises en charge par l'employeur sont enregistrées dans le système de gestion du temps conformément aux dispositions du règlement sur le temps de travail de l'administration cantonale.
+
+<sup>6</sup> Dans le cadre de l'offre de formation interne proposée par le SPO (art. 11 al. 2), la participation à un jour de formation est comptabilisée 8h24 et une demi-journée 4h12. Pour toute autre formation, les heures sont comptabilisées de manière effective.
+
+###### Art. 21 Prise en charge des coûts de formation interne
+
+<sup>1</sup> Le SPO prend en charge les frais de formation directs relatifs à la réalisation de l'offre de formation interne transversale.
+
+<sup>2</sup> Les unités administratives prennent en charge les autres coûts de formation.
+
+<sup>3</sup> Le calcul des frais de transport et de subsistance est réglé par les directives relatives aux déplacements de service.
+
+###### Art. 22 Prise en charge des coûts de formation externe
+
+<sup>1</sup> Les coûts des formations prescrites (art. 13) et nécessaires à l'exercice d'une profession (art. 14) sont intégralement pris en charge par l'unité administrative concernée.
+
+<sup>2</sup> Les coûts des formations d'intérêt partagé (art. 15) sont pris en charge par l'unité administrative concernée à hauteur de 25, 50, 75, voire 100 pour cent.
+
+<sup>3</sup> Les coûts des formations d'intérêt exclusif pour le collaborateur ou la collaboratrice sont intégralement pris en charge par le collaborateur ou la collaboratrice. L'employeur ne prend en charge aucun frais relatif à la formation, ni frais de déplacement, ni jours de formation accordés sur le temps de travail.
+
+<sup>4</sup> L'employeur ne prend pas en charge les coûts découlant de la répétition d'une formation, que ce soient les charges salariales, les frais de formation directs ou indirects.
+
+<sup>5</sup> Si les examens doivent être répétés, l'autorité d'engagement décide de la prise en charge totale ou partielle de ces coûts.
+
+###### Art. 23 Prise en charge financière des cours préparatoires aux examens fédéraux
+
+<sup>1</sup> Les cours préparatoires à un examen professionnel fédéral (brevets fédéraux) ou à un examen professionnel fédéral supérieur (diplôme fédéral, maîtrise) peuvent donner lieu à une contribution de la Confédération qui correspond à 50 % des frais de cours pris en considération. Le cas échéant, seuls les frais restants peuvent être pris en charge par l'Etat selon les modalités de la présente ordonnance.
+
+## 4.3 Préavis
+
+###### Art. 24 Préavis
+
+<sup>1</sup> Un préavis de l'entité de gestion concernée est requis pour la prise en charge de formations dont les coûts dépassent 5000 francs.
+
+<sup>2</sup> Le préavis du SPO est requis pour la prise en charge des formations selon l'article 27 al. 2. Le SPO peut déléguer sa compétence à l'entité de gestion concernée pour des préavis futurs qui concernent la même formation et la même profession.
+
+<sup>3</sup> Pour les formations prescrites (art. 13) et nécessaires à l'exercice de la fonction (art. 14), le SPO préavise le type de formation identifié. Sur la base du préavis général du SPO, les entités de gestion préavisent les demandes individuelles de formation.
+
+# 5 Obligation de remboursement
+
+###### Art. 25 Principes
+
+<sup>1</sup> Les formations prescrites par l'employeur ne sont pas soumises à remboursement
+
+<sup>2</sup> Pour les autres types de formations, les coûts effectifs pris en charge par l'employeur sont remboursés aux conditions définies dans la présente section.
+
+###### Art. 26 Temps de redevance – Définition
+
+<sup>1</sup> Le temps de redevance est la période pendant laquelle le collaborateur ou la collaboratrice s'engage, dans le cadre de la convention de formation, à poursuivre son activité professionnelle au sein de l'Etat dès la fin de sa formation.
+
+<sup>2</sup> La fin de la formation est déterminée par la date de fin de la procédure de qualification (examen ou travail écrit) ou du dernier jour de formation s'il n'y a pas de procédure de qualification.
+
+###### Art. 27 Temps de redevance – Paliers
+
+<sup>1</sup> Le temps de redevance est défini selon les paliers suivants, sur la base du coût total pris en charge par l'employeur:
+
+| Coûts de formation totaux pris en charge par l'employeur (selon art. 19) | Temps de redevance |
+|---|---|
+| jusqu'à 5000 francs | aucune |
+| de 5001 à 10'000 francs | 12 mois |
+| de 10'001 à 15'000 francs | 24 mois |
+| dès 15'001 francs | 36 mois |
+
+<sup>2</sup> Sur demande motivée de l'unité administrative à l'autorité d'engagement et sur préavis positif du SPO, le temps de redevance pour des formations peut être fixé à 60 mois maximum.
+
+<sup>3</sup> Le temps de redevance est recalculé en fin de formation et, le cas échéant, adapté en fonction des coûts effectifs.
+
+###### Art. 28 Remboursement – Fin des rapports de service
+
+<sup>1</sup> En cas de démission, résiliation pour justes motifs ou fin d'un contrat de travail à durée déterminée intervenant avant le début du temps de redevance, un remboursement total des coûts de formation pris en charge par l'employeur est exigé.
+
+<sup>2</sup> En cas de démission, résiliation pour justes motifs ou fin d'un contrat de travail à durée déterminée intervenant avant la fin du temps de redevance, un remboursement proportionnel des coûts de formation pris en charge par l'employeur est exigé.
+
+###### Art. 29 Remboursement – Echec ou abandon d'une formation
+
+<sup>1</sup> En cas d'abandon d'une formation par le collaborateur ou la collaboratrice, sans motif fondé, en cas de non-présentation aux examens ou d'échec définitif à l'examen à la suite d'une faute grave (fraude, plagiat), le remboursement total des coûts de formation pris en charge par l'employeur est exigé.
+
+<sup>2</sup> En cas d'échec définitif à l'examen, sans faute grave, le remboursement total des coûts de formation pris en charge par l'employeur n'est pas exigé et le temps de redevance s'applique.
+
+###### Art. 30 Remboursement proportionnel
+
+<sup>1</sup> Le montant à rembourser proportionnellement conformément à l'article 28 al. 2 est calculé sur la base du coût total effectif pris en charge par l'employeur divisé par le temps de redevance total (exprimé en jours) et multiplié par le temps de redevance résiduel.
+
+###### Art. 31 Remboursement – Autorité compétente
+
+<sup>1</sup> L'autorité d'engagement décide du montant à rembourser, selon les modalités prévues dans la convention de formation.
+
+###### Art. 32 Renonciation partielle ou totale au remboursement
+
+<sup>1</sup> À l'établissement de la convention et sur préavis du SPO, l'autorité d'engagement peut exceptionnellement décider, dans certains cas et notamment lors d'une prise en charge d'une formation nécessaire à l'exercice d'une profession, d'un montant maximum à rembourser.
+
+<sup>2</sup> L'autorité d'engagement peut exceptionnellement, pour des motifs importants et sur préavis de l'entité de gestion, renoncer totalement ou partiellement au remboursement prévu dans la convention. Sont considérés notamment comme motifs importants, un accident ou une maladie grave de longue durée du collaborateur ou de la collaboratrice.
+
+# 6 Convention de formation
+
+## 6.1 Etablissement d'une convention
+
+###### Art. 33 Etablissement d'une convention
+
+<sup>1</sup> Pour toute formation dont les coûts de formation pris en charge par l'employeur dépassent 5000 francs, une convention de formation doit être signée avant le début de la formation, par le collaborateur ou la collaboratrice et par l'autorité d'engagement.
+
+<sup>2</sup> La convention règle notamment la nature et le montant des coûts pris en charge, le temps de redevance et les obligations de remboursement
+
+<sup>3</sup> Les formations prescrites par l'employeur ne donnent pas lieu à l'établissement d'une convention.
+
+<sup>4</sup> La convention est établie avant le début de la formation et, pour les formations nécessaires à l'exercice d'une profession, à l'engagement.
+
+<sup>5</sup> Toute convention fait l'objet d'une mention dans le dossier personnel du collaborateur ou de la collaboratrice auprès de l'autorité d'engagement.
+
+<sup>6</sup> Dans des cas justifiés, il est possible d'établir plusieurs conventions dont les temps de redevance se chevauchent.
+
+## 6.2 Reprise d'une convention de formation antérieure
+
+###### Art. 34 Reprise d'une convention interne à l'Etat
+
+<sup>1</sup> Lorsqu'un collaborateur ou une collaboratrice lié à une convention de formation change d'unité administrative, l'ancienne unité administrative informe la nouvelle de l'existence d'une convention.
+
+<sup>2</sup> Si la formation est terminée, la convention est transférée à la nouvelle unité administrative qui la reprend dans son ensemble.
+
+<sup>3</sup> Si la formation n'est pas terminée, les deux unités administratives s'entendent sur la prise en charge des coûts. La convention est transférée à la nouvelle unité administrative.
+
+###### Art. 35 Reprise d'une convention externe à l'Etat
+
+<sup>1</sup> Lors d'un nouvel engagement, l'employeur peut prendre en charge la totalité ou une partie des coûts liés à une convention de formation conclue entre le collaborateur ou la collaboratrice et son ancien employeur, que la formation soit terminée ou non.
+
+<sup>2</sup> Lors d'une reprise de convention externe, l'unité administrative établit et signe une nouvelle convention avec le collaborateur ou la collaboratrice selon les modalités de la présente ordonnance.
+
+# 7 Dispositions finales
+
+###### Art. 36 Droit transitoire
+
+<sup>1</sup> Les conventions de formation conclues avant l'entrée en vigueur de la présente ordonnance, et pour lesquelles les formations ont débuté avant l'entrée en vigueur de la présente ordonnance, conservent leur validité, à l'exception des temps de redevances qui prennent comme nouvelle base la présente ordonnance.
+
+<sup>2</sup> Pour les conventions de formation conclues avant l'entrée en vigueur de la présente ordonnance et pour lesquelles les formations débutent après l'entrée en vigueur de la présente ordonnance, cette dernière s'applique.
+
+2023_056
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 26.06.2023 | Acte | acte de base | 01.07.2023 | 2023_056 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 26.06.2023 | 01.07.2023 | 2023_056 |
+
+[^1]: RSF 122.70.1
+[^2]: RSF 122.70.11
