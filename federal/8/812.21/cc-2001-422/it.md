@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Legge federale del 15 dicembre 2000 sui medicamenti e i dispositivi medici (Legge sugli agenti terapeutici, LATer)"
 short: "LATer"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2001-422-20220101-it-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2001-422-20230701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sui medicamenti e i dispositivi medici
 
 (Legge sugli agenti terapeutici, LATer)
 
-del 15 dicembre 2000 (Stato 1° gennaio 2022)
+del 15 dicembre 2000 (Stato 1° luglio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1773,12 +1773,12 @@ I Cantoni adempiono i compiti di esecuzione:
 
 <sup>2</sup>
 
-È punito con una pena detentiva fino a dieci anni, cumulabile con una pena pecuniaria, o con una pena pecuniaria, chiunque, nei casi di cui al capoverso 1 lettere a–g ed i–k:[^241]
+È punito con una pena detentiva fino a dieci anni o con una pena pecuniaria chiunque, nei casi di cui al capoverso 1 lettere a–g ed i–k:[^241]
 
 - a. sa o deve presumere che l’infrazione mette concretamente in pericolo la salute delle persone;
 - b. realizza, agendo per mestiere, una grossa cifra d’affari o un guadagno considerevole.
 
-<sup>3</sup> È punito con una pena detentiva fino a dieci anni, cumulabile con una pena pecuniaria, o con una pena pecuniaria, chiunque, nei casi di cui al capoverso 1 lettere a, c, d, f, g ed i–k agisce come membro di una banda costituitasi per esercitare sistematicamente il traffico illecito di agenti terapeutici.[^242]
+<sup>3</sup> È punito con una pena detentiva fino a dieci anni o con una pena pecuniaria chiunque, nei casi di cui al capoverso 1 lettere a, c, d, f, g ed i–k, agisce come membro di una banda costituitasi per esercitare sistematicamente il traffico illecito di agenti terapeutici.[^242]
 
 <sup>4</sup> Se l’autore agisce per negligenza, la pena è una pena pecuniaria. Nei casi poco gravi può essere pronunciata la multa.[^243]
 
@@ -1912,7 +1912,7 @@ Fino alla completa fruibilità dell’elenco elettronico di cui all’articolo 6
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:[^273] 1° gennaio 2002<br>art. 71 e 72: 1° ottobre 2001
+Data dell’entrata in vigore:[^273] 1° gennaio 2002art. 71 e 72: 1° ottobre 2001
 
 Allegato
 
@@ -2168,8 +2168,8 @@ I seguenti testi di legge sono modificati come segue:
 [^238]: Introdotta dal n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
 [^239]: Introdotta dal n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
 [^240]: Introdotta dal n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
-[^241]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
-[^242]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^241]: Nuovo testo giusta il n. I 30 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^242]: Nuovo testo giusta il n. I 30 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^243]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
 [^244]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^245]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).

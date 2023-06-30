@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Bundesgesetz vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG)"
 short: "HMG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2001-422-20220101-de-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2001-422-20230701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über Arzneimittel und Medizinprodukte
 
 (Heilmittelgesetz, HMG)
 
-vom 15. Dezember 2000 (Stand am 1. Januar 2022)
+vom 15. Dezember 2000 (Stand am 1. Juli 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -185,7 +185,7 @@ Keine Zulassung brauchen:
 
 <sup>3</sup> Der Bundesrat kann für Arzneimittel, die nicht standardisierbar sind, eine Zulassung für das Gewinnungs- oder Herstellungsverfahren vorschreiben.
 
-<sup>4</sup> ...[^40]
+<sup>4</sup> …[^40]
 
 ###### Art. 9a[^41] Befristete Zulassung
 
@@ -307,7 +307,7 @@ Das Institut sieht für bestimmte Kategorien von Arzneimitteln vereinfachte Zula
 - a<sup>ter</sup>.[^51] nicht verschreibungspflichtige Arzneimittel mit Indikationsangabe, die zum Zeitpunkt der Gesuchseinreichung nachweislich seit mindestens 30 Jahren medizinisch verwendet werden, davon mindestens 15 Jahre in Ländern der EU und der EFTA;
 - [tab] a<sup>quater</sup>.[^52]Arzneimittel, die zum Zeitpunkt der Gesuchseinreichung nachweislich mindestens 15 Jahre in einem Kanton als Arzneimittel zugelassen sind;
 - b.[^53] Komplementärarzneimittel;
-- c.[^54] ...
+- c.[^54] …
 - c<sup>bis</sup>.[^55] Phytoarzneimittel;
 - d.[^56] Arzneimittel, die in einer Spitalapotheke oder in einem spitalinternen radiopharmazeutischen Betrieb für den Spitalbedarf hergestellt werden;
 - e. Arzneimittel, die von der Armee hergestellt und für Zwecke des Koordinierten Sanitätsdienstes verwendet werden;
@@ -321,7 +321,7 @@ Das Institut sieht für ein Gesuch eines weiteren Inverkehrbringers für ein in 
 - a. das Arzneimittel den gleichen Anforderungen genügt wie das in der Schweiz bereits zugelassene Arzneimittel, insbesondere denjenigen an die Kennzeichnung und Arzneimittelinformation nach Artikel 11;
 - b. dieser weitere Inverkehrbringer fortwährend sicherstellen kann, dass er für alle von ihm vertriebenen zugelassenen Arzneimittel die gleichen Sicherheits- und Qualitätsanforderungen erfüllt wie der Erstanmelder.
 
-<sup>3</sup> ...[^57]
+<sup>3</sup> …[^57]
 
 ###### Art. 14a[^58] Zulassungsgesuch im vereinfachten Zulassungsverfahren
 
@@ -377,7 +377,7 @@ Die Zulassung wird erstmals für fünf Jahre verfügt. Das Institut verfügt ein
 
 <sup>3</sup> Die Zulassung von Arzneimitteln aufgrund einer Meldung ist unbefristet gültig.[^62]
 
-<sup>4</sup> ...[^63]
+<sup>4</sup> …[^63]
 
 ###### Art. 16a[^64] Widerruf und Übertragung der Zulassung[^65]
 
@@ -551,7 +551,7 @@ Nicht verschreibungspflichtige Arzneimittel abgeben dürfen:
 
 <sup>3</sup> Das Institut legt fest, welche Arzneimittel durch Personen nach Absatz 1 Buchstabe c abgegeben werden dürfen.[^87]
 
-<sup>4</sup> ...[^88]
+<sup>4</sup> …[^88]
 
 <sup>5</sup> Die Kantone können, vorbehältlich der Absätze 2 und 3, Personen, die über eine kantonal anerkannte Ausbildung verfügen, zur Abgabe bestimmter Arzneimittelgruppen wie komplementärmedizinischer Arzneimittel zulassen. Das Institut ist zu informieren.
 
@@ -986,11 +986,11 @@ Im Rahmen des Bewilligungsverfahrens prüft das Institut:
   - 2. die Risiken, die mit einem Medizinprodukt zusammenhängen, im klinischen Versuch berücksichtigt werden,
   - 3. die Angaben zum Medizinprodukt dem wissenschaftlichen Stand entsprechen und im Prüfplan korrekt abgebildet werden.[^123]
 
-<sup>5</sup> ...[^124]
+<sup>5</sup> …[^124]
 
 <sup>6</sup> Der Bundesrat regelt das Bewilligungsverfahren. Er kann die Form für die Anmeldung vorschreiben und festlegen, dass die Eingabe von Gesuchen, der Schriftenverkehr und die Eröffnung von Entscheiden auf elektronischem Weg erfolgen müssen.[^125]
 
-<sup>7</sup> ...[^126]
+<sup>7</sup> …[^126]
 
 <sup>8</sup> Beim Erlass von Vorschriften nach den Absätzen 3 und 6 beachtet der Bundesrat die anerkannten internationalen Regelungen.[^127]
 
@@ -1739,7 +1739,7 @@ Die Kantone erfüllen die Vollzugsaufgaben, die:
 
 # 7. Kapitel: Verwaltungsverfahren und Rechtsschutz
 
-###### Art. 84 ...[^223]
+###### Art. 84 …[^223]
 
 <sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, richten sich das Verwaltungsverfahren und der Rechtsschutz nach dem Bundesgesetz vom 20. Dezember 1968[^224] über das Verwaltungsverfahren, dem Verwaltungsgerichtsgesetz vom 17. Juni 2005[^225] und dem Bundesgerichtsgesetz vom 17. Juni 2005[^226].[^227]
 
@@ -1773,12 +1773,12 @@ Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer vo
 
 <sup>2</sup>
 
-Mit Freiheitsstrafe bis zu zehn Jahren, womit eine Geldstrafe verbunden werden kann, oder mit Geldstrafe wird bestraft, wer in den Fällen von Absatz 1 Buchstaben a–g und i–k:[^238]
+Mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe wird bestraft, wer in den Fällen von Absatz 1 Buchstaben a–g und i–k:[^238]
 
 - a. weiss oder annehmen muss, dass die Widerhandlung die Gesundheit von Menschen konkret gefährdet;
 - b. durch gewerbsmässiges Handeln einen grossen Umsatz oder einen erheblichen Gewinn erzielt.
 
-<sup>3</sup> Mit Freiheitsstrafe bis zu zehn Jahren, womit eine Geldstrafe verbunden werden kann, oder mit Geldstrafe wird bestraft, wer in den Fällen von Absatz 1 Buchstaben a, c, d, f, g und i–k als Mitglied einer Bande zur fortgesetzten Ausübung des unerlaubten Heilmittelhandels handelt.[^239]
+<sup>3</sup> Mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe wird bestraft, wer in den Fällen von Absatz 1 Buchstaben a, c, d, f, g und i–k als Mitglied einer Bande zur fortgesetzten Ausübung des unerlaubten Heilmittelhandels handelt.[^239]
 
 <sup>4</sup> Wer fahrlässig handelt, wird mit Geldstrafe bestraft. In leichten Fällen kann auf Busse erkannt werden.[^240]
 
@@ -1926,7 +1926,7 @@ II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^272]
+…[^272]
 
 [^1]: SR 101
 [^2]: BBl 1999 3453
@@ -2165,8 +2165,8 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^235]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
 [^236]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
 [^237]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^238]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^239]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^238]: Fassung gemäss Ziff. I 30 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^239]: Fassung gemäss Ziff. I 30 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^240]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
 [^241]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^242]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
