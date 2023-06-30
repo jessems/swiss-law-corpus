@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 3 20"
 title: "Loi sur les procédés de réclame"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218551/fr"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230978/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31230"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE F 3 20: Loi sur les procédés de réclame (LPR)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 1er juillet 2023
 
 Loi sur les procédés de réclame
 (LPR)
@@ -43,7 +43,7 @@ Art. 3
 Champ d’application
 1 Sont soumis aux dispositions de la présente loi et à ses dispositions d’application tous les procédés de
 réclame, perceptibles depuis le domaine public, qu’ils soient situés sur le domaine public ou privé.
-2 Ne sont pas soumis à la présente loi :
+2 Ne sont pas soumis à la présente loi, sous réserve de l’article 9, alinéa 3 :(18)
 a) les communications officielles des autorités fédérales, cantonales et communales;
 b) les procédés de réclame dans les vitrines d’exposition des commerces, industries et entreprises agricoles,
 utilisés pour compte propre ou de façon temporaire;
@@ -115,6 +115,12 @@ bonnes mœurs ou à l’ordre public, est interdit.
 au tabac et des alcools de plus de 15 volumes pour 100 sur le domaine public et sur le domaine privé, visible
 du domaine public, est interdit. Il en est de même à l’intérieur et aux abords des bâtiments ou lieux publics,
 propriétés de l’Etat, des communes, de collectivités publiques ou de fondations de droit public. (16)
+3 Les procédés de réclame faisant appel à des représentations discriminatoires fondées sur une caractéristique
+personnelle, notamment l’origine, l’âge, le sexe, l’orientation affective et sexuelle, l’identité de genre,
+l’expression de genre, l’intersexuation, les incapacités, les particularités physiques, la situation sociale, la
+situation familiale et les convictions religieuses ou politiques, ainsi que ceux qui objectivent le corps d’une
+personne de manière stéréotypée sont interdits. Cette interdiction s’étend aux entités ou aux procédés de
+réclame visés à l’article 3, alinéa 2.(18)
 Art. 10
 Approbation du propriétaire
 La demande d’autorisation doit être accompagnée de l’accord écrit du propriétaire de l’immeuble ou de son
@@ -127,17 +133,17 @@ Durée
 1 L’autorité compétente fixe la durée de validité de l’autorisation lors de son octroi.
 2 Elle peut, si les circonstances le justifient, prolonger la validité de l’autorisation.
 Art. 13
+
 Caducité
+Source SILGENEVE PUBLIC, 2
+
+rsGE F 3 20: Loi sur les procédés de réclame (LPR)
 L’autorisation est caduque après six mois à compter de la délivrance si le requérant n’a pas installé le procédé
 de réclame autorisé.
 Art. 14
 Emoluments
 1 Les autorisations sont délivrées contre paiement d’un émolument administratif.
-Source SILGENEVE PUBLIC, 2
-
-rsGE F 3 20: Loi sur les procédés de réclame (LPR)
 2 Le montant de l’émolument administratif varie de 10 francs à 500 francs, en fonction de la complexité et de la
-
 durée d’examen du dossier.
 3 La limite maximale fixée à l’alinéa 2 est adaptée à l’évolution du coût de la vie, calculée à partir de la date
 d’entrée en vigueur de la présente loi selon l’indice genevois des prix à la consommation.
@@ -152,7 +158,7 @@ qu’une fois lors de la délivrance de l’autorisation.
 4 Les redevances annuelles sont dues chaque année pendant toute la durée du procédé de réclame. Elles se
 fractionnent par trimestre de l’année civile pour la première année. Pour les années suivantes, elles restent
 dues pour l’année entière, même si le procédé de réclame n’a existé qu’une partie de l’année.
-5 Le montant des taxes fixes et des redevances annuelles varie entre 10 francs et 500 francs le m2. Les
+5 Le montant des taxes fixes et des redevances annuelles varie entre 10 francs et 500 francs le m 2. Les
 procédés de réclame sonores, olfactifs ou autres, font l’objet de taxes fixes ou de redevances annuelles d’un
 montant déterminé variant entre 100 francs et 1000 francs.
 6 Après une mise en demeure, le défaut de paiement de la redevance annuelle ou de la taxe fixe entraîne de
@@ -198,16 +204,17 @@ lequel se déroule l’activité du commerce ou de l’entreprise.
 Enseignes
 2 Les enseignes ne peuvent être posées que sur une ou des façades ou aux abords immédiats du bâtiment
 abritant le commerce ou l’entreprise.
+Source SILGENEVE PUBLIC, 3
+
+rsGE F 3 20: Loi sur les procédés de réclame (LPR)
 3 Lorsque la configuration des lieux s’y prête, l’autorité compétente peut autoriser le regroupement d’enseignes
+
 en totems. Ceux-ci doivent être situés à proximité du ou des bâtiments abritant les commerces ou les
 entreprises.
 
 Chapitre II
 
 Procédés de réclame pour comptes de tiers
-Source SILGENEVE PUBLIC, 3
-
-rsGE F 3 20: Loi sur les procédés de réclame (LPR)
 
 Art. 21
 Définition
@@ -229,7 +236,7 @@ autorisés à cet effet par l’autorité compétente. La concession octroyée p
 Emplacements réservés par les communes
 2 Dans la mesure du possible, les communes créent en nombre approprié des emplacements réservés à
 l'apposition d'affiches pour des manifestations organisées dans le canton de Genève par des institutions,
-associations ou groupements locaux sans but lucratif. Leur utilisation est gratuite.(2)
+associations ou groupements locaux sans but lucratif. Leur utilisation est gratuite. (2)
 Art. 23A(2) Exécution par autrui
 Celui qui fait appel à autrui pour installer ou apposer un procédé de réclame veille à ce qu'il respecte les
 dispositions de la présente loi. Il répond des agissements de celui-ci.
@@ -266,15 +273,16 @@ Art. 27
 Distance par rapport à la chaussée
 1 Le règlement fixe la distance minimale par rapport au bord de la chaussée et l’espace libre à préserver sur les
 trottoirs.
+Source SILGENEVE PUBLIC, 4
+
+rsGE F 3 20: Loi sur les procédés de réclame (LPR)
 2 Ces distances seront au moins égales à celles fixées par l’ordonnance fédérale sur la signalisation routière,
+
 du 5 septembre 1979.
 
 Titre III
 
 Mesures, sanctions, recouvrement et recours
-Source SILGENEVE PUBLIC, 4
-
-rsGE F 3 20: Loi sur les procédés de réclame (LPR)
 
 Chapitre I
 
@@ -335,15 +343,14 @@ empêcher une telle infraction. Dans ce cas, l’entreprise est punie d’une am
 4 L’autorité fixe l’amende en particulier d’après la gravité de l’infraction, du manque d’organisation et du
 dommage causé, et d’après la capacité économique de l’entreprise.
 5 Sont des entreprises au sens du présent article :
+Source SILGENEVE PUBLIC, 5
+
+rsGE F 3 20: Loi sur les procédés de réclame (LPR)
 a) les personnes morales de droit privé, y compris les sociétés d’économie mixte dont l’Etat est l’actionnaire
 majoritaire ou minoritaire;
 b) les personnes morales de droit public, à l’exception des corporations territoriales;
 c) les sociétés;
 d) les entreprises en raison individuelle.
-Source SILGENEVE PUBLIC, 5
-
-rsGE F 3 20: Loi sur les procédés de réclame (LPR)
-
 Art. 33
 Procès-verbaux
 1 Les amendes sont infligées par la commune sans préjudice de plus fortes peines en cas de crimes ou de
@@ -391,7 +398,7 @@ Recours
 
 Art. 38(4) Autorité de recours
 Toute décision ou sanction prise par l’autorité compétente, en application de la présente loi ou de ses
-règlements d’application, peut faire l’objet d’un recours auprès du Tribunal administratif de première instance (8),
+règlements d’application, peut faire l’objet d’un recours auprès du Tribunal administratif de première instance(8),
 dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14
 avril 1988, dans les 30 jours dès sa notification.
 Art. 39(7)
@@ -403,14 +410,16 @@ Dispositions finales et transitoires
 Art. 40
 Règlements
 1 Le Conseil d’Etat édicte les dispositions relatives à l’application de la présente loi.
-2 Il arrête le tarif des émoluments, taxes fixes et redevances annuelles auxquelles sont soumises les
+Source SILGENEVE PUBLIC, 6
+
+rsGE F 3 20: Loi sur les procédés de réclame (LPR)
+2 Il
+
+arrête le tarif des émoluments, taxes fixes et redevances annuelles auxquelles sont soumises les
 autorisations dans les limites fixées aux articles 14 et 15.
 Art. 41
 Entrée en vigueur
 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
-Source SILGENEVE PUBLIC, 6
-
-rsGE F 3 20: Loi sur les procédés de réclame (LPR)
 Art. 42
 Dispositions transitoires
 1 Les procédés de réclame installés selon la législation antérieure, mais non conformes à la présente loi, doivent
@@ -452,6 +461,7 @@ n.t. : 23/2, 32, 34/1, 35, 36
 16. n.t. : 9/2
 17. n.t. : rectification selon 7C/1, B 2 05 (6/3,
 6/4)
+18. n. : 9/3; n.t. : 3/2 phr. 1
 
 Date
 d'adoption
@@ -514,5 +524,9 @@ vigueur
 
 04.07.2020
 31.08.2021
+
+23.03.2023
+
+01.07.2023
 
 Source SILGENEVE PUBLIC, 7
