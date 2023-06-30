@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.753"
 title: "Verfügung über die Delegation von Entscheid- und Unterzeichnungsbefugnissen in der Sicherheitsdirektion"
 lang: "de"
-version: "2022-07-23"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.753/versions/2362/show_as_json"
+version: "2023-07-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.753/versions/2449/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21152"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verfügung über die Delegation von Entscheid- und Unterzeichnungsbefugnissen in
 
 (Delegationsverfügung SD, DelV SD)
 
-Vom 12. Dezember 2007 (Stand 23. Juli 2022)
+Vom 12. Dezember 2007 (Stand 1. Juli 2023)
 
 Die Sicherheitsdirektion des Kantons Zug,
 
@@ -59,37 +59,31 @@ verfügt:
 
 ###### § 6 Entscheid- und Unterzeichnungsbefugnisse von Ämtern – Direktionssekretariat
 
-<sup>1</sup> Das Direktionssekretariat entscheidet über Gesuche
+<sup>1</sup> … \*
 
-- a) \* …
-- b) \* …
-- c) zur Durchführung von Lotterien zu gemeinnützigen oder wohltätigen Zwecken (§ 1 Abs. 2 Ziff. 1 Lotteriegesetz vom 6. Juli 1978[^5]);
-- d) zur Durchführung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten (§ 1 Abs. 2 Ziff. 3 Lotteriegesetz vom 6. Juli 1978);
-- e) zur Durchführung einer Kleinlotterie (§ 4 Lotteriegesetz vom 6. Juli 1978);
-- f) um Erhöhung der Höchstspielsumme für eine Lotterie des kantonalen Rechts (§ 15 Abs. 2 Lotteriegesetz vom 6. Juli 1978);
-- g) zum Aufstellen und Betrieb von Spielautomaten (§ 4 Gesetz über Spielautomaten und Spiellokale vom 25. Februar 1982[^6]);
-- h) zur Eröffnung und zum Betrieb eines Spiellokals (§ 9 Gesetz über Spielautomaten und Spiellokale vom 25. Februar 1982);
-- i) zum Ausschank nicht-alkoholischer Getränke und zum Verkauf von Lebensmitteln mittels Warenautomaten (§ 17 Gesetz über Spielautomaten und Spiellokale vom 25. Februar 1982).
+<sup>2</sup> … \*
 
-<sup>2</sup> Die Delegation der Entscheid- und Unterzeichnungsbefugnis zur Erteilung von Bewilligungen umfasst jeweils auch die entsprechende Delegation zum Bewilligungsentzug.
+<sup>3</sup> Gesuche gemäss § 2 Abs. 2 der kantonalen Verordnung zur Bundesgesetzgebung über die Hilfe an Opfer von Straftaten vom 1. Dezember 2020 (VOHG[^5]) können bis zu einem Betrag von 5000 Franken von den für die Opferhilfeverfahren zuständigen juristischen Mitarbeitenden des Direktionssekretariats entschieden werden. \*
+
+<sup>4</sup> Die Generalsekretärin oder der Generalsekretär kann bei Abwesenheit der Direktionsvorsteherin oder des Direktionsvorstehers über Gesuche gemäss § 2 Abs. 2 VOHG entscheiden. \*
 
 ###### § 7 Polizei
 
-<sup>1</sup> Abgesehen von der bereits erfolgten Delegation von Entscheid- und Unterzeichnungsbefugnissen im Bereich des Straf- und Massnahmenvollzugs[^7] entscheidet die Polizei über Gesuche
+<sup>1</sup> Abgesehen von der bereits erfolgten Delegation von Entscheid- und Unterzeichnungsbefugnissen im Bereich des Straf- und Massnahmenvollzugs[^6] entscheidet die Polizei über Gesuche
 
 - a) \* …
 - b) \* …
 - c) \* …
-- d) zur Bewilligung von Versuchsfahrten und nautischen Veranstaltungen (§ 3 Abs. 3 Bst. c des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 29. September 1988[^8]);
-- e) zur Bewilligung des gewerbsmässigen oder in Vereinen bzw. vereinsähnlichen Körperschaften organisierten Ausübens des Wakeboardens und anderer vergleichbarer Wassersportarten (§ 6 Abs. 2 der Verordnung über das Wakeboarden auf dem Zuger- und dem Ägerisee vom 29. Juni 2004[^9]); die Polizei führt auch das Bewilligungsverfahren durch (§ 6 Abs. 1 der Verordnung über das Wakeboarden auf dem Zuger- und dem Ägerisee vom 29. Juni 2004).
+- d) zur Bewilligung von Versuchsfahrten und nautischen Veranstaltungen (§ 3 Abs. 3 Bst. c des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 29. September 1988[^7]);
+- e) zur Bewilligung des gewerbsmässigen oder in Vereinen bzw. vereinsähnlichen Körperschaften organisierten Ausübens des Wakeboardens und anderer vergleichbarer Wassersportarten (§ 6 Abs. 2 der Verordnung über das Wakeboarden auf dem Zuger- und dem Ägerisee vom 29. Juni 2004[^8]); die Polizei führt auch das Bewilligungsverfahren durch (§ 6 Abs. 1 der Verordnung über das Wakeboarden auf dem Zuger- und dem Ägerisee vom 29. Juni 2004).
 
 <sup>2</sup> Die Delegation der Entscheid- und Unterzeichnungsbefugnis umfasst jeweils auch die entsprechende Delegation zum Bewilligungsentzug.
 
-<sup>2a</sup> Die Polizei erlässt vorübergehende Verkehrsanordnungen an Kantonsstrassen (§ 6 Abs. 1 der Verordnung über den Strassenverkehr und die Strassensignalisation vom 22. Februar 1977[^10]). \*
+<sup>2a</sup> Die Polizei erlässt vorübergehende Verkehrsanordnungen an Kantonsstrassen (§ 6 Abs. 1 der Verordnung über den Strassenverkehr und die Strassensignalisation vom 22. Februar 1977[^9]). \*
 
-<sup>3</sup> Die Polizei nimmt zudem gegenüber der kantonalen Koordinationsstelle Stellung zu dauernden Strassenreklamen im Bereich von Kantonsstrassen (§ 13 Abs. 2 der Verordnung über den Strassenverkehr und die Strassensignalisation vom 22. Februar 1977[^11]). \*
+<sup>3</sup> Die Polizei nimmt zudem gegenüber der kantonalen Koordinationsstelle Stellung zu dauernden Strassenreklamen im Bereich von Kantonsstrassen (§ 13 Abs. 2 der Verordnung über den Strassenverkehr und die Strassensignalisation vom 22. Februar 1977[^10]). \*
 
-<sup>4</sup> Die Polizei entscheidet über die Freigabe gefrorener Seeflächen zum Betreten (§ 3 Abs. 3 Bst. g des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 29. September 1988[^12]).
+<sup>4</sup> Die Polizei entscheidet über die Freigabe gefrorener Seeflächen zum Betreten (§ 3 Abs. 3 Bst. g des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 29. September 1988[^11]).
 
 <sup>5</sup> Die Polizei trifft im Zusammenhang mit dem Betrieb des Durchgangsplatzes für Fahrende in Oberwil bei Cham die erforderlichen administrativen Vorkehrungen, um \*
 
@@ -103,8 +97,8 @@ verfügt:
 
 - a) \* …
 - b) \* …
-- c) Gesuche von Invaliden um Erlass der Motorfahrzeugsteuer (§ 5 Abs. 2 des Gesetzes über die Steuern im Strassenverkehr vom 30. Oktober 1986[^13]);
-- d) \* den Entzug des Schiffsführerausweises, des Schiffsausweises und der Kennzeichen (§ 3 Abs. 3 Bst. b des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 29. September 1988[^14]).
+- c) Gesuche von Invaliden um Erlass der Motorfahrzeugsteuer (§ 5 Abs. 2 des Gesetzes über die Steuern im Strassenverkehr vom 30. Oktober 1986[^12]);
+- d) \* den Entzug des Schiffsführerausweises, des Schiffsausweises und der Kennzeichen (§ 3 Abs. 3 Bst. b des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 29. September 1988[^13]).
 
 ###### § 9 Inkrafttreten
 
@@ -132,6 +126,10 @@ GS 29, 585
 | 18.07.2019 | 17.08.2019 | § 8 Abs. 1, d) | geändert | GS 2019/045 |
 | 15.07.2022 | 23.07.2022 | § 7 Abs. 2a | eingefügt | GS 2022/045 |
 | 15.07.2022 | 23.07.2022 | § 9 Abs. 1 | aufgehoben | GS 2022/045 |
+| 22.06.2023 | 01.07.2023 | § 6 Abs. 1 | aufgehoben | GS 2023/033 |
+| 22.06.2023 | 01.07.2023 | § 6 Abs. 2 | aufgehoben | GS 2023/033 |
+| 22.06.2023 | 01.07.2023 | § 6 Abs. 3 | eingefügt | GS 2023/033 |
+| 22.06.2023 | 01.07.2023 | § 6 Abs. 4 | eingefügt | GS 2023/033 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -141,8 +139,12 @@ GS 29, 585
 | Erlasstitel | 18.07.2019 | 17.08.2019 | geändert | GS 2019/045 |
 | Ingress | 18.07.2019 | 17.08.2019 | geändert | GS 2019/045 |
 | § 5a | 13.11.2013 | 01.01.2014 | eingefügt | GS 2013/075 |
+| § 6 Abs. 1 | 22.06.2023 | 01.07.2023 | aufgehoben | GS 2023/033 |
 | § 6 Abs. 1, a) | 18.07.2019 | 17.08.2019 | aufgehoben | GS 2019/045 |
 | § 6 Abs. 1, b) | 18.07.2019 | 17.08.2019 | aufgehoben | GS 2019/045 |
+| § 6 Abs. 2 | 22.06.2023 | 01.07.2023 | aufgehoben | GS 2023/033 |
+| § 6 Abs. 3 | 22.06.2023 | 01.07.2023 | eingefügt | GS 2023/033 |
+| § 6 Abs. 4 | 22.06.2023 | 01.07.2023 | eingefügt | GS 2023/033 |
 | § 7 Abs. 1, a) | 04.09.2014 | 01.01.2015 | aufgehoben | GS 2014/052 |
 | § 7 Abs. 1, b) | 04.09.2014 | 01.01.2015 | aufgehoben | GS 2014/052 |
 | § 7 Abs. 1, c) | 04.09.2014 | 01.01.2015 | aufgehoben | GS 2014/052 |
@@ -158,13 +160,12 @@ GS 29, 585
 [^2]: BGS 153.3
 [^3]: BGS 153.751, BGS 153.752
 [^4]: BGS 721.53
-[^5]: BGS 942.41
-[^6]: BGS 942.48
-[^7]: BGS 153.751
-[^8]: BGS 753.1
-[^9]: BGS 753.6
+[^5]: BGS 315.1
+[^6]: BGS 153.751
+[^7]: BGS 753.1
+[^8]: BGS 753.6
+[^9]: BGS 751.21
 [^10]: BGS 751.21
-[^11]: BGS 751.21
-[^12]: BGS 753.1
-[^13]: BGS 751.22
-[^14]: BGS 753.1
+[^11]: BGS 753.1
+[^12]: BGS 751.22
+[^13]: BGS 753.1
