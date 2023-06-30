@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 22"
 title: "Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement"
 lang: "fr"
-version: "2022-03-26"
-source: "https://www.lexfind.ch/tolv/220729/fr"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230971/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31996"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 26 mars 2022
+Dernières modifications au 1er juillet 2023
 
 Loi sur la restauration, le débit de
 boissons, l’hébergement et le
@@ -156,6 +156,13 @@ Compétences cantonales
 3 Le département est compétent pour autoriser l'exploitation de toutes les autres entreprises au sens de la
 présente loi, y compris les événements d'importance cantonale et les buvettes d'événements exploitées durant
 ces événements.
+Art. 4A(11) Interdiction des discriminations
+1 Dans l’exploitation des entreprises soumises à la présente loi, toute discrimination directe ou indirecte dans
+l’accès aux prestations fondée sur une caractéristique personnelle, notamment l’origine, l’âge, le sexe,
+l’orientation affective et sexuelle, l’identité de genre, l’expression de genre, l’intersexuation, les incapacités, les
+particularités physiques, la situation sociale ou familiale, les convictions religieuses ou politiques, et qui entraîne
+un refus de prester est interdite.
+2 L’application de l’alinéa 1 tient compte des nécessités objectives d’exploitation des entreprises concernées.
 
 Titre II
 
@@ -200,19 +207,19 @@ Demande de dérogation
 de l'établissement, le département peut accorder aux cafés-restaurants et bars un horaire d'exploitation
 dérogatoire jusqu'à 2 h les soirées du dimanche au mercredi puis jusqu'à 4 h les soirées des vendredi et samedi.
 Dérogation dès 4 h
+Source SILGENEVE PUBLIC, 3
+
+rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
 2 Sur demande de l'exploitant propriétaire de l'établissement, respectivement de l'exploitant et du propriétaire
+
 de l'établissement, le département peut accorder aux cafés-restaurants et bars un horaire d'exploitation
 dérogatoire dès 4 h, tous les jours de la semaine.
 Dérogation en cas d’événement exceptionnel
 3 Sur demande de l'exploitant propriétaire de l'entreprise, respectivement de l'exploitant et du propriétaire, le
 département peut autoriser de cas en cas la poursuite de l'exploitation au-delà des horaires prévus par l’article
 6, alinéa 1, à l'occasion d'événements exceptionnels définis par le règlement d'exécution.
-Source SILGENEVE PUBLIC, 3
-
-rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
 Conditions des dérogations
 4 Le Conseil d'Etat fixe par règlement les conditions des dérogations. Ces dérogations doivent être compatibles
-
 avec la protection de l'environnement, la tranquillité et la santé publiques, afin d'empêcher les nuisances à
 l'égard du voisinage. Elles doivent également être compatibles avec la protection des travailleurs.
 
@@ -269,7 +276,11 @@ est en possession d'indices factuels permettant de présumer le non-respect des 
 le département demande au propriétaire employeur de signer auprès de l’office l’engagement de respecter les
 conditions de travail en usage à Genève et fait dépendre sa décision de la signature dudit engagement.
 Art. 11
+
 Conditions relatives à l’entreprise
+Source SILGENEVE PUBLIC, 4
+
+rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
 L’autorisation d’exploiter est délivrée à condition que les locaux de l’entreprise :
 a) ne soient pas susceptibles de troubler l’ordre public, la sécurité, l'environnement et la tranquillité publique,
 du fait notamment de leur construction, de leur aménagement et de leur implantation manifestement
@@ -277,9 +288,6 @@ inappropriés, à teneur des préavis des autorités compétentes dans les domai
 4;
 b) soient conformes à la vocation de la catégorie à laquelle l’entreprise appartient et contiennent uniquement
 l'équipement autorisé, tel que défini par le règlement d'exécution;
-Source SILGENEVE PUBLIC, 4
-
-rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
 c) répondent, le cas échéant, aux dispositions particulières prévues par la présente loi et son règlement
 d’exécution pour certaines catégories d’entreprises. Le règlement peut prévoir en particulier les exigences
 minimales en matière d'équipement des dancings et cabarets-dancings, telles qu'un dispositif de lutte
@@ -336,18 +344,16 @@ poursuivis par la présente loi.
 buvette associative.
 3 Le département est chargé de l'organisation des examens. Il peut déléguer des tâches opérationnelles aux
 groupements professionnels intéressés ou à toute autre entité intéressée qu'il juge compétente en la matière.
+Source SILGENEVE PUBLIC, 5
+
+rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
+
 Art. 17
 Dispense
 Le département peut dispenser de tout ou partie des examens les titulaires d'un diplôme jugé équivalent.
 Art. 18
-
 Cours facultatifs
-
-Source SILGENEVE PUBLIC, 5
-
-rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
 1 Le département peut confier l'organisation de cours facultatifs aux groupements professionnels intéressés ou
-
 à toute autre entité intéressée qu'il juge compétente en la matière.
 2 Il peut réexaminer périodiquement les compétences de ces groupements ou entités, afin d'assurer que les
 cours facultatifs répondent aux objectifs poursuivis par la présente loi.
@@ -411,15 +417,15 @@ relative.
 d'Etat précise les exigences en matière de présence et de responsabilités exercées par l'exploitant.
 3 En cas d’absence ponctuelle de l’entreprise, l’exploitant doit désigner un remplaçant compétent et l’instruire
 de ses devoirs. Le remplaçant assume également la responsabilité de l’exploitation.
+Source SILGENEVE PUBLIC, 6
+
+rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
 4 L'exploitant répond du comportement adopté par les personnes participant à l’exploitation ou à l’animation de
+
 l’entreprise dans l’accomplissement de leur travail.
 5 L’exploitant ou le propriétaire qui a qualité d’employeur doit respecter les dispositions relatives à la protection
 sociale des travailleurs et aux conditions de travail en usage à Genève dans son secteur d’activité. Le
 département peut lui demander en tout temps de signer auprès de l’office l’engagement correspondant.
-Source SILGENEVE PUBLIC, 6
-
-rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
-
 Art. 23
 Identification de l'exploitant et du propriétaire de l’entreprise – Rapports entre eux
 1 Le propriétaire qui n’entend pas se charger lui-même de l’exploitation de son entreprise est tenu d’annoncer
@@ -474,18 +480,17 @@ Dans la mesure où la vocation de l'établissement est d'accueillir une clientè
 respectivement de l'exploitant et du propriétaire de l'établissement, autoriser la restriction de l'accès dans
 l'établissement à cette seule clientèle.
 Art. 28
+
 Indication des prix
+Source SILGENEVE PUBLIC, 7
+
+rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
 Les prix nets des mets et boissons servis par les entreprises doivent être clairement indiqués à la clientèle.
 S'agissant des boissons, les quantités auxquelles se rapportent les prix doivent être également indiquées,
 conformément au droit fédéral.
 Art. 29
-
 Obligation de servir
-Source SILGENEVE PUBLIC, 7
-
-rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
 1 L’exploitant et le personnel des entreprises ont en principe l’obligation de servir toute personne disposée à
-
 payer les mets ou boissons qu’elle commande et ayant un comportement approprié à la catégorie et au style
 de l’établissement.
 2 L’exploitant est libre de limiter le service de mets à certaines heures du temps d’exploitation de son entreprise.
@@ -542,15 +547,16 @@ de pièces d’identité à présenter par ces derniers.
 3 L'exploitant qui effectue l'enregistrement électronique de l'identité des hôtes doit communiquer
 quotidiennement aux services de police ses fichiers d'arrivée de clients. L'exploitant utilisant les bulletins
 d’arrivée doit les remettre aux services de police, conformément aux directives de ces derniers.
+Source SILGENEVE PUBLIC, 8
+
+rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
 4 L'exploitant qui effectue l'enregistrement électronique de l'identité des hôtes doit conserver les données de
+
 l'année en cours et ce jusqu'à la fin du mois de janvier suivant. Il doit les transmettre aux services de police à
 leur demande. L'exploitant utilisant les bulletins d’arrivée doit les transcrire dans un livre de police, qui sera tenu
 en tout temps à la disposition des services de police.
 5 L’exploitant est tenu de respecter les conditions relatives à la capacité d’hébergement de son établissement
 et d'informer le département de toute augmentation ou diminution de cette capacité.
-Source SILGENEVE PUBLIC, 8
-
-rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
 
 Section 3
 
@@ -610,6 +616,9 @@ vocation de l’établissement.
 2 L'établissement doit être aménagé et équipé notamment contre le bruit, de manière à empêcher les nuisances
 à l'égard du voisinage.
 3 Seule une surface restreinte peut être affectée à l’animation.
+Source SILGENEVE PUBLIC, 9
+
+rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
 Art. 38
 Conditions d'accès fondées sur l'âge
 Dans son autorisation, le département peut fixer des conditions relatives à l’âge d’accès à l’établissement durant
@@ -618,9 +627,7 @@ les animations.
 Section 2
 
 Appareils de jeux
-Source SILGENEVE PUBLIC, 9
 
-rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
 Art. 39
 Installation et nombre
 1 L’installation de tout appareil de jeux est régie par la loi sur l’exercice des professions ou industries
@@ -685,16 +692,15 @@ Dispositions générales
 Art. 47
 Autorisation d'exploiter
 Le titre II, chapitre II, s'applique par analogie, à l'exception de l'article 9, lettre c.
+Source SILGENEVE PUBLIC, 10
+
+rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
 Art. 48
 Droits et obligations relatifs à l'exploitation des entreprises
 L'exploitant et le propriétaire d'un établissement de divertissement public sont tenus de respecter le titre II,
 chapitre III, qui s'applique par analogie, à l'exception de l'article 32.
 Art. 49
-
 Buvettes accessoires à un établissement de divertissement public
-Source SILGENEVE PUBLIC, 10
-
-rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
 Les buvettes accessoires à un établissement de divertissement public prennent l'une des formes prévues par
 l'article 3, lettres i, j ou k, et sont soumises aux dispositions du titre II, à l'exception des articles 32 et 36 à 38.
 
@@ -761,19 +767,17 @@ de l'article 31, alinéa 9.
 Titre IV
 
 Emoluments
+Source SILGENEVE PUBLIC, 11
+
+rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
 
 Art. 57
 Principes
 1 L'examen des demandes d'autorisations prévues par la présente loi donne lieu à perception d'émoluments,
 mis à la charge de l'exploitant propriétaire de l’entreprise. Lorsque l'exploitant n'est pas le propriétaire de
 l’entreprise, tous deux répondent solidairement du paiement des émoluments.
-Source SILGENEVE PUBLIC, 11
-
-rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
 2 Le candidat à l'obtention du diplôme doit également s’acquitter d’un émolument.
-3 Les
-
-communes peuvent prévoir des émoluments lorsqu’elles autorisent l’exploitation d’un événement de
+3 Les communes peuvent prévoir des émoluments lorsqu’elles autorisent l’exploitation d’un événement de
 divertissement public ou d’une terrasse.
 Art. 58
 Montant
@@ -831,27 +835,26 @@ qui a payé la taxe la part de celle-ci calculée au prorata du nombre de mois e
 de l’entreprise jusqu’à la fin de l’année civile. Le remboursement intervient sans intérêts.
 Art. 59D(1) Entreprises soumises à la taxe et montant
 1 Le montant de la taxe annuelle est fixé par le règlement d’exécution dans les limites suivantes :
-– en fonction de la surface utile des
+Source SILGENEVE PUBLIC, 12
+
+rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
+–
+
+en fonction de la surface utile des
 entreprises :
 a) cafés-restaurants et bars
 250 à 6 000 fr.
 b) dancings et cabarets-dancings
 1 500 à 8 000 fr.
-Source SILGENEVE PUBLIC, 12
-
-rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
-c)
-d)
-
-buvettes permanentes
+c) buvettes permanentes
 250 à 3 000 fr.
-buvettes permanentes de service
+d) buvettes permanentes de service
 restreint
 125 à 1 500 fr.
 – en fonction de la capacité d'hébergement :
 e) hôtels et autres établissements voués
-300 à 5 000 fr.
 à l’hébergement
+300 à 5 000 fr.
 2 Les buvettes d'événements et les buvettes associatives ne sont pas soumises à la taxe d'exploitation.
 
 Titre V
@@ -904,16 +907,14 @@ l’article 36.
 3 Sont notamment considérées comme graves les infractions aux dispositions de la présente loi relatives aux
 horaires d'ouverture et à la vente d'alcool, à la législation sur le travail (usages, LTr) et aux assurances sociales,
 les inconvénients engendrés pour le voisinage, ainsi que les animations organisées sans autorisation.
-4 Lorsqu’il a prononcé le retrait d’une autorisation d’exploiter, le département ne peut entrer en matière sur une
-nouvelle demande d’autorisation déposée par l'exploitant et/ou le propriétaire pendant un délai de 2 ans à
-compter du jour où la décision de retrait est entrée en force.
-
 Source SILGENEVE PUBLIC, 13
 
 rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
-5 Les
+4 Lorsqu’il a prononcé le retrait d’une autorisation d’exploiter, le département ne peut entrer en matière sur une
 
-mesures énumérées à l’alinéa 2 peuvent être prononcées cumulativement entre elles, ou avec des
+nouvelle demande d’autorisation déposée par l'exploitant et/ou le propriétaire pendant un délai de 2 ans à
+compter du jour où la décision de retrait est entrée en force.
+5 Les mesures énumérées à l’alinéa 2 peuvent être prononcées cumulativement entre elles, ou avec des
 mesures prononcées en application de l'article 15.
 Art. 64
 Mesures en cas de violation de l'interdiction de prête-nom
@@ -976,12 +977,13 @@ pleinement soumis à la présente loi.
 Nouvelles demandes
 2 Dès l’entrée en vigueur de la présente loi, le département traite toute demande d'autorisation sur la base de
 cette dernière.
-Continuation de l’exploitation
-3 Les personnes au bénéfice d’une autorisation d’exploiter délivrée sur la base de l’ancienne législation peuvent
-poursuivre l’exploitation de leur établissement et offrir les mêmes prestations, à condition qu’elles obtiennent
 Source SILGENEVE PUBLIC, 14
 
 rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
+Continuation de l’exploitation
+3 Les personnes au bénéfice d’une autorisation d’exploiter délivrée sur la base de l’ancienne législation peuvent
+
+poursuivre l’exploitation de leur établissement et offrir les mêmes prestations, à condition qu’elles obtiennent
 dans les 12 mois à compter de l’entrée en vigueur de la présente loi les éventuelles autorisations
 complémentaires ou de remplacement nécessaires, leur permettant d’offrir lesdites prestations.
 Obligations relatives à l’exploitation
@@ -1031,17 +1033,11 @@ coronavirus (COVID-19), du 13 mars 2020;
 b) requêtes trimestrielles : lorsqu'elles concernent le deuxième trimestre 2020;
 c) requêtes annuelles : lorsqu'elles ont été déposées avant la période d'interdiction susmentionnée.
 3 La taxe annuelle 2021 et 2022 prélevée auprès des entreprises visées à l’article 59D est supprimée. Les
-montants versés à ce titre sont restitués aux ayants droit concernés. (10)
+montants versés à ce titre sont restitués aux ayants droit concernés.(10)
 
 RSG
-I 2 22
 
 Intitulé
-
-L sur la restauration, le débit de
-boissons, l’hébergement et le
-divertissement
-Modifications :
 
 Date
 d'adoption
@@ -1049,13 +1045,15 @@ d'adoption
 Entrée en
 vigueur
 
-19.03.2015
-
-01.01.2016
-
 Source SILGENEVE PUBLIC, 15
 
 rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
+I 2 22
+
+L sur la restauration, le débit de
+boissons, l’hébergement et le
+divertissement
+Modifications :
 1. n. : titre IVA, 59A, 59B, 59C, 59D;
 n.t. : 14
 2. n.t. : 2/1b
@@ -1068,6 +1066,11 @@ n.t. : 14
 8. n. : 71/3
 9. n.t. : 2/2
 10. n.t. : 71/3
+11. n. : 4A
+
+19.03.2015
+
+01.01.2016
 
 19.03.2015
 
@@ -1086,6 +1089,7 @@ n.t. : 14
 04.03.2021
 26.03.2021
 28.01.2022
+23.03.2023
 
 01.01.2020
 13.02.2020
@@ -1094,5 +1098,6 @@ n.t. : 14
 04.03.2021
 22.05.2021
 26.03.2022
+01.07.2023
 
 Source SILGENEVE PUBLIC, 16
