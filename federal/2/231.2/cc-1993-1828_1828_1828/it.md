@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828"
 title: "Legge federale del 9 ottobre 1992 sulla protezione delle topografie di prodotti a semiconduttori (Legge sulle topografie, LTo)"
 short: "LTo"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20220101-it-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20230701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla protezione delle topografie di prodotti <br>a semicondut
 
 (Legge sulle topografie, LTo)
 
-del 9 ottobre 1992 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 9 ottobre 1992 (Stato 1° luglio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -115,17 +115,17 @@ A querela della parte lesa è punito con una pena detentiva fino a un anno o con
 - b. offre, aliena, dà in locazione, presta o mette altrimenti in circolazione oppure importa a tal fine topografie o copie delle stesse;
 - c.[^7] si rifiuta d’indicare all’autorità competente la provenienza degli oggetti in suo possesso illecitamente fabbricati o immessi sul mercato.
 
-<sup>2</sup> Chiunque commette a titolo commerciale un reato di cui al capoverso 1 è perseguito d’ufficio. È punito con una pena detentiva fino a cinque anni o con una pena pecuniaria. Con la pena detentiva è cumulata una pena pecuniaria.[^8]
+<sup>2</sup> Chiunque commette a titolo commerciale un reato di cui al capoverso 1 è perseguito d’ufficio. È punito con una pena detentiva fino a cinque anni o con una pena pecuniaria. ...[^8] [^9]
 
-###### Art. 12[^9] Intervento dell’Ufficio federale della dogana e della sicurezza dei confini
+###### Art. 12[^10] Intervento dell’Ufficio federale della dogana e della sicurezza dei confini
 
-L’intervento dell’Ufficio federale della dogana e della sicurezza dei confini è retto dagli articoli 75–77*h*della legge del 9 ottobre 1992[^10] sul diritto d’autore.
+L’intervento dell’Ufficio federale della dogana e della sicurezza dei confini è retto dagli articoli 75–77*h*della legge del 9 ottobre 1992[^11] sul diritto d’autore.
 
 # Capitolo 2: Registro delle topografie
 
 ###### Art. 13 Competenza
 
-L’Istituto federale della proprietà intellettuale[^11] (IPI)[^12] tiene il registro delle topografie.
+L’Istituto federale della proprietà intellettuale[^12] (IPI)[^13] tiene il registro delle topografie.
 
 ###### Art. 14 Deposito della domanda d’iscrizione
 
@@ -157,7 +157,7 @@ L’IPI procede alla radiazione totale o parziale della topografia se:
 
 Ognuno può, versando una tassa, consultare il registro e i documenti della domanda ed informarsi del contenuto di tali documenti.
 
-###### Art. 16a[^13] Comunicazione elettronica con le autorità
+###### Art. 16a[^14] Comunicazione elettronica con le autorità
 
 <sup>1</sup> Il Consiglio federale può autorizzare l’IPI a disciplinare le comunicazioni per via elettronica nel quadro delle disposizioni generali sull’amministrazione della giustizia federale.
 
@@ -169,7 +169,7 @@ Ognuno può, versando una tassa, consultare il registro e i documenti della doma
 
 <sup>5</sup> Le pubblicazioni dell’IPI possono essere fatte in forma elettronica; la versione elettronica è tuttavia determinante soltanto se i dati sono pubblicati esclusivamente in forma elettronica.
 
-###### Art. 17[^14]
+###### Art. 17[^15]
 
 # Capitolo 3: Disposizioni finali
 
@@ -199,24 +199,25 @@ Il Consiglio federale emana le disposizioni d’esecuzione.
 
 <sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-<sup>2</sup> Essa entra in vigore simultaneamente alla legge del 9 ottobre 1992[^15] sul diritto d’autore.
+<sup>2</sup> Essa entra in vigore simultaneamente alla legge del 9 ottobre 1992[^16] sul diritto d’autore.
 
-Data dell’entrata in vigore: 1° luglio 1993[^16] <br>Articolo 17: 1° gennaio 1994[^17]
+Data dell’entrata in vigore: 1° luglio 1993[^17] <br>Articolo 17: 1° gennaio 1994[^18]
 
 [^1]: RS 101
-[^2]: Nuovo testo giusta il n. 4 dell’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^2]: Nuovo testo giusta l’all. n. 4 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^3]: FF 1989 III 413
-[^4]: Nuovo testo giusta il n. 2 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^4]: Nuovo testo giusta l’all. n. 2 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^5]: RS 231.1
-[^6]: Nuovo testo giusta il n. 2 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^7]: Nuovo testo giusta il n. 2 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^8]: Nuovo testo giusta il n. 2 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^9]: Nuovo testo giusta il n. I 2 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore il 1° gen. 2022 (RU 2020 2743).
-[^10]: RS 231.1
-[^11]: Nuova espr. giusta il n. 3 dell’all. alla L del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109). Di detta mod. è tenuto conto in tutto il presente testo.
-[^12]: Nuovo testo giusta il n. 4 dell’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425). Di detta mod. è tenuto conto in tutto il presente testo.
-[^13]: Introdotto dal n. 3 dell’all. alla L del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
-[^14]: Abrogato dal n. 20 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^15]: RS 231.1
-[^16]: DCF del 26 apr. 1993.
+[^6]: Nuovo testo giusta l’all. n. 2 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^7]: Nuovo testo giusta l’all. n. 2 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^8]: Per. abrogato dal n. I 5 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^9]: Nuovo testo giusta l’all. n. 2 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^10]: Nuovo testo giusta il n. I 2 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore il 1° gen. 2022 (RU 2020 2743).
+[^11]: RS 231.1
+[^12]: Nuova espr. giusta l’all. n. 3 della L del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109). Di detta mod. è tenuto conto in tutto il presente testo.
+[^13]: Nuovo testo giusta l’all. n. 4 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425). Di detta mod. è tenuto conto in tutto il presente testo.
+[^14]: Introdotto dall’all. n. 3 della L del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
+[^15]: Abrogato dall’all. n. 20 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^16]: RS 231.1
 [^17]: DCF del 26 apr. 1993.
+[^18]: DCF del 26 apr. 1993.
