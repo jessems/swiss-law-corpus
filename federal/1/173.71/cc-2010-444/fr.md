@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/444"
 title: "Loi fédérale du 19 mars 2010 sur l'organisation des autorités pénales de la Confédération (Loi sur l'organisation des autorités pénales, LOAP)"
 short: "LOAP"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/444/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-444-20210101-fr-xml-5.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/444/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2010-444-20230701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’organisation des autorités pénales de la Confédéra
 
 (Loi sur l’organisation des autorités pénales, LOAP)[^1]*
 
-du 19 mars 2010 (État le 1<sup>er</sup> janvier 2021)
+du 19 mars 2010 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -711,18 +711,18 @@ La fourchette des émoluments est de 200 à 100 000 francs pour chacune des proc
 
 Les cantons sont chargés de l’exécution des peines et mesures suivantes ordonnées par les autorités pénales de la Confédération:
 
-- a. travail d’intérêt général;
+- a.[^50] …
 - b. peines privatives de liberté;
 - c. mesures thérapeutiques;
 - d. internement;
 - e. peines pécuniaires;
 - f. amendes;
 - g. cautionnements préventifs;
-- g<sup>bis</sup>.[^50] expulsions;
-- h. interdictions d’exercer une profession;
+- g<sup>bis</sup>.[^51] expulsions;
+- h.[^52] interdictions d’exercer une activité, interdictions de contact et interdictions géographiques;
 - i. interdictions de conduire.
 
-<sup>2</sup> L’autorité pénale de la Confédération désigne dans son prononcé le canton compétent en matière d’exécution, en application des art. 31 à 36 CPP[^51].
+<sup>2</sup> L’autorité pénale de la Confédération désigne dans son prononcé le canton compétent en matière d’exécution, en application des art. 31 à 36 CPP[^53].
 
 <sup>3</sup> Le canton compétent rend les ordonnances en matière d’exécution.
 
@@ -755,7 +755,7 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 <sup>1</sup> La période de fonction des membres du Ministère public de la Confédération qui ont été nommés par le Conseil fédéral sur la base de l’ancien droit est déterminée selon l’ancien droit.
 
-<sup>2</sup> La convention du 6 juillet 2007 entre le Tribunal fédéral et le Conseil fédéral sur la collaboration dans le domaine de l’infrastructure[^52] visée à l’art. 25*a*, al. 3, de la loi du 17 juin 2005 sur le Tribunal fédéral[^53] règle par analogie la collaboration entre le Tribunal pénal fédéral et le Département fédéral des finances jusqu’à la conclusion de la convention visée à l’art. 62, al. 3, de la présente loi.
+<sup>2</sup> La convention du 6 juillet 2007 entre le Tribunal fédéral et le Conseil fédéral sur la collaboration dans le domaine de l’infrastructure[^54] visée à l’art. 25*a*, al. 3, de la loi du 17 juin 2005 sur le Tribunal fédéral[^55] règle par analogie la collaboration entre le Tribunal pénal fédéral et le Département fédéral des finances jusqu’à la conclusion de la convention visée à l’art. 62, al. 3, de la présente loi.
 
 ###### Art. 79 Référendum et entrée en vigueur
 
@@ -763,7 +763,7 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2011[^54]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2011[^56]
 
 Annexe
 
@@ -775,14 +775,14 @@ I
 
 Les lois mentionnées ci-après sont abrogées:
 
-- 1. la loi du 4 octobre 2002 sur le Tribunal pénal fédéral[^55];
-- 2. la loi fédérale du 21 juin 2002 sur le siège du Tribunal pénal fédéral et celui du Tribunal administratif fédéral[^56].
+- 1. la loi du 4 octobre 2002 sur le Tribunal pénal fédéral[^57];
+- 2. la loi fédérale du 21 juin 2002 sur le siège du Tribunal pénal fédéral et celui du Tribunal administratif fédéral[^58].
 
 II
 
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-...[^57]
+…[^59]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -819,7 +819,7 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 [^33]: Nouvelle teneur selon le ch. I de la L du 17 mars 2017 (Création d’une cour d’appel au TPF), en vigueur depuis le 1er janv. 2019 (RO 2017 5769; FF 2013 6375, 2016 5983).
 [^34]: Introduit par le ch. I de la L du 17 mars 2017 (Création d’une cour d’appel au TPF), en vigueur depuis le 1er janv. 2019 (RO 2017 5769; FF 2013 6375, 2016 5983).
 [^35]: Introduit par le ch. I de la L du 17 mars 2017 (Création d’une cour d’appel au TPF), en vigueur depuis le 1er janv. 2019 (RO 2017 5769; FF 2013 6375, 2016 5983).
-[^36]: Nouvelle teneur selon le ch. I 3 de la LF du 16 mars 2012 (Augmentation de l'âge maximal des juges), en vigueur depuis le 1er déc. 2012 (RO 2012 5647; FF 2011 8255 8273).
+[^36]: Nouvelle teneur selon le ch. I 3 de la LF du 16 mars 2012 (Augmentation de l’âge maximal des juges), en vigueur depuis le 1er déc. 2012 (RO 2012 5647; FF 2011 8255 8273).
 [^37]: Abrogé par l’annexe ch. 6 de la LF du 17 juin 2011 (Examen des requêtes visant à lever l’immunité), avec effet au 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
 [^38]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
 [^39]: Nouvelle teneur selon le ch. I de la L du 17 mars 2017 (Création d’une cour d’appel au TPF), en vigueur depuis le 1er janv. 2019 (RO 2017 5769; FF 2013 6375, 2016 5983).
@@ -833,11 +833,13 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 [^47]: RS 172.010
 [^48]: RS 152.3
 [^49]: RS 312.0
-[^50]: Introduite par l’annexe ch. 4 de la LF du 20 mars 2015 (Mise en oeuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
-[^51]: RS 312.0
-[^52]: FF 2007 4991
-[^53]: RS 173.110
-[^54]: ACF du 31 mars 2010
-[^55]: [RO 2003 2133 2131 art. 3 3543 annexe ch. II 4 let. C, 2006 1205 annexe ch. 4 2197 annexe ch. 14 4213 ch. I 2, 2010 1881 annexe 1 ch. II 4]
-[^56]: [RO 2003 2163, 2005 4603 art. 5 ch. 2]
-[^57]: Les mod. peuvent être consultées au RO 2010 3267.
+[^50]: Abrogée par le ch. I 1 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, avec effet au 1er juil. 2023 (RO 2023 254; FF 2018 2889).
+[^51]: Introduite par l’annexe ch. 4 de la LF du 20 mars 2015 (Mise en oeuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
+[^52]: Nouvelle teneur selon le ch. I 1 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
+[^53]: RS 312.0
+[^54]: FF 2007 4991
+[^55]: RS 173.110
+[^56]: ACF du 31 mars 2010
+[^57]: [RO 2003 2133 2131 art. 3 3543 annexe ch. II 4 let. C, 2006 1205 annexe ch. 4 2197 annexe ch. 14 4213 ch. I 2, 2010 1881 annexe 1 ch. II 4]
+[^58]: [RO 2003 2163, 2005 4603 art. 5 ch. 2]
+[^59]: Les mod. peuvent être consultées au RO 2010 3267.
