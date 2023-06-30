@@ -4,8 +4,8 @@ sr: "510.518"
 eli: "https://fedlex.data.admin.ch/eli/cc/1950/1474_1519_1485"
 title: "Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/1474_1519_1485/20070101/de/xml/fedlex-data-admin-ch-eli-cc-1950-1474_1519_1485-20070101-de-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/1474_1519_1485/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1950-1474_1519_1485-20230701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Bundesgesetz <br>über den Schutz militärischer Anlagen
 
-vom 23. Juni 1950 (Stand am 1. Januar 2007)
+vom 23. Juni 1950 (Stand am 1. Juli 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 20 und 85 Ziffer 6 der Bundesverfassung[^1],<br>nach Einsicht in eine Botschaft des Bundesrates vom 13. Januar 1950[^2],
+gestützt auf die Artikel 20 und 85 Ziffer 6 der Bundesverfassung[^1], <br>nach Einsicht in eine Botschaft des Bundesrates vom 13. Januar 1950[^2],
 
 beschliesst:
 
@@ -68,7 +68,7 @@ Es ist verboten, in und ausserhalb der Schweiz ohne Bewilligung zu veröffentlic
 
 wer den Bestimmungen der Artikel 2–6 dieses Bundesgesetzes oder den sich darauf stützenden Erlassen und Massnahmen des Bundesrates, des VBS oder anderer zuständiger Amts- und Kommandostellen zuwiderhandelt,
 
-wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^4] Beide Strafen können verbunden werden. In leichten Fällen erfolgt disziplinarische Bestrafung.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft. In leichten Fällen erfolgt disziplinarische Bestrafung.[^4]
 
 <sup>2</sup> Die fahrlässige Begehung ist strafbar.
 
@@ -94,8 +94,8 @@ Datum des Inkrafttretens: 1. Januar 1951[^8]
 
 [^1]: [BS 1 3]
 [^2]: BBl 1950 I 121
-[^3]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^4]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+[^3]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^4]: Fassung gemäss Ziff. I 16 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^5]: SR 321.0
 [^6]: SR 321.0
 [^7]: [BS 5 563]
