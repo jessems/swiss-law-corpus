@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148"
 title: "Federal Act of 16 December 1983 on the Acquisition of Immovable Property in Switzerland by Foreign Non-Residents (ANRA)"
 short: "ANRA"
 lang: "en"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148/20210301/en/xml/fedlex-data-admin-ch-eli-cc-1984-1148_1148_1148-20210301-en-xml-3.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148/20230701/en/xml/fedlex-data-admin-ch-eli-cc-1984-1148_1148_1148-20230701-en-xml-6.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on the Acquisition of Immovable Property <br>in Switzerland by F
 
 (ANRA)
 
-of 16 December 1983 (Status as of 1 March 2021)
+of 16 December 1983 (Status as of 1 July 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -41,7 +41,6 @@ This Act limits the acquisition of immovable property by foreign non-residents, 
 No authorisation is required for acquisition if:
 
 - a. the immovable property serves as the permanent establishment for a trading, manufacturing or other form of commercial operation, for a skilled crafts business or for the practice of a liberal profession;
-
 - b. the immovable property serves the acquirer as a natural person as his or her main home at his or her lawful and effective place of residence; or
 - c. an exception under Article 7 applies.[^4]
 
@@ -415,7 +414,7 @@ Both actions must be brought:
 
 <sup>1</sup> Any person who wilfully executes a transaction that is null and void due to lack of authorisation or who as an heir requiring authorisation for an acquisition fails to apply for the same within the deadline is liable to a custodial sentence not exceeding three years or to a monetary penalty.[^50]
 
-<sup>2</sup> If the offender acts for commercial gain, the penalty is a custodial sentence not exceeding three years or monetary penalty of not less than 180 daily penalty units.[^51]
+<sup>2</sup> If the offender acts for commercial gain, the penalty is a custodial sentence of between six months and three years.[^51]
 
 <sup>3</sup> If the offender acts through negligence, the penalty is a fine not exceeding 50,000 francs.
 
@@ -571,7 +570,7 @@ The final provisions of the Amendment of 30 April 1997[^69] apply *mutatis mutan
 [^48]: Amended by Annex No 4 of the Civil Jurisdiction Act of 24 March 2000, in force since 1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 [^49]: SR 210
 [^50]: Amended by Art. 333 of the Criminal Code in the version of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459).
-[^51]: Amended by Art. 333 of the Criminal Code in the version of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459).
+[^51]: Amended by No I 2 of the FA of 17 Dec. 2021 on the Adaptation of Secondary Criminal Law to the Amended Law on Sanctions, in force since 1 July 2023 (AS 2023 254; BBl 2018 2827).
 [^52]: Amended by Art. 333 of the Criminal Code in the version of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459).
 [^53]: Amended by Art. 333 of the Criminal Code in the version of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459).
 [^54]: Amended by Art. 333 of the Criminal Code in the version of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459).
