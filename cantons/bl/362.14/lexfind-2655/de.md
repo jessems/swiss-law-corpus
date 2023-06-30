@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362.14"
 title: "Verordnung über die Finanzierung von Pflegeleistungen"
 lang: "de"
-version: "2023-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/362.14/versions/3433/show_as_json"
+version: "2023-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/362.14/versions/3625/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2655"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Finanzierung von Pflegeleistungen
 
-Vom 22.02.2011 (Stand 01.01.2023)
+Vom 22.02.2011 (Stand 01.07.2023)
 
 Der Regierungsrat des Kanton Basel-Landschaft,
 
@@ -50,7 +50,7 @@ beschliesst:
 
 ###### § 1<sup>ter</sup> \* Ermittlung des Pflegebedarfs in Alters- und Pflegeheimen
 
-<sup>1</sup> Für die Ermittlung des Pflegebedarfs in Alters- und Pflegeheimen sind die Instrumente BESA LK 2010 und RAI/RUG CH-Index 2016 zugelassen.
+<sup>1</sup> Für die Ermittlung des Pflegebedarfs in Alters- und Pflegeheimen sind die Instrumente BESA Leistungskatalog 2020 und interRAI LTCF zugelassen. \*
 
 <sup>2</sup> Ohne zugelassenes Bedarfsermittlungsinstrument besteht kein Anspruch auf eine Finanzierung der Pflegeleistungen durch die Gemeinde oder den Kanton. Die ungedeckten Kosten dürfen nicht der versicherten Person in Rechnung gestellt werden.
 
@@ -183,6 +183,7 @@ GS 37.0396
 | 27.09.2022 | 01.01.2023 | § 1<sup>bis</sup> Abs. 1 | geändert | GS 2022.078 |
 | 25.10.2022 | 01.10.2022 | § 1<sup>bis</sup> Abs. 1 | geändert | GS 2022.082 |
 | 25.10.2022 | 01.01.2023 | § 1<sup>bis</sup> Abs. 1 | geändert | GS 2022.083 |
+| 20.06.2023 | 01.07.2023 | § 1<sup>ter</sup> Abs. 1 | geändert | GS 2023.045 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -267,6 +268,7 @@ GS 37.0396
 | § 1<sup>bis</sup> Abs. 3 | 19.03.2019 | 01.04.2019 | geändert | GS 2019.013 |
 | § 1<sup>bis</sup> Abs. 4 | 20.03.2018 | 01.01.2018 | aufgehoben | GS 2018.020 |
 | § 1<sup>ter</sup> | 17.11.2020 | 01.01.2021 | eingefügt | GS 2020.091 |
+| § 1<sup>ter</sup> Abs. 1 | 20.06.2023 | 01.07.2023 | geändert | GS 2023.045 |
 | § 1a | 11.12.2012 | 01.01.2013 | eingefügt | GS 37.1211 |
 | § 1a Abs. 1 | 01.12.2015 | 01.01.2016 | geändert | GS 2015.078 |
 | § 1a Abs. 1, Bst. a. | 01.12.2015 | 01.01.2016 | geändert | GS 2015.078 |
