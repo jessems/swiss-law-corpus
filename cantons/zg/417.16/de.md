@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "417.16"
 title: "Verordnung über den Sportfonds"
 lang: "de"
-version: "2021-11-27"
-source: "https://bgs.zg.ch/api/de/texts_of_law/417.16/versions/2278/show_as_json"
+version: "2023-07-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/417.16/versions/2432/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20934"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Sportfonds \*
 
-Vom 4. Oktober 2005 (Stand 27. November 2021)
+Vom 4. Oktober 2005 (Stand 1. Juli 2023)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -41,7 +41,7 @@ beschliesst:
 <sup>1</sup> Der Regierungsrat verfügt – vorbehältlich § 15 – über den Sportfonds. Der Fonds wird geäufnet durch: \*
 
 - a) \* den Sportfonds-Anteil, soweit dieser im betreffenden Rechnungsjahr nicht ausgeschüttet wird;
-- b) den kantonalen Anteil aus dem Reingewinn oder der Gewinnausgleichsreserve der Schweizerischen Sport-Toto-Gesellschaft;
+- b) \* …
 - c) \* die Zinserträge des Sportfonds;
 - d) weitere Zuwendungen.
 
@@ -49,7 +49,7 @@ beschliesst:
 
 <sup>3</sup> Das Amt für Sport und Gesundheitsförderung verwaltet den Sportfonds. \*
 
-<sup>4</sup> Es veröffentlicht regelmässig auf seiner Homepage eine Zusammenstellung sämtlicher gesprochener Beiträge. \*
+<sup>4</sup> … \*
 
 ###### § 4 Beitragsberechtigung
 
@@ -320,6 +320,8 @@ GS 28, 497
 | 23.11.2021 | 27.11.2021 | § 15 Abs. 1 | geändert | GS 2021/060 |
 | 23.11.2021 | 27.11.2021 | § 16 Abs. 1 | geändert | GS 2021/060 |
 | 23.11.2021 | 27.11.2021 | § 17 Abs. 1 | geändert | GS 2021/060 |
+| 09.05.2023 | 01.07.2023 | § 3 Abs. 1, b) | aufgehoben | GS 2023/020 |
+| 09.05.2023 | 01.07.2023 | § 3 Abs. 4 | aufgehoben | GS 2023/020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -349,6 +351,7 @@ GS 28, 497
 | § 3 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/003 |
 | § 3 Abs. 1, a) | 27.01.2015 | 01.01.2015 | geändert | GS 2015/003 |
 | § 3 Abs. 1, a) | 14.01.2020 | 01.02.2020 | geändert | GS 2020/003 |
+| § 3 Abs. 1, b) | 09.05.2023 | 01.07.2023 | aufgehoben | GS 2023/020 |
 | § 3 Abs. 1, c) | 27.01.2015 | 01.01.2015 | geändert | GS 2015/003 |
 | § 3 Abs. 1, c) | 14.01.2020 | 01.02.2020 | geändert | GS 2020/003 |
 | § 3 Abs. 2 | 27.01.2015 | 01.01.2015 | eingefügt | GS 2015/003 |
@@ -357,6 +360,7 @@ GS 28, 497
 | § 3 Abs. 3 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/003 |
 | § 3 Abs. 3 | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
 | § 3 Abs. 4 | 27.01.2015 | 01.01.2015 | eingefügt | GS 2015/003 |
+| § 3 Abs. 4 | 09.05.2023 | 01.07.2023 | aufgehoben | GS 2023/020 |
 | § 4 Abs. 1 | 27.01.2015 | 01.01.2015 | geändert | GS 2015/003 |
 | § 4 Abs. 1, a) | 27.01.2015 | 01.01.2015 | eingefügt | GS 2015/003 |
 | § 4 Abs. 1, b) | 27.01.2015 | 01.01.2015 | eingefügt | GS 2015/003 |
