@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Loi fédérale du 15 décembre 2000 sur les médicaments et les dispositifs médicaux (Loi sur les produits thérapeutiques, LPTh)"
 short: "LPTh"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-422-20220101-fr-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2001-422-20230701-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les médicaments et les dispositifs médicaux[^1]*
 
 (Loi sur les produits thérapeutiques, LPTh)
 
-du 15 décembre 2000 (Etat le 1<sup>er</sup> janvier 2022)
+du 15 décembre 2000 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -308,7 +308,7 @@ L’institut prévoit des procédures simplifiées d’autorisation de mise sur 
 - [tab] a<sup>quater</sup>.[^54] les médicaments dont il est avéré, au moment du dépôt de la demande, qu’ils sont autorisés en tant que médicaments dans un canton depuis au moins 15 ans;
 - b. les médicaments de la médecine complémentaire;
 - c.[^55] ...
-- c<sup>bis</sup>.[^56] les phytomédicaments;
+- c<sup>bis</sup>*.*[^56] les phytomédicaments;
 - d.[^57] les médicaments qui sont fabriqués dans une pharmacie d’hôpital ou le service de radiopharmacie d’un hôpital et qui sont destinés aux besoins hospitaliers;
 - e. les médicaments qui sont fabriqués par l’armée et qui sont utilisés dans le cadre du service sanitaire coordonné;
 - f. les médicaments importants pour des maladies rares;
@@ -1771,13 +1771,13 @@ Est passible d’une peine privative de liberté de trois ans au plus ou d’une
 - j.[^240] propose, octroie, exige ou accepte un avantage pécuniaire ou un autre avantage pour le don de tissus humains ou des cellules humaines ou utilise de tels tissus ou cellules pour fabriquer les produits visés à l’art. 2*a*;
 - k.[^241] prélève ou utilise des tissus humains ou des cellules humaines pour fabriquer les produits visés à l’art. 2*a* en l’absence de consentement au prélèvement.
 
-<sup>2</sup> Est passible d’une peine privative de liberté de dix ans au plus, à laquelle peut s’ajouter une peine pécuniaire, ou d’une peine pécuniaire, quiconque, dans les cas prévus à l’al. 1, let. a à g et i à k:[^242]
+<sup>2</sup> Est passible d’une peine privative de liberté de dix ans au plus ou d’une peine pécuniaire quiconque, dans les cas prévus à l’al. 1, let. a à g et i à k:[^242]
 
 a. sait ou ne peut ignorer que cette infraction met concrètement en danger la santé humaine;
 
 - b. ayant agi par métier, réalise un chiffre d’affaires élevé ou un gain important.
 
-<sup>3</sup> Est passible d’une peine privative de liberté de dix ans au plus, à laquelle peut s’ajouter une peine pécuniaire, ou d’une peine pécuniaire, quiconque, dans les cas prévus à l’al. 1, let. a, c, d, f, g et i à k, agit en tant que membre d’une bande se livrant de manière systématique au trafic illicite de produits thérapeutiques.[^243]
+<sup>3</sup> Est passible d’une peine privative de liberté de dix ans au plus ou d’une peine pécuniaire quiconque, dans les cas prévus à l’al. 1, let. a, c, d, f, g et i à k, agit en tant que membre d’une bande se livrant de manière systématique au trafic illicite de produits thérapeutiques.[^243]
 
 <sup>4</sup> Si l’auteur agit par négligence, il est puni d’une peine pécuniaire. Dans les cas de peu de gravité, une amende peut être prononcée.[^244]
 
@@ -2168,8 +2168,8 @@ Le droit en vigueur est modifié comme suit:
 [^239]: Introduite par le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
 [^240]: Introduite par le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
 [^241]: Introduite par le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
-[^242]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
-[^243]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
+[^242]: Nouvelle teneur selon le ch. I 30 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^243]: Nouvelle teneur selon le ch. I 30 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^244]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
 [^245]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
 [^246]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
