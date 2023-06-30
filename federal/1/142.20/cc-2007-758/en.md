@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/758"
 title: "Federal Act of 16 December 2005 on Foreign Nationals (FNA)"
 short: "FNA"
 lang: "en"
-version: "2023-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20230401/en/xml/fedlex-data-admin-ch-eli-cc-2007-758-20230401-en-xml-5.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20230701/en/xml/fedlex-data-admin-ch-eli-cc-2007-758-20230701-en-xml-6.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on Foreign Nationals and Integration
 
 (Foreign Nationals and Integration Act, FNIA)<sup>[^1]</sup>
 
-of 16 December 2005 (Status as of 1 April 2023)
+of 16 December 2005 (Status as of 1 July 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -2391,30 +2391,30 @@ is liable on conviction to a custodial sentence not exceeding one year or to a m
 Any person who:
 
 - a. in Switzerland or abroad, facilitates the unlawful entry or departure or the unlawful period of stay in Switzerland of a foreign national or assists a foreign national to prepare for the same;
-- a<sup>bis</sup>.<sup>[^441]</sup> from within Switzerland facilitates the unlawful entry or departure or the unlawful period of stay in a Schengen State of a foreign national or assists a foreign national to prepare for the same;
+- a<sup>bis</sup>.[^441] from within Switzerland facilitates the unlawful entry or departure or the unlawful period of stay in a Schengen State of a foreign national or assists a foreign national to prepare for the same;
 - b. finds employment for a foreign national in Switzerland without the required permit;
 - c.[^442] facilitates the entry of a foreign national who has left Switzerland or the international transit zone of the airports into the sovereign territory of another state in violation of the entry provisions applicable there or assists that foreign national in preparing for such entry.
 
 is liable on conviction to a custodial sentence not exceeding one year or to a monetary penalty.
 
-<sup>2</sup> In minor cases, a fine may be imposed.
+<sup>2</sup> …[^443]
 
 <sup>3</sup>
 
-The penalty is a custodial sentence not exceeding five years or a monetary penalty and the custodial sentence must be combined with a fine if the offender:
+The penalty is a custodial sentence not exceeding five years or a monetary penalty if the offender:[^444]
 
 - a. acts intentionally for their own or another's unlawful financial gain; or
 - b. acts for an association or group that was formed for the purpose of the continued perpetration of this offence.
 
 ###### Art. 117 Employment of foreign nationals without a permit
 
-<sup>1</sup> Any person who as an employer wilfully employs foreign nationals who are not entitled to work in Switzerland, or any person who obtains a cross-border service in Switzerland for which the service provider has no permit is liable on conviction to a custodial sentence not exceeding one year or to a monetary penalty. In serious cases, the penalty is a custodial sentence not exceeding three years or a monetary penalty. The custodial sentence must be combined with a monetary penalty.
+<sup>1</sup> Any person who as an employer wilfully employs foreign nationals who are not entitled to work in Switzerland, or any person who obtains a cross-border service in Switzerland for which the service provider has no permit is liable on conviction to a custodial sentence not exceeding one year or to a monetary penalty. In serious cases, the penalty is a custodial sentence not exceeding three years or a monetary penalty. …[^445]
 
-<sup>2</sup> Any person who has a legally binding conviction under paragraph 1 and again commits offences under paragraph 1 within five years is liable on conviction to a custodial sentence not exceeding three years or a monetary penalty. The custodial sentence must be combined with a monetary penalty.
+<sup>2</sup> Any person who has a legally binding conviction under paragraph 1 and again commits offences under paragraph 1 within five years is liable on conviction to a custodial sentence not exceeding three years or a monetary penalty. …[^446]
 
-<sup>3</sup> If the offence is committed through negligence, the penalty is a fine not exceeding 20,000 francs.[^443]
+<sup>3</sup> If the offence is committed through negligence, the penalty is a fine not exceeding 20,000 francs.[^447]
 
-###### Art. 117a[^444] Breach of obligations to give notice of vacant positions
+###### Art. 117a[^448] Breach of obligations to give notice of vacant positions
 
 <sup>1</sup> Any person who wilfully breaches the obligation to give notice of vacant positions (Art. 21*a* para. 3) or the obligation to conduct an interview or an aptitude test (Art. 21*a*para. 4) is liable to a fine not exceeding 40 000 francs.
 
@@ -2428,7 +2428,7 @@ The penalty is a custodial sentence not exceeding five years or a monetary penal
 
 <sup>3</sup>
 
-The penalty is a custodial sentence not exceeding five years or a monetary penalty and the custodial sentence must be combined with a monetary penalty if the offender:
+The penalty is a custodial sentence not exceeding five years or a monetary penalty if the offender:[^449]
 
 - a. acts intentionally for their own or another's unlawful financial gain; or
 - b. acts for an association or group that was formed for the purpose of the continued perpetration of this offence.
@@ -2455,16 +2455,16 @@ Any person who wilfully or through negligence:
 - c. moves their place of residence to another canton without the required permit (Art. 37);
 - d. fails to comply with the conditions of the permit (Art. 32, 33 and 35);
 - e. fails to comply with the obligation to cooperate in obtaining identity documents (Art. 90 let. c);
-- f.[^445] fails to comply with the obligation to report under Article 85*a* paragraph 2 or fails to comply with the conditions relating to the report (Art. 85*a* paras 2 and 3);
-- g.[^446] refuses to allow or otherwise prevents verification by a supervisory body under Article 85*a*para. 4
+- f.[^450] fails to comply with the obligation to report under Article 85*a* paragraph 2 or fails to comply with the conditions relating to the report (Art. 85*a* paras 2 and 3);
+- g.[^451] refuses to allow or otherwise prevents verification by a supervisory body under Article 85*a*para. 4
 
 is liable on conviction to a fine.
 
 <sup>2</sup> In the case of offences against the implementing provisions of this Act, the Federal Council may provide for fines not exceeding 5000 francs.
 
-###### Art. 120a–120c[^447]
+###### Art. 120a–120c[^452]
 
-###### Art. 120d[^448] Improper processing of personal data in the SEM information system
+###### Art. 120d[^453] Improper processing of personal data in the SEM information system
 
 <sup>1</sup> Each competent authority shall ensure that the processing of personal data in the SEM information systems is proportionate to the objectives pursued and only takes place if it is required to fulfil the duties of the authority concerned.
 
@@ -2475,15 +2475,15 @@ The penalty shall be a fine for any person who:
 - a. processes personal data in the national visa system or the C-VIS for purposes other than those specified in Articles 109*a*–109*d*;
 - b. processes personal data in the EES for purposes other than those specified in Article 103*c*.
 
-###### Art. 120e[^449] Prosecution
+###### Art. 120e[^454] Prosecution
 
 <sup>1</sup> The prosecution and trial of offences under Articles 115–120 and 120*d* is the responsibility of the cantons. If an offence has been committed in more than one canton, then the canton that initiates the prosecution has jurisdiction.
 
-<sup>2</sup> ...[^450]
+<sup>2</sup> ...[^455]
 
-## Section 2 Administrative Penalties[^451]
+## Section 2 Administrative Penalties[^456]
 
-###### Art. 121[^452] Seizure and confiscation of documents
+###### Art. 121[^457] Seizure and confiscation of documents
 
 <sup>1</sup> Forged and falsified travel documents and identity papers, and genuine travel documents and identity papers where there is specific evidence that they are being used unlawfully may, as directed by of SEM, be forfeited to authorities or offices or seized for return to their rightful owners.
 
@@ -2491,7 +2491,7 @@ The penalty shall be a fine for any person who:
 
 <sup>3</sup> Identity papers under paragraph 1 include identity cards and other documents that indicate the identity of a foreign national.
 
-###### Art. 122 Misconduct by employers[^453]
+###### Art. 122 Misconduct by employers[^458]
 
 <sup>1</sup> If an employer repeatedly violates the provisions of this Act, the competent authority may refuse or only partially authorise the employer’s requests for the admission of foreign employees who are not entitled to be granted a permit.
 
@@ -2499,7 +2499,7 @@ The penalty shall be a fine for any person who:
 
 <sup>3</sup> An employer who has employed or sought to employ foreign employees who are not entitled to work shall assume any uncovered costs incurred by the community for subsistence, any accident or illness, and the return journey of the persons concerned.
 
-###### Art. 122a[^454] Violations of the duty of care by air carriers
+###### Art. 122a[^459] Violations of the duty of care by air carriers
 
 <sup>1</sup> Any air carrier that violates its duty of care under Article 92 paragraph 1 shall be required to pay 4000 francs for each person carried who is not in possession of the required travel documents, visa or residence documents. In serious cases, the penalty is 16 000 francs per person. In minor cases, proceedings may be waived.
 
@@ -2519,7 +2519,7 @@ There is no violation of the duty of care where:
 
 <sup>4</sup> The Federal Council may provide for exemptions from the penalty under paragraph 1, in particular in situations of war or natural disaster.
 
-###### Art. 122b[^455] Violations by air carriers of the duty to provide data
+###### Art. 122b[^460] Violations by air carriers of the duty to provide data
 
 <sup>1</sup> Any air carrier shall be charged 4000 francs for each flight in respect of which it violates its duty to provide data. In serious cases the penalty is 12 000 francs per flight. In minor cases, proceedings may be waived.
 
@@ -2532,7 +2532,7 @@ There is no violation of the duty to provide data where the air carrier proves t
 - a. it was impossible to provide the data in the case concerned for technical reasons for which the carrier was not responsible; or
 - b. it took all the organisational measures that can reasonably be required to prevent any violation of the duty to provide data.
 
-###### Art. 122c[^456] Common provisions on penalties for air carriers
+###### Art. 122c[^461] Common provisions on penalties for air carriers
 
 <sup>1</sup> Articles 122*a* and 122*b* apply irrespective of whether the duty of care or duty to provide data was violated in Switzerland or abroad.
 
@@ -2540,7 +2540,7 @@ There is no violation of the duty to provide data where the air carrier proves t
 
 <sup>3</sup>
 
-Proceedings are governed by the Administrative Procedure Act of 20 December 1968[^457]. They must be opened:
+Proceedings are governed by the Administrative Procedure Act of 20 December 1968[^462]. They must be opened:
 
 - a. in cases of a violation of the duty of care: two years at the latest after the refusal of entry in question;
 - b. in cases of a violation of the duty to provide data: two years at the latest after the date on which the data should have been provided in accordance with Article 104 paragraph 1.
@@ -2563,9 +2563,9 @@ Proceedings are governed by the Administrative Procedure Act of 20 December 1968
 
 <sup>2</sup> The cantons shall issue the required provisions for the implementation of this Act.
 
-###### Art. 124a[^458] Relationship between the order for expulsion from Switzerland and Directive 2008/115/EC
+###### Art. 124a[^463] Relationship between the order for expulsion from Switzerland and Directive 2008/115/EC
 
-Directive 2008/115/EC[^459] does not apply to ordering and enforcing an order for expulsion from Switzerland in accordance with Article 66*a* or 66*a*<sup>bis</sup> SCC[^460] or Article 49*a* or 49*a*<sup>bis</sup> MCC[^461].
+Directive 2008/115/EC[^464] does not apply to ordering and enforcing an order for expulsion from Switzerland in accordance with Article 66*a* or 66*a*<sup>bis</sup> SCC[^465] or Article 49*a* or 49*a*<sup>bis</sup> MCC[^466].
 
 ###### Art. 125 Repeal and amendment of current legislation
 
@@ -2583,11 +2583,11 @@ The repeal and the amendment of current legislation are regulated in the Annex.
 
 <sup>5</sup> Article 107 applies only to readmission and transit agreements concluded after 1 March 1999.
 
-<sup>6</sup> On the commencement of the Federal Act of 20 June 2003[^462] on the Information System for Foreign Nationals and Asylum Matters, Articles 108 and 109 shall be repealed.
+<sup>6</sup> On the commencement of the Federal Act of 20 June 2003[^467] on the Information System for Foreign Nationals and Asylum Matters, Articles 108 and 109 shall be repealed.
 
-###### Art. 126a[^463] Transitional provisions to the Amendment of 16 December 2005 to the AsylA[^464]
+###### Art. 126a[^468] Transitional provisions to the Amendment of 16 December 2005 to the AsylA[^469]
 
-<sup>1</sup> If there is a reason to issue an intermediate or final account in accordance with Article 87 of the AsylA in the version of 26 June 1998[^465], before the commencement the amendment of 16 December 2005 of the AsylA, the intermediate or final account and the netting of the account are effected in accordance with the previous legislation.
+<sup>1</sup> If there is a reason to issue an intermediate or final account in accordance with Article 87 of the AsylA in the version of 26 June 1998[^470], before the commencement the amendment of 16 December 2005 of the AsylA, the intermediate or final account and the netting of the account are effected in accordance with the previous legislation.
 
 <sup>2</sup> The Federal Council shall regulate the accounting procedure as well as the extent and the duration the special charge and the confiscation of assets of temporarily admitted persons who were in employment before the commencement of the Amendment of 16 December 2005 to the AsylA and for whom there was no reason to issue a final account in accordance with paragraph 1 at the time of the amendment of 16 December 2005 of the AsylA.
 
@@ -2597,31 +2597,31 @@ The repeal and the amendment of current legislation are regulated in the Annex.
 
 <sup>5</sup> For persons who were admitted at the time of the commencement of the Amendment of 16 December 2005, the Confederation shall pay the cantons flat-rate payments in accordance with Articles 88 paragraphs 1 and 2 and 89 of the AsylA for the duration of temporary admission, but for a maximum of seven years from the date of entry. In addition the Confederation shall pay the cantons to a one-time contribution for persons who were temporarily admitted at the time of the commencement of the Amendment of 16 December 2005 to the AsylA with the intention in particular of facilitating professional integration. The Federal Council shall determine the amount.
 
-<sup>6</sup> The current legislation applies to procedures in accordance with Article 20 paragraph 1 letter b of the Federal Act of 26 March 1931 on the Residence and Settlement of Foreign Nationals (ANAG) in its version of 19 December 2003[^466] that are pending at the time of the commencement of the Amendment of 16 December 2005 to the AsylA.
+<sup>6</sup> The current legislation applies to procedures in accordance with Article 20 paragraph 1 letter b of the Federal Act of 26 March 1931 on the Residence and Settlement of Foreign Nationals (ANAG) in its version of 19 December 2003[^471] that are pending at the time of the commencement of the Amendment of 16 December 2005 to the AsylA.
 
 <sup>7</sup> If temporary admission was revoked in a legally binding decision before the commencement of the Amendment of 16 December 2005 to the AsylA, the Confederation shall pay the cantons a one-time flat-rate payment of 15 000 francs, provided the persons concerned have not yet left Switzerland.
 
-###### Art. 126b[^467] Transitional provision to the Amendment of 11 December 2009
+###### Art. 126b[^472] Transitional provision to the Amendment of 11 December 2009
 
 Until the national visa system comes into force, Articles 109*c* and 120*d* are worded as follows:
 
-...[^468]
+...[^473]
 
-###### Art. 126c[^469] Transitional provision to the Amendment of 20 June 2014
+###### Art. 126c[^474] Transitional provision to the Amendment of 20 June 2014
 
 Administrative criminal proceedings relating to a violation of the duty of care or duty to provide data that are pending when the Amendment of 20 June 2014 to this Act comes into force shall be continued under the previous law.
 
-###### Art. 126d[^470] Transitional provision to the Amendment of 25 September 2015 to the AsylA
+###### Art. 126d[^475] Transitional provision to the Amendment of 25 September 2015 to the AsylA
 
 <sup>1</sup> The previous law applies for no longer than two years to asylum seekers whose application for asylum cannot be processed in the federal centres.
 
-<sup>2</sup> In pending proceedings under Articles 76 paragraph 1 letter b number 5 and 76*a* paragraph 3, Article 80 paragraph 1 third sentence and paragraph 2<sup>bis</sup>, Article 80*a* paragraphs 1 and 2 of this Act and Article 108 paragraph 4, 109 paragraph 3, 110 paragraph 4 letter b, 111 letter d AsylA[^471] apply in their previous version.
+<sup>2</sup> In pending proceedings under Articles 76 paragraph 1 letter b number 5 and 76*a* paragraph 3, Article 80 paragraph 1 third sentence and paragraph 2<sup>bis</sup>, Article 80*a* paragraphs 1 and 2 of this Act and Article 108 paragraph 4, 109 paragraph 3, 110 paragraph 4 letter b, 111 letter d AsylA[^476] apply in their previous version.
 
 ###### Art. 127 Coordination with the Schengen Association Agreements
 
 With the commencement the Schengen Association Agreements, this Act shall be amended as follows:
 
-...[^472]
+...[^477]
 
 ###### Art. 128 Referendum and commencement
 
@@ -2629,9 +2629,9 @@ With the commencement the Schengen Association Agreements, this Act shall be ame
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 January 2008[^473]<br>Articles 92–95, and 127: 12 December 2008[^474]
+Commencement date: 1 January 2008[^478]<br>Articles 92–95, and 127: 12 December 2008[^479]
 
-# Transitional Provision to the Amendment of 14 December 2012[^475]
+# Transitional Provision to the Amendment of 14 December 2012[^480]
 
 <sup>1</sup> Subject to paragraph 2 below, the new law applies to proceedings that are pending at the time that the Amendment of 14 December 2012 to this act comes into force.
 
@@ -2647,20 +2647,20 @@ Annex 1
 
 The Schengen Association Agreements comprise:
 
-- a. the Agreement of 26 October 2004[^476] between the Swiss Confederation, the European Union and the European Community on the association of that State with the implementation, application and development of the Schengen Acquis (SAA);
-- b. the Agreement of 26 October 2004[^477] in the form of an exchange of letters between the Council of the European Union and the Swiss Confederation on the Committees that assist the European Commission in the exercise of its executive powers;
-- c. the Agreement of 17 December 2004[^478] between the Swiss Confederation, the Republic of Iceland and the Kingdom of Norway on the Implementation, Application and Development of the Schengen Acquis and on the Criteria and Procedure for determining the State responsible for examining an application for asylum lodged in Switzerland, Iceland or Norway;
-- d. the Agreement of 28 April 2005[^479] between the Swiss Confederation and the Kingdom of Denmark on the implementation, application and development of those parts of the Schengen Acquis that are based on the provisions of Title IV of the Treaty establishing the European Community;
-- e. the Protocol of 28 February 2008[^480] between the Swiss Confederation, the European Union, the European Community and the Principality of Liechtenstein on the accession of the Principality of Liechtenstein to the Agreement between the Swiss Confederation, the European Union and the European Community on the association of the Swiss Confederation with the implementation, application and development of the Schengen Acquis.
+- a. the Agreement of 26 October 2004[^481] between the Swiss Confederation, the European Union and the European Community on the association of that State with the implementation, application and development of the Schengen Acquis (SAA);
+- b. the Agreement of 26 October 2004[^482] in the form of an exchange of letters between the Council of the European Union and the Swiss Confederation on the Committees that assist the European Commission in the exercise of its executive powers;
+- c. the Agreement of 17 December 2004[^483] between the Swiss Confederation, the Republic of Iceland and the Kingdom of Norway on the Implementation, Application and Development of the Schengen Acquis and on the Criteria and Procedure for determining the State responsible for examining an application for asylum lodged in Switzerland, Iceland or Norway;
+- d. the Agreement of 28 April 2005[^484] between the Swiss Confederation and the Kingdom of Denmark on the implementation, application and development of those parts of the Schengen Acquis that are based on the provisions of Title IV of the Treaty establishing the European Community;
+- e. the Protocol of 28 February 2008[^485] between the Swiss Confederation, the European Union, the European Community and the Principality of Liechtenstein on the accession of the Principality of Liechtenstein to the Agreement between the Swiss Confederation, the European Union and the European Community on the association of the Swiss Confederation with the implementation, application and development of the Schengen Acquis.
 
 # 2. Dublin Association Agreements
 
 The Dublin Association Agreements comprise:
 
-- a. the Agreement of 26 October 2004[^481] between the Swiss Confederation and the European Community on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in a member state or in Switzerland (DAA);
-- b. the Agreement of 17 December 2004[^482] between the Swiss Confederation, the Republic of Iceland and the Kingdom of Norway on the implementation, application and development of the Schengen Acquis and on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in Switzerland, Iceland or Norway;
-- c. the Protocol of 28 February 2008[^483] between the Swiss Confederation, the European Community and the Principality of Liechtenstein to the Agreement between the Swiss Confederation and the European Community on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in a member state or in Switzerland;
-- d. the Protocol of 28 February 2008[^484] between the Swiss Confederation, the European Community and the Principality of Liechtenstein on the accession of the Principality of Liechtenstein to the Agreement between the Swiss Confederation and the European Community on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in a member state or in Switzerland.
+- a. the Agreement of 26 October 2004[^486] between the Swiss Confederation and the European Community on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in a member state or in Switzerland (DAA);
+- b. the Agreement of 17 December 2004[^487] between the Swiss Confederation, the Republic of Iceland and the Kingdom of Norway on the implementation, application and development of the Schengen Acquis and on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in Switzerland, Iceland or Norway;
+- c. the Protocol of 28 February 2008[^488] between the Swiss Confederation, the European Community and the Principality of Liechtenstein to the Agreement between the Swiss Confederation and the European Community on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in a member state or in Switzerland;
+- d. the Protocol of 28 February 2008[^489] between the Swiss Confederation, the European Community and the Principality of Liechtenstein on the accession of the Principality of Liechtenstein to the Agreement between the Swiss Confederation and the European Community on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in a member state or in Switzerland.
 
 Annex 2
 
@@ -2670,13 +2670,13 @@ Annex 2
 
 I
 
-The Federal Act of 26 March 1931[^485] on the Residence and Settlement of Foreign Nationals is repealed.
+The Federal Act of 26 March 1931[^490] on the Residence and Settlement of Foreign Nationals is repealed.
 
 II
 
 The following federal acts are amended as follows:
 
-...[^486]
+...[^491]
 
 [^1]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
 [^2]: SR 101
@@ -3120,47 +3120,52 @@ The following federal acts are amended as follows:
 [^440]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
 [^441]: Inserted by No I of the FA of 18 June 2010 (Automated Border Controls, Documentation Advisers, MIDES Information System), in force since 1 Jan. 2011 (AS 2010 5755; BBl 2009 8881).
 [^442]: Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^443]: Inserted by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^444]: Inserted by No I of the FA of 16 Dec. 2016 (Controlling Immigration and Improving Implementation of the Free Movement Agreements), in force since 1 July 2018 (AS 2018 733; BBl 2016 3007).
-[^445]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^446]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^447]: Inserted by No I of the FA of 13 June 2008 (Amendments in implementation of the Schengen and Dublin Association Agreements) (AS 2008 5407; BBl 2007 7937). Repealed by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), with effect from 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^448]: Inserted by No I of the FA of 13 June 2008 (Amendments in implementation of the Schengen and Dublin Association Agreements) (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937). Amended by the Annex to the FD of 21 June 2019 (Adoption of the Legislation for Establishing and Using an Entry and Exit System [EES], Regulations [EU] 2017/2226 and 2017/2225), in force since 1 May 2022 (AS 2021 732; BBl 2019 175).
-[^449]: Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in force since 11 Oct. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
-[^450]: Repealed by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), with effect from 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^451]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 BBl 2013 2561). (AS 2015 3023;
-[^452]: Amended by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^453]: Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^454]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^455]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^456]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^457]: SR 172.021
-[^458]: Inserted by Annex 1 No 1 of the FD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
-[^459]: Directive 2008/115/EC of the European Parliament and of the Council of 16 Dec. 2008 on common standards and procedures in Member States for returning illegally staying third-country nationals, last amended by OJ. L 348 of 24.12.2008, p. 98.
-[^460]: SR 311.0
-[^461]: SR 321.0
-[^462]: SR 142.51
-[^463]: Inserted by No IV 2 of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,2007 5573; BBl 2002 3709).
-[^464]: SR 142.31
-[^465]: AS 1999 2262
-[^466]: AS 2004 1633
-[^467]: Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in force since 11 Oct. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
-[^468]: The amendments may be consulted under AS 2011 4449.
-[^469]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^470]: Inserted by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^471]: SR 142.31
-[^472]: The amendments may be consulted under AS 2007 5437.
-[^473]: FCD of 24 Oct. 2007
-[^474]: Art. 2 let. a of the O of 26 Nov. 2008 (AS 2008 5405 Art. 2 let. a).
-[^475]: AS 2013 4375; BBl 2010 4455, 2011 7325
-[^476]: SR 0.362.31
-[^477]: SR 0.362.1
-[^478]: SR 0.362.32
-[^479]: SR 0.362.33
-[^480]: SR 0.362.311
-[^481]: SR 0.142.392.68
-[^482]: SR 0.362.32
-[^483]: SR 0.142.393.141
-[^484]: SR 0.142.395.141
-[^485]: [BS 1 121; AS 1949 221; 1987 1665; 1988 332; 1990 1587 Art. 3 para. 2; 1991 362 No II 11, 1034 No III; 1995 146; 1999 1111, 2262 Annex No 1; 2000 1891 No IV 2; 2002 685 No I 1, 701 No I 1, 3988 Annex No 3; 2003 4557 Annex No II 2; 2004 1633 No I 1, 4655 No I 1; 2005 5685 Annex No 2; 2006 979 Art. 2 No 1, 1931 Art. 18 No 1, 2197 Annex No 3, 3459 Annex No 1, 4745; 2007 359 Annex No 1]
-[^486]: The amendments may be consulted under AS 2007 5437.
+[^443]: Repealed by No I 3 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^444]: Amended by No I 3 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^445]: Third sentence repealed by No I 3 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^446]: Second sentence repealed by No I 3 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^447]: Inserted by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^448]: Inserted by No I of the FA of 16 Dec. 2016 (Controlling Immigration and Improving Implementation of the Free Movement Agreements), in force since 1 July 2018 (AS 2018 733; BBl 2016 3007).
+[^449]: Amended by No I 3 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^450]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^451]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^452]: Inserted by No I of the FA of 13 June 2008 (Amendments in implementation of the Schengen and Dublin Association Agreements) (AS 2008 5407; BBl 2007 7937). Repealed by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), with effect from 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^453]: Inserted by No I of the FA of 13 June 2008 (Amendments in implementation of the Schengen and Dublin Association Agreements) (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937). Amended by the Annex to the FD of 21 June 2019 (Adoption of the Legislation for Establishing and Using an Entry and Exit System [EES], Regulations [EU] 2017/2226 and 2017/2225), in force since 1 May 2022 (AS 2021 732; BBl 2019 175).
+[^454]: Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in force since 11 Oct. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
+[^455]: Repealed by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), with effect from 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^456]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 BBl 2013 2561). (AS 2015 3023;
+[^457]: Amended by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^458]: Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^459]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^460]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^461]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^462]: SR 172.021
+[^463]: Inserted by Annex 1 No 1 of the FD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
+[^464]: Directive 2008/115/EC of the European Parliament and of the Council of 16 Dec. 2008 on common standards and procedures in Member States for returning illegally staying third-country nationals, last amended by OJ. L 348 of 24.12.2008, p. 98.
+[^465]: SR 311.0
+[^466]: SR 321.0
+[^467]: SR 142.51
+[^468]: Inserted by No IV 2 of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,2007 5573; BBl 2002 3709).
+[^469]: SR 142.31
+[^470]: AS 1999 2262
+[^471]: AS 2004 1633
+[^472]: Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in force since 11 Oct. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
+[^473]: The amendments may be consulted under AS 2011 4449.
+[^474]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^475]: Inserted by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^476]: SR 142.31
+[^477]: The amendments may be consulted under AS 2007 5437.
+[^478]: FCD of 24 Oct. 2007
+[^479]: Art. 2 let. a of the O of 26 Nov. 2008 (AS 2008 5405 Art. 2 let. a).
+[^480]: AS 2013 4375; BBl 2010 4455, 2011 7325
+[^481]: SR 0.362.31
+[^482]: SR 0.362.1
+[^483]: SR 0.362.32
+[^484]: SR 0.362.33
+[^485]: SR 0.362.311
+[^486]: SR 0.142.392.68
+[^487]: SR 0.362.32
+[^488]: SR 0.142.393.141
+[^489]: SR 0.142.395.141
+[^490]: [BS 1 121; AS 1949 221; 1987 1665; 1988 332; 1990 1587 Art. 3 para. 2; 1991 362 No II 11, 1034 No III; 1995 146; 1999 1111, 2262 Annex No 1; 2000 1891 No IV 2; 2002 685 No I 1, 701 No I 1, 3988 Annex No 3; 2003 4557 Annex No II 2; 2004 1633 No I 1, 4655 No I 1; 2005 5685 Annex No 2; 2006 979 Art. 2 No 1, 1931 Art. 18 No 1, 2197 Annex No 3, 3459 Annex No 1, 4745; 2007 359 Annex No 1]
+[^491]: The amendments may be consulted under AS 2007 5437.
