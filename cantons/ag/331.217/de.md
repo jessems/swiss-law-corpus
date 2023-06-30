@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "331.217"
 title: "Verordnung über die gemeinwirtschaftlichen Leistungen"
 lang: "de"
-version: "2022-12-27"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/331.217/versions/3279/show_as_json"
+version: "2023-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/331.217/versions/3324/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33108"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die gemeinwirtschaftlichen Leistungen
 
 (GWLV)
 
-Vom 11.11.2020 (Stand 27.12.2022)
+Vom 11.11.2020 (Stand 01.07.2023)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -57,7 +57,7 @@ beschliesst:
 
 <sup>2</sup> Nachfolgende Leistungen werden mit einer jährlichen Pauschale in maximal der genannten Höhe abgegolten:
 
-- a) Betrieb der Sanitätsnotrufzentrale: Fr. 1,8 Mio.,
+- a) \* Betrieb der Sanitätsnotrufzentrale: Fr. 2,208 Mio.,
 - b) Massnahmen des Kindes- und Erwachsenenschutzrechts: Fr. 0,5 Mio.,
 - c) \* Bereitstellung und Unterhalt von geschützten Operationssälen (GOPS): In Abhängigkeit der Grösse Fr. 20'000.– oder Fr. 30'000.–,
 - d) \* Spitalseelsorge: Fr. 0,5 Mio. pro Jahr.
@@ -127,6 +127,7 @@ Trivigno
 | 21.12.2022 | 27.12.2022 | § 4 Abs. 3, lit. h) | eingefügt | 2023/01-02 |
 | 21.12.2022 | 27.12.2022 | § 4 Abs. 3, lit. i) | eingefügt | 2023/01-02 |
 | 21.12.2022 | 27.12.2022 | § 6 Abs. 1 | geändert | 2023/01-02 |
+| 31.05.2023 | 01.07.2023 | § 4 Abs. 2, lit. a) | geändert | 2023/05-08 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -140,6 +141,7 @@ Trivigno
 | § 3 Abs. 1, lit. m) | 21.12.2022 | 27.12.2022 | eingefügt | 2023/01-02 |
 | § 3 Abs. 1, lit. n) | 21.12.2022 | 27.12.2022 | eingefügt | 2023/01-02 |
 | § 3 Abs. 1, lit. o) | 21.12.2022 | 27.12.2022 | eingefügt | 2023/01-02 |
+| § 4 Abs. 2, lit. a) | 31.05.2023 | 01.07.2023 | geändert | 2023/05-08 |
 | § 4 Abs. 2, lit. c) | 21.12.2022 | 27.12.2022 | geändert | 2023/01-02 |
 | § 4 Abs. 2, lit. d) | 21.12.2022 | 27.12.2022 | eingefügt | 2023/01-02 |
 | § 4 Abs. 3, lit. a) | 21.12.2022 | 27.12.2022 | geändert | 2023/01-02 |
