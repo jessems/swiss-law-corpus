@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/298_298_298"
 title: "Ordonnance du 21 janvier 1991 sur les réserves d'oiseaux d'eau et de migrateurs d'importance internationale et nationale (OROEM)"
 short: "OROEM"
 lang: "fr"
-version: "2015-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20150715/fr/xml/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20150715-fr-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20230701-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les réserves d’oiseaux d’eau et de migrateurs<br>d’impo
 
 (OROEM)
 
-du 21 janvier 1991 (Etat le 15 juillet 2015)
+du 21 janvier 1991 (État le 1<sup>er</sup> juillet 2023)
 
 Le Conseil fédéral suisse,
 
@@ -261,7 +261,7 @@ Annexe 1
 | 2 | Stein am Rhein | SH, TG | 1991 | 2001/2009 |
 | 3 | Klingnauerstausee | AG | 1991 | 2009 |
 | 4 | Fanel–Chablais de Cudrefin, Pointe <br>de Marin | BE, FR, <br>VD, NE | 1991 | 2001/2009/2015 |
-| 5 | Chevroux jusqu’à Portalban | FR, VD | 1991 | 2001/2015 |
+| 5 | Chevroux jusqu’à Portalban | FR, VD | 1991 | 2001/2015/2023 |
 | 6 | Yvonand jusqu’à Cheyres | FR, VD | 1991 | 2001/2015 |
 | 7 | Grandson jusqu’à Champ-Pittet | VD | 1991 | 2001/2015 |
 | 8 | Les Grangettes | VD, VS | 1991 | 2001/2009 |
@@ -316,7 +316,7 @@ Annexe 2
 [^14]: Nouvelle expression selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2209).
 [^15]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2209).
 [^16]: RS 748.132.3
-[^17]: Introduite par le ch. 7 de l’annexe à l’O du 14 mai 2014 sur les atterrissages en campagne (RO 2014 1339). Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2209).
+[^17]: Introduite par l’annexe ch. 7 de l’O du 14 mai 2014 sur les atterrissages en campagne (RO 2014 1339). Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2209).
 [^18]: Introduite par le ch. I de l’O du 13 mai 2009 (RO 2009 2525). Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2209).
 [^19]: Introduite par le ch. I de l’O du 13 mai 2009, en vigueur depuis le 1er juil. 2009 (RO 2009 2525).
 [^20]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2209).
