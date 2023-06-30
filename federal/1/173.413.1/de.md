@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/892"
 title: "Geschäftsreglement vom 28. September 2011 für das Bundespatentgericht (GR-PatGer)"
 short: "GR-PatGer"
 lang: "de"
-version: "2018-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/892/20180801/de/xml/fedlex-data-admin-ch-eli-cc-2011-892-20180801-de-xml-5.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/892/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2011-892-20230701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Geschäftsreglement<br>für das Bundespatentgericht
 
 (GR-PatGer)
 
-vom 28. September 2011 (Stand am 1. August 2018)
+vom 28. September 2011 (Stand am 1. Juli 2023)
 
 Das Bundespatentgericht (BPatGer),
 
@@ -107,7 +107,9 @@ Sie oder er ist zuständig für:
 
 <sup>3</sup> Für die Hauptverhandlung wird der Spruchkörper nach dem zweiten Schriftenwechsel nötigenfalls ergänzt. Ist vorher schon ein Entscheid des Gerichts erforderlich, so wird der Spruchkörper entsprechend früher ergänzt.
 
-<sup>4</sup> Die Richterinnen und Richter werden nach ihrer Sachkunde ausgewählt. Dabei ist eine möglichst ausgeglichene Belastung der Richterinnen und Richter anzustreben.
+<sup>4</sup> Die Richterinnen und Richter werden nach ihrer Sachkunde und ihren Sprachkenntnissen ausgewählt. Dabei ist eine möglichst ausgeglichene Belastung der Richterinnen und Richter anzustreben.[^3]
+
+<sup>5</sup> Eine Anpassung eines Spruchkörpers kann nur aus wichtigen sachlichen Gründen erfolgen. Absatz 4 ist sinngemäss anwendbar. Die Parteien werden über die Gründe für die Anpassung informiert.[^4]
 
 ###### Art. 8 Andere Beschäftigungen der Richterinnen und Richter
 
@@ -132,7 +134,7 @@ Sie sind ausserdem zuständig für:
 
 ###### Art. 10 Mitteilungspflicht
 
-<sup>1</sup> Jede Gerichtsperson legt gegenüber der Verwaltungskommission mögliche Ausstandsgründe nach Artikel 47 Absatz 1 der Zivilprozessordnung[^3] unverzüglich und unabhängig vom Verfahrensstand offen.
+<sup>1</sup> Jede Gerichtsperson legt gegenüber der Verwaltungskommission mögliche Ausstandsgründe nach Artikel 47 Absatz 1 der Zivilprozessordnung[^5] unverzüglich und unabhängig vom Verfahrensstand offen.
 
 <sup>2</sup> Erachtet die betroffene Gerichtsperson einen Grund als gegeben, so tritt sie von sich aus in den Ausstand.
 
@@ -146,17 +148,17 @@ Die Verwaltungskommission entscheidet unter Ausschluss der betroffenen Gerichtsp
 
 <sup>1</sup> Die Entscheidfindung erfolgt auf dem Weg der Aktenzirkulation oder durch nicht öffentliche, mündliche Beratung.
 
-<sup>2</sup> Das Zirkulationsverfahren wird von der Präsidentin oder vom Präsidenten geleitet.
+<sup>2</sup> …[^6]
 
-<sup>3</sup> Parteiverhandlungen und mündliche Beratungen werden von der Präsidentin oder vom Präsidenten geleitet, sofern sie oder er zum Spruchkörper gehört. In den übrigen Fällen liegt die Leitung bei der Instruktionsrichterin oder beim Instruktionsrichter.
+<sup>3</sup> Das Zirkulationsverfahren, Parteiverhandlungen und mündliche Beratungen werden von der Instruktionsrichterin oder vom Instruktionsrichtergeleitet.[^7]
 
-###### Art. 13 Genehmigung der Urteilsbegründung und abweichende Meinung[^4]
+###### Art. 13 Genehmigung der Urteilsbegründung und abweichende Meinung[^8]
 
 <sup>1</sup> Wird ein Entscheid im Zirkulationsverfahren gefällt, so kann die Urteilsbegründung nach Abschluss der Zirkulation nur geändert werden, wenn alle beteiligten Richterinnen und Richter einverstanden sind; vorbehalten bleiben redaktionelle Änderungen.
 
 <sup>2</sup> Wird ein Entscheid an einer Beratung gefällt, so wird die schriftliche Urteilsbegründung bei den beteiligten Richterinnen und Richtern zur Genehmigung in Zirkulation gesetzt; Absatz 1 gilt sinngemäss.
 
-<sup>3</sup> Eine Gerichtsperson kann bei einem Mehrheitsentscheid ihre abweichende Meinung im Anhang zum Entscheid zum Ausdruck bringen. Dieser Anhang wird mit dem Entscheid veröffentlicht.[^5]
+<sup>3</sup> Eine Gerichtsperson kann bei einem Mehrheitsentscheid ihre abweichende Meinung im Anhang zum Entscheid zum Ausdruck bringen. Dieser Anhang wird mit dem Entscheid veröffentlicht.[^9]
 
 ###### Art. 14 Unterzeichnung der Entscheide
 
@@ -166,9 +168,9 @@ Die Verwaltungskommission entscheidet unter Ausschluss der betroffenen Gerichtsp
 
 # 5. Abschnitt: Bild- und Tonaufnahmen
 
-###### Art. 15
+###### Art. 15[^10]
 
-Bild- und Tonaufnahmen sind in den Räumlichkeiten des Bundespatentgerichts untersagt.
+Bild- und Tonaufnahmen sind ohne vorgängige Zustimmung der Präsidentin oder des Präsidenten in den Räumlichkeiten des Bundespatentgerichts untersagt.
 
 # 6. Abschnitt: Schlussbestimmung
 
@@ -178,6 +180,11 @@ Dieses Reglement tritt am 1. Januar 2012 in Kraft.
 
 [^1]: SR 173.41
 [^2]: Ausdruck gemäss Ziff. I der V des BPatGer vom 24. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2019 3327). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^3]: SR 272
-[^4]: Fassung gemäss Ziff. I der V des BPatGer vom 12. Dez. 2012, in Kraft seit 1. April 2013 (AS 2013 673).
-[^5]: Eingefügt durch Ziff. I der V des BPatGer vom 12. Dez. 2012, in Kraft seit 1. April 2013 (AS 2013 673).
+[^3]: Fassung gemäss Ziff. I der V des BPatGer vom 30. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 299).
+[^4]: Eingefügt durch Ziff. I der V des BPatGer vom 30. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 299).
+[^5]: SR 272
+[^6]: Aufgehoben durch Ziff. I der V des BPatGer vom 30. Mai 2023, mit Wirkung seit 1. Juli 2023 (AS 2023 299).
+[^7]: Fassung gemäss Ziff. I der V des BPatGer vom 30. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 299).
+[^8]: Fassung gemäss Ziff. I der V des BPatGer vom 12. Dez. 2012, in Kraft seit 1. April 2013 (AS 2013 673).
+[^9]: Eingefügt durch Ziff. I der V des BPatGer vom 12. Dez. 2012, in Kraft seit 1. April 2013 (AS 2013 673).
+[^10]: Fassung gemäss Ziff. I der V des BPatGer vom 30. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 299).
