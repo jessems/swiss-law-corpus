@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "922.100"
 title: "Ausführungsreglement zum Jagdgesetz"
 lang: "de"
-version: "2022-07-08"
-source: "https://www.lexfind.ch/tolv/219698/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230821/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18797"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ausführungsreglement zum Jagdgesetz
 (ReKJSG)
-vom 16.06.2021 (Stand 08.07.2022)
+vom 16.06.2021 (Stand 01.07.2023)
 
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 57 Absatz 1 der Kantonsverfassung;
@@ -22,18 +22,19 @@ eingesehen den Artikel 53 Absatz 2 des Jagdgesetzes vom 30. Januar 1991
 auf Antrag des für die Jagd zuständigen Departements,
 beschliesst:1)
 
-1 Jagdausbildung
+1 Ausbildung und Prüfung von Jungjägerkandidaten *
 Art. 1
 
 Grundsätze
 
-Zur Erlangung des Jagdpatentes hat der Kandidat nach Absolvierung der
-obligatorischen zweijährigen Ausbildung in Theorie und Praxis eine schriftliche und mündliche Eignungsprüfung sowie eine Schiessprüfung mit Büchse
-und Flinte zu bestehen.
+Zur Erlangung des Jagdpatentes muss der Kandidat die obligatorische
+Ausbildung in Praxis und Theorie absolvieren sowie eine Schiessprüfung
+und eine Theorieprüfung bestehen (nachfolgend: Ausbildung). *
 1
 
-Kein Jagdpatent darf einer Person ausgegeben werden, wenn diese zur
-Annahme Anlass gibt, dass sie sich selbst oder Dritte durch den Waffenbesitz gefährdet.
+Die Zulassung zu der Ausbildung und die Ausgabe eines Jagdpatentes ist
+nicht möglich für Personen, welche die Bedingungen für den Erhalt eines
+Jagdpatentes im Sinne von Artikel 13 KJSG nicht erfüllen. *
 2
 
 Die Dienststelle für Jagd, Fischerei und Wildtiere (nachfolgend: DJFW) ist
@@ -42,9 +43,16 @@ gesamte Durchführung der Ausbildung und der notwendigen Prüfungen an
 den Kantonalen Walliser Jägerverband (nachfolgend: KWJV) delegieren.
 3
 
-Wenn ein Kandidat die Prüfung nicht bestanden hat, ist er nicht verpflichtet,
-die Ausbildungskurse erneut zu besuchen.
 4
+
+…*
+
+Art. 2
+1
+
+Ausbildung
+
+Die Ausbildung erstreckt sich über 2 Jahre. *
 
 In diesem Reglement gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann und Frau.
 * Änderungstabellen am Schluss des Erlasses
@@ -53,78 +61,61 @@ In diesem Reglement gilt jede Bezeichnung der Person, des Status oder der Funkti
 1
 
 922.100
-Art. 2
-1
-
-Ausbildung
-
-Die Ausbildung dauert mindestens 2 Jahre.
-
-Das Programm des ersten Jahres besteht in einer praktischen Ausbildung
-von mindestens 50 Stunden. Es beinhaltet namentlich folgende Themengebiete:
+Das Programm des ersten Ausbildungsjahres besteht in einer praktischen
+Ausbildung von mindestens 50 Stunden. Es beinhaltet namentlich folgende
+Themengebiete: *
 2
 
-a)
-b)
+a) * Kenntnis von Wildtieren und ihren Habitaten;
+b) * Kenntnis über die Umwelt, die Biodiversität und die Ökologie;
 c)
-d)
-e)
-
-Kenntnis der wildlebenden Tiere und deren Lebensräume;
-Kenntnis der Umwelt, der Biodiversität und der Ökologie;
 Kenntnis von Jagd- und Schweisshunden und deren praktischer Einsatz;
+d)
 Schiessen, Waffenhandhabung und Waffenkenntnis;
-nützliche, von der DJFW bestimmte Arbeiten, jedoch maximal 10 Stunden.
-
+e) * nützliche, von der DJFW bestimmte Arbeiten, im Umfang von maximal
+10 Stunden.
 Die Prüfungskommission legt die Mindeststundenzahl, welche in jedem
 Themengebiet für die Zulassung zur Prüfung geleistet werden muss, fest.
 Wer aus triftigen Gründen einen Ausbildungstag versäumt hat, kann diesen
-an einem von der DJFW organisierten zusätzlichen Ausbildungstag nachholen.
+an einem von der DJFW organisierten zusätzlichen Ausbildungstag nachholen. *
 3
 
-Das zweite Jahr umfasst eine theoretische Ausbildung von mindestens 7
-Ausbildungstagen und enthält namentlich folgendes Ausbildungsprogramm:
+Das zweite Ausbildungsjahr umfasst eine theoretische Ausbildung von mindestens 7 Ausbildungstagen und enthält namentlich folgendes Ausbildungsprogramm: *
 4
 
-a)
-
-b)
-c)
+a) * Gesetzgebung über die Jagd und den Schutz wildlebender Säugetiere
+und Vögel sowie mit der Jagd in Verbindung stehende Gesetzgebungen;
+b) * Jagdethik, Biodiversität und Ökologie;
+c) * Kenntnis über wildlebende Säugetiere, Vögel und deren Habitate;
 d)
-e)
-f)
-g)
-
-Jagdgesetzgebung über die Jagd und den Schutz wildlebender Säugetiere und Vögel und mit der Jagd in Verbindung stehende Gesetzgebungen;
-Jagdethik, Biodiversität, Ökologie;
-Kenntnis der wildlebenden Säugetiere, Vögel und deren Habitate;
 Jagdtechnik und Jagdpraxis;
+e)
 Jagd- und Schweisshunde;
+f)
 Jagdwaffen und -munition;
+g)
 Wildtierkrankheiten und Wildschäden.
-
-Ein Kandidat, der sich im Kurs in störender Weise aufführt oder das notwendige Interesse offensichtlich vermissen lässt, wird auf Bericht des jeweiligen Instruktors von der DJFW vom weiteren Kursbesuch ausgeschlossen.
-Der Kandidat hat im Falle eines Ausschlusses keinen Anspruch auf Rückerstattung der Einschreibegebühr.
+Die DJFW ist ermächtigt, einen Kandidaten aus triftigen Gründen von der
+Ausbildung auszuschliessen. *
 5
 
-2
-
-922.100
 Art. 3
 
 Schiessstände
 
-Die Trainings- und Prüfungsschiessen werden auf den von der DJFW in
-den verschiedenen Regionen bezeichneten Ständen durchgeführt.
+Die Trainings- und Prüfungsschiessen werden auf den von der DJFW bezeichneten Ständen durchgeführt. *
 1
 
 Die DJFW kann zwischen den hierfür anerkannten Ständen einen Turnus
 festlegen.
 2
 
+2
+
+922.100
 Art. 4
 
-Anmeldung zu den Ausbildungskursen
+Anmeldung zu der Ausbildung *
 
 Wer sich für die Ausbildungskurse anmeldet, muss bis zum 31. Dezember
 des laufenden Jahres das 18. Altersjahr erfüllt haben und es darf kein Grund
@@ -135,8 +126,9 @@ Die Einschreibung muss bis spätestens am 1. Oktober des laufenden
 Jahres erfolgen.
 2
 
-Die Einschreibung ist sowohl für die praktische wie die theoretische Ausbildung nur für eine Dauer von 2 Jahren gültig. Nach Ablauf dieser Zeit ist eine
-neue Anmeldung erforderlich.
+Die Einschreibung ist für die nächste Session gültig. Zwischen dem ersten
+besuchten Kurs und dem Bestehen der Theorieprüfung dürfen nicht mehr
+als 5 Jahre liegen. Nach Ablauf dieser Frist ist eine neue Anmeldung erforderlich und der Kandidat muss die gesamte Ausbildung wiederholen. *
 3
 
 Art. 5
@@ -150,40 +142,34 @@ Die Prüfung erstreckt sich auf alle in Artikel 2 dieses Reglements vorgesehenen
 
 Die Prüfung umfasst:
 
-a)
-b)
-
-eine Schiessprüfung mit Büchse und Flinte am Ende der praktischen
-Ausbildung;
-eine schriftliche und mündliche Prüfung am Ende des zweiten Ausbildungsjahres.
-
-Wer bei den Schiessprüfungen ein ungenügendes Resultat erzielt, wird zur
-theoretischen Ausbildung nicht zugelassen.
+a) * eine Schiessprüfung am Ende des ersten Ausbildungsjahres;
+b) * eine Theorieprüfung am Ende des zweiten Ausbildungsjahres.
+Die Schiessprüfung und die Theorieprüfung sind resultatmässig nicht miteinander verknüpft. Wer bei den Schiessprüfungen ein ungenügendes Resultat erzielt, wird zur theoretischen Ausbildung nicht zugelassen. *
 3
 
-Wer die theoretische Prüfung nicht bestanden hat, ist für vier Jahre von der
-Wiederholung der Schiessprüfung befreit.
+Wer die Theorieprüfung nicht bestanden hat, ist für 4 Jahre von der Wiederholung der Schiessprüfung befreit. *
 4
 
-Hat der Kandidat die theoretische Prüfung zweimal nicht bestanden, kann
-er das Gesuch stellen, die ganze Prüfung mündlich abzulegen. Diese Prüfung erfolgt während der ordentlichen Prüfungssession.
+Hat der Kandidat die Theorieprüfung zweimal nicht bestanden, kann er das
+Gesuch stellen, die ganze Prüfung mündlich abzulegen. Diese Prüfung erfolgt während der ordentlichen Prüfungssession. *
 5
 
 Hat ein Kandidat die Schiessprüfung zweimal nicht bestanden, kann er ein
-Gesuch stellen, um die Prüfung allein zu absolvieren. Die Einzel-Schiessprüfung erfolgt auf einer Polytronic-Scheibe mit automatischem Resultatausdruck, ausserhalb der ordentlichen Prüfungssession.
+Gesuch stellen, um die Prüfung allein zu absolvieren. Die Einzel-Schiessprüfung erfolgt im Anschluss an eine ordentliche Prüfungssession. *
 6
 
-3
-
-922.100
 Art. 6
 
 Prüfungssessionen und Einschreibung für die Prüfung
 
-Die theoretische Prüfung findet im Frühjahr statt. Die Schiessprüfung wird
-zweimal im Jahr organisiert; je einmal im Frühjahr und im Herbst.
+Die Schiessprüfung findet am Ende des ersten Ausbildungsjahres statt.
+Eine Wiederholungsschiessprüfung wird vor Beginn des zweiten Ausbildungsjahres organisiert. Die Theorieprüfung findet am Ende des zweiten
+Ausbildungsjahres statt. *
 1
 
+3
+
+922.100
 Der Kandidat gilt für die Prüfung des laufenden Jahres als eingeschrieben,
 wenn er sich nicht 15 Tage vorher abmeldet. Die DJFW entscheidet über
 Ausnahmen aus wichtigen Gründen.
@@ -191,12 +177,13 @@ Ausnahmen aus wichtigen Gründen.
 
 Der Kandidat, der sich nicht zur Prüfung stellt oder der die Prüfung nicht
 bestanden hat, kann sich bis spätestens 30 Tage vor der neuen Prüfungssession erneut bei der DJFW anmelden. Innert derselben Frist ist auch die
-vorgeschriebene Einschreibegebühr zu entrichten.
+festgesetzte Einschreibegebühr zu entrichten. *
 3
 
 Der Kandidat, der die Schiessprüfungen nicht besteht, hat die Möglichkeit,
-diese während der gleichen Session zu wiederholen. Besteht der Kandidat
-auch den zweiten Versuch nicht, so muss er an einer neuen Prüfungssession gemäss den Bestimmungen im vorangehenden Absatz 3 teilnehmen.
+diese während der gleichen Prüfungssession und gegen eine festgesetzte
+Gebühr zu wiederholen. Besteht der Kandidat auch den zweiten Versuch
+nicht, so muss er an einer neuen Prüfungssession gemäss den Bestimmungen im vorangehenden Absatz 3 teilnehmen. *
 4
 
 Art. 7
@@ -208,18 +195,12 @@ Oberwallis. Diese vom Dienstchef oder seinem Stellvertreter präsidierte
 Kommission hält mindestens alle 5 Jahre eine Sitzung ab. Sie hat insbesondere folgende Aufgaben:
 1
 
-a)
-
-b)
-c)
-
-Festlegen der Bedingungen der Schiessprüfung; Vorbereitung der
-schriftlichen und mündlichen Prüfung; Festlegung der Anzahl Fragen
+a) * Festlegen der Prüfungsbedingungen; Festlegung der Anzahl Fragen
 und der Punktetabelle für die verschiedenen Prüfungen;
+b)
 Festsetzung der Punktzahl, die der Kandidat erreichen muss, um die
 Prüfung zu bestehen;
-Bewertung der Arbeit der Kandidaten und Notengebung.
-
+c) * Bewertung der Prüfung und Notengebung.
 Die gemäss Absatz 1 Buchstaben a und b festgelegten Prüfungsbestimmungen werden den Kandidaten vorgängig mitgeteilt.
 2
 
@@ -234,14 +215,14 @@ festgelegt.
 Der Kandidat, der sich infolge Nichtbestehens der Prüfung erneut anmeldet, hat die vom Staatsrat festgesetzte Zusatzgebühr zu bezahlen.
 2
 
-4
-
-922.100
 Wer aus triftigen Gründen an der Prüfung nicht teilnehmen kann und sich
 ordentlich von der Prüfung abmeldet, ist für das folgende Jahr, jedoch
 höchstens einmal, von der Einschreibegebühr befreit.
 3
 
+4
+
+922.100
 Wenn ein Kandidat die Kurse nicht besucht oder sich nicht zur Prüfung
 stellt, kann ihm die DJFW einen Teil der Einschreibegebühr gemäss der vom
 Staatsrat erlassenen Tariftabelle zurückerstatten.
@@ -427,7 +408,6 @@ gleichen Bestimmungen wie der Wildhüter, unter Vorbehalt folgender Bestimmungen
 2
 
 a)
-
 b)
 c)
 
@@ -550,7 +530,7 @@ Art. 25
 Kontrolle
 
 Der Jäger hat sein Jagdpatent oder ein gültiges Ausweispapier und das
-Kontrollbüchlein oder ein gleichwertiges Dokument (nachfolgend: Kontrollbüchlein) auf sich zu tragen.
+Kontrollbüchlein oder ein gleichwertiges Dokument (nachfolgend: Kontrollbüchlein) auf sich zu tragen. *
 1
 
 Auf Verlangen eines Wildschutzorgans ist der Jäger zu allen Angaben über
@@ -718,12 +698,15 @@ Während der Jagdausübung ist die Verwendung von Wildtierkameras (Fotofallen) v
 
 922.100
 Das Erstellen und Benutzen von festen Ansitzposten zu Jagdzwecken ist
-verboten. Der Jäger darf zur Errichtung eines vorübergehenden Postens nur
-das vor Ort vorhandene natürliche Material verwenden (ohne Einsatz von
-Nägeln und Schrauben). Eine Blache darf nur als Abdeckung zum Schutz
-vor Witterungseinflüssen verwendet werden. Die Errichtung eines solchen
-Postens gibt keinerlei Anrecht auf dessen exklusive Nutzung. Dagegen ist
-der Jäger, der diesen erstellt hat, zum Rückbau des Postens nach Abschluss der Jagd verpflichtet. Vorbehalten bleiben im Übrigen die baupolizeilichen Vorschriften.
+verboten. Unter Vorbehalt gegenteiliger Bestimmungen, ist die Benutzung
+eines Jagdpostens im Innern eines Gebäudes und/oder das Schiessen aus
+dem Innern eines Gebäudes verboten. Der Jäger darf zur Errichtung eines
+vorübergehenden Postens nur das vor Ort vorhandene natürliche Material
+verwenden (ohne Einsatz von Nägeln und Schrauben). Eine Blache darf nur
+als Abdeckung zum Schutz vor Witterungseinflüssen verwendet werden. Die
+Errichtung eines solchen Postens gibt keinerlei Anrecht auf dessen exklusive Nutzung. Dagegen ist der Jäger, der diesen erstellt hat, zum Rückbau
+des Postens nach Abschluss der Jagd verpflichtet. Vorbehalten bleiben im
+Übrigen die baupolizeilichen Vorschriften. *
 8
 
 Das Mitführen und vorübergehende Aufstellen von Biwakzelten im freien
@@ -732,7 +715,7 @@ Jagdgebiet ist gestattet. Vorbehalten bleiben andere diesbezügliche gesetzliche
 
 Art. 33
 
-Zugelassene Hunde
+Für die Ausübung der Jagd zugelassene Hunde *
 
 Der Jäger darf bei der Ausübung der Jagd der verschiedenen Patentarten
 einen Hund aus einer von der Schweizerischen Kynologischen Gesellschaft
@@ -756,20 +739,19 @@ Schweiz für die Jagd anerkannt sind.
 Der periodische Beschluss spezifiziert die besonderen Bestimmungen. Bestehen Zweifel über die Geeignetheit eines Hundes entscheidet die DJFW.
 2
 
+13
+
+922.100
 Um den bundesrechtlichen Bestimmungen der Tierschutzgesetzgebung zu
 entsprechen, muss jeder Hund über eine entsprechende Ausbildung und
 über alle erforderlichen Fähigkeiten für diejenige Jagdart verfügen, für welche er eingesetzt wird. Für den Einsatz bei der Nachsuche, der Jagd mit
 Vorstehhund, der Jagd auf Wasserwild (Apportieren), der Baujagd und der
 Spezialjagd auf Wildschweine werden von der DJFW nur Hunde anerkannt,
-die über einen Fähigkeitsnachweis des KWJV verfügen sowie die Prüfungen
-absolviert haben, die den Anforderungen des Reglements der Arbeitsgemeinschaft für das Jagdhundewesen (nachfolgend: AGJ) entsprechen und
-die von kynologischen Gesellschaften organisiert werden und von der AGJ
-validiert sind.
+die über einen Fähigkeitsnachweis des KWJV verfügen oder welche Prüfungen absolviert haben, die den Anforderungen des Reglements der Arbeitsgemeinschaft für das Jagdhundewesen (nachfolgend: AGJ) entsprechen
+und die von kynologischen Gesellschaften organisiert werden und von der
+AGJ validiert sind. *
 3
 
-13
-
-922.100
 Auf schriftlichen Bericht eines Wildhüters kann die DJFW die Verwendung
 eines offensichtlich ungeeigneten Hundes verbieten. Gegebenenfalls kann
 dieses Verbot aufgehoben werden, wenn dessen Besitzer ein entsprechendes Attest über eine bestandene Prüfung, die die Geeignetheit bezeugt, vorlegt.
@@ -810,6 +792,9 @@ Transport von Jagdhunden
 Der Transport von Hunden mittels Motorfahrzeugen untersteht der Tierschutzgesetzgebung.
 1
 
+14
+
+922.100
 Art. 36
 
 Schweisshunde, offizielle Liste und Verwendung zur Jagdausübung
@@ -819,16 +804,10 @@ der folgende Anforderungen erfüllt:
 1
 
 a)
-
-14
-
-im laufenden Jahr eine von der DJFW anerkannte Schweisshundeprüfung bestanden hat, oder
-
-922.100
 b)
-
 c)
 
+im laufenden Jahr eine von der DJFW anerkannte Schweisshundeprüfung bestanden hat, oder
 den Nachweis über die Teilnahme an einem vom KWJV organisierten
 Wiederholungskurs erbringt, welcher innert drei Jahre seit der Prüfung
 oder dem letzten Wiederholungskurs absolviert wurde, oder
@@ -869,7 +848,9 @@ Art. 37
 Jagd an Sonn- und Feiertagen
 
 An Sonntagen und offiziellen Feiertagen ist die Jagd verboten.
+15
 
+922.100
 Art. 38
 
 Schontage
@@ -881,9 +862,7 @@ oder Nachtrag, gilt der Montag, Mittwoch und Freitag als Schontag.
 2
 
 Für die Jagd auf Kleinraubwild gibt es keine Schontage.
-15
 
-922.100
 Art. 39
 
 Jagd während der Nacht
@@ -935,19 +914,18 @@ Lokalisierung oder Stabilisierung des Wildes ist verboten, ausgenommen für
 die Passjagd auf Kleinraubwild.
 1
 
+16
+
+922.100
 Art. 43
 
 Geschütztes Wild
 
 Unter Vorbehalt ergänzender Bestimmungen im periodischen Beschluss
-oder Nachtrag sind folgende Tiere geschützt: das Muffelwild, melke Gämsund Rehgeissen, melke Bachen, Gämskitze, das Murmeltierkätzchen sowie
-Wild, das einen Halsbandsender oder ein funktionell gleichartiges Gerät
-trägt.
+oder Nachtrag sind folgende Tiere geschützt: das Muffelwild, melke Gämsund Rehgeissen, melke Bachen, Gämskitze, das Murmeltierkätzchen, mit
+Ohrmarken markiertes Steinwild sowie sämtliches Wild, das einen Halsbandsender oder ein funktionell gleichartiges Gerät trägt. *
 1
 
-16
-
-922.100
 Art. 44
 
 Fehlabschuss von geschütztem oder nicht erlaubtem Wild
@@ -974,37 +952,27 @@ a)
 während der Hochjagd:
 1.
 Abschuss einer melken Gämsgeiss:
-Fr. 300.2.
+2.
 Abschuss eines Gämskitzes:
-Fr. 200.3.
+3.
 Abschuss eines nicht erlaubten Gämsjährlings:
-Fr. 200.4.
+3bis. * Abschuss einer 2.5 jährigen Gämse
+4.
 Abschuss einer Gämse aus einer Kategorie, über die der Jäger nicht mehr verfügt:
-Fr. 200.5.
+5.
 Abschuss einer melken Rehgeiss:
-Fr. 250.6.
+6.
 Abschuss eines Rehkitzes:
-Fr. 200.bis
+bis
 6 . * Abschuss eines Rehbocks ohne Geweih
 oder mit einer mittleren Geweihlänge bis
 und mit 5cm:
-Fr. 250.6ter. * Abschuss eines Rehbocks mit einer mittleren Geweihlänge über 5cm und bis und mit
+6ter. * Abschuss eines Rehbocks mit einer mittleren Geweihlänge über 5cm und bis und mit
 15cm:
-Fr. 300.6quater. *
-Abschuss eines Rehbocks mit einer mittleren Geweihlänge
-über 15cm:
-Fr. 350.7.
-Abschuss einer 3. Hirschkuh/eines 3.
-Schmaltiers:
-Fr. 500.8. * Abschuss eines starken Spiessers mit einer
-mittleren Geweihlänge über 25cm und bis
-und mit 30cm:
-Fr. 750.-
 
-17
+Fr. 300.Fr. 200.Fr. 200.Fr. 200.Fr. 200.Fr. 250.Fr. 200.Fr. 250.Fr. 300.17
 
 922.100
-9. *
 
 b)
 
@@ -1013,7 +981,18 @@ c)
 d)
 e)
 
-Abschuss eines starken Spiessers mit einer
+18
+
+6quater. *
+Abschuss eines Rehbocks mit einer mittleren Geweihlänge
+über 15cm:
+Fr. 350.7.
+Abschuss einer 3. Hirschkuh/eines 3.
+Schmaltiers:
+Fr. 500.8. * Abschuss eines starken Spiessers mit einer
+mittleren Geweihlänge über 25cm und bis
+und mit 30cm:
+Fr. 750.9. * Abschuss eines starken Spiessers mit einer
 mittleren Geweihlänge über 30cm und bis
 und mit 35cm:
 Fr. 1'000.10. * Abschuss eines starken Spiessers mit einer
@@ -1037,9 +1016,7 @@ oder mit einer mittleren Geweihlänge bis
 und mit 5cm:
 Fr. 250.2ter. * Abschuss eines Rehbocks mit einer mittleren Geweihlänge über 5cm und bis und mit
 15cm:
-Fr. 300.quater
-2
-.*
+Fr. 300.2quater. *
 Abschuss eines Rehbocks mit einer mittleren Geweihlänge
 über 15cm:
 Fr. 350.3.
@@ -1054,6 +1031,7 @@ Fr. 350.2.
 Abschuss eines Steinkitzes:
 Fr. 200.-
 
+922.100
 In allen anderen Fällen wird für den Abschuss eines geschützten oder nicht
 erlaubten Wildes eine Busse ausgesprochen und der Jäger bezahlt zusätzlich für das erlegte Wild den vom Staatsrat festgesetzten Fleischwert (ganzes Tier ausgeworfen im Fell).
 4
@@ -1066,9 +1044,6 @@ Der Jäger ist in allen vorgenannten Fällen verpflichtet, das von ihm erlegte
 Wild zu den vorgenannten Bedingungen zu übernehmen.
 6
 
-18
-
-922.100
 Art. 45
 
 Verletztes Wild
@@ -1111,6 +1086,9 @@ Zweck ist die Benutzung von Motorfahrzeugen erlaubt, solange die Strasse
 für alle offen ist.
 3
 
+19
+
+922.100
 Waffen müssen während der Verschiebung mit einem Transportmittel entladen und in einer geschlossenen Schutzhülle aufbewahrt werden. Beim
 Fehlen einer Schutzhülle muss die Waffe ausser Funktion gesetzt werden.
 4
@@ -1120,9 +1098,6 @@ ihm nicht, gleichzeitig 2 unterschiedliche Waffentypen (Büchse und Flinte)
 mit sich zu führen.
 5
 
-19
-
-922.100
 Art. 48
 
 Verkauf von Wildbret - Fleischschau
@@ -1165,6 +1140,9 @@ Jeder Jäger ist verpflichtet, der DJFW eine komplette Auflistung des von
 ihm und allfällig von seinem eingeladenen Gastjäger erlegten Wilds abzugeben. Zu diesem Zweck erhält der Jäger ein Kontrollbüchlein.
 1
 
+20
+
+922.100
 Falls ein Jäger ein Wildtier erlegt hat, ist er verpflichtet, sobald er sich beim
 Tier befindet, vor dem Aufbrechen und vor dem Abtransport, mit Kugelschreiber alle verlangten Angaben in sein Kontrollbüchlein einzutragen. Alle
 Schmierereien oder Radierungen, welche die Eintragungen unleserlich machen, sind untersagt.
@@ -1174,9 +1152,6 @@ Das Kontrollbüchlein gilt als Bestandteil des Patentes. Sein Verlust verpflicht
 DJFW gegen eine Gebühr ein Duplikat zu besorgen. Das neue Kontrollbüchlein muss nachgeführt werden.
 3
 
-20
-
-922.100
 Nach Abschluss der Jagd ist das betreffende Kontrollbüchlein vom Jäger
 unterschrieben innert 10 Tagen der DJFW abzugeben. Nach erfolgloser
 Mahnung spricht die Verwaltungsbehörde eine Busse aus.
@@ -1219,6 +1194,9 @@ Die forstwirtschaftlichen Vorbeugungsmassnahmen umfassen insbesondere die Verbes
 Besitzern und den zuständigen Dienststellen.
 4
 
+21
+
+922.100
 Art. 53
 
 Herabsetzung der Entschädigung
@@ -1228,16 +1206,12 @@ Der Herabsetzungsgrad der Entschädigung an den Geschädigten, der keine angemes
 
 a)
 b)
+c)
+d)
 
 von der Zweckmässigkeit der getroffenen Vorbeugungsmassnahmen
 zur Verhinderung des Schadens;
 von der unkorrekten Anwendung der Vorbeugungsmittel;
-21
-
-922.100
-c)
-d)
-
 vom ungenügenden Unterhalt der Vorbeugungsmittel;
 von der nach Kenntnis des Schadens getroffenen Massnahmen, um
 dessen Ausmass zu senken.
@@ -1287,6 +1261,9 @@ Vorbehalten bleibt die Möglichkeit des Geschädigten, auf eigene Kosten
 die vorläufige Beweisaufnahme beim ordentlichen Zivilrichter zu beantragen.
 3
 
+22
+
+922.100
 Der Staatsrat ernennt periodisch die Experten, die auf Gesuch der DJFW
 die Wildschadentaxation vornehmen. Für besondere Fälle erfolgt diese Ernennung von Fall zu Fall.
 4
@@ -1299,9 +1276,6 @@ Ein jährlicher Minimalbetrag von 25 Franken pro gelöstem Patent wird vom
 Patentpreis entnommen.
 1
 
-22
-
-922.100
 5 Allgemeine Bestimmungen
 Art. 57
 
@@ -1330,6 +1304,9 @@ Die Wildhüter richten sich nach den Bestimmungen der Strafprozessordnung, um Ge
 können.
 1
 
+23
+
+922.100
 Art. 59
 
 Einziehung von verbotenen Waffen
@@ -1348,9 +1325,6 @@ b)
 während der Jagdperiode: jede für die entsprechende Jagd nicht bewilligte Schusswaffe;
 ausserhalb der Jagdperiode: jede Schusswaffe.
 
-23
-
-922.100
 Art. 60
 
 Zäune
@@ -1388,6 +1362,9 @@ Für die Schaffung oder Aufhebung eines Banngebietes sind die in Artikel 8
 KJSG aufgeführten interessierten Kreise anzuhören.
 5
 
+24
+
+922.100
 Art. 62
 
 Bestandesregulierung von jagdbaren Wildtieren in Eidgenössischen Jagdbanngebieten und Wasser- und Zugvogelreservaten
@@ -1405,9 +1382,6 @@ Personen (konkret und individuell) sowie den begleitenden Massnahmen zur
 Minimierung der Störung.
 2
 
-24
-
-922.100
 Art. 63
 
 Strafbestimmung
@@ -1428,8 +1402,6 @@ e)
 
 f)
 g)
-h)
-i)
 
 das nicht sofortige Eintragen von erlegtem Wild;
 der Austausch von Abschussrechten, unter Vorbehalt besonderer Bestimmungen;
@@ -1442,6 +1414,13 @@ der Kontrolle des Anschussortes, der Nachsuche eines beschossenen
 und nicht an Ort und Stelle liegenden Wildtieres sowie das nicht Beiziehen eines Schweisshundes beim Vorliegen von Pirschzeichen;
 das Nichteinhalten der maximalen Schussdistanzen;
 das unerlaubte Benutzen eines Motorfahrzeugs im Wiederholungsfall;
+
+25
+
+922.100
+h)
+i)
+
 Drohungen oder tätliche Angriffe gegenüber anderen Jägern während
 der Jagdausübung;
 der nicht den erforderlichen Sicherheitsanforderungen entsprechende
@@ -1459,9 +1438,6 @@ periodische Schiessübungen entspricht. Für das Jahr 2021 muss der Jäger,
 der seit 2018 keinen Treffsicherheitsnachweis mehr vorgelegt hat, für die Erteilung eines Patentes zwingend einen Treffsicherheitsnachweis vorlegen.
 1
 
-25
-
-922.100
 Während einer Übergangsfrist von 2 Jahren ab Inkrafttreten dieses Ausführungsreglements sind Schrotpatronen mit einem Durchmesser von mehr als
 4,5 Millimetern erlaubt für die Ausübung der Jagd mit Flinten gemäss Artikel
 30 Absatz 2 Buchstabe a dieses Reglements. *
@@ -1480,6 +1456,9 @@ erfolgreiche Absolvierung der Prüfung bescheinigen kann, die die Tauglichkeit d
 nach Inkrafttreten dieses Ausführungsreglements dürfen Hunde, die den Fähigkeitsnachweis gemäss Artikel 33 des vorliegenden Reglements nicht erbringen können, nicht eingesetzt werden.
 4
 
+26
+
+922.100
 T1 Übergangsbestimmung der Änderung vom 28. Juni 2022 *
 Art. T1-1 * Anpassungen der Bestimmungen und Übergangsbestimmungen
 Während einer Übergangsfrist von 4 Jahren ab Inkrafttreten dieses Ausführungsreglements muss der Jäger mindestens alle 2 Jahre einen Treffsicherheitsnachweis über die Befähigung zum effizienten Umgang mit seiner Waffe vorlegen, die den Anforderungen der DJFW gemäss der Richtlinie über
@@ -1487,7 +1466,21 @@ periodische Schiessübungen entspricht. Für das Jahr 2022 muss der Jäger,
 der 2021 keinen Treffsicherheitsnachweis vorgelegt hat, für die Erteilung eines Patentes zwingend einen Treffsicherheitsnachweis vorlegen.
 1
 
-26
+T2 Übergangsbestimmung der Änderung vom 14. Juni 2023 *
+Art. T2-1 *
+Während einer Übergangsfrist von 4 Jahren ab Inkrafttreten dieses Ausführungsreglements muss der Jäger mindestens alle 2 Jahre einen Treffsicherheitsnachweis über die Befähigung zum effizienten Umgang mit seiner Waffe vorlegen, die den Anforderungen der DJFW gemäss der Richtlinie über
+periodische Schiessübungen entspricht. Für das Jahr 2023 muss der Jäger,
+der 2022 keinen Treffsicherheitsnachweis vorgelegt hat, für die Erteilung eines Patentes zwingend einen Treffsicherheitsnachweis vorlegen. Ab dem
+Jahr 2025 muss der Jäger jährlich einen Treffsicherheitsnachweis vorlegen,
+welcher vom entsprechenden Kalenderjahr datiert ist.
+1
+
+Die Übergangsfrist für das Verwenden von Schrotpatronen mit einem
+Durchmesser von mehr als 4,5 Millimetern wird um ein Jahr verlängert. Das
+Verbot dieser Munition tritt mit der Jagderöffnung 2024-2025 in Kraft.
+2
+
+27
 
 922.100
 
@@ -1551,10 +1544,54 @@ Inkrafttreten
 28.06.2022
 28.06.2022
 28.06.2022
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
 
 08.07.2022
 08.07.2022
 08.07.2022
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+
+28
 
 Element
 Erlass
@@ -1587,6 +1624,27 @@ Art. 44 Abs. 3, c),
 Art. 64 Abs. 2
 Titel T1
 Art. T1-1
+Titel 1
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 1 Abs. 4
+Art. 2 Abs. 1
+Art. 2 Abs. 2
+Art. 2 Abs. 2, a)
+Art. 2 Abs. 2, b)
+Art. 2 Abs. 2, e)
+Art. 2 Abs. 3
+Art. 2 Abs. 4
+Art. 2 Abs. 4, a)
+Art. 2 Abs. 4, b)
+Art. 2 Abs. 4, c)
+Art. 2 Abs. 5
+Art. 3 Abs. 1
+Art. 4
+Art. 4 Abs. 3
+Art. 5 Abs. 2, a)
+Art. 5 Abs. 2, b)
+Art. 5 Abs. 3
 
 Änderung
 Erstfassung
@@ -1647,32 +1705,419 @@ RO/AGS 2022-059
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
 
 RO/AGS 2022-059
 RO/AGS 2022-059
 RO/AGS 2022-059
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
 
-27
+922.100
+Beschluss
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+
+Inkrafttreten
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+
+14.06.2023
+14.06.2023
+
+01.07.2023
+01.07.2023
+
+Element
+Art. 5 Abs. 4
+Art. 5 Abs. 5
+Art. 5 Abs. 6
+Art. 6 Abs. 1
+Art. 6 Abs. 3
+Art. 6 Abs. 4
+Art. 7 Abs. 1, a)
+Art. 7 Abs. 1, c)
+Art. 25 Abs. 1
+Art. 32 Abs. 8
+Art. 33
+Art. 33 Abs. 3
+Art. 43 Abs. 1
+Art. 44 Abs. 3, a),
+3bis.
+Titel T2
+Art. T2-1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+
+Quelle Publikation
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+
+eingefügt
+eingefügt
+
+RO/AGS 2023-073
+RO/AGS 2023-073
+
+29
 
 922.100
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Titel 1
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 1 Abs. 4
+Art. 2 Abs. 1
+Art. 2 Abs. 2
+Art. 2 Abs. 2, a)
+Art. 2 Abs. 2, b)
+Art. 2 Abs. 2, e)
+Art. 2 Abs. 3
+Art. 2 Abs. 4
+Art. 2 Abs. 4, a)
+Art. 2 Abs. 4, b)
+Art. 2 Abs. 4, c)
+Art. 2 Abs. 5
+Art. 3 Abs. 1
+Art. 4
+Art. 4 Abs. 3
+Art. 5 Abs. 2, a)
+Art. 5 Abs. 2, b)
+Art. 5 Abs. 3
+Art. 5 Abs. 4
+Art. 5 Abs. 5
+Art. 5 Abs. 6
+Art. 6 Abs. 1
+Art. 6 Abs. 3
+Art. 6 Abs. 4
+Art. 7 Abs. 1, a)
+Art. 7 Abs. 1, c)
+Art. 25 Abs. 1
 Art. 29 Abs. 1
 Art. 29 Abs. 2bis
 Art. 30 Abs. 1, a)
 Art. 32 Abs. 5
 Art. 32 Abs. 5bis
+Art. 32 Abs. 8
+Art. 33
+Art. 33 Abs. 3
 Art. 34 Abs. 1, b)
 Art. 34 Abs. 1, c)
+Art. 43 Abs. 1
 Art. 44 Abs. 3
+Art. 44 Abs. 3, a),
+3bis.
 Art. 44 Abs. 3, a),
 6bis.
 Art. 44 Abs. 3, a),
 6ter.
 Art. 44 Abs. 3, a),
 6quater.
+
+30
+
+Beschluss
+16.06.2021
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+14.06.2023
+14.06.2023
+14.06.2023
+28.06.2022
+28.06.2022
+14.06.2023
+28.06.2022
+14.06.2023
+
+Inkrafttreten
+25.06.2021
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+01.07.2023
+01.07.2023
+01.07.2023
+08.07.2022
+08.07.2022
+01.07.2023
+08.07.2022
+01.07.2023
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+
+Quelle Publikation
+RO/AGS 2021-075
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2023-073
+RO/AGS 2022-059
+RO/AGS 2023-073
+
+28.06.2022
+
+08.07.2022
+
+eingefügt
+
+RO/AGS 2022-059
+
+28.06.2022
+
+08.07.2022
+
+eingefügt
+
+RO/AGS 2022-059
+
+28.06.2022
+
+08.07.2022
+
+eingefügt
+
+RO/AGS 2022-059
+
+922.100
+Element
 Art. 44 Abs. 3, a),
 8.
 Art. 44 Abs. 3, a),
@@ -1688,79 +2133,19 @@ Art. 44 Abs. 3, c),
 Art. 64 Abs. 2
 Titel T1
 Art. T1-1
-
-28
+Titel T2
+Art. T2-1
 
 Beschluss
-16.06.2021
-28.06.2022
-28.06.2022
-28.06.2022
-28.06.2022
-28.06.2022
-28.06.2022
-28.06.2022
-28.06.2022
 28.06.2022
 
 Inkrafttreten
-25.06.2021
-08.07.2022
-08.07.2022
-08.07.2022
-08.07.2022
-08.07.2022
-08.07.2022
-08.07.2022
-08.07.2022
 08.07.2022
 
 Änderung
-Erstfassung
 geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
 
 Quelle Publikation
-RO/AGS 2021-075
-RO/AGS 2022-059
-RO/AGS 2022-059
-RO/AGS 2022-059
-RO/AGS 2022-059
-RO/AGS 2022-059
-RO/AGS 2022-059
-RO/AGS 2022-059
-RO/AGS 2022-059
-RO/AGS 2022-059
-
-28.06.2022
-
-08.07.2022
-
-eingefügt
-
-RO/AGS 2022-059
-
-28.06.2022
-
-08.07.2022
-
-eingefügt
-
-RO/AGS 2022-059
-
-28.06.2022
-
-08.07.2022
-
-geändert
-
 RO/AGS 2022-059
 
 28.06.2022
@@ -1806,15 +2191,25 @@ RO/AGS 2022-059
 28.06.2022
 28.06.2022
 28.06.2022
+14.06.2023
+14.06.2023
 
 08.07.2022
 08.07.2022
 08.07.2022
+01.07.2023
+01.07.2023
 
 geändert
 eingefügt
 eingefügt
+eingefügt
+eingefügt
 
 RO/AGS 2022-059
 RO/AGS 2022-059
 RO/AGS 2022-059
+RO/AGS 2023-073
+RO/AGS 2023-073
+
+31
