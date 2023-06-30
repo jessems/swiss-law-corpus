@@ -1,17 +1,17 @@
 ---
 jurisdiction: "VD"
 number: "222.53.3"
-title: "ARRÊTÉ établissant un contrat-type de vignolage pour les districts d'Aubonne, Morges, Nyon et Rolle"
+title: "ARRÊTÉ établissant un contrat-type de vignolage pour les districts de Nyon, de Morges et de l'Ouest lausannois"
 lang: "fr"
-version: "1994-11-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/46472d90-8b2f-4c6b-9ab1-6d34b28ccc85/html"
+version: "2023-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/222.53.3?id=75330379-1052-4191-9b86-1a0f8e208a35"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23468"
 format: "portal-html"
 ---
 
 ARRÊTÉ
 
-établissant un contrat-type de vignolage pour les districts d'Aubonne, Morges, Nyon et Rolle
+établissant un contrat-type de vignolage pour les districts de Nyon, de Morges et de l'Ouest lausannois
 
 (ACTT-vamnr)
 
@@ -29,7 +29,9 @@ arrête
 
 ###### Art. 1 Champ d'application[^4]
 
-<sup>1</sup> Le présent contrat-type de vignolage régit les relations entre les propriétaires et les vignerons-tâcherons pour les vignes situées dans les districts d'Aubonne, Morges, Nyon et Rolle.
+<sup>1</sup> Le présent contrat-type de vignolage régit les relations entre les propriétaires et les vignerons-tâcherons pour les vignes situées dans les districts de Nyon, de Morges et de l'Ouest lausannois.
+
+<sup>2</sup> Les autres ayants-droits sur des vignes, notamment à titre de locataire, de fermier ou d'usufruitier, sont assimilés aux propriétaires de vignes au sein du présent contrat-type, lequel régit donc leurs relations avec les vignerons-tâcherons dans les districts susmentionnés.
 
 ###### Art. 2 Effets
 
