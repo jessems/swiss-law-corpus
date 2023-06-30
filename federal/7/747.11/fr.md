@@ -4,8 +4,8 @@ sr: "747.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/40/62_63_63"
 title: "Loi fédérale du 28 septembre 1923 sur le registre des bateaux"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/40/62_63_63/20110101/fr/xml/fedlex-data-admin-ch-eli-cc-40-62_63_63-20110101-fr-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/40/62_63_63/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-40-62_63_63-20230701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Loi fédérale <br>sur le registre des bateaux
 
-du 28 septembre 1923 (Etat le 1<sup>er</sup> janvier 2011)
+du 28 septembre 1923 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 24<sup>ter</sup>, 64 et 64<sup>bis</sup> de la constitution[^1],<br>vu le message du Conseil fédéral du 31 octobre 1922[^2],
+vu les art. 87 et 122, al. 1, de la Constitution[^1],[^2]<br>vu le message du Conseil fédéral du 31 octobre 1922[^3],
 
 décrète:
 
@@ -25,7 +25,7 @@ décrète:
 
 ## a. Autorités
 
-### A. Office du<br>registre des<br>bateaux et autorité de la navigation rhénane<sup>[^3]</sup>
+### A. Office du<br>registre des<br>bateaux et autorité de la navigation rhénane<sup>[^4]</sup>
 
 ###### Art. 1
 
@@ -35,8 +35,8 @@ décrète:
 
 L’autorité de la navigation rhénane du canton dans lequel un bateau utilisé sur le Rhin en aval de Rheinfelden (bateau rhénan) doit être immatriculé est compétente pour délivrer et retirer:
 
-- a. le document cité à l’art. 2, al. 3, de la Convention revisée pour la navigation du Rhin, du 17 octobre 1868[^4];
-- b. l’attestation au sens de l’art. 4, al. 2 et 3, de la présente loi.[^5]
+- a. le document cité à l’art. 2, al. 3, de la Convention revisée pour la navigation du Rhin, du 17 octobre 1868[^5];
+- b. l’attestation au sens de l’art. 4, al. 2 et 3, de la présente loi.[^6]
 
 ### B. Surveillance
 
@@ -50,13 +50,13 @@ L’autorité de la navigation rhénane du canton dans lequel un bateau utilisé
 
 ### C. Recours
 
-###### Art. 3[^6]
+###### Art. 3[^7]
 
 <sup>1</sup> Le recours à l’autorité cantonale de surveillance est ouvert contre la gestion de l’office. Le délai de recours est de trente jours, si le recours est dirigé contre le rejet d’une réquisition d’inscription, d’annotation, de modification ou de radiation. Dans tous les autres cas, le recours n’est soumis à aucune condition de délai.
 
-<sup>2</sup> Les décisions de l’autorité de la navigation rhénane peuvent être déférées à une autorité cantonale de recours. Les cantons règlent la procédure.[^7]
+<sup>2</sup> Les décisions de l’autorité de la navigation rhénane peuvent être déférées à une autorité cantonale de recours. Les cantons règlent la procédure.[^8]
 
-<sup>3</sup> …[^8]
+<sup>3</sup> …[^9]
 
 ## b. Immatriculation
 
@@ -64,7 +64,7 @@ L’autorité de la navigation rhénane du canton dans lequel un bateau utilisé
 
 #### I. Obligatoire
 
-###### Art. 4[^9]
+###### Art. 4[^10]
 
 <sup>1</sup>
 
@@ -87,7 +87,7 @@ Un bateau rhénan ne sera toutefois immatriculé que si l’autorité de la navi
 
 #### II. Facultative
 
-###### Art. 5[^10]
+###### Art. 5[^11]
 
 <sup>1</sup> Les bateaux qui ne sont pas affectés au transport professionnel de personnes ou de marchandises peuvent, à la demande de leur propriétaire, être immatriculés. Ces bateaux doivent avoir un tonnage d’au moins 10 t ou s’ils ne sont pas affectés au transport de marchandises, un déplacement d’au moins 5 m<sup>3</sup>; ils doivent en outre remplir les conditions fixées à l’art. 4, al. 1.
 
@@ -97,7 +97,7 @@ Un bateau rhénan ne sera toutefois immatriculé que si l’autorité de la navi
 
 ###### Art. 6
 
-<sup>1</sup> Les bateaux d’une entreprise de navigation au bénéfice d’une concession de la Confédération ne sont pas immatriculés; la loi fédérale du 25 septembre 1917[^11] concernant la constitution de gages sur les entreprises de chemins de fer et de navigation et la liquidation forcée de ces entreprises leur est applicable.
+<sup>1</sup> Les bateaux d’une entreprise de navigation au bénéfice d’une concession de la Confédération ne sont pas immatriculés; la loi fédérale du 25 septembre 1917[^12] concernant la constitution de gages sur les entreprises de chemins de fer et de navigation et la liquidation forcée de ces entreprises leur est applicable.
 
 <sup>2</sup> La présente loi n’est pas applicable aux bateaux des Chemins de fer fédéraux.
 
@@ -121,13 +121,13 @@ Un bateau rhénan ne sera toutefois immatriculé que si l’autorité de la navi
 
 <sup>2</sup> Si la personne sommée refuse de requérir l’immatriculation ou n’indique pas dans le délai imparti les motifs de son refus, l’office défère le cas à l’autorité de surveillance. Celle-ci décide sans retard si les conditions de l’art. 4 sont remplies.
 
-<sup>3</sup> Dans l’affirmative et s’il n’y a pas eu recours au Tribunal fédéral ou si le recours a été écarté, l’autorité de surveillance ordonne à l’office de procéder à l’immatriculation.[^12]
+<sup>3</sup> Dans l’affirmative et s’il n’y a pas eu recours au Tribunal fédéral ou si le recours a été écarté, l’autorité de surveillance ordonne à l’office de procéder à l’immatriculation.[^13]
 
 #### III. Réquisition d’immatriculation
 
 ##### a. Office<br>compétent à raison du lieu
 
-###### Art. 9[^13]
+###### Art. 9[^14]
 
 <sup>1</sup> Est compétent pour l’immatriculation d’un bateau l’office que le Conseil fédéral a déclaré compétent pour les eaux sur lesquelles le bateau est utilisé.
 
@@ -135,7 +135,7 @@ Un bateau rhénan ne sera toutefois immatriculé que si l’autorité de la navi
 
 ##### b. Forme et contenu
 
-###### Art. 10[^14]
+###### Art. 10[^15]
 
 <sup>1</sup> La réquisition d’immatriculation, consistant en une déclaration écrite revêtue de la signature du requérant, est remise à l’office compétent.
 
@@ -145,12 +145,12 @@ La réquisition d’immatriculation indique:
 
 - 1. l’époque et le lieu de la construction du bateau, ainsi que le nom du constructeur;
 - 2. le type du bateau et le matériel de construction;
-- 3.[^15] le tonnage du bateau ou, s’il ne s’agit pas d’un bateau affecté au transport de marchandises, son déplacement, ainsi que, pour un bateau automobile, la puissance de ses machines;
+- 3.[^16] le tonnage du bateau ou, s’il ne s’agit pas d’un bateau affecté au transport de marchandises, son déplacement, ainsi que, pour un bateau automobile, la puissance de ses machines;
 - 4. le nom et les autres signes distinctifs du bateau;
 - 5. la longueur, la largeur et le tirant d’eau du bateau;
 - 6. le nom, le domicile et la nationalité du ou des propriétaires;
 - 7. les eaux sur lesquelles le bateau est utilisé;
-- [tab] 7<sup>bis</sup>.[^16] l’attestation prévue à l’art. 4, al. 2 et 3, s’il s’agit d’un bateau rhénan affecté au transport professionnel de personnes ou de marchandises;
+- [tab] 7<sup>bis</sup>.[^17] l’attestation prévue à l’art. 4, al. 2 et 3, s’il s’agit d’un bateau rhénan affecté au transport professionnel de personnes ou de marchandises;
 - 8. le registre suisse ou étranger dans lequel le bateau est ou a été immatriculé;
 - 9. le cas échéant, le caractère conditionnel de la réquisition selon l’art. 15.
 
@@ -158,9 +158,9 @@ La réquisition d’immatriculation indique:
 
 ##### c. Justification
 
-###### Art. 11[^17]
+###### Art. 11[^18]
 
-<sup>1</sup> Celui qui requiert l’immatriculation est tenu de rendre vraisemblables son droit de propriété et les indications prévues à l’art. 10, al. 2, ch. 1 à 7, 8 et 9.[^18]
+<sup>1</sup> Celui qui requiert l’immatriculation est tenu de rendre vraisemblables son droit de propriété et les indications prévues à l’art. 10, al. 2, ch. 1 à 7, 8 et 9.[^19]
 
 <sup>2</sup> Il en est de même pour les modifications dont l’inscription est requise conformément à l’art. 10, al. 3.
 
@@ -168,13 +168,13 @@ La réquisition d’immatriculation indique:
 
 ##### d. Pièces<br>requises pour les<br>bateaux<br>étrangers
 
-###### Art. 12[^19]
+###### Art. 12[^20]
 
 Si le bateau était immatriculé à l’étranger, la réquisition doit être accompagnée d’une attestation de l’office étranger constatant que l’immatriculation a été radiée.
 
 #### IV. Examen de la réquisition et inscription
 
-###### Art. 13[^20]
+###### Art. 13[^21]
 
 <sup>1</sup> Si l’office juge que les conditions de l’immatriculation sont réunies, il immatricule le bateau en inscrivant les droits réels déclarés et les annotations; il délivre ensuite le certificat d’immatriculation.
 
@@ -182,7 +182,7 @@ Si le bateau était immatriculé à l’étranger, la réquisition doit être ac
 
 #### V. Immatriculation irrégulière
 
-###### Art. 14[^21]
+###### Art. 14[^22]
 
 <sup>1</sup> Celui dont les droits réels ont été lésés par l’immatriculation d’un bateau sans cause légitime peut exiger la radiation de l’immatriculation pendant cinq ans à compter de l’inscription. Sont réservés les droits acquis par les tiers de bonne foi en vertu de l’inscription, ainsi que tous dommages-intérêts.
 
@@ -190,7 +190,7 @@ Si le bateau était immatriculé à l’étranger, la réquisition doit être ac
 
 #### VI. Immatriculation conditionnelle
 
-###### Art. 15[^22]
+###### Art. 15[^23]
 
 <sup>1</sup> Un bateau immatriculé à l’étranger peut, sur réquisition, être immatriculé conditionnellement au registre suisse, moyennant que l’immatriculation, les inscriptions et les annotations soient accompagnées de la mention qu’elles ne deviendront effectives que le jour où l’immatriculation antérieure du bateau aura été radiée du registre étranger.
 
@@ -200,7 +200,7 @@ Si le bateau était immatriculé à l’étranger, la réquisition doit être ac
 
 #### VII. Publication et purge des<br>hypothèques<br>légales
 
-###### Art. 16[^23]
+###### Art. 16[^24]
 
 <sup>1</sup> L’office publie toute immatriculation ou radiation d’un bateau dans la *Feuille officielle suisse du commerce*. En outre, les cantons peuvent en prescrire la publication dans leur feuille officielle cantonale.
 
@@ -208,7 +208,7 @@ Si le bateau était immatriculé à l’étranger, la réquisition doit être ac
 
 <sup>3</sup> Le créancier qui n’observe pas ce délai perd son droit de gage sur le bateau; ce droit est remplacé par un droit de gage légal sans inscription grevant la créance de l’aliénateur en paiement du prix de vente, dans la mesure où celui-ci est encore dû.
 
-#### VIII.<sup>[^24]</sup> Marque distinctive
+#### VIII.<sup>[^25]</sup> Marque distinctive
 
 ###### Art. 17
 
@@ -218,9 +218,9 @@ Si le bateau était immatriculé à l’étranger, la réquisition doit être ac
 
 ### C. Transfert et radiation
 
-#### I. Transfert dans un autre<br>registre<sup>[^25]</sup>
+#### I. Transfert dans un autre<br>registre<sup>[^26]</sup>
 
-###### Art. 18[^26]
+###### Art. 18[^27]
 
 <sup>1</sup> Lorsqu’un bateau immatriculé est affecté d’une manière permanente au transport dans des eaux relevant d’un autre office ou lorsque le propriétaire se propose de l’immatriculer dans un autre registre dont dépendent les mêmes eaux, une requête écrite tendant au transfert du bateau dans le nouveau registre et accompagnée du certificat d’immatriculation sera présentée à l’office où il est immatriculé.
 
@@ -230,15 +230,15 @@ Si le bateau était immatriculé à l’étranger, la réquisition doit être ac
 
 <sup>4</sup> Pendant une année à compter de la publication du transfert, les titulaires de droits réels sur le bateau pourront se réclamer, en matière judiciaire et en matière de poursuite pour dettes, du for du lieu où le bateau était immatriculé avant le transfert.
 
-#### Ia. Cessation des conditions de l’immatriculation<sup>[^27]</sup>
+#### Ia. Cessation des conditions de l’immatriculation<sup>[^28]</sup>
 
-###### Art. 19[^28]
+###### Art. 19[^29]
 
-<sup>1</sup> Si les conditions de l’immatriculation en Suisse selon l’art. 4 ne sont plus réunies, le propriétaire et, dans le cas d’aliénation de gré à gré, l’acquéreur doivent requérir la radiation du bateau sans retard, par écrit et en joignant le certificat d’immatriculation à la requête. S’il s’agit de dévolution successorale ou d’exécution forcée, cette formalité incombe uniquement à l’acquéreur. L’art. 7, al. 2 et 3, est applicable. Si la radiation d’un bateau rhénan n’a pas été requise, l’autorité de surveillance pourra ordonner d’office la radiation et la faire mentionner au registre.[^29]
+<sup>1</sup> Si les conditions de l’immatriculation en Suisse selon l’art. 4 ne sont plus réunies, le propriétaire et, dans le cas d’aliénation de gré à gré, l’acquéreur doivent requérir la radiation du bateau sans retard, par écrit et en joignant le certificat d’immatriculation à la requête. S’il s’agit de dévolution successorale ou d’exécution forcée, cette formalité incombe uniquement à l’acquéreur. L’art. 7, al. 2 et 3, est applicable. Si la radiation d’un bateau rhénan n’a pas été requise, l’autorité de surveillance pourra ordonner d’office la radiation et la faire mentionner au registre.[^30]
 
-<sup>2</sup> L’office mentionne la requête dans son registre et en informe, par lettre recommandée, les titulaires d’inscriptions et d’annotations, en les sommant de faire opposition dans le délai de vingt jours, à défaut de quoi il sera procédé à la radiation du bateau. Dès que la requête est mentionnée au registre, le propriétaire d’un bateau rhénan ne peut plus se prévaloir de l’immatriculation de son bateau dans un registre suisse si ce n’est dans l’intérêt des titulaires d’inscriptions et d’annotations.[^30]
+<sup>2</sup> L’office mentionne la requête dans son registre et en informe, par lettre recommandée, les titulaires d’inscriptions et d’annotations, en les sommant de faire opposition dans le délai de vingt jours, à défaut de quoi il sera procédé à la radiation du bateau. Dès que la requête est mentionnée au registre, le propriétaire d’un bateau rhénan ne peut plus se prévaloir de l’immatriculation de son bateau dans un registre suisse si ce n’est dans l’intérêt des titulaires d’inscriptions et d’annotations.[^31]
 
-<sup>3</sup> S’il est fait opposition, le bateau ne peut pas être radié du registre; l’office informe le propriétaire des oppositions reçues. S’il s’agit d’un bateau rhénan, les effets de l’opposition s’éteignent après cinq ans; le bateau est alors radié du registre, à moins que le juge n’interdise la radiation.[^31]
+<sup>3</sup> S’il est fait opposition, le bateau ne peut pas être radié du registre; l’office informe le propriétaire des oppositions reçues. S’il s’agit d’un bateau rhénan, les effets de l’opposition s’éteignent après cinq ans; le bateau est alors radié du registre, à moins que le juge n’interdise la radiation.[^32]
 
 <sup>4</sup> Si aucune opposition n’est faite, le bateau est radié du registre.
 
@@ -250,13 +250,13 @@ Si le bateau était immatriculé à l’étranger, la réquisition doit être ac
 
 <sup>2</sup> L’office mentionne la déclaration dans son registre et en informe, par lettre recommandée, les titulaires d’inscriptions et d’annotations, en les prévenant que si aucune opposition n’est faite dans les six mois, le feuillet du registre sera cancellé.
 
-<sup>3</sup> L’opposition contre la radiation du bateau cesse ses effets après cinq ans; le bateau est alors radié du registre, à moins que le juge n’interdise la radiation.[^32]
+<sup>3</sup> L’opposition contre la radiation du bateau cesse ses effets après cinq ans; le bateau est alors radié du registre, à moins que le juge n’interdise la radiation.[^33]
 
 #### III. Disparition de conditions de l’art. 4
 
 ###### Art. 21
 
-<sup>1</sup> Lorsque le bateau ne remplit plus les conditions de l’immatriculation obligatoire, mais peut rester immatriculé, il en est fait mention au registre.[^33]
+<sup>1</sup> Lorsque le bateau ne remplit plus les conditions de l’immatriculation obligatoire, mais peut rester immatriculé, il en est fait mention au registre.[^34]
 
 <sup>2</sup> Les inscriptions et annotations subsistent aussi longtemps que le propriétaire n’a pas fait usage du droit prévu à l’art. 22.
 
@@ -306,7 +306,7 @@ Le registre des bateaux est destiné à l’inscription des droits suivants sur 
 
 <sup>3</sup> L’effet de l’inscription remonte à l’époque où elle a été faite dans le journal, moyennant que les pièces justificatives prévues par la loi aient été jointes à la demande ou, en cas d’inscription provisoire, que la légitimation complémentaire ait lieu en temps utile.
 
-<sup>4</sup> A la demande du propriétaire, les accessoires peuvent être mentionnés au feuillet. Ils ne sont radiés que du consentement de tous ceux dont les droits sont constatés par le registre.
+<sup>4</sup> À la demande du propriétaire, les accessoires peuvent être mentionnés au feuillet. Ils ne sont radiés que du consentement de tous ceux dont les droits sont constatés par le registre.
 
 ### D. Annotations
 
@@ -319,7 +319,7 @@ Le registre des bateaux est destiné à l’inscription des droits suivants sur 
 Peuvent en outre être annotées les restrictions apportées au droit d’aliéner, lorsqu’elles résultent:
 
 - 1. d’une décision officielle rendue pour la conservation de droits litigieux ou de prétentions exécutoires;
-- 2.[^34] d’une saisie;
+- 2.[^35] d’une saisie;
 - 3. d’actes juridiques dont la loi autorise l’annotation, tels que la substitution fidéicommissaire.
 
 <sup>3</sup> Les droits personnels et restrictions deviennent, par l’effet de leur annotation, opposables à tout droit postérieurement acquis.
@@ -328,7 +328,7 @@ Peuvent en outre être annotées les restrictions apportées au droit d’alién
 
 ###### Art. 28
 
-Les art. 955, 961, 963 à 966, 967, al. 1 et 2, 969 à 971, 973 à 977 du code civil suisse[^35] sont applicables par analogie.
+Les art. 955, 961, 963 à 966, 967, al. 1 et 2, 969 à 971, 973 à 977 du code civil suisse[^36] sont applicables par analogie.
 
 ## d. Certificat d’immatriculation
 
@@ -380,7 +380,7 @@ Les art. 955, 961, 963 à 966, 967, al. 1 et 2, 969 à 971, 973 à 977 du code c
 
 <sup>1</sup> Les contrats ayant pour objet le transfert de la propriété d’un bateau immatriculé ne sont valables qu’en la forme écrite.
 
-<sup>2</sup> La signature des parties sur un acte contenant les indications requises pour l’inscription est nécessaire pour constituer la forme écrite. L’art. 13, al. 2, du code des obligations[^36] n’est pas applicable.
+<sup>2</sup> La signature des parties sur un acte contenant les indications requises pour l’inscription est nécessaire pour constituer la forme écrite. L’art. 13, al. 2, du code des obligations[^37] n’est pas applicable.
 
 ##### 2. Prescription acquisitive
 
@@ -406,7 +406,7 @@ Les art. 955, 961, 963 à 966, 967, al. 1 et 2, 969 à 971, 973 à 977 du code c
 
 <sup>2</sup> En cas d’expropriation pour cause d’utilité publique, le moment où la propriété s’éteint est déterminé par les lois spéciales de la Confédération et des cantons.
 
-<sup>3</sup> En cas de radiation par cancellation du feuillet (art. 19 à 22), les dispositions du code civil suisse[^37] concernant la propriété mobilière sont réservées, à moins que le bateau ne soit simultanément et avec les mêmes effets immatriculé dans un registre étranger.[^38]
+<sup>3</sup> En cas de radiation par cancellation du feuillet (art. 19 à 22), les dispositions du code civil suisse[^38] concernant la propriété mobilière sont réservées, à moins que le bateau ne soit simultanément et avec les mêmes effets immatriculé dans un registre étranger.[^39]
 
 ### B. Usufruit
 
@@ -416,9 +416,9 @@ Les art. 955, 961, 963 à 966, 967, al. 1 et 2, 969 à 971, 973 à 977 du code c
 
 <sup>2</sup> L’usufruit légal est opposable, même sans inscription, aux tiers qui en ont connaissance.
 
-<sup>3</sup> Sont applicables par analogie, pour le surplus, les dispositions du code civil suisse[^39] sur l’usufruit.
+<sup>3</sup> Sont applicables par analogie, pour le surplus, les dispositions du code civil suisse[^40] sur l’usufruit.
 
-###### Art. 37[^40]
+###### Art. 37[^41]
 
 ## b. Hypothèques
 
@@ -483,7 +483,7 @@ Des obligations nominatives ou au porteur peuvent être garanties par gage:
 
 #### III. Effets
 
-##### a. Etendue du droit du<br>créancier
+##### a. Étendue du droit du<br>créancier
 
 ###### Art. 43
 
@@ -501,7 +501,7 @@ Des obligations nominatives ou au porteur peuvent être garanties par gage:
 
 <sup>3</sup> Les actes juridiques du propriétaire relativement à des loyers non échus, ou la saisie de ces prestations par d’autres créanciers, ne sont pas opposables au créancier qui a poursuivi en réalisation de son gage avant l’époque où le loyer est devenu exigible.
 
-<sup>4</sup> Les créances du propriétaire résultant d’un contrat d’affrètement sont assimilées aux créances de loyers.[^41]
+<sup>4</sup> Les créances du propriétaire résultant d’un contrat d’affrètement sont assimilées aux créances de loyers.[^42]
 
 ##### c. Imprescriptibilité
 
@@ -511,21 +511,21 @@ L’inscription d’une hypothèque sur bateau rend la créance imprescriptible.
 
 ##### d. Dépréciation
 
-###### Art. 46[^42]
+###### Art. 46[^43]
 
-En cas de dépréciation, le créancier peut exercer les droits que les art. 808, al. 1 et 2, 809 et 810, al. 1, du code civil suisse[^43] attribuent au créancier bénéficiaire d’un droit de gage immobilier.
+En cas de dépréciation, le créancier peut exercer les droits que les art. 808, al. 1 et 2, 809 et 810, al. 1, du code civil suisse[^44] attribuent au créancier bénéficiaire d’un droit de gage immobilier.
 
 ##### e. Case<br>hypothécaire
 
 ###### Art. 47
 
-Les art. 813 à 815 du code civil suisse[^44] sont applicables en ce qui concerne la case hypothécaire.
+Les art. 813 à 815 du code civil suisse[^45] sont applicables en ce qui concerne la case hypothécaire.
 
 ##### f. Réalisation
 
 ###### Art. 48
 
-Les art. 816 à 819 du code civil suisse[^45] sont applicables en ce qui concerne les droits du créancier à la réalisation.
+Les art. 816 à 819 du code civil suisse[^46] sont applicables en ce qui concerne les droits du créancier à la réalisation.
 
 ##### g. Indemnité d’assurance
 
@@ -565,7 +565,7 @@ Peuvent requérir l’inscription d’une hypothèque légale:
 
 ### C. …
 
-###### Art. 52[^46]
+###### Art. 52[^47]
 
 ### D. Exclusion du nantissement et du droit de<br>rétention
 
@@ -573,11 +573,11 @@ Peuvent requérir l’inscription d’une hypothèque légale:
 
 On ne peut ni constituer un nantissement ni exercer un droit de rétention sur un bateau immatriculé.
 
-# II<sup>bis</sup>. Des privilèges sur les bateaux[^47]
+# II<sup>bis</sup>. Des privilèges sur les bateaux[^48]
 
 ## Conditions <br>et effets
 
-###### Art. 53<sup>bis</sup> [^48]
+###### Art. 53<sup>bis</sup> [^49]
 
 <sup>1</sup>
 
@@ -586,7 +586,7 @@ Les créances suivantes, y compris les intérêts et les frais encourus pour l�
 - 1. en cas de saisie ou de séquestre du bateau, les frais de conservation depuis le début de ces mesures, y compris les frais de réparations indispensables à la conservation du bateau;
 - 2. les créances résultant des contrats d’engagement du capitaine ou des autres membres de l’équipage, étant entendu que celles qui portent sur des traitements, salaires ou rémunérations ne sont privilégiées que jusqu’à concurrence du montant correspondant à une durée de six mois;
 - 3. les créances du chef d’assistance ou de sauvetage, ainsi que les contributions du bateau aux avaries communes;
-- 4. les créances du créancier gagiste en remboursement des frais encourus pour parer aux dépréciations du gage ou y remédier selon les art. 808, al. 3, et 810, al. 2, du code civil suisse[^49].
+- 4. les créances du créancier gagiste en remboursement des frais encourus pour parer aux dépréciations du gage ou y remédier selon les art. 808, al. 3, et 810, al. 2, du code civil suisse[^50].
 
 <sup>2</sup> Les créances nées pendant l’exploitation du bateau par une personne autre que le propriétaire jouissent également d’une hypothèque légale, sauf lorsque le propriétaire s’est trouvé dessaisi du bateau par un acte illicite et que, de plus, le créancier n’est pas de bonne foi. L’hypothèque légale sans inscription naît, que le bateau soit immatriculé en Suisse ou à l’étranger, ou qu’il ne soit point du tout immatriculé.
 
@@ -604,13 +604,13 @@ Les créances suivantes, y compris les intérêts et les frais encourus pour l�
 
 <sup>2</sup> L’hypothèque sur bateau est assimilée, dans la procédure d’exécution, à l’hypothèque immobilière.
 
-<sup>3</sup> Lorsque le bateau grevé d’une hypothèque conventionnelle ou légale n’est immatriculé dans aucun registre suisse, le créancier peut ouvrir une poursuite contre le débiteur qui se trouve en Suisse, soit par voie de saisie, soit, selon sa qualité, par voie de faillite; nonobstant le droit de gage, il peut aussi faire séquestrer le bateau, même si le débiteur est domicilié en Suisse. Les art. 54, al. 1 et 2, et 57 à 61 sont applicables par analogie à la procédure.[^50]
+<sup>3</sup> Lorsque le bateau grevé d’une hypothèque conventionnelle ou légale n’est immatriculé dans aucun registre suisse, le créancier peut ouvrir une poursuite contre le débiteur qui se trouve en Suisse, soit par voie de saisie, soit, selon sa qualité, par voie de faillite; nonobstant le droit de gage, il peut aussi faire séquestrer le bateau, même si le débiteur est domicilié en Suisse. Les art. 54, al. 1 et 2, et 57 à 61 sont applicables par analogie à la procédure.[^51]
 
 ## B. Dispositions spéciales
 
 ### I. Compétence
 
-###### Art. 55[^51]
+###### Art. 55[^52]
 
 <sup>1</sup> La poursuite en réalisation de gage est requise de l’office des poursuites du lieu où le bateau est immatriculé en Suisse, et cet office dirige la poursuite même lorsque le bateau ne se trouve pas dans son arrondissement.
 
@@ -622,7 +622,7 @@ Les créances suivantes, y compris les intérêts et les frais encourus pour l�
 
 ###### Art. 56
 
-<sup>1</sup> En cas de poursuite par voie de saisie, les bateaux ne sont saisis qu’à défaut de biens mobiliers et immobiliers suffisants pour couvrir la créance ou lorsque le créancier et le débiteur le demandent. Demeure réservé l’art. 95, al. 3, de la loi fédérale du 11 avril 1889[^52] sur la poursuite pour dettes et la faillite.
+<sup>1</sup> En cas de poursuite par voie de saisie, les bateaux ne sont saisis qu’à défaut de biens mobiliers et immobiliers suffisants pour couvrir la créance ou lorsque le créancier et le débiteur le demandent. Demeure réservé l’art. 95, al. 3, de la loi fédérale du 11 avril 1889[^53] sur la poursuite pour dettes et la faillite.
 
 <sup>2</sup> Parmi plusieurs bateaux, sont saisis en premier lieu ceux qui ne sont pas en cours de route, en dernier lieu ceux qui naviguent à l’étranger.
 
@@ -632,7 +632,7 @@ Les créances suivantes, y compris les intérêts et les frais encourus pour l�
 
 <sup>1</sup> En cas de saisie d’un bateau, le certificat d’immatriculation doit être remis sans retard à l’office des poursuites, qui le prend sous sa garde. Le propriétaire et le capitaine ou patron du bateau sont tenus de mettre celui-ci à première réquisition à la disposition de l’office des poursuites.
 
-<sup>2</sup> Durant la saisie, le capitaine du bateau doit se conformer aux instructions de l’office des poursuites. Celui-ci se fait remettre les recettes résultant des contrats conclus pour l’utilisation du bateau.[^53]
+<sup>2</sup> Durant la saisie, le capitaine du bateau doit se conformer aux instructions de l’office des poursuites. Celui-ci se fait remettre les recettes résultant des contrats conclus pour l’utilisation du bateau.[^54]
 
 <sup>3</sup> Si le propriétaire est à la fois capitaine ou patron du bateau, l’office des poursuites peut en tout temps le remplacer par un tiers.
 
@@ -670,9 +670,9 @@ Le créancier peut requérir la vente du bateau saisi un mois au plus tôt et un
 
 <sup>1</sup> Lorsqu’un bateau est vendu aux enchères, le montant des dettes hypothécaires, y compris les arrérages d’intérêts garantis par l’hypothèque, est remboursé sur le produit de la vente, même si le capital n’est pas exigible.
 
-<sup>2</sup> En cas de vente forcée d’un bateau échoué, désemparé, ou coulé, que les autorités ont fait enlever dans l’intérêt public, les frais d’enlèvement seront prélevés sur le produit de la vente; il en sera de même pour les frais de la liquidation.[^54]
+<sup>2</sup> En cas de vente forcée d’un bateau échoué, désemparé, ou coulé, que les autorités ont fait enlever dans l’intérêt public, les frais d’enlèvement seront prélevés sur le produit de la vente; il en sera de même pour les frais de la liquidation.[^55]
 
-# IV. Dispositions pénales[^55]
+# IV. Dispositions pénales
 
 ## A. Amendes d’ordre
 
@@ -684,21 +684,22 @@ Celui qui contrevient à l’obligation prévue aux art. 7, 10, 18, 19 et 20 de 
 
 ### I. Atteinte aux droits des tiers
 
-###### Art. 63
+###### Art. 63[^57]
 
-<sup>1</sup> Celui qui requiert l’immatriculation d’un bateau déjà immatriculé en Suisse ou à l’étranger, en célant à l’office l’immatriculation antérieure,
+<sup>1</sup>
 
-celui qui, à l’étranger, constitue des droits de gage ou des usufruits ou fait annoter des droits personnels sur un bateau immatriculé en Suisse et porte ainsi préjudice aux ayants droit inscrits au registre suisse,
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque:
 
-sera puni de l’emprisonnement ou d’une amende.[^57]
+- a. requiert l’immatriculation d’un bateau déjà immatriculé en Suisse ou à l’étranger, en célant à l’office l’immatriculation antérieure;
+- b. à l’étranger, constitue des droits de gage ou des usufruits ou fait annoter des droits personnels sur un bateau immatriculé en Suisse et porte ainsi préjudice aux ayants droit inscrits au registre suisse.
 
-<sup>2</sup> La peine est l’amende jusqu’à 10 000 francs, si le délinquant a agi par négligence.
+<sup>2</sup> L’auteur qui agit par négligence est puni de l’amende.
 
 ### II. Délits en<br>matière de poursuite pour dettes et de faillite
 
 ###### Art. 64[^58]
 
-Le propriétaire ou le capitaine ou patron du bateau qui contrevient aux instructions de l’office des poursuites ou des faillites ou de l’administration de la faillite, notamment à la sommation de mettre le bateau à leur disposition, sera puni de l’emprisonnement ou d’une amende.
+Le propriétaire ou le capitaine ou patron du bateau qui contrevient aux instructions de l’office des poursuites ou des faillites ou de l’administration de la faillite, notamment à la sommation de mettre le bateau à leur disposition, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 ### III. Infractions commises dans la gestion d’une entreprise<br>commerciale, par des mandataires ou des personnes qui leur sont<br>assimilées
 
@@ -746,64 +747,64 @@ Le Conseil fédéral fixera la date de l’entrée en vigueur de la présente lo
 
 Date de l’entrée en vigueur: 1<sup>er</sup> avril 1924[^65]
 
-[^1]: [RS 1 3]
-[^2]: FF 1922 III 1053
-[^3]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1985, en vigueur depuis le 15 juillet 1986 (RO 1986 1130; FF 1984 II 1477).
-[^4]: RS 0.747.224.101
-[^5]: Introduit par le ch. I de la LF du 4 oct. 1985, en vigueur depuis le 15 juillet 1986 (RO 1986 1130; FF 1984 II 1477).
-[^6]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
-[^7]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1985, en vigueur depuis le 15 juillet 1986 (RO 1986 1130; FF 1984 II 1477).
-[^8]: Introduit par le ch. I de la LF du 4 oct. 1985 (RO 1986 1130; FF 1984 II 1477). Abrogé par le ch. 79 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-[^9]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1985, en vigueur depuis le 15 juillet 1986 (RO 1986 1130; FF 1984 II 1477).
+[^1]: RS 101
+[^2]: Nouvelle teneur selon le ch. I 9 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
+[^3]: FF 1922 III 1053
+[^4]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1985, en vigueur depuis le 15 juillet 1986 (RO 1986 1130; FF 1984 II 1477).
+[^5]: RS 0.747.224.101
+[^6]: Introduit par le ch. I de la LF du 4 oct. 1985, en vigueur depuis le 15 juillet 1986 (RO 1986 1130; FF 1984 II 1477).
+[^7]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
+[^8]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1985, en vigueur depuis le 15 juillet 1986 (RO 1986 1130; FF 1984 II 1477).
+[^9]: Introduit par le ch. I de la LF du 4 oct. 1985 (RO 1986 1130; FF 1984 II 1477). Abrogé par l’annexe ch. 79 de la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 [^10]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1985, en vigueur depuis le 15 juillet 1986 (RO 1986 1130; FF 1984 II 1477).
-[^11]: RS 742.211
-[^12]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
+[^11]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1985, en vigueur depuis le 15 juillet 1986 (RO 1986 1130; FF 1984 II 1477).
+[^12]: RS 742.211
 [^13]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
 [^14]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
-[^15]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1985, en vigueur depuis le 15 juillet 1986 (RO 1986 1130; FF 1984 II 1477).
-[^16]: Introduit par le ch. I de la LF du 4 oct. 1985, en vigueur depuis le 15 juillet 1986 (RO 1986 1130; FF 1984 II 1477).
-[^17]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
-[^18]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1985, en vigueur depuis le 15 juillet 1986 (RO 1986 1130; FF 1984 II 1477).
-[^19]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
+[^15]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
+[^16]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1985, en vigueur depuis le 15 juillet 1986 (RO 1986 1130; FF 1984 II 1477).
+[^17]: Introduit par le ch. I de la LF du 4 oct. 1985, en vigueur depuis le 15 juillet 1986 (RO 1986 1130; FF 1984 II 1477).
+[^18]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
+[^19]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1985, en vigueur depuis le 15 juillet 1986 (RO 1986 1130; FF 1984 II 1477).
 [^20]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
 [^21]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
 [^22]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
 [^23]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
-[^24]: Nouvelle numérotation selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
-[^25]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1985, en vigueur depuis le 15 juillet 1986 (RO 1986 1130; FF 1984 II 1477).
-[^26]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
-[^27]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1985, en vigueur depuis le 15 juillet 1986 (RO 1986 1130; FF 1984 II 1477).
-[^28]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
-[^29]: Dernière phrase introduite par le ch. I de la LF du 4 oct. 1985, en vigueur depuis le 15 juillet 1986 (RO 1986 1130; FF 1984 II 1477).
+[^24]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
+[^25]: Nouvelle numérotation selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
+[^26]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1985, en vigueur depuis le 15 juillet 1986 (RO 1986 1130; FF 1984 II 1477).
+[^27]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
+[^28]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1985, en vigueur depuis le 15 juillet 1986 (RO 1986 1130; FF 1984 II 1477).
+[^29]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
 [^30]: Dernière phrase introduite par le ch. I de la LF du 4 oct. 1985, en vigueur depuis le 15 juillet 1986 (RO 1986 1130; FF 1984 II 1477).
 [^31]: Dernière phrase introduite par le ch. I de la LF du 4 oct. 1985, en vigueur depuis le 15 juillet 1986 (RO 1986 1130; FF 1984 II 1477).
-[^32]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
+[^32]: Dernière phrase introduite par le ch. I de la LF du 4 oct. 1985, en vigueur depuis le 15 juillet 1986 (RO 1986 1130; FF 1984 II 1477).
 [^33]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
-[^34]: Nouvelle teneur selon le ch. 20 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^35]: RS 210
-[^36]: RS 220
-[^37]: RS 210
-[^38]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
-[^39]: RS 210
-[^40]: Abrogé par le ch. II 22 de l'annexe 1 au code de procédure civile du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^41]: Introduit par le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
-[^42]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
-[^43]: RS 210
+[^34]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
+[^35]: Nouvelle teneur selon l’annexe ch. 20 de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^36]: RS 210
+[^37]: RS 220
+[^38]: RS 210
+[^39]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
+[^40]: RS 210
+[^41]: Abrogé par l’annexe 1 ch. II 22 du code de procédure civile du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^42]: Introduit par le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
+[^43]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
 [^44]: RS 210
 [^45]: RS 210
-[^46]: Abrogé par le ch. II 22 de l'annexe 1 au code de procédure civile du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^47]: Introduit par le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
+[^46]: RS 210
+[^47]: Abrogé par l’annexe 1 ch. II 22 du code de procédure civile du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 [^48]: Introduit par le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
-[^49]: RS 210
-[^50]: Introduit par le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
-[^51]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
-[^52]: RS 281.1
-[^53]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
-[^54]: Introduit par le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
-[^55]: A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459).
+[^49]: Introduit par le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
+[^50]: RS 210
+[^51]: Introduit par le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
+[^52]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
+[^53]: RS 281.1
+[^54]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
+[^55]: Introduit par le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
 [^56]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
-[^57]: Nouvelle teneur des deux dernières phrases selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
-[^58]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
+[^57]: Nouvelle teneur selon le ch. I 9 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
+[^58]: Nouvelle teneur selon le ch. I 9 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
 [^59]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
 [^60]: Introduit par le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
 [^61]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1971, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
