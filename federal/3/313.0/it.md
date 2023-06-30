@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857"
 title: "Legge federale del 22 marzo 1974 sul diritto penale amministrativo (DPA)"
 short: "DPA"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857/20200101/it/xml/fedlex-data-admin-ch-eli-cc-1974-1857_1857_1857-20200101-it-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1974-1857_1857_1857-20230701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Legge federale<br>sul diritto penale amministrativo
 
 (DPA)
 
-del 22 marzo 1974 (Stato 1° gennaio 2020)
+del 22 marzo 1974 (Stato 1° luglio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 64<sup>bis</sup>, 106 e 114 della Costituzione federale[^1];[^2]<br>visto il messaggio del Consiglio federale del 21 aprile 1971[^3],
+visto l’articolo 123 capoverso 1 della Costituzione federale[^1];[^2]<br>visto il messaggio del Consiglio federale del 21 aprile 1971[^3],
 
 decreta:
 
@@ -112,11 +112,16 @@ L’articolo 68 del Codice penale[^6] sul concorso di reati o di disposizioni pe
 
 ###### Art. 11
 
-<sup>1</sup> L’azione penale per le contravvenzioni si prescrive in due anni.
+<sup>1</sup> L’azione penale per le contravvenzioni si prescrive in quattro anni.[^8]
 
-<sup>2</sup> Tuttavia, se la contravvenzione consiste nella sottrazione o nella messa in pericolo di tasse o nell’ottenimento indebito di una restituzione, di una riduzione o di un condono di tasse, il termine di prescrizione è di cinque anni; in caso d’interruzione della prescrizione, il termine non può essere prolungato di più della metà.
+<sup>2</sup> Tuttavia, se la contravvenzione consiste nella sottrazione o nella messa in pericolo di tasse o nell’ottenimento indebito di una restituzione, di una riduzione o di un condono di tasse, il termine di prescrizione è di sette anni.[^9]
 
-<sup>3</sup> Per i delitti e le contravvenzioni, la prescrizione è sospesa durante i procedimenti d’opposizione, di reclamo o giudiziari circa l’obbligo di pagamento o restituzione o circa altre questioni pregiudiziali da decidere secondo la singola legge amministrativa ovvero finché l’imputato sconti all’estero una pena privativa della libertà.
+<sup>3</sup>
+
+Per i crimini, i delitti e le contravvenzioni, la prescrizione è sospesa:
+
+- a. durante i procedimenti d’opposizione, di reclamo o giudiziari circa l’obbligo di pagamento o restituzione o circa altre questioni pregiudiziali da decidere secondo la singola legge amministrativa; o
+- b. finché l’imputato sconti all’estero una pena privativa della libertà.[^10]
 
 <sup>4</sup> La pena per le contravvenzioni si prescrive in cinque anni.
 
@@ -149,19 +154,19 @@ Chiunque ha denunziato spontaneamente una propria infrazione generante un obblig
 
 ## Capo secondo: Disposizioni speciali
 
-### A. Reati<sup>[^8]</sup>
+### A. Reati
 
 #### I. Truffa in materia di prestazioni e di tasse
 
-###### Art. 14
+###### Art. 14[^11]
 
-<sup>1</sup> Chiunque inganna con astuzia l’amministrazione, un’altra autorità o un terzo affermando cose false o dissimulando cose vere oppure ne conferma subdolamente l’errore e in tal modo consegue indebitamente dall’ente pubblico, per sé o per un terzo, una concessione, un’autorizzazione, un contingente, un contributo, una restituzione di tasse o altre prestazioni, ovvero fa sì che una concessione, un’autorizzazione o un contingente non sia revocato, è punito con la detenzione o con la multa.[^9]
+<sup>1</sup> Chiunque inganna con astuzia l’amministrazione, un’altra autorità o un terzo affermando cose false o dissimulando cose vere oppure ne conferma subdolamente l’errore e in tal modo consegue indebitamente dall’ente pubblico, per sé o per un terzo, una concessione, un’autorizzazione, un contingente, un contributo, una restituzione di tasse o altre prestazioni, ovvero fa sì che una concessione, un’autorizzazione o un contingente non siano revocati, è punito con una pena detentiva fino a tre anni o con una pena pecuniaria.
 
-<sup>2</sup> Se l’autore, con il suo subdolo comportamento, fa sì che l’ente pubblico si trovi defraudato, in somma rilevante, di una tassa, un contributo o un’altra prestazione o venga a essere altrimenti pregiudicato nei suoi interessi patrimoniali, la pena è della detenzione fino a un anno o della multa fino a 30000 franchi.
+<sup>2</sup> Se l’autore, con il suo subdolo comportamento, fa sì che l’ente pub-blico si trovi defraudato, in somma rilevante, di una tassa, un contributo o un’altra prestazione o venga a essere altrimenti pregiudicato nei suoi interessi patrimoniali, la pena è una pena detentiva fino a tre anni o una pena pecuniaria.
 
-<sup>3</sup> Se per la corrispondente infrazione non subdolamente commessa la singola legge amministrativa prevede un massimo della multa più elevato, quest’ultimo vale anche nei casi previsti nei capoversi 1 e 2.
+<sup>3</sup> Chiunque, per mestiere o in collaborazione con terzi, commette in-frazioni di cui ai capoversi 1 o 2 in materia fiscale o doganale e in tal modo procaccia a sé o ad altri un indebito profitto di entità particolarmente considerevole oppure pregiudica in modo particolarmente con-siderevole gli interessi patrimoniali o altri diritti dell’ente pubblico, è punito con una pena detentiva fino a cinque anni o con una pena pecu-niaria.
 
-<sup>4</sup> Chiunque, per mestiere o in collaborazione con terzi, commette infrazioni di cui ai capoversi 1 o 2 in materia fiscale o doganale e in tal modo procaccia a sé o ad altri un indebito profitto di entità particolarmente considerevole oppure pregiudica in modo particolarmente considerevole gli interessi patrimoniali o altri diritti dell’ente pubblico, è punito con una pena detentiva fino a cinque anni o con una pena pecuniaria. Con la pena detentiva è cumulata una pena pecuniaria.[^10]
+<sup>4</sup> Se per un’infrazione corrispondente al capoverso 1, 2 o 3 non subdolamente commessa una legge amministrativa prevede una multa, nei casi previsti nei capoversi 1–3 va inflitta anche una multa. L’importo della multa è calcolato secondo la corrispondente legge amministrativa.
 
 #### II. Falsità in documenti; <br>conseguimento fraudolento di una falsa <br>attestazione
 
@@ -169,7 +174,9 @@ Chiunque ha denunziato spontaneamente una propria infrazione generante un obblig
 
 <sup>1.</sup> Chiunque, al fine di procacciare a sé o a altri un indebito profitto a tenore della legislazione amministrativa della Confederazione oppure di nuocere al patrimonio o a altri diritti dell’ente pubblico, forma un documento falso o altera un documento vero, abusa dell’altrui firma autentica o dell’altrui segno a mano autentico per formare un documento suppositizio, oppure fa uso, a scopo di inganno, di un documento di tale natura,
 
-chiunque, usando inganno, induce l’amministrazione o un’altra autorità o un pubblico ufficiale a attestare in un documento pubblico, contrariamente alla verità, un fatto importante per l’attuazione della legislazione amministrativa della Confederazione e chiunque fa uso di un documento ottenuto in tal modo per ingannare l’amministrazione o un’altra autorità, <br>è punito con la detenzione o con la multa fino a 30000 franchi.
+chiunque, usando inganno, induce l’amministrazione o un’altra autorità o un pubblico ufficiale a attestare in un documento pubblico, contrariamente alla verità, un fatto importante per l’attuazione della legislazione amministrativa della Confederazione e chiunque fa uso di un documento ottenuto in tal modo per ingannare l’amministrazione o un’altra autorità,
+
+è punito con una pena detentiva fino a tre anni o con una pena pecuniaria.[^12]
 
 <sup>2.</sup> Il numero 1 si applica parimente ai documenti esteri.
 
@@ -177,7 +184,7 @@ chiunque, usando inganno, induce l’amministrazione o un’altra autorità o un
 
 ###### Art. 16
 
-<sup>1</sup> Chiunque, al fine di procacciare a sé o a altri un indebito profitto a tenore della legislazione amministrativa della Confederazione oppure di nuocere al patrimonio o a altri diritti dell’ente pubblico, deteriora, distrugge o distrae documenti che doveva conservare in virtù della legislazione suddetta, è punito con la detenzione o con la multa fino a 30000 franchi.
+<sup>1</sup> Chiunque, al fine di procacciare a sé o a altri un indebito profitto a tenore della legislazione amministrativa della Confederazione oppure di nuocere al patrimonio o a altri diritti dell’ente pubblico, deteriora, distrugge o distrae documenti che doveva conservare in virtù della le-gislazione suddetta, è punito con una pena detentiva fino a tre anni o con una pena pecuniaria.[^13]
 
 <sup>2</sup> Si può prescindere da ogni pena qualora l’autore, prima della chiusura dell’inchiesta amministrativa, produca spontaneamente il documento distratto.
 
@@ -185,17 +192,19 @@ chiunque, usando inganno, induce l’amministrazione o un’altra autorità o un
 
 #### IV. Favoreggiamento
 
-###### Art. 17
+###### Art. 17[^14]
 
-1.[^11] Chiunque, nel corso di un procedimento penale amministrativo, sottrae una persona ad atti di procedimento penale o all’esecuzione di una pena, incombente all’amministrazione in causa,
+<sup>1.</sup> Chiunque, nel corso di un procedimento penale amministrativo, sottrae una persona ad atti di procedimento penale o all’esecuzione di una pena, incombente all’amministrazione in causa,
 
-chiunque contribuisce ad assicurare all’autore o a un compartecipe i profitti derivanti da un’infrazione alla legislazione amministrativa della Confederazione,
+chiunque contribuisce ad assicurare all’autore o a un compartecipe i profitti derivanti da un’infrazione alla legislazione amministrativa del-la Confederazione,
 
-è punito con una pena detentiva fino a tre anni o con una pena pecuniaria. La pena massima applicabile all’autore non può essere superata.
+è punito con una pena detentiva fino a tre anni o con una pena pecuniaria.
 
-<sup>2.</sup> Chiunque contribuisce illecitamente a impedire l’esecuzione di un provvedimento di diritto penale amministrativo è punito con la detenzione fino a un anno o con la multa fino a 30000 franchi.
+<sup>2.</sup> Se il reato preliminare è una contravvenzione, l’autore è punito con la multa.
 
-<sup>3.</sup> Si può prescindere da ogni pena qualora fra il favoreggiatore e la persona favoreggiata esistano relazioni così strette da rendere scusabile la sua condotta.
+<sup>3.</sup> Chiunque contribuisce illecitamente a impedire l’esecuzione di un provvedimento di diritto penale amministrativo è punito con una pena detentiva fino a un anno o con una pena pecuniaria.
+
+<sup>4.</sup> Se l’autore favorisce un congiunto o un’altra persona con cui esi-stono relazioni personali così strette da rendere scusabile la sua condotta, il giudice prescinde da ogni pena.
 
 ### B. Organismi con compiti di diritto pubblico
 
@@ -229,7 +238,7 @@ Gli organismi con compiti di diritto pubblico e i loro organi o mandatari, in qu
 
 <sup>2</sup> La polizia cantonale e comunale assiste l’amministrazione nell’inchiesta; segnatamente, il funzionario inquirente può richiedere l’aiuto della polizia se incontra resistenza in un’operazione d’inchiesta che ricade nelle sue attribuzioni ufficiali.
 
-<sup>3</sup> Nelle cause penali di competenza sia dell’amministrazione interessata, sia della giurisdizione federale o di quella cantonale, il Dipartimento preposto all’amministrazione interessata può ordinare la riunione del perseguimento penale nelle mani dell’autorità che sta già occupandosene, qualora sussista uno stretto legame oggettivo e questa autorità vi abbia acconsentito.[^12]
+<sup>3</sup> Nelle cause penali di competenza sia dell’amministrazione interessata, sia della giurisdizione federale o di quella cantonale, il Dipartimento preposto all’amministrazione interessata può ordinare la riunione del perseguimento penale nelle mani dell’autorità che sta già occupandosene, qualora sussista uno stretto legame oggettivo e questa autorità vi abbia acconsentito.[^15]
 
 #### III. Giudizio
 
@@ -237,11 +246,11 @@ Gli organismi con compiti di diritto pubblico e i loro organi o mandatari, in qu
 
 ###### Art. 21
 
-<sup>1</sup> Del giudizio è competente l’amministrazione in causa; tuttavia, se il Dipartimento preposto reputa che ricorrano gli estremi per infliggere una pena detentiva o per ordinare una misura privativa della libertà o l’espulsione ai sensi dell’articolo 66*a*o 66*a*<sup>bis</sup> del Codice penale[^13], il giudizio spetta al tribunale.[^14]
+<sup>1</sup> Del giudizio è competente l’amministrazione in causa; tuttavia, se il Dipartimento preposto reputa che ricorrano gli estremi per infliggere una pena detentiva o per ordinare una misura privativa della libertà o l’espulsione ai sensi dell’articolo 66*a*o 66*a*<sup>bis</sup> del Codice penale[^16], il giudizio spetta al tribunale.[^17]
 
 <sup>2</sup> La persona colpita dalla decisione penale amministrativa può chiedere di essere giudicata da un tribunale.
 
-<sup>3</sup> Il Consiglio federale può, in tutti i casi, deferire la causa penale alla Corte penale[^15].
+<sup>3</sup> Il Consiglio federale può, in tutti i casi, deferire la causa penale alla Corte penale[^18].
 
 <sup>4</sup> L’autorità competente a infliggere la pena principale pronuncia anche sulle pene accessorie, le misure e le spese.
 
@@ -249,37 +258,37 @@ Gli organismi con compiti di diritto pubblico e i loro organi o mandatari, in qu
 
 ###### Art. 22
 
-<sup>1</sup> Il tribunale competente è quello designato negli articoli 31–37 del Codice di procedura penale del 5 ottobre 2007[^16] (CPP) o quello di residenza dell’imputato.[^17] La scelta tra queste giurisdizioni spetta all’amministrazione.
+<sup>1</sup> Il tribunale competente è quello designato negli articoli 31–37 del Codice di procedura penale del 5 ottobre 2007[^19] (CPP) o quello di residenza dell’imputato.[^20] La scelta tra queste giurisdizioni spetta all’amministrazione.
 
-<sup>2</sup> L’articolo 40 capoverso 2 CPP è applicabile per analogia.[^18] Nella sua decisione, il Tribunale penale federale[^19] non è vincolato dalla scelta fatta dall’amministrazione.
+<sup>2</sup> L’articolo 40 capoverso 2 CPP è applicabile per analogia.[^21] Nella sua decisione, il Tribunale penale federale[^22] non è vincolato dalla scelta fatta dall’amministrazione.
 
 #### IV. Procedura concernente gli adolescenti
 
 ###### Art. 23
 
-<sup>1</sup> Se un minore commette un atto punibile dopo aver compiuto i quindici anni, ma non ancora i diciotto, l’inchiesta e il giudizio sono disciplinati dai disposti della presente legge. Tuttavia, se per emanare il giudizio o per ordinare una misura prevista dal diritto minorile appare necessario procedere a indagini speciali, ovvero se l’autorità cantonale competente della giustizia minorile lo richiede o se il minore colpito dalla decisione penale amministrativa ha chiesto il giudizio di un tribunale, l’amministrazione deve demandare la continuazione del procedimento all’autorità cantonale competente della giustizia minorile, scindendolo all’occorrenza da quello promosso contro altri imputati; gli articoli 73–83 della presente legge si applicano per analogia.[^20]
+<sup>1</sup> Se un minore commette un atto punibile dopo aver compiuto i quindici anni, ma non ancora i diciotto, l’inchiesta e il giudizio sono disciplinati dai disposti della presente legge. Tuttavia, se per emanare il giudizio o per ordinare una misura prevista dal diritto minorile appare necessario procedere a indagini speciali, ovvero se l’autorità cantonale competente della giustizia minorile lo richiede o se il minore colpito dalla decisione penale amministrativa ha chiesto il giudizio di un tribunale, l’amministrazione deve demandare la continuazione del procedimento all’autorità cantonale competente della giustizia minorile, scindendolo all’occorrenza da quello promosso contro altri imputati; gli articoli 73–83 della presente legge si applicano per analogia.[^23]
 
-<sup>2</sup> In deroga all’articolo 22, il foro si determina conformemente all’articolo 10 della procedura penale minorile del 20 marzo 2009[^21].[^22]
+<sup>2</sup> In deroga all’articolo 22, il foro si determina conformemente all’articolo 10 della procedura penale minorile del 20 marzo 2009[^24].[^25]
 
-<sup>3</sup> Oltre a chi esercita l’autorità parentale, al tutore o al curatore, il minorenne capace di discernimento può esercitare in proprio ogni rimedio giuridico.[^23]
+<sup>3</sup> Oltre a chi esercita l’autorità parentale, al tutore o al curatore, il minorenne capace di discernimento può esercitare in proprio ogni rimedio giuridico.[^26]
 
 #### V. Pubblico ministero della Confederazione
 
-###### Art. 24[^24]
+###### Art. 24[^27]
 
 Il pubblico ministero della Confederazione può intervenire in qualunque procedimento giudiziario.
 
-#### VI. Corte dei<br>reclami penali<sup>[^25]</sup>
+#### VI. Corte dei<br>reclami penali<sup>[^28]</sup>
 
 ###### Art. 25
 
-<sup>1</sup> La Corte dei reclami penali del Tribunale penale federale[^26] decide i reclami e le contestazioni che le sono deferiti in virtù della presente legge.
+<sup>1</sup> La Corte dei reclami penali del Tribunale penale federale[^29] decide i reclami e le contestazioni che le sono deferiti in virtù della presente legge.
 
 <sup>2</sup> In quanto sia necessario per la decisione da prendere, la Corte dei reclami penali ordina l’assunzione delle prove; a tal fine essa può ricorrere ai servigi dell’amministrazione in causa come anche a quelli del giudice istruttore federale della regione linguistica corrispondente.
 
 <sup>3</sup> Qualora la tutela d’importanti interessi pubblici o privati lo richieda, la Corte dei reclami penali prende cognizione della prova escludendo il reclamante o il richiedente.
 
-<sup>4</sup> L’onere delle spese per la procedura di reclamo davanti alla Corte dei reclami penali si determina secondo l’articolo 73 della legge del 19 marzo 2010[^27] sull’organizzazione delle autorità penali.[^28]
+<sup>4</sup> L’onere delle spese per la procedura di reclamo davanti alla Corte dei reclami penali si determina secondo l’articolo 73 della legge del 19 marzo 2010[^30] sull’organizzazione delle autorità penali.[^31]
 
 ### B. Reclamo contro <br>operazioni d’inchiesta
 
@@ -335,8 +344,8 @@ Il reclamo deve essere presentato:
 I funzionari cui spetta di condurre un’inchiesta, di prendere o preparare una decisione, i periti, i traduttori e gli interpreti devono ricusarsi se:
 
 - a. hanno un interesse personale nella causa;
-- b.[^29] sono il coniuge o il partner registrato dell’imputato o convivono di fatto con lui;
-- [tab] b<sup>bis</sup>.[^30] sono parenti o affini in linea retta o, fino al terzo grado, in linea collaterale con l’imputato;
+- b.[^32] sono il coniuge o il partner registrato dell’imputato o convivono di fatto con lui;
+- [tab] b<sup>bis</sup>.[^33] sono parenti o affini in linea retta o, fino al terzo grado, in linea collaterale con l’imputato;
 - c. potrebbero, per altri motivi, avere una prevenzione nella causa.
 
 <sup>2</sup> Se la ricusazione è contestata, decide, riservato il reclamo alla Corte dei reclami penali del Tribunale penale federale (art. 27 cpv. 3), il superiore del funzionario in causa o di quello che ha chiesto la collaborazione del perito, traduttore o interprete.
@@ -349,9 +358,9 @@ I funzionari cui spetta di condurre un’inchiesta, di prendere o preparare una 
 
 <sup>1</sup> Le autorità amministrative della Confederazione, dei Cantoni e dei Comuni devono prestar assistenza, nell’espletamento dei loro compiti, alle autorità incaricate del procedimento e del giudizio in materia di cause penali amministrative; esse devono segnatamente comunicar loro tutte le informazioni occorrenti e conceder loro di prender visione degli atti ufficiali che possono avere importanza per il procedimento penale.
 
-<sup>2</sup> L’assistenza può essere negata soltanto quando vi si oppongano importanti interessi pubblici, segnatamente la sicurezza interna o esterna della Confederazione o dei Cantoni, ovvero quando essa pregiudichi notevolmente l’autorità richiesta nell’esecuzione dei suoi compiti. I segreti confidati giusta gli articoli 171–173 CPP[^31] devono essere serbati.[^32]
+<sup>2</sup> L’assistenza può essere negata soltanto quando vi si oppongano importanti interessi pubblici, segnatamente la sicurezza interna o esterna della Confederazione o dei Cantoni, ovvero quando essa pregiudichi notevolmente l’autorità richiesta nell’esecuzione dei suoi compiti. I segreti confidati giusta gli articoli 171–173 CPP[^34] devono essere serbati.[^35]
 
-<sup>3</sup> Del rimanente, in materia d’assistenza sono applicabili gli articoli 43–48 CPP.[^33]
+<sup>3</sup> Del rimanente, in materia d’assistenza sono applicabili gli articoli 43–48 CPP.[^36]
 
 <sup>4</sup> Gli organismi con compiti di diritto pubblico sono tenuti, nell’ambito di questi compiti, a prestare la stessa assistenza delle autorità.
 
@@ -361,13 +370,13 @@ I funzionari cui spetta di condurre un’inchiesta, di prendere o preparare una 
 
 ###### Art. 31
 
-<sup>1</sup> Al computo e alla proroga dei termini, come anche alla restituzione per inosservanza di un termine si applicano per analogia gli articoli 20 a 24 della legge federale del 20 dicembre 1968[^34] sulla procedura amministrativa.
+<sup>1</sup> Al computo e alla proroga dei termini, come anche alla restituzione per inosservanza di un termine si applicano per analogia gli articoli 20 a 24 della legge federale del 20 dicembre 1968[^37] sulla procedura amministrativa.
 
-<sup>2</sup> Nella procedura giudiziaria, i termini sono disciplinati dal CPP[^35].[^36]
+<sup>2</sup> Nella procedura giudiziaria, i termini sono disciplinati dal CPP[^38].[^39]
 
 #### IV. Forma delle comunicazioni e della notificazione
 
-###### Art. 31a[^37]
+###### Art. 31a[^40]
 
 Salvo che la presente legge disponga altrimenti, le comunicazioni rivestono la forma scritta.
 
@@ -424,7 +433,7 @@ Se l’imputato non è altrimenti assistito, l’amministrazione in causa gli de
 
 #### I. Elezioni di domicilio
 
-###### Art. 34[^38]
+###### Art. 34[^41]
 
 <sup>1</sup> Le comunicazioni sono notificate al domicilio, alla dimora abituale o alla sede del destinatario.
 
@@ -436,7 +445,7 @@ Se l’imputato non è altrimenti assistito, l’amministrazione in causa gli de
 
 #### II. Notificazione mediante pubblicazione
 
-###### Art. 34a[^39]
+###### Art. 34a[^42]
 
 <sup>1</sup>
 
@@ -464,7 +473,7 @@ La notificazione è fatta mediante pubblicazione nel Foglio federale se:
 
 ###### Art. 36
 
-Gli articoli 26 a 28 della legge federale del 20 dicembre 1968[^40] sulla procedura amministrativa si applicano per analogia.
+Gli articoli 26 a 28 della legge federale del 20 dicembre 1968[^43] sulla procedura amministrativa si applicano per analogia.
 
 ### Sezione seconda: Inchiesta
 
@@ -520,7 +529,7 @@ Il funzionario inquirente può raccogliere informazioni orali o scritte o interr
 
 <sup>1</sup> Ove i fatti non possano essere sufficientemente chiariti in altro modo, si può ricorrere all’interrogatorio di testimoni.
 
-<sup>2</sup> All’interrogatorio e all’indennità dei testimoni si applicano per analogia gli articoli 163–166 e 168–176 CPP[^41] e l’articolo 48 della legge federale del 4 dicembre 1947[^42] di procedura civile federale; il testimone che, senza motivo legittimo, rifiuta di fare una deposizione richiestagli con riferimento all’articolo 292 del Codice penale[^43] e sotto comminatoria delle pene ivi previste, è deferito al giudice penale per disobbedienza a decisioni dell’autorità.[^44]
+<sup>2</sup> All’interrogatorio e all’indennità dei testimoni si applicano per analogia gli articoli 163–166 e 168–176 CPP[^44] e l’articolo 48 della legge federale del 4 dicembre 1947[^45] di procedura civile federale; il testimone che, senza motivo legittimo, rifiuta di fare una deposizione richiestagli con riferimento all’articolo 292 del Codice penale[^46] e sotto comminatoria delle pene ivi previste, è deferito al giudice penale per disobbedienza a decisioni dell’autorità.[^47]
 
 <sup>3</sup> L’imputato e il suo difensore hanno il diritto di assistere all’interrogatorio dei testimoni e di porre domande completive per il tramite del funzionario inquirente.
 
@@ -540,7 +549,7 @@ Il funzionario inquirente può raccogliere informazioni orali o scritte o interr
 
 <sup>1</sup> Si possono assumere periti qualora l’accertamento o l’apprezzamento dei fatti esiga conoscenze speciali.
 
-<sup>2</sup> All’imputato dev’essere data la possibilità di esprimersi circa la scelta dei periti e le domande da porre.[^45] Per il resto, alla nomina dei periti, come anche ai loro diritti e doveri, si applicano per analogia gli articoli 183–185, 187, 189 e 191 CPP[^46], nonché l’articolo 61 della legge del 4 dicembre 1947[^47] di procedura civile federale.[^48]
+<sup>2</sup> All’imputato dev’essere data la possibilità di esprimersi circa la scelta dei periti e le domande da porre.[^48] Per il resto, alla nomina dei periti, come anche ai loro diritti e doveri, si applicano per analogia gli articoli 183–185, 187, 189 e 191 CPP[^49], nonché l’articolo 61 della legge del 4 dicembre 1947[^50] di procedura civile federale.[^51]
 
 #### E. Ispezione oculare
 
@@ -576,7 +585,7 @@ Devono essere sequestrati dal funzionario inquirente:
 
 <sup>2</sup> Altri oggetti e beni che hanno servito a commettere l’infrazione o che ne sono il prodotto possono essere sequestrati quando ciò appaia necessario per impedire nuove infrazioni o per garantire un diritto di pegno legale.
 
-<sup>3</sup> Gli oggetti e i documenti inerenti ai contatti tra una persona e il proprio avvocato autorizzato a esercitare la rappresentanza in giudizio in Svizzera secondo la legge del 23 giugno 2000[^49] sugli avvocati non possono essere sequestrati, sempre che l’avvocato non sia a sua volta imputato nello stesso contesto fattuale.[^50]
+<sup>3</sup> Gli oggetti e i documenti inerenti ai contatti tra una persona e il proprio avvocato autorizzato a esercitare la rappresentanza in giudizio in Svizzera secondo la legge del 23 giugno 2000[^52] sugli avvocati non possono essere sequestrati, sempre che l’avvocato non sia a sua volta imputato nello stesso contesto fattuale.[^53]
 
 ##### 2. Procedura
 
@@ -598,7 +607,7 @@ Devono essere sequestrati dal funzionario inquirente:
 
 <sup>2</sup> Occorrendo, l’imputato può essere sottoposto a una perquisizione personale. In tal caso, la perquisizione è fatta da una persona dello stesso sesso o da un medico.
 
-<sup>3</sup> La perquisizione è operata in base a un ordine scritto del direttore o capo dell’amministrazione in causa.[^51]
+<sup>3</sup> La perquisizione è operata in base a un ordine scritto del direttore o capo dell’amministrazione in causa.[^54]
 
 <sup>4</sup> Se vi è pericolo nel ritardo e se l’ordine di perquisizione non può essere tempestivamente ottenuto, il funzionario inquirente può ordinare o intraprendere in proprio la perquisizione. Provvedimento siffatto dev’essere motivato negli atti.
 
@@ -712,7 +721,7 @@ Se le finalità dell’inchiesta lo consentono, l’arrestato ha il diritto di e
 
 <sup>2</sup> L’arrestato può conferire a voce o per scritto col proprio difensore soltanto con l’autorizzazione del funzionario inquirente il quale può limitare o far cessare comunicazioni siffatte soltanto se l’interesse dell’inchiesta lo esiga. La limitazione o la cessazione di queste comunicazioni per più di tre giorni dev’essere approvata dall’autorità che ha emesso l’ordine d’arresto; tale approvazione può, di volta in volta, essere data al massimo per dieci giorni.
 
-<sup>3</sup> L’esecuzione dell’arresto è retta per altro dagli articoli 234–236 CPP[^52].[^53]
+<sup>3</sup> L’esecuzione dell’arresto è retta per altro dagli articoli 234–236 CPP[^55].[^56]
 
 ##### 6. Rilascio in<br>libertà
 
@@ -730,7 +739,7 @@ Se le finalità dell’inchiesta lo consentono, l’arrestato ha il diritto di e
 
 <sup>1</sup> L’imputato arrestato o in procinto d’esserlo in virtù dell’articolo 52 capoverso 1 lettera *a* può, se lo chiede, essere rimesso o lasciato in libertà purché presti una cauzione.
 
-<sup>2</sup> Alla liberazione sotto cauzione si applicano per analogia gli articoli 238–240 CPP[^54].[^55] Tuttavia, la cauzione dev’essere prestata al Dipartimento federale delle finanze; essa diviene parimente esigibile allorché l’imputato si sottrae al pagamento della multa irrogata; l’eccedenza della cauzione riscossa è devoluta alla Confederazione.
+<sup>2</sup> Alla liberazione sotto cauzione si applicano per analogia gli articoli 238–240 CPP[^57].[^58] Tuttavia, la cauzione dev’essere prestata al Dipartimento federale delle finanze; essa diviene parimente esigibile allorché l’imputato si sottrae al pagamento della multa irrogata; l’eccedenza della cauzione riscossa è devoluta alla Confederazione.
 
 #### G. Processo<br>verbale finale
 
@@ -744,7 +753,7 @@ Se le finalità dell’inchiesta lo consentono, l’arrestato ha il diritto di e
 
 <sup>4</sup> Contro la notificazione del processo verbale finale e il suo contenuto non v’è possibilità di ricorso. Il rigetto di una richiesta di complemento d’inchiesta può essere impugnato soltanto insieme con il decreto penale.
 
-<sup>5</sup> ...[^56]
+<sup>5</sup> ...[^59]
 
 ### Sezione terza: Decisione dell’amministrazione
 
@@ -788,13 +797,13 @@ Il decreto penale dev’essere scritto e deve indicare:
 
 <sup>2</sup> Se il decreto penale diverge sostanzialmente, a pregiudizio dell’imputato, dal processo verbale finale, le divergenze vanno indicate e motivate succintamente.
 
-<sup>3</sup> ... [^57]
+<sup>3</sup> ... [^60]
 
 ##### II. Nella<br>procedura <br>abbreviata
 
 ###### Art. 65
 
-<sup>1</sup> Se l’infrazione è manifesta, la multa non supera i 2000 franchi e l’imputato, ricevuta notifica dell’ammontare della multa e dell’obbligo di pagamento o restituzione, rinuncia esplicitamente a ogni rimedio giuridico, il decreto penale può essere emanato anche senza stesura preliminare di un processo verbale finale.[^58]
+<sup>1</sup> Se l’infrazione è manifesta, la multa non supera i 2000 franchi e l’imputato, ricevuta notifica dell’ammontare della multa e dell’obbligo di pagamento o restituzione, rinuncia esplicitamente a ogni rimedio giuridico, il decreto penale può essere emanato anche senza stesura preliminare di un processo verbale finale.[^61]
 
 <sup>2</sup> Il decreto penale firmato dall’imputato e dal funzionario inquirente equivale, nella procedura abbreviata, a una sentenza cresciuta in giudicato; se l’imputato denega di firmare, cade il decreto penale emanato in conformità del capoverso 1.
 
@@ -870,17 +879,17 @@ A domanda o con il consenso dell’opponente, l’amministrazione può trattare 
 
 ###### Art. 73
 
-<sup>1</sup> Se è stato chiesto il giudizio di un tribunale o se il Dipartimento preposto reputa che ricorrano gli estremi per infliggere una pena detentiva o ordinare una misura privativa della libertà o l’espulsione ai sensi dell’articolo 66*a*o 66*a*<sup>bis</sup> del Codice penale[^59], l’amministrazione in causa trasmette gli atti al pubblico ministero cantonale all’attenzione del giudice penale competente.[^60] Il rinvio a giudizio è sospeso finché l’obbligo di pagamento o restituzione su cui si fonda il procedimento penale non sia stato oggetto di una decisione passata in giudicato o non sia stato riconosciuto mediante pagamento incondizionato.
+<sup>1</sup> Se è stato chiesto il giudizio di un tribunale o se il Dipartimento preposto reputa che ricorrano gli estremi per infliggere una pena detentiva o ordinare una misura privativa della libertà o l’espulsione ai sensi dell’articolo 66*a*o 66*a*<sup>bis</sup> del Codice penale[^62], l’amministrazione in causa trasmette gli atti al pubblico ministero cantonale all’attenzione del giudice penale competente.[^63] Il rinvio a giudizio è sospeso finché l’obbligo di pagamento o restituzione su cui si fonda il procedimento penale non sia stato oggetto di una decisione passata in giudicato o non sia stato riconosciuto mediante pagamento incondizionato.
 
 <sup>2</sup> Il rinvio a giudizio tien luogo d’accusa. Esso deve enunciare la fattispecie e le disposizioni penali applicabili ovvero rimandare alla decisione penale.
 
-<sup>3</sup> Non si procederà a istruzione a tenore del CPP[^61]; è riservato il completamento degli atti in conformità dell’articolo 75 capoverso 2.[^62]
+<sup>3</sup> Non si procederà a istruzione a tenore del CPP[^64]; è riservato il completamento degli atti in conformità dell’articolo 75 capoverso 2.[^65]
 
 #### II. Parti
 
 ###### Art. 74
 
-<sup>1</sup> Sono parti nella procedura giudiziaria l’imputato, il pubblico ministero del Cantone interessato o della Confederazione e l’amministrazione in causa.[^63]
+<sup>1</sup> Sono parti nella procedura giudiziaria l’imputato, il pubblico ministero del Cantone interessato o della Confederazione e l’amministrazione in causa.[^66]
 
 <sup>2</sup> La persona colpita dalla confisca fruisce degli stessi diritti di parte e degli stessi rimedi giuridici dell’imputato.
 
@@ -894,7 +903,7 @@ A domanda o con il consenso dell’opponente, l’amministrazione può trattare 
 
 <sup>3</sup> La data del dibattimento è notificata in tempo utile alle parti.
 
-<sup>4</sup> Il rappresentante del pubblico ministero della Confederazione e quello dell’amministrazione non sono tenuti a presentarsi personalmente.[^64]
+<sup>4</sup> Il rappresentante del pubblico ministero della Confederazione e quello dell’amministrazione non sono tenuti a presentarsi personalmente.[^67]
 
 <sup>5</sup> L’imputato può, a richiesta, essere dispensato dal comparire.
 
@@ -926,7 +935,7 @@ A domanda o con il consenso dell’opponente, l’amministrazione può trattare 
 
 ###### Art. 78
 
-<sup>1</sup> L’amministrazione, col consenso del pubblico ministero della Confederazione, può ritirare la decisione penale o di confisca fintanto che la sentenza di prima istanza non sia notificata.[^65]
+<sup>1</sup> L’amministrazione, col consenso del pubblico ministero della Confederazione, può ritirare la decisione penale o di confisca fintanto che la sentenza di prima istanza non sia notificata.[^68]
 
 <sup>2</sup> Fino a questo momento, anche l’imputato può revocare la richiesta di essere giudicato da un tribunale.
 
@@ -954,9 +963,9 @@ La sentenza indica:
 
 #### VIII. Rimedi giuridici
 
-###### Art. 80[^66]
+###### Art. 80[^69]
 
-<sup>1</sup> Contro le decisioni dei tribunali cantonali sono ammissibili i rimedi giuridici previsti dal CPP[^67].
+<sup>1</sup> Contro le decisioni dei tribunali cantonali sono ammissibili i rimedi giuridici previsti dal CPP[^70].
 
 <sup>2</sup> Anche il pubblico ministero della Confederazione e l’amministrazione interessata possono, ciascuno a titolo indipendente, avvalersi di tali rimedi giuridici.
 
@@ -968,11 +977,11 @@ Le disposizioni concernenti la procedura giudiziaria si applicano per analogia a
 
 ### C. Disposizioni completive
 
-###### Art. 82[^68]
+###### Art. 82[^71]
 
-In quanto gli articoli 73–81 non dispongano altrimenti, per la procedura davanti ai tribunali cantonali e per quella davanti al Tribunale penale federale si applicano le pertinenti disposizioni del CPP[^69].
+In quanto gli articoli 73–81 non dispongano altrimenti, per la procedura davanti ai tribunali cantonali e per quella davanti al Tribunale penale federale si applicano le pertinenti disposizioni del CPP[^72].
 
-###### Art. 83[^70]
+###### Art. 83[^73]
 
 ## Capo quarto: Revisione
 
@@ -1002,7 +1011,7 @@ Un procedimento penale conchiuso con decreto penale, decisione penale o decision
 
 ###### Art. 85
 
-<sup>1</sup> La revisione può essere domandata dall’imputato e, se questi è deceduto, dal suo coniuge o dal suo partner registrato, dai suoi parenti in linea retta e dai suoi fratelli e sorelle.[^71]
+<sup>1</sup> La revisione può essere domandata dall’imputato e, se questi è deceduto, dal suo coniuge o dal suo partner registrato, dai suoi parenti in linea retta e dai suoi fratelli e sorelle.[^74]
 
 <sup>2</sup> La domanda di revisione, con i motivi e le prove che la giustificano, dev’essere presentata per scritto all’amministrazione che ha emanato la decisione contestata.
 
@@ -1044,9 +1053,9 @@ L’amministrazione, se intraprende la revisione d’ufficio, può riaprire l’
 
 ### B. Sentenze delle giurisdizioni<br>penali
 
-###### Art. 89[^72]
+###### Art. 89[^75]
 
-Alla revisione delle sentenze passate in giudicato dei tribunali cantonali o del Tribunale penale federale si applicano gli articoli 379–392 <br>e 410–415 CPP[^73].
+Alla revisione delle sentenze passate in giudicato dei tribunali cantonali o del Tribunale penale federale si applicano gli articoli 379–392 <br>e 410–415 CPP[^76].
 
 ## Capo quinto: Esecuzione
 
@@ -1084,7 +1093,7 @@ Alla revisione delle sentenze passate in giudicato dei tribunali cantonali o del
 
 <sup>1</sup> In quanto la legge non disponga altrimenti, le multe, gli oggetti, i beni, i doni e gli altri profitti confiscati, i pagamenti in contanti imposti come misura speciale e il ricavo degli oggetti confiscati o realizzati secondo l’articolo 92 sono devoluti alla Confederazione.
 
-<sup>2</sup> Se respinge una pretesa di attribuzione del ricavo della realizzazione di un oggetto o di un bene confiscato, fondata sull’articolo 59 numero 1 secondo comma del Codice penale[^74], l’amministrazione in causa emana una decisione in applicazione della legge federale del 20 dicembre 1968[^75] sulla procedura amministrativa.[^76]
+<sup>2</sup> Se respinge una pretesa di attribuzione del ricavo della realizzazione di un oggetto o di un bene confiscato, fondata sull’articolo 59 numero 1 secondo comma del Codice penale[^77], l’amministrazione in causa emana una decisione in applicazione della legge federale del 20 dicembre 1968[^78] sulla procedura amministrativa.[^79]
 
 ## Capo sesto: Spese, indennità e regresso
 
@@ -1122,7 +1131,7 @@ Alla revisione delle sentenze passate in giudicato dei tribunali cantonali o del
 
 ###### Art. 97
 
-<sup>1</sup> Le spese del procedimento giudiziario e la loro ripartizione si determinano, fatto salvo l’articolo 78 capoverso 4, secondo gli articoli 417–428 CPP[^77].[^78]
+<sup>1</sup> Le spese del procedimento giudiziario e la loro ripartizione si determinano, fatto salvo l’articolo 78 capoverso 4, secondo gli articoli 417–428 CPP[^80].[^81]
 
 <sup>2</sup> Nella sentenza, le spese del procedimento amministrativo possono essere ripartite come quelle del procedimento giudiziario.
 
@@ -1132,7 +1141,7 @@ Alla revisione delle sentenze passate in giudicato dei tribunali cantonali o del
 
 <sup>1</sup> Il Cantone può chiedere alla Confederazione il rimborso delle spese processuali e d’esecuzione alle quali l’imputato non è stato condannato o che l’imputato non è in grado di pagare. Sono eccettuati gli onorari e le diarie dei funzionari, come anche gli emolumenti e le tasse di bollo.
 
-<sup>1bis</sup> A richiesta, la Confederazione può rimborsare ai Cantoni interamente o in parte le spese straordinarie causate dalla rimessione dei procedimenti giusta l’articolo 20 capoverso 3.[^79]
+<sup>1bis</sup> A richiesta, la Confederazione può rimborsare ai Cantoni interamente o in parte le spese straordinarie causate dalla rimessione dei procedimenti giusta l’articolo 20 capoverso 3.[^82]
 
 <sup>2</sup> Le contestazioni fra Confederazione e Cantone quanto al rimborso delle spese sono decise dalla Corte dei reclami penali del Tribunale penale federale (art. 25 cpv. 1).
 
@@ -1202,7 +1211,7 @@ Alla revisione delle sentenze passate in giudicato dei tribunali cantonali o del
 
 <sup>1</sup> Le modificazioni del diritto federale sinora in vigore sono date nell’allegato, parte integrante della presente legge.
 
-<sup>2</sup> Il Consiglio federale è autorizzato ad adattare alla presente legge il regolamento esecutivo del decreto del Consiglio federale del 27 novembre 1934[^80] concernente un’imposta sulle bevande.
+<sup>2</sup> Il Consiglio federale è autorizzato ad adattare alla presente legge il regolamento esecutivo del decreto del Consiglio federale del 27 novembre 1934[^83] concernente un’imposta sulle bevande.
 
 ## B. Nuove <br>competenze
 
@@ -1214,7 +1223,7 @@ Nei casi in cui il diritto previgente affida al Consiglio federale la competenza
 
 ###### Art. 106
 
-<sup>1</sup> I procedimenti penali in cui la decisione penale dell’amministrazione, a tenore degli articoli 293 o 324 della legge federale del 15 giugno 1934[^81] sulla procedura penale, è stata presa prima dell’entrata in vigore delle nuove disposizioni, sono continuati secondo il diritto previgente.
+<sup>1</sup> I procedimenti penali in cui la decisione penale dell’amministrazione, a tenore degli articoli 293 o 324 della legge federale del 15 giugno 1934[^84] sulla procedura penale, è stata presa prima dell’entrata in vigore delle nuove disposizioni, sono continuati secondo il diritto previgente.
 
 <sup>2</sup> La punibilità e la corresponsabilità del rappresentato, del mandante o del padrone d’azienda per infrazioni commesse prima dell’entrata in vigore della presente legge sono determinate esclusivamente secondo il diritto previgente.
 
@@ -1226,94 +1235,97 @@ Nei casi in cui il diritto previgente affida al Consiglio federale la competenza
 
 <sup>2</sup> Esso determina l’entrata in vigore della presente legge.
 
-Data dell’entrata in vigore: 1° gennaio 1975[^82]
+Data dell’entrata in vigore: 1° gennaio 1975[^85]
 
 Allegato
 
 # Modifica di atti legislativi
 
-…[^83]
+…[^86]
 
-[^1]: [CS 1 3]. A queste disp. corrispondono ora gli art. 123, 188 e 190 (entrato in vigore che sia il relativo DF dell’8 ott. 1999 sulla riforma giudiziaria; FF 1999 7454; art. 123, 188 e 189) della Cost. federale del 18 apr. 1999 (RS 101).
-[^2]: Nuovo testo giusta il n. I della LF del 22 dic. 1999, in vigore dal 1° ott. 2000 (RU 2000 2141; FF 1998 1095).
+[^1]: RS 101
+[^2]: Nuovo testo giusta il n. I 13 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^3]: FF 1971 I 727
 [^4]: RS 311.0
 [^5]: Nuovo testo giusta l’art. 44 n. 2 della LF del 20 giu. 2003 sul diritto penale minorile, in vigore dal 1° gen. 2007 (RU 2006 3545; FF 1999 1669).
 [^6]: RS 311.0. Ora: art. 49.
 [^7]: Nuovo testo giusta l’all. n. II 6 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^8]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
-[^9]: Nuovo testo giusta il n. III della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2290; FF 1991 II 797).
-[^10]: Introdotto dal n. I 2 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria (RU 2009 361; FF 2007 5687). Nuovo testo giusta il n. I 5 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
-[^11]: Nuovo testo giusta il n. I 2 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
-[^12]: Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051]. Introdotto dal n. I della LF del 22 dic. 1999, in vigore dal 1° ott. 2000 (RU 2000 2141; FF 1998 1095).
-[^13]: RS 311.0
-[^14]: Nuovo testo giusta l’all. n. 6 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
-[^15]: Nuova espr. giusta l’all. n. 10 della LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RU 2003 2133 2131; FF 2001 3764). Di detta mod. è tenuto conto in tutto il presente testo.
-[^16]: RS 312.0
-[^17]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero el 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^18]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^19]: Nuova espr. giusta l’all. n. 10 della LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RU 2003 2133 2131; FF 2001 3764).
-[^20]: Nuovo testo giusta l’art. 44 n. 2 della LF LF del 20 giu. 2003 sul diritto penale minorile, in vigore dal 1° gen. 2007 (RU 2006 3545; FF 1999 1669).
-[^21]: RS 312.1
-[^22]: Nuovo testo giusta l’all. n. 2 della procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
-[^23]: Nuovo testo giusta l’all. n. 15 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^24]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^25]: Nuova espr. giusta l’all. n. 10 della LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RU 2003 2133 2131; FF 2001 3764). Di detta mod. é tenuto conto in tutto il presente testo.
-[^26]: Nuova espr. giusta l’all. n. 10 della LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RU 2003 2133 2131; FF 2001 3764). Di detta mod. é tenuto conto in tutto il presente testo.
-[^27]: RS 173.71
-[^28]: Nuovo testo giusta l’all. n. II 9 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
-[^29]: Nuovo testo giusta l’all. n. 21 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^30]: Introdotta dall’all. n. 21 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^31]: RS 312.0
-[^32]: Nuovo testo del per. giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^33]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^34]: RS 172.021
-[^35]: RS 312.0
+[^8]: Nuovo testo giusta il n. I 13 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^9]: Nuovo testo giusta il n. I 13 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^10]: Nuovo testo giusta il n. I 13 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^11]: Nuovo testo giusta il n. I 13 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^12]: Nuovo testo giusta il n. I 13 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^13]: Nuovo testo giusta il n. I 13 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^14]: Nuovo testo giusta il n. I 13 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^15]: Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051]. Introdotto dal n. I della LF del 22 dic. 1999, in vigore dal 1° ott. 2000 (RU 2000 2141; FF 1998 1095).
+[^16]: RS 311.0
+[^17]: Nuovo testo giusta l’all. n. 6 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
+[^18]: Nuova espr. giusta l’all. n. 10 della LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RU 2003 2133 2131; FF 2001 3764). Di detta mod. è tenuto conto in tutto il presente testo.
+[^19]: RS 312.0
+[^20]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero el 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^21]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^22]: Nuova espr. giusta l’all. n. 10 della LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RU 2003 2133 2131; FF 2001 3764).
+[^23]: Nuovo testo giusta l’art. 44 n. 2 della LF LF del 20 giu. 2003 sul diritto penale minorile, in vigore dal 1° gen. 2007 (RU 2006 3545; FF 1999 1669).
+[^24]: RS 312.1
+[^25]: Nuovo testo giusta l’all. n. 2 della procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+[^26]: Nuovo testo giusta l’all. n. 15 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^27]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^28]: Nuova espr. giusta l’all. n. 10 della LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RU 2003 2133 2131; FF 2001 3764). Di detta mod. é tenuto conto in tutto il presente testo.
+[^29]: Nuova espr. giusta l’all. n. 10 della LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RU 2003 2133 2131; FF 2001 3764). Di detta mod. é tenuto conto in tutto il presente testo.
+[^30]: RS 173.71
+[^31]: Nuovo testo giusta l’all. n. II 9 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
+[^32]: Nuovo testo giusta l’all. n. 21 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^33]: Introdotta dall’all. n. 21 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^34]: RS 312.0
+[^35]: Nuovo testo del per. giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 [^36]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^37]: Introdotto dall’all. n. 2 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^38]: Nuovo testo giusta l’all. n. 2 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^39]: Introdotto dall’all. n. 2 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^40]: RS 172.021
-[^41]: RS 312.0
-[^42]: RS 273
-[^43]: RS 311.0
-[^44]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^45]: Nuovo testo giusta l’all. n. 10 della LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RU 2003 2133 2131; FF 2001 3764).
-[^46]: RS 312.0
-[^47]: RS 273
-[^48]: Nuovo testo del per. giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^49]: RS 935.61
-[^50]: Introdotto dal n. I 7 della LF del 28 set. 2012 che adegua disposizioni di diritto procedurale sul segreto professionale degli avvocati, in vigore dal 1° mag. 2013 (RU 2013 847; FF 2011 7255).
-[^51]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4587).
-[^52]: RS 312.0
-[^53]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^54]: RS 312.0
-[^55]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^56]: Abrogato dall’all. n. 2 della L del 15 giu. 2918 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^57]: Abrogato dall’all. n. 2 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^58]: Nuovo testo giusta l’all. n. 3 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
-[^59]: RS 311.0
-[^60]: Nuovo testo giusta l’all. n. 6 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
-[^61]: RS 312.0
-[^62]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^63]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^64]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^37]: RS 172.021
+[^38]: RS 312.0
+[^39]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^40]: Introdotto dall’all. n. 2 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^41]: Nuovo testo giusta l’all. n. 2 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^42]: Introdotto dall’all. n. 2 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^43]: RS 172.021
+[^44]: RS 312.0
+[^45]: RS 273
+[^46]: RS 311.0
+[^47]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^48]: Nuovo testo giusta l’all. n. 10 della LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RU 2003 2133 2131; FF 2001 3764).
+[^49]: RS 312.0
+[^50]: RS 273
+[^51]: Nuovo testo del per. giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^52]: RS 935.61
+[^53]: Introdotto dal n. I 7 della LF del 28 set. 2012 che adegua disposizioni di diritto procedurale sul segreto professionale degli avvocati, in vigore dal 1° mag. 2013 (RU 2013 847; FF 2011 7255).
+[^54]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4587).
+[^55]: RS 312.0
+[^56]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^57]: RS 312.0
+[^58]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^59]: Abrogato dall’all. n. 2 della L del 15 giu. 2918 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^60]: Abrogato dall’all. n. 2 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^61]: Nuovo testo giusta l’all. n. 3 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
+[^62]: RS 311.0
+[^63]: Nuovo testo giusta l’all. n. 6 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
+[^64]: RS 312.0
 [^65]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 [^66]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^67]: RS 312.0
+[^67]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 [^68]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^69]: RS 312.0
-[^70]: Abrogato dall’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, con effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^71]: Nuovo testo giusta l’all. n. 21 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^72]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^73]: RS 312.0
-[^74]: RS 311.0. Ora: art. 70 cpv. 1.
-[^75]: RS 172.021
-[^76]: Nuovo testo giusta l’all. n. 10 della LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RU 2003 2133 2131; FF 2001 3764).
-[^77]: RS 312.0
-[^78]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^79]: Introdotto dal n. I della LF del 22 dic. 1999, in vigore dal 1° ott. 2000 (RU 2000 2141; FF 1998 1095).
-[^80]: [CS 6 289; RU 1974 1955, 2007 1469 all. 4 n. 27. RU 2007 2909 art. 23 Ziff. 1]. Vedi ora: l’O sull’imposizione della birra del 15 giu. 2007 (RS 641.411.1).
-[^81]: RS 312.0
-[^82]: DCF del 25 nov. 1974.
-[^83]: Le mod. possono essere consultate alla RU 1974 1857.
+[^69]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^70]: RS 312.0
+[^71]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^72]: RS 312.0
+[^73]: Abrogato dall’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, con effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^74]: Nuovo testo giusta l’all. n. 21 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^75]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^76]: RS 312.0
+[^77]: RS 311.0. Ora: art. 70 cpv. 1.
+[^78]: RS 172.021
+[^79]: Nuovo testo giusta l’all. n. 10 della LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RU 2003 2133 2131; FF 2001 3764).
+[^80]: RS 312.0
+[^81]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^82]: Introdotto dal n. I della LF del 22 dic. 1999, in vigore dal 1° ott. 2000 (RU 2000 2141; FF 1998 1095).
+[^83]: [CS 6 289; RU 1974 1955, 2007 1469 all. 4 n. 27. RU 2007 2909 art. 23 Ziff. 1]. Vedi ora: l’O sull’imposizione della birra del 15 giu. 2007 (RS 641.411.1).
+[^84]: RS 312.0
+[^85]: DCF del 25 nov. 1974.
+[^86]: Le mod. possono essere consultate alla RU 1974 1857.

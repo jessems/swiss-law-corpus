@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857"
 title: "Bundesgesetz vom 22. März 1974 über das Verwaltungsstrafrecht (VStrR)"
 short: "VStrR"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857/20200101/de/xml/fedlex-data-admin-ch-eli-cc-1974-1857_1857_1857-20200101-de-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1974-1857_1857_1857-20230701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Bundesgesetz<br>über das Verwaltungsstrafrecht
 
 (VStrR)
 
-vom 22. März 1974 (Stand am 1. Januar 2020)
+vom 22. März 1974 (Stand am 1. Juli 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 64<sup>bis</sup>, 106 und 114 der Bundesverfassung[^1],[^2] <br>nach Einsicht in eine Botschaft des Bundesrates vom 21. April 1971[^3],
+gestützt auf Artikel 123 Absatz 1 der Bundesverfassung[^1],[^2] <br>nach Einsicht in eine Botschaft des Bundesrates vom 21. April 1971[^3],
 
 beschliesst:
 
@@ -112,11 +112,16 @@ Die Vorschriften von Artikel 68 des Strafgesetzbuches[^6] über das Zusammentref
 
 ###### Art. 11
 
-<sup>1</sup> Eine Übertretung verjährt in zwei Jahren.
+<sup>1</sup> Eine Übertretung verjährt in vier Jahren.[^8]
 
-<sup>2</sup> Besteht jedoch die Übertretung in einer Hinterziehung oder Gefährdung von Abgaben oder im unrechtmässigen Erlangen einer Rückerstattung, Ermässigung oder eines Erlasses von Abgaben, so beträgt die Verjährungsfrist fünf Jahre; sie kann durch Unterbrechung nicht um mehr als die Hälfte hinausgeschoben werden.
+<sup>2</sup> Besteht die Übertretung jedoch in einer Hinterziehung oder Gefährdung von Abgaben oder im unrechtmässigen Erlangen einer Rückerstattung, einer Ermässigung oder eines Erlasses von Abgaben, so beträgt die Verjährungsfrist sieben Jahre.[^9]
 
-<sup>3</sup> Die Verjährung ruht bei Vergehen und Übertretungen während der Dauer eines Einsprache-, Beschwerde- oder gerichtlichen Verfahrens über die Leistungs- oder Rückleistungspflicht oder über eine andere nach dem einzelnen Verwaltungsgesetz zu beurteilende Vorfrage oder solange der Täter im Ausland eine Freiheitsstrafe verbüsst.
+<sup>3</sup>
+
+Bei Verbrechen, Vergehen und Übertretungen ruht die Verjährung:
+
+- a. während der Dauer eines Einsprache-, Beschwerde- oder gerichtlichen Verfahrens über die Leistungs- oder Rückleistungspflicht oder über eine andere nach dem einzelnen Verwaltungsgesetz zu beurteilende Vorfrage; oder
+- b. solange der Täter im Ausland eine Freiheitsstrafe verbüsst.[^10]
 
 <sup>4</sup> Die Strafe einer Übertretung verjährt in fünf Jahren.
 
@@ -149,19 +154,19 @@ Hat der Täter die Widerhandlung, die eine Leistungs- oder Rückleistungspflicht
 
 ## Zweiter Abschnitt: Besondere Bestimmungen
 
-### A. Strafbare Handlungen<sup>[^8]</sup>
+### A. Strafbare Handlungen
 
 #### I. Leistungs- und Abgabebetrug
 
-###### Art. 14
+###### Art. 14[^11]
 
-<sup>1</sup> Wer die Verwaltung, eine andere Behörde oder einen Dritten durch Vorspiegelung oder Unterdrückung von Tatsachen arglistig irreführt oder sie in einem Irrtum arglistig bestärkt und so für sich oder einen andern unrechtmässig eine Konzession, eine Bewilligung oder ein Kontingent, einen Beitrag, die Rückerstattung von Abgaben, eine andere Leistung des Gemeinwesens erschleicht, oder bewirkt, dass der Entzug einer Konzession, einer Bewilligung oder eines Kontingents unterbleibt, wird mit Gefängnis oder mit Busse bestraft.[^9]
+<sup>1</sup> Wer die Verwaltung, eine andere Behörde oder einen Dritten durch Vorspiegelung oder Unterdrückung von Tatsachen arglistig irreführt oder sie in einem Irrtum arglistig bestärkt und so für sich oder einen andern unrechtmässig eine Konzession, eine Bewilligung oder ein Kontingent, einen Beitrag, die Rückerstattung von Abgaben oder eine andere Leistung des Gemeinwesens erschleicht oder so bewirkt, dass der Entzug einer Konzession, einer Bewilligung oder eines Kontingents unterbleibt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
-<sup>2</sup> Bewirkt der Täter durch sein arglistiges Verhalten, dass dem Gemeinwesen unrechtmässig und in einem erheblichen Betrag eine Abgabe, ein Beitrag oder eine andere Leistung vorenthalten oder dass es sonst am Vermögen geschädigt wird, so ist die Strafe Gefängnis bis zu einem Jahr oder Busse bis zu 30 000 Franken.
+<sup>2</sup> Bewirkt der Täter durch sein arglistiges Verhalten, dass dem Gemeinwesen unrechtmässig und in einem erheblichen Betrag eine Abgabe, ein Beitrag oder eine andere Leistung vorenthalten oder dass es sonst am Vermögen geschädigt wird, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
 
-<sup>3</sup> Sieht das einzelne Verwaltungsgesetz für die entsprechende nicht arglistig begangene Widerhandlung einen höheren Höchstbetrag der Busse vor, so gilt dieser auch in den Fällen der Absätze 1 und 2.
+<sup>3</sup> Wer gewerbsmässig oder im Zusammenwirken mit Dritten Widerhandlungen nach Absatz 1 oder 2 in Abgaben- oder Zollangelegenheiten begeht und sich oder einem andern dadurch in besonders erheblichem Umfang einen unrechtmässigen Vorteil verschafft oder das Gemeinwesen am Vermögen oder an andern Rechten besonders erheblich schädigt, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
-<sup>4</sup> Wer gewerbsmässig oder im Zusammenwirken mit Dritten Widerhandlungen nach Absatz 1 oder 2 in Abgaben- oder Zollangelegenheiten begeht und sich oder einem andern dadurch in besonders erheblichem Umfang einen unrechtmässigen Vorteil verschafft oder das Gemeinwesen am Vermögen oder an andern Rechten besonders erheblich schädigt, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden.[^10]
+<sup>4</sup> Sieht ein Verwaltungsgesetz für eine dem Absatz 1, 2 oder 3 entsprechende nicht arglistig begangene Widerhandlung eine Busse vor, so ist in den Fällen nach den Absätzen 1–3 zusätzlich eine Busse auszufällen. Deren Bemessung richtet sich nach dem entsprechenden Verwaltungsgesetz.
 
 #### II. Urkundenfälschung; <br>Erschleichen einer falschen Beurkundung
 
@@ -171,7 +176,7 @@ Hat der Täter die Widerhandlung, die eine Leistungs- oder Rückleistungspflicht
 
 wer durch Täuschung bewirkt, dass die Verwaltung oder eine andere Behörde oder eine Person öffentlichen Glaubens eine für die Durchführung der Verwaltungsgesetzgebung des Bundes erhebliche Tatsache unrichtig beurkundet, und wer eine so erschlichene Urkunde zur Täuschung der Verwaltung oder einer anderen Behörde gebraucht,
 
-wird mit Gefängnis oder Busse bis zu 30 000 Franken bestraft.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^12]
 
 <sup>2.</sup> Ziffer 1 gilt auch für Urkunden des Auslandes.
 
@@ -179,7 +184,7 @@ wird mit Gefängnis oder Busse bis zu 30 000 Franken bestraft.
 
 ###### Art. 16
 
-<sup>1</sup> Wer in der Absicht, sich oder einem andern einen nach der Verwaltungsgesetzgebung des Bundes unrechtmässigen Vorteil zu verschaffen oder das Gemeinwesen am Vermögen oder an andern Rechten zu schädigen, Urkunden, die er nach dieser Gesetzgebung aufzubewahren verpflichtet ist, beschädigt, vernichtet oder beiseite schafft, wird mit Gefängnis oder Busse bis zu 30 000 Franken bestraft.
+<sup>1</sup> Wer in der Absicht, sich oder einem andern einen nach der Verwaltungsgesetzgebung des Bundes unrechtmässigen Vorteil zu verschaffen oder das Gemeinwesen am Vermögen oder an andern Rechten zu schädigen, Urkunden, die er nach dieser Gesetzgebung aufzubewahren verpflichtet ist, beschädigt, vernichtet oder beiseiteschafft, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^13]
 
 <sup>2</sup> Offenbart der Täter die beiseite geschafften Urkunden aus eigenem Antrieb und bevor die Verwaltung die Untersuchung abgeschlossen hat, so kann von einer Bestrafung Umgang genommen werden.
 
@@ -187,17 +192,19 @@ wird mit Gefängnis oder Busse bis zu 30 000 Franken bestraft.
 
 #### IV. Begünstigung
 
-###### Art. 17
+###### Art. 17[^14]
 
-1.[^11] Wer in einem Verwaltungsstrafverfahren jemanden der Strafverfolgung oder dem Strafvollzug, soweit dieser der beteiligten Verwaltung obliegt, entzieht,
+<sup>1.</sup> Wer in einem Verwaltungsstrafverfahren jemanden der Strafverfolgung oder dem Strafvollzug, soweit dieser der beteiligten Verwaltung obliegt, entzieht,
 
 wer dazu beiträgt, einem Täter oder Teilnehmer die Vorteile einer Widerhandlung gegen die Verwaltungsgesetzgebung des Bundes zu sichern,
 
-wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft. Die auf den Täter anwendbare Strafdrohung darf dabei nicht überschritten werden.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
-<sup>2.</sup> Wer dazu beiträgt, den Vollzug einer verwaltungsstrafrechtlichen Massnahme widerrechtlich zu verunmöglichen, wird mit Gefängnis bis zu einem Jahr oder Busse bis zu 30 000 Franken bestraft.
+<sup>2.</sup> Ist die Vortat eine Übertretung, so wird der Täter mit Busse bestraft.
 
-<sup>3.</sup> Steht der Begünstiger in so nahen Beziehungen zum Begünstigten, dass sein Verhalten entschuldbar ist, so kann von einer Bestrafung Umgang genommen werden.
+<sup>3.</sup> Wer dazu beiträgt, den Vollzug einer verwaltungsstrafrechtlichen Massnahme widerrechtlich zu verunmöglichen, wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft.
+
+<sup>4.</sup> Begünstigt der Täter seine Angehörigen oder jemand anderen, zu dem er in so nahen persönlichen Beziehungen steht, dass sein Verhalten entschuldbar ist, so bleibt er straflos.
 
 ### B. Gleichstellung der mit öffentlich-rechtlichen Aufgaben <br>betrauten <br>Organisationen
 
@@ -231,7 +238,7 @@ Soweit mit öffentlich-rechtlichen Aufgaben betraute Organisationen und ihre Org
 
 <sup>2</sup> Die Polizei der Kantone und Gemeinden unterstützt die Verwaltung in ihrer Untersuchung; insbesondere darf der untersuchende Beamte polizeiliche Hilfe in Anspruch nehmen, wenn ihm bei einer Untersuchungshandlung, die innerhalb seiner Amtsbefugnisse liegt, Widerstand geleistet wird.
 
-<sup>3</sup> Sind in einer Strafsache sowohl die Zuständigkeit der beteiligten Verwaltung als auch Bundesgerichtsbarkeit oder kantonale Gerichtsbarkeit gegeben, so kann das Departement, dem die beteiligte Verwaltung angehört, die Vereinigung der Strafverfolgung in der Hand der bereits mit der Sache befassten Strafverfolgungsbehörde anordnen, sofern ein enger Sachzusammenhang besteht und die Strafverfolgungsbehörde der Vereinigung vorgängig zugestimmt hat.[^12]
+<sup>3</sup> Sind in einer Strafsache sowohl die Zuständigkeit der beteiligten Verwaltung als auch Bundesgerichtsbarkeit oder kantonale Gerichtsbarkeit gegeben, so kann das Departement, dem die beteiligte Verwaltung angehört, die Vereinigung der Strafverfolgung in der Hand der bereits mit der Sache befassten Strafverfolgungsbehörde anordnen, sofern ein enger Sachzusammenhang besteht und die Strafverfolgungsbehörde der Vereinigung vorgängig zugestimmt hat.[^15]
 
 #### III. Beurteilung
 
@@ -239,7 +246,7 @@ Soweit mit öffentlich-rechtlichen Aufgaben betraute Organisationen und ihre Org
 
 ###### Art. 21
 
-<sup>1</sup> Für die Beurteilung ist die beteiligte Verwaltung zuständig; hält jedoch das übergeordnete Departement die Voraussetzungen einer Freiheitsstrafe, einer freiheitsentziehenden Massnahme oder einer Landesverweisung nach Artikel 66*a* oder 66*a*<sup>bis</sup> des Strafgesetzbuchs[^13] für gegeben, so ist das Gericht zuständig.[^14]
+<sup>1</sup> Für die Beurteilung ist die beteiligte Verwaltung zuständig; hält jedoch das übergeordnete Departement die Voraussetzungen einer Freiheitsstrafe, einer freiheitsentziehenden Massnahme oder einer Landesverweisung nach Artikel 66*a* oder 66*a*<sup>bis</sup> des Strafgesetzbuchs[^16] für gegeben, so ist das Gericht zuständig.[^17]
 
 <sup>2</sup> Der von der Strafverfügung der Verwaltung Betroffene kann die Beurteilung durch das Gericht verlangen.
 
@@ -251,37 +258,37 @@ Soweit mit öffentlich-rechtlichen Aufgaben betraute Organisationen und ihre Org
 
 ###### Art. 22
 
-<sup>1</sup> Der Gerichtsstand ist bei dem Gericht begründet, das nach den Artikeln 31–37 der Strafprozessordnung vom 5. Oktober 2007[^15] (StPO) zuständig ist oder in dessen Bezirk der Beschuldigte wohnt.[^16] Die Verwaltung wählt zwischen den beiden Gerichtsständen.
+<sup>1</sup> Der Gerichtsstand ist bei dem Gericht begründet, das nach den Artikeln 31–37 der Strafprozessordnung vom 5. Oktober 2007[^18] (StPO) zuständig ist oder in dessen Bezirk der Beschuldigte wohnt.[^19] Die Verwaltung wählt zwischen den beiden Gerichtsständen.
 
-<sup>2</sup> Artikel 40 Absatz 2 StPO gilt sinngemäss.[^17] Das Bundesstrafgericht[^18] ist in seinem Entscheid nicht an die von der Verwaltung getroffene Wahl gebunden.
+<sup>2</sup> Artikel 40 Absatz 2 StPO gilt sinngemäss.[^20] Das Bundesstrafgericht[^21] ist in seinem Entscheid nicht an die von der Verwaltung getroffene Wahl gebunden.
 
 #### IV. Verfahren gegen <br>Jugendliche
 
 ###### Art. 23
 
-<sup>1</sup> Begeht ein Jugendlicher nach Vollendung des 15., aber vor Vollendung des 18. Altersjahres eine mit Strafe bedrohte Tat, so sind für die Untersuchung und Beurteilung die Vorschriften dieses Gesetzes massgebend. Erscheinen jedoch besondere Erhebungen für die Beurteilung des Jugendlichen oder die Anordnung jugendrechtlicher Massnahmen als geboten oder stellt die zuständige kantonale Behörde der Jugendrechtspflege ein dahinlautendes Begehren oder hat der von der Strafverfügung der Verwaltung betroffene Jugendliche die gerichtliche Beurteilung verlangt, so hat die Verwaltung die Weiterführung des Verfahrens der zuständigen kantonalen Behörde der Jugendrechtspflege zu übertragen, gegebenenfalls unter Trennung des Verfahrens von demjenigen gegen andere Beschuldigte; die Artikel 73–83 dieses Gesetzes gelten sinngemäss.[^19]
+<sup>1</sup> Begeht ein Jugendlicher nach Vollendung des 15., aber vor Vollendung des 18. Altersjahres eine mit Strafe bedrohte Tat, so sind für die Untersuchung und Beurteilung die Vorschriften dieses Gesetzes massgebend. Erscheinen jedoch besondere Erhebungen für die Beurteilung des Jugendlichen oder die Anordnung jugendrechtlicher Massnahmen als geboten oder stellt die zuständige kantonale Behörde der Jugendrechtspflege ein dahinlautendes Begehren oder hat der von der Strafverfügung der Verwaltung betroffene Jugendliche die gerichtliche Beurteilung verlangt, so hat die Verwaltung die Weiterführung des Verfahrens der zuständigen kantonalen Behörde der Jugendrechtspflege zu übertragen, gegebenenfalls unter Trennung des Verfahrens von demjenigen gegen andere Beschuldigte; die Artikel 73–83 dieses Gesetzes gelten sinngemäss.[^22]
 
-<sup>2</sup> In Abweichung von Artikel 22 bestimmt sich der Gerichtsstand nach Artikel 10 der Jugendstrafprozessordnung vom 20. März 2009[^20].[^21]
+<sup>2</sup> In Abweichung von Artikel 22 bestimmt sich der Gerichtsstand nach Artikel 10 der Jugendstrafprozessordnung vom 20. März 2009[^23].[^24]
 
-<sup>3</sup> Der urteilsfähige Minderjährige kann neben dem Inhaber der elterlichen Sorge, dem Vormund oder dem Beistand selbständig die Rechtsmittel ergreifen.[^22]
+<sup>3</sup> Der urteilsfähige Minderjährige kann neben dem Inhaber der elterlichen Sorge, dem Vormund oder dem Beistand selbständig die Rechtsmittel ergreifen.[^25]
 
 #### V. Staatsanwaltschaft <br>des Bundes
 
-###### Art. 24[^23]
+###### Art. 24[^26]
 
 Die Staatsanwaltschaft des Bundes kann in jedem gerichtlichen Verfahren auftreten.
 
-#### VI. Beschwerdekammer<sup>[^24]</sup>
+#### VI. Beschwerdekammer<sup>[^27]</sup>
 
 ###### Art. 25
 
-<sup>1</sup> Die Beschwerdekammer des Bundesstrafgerichts[^25] entscheidet über die ihr nach diesem Gesetz zugewiesenen Beschwerden und Anstände.
+<sup>1</sup> Die Beschwerdekammer des Bundesstrafgerichts[^28] entscheidet über die ihr nach diesem Gesetz zugewiesenen Beschwerden und Anstände.
 
 <sup>2</sup> Wenn es für ihren Entscheid erforderlich ist, ordnet die Beschwerdekammer eine Beweisaufnahme an; sie kann dabei die Dienste der beteiligten Verwaltung und des für das betreffende Sprachgebiet gewählten eidgenössischen Untersuchungsrichters in Anspruch nehmen.
 
 <sup>3</sup> Wo es zur Wahrung wesentlicher öffentlicher oder privater Interessen nötig ist, hat die Beschwerdekammer von einem Beweismittel unter Ausschluss des Beschwerdeführers oder Antragstellers Kenntnis zu nehmen.
 
-<sup>4</sup> Die Kostenpflicht im Beschwerdeverfahren vor der Beschwerdekammer bestimmt sich nach Artikel 73 des Strafbehördenorganisationsgesetzes vom 19. März 2010[^26].[^27]
+<sup>4</sup> Die Kostenpflicht im Beschwerdeverfahren vor der Beschwerdekammer bestimmt sich nach Artikel 73 des Strafbehördenorganisationsgesetzes vom 19. März 2010[^29].[^30]
 
 ### B. Beschwerde gegen Untersuchungshandlungen
 
@@ -337,8 +344,8 @@ Die Beschwerde ist einzureichen:
 Beamte, die eine Untersuchung zu führen, einen Entscheid zu treffen oder diesen vorzubereiten haben, sowie Sachverständige, Übersetzer und Dolmetscher treten in Ausstand, wenn sie:
 
 - a. in der Sache ein persönliches Interesse haben;
-- b.[^28] mit dem Beschuldigten durch Ehe oder eingetragene Partnerschaft verbunden sind oder mit ihm eine faktische Lebensgemeinschaft führen;
-- [tab] b<sup>bis</sup>.[^29] mit dem Beschuldigten in gerader Linie oder bis zum dritten Grade in der Seitenlinie verwandt oder verschwägert sind;
+- b.[^31] mit dem Beschuldigten durch Ehe oder eingetragene Partnerschaft verbunden sind oder mit ihm eine faktische Lebensgemeinschaft führen;
+- [tab] b<sup>bis</sup>.[^32] mit dem Beschuldigten in gerader Linie oder bis zum dritten Grade in der Seitenlinie verwandt oder verschwägert sind;
 - c. aus anderen Gründen in der Sache befangen sein könnten.
 
 <sup>2</sup> Ist der Ausstand streitig, so entscheidet darüber, unter Vorbehalt der Beschwerde an die Beschwerdekammer des Bundesstrafgerichts (Art. 27 Abs. 3), der Vorgesetzte des betreffenden Beamten oder desjenigen, der den Sachverständigen, Übersetzer oder Dolmetscher beigezogen hat.
@@ -351,9 +358,9 @@ Beamte, die eine Untersuchung zu führen, einen Entscheid zu treffen oder diesen
 
 <sup>1</sup> Die Verwaltungsbehörden des Bundes, der Kantone und der Gemeinden haben den mit der Verfolgung und Beurteilung von Verwaltungsstrafsachen betrauten Behörden in der Erfüllung ihrer Aufgabe Rechtshilfe zu leisten; sie haben ihnen insbesondere die benötigten Auskünfte zu erteilen und Einsicht zu gewähren in amtliche Akten, die für die Strafverfolgung von Bedeutung sein können.
 
-<sup>2</sup> Die Rechtshilfe darf nur verweigert werden, soweit ihr wesentliche öffentliche Interessen, insbesondere die innere oder äussere Sicherheit des Bundes oder der Kantone, entgegenstehen oder wenn die Rechtshilfe die angegangene Behörde in der Durchführung ihrer Aufgabe wesentlich beeinträchtigen würde. Berufsgeheimnisse im Sinne der Artikel 171–173 StPO[^30] sind zu wahren.[^31]
+<sup>2</sup> Die Rechtshilfe darf nur verweigert werden, soweit ihr wesentliche öffentliche Interessen, insbesondere die innere oder äussere Sicherheit des Bundes oder der Kantone, entgegenstehen oder wenn die Rechtshilfe die angegangene Behörde in der Durchführung ihrer Aufgabe wesentlich beeinträchtigen würde. Berufsgeheimnisse im Sinne der Artikel 171–173 StPO[^33] sind zu wahren.[^34]
 
-<sup>3</sup> Im Übrigen sind für die Rechtshilfe die Artikel 43–48 StPO anwendbar.[^32]
+<sup>3</sup> Im Übrigen sind für die Rechtshilfe die Artikel 43–48 StPO anwendbar.[^35]
 
 <sup>4</sup> Die mit öffentlich-rechtlichen Aufgaben betrauten Organisationen sind im Rahmen dieser Aufgaben gleich den Behörden zur Rechtshilfe verpflichtet.
 
@@ -363,13 +370,13 @@ Beamte, die eine Untersuchung zu führen, einen Entscheid zu treffen oder diesen
 
 ###### Art. 31
 
-<sup>1</sup> Für die Berechnung der Fristen, die Fristverlängerung und die Wiederherstellung gegen die Folgen der Fristversäumnis gelten die Artikel 20–24 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^33] sinngemäss.
+<sup>1</sup> Für die Berechnung der Fristen, die Fristverlängerung und die Wiederherstellung gegen die Folgen der Fristversäumnis gelten die Artikel 20–24 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^36] sinngemäss.
 
-<sup>2</sup> Die Fristen im gerichtlichen Verfahren richten sich nach der StPO[^34].[^35]
+<sup>2</sup> Die Fristen im gerichtlichen Verfahren richten sich nach der StPO[^37].[^38]
 
 #### IV. Form der Mitteilungen und der Zustellung
 
-###### Art. 31a[^36]
+###### Art. 31a[^39]
 
 <sup>1</sup> Mitteilungen erfolgen in Schriftform, soweit dieses Gesetz nichts Abweichendes bestimmt.
 
@@ -426,7 +433,7 @@ Sofern der Beschuldigte nicht anderweitig verbeiständet ist, bestellt ihm die b
 
 ##### I. Zustellungsdomizil
 
-###### Art. 34[^37]
+###### Art. 34[^40]
 
 <sup>1</sup> Mitteilungen sind den Adressaten an ihren Wohnsitz, ihren gewöhnlichen Aufenthaltsort oder an ihren Sitz zuzustellen.
 
@@ -438,7 +445,7 @@ Sofern der Beschuldigte nicht anderweitig verbeiständet ist, bestellt ihm die b
 
 ##### II. Zustellung durch Veröffentlichung
 
-###### Art. 34a[^38]
+###### Art. 34a[^41]
 
 <sup>1</sup>
 
@@ -466,7 +473,7 @@ Die Zustellung erfolgt durch Veröffentlichung im Bundesblatt, wenn:
 
 ###### Art. 36
 
-Die Artikel 26–28 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^39] gelten sinngemäss.
+Die Artikel 26–28 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^42] gelten sinngemäss.
 
 ### Zweiter Unterabschnitt: Untersuchung
 
@@ -522,7 +529,7 @@ Der untersuchende Beamte kann mündliche oder schriftliche Auskünfte einholen o
 
 <sup>1</sup> Lässt sich der Sachverhalt auf andere Weise nicht hinreichend abklären, so können Zeugen einvernommen werden.
 
-<sup>2</sup> Auf die Vernehmung und die Entschädigung der Zeugen sind die Artikel 163–166 und 168–176 StPO[^40] und Artikel 48 des Bundesgesetzes vom 4. Dezember 1947[^41] über den Bundeszivilprozess sinngemäss anwendbar; verweigert ein Zeuge ohne gesetzlichen Grund die Aussage, zu der er unter Hinweis auf Artikel 292 des Strafgesetzbuches[^42] und dessen Strafdrohung aufgefordert worden ist, so ist er wegen Ungehorsams gegen diese Verfügung an den Strafrichter zu überweisen.[^43]
+<sup>2</sup> Auf die Vernehmung und die Entschädigung der Zeugen sind die Artikel 163–166 und 168–176 StPO[^43] und Artikel 48 des Bundesgesetzes vom 4. Dezember 1947[^44] über den Bundeszivilprozess sinngemäss anwendbar; verweigert ein Zeuge ohne gesetzlichen Grund die Aussage, zu der er unter Hinweis auf Artikel 292 des Strafgesetzbuches[^45] und dessen Strafdrohung aufgefordert worden ist, so ist er wegen Ungehorsams gegen diese Verfügung an den Strafrichter zu überweisen.[^46]
 
 <sup>3</sup> Der Beschuldigte und sein Verteidiger haben Anspruch darauf, den Zeugeneinvernahmen beizuwohnen und über den untersuchenden Beamten Ergänzungsfragen zu stellen.
 
@@ -542,7 +549,7 @@ Der untersuchende Beamte kann mündliche oder schriftliche Auskünfte einholen o
 
 <sup>1</sup> Setzt die Feststellung oder Beurteilung von Tatsachen besondere Fachkenntnisse voraus, so können Sachverständige beigezogen werden.
 
-<sup>2</sup> Dem Beschuldigten ist Gelegenheit zu geben, sich zur Wahl und zu den vorzulegenden Fragen zu äussern.[^44] Im Übrigen gelten für die Ernennung der Sachverständigen sowie für ihre Rechte und Pflichten die Artikel 183–185, 187, 189 sowie 191 StPO[^45] und Artikel 61 des Bundesgesetzes vom 4. Dezember 1947[^46] über den Bundeszivilprozess sinngemäss.[^47]
+<sup>2</sup> Dem Beschuldigten ist Gelegenheit zu geben, sich zur Wahl und zu den vorzulegenden Fragen zu äussern.[^47] Im Übrigen gelten für die Ernennung der Sachverständigen sowie für ihre Rechte und Pflichten die Artikel 183–185, 187, 189 sowie 191 StPO[^48] und Artikel 61 des Bundesgesetzes vom 4. Dezember 1947[^49] über den Bundeszivilprozess sinngemäss.[^50]
 
 #### E. Augenschein
 
@@ -578,7 +585,7 @@ Vom untersuchenden Beamten sind mit Beschlag zu belegen:
 
 <sup>2</sup> Andere Gegenstände und Vermögenswerte, die zur Begehung der Widerhandlung gedient haben oder durch die Widerhandlung hervorgebracht worden sind, können beschlagnahmt werden, wenn es zur Verhinderung neuer Widerhandlungen oder zur Sicherung eines gesetzlichen Pfandrechtes als erforderlich erscheint.
 
-<sup>3</sup> Gegenstände und Unterlagen aus dem Verkehr einer Person mit ihrem Anwalt dürfen nicht beschlagnahmt werden, sofern dieser nach dem Anwaltsgesetz vom 23. Juni 2000[^48] zur Vertretung vor schweizerischen Gerichten berechtigt ist und im gleichen Sachzusammenhang nicht selber beschuldigt ist.[^49]
+<sup>3</sup> Gegenstände und Unterlagen aus dem Verkehr einer Person mit ihrem Anwalt dürfen nicht beschlagnahmt werden, sofern dieser nach dem Anwaltsgesetz vom 23. Juni 2000[^51] zur Vertretung vor schweizerischen Gerichten berechtigt ist und im gleichen Sachzusammenhang nicht selber beschuldigt ist.[^52]
 
 ##### 2. Verfahren
 
@@ -600,7 +607,7 @@ Vom untersuchenden Beamten sind mit Beschlag zu belegen:
 
 <sup>2</sup> Der Beschuldigte darf nötigenfalls durchsucht werden. Die Durchsuchung ist von einer Person des gleichen Geschlechts oder von einem Arzt vorzunehmen.
 
-<sup>3</sup> Die Durchsuchung erfolgt aufgrund eines schriftlichen Befehls des Direktors oder Chefs der beteiligten Verwaltung.[^50]
+<sup>3</sup> Die Durchsuchung erfolgt aufgrund eines schriftlichen Befehls des Direktors oder Chefs der beteiligten Verwaltung.[^53]
 
 <sup>4</sup> Ist Gefahr im Verzuge und kann ein Durchsuchungsbefehl nicht rechtzeitig eingeholt werden, so darf der untersuchende Beamte von sich aus eine Durchsuchung anordnen oder vornehmen. Die Massnahme ist in den Akten zu begründen.
 
@@ -714,7 +721,7 @@ Der Verhaftete hat das Recht, wenn es der Zweck der Untersuchung nicht verbietet
 
 <sup>2</sup> Der mündliche oder schriftliche Verkehr des Verhafteten mit seinem Verteidiger bedarf der Bewilligung des untersuchenden Beamten, der ihn nur beschränken oder ausschliessen kann, wenn es der Zweck der Untersuchung erfordert. Eine Beschränkung oder ein Ausschluss dieses Verkehrs für mehr als drei Tage bedarf der Zustimmung der Behörde, die den Haftbefehl ausstellte; diese Zustimmung darf jeweils höchstens für zehn Tage erteilt werden.
 
-<sup>3</sup> Der Vollzug der Haft richtet sich im Übrigen nach den Artikeln 234–236 StPO[^51].[^52]
+<sup>3</sup> Der Vollzug der Haft richtet sich im Übrigen nach den Artikeln 234–236 StPO[^54].[^55]
 
 ##### 6. Haftentlassung
 
@@ -732,7 +739,7 @@ Der Verhaftete hat das Recht, wenn es der Zweck der Untersuchung nicht verbietet
 
 <sup>1</sup> Der Beschuldigte, der auf Grund von Artikel 52 Absatz 1 Buchstabe *a* zu verhaften wäre oder verhaftet ist, kann auf sein Verlangen gegen Sicherheitsleistung in Freiheit gelassen werden.
 
-<sup>2</sup> Für die Freilassung gegen Sicherheitsleistung gelten die Artikel 238–240 StPO[^53] sinngemäss.[^54] Die Sicherheit ist jedoch beim Eidgenössischen Finanzdepartement[^55] zu leisten; sie verfällt auch, wenn sich der Beschuldigte der Vollstreckung der ausgesprochenen Busse entzieht, wobei der Überschuss bei Verwendung der verfallenen Sicherheit dem Bunde zufällt.
+<sup>2</sup> Für die Freilassung gegen Sicherheitsleistung gelten die Artikel 238–240 StPO[^56] sinngemäss.[^57] Die Sicherheit ist jedoch beim Eidgenössischen Finanzdepartement[^58] zu leisten; sie verfällt auch, wenn sich der Beschuldigte der Vollstreckung der ausgesprochenen Busse entzieht, wobei der Überschuss bei Verwendung der verfallenen Sicherheit dem Bunde zufällt.
 
 #### G. Schlussprotokoll
 
@@ -746,7 +753,7 @@ Der Verhaftete hat das Recht, wenn es der Zweck der Untersuchung nicht verbietet
 
 <sup>4</sup> Gegen die Eröffnung des Schlussprotokolls und seinen Inhalt ist keine Beschwerde zulässig. Die Ablehnung eines Antrages auf Ergänzung der Untersuchung kann nur in Verbindung mit dem Strafbescheid angefochten werden.
 
-<sup>5</sup> …[^56]
+<sup>5</sup> …[^59]
 
 ### Dritter Unterabschnitt: Entscheid der Verwaltung
 
@@ -790,13 +797,13 @@ Der Strafbescheid ist schriftlich zu erlassen und stellt fest:
 
 <sup>2</sup> Weicht der Strafbescheid zum Nachteil des Beschuldigten wesentlich vom Schlussprotokoll ab, so sind diese Abweichungen anzugeben und kurz zu begründen.
 
-<sup>3</sup> …[^57]
+<sup>3</sup> …[^60]
 
 ##### II. Im abgekürzten Verfahren
 
 ###### Art. 65
 
-<sup>1</sup> Ist die Widerhandlung offenkundig, beträgt die Busse nicht mehr als 2000 Franken und verzichtet der Beschuldigte nach Bekanntgabe der Höhe der Busse und der Leistungs- oder Rückleistungspflicht ausdrücklich auf jedes Rechtsmittel, so kann der Strafbescheid ohne vorherige Aufnahme eines Schlussprotokolls erlassen werden.[^58]
+<sup>1</sup> Ist die Widerhandlung offenkundig, beträgt die Busse nicht mehr als 2000 Franken und verzichtet der Beschuldigte nach Bekanntgabe der Höhe der Busse und der Leistungs- oder Rückleistungspflicht ausdrücklich auf jedes Rechtsmittel, so kann der Strafbescheid ohne vorherige Aufnahme eines Schlussprotokolls erlassen werden.[^61]
 
 <sup>2</sup> Der vom Beschuldigten und dem untersuchenden Beamten unterzeichnete Strafbescheid im abgekürzten Verfahren steht einem rechtskräftigen Urteil gleich; verweigert der Beschuldigte die Unterzeichnung, so fällt der gemäss Absatz 1 erlassene Strafbescheid dahin.
 
@@ -872,17 +879,17 @@ Auf Antrag oder mit Zustimmung des Einsprechers kann die Verwaltung eine Einspra
 
 ###### Art. 73
 
-<sup>1</sup> Ist die gerichtliche Beurteilung verlangt worden oder hält das übergeordnete Departement die Voraussetzungen einer Freiheitsstrafe, einer freiheitsentziehenden Massnahme oder einer Landesverweisung nach Artikel 66*a* oder 66*a*<sup>bis</sup> des Strafgesetzbuchs[^59] für gegeben, so überweist die beteiligte Verwaltung die Akten der kantonalen Staatsanwaltschaft zuhanden des zuständigen Strafgerichts.[^60] Solange über die Leistungs- oder Rückleistungspflicht, die dem Strafverfahren zugrunde liegt, nicht rechtskräftig entschieden oder sie nicht durch vorbehaltlose Zahlung anerkannt ist, unterbleibt die Überweisung.
+<sup>1</sup> Ist die gerichtliche Beurteilung verlangt worden oder hält das übergeordnete Departement die Voraussetzungen einer Freiheitsstrafe, einer freiheitsentziehenden Massnahme oder einer Landesverweisung nach Artikel 66*a* oder 66*a*<sup>bis</sup> des Strafgesetzbuchs[^62] für gegeben, so überweist die beteiligte Verwaltung die Akten der kantonalen Staatsanwaltschaft zuhanden des zuständigen Strafgerichts.[^63] Solange über die Leistungs- oder Rückleistungspflicht, die dem Strafverfahren zugrunde liegt, nicht rechtskräftig entschieden oder sie nicht durch vorbehaltlose Zahlung anerkannt ist, unterbleibt die Überweisung.
 
 <sup>2</sup> Die Überweisung gilt als Anklage. Sie hat den Sachverhalt und die anwendbaren Strafbestimmungen zu enthalten oder auf die Strafverfügung zu verweisen.
 
-<sup>3</sup> Eine Untersuchung gemäss StPO[^61] findet nicht statt; vorbehalten bleibt die Ergänzung der Akten gemäss Artikel 75 Absatz 2.[^62]
+<sup>3</sup> Eine Untersuchung gemäss StPO[^64] findet nicht statt; vorbehalten bleibt die Ergänzung der Akten gemäss Artikel 75 Absatz 2.[^65]
 
 #### II. Parteien
 
 ###### Art. 74
 
-<sup>1</sup> Parteien im gerichtlichen Verfahren sind der Beschuldigte, die Staatsanwaltschaft des betreffenden Kantons oder des Bundes und die beteiligte Verwaltung.[^63]
+<sup>1</sup> Parteien im gerichtlichen Verfahren sind der Beschuldigte, die Staatsanwaltschaft des betreffenden Kantons oder des Bundes und die beteiligte Verwaltung.[^66]
 
 <sup>2</sup> Dem von der Einziehung Betroffenen stehen die gleichen Parteirechte und Rechtsmittel zu wie einem Beschuldigten.
 
@@ -896,7 +903,7 @@ Auf Antrag oder mit Zustimmung des Einsprechers kann die Verwaltung eine Einspra
 
 <sup>3</sup> Die Parteien sind rechtzeitig von der Hauptverhandlung zu benachrichtigen.
 
-<sup>4</sup> Die Vertreter der Staatsanwaltschaft des Bundes und der Verwaltung müssen nicht persönlich erscheinen.[^64]
+<sup>4</sup> Die Vertreter der Staatsanwaltschaft des Bundes und der Verwaltung müssen nicht persönlich erscheinen.[^67]
 
 <sup>5</sup> Der Beschuldigte kann auf sein Ersuchen vom Erscheinen befreit werden.
 
@@ -928,7 +935,7 @@ Auf Antrag oder mit Zustimmung des Einsprechers kann die Verwaltung eine Einspra
 
 ###### Art. 78
 
-<sup>1</sup> Die Verwaltung kann die Straf- oder Einziehungsverfügung mit Zustimmung der Staatsanwaltschaft des Bundes zurückziehen, solange das Urteil erster Instanz nicht eröffnet ist.[^65]
+<sup>1</sup> Die Verwaltung kann die Straf- oder Einziehungsverfügung mit Zustimmung der Staatsanwaltschaft des Bundes zurückziehen, solange das Urteil erster Instanz nicht eröffnet ist.[^68]
 
 <sup>2</sup> Bis zu diesem Zeitpunkte kann auch der Beschuldigte das Begehren um gerichtliche Beurteilung zurückziehen.
 
@@ -956,9 +963,9 @@ Das Urteil stellt fest:
 
 #### VIII. Rechts-mittel
 
-###### Art. 80[^66]
+###### Art. 80[^69]
 
-<sup>1</sup> Gegen Entscheide der kantonalen Gerichte können die Rechtsmittel der StPO[^67] ergriffen werden.
+<sup>1</sup> Gegen Entscheide der kantonalen Gerichte können die Rechtsmittel der StPO[^70] ergriffen werden.
 
 <sup>2</sup> Auch die Staatsanwaltschaft des Bundes und die beteiligte Verwaltung können diese Rechtsmittel je selbstständig ergreifen.
 
@@ -970,11 +977,11 @@ Die Bestimmungen über das gerichtliche Verfahren gelten sinngemäss auch für d
 
 ### C. Ergänzende Vorschriften
 
-###### Art. 82[^68]
+###### Art. 82[^71]
 
-Soweit die Artikel 73–81 nichts anderes bestimmen, gelten für das Verfahren vor den kantonalen Gerichten und das Verfahren vor dem Bundesstrafgericht die entsprechenden Vorschriften der StPO[^69].
+Soweit die Artikel 73–81 nichts anderes bestimmen, gelten für das Verfahren vor den kantonalen Gerichten und das Verfahren vor dem Bundesstrafgericht die entsprechenden Vorschriften der StPO[^72].
 
-###### Art. 83[^70]
+###### Art. 83[^73]
 
 ## Vierter Abschnitt: Revision
 
@@ -1004,7 +1011,7 @@ Ein durch Strafbescheid, Strafverfügung oder Einstellungsverfügung der Verwalt
 
 ###### Art. 85
 
-<sup>1</sup> Die Revision können nachsuchen der Beschuldigte und, wenn er verstorben ist, sein Ehegatte, seine eingetragene Partnerin oder sein eingetragener Partner, seine Verwandten in gerader Linie und seine Geschwister.[^71]
+<sup>1</sup> Die Revision können nachsuchen der Beschuldigte und, wenn er verstorben ist, sein Ehegatte, seine eingetragene Partnerin oder sein eingetragener Partner, seine Verwandten in gerader Linie und seine Geschwister.[^74]
 
 <sup>2</sup> Das Revisionsgesuch ist schriftlich und unter Angabe der Gründe und Beweismittel bei der Verwaltung einzureichen, die den beanstandeten Entscheid getroffen hat.
 
@@ -1046,9 +1053,9 @@ Leitet die Verwaltung die Revision von Amtes wegen ein, so kann sie die Untersuc
 
 ### B. Urteile der Strafgerichte
 
-###### Art. 89[^72]
+###### Art. 89[^75]
 
-Für die Revision rechtskräftiger Urteile kantonaler Gerichte oder des Bundesstrafgerichts gelten die Artikel 379–392 sowie die Artikel 410–415 StPO[^73].
+Für die Revision rechtskräftiger Urteile kantonaler Gerichte oder des Bundesstrafgerichts gelten die Artikel 379–392 sowie die Artikel 410–415 StPO[^76].
 
 ## Fünfter Abschnitt: Vollzug
 
@@ -1086,7 +1093,7 @@ Für die Revision rechtskräftiger Urteile kantonaler Gerichte oder des Bundesst
 
 <sup>1</sup> Wenn die Gesetzgebung nichts anderes bestimmt, fallen Bussen, eingezogene Gegenstände, Vermögenswerte, Geschenke und andere Zuwendungen, als Massnahme auferlegte Geldzahlungen sowie der Erlös aus den eingezogenen oder nach Artikel 92 verwerteten Gegenständen dem Bunde zu.
 
-<sup>2</sup> Lehnt die beteiligte Verwaltung einen nach Artikel 59 Ziffer 1 Absatz 2 des Strafgesetzbuches[^74] beanspruchten Anteil am Verwertungserlös eines eingezogenen Gegenstandes oder Vermögenswertes ab, so erlässt sie eine Verfügung nach dem Bundesgesetz vom 20. Dezember 1968[^75] über das Verwaltungsverfahren.[^76]
+<sup>2</sup> Lehnt die beteiligte Verwaltung einen nach Artikel 59 Ziffer 1 Absatz 2 des Strafgesetzbuches[^77] beanspruchten Anteil am Verwertungserlös eines eingezogenen Gegenstandes oder Vermögenswertes ab, so erlässt sie eine Verfügung nach dem Bundesgesetz vom 20. Dezember 1968[^78] über das Verwaltungsverfahren.[^79]
 
 ## Sechster Abschnitt: Kosten, Entschädigung und Rückgriff
 
@@ -1124,7 +1131,7 @@ Für die Revision rechtskräftiger Urteile kantonaler Gerichte oder des Bundesst
 
 ###### Art. 97
 
-<sup>1</sup> Die Kosten des gerichtlichen Verfahrens und deren Verlegung bestimmen sich, vorbehältlich Artikel 78 Absatz 4, nach den Artikeln 417–428 StPO[^77].[^78]
+<sup>1</sup> Die Kosten des gerichtlichen Verfahrens und deren Verlegung bestimmen sich, vorbehältlich Artikel 78 Absatz 4, nach den Artikeln 417–428 StPO[^80].[^81]
 
 <sup>2</sup> Im Urteil können die Kosten des Verfahrens der Verwaltung gleich wie die Kosten des gerichtlichen Verfahrens verlegt werden.
 
@@ -1134,7 +1141,7 @@ Für die Revision rechtskräftiger Urteile kantonaler Gerichte oder des Bundesst
 
 <sup>1</sup> Der Kanton kann vom Bund die Erstattung der Prozess- und Vollzugskosten fordern, zu denen der Beschuldigte nicht verurteilt worden ist oder die der Verurteilte nicht bezahlen kann. Besoldungen und Taggelder von Beamten sowie Gebühren und Stempel sind ausgenommen.
 
-<sup>1bis</sup> Sind durch die Übertragung von Verfahren nach Artikel 20 Absatz 3 ausserordentliche Kosten entstanden, so kann der Bund sie den Kantonen auf Gesuch hin ganz oder teilweise vergüten.[^79]
+<sup>1bis</sup> Sind durch die Übertragung von Verfahren nach Artikel 20 Absatz 3 ausserordentliche Kosten entstanden, so kann der Bund sie den Kantonen auf Gesuch hin ganz oder teilweise vergüten.[^82]
 
 <sup>2</sup> Anstände zwischen dem Bund und einem Kanton über die Vergütung der Kosten entscheidet die Beschwerdekammer des Bundesstrafgerichts (Art. 25 Abs. 1).
 
@@ -1204,7 +1211,7 @@ Für die Revision rechtskräftiger Urteile kantonaler Gerichte oder des Bundesst
 
 <sup>1</sup> Änderungen des geltenden Bundesrechts finden sich im Anhang, der Bestandteil dieses Gesetzes ist.
 
-<sup>2</sup> Der Bundesrat wird ermächtigt, die Vollziehungsverordnung vom 27. November 1934[^80] zum Bundesratsbeschluss vom 4. August 1934 über die eidgenössische Getränkesteuer diesem Gesetz anzupassen.
+<sup>2</sup> Der Bundesrat wird ermächtigt, die Vollziehungsverordnung vom 27. November 1934[^83] zum Bundesratsbeschluss vom 4. August 1934 über die eidgenössische Getränkesteuer diesem Gesetz anzupassen.
 
 ## B. Neue <br>Zuständigkeiten
 
@@ -1216,7 +1223,7 @@ Wo nach bisherigem Recht Strafverfügungen vom Bundesrat auszugehen hatten, wird
 
 ###### Art. 106
 
-<sup>1</sup> Strafverfahren, in denen die Strafverfügung der Verwaltung nach Artikel 293 oder 324 des Bundesstrafrechtspflegegesetzes vom 15. Juni 1934[^81] vor dem Inkrafttreten der neuen Vorschriften getroffen worden ist, werden nach bisherigem Recht fortgesetzt.
+<sup>1</sup> Strafverfahren, in denen die Strafverfügung der Verwaltung nach Artikel 293 oder 324 des Bundesstrafrechtspflegegesetzes vom 15. Juni 1934[^84] vor dem Inkrafttreten der neuen Vorschriften getroffen worden ist, werden nach bisherigem Recht fortgesetzt.
 
 <sup>2</sup> Strafbarkeit und Mithaftung des Vertretenen, Auftraggebers oder Geschäftsherrn wegen Widerhandlungen, die vor Inkrafttreten dieses Gesetzes begangen worden sind, richten sich ausschliesslich nach dem alten Recht.
 
@@ -1228,94 +1235,97 @@ Wo nach bisherigem Recht Strafverfügungen vom Bundesrat auszugehen hatten, wird
 
 <sup>2</sup> Er bestimmt das Inkrafttreten dieses Gesetzes.
 
-Datum des Inkrafttretens: 1. Januar 1975[^82]
+Datum des Inkrafttretens: 1. Januar 1975[^85]
 
 Anhang
 
 # Änderung von Bundeserlassen
 
-…[^83]
+…[^86]
 
-[^1]: [BS 1 3]. Den genannten Bestimmungen entsprechen heute die Art. 123, 188 und 190(nach Inkrafttreten des BB vom 8. Okt. 1999 über die Reform der Justiz – BBl 1999 8633 – Art. 123, 188 und 189) der BV vom 18. April 1999 (SR 101).
-[^2]: Fassung gemäss Ziff. I des BG vom 22. Dez. 1999, in Kraft seit 1. Okt. 2000 (AS 2000 2141; BBl 1998 1529).
+[^1]: SR 101
+[^2]: Fassung gemäss Ziff. I 13 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^3]: BBl 1971 I 993
 [^4]: SR 311.0
 [^5]: Fassung gemäss Art. 44 Ziff. 2 des Jugendstrafgesetzes vom 20. Juni 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3545; BBl 1999 1979).
 [^6]: SR 311.0. Heute: von Art. 49.
 [^7]: Fassung gemäss Anhang Ziff. II 6 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^8]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
-[^9]: Fassung gemäss Ziff. III des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290; BBl 1991 II 969).
-[^10]: Eingefügt durch Ziff. I 2 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière (AS 2009 361; BBl 2007 6269). Fassung gemäss Ziff. I 5 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d'action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^11]: Fassung gemäss Ziff. I 2 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
-[^12]: Eingefügt durch Ziff. I des BG vom 22. Dezember 1999, in Kraft seit 1. Okt. 2000 (AS 2000 2141; BBl 1998 1529).
-[^13]: SR 311.0
-[^14]: Fassung gemäss Anhang Ziff. 6 des BG vom 20. März 2015 (Umsetzung von Art. 121 Abs. 3–6 BV über die Ausschaffung krimineller Ausländerinnen und Ausländer), in Kraft seit 1. Okt. 2016 (AS 2016 2329; BBl 2013 5975).
-[^15]: SR 312.0
-[^16]: Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^17]: Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^18]: Ausdruck gemäss Anhang Ziff. 10 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit 1. April 2004 (AS 2003 2133 2131; BBl 2001 4202).
-[^19]: Fassung gemäss Art. 44 Ziff. 2 des Jugendstrafgesetzes vom 20. Juni 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3545; BBl 1999 1979).
-[^20]: SR 312.1
-[^21]: Fassung gemäss Anhang Ziff. 2 der Jugendstrafprozessordnung vom 20. März 2009, in Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-[^22]: Fassung gemäss Anhang Ziff. 15 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^23]: Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^24]: Ausdruck gemäss Anhang Ziff. 10 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit 1. April 2004 (AS 2003 2133 2131; BBl 2001 4202). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^25]: Ausdruck gemäss Anhang Ziff. 10 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit 1. April 2004 (AS 2003 2133 2131; BBl 2001 4202). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^26]: SR 173.71
-[^27]: Fassung gemäss Anhang Ziff. II 9 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^28]: Fassung gemäss Anhang Ziff. 21 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^29]: Eingefügt durch Anhang Ziff. 21 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^30]: SR 312.0
-[^31]: Fassung zweiter Satz gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^32]: Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^33]: SR 172.021
-[^34]: SR 312.0
+[^8]: Fassung gemäss Ziff. I 13 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^9]: Fassung gemäss Ziff. I 13 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^10]: Fassung gemäss Ziff. I 13 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^11]: Fassung gemäss Ziff. I 13 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^12]: Fassung gemäss Ziff. I 13 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^13]: Fassung gemäss Ziff. I 13 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^14]: Fassung gemäss Ziff. I 13 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^15]: Eingefügt durch Ziff. I des BG vom 22. Dezember 1999, in Kraft seit 1. Okt. 2000 (AS 2000 2141; BBl 1998 1529).
+[^16]: SR 311.0
+[^17]: Fassung gemäss Anhang Ziff. 6 des BG vom 20. März 2015 (Umsetzung von Art. 121 Abs. 3–6 BV über die Ausschaffung krimineller Ausländerinnen und Ausländer), in Kraft seit 1. Okt. 2016 (AS 2016 2329; BBl 2013 5975).
+[^18]: SR 312.0
+[^19]: Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^20]: Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^21]: Ausdruck gemäss Anhang Ziff. 10 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit 1. April 2004 (AS 2003 2133 2131; BBl 2001 4202).
+[^22]: Fassung gemäss Art. 44 Ziff. 2 des Jugendstrafgesetzes vom 20. Juni 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3545; BBl 1999 1979).
+[^23]: SR 312.1
+[^24]: Fassung gemäss Anhang Ziff. 2 der Jugendstrafprozessordnung vom 20. März 2009, in Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^25]: Fassung gemäss Anhang Ziff. 15 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^26]: Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^27]: Ausdruck gemäss Anhang Ziff. 10 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit 1. April 2004 (AS 2003 2133 2131; BBl 2001 4202). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^28]: Ausdruck gemäss Anhang Ziff. 10 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit 1. April 2004 (AS 2003 2133 2131; BBl 2001 4202). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^29]: SR 173.71
+[^30]: Fassung gemäss Anhang Ziff. II 9 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^31]: Fassung gemäss Anhang Ziff. 21 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^32]: Eingefügt durch Anhang Ziff. 21 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^33]: SR 312.0
+[^34]: Fassung zweiter Satz gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
 [^35]: Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^36]: Eingefügt durch Anhang Ziff. 2 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^37]: Fassung gemäss Anhang Ziff. 2 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^38]: Eingefügt durch Anhang Ziff. 2 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^39]: SR 172.021
-[^40]: SR 312.0
-[^41]: SR 273
-[^42]: SR 311.0
-[^43]: Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^44]: Fassung gemäss Anhang Ziff. 10 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit 1. April 2004 (AS 2003 2133 2131; BBl 2001 4202).
-[^45]: SR 312.0
-[^46]: SR 273
-[^47]: Fassung zweiter Satz gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^48]: SR 935.61
-[^49]: Eingefügt durch Ziff. I 7 des BG vom 28. Sept. 2012 über die Anpassung von verfahrens-rechtlichen Bestimmungen zum anwaltlichen Berufsgeheimnis, in Kraft seit 1. Mai 2013 (AS 2013 847; BBl 2011 8181).
-[^50]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4587).
-[^51]: SR 312.0
-[^52]: Eingefügt durch Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^53]: SR 312.0
-[^54]: Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^55]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-[^56]: Aufgehoben durch Anhang Ziff. 2 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^57]: Aufgehoben durch Anhang Ziff. 2 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^58]: Fassung gemäss Anhang Ziff. 3 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
-[^59]: SR 311.0
-[^60]: Fassung gemäss Anhang Ziff. 6 des BG vom 20. März 2015 (Umsetzung von Art. 121 Abs. 3–6 BV über die Ausschaffung krimineller Ausländerinnen und Ausländer), in Kraft seit 1. Okt. 2016 (AS 2016 2329; BBl 2013 5975).
-[^61]: SR 312.0
-[^62]: Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^63]: Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^64]: Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^36]: SR 172.021
+[^37]: SR 312.0
+[^38]: Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^39]: Eingefügt durch Anhang Ziff. 2 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^40]: Fassung gemäss Anhang Ziff. 2 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^41]: Eingefügt durch Anhang Ziff. 2 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^42]: SR 172.021
+[^43]: SR 312.0
+[^44]: SR 273
+[^45]: SR 311.0
+[^46]: Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^47]: Fassung gemäss Anhang Ziff. 10 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit 1. April 2004 (AS 2003 2133 2131; BBl 2001 4202).
+[^48]: SR 312.0
+[^49]: SR 273
+[^50]: Fassung zweiter Satz gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^51]: SR 935.61
+[^52]: Eingefügt durch Ziff. I 7 des BG vom 28. Sept. 2012 über die Anpassung von verfahrens-rechtlichen Bestimmungen zum anwaltlichen Berufsgeheimnis, in Kraft seit 1. Mai 2013 (AS 2013 847; BBl 2011 8181).
+[^53]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4587).
+[^54]: SR 312.0
+[^55]: Eingefügt durch Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^56]: SR 312.0
+[^57]: Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^58]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+[^59]: Aufgehoben durch Anhang Ziff. 2 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^60]: Aufgehoben durch Anhang Ziff. 2 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^61]: Fassung gemäss Anhang Ziff. 3 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
+[^62]: SR 311.0
+[^63]: Fassung gemäss Anhang Ziff. 6 des BG vom 20. März 2015 (Umsetzung von Art. 121 Abs. 3–6 BV über die Ausschaffung krimineller Ausländerinnen und Ausländer), in Kraft seit 1. Okt. 2016 (AS 2016 2329; BBl 2013 5975).
+[^64]: SR 312.0
 [^65]: Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
 [^66]: Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^67]: SR 312.0
+[^67]: Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
 [^68]: Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^69]: SR 312.0
-[^70]: Aufgehoben durch Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, mit Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^71]: Fassung gemäss Anhang Ziff. 21 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^72]: Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^73]: SR 312.0
-[^74]: SR 311.0. Heute: nach Art. 70 Abs. 1.
-[^75]: SR 172.021
-[^76]: Fassung gemäss Anhang Ziff. 10 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit 1. April 2004 (AS 2003 2133 2131; BBl 2001 4202).
-[^77]: SR 312.0
-[^78]: Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^79]: Eingefügt durch Ziff. I des BG vom 22. Dez. 1999, in Kraft seit 1. Okt. 2000 (AS 2000 2141; BBl 1998 1529).
-[^80]: [BS 6 283; AS 1974 1955, 2007 1469 Anhang 4 Ziff. 27. AS 2007 2909 Art. 23 Ziff. 1]. Siehe heute: die Biersteuerverordnung vom 15. Juni 2007 (SR 641.411.1).
-[^81]: [BS 3 303; AS 1971 777 Ziff. III 4, 1974 1857 Anhang Ziff. 2, 1978 688 Art. 88 Ziff. 4, 1979 1170, 1992 288 Anhang Ziff. 15 2465 Anhang Ziff. 2, 1993 1993, 1997 2465 Anhang Ziff. 7, 2000 505 Ziff. I 3 2719 Ziff. II 3 2725 Ziff. II, 2001 118 Ziff. I 3 3071 Ziff. II 1 3096 Anhang Ziff. 2 3308, 2003 2133 Anhang Ziff. 9, 2004 1633 Ziff. I 4, 2005 5685 Anhang Ziff. 19, 2006 1205 Anhang Ziff. 10, 2007 6087, 2008 1607 Anhang Ziff. 1 4989 Anhang 1 Ziff. 6 5463 Anhang Ziff. 3, 2009 6605 Anhang Ziff. II 3. AS 2010 1881 Anhang 1 Ziff. I 1]
-[^82]: BRB vom 25. Nov. 1974
-[^83]: Die Änd. können unter AS 1974 1857 konsultiert werden.
+[^69]: Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^70]: SR 312.0
+[^71]: Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^72]: SR 312.0
+[^73]: Aufgehoben durch Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, mit Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^74]: Fassung gemäss Anhang Ziff. 21 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^75]: Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^76]: SR 312.0
+[^77]: SR 311.0. Heute: nach Art. 70 Abs. 1.
+[^78]: SR 172.021
+[^79]: Fassung gemäss Anhang Ziff. 10 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit 1. April 2004 (AS 2003 2133 2131; BBl 2001 4202).
+[^80]: SR 312.0
+[^81]: Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^82]: Eingefügt durch Ziff. I des BG vom 22. Dez. 1999, in Kraft seit 1. Okt. 2000 (AS 2000 2141; BBl 1998 1529).
+[^83]: [BS 6 283; AS 1974 1955, 2007 1469 Anhang 4 Ziff. 27. AS 2007 2909 Art. 23 Ziff. 1]. Siehe heute: die Biersteuerverordnung vom 15. Juni 2007 (SR 641.411.1).
+[^84]: [BS 3 303; AS 1971 777 Ziff. III 4, 1974 1857 Anhang Ziff. 2, 1978 688 Art. 88 Ziff. 4, 1979 1170, 1992 288 Anhang Ziff. 15 2465 Anhang Ziff. 2, 1993 1993, 1997 2465 Anhang Ziff. 7, 2000 505 Ziff. I 3 2719 Ziff. II 3 2725 Ziff. II, 2001 118 Ziff. I 3 3071 Ziff. II 1 3096 Anhang Ziff. 2 3308, 2003 2133 Anhang Ziff. 9, 2004 1633 Ziff. I 4, 2005 5685 Anhang Ziff. 19, 2006 1205 Anhang Ziff. 10, 2007 6087, 2008 1607 Anhang Ziff. 1 4989 Anhang 1 Ziff. 6 5463 Anhang Ziff. 3, 2009 6605 Anhang Ziff. II 3. AS 2010 1881 Anhang 1 Ziff. I 1]
+[^85]: BRB vom 25. Nov. 1974
+[^86]: Die Änd. können unter AS 1974 1857 konsultiert werden.
