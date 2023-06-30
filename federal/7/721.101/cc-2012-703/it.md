@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/703"
 title: "Legge federale del 1° ottobre 2010 sugli impianti di accumulazione (LImA)"
 short: "LImA"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/703/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2012-703-20130101-it-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/703/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2012-703-20230701-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sugli impianti di accumulazione
 
 (LImA)
 
-del 1° ottobre 2010 (Stato 1° gennaio 2013)
+del 1° ottobre 2010 (Stato 1° luglio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -293,12 +293,12 @@ Le persone responsabili della costruzione o dell’esercizio di un impianto di a
 
 <sup>1</sup>
 
-È punito con una pena detentiva sino a 3 anni chiunque:
+È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque:[^4]
 
 - a. costruisce intenzionalmente un impianto di accumulazione difettoso, disattendendo in particolare le misure di sicurezza prescritte;
 - b. continua a esercitare un impianto di accumulazione pur sapendo che presenta gravi carenze nella sicurezza.
 
-<sup>2</sup> Con la pena detentiva è cumulata una pena pecuniaria.
+<sup>2</sup> ...[^5]
 
 <sup>3</sup> Chi agisce per negligenza è punito con una pena detentiva sino a 3 anni o con una pena pecuniaria.
 
@@ -306,7 +306,7 @@ Le persone responsabili della costruzione o dell’esercizio di un impianto di a
 
 <sup>1</sup> Il perseguimento penale spetta alla Confederazione.
 
-<sup>2</sup> La legge federale del 22 marzo 1974[^4] sul diritto penale amministrativo è applicabile.
+<sup>2</sup> La legge federale del 22 marzo 1974[^6] sul diritto penale amministrativo è applicabile.
 
 <sup>3</sup> Il Consiglio federale designa l’autorità amministrativa incaricata del perseguimento e del giudizio.
 
@@ -324,7 +324,7 @@ Il Consiglio federale emana le disposizioni d’esecuzione.
 
 ###### Art. 34 Diritto previgente: abrogazione
 
-La legge federale del 22 giugno 1877[^5] sulla polizia delle acque è abrogata.
+La legge federale del 22 giugno 1877[^7] sulla polizia delle acque è abrogata.
 
 ###### Art. 35 Referendum ed entrata in vigore
 
@@ -332,11 +332,13 @@ La legge federale del 22 giugno 1877[^5] sulla polizia delle acque è abrogata.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2013[^6]
+Data dell’entrata in vigore: 1° gennaio 2013[^8]
 
 [^1]: RS 101
 [^2]: FF 2006 5563
 [^3]: RS 220
-[^4]: RS 313.0
-[^5]: [CS 4 947; RU 1953 1004, 1973 1462, 1993 234 art. 18 n. 2]
-[^6]: DCF del 17 ott. 2012.
+[^4]: Nuovo testo giusta il n. I 20 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^5]: Abrogato dal n. I 20 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^6]: RS 313.0
+[^7]: [CS 4 947; RU 1953 1004, 1973 1462, 1993 234 art. 18 n. 2]
+[^8]: DCF del 17 ott. 2012.
