@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.21"
 title: "Geschäftsordnung der Evangelisch-reformierten Kirchensynode des Kantons Zürich"
 lang: "de"
-version: "2021-06-01"
-source: "https://www.lexfind.ch/tolv/214982/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230930/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22241"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ durch Namensaufruf erwahrt die Kirchensynode aufgrund des Antrags Erneuerungswah
 und Berichts des Kirchenrates die Gesamterneuerungswahl der Kirchensynode.
 2 Ein Mitglied, dessen Wahl angefochten ist, hat sich bei der Behandlung der Wahleinsprache in den Ausstand zu begeben.
 
-1. 7. 21 - 113
+1. 7. 23 - 121
 
 1
 
@@ -74,8 +74,14 @@ sofort nach der Annahme der Wahl die Leitung der Versammlung.
 g. Übrige
 Wahlen
 
-§ 7. Hierauf vollzieht die Kirchensynode die übrigen Wahlen
-gemäss § 113.
+§ 7.16 Hierauf vollzieht die Kirchensynode die Wahlen gemäss § 113
+Abs. 1 lit. b–d und f–i.
+
+Wahl des
+Kirchenrates
+
+§ 7 a.15 Die Wahl der Präsidentin oder des Präsidenten und der weiteren Mitglieder des Kirchenrates findet in der ersten Versammlung der
+Kirchensynode statt, die auf die konstituierende Versammlung folgt.
 
 Eintritt während
 der Amtsdauer
@@ -101,7 +107,6 @@ Fragen einberufen werden.
 2 Die Kirchensynode tagt im Rathaus in Zürich. Ausnahmsweise
 kann sie die Präsidentin oder der Präsident der Kirchensynode mit
 Zustimmung des Büros an einen anderen Ort einberufen.
-
 2
 
 Geschäftsordnung der Evangelisch-reformierten Kirchensynode
@@ -142,7 +147,7 @@ und deren Reihenfolge zum Beschluss vor.
 3 Den seit der letzten Versammlung verstorbenen Mitgliedern wird
 ein kurzer Nachruf gewidmet.
 
-1. 7. 21 - 113
+1. 7. 23 - 121
 
 3
 
@@ -236,7 +241,7 @@ sen. Im Rathaus in Zürich steht ihnen die Tribüne zur Verfügung.
 des Beifalls oder der Missbilligung. Die Präsidentin oder der Präsident
 der Kirchensynode ist befugt, Zuwiderhandelnde aus dem Versammlungssaal wegzuweisen.
 
-1. 7. 21 - 113
+1. 7. 23 - 121
 
 5
 
@@ -327,7 +332,7 @@ führt.
 2 Das Beschlussprotokoll enthält die Inhalte gemäss § 30 lit. c, e und f.
 3 Es wird von der Präsidentin oder vom Präsidenten der Kirchensynode genehmigt und binnen fünf Tagen nach der Versammlung elektronisch veröffentlicht.
 
-1. 7. 21 - 113
+1. 7. 23 - 121
 
 7
 
@@ -419,7 +424,7 @@ mit der Unterschrift der Präsidentin oder des Präsidenten der Kirchensynode ve
 für die abgehaltenen Versammlungen der Kirchensynode und Sitzungen
 ihrer Kommissionen.
 3 Das Entschädigungsreglement der Landeskirche4 regelt die Einzelheiten.
-1. 7. 21 - 113
+1. 7. 23 - 121
 
 9
 
@@ -512,7 +517,7 @@ Gegenstand entfernen, bei der Sache zu bleiben.
 Anstand verletzen, namentlich sich beleidigende Äusserungen gegen
 die Versammlung oder deren Mitglieder erlauben.
 
-1. 7. 21 - 113
+1. 7. 23 - 121
 
 11
 
@@ -610,7 +615,7 @@ gliedern der Kirchensynode unterzeichnet sein.
 das Geschäft, mit dem sie zusammenhängen, der Kirchensynode und
 dem Kirchenrat bekannt gegeben und bei der Behandlung des betreffenden Geschäfts beraten.
 
-1. 7. 21 - 113
+1. 7. 23 - 121
 
 13
 
@@ -717,7 +722,7 @@ kirche betreffenden Gegenstand vom Kirchenrat Auskunft verlangt wer- Anfragen
 Fragestunde
 den.
 a. Gegenstand
-1. 7. 21 - 113
+1. 7. 23 - 121
 
 15
 
@@ -797,7 +802,7 @@ Kommission bestellen.
 3 Betrifft das Anliegen einen Gegenstand, für den der Kirchenrat
 zuständig ist, so überweist das Büro diesem die Petition zur Beantwortung.
 
-1. 7. 21 - 113
+1. 7. 23 - 121
 
 17
 
@@ -891,7 +896,7 @@ Büro und einer ständigen Kommission sowie nicht gleichzeitig mehr in
 Kommissionen
 als einer ständigen Kommission angehören.
 
-1. 7. 21 - 113
+1. 7. 23 - 121
 
 19
 
@@ -981,7 +986,7 @@ besteht Stimmzwang.
 2 Die bei Anträgen an die Kirchensynode unterliegenden Mitglieder sind berechtigt, einen Minderheitsantrag zu stellen, sofern sie unmittelbar nach der Schlussabstimmung eine entsprechende Erklärung zu
 Protokoll geben.
 
-1. 7. 21 - 113
+1. 7. 23 - 121
 
 21
 
@@ -1069,7 +1074,7 @@ Kirchensynode kann nur für einen dieser Anträge stimmen.
 2 Wenn kein Antrag die absolute Mehrheit der abgegebenen Stimmen erreicht, fällt derjenige mit der geringsten Stimmenzahl aus der
 Abstimmung. Auf gleiche Weise wird zwischen den übrig gebliebenen
 Anträgen abgestimmt, bis einer die absolute Mehrheit der abgegebenen Stimmen erhält.
-1. 7. 21 - 113
+1. 7. 23 - 121
 
 23
 
@@ -1176,7 +1181,7 @@ a. ihre Präsidentin oder ihren Präsidenten,
 b. zwei Vizepräsidentinnen oder Vizepräsidenten,
 c. zwei Sekretärinnen oder Sekretäre,
 
-1. 7. 21 - 113
+1. 7. 23 - 121
 
 Zuständigkeit
 
@@ -1272,7 +1277,7 @@ der anwesenden Mitglieder, die Zahl der ausgeteilten und der eingegangenen Wahlz
 nennt mindestens jene Personen, die zehn und mehr Stimmen erhalten
 haben. Die Wahl der Kirchenratspräsidentin oder des Kirchenratspräsidenten und der weiteren Mitglieder des Kirchenrates wird amtlich publiziert.12
 
-1. 7. 21 - 113
+1. 7. 23 - 121
 
 27
 
@@ -1289,7 +1294,7 @@ Revision
 Geschäftsordnung aufgrund eines schriftlichen Antrags des Büros.
 2 Entsprechende Anträge von Mitgliedern der Kirchensynode sind
 als Motion der Präsidentin oder dem Präsidenten der Kirchensynode
-zuhanden des Büros einzureichen. Für die Behandlung solcher Motionen binnen eines Jahres gilt § 58 sinngemäss.
+zuhanden des Büros einzureichen. Für die Behandlung solche Motionen binnen eines Jahres gilt § 58 sinngemäss.
 
 Aufhebung bisherigen Rechts
 
@@ -1317,7 +1322,17 @@ seit 1. Juli 2015.
 1. Oktober 2019.
 10 Fassung gemäss B vom 25. Juni 2019 (OS 74, 484; ABl 2019-06-28). In Kraft seit
 1. Oktober 2019.
-11 Aufgehoben durch B vom 25. Juni 2019 (OS 74, 484; ABl 2019-06-28). In Kraft
+2
+
+28
+
+Geschäftsordnung der Evangelisch-reformierten Kirchensynode
+
+181.21
+
+11
+
+Aufgehoben durch B vom 25. Juni 2019 (OS 74, 484; ABl 2019-06-28). In Kraft
 seit 1. Oktober 2019.
 12 Fassung gemäss B vom 7. Juli 2020 (OS 75, 459; ABl 2020-07-10). In Kraft seit
 1. Dezember 2020.
@@ -1325,6 +1340,10 @@ seit 1. Oktober 2019.
 seit 1. Juni 2021.
 14 Fassung gemäss B vom 23. März 2021 (OS 76, 169; ABl 2021-03-26). In Kraft
 seit 1. Juni 2021.
-2
+15 Eingefügt durch B vom 28. März 2023 (OS 78, 207; ABl 2023-03-31). In Kraft
+seit 1. Juli 2023.
+16 Fassung gemäss B vom 28. März 2023 (OS 78, 207; ABl 2023-03-31). In Kraft
+seit 1. Juli 2023.
+1. 7. 23 - 121
 
-28
+29
