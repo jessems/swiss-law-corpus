@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/413"
 title: "Ordinanza del 26 giugno 2019 sugli impianti di trasporto in condotta di combustibili o carburanti liquidi o gassosi (Ordinanza sugli impianti di trasporto in condotta, OITC)"
 short: "OITC"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/413/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2019-413-20210701-it-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/413/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2019-413-20230701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli impianti di trasporto in condotta di combustibili o carburant
 
 (Ordinanza sugli impianti di trasporto in condotta, OITC)
 
-del 26 giugno 2019 (Stato 1° luglio 2021) (Stato 1° luglio 2021)
+del 26 giugno 2019 (Stato 1° luglio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -26,9 +26,9 @@ ordina:
 
 # Sezione 1: Disposizioni generali
 
-###### Art. 1 Oggetto
+###### Art. 1[^2] Oggetto
 
-La presente ordinanza disciplina la costruzione e l’esercizio di impianti di condotte destinati al trasporto di combustibili e carburanti liquidi o gassosi, idrocarburi o miscele di idrocarburi come petrolio greggio, gas naturale, gas di raffineria, distillati del petrolio greggio o residui liquidi provenienti dalla distillazione del petrolio greggio.
+La presente ordinanza disciplina la costruzione e l’esercizio di impianti di condotte destinati al trasporto di combustibili e carburanti liquidi o gassosi, idrocarburi o miscele di idrocarburi come petrolio greggio, gas naturale, gas di raffineria, distillati del petrolio greggio o residui liquidi provenienti dalla distillazione del petrolio greggio, e di impianti di condotte destinati al trasporto di idrogeno.
 
 ###### Art. 2 Campo d’applicazione
 
@@ -113,7 +113,7 @@ Il rapporto tecnico comprende in particolare:
 - d. la descrizione del progetto;
 - e. i dati tecnici dell’impianto di trasporto in condotta;
 - f. il progetto di protezione catodica;
-- g. la richiesta e la motivazione di deroghe ai sensi dell’articolo 6 dell’ordinanza del 4 aprile 2007[^2] sulle prescrizioni di sicurezza per gli impianti di trasporto in condotta (OSITC);
+- g. la richiesta e la motivazione di deroghe ai sensi dell’articolo 6 dell’ordinanza del 4 aprile 2007[^3] sulle prescrizioni di sicurezza per gli impianti di trasporto in condotta (OSITC);
 - h. lo scadenzario dei lavori;
 - i. il piano dell’impianto di teletrasmissione, del dispositivo di comando a distanza e dei dispositivi di sorveglianza;
 - j. le misure in caso di pericoli per l’impianto secondo l’articolo 10 lettera g.
@@ -126,7 +126,7 @@ Il rapporto di impatto sull’ambiente e relativo al coordinamento con la pianif
   in relazione agli aspetti ambientali:
   - 1. nel caso di progetti che sottostanno all’obbligo di procedere all’esame di impatto sull’ambiente: un rapporto di impatto sull’ambiente,
   - 2. nel caso di progetti che non sottostanno all’obbligo di procedere all’esame di impatto sull’ambiente: un rapporto sull’ambiente;
-- b. un breve rapporto secondo l’articolo 5 capoverso 3 dell’ordinanza del 27 febbraio 1991[^3] sulla protezione contro gli incidenti rilevanti (OPIR);
+- b. un breve rapporto secondo l’articolo 5 capoverso 3 dell’ordinanza del 27 febbraio 1991[^4] sulla protezione contro gli incidenti rilevanti (OPIR);
 - c. un’analisi dei rischi conformemente all’allegato 4.4 OPIR, se necessario in base alla valutazione secondo l’articolo 6 OPIR;
 - d. una perizia idrogeologica;
 - e. un rapporto sulla protezione del suolo, incluse le cartografie;
@@ -150,7 +150,7 @@ I piani comprendono in particolare:
 
 - a. la posizione e la copertura in scala esatta della condotta e degli impianti accessori, comprese le costruzioni sopraelevate, i terrapieni ecc., in rapporto agli altri oggetti situati a una distanza di al massimo 100 m da ambo i lati dell’impianto di trasporto in condotta; devono parimenti essere indicati gli altri oggetti più lontani aventi un’importanza particolare per l’approvazione dei piani;
 - b. i confini e i numeri delle parcelle, la loro appartenenza al Cantone e al Comune, il nome e l’indirizzo del proprietario;
-- c. le distanze di sicurezza secondo l’articolo 12 capoverso 1 lettere b e c OSITC[^4] e i perimetri di protezione secondo l’articolo 16 OSITC;
+- c. le distanze di sicurezza secondo l’articolo 12 capoverso 1 lettere b e c OSITC[^5] e i perimetri di protezione secondo l’articolo 16 OSITC;
 - d. i rinvii ai piani della linea e alle planimetrie;
 - e. i dati tecnici dei tubi e degli elementi di montaggio come il materiale da costruzione dei tubi, le dimensioni e le guaine protettive di questi ultimi;
 - f. la pressione d’esercizio massima ammissibile secondo l’articolo 3;
@@ -214,7 +214,7 @@ Prima di eseguire i lavori, l’impresa sottopone per esame all’IFO la seguent
 
 <sup>2</sup> L’IFO, se necessario, può richiedere documentazione supplementare.
 
-<sup>3</sup> L’IFO esamina la documentazione per verificarne la conformità alle regole della tecnica secondo l’articolo 3 OSITC[^5], ai piani approvati e all’autorizzazione d’esercizio e comunica all’impresa l’esito del suo esame.
+<sup>3</sup> L’IFO esamina la documentazione per verificarne la conformità alle regole della tecnica secondo l’articolo 3 OSITC[^6], ai piani approvati e all’autorizzazione d’esercizio e comunica all’impresa l’esito del suo esame.
 
 # Sezione 4: Costruzione
 
@@ -279,7 +279,7 @@ La domanda è corredata dei documenti seguenti:
 
 <sup>1</sup> L’impresa presenta all’UFE la domanda per la messa in esercizio dell’impianto o di singole parti dell’impianto al termine della costruzione o dopo la modifica dell’impianto di trasporto in condotta.
 
-<sup>2</sup> La domanda di autorizzazione deve contenere la conferma secondo cui i servizi d’intervento interessati sono stati informati in merito alla costruzione o alla modifica dell’impianto di trasporto in condotta.[^6]
+<sup>2</sup> La domanda di autorizzazione deve contenere la conferma secondo cui i servizi d’intervento interessati sono stati informati in merito alla costruzione o alla modifica dell’impianto di trasporto in condotta.[^7]
 
 <sup>3</sup> L’UFE rilascia l’autorizzazione in presenza di un’autorizzazione d’esercizio generale, se sono soddisfatte le condizioni di cui all’articolo 30 capoverso 2 lettere a e b LITC e dopo il superamento del collaudo tecnico secondo l’articolo 22. Inoltre ordina i necessari adeguamenti del regolamento d’esercizio secondo l’articolo 26.
 
@@ -316,8 +316,8 @@ Comprende in particolare le seguenti indicazioni sull’esercizio dell’impiant
 - b. l’esercizio e la manutenzione delle stazioni e dei diversi segmenti della condotta;
 - c. gli elenchi degli obblighi per il controllo e la manutenzione di stazioni e condotte;
 - d. il concetto per l’informazione ai proprietari e ai Comuni interessati;
-- e.[^7] l’organizzazione delle riparazioni in caso di avarie;
-- f.[^8] ...
+- e.[^8] l’organizzazione delle riparazioni in caso di avarie;
+- f.[^9] ...
 - g. le procedure in caso di lavori edili eseguiti da terzi;
 - h. l’elenco dei materiali per le riparazioni.
 
@@ -432,7 +432,7 @@ Sono considerati lavori di costruzione ai sensi dell’articolo 28 LITC:
 
 ###### Art. 35 Abrogazione di un altro atto normativo
 
-L’ordinanza del 2 febbraio 2000[^9] sugli impianti di trasporto in condotta è abrogata.
+L’ordinanza del 2 febbraio 2000[^10] sugli impianti di trasporto in condotta è abrogata.
 
 ###### Art. 36 Modifica di altri atti normativi
 
@@ -460,15 +460,16 @@ Allegato
 
 I seguenti atti normativi sono modificati come segue:
 
-...[^10]
+...[^11]
 
 [^1]: RS 746.1
-[^2]: RS 746.12
-[^3]: RS 814.012
-[^4]: RS 746.12
+[^2]: Nuovo testo giusta il n. I dell’O del 24 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 276).
+[^3]: RS 746.12
+[^4]: RS 814.012
 [^5]: RS 746.12
-[^6]: Nuovo testo giusta l’all. 2 n. 3 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, in vigore dal 1° lug. 2021 (RU 2021 348).
+[^6]: RS 746.12
 [^7]: Nuovo testo giusta l’all. 2 n. 3 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, in vigore dal 1° lug. 2021 (RU 2021 348).
-[^8]: Abrogata dall’all. 2 n. 3 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, con effetto dal 1° lug. 2021 (RU 2021 348).
-[^9]: [RU 2000 746, 2006 4889 all. 2 n. 4, 2008 2745 all. n. 4, 2013 749 III, 2015 4791 all. n. 1]
-[^10]: Le mod. possono consultate alla RU 2019 2205.
+[^8]: Nuovo testo giusta l’all. 2 n. 3 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, in vigore dal 1° lug. 2021 (RU 2021 348).
+[^9]: Abrogata dall’all. 2 n. 3 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, con effetto dal 1° lug. 2021 (RU 2021 348).
+[^10]: [RU 2000 746, 2006 4889 all. 2 n. 4, 2008 2745 all. n. 4, 2013 749 III, 2015 4791 all. n. 1]
+[^11]: Le mod. possono consultate alla RU 2019 2205.

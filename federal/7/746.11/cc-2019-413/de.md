@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/413"
 title: "Verordnung vom 26. Juni 2019 über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe (Rohrleitungsverordnung, RLV)"
 short: "RLV"
 lang: "de"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/413/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2019-413-20210701-de-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/413/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2019-413-20230701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über Rohrleitungsanlagen zur Beförderung flüssiger <br>oder ga
 
 (Rohrleitungsverordnung, RLV)
 
-vom 26. Juni 2019 (Stand am 1. Juli 2021)
+vom 26. Juni 2019 (Stand am 1. Juli 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -26,9 +26,9 @@ verordnet:
 
 # 1. Abschnitt: Allgemeine Bestimmungen
 
-###### Art. 1 Gegenstand
+###### Art. 1[^2] Gegenstand
 
-Diese Verordnung regelt den Bau und den Betrieb von Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- und Treibstoffe, Kohlenwasserstoffe oder Kohlenwasserstoffgemische wie Roherdöl, Erdgas, Raffineriegase, Erdöldestillate oder flüssige Rückstände der Erdölraffination.
+Diese Verordnung regelt den Bau und den Betrieb von Rohrleitungsanlagen zur Beförderung von flüssigen oder gasförmigen Brenn- und Treibstoffen, Kohlenwasserstoffen oder Kohlenwasserstoffgemischen, wie Roherdöl, Erdgas, Raffineriegasen, Erdöldestillaten oder flüssigen Rückständen der Erdölraffination, und zur Beförderung von Wasserstoff.
 
 ###### Art. 2 Geltungsbereich
 
@@ -113,7 +113,7 @@ Der technische Bericht umfasst insbesondere:
 - d. die Projektbeschreibung;
 - e. die rohrleitungstechnischen Angaben;
 - f. das Kathodenschutzkonzept;
-- g. den Antrag und die Begründung für Ausnahmeregelungen nach Artikel 6 der Rohrleitungssicherheitsverordnung vom 4. April 2007[^2] (RLSV);
+- g. den Antrag und die Begründung für Ausnahmeregelungen nach Artikel 6 der Rohrleitungssicherheitsverordnung vom 4. April 2007[^3] (RLSV);
 - h. die Terminplanung;
 - i. das Konzept für die Fernmelde- und die Fernsteuerungsanlage sowie für die Überwachungseinrichtungen;
 - j. die Massnahmen aufgrund von Gefährdungen der Anlage nach Artikel 10 Buchstabe g.
@@ -126,7 +126,7 @@ Der Bericht über die Auswirkungen auf die Umwelt und über die Abstimmung mit d
   in Bezug auf die Umweltaspekte:
   - 1. bei Projekten, die der Pflicht zur Umweltverträglichkeitsprüfung unterstehen: einen Umweltverträglichkeitsbericht,
   - 2. bei Projekten, die nicht der Pflicht zur Umweltverträglichkeitsprüfung unterstehen: einen Umweltbericht;
-- b. einen Kurzbericht nach Artikel 5 Absatz 3 der Störfallverordnung vom 27. Februar 1991[^3] (StFV);
+- b. einen Kurzbericht nach Artikel 5 Absatz 3 der Störfallverordnung vom 27. Februar 1991[^4] (StFV);
 - c. eine Risikoermittlung im Sinne von Anhang 4.4 StFV, wenn dies aufgrund der Beurteilung nach Artikel 6 StFV notwendig ist;
 - d. einen hydrogeologischen Bericht;
 - e. einen Bericht über den Bodenschutz einschliesslich Kartierungen;
@@ -150,7 +150,7 @@ Die Pläne beinhalten insbesondere:
 
 - a. die massstäblich genaue Lage und die Überdeckung der Rohrleitung und der Nebenanlagen einschliesslich der Hochbauten, der Dämme usw. in ihrem Verhältnis zu anderen Objekten bis zu einer Entfernung von 100 m beidseitig der Rohrleitungsanlage; auf weiter entfernte Objekte, die für die Plangenehmigung von Bedeutung sind, ist hinzuweisen;
 - b. die Grenzen und die Nummern der Parzellen, deren Gemeinde- und Kantonszugehörigkeit sowie der Name und die Adresse des Eigentümers oder der Eigentümerin;
-- c. die Sicherheitsabstände nach Artikel 12 Absatz 1 Buchstaben b und c RLSV[^4] und die Schutzbereiche nach Artikel 16 RLSV;
+- c. die Sicherheitsabstände nach Artikel 12 Absatz 1 Buchstaben b und c RLSV[^5] und die Schutzbereiche nach Artikel 16 RLSV;
 - d. Hinweise auf die zu den Strecken- und Situationsplänen dazugehörenden Pläne;
 - e. die technischen Daten der Rohre und der Einbauteile wie Rohrwerkstoff, Rohrdimensionen und Rohrbeschichtung;
 - f. die Angaben zum maximal zulässigen Betriebsdruck nach Artikel 3;
@@ -214,7 +214,7 @@ Die Unternehmung reicht dem ERI die folgenden rohrleitungstechnischen Unterlagen
 
 <sup>2</sup> Das ERI kann bei Bedarf zusätzliche Unterlagen verlangen.
 
-<sup>3</sup> Es prüft die Unterlagen auf ihre Übereinstimmung mit den Regeln der Technik nach Artikel 3 RLSV[^5], der Plangenehmigung und der Betriebsbewilligung und teilt der Unternehmung das Ergebnis seiner Prüfung mit.
+<sup>3</sup> Es prüft die Unterlagen auf ihre Übereinstimmung mit den Regeln der Technik nach Artikel 3 RLSV[^6], der Plangenehmigung und der Betriebsbewilligung und teilt der Unternehmung das Ergebnis seiner Prüfung mit.
 
 # 4. Abschnitt: Bau
 
@@ -279,7 +279,7 @@ Dem Gesuch sind folgende Unterlagen beizulegen:
 
 <sup>1</sup> Das Gesuch um eine Bewilligung für die Inbetriebnahme der Anlage oder einzelner Anlageteile ist von der Unternehmung nach der Erstellung oder der Änderung der Rohrleitungsanlage dem BFE einzureichen.
 
-<sup>2</sup> Dem Gesuch ist eine Bestätigung beizulegen, wonach die zuständigen Ereignisdienste über die Erstellung oder die Änderung der Rohrleitungsanlage informiert worden sind.[^6]
+<sup>2</sup> Dem Gesuch ist eine Bestätigung beizulegen, wonach die zuständigen Ereignisdienste über die Erstellung oder die Änderung der Rohrleitungsanlage informiert worden sind.[^7]
 
 <sup>3</sup> Das BFE erteilt die Bewilligung, wenn eine generelle Betriebsbewilligung vorliegt, die Voraussetzungen nach Artikel 30 Absatz 2 Buchstaben a und b RLG erfüllt sind und die technische Abnahmeprüfung nach Artikel 22 erfolgreich durchgeführt wurde. Zudem ordnet es die notwendigen Anpassungen des Betriebsreglements nach Artikel 26 an.
 
@@ -316,8 +316,8 @@ Es umfasst insbesondere die folgenden Angaben über den Betrieb der Anlage:
 - b. den Betrieb und die Instandhaltung der Stationen und der verschiedenen Leitungsabschnitte;
 - c. die Pflichtenhefte für die Kontrolle und den Unterhalt von Stationen und Leitungen;
 - d. das Konzept über die Information der betroffenen Grundeigentümer und Grundeigentümerinnen sowie der betroffenen Gemeinden;
-- e.[^7] die Organisation zur Behebung von Schäden;
-- f.[^8] ...
+- e.[^8] die Organisation zur Behebung von Schäden;
+- f.[^9] …
 - g. das Vorgehen bei Bauarbeiten Dritter;
 - h. die Liste des Reparaturmaterials.
 
@@ -432,7 +432,7 @@ Strafbar im Sinne von Artikel 45 RLG ist:
 
 ###### Art. 35 Aufhebung eines anderen Erlasses
 
-Die Rohrleitungsverordnung vom 2. Februar 2000[^9] wird aufgehoben.
+Die Rohrleitungsverordnung vom 2. Februar 2000[^10] wird aufgehoben.
 
 ###### Art. 36 Änderung anderer Erlasse
 
@@ -460,15 +460,16 @@ Anhang
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^10]
+…[^11]
 
 [^1]: SR 746.1
-[^2]: SR 746.12
-[^3]: SR 814.012
-[^4]: SR 746.12
+[^2]: Fassung gemäss Ziff. I der V vom 24. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 276).
+[^3]: SR 746.12
+[^4]: SR 814.012
 [^5]: SR 746.12
-[^6]: Fassung gemäss Anhang 2 Ziff. 3 der Rohrleitungssicherheitsverordnung vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 348).
+[^6]: SR 746.12
 [^7]: Fassung gemäss Anhang 2 Ziff. 3 der Rohrleitungssicherheitsverordnung vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 348).
-[^8]: Aufgehoben durch Anhang 2 Ziff. 3 der Rohrleitungssicherheitsverordnung vom 4. Juni 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 348).
-[^9]: [AS 2000 746; 2006 4889 Anhang 2 Ziff. 4; 2008 2745 Anhang Ziff. 4; 2013 749 Ziff. III; 2015 4791 Anhang Ziff. 1]
-[^10]: Die Änderungen können unter AS 2019 2205 konsultiert werden.
+[^8]: Fassung gemäss Anhang 2 Ziff. 3 der Rohrleitungssicherheitsverordnung vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 348).
+[^9]: Aufgehoben durch Anhang 2 Ziff. 3 der Rohrleitungssicherheitsverordnung vom 4. Juni 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 348).
+[^10]: [AS 2000 746; 2006 4889 Anhang 2 Ziff. 4; 2008 2745 Anhang Ziff. 4; 2013 749 Ziff. III; 2015 4791 Anhang Ziff. 1]
+[^11]: Die Änderungen können unter AS 2019 2205 konsultiert werden.
