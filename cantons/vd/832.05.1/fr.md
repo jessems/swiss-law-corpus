@@ -1,201 +1,329 @@
 ---
 jurisdiction: "VD"
 number: "832.05.1"
-title: "ARRÊTÉ sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire"
+title: "ARRÊTÉ sur la limitation de l'admission des médecins à pratiquer à la charge de l'assurance obligatoire des soins dans le secteur ambulatoire"
 lang: "fr"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/230700/fr"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/231117/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19233"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.07.2021 jusqu'au 30.06.2023 (Actuelle)
-Document généré le : 27.06.2023
+Entrée en vigueur dès le 01.07.2023 (Actuelle)
+Document généré le : 01.07.2023
 
 ARRÊTÉ
 832.05.1
-sur la limitation de l'admission des fournisseurs de prestations
-à pratiquer à la charge de l'assurance-maladie obligatoire
-(AVOLAF)
-du 28 mars 2018
+sur la limitation de l'admission des médecins à pratiquer à la
+charge de l'assurance obligatoire des soins dans le secteur
+ambulatoire
+(ALAM)
+du 21 juin 2023
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu l'article 55a de la loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal)[A]
-vu l'ordonnance du 3 juillet 2013 sur la limitation de l'admission des fournisseurs de
-prestations à pratiquer à la charge de l'assurance-maladie obligatoire (OLAF) telle que
-modifiée le 26 juin 2016[B]
-vu le préavis du Département de la santé et de l'action sociale (ci-après : le département)
+vu l'article 55a de la loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal) [A]
+vu l'ordonnance du 23 juin 2021 sur la fixation de nombres maximaux de médecins qui
+fournissent des prestations ambulatoires (ordonnance fédérale) [B]
 arrête
-[A] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-[B] Ordonnance du 03.07.2013 sur la limitation de l’admission des fournisseurs de prestations à
+[A] Loi fédérale du 18.03.1994 sur l'assurance-maladie, RS 832.10
+[B] Ordonnance du 23.06.2021 sur la fixation de nombres maximaux de médecins qui fournissent
 
-pratiquer à la charge de l’assurance-maladie obligatoire (RS 832.103)
+des prestations ambulatoires, RS 832.107
 
+Chapitre I
 Art. 1
 
-But
+Généralités
+Objet
 
-1 Le présent arrêté a pour but de fixer les modalités d'application des dispositions fédérales relatives à
+1 Le présent arrêté régit l'admission des médecins à pratiquer à la charge de l'assurance obligatoire des
 
-la limitation de l'admission des médecins à pratiquer à la charge de l'assurance-maladie obligatoire.
+soins (AOS) dans le secteur ambulatoire, en limitant notamment le nombre maximum de médecins
+admis à pratiquer dans certains domaines de spécialités ou certaines régions, au sens de l'article 55a
+LAMal[A].
+[A] Loi fédérale du 18.03.1994 sur l'assurance-maladie, RS 832.10
 
 Art. 2
 
-Principe 2
+Principe
 
-1 Les médecins visés à l'article 36 LAMal[A] , les médecins qui exercent au sein des institutions de soins
+1 Les médecins visés à l'article 35, alinéa 2, lettre a LAMal, les médecins qui exercent au sein des
 
-ambulatoires au sens de l'article 36a LAMal ainsi que dans le domaine ambulatoire des hôpitaux visé à
-l'article 39 LAMal sont soumis à la limitation de l'admission à pratiquer à charge de l'assurancemaladie obligatoire.
-2 Le département augmente de manière adéquate les limites fixées à l'annexe 1 de l'OLAF, dans sa
-
-version du 15 mai 2019. A cet effet, le département prend en compte l'ensemble des consultations
-ambulatoires effectuées au sein des hôpitaux visés à l'article 39 LAMal afin de déterminer le nombre de
-médecins qui exercent dans ce domaine.
-[A] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-
-2
-
-Modifié par le arrêté du 22.12.2021 entré en vigueur le 01.07.2021
+institutions de soins ambulatoires, au sens de l'article 36a LAMal[A], ainsi que dans le domaine
+ambulatoire des hôpitaux, au sens de l'article 39 LAMal, sont soumis à la limitation de l'admission à
+pratiquer à la charge de l'assurance maladie obligatoire.
+[A] Loi fédérale du 18.03.1994 sur l'assurance-maladie, RS 832.10
 
 1
 
+Chapitre II
 Art. 3
 
-Exception générale
+Procédure d'admission
 
-1 Sont admis à pratiquer sans limitation à charge de l'assurance-maladie obligatoire :
+Demande d'admission
 
-a.
+1 Les demandes d'admission à pratiquer à la charge de l'AOS doivent être remises au département en
 
-les médecins exclus de la limitation en vertu du droit fédéral, soit les médecins qui ont exercé dans
-un établissement suisse de formation reconnu par l'Institut suisse pour la formation médicale
-postgraduée et continue (ISFM). Parmi les années passées, seules comptent celles pour lesquelles
-l'établissement suisse de formation reconnu est accrédité dans le cadre de la spécialité concernée.
-Si la durée de l'accréditation est inférieure aux trois ans, les médecins devront compléter leur
-formation de spécialité dans un autre établissement suisse de formation reconnu pour atteindre les
-trois ans au minimum ;
+charge de la santé publique[C] (ci-après : le département), par l'intermédiaire du service en charge de la
+santé publique[C] (ci-après : le service), au plus tard dix semaines avant le début de l'activité.
+2 Les demandes sont traitées par ordre de réception d'un dossier complet.
 
-b.
+[C]
 
-les médecins assistants et chefs de clinique adjoints, toutes spécialités confondues, exerçant leur
-activité dans un établissement reconnu au sens de l'article 39 LAMal[A] .
-[A] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+Voir l'organigramme de l'Etat de Vaud
 
 Art. 4
 
-Exception particulière
+Instruction
 
-1 Les médecins peuvent se prévaloir d'une exception lorsqu'ils pallient une insuffisance de la
+1 Avant de se prononcer, le département demande le préavis du service.
+2 Lors de l'élaboration de son préavis, le service consulte la commission cantonale de planification de
 
-couverture des besoins de la population pour une spécialité donnée dans une région ou pour des
-motifs particuliers de recherches et de formations.
+l'offre médicale (CCPOM).
+
+3 Le département et le service peuvent demander tous justificatifs et informations utiles, notamment
+
+quant à la nature et au statut de l'activité déployée à la charge de l'AOS, au requérant et le cas échéant,
+aux institutions de soins ambulatoires et hôpitaux concernés.
 
 Art. 5
 
-Transmission de la demande 2
+Décision
 
-1 Le requérant qui entend se prévaloir d'une admission particulière au sens de l'article 4 adresse sa
+1 La décision du département est communiquée au requérant, ainsi qu'à santésuisse et à l'association
 
-demande au département par le service en charge de la santé (ci-après : le service).
+cantonale représentative des médecins.
 
-2 Le requérant transmet au service une demande motivée ainsi que toutes les informations utiles au
+2 Le département peut assortir les autorisations de pratiquer à la charge de l'AOS de conditions, en
 
-traitement de celle-ci.
+particulier les limiter à une spécialité, à un périmètre géographique ou à une période définie.
 
 Art. 6
 
-Instruction 2
+Modifications et contrôles
 
-1 Avant de se prononcer, le département demande le préavis du service qui examine les demandes,
+1 Les médecins communiquent au département, par l'intermédiaire du service, dans un délai d'un mois,
 
-après consultation des partenaires concernés.
+tout changement de numéro du registre des codes-créanciers ou de numéro de contrôle et la période
+d'engagement qui y est liée, les spécialités dans lesquelles ils exercent, ainsi que leur taux d'activité.
+
+2 Les hôpitaux communiquent au département, par l'intermédiaire du service, dans un délai d'un mois
+
+tout engagement, départ ou modification du taux d'activité ambulatoire, ainsi que les spécialités
+exercées, d'un médecin salarié auprès de leur établissement.
+
+3 Le département et le service peuvent demander toute information utile au contrôle du respect des
+
+obligations liées à l'autorisation de pratiquer à la charge de l'AOS, aux bénéficiaires de ces
+autorisations et le cas échéant, aux institutions de soins ambulatoires et hôpitaux concernés.
+
+2
 
 Art. 7
 
-Décision
+Expiration des admissions
 
-1 La décision du département est communiquée au requérant, ainsi qu'à santésuisse et aux partenaires
+1 L'admission est caduque lorsque le médecin n'a pas facturé au moyen de son numéro de registre du
 
-concernés.
+code créancier, dans un délai de 6 mois après la délivrance de ce dernier. Pour les hôpitaux et les
+institutions de soins ambulatoires, il incombe à ces derniers de démontrer que cette condition est
+satisfaite.
 
-2 Le département peut assortir les autorisations de pratiquer à charge de l'assurance-maladie
+2 Une prolongation du délai fixé à l'alinéa 1er peut être accordée par le département, uniquement si le
 
-obligatoire de conditions, en particulier les limiter à une spécialité, à une commune, au lieu d'activité
-professionnelle ou pour une période donnée.
+requérant fait valoir de justes motifs, tels qu'un congé maternité, une absence due à une maladie ou un
+accident. La demande doit être formulée par écrit, de façon motivée, avant l'expiration du délai.
 
-2
-
-Modifié par le arrêté du 22.12.2021 entré en vigueur le 01.07.2021
-
-2
-
+Chapitre III
 Art. 8
 
-Émolument 2
+Nombre maximum de médecins
 
-1 L'octroi d'une autorisation de pratiquer à charge de l'assurance-maladie obligatoire donne lieu à la
+Limitations
 
-perception d'un émolument, conformément à l'article 4g alinéa 1 lettre g du Règlement du 8 janvier
-2001 fixant les émoluments en matière administrative (Re-Adm).
-2 ...
+1 Le nombre maximum de médecins admis dans les spécialités médicales soumises à limitation, par
+
+périmètre géographique, au sens de l'ordonnance fédérale[B], est défini en annexe.
+
+2 L'admission à pratiquer à la charge de l'AOS est refusée sitôt que le nombre maximum est atteint.
+3 Le nombre maximum s'applique à tous les médecins détenteurs d'un titre de spécialiste qui
+
+fournissent des prestations à la charge de l'AOS. En sont exclus les médecins titulaires d'un titre de
+spécialiste qui peuvent apporter la preuve qu'ils sont en formation postgrade pour un autre titre de
+spécialiste.
+[B] Ordonnance du 23.06.2021 sur la fixation de nombres maximaux de médecins qui fournissent
+
+des prestations ambulatoires, RS 832.107
 
 Art. 9
 
-Devoir d'information
+Exception générale
 
-1 Les institutions de soins ambulatoires au sens de l'article 36a LAMal[A] , de même que les hôpitaux
+1 En fonction des besoins en soins de la population ou pour des raisons d'intérêt public et après avoir
 
-visés par l'article 39 LAMal déployant des activités ambulatoires transmettent au service dans
-les 60 jours à compter de la date d'entrée en vigueur du présent arrêté la liste nominative des médecins
-y compris les médecins assistants et chefs de clinique adjoints avec indication de leur spécialité et de
-leur taux d'activité consacré au domaine ambulatoire.
-2 Les informations demandées à l'alinéa 1 doivent en outre parvenir au service d'ici au 31 mars de
-
-chaque année.
-
-3 Le service peut demander toute autre information utile auprès des institutions de soins ambulatoires
-
-et des hôpitaux.
-
-[A] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+demandé à la commission cantonale de planification de l'offre médicale un avis sur la situation de
+l'offre cantonale, le département peut décider de ne pas appliquer provisoirement de limitation de
+l'admission dans un ou plusieurs domaines de spécialisations, ou un ou plusieurs périmètres
+géographiques du canton.
 
 Art. 10
 
-Expiration des admissions
+Exception particulière
 
-1 L'admission est caduque lorsque :
+1 Les médecins visés à l'article 55a, alinéa 5 LAMal bénéficient de droits acquis et sont admis à
 
-a.
+pratiquer sans limitation à la charge de l'AOS.
 
-le médecin n'a pas facturé au moyen de son numéro de registre du code créancier, dans un délai
-de 6 mois après la délivrance de ce dernier. Pour les hôpitaux et les institutions de soins
-ambulatoires, il incombe à ces derniers de démontrer que cette condition est satisfaite.
-
-2 Une prolongation du délai fixé à l'alinéa 1er peut être accordée par le département. La demande doit
-
-être formulée par écrit et motivée. Le département n'accorde la prolongation que si elle est fondée sur
-de justes motifs.
-
+Chapitre IV
 Art. 11
 
-Abrogation
+Commission cantonale de planification de l'offre médicale
+(CCPOM)
 
-1 L'arrêté du 29 juin 2016 sur la limitation de l'admission des fournisseurs de prestations à pratiquer à
+Principe
 
-la charge de l'assurance-maladie est abrogé.
+1 La commission cantonale de planification de l'offre médicale (ci-après : la commission) réunit, aux
+
+fins de suivi de mise en œuvre de l'ordonnance fédérale[B], les représentants des principaux partenaires
+de la santé concernés par la limitation de l'admission.
+3
+
+[B] Ordonnance du 23.06.2021 sur la fixation de nombres maximaux de médecins qui fournissent
+
+des prestations ambulatoires, RS 832.107
 
 Art. 12
 
-Entrée en vigueur 1, 2
+Compétences
 
-1 Le Département de la santé et de l'action sociale est chargé de l'exécution du présent arrêté qui entre
+1 Outre les tâches spéciales que le présent arrêté lui confie, la commission informe le département de
 
-en vigueur le 1er avril 2018 et échoit au plus tard le 30 juin 2023.
+l'évolution des besoins en soins de la population et de l'offre médicale, ainsi que de l'impact des
+mesures en cours.
+2 Elle peut recommander la levée de la limitation de l'admission pour certains domaines de
 
-2
-1
+spécialisation, ou inversement, recommander l'instauration d'une limitation de l'admission.
+3 Elle apporte au département les données factuelles et objectives concernant les besoins non
 
-Modifié par le arrêté du 22.12.2021 entré en vigueur le 01.07.2021
-Modifié par le arrêté du 12.06.2019 entré en vigueur le 01.07.2019
+couverts par domaine de spécialisation, notamment en lien avec les éventuelles surspécialisations,
+l'évolution de l'offre médicale et des pathologies, ainsi que la formation postgrade.
 
-3
+Art. 13
+
+Composition
+
+1 La commission est composée :
+
+a.
+
+du Médecin cantonal, qui la préside (il peut déléguer cette tâche à un médecin cantonal adjoint) ;
+
+b.
+
+d'un représentant de la Société vaudoise de médecine ;
+
+c.
+
+d'un représentant de la direction médicale du CHUV ;
+
+d.
+
+d'un représentant de l'Association vaudoise des médecins de famille ;
+
+e.
+
+d'un représentant du Groupement des pédiatres vaudois ;
+
+f.
+
+d'un représentant du Groupement des médecins hospitaliers;
+
+g.
+
+d'un représentant du Groupement des médecins travaillant en cliniques privées ;
+
+h.
+
+d'un représentant de la section vaudoise de l'Association suisse des médecins assistant-e-s et cheffe-s de clinique.
+
+2 Chaque membre se voit désigner un suppléant, qui doit disposer des mêmes qualifications. Le
+
+suppléant ne siège qu'en cas d'empêchement du membre titulaire.
+
+3 Les représentants et leurs suppléants sont nommés par le département sur proposition des
+
+organismes et associations cités à l'alinéa 1 pour une durée de deux législatures.
+
+4 La commission peut s'appuyer sur les présidents des groupements des disciplines médicales et les
+
+professeurs du CHUV responsables pour la formation postgrade ou tout autre expert dans le cadre de
+ses activités.
+5 Le secrétariat de la commission est assuré par un collaborateur du département.
+
+4
+
+Art. 14
+
+Organisation et fonctionnement
+
+1 La commission se réunit en séance au moins une fois tous les deux mois mais, en cas de besoin,
+
+aussi souvent que nécessaire, sur convocation de la présidence ou sur demande de la majorité de ses
+membres.
+
+Art. 15
+
+Rémunération
+
+1 Les membres de la commission sont rémunérés selon les directives de l'arrêté sur les commissions
+
+du 19 octobre 1977[D].
+
+[D] Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
+
+Chapitre V
+Art. 16
+
+Dispositions finales
+
+Abrogation
+
+1 L'arrêté du 28 mars 2018 sur la limitation de l'admission des fournisseurs de prestations à pratiquer à
+
+la charge de l'assurance-maladie obligatoire (AVOLAF) est abrogé.
+
+Art. 17
+
+Entrée en vigueur
+
+1 Le département est chargé de l'exécution du présent arrêté, qui entre en vigueur le 1er juillet 2023.
+
+Annexes
+1. Nombres maximaux de médecins par domaine de spécialité et par région
+
+5
+
+Nombres maximaux de
+médecins par domaine
+de spécialité et par
+région
+
+Annexe
+(état au 01.07.2023)
+
+Nombres maximaux de médecins par domaine de spécialité et par région selon l’article
+8, alinéa 1.
+
+Domaine de spécialisation
+
+Région (district(s) ou
+canton)
+
+Nombres maximaux en
+équivalents plein temps
+
+Neurochirurgie
+
+Vaud
+
+16.9
