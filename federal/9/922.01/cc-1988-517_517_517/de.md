@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Verordnung vom 29. Februar 1988 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung, JSV)"
 short: "JSV"
 lang: "de"
-version: "2021-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20210715/de/xml/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20210715-de-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20230701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Jagd und den Schutz <br>wildlebender Säugetiere und Vö
 
 (Jagdverordnung, JSV)
 
-vom 29. Februar 1988 (Stand am 15. Juli 2021)
+vom 29. Februar 1988 (Stand am 1. Juli 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -135,19 +135,21 @@ Die Kantone geben dem BAFU in ihrem Antrag an:
 
 ###### Art. 4<sup>bis</sup>[^20] Regulierung von Wölfen
 
-<sup>1</sup> Wölfe eines Rudels dürfen nur reguliert werden, wenn sich das betroffene Rudel im Jahr, in dem die Regulierung bewilligt wird, erfolgreich fortgepflanzt hat. Die Regulierung erfolgt über den Abschuss von Jungtieren. Es darf höchstens eine Anzahl Wölfe erlegt werden, welche die Hälfte der im betreffenden Jahr geborenen Jungtiere nicht übersteigt.[^21]
+<sup>1</sup> Wölfe eines Rudels dürfen nur reguliert werden, wenn sich das betroffene Rudel im Jahr, in dem die Regulierung bewilligt wird, erfolgreich fortgepflanzt hat. Die Regulierung erfolgt über den Abschuss von Jungtieren. Es darf höchstens eine Anzahl Wölfe erlegt werden, welche die Hälfte der im betreffenden Jahr geborenen Jungtiere nicht übersteigt. In Regionen, in denen es mehr als ein Wolfsrudel gibt, dürfen höchstens zwei Drittel der im betreffenden Jahr geborenen Jungtiere erlegt werden.[^21]
 
-<sup>1bis</sup> Ausnahmsweise kann im Rahmen der Regulierung nach Absatz 1 auch ein Elterntier, das besonders schadenstiftend in Erscheinung tritt, in den Monaten November bis Januar erlegt werden. Ein Elterntier gilt insbesondere dann als besonders schadenstiftend, wenn es über mehrere Jahre jeweils mindestens zwei Drittel des Schadens nach Absatz 2 verursacht.[^22]
+<sup>1bis</sup> In Jahren ohne Fortpflanzung darf in Regionen, in denen es mehr als ein Wolfsrudel gibt, ein Jungtier, das im Vorjahr geboren wurde, erlegt werden.[^22]
 
-<sup>1ter</sup> Die Wölfe sind soweit möglich nahe von Siedlungen oder Nutztierherden zu erlegen.[^23]
+<sup>1ter</sup> Ausnahmsweise kann im Rahmen der Regulierung nach Absatz 1 auch ein Elterntier, das besonders schadenstiftend in Erscheinung tritt, in den Monaten November bis Januar erlegt werden. Ein Elterntier gilt insbesondere dann als besonders schadenstiftend, wenn es über mehrere Jahre jeweils mindestens zwei Drittel des Schadens nach Absatz 2 verursacht.[^23]
 
-<sup>2</sup> Eine Regulierung bei Schäden an Nutztierbeständen ist zulässig, wenn im Streifgebiet eines Wolfsrudels, das sich erfolgreich fortgepflanzt hat, innerhalb von vier Monaten mindestens 10 Nutztiere getötet worden sind.[^24] Bei der Beurteilung der Schäden sind Artikel 9<sup>bis</sup> Absätze 3 und 4 sinngemäss anwendbar.
+<sup>1quater</sup> Die Wölfe sind soweit möglich nahe von Siedlungen und Nutztierherden zu erlegen.[^24]
 
-<sup>3</sup> Eine Regulierung infolge erheblicher Gefährdung von Menschen ist zulässig, wenn sich Wölfe aus einem Rudel aus eigenem Antrieb regelmässig innerhalb oder in unmittelbarer Nähe von Siedlungen aufhalten und sich dabei gegenüber Menschen zu wenig scheu oder aggressiv zeigen.
+<sup>2</sup> Eine Regulierung aufgrund von Schäden an Nutztierbeständen ist zulässig, wenn im Streifgebiet eines Wolfsrudels innerhalb von vier Monaten mindestens 8 Nutztiere getötet worden oder ein Tier der Rinder- oder Pferdegattung oder Neuweltkameliden getötet oder schwer verletzt worden sind. Bei der Beurteilung der Schäden ist Artikel 9<sup>bis</sup> Absatz 4 sinngemäss anwendbar.[^25]
+
+<sup>3</sup> Eine Regulierung aufgrund einer erheblichen Gefährdung von Menschen ist insbesondere zulässig, wenn sich Wölfe eines Rudels aus eigenem Antrieb regelmässig innerhalb oder in unmittelbarer Nähe von Siedlungen aufhalten und sich dabei gegenüber Menschen zu wenig scheu oder aggressiv zeigen.[^26]
 
 <sup>4</sup> Abschussbewilligungen sind auf das Streifgebiet des betreffenden Wolfsrudels zu beschränken. Sie sind bis spätestens am 31. Dezember des betreffenden Jahres zu erteilen und bis längstens am 31. März des nachfolgenden Jahres zu befristen.
 
-###### Art. 4<sup>ter</sup>[^25] Ruhezonen für Wildtiere
+###### Art. 4<sup>ter</sup>[^27] Ruhezonen für Wildtiere
 
 <sup>1</sup> Soweit es für den ausreichenden Schutz der wildlebenden Säugetiere und Vögel vor Störung durch Freizeitaktivitäten und Tourismus erforderlich ist, können die Kantone Wildruhezonen und die darin zur Benutzung erlaubten Routen und Wege bezeichnen.
 
@@ -182,7 +184,7 @@ Wer ein Tier der folgenden geschützten Arten präparieren will, muss dies der J
 
 <sup>5</sup> Der gewerbsmässige Handel mit Präparaten geschützter Tiere und die Werbung dafür sind verboten. Für den Handel mit alten, restaurierten Präparaten können die Kantone Ausnahmen vorsehen.
 
-###### Art. 6[^26] Haltung und Pflege geschützter Tiere
+###### Art. 6[^28] Haltung und Pflege geschützter Tiere
 
 <sup>1</sup> Die Bewilligung zur Haltung oder Pflege geschützter Tiere wird nur erteilt, wenn nachgewiesen ist, dass Erwerb, Haltung oder Pflege der Tiere der Gesetzgebung über Tierschutz sowie über Jagd und Artenschutz genügt.
 
@@ -190,7 +192,7 @@ Wer ein Tier der folgenden geschützten Arten präparieren will, muss dies der J
 
 <sup>3</sup> Das BAFU erlässt bei Bedarf und nach Anhörung des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (BLV) Richtlinien über die Pflege von geschützten Tieren.
 
-###### Art. 6<sup>bis</sup>[^27] Falknerische Haltung von Greifvögeln
+###### Art. 6<sup>bis</sup>[^29] Falknerische Haltung von Greifvögeln
 
 <sup>1</sup>
 
@@ -216,9 +218,9 @@ Bei der falknerischen Haltung von Greifvögeln ist die folgende Haltung zulässi
 
 <sup>1</sup> Es ist verboten, lebende Tiere geschützter Arten anzubieten und zu veräussern. Ausgenommen sind Tiere, die in Gefangenschaft geboren wurden und für die eine Zuchtbestätigung vorliegt, oder die entsprechend gekennzeichnet sind, sowie Steinböcke, die gemäss Artikel 4 Absatz 4 gefangen wurden.
 
-<sup>2</sup> Die Bestimmungen der Verordnung vom 4. September 2013[^28] über den Verkehr mit Tieren und Pflanzen geschützter Arten über Ein-, Durch- und Ausfuhr bleiben vorbehalten.[^29]
+<sup>2</sup> Die Bestimmungen der Verordnung vom 4. September 2013[^30] über den Verkehr mit Tieren und Pflanzen geschützter Arten über Ein-, Durch- und Ausfuhr bleiben vorbehalten.[^31]
 
-###### Art. 8[^30] Aussetzen von einheimischen Tieren
+###### Art. 8[^32] Aussetzen von einheimischen Tieren
 
 <sup>1</sup>
 
@@ -232,7 +234,7 @@ Das Departement kann mit Zustimmung der betroffenen Kantone bewilligen, dass Tie
 
 <sup>3</sup> Tiere, die ausgesetzt werden, müssen markiert und gemeldet werden (Art. 13 Abs. 4).
 
-###### Art. 8<sup>bis</sup>[^31] Umgang mit nicht einheimischen Tieren
+###### Art. 8<sup>bis</sup>[^33] Umgang mit nicht einheimischen Tieren
 
 <sup>1</sup> Tiere, die nicht zur einheimischen Artenvielfalt gehören, dürfen nicht ausgesetzt werden.
 
@@ -244,7 +246,7 @@ Das Departement kann mit Zustimmung der betroffenen Kantone bewilligen, dass Tie
 
 Zuständig sind:
 
-- a. für die Bewilligung der Einfuhr: das Bundesamt für Lebensmittelsicherheit und Veterinärwesen[^32] nach vorgängiger Zustimmung des BAFU;
+- a. für die Bewilligung der Einfuhr: das Bundesamt für Lebensmittelsicherheit und Veterinärwesen[^34] nach vorgängiger Zustimmung des BAFU;
 - b. für die Bewilligung der Haltung: die kantonalen Behörden.
 
 <sup>5</sup> Die Kantone sorgen dafür, dass Bestände von Tieren nach Absatz 1, die in die freie Wildbahn gelangt sind, reguliert werden und sich nicht ausbreiten; soweit möglich entfernen sie diese, wenn sie die einheimische Artenvielfalt gefährden. Sie informieren das BAFU darüber. Das BAFU koordiniert, soweit erforderlich, die Massnahmen.
@@ -253,13 +255,13 @@ Zuständig sind:
 
 ###### Art. 9 Selbsthilfemassnahmen gegen Tiere geschützter Arten
 
-<sup>1</sup> Selbsthilfemassnahmen dürfen gegen Tiere folgender Arten ergriffen werden: Stare und Amseln.[^33]
+<sup>1</sup> Selbsthilfemassnahmen dürfen gegen Tiere folgender Arten ergriffen werden: Stare und Amseln.[^35]
 
 <sup>2</sup> Die Kantone bezeichnen die zulässigen Hilfsmittel und legen fest, wer in welchem Gebiet und in welchem Zeitraum Selbsthilfemassnahmen ergreifen darf.
 
-###### Art. 9<sup>bis</sup>[^34] Massnahmen gegen einzelne Wölfe
+###### Art. 9<sup>bis</sup>[^36] Massnahmen gegen einzelne Wölfe
 
-<sup>1</sup> Der Kanton kann eine Abschussbewilligung für einzelne Wölfe erteilen, die erheblichen Schaden an Nutztieren anrichten.
+<sup>1</sup> Der Kanton kann eine Abschussbewilligung für einzelne, nicht zu einem Rudel gehörende Wölfe erteilen, die erheblichen Schaden an Nutztieren anrichten oder Menschen erheblich gefährden.[^37]
 
 <sup>2</sup>
 
@@ -267,36 +269,45 @@ Ein erheblicher Schaden an Nutztieren durch einen einzelnen Wolf liegt vor, wenn
 
 - a. mindestens 25 Nutztiere innerhalb von vier Monaten getötet werden;
 - b. mindestens 15 Nutztiere innerhalb von einem Monat getötet werden; oder
-- c. mindestens 10 Nutztiere innerhalb von vier Monaten getötet werden, nachdem früher bereits Schäden durch Wölfe zu verzeichnen waren.[^35]
+- c.[^38] mindestens 6 Nutztiere innerhalb von vier Monaten getötet werden, nachdem früher bereits Schäden durch Wölfe zu verzeichnen waren.[^39]
 
-<sup>3</sup> Bei Tieren der Rinder- und Pferdegattung sowie bei Neuweltkameliden liegt ein erheblicher Schaden vor, wenn durch einen einzelnen Wolf innerhalb von vier Monaten mindestens zwei Nutztiere getötet wurden.[^36]
+<sup>3</sup> Bei Tieren der Rinder- oder Pferdegattung sowie bei Neuweltkameliden liegt ein erheblicher Schaden vor, wenn durch einen einzelnen Wolf mindestens ein Nutztier getötet oder schwer verletzt wurde.[^40]
 
-<sup>4</sup> Bei der Beurteilung des Schadens nach den Absätzen 2 Buchstabe c und 3 unberücksichtigt bleiben Nutztiere, die in einem Gebiet getötet werden, in dem trotz Schäden, die mehr als vier Monate zurückliegen, keine zumutbaren Schutzmassnahmen nach Artikel 10<sup>quinquies</sup> ergriffen worden sind.[^37]
+<sup>4</sup> Bei der Beurteilung des Schadens nach den Absätzen 2 Buchstabe c und 3 unberücksichtigt bleiben Nutztiere, die in einem Gebiet getötet werden, in dem trotz Schäden, die mehr als vier Monate zurückliegen, keine zumutbaren Schutzmassnahmen nach Artikel 10<sup>quinquies</sup> ergriffen worden sind.[^41]
 
 <sup>5</sup> Schäden, die auf dem Gebiet von zwei oder mehr Kantonen entstanden sind, sind von den betroffenen Kantonen koordiniert zu beurteilen.
 
-<sup>6</sup> Die Abschussbewilligung muss der Verhütung weiteren Schadens an Nutztieren dienen. Sie ist auf längstens 60 Tage zu befristen sowie auf einen angemessenen Abschussperimeter zu beschränken. Dieser entspricht dem Alpperimeter, wenn dort keine zumutbaren Schutzmassnahmen ergriffen werden können.
+<sup>6</sup> Die Abschussbewilligung muss der Verhütung weiteren Schadens an Nutztieren oder der Verhütung weiterer erheblicher Gefährdung der Menschen durch einen einzelnen Wolf dienen.[^42] Sie ist auf längstens 60 Tage zu befristen sowie auf einen angemessenen Abschussperimeter zu beschränken. Dieser entspricht dem Alpperimeter, wenn dort keine zumutbaren Schutzmassnahmen ergriffen werden können.
 
-###### Art. 10[^38] Entschädigung und Schadenverhütung
+###### Art. 9<sup>ter</sup>[^43] Einzelabschuss eines Wolfs aus einem Rudel
+
+Bei einer schweren und unmittelbar drohenden Gefahr für den Menschen durch einen Wolf eines Rudels kann der Kanton in Abweichung von Artikel 4 Absatz 1 ohne Zustimmung des BAFU den Abschuss des Wolfes anordnen.
+
+###### Art. 10[^44] Entschädigung und Schadenverhütung
 
 <sup>1</sup>
 
 Der Bund leistet den Kantonen an die Entschädigung von Wildschäden die folgenden Abgeltungen:
 
-- a.[^39] 80 Prozent der Kosten von Schäden, die von Luchsen, Bären, Wölfen und Goldschakalen verursacht werden;
+- a.[^45] 80 Prozent der Kosten von Schäden, die von Luchsen, Bären, Wölfen und Goldschakalen verursacht werden;
 - b. 50 Prozent der Kosten von Schäden, die von Bibern, Fischottern und Adlern verursacht werden.
 
 <sup>2</sup> Die Kantone ermitteln die Höhe und die Verursacher des Wildschadens.
 
-<sup>3</sup> Der Bund leistet die Abgeltung nur, wenn der Kanton die Restkosten übernimmt.
+<sup>3</sup>
 
-<sup>4</sup> Der Bund fördert Massnahmen, um Wildschäden durch Luchse, Bären, Wölfe und Goldschakale zu verhüten.[^40]
+Der Bund leistet die Abgeltung für Nutztiere unter den folgenden Voraussetzungen:
 
-<sup>5</sup> Das BAFU kann Massnahmen gegen Biber, Fischotter und Adler verfügen, die erheblichen Schaden anrichten.[^41]
+- a. Die Nutztiere sind in der Tierverkehrsdatenbank gemäss Artikel 45*b* Tierseuchengesetz vom1. Juli 1966[^46] zum Zeitpunkt des Risses korrekt registriert; und
+- b. der Kanton übernimmt die Restkosten.[^47]
 
-<sup>6</sup> ...[^42]
+<sup>4</sup> Der Bund fördert Massnahmen, um Wildschäden durch Luchse, Bären, Wölfe und Goldschakale zu verhüten.[^48]
 
-###### Art. 10<sup>bis</sup>[^43] Konzepte für einzelne Tierarten
+<sup>5</sup> Das BAFU kann Massnahmen gegen Biber, Fischotter und Adler verfügen, die erheblichen Schaden anrichten.[^49]
+
+<sup>6</sup> …[^50]
+
+###### Art. 10<sup>bis</sup>[^51] Konzepte für einzelne Tierarten
 
 Das BAFU erstellt Konzepte für die Tierarten nach Artikel 10 Absatz 1. Diese enthalten namentlich Grundsätze über:
 
@@ -305,11 +316,11 @@ Das BAFU erstellt Konzepte für die Tierarten nach Artikel 10 Absatz 1. Diese en
 - c. die Förderung von Verhütungsmassnahmen;
 - d. die Ermittlung von Schäden und Gefährdungen;
 - e. die Entschädigung von Verhütungsmassnahmen und Schäden;
-- f.[^44] die Vergrämung, den Fang oder, soweit nicht bereits durch die Artikel 4<sup>bis</sup> und 9<sup>bis</sup> geregelt, den Abschuss, insbesondere über die Erheblichkeit von Schäden und Gefährdungen, den Massnahmenperimeter sowie die vorgängige Anhörung des BAFU bei Massnahmen gegen einzelne Bären oder Luchse;
+- f.[^52] die Vergrämung, den Fang oder, soweit nicht bereits durch die Artikel 4<sup>bis</sup> und 9<sup>bis</sup> geregelt, den Abschuss, insbesondere über die Erheblichkeit von Schäden und Gefährdungen, den Massnahmenperimeter sowie die vorgängige Anhörung des BAFU bei Massnahmen gegen einzelne Bären oder Luchse;
 - g. die internationale und interkantonale Koordination der Massnahmen;
 - h. die Abstimmung von Massnahmen nach dieser Verordnung mit Massnahmen in anderen Umweltbereichen.
 
-###### Art. 10<sup>ter</sup>[^45] Verhütung von Schäden durch Grossraubtiere
+###### Art. 10<sup>ter</sup>[^53] Verhütung von Schäden durch Grossraubtiere
 
 <sup>1</sup>
 
@@ -318,7 +329,7 @@ Zur Verhütung von Schäden an Nutztieren durch Grossraubtiere beteiligt sich da
 - a. Zucht, Ausbildung, Haltung und Einsatz von Herdenschutzhunden, welche die Anforderungen nach Artikel 10<sup>quater</sup> Absatz 2 erfüllen;
 - b. elektrische Verstärkung von Weidezäunen zum Schutz vor Grossraubtieren;
 - c. Elektrozäune zum Schutz von Bienenstöcken vor Bären;
-- d. weitere Massnahmen der Kantone in Absprache mit dem BAFU, sofern die Massnahmen nach den Buchstaben a-c nicht ausreichend oder nicht zweckmässig sind.[^46]
+- d. weitere Massnahmen der Kantone in Absprache mit dem BAFU, sofern die Massnahmen nach den Buchstaben a-c nicht ausreichend oder nicht zweckmässig sind.[^54]
 
 <sup>2</sup>
 
@@ -326,7 +337,7 @@ Das BAFU kann sich zu höchstens 80 Prozent an den Kosten folgender Tätigkeiten
 
 - a. regionale Schaf- und Ziegenalpplanung als Grundlage des Herdenschutzes;
 - b. Planung zur Entflechtung der Mountainbike- und Wanderwege vom Einsatzgebiet von Herdenschutzhunden nach Absatz 1 Buchstabe a sowie Umsetzung dieser Massnahmen;
-- c. Planung der Verhütung von Konflikten mit Bären.[^47]
+- c. Planung der Verhütung von Konflikten mit Bären.[^55]
 
 <sup>3</sup> Das BAFU unterstützt und koordiniert die räumliche Planung der Massnahmen durch die Kantone. Es erlässt dazu eine Richtlinie.
 
@@ -334,7 +345,7 @@ Das BAFU kann sich zu höchstens 80 Prozent an den Kosten folgender Tätigkeiten
 
 <sup>5</sup> Das BAFU kann Organisationen von gesamtschweizerischer Bedeutung unterstützen, welche die Behörden und die betroffenen Kreise über den Herden- und Bienenschutz informieren und beraten. Es kann solche Organisationen für die interkantonale Koordination der Massnahmen beiziehen.
 
-###### Art. 10<sup>quater</sup>[^48] Herdenschutzhunde
+###### Art. 10<sup>quater</sup>[^56] Herdenschutzhunde
 
 <sup>1</sup> Der Einsatzzweck von Herdenschutzhunden ist die weitgehend selbstständige Bewachung von Nutztieren und die damit zusammenhängende Abwehr fremder Tiere.
 
@@ -344,14 +355,14 @@ Das BAFU fördert den Herdenschutz mit Hunden, die:
 
 - a. zu einer Rasse gehören, die für den Herdenschutz geeignet ist;
 - b. für den Herdenschutz fachgerecht gezüchtet, ausgebildet, gehalten und eingesetzt werden;
-- c. hauptsächlich für das Bewachen von Nutztieren eingesetzt werden, deren Haltung oder Sömmerung nach der Direktzahlungsverordnung vom 23. Oktober 2013[^49] gefördert wird; und
-- d.[^50] ...
+- c. hauptsächlich für das Bewachen von Nutztieren eingesetzt werden, deren Haltung oder Sömmerung nach der Direktzahlungsverordnung vom 23. Oktober 2013[^57] gefördert wird; und
+- d.[^58] …
 
-<sup>3</sup> Das BAFU erlässt nach Anhörung des BLV Richtlinien zu Eignung, Zucht, Ausbildung, Haltung und Einsatz von geförderten Herdenschutzhunden.[^51]
+<sup>3</sup> Das BAFU erlässt nach Anhörung des BLV Richtlinien zu Eignung, Zucht, Ausbildung, Haltung und Einsatz von geförderten Herdenschutzhunden.[^59]
 
-<sup>4</sup> Es erfasst in der Datenbank nach Artikel 30 Absatz 2 des Tierseuchengesetzes vom 1. Juli 1966[^52] jährlich die Herdenschutzhunde, welche die Anforderungen nach Absatz 2 erfüllen.[^53]
+<sup>4</sup> Es erfasst in der Datenbank nach Artikel 30 Absatz 2 des Tierseuchengesetzes vom 1. Juli 1966[^60] jährlich die Herdenschutzhunde, welche die Anforderungen nach Absatz 2 erfüllen.[^61]
 
-###### Art. 10<sup>quinquies</sup>[^54] Zumutbare Schutzmassnahmen vor Grossraubtieren
+###### Art. 10<sup>quinquies</sup>[^62] Zumutbare Schutzmassnahmen vor Grossraubtieren
 
 <sup>1</sup>
 
@@ -401,13 +412,13 @@ Die minimale Deckungssumme für die Haftpflicht von Jägern beträgt 2 Millionen
 
 ###### Art. 15 Vollzug des Gesetzes durch die Kantone
 
-<sup>1</sup> Die Kantone erlassen die Ausführungsbestimmungen innert fünf Jahren nach Inkrafttreten des Jagdgesetz<sup>es</sup>[^55].
+<sup>1</sup> Die Kantone erlassen die Ausführungsbestimmungen innert fünf Jahren nach Inkrafttreten des Jagdgesetz<sup>es</sup>[^63].
 
-<sup>2</sup> Sie berücksichtigen in ihrer Richt- und Nutzungsplanung die Erfordernisse des Arten- und Lebensraumschutzes.[^56]
+<sup>2</sup> Sie berücksichtigen in ihrer Richt- und Nutzungsplanung die Erfordernisse des Arten- und Lebensraumschutzes.[^64]
 
-###### Art. 15a[^57] Vollzug des Jagdgesetzes durch den Bund
+###### Art. 15a[^65] Vollzug des Jagdgesetzes durch den Bund
 
-Wenden Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen sie dabei auch diese Verordnung. Sie hören vor ihrem Entscheid die Kantone an. Für die Mitwirkung des BAFU gelten die Artikel 62*a* und 62*b* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^58].
+Wenden Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen sie dabei auch diese Verordnung. Sie hören vor ihrem Entscheid die Kantone an. Für die Mitwirkung des BAFU gelten die Artikel 62*a* und 62*b* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^66].
 
 ###### Art. 16 Eidgenössische Jagdstatistik
 
@@ -423,11 +434,11 @@ Das BAFU stellt den Kantonen jährlich eine Liste der Personen zu, denen die Jag
 
 <sup>1</sup> Das BAFU hat die Aufsicht über den Vollzug des Jagdgesetzes.
 
-<sup>2</sup> Es erlässt die Verfügungen nach den Artikeln 10 Absätze 1 und 3 sowie 11 Absatz 1.[^59]
+<sup>2</sup> Es erlässt die Verfügungen nach den Artikeln 10 Absätze 1 und 3 sowie 11 Absatz 1.[^67]
 
-<sup>3</sup> Es gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 2008[^60] als Fachstelle des Bundes bezeichnet ist.[^61]
+<sup>3</sup> Es gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 2008[^68] als Fachstelle des Bundes bezeichnet ist.[^69]
 
-###### Art. 18<sup>bis</sup>[^62] Änderung der Listen der Anhänge 1 und 2
+###### Art. 18<sup>bis</sup>[^70] Änderung der Listen der Anhänge 1 und 2
 
 Das Departement passt nach Anhörung der betroffenen Bundesstellen sowie der betroffenen Kreise die Listen der Anhänge 1 und 2 an, wenn es zu neuen Erkenntnissen über die Invasivität von Tierarten oder von deren natürlichen Ausbreitung gelangt.
 
@@ -435,13 +446,13 @@ Das Departement passt nach Anhörung der betroffenen Bundesstellen sowie der bet
 
 ###### Art. 19 Aufhebung bisherigen Rechts
 
-Die Vollziehungsverordnung vom 7. Juni 1971[^63] zum Bundesgesetz über Jagd und Vogelschutz wird aufgehoben.
+Die Vollziehungsverordnung vom 7. Juni 1971[^71] zum Bundesgesetz über Jagd und Vogelschutz wird aufgehoben.
 
 ###### Art. 20 Änderung bisherigen Rechts
 
-...[^64]
+…[^72]
 
-###### Art. 21[^65]
+###### Art. 21[^73]
 
 ###### Art. 22 Inkrafttreten
 
@@ -476,7 +487,7 @@ Anhang 1
 | Cygnus atratus | Schwarzschwan |
 | Myiopsitta monachus | Mönchssittich |
 | Psittacula krameri | Halsbandsittich |
-|  | Hybriden zwischen wildlebenden Tieren und Haustieren, die gemäss Artikel 86 der Tierschutzverordnung vom 23. April 2008[^66] den Wildtieren gleichgestellt sind. |
+|  | Hybriden zwischen wildlebenden Tieren und Haustieren, die gemäss Artikel 86 der Tierschutzverordnung vom 23. April 2008[^74] den Wildtieren gleichgestellt sind. |
 
 Anhang 2
 
@@ -510,49 +521,57 @@ Anhang 2
 [^18]: Ausdruck gemäss Anhang 5 Ziff. 17 der Freisetzungsverordnung vom 10. Sept. 2008, in Kraft seit 1. Okt. 2008 (AS 2008 4377). Die Anpassung wurde im ganzen Text vorgenommen.
 [^19]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
 [^20]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2207).
-[^21]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 15. Juli 2021 (AS 2021 418).
-[^22]: Eingefügt durch Ziff. I der V vom 30. Juni 2021, in Kraft seit 15. Juli 2021 (AS 2021 418).
-[^23]: Eingefügt durch Ziff. I der V vom 30. Juni 2021, in Kraft seit 15. Juli 2021 (AS 2021 418).
-[^24]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 15. Juli 2021 (AS 2021 418).
-[^25]: Ursprünglich: Art. 4bis. Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
-[^26]: Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4315).
-[^27]: Eingefügt durch Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4315).
-[^28]: SR 453.0
-[^29]: Fassung gemäss Anhang Ziff. II 5 der V vom 4. Sept. 2013 über den Verkehr mit Tieren und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3111).
-[^30]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
-[^31]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
-[^32]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst.
-[^33]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
-[^34]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2207).
-[^35]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 15. Juli 2021 (AS 2021 418).
-[^36]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 15. Juli 2021 (AS 2021 418).
-[^37]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 15. Juli 2021 (AS 2021 418).
-[^38]: Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1005).
-[^39]: Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4315).
-[^40]: Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4315).
-[^41]: Fassung gemäss Ziff. I der V vom 15. Jan. 2003, in Kraft seit 1. Febr. 2003 (AS 2003 269).
-[^42]: Aufgehoben durch Ziff. I der V vom 27. Juni 2012, mit Wirkung seit 15. Juli 2012 (AS 2012 3683).
-[^43]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
-[^44]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2207).
-[^45]: Eingefügt durch Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4315).
-[^46]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 15. Juli 2021 (AS 2021 418).
-[^47]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 15. Juli 2021 (AS 2021 418).
-[^48]: Eingefügt durch Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4315).
-[^49]: SR 910.13
-[^50]: Aufgehoben durch Ziff. II 2 der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 721).
-[^51]: Fassung gemäss Ziff. II 2 der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^52]: SR 916.40
-[^53]: Eingefügt durch Ziff. II 2 der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^54]: Eingefügt durch Ziff. I der V vom 30. Juni 2021, in Kraft seit 15. Juli 2021 (AS 2021 418).
-[^55]: Ausdruck gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^56]: Eingefügt durch Ziff. I 6 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. März 2015 (AS 2015 427).
-[^57]: Eingefügt durch Ziff. II 19 der V vom 2. Feb. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
-[^58]: SR 172.010
-[^59]: Eingefügt durch Ziff. I 28 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996 2243).
-[^60]: SR 510.620
-[^61]: Eingefügt durch Anhang 2 Ziff. 14 der V vom 21. Mai 2008 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2809).
-[^62]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
-[^63]: [AS 1971 848]
-[^64]: Die Änderungen können unter AS 1988 517 konsultiert werden.
-[^65]: Aufgehoben durch Ziff. I der V vom 27. Juni 2012, mit Wirkung seit 15. Juli 2012 (AS 2012 3683).
-[^66]: SR 455.1
+[^21]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Juli 2023 (AS 2023 286).
+[^22]: Eingefügt durch Ziff. I der V vom 30. Juni 2021 (AS 2021 418). Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Juli 2023 (AS 2023 286).
+[^23]: Eingefügt durch Ziff. I der V vom 30. Juni 2021 (AS 2021 418). Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Juli 2023 (AS 2023 286).
+[^24]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Juli 2023 (AS 2023 286).
+[^25]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Juli 2023 (AS 2023 286).
+[^26]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Juli 2023 (AS 2023 286).
+[^27]: Ursprünglich: Art. 4bis. Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
+[^28]: Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4315).
+[^29]: Eingefügt durch Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4315).
+[^30]: SR 453.0
+[^31]: Fassung gemäss Anhang Ziff. II 5 der V vom 4. Sept. 2013 über den Verkehr mit Tieren und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3111).
+[^32]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
+[^33]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
+[^34]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst.
+[^35]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
+[^36]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2207).
+[^37]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Juli 2023 (AS 2023 286).
+[^38]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Juli 2023 (AS 2023 286).
+[^39]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 15. Juli 2021 (AS 2021 418).
+[^40]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Juli 2023 (AS 2023 286).
+[^41]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 15. Juli 2021 (AS 2021 418).
+[^42]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Juli 2023 (AS 2023 286).
+[^43]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Juli 2023 (AS 2023 286).
+[^44]: Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001 (AS 2001 1005).
+[^45]: Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4315).
+[^46]: SR 916.40
+[^47]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Juli 2023 (AS 2023 286).
+[^48]: Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4315).
+[^49]: Fassung gemäss Ziff. I der V vom 15. Jan. 2003, in Kraft seit 1. Febr. 2003 (AS 2003 269).
+[^50]: Aufgehoben durch Ziff. I der V vom 27. Juni 2012, mit Wirkung seit 15. Juli 2012 (AS 2012 3683).
+[^51]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
+[^52]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2207).
+[^53]: Eingefügt durch Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4315).
+[^54]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 15. Juli 2021 (AS 2021 418).
+[^55]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 15. Juli 2021 (AS 2021 418).
+[^56]: Eingefügt durch Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4315).
+[^57]: SR 910.13
+[^58]: Aufgehoben durch Ziff. II 2 der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 721).
+[^59]: Fassung gemäss Ziff. II 2 der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^60]: SR 916.40
+[^61]: Eingefügt durch Ziff. II 2 der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^62]: Eingefügt durch Ziff. I der V vom 30. Juni 2021, in Kraft seit 15. Juli 2021 (AS 2021 418).
+[^63]: Ausdruck gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^64]: Eingefügt durch Ziff. I 6 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. März 2015 (AS 2015 427).
+[^65]: Eingefügt durch Ziff. II 19 der V vom 2. Feb. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
+[^66]: SR 172.010
+[^67]: Eingefügt durch Ziff. I 28 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996 2243).
+[^68]: SR 510.620
+[^69]: Eingefügt durch Anhang 2 Ziff. 14 der V vom 21. Mai 2008 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2809).
+[^70]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
+[^71]: [AS 1971 848]
+[^72]: Die Änderungen können unter AS 1988 517 konsultiert werden.
+[^73]: Aufgehoben durch Ziff. I der V vom 27. Juni 2012, mit Wirkung seit 15. Juli 2012 (AS 2012 3683).
+[^74]: SR 455.1
