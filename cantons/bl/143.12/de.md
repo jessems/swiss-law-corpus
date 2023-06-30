@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "143.12"
 title: "Dienstordnung der Volkswirtschafts- und Gesundheitsdirektion"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/227300/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/248272/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3164"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dienstordnung
 der Volkswirtschafts- und Gesundheitsdirektion
-Vom 26. Juni 2018 (Stand 1. Juli 2018)
+Vom 26. Juni 2018 (Stand 1. Juli 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 20 Abs. 4, § 21 Abs. 1 und § 24 Abs. 1 des Gesetzes vom
 28. September 20171) über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL) sowie § 4 Abs. 1 der Verordnung
@@ -274,8 +274,9 @@ Der Ebenrain gliedert sich neben einem allfälligen Stabsdienst in folgende
 Abteilungen:
 a.
 Bildung und Beratung;
+*
 b.
-Ernährung, Hauswirtschaft und Gastronomie;
+Ernährung und Tagungsstätte;
 c.
 Produktion, Markt und Direktzahlungen;
 d.
@@ -368,6 +369,16 @@ Erstfassung
 
 GS 2018.048
 
+30.05.2023
+
+01.07.2023
+
+§ 19 Abs. 1, Bst. b.
+
+geändert
+
+GS 2023.039
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.048
@@ -396,6 +407,16 @@ Erlass
 Erstfassung
 
 GS 2018.048
+
+§ 19 Abs. 1, Bst. b.
+
+30.05.2023
+
+01.07.2023
+
+geändert
+
+GS 2023.039
 
 * Änderungstabellen am Schluss des Erlasses
 
