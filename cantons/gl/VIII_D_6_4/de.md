@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/6/4"
 title: "Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/6/4/versions/1640/show_as_json"
+version: "2023-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/6/4/versions/2426/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6929"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VIII D/6/4
 
 Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung
 
-Vom 06.05.1984 (Stand 01.09.2014)
+Vom 06.05.1984 (Stand 01.07.2023)
 
 Die Landsgemeinde,
 
@@ -86,13 +86,15 @@ beschliesst:
 - a. aus seinen Zinserträgnissen;
 - b. durch allfällige Vermächtnisse und Zuwendungen.
 
+<sup>3</sup> Der Landrat setzt die Einlagen in diesen Fonds über das Budget fest. \*
+
 ###### Art. 9 \* Verwendung
 
 <sup>1</sup> Der Fonds findet Verwendung:
 
 - a. für die Finanzierung von Massnahmen der Krisenbekämpfung und der Verhütung von Arbeitslosigkeit;
 - b. für arbeitsmarktliche Massnahmen, wie die Weiterbildung und Umschulung von Arbeitslosigkeit bedrohter oder arbeitsloser oder ausgesteuerter Versicherter zum Zwecke der Hebung ihrer beruflichen Vermittlungsfähigkeit;
-- c. für die Ausrichtung von Beiträgen gemäss dem Gesetz über Erwerbsersatzleistungen für einkommensschwache Eltern[^1].
+- c. \* …
 
 ###### Art. 10 \* Zuständigkeit
 
@@ -104,7 +106,7 @@ beschliesst:
 
 ###### Art. 11 \* Anwendbares Recht
 
-<sup>1</sup> Das Verfahren richtet sich unter Vorbehalt der bundesrechtlichen Vorschriften nach dem Gesetz über die Verwaltungsrechtspflege[^2].
+<sup>1</sup> Das Verfahren richtet sich unter Vorbehalt der bundesrechtlichen Vorschriften nach dem Gesetz über die Verwaltungsrechtspflege[^1].
 
 ###### Art. 12 \* Rechtsschutz
 
@@ -166,6 +168,8 @@ SBE II/7 323
 | 07.05.2006 | 07.05.2006 | Art. 12 | totalrevidiert | SBE X/1 78 |
 | 03.05.2009 | 03.05.2009 | Art. 12 Abs. 2 | geändert | SBE XI/3 184 |
 | 04.05.2014 | 01.09.2014 | Art. 3b Abs. 1 | geändert | SBE 2014 40 |
+| 07.05.2023 | 01.07.2023 | Art. 8 Abs. 3 | eingefügt | SBE 2023 19 |
+| 07.05.2023 | 01.07.2023 | Art. 9 Abs. 1, c. | aufgehoben | SBE 2023 19 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -191,8 +195,10 @@ SBE II/7 323
 | Art. 5 Abs. 3 | 07.05.2006 | 07.05.2006 | aufgehoben | SBE X/1 78 |
 | Art. 6 Abs. 2 | 04.05.1997 | 01.07.1997 | aufgehoben | SBE VI/5 450 |
 | Art. 7 | 02.05.2004 | 01.01.2005 | aufgehoben | SBE IX/2 96 |
+| Art. 8 Abs. 3 | 07.05.2023 | 01.07.2023 | eingefügt | SBE 2023 19 |
 | Art. 9 | 05.05.1991 | 01.09.1991 | totalrevidiert | SBE V/1 20 |
 | Art. 9 | 02.05.2004 | 01.01.2005 | totalrevidiert | SBE IX/2 96 |
+| Art. 9 Abs. 1, c. | 07.05.2023 | 01.07.2023 | aufgehoben | SBE 2023 19 |
 | Art. 10 | 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 230 |
 | Art. 10 Abs. 2 | 02.05.2004 | 01.01.2005 | geändert | SBE IX/2 96 |
 | Art. 10 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 78 |
@@ -204,5 +210,4 @@ SBE II/7 323
 | Art. 12 Abs. 2 | 03.05.2009 | 03.05.2009 | geändert | SBE XI/3 184 |
 | Art. 13 | 03.05.1987 | 01.10.1987 | aufgehoben | SBE III/3 230 |
 
-[^1]: GS VIII D/7/1
-[^2]: GS III G/1
+[^1]: GS III G/1
