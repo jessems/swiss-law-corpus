@@ -4,8 +4,8 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Internationales Getreideabkommen von 1995"
 lang: "de"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20210701/de/xml/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20210701-de-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20230701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ AS **1996** 2642; BBl **1995** IV 1732
 
 Internationales Getreide-Abkommen <br>von 1995
 
-(Stand am 1. Juli 2021)
+(Stand am 1. Juli 2023)
 
 *Präambel*
 
@@ -551,4 +551,4 @@ Nahrungsmittelhilfe-Übereinkommen von 1999
 [^5]: AS 1996 2641
 [^6]: Organisation der Vereinten Nationen für Ernährung und Landwirtschaft.
 [^7]: Konferenz der Vereinten Nationen für Handel und Entwicklung.
-[^8]: Verlängert durch den Beschluss des Internationalen Getreiderats vom 13./14. Juni 2005 (AS 2005 2597) bis zum 30. Juni 2007, durch den Beschluss vom 11. Juni 2007 (AS 2007 3349) bis zum 30. Juni 2009, durch den Beschluss vom 8. Juni 2009 (AS 2009 5385) bis zum 30. Juni 2011, durch den Beschluss vom 6. Juni 2011 (AS 2011 3313) bis zum 30. Juni 2013, durch den Beschluss vom 10./11. Juni 2013 (AS 2013 2313) bis zum 30. Juni 2015, durch den Beschluss vom 8. Juni 2015 (AS 2015 2577) bis zum 30. Juni 2017, durch den Beschluss vom 5. Juni 2017 (AS 2017 3965) bis zum 30. Juni 2019, durch den Beschluss vom 10. Juni 2019 (AS 2019 3525) bis zum 30. Juni 2021 und durch den Beschluss vom 7. Juni 2021 (AS 2021 557) bis zum 30. Juni 2023.
+[^8]: Verlängert durch den Beschluss des Internationalen Getreiderats vom 13./14. Juni 2005 (AS 2005 2597) bis zum 30. Juni 2007, durch den Beschluss vom 11. Juni 2007 (AS 2007 3349) bis zum 30. Juni 2009, durch den Beschluss vom 8. Juni 2009 (AS 2009 5385) bis zum 30. Juni 2011, durch den Beschluss vom 6. Juni 2011 (AS 2011 3313) bis zum 30. Juni 2013, durch den Beschluss vom 10./11. Juni 2013 (AS 2013 2313) bis zum 30. Juni 2015, durch den Beschluss vom 8. Juni 2015 (AS 2015 2577) bis zum 30. Juni 2017, durch den Beschluss vom 5. Juni 2017 (AS 2017 3965) bis zum 30. Juni 2019, durch den Beschluss vom 10. Juni 2019 (AS 2019 3525) bis zum 30. Juni 2021, durch den Beschluss vom 7. Juni 2021 (AS 2021 557) bis zum 30. Juni 2023 und durch den Beschluss vom 14. Juni 2023 (AS 2023 540) bis zum 30. Juni 2025.
