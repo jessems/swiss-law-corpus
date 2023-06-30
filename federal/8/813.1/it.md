@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/724"
 title: "Legge federale del 15 dicembre 2000 sulla protezione contro le sostanze e i preparati pericolosi (Legge sui prodotti chimici, LPChim)"
 short: "LPChim"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/724/20170101/it/xml/fedlex-data-admin-ch-eli-cc-2004-724-20170101-it-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/724/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2004-724-20230701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla protezione contro le sostanze e i preparati pericolosi
 
 (Legge sui prodotti chimici, LPChim)
 
-del 15 dicembre 2000 (Stato 1° gennaio 2017)
+del 15 dicembre 2000 (Stato 1° luglio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -496,13 +496,13 @@ Il Consiglio federale stabilisce le tasse per l’esecuzione da parte delle auto
 
 ###### Art. 48[^7]
 
-# Capitolo 7: Disposizioni penali[^8]
+# Capitolo 7: Disposizioni penali
 
-###### Art. 49 Delitti
+###### Art. 49 Crimini e delitti[^8]
 
 <sup>1</sup>
 
-È punito con la detenzione o la multa fino a 200 000 franchi il fabbricante che intenzionalmente:
+È punito con una pena detentiva fino a tre anni o con una pena pecuniaria il fabbri-cante che intenzionalmente:[^9]
 
 - a. immette sul mercato sostanze o preparati per determinati impieghi di cui sa o deve sapere che mettono direttamente in pericolo la vita e la salute (art. 5 cpv. 1);
 - b. non classifica, imballa o caratterizza correttamente sostanze o preparati (art. 5 cpv. 1), oppure non redige alcuna scheda tecnica di sicurezza oppure vi iscrive dati falsi o incompleti (art. 7);
@@ -515,11 +515,11 @@ Il Consiglio federale stabilisce le tasse per l’esecuzione da parte delle auto
 - e. viola prescrizioni relative a sostanze (art. 19 cpv. 2 lett. a–c, e, g);
 - f. contravviene a misure ordinate in applicazione della clausola di salvaguardia (art. 41).
 
-<sup>2</sup> Qualora da delitti di cui al capoverso 1 risulti un grave pericolo per gli esseri umani la pena è la detenzione fino a cinque anni o la multa fino a 500 000 franchi.
+<sup>2</sup> ...[^10]
 
 <sup>3</sup>
 
-È punito con la detenzione o con la multa chiunque intenzionalmente:
+È punito con una pena detentiva fino a tre anni o con una pena pecuniaria chiunque intenzionalmente:[^11]
 
 - a. immette sul mercato sostanze o preparati pericolosi senza informare conformemente alle prescrizioni l’acquirente in merito alle loro proprietà o alle misure preventive e di protezione oppure senza fornirgli una scheda tecnica di sicurezza (art. 7);
 - b. viola l’obbligo di diligenza nell’utilizzare sostanze o preparati pericolosi mettendo consapevolmente in pericolo la vita o la salute di altre persone (art. 8, 21, 23 e 25 cpv. 1);
@@ -531,15 +531,15 @@ Il Consiglio federale stabilisce le tasse per l’esecuzione da parte delle auto
 - h. viola l’obbligo del segreto (art. 30 cpv. 4, 43 e 44);
 - i. contravviene a misure ordinate in applicazione della clausola di salvaguardia (art. 41).
 
-<sup>4</sup> Qualora da un delitto di cui al capoverso 3 risulti un grave pericolo per esseri umani la pena è la detenzione fino a cinque anni o la multa fino a 100 000 franchi.
+<sup>4</sup> Qualora da reati di cui al capoverso 1 o 3 risulti un grave pericolo per esseri umani la pena è una pena detentiva fino a dieci anni o una pena pecuniaria.[^12]
 
-<sup>5</sup> Se il colpevole ha agito per negligenza la pena è la detenzione fino ad un anno o la multa fino a 100 000 franchi per i delitti di cui al capoverso 1, oppure la detenzione fino a sei mesi o la multa per i delitti di cui al capoverso 3.
+<sup>5</sup> Se il colpevole ha agito per negligenza, la pena è una pena pecuniaria.[^13]
 
 ###### Art. 50 Contravvenzioni
 
 <sup>1</sup>
 
-È punito con l’arresto o la multa fino a 20 000 franchi chiunque intenzionalmente:
+È punito con la multa fino a 20 000 franchi chiunque intenzionalmente:[^14]
 
 - a. viola prescrizioni relative al controllo autonomo (art. 5);
 - b. viola l’obbligo di diligenza nell’utilizzare sostanze o preparati (art. 8, 21, 23 e 25 cpv. 1);
@@ -553,17 +553,20 @@ Il Consiglio federale stabilisce le tasse per l’esecuzione da parte delle auto
 
 <sup>2</sup> Se il colpevole ha agito per negligenza la pena è la multa.
 
-<sup>3</sup> Sempre che non sia stato commesso un reato di cui al capoverso 1 o all’articolo 49, per infrazioni di sue prescrizioni esecutive il Consiglio federale può comminare l’arresto o la multa fino a 20 000 franchi se il reato è intenzionale e la multa se il colpevole ha agito per negligenza.
+<sup>3</sup>
+
+Sempre che non sia stato commesso un reato di cui al capoverso 1 o all’articolo 49, per infrazioni di sue prescrizioni esecutive il Consiglio federale può comminare:
+
+- a. la multa fino a 20 000 franchi se il reato è intenzionale;
+- b. la multa se il colpevole ha agito per negligenza.[^15]
 
 <sup>4</sup> Il tentativo e la complicità sono punibili.
 
-<sup>5</sup> In casi di esigua gravità si può rinunciare al perseguimento penale e ad infliggere una pena.
-
-<sup>6</sup> La contravvenzione si prescrive in due anni, la pena per una contravvenzione in cinque.
+<sup>5</sup> e <sup>6</sup> ...[^16]
 
 ###### Art. 51 Infrazioni commesse nell’azienda
 
-Gli articoli 6 e 7 della legge federale del 22 marzo 1974[^9] sul diritto penale amministrativo sono applicabili per i reati secondo la presente legge.
+Gli articoli 6 e 7 della legge federale del 22 marzo 1974[^17] sul diritto penale amministrativo sono applicabili per i reati secondo la presente legge.
 
 ###### Art. 52 Perseguimento penale, denuncia
 
@@ -579,7 +582,7 @@ Il diritto vigente è modificato e abrogato conformemente all’allegato.
 
 ###### Art. 54 Disposizioni transitorie
 
-<sup>1</sup> I dati rilevati dal Centro di documentazione tossicologica secondo il diritto previgente (art. 18 della L del 21 mar. 1969[^10] sui veleni), in particolare quelli della lista dei veleni (art. 4 della legge sui veleni), possono essere recepiti e ulteriormente utilizzati nel registro dei prodotti (art. 27), sempre che abbiano rilevanza per l’esecuzione della presente legge.
+<sup>1</sup> I dati rilevati dal Centro di documentazione tossicologica secondo il diritto previgente (art. 18 della L del 21 mar. 1969[^18] sui veleni), in particolare quelli della lista dei veleni (art. 4 della legge sui veleni), possono essere recepiti e ulteriormente utilizzati nel registro dei prodotti (art. 27), sempre che abbiano rilevanza per l’esecuzione della presente legge.
 
 <sup>2</sup> Le sostanze e i preparati che sono imballati e caratterizzati conformemente alle disposizioni previgenti possono essere immessi dal fabbricante ancora per un anno sul mercato svizzero e consegnati al consumatore ancora per due anni dopo l’entrata in vigore della presente legge. Per tali sostanze e preparati l’elaborazione e la consegna di schede tecniche di sicurezza sono rette dal diritto previgente.
 
@@ -595,7 +598,7 @@ Il diritto vigente è modificato e abrogato conformemente all’allegato.
 
 <sup>2</sup> Il Consiglio federale ne stabilisce l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° agosto 2005[^11]<br>art. 19 cpv. 2 lett. a e d, 34 cpv. 1 lett. e, 38, 49 cpv. 3 lett. e, all. n° II 2 (art. 39 cpv. 1<sup>bis</sup> <br>della L sulla protezione dell’ambiente): 1° gennaio 2005[^12]
+Data dell’entrata in vigore: 1° agosto 2005[^19]<br>art. 19 cpv. 2 lett. a e d, 34 cpv. 1 lett. e, 38, 49 cpv. 3 lett. e, all. n° II 2 (art. 39 cpv. 1<sup>bis</sup> <br>della L sulla protezione dell’ambiente): 1° gennaio 2005[^20]
 
 Allegato
 
@@ -603,25 +606,33 @@ Allegato
 
 I
 
-La legge del 21 marzo 1969[^13] sui veleni è abrogata.
+La legge del 21 marzo 1969[^21] sui veleni è abrogata.
 
 II
 
 Le leggi federali qui appresso sono modificate come segue:
 
-...[^14]
+...[^22]
 
 [^1]: RS 101
 [^2]: FF 2000 590
 [^3]: RS 822.11
 [^4]: RS 832.20
-[^5]: Nuovo testo giusta il n. 30 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^5]: Nuovo testo giusta l’all. n. 30 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
 [^6]: RS 946.51
-[^7]: Abrogato dal n. 90 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^8]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459).
-[^9]: RS 313.0
-[^10]: [RU 1972 360, 1977 2249, 1982 1676 all. n. 10, 1984 1122 art. 66 n. 4, 1985 660, 1991 362 II 403, 1997 1155 all. n. 4, 1998 3033 all. n. 7. RU 2004 4763 all. n. I]
-[^11]: O del 18 mag. 2005 (RU 2005 2293).
-[^12]: DCF del 10 nov. 2004.
-[^13]: [RU 1972 360, 1977 2249 n. I 541, 1982 1676 all. n. 10, 1984 1122 art. 66 n. 4, 1985 660 n. I 41, 1991 362 n. II 403, 1997 1155 all. n. 4, 1998 3033 all. n. 7]
-[^14]: Le mod. possono essere consultate alla RU2004 4763.
+[^7]: Abrogato dall’all. n. 90 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^8]: Nuovo testo giusta il n. I 31 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^9]: Nuovo testo giusta il n. I 31 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^10]: Abrogato dal n. I 31 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^11]: Nuovo testo giusta il n. I 31 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^12]: Nuovo testo giusta il n. I 31 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^13]: Nuovo testo giusta il n. I 31 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^14]: Nuovo testo giusta il n. I 31 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^15]: Nuovo testo giusta il n. I 31 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^16]: Abrogati dal n. I 31 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^17]: RS 313.0
+[^18]: [RU 1972 360; 1977 2249; 1982 1676 all. n. 10; 1984 1122 art. 66 n. 4; 1985 660; 1991 362 II, 403; 1997 1155 all. n. 4; 1998 3033 all. n. 7. RU 2004 4763 all. n. I]
+[^19]: O del 18 mag. 2005 (RU 2005 2293).
+[^20]: DCF del 10 nov. 2004.
+[^21]: [RU 1972 360; 1977 2249 n. I, 541; 1982 1676 all. n. 10; 1984 1122 art. 66 n. 4; 1985 660 n. I 41; 1991 362 n. II 403; 1997 1155 all. n. 4; 1998 3033 all. n. 7]
+[^22]: Le mod. possono essere consultate alla RU2004 4763.

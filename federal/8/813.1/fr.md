@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/724"
 title: "Loi fédérale du 15 décembre 2000 sur la protection contre les substances et les préparations dangereuses (Loi sur les produits chimiques, LChim)"
 short: "LChim"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/724/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-724-20170101-fr-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/724/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2004-724-20230701-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la protection contre les substances et<br>les préparation
 
 (Loi sur les produits chimiques, LChim)
 
-du 15 décembre 2000 (Etat le 1<sup>er</sup> janvier 2017)
+du 15 décembre 2000 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -465,7 +465,7 @@ Quiconque exécute des tâches en vertu de la présente loi est soumis à l’ob
 
 <sup>2</sup> Le Conseil fédéral détermine les données pour lesquelles la sauvegarde du secret ne peut être invoquée comme un intérêt digne de protection.
 
-###### Art. 45 Echange de données entre autorités d’exécution
+###### Art. 45 Échange de données entre autorités d’exécution
 
 <sup>1</sup> Lorsque plusieurs services fédéraux participent à l’exécution, ils veillent à échanger les données nécessaires à l’accomplissement de leurs tâches.
 
@@ -477,7 +477,7 @@ Quiconque exécute des tâches en vertu de la présente loi est soumis à l’ob
 
 <sup>5</sup> Des systèmes automatisés d’appel de données peuvent être mis en place pour l’échange des données. Dans ce cas le Conseil fédéral détermine, en tenant compte des intérêts dignes de protection des personnes concernées, les données qui peuvent être appelées, qui peut les appeler et à quelle fin.
 
-###### Art. 46 Echange de données avec l’étranger et avec des organisations internationales
+###### Art. 46 Échange de données avec l’étranger et avec des organisations internationales
 
 <sup>1</sup> Le Conseil fédéral règle les compétences et les procédures régissant les échanges de données avec des autorités ou institutions étrangères et avec des organisations internationales.
 
@@ -488,21 +488,21 @@ Des données confidentielles ne peuvent être transmises à des autorités et à
 - a. des accords internationaux ou des décisions d’organisations internationales l’exigent ou que
 - b. cette mesure est absolument indispensable pour parer à un danger immédiat pour la vie et la santé.
 
-###### Art. 47 Emoluments
+###### Art. 47 Émoluments
 
 Le Conseil fédéral fixe les émoluments perçus par les autorités fédérales pour l’exécution de la présente loi. Il peut prévoir des dérogations à l’obligation d’acquitter des émoluments.
 
-# Chapitre 6[^7] …
+# Chapitre 6 …
 
-###### Art. 48
+###### Art. 48[^7]
 
-# Chapitre 7 Dispositions pénales[^8]
+# Chapitre 7 Dispositions pénales
 
-###### Art. 49 Délits
+###### Art. 49 Crimes et délits[^8]
 
 <sup>1</sup>
 
-Est passible de l’emprisonnement ou de l’amende jusqu’à 200 000 francs, le fabricant qui intentionnellement:
+Est passible d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire le fabricant qui, intentionnellement:[^9]
 
 - a. met sur le marché des substances ou des préparations destinées à un usage dont il sait ou doit savoir qu’il met directement en danger la vie ou la santé (art. 5, al. 1);
 - b. classe, emballe ou étiquette incorrectement des substances ou des préparations (art. 5, al. 1), ou n’établit pas de fiche technique de sécurité ou y inscrit de fausses indications ou des indications incomplètes (art. 7);
@@ -515,11 +515,11 @@ Est passible de l’emprisonnement ou de l’amende jusqu’à 200 000 francs, l
 - e. enfreint des dispositions relatives aux substances et préparations (art. 19, al. 2, let. a à c, e et g);
 - f. contrevient à des mesures ordonnées en application de la clause de sauvegarde (art. 41).
 
-<sup>2</sup> La peine est l’emprisonnement pour cinq ans au plus ou une amende de 500 000 francs au plus si les délits visés à l’al. 1 ont mis des personnes gravement en danger.
+<sup>2</sup> ...[^10]
 
 <sup>3</sup>
 
-Est passible de l’emprisonnement ou de l’amende, celui qui intentionnellement:
+Est passible d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:[^11]
 
 - a. met sur le marché des substances ou des préparations dangereuses sans informer l’acquéreur, conformément aux dispositions y relatives, de leurs propriétés et des mesures de précaution et de protection à prendre ou sans lui remettre la fiche technique de sécurité (art. 7);
 - b. enfreint son devoir de diligence lors de l’utilisation de substances ou de préparations dangereuses et met ainsi sciemment en danger la vie ou la santé d’autres personnes (art. 8, 21, 23 et 25, al. 1);
@@ -531,15 +531,15 @@ Est passible de l’emprisonnement ou de l’amende, celui qui intentionnellemen
 - h. enfreint l’obligation de garder le secret (art. 30, al. 4, 43 et 44);
 - i. contrevient à des mesures ordonnées en application de la clause de sauvegarde (art. 41).
 
-<sup>4</sup> La peine est l’emprisonnement pour cinq ans au plus ou une amende de 100 000 francs au plus si les délits visés à l’al. 3 ont mis des personnes gravement en danger.
+<sup>4</sup> L’auteur est passible d’une peine privative de liberté de dix ans au plus ou d’une peine pécuniaire s’il met des personnes gravement en danger en commettant une des infractions prévues à l’al. 1 ou 3.[^12]
 
-<sup>5</sup> Si l’auteur a agi par négligence, la peine est l’emprisonnement pour un an au plus ou une amende de 100 000 francs au plus pour les délits visés à l’al. 1, ou l’emprisonnement pour six mois au plus ou l’amende pour les délits visés à l’al. 3.
+<sup>5</sup> Il est puni d’une peine pécuniaire s’il agit par négligence.[^13]
 
 ###### Art. 50 Contraventions
 
 <sup>1</sup>
 
-Est passible des arrêts ou d’une amende de 20 000 francs au plus, celui qui intentionnellement:
+Est passible d’une amende de 20 000 francs au plus quiconque, intentionnellement:[^14]
 
 - a. enfreint les dispositions relatives au contrôle autonome (art. 5);
 - b. enfreint son devoir de diligence lors de l’utilisation de substances ou de préparations (art. 8, 21, 23 et 25, al. 1);
@@ -553,17 +553,20 @@ Est passible des arrêts ou d’une amende de 20 000 francs au plus, celui qui i
 
 <sup>2</sup> Si l’auteur agit par négligence, la peine est l’amende.
 
-<sup>3</sup> S’agissant d’un acte qui n’est pas punissable en vertu de l’al. 1 ou de l’art. 49, le Conseil fédéral peut réprimer les infractions aux dispositions d’exécution par les arrêts ou une amende de 20 000 francs au plus si l’auteur agit intentionnellement et par l’amende s’il agit par négligence.
+<sup>3</sup>
+
+S’agissant d’un acte qui n’est pas punissable en vertu de l’al. 1 ou de l’art. 49, le Conseil fédéral peut réprimer les infractions aux dispositions d’exécution:
+
+- a. par une amende de 20 000 francs au plus si l’auteur agit intentionnellement;
+- b. par une amende si l’auteur agit par négligence.[^15]
 
 <sup>4</sup> La tentative et la complicité sont punissables.
 
-<sup>5</sup> Dans les cas de très peu de gravité, l’autorité peut renoncer à engager une poursuite pénale et à infliger une peine.
-
-<sup>6</sup> La contravention se prescrit par deux ans, la peine pour une contravention, par cinq ans.
+<sup>5</sup> et <sup>6</sup> ...[^16]
 
 ###### Art. 51 Infractions commises dans les entreprises
 
-Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^9] s’appliquent aux infractions à la présente loi.
+Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^17] s’appliquent aux infractions à la présente loi.
 
 ###### Art. 52 Poursuite et dénonciation
 
@@ -579,7 +582,7 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 ###### Art. 54 Dispositions transitoires
 
-<sup>1</sup> Les données collectées par le centre de documentation selon l’ancien droit (art. 18 de la loi du 21 mars 1969 sur les toxiques[^10]), notamment celles de la liste des toxiques (art. 4 de la loi sur les toxiques) peuvent être reprises dans le registre des produits (art. 27) et utilisées pour autant qu’elles soient nécessaires à l’exécution de la présente loi.
+<sup>1</sup> Les données collectées par le centre de documentation selon l’ancien droit (art. 18 de la loi du 21 mars 1969 sur les toxiques[^18]), notamment celles de la liste des toxiques (art. 4 de la loi sur les toxiques) peuvent être reprises dans le registre des produits (art. 27) et utilisées pour autant qu’elles soient nécessaires à l’exécution de la présente loi.
 
 <sup>2</sup> A compter de l’entrée en vigueur de la présente loi, le fabricant peut continuer à mettre sur le marché intérieur, pendant une année, des substances et des préparations emballées et étiquetées selon l’ancien droit et à les livrer à l’utilisateur final pendant deux ans. L’élaboration des fiches techniques de sécurité de ces substances et préparations et leur remise sont régies par l’ancien droit.
 
@@ -595,9 +598,9 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> août 2005[^11]
+Date de l’entrée en vigueur: 1<sup>er</sup> août 2005[^19]
 
-Art. 19, al. 2, let. a et d, 34, al. 1, let. e, 38, 49, al. 3, let. e, annexe ch. II 2 (art. 39, al. 1<sup>bis</sup>, de la loi sur la protection de l’environnement): 1<sup>er</sup> janvier 2005[^12]
+Art. 19, al. 2, let. a et d, 34, al. 1, let. e, 38, 49, al. 3, let. e, annexe ch. II 2 (art. 39, al. 1<sup>bis</sup>, de la loi sur la protection de l’environnement): 1<sup>er</sup> janvier 2005[^20]
 
 Annexe
 
@@ -605,25 +608,33 @@ Annexe
 
 I
 
-La loi du 21 mars 1969 sur les toxiques[^13] est abrogée.
+La loi du 21 mars 1969 sur les toxiques[^21] est abrogée.
 
 II
 
 Les textes législatifs suivants sont modifiés comme suit:
 
-…[^14]
+…[^22]
 
 [^1]: RS 101
 [^2]: FF 2000 623
 [^3]: RS 822.11
 [^4]: RS 832.20
-[^5]: Nouvelle teneur selon le ch. 30 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF2013 3265).
+[^5]: Nouvelle teneur selon l’annexe ch. 30 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF2013 3265).
 [^6]: RS 946.51
-[^7]: Abrogé par le ch. 90 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^8]: A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l'art. 333 al. 2 à 6 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459).
-[^9]: RS 313.0
-[^10]: [RO 1972 435, 1977 2249 ch. I 541, 1982 1676 annexe ch. 10, 1984 1122 art. 66 ch. 4, 1985 660 ch. I 41, 1991 362 ch. II 403, 1997 1155 annexe ch. 4, 1998 3033 annexe ch. 7. RO 2004 4763 annexe ch. I]
-[^11]: O du 18 mai 2005 (RO 2005 2293).
-[^12]: ACF du 10 nov. 2004.
-[^13]: [RO 1972 435, 1977 2249 ch. I 541, 1982 1676 annexe ch. 10, 1984 1122 art. 66 ch. 4, 1985 660 ch. I 41, 1991 362 ch. II 403, 1997 1155 annexe ch. 4, 1998 3033 annexe ch. 7]
-[^14]: Les mod. peuvent être consultées au RO 2004 4763.
+[^7]: Abrogé par l’annexe ch. 90 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^8]: Nouvelle teneur selon le ch. I 31 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^9]: Nouvelle teneur selon le ch. I 31 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^10]: Abrogé par le ch. I 31 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^11]: Nouvelle teneur selon le ch. I 31 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^12]: Nouvelle teneur selon le ch. I 31 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^13]: Nouvelle teneur selon le ch. I 31 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^14]: Nouvelle teneur selon le ch. I 31 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^15]: Nouvelle teneur selon le ch. I 31 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^16]: Abrogés par le ch. I 31 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^17]: RS 313.0
+[^18]: [RO 1972 435, 1977 2249 ch. I 541, 1982 1676 annexe ch. 10, 1984 1122 art. 66 ch. 4, 1985 660 ch. I 41, 1991 362 ch. II 403, 1997 1155 annexe ch. 4, 1998 3033 annexe ch. 7. RO 2004 4763 annexe ch. I]
+[^19]: O du 18 mai 2005 (RO 2005 2293).
+[^20]: ACF du 10 nov. 2004.
+[^21]: [RO 1972 435, 1977 2249 ch. I 541, 1982 1676 annexe ch. 10, 1984 1122 art. 66 ch. 4, 1985 660 ch. I 41, 1991 362 ch. II 403, 1997 1155 annexe ch. 4, 1998 3033 annexe ch. 7]
+[^22]: Les mod. peuvent être consultées au RO 2004 4763.

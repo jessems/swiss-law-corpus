@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/724"
 title: "Federal Act of 15 December 2000 on Protection against Dangerous Substances and Preparations (Chemicals Act, ChemA)"
 short: "ChemA"
 lang: "en"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/724/20170101/en/xml/fedlex-data-admin-ch-eli-cc-2004-724-20170101-en-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/724/20230701/en/xml/fedlex-data-admin-ch-eli-cc-2004-724-20230701-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on Protection against Dangerous Substances and Preparations
 
 (Chemicals Act, ChemA)
 
-of 15 December 2000 (Status as of 1 January 2017)
+of 15 December 2000 (Status as of 1 July 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -500,11 +500,11 @@ The Federal Council shall set the Fees to be levied for enforcement by the feder
 
 # Chapter 7 Criminal Provisions[^8]
 
-###### Art. 49 Misdemeanours
+###### Art. 49 Felonies and misdemeanours
 
 <sup>1</sup>
 
-A penalty of imprisonment or a fine of up to 200,000 Swiss francs shall be imposed on manufacturers who wilfully:
+Manufacturers who wilfully:
 
 - a. place substances or preparations on the market for a use that poses an immediate threat to life or health, if they are aware or should be aware of this fact (Art. 5 para. 1);
 - b. fail to correctly classify, package or label substances or preparations (Art. 5 para. 1), fail to produce a safety data sheet, or include inaccurate or incomplete information in such a sheet (Art. 7);
@@ -515,13 +515,15 @@ A penalty of imprisonment or a fine of up to 200,000 Swiss francs shall be impos
   - 3. without authorisation having been granted (Art. 6 and Art. 13 para. 1);
 - d. withhold information on substances or preparations from, or give false information to, the authorities responsible (Art. 9 para. 3, Art. 10 para. 4, Art. 11 para. 2, Art. 15 para. 2, Art. 16 para. 1, Art. 17, Art. 30 para. 3 and Art. 42 para. 2);
 - e. infringe regulations concerning substances (Art. 19 para. 2 let. a–c, e and g);
-- f. contravene measures ordered pursuant to the safeguard clause (Art. 41).
+- f. contravene measures ordered pursuant to the safeguard clause (Art. 41)
 
-<sup>2</sup> The penalty shall be imprisonment of up to five years or a fine of up to 500,000 Swiss francs if human life is severely endangered as a result of the offences specified in paragraph 1.
+shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^9]
+
+<sup>2</sup> …[^10]
 
 <sup>3</sup>
 
-A penalty of imprisonment or a fine shall be imposed on anyone who wilfully:
+Any person who wilfully:
 
 - a. places dangerous substances or preparations on the market without duly informing the purchaser about the properties thereof or the appropriate precautions and protective measures, or without supplying the purchaser with a safety data sheet (Art. 7);
 - b. breaches the duty of care in the handling of dangerous substances and thereby knowingly endangers human life or health (Art. 8, Art. 21, Art. 23 and Art. 25 para. 1);
@@ -531,17 +533,18 @@ A penalty of imprisonment or a fine shall be imposed on anyone who wilfully:
 - f. handles substances or preparations without due authorisation (Art. 24 para. 1);
 - g. supplies dangerous substances or preparations to unauthorised parties (Art. 19 para. 2 let. a and Art. 24 para. 1);
 - h. breaches the duty of secrecy (Art. 30 para. 4, Art. 43 and Art. 44);
-- i. contravenes measures ordered pursuant to the safeguard clause (Art. 41).
+- i. contravenes measures ordered pursuant to the safeguard clause (Art. 41),
+- [tab] shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^11]
 
-<sup>4</sup> The penalty shall be imprisonment of up to five years or a fine of up to 100,000 Swiss francs if human life is severely endangered as a result of the offences specified in paragraph 3.
+<sup>4</sup> If human life is severely endangered as a result of the offences specified in paragraph 3, the penalty shall be a custodial sentence not exceeding ten years or a monetary penalty.[^12]
 
-<sup>5</sup> In cases of negligence, the penalty shall be imprisonment of up to one year or a fine of up to 100,000 Swiss francs for offences specified in Paragraph 1 and imprisonment of up to six months or a fine for offences specified in Paragraph 3.
+<sup>5</sup> Any person who commits the foregoing offence through negligence shall be liable to a monetary penalty.[^13]
 
 ###### Art. 50 Contraventions
 
 <sup>1</sup>
 
-A penalty of detention or a fine of up to 20,000 Swiss francs shall be imposed to any person who wilfully:
+Any person who wilfully:
 
 - a. infringes the provisions concerning self-regulation (Art. 5);
 - b. breaches the duty of care in the handling of substances or preparations (Art. 8, Art. 21, Art. 23 and Art. 25 para. 1);
@@ -551,21 +554,26 @@ A penalty of detention or a fine of up to 20,000 Swiss francs shall be imposed t
 - f. refuses to accept the return of dangerous substances or preparations (Art. 22 para. 1);
 - g. breaches the duty to provide information to the cantonal enforcement authorities (Art. 25 para. 2);
 - h. breaches the duty to provide information or misinforms the enforcement authorities (Art. 42 para. 2);
-- i. contravenes an injunction issued with specific reference to the sanctions of the present article.
+- i. contravenes an injunction issued with specific reference to the sanctions of the present article,
+
+shall be liable to a fine not exceeding 20,000 Swiss francs.[^14]
 
 <sup>2</sup> In cases of negligence, the penalty shall be a fine.
 
-<sup>3</sup> In cases where infringements of implementing regulations do not constitute an offence under paragraph 1 or Article 49, the Federal Council may impose sanctions of detention or a fine of up to 20,000 Swiss francs for wilful acts, or a fine in cases of negligence.
+<sup>3</sup>
 
-<sup>4</sup> Attempt and aiding and abetting are also offences.
+For an infringement of implementing regulations that does not constitute an offence under paragraph 1 or Article 49, the Federal Council may impose:
 
-<sup>5</sup> In particularly minor cases, prosecution and penalties may be waived.
+- a. a fine of up to 20,000 Swiss francs for wilful acts, or
+- b. a fine in cases of negligence.[^15]
 
-<sup>6</sup> The right to prosecute contraventions prescribes after two years, and penalties for contraventions after five years.
+<sup>4</sup> Attempts and aiding and abetting are also offences.
+
+<sup>5</sup> and <sup>6</sup> …[^16]
 
 ###### Art. 51 Offences in commercial establishments
 
-Articles 6 and 7 of the Federal Act of 22 March 1974[^9] on Administrative Criminal Law apply to offences under this Act.
+Articles 6 and 7 of the Federal Act of 22 March 1974[^17] on Administrative Criminal Law apply to offences under this Act.
 
 ###### Art. 52 Criminal prosecution and complaints
 
@@ -581,7 +589,7 @@ The repeal and amendment of existing legislation is regulated in the Annex.
 
 ###### Art. 54 Transitional provisions
 
-<sup>1</sup> Data collected under existing legislation by the Toxicology Documentation Office (Art. 18 of the Toxic Substances Act of 21 March 1969[^10]), in particular that included in the list of toxic substances (Art. 4 of the Toxic Substances Act), may be included in the product register (Art. 27) and continue to be used, in so far as it is relevant to the enforcement of this Act.
+<sup>1</sup> Data collected under existing legislation by the Toxicology Documentation Office (Art. 18 of the Toxic Substances Act of 21 March 1969[^18]), in particular that included in the list of toxic substances (Art. 4 of the Toxic Substances Act), may be included in the product register (Art. 27) and continue to be used, in so far as it is relevant to the enforcement of this Act.
 
 <sup>2</sup> After the commencement of this Act, substances and preparations that are packaged and labelled in accordance with existing legislation may still be placed on the domestic market by the manufacturer for one year and may be supplied to final users for two years. For these substances and preparations, the preparation and supply of safety data sheets shall be governed by existing law.
 
@@ -597,7 +605,7 @@ The repeal and amendment of existing legislation is regulated in the Annex.
 
 <sup>2</sup> The Federal Council shall set the commencement date.
 
-Commencement date: 1 August 2005[^11]<br>Art. 19 para. 2 let. a and d, 34 para. 1 let. e, 38, 49 para. 3 let. e and Annex No II 2 <br>(Art. 39 para. 1<sup>bis</sup>of the Environmental Protection Act): 1 January 2005[^12]
+Commencement date: 1 August 2005[^19]<br>Art. 19 para. 2 let. a and d, 34 para. 1 let. e, 38, 49 para. 3 let. e and Annex No II 2 <br>(Art. 39 para. 1<sup>bis</sup>of the Environmental Protection Act): 1 January 2005[^20]
 
 Annex
 
@@ -605,13 +613,13 @@ Annex
 
 I
 
-The Toxic Substances Act of 21 March 1969[^13] is repealed.
+The Toxic Substances Act of 21 March 1969[^21] is repealed.
 
 II
 
 The Federal Acts listed below are amended as follows:
 
-...[^14]
+...[^22]
 
 [^1]: SR 101
 [^2]: BBl 2000 687
@@ -621,9 +629,17 @@ The Federal Acts listed below are amended as follows:
 [^6]: SR 946.51
 [^7]: Repealed by Annex No 90 of the Federal Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2004 4202).
 [^8]: From 1 Jan. 2007, the penalties and prescriptive periods below must be interpreted or recalculated in application of Art. 333 para. 2–6 of the Criminal Code (SR 311.0) in the version of the Federal Act of 13 Dec. 2002 (AS 2006 3459).
-[^9]: SR 313.0
-[^10]: [AS 1972 430, 1977 2249 No I 541, 1982 1676 Annex No 10, 1984 1122 Art. 66 No 4, 1985 660 No I 41, 1991 362 No II 403, 1997 1155 Annex No 4, 1998 3033 Annex No 7]
-[^11]: O of 18 May 2005 (AS 2005 2293).
-[^12]: FCD of 10 Nov. 2004.
-[^13]: [AS 1972 430, 1977 2249 No I 541, 1982 1676 Annex No 10, 1984 1122 Art. 66 No 4, 1985 660 No I 41, 1991 362 No II 403, 1997 1155 Annex No 4,1998 3033 Annex No 7]
-[^14]: The amendments may be consulted under AS 2004 4763..
+[^9]: Amended by No I 31 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^10]: Repealed by No I 31 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^11]: Amended by No I 31 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^12]: Amended by No I 31 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^13]: Amended by No I 31 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^14]: Amended by No I 31 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^15]: Amended by No I 31 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^16]: Repealed by No I 31 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^17]: SR 313.0
+[^18]: [AS 1972 430, 1977 2249 No I 541; 1982 1676 Annex No 10; 1984 1122 Art. 66 No 4; 1985 660 No I 41; 1991 362 No II 403; 1997 1155 Annex No 4; 1998 3033 Annex No 7]
+[^19]: O of 18 May 2005 (AS 2005 2293).
+[^20]: FCD of 10 Nov. 2004.
+[^21]: [AS 1972 430, 1977 2249 No I 541, 1982 1676 Annex No 10, 1984 1122 Art. 66 No 4, 1985 660 No I 41, 1991 362 No II 403, 1997 1155 Annex No 4,1998 3033 Annex No 7]
+[^22]: The amendments may be consulted under AS 2004 4763.
