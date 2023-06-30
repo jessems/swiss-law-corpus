@@ -4,8 +4,8 @@ sr: "143.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/96"
 title: "Ordonnance du DFJP du 16 février 2010 sur les documents d'identité des ressortissants suisses"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/96/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-96-20190101-fr-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/96/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2010-96-20230701-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DFJP<br>sur les documents d’identité des ressortissants suisses
 
-du 16 février 2010 (Etat le 1<sup>er</sup> janvier 2019)
+du 16 février 2010 (État le 1<sup>er</sup> juillet 2023)
 
 Le Département fédéral de justice et police (DFJP),
 
@@ -37,9 +37,9 @@ arrête:
 
 ###### Art. 3 Présentation
 
-<sup>1</sup> Le passeport ordinaire et le passeport provisoire sont émis sous forme de livret[^4].
+<sup>1</sup> Le passeport ordinaire et le passeport provisoire sont émis sous forme de livret selon le format ID-3[^4].[^5]
 
-<sup>2</sup> La carte d’identité est émise au format d’une carte de crédit[^5].
+<sup>2</sup> La carte d’identité est émise sous forme de carte de crédit selon le format ID-1[^6].[^7]
 
 ## Section 2 Contenu
 
@@ -47,19 +47,19 @@ arrête:
 
 <sup>1</sup> Le nom officiel est inscrit conformément à celui figurant dans Infostar, dans le registre du contrôle des habitants, sur l’acte d’origine, dans le registre des familles ou dans le système d’information relatif aux documents d’identité (ISA).
 
-<sup>2</sup> Pour l’établissement d’un passeport ou pour une demande simultanée de passeport et de carte d’identité (offre combinée), le nom ne peut pas comporter plus de 45 caractères, espaces inclus. Pour l’établissement d’une carte d’identité, il ne peut pas comporter plus de 45 caractères, espaces inclus.
+<sup>2</sup> Pour l’établissement d’un passeport ou d’une carte d’identité, le nom ne peut pas comporter plus de 50 caractères, espaces incluses.[^8]
 
 <sup>3</sup> Si le nom le plus usité ne peut pas figurer, pour des raisons de place, dans la zone disponible pour le nom, il peut être placé comme dernier nom dans l’espace disponible, avec l’accord du requérant. Les noms doivent figurer en entier et dans l’ordre correct à la rubrique des compléments officiels du passeport.
 
-<sup>4</sup> …[^6]
+<sup>4</sup> …[^9]
 
-###### Art. 4a[^7] Nom d’alliance
+###### Art. 4a[^10] Nom d’alliance
 
 <sup>1</sup> Le nom d’alliance au sens de la présente ordonnance exprime le lien unissant deux personnes mariées ou deux partenaires enregistrés. Si le requérant en fait la demande, il peut être inscrit soit en tant que nom dans le passeport ou sur la carte d’identité, soit comme complément officiel dans le passeport.
 
 <sup>2</sup>
 
-La première partie du nom d’alliance est le nom officiel actuel du requérant. A ce nom, séparé par un trait d’union, peut être ajouté:
+La première partie du nom d’alliance est le nom officiel actuel du requérant. À ce nom, séparé par un trait d’union, peut être ajouté:
 
 - a. en cas de nom commun: le dernier nom officiel ou le nom de célibataire porté avant le mariage ou le partenariat enregistré par l’époux ou le partenaire ne donnant pas son nom au nouveau nom;
 - b. en cas de nom différent: le nom officiel ou le nom de célibataire de l’époux ou du partenaire.
@@ -70,7 +70,7 @@ La première partie du nom d’alliance est le nom officiel actuel du requérant
 
 <sup>1</sup> Le prénom est inscrit dans l’ordre figurant dans Infostar, dans le registre du contrôle des habitants, sur l’acte d’origine, dans le registre des familles ou dans ISA. Le prénom usuel n’est pas mentionné.
 
-<sup>2</sup> Pour l’établissement d’un passeport, le prénom ne peut pas comporter plus de 45 caractères, espaces inclus. Pour l’établissement d’une carte d’identité ou pour une offre combinée, il ne peut pas comporter plus de 30 caractères, espaces inclus.
+<sup>2</sup> Pour l’établissement d’un passeport ou d’une carte d’identité, le prénom ne peut pas comporter plus de 50 caractères, espaces incluses.[^11]
 
 <sup>3</sup> Si le prénom usuel ne peut pas figurer, pour des raisons de place, dans la zone disponible pour le prénom, il peut être placé comme dernier prénom dans l’espace disponible, avec l’accord du requérant. Les prénoms doivent figurer en entier et dans l’ordre correct à la rubrique des compléments officiels du passeport. Sur demande du requérant, le prénom usuel peut être inscrit à la rubrique des compléments officiels du passeport.
 
@@ -80,7 +80,7 @@ La première partie du nom d’alliance est le nom officiel actuel du requérant
 
 <sup>1</sup> La date de naissance doit figurer dans l’ordre jour-mois-année, avec 8 chiffres et des points de séparation (JJ.MM.AAAA).
 
-<sup>2</sup> Si Infostar n’indique que l’année de naissance, alors le jour exact et le mois de naissance peuvent être repris de documents officiels existants. S’il n’existe pas de documents officiels mentionnant le jour exact et le mois de naissance, il est possible d’inscrire le 01.01.[^8]
+<sup>2</sup> Si Infostar n’indique que l’année de naissance, alors le jour exact et le mois de naissance peuvent être repris de documents officiels existants. S’il n’existe pas de documents officiels mentionnant le jour exact et le mois de naissance, il est possible d’inscrire le 01.01.[^12]
 
 ###### Art. 7 Sexe
 
@@ -114,11 +114,11 @@ L’orthographe du lieu d’origine est conforme à la liste officielle des comm
 
 ###### Art. 12 Photographie
 
-<sup>1</sup> Si l’autorité d’établissement accepte que le requérant apporte une photographie, elle doit être enregistrée dans un répertoire séparé sur une clé USB non cryptée et non protégée (système de fichiers FAT 32). Les autorités d’établissement n’ont pas à répondre d’une éventuelle perte des données enregistrées sur la clé USB.
+<sup>1</sup> L’autorité d’établissement peut accepter que le requérant apporte une photographie numérique. Si le requérant souhaite recourir à cette possibilité, il doit le faire savoir lorsqu’il demande l’établissement d’un document d’identité. Dans ce cas, l’autorité d’établissement lui envoie par courriel un lien via lequel la photographie numérique peut être téléchargée dans le système de documents d’identité.[^13]
 
-<sup>2</sup> La photographie doit comporter les caractéristiques suivantes: image en niveaux de gris (8 bits par pixel) en format JPEG[^9], avec une compression de haute qualité (taille du fichier: env. 700 kB) de format baseline (standard). Elle ne peut pas être retouchée.
+<sup>2</sup> La photographie doit comporter les caractéristiques suivantes: image couleur (8 bits par pixel) en format JPEG, avec une compression de haute qualité (taille du fichier: env. 700 kB) de format baseline (standard). Elle ne peut pas être retouchée.[^14]
 
-<sup>3</sup> A l’exception des exigences relatives au format, les prescriptions prévues par le tableau des photos-types selon l’art. 13 doivent être respectées.
+<sup>3</sup> À l’exception des exigences relatives au format, les prescriptions prévues par le tableau des photos-types selon l’art. 13 doivent être respectées.
 
 <sup>4</sup>
 
@@ -126,7 +126,7 @@ Le format doit répondre aux exigences suivantes:
 
 - a. les dimensions de la photographie doivent être les suivantes: 1980 × 1440 pixels (hauteur × largeur);
 - b. l’espace entre les yeux (entre les deux pupilles) doit représenter entre 15 et 20 % de la largeur de la photographie;
-- c.[^10] Les yeux doivent figurer dans une zone se situant entre 50 et 60 % de la hauteur de la photographie à compter du bord inférieur de celle-ci.
+- c.[^15] Les yeux doivent figurer dans une zone se situant entre 50 et 60 % de la hauteur de la photographie à compter du bord inférieur de celle-ci.
 
 <sup>5</sup> La photographie apportée par le requérant est vérifiée à l’aide d’une photographie prise sur place et est adaptée dans le système. Il n’existe aucun droit à l’utilisation de cette photographie si elle ne répond pas à toutes les exigences requises.
 
@@ -134,7 +134,7 @@ Le format doit répondre aux exigences suivantes:
 
 ###### Art. 13 Tableau des photos-types
 
-Conformément à l’art. 5 de la loi du 18 juin 2004 sur les publications officielles[^11], le tableau des photos-types n’est pas publié dans le Recueil officiel du droit fédéral. Il est accessible sous forme électronique[^12] et peut être consulté gratuitement auprès des autorités d’établissement.
+Conformément à l’art. 5 de la loi du 18 juin 2004 sur les publications officielles[^16], le tableau des photos-types n’est pas publié dans le Recueil officiel du droit fédéral. Il est accessible sous forme électronique[^17] et peut être consulté gratuitement auprès des autorités d’établissement.
 
 ###### Art. 14 Empreintes digitales
 
@@ -146,7 +146,7 @@ Lorsqu’il est impossible de prendre les empreintes digitales d’une main, il 
 
 <sup>2</sup> L’âge du requérant au moment où il se présente en personne pour déposer sa demande est déterminante pour le calcul de la durée de validité. La limitation de la durée de validité au sens des art. 5, al. 3, et 13, al. 4, OLDI est réservée.
 
-###### Art. 16 Numéro du document d’identité
+###### Art. 16[^18] Numéro du document d’identité
 
 Le centre chargé de produire les documents d’identité attribue un numéro différent à chaque document d’identité. Le numéro des passeports est, de surcroît, généré au hasard.
 
@@ -166,7 +166,7 @@ Le centre chargé de produire les documents d’identité attribue un numéro di
 
 <sup>2</sup> Si la mère ou le père n’a pas de nom ou de prénom, s’il y a des incertitudes quant à leur nom ou prénom ou si soit le nom, soit le prénom, soit les deux, sont inconnus, trois astérisques (***) sont inscrits dans le champ correspondant.
 
-###### Art. 19[^13] Tutelle ou curatelle de portée générale
+###### Art. 19[^19] Tutelle ou curatelle de portée générale
 
 Si le requérant est sous tutelle ou sous curatelle de portée générale, les données suivantes sont également saisies:
 
@@ -184,7 +184,7 @@ Les documents suivants notamment peuvent être requis lors de la demande et sais
 - – un document de l’office d’état civil
 - – une preuve du représentant légal;
 - – la décision concernant l’octroi de l’autorité parentale;
-- – les motifs des compléments officiels conformément aux art. 2, al. 4, de la loi du 22 juin 2001 sur les documents d’identité (LDI)[^14] et 14, al. 5, OLDI;
+- – les motifs des compléments officiels conformément aux art. 2, al. 4, de la loi du 22 juin 2001 sur les documents d’identité (LDI)[^20] et 14, al. 5, OLDI;
 - – les documents d’identité échus ou valables qui doivent être mis hors d’usage;
 - – les motifs à l’origine de la remise d’un passeport en échange, conformément à l’art. 20 OLDI;
 - – les documents établis en relation avec la perte des documents d’identité selon l’art. 25.
@@ -193,7 +193,7 @@ Les documents suivants notamment peuvent être requis lors de la demande et sais
 
 ###### Art. 21 Inscriptions dans ISA des personnes pour lesquelles aucun document d’identité n’a encore été établi conformément à la LDI
 
-Lorsqu’il y a traitement de données conformément aux art. 13 LDI[^15] et 29 OLDI, les noms, prénoms, date de naissance, lieu de naissance, lieu d’origine et sexe sont saisis dans ISA, ainsi que les noms des parents.
+Lorsqu’il y a traitement de données conformément aux art. 13 LDI[^21] et 29 OLDI, les noms, prénoms, date de naissance, lieu de naissance, lieu d’origine et sexe sont saisis dans ISA, ainsi que les noms des parents.
 
 # Chapitre 3 Demande, établissement et perte
 
@@ -215,7 +215,7 @@ Pour la saisie des données de la demande, seuls les caractères prévus dans le
 
 ###### Art. 24 Rectification de données dans ISA conformément à l’art. 35, al. 1, OLDI
 
-A l’exception de la rubrique des compléments officiels dans le passeport, l’autorité d’établissement compétente ne peut rectifier que les données qui ne figurent pas directement dans le document d’identité ou qui ne sont pas enregistrées sur la puce. Dans tous les autres cas, un nouveau document d’identité doit être demandé, avec correction correspondante dans ISA.
+À l’exception de la rubrique des compléments officiels dans le passeport, l’autorité d’établissement compétente ne peut rectifier que les données qui ne figurent pas directement dans le document d’identité ou qui ne sont pas enregistrées sur la puce. Dans tous les autres cas, un nouveau document d’identité doit être demandé, avec correction correspondante dans ISA.
 
 ###### Art. 25 Perte du document d’identité
 
@@ -224,7 +224,7 @@ A l’exception de la rubrique des compléments officiels dans le passeport, l�
 En cas de pertes réitérées du document d’identité conformément à l’art. 5, al. 3, OLDI, l’autorité d’établissement compétente demande au requérant:
 
 - a. une déclaration de perte établie par la police;
-- b. un compte rendu écrit détaillé de toutes les pertes; et
+- b. un compte rendu écrit détaillé de toutes les pertes, et
 - c. une confirmation attestant que ce compte rendu est conforme en tous points à la vérité.
 
 <sup>2</sup> Si un abus en matière de documents d’identité ne peut être exclu, l’autorité d’établissement compétente déclare le cas à l’Office fédéral de la police (office) et joint à sa déclaration un rapport sur les circonstances et sur les mesures ordonnées.
@@ -243,9 +243,9 @@ En cas de pertes réitérées du document d’identité conformément à l’art
 
 <sup>2</sup> De façon générale, la délivrance d’un passeport s’effectue contre restitution de l’autre passeport. Dans des cas exceptionnels, un passeport peut, en vue de l’obtention d’un visa, être remis en échange à l’employeur du titulaire, pour autant qu’il soit digne de confiance, ou à une autre personne digne de confiance. Dès que le passeport remis en échange n’est plus nécessaire, il doit être déposé auprès de l’autorité d’établissement compétente sans requête préalable de celle-ci.
 
-###### Art. 28 Etablissement de documents d’identité en cas de mariage
+###### Art. 28 Établissement de documents d’identité en cas de mariage
 
-<sup>1</sup> Les futurs époux peuvent demander un document d’identité contenant les nouvelles données personnelles valables dès le mariage au plus tôt 60 jours ouvrables avant la date prévue du mariage. Le document d’identité peut être remis au requérant par l’officier d’état-civil lors de la cérémonie de mariage. A l’étranger, le document d’identité est remis par la représentation diplomatique ou consulaire après le mariage.
+<sup>1</sup> Les futurs époux peuvent demander un document d’identité contenant les nouvelles données personnelles valables dès le mariage au plus tôt 60 jours ouvrables avant la date prévue du mariage. Le document d’identité peut être remis au requérant par l’officier d’état-civil lors de la cérémonie de mariage. À l’étranger, le document d’identité est remis par la représentation diplomatique ou consulaire après le mariage.
 
 <sup>2</sup> Si le nouveau document d’identité est nécessaire pour l’obtention d’un visa, il peut être remis au plus tôt 30 jours ouvrables avant le mariage contre restitution de l’ancien document d’identité. Si l’ancien document d’identité est encore nécessaire durant cette période, le nouveau document d’identité peut être remis contre engagement écrit de restitution. Si le titulaire reçoit ce nouveau document d’identité en retour avant le mariage, il doit le déposer auprès d’une autorité jusqu’au mariage.
 
@@ -283,17 +283,17 @@ Si une personne dépose à plusieurs reprises des demandes de passeport provisoi
 
 <sup>1</sup> La durée de validité est limitée au strict minimum.
 
-<sup>2</sup> Le champ d’application se limite au retour direct en Suisse. Le laissez-passer doit être rédigé dans au moins une des langues nationales suisses et dans une langue comprise dans l’Etat où se trouve l’autorité d’établissement.
+<sup>2</sup> Le champ d’application se limite au retour direct en Suisse. Le laissez-passer doit être rédigé dans au moins une des langues nationales suisses et dans une langue comprise dans l’État où se trouve l’autorité d’établissement.
 
-# Chapitre 6 Demande de carte d’identité auprès de la commune de domicile[^16]
+# Chapitre 6 Demande de carte d’identité auprès de la commune de domicile[^22]
 
 ###### Art. 34 Applicabilité par analogie
 
 Sous réserve des dispositions du présent chapitre, les dispositions des chapitres précédents sont applicables par analogie.
 
-###### Art. 35[^17]
+###### Art. 35[^23]
 
-###### Art. 35a[^18] Exigences concernant le matériel informatique et le logiciel
+###### Art. 35a[^24] Exigences concernant le matériel informatique et le logiciel
 
 <sup>1</sup>
 
@@ -310,20 +310,20 @@ Le logiciel utilisé par la commune de domicile doit répondre aux exigences min
 - a. système d’exploitation: Windows 7 ou versions suivantes;
 - b. terminal server: Citrix Xenapp 6.5 avec Windows 2008 R2 ou versions suivantes;
 - c. antivirus à jour;
-- d. version JAVA à jour;
+- d.[^25] …
 - e. architecture entière de 32 bits ou de 64 bits.
 
 ###### Art. 36 Date de dépôt de la demande
 
-<sup>1</sup> La date à laquelle le requérant s’est présenté en personne auprès de l’autorité est considérée comme étant la date de la demande et sert de base pour le calcul de la durée de validité au sens de l’art. 5, al. 1, OLDI.[^19]
+<sup>1</sup> La date à laquelle le requérant s’est présenté en personne auprès de l’autorité est considérée comme étant la date de la demande et sert de base pour le calcul de la durée de validité au sens de l’art. 5, al. 1, OLDI.[^26]
 
-<sup>2</sup> …[^20]
+<sup>2</sup> …[^27]
 
 ###### Art. 37 Photographie
 
 Le tableau des photos-types (art. 13) détermine les exigences auxquelles la photographie doit satisfaire.
 
-###### Art. 38 et 39[^21]
+###### Art. 38 et 39[^28]
 
 # Chapitre 7 Entrée en vigueur
 
@@ -339,7 +339,7 @@ Annexe
 
 | 0 |  | 32 | Space | 64 | @ | 96 | ` | 128 | € | 160 |  | 192 | À | 224 | à |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 |  | 33 | ! | 65 | A | 97 | a | 129 |  | 161 | ¡ | 193 | Á | 225 | á |
+| 1 |  | 33 | ! | 65 | A | 97 | a | 129 |  | 161 | ¡ | 193 | Á | 225 | á |
 | 2 |  | 34 | " | 66 | B | 98 | b | 130 | ‚ | 162 | ¢ | 194 | Â | 226 | â |
 | 3 |  | 35 | # | 67 | C | 99 | c | 131 | ƒ | 163 | £ | 195 | Ã | 227 | ã |
 | 4 |  | 36 | $ | 68 | D | 100 | d | 132 | „ | 164 | ¤ | 196 | Ä | 228 | ä |
@@ -351,10 +351,10 @@ Annexe
 | 10 |  | 42 | * | 74 | J | 106 | j | 138 | Š | 170 | ª | 202 | Ê | 234 | ê |
 | 11 |  | 43 | + | 75 | K | 107 | k | 139 | ‹ | 171 | « | 203 | Ë | 235 | ë |
 | 12 |  | 44 | , | 76 | L | 108 | l | 140 | Œ | 172 | ¬ | 204 | Ì | 236 | ì |
-| 13 |  | 45 | - | 77 | M | 109 | m | 141 |  | 173 | ­ | 205 | Í | 237 | í |
+| 13 |  | 45 | - | 77 | M | 109 | m | 141 |  | 173 | ­ | 205 | Í | 237 | í |
 | 14 |  | 46 | . | 78 | N | 110 | n | 142 | Ž | 174 | ® | 206 | Î | 238 | î |
-| 15 |  | 47 | / | 79 | O | 111 | o | 143 |  | 175 | ¯ | 207 | Ï | 239 | ï |
-| 16 |  | 48 | 0 | 80 | P | 112 | p | 144 |  | 176 | ° | 208 | Ð | 240 | ð |
+| 15 |  | 47 | / | 79 | O | 111 | o | 143 |  | 175 | ¯ | 207 | Ï | 239 | ï |
+| 16 |  | 48 | 0 | 80 | P | 112 | p | 144 |  | 176 | ° | 208 | Ð | 240 | ð |
 | 17 |  | 49 | 1 | 81 | Q | 113 | q | 145 | ’ | 177 | ± | 209 | Ñ | 241 | ñ |
 | 18 |  | 50 | 2 | 82 | R | 114 | r | 146 | ’ | 178 | ² | 210 | Ò | 242 | ò |
 | 19 |  | 51 | 3 | 83 | S | 115 | s | 147 | “ | 179 | ³ | 211 | Ó | 243 | ó |
@@ -367,9 +367,9 @@ Annexe
 | 26 |  | 58 | : | 90 | Z | 122 | z | 154 | š | 186 | º | 218 | Ú | 250 | ú |
 | 27 |  | 59 | ; | 91 | [ | 123 | { | 155 | › | 187 | » | 219 | Û | 251 | û |
 | 28 |  | 60 | < | 92 | \ | 124 | \| | 156 | œ | 188 | ¼ | 220 | Ü | 252 | ü |
-| 29 |  | 61 | = | 93 | ] | 125 | } | 157 |  | 189 | ½ | 221 | Ý | 253 | ý |
+| 29 |  | 61 | = | 93 | ] | 125 | } | 157 |  | 189 | ½ | 221 | Ý | 253 | ý |
 | 30 | ‑ | 62 | > | 94 | ^ | 126 | ~ | 158 | ž | 190 | ¾ | 222 | Þ | 254 | þ |
-| 31 |  | 63 | ? | 95 | _ | 127 |  | 159 | Ÿ | 191 | ¿ | 223 | ß | 255 | ÿ |
+| 31 |  | 63 | ? | 95 | _ | 127 |  | 159 | Ÿ | 191 | ¿ | 223 | ß | 255 | ÿ |
 
 ## Application (pour les tableaux de phonétique uniquement)
 
@@ -386,21 +386,28 @@ Seuls les caractères surlignés en gris clair peuvent être utilisés pour les 
 [^1]: RS 143.11
 [^2]: RS 143.116
 [^3]: Abrogé par le ch. I de l’O du DFJP du 20 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 4711).
-[^4]: ISO/IEC 7810; format ID-3; OACI 9303
-[^5]: ISO/IEC 7810; format ID-1; OACI 9303
-[^6]: Abrogé par le ch. I de l’O du DFJP du 29 janv. 2014, avec effet au 1er mars 2014 (RO 2014 459).
-[^7]: Introduit par le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le 1er mars 2014 (RO 2014 459).
-[^8]: Nouvelle teneur selon le ch. I de l’O du DFJP du 20 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4711).
-[^9]: ISO/IEC IS 10918-1
-[^10]: Nouvelle teneur selon le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le 1er mars 2014 (RO 2014 459).
-[^11]: RS 170.512
-[^12]: www.passeportsuisse.ch
-[^13]: Nouvelle teneur selon le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le 1er mars 2014 (RO 2014 459).
-[^14]: RS 143.1
-[^15]: RS 143.1
-[^16]: Nouvelle teneur selon le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le 1er mars 2014 (RO 2014 459).
-[^17]: Abrogé par le ch. I de l’O du DFJP du 29 janv. 2014, avec effet au 31 déc. 2014 (RO 2014 459).
-[^18]: Introduit par le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le 1er mars 2014 (RO 2014 459).
+[^4]: ISO/IEC 7810; format ID-3; OACI 9303; la norme peut être consultée sur Internet moyennant paiement à l’adresse www.iso.org > Store > Catalogue de normes > 35 > 35.240 > 35.240.15 ou gratuitement auprès de l’Association Suisse de Normalisation, Sulzerallee 70, 8404 Winterthour.
+[^5]: Nouvelle teneur selon le ch. I de l’O du DFJP du 13 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 267).
+[^6]: ISO/IEC 7810; format ID-1; OACI 9303; la norme peut être consultée sur Internet moyennant paiement à l’adresse www.iso.org > Store > Catalogue de normes > 35 > 35.240 > 35.240.15 ou gratuitement auprès de l’Association Suisse de Normalisation, Sulzerallee 70, 8404 Winterthour.
+[^7]: Nouvelle teneur selon le ch. I de l’O du DFJP du 13 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 267).
+[^8]: Nouvelle teneur selon le ch. I de l’O du DFJP du 13 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 267).
+[^9]: Abrogé par le ch. I de l’O du DFJP du 29 janv. 2014, avec effet au 1er mars 2014 (RO 2014 459).
+[^10]: Introduit par le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le 1er mars 2014 (RO 2014 459).
+[^11]: Nouvelle teneur selon le ch. I de l’O du DFJP du 13 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 267).
+[^12]: Nouvelle teneur selon le ch. I de l’O du DFJP du 20 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4711).
+[^13]: Nouvelle teneur selon le ch. I de l’O du DFJP du 13 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 267).
+[^14]: Nouvelle teneur selon le ch. I de l’O du DFJP du 13 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 267).
+[^15]: Nouvelle teneur selon le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le 1er mars 2014 (RO 2014 459).
+[^16]: RS 170.512
+[^17]: www.passeportsuisse.ch
+[^18]: Nouvelle teneur selon le ch. I de l’O du DFJP du 13 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 267).
 [^19]: Nouvelle teneur selon le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le 1er mars 2014 (RO 2014 459).
-[^20]: Abrogé par le ch. I de l’O du DFJP du 29 janv. 2014, avec effet au 31 déc. 2014 (RO 2014 459).
-[^21]: Abrogés par le ch. I de l’O du DFJP du 29 janv. 2014, avec effet au 31 déc. 2014 (RO 2014 459).
+[^20]: RS 143.1
+[^21]: RS 143.1
+[^22]: Nouvelle teneur selon le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le 1er mars 2014 (RO 2014 459).
+[^23]: Abrogé par le ch. I de l’O du DFJP du 29 janv. 2014, avec effet au 31 déc. 2014 (RO 2014 459).
+[^24]: Introduit par le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le 1er mars 2014 (RO 2014 459).
+[^25]: Abrogée par le ch. I de l’O du DFJP du 13 mai 2023, avec effet au 1er juil. 2023 (RO 2023 267).
+[^26]: Nouvelle teneur selon le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le 1er mars 2014 (RO 2014 459).
+[^27]: Abrogé par le ch. I de l’O du DFJP du 29 janv. 2014, avec effet au 31 déc. 2014 (RO 2014 459).
+[^28]: Abrogés par le ch. I de l’O du DFJP du 29 janv. 2014, avec effet au 31 déc. 2014 (RO 2014 459).
