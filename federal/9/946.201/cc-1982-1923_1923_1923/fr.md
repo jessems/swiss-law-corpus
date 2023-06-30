@@ -4,28 +4,24 @@ sr: "946.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1923_1923_1923"
 title: "Loi fédérale du 25 juin 1982 sur les mesures économiques extérieures"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1923_1923_1923/20070501/fr/xml/fedlex-data-admin-ch-eli-cc-1982-1923_1923_1923-20070501-fr-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1923_1923_1923/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1982-1923_1923_1923-20230701-fr-xml-6.xml"
 format: "akn"
 ---
-
-[^1]¶ (Etat le 1<sup>er</sup> mai 2007)
-
-946.201<br>
 
 946.201
 
 Loi fédérale <br>sur les mesures économiques extérieures
 
-du 25 juin 1982 (Etat le 1<sup>er</sup> mai 2007)
+du 25 juin 1982 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu la compétence de la Confédération en matière de relations extérieures, <br>vu les art. 28 et 29 de la constitution[^2], <br>vu le message du Conseil fédéral du 7 décembre 1981[^3],
+vu la compétence de la Confédération en matière de relations extérieures,<br>vu les art. 54, al. 1, 101 et 133 de la Constitution[^1],[^2] <br>vu le message du Conseil fédéral du 7 décembre 1981[^3],
 
 arrête:
 
-###### Art. 1 Protection contre les effets des mesures prises à l’étranger <br>ou des conditions extraordinaires qui y règnent
+###### Art. 1 Protection contre les effets des mesures prises à l’étranger ou des conditions extraordinaires qui y règnent
 
 Si des mesures prises à l’étranger ou si des conditions extraordinaires régnant à l’étranger ont, sur le trafic des marchandises, des services ou des paiements de la Suisse avec l’étranger, des effets tels que des intérêts économiques suisses essentiels s’en trouvent affectés, le Conseil fédéral peut, aussi longtemps que les circonstances l’exigent:
 
@@ -46,11 +42,11 @@ Afin de sauvegarder des intérêts économiques suisses essentiels, le Conseil f
 
 <sup>1</sup> Le Conseil fédéral et les départements peuvent confier l’exécution de mesures fondées sur l’art. 1 et l’application d’accords sur le trafic des marchandises, des services et des paiements, à des organisations ou institutions, en particulier à celles qui appartiennent à l’économie privée.
 
-<sup>2</sup> A cet effet, ces organisations et institutions sont soumises à la surveillance et aux instructions du Conseil fédéral ou des unités administratives qu’il désigne.
+<sup>2</sup> À cet effet, ces organisations et institutions sont soumises à la surveillance et aux instructions du Conseil fédéral ou des unités administratives qu’il désigne.
 
 <sup>3</sup> Les organes et les employés de ces organisations et institutions sont soumis aux dispositions légales sur la responsabilité pénale et financière et le secret de fonction des fonctionnaires fédéraux.
 
-###### Art. 5 Emoluments
+###### Art. 5 Émoluments
 
 Le Conseil fédéral peut percevoir des émoluments aux fins de couvrir les frais d’exécution et autoriser les organisations et institutions chargées de l’exécution des mesures à effectuer cette perception. Les tarifs de ces émoluments doivent être approuvés par le Département compétent.
 
@@ -58,13 +54,13 @@ Le Conseil fédéral peut percevoir des émoluments aux fins de couvrir les frai
 
 <sup>1</sup> Le Conseil fédéral peut prévoir que le recours interjeté contre les décisions prises en vertu des prescriptions d’exécution de la présente loi sera précédé d’une procédure d’opposition.
 
-<sup>2</sup> ...[^5]
+<sup>2</sup> …[^5]
 
-<sup>3</sup> ...[^6]
+<sup>3</sup> …[^6]
 
-###### Art. 7 Dispositions pénales[^7]
+###### Art. 7 Dispositions pénales
 
-<sup>1</sup> Celui qui enfreint intentionnellement ou par négligence les prescriptions d’exécution de la présente loi sera puni d’une amende de 100 000 francs au plus. Si l’infraction est intentionnelle, le juge pourra prononcer en outre, dans les cas graves, une peine d’emprisonnement d’une année au plus.
+<sup>1</sup> Quiconque enfreint intentionnellement les prescriptions d’exécution de la présente loi est puni d’une peine pécuniaire. Si l’infraction est intentionnelle, le juge peut prononcer en outre, dans les cas graves, une peine privative de liberté d’un an au plus. L’auteur qui agit par négligence est puni d’une amende de 100 000 francs au plus.[^7]
 
 <sup>2</sup> La tentative et la complicité sont punissables. Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^8] sont applicables.
 
@@ -72,9 +68,9 @@ Le Conseil fédéral peut percevoir des émoluments aux fins de couvrir les frai
 
 <sup>4</sup> Les infractions à la loi fédérale du 1<sup>er</sup> octobre 1925 sur les douanes[^10] seront jugées uniquement selon les dispositions pénales et de procédure de cette loi, même si l’infraction constitue en même temps un acte punissable en vertu du présent article.
 
-<sup>5</sup> Les infractions aux prescriptions sur l’obtention et la preuve de l’origine des marchandises sont poursuivies selon les dispositions pénales édictées par le Conseil fédéral. Ce dernier peut prévoir une peine d’emprisonnement pour la falsification de certificats d’origine et les actes similaires.[^11]
+<sup>5</sup> Les infractions aux prescriptions sur l’obtention et la preuve de l’origine des marchandises sont poursuivies selon les dispositions pénales édictées par le Conseil fédéral.[^11] Ce dernier peut prévoir une peine privative de liberté de trois ans au plus ou une peine pécuniaire pour la falsification de certificats d’origine et les actes similaires.[^12]
 
-<sup>6</sup> La poursuite pénale fondée sur les dispositions spéciales du code pénal suisse[^12] est réservée dans tous les cas.
+<sup>6</sup> La poursuite pénale fondée sur les dispositions spéciales du code pénal suisse[^13] est réservée dans tous les cas.
 
 ###### Art. 8 Procédure pénale
 
@@ -82,7 +78,7 @@ La poursuite pénale et le jugement des infractions sont du ressort de la juridi
 
 ###### Art. 9 Audition de commissions consultatives
 
-<sup>1</sup> Le Conseil fédéral institue une Commission de la politique économique[^13]. Il l’entend sur les questions importantes de politique économique extérieure.
+<sup>1</sup> Le Conseil fédéral institue une Commission de la politique économique[^14]. Il l’entend sur les questions importantes de politique économique extérieure.
 
 <sup>2</sup> Les questions touchant aussi la coopération internationale au développement sont traitées lors de séances communes, qui réunissent la commission consultative pour la politique économique extérieure et la commission pour la coopération internationale au développement.
 
@@ -98,33 +94,34 @@ La poursuite pénale et le jugement des infractions sont du ressort de la juridi
 
 Aux rapports sur la politique économique extérieure sont joints les rapports annuels fondés sur:
 
-- a. l’art. 13, al. 1, de la loi du 9 octobre 1986 sur le tarif des douanes[^14];
-- b. l’art. 6*a* de la loi fédérale du 13 décembre 1974 sur l’importation et l’exportation de produits agricoles transformés[^15];
-- c. l’art. 4, al. 2, de l’arrêté du 9 octobre 1981 sur les préférences tarifaires[^16].[^17]
+- a. l’art. 13, al. 1, de la loi du 9 octobre 1986 sur le tarif des douanes[^15];
+- b. l’art. 6*a* de la loi fédérale du 13 décembre 1974 sur l’importation et l’exportation de produits agricoles transformés[^16];
+- c. l’art. 4, al. 2, de l’arrêté du 9 octobre 1981 sur les préférences tarifaires[^17].[^18]
 
 ###### Art. 11 Dispositions finales
 
-<sup>1</sup> Les prescriptions d’exécution de l’arrêté fédéral du 28 juin 1972 sur les mesures économiques extérieures[^18] restent en vigueur, à moins qu’elles ne soient abrogées avant l’expiration de cet arrêté.
+<sup>1</sup> Les prescriptions d’exécution de l’arrêté fédéral du 28 juin 1972 sur les mesures économiques extérieures[^19] restent en vigueur, à moins qu’elles ne soient abrogées avant l’expiration de cet arrêté.
 
 <sup>2</sup> La présente loi est soumise au référendum facultatif.
 
 <sup>3</sup> Elle entre en vigueur le 1<sup>er</sup> janvier 1983.
 
-[^1]: RO 1982 1923
-[^2]: [RS 1 3]. Aux dispositions mentionnées correspondent actuellement les art. 101 et 133 de la Constitution du 18 avril 1999 (RS 101).
+[^1]: RS 101
+[^2]: Nouvelle teneur selon le ch. I 15 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
 [^3]: FF 1982 I 65
-[^4]: Nouvelle teneur selon le ch. 20 de l'annexe à la loi du 18 mars 2005 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.0).
-[^5]: Abrogé par le ch. 141 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-[^6]: Introduit par le ch. 64 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461). Abrogé par le ch. 141 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-[^7]: A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459).
+[^4]: Nouvelle teneur selon le ch. 20 de l’annexe à la loi du 18 mars 2005 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
+[^5]: Abrogé par le ch. 141 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+[^6]: Introduit par le ch. 64 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461). Abrogé par le ch. 141 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+[^7]: Nouvelle teneur selon le ch. I 15 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
 [^8]: RS 313.0
 [^9]: Nouvelle teneur selon le ch. I 4 de la LF du 24 mars 2006 relative à la nouvelle réglementation concernant le rapport sur la politique économique extérieure, en vigueur depuis le 1er janv. 2007 (RO 2006 4097; FF 2006 1797).
 [^10]: [RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7, 1980 1793, 1992 1670 ch. III, 1994 1634 ch. I 3, 1995 1816, 1996 3371 annexe 2 ch. 2, 1997 2465 appendice ch. 13, 2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1 art. 41, 2004 4763 annexe ch. II 1, 2006 2197annexe ch. 50. RO 2007 1411 art. 131 al. 1]. Voir actuellement la loi du 18 mars 2005 (RS 631.0).
-[^11]: Nouvelle teneur selon le ch. 20 de l'annexe à la loi du 18 mars 2005 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.0).
-[^12]: RS 311.0
-[^13]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-[^14]: RS 632.10
-[^15]: RS 632.111.72
-[^16]: RS 632.91
-[^17]: Introduit par le ch. I 4 de la LF du 24 mars 2006 relative à la nouvelle réglementation concernant le rapport sur la politique économique extérieure, en vigueur depuis le 1er janv. 2007 (RO 2006 4097; FF 2006 1797).
-[^18]: [RO 1972 2474]
+[^11]: Nouvelle teneur selon le ch. 20 de l’annexe à la loi du 18 mars 2005 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
+[^12]: Nouvelle teneur de la phrase selon le ch. I 15 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
+[^13]: RS 311.0
+[^14]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^15]: RS 632.10
+[^16]: [RO 1976 927; 1995 4796; 2006 4097 ch. I 2. RO 2018 3933 art. 5]. Voir actuellement l’art. 3 de la LF du 15 déc. 2017 sur l’importation de produits agricoles transformés (RS 632.111.72).
+[^17]: RS 632.91
+[^18]: Introduit par le ch. I 4 de la LF du 24 mars 2006 relative à la nouvelle réglementation concernant le rapport sur la politique économique extérieure, en vigueur depuis le 1er janv. 2007 (RO 2006 4097; FF 2006 1797).
+[^19]: [RO 1972 2474]
