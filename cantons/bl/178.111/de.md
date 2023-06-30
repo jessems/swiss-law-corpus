@@ -3,19 +3,25 @@ jurisdiction: "BL"
 number: "178.111"
 title: "Reglement über die Anwaltsprüfung und die Erteilung des Anwaltspatentes"
 lang: "de"
-version: "2009-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/178.111/versions/26/show_as_json"
+version: "2023-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/178.111/versions/3534/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2966"
 format: "lexwork"
 ---
 
 178.111
 
-Reglement über die Anwaltsprüfung und die Erteilung des Anwaltspatentes
+Reglement über die Anwaltsprüfung und die Erteilung des Anwaltspatentes \*
 
-Vom 28.10.2002 (Stand 01.01.2009)
+(Anwaltsprüfungsreglement)
 
-Die Geschäftsleitung des Kantonsgerichts Basel-Landschaft, gestützt auf § 8 Absatz 4 des Anwaltsgesetzes vom 25. Oktober 2001[^1] (AnwG), beschliesst:
+Vom 28.10.2002 (Stand 01.07.2023)
+
+Die Geschäftsleitung der Gerichte des Kantons Basel-Landschaft,
+
+gestützt auf das Anwaltsgesetz Basel-Landschaft vom 25. Oktober 2001[^1], \*
+
+beschliesst:
 
 ###### § 1 Termine der Anwaltsprüfungen
 
@@ -27,25 +33,27 @@ Die Geschäftsleitung des Kantonsgerichts Basel-Landschaft, gestützt auf § 8 A
 
 ###### § 3 Fächer der Prüfung
 
-<sup>1</sup> Prüfungsfächer sind das eidgenössische und basellandschaftliche Privatrecht, Strafrecht, öffentliches Recht, namentlich Staats-, Verwaltungs- und Sozialversicherungsrecht, Zivil-, Straf- und öffentliches Prozessrecht, Schuldbetreibungs- und Konkursrecht sowie das für die Schweiz gültige internationale Recht (wie z.B. die EMRK, das Lugano-Übereinkommen und das Wiener Kaufrecht).
+<sup>1</sup> Prüfungsfächer sind eidgenössisches und basellandschaftliches Privatrecht, Strafrecht, öffentliches Recht, namentlich Staats-, Verwaltungs- und Sozialversicherungsrecht, Zivilprozess-, Strafprozess- und öffentliches Prozessrecht, Schuldbetreibungs- und Konkursrecht sowie das für die Schweiz gültige internationale Recht (wie z. B. die EMRK, die sektoriellen Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft und ihren Mitgliedstaaten, das WTO-Recht, das Lugano-Übereinkommen, das Haager Kindesschutzabkommen und dgl. sowie das CISG). \*
 
 ###### § 4 Organisation der Prüfung
 
-<sup>1</sup> Das Präsidium der Anwaltsprüfungskommission legt die Prüfungstermine fest und bestimmt die Prüfungsfächer sowie einerseits die prüfenden Mitglieder und andererseits die beobachtenden und protokollierenden Mitglieder der Anwaltsprüfungskommission.
+<sup>1</sup> Das Präsidium der Anwaltsprüfungskommission legt 1 Monat vor Beginn der 1. Prüfung die Prüfungstermine fest und bestimmt die Prüfungsfächer gemäss den Vorgaben von § 5 Abs. 1, 3 und 7 sowie einerseits die prüfenden Mitglieder und andererseits die beobachtenden und protokollierenden Mitglieder der Anwaltsprüfungskommission. \*
 
 ###### § 5 Ablauf der Prüfung
 
-<sup>1</sup> Die Anwaltsprüfung besteht aus einem schriftlichen und einem mündlichen Teil. Der schriftliche Teil umfasst eine Hausarbeit mit einer Prüfungsdauer von fünf Tagen sowie zwei Klausuren mit einer Prüfungsdauer von je elf Stunden. Die schriftlichen Prüfungen erfolgen in einem Abstand von je ca. drei bis fünf Wochen und beginnen in der Regel mit der Hausarbeit. \*
+<sup>1</sup> Die Anwaltsprüfung besteht aus einem schriftlichen und einem mündlichen Teil. Gesamthaft wird im Rahmen der schriftlichen Klausurprüfungen und der mündlichen Prüfungen das Privatrecht 3-mal, das Strafrecht und das öffentliche Recht je 2-mal sowie im Rahmen der Hausarbeit 1 Fach nach Wahl der Examinatorin oder des Examinators geprüft. \*
 
-<sup>2</sup> Für die Hausarbeit wird den Kandidatinnen und Kandidaten eine Aufgabe gestellt, die ein wissenschaftliches Rechtsproblem oder die Bearbeitung eines Rechtsfalles in Form von Rechtsschriften in Verbindung mit Klientenberatung oder eines behördlichen Entscheides zum Gegenstand hat.
+<sup>2</sup> Die Kandidatinnen und Kandidaten haben vor Beginn der Prüfung eine schriftliche Erklärung abzugeben, keine anderen als die erlaubten Hilfsmittel zu gebrauchen und keine fremde Hilfe bei der Lösung der Prüfungsaufgaben in Anspruch zu nehmen. Bei einer Zuwiderhandlung gilt das Anwaltsexamen als nicht bestanden. \*
 
-<sup>3</sup> Die Aufgabenstellung in den Klausuren soll praxisbezogen sein. Die Examinatorinnen und Examinatoren bezeichnen die zulässigen Hilfsmittel und übergeben den Kandidatinnen und Kandidaten das für die Ausarbeitung von Rechtsschriften nötige Prozessmaterial.
+<sup>3</sup> Der schriftliche Teil umfasst 1 Hausarbeit in den Prüfungsfächern gemäss § 3 mit einer Prüfungsdauer von 5 Tagen sowie entweder 1 Klausur im Privatrecht oder Strafrecht und 1 Klausur im öffentlichen Recht (Verwaltungsrecht oder Sozialversicherungsrecht) mit einer Prüfungsdauer von je 11 Stunden. Die schriftlichen Prüfungen erfolgen in einem Abstand von je ca. 3–5 Wochen und beginnen in der Regel mit der Hausarbeit. \*
 
-<sup>4</sup> Die Kandidatinnen und Kandidaten haben vor Beginn der Prüfung eine schriftliche Erklärung abzugeben, keine anderen als die erlaubten Hilfsmittel zu gebrauchen und keine fremde Hilfe bei der Lösung der Prüfungsaufgaben in Anspruch zu nehmen. Bei einer Zuwiderhandlung gilt das Anwaltsexamen als nicht bestanden. \*
+<sup>4</sup> Für die Hausarbeit wird den Kandidatinnen und Kandidaten eine Aufgabe gestellt, die ein wissenschaftliches Rechtsproblem oder die Bearbeitung eines Rechtsfalls in Form von Rechtsschriften in Verbindung mit Klientenberatung oder eines behördlichen Entscheids zum Gegenstand hat. \*
 
-<sup>5</sup> Der Entscheid über die Zulassung zur mündlichen Prüfung obliegt dem Präsidium der Anwaltsprüfungskommission nach Vorliegen der Noten der schriftlichen Arbeiten. Kandidatinnen und Kandidaten, welche aus der Summe aller schriftlichen Arbeiten die Durchschnittsnote vier erreichen und höchstens eine ungenügende Note aufweisen, werden zur mündlichen Prüfung zugelassen. Sind die notenmässigen Voraussetzungen für die Zulassung zur mündlichen Prüfung nicht erfüllt, wird die Zulassung zur mündlichen Prüfung verweigert und die Prüfung gilt als nicht bestanden. Ein auf Verweigerung der Zulassung zur mündlichen Prüfung lautender Entscheid wird der Kandidatin bzw. dem Kandidaten vom Präsidium der Anwaltsprüfungskommission schriftlich mitgeteilt. Wer die Prüfung nicht bestanden hat, kann gegen den Entscheid innert 10 Tagen seit der schriftlichen Mitteilung des Prüfungsergebnisses beim Kantonsgericht Abt. Verfassungs- und Verwaltungsrecht Beschwerde erheben (§ 9 Absatz 5 Anwaltsgesetz vom 25. Oktober 2001[^2]).
+<sup>5</sup> Die Aufgabenstellung in den Klausuren soll praxisbezogen sein. Die Examinatorinnen und Examinatoren bezeichnen die zulässigen Hilfsmittel und übergeben den Kandidatinnen und Kandidaten das für die Ausarbeitung von Rechtsschriften nötige Prozessmaterial. \*
 
-<sup>6</sup> Der mündliche Teil umfasst fünf mündliche Prüfungen mit einer Prüfungsdauer von je 20 Minuten bei Einzelprüfung bzw. von 30 Minuten bei paarweiser Prüfung der Kandidatinnen und Kandidaten.
+<sup>6</sup> Der Entscheid über die Zulassung zur mündlichen Prüfung obliegt dem Präsidium der Anwaltsprüfungskommission nach Vorliegen der Noten der schriftlichen Arbeiten. Kandidatinnen und Kandidaten, welche aus der Summe aller schriftlichen Arbeiten die Durchschnittsnote 4 erreichen und höchstens 1 ungenügende Note aufweisen, werden zur mündlichen Prüfung zugelassen. Sind die notenmässigen Voraussetzungen für die Zulassung zur mündlichen Prüfung nicht erfüllt, wird die Zulassung zur mündlichen Prüfung verweigert, und die Prüfung gilt als nicht bestanden. Ein auf Verweigerung der Zulassung zur mündlichen Prüfung lautender Entscheid wird der Kandidatin bzw. dem Kandidaten vom Präsidium der Anwaltsprüfungskommission schriftlich mitgeteilt. Wer die Prüfung nicht bestanden hat, kann gegen den Entscheid innert 10 Tagen seit der schriftlichen Mitteilung des Prüfungsergebnisses beim Kantonsgericht, Abteilung Verfassungs- und Verwaltungsrecht, Beschwerde erheben (§ 9 Abs. 5 Anwaltsgesetz[^2]). \*
+
+<sup>7</sup> Der mündliche Teil umfasst 5 mündliche Prüfungen, 2 oder 3 Prüfungen im Privatrecht, 1 oder 2 Prüfungen im Strafrecht und 1 Prüfung im öffentlichen Recht (Verwaltungsrecht oder Sozialversicherungsrecht), mit einer Prüfungsdauer von je 20 Minuten bei Einzelprüfung bzw. von 30 Minuten bei paarweiser Prüfung der Kandidatinnen und Kandidaten. \*
 
 ###### § 6 Beurteilung der Prüfung
 
@@ -97,16 +105,38 @@ GS 34.0673
 | 28.10.2002 | 01.01.2003 | Erlass | Erstfassung | GS 34.0673 |
 | 27.08.2007 | 01.10.2007 | § 5 Abs. 4 | geändert | GS 36.279 |
 | 24.11.2008 | 01.01.2009 | § 5 Abs. 1 | geändert | GS 36.838 |
+| 09.01.2023 | 01.07.2023 | Erlasstitel | geändert | GS 2023.015 |
+| 09.01.2023 | 01.07.2023 | Ingress | geändert | GS 2023.015 |
+| 09.01.2023 | 01.07.2023 | § 3 Abs. 1 | geändert | GS 2023.015 |
+| 09.01.2023 | 01.07.2023 | § 4 Abs. 1 | geändert | GS 2023.015 |
+| 09.01.2023 | 01.07.2023 | § 5 Abs. 1 | geändert | GS 2023.015 |
+| 09.01.2023 | 01.07.2023 | § 5 Abs. 2 | geändert | GS 2023.015 |
+| 09.01.2023 | 01.07.2023 | § 5 Abs. 3 | geändert | GS 2023.015 |
+| 09.01.2023 | 01.07.2023 | § 5 Abs. 4 | geändert | GS 2023.015 |
+| 09.01.2023 | 01.07.2023 | § 5 Abs. 5 | geändert | GS 2023.015 |
+| 09.01.2023 | 01.07.2023 | § 5 Abs. 6 | geändert | GS 2023.015 |
+| 09.01.2023 | 01.07.2023 | § 5 Abs. 7 | eingefügt | GS 2023.015 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 28.10.2002 | 01.01.2003 | Erstfassung | GS 34.0673 |
+| Erlasstitel | 09.01.2023 | 01.07.2023 | geändert | GS 2023.015 |
+| Ingress | 09.01.2023 | 01.07.2023 | geändert | GS 2023.015 |
+| § 3 Abs. 1 | 09.01.2023 | 01.07.2023 | geändert | GS 2023.015 |
+| § 4 Abs. 1 | 09.01.2023 | 01.07.2023 | geändert | GS 2023.015 |
 | § 5 Abs. 1 | 24.11.2008 | 01.01.2009 | geändert | GS 36.838 |
+| § 5 Abs. 1 | 09.01.2023 | 01.07.2023 | geändert | GS 2023.015 |
+| § 5 Abs. 2 | 09.01.2023 | 01.07.2023 | geändert | GS 2023.015 |
+| § 5 Abs. 3 | 09.01.2023 | 01.07.2023 | geändert | GS 2023.015 |
 | § 5 Abs. 4 | 27.08.2007 | 01.10.2007 | geändert | GS 36.279 |
+| § 5 Abs. 4 | 09.01.2023 | 01.07.2023 | geändert | GS 2023.015 |
+| § 5 Abs. 5 | 09.01.2023 | 01.07.2023 | geändert | GS 2023.015 |
+| § 5 Abs. 6 | 09.01.2023 | 01.07.2023 | geändert | GS 2023.015 |
+| § 5 Abs. 7 | 09.01.2023 | 01.07.2023 | eingefügt | GS 2023.015 |
 
-[^1]: GS 34.523, SGS 178
-[^2]: GS 34.523, SGS 178
+[^1]: SGS 178
+[^2]: SGS 178
 [^3]: GS 34.523, SGS 178
 [^4]: GS 32.923, SGS 178.111
