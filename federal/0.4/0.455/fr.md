@@ -4,14 +4,14 @@ sr: "0.455"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/802_802_802"
 title: "Convention du 19 septembre 1979 relative à la conservation de la vie sauvage et du milieu naturel de l'Europe (avec annexes)"
 lang: "fr"
-version: "2018-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/802_802_802/20180308/fr/xml/fedlex-data-admin-ch-eli-cc-1982-802_802_802-20180308-fr-xml-2.xml"
+version: "2023-07-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/802_802_802/20230703/fr/xml/fedlex-data-admin-ch-eli-cc-1982-802_802_802-20230703-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.455
 
-RO **1982** 802; FF **1980** III 220
+<sup></sup>RO **1982** 802; FF **1980** III 220
 
 Texte original
 
@@ -25,27 +25,27 @@ Instrument de ratification déposé par la Suisse le 12 mars 1981
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> juin 1982
 
-(Etat le 8 mars 2018)
+(État le 3 juillet 2023)
 
 *Préambule*
 
-Les Etats membres du Conseil de l’Europe et les autres signataires de la présente Convention,
+Les États membres du Conseil de l’Europe et les autres signataires de la présente Convention,
 
-considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite entre ses membres;
+considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite entre ses membres,
 
-considérant la volonté du Conseil de l’Europe de coopérer avec d’autres Etats dans le domaine de la conservation de la nature;
+considérant la volonté du Conseil de l’Europe de coopérer avec d’autres États dans le domaine de la conservation de la nature,
 
-reconnaissant que la flore et la faune sauvages constituent un patrimoine naturel d’une valeur esthétique, scientifique, culturelle, récréative, économique et intrinsèque, qu’il importe de préserver et de transmettre aux générations futures;
+reconnaissant que la flore et la faune sauvages constituent un patrimoine naturel d’une valeur esthétique, scientifique, culturelle, récréative, économique et intrinsèque, qu’il importe de préserver et de transmettre aux générations futures,
 
-reconnaissant le rôle essentiel de la flore et de la faune sauvages dans le maintien des équilibres biologiques;
+reconnaissant le rôle essentiel de la flore et de la faune sauvages dans le maintien des équilibres biologiques,
 
-constatant la raréfaction de nombreuses espèces de la flore et de la faune sauvages et la menace d’extinction qui pèse sur certaines d’entre elles;
+constatant la raréfaction de nombreuses espèces de la flore et de la faune sauvages et la menace d’extinction qui pèse sur certaines d’entre elles,
 
-conscients de ce que la conservation des habitats naturels est l’un des éléments essentiels de la protection et de la préservation de la flore et de la faune sauvages;
+conscients de ce que la conservation des habitats naturels est l’un des éléments essentiels de la protection et de la préservation de la flore et de la faune sauvages,
 
-reconnaissant que la conservation de la flore et de la faune sauvages devrait être prise en considération par les gouvernements dans leurs objectifs et programmes nationaux, et qu’une coopération internationale devrait s’instaurer pour préserver en particulier les espèces migratrices;
+reconnaissant que la conservation de la flore et de la faune sauvages devrait être prise en considération par les gouvernements dans leurs objectifs et programmes nationaux, et qu’une coopération internationale devrait s’instaurer pour préserver en particulier les espèces migratrices,
 
-conscients des nombreuses demandes d’action commune émanant des gouvernements ou des instances internationales, notamment celles exprimées par la Conférence des Nations Unies sur l’environnement, de 1972, et l’Assemblée Consultative du Conseil de l’Europe;
+conscients des nombreuses demandes d’action commune émanant des gouvernements ou des instances internationales, notamment celles exprimées par la Conférence des Nations Unies sur l’environnement, de 1972, et l’Assemblée Consultative du Conseil de l’Europe,
 
 désireux en particulier de suivre, dans le domaine de la conservation de la vie sauvage, les recommandations de la Résolution n<sup>o</sup> 2 de la deuxième Conférence ministérielle européenne sur l’environnement,
 
@@ -55,7 +55,7 @@ sont convenus de ce qui suit:
 
 ###### Art. 1
 
-<sup>1.</sup> La présente Convention a pour objet d’assurer la conservation de la flore et de la faune sauvages et de leurs habitats naturels, notamment des espèces et des habitats dont la conservation nécessite la coopération de plusieurs Etats, et de promouvoir une telle coopération.
+<sup>1.</sup> La présente Convention a pour objet d’assurer la conservation de la flore et de la faune sauvages et de leurs habitats naturels, notamment des espèces et des habitats dont la conservation nécessite la coopération de plusieurs États, et de promouvoir une telle coopération.
 
 <sup>2.</sup> Une attention particulière est accordée aux espèces, y compris les espèces migratrices, menacées d’extinction et vulnérables.
 
@@ -121,7 +121,7 @@ S’agissant de la capture ou de la mise à mort des espèces de faune sauvage �
 
 <sup>1.</sup>
 
-A condition qu’il n’existe pas une autre solution satisfaisante et que la dérogation ne nuise pas à la survie de la population concernée, chaque Partie contractante peut déroger aux dispositions des art. 4, 5, 6, 7 et à l’interdiction de l’utilisation des moyens visés à l’art. 8:
+À condition qu’il n’existe pas une autre solution satisfaisante et que la dérogation ne nuise pas à la survie de la population concernée, chaque Partie contractante peut déroger aux dispositions des art. 4, 5, 6, 7 et à l’interdiction de l’utilisation des moyens visés à l’art. 8:
 
 - – dans l’intérêt de la protection de la flore et de la faune;
 - – pour prévenir des dommages importants aux cultures, au bétail, aux forêts, aux pêcheries, aux eaux et aux autres formes de propriété;
@@ -177,16 +177,16 @@ Les Parties contractantes peuvent adopter pour la conservation de la flore et de
 
 <sup>1.</sup> Il est constitué, aux fins de la présente Convention, un Comité permanent.
 
-<sup>2.</sup> Toute Partie contractante peut se faire représenter au sein du Comité permanent par un ou plusieurs délégués. Chaque délégation dispose d’une voix. Dans les domaines relevant de ses compétences, la Communauté économique européenne exerce son droit de vote avec un nombre de voix égal au nombre de ses Etats membres qui sont Parties contractantes à la présente Convention; la Communauté économique européenne n’exerce pas son droit de vote dans les cas où les Etats membres concernés exercent le leur et réciproquement.
+<sup>2.</sup> Toute Partie contractante peut se faire représenter au sein du Comité permanent par un ou plusieurs délégués. Chaque délégation dispose d’une voix. Dans les domaines relevant de ses compétences, la Communauté économique européenne exerce son droit de vote avec un nombre de voix égal au nombre de ses États membres qui sont Parties contractantes à la présente Convention; la Communauté économique européenne n’exerce pas son droit de vote dans les cas où les États membres concernés exercent le leur et réciproquement.
 
-<sup>3.</sup> Tout Etat membre du Conseil de l’Europe qui n’est pas Partie contractante à la Convention peut se faire représenter au Comité par un observateur.
+<sup>3.</sup> Tout État membre du Conseil de l’Europe qui n’est pas Partie contractante à la Convention peut se faire représenter au Comité par un observateur.
 
-Le Comité permanent peut, à l’unanimité, inviter tout Etat non membre du Conseil de l’Europe qui n’est pas Partie contractante à la Convention à se faire représenter par un observateur à l’une de ses réunions.
+Le Comité permanent peut, à l’unanimité, inviter tout État non membre du Conseil de l’Europe qui n’est pas Partie contractante à la Convention à se faire représenter par un observateur à l’une de ses réunions.
 
 Tout organisme ou toute institution techniquement qualifié dans le domaine de la protection, de la conservation ou de la gestion de la flore et de la faune sauvages et de leurs habitats, et appartenant à l’une des catégories suivantes:
 
 - a. organismes ou institutions internationaux, soit gouvernementaux soit non gouvernementaux, ou organismes ou institutions nationaux gouvernementaux;
-- b. organismes ou institutions nationaux non gouvernementaux qui ont été agréés à cette fin par l’Etat dans lequel ils sont établis,
+- b. organismes ou institutions nationaux non gouvernementaux qui ont été agréés à cette fin par l’État dans lequel ils sont établis,
 
 peuvent informer le Secrétaire Général du Conseil de l’Europe, trois mois au moins avant la réunion du Comité, de leur intention de se faire représenter à cette réunion par des observateurs. Ils sont admis sauf si, un mois au moins avant la réunion, un tiers des Parties contractantes ont informé le Secrétaire Général qu’elles s’y opposent.
 
@@ -205,8 +205,8 @@ Le Comité permanent est chargé de suivre l’application de la présente Conve
 - – revoir de manière permanente les dispositions de la présente Convention, y compris ses annexes, et examiner les modification qui pourraient être nécessaires;
 - – faire des recommandations aux Parties contractantes sur les mesures à prendre pour la mise en oeuvre de la présente Convention;
 - – recommander les mesures appropriées pour assurer l’information du public sur les travaux entrepris dans le cadre de la présente Convention;
-- – faire des recommandations au Comité des Ministres relatives à l’invitation d’Etats non membres du Conseil de l’Europe à adhérer à la présente Convention;
-- – faire toute proposition tendant à améliorer l’efficacité de la présente Convention et portant notamment sur la conclusion, avec des Etats qui ne sont pas Parties contractantes à la Convention, d’accords propres à rendre plus efficace la conservation d’espèces ou de groupes d’espèces.
+- – faire des recommandations au Comité des Ministres relatives à l’invitation d’États non membres du Conseil de l’Europe à adhérer à la présente Convention;
+- – faire toute proposition tendant à améliorer l’efficacité de la présente Convention et portant notamment sur la conclusion, avec des États qui ne sont pas Parties contractantes à la Convention, d’accords propres à rendre plus efficace la conservation d’espèces ou de groupes d’espèces.
 
 <sup>2.</sup> Pour l’accomplissement de sa mission, le Comité permanent peut, de sa propre initiative, prévoir des réunions de groupes d’experts.
 
@@ -218,7 +218,7 @@ Après chacune de ses réunions, le Comité permanent transmet au Comité des Mi
 
 ###### Art. 16
 
-<sup>1.</sup> Tout amendement aux articles de la présente Convention, proposé par une Partie contractante ou par le Comité des Ministres, est communiqué au Secrétaire Général du Conseil de l’Europe et transmis par ses soins deux mois au moins avant la réunion du Comité permanent aux Etats membres du Conseil de l’Europe, à tout signataire, à toute Partie contractante, à tout Etat invité à signer la présente Convention conformément aux dispositions de l’art 19 et à tout Etat invité à y adhérer, conformément aux dispositions de l’art 20.
+<sup>1.</sup> Tout amendement aux articles de la présente Convention, proposé par une Partie contractante ou par le Comité des Ministres, est communiqué au Secrétaire Général du Conseil de l’Europe et transmis par ses soins deux mois au moins avant la réunion du Comité permanent aux États membres du Conseil de l’Europe, à tout signataire, à toute Partie contractante, à tout État invité à signer la présente Convention conformément aux dispositions de l’art 19 et à tout État invité à y adhérer, conformément aux dispositions de l’art 20.
 
 <sup>2.</sup>
 
@@ -233,11 +233,11 @@ Tout amendement proposé conformément aux dispositions du paragraphe précéden
 
 ###### Art. 17
 
-<sup>1.</sup> Tout amendement aux annexes à la présente Convention, proposé par une Partie contractante ou par le Comité des Ministres, est communiqué au Secrétaire Général du Conseil de l’Europe et transmis par ses soins deux mois au moins avant la réunion du Comité permanent aux Etats membres du Conseil de l’Europe, à tout signataire, à toute Partie contractante, à tout Etat invité à signer la présente Convention conformément aux dispositions de l’art. 19 et à tout Etat invité à y adhérer, conformément aux dispositions de l’art. 20.
+<sup>1.</sup> Tout amendement aux annexes à la présente Convention, proposé par une Partie contractante ou par le Comité des Ministres, est communiqué au Secrétaire Général du Conseil de l’Europe et transmis par ses soins deux mois au moins avant la réunion du Comité permanent aux États membres du Conseil de l’Europe, à tout signataire, à toute Partie contractante, à tout État invité à signer la présente Convention conformément aux dispositions de l’art. 19 et à tout État invité à y adhérer, conformément aux dispositions de l’art. 20.
 
 <sup>2.</sup> Tout amendement proposé conformément aux dispositions du paragraphe précédent est examiné par le Comité permanent qui peut l’adopter à la majorité des deux tiers des Parties contractantes. Le texte adopté est communiqué aux Parties contractantes.
 
-<sup>3.</sup> A l’expiration d’une période de trois mois après son adoption par le Comité permanent, et sauf si un tiers des Parties contractantes ont notifié des objections, tout amendement entre en vigueur à l’égard des Parties contractantes qui n’ont pas notifié d’objections.
+<sup>3.</sup> À l’expiration d’une période de trois mois après son adoption par le Comité permanent, et sauf si un tiers des Parties contractantes ont notifié des objections, tout amendement entre en vigueur à l’égard des Parties contractantes qui n’ont pas notifié d’objections.
 
 # Chapitre VIII Règlement des différends
 
@@ -247,7 +247,7 @@ Tout amendement proposé conformément aux dispositions du paragraphe précéden
 
 <sup>2.</sup> Tout différend entre Parties contractantes concernant l’interprétation ou l’application de la présente Convention qui n’a pas été réglé sur la base des dispositions du paragraphe précédent ou par voie de négociation entre les parties au différend et sauf si ces parties en conviennent autrement est, à la requête de l’une d’entre elles, soumis à l’arbitrage. Chacune des parties désigne un arbitre et les deux arbitres désignent un troisième arbitre. Si, sous réserve des dispositions du par. 3 du présent article, dans un délai de trois mois à compter de la requête d’arbitrage, l’une des parties n’a pas désigné son arbitre, le Président de la Cour européenne des Droits de l’Homme procède, à la demande de l’autre partie, à sa désignation dans un nouveau délai de trois mois. La même procédure s’applique au cas où les deux arbitres ne peuvent pas se mettre d’accord sur le choix du troisième arbitre dans un délai de trois mois à compter de la désignation des deux premiers arbitres.
 
-<sup>3.</sup> En cas de différend entre deux Parties contractantes dont l’une est un Etat membre de la Communauté économique européenne, elle-même Partie contractante, l’autre Partie contractante adresse la requête d’arbitrage à la fois à cet Etat membre et à la Communauté, qui lui notifient conjointement, dans un délai de deux mois après la réception de la requête, si l’Etat membre ou la Communauté, ou l’Etat membre et la Communauté conjointement, se constituent partie au différend. A défaut d’une telle notification dans ledit délai, l’Etat membre et la Communauté sont réputés n’être qu’une seule et même partie au différend pour l’application des dispositions régissant la constitution et la procédure du tribunal arbitral. Il en est de même lorsque l’Etat membre et la Communauté se constituent conjointement partie au différend.
+<sup>3.</sup> En cas de différend entre deux Parties contractantes dont l’une est un État membre de la Communauté économique européenne, elle-même Partie contractante, l’autre Partie contractante adresse la requête d’arbitrage à la fois à cet État membre et à la Communauté, qui lui notifient conjointement, dans un délai de deux mois après la réception de la requête, si l’État membre ou la Communauté, ou l’État membre et la Communauté conjointement, se constituent partie au différend. À défaut d’une telle notification dans ledit délai, l’État membre et la Communauté sont réputés n’être qu’une seule et même partie au différend pour l’application des dispositions régissant la constitution et la procédure du tribunal arbitral. Il en est de même lorsque l’État membre et la Communauté se constituent conjointement partie au différend.
 
 <sup>4.</sup> Le tribunal arbitral établit ses propres règles de procédure. Les décisions sont prises à la majorité. Sa sentence est définitive et obligatoire.
 
@@ -257,25 +257,25 @@ Tout amendement proposé conformément aux dispositions du paragraphe précéden
 
 ###### Art. 19
 
-<sup>1.</sup> La présente Convention est ouverte à la signature des Etats membres du Conseil de l’Europe et des Etats non membres qui ont participé à son élaboration, ainsi qu’à celle de la Communauté économique européenne.
+<sup>1.</sup> La présente Convention est ouverte à la signature des États membres du Conseil de l’Europe et des États non membres qui ont participé à son élaboration, ainsi qu’à celle de la Communauté économique européenne.
 
-Jusqu’à la date de son entrée en vigueur, elle est aussi ouverte à la signature de tout autre Etat invité à la signer par le Comité des Ministres.
+Jusqu’à la date de son entrée en vigueur, elle est aussi ouverte à la signature de tout autre État invité à la signer par le Comité des Ministres.
 
 La Convention sera soumise à ratification, acceptation ou approbation. Les instruments de ratification, d’acceptation ou d’approbation seront déposés près le Secrétaire Général du Conseil de l’Europe.
 
-<sup>2.</sup> La convention entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date à laquelle cinq Etats, dont au moins quatre Etats membres du Conseil de l’Europe, auront exprimé leur consentement à être liés par la Convention conformément aux dispositions du paragraphe précédent.
+<sup>2.</sup> La convention entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date à laquelle cinq États, dont au moins quatre États membres du Conseil de l’Europe, auront exprimé leur consentement à être liés par la Convention conformément aux dispositions du paragraphe précédent.
 
-<sup>3.</sup> Elle entrera en vigueur à l’égard de tout Etat signataire ou de la Communauté économique européenne, qui exprimeront ultérieurement leur consente ment à être liés par elle, le premier jour du mois qui suit l’expiration d’une période de trois mois après la date du dépôt de l’instrument de ratification, d’acceptation ou d’approbation.
+<sup>3.</sup> Elle entrera en vigueur à l’égard de tout État signataire ou de la Communauté économique européenne, qui exprimeront ultérieurement leur consente ment à être liés par elle, le premier jour du mois qui suit l’expiration d’une période de trois mois après la date du dépôt de l’instrument de ratification, d’acceptation ou d’approbation.
 
 ###### Art. 20
 
-<sup>1.</sup> Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du Conseil de l’Europe pourra, après consultation des Parties contractantes, inviter à adhérer à la Convention tout Etat non membre du Conseil qui, invité à la signer conformément aux dispositions de l’art. 19, ne l’aura pas encore fait, et tout autre Etat non membre.
+<sup>1.</sup> Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du Conseil de l’Europe pourra, après consultation des Parties contractantes, inviter à adhérer à la Convention tout État non membre du Conseil qui, invité à la signer conformément aux dispositions de l’art. 19, ne l’aura pas encore fait, et tout autre État non membre.
 
-<sup>2.</sup> Pour tout Etat adhèrent, la Convention entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date du dépôt de l’instrument d’adhésion près le Secrétaire Général du Conseil de l’Europe.
+<sup>2.</sup> Pour tout État adhèrent, la Convention entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date du dépôt de l’instrument d’adhésion près le Secrétaire Général du Conseil de l’Europe.
 
 ###### Art. 21
 
-<sup>1.</sup> Tout Etat peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, désigner le ou les territoires auxquels s’appliquera la présente Convention.
+<sup>1.</sup> Tout État peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, désigner le ou les territoires auxquels s’appliquera la présente Convention.
 
 <sup>2.</sup> Toute Partie contractante peut, au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, ou à tout autre moment par la suite, étendre l’application de la présente convention, par déclaration adressée au Secrétaire Général du conseil de l’Europe, à tout autre territoire désigné dans la déclaration et dont elle assure les relations internationales ou pour lequel elle est habilitée à stipuler.
 
@@ -283,7 +283,7 @@ La Convention sera soumise à ratification, acceptation ou approbation. Les inst
 
 ###### Art. 22
 
-<sup>1.</sup> Tout Etat peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, formuler une ou plusieurs réserves à l’égard de certaines espèces énumérées dans les annexes I à III et/ou, pour certaines de ces espèces qui seront indiquées dans la ou les réserves, à l’égard de certains moyens ou méthodes de chasse et d’autres formes d’exploitation mentionnés dans l’annexe IV. Des réserves de caractère général ne sont pas admises.
+<sup>1.</sup> Tout État peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, formuler une ou plusieurs réserves à l’égard de certaines espèces énumérées dans les annexes I à III et/ou, pour certaines de ces espèces qui seront indiquées dans la ou les réserves, à l’égard de certains moyens ou méthodes de chasse et d’autres formes d’exploitation mentionnés dans l’annexe IV. Des réserves de caractère général ne sont pas admises.
 
 <sup>2.</sup> Toute Partie contractante qui étend l’application de la présente Convention à un territoire désigné dans la déclaration prévue au par. 2 de l’art. 21 peut, pour le territoire concerné, formuler une ou plusieurs réserves conformément aux dispositions du paragraphe précédent.
 
@@ -299,7 +299,7 @@ La Convention sera soumise à ratification, acceptation ou approbation. Les inst
 
 ###### Art. 24
 
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil de l’Europe, à tout Etat signataire, à la Communauté économique européenne signataire de la présente Convention, et à toute Partie contractante:
+Le Secrétaire Général du Conseil de l’Europe notifiera aux États membres du Conseil de l’Europe, à tout État signataire, à la Communauté économique européenne signataire de la présente Convention, et à toute Partie contractante:
 
 - a. toute signature;
 - b. le dépôt de tout instrument de ratification, d’acceptation, d’approbation, ou d’adhésion;
@@ -314,13 +314,13 @@ Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du
 
 *En foi de quoi,* les soussignés, dûment autorisés à cet effet, ont signé la présente Convention.
 
-Fait à Berne, le 19 septembre 1979, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe, à tout Etat et à la communauté économique européenne signataires ainsi qu’à tout Etat invité à signer la présente Convention ou à y adhérer.
+Fait à Berne, le 19 septembre 1979, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des États membres du Conseil de l’Europe, à tout État et à la communauté économique européenne signataires ainsi qu’à tout État invité à signer la présente Convention ou à y adhérer.
 
 (Suivent les signatures)
 
-Champ d’application le 22 janvier 2016
+Champ d’application le 3 juillet 2023
 
-| Etats parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 13 janvier | 1999 | 1<sup>er</sup> mai | 1999 |
 | Allemagne | 13 décembre | 1984 | 1<sup>er</sup> avril | 1985 |
@@ -328,56 +328,56 @@ Champ d’application le 22 janvier 2016
 | Arménie | 14 avril | 2008 | 1<sup>er</sup> août | 2008 |
 | Autriche | 2 mai | 1983 | 1<sup>er</sup> septembre | 1983 |
 | Azerbaïdjan | 28 mars | 2000 A | 1<sup>er</sup> juillet | 2000 |
-| Bélarus<sup>*</sup> | 19 février | 2013 A | 1<sup>er</sup> juin | 2013 |
-| Belgique<sup>*</sup> | 24 août | 1990 | 1<sup>er</sup> décembre | 1990 |
+| Bélarus* | 19 février | 2013 A | 1<sup>er</sup> juin | 2013 |
+| Belgique* | 24 août | 1990 | 1<sup>er</sup> décembre | 1990 |
 | Bosnie et Herzégovine | 17 novembre | 2008 | 1<sup>er</sup> mars | 2009 |
-| Bulgarie<sup>*</sup> | 31 janvier | 1991 A | 1<sup>er</sup> mai | 1991 |
+| Bulgarie* | 31 janvier | 1991 A | 1<sup>er</sup> mai | 1991 |
 | Burkina Faso | 14 juin | 1990 A | 1<sup>er</sup> octobre | 1990 |
-| Chypre<sup>*</sup> | 16 mai | 1988 | 1<sup>er</sup> septembre | 1988 |
-| Croatie<sup>*</sup> | 3 juillet | 2000 | 1<sup>er</sup> novembre | 2000 |
-| Danemark<sup>* **</sup> | 8 septembre | 1982 | 1<sup>er</sup> janvier | 1983 |
-| Espagne<sup>*</sup> | 27 mai | 1986 | 1<sup>er</sup> septembre | 1986 |
+| Chypre* | 16 mai | 1988 | 1<sup>er</sup> septembre | 1988 |
+| Croatie* | 3 juillet | 2000 | 1<sup>er</sup> novembre | 2000 |
+| Danemark* ** | 8 septembre | 1982 | 1<sup>er</sup> janvier | 1983 |
+| Espagne* | 27 mai | 1986 | 1<sup>er</sup> septembre | 1986 |
 | Estonie | 3 août | 1992 A | 1<sup>er</sup> décembre | 1992 |
-| Finlande<sup>*</sup> <sup>**</sup> | 9 décembre | 1985 | 1<sup>er</sup> avril | 1986 |
-| France<sup>* **</sup> | 26 avril | 1990 | 1<sup>er</sup> août | 1990 |
+| Finlande* ** | 9 décembre | 1985 | 1<sup>er</sup> avril | 1986 |
+| France* ** | 26 avril | 1990 | 1<sup>er</sup> août | 1990 |
 | Géorgie* | 19 novembre | 2009 | 1<sup>er</sup> mars | 2010 |
-| Grèce<sup>**</sup> | 13 juin | 1983 | 1<sup>er</sup> octobre | 1983 |
-| Hongrie<sup>*</sup> | 16 novembre | 1989 A | 1<sup>er</sup> mars | 1990 |
+| Grèce** | 13 juin | 1983 | 1<sup>er</sup> octobre | 1983 |
+| Hongrie* | 16 novembre | 1989 A | 1<sup>er</sup> mars | 1990 |
 | Irlande | 23 avril | 1982 | 1<sup>er</sup> août | 1982 |
-| Islande<sup>* **</sup> | 17 juin | 1993 | 1<sup>er</sup> octobre | 1993 |
+| Islande* ** | 17 juin | 1993 | 1<sup>er</sup> octobre | 1993 |
 | Italie | 11 février | 1982 | 1<sup>er</sup> juin | 1982 |
-| Lettonie<sup>*</sup> | 23 janvier | 1997 | 1<sup>er</sup> mai | 1997 |
+| Lettonie* | 23 janvier | 1997 | 1<sup>er</sup> mai | 1997 |
 | Liechtenstein | 30 octobre | 1980 | 1<sup>er</sup> juin | 1982 |
-| Lituanie<sup>*</sup> | 5 septembre | 1996 | 1<sup>er</sup> janvier | 1997 |
+| Lituanie* | 5 septembre | 1996 | 1<sup>er</sup> janvier | 1997 |
 | Luxembourg | 23 mars | 1982 | 1<sup>er</sup> juillet | 1982 |
-| Macédoine<sup>*</sup> | 17 décembre | 1998 | 1<sup>er</sup> avril | 1999 |
-| Malte<sup>*</sup> <sup>**</sup> | 26 novembre | 1993 | 1<sup>er</sup> mars | 1994 |
+| Macédoine du Nord* | 17 décembre | 1998 | 1<sup>er</sup> avril | 1999 |
+| Malte* ** | 26 novembre | 1993 | 1<sup>er</sup> mars | 1994 |
 | Maroc | 25 avril | 2001 A | 1<sup>er</sup> août | 2001 |
 | Moldova | 24 mai | 1994 A | 1<sup>er</sup> septembre | 1994 |
 | Monaco | 7 février | 1994 A | 1<sup>er</sup> juin | 1994 |
 | Monténégro | 1<sup>er</sup> octobre | 2009 | 1<sup>er</sup> février | 2010 |
-| Norvège<sup>* **</sup> | 27 mai | 1986 | 1<sup>er</sup> septembre | 1986 |
-| Pays-Bas<sup>*</sup> | 28 octobre | 1980 | 1<sup>er</sup> juin | 1982 |
-| Pologne<sup>*</sup> | 13 septembre | 1995 | 1<sup>er</sup> janvier | 1996 |
+| Norvège* ** | 27 mai | 1986 | 1<sup>er</sup> septembre | 1986 |
+| Pays-Bas* | 28 octobre | 1980 | 1<sup>er</sup> juin | 1982 |
+| Pologne* | 13 septembre | 1995 | 1<sup>er</sup> janvier | 1996 |
 | Portugal | 3 février | 1982 | 1<sup>er</sup> juin | 1982 |
-| République tchèque<sup>*</sup> | 25 février | 1998 | 1<sup>er</sup> juin | 1998 |
+| République tchèque* | 25 février | 1998 | 1<sup>er</sup> juin | 1998 |
 | Roumanie | 18 mai | 1993 A | 1<sup>er</sup> septembre | 1993 |
-| Royaume-Uni<sup>*</sup> <sup>**</sup> | 28 mai | 1982 | 1<sup>er</sup> septembre | 1982 |
+| Royaume-Uni* ** | 28 mai | 1982 | 1<sup>er</sup> septembre | 1982 |
 | [tab] Akrotiri et Dhekelia* | 24 octobre | 2001 | 24 octobre | 2001 |
-| [tab] Ile de Man | 24 août | 1992 | 24 août | 1992 |
+| Gibraltar | 18 décembre | 2020 | 18 décembre | 2020 |
+| [tab] Île de Man | 24 août | 1992 | 24 août | 1992 |
 | [tab] Jersey | 25 octobre | 2002 | 25 octobre | 2002 |
 | Sénégal | 13 avril | 1987 A | 1<sup>er</sup> août | 1987 |
 | Serbie | 9 janvier | 2008 | 1<sup>er</sup> mai | 2008 |
-| Slovaquie<sup>*</sup> | 23 septembre | 1996 | 1<sup>er</sup> janvier | 1997 |
-| Slovénie<sup>*</sup> | 29 septembre | 1999 | 1<sup>er</sup> janvier | 2000 |
+| Slovaquie* | 23 septembre | 1996 | 1<sup>er</sup> janvier | 1997 |
+| Slovénie* | 29 septembre | 1999 | 1<sup>er</sup> janvier | 2000 |
 | Suède | 14 juin | 1983 | 1<sup>er</sup> octobre | 1983 |
 | Suisse | 12 mars | 1981 | 1<sup>er</sup> juin | 1982 |
-| Tunisie<sup>*</sup> | 12 janvier | 1996 A | 1<sup>er</sup> mai | 1996 |
-| Turquie<sup>*</sup> <sup>**</sup> | 2 mai | 1984 | 1<sup>er</sup> septembre | 1984 |
-| Ukraine<sup>*</sup> | 5 janvier | 1999 | 1<sup>er</sup> mai | 1999 |
+| Tunisie* | 12 janvier | 1996 A | 1<sup>er</sup> mai | 1996 |
+| Turquie* ** | 2 mai | 1984 | 1<sup>er</sup> septembre | 1984 |
+| Ukraine* | 5 janvier | 1999 | 1<sup>er</sup> mai | 1999 |
 | [tab]Union européenne | 7 mai | 1982 | 1<sup>er</sup> septembre | 1982 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 Annexe I
 
@@ -396,7 +396,7 @@ Annexe I
 - [tab] *Cystoseira amentacea* (inclus var. *stricta*et var. *spicata*) (Méd.)
 - [tab] *Cystoseira mediterranea* (Méd.)
 - [tab] *Cystoseira sedoides* (Méd.)
-- [tab] *Cystoseira**spinosa* (inclus C. *adriatica*) (Méd.)
+- [tab] *Cystoseira spinosa* (inclus C. *adriatica*) (Méd.)
 - [tab] *Cystoseira zosteroides* (Méd.)
 - [tab] *Laminaria rodriguezii* (Méd.)
 - [tab] *Laminaria ochroleuca* (Méd.)
@@ -441,11 +441,11 @@ Annexe I
 - [tab] *Marsilea batardae* Launert
 - [tab] *Marsilea quadrifolia* L.
 - [tab] *Marsilea strigosa* Willd.
-- [tab] *Pilularia**minuta* Durieu ex Braun
+- [tab] *Pilularia minuta* Durieu ex Braun
 
 ### Ophioglossaceae
 
-- [tab] *Botrychium**matricariifolium* A. Braun ex Koch
+- [tab] *Botrychium matricariifolium* A. Braun ex Koch
 - [tab] *Botrychium multifidum* (S. G. Gmelin) Rupr.
 - [tab] *Botrychium simplex* Hitchc.
 - [tab] *Ophioglossum polyphyllum* A. Braun
@@ -468,7 +468,7 @@ Annexe I
 
 ### Alismataceae
 
-- [tab] *Alisma**wahlenbergii* (O. R. Holmb.) Juz.
+- [tab] *Alisma wahlenbergii* (O. R. Holmb.) Juz.
 - [tab] *Caldesia parnassifolia* (L.) Parl.
 - [tab] *Luronium natans* (L.) Raf.
 
@@ -502,8 +502,8 @@ Annexe I
 ### Boraginaceae
 
 - [tab] *Alkanna pinardii* Boiss.
-- [tab] *Anchusa**crispa* Viv. (inclu. A. litoreae Moris)
-- [tab] *Lithodora**nitida* (H. Ern) R. Fernandes
+- [tab] *Anchusa crispa* Viv. (inclu. A. litoreae Moris)
+- [tab] *Lithodora nitida* (H. Ern) R. Fernandes
 - [tab] *Myosotis praecox* Hulphers
 - [tab] *Myosotis rehsteineri* Wartm.
 - [tab] *Omphalodes kuzinskyana* Willk.
@@ -519,7 +519,7 @@ Annexe I
 ### Campanulaceae
 
 - [tab] *Asyneuma giganteum* (Boiss.) Bornm.
-- [tab] *Campanula**abietina* Griseb. et Schenk.
+- [tab] *Campanula abietina* Griseb. et Schenk.
 - [tab] *Campanula damboldtiana* Davis
 - [tab] *Campanula gelida* Kovanda
 - [tab] *Campanula lanata* Friv.
@@ -550,18 +550,18 @@ Annexe I
 - [tab] *Moehringia jankae* Griseb. ex Janka
 - [tab] *Moehringia tommasinii* Marches.
 - [tab] *Petrocoptis grandiflora* Rothm.
-- [tab] *Petrocoptis**montsicciana* O. Bolos Rivas Mart.
+- [tab] *Petrocoptis montsicciana* O. Bolos Rivas Mart.
 - [tab] *Petrocoptis pseudoviscosa* Fernandez Casas
-- [tab] *Saponaria**halophila* Hedge & Hub.-Mor.
-- [tab] *Silene**cretacea* Fisch. ex Spreng.
+- [tab] *Saponaria halophila* Hedge & Hub.-Mor.
+- [tab] *Silene cretacea* Fisch. ex Spreng.
 - [tab] *Silene furcata Raf. subsp. angustiflora (Rupr.) Walters*
-- [tab] *Silene**haussknechtii* Heldr. ex Hausskn.
+- [tab] *Silene haussknechtii* Heldr. ex Hausskn.
 - [tab] *Silene hifacensis Rouy ex Willk.*
 - [tab] *Silene holzmannii* Heldr. ex Boiss.
 - [tab] *Silene mariana* Pau
 - [tab] *Silene orphanidis* Boiss.
-- [tab] *Silene**pompeiopolitana* Gay ex. Boiss.
-- [tab] *Silene**rothmaleri* Pinto da Silva
+- [tab] *Silene pompeiopolitana* Gay ex. Boiss.
+- [tab] *Silene rothmaleri* Pinto da Silva
 - [tab] *Silene salsuginea* Hub.-Mor.
 - [tab] *Silene sangaria* Coode & Cullen
 - [tab] *Silene velutina* Pourret ex Loisel.
@@ -569,7 +569,7 @@ Annexe I
 ### Chenopodiaceae
 
 - [tab] *Beta adanensis* Pamuk. apud Aellen
-- [tab] *Beta**trojana* Pamuk. apud Aellen
+- [tab] *Beta trojana* Pamuk. apud Aellen
 - [tab] *Cremnophyton lanfrancoi*Brullo et Pavone
 - [tab] *Kalidiopsis wagenitzii* Aellen
 - [tab] *Kochia saxicola* Guss.
@@ -580,20 +580,20 @@ Annexe I
 
 ### Cistaceae
 
-- [tab] *Helianthemum**alypoides* Losa & Rivas Goday
+- [tab] *Helianthemum alypoides* Losa & Rivas Goday
 - [tab] *Helianthemum arcticum* (Grosser) Janch.
 - [tab] *Helianthemum caput-felis* Boiss.
-- [tab] *Tuberaria**major* (Willk.) Pinto da Silva & Roseira
+- [tab] *Tuberaria major* (Willk.) Pinto da Silva & Roseira
 
 ### Compositae
 
 - [tab] *Achillea glaberrima* Klok.
 - [tab] *Achillea thracica* Velen.
 - [tab] *Anacyclus latealatus* Hub.-Mor.
-- [tab] *Andryala**levitomentosa* (E. I. Nayardy) P. D. Sell
-- [tab] *Anthemis**glaberrima* (Rech. f.) Greuter
+- [tab] *Andryala levitomentosa* (E. I. Nayardy) P. D. Sell
+- [tab] *Anthemis glaberrima* (Rech. f.) Greuter
 - [tab] *Anthemis halophila* Boiss. & Bal.
-- [tab] *Anthemis**trotzkiana* Claus ex Bunge.
+- [tab] *Anthemis trotzkiana* Claus ex Bunge.
 - [tab] *Artemisia granatensis* Boiss.
 - [tab] *Artemisia insipida* Vill.
 - [tab] *Artemisia laciniata* Willd.
@@ -601,14 +601,14 @@ Annexe I
 - [tab] *Aster pyrenaeus* Desf. ex. DC. France
 - [tab] *Aster sibiricus* L.
 - [tab] *Carduus myriacanthus* Salzm. ex DC.
-- [tab] *Carlina**diae* (Rech. f.) Meusel & Kastener
+- [tab] *Carlina diae* (Rech. f.) Meusel & Kastener
 - [tab] *Carlina onopordifolia* Besser
 - [tab] *Centaurea alba* L. subsp. *heldreichii* (Halacsy) Dostal (*Centaurea heldreichii* Halacsy)
 - [tab] *Centaurea alba* L. subsp. *princeps*(Boiss. & Heldr.) Gugler (*Centaurea princeps* Boiss. & Heldr.)
 - [tab] *Centaurea akamatis*Th. Georgiades & G. Chatzikiriakou
 - [tab] *Centaurea attica* Nyman subsp. *megarensis* (Halacsy & Hayek) Dostal (*Centaurea megarensis* Halacsy & Hayek)
-- [tab] *Centaurea balea**rica* J. D. Rodriguez
-- [tab] *Centaurea**borjae* Valdes-Berm. & Rivas Goday
+- [tab] *Centaurea balearica* J. D. Rodriguez
+- [tab] *Centaurea borjae* Valdes-Berm. & Rivas Goday
 - [tab] *Centaurea citricolor* Font Quer
 - [tab] *Centaurea corymbosa* Pourret
 - [tab] *Centaurea dubjanskyi* Iljin.
@@ -622,16 +622,16 @@ Annexe I
 - [tab] *Centaurea peucedanifolia* Boiss. & Orph.
 - [tab] *Centaurea pineticola* Iljin.
 - [tab] *Centaurea pinnata* Pau
-- [tab] *Centaurea**pontica* Prodan & E. I. Nayardy
+- [tab] *Centaurea pontica* Prodan & E. I. Nayardy
 - [tab] *Centaurea pseudoleucolepis* Kleop
-- [tab] *Centaurea**pulvinata* (G. Blanca) G. Blanca
+- [tab] *Centaurea pulvinata* (G. Blanca) G. Blanca
 - [tab] *Centaurea tchihatcheffii* Fich. & Mey.
 - [tab] *Crepis crocifolia* Boiss. & Heldr.
-- [tab] *Crepis**granatensis* (Willk.) G. Blanca & M. Cueto
+- [tab] *Crepis granatensis* (Willk.) G. Blanca & M. Cueto
 - [tab] *Crepis purpurea* Willd. Bieb.
 - [tab] *Dendranthema zawadskyi* (Herb.) Tzvel.
 - [tab] *Erigeron frigidus* Boiss. ex DC.
-- [tab] *Helichrysum**melitense*(Pignatti) Brulo, Lanfranco, Pavone et Ronsisvalle
+- [tab] *Helichrysum melitense*(Pignatti) Brulo, Lanfranco, Pavone et Ronsisvalle
 - [tab] *Helichrysum sibthorpii* Rouy
 - [tab] *Hymenostemma pseudanthemis* (Kunze) Willd.
 - [tab] *Hyoseris frutescens*Brullo et Pavone
@@ -641,11 +641,11 @@ Annexe I
 - [tab] *Lamyropsis microcephala* (Moris) Dittrich & Greuter
 - [tab] *Leontodon boryi* Boiss. ex DC.
 - [tab] *Leontodon microcephalus* (Boiss. ex DC.) Boiss.
-- [tab] *Leontodon**siculus* (Guss.) Finch & Sell
+- [tab] *Leontodon siculus* (Guss.) Finch & Sell
 - [tab] *Ligularia sibirica* (L.) Cass.
 - [tab] *Palaeocyanus crassifolius*(Bertoloni) Dostál
 - [tab] *Picris willkommii* (Schultz Bip.) Nyman
-- [tab] *Santolina**elegans* Boiss. ex DC.
+- [tab] *Santolina elegans* Boiss. ex DC.
 - [tab] *Senecio elodes* Boiss. ex DC.
 - [tab] *Senecio nevadensis* Boiss. & Reuter
 - [tab] *Serratula tanaitica* P. Smirn.
@@ -663,7 +663,7 @@ Annexe I
 - [tab] *Alyssum borzaeanum* E. I. Nayardy
 - [tab] *Alyssum pyrenaicum* Lapeyr. (*Ptilotrichum pyrenaicum* [Lapeyr.] Boiss.)
 - [tab] *Arabis kennedyae* Meikle
-- [tab] *Armoracia**macrocarpa* (Waldst. & Kit.) Kit. ex Baumg.
+- [tab] *Armoracia macrocarpa* (Waldst. & Kit.) Kit. ex Baumg.
 - [tab] *Aurinia uechtritziana* (Bornm.) Cullen et T. R. Dudley
 - [tab] *Biscutella neustriaca* Bonnet
 - [tab] *Boleum asperum* (Pers.) Desvaux
@@ -672,11 +672,11 @@ Annexe I
 - [tab] *Brassica insularis* Moris
 - [tab] *Brassica macrocarpa* Guss.
 - [tab] *Brassica sylvestris* (I.) Mill. subsp. *taurica* Tzvel.
-- [tab] *Braya**purpurasceus* (R. Br.) Bunge
+- [tab] *Braya purpurasceus* (R. Br.) Bunge
 - [tab] *Cochlearia polonica* Frohlich
 - [tab] *Coincya rupestris* Rouy (*Hutera rupestris* P. Porta)
 - [tab] *Coronopus navasii Pau*
-- [tab] *Crambe**koktebelica* (Junge) N. Busch.
+- [tab] *Crambe koktebelica* (Junge) N. Busch.
 - [tab] *Crambe litwinonowii* K. Gross.
 - [tab] *Diplotaxis ibicensis* (Pau) Gomez-Campo
 - [tab] *Diplotaxis siettiana* Maire
@@ -689,7 +689,7 @@ Annexe I
 - [tab] *Lepidium turczaninowii* Lipsky.
 - [tab] *Murbeckiella sousae* Rothm.
 - [tab] *Schivereckia podolica* (Besser) Andrz.
-- [tab] *Sisymbrium**cavanillesianum* Valdes & Castroviejo (*S. matritense*P. W. Ball & Heywood)
+- [tab] *Sisymbrium cavanillesianum* Valdes & Castroviejo (*S. matritense*P. W. Ball & Heywood)
 - [tab] *Sisymbrium confertum* Stev.
 - [tab] *Sisymbrium supinum* L.
 - [tab] *Thlaspi cariense* A. Carlström
@@ -725,14 +725,14 @@ Annexe I
 
 - [tab] *Centaurium rigualii* Esteve Chueca
 - [tab] *Centaurium somedanum* Lainz
-- [tab] *Gentiana**liguistica* R. de Vilm. Chopinet
-- [tab] *Gentianella**anglica* (Pugsley) E. F. Warburg
+- [tab] *Gentiana liguistica* R. de Vilm. Chopinet
+- [tab] *Gentianella anglica* (Pugsley) E. F. Warburg
 
 ### Geraniaceae
 
 - [tab] *Erodium astragaloides* Boiss. & Reuter
 - [tab] *Erodium chrysanthum* L’Herit. ex DC.
-- [tab] *Erodium**paularense* Fernandez-Gonzalez & Izco
+- [tab] *Erodium paularense* Fernandez-Gonzalez & Izco
 - [tab] *Erodium rupicola* Boiss.
 
 ### Gesneriaceae
@@ -752,12 +752,12 @@ Annexe I
 - [tab] *Coleanthus subtilis* (Tratt.) Seidl
 - [tab] *Eremopoa mardinensis* R. Mill
 - [tab] *Gaudinia hispanica* Stace & Tutin
-- [tab] *Micropyropsis**tuberosa* Romero-Zarco Cabezudo
+- [tab] *Micropyropsis tuberosa* Romero-Zarco Cabezudo
 - [tab] *Poa granitica* Br.-Bl.
-- [tab] *Poa**riphaea* (Ascherson et Graebner) Fritsch
+- [tab] *Poa riphaea* (Ascherson et Graebner) Fritsch
 - [tab] *Puccinellia pungens* (Pau) Paunero
 - [tab] *Stipa austroitalica* Martinovsky
-- [tab] *Stipa**bavarica* Martinovsky & H. Scholz
+- [tab] *Stipa bavarica* Martinovsky & H. Scholz
 - [tab] *Stipa danubialis* Dihoru & Roman
 - [tab] *Stipa styriaca* Martinovsky
 - [tab] *Stipa syreistschikowii* P. Smirn.
@@ -769,12 +769,12 @@ Annexe I
 
 ### Hypericaceae
 
-- [tab] *Hypericum**aciferum* (Greuter) N. K. B. Robson
-- [tab] *Hypericum**salsugineum* Robson & Hub.-Mor.
+- [tab] *Hypericum aciferum* (Greuter) N. K. B. Robson
+- [tab] *Hypericum salsugineum* Robson & Hub.-Mor.
 
 ### Iridaceae
 
-- [tab] *Crocus**abantensis* T. Baytop & Mathew
+- [tab] *Crocus abantensis* T. Baytop & Mathew
 - [tab] *Crocus cyprius* Boiss. & Kotschy
 - [tab] *Crocus etruscus* Parl.
 - [tab] *Crocus hartmannianus* Holmboe
@@ -786,10 +786,10 @@ Annexe I
 
 - [tab] *Dracocephalum austriacum* L.
 - [tab] *Dracocephalum ruyschiana* L.
-- [tab] *Micromeria**taygetea* P. H. Davis
+- [tab] *Micromeria taygetea* P. H. Davis
 - [tab] *Nepeta dirphya* (Boiss.) Heldr. ex Halacsy
-- [tab] *Nepeta**sphaciotica* P. H. Davis
-- [tab] *Origanum**cordifolium* (Auch. & Montbr.) Vogel (*Amaracus cordifolium*Montr. & Auch.)
+- [tab] *Nepeta sphaciotica* P. H. Davis
+- [tab] *Origanum cordifolium* (Auch. & Montbr.) Vogel (*Amaracus cordifolium*Montr. & Auch.)
 - [tab] *Origanum dictamnus* L.
 - [tab] *Origanum scabrum* Boiss. & Heldr.
 - [tab] *Phlomis brevibracteata* Turrill
@@ -797,13 +797,13 @@ Annexe I
 - [tab] *Rosmarinus tomentosus* Hub.-Mor. & Maire
 - [tab] *Salvia crassifolia* Sibth. & Smith
 - [tab] *Sideritis cypria* Post
-- [tab] *Sideritis**incana* L. subsp. *glauca* (Cav.) Malagarriga
+- [tab] *Sideritis incana* L. subsp. *glauca* (Cav.) Malagarriga
 - [tab] *Sideritis javalambrensis* Pau
-- [tab] *Sideritis**serrata* Cav. ex Lag.
+- [tab] *Sideritis serrata* Cav. ex Lag.
 - [tab] *Teucrium charidemi* Sandwith
 - [tab] *Teucrium lamiifolium* D’Urv.
 - [tab] *Teucrium lepicephalum* Pau
-- [tab] *Teucrium**turredanum* Losa & Rivas Goday
+- [tab] *Teucrium turredanum* Losa & Rivas Goday
 - [tab] *Thymus aznavourii* Velen.
 - [tab] *Thymus camphoratus* Hoffmanns. & Link
 - [tab] *Thymus carnosus* Boiss.
@@ -831,18 +831,18 @@ Annexe I
 - [tab] *Genista holopetala* (Fleischm. ex Koch) Baldacci
 - [tab] *Genista tetragona* Bess.
 - [tab] *Glycyrrhiza iconica* Hub.-Mor.
-- [tab] *Hedysarum**razoumovianum* Fisch. et Helm.
+- [tab] *Hedysarum razoumovianum* Fisch. et Helm.
 - [tab] *Ononis maweana* Ball
 - [tab] *Oxytropis deflexa* (Pallas) DC. subsp. *norvegica*Nordh.
 - [tab] *Sphaerophysa kotschyana* Boiss.
-- [tab] *Thermopsis**turcica* Kit Tan, Vural & Küçüködü
+- [tab] *Thermopsis turcica* Kit Tan, Vural & Küçüködü
 - [tab] *Trifolium banaticum* (Heuffel) Majovsky
 - [tab] *Trifolium pachycalyx* Zoh.
 - [tab] *Trifolium saxatile* All.
 - [tab] *Trigonella arenicola* Hub.-Mor.
 - [tab] *Trigonella halophila* Boiss.
 - [tab] *Trigonella polycarpa* Boiss. & Heldr.
-- [tab] *Vicia**bifoliolata* J. D. Rodriguez
+- [tab] *Vicia bifoliolata* J. D. Rodriguez
 
 ### Lentibulariaceae
 
@@ -854,10 +854,10 @@ Annexe I
 - [tab] *Allium grosii* Font Quer
 - [tab] *Allium regelianum* A. Beck.
 - [tab] *Allium vuralii* Kit Tan
-- [tab] *Androcymbium**europaeum* (Lange) K. Richter
+- [tab] *Androcymbium europaeum* (Lange) K. Richter
 - [tab] *Androcymbium rechingeri* Greuter
 - [tab] *Asparagus lycaonicus* Davis
-- [tab] *Asphodelus**bento-rainhae* Pinto da Silva
+- [tab] *Asphodelus bento-rainhae* Pinto da Silva
 - [tab] *Chionodoxa lochiae* Meikle
 - [tab] *Chionodoxa luciliae* Boiss.
 - [tab] *Colchicum arenarium* Waldst. & Kit.
@@ -868,10 +868,10 @@ Annexe I
 - [tab] *Colchicum micranthum* Boiss.
 - [tab] *Fritillaria conica* Boiss.
 - [tab] *Fritillaria drenovskii* Degen & Stoy.
-- [tab] *Fritillaria**epirotica* Turrill ex Rix
-- [tab] *Fritillaria**euboeica* (Rix Doerfler) Rix
+- [tab] *Fritillaria epirotica* Turrill ex Rix
+- [tab] *Fritillaria euboeica* (Rix Doerfler) Rix
 - [tab] *Fritillaria graeca* Boiss.
-- [tab] *Fritillaria**gussichiae* (Degen & Doerfler) Rix
+- [tab] *Fritillaria gussichiae* (Degen & Doerfler) Rix
 - [tab] *Fritillaria montana* Hoppe.
 - [tab] *Fritillaria obliqua* Ker-Gawl.
 - [tab] *Fritillaria rhodocanakis* Orph. ex Baker
@@ -904,7 +904,7 @@ Annexe I
 ### Najadaceae
 
 - [tab] *Caulinia tenuissima* (A. br. ex Magnus) Tzvel.
-- [tab] *Najas**flexilis* (Willd.) Rostk. & W. L. Schmidt
+- [tab] *Najas flexilis* (Willd.) Rostk. & W. L. Schmidt
 - [tab] *Najas tenuissima* (A. Braun) Magnus
 
 ### Oleaceae
@@ -914,7 +914,7 @@ Annexe I
 ### Orchidaceae
 
 - [tab] *Cephalanthera cucullata* Boiss. & Heldr.
-- [tab] *Comperia**comperiana* (Steven) Aschers. & Graebner
+- [tab] *Comperia comperiana* (Steven) Aschers. & Graebner
 - [tab] *Cypripedium calceolus* L.
 - [tab] *Dactylorhiza chuhensis* Renz & Taub.
 - [tab] *Himantoglossum caprinum* (Bieb.) C. Koch.
@@ -927,8 +927,8 @@ Annexe I
 - [tab] *Ophrys oestrifera*Bieb.
 - [tab] *Ophrys taurica* (Aggeenko) Nevski
 - [tab] *Orchis provincialis*Balb.
-- [tab] *Orchis**punctulata* Stev. ex Lindl.
-- [tab] *Platanthera**obtusata* (Pursh) Lindl. subsp. *oligantha* (Turcz.) Hulten
+- [tab] *Orchis punctulata* Stev. ex Lindl.
+- [tab] *Platanthera obtusata* (Pursh) Lindl. subsp. *oligantha* (Turcz.) Hulten
 - [tab] *Spiranthes aestivalis* (Poiret) L. C. M. Richard
 - [tab] *Steveniella satyrioides* (Stev.) Schlechter.
 
@@ -936,7 +936,7 @@ Annexe I
 
 - [tab] *Paeonia cambessedesii* (Willk.) Willk.
 - [tab] *Paeonia clusii* F. C. Stern subsp. *rhodia* (Stearn) Tzanoudakis
-- [tab] *Paeonia**officinalis* L. subsp. *banatica* (Rochel) Soo
+- [tab] *Paeonia officinalis* L. subsp. *banatica* (Rochel) Soo
 - [tab] *Paeonia parnassica* Tzanoudakis
 - [tab] *Paeonia tenuifolia* L.
 
@@ -954,7 +954,7 @@ Annexe I
 - [tab] *Armeria pseudarmeria* (Murray) Mansfeld
 - [tab] *Armeria rouyana* Daveau
 - [tab] *Armeria soleirolii* (Duby) Godron
-- [tab] *Armeria**velutina* Welv. ex Boiss. & Reuter
+- [tab] *Armeria velutina* Welv. ex Boiss. & Reuter
 - [tab] *Limonium anatolicum* Hedge
 - [tab] *Limonium tamaricoides* Bokhari
 
@@ -996,16 +996,16 @@ Annexe I
 - [tab] *Aconitum corsicum* Gayer
 - [tab] *Aconitum flerovii* Steinb.
 - [tab] *Aconitum lasiocarpum* (Reichenb.) Gayer
-- [tab] *Adonis**cyllenea* Boiss., Heldr. & Orph.
+- [tab] *Adonis cyllenea* Boiss., Heldr. & Orph.
 - [tab] *Adonis distorta* Ten.
 - [tab] *Anemone uralense* Nevski.
 - [tab] *Aquilegia bertolonii* Schott
 - [tab] *Aquilegia kitaibelii* Schott
 - [tab] *Aquilegia ottonis* subsp.*taygetea* (Orph.) Strid
 - [tab] *Aquilegia pyrenaica* DC. subsp. *cazorlensis* (Heywood) Galiano & Rivas Martinez (*Aquilegia cazorlensis* Heywood)
-- [tab] *Consolida**samia* P. H. Davis
-- [tab] *Delphinium**caseyi* B. L. Burtt
-- [tab] *Pulsatilla**grandis* Wend. (*Pulsatilla halleri* [All.] Willd. subsp. *grandis*[Wend.] Meikle)
+- [tab] *Consolida samia* P. H. Davis
+- [tab] *Delphinium caseyi* B. L. Burtt
+- [tab] *Pulsatilla grandis* Wend. (*Pulsatilla halleri* [All.] Willd. subsp. *grandis*[Wend.] Meikle)
 - [tab] *Pulsatilla patens* (L.) Miller
 - [tab] *Pulsatilla slavica* G. Reuss
 - [tab] *Ranunculus fontanus* C. Presl
@@ -1021,14 +1021,14 @@ Annexe I
 - [tab] *Crataegus dikmensis* Pojark
 - [tab] *Geum bulgaricum* Panc.
 - [tab] *Potentilla delphinensis* Gren. & Godron
-- [tab] *Potentilla**emilii-popii* E. I. Nayardy
+- [tab] *Potentilla emilii-popii* E. I. Nayardy
 - [tab] *Potentilla silesiaca* Uechtr.
 - [tab] *Pyrus anatolica* Browicz
 
 ### Rubiaceae
 
 - [tab] *Galium cracoviense* Ehrend.
-- [tab] *Galium**globuliferum* Hub.-Mor. & Reese
+- [tab] *Galium globuliferum* Hub.-Mor. & Reese
 - [tab] *Galium litorale* Guss.
 - [tab] *Galium moldavicum* (Dobrescu) Franco
 - [tab] *Galium rhodopeum* Velen.
@@ -1040,8 +1040,8 @@ Annexe I
 
 ### Saxifragaceae
 
-- [tab] *Saxifraga**berica* (Beguinot) D. A. Webb
-- [tab] *Saxifraga**cintrana* Kuzinsky ex Willk.
+- [tab] *Saxifraga berica* (Beguinot) D. A. Webb
+- [tab] *Saxifraga cintrana* Kuzinsky ex Willk.
 - [tab] *Saxifraga florulenta* Moretti
 - [tab] *Saxifraga hirculus* L.
 - [tab] *Saxifraga presolanensis* Engl.
@@ -1058,25 +1058,25 @@ Annexe I
 - [tab] *Linaria flava* (Poiret) Desf.
 - [tab] *Linaria hellenica* Turril
 - [tab] *Linaria loeselii* Schweigger
-- [tab] *Linaria**pseudolaxiflora*Lojacono
+- [tab] *Linaria pseudolaxiflora*Lojacono
 - [tab] *Linaria ricardoi* Cout.
-- [tab] *Linaria**tursica* B. Valdes & Cabezudo
+- [tab] *Linaria tursica* B. Valdes & Cabezudo
 - [tab] *Lindernia procumbens* (Krocker) Philcox
 - [tab] *Odontites granatensis* Boiss.
 - [tab] *Pedicularis sudetica* Willd.
 - [tab] *Verbascum afyonense* Hub.-Mor.
 - [tab] *Verbascum basivelatum* Hub.-Mor.
-- [tab] *Verbascum**cylleneum* (Boiss. & Heldr.) Kuntze
+- [tab] *Verbascum cylleneum* (Boiss. & Heldr.) Kuntze
 - [tab] *Verbascum degenii* Hal.
-- [tab] *Verbascum**purpureum* (Janka) Hub.-Mor.
+- [tab] *Verbascum purpureum* (Janka) Hub.-Mor.
 - [tab] *Verbascum stepporum* Hub.-Mor.
 - [tab] *Veronica euxina* Turrill
-- [tab] *Veronica**oetaea* L.-A. Gustavsson
-- [tab] *Veronica**turrilliana* Stoj. et Stef.
+- [tab] *Veronica oetaea* L.-A. Gustavsson
+- [tab] *Veronica turrilliana* Stoj. et Stef.
 
 ### Selaginaceae
 
-- [tab] *Globularia**stygia* Orph. ex Boiss.
+- [tab] *Globularia stygia* Orph. ex Boiss.
 
 ### Solanaceae
 
@@ -1146,7 +1146,7 @@ Annexe I
 
 ### Zosteracea
 
-- [tab] *Zostera**marina* (Med.)
+- [tab] *Zostera marina* (Med.)
 
 ## Bryophyta
 
@@ -1184,7 +1184,7 @@ Annexe I
 
 #### Ricciaceae
 
-- [tab] *Riccia**breidleri* Jur. ex Steph.
+- [tab] *Riccia breidleri* Jur. ex Steph.
 
 #### Riellaceae
 
@@ -1192,7 +1192,7 @@ Annexe I
 
 #### Scapaniaceae
 
-- [tab] *Scapania**massalongi* (K. Muell.) K. Muell.
+- [tab] *Scapania massalongi* (K. Muell.) K. Muell.
 
 ### Bryopsida: Musci
 
@@ -1240,7 +1240,7 @@ Annexe I
 
 #### Splachnaceae
 
-- [tab] *Tayloria**rudolphiana* (Garov.) B. S. G.
+- [tab] *Tayloria rudolphiana* (Garov.) B. S. G.
 
 ## Espèces endémiques de la région macaronésienne
 
@@ -1248,7 +1248,7 @@ Annexe I
 
 #### Aspleniaceae
 
-- [tab] *Asplenium**azoricum* Lovis, Rasbach & Reichstein
+- [tab] *Asplenium azoricum* Lovis, Rasbach & Reichstein
 
 #### Dryopteridaceae
 
@@ -1284,7 +1284,7 @@ Annexe I
 
 #### Asclepiadaceae
 
-- [tab] *Caralluma**burchardii* N. E. Brown
+- [tab] *Caralluma burchardii* N. E. Brown
 - [tab] *Ceropegia chrysantha* Svent.
 
 #### Berberidaceae
@@ -1295,14 +1295,14 @@ Annexe I
 
 - [tab] *Echium gentianoides* Webb ex Coincy
 - [tab] *Echium handiense* Svent.
-- [tab] *Echium**pininana* Webb et Berth.
-- [tab] *Myosotis**azorica* H. C. Watson
+- [tab] *Echium pininana* Webb et Berth.
+- [tab] *Myosotis azorica* H. C. Watson
 - [tab] *Myosotis maritima* Hochst. ex Seub.
 
 #### Campanulaceae
 
 - [tab] *Azorina vidalii* (H. C. Watson) Feer
-- [tab] *Musschia**aurea* (L. f.) DC.
+- [tab] *Musschia aurea* (L. f.) DC.
 - [tab] *Musschia wollastonii* Lowe
 
 #### Caprifoliaceae
@@ -1324,7 +1324,7 @@ Annexe I
 
 - [tab] *Andryala crithmifolia* Ait.
 - [tab] *Argyranthemum lidii* Humphries
-- [tab] *Argyranthemum**pinnatifidum* (L. F.) Lowe subsp. *succulentum* (Lowe) Humphries
+- [tab] *Argyranthemum pinnatifidum* (L. F.) Lowe subsp. *succulentum* (Lowe) Humphries
 - [tab] *Argyranthemum winterii* (Svent.) Humphries
 - [tab] *Atractylis arbuscula* Svent. & Michaelis
 - [tab] *Atractylis preauxiana* Schultz Bip.
@@ -1338,15 +1338,15 @@ Annexe I
 - [tab] *Cheirolophus santosabreui* Santos
 - [tab] *Cheirolophus satarataensis* (Svent.) Holub
 - [tab] *Cheirolophus tagananensis* (Svent.) Holub
-- [tab] *Helichrysum**monogynum* B. L. Burth. & Sunding
+- [tab] *Helichrysum monogynum* B. L. Burth. & Sunding
 - [tab] *Helichrysum gossypinum* Webb
-- [tab] *Hypochoeris**oligocephala* (Svent. & D. Bramwell) Lack
+- [tab] *Hypochoeris oligocephala* (Svent. & D. Bramwell) Lack
 - [tab] *Lactuca watsoniana* Trelease
 - [tab] *Leotodon filii*(Hochst. ex Seub.) Paiva & Orm.
 - [tab] *Onopordum carduelinum* Bolle
 - [tab] *Onopordum nogalesii* Svent.
 - [tab] *Pericallis hadrosomus* Svent.
-- [tab] *Pericallis**malvifolia* (L’Hér) B. Nord.
+- [tab] *Pericallis malvifolia* (L’Hér) B. Nord.
 - [tab] *Phagnalon benetii* Lowe
 - [tab] *Senecio hermosae* Pitard
 - [tab] *Sonchus gandogeri* Pitard
@@ -1365,7 +1365,7 @@ Annexe I
 
 #### Crassulaceae
 
-- [tab] *Aeonium**balsamiferum* Webb et Berth.
+- [tab] *Aeonium balsamiferum* Webb et Berth.
 - [tab] *Aeonium gomeraense* Praeger
 - [tab] *Aeonium saundersii* Bolle
 - [tab] *Aichrysum dumosum* (Lowe) Praeg.
@@ -1376,7 +1376,7 @@ Annexe I
 - [tab] *Crambe arborea* Webb ex Christ
 - [tab] *Crambe laevigata* DC. ex Christ
 - [tab] *Crambe scoparia* Svent.
-- [tab] *Crambe**sventenii* B. Petters. ex. Bramw. & Sunding
+- [tab] *Crambe sventenii* B. Petters. ex. Bramw. & Sunding
 - [tab] *Parolinia schizogynoides* Svent.
 - [tab] *Sinapidendron sempervivifolium* Mnzs.
 
@@ -1391,14 +1391,14 @@ Annexe I
 #### Ericaceae
 
 - [tab] *Daboecia azorica* Tutin & Warb.
-- [tab] *Erica**scoparia* L. subsp. *azorica* (Hochst.) D. A. Webb
+- [tab] *Erica scoparia* L. subsp. *azorica* (Hochst.) D. A. Webb
 
 #### Euphorbiaceae
 
 - [tab] *Euphorbia bourgaeana* Gay ex Boiss.
 - [tab] *Euphorbia handiensis* Burchard
 - [tab] *Euphorbia lambii* Svent.
-- [tab] *Euphorbia**stygiana* H. C. Watson
+- [tab] *Euphorbia stygiana* H. C. Watson
 
 #### Geraniaceae
 
@@ -1413,7 +1413,7 @@ Annexe I
 #### Labiatae
 
 - [tab] *Micromeria glomerata* P. Pérez
-- [tab] *Micromeria**leucantha* Svent. ex Pérez
+- [tab] *Micromeria leucantha* Svent. ex Pérez
 - [tab] *Salvia herbanica* Santos et Fernández
 - [tab] *Sideritis cystosiphon* Svent.
 - [tab] *Sideritis discolor* (Webb ex de Noe) Bolle
@@ -1428,8 +1428,8 @@ Annexe I
 - [tab] *Anagyris latifolia* Brouss. ex Willd.
 - [tab] *Cicer canariensis* Santos & Gweil
 - [tab] *Dorycnium spectabile* Webb & Berthel.
-- [tab] *Genista**benehoavensis* (Bolle ex Svent.) Del Arco
-- [tab] *Lotus**azoricus* P. W. Ball
+- [tab] *Genista benehoavensis* (Bolle ex Svent.) Del Arco
+- [tab] *Lotus azoricus* P. W. Ball
 - [tab] *Lotus callis-viridis* D. Bramwell & D. H. Davis
 - [tab] *Lotus eremiticus* Santos
 - [tab] *Lotus kunkelii* (E. Chueca) D. Bramwell et al.
@@ -1438,12 +1438,12 @@ Annexe I
 - [tab] *Teline nervosa* (Esteve) A. Hansen et Sund.
 - [tab] *Teline rosmarinifolia* Webb & Berthel.
 - [tab] *Teline salsoloides* Arco & Acebes.
-- [tab] *Vicia**dennesiana* H. C. Watson
+- [tab] *Vicia dennesiana* H. C. Watson
 
 #### Liliaceae
 
 - [tab] *Androcymbium psammophilum* Svent.
-- [tab] *Smilax**divaricata* Sol. ex Wats.
+- [tab] *Smilax divaricata* Sol. ex Wats.
 
 #### Myricaceae
 
@@ -1473,11 +1473,11 @@ Annexe I
 
 - [tab] *Limonium arborescens* (Brouss.) Kuntze
 - [tab] *Limonium dendroides* Svent.
-- [tab] *Limonium**fruticans* (Webb) O. Kuntze
+- [tab] *Limonium fruticans* (Webb) O. Kuntze
 - [tab] *Limonium perezii* (Stapf) Hubb
 - [tab] *Limonium preauxii* (Webb et Berth.) O. Kuntze
 - [tab] *Limonium spectabile* (Svent.) Kunkel & Sunding
-- [tab] *Limonium**sventenii* Santos & Fernandez Galvan
+- [tab] *Limonium sventenii* Santos & Fernandez Galvan
 
 #### Polygonaceae
 
@@ -1495,7 +1495,7 @@ Annexe I
 - [tab] *Chamaemeles coriacea* Lindl.
 - [tab] *Dendriopoterium pulidoi* Svent.
 - [tab] *Marcetella maderensis* (Bornm.) Svent.
-- [tab] *Prunus**lusitanica* subsp. *azorica* (Moui.). Franco
+- [tab] *Prunus lusitanica* subsp. *azorica* (Moui.). Franco
 
 #### Rutaceae
 
@@ -1520,11 +1520,11 @@ Annexe I
 - [tab] *Euphrasia azorica* H. C. Watson
 - [tab] *Euphrasia grandiflora* Hochst.
 - [tab] *Isoplexis chalcantha* Svent. & O’Shanahan
-- [tab] *Isoplexis**isabelliana* (Webb & Berthel.) Masferrer
+- [tab] *Isoplexis isabelliana* (Webb & Berthel.) Masferrer
 
 #### Selaginaceae
 
-- [tab] *Globularia**ascanii* D. Bramwell & Kunkel
+- [tab] *Globularia ascanii* D. Bramwell & Kunkel
 - [tab] *Globularia sarcophylla* Svent.
 
 #### Solanaceae
@@ -1539,7 +1539,7 @@ Annexe I
 - [tab] *Chaerophylum azoricum* Trel.
 - [tab] *Monizia edulis* Lowe
 - [tab] *Ferula latipinna* Santos
-- [tab] *Sanicula**azorica* Gunthn. ex Seub.
+- [tab] *Sanicula azorica* Gunthn. ex Seub.
 
 #### Violaceae
 
@@ -1555,7 +1555,7 @@ Annexe I
 
 ##### Pottiaceae
 
-- [tab] *Bryoerythrophyllum**machadoanum* (Sergio) M. Hill
+- [tab] *Bryoerythrophyllum machadoanum* (Sergio) M. Hill
 
 ##### Thamniaceae
 
@@ -1576,7 +1576,7 @@ Annexe II
 - [tab] Erinaceidae
 - [tab] *Atelerix* *algirus* (Erinaceus algirus)*<sup>)</sup>
 - [tab] Soricidae
-- [tab] *Crocidura* *suaveolens* *ariadne* (Crocidura ariadne)*<sup>)</sup>
+- [tab] *Crocidura suaveolens ariadne* (Crocidura ariadne)*<sup>)</sup>
 - [tab] *Crocidura* *russula* *cypria* (Crocidura cypria)*<sup>)</sup>
 - [tab] *Crocidura* *canariensis*
 - [tab] Talpidae
@@ -2362,7 +2362,7 @@ Procellariidae
 - [tab] Myoida
 - [tab] *Pholas dactylus*(Méd.)
 
-### Echinodermes
+### Échinodermes
 
 #### Asteridae
 
@@ -2384,7 +2384,7 @@ Procellariidae
 - [tab] *Astroides calycularis*(Méd.)
 - [tab] *Gerardia savaglia*(Méd.)
 
-### Eponges
+### Éponges
 
 #### Porifera
 
@@ -2757,7 +2757,7 @@ Annexe III
 - [tab] Arhynchobdellae
 - [tab] *Hirudo medicinalis*
 
-### Echinodermes
+### Échinodermes
 
 #### Echinoidea
 
@@ -2773,7 +2773,7 @@ Annexe III
 
 - [tab] *Corallium rubrun* (Méd.)
 
-### Eponges
+### Éponges
 
 #### Porifera
 
@@ -2866,18 +2866,18 @@ Poisons
 
 Anesthésiants
 
-Electricité au courant alternatif
+Électricité au courant alternatif
 
 Sources lumineuses artificielles
 
-## Ecrevisses (Decapoda)
+## Écrevisses (Decapoda)
 
 Explosifs
 
 Poisons
 
 [^1]: RO 1982 801
-[^2]: Les disp. pour cette annexe ne s'appliquent pas aux saumons dans les eaux marines.
+[^2]: Les disp. pour cette annexe ne s’appliquent pas aux saumons dans les eaux marines.
 [^3]: Excepté pour la chasse aux baleines.
 [^4]: Si appliqué pour la capture ou la mise à mort massive ou non sélective.
 [^5]: Si appliqué pour la capture ou la mise à mort massive ou non sélective.
