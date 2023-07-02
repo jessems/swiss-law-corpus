@@ -4,8 +4,8 @@ sr: "0.455"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/802_802_802"
 title: "Übereinkommen vom 19. September 1979 über die Erhaltung der europäischen wildlebenden Pflanzen und Tiere und ihrer natürlichen Lebensräume (mit Anhängen)"
 lang: "de"
-version: "2018-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/802_802_802/20180308/de/xml/fedlex-data-admin-ch-eli-cc-1982-802_802_802-20180308-de-xml-2.xml"
+version: "2023-07-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/802_802_802/20230703/de/xml/fedlex-data-admin-ch-eli-cc-1982-802_802_802-20230703-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1982** 802; BBl **1980** III 225
 
 Abgeschlossen in Bern am 19. September 1979 <br>Von der Bundesversammlung genehmigt am 11. Dezember 1980[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 12. März 1981 <br>In Kraft getreten für die Schweiz am 1. Juni 1982
 
-(Stand am 8. März 2018)
+(Stand am 3. Juli 2023)
 
 *Präambel*
 
@@ -298,9 +298,9 @@ Geschehen zu Bern, am 19. September 1979, in englischer und französischer Sprac
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 22. Januar 2016
+Geltungsbereich am 3. Juli 2023
 
-| Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 13. Januar | 1999 | 1. Mai | 1999 |
 | Andorra | 13. Oktober | 2000 | 1. Februar | 2001 |
@@ -329,11 +329,11 @@ Geltungsbereich am 22. Januar 2016
 | Luxemburg | 23. März | 1982 | 1. Juli | 1982 |
 | Malta* ** | 26. November | 1993 | 1. März | 1994 |
 | Marokko | 25. April | 2001 B | 1. August | 2001 |
-| Mazedonien* | 17. Dezember | 1998 | 1. April | 1999 |
 | Moldau | 24. Mai | 1994 B | 1. September | 1994 |
 | Monaco | 7. Februar | 1994 B | 1. Juni | 1994 |
 | Montenegro | 1. Oktober | 2009 | 1. Februar | 2010 |
 | Niederlande* | 28. Oktober | 1980 | 1. Juni | 1982 |
+| Nordmazedonien* | 17. Dezember | 1998 | 1. April | 1999 |
 | Norwegen* ** | 27. Mai | 1986 | 1. September | 1986 |
 | Österreich | 2. Mai | 1983 | 1. September | 1983 |
 | Polen* | 13. September | 1995 | 1. Januar | 1996 |
@@ -353,10 +353,11 @@ Geltungsbereich am 22. Januar 2016
 | Ungarn* | 16. November | 1989 B | 1. März | 1990 |
 | Vereinigtes Königreich* ** | 28. Mai | 1982 | 1. September | 1982 |
 | Akrotiri und Dhekelia* | 24. Oktober | 2001 | 24. Oktober | 2001 |
+| Gibraltar | 18. Dezember | 2020 | 18. Dezember | 2020 |
 | Insel Man | 24. August | 1992 | 24. August | 1992 |
 | Jersey | 25. Oktober | 2002 | 25. Oktober | 2002 |
 | Zypern* | 16. Mai | 1988 | 1. September | 1988 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Anhang I
 
@@ -3732,7 +3733,7 @@ Salmonidae
 
 Hucho hucho
 
-Salmo salar*[^2]*<sup>©1®</sup>
+Salmo salar[^2]<sup>©1®</sup>
 
 #### Cypriniformes
 
