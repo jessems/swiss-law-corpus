@@ -4,8 +4,8 @@ sr: "0.812.122.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/50"
 title: "Zusatzprotokoll vom 12. September 2002 zum Übereinkommen gegen Doping"
 lang: "de"
-version: "2017-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/50/20170811/de/xml/fedlex-data-admin-ch-eli-cc-2005-50-20170811-de-xml-2.xml"
+version: "2023-07-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/50/20230703/de/xml/fedlex-data-admin-ch-eli-cc-2005-50-20230703-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Zusatzprotokoll <br>zum Übereinkommen gegen Doping
 
 Abgeschlossen in Warschau am 12. September 2002 <br>Von der Bundesversammlung genehmigt am 7. Juni 2004[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 4. Oktober 2004 <br>Inkrafttreten für die Schweiz am 1. Februar 2005
 
-(Stand am 11. August 2017)
+(Stand am 3. Juli 2023)
 
 Die Vertragsparteien
 
@@ -108,18 +108,20 @@ Geschehen zu Warschau am 12. September 2002 in französischer und englischer Spr
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 11. August 2017
+Geltungsbereich am 3. Juli 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Armenien | 14. September | 2006 | 1. Januar | 2007 |
 | Aserbaidschan | 11. Februar | 2004 | 1. Juni | 2004 |
+| Belarus | 10. Januar | 2018 | 1. Mai | 2018 |
 | Bosnien und Herzegowina | 30. März | 2009 | 1. Juli | 2009 |
-| Bulgarien | 13. Juni | 2005 | 1. Oktober | 2005 |
+| Bulgarien | 13. Juni | 2005 U | 1. Oktober | 2005 |
 | Dänemark | 12. September | 2002 U | 1. April | 2004 |
 | Deutschland | 15. Januar | 2008 | 1. Mai | 2008 |
 | Estland | 26. November | 2004 U | 1. März | 2005 |
 | Island | 30. März | 2004 U | 1. Juli | 2004 |
+| Italien | 5. Juni | 2023 | 1. Oktober | 2023 |
 | Lettland | 9. Dezember | 2003 | 1. April | 2004 |
 | Liechtenstein | 8. Februar | 2006 | 1. Juni | 2006 |
 | Litauen | 9. November | 2004 | 1. März | 2005 |
@@ -140,7 +142,7 @@ Geltungsbereich am 11. August 2017
 | Ungarn | 21. Juni | 2007 | 1. Oktober | 2007 |
 | Zypern | 15. Dezember | 2004 | 1. April | 2005 |
 | * Vorbehalte und Erklärungen. |  |  |  |  |
-| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Explorer > Bureau des Traités > Liste complète, eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: AS 2005 415
 [^2]: SR 0.812.122.1

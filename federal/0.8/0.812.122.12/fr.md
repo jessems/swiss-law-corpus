@@ -4,8 +4,8 @@ sr: "0.812.122.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/50"
 title: "Protocole additionnel du 12 septembre 2002 à la Convention contre le dopage"
 lang: "fr"
-version: "2017-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/50/20170811/fr/xml/fedlex-data-admin-ch-eli-cc-2005-50-20170811-fr-xml-2.xml"
+version: "2023-07-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/50/20230703/fr/xml/fedlex-data-admin-ch-eli-cc-2005-50-20230703-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 4 octobre 2004
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> février 2005
 
-(Etat le 11 août 2017)
+(État le 3 juillet 2023)
 
 Les États parties
 
@@ -65,7 +65,7 @@ Aucune réserve n’est admise aux dispositions du présent Protocole.
 
 Le présent Protocole est ouvert à la signature des États membres du Conseil de l’Europe et des autres États signataires de la Convention ou Parties à celle-ci, qui peuvent exprimer leur consentement à être liés par:
 
-- a. signature sans réserve de ratification, d’acceptation ou d’approbation; ou
+- a. signature sans réserve de ratification, d’acceptation ou d’approbation, ou
 - b. signature, sous réserve de ratification, d’acceptation ou d’approbation, suivie de ratification, d’acceptation ou d’approbation.
 
 <sup>2.</sup> Un signataire de la Convention ne peut signer le présent Protocole sans réserve de ratification, d’acceptation ou d’approbation, ou déposer un instrument de ratification, d’acceptation ou d’approbation, sans avoir, antérieurement ou simultanément, exprimé son consentement à être lié par la Convention.
@@ -114,7 +114,7 @@ Fait à Varsovie, le 12 septembre 2002, en français et en anglais, les deux tex
 
 (Suivent les signatures)
 
-Champ d’application le 11 août 2017
+Champ d’application le 3 juillet 2023
 
 | États parties | Ratification Adhésion (A) Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -122,14 +122,16 @@ Champ d’application le 11 août 2017
 | Arménie | 14 septembre | 2006 | 1<sup>er</sup> janvier | 2007 |
 | Autriche | 3 février | 2004 | 1<sup>er</sup> juin | 2004 |
 | Azerbaïdjan | 11 février | 2004 | 1<sup>er</sup> juin | 2004 |
+| Bélarus | 10 janvier | 2018 | 1<sup>er</sup> mai | 2018 |
 | Bosnie et Herzégovine | 30 mars | 2009 | 1<sup>er</sup> juillet | 2009 |
-| Bulgarie | 13 juin | 2005 | 1<sup>er</sup> octobre | 2005 |
+| Bulgarie | 13 juin | 2005 Si | 1<sup>er</sup> octobre | 2005 |
 | Chypre | 15 décembre | 2004 | 1<sup>er</sup> avril | 2005 |
 | Danemark | 12 septembre | 2002 Si | 1<sup>er</sup> avril | 2004 |
 | Espagne* | 19 juillet | 2017 | 1<sup>er</sup> novembre | 2017 |
 | Estonie | 26 novembre | 2004 Si | 1<sup>er</sup> mars | 2005 |
 | Hongrie | 21 juin | 2007 | 1<sup>er</sup> octobre | 2007 |
 | Islande | 30 mars | 2004 Si | 1<sup>er</sup> juillet | 2004 |
+| Italie | 5 juin | 2023 | 1<sup>er</sup> octobre | 2023 |
 | Lettonie | 9 décembre | 2003 | 1<sup>er</sup> avril | 2004 |
 | Liechtenstein | 8 février | 2006 | 1<sup>er</sup> juin | 2006 |
 | Lituanie | 9 novembre | 2004 | 1<sup>er</sup> mars | 2005 |
@@ -145,7 +147,7 @@ Champ d’application le 11 août 2017
 | Suisse | 4 octobre | 2004 | 1<sup>er</sup> février | 2005 |
 | Tunisie | 26 février | 2004 A | 1<sup>er</sup> juin | 2004 |
 | Ukraine | 4 novembre | 2004 | 1<sup>er</sup> mars | 2005 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: RO 2005 415
 [^2]: RS 0.812.122.1
