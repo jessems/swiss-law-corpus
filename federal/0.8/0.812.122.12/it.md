@@ -4,14 +4,14 @@ sr: "0.812.122.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/50"
 title: "Protocollo aggiuntivo del 12 settembre 2002 alla Convenzione contro il doping"
 lang: "it"
-version: "2017-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/50/20170811/it/xml/fedlex-data-admin-ch-eli-cc-2005-50-20170811-it-xml-2.xml"
+version: "2023-07-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/50/20230703/it/xml/fedlex-data-admin-ch-eli-cc-2005-50-20230703-it-xml-3.xml"
 format: "akn"
 ---
 
 0.812.122.12
 
-RU **2005** 417; FF **2003** 6737
+<sup></sup>RU **2005** 417; FF **2003** 6737
 
 Traduzione
 
@@ -19,7 +19,7 @@ Protocollo aggiuntivo<br>alla Convenzione contro il doping
 
 Concluso a Varsavia il 12 settembre 2002<br>Approvato dall’Assemblea federale il 7 giugno 2004[^1]<br>Ratificato con strumenti depositati dalla Svizzera il 4 ottobre 2004<br>Entrato in vigore per la Svizzera il 1° febbraio 2005
 
-(Stato 11 agosto 2017)
+(Stato 3 luglio 2023)
 
 Le Parti
 
@@ -108,13 +108,14 @@ Fatto a Varsavia il 12 settembre 2002 in francese e in inglese, entrambi i testi
 
 (Seguono le firme)
 
-Campo d’applicazione l’11 agosto 2017
+Campo d’applicazione il 3 luglio 2023
 
-| Stati partecipanti | Ratifica Adesione (A) Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Armenia | 14 settembre | 2006 | 1° gennaio | 2007 |
 | Austria | 3 febbraio | 2004 | 1° giugno | 2004 |
 | Azerbaigian | 11 febbraio | 2004 | 1° giugno | 2004 |
+| Bielorussia | 10 gennaio | 2018 | 1° maggio | 2018 |
 | Bosnia ed Erzegovina | 30 marzo | 2009 | 1° luglio | 2009 |
 | Bulgaria | 13 giugno | 2005 | 1° ottobre | 2005 |
 | Ceca, Repubblica | 12 gennaio | 2005 | 1° maggio | 2005 |
@@ -123,6 +124,7 @@ Campo d’applicazione l’11 agosto 2017
 | Estonia | 26 novembre | 2004 F | 1° marzo | 2005 |
 | Germania | 15 gennaio | 2008 | 1° maggio | 2008 |
 | Islanda | 30 marzo | 2004 F | 1° luglio | 2004 |
+| Italia | 5 giugno | 2023 | 1° ottobre | 2023 |
 | Lettonia | 9 dicembre | 2003 | 1° aprile | 2004 |
 | Liechtenstein | 8 febbraio | 2006 | 1° giugno | 2006 |
 | Lituania | 9 novembre | 2004 | 1° marzo | 2005 |
@@ -139,7 +141,7 @@ Campo d’applicazione l’11 agosto 2017
 | Tunisia | 26 febbraio | 2004 A | 1° giugno | 2004 |
 | Ucraina | 4 novembre | 2004 | 1° marzo | 2005 |
 | Ungheria | 21 giugno | 2007 | 1° ottobre | 2007 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: RU 2005 415
 [^2]: RS 0.812.122.1
