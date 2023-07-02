@@ -4,8 +4,8 @@ sr: "0.455"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/802_802_802"
 title: "Convenzione del 19 settembre 1979 per la conservazione della vita selvatica e dei suoi biotopi in Europa (con All.)"
 lang: "it"
-version: "2018-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/802_802_802/20180308/it/xml/fedlex-data-admin-ch-eli-cc-1982-802_802_802-20180308-it-xml-2.xml"
+version: "2023-07-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/802_802_802/20230703/it/xml/fedlex-data-admin-ch-eli-cc-1982-802_802_802-20230703-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione<br>per la conservazione della vita selvatica e dei suoi biotopi<br>in Europa
 
-Conchiusa a Berna il 19 settembre 1979
+Conchiusa a Berna il 19 settembre 1979<br>Approvata dall’Assemblea federale l’11 dicembre 1980[^1]<br>Istrumenti di ratificazione depositati dalla Svizzera il 12 marzo 1981<br>Entrata in vigore per la Svizzera il 1° giugno 1982
 
-Approvata dall’Assemblea federale l’11 dicembre 1980[^1]
-
-Istrumenti di ratificazione depositati dalla Svizzera il 12 marzo 1981
-
-Entrata in vigore per la Svizzera il 1° giugno 1982
-
-(Stato 8 marzo 2018)
+(Stato 3 luglio 2023)
 
 *Preambolo*
 
@@ -307,6 +301,7 @@ Il Segretario Generale del Consiglio d’Europa notifica agli Stati membri del C
 - d. qualsiasi informazione comunicata in virtù delle disposizioni del paragrafo 3 dell’articolo 13;
 - e. qualsiasi rapporto allestito in applicazione delle disposizioni dell’articolo 15;
 - f. qualsiasi emendamento o nuovo allegato accettato conformemente agli articoli 16 e 17 e la data in cui questo emendamento o questo nuovo allegato entra in vigore;
+
 - g. ogni dichiarazione fatta in virtù delle disposizioni dei paragrafi 2 e 3 dell’articolo 21;
 - h. ogni riserva formulata in virtù delle disposizioni dei paragrafi 1 e 2 dell’articolo 22;
 - i. il ritiro di qualsiasi riserva effettuata in virtù delle disposizioni del paragrafo 4 dell’articolo 22;
@@ -318,9 +313,9 @@ Fatto a Berna, il 19 settembre 1979, nelle lingue francese e inglese, i due test
 
 (Seguono le firme)
 
-Campo d’applicazione il 22 gennaio 2016
+Campo d’applicazione il 3 luglio 2023
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 13 gennaio | 1999 | 1° maggio | 1999 |
 | Andorra | 13 ottobre | 2000 | 1° febbraio | 2001 |
@@ -349,7 +344,7 @@ Campo d’applicazione il 22 gennaio 2016
 | Liechtenstein | 30 ottobre | 1980 | 1° giugno | 1982 |
 | Lituania<sup>*</sup> | 5 settembre | 1996 | 1° gennaio | 1997 |
 | Lussemburgo | 23 marzo | 1982 | 1° luglio | 1982 |
-| Macedonia<sup>*</sup> | 17 dicembre | 1998 | 1° aprile | 1999 |
+| Macedonia del Nord<sup>*</sup> | 17 dicembre | 1998 | 1° aprile | 1999 |
 | Malta <sup>* **</sup> | 26 novembre | 1993 | 1° marzo | 1994 |
 | Marocco | 25 aprile | 2001 A | 1° agosto | 2001 |
 | Moldova | 24 maggio | 1994 A | 1° settembre | 1994 |
@@ -361,6 +356,7 @@ Campo d’applicazione il 22 gennaio 2016
 | Portogallo | 3 febbraio | 1982 | 1° giugno | 1982 |
 | Regno Unito<sup>*</sup> <sup>**</sup> | 28 maggio | 1982 | 1° settembre | 1982 |
 | Akrotiri e Dhekelia | 24 ottobre | 2001 | 24 ottobre | 2001 |
+| Gibilterra | 18 dicembre | 2020 | 18 dicembre | 2020 |
 | Isola di Man | 24 agosto | 1992 | 24 agosto | 1992 |
 | Jersey | 25 ottobre | 2002 | 25 ottobre | 2002 |
 | Romania | 18 maggio | 1993 A | 1° settembre | 1993 |
@@ -376,7 +372,7 @@ Campo d’applicazione il 22 gennaio 2016
 | Ucraina<sup>*</sup> | 5 gennaio | 1999 | 1° maggio | 1999 |
 | Ungheria<sup>*</sup> | 16 novembre | 1989 A | 1° marzo | 1990 |
 | Unione europea | 7 maggio | 1982 | 1° settembre | 1982 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Allegato I
 
@@ -388,24 +384,24 @@ Allegato I
 
 ### Chlorophyta
 
-- [tab] *Caulerpa**ollivieri* (Med.)
+- [tab] *Caulerpa ollivieri* (Med.)
 
 ### Fucophycea
 
-- [tab] *Cystoseira**amentacea* (inclus var. *stricta*et var. *spicata*) (Med.)
-- [tab] *Cystoseira**mediterranea* (Med.)
-- [tab] *Cystoseira**sedoides* (Med.)
-- [tab] *Cystoseira**spinosa* (inclus C. *adriatica*) (Med.)
-- [tab] *Cystoseira**zosteroides* (Med.)
-- [tab] *Laminaria**rodriguezii* (Med.)
-- [tab] *Laminaria**ochroleuca* (Med.)
+- [tab] *Cystoseira amentacea* (inclus var. *stricta*et var. *spicata*) (Med.)
+- [tab] *Cystoseira mediterranea* (Med.)
+- [tab] *Cystoseira sedoides* (Med.)
+- [tab] *Cystoseira spinosa* (inclus C. *adriatica*) (Med.)
+- [tab] *Cystoseira zosteroides* (Med.)
+- [tab] *Laminaria rodriguezii* (Med.)
+- [tab] *Laminaria ochroleuca* (Med.)
 
 ### Rhodophyta
 
-- [tab] *Goniolithon**byssoides* (Med.)
-- [tab] *Lithophyllum**lichenoides* (Med.)
-- [tab] *Ptilophora**mediterranea* (Med.)
-- [tab] *Schimmelmannia**schousboei = S. ornata* (Med.)
+- [tab] *Goniolithon byssoides* (Med.)
+- [tab] *Lithophyllum lichenoides* (Med.)
+- [tab] *Ptilophora mediterranea* (Med.)
+- [tab] *Schimmelmannia schousboei = S. ornata* (Med.)
 
 ## Pteridophyta
 
@@ -446,123 +442,123 @@ Allegato I
 
 - [tab] *Botrychium matricariifolium* A. Braun ex Koch
 - [tab] *Botrychium multifidum* (S. G. Gmelin) Rupr.
-- [tab] *Botrychium**simplex* Hitchc.
-- [tab] *Ophioglossum**polyphyllum* A. Braun
+- [tab] *Botrychium simplex* Hitchc.
+- [tab] *Ophioglossum polyphyllum* A. Braun
 
 ### Salviniaceae
 
-- [tab] *Salvinia**natans* (L.) All.
+- [tab] *Salvinia natans* (L.) All.
 
 ## Gymnospermae
 
 ### Cupressaceae
 
-- [tab] *Tetraclinis**articulata* (Vahl) Masters
+- [tab] *Tetraclinis articulata* (Vahl) Masters
 
 ### Pinaceae
 
-- [tab] *Abies**nebrodensis* (Lojac.) Mattei
+- [tab] *Abies nebrodensis* (Lojac.) Mattei
 
 ## Angiospermae
 
 ### Alismataceae
 
-- [tab] *Alisma**wahlenbergii* (O. R. Holmb.) Juz.
-- [tab] *Caldesia**parnassifolia* (L.) Parl.
-- [tab] *Luronium**natans* (L.) Raf.
+- [tab] *Alisma wahlenbergii* (O. R. Holmb.) Juz.
+- [tab] *Caldesia parnassifolia* (L.) Parl.
+- [tab] *Luronium natans* (L.) Raf.
 
 ### Amaryllidaceae
 
-- [tab] *Leucojum**nicaeense* Ard.
-- [tab] *Narcissus**angustifolius* Curt.
-- [tab] *Narcissus**longispathus* Pugsley
-- [tab] *Narcissus**nevadensis* Pugsley
-- [tab] *Narcissus**scaberulus* Henriq.
-- [tab] *Narcissus**triandrus* L.
-- [tab] *Narcissus**viridiflorus* Schousboe
-- [tab] *Sternbergia**candida* B. Mathew & Baytop
+- [tab] *Leucojum nicaeense* Ard.
+- [tab] *Narcissus angustifolius* Curt.
+- [tab] *Narcissus longispathus* Pugsley
+- [tab] *Narcissus nevadensis* Pugsley
+- [tab] *Narcissus scaberulus* Henriq.
+- [tab] *Narcissus triandrus* L.
+- [tab] *Narcissus viridiflorus* Schousboe
+- [tab] *Sternbergia candida* B. Mathew & Baytop
 
 ### Apocynaceae
 
-- [tab] *Rhazya**orientalis* (Decaisne) A. DC.
+- [tab] *Rhazya orientalis* (Decaisne) A. DC.
 
 ### Araceae
 
-- [tab] *Arum**purpureospathum* Boyce
+- [tab] *Arum purpureospathum* Boyce
 
 ### Aristolochiaceae
 
-- [tab] *Aristolochia**samsunensis* Davis
+- [tab] *Aristolochia samsunensis* Davis
 
 ### Asclepiadaceae
 
-- [tab] *Vincetoxicum**pannonicum* (Borhidi) Holub
+- [tab] *Vincetoxicum pannonicum* (Borhidi) Holub
 
 ### Boraginaceae
 
-- [tab] *Alkanna**pinardii* Boiss.
-- [tab] *Anchusa**crispa* Viv. (inclu. A. litoreae Moris)
-- [tab] *Lithodora**nitida* (H. Ern) R. Fernandes
-- [tab] *Myosotis**praecox* Hulphers
-- [tab] *Myosotis**rehsteineri* Wartm.
-- [tab] *Omphalodes**kuzinskyana* Willk.
-- [tab] *Omphalodes**littoralis* Lehm.
-- [tab] *Onosma**halophilum* Boiss. & Heldr.
-- [tab] *Onosma**polyphylla* Lebed.
-- [tab] *Onosma**proponticum* Aznav.
-- [tab] *Onosma**tornensis* Javorka
-- [tab] *Onosma**troodi* Kotschy
+- [tab] *Alkanna pinardii* Boiss.
+- [tab] *Anchusa crispa* Viv. (inclu. A. litoreae Moris)
+- [tab] *Lithodora nitida* (H. Ern) R. Fernandes
+- [tab] *Myosotis praecox* Hulphers
+- [tab] *Myosotis rehsteineri* Wartm.
+- [tab] *Omphalodes kuzinskyana* Willk.
+- [tab] *Omphalodes littoralis* Lehm.
+- [tab] *Onosma halophilum* Boiss. & Heldr.
+- [tab] *Onosma polyphylla* Lebed.
+- [tab] *Onosma proponticum* Aznav.
+- [tab] *Onosma tornensis* Javorka
+- [tab] *Onosma troodi* Kotschy
 - [tab] *Solenanthus**albanicus* (Degen et al.) Degen & Baldacci
-- [tab] *Symphytum**cycladense* Pawl.
+- [tab] *Symphytum cycladense* Pawl.
 
 ### Campanulaceae
 
-- [tab] *Asyneuma**giganteum* (Boiss.) Bornm.
-- [tab] *Campanula**abietina* Griseb. et Schenk.
-- [tab] *Campanula**damboldtiana* Davis
-- [tab] *Campanula**gelida* Kovanda
-- [tab] *Campanula**lanata* Friv.
-- [tab] *Campanula**lycica* Sorger & Kit Tan
-- [tab] *Campanula**morettiana* Reichenb.
-- [tab] *Campanula**romanica* Savul.
-- [tab] *Campanula**sabatia* De Not.
-- [tab] *Jasione**lusitanica* A. DC.
-- [tab] *Physoplexis**comosa* (L.) Schur
-- [tab] *Trachelium**asperuloides* Boiss. & Orph.
+- [tab] *Asyneuma giganteum* (Boiss.) Bornm.
+- [tab] *Campanula abietina* Griseb. et Schenk.
+- [tab] *Campanula damboldtiana* Davis
+- [tab] *Campanula gelida* Kovanda
+- [tab] *Campanula lanata* Friv.
+- [tab] *Campanula lycica* Sorger & Kit Tan
+- [tab] *Campanula morettiana* Reichenb.
+- [tab] *Campanula romanica* Savul.
+- [tab] *Campanula sabatia* De Not.
+- [tab] *Jasione lusitanica* A. DC.
+- [tab] *Physoplexis comosa* (L.) Schur
+- [tab] *Trachelium asperuloides* Boiss. & Orph.
 
 ### Caryophyllaceae
 
-- [tab] *Arenaria**nevadensis* Boiss. & Reuter
-- [tab] *Arenaria**provincialis* Chater & Halliday
-- [tab] *Cerastium**alsinifolium* Tausch
-- [tab] *Dianthus**hypanicus* Andrz.
-- [tab] *Dianthus**nitidus* Waldst. et Kit.
-- [tab] *Dianthus**rupicola* Biv.
-- [tab] *Dianthus**serotinus* Waldst. et Kit.
-- [tab] *Dianthus**urumoffii* Stoj. et Acht.
-- [tab] *Gypsophila**papillosa* P. Porta
-- [tab] *Herniaria**algarvica* Chaudri
-- [tab] *Herniaria**maritima* Link
-- [tab] *Minuartia**smejkalii* Dvorakova
-- [tab] *Moehringia**fontqueri* Pau
-- [tab] *Moehringia**hypanica* Grynj. et Klok.
-- [tab] *Moehringia**jankae* Griseb. ex Janka
-- [tab] *Moehringia**tommasinii* Marches.
-- [tab] *Petrocoptis**grandiflora* Rothm.
-- [tab] *Petrocoptis**montsicciana* O. Bolos Rivas Mart.
-- [tab] *Petrocoptis**pseudoviscosa* Fernandez Casas
-- [tab] *Saponaria**halophila* Hedge & Hub.-Mor.
-- [tab] *Silene**cretacea* Fisch. ex Spreng.
-- [tab] *Silene**furcata* Raf. subsp. *angustiflora* (Rupr.) Walters
-- [tab] *Silene**haussknechtii* Heldr. ex Hausskn.
-- [tab] *Silene**hifacensis* Rouy ex Willk.
-- [tab] *Silene**holzmannii* Heldr. ex Boiss.
-- [tab] *Silene**mariana* Pau
-- [tab] *Silene**orphanidis* Boiss.
-- [tab] *Silene**pompeiopolitana* Gay ex. Boiss.
-- [tab] *Silene**rothmaleri* Pinto da Silva
-- [tab] *Silene**salsuginea* Hub.-Mor.
-- [tab] *Silene**sangaria* Coode & Cullen
+- [tab] *Arenaria nevadensis* Boiss. & Reuter
+- [tab] *Arenaria provincialis* Chater & Halliday
+- [tab] *Cerastium alsinifolium* Tausch
+- [tab] *Dianthus hypanicus* Andrz.
+- [tab] *Dianthus nitidus* Waldst. et Kit.
+- [tab] *Dianthus rupicola* Biv.
+- [tab] *Dianthus serotinus* Waldst. et Kit.
+- [tab] *Dianthus urumoffii* Stoj. et Acht.
+- [tab] *Gypsophila papillosa* P. Porta
+- [tab] *Herniaria algarvica* Chaudri
+- [tab] *Herniaria maritima* Link
+- [tab] *Minuartia smejkalii* Dvorakova
+- [tab] *Moehringia fontqueri* Pau
+- [tab] *Moehringia hypanica* Grynj. et Klok.
+- [tab] *Moehringia jankae* Griseb. ex Janka
+- [tab] *Moehringia tommasinii* Marches.
+- [tab] *Petrocoptis grandiflora* Rothm.
+- [tab] *Petrocoptis montsicciana* O. Bolos Rivas Mart.
+- [tab] *Petrocoptis pseudoviscosa* Fernandez Casas
+- [tab] *Saponaria halophila* Hedge & Hub.-Mor.
+- [tab] *Silene cretacea* Fisch. ex Spreng.
+- [tab] *Silene furcata* Raf. subsp. *angustiflora* (Rupr.) Walters
+- [tab] *Silene haussknechtii* Heldr. ex Hausskn.
+- [tab] *Silene hifacensis* Rouy ex Willk.
+- [tab] *Silene holzmannii* Heldr. ex Boiss.
+- [tab] *Silene mariana* Pau
+- [tab] *Silene orphanidis* Boiss.
+- [tab] *Silene pompeiopolitana* Gay ex. Boiss.
+- [tab] *Silene rothmaleri* Pinto da Silva
+- [tab] *Silene salsuginea* Hub.-Mor.
+- [tab] *Silene sangaria* Coode & Cullen
 - [tab] *Silene**velutina* Pourret ex Loisel.
 
 ### Chenopodiaceae
@@ -570,33 +566,33 @@ Allegato I
 - [tab] *Beta adanensis* Pamuk. apud Aellen
 - [tab] *Beta trojana* Pamuk. apud Aellen
 - [tab] *Cremnophyton lanfrancoi*Brullo et Pavone
-- [tab] *Kalidiopsis**wagenitzii* Aellen
-- [tab] *Kochia**saxicola* Guss.
-- [tab] *Microcnemum**coralloides* (Loscos & Pardo) subsp. *anatolicum* Wagenitz
-- [tab] *Salicornia**veneta* Pignatti & Lausi
-- [tab] *Salsola**anatolica* Aellen
-- [tab] *Suaeda**cucullata* Aellen
+- [tab] *Kalidiopsis wagenitzii* Aellen
+- [tab] *Kochia saxicola* Guss.
+- [tab] *Microcnemum coralloides* (Loscos & Pardo) subsp. *anatolicum* Wagenitz
+- [tab] *Salicornia veneta* Pignatti & Lausi
+- [tab] *Salsola anatolica* Aellen
+- [tab] *Suaeda cucullata* Aellen
 
 ### Cistaceae
 
-- [tab] *Helianthemum**alypoides* Losa & Rivas Goday
-- [tab] *Helianthemum**arcticum* (Grosser) Janch.
-- [tab] *Helianthemum**caput-felis* Boiss.
-- [tab] *Tuberaria**major* (Willk.) Pinto da Silva & Roseira
+- [tab] *Helianthemum alypoides* Losa & Rivas Goday
+- [tab] *Helianthemum arcticum* (Grosser) Janch.
+- [tab] *Helianthemum caput-felis* Boiss.
+- [tab] *Tuberaria major* (Willk.) Pinto da Silva & Roseira
 
 ### Compositae
 
-- [tab] *Achillea**glaberrima* Klok.
-- [tab] *Achillea**thracica* Velen.
-- [tab] *Anacyclus**latealatus* Hub.-Mor.
-- [tab] *Andryala**levitomentosa* (E. I. Nayardy) P. D. Sell
-- [tab] *Anthemis**glaberrima* (Rech. f.) Greuter
-- [tab] *Anthemis**halophila* Boiss. & Bal.
-- [tab] *Anthemis**trotzkiana* Claus ex Bunge.
-- [tab] *Artemisia**granatensis* Boiss.
-- [tab] *Artemisia**insipida* Vill.
-- [tab] *Artemisia**laciniata* Willd.
-- [tab] *Artemisia**pancicii* (Janka) Ronn.
+- [tab] *Achillea glaberrima* Klok.
+- [tab] *Achillea thracica* Velen.
+- [tab] *Anacyclus latealatus* Hub.-Mor.
+- [tab] *Andryala levitomentosa* (E. I. Nayardy) P. D. Sell
+- [tab] *Anthemis glaberrima* (Rech. f.) Greuter
+- [tab] *Anthemis halophila* Boiss. & Bal.
+- [tab] *Anthemis trotzkiana* Claus ex Bunge.
+- [tab] *Artemisia granatensis* Boiss.
+- [tab] *Artemisia insipida* Vill.
+- [tab] *Artemisia laciniata* Willd.
+- [tab] *Artemisia pancicii* (Janka) Ronn.
 - [tab] *Aster pyrenaeus* Desf. ex. DC. France
 - [tab] *Aster sibiricus* L.
 - [tab] *Carduus**myriacanthus* Salzm. ex DC.
@@ -604,146 +600,146 @@ Allegato I
 - [tab] *Carlina onopordifolia* Besser
 - [tab] *Centaurea**alba* L. subsp. *heldreichii* (Halacsy) Dostal<br> (*Centaurea heldreichii* Halacsy)
 - [tab] *Centaurea**alba* L. subsp. *princeps*(Boiss. & Heldr.)<br> Gugler (*Centaurea princeps* Boiss. & Heldr.)
-- [tab] *Centaurea**akamatis Th.**Georgiades & G. Chatzikiriakou*
-- [tab] *Centaurea**attica* Nyman subsp. *megarensis* (Halacsy & Hayek) Dostal<br> (*Centaurea megarensis* Halacsy & Hayek)
-- [tab] *Centaurea**bal**earica* J. D. Rodriguez
-- [tab] *Centaurea**borjae* Valdes-Berm. & Rivas Goday
-- [tab] *Centaurea**citricolor* Font Quer
-- [tab] *Centaurea**corymbosa* Pourret
-- [tab] *Centaurea**dubjanskyi* Iljin.
-- [tab] *Centaurea**hermannii* F. Hermann
-- [tab] *Centaurea**horrida* Badaro
-- [tab] *Centaurea**jankae* Brandza
-- [tab] *Centaurea**kalambakensis* Freyn & Sint.
-- [tab] *Centaurea**kartschiana* Scop.
-- [tab] *Centaurea**lactiflora* Halacsy
-- [tab] *Centaurea**niederi* Heldr.
-- [tab] *Centaurea**peucedanifolia* Boiss. & Orph.
-- [tab] *Centaurea**pineticola* Iljin.
-- [tab] *Centaurea**pinnata* Pau
-- [tab] *Centaurea**pontica* Prodan & E. I. Nayardy
-- [tab] *Centaurea**pseudoleucolepis* Kleop
-- [tab] *Centaurea**pulvinata* (G. Blanca) G. Blanca
-- [tab] *Centaurea**tchihatcheffii* Fich. & Mey.
-- [tab] *Crepis**crocifolia* Boiss. & Heldr.
-- [tab] *Crepis**granatensis* (Willk.) G. Blanca & M. Cueto
-- [tab] *Crepis**purpurea* Willd. Bieb.
-- [tab] *Dendranthema**zawadskyi* (Herb.) Tzvel.
+- [tab] *Centaurea akamatis Th. Georgiades & G. Chatzikiriakou*
+- [tab] *Centaurea attica* Nyman subsp. *megarensis* (Halacsy & Hayek) Dostal<br> (*Centaurea megarensis* Halacsy & Hayek)
+- [tab] *Centaurea balearica* J. D. Rodriguez
+- [tab] *Centaurea borjae* Valdes-Berm. & Rivas Goday
+- [tab] *Centaurea citricolor* Font Quer
+- [tab] *Centaurea corymbosa* Pourret
+- [tab] *Centaurea dubjanskyi* Iljin.
+- [tab] *Centaurea hermannii* F. Hermann
+- [tab] *Centaurea horrida* Badaro
+- [tab] *Centaurea jankae* Brandza
+- [tab] *Centaurea kalambakensis* Freyn & Sint.
+- [tab] *Centaurea kartschiana* Scop.
+- [tab] *Centaurea lactiflora* Halacsy
+- [tab] *Centaurea niederi* Heldr.
+- [tab] *Centaurea peucedanifolia* Boiss. & Orph.
+- [tab] *Centaurea pineticola* Iljin.
+- [tab] *Centaurea pinnata* Pau
+- [tab] *Centaurea pontica* Prodan & E. I. Nayardy
+- [tab] *Centaurea pseudoleucolepis* Kleop
+- [tab] *Centaurea pulvinata* (G. Blanca) G. Blanca
+- [tab] *Centaurea tchihatcheffii* Fich. & Mey.
+- [tab] *Crepis crocifolia* Boiss. & Heldr.
+- [tab] *Crepis granatensis* (Willk.) G. Blanca & M. Cueto
+- [tab] *Crepis purpurea* Willd. Bieb.
+- [tab] *Dendranthema zawadskyi* (Herb.) Tzvel.
 - [tab] *Erigeron**frigidus* Boiss. ex DC.
-- [tab] *Helichrysum**melitense*(Pignatti) Brulo, Lanfranco, Pavone et Ronsisvalle
-- [tab] *Helichrysum**sibthorpii* Rouy
-- [tab] *Hymenostemma**pseudanthemis* (Kunze) Willd.
+- [tab] *Helichrysum melitense*(Pignatti) Brulo, Lanfranco, Pavone et Ronsisvalle
+- [tab] *Helichrysum sibthorpii* Rouy
+- [tab] *Hymenostemma pseudanthemis* (Kunze) Willd.
 - [tab] *Hyoseris frutescens*Brullo et Pavone
-- [tab] *Jurinea**cyanoides* (L.) Reichenb.
-- [tab] *Jurinea**fontqueri* Cuatrec.
-- [tab] *Lagoseris**purpurea* (Willd.) Boiss.
-- [tab] *Lamyropsis**microcephala* (Moris) Dittrich & Greuter
-- [tab] *Leontodon**boryi* Boiss. ex DC.
+- [tab] *Jurinea cyanoides* (L.) Reichenb.
+- [tab] *Jurinea fontqueri* Cuatrec.
+- [tab] *Lagoseris purpurea* (Willd.) Boiss.
+- [tab] *Lamyropsis microcephala* (Moris) Dittrich & Greuter
+- [tab] *Leontodon boryi* Boiss. ex DC.
 - [tab] *Leontodon**microcephalus* (Boiss. ex DC.) Boiss.
 - [tab] *Leontodon**siculus* (Guss.) Finch & Sell
-- [tab] *Ligularia**sibirica* (L.) Cass.
+- [tab] *Ligularia sibirica* (L.) Cass.
 - [tab] *Palaeocyanus crassifolius*(Bertoloni) Dostál
-- [tab] *Picris**willkommii* (Schultz Bip.) Nyman
-- [tab] *Santolina**elegans* Boiss. ex DC.
-- [tab] *Senecio**elodes* Boiss. ex DC.
-- [tab] *Senecio**nevadensis* Boiss. & Reuter
-- [tab] *Serratula**tanaitica* P. Smirn.
-- [tab] *Sonchus**erzincanicus* Matthews
-- [tab] *Wagenitzia**lancifolia* (Sieber ex Sprengel) Dostal
+- [tab] *Picris willkommii* (Schultz Bip.) Nyman
+- [tab] *Santolina elegans* Boiss. ex DC.
+- [tab] *Senecio elodes* Boiss. ex DC.
+- [tab] *Senecio nevadensis* Boiss. & Reuter
+- [tab] *Serratula tanaitica* P. Smirn.
+- [tab] *Sonchus erzincanicus* Matthews
+- [tab] *Wagenitzia lancifolia* (Sieber ex Sprengel) Dostal
 
 ### Convolvulaceae
 
-- [tab] *Convolvulus**argyrothamnos* Greuter
-- [tab] *Convolvulus**pulvinatus* Sa’ad
+- [tab] *Convolvulus argyrothamnos* Greuter
+- [tab] *Convolvulus pulvinatus* Sa’ad
 
 ### Cruciferae
 
-- [tab] *Alyssum**akamasicum* B. L. Burtt
-- [tab] *Alyssum**borzaeanum* E. I. Nayardy
-- [tab] *Alyssum**pyrenaicum* Lapeyr. (*Ptilotrichum pyrenaicum* [Lapeyr.] Boiss.)
-- [tab] *Arabis**kennedyae* Meikle
-- [tab] *Armoracia**macrocarpa* (Waldst. & Kit.) Kit. ex Baumg.
-- [tab] *Aurinia**uechtritziana* (Bornm.) Cullen et T. R. Dudley
-- [tab] *Biscutella**neustriaca* Bonnet
-- [tab] *Boleum**asperum* (Pers.) Desvaux
-- [tab] *Brassica**glabrescens* Poldini
-- [tab] *Brassica**hilarionis* Post
-- [tab] *Brassica**insularis* Moris
-- [tab] *Brassica**macrocarpa* Guss.
-- [tab] *Brassica**sylvestris* (I.) Mill. subsp. *taurica* Tzvel.
-- [tab] *Braya**purpurasceus* (R. Br.) Bunge
-- [tab] *Cochlearia**polonica* Fröhlich
+- [tab] *Alyssum akamasicum* B. L. Burtt
+- [tab] *Alyssum borzaeanum* E. I. Nayardy
+- [tab] *Alyssum pyrenaicum* Lapeyr. (*Ptilotrichum pyrenaicum* [Lapeyr.] Boiss.)
+- [tab] *Arabis kennedyae* Meikle
+- [tab] *Armoracia macrocarpa* (Waldst. & Kit.) Kit. ex Baumg.
+- [tab] *Aurinia uechtritziana* (Bornm.) Cullen et T. R. Dudley
+- [tab] *Biscutella neustriaca* Bonnet
+- [tab] *Boleum asperum* (Pers.) Desvaux
+- [tab] *Brassica glabrescens* Poldini
+- [tab] *Brassica hilarionis* Post
+- [tab] *Brassica insularis* Moris
+- [tab] *Brassica macrocarpa* Guss.
+- [tab] *Brassica sylvestris* (I.) Mill. subsp. *taurica* Tzvel.
+- [tab] *Braya purpurasceus* (R. Br.) Bunge
+- [tab] *Cochlearia polonica* Fröhlich
 - [tab] *Coincya**rupestris* Rouy (*Hutera rupestris* P. Porta)
 - [tab] *Coronopus**navasii* Pau
 - [tab] *Crambe**koktebelica* (Junge) N. Busch.
 - [tab] *Crambe**litwinonowii* K. Gross.
 - [tab] *Diplotaxis**ibicensis* (Pau) Gomez-Campo
-- [tab] *Diplotaxis**siettiana* Maire
-- [tab] *Draba**dorneri* Heuffel
-- [tab] *Erucastrum**palustre* (Pirona) Vis.
-- [tab] *Erysimum**pieninicum* (Zapal.) Pawl.
-- [tab] *Iberis**arbuscula* Runemark
-- [tab] *Ionopsidium**acaule* (Desf.) Reichemb.
-- [tab] *Ionopsidium**savianum* (Caruel) Ball ex Arcang.
-- [tab] *Lepidium**turczaninowii* Lipsky.
-- [tab] *Murbeckiella**sousae* Rothm.
-- [tab] *Schivereckia**podolica* (Besser) Andrz.
+- [tab] *Diplotaxis siettiana* Maire
+- [tab] *Draba dorneri* Heuffel
+- [tab] *Erucastrum palustre* (Pirona) Vis.
+- [tab] *Erysimum pieninicum* (Zapal.) Pawl.
+- [tab] *Iberis arbuscula* Runemark
+- [tab] *Ionopsidium acaule* (Desf.) Reichemb.
+- [tab] *Ionopsidium savianum* (Caruel) Ball ex Arcang.
+- [tab] *Lepidium turczaninowii* Lipsky.
+- [tab] *Murbeckiella sousae* Rothm.
+- [tab] *Schivereckia podolica* (Besser) Andrz.
 - [tab] *Sisymbrium**cavanillesianum* Valdes & Castroviejo<br> (*S. matritense* P. W. Ball & Heywood)
-- [tab] *Sisymbrium**confertum* Stev.
-- [tab] *Sisymbrium**supinum* L.
-- [tab] *Thlaspi**cariense* A. Carlström
-- [tab] *Thlaspi**jankae* A. Kern
+- [tab] *Sisymbrium confertum* Stev.
+- [tab] *Sisymbrium supinum* L.
+- [tab] *Thlaspi cariense* A. Carlström
+- [tab] *Thlaspi jankae* A. Kern
 
 ### Cyperaceae
 
 - [tab] *Carex secalina*Willd. ex Wahlenb.
-- [tab] *Eleocharis**carniolica* Koch
+- [tab] *Eleocharis carniolica* Koch
 
 ### Dioscoreaceae
 
-- [tab] *Borderea**chouardii* (Gaussen) Heslot
+- [tab] *Borderea chouardii* (Gaussen) Heslot
 
 ### Dipsacaceae
 
-- [tab] *Dipsacus**cephalarioides* Mathews & Kupicha
+- [tab] *Dipsacus cephalarioides* Mathews & Kupicha
 
 ### Droseraceae
 
-- [tab] *Aldrovanda**vesiculosa* L.
+- [tab] *Aldrovanda vesiculosa* L.
 
 ### Ericaceae
 
-- [tab] *Vaccinium**arctostaphylos* L.
+- [tab] *Vaccinium arctostaphylos* L.
 
 ### Euphorbiaceae
 
-- [tab] *Euphorbia**margalidiana* Kuhbier & Lewejohann
-- [tab] *Euphorbia**nevadensis* Boiss. & Reuter
+- [tab] *Euphorbia margalidiana* Kuhbier & Lewejohann
+- [tab] *Euphorbia nevadensis* Boiss. & Reuter
 
 ### Gentianaceae
 
-- [tab] *Centaurium**rigualii* Esteve Chueca
-- [tab] *Centaurium**somedanum* Lainz
-- [tab] *Gentiana**liguistica* R. de Vilm. Chopinet
-- [tab] *Gentianella**anglica* (Pugsley) E. F. Warburg
+- [tab] *Centaurium rigualii* Esteve Chueca
+- [tab] *Centaurium somedanum* Lainz
+- [tab] *Gentiana liguistica* R. de Vilm. Chopinet
+- [tab] *Gentianella anglica* (Pugsley) E. F. Warburg
 
 ### Geraniaceae
 
-- [tab] *Erodium**astragaloides* Boiss. & Reuter
-- [tab] *Erodium**chrysanthum* L’Herit. ex DC.
-- [tab] *Erodium**paularense* Fernandez-Gonzalez & Izco
-- [tab] *Erodium**rupicola* Boiss
+- [tab] *Erodium astragaloides* Boiss. & Reuter
+- [tab] *Erodium chrysanthum* L’Herit. ex DC.
+- [tab] *Erodium paularense* Fernandez-Gonzalez & Izco
+- [tab] *Erodium rupicola* Boiss
 
 ### Gesneriaceae
 
-- [tab] *Haberlea**rhodopensis* Friv.
-- [tab] *Jankaea**heldreichii* (Boiss.) Boiss.
-- [tab] *Ramonda**serbica* Pancic
+- [tab] *Haberlea rhodopensis* Friv.
+- [tab] *Jankaea heldreichii* (Boiss.) Boiss.
+- [tab] *Ramonda serbica* Pancic
 
 ### Gramineae
 
-- [tab] *Avenula**hackelii* (Henriq.) Holub
-- [tab] *Bromus**bromoideus* (Lej.) Crepin
+- [tab] *Avenula hackelii* (Henriq.) Holub
+- [tab] *Bromus bromoideus* (Lej.) Crepin
 - [tab] *Bromus**grossus* Desf. ex DC.
 - [tab] *Bromus**interruptus* (Hackel) Druce
 - [tab] *Bromus**moesiacus* Velen.
@@ -754,398 +750,398 @@ Allegato I
 - [tab] *Micropyropsis**tuberosa* Romero-Zarco Cabezudo
 - [tab] *Poa granitica* Br.-Bl.
 - [tab] *Poa riphaea* (Ascherson et Graebner) Fritsch
-- [tab] *Puccinellia**pungens* (Pau) Paunero
-- [tab] *Stipa**austroitalica* Martinovsky
-- [tab] *Stipa**bavarica* Martinovsky & H. Scholz
-- [tab] *Stipa**danubialis* Dihoru & Roman
-- [tab] *Stipa**styriaca* Martinovsky
-- [tab] *Stipa**syreistschikowii* P. Smirn.
-- [tab] *Trisetum**subalpestre* (Hartm.) Neuman
+- [tab] *Puccinellia pungens* (Pau) Paunero
+- [tab] *Stipa austroitalica* Martinovsky
+- [tab] *Stipa bavarica* Martinovsky & H. Scholz
+- [tab] *Stipa danubialis* Dihoru & Roman
+- [tab] *Stipa styriaca* Martinovsky
+- [tab] *Stipa syreistschikowii* P. Smirn.
+- [tab] *Trisetum subalpestre* (Hartm.) Neuman
 
 ### Grossulariaceae
 
-- [tab] *Ribes**sardoum* Martelli
+- [tab] *Ribes sardoum* Martelli
 
 ### Hypericaceae
 
-- [tab] *Hypericum**aciferum* (Greuter) N. K. B. Robson
+- [tab] *Hypericum aciferum* (Greuter) N. K. B. Robson
 - [tab] *Hypericum**salsugineum* Robson & Hub.-Mor.
 
 ### Iridaceae
 
 - [tab] *Crocus**abantensis* T. Baytop & Mathew
-- [tab] *Crocus**cyprius* Boiss. & Kotschy
-- [tab] *Crocus**etruscus* Parl.
-- [tab] *Crocus**hartmannianus* Holmboe
+- [tab] *Crocus cyprius* Boiss. & Kotschy
+- [tab] *Crocus etruscus* Parl.
+- [tab] *Crocus hartmannianus* Holmboe
 - [tab] *Crocus**robertianus* C. D. Brickell
-- [tab] *Gladiolus**felicis* Mirek
+- [tab] *Gladiolus felicis* Mirek
 - [tab] *Iris marsica* Ricci & Colasante
 
 ### Labiatae
 
-- [tab] *Dracocephalum**austriacum* L.
+- [tab] *Dracocephalum austriacum* L.
 - [tab] *Dracocephalum ruyschiana* L.
-- [tab] *Micromeria**taygetea* P. H. Davis
-- [tab] *Nepeta**dirphya* (Boiss.) Heldr. ex Halacsy
-- [tab] *Nepeta**sphaciotica* P. H. Davis
-- [tab] *Origanum**cordifolium* (Auch. & Montbr.) Vogel (*Amaracus cordifolium*<br> Montr. & Auch.)
-- [tab] *Origanum**dictamnus* L.
-- [tab] *Origanum**scabrum* Boiss. & Heldr.
-- [tab] *Phlomis**brevibracteata* Turrill
-- [tab] *Phlomis**cypria* Post
-- [tab] *Rosmarinus**tomentosus* Hub.-Mor. & Maire
-- [tab] *Salvia**crassifolia* Sibth. & Smith
-- [tab] *Sideritis**cypria* Post
-- [tab] *Sideritis**incana* L. subsp. *glauca* (Cav.) Malagarriga
-- [tab] *Sideritis**javalambrensis* Pau
-- [tab] *Sideritis**serrata* Cav. ex Lag.
-- [tab] *Teucrium**charidemi* Sandwith
-- [tab] *Teucrium**lamiifolium* D’Urv.
-- [tab] *Teucrium**lepicephalum* Pau
-- [tab] *Teucrium**turredanum* Losa & Rivas Goday
-- [tab] *Thymus**aznavourii* Velen.
-- [tab] *Thymus**camphoratus* Hoffmanns. & Link
-- [tab] *Thymus**carnosus* Boiss.
-- [tab] *Thymus**cephalotos* L.
+- [tab] *Micromeria taygetea* P. H. Davis
+- [tab] *Nepeta dirphya* (Boiss.) Heldr. ex Halacsy
+- [tab] *Nepeta sphaciotica* P. H. Davis
+- [tab] *Origanum cordifolium* (Auch. & Montbr.) Vogel (*Amaracus cordifolium*<br> Montr. & Auch.)
+- [tab] *Origanum dictamnus* L.
+- [tab] *Origanum scabrum* Boiss. & Heldr.
+- [tab] *Phlomis brevibracteata* Turrill
+- [tab] *Phlomis cypria* Post
+- [tab] *Rosmarinus tomentosus* Hub.-Mor. & Maire
+- [tab] *Salvia crassifolia* Sibth. & Smith
+- [tab] *Sideritis cypria* Post
+- [tab] *Sideritis incana* L. subsp. *glauca* (Cav.) Malagarriga
+- [tab] *Sideritis javalambrensis* Pau
+- [tab] *Sideritis serrata* Cav. ex Lag.
+- [tab] *Teucrium charidemi* Sandwith
+- [tab] *Teucrium lamiifolium* D’Urv.
+- [tab] *Teucrium lepicephalum* Pau
+- [tab] *Teucrium turredanum* Losa & Rivas Goday
+- [tab] *Thymus aznavourii* Velen.
+- [tab] *Thymus camphoratus* Hoffmanns. & Link
+- [tab] *Thymus carnosus* Boiss.
+- [tab] *Thymus cephalotos* L.
 
 ### Leguminosae
 
-- [tab] *Anthyllis**hystrix* Cardona, Contandr. & E. Sierra
-- [tab] *Astragalus**aitosensis* Ivanisch.
-- [tab] *Astragalus**algarbiensis* Coss. ex Bunge
-- [tab] *Astragalus**aquilanus* Anzalone
-- [tab] *Astragalus**centralpinus* Braun-Blanquet
-- [tab] *Astragalus**kungurensis* Boriss.
-- [tab] *Astragalus**macrocarpus* DC. subsp. l*efkarensis* Agerer-Kirchoff & Meikle
-- [tab] *Astragalus**maritimus* Moris
-- [tab] *Astragalus**peterfii* Jav.
-- [tab] *Astragalus**physocalyx* Fischer
-- [tab] *Astragalus**psedopurpureus* Gusul.
-- [tab] *Astragalus**setosulus* Gontsch.
-- [tab] *Astragalus**tanaiticus* C. Koch.
-- [tab] *Astragalus**tremolsianus* Pau
-- [tab] *Astragalus**verrucosus* Moris
+- [tab] *Anthyllis hystrix* Cardona, Contandr. & E. Sierra
+- [tab] *Astragalus aitosensis* Ivanisch.
+- [tab] *Astragalus algarbiensis* Coss. ex Bunge
+- [tab] *Astragalus aquilanus* Anzalone
+- [tab] *Astragalus centralpinus* Braun-Blanquet
+- [tab] *Astragalus kungurensis* Boriss.
+- [tab] *Astragalus macrocarpus* DC. subsp. l*efkarensis* Agerer-Kirchoff & Meikle
+- [tab] *Astragalus maritimus* Moris
+- [tab] *Astragalus peterfii* Jav.
+- [tab] *Astragalus physocalyx* Fischer
+- [tab] *Astragalus psedopurpureus* Gusul.
+- [tab] *Astragalus setosulus* Gontsch.
+- [tab] *Astragalus tanaiticus* C. Koch.
+- [tab] *Astragalus tremolsianus* Pau
+- [tab] *Astragalus verrucosus* Moris
 - [tab] *Cytisus**aeolicus* Guss. ex Lindl.
-- [tab] *Genista**dorycnifolia* Font Quer
-- [tab] *Genista**holopetala* (Fleischm. ex Koch) Baldacci
-- [tab] *Genista**tetragona* Bess.
-- [tab] *Glycyrrhiza**iconica* Hub.-Mor.
-- [tab] *Hedysarum**razoumovianum* Fisch. et Helm.
-- [tab] *Ononis**maweana* Ball
-- [tab] *Oxytropis**deflexa* (Pallas) DC. subsp. *norvegica*Nordh.
-- [tab] *Sphaerophysa**kotschyana* Boiss.
-- [tab] *Thermopsis**turcica* Kit Tan, Vural & Küçüködü
-- [tab] *Trifolium**banaticum* (Heuffel) Majovsky
-- [tab] *Trifolium**pachycalyx* Zoh.
-- [tab] *Trifolium**saxatile* All.
-- [tab] *Trigonella**arenicola* Hub.-Mor.
-- [tab] *Trigonella**halophila* Boiss.
-- [tab] *Trigonella**polycarpa* Boiss. & Heldr.
-- [tab] *Vicia**bifoliolata* J. D. Rodriguez
+- [tab] *Genista dorycnifolia* Font Quer
+- [tab] *Genista holopetala* (Fleischm. ex Koch) Baldacci
+- [tab] *Genista tetragona* Bess.
+- [tab] *Glycyrrhiza iconica* Hub.-Mor.
+- [tab] *Hedysarum razoumovianum* Fisch. et Helm.
+- [tab] *Ononis maweana* Ball
+- [tab] *Oxytropis deflexa* (Pallas) DC. subsp. *norvegica*Nordh.
+- [tab] *Sphaerophysa kotschyana* Boiss.
+- [tab] *Thermopsis turcica* Kit Tan, Vural & Küçüködü
+- [tab] *Trifolium banaticum* (Heuffel) Majovsky
+- [tab] *Trifolium pachycalyx* Zoh.
+- [tab] *Trifolium saxatile* All.
+- [tab] *Trigonella arenicola* Hub.-Mor.
+- [tab] *Trigonella halophila* Boiss.
+- [tab] *Trigonella polycarpa* Boiss. & Heldr.
+- [tab] *Vicia bifoliolata* J. D. Rodriguez
 
 ### Lentibulariaceae
 
-- [tab] *Pinguicula**crystallina* Sibth. & Sm.
-- [tab] *Pinguicula**nevadensis* (Lindb.) Casper
+- [tab] *Pinguicula crystallina* Sibth. & Sm.
+- [tab] *Pinguicula nevadensis* (Lindb.) Casper
 
 ### Liliaceae
 
-- [tab] *Allium**grosii* Font Quer
-- [tab] *Allium**regelianum* A. Beck.
-- [tab] *Allium**vuralii* Kit Tan
-- [tab] *Androcymbium**europaeum* (Lange) K. Richter
-- [tab] *Androcymbium**rechingeri* Greuter
-- [tab] *Asparagus**lycaonicus* Davis
-- [tab] *Asphodelus**bento-rainhae* Pinto da Silva
-- [tab] *Chionodoxa**lochiae* Meikle
-- [tab] *Chionodoxa**luciliae* Boiss.
-- [tab] *Colchicum**arenarium* Waldst. & Kit.
-- [tab] *Colchicum**corsicum* Baker
-- [tab] *Colchicum**cousturieri* Greuter
-- [tab] *Colchicum**davidovii* Stef.
-- [tab] *Colchicum**fominii* Bordz.
-- [tab] *Colchicum**micranthum* Boiss.
-- [tab] *Fritillaria**conica* Boiss.
-- [tab] *Fritillaria**drenovskii* Degen & Stoy.
-- [tab] *Fritillaria**epirotica* Turrill ex Rix
-- [tab] *Fritillaria**euboeica* (Rix Doerfler) Rix
-- [tab] *Fritillaria**graeca* Boiss.
-- [tab] *Fritillaria**gussichiae* (Degen & Doerfler) Rix
-- [tab] *Fritillaria**montana* Hoppe.
-- [tab] *Fritillaria**obliqua* Ker-Gawl.
-- [tab] *Fritillaria**rhodocanakis* Orph. ex Baker
-- [tab] *Fritillaria**tuntasia* Heldr. ex Halacsy
-- [tab] *Lilium**jankae* A. Kerner
-- [tab] *Lilium**rhodopaeum* Delip.
-- [tab] *Muscari**gussonei* (Parl.) Tod.
-- [tab] *Ornithogalum**reverchonii* Lange
-- [tab] *Scilla**morrisii* Meikle
-- [tab] *Scilla**odorata* Link
-- [tab] *Tulipa**cypria* Stapf
-- [tab] *Tulipa**goulimya* Sealy & Turrill
-- [tab] *Tulipa**hungarica* Borbas
-- [tab] *Tulipa**praecox* Ten.
-- [tab] *Tulipa**sprengeri* Baker
+- [tab] *Allium grosii* Font Quer
+- [tab] *Allium regelianum* A. Beck.
+- [tab] *Allium vuralii* Kit Tan
+- [tab] *Androcymbium europaeum* (Lange) K. Richter
+- [tab] *Androcymbium rechingeri* Greuter
+- [tab] *Asparagus lycaonicus* Davis
+- [tab] *Asphodelus bento-rainhae* Pinto da Silva
+- [tab] *Chionodoxa lochiae* Meikle
+- [tab] *Chionodoxa luciliae* Boiss.
+- [tab] *Colchicum arenarium* Waldst. & Kit.
+- [tab] *Colchicum corsicum* Baker
+- [tab] *Colchicum cousturieri* Greuter
+- [tab] *Colchicum davidovii* Stef.
+- [tab] *Colchicum fominii* Bordz.
+- [tab] *Colchicum micranthum* Boiss.
+- [tab] *Fritillaria conica* Boiss.
+- [tab] *Fritillaria drenovskii* Degen & Stoy.
+- [tab] *Fritillaria epirotica* Turrill ex Rix
+- [tab] *Fritillaria euboeica* (Rix Doerfler) Rix
+- [tab] *Fritillaria graeca* Boiss.
+- [tab] *Fritillaria gussichiae* (Degen & Doerfler) Rix
+- [tab] *Fritillaria montana* Hoppe.
+- [tab] *Fritillaria obliqua* Ker-Gawl.
+- [tab] *Fritillaria rhodocanakis* Orph. ex Baker
+- [tab] *Fritillaria tuntasia* Heldr. ex Halacsy
+- [tab] *Lilium jankae* A. Kerner
+- [tab] *Lilium rhodopaeum* Delip.
+- [tab] *Muscari gussonei* (Parl.) Tod.
+- [tab] *Ornithogalum reverchonii* Lange
+- [tab] *Scilla morrisii* Meikle
+- [tab] *Scilla odorata* Link
+- [tab] *Tulipa cypria* Stapf
+- [tab] *Tulipa goulimya* Sealy & Turrill
+- [tab] *Tulipa hungarica* Borbas
+- [tab] *Tulipa praecox* Ten.
+- [tab] *Tulipa sprengeri* Baker
 
 ### Linaceae
 
-- [tab] *Linum**dolomiticum* Borbas
+- [tab] *Linum dolomiticum* Borbas
 
 ### Lythraceae
 
-- [tab] *Lythrum**flexuosum* Lag.
-- [tab] *Lythrum**thesioides* M. Bieb.
+- [tab] *Lythrum flexuosum* Lag.
+- [tab] *Lythrum thesioides* M. Bieb.
 
 ### Malvaceae
 
-- [tab] *Kosteletzkya**pentacarpos* (L.) Ledeb.
+- [tab] *Kosteletzkya pentacarpos* (L.) Ledeb.
 
 ### Najadaceae
 
-- [tab] *Caulinia**tenuissima* (A. br. ex Magnus) Tzvel.
-- [tab] *Najas**flexilis* (Willd.) Rostk. & W. L. Schmidt
-- [tab] *Najas**tenuissima* (A. Braun) Magnus
+- [tab] *Caulinia tenuissima* (A. br. ex Magnus) Tzvel.
+- [tab] *Najas flexilis* (Willd.) Rostk. & W. L. Schmidt
+- [tab] *Najas tenuissima* (A. Braun) Magnus
 
 ### Oleaceae
 
-- [tab] *Syringa**josikaea* Jacq. fil.
+- [tab] *Syringa josikaea* Jacq. fil.
 
 ### Orchidaceae
 
-- [tab] *Cephalanthera**cucullata* Boiss. & Heldr.
-- [tab] *Comperia**comperiana* (Steven) Aschers. & Graebner
-- [tab] *Cypripedium**calceolus* L.
-- [tab] *Dactylorhiza**chuhensis* Renz & Taub.
-- [tab] *Himantoglossum**caprinum* (Bieb.) C. Koch.
-- [tab] *Liparis**loeselii* (L.) Rich.
-- [tab] *Ophrys**argolica* Fleischm.
-- [tab] *Ophrys**isaura* Renz & Taub.
-- [tab] *Ophrys**kotschyi* Fleischm. & Soo
-- [tab] *Ophrys**lunulata* Parl.
-- [tab] *Ophrys**lycia* Renz & Taub.
+- [tab] *Cephalanthera cucullata* Boiss. & Heldr.
+- [tab] *Comperia comperiana* (Steven) Aschers. & Graebner
+- [tab] *Cypripedium calceolus* L.
+- [tab] *Dactylorhiza chuhensis* Renz & Taub.
+- [tab] *Himantoglossum caprinum* (Bieb.) C. Koch.
+- [tab] *Liparis loeselii* (L.) Rich.
+- [tab] *Ophrys argolica* Fleischm.
+- [tab] *Ophrys isaura* Renz & Taub.
+- [tab] *Ophrys kotschyi* Fleischm. & Soo
+- [tab] *Ophrys lunulata* Parl.
+- [tab] *Ophrys lycia* Renz & Taub.
 - [tab] *Ophrys oestrifera*Bieb.
 - [tab] *Ophrys taurica* (Aggeenko) Nevski
 - [tab] *Orchis provincialis*Balb.
-- [tab] *Orchis**punctulata* Stev. ex Lindl.
-- [tab] *Platanthera**obtusata* (Pursh) Lindl. subsp. *oligantha* (Turcz.) Hulten
+- [tab] *Orchis punctulata* Stev. ex Lindl.
+- [tab] *Platanthera obtusata* (Pursh) Lindl. subsp. *oligantha* (Turcz.) Hulten
 - [tab] *Spiranthes**aestivalis* (Poiret) L. C. M. Richard
 - [tab] *Steveniella**satyrioides* (Stev.) Schlechter.
 
 ### Paeoniaceae
 
 - [tab] *Paeonia**cambessedesii* (Willk.) Willk.
-- [tab] *Paeonia**clusii* F. C. Stern subsp. *rhodia* (Stearn) Tzanoudakis
-- [tab] *Paeonia**officinalis* L. subsp. *banatica* (Rochel) Soo
-- [tab] *Paeonia**parnassica* Tzanoudakis
-- [tab] *Paeonia**tenuifolia* L.
+- [tab] *Paeonia clusii* F. C. Stern subsp. *rhodia* (Stearn) Tzanoudakis
+- [tab] *Paeonia officinalis* L. subsp. *banatica* (Rochel) Soo
+- [tab] *Paeonia parnassica* Tzanoudakis
+- [tab] *Paeonia tenuifolia* L.
 
 ### Palmae
 
-- [tab] *Phoenix**theophrasti* Greuter
+- [tab] *Phoenix theophrasti* Greuter
 
 ### Papaveraceae
 
-- [tab] *Papaver**lapponicum* (Tolm.) Nordh.
-- [tab] *Rupicapnos**africana* (Lam.) Pomel
+- [tab] *Papaver lapponicum* (Tolm.) Nordh.
+- [tab] *Rupicapnos africana* (Lam.) Pomel
 
 ### Plumbaginaceae
 
-- [tab] *Armeria**pseudarmeria* (Murray) Mansfeld
-- [tab] *Armeria**rouyana* Daveau
-- [tab] *Armeria**soleirolii* (Duby) Godron
-- [tab] *Armeria**velutina* Welv. ex Boiss. & Reuter
-- [tab] *Limonium**anatolicum* Hedge
-- [tab] *Limonium**tamaricoides* Bokhari
+- [tab] *Armeria pseudarmeria* (Murray) Mansfeld
+- [tab] *Armeria rouyana* Daveau
+- [tab] *Armeria soleirolii* (Duby) Godron
+- [tab] *Armeria velutina* Welv. ex Boiss. & Reuter
+- [tab] *Limonium anatolicum* Hedge
+- [tab] *Limonium tamaricoides* Bokhari
 
 ### Polemoniaceae
 
-- [tab] *Polemonium**boreale* Adams
+- [tab] *Polemonium boreale* Adams
 
 ### Polygonaceae
 
-- [tab] *Polygonum**praelongum* Coode & Cullen
-- [tab] *Rheum**rhaponticum* L.**
-- [tab] *Rumex**rupestris* Le Gall
+- [tab] *Polygonum praelongum* Coode & Cullen
+- [tab] *Rheum rhaponticum* L.**
+- [tab] *Rumex rupestris* Le Gall
 
 ### Posidoniacea
 
-- [tab] *Posidonia**oceanica* (Med.)
+- [tab] *Posidonia oceanica* (Med.)
 
 ### Primulaceae
 
-- [tab] *Androsace**cylindrica* DC.
-- [tab] *Androsace**mathildae* Levier
-- [tab] *Androsace**pyrenaica* Lam.
-- [tab] *Cyclamen**coum* Mill.
-- [tab] *Cyclamen**kuznetzovii* Kotov et Czernova.
-- [tab] *Cyclamen**mirabile* Hildebr.
-- [tab] *Lysimachia**minoricensis* J. D. Rodriguez
-- [tab] *Primula**apennina* Widmer
-- [tab] *Primula**deorum* Velen.
-- [tab] *Primula**frondosa* Janka
-- [tab] *Primula**egaliksensis* Wormsk.
-- [tab] *Primula**glaucescens* Moretti
-- [tab] *Primula**palinuri* Petagna
-- [tab] *Primula**spectabilis* Tratt.
-- [tab] *Primula**wulfeniana* Scot subsp. *baumgarteniana*(Degen & Moesz) Ludi
-- [tab] *Soldanella**villosa* Darracq
+- [tab] *Androsace cylindrica* DC.
+- [tab] *Androsace mathildae* Levier
+- [tab] *Androsace pyrenaica* Lam.
+- [tab] *Cyclamen coum* Mill.
+- [tab] *Cyclamen kuznetzovii* Kotov et Czernova.
+- [tab] *Cyclamen mirabile* Hildebr.
+- [tab] *Lysimachia minoricensis* J. D. Rodriguez
+- [tab] *Primula apennina* Widmer
+- [tab] *Primula deorum* Velen.
+- [tab] *Primula frondosa* Janka
+- [tab] *Primula egaliksensis* Wormsk.
+- [tab] *Primula glaucescens* Moretti
+- [tab] *Primula palinuri* Petagna
+- [tab] *Primula spectabilis* Tratt.
+- [tab] *Primula wulfeniana* Scot subsp. *baumgarteniana*(Degen & Moesz) Ludi
+- [tab] *Soldanella villosa* Darracq
 
 ### Ranunculaceae
 
-- [tab] *Aconitum**corsicum* Gayer
-- [tab] *Aconitum**flerovii* Steinb.
-- [tab] *Aconitum**lasiocarpum* (Reichenb.) Gayer
-- [tab] *Adonis**cyllenea* Boiss., Heldr. & Orph.
-- [tab] *Adonis**distorta* Ten.
-- [tab] *Anemone**uralense* Nevski.
-- [tab] *Aquilegia**bertolonii* Schott
-- [tab] *Aquilegia**kitaibelii* Schott
-- [tab] *Aquilegia**ottonis* subsp.*taygetea* (Orph.) Strid
-- [tab] *Aquilegia**pyrenaica* DC. subsp. *cazorlensis* (Heywood) Galiano & Rivas<br> Martinez (*Aquilegia cazorlensis* Heywood)
-- [tab] *Consolida**samia* P. H. Davis
+- [tab] *Aconitum corsicum* Gayer
+- [tab] *Aconitum flerovii* Steinb.
+- [tab] *Aconitum lasiocarpum* (Reichenb.) Gayer
+- [tab] *Adonis cyllenea* Boiss., Heldr. & Orph.
+- [tab] *Adonis distorta* Ten.
+- [tab] *Anemone uralense* Nevski.
+- [tab] *Aquilegia bertolonii* Schott
+- [tab] *Aquilegia kitaibelii* Schott
+- [tab] *Aquilegia ottonis* subsp.*taygetea* (Orph.) Strid
+- [tab] *Aquilegia pyrenaica* DC. subsp. *cazorlensis* (Heywood) Galiano & Rivas<br> Martinez (*Aquilegia cazorlensis* Heywood)
+- [tab] *Consolida samia* P. H. Davis
 - [tab] *Delphinium**caseyi* B. L. Burtt
 - [tab] *Pulsatilla**grandis* Wend. (*Pulsatilla halleri* [All.] Willd. subsp. *grandis*<br> [Wend.] Meikle)
-- [tab] *Pulsatilla**patens* (L.) Miller
-- [tab] *Pulsatilla**slavica* G. Reuss
-- [tab] *Ranunculus**fontanus* C. Presl
-- [tab] *Ranunculus**kykkoensis* Meikle
-- [tab] *Ranunculus**weyleri* Mares
+- [tab] *Pulsatilla patens* (L.) Miller
+- [tab] *Pulsatilla slavica* G. Reuss
+- [tab] *Ranunculus fontanus* C. Presl
+- [tab] *Ranunculus kykkoensis* Meikle
+- [tab] *Ranunculus weyleri* Mares
 
 ### Resedaceae
 
-- [tab] *Reseda**decursiva* Forssk. Gibraltar
+- [tab] *Reseda decursiva* Forssk. Gibraltar
 
 ### Rosaceae
 
-- [tab] *Crataegus**dikmensis* Pojark
-- [tab] *Geum**bulgaricum* Panc.
-- [tab] *Potentilla**delphinensis* Gren. & Godron
-- [tab] *Potentilla**emilii-popii* E. I. Nayardy
-- [tab] *Potentilla**silesiaca* Uechtr.
-- [tab] *Pyrus**anatolica* Browicz
+- [tab] *Crataegus dikmensis* Pojark
+- [tab] *Geum bulgaricum* Panc.
+- [tab] *Potentilla delphinensis* Gren. & Godron
+- [tab] *Potentilla emilii-popii* E. I. Nayardy
+- [tab] *Potentilla silesiaca* Uechtr.
+- [tab] *Pyrus anatolica* Browicz
 
 ### Rubiaceae
 
-- [tab] *Galium**cracoviense* Ehrend.
-- [tab] *Galium**globuliferum* Hub.-Mor. & Reese
-- [tab] *Galium**litorale* Guss.
-- [tab] *Galium**moldavicum* (Dobrescu) Franco
-- [tab] *Galium**rhodopeum* Velen.
-- [tab] *Galium**viridiflorum* Boiss. & Reuter
+- [tab] *Galium cracoviense* Ehrend.
+- [tab] *Galium globuliferum* Hub.-Mor. & Reese
+- [tab] *Galium litorale* Guss.
+- [tab] *Galium moldavicum* (Dobrescu) Franco
+- [tab] *Galium rhodopeum* Velen.
+- [tab] *Galium viridiflorum* Boiss. & Reuter
 
 ### Santalaceae
 
-- [tab] *Thesium**ebracteatum* Hayne
+- [tab] *Thesium ebracteatum* Hayne
 
 ### Saxifragaceae
 
-- [tab] *Saxifraga**berica* (Beguinot) D. A. Webb
-- [tab] *Saxifraga**cintrana* Kuzinsky ex Willk.
-- [tab] *Saxifraga**florulenta* Moretti
-- [tab] *Saxifraga**hirculus* L.
-- [tab] *Saxifraga**presolanensis* Engl.
-- [tab] *Saxifraga**tombeanensis* Boiss. ex Engl.
-- [tab] *Saxifraga**valdensis* DC.
-- [tab] *Saxifraga**vayredana* Luizet
+- [tab] *Saxifraga berica* (Beguinot) D. A. Webb
+- [tab] *Saxifraga cintrana* Kuzinsky ex Willk.
+- [tab] *Saxifraga florulenta* Moretti
+- [tab] *Saxifraga hirculus* L.
+- [tab] *Saxifraga presolanensis* Engl.
+- [tab] *Saxifraga tombeanensis* Boiss. ex Engl.
+- [tab] *Saxifraga valdensis* DC.
+- [tab] *Saxifraga vayredana* Luizet
 
 ### Scrophulariaceae
 
-- [tab] *Antirrhinum**charidemi* Lange
-- [tab] *Euphrasia**marchesettii* Wettst. ex Marches.
-- [tab] *Linaria**algarviana* Chav.
-- [tab] *Linaria**ficalhoana* Rouy
-- [tab] *Linaria**flava* (Poiret) Desf.
-- [tab] *Linaria**hellenica* Turril
-- [tab] *Linaria**loeselii* Schweigger
-- [tab] *Linaria**pseudolaxiflora*Lojacono
-- [tab] *Linaria**ricardoi* Cout.
-- [tab] *Linaria**tursica* B. Valdes & Cabezudo
-- [tab] *Lindernia**procumbens* (Krocker) Philcox
-- [tab] *Odontites**granatensis* Boiss.
-- [tab] *Pedicularis**sudetica* Willd.
-- [tab] *Verbascum**afyonense* Hub.-Mor.
-- [tab] *Verbascum**basivelatum* Hub.-Mor.
-- [tab] *Verbascum**cylleneum* (Boiss. & Heldr.) Kuntze
-- [tab] *Verbascum**degenii* Hal.
-- [tab] *Verbascum**purpureum* (Janka) Hub.-Mor.
-- [tab] *Verbascum**stepporum* Hub.-Mor.
-- [tab] *Veronica**euxina* Turrill
-- [tab] *Veronica**oetaea* L.-A. Gustavsson
-- [tab] *Veronica**turrilliana* Stoj. et Stef.
+- [tab] *Antirrhinum charidemi* Lange
+- [tab] *Euphrasia marchesettii* Wettst. ex Marches.
+- [tab] *Linaria algarviana* Chav.
+- [tab] *Linaria ficalhoana* Rouy
+- [tab] *Linaria flava* (Poiret) Desf.
+- [tab] *Linaria hellenica* Turril
+- [tab] *Linaria loeselii* Schweigger
+- [tab] *Linaria pseudolaxiflora*Lojacono
+- [tab] *Linaria ricardoi* Cout.
+- [tab] *Linaria tursica* B. Valdes & Cabezudo
+- [tab] *Lindernia procumbens* (Krocker) Philcox
+- [tab] *Odontites granatensis* Boiss.
+- [tab] *Pedicularis sudetica* Willd.
+- [tab] *Verbascum afyonense* Hub.-Mor.
+- [tab] *Verbascum basivelatum* Hub.-Mor.
+- [tab] *Verbascum cylleneum* (Boiss. & Heldr.) Kuntze
+- [tab] *Verbascum degenii* Hal.
+- [tab] *Verbascum purpureum* (Janka) Hub.-Mor.
+- [tab] *Verbascum stepporum* Hub.-Mor.
+- [tab] *Veronica euxina* Turrill
+- [tab] *Veronica oetaea* L.-A. Gustavsson
+- [tab] *Veronica turrilliana* Stoj. et Stef.
 
 ### Selaginaceae
 
-- [tab] *Globularia**stygia* Orph. ex Boiss.
+- [tab] *Globularia stygia* Orph. ex Boiss.
 
 ### Solanaceae
 
-- [tab] *Atropa**baetica* Willk.
-- [tab] *Mandragora**officinarum* L.
+- [tab] *Atropa baetica* Willk.
+- [tab] *Mandragora officinarum* L.
 
 ### Thymelaeaceae
 
-- [tab] *Daphne**arbuscula* Celak.
-- [tab] *Daphne**petraea* Leybold
-- [tab] *Daphne**rodriguezii* Texidor
-- [tab] *Thymelea**broterana* Coutinho
+- [tab] *Daphne arbuscula* Celak.
+- [tab] *Daphne petraea* Leybold
+- [tab] *Daphne rodriguezii* Texidor
+- [tab] *Thymelea broterana* Coutinho
 
 ### Trapaceae
 
-- [tab] *Trapa**natans* L.
+- [tab] *Trapa natans* L.
 
 ### Typhaceae
 
-- [tab] *Typha**minima* Funk
-- [tab] *Typha**shuttleworthii* Koch & Sonder
+- [tab] *Typha minima* Funk
+- [tab] *Typha shuttleworthii* Koch & Sonder
 
 ### Ulmaceae
 
-- [tab] *Zelkova**abelicea* (Lam.) Boiss.
+- [tab] *Zelkova abelicea* (Lam.) Boiss.
 
 ### Umbelliferae
 
-- [tab] *Angelica**heterocarpa* Lloyd
-- [tab] *Angelica**palustris* (Besser) Hoffman
-- [tab] *Apium**bermejoi* Llorens
-- [tab] *Apium**repens* (Jacq.) Lag.
-- [tab] *Athamanta**cortiana* Ferrarini
-- [tab] *Bupleurum**capillare* Boiss. & Heldr.
-- [tab] *Bupleurum**dianthifolium* Guss.
-- [tab] *Bupleurum**kakiskalae* Greuter
-- [tab] *Eryngium**alpinum* L.
-- [tab] *Eryngium**viviparum* Gay
-- [tab] *Ferula**halophila* H. Pesmen
-- [tab] *Ferula**orientalis* L.
-- [tab] *Ferula**sadleriana* Ledebour
-- [tab] *Laserpitium**longiradium* Boiss.
-- [tab] *Naufraga**balearica* Constance & Cannon
-- [tab] *Oenanthe**conioides* Lange
-- [tab] *Petagnia**saniculifolia* Guss.
-- [tab] *Rouya**polygama* (Desf.) Coincy
-- [tab] *Seseli**intricatum* Boiss.
-- [tab] *Thorella**verticillatinundata* (Thore) Briq.
+- [tab] *Angelica heterocarpa* Lloyd
+- [tab] *Angelica palustris* (Besser) Hoffman
+- [tab] *Apium bermejoi* Llorens
+- [tab] *Apium repens* (Jacq.) Lag.
+- [tab] *Athamanta cortiana* Ferrarini
+- [tab] *Bupleurum capillare* Boiss. & Heldr.
+- [tab] *Bupleurum dianthifolium* Guss.
+- [tab] *Bupleurum kakiskalae* Greuter
+- [tab] *Eryngium alpinum* L.
+- [tab] *Eryngium viviparum* Gay
+- [tab] *Ferula halophila* H. Pesmen
+- [tab] *Ferula orientalis* L.
+- [tab] *Ferula sadleriana* Ledebour
+- [tab] *Laserpitium longiradium* Boiss.
+- [tab] *Naufraga balearica* Constance & Cannon
+- [tab] *Oenanthe conioides* Lange
+- [tab] *Petagnia saniculifolia* Guss.
+- [tab] *Rouya polygama* (Desf.) Coincy
+- [tab] *Seseli intricatum* Boiss.
+- [tab] *Thorella verticillatinundata* (Thore) Briq.
 
 ### Valerianaceae
 
-- [tab] *Centranthus**kellererii* (Stoj. Stef. et Georg.) J.K.B. Richardson.
-- [tab] *Centranthus**trinervis* (Viv.) Beguinot
+- [tab] *Centranthus kellererii* (Stoj. Stef. et Georg.) J.K.B. Richardson.
+- [tab] *Centranthus trinervis* (Viv.) Beguinot
 
 ### Violaceae
 
-- [tab] *Viola**athois* W. Becker
-- [tab] *Viola**cazorlensis* Gandoger
-- [tab] *Viola**cryana* Gillot
-- [tab] *Viola**delphinantha* Boiss.
-- [tab] *Viola**hispida* Lam.
-- [tab] *Viola**jaubertiana* Mares & Vigineix
+- [tab] *Viola athois* W. Becker
+- [tab] *Viola cazorlensis* Gandoger
+- [tab] *Viola cryana* Gillot
+- [tab] *Viola delphinantha* Boiss.
+- [tab] *Viola hispida* Lam.
+- [tab] *Viola jaubertiana* Mares & Vigineix
 
 ### Zannichelliacea
 
-- [tab] *Cymodocea**nodosa* (Med.)
+- [tab] *Cymodocea nodosa* (Med.)
 
 ### Zosteracea
 
-- [tab] *Zostera**marina* (Med.)
+- [tab] *Zostera marina* (Med.)
 
 ## Bryophyta
 
@@ -1153,93 +1149,93 @@ Allegato I
 
 #### Anthocerotaceae
 
-- [tab] *Notothylas**orbicularis* (Schwein.) Sull.
+- [tab] *Notothylas orbicularis* (Schwein.) Sull.
 
 ### Bryopsida: Hepaticae
 
 #### Aytoniaceae
 
-- [tab] *Mannia**triandra* (Scop.) Grolle
+- [tab] *Mannia triandra* (Scop.) Grolle
 
 #### Cephaloziaceae
 
-- [tab] *Cephalozia**macounii* (Aust.) Aust.
+- [tab] *Cephalozia macounii* (Aust.) Aust.
 
 #### Codoniaceae
 
-- [tab] *Petalophyllum**ralfsii* (Wils.) Nees et Gott. ex Lehm.
+- [tab] *Petalophyllum ralfsii* (Wils.) Nees et Gott. ex Lehm.
 
 #### Frullaniaceae
 
-- [tab] *Frullania**parvistipula* Steph.
+- [tab] *Frullania parvistipula* Steph.
 
 #### Gymnomitriaceae
 
-- [tab] *Marsupella**profunda* Lindb.
+- [tab] *Marsupella profunda* Lindb.
 
 #### Jungermanniaceae
 
-- [tab] *Jungermannia**handelii* (Schiffn.) Amak.
+- [tab] *Jungermannia handelii* (Schiffn.) Amak.
 
 #### Ricciaceae
 
-- [tab] *Riccia**breidleri* Jur. ex Steph.
+- [tab] *Riccia breidleri* Jur. ex Steph.
 
 #### Riellaceae
 
-- [tab] *Riella**helicophylla* (Mont.) Hook.
+- [tab] *Riella helicophylla* (Mont.) Hook.
 
 #### Scapaniaceae
 
-- [tab] *Scapania**massalongi* (K. Muell.) K. Muell.
+- [tab] *Scapania massalongi* (K. Muell.) K. Muell.
 
 ### Bryopsida: Musci
 
 #### Amblystegiaceae
 
-- [tab] *Drepanocladus**vernicosus* (Mitt.) Warnst.
+- [tab] *Drepanocladus vernicosus* (Mitt.) Warnst.
 
 #### Bruchiaceae
 
-- [tab] *Bruchia**vogesiaca* Schwaegr.
+- [tab] *Bruchia vogesiaca* Schwaegr.
 
 #### Buxbaumiaceae
 
-- [tab] *Buxbaumia**viridis* (Moug. ex Lam. & DC.) Brid. ex Moug. & Nestl.
+- [tab] *Buxbaumia viridis* (Moug. ex Lam. & DC.) Brid. ex Moug. & Nestl.
 
 #### Dicranaceae
 
-- [tab] *Atractylocarpus**alpinus* (Schimp. ex Milde) Lindb.
-- [tab] *Cynodontium**suecicum* (H. Arn. & C. Jens) I. Hag.
-- [tab] *Dicranum**viride* (Sull. & Lesq.) Lindb.
+- [tab] *Atractylocarpus alpinus* (Schimp. ex Milde) Lindb.
+- [tab] *Cynodontium suecicum* (H. Arn. & C. Jens) I. Hag.
+- [tab] *Dicranum viride* (Sull. & Lesq.) Lindb.
 
 #### Fontinalaceae
 
-- [tab] *Dichelyma**capillaceum* (With.) Myr.
+- [tab] *Dichelyma capillaceum* (With.) Myr.
 
 #### Funariaceae
 
-- [tab] *Pyramidula**tetragona* (Brid.) Brid.
+- [tab] *Pyramidula tetragona* (Brid.) Brid.
 
 #### Hookeriaceae
 
-- [tab] *Distichophyllum**carinatum* Dix. & Nich.
+- [tab] *Distichophyllum carinatum* Dix. & Nich.
 
 #### Meesiaceae
 
-- [tab] *Meesia**longiseta* Hedw.
+- [tab] *Meesia longiseta* Hedw.
 
 #### Orthotrichaceae
 
-- [tab] *Orthotrichum**rogeri* Brid.
+- [tab] *Orthotrichum rogeri* Brid.
 
 #### Sphagnaceae
 
-- [tab] *Sphagnum**pylaisii* Brid.
+- [tab] *Sphagnum pylaisii* Brid.
 
 #### Splachnaceae
 
-- [tab] *Tayloria**rudolphiana* (Garov.) B. S. G.
+- [tab] *Tayloria rudolphiana* (Garov.) B. S. G.
 
 ## Specie endemiche della regione macaronesica
 
@@ -1247,302 +1243,302 @@ Allegato I
 
 #### Aspleniaceae
 
-- [tab] *Asplenium**azoricum* Lovis
+- [tab] *Asplenium azoricum* Lovis
 
 #### Dryopteridaceae
 
-- [tab] *Polystichum**drepanum* (Swartz) C. Presl
+- [tab] *Polystichum drepanum* (Swartz) C. Presl
 
 #### Hymenophyllaceae
 
-- [tab] *Hymenophyllum**maderensis*Gibby & Lowis
+- [tab] *Hymenophyllum maderensis*Gibby & Lowis
 
 #### Isoetaceae
 
-- [tab] *Isoetes**azorica* Durieu ex Milde
+- [tab] *Isoetes azorica* Durieu ex Milde
 
 #### Lycopodiaceae
 
-- [tab] *Diphasium**maderense* (Wilce.) Rothm.
+- [tab] *Diphasium maderense* (Wilce.) Rothm.
 
 #### Marsileaceae
 
-- [tab] *Marsilea**azorica* Launert
+- [tab] *Marsilea azorica* Launert
 
 ### Gymnospermae
 
 #### Cupresaceae
 
-- [tab] *Juniperus**brevifolia* (Seub.) Antoine
+- [tab] *Juniperus brevifolia* (Seub.) Antoine
 
 ### Angiospermae
 
 #### Agavaceae
 
-- [tab] *Dracaena**draco* (L.) L.
+- [tab] *Dracaena draco* (L.) L.
 
 #### Asclepiadaceae
 
-- [tab] *Caralluma**burchardii* N. E. Brown
-- [tab] *Ceropegia**chrysantha* Svent.
+- [tab] *Caralluma burchardii* N. E. Brown
+- [tab] *Ceropegia chrysantha* Svent.
 
 #### Berberidaceae
 
-- [tab] *Berberis**maderensis* Lowe
+- [tab] *Berberis maderensis* Lowe
 
 #### Boraginaceae
 
-- [tab] *Echium**gentianoides* Webb ex Coincy
-- [tab] *Echium**handiense* Svent.
-- [tab] *Echium**pininana* Webb et Berth.
-- [tab] *Myosotis**azorica* H. C. Watson
-- [tab] *Myosotis**maritima* Hochst. ex Seub.
+- [tab] *Echium gentianoides* Webb ex Coincy
+- [tab] *Echium handiense* Svent.
+- [tab] *Echium pininana* Webb et Berth.
+- [tab] *Myosotis azorica* H. C. Watson
+- [tab] *Myosotis maritima* Hochst. ex Seub.
 
 #### Campanulaceae
 
-- [tab] *Azorina**vidalii* (H. C. Watson) Feer
-- [tab] *Musschia**aurea* (L. f.) DC.
-- [tab] *Musschia**wollastonii* Lowe
+- [tab] *Azorina vidalii* (H. C. Watson) Feer
+- [tab] *Musschia aurea* (L. f.) DC.
+- [tab] *Musschia wollastonii* Lowe
 
 #### Caprifoliaceae
 
-- [tab] *Sambucus**palmensis* Link
+- [tab] *Sambucus palmensis* Link
 
 #### Caryophyllaceae
 
-- [tab] *Cerastium**azoricum* Hochst
-- [tab] *Silene**nocteolens* Webb et Berth.
+- [tab] *Cerastium azoricum* Hochst
+- [tab] *Silene nocteolens* Webb et Berth.
 
 #### Cistaceae
 
-- [tab] *Cistus**chinamadensis* Bañares & Romero
-- [tab] *Helianthemum**bystropogophyllum* Svent.
-- [tab] *Helianthemum**teneriffae* Cosson
+- [tab] *Cistus chinamadensis* Bañares & Romero
+- [tab] *Helianthemum bystropogophyllum* Svent.
+- [tab] *Helianthemum teneriffae* Cosson
 
 #### Compositae
 
-- [tab] *Andryala**crithmifolia* Ait.
-- [tab] *Argyranthemum**lidii* Humphries
-- [tab] *Argyranthemum**pinnatifidum* (L. F.) Lowe subsp. *succulentum* (Lowe)<br> Humphries
-- [tab] *Argyranthemum**winterii* (Svent.) Humphries
-- [tab] *Atractylis**arbuscula* Svent. & Michaelis
-- [tab] *Atractylis**preauxiana* Schultz Bip.
-- [tab] *Bellis**azorica* Hochst. ex Seub.
-- [tab] *Calendula**maderensis* DC.
-- [tab] *Cheirolophus**duranii* (Burchard) Holub
-- [tab] *Cheirolophus**falsisectus* Montelongo et Moraleda
-- [tab] *Cheirolophus**ghomerythus* (Svent.) Holub
-- [tab] *Cheirolophus**junonianus* (Svent.) Holub
-- [tab] *Cheirolophus**metlesicsii* Montelongo
-- [tab] *Cheirolophus**santosabreui* Santos
-- [tab] *Cheirolophus**satarataensis* (Svent.) Holub
-- [tab] *Cheirolophus**tagananensis* (Svent.) Holub
+- [tab] *Andryala crithmifolia* Ait.
+- [tab] *Argyranthemum lidii* Humphries
+- [tab] *Argyranthemum pinnatifidum* (L. F.) Lowe subsp. *succulentum* (Lowe)<br> Humphries
+- [tab] *Argyranthemum winterii* (Svent.) Humphries
+- [tab] *Atractylis arbuscula* Svent. & Michaelis
+- [tab] *Atractylis preauxiana* Schultz Bip.
+- [tab] *Bellis azorica* Hochst. ex Seub.
+- [tab] *Calendula maderensis* DC.
+- [tab] *Cheirolophus duranii* (Burchard) Holub
+- [tab] *Cheirolophus falsisectus* Montelongo et Moraleda
+- [tab] *Cheirolophus ghomerythus* (Svent.) Holub
+- [tab] *Cheirolophus junonianus* (Svent.) Holub
+- [tab] *Cheirolophus metlesicsii* Montelongo
+- [tab] *Cheirolophus santosabreui* Santos
+- [tab] *Cheirolophus satarataensis* (Svent.) Holub
+- [tab] *Cheirolophus tagananensis* (Svent.) Holub
 - [tab] *Helichrysum**monogynum* B. L. Burth. & Sunding
-- [tab] *Helichrysum**gossypinum* Webb
-- [tab] *Hypochoeris**oligocephala* (Svent. & D. Bramwell) Lack
-- [tab] *Lactuca**watsoniana* Trelease
+- [tab] *Helichrysum gossypinum* Webb
+- [tab] *Hypochoeris oligocephala* (Svent. & D. Bramwell) Lack
+- [tab] *Lactuca watsoniana* Trelease
 - [tab] *Leotodon**filii* (Hochst. ex Seub.) Paiva & Orm.
 - [tab] *Onopordum**carduelinum* Bolle
 - [tab] *Onopordum**nogalesii* Svent.
-- [tab] *Pericallis**hadrosomus* Svent.
-- [tab] *Pericallis**malvifolia* (L’Hér) B. Nord.
-- [tab] *Phagnalon**benetii* Lowe
-- [tab] *Senecio**hermosae* Pitard
-- [tab] *Sonchus**gandogeri* Pitard
-- [tab] *Stemmacantha**cynaroides*
-- [tab] *Sventenia**bupleuroides* Font Quer
-- [tab] *Tanacetum**o’shanahanii* Febles. Marrero et Suárez
-- [tab] *Tanacetum**ptarmiciflorum* (Webb) Schultz Bip.
-- [tab] *Tolpis**glabrescens* Kämmer
+- [tab] *Pericallis hadrosomus* Svent.
+- [tab] *Pericallis malvifolia* (L’Hér) B. Nord.
+- [tab] *Phagnalon benetii* Lowe
+- [tab] *Senecio hermosae* Pitard
+- [tab] *Sonchus gandogeri* Pitard
+- [tab] *Stemmacantha cynaroides*
+- [tab] *Sventenia bupleuroides* Font Quer
+- [tab] *Tanacetum o’shanahanii* Febles. Marrero et Suárez
+- [tab] *Tanacetum ptarmiciflorum* (Webb) Schultz Bip.
+- [tab] *Tolpis glabrescens* Kämmer
 
 #### Convolvulaceae
 
-- [tab] *Convolvulus**caput-medusae* Lowe
-- [tab] *Convolvulus**lopez-socasi* Svent.
-- [tab] *Convolvulus**massonii* A. Dietr.
-- [tab] *Pharbitis**preauxii* Webb
+- [tab] *Convolvulus caput-medusae* Lowe
+- [tab] *Convolvulus lopez-socasi* Svent.
+- [tab] *Convolvulus massonii* A. Dietr.
+- [tab] *Pharbitis preauxii* Webb
 
 #### Crassulaceae
 
-- [tab] *Aeonium**balsamiferum* Webb et Berth.
-- [tab] *Aeonium**gomeraense* Praeger
-- [tab] *Aeonium**saundersii* Bolle
-- [tab] *Aichrysum**dumosum* (Lowe) Praeg.
-- [tab] *Monanthes**wildpretii* Bañares & Scholz
+- [tab] *Aeonium balsamiferum* Webb et Berth.
+- [tab] *Aeonium gomeraense* Praeger
+- [tab] *Aeonium saundersii* Bolle
+- [tab] *Aichrysum dumosum* (Lowe) Praeg.
+- [tab] *Monanthes wildpretii* Bañares & Scholz
 
 #### Cruciferae
 
-- [tab] *Crambe**arborea* Webb ex Christ
-- [tab] *Crambe**laevigata* DC. ex Christ
-- [tab] *Crambe**scoparia* Svent.
-- [tab] *Crambe**sventenii* B. Petters. ex. Bramw. & Sunding
-- [tab] *Parolinia**schizogynoides*Svent
-- [tab] *Sinapidendron**sempervivifolium* Mnzs
+- [tab] *Crambe arborea* Webb ex Christ
+- [tab] *Crambe laevigata* DC. ex Christ
+- [tab] *Crambe scoparia* Svent.
+- [tab] *Crambe sventenii* B. Petters. ex. Bramw. & Sunding
+- [tab] *Parolinia schizogynoides*Svent
+- [tab] *Sinapidendron sempervivifolium* Mnzs
 
 #### Cyperaceae
 
-- [tab] *Carex**malato-belizii* Raymond
+- [tab] *Carex malato-belizii* Raymond
 
 #### Dipsacaceae
 
-- [tab] *Scabiosa**nitens* Roem. & Schult
+- [tab] *Scabiosa nitens* Roem. & Schult
 
 #### Ericaceae
 
-- [tab] *Daboecia**azorica* Tutin & Warb
-- [tab] *Erica**scoparia* L. subsp. *azorica* (Hochst.) D. A. Webb
+- [tab] *Daboecia azorica* Tutin & Warb
+- [tab] *Erica scoparia* L. subsp. *azorica* (Hochst.) D. A. Webb
 
 #### Euphorbiaceae
 
-- [tab] *Euphorbia**bourgaeana* Gay ex Boiss
-- [tab] *Euphorbia**handiensis* Burchard
-- [tab] *Euphorbia**lambii* Svent.
-- [tab] *Euphorbia**stygiana* H. C. Watson
+- [tab] *Euphorbia bourgaeana* Gay ex Boiss
+- [tab] *Euphorbia handiensis* Burchard
+- [tab] *Euphorbia lambii* Svent.
+- [tab] *Euphorbia stygiana* H. C. Watson
 
 #### Geraniaceae
 
-- [tab] *Geranium**maderense* Yeo
+- [tab] *Geranium maderense* Yeo
 
 #### Gramineae
 
-- [tab] *Agrostis**gracilaxa* Franco
-- [tab] *Deschampsia**maderensis* (Hack. et Bornm.) Buschm.
-- [tab] *Phalaris**maderensis* (Mnzs.) Mnzs
+- [tab] *Agrostis gracilaxa* Franco
+- [tab] *Deschampsia maderensis* (Hack. et Bornm.) Buschm.
+- [tab] *Phalaris maderensis* (Mnzs.) Mnzs
 
 #### Labiatae
 
-- [tab] *Micromeria**glomerata* P. Pérez
-- [tab] *Micromeria**leucantha* Svent. ex Pérez
-- [tab] *Salvia**herbanica* Santos et Fernández
-- [tab] *Sideritis**cystosiphon* Svent.
-- [tab] *Sideritis**discolor* (Webb ex de Noe) Bolle
-- [tab] *Sideritis**infernalis* Bolle
-- [tab] *Sideritis**marmorea* Bolle
-- [tab] *Teucrium**abutiloides* l’Her
+- [tab] *Micromeria glomerata* P. Pérez
+- [tab] *Micromeria leucantha* Svent. ex Pérez
+- [tab] *Salvia herbanica* Santos et Fernández
+- [tab] *Sideritis cystosiphon* Svent.
+- [tab] *Sideritis discolor* (Webb ex de Noe) Bolle
+- [tab] *Sideritis infernalis* Bolle
+- [tab] *Sideritis marmorea* Bolle
+- [tab] *Teucrium abutiloides* l’Her
 
 #### Leguminosae
 
-- [tab] *Adenocarpus**ombriosus* Ceb. & Ort.
-- [tab] *Anthyllis**lemanniana* Lowe
-- [tab] *Anagyris**latifolia* Brouss. ex Willd.
-- [tab] *Cicer**canariensis* Santos & Gweil
-- [tab] *Dorycnium**spectabile* Webb & Berthel.
-- [tab] *Genista**benehoavensis* (Bolle ex Svent.) Del Arco
+- [tab] *Adenocarpus ombriosus* Ceb. & Ort.
+- [tab] *Anthyllis lemanniana* Lowe
+- [tab] *Anagyris latifolia* Brouss. ex Willd.
+- [tab] *Cicer canariensis* Santos & Gweil
+- [tab] *Dorycnium spectabile* Webb & Berthel.
+- [tab] *Genista benehoavensis* (Bolle ex Svent.) Del Arco
 - [tab] *Lotus**azoricus* P. W. Ball
-- [tab] *Lotus**callis-viridis* D. Bramwell & D. H. Davis
-- [tab] *Lotus**eremiticus* Santos
-- [tab] *Lotus**kunkelii* (E. Chueca) D. Bramwell et al.
-- [tab] *Lotus**maculatus* Breitfeld
-- [tab] *Lotus**pyranthus* P. Perez
-- [tab] *Teline**nervosa* (Esteve) A. Hansen et Sund.
-- [tab] *Teline**rosmarinifolia* Webb & Berthel.
-- [tab] *Teline**salsoloides* Arco & Acebes
-- [tab] *Vicia**dennesiana* H. C. Watson
+- [tab] *Lotus callis-viridis* D. Bramwell & D. H. Davis
+- [tab] *Lotus eremiticus* Santos
+- [tab] *Lotus kunkelii* (E. Chueca) D. Bramwell et al.
+- [tab] *Lotus maculatus* Breitfeld
+- [tab] *Lotus pyranthus* P. Perez
+- [tab] *Teline nervosa* (Esteve) A. Hansen et Sund.
+- [tab] *Teline rosmarinifolia* Webb & Berthel.
+- [tab] *Teline salsoloides* Arco & Acebes
+- [tab] *Vicia dennesiana* H. C. Watson
 
 #### Liliaceae
 
-- [tab] *Androcymbium**psammophilum* Svent.
-- [tab] *Smilax**divaricata* Sol. ex Wats
+- [tab] *Androcymbium psammophilum* Svent.
+- [tab] *Smilax divaricata* Sol. ex Wats
 
 #### Myricaceae
 
-- [tab] *Myrica**rivas-martinezii* Santos
+- [tab] *Myrica rivas-martinezii* Santos
 
 #### Oleaceae
 
-- [tab] *Jasminium**azoricum* L.
-- [tab] *Picconia**azorica* (Tutin) Knbol
+- [tab] *Jasminium azoricum* L.
+- [tab] *Picconia azorica* (Tutin) Knbol
 
 #### Orchidaceae
 
-- [tab] *Barlia**metlesicsiaca* Teschner
-- [tab] *Goodyera**macrophylla* Lowe
-- [tab] *Orchis**scopulorum* Summerh
+- [tab] *Barlia metlesicsiaca* Teschner
+- [tab] *Goodyera macrophylla* Lowe
+- [tab] *Orchis scopulorum* Summerh
 
 #### Pittosporaceae
 
-- [tab] *Pittosporum**coriaceum* Dryander ex Aiton
+- [tab] *Pittosporum coriaceum* Dryander ex Aiton
 
 #### Plantaginaceae
 
-- [tab] *Plantago**famarae* Svent.
-- [tab] *Plantago**malato-belizii* Lawalree
+- [tab] *Plantago famarae* Svent.
+- [tab] *Plantago malato-belizii* Lawalree
 
 #### Plumbaginaceae
 
-- [tab] *Limonium**arborescens* (Brouss.) Kuntze
-- [tab] *Limonium**dendroides* Svent.
-- [tab] *Limonium**fruticans* (Webb) O. Kuntze
-- [tab] *Limonium**perezii* (Stapf) Hubb
+- [tab] *Limonium arborescens* (Brouss.) Kuntze
+- [tab] *Limonium dendroides* Svent.
+- [tab] *Limonium fruticans* (Webb) O. Kuntze
+- [tab] *Limonium perezii* (Stapf) Hubb
 - [tab] *Limonium**preauxii* (Webb et Berth.) O. Kuntze
-- [tab] *Limonium**spectabile* (Svent.) Kunkel & Sunding
-- [tab] *Limonium**sventenii* Santos & Fernandez Galvan
+- [tab] *Limonium spectabile* (Svent.) Kunkel & Sunding
+- [tab] *Limonium sventenii* Santos & Fernandez Galvan
 
 #### Polygonaceae
 
-- [tab] *Rumex**azoricus* Rech
+- [tab] *Rumex azoricus* Rech
 
 #### Rhamnaceae
 
-- [tab] *Frangula**azorica* Tutin
+- [tab] *Frangula azorica* Tutin
 
 #### Rosaceae
 
-- [tab] *Bencomia**brachystachya* Svent.
-- [tab] *Bencomia**exstipulata* Svent.
-- [tab] *Bencomia**sphaerocarpa* Svent.
-- [tab] *Chamaemeles**coriacea* Lindl.
-- [tab] *Dendriopoterium**pulidoi* Svent.
-- [tab] *Marcetella**maderensis* (Bornm.) Svent.
-- [tab] *Prunus**lusitanica* subsp. *azorica* (Moui.). Franco
+- [tab] *Bencomia brachystachya* Svent.
+- [tab] *Bencomia exstipulata* Svent.
+- [tab] *Bencomia sphaerocarpa* Svent.
+- [tab] *Chamaemeles coriacea* Lindl.
+- [tab] *Dendriopoterium pulidoi* Svent.
+- [tab] *Marcetella maderensis* (Bornm.) Svent.
+- [tab] *Prunus lusitanica* subsp. *azorica* (Moui.). Franco
 
 #### Rutaceae
 
-- [tab] *Ruta**microcarpa* Svent
+- [tab] *Ruta microcarpa* Svent
 
 #### Santalaceae
 
-- [tab] *Kunkeliella**canariensis* Stearn
-- [tab] *Kunkeliella**psilotoclada* (Svent.) Stearn
-- [tab] *Kunkeliella**subsucculenta* Kammer
+- [tab] *Kunkeliella canariensis* Stearn
+- [tab] *Kunkeliella psilotoclada* (Svent.) Stearn
+- [tab] *Kunkeliella subsucculenta* Kammer
 
 #### Sapotaceae
 
-- *Sideroxylon**marmulano* Banks ex Lowe
+- *Sideroxylon marmulano* Banks ex Lowe
 
 #### Saxifragaceae
 
-- [tab] *Saxifraga**portosanctana* Boiss
+- [tab] *Saxifraga portosanctana* Boiss
 
 #### Scrophulariaceae
 
-- [tab] *Euphrasia**azorica* H. C. Watson
-- [tab] *Euphrasia**grandiflora* Hochst.
-- [tab] *Isoplexis**chalcantha* Svent. & O’Shanahan
-- [tab] *Isoplexis**isabelliana* (Webb & Berthel.) Masferrer
+- [tab] *Euphrasia azorica* H. C. Watson
+- [tab] *Euphrasia grandiflora* Hochst.
+- [tab] *Isoplexis chalcantha* Svent. & O’Shanahan
+- [tab] *Isoplexis isabelliana* (Webb & Berthel.) Masferrer
 
 #### Selaginaceae
 
-- [tab] *Globularia**ascanii* D. Bramwell & Kunkel
-- [tab] *Globularia**sarcophylla* Svent
+- [tab] *Globularia ascanii* D. Bramwell & Kunkel
+- [tab] *Globularia sarcophylla* Svent
 
 #### Solanaceae
 
-- [tab] *Solanum**lidii* Sunding
+- [tab] *Solanum lidii* Sunding
 
 #### Umbelliferae
 
-- [tab] *Ammi**trifoliatum* (Wats.) Trel.
-- [tab] *Bunium**brevifolium* Lowe
-- [tab] *Bupleurum**handiense* (Bolle) Kunkel
-- [tab] *Chaerophylum**azoricum* Trel
-- [tab] *Monizia**edulis* Lowe
-- [tab] *Ferula**latipinna* Santos
-- [tab] *Sanicula**azorica* Gunthn. ex Seub
+- [tab] *Ammi trifoliatum* (Wats.) Trel.
+- [tab] *Bunium brevifolium* Lowe
+- [tab] *Bupleurum handiense* (Bolle) Kunkel
+- [tab] *Chaerophylum azoricum* Trel
+- [tab] *Monizia edulis* Lowe
+- [tab] *Ferula latipinna* Santos
+- [tab] *Sanicula azorica* Gunthn. ex Seub
 
 #### Violaceae
 
-- [tab] *Viola**paradoxa* Lowe
+- [tab] *Viola paradoxa* Lowe
 
 ## Bryophyta
 
@@ -1550,11 +1546,11 @@ Allegato I
 
 #### Echinodiaceae
 
-- [tab] *Echinodium**spinosum* (Mitt.) Jur.
+- [tab] *Echinodium spinosum* (Mitt.) Jur.
 
 #### Pottiaceae
 
-- [tab] *Bryoerythrophyllum**machadoanum* (Sergio) M. Hill
+- [tab] *Bryoerythrophyllum machadoanum* (Sergio) M. Hill
 
 #### Thamniaceae
 
@@ -2764,17 +2760,17 @@ Allegato III
 
 #### Hexacorallia
 
-- [tab] *Antipathes**sp. plur.* (Med.)
+- [tab] *Antipathes sp. plur.* (Med.)
 
 #### Alcionaria
 
-- [tab] *Corallium**rubrun*(Med.)
+- [tab] *Corallium rubrun*(Med.)
 
 ### Eponges
 
 #### Porifera
 
-- [tab] *Hippospongia**communis* (Med.)
+- [tab] *Hippospongia communis* (Med.)
 - [tab] Spongia agaricina *(Med.)*
 - [tab] *Spongia* officinalis *(Med.)*
 - [tab] *Spongia* zimocca *(Med.)*
