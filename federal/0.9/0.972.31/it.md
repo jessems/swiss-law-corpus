@@ -4,8 +4,8 @@ sr: "0.972.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/46_46_46"
 title: "Accordo del 7 maggio 1982 istitutivo della Banca africana di sviluppo (con All.)"
 lang: "it"
-version: "2019-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/46_46_46/20190923/it/xml/fedlex-data-admin-ch-eli-cc-1984-46_46_46-20190923-it-xml-3.xml"
+version: "2023-07-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/46_46_46/20230704/it/xml/fedlex-data-admin-ch-eli-cc-1984-46_46_46-20230704-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Accordo istitutivo<br>della Banca africana di sviluppo, concluso a Khartoum il 4 agosto 1963 ed emendato con la risoluzione 05-79 adottata dal Consiglio dei governatori il 17 maggio 1979
 
-Conchiuso a Lusaka il 7 maggio 1982
+Conchiuso a Lusaka il 7 maggio 1982<br>Approvato dall’Assemblea federale il 19 dicembre 1980[^1]<br>Accettato con strumento depositato dalla Svizzera il 14 settembre 1982<br>Entrato in vigore per la Svizzera il 30 dicembre 1982
 
-Approvato dall’Assemblea federale il 19 dicembre 1980[^1]
-
-Accettato con strumento depositato dalla Svizzera il 14 settembre 1982
-
-Entrato in vigore per la Svizzera il 30 dicembre 1982
-
-(Stato 23 settembre 2019)
+(Stato 4 luglio 2023)
 
 I Governi nel cui nome il presente accordo è firmato,
 
@@ -779,13 +773,102 @@ Per l’elezione degli Amministratori, ciascun governatore deve attribuire a un 
   - ii) I governatori i cui voti attribuiti a un candidato eletto sono considerati, giusta il paragrafo 3 lettera c del presente allegato, aver portato il numero dei voti raccolti da questo candidato a più del diciannove per cento* del totale dei voti attribuiti agli Stati membri non regionali.
 - c. i) Per determinare se i voti assegnati da un governatore devono essere considerati aver portato a più del diciannove per cento* il totale dei voti ottenuti da un candidato qualsiasi, questo diciannove per cento* è considerato comprendere, anzitutto il voto del governatore che ha assegnato il maggior numero di voti a detto candidato, quindi, per ordine decrescente, i voti di ciascuno dei governatori che hanno emesso il numero di voti immediatamente inferiore, fino a concorrenza del diciannove per cento*.
   - ii) Ogni governatore i cui voti devono essere parzialmente conteggiati per portare il totale ottenuto da un candidato a più del quattordici per cento* sarà considerato attribuire i suoi voti a detto candidato, anche se il totale dei voti da questi ottenuto supera con ciò il diciannove per cento*.
-- [tab] d. Se dopo il secondo scrutinio non vi sono sei eletti, si procede, giusta i principi enunciati nel presente allegato, a scrutini supplementari, con riserva che dopo l’elezione di cinque amministratori, il sesto può – nonostante le disposizioni del paragrafo 3a del presente allegato – essere eletto alla maggioranza semplice dei voti rimanenti, i quali sono tutti considerati aver contribuito all’elezione del sesto amministratore.
+- d. Se dopo il secondo scrutinio non vi sono sei eletti, si procede, giusta i principi enunciati nel presente allegato, a scrutini supplementari, con riserva che dopo l’elezione di cinque amministratori, il sesto può – nonostante le disposizioni del paragrafo 3a del presente allegato – essere eletto alla maggioranza semplice dei voti rimanenti, i quali sono tutti considerati aver contribuito all’elezione del sesto amministratore.
 
 * Nota del Consigliere Generale:
 
 L’adozione dell’emendamento dell’articolo 33 riguardante l’aumento, da 9 a 18 del numero dei membri del Consiglio d’amministrazione della Banca e prevedente l’elezione di 12 di essi esclusivamente da parte degli Stati membri regionali e quella dei 6 altri esclusivamente da parte degli Stati membri non regionali, ha resa necessaria l’istituzione, nell’allegato B all’accordo, di regole distinte per quanto concerne l’elezione degli amministratori regionali e non regionali. Il medesimo emendamento ha parimente reso indispensabile la revisione, da parte del Consiglio dei governatori, delle percentuali minime e massime stabilite nel testo originale dell’allegato B relativo all’elezione degli amministratori. Durante l’esame del presente emendamento, il Consiglio dei governatori ha deciso che nella sezione dell’allegato B concernente l’elezione degli amministratori regionali, le percentuali rispettive siano di 8 e 10 invece di 10 e 12 come previsto nelle regole iniziali; esso ha nel contempo stabilito le percentuali minime e massime a 14 e 19 rispettivamente per quanto concerne l’elezione degli amministratori non regionali. Poiché l’adozione di queste risoluzioni precede quella della risoluzione d’emendamento dell’accordo istitutivo della Banca, l’emendamento che ne deriva è considerato aver tenuto conto delle nuove cifre di percentuali minime e massime.
 
-Campo d’applicazione il 23 settembre 2019
+Campo d’applicazione il 4 luglio 2023
+
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
+|---|---|---|---|---|
+| Angola |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Arabia Saudita | 15 dicembre | 1983 | 15 dicembre | 1983 |
+| Argentina | 6 giugno | 1985 | 2 luglio | 1985 |
+| Austria | 10 marzo | 1983 | 30 marzo | 1983 |
+| Belgio | 15 febbraio | 1983 | 15 marzo | 1983 |
+| Bénin |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Botswana |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Brasile | 14 luglio | 1983 | 14 luglio | 1983 |
+| Burkina Faso |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Burundi |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Cameroun |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Canada* | 23 dicembre | 1982 | 30 dicembre | 1982 |
+| Capapo Verde |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Cina | 9 maggio | 1985 | 10 maggio | 1985 |
+| Comore |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Congo (Brazzaville) |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Congo (Kinshasa) |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Corea (Sud) | 27 settembre | 1982 | 30 dicembre | 1982 |
+| Côte d’Ivoire |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Danimarca* | 7 settembre | 1982 | 30 dicembre | 1982 |
+| Djibouti |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Egitto |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Eswatini |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Etiopia |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Finlandia | 7 settembre | 1982 | 30 dicembre | 1982 |
+| Francia | 1<sup>°</sup> luglio | 1982 | 30 dicembre | 1982 |
+| Gabon |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Gambia |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Germania* | 16 febbraio | 1983 | 18 febbraio | 1983 |
+| Ghana |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Giappone* | 3 febbraio | 1983 | 3 febbraio | 1983 |
+| Guinea |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Guinea equatoriale |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Guinea-Bissau |  |  | 7 maggio | 1982 <sup>a</sup> |
+| India* | 6 dicembre | 1983 | 6 dicembre | 1983 |
+| Irlanda | 4 marzo | 2020 A | 4 marzo | 2020 |
+| Italia* | 26 novembre | 1982 | 31 dicembre | 1982 |
+| Kenya |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Kuwait | 9 novembre | 1982 | 30 dicembre | 1982 |
+| Lesotho |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Liberia |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Lussemburgo | 29 maggio | 2014 A | 29 maggio | 2014 |
+| Madagascar |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Malawi |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Mali |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Marocco |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Mauritania |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Maurizio |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Mozambico |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Namibia | 10 aprile | 1991 A | 2 maggio | 1991 |
+| Niger |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Nigeria |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Norvegia* | 7 settembre | 1982 | 30 dicembre | 1982 |
+| Paesi Bassi* | 28 gennaio | 1983 | 28 gennaio | 1983 |
+| Portogallo | 15 dicembre | 1983 | 15 dicembre | 1983 |
+| Rego Unito* | 27 aprile | 1983 | 29 aprile | 1983 |
+| Repubblica centrafricana |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Ruanda |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Sao Tomé-et-Principe |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Senegal |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Serbia | 15 settembre | 1982 | 30 dicembre | 1982 |
+| Seychelles |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Sierra Leone |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Somalia |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Soudan |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Soudan del Sud | 30 aprile | 2015 A | 30 aprile | 2015 |
+| Spagna | 13 febbraio | 1984 | 20 marzo | 1984 |
+| Stati Uniti* | 31 gennaio | 1983 | 8 febbraio | 1983 |
+| Sudafrica | 13 dicembre | 1995 A | 13 dicembre | 1995 |
+| Svezia* | 7 settembre | 1982 | 30 dicembre | 1982 |
+| Svizzera* | 14 settembre | 1982 | 30 dicembre | 1982 |
+| Tanzania |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Tchad |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Togo |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Tunisia |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Turchia | 9 settembre | 2013 A | 9 settembre | 2013 |
+| Uganda |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Zambia |  |  | 7 maggio | 1982 <sup>a</sup> |
+| Zimbabwe |  |  | 7 maggio | 1982 <sup>a</sup> |
+| * Riserve e dichiarazioni. Le riserve e dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. <sup>a</sup> Data di partecipazione all’accordo. |  |  |  |  |
+
+Riserve e dichiarazioni
+
+# Svizzera
+
+Conformemente all’articolo 64 paragrafo 3 dell’Accordo la Svizzera si riserva il diritto di assoggettare ad imposta i salari ed emolumenti versati dalla Banca ai suoi cittadini aventi residenza permanente sul suo territorio.
 
 [^1]: Art. 1 cpv.1 del DF del 19 dic. 1980 (RU 1984 45)
 [^2]: Nuovo testo giusta la Ris. 2001/08 del Consiglio dei governatori del 29 mag. 2001, in vigore dal 5 lug. 2002 (RU 2007 4777 n. IV).
