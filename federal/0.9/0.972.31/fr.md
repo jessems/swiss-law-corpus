@@ -4,8 +4,8 @@ sr: "0.972.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/46_46_46"
 title: "Accord du 7 mai 1982 portant création de la Banque africaine de développement en date à Khartoum du 4 août 1963 tel qu'amendé par la résolution 05-79 adoptée par le Conseil des Gouverneurs le 17 mai 1979 (avec annexes)"
 lang: "fr"
-version: "2019-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/46_46_46/20190923/fr/xml/fedlex-data-admin-ch-eli-cc-1984-46_46_46-20190923-fr-xml-3.xml"
+version: "2023-07-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/46_46_46/20230704/fr/xml/fedlex-data-admin-ch-eli-cc-1984-46_46_46-20230704-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument d’acceptation déposé par la Suisse le 14 septembre 1982
 
 Entré en vigueur pour la Suisse le 30 décembre 1982
 
-(Etat le 23 septembre 2019)
+(État le 4 juillet 2023)
 
 Les Gouvernements au nom desquels est signé le présent Accord,
 
@@ -193,7 +193,7 @@ La Banque, dans le cadre de ses opérations, peut procurer des moyens de finance
 
 - a.
   En accordant des prêts directs ou en participant à de tels prêts au moyen:
-  - i) Des ressources provenant de son capital‑actions libéré et non engagé et – ...[^9] – de ses réserves et de l’actif, ou
+  - i) Des ressources provenant de son capital‑actions libéré et non engagé et – …[^9] – de ses réserves et de l’actif, ou
   - ii) Des fonds correspondant aux ressources spéciales, ou
 - b. En accordant des prêts directs ou en participant à de tels prêts au moyen de fonds qu’elle emprunte ou acquiert de toute manière pour les intégrer dans ses ressources ordinaires en capital ou dans les ressources spéciales, ou
 - c.[^10] En investissant les fonds visés aux al. (a) et (b) du présent paragraphe, dans le capital social d’une institution ou d’une entreprise dont les interventions profitent à un ou plusieurs pays membres régionaux, ou
@@ -203,7 +203,7 @@ La Banque, dans le cadre de ses opérations, peut procurer des moyens de finance
 
 ###### Art. 15 Limites des opérations
 
-<sup>1</sup> L’encours total afférent aux opérations ordinaires de la Banque ne doit, à aucun moment, excéder le montant total du capital souscrit et non grevé de la Banque, des réserves et de l’actif compris dans ses ressources ordinaires en capital – ...[^11] –.
+<sup>1</sup> L’encours total afférent aux opérations ordinaires de la Banque ne doit, à aucun moment, excéder le montant total du capital souscrit et non grevé de la Banque, des réserves et de l’actif compris dans ses ressources ordinaires en capital – …[^11] –.
 
 <sup>2</sup> L’encours total afférent aux opérations spéciales de la Banque dans le cadre d’un fonds spécial ne doit, à aucun moment, excéder le montant total des ressources spéciales non grevées affectées audit fonds.
 
@@ -409,7 +409,7 @@ Le Conseil des gouverneurs peut déléguer tous ses pouvoirs au Conseil d’admi
 
 Sans préjudice des pouvoirs que l’art. 29 du présent Accord confère au Conseil des gouverneurs, le Conseil d’administration est chargé de la conduite des opérations générales de la Banque. À cette fin, il exerce, outre les pouvoirs que le présent Accord lui confère expressément, tous les pouvoirs à lui déléguer par le Conseil des gouverneurs et, en particulier:
 
-- ...[^25]
+- [tab] …[^25]
 - a. Prépare le travail du Conseil des gouverneurs;
 - b. Suivant les directives générales que le Conseil des gouverneurs lui donne, prend des décisions concernant les prêts directs individuels, les garanties, les placements en actions et les emprunts de fonds par la Banque;
 - c. Détermine le taux d’intérêt des prêts directs et celui des commissions de garantie;
@@ -783,13 +783,13 @@ Pour l’élection des administrateurs, chaque gouverneur doit apporter à un se
   - ii) Tout gouverneur dont les voix doivent être partiellement comptées pour porter le total obtenu par un candidat à plus de quatorze* % sera réputé donner toutes ses voix audit candidat, même si le total des voix obtenues par l’intéressé se trouve par là, dépasser dix‑neuf* %.
 - d. Si, après le deuxième tour, il n’y a pas six élus, il est procédé, suivant les principes énoncés à la présente annexe, à des scrutins supplémentaires, sous réserve qu’après l’élection de cinq administrateurs, le sixième peut, nonobstant les dispositions du paragraphe 3, alinéa a de la présente annexe, être élu à la majorité simple des voix restantes, lesquelles seront toutes réputées avoir contribué à l’élection du sixième administrateur.
 
-| *note du Conseiller général:L’adoption de l’amendement à l’art. 33 portant augmentation, de neuf à dix‑huit du nombre des membres du Conseil d’administration de la Banque, et prévoyant l’élection de douze d’entre eux exclusivement par les États membres régionaux et celle des six autres exclusivement par les États membres non régionaux, a rendu nécessaire la création à l’annexe B de l’Accord de règles distinctes en ce qui concerne l’élection des administrateurs régionaux et non régionaux. Le même amendement a également rendu indispensable la révision par le Conseil des gouverneurs des pourcentages minimum et maximum fixés dans le texte original de l’annexe B relative à l’élection des administrateurs. Au cours de l’examen du présent amendement, le Conseil des gouverneurs a décidé que dans la section de l’annexe B traitant de l’élection des administrateurs régionaux, les pourcentages respectifs soient de huit et dix au lieu de dix et douze tels que prévus dans les règles initiales; il a en même temps fixé les pourcentages minimum et maximum, en ce qui concerne l’élection des administrateurs non régionaux, à quatorze et dix‑neuf respectivement. L’adoption de ces résolutions étant antérieure à celle de la résolution d’amendement de l’Accord portant création de la Banque, l’amendement qui en découle est réputé avoir tenu compte des nouveaux chiffres de pourcentages minimum et maximum. |  |
+| * note du Conseiller général: L’adoption de l’amendement à l’art. 33 portant augmentation, de neuf à dix‑huit du nombre des membres du Conseil d’administration de la Banque, et prévoyant l’élection de douze d’entre eux exclusivement par les États membres régionaux et celle des six autres exclusivement par les États membres non régionaux, a rendu nécessaire la création à l’annexe B de l’Accord de règles distinctes en ce qui concerne l’élection des administrateurs régionaux et non régionaux. Le même amendement a également rendu indispensable la révision par le Conseil des gouverneurs des pourcentages minimum et maximum fixés dans le texte original de l’annexe B relative à l’élection des administrateurs. Au cours de l’examen du présent amendement, le Conseil des gouverneurs a décidé que dans la section de l’annexe B traitant de l’élection des administrateurs régionaux, les pourcentages respectifs soient de huit et dix au lieu de dix et douze tels que prévus dans les règles initiales; il a en même temps fixé les pourcentages minimum et maximum, en ce qui concerne l’élection des administrateurs non régionaux, à quatorze et dix‑neuf respectivement. L’adoption de ces résolutions étant antérieure à celle de la résolution d’amendement de l’Accord portant création de la Banque, l’amendement qui en découle est réputé avoir tenu compte des nouveaux chiffres de pourcentages minimum et maximum. |  |
 |---|---|
 | * | note du Conseiller général: L’adoption de l’amendement à l’art. 33 portant augmentation, de neuf à dix‑huit du nombre des membres du Conseil d’administration de la Banque, et prévoyant l’élection de douze d’entre eux exclusivement par les États membres régionaux et celle des six autres exclusivement par les États membres non régionaux, a rendu nécessaire la création à l’annexe B de l’Accord de règles distinctes en ce qui concerne l’élection des administrateurs régionaux et non régionaux. Le même amendement a également rendu indispensable la révision par le Conseil des gouverneurs des pourcentages minimum et maximum fixés dans le texte original de l’annexe B relative à l’élection des administrateurs. Au cours de l’examen du présent amendement, le Conseil des gouverneurs a décidé que dans la section de l’annexe B traitant de l’élection des administrateurs régionaux, les pourcentages respectifs soient de huit et dix au lieu de dix et douze tels que prévus dans les règles initiales; il a en même temps fixé les pourcentages minimum et maximum, en ce qui concerne l’élection des administrateurs non régionaux, à quatorze et dix‑neuf respectivement. L’adoption de ces résolutions étant antérieure à celle de la résolution d’amendement de l’Accord portant création de la Banque, l’amendement qui en découle est réputé avoir tenu compte des nouveaux chiffres de pourcentages minimum et maximum. |
 
-Champ d’application le 23 septembre 2019
+Champ d’application le 4 juillet 2023
 
-| États parties | Ratification |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 13 décembre | 1995 A | 13 décembre | 1995 |
 | Allemagne* | 16 février | 1983 | 18 février | 1983 |
@@ -828,6 +828,7 @@ Champ d’application le 23 septembre 2019
 | Guinée équatoriale |  |  | 7 mai | 1982 <sup>a</sup> |
 | Guinée-Bissau |  |  | 7 mai | 1982 <sup>a</sup> |
 | Inde* | 6 décembre | 1983 | 6 décembre | 1983 |
+| Irlande | 4 mars | 2020 A | 4 mars | 2020 |
 | Italie* | 26 novembre | 1982 | 31 décembre | 1982 |
 | Japon* | 3 février | 1983 | 3 février | 1983 |
 | Kenya |  |  | 7 mai | 1982 <sup>a</sup> |
@@ -869,7 +870,7 @@ Champ d’application le 23 septembre 2019
 | Turquie | 9 septembre | 2013 A | 9 septembre | 2013 |
 | Zambie |  |  | 7 mai | 1982 <sup>a</sup> |
 | Zimbabwe |  |  | 7 mai | 1982 <sup>a</sup> |
-| * Réserves et déclarations. Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. <sup>a</sup> Date de participation à l’accord. |  |  |  |  |
+| * Réserves et déclarations. Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. <sup>a</sup> Date de participation à l’accord. |  |  |  |  |
 
 # Réserves et déclarations
 
@@ -885,14 +886,14 @@ Conformément à l’art. 64, par. 3, de l’Accord, la Suisse se réserve le dr
 [^6]: Nouvelle teneur selon la rés. 2001/08 adoptée par le Conseil des gouverneurs le 29 mai 2001, en vigueur depuis le 5 juillet 2002 (RO 2007 4777 ch. IV).
 [^7]: Nouvelle teneur selon la rés. 2001/08 adoptée par le Conseil des gouverneurs le 29 mai 2001, en vigueur depuis le 5 juillet 2002 (RO 2007 4777 ch. IV).
 [^8]: Nouvelle teneur selon la rés. 2001/08 adoptée par le Conseil des gouverneurs le 29 mai 2001, en vigueur depuis le 5 juillet 2002 (RO 2007 4777 ch. IV).
-[^9]: Référence supprimée par la rés. 2001/08 adoptée par le Conseil des gouverneurs le 29 mai 2001, avec effet au 5 juillet 2002 (RO 2007 4777 ch. IV).
+[^9]: Référence abrogée par la rés. 2001/08 adoptée par le Conseil des gouverneurs le 29 mai 2001, avec effet au 5 juillet 2002 (RO 2007 4777 ch. IV).
 [^10]: Nouvelle teneur selon la rés. 2001/08 adoptée par le Conseil des gouverneurs le 29 mai 2001, en vigueur depuis le 5 juillet 2002 (RO 2007 4777 ch. IV).
-[^11]: Référence supprimée par la rés. 2001/08 adoptée par le Conseil des gouverneurs le 29 mai 2001, avec effet au 5 juillet 2002 (RO 2007 4777 ch. IV).
+[^11]: Référence abrogée par la rés. 2001/08 adoptée par le Conseil des gouverneurs le 29 mai 2001, avec effet au 5 juillet 2002 (RO 2007 4777 ch. IV).
 [^12]: Nouvelle teneur selon la rés. 2001/08 adoptée par le Conseil des gouverneurs le 29 mai 2001, en vigueur depuis le 5 juillet 2002 (RO 2007 4777 ch. IV).
 [^13]: Nouvelle teneur selon la rés. 2001/08 adoptée par le Conseil des gouverneurs le 29 mai 2001, en vigueur depuis le 5 juillet 2002 (RO 2007 4777 ch. IV).
 [^14]: Nouvelle teneur selon la rés. 2001/08 adoptée par le Conseil des gouverneurs le 29 mai 2001, en vigueur depuis le 5 juillet 2002 (RO 2007 4777 ch. IV).
 [^15]: Nouvelle teneur selon la rés. 2001/08 adoptée par le Conseil des gouverneurs le 29 mai 2001, en vigueur depuis le 5 juillet 2002 (RO 2007 4777 ch. IV).
-[^16]: Supprimés par la rés. 2001/08 adoptée par le Conseil des gouverneurs le 29 mai 2001, avec effet au 5 juillet 2002 (RO 2007 4777 ch. IV).
+[^16]: Abrogés par la rés. 2001/08 adoptée par le Conseil des gouverneurs le 29 mai 2001, avec effet au 5 juillet 2002 (RO 2007 4777 ch. IV).
 [^17]: Nouvelle teneur selon la rés. 2001/08 adoptée par le Conseil des gouverneurs le 29 mai 2001, en vigueur depuis le 5 juillet 2002 (RO 2007 4777 ch. IV).
 [^18]: Nouvelle teneur selon la rés. 2001/08 adoptée par le Conseil des gouverneurs le 29 mai 2001, en vigueur depuis le 5 juillet 2002 (RO 2007 4777 ch. IV).
 [^19]: Nouvelle teneur selon la rés. 2001/08 adoptée par le Conseil des gouverneurs le 29 mai 2001, en vigueur depuis le 5 juillet 2002 (RO 2007 4777 ch. IV).
@@ -901,7 +902,7 @@ Conformément à l’art. 64, par. 3, de l’Accord, la Suisse se réserve le dr
 [^22]: Nouvelle teneur selon la rés. 2001/08 adoptée par le Conseil des gouverneurs le 29 mai 2001, en vigueur depuis le 5 juillet 2002 (RO 2007 4777 ch. IV).
 [^23]: Nouvelle teneur selon la rés. 92/06 adoptée par le Conseil des gouverneurs le 19 mai 1992, en vigueur depuis le 19 sept. 1994 (RO 2007 4777 ch. I).
 [^24]: Nouvelle teneur selon la rés. 98/04 adoptée par le Conseil des gouverneurs le 29 mai 1998, en vigueur depuis le 3 sept. 1999 (RO 2007 4777 ch. III).
-[^25]: Let. supprimée par le ch. 2 de la rés. 97/05 adoptée par le Conseil des gouverneurs le 29 mai 1997, avec effet au 5 mai 1998 (RO 2007 4777 ch. II). Nouvelle numérotation des par. restants, qui deviennent respectivement a à e.
+[^25]: Let. abrogée par le ch. 2 de la rés. 97/05 adoptée par le Conseil des gouverneurs le 29 mai 1997, avec effet au 5 mai 1998 (RO 2007 4777 ch. II). Nouvelle numérotation des par. restants, qui deviennent respectivement a à e.
 [^26]: Nouvelle teneur selon le ch. 3 i de la rés. 97/05 adoptée par le Conseil des gouverneurs le 29 mai 1997, en vigueur depuis le 5 mai 1998 (RO 2007 4777 ch. II).
 [^27]: Introduit par le ch. 3 ii de la rés. 97/05 adoptée par le Conseil des gouverneurs le 29 mai 1997, en vigueur depuis le 5 mai 1998 (RO 2007 4777 ch. II).
 [^28]: Nouvelle teneur selon la rés. 98/04 adoptée par le Conseil des gouverneurs le 29 mai 1998, en vigueur depuis le 3 sept. 1999 (RO 2007 4777 ch. III).
