@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.03"
 title: "Règlement d’application de certaines dispositions de la loi sur l’instruction publique"
 lang: "fr"
-version: "2023-05-17"
-source: "https://www.lexfind.ch/tolv/230285/fr"
+version: "2023-07-05"
+source: "https://www.lexfind.ch/tolv/231014/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31018"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.03: Règlement d’application de certaines dispositions de la loi s
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 17 mai 2023
+Dernières modifications au 5 juillet 2023
 
 Règlement d’application de
 certaines dispositions de la loi
@@ -49,14 +49,10 @@ c) de veiller à la coordination des efforts fournis en la matière.
 Art. 2(8)
 Nomination et composition
 1 La commission comprend 20 membres nommés par le Conseil d'Etat.
-2 Conformément à la loi sur les commissions officielles, du 18 septembre 2009, la durée du mandat des
-membres de la commission est de 5 ans. Le mandat commence au 1 er décembre de l’année du renouvellement
-du Grand Conseil et du Conseil d’Etat. Les commissaires désignés en cours de mandat ne le sont que jusqu’à
-l’expiration de la période non révolue de celui-ci.
-3 La commission est présidée par le conseiller d’Etat chargé du département ou son représentant.
-4 Les membres de la commission sont désignés prioritairement par l'organe faîtier du secteur concerné, à défaut
-par concertation des organisations dudit secteur.
-5 La commission est composée des personnes suivantes :
+2 La commission est présidée par le conseiller d’Etat chargé du département ou son représentant. (15)
+3 Les membres de la commission sont désignés prioritairement par l'organe faîtier du secteur concerné, à défaut
+par concertation des organisations dudit secteur.(15)
+4 La commission est composée des personnes suivantes :
 a) le conseiller d’Etat chargé du département ou son représentant;
 b) 1 représentant des associations de parents de l’enseignement obligatoire (degrés primaire et secondaire
 I);
@@ -73,12 +69,12 @@ k) 1 représentant du secteur parascolaire;
 l) 2 représentants des associations du domaine de la migration;
 m) 1 représentant des milieux intéressés à la cohésion sociale;
 n) 1 représentant du conseil interprofessionnel pour la formation;
+o) 1 représentant des milieux d'insertion sociale et professionnelle;
+p) 1 représentant des prestataires thérapeutiques;
+q) 1 représentant de l’Association des communes genevoises.(15)
 Source SILGENEVE PUBLIC, 1
 
 rsGE C 1 10.03: Règlement d’application de certaines dispositions de la loi sur l’instruction ...
-o) 1 représentant des milieux d'insertion sociale et professionnelle;
-p) 1 représentant des prestataires thérapeutiques;
-q) 1 représentant de l’Association des communes genevoises.
 Art. 3(8)
 Mode de fonctionnement
 1 Le président de la commission convoque celle-ci en séance plénière au moins trois fois l'an et aussi souvent
@@ -142,15 +138,14 @@ la gestion du climat scolaire visant à maintenir un cadre de vie propice à l'a
 a) à la prévention et à la gestion des conflits;
 b) à la prévention et à la lutte contre les situations de violence à l’école;
 c) à la consolidation de la communication entre l'école et les familles;
+d) au renforcement des liens avec les partenaires de l'école.
+3 En outre, il a pour mission complémentaire de gérer un espace de soutien et de médiation.
+4 Il n'a pas la compétence d'examiner une affaire qui fait l'objet d'une procédure judiciaire ou qui a été
+préalablement tranchée par une autorité ou une juridiction administrative, civile ou pénale.
 Source SILGENEVE PUBLIC, 2
 
 rsGE C 1 10.03: Règlement d’application de certaines dispositions de la loi sur l’instruction ...
-d) au renforcement des liens avec les partenaires de l'école.
-3 En outre, il a pour mission complémentaire de gérer un espace de soutien et de médiation.
-4 Il
 
-n'a pas la compétence d'examiner une affaire qui fait l'objet d'une procédure judiciaire ou qui a été
-préalablement tranchée par une autorité ou une juridiction administrative, civile ou pénale.
 Art. 9(12) Espace de soutien et de médiation
 1 L'espace de soutien et de médiation est destiné à faciliter le dialogue et à favoriser la résolution des conflits
 entre les différentes subdivisions du département, les élèves, les familles et les bénéficiaires de prestations.
@@ -211,17 +206,18 @@ d) à la centrale de compensation du Département fédéral des finances.
 2 Ils peuvent aussi communiquer ces données aux entités ou personnes suivantes, aux conditions ci-dessous :
 a) aux communes pour les prestations qu’elles servent aux élèves ou à leurs parents;
 b) aux écoles privées pour leur mission d’enseignement;
-Source SILGENEVE PUBLIC, 3
-
-rsGE C 1 10.03: Règlement d’application de certaines dispositions de la loi sur l’instruction ...
 c) aux entreprises de formation pour leur mission d'enseignement;
 d) aux institutions parascolaires, culturelles et sportives intervenant dans les écoles ou subventionnées et
 offrant des prestations adaptées aux besoins et à l’âge des élèves;
+
+Source SILGENEVE PUBLIC, 3
+
+rsGE C 1 10.03: Règlement d’application de certaines dispositions de la loi sur l’instruction ...
 e) à des enseignants, des élèves ou anciens élèves, ou à des associations d’élèves ou leurs représentants,
 lorsque ceux-ci sollicitent la communication des noms et prénoms ou adresses d’anciens élèves à des fins
 commémoratives ou récréatives en lien avec la scolarité de ceux-ci.
 3 La communication de données relatives aux élèves est en outre régie par la loi sur l’information du public,
-l’accès aux documents et la protection des données personnelles, du 5 octobre 2001. (10)
+l’accès aux documents et la protection des données personnelles, du 5 octobre 2001.(10)
 
 Section 2(1)
 
@@ -233,7 +229,7 @@ et de formation.
 2 Dans ce cadre, le service de la recherche en éducation a pour mission :
 a) de produire un ensemble d'indicateurs du système genevois d'enseignement et de formation;
 b) de produire et de publier des statistiques sur le système éducatif genevois. A cet effet, il exploite des bases
-de données du département et du département des finances et des ressources humaines (11);
+de données du département et du département des finances et des ressources humaines(11);
 c) d'élaborer chaque année les prévisions des effectifs scolaires et d'évaluer les besoins en personnel
 enseignant pour les degrés d'enseignement;
 d) de contribuer à l'élaboration des statistiques des ressources humaines et financières du département;
@@ -282,13 +278,14 @@ Art. 15(12) Violation de la loi sur l'instruction publique et/ou de l'un de ses 
 publique, du 17 septembre 2015, à l'encontre des contrevenants de plus de 18 ans révolus exclusivement sont
 les suivants :
 a) la direction générale de l'enseignement obligatoire;
-Source SILGENEVE PUBLIC, 4
-
-rsGE C 1 10.03: Règlement d’application de certaines dispositions de la loi sur l’instruction ...
 b) la direction générale de l'enseignement secondaire II;
 c) le service d'autorisation et de surveillance de l'enseignement privé;
 d) l'unité des Hautes écoles.(14)
+Source SILGENEVE PUBLIC, 4
+
+rsGE C 1 10.03: Règlement d’application de certaines dispositions de la loi sur l’instruction ...
 2 Demeurent réservées les dispositions relatives à la discipline scolaire des élèves et le régime disciplinaire des
+
 membres du personnel.
 Art. 16(12) Abus de certificats et de diplômes et obtention indue de prestations financières de
 formation
@@ -344,6 +341,9 @@ chap. I-III), 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11,
 7. n.t. : 1°cons., 6/1, 7/1
 8. n. : (d. : chap. I-III >> chap. II-IV) chap. I,
 (d. : 1-9 >> 5-13) 1, 2, 3, 4;
+n.t. : 1°cons.;
+a. : 11/2 (d. : 11/3 >> 11/2)
+9. n. : 3/7
 
 Date
 d'adoption
@@ -379,12 +379,12 @@ vigueur
 27.01.2016
 12.10.2016
 
+21.12.2016
+
+28.12.2016
 Source SILGENEVE PUBLIC, 5
 
 rsGE C 1 10.03: Règlement d’application de certaines dispositions de la loi sur l’instruction ...
-n.t. : 1°cons.;
-a. : 11/2 (d. : 11/3 >> 11/2)
-9. n. : 3/7
 10. n. : (d. : chap. II-IV >> chap. III-V)
 chap. II, (d. : 5-13 >> 8-16) 5, 6, 7;
 n.t. : 1°cons., section 1 du chap. III, 8,
@@ -395,11 +395,10 @@ n.t. : 1°cons., section 1 du chap. III, 8,
 chap. III, (d. : 8-16 >> 10-18) 8, 9
 13. n. : 19
 14. n.t. : 15/1
+15. a. : 2/2 (d. 2/3-5 >> 2/2-4)
 
-21.12.2016
 26.04.2017
 
-28.12.2016
 03.05.2017
 
 04.09.2018
@@ -412,8 +411,10 @@ chap. III, (d. : 8-16 >> 10-18) 8, 9
 
 30.11.2022
 10.05.2023
+28.06.2023
 
 01.01.2023
 17.05.2023
+05.07.2023
 
 Source SILGENEVE PUBLIC, 6
