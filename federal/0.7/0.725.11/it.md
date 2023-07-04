@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834"
 title: "Accordo europeo del 15 novembre 1975 sulle grandi strade a traffico internazionale (AGR) (con All.)"
 short: "AGR"
 lang: "it"
-version: "2017-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834/20171205/it/xml/fedlex-data-admin-ch-eli-cc-1988-1834_1834_1834-20171205-it-xml-2.xml"
+version: "2023-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834/20230705/it/xml/fedlex-data-admin-ch-eli-cc-1988-1834_1834_1834-20230705-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -26,7 +26,7 @@ Istrumento di ratificazione depositato dalla Svizzera il 5 agosto 1988
 
 Entrato in vigore per la Svizzera il 3 novembre 1988
 
-(Stato 5 dicembre 2017)
+(Stato 5 luglio 2023)
 
 Le Parti contraenti,
 
@@ -199,11 +199,11 @@ Seguono le firme
 
 )
 
-Campo d’applicazione il 27 maggio 2009
+Campo d’applicazione il 5 luglio 2023
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
-| Albania | 2 agosto | 2006 A | 1° ottobre | 2006 |
+| Albania | 2 agosto | 2006 A | 31 ottobre | 2006 |
 | Armenia | 9 giugno | 2006 A | 7 settembre | 2006 |
 | Azerbaigian | 16 agosto | 1996 A | 14 novembre | 1996 |
 | Belarus<sup>*</sup> | 17 dicembre | 1982 A | 17 marzo | 1983 |
@@ -223,7 +223,7 @@ Campo d’applicazione il 27 maggio 2009
 | [tab]Lettonia | 12 giugno | 1997 A | 10 septembre | 1997 |
 | Lituania | 27 agosto | 1993 A | 25 novembre | 1993 |
 | Lussemburgo | 20 novembre | 1981 | 15 marzo | 1983 |
-| Macedonia | 20 dicembre | 1999 S | 17 novembre | 1991 |
+| Macedonia del Nord | 20 dicembre | 1999 S | 17 novembre | 1991 |
 | Moldova | 25 maggio | 2006 A | 23 agosto | 2006 |
 | Montenegro | 23 ottobre | 2006 S | 3 giugno | 2006 |
 | Norvegia | 14 settembre | 1992 A | 13 dicembre | 1992 |
@@ -238,9 +238,10 @@ Campo d’applicazione il 27 maggio 2009
 | Svezia | 27 ottobre | 1992 A | 25 gennaio | 1993 |
 | Svizzera | 5 agosto | 1988 | 3 novembre | 1988 |
 | Turchia | 16 ottobre | 1992 A | 14 gennaio | 1993 |
+| Turkmenistan | 31 agosto | 2020 A | 29 novembre | 2020 |
 | Ucraina<sup>*</sup> | 29 dicembre | 1982 A | 29 marzo | 1983 |
 | Ungheria<sup>*</sup> | 1° settembre | 1978 A | 15 marzo | 1983 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e le dichiarazioni, non sono pubblicate nella RU. I testi francese e inglese possono essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.Le riserve e le dichiarazioni, non sono pubblicate nella RU. I testi francese e inglese possono essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: RU 1988 1833
 [^2]: Gli all. non sono pubblicati nella RU (RU 1992 811, 1996 881, 2004 3983, 2008 3969, 2010 3591, 2014 3607 e 2018 543). I testi in lingua francese e inglese possono essere consultati sul sito Internet della Commissione economica per l’Europa delle Nazioni Unite: www.unece.org/trans/main/sc1/sc1rep.html oppure essere ottenuti presso l’Ufficio federale delle strade, 3003 Berna.

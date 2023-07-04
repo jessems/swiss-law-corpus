@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834"
 title: "Accord européen du 15 novembre 1975 sur les grandes routes de trafic international (AGR) (avec annexes)"
 short: "AGR"
 lang: "fr"
-version: "2017-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834/20171205/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1834_1834_1834-20171205-fr-xml-2.xml"
+version: "2023-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834/20230705/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1834_1834_1834-20230705-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -26,7 +26,7 @@ Instrument de ratification déposé par la Suisse le 5 août 1988
 
 Entré en vigueur pour la Suisse le 3 novembre 1988
 
-(Etat le 5 décembre 2017)
+(État le 5 juillet 2023)
 
 Les Parties contractantes,
 
@@ -58,9 +58,9 @@ Les routes du réseau international «E» auquel se réfère l’article premier
 
 <sup>1.</sup> Les routes du réseau international «E» seront identifiées et signalées au moyen du signal décrit à l’annexe III au présent Accord.
 
-<sup>2.</sup> Tous les signaux utilisés pour désigner les routes E, qui ne sont pas conformes aux dispositions du présent Accord et ses annexes, seront enlevés dans les trois ans qui suivront la date à laquelle le présent Accord entrera en vigueur pour l’Etat concerné, en application de l’article 6.
+<sup>2.</sup> Tous les signaux utilisés pour désigner les routes E, qui ne sont pas conformes aux dispositions du présent Accord et ses annexes, seront enlevés dans les trois ans qui suivront la date à laquelle le présent Accord entrera en vigueur pour l’État concerné, en application de l’article 6.
 
-<sup>3.</sup> De nouveaux signaux conformes à celui qui est décrit dans l’annexe III au présent Accord seront mis en place sur toutes les routes du réseau international «E» dans les quatre ans qui suivront la date à laquelle le présent Accord entrera en vigueur pour l’Etat concerné, en application de l’article 6.
+<sup>3.</sup> De nouveaux signaux conformes à celui qui est décrit dans l’annexe III au présent Accord seront mis en place sur toutes les routes du réseau international «E» dans les quatre ans qui suivront la date à laquelle le présent Accord entrera en vigueur pour l’État concerné, en application de l’article 6.
 
 <sup>4.</sup> Les dispositions du présent article ne sont pas sujettes aux limitations pouvant résulter des programmes nationaux mentionnés à l’article premier du présent Accord.
 
@@ -68,12 +68,12 @@ Les routes du réseau international «E» auquel se réfère l’article premier
 
 ###### Art. 5
 
-<sup>1.</sup> Le présent Accord sera ouvert jusqu’au 31 décembre 1976 à la signature des Etats qui sont soit membres de la Commission économique pour l’Europe des Nations Unies, soit admis à la Commission à titre consultatif conformément au paragraphe 8 du Mandat de cette Commission.
+<sup>1.</sup> Le présent Accord sera ouvert jusqu’au 31 décembre 1976 à la signature des États qui sont soit membres de la Commission économique pour l’Europe des Nations Unies, soit admis à la Commission à titre consultatif conformément au paragraphe 8 du Mandat de cette Commission.
 
-<sup>2.</sup> Ces Etats pourront devenir parties au présent Accord par
+<sup>2.</sup> Ces États pourront devenir parties au présent Accord par
 
 - a) signature sans réserve de ratification, acceptation ou approbation;
-- b) signature sous réserve de ratification, acceptation ou approbation, suivie de ratification, acceptation ou approbation; ou
+- b) signature sous réserve de ratification, acceptation ou approbation, suivie de ratification, acceptation ou approbation, ou
 - c) adhésion.
 
 <sup>3.</sup> La ratification, l’acceptation, l’approbation ou l’adhésion s’effectueront par le dépôt d’un instrument en bonne et due forme auprès du Secrétaire général de l’Organisation des Nations Unies.
@@ -82,11 +82,11 @@ Les routes du réseau international «E» auquel se réfère l’article premier
 
 ###### Art. 6
 
-<sup>1.</sup> Le présent Accord entrera en vigueur 90 jours après la date à laquelle les gouvernements de huit Etats auront soit signé l’Accord sans réserve de ratification, acceptation ou approbation, soit déposé un instrument de ratification, acceptation, approbation ou adhésion, à condition qu’une ou plusieurs routes du réseau international «E» relient de façon ininterrompue les territoires d’au moins quatre des Etats ayant ainsi signé ou ayant déposé un tel instrument. Si cette condition n’est pas remplie, l’Accord entrera en vigueur 90 jours après la date soit de la signature sans réserve de ratification, acceptation ou approbation, soit du dépôt de l’instrument de ratification, d’acceptation, d’approbation ou d’adhésion qui permettra de satisfaire à ladite condition.
+<sup>1.</sup> Le présent Accord entrera en vigueur 90 jours après la date à laquelle les gouvernements de huit États auront soit signé l’Accord sans réserve de ratification, acceptation ou approbation, soit déposé un instrument de ratification, acceptation, approbation ou adhésion, à condition qu’une ou plusieurs routes du réseau international «E» relient de façon ininterrompue les territoires d’au moins quatre des États ayant ainsi signé ou ayant déposé un tel instrument. Si cette condition n’est pas remplie, l’Accord entrera en vigueur 90 jours après la date soit de la signature sans réserve de ratification, acceptation ou approbation, soit du dépôt de l’instrument de ratification, d’acceptation, d’approbation ou d’adhésion qui permettra de satisfaire à ladite condition.
 
-<sup>2.</sup> Pour chaque Etat qui déposera son instrument de ratification, d’acceptation, d’approbation ou d’adhésion après la date à partir de laquelle court le délai de 90 jours spécifié au paragraphe 1 du présent article, l’Accord entrera en vigueur 90 jours après la date dudit dépôt.
+<sup>2.</sup> Pour chaque État qui déposera son instrument de ratification, d’acceptation, d’approbation ou d’adhésion après la date à partir de laquelle court le délai de 90 jours spécifié au paragraphe 1 du présent article, l’Accord entrera en vigueur 90 jours après la date dudit dépôt.
 
-<sup>3.</sup> A son entrée en vigueur, le présent Accord abrogera et remplacera, dans les relations entre les Parties contractantes, la Déclaration sur la construction de grandes routes de trafic international, signée à Genève le 16 septembre 1950.
+<sup>3.</sup> À son entrée en vigueur, le présent Accord abrogera et remplacera, dans les relations entre les Parties contractantes, la Déclaration sur la construction de grandes routes de trafic international, signée à Genève le 16 septembre 1950.
 
 # Procédure d’amendement du texte principal du présent Accord
 
@@ -98,7 +98,7 @@ Les routes du réseau international «E» auquel se réfère l’article premier
 - b) S’il est adopté par une majorité des deux tiers des membres présents et votants, et si cette majorité comprend une majorité des deux tiers des Parties contractantes présentes et votantes, l’amendement sera communiqué pour acceptation à toutes les Parties contractantes par le Secrétaire général.
 - c) Si l’amendement est accepté par les deux tiers des Parties contractantes, le Secrétaire général le notifiera à toutes les Parties contractantes et l’amendement entrera en vigueur douze mois après la date de cette notification. L’amendement entrera en vigueur pour toutes les Parties contractantes à l’exception de celles qui, avant son entrée en vigueur, auront déclaré ne pas l’accepter.
 
-<sup>3.</sup> Sur la demande d’un tiers au moins des Parties contractantes, une conférence, à laquelle seront invités les Etats visés à l’article 5, sera convoquée par le Secrétaire général. La procédure indiquée aux alinéas a) et b) du paragraphe 2 du présent article sera appliquée à l’égard de tout amendement soumis à l’examen d’une telle conférence.
+<sup>3.</sup> Sur la demande d’un tiers au moins des Parties contractantes, une conférence, à laquelle seront invités les États visés à l’article 5, sera convoquée par le Secrétaire général. La procédure indiquée aux alinéas a) et b) du paragraphe 2 du présent article sera appliquée à l’égard de tout amendement soumis à l’examen d’une telle conférence.
 
 # Procédure d’amendement de l’annexe I au présent Accord
 
@@ -137,7 +137,7 @@ S’il est adopté par la majorité des membres présents et votants, et si cett
 
 ###### Art. 10
 
-Chaque Etat, au moment où il signera, ratifiera, acceptera ou approuvera le présent Accord ou y adhérera, notifiera au Secrétaire général le nom et l’adresse de son administration à laquelle doivent être communiquées, conformément aux dispositions des articles 8 et 9 du présent Accord, les propositions d’amendement aux annexes à cet Accord.
+Chaque État, au moment où il signera, ratifiera, acceptera ou approuvera le présent Accord ou y adhérera, notifiera au Secrétaire général le nom et l’adresse de son administration à laquelle doivent être communiquées, conformément aux dispositions des articles 8 et 9 du présent Accord, les propositions d’amendement aux annexes à cet Accord.
 
 # Dénonciation de l’Accord et cessation de sa validité
 
@@ -167,13 +167,13 @@ Aucune disposition du présent Accord ne sera interprétée comme interdisant à
 
 ###### Art. 15
 
-Tout Etat pourra, au moment où il signera le présent Accord ou déposera son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, déclarer qu’il ne se considère pas lié par l’article 13 du présent Accord. Les autres Parties contractantes ne seront pas liées par l’article 13 vis‑à‑vis de l’une quelconque des Parties contractantes qui aura fait une telle déclaration.
+Tout État pourra, au moment où il signera le présent Accord ou déposera son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, déclarer qu’il ne se considère pas lié par l’article 13 du présent Accord. Les autres Parties contractantes ne seront pas liées par l’article 13 vis‑à‑vis de l’une quelconque des Parties contractantes qui aura fait une telle déclaration.
 
 # Notification aux Parties contractantes
 
 ###### Art. 16
 
-Outre les déclarations, notifications et communications prévues aux articles 7, 8, 9 et 15 du présent Accord, le Secrétaire général notifiera aux Parties contractantes et aux autres Etats visés à l’article 5:
+Outre les déclarations, notifications et communications prévues aux articles 7, 8, 9 et 15 du présent Accord, le Secrétaire général notifiera aux Parties contractantes et aux autres États visés à l’article 5:
 
 - a) les signatures, ratifications, acceptations, approbations et adhésions au titre de l’article 5,
 - b) les dates d’entrée en vigueur du présent Accord en vertu de l’article 6;
@@ -185,7 +185,7 @@ Outre les déclarations, notifications et communications prévues aux articles 7
 
 ###### Art. 17
 
-Après le 31 décembre 1976, l’original du présent Accord sera déposé auprès du Secrétaire général de l’Organisation des Nations Unies, qui en transmettra des copies certifiées conformes à tous les Etats visés à l’article 5 du présent Accord.
+Après le 31 décembre 1976, l’original du présent Accord sera déposé auprès du Secrétaire général de l’Organisation des Nations Unies, qui en transmettra des copies certifiées conformes à tous les États visés à l’article 5 du présent Accord.
 
 *En foi de quoi,* les soussignés, à ce dûment autorisés, ont signé le présent Accord.
 
@@ -193,15 +193,15 @@ Fait à Genève, le quinze novembre mil neuf cent soixante‑quinze en un seul e
 
 (Suivent les signatures)
 
-Champ d’application le 27 mai 2009
+Champ d’application le 5 juillet 2023
 
-| Etats parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
-| Albanie | 2 août | 2006 A | 1<sup>er</sup> octobre | 2006 |
+| Albanie | 2 août | 2006 A | 31 octobre | 2006 |
 | Allemagne | 3 août | 1978 | 15 mars | 1983 |
 | Arménie | 9 juin | 2006 A | 7 septembre | 2006 |
 | Azerbaïdjan | 16 août | 1996 A | 14 novembre | 1996 |
-| Bélarus<sup>*</sup> | 17 décembre | 1982 A | 17 mars | 1983 |
+| Bélarus* | 17 décembre | 1982 A | 17 mars | 1983 |
 | Belgique | 15 avril | 1985 A | 14 juillet | 1985 |
 | Bosnie et Herzégovine | 1<sup>er</sup> septembre | 1993 S | 6 mars | 1992 |
 | Bulgarie | 17 novembre | 1977 | 15 mars | 1983 |
@@ -211,30 +211,31 @@ Champ d’application le 27 mai 2009
 | France | 15 décembre | 1982 A | 15 mars | 1983 |
 | Géorgie | 30 août | 1995 A | 28 novembre | 1995 |
 | Grèce | 11 octobre | 1988 A | 9 janvier | 1989 |
-| Hongrie<sup>*</sup> | 1<sup>er</sup> septembre | 1978 A | 15 mars | 1983 |
+| Hongrie* | 1<sup>er</sup> septembre | 1978 A | 15 mars | 1983 |
 | Italie | 2 juillet | 1981 A | 15 mars | 1983 |
 | Kazakhstan | 17 juillet | 1995 A | 15 octobre | 1995 |
 | [tab]Lettonie | 12 juin | 1997 A | 10 septembre | 1997 |
 | Lituanie | 27 août | 1993 A | 25 novembre | 1993 |
 | Luxembourg | 20 novembre | 1981 | 15 mars | 1983 |
-| [tab]Macédoine | 20 décembre | 1999 S | 17 novembre | 1991 |
+| [tab]Macédoine du Nord | 20 décembre | 1999 S | 17 novembre | 1991 |
 | Moldova | 25 mai | 2006 A | 23 août | 2006 |
 | Monténégro | 23 octobre | 2006 S | 3 juin | 2006 |
 | Norvège | 14 septembre | 1992 A | 13 décembre | 1992 |
-| Pays-Bas<sup>*</sup> | 12 décembre | 1979 A | 15 mars | 1983 |
+| Pays-Bas* | 12 décembre | 1979 A | 15 mars | 1983 |
 | Pologne | 9 novembre | 1984 | 7 février | 1985 |
 | Portugal | 8 janvier | 1991 A | 8 avril | 1991 |
-| République tchèque<sup>*</sup> | 2 juin | 1993 S | 1<sup>er</sup> janvier | 1993 |
-| Roumanie<sup>*</sup> | 2 juillet | 1985 A | 30 septembre | 1985 |
+| République tchèque* | 2 juin | 1993 S | 1<sup>er</sup> janvier | 1993 |
+| Roumanie* | 2 juillet | 1985 A | 30 septembre | 1985 |
 | Russie | 14 décembre | 1982 A | 15 mars | 1983 |
 | Serbie | 12 mars | 2001 S | 27 avril | 1992 |
-| Slovaquie<sup>*</sup> | 28 mai | 1993 S | 1<sup>er</sup> janvier | 1993 |
+| Slovaquie* | 28 mai | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Slovénie | 6 juillet | 1992 S | 25 juin | 1991 |
 | Suède | 27 octobre | 1992 A | 25 janvier | 1993 |
 | Suisse | 5 août | 1988 | 3 novembre | 1988 |
+| Turkménistan | 31 août | 2020 A | 29 novembre | 2020 |
 | Turquie | 16 octobre | 1992 A | 14 janvier | 1993 |
-| Ukraine<sup>*</sup> | 29 décembre | 1982 A | 29 mars | 1983 |
-| <sup>*</sup> Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l'adresse du site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit internationalpublic (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| Ukraine* | 29 décembre | 1982 A | 29 mars | 1983 |
+| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: RO 1988 1833
 [^2]: Les annexes ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de la Commission économique pour l’Europe des Nations Unies: www.unece.org/trans/main/sc1/sc1rep.html, ou obtenus à l’Office fédéral des routes, 3003 Berne (RO 1992 811, 1996 881, 2004 3983, 2008 3969, 2010 3591, 2014 3607, 2018 543).
