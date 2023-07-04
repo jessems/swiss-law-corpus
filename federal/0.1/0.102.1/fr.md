@@ -4,8 +4,8 @@ sr: "0.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/521"
 title: "Protocole additionnel du 16 novembre 2009 à la Charte européenne de l'autonomie locale sur le droit de participer aux affaires des collectivités locales"
 lang: "fr"
-version: "2020-06-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/521/20200629/fr/xml/fedlex-data-admin-ch-eli-cc-2017-521-20200629-fr-xml-2.xml"
+version: "2023-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/521/20230705/fr/xml/fedlex-data-admin-ch-eli-cc-2017-521-20230705-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,11 +25,11 @@ Instrument de ratification déposé par la Suisse le 18 juillet 2017
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> novembre 2017
 
-(Etat le 29 juin 2020)
+(État le 5 juillet 2023)
 
 *Préambule*
 
-Les États membres du Conseil de l’Europe, signataires du présent Protocole additionnel à la Charte européenne de l’autonomie locale*[^2]* (ci‑après dénommée «la Charte»),
+Les États membres du Conseil de l’Europe, signataires du présent Protocole additionnel à la Charte européenne de l’autonomie locale[^2] (ci‑après dénommée «la Charte»),
 
 considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite entre ses membres afin de sauvegarder et de promouvoir les idéaux et les principes qui sont leur patrimoine commun,
 
@@ -126,15 +126,16 @@ Fait à Utrecht, le 16 novembre 2009, en français et en anglais, les deux texte
 
 *(Suivent les signatures)*
 
-Champ d’application le 29 juin 2020
+Champ d’application le 5 juillet 2023
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Arménie | 13 mai | 2013 | 1<sup>er</sup> septembre | 2013 |
 | Bulgarie | 14 mars | 2016 | 1<sup>er</sup> juillet | 2016 |
-| Chypre<sup>*</sup> | 28 septembre | 2012 | 1<sup>er</sup> janvier | 2013 |
+| Chypre* | 28 septembre | 2012 | 1<sup>er</sup> janvier | 2013 |
 | Estonie | 20 avril | 2011 | 1<sup>er</sup> juin | 2012 |
 | Finlande | 10 février | 2012 | 1<sup>er</sup> juin | 2012 |
+| France | 1<sup>er</sup> septembre | 2020 | 1<sup>er</sup> janvier | 2021 |
 | Géorgie* | 27 novembre | 2019 | 1<sup>er</sup> mars | 2020 |
 | Hongrie | 7 juin | 2010 | 1<sup>er</sup> juin | 2012 |
 | Islande | 22 mai | 2017 | 1<sup>er</sup> septembre | 2017 |
@@ -145,13 +146,13 @@ Champ d’application le 29 juin 2020
 | Norvège | 16 décembre | 2009 | 1<sup>er</sup> juin | 2012 |
 | Svalbard | 16 décembre | 2009 | 1<sup>er</sup> juin | 2012 |
 | Pays-Bas <sup>a</sup> | 13 décembre | 2010 | 1<sup>er</sup> juin | 2012 |
+| Portugal | 16 septembre | 2022 | 1<sup>er</sup> janvier | 2023 |
 | Serbie | 29 juin | 2018 | 1<sup>er</sup> octobre | 2018 |
-| Slovénie<sup>*</sup> | 6 septembre | 2011 | 1<sup>er</sup> juin | 2012 |
-| Suisse<sup>*</sup> | 18 juillet | 2017 | 1<sup>er</sup> novembre | 2017 |
+| Slovénie* | 6 septembre | 2011 | 1<sup>er</sup> juin | 2012 |
+| Suisse* | 18 juillet | 2017 | 1<sup>er</sup> novembre | 2017 |
 | Suède | 5 mai | 2010 | 1<sup>er</sup> juin | 2012 |
-| Ukraine<sup>*</sup> | 16 décembre | 2014 | 1<sup>er</sup> avril | 2015 |
-| <sup>*</sup> Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup> Pour le Royaume en Europe |  |  |  |  |
+| Ukraine* | 16 décembre | 2014 | 1<sup>er</sup> avril | 2015 |
+| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe |  |  |  |  |
 
 Déclarations
 

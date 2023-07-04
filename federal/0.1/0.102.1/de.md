@@ -4,8 +4,8 @@ sr: "0.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/521"
 title: "Zusatzprotokoll vom 16. November 2009 zur Europäischen Charta der kommunalen Selbstverwaltung über das Recht auf Mitwirkung an den Angelegenheiten der kommunalen Gebietskörperschaften"
 lang: "de"
-version: "2020-06-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/521/20200629/de/xml/fedlex-data-admin-ch-eli-cc-2017-521-20200629-de-xml-2.xml"
+version: "2023-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/521/20230705/de/xml/fedlex-data-admin-ch-eli-cc-2017-521-20230705-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,11 +25,11 @@ Schweizerische Ratifikationsurkunde hinterlegt am 18. Juli 2017
 
 In Kraft getreten für die Schweiz am 1. November 2017
 
-(Stand am 29. Juni 2020)
+(Stand am 5. Juli 2023)
 
 *Präambel*
 
-Die Mitgliedstaaten des Europarats, die dieses Zusatzprotokoll zur Europäischen Charta der kommunalen Selbstverwaltung (im Folgenden als «Charta» bezeichnet*[^2]*) unterzeichnen,
+Die Mitgliedstaaten des Europarats, die dieses Zusatzprotokoll zur Europäischen Charta der kommunalen Selbstverwaltung (im Folgenden als «Charta» bezeichnet[^2]) unterzeichnen,
 
 in der Erwägung, dass es das Ziel des Europarats ist, eine engere Verbindung zwischen seinen Mitgliedern herzustellen, um die Ideale und die Grundsätze, die ihr gemeinsames Erbe bilden, zu wahren und zu fördern;
 
@@ -126,7 +126,7 @@ Geschehen zu Utrecht, am 16. November 2009 in französischer und englischer Spra
 
 *(Es folgen die Unterschriften)*
 
-Geltungsbereich am 29. Juni 2020
+Geltungsbereich am 5. Juli 2023
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -134,6 +134,7 @@ Geltungsbereich am 29. Juni 2020
 | Bulgarien | 14. März | 2016 | 1. Juli | 2016 |
 | Estland | 20. April | 2011 | 1. Juni | 2012 |
 | Finnland | 10. Februar | 2012 | 1. Juni | 2012 |
+| Frankreich | 1. September | 2020 | 1. Januar | 2021 |
 | Georgien* | 27. November | 2019 | 1. März | 2020 |
 | Island | 22. Mai | 2017 | 1. September | 2017 |
 | Litauen | 26. Juli | 2012 | 1. November | 2012 |
@@ -143,6 +144,7 @@ Geltungsbereich am 29. Juni 2020
 | Nordmazedonien | 30. September | 2015 | 1. Januar | 2016 |
 | Norwegen | 16. Dezember | 2009 | 1. Juni | 2012 |
 | Svalbard | 16. Dezember | 2009 | 1. Juni | 2012 |
+| Portugal | 16. September | 2022 | 1. Januar | 2023 |
 | Schweden | 5. Mai | 2010 | 1. Juni | 2012 |
 | Schweiz<sup>*</sup> | 18. Juli | 2017 | 1. November | 2017 |
 | Serbien | 29. Juni | 2018 | 1. Oktober | 2018 |
