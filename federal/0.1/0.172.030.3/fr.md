@@ -4,8 +4,8 @@ sr: "0.172.030.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207"
 title: "Convention européenne du 7 juin 1968 relative à la suppression de la légalisation des actes établis par les agents diplomatiques ou consulaires"
 lang: "fr"
-version: "2020-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207/20200630/fr/xml/fedlex-data-admin-ch-eli-cc-1970-1211_1207_1207-20200630-fr-xml-2.xml"
+version: "2023-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207/20230705/fr/xml/fedlex-data-admin-ch-eli-cc-1970-1211_1207_1207-20230705-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,25 +15,25 @@ RO **1970** 1207; FF **1969** II 844
 
 TTexte original
 
-Convention européenne<br>relative à la suppression de la légalisation des actes établis par les agents diplomatiques ou consulaires
+Convention européenne<br>relative à la suppression de la légalisation des actes établis par les agents diplomatiques ou consulaires[^1]
 
 Conclue à Londres le 7 juin 1968
 
-Approuvée par l’Assemblée fédérale le 18 mars 1970[^1]
+Approuvée par l’Assemblée fédérale le 18 mars 1970[^2]
 
 Instrument de ratification déposé par la Suisse le 19 août 1970
 
 Entrée en vigueur pour la Suisse le 20 novembre 1970
 
-(Etat le 30 juin 2020)
+(État le 5 juillet 2023)
 
 Les États membres du Conseil de l’Europe, signataires de la présente Convention,
 
-considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite entre ses Membres;
+considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite entre ses Membres,
 
-considérant que les relations entre les États membres, ainsi qu’entre leurs agents diplomatiques ou consulaires, sont de plus en plus fondées sur une confiance réciproque;
+considérant que les relations entre les États membres, ainsi qu’entre leurs agents diplomatiques ou consulaires, sont de plus en plus fondées sur une confiance réciproque,
 
-considérant que la suppression de la légalisation tend à renforcer les liens entre les États membres en permettant l’utilisation de documents étrangers au même titre que ceux qui émanent des autorités nationales;
+considérant que la suppression de la légalisation tend à renforcer les liens entre les États membres en permettant l’utilisation de documents étrangers au même titre que ceux qui émanent des autorités nationales,
 
 convaincus de la nécessité de supprimer l’exigence de la légalisation des actes établis par leurs agents diplomatiques ou consulaires,
 
@@ -114,9 +114,9 @@ Fait à Londres, le 7 juin 1968, en français et en anglais, les deux textes fai
 
 (Suivent les signatures)
 
-Champ d’application le 30 juin 2020
+Champ d’application le 5 juillet 2023
 
-| États parties | Ratification Acceptation (a) Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Acceptation (a)<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne* | 18 juin | 1971 | 19 septembre | 1971 |
 | Autriche | 9 avril | 1973 | 10 juillet | 1973 |
@@ -128,6 +128,7 @@ Champ d’application le 30 juin 2020
 | Grèce | 22 février | 1979 | 23 mai | 1979 |
 | Irlande | 8 décembre | 1998 | 9 mars | 1999 |
 | Italie | 18 octobre | 1971 | 19 janvier | 1972 |
+| Lettonie | 20 mai | 2022 | 21 août | 2022 |
 | Liechtenstein | 6 novembre | 1972 A | 7 février | 1973 |
 | Luxembourg | 30 mars | 1979 | 30 juin | 1979 |
 | Malte | 14 mars | 2018 | 15 juin | 2018 |
@@ -143,11 +144,14 @@ Champ d’application le 30 juin 2020
 | République tchèque | 24 juin | 1998 | 25 septembre | 1998 |
 | Roumanie | 2 janvier | 2012 | 3 avril | 2012 |
 | Royaume-Uni* | 24 septembre | 1969 | 14 août | 1970 |
-| [tab] Guernesey, Jersey | 9 septembre | 1971 | 9 septembre | 1971 |
-| [tab] Île de Man | 24 septembre | 1969 | 14 août | 1970 |
+| Guernesey, Jersey | 9 septembre | 1971 | 9 septembre | 1971 |
+| Île de Man | 24 septembre | 1969 | 14 août | 1970 |
+| Russie | 8 décembre | 2020 | 9 mars | 2021 |
 | Suède | 27 septembre | 1973 | 28 décembre | 1973 |
 | Suisse | 19 août | 1970 | 20 novembre | 1970 |
 | Turquie | 22 juin | 1987 | 23 septembre | 1987 |
+| Ukraine | 5 janvier | 2023 | 6 avril | 2023 |
 | * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
-[^1]: RO 1970 1205
+[^1]: Erratum du 15 janv. 1980 (RO 1980 22).
+[^2]: RO 1970 1205

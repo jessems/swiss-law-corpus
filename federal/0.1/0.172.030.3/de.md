@@ -4,8 +4,8 @@ sr: "0.172.030.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207"
 title: "Europäisches Übereinkommen vom 7. Juni 1968 zur Befreiung der von diplomatischen oder konsularischen Vertretern errichteten Urkunden von der Beglaubigung"
 lang: "de"
-version: "2020-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207/20200630/de/xml/fedlex-data-admin-ch-eli-cc-1970-1211_1207_1207-20200630-de-xml-2.xml"
+version: "2023-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207/20230705/de/xml/fedlex-data-admin-ch-eli-cc-1970-1211_1207_1207-20230705-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Europäisches Übereinkommen <br>zur Befreiung der von diplomatischen oder konsu
 
 Abgeschlossen in London am 7. Juni 1968 <br>Von der Bundesversammlung genehmigt am 18. März 1970[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 19. August 1970 <br>In Kraft getreten für die Schweiz am 20. November 1970
 
-(Stand am 30. Juni 2020)
+(Stand am 5. Juli 2023)
 
 Die Mitgliedstaaten des Europarats, die dieses Übereinkommen unterzeichnet <br>haben,
 
@@ -108,7 +108,7 @@ Geschehen zu London am 7. Juni 1968, in englischer und französischer Sprache, w
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 30. Juni 2020
+Geltungsbereich am 5. Juli 2023
 
 | Vertragsstaaten | Ratifikation Annahme (A) Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -119,6 +119,7 @@ Geltungsbereich am 30. Juni 2020
 | Griechenland | 22. Februar | 1979 | 23. Mai | 1979 |
 | Irland | 8. Dezember | 1998 | 9. März | 1999 |
 | Italien | 18. Oktober | 1971 | 19. Januar | 1972 |
+| Lettland | 20. Mai | 2022 | 21. August | 2022 |
 | Liechtenstein | 6. November | 1972 B | 7. Februar | 1973 |
 | Luxemburg | 30. März | 1979 | 30. Juni | 1979 |
 | Malta | 14. März | 2018 | 15. Juni | 2018 |
@@ -133,11 +134,13 @@ Geltungsbereich am 30. Juni 2020
 | Polen | 11. Januar | 1995 | 12. April | 1995 |
 | Portugal | 13. Dezember | 1982 | 14. März | 1983 |
 | Rumänien | 2. Januar | 2012 | 3. April | 2012 |
+| Russland | 8. Dezember | 2020 | 9. März | 2021 |
 | Schweden | 27. September | 1973 | 28. Dezember | 1973 |
 | Schweiz | 19. August | 1970 | 20. November | 1970 |
 | Spanien | 10. Juni | 1982 | 11. September | 1982 |
 | Tschechische Republik | 24. Juni | 1998 | 25. September | 1998 |
 | Türkei | 22. Juni | 1987 | 23. September | 1987 |
+| Ukraine | 5. Januar | 2023 | 6. April | 2023 |
 | Vereinigtes Königreich* | 24. September | 1969 | 14. August | 1970 |
 | Guernsey | 9. September | 1971 | 9. September | 1971 |
 | Insel Man | 24. September | 1969 | 14. August | 1970 |
