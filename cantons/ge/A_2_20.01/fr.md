@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2023-06-01"
-source: "https://www.lexfind.ch/tolv/230545/fr"
+version: "2023-07-05"
+source: "https://www.lexfind.ch/tolv/231011/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er juin 2023
+Dernières modifications au 5 juillet 2023
 
 Règlement sur les commissions
 officielles
@@ -38,8 +38,8 @@ a) la commission électorale centrale;
 b) la commission d’examen des traducteurs-jurés;
 c) la commission consultative en matière de protection des données, de transparence et d'archives
 publiques.(53)
-Art. 2(44) Département des finances et des ressources humaines
-Dépendent du département des finances et des ressources humaines :
+Art. 2(44) Département des finances, des ressources humaines et des affaires extérieures (70)
+Dépendent du département des finances, des ressources humaines et des affaires extérieures :(70)
 a) la commission permanente chargée de proposer les coefficients applicables aux chiffres d'affaires des
 différents groupes professionnels;
 b) la commission d'experts pour la détermination des taux de capitalisation pour les immeubles locatifs;
@@ -49,7 +49,8 @@ e) la commission consultative de l'égalité entre femmes et hommes;
 f) la commission consultative sur les violences domestiques;
 g) la commission consultative sur les thématiques liées à l'orientation sexuelle, l'identité de genre, l'expression
 de genre et les caractéristiques sexuelles;(54)
-h) la commission consultative de la solidarité internationale.(53)
+h) la commission consultative de la solidarité internationale;(53)
+i) la commission consultative pour l’accompagnement de l’évolution de la plateforme aéroportuaire. (70)
 Art. 3(44) Département de l’instruction publique, de la formation et de la jeunesse
 Dépendent du département de l’instruction publique, de la formation et de la jeunesse :
 a) la commission consultative de l'école inclusive;
@@ -67,14 +68,12 @@ l) la commission de formation professionnelle technique;
 m) la commission d'examen pour l'obtention du brevet professionnel de clerc;
 n) la commission de l’enfance, de la jeunesse et du soutien à la parentalité; (59)
 o) la commission pluridisciplinaire de recommandation sur les mesures de pédagogie spécialisée. (60)
-Art. 4(49)
-
-Département de la sécurité, de la population et de la santé(58)
 Source SILGENEVE PUBLIC, 1
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
-Dépendent du département de la sécurité, de la population et de la santé :(58)
-a) le conseil consultatif de sécurité;
+Art. 4(70) Département des institutions et du numérique
+Dépendent du département des institutions et du numérique :
+a) l’instance d'indemnisation prévue par la loi fédérale sur l'aide aux victimes d'infractions;
 b) la commission consultative de sécurité municipale;
 c) la commission d'évaluation de la dangerosité;
 d) la commission de la protection de la population;
@@ -85,29 +84,13 @@ g) la commission pour la protection des biens culturels en cas de conflit armé;
 h) la commission consultative sur le ramonage et les contrôles spécifiques des émanations de fumée;
 i) la commission consultative sur la prévention des sinistres, l'organisation et l'intervention des sapeurspompiers;
 j) la commission de l'équipement et du matériel des sapeurs-pompiers;
-k) la commission de médiation;(69)
+k) la commission de médiation;
 l) la commission en matière d’honoraires d’avocat;
 m) la commission d'examens des notaires;
 n) la commission de surveillance des notaires;
 o) la commission de surveillance des huissiers judiciaires;
-p) la commission de taxation des agents intermédiaires;(65)
-q) la commission de surveillance des agents en fonds de commerce;(65)
-r) la commission consultative en matière de planification hospitalière;(65)
-s) la commission consultative des transports sanitaires urgents et de l’aide sanitaire associée; (65)
-t) la commission de coordination du réseau de soins;(65)
-u) la commission consultative en matière d'addictions;(65)
-v) la commission quadripartite consultative en matière de limitation de l'admission des fournisseurs de
-prestations à pratiquer à la charge de l'assurance-maladie obligatoire;(65)
-w) la commission consultative chargée d’évaluer les formations des psychologues; (65)
-x) la commission de surveillance des professions de la santé et des droits des patients; (65)
-y) la commission chargée de statuer sur les demandes de levée du secret professionnel; (65)
-z) la commission de surveillance en matière d’assistance au suicide;(65)
-aa) la commission cantonale d’éthique de la recherche;(65)
-bb) la commission de contrôle du fonds des épizooties;(65)
-cc) la commission consultative en matière de gestion des chiens;(65)
-dd) la commission cantonale pour la protection des animaux;(65)
-ee) la commission cantonale pour les expériences sur les animaux;(65)
-ff) la commission cantonale d’évaluation des équipements médico-techniques lourds.(65)
+p) la commission de taxation des agents intermédiaires;
+q) la commission de surveillance des agents en fonds de commerce.
 Art. 5(44) Département du territoire
 Dépendent du département du territoire :
 a) le conseil du développement durable;
@@ -134,9 +117,6 @@ q) la commission de protection contre les pollutions atmosphériques, sonores et
 r) la commission de suivi des projets d'assainissement du bruit des routes;
 s) la commission consultative pour la gestion du Rhône et de l’Arve;
 t) la commission des ports;
-Source SILGENEVE PUBLIC, 2
-
-rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 u) la commission de la pêche;
 v) la commission foncière agricole;
 w) la commission d'affermage agricole;
@@ -147,13 +127,32 @@ aa) la commission de dégustation des AOC;
 bb) la commission de dégustation chargée de procéder à la contre-expertise;
 cc) la commission technique des arbres;
 dd) la commission consultative de la diversité biologique;
-ee) la commission consultative instituée par l’article 37 de la loi sur la faune.
-Art. 6(44) Département des infrastructures
-Dépendent du département des infrastructures :
-a) le conseil des déplacements;
-b) le conseil du transport privé professionnel de marchandises;
-c) la commission consultative instituée par le règlement sur la passation des marchés publics;
-d) la commission consultative pour l’accompagnement de l’évolution de la plateforme aéroportuaire.(63)
+ee) la commission consultative instituée par l’article 37 de la loi sur la faune;
+ff) la commission consultative instituée par le règlement sur la passation des marchés publics.(70)
+Art. 6(70)
+
+Département de la santé et des mobilités
+Source SILGENEVE PUBLIC, 2
+
+rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+Dépendent du département de la santé et des mobilités :
+a) la commission consultative en matière de planification hospitalière;
+b) la commission consultative des transports sanitaires urgents et de l’aide sanitaire associée;
+c) la commission de coordination du réseau de soins;
+d) la commission consultative en matière d'addictions;
+e) la commission quadripartite consultative en matière de limitation de l'admission des fournisseurs de
+prestations à pratiquer à la charge de l'assurance-maladie obligatoire;
+f) la commission de surveillance des professions de la santé et des droits des patients;
+g) la commission chargée de statuer sur les demandes de levée du secret professionnel;
+h) la commission de surveillance en matière d’assistance au suicide;
+i) la commission cantonale d’éthique de la recherche;
+j) la commission de contrôle du fonds des épizooties;
+k) la commission consultative en matière de gestion des chiens;
+l) la commission cantonale pour la protection des animaux;
+m) la commission cantonale pour les expériences sur les animaux;
+n) la commission cantonale d’évaluation des équipements médico-techniques lourds;
+o) le conseil des déplacements;
+p) le conseil du transport privé professionnel de marchandises.
 Art. 7(49) Département de l’économie et de l’emploi(58)
 Dépendent du département de l’économie et de l’emploi :(58)
 a) le conseil stratégique de la promotion économique;
@@ -178,14 +177,13 @@ Dépendent du département de la cohésion sociale :
 a) la commission cantonale de la famille;
 b) la commission cantonale d'indication;
 c) la commission consultative de la politique d'asile;
-d) l’instance d'indemnisation prévue par la loi fédérale sur l'aide aux victimes d'infractions;
-e) la commission consultative en matière de bourses et prêts d’études;
-f) le conseil consultatif de la culture;
-g) la commission cantonale d'accès à la culture;
-h) la commission consultative du Fonds cantonal d'art contemporain;
-i) le conseil consultatif du sport;
-j) la commission cantonale d’aide au sport;
-k) l’organe genevois de répartition des bénéfices de la Loterie romande.(55)
+d) la commission consultative en matière de bourses et prêts d’études;(70)
+e) le conseil consultatif de la culture;(70)
+f) la commission cantonale d'accès à la culture;(70)
+g) la commission consultative du Fonds cantonal d'art contemporain;(70)
+h) le conseil consultatif du sport;(70)
+i) la commission cantonale d’aide au sport;(70)
+j) l’organe genevois de répartition des bénéfices de la Loterie romande.(70)
 
 Chapitre II
 
@@ -196,8 +194,9 @@ Procédure en général
 1 L’autorité à laquelle la commission est rattachée (ci-après : l’autorité compétente) veille au respect des articles
 5 à 8 de la loi.
 2 Afin qu’une candidature puisse être prise en considération, la personne candidate transmet toutes les
-informations requises par la loi. Un curriculum vitae doit permettre à l’autorité d’apprécier les compétences du
-candidat. Un extrait de casier judiciaire est adressé directement par le candidat à l’autorité compétente.
+informations requises par la loi. Un curriculum vitae doit permettre à l’autorité d’apprécier les compétences de
+la personne candidate. Sauf si elle est membre du personnel de l’administration cantonale, la personne
+candidate adresse également un extrait de casier judiciaire à l’autorité compétente. (70)
 Source SILGENEVE PUBLIC, 3
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
@@ -325,7 +324,7 @@ b) pour les membres, à raison de 65 francs par heure.
 par heure :
 a) instance d'indemnisation prévue par la loi fédérale sur l'aide aux victimes d'infractions; (36)
 b) chambre des architectes et des ingénieurs;(36)
-c) commission de surveillance des professions de la santé et des droits des patients.(36)
+c) commission de surveillance des professions de la santé et des droits des patients. (36)
 4 En dérogation à l’alinéa 2, les membres de l’instance d’indemnisation prévue par la loi fédérale sur l’aide aux
 victimes d’infractions sont rémunérés à raison de 125 francs par heure.(36)
 Source SILGENEVE PUBLIC, 5
@@ -346,7 +345,7 @@ sur la base d'un mandat.(21)
 9 En dérogation aux alinéas 1 et 2, les psychiatres membres de la commission d'évaluation de la dangerosité
 sont rémunérés à raison de 200 francs par heure.(25)
 10 En dérogation à l’alinéa 2, les membres de l’inspection paritaire des entreprises sont rémunérés à raison de
-65 francs par heure, quel que soit leur statut, pour les tâches qui leur incombent.(37)
+65 francs par heure, quel que soit leur statut, pour les tâches qui leur incombent. (37)
 11 En dérogation à l’alinéa 2, la présidence de l’organe genevois de répartition des bénéfices de la Loterie
 romande peut être rémunérée sur la base d’un mandat.(45)
 12 En dérogation aux alinéas 1 et 2, le membre de la commission pluridisciplinaire de recommandation sur les
@@ -403,10 +402,8 @@ Information du public
 
 Art. 31
 Conseil d’Etat
-1 Conformément à l’article 4, alinéa 2, de la loi, le Conseil d’Etat rend publics, par voie électronique, les arrêtés
+Conformément à l’article 4, alinéa 2, de la loi, le Conseil d’Etat rend publics, par voie électronique, les arrêtés
 de nomination des membres des commissions officielles.
-2 Conformément à l’article 14, alinéa 2, de la loi, le Conseil d’Etat rend publics, par voie électronique, les rapports
-annuels d’activité des commissions, dans les 4 semaines qui suivent leur réception.
 Art. 32
 Chancellerie d’Etat et départements
 1 La chancellerie d’Etat établit la liste des commissions officielles, disponible par voie électronique.
@@ -421,15 +418,18 @@ b) les nom, prénom, sexe, année de naissance, qualités et lieu de domicile de
 c) la qualité de président, de membre titulaire ou de suppléant de chaque membre;
 d) la base constitutionnelle, légale ou réglementaire, sur laquelle la commission se fonde.
 4 Le département auquel une commission est rattachée met à jour régulièrement les données.
+5 Conformément à l’article 14, alinéa 2, de la loi, chaque département rend publics, par voie électronique, les
+rapports annuels d’activité des commissions qui dépendent de lui, dans les 4 semaines qui suivent leur
+réception.(70)
 
 Chapitre VI
 
 Dispositions finales et transitoires
 
-Art. 33
-Clause abrogatoire
-Le règlement relatif à la durée du mandat des commissions dépendant de l’Etat, du 27 décembre 1961, est
-abrogé.
+Art. 33(70) Clause abrogatoire
+Sont abrogés :
+a) le règlement relatif à la durée du mandat des commissions dépendant de l’Etat, du 27 décembre 1961;
+b) le règlement instituant le conseil consultatif de sécurité, du 18 mai 2016.
 Art. 34
 Entrée en vigueur
 Le présent règlement entre en vigueur le 1er juin 2010.
@@ -458,8 +458,6 @@ a. : 6/k (d. : 6/l-w >> 6/k-v)
 10. n. : 3/z
 11. n. : 6/w, 6/x, 6/y, 6/z;
 n.t. : 4 (note), 4 phr. 1, 5 (note), 5 phr. 1,
-6 (note), 6 phr. 1;
-a. : 4/x, 4/y, 4/z, 4/aa
 
 Date
 d'adoption
@@ -496,10 +494,11 @@ vigueur
 04.04.2012
 15.05.2012
 07.07.2012
-
 Source SILGENEVE PUBLIC, 7
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+6 (note), 6 phr. 1;
+a. : 4/x, 4/y, 4/z, 4/aa
 12. n. : 4/ff, 4/gg, 4/hh, 4/ii, 4/jj;
 a. : 6/a, 6/b, 6/c, 6/d, 6/j
 13. n. : 5/k
@@ -553,8 +552,6 @@ a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
 55. n.t. : 8/k
 56. n.t. : 4/ee
 57. n.t. : 4/ff
-58. n. : 7/c, 7/d, 7/e, 7/f, 7/g, 7/h, 7/i, 7/j, 7/k;
-n.t. : 4 (note), 4 phr. 1, 7 (note), 7 phr. 1;
 
 21.08.2012
 
@@ -653,7 +650,6 @@ n.t. : 4 (note), 4 phr. 1, 7 (note), 7 phr. 1;
 03.03.2021
 10.03.2021
 10.03.2021
-30.04.2021
 
 11.05.2019
 28.08.2019
@@ -664,10 +660,11 @@ n.t. : 4 (note), 4 phr. 1, 7 (note), 7 phr. 1;
 10.03.2021
 17.03.2021
 27.03.2021
-30.04.2021
 Source SILGENEVE PUBLIC, 8
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+58. n. : 7/c, 7/d, 7/e, 7/f, 7/g, 7/h, 7/i, 7/j, 7/k;
+n.t. : 4 (note), 4 phr. 1, 7 (note), 7 phr. 1;
 a. : 4/u, 4/v, 4/w, 4/x, 4/y, 4/z, 4/aa, 4/bb,
 4/cc (d. : 4/dd-rr >> 4/u-ii)
 59. n. : 3/n
@@ -682,6 +679,13 @@ a. : 4/u, 4/v, 4/w, 4/x, 4/y, 4/z, 4/aa, 4/bb,
 n.t. : 25/4, 28/3
 68. n. : 7/m
 69. n.t. : 4/k
+70. n. : 2/i, 5/ff, 32/5;
+n.t. : 2 (note), 2 phr. 1, 4, 6, 9/2, 33;
+a. : 8/d (d. : 8/e-k >> 8/d-j), 31/2
+
+30.04.2021
+
+30.04.2021
 
 09.06.2021
 23.06.2021
@@ -705,8 +709,10 @@ n.t. : 25/4, 28/3
 
 01.03.2023
 10.05.2023
+28.06.2023
 
 08.03.2023
 01.06.2023
+05.07.2023
 
 Source SILGENEVE PUBLIC, 9
