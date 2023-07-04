@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 06.01"
 title: "Règlement d'application de la loi sur le financement de la solidarité internationale"
 lang: "fr"
-version: "2020-10-17"
-source: "https://www.lexfind.ch/tolv/218358/fr"
+version: "2023-07-05"
+source: "https://www.lexfind.ch/tolv/231016/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30860"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 1 06.01: Règlement d'application de la loi sur le financement de la soli
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 17 octobre 2020
+Dernières modifications au 5 juillet 2023
 
 Règlement d'application de la loi
 sur le financement de la
@@ -45,7 +45,7 @@ Axes directeurs
 1 L'Etat vise, par son action, à contribuer à la promotion de la paix, à la lutte contre la pauvreté dans les pays
 en développement ou émergents ainsi qu'à réduire les phénomènes d'inégalités socio-économiques, de
 discrimination, d'exclusion et de violation des droits humains, de dégradation de l'environnement et de
-gaspillage des ressources naturelles dans la perspective d'un développement durable. (1)
+gaspillage des ressources naturelles dans la perspective d'un développement durable.(1)
 2 Il veille dans ses interventions au respect de l'indépendance et de l'autonomie des populations concernées. A
 cette fin, les projets soutenus ne doivent pas se limiter à un simple transfert de fonds ou de compétences
 techniques, mais doivent générer un courant d'échange durable entre partenaires.
@@ -74,7 +74,7 @@ de la loi et du présent règlement.(12)
 Source SILGENEVE PUBLIC, 1
 
 rsGE D 1 06.01: Règlement d'application de la loi sur le financement de la solidarité ...
-2 Il peut déléguer certaines tâches au service de la solidarité internationale.(10)
+2 Il peut déléguer certaines tâches au service de la solidarité internationale. (10)
 3 Pour les projets visés par l'article 3, alinéa 1, lettres d et e, le département coordonne ses interventions avec
 
 les départements concernés.(7)
@@ -131,7 +131,7 @@ veiller au respect des principes contenus dans le présent règlement. Elle rend
 département de l’utilisation des fonds perçus.
 4 Le Conseil d’Etat peut, sur le même principe, conclure des contrats de partenariat ou des conventions avec
 d’autres entités œuvrant dans les domaines cités à l'article 3.(1)
-5 L'aide financière annuelle est versée conformément aux échéances prévues dans le contrat de prestations. (7)
+5 L'aide financière annuelle est versée conformément aux échéances prévues dans le contrat de prestations.(7)
 
 Chapitre III
 
@@ -172,9 +172,10 @@ ou d’une quelconque prestation sont définitives et ne sont pas susceptibles d
 assorties de charges ou de conditions.
 Art. 11(7)
 
-Commission consultative
+Commission consultative de la solidarité internationale(13)
 Missions
-1 Une commission consultative (ci-après : la commission) est constituée aux fins :
+1 Une commission consultative de la solidarité internationale (ci-après : la commission) est constituée aux
+fins :(13)
 a) de fournir un préavis au Conseil d'Etat sur tout projet de coopération au développement impliquant un
 financement supérieur à 60 000 francs;
 b) de fournir un préavis au Conseil d'Etat sur tout projet de contrat de prestations élaboré conformément au
@@ -208,6 +209,7 @@ brefs délais et justifie des difficultés rencontrées dans un rapport circonst
 Source SILGENEVE PUBLIC, 3
 
 rsGE D 1 06.01: Règlement d'application de la loi sur le financement de la solidarité ...
+
 Art. 14
 Contrôles
 1 Le département a le droit d'exiger en tout temps des organismes subventionnés la production de leurs livres
@@ -217,7 +219,7 @@ prévues.
 3 Il peut avoir recours à une évaluation indépendante des projets et procède ponctuellement à un contrôle sur
 le terrain.
 4 Les comptes et la gestion des entités bénéficiant de subventions sont contrôlés, conformément aux
-dispositions de la loi sur la surveillance de l'Etat, du 13 mars 2014. (8)
+dispositions de la loi sur la surveillance de l'Etat, du 13 mars 2014.(8)
 Art. 15
 Réexamen
 1 Lorsque des éléments importants d'un projet se sont modifiés au point que celui-ci ne répond plus aux critères
@@ -277,14 +279,14 @@ un extrait de procès-verbal le montant total, en pourcentage du budget de fonct
 hors imputations internes, consacré à la solidarité internationale.
 2 En dérogation à l'article 11, alinéa 3, le premier mandat des membres de la commission consultative prend fin
 le 28 février 2006.
-Modification du 29 novembre 2006
 Source SILGENEVE PUBLIC, 4
 
 rsGE D 1 06.01: Règlement d'application de la loi sur le financement de la solidarité ...
+Modification du 29 novembre 2006
 3 Pour les années 2006, 2007 et 2008, et en dérogation à l'article 19, le Conseil d'Etat fixe chaque année le
 
 montant total, en pourcentage du budget de fonctionnement courant de l'Etat (hors imputations internes,
-subventions redistribuées, CR autofinancés et autres) consacré à la solidarité internationale.(1)
+subventions redistribuées, CR autofinancés et autres) consacré à la solidarité internationale. (1)
 
 RSG
 
@@ -314,6 +316,7 @@ n.t. : 11/3
 11. n.t. : rectification selon 7C/1, B 2 05
 (11/2b)
 12. n.t. : 4/1
+13. n.t. : 11 (note), 11 phr. 1
 
 Date
 d'adoption
@@ -362,7 +365,9 @@ vigueur
 18.02.2019
 
 14.10.2020
+28.06.2023
 
 17.10.2020
+05.07.2023
 
 Source SILGENEVE PUBLIC, 5
