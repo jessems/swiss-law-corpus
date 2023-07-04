@@ -4,32 +4,28 @@ sr: "0.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/521"
 title: "Protocollo addizionale del 16 novembre 2009 alla Carta europea dell'autonomia locale sul diritto di partecipare agli affari delle collettività locali"
 lang: "it"
-version: "2020-06-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/521/20200629/it/xml/fedlex-data-admin-ch-eli-cc-2017-521-20200629-it-xml-2.xml"
+version: "2023-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/521/20230705/it/xml/fedlex-data-admin-ch-eli-cc-2017-521-20230705-it-xml-2.xml"
 format: "akn"
 ---
 
 0.102.1
 
-RU **2017** 4843; FF **2016** 6253
+<sup></sup>RU **2017** 4843; FF **2016** 6253
 
 *Traduzione*
 
 Protocollo addizionale<br>alla Carta europea dell’autonomia locale sul diritto<br>di partecipare agli affari delle collettività locali
 
-Concluso a Utrecht il 16 novembre 2009
+Concluso a Utrecht il 16 novembre 2009<br>Approvato dall’Assemblea federale il 17 marzo 2017[^1]
 
-Approvato dall’Assemblea federale il 17 marzo 2017[^1]
+Strumento di ratifica depositato dalla Svizzera il 18 luglio 2017<br>Entrato in vigore per la Svizzera il 1° novembre 2017
 
-Strumento di ratifica depositato dalla Svizzera il 18 luglio 2017
-
-Entrato in vigore per la Svizzera il 1° novembre 2017
-
-(Stato 29 giugno 2020)
+(Stato 5 luglio 2023)
 
 *Preambolo*
 
-Gli Stati membri del Consiglio d’Europa firmatari del presente <br>Protocollo addizionale alla Carta europea dell’autonomia locale <br>(di seguito denominata «Carta»*[^2]*),
+Gli Stati membri del Consiglio d’Europa firmatari del presente <br>Protocollo addizionale alla Carta europea dell’autonomia locale <br>(di seguito denominata «Carta»[^2]),
 
 considerato che il fine del Consiglio d’Europa è di realizzare un’unione più stretta tra i suoi membri, per salvaguardare e promuovere gli ideali ed i principi che sono il loro patrimonio comune;
 
@@ -126,7 +122,7 @@ Fatto a Utrecht il 16 novembre 2009, in francese e in inglese, i due testi facen
 
 *(Seguono le firme)*
 
-Campo d’applicazione il 29 giugno 2020
+Campo d’applicazione il 5 luglio 2023
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -135,6 +131,7 @@ Campo d’applicazione il 29 giugno 2020
 | Cipro<sup>*</sup> | 28 settembre | 2012 | 1° gennaio | 2013 |
 | Estonia | 20 aprile | 2011 | 1° giugno | 2012 |
 | Finlandia | 10 febbraio | 2012 | 1° giugno | 2012 |
+| Francia | 1° settembre | 2020 | 1° gennaio | 2021 |
 | Georgia* | 27 novembre | 2019 | 1° marzo | 2020 |
 | Islanda | 22 maggio | 2017 | 1° settembre | 2017 |
 | Lituania | 26 luglio | 2012 | 1° novembre | 2012 |
@@ -144,13 +141,14 @@ Campo d’applicazione il 29 giugno 2020
 | Norvegia | 16 dicembre | 2009 | 1° giugno | 2012 |
 | Svalbard | 16 dicembre | 2009 | 1° giugno | 2012 |
 | Paesi Bassi <sup>a</sup> | 13 dicembre | 2010 | 1° giugno | 2012 |
+| Portogallo | 16 settembre | 2022 | 1° gennaio | 2023 |
 | Serbia | 29 giugno | 2018 | 1° ottobre | 2018 |
 | Slovenia<sup>*</sup> | 6 settembre | 2011 | 1° giugno | 2012 |
 | Svezia | 5 maggio | 2010 | 1° giugno | 2012 |
 | Svizzera<sup>*</sup> | 18 luglio | 2017 | 1° novembre | 2017 |
 | Ucraina<sup>*</sup> | 16 dicembre | 2014 | 1° aprile | 2015 |
 | Ungheria | 7 giugno | 2010 | 1° giugno | 2012 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.<br>I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Per il Regno in Europa |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.<br>I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Per il Regno in Europa. |  |  |  |  |
 
 Dichiarazione
 
