@@ -4,14 +4,12 @@ sr: "0.172.030.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207"
 title: "Convenzione europea del 7 giugno 1968 sulla soppressione della legalizzazione di atti compilati dagli agenti diplomatici o consolari"
 lang: "it"
-version: "2020-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207/20200630/it/xml/fedlex-data-admin-ch-eli-cc-1970-1211_1207_1207-20200630-it-xml-2.xml"
+version: "2023-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207/20230705/it/xml/fedlex-data-admin-ch-eli-cc-1970-1211_1207_1207-20230705-it-xml-3.xml"
 format: "akn"
 ---
 
 0.172.030.3
-
-RU **1970** 1207; FF **1969** II 207
 
 Traduzione
 
@@ -19,7 +17,7 @@ Convenzione europea<br>sulla soppressione della legalizzazione di atti compilati
 
 Conchiusa a Londra il 7 giugno 1968<br>Approvata dall’Assemblea federale il 18 marzo 1970[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 19 agosto 1970<br>Entrata in vigore per la Svizzera il 20 novembre 1970
 
-(Stato 30 giugno 2020)
+(Stato 5 luglio 2023)
 
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
 
@@ -108,7 +106,7 @@ Fatto a Londra, il 7 giugno 1968, nelle lingue francese e inglese, i due testi f
 
 (Seguono le firme)
 
-Campo d’applicazione il 30 giugno 2020
+Campo d’applicazione il 5 luglio 2023
 
 | Stati partecipanti | Ratifica Accettazione (a) Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -122,6 +120,7 @@ Campo d’applicazione il 30 giugno 2020
 | Grecia | 22 febbraio | 1979 | 23 maggio | 1979 |
 | Irlanda | 8 dicembre | 1998 | 9 marzo | 1999 |
 | Italia | 18 ottobre | 1971 | 19 gennaio | 1972 |
+| Lettonia | 20 maggio | 2022 | 21 agosto | 2022 |
 | Liechtenstein | 6 novembre | 1972 A | 7 febbraio | 1973 |
 | Lussemburgo | 30 marzo | 1979 | 30 giugno | 1979 |
 | Malta | 14 marzo | 2018 | 15 giugno | 2018 |
@@ -130,7 +129,7 @@ Campo d’applicazione il 30 giugno 2020
 | Paesi Bassi | 9 luglio | 1970 | 10 ottobre | 1970 |
 | Aruba | 24 dicembre | 1985 | 1° gennaio | 1986 |
 | Curaçao | 9 luglio | 1970 | 10 ottobre | 1970 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 9 luglio | 1970 | 10 ottobre | 1970 |
+| Parte caraibica <br> (Bonaire, Sant’Eustachio e Saba) | 9 luglio | 1970 | 10 ottobre | 1970 |
 | Sint Maarten | 9 luglio | 1970 | 10 ottobre | 1970 |
 | Polonia | 11 gennaio | 1995 | 12 aprile | 1995 |
 | Portogallo | 13 dicembre | 1982 | 14 marzo | 1983 |
@@ -139,10 +138,12 @@ Campo d’applicazione il 30 giugno 2020
 | Isola di Man | 24 settembre | 1969 | 14 agosto | 1970 |
 | Jersey | 9 settembre | 1971 | 9 settembre | 1971 |
 | Romania | 2 gennaio | 2012 | 3 aprile | 2012 |
+| Russia | 8 dicembre | 2020 | 9 marzo | 2021 |
 | Spagna | 10 giugno | 1982 | 11 settembre | 1982 |
 | Svezia | 27 settembre | 1973 | 28 dicembre | 1973 |
 | Svizzera | 19 agosto | 1970 | 20 novembre | 1970 |
 | Turchia | 22 giugno | 1987 | 23 settembre | 1987 |
+| Ucraina | 5 gennaio | 2023 | 6 aprile | 2023 |
 | <sup>*</sup> Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
-[^1]: Art. 1 cpv. 1 del DF del 18 mar. 1970 (RU 1970 1205).
+[^1]: RU 1970 1207; FF 1969 II 207 Art. 1 cpv. 1 del DF del 18 mar. 1970 (RU 1970 1205).
