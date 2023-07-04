@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "B 5 05.01"
 title: "Règlement d’application de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/209093/fr"
+version: "2023-07-05"
+source: "https://www.lexfind.ch/tolv/232840/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30870"
 format: "pdf"
 ---
 
-rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel ...
+rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel de ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er octobre 2021
+Dernières modifications au 5 juillet 2023
 
 Règlement d’application de la loi
 générale relative au personnel de
@@ -73,7 +73,7 @@ Art. 3(13)
 Art. 4(21)
 Source SILGENEVE PUBLIC, 1
 
-rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel ...
+rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel de ...
 
 Art. 5
 Etat de santé
@@ -130,10 +130,10 @@ type d’horaires de travail.
 Art. 8B(35) Service de piquet
 Source SILGENEVE PUBLIC, 2
 
-rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel ...
+rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel de ...
 1 Lorsque la fonction l'exige, les membres du personnel peuvent être tenus de rester à disposition les nuits, les
 
-samedis, les dimanches, les jours fériés, les jours de congé accordés par le Conseil d'Etat, ainsi que le 1 er mai.
+samedis, les dimanches, les jours fériés, les jours de congé accordés par le Conseil d'Etat, ainsi que le 1er mai.
 2 Dans ce cas, à l'exclusion des cadres supérieurs et du personnel en formation, les membres du personnel
 reçoivent une compensation à raison de 15% du temps passé au service de piquet, soit 9 minutes par heure.
 3 Durant l’intervention, le temps dévolu au piquet est suspendu au profit du temps de travail, lequel ne donne
@@ -156,7 +156,7 @@ Art. 9
 Incompatibilité
 Personnel à temps plein
 1 Les membres du personnel engagés à plein temps ne peuvent exercer aucune activité rémunérée sans
-autorisation du secrétaire général, respectivement du directeur général. (15)
+autorisation du secrétaire général, respectivement du directeur général.(15)
 2 L’autorisation est refusée lorsque l’activité envisagée est incompatible avec la fonction de l’intéressé ou qu’elle
 peut porter préjudice à l’accomplissement des devoirs de service.
 3 Une réduction de traitement peut être opérée lorsque l’activité accessoire empiète notablement sur l’activité
@@ -192,7 +192,7 @@ professionnel sont définis paritairement; il en est de même de la désignation
 des stages.
 Source SILGENEVE PUBLIC, 3
 
-rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel ...
+rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel de ...
 3 L’organisation pratique des cours et des stages incombe à l’office du personnel.
 4 Le traitement n’est pas modifié durant le stage. Les indemnités éventuelles allouées au stagiaire sont acquises
 
@@ -254,7 +254,7 @@ collaboration de l'Etat et des membres de son personnel, de l'usage qui a été 
 des dépenses de l'inventeur.(15)
 Source SILGENEVE PUBLIC, 4
 
-rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel ...
+rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel de ...
 Art. 16
 Suggestions
 1 Tout membre du personnel est invité à formuler des suggestions en vue d’améliorations organiques,
@@ -320,7 +320,7 @@ diligence.
 2 Ils se doivent de respecter leur horaire de travail.
 Source SILGENEVE PUBLIC, 5
 
-rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel ...
+rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel de ...
 3 Ils se doivent d’assumer personnellement leur travail et de s’abstenir de toute occupation étrangère au service
 
 pendant les heures de travail.
@@ -336,7 +336,7 @@ b) de diriger leurs subordonnés, d’en coordonner et contrôler l’activité;
 c) de veiller à la réalisation des tâches incombant à leur service;
 d) d’assurer l’exécution ou la transmission des décisions qui leur sont notifiées;
 e) d’informer leurs subordonnés du fonctionnement de l’administration et du service;
-f) de veiller à la protection de la personnalité des membres du personnel. (2)
+f) de veiller à la protection de la personnalité des membres du personnel.(2)
 Art. 23A Utilisation du téléphone et des ressources informatiques(18)
 1 Le personnel de la fonction publique qui dispose de l'accès à un téléphone, à un poste de travail informatique,
 à Internet, à un compte de messagerie ou à tout autre outil de communication électronique mis à disposition
@@ -354,7 +354,7 @@ appels et à leur durée, au poste de travail informatique ou au compte de messa
 par le chef du département ou son secrétaire général. Ces mesures respectent, dans toute la mesure du
 possible, la sphère privée des membres du personnel concernés.(18)
 6 Le collège des secrétaires généraux précise par voie de directive l'utilisation de ces ressources par les
-membres du personnel et les mesures de contrôle y relatives. (18)
+membres du personnel et les mesures de contrôle y relatives.(18)
 Art. 24
 Absences
 1 Un membre du personnel empêché de se présenter à son lieu de travail à l’heure prescrite doit en informer le
@@ -387,7 +387,7 @@ Chapitre I
 Vacances
 Source SILGENEVE PUBLIC, 6
 
-rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel ...
+rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel de ...
 
 Art. 27
 Durée
@@ -411,7 +411,7 @@ année d’absence.
 Art. 29(39) Dates et plans
 1 La conseillère ou le conseiller d'Etat chargé du département fixe les dates des vacances annuelles de la
 secrétaire générale ou du secrétaire général et des directrices générales et directeurs généraux.
-2 Les cheffes et chefs de service établissent avant le 1 er avril le plan des vacances de leurs collaboratrices et
+2 Les cheffes et chefs de service établissent avant le 1er avril le plan des vacances de leurs collaboratrices et
 collaborateurs.
 3 Ce plan de vacances peut être ultérieurement modifié si les besoins du service le permettent ou l'exigent.
 4 Les vacances annuelles peuvent être prises en une seule fois lorsque les besoins du service le permettent;
@@ -441,7 +441,7 @@ puisse satisfaire à certains devoirs, tâches ou obligations non professionnels
 2 Si une cause de congé survient pendant une période de vacances, le droit au congé ne naît pas, sauf pour
 les congés officiels ou les congés spéciaux mentionnés à l’article 33, alinéa 1, lettres c à k. Les causes de
 congé qui surviennent pendant une absence, notamment pour maladie, maternité, accident, service militaire,
-service civil et protection civile, ne donnent pas lieu à compensation.(39)
+service civil et protection civile, ne donnent pas lieu à compensation. (39)
 3 A moins qu’ils ne soient déduits de la durée des vacances annuelles, les congés que les membres du
 personnel sont autorisés à prendre pour tout motif étranger à ceux expressément prévus par le présent
 règlement sont soumis à l'article 37, alinéa 1, lettre a ou b.(39)
@@ -453,7 +453,7 @@ b) le Vendredi Saint;
 c) les lundis de Pâques et de Pentecôte;
 Source SILGENEVE PUBLIC, 7
 
-rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel ...
+rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel de ...
 d) l’Ascension;
 e) le 1er août ou le 2 août, si le 1er août tombe un dimanche;
 f) le Jeûne genevois;(a)
@@ -524,10 +524,10 @@ atteint dans sa santé : le congé est limité au temps nécessaire
 moyennant un certificat médical dès le 1er jour (sauf pour les
 enfants jusqu’à 10 ans)(39)
 2 La supérieure ou le supérieur hiérarchique est compétent pour fixer, d’entente avec le membre du personnel,
-la date des congés mentionnés à l’alinéa 1, lettres a, b et m.(39)
+la date des congés mentionnés à l’alinéa 1, lettres a, b et m. (39)
 Source SILGENEVE PUBLIC, 8
 
-rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel ...
+rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel de ...
 3 Les membres du personnel qui n’ont été qu’une partie de l’année au service de l’Etat ont droit aux congés
 
 spéciaux mentionnés à l’alinéa 1, lettres a, m et n, proportionnellement à la durée de leur activité. (39)
@@ -553,7 +553,7 @@ naissance, la durée du congé est prolongée d’une durée équivalente à cel
 8 semaines au plus.(38)
 4 Le jour de l’accouchement est compté dans la période de congé maternité. (38)
 5 Si pour des raisons médicales attestées par le médecin-conseil de l’Etat, l’absence doit durer plus de 20
-semaines, les dispositions relatives à la maladie sont applicables dès le 1 er jour d’absence.(38)
+semaines, les dispositions relatives à la maladie sont applicables dès le 1er jour d’absence.(38)
 6 Le congé maternité ne peut être cumulé avec celui octroyé selon l'article 34C.(38)
 Art. 34A(37) Congé d'adoption
 1 En cas de placement d’un enfant de moins de 10 ans en vue de son adoption, un congé d’adoption avec
@@ -586,8 +586,10 @@ rétribution mensuelle.
 personnel prend congé pour aller chercher l'enfant dans son pays d'origine.
 Source SILGENEVE PUBLIC, 9
 
-rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel ...
-4 En cas de naissance multiple, le membre du personnel ne peut prétendre qu’une seule fois au congé de
+rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel de ...
+4 En cas de naissance multiple, le membre du personnel ne peut prétendre qu’une seule fois au congé
+
+de
 
 naissance.
 5 Le congé de naissance ne peut être cumulé avec celui octroyé selon l'article 34C.
@@ -646,7 +648,7 @@ renouvelable à des intervalles de 4 ans au minimum pour un total maximum de 36 
 carrière.
 Source SILGENEVE PUBLIC, 10
 
-rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel ...
+rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel de ...
 2 La demande doit être présentée, par la voie hiérarchique, sauf cas d’urgence :
 
 a) 1 mois à l’avance pour les congés entre 6 jours et 3 mois;
@@ -725,7 +727,7 @@ Entretien de service – résiliation
 
 Source SILGENEVE PUBLIC, 11
 
-rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel ...
+rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel de ...
 
 Art. 44(11) Entretien de service
 1 Un entretien de service entre le membre du personnel et son supérieur hiérarchique a pour objet les
@@ -738,7 +740,7 @@ lorsque l'entretien a pour objet une infraction aux devoirs du personnel. (20)
 rappelle le droit de se faire accompagner.
 5 A la demande d'un des participants, un compte rendu d'entretien est établi dans les 7 jours. Les divergences
 éventuelles peuvent y figurer ou faire l'objet d'une note rédigée par le membre du personnel dans un délai de
-14 jours, dès réception du compte rendu de l'entretien de service.(20)
+14 jours, dès réception du compte rendu de l'entretien de service. (20)
 Procédure écrite
 6 Le droit d'être entendu est exercé de manière écrite dans les situations où un entretien de service ne peut pas
 se dérouler dans les locaux de l'administration en raison, notamment, de la détention du membre du personnel,
@@ -790,7 +792,7 @@ l’occuper.
 proposées.
 Source SILGENEVE PUBLIC, 12
 
-rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel ...
+rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel de ...
 3 L’intéressé est tenu de collaborer. Il peut faire des suggestions.
 4 L’intéressé bénéficie d’un délai de 10 jours ouvrables pour accepter ou refuser la proposition de reclassement.
 5 En cas de reclassement, un délai n'excédant pas 6 mois est fixé pour permettre à l'intéressé d'assumer sa
@@ -846,7 +848,7 @@ Art. 52
 Choix
 1 A compétences et qualités égales, la préférence est donnée à la candidature d’une personne déjà
 fonctionnaire ou employée dont le sexe est sous-représenté.(34)
-2 Les candidats sont informés de la décision.(15)
+2 Les candidats sont informés de la décision. (15)
 Art. 52A(24) Renseignements complémentaires
 1 Lorsque les documents fournis par les candidats ne donnent pas tous les renseignements nécessaires à
 l’évaluation des candidatures, des tests de la personnalité ou des tests d’évaluation des potentiels peuvent être
@@ -856,7 +858,7 @@ a) les tests de personnalité et d’évaluation des potentiels;
 b) les demandes d’information auprès d’anciens employeurs;
 Source SILGENEVE PUBLIC, 13
 
-rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel ...
+rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel de ...
 c) les expertises graphologiques.
 3 Préalablement à l’expression de leur consentement, les candidats doivent être informés du but des tests ou
 
@@ -874,14 +876,14 @@ Traitement
 
 Art. 53
 Principe
-1 Le traitement du fonctionnaire est fixé dans les limites des lois et règlements.(15)
+1 Le traitement du fonctionnaire est fixé dans les limites des lois et règlements. (15)
 2 Le fonctionnaire a droit à son traitement dès le jour où il occupe sa fonction et jusqu’au jour où il cesse de
 l’occuper, pour cause de démission ou pour toute autre cause.
 Art. 54
 Absence pour cause de maladie ou d’accident
 1 En cas d’absence pour cause de maladie ou d’accident attestée par certificat médical, le traitement est
 remplacé par une indemnité pour incapacité de travail.
-2 Moyennant une prime payée par le fonctionnaire, ou l’employé dès la 2e année d’activité, l’Etat garantit la
+2 Moyennant une prime payée par le fonctionnaire, ou l’employé dès la 2 e année d’activité, l’Etat garantit la
 totalité du traitement à concurrence de 730 jours civils (520 jours de travail).
 3 Lorsqu’une absence a dépassé 45 jours ininterrompus pour des raisons médicales, la hiérarchie signale le
 cas au médecin-conseil de l’Etat. Ce dernier peut prendre contact avec le médecin traitant du membre du
@@ -929,7 +931,7 @@ d) la durée des vacances;
 e) les délais de congé.
 Source SILGENEVE PUBLIC, 14
 
-rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel ...
+rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel de ...
 Art. 57
 Période d’essai
 Tout employé est soumis à une période d’essai de 3 mois.
@@ -1005,7 +1007,7 @@ Titre IX
 Dispositions relatives aux apprentis
 Source SILGENEVE PUBLIC, 15
 
-rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel ...
+rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel de ...
 
 Chapitre I
 
@@ -1014,7 +1016,7 @@ Dispositions générales
 Art. 66
 Dispositions générales
 1 La situation de la personne en formation au sein de l'administration est réglée par la loi fédérale sur la
-formation professionnelle, du 13 décembre 2002, et la loi sur la formation professionnelle, du 15 juin 2007. (12)
+formation professionnelle, du 13 décembre 2002, et la loi sur la formation professionnelle, du 15 juin 2007.(12)
 2 Les dispositions des articles 67 à 73 du présent règlement ne sont applicables qu’à titre complémentaire.
 3 Les dispositions du titre dixième du code des obligations sont applicables à titre supplétif.
 
@@ -1047,7 +1049,7 @@ d’apprentissage.
 Art. 71
 Organisation
 1 Le plan d'apprentissage est déterminé par l'office du personnel d'entente avec les chefs de service intéressés,
-selon les directives de l'office pour l'orientation, la formation professionnelle et continue.(5)
+selon les directives de l'office pour l'orientation, la formation professionnelle et continue. (5)
 2 Le plan d’apprentissage est élaboré de telle façon que l’apprenti acquière sa formation dans divers services
 de l’administration et, le cas échéant, dans une entreprise privée.
 
@@ -1085,7 +1087,7 @@ l’abréger sur préavis du directeur de stage.
 3 En principe, le stagiaire doit tout son temps à l’Etat.
 Source SILGENEVE PUBLIC, 16
 
-rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel ...
+rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel de ...
 Art. 76(15) Engagement
 L'engagement fait l'objet d'une lettre de l'office du personnel qui mentionne notamment :
 a) le genre de formation à acquérir;
@@ -1164,7 +1166,7 @@ Durée
 2 L’engagement est renouvelable, la durée totale ne pouvant toutefois excéder 8 ans.
 Source SILGENEVE PUBLIC, 17
 
-rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel ...
+rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel de ...
 
 Art. 85(15) Engagement
 L'engagement fait l'objet d'une lettre qui mentionne notamment :
@@ -1227,7 +1229,7 @@ Composition
 1 La commission paritaire est composée d’un président et de 18 membres, soit 9 représentants du Conseil
 d’Etat et 9 représentants du personnel de l’administration.
 2 Elle est présidée par un fonctionnaire rattaché au département responsable de l’office du personnel. Le
-président et son suppléant sont désignés par le Conseil d’Etat.(3)
+président et son suppléant sont désignés par le Conseil d’Etat. (3)
 3 Les membres de la commission paritaire sont choisis au sein de l’administration.
 4 Le secrétariat de la commission est assuré par l’office du personnel.
 Art. 91(3)
@@ -1235,14 +1237,14 @@ Art. 91(3)
 Congé
 Source SILGENEVE PUBLIC, 18
 
-rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel ...
+rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel de ...
 En plus du temps nécessaire pour participer aux séances de travail, les membres de la commission paritaire
 représentant le personnel sont mis au bénéfice d’un congé de 5 jours ouvrables par année, sans retenue de
 traitement, pour l’exercice de leur mandat.
 Art. 92
 Durée – Désignation
 1 La commission paritaire est constituée pour une durée de 5 ans après chaque renouvellement du Conseil
-d’Etat. Elle entre en fonctions le 1er décembre suivant.(31)
+d’Etat. Elle entre en fonctions le 1er février de l’année suivante.(42)
 2 Le Conseil d’Etat nomme par arrêté les membres de la commission paritaire en veillant à une représentation
 équitable des départements.
 3 La nomination de 7 représentants du personnel est faite sur proposition du Cartel intersyndical du personnel
@@ -1287,11 +1289,11 @@ légale et les jours fériés du 10.05.1844)
 Modifications :
 1. n.t. : 2/2
 2. n.t. : 2/2, 3, 23/f
-3. n. : 18/6-7;
+3. n. : 18/6, 18/7;
 n.t. : 18/1, 18/4, 90/2, 91, 92/4;
 a. : 89/2b
 4. n. : 34A;
-n.t. : 33/1c, 33/n 1°, 34/2a-b, 36;
+n.t. : 33/1c, 33/n 1°, 34/2a, 34/2b, 36;
 a. : 34/2c
 5. n.t. : 68/2, 71/1, 72/1
 6. n.t. : 34/2a
@@ -1331,7 +1333,7 @@ vigueur
 04.05.2006
 Source SILGENEVE PUBLIC, 19
 
-rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel ...
+rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel de ...
 9. n.t. : 33/1a, 33/1b, 33/1d, 33/1g, 33/1h,
 33/1n
 10. n.t. : 45/1a, 47/2
@@ -1386,6 +1388,7 @@ a. : 36
 40. a. : 93/3
 41. n.t. : rectification selon 7C/1, B 2 05
 (33A/1, 33A/2, 34/2a)
+42. n.t. : 92/1
 
 01.11.2006
 
@@ -1473,4 +1476,7 @@ a. : 36
 01.01.2021
 31.08.2021
 
+28.06.2023
+
+05.07.2023
 Source SILGENEVE PUBLIC, 20
