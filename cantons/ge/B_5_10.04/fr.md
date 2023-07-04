@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire B"
 lang: "fr"
-version: "2023-04-05"
-source: "https://www.lexfind.ch/tolv/229843/fr"
+version: "2023-07-05"
+source: "https://www.lexfind.ch/tolv/231012/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant prim
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 5 avril 2023
+Dernières modifications au 5 juillet 2023
 
 Règlement fixant le statut des
 membres du corps enseignant
@@ -703,7 +703,7 @@ concernée.(57)
 a) 1 mois à l'avance pour les congés jusqu'à 2 semaines;
 b) 3 mois à l'avance pour les congés jusqu'à 1 semestre;
 c) avant le 28 février pour les congés d'une année.(57)
-5 Pour les congés d'une année, l'augmentation ordinaire du traitement par le jeu des annuités est interrompue.(57)
+5 Pour les congés d'une année, l'augmentation ordinaire du traitement par le jeu des annuités est interrompue. (57)
 
 Source SILGENEVE PUBLIC, 11
 
@@ -714,7 +714,7 @@ vacances des membres du corps enseignant devant être prises durant les vacances
 proportionnelle du traitement est opérée.(55)
 7 Les bénéficiaires du congé extraordinaire sans traitement ne peuvent exercer d'activité rémunérée de nature
 concurrente sans l'accord de la conseillère ou du conseiller d'Etat chargé du département. (55)
-8 A l’expiration du congé extraordinaire sans traitement, le droit au travail est garanti. (55)
+8 A l’expiration du congé extraordinaire sans traitement, le droit au travail est garanti.(55)
 9 Les membres du personnel qui obtiennent un congé extraordinaire sans traitement d’un semestre ou plus sont
 réputés démissionnaires à la fin de celui-ci s’ils ne reprennent pas leur fonction.(55)
 10 En dérogation aux alinéas 1, 2, 3 et 8, les membres du corps enseignant qui atteignent l'âge leur donnant
@@ -765,7 +765,7 @@ traitement versé.
 de remplacement.
 3 La conseillère ou le conseiller d'Etat chargé du département peut réduire ou supprimer le traitement lorsque
 le membre du personnel enseignant accomplit un service volontaire ou subit une peine d'arrêts en dehors du
-service, ou si l'Etat devait être mis abusivement à contribution en payant le traitement entier.(11)
+service, ou si l'Etat devait être mis abusivement à contribution en payant le traitement entier. (11)
 4 Durant une période d’avancement, le membre du personnel enseignant a droit à la totalité de son traitement.
 Il doit toutefois s’engager par écrit à rester au service de l’Etat au moins 2 ans après cette période.
 
@@ -803,12 +803,12 @@ les manquements aux devoirs du personnel.
 2 Le membre du personnel peut se faire accompagner d'une personne de son choix. Il peut demander qu’un
 responsable des ressources humaines soit présent.
 3 La convocation doit parvenir au membre du personnel 14 jours avant l'entretien. Ce délai peut être réduit
-lorsque l'entretien a pour objet une infraction aux devoirs du personnel. (25)
+lorsque l'entretien a pour objet une infraction aux devoirs du personnel.(25)
 4 La convocation précise la nature, le motif de l’entretien et les personnes présentes pour l'employeur. Elle
 rappelle le droit de se faire accompagner.
 5 A la demande d'un des participants, un compte rendu d'entretien est établi dans les 7 jours. Les divergences
 éventuelles peuvent y figurer ou faire l'objet d'une note rédigée par le membre du personnel dans un délai de
-14 jours, dès réception du compte rendu de l'entretien de service. (25)
+14 jours, dès réception du compte rendu de l'entretien de service.(25)
 Procédure écrite
 6 Le droit d'être entendu est exercé de manière écrite dans les situations où un entretien de service ne peut pas
 se dérouler dans les locaux de l'administration en raison, notamment, de la détention du membre du personnel,
@@ -878,10 +878,10 @@ conseillère ou le conseiller d'Etat, pour la lettre b.
 Art. 48(37) Entretiens individuels après la période probatoire
 1 En règle générale, une fois tous les 5 ans, des entretiens individuels réunissant la directrice ou le directeur
 d'établissement ou, sur délégation de celle-ci ou de celui-ci, une doyenne ou un doyen et le membre du
-personnel enseignant ont lieu. En cas de besoin, des entretiens intermédiaires ont lieu. (58)
+personnel enseignant ont lieu. En cas de besoin, des entretiens intermédiaires ont lieu.(58)
 2 Les entretiens portent sur les tâches dévolues au membre du personnel enseignant et en adéquation avec les
 objectifs de l'établissement, ainsi que sur les besoins et les moyens à disposition.
-3 La date de l’entretien est arrêtée au moins 2 semaines à l’avance.(58)
+3 La date de l’entretien est arrêtée au moins 2 semaines à l’avance. (58)
 4 Le protocole d'entretien est signé par les deux parties. Les divergences éventuelles peuvent y figurer ou faire
 l'objet d'une note rédigée par l'intéressée ou l’intéressé.(58)
 5 Un recours auprès de l’autorité hiérarchique supérieure est ouvert. Le membre du personnel enseignant peut
@@ -996,7 +996,7 @@ c) prononcés par le Conseil d'Etat à l'encontre d'un membre du personnel ensei
 4° le transfert dans un autre emploi avec le traitement afférent à la nouvelle fonction, pour autant que le
 membre du personnel dispose des qualifications professionnelles et personnelles requises pour
 occuper le nouveau poste,
-5° la révocation, notamment en cas de violations incompatibles avec la mission éducative. (43)
+5° la révocation, notamment en cas de violations incompatibles avec la mission éducative.(43)
 2 Lorsqu'il prononce la révocation, le Conseil d'Etat peut stipuler que celle-ci déploie un effet immédiat si l'intérêt
 public le commande, en dérogation au délai de résiliation ordinaire de 3 mois pour la fin d'un mois.
 Art. 57(7)
@@ -1188,7 +1188,7 @@ au maximum;(43)
 d) l’indication du traitement;
 e) la durée de la période probatoire, qui est, en principe, de 2 ans ou, si le contrat est de durée déterminée,
 le fait qu’il prend fin à son échéance, sous réserve de l’article 76; (43)
-f) la charge de l’enseignement et la répartition des périodes hebdomadaires; (37)
+f) la charge de l’enseignement et la répartition des périodes hebdomadaires;(37)
 g) l’affiliation à la Caisse de prévoyance de l'Etat de Genève.(37)
 3 Le nombre de périodes hebdomadaires confiées à la chargée ou au chargé d’enseignement dépend
 prioritairement des besoins de l’administration et n’est pas nécessairement identique d’une année scolaire à
@@ -1645,7 +1645,7 @@ b) prononcée par la conseillère ou le conseiller d'Etat chargé du départemen
 Art. 110(20) Procédure
 1 Les faits sont établis conformément à la loi sur la procédure administrative, du 12 septembre 1985 (art. 18 et
 suivants).
-2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu.(30)
+2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu. (30)
 
 Chapitre IV
 
@@ -1678,7 +1678,7 @@ Art. 112(20) Recours
 1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 109, lettre b, et 111 du
 présent règlement, l'intéressée ou l'intéressé a le droit de recourir auprès de la chambre administrative de la
 Cour de justice.(48)
-2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice(23).
+2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours,
 devant la conseillère ou le conseiller d'Etat chargé du département. La décision sur recours ouvre la voie de
@@ -1780,7 +1780,7 @@ rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant prim
 Art. 122(20) Procédure
 1 Les faits sont établis conformément à la loi sur la procédure administrative, du 12 septembre 1985 (art. 18 et
 suivants).
-2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu.(30)
+2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu. (30)
 
 Chapitre IV
 
@@ -1808,7 +1808,7 @@ Art. 125(20) Echéance et rupture de l’engagement
 1 Les rapports de service cessent dès le moment où le contrat arrive à échéance.
 2 Le département peut compenser les indemnités pour vacances non prises en nature et pour compensation
 des heures par la créance qu’il possède, pour rupture injustifiée, contre la suppléante ou le suppléant qui
-abandonne son poste en cours d’année sans raison valable. (48)
+abandonne son poste en cours d’année sans raison valable.(48)
 Art. 126(20) Invalidité
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service lorsque
 la suppléante ou le suppléant n'est plus en mesure, pour des raisons de santé ou d'invalidité, de remplir ses
@@ -1830,7 +1830,7 @@ Art. 127(20) Recours
 1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 121, lettre b, 124, alinéa
 3, et 126 du présent règlement, l'intéressée ou l'intéressé a le droit de recourir auprès de la chambre
 administrative de la Cour de justice.(48)
-2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
+2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice(23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 Source SILGENEVE PUBLIC, 28
 
@@ -1860,10 +1860,10 @@ Définition, engagement
 Art. 128(20) Suppléante ou suppléant dans l'enseignement secondaire
 1 Est suppléante ou suppléant dans l’enseignement secondaire la maîtresse ou le maître détenteur du titre d'une
 haute école exigé pour l'enseignement secondaire, engagé pour une durée dûment précisée inférieure à une
-année scolaire ou engagé pour une durée égale à une année scolaire. (37)
+année scolaire ou engagé pour une durée égale à une année scolaire.(37)
 2 Les suppléantes et les suppléants ne sont engagés que dans la mesure où il y a pénurie de fonctionnaires,
 de chargées et chargés d’enseignement et de maîtresses et maîtres stagiaires en responsabilité.
-3 Ils sont encadrés par la direction de l'établissement scolaire.(37)
+3 Ils sont encadrés par la direction de l'établissement scolaire. (37)
 Art. 129(43) Autorité d'engagement
 L’engagement d’une suppléante ou d'un suppléant est du ressort de la direction générale concernée, selon les
 directives du département. Celles-ci précisent en particulier les conditions d’engagement (titres et taux
@@ -2205,7 +2205,7 @@ Art. 163(20) Décharge
 Les membres de la commission paritaire sont mis au bénéfice d’une décharge pour l’exercice de leur mandat.
 Art. 164(20) Durée, désignation, élection
 1 La commission paritaire est constituée pour une durée de 5 ans après chaque renouvellement du Conseil
-d’Etat. Elle entre en fonction le 1er décembre suivant.(41)
+d’Etat. Elle entre en fonctions le 1er février de l’année suivante.(61)
 2 Sur proposition du département, le Conseil d’Etat nomme par arrêté les membres de la commission paritaire.
 3 La nomination des représentantes et représentants du corps enseignant est faite sur proposition du cartel
 intersyndical qui veille à une représentation équitable des associations professionnelles intéressées.
@@ -2558,6 +2558,7 @@ n.t. : 29/1b, 29/1c, 29/1e, 29/1f, 29/1i,
 58. n.t. : 48/1, 48/3, 48/4
 59. n.t. : 1A/c
 60. n.t. : 31
+61. n.t. : 164/1
 
 12.11.2014
 14.01.2015
@@ -2625,10 +2626,12 @@ n.t. : 29/1b, 29/1c, 29/1e, 29/1f, 29/1i,
 18.01.2023
 22.03.2023
 29.03.2023
+28.06.2023
 
 15.12.2021
 25.01.2023
 29.03.2023
 05.04.2023
+05.07.2023
 
 Source SILGENEVE PUBLIC, 37
