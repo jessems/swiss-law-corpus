@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.18"
 title: "Règlement fixant le statut des membres du personnel exerçant des fonctions manuelles"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224685/fr"
+version: "2023-07-05"
+source: "https://www.lexfind.ch/tolv/232825/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31182"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 5 05.18: Règlement fixant le statut des membres du personnel exerçant d
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2023
+Dernières modifications au 5 juillet 2023
 
 Règlement fixant le statut des
 membres du personnel exerçant
@@ -222,7 +222,7 @@ Les membres de la commission paritaire sont mis au bénéfice d’un congé pour
 Art. 13
 Durée – Désignation – Election
 1 La commission paritaire est constituée pour une durée de 5 ans après chaque renouvellement du Conseil
-d’Etat. Elle entre en fonctions le 1er décembre suivant.(14)
+d’Etat. Elle entre en fonctions le 1er février de l’année suivante.(17)
 2 Le Conseil d’Etat nomme par arrêté les membres titulaires de la commission paritaire et leurs suppléants. (3)
 3 La nomination des représentants du personnel est faite sur proposition du Cartel intersyndical du personnel
 de l’Etat, qui veille à une représentation équitable des divers groupements.
@@ -276,21 +276,22 @@ Modifications :
 5. n.t. : 4/3
 6. n.t. : 4/4
 7. n.t. : dénomination du département
-(intitulé du règlement, 1/1, 16 sous-note,
-16/1)
+(intitulé du règlement, 1/1, 16 (sousnote), 16/1)
 8. n.t. : 2/2
-9. n.t. : intitulé du règlement, 1, 11, 16/1-2
+9. n.t. : intitulé du règlement, 1, 11, 16/1,
+16/2
 10. n.t. : rectification selon 7C/1, B 2 05
 (intitulé du règlement, 1, 11, 16)
 11. n. : 1/3, 1/4;
 n.t. : intitulé du règlement, 1/1, 11/3,
 16/1 (sous-note)
 12. n.t. : rectification selon 7C/1, B 2 05
-(1/1a, 1/3, 1/4, 11/3, 16/1 (sous-note)
+(1/1a, 1/3, 1/4, 11/3, 16/1 (sous-note))
 13. n.t. : 1/1c
 14. n.t. : 13/1
 15. n.t. : 1/1b
 16. a. : 1/1a
+17. n.t. : 13/1
 
 Date
 d'adoption
@@ -320,10 +321,12 @@ vigueur
 
 17.09.1997
 04.11.1998
-28.02.2006
 
 02.10.1997
 12.11.1998
+
+28.02.2006
+
 28.02.2006
 
 24.07.2013
@@ -338,10 +341,12 @@ vigueur
 16.12.2015
 25.04.2018
 14.12.2022
+28.06.2023
 
 17.05.2016
 19.12.2015
 01.05.2018
 01.01.2023
+05.07.2023
 
 Source SILGENEVE PUBLIC, 4
