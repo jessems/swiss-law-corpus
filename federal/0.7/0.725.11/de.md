@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834"
 title: "Europäisches Übereinkommen vom 15. November 1975 über die Hauptstrassen des internationalen Verkehrs (AGR) (mit Anlagen)"
 short: "AGR"
 lang: "de"
-version: "2017-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834/20171205/de/xml/fedlex-data-admin-ch-eli-cc-1988-1834_1834_1834-20171205-de-xml-2.xml"
+version: "2023-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834/20230705/de/xml/fedlex-data-admin-ch-eli-cc-1988-1834_1834_1834-20230705-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -20,7 +20,7 @@ Europäisches Übereinkommen <br>über die Hauptstrassen des internationalen Ver
 
 Abgeschlossen in Genf am 15. November 1975 <br>Von der Bundesversammlung genehmigt am 1. März 1988[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 5. August 1988 <br>In Kraft getreten für die Schweiz am 3. November 1988
 
-(Stand am 5. Dezember 2017)
+(Stand am 5. Juli 2023)
 
 Die Vertragsparteien,
 
@@ -185,11 +185,11 @@ Geschehen zu Genf am 15. November 1975 in einer Urschrift in englischer, franzö
 
 # (Es folgen die Unterschriften)
 
-Geltungsbereich am 27. Mai 2009
+Geltungsbereich am 5. Juli 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
-| Albanien | 2. August | 2006 B | 1. Oktober | 2006 |
+| Albanien | 2. August | 2006 B | 31. Oktober | 2006 |
 | Armenien | 9. Juni | 2006 B | 7. September | 2006 |
 | Aserbaidschan | 16. August | 1996 B | 14. November | 1996 |
 | Belarus* | 17. Dezember | 1982 B | 17. März | 1983 |
@@ -208,10 +208,10 @@ Geltungsbereich am 27. Mai 2009
 | Lettland | 12. Juni | 1997 B | 10. September | 1997 |
 | Litauen | 27. August | 1993 B | 25. November | 1993 |
 | Luxemburg | 20. November | 1981 | 15. März | 1983 |
-| Mazedonien | 20. Dezember | 1999 N | 17. November | 1991 |
 | Moldau | 25. Mai | 2006 B | 23. August | 2006 |
 | Montenegro | 23. Oktober | 2006 N | 3. Juni | 2006 |
 | Niederlande* | 12. Dezember | 1979 B | 15. März | 1983 |
+| Nordmazedonien | 20. Dezember | 1999 N | 17. November | 1991 |
 | Norwegen | 14. September | 1992 B | 13. Dezember | 1992 |
 | Polen | 9. November | 1984 | 7. Februar | 1985 |
 | Portugal | 8. Januar | 1991 B | 8. April | 1991 |
@@ -223,13 +223,14 @@ Geltungsbereich am 27. Mai 2009
 | Slowakei* | 28. Mai | 1993 N | 1. Januar | 1993 |
 | Slowenien | 6. Juli | 1992 N | 25. Juni | 1991 |
 | Tschechische Republik* | 2. Juni | 1993 N | 1. Januar | 1993 |
+| Turkmenistan | 31. August | 2020 B | 29. November | 2020 |
 | Türkei | 16. Oktober | 1992 B | 14. Januar | 1993 |
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ukraine* | 29. Dezember | 1982 B | 29. März | 1983 |
 | Ungarn* | 1. September | 1978 B | 15. März | 1983 |
-| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.. |  |  |  |  |
+| * Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: AS 1988 1833
 [^2]: Die Anlagen werden in der AS nicht veröffentlicht (AS 1992 811, 1996 881, 2004 3983, 2008 3969, 2010 3591, 2014 3607, 2018 543). Die französischen und englischen Texte der Anlagen sind auf der Internetseite der United Nations Economic Commission for Europe: www.unece.org/trans/main/sc1/sc1rep.html zu finden oder können beim Bundesamt für Strassen, 3003 Bern bezogen werden.
