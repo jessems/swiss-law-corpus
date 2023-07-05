@@ -4,14 +4,14 @@ sr: "0.814.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752"
 title: "Convention de Vienne du 22 mars 1985 pour la protection de la couche d'ozone (avec annexes)"
 lang: "fr"
-version: "2019-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752/20191218/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1752_1752_1752-20191218-fr-xml-2.xml"
+version: "2023-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752/20230706/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1752_1752_1752-20230706-fr-xml-7.xml"
 format: "akn"
 ---
 
 0.814.02
 
-RO **1988** 1752; FF **1987** I 721
+<sup></sup>RO **1988** 1752; FF **1987** I 721
 
 Texte original
 
@@ -25,29 +25,29 @@ Instrument de ratification déposé par la Suisse le 17 décembre 1987
 
 Entrée en vigueur pour la Suisse le 22 septembre 1988
 
-(Etat le 18 décembre 2019)
+(État le 6 juillet 2023)
 
 *Préambule*
 
 Les Parties à la présente Convention,
 
-Conscientes de l’incidence néfaste que pourrait avoir sur la santé humaine et l’environnement toute modification de la couche d’ozone,
+conscientes de l’incidence néfaste que pourrait avoir sur la santé humaine et l’environnement toute modification de la couche d’ozone,
 
-Rappelant les dispositions pertinentes de la Déclaration de la Conférence des Nations Unies sur l’environnement, et en particulier le principe 21, où il est stipulé que, conformément à la Charte des Nations Unies[^2] et aux principes du droit international, «les États ont le droit souverain d’exploiter leurs propres ressources selon leur politique d’environnement et qu’ils ont le devoir de faire en sorte que les activités exercées dans les limites de leur juridiction ou sous leur contrôle ne causent pas de dommages à l’environnement dans d’autres États ou dans des régions ne relevant d’aucune juridiction nationale»,
+rappelant les dispositions pertinentes de la Déclaration de la Conférence des Nations Unies sur l’environnement, et en particulier le principe 21, où il est stipulé que, conformément à la Charte des Nations Unies[^2] et aux principes du droit international, «les États ont le droit souverain d’exploiter leurs propres ressources selon leur politique d’environnement et qu’ils ont le devoir de faire en sorte que les activités exercées dans les limites de leur juridiction ou sous leur contrôle ne causent pas de dommages à l’environnement dans d’autres États ou dans des régions ne relevant d’aucune juridiction nationale»,
 
-Tenant compte de la situation et des besoins particuliers des pays en développement,
+tenant compte de la situation et des besoins particuliers des pays en développement,
 
-Ayant présents à l’esprit les travaux et les études en cours au sein d’organisations tant internationales que nationales et, en particulier, le Plan mondial d’action pour la couche d’ozone du Programme des Nations Unies pour l’environnement,
+ayant présents à l’esprit les travaux et les études en cours au sein d’organisations tant internationales que nationales et, en particulier, le Plan mondial d’action pour la couche d’ozone du Programme des Nations Unies pour l’environnement,
 
-Ayant aussi présentes à l’esprit les mesures de précaution déjà prises à l’échelon national et international en vue de la protection de la couche d’ozone,
+ayant aussi présentes à l’esprit les mesures de précaution déjà prises à l’échelon national et international en vue de la protection de la couche d’ozone,
 
-Conscientes que l’adoption de mesures visant à protéger la couche d’ozone des modifications imputables aux activités humaines ne peut se faire que dans le contexte d’une coopération et d’une action internationales, et devrait être fondée sur des données scientifiques et techniques pertinentes,
+conscientes que l’adoption de mesures visant à protéger la couche d’ozone des modifications imputables aux activités humaines ne peut se faire que dans le contexte d’une coopération et d’une action internationales, et devrait être fondée sur des données scientifiques et techniques pertinentes,
 
-Conscientes également de la nécessité d’effectuer de nouvelles recherches et des observations systématiques afin de développer les connaissances scientifiques sur la couche d’ozone et les effets nocifs que pourrait entraîner sa perturbation,
+conscientes également de la nécessité d’effectuer de nouvelles recherches et des observations systématiques afin de développer les connaissances scientifiques sur la couche d’ozone et les effets nocifs que pourrait entraîner sa perturbation,
 
-Déterminées à protéger la santé humaine et l’environnement contre les effets néfastes résultant des modifications de la couche d’ozone,
+déterminées à protéger la santé humaine et l’environnement contre les effets néfastes résultant des modifications de la couche d’ozone,
 
-Sont convenues de ce qui suit:
+sont convenues de ce qui suit:
 
 ###### Art. 1 Définitions
 
@@ -69,10 +69,10 @@ Aux fins de la présente Convention:
 
 À cette fin, les Parties, selon les moyens dont elles disposent et selon leurs possibilités:
 
-- a) Coopèrent, au moyen d’observations systématiques, de recherches et d’échanges de renseignements afin de mieux comprendre et apprécier les effets des activités humaines sur la couche d’ozone et les effets exercés sur la santé humaine et l’environnement par la modification de la couche d’ozone;
-- b) Adoptent les mesures législatives ou administratives appropriées et coopèrent pour harmoniser les politiques appropriées visant à réglementer, limiter, réduire ou prévenir les activités humaines relevant de leur juridiction ou de leur contrôle s’il s’avère que ces activités ont ou sont susceptibles d’avoir des effets néfastes par suite de la modification, ou de la modification susceptible de se produire, de la couche d’ozone;
-- c) Coopèrent pour formuler des mesures, procédures et normes convenues pour l’application de la présente Convention en vue de l’adoption de protocoles et annexes;
-- d) Coopèrent avec les organes internationaux compétents pour appliquer effectivement la présente Convention et les protocoles auxquels elles sont parties.
+- a) coopèrent, au moyen d’observations systématiques, de recherches et d’échanges de renseignements afin de mieux comprendre et apprécier les effets des activités humaines sur la couche d’ozone et les effets exercés sur la santé humaine et l’environnement par la modification de la couche d’ozone;
+- b) adoptent les mesures législatives ou administratives appropriées et coopèrent pour harmoniser les politiques appropriées visant à réglementer, limiter, réduire ou prévenir les activités humaines relevant de leur juridiction ou de leur contrôle s’il s’avère que ces activités ont ou sont susceptibles d’avoir des effets néfastes par suite de la modification, ou de la modification susceptible de se produire, de la couche d’ozone;
+- c) coopèrent pour formuler des mesures, procédures et normes convenues pour l’application de la présente Convention en vue de l’adoption de protocoles et annexes;
+- d) coopèrent avec les organes internationaux compétents pour appliquer effectivement la présente Convention et les protocoles auxquels elles sont parties.
 
 <sup>3.</sup> Les dispositions de la présente Convention sont sans effet sur le droit des Parties d’adopter, conformément au droit international, des mesures internes plus rigoureuses que celles visées aux par. 1 et 2 ci‑dessus et sont de même sans effet sur les mesures internes additionnelles déjà prises par une Partie, sous réserve que ces mesures ne soient pas incompatibles avec les obligations desdites Parties en vertu de la présente Convention.
 
@@ -84,13 +84,13 @@ Aux fins de la présente Convention:
 
 Les Parties s’engagent, selon qu’il conviendra, à entreprendre des recherches et des évaluations scientifiques ou à coopérer à la réalisation de recherches et d’évaluations scientifiques, directement ou par l’intermédiaire d’organes internationaux compétents sur:
 
-- a) Les processus physiques et chimiques qui peuvent influer sur la couche d’ozone;
-- b) Les effets sur la santé de l’homme et les autres effets biologiques de toute modification de la couche d’ozone, en particulier ceux qui résultent de modifications du rayonnement ultraviolet d’origine solaire ayant une action biologique (UV‑B);
-- c) Les incidences sur le climat de toute modification de la couche d’ozone;
-- d) Les effets de toute modification de la couche d’ozone et des modifications du rayonnement UV‑B qui en résultent sur les matériaux naturels et synthétiques utiles à l’humanité;
-- e) Les substances, pratiques, procédés et activités qui peuvent influer sur la couche d’ozone, et leurs effets cumulatifs;
-- f) Les substances et technologies de remplacement;
-- g) Les problèmes socio‑économiques connexes;
+- a) les processus physiques et chimiques qui peuvent influer sur la couche d’ozone;
+- b) les effets sur la santé de l’homme et les autres effets biologiques de toute modification de la couche d’ozone, en particulier ceux qui résultent de modifications du rayonnement ultraviolet d’origine solaire ayant une action biologique (UV‑B);
+- c) les incidences sur le climat de toute modification de la couche d’ozone;
+- d) les effets de toute modification de la couche d’ozone et des modifications du rayonnement UV‑B qui en résultent sur les matériaux naturels et synthétiques utiles à l’humanité;
+- e) les substances, pratiques, procédés et activités qui peuvent influer sur la couche d’ozone, et leurs effets cumulatifs;
+- f) les substances et technologies de remplacement;
+- g) les problèmes socio‑économiques connexes,
 
 et comme précisé aux annexes I et II.
 
@@ -106,10 +106,10 @@ et comme précisé aux annexes I et II.
 
 Les Parties coopèrent, conformément à leur législation, réglementation et pratiques nationales, et en tenant compte, en particulier, des besoins des pays en développement, pour promouvoir, directement ou par l’intermédiaire des organes internationaux compétents, la mise au point et le transfert de technologie et de connaissances. La coopération se fera notamment par les moyens suivants:
 
-- a) Faciliter l’acquisition de technologies de remplacement par les autres Parties;
-- b) Fournir des renseignements sur les technologies et le matériel de remplacement et des manuels ou des guides spéciaux à leur sujet;
-- c) Fournir le matériel et les installations de recherche et d’observations systématiques nécessaires;
-- d) Assurer la formation appropriée du personnel scientifique et technique.
+- a) faciliter l’acquisition de technologies de remplacement par les autres Parties;
+- b) fournir des renseignements sur les technologies et le matériel de remplacement et des manuels ou des guides spéciaux à leur sujet;
+- c) fournir le matériel et les installations de recherche et d’observations systématiques nécessaires;
+- d) assurer la formation appropriée du personnel scientifique et technique.
 
 ###### Art. 5 Communication de renseignements
 
@@ -127,17 +127,17 @@ Les Parties transmettent à la Conférence des Parties instituée par l’art. 6
 
 La Conférence des Parties examine en permanence l’application de la présente Convention et, en outre:
 
-- a) Établit la forme et la fréquence de la communication des renseignements devant être présentés conformément à l’art. 5 et examine ces renseignements ainsi que les rapports présentés par tout organe subsidiaire;
-- b) Étudie les renseignements scientifiques sur l’état de la couche d’ozone, sur sa modification possible et sur les effets possibles de cette modification;
-- c) Favorise, conformément à l’art. 2, l’harmonisation des politiques, stratégies et mesures appropriées pour réduire au minimum les rejets de substances qui modifient ou sont susceptibles de modifier la couche d’ozone, et fait des recommandations sur toutes autres mesures en rapport avec la présente Convention;
-- d) Adopte, conformément aux art. 3 et 4, des programmes de recherche, d’observations systématiques, de coopération scientifique et technique, d’échange de renseignements et de transfert de technologie et de connaissances;
-- e) Examine et adopte, selon qu’il convient, les amendements à la présente Convention et à ses annexes, conformément aux art. 9 et 10;
-- f) Examine les amendements à tout protocole et les annexes à tout protocole et, s’il en est ainsi décidé, recommande leur adoption aux parties au protocole pertinent;
-- g) Examine et adopte, selon qu’il convient, les annexes supplémentaires à la présente Convention conformément à l’art. 10;
-- h) Examine et adopte, selon qu’il convient, les protocoles conformément à l’art. 8;
-- i) Établit les organes subsidiaires jugés nécessaires à l’application de la présente Convention;
-- j) S’assure, selon qu’il convient, les services d’organismes internationaux et de comités scientifiques compétents et, en particulier, ceux de l’Organisation météorologique mondiale, de l’Organisation mondiale de la santé, ainsi que du Comité de coordination pour la couche d’ozone, pour des recherches scientifiques, des observations systématiques et d’autres activités conformes aux objectifs de la présente Convention; elle utilise aussi, selon qu’il convient, les renseignements émanant de ces organes et comités;
-- k) Examine et prend toute autre mesure nécessaire à la poursuite des objectifs de la présente Convention.
+- a) établit la forme et la fréquence de la communication des renseignements devant être présentés conformément à l’art. 5 et examine ces renseignements ainsi que les rapports présentés par tout organe subsidiaire;
+- b) étudie les renseignements scientifiques sur l’état de la couche d’ozone, sur sa modification possible et sur les effets possibles de cette modification;
+- c) favorise, conformément à l’art. 2, l’harmonisation des politiques, stratégies et mesures appropriées pour réduire au minimum les rejets de substances qui modifient ou sont susceptibles de modifier la couche d’ozone, et fait des recommandations sur toutes autres mesures en rapport avec la présente Convention;
+- d) adopte, conformément aux art. 3 et 4, des programmes de recherche, d’observations systématiques, de coopération scientifique et technique, d’échange de renseignements et de transfert de technologie et de connaissances;
+- e) examine et adopte, selon qu’il convient, les amendements à la présente Convention et à ses annexes, conformément aux art. 9 et 10;
+- f) examine les amendements à tout protocole et les annexes à tout protocole et, s’il en est ainsi décidé, recommande leur adoption aux parties au protocole pertinent;
+- g) examine et adopte, selon qu’il convient, les annexes supplémentaires à la présente Convention conformément à l’art. 10;
+- h) examine et adopte, selon qu’il convient, les protocoles conformément à l’art. 8;
+- i) établit les organes subsidiaires jugés nécessaires à l’application de la présente Convention;
+- j) s’assure, selon qu’il convient, les services d’organismes internationaux et de comités scientifiques compétents et, en particulier, ceux de l’Organisation météorologique mondiale, de l’Organisation mondiale de la santé, ainsi que du Comité de coordination pour la couche d’ozone, pour des recherches scientifiques, des observations systématiques et d’autres activités conformes aux objectifs de la présente Convention; elle utilise aussi, selon qu’il convient, les renseignements émanant de ces organes et comités;
+- k) examine et prend toute autre mesure nécessaire à la poursuite des objectifs de la présente Convention.
 
 <sup>5.</sup> L’Organisation des Nations Unies, ses institutions spécialisées et l’Agence internationale de l’énergie atomique, de même que tout État qui n’est pas partie à la présente Convention, peuvent se faire représenter aux réunions de la Conférence des Parties par des observateurs. Tout organe ou organisme national ou international, gouvernemental ou non gouvernemental qualifié dans les domaines liés à la protection de la couche d’ozone qui a informé le secrétariat de son désir de se faire représenter à une réunion de la Conférence des Parties en qualité d’observateur peut être admis à y prendre part à moins qu’un tiers au moins des Parties présentes n’y fassent objection. L’admission et la participation des observateurs sont subordonnées au respect du règlement intérieur adopté par la Conférence des Parties.
 
@@ -147,12 +147,12 @@ La Conférence des Parties examine en permanence l’application de la présente
 
 Les fonctions du secrétariat sont les suivantes:
 
-- a) Organiser les réunions des Parties conformément aux art. 6, 8, 9 et 10 et en assurer le service;
-- b) Établir et transmettre un rapport fondé sur les renseignements reçus conformément aux art. 4 et 5 ainsi que sur les renseignements obtenus à l’occasion des réunions des organes subsidiaires créés en vertu de l’art. 6;
-- c) S’acquitter des fonctions qui lui sont assignées en vertu de tout protocole à la présente convention;
-- d) Établir des rapports sur les activités menées à bien dans l’exercice des fonctions qui lui sont assignées en vertu de la présente Convention et les présenter à la Conférence des Parties;
-- e) Assurer la coordination nécessaire avec d’autres organismes internationaux compétents, et en particulier conclure les arrangements administratifs et contractuels qui pourraient lui être nécessaires pour s’acquitter efficacement de ses fonctions;
-- f) S’acquitter de toutes autres fonctions que la Conférence des Parties pourrait décider de lui assigner.
+- a) organiser les réunions des Parties conformément aux art. 6, 8, 9 et 10 et en assurer le service;
+- b) établir et transmettre un rapport fondé sur les renseignements reçus conformément aux art. 4 et 5 ainsi que sur les renseignements obtenus à l’occasion des réunions des organes subsidiaires créés en vertu de l’art. 6;
+- c) s’acquitter des fonctions qui lui sont assignées en vertu de tout protocole à la présente convention;
+- d) établir des rapports sur les activités menées à bien dans l’exercice des fonctions qui lui sont assignées en vertu de la présente Convention et les présenter à la Conférence des Parties;
+- e) assurer la coordination nécessaire avec d’autres organismes internationaux compétents, et en particulier conclure les arrangements administratifs et contractuels qui pourraient lui être nécessaires pour s’acquitter efficacement de ses fonctions;
+- f) s’acquitter de toutes autres fonctions que la Conférence des Parties pourrait décider de lui assigner.
 
 <sup>2.</sup> Les fonctions du secrétariat seront exercées provisoirement par le Programme des Nations Unies pour l’environnement jusqu’à la fin de la première réunion ordinaire de la Conférence des Parties tenue conformément à l’art. 6. À sa première réunion ordinaire, la Conférence des Parties désignera le secrétariat parmi les organisations internationales compétentes qui se seraient proposées pour assurer les fonctions de secrétariat prévues par la présente Convention.
 
@@ -184,8 +184,8 @@ Les fonctions du secrétariat sont les suivantes:
 
 Sauf disposition contraire de tout protocole concernant ses propres annexes, la proposition, l’adoption et l’entrée en vigueur d’annexes supplémentaires à la présente Convention ou d’annexes à un protocole sont régies par la procédure suivante:
 
-- a) Les annexes à la présente Convention sont proposées et adoptées selon la procédure décrite aux par. 2 et 3 de l’art. 9; les annexes à tout protocole sont proposées et adoptées selon la procédure décrite aux par. 2 et 4 de l’art. 9;
-- b) Toute partie qui n’est pas en mesure d’approuver une annexe supplémentaire à la présente Convention ou une annexe à l’un quelconque des protocoles auquel elle est partie en donne par écrit notification au dépositaire dans les six mois qui suivent la date de communication de l’adoption par le dépositaire. Ce dernier informe sans délai toutes les parties de toute notification reçue. Une partie peut à tout moment accepter une annexe à laquelle elle avait déclaré précédemment faire objection, et cette annexe entre alors en vigueur à l’égard de cette partie;
+- a) Les annexes à la présente Convention sont proposées et adoptées selon la procédure décrite aux par. 2 et 3 de l’art. 9; les annexes à tout protocole sont proposées et adoptées selon la procédure décrite aux par. 2 et 4 de l’art. 9.
+- b) Toute partie qui n’est pas en mesure d’approuver une annexe supplémentaire à la présente Convention ou une annexe à l’un quelconque des protocoles auquel elle est partie en donne par écrit notification au dépositaire dans les six mois qui suivent la date de communication de l’adoption par le dépositaire. Ce dernier informe sans délai toutes les parties de toute notification reçue. Une partie peut à tout moment accepter une annexe à laquelle elle avait déclaré précédemment faire objection, et cette annexe entre alors en vigueur à l’égard de cette partie.
 - c) À l’expiration d’un délai de six mois à compter de la date de l’envoi de la communication par le dépositaire, l’annexe prend effet à l’égard de toutes les parties à la présente Convention ou au protocole considéré qui n’ont pas soumis de notification conformément à l’al. b) ci-dessus.
 
 <sup>3.</sup> La proposition, l’adoption et l’entrée en vigueur d’amendements aux annexes à la présente Convention ou à l’un quelconque des protocoles sont soumises à la même procédure que la proposition, l’adoption et l’entrée en vigueur des annexes à la Convention ou à l’un quelconque des protocoles. Les annexes et les amendements y relatifs tiennent dûment compte, entre autres, des considérations scientifiques et techniques pertinentes.
@@ -202,8 +202,8 @@ Sauf disposition contraire de tout protocole concernant ses propres annexes, la 
 
 Lorsqu’il ratifie, accepte, approuve la présente Convention ou y adhère, tout État ou organisation d’intégration économique régionale peut déclarer par écrit auprès du Dépositaire que, dans le cas de différends qui n’ont pas été réglés conformément aux par. 1 ou 2 ci‑dessus, il accepte de considérer comme obligatoire l’un ou l’autre ou les deux modes de règlement ci‑après:
 
-- a) Arbitrage, conformément à la procédure qui sera adoptée par la Conférence des Parties, à sa première session ordinaire;
-- b) Soumission du différend à la Cour internationale de justice.
+- a) arbitrage, conformément à la procédure qui sera adoptée par la Conférence des Parties, à sa première session ordinaire;
+- b) soumission du différend à la Cour internationale de justice.
 
 <sup>4.</sup> Si les Parties n’ont pas, conformément au par. 3 ci‑dessus, accepté la même procédure ou une procédure, le différend est soumis à la conciliation conformément au par. 5 ci‑après, à moins que les Parties n’en conviennent autrement.
 
@@ -277,13 +277,13 @@ Aucune réserve ne peut être faite à la présente Convention.
 
 Le dépositaire informe les Parties en particulier:
 
-- a) De la signature de la présente Convention et de tout protocole, ainsi que du dépôt des instruments de ratification, d’acceptation, d’approbation ou d’adhésion conformément aux art. 13 et 14;
-- b) De la date d’entrée en vigueur de la Convention et de tout protocole conformément à l’art. 17;
-- c) Des notifications de dénonciation faites conformément à l’art. 19;
-- d) Des amendements adoptés en ce qui concerne la Convention et tout protocole, de l’acceptation de ces amendements par les Parties et de leur date d’entrée en vigueur conformément à l’art. 9;
-- e) De toutes communications relatives à l’adoption ou à l’approbation d’annexes et à leurs amendements conformément à l’art. 10;
-- f) De la notification par les organisations régionales d’intégration économique de l’étendue de leurs compétences dans les domaines régis par la présente Convention et par tout protocole, et de toute modification y relative;
-- g) Des déclarations prévues à l’art. 11.
+- a) de la signature de la présente Convention et de tout protocole, ainsi que du dépôt des instruments de ratification, d’acceptation, d’approbation ou d’adhésion conformément aux art. 13 et 14;
+- b) de la date d’entrée en vigueur de la Convention et de tout protocole conformément à l’art. 17;
+- c) des notifications de dénonciation faites conformément à l’art. 19;
+- d) des amendements adoptés en ce qui concerne la Convention et tout protocole, de l’acceptation de ces amendements par les Parties et de leur date d’entrée en vigueur conformément à l’art. 9;
+- e) de toutes communications relatives à l’adoption ou à l’approbation d’annexes et à leurs amendements conformément à l’art. 10;
+- f) de la notification par les organisations régionales d’intégration économique de l’étendue de leurs compétences dans les domaines régis par la présente Convention et par tout protocole, et de toute modification y relative;
+- g) des déclarations prévues à l’art. 11.
 
 ###### Art. 21 Textes faisant foi
 
@@ -311,7 +311,7 @@ Annexe I
   - ii) Études de laboratoire sur les coefficients cinétiques, les sections efficaces d’absorption et les processus chimiques et photochimiques dans la troposphère et la stratosphère; les données spectroscopiques nécessaires aux mesures effectuées pour toutes les régions utiles du spectre;
   - iii) Mesures sur le terrain: concentrations et flux de gaz sources essentiels d’origine aussi bien naturelle qu’anthropogène; étude sur la dynamique de l’atmosphère; mesures simultanées de substances photochimiquement apparentées, en descendant jusqu’à la couche limite planétaire, au moyen d’instruments *in situ* et de télémesures; comparaison des divers détecteurs; mesures coordonnées de corrélation pour les instruments placés à bord de satellites; champs tridimensionnels de constituants‑traces essentiels, du flux solaire spectral et des paramètres météorologiques;
   - iv) Réalisation d’instruments, notamment de détecteurs à bord de satellites et autres pour la mesure des constituants‑traces de l’atmosphère, du flux solaire et des paramètres météorologiques.
-- b) *Recherches intéressant les effets sur la santé, les effets biologiques et les e**f**fets de photodégradation*
+- b) *Recherches intéressant les effets sur la santé, les effets biologiques et les ef**fets de photodégradation*
   - i) Relation entre l’exposition de l’homme au rayonnement solaire, visible ou ultraviolet et a) l’apparition de cancers de la peau autres que le mélanome ou de mélanomes malins, et b) les effets sur le système immunologique;
   - ii) Effets du rayonnement UV‑B, y compris la relation avec la longueur d’onde, sur a) les cultures, les forêts et autres écosystèmes terrestres et b) sur le système des aliments d’origine aquatique et sur la pêche, y compris en ce qui concerne l’inhibition éventuelle de la capacité de production d’oxygène du phytoplancton marin;
   - iii) Mécanismes par lesquels le rayonnement UV‑B agit sur les matériaux, espèces et écosystèmes biologiques, y compris: relation entre la dose, le débit de dose et la réponse; photoréparation, adaptation et protection;
@@ -404,7 +404,7 @@ Ces renseignements portent notamment sur:
 - b) Les accords internationaux, et notamment les accords bilatéraux, intéressant la protection de la couche d’ozone;
 - c) Les méthodes et conditions en matière d’accords de licence et les brevets existants concernant la protection de la couche d’ozone.
 
-Champ d’application le 18 décembre 2019
+Champ d’application le 6 juillet 2023
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -445,8 +445,8 @@ Champ d’application le 18 décembre 2019
 | Cap-Vert | 31 juillet | 2001 A | 29 octobre | 2001 |
 | Chili | 6 mars | 1990 | 4 juin | 1990 |
 | Chine | 11 septembre | 1989 A | 10 décembre | 1989 |
-| [tab]Hong Kong <sup>a</sup> | 6 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
-| [tab]Macao <sup>b</sup> | 19 octobre | 1999 | 20 décembre | 1999 |
+| Hong Kong <sup>a</sup> | 6 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
+| Macao <sup>b</sup> | 19 octobre | 1999 | 20 décembre | 1999 |
 | Chypre | 28 mai | 1992 A | 26 août | 1992 |
 | Colombie | 16 juillet | 1990 A | 14 octobre | 1990 |
 | Comores | 31 octobre | 1994 A | 29 janvier | 1995 |
@@ -490,6 +490,7 @@ Champ d’application le 18 décembre 2019
 | Hongrie | 4 mai | 1988 A | 22 septembre | 1988 |
 | Îles Cook | 22 décembre | 2003 A | 21 mars | 2004 |
 | Îles Marshall | 11 mars | 1993 A | 9 juin | 1993 |
+| Îles Salomon | 17 juin | 1993 A | 15 septembre | 1993 |
 | Inde | 18 mars | 1991 A | 16 juin | 1991 |
 | Indonésie | 26 juin | 1992 A | 24 septembre | 1992 |
 | Iran | 3 octobre | 1990 A | 1<sup>er</sup> janvier | 1991 |
@@ -523,7 +524,7 @@ Champ d’application le 18 décembre 2019
 | Mali | 28 octobre | 1994 A | 26 janvier | 1995 |
 | Malte | 15 septembre | 1988 A | 14 décembre | 1988 |
 | Maroc | 28 décembre | 1995 | 27 mars | 1996 |
-| Maurice | 18 août | 1992 A | 16 novembre | 1992 |
+| Maurice* | 18 août | 1992 A | 16 novembre | 1992 |
 | Mauritanie | 26 mai | 1994 A | 24 août | 1994 |
 | Mexique | 14 septembre | 1987 | 22 septembre | 1988 |
 | Micronésie | 3 août | 1994 A | 1<sup>er</sup> novembre | 1994 |
@@ -552,10 +553,10 @@ Champ d’application le 18 décembre 2019
 | Papouasie-Nouvelle-Guinée | 27 octobre | 1992 A | 25 janvier | 1993 |
 | Paraguay | 3 décembre | 1992 A | 3 mars | 1993 |
 | Pays-Bas* <sup>d</sup> | 28 septembre | 1988 | 27 décembre | 1988 |
-| [tab]Aruba | 28 septembre | 1988 | 27 décembre | 1988 |
-| [tab]Curaçao | 28 septembre | 1988 | 27 décembre | 1988 |
-| [tab]Partie caraïbe (Bonaire, <br>Sint Eustatius et Saba) | 28 septembre | 1988 | 27 décembre | 1988 |
-| [tab]Sint Maarten | 28 septembre | 1988 | 27 décembre | 1988 |
+| Aruba | 28 septembre | 1988 | 27 décembre | 1988 |
+| Curaçao | 28 septembre | 1988 | 27 décembre | 1988 |
+| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 28 septembre | 1988 | 27 décembre | 1988 |
+| Sint Maarten | 28 septembre | 1988 | 27 décembre | 1988 |
 | Pérou | 7 avril | 1989 | 6 juillet | 1989 |
 | Philippines | 17 juillet | 1991 A | 15 octobre | 1991 |
 | Pologne | 13 juillet | 1990 A | 11 octobre | 1990 |
@@ -566,22 +567,22 @@ Champ d’application le 18 décembre 2019
 | République tchèque | 30 septembre | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie | 27 janvier | 1993 A | 27 avril | 1993 |
 | Royaume-Uni | 15 mai | 1987 | 22 septembre | 1988 |
-| [tab]Akrotiri et Dhekelia | 15 mai | 1987 | 22 septembre | 1988 |
-| [tab]Anguilla | 15 mai | 1987 | 22 septembre | 1988 |
-| [tab]Bermudes | 15 mai | 1987 | 22 septembre | 1988 |
-| [tab]Gibraltar | 15 mai | 1987 | 22 septembre | 1988 |
-| [tab]Guernesey | 30 août | 1990 | 30 août | 1990 |
-| [tab]Île de Man | 15 mai | 1987 | 22 septembre | 1988 |
-| [tab]Îles Cayman | 15 mai | 1987 | 22 septembre | 1988 |
-| [tab]Îles Falkland et dépendances (Géorgie du Sud et <br>îles Sandwich du Sud) | 15 mai | 1987 | 22 septembre | 1988 |
-| [tab]Îles Pitcairn (Ducie, Oeno, <br>Henderson et Pitcairn) | 15 mai | 1987 | 22 septembre | 1988 |
-| [tab]Îles Turques et Caïques | 15 mai | 1987 | 22 septembre | 1988 |
-| [tab]Îles Vierges britanniques | 15 mai | 1987 | 22 septembre | 1988 |
-| [tab]Jersey | 15 mai | 1987 | 22 septembre | 1988 |
-| [tab]Montserrat | 15 mai | 1987 | 22 septembre | 1988 |
-| [tab]Sainte-Hélène et dépendances (Ascension et Tristan <br>da Cunha) | 15 mai | 1987 | 22 septembre | 1988 |
-| [tab]Territoire antarctique britannique | 15 mai | 1987 | 22 septembre | 1988 |
-| [tab]Territoire britannique de l’Océan Indien | 15 mai | 1987 | 22 septembre | 1988 |
+| Akrotiri et Dhekelia | 15 mai | 1987 | 22 septembre | 1988 |
+| Anguilla | 15 mai | 1987 | 22 septembre | 1988 |
+| Bermudes | 15 mai | 1987 | 22 septembre | 1988 |
+| Gibraltar | 15 mai | 1987 | 22 septembre | 1988 |
+| Guernesey | 30 août | 1990 | 30 août | 1990 |
+| Île de Man | 15 mai | 1987 | 22 septembre | 1988 |
+| Îles Cayman | 15 mai | 1987 | 22 septembre | 1988 |
+| Îles Falkland et dépendances <br> (Géorgie du Sud et <br> îles Sandwich du Sud) | 15 mai | 1987 | 22 septembre | 1988 |
+| Îles Pitcairn (Ducie, Oeno, <br> Henderson et Pitcairn) | 15 mai | 1987 | 22 septembre | 1988 |
+| Îles Turques et Caïques | 15 mai | 1987 | 22 septembre | 1988 |
+| Îles Vierges britanniques | 15 mai | 1987 | 22 septembre | 1988 |
+| Jersey | 15 mai | 1987 | 22 septembre | 1988 |
+| Montserrat | 15 mai | 1987 | 22 septembre | 1988 |
+| Sainte-Hélène et dépendances <br> (Ascension et Tristan da Cunha) | 15 mai | 1987 | 22 septembre | 1988 |
+| Territoire antarctique britannique | 15 mai | 1987 | 22 septembre | 1988 |
+| Territoire britannique de <br> l’Océan Indien | 15 mai | 1987 | 22 septembre | 1988 |
 | Russie | 18 juin | 1986 | 22 septembre | 1988 |
 | Rwanda | 11 octobre | 2001 A | 9 janvier | 2002 |
 | Sainte-Lucie | 28 juillet | 1993 A | 26 octobre | 1993 |
@@ -589,7 +590,6 @@ Champ d’application le 18 décembre 2019
 | Saint-Marin | 23 avril | 2009 A | 22 juillet | 2009 |
 | Saint-Siège* | 5 mai | 2008 A | 3 août | 2008 |
 | Saint-Vincent-et-les Grenadines | 2 décembre | 1996 A | 2 mars | 1997 |
-| Salomon, Îles | 17 juin | 1993 A | 15 septembre | 1993 |
 | Samoa | 21 décembre | 1992 A | 21 mars | 1993 |
 | Sao Tomé-et-Principe | 19 novembre | 2001 A | 17 février | 2002 |
 | Sénégal | 19 mars | 1993 A | 17 juin | 1993 |
@@ -620,7 +620,7 @@ Champ d’application le 18 décembre 2019
 | Turquie | 20 septembre | 1991 A | 19 décembre | 1991 |
 | Tuvalu | 15 juillet | 1993 A | 13 octobre | 1993 |
 | Ukraine | 18 juin | 1986 | 22 septembre | 1988 |
-| [tab]Union européenne (UE)* | 17 octobre | 1988 | 15 janvier | 1989 |
+| Union européenne (UE)* | 17 octobre | 1988 | 15 janvier | 1989 |
 | Uruguay | 27 février | 1989 A | 28 mai | 1989 |
 | Vanuatu | 21 novembre | 1994 A | 19 février | 1995 |
 | Venezuela | 1<sup>er</sup> septembre | 1988 A | 30 novembre | 1988 |
@@ -628,7 +628,7 @@ Champ d’application le 18 décembre 2019
 | Yémen | 21 février | 1996 A | 21 mai | 1996 |
 | Zambie | 24 janvier | 1990 A | 24 avril | 1990 |
 | Zimbabwe | 3 novembre | 1992 A | 1<sup>er</sup> février | 1993 |
-| * Réserves et déclarations. Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. <sup>a</sup> Du 15 mai 1987 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, <br>Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. <sup>b</sup> Du 15 fév. 1994 au 19 déc. 1999, la Convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. <sup>c</sup> À la date de l’adhésion de Nioué et des Îles-Cook à la Convention la déclaration <br>territoriale de la Nouvelle-Zélande est devenue caduque. d Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations. Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ , ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. <sup>a</sup> Du 15 mai 1987 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, <br>Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. <sup>b</sup> Du 15 fév. 1994 au 19 déc. 1999, la Convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. <sup>c</sup> À la date de l’adhésion de Nioué et des Îles-Cook à la Convention la déclaration <br>territoriale de la Nouvelle-Zélande est devenue caduque. <sup>d</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 de l’AF du 30 sept. 1987 (RO 1988 1751)
 [^2]: RS 0.120
