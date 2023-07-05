@@ -4,8 +4,8 @@ sr: "0.747.305.151"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/417"
 title: "Übereinkommen vom 28. Juli 1994 zur Durchführung des Teiles XI des Seerechtsübereinkommens der Vereinten Nationen vom 10. Dezember 1982 (mit Anlage)"
 lang: "de"
-version: "2019-02-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/417/20190222/de/xml/fedlex-data-admin-ch-eli-cc-2009-417-20190222-de-xml-2.xml"
+version: "2023-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/417/20230706/de/xml/fedlex-data-admin-ch-eli-cc-2009-417-20230706-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ AS **2009** 3411; BBl **2008** 4293
 
 Übereinkommen <br>zur Durchführung des Teiles XI <br>des Seerechtsübereinkommens der Vereinten Nationen <br>vom 10. Dezember 1982
 
-Abgeschlossen in New York am 28. Juli 1994
+Abgeschlossen in New York am 28. Juli 1994<br>Von der Bundesversammlung genehmigt am 19. Dezember 2008[^1]<br>Schweizerische Ratifikationsurkunde hinterlegt am 1. Mai 2009<br>In Kraft getreten für die Schweiz am 31. Mai 2009
 
-Von der Bundesversammlung genehmigt am 19. Dezember 2008[^1]
-
-Schweizerische Ratifikationsurkunde hinterlegt am 1. Mai 2009
-
-In Kraft getreten für die Schweiz am 31. Mai 2009
-
-(Stand am 22. Februar 2019)
+(Stand am 6. Juli 2023)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -358,7 +352,7 @@ Die Bestimmungen in Artikel 155 Absätze 1, 3 und 4 des Seerechtsübereinkommens
 
 9. Der Forderung des Artikels 162 Absatz 2 Buchstabe y des Seerechtsübereinkommens nach Bildung eines Nebenorgans, das sich mit finanziellen Angelegenheiten befasst, ist durch die Bildung des Finanzausschusses in Übereinstimmung mit diesem Abschnitt Genüge getan.
 
-Geltungsbereich am 22. Februar 2019
+Geltungsbereich am 6. Juli 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -379,6 +373,7 @@ Geltungsbereich am 22. Februar 2019
 | Belize | 21. Oktober | 1994 | 28. Juli | 1996 |
 | Benin | 16. Oktober | 1997 | 15. November | 1997 |
 | Bolivien | 28. April | 1995 | 28. Juli | 1996 |
+| Bosnien und Herzegowina | 26. Mai | 2021 B | 25. Juni | 2021 |
 | Botsuana | 31. Januar | 2005 B | 2. März | 2005 |
 | Brasilien | 25. Oktober | 2007 | 24. November | 2007 |
 | Brunei | 5. November | 1996 | 5. Dezember | 1996 |
@@ -443,7 +438,7 @@ Geltungsbereich am 22. Februar 2019
 | Malta | 26. Juni | 1996 | 26. Juli | 1996 |
 | Marokko | 31. Mai | 2007 | 30. Juni | 2007 |
 | Mauretanien | 17. Juli | 1996 | 16. August | 1996 |
-| Mauritius | 4. November | 1994 | 28. Juli | 1996 |
+| Mauritius* | 4. November | 1994 | 28. Juli | 1996 |
 | Mexiko | 10. April | 2003 B | 10. Mai | 2003 |
 | Mikronesien | 6. September | 1995 | 28. Juli | 1996 |
 | Moldau | 6. Februar | 2007 | 8. März | 2007 |
@@ -477,6 +472,7 @@ Geltungsbereich am 22. Februar 2019
 | Philippinen | 23. Juli | 1997 | 22. August | 1997 |
 | Polen | 13. November | 1998 | 13. Dezember | 1998 |
 | Portugal | 3. November | 1997 | 3. Dezember | 1997 |
+| Ruanda | 18. Mai | 2023 | 17. Juni | 2023 |
 | Rumänien | 17. Dezember | 1996 B | 16. Januar | 1997 |
 | Russland* | 12. März | 1997 B | 11. April | 1997 |
 | Salomoninseln | 23. Juni | 1997 | 23. Juli | 1997 |
@@ -517,20 +513,20 @@ Geltungsbereich am 22. Februar 2019
 | Bermudas | 25. Juli | 1997 | 24. August | 1997 |
 | Britische Jungferninseln | 25. Juli | 1997 | 24. August | 1997 |
 | Britisches Antarktis-Territorium | 25. Juli | 1997 | 24. August | 1997 |
-| Britisches Territorium im <br> Indischen Ozean | <br>25. Juli | <br>1997 | <br>24. August | <br>1997 |
-| Falkland-Inseln und abhängige <br> Gebiete (Südgeorgien und <br> Südliche Sandwich-Inseln) | <br><br>25. Juli | <br><br>1997 | <br><br>24. August | <br><br>1997 |
+| Britisches Territorium im <br> Indischen Ozean | 25. Juli | 1997 | 24. August | 1997 |
+| Falkland-Inseln und abhängige <br> Gebiete (Südgeorgien und <br> Südliche Sandwich-Inseln) | 25. Juli | 1997 | 24. August | 1997 |
 | Gibraltar | 25. Juli | 1997 | 24. August | 1997 |
 | Guernsey | 25. Juli | 1997 | 24. August | 1997 |
 | Insel Man | 25. Juli | 1997 | 24. August | 1997 |
 | Jersey | 25. Juli | 1997 | 24. August | 1997 |
 | Kaimaninseln | 25. Juli | 1997 | 24. August | 1997 |
 | Montserrat | 25. Juli | 1997 | 24. August | 1997 |
-| Pitcairn-Inseln (Ducie, Oeno, <br> Henderson und Pitcairn) | <br>25. Juli | <br>1997 | <br>24. August | <br>1997 |
-| St. Helena und Nebengebiete <br> (Ascension und Tristan da <br> Cunha) | <br><br>25. Juli | <br><br>1997 | <br><br>24. August | <br><br>1997 |
+| Pitcairn-Inseln (Ducie, Oeno, <br> Henderson und Pitcairn) | 25. Juli | 1997 | 24. August | 1997 |
+| St. Helena und Nebengebiete <br> (Ascension und Tristan da <br> Cunha) | 25. Juli | 1997 | 24. August | 1997 |
 | Turks- und Caicosinseln | 25. Juli | 1997 | 24. August | 1997 |
 | Vietnam | 27. April | 2006 B | 26. Mai | 2006 |
 | Zypern | 27. Juli | 1995 | 28. Juli | 1996 |
-| * Vorbehalte, Erklärungen und Einwendungen. <br>Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): https://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: Art. 1 Abs. 1 des BB vom 19. Dez. 2008 (AS 2009 3207).
 [^2]: SR 0.747.305.15
