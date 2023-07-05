@@ -4,8 +4,8 @@ sr: "0.632.209"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/97"
 title: "Übereinkommen vom 30. November 1999 zur Errichtung des Beratungszentrums für WTO-Recht (mit Anhängen)"
 lang: "de"
-version: "2020-06-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/97/20200608/de/xml/fedlex-data-admin-ch-eli-cc-2005-97-20200608-de-xml-2.xml"
+version: "2023-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/97/20230706/de/xml/fedlex-data-admin-ch-eli-cc-2005-97-20230706-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **2005**771; BBl **2003** 1074
 
 Abgeschlossen in Seattle am 30. November 1999 <br>Von der Bundesversammlung genehmigt am 21. März 2003[^1] <br>Beitrittsurkunde von der Schweiz hinterlegt am 5. November 2004 <br>In Kraft getreten für die Schweiz am 5. Dezember 2004
 
-(Stand am 8. Juni 2020)
+(Stand am 6. Juli 2023)
 
 Die Vertragsparteien des vorliegenden Abkommens,
 
@@ -432,7 +432,7 @@ Anhang IV
 
 *Hinweis:* Dieser Tarif kann von der Generalversammlung auf Antrag der Geschäftsleitung geändert werden, um ihn an die Entwicklung des Schweizerischen Indexes der Konsumentenpreise anzupassen.
 
-Geltungsbereich am 8. Juni 2020
+Geltungsbereich am 6. Juli 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Unterzeichnung ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -440,10 +440,11 @@ Geltungsbereich am 8. Juni 2020
 | Australien | 28. Juni | 2011 B | 28. Juli | 2011 |
 | Bolivien | 30. September | 2002 | 30. Oktober | 2002 |
 | China |  |  |  |  |
-| Hongkong | 1. Dezember | 1999 | 15. Juli | 2001 |
+| Hongkong | 1. Dezember | 1999 U | 15. Juli | 2001 |
 | Costa Rica | 31. März | 2009 B | 30. April | 2009 |
 | Côte d’Ivoire | 13. Dezember | 2016 B | 12. Januar | 2017 |
 | Dänemark | 31. Oktober | 2000 | 15. Juli | 2001 |
+| Deutschland | 9. Juni | 2021 B | 9. Juli | 2021 |
 | Dominikanische Republik | 1. Juni | 2001 | 15. Juli | 2001 |
 | Ecuador | 22. Mai | 2001 | 15. Juli | 2001 |
 | El Salvador | 4. August | 2004 B | 3. September | 2004 |
@@ -455,13 +456,14 @@ Geltungsbereich am 8. Juni 2020
 | Irland | 6. November | 2000 | 15. Juli | 2001 |
 | Italien | 3. Januar | 2001 | 15. Juli | 2001 |
 | Jordanien | 21. Dezember | 2001 B | 20. Januar | 2002 |
-| Kanada | 1. Dezember | 1999 | 15. Juli | 2001 |
+| Kanada | 1. Dezember | 1999 U | 15. Juli | 2001 |
 | Kasachstan | 29. Mai | 2020 B | 28. Juni | 2020 |
 | Kenia | 15. Juni | 2001 | 15. Juli | 2001 |
 | Kolumbien | 25. Juli | 2002 | 24. August | 2002 |
 | Kuba | 4. Oktober | 2013 | 4. November | 2013 |
 | Marokko | 14. Mai | 2019 B | 13. Juni | 2019 |
 | Mauritius | 12. Mai | 2003 B | 11. Juni | 2003 |
+| Mongolei | 20. Oktober | 2020 B | 19. November | 2020 |
 | Nicaragua | 7. Juni | 2001 | 15. Juli | 2001 |
 | Niederlande | 30. September | 2000 | 15. Juli | 2001 |
 | Norwegen | 6. Dezember | 2000 | 15. Juli | 2001 |
@@ -470,16 +472,17 @@ Geltungsbereich am 8. Juni 2020
 | Panama | 26. April | 2001 | 15. Juli | 2001 |
 | Paraguay | 30. September | 2002 | 30. Oktober | 2002 |
 | Peru | 30. Mai | 2001 | 15. Juli | 2001 |
-| Philippinen | 1. Dezember | 1999 | 15. Juli | 2001 |
+| Philippinen | 1. Dezember | 1999 U | 15. Juli | 2001 |
 | Schweden | 1. Dezember | 1999 U | 15. Juli | 2001 |
 | Schweiz | 5. November | 2004 B | 5. Dezember | 2004 |
 | Seychellen | 25. Februar | 2014 | 27. März | 2014 |
 | Sri Lanka | 22. Oktober | 2008 B | 21. November | 2008 |
 | Südafrika | 3. April | 2017 B | 3. Mai | 2017 |
-| Taiwan | 13. April | 2004 B | 13. Mai | 2004 |
+| Taiwan (Chinesisches Taipei) | 13. April | 2004 B | 13. Mai | 2004 |
 | Thailand | 31. Oktober | 2000 | 15. Juli | 2001 |
 | Tunesien | 19. Oktober | 2001 | 18. November | 2001 |
 | Türkei | 18. Juli | 2003 B | 17. August | 2003 |
+| Ukraine | 29. Juli | 2021 B | 28. August | 2021 |
 | Uruguay | 25. September | 2002 | 25. Oktober | 2002 |
 | Venezuela | 6. Mai | 2002 | 5. Juni | 2002 |
 | Vereinigte Arabische Emirate | 22. April | 2016 B | 22. Mai | 2016 |

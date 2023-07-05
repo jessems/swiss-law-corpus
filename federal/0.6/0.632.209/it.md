@@ -4,8 +4,8 @@ sr: "0.632.209"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/97"
 title: "Accordo del 30 novembre 1999 che istituisce il Centro di consulenza giuridica sulla legislazione dell'OMC (con all.)"
 lang: "it"
-version: "2020-06-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/97/20200608/it/xml/fedlex-data-admin-ch-eli-cc-2005-97-20200608-it-xml-2.xml"
+version: "2023-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/97/20230706/it/xml/fedlex-data-admin-ch-eli-cc-2005-97-20230706-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Strumento d’adesione depositato dalla Svizzera il 5 novembre 2004
 
 Entrato in vigore per la Svizzera il 5 dicembre 2004
 
-(Stato 8 giugno 2020)
+(Stato 6 luglio 2023)
 
 Le Parti al presente Accordo,
 
@@ -437,15 +437,15 @@ Allegato IV
 
 *Nota:* questa tariffa può essere modificata dall’Assemblea generale su proposta del Consiglio di direzione per tenere conto delle modifiche dell’indice svizzero dei prezzi al consumo.
 
-Campo d’applicazione l’8 giugno 2020
+Campo d’applicazione il 6 luglio 2023
 
 | Stati partecipanti | Ratifica Adesione (A) Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Australia | 28 giugno | 2011 A | 28 luglio | 2011 |
 | Bolivia | 30 settembre | 2002 | 30 ottobre | 2002 |
-| Canada | 1° dicembre | 1999 | 15 luglio | 2001 |
+| Canada | 1° dicembre | 1999 F | 15 luglio | 2001 |
 | Cina |  |  |  |  |
-| Hong Kong | 1° dicembre | 1999 | 15 luglio | 2001 |
+| Hong Kong | 1° dicembre | 1999 F | 15 luglio | 2001 |
 | Colombia | 25 luglio | 2002 | 24 agosto | 2002 |
 | Costa d’Avorio | 13 dicembre | 2016 A | 12 gennaio | 2017 |
 | Costa Rica | 31 marzo | 2009 A | 30 aprile | 2009 |
@@ -458,6 +458,7 @@ Campo d’applicazione l’8 giugno 2020
 | Emirati Arabi Uniti | 22 aprile | 2016 A | 22 maggio | 2016 |
 | Filippine | 1° dicembre | 1999 | 15 luglio | 2001 |
 | Finlandia | 24 maggio | 2000 | 15 luglio | 2001 |
+| Germania | 9 giugno | 2021 A | 9 luglio | 2021 |
 | Giordania | 21 dicembre | 2001 A | 20 gennaio | 2002 |
 | Guatemala | 27 agosto | 2002 | 26 settembre | 2002 |
 | Honduras | 11 dicembre | 2002 | 10 gennaio | 2003 |
@@ -469,6 +470,7 @@ Campo d’applicazione l’8 giugno 2020
 | Kenya | 15 giugno | 2001 | 15 luglio | 2001 |
 | Marocco | 14 maggio | 2019 A | 13 giugno | 2019 |
 | Maurizio | 12 maggio | 2003 A | 11 giugno | 2003 |
+| Mongolia | 20 ottobre | 2020 A | 19 novembre | 2020 |
 | Nicaragua | 7 giugno | 2001 | 15 luglio | 2001 |
 | Norvegia | 6 dicembre | 2000 | 15 luglio | 2001 |
 | Oman | 26 marzo | 2003 A | 25 aprile | 2003 |
@@ -487,6 +489,7 @@ Campo d’applicazione l’8 giugno 2020
 | Taiwan (Taipei cinese) | 13 aprile | 2004 A | 13 maggio | 2004 |
 | Tunisia | 19 ottobre | 2001 | 18 novembre | 2001 |
 | Turchia | 18 luglio | 2003 A | 17 agosto | 2003 |
+| Ucraina | 29 luglio | 2021 A | 28 agosto | 2021 |
 | Uruguay | 25 settembre | 2002 | 25 ottobre | 2002 |
 | Venezuela | 6 maggio | 2002 | 5 giugno | 2002 |
 | Vietnam | 26 agosto | 2009 A | 25 settembre | 2009 |
