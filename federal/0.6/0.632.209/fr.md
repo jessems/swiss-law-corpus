@@ -4,8 +4,8 @@ sr: "0.632.209"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/97"
 title: "Accord du 30 novembre 1999 instituant le Centre consultatif sur la législation de l'OMC (avec annexes)"
 lang: "fr"
-version: "2020-06-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/97/20200608/fr/xml/fedlex-data-admin-ch-eli-cc-2005-97-20200608-fr-xml-2.xml"
+version: "2023-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/97/20230706/fr/xml/fedlex-data-admin-ch-eli-cc-2005-97-20230706-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument d’adhésion déposé par la Suisse le 5 novembre 2004
 
 Entré en vigueur pour la Suisse le 5 décembre 2004
 
-(Etat le 8 juin 2020)
+(État le 6 juillet 2023)
 
 Les Parties au présent Accord,
 
@@ -437,16 +437,17 @@ Annexe IV
 
 *Note:* Ce tarif peut être modifié par l’Assemblée générale sur proposition du Conseil de direction pour tenir compte des modifications de l’indice suisse des prix à la consommation.
 
-Champ d’application le 8 juin 2020
+Champ d’application le 6 juillet 2023
 
 | États parties | Ratification Adhésion (A) Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 3 avril | 2017 A | 3 mai | 2017 |
+| Allemagne | 9 juin | 2021 A | 9 juillet | 2021 |
 | Australie | 28 juin | 2011 A | 28 juillet | 2011 |
 | Bolivie | 30 septembre | 2002 | 30 octobre | 2002 |
-| Canada | 1<sup>er</sup> décembre | 1999 | 15 juillet | 2001 |
+| Canada | 1<sup>er</sup> décembre | 1999 Si | 15 juillet | 2001 |
 | Chine |  |  |  |  |
-| [tab] Hong Kong | 1<sup>er</sup> décembre | 1999 | 15 juillet | 2001 |
+| [tab] Hong Kong | 1<sup>er</sup> décembre | 1999 Si | 15 juillet | 2001 |
 | Colombie | 25 juillet | 2002 | 24 août | 2002 |
 | Costa Rica | 31 mars | 2009 A | 30 avril | 2009 |
 | Côte d’Ivoire | 13 décembre | 2016 A | 12 janvier | 2017 |
@@ -468,6 +469,7 @@ Champ d’application le 8 juin 2020
 | Kenya | 15 juin | 2001 | 15 juillet | 2001 |
 | Maroc | 14 mai | 2019 A | 13 juin | 2019 |
 | Maurice | 12 mai | 2003 A | 11 juin | 2003 |
+| Mongolie | 20 octobre | 2020 A | 19 novembre | 2020 |
 | Nicaragua | 7 juin | 2001 | 15 juillet | 2001 |
 | Norvège | 6 décembre | 2000 | 15 juillet | 2001 |
 | Oman | 26 mars | 2003 A | 25 avril | 2003 |
@@ -476,7 +478,7 @@ Champ d’application le 8 juin 2020
 | Paraguay | 30 septembre | 2002 | 30 octobre | 2002 |
 | Pays-Bas | 30 septembre | 2000 | 15 juillet | 2001 |
 | Pérou | 30 mai | 2001 | 15 juillet | 2001 |
-| Philippines | 1<sup>er</sup> décembre | 1999 | 15 juillet | 2001 |
+| Philippines | 1<sup>er</sup> décembre | 1999 Si | 15 juillet | 2001 |
 | République dominicaine | 1<sup>er</sup> juin | 2001 | 15 juillet | 2001 |
 | Royaume-Uni | 18 mai | 2001 | 15 juillet | 2001 |
 | Seychelles | 25 février | 2014 | 27 mars | 2014 |
@@ -487,6 +489,7 @@ Champ d’application le 8 juin 2020
 | Thaïlande | 31 octobre | 2000 | 15 juillet | 2001 |
 | Tunisie | 19 octobre | 2001 | 18 novembre | 2001 |
 | Turquie | 18 juillet | 2003 A | 17 août | 2003 |
+| Ukraine | 29 juillet | 2021 A | 28 août | 2021 |
 | Uruguay | 25 septembre | 2002 | 25 octobre | 2002 |
 | Venezuela | 6 mai | 2002 | 5 juin | 2002 |
 | Vietnam | 26 août | 2009 A | 25 septembre | 2009 |
