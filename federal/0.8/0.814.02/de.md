@@ -4,8 +4,8 @@ sr: "0.814.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752"
 title: "Wiener Übereinkommen vom 22. März 1985 zum Schutz der Ozonschicht (mit Anlagen)"
 lang: "de"
-version: "2019-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752/20191218/de/xml/fedlex-data-admin-ch-eli-cc-1988-1752_1752_1752-20191218-de-xml-2.xml"
+version: "2023-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752/20230706/de/xml/fedlex-data-admin-ch-eli-cc-1988-1752_1752_1752-20230706-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -17,9 +17,15 @@ AS **1988**1752; BBl **1987**I 717
 
 Wiener Übereinkommen<br>zum Schutz der Ozonschicht
 
-Abgeschlossen in Wien am 22. März 1985 <br>Von der Bundesversammlung genehmigt am 30. September 1987[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 17. Dezember 1987 <br>In Kraft getreten für die Schweiz am 22. September 1988
+Abgeschlossen in Wien am 22. März 1985
 
-(Stand am 18. Dezember 2019)
+Von der Bundesversammlung genehmigt am 30. September 1987[^1]
+
+Schweizerische Ratifikationsurkunde hinterlegt am 17. Dezember 1987
+
+In Kraft getreten für die Schweiz am 22. September 1988
+
+(Stand am 6. Juli 2023)
 
 *Präambel*
 
@@ -319,7 +325,7 @@ Anlage I
 
 4. Von folgenden chemischen Stoffen natürlichen oder anthropogenen Ursprungs, die nicht nach Priorität aufgeführt sind, wird angenommen, dass sie die Fähigkeit haben, die chemischen und physikalischen Eigenschaften der Ozonschicht zu verändern.
 
-- a. *Kohlenst**offverbindungen*
+- a. *Kohlenstoffverbindungen*
   - i. Kohlenmonoxid (CO)
   - Kohlenmonoxid hat bedeutende natürliche und anthropogene Quellen; es wird angenommen, dass es eine grosse unmittelbare Rolle in der troposphärischen Photochemie und eine mittelbare Rolle in der stratosphärischen Photochemie spielt;
   - ii. Kohlendioxid (CO<sub>2</sub>)
@@ -391,7 +397,7 @@ Dazu gehören Informationen über
 - b. internationale Übereinkünfte einschliesslich zweiseitiger Übereinkünfte in bezug auf den Schutz der Ozonschicht;
 - c. Methoden und Bedingungen der Lizenzvergabe und Verfügbarkeit von Patenten in bezug auf den Schutz der Ozonschicht.
 
-Geltungsbereich am 18. Dezember 2019
+Geltungsbereich am 6. Juli 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -507,7 +513,7 @@ Geltungsbereich am 18. Dezember 2019
 | Marokko | 28. Dezember | 1995 | 27. März | 1996 |
 | Marshallinseln | 11. März | 1993 B | 9. Juni | 1993 |
 | Mauretanien | 26. Mai | 1994 B | 24. August | 1994 |
-| Mauritius | 18. August | 1992 B | 16. November | 1992 |
+| Mauritius* | 18. August | 1992 B | 16. November | 1992 |
 | Mexiko | 14. September | 1987 | 22. September | 1988 |
 | Mikronesien | 3. August | 1994 B | 1. November | 1994 |
 | Moldau | 24. Oktober | 1996 B | 22. Januar | 1997 |
@@ -615,11 +621,6 @@ Geltungsbereich am 18. Dezember 2019
 | Vietnam | 26. Januar | 1994 B | 26. April | 1994 |
 | Zentralafrikanische Republik | 29. März | 1993 B | 27. Juni | 1993 |
 | Zypern | 28. Mai | 1992 | 26. August | 1992 |
-| * Vorbehalte und Erklärungen |  |  |  |  |
-| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
-| <sup>a</sup> Vom 15. Mai 1987 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
-| <sup>b</sup> Vom 15. Februar 1994 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 19. Oktober 1999 ist das Übereinkommen seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar. |  |  |  |  |
-| <sup>c</sup> Mit dem Datum des eigenen Beitritts von Niue und den Cook-Inseln zum Übereinkommen ist die Erklärung Neuseelands betreffend diese Hoheitsgebiete hinfällig geworden. |  |  |  |  |
-| <sup>d</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und ErklärungenDie Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Vom 15. Mai 1987 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup> Vom 15. Februar 1994 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 19. Oktober 1999 ist das Übereinkommen seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.<sup>c</sup> Mit dem Datum des eigenen Beitritts von Niue und den Cook-Inseln zum Übereinkommen ist die Erklärung Neuseelands betreffend diese Hoheitsgebiete hinfällig geworden.<sup>d</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: AS 1988 1751
