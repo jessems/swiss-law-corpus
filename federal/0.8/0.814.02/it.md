@@ -4,8 +4,8 @@ sr: "0.814.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752"
 title: "Convenzione di Vienna del 22 marzo 1985 per la protezione dello strato d'ozono (con All.)"
 lang: "it"
-version: "2019-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752/20191218/it/xml/fedlex-data-admin-ch-eli-cc-1988-1752_1752_1752-20191218-it-xml-2.xml"
+version: "2023-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752/20230706/it/xml/fedlex-data-admin-ch-eli-cc-1988-1752_1752_1752-20230706-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratificata dalla Svizzera con strumento depositato il 17 dicembre 1987
 
 Entrata in vigore per la Svizzera il 22 settembre 1988
 
-(Stato 18 dicembre 2019)
+(Stato 6 luglio 2023)
 
 *Preambolo*
 
@@ -316,7 +316,7 @@ Allegato I
 
 2. Le parti alla Convenzione, conformemente all’articolo 3, coopereranno facendo ricerche, procedendo a osservazioni sistematiche e formulando raccomandazioni concernenti le ricerche e le osservazioni future nei campi come:
 
-- a) *Le ricerche di fisica e chimica**dell**’**atmosfera*
+- a) *Le ricerche di fisica e chimica dell**’**atmosfera*
   - i) stabilimento di modelli teorici globali: proseguimento della messa a punto di modelli interattivi dei processi radioattivi, chimici e dinamici; studi degli effetti simultanei delle diverse sostanze chimiche artificiali o naturali sull’ozono dell’atmosfera, interpretazione delle serie di misure raccolte con satellite o diversamente; valutazione delle tendenze dei <br> parametri atmosferici e geofisci e messa a punto di metodi che permettano d’attribuire a cause ben determinate le variazioni di questi parametri;
   - ii) studio di laboratorio sui coefficienti cinetici, le sezioni efficaci d’assorbimento e i processi chimici e fotochimici nella troposfera e nella stratosfera; i dati spettroscopici necessari alle misurazioni effettuate per tutte le regioni utili dello spettro;
   - iii) misurazioni sul terreno: concentrazioni e flussi di gas fonti essenziali sia naturali sia antropogene; studio sulla dinamica dell’atmosfera; misurazioni simultanee di sostanze fotochimicamente apparentate discendendo fino allo strato limite planetario, per mezzo di strumenti *in situ* e di telemisurazioni; paragone tra i diversi segnalatori; misurazioni coordinate di correlazione per gli strumenti situati a bordo di satelliti; campi tridimensionali di costituenti-traccia essenziali, del flusso solare spettrale e dei parametri meteorologici;
@@ -399,7 +399,7 @@ Queste informazioni vertono segnatamente su:
 - a) l’esistenza e il costo di prodotti chimici di sostituzione e di tecnologie di <br> sostituzione utilizzabili per ridurre le emissioni di sostanze che comportano modificazioni dello strato d’ozono e i lavori di ricerca connessi intrapresi o presi in considerazione;
 - b) le limitazioni ed eventualmente i rischi che l’utilizzazione di prodotti chimici di sostituzione o di altro genere e di tecnologie di sostituzione comporta.
 
-5. *Informazion**i socioeconomiche e commerciali sulle sostanze di cui nell**’**allegato I*
+5. *Informazioni socioeconomiche e commerciali sulle sostanze di cui nell**’**allegato I*
 
 Queste informazioni vertono segnatamente su:
 
@@ -416,7 +416,7 @@ Queste informazioni vertono segnatamente su:
 - b) gli accordi internazionali, e segnatamente gli accordi bilaterali che interessano la protezione dello strato d’ozono;
 - c) i metodi e le condizioni in materia d’accordi di licenza e i brevetti esistenti concernenti la protezione dello strato d’ozono.
 
-Campo d’applicazione il 18 dicembre 2019
+Campo d’applicazione il 6 luglio 2023
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -536,7 +536,7 @@ Campo d’applicazione il 18 dicembre 2019
 | Malta | 15 settembre | 1988 A | 14 dicembre | 1988 |
 | Marocco | 28 dicembre | 1995 | 27 marzo | 1996 |
 | Mauritania | 26 maggio | 1994 A | 24 agosto | 1994 |
-| Maurizio | 18 agosto | 1992 A | 16 novembre | 1992 |
+| Maurizio<sup>*</sup> | 18 agosto | 1992 A | 16 novembre | 1992 |
 | Messico | 14 settembre | 1987 | 22 settembre | 1988 |
 | Micronesia | 3 agosto | 1994 A | 1° novembre | 1994 |
 | Moldova | 24 ottobre | 1996 A | 22 gennaio | 1997 |
@@ -558,8 +558,8 @@ Campo d’applicazione il 18 dicembre 2019
 | Paesi Bassi <sup>d</sup> <sup>*</sup> | 28 settembre | 1988 | 27 dicembre | 1988 |
 | [tab]Aruba | 28 settembre | 1988 | 27 dicembre | 1988 |
 | [tab]Curaçao | 28 settembre | 1988 | 27 dicembre | 1988 |
-| [tab]Parte caraibica (Bonaire, Sant’Eustachio e Saba) <sup>a</sup> | 28 settembre | 1988 | 27 dicembre | 1988 |
-| [tab]Sint Maarten <sup>a</sup> | 28 settembre | 1988 | 27 dicembre | 1988 |
+| [tab]Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 28 settembre | 1988 | 27 dicembre | 1988 |
+| [tab]Sint Maarten | 28 settembre | 1988 | 27 dicembre | 1988 |
 | Pakistan | 18 dicembre | 1992 A | 18 marzo | 1993 |
 | Palau | 29 maggio | 2001 A | 27 agosto | 2001 |
 | Palestina | 18 marzo | 2019 A | 16 giugno | 2019 |
@@ -640,11 +640,7 @@ Campo d’applicazione il 18 dicembre 2019
 | Yemen | 21 febbraio | 1996 A | 21 maggio | 1996 |
 | Zambia | 24 gennaio | 1990 A | 24 aprile | 1990 |
 | Zimbabwe | 3 novembre | 1992 A | 1° febbraio | 1993 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell'Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Dal 15 mag. 1987 al 30 giu.1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
-| <sup>b</sup> Dal 15 feb. 1994 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una <br>dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 19 ott. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |  |
-| <sup>c</sup> Con l’adesione di Niue e delle Isole Cook alla Conv. la dichiarazione territoriale della Nuova Zelanda è diventata nulla. |  |  |  |  |
-| <sup>d</sup> Al Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Dal 15 mag. 1987 al 30 giu.1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997.<sup>b</sup> Dal 15 feb. 1994 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una <br>dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 19 ott. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.<sup>c</sup> Con l’adesione di Niue e delle Isole Cook alla Conv. la dichiarazione territoriale della Nuova Zelanda è diventata nulla.<sup>d</sup> Al Regno in Europa. |  |  |  |  |
 
 [^1]: RU 1988 1751
 [^2]: RS 0.120
