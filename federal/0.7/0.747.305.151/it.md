@@ -4,8 +4,8 @@ sr: "0.747.305.151"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/417"
 title: "Accordo del 28 luglio 1994 relativo all'attuazione della Parte XI della Convenzione delle Nazioni Unite sul diritto del mare del 10 dicembre 1982 (con allegato)"
 lang: "it"
-version: "2019-02-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/417/20190222/it/xml/fedlex-data-admin-ch-eli-cc-2009-417-20190222-it-xml-2.xml"
+version: "2023-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/417/20230706/it/xml/fedlex-data-admin-ch-eli-cc-2009-417-20230706-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Accordo<br>relativo all’attuazione della Parte XI<br>della Convenzione delle Nazioni Unite sul diritto del mare<br>del 10 dicembre 1982
 
-Concluso a New York il 28 luglio 1994
+Concluso a New York il 28 luglio 1994<br>Approvato dall’Assemblea federale il 19 dicembre 2008[^1]<br>Strumento di ratifica depositato dalla Svizzera il 1° maggio 2009<br>Entrato in vigore per la Svizzera il 31 maggio 2009
 
-Approvato dall’Assemblea federale il 19 dicembre 2008[^1]
-
-Strumento di ratifica depositato dalla Svizzera il 1° maggio 2009
-
-Entrato in vigore per la Svizzera il 31 maggio 2009
-
-(Stato 22 febbraio 2019)
+(Stato 6 luglio 2023)
 
 Gli Stati contraenti del presente Accordo,
 
@@ -358,9 +352,9 @@ Le disposizioni relative alla Conferenza di revisione di cui all’articolo 155 
 
 9. Si ritiene che il requisito di cui all’articolo 162 numero 2 lettera y) della Convenzione, che contempla l’istituzione di un organo sussidiario che si occupi delle questioni finanziarie, sia soddisfatto dall’istituzione del Comitato finanziario conformemente a questa sezione.
 
-Campo d’applicazione il 22 febbraio 2019
+Campo d’applicazione il 6 luglio 2023
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 23 giugno | 2003 | 23 luglio | 2003 |
 | Algeria | 11 giugno | 1996 | 28 luglio | 1996 |
@@ -380,6 +374,7 @@ Campo d’applicazione il 22 febbraio 2019
 | Benin | 16 ottobre | 1997 | 15 novembre | 1997 |
 | Bielorussia | 30 agosto | 2006 A | 29 settembre | 2006 |
 | Bolivia | 28 aprile | 1995 | 28 luglio | 1996 |
+| Bosnia ed Erzegovina | 26 maggio | 2021 A | 25 giugno | 2021 |
 | Botswana | 31 gennaio | 2005 A | 2 marzo | 2005 |
 | Brasile | 25 ottobre | 2007 | 24 novembre | 2007 |
 | Brunei | 5 novembre | 1996 | 5 dicembre | 1996 |
@@ -447,7 +442,7 @@ Campo d’applicazione il 22 febbraio 2019
 | Malta | 26 giugno | 1996 | 26 luglio | 1996 |
 | Marocco | 31 maggio | 2007 | 30 giugno | 2007 |
 | Mauritania | 17 luglio | 1996 | 16 agosto | 1996 |
-| Maurizio | 4 novembre | 1994 | 28 luglio | 1996 |
+| Maurizio* | 4 novembre | 1994 | 28 luglio | 1996 |
 | Messico | 10 aprile | 2003 A | 10 maggio | 2003 |
 | Micronesia | 6 settembre | 1995 | 28 luglio | 1996 |
 | Moldova | 6 febbraio | 2007 | 8 marzo | 2007 |
@@ -469,7 +464,7 @@ Campo d’applicazione il 22 febbraio 2019
 | Paesi Bassi <sup>a</sup> | 28 giugno | 1996 | 28 luglio | 1996 |
 | Aruba | 23 luglio | 2014 | 23 luglio | 2014 |
 | Curaçao | 13 febbraio | 2009 | 13 febbraio | 2009 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 13 febbraio | 2009 | 13 febbraio | 2009 |
+| Parte caraibica <br> (Bonaire, Sant’Eustachio e Saba) | 13 febbraio | 2009 | 13 febbraio | 2009 |
 | Sint Maarten | 13 febbraio | 2009 | 13 febbraio | 2009 |
 | Pakistan | 26 febbraio | 1997 | 28 marzo | 1997 |
 | Palestina | 2 gennaio | 2015 | 1° febbraio | 2015 |
@@ -488,13 +483,14 @@ Campo d’applicazione il 22 febbraio 2019
 | Isole Falkland e dipendenze <br> (Georgia del Sud e isole <br> Sandwich del Sud) | 25 luglio | 1997 | 24 agosto | 1997 |
 | Jersey | 25 luglio | 1997 | 24 agosto | 1997 |
 | Montserrat | 25 luglio | 1997 | 24 agosto | 1997 |
-| Pitcairn, Isole (Ducie, Oeno, Henderson e Pitcairn) | 25 luglio | 1997 | 24 agosto | 1997 |
+| Pitcairn, Isole (Ducie,<br> Oeno, Henderson e Pitcairn) | 25 luglio | 1997 | 24 agosto | 1997 |
 | Sant’Elena e dipendenze<br> (Ascension e Tristan da Cunha) | 25 luglio | 1997 | 24 agosto | 1997 |
-| Territorio Britannico dell’Oceano Indiano | 25 luglio | 1997 | 24 agosto | 1997 |
+| Territorio Britannico<br> dell’Oceano Indiano | 25 luglio | 1997 | 24 agosto | 1997 |
 | TerritorioAntartico Britannico | 25 luglio | 1997 | 24 agosto | 1997 |
 | Turks e Caicos, Isole | 25 luglio | 1997 | 24 agosto | 1997 |
 | Vergini Britanniche, Isole | 25 luglio | 1997 | 24 agosto | 1997 |
 | Romania | 17 dicembre | 1996 A | 16 gennaio | 1997 |
+| Ruanda | 18 maggio | 2023 | 17 giugno | 2023 |
 | Russia* | 12 marzo | 1997 A | 11 aprile | 1997 |
 | Salomone, Isole | 23 giugno | 1997 | 23 luglio | 1997 |
 | Samoa | 14 agosto | 1995 | 28 luglio | 1996 |
@@ -529,8 +525,7 @@ Campo d’applicazione il 22 febbraio 2019
 | Yemen | 13 ottobre | 2014 A | 12 novembre | 2014 |
 | Zambia | 28 luglio | 1995 | 28 luglio | 1996 |
 | Zimbabwe | 28 luglio | 1995 | 28 luglio | 1996 |
-| * Riserve e dichiarazioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Per il Regno Unito in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Per il Regno Unito in Europa. |  |  |  |  |
 
 [^1]: Art. 1 cpv. 1 del DF del 19 dic. 2008 (RU 2009 3207).
 [^2]: RS 0.747.305.15

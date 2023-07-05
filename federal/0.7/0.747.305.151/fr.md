@@ -4,8 +4,8 @@ sr: "0.747.305.151"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/417"
 title: "Accord du 28 juillet 1994 relatif à l'application de la partie XI de la Convention des Nations Unies sur le droit de la mer du 10 décembre 1982 (avec annexe)"
 lang: "fr"
-version: "2019-02-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/417/20190222/fr/xml/fedlex-data-admin-ch-eli-cc-2009-417-20190222-fr-xml-2.xml"
+version: "2023-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/417/20230706/fr/xml/fedlex-data-admin-ch-eli-cc-2009-417-20230706-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Texte original
 
 Accord<br>relatif à l’application de la partie XI de la <br>Convention des Nations Unies sur le droit de la mer <br>du 10 décembre 1982
 
-Conclu à New York le 28 juillet 1994
+Conclu à New York le 28 juillet 1994<br>Approuvé par l’Assemblée fédérale le 19 décembre 2008[^1]<br>Instrument de ratification déposé par la Suisse le 1<sup>er</sup> mai 2009<br>Entré en vigueur pour la Suisse le 31 mai 2009
 
-Approuvé par l’Assemblée fédérale le 19 décembre 2008[^1]
-
-Instrument de ratification déposé par la Suisse le 1<sup>er</sup> mai 2009
-
-Entré en vigueur pour la Suisse le 31 mai 2009
-
-(Etat le 22 février 2019)
+(État le 6 juillet 2023)
 
 Les États Parties au présent Accord,
 
@@ -358,9 +352,9 @@ Les dispositions relatives à la Conférence de révision figurant à l’art. 1
 
 9. Les dispositions de l’art. 162, par. 2, let. y) de la Convention prévoyant la création d’un organe subsidiaire chargé des questions financières sont réputées avoir reçu effet par la création de la Commission des finances conformément à la présente section.
 
-Champ d’application le 22 février 2019
+Champ d’application le 6 juillet 2023
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 23 décembre | 1997 | 22 janvier | 1998 |
 | Albanie | 23 juin | 2003 | 23 juillet | 2003 |
@@ -372,16 +366,17 @@ Champ d’application le 22 février 2019
 | Argentine | 1<sup>er</sup> décembre | 1995 | 28 juillet | 1996 |
 | Arménie | 9 décembre | 2002 A | 8 janvier | 2003 |
 | Australie | 5 octobre | 1994 | 28 juillet | 1996 |
-| Autriche<sup>*</sup> | 14 juillet | 1995 | 28 juillet | 1996 |
+| Autriche* | 14 juillet | 1995 | 28 juillet | 1996 |
 | Azerbaïdjan | 16 juin | 2016 A | 16 juillet | 2016 |
 | Bahamas | 28 juillet | 1995 | 28 juillet | 1996 |
 | Bangladesh | 27 juillet | 2001 A | 26 août | 2001 |
 | Barbade | 28 juillet | 1995 | 28 juillet | 1996 |
 | Bélarus | 30 août | 2006 A | 29 septembre | 2006 |
-| Belgique<sup>*</sup> | 13 novembre | 1998 | 13 décembre | 1998 |
+| Belgique* | 13 novembre | 1998 | 13 décembre | 1998 |
 | Belize | 21 octobre | 1994 | 28 juillet | 1996 |
 | Bénin | 16 octobre | 1997 | 15 novembre | 1997 |
 | Bolivie | 28 avril | 1995 | 28 juillet | 1996 |
+| Bosnie et Herzégovine | 26 mai | 2021 A | 25 juin | 2021 |
 | Botswana | 31 janvier | 2005 A | 2 mars | 2005 |
 | Brésil | 25 octobre | 2007 | 24 novembre | 2007 |
 | Brunéi | 5 novembre | 1996 | 5 décembre | 1996 |
@@ -446,7 +441,7 @@ Champ d’application le 22 février 2019
 | Maldives | 7 septembre | 2000 | 7 octobre | 2000 |
 | Malte | 26 juin | 1996 | 26 juillet | 1996 |
 | Maroc | 31 mai | 2007 | 30 juin | 2007 |
-| Maurice | 4 novembre | 1994 | 28 juillet | 1996 |
+| Maurice* | 4 novembre | 1994 | 28 juillet | 1996 |
 | Mauritanie | 17 juillet | 1996 | 16 août | 1996 |
 | Mexique | 10 avril | 2003 A | 10 mai | 2003 |
 | Micronésie | 6 septembre | 1995 | 28 juillet | 1996 |
@@ -497,10 +492,11 @@ Champ d’application le 22 février 2019
 | Îles Vierges britanniques | 25 juillet | 1997 | 24 août | 1997 |
 | Jersey | 25 juillet | 1997 | 24 août | 1997 |
 | Montserrat | 25 juillet | 1997 | 24 août | 1997 |
-| Sainte-Hélène et dépendances<br> (Ascension et Tristan <br> da Cunha) | 25 juillet | 1997 | 24 août | 1997 |
+| Sainte-Hélène et dépendances<br> (Ascension et Tristan da Cunha) | 25 juillet | 1997 | 24 août | 1997 |
 | Territoire antarctique britannique | 25 juillet | 1997 | 24 août | 1997 |
 | Territoire britannique <br> de l’Océan Indien | 25 juillet | 1997 | 24 août | 1997 |
-| Russie<sup>*</sup> | 12 mars | 1997 A | 11 avril | 1997 |
+| Russie* | 12 mars | 1997 A | 11 avril | 1997 |
+| Rwanda | 18 mai | 2023 | 17 juin | 2023 |
 | Samoa | 14 août | 1995 | 28 juillet | 1996 |
 | Sénégal | 25 juillet | 1995 | 28 juillet | 1996 |
 | Serbie | 28 juillet | 1995 | 28 juillet | 1996 |
@@ -522,7 +518,7 @@ Champ d’application le 22 février 2019
 | Trinité-et-Tobago | 28 juillet | 1995 | 28 juillet | 1996 |
 | Tunisie | 24 mai | 2002 | 23 juin | 2002 |
 | Tuvalu | 9 décembre | 2002 | 8 janvier | 2003 |
-| Ukraine<sup>*</sup> | 26 juillet | 1999 | 25 août | 1999 |
+| Ukraine* | 26 juillet | 1999 | 25 août | 1999 |
 | Union européenne | 1<sup>er</sup> avril | 1998 | 1<sup>er</sup> mai | 1998 |
 | Uruguay | 7 août | 2007 | 6 septembre | 2007 |
 | Vanuatu | 10 août | 1999 | 9 septembre | 1999 |
@@ -530,8 +526,7 @@ Champ d’application le 22 février 2019
 | Yémen | 13 octobre | 2014 A | 12 novembre | 2014 |
 | Zambie | 28 juillet | 1995 | 28 juillet | 1996 |
 | Zimbabwe | 28 juillet | 1995 | 28 juillet | 1996 |
-| * Réserves, déclarations et objection.Les réserves, déclarations et objection ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 de l’AF du 19 déc. 2008 (RO 2009 3207)
 [^2]: RS 0.747.305.15
