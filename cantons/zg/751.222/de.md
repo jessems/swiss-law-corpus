@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.222"
 title: "Verordnung über die Kontrollschildnummern"
 lang: "de"
-version: "2020-12-19"
-source: "https://bgs.zg.ch/api/de/texts_of_law/751.222/versions/2183/show_as_json"
+version: "2023-07-07"
+source: "https://bgs.zg.ch/api/de/texts_of_law/751.222/versions/2454/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21638"
 format: "lexwork"
 ---
@@ -15,21 +15,15 @@ Verordnung<br>über die Kontrollschildnummern \*
 
 (KnV)
 
-Vom 12. Dezember 2017 (Stand 19. Dezember 2020)
+Vom 12. Dezember 2017 (Stand 7. Juli 2023)
 
 Der Regierungsrat des Kantons Zug,
 
-gestützt auf § 47 Abs. 1 Bst. d der Kantonsverfassung[^1], Art. 10 Abs. 1 des Bundesgesetzes über den Strassenverkehr vom 19. Dezember 1958[^2], Art. 82 ff. der Verordnung vom 27. Oktober 1976 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr[^3] sowie in Vollziehung von § 1a des Gesetzes über die Steuern im Strassenverkehr vom 30. Oktober 1986[^4] und der Verordnung über die Gebühren im Strassenverkehr vom 13. Dezember 2005[^5], \*
+gestützt auf § 47 Abs. 1 Bst. d der Verfassung des Kantons Zug (Kantonsverfassung, KV) vom 31. Januar 1894[^1], Art. 10 Abs. 1 des Bundesgesetzes über den Strassenverkehr vom 19. Dezember 1958[^2], Art. 82 ff. der Verordnung vom 27. Oktober 1976 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr[^3] sowie in Vollziehung von § 1a des Gesetzes über die Steuern im Strassenverkehr vom 30. Oktober 1986[^4] und der Verordnung über die Gebühren im Strassenverkehr vom 13. Dezember 2005[^5], \*
 
 beschliesst:
 
-###### § 1 Versteigerung von besonderen Kontrollschildnummern
-
-<sup>1</sup> Das Strassenverkehrsamt legt die besonderen Kontrollschildnummern fest, die über das Internet versteigert werden.
-
-<sup>2</sup> Das Strassenverkehrsamt teilt die Kontrollschildnummer der Person mit dem Höchstgebot zu.
-
-<sup>3</sup> Das Strassenverkehrsamt regelt die Rechte und Pflichten zwischen dem Strassenverkehrsamt und den an der Versteigerung teilnehmenden Personen in allgemeinen Geschäftsbedingungen.
+###### § 1 \* …
 
 ###### § 2 Abtretung von Kontrollschildnummern
 
@@ -71,6 +65,8 @@ GS 2017/078
 | 15.12.2020 | 19.12.2020 | Erlasstitel | geändert | GS 2020/092 |
 | 15.12.2020 | 19.12.2020 | Ingress | geändert | GS 2020/092 |
 | 15.12.2020 | 19.12.2020 | § 2 Abs. 3 | geändert | GS 2020/092 |
+| 04.07.2023 | 07.07.2023 | Ingress | geändert | GS 2023/037 |
+| 04.07.2023 | 07.07.2023 | § 1 | aufgehoben | GS 2023/037 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -79,6 +75,8 @@ GS 2017/078
 | Erlass | 12.12.2017 | 01.01.2018 | Erstfassung | GS 2017/078 |
 | Erlasstitel | 15.12.2020 | 19.12.2020 | geändert | GS 2020/092 |
 | Ingress | 15.12.2020 | 19.12.2020 | geändert | GS 2020/092 |
+| Ingress | 04.07.2023 | 07.07.2023 | geändert | GS 2023/037 |
+| § 1 | 04.07.2023 | 07.07.2023 | aufgehoben | GS 2023/037 |
 | § 2 Abs. 3 | 15.12.2020 | 19.12.2020 | geändert | GS 2020/092 |
 
 [^1]: BGS 111.1
