@@ -3,18 +3,17 @@ jurisdiction: "TI"
 number: "952.110"
 title: "Regolamento sul notariato"
 lang: "it"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/101737/it"
+version: "2023-07-07"
+source: "https://www.lexfind.ch/tolv/231037/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19795"
 format: "pdf"
 ---
 
 952.110
-
 Regolamento
 sul notariato
 (RN)
-(del 25 marzo 2015)
+del 25 marzo 2015 (stato 7 luglio 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge sul notariato del 26 novembre 2013 (LN),
@@ -43,16 +42,15 @@ continua organizzata o riconosciuta dall’Ordine dei notai, il quale emanerà i
 3L’Ordine dei notai trasmette alla fine di ogni anno alla Commissione per il notariato un elenco
 contenente le attività di formazione professionale continua da esso organizzate o riconosciute in
 base al capoverso 2, corredato dalla lista dei nominativi dei notai che vi hanno preso parte.
-4In caso di non ottemperanza all’obbligo di formazione professionale continua, la Commissione
-per il notariato segnalerà il notaio alla Commissione di disciplina notarile, la quale aprirà un
+4In caso di non ottemperanza all’obbligo di formazione professionale continua, la Commissione per
+il notariato segnalerà il notaio alla Commissione di disciplina notarile, la quale aprirà un
 procedimento secondo le modalità previste negli articoli 95 e seguenti LN.
 TITOLO II
 Pratica notarile
 Condizioni di ammissione
 Art. 3
 Per essere ammesso alla pratica notarile è necessario:
-a) essere cittadino svizzero stabilmente domiciliato nel Cantone e avere l’esercizio dei diritti
-civili;
+a) essere cittadino svizzero stabilmente domiciliato nel Cantone e avere l’esercizio dei diritti civili;
 b) non essere stato condannato o non avere in corso procedimenti penali per reati intenzionali
 contrari alla dignità della professione;
 c) aver tenuto una condotta irreprensibile nei tre anni precedenti la domanda;
@@ -64,34 +62,33 @@ Istanza di ammissione
 1L’istanza con i relativi documenti giustificativi è presentata dal praticante alla
 Art. 4
 Commissione per il notariato ed è controfirmata dal notaio.
+2La Commissione per il notariato, verificato l’adempimento di tutte le condizioni, ammette l’istante
+alla pratica notarile. Il periodo di pratica inizia a decorrere dalla data del decreto di ammissione.
+Durata
 1
 
 952.110
-2La Commissione per il notariato, verificato l’adempimento di tutte le condizioni, ammette l’istante
-
-alla pratica notarile. Il periodo di pratica inizia a decorrere dalla data del decreto di ammissione.
-Durata
 Art. 5
 La pratica notarile è eseguita:
 a) per un periodo di un anno presso un notaio iscritto nel registro dei notai del Cantone Ticino;
 essa può essere assolta contemporaneamente alla pratica legale;
 b) per un periodo di un mese presso un Ufficio del registro fondiario e per un altro periodo di un
-mese presso l’Ufficio del registro di commercio, dopo il conseguimento del certificato di
-capacità di avvocato.
+mese presso l’Ufficio del registro di commercio, dopo il conseguimento del certificato di capacità
+di avvocato.
 Esercizio della pratica
-1La pratica notarile si svolge sotto la sorveglianza e la responsabilità del notaio. Il
+1La pratica notarile si svolge sotto la sorveglianza e la responsabilità del notaio. Il notaio
 Art. 6
-notaio che si assume l’impegno di formazione di un praticante deve istruirlo, assisterlo e dargli
-occasione di esercitarsi adeguatamente nelle mansioni notarili.
-2Presso l’Ufficio del registro fondiario e l’Ufficio del registro di commercio l’alunno coadiuva a
-tempo pieno l’ufficiale e il capoufficio in tutte le loro mansioni. Il Consiglio di Stato stabilisce la
+che si assume l’impegno di formazione di un praticante deve istruirlo, assisterlo e dargli occasione
+di esercitarsi adeguatamente nelle mansioni notarili.
+2Presso l’Ufficio del registro fondiario e l’Ufficio del registro di commercio l’alunno coadiuva a tempo
+pieno l’ufficiale e il capoufficio in tutte le loro mansioni. Il Consiglio di Stato stabilisce la
 rimunerazione per tale pratica.
 3Il notaio, l’ufficiale del registro fondiario e il capoufficio del registro di commercio notificano alla
 Commissione per il notariato ogni sospensione o interruzione della pratica.
-4Alla fine del periodo di pratica, il praticante presenta alla Commissione per il notariato un
-attestato, dal quale risulta presso quale notaio ha svolto la pratica notarile e con quale esito e
-profitto. Presenta un analogo certificato emesso dall’ufficiale del registro fondiario e dal capoufficio
-del registro di commercio.
+4Alla fine del periodo di pratica, il praticante presenta alla Commissione per il notariato un attestato,
+dal quale risulta presso quale notaio ha svolto la pratica notarile e con quale esito e profitto. Presenta
+un analogo certificato emesso dall’ufficiale del registro fondiario e dal capoufficio del registro di
+commercio.
 TITOLO III
 Esame di abilitazione
 Condizioni di ammissione all’esame
@@ -110,30 +107,30 @@ Esame
 1L’esame consiste in una prova scritta e in una prova orale. Il candidato che supera la
 Art. 9
 prova scritta è ammesso a quella orale, che ha luogo in seduta pubblica davanti alla Commissione
-esaminatrice, scelta dalla Commissione per il notariato secondo i disposti dell’articolo 18
-capoverso 3 LN.
+esaminatrice, scelta dalla Commissione per il notariato secondo i disposti dell’articolo 18 capoverso
+3 LN.
 2Le prove vertono sulle materie, nonché sulle leggi e i regolamenti federali e cantonali inerenti
 all’attività notarile.
 Esito dell’esame
-1Il candidato che non supera la prova scritta od orale, viene informato dalla
+1Il candidato che non supera la prova scritta od orale, viene informato dalla Commissione
 Art. 10
-Commissione per il notariato, che ne fa iscrizione a verbale.
+per il notariato, che ne fa iscrizione a verbale.
 2Ciascuna prova può essere ripetuta al massimo due volte.
 3Al candidato che supera l’esame, la Commissione per il notariato rilascia il certificato di capacità,
 facendone menzione a protocollo.
 TITOLO IV
 Tabellionato notarile
 Forma del tabellionato
-2
-
-952.110
 1Il tabellionato è un sigillo di metallo, con cui il notaio contrassegna e autentica gli atti.
 Art. 11
 2Deve rappresentare unicamente lo stemma del Cantone, raffigurato in ossequio al decreto
-esecutivo concernente i colori e sigillo del Cantone del 18 aprile 1996, e indicare il nome, il
-cognome e la qualifica di notaio. È possibile menzionare anche la qualifica di avvocato. Ulteriori
-scritte, segni o simboli sono vietati.
+esecutivo concernente i colori e sigillo del Cantone del 18 aprile 1996, e indicare il nome, il cognome
+e la qualifica di notaio. È possibile menzionare anche la qualifica di avvocato. Ulteriori scritte, segni
+o simboli sono vietati.
 3Il tabellionato può avere una larghezza o un diametro da due a quattro centimetri.
+2
+
+952.110
 4Il suo segno deve essere impresso nell’apposito protocollo della Commissione per il notariato.
 
 Conservazione e sostituzione del tabellionato
@@ -149,12 +146,11 @@ per il notariato, che lo annulla.
 5La Commissione per il notariato, su istanza, permette al notaio che esercita in più studi di tenere
 un secondo esemplare del tabellionato, identico al primo. Anche il segno del secondo esemplare
 deve essere impresso nell’apposito protocollo.
-Consegna del tabellionato per fine dell’attività
-e per decesso
+Consegna del tabellionato per fine dell’attività e per decesso
 1In caso di fine dell’esercizio del notariato, il notaio deve consegnare il tabellionato (e
 Art. 13
-l’eventuale secondo esemplare autorizzato) alla Commissione per il notariato, che lo custodisce
-per il caso in cui il notaio dovesse riprendere l’attività notarile.
+l’eventuale secondo esemplare autorizzato) alla Commissione per il notariato, che lo custodisce per
+il caso in cui il notaio dovesse riprendere l’attività notarile.
 2Il tabellionato di un notaio defunto deve essere trasmesso dagli eredi alla Commissione per il
 notariato, entro quindici giorni dal decesso. La Commissione per il notariato lo annulla.
 TITOLO V
@@ -172,39 +168,37 @@ della supplenza, che il notaio supplito consegni il proprio tabellionato.
 Compiti del notaio supplente
 1Il notaio supplente ha i seguenti compiti:
 Art. 15
-a) portare a termine le operazioni pendenti e le iscrizioni nei pubblici registri degli istromenti
-rogati dal notaio supplito;
+a) portare a termine le operazioni pendenti e le iscrizioni nei pubblici registri degli istromenti rogati
+dal notaio supplito;
 b) insinuare all’archivio notarile gli istromenti rogati dal notaio supplito;
 c) tenere a giorno le rubriche notarili del notaio supplito;
-d) monitorare gli atti di morte e le disposizioni di ultima volontà depositate presso il notaio
-supplito e, se del caso, procedere alla loro pubblicazione;
-e) assicurare la conservazione e gestione di titoli, documenti e valori in custodia al notaio
-supplito;
+d) monitorare gli atti di morte e le disposizioni di ultima volontà depositate presso il notaio supplito
+e, se del caso, procedere alla loro pubblicazione;
+e) assicurare la conservazione e gestione di titoli, documenti e valori in custodia al notaio supplito;
 f) allestire e consegnare le copie autentiche dei pubblici istromenti;
 g) in generale dare corso a tutte le incombenze necessarie.
 2Nell’espletamento di tali compiti, il notaio supplente deve indicare sugli atti pubblici, sulle istanze,
-nella corrispondenza, sulle copie autentiche e in ogni altro suo atto, che agisce in veste di
-supplente. Deve pertanto apporre la seguente precisazione: «in qualità di supplente del notaio
-[XY]».
+nella corrispondenza, sulle copie autentiche e in ogni altro suo atto, che agisce in veste di supplente.
+Deve pertanto apporre la seguente precisazione: «in qualità di supplente del notaio [XY]».
 Procedura di inizio e fine della supplenza
-3
-
-952.110
 1Al momento del conferimento del mandato, il notaio supplito provvede ad allestire un
 Art. 16
 protocollo con una descrizione sommaria delle pendenze da espletare. Copia del protocollo viene
-trasmessa alla Commissione per il notariato e al notaio supplente. In caso di impedimento del
-notaio supplito, il protocollo viene allestito dal notaio supplente, che ne trasmette copia alla
-Commissione per il notariato e al notaio supplito.
+trasmessa alla Commissione per il notariato e al notaio supplente. In caso di impedimento del notaio
+supplito, il protocollo viene allestito dal notaio supplente, che ne trasmette copia alla Commissione
+per il notariato e al notaio supplito.
 2Alla fine della supplenza il notaio supplente provvede ad allestire un protocollo finale, indicando in
 modo sommario ma esaustivo, tutte le operazioni svolte in vece del notaio supplito. Copia del
 protocollo finale viene trasmessa al notaio supplito e alla Commissione per il notariato.
+
+3
+
+952.110
 3La Commissione per il notariato esamina il protocollo finale e se constata che il notaio supplente
-ha assolto il suo mandato secondo i termini di legge, procede a sollevarlo dall’incarico. La
-decisione viene pubblicata sul Foglio ufficiale.
-4La Commissione per il notariato può rinunciare a chiedere un protocollo di inizio e di fine
-supplenza così come alle pubblicazioni delle decisoni sul Foglio ufficiale nel caso di supplenza di
-breve durata.
+ha assolto il suo mandato secondo i termini di legge, procede a sollevarlo dall’incarico. La decisione
+viene pubblicata sul Foglio ufficiale.
+4La Commissione per il notariato può rinunciare a chiedere un protocollo di inizio e di fine supplenza
+così come alle pubblicazioni delle decisoni sul Foglio ufficiale nel caso di supplenza di breve durata.
 
 Responsabilità del notaio supplente
 1Il notaio supplente, nell’esercizio della sua funzione di supplenza, è responsabile ai
@@ -215,10 +209,10 @@ anche l’attività di supplenza.
 TITOLO VI
 Assicurazione per la responsabilità civile
 Forma della copertura
-1La copertura per la responsabilità civile professionale, il cui importo minimo deve
+1La copertura per la responsabilità civile professionale, il cui importo minimo deve essere
 Art. 18
-essere di un milione di franchi, deve essere prestata mediante un’assicurazione di responsabilità
-civile stipulata con un istituto autorizzato a esercitare in Svizzera.
+di un milione di franchi, deve essere prestata mediante un’assicurazione di responsabilità civile
+stipulata con un istituto autorizzato a esercitare in Svizzera.
 2La copertura assicurativa deve estendersi anche all’attività dei collaboratori del notaio.
 Prova della copertura
 1Chi chiede l’iscrizione nel registro dei notai, deve produrre alla Commissione per il
@@ -226,17 +220,17 @@ Art. 19
 notariato una dichiarazione dell’istituto attestante l’esistenza della copertura assicurativa,
 l’ammontare e la sua estensione.
 2L’istituto che fornisce la copertura e il notaio sono tenuti a comunicare immediatamente alla
-Commissione per il notariato la cessazione del contratto o la sospensione, anche temporanea,
-della copertura.
+Commissione per il notariato la cessazione del contratto o la sospensione, anche temporanea, della
+copertura.
 TITOLO VII
 Cauzione notarile
 Forme della cauzione
 1La cauzione notarile a copertura delle imposte di bollo può essere prestata nelle forme
 Art. 20
 seguenti:
-a) mediante la costituzione in pegno, anche da parte di terzi, di cartelle ipotecarie o di ipoteche
-al portatore gravanti fondi in Svizzera, previo deposito delle stesse presso una banca
-autorizzata a esercitare in Svizzera;
+a) mediante la costituzione in pegno, anche da parte di terzi, di cartelle ipotecarie o di ipoteche al
+portatore gravanti fondi in Svizzera, previo deposito delle stesse presso una banca autorizzata
+a esercitare in Svizzera;
 b) mediante un atto di fideiussione solidale o altra garanzia fornita da una banca autorizzata a
 esercitare in Svizzera;
 c) mediante la costituzione in pegno, anche da parte di terzi, di polizze assicurative vita emesse
@@ -249,20 +243,21 @@ cartelle ipotecarie, di ipoteche al portatore o di polizze assicurative vita, la
 notariato può chiedere in ogni tempo che il notaio provi la reale consistenza di tali garanzie.
 3L’istituto deve assumersi l’obbligo di notificare alla Commissione per il notariato la mora nel
 pagamento dei premi entro quindici giorni dalla scadenza e ogni altro caso che comporti
-4
-
-952.110
 l’interruzione o la fine della copertura assicurativa. La disdetta del contratto avrà effetto solo dopo
 un mese dalla suddetta notifica. La Commissione per il notariato adotta per tempo i provvedimenti
 del caso contro il notaio.
 4L’assicurazione di responsabilità civile e la cauzione notarile sono prestate separatamente e in
 modo indipendente l’una dall’altra.
 Esercizio dei diritti sulla cauzione
-1Le pretese sulla cauzione prestata dal notaio possono essere fatte valere solo dopo
+1Le pretese sulla cauzione prestata dal notaio possono essere fatte valere solo dopo che
 Art. 21
-che una diffida a pagare entro un termine perentorio di 30 giorni è rimasta senza effetto.
+una diffida a pagare entro un termine perentorio di 30 giorni è rimasta senza effetto.
 2I crediti garantiti dalla cauzione notarile, se contestati, devono essere accertati in forma definitiva
 dall’autorità giudiziaria.
+4
+
+952.110
+
 Procedura di svincolo
 Art. 22
 In caso di morte del notaio o nel caso in cui abbia smesso l’esercizio del notariato, la
@@ -281,59 +276,53 @@ Art. 24
 2Le firme delle parti, del notaio, di eventuali testimoni o degli interpreti devono essere apposte a
 margine dei fogli, escluso l’ultimo; in calce all’ultima pagina dell’istromento le firme vanno apposte
 alla fine del testo.
-3Se l’istromento occupa più fogli, ogni singolo foglio dell’istromento e degli eventuali inserti è
-firmato dalle parti e dal notaio, nonché dagli eventuali testimoni e interprete. Se il foglio è stampato
-e/o scritto anche a retro, le firme devono essere apposte anche a retro.
+3Se l’istromento occupa più fogli, ogni singolo foglio dell’istromento e degli eventuali inserti è firmato
+dalle parti e dal notaio, nonché dagli eventuali testimoni e interprete. Se il foglio è stampato e/o
+scritto anche a retro, le firme devono essere apposte anche a retro.
 4Le firme devono essere apposte sull’originale degli atti mediante l’uso di una penna indelebile blu
 o nera. Allo stesso modo gli atti a mano devono essere scritti con penna indelebile blu o nera.
 5Le righe o le parti di riga non utilizzate devono essere interlineate.
 6Le date, le quantità e le somme, se esprimono elementi essenziali del negozio giuridico, vanno
 scritte in numeri e, fra parentesi, lettere. In caso di successiva ripetizione è sufficiente riportare i
 numeri. Quando gli atti comprendono elenchi di oggetti, di valori o conteggi, come pure quando
-trattasi di inventari, certificati catastali, monti o lotti divisionali ecc., basterà ripetere in lettere le
-cifre dei totali, o le somme a piè di colonna.
+trattasi di inventari, certificati catastali, monti o lotti divisionali ecc., basterà ripetere in lettere le cifre
+dei totali, o le somme a piè di colonna.
 7La carta notarile può essere scritta solo sulla facciata che porta l’intestazione notarile. Il testo non
-può precedere l’inizio, né oltrepassare il margine. Su ogni foglio devono essere indicati il numero
-di rubrica dell’istromento e il numero progressivo del foglio.
+può precedere l’inizio, né oltrepassare il margine. Su ogni foglio devono essere indicati il numero di
+rubrica dell’istromento e il numero progressivo del foglio.
 Carta notarile
 1La carta notarile è rilasciata dallo Stato.
 Art. 25
 2La carta notarile può essere utilizzata solo per l’allestimento di pubblici istromenti; ogni altro uso,
 in particolare l’allestimento di brevetti, inventari notarili o protesti, è vietato.
-Variazioni e aggiunte durante la stesura
-dell’istromento
+Variazioni e aggiunte durante la stesura dell’istromento
 1Negli originali degli istromenti è vietato apportare variazioni mediante cancellature e
 Art. 26
 abrasioni o sovrapposizioni e interposizioni di lettere o parole.
-2Se occorre apportare stralci, variazioni o aggiunte, il relativo testo deve essere interlineato, in
-modo che possa essere letto anche dopo, facendone analoga annotazione più avanti nel testo.
+2Se occorre apportare stralci, variazioni o aggiunte, il relativo testo deve essere interlineato, in modo
+che possa essere letto anche dopo, facendone analoga annotazione più avanti nel testo.
 3Il notaio appone nel testo dell’istromento, dove lo stralcio, la variazione o l’aggiunta sono previsti,
 un segno o un numero a sua scelta; ripete tale segno o numero più avanti nel testo e scrive, per
 esteso, il testo sostitutivo. Occorrendo più di uno stralcio, variazione o aggiunta il notaio deve
 osservare che ciascun segno o numero sia diverso. Valgono inoltre le seguenti prescrizioni:
-5
-
-952.110
-a)
-b)
-c)
-d)
-
-le parole da stralciare possono essere inquadrate o barrate;
-lo stralcio, la variazione o l’aggiunta sono menzionati o inseriti nel testo, accompagnati da una
+a) le parole da stralciare possono essere inquadrate o barrate;
+b) lo stralcio, la variazione o l’aggiunta sono menzionati o inseriti nel testo, accompagnati da una
 dichiarazione di approvazione («si approva lo stralcio-variazione-aggiunta […]»);
-il segno o numero, che indica il luogo ove lo stralcio, la variazione o l’aggiunta sono intesi e
-che viene ripreso più avanti ove le modificazioni sono approvate, può essere apposto a
-stampa, a mano o con un timbro;
-nel margine del foglio non possono essere apportate variazioni o aggiunte.
-
+c) il segno o numero, che indica il luogo ove lo stralcio, la variazione o l’aggiunta sono intesi e che
+viene ripreso più avanti ove le modificazioni sono approvate, può essere apposto a stampa, a
+mano o con un timbro;
+d) nel margine del foglio non possono essere apportate variazioni o aggiunte.
 Variazioni e aggiunte dopo la firma
 1Variazioni nel testo dopo la firma delle parti e degli eventuali testimoni e interprete,
 Art. 27
-possono essere apposte mediante postille nuovamente firmate dai comparenti, a condizione che
-gli stessi possano essere riconvocati tutti contemporaneamente, che il notaio possa farsi
-riconsegnare tutte le copie autentiche dell’istromento nel frattempo eventualmente rilasciate e che
-non sia ancora trascorso il termine per l’insinuazione della copia all’archivio notarile.
+possono essere apposte mediante postille nuovamente firmate dai comparenti, a condizione che gli
+stessi possano essere riconvocati tutti contemporaneamente, che il notaio possa farsi riconsegnare
+
+5
+
+952.110
+tutte le copie autentiche dell’istromento nel frattempo eventualmente rilasciate e che non sia ancora
+trascorso il termine per l’insinuazione della copia all’archivio notarile.
 2Le postille devono portare la nuova data e l’indicazione della ricomparsa contemporanea di tutti i
 comparenti.
 3Nella finca «osservazioni speciali» della rubrica dovrà essere menzionata la postilla.
@@ -346,8 +335,8 @@ Conservazione degli originali degli istromenti
 Art. 29
 con i relativi inserti.
 2I notai non possono spossessarsi degli originali degli istromenti pubblicati, né essere obbligati a
-presentarli o a depositarli presso terzi, eccettuati i casi previsti dalla legge o oggetto di una
-decisione definitiva emanata dalla competente autorità giudiziaria.
+presentarli o a depositarli presso terzi, eccettuati i casi previsti dalla legge o oggetto di una decisione
+definitiva emanata dalla competente autorità giudiziaria.
 Conservazione e rilegatura degli istromenti originali
 1Gli originali degli istromenti con i loro inserti devono essere rilegati e conservati
 Art. 30
@@ -361,47 +350,44 @@ menzionando gli inserti. Essi ricevono un numero progressivo in ordine cronologi
 Capitolo secondo
 Copie di prima e ulteriore edizione
 Forma delle copie autentiche degli istromenti
-1Il notaio può rilasciare copie di un pubblico istromento unicamente nelle seguenti
+1Il notaio può rilasciare copie di un pubblico istromento unicamente nelle seguenti forme:
 Art. 32
-forme:
 a) copia autentica mediante riproduzione in fotocopia;
 b) copia autentica mediante trascrizione.
 2Tutti i fogli di una copia autentica devono essere estratti secondo un sistema uniforme; è proibito
 l’impiego contemporaneo di differenti modalità di riproduzione.
 3È proibito rilasciare copie di istromenti non autenticate.
-Copia autentica eseguita mediante
-riproduzione in fotocopia
-1La copia autentica di un istromento può essere estratta mediante fotocopiatura
+Copia autentica eseguita mediante riproduzione in fotocopia
+1La copia autentica di un istromento può essere estratta mediante fotocopiatura integrale
 Art. 33
-integrale dell’originale, compresi gli eventuali inserti.
+dell’originale, compresi gli eventuali inserti.
 2Per le fotocopie deve essere impiegata solo carta di formato A4, con un peso minimo di 80 g/mq,
 e apparecchi che garantiscono una riproduzione ineccepibile e duratura. La carta per fotocopie
 deve, inoltre, permettere l’aggiunta di testo con una penna indelebile e/o l’impressione di timbri.
-3La carta per fotocopie può essere impressa solo su un lato. Possono far eccezione solo le
-fotocopie degli inserti, se l’originale è stato allestito fronte/retro.
-6
-
-952.110
-
+3La carta per fotocopie può essere impressa solo su un lato. Possono far eccezione solo le fotocopie
+degli inserti, se l’originale è stato allestito fronte/retro.
 Copia autentica eseguita mediante trascrizione
-1La copia autentica di un istromento può essere estratta anche mediante trascrizione
+1La copia autentica di un istromento può essere estratta anche mediante trascrizione del
 Art. 34
-del testo dell’istromento, su carta notarile. Gli eventuali inserti possono essere ricopiati in aggiunta
-al testo dell’istromento.
+testo dell’istromento, su carta notarile. Gli eventuali inserti possono essere ricopiati in aggiunta al
+testo dell’istromento.
 2Le omissioni e gli errori nella copia autentica trascritta a mano possono essere corretti con una o
 più postille apposte nel margine del foglio o alla fine della trascrizione, purché approvate dal notaio
 con la sua firma e con il segno del tabellionato.
 Copia autentica parziale degli istromenti
 1È autorizzata la copia autentica parziale di un istromento.
 Art. 35
-2Per l’estrazione di una copia autentica parziale mediante fotocopiatura, il notaio fotocopia
-l’originale coprendo le parti che non devono essere copiate. Su questi spazi appone la dicitura
-«omissis».
+2Per l’estrazione di una copia autentica parziale mediante fotocopiatura, il notaio fotocopia l’originale
+coprendo le parti che non devono essere copiate. Su questi spazi appone la dicitura «omissis».
 3Per l’estrazione di una copia autentica mediante trascrizione, il notaio tralascia le parti che non
 devono essere copiate, apponendo al loro posto la dicitura “omissis”.
+6
+
+952.110
 4Nella dichiarazione di conformità della copia, indipendentemente dalla tipologia scelta, il notaio
 deve indicare, in aggiunta alle dichiarazioni di cui all’articolo 36, che si tratta di una copia autentica
 parziale.
+
 Copie autentiche di pubblici istromenti
 1Le copie autentiche dei pubblici istromenti e le copie separate degli inserti devono
 Art. 36
@@ -411,8 +397,8 @@ e termina con l’indicazione del nome, cognome, residenza e qualifica del notai
 e il segno del tabellionato.
 2La dichiarazione deve fare menzione dell’edizione nel solo caso di copie di istromenti di
 obbligazioni ipotecarie al portatore secondo l’articolo 55 capoverso 4 LN.
-3La dichiarazione di conformità può essere apposta a stampa, a mano o con un timbro
-riproducente le parti invariabili del testo.
+3La dichiarazione di conformità può essere apposta a stampa, a mano o con un timbro riproducente
+le parti invariabili del testo.
 4Ogni foglio della copia autentica deve portare un numero progressivo, il riferimento al numero di
 rubrica, la firma o la sigla del notaio apposta a mano e il segno del tabellionato. Lo stesso vale per
 ogni foglio di copie separate d’inserti, con l’avvertenza che deve, inoltre, essere indicata la
@@ -424,9 +410,9 @@ dell’istromento (art. 34) oppure fotocopiati (art. 33). In questo secondo caso
 portare un’identificazione univoca e la menzione del numero di rubrica dell’istromento al quale
 l’inserto appartiene.
 2La dichiarazione di conformità dell’inserto estratto separatamente dall’istromento al quale
-appartiene, così come l’autenticazione della copia dell’istromento devono essere effettuate
-secondo quanto previsto all’articolo 36. La dichiarazione di conformità non porta numero e non va
-iscritta nella rubrica dei brevetti notarili.
+appartiene, così come l’autenticazione della copia dell’istromento devono essere effettuate secondo
+quanto previsto all’articolo 36. La dichiarazione di conformità non porta numero e non va iscritta
+nella rubrica dei brevetti notarili.
 Copia per l’archivio notarile
 1Sul retro dell’ultimo foglio della copia autentica destinata all’archivio notarile, oltre a
 Art. 38
@@ -438,15 +424,11 @@ Inserti in lingua straniera e loro traduzione
 1Gli inserti scritti in lingua straniera sono riprodotti nella copia autentica nel loro testo
 Art. 39
 originale.
-2È facoltà degli Uffici dei registri, dell’Ufficio del registro di commercio e delle parti di richiedere
-una traduzione in italiano, dichiarata conforme all’originale dal notaio se tale lingua gli è nota o, se
-non conosce la lingua straniera, mediante l’intervento di un traduttore.
+2È facoltà degli Uffici dei registri, dell’Ufficio del registro di commercio e delle parti di richiedere una
+traduzione in italiano, dichiarata conforme all’originale dal notaio se tale lingua gli è nota o, se non
+conosce la lingua straniera, mediante l’intervento di un traduttore.
 3Il notaio può prendere atto della dichiarazione del traduttore nel testo dell’istromento.
-Esame della qualità della copia da parte
-7
-
-952.110
-dei pubblici registri
+Esame della qualità della copia da parte dei pubblici registri
 Art. 40
 Gli Uffici dei registri e l’Ufficio del registro di commercio devono rifiutare fotocopie non
 sufficientemente nitide, ordinate o che non offrono sufficienti garanzie di conservazione nel tempo,
@@ -458,19 +440,31 @@ Brevetti
 Art. 41
 trattandosi di attestazioni o dichiarazioni a sé stanti, su carta bianca resistente, in foglio semplice o
 doppio.
-2I brevetti possono essere stampati o scritti a mano o apposti con un timbro, nei casi
-espressamente previsti dalla LN.
+2I brevetti possono essere stampati o scritti a mano o apposti con un timbro, nei casi espressamente
+previsti dalla LN.
 3Il testo invariabile apposto con un timbro può essere completato a stampa o mano. Le scritture a
 stampa e a mano possono essere combinate nello stesso brevetto.
-4Se il brevetto occupa più fogli, ogni foglio porta un numero progressivo, con il riferimento al
-numero di rubrica, la firma o sigla del notaio e l’impressione del tabellionato. Il brevetto termina
-con il tabellionato come pure con nome, cognome, residenza e qualifica del notaio, apposti a
-mano.
+
+7
+
+952.110
+4Se il brevetto occupa più fogli, ogni foglio porta un numero progressivo, con il riferimento al numero
+
+di rubrica, la firma o sigla del notaio e l’impressione del tabellionato. Il brevetto termina con il
+tabellionato come pure con nome, cognome, residenza e qualifica del notaio, apposti a mano.
 5Gli spazi vuoti nel testo devono essere interlineati.
 6Per l’estrazione di copie autentiche di brevetti si applicano per analogia le norme concernenti i
 pubblici istromenti.
 7Le prescrizioni per la scrittura concernenti i pubblici istromenti valgono anche per i brevetti e per
 ogni possibile firma o annotazione su di un atto notarile.
+Capitolo terzobis
+Delle disposizioni a causa di morte1
+Pubblicazione dei testamenti: avviso agli eredi e notifica agli interessati
+Art. 41a2 1Salvo disposizione diversa del pretore, il notaio che ha ricevuto o è depositario di un
+testamento pubblico od olografo dà avviso a tutti gli eredi conosciuti dell’udienza di pubblicazione
+del testamento davanti al pretore (art. 557 cpv. 2 CC).
+2Egli è autorizzato a ricevere dalle autorità preposte la documentazione necessaria a identificare gli
+eredi in vista della pubblicazione del testamento e della relativa notifica agli interessati (art. 558 CC).
 Capitolo quarto
 Rubriche notarili
 Rubriche degli istromenti e dei brevetti
@@ -487,75 +481,77 @@ Ogni pagina contiene colonne, destinate a ricevere:
 6. Il nome e cognome dei testimoni.
 7. L’elenco degli inserti.
 8. Le osservazioni speciali.
-b) quella dei brevetti notarili con l’indicazione della data, della natura dell’atto, dei nomi delle
-parti o dei firmatari e della persona che ha ritirato l’originale del brevetto notarile.
+b) quella dei brevetti notarili con l’indicazione della data, della natura dell’atto, dei nomi delle parti
+o dei firmatari e della persona che ha ritirato l’originale del brevetto notarile.
 2Tutte le iscrizioni devono portare un numero progressivo, che va riportato nell’originale dell’atto.
 3Il notaio che non tiene costantemente aggiornate le proprie rubriche è passibile di procedimento
 disciplinare.
 Tenuta delle rubriche
 1Le iscrizioni nelle rubriche vanno eseguite in forma leggibile.
 Art. 43
-2Ogni caso di errore che non sia d’ortografia deve essere notificato alla Commissione per il
-notariato che provvede alla sanatoria.
+2Ogni caso di errore che non sia d’ortografia deve essere notificato alla Commissione per il notariato
+che provvede alla sanatoria.
 3Le rubriche sono firmate dal notaio e contrassegnate con il tabellionato, apposto in calce a ogni
 pagina completata.
-4I notai non possono spossessarsi delle rubriche ma solo rilasciarne fotocopia su decisione
-definitiva della competente autorità.
+4I notai non possono spossessarsi delle rubriche ma solo rilasciarne fotocopia su decisione definitiva
+della competente autorità.
 Omissione di iscrizione nelle rubriche
-
-8
-
-952.110
 Art. 44
 Il notaio che omette le iscrizioni nelle rubriche, o non le iscrive in ordine cronologico, o
 con data non corrispondente alla realtà, è passibile di procedimento disciplinare.
 TITOLO IX
 Archivio notarile
 Numero d’archivio delle copie tardive
+1
+2
+
+8
+
+Capitolo introdotto dal R 5.7.2023; in vigore dal 7.7.2023 - BU 2023, 263.
+Art. introdotto dal R 5.7.2023; in vigore dal 7.7.2023 - BU 2023, 263.
+
+952.110
 Art. 45
 L’archivista non può sospendere l’iscrizione nei registri delle copie posteriori di data ad
 altre che non furono insinuate: quando sono prodotte quelle tardive, fatta menzione del ritardo
 avveratosi, dà loro il numero di archivio progressivo secondo la data dell’insinuazione.
-Insinuazione di copie di istromenti di notaio defunto
-o che ha cessato l’esercizio
+Insinuazione di copie di istromenti di notaio defunto o che ha cessato l’esercizio
 Art. 46
 I notai depositari di pubblici istromenti di notai defunti o che hanno cessato l’esercizio
 devono insinuare le copie degli istromenti e adempiere gli obblighi che incombevano ai predetti
 notai.
 Ricevuta d’archivio e supplemento di bollo
 Art. 47
-L’archivista rilascia al notaio una ricevuta degli istromenti insinuati, preleva i
-supplementi di bollo e segnala alla Commissione di disciplina notarile i casi di ritardata
-insinuazione.
+L’archivista rilascia al notaio una ricevuta degli istromenti insinuati, preleva i supplementi
+di bollo e segnala alla Commissione di disciplina notarile i casi di ritardata insinuazione.
 Archivio di Stato
-1La Commissione per il notariato autorizza il deposito, totale o parziale, presso
+1La Commissione per il notariato autorizza il deposito, totale o parziale, presso l’Archivio
 Art. 48
-l’Archivio di Stato degli originali dei pubblici istromenti e delle rubriche dei notai defunti o che
-hanno smesso l’esercizio del notariato, per i quali non si trova un depositario o qualora questi
-intendesse spossessarsene.
+di Stato degli originali dei pubblici istromenti e delle rubriche dei notai defunti o che hanno smesso
+l’esercizio del notariato, per i quali non si trova un depositario o qualora questi intendesse
+spossessarsene.
 2Prima di riceverli in deposito, l’Archivio di Stato deve allestire, in contraddittorio con il deponente,
-un inventario di consegna che constati lo stato dei pubblici istromenti o un’eventuale loro
-mancanza. Questo verbale va conservato con le rubriche degli istromenti pubblicati.
+un inventario di consegna che constati lo stato dei pubblici istromenti o un’eventuale loro mancanza.
+Questo verbale va conservato con le rubriche degli istromenti pubblicati.
 3Non è tuttavia ammesso il deposito presso l’Archivio di Stato di disposizioni di ultima volontà e di
 contratti successori. Il notaio che smette l’esercizio del notariato, il notaio depositario o gli eredi del
 notaio defunto devono pertanto designare un depositario per le disposizioni di ultima volontà e per
-i contratti successori, affinché ne venga assicurata la custodia e la pubblicazione. La
-Commissione per il notariato procede direttamente a effettuare la designazione di un depositario,
-qualora la stessa non venga fatta dagli interessati nonostante una diffida a procedervi entro
-quindici giorni.
+i contratti successori, affinché ne venga assicurata la custodia e la pubblicazione. La Commissione
+per il notariato procede direttamente a effettuare la designazione di un depositario, qualora la stessa
+non venga fatta dagli interessati nonostante una diffida a procedervi entro quindici giorni.
 TITOLO X
 Disposizioni varie
 Indennità
 Art. 49
 Ai membri della Commissione per il notariato, della Commissione esaminatrice, della
-Commissione di disciplina notarile e agli ispettori notarili esterni all’amministrazione cantonale
-sono corrisposte le indennità in conformità all’articolo 3 della legge sugli onorari dei magistrati del
-14 maggio 1973.
+Commissione di disciplina notarile e agli ispettori notarili esterni all’amministrazione cantonale sono
+corrisposte le indennità in conformità all’articolo 3 della legge sugli onorari dei magistrati del 14
+maggio 1973.
 Tasse
 Art. 50
 Le tasse per le decisioni della Commissione per il notariato e della Commissione di
-disciplina notarile (art. 109 LN) nonché le tasse per l’attività degli ispettori notarili (art. 94 cpv. 4
-LN) devono essere fissate, di regola, in ossequio del principio della copertura dei costi.
+disciplina notarile (art. 109 LN) nonché le tasse per l’attività degli ispettori notarili (art. 94 cpv. 4 LN)
+devono essere fissate, di regola, in ossequio del principio della copertura dei costi.
 TITOLO XI
 Disposizioni finali
 Abrogazione
@@ -564,13 +560,9 @@ Art. 51
 Il regolamento d’applicazione della legge sul notariato del 22 maggio 1985 è abrogato.
 
 Entrata in vigore
-9
-
-952.110
 Art. 52
-Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-esecutivi ed entra in vigore il 1° luglio 2015.
-
+Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
+ed entra in vigore il 1° luglio 2015.
 Pubblicato nel BU 2015, 174.
 
-10
+9
