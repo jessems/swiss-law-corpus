@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "711.31"
 title: "Kantonaler Richtplan, Richtplantext"
 lang: "de"
-version: "2023-02-03"
-source: "https://www.lexfind.ch/tolv/234802/de"
+version: "2023-07-07"
+source: "https://www.lexfind.ch/tolv/247557/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21522"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ BGS 711.31
 
 Kantonaler Richtplan
 Richtplantext
-Kantonsratsbeschlüsse bis: 29. Juni 2023
-Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 26. Januar 2023
+Kantonsratsbeschlüsse bis: 4. Juli 2024
+Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 29. Juni 2023
 
 Amt für Raum und Verkehr
 
@@ -24,14 +24,14 @@ Baudirektion des Kantons Zug
 Amt für Raum und Verkehr
 Aabachstrasse 5
 6300 Zug
-T 041 728 54 80
+T +41 41 594 54 80
 info.arv@zg.ch
 
 Stand der Nachführung:
-Kantonsratsbeschlüsse bis: 29. Juni 2023
-Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 26. Januar 2023
+Kantonsratsbeschlüsse bis: 4. Juli 2024
+Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 29. Juni 2023
 
-Erstellt am 19. Dezember 2023
+Erstellt am 21. Oktober 2024
 
 Vorwort
 Im Januar 2004 beschloss der Zuger Kantonsrat den kantonalen Richtplan (Kantonsratsbeschluss
@@ -131,7 +131,7 @@ Preisgünstiger Wohnraum
 
 14
 15
-16
+15
 16
 18
 18
@@ -177,7 +177,7 @@ Gebiete für Erholung und Sport
 27
 28
 31
-31
+32
 32
 
 M
@@ -246,17 +246,17 @@ Energie
 47
 47
 47
-48
+47
 49
 49
-50
-50
+49
+49
 
 P
 
 Agglomerationsprogramm
 
-54
+53
 
 P1
 P2
@@ -266,9 +266,9 @@ Strategie für die Agglomeration Zug
 Projekte der Agglomeration Zug
 Subventionierung durch den Bund
 
-54
-54
-54
+53
+53
+53
 
 A
 
@@ -826,24 +826,7 @@ Die Gemeinden unterstützen mit planerischen Massnahmen die Attraktivität ihrer
 des Strassenraums der Kantonsstras­sen zur Attraktivität bei.
 S 1.6
 
-Gebiete mit raumplanerischem Koordinationsbedarf
-
-S 1.6.1
-In Gebieten mit raumplanerischem Koordinationsbedarf führen die Gemein­den vertiefte Studien
-zur zukünftigen Entwicklung durch. Die Resultate fliessen in die Revision der Nutzungsplanungen
-ein. Der Kanton sowie die betroffene Bevölkerung sind einzubeziehen. Dies betrifft insbesondere
-folgende Gebiete:
-Nr.
-
-Gemeinde
-
-Ortsbezeichnung
-
-4
-
-Oberägeri, Kanton
-
-Franzenmatt, Seematt, Kirchmatt
+Raumplanerischer Koordinationsbedarf
 
 S 1.6.2
 Die Gemeinden stimmen ihre Nutzungsplanung frühzeitig mit den Nachbar­gemeinden ab.
@@ -877,14 +860,6 @@ Der Richtplan lässt den Gemeinden folgenden Spielraum bei der Arrondierung von 
 entlang der Siedlungsbegrenzungslinien:
 a. sind die Linien ausgezogen, besteht kein Handlungsspielraum;
 b. sind die Linien gestrichelt, besteht ein Spielraum von 1 bis 2 Bautiefen.
-
-Richtplankarte S 2
-
-15
-
-Richtplankarte
-Teilkarte G 9
-
 S3
 
 Hochhäuser
@@ -896,9 +871,18 @@ Gebiete mit möglichen Standorten für Hochhäuser
 S 3.1.1
 Neue Hochhäuser (höher als 30 Meter) sind im Kanton Zug nur in der Stadtlandschaft möglich.
 Sie bedingen einen Bebauungsplan.
+
+Richtplankarte S 2
+
+Richtplankarte
+Teilkarte G 9
+
 S 3.1.3
 Ein Hochhausprojekt muss hohe Anforderungen erfüllen betreffend:
 a. Städtebau und Architektur;
+
+15
+
 b. Anbindung an die Verkehrsinfrastruktur;
 c. Nutzungen;
 d. Ökologie und Umwelt;
@@ -939,14 +923,13 @@ Parkierung).
 
 Richtplankarte S 5
 
-16
-
 S 5.1.2
 Die Gemeinden stärken in den Zentrumgebieten die ortsbaulichen Qualitäten. Dazu ergreifen
 sie Massnahmen beispielsweise für die Verbesserung der Wege für den Langsamverkehr, das
 Schaffen und Beleben neuer öffentlicher Freiräume sowie die Gestaltung der Strassenräume.
-
 S 5.2
+
+Richtplantext Kap. M 2.1, M 5
 
 Dichten der Siedlungen
 
@@ -954,13 +937,13 @@ S 5.2.1
 Die Gemeinden stellen bei der Revision der Nutzungsplanung sicher, dass die Grundnutzung bei
 den Haltestellen der Stadtbahn und bei Bushaltestellen mit grosser Nachfrage genügend hohe
 Dichten zulässt.
-
-Richtplantext Kap. M 2.1, M 5
-
 S 5.2.2
 Die Gemeinden prüfen bei der Revision der Nutzungsplanung die heutigen Ausnützungsziffern
 ihrer Bauzonen. Sie achten auf eine sinnvolle Abstufung der Dichten zwischen benachbarten
 Zonen. Bei Bedarf legen sie in den kantonalen Verdichtungsgebieten Mindestdichten fest.
+
+16
+
 S 5.2.3
 In den Gebieten für Verdichtung ist eine erhöhte Ausnützung zulässig. Die Gemeinden führen vor
 einer Umzonung mit Erhöhung der Ausnützungsziffer für grössere Teilgebiete oder das Gesamtgebiet ein qualifiziertes städtebauliches Variantenstudium durch. Das Verfahren setzt sich mit
@@ -992,18 +975,11 @@ achten auf die naturnahe Umgebungsgestaltung. Dazu können sie:
 a. im Rahmen von Sondernutzungsplänen Regelungen für die naturnahe Umgebungsgestaltung
 aufnehmen;
 b. in der Bauordnung die notwendigen Bestimmungen aufnehmen.
-
-17
-
 S 5.3.2
 Der Kanton und die Gemeinden gestalten und pflegen ihre Grundstücke naturnah. Bei Sport-,
 Spiel- und Parkanlagen sind unter anderem die Interessen der Nutzerinnen und Nutzer zu
 berücksichtigen.
 S 5.4
-
-Richtplantext Kap. L 11
-
-Richtplankarte S 6
 
 Öffentliche Plätze, Zugang zu den Naherholungsgebieten
 
@@ -1011,6 +987,13 @@ S 5.4.1
 Die Gemeinden und der Kanton sorgen für attraktive Naherholungsmöglichkeiten im Siedlungsgebiet. Sie fördern den Zugang und Erholungswert der öffentlichen Plätze und sichern den direkten
 und fussgängerfreundlichen Zugang in die Naherholungsgebiete. Aus jeder Siedlung sollten die
 Naherholungsgebiete schnell und gefahrlos erreichbar sein.
+
+Richtplantext Kap. L 11
+
+17
+
+Richtplankarte S 6
+
 S6
 
 Zonen mit speziellen Vorschriften für historisch wertvolle Gebäude und
@@ -1075,9 +1058,6 @@ Planungsgrundsatz
 S 7.1.1
 Kanton und Gemeinden pflegen und erhalten die typischen Zuger Ortsbilder, die Denkmäler und
 Kulturgüter sowie die historischen Verkehrswege.
-
-18
-
 S 7.2
 
 Ortsbildschutzgebiete
@@ -1090,6 +1070,11 @@ Die Gemeinden und der Kanton ziehen das Inventar der schützenswerten Ortsbilder
 (ISOS) als Planungshilfe bei.
 S 7.3
 
+Richtplankarte
+Teilkarte S 7.3
+
+18
+
 Archäologische Fundstätten
 
 S 7.3.1
@@ -1097,10 +1082,8 @@ Die archäologischen Fundstätten werden festgesetzt. Dazu gehören namentlich d
 UNESCO-Weltkulturerbestätten «Sumpf», «Oterswil Insel Eielen» und «Riedmatt», Gemeinde Zug.
 Die Gemeinden übernehmen bei der Revision der Nutzungspläne die neuen archäologischen
 Fundstätten.
-S 7.4
 
-Richtplankarte
-Teilkarte S 7.3
+S 7.4
 
 Kulturgüterschutz
 
@@ -1134,11 +1117,6 @@ S 9.2.1
 Die Gemeinden berücksichtigen in ihren Nutzungsplänen die Bedürfnisse der öffentlichen Bauten
 von Bund, Kanton und Gemeinden sowie raumwirksamer und im öffentlichen Interesse stehender
 Vorhaben. Folgende Vorhaben mit überkommunaler Bedeutung werden in den Richtplan aufgenommen:
-
-Richtplankarte S 9
-
-19
-
 Nr.
 
 Gemeinde
@@ -1205,6 +1183,20 @@ O4
 Festsetzung
 
 O4
+
+Richtplankarte S 9
+
+19
+
+Nr.
+
+Gemeinde
+
+Vorhaben
+
+Stand
+
+Planquadrat
 
 Bei den nachfolgenden Planungen sind folgende Punkte zu vertiefen:
 a. Gemeinsame Nutzungen: Erarbeiten eines Betriebskonzepts für die Nutzung der kantonalen Mittelschule
@@ -1787,41 +1779,48 @@ Richtplankarte L 8
 
 L 8.1.3
 Kanton und Gemeinden renaturieren folgende Fliessgewässer im Rahmen von Gesamtprojekten.
-In der Richtplankarte sind die Hauptläufe der zu renaturierenden Gewässer abgebildet. Angrenzende Gewässerabschnitte und Seitenbäche bilden Teil der Projektierung. Die Grundeigentümerinnen und Grundeigentümer sind in die Bearbeitung einzubeziehen.
+In der Richtplankarte sind die Hauptläufe der zu renaturierenden Gewässer abgebildet. Angrenzende Gewässerabschnitte und Seitenbäche bilden Teil der Projektierung. Die Grundeigentümerinnen und Grundeigentümer sind in die Bearbeitung einzubeziehen. Der Kanton überprüft die
+Prioritäten der Vorhaben periodisch und passt sie bei Bedarf an.
+Priorität 1 = Baubeginn bis 2028, Priorität 2 = Baubeginn bis 2034,
+Priorität 3 = Baubeginn nach 2034 (Stand 2024).
 Nr.
 
 Gemeinde
 
 Vorhaben
 
-Planquadrat
+Priorität Planquadrat
 
 1
+
+Zug
+
+Arbach
+
+2
+
+K 11–L 12
+
+Nr.
 5
 9
 12
 
-Zug
+Gemeinde
 Unterägeri
 Menzingen
 Menzingen
 
-Arbach
+Vorhaben
 Nübächli
 Edlibach
 Dürrbach
 
-K 11–L 12
-Q 14–O 16
-J 15–L 17
-J 14–K 14,
-K 15–M 18
-
-Nr.
 14
 
-Gemeinde
 Baar
+
+Chlingenbach
 
 20
 
@@ -1833,17 +1832,14 @@ Baar, Zug
 32
 35
 36
-37
 38
 39
 40
 41
 42
 
-Vorhaben
-Chlingenbach
-
-Aufwertung neuer Lorzenlauf zwischen Blickensdorf und Letzi
+Aufwertung neuer Lorzenlauf zwischen
+Blickensdorf und Letzi
 Hünenberg
 Drälikerbach
 Hünenberg
@@ -1855,176 +1851,67 @@ Aabach
 Baar, Zug
 Alte Lorze
 Menzingen, Neuheim Sar-/Winzenbach
-Hünenberg, Risch
-Dersbach, Schwelle GVRZ-Leitung
 Unterägeri
 Hüribach, Betonsperren Gmeind
 Unterägeri
 Hüribach, Holzsperren Furengatter
 Oberägeri
 Ijenbach, Durchlass Kantonsstrasse R
-Baar, Menzingen
-Lorze, drei Schwellen vor Höll
+Baar, Neuheim,
+Lorzentobel
+Menzingen
 Baar, Unterägeri
 Lorze, Durchlass Kantonsstrasse 381
 
-Planquadrat
+Priorität Planquadrat
+1
+Q 14–O 16
+2
+J 15–L 17
+2
+J 14–K 14,
+K 15–M 18
+3
 F 11,
 F 12–G 11
+1, 2
 G 11–J 9
+3
+1
+1
+3
+1
+3
+1, 2, 3
+
 H 2–K 3
 M 3–J 1
 D 1–B 2
 R6
 J 8–J 9
 F 15–J 18
-L6
 P 15
 R 15
 N 23
-J 13
+H 12–M 14
+
+-
+
 M 14
 
 L 8.1.4
 Der Kanton überwacht die Qualität der Gewässer und unterstützt Massnah­men zur weiteren
 Reduktion der Belastung der Gewässer mit Schadstoffen.
-L 8.1.5
-Die Liste Stand 2014 sieht folgende Prioritäten:
-Priorität 1: Umsetzung bis 2022
-Nr.
-
-Gemeinde
-
-Vorhaben
-
-Planquadrat
-
-9
-30
-31
-35
-
-Menzingen
-Hünenberg
-Hünenberg
-Baar, Zug
-
-Edlibach
-Reuss Schachenweid–Sinserbrücke
-Reuss Mühlauerbrücke - Reussspitz
-Alte Lorze
-
-J 15–L 17
-M 3–J 1
-D 1–B 2
-J 8–J 9
-
-Priorität 2: Umsetzung bis 2028
-Nr.
-
-Gemeinde
-
-Vorhaben
-
-Planquadrat
-
-1
-12
-
-Zug
-Menzingen
-
-Arbach
-Dürrbach
-
-20
-
-Baar, Zug
-
-Aufwertung neuer Lorzenlauf zwischen Blickensdorf und Letzi
-
-K 11–L 12
-J 14–K 14,
-K 15–M 18
-G 11–J 9
-
-Priorität 3: Umsetzung bis 2034
-Nr.
-
-Gemeinde
-
-Vorhaben
-
-Planquadrat
-
-5
-14
-
-Unterägeri
-Baar
-
-Nübächli
-Chlingenbach
-
-29
-32
-36
-
-Hünenberg
-Drälikerbach
-Risch
-Aabach
-Menzingen, Neuheim Sar-/Winzenbach
-
-Q 14–O 16
-F 11,
-F 12–G 11
-H 2–K 3
-R6
-F 15–J 18
-
-29
-
-L 8.1.6
-Bei folgenden Vorhaben ist die Fischgängigkeit wiederherzustellen. Sie stehen im Zusammenhang mit Kraftwerkanlagen.
-Nr.
-
-Gemeinde
-
-Vorhaben
-
-Planquadrat
-
-24
-25
-
-Cham
-Cham
-
-Sanierung Wehr Obermühle
-Sanierung Wehr Hammer
-
-J6
-J5
-
 L 8.2
 
-Richtplankarte
-Teilkarte L 8.2
+Öffentliche Gewässer
 
 L 8.2.1
 Die öffentlichen Gewässer sind festgesetzt.
 L 8.3
 
-Richtplantext Kap. S 1
-
-Richtplantext Kap. S 1
-
-Richtplantext Kap. L 1, L 2
-
-Richtplankarte L 8
-
-Öffentliche Gewässer
+Richtplankarte
+Teilkarte L 8.2
 
 Seen
 
@@ -2032,15 +1919,29 @@ L 8.3.1
 Kanton und Gemeinden unterstützen im Siedlungsgebiet die Anliegen, den See für Erholung,
 Freizeit und Sport attraktiv zu gestalten. Dazu gehören gute Verbindungen vom Seeufer zu den
 dahinter liegenden Freiflächen.
+
+Richtplantext Kap. S 1
+
 L 8.3.2
 Ausserhalb der Siedlungsgebiete halten Kanton und Gemeinden die Seeufer grundsätzlich für die
 Interessen von Natur und Landschaft frei.
+
+Richtplantext Kap. S 1
+
 L 8.3.3
-Der Kanton führt die Massnahmen weiter, um die Qualität des Wassers des Zugersees zu verbessern und die Ufervegetation zu schützen. Wo sinnvoll, ergänzt er die Schilfbestände. Der Kanton
-arbeitet mit den Nachbarkantonen zusammen.
+Der Kanton Zug schützt die Ufervegetation des Zugersees und ergänzt wo sinnvoll die Schilfbestände.
+
+Richtplantext Kap. L 1, L 2
+
 L 8.3.4
-Der Kanton analysiert folgende Seeufer auf das Renaturierungspotenzial. Die Grundeigen­
-tümerinnen und Grundeigentümer sind in die Bearbeitung einzubeziehen.
+Der Kanton Zug ergreift Massnahmen, um die Nährstoffbelastung des Zugersees zu senken. Ziel
+ist, den Zugersee in einen naturnahen, mittel nährstoffreichen Zustand zurückzuführen, welcher
+sich im biologischen Gleichgewicht befindet. Der Kanton setzt see-externe Massnahmen (Reduktion Phosphoreintrag) und see-interne Massnahmen (Zirkulationsunterstützung im Winter) um.
+
+29
+
+Er koordiniert diese mit den Nachbarkantonen Schwyz und Luzern. Folgendes Vorhaben wird
+festgesetzt:
 Nr.
 
 Gemeinde
@@ -2050,32 +1951,167 @@ Vorhaben
 Planquadrat
 
 1
+
+Walchwil
+
+Zirkulationsunterstützung (Kompressorenstation und
+Diffusoren)
+
+S 9–S 10
+
+Der Kanton überprüft die Auswirkungen der Zirkulationsunterstützung laufend. Dies betrifft den
+Phosphor- und Sauerstoffgehalt des Sees, wie auch die Biologie des Sees (Plankton, Wasserpflanzen, Rötel und Felchen). Die Daten sind periodisch zu veröffentlichen.
+
+Richtplankarte L 8
+
+L 8.3.5
+Der Kanton und die Gemeinden renaturieren folgende Uferabschnitte im Rahmen von Gesamtprojekten und Unterhaltsmassnahmen Die Grundeigen­tümerinnen und Grundeigentümer sind in
+die Bearbeitung einzubeziehen. Der Kanton überprüft die Prioritäten der Vorhaben periodisch
+und passt sie bei Bedarf an.
+Priorität 1 = Umsetzung bis 2028, Priorität 2 = Umsetzung bis 2032,
+Priorität 3 = Umsetzung bis 2036, Priorität 4 = Umsetzung bis 2040,
+Priorität 5 = Umsetzung nach 2040 (Stand 2024).
+Nr.
+1
 2
 3
 4
 5
 6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
 
+30
+
+Gemeinde
+Risch
+Risch
+Risch
+Risch
+Cham
+Cham
 Zug
 Zug
 Zug
 Zug
 Oberägeri
-Risch
+Oberägeri
+Oberägeri
+Oberägeri
+Oberägeri
+Oberägeri
+Unterägeri
+Unterägeri
+Zug
+Zug
+Zug
+Zug
+Walchwil
+Oberägeri
+Unterägeri
+Walchwil
 
-Lorzen
-Seeufer bei Öschwiese
-Ostufer (Stolzengraben, Trubikon)
-Ufer bei Insel Eiola
-Kirchmatt
-Buonas
+Vorhaben
+Oberrisch
+Buonas Bucht
+Sijentalbach Bucht Süd
+Sporn Freudenberg
+Eslen
+Schloss St. Andreas
+Choller Delta
+Choller Ost
+Öschwiese
+Murpfli
+Seeplatz
+Altes Dorfbachdelta Seematt/Chilenmatt
+Breiten
+Sulzmatt
+Haselmatt-Schönenfurt
+Bergmatt
+Bergmatt
+Delta Hüribach
+Stolzengraben-St. Karl
+Sagiplatz
+Räbmatt
+Eielen–Murpfli
+Rufibachdelta
+Naas
+Birkenwäldli/Bootshäuser
+diverse Deltas
 
+Priorität
+3
+1
+2
+4
+2
+3
+3
+3
+1
+4
+1
+2
+1
+3
+1
+4
+4
+2
+5
+5
+5
+5
+5
+5
+5
+5
+
+Planquadrat
+Q 6–Q 7
+N 6–O 6
+N6
+M 6–N 6
+K 5–K 6
+K 6–K7
+K 7–K 8
 K8
 K9
-M 10–N 10, O 9
 P9
+P 17
 P 18
-N 6–O 6
+P 18–P 19
+P 19
+R 20
+Q 17
+Q 17
+P 16
+M 10–N 10
+P9
+O 9–P 9
+P 9–Q 9
+T 11
+R 19
+O 16
+-
 
 L 8.4
 
@@ -2088,9 +2124,6 @@ Ende 2025 fest.
 L 8.4.2
 Bis zur erstmaligen Festlegung des Gewässerraums gelten die Übergangsbestimmungen des
 Bundes.
-
-30
-
 L 8.4.3
 Die Sicherung des Gewässerraums erfolgt mit überlagernden Zonen nach dem kantonalen
 Planungs- und Baugesetz.
@@ -2119,6 +2152,11 @@ festzulegen.
 L 9.1.4
 Der Kanton erstellt in Zusammenarbeit mit den Gemeinden und der Gebäudeversicherung eine
 strategische Planung für den Umgang mit dem integralen Risikomanagement nach Bundesvorgaben.
+
+31
+
+Richtplankarte L 10
+
 L 10
 
 Zentrale Bootsstationierungen
@@ -2149,6 +2187,7 @@ O 17
 Oberägeri
 Morgarten
 Unterägeri Birkenwäldli
+Hünenberg Dersbach
 
 Erweiterung des bestehenden Bojenfeldes mit
 einem Kleinhafen
@@ -2156,27 +2195,6 @@ Erweiterung der bestehenden Anlage auf max. 20
 Plätze auf dem Land
 Erweiterung der bestehenden Anlage um max. 30
 Plätze (trocken oder im See)
-
-3
-
-Richtplankarte L 10
-
-S 19
-O 16
-
-31
-
-Nr.
-5
-
-Gemeinde
-Hünenberg Dersbach
-
-6
-
-Walchwil Loch
-
-Bezeichnung
 Erweiterung der bestehenden Anlage um max. 30
 Plätze auf dem Wasser (Verlängerung des bestehenden Steges) oder an Land. Dabei ist folgende
 Bedingung einzuhalten: Aufwertungsmassnahmen
@@ -2184,7 +2202,15 @@ zum Schutz der Ufervegetation.
 Bau eines Hafens mit Erweiterung um max. 50
 Plätze. Aufhebung des heutigen Bojenfeldes.
 
-Planquadrat
+3
+5
+
+6
+
+Walchwil Loch
+
+S 19
+O 16
 L5
 
 T 10, T 11
@@ -2267,20 +2293,17 @@ Q 10–Q11
 L 11.1.2
 In den Schwerpunkten konzentrieren sich neue Bauten und Anlagen für die Erholung, Freizeit
 und Sport. Neue Bauten und Anlagen nehmen Rücksicht auf die Besonderheit des Ortes und die
-gewachsenen Nutzungen. Intensive Nutzungen sind nicht erwünscht. Die Erschliessung mit dem
-öffentlichen Verkehr ist, wo sinnvoll, zu verbessern.
-
-Richtplantext L 4.4
 
 32
 
+gewachsenen Nutzungen. Intensive Nutzungen sind nicht erwünscht. Die Erschliessung mit dem
+öffentlichen Verkehr ist, wo sinnvoll, zu verbessern.
 L 11.1.3
 Für Bauten und Anlagen für die Erholung, welche über die Erteilung einer Bewilligung nach
 Bundesrecht (Ausnahmen für Bauten und Anlagen ausserhalb der Bauzonen) hinausgehen,
 können die Gemeinden in ihren Nutzungsplänen übrige Zonen mit speziellen Vorschriften
 bezeichnen (ausserhalb des Waldes). Diese Zonen stützen sich auf konzeptionelle Überlegungen
 der Gemeinden. Die Gemeinden arbeiten mit dem Kanton und den Betroffenen zusammen.
-
 L 11.2
 
 Kommunale Naherholungsgebiete
@@ -2295,6 +2318,8 @@ Vorschriften bezeichnen (ausserhalb des Waldes). Diese Zonen stützen sich auf k
 Überlegungen der Gemeinden. Die Gemeinden arbeiten mit dem Kanton und den Betroffenen
 zusammen.
 L 11.3
+
+Richtplantext L 4.4
 
 Richtplankarte L 11
 
@@ -2319,6 +2344,9 @@ gezielter Aufschüttungen im Zugersee ist die Flachwasserzone ökologisch aufzuw
 die Erholung suchenden erlebbar zu machen. Im Gebiet östlich der Mündung der alten Lorze in
 den Zugersee hat der Naturschutz Priorität.
 c. Die Zugänge zum Seeufer sind entlang der neuen Lorze, der alten Lorze sowie im Gebiet Lorzen (Höhe Lorzenstrasse) zu verbessern.
+
+33
+
 d. Der Kanton Zug entflicht mit der Stadt Zug und der Korporation Zug im Gebiet der Schiess­
 anlage Choller den Autoverkehr vom Langsamverkehr.
 e. Der Kanton setzt sich dafür ein, dass die bestehende Hochspannungsleitung UW Altgass–
@@ -2330,9 +2358,6 @@ Grundeigentümern eine einfache Besucherlenkung. Dazu gehören die Neuorganisati
 bestehenden Wegen, die Durchsetzung der geltenden Regelungen und eine aktive Information
 der Erholungsuchenden. Mit konkreten Projekten sind die Identität und die Qualitäten der
 ganzen Lorzenebene in Wert zu setzen.
-
-33
-
 L 11.3.3
 Der Kanton setzt sich beim Bund zum Schutz des Naherholungsgebiets Lorzenebene und der
 angrenzenden Siedlungsgebiete für durchgehende Schallschutzmassnahmen an der Autobahn im
@@ -2375,12 +2400,12 @@ Grundsätze zur Mobilität
 
 M 1.1
 
-Handlungen
+Planungsgrundsätze
 
-1. Kanton und Gemeinden setzen die Kernsätze und Handlungen zur Mobilität um und sorgen
+1. Kanton und Gemeinden setzen die Ziele und Planungsgrundsätze zur Mobilität um und sorgen
 dabei für die grenzüberschreitende Koordination.
 2. Der Kanton erstattet dem Kantonsrat bis 2027 in geeigneter Form Bericht und bis spätestens
-2035 Bericht und Antrag über die Umsetzung der Kernsätze und Handlungen und die Entwicklung des Modal-Splits im Kanton Zug.
+2035 Bericht und Antrag über die Umsetzung der Ziele und Planungsgrundsätze und die Entwicklung des Modal-Splits im Kanton Zug.
 3. Kanton und Gemeinden setzen sich für Vorgaben im Verkehr ein, welche Innovation, Effizienzsteigerung und Pilotprojekte fördern.
 4. Der Kanton informiert in Zusammenarbeit mit der Wirtschaft, den Verbänden und den Transportunternehmungen über verschiedene Mobilitätsformen.
 5. Der Kanton erarbeitet für sich als Arbeitgeber bis 2026 ein Mobilitätsmanagement mit Vorbildcharakter und setzt es um. Die Gemeinden prüfen, ob und inwiefern sie dieses für sich als
@@ -2391,7 +2416,7 @@ Flächen- und energieeffiziente Mobilität
 
 M 2.1
 
-Handlungen
+Planungsgrundsätze
 
 1. Kanton und Gemeinden nutzen die Infrastrukturen effizient und situationsgerecht, sie
 1.1 weisen die vorhandenen Verkehrsflächen möglichst den flächeneffizienten Mobilitätsformen zu;
@@ -2426,7 +2451,7 @@ Verursachergerechte Finanzierung der Mobilität
 
 M 3.1
 
-Handlungen
+Planungsgrundsätze
 
 1. Der Kanton unterstützt grundsätzlich die Initiative des Bundes zur schweizweiten Einführung
 von Mobility Pricing für das Brechen von Verkehrsspitzen und die verursachergerechte Finanzierung der Mobilität unter Berücksichtigung der gesamtgesellschaftlichen Interessen.
@@ -2436,7 +2461,7 @@ Infrastruktur und Erreichbarkeiten
 
 M 4.1
 
-Handlungen
+Planungsgrundsätze
 
 1. Kanton und Gemeinden planen, bauen, unterhalten und erneuern ihre Infrastrukturen für die
 Mobilität.
@@ -2689,9 +2714,9 @@ Nr. Vorhaben
 Stand
 7
 Verbindung Autobahnanschluss Rotkreuz an die Zwischenergebnis
-Holzhäusernstrasse/Bösch mit Bügel zur Industriestrasse (1. Teil Bügel zur Industriestrasse
-und 2. Teil Verbindung Holzhäusernstrasse/
-Bösch)
+Holzhäusernstrasse/Bösch mit Bügel zur Industriestrasse und Unterbindung des Durchgangsverkehrs auf der Industriestrasse (1. Teil Bügel
+zur Industriestrasse und 2. Teil Verbindung
+Holzhäusernstrasse/Bösch)
 7.1
 
 Priorität Planquadrat
@@ -2701,18 +2726,12 @@ M 4–N 4
 3
 (2. Teil)
 
-Der Kanton unterbreitet dem Kantonsrat bis 2023 einen Antrag zur weiteren Planung des 1. Teils des Bügels
-zur Industriestrasse. Mit Gemeinden, Bund und Betroffenen evaluiert er die Machbarkeit, die Kosten und die
-verkehrlichen Wirkungen des 1. Teils des Bügels mit Unterbindung des Durchgangsverkehrs. Ein Trassee für
-
-7.2
-
-den Feinverteiler des öffentlichen Verkehrs ist einzubeziehen.
-Bis spätestens 2035 prüft der Kanton den Erfolg der realisierten verkehrlichen Massnahmen im Raum
-Rotkreuz/Hünenberg. Verfehlen diese Massnahmen die Ziele M 4.3.1; 2.a., 2.b. und 2.c., ist dem
-Kantonsrat innert 2 Jahren eine Anpassung des Richtplans zur Festsetzung der Vorhaben M 4.3.2; Nr. 6 und
-M 4.3.2; Nr. 7 zu unterbreiten. Der Kanton bindet den Bund und die betroffenen Gemeinden in den Prozess
-ein.
+Bis spätestens 2035 oder 2 Jahre nach Inbetriebnahme des Autobahn-Halbanschlusses Rotkreuz Süd prüft
+der Kanton den Erfolg der realisierten verkehrlichen Massnahmen im Raum Rotkreuz/Hünenberg. Verfehlen
+diese Massnahmen die Ziele M 4.3.1; 2.a., 2.b. und 2.c., prüft der Kanton innert 2 Jahren die Vorhaben
+M 4.3.2; Nr. 6 und M 4.3.2; Nr. 7 erneut auf deren Machbarkeit, Kosten sowie die verkehrlichen Wirkungen
+und unterbreitet dem Kantonsrat einen Antrag auf Festsetzung oder Streichung. Der Kanton bindet den
+Bund und die betroffenen Gemeinden sowie die betroffenen Grundeigentümerschaften in den Prozess ein.
 
 8
 
@@ -2764,10 +2783,10 @@ Teilkarte M 4.4
 6. Der Kanton Zug setzt sich beim Bund für einen siedlungs-, landschafts- und lärmverträglichen
 NEAT-Zubringer ein. Dabei werden Tunnellösungen bevorzugt. Er favorisiert eine östliche,
 unterirdische Linienführung mit Anschluss des Bahnhofs Zug.
+7. Der Kanton Zug setzt sich zusammen mit weiteren betroffenen Kantonen beim Bund dafür
 
 39
 
-7. Der Kanton Zug setzt sich zusammen mit weiteren betroffenen Kantonen beim Bund dafür
 ein, dass Standorte für einen NEAT-Bahnhof Zentralschweiz evaluiert und raumplanerisch
 untersucht werden. Dabei unterstützt der Kanton Zug einen NEAT-Bahnhof in Zug. Bis zur Entscheidung und zum Eintrag in den Sachplan Verkehr sind keine Präjudizien für einen anderen
 Standort zu schaffen.
@@ -3040,10 +3059,6 @@ mit Massnahmen zur Lärmreduktion zu verknüpfen.
 2. Der Kanton Zug setzt sich beim Bund für eine rasche und effiziente Lärmsanierung der NEATZufahrtsstrecken (Litti–Zug–Walchwil–Arth-Goldau und Litti–Zug–Cham–Spange Rotkreuz–
 Arth-Goldau) ein.
 3. Der Kanton Zug setzt sich beim Bund dafür ein, dass der Transitgüterverkehr via Freiamt–Rotkreuz–Gotthard geführt wird.
-4. Die bestehende Güterumladestation der Bahn im Bahnohf Steinhausen wird bis zum Baubeginn
-des ÖV-Feinverteilertrassees (M 4.6.2; 1) und in Koordination mit den Anlagen in Rotkreuz und
-in Zug (Vorhaben M 4.7.2; Nr. 1 und 2) aufgehoben.
-
 Richtplankarte M 4.7
 
 42
@@ -3054,31 +3069,19 @@ An den nachfolgenden Vorhaben besteht ein kantonales Interesse. Der Kanton konkr
 zusammen mit der SBB die Vorhaben mit Interessenlinien. Sofern notwendig, sichert der Bund
 auf Antrag des Kantons Zug die Trassees mittels Projektierungszonen. Die Nachbarkantone
 werden miteinbezogen.
-
 Nr. Vorhaben
 
 Stand
 
 Priorität Planquadrat
 
-1
-
-Güterumladestation Bahnhof Zug (Zug)
+2
 
 Festsetzung
-
-1
-
-K 10
 
 2
 
-Güterumladestation Bahnhofareal Rotkreuz
-(Risch)
-
-Festsetzung
-
-3
+Freiverlad Bahnhofareal Rotkreuz (Risch)
 
 O4
 
@@ -3124,7 +3127,7 @@ Mobilität und Siedlung
 
 M 5.1
 
-Handlungen
+Planungsgrundsätze
 
 Richtplankarte
 Teilkarte M 4.10
@@ -3134,22 +3137,23 @@ von Wohn- und Arbeitsformen mit flächeneffizienten Mobilitätsformen.
 2. Kanton und Gemeinden sorgen via Planungsinstrumente für die zukunftstaugliche Infrastruktur
 für neue Mobilitätsformen (Güter- und Personentransport letzte Meile, Optionen für energie­
 effiziente Mobilität, Raum für Sharing Angebote).
-
-43
+3. Kanton und Gemeinden sorgen in der Stadtlandschaft für sichere und direkte Velo- und Fusswege zur Befriedigung der alltäglichen Bedürfnisse und optimalen Erreichung der Arbeitsplätze.
 
 Richtplankarte
 Teilkarte G 9
 
-3. Kanton und Gemeinden sorgen in der Stadtlandschaft für sichere und direkte Velo- und Fusswege zur Befriedigung der alltäglichen Bedürfnisse und optimalen Erreichung der Arbeitsplätze.
 4. Die Gemeinden steuern im Rahmen der Ortsplanungen den «ruhenden Verkehr» mit einem
 Management des Parkraums.
+
+43
+
 M6
 
 Digitalisierung und Verkehrslenkung
 
 M 6.1
 
-Handlungen
+Planungsgrundsätze
 
 1. Kanton und Gemeinden leben den Grundsatz: Software vor Hardware in der Abwicklung der
 Mobilität.
@@ -3334,33 +3338,6 @@ Bau­abfälle zonenkonform und bedingen keine kantonalen Nutzungszonen.
 
 46
 
-E 4.2
-
-Vorhaben
-
-E 4.2.1
-Die folgenden Standorte für Umschlag- und Aufbereitungsplätze für mineralische Bauabfälle sind
-raumplanerisch abgestimmt und werden festgesetzt:
-Nr.
-
-Ort
-
-Gemeinde
-
-Planquadrat
-
-2
-4
-
-Boden
-Chrüzegg
-
-Cham
-Baar
-
-F6
-F 14
-
 E5
 
 Abwasser
@@ -3390,8 +3367,6 @@ E 10.1
 
 Störfallrisiko
 
-Richtplankarte E 4
-
 Richtplankarte E 5
 
 Richtplankarte E 6
@@ -3404,9 +3379,6 @@ Die Karte mit den Konsultationsgebieten Raumplanung und Störfallvorsorge dient 
 für die Beurteilung von Störfallrisiken bei Planungen. Gemeinden, Kanton und Bund berücksichtigen die Karte. Die zuständige Planungsbehörde beurteilt das Risiko. In ihren Interessenabwägungen zieht sie die Stellungnahme der Vollzugsbehörde als eine Grundlage mit ein.
 E 10.1.3
 Im Rahmen von Baugesuchen innerhalb der Konsultationsgebiete trifft die Baubewilligungsbehörde die notwendigen Abklärungen. Sie kann die kantonale Fachstelle einbeziehen.
-
-47
-
 E 11
 
 Abbau Steine und Erden
@@ -3425,6 +3397,9 @@ Der Kanton revidiert sein Kies- und Deponiekonzept bis 2025. Mit dem Konzept pr�
 Variante einer Kiesversorgung des Kantons ohne neue Abbaugebiete. Er zeigt die damit zusammenhängenden Auswirkungen auf den Bedarf an Deponievolumen für unverschmutzten Aushub
 auf. Er zieht die Standortgemeinden, Organisationen, Unternehmen, Nachbarkantone mit ihren
 Regionen und den Bund stufengerecht in den Prozess ein.
+
+47
+
 Der Kanton Zug koordiniert das Kiesabbauvolumen mit dem Deponievolumen, insbesondere von
 nichtstandfestem Material. Beim Aushubvolumen hält er eine ausgeglichene Import- und Exportbilanz mit den anderen Kantonen ein und kontrolliert die Einhaltung.
 E 11.1.2
@@ -3452,69 +3427,27 @@ E 11.2
 
 Richtplankarte E 11
 
-48
+E 11.2.1
+Folgende Standorte werden als Festsetzung in den Richtplan aufgenommen:
+Nr.
+2
+9
+
+Richtplankarte E 11
 
 Vorhaben
 
-E 11.2.1
-Folgende Standorte werden als Festsetzung in den Richtplan aufgenommen:
-
-Nr.
-
 Gemeinde
+Menzingen, Neuheim
+Menzingen
 
 Standort
+Hinterburg–Müli–Kuenz
+Bethlehem Süd
 
 Planquadrat
-
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-
-Menzingen
-Menzingen, Neuheim
-Cham
-Cham
-Neuheim, Baar
-Neuheim
-Neuheim
-Neuheim
-Menzingen
-Cham
-Cham
-
-Bethlehem
-Hinterburg–Müli–Kuenz
-Oberwil–Hof–Boden
-Äbnetwald
-Kreuzhügel
-Tal–Winkel–Hof–Hintertann–Winzenbach
-Hintertann Ost
-Hintertann West
-Bethlehem Süd
-Hof Süd
-Äbnetwald West (Abbau max. zu bestehendem
-Feldweg, westlich des Feldweges nur Sichtschutzmassnahmen ohne Bodenveränderungen)
-
-K 14–K 15
 H 14–J 14
-F6
-E 5–F 6
-E 15–F 15
-F 16–G 16
-G 16
-G 16
 L 15
-F6
-E 5–F 6
 
 E 11.2.2
 Für die langfristige Kiesversorgung wird in den kantonalen Richtplan folgender Standort als
@@ -3535,10 +3468,11 @@ Hatwil/Hubletzen
 
 E 4–F 4
 
-Richtplankarte E 11
-
 Der Kanton überprüft mit der Erarbeitung des Kies- und Deponiekonzepts die seitens des
 Bundesgerichts (Entscheid vom 13. Januar 2022) aufgeworfenen Fragen.
+
+48
+
 E 12
 
 Altlasten
@@ -3566,17 +3500,15 @@ die Unterschutzstellung.
 E 13.1.2
 Der Bund informiert den Kanton und die Standortgemeinden frühzeitig über die Aufhebung oder
 Umnutzung von militärischen Bauten und Anlagen.
-
-49
-
 E 13.2
-
-Richtplankarte E 13
 
 Vorhaben
 
 E 13.2.1
 Folgende Bauten und Anlagen werden in den Richtplan aufgenommen:
+
+Richtplankarte E 13
+
 Nr.
 
 Gemeinde
@@ -3619,6 +3551,9 @@ Planungsgrundsätze
 E 15.1.1
 Die sichere, umweltgerechte und wirtschaftliche Versorgung des Kantons mit Energie ist zu
 gewährleisten. Kanton und Gemeinden verwenden Energie haushälterisch und streben energieeffiziente Siedlungen und Verkehrsinfrastrukturen an. Dazu können sie:
+
+49
+
 a. im Rahmen von Sondernutzungsplänen Regelungen für die energie- und klimaschonende
 Bauweise aufnehmen;
 b. in der Bauordnung die notwendigen Bestimmungen aufnehmen.
@@ -3633,9 +3568,6 @@ E 15.1.4
 Der Kanton erstellt in Zusammenarbeit mit den Gemeinden bis 2016 die planerischen Grundlagen für die stärkere Nutzung der erneuerbaren Energien. Eine Karte zeigt auf, in welchen
 Gebieten erneuerbare Energien effizient und effektiv nutzbar sind. Die räumlich-relevanten
 Resultate fliessen in den kantonalen Richtplan ein.
-
-50
-
 E 15.2
 
 Elektrische Übertragungs- und Verteilnetze
@@ -3661,6 +3593,9 @@ Der Kanton setzt sich beim Bund und den Leitungsbetreibern dafür ein, dass bei 
 Leitungen alle wirtschaftlich tragbaren und technisch möglichen Massnahmen zur Reduktion der
 Belastung der Bevölkerung ergriffen werden. Der Kanton verfolgt den technologischen Fortschritt
 bei Übertragungsleitungen.
+
+50
+
 E 15.2.5
 Folgende Vorhaben werden in den Richtplan aufgenommen:
 Nr.
@@ -3707,13 +3642,10 @@ Der Kanton und die Gemeinden setzen sich für den Erhalt und die Steigerung der 
 bestehenden Wasserkraftwerke ein. Bei einer Steigerung der Leistung der Wasserkraftwerke sind
 die Interessen des Natur- und Landschaftsschutzes und des Gewässerschutzes angemessen zu
 berücksichtigen.
+E 15.4
 
 Richtplantext
 Kap. L 5, L 7, L 8
-
-51
-
-E 15.4
 
 Windkraft
 
@@ -3740,6 +3672,9 @@ ist die Festsetzung im Richtplan vor der Erteilung der Plangenehmigung durchzuf�
 Verfahren sind zu koordinieren.
 E 15.5.2
 Bei Rohrleitungen von weniger als 5 bar Betriebsdruck koordiniert der Kanton das Bewilligungsverfahren mit der allfälligen Anpassung des Richtplanes.
+
+51
+
 E 15.5.3
 Eine Anpassung des Richtplanes benötigen nur übergeordnete Leitungen. Das Betriebsnetz für
 die Haushaltungen braucht keinen Richtplaneintrag.
@@ -3758,9 +3693,6 @@ Sonnenenergie
 E 15.7.1
 Der Kanton und die Gemeinden unterstützen die Nutzung von Sonnenenergie insbesondere im
 Siedlungsgebiet und an öffentlichen Gebäuden.
-
-52
-
 E 15.7.2
 Der Kanton und die Gemeinden unterstützen keine freistehenden Anlagen ausserhalb der
 Bauzonen.
@@ -3771,10 +3703,7 @@ Seewasser und Grundwasser
 E 15.8.1
 Der Kanton unterstützt Bestrebungen das Seewasser und Grundwasser als Quelle für Wärmepumpen besser zu nutzen.
 
-53
-
-Richtplankarte
-Teilkarte G 1.1
+52
 
 P
 
@@ -3792,9 +3721,8 @@ P 1.1.1
 Die Grundzüge der räumlichen Entwicklung und die verschiedenen Beschlüsse des Richtplantextes und der Richtplankarte bilden die Strategie für die Agglomeration Zug.
 P 1.2
 
-Richtplantext Kap. A 7
-
-Richtplantext Kap. A 7
+Richtplankarte
+Teilkarte G 1.1
 
 Gremium für die Agglomeration Zug
 
@@ -3811,6 +3739,10 @@ Projekte der Agglomeration Zug
 P 2.1
 
 Ergänzung von weiteren Projekten und Massnahmen
+
+Richtplantext Kap. A 7
+
+Richtplantext Kap. A 7
 
 P 2.1.1
 Der regierungsrätliche Ausschuss entscheidet periodisch, ob weitere Module zu bilden und
@@ -3831,19 +3763,21 @@ P 3.1
 Anerkennung und Mitfinanzierung durch den Bund
 
 P 3.1.1
-Der Bund anerkennt das Kapitel P des kantonalen Richtplanes als Agglo­me­rationsprogramm im
-Sinne der Agglomerationspolitik des Bundes.
+a.1 Der Bund anerkennt das Kapitel P des kantonalen Richtplanes als Agglo­me­
+rationsprogramm im Sinne der Agglomerationspolitik des Bundes.
 P 3.1.2
 Der Kanton setzt sich beim Bund zur Verbesserung des Agglomerationsverkehrs für die Mitfinanzierung von Projekten in den folgenden Bereichen ein:
 a. Öffentlicher Verkehr: Busnetz als leistungsfähiges und zuverlässiges Feinverteilernetz; ZVBHauptstützpunkt;
 b. Fuss- und Veloverkehr: Netzergänzungen zur Stärkung des Fuss- und Veloverkehrs in der
 Agglomeration;
+
+53
+
 c. Verkehrssicherheit: bauliche Massnahmen zur Förderung der Verkehrssicherheit;
-
-54
-
 d. Aufwertung des Strassenraums: Umgestaltung und Aufwertung der Strassenräume in der
 Agglomeration;
 e. allfällig weitere Projekte.
+
+54
 
 55
