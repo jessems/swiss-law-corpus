@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/1846_fga"
 title: "Costituzione della Repubblica e Cantone di Ginevra, del 14 ottobre 2012 (Cost.-GE)"
 short: "Cost.-GE"
 lang: "it"
-version: "2023-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20230306/it/xml/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20230306-it-xml-5.xml"
+version: "2023-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20230708/it/xml/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20230708-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Costituzione <br>della Repubblica e Cantone di Ginevra
 
 (Cost.-GE)
 
-del 14 ottobre 2012 (Stato 6 marzo 2023)[^2]
+del 14 ottobre 2012 (Stato 8 luglio 2023)[^2]
 
 **Preambolo**
 
@@ -169,6 +169,16 @@ Ognuno ha diritto alla libertà personale, alla sicurezza e alla libertà di mov
 
 <sup>2</sup> Ognuno ha diritto d’essere protetto da un impiego abusivo dei suoi dati personali.
 
+###### Art. 21A[^3] Diritto all’integrità digitale
+
+<sup>1</sup> Ognuno ha diritto alla tutela della sua integrità digitale.
+
+<sup>2</sup> L’integrità digitale include in particolare il diritto d’essere protetto da un trattamento abusivo dei dati legati alla propria vita digitale, il diritto alla sicurezza nello spazio digitale, il diritto a una vita al di fuori di esso nonché il diritto all’oblio.
+
+<sup>3</sup> Il trattamento di dati personali la cui responsabilità incombe allo Stato può essere effettuato all’estero soltanto se è garantito un livello di protezione adeguato.
+
+<sup>4</sup> Lo Stato promuove l’inclusione digitale e sensibilizza la popolazione alle sfide della digitalizzazione. Si impegna a favore dello sviluppo della sovranità digitale della Svizzera e collabora alla sua attuazione.
+
 ###### Art. 22 Matrimonio, famiglia e altri modi di vita
 
 Ognuno ha il diritto di contrarre matrimonio, di costituire un’unione domestica registrata, di fondare una famiglia o di scegliere un altro modo di vita, da solo o in comune.
@@ -281,6 +291,10 @@ La libertà d’associazione è garantita.
 
 Il diritto all’alloggio è garantito. Chiunque si trovi in stato di bisogno ha il diritto di essere alloggiato in modo appropriato.
 
+###### Art. 38A[^4] Diritto all’alimentazione
+
+Il diritto all’alimentazione è garantito. Ognuno ha diritto a un’alimentazione adeguata e di essere al riparo dalla fame.
+
 ###### Art. 39 Diritto a un livello di vita adeguato
 
 <sup>1</sup> Ognuno ha il diritto alla copertura del proprio fabbisogno vitale per favorire la propria integrazione sociale e professionale.
@@ -349,7 +363,7 @@ Le votazioni hanno luogo il più presto possibile, ma al più tardi un anno dopo
 - b) il rifiuto di un’iniziativa senza controprogetto o l’adozione di un controprogetto laddove l’iniziativa non sia ritirata;
 - c) la scadenza del termine stabilito dalla Costituzione per la trattazione di un’iniziativa;
 - d) l’accertamento da parte del Consiglio di Stato della riuscita formale di una domanda di referendum;
-- e)[^3] l’adozione da parte del Gran Consiglio di una risoluzione di destituzione di un membro del Consiglio di Stato in caso di perdita di fiducia.
+- e)[^5] l’adozione da parte del Gran Consiglio di una risoluzione di destituzione di un membro del Consiglio di Stato in caso di perdita di fiducia.
 
 ###### Art. 47 Diritto di raccogliere firme
 
@@ -363,7 +377,7 @@ Il diritto di utilizzare gratuitamente il suolo pubblico per la raccolta di firm
 
 <sup>3</sup> Sono titolari del diritto di eleggere, votare e firmare iniziative e domande di referendum a livello comunale le persone di nazionalità straniera che hanno compiuto 18 anni e sono legalmente domiciliate in Svizzera da almeno otto anni.
 
-<sup>4</sup> ...[^4]
+<sup>4</sup> …[^6]
 
 ###### Art. 49 Preparazione alla cittadinanza
 
@@ -422,13 +436,13 @@ Il corpo elettorale comunale elegge:
 
 <sup>4</sup> Se un seggio diventa vacante durante un mandato, si procede al più presto a un’elezione complementare. La legge può prevedere eccezioni.
 
-<sup>5</sup> Se il numero di candidature è uguale al numero di seggi da assegnare, l’elezione è tacita. Tale regola non si applica al primo turno dell’elezione del Consiglio di Stato e della deputazione ginevrina al Consiglio degli Stati.[^5]
+<sup>5</sup> Se il numero di candidature è uguale al numero di seggi da assegnare, l’elezione è tacita. Tale regola non si applica al primo turno dell’elezione del Consiglio di Stato e della deputazione ginevrina al Consiglio degli Stati.[^7]
 
 ## Capitolo 3: Iniziativa popolare cantonale
 
 ###### Art. 56 Iniziativa costituzionale
 
-<sup>1</sup> Il tre per cento dei titolari dei diritti politici può presentare al Gran Consiglio una proposta di revisione totale o parziale della Costituzione.[^6]
+<sup>1</sup> Il tre per cento dei titolari dei diritti politici può presentare al Gran Consiglio una proposta di revisione totale o parziale della Costituzione.[^8]
 
 <sup>2</sup> La proposta può rivestire la forma di progetto elaborato (iniziativa elaborata) oppure una forma generica, da elaborare mediante una revisione della Costituzione (iniziativa non elaborata). Un’iniziativa parzialmente elaborata è considerata come non elaborata.
 
@@ -436,7 +450,7 @@ Il corpo elettorale comunale elegge:
 
 ###### Art. 57 Iniziativa legislativa
 
-<sup>1</sup> Il due per cento dei titolari dei diritti politici può presentare al Gran Consiglio una proposta legislativa riguardante qualsiasi materia di competenza dei suoi membri.[^7]
+<sup>1</sup> Il due per cento dei titolari dei diritti politici può presentare al Gran Consiglio una proposta legislativa riguardante qualsiasi materia di competenza dei suoi membri.[^9]
 
 <sup>2</sup> L’iniziativa può essere elaborata o non elaborata. Un’iniziativa parzialmente elaborata è considerata come non elaborata.
 
@@ -498,7 +512,7 @@ Se il corpo elettorale accetta un’iniziativa non elaborata, il Gran Consiglio 
 
 <sup>1</sup> Le revisioni della Costituzione sono sottoposte d’ufficio al corpo elettorale.
 
-<sup>2</sup> Sono sottoposte d’ufficio al corpo elettorale anche le risoluzioni di destituzione di un membro del Consiglio di Stato in caso di perdita di fiducia adottate dal Gran Consiglio.[^8]
+<sup>2</sup> Sono sottoposte d’ufficio al corpo elettorale anche le risoluzioni di destituzione di un membro del Consiglio di Stato in caso di perdita di fiducia adottate dal Gran Consiglio.[^10]
 
 ###### Art. 66 Referendum in materia di risanamento finanziario
 
@@ -510,7 +524,7 @@ Se il corpo elettorale accetta un’iniziativa non elaborata, il Gran Consiglio 
 
 ###### Art. 67 Referendum facoltativo
 
-<sup>1</sup> Le leggi e gli altri atti del Gran Consiglio che prevedono spese sono sottoposti al corpo elettorale se il referendum è chiesto dal due per cento dei titolari dei diritti politici.[^9]
+<sup>1</sup> Le leggi e gli altri atti del Gran Consiglio che prevedono spese sono sottoposti al corpo elettorale se il referendum è chiesto dal due per cento dei titolari dei diritti politici.[^11]
 
 <sup>2</sup>
 
@@ -547,7 +561,7 @@ Può chiedere al Consiglio comunale di deliberare su un oggetto determinato:
 
 - a) il 16 per cento dei titolari dei diritti politici nei Comuni con meno di 5000 titolari dei diritti politici;
 - b) l’8 per cento dei titolari dei diritti politici, ma almeno 800 di loro, nei Comuni in cui si contano da 5000 a 30 000 titolari dei diritti politici;
-- c) il 4 per cento dei titolari dei diritti politici, ma almeno 2400 e al massimo 3200 di loro, nei Comuni con più di 30 000 titolari dei diritti politici.[^10]
+- c) il 4 per cento dei titolari dei diritti politici, ma almeno 2400 e al massimo 3200 di loro, nei Comuni con più di 30 000 titolari dei diritti politici.[^12]
 
 <sup>2</sup> La legge definisce gli ambiti in cui può essere esercitato il diritto di iniziativa.
 
@@ -603,7 +617,7 @@ Le delibere dei Consigli comunali sono sottoposte al voto del corpo elettorale c
 
 - a) 16 per cento dei titolari dei diritti politici nei Comuni con meno di 5000 titolari dei diritti politici;
 - b) 8 per cento dei titolari dei diritti politici, ma almeno 800 di loro, nei Comuni in cui si contano da 5000 a 30 000 titolari dei diritti politici;
-- c) 4 per cento dei titolari dei diritti politici, ma almeno 2400 e al massimo 3200 di loro, nei Comuni con più di 30 000 titolari dei diritti politici.[^11]
+- c) 4 per cento dei titolari dei diritti politici, ma almeno 2400 e al massimo 3200 di loro, nei Comuni con più di 30 000 titolari dei diritti politici.[^13]
 
 <sup>2</sup> È applicabile l’articolo 68.
 
@@ -803,9 +817,9 @@ I membri del Consiglio di Stato esercitano liberamente il loro mandato. Rendono 
 
 <sup>1</sup> Il Consiglio di Stato è un’autorità collegiale.
 
-<sup>2</sup> Nomina ogni anno tra i suoi membri il suo presidente e il suo vicepresidente.[^12]
+<sup>2</sup> Nomina ogni anno tra i suoi membri il suo presidente e il suo vicepresidente.[^14]
 
-<sup>3</sup> Tali mandati non sono rinnovabili l’anno successivo. Il presidente uscente non può essere nominato vicepresidente l’anno successivo.[^13]
+<sup>3</sup> Tali mandati non sono rinnovabili l’anno successivo. Il presidente uscente non può essere nominato vicepresidente l’anno successivo.[^15]
 
 ###### Art. 106 Dipartementi
 
@@ -813,7 +827,7 @@ I membri del Consiglio di Stato esercitano liberamente il loro mandato. Rendono 
 
 <sup>2</sup> Ogni modifica della composizione dei dipartimenti è sottoposta all’approvazione del Gran Consiglio. Esso si esprime mediante decisione durante la seduta che segue la proposta del Consiglio di Stato.
 
-<sup>3</sup> ...[^14]
+<sup>3</sup> …[^16]
 
 ### Sezione 4: Competenza
 
@@ -885,7 +899,7 @@ I Comuni, i partiti politici e le cerchie rappresentative sono invitati a esprim
 
 <sup>2</sup> Il Gran Consiglio elegge la persona responsabile dell’organo di mediazione per la durata della legislatura dopo essersi consultato con il Consiglio di Stato.
 
-### Sezione 5:[^15] Destituzione
+### Sezione 5:[^17] Destituzione
 
 ###### Art. 115A Destituzione in caso di perdita di fiducia
 
@@ -1010,7 +1024,7 @@ La Corte dei conti allestisce ogni anno il proprio preventivo di funzionamento, 
 
 <sup>2</sup> La Corte dei conti può chiedere lo scioglimento dai segreti previsti dalla legge mediante richiesta motivata che fissi i limiti e le finalità dell’indagine.
 
-# Titolo quinto :Organizzazioni territoriali e relazioni esterne
+# Titolo quinto : Organizzazioni territoriali e relazioni esterne
 
 ## Capitolo 1: Comuni
 
@@ -1085,8 +1099,8 @@ I Comuni sottostanno alla vigilanza del Consiglio di Stato che provvede affinch�
 È costituito:
 
 - a) di un Municipio composto di cinque membri nei Comuni con più di 50 000 abitanti;
-- b)[^16] di un Municipio composto di tre membri negli altri Comuni;
-- c)[^17] ...
+- b)[^18] di un Municipio composto di tre membri negli altri Comuni;
+- c)[^19] …
 
 <sup>3</sup> Il Municipio è eletto ogni cinque anni secondo il sistema maggioritario. Il primo turno ha luogo contemporaneamente all’elezione del Consiglio comunale.
 
@@ -1215,9 +1229,9 @@ Le risorse dello Stato sono segnatamente:
 
 <sup>3</sup> Le imposte sulle persone giuridiche sono concepite in modo da preservare la competitività di queste ultime tenendo conto dei loro sforzi intesi a salvaguardare e sviluppare la piena occupazione.
 
-<sup>4</sup> Lo Stato agisce in favore della riduzione della concorrenza fiscale intercantonale.[^18]
+<sup>4</sup> Lo Stato agisce in favore della riduzione della concorrenza fiscale intercantonale.[^20]
 
-<sup>5</sup> Lo Stato combatte la frode e la sottrazione fiscale.[^19]
+<sup>5</sup> Lo Stato combatte la frode e la sottrazione fiscale.[^21]
 
 <sup>6</sup>
 
@@ -1225,7 +1239,7 @@ L’attuazione cantonale delle riforme federali della fiscalità rispetta i prin
 
 - a) preservazione del finanziamento dei servizi pubblici e delle prestazioni in favore della popolazione;
 - b) mantenimento del livello delle entrate fiscali cantonali e comunali;
-- c) rafforzamento della progressività dell’imposta.[^20]
+- c) rafforzamento della progressività dell’imposta.[^22]
 
 ###### Art. 156 Freno all’indebitamento
 
@@ -1359,7 +1373,7 @@ Le autorità cantonali si oppongono con ogni mezzo di cui dispongono e nei limit
 
 <sup>3</sup> Lo Stato sostiene chi assiste membri della famiglia.
 
-###### Art. 174A[^21] Servizio ginevrino per il mantenimento a domicilio (IMAD)[^22]
+###### Art. 174A[^23] Servizio ginevrino per il mantenimento a domicilio (IMAD)[^24]
 
 <sup>1</sup> Il Servizio ginevrino per il mantenimento a domicilio (IMAD) è un ente di diritto pubblico che fornisce prestazioni in favore del mantenimento a domicilio e dell’autonomia delle persone.
 
@@ -1459,11 +1473,11 @@ Lo Stato garantisce la sicurezza e l’ordine pubblico.
 
 <sup>1</sup> Lo Stato promuove un’agricoltura diversificata e di qualità, rispettosa dell’ambiente e di prossimità.
 
-<sup>2</sup> Prende misure al fine di ridurre i rischi connessi all’uso di prodotti fitosanitari. Promuove lo sviluppo di metodi alternativi con cui limitarne l’uso, segnatamente per mezzo di un sostegno economico o tecnico.[^23]
+<sup>2</sup> Prende misure al fine di ridurre i rischi connessi all’uso di prodotti fitosanitari. Promuove lo sviluppo di metodi alternativi con cui limitarne l’uso, segnatamente per mezzo di un sostegno economico o tecnico.[^25]
 
-<sup>3</sup> Promuove i prodotti agricoli del Cantone.[^24]
+<sup>3</sup> Promuove i prodotti agricoli del Cantone.[^26]
 
-<sup>4</sup> Sostiene la formazione e l’impiego nell’agricoltura.[^25]
+<sup>4</sup> Sostiene la formazione e l’impiego nell’agricoltura.[^27]
 
 ###### Art. 188 Consumo
 
@@ -1497,7 +1511,7 @@ Lo Stato assicura l’informazione e la tutela dei consumatori.
 
 <sup>4</sup> Un ente autonomo di diritto pubblico gestisce i trasporti pubblici.
 
-###### Art. 191A[^26] Traffico aereo
+###### Art. 191A[^28] Traffico aereo
 
 <sup>1</sup> L’aeroporto internazionale di Ginevra è un ente di diritto pubblico.
 
@@ -1515,7 +1529,7 @@ Lo Stato assicura l’informazione e la tutela dei consumatori.
 
 <sup>3</sup> Lo Stato può concludere accordi di partenariato con il settore privato.
 
-###### Art. 192A[^27] Trasversale lacustre
+###### Art. 192A[^29] Trasversale lacustre
 
 <sup>1</sup> Per ovviare ai problemi di capacità delle vie di comunicazione, accrescere la prosperità della regione e migliorare la qualità di vita, il Cantone realizza una Trasversale lacustre che permetta di completare la circonvallazione di Ginevra.
 
@@ -1607,7 +1621,9 @@ L’offerta di posti di custodia diurna per bambini in età prescolare è adegua
 
 <sup>2</sup> Fissa l’ammontare minimo degli assegni familiari.
 
-<sup>3</sup> Garantisce, a complemento di quanto previsto dal diritto federale, un congedo di almeno 16 settimane in caso di maternità o di adozione.
+<sup>3</sup> Garantisce, a complemento di quanto previsto dal diritto federale, un’assicurazione finanziata in parti uguali dai datori di lavoro e dai lavoratori di almeno 16 settimane in caso di maternità e di almeno otto settimane per l’altro genitore. Su richiesta congiunta dei due beneficiari dell’assicurazione, lo Stato garantisce la possibilità a uno dei due beneficiari di trasferire due settimane a favore dell’altro beneficiario.[^30]
+
+<sup>4</sup> Il capoverso 3 si applica per analogia in caso di adozione *o di affidamento residenziale permanente*. Il coniuge o il partner registrato del genitore adottivo *o affidatario* beneficia in tal caso dell’assicurazione dell’altro genitore.[^31]
 
 ###### Art. 206 Solidarietà intergenerazionale
 
@@ -1681,7 +1697,7 @@ Lo Stato tiene conto delle esigenze della solidarietà intergenerazionale nella 
 
 ### Sezione 13: Cultura, patrimonio e tempo libero
 
-###### Art. 216[^28] Arte e cultura
+###### Art. 216[^32] Arte e cultura
 
 <sup>1</sup> Lo Stato promuove la creazione artistica e le attività culturali. Ne garantisce la varietà, l’accessibilità e l’insegnamento. Incoraggia gli scambi culturali.
 
@@ -1729,7 +1745,7 @@ Lo Stato tiene conto delle esigenze della solidarietà intergenerazionale nella 
 
 <sup>1</sup> Il controllo esterno dello Stato è assicurato dalla Corte dei Conti.
 
-<sup>2</sup> La revisione dei conti dello Stato è assicurata dalla Corte dei Conti.[^29]
+<sup>2</sup> La revisione dei conti dello Stato è assicurata dalla Corte dei Conti.[^33]
 
 ###### Art. 223 Segreto d’ufficio
 
@@ -1773,7 +1789,7 @@ L’articolo 131 si applica per analogia al controllo e alla verifica interni ol
 
 <sup>2</sup> Le persone private dei diritti politici al momento dell’entrata in vigore della presente Costituzione restano prive di tali diritti fino alla decisione di un’autorità giudiziaria, ma al massimo per tre anni. Possono rivolgersi in qualsiasi momento all’autorità indicata nel capoverso precedente o all’autorità giudiziaria designata dalla legge di applicazione, che deciderà sulla sospensione o meno dei diritti politici e, se del caso, della sua entità.
 
-<sup>3</sup> Le persone private dei diritti politici riacquisiscono immediatamente tali diritti con l’entrata in vigore della legge costituzionale del 29 novembre 2020.[^30]
+<sup>3</sup> Le persone private dei diritti politici riacquisiscono immediatamente tali diritti con l’entrata in vigore della legge costituzionale del 29 novembre 2020.[^34]
 
 ###### Art. 229 Disposizione transitoria degli articoli 56‒64 e 71‒76<br>(Iniziative popolari)
 
@@ -1796,7 +1812,7 @@ All’entrata in vigore della presente Costituzione, la legislazione di cui all�
 - e) la legge sui piani di utilizzazione del suolo, ossia gli articoli 15A‒15G della legge sull’estensione delle vie di comunicazione e la sistemazione dei quartieri o delle località, del 26 giugno 1983;
 - f) gli articoli 10, 17 capoverso 1 e 26 della legge di applicazione del Codice civile svizzero e altre leggi federali in materia civile, del 28 novembre 2010.
 
-###### Art. 231 <sup>(a</sup><sup>)</sup>Disposizione transitoria degli articoli 56 capoverso 1, 57 capoverso 1, 67 capoverso 1, 71 capoverso 1 e 77 capoverso 1
+###### Art. 231 <sup>(a</sup><sup>)</sup> Disposizione transitoria degli articoli 56 capoverso 1, 57 capoverso 1, 67 capoverso 1, 71 capoverso 1 e 77 capoverso 1
 
 Entro 30 giorni dall’entrata in vigore della presente Costituzione, il Consiglio di Stato definisce il numero di firme richieste per la riuscita di un’iniziativa o di una domanda di referendum conformememente agli articoli 56 capoverso 1, 57 capoverso 1, 67 capoverso 1, 71 capoverso 1 e 77 capoverso 1.
 
@@ -2222,8 +2238,10 @@ Diritto(i)
   - – a un ambiente sano 19
   - – a un livello di vita adeguato 39
   - – all’alloggio 38
+  - – all’alimentazione 38A
   - – all’informazione 28
   - – all’integrità 18
+  - – all’integrità digitale 21A
   - – alla formazione 24
   - – alla vita 18
   - – altri modi di vita 22
@@ -2877,32 +2895,36 @@ Voto
 - – segreto del 44
 
 [^1]: Il testo nella lingua originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi. Lo stato corrisponde quindi alla data dell’ultimo decreto dell’AF che accorda la garanzia federale pubblicato nel FF.
-[^3]: Accettato nella votazione popolare il 28 nov. 2021, in vigore dal 1° giu. 2023. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 6 cpv. 1; 2022 2963).
-[^4]: Abrogato nella votazione popolare del 29 nov. 2020, con effetto dal 19 dic. 2020. aranzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 2, 1414).
-[^5]: Accettato in votazione popolare il 25 set. 2016, in vigore dal 22 ott. 2016. Garanzia dell’AF del 5 dic. 2017 (FF 2018 35 art. 4, 2017 4997).
-[^6]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 21 ott. 2017. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 6 3161).
-[^7]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 21 ott. 2017. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 6 3161).
-[^8]: Accettato nella votazione popolare il 28 nov. 2021, in vigore dal 1° giu. 2023. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 6 cpv. 1; 2022 2963).
+[^2]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi.
+[^3]: Accettato nella votazione popolare del 18 giu. 2023, in vigore dall’8 lug. 2023. Garanzia dell’AF del 18 set. 2024 (FF 2024 2375 art. 3,1245).
+[^4]: Accettato nella votazione popolare del 18 giu. 2023, in vigore dall’8 lug. 2023. Garanzia dell’AF del 18 set. 2024 (FF 2024 2375 art. 3,1245).
+[^5]: Accettato nella votazione popolare il 28 nov. 2021, in vigore dal 1° giu. 2023. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 6 cpv. 1; 2022 2963).
+[^6]: Abrogato nella votazione popolare del 29 nov. 2020, con effetto dal 19 dic. 2020. aranzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 2, 1414).
+[^7]: Accettato in votazione popolare il 25 set. 2016, in vigore dal 22 ott. 2016. Garanzia dell’AF del 5 dic. 2017 (FF 2018 35 art. 4, 2017 4997).
+[^8]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 21 ott. 2017. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 6 3161).
 [^9]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 21 ott. 2017. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 6 3161).
-[^10]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 21 ott. 2017. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 6 3161).
+[^10]: Accettato nella votazione popolare il 28 nov. 2021, in vigore dal 1° giu. 2023. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 6 cpv. 1; 2022 2963).
 [^11]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 21 ott. 2017. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 6 3161).
-[^12]: Accettato nella votazione popolare del 27 feb. 2020, in vigore dal 17 ott. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 1, 1414).
-[^13]: Accettato nella votazione popolare del 27 feb. 2020, in vigore dal 17 ott. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 1, 1414).
-[^14]: Abrogato nella votazione popolare del 27 feb. 2020, con effetto dal 17 ott. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 1, 1414).
-[^15]: Accettato nella votazione popolare il 28 nov. 2021, in vigore dal 1° giu. 2023. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 6 cpv. 1; 2022 2963).
-[^16]: Accettato nella votazione popolare il 28 nov. 2021, in vigore dal 1° giu. 2025. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 6 cpv. 1; 2022 2963). Fino al 31 mag. 2025: b. di un Municipio composto di tre membri nei Comuni con più di 3000 abitanti;
-[^17]: Abrogato nella votazione popolare il 28 nov. 2021, con effetto dal 1° giu. 2025. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 6 cpv. 1; 2022 2963). Fino al 31 mag. 2025: c. di un sindaco e di due assessori negli altri Comuni.
-[^18]: Accettato nella votazione popolare del 27 feb. 2020, in vigore dal 17 ott. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 1, 1414).
-[^19]: Accettato nella votazione popolare del 27 feb. 2020, in vigore dal 17 ott. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 1, 1414).
+[^12]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 21 ott. 2017. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 6 3161).
+[^13]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 21 ott. 2017. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 6 3161).
+[^14]: Accettato nella votazione popolare del 27 feb. 2020, in vigore dal 17 ott. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 1, 1414).
+[^15]: Accettato nella votazione popolare del 27 feb. 2020, in vigore dal 17 ott. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 1, 1414).
+[^16]: Abrogato nella votazione popolare del 27 feb. 2020, con effetto dal 17 ott. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 1, 1414).
+[^17]: Accettato nella votazione popolare il 28 nov. 2021, in vigore dal 1° giu. 2023. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 6 cpv. 1; 2022 2963).
+[^18]: Accettato nella votazione popolare il 28 nov. 2021, in vigore dal 1° giu. 2025. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 6 cpv. 1; 2022 2963). Fino al 31 mag. 2025: b. di un Municipio composto di tre membri nei Comuni con più di 3000 abitanti;
+[^19]: Abrogato nella votazione popolare il 28 nov. 2021, con effetto dal 1° giu. 2025. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 6 cpv. 1; 2022 2963). Fino al 31 mag. 2025: c. di un sindaco e di due assessori negli altri Comuni.
 [^20]: Accettato nella votazione popolare del 27 feb. 2020, in vigore dal 17 ott. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 1, 1414).
 [^21]: Accettato nella votazione popolare del 27 feb. 2020, in vigore dal 17 ott. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 1, 1414).
-[^22]: La designazione dell’unità amministrative è stata adeguata in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512).
-[^23]: Accettato nella votazione del 24 ott. 2019, in vigore dal 21 dic. 2019. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 3, 2020 4567).
-[^24]: Accettato nella votazione del 24 ott. 2019, in vigore dal 21 dic. 2019. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 3, 2020 4567).
+[^22]: Accettato nella votazione popolare del 27 feb. 2020, in vigore dal 17 ott. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 1, 1414).
+[^23]: Accettato nella votazione popolare del 27 feb. 2020, in vigore dal 17 ott. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 1, 1414).
+[^24]: La designazione dell’unità amministrative è stata adeguata in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512).
 [^25]: Accettato nella votazione del 24 ott. 2019, in vigore dal 21 dic. 2019. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 3, 2020 4567).
 [^26]: Accettato nella votazione del 24 ott. 2019, in vigore dal 21 dic. 2019. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 3, 2020 4567).
-[^27]: Accettato in votazione popolare il 5 giu. 2016, in vigore dal 2 lug. 2016. Garanzia dell’AF del 12 giu. 2017 (FF 2017 3803 art. 4 lett. b 1307).
-[^28]: Accettato nella votazione popolare del 19 mag. 2019, in vigore dal 15 giu. 2019. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 5 137).
-[^29]: Accettato in votazione popolare il 28 feb. 2016, in vigore dal 30 mar. 2016. Garanzia dell’AF del 12 giu. 2017 (FF 2017 3803 art. 4 lett. a 1307).
-[^30]: Accettato nella votazione popolare del 29 nov. 2020, in vigore dal 19 dic. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 2, 1414).
+[^27]: Accettato nella votazione del 24 ott. 2019, in vigore dal 21 dic. 2019. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 3, 2020 4567).
+[^28]: Accettato nella votazione del 24 ott. 2019, in vigore dal 21 dic. 2019. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 3, 2020 4567).
+[^29]: Accettato in votazione popolare il 5 giu. 2016, in vigore dal 2 lug. 2016. Garanzia dell’AF del 12 giu. 2017 (FF 2017 3803 art. 4 lett. b 1307).
+[^30]: Accettato in votazione popolare il 18 giu. 2023, in vigore dall’8 lug. 2023. Garanzia dell’AF del 22 set. 2026 (FF 2026 3035 art. 1; 2024 1245).
+[^31]: Accettato nella votazione popolare del 18 giu. 2023, in vigore dal 8 lug. 2023. Garanzia dell’AF del 22 set. 2026 ( FF 2026 3035 art. 1; 2024 1245). Gli elementi di testo «ou d’accueil avec hébergement à caractère permanent» («o di affidamento residenziale permanente») e «ou accueillant» («o affidatario») non sono garantiti.
+[^32]: Accettato nella votazione popolare del 19 mag. 2019, in vigore dal 15 giu. 2019. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 5 137).
+[^33]: Accettato in votazione popolare il 28 feb. 2016, in vigore dal 30 mar. 2016. Garanzia dell’AF del 12 giu. 2017 (FF 2017 3803 art. 4 lett. a 1307).
+[^34]: Accettato nella votazione popolare del 29 nov. 2020, in vigore dal 19 dic. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 2, 1414).
