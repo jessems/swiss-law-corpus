@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.3"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2023-07-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.3/versions/2433/show_as_json"
+version: "2023-07-10"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.3/versions/2437/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19835"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Delegationsverordnung
 
 (DelV)
 
-Vom 28. November 2017 (Stand 1. Juli 2023)
+Vom 28. November 2017 (Stand 10. Juli 2023)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -163,7 +163,7 @@ beschliesst:
 - 8. Vollzug des Konkordats über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte vom 12. Mai 1966[^63] (§ 2 Abs. 2 des Kantonsratsbeschlusses über den Beitritt zum Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte vom 12. Mai 1966[^64]);
 - 9. Festlegung der Einzugsgebiete von Abfallanlagen auch für andere Abfälle (§ 17 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz (EG USG) vom 29. Januar 1998[^65]);
 - 10. Öffentlicherklärung von Gewässern und die Nachführung des Verzeichnisses über die öffentlichen Oberflächengewässer im Anhang 1 des Gesetzes über die Gewässer (GewG) (§ 7 Abs. 2 und 4 des Gesetzes über die Gewässer (GewG) vom 25. November 1999[^66]);
-- 11. \* Kreditfreigabe und Zeichnungsberechtigung für Verträge bis 1,5 Millionen Franken (inkl. 8 % MWST), mit Ausnahme der allgemeinen Projektierungen (§ 3 Abs. 3 des Kantonsratsbeschlusses über das Strassenbauprogramm 2014–2022 (erstreckt bis 2026) vom 28. August 2014[^67]);
+- 11. \* Kreditfreigabe und Zeichnungsberechtigung für Verträge bis 3,0 Millionen Franken (inkl. MWST) (§ 4 Abs. 2 des Kantonsratsbeschlusses über das Strassenbauprogramm 2023–2030 vom 30. März 2023[^67]);
 - 12. \* Erlass von Belegungsvorschriften (§ 7 Abs. 4 des Gesetzes über die Förderung von preisgünstigem Wohnraum (Wohnraumförderungsgesetz, WFG) vom 30. Januar 2003[^68]);
 - 13. \* Erlass der Grundsätze im Verbundtarif (§ 4 Abs. 2 Bst. e des Gesetzes über den öffentlichen Verkehr vom 22. Februar 2007[^69]).
 
@@ -283,6 +283,7 @@ GS 2017/075
 | 09.05.2023 | 01.07.2023 | § 4 Abs. 1, 10. | aufgehoben | GS 2023/020 |
 | 09.05.2023 | 01.07.2023 | § 5 Abs. 1, 2. | aufgehoben | GS 2023/020 |
 | 09.05.2023 | 01.07.2023 | § 8 Abs. 1, 1. | aufgehoben | GS 2023/020 |
+| 06.06.2023 | 10.07.2023 | § 7 Abs. 1, 11. | geändert | GS 2023/025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -327,6 +328,7 @@ GS 2017/075
 | § 7 Abs. 1, 1. | 20.11.2018 | 01.01.2019 | aufgehoben | GS 2018/056 |
 | § 7 Abs. 1, 2. | 20.11.2018 | 01.01.2019 | aufgehoben | GS 2018/056 |
 | § 7 Abs. 1, 11. | 12.03.2019 | 23.03.2019 | geändert | GS 2019/020 |
+| § 7 Abs. 1, 11. | 06.06.2023 | 10.07.2023 | geändert | GS 2023/025 |
 | § 7 Abs. 1, 12. | 12.03.2019 | 23.03.2019 | eingefügt | GS 2019/020 |
 | § 7 Abs. 1, 13. | 12.03.2019 | 23.03.2019 | eingefügt | GS 2019/020 |
 | § 8 Abs. 1 | 19.10.2021 | 23.10.2021 | geändert | GS 2021/050 |
@@ -410,7 +412,7 @@ GS 2017/075
 [^64]: BGS 752.5-A1
 [^65]: BGS 811.1
 [^66]: BGS 731.1
-[^67]: BGS 751.12
+[^67]: BGS 751.xx
 [^68]: BGS 851.211
 [^69]: BGS 751.31
 [^70]: BGS 154.11
