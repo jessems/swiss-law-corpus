@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.3"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/230833/de"
+version: "2023-07-10"
+source: "https://www.lexfind.ch/tolv/236494/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19835"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Delegationsverordnung
 (DelV)
-Vom 28. November 2017 (Stand 1. Juli 2023)
+Vom 28. November 2017 (Stand 10. Juli 2023)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 6 Abs. 1 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz, OG) vom 29. Oktober 19981),
@@ -31,7 +31,7 @@ Personalgeschäfte
 Die Direktionen und die Staatskanzlei entscheiden erstinstanzlich über individuelle Personalgeschäfte der ihnen unterstellten Mitarbeiterinnen und
 Mitarbeiter inklusive kantonale Schulen gestützt auf das Gesetz über das
 Arbeitsverhältnis des Staatspersonals (Personalgesetz) vom 1. September
-19942) und die Vollziehungsverordnung zum Gesetz über das Arbeitsverhältnis des Staatspersonals (Personalverordnung) vom 12. Dezember 19943).
+19942) und die Vollziehungsverordnung zum Gesetz über das Arbeitsverhältnis des Staatspersonals (Personalverordnung) vom 12. Dezember 1994 3).
 Vorbehalten bleiben Abs. 2 und 3. *
 2
 Der Regierungsrat entscheidet
@@ -131,6 +131,8 @@ BGS 162.1
 3
 
 153.3
+4
+
 Die zuständige Direktion kann in folgenden Fällen über Einsprachen, Verwaltungsbeschwerden, Stimmrechtsbeschwerden, Rechtsverweigerungsund Aufsichtsbeschwerden, die an den Regierungsrat gerichtet sind, entscheiden (§ 6 Abs. 1 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz; VRG) vom 1. April 19761)): *
 1.
 Der Regierungsrat ist offensichtlich nicht zuständig.
@@ -163,7 +165,6 @@ des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspfleg
 Wird gegen einen Entscheid des Regierungsrats ein Rechtsmittel ergriffen,
 vertritt die instruierende Direktion oder die instruierende Staatskanzlei den
 Regierungsrat als Vorinstanz im Rechtsmittelverfahren. *
-4
 
 1)
 2)
@@ -174,13 +175,13 @@ BGS 162.1
 BGS 162.1
 
 153.3
+7
+
 Die Staatskanzlei nimmt die gegen den Kanton zugestellten Zahlungsbefehle entgegen. Sie ist zur Erhebung des Rechtsvorschlags berechtigt und
 verpflichtet. Der Regierungsrat regelt die Zuständigkeiten und Abläufe in
 einem Beschluss. *
 8
 Im Übrigen vertritt die zuständige Direktion den Kanton in Schuldbetreibungs- und Konkurssachen. *
-7
-
 § 4
 Direktion des Innern
 1
@@ -573,9 +574,8 @@ Festlegung der Einzugsgebiete von Abfallanlagen auch für andere Abfälle (§ 17
 den Umweltschutz (EG USG) vom 29. Januar 19983));
 10. Öffentlicherklärung von Gewässern und die Nachführung des Verzeichnisses über die öffentlichen Oberflächengewässer im Anhang 1
 des Gesetzes über die Gewässer (GewG) (§ 7 Abs. 2 und 4 des Gesetzes über die Gewässer (GewG) vom 25. November 19994));
-11. * Kreditfreigabe und Zeichnungsberechtigung für Verträge bis 1,5 Millionen Franken (inkl. 8 % MWST), mit Ausnahme der allgemeinen
-Projektierungen (§ 3 Abs. 3 des Kantonsratsbeschlusses über das
-Strassenbauprogramm 2014–2022 (erstreckt bis 2026) vom 28. August 20145));
+11. * Kreditfreigabe und Zeichnungsberechtigung für Verträge bis 3,0 Millionen Franken (inkl. MWST) (§ 4 Abs. 2 des Kantonsratsbeschlusses
+über das Strassenbauprogramm 2023–2030 vom 30. März 20235));
 12. * Erlass von Belegungsvorschriften (§ 7 Abs. 4 des Gesetzes über die
 Förderung von preisgünstigem Wohnraum (Wohnraumförderungsgesetz, WFG) vom 30. Januar 20036));
 13. * Erlass der Grundsätze im Verbundtarif (§ 4 Abs. 2 Bst. e des Gesetzes
@@ -589,6 +589,9 @@ Die Sicherheitsdirektion entscheidet über folgende Geschäfte: *
 Vertretung des Kantons Zug in Zivilverfahren (§§ 18 Abs. 1 und 2 sowie 21 des Gesetzes über die Verantwortlichkeit der Gemeinwesen,
 Behördemitglieder und Beamten (Verantwortlichkeitsgesetz) vom
 1. Februar 19798));
+3.
+Anträge für einen IKAPOL-Einsatz an das Konkordat gestützt auf
+Art. 9 Abs. 1 der Vereinbarung über die interkantonalen Polizeieinsätze (IKAPOL) vom 6. April 20069);
 
 1)
 2)
@@ -598,59 +601,56 @@ Behördemitglieder und Beamten (Verantwortlichkeitsgesetz) vom
 6)
 7)
 8)
+9)
 
 BGS 752.5
 BGS 752.5-A1
 BGS 811.1
 BGS 731.1
-BGS 751.12
+BGS 751.xx
 BGS 851.211
 BGS 751.31
 BGS 154.11
+BGS 511.61
 
 13
 
 153.3
-3.
 4.
 
-Anträge für einen IKAPOL-Einsatz an das Konkordat gestützt auf
-Art. 9 Abs. 1 der Vereinbarung über die interkantonalen Polizeieinsätze (IKAPOL) vom 6. April 20069);
 Vereinbarungen zur Übertragung von Aufgaben (Leistungskauf) im
 nicht-hoheitlichen Bereich gemäss Art. 15 Abs. 1 des Konkordats über
 die Grundlagen der Polizei-Zusammenarbeit in der Zentralschweiz
-(Polizeikonkordat Zentralschweiz) vom 6. November 20092) sowie
+(Polizeikonkordat Zentralschweiz) vom 6. November 20091) sowie
 § 2 Abs. 3 des Gesetzes über die Organisation der Staatsverwaltung
-(Organisationsgesetz, OG) vom 29. Oktober 19983).
+(Organisationsgesetz, OG) vom 29. Oktober 19982).
 
 § 9
 Gesundheitsdirektion
 1
 Die Gesundheitsdirektion entscheidet über folgende Geschäfte: *
 1. * Beschluss betreffend Verwendung der Mittel aus dem Alkoholzehntel
-(Art. 131 Abs. 3 der Bundesverfassung der Schweizerischen Eidgenossenschaft (BV) vom 18. April 19994) und Art. 45 Abs. 2 des Bundesgesetzes über die gebrannten Wasser (Alkoholgesetz; AlkG) vom
-21. Juni 19325));
+(Art. 131 Abs. 3 der Bundesverfassung der Schweizerischen Eidgenossenschaft (BV) vom 18. April 19993) und Art. 45 Abs. 2 des Bundesgesetzes über die gebrannten Wasser (Alkoholgesetz; AlkG) vom
+21. Juni 19324));
 2. * Genehmigung der die Durchführung der Ergänzungsleistungen betreffenden Verwaltungskosten (§ 15 des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
-Invalidenversicherung (EG ELG) vom 8. Mai 20086) sowie Veranlassung ihrer Vergütung an die Ausgleichskasse Zug;
+Invalidenversicherung (EG ELG) vom 8. Mai 2008 5) sowie Veranlassung ihrer Vergütung an die Ausgleichskasse Zug;
 3. * Kenntnisnahme der Jahresrechnungen
 a) der Ausgleichskasse und der IV-Stelle (§ 3 Abs. 2 Bst. a des
 Einführungsgesetzes zu den Bundesgesetzen über die Altersund Hinterlassenenversicherung und die Invalidenversicherung
-vom 28. Januar 19937);
+vom 28. Januar 19936);
 b) der Familienausgleichskasse (§ 5 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über die Familienzulagen (FamZG) vom
-30. April 20098).
+30. April 20097).
 
-9)
+1)
 2)
 3)
 4)
 5)
 6)
 7)
-8)
 
 14
 
-BGS 511.61
 BGS 511.1
 BGS 153.1
 SR 101
@@ -960,6 +960,7 @@ Beschluss
 09.05.2023
 09.05.2023
 09.05.2023
+06.06.2023
 
 18
 
@@ -983,6 +984,7 @@ Inkrafttreten
 01.07.2023
 01.07.2023
 01.07.2023
+10.07.2023
 
 Element
 § 5 Abs. 1
@@ -1004,6 +1006,7 @@ Element
 § 4 Abs. 1, 10.
 § 5 Abs. 1, 2.
 § 8 Abs. 1, 1.
+§ 7 Abs. 1, 11.
 
 Änderung
 geändert
@@ -1025,6 +1028,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 
 GS Fundstelle
 GS 2021/050
@@ -1046,6 +1050,7 @@ GS 2023/020
 GS 2023/020
 GS 2023/020
 GS 2023/020
+GS 2023/025
 
 153.3
 
@@ -1247,6 +1252,7 @@ Element
 § 7 Abs. 1, 1.
 § 7 Abs. 1, 2.
 § 7 Abs. 1, 11.
+§ 7 Abs. 1, 11.
 § 7 Abs. 1, 12.
 § 7 Abs. 1, 13.
 § 8 Abs. 1
@@ -1270,6 +1276,7 @@ Beschluss
 20.11.2018
 20.11.2018
 12.03.2019
+06.06.2023
 12.03.2019
 12.03.2019
 19.10.2021
@@ -1291,6 +1298,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 23.03.2019
+10.07.2023
 23.03.2019
 23.03.2019
 23.10.2021
@@ -1311,6 +1319,7 @@ Inkrafttreten
 Änderung
 aufgehoben
 aufgehoben
+geändert
 geändert
 eingefügt
 eingefügt
@@ -1333,6 +1342,7 @@ GS Fundstelle
 GS 2018/056
 GS 2018/056
 GS 2019/020
+GS 2023/025
 GS 2019/020
 GS 2019/020
 GS 2021/050
