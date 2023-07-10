@@ -4,8 +4,8 @@ sr: "0.192.110.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/702_702_702"
 title: "Terzo protocollo addizionale del 6 marzo 1959 all'Accordo generale su i privilegi e le immunità del Consiglio d'Europa (con Statuto del Fondo di ristabilimento e Allegato)"
 lang: "it"
-version: "2019-04-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/702_702_702/20190418/it/xml/fedlex-data-admin-ch-eli-cc-1974-702_702_702-20190418-it-xml-2.xml"
+version: "2023-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/702_702_702/20230711/it/xml/fedlex-data-admin-ch-eli-cc-1974-702_702_702-20230711-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Istrumento d’adesione depositato dalla Svizzera il 13 dicembre 1973
 
 Entrato in vigore per la Svizzera il lo gennaio 1974
 
-(Stato 18 aprile 2019)
+(Stato 11 luglio 2023)
 
 *I Governi firmatari, Membri del Consiglio d’Europa, firmatari dell’Accordo gener**a**le su i privilegi e le immunità del Consiglio d’Europa*[^2]*o Parti di questo Accordo e nel contempo Membri del Fondo di ristabilimento del Consiglio d’Europa per i rif**u**giati nazionali e gli eccedenti di popolazione;*
 
@@ -177,10 +177,11 @@ Il Segretario Generale ne comunicherà copie, certificate conformi, a tutti i Go
 
 (Seguono le firme)
 
-Campo d’applicazione del Protocollo il 18 aprile 2019
+Campo d’applicazione del Protocollo l’11 luglio 2023
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Andorra* | 20 marzo | 2023 A | 20 marzo | 2023 |
 | Belgio | 26 ottobre | 1962 | 15 marzo | 1963 |
 | Bosnia e Erzegovina | 17 novembre | 2005 A | 17 novembre | 2005 |
 | Bulgaria | 31 ottobre | 2008 A | 31 ottobre | 2008 |
@@ -206,6 +207,7 @@ Campo d’applicazione del Protocollo il 18 aprile 2019
 | Paesi Bassi<sup>*</sup> | 8 agosto | 1978 A | 8 agosto | 1978 |
 | Polonia<sup>*</sup> | 17 dicembre | 2018 A | 17 dicembre | 2018 |
 | Romania | 14 febbraio | 2017 A | 14 febbraio | 2017 |
+| San Marino | 26 agosto | 2020 A | 26 agosto | 2020 |
 | Slovacchia | 21 ottobre | 2016 A | 21 ottobre | 2016 |
 | Slovenia | 18 marzo | 1997 A | 18 marzo | 1997 |
 | Spagna<sup>*</sup> | 16 dicembre | 1996 A | 16 dicembre | 1996 |
@@ -213,11 +215,11 @@ Campo d’applicazione del Protocollo il 18 aprile 2019
 | Svizzera<sup>*</sup> | 13 dicembre | 1973 A | 1° gennaio | 1974 |
 | Turchia | 16 gennaio | 1975 | 16 gennaio | 1975 |
 | Ungheria | 2 settembre | 2004 A | 2 settembre | 2004 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, accetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna |  |  |  |  |
 
 # Riserve e dichiarazioni
 
-Svizzera**[^5]**
+Svizzera[^5]
 
 Articolo 7 comma 2 per quel che concerne l’esonero delle imposte, la Confederazione Svizzera non è in grado d’accordare ai prestiti del Fondo di ristabilimento vantaggi superiori a quelli spettanti ai propri prestiti. Il comma 2 dell’articolo 7 non comporta quindi, per questo Governo, alcun obbligo d’emanare i disposti ivi previsti.
 

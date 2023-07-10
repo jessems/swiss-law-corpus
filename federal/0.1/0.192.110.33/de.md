@@ -4,28 +4,28 @@ sr: "0.192.110.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/702_702_702"
 title: "Drittes Zusatzprotokoll vom 6. März 1959 zum Allgemeinen Abkommen über die Vorrechte und Befreiungen des Europarates (mit der Satzung des Wiedereingliederungsfonds und einer Anlage)"
 lang: "de"
-version: "2019-04-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/702_702_702/20190418/de/xml/fedlex-data-admin-ch-eli-cc-1974-702_702_702-20190418-de-xml-2.xml"
+version: "2023-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/702_702_702/20230711/de/xml/fedlex-data-admin-ch-eli-cc-1974-702_702_702-20230711-de-xml-3.xml"
 format: "akn"
 ---
 
-Nicht löschen bitte "[^1] " !!
-
 0.192.110.33
+
+AS **1974** 702; BBl **1973** I 349
 
 Übersetzung
 
 Drittes Zusatzprotokoll <br>zum Allgemeinen Abkommen <br>über die Vorrechte und Befreiungen des Europarats
 
-Abgeschlossen in Strassburg am 6. März 1959 <br>Von der Bundesversammlung genehmigt am 27. September 1973[^2] <br>Schweizerische Beitrittsurkunde hinterlegt am 13. Dezember 1973 <br>In Kraft getreten für die Schweiz am 1. Januar 1974
+Abgeschlossen in Strassburg am 6. März 1959 <br>Von der Bundesversammlung genehmigt am 27. September 1973[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 13. Dezember 1973 <br>In Kraft getreten für die Schweiz am 1. Januar 1974
 
-(Stand am 18. April 2019)
+(Stand am 11. Juli 2023)
 
-Die Unterzeichnerregierungen als Mitglieder des Europarats, Unterzeichner des Allgemeinen Abkommens über die Vorrechte und Befreiungen des Europarats*[^3]* oder Parteien dieses Abkommens und zugleich Mitglieder des Wiedereingliederungsfonds des Europarats für nationale Flüchtlinge und Bevölkerungsüberschüsse,
+Die Unterzeichnerregierungen als Mitglieder des Europarats, Unterzeichner des Allgemeinen Abkommens über die Vorrechte und Befreiungen des Europarats[^2] oder Parteien dieses Abkommens und zugleich Mitglieder des Wiedereingliederungsfonds des Europarats für nationale Flüchtlinge und Bevölkerungsüberschüsse,
 
-im Hinblick auf die Artikel 1 und 9 (g) der Satzung des genannten Fonds[^4];
+im Hinblick auf die Artikel 1 und 9 (g) der Satzung des genannten Fonds[^3];
 
-im Hinblick auf Artikel 40 der Satzung des Europarats[^5];
+im Hinblick auf Artikel 40 der Satzung des Europarats[^4];
 
 in dem Wunsch, die Rechtsordnung für die Vermögenswerte, die Guthaben und die Geschäftstätigkeit des Wiedereingliederungsfonds sowie die Rechtsstellung seiner Organe und Bediensteten festzulegen,
 
@@ -168,10 +168,11 @@ Geschehen zu Strassburg am 6. März 1959 in französischer und englischer Sprach
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 18. April 2019
+Geltungsbereich des Protokolls am 11. Juli 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| Andorra* | 20. März | 2023 B | 20. März | 2023 |
 | Belgien | 26. Oktober | 1962 | 15. März | 1963 |
 | Bosnien und Herzegowina | 17. November | 2005 B | 17. November | 2005 |
 | Bulgarien | 31. Oktober | 2008 B | 31. Oktober | 2008 |
@@ -195,6 +196,7 @@ Geltungsbereich am 18. April 2019
 | Niederlande* | 8. August | 1978 B | 8. August | 1978 |
 | Polen* | 17. Dezember | 2018 B | 17. Dezember | 2018 |
 | Rumänien | 14. Februar | 2017 B | 14. Februar | 2017 |
+| San Marino | 26. August | 2020 B | 26. August | 2020 |
 | Schweden* | 18. September | 1992 B | 18. September | 1992 |
 | Schweiz* | 13. Dezember | 1973 B | 1. Januar | 1974 |
 | Slowenien | 18. März | 1997 B | 18. März | 1997 |
@@ -204,11 +206,11 @@ Geltungsbereich am 18. April 2019
 | Türkei | 16. Januar | 1975 | 16. Januar | 1975 |
 | Ungarn | 2. September | 2004 B | 2. September | 2004 |
 | Zypern | 30. November | 1967 B | 30. November | 1967 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme derjenigen der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für <br>Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme derjenigen der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 # Vorbehalte und Erklärungen
 
-Schweiz**[^6]**
+Schweiz[^5]
 
 Zu Artikel 7 Absatz 2: Was die Steuerbefreiung anbelangt, kann die Schweiz den Anleihen des Wiedereingliederungsfonds keine weitergehenden Vorteile gewähren als die, welche sie ihren eigenen Anleihen zugesteht. Artikel 7 Absatz 2 kann demzufolge für die Schweiz keine Verpflichtung enthalten, die in diesem Absatz vorgesehenen Massnahmen zu ergreifen.
 
@@ -218,7 +220,7 @@ Anlage
 
 # Satzung<br>des Wiedereingliederungsfonds des Europarats
 
-Von der Bundesversammlung genehmigt am 27. September 1973[^7] <br>In Kraft getreten für die Schweiz am 1. Januar 1974
+Von der Bundesversammlung genehmigt am 27. September 1973[^6] <br>In Kraft getreten für die Schweiz am 1. Januar 1974
 
 ###### Art. 1 Errichtung des Fonds
 
@@ -274,7 +276,7 @@ Der Fonds gewährt folgende Arten von Darlehen:
 - (i) Darlehen an die Mitgliedsregierungen des Fonds;
 - (ii) Darlehen, für die eine Mitgliedsregierung des Fonds Bürgschaft leistet und die einer von diesem Mitglied anerkannten juristischen Person gewährt werden;
 - (iii) Darlehen, für die eine Mitgliedsregierung des Fonds Bürgschaft leistet und welche Auswanderern durch Vermittlung des Mitglieds oder durch Vermittlung einer von diesem Mitglied anerkannten juristischen Person gewährt werden;
-- (iv) Darlehen, die einer von einer Mitgliedsregierung des Fonds anerkannten juristischen Person gewährt werden, wenn der Verwaltungsrat der Auffassung ist, dass ausreichende Bürgschaften für das beantragte Darlehen vorhanden sind, und dass sie den in Paragraph 3 bezeichneten Bedingungen für die in den Ziffern (i), (ii) und (iii) vorgesehenen Darlehen entsprechen[^8].
+- (iv) Darlehen, die einer von einer Mitgliedsregierung des Fonds anerkannten juristischen Person gewährt werden, wenn der Verwaltungsrat der Auffassung ist, dass ausreichende Bürgschaften für das beantragte Darlehen vorhanden sind, und dass sie den in Paragraph 3 bezeichneten Bedingungen für die in den Ziffern (i), (ii) und (iii) vorgesehenen Darlehen entsprechen[^7].
 
 ### § 2– Bürgschaften
 
@@ -467,7 +469,7 @@ Der Generalsekretär des Europarats übermittelt jedem Mitglied des Rates und je
 
 Anlage
 
-# Beitragstabelle zum «Wiedereingliederungsfonds des <br>Europarats» unter Zugrundelegung <br>eines Gesamtbetrages von 10 000 000 Dollar[^9]
+# Beitragstabelle zum «Wiedereingliederungsfonds des <br>Europarats» unter Zugrundelegung <br>eines Gesamtbetrages von 10 000 000 Dollar[^8]
 
 | Prozentuale<br>Aufteilung<br>(1955) | Anzahl der<br>jeweils auf<br>1000 Dollar<br>lautenden<br>Anteilscheine |  | Wechselkurs (1.1.1955) | Beiträge in der<br>jeweiligen<br>Landeswährung |  |  |
 |---|---|---|---|---|---|---|
@@ -534,12 +536,11 @@ Geltungsbereich der Satzung am 1. Oktober 2012
 | Ungarn | 10. März | 1998 |
 | Zypern | 18. Oktober | 1962 |
 
-[^1]: AS 1974 702; BBl 1973 I 349
-[^2]: Art. 2 Abs. 1 des BB vom 27. Sept. 1973 (AS 1974 700)
-[^3]: SR 0.192.110.3
-[^4]: Der Wortlaut der Satzung des Fonds ist in der Anlage wiedergegeben.
-[^5]: SR 0.192.030
-[^6]: Art. 2 Abs. 1 des BB vom 27. Sept. 1973 (AS 1974 700)
-[^7]: Art. 1 Abs. 1 des BB vom 27. Sept. 1973 (AS 1974 700)
-[^8]: Resolution 11 (1957) des Direktionskomitees.
-[^9]: Die Schweiz hat Anteilscheine für einen kapitalisierbaren Betrag von 180 000 Dollar gezeichnet. (Art. 1 des BB vom 28. Sept. 1978 – SR 192.11).
+[^1]: Art. 2 Abs. 1 des BB vom 27. Sept. 1973 (AS 1974 700)
+[^2]: SR 0.192.110.3
+[^3]: Der Wortlaut der Satzung des Fonds ist in der Anlage wiedergegeben.
+[^4]: SR 0.192.030
+[^5]: Art. 2 Abs. 1 des BB vom 27. Sept. 1973 (AS 1974 700)
+[^6]: Art. 1 Abs. 1 des BB vom 27. Sept. 1973 (AS 1974 700)
+[^7]: Resolution 11 (1957) des Direktionskomitees.
+[^8]: Die Schweiz hat Anteilscheine für einen kapitalisierbaren Betrag von 180 000 Dollar gezeichnet. (Art. 1 des BB vom 28. Sept. 1978 – SR 192.11).
