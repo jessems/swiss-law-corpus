@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 24.01"
 title: "Règlement sur l’organisation des institutions de droit public"
 lang: "fr"
-version: "2020-12-23"
-source: "https://www.lexfind.ch/tolv/218170/fr"
+version: "2023-07-12"
+source: "https://www.lexfind.ch/tolv/231091/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32056"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 23 décembre 2020
+Dernières modifications au 12 juillet 2023
 
 Règlement sur l’organisation des
 institutions de droit public
@@ -67,11 +67,14 @@ Art. 4A(6) Recours à la vidéoconférence
 1 Les séances peuvent être tenues par vidéoconférence, lorsque deux tiers des membres du conseil y
 consentent ou que de justes motifs le commandent, notamment en cas d’urgence ou d’épidémie.
 2 Le président apprécie l’existence de justes motifs.
+Art. 4B(6)
+
+Décisions par voie de circulation
 Source SILGENEVE PUBLIC, 1
 
 rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public (ROIDP)
-Art. 4B(6) Décisions par voie de circulation
 1 Les décisions du conseil peuvent être prises par voie de circulation, par lettre, courrier électronique ou autre
+
 moyen analogue, aux conditions cumulatives suivantes :
 a) les propositions de décisions ont été communiquées à tous les membres du conseil, ainsi qu’aux
 personnes y participant avec une voix consultative;
@@ -215,6 +218,8 @@ c) membre
 200 francs par
 séance
 3 Il n’y a pas d’indemnités forfaitaires pour frais.
+Art. 10(1)
+
 Fondation pour l’exploitation de pensions pour personnes âgées « La Vespérale » (art. 3, al.
 1, lettre l, et 22, al. 1, de la loi)
 1 La rémunération annuelle des membres du conseil de la Fondation pour l’exploitation de pensions pour
@@ -234,8 +239,6 @@ b) vice-président
 c) membre
 65 francs par heure
 3 Il n’y a pas d’indemnités forfaitaires pour frais.
-Art. 10(1)
-
 Art. 11(1) Fondation Eclosion (art. 3, al. 1, lettre s, et 22, al. 1, de la loi)
 1 La rémunération annuelle des membres du conseil de la Fondation Eclosion est fixée comme suit :
 a) président
@@ -291,6 +294,8 @@ socioculturelle, du 15 mai 1998)
 Les montants de la rémunération indiqués à l’article 6 sont applicables aux membres des conseils de l’office
 cantonal des assurances sociales, de la Fondation officielle de la jeunesse et de la Fondation genevoise pour
 l’animation socioculturelle.
+Art. 14(1)
+
 Rentes genevoises (art. 22, al. 1, de la loi, ainsi qu’art. 6, al. 2, de la loi concernant les
 Rentes genevoises – Assurance pour la vieillesse, du 3 décembre 1992)
 1 La rémunération annuelle des membres du conseil d’administration des Rentes genevoises est fixée comme
@@ -316,8 +321,6 @@ d) membre
 500 francs par
 séance
 3 Il n’y a pas d’indemnités forfaitaires pour frais.
-Art. 14(1)
-
 [Art. 15, 16, 17, 18](3)
 Art. 19(1)
 
@@ -365,6 +368,8 @@ c) membre
 500 francs par
 séance
 3 Il n’y a pas d’indemnités forfaitaires pour frais.
+Art. 21(1)
+
 Fonds cantonal de compensation de l’assurance-maternité (art. 22, al. 1, de la loi ainsi
 qu’art. 13, al. 6, de la loi instituant une assurance en cas de maternité et d’adoption, du 21
 avril 2005)
@@ -381,8 +386,6 @@ aucun
 b) membre
 65 francs par heure
 3 Il n’y a pas d’indemnités forfaitaires pour frais.
-Art. 21(1)
-
 Art. 22(1)
 
 Fonds cantonal de compensation des allocations familiales (art. 22, al. 1, de la loi ainsi
@@ -400,13 +403,13 @@ aucun
 b) membre
 65 francs par heure
 3 Il n’y a pas d’indemnités forfaitaires pour frais.
+Art. 23(1)
+
 Fondation de droit public du musée d’art moderne et contemporain – Fondamco (art. 22, al.
 1, de la loi ainsi qu’art. 12A de la loi relative à la création de la Fondation de droit public du
 musée d’art moderne et contemporain – Fondamco, du 17 décembre 2004)
 1 Les membres du conseil de la Fondation de droit public du musée d’art moderne et contemporain – Fondamco
 ne sont pas rémunérés.
-Art. 23(1)
-
 Source SILGENEVE PUBLIC, 5
 
 rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public (ROIDP)
@@ -488,6 +491,16 @@ ayant le droit de vote.
 6 Les institutions peuvent faire appel au service des votations et élections notamment pour le dépouillement ou
 le vote électronique. L’article 33 du règlement d’application de la loi sur l’exercice des droits politiques, du
 12 décembre 1994, est applicable.
+Art. 31A(8) Respect de la parité : principe (art. 15, al. 3, et 15A à 15C de la loi)
+1 Lorsque plusieurs personnes doivent être élues, il doit y avoir autant de candidates élues que de candidats
+élus.
+2 Si le nombre de personnes à élire est impair, seul est admis un écart d’une personne entre les candidates
+élues et les candidats élus.
+Art. 31B(8) Respect de la parité : procédure (art. 15, al. 3, et 15A à 15C de la loi)
+1 Lorsque plusieurs personnes doivent être élues, deux élections distinctes ont lieu simultanément pour élire,
+d’une part, les candidates et, d’autre part, les candidats.
+2 Si le nombre de personnes à élire est impair, sont élus un même nombre de candidates que de candidats
+ainsi que la première candidate ou le premier candidat des viennent-ensuite qui a obtenu le plus de voix.
 Art. 32(1) Réglementation subsidiaire (art. 39 et 47, al. 3, de la loi)
 A défaut de règles spécifiques, la procédure prévue par la loi sur l’exercice de droits politiques, du 15 octobre
 1982, s’applique.
@@ -527,14 +540,6 @@ institutions de droit public
 Modifications :
 1. n. : (d. : chap. II-IV >> chap. III-V)
 chap. II, (d. : 5-14 >> 26-35) 5, 6, 7, 8, 9,
-10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20,
-21, 22, 23, 24, 25, 34/c, 36
-2. n.t. : 15/1
-3. a. : 15, 16, 17, 18, 24/6
-4. n.t. : 11/1b
-5. n.t. : 6 (note), 6/1 phr. 1
-6. n. : 4A, 4B
-7. n. : 25A
 
 Date
 d'adoption
@@ -550,12 +555,26 @@ vigueur
 
 29.08.2018
 
+Source SILGENEVE PUBLIC, 7
+
+rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public (ROIDP)
+10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20,
+21, 22, 23, 24, 25, 34/c, 36
+2. n.t. : 15/1
+3. a. : 15, 16, 17, 18, 24/6
+4. n.t. : 11/1b
+5. n.t. : 6 (note), 6/1 phr. 1
+6. n. : 4A, 4B
+7. n. : 25A
+8. n. : 31A, 31B
+
 14.11.2018
 30.01.2019
 12.06.2019
 27.11.2019
 30.09.2020
 16.12.2020
+05.07.2023
 
 01.01.2019
 06.02.2019
@@ -563,5 +582,6 @@ vigueur
 04.12.2019
 06.10.2020
 23.12.2020
+12.07.2023
 
-Source SILGENEVE PUBLIC, 7
+Source SILGENEVE PUBLIC, 8
