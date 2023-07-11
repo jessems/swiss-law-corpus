@@ -4,8 +4,8 @@ sr: "0.360.514.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/322"
 title: "Vertrag vom 15. Dezember 2004 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über die Zusammenarbeit im Rahmen der schweizerischen Informationssysteme für Fingerabdrücke und DNA-Profile (mit Anlage)"
 lang: "de"
-version: "2016-05-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/322/20160520/de/xml/fedlex-data-admin-ch-eli-cc-2006-322-20160520-de-xml-2.xml"
+version: "2023-07-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/322/20230712/de/xml/fedlex-data-admin-ch-eli-cc-2006-322-20230712-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Vertrag<br>zwischen der Schweizerischen Eidgenossenschaft und <br>dem Fürstentu
 
 Abgeschlossen am 15. Dezember 2004 <br>Von der Bundesversammlung genehmigt am 16. Dezember 2005[^1] <br>Ratifikationsurkunden ausgetauscht am 30. April 2006 <br>In Kraft getreten am 1. Mai 2006
 
-(Stand am 20. Mai 2016)
+(Stand am 12. Juli 2023)
 
 Die Schweizerische Eidgenossenschaft <br>und <br>das Fürstentum Liechtenstein,
 
@@ -145,10 +145,11 @@ Anlage
 
 | SR Nr. | Erlass | AS |
 |---|---|---|
-| 312.0 | Schweizerische Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO) *anwendbar* sind Art. 255–259 zur DNA-Analyse betr. die Probenahme und die Profilerstellung im Rahmen eines Strafverfahrens im Hinblick auf eine Übermittlung an die schweizerischen Behörden zur weiteren Bearbeitung | *2010* 1881 *2014*2055 |
-| 363 | Bundesgesetz vom 20. Juni 2003 über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Gesetz) *anwendbar* sind Art. 1*a*, 2, 6, 8, 9, 11 Abs. 1, 2 und 4, Art. 13 Abs. 2, Art. 14, 15 Abs. 1, Art. 16 Abs. 1 Bst. a–f und Abs. 2–4, Art. 17 Abs. 1, Art. 18, 19, 20 Abs. 2 und Art. 23 Abs. 1 | *2004* 5269 *2010* 1573 *2014*2055 |
-| 363.1 | Verordnung vom 3. Dezember 2004 über die Verwendung<br>von DNA-Profilen im Strafverfahren und zur Identifizierung<br>von unbekannten oder vermissten Personen <br>(DNA-Profil-Verordnung) *anwendbar* sind Art. 1, 2 Abs. 1, Art. 6, 6*a*, 8, 9, 10, 11, 12 <br>Abs. 1 und 2, Art. 14–15*a* und 19 | *2004* 5279 *2005* 3337 *2008* 4943 *2014*3467 |
-| 361.3 | Verordnung vom 6. Dezember 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten *anwendbar* sind Art. 2, 8 Abs. 1 Bst. a–c und e, Art. 9, 10, 14, 16 Abs. 1, 17–22 und Art. 26 | *2014* 4479 |
+| 311.0 | Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 *anwendbar* ist Art. 354 Abs. 4 | *54* 757<br>*2022* 600 |
+| 312.0 | Schweizerische Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO) *anwendbar* sind Art. 255 Abs. 1 und 2, 257, 258 und 259 zur DNA-Analyse betr. die Probenahme und die Profilerstellung im Rahmen eines Strafverfahrens im Hinblick auf eine Übermittlung an die schweizerischen Behörden zur weiteren Bearbeitung | *2010* 1881 *2014* 2055 |
+| 363 | Bundesgesetz vom 20. Juni 2003 über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Gesetz) *anwendbar* sind Art. 2, 3, 6, 8, 9, 9*a* Bst. a, 11 Abs. 1, 2 und 4, Art. 14, 15 Abs. 1, Art. 16 Abs. 1, Abs. 2 Bst. a–d und <br>Abs. 3–7, Art. 17 Abs. 1, Art. 18, 19, 20 Abs. 2, Art. 23 Abs. 1 und Art. 23*a* | *2004* 5269 *2010* 1573 *2014* 2055<br>*2022* 537<br>*2023* 309 |
+| 363.1 | Verordnung vom 3. Dezember 2004 über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen <br>(DNA-Profil-Verordnung) *anwendbar* sind Art. 1, 2 Abs. 1, Art. 6, 6*a*, 7, 8, 9, 9*c*, 10, 11, 12 Abs. 1 und 2, Art. 13, 15*a*, 18*a* und Art. 19 | *2004* 5279 *2005* 3337 *2008* 4943 *2014* 3467<br>*2021* 132<br>*2022* 568<br>*2023* 325 |
+| 361.3 | Verordnung vom 6. Dezember 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten *anwendbar* sind Art. 2, 8 Abs. 1 Bst. a–c und e, Art. 9, 10, 12, 14, 16 Abs. 1, Art. 18, 22, 23 Abs. 2, 23*a* und Art. 26 | *2014* 4479<br>*2021* 132<br>*2022* 568<br>*2023* 325 |
 
 [^1]: AS 2006 2029
 [^2]: SR 0.360.163.1

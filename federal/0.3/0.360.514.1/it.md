@@ -4,8 +4,8 @@ sr: "0.360.514.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/322"
 title: "Trattato del 15 dicembre 2004 tra la Confederazione Svizzera e il Principato del Liechtenstein sulla cooperazione nell'ambito dei sistemi d'informazione svizzeri per le impronte digitali e per i profili del DNA (con all.)"
 lang: "it"
-version: "2016-05-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/322/20160520/it/xml/fedlex-data-admin-ch-eli-cc-2006-322-20160520-it-xml-2.xml"
+version: "2023-07-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/322/20230712/it/xml/fedlex-data-admin-ch-eli-cc-2006-322-20230712-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,15 +13,15 @@ format: "akn"
 
 RU **2006** 2031; FF **2005** 2597
 
-Traduzione*[^1]*
+Traduzione
 
 Trattato<br>tra la Confederazione Svizzera e il Principato del Liechtenstein <br>sulla cooperazione nell’ambito dei sistemi d’informazione svizzeri <br>per le impronte digitali e per i profili del DNA
 
 Concluso il 15 dicembre 2004
 
-Approvato dall’Assemblea federale il 16 dicembre 2005[^2]<br>Ratificato con strumenti scambiati il 30 aprile 2006<br>Entrato in vigore il 1° maggio 2006
+Approvato dall’Assemblea federale il 16 dicembre 2005[^1]<br>Ratificato con strumenti scambiati il 30 aprile 2006<br>Entrato in vigore il 1° maggio 2006
 
-(Stato 20 maggio 2016)
+(Stato 12 luglio 2023)
 
 La Confederazione Svizzera<br>e<br>il Principato del Liechtenstein
 
@@ -31,7 +31,7 @@ considerando la tradizionale amicizia tra i due Stati,
 
 nell’intento di cooperare ai fini della tutela dei comuni interessi di sicurezza,
 
-nell’intento di perfezionare la cooperazione di polizia ai sensi dell’Accordo del 27 aprile 1999[^3] tra la Confederazione Svizzera, la Repubblica d’Austria e il Principato del Liechtenstein sulla cooperazione transfrontaliera delle autorità preposte alla sicurezza e alla dogana, in vigore dal 1° luglio 2001,
+nell’intento di perfezionare la cooperazione di polizia ai sensi dell’Accordo del 27 aprile 1999[^2] tra la Confederazione Svizzera, la Repubblica d’Austria e il Principato del Liechtenstein sulla cooperazione transfrontaliera delle autorità preposte alla sicurezza e alla dogana, in vigore dal 1° luglio 2001,
 
 nell’intento di cooperare più intensamente in particolare nell’ambito dei sistemi d’informazione di polizia,
 
@@ -77,7 +77,7 @@ I dati trasmessi in base al presente Trattato possono essere inoltrati a Stati t
 
 ###### Art. 8 Diritto all’informazione
 
-<sup>(1)</sup> Ognuno ha il diritto di domandare se nei sistemi d’informazione sono memorizzati sotto il suo nome il profilo del DNA oppure dati segnaletici di natura biometrica.[^4]
+<sup>(1)</sup> Ognuno ha il diritto di domandare se nei sistemi d’informazione sono memorizzati sotto il suo nome il profilo del DNA oppure dati segnaletici di natura biometrica.[^3]
 
 <sup>(2)</sup> Le autorità del Liechtenstein trasmettono le domande loro indirizzate direttamente all’Ufficio federale di polizia.
 
@@ -90,7 +90,7 @@ L’Ufficio federale di polizia, previo accordo con la Polizia nazionale del Pri
 - c) lo esigono interessi pubblici preponderanti, in particolare la sicurezza interna o esterna, del Principato del Liechtenstein;
 - d) le informazioni compromettono lo scopo di un’istruttoria penale o di un’altra procedura istruttoria.
 
-###### Art. 9[^5] Trattamento dei dati in altri sistemi
+###### Art. 9[^4] Trattamento dei dati in altri sistemi
 
 I dati trasmessi dalle autorità del Liechtenstein nel quadro del presente Trattato possono essere trattati, in riferimento al loro numero di controllo e ai dati personali corrispondenti oppure alle informazioni sul luogo del reato, nel sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli (IPAS) o nel sistema d’informazione centrale sulla migrazione (SIMIC).
 
@@ -114,11 +114,11 @@ Se le autorità svizzere competenti mettono a disposizione e consegnano all’Ar
 
 ## A. Profili del DNA
 
-###### Art. 13[^6] Prelievo dei campioni, trasmissione e trattamento
+###### Art. 13[^5] Prelievo dei campioni, trasmissione e trattamento
 
 Per quanto concerne i campioni prelevati dalle autorità del Liechtenstein e trasmessi per essere trattati nei sistemi d’informazione svizzeri, devono essere adempiute le condizioni per il prelievo dei campioni e l’allestimento di profili previste dalle pertinenti disposizioni della legislazione federale svizzera menzionate nell’Allegato e deve essere garantita la possibilità di confrontare i profili del DNA.
 
-## B.[^7] Dati segnaletici di natura biometrica (AFIS)
+## B.[^6] Dati segnaletici di natura biometrica (AFIS)
 
 ###### Art. 14 Prelievo, trasmissione e trattamento nel settore dell’asilo
 
@@ -132,7 +132,7 @@ Il prelievo da parte delle autorità del Liechtenstein di dati segnaletici di na
 
 <sup>(2)</sup> Il presente Trattato è concluso a tempo indeterminato. Ciascuno Stato contraente può denunciarlo mediante notificazione scritta per via diplomatica. La denuncia ha effetto sei mesi dopo la ricezione della notificazione.
 
-<sup>(3)</sup> La registrazione del presente Trattato presso il Segretariato generale delle Nazioni Unite secondo l’articolo 102 dello Statuto delle Nazioni Unite[^8] è assicurata dalla Svizzera.
+<sup>(3)</sup> La registrazione del presente Trattato presso il Segretariato generale delle Nazioni Unite secondo l’articolo 102 dello Statuto delle Nazioni Unite[^7] è assicurata dalla Svizzera.
 
 *In fede di che,* i plenipotenziari hanno firmato il presente Trattato.
 
@@ -147,16 +147,16 @@ Allegato
 
 | n. RS | Testo | RU |
 |---|---|---|
-| 312.0 | Codice di diritto processuale penale svizzero del 5 ottobre 2007 (Codice di procedura penale, CPP) Sono *applicabili* gli art. 255–259 concernenti l’analisi del DNA, in particolare il prelievo di campioni e l’allestimento di profili nel contesto di un procedimento penale al fine della trasmissione alle autorità svizzere per l’ulteriore trattamento | *2010* 1881 *2014*2055 |
-| 363 | Legge federale del 20 giugno 2003 sull’utilizzo di profili del DNA nel procedimento penale e per l’identificazione di persone sconosciute o scomparse (Legge sui profili del DNA) Sono *applicabili* gli art. 1*a*, 2, 6, 8, 9, 11 cpv. 1, 2 e 4, l’art. 13 cpv. 2, gli art. 14 e 15 cpv. 1, l’art. 16 cpv. 1 lett. a–f e cpv. 2–4, l’art. 17 cpv. 1, gli art. 18, 19, 20 cpv. 2 e l’art. 23 cpv. 1 | *2004* 5269 *2010* 1573 *2014*2055 |
-| 363.1 | Ordinanza del 3 dicembre 2004 sull’utilizzo di profili del DNA nel procedimento penale e per l’identificazione di persone sconosciute o scomparse (Ordinanza sui profili del DNA) Sono *applicabili* gli art. 1, 2 cpv. 1, gli art. 6, 6*a*, 8, 9, 10, 11, 12 <br>cpv. 1 e 2 e gli art. 14–15*a* e 19 | *2004* 5279 *2005* 3337 *2008* 4943 *2014*3467 |
-| 361.3 | Ordinanza del 6 dicembre 2013 sul trattamento dei dati segnaletici di natura biometrica Sono *applicabili* gli art. 2, 8 cpv. 1 lett. a–c ed e, gli art. 9, 10, 14, 16 cpv. 1, gli art. 17–22 e l’art. 26 | *2014* 4479 |
+| 311.0 | Codice penale svizzero del 21 dicembre 1937 È *applicabile* l’art. 354 cpv. 4 | *54* 799<br>*2022* 600 |
+| 312.0 | Codice di diritto processuale penale svizzero del 5 ottobre 2007 (Codice di procedura penale, CPP) Sono *applicabili* l’art. 255 cpv. 1 e 2 e gli art. 257, 258 e 259 concernenti l’analisi del DNA, in particolare il prelievo di campioni e l’allestimento di profili nel contesto di un procedimento penale al fine della trasmissione alle autorità svizzere per l’ulteriore trattamento | *2010* 1881 *2014* 2055 |
+| 363 | Legge federale del 20 giugno 2003 sull’utilizzo di profili del DNA nel procedimento penale e per l’identificazione di persone sconosciute o scomparse (Legge sui profili del DNA) Sono *applicabili* gli art. 2, 3, 6, 8, 9, 9*a* lett. a, 11 cpv. 1, 2 e 4, gli art. 14, 15 cpv. 1, l’art. 16 cpv. 1, 2 lett. a–d e cpv. 3–7, l’art. 17 cpv. 1, gli art. 18, 19, 20 cpv. 2, l’art. 23 cpv. 1 e l’art. 23*a* | *2004* 5269 *2010* 1573 *2014* 2055<br>*2022* 537<br>*2023* 309 |
+| 363.1 | Ordinanza del 3 dicembre 2004 sull’utilizzo di profili del DNA nel procedimento penale e per l’identificazione di persone sconosciute o scomparse <br>(Ordinanza sui profili del DNA) Sono *applicabili* gli art. 1, 2 cpv. 1, gli art. 6, 6*a*, 7, 8, 9, 9*c*, 10, 11, 12 cpv. 1 e 2 e gli art. 13, 15*a*, 18*a* e 19 | *2004* 5279 *2005* 3337 *2008* 4943<br>*2014* 3467<br>*2021* 132<br>*2022* 568<br>*2023* 325 |
+| 361.3 | Ordinanza del 6 dicembre 2013 sul trattamento dei dati segnaletici di natura biometrica Sono *applicabili* gli art. 2, 8 cpv. 1 lett. a–c ed e, gli art. 9, 10, 12, 14, 16 cpv. 1, gli art. 18, 22, 23 cpv. 2 e gli art. 23*a* e 26 | *2014* 4479<br>*2021* 132<br>*2022* 568<br>*2023* 325 |
 
-[^1]: Dal testo originale tedesco.
-[^2]: RU 2006 2029
-[^3]: RS 0.360.163.1
-[^4]: Nuovo testo giusta lo scambio di note del 20 mag. 2016, in vigore dal 20 mag. 2016 (RU 2016 1613).
-[^5]: Nuovo testo giusta lo scambio di note del 10 mar. 2011, in vigore dal 1° gen. 2011 (RU 2011 2293).
+[^1]: RU 2006 2029
+[^2]: RS 0.360.163.1
+[^3]: Nuovo testo giusta lo scambio di note del 20 mag. 2016, in vigore dal 20 mag. 2016 (RU 2016 1613).
+[^4]: Nuovo testo giusta lo scambio di note del 10 mar. 2011, in vigore dal 1° gen. 2011 (RU 2011 2293).
+[^5]: Nuovo testo giusta lo scambio di note del 20 mag. 2016, in vigore dal 20 mag. 2016 (RU 2016 1613).
 [^6]: Nuovo testo giusta lo scambio di note del 20 mag. 2016, in vigore dal 20 mag. 2016 (RU 2016 1613).
-[^7]: Nuovo testo giusta lo scambio di note del 20 mag. 2016, in vigore dal 20 mag. 2016 (RU 2016 1613).
-[^8]: RS 0.120
+[^7]: RS 0.120
