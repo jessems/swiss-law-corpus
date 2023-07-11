@@ -4,8 +4,8 @@ sr: "0.235.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/183"
 title: "Protocollo aggiuntivo dell' 8 novembre 2001 alla Convenzione per la protezione delle persone in relazione all'elaborazione automatica dei dati a carattere personale concernente le autorità di controllo e i flussi internazionali di dati"
 lang: "it"
-version: "2019-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/183/20190311/it/xml/fedlex-data-admin-ch-eli-cc-2008-183-20190311-it-xml-2.xml"
+version: "2023-07-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/183/20230712/it/xml/fedlex-data-admin-ch-eli-cc-2008-183-20230712-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,11 +25,11 @@ Strumento di ratifica depositato dalla Svizzera il 20 dicembre 2007
 
 Entrato in vigore per la Svizzera il 1<sup>o</sup> aprile 2008
 
-(Stato 11 marzo 2019)
+(Stato 12 luglio 2023)
 
 *Preambolo*
 
-Le Parti al presente Protocollo aggiuntivo alla Convenzione per la protezione delle persone in relazione all’elaborazione automatica dei dati a carattere personale, aperta alla firma a Strasburgo, il 28 gennaio 1981*[^2]* (in seguito detta «la Convenzione»),
+Le Parti al presente Protocollo aggiuntivo alla Convenzione per la protezione delle persone in relazione all’elaborazione automatica dei dati a carattere personale, aperta alla firma a Strasburgo, il 28 gennaio 1981[^2] (in seguito detta «la Convenzione»),
 
 convinte che le autorità di controllo, esercitando le loro funzioni in assoluta indipendenza, sono un elemento della protezione effettiva delle persone in relazione al trattamento dei dati a carattere personale;
 
@@ -94,7 +94,7 @@ Fatto a Strasburgo l’8 novembre 2001 in francese e in inglese, i due testi fac
 
 (Seguono le firme)
 
-Campo d’applicazione l’11 marzo 2019
+Campo d’applicazione il 12 luglio 2023
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -121,13 +121,14 @@ Campo d’applicazione l’11 marzo 2019
 | Lituania | 2 marzo | 2004 | 1° luglio | 2004 |
 | Lussemburgo | 23 gennaio | 2007 | 1° maggio | 2007 |
 | Macedonia del Nord | 26 settembre | 2008 | 1° gennaio | 2009 |
+| Marocco | 24 maggio | 2019 A | 1° settembre | 2019 |
 | Maurizio<sup>*</sup> | 17 giugno | 2016 A | 1° ottobre | 2016 |
 | Messico | 29 giugno | 2018 A | 1° ottobre | 2018 |
 | Moldova | 28 settembre | 2011 | 1° gennaio | 2012 |
 | Monaco | 24 dicembre | 2008 | 1° aprile | 2009 |
 | Montenegro | 3 marzo | 2010 | 1° luglio | 2010 |
 | Paesi Bassi <sup>b</sup> | 8 settembre | 2004 | 1° gennaio | 2005 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 10 ottobre | 2010 | 10 ottobre | 2010 |
+| Parte caraibica <br> (Bonaire, Sant’Eustachio e Saba) | 10 ottobre | 2010 | 10 ottobre | 2010 |
 | Polonia | 12 luglio | 2005 | 1° novembre | 2005 |
 | Portogallo | 11 gennaio | 2007 | 1° maggio | 2007 |
 | Romania | 15 febbraio | 2006 | 1° giugno | 2006 |
@@ -142,7 +143,7 @@ Campo d’applicazione l’11 marzo 2019
 | Ucraina | 30 settembre | 2010 | 1° gennaio | 2011 |
 | Ungheria | 4 maggio | 2005 | 1° settembre | 2005 |
 | Uruguay | 10 aprile | 2013 A | 1° agosto | 2013 |
-| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna |  |  |  |  |
 | <sup>a</sup> Il Prot. aggiuntivo non si applica alle Isole Faeröer e alla Groenlandia. |  |  |  |  |
 | <sup>b</sup> Per il Regno in Europa. |  |  |  |  |
 
