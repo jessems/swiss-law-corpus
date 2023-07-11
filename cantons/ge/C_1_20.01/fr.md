@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 20.01"
 title: "Règlement d'application de la loi sur les bourses et prêts d'études"
 lang: "fr"
-version: "2021-06-01"
-source: "https://www.lexfind.ch/tolv/218309/fr"
+version: "2023-07-12"
+source: "https://www.lexfind.ch/tolv/231093/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31502"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 20.01: Règlement d'application de la loi sur les bourses et prêts d'�
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er juin 2021
+Dernières modifications au 12 juillet 2023
 
 Règlement d'application de la loi
 sur les bourses et prêts d'études
@@ -76,7 +76,6 @@ formation sans avoir obtenu le titre correspondant et l'entrée dans une nouvell
 Source SILGENEVE PUBLIC, 1
 
 rsGE C 1 20.01: Règlement d'application de la loi sur les bourses et prêts d'études (RBPE)
-
 Art. 7(6)
 
 Chapitre III
@@ -113,9 +112,8 @@ d) des besoins des personnes liées par un partenariat enregistré;
 e) des besoins d’autres personnes à charge faisant ménage commun.
 2 Sont intégrés dans le budget de la personne en formation tous les revenus réalisés par la personne pendant
 son année de formation, ainsi que ceux des personnes définies à l'alinéa 1.
-Art. 11
-Franchise
-Une franchise de 7 800 francs est déduite du revenu annuel réalisé par la personne en formation dans le cadre
+Art. 11(7) Franchise
+Une franchise de 8 160 francs est déduite du revenu annuel réalisé par la personne en formation dans le cadre
 d'une activité lucrative.
 Art. 12
 Calcul des frais résultant de l'entretien
@@ -128,18 +126,18 @@ légalement au financement de sa formation et qu'elle est au bénéfice d'un con
 sous-location. En cas de colocation, le forfait est augmenté de 3 000 francs par personne supplémentaire
 habitant dans le même logement. Le montant pris en compte est le forfait total divisé par le nombre de
 personnes habitant dans le même logement;
-b) 16 440 francs lorsque la personne en formation est mariée, liée par un partenariat enregistré, a la garde
+b) 17 800 francs lorsque la personne en formation est mariée, liée par un partenariat enregistré, a la garde
 de son enfant ou qu'elle est financièrement indépendante au sens de l'article 18, alinéa 3, de la loi. Le
 forfait est augmenté de 3 000 francs par personne supplémentaire vivant dans le même ménage et tenue
 au financement de la formation ou considérée à charge de la personne en formation ou à charge des
 personnes tenues au financement de la formation;
 c) les forfaits fixés à la lettre b du présent alinéa s'appliquent également aux parents et à toute autre personne
 tenue au financement des études de la personne en formation;
-d) le plafond annuel pris en compte au titre des frais de logement est fixé à 28 440 francs.(6)
+d) le plafond annuel pris en compte au titre des frais de logement est fixé à 29 800 francs.(7)
 3 Les forfaits d'assurance-maladie sont basés sur les primes faisant référence à Genève selon la législation sur
 l’aide sociale.
-4 Le supplément d'intégration s'élève à 1 200 francs. Il est octroyé dans le budget de la famille pour chaque
-personne en formation.
+4 Le supplément d'intégration s'élève à 1 260 francs. Il est octroyé dans le budget de la famille pour chaque
+personne en formation.(7)
 5 Les frais de déplacement pris en compte dans le budget de la personne en formation correspondent :
 Source SILGENEVE PUBLIC, 2
 
@@ -153,9 +151,9 @@ en formation ne lui permettent pas de se loger à proximité du lieu de formatio
 en formation.(6)
 Art. 13
 Forfait de formation
-1 Les frais annuels de formation sont fixés à 2 000 francs pour le degré secondaire II, classes préparatoires qui
-lui sont rattachées comprises, et à 3 000 francs pour le degré tertiaire, classes préparatoires qui lui sont
-rattachées comprises, quel que soit le lieu de formation.
+1 Les frais annuels de formation sont fixés à 2 100 francs pour le degré secondaire II, classes préparatoires qui
+lui sont rattachées comprises, et à 3 140 francs pour le degré tertiaire, classes préparatoires qui lui sont
+rattachées comprises, quel que soit le lieu de formation.(7)
 2 Les taxes d'immatriculation et d'inscription aux examens sont incluses dans le forfait de formation.
 3 Si les frais de formation dans un établissement de formation non universitaire en Suisse sont supérieurs de
 500 francs par année de formation aux montants forfaitaires indiqués à l'alinéa 1, la partie non couverte par la
@@ -188,8 +186,13 @@ Le service peut octroyer des bourses pour des cas de rigueur, en particulier pou
 qui, pour des raisons familiales, personnelles ou de santé, se trouveraient dans une situation de précarité.
 Art. 17
 Indexation
-Les montants des bourses, des prêts, de la franchise, des frais de formation et du supplément d'intégration sont
-indexés tous les 2 ans au coût de la vie par révision des montants dans le présent règlement.
+1 Les montants des bourses, des prêts, de la franchise, des frais de formation et du supplément d'intégration
+sont indexés tous les 2 ans au coût de la vie par révision des montants dans le présent règlement.
+Montants indexés des bourses et prêts d'études
+2 Compte tenu de l'indexation, le montant maximum annuel des bourses et/ou prêts d'études figurant à l'article
+22, alinéa 1, de la loi, s'élève à :
+a) 12 550 francs pour le niveau secondaire II et à 16 740 francs pour le niveau tertiaire;
+b) 41 830 francs en cas de reconversion professionnelle définie à l’article 11 de la loi.(7)
 
 Chapitre IV
 
@@ -202,16 +205,15 @@ autant que les conditions minimales suivantes soient respectées :
 a) 1/10 du prêt par année civile, dès la deuxième année civile qui suit l'année de fin des études et durant 4
 ans, puis
 b) 1/5 du prêt pendant chacune des 3 années qui suivent.
-2 En cas de retard de plus de 3 mois dans le paiement d'une annuité, le montant total du prêt non encore
-remboursé devient immédiatement exigible, sous réserve des alinéas 3 et 4.
-3 Lorsque le remboursement occasionne des difficultés financières au débiteur, le service peut échelonner le
-remboursement.
-
 Source SILGENEVE PUBLIC, 3
 
 rsGE C 1 20.01: Règlement d'application de la loi sur les bourses et prêts d'études (RBPE)
-4 Si le débiteur prouve qu'il est dans l'impossibilité de rembourser sa dette en raison d'une insolvabilité durable
+2 En cas de retard de plus de 3 mois dans le paiement d'une annuité, le montant total du prêt non encore
 
+remboursé devient immédiatement exigible, sous réserve des alinéas 3 et 4.
+3 Lorsque le remboursement occasionne des difficultés financières au débiteur, le service peut échelonner le
+remboursement.
+4 Si le débiteur prouve qu'il est dans l'impossibilité de rembourser sa dette en raison d'une insolvabilité durable
 due à des circonstances indépendantes de sa volonté, le service peut renoncer en tout ou en partie au
 remboursement du prêt.
 5 Si les conditions de remboursement et les modalités de paiement prévues aux alinéas 1 à 4 ne sont pas
@@ -266,15 +268,15 @@ g) la personne représentant l'Union des associations patronales genevoises;
 h) la personne représentant la Communauté genevoise d'action syndicale;
 i) la personne représentant l'Association genevoise des écoles privées;
 j) la personne représentant la direction de l'Hospice général;
-k) la personne représentant l’office de l’action, de l’insertion et de l’intégration sociales(4).
+k) la personne représentant l’office de l’action, de l’insertion et de l’intégration sociales (4).
 3 Le directeur ou la directrice du service participe, avec voix consultative, aux travaux de la commission.
+Source SILGENEVE PUBLIC, 4
+
+rsGE C 1 20.01: Règlement d'application de la loi sur les bourses et prêts d'études (RBPE)
 Art. 23(1) Organisation et rémunération
 1 Sur convocation de la présidence, la commission se réunit au moins 2 fois par année.
 2 Le service assure le secrétariat de la commission.
 3 Les membres sont rémunérés conformément au règlement sur les commissions officielles, du 10 mars 2010.
-Source SILGENEVE PUBLIC, 4
-
-rsGE C 1 20.01: Règlement d'application de la loi sur les bourses et prêts d'études (RBPE)
 
 Chapitre VI
 
@@ -303,6 +305,7 @@ Modifications :
 (22/2k)
 5. n. : 21/e
 6. n. : 12/6; n.t. : 6, 8, 12/2, 12/5; a. : 7
+7. n. : 17/2; n.t. : 11, 12/2, 12/4, 13/1
 
 Date
 d'adoption
@@ -328,8 +331,10 @@ vigueur
 
 28.10.2020
 12.05.2021
+05.07.2023
 
 04.11.2020
 01.06.2021
+12.07.2023
 
 Source SILGENEVE PUBLIC, 5
