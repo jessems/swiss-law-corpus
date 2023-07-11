@@ -4,8 +4,8 @@ sr: "0.235.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/183"
 title: "Protocole additionnel du 8 novembre 2001 à la Convention pour la protection des personnes à l'égard du traitement automatisé des données à caractère personnel concernant les autorités de contrôle et les flux transfrontières de données"
 lang: "fr"
-version: "2019-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/183/20190311/fr/xml/fedlex-data-admin-ch-eli-cc-2008-183-20190311-fr-xml-2.xml"
+version: "2023-07-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/183/20230712/fr/xml/fedlex-data-admin-ch-eli-cc-2008-183-20230712-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 20 décembre 2007
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> avril 2008
 
-(Etat le 11 mars 2019)
+(État le 12 juillet 2023)
 
 *Préambule*
 
@@ -43,7 +43,7 @@ sont convenues de ce qui suit:
 
 <sup>1.</sup> Chaque Partie prévoit qu’une ou plusieurs autorités sont chargées de veiller au respect des mesures donnant effet, dans son droit interne, aux principes énoncés dans les chapitres II et III de la Convention et dans le présent Protocole.
 
-- 2. a. A cet effet, ces autorités disposent notamment de pouvoir d’investigation et d’intervention, ainsi que de celui d’ester en justice ou de porter à la connaissance de l’autorité judiciaire compétente des violations aux dispositions du droit interne donnant effet aux principes visés au par. 1 de l’art. 1 du présent Protocole.
+- 2. a. À cet effet, ces autorités disposent notamment de pouvoir d’investigation et d’intervention, ainsi que de celui d’ester en justice ou de porter à la connaissance de l’autorité judiciaire compétente des violations aux dispositions du droit interne donnant effet aux principes visés au par. 1 de l’art. 1 du présent Protocole.
 - b. Chaque autorité de contrôle peut être saisie par toute personne d’une demande relative à la protection de ses droits et libertés fondamentales à l’égard des traitements de données à caractère personnel relevant de sa compétence.
 
 <sup>3.</sup> Les autorités de contrôle exercent leurs fonctions en toute indépendance.
@@ -54,7 +54,7 @@ sont convenues de ce qui suit:
 
 ###### Art. 2 Flux transfrontières de données à caractère personnel <br>vers un destinataire n’étant pas soumis à la juridiction <br>d’une Partie à la Convention
 
-<sup>1.</sup> Chaque Partie prévoit que le transfert de données à caractère personnel vers un destinataire soumis à la juridiction d’un Etat ou d’une organisation qui n’est pas Partie à la Convention ne peut être effectué que si cet Etat ou cette organisation assure un niveau de protection adéquat pour le transfert considéré.
+<sup>1.</sup> Chaque Partie prévoit que le transfert de données à caractère personnel vers un destinataire soumis à la juridiction d’un État ou d’une organisation qui n’est pas Partie à la Convention ne peut être effectué que si cet État ou cette organisation assure un niveau de protection adéquat pour le transfert considéré.
 
 <sup>2.</sup>
 
@@ -70,18 +70,18 @@ Par dérogation au par. 1 de l’art. 2 du présent Protocole, chaque Partie peu
 
 <sup>1.</sup> Les Parties considèrent les dispositions des art. 1 et 2 du présent Protocole comme des articles additionnels à la Convention, et toutes les dispositions de la Convention s’appliquent en conséquence.
 
-<sup>2.</sup> Le présent Protocole est ouvert à la signature des Etats signataires de la Convention. Après avoir adhéré à la Convention dans les conditions établies par celle-ci, les Communautés européennes peuvent signer le présent Protocole. Ce Protocole sera soumis à ratification, acceptation ou approbation. Un Signataire du présent Protocole ne peut le ratifier, l’accepter ou l’approuver, sans avoir antérieurement ou simultanément ratifié, accepté ou approuvé la Convention ou sans y avoir adhéré. Les instruments de ratification, d’acceptation ou d’approbation du présent Protocole seront déposés près le Secrétaire Général du Conseil de l’Europe.
+<sup>2.</sup> Le présent Protocole est ouvert à la signature des États signataires de la Convention. Après avoir adhéré à la Convention dans les conditions établies par celle-ci, les Communautés européennes peuvent signer le présent Protocole. Ce Protocole sera soumis à ratification, acceptation ou approbation. Un Signataire du présent Protocole ne peut le ratifier, l’accepter ou l’approuver, sans avoir antérieurement ou simultanément ratifié, accepté ou approuvé la Convention ou sans y avoir adhéré. Les instruments de ratification, d’acceptation ou d’approbation du présent Protocole seront déposés près le Secrétaire Général du Conseil de l’Europe.
 
 - 3. a. Le présent Protocole entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date à laquelle cinq de ses Signataires auront exprimé leur consentement à être liés par le présent Protocole conformément aux dispositions de son art. 3 par. 2.
 - b. Pour tout Signataire du présent Protocole qui exprime ultérieurement son consentement à être lié par celui-ci, le présent Protocole entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date du dépôt de son instrument de ratification, d’acceptation ou d’approbation.
-- 4. a. Après l’entrée en vigueur du présent Protocole, tout Etat qui a adhéré à la Convention pourra adhérer également au présent Protocole.
+- 4. a. Après l’entrée en vigueur du présent Protocole, tout État qui a adhéré à la Convention pourra adhérer également au présent Protocole.
 - b. L’adhésion s’effectuera par le dépôt, près le Secrétaire Général du Conseil de l’Europe, d’un instrument d’adhésion qui prendra effet le premier jour du mois qui suit l’expiration d’une période de trois mois après la date de son dépôt.
 - 5. a. Toute Partie peut, à tout moment, dénoncer le présent Protocole en adressant une notification au Secrétaire Général du Conseil de l’Europe.
 - b. La dénonciation prendra effet le premier jour du mois qui suit l’expiration d’une période de trois mois après la date de réception de la notification par le Secrétaire Général.
 
 <sup>6.</sup>
 
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil de l’Europe, aux Communautés européennes et à tout Etat ayant adhéré au présent Protocole:
+Le Secrétaire Général du Conseil de l’Europe notifiera aux États membres du Conseil de l’Europe, aux Communautés européennes et à tout État ayant adhéré au présent Protocole:
 
 - a. toute signature;
 - b. le dépôt de tout instrument de ratification, d’acceptation ou d’approbation;
@@ -90,13 +90,13 @@ Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du
 
 *En foi de quoi,* les soussignés, dûment autorisés à cet effet, ont signé le présent Protocole.
 
-Fait à Strasbourg, le 8 novembre 2001, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe, aux Communautés européennes et à tout Etat invité à adhérer à la Convention.
+Fait à Strasbourg, le 8 novembre 2001, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des États membres du Conseil de l’Europe, aux Communautés européennes et à tout État invité à adhérer à la Convention.
 
 (Suivent les signatures)
 
-Champ d’application le 11 mars 2019
+Champ d’application le 12 juillet 2023
 
-| Etats parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 14 février | 2005 | 1<sup>er</sup> juin | 2005 |
 | Allemagne* | 12 mars | 2003 | 1<sup>er</sup> juillet | 2004 |
@@ -122,6 +122,7 @@ Champ d’application le 11 mars 2019
 | Lituanie | 2 mars | 2004 | 1<sup>er</sup> juillet | 2004 |
 | Luxembourg | 23 janvier | 2007 | 1<sup>er</sup> mai | 2007 |
 | Macédoine du Nord | 26 septembre | 2008 | 1<sup>er</sup> janvier | 2009 |
+| Maroc | 24 mai | 2019 A | 1<sup>er</sup> septembre | 2019 |
 | Maurice* | 17 juin | 2016 A | 1<sup>er</sup> octobre | 2016 |
 | Mexique | 29 juin | 2018 A | 1<sup>er</sup> octobre | 2018 |
 | Moldova | 28 septembre | 2011 | 1<sup>er</sup> janvier | 2012 |
@@ -142,9 +143,7 @@ Champ d’application le 11 mars 2019
 | Turquie* | 11 juillet | 2016 | 1<sup>er</sup> novembre | 2016 |
 | Ukraine | 30 septembre | 2010 | 1<sup>er</sup> janvier | 2011 |
 | Uruguay | 10 avril | 2013 A | 1<sup>er</sup> août | 2013 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe : http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup>Le Protocole additionnel ne s’applique pas aux îles Féroé et au Groenland our le Royaume en Europe. |  |  |  |  |
-| <sup>b</sup>Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le Protocole additionnel ne s’applique pas aux îles Féroé et au Groenland our le Royaume en Europe.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: RO 2008 729
 [^2]: RS 0.235.1

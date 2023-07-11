@@ -4,8 +4,8 @@ sr: "0.235.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/183"
 title: "Zusatzprotokoll vom 8. November 2001 zum Übereinkommen zum Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten bezüglich Aufsichtsbehörden und grenzüberschreitende Datenübermittlung"
 lang: "de"
-version: "2019-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/183/20190311/de/xml/fedlex-data-admin-ch-eli-cc-2008-183-20190311-de-xml-2.xml"
+version: "2023-07-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/183/20230712/de/xml/fedlex-data-admin-ch-eli-cc-2008-183-20230712-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 20. Dezember 2007
 
 Inkrafttreten für die Schweiz am 1. April 2008
 
-(Stand am 11. März 2019)
+(Stand am 12. Juli 2023)
 
 *Präambel*
 
@@ -94,7 +94,7 @@ Geschehen zu Strassburg am 8. November 2001, in englischer und französischer Sp
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 11. März 2019
+Geltungsbereich am 12. Juli. 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -117,6 +117,7 @@ Geltungsbereich am 11. März 2019
 | Liechtenstein | 28. Januar | 2010 | 1. Mai | 2010 |
 | Litauen | 2. März | 2004 | 1. Juli | 2004 |
 | Luxemburg | 23. Januar | 2007 | 1. Mai | 2007 |
+| Marokko | 24. Mai | 2019 B | 1. September | 2019 |
 | Mauritius* | 17. Juni | 2016 B | 1. Oktober | 2016 |
 | Mexiko | 29. Juni | 2018 B | 1. Oktober | 2018 |
 | Moldau | 28. September | 2011 | 1. Januar | 2012 |
@@ -142,7 +143,7 @@ Geltungsbereich am 11. März 2019
 | Ungarn | 4. Mai | 2005 | 1. September | 2005 |
 | Uruguay | 10. April | 2013 B | 1. August | 2013 |
 | Zypern | 17. März | 2004 | 1. Juli | 2004 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Das Zusatzprotokoll findet keine Anwendung auf die Färöer und Grönland.<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Zusatzprotokoll findet keine Anwendung auf die Färöer und Grönland.<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: AS 2008 729
 [^2]: SR 0.235.1
