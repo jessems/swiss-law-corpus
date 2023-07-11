@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 10.01"
 title: "Règlement d’exécution de la loi sur les allocations familiales"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224698/fr"
+version: "2023-07-12"
+source: "https://www.lexfind.ch/tolv/231092/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31679"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familial
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2023
+Dernières modifications au 12 juillet 2023
 
 Règlement d’exécution de la loi
 sur les allocations familiales
@@ -93,11 +93,12 @@ alinéas 1 et 2 ci-dessus, ne sont dues que si aucune autre personne ne peut pr�
 aux allocations en tant que personne exerçant une active lucrative.
 4 La caisse compétente pour le versement des allocations avant l'interruption de l'activité lucrative informe son
 bénéficiaire de son droit.
-Art. 3A(20) Indexation (art. 8, al. 6, de la loi)
-Le Conseil d'Etat indexe, par arrêté, les montants mentionnés à l'article 8, alinéas 1 à 3, de la loi toutes les
-années au mois de novembre pour le 1 er janvier de l'année qui suit, en fonction de l'indice genevois des prix à
-la consommation du mois de septembre de l'année en cours. Les montants indexés sont arrondis au franc
-supérieur.
+Art. 3A(21) Indexation (art. 8, al. 6, de la loi)
+Le Conseil d'Etat examine chaque année, en novembre, si les montants mentionnés à l'article 8, alinéas 1 à 3,
+de la loi doivent être adaptés au renchérissement pour le 1er janvier de l'année suivante. Il indexe ces montants,
+par arrêté, à condition que l'indice genevois des prix à la consommation du mois de juillet de l'année en cours
+ait augmenté d'au moins 5 points depuis la date à laquelle les montants ont été fixés pour la dernière fois. Les
+montants indexés sont arrondis au franc supérieur.
 Art. 4
 Restitution des prestations perçues sans droit (art. 12, al. 2, de la loi)
 Les articles 3 à 5 de l'ordonnance fédérale sur la partie générale du droit des assurances sociales, du 11
@@ -396,6 +397,7 @@ rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familial
 18. n.t. : 12/1, 12/2
 19. n.t. : 12/1
 20. n.t. : 3A
+21. n.t. : 3A
 
 15.02.2014
 12.11.2014
@@ -408,6 +410,7 @@ rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familial
 20.10.2021
 19.10.2022
 09.11.2022
+05.07.2023
 
 15.02.2014
 01.01.2015
@@ -420,5 +423,6 @@ rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familial
 01.01.2022
 01.01.2023
 12.11.2022
+12.07.2023
 
 Source SILGENEVE PUBLIC, 6
