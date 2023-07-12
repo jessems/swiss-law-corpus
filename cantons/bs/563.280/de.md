@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "563.280"
 title: "Tarifverordnung zum Taxigesetz"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/563.280/versions/4135/show_as_json"
+version: "2023-07-13"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/563.280/versions/5957/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3185"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Tarifverordnung zum Taxigesetz
 
 (Taxitarifverordnung)
 
-Vom 25. April 2017 (Stand 1. Mai 2017)
+Vom 25. April 2017 (Stand 13. Juli 2023)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -34,9 +34,9 @@ beschliesst:
 <sup>1</sup> Es gelten folgende Höchstpreise:
 
 - a) Grundtaxe
-- b) Tarif 1 (pro km): Für Fahrten an Werktagen (06.00 - 20.00 Uhr) innerhalb der Kantonsgrenze
-- c) Tarif 2 (pro km): Für Fahrten in der Nacht (20.00 - 06.00 Uhr), an kantonalen und eidgenössischen Sonn- und Feiertagen sowie für Fahrten ausserhalb der Kantonsgrenze
-- d) Wartezeittaxe pro Stunde
+- b) \* Tarif 1 (pro km): Für Fahrten an Werktagen (06.00 - 20.00 Uhr) innerhalb der Kantonsgrenze
+- c) \* Tarif 2 (pro km): Für Fahrten in der Nacht (20.00 - 06.00 Uhr), an kantonalen und eidgenössischen Sonn- und Feiertagen sowie für Fahrten ausserhalb der Kantonsgrenze
+- d) \* Wartezeittaxe pro Stunde
 - e) Zuschlag für Bestellfahrten
 - f) Zuschlag für Bestellfahrten mit Grossraumtaxi
 - g) Kinderrückhaltevorrichtungen:
@@ -76,11 +76,17 @@ KB 29.04.2017
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 25.04.2017 | 01.05.2017 | Erlass | Erstfassung | KB 29.04.2017 |
+| 04.07.2023 | 13.07.2023 | § 2 Abs. 1, lit. b) | geändert | KB 08.07.2017 |
+| 04.07.2023 | 13.07.2023 | § 2 Abs. 1, lit. c) | geändert | KB 08.07.2017 |
+| 04.07.2023 | 13.07.2023 | § 2 Abs. 1, lit. d) | geändert | KB 08.07.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.04.2017 | 01.05.2017 | Erstfassung | KB 29.04.2017 |
+| § 2 Abs. 1, lit. b) | 04.07.2023 | 13.07.2023 | geändert | KB 08.07.2017 |
+| § 2 Abs. 1, lit. c) | 04.07.2023 | 13.07.2023 | geändert | KB 08.07.2017 |
+| § 2 Abs. 1, lit. d) | 04.07.2023 | 13.07.2023 | geändert | KB 08.07.2017 |
 
 [^1]: SG 563.200
