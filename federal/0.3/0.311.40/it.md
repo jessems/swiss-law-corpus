@@ -4,8 +4,8 @@ sr: "0.311.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/249"
 title: "Convenzione del Consiglio d'Europa del 25 ottobre 2007 sulla protezione dei minori contro lo sfruttamento e l'abuso sessuali"
 lang: "it"
-version: "2020-10-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/249/20201026/it/xml/fedlex-data-admin-ch-eli-cc-2014-249-20201026-it-xml-2.xml"
+version: "2023-07-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/249/20230714/it/xml/fedlex-data-admin-ch-eli-cc-2014-249-20230714-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Strumento di ratifica depositato dalla Svizzera il 18 marzo 2014
 
 Entrata in vigore per la Svizzera il 1° luglio 2014
 
-(Stato 26 ottobre 2020)
+(Stato 14 luglio 2023)
 
 Gli Stati membri del Consiglio d’Europa e gli altri Stati firmatari della presente Convenzione,
 
@@ -597,16 +597,16 @@ Fatto a Lanzarote, il 25 ottobre 2007, nelle lingue francese e inglese, entrambi
 
 (Seguono le firme)
 
-Campo d’applicazione il 26 ottobre 2020
+Campo d’applicazione il 14 luglio 2023
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 14 aprile | 2009 | 1° luglio | 2010 |
 | Andorra* | 30 aprile | 2014 | 1° agosto | 2014 |
-| Armenia* | 17 settembre | 2020 | 1<sup>o</sup> gennaio | 2021 |
+| Armenia* <sup>**</sup> | 17 settembre | 2020 | 1<sup>o</sup> gennaio | 2021 |
 | Austria<sup>*</sup> | 25 febbraio | 2011 | 1° giugno | 2011 |
 | Azerbaigian* | 19 dicembre | 2019 | 1<sup>o</sup> aprile | 2020 |
-| Belgio<sup>*</sup> | 8 marzo | 2013 | 1° luglio | 2013 |
+| Belgio<sup>*</sup> <sup>**</sup> | 8 marzo | 2013 | 1° luglio | 2013 |
 | Bosnia ed Erzegovina<sup>*</sup> | 14 novembre | 2012 | 1° marzo | 2013 |
 | Bulgaria<sup>*</sup> | 15 dicembre | 2011 | 1° aprile | 2012 |
 | Ceca, Repubblica<sup>*</sup> | 2 maggio | 2016 | 1° settembre | 2016 |
@@ -617,8 +617,9 @@ Campo d’applicazione il 26 ottobre 2020
 | Finlandia | 9 giugno | 2011 | 1° ottobre | 2011 |
 | Francia<sup>*</sup> | 27 settembre | 2010 | 1° gennaio | 2011 |
 | Georgia* | 23 settembre | 2014 | 1° gennaio | 2015 |
-| Germania<sup>*</sup> | 18 novembre | 2015 | 1° marzo | 2016 |
-| Grecia | 10 marzo | 2009 | 1° luglio | 2010 |
+| Germania<sup>*</sup> <sup>**</sup> | 18 novembre | 2015 | 1° marzo | 2016 |
+| Grecia <sup>**</sup> | 10 marzo | 2009 | 1° luglio | 2010 |
+| Irlanda* | 21 dicembre | 2020 | 1° aprile | 2021 |
 | Islanda | 20 settembre | 2012 | 1° gennaio | 2013 |
 | Italia | 3 gennaio | 2013 | 1° maggio | 2013 |
 | Lettonia* | 18 agosto | 2014 | 1° dicembre | 2014 |
@@ -648,7 +649,7 @@ Campo d’applicazione il 26 ottobre 2020
 | Turchia | 7 dicembre | 2011 | 1° aprile | 2012 |
 | Ucraina<sup>*</sup> | 27 agosto | 2012 | 1° dicembre | 2012 |
 | Ungheria | 3 agosto | 2015 | 1° dicembre | 2015 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int > Explorer > Bureau des Traités > Liste complète oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni** ObiezioniLe riserve, obiezioni e dichiarazioni non sono pubblicate nella RU, eccetto le dichiarazioni della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, op-pure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Riserve e dichiarazioni
 

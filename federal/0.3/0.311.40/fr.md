@@ -4,14 +4,14 @@ sr: "0.311.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/249"
 title: "Convention du Conseil de l'Europe du 25 octobre 2007 sur la protection des enfants contre l'exploitation et les abus sexuels"
 lang: "fr"
-version: "2020-10-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/249/20201026/fr/xml/fedlex-data-admin-ch-eli-cc-2014-249-20201026-fr-xml-2.xml"
+version: "2023-07-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/249/20230714/fr/xml/fedlex-data-admin-ch-eli-cc-2014-249-20230714-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.311.40
 
-RO **2014** 1165; FF **2012** 7051
+<sup></sup>RO **2014** 1165; FF **2012** 7051
 
 Texte original
 
@@ -25,9 +25,9 @@ Instrument de ratification déposé par la Suisse le 18 mars 2014
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> juillet 2014
 
-(Etat le 26 octobre 2020)
+(État le 14 juillet 2023)
 
-Les États membres du Conseil de l’Europe <br>et<br>les autres signataires de la présente Convention;
+Les États membres du Conseil de l’Europe <br>et<br>les autres signataires de la présente Convention,
 
 considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite entre ses membres,
 
@@ -561,58 +561,59 @@ Fait à Lanzarote, le 25 octobre 2007, en français et en anglais, les deux text
 
 (Suivent les signatures)
 
-Champ d’application le 26 octobre 2020
+Champ d’application le 14 juillet 2023
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 14 avril | 2009 | 1<sup>er</sup> juillet | 2010 |
-| Allemagne<sup>*</sup> | 18 novembre | 2015 | 1<sup>er</sup> mars | 2016 |
-| Andorre<sup>*</sup> | 30 avril | 2014 | 1<sup>er</sup> août | 2014 |
+| Allemagne* ** | 18 novembre | 2015 | 1<sup>er</sup> mars | 2016 |
+| Andorre* | 30 avril | 2014 | 1<sup>er</sup> août | 2014 |
 | Arménie* | 17 septembre | 2020 | 1<sup>er</sup> janvier | 2021 |
-| Autriche<sup>*</sup> | 25 février | 2011 | 1<sup>er</sup> juin | 2011 |
+| Autriche* ** | 25 février | 2011 | 1<sup>er</sup> juin | 2011 |
 | Azerbaïdjan* | 19 décembre | 2019 | 1<sup>er</sup> avril | 2020 |
-| Belgique<sup>*</sup> | 8 mars | 2013 | 1<sup>er</sup> juillet | 2013 |
-| Bosnie et Herzégovine<sup>*</sup> | 14 novembre | 2012 | 1<sup>er</sup> mars | 2013 |
-| Bulgarie<sup>*</sup> | 15 décembre | 2011 | 1<sup>er</sup> avril | 2012 |
+| Belgique* ** | 8 mars | 2013 | 1<sup>er</sup> juillet | 2013 |
+| Bosnie et Herzégovine* | 14 novembre | 2012 | 1<sup>er</sup> mars | 2013 |
+| Bulgarie* | 15 décembre | 2011 | 1<sup>er</sup> avril | 2012 |
 | Chypre | 12 février | 2015 | 1<sup>er</sup> juin | 2015 |
 | Croatie | 21 septembre | 2011 | 1<sup>er</sup> janvier | 2012 |
-| Danemark<sup>*</sup> | 18 novembre | 2009 | 1<sup>er</sup> juillet | 2010 |
+| Danemark* | 18 novembre | 2009 | 1<sup>er</sup> juillet | 2010 |
 | Estonie* | 22 novembre | 2016 | 1<sup>er</sup> mars | 2017 |
-| Espagne<sup>*</sup> | 5 août | 2010 | 1<sup>er</sup> décembre | 2010 |
+| Espagne* | 5 août | 2010 | 1<sup>er</sup> décembre | 2010 |
 | Finlande | 9 juin | 2011 | 1<sup>er</sup> octobre | 2011 |
-| France<sup>*</sup> | 27 septembre | 2010 | 1<sup>er</sup> janvier | 2011 |
-| Géorgie<sup>*</sup> | 23 septembre | 2014 | 1<sup>er</sup> janvier | 2015 |
-| Grèce | 10 mars | 2009 | 1<sup>er</sup> juillet | 2010 |
-| Hongrie<sup>*</sup> | 3 août | 2015 | 1<sup>er</sup> décembre | 2015 |
+| France* | 27 septembre | 2010 | 1<sup>er</sup> janvier | 2011 |
+| Géorgie* | 23 septembre | 2014 | 1<sup>er</sup> janvier | 2015 |
+| Grèce** | 10 mars | 2009 | 1<sup>er</sup> juillet | 2010 |
+| Hongrie* | 3 août | 2015 | 1<sup>er</sup> décembre | 2015 |
+| Irlande* | 21 décembre | 2020 | 1<sup>er</sup> avril | 2021 |
 | Islande | 20 septembre | 2012 | 1<sup>er</sup> janvier | 2013 |
 | Italie | 3 janvier | 2013 | 1<sup>er</sup> mai | 2013 |
-| Lettonie<sup>*</sup> | 18 août | 2014 | 1<sup>er</sup> décembre | 2014 |
-| Liechtenstein<sup>*</sup> | 11 septembre | 2015 | 1<sup>er</sup> janvier | 2016 |
+| Lettonie* | 18 août | 2014 | 1<sup>er</sup> décembre | 2014 |
+| Liechtenstein* | 11 septembre | 2015 | 1<sup>er</sup> janvier | 2016 |
 | Lituanie | 9 avril | 2013 | 1<sup>er</sup> août | 2013 |
 | Luxembourg | 9 septembre | 2011 | 1<sup>er</sup> janvier | 2012 |
 | Macédoine du Nord | 11 juin | 2012 | 1<sup>er</sup> octobre | 2012 |
 | Malte | 6 septembre | 2010 | 1<sup>er</sup> janvier | 2011 |
 | Moldova | 12 mars | 2012 | 1<sup>er</sup> juillet | 2012 |
-| Monaco<sup>*</sup> | 7 octobre | 2014 | 1<sup>er</sup> février | 2015 |
-| Monténégro<sup>*</sup> | 29 novembre | 2010 | 1<sup>er</sup> mars | 2011 |
+| Monaco* | 7 octobre | 2014 | 1<sup>er</sup> février | 2015 |
+| Monténégro* | 29 novembre | 2010 | 1<sup>er</sup> mars | 2011 |
 | Norvège* | 13 juin | 2018 | 1<sup>er</sup> octobre | 2018 |
-| Pays-Bas<sup>*</sup> | 1<sup>er</sup> mars | 2010 | 1<sup>er</sup> juillet | 2010 |
-| Pologne<sup>*</sup> | 20 février | 2015 | 1<sup>er</sup> juin | 2015 |
+| Pays-Bas* | 1<sup>er</sup> mars | 2010 | 1<sup>er</sup> juillet | 2010 |
+| Pologne* | 20 février | 2015 | 1<sup>er</sup> juin | 2015 |
 | Portugal | 23 août | 2012 | 1<sup>er</sup> décembre | 2012 |
-| République tchèque<sup>*</sup> | 2 mai | 2016 | 1<sup>er</sup> septembre | 2016 |
+| République tchèque* | 2 mai | 2016 | 1<sup>er</sup> septembre | 2016 |
 | Roumanie | 17 mai | 2011 | 1<sup>er</sup> septembre | 2011 |
 | Royaume-Uni* | 20 juin | 2018 | 1<sup>er</sup> octobre | 2018 |
-| Russie<sup>*</sup> | 9 août | 2013 | 1<sup>er</sup> décembre | 2013 |
+| Russie* | 9 août | 2013 | 1<sup>er</sup> décembre | 2013 |
 | Saint-Marin | 22 mars | 2010 | 1<sup>er</sup> juillet | 2010 |
 | Serbie | 29 juillet | 2010 | 1<sup>er</sup> novembre | 2010 |
-| Slovaquie<sup>*</sup> | 1<sup>er</sup> mars | 2016 | 1<sup>er</sup> juillet | 2016 |
-| Slovénie<sup>*</sup> | 26 septembre | 2013 | 1<sup>er</sup> janvier | 2014 |
-| Suède<sup>*</sup> | 28 juin | 2013 | 1<sup>er</sup> octobre | 2013 |
-| Suisse<sup>*</sup> | 18 mars | 2014 | 1<sup>er</sup> juillet | 2014 |
+| Slovaquie* | 1<sup>er</sup> mars | 2016 | 1<sup>er</sup> juillet | 2016 |
+| Slovénie* | 26 septembre | 2013 | 1<sup>er</sup> janvier | 2014 |
+| Suède* | 28 juin | 2013 | 1<sup>er</sup> octobre | 2013 |
+| Suisse* | 18 mars | 2014 | 1<sup>er</sup> juillet | 2014 |
 | Tunisie* | 15 octobre | 2019 A | 1<sup>er</sup> février | 2020 |
 | Turquie | 7 décembre | 2011 | 1<sup>er</sup> avril | 2012 |
-| Ukraine<sup>*</sup> | 27 août | 2012 | 1<sup>er</sup> décembre | 2012 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| Ukraine* | 27 août | 2012 | 1<sup>er</sup> décembre | 2012 |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse.. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Réserves et déclarations
 

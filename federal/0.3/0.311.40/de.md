@@ -4,8 +4,8 @@ sr: "0.311.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/249"
 title: "Übereinkommen des Europarats vom 25. Oktober 2007 zum Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch"
 lang: "de"
-version: "2020-10-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/249/20201026/de/xml/fedlex-data-admin-ch-eli-cc-2014-249-20201026-de-xml-2.xml"
+version: "2023-07-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/249/20230714/de/xml/fedlex-data-admin-ch-eli-cc-2014-249-20230714-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **2014** 1165; BBl **2012** 7571
 
 Abgeschlossen in Lanzarote am 25. Oktober 2007 <br>Von der Bundesversammlung genehmigt am 27. September 2013[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 18. März 2014 <br>In Kraft getreten für die Schweiz am 1. Juli 2014
 
-(Stand am 26. Oktober 2020)
+(Stand am 14. Juli 2023)
 
 Die Mitgliedstaaten des Europarats und die anderen Unterzeichner dieses <br>Übereinkommens;
 
@@ -591,7 +591,7 @@ Geschehen zu Lanzarote am 25. Oktober 2007 in englischer und französischer Spra
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 26. Oktober 2020
+Geltungsbereich am 14. Juli 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -599,50 +599,51 @@ Geltungsbereich am 26. Oktober 2020
 | Andorra* | 30. April | 2014 | 1. August | 2014 |
 | Armenien* | 17. September | 2020 | 1. Januar | 2021 |
 | Aserbaidschan* | 19. Dezember | 2019 | 1. April | 2020 |
-| Belgien<sup>*</sup> | 8. März | 2013 | 1. Juli | 2013 |
-| Bosnien und Herzegowina<sup>*</sup> | 14. November | 2012 | 1. März | 2013 |
-| Bulgarien<sup>*</sup> | 15. Dezember | 2011 | 1. April | 2012 |
-| Dänemark<sup>*</sup> | 18. November | 2009 | 1. Juli | 2010 |
-| Deutschland<sup>*</sup> | 18. November | 2015 | 1. März | 2016 |
+| Belgien* ** | 8. März | 2013 | 1. Juli | 2013 |
+| Bosnien und Herzegowina* | 14. November | 2012 | 1. März | 2013 |
+| Bulgarien* | 15. Dezember | 2011 | 1. April | 2012 |
+| Dänemark* | 18. November | 2009 | 1. Juli | 2010 |
+| Deutschland* ** | 18. November | 2015 | 1. März | 2016 |
 | Estland* | 22. November | 2016 | 1. März | 2017 |
 | Finnland | 9. Juni | 2011 | 1. Oktober | 2011 |
-| Frankreich<sup>*</sup> | 27. September | 2010 | 1. Januar | 2011 |
+| Frankreich* | 27. September | 2010 | 1. Januar | 2011 |
 | Georgien* | 23. September | 2014 | 1. Januar | 2015 |
-| Griechenland | 10. März | 2009 | 1. Juli | 2010 |
+| Griechenland** | 10. März | 2009 | 1. Juli | 2010 |
+| Irland* | 21. Dezember | 2020 | 1. April | 2021 |
 | Island | 20. September | 2012 | 1. Januar | 2013 |
 | Italien | 3. Januar | 2013 | 1. Mai | 2013 |
 | Kroatien | 21. September | 2011 | 1. Januar | 2012 |
 | Lettland* | 18. August | 2014 | 1. Dezember | 2014 |
-| Liechtenstein<sup>*</sup> | 11. September | 2015 | 1. Januar | 2016 |
+| Liechtenstein* | 11. September | 2015 | 1. Januar | 2016 |
 | Litauen | 9. April | 2013 | 1. August | 2013 |
 | Luxemburg | 9. September | 2011 | 1. Januar | 2012 |
 | Malta | 6. September | 2010 | 1. Januar | 2011 |
 | Moldau | 12. März | 2012 | 1. Juli | 2012 |
 | Monaco* | 7. Oktober | 2014 | 1. Februar | 2015 |
-| Montenegro<sup>*</sup> | 29. November | 2010 | 1. März | 2011 |
-| Niederlande<sup>*</sup> | 1. März | 2010 | 1. Juli | 2010 |
+| Montenegro* | 29. November | 2010 | 1. März | 2011 |
+| Niederlande* | 1. März | 2010 | 1. Juli | 2010 |
 | Nordmazedonien | 11. Juni | 2012 | 1. Oktober | 2012 |
 | Norwegen* | 13. Juni | 2018 | 1. Oktober | 2018 |
-| Österreich<sup>*</sup> | 25. Februar | 2011 | 1. Juni | 2011 |
+| Österreich* ** | 25. Februar | 2011 | 1. Juni | 2011 |
 | Polen* | 20. Februar | 2015 | 1. Juni | 2015 |
 | Portugal | 23. August | 2012 | 1. Dezember | 2012 |
 | Rumänien | 17. Mai | 2011 | 1. September | 2011 |
-| Russland<sup>*</sup> | 9. August | 2013 | 1. Dezember | 2013 |
+| Russland* | 9. August | 2013 | 1. Dezember | 2013 |
 | San Marino | 22. März | 2010 | 1. Juli | 2010 |
-| Schweden<sup>*</sup> | 28. Juni | 2013 | 1. Oktober | 2013 |
-| Schweiz<sup>*</sup> | 18. März | 2014 | 1. Juli | 2014 |
+| Schweden* | 28. Juni | 2013 | 1. Oktober | 2013 |
+| Schweiz* | 18. März | 2014 | 1. Juli | 2014 |
 | Serbien | 29. Juli | 2010 | 1. November | 2010 |
-| Slowakei<sup>*</sup> | 1. März | 2016 | 1. Juli | 2016 |
-| Slowenien<sup>*</sup> | 26. September | 2013 | 1. Januar | 2014 |
-| Spanien<sup>*</sup> | 5. August | 2010 | 1. Dezember | 2010 |
-| Tschechische Republik<sup>*</sup> | 2. Mai | 2016 | 1. September | 2016 |
+| Slowakei* | 1. März | 2016 | 1. Juli | 2016 |
+| Slowenien* | 26. September | 2013 | 1. Januar | 2014 |
+| Spanien* | 5. August | 2010 | 1. Dezember | 2010 |
+| Tschechische Republik* | 2. Mai | 2016 | 1. September | 2016 |
 | Tunesien* | 15. Oktober | 2019 B | 1. Februar | 2020 |
 | Türkei | 7. Dezember | 2011 | 1. April | 2012 |
-| Ukraine<sup>*</sup> | 27. August | 2012 | 1. Dezember | 2012 |
+| Ukraine* | 27. August | 2012 | 1. Dezember | 2012 |
 | Ungarn* | 3. August | 2015 | 1. Dezember | 2015 |
 | Vereinigtes Königreich* | 20. Juni | 2018 | 1. Oktober | 2018 |
 | Zypern | 12. Februar | 2015 | 1. Juni | 2015 |
-| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme <br>jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz.. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
