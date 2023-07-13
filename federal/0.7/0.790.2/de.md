@@ -4,8 +4,8 @@ sr: "0.790.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/784_784_784"
 title: "Übereinkommen vom 29. März 1972 über die völkerrechtliche Haftung für Schäden durch Weltraumgegenstände"
 lang: "de"
-version: "2020-08-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/784_784_784/20200805/de/xml/fedlex-data-admin-ch-eli-cc-1974-784_784_784-20200805-de-xml-2.xml"
+version: "2023-07-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/784_784_784/20230714/de/xml/fedlex-data-admin-ch-eli-cc-1974-784_784_784-20230714-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 22. Januar 1974
 
 In Kraft getreten für die Schweiz am 22. Januar 1974
 
-(Stand am 5. August 2020)
+(Stand am 14. Juli 2023)
 
 Die Vertragsstaaten,
 
@@ -229,7 +229,7 @@ Geschehen zu London, Moskau und Washington am 29. März 1972 in drei Urschriften
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 5. August 2020
+Geltungsbereich am 14. Juli 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -248,7 +248,7 @@ Geltungsbereich am 5. August 2020
 | Bulgarien | 16. Mai | 1972 | 1. September | 1972 |
 | Chile | 1. Dezember | 1976 B | 1. Dezember | 1976 |
 | China* | 20. Dezember | 1988 B | 20. Dezember | 1988 |
-| Hongkong <sup>a</sup> | 3. Juni | 1997 | 1. Juli | 1997 |
+| Hongkong | 3. Juni | 1997 | 1. Juli | 1997 |
 | Dänemark* | 1. April | 1977 | 1. April | 1977 |
 | Deutschland | 18. Dezember | 1975 B | 18. Dezember | 1975 |
 | Dominikanische Republik | 23. Februar | 1973 | 23. Februar | 1973 |
@@ -301,10 +301,12 @@ Geltungsbereich am 5. August 2020
 | Niger | 1. September | 1972 | 1. September | 1972 |
 | Nigeria | 21. Dezember | 2005 B | 21. Dezember | 2005 |
 | Norwegen | 3. April | 1995 | 3. April | 1995 |
+| Oman | 4. Februar | 2022 | 4. Februar | 2022 |
 | Österreich* | 10. Januar | 1980 | 10. Januar | 1980 |
 | Pakistan | 4. April | 1973 | 4. April | 1973 |
 | Panama | 5. Juni | 1974 | 5. Juni | 1974 |
 | Papua-Neuguinea | 27. Oktober | 1980 N | 16. September | 1975 |
+| Paraguay | 11. Juli | 2023 B | 11. Juli | 2023 |
 | Peru | 6. November | 2002 | 6. November | 2002 |
 | Polen | 25. Januar | 1973 | 25. Januar | 1973 |
 | Portugal | 27. Juni | 2019 B | 27. Juni | 2019 |
@@ -340,8 +342,7 @@ Geltungsbereich am 5. August 2020
 | Anguilla | 9. Oktober | 1973 B | 9. Oktober | 1973 |
 | Gebiete unter territorialer <br> Souveräntiät des <br> Vereinigten Königreichs | 9. Oktober | 1973 | 9. Oktober | 1973 |
 | Zypern | 15. Mai | 1973 | 15. Mai | 1973 |
-| * Vorbehalte und Erklärungen.** Einwendungen. Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: https:// treaties.un.org > Enregistrement et publication de traités > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
-| <sup>a</sup> Vom 9. Okt. 1973 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 <br>bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. <br>Auf Grund der chinesischen Erklärung vom 11. Juni 1997 ist das Übereink. seit dem <br>1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen. Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: AS 1974 783
 [^2]: SR 0.790
