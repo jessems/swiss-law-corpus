@@ -4,8 +4,8 @@ sr: "0.790.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/784_784_784"
 title: "Convention du 29 mars 1972 sur la responsabilité internationale pour les dommages causés par des objets spatiaux"
 lang: "fr"
-version: "2020-08-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/784_784_784/20200805/fr/xml/fedlex-data-admin-ch-eli-cc-1974-784_784_784-20200805-fr-xml-2.xml"
+version: "2023-07-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/784_784_784/20230714/fr/xml/fedlex-data-admin-ch-eli-cc-1974-784_784_784-20230714-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>sur la responsabilité internationale<br>pour les dommages causés
 
 Conclue à Londres, Moscou et Washington le 29 mars 1972<br>Approuvée par l’Assemblée fédérale le 26 novembre 1973[^1]<br>Instrument de ratification déposé par la Suisse le 22 janvier 1974<br>Entrée en vigueur pour la Suisse le 22 janvier 1974
 
-(Etat le 5 août 2020)
+(État le 14 juillet 2023)
 
 Les États parties à la présente Convention,
 
@@ -226,7 +226,7 @@ Fait en trois exemplaires, à Londres, Moscou et Washington, le 29 mars 1972.
 
 (Suivent les signatures)
 
-Champ d’application le 5 août 2020
+Champ d’application le 14 juillet 2023
 
 | États parties | Ratification Adhésion (A) Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -251,7 +251,7 @@ Champ d’application le 5 août 2020
 | Canada* | 20 février | 1975 A | 20 février | 1975 |
 | Chili | 1<sup>er</sup> décembre | 1976 A | 1<sup>er</sup> décembre | 1976 |
 | Chine* | 20 décembre | 1988 A | 20 décembre | 1988 |
-| [tab] Hong Kong <sup>a</sup> | 3 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
+| [tab] Hong Kong | 3 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
 | Chypre | 15 mai | 1973 | 15 mai | 1973 |
 | Colombie | 2 juillet | 2014 | 2 juillet | 2014 |
 | Corée (Nord) | 24 février | 2016 A | 24 février | 2016 |
@@ -298,10 +298,12 @@ Champ d’application le 5 août 2020
 | Nigéria | 21 décembre | 2005 A | 21 décembre | 2005 |
 | Norvège | 3 avril | 1995 | 3 avril | 1995 |
 | Nouvelle-Zélande* | 30 octobre | 1974 | 30 octobre | 1974 |
-| Organisation européenne de<br> télécommunications par satellite<br> (EUTELSAT) | <br><br>30 novembre | <br><br>1987 | <br><br>30 novembre | <br><br>1987 |
+| Oman | 4 février | 2022 | 4 février | 2022 |
+| Organisation européenne de<br> télécommunications par satellite<br> (EUTELSAT) | 30 novembre | 1987 | 30 novembre | 1987 |
 | Pakistan | 4 avril | 1973 | 4 avril | 1973 |
 | Panama | 5 juin | 1974 | 5 juin | 1974 |
 | Papouasie-Nouvelle-Guinée | 27 octobre | 1980 S | 16 septembre | 1975 |
+| Paraguay | 11 juillet | 2023 A | 11 juillet | 2023 |
 | Pays-Bas | 17 février | 1981 A | 17 février | 1981 |
 | Aruba | 17 février | 1981 | 17 février | 1981 |
 | Curaçao | 17 février | 1981 | 17 février | 1981 |
@@ -316,7 +318,7 @@ Champ d’application le 5 août 2020
 | Roumanie | 5 mars | 1980 | 5 mars | 1980 |
 | Royaume-Uni* | 9 octobre | 1973 | 9 octobre | 1973 |
 | Anguilla | 9 octobre | 1973 A | 9 octobre | 1973 |
-| Territoires sous<br> souveraineté territoriale du Royaume-Uni | 9 octobre | 1973 | 9 octobre | 1973 |
+| Territoires sous souveraineté <br> territoriale du Royaume-Uni | 9 octobre | 1973 | 9 octobre | 1973 |
 | Russie** | 9 octobre | 1973 | 9 octobre | 1973 |
 | Saint-Vincent-et-les Grenadines | 13 mai | 1999 A | 13 mai | 1999 |
 | Sénégal | 26 mars | 1975 | 26 mars | 1975 |
@@ -337,7 +339,7 @@ Champ d’application le 5 août 2020
 | Uruguay | 7 janvier | 1977 A | 7 janvier | 1977 |
 | Venezuela | 1<sup>er</sup> août | 1978 | 1<sup>er</sup> août | 1978 |
 | Zambie | 20 août | 1973 A | 20 août | 1973 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Celles-ci peuvent être consultées à l’adresse du site Internet des Nations Unies https://treaties.un.org/ > Enregistrement et publication > Recueil des Traités des Nations Unies ou obtenues auprès de la Direction du droit international public (DDIP), Section des traités internationaux, <br>3003 Berne.<sup>a</sup> Du 9 oct. 1973 au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, <br>Hong Kong est devenue une Région administrative spéciale (RAS) de la République <br>populaire de Chine. En vertu de la déclaration chinoise du 11 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Celles-ci peuvent être consultées à l’adresse du site Internet des Nations Unies: https://treaties.un.org/ > Enregistrement et publication > Recueil des Traités des Nations Unies ou obtenues auprès de la Direction du droit international public (DDIP), Section des traités internationaux, <br>3003 Berne. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 de l’AF du 26 nov. 1973 (RO 1974 783)
 [^2]: RS 0.790
