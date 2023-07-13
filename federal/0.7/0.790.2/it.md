@@ -4,8 +4,8 @@ sr: "0.790.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/784_784_784"
 title: "Convenzione del 29 marzo 1972 sulla responsabilità internazionale per danni cagionati da oggetti spaziali"
 lang: "it"
-version: "2020-08-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/784_784_784/20200805/it/xml/fedlex-data-admin-ch-eli-cc-1974-784_784_784-20200805-it-xml-2.xml"
+version: "2023-07-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/784_784_784/20230714/it/xml/fedlex-data-admin-ch-eli-cc-1974-784_784_784-20230714-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Ratificata dalla Svizzera con strumento depositato il 22 gennaio 1974
 
 Entrata in vigore per la Svizzera il 22 gennaio 1974
 
-(Stato 5 agosto 2020) (Stato 5 agosto 2020)
+(Stato 14 luglio 2023) (Stato 14 luglio 2023)
 
 Gli Stati partecipi della presente convenzione,
 
@@ -228,9 +228,9 @@ La presente Convenzione, i cui testi inglese, cinese, spagnolo, francese e russo
 
 Fatto in tre esemplari a Londra, Mosca e Washington il 29 marzo 1972.
 
-(*Seguono le firme*)
+(Seguono le firme)
 
-Campo d’applicazione il 5 agosto 2020
+Campo d’applicazione il 14 luglio 2023
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -253,7 +253,7 @@ Campo d’applicazione il 5 agosto 2020
 | Ceca, Repubblica | 24 settembre | 1993 S | 1° gennaio | 1993 |
 | Cile | 1° dicembre | 1976 A | 1° dicembre | 1976 |
 | Cina<sup>*</sup> | 20 dicembre | 1988 A | 20 dicembre | 1988 |
-| Hong Kong <sup>a</sup> | 3 giugno | 1997 | 1° luglio | 1997 |
+| Hong Kong | 3 giugno | 1997 | 1° luglio | 1997 |
 | Cipro | 15 maggio | 1973 | 15 maggio | 1973 |
 | Colombia | 2 luglio | 2014 | 2 luglio | 2014 |
 | Corea del Nord | 24 febbraio | 2016 A | 24 febbraio | 2016 |
@@ -301,6 +301,7 @@ Campo d’applicazione il 5 agosto 2020
 | Nigeria | 21 dicembre | 2005 A | 21 dicembre | 2005 |
 | Norvegia | 3 aprile | 1995 | 3 aprile | 1995 |
 | Nuova Zelanda<sup>*</sup> | 30 ottobre | 1974 | 30 ottobre | 1974 |
+| Oman | 4 febbraio | 2022 | 4 febbraio | 2022 |
 | Paesi Bassi | 17 febbraio | 1981 A | 17 febbraio | 1981 |
 | Aruba | 17 febbraio | 1981 | 17 febbraio | 1981 |
 | Curaçao | 17 febbraio | 1981 | 17 febbraio | 1981 |
@@ -309,6 +310,7 @@ Campo d’applicazione il 5 agosto 2020
 | Pakistan | 4 aprile | 1973 | 4 aprile | 1973 |
 | Panama | 5 giugno | 1974 | 5 giugno | 1974 |
 | Papua Nuova Guinea | 27 ottobre | 1980 S | 16 settembre | 1975 |
+| Paraguay | 11 luglio | 2023 A | 11 luglio | 2023 |
 | Perù | 6 novembre | 2002 | 6 novembre | 2002 |
 | Polonia | 25 gennaio | 1973 | 25 gennaio | 1973 |
 | Portogallo | 27 giugno | 2019 A | 27 giugno | 2019 |
@@ -341,7 +343,8 @@ Campo d’applicazione il 5 agosto 2020
 | Uruguay | 7 gennaio | 1977 A | 7 gennaio | 1977 |
 | Venezuela | 1° agosto | 1978 | 1° agosto | 1978 |
 | Zambia | 20 agosto | 1973 A | 20 agosto | 1973 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. Possono essere consultate sul sito Internet delle Nazioni Unite https://treaties.un.org > Enregistrement et publication > Recueil des Traités des Nations Unies oppure ottenute presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| Paesi Bassi |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. Possono essere consultate sul sito Internet delle Nazioni Unite: https://treaties.un.org/> Enregistrement et publication > Recueil des Traités des Nations Unies oppure ottenute presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Dal 9 ott. 1973 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù <br>della dichiarazione cinese dell’11 giugno 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
 
 [^1]: RU 1974 784; FF 1973 1045 RU 1974 783
