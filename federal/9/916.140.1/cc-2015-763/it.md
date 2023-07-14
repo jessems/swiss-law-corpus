@@ -4,8 +4,8 @@ sr: "916.140.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/763"
 title: "Ordinanza dell'UFAG del 28 ottobre 2015 sull'elenco dei vitigni"
 lang: "it"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/763/20180501/it/xml/fedlex-data-admin-ch-eli-cc-2015-763-20180501-it-xml-2.xml"
+version: "2023-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/763/20230715/it/xml/fedlex-data-admin-ch-eli-cc-2015-763-20230715-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza dell’UFAG<br>sull’elenco dei vitigni
 
-del 28 ottobre 2015 (Stato 1° maggio 2018) (Stato 1° maggio 2018)
+del 28 ottobre 2015 (Stato 15 luglio 2023)
 
 L’Ufficio federale dell’agricoltura (UFAG),
 
@@ -41,23 +41,23 @@ Allegato
 
 ## 1. Vitigni bianchi
 
-| 1. Aligoté | 17. Lafnetscha |
+| 1. Aligoté | 17. Kerner |
 |---|---|
-| 2. Amigne | 18. Marsanne blanche/Ermitage/Hermitage |
-| 3. Arvine (petite) | 19. Müller-Thurgau |
-| 4. Auxerrois | 20. Pinot gris/Malvoisie/Ruländer |
-| 5. Chardonnay | 21. Pinot blanc |
-| 6. Charmont | 22. Räuschling |
-| 7. Chasselas/Gutedel | 23. Rèze |
-| 8. Chenin blanc | 24. Riesling |
-| 9. Completer | 25. Roussanne |
-| 10. Doral | 26. Sauvignon blanc |
-| 11. Elbling | 27. Savagnin blanc |
-| 12. Freisamer/Freiburger | 28. Sémillon |
-| 13. Gewürztraminer | 29. Seyval blanc |
-| 14. Gouais/Gwäss | 30. Sylvaner |
-| 15. Humagne blanc | 31. Viognier |
-| 16. Kerner |  |
+| 2. Amigne | 18. Lafnetscha |
+| 3. Arvine (petite) | 19. Marsanne blanche/Ermitage/Hermitage |
+| 4. Auxerrois | 20. Müller-Thurgau |
+| 5. Chardonnay | 21. Pinot gris/Malvoisie/Ruländer |
+| 6. Charmont | 22. Pinot blanc |
+| 7. Chasselas/Gutedel | 23. Räuschling |
+| 8. Chenin blanc | 24. Rèze |
+| 9. Completer | 25. Riesling |
+| 10. Divona | 26. Roussanne |
+| 11. Doral | 27. Sauvignon blanc |
+| 12. Elbling | 28. Savagnin blanc |
+| 13. Freisamer/Freiburger | 29. Sémillon |
+| 14. Gewürztraminer | 30. Seyval blanc |
+| 15. Gouais/Gwäss | 31. Sylvaner |
+| 16. Humagne blanc | 32. Viognier |
 
 ## 2. Vitigni rossi
 
@@ -76,7 +76,6 @@ Allegato
 | 12. Galotta | 26. Regent |
 | 13. Gamarello | 27. Seibel 5455/Plantet |
 | 14. Gamaret | 28. Syrah |
-| [tab] | [tab] |
 
 [^1]: RS 910.1
 [^2]: RS 916.140
