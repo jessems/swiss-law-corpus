@@ -4,8 +4,8 @@ sr: "0.311.551"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/368"
 title: "Zusatzprotokoll vom 15. Mai 2003 zu dem Strafrechtsübereinkommen über Korruption"
 lang: "de"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20200706/de/xml/fedlex-data-admin-ch-eli-cc-2006-368-20200706-de-xml-2.xml"
+version: "2023-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20230717/de/xml/fedlex-data-admin-ch-eli-cc-2006-368-20230717-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 31. März 2006
 
 In Kraft getreten für die Schweiz am 1. Juli 2006
 
-(Stand am 6. Juli 2020)
+(Stand am 17. Juli 2023)
 
 Die Mitgliedstaaten des Europarats <br>und <br>die anderen Unterzeichnerstaaten
 
@@ -148,7 +148,7 @@ Geschehen zu Strassburg am 15. Mai 2003 in französischer und englischer Sprache
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 6. Juli 2020
+Geltungsbereich am 17. Juli 2023
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -162,6 +162,7 @@ Geltungsbereich am 6. Juli 2020
 | Bulgarien | 4. Februar | 2004 | 1. Februar | 2005 |
 | Dänemark <sup>a</sup> | 16. November | 2005 | 1. März | 2006 |
 | Deutschland | 10. Mai | 2017 | 1. September | 2017 |
+| Estland | 14. Dezember | 2020 | 1. April | 2021 |
 | Finnland | 24. Juni | 2011 | 1. Oktober | 2011 |
 | Frankreich | 25. April | 2008 | 1. August | 2008 |
 | Georgien | 10. Januar | 2014 | 1. Mai | 2014 |
@@ -177,7 +178,7 @@ Geltungsbereich am 6. Juli 2020
 | Monaco | 10. Juli | 2013 | 1. November | 2013 |
 | Montenegro | 17. März | 2008 | 1. Juli | 2008 |
 | Niederlande* | 16. November | 2005 | 1. März | 2006 |
-| Karibische Gebiete (Bonaire, Sint Eustatius und Saba) | 10. Oktober | 2010 | 10. Oktober | 2010 |
+| Karibische Gebiete (Bonaire, Sint Eustatius und Saba)* | 10. Oktober | 2010 | 10. Oktober | 2010 |
 | Nordmazedonien | 14. November | 2005 | 1. März | 2006 |
 | Norwegen | 2. März | 2004 | 1. Februar | 2005 |
 | Österreich | 13. Dezember | 2013 | 1. April | 2014 |

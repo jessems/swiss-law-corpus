@@ -4,8 +4,8 @@ sr: "0.311.551"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/368"
 title: "Protocollo aggiuntivo del 15 maggio 2003 alla Convenzione penale sulla corruzione"
 lang: "it"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20200706/it/xml/fedlex-data-admin-ch-eli-cc-2006-368-20200706-it-xml-2.xml"
+version: "2023-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20230717/it/xml/fedlex-data-admin-ch-eli-cc-2006-368-20230717-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratificato con strumenti depositati dalla Svizzera il 31 marzo 2006
 
 Entrato in vigore per la Svizzera il 1° luglio 2006
 
-(Stato 6 luglio 2020)
+(Stato 17 luglio 2023)
 
 Gli Stati membri del Consiglio d’Europa <br>e <br>gli altri Stati
 
@@ -148,7 +148,7 @@ Fatto a Strasburgo il 15 maggio 2003, in francese e in inglese, entrambi i testi
 
 (Seguono le firme)
 
-Campo d’applicazione il 6 luglio 2020
+Campo d’applicazione il 17 luglio 2023
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -165,6 +165,7 @@ Campo d’applicazione il 6 luglio 2020
 | Cipro | 21 novembre | 2006 | 1° marzo | 2007 |
 | Croazia | 10 maggio | 2005 | 1° settembre | 2005 |
 | Danimarca <sup>a</sup> | 16 novembre | 2005 | 1° marzo | 2006 |
+| Estonia | 14 dicembre | 2020 | 1° aprile | 2021 |
 | Finlandia | 24 giugno | 2011 | 1° ottobre | 2011 |
 | Francia | 25 aprile | 2008 | 1° agosto | 2008 |
 | Georgia | 10 gennaio | 2014 | 1° maggio | 2014 |
@@ -181,8 +182,8 @@ Campo d’applicazione il 6 luglio 2020
 | Monaco | 10 luglio | 2013 | 1° novembre | 2013 |
 | Montenegro | 17 marzo | 2008 | 1° luglio | 2008 |
 | Norvegia<sup>*</sup> | 2 marzo | 2004 | 1° febbraio | 2005 |
-| Paesi Bassi | 16 novembre | 2005 | 1° marzo | 2006 |
-| [tab]Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 10 ottobre | 2010 | 10 ottobre | 2010 |
+| Paesi Bassi <sup>*</sup> | 16 novembre | 2005 | 1° marzo | 2006 |
+| [tab]Parte caraibica (Bonaire, Sant’Eustachio e Saba) <sup>*</sup> | 10 ottobre | 2010 | 10 ottobre | 2010 |
 | Polonia | 30 aprile | 2014 | 1° agosto | 2014 |
 | Portogallo<sup>*</sup> | 12 marzo | 2015 | 1° luglio | 2015 |
 | Regno Unito | 9 dicembre | 2003 | 1° febbraio | 2005 |
