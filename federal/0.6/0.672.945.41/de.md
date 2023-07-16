@@ -4,8 +4,8 @@ sr: "0.672.945.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/461_461_461"
 title: "Abkommen vom 9. März 1976 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik zur Vermeidung der Doppelbesteuerung und zur Regelung einiger anderer Fragen auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (mit Zusatzprotokoll)"
 lang: "de"
-version: "2016-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/461_461_461/20160713/de/xml/fedlex-data-admin-ch-eli-cc-1979-461_461_461-20160713-de-xml-2.xml"
+version: "2023-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/461_461_461/20230717/de/xml/fedlex-data-admin-ch-eli-cc-1979-461_461_461-20230717-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Abkommen<br>zwischen der Schweizerischen Eidgenossenschaft <br>und der Italienis
 
 Abgeschlossen am 9. März 1976 <br>Von der Bundesversammlung genehmigt am 24. Oktober 1978[^1] <br>Ratifikationsurkunden ausgetauscht am 27. März 1979 <br>In Kraft getreten am 27. März 1979
 
-(Stand am 13. Juli 2016)
+(Stand am 17. Juli 2023)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung der Italienischen Republik,
 
@@ -262,7 +262,7 @@ Die zuständigen Behörden der Vertragsstaaten regeln in gegenseitigem Einverneh
 
 <sup>3.</sup> Ungeachtet der vorstehenden Bestimmungen dieses Artikels können Vergütungen für unselbständige Arbeit, die an Bord eines Schiffes oder Luftfahrzeuges im internationalen Verkehr oder an Bord eines Schiffes, das der Binnenschifffahrt dient, ausgeübt wird, in dem Vertragsstaat besteuert werden, in dem sich der Ort der tatsächlichen Geschäftsleitung des Unternehmens befindet.
 
-<sup>4.</sup> Die Besteuerung der Einkünfte, die Grenzgänger als Vergütung für eine unselbständige Arbeit beziehen, richtet sich nach der Vereinbarung zwischen der Schweiz und Italien über die Besteuerung der Grenzgänger und den finanziellen Ausgleich zugunsten der italienischen Grenzgemeinden vom 3. Oktober 1974[^3], deren Artikel 1 bis 5 als Bestandteil dieses Abkommens gelten.
+<sup>4.</sup> Die Besteuerung der Gehälter, Löhne und ähnlichen Vergütungen, die Grenzgängerinnen und Grenzgänger aus unselbständiger Arbeit beziehen, richtet sich nach dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Besteuerung der Grenzgängerinnen und Grenzgänger, mit Zusatzprotokoll, unterzeichnet in Rom am 23. Dezember 2020[^3], das einen integralen Bestandteil dieses Abkommens bildet.[^4]
 
 ###### Art. 16
 
@@ -338,7 +338,7 @@ Zahlungen, die ein Student oder Lehrling, der in einem Vertragsstaat ansässig i
 
 Weitergehende Massnahmen, die ein Vertragsstaat zur Vermeidung der missbräuchlichen Inanspruchnahme von Entlastungen von den im anderen Vertragsstaat an der Quelle erhobenen Steuern ergriffen hat oder noch ergreifen wird, bleiben vorbehalten.
 
-<sup>2.</sup> Eine in der Schweiz ansässige juristische Person, an der nicht in der Schweiz ansässige Personen überwiegend, unmittelbar oder mittelbar, durch Beteiligung oder in anderer Weise interessiert sind, kann, selbst wenn sie die in Absatz 1 genannten Bedingungen erfüllt, die Entlastung von den Steuern, die Italien auf den aus Italien stammenden und ihr gezahlten Zinsen oder Lizenzgebühren erhebt, nur beanspruchen, wenn diese Zinsen oder Lizenzgebühren in dem Kanton, in dem diese juristische Person ihren Sitz hat, der kantonalen Steuer vom Einkommen unter den gleichen oder ähnlichen Bedingungen unterliegen, wie sie in den Vorschriften über die eidgenössische Wehrsteuer[^4] vorgesehen sind.
+<sup>2.</sup> Eine in der Schweiz ansässige juristische Person, an der nicht in der Schweiz ansässige Personen überwiegend, unmittelbar oder mittelbar, durch Beteiligung oder in anderer Weise interessiert sind, kann, selbst wenn sie die in Absatz 1 genannten Bedingungen erfüllt, die Entlastung von den Steuern, die Italien auf den aus Italien stammenden und ihr gezahlten Zinsen oder Lizenzgebühren erhebt, nur beanspruchen, wenn diese Zinsen oder Lizenzgebühren in dem Kanton, in dem diese juristische Person ihren Sitz hat, der kantonalen Steuer vom Einkommen unter den gleichen oder ähnlichen Bedingungen unterliegen, wie sie in den Vorschriften über die eidgenössische Wehrsteuer[^5] vorgesehen sind.
 
 Eine in der Schweiz ansässige Familienstiftung kann die Entlastung von den Steuern, die Italien auf den aus Italien stammenden und der Stiftung gezahlten Dividenden, Zinsen und Lizenzgebühren erhebt, nicht beanspruchen, wenn der Stifter oder die Mehrheit der Begünstigten nicht in der Schweiz ansässige Personen sind und mehr als ein Drittel der in Rede stehenden Einkünfte nicht in der Schweiz ansässigen Personen zugute kommen oder kommen sollen.
 
@@ -398,7 +398,7 @@ Der Fall muss innerhalb von drei Jahren ab der ersten Mitteilung der Massnahme, 
 
 <sup>4.</sup> Die zuständigen Behörden der Vertragsstaaten können zur Ausführung dieses Artikels unmittelbar miteinander verkehren. Eine gemischte Kommission, deren Mitglieder durch die zuständigen Behörden bestimmt werden, soll befugt sein, die aus der Anwendung und der Auslegung des Abkommens entstandenen Streitfälle auf dem Verständigungswege zu regeln. Diese gemischte Kommission wird abwechslungsweise in einem der Vertragsstaaten zusammentreten, so oft eine der zuständigen Behörden dies verlangt. Sie wird von einem Kommissionsmitglied desjenigen Vertragsstaates präsidiert, auf dessen Gebiet die Zusammenkunft stattfindet.
 
-###### Art. 27[^5]
+###### Art. 27[^6]
 
 <sup>1.</sup> Die zuständigen Behörden der Vertragsstaaten tauschen die Informationen aus, die zur Durchführung dieses Abkommens oder zur Anwendung oder Durchsetzung des innerstaatlichen Rechts über Steuern jeder Art und Bezeichnung, die für Rechnung der Vertragsstaaten, ihrer politischen Unterabteilungen oder ihrer lokalen Körperschaften erhoben werden, voraussichtlich erheblich sind, soweit die diesem Recht entsprechende Besteuerung nicht dem Abkommen widerspricht. Der Informationsaustausch ist durch die Artikel 1 und 2 nicht eingeschränkt.
 
@@ -451,13 +451,13 @@ In beiden Fällen müssen die Erstattungsanträge von einer Bescheinigung der sc
 Dieses Abkommen tritt mit dem Austausch der Ratifikationsurkunden in Kraft, und seine Bestimmungen finden Anwendung:
 
 - a. auf die an der Quelle erhobenen Steuern von Einkünften, die am oder nach dem 1. Januar 1979 zahlbar werden;
-- b. auf die übrigen Steuern für die Steuerperioden, die am oder nach dem 1. Januar 1979 zu Ende gehen.[^6]
+- b. auf die übrigen Steuern für die Steuerperioden, die am oder nach dem 1. Januar 1979 zu Ende gehen.[^7]
 
-<sup>3.</sup> Die Erstattungsanträge, zu denen dieses Abkommen hinsichtlich Steuern berechtigt, die von den in einem der Vertragsstaaten ansässigen Personen für Perioden geschuldet werden, die am 1. Januar 1979 oder später bis zum Inkrafttreten des Abkommens beginnen, können innerhalb von zwei Jahren nach dem Inkrafttreten des Abkommens gestellt werden.[^7]
+<sup>3.</sup> Die Erstattungsanträge, zu denen dieses Abkommen hinsichtlich Steuern berechtigt, die von den in einem der Vertragsstaaten ansässigen Personen für Perioden geschuldet werden, die am 1. Januar 1979 oder später bis zum Inkrafttreten des Abkommens beginnen, können innerhalb von zwei Jahren nach dem Inkrafttreten des Abkommens gestellt werden.[^8]
 
-<sup>4.</sup> Das am 31. Juli 1958[^8] in Rom unterzeichnete Abkommen zwischen der Schweiz und Italien zur Vermeidung der Doppelbesteuerung von Einkünften aus dem Betrieb der Luft-, See- und Binnenschifffahrt wird aufgehoben und gilt nicht mehr für Steuern, auf die dieses Abkommen gemäss Absatz 2 angewendet wird.
+<sup>4.</sup> Das am 31. Juli 1958[^9] in Rom unterzeichnete Abkommen zwischen der Schweiz und Italien zur Vermeidung der Doppelbesteuerung von Einkünften aus dem Betrieb der Luft-, See- und Binnenschifffahrt wird aufgehoben und gilt nicht mehr für Steuern, auf die dieses Abkommen gemäss Absatz 2 angewendet wird.
 
-###### Art. 31[^9]
+###### Art. 31[^10]
 
 Dieses Abkommen, zu dem die in Artikel 15 Absatz 4 erwähnte Vereinbarung als Bestandteil gehört, bleibt in Kraft, solange es nicht von einem der Vertragsstaaten gekündigt worden ist. Jeder Vertragsstaat kann vom Jahre 1984 an das Abkommen auf diplomatischem Wege unter Einhaltung einer Frist von mindestens sechs Monaten zum Ende eines Kalenderjahres kündigen. In diesem Fall findet das Abkommen letztmals Anwendung:
 
@@ -478,8 +478,8 @@ Bei der Unterzeichnung des heute zwischen der Schweizerischen Eidgenossenschaft 
 Es besteht Einvernehmen darüber:
 
 - a. dass in Bezug auf Artikel 2 im Falle der künftigen Einführung einer Steuer vom Vermögen in Italien das Abkommen auch für diese Steuer gelten wird;
-- b. dass Artikel 19 Absatz 1 für die in der Schweiz tätigen italienischen Lehrkräfte gilt, von denen Nummer 1 des Notenaustauschs vom 27. November/ 18. Dezember 1973[^10] zwischen der Schweiz und Italien handelt, und dass die schweizerischen Lehrkräfte an den ganz oder teilweise durch schweizerische öffentliche Gelder subventionierten Schweizerschulen in Italien von den italienischen Steuern auf ihren Gehältern befreit sind; die vorstehenden Bestimmungen sind auf die ab 1. Januar 1973 gezahlten Gehälter anwendbar und heben den Notenaustausch vom 27. November/18. Dezember 1973[^11] auf;
-- c.[^12] Die Bestimmungen des Artikels 19 gelten ungeachtet des Artikels 30 des Abkommens für Steuern derjenigen Steuerperiode, die am 1. Januar 1974 oder nach diesem Zeitpunkt beginnen; die Rückerstattungsanträge können innert einer Frist von zwei Jahren seit Inkrafttreten des Abkommens gestellt werden.
+- b. dass Artikel 19 Absatz 1 für die in der Schweiz tätigen italienischen Lehrkräfte gilt, von denen Nummer 1 des Notenaustauschs vom 27. November/ 18. Dezember 1973[^11] zwischen der Schweiz und Italien handelt, und dass die schweizerischen Lehrkräfte an den ganz oder teilweise durch schweizerische öffentliche Gelder subventionierten Schweizerschulen in Italien von den italienischen Steuern auf ihren Gehältern befreit sind; die vorstehenden Bestimmungen sind auf die ab 1. Januar 1973 gezahlten Gehälter anwendbar und heben den Notenaustausch vom 27. November/18. Dezember 1973[^12] auf;
+- c.[^13] Die Bestimmungen des Artikels 19 gelten ungeachtet des Artikels 30 des Abkommens für Steuern derjenigen Steuerperiode, die am 1. Januar 1974 oder nach diesem Zeitpunkt beginnen; die Rückerstattungsanträge können innert einer Frist von zwei Jahren seit Inkrafttreten des Abkommens gestellt werden.
 -
   Die genannten Bestimmungen gelten auch für Vergütungen, die von italienischen Staatsangehörigen bezogen werden, die in der Schweiz eine Erwerbstätigkeit als Angestellte einer der folgenden Organisationen ausüben:
   - – ACLI (Associazione Cristiana lavoratori italiani)
@@ -490,10 +490,10 @@ Es besteht Einvernehmen darüber:
   - – ENAS (Ente Nazionale di Assistenza Sociale)
   - – ENASCO (Ente Nazionale di Assistenza Sociale per gli Esercenti <br> Attività Commerciali)
   - – ENPAC (Ente Nazionale per l’Assistenza ai Coltivatori);
-- d.[^13] dass im Falle einer künftigen Einführung einer Steuer vom Vermögen in Italien die schweizerische Steuer vom Vermögen, die in Übereinstimmung mit dem Abkommen erhoben wird, auf die vorerwähnte italienische Steuer vom Vermögen unter den in Artikel 24 Absatz 2 genannten Bedingungen angerechnet werden wird;
-- e.[^14] dass in Bezug auf Artikel 26 Absatz 1 der Ausdruck «unbeschadet der nach innerstaatlichem Recht vorgesehenen Rechtsmittel» in der Weise zu verstehen ist, dass die Einleitung des Verständigungsverfahrens das nationale Rechtsmittel nicht ersetzen kann, das in jedem Fall vorsorglich einzuleiten ist, wenn der Streitfall eine dem Abkommen nicht entsprechende Anwendung der italienischen Steuer betrifft,
+- d.[^14] dass im Falle einer künftigen Einführung einer Steuer vom Vermögen in Italien die schweizerische Steuer vom Vermögen, die in Übereinstimmung mit dem Abkommen erhoben wird, auf die vorerwähnte italienische Steuer vom Vermögen unter den in Artikel 24 Absatz 2 genannten Bedingungen angerechnet werden wird;
+- e.[^15] dass in Bezug auf Artikel 26 Absatz 1 der Ausdruck «unbeschadet der nach innerstaatlichem Recht vorgesehenen Rechtsmittel» in der Weise zu verstehen ist, dass die Einleitung des Verständigungsverfahrens das nationale Rechtsmittel nicht ersetzen kann, das in jedem Fall vorsorglich einzuleiten ist, wenn der Streitfall eine dem Abkommen nicht entsprechende Anwendung der italienischen Steuer betrifft,
 - [tab]
-  e<sup>bis</sup>.[^15] dass in Bezug auf Artikel 27:
+  e<sup>bis</sup>.[^16] dass in Bezug auf Artikel 27:
   - (1) der ersuchende Vertragsstaat ein Begehren um Austausch von Informationen erst dann stellt, wenn er alle in seinem innerstaatlichen Steuerverfahren vorgesehenen üblichen Mittel zur Beschaffung der Informationen ausgeschöpft hat,
   - (2)
     die Steuerbehörden des ersuchenden Staates bei der Stellung eines Amtshilfebegehrens nach Artikel 27 den Steuerbehörden des ersuchten Staates die nachstehenden Angaben zu liefern haben:
@@ -505,31 +505,37 @@ Es besteht Einvernehmen darüber:
   - (3) der Zweck der Verweisung auf Informationen, die «voraussichtlich erheblich» sind, darin besteht, einen möglichst weit gehenden Informationsaustausch in Steuerbelangen zu gewährleisten, ohne den Vertragsstaaten zu erlauben, «fishing expeditions» zu betreiben oder um Informationen zu ersuchen, deren Erheblichkeit hinsichtlich der Steuerbelange einer bestimmten steuerpflichtigen Person unwahrscheinlich ist; während Ziffer 2 wichtige verfahrenstechnische Anforderungen enthält, die «fishing expeditions» vermeiden sollen, sind die Unterabsätze i–v von Ziffer 2 nicht so auszulegen, dass sie einen wirksamen Informationsaustausch behindern; die Voraussetzung «voraussichtlich erheblich» kann sowohl in Fällen mit einer (mit Namen oder auf andere Weise identifizierten) steuerpflichtigen Person als auch mit mehreren (mit Namen oder auf andere Weise identifizierten) steuerpflichtigen Personen erfüllt werden,
   - (4) der automatische Informationsaustausch über Finanzkonten und der spontane Informationsaustausch zwischen den Parteien auf anderer Basis vereinbart werden sollen,
   - (5) im Fall des Austauschs von Informationen die im ersuchten Staat geltenden Bestimmungen des Verwaltungsverfahrensrechts über die Rechte der steuerpflichtigen Person vorbehalten bleiben. Es besteht im Weiteren Einvernehmen darüber, dass diese Bestimmungen dazu dienen, der steuerpflichtigen Person ein ordnungsgemässes Verfahren zu gewähren, und nicht bezwecken, den Informationsaustausch zu verhindern oder übermässig zu verzögern;
-- f.[^16] dass Artikel 29 Absatz 4 nicht die Auslegung ausschliesst, wonach die zuständigen Behörden der Vertragsstaaten in gegenseitigem Einvernehmen ein anderes Verfahren zur Durchführung der Steuerentlastungen, auf die das Abkommen Anspruch gibt, vereinbaren können.
+- f.[^17] dass Artikel 29 Absatz 4 nicht die Auslegung ausschliesst, wonach die zuständigen Behörden der Vertragsstaaten in gegenseitigem Einvernehmen ein anderes Verfahren zur Durchführung der Steuerentlastungen, auf die das Abkommen Anspruch gibt, vereinbaren können.
 
 Geschehen zu Rom am 9. März 1976 in zwei Urschriften in italienischer Sprache.
 
 | Für den <br>Schweizerischen Bundesrat: Hans-Conrad Cramer | Für die Regierung <br>der Italienischen Republik: Cesidio Guazzaroni |
 |---|---|
 
-# Artikel III Absatz 2 des Protokolls vom 23. Februar 2015[^17]
+# Artikel III Absatz 2 des Protokolls vom 23. Februar 2015[^18]
 
 2. Die Bestimmungen des Protokolls finden Anwendung auf Ersuchen, die am Tag des Inkrafttretens des Protokolls oder danach gestellt werden für Informationen, die Tatsachen und/oder Gegebenheiten betreffen, die am Tag der Unterzeichnung des Protokolls oder danach vorliegen oder geschaffen werden.
+
+# Artikel II Ziffer 2 des Protokolls vom 23. Dezember 2020[^19]
+
+2. Dieses Protokoll ist ab dem 1. Januar des auf das Jahr des Inkrafttretens folgenden Kalenderjahrs anwendbar.
 
 [^1]: AS 1979 460
 [^2]: Der Begriff wurde in Anwendung von Art. 12 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) formlos berichtigt. Die Berichtigung wurde im ganzen Erlass vorgenommen.
 [^3]: SR 0.642.045.43
-[^4]: Heute: Direkte Bundessteuer.
-[^5]: Fassung gemäss Art. I des Prot. vom 23. Febr. 2015, von der BVers genehmigt am 18. März 2016 und durch Notenaustausch in Kraft getreten am 13. Juli 2016 (AS 2016 2769 2767; BBl 2015 6825). Siehe auch Art. III Abs. 2 dieses Prot. am Schluss des Textes.
-[^6]: Fassung gemäss Art. 1 des Prot. vom 28. April 1978, von der BVers genehmigt am 15. Dez. 1978 und in Kraft getreten am 27. März 1979 (AS 1979 484 483; BBl 1978 I 1454).
-[^7]: Fassung gemäss Art. 1 des Prot. vom 28. April 1978, von der BVers genehmigt am 15. Dez. 1978 und in Kraft getreten am 27. März 1979 (AS 1979 484 483; BBl 1978 I 1454).
-[^8]: [AS 1961 403]
-[^9]: Fassung gemäss Art. 2 des Prot. vom 28. April 1978, von der BVers genehmigt am 15. Dez. 1978 und in Kraft getreten am 27. März 1979 (AS 1979 484 483; BBl 1978 I 1454).
-[^10]: [AS 1974 261]
+[^4]: Fassung gemäss Art. I des Prot. vom 23. Dez. 2020, von der BVers genehmigt am 18. März 2022 und in Kraft seit 17. Juli 2023 (AS 2023 411, 409; BBl 2021 1917).
+[^5]: Heute: Direkte Bundessteuer.
+[^6]: Fassung gemäss Art. I des Prot. vom 23. Febr. 2015, von der BVers genehmigt am 18. März 2016 und durch Notenaustausch in Kraft getreten am 13. Juli 2016 (AS 2016 2769, 2767; BBl 2015 6825). Siehe auch Art. III Abs. 2 dieses Prot. am Schluss des Textes.
+[^7]: Fassung gemäss Art. 1 des Prot. vom 28. April 1978, von der BVers genehmigt am 15. Dez. 1978 und in Kraft getreten am 27. März 1979 (AS 1979 484, 483; BBl 1978 I 1454).
+[^8]: Fassung gemäss Art. 1 des Prot. vom 28. April 1978, von der BVers genehmigt am 15. Dez. 1978 und in Kraft getreten am 27. März 1979 (AS 1979 484, 483; BBl 1978 I 1454).
+[^9]: [AS 1961 403]
+[^10]: Fassung gemäss Art. 2 des Prot. vom 28. April 1978, von der BVers genehmigt am 15. Dez. 1978 und in Kraft getreten am 27. März 1979 (AS 1979 484, 483; BBl 1978 I 1454).
 [^11]: [AS 1974 261]
-[^12]: Eingefügt durch Art. 3 des Prot. vom 28. April 1978, von der BVers genehmigt am 15. Dez. 1978 und durch Notenaustausch in Kraft getreten am 13. Juli 2016 (AS 2016 2769 2767; BBl 2015 6825).
-[^13]: Ursprünglich Bst. c.
-[^14]: Ursprünglich Bst. d.
-[^15]: Eingefügt durch Art. II des Prot. vom 23. Febr. 2015, von der BVers genehmigt am 18. März 2016 und in Kraft seit 13. Juli 2016 (AS 2016 2769 2767; BBl 2015 6825). Siehe auch Art. III Abs. 2 dieses Prot. am Schluss des Textes.
-[^16]: Ursprünglich Bst. e.
-[^17]: AS 2016 2769; BBl 2015 6825
+[^12]: [AS 1974 261]
+[^13]: Eingefügt durch Art. 3 des Prot. vom 28. April 1978, von der BVers genehmigt am 15. Dez. 1978 und durch Notenaustausch in Kraft getreten am 13. Juli 2016 (AS 2016 2769, 2767; BBl 2015 6825).
+[^14]: Ursprünglich Bst. c.
+[^15]: Ursprünglich Bst. d.
+[^16]: Eingefügt durch Art. II des Prot. vom 23. Febr. 2015, von der BVers genehmigt am 18. März 2016 und in Kraft seit 13. Juli 2016 (AS 2016 2769, 2767; BBl 2015 6825). Siehe auch Art. III Abs. 2 dieses Prot. am Schluss des Textes.
+[^17]: Ursprünglich Bst. e.
+[^18]: AS 2016 2769; BBl 2015 6825
+[^19]: AS 2023 411; BBl 2021 1917
