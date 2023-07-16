@@ -4,16 +4,16 @@ sr: "935.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/75"
 title: "Legge federale del 30 settembre 2011 che promuove l'innovazione, la collaborazione e lo sviluppo delle conoscenze nel turismo"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/75/20170101/it/xml/fedlex-data-admin-ch-eli-cc-2012-75-20170101-it-xml-2.xml"
+version: "2023-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/75/20230717/it/xml/fedlex-data-admin-ch-eli-cc-2012-75-20230717-it-xml-6.xml"
 format: "akn"
 ---
 
 935.22
 
-Legge federale<br>che promuove l’innovazione,<br>la collaborazione e lo sviluppo delle conoscenze nel turismo
+Legge federale<br>che promuove l’innovazione, la collaborazione e lo sviluppo delle conoscenze nel turismo
 
-del 30 settembre 2011 (Stato 1° gennaio 2017) (Stato 1° gennaio 2017)
+del 30 settembre 2011 (Stato 17 luglio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -67,6 +67,24 @@ I progetti devono essere avviati entro sei mesi dall’assegnazione dell’aiuto
 
 <sup>2</sup> Se per un progetto possono essere richiesti anche altri sussidi federali, l’aiuto federale complessivo ammonta al massimo al 50 per cento dei costi globali.
 
+###### Art. 5a[^4] Aumento temporaneo degli aiuti finanziari
+
+<sup>1</sup> Su richiesta dei promotori, la Confederazione può sostenere i progetti che generano costi negli anni 2023–2026 accordando un aiuto finanziario pari al massimo al 70 per cento dei costi computabili.
+
+<sup>2</sup>
+
+Il capoverso 1 si applica:
+
+- a. ai nuovi progetti per i quali le richieste di aiuto finanziario sono presentate dopo l’inizio della decorrenza del termine di referendum relativo alla modifica del 17 marzo 2023 della presente legge ed entro il 31 dicembre 2026;
+- b.
+  ai progetti in corso per i quali un aiuto finanziario è stato assegnato prima dell’entrata in vigore del presente articolo, purché il beneficiario dimostri che:
+  - 1. l’aumento dell’aliquota di sussidio genera un beneficio aggiuntivo, oppure
+  - 2. senza l’aumento dell’aliquota di sussidio il progetto non può essere portato a termine come previsto a causa delle conseguenze della pandemia di COVID-19.
+
+<sup>3</sup> Per i progetti la cui attuazione inizia prima del 1° gennaio 2023 o si protrae oltre il 31 dicembre 2026, l’aliquota di sussidio è determinata in base all’anno di erogazione delle prestazioni.
+
+<sup>4</sup> Se per un progetto possono essere richiesti anche altri sussidi federali, l’aiuto federale complessivo per il periodo 2023–2026 ammonta al massimo al 70 per cento dei costi globali.
+
 ###### Art. 6 Procedura
 
 <sup>1</sup> Le domande di aiuto finanziario devono essere inviate alla Segreteria di Stato dell’economia (SECO). Quest’ultima consulta i Cantoni direttamente interessati. Per l’esame delle domande può anche rivolgersi a esperti.
@@ -97,9 +115,10 @@ Il Consiglio federale emana le disposizioni d’esecuzione.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° febbraio 2012[^4]
+Data dell’entrata in vigore: 1° febbraio 2012[^5]
 
 [^1]: RS 101
 [^2]: FF 2011 2117
 [^3]: Nuovo testo giusta il n. 45 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^4]: DCF del 30 nov. 2011.
+[^4]: Introdotto dal n. I della LF del 17 mar. 2023, in vigore dal 17 lug. 2023 al 31 dic. 2026 (RU 2023 366; FF 2022 1742).
+[^5]: DCF del 30 nov. 2011.
