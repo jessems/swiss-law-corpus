@@ -4,16 +4,16 @@ sr: "935.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/75"
 title: "Loi fédérale du 30 septembre 2011 encourageant l'innovation, la coopération et la professionnalisation dans le domaine du tourisme"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/75/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-75-20170101-fr-xml-2.xml"
+version: "2023-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/75/20230717/fr/xml/fedlex-data-admin-ch-eli-cc-2012-75-20230717-fr-xml-6.xml"
 format: "akn"
 ---
 
 935.22
 
-Loi fédérale<br>encourageant l’innovation, la coopération et la <br>professionnalisation dans le domaine du tourisme**[^1]**
+Loi fédérale<br>encourageant l’innovation, la coopération et la professionnalisation dans le domaine du tourisme[^1]
 
-du 30 septembre 2011 (Etat le 1<sup>er</sup> janvier 2017)
+du 30 septembre 2011 (État le 17 juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -67,9 +67,27 @@ Les projets doivent débuter dans un délai de six mois à compter de l’octroi
 
 <sup>2</sup> Lorsque les promoteurs d’un projet donné peuvent prétendre à plusieurs subventions fédérales, l’ensemble de l’aide financière allouée par la Confédération ne doit pas dépasser 50 % du coût total.
 
+###### Art. 5a[^5] Augmentation temporaire de l’aide financière
+
+<sup>1</sup> En ce qui concerne les projets qui occasionnent des frais entre 2023 et 2026, la Confédération peut, à la demande des promoteurs, les soutenir au moyen d’une aide financière couvrant 70 % au plus des frais imputables.
+
+<sup>2</sup>
+
+L’al. 1 est applicable aux projets suivants:
+
+- a. les nouveaux projets pour lesquels une demande d’aide financière est déposée après le début du délai référendaire relatif à la modification du 17 mars 2023 de la présente loi et avant le 31 décembre 2026;
+- b.
+  les projets en cours pour lesquels une aide financière a été octroyée avant l’entrée en vigueur du présent article, pour autant que le bénéficiaire de la contribution démontre:
+  - 1. que l’augmentation du taux de subventionnement apporte une plus-value au projet, ou
+  - 2. que le projet ne peut être mené à bien comme prévu sans l’augmentation du taux de subventionnement, en raison des conséquences de la pandémie de COVID-19.
+
+<sup>3</sup> Si la mise en œuvre d’un projet débute avant le 1<sup>er</sup> janvier 2023 ou se prolonge au-delà du 31 décembre 2026, le taux de subventionnement est fixé en fonction de l’année durant laquelle les prestations sont fournies.
+
+<sup>4</sup> Lorsqu’un projet peut prétendre à plusieurs subventions fédérales, l’ensemble de l’aide financière allouée par la Confédération ne doit pas dépasser 70 % du coût total du projet durant les années 2023 à 2026.
+
 ###### Art. 6 Procédure
 
-<sup>1</sup> Les demandes d’aide financière sont à adresser au Secrétariat d’Etat à l’économie (SECO). Celui-ci consulte les cantons directement concernés. Il peut faire appel à des experts pour l’examen des demandes.
+<sup>1</sup> Les demandes d’aide financière sont à adresser au Secrétariat d’État à l’économie (SECO). Celui-ci consulte les cantons directement concernés. Il peut faire appel à des experts pour l’examen des demandes.
 
 <sup>2</sup> Il décide de l’octroi des aides financières après consultation des offices fédéraux directement concernés.
 
@@ -97,10 +115,11 @@ Le Conseil fédéral édicte les dispositions d’exécution.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> février 2012[^5]
+Date de l’entrée en vigueur: 1<sup>er</sup> février 2012[^6]
 
 [^1]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
 [^2]: RS 101
 [^3]: FF 2011 2175
-[^4]: Nouvelle teneur selon le ch. 45 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF2013 3265).
-[^5]: ACF du 30 nov. 2011
+[^4]: Nouvelle teneur selon l’annexe ch. 45 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
+[^5]: Introduit par le ch. I de la LF du 17 mars 2023, en vigueur du 17 juil. 2023 au 31 déc. 2026 (RO 2023 366; FF 2022 1742).
+[^6]: ACF du 30 nov. 2011
