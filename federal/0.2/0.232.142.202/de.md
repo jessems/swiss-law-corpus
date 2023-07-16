@@ -4,14 +4,14 @@ sr: "0.232.142.202"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/252"
 title: "Übereinkommen vom 17. Oktober 2000 über die Anwendung des Artikels 65 des Übereinkommens über die Erteilung europäischer Patente (Sprachenübereinkommen)"
 lang: "de"
-version: "2019-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/252/20190319/de/xml/fedlex-data-admin-ch-eli-cc-2008-252-20190319-de-xml-2.xml"
+version: "2023-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/252/20230717/de/xml/fedlex-data-admin-ch-eli-cc-2008-252-20230717-de-xml-2.xml"
 format: "akn"
 ---
 
 0.232.142.202
 
-AS **2008** 1741; BBl **2005** 3773
+<sup></sup>AS **2008** 1741
 
 Originaltext
 
@@ -27,7 +27,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 12. Juni 2006
 
 Inkrafttreten für die Schweiz am 1. Mai 2008
 
-(Stand am 19. März 2019)
+(Stand am 17. Juli 2023)
 
 *Präambel*
 
@@ -117,11 +117,12 @@ Geschehen zu London am 17. Oktober 2000 in einer Urschrift in deutscher, englisc
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 19. März 2019
+Geltungsbereich am 17. Juli 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 31. Mai | 2013 B | 1. September | 2013 |
+| Belgien | 2. Mai | 2019 B | 1. September | 2019 |
 | Dänemark | 18. Januar | 2008 | 1. Mai | 2008 |
 | Deutschland | 19. Februar | 2004 | 1. Mai | 2008 |
 | Finnland | 25. Juli | 2011 B | 1. November | 2011 |
@@ -142,7 +143,7 @@ Geltungsbereich am 19. März 2019
 | Slowenien | 18. September | 2002 B | 1. Mai | 2008 |
 | Ungarn | 28. September | 2010 B | 1. Januar | 2011 |
 | Vereinigtes Königreich | 15. August | 2005 | 1. Mai | 2008 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der deutscher Regierung: www.diplo.de/vertraege eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Eine aktualisierte Fassung des Geltungsbereichs ist auf der Publikationsplattform des Bundesrechts «Fedlex» unter folgender Adresse veröffentlicht <br>www.fedlex.admin.ch/de/treaty. |  |  |  |  |
 
 [^1]: Art. 1 Abs. 1 des BB vom 16. Dez. 2005 (AS 2008 1739)
 [^2]: AS 1977 1711
