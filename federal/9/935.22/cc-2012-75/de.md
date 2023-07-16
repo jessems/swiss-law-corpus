@@ -4,16 +4,16 @@ sr: "935.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/75"
 title: "Bundesgesetz vom 30. September 2011 über die Förderung von Innovation, Zusammenarbeit und Wissensaufbau im Tourismus"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/75/20170101/de/xml/fedlex-data-admin-ch-eli-cc-2012-75-20170101-de-xml-2.xml"
+version: "2023-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/75/20230717/de/xml/fedlex-data-admin-ch-eli-cc-2012-75-20230717-de-xml-6.xml"
 format: "akn"
 ---
 
 935.22
 
-Bundesgesetz<br>über die Förderung von Innovation,<br>Zusammenarbeit und Wissensaufbau im Tourismus
+Bundesgesetz<br>über die Förderung von Innovation, Zusammenarbeit und Wissensaufbau im Tourismus
 
-vom 30. September 2011 (Stand am 1. Januar 2017)
+vom 30. September 2011 (Stand am 17. Juli 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -67,6 +67,24 @@ Die Vorhaben müssen innerhalb von sechs Monaten nach der Zusicherung der Finanz
 
 <sup>2</sup> Können für ein Vorhaben auch andere Bundessubventionen beansprucht werden, so dürfen die gesamten Bundesmittel höchstens 50 Prozent der Gesamtkosten betragen.
 
+###### Art. 5a[^4] Befristete Erhöhung der Finanzhilfen
+
+<sup>1</sup> Vorhaben, für die Projektkosten in den Jahren 2023–2026 anfallen, kann der Bund auf Antrag der Träger der Vorhaben mit einer Finanzhilfe bis zu 70 Prozent der anrechenbaren Kosten unterstützen.
+
+<sup>2</sup>
+
+Absatz 1 findet Anwendung:
+
+- a. auf neue Vorhaben, für die Gesuche um Finanzhilfe nach dem Beginn der Referendumsfrist der Änderung vom 17. März 2023 dieses Gesetzes und vor dem 31. Dezember 2026 eingereicht werden;
+- b.
+  auf laufende Vorhaben, für die bereits vor Inkrafttreten dieses Artikels eine Finanzhilfe zugesichert wurde, sofern der Beitragsempfänger nachweist, dass:
+  - 1. aufgrund der Erhöhung des Subventionssatzes ein Zusatznutzen generiert wird, oder
+  - 2. das Vorhaben aufgrund der Folgen der Covid‑19-Pandemie ohne die Erhöhung des Subventionssatzes nicht wie geplant abgeschlossen werden kann.
+
+<sup>3</sup> Für Vorhaben, deren Umsetzung vor dem 1. Januar 2023 beginnt oder über den 31. Dezember 2026 hinausdauert, bestimmt sich der Subventionssatz nach dem Jahr, in welchem die Leistungen erbracht werden.
+
+<sup>4</sup> Können für ein Vorhaben auch andere Bundessubventionen beansprucht werden, so dürfen die gesamten Bundesmittel im Zeitraum 2023–2026 höchstens 70 Prozent der Gesamtkosten betragen.
+
 ###### Art. 6 Verfahren
 
 <sup>1</sup> Gesuche um Finanzhilfe sind dem Staatssekretariat für Wirtschaft (SECO) einzureichen. Dieses holt die Stellungnahmen der unmittelbar betroffenen Kantone ein. Es kann zur Prüfung der Gesuche auch Sachverständige beiziehen.
@@ -97,9 +115,10 @@ Der Bundesrat erlässt die Ausführungsbestimmungen.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Febr. 2012[^4]
+Datum des Inkrafttretens: 1. Febr. 2012[^5]
 
 [^1]: SR 101
 [^2]: BBl 2011 2337
 [^3]: Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017, betrifft nur den französischen und den italienischen Text (AS 2016 689; BBl 2013 3729).
-[^4]: BRB vom 30. Nov. 2011
+[^4]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft vom 17. Juli 2023 bis 31. Dez. 2026 (AS 2023 366; BBl 2022 1742).
+[^5]: BRB vom 30. Nov. 2011
