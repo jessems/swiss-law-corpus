@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/387"
 title: "Protocollo addizionale del 22 ottobre 2015 alla Convenzione del Consiglio d’Europa per la prevenzione del terrorismo"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/387/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2021-387-20210701-it-xml-3.xml"
+version: "2023-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/387/20230717/it/xml/fedlex-data-admin-ch-eli-cc-2021-387-20230717-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -24,7 +24,7 @@ Strumento di ratifica depositato dalla Svizzera il 25 marzo 2021
 
 Entrato in vigore per la Svizzera il 1° luglio 2021
 
-(Stato 1° luglio 2021)
+(Stato 17 luglio 2023)
 
 Preambolo
 
@@ -143,24 +143,29 @@ Fatto a Riga il 22 ottobre 2015, in inglese e in francese, entrambi i testi face
 
 (Seguono le firme)
 
-Campo d’applicazione il 21 giugno 2021
+Campo d’applicazione il 17 luglio 2023
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 6 giugno | 2016 | 1° luglio | 2017 |
+| Andorra | 18 ottobre | 2022 | 1° febbraio | 2023 |
+| Armenia | 4 maggio | 2022 | 1° settembre | 2022 |
+| Belgio<sup>*</sup> | 11 maggio | 2023 | 1° settembre | 2023 |
 | Bosnia ed Erzegovina | 29 marzo | 2017 | 1° luglio | 2017 |
 | Croazia | 15 marzo | 2021 | 1° luglio | 2021 |
 | Danimarca * | 3 novembre | 2016 | 1° luglio | 2017 |
+| Finlandia<sup>*</sup> | 21 aprile | 2023 | 1° agosto | 2023 |
 | Francia | 12 ottobre | 2017 | 1° <sup>er</sup>febbraio | 2018 |
 | Germania | 30 agosto | 2019 | 1° dicembre | 2019 |
 | Italia | 21 febbraio | 2017 | 1° luglio | 2017 |
 | Lettonia | 11 luglio | 2017 | 1° novembre | 2017 |
 | Lituania | 26 settembre | 2018 | 1° gennaio | 2019 |
+| Lussemburgo | 27 febbraio | 2023 | 1° giugno | 2023 |
 | Moldova * | 23 febbraio | 2017 | 1° luglio | 2017 |
 | Monaco | 4 ottobre | 2016 | 1° luglio | 2017 |
 | Montenegro | 6 ottobre | 2017 | 1° febbraio | 2018 |
+| Norvegia | 8 giugno | 2023 | 1° ottobre | 2023 |
 | Paesi Bassi | 2 giugno | 2021 | 1° ottobre | 2021 |
-| Paesi Bassi |  |  |  |  |
 | Parte caraibica (Bonaire, <br>Sant’Eustachio e Saba) | 2 giugno | 2021 | 1° ottobre | 2021 |
 | Portogallo | 13 marzo | 2018 | 1° luglio | 2018 |
 | Repubblica Ceca | 21 settembre | 2017 | 1° gennaio | 2018 |
@@ -173,7 +178,7 @@ Campo d’applicazione il 21 giugno 2021
 | Turchia | 13 febbraio | 2018 | 1° giugno | 2018 |
 | Ungheria | 31 agosto | 2018 | 1° dicembre | 2018 |
 | Unione europea (UE) | 26 giugno | 2018 | 1° ottobre | 2018 |
-| * Riserve e dichiarazioniLe riserve e le dichiarazioni non sono pubblicate nella RU. I testi in francese ed in inglese si possono consultare sul sito Internet (Consiglio d’Europa http://conventions.coe.int) o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna.[tab] |  |  |  |  |
+| * Riserve e dichiarazioniLe riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.[tab] |  |  |  |  |
 
 [^1]: Art. 1 cpv. 1 lett. b del DF del 25 set. 2020 (RU 2021 360).
 [^2]: RS 0.101

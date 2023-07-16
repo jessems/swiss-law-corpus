@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/387"
 title: "Zusatzprotokoll vom 22. Oktober 2015 zum Übereinkommen des Europarats zur Verhütung des Terrorismus"
 lang: "de"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/387/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2021-387-20210701-de-xml-3.xml"
+version: "2023-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/387/20230717/de/xml/fedlex-data-admin-ch-eli-cc-2021-387-20230717-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -24,7 +24,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 25. März 2021
 
 In Kraft getreten am 1. Juli 2021
 
-(Stand am 1. Juli 2021)
+(Stand am 17. Juli 2023)
 
 *Präambel*
 
@@ -143,26 +143,31 @@ Geschehen zu Riga am 22. Oktober 2015 in englischer und französischer Sprache, 
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 21. Juni 2021
+Geltungsbereich am 17. Juli 2023
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 6. Juni | 2016 | 1. Juli | 2017 |
+| Andorra | 18. Oktober | 2022 | 1. Februar | 2023 |
+| Armenien | 4. Mai | 2022 | 1. September | 2022 |
+| Belgien<sup>*</sup> | 11. Mai | 2023 | 1. September | 2023 |
 | Bosnien und Herzegowina | 29. März | 2017 | 1. Juli | 2017 |
 | Deutschland | 30. August | 2019 | 1. Dezember | 2019 |
 | Dänemark * | 3. November | 2016 | 1. Juli | 2017 |
 | Europäische Union (EU) | 26. Juni | 2018 | 1. Oktober | 2018 |
+| Finnland<sup>*</sup> | 21. April | 2023 | 1. August | 2023 |
 | Frankreich | 12. Oktober | 2017 | 1. Februar | 2018 |
 | Italien | 21. Februar | 2017 | 1. Juli | 2017 |
 | Kroatien | 15. März | 2021 | 1. Juli | 2021 |
 | Lettland | 11. Juli | 2017 | 1. November | 2017 |
 | Litauen | 26. September | 2018 | 1. Januar | 2019 |
+| Luxemburg | 27. Februar | 2023 | 1. Juni | 2023 |
 | Moldau * | 23. Februar | 2017 | 1. Juli | 2017 |
 | Monaco | 4. Oktober | 2016 | 1. Juli | 2017 |
 | Montenegro | 6. Oktober | 2017 | 1. Februar | 2018 |
 | Niederlande | 2. Juni | 2021 | 1. Oktober | 2021 |
-| Niederlande |  |  |  |  |
 | Karibische Gebiete (Bonaire, Sint Eustatius und Saba) | 2. Juni | 2021 | 1. Oktober | 2021 |
+| Norwegen | 8. Juni | 2023 | 1. Oktober | 2023 |
 | Portugal | 13. März | 2018 | 1. Juli | 2018 |
 | Russland * | 24. Januar | 2020 | 1. Mai | 2020 |
 | San Marino | 12. Januar | 2021 | 1. Mai | 2021 |
@@ -173,7 +178,7 @@ Geltungsbereich am 21. Juni 2021
 | Tschechische Republik | 21. September | 2017 | 1. Januar | 2018 |
 | Türkei | 13. Februar | 2018 | 1. Juni | 2018 |
 | Ungarn | 31. August | 2018 | 1. Dezember | 2018 |
-| * Vorbehalte und ErklärungenDie Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.[tab] |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarats: https://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden[tab] |  |  |  |  |
 
 [^1]: Art. 1 Abs. 1 Bst. b des BB vom 25. Sept. 2020 (AS 2021 360)
 [^2]: SR 0.101
