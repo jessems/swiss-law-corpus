@@ -4,8 +4,8 @@ sr: "0.818.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/56/1198_1258_1314"
 title: "Internationales Abkommen vom 10. Februar 1937 über Leichenbeförderung"
 lang: "de"
-version: "2005-04-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/1198_1258_1314/20050429/de/xml/fedlex-data-admin-ch-eli-cc-56-1198_1258_1314-20050429-de-xml-2.xml"
+version: "2023-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/1198_1258_1314/20230717/de/xml/fedlex-data-admin-ch-eli-cc-56-1198_1258_1314-20230717-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 <sup></sup>BS **12** 460
 
-Übersetzung*[^1]*
+Übersetzung
 
 Internationales Abkommen<br>über Leichenbeförderung
 
-Abgeschlossen am 10. Februar 1937<br>Schweizerische Ratifikationsurkunde hinterlegt am 21. September 1939<br>In Kraft getreten für die Schweiz am 19. Januar 1940
+Abgeschlossen am 10. Februar 1937 <br>Schweizerische Ratifikationsurkunde hinterlegt am 21. September 1939 <br>In Kraft getreten für die Schweiz am 19. Januar 1940
 
-(Stand am 24. Mai 2005)
+(Stand am 17. Juli 2023)
 
 In dem Wunsche, die sich aus der Verschiedenheit der Bestimmungen über Leichenbeförderung ergebenden Unzuträglichkeiten zu vermeiden, und in Anbetracht der Zweckmässigkeit einer allgemeinen Regelung dieser Frage verpflichten sich die unterzeichneten Regierungen, Leichen solcher Personen, die auf dem Gebiete eines der anderen Vertragsstaaten verstorben sind, in ihr Gebiet oder durch ihr Gebiet befördern zu lassen unter der Bedingung, dass folgende Vorschriften beachtet werden:
 
@@ -92,9 +92,9 @@ Dieser Artikel gilt nicht für Schiffe, deren Fahrten weniger als 24 Stunden dau
 
 ###### Art. 10
 
-Die allgemeinen und besonderen Bestimmungen dieses Abkommens stellen das Höchstmass der Bedingungen dar (die Tarife ausgenommen), die für die Übernahme der Leichen aus einem der Vertragsländer gelten. Diese Länder sind berechtigt, auf Grund zweiseitiger Abkommen oder gemeinsam getroffener besonderer Entschliessungen grössere Erleichterungen zu gewähren.[^2]
+Die allgemeinen und besonderen Bestimmungen dieses Abkommens stellen das Höchstmass der Bedingungen dar (die Tarife ausgenommen), die für die Übernahme der Leichen aus einem der Vertragsländer gelten. Diese Länder sind berechtigt, auf Grund zweiseitiger Abkommen oder gemeinsam getroffener besonderer Entschliessungen grössere Erleichterungen zu gewähren.[^1]
 
-Das Abkommen gilt nicht für Leichenbeförderungen innerhalb der Grenzgebiete.[^3]
+Das Abkommen gilt nicht für Leichenbeförderungen innerhalb der Grenzgebiete.[^2]
 
 ###### Art. 11
 
@@ -112,7 +112,7 @@ Dieses Abkommen erhält das Datum des heutigen Tages und kann innerhalb eines Ze
 
 Dieses Abkommen soll ratifiziert und die Ratifikationsurkunden sollen sobald wie möglich der Deutschen Regierung übergeben werden.
 
-Sobald fünf Ratifikationsurkunden niedergelegt worden sind, wird die Deutsche Regierung ein Protokoll hierüber aufnehmen. Sie wird den Regierungen der vertragschliessenden Teile sowie dem Internationalen Gesundheitsamt[^4] Abschriften dieses Protokolls übersenden. Das Abkommen tritt am hundertzwanzigsten Tage nach dem Datum des genannten Protokolls in Kraft.
+Sobald fünf Ratifikationsurkunden niedergelegt worden sind, wird die Deutsche Regierung ein Protokoll hierüber aufnehmen. Sie wird den Regierungen der vertragschliessenden Teile sowie dem Internationalen Gesundheitsamt[^3] Abschriften dieses Protokolls übersenden. Das Abkommen tritt am hundertzwanzigsten Tage nach dem Datum des genannten Protokolls in Kraft.
 
 Jede spätere Niederlegung von Ratifikationsurkunden wird durch ein nach dem oben angegebenen Verfahren aufgenommenes und mitgeteiltes Protokoll festgestellt. Dieses Abkommen tritt für jeden der vertragschliessenden Teile am hundertzwanzigsten Tage nach dem Datum des Protokolls über die Niederlegung seiner Ratifikationsurkunde in Kraft.
 
@@ -120,7 +120,7 @@ Jede spätere Niederlegung von Ratifikationsurkunden wird durch ein nach dem obe
 
 Die Länder, die dieses Abkommen noch nicht unterzeichnet haben, werden zu jedem Zeitpunkt nach dem Datum des Protokolls über die Niederlegung der ersten fünf Ratifikationsurkunden zum Beitritt zugelassen.
 
-Jeder Beitritt erfolgt durch eine Anzeige, die der Deutschen Regierung auf diplomatischem Wege zu übermitteln ist. Diese legt die Beitrittsurkunde in ihren Archiven nieder und benachrichtigt unverzüglich die Regierungen aller Vertragsstaaten sowie das Internationale Gesundheitsamt[^5] unter Mitteilung des Tages der Niederlegung. Jeder Beitritt wird am hundertzwanzigsten Tage nach diesem Tage wirksam.
+Jeder Beitritt erfolgt durch eine Anzeige, die der Deutschen Regierung auf diplomatischem Wege zu übermitteln ist. Diese legt die Beitrittsurkunde in ihren Archiven nieder und benachrichtigt unverzüglich die Regierungen aller Vertragsstaaten sowie das Internationale Gesundheitsamt[^4] unter Mitteilung des Tages der Niederlegung. Jeder Beitritt wird am hundertzwanzigsten Tage nach diesem Tage wirksam.
 
 ###### Art. 15
 
@@ -130,11 +130,11 @@ Jeder der vertragschliessenden Teile kann später der Deutschen Regierung anzeig
 
 Ebenso kann jeder der vertragschliessenden Teile jederzeit nach Ablauf der im Artikel 16 erwähnten Frist erklären, dass das Abkommen für die Gesamtheit oder irgendeinen Teil seiner Kolonien, Protektorate, überseeischen Gebiete oder seiner Oberhoheit oder seinem Mandat unterstehenden Gebiete nicht mehr gelten soll; in diesem Falle hört die Geltung des Abkommens für die Gebiete, auf die sich eine solche Erklärung bezieht, ein Jahr nach dem Tage der Niederlegung dieser Erklärung in den Archiven der Deutschen Regierung auf.
 
-Die Deutsche Regierung wird den Regierungen sämtlicher Vertragsstaaten sowie dem Internationalen Gesundheitsamt[^6] von den gemäss den obigen Bestimmungen erfolgten Anzeigen und Erklärungen Kenntnis geben und den Tag mitteilen, an dem die Niederlegung in ihren Archiven stattgefunden hat.
+Die Deutsche Regierung wird den Regierungen sämtlicher Vertragsstaaten sowie dem Internationalen Gesundheitsamt[^5] von den gemäss den obigen Bestimmungen erfolgten Anzeigen und Erklärungen Kenntnis geben und den Tag mitteilen, an dem die Niederlegung in ihren Archiven stattgefunden hat.
 
 ###### Art. 16
 
-Die Regierung eines jeden Vertragsstaates kann das Abkommen, wenn es für sie fünf Jahre lang Geltung gehabt hat, jederzeit auf diplomatischem Wege durch eine schriftliche Anzeige an die Deutsche Regierung kündigen. Diese legt die Kündigungsurkunde in ihren Archiven nieder und benachrichtigt hiervon alsbald die Regierungen aller Vertragsstaaten sowie das Internationale Gesundheitsamt[^7] unter Mitteilung des Tages der Niederlegung; jede Kündigung wird ein Jahr nach diesem Tage wirksam.
+Die Regierung eines jeden Vertragsstaates kann das Abkommen, wenn es für sie fünf Jahre lang Geltung gehabt hat, jederzeit auf diplomatischem Wege durch eine schriftliche Anzeige an die Deutsche Regierung kündigen. Diese legt die Kündigungsurkunde in ihren Archiven nieder und benachrichtigt hiervon alsbald die Regierungen aller Vertragsstaaten sowie das Internationale Gesundheitsamt[^6] unter Mitteilung des Tages der Niederlegung; jede Kündigung wird ein Jahr nach diesem Tage wirksam.
 
 ###### Art. 17
 
@@ -164,9 +164,9 @@ Anlage
 
 Da diese Leichenbeförderung genehmigt ist, werden alle Behörden der Länder, auf deren Gebiet der Transport stattfinden soll, gebeten, ihn frei und ungehindert passieren zu lassen.
 
-## Geltungsbereich am 29. April 2005
+Geltungsbereich am 17. Juli 2023
 
-| Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N) |  | In-Kraft-Treten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten | 1. November | 1937 | 1. Juni | 1938 |
 | Belgien | 11. Oktober | 1938 | 8. Februar | 1939 |
@@ -178,15 +178,15 @@ Da diese Leichenbeförderung genehmigt ist, werden alle Behörden der Länder, a
 | Österreich | 14. Mai | 1958 B | 11. September | 1958 |
 | Portugal | 20. April | 1970 B | 18. August | 1970 |
 | Rumänien | 18. November | 1942 B | 18. März | 1943 |
+| San Marino | 15. Juni | 2023 | 13. Oktober | 2023 |
 | Schweiz | 21. September | 1939 | 19. Januar | 1940 |
 | Slowakei | 2. Mai | 1994 N | 1. Januar | 1993 |
 | Tschechische Republik | 30. Dezember | 1993 N | 1. Januar | 1993 |
 | Türkei | 24. August | 1959 | 22. Dezember | 1959 |
 
-[^1]: Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
-[^2]: Ein solches zweiseitiges Abkommen hat die Schweiz mit Deutschland abgeschlossen (siehe SR 0.818.691.36).
-[^3]: Für den Leichentransport im lokalen Grenzverkehr hat die Schweiz besondere Abkommen abgeschlossen mit Italien (SR 0.818.694.54) und mit Österreich SR 0. 818.691.63).
-[^4]: Die Aufgaben und Funktionen dieses Amtes wurden von der Weltgesundheitsorganisation übernommen (Prot. vom 22. Juli 1946 über das Internationale Sanitätsamt SR 0.810.11).
-[^5]: Siehe Anmerkung zu Art. 13
+[^1]: Ein solches zweiseitiges Abkommen hat die Schweiz mit Deutschland abgeschlossen (siehe SR 0.818.691.36).
+[^2]: Für den Leichentransport im lokalen Grenzverkehr hat die Schweiz besondere Abkommen abgeschlossen mit Italien (SR 0.818.694.54) und mit Österreich SR 0. 818.691.63).
+[^3]: Die Aufgaben und Funktionen dieses Amtes wurden von der Weltgesundheitsorganisation übernommen (Prot. vom 22. Juli 1946 über das Internationale Sanitätsamt SR 0.810.11).
+[^4]: Siehe Anmerkung zu Art. 13
+[^5]: Siehe Anmerkung zu Art. 13.
 [^6]: Siehe Anmerkung zu Art. 13.
-[^7]: Siehe Anmerkung zu Art. 13.

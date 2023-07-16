@@ -4,8 +4,8 @@ sr: "0.818.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/56/1198_1258_1314"
 title: "Convenzione internazionale del 10 febbraio 1937 concernente il trasporto dei cadaveri"
 lang: "it"
-version: "2005-04-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/1198_1258_1314/20050429/it/xml/fedlex-data-admin-ch-eli-cc-56-1198_1258_1314-20050429-it-xml-2.xml"
+version: "2023-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/1198_1258_1314/20230717/it/xml/fedlex-data-admin-ch-eli-cc-56-1198_1258_1314-20230717-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 <sup></sup>CS **12** 435
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione internazionale<br>concernente il trasporto dei cadaveri
 
@@ -21,7 +21,7 @@ Conchiusa il 10 febbraio 1937<br>Ratificazione depositata dalla Svizzera il 21 s
 
 Entrata in vigore per la Svizzera il 19 gennaio 1940
 
-(Stato 24 maggio 2005)
+(Stato 17 luglio 2023)
 
 Animati dal desiderio di evitare gli inconvenienti causati dalle differenze esistenti fra i diversi regolamenti relativi al trasporto dei cadaveri e tenuto conto dell’opportunità di creare in questo campo un regolamento uniforme i Governi firmatari dichiarano di impegnarsi ad ammettere l’entrata o il passaggio in transito, sui loro rispettivi territori, dei cadaveri di persone morte sul territorio di uno degli altri paesi contraenti, a condizione, tuttavia, che siano osservate le prescrizioni seguenti:
 
@@ -94,9 +94,9 @@ Il presente articolo non è applicabile alle navi che eseguiscono traversate che
 
 ###### Art. 10
 
-Le disposizioni, sia generali che speciali, della presente Convenzione rappresentano il massimo delle condizioni, eccettuate le tariffe, che possono essere poste all’accettazione dei cadaveri provenienti da uno dei paesi contraenti. Questi restano liberi di accordare facilitazioni maggiori applicando tanto accordi bilaterali, quanto singole decisioni prese di comune accordo.[^2]
+Le disposizioni, sia generali che speciali, della presente Convenzione rappresentano il massimo delle condizioni, eccettuate le tariffe, che possono essere poste all’accettazione dei cadaveri provenienti da uno dei paesi contraenti. Questi restano liberi di accordare facilitazioni maggiori applicando tanto accordi bilaterali, quanto singole decisioni prese di comune accordo.[^1]
 
-La presente Convenzione non è applicabile al trasporto dei cadaveri eseguiti entro i limiti delle regioni di frontiera[^3].
+La presente Convenzione non è applicabile al trasporto dei cadaveri eseguiti entro i limiti delle regioni di frontiera[^2].
 
 ###### Art. 11
 
@@ -114,7 +114,7 @@ La presente Convenzione porterà la data d’oggi e potrà essere firmata entro 
 
 La presente Convenzione sarà ratificata e gli strumenti di ratificazione saranno consegnati al Governo germanico il più presto possibile.
 
-Non appena saranno state depositate cinque ratificazioni, il Governo germanico stenderà processo verbale. Esso trasmetterà copie del detto processo verbale ai Governi delle alte Parti contraenti e all’Ufficio internazionale d’Igiene pubblica[^4]. La presente Convenzione entrerà in vigore il centoventesimo giorno dopo la data del detto processo verbale.
+Non appena saranno state depositate cinque ratificazioni, il Governo germanico stenderà processo verbale. Esso trasmetterà copie del detto processo verbale ai Governi delle alte Parti contraenti e all’Ufficio internazionale d’Igiene pubblica[^3]. La presente Convenzione entrerà in vigore il centoventesimo giorno dopo la data del detto processo verbale.
 
 Di ogni ulteriore deposito di ratificazioni sarà preso atto con un processo verbale steso e comunicato secondo la procedura indicata sopra. La presente Convenzione entrerà in vigore per ciascuna delle alte Parti contraenti il centoventesimo giorno dopo la data del processo verbale che constata l’avvenuto deposito delle sue ratificazioni.
 
@@ -122,7 +122,7 @@ Di ogni ulteriore deposito di ratificazioni sarà preso atto con un processo ver
 
 I paesi non firmatari della presente Convenzione saranno ammessi ad aderirvi in qualsiasi momento a contare dalla data del processo verbale che constata l’avvenuto deposito delle cinque prime ratificazioni.
 
-Ogni adesione avrà luogo per mezzo d’una notificazione fatta in via diplomatica e diretta al Governo germanico. Questo depositerà l’atto d’adesione nei suoi archivi, informando immediatamente i Governi di tutti i paesi che partecipano alla Convenzione, nonché l’Ufficio internazionale d’Igiene pubblica[^5], e comunicando loro la data del deposito. Ciascuna adesione avrà effetto il centoventesimo giorno dopo questa data.
+Ogni adesione avrà luogo per mezzo d’una notificazione fatta in via diplomatica e diretta al Governo germanico. Questo depositerà l’atto d’adesione nei suoi archivi, informando immediatamente i Governi di tutti i paesi che partecipano alla Convenzione, nonché l’Ufficio internazionale d’Igiene pubblica[^4], e comunicando loro la data del deposito. Ciascuna adesione avrà effetto il centoventesimo giorno dopo questa data.
 
 ###### Art. 15
 
@@ -132,11 +132,11 @@ Ciascuna delle alte Parti contraenti potrà ulteriormente notificare al Governo 
 
 Parimente, ciascuna delle alte Parti contraenti può, una volta spirato il periodo menzionato nell’art. 16, dichiarare in qualsiasi momento ch’essa intende veder cessare l’applicazione della presente Convenzione all’insieme o a una qualsiasi parte delle sue colonie, protettorati, territori d’oltremare o territori posti sotto la sua sovranità o il suo mandato; in questo caso, la Convenzione cesserà di essere applicabile ai territori oggetto di una siffatta dichiarazione un anno dopo la data del deposito della dichiarazione negli archivi del Governo germanico.
 
-Il Governo germanico comunicherà ai Governi di tutti i paesi che partecipano alla presente Convenzione, come pure all’Ufficio internazionale d’Igiene pubblica[^6], le notificazioni e dichiarazioni fatto in applicazione delle disposizioni che precedono, informandoli della data del deposito delle stesse nei suoi archivi.
+Il Governo germanico comunicherà ai Governi di tutti i paesi che partecipano alla presente Convenzione, come pure all’Ufficio internazionale d’Igiene pubblica[^5], le notificazioni e dichiarazioni fatto in applicazione delle disposizioni che precedono, informandoli della data del deposito delle stesse nei suoi archivi.
 
 ###### Art. 16
 
-Il Governo di ciascuno dei paesi che partecipa alla presente Convenzione potrà in qualsiasi momento, dopo che la Convenzione sarà stata in vigore per esso cinque anni, denunziarla con una notificazione scritta diretta per via diplomatica al Governo germanico. Quest’ultimo depositerà l’atto di denunzia nei suoi archivi ed informerà immediatamente i Governi di tutti i paesi che partecipano alla Convenzione, come pure l’Ufficio internazionale d’Igiene pubblica[^7], comunicando loro la data del deposito; ogni denunzia avrà effetto un anno dopo questa data.
+Il Governo di ciascuno dei paesi che partecipa alla presente Convenzione potrà in qualsiasi momento, dopo che la Convenzione sarà stata in vigore per esso cinque anni, denunziarla con una notificazione scritta diretta per via diplomatica al Governo germanico. Quest’ultimo depositerà l’atto di denunzia nei suoi archivi ed informerà immediatamente i Governi di tutti i paesi che partecipano alla Convenzione, come pure l’Ufficio internazionale d’Igiene pubblica[^6], comunicando loro la data del deposito; ogni denunzia avrà effetto un anno dopo questa data.
 
 ###### Art. 17
 
@@ -165,7 +165,7 @@ Allegato
 
 Siccome il trasporto di questo cadavere è stato autorizzato, tutte le autorità dei paesi sul cui territorio deve aver luogo il trasporto sono invitate a lasciarlo passare liberamente e senza ostacoli.
 
-## Campo d’applicazione il 29 aprile 2005
+## Campo d’applicazione il 17 luglio 2023[^7]
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -180,14 +180,15 @@ Siccome il trasporto di questo cadavere è stato autorizzato, tutte le autorità
 | Portogallo | 20 aprile | 1970 A | 18 agosto | 1970 |
 | Repubblica Ceca | 30 dicembre | 1993 S | 1° gennaio | 1993 |
 | Romania | 18 novembre | 1942 A | 18 marzo | 1943 |
+| San Marino | 15 giugno | 2023 | 13 ottobre | 2023 |
 | Slovacchia | 2 maggio | 1994 S | 1° gennaio | 1993 |
 | Svizzera | 21 settembre | 1939 | 19 gennaio | 1940 |
 | Turchia | 24 agosto | 1959 | 22 dicembre | 1959 |
 
-[^1]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: La Svizzera ha conchiuso un accordo in tale senso con la Germania (RS 0.818.691.36).
-[^3]: Per il trasporto dei cadaveri nel traffico locale di confine, la Svizzera ha conchiuso Acc. speciali con l’Austria (RS 0.818.691.63) e con l’Italia (RS 0.818.694.54).
-[^4]: I compiti e le funzioni di questo Ufficio sono stati assunti dall’Organizzazione mondiale della sanità, in virtù del Prot. 22 lug. 1946 concernente l’Ufficio internazionale dell’Igiene pubblica (RS 0.810.11).
+[^1]: La Svizzera ha conchiuso un accordo in tale senso con la Germania (RS 0.818.691.36).
+[^2]: Per il trasporto dei cadaveri nel traffico locale di confine, la Svizzera ha conchiuso Acc. speciali con l’Austria (RS 0.818.691.63) e con l’Italia (RS 0.818.694.54).
+[^3]: I compiti e le funzioni di questo Ufficio sono stati assunti dall’Organizzazione mondiale della sanità, in virtù del Prot. 22 lug. 1946 concernente l’Ufficio internazionale dell’Igiene pubblica (RS 0.810.11).
+[^4]: Vedi la nota all’art. 13 cpv. 2.
 [^5]: Vedi la nota all’art. 13 cpv. 2.
 [^6]: Vedi la nota all’art. 13 cpv. 2.
-[^7]: Vedi la nota all’art. 13 cpv. 2.
+[^7]: CS 12 435; RU 1973 1785; 2005 2195; 2023 390. Una versione aggiornata del campo di applicazione è pubblicata sulla piattaforma di pubblicazione del diritto federale «Fedlex» all’indirizzo seguente: www.fedlex.admin.ch/it/treaty

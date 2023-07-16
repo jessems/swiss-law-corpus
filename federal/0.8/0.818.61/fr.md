@@ -4,22 +4,26 @@ sr: "0.818.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/56/1198_1258_1314"
 title: "Arrangement international du 10 février 1937 concernant le transport des corps"
 lang: "fr"
-version: "2005-04-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/1198_1258_1314/20050429/fr/xml/fedlex-data-admin-ch-eli-cc-56-1198_1258_1314-20050429-fr-xml-2.xml"
+version: "2023-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/1198_1258_1314/20230717/fr/xml/fedlex-data-admin-ch-eli-cc-56-1198_1258_1314-20230717-fr-xml-3.xml"
 format: "akn"
 ---
 
-[^1]rs (Etat le 24 mai 2005)0.818.61
-
 0.818.61
+
+<sup></sup>RS **12** 421
 
 Texte original
 
 Arrangement international<br>concernant le transport des corps
 
-Conclu le 10 février 1937<br>Instrument de ratification déposé par la Suisse le 21 septembre 1939<br>Entré en vigueur pour la Suisse le 19 janvier 1940
+Conclu le 10 février 1937
 
-(Etat le 24 mai 2005)
+Instrument de ratification déposé par la Suisse le 21 septembre 1939
+
+Entré en vigueur pour la Suisse le 19 janvier 1940
+
+(État le 17 juillet 2023)
 
 Désireux d’éviter les inconvénients résultant des divergences dans les règlements relatifs au transport des corps, et vu l’intérêt qu’il y aurait à établir une réglementation uniforme à cet égard, les Gouvernements soussignés s’engagent à accepter l’entrée ou le passage en transit sur leurs territoires respectifs des corps de personnes décédées sur le territoire d’un des autres pays contractants, à la condition que les prescriptions suivantes soient observées:
 
@@ -94,9 +98,9 @@ Le présent article ne s’applique pas aux navires effectuant des traversées n
 
 ###### Art. 10
 
-Les dispositions, tant générales que spéciales, du présent Arrangement marquent le maximum des conditions, tarifs exceptés, pouvant être mises à l’acceptation des corps en provenance de l’un des pays contractants. Ces pays restent libres d’accorder des facilités plus grandes, par application soit d’accords bilatéraux, soit de décisions d’espèces prises d’un commun accord.[^2]
+Les dispositions, tant générales que spéciales, du présent Arrangement marquent le maximum des conditions, tarifs exceptés, pouvant être mises à l’acceptation des corps en provenance de l’un des pays contractants. Ces pays restent libres d’accorder des facilités plus grandes, par application soit d’accords bilatéraux, soit de décisions d’espèces prises d’un commun accord.[^1]
 
-Le présent Arrangement ne s’applique pas au transport des corps s’effectuant dans les limites des régions frontalières.[^3]
+Le présent Arrangement ne s’applique pas au transport des corps s’effectuant dans les limites des régions frontalières.[^2]
 
 ###### Art. 11
 
@@ -114,7 +118,7 @@ Le présent Arrangement portera la date de ce jour et pourra être signé pendan
 
 Le présent Arrangement sera ratifié et les instruments de ratification seront remis au Gouvernement allemand aussitôt que faire se pourra.
 
-Dès que cinq ratifications auront été déposées, le Gouvernement allemand en dressera procès-verbal. Il transmettra des copies de ce procès-verbal aux Gouvernements des Hautes Parties contractantes et à l’Office international d’Hygiène publique[^4]. Le présent Arrangement entrera en vigueur le cent vingtième jour après la date dudit procès-verbal.
+Dès que cinq ratifications auront été déposées, le Gouvernement allemand en dressera procès-verbal. Il transmettra des copies de ce procès-verbal aux Gouvernements des Hautes Parties contractantes et à l’Office international d’Hygiène publique[^3]. Le présent Arrangement entrera en vigueur le cent vingtième jour après la date dudit procès-verbal.
 
 Chaque dépôt ultérieur de ratifications sera constaté par un procès-verbal établi et communiqué selon la procédure indiquée ci-dessus. Le présent Arrangement entrera en vigueur à l’égard de chacune des Hautes Parties contractantes le cent vingtième jour après la date du procès-verbal constatant le dépôt de ses ratifications.
 
@@ -122,7 +126,7 @@ Chaque dépôt ultérieur de ratifications sera constaté par un procès-verbal 
 
 Les Pays non signataires du présent Arrangement seront admis à y adhérer à tout moment à partir de la date du procès-verbal constatant le dépôt des cinq premières ratifications.
 
-Chaque adhésion sera effectuée au moyen d’une notification par la voie diplomatique adressée au Gouvernement allemand. Celui-ci déposera l’acte d’adhésion dans ses archives; il informera aussitôt les Gouvernements de tous les pays participant à l’Arrangement, ainsi que l’Office international d’Hygiène publique[^5], en leur faisant connaître la date du dépôt. Chaque adhésion produira effet le cent vingtième jour à partir de cette date.
+Chaque adhésion sera effectuée au moyen d’une notification par la voie diplomatique adressée au Gouvernement allemand. Celui-ci déposera l’acte d’adhésion dans ses archives; il informera aussitôt les Gouvernements de tous les pays participant à l’Arrangement, ainsi que l’Office international d’Hygiène publique[^4], en leur faisant connaître la date du dépôt. Chaque adhésion produira effet le cent vingtième jour à partir de cette date.
 
 ###### Art. 15
 
@@ -132,11 +136,11 @@ Chacune des Hautes Parties contractantes pourra ultérieurement notifier au Gouv
 
 De même, chacune des Hautes Parties contractantes peut, à tout moment, après l’expiration de la période mentionnée à l’art. 16, déclarer qu’elle entend voir cesser l’application du présent Arrangement à l’ensemble ou à toute partie de ses colonies, protectorats, territoires d’outre-mer ou territoires placés sous sa suzeraineté ou son mandat; dans ce cas, l’Arrangement cessera l’être applicable aux territoires faisant l’objet d’une telle déclaration un an après la date du dépôt de cette déclaration dans les archives du Gouvernement allemand.
 
-Le Gouvernement allemand informera les Gouvernements de tous les Pays participant au présent Arrangement, ainsi que l’Office international d’Hygiène publique[^6], des notifications et déclarations faites par application des dispositions ci-dessus, en leur faisant connaître la date du dépôt de celles-ci dans ses archives.
+Le Gouvernement allemand informera les Gouvernements de tous les Pays participant au présent Arrangement, ainsi que l’Office international d’Hygiène publique[^5], des notifications et déclarations faites par application des dispositions ci-dessus, en leur faisant connaître la date du dépôt de celles-ci dans ses archives.
 
 ###### Art. 16
 
-Le Gouvernement de chacun des Pays participant au présent Arrangement pourra, à tout moment, après que l’Arrangement aura été en vigueur à son égard pendant cinq ans, le dénoncer par notification écrite adressée par la voie diplomatique au Gouvernement allemand. Celui-ci déposera l’acte de dénonciation dans ses archives; il informera aussitôt les Gouvernements de tous les pays participant à l’Arrangement, ainsi que l’Office international d’Hygiène publique[^7], en leur faisant connaître la date du dépôt; chaque dénonciation produira effet un an après cette date.
+Le Gouvernement de chacun des Pays participant au présent Arrangement pourra, à tout moment, après que l’Arrangement aura été en vigueur à son égard pendant cinq ans, le dénoncer par notification écrite adressée par la voie diplomatique au Gouvernement allemand. Celui-ci déposera l’acte de dénonciation dans ses archives; il informera aussitôt les Gouvernements de tous les pays participant à l’Arrangement, ainsi que l’Office international d’Hygiène publique[^6], en leur faisant connaître la date du dépôt; chaque dénonciation produira effet un an après cette date.
 
 ###### Art. 17
 
@@ -154,10 +158,10 @@ Annexe
 
 | Toutes les prescriptions légales relatives à la mise en cercueil ayant été observées, |
 |---|
-| le corps de ........................................................................................ (nom, prénom et |
+| le corps de (nom, prénom et |
 | profession du défunt; pour les enfants, profession des père et mère), décédé |
-| le ............................................... , à , part suite |
-| de .......................................... (cause du décès), à l’âge de .............................. ans |
+| le , à , part suite |
+| de (cause du décès), à l’âge de ans |
 | (date précise de la naissance, si possible), doit être transporté |
 | (indication du moyen de transport), de (lieu |
 | de départ), par (route), à |
@@ -165,29 +169,29 @@ Annexe
 
 Le transport de ce corps ayant été autorisé, toutes les autorités des pays sur le territoire desquels le transport doit avoir lieu sont invitées à le laisser passer librement et sans obstacle.
 
-# Champ d’application le 29 avril 2005
+Champ d’application le 17 juillet 2023
 
-| Etats parties | Ratification<br>Adhésion (A)<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne | 1<sup>er</sup> février | 1938 | 1<sup>er</sup> juin | 1938 |
 | Autriche | 14 mai | 1958 A | 11 septembre | 1958 |
 | Belgique | 11 octobre | 1938 | 8 février | 1939 |
 | Congo (Kinshasa) | 22 mai | 1962 S | 30 juin | 1960 |
-| Egypte | 1<sup>er</sup> novembre | 1937 | 1<sup>er</sup> juin | 1938 |
+| Égypte | 1<sup>er</sup> novembre | 1937 | 1<sup>er</sup> juin | 1938 |
 | France | 20 juillet | 1937 | 1<sup>er</sup> juin | 1938 |
 | Italie | 21 décembre | 1937 | 1<sup>er</sup> juin | 1938 |
 | Mexique | 17 février | 1938 A | 17 juin | 1938 |
 | Portugal | 20 avril | 1970 A | 18 août | 1970 |
 | République tchèque | 30 décembre | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie | 18 novembre | 1942 A | 18 mars | 1943 |
+| Saint-Marin | 15 juin | 2023 | 13 octobre | 2023 |
 | Slovaquie | 2 mai | 1994 S | 1<sup>er</sup> janvier | 1993 |
 | Suisse | 21 septembre | 1939 | 19 janvier | 1940 |
 | Turquie | 24 août | 1959 | 22 décembre | 1959 |
 
-[^1]: RS 12 421
-[^2]: La Suisse a conclu un tel accord bilatéral avec l’Allemagne (RS 0.818.691.36).
-[^3]: Pour la translation de corps dans les régions limitrophes, la Suisse a conclu des accords spéciaux avec l’Autriche (RS 0.818.691.63) ainsi qu’avec l’Italie (RS 0.818.694.54).
-[^4]: Les tâches et fonctions de cet office ont été assumées par l’Organisation mondiale de la santé selon prot. du 22 juillet 1946 relatif à l’Office international d’Hygiène publique (RS 0.810.11).
+[^1]: La Suisse a conclu un tel accord bilatéral avec l’Allemagne (RS 0.818.691.36).
+[^2]: Pour la translation de corps dans les régions limitrophes, la Suisse a conclu des accords spéciaux avec l’Autriche (RS 0.818.691.63) ainsi qu’avec l’Italie (RS 0.818.694.54).
+[^3]: Les tâches et fonctions de cet office ont été assumées par l’Organisation mondiale de la santé selon prot. du 22 juillet 1946 relatif à l’Office international d’Hygiène publique (RS 0.810.11).
+[^4]: Voir la note à l’art. 13, al. 2.
 [^5]: Voir la note à l’art. 13, al. 2.
 [^6]: Voir la note à l’art. 13, al. 2.
-[^7]: Voir la note à l’art. 13, al. 2.
