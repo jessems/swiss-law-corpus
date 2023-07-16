@@ -4,8 +4,8 @@ sr: "0.232.142.202"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/252"
 title: "Accord du 17 octobre 2000 sur l'application de l'article 65 de la Convention sur la délivrance de brevets européens (Accord sur les langues)"
 lang: "fr"
-version: "2019-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/252/20190319/fr/xml/fedlex-data-admin-ch-eli-cc-2008-252-20190319-fr-xml-2.xml"
+version: "2023-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/252/20230717/fr/xml/fedlex-data-admin-ch-eli-cc-2008-252-20230717-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -27,60 +27,60 @@ Instrument de ratification déposé par la Suisse le 12 juin 2006
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> mai 2008
 
-(Etat le 19 mars 2019)
+(État le 17 juillet 2023)
 
-Préambule
+*Préambule*
 
-Les Etats parties au présent Accord;
+Les États parties au présent Accord,
 
-en leur qualité d’Etats parties à la Convention sur la délivrance de brevets européens[^2] (Convention sur le brevet européen) du 5 octobre 1973;
+en leur qualité d’États parties à la Convention sur la délivrance de brevets européens[^2] (Convention sur le brevet européen) du 5 octobre 1973,
 
-réaffirmant leur désir de renforcer la coopération entre les Etats européens dans le domaine de la protection des inventions;
+réaffirmant leur désir de renforcer la coopération entre les États européens dans le domaine de la protection des inventions,
 
-vu l’art. 65 de la Convention sur le brevet européen;
+vu l’art. 65 de la Convention sur le brevet européen,
 
-reconnaissant l’importance de l’objectif visant à réduire les coûts liés à la traduction des brevets européens;
+reconnaissant l’importance de l’objectif visant à réduire les coûts liés à la traduction des brevets européens,
 
-soulignant la nécessité d’une large adhésion à cet objectif;
+soulignant la nécessité d’une large adhésion à cet objectif,
 
-déterminés à contribuer efficacement à une telle réduction des coûts;
+déterminés à contribuer efficacement à une telle réduction des coûts,
 
 sont convenus des dispositions suivantes:
 
 ###### Art. 1 Renonciation aux exigences en matière de traduction
 
-<sup>(1)</sup> Tout Etat partie au présent accord ayant une langue officielle en commun avec une des langues officielles de l’Office européen des brevets renonce aux exigences en matière de traduction prévues à l’art. 65, par. 1 de la Convention du 29 novembre 2000 sur le brevet européen[^3].
+<sup>(1)</sup> Tout État partie au présent accord ayant une langue officielle en commun avec une des langues officielles de l’Office européen des brevets renonce aux exigences en matière de traduction prévues à l’art. 65, par. 1 de la Convention du 29 novembre 2000 sur le brevet européen[^3].
 
-<sup>(2)</sup> Tout Etat partie au présent Accord n’ayant aucune langue officielle en commun avec une des langues officielles de l’Office européen des brevets renonce aux exigences en matière de traduction prévues à l’art. 65, par. 1 de la Convention sur le brevet européen, si le brevet européen a été délivré dans la langue officielle de l’Office européen des brevets prescrite par cet Etat, ou traduit dans cette langue et fourni dans les conditions prévues à l’art. 65, par. 1 de la Convention sur le brevet européen.
+<sup>(2)</sup> Tout État partie au présent Accord n’ayant aucune langue officielle en commun avec une des langues officielles de l’Office européen des brevets renonce aux exigences en matière de traduction prévues à l’art. 65, par. 1 de la Convention sur le brevet européen, si le brevet européen a été délivré dans la langue officielle de l’Office européen des brevets prescrite par cet État, ou traduit dans cette langue et fourni dans les conditions prévues à l’art. 65, par. 1 de la Convention sur le brevet européen.
 
-<sup>(3)</sup> Les Etats visés au par. 2 conservent le droit d’exiger qu’une traduction des revendications dans une de leurs langues officielles soit fournie dans les conditions prévues à l’art. 65, par. 1 de la Convention sur le brevet européen.
+<sup>(3)</sup> Les États visés au par. 2 conservent le droit d’exiger qu’une traduction des revendications dans une de leurs langues officielles soit fournie dans les conditions prévues à l’art. 65, par. 1 de la Convention sur le brevet européen.
 
-<sup>(4)</sup> Le présent Accord ne saurait être interprété en vue de restreindre le droit des Etats parties au présent Accord de renoncer à toute exigence en matière de traduction ou d’appliquer en matière de traduction des règles moins contraignantes que celles visées aux par. 2 et 3.
+<sup>(4)</sup> Le présent Accord ne saurait être interprété en vue de restreindre le droit des États parties au présent Accord de renoncer à toute exigence en matière de traduction ou d’appliquer en matière de traduction des règles moins contraignantes que celles visées aux par. 2 et 3.
 
 ###### Art. 2 Traductions en cas de litige
 
-Le présent Accord ne saurait être interprété en vue de restreindre le droit des Etats parties au présent Accord de prescrire que, en cas de litige relatif à un brevet européen, le titulaire du brevet fournit, à ses frais,
+Le présent Accord ne saurait être interprété en vue de restreindre le droit des États parties au présent Accord de prescrire que, en cas de litige relatif à un brevet européen, le titulaire du brevet fournit, à ses frais,
 
-- a) à la demande du prétendu contrefacteur, une traduction complète du brevet dans une langue officielle de l’Etat où la contrefaçon alléguée du brevet a eu lieu,
-- b) à la demande de la juridiction compétente ou d’une autorité quasi-juridictionnelle dans le cadre d’une procédure, une traduction complète du brevet dans une langue officielle de l’Etat concerné.
+- a) à la demande du prétendu contrefacteur, une traduction complète du brevet dans une langue officielle de l’État où la contrefaçon alléguée du brevet a eu lieu,
+- b) à la demande de la juridiction compétente ou d’une autorité quasi-juridictionnelle dans le cadre d’une procédure, une traduction complète du brevet dans une langue officielle de l’État concerné.
 
 ###### Art. 3 Signature – Ratification
 
-<sup>(1)</sup> Le présent Accord est ouvert jusqu’au 30 juin 2001 à la signature de tout Etat partie à la Convention sur le brevet européen.
+<sup>(1)</sup> Le présent Accord est ouvert jusqu’au 30 juin 2001 à la signature de tout État partie à la Convention sur le brevet européen.
 
 <sup>(2)</sup> Le présent Accord est soumis à ratification. Les instruments de ratification sont déposés auprès du gouvernement de la République fédérale d’Allemagne.
 
 ###### Art. 4 Adhésion
 
-Après l’expiration du délai de signature mentionné à l’art. 3, par. 1, le présent Accord est ouvert à l’adhésion de tout Etat partie à la Convention sur le brevet européen et de tout Etat habilité à adhérer à ladite Convention. Les instruments d’adhésion sont déposés auprès du gouvernement de la République fédérale d’Allemagne.
+Après l’expiration du délai de signature mentionné à l’art. 3, par. 1, le présent Accord est ouvert à l’adhésion de tout État partie à la Convention sur le brevet européen et de tout État habilité à adhérer à ladite Convention. Les instruments d’adhésion sont déposés auprès du gouvernement de la République fédérale d’Allemagne.
 
 ###### Art. 5 Interdiction des réserves
 
-Aucun Etat partie au présent Accord ne peut faire de réserves à son égard.
+Aucun État partie au présent Accord ne peut faire de réserves à son égard.
 
 ###### Art. 6 Entrée en vigueur
 
-<sup>(1)</sup> Le présent Accord entre en vigueur le premier jour du quatrième mois suivant le dépôt du dernier des instruments de ratification ou d’adhésion de huit Etats parties à la Convention sur le brevet européen, dont les trois Etats dans lesquels le plus grand nombre de brevets européens a pris effet en 1999.
+<sup>(1)</sup> Le présent Accord entre en vigueur le premier jour du quatrième mois suivant le dépôt du dernier des instruments de ratification ou d’adhésion de huit États parties à la Convention sur le brevet européen, dont les trois États dans lesquels le plus grand nombre de brevets européens a pris effet en 1999.
 
 <sup>(2)</sup> Toute ratification ou adhésion postérieure à l’entrée en vigueur du présent Accord prend effet le premier jour du quatrième mois suivant le dépôt de l’instrument de ratification ou d’adhésion.
 
@@ -90,11 +90,11 @@ Le présent Accord est conclu sans limitation de durée.
 
 ###### Art. 8 Dénonciation
 
-Tout Etat partie au présent Accord peut à tout moment le dénoncer, dès lors que ce dernier a été en vigueur pendant trois ans. La dénonciation est notifiée au gouvernement de la République fédérale d’Allemagne. Elle prend effet à l’expiration du délai d’une année à compter de la date de réception de cette notification. En ce cas, il n’est pas porté atteinte aux droits acquis antérieurement à la prise d’effet de cette dénonciation.
+Tout État partie au présent Accord peut à tout moment le dénoncer, dès lors que ce dernier a été en vigueur pendant trois ans. La dénonciation est notifiée au gouvernement de la République fédérale d’Allemagne. Elle prend effet à l’expiration du délai d’une année à compter de la date de réception de cette notification. En ce cas, il n’est pas porté atteinte aux droits acquis antérieurement à la prise d’effet de cette dénonciation.
 
 ###### Art. 9 Champ d’application
 
-Le présent Accord s’applique aux brevets européens pour lesquels la mention de la délivrance a été publiée dans le Bulletin européen des brevets, après que l’accord est entré en vigueur pour l’Etat concerné.
+Le présent Accord s’applique aux brevets européens pour lesquels la mention de la délivrance a été publiée dans le Bulletin européen des brevets, après que l’accord est entré en vigueur pour l’État concerné.
 
 ###### Art. 10 Langues de l’accord
 
@@ -102,11 +102,11 @@ Le présent Accord est rédigé en un exemplaire en langues allemande, anglaise 
 
 ###### Art. 11 Transmissions et notifications
 
-<sup>(1)</sup> Le gouvernement de la République fédérale d’Allemagne établit des copies certifiées conformes du présent Accord et les transmet aux gouvernements des Etats signataires ou adhérents.
+<sup>(1)</sup> Le gouvernement de la République fédérale d’Allemagne établit des copies certifiées conformes du présent Accord et les transmet aux gouvernements des États signataires ou adhérents.
 
 <sup>(2)</sup>
 
-Le gouvernement de la République fédérale d’Allemagne notifie aux gouvernements des Etats visés au par. 1:
+Le gouvernement de la République fédérale d’Allemagne notifie aux gouvernements des États visés au par. 1:
 
 - a) les signatures;
 - b) le dépôt de tout instrument de ratification ou d’adhésion;
@@ -121,12 +121,13 @@ Fait à Londres le dix-sept octobre deux mille en un exemplaire original, en all
 
 (Suivent les signatures)
 
-Champ d’application le 19 mars 2019
+Champ d’application le 17 juillet 2023
 
-| Etats parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 31 mai | 2013 A | 1<sup>er</sup> septembre | 2013 |
 | Allemagne | 19 février | 2004 | 1<sup>er</sup> mai | 2008 |
+| Belgique | 2 mai | 2019 A | 1<sup>er</sup> septembre | 2019 |
 | Croatie | 31 octobre | 2007 A | 1<sup>er</sup> mai | 2008 |
 | Danemark | 18 janvier | 2008 | 1<sup>er</sup> mai | 2008 |
 | Finlande | 25 juillet | 2011 A | 1<sup>er</sup> novembre | 2011 |
@@ -146,7 +147,7 @@ Champ d’application le 19 mars 2019
 | Slovénie | 18 septembre | 2002 A | 1<sup>er</sup> mai | 2008 |
 | Suède | 29 avril | 2008 | 1<sup>er</sup> mai | 2008 |
 | Suisse | 12 juin | 2006 | 1<sup>er</sup> mai | 2008 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Gouvernement allemand: www.diplo.de/vertraege ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 de l’AF du 16 déc. 2005 (RO 2008 1739)
 [^2]: RO 1977 1711
