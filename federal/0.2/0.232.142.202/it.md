@@ -4,8 +4,8 @@ sr: "0.232.142.202"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/252"
 title: "Accordo del 17 ottobre 2000 relativo all'applicazione dell'articolo 65 della Convenzione sul brevetto europeo (Accordo sulle lingue)"
 lang: "it"
-version: "2019-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/252/20190319/it/xml/fedlex-data-admin-ch-eli-cc-2008-252-20190319-it-xml-2.xml"
+version: "2023-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/252/20230717/it/xml/fedlex-data-admin-ch-eli-cc-2008-252-20230717-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratificato con strumenti depositati dalla Svizzera il 12 giugno 2006
 
 Entrato in vigore per la Svizzera il 1° maggio 2008
 
-(Stato 19 marzo 2019)
+(Stato 17 luglio 2023)
 
 *Preambolo*
 
@@ -117,11 +117,12 @@ Fatto a Londra il 17 ottobre 2000 in un esemplare originale nelle lingue tedesca
 
 (*Seguono le firme*)
 
-Campo d’applicazione il 19 marzo 2019
+Campo d’applicazione il 17 luglio 2023
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 31 maggio | 2013 A | 1° settembre | 2013 |
+| Belgio | 2 maggio | 2019 A | 1° settembre | 2019 |
 | Croazia | 31 ottobre | 2007 A | 1° maggio | 2008 |
 | Danimarca | 18 gennaio | 2008 | 1° maggio | 2008 |
 | Finlandia | 25 luglio | 2011 A | 1° novembre | 2011 |
@@ -142,7 +143,7 @@ Campo d’applicazione il 19 marzo 2019
 | Svezia | 29 aprile | 2008 | 1° maggio | 2008 |
 | Svizzera | 12 giugno | 2006 | 1° maggio | 2008 |
 | Ungheria | 28 settembre | 2010 A | 1° gennaio | 2011 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet del Governo tedesco: www.diplo.de/vertraege oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, op-pure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: Art. 1 del DCF del 16 dic. 2008 (RU 2005 1739).
 [^2]: RU 1977 1711
