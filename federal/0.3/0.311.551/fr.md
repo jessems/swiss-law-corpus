@@ -4,8 +4,8 @@ sr: "0.311.551"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/368"
 title: "Protocole additionnel du 15 mai 2003 à la Convention pénale sur la corruption"
 lang: "fr"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20200706/fr/xml/fedlex-data-admin-ch-eli-cc-2006-368-20200706-fr-xml-2.xml"
+version: "2023-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20230717/fr/xml/fedlex-data-admin-ch-eli-cc-2006-368-20230717-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 31 mars 2006
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> juillet 2006
 
-(Etat le 6 juillet 2020)
+(État le 17 juillet 2023)
 
 Les États membres du Conseil de l’Europe <br>et <br>les autres États
 
@@ -146,9 +146,9 @@ Le Secrétaire Général du Conseil de l’Europe notifiera aux États membres d
 
 Fait à Strasbourg, le 15 mai 2003, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacune des Parties signataires et adhérentes.
 
-*(Suivent les signatures)*
+(Suivent les signatures)
 
-Champ d’application le 6 juillet 2020
+Champ d’application le 17 juillet 2023
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -157,7 +157,7 @@ Champ d’application le 6 juillet 2020
 | Andorre | 20 février | 2015 | 1<sup>er</sup> juin | 2015 |
 | Arménie | 9 janvier | 2006 | 1<sup>er</sup> mai | 2006 |
 | Autriche | 13 décembre | 2013 | 1<sup>er</sup> avril | 2014 |
-| Azerbaïdjan<sup>*</sup> | 3 avril | 2013 | 1<sup>er</sup> août | 2013 |
+| Azerbaïdjan* | 3 avril | 2013 | 1<sup>er</sup> août | 2013 |
 | Bélarus | 5 février | 2015 | 1<sup>er</sup> juin | 2015 |
 | Belgique | 26 février | 2009 | 1<sup>er</sup> juin | 2009 |
 | Bosnie et Herzégovine | 7 septembre | 2011 | 1<sup>er</sup> janvier | 2012 |
@@ -166,6 +166,7 @@ Champ d’application le 6 juillet 2020
 | Croatie | 10 mai | 2005 | 1<sup>er</sup> septembre | 2005 |
 | Danemark <sup>a</sup> | 16 novembre | 2005 | 1<sup>er</sup> mars | 2006 |
 | Espagne* | 17 janvier | 2011 | 1<sup>er</sup> mai | 2011 |
+| Estonie | 14 décembre | 2020 | 1<sup>er</sup> avril | 2021 |
 | Finlande | 24 juin | 2011 | 1<sup>er</sup> octobre | 2011 |
 | France | 25 avril | 2008 | 1<sup>er</sup> août | 2008 |
 | Géorgie | 10 janvier | 2014 | 1<sup>er</sup> mai | 2014 |
@@ -183,9 +184,9 @@ Champ d’application le 6 juillet 2020
 | Monténégro | 17 mars | 2008 | 1<sup>er</sup> juillet | 2008 |
 | Norvège | 2 mars | 2004 | 1<sup>er</sup> février | 2005 |
 | Pays-Bas* | 16 novembre | 2005 | 1<sup>er</sup> mars | 2006 |
-| Partie caraïbe (Bonaire, Sint Eustatius et Saba) | 10 octobre | 2010 | 10 octobre | 2010 |
+| Partie caraïbe (Bonaire, Sint Eustatius et Saba)* | 10 octobre | 2010 | 10 octobre | 2010 |
 | Pologne | 30 avril | 2014 | 1<sup>er</sup> août | 2014 |
-| Portugal<sup>*</sup> | 12 mars | 2015 | 1<sup>er</sup> juillet | 2015 |
+| Portugal* | 12 mars | 2015 | 1<sup>er</sup> juillet | 2015 |
 | République tchèque | 11 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Roumanie | 29 novembre | 2004 | 1<sup>er</sup> mars | 2005 |
 | Royaume-Uni | 9 décembre | 2003 | 1<sup>er</sup> février | 2005 |
@@ -194,11 +195,10 @@ Champ d’application le 6 juillet 2020
 | Slovaquie | 7 avril | 2005 | 1<sup>er</sup> août | 2005 |
 | Slovénie | 11 octobre | 2004 | 1<sup>er</sup> février | 2005 |
 | Suède* | 25 juin | 2004 | 1<sup>er</sup> février | 2005 |
-| Suisse<sup>*</sup> <sup>b</sup> | 31 mars | 2006 | 1<sup>er</sup> juillet | 2006 |
+| Suisse*<sup>b</sup> | 31 mars | 2006 | 1<sup>er</sup> juillet | 2006 |
 | Turquie | 16 décembre | 2014 | 1<sup>er</sup> avril | 2015 |
 | Ukraine* | 27 novembre | 2009 | 1<sup>er</sup> mars | 2010 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup>Le Protocole ne s’applique pas aux îles Féroé et au Groenland. <sup>b</sup>Par lettre du 8 mars 2018, la Suisse a confirmé au dépositaire qu’elle maintient sa déclaration selon l’art. 36 et ses réserves selon l’art. 37, en application de l’art. 38 de la Convention dans leur intégralité pour une nouvelle période de 3 ans, soit du 1<sup>er</sup> juillet 2018 au 1<sup>er</sup> juillet 2021, et ceci vaut également en application de l’art. 9 du Protocole additionnel. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le Protocole ne s’applique pas aux Îles Féroé et au Groenland. <sup>b</sup> Par lettre du 8 mars 2018, la Suisse a confirmé au dépositaire qu’elle maintient sa déclaration selon l’art. 36 et ses réserves selon l’art. 37, en application de l’art. 38 de la Convention dans leur intégralité pour une nouvelle période de 3 ans, soit du 1<sup>er</sup> juillet 2018 au 1<sup>er</sup> juillet 2021, et ceci vaut également en application de l’art. 9 du Protocole additionnel. |  |  |  |  |
 
 Déclaration
 
