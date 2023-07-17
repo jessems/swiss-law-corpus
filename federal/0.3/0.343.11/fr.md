@@ -4,8 +4,8 @@ sr: "0.343.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/795"
 title: "Protocole du 22 novembre 2017 portant amendement au Protocole additionnel à la Convention sur le transfèrement des personnes condamnées"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/795/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-795-20200101-fr-xml-2.xml"
+version: "2023-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/795/20230718/fr/xml/fedlex-data-admin-ch-eli-cc-2019-795-20230718-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 21 novembre 2019
 
 Appliqué provisoirement dès le 1<sup>er</sup> janvier 2020
 
-(Etat le 1<sup>er</sup> janvier 2020)
+(État le 18 juillet 2023)
 
 *Préambule*
 
@@ -110,12 +110,15 @@ Fait à Strasbourg, le 22 novembre 2017, en français et en anglais, les deux te
 
 (Suivent les signatures)
 
-Champ d’application le 20 décembre 2019
+Champ d’application le 18 juillet 2023
 
 Les États suivants ont déclaré, conformément à l’art. 5 du Protocole, que les dispositions du Protocole leurs seront applicables à titre provisoire dans leurs rapports avec les États ayant fait une déclaration similaire à cet effet.
 
 | Appliqué provisoirement entre les États suivants: | à partir du: |
 |---|---|
+| Autriche | 08.07.2020 |
+| Hongrie | 13.02.2023 |
+| Italie | 15.06.2021 |
 | Lituanie | 01.01.2020 |
 | Saint-Siège | 01.01.2020 |
 | Suisse | 01.01.2020 |

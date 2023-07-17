@@ -4,8 +4,8 @@ sr: "0.343.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/795"
 title: "Protokoll vom 22. November 2017 zur Änderung des Zusatzprotokolls zum Übereinkommen über die Überstellung verurteilter Personen"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/795/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2019-795-20200101-de-xml-2.xml"
+version: "2023-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/795/20230718/de/xml/fedlex-data-admin-ch-eli-cc-2019-795-20230718-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 21. November 2019
 
 Provisorisch anwendbar ab 1. Januar 2020
 
-(Stand am 1. Januar 2020)
+(Stand am 18. Juli 2023)
 
 Präambel
 
@@ -110,15 +110,18 @@ Geschehen zu Strassburg am 22. November 2017 in englischer und französischer Sp
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 20. Dezember 2019
+Geltungsbereich am 18. Juli 2023
 
 Die folgenden Staaten haben gemäss Artikel 5 des Protokolls erklärt, dass die <br>Bestimmungen des Protokolls für sie in ihren Beziehungen zu Staaten, die eine ähnliche Erklärung zu diesem Zweck abgegeben haben, provisorisch anwendbar sind.
 
 | Provisorisch anwendbar zwischen den folgenden Staaten: | seit: |
 |---|---|
+| Italien | 15.06.2021 |
 | Litauen | 01.01.2020 |
+| Österreich | 08.07.2020 |
 | Heiliger Stuhl | 01.01.2020 |
 | Schweiz | 01.01.2020 |
+| Ungarn | 13.02.2023 |
 
 [^1]: AS 2019 5023
 [^2]: SR 0.343.1

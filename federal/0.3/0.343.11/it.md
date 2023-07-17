@@ -4,8 +4,8 @@ sr: "0.343.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/795"
 title: "Protocollo del 22 novembre 2017 di emendamento del Protocollo addizionale alla Convenzione sul trasferimento dei condannati"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/795/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2019-795-20200101-it-xml-2.xml"
+version: "2023-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/795/20230718/it/xml/fedlex-data-admin-ch-eli-cc-2019-795-20230718-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratificato con strumenti depositati dalla Svizzera il 21 novembre 2019
 
 Applicato provvisoriamente dal 1° gennaio 2020
 
-(Stato 1° gennaio 2020)
+(Stato 18 luglio 2023)
 
 *Preambolo*
 
@@ -110,15 +110,18 @@ Fatto a Strasburgo, il 22 novembre 2017, in francese e in inglese, i due testi f
 
 (Seguono le firme)
 
-Campo d’applicazione il 20 dicembre 2019
+Campo d’applicazione il 18 Iuglio 2023
 
 I seguenti Stati hanno dichiarato, conformemente all’articolo 5 del presente Protocollo, che le disposizioni del Protocollo sono loro applicabili a titolo provvisorio nelle loro relazioni con gli Stati che hanno rilasciato una dichiarazione analoga in tal senso.
 
 | Applicabile a titolo provvisorio tra i seguenti Stati: | dal: |
 |---|---|
+| Austria | 08.07.2020 |
+| Italia | 15.06.2021 |
 | Lituania | 01.01.2020 |
 | Santa Sede | 01.01.2020 |
 | Svizzera | 01.01.2020 |
+| Ungheria | 13.02.2023 |
 
 [^1]: RU 2019 5023
 [^2]: RS 0.343.1
