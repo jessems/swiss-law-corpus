@@ -4,8 +4,8 @@ sr: "0.748.127.193.251"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/431"
 title: "Accord du 7 décembre 2017 entre la Confédération suisse et les Émirats arabes unis relatif aux services aériens réguliers entre leurs territoires respectifs et au-delà (avec annexe)"
 lang: "fr"
-version: "2017-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/431/20171207/fr/xml/fedlex-data-admin-ch-eli-cc-2018-431-20171207-fr-xml-2.xml"
+version: "2023-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/431/20230720/fr/xml/fedlex-data-admin-ch-eli-cc-2018-431-20230720-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -21,11 +21,13 @@ Conclu le 7 décembre 2017
 
 Appliqué provisoirement dès le 7 décembre 2017
 
-(Etat le 7 décembre 2017)
+Entré en vigueur le 20 juillet 2023[^1]
+
+(État le 20 juillet 2023)
 
 La Confédération suisse <br>et <br>les Émirats arabes unis<br>(ci-après dénommées «les Parties contractantes»);
 
-étant parties à la Convention relative à l’aviation civile internationale[^1], ouverte à la signature à Chicago le 7 décembre 1944,
+étant parties à la Convention relative à l’aviation civile internationale[^2], ouverte à la signature à Chicago le 7 décembre 1944,
 
 désireux de conclure un accord supplémentaire à ladite Convention aux fins d’établir des services aériens entre leurs territoires respectifs et au-delà,
 
@@ -149,7 +151,7 @@ Les produits mentionnés aux let. a, b et c ci-dessus pourront être placés sou
 
 ###### Art. 10 Sûreté de l’aviation
 
-<sup>1.</sup> Conformément à leurs droits et obligations en vertu du droit international, les Parties contractantes réaffirment que leur obligation mutuelle de protéger l’aviation civile contre les actes d’intervention illicite, pour en assurer la sûreté, fait partie intégrante du présent Accord. Sans limiter la généralité de leurs droits et obligations en vertu du droit international, les Parties contractantes agissent en particulier conformément aux dispositions de la Convention relative aux infractions et à certains autres actes survenant à bord des aéronefs[^2], signée à Tokyo le 14 septembre 1963, de la Convention pour la répression de la capture illicite d’aéronefs[^3], signée à La Haye le 16 décembre 1970, de la Convention pour la répression d’actes illicites dirigés contre la sécurité de l’aviation civile[^4], signée à Montréal le 23 septembre 1971, du Protocole additionnel pour la répression des actes illicites de violence dans les aéroports servant à l’aviation civile internationale[^5], signé à Montréal le 24 février 1988 et de tout autre convention ou protocole relatif à la sûreté de l’aviation auxquels les Parties contractantes adhéreront.
+<sup>1.</sup> Conformément à leurs droits et obligations en vertu du droit international, les Parties contractantes réaffirment que leur obligation mutuelle de protéger l’aviation civile contre les actes d’intervention illicite, pour en assurer la sûreté, fait partie intégrante du présent Accord. Sans limiter la généralité de leurs droits et obligations en vertu du droit international, les Parties contractantes agissent en particulier conformément aux dispositions de la Convention relative aux infractions et à certains autres actes survenant à bord des aéronefs[^3], signée à Tokyo le 14 septembre 1963, de la Convention pour la répression de la capture illicite d’aéronefs[^4], signée à La Haye le 16 décembre 1970, de la Convention pour la répression d’actes illicites dirigés contre la sécurité de l’aviation civile[^5], signée à Montréal le 23 septembre 1971, du Protocole additionnel pour la répression des actes illicites de violence dans les aéroports servant à l’aviation civile internationale[^6], signé à Montréal le 24 février 1988 et de tout autre convention ou protocole relatif à la sûreté de l’aviation auxquels les Parties contractantes adhéreront.
 
 <sup>2.</sup> Les Parties contractantes s’accordent mutuellement, sur demande, toute l’assistance nécessaire pour prévenir les détournements d’aéronefs civils et autres actes illicites dirigés contre la sécurité de ces aéronefs, de leurs passagers et de leurs équipages, des aéroports et des installations et services de navigation aérienne, ainsi que toute autre menace pour la sûreté de l’aviation civile.
 
@@ -235,9 +237,9 @@ L’une ou l’autre Partie contractante peut à tout moment notifier par écrit
 
 ###### Art. 21 Date de l’entrée en vigueur de l’Accord
 
-Le présent Accord sera appliqué à titre provisoire à compter de la date de sa signature et suspend l’application de l’Accord entre la Confédération suisse et les Émirats arabes unis relatif à l’établissement de services aériens réguliers entre leurs territoires respectifs et au-delà[^6] conclu le 13 mars 1989. Il entre en vigueur dès que les Parties contractantes se seront notifié l’accomplissement de leurs formalités constitutionnelles qui permettent la conclusion et l’entrée en vigueur des accords internationaux.
+Le présent Accord sera appliqué à titre provisoire à compter de la date de sa signature et suspend l’application de l’Accord entre la Confédération suisse et les Émirats arabes unis relatif à l’établissement de services aériens réguliers entre leurs territoires respectifs et au-delà[^7] conclu le 13 mars 1989. Il entre en vigueur dès que les Parties contractantes se seront notifié l’accomplissement de leurs formalités constitutionnelles qui permettent la conclusion et l’entrée en vigueur des accords internationaux.
 
-En entrant en vigueur, le présent Accord remplace l’Accord entre les deux Parties contractantes relatif à l’établissement de services aériens réguliers entre leurs territoires respectifs et au-delà[^7] conclu le 13 mars 1989.
+En entrant en vigueur, le présent Accord remplace l’Accord entre les deux Parties contractantes relatif à l’établissement de services aériens réguliers entre leurs territoires respectifs et au-delà[^8] conclu le 13 mars 1989.
 
 *En foi de quoi*, les soussignés, dûment habilités à cet effet par leurs gouvernements respectifs, ont signé le présent Accord.
 
@@ -282,10 +284,11 @@ Notes:
 - 4. Chaque entreprise désignée a le droit de desservir des points non mentionnés, à la condition qu’il ne soit pas exercé de droits de trafic entre ces points et le territoire de l’autre Partie contractante.
 - 5. Les points dans le territoire de chaque Partie contractante peuvent être desservis dans n’importe quel ordre, à condition qu’il ne soit pas exercé de droits de trafic entre ces points.
 
-[^1]: RS 0.748.0
-[^2]: RS 0.748.710.1
-[^3]: RS 0.748.710.2
-[^4]: RS 0.748.710.3
-[^5]: RS 0.748.710.31
-[^6]: RS 0.748.127.193.25
-[^7]: RO 1993 1526
+[^1]: RO 2023 469
+[^2]: RS 0.748.0
+[^3]: RS 0.748.710.1
+[^4]: RS 0.748.710.2
+[^5]: RS 0.748.710.3
+[^6]: RS 0.748.710.31
+[^7]: RS 0.748.127.193.25
+[^8]: RO 1993 1526

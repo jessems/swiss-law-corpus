@@ -4,8 +4,8 @@ sr: "0.748.127.193.251"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/431"
 title: "Accordo del 7 dicembre 2017 tra la Confederazione Svizzera e gli Emirati Arabi Uniti concernente il traffico aereo di linea fra i rispettivi territori e oltre (con all.)"
 lang: "it"
-version: "2017-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/431/20171207/it/xml/fedlex-data-admin-ch-eli-cc-2018-431-20171207-it-xml-2.xml"
+version: "2023-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/431/20230720/it/xml/fedlex-data-admin-ch-eli-cc-2018-431-20230720-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -21,11 +21,13 @@ Concluso il 7 dicembre 2017
 
 Applicato provvisoriamente dal 7 dicembre 2017
 
-(Stato 7 dicembre 2017)
+Entrato in vigore il 20 luglio 2023[^1]
+
+(Stato 20 luglio 2023)
 
 La Confederazione Svizzera<br>e<br>gli Emirati Arabi Uniti<br>(di seguito «Parti»);
 
-in quanto Parti alla Convenzione relativa all’aviazione civile internazionale, aperta alla firma a Chicago il 7 dicembre 1944[^1],
+in quanto Parti alla Convenzione relativa all’aviazione civile internazionale, aperta alla firma a Chicago il 7 dicembre 1944[^2],
 
 desiderando concludere un accordo aggiuntivo a detta Convenzione allo scopo di istituire servizi aerei regolari fra i rispettivi territori e oltre,
 
@@ -149,7 +151,7 @@ Il materiale citato nelle lettere a, b e c può essere posto sotto vigilanza o c
 
 ###### Art. 10 Sicurezza dell’aviazione
 
-<sup>1.</sup> Conformemente ai loro diritti e obblighi in virtù del diritto internazionale, le Parti riaffermano che il loro impegno reciproco di proteggere la sicurezza dell’aviazione civile dagli interventi illeciti è parte integrante del presente Accordo. Senza limitare il complesso dei loro diritti e obblighi in virtù del diritto internazionale, le Parti agiscono in particolare conformemente alle disposizioni della Convenzione concernente le infrazioni e taluni altri atti commessi a bordo di aeromobili, firmata a Tokyo il 14 settembre 1963[^2], della Convenzione per la repressione della cattura illecita di aeromobili, firmata all’Aia il 16 dicembre 1970[^3], della Convenzione per la repressione di atti illeciti contro la sicurezza dell’aviazione civile, firmata a Montreal il 23 settembre 1971[^4], del relativo Protocollo aggiuntivo per la repressione degli atti illeciti di violenza negli aeroporti adibiti all’aviazione civile internazionale, firmato a Montreal il 24 febbraio 1988[^5] e di ogni altra convenzione o protocollo relativi alla sicurezza dell’aviazione civile ai quali le due Parti aderiscono.
+<sup>1.</sup> Conformemente ai loro diritti e obblighi in virtù del diritto internazionale, le Parti riaffermano che il loro impegno reciproco di proteggere la sicurezza dell’aviazione civile dagli interventi illeciti è parte integrante del presente Accordo. Senza limitare il complesso dei loro diritti e obblighi in virtù del diritto internazionale, le Parti agiscono in particolare conformemente alle disposizioni della Convenzione concernente le infrazioni e taluni altri atti commessi a bordo di aeromobili, firmata a Tokyo il 14 settembre 1963[^3], della Convenzione per la repressione della cattura illecita di aeromobili, firmata all’Aia il 16 dicembre 1970[^4], della Convenzione per la repressione di atti illeciti contro la sicurezza dell’aviazione civile, firmata a Montreal il 23 settembre 1971[^5], del relativo Protocollo aggiuntivo per la repressione degli atti illeciti di violenza negli aeroporti adibiti all’aviazione civile internazionale, firmato a Montreal il 24 febbraio 1988[^6] e di ogni altra convenzione o protocollo relativi alla sicurezza dell’aviazione civile ai quali le due Parti aderiscono.
 
 <sup>2.</sup> Le Parti si accordano reciprocamente, su richiesta, tutta l’assistenza necessaria per prevenire gli atti di cattura illecita di aeromobili civili e altri atti illeciti diretti contro la sicurezza di detti aeromobili, dei loro passeggeri ed equipaggi, degli aeroporti e delle installazioni per la navigazione aerea, nonché qualsiasi altra minaccia per la sicurezza dell’aviazione civile.
 
@@ -235,9 +237,9 @@ Ciascuna Parte può, in ogni momento, notificare per scritto all’altra Parte l
 
 ###### Art. 21 Data dell’entrata in vigore dell’Accordo
 
-Il presente Accordo sarà applicato provvisoriamente dal giorno della sua firma e abrogherà l’Accordo del 13 marzo 1989[^6] tra la Confederazione Svizzera e gli Emirati Arabi Uniti concernente i servizi aerei regolari tra e oltre i loro territori. Esso entra in vigore appena le Parti si sono notificate l’un l’altra l’adempimento delle loro formalità costituzionali concernenti la conclusione e l’entrata in vigore degli accordi internazionali.
+Il presente Accordo sarà applicato provvisoriamente dal giorno della sua firma e abrogherà l’Accordo del 13 marzo 1989[^7] tra la Confederazione Svizzera e gli Emirati Arabi Uniti concernente i servizi aerei regolari tra e oltre i loro territori. Esso entra in vigore appena le Parti si sono notificate l’un l’altra l’adempimento delle loro formalità costituzionali concernenti la conclusione e l’entrata in vigore degli accordi internazionali.
 
-Con l’entrata in vigore del presente Accordo è abrogato l’Accordo tra le due Parti del 13 marzo 1989[^7] concernente i servizi aerei regolari tra e oltre i loro territori.
+Con l’entrata in vigore del presente Accordo è abrogato l’Accordo tra le due Parti del 13 marzo 1989[^8] concernente i servizi aerei regolari tra e oltre i loro territori.
 
 *In fede di che,*i sottoscritti, debitamente incaricati dai rispettivi Governi, hanno firmato il presente Accordo.
 
@@ -282,10 +284,11 @@ Note:
 - 4. Le imprese designate possono servire punti non menzionati, a condizione che non vengano esercitati diritti di traffico tra detti punti e il territorio dell’altra Parte.
 - 5. I punti nel territorio di ciascuna Parte possono essere serviti in qualsiasi ordine, a condizione che tra essi non vengano esercitati diritti di traffico.
 
-[^1]: RS 0.748.0
-[^2]: RS 0.748.710.1
-[^3]: RS 0.748.710.2
-[^4]: RS 0.748.710.3
-[^5]: RS 0.748.710.31
-[^6]: RS 0.748.127.193.25
-[^7]: RU 1993 1526
+[^1]: RU 2023 469
+[^2]: RS 0.748.0
+[^3]: RS 0.748.710.1
+[^4]: RS 0.748.710.2
+[^5]: RS 0.748.710.3
+[^6]: RS 0.748.710.31
+[^7]: RS 0.748.127.193.25
+[^8]: RU 1993 1526
