@@ -4,8 +4,8 @@ sr: "0.784.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/597"
 title: "Strumento di emendamento alla Costituzione dell'Unione internazionale delle telecomunicazioni così come emendata dalle Conferenze di plenipotenziari di Kyoto 1994 e di Minneapolis 1998, del 18 ottobre 2002 (con annesso)"
 lang: "it"
-version: "2016-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/597/20160309/it/xml/fedlex-data-admin-ch-eli-cc-2006-597-20160309-it-xml-2.xml"
+version: "2023-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/597/20230720/it/xml/fedlex-data-admin-ch-eli-cc-2006-597-20230720-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,23 +13,27 @@ format: "akn"
 
 RU **2006** 4001
 
-Traduzione*<sup>[^1]</sup>*
+Traduzione
 
-Strumento di emendamento<br>alla Costituzione così come emendata dalle Conferenze di plenipotenziari di Kyoto 1994 e di Minneapolis 1998**<sup>[^2]</sup>**
+Strumento di emendamento<br>alla Costituzione così come emendata dalle Conferenze di plenipotenziari di Kyoto 1994 e di Minneapolis 1998<sup>[^1]</sup>
 
 Adottato a Marrakech il 18 ottobre 2002<br>Ratificato con strumenti depositati dalla Svizzera il 17 gennaio 2006<br>Entrato in vigore per la Svizzera il 17 gennaio 2006
 
-(Stato 9 marzo 2016) (Stato 9 marzo 2016)
+(Stato 20 luglio 2023)
 
-(Versione consolidata)*[^3]*
+(Versione consolidata)[^2]
 
-Preambolo
+*Preambolo*
 
-1 Nel riconoscere pienamente a ciascuno Stato il diritto sovrano di regolamentare le sue telecomunicazioni e tenuto conto dell’importanza crescente delle telecomunicazioni per la salvaguardia della pace e lo sviluppo economico e sociale di tutti gli Stati, gli Stati Parti alla presente Costituzione, strumento fondamentale dell’Unione internazionale delle telecomunicazioni, ed alla Convenzione dell’Unione internazionale delle telecomunicazioni<sup>[^4]</sup> (in appresso designata «La Convenzione») che la completa, ai fini di agevolare le relazioni pacifiche e la cooperazione internazionale tra i popoli nonché lo sviluppo economico e sociale mediante il buon funzionamento delle telecomunicazioni, hanno convenuto quanto segue:
-
-|  | Capitolo I Disposizioni di base |
+| 1 | Nel riconoscere pienamente a ciascuno Stato il diritto sovrano di regolamentare le sue telecomunicazioni e tenuto conto dell’importanza crescente delle telecomunicazioni per la salvaguardia della pace e lo sviluppo economico e sociale di tutti gli Stati, gli Stati Parti alla presente Costituzione, strumento fondamentale dell’Unione internazionale delle telecomunicazioni, ed alla Convenzione dell’Unione internazionale delle telecomunicazioni<sup>[^3]</sup> (in appresso designata «La Convenzione») che la completa, ai fini di agevolare le relazioni pacifiche e la cooperazione internazionale tra i popoli nonché lo sviluppo economico e sociale mediante il buon funzionamento delle telecomunicazioni, |
 |---|---|
+
+hanno convenuto quanto segue:
+
+# Capitolo I Disposizioni di base
+
 |  | **Art. 1** Oggetto dell’Unione |
+|---|---|
 | 2 | 1. L’Unione si prefigge: |
 | 3 | a) di mantenere e di estendere la cooperazione internazionale tra tutti i suoi Stati membri ai fini del miglioramento e del razionale utilizzo delle telecomunicazioni di ogni sorta; |
 | 3A | a<sup>bis</sup>) d’incoraggiare e ampliare la partecipazione degli enti e delle organizzazioni alle attività dell’Unione e di garantire una cooperazione e un partenariato fruttuoso tra di esse e gli Stati membri allo scopo di raggiungere gli obiettivi generali enunciati nell’oggetto dell’Unione; |
@@ -137,9 +141,10 @@ Preambolo
 | 76A | (3) Il Segretario generale può fungere da depositario di accordi particolari conclusi conformemente all’articolo 42 della presente Costituzione. |
 | 77 | 2. Il Vice-Segretario generale è responsabile dinnanzi al Segretario generale; egli assiste il Segretario generale nell’esercizio delle sue funzioni e si assume i particolari incarichi affidatigli dal Segretario generale. Egli esercita le funzioni del Segretario generale quando quest’ultimo è assente. |
 
-|  | Capitolo II Settore delle radiocomunicazioni |
-|---|---|
+# Capitolo II Settore delle radiocomunicazioni
+
 |  | **Art. 12** Funzioni e struttura |
+|---|---|
 | 78 | 1. (1) Considerando le particolari preoccupazioni dei Paesi in via di sviluppo, le funzioni del Settore delle radiocomunicazioni consistono nel conformarsi alle finalità dell’Unione per quanto riguarda le radiocomunicazioni così come enunciate all’articolo 1 della presente Costituzione: |
 |  | – assicurando l’utilizzazione razionale, equa, efficace ed economica dello spettro delle frequenze radioelettriche con ogni servizio di radiocomunicazione, ivi compresi quelli che utilizzano l’orbita dei satelliti geostazionari o altre orbite, sotto riserva delle disposizioni dell’articolo 44 della presente Costituzione, e |
 |  | – procedendo senza limitazioni a studi per quanto riguarda la gamma delle frequenze, adottando raccomandazioni relative alle radiocomunicazioni. |
@@ -175,9 +180,10 @@ Preambolo
 |  | **Art. 16** Ufficio delle radiocomunicazioni |
 | 103 | Le funzioni del direttore dell’Ufficio delle radiocomunicazioni sono enunciate nella Convenzione. |
 
-|  | Capitolo III Settore di normalizzazione delle telecomunicazioni |
-|---|---|
+# Capitolo III Settore di normalizzazione delle telecomunicazioni
+
 |  | **Art. 17** Funzioni e struttura |
+|---|---|
 | 104 | 1. (1) Considerando le particolari preoccupazioni dei Paesi in via di sviluppo, le funzioni del Settore di normalizzazione delle telecomunicazioni consistono nel corrispondere pienamente allo scopo dell’Unione concernente la normalizzazione delle telecomunicazioni, così come enunciato all’articolo 1 della presente Costituzione, effettuando studi sui problemi tecnici di utilizzazione e di tariffazione e adottando raccomandazioni al riguardo in vista della normalizzazione delle telecomunicazioni a livello mondiale. |
 | 105 | (2) Le competenze specifiche del Settore di normalizzazione delle telecomunicazioni e dei Settore delle radiocomunicazioni devono essere riesaminate in permanenza, in stretta collaborazione, per quanto concerne i problemi che interessano i due Settori, secondo le disposizioni pertinenti della Convenzione. Deve essere assicurato tra i Settori delle radiocomunicazioni, di normalizzazione delle telecomunicazioni e di sviluppo delle telecomunicazioni uno stretto coordinamento. |
 | 106 | 2. Il funzionamento del Settore di normalizzazione delle telecomunicazioni è assicurato da: |
@@ -197,9 +203,10 @@ Preambolo
 |  | **Art. 20** Ufficio di normalizzazione delle telecomunicazioni |
 | 117 | Le funzioni del direttore dell’Ufficio di normalizzazione delle telecomunicazioni sono enunciate nella Convenzione. |
 
-|  | Capitolo IV Settore di sviluppo delle telecomunicazioni |
-|---|---|
+# Capitolo IV Settore di sviluppo delle telecomunicazioni
+
 |  | **Art. 21** Funzioni e struttura |
+|---|---|
 | 118 | 1. (1) Le funzioni del Settore di sviluppo delle telecomunicazioni consistono nel rispondere agli scopi dell’Unione, così come enunciati all’articolo 1 della presente Costituzione e a espletare, nei limiti della sua specifica sfera di competenza, la doppia responsabilità dell’Unione come istituzione specializzata dell’Organizzazione delle Nazioni Unite ed agente esecutivo per l’attuazione di progetti nel quadro del sistema di sviluppo delle Nazioni Unite o di altre intese di finanziamento al fine di agevolare e migliorare lo sviluppo delle telecomunicazioni offrendo, organizzando e coordinando attività di cooperazione e d’assistenza tecniche. |
 | 119 | (2) Le attività dei Settori delle radiocomunicazioni, di normalizzazione delle telecomunicazioni e di sviluppo delle telecomunicazioni sono oggetto di una stretta cooperazione per quanto concerne le questioni relative allo sviluppo, in conformità con le disposizioni pertinenti della presente Costituzione. |
 | 120 | 2. Nel summenzionato quadro, le specifiche funzioni dei Settore di sviluppo delle telecomunicazioni sono: |
@@ -233,13 +240,15 @@ Preambolo
 |  | **Art. 24** Ufficio di sviluppo delle telecomunicazioni |
 | 145 | Le funzioni del direttore dell’Ufficio di sviluppo delle telecomunicazioni sono enunciate nella Convenzione. |
 
-|  | Capitolo IVA Metodi di lavoro dei Settori |
-|---|---|
-| 145A | L’assemblea delle radiocomunicazioni, l’assemblea mondiale per la normalizzazione delle telecomunicazioni e la conferenza mondiale per lo sviluppo delle telecomunicazioni possono stabilire e adottare metodi di lavoro e procedure applicabili alla gestione delle attività dei loro rispettivi Settori. Questi metodi di lavoro e di procedura devono essere conformi alla presente Costituzione, alla Convenzione, ai regolamenti amministrativi e in particolare ai numeri 246D–246H della Convenzione. |
+# Capitolo IVA Metodi di lavoro dei Settori
 
-|  | Capitolo V<br>Altre disposizioni relative al funzionamento dell’Unione |
+| 145A | L’assemblea delle radiocomunicazioni, l’assemblea mondiale per la normalizzazione delle telecomunicazioni e la conferenza mondiale per lo sviluppo delle telecomunicazioni possono stabilire e adottare metodi di lavoro e procedure applicabili alla gestione delle attività dei loro rispettivi Settori. Questi metodi di lavoro e di procedura devono essere conformi alla presente Costituzione, alla Convenzione, ai regolamenti amministrativi e in particolare ai numeri 246D–246H della Convenzione. |
 |---|---|
+
+# Capitolo V Altre disposizioni relative al funzionamento dell’Unione
+
 |  | **Art. 25** Conferenze mondiali delle telecomunicazioni internazionali |
+|---|---|
 | 146 | 1. Una conferenza mondiale delle telecomunicazioni internazionali può procedere ad una revisione, parziale o a titolo eccezionale totale, del Regolamento delle telecomunicazioni internazionali e trattare ogni altra questione a carattere mondiale di sua competenza o relativa al suo ordine del giorno. |
 | 147 | 2. Le decisioni delle conferenze mondiali delle telecomunicazioni internazionali debbono in ogni caso essere conformi alle disposizioni della presente Costituzione e della Convenzione. Nell’adottare risoluzioni e decisioni, le conferenze devono tener conto di ripercussioni finanziarie prevedibili e dovrebbero evitare di adottare risoluzioni o decisioni tali da comportare il superamento dei limiti finanziari stabiliti dalla Conferenza di plenipotenziari. |
 |  | **Art. 26** Comitato di coordinamento |
@@ -299,9 +308,10 @@ Preambolo
 | 177 | 1. Le Regole generali adottate dalla Conferenza di plenipotenziari per le conferenze, le assemblee e le riunioni dell’Unione si applicano per la prepa-razione di conferenze e assemblee, per l’organizzazione dei lavori e lo svolgimento dei dibattiti durante conferenze, assemblee e riunioni dell’U-nione nonché per l’elezione degli Stati membri del Consiglio, del Segretario generale, del Vice-Segretario generale, dei direttori degli Uffici dei Settori e dei membri del Comitato del Regolamento delle radiocomunicazioni. |
 | 178 | 2. Le conferenze, le assemblee e il Consiglio possono adottare le regole che ritengono indispensabili a complemento di quelle sancite dal capitolo II delle Regole generali per le conferenze, le assemblee e le riunioni dell’Unione. Tuttavia, queste regole complementari devono essere compatibili con le disposizioni della presente Costituzione, della Convenzione e del capitolo II di cui sopra; si tratta di regole complementari adottate dalle Conferenze o dalle assemblee e pubblicate come documenti di queste ultime. |
 
-|  | Capitolo VI Disposizioni generali relative alle telecomunicazioni |
-|---|---|
+# Capitolo VI Disposizioni generali relative alle telecomunicazioni
+
 |  | **Art. 33** Diritto del pubblico di utilizzare il servizio internazionale di telecomunicazione |
+|---|---|
 | 179 | Gli Stati membri riconoscono al pubblico il diritto di corrispondere per mezzo del servizio internazionale di corrispondenza pubblica. I servizi, le tasse e le garanzie sono le stesse per tutti gli utenti in ciascuna categoria di corrispondenza, senza alcuna priorità o preferenza. |
 |  | **Art. 34** Interruzione delle telecomunicazioni |
 | 180 | 1. Gli Stati membri si riservano il diritto di interrompere, conformemente alla loro legislazione nazionale, la trasmissione di qualunque telegramma privato che potrebbe sembrare pericoloso per la sicurezza dello Stato o contrario alle sue leggi, all’ordine pubblico o alla moralità pubblica, e si incaricano di avvisare immediatamente l’ufficio d’origine dell’interruzione totale del telegramma o di qualunque sua parte, salvo se tale notifica dovesse sembrare pericolosa per la sicurezza dello Stato. |
@@ -330,9 +340,10 @@ Preambolo
 |  | **Art. 43** Conferenze regionali, intese regionali, organizzazioni regionali |
 | 194 | Gli Stati membri si riservano il diritto di svolgere conferenze regionali, di concludere intese regionali e di creare organizzazioni regionali al fine di risolvere problemi di telecomunicazione che possono essere trattati a livello regionale. Le intese regionali non debbono essere in contrasto con la presente Costituzione o con la Convenzione. |
 
-|  | Capitolo VII<br>Disposizioni speciali relative alle radiocomunicazioni |
-|---|---|
+# Capitolo VII <br>Disposizioni speciali relative alle radiocomunicazioni
+
 |  | **Art. 44** Utilizzazione dello spettro delle frequenze radioelettriche, dell’orbita dei satelliti geostazionari e di altre orbite |
+|---|---|
 | 195 | 1. Gli Stati membri si sforzano di limitare il numero delle frequenze e l’estensione dello spettro utilizzato al minimo indispensabile per garantire in maniera soddisfacente il funzionamento dei servizi necessari. A tal fine si sforzano di applicare, il più rapidamente possibile, gli ultimi perfezionamenti della tecnica. |
 | 196 | 2. Nell’utilizzare le bande di frequenze per i servizi di radiocomunicazione, gli Stati membri tengono conto del fatto che le frequenze e l’orbita dei satelliti geostazionari sono risorse naturali limitate che debbono essere utilizzate in maniera razionale, efficace ed economica, in conformità con le norme del Regolamento delle radiocomunicazioni al fine di consentire ai vari Paesi, o gruppi di Paesi, un equo accesso a queste orbite e a tali frequenze, tenendo conto delle particolari esigenze dei Paesi in via di sviluppo e della situazione geografica di alcuni Paesi. |
 |  | **Art. 45** Interferenze pregiudizievoli |
@@ -348,18 +359,20 @@ Preambolo
 | 203 | 2. Tuttavia tali impianti devono, per quanto possibile, osservare le disposizioni regolamentari relative ai soccorsi da prestare in caso di soccorso ed alle misure da prendere per impedire interferenze pregiudizievoli, nonché le prescrizioni dei Regolamenti amministrativi relative ai tipi di trasmissione ed alle frequenze da utilizzare, secondo la natura dei servizio che assicurano. |
 | 204 | 3. Inoltre, quando questi impianti partecipano al servizio di corrispondenza pubblico o agli altri servizi regolati dai Regolamenti amministrativi, essi debbono conformarsi, in linea di massima, alle prescrizioni regolamentari applicabili a questi servizi. |
 
-|  | Capitolo VIII<br>Relazioni con l’Organizzazione delle Nazioni Unite, altre organizzazioni internazionali e Stati non-membri |
-|---|---|
+# Capitolo VIII Relazioni con l’Organizzazione delle Nazioni Unite, altre organizzazioni internazionali e Stati non-membri
+
 |  | **Art. 49** Relazioni con l’Organizzazione delle Nazioni Unite |
+|---|---|
 | 205 | Le relazioni tra l’Organizzazione delle Nazioni Unite e l’Unione internazionale delle telecomunicazioni sono definite nell’Accordo stipulato tra queste due organizzazioni. |
 |  | **Art. 50** Relazioni con le altre organizzazioni internazionali |
 | 206 | Al fine di dare un aiuto alla realizzazione di un completo coordinamento internazionale nel settore delle telecomunicazioni, l’Unione dovrebbe collaborare con le organizzazioni internazionali che hanno interessi ed attività connesse. |
 |  | **Art. 51** Relazioni con Stati non-membri |
 | 207 | Tutti gli Stati membri riservano, a sé stessi e alle gestioni riconosciute, la facoltà di stabilire le condizioni alle quali vengono ammessi gli scambi di telecomunicazioni con uno Stato che non è Membro dell’Unione. Se una telecomunicazione proveniente da tale Stato è accettata da uno Stato membro, essa dovrà essere trasmessa e, nella misura in cui utilizza i canali di telecomunicazione di uno Stato membro, le saranno applicate le disposizioni obbligatorie della presente Costituzione, della Convenzione e dei Regolamenti amministrativi come anche le tasse normali. |
 
-|  | Capitolo IX Disposizioni finali |
-|---|---|
+# Capitolo IX Disposizioni finali
+
 |  | **Art. 52** Ratifica, accettazione e approvazione |
+|---|---|
 | 208 | 1. La presente Costituzione e la Convenzione sono contestualmente ratificate, accettate o approvate da ogni Stato membro firmatario, secondo le sue regole costituzionali, mediante uno strumento unico. Tale strumento deve essere depositato il più presto possibile presso il Segretario generale. Il Segretario generale informa gli Stati membri riguardo al deposito di ogni strumento. |
 | 209 | 2. (1) Per un periodo di due anni a decorrere dalla data di entrata in vigore della presente Costituzione e della Convenzione, ogni Stato membro firmatario gode dei diritti conferiti agli Stati membri dell’Unione dai numeri 25–28 della presente Costituzione, anche se non ha depositato strumenti di ratifica, di accettazione o di approvazione ai sensi del numero 208 di cui sopra. |
 | 210 | (2) Allo scadere di un periodo di due anni a decorrere dalla data di entrata in vigore della presente Costituzione e della Convenzione, uno Stato membro firmatario che non ha depositato lo strumento di ratifica, di accettazione o di approvazione ai sensi del numero 208 di cui sopra non è più qualificato a votare in alcuna conferenza dell’Unione, sessione del Consiglio, o altra riunione dei Settori dell’Unione, né in qualunque consultazione per corrispondenza svolta in conformità con le disposizioni della presente Costituzione e della Convenzione, fino a quando tale strumento non sarà depositato. I diritti di questo Stato membro diversi dai diritti di voto, non sono pregiudicati. |
@@ -394,7 +407,7 @@ Preambolo
 | 229 | 6. Tutti gli emendamenti alla presente Costituzione adottati da una Conferenza di plenipotenziari entrano in vigore, ad una data stabilita dalla Conferenza, nella loro totalità e sotto forma di uno strumento unico di emendamento, tra gli Stati membri che avranno depositato prima di tale data il loro strumento di ratifica, di accettazione, di approvazione o di adesione alla presente Costituzione e allo strumento di emendamento. È esclusa la ratifica, l’accettazione, l’approvazione o l’adesione relativa a una sola parte di tale strumento di emendamento. |
 | 230 | 7. Il Segretario generale notifica a tutti gli Stati membri il deposito di ciascuno strumento di ratifica, di accettazione, di approvazione o di adesione. |
 | 231 | 8. Dopo l’entrata in vigore di ogni strumento di emendamento, si applicano alla Costituzione emendata la ratifica, l’accettazione, l’approvazione o l’adesione, secondo gli articoli 52 e 53 della presente Costituzione. |
-| 232 | 9. Dopo che tale strumento di emendamento è entrato in vigore, il Segretario generale lo registra presso il Segretariato dell’Organizzazione delle Nazioni Unite, secondo le disposizioni dell’articolo 102 della Carta delle Nazioni Unite<sup>[^5]</sup>. Il numero 241 della presente Costituzione si applica inoltre ad ogni strumento di emendamento. |
+| 232 | 9. Dopo che tale strumento di emendamento è entrato in vigore, il Segretario generale lo registra presso il Segretariato dell’Organizzazione delle Nazioni Unite, secondo le disposizioni dell’articolo 102 della Carta delle Nazioni Unite<sup>[^4]</sup>. Il numero 241 della presente Costituzione si applica inoltre ad ogni strumento di emendamento. |
 |  | **Art. 56** Soluzione delle controversie |
 | 233 | 1. Gli Stati membri possono risolvere le loro controversie su questioni relative all’interpretazione o all’applicazione della presente Costituzione, della Convenzione o dei Regolamenti amministrativi per via negoziale, diplomatica o secondo le procedure fissate dai trattati bilaterali o multilaterali conclusi tra di loro per la soluzione delle controversie internazionali, o con ogni altro metodo che potranno decidere di comune accordo. |
 | 234 | 2. Qualora nessuno di questi mezzi di soluzione delle controversie sia adottato, ogni Stato membro parte a una controversia può ricorrere all’arbitrato, in conformità con la procedura definita nella Convenzione. |
@@ -404,49 +417,48 @@ Preambolo
 | 237 | 2. Tale denuncia produce i suoi effetti allo scadere di un periodo di un anno a decorrere dalla data alla quale il Segretario generale ne ha ricevuto <br>notifica. |
 |  | **Art. 58** Entrata in vigore e questioni connesse |
 | 238 | 1. La presente Costituzione e la Convenzione, adottate dalla Conferenza di plenipotenziari addizionale (Ginevra, 1992) entreranno in vigore il 1° luglio 1994 tra gli Stati membri che avranno depositato prima di questa data lo strumento di ratifica, di accettazione, di approvazione o di adesione. |
-| 239 | 2. Alla data di entrata in vigore specificata al numero 238 di cui sopra, la presente Costituzione e la Convenzione abrogheranno e sostituiranno, tra le parti, la Convenzione internazionale delle telecomunicazioni di Nairobi (1982)<sup>[^6]</sup>. |
-| 240 | 3. In conformità con le disposizioni dell’articolo 102 della Carta delle Nazioni Unite<sup>[^7]</sup>, il Segretario generale dell’Unione registrerà la presente Costituzione e la Convenzione presso il Segretariato dell’Organizzazione delle Nazioni Unite. |
+| 239 | 2. Alla data di entrata in vigore specificata al numero 238 di cui sopra, la presente Costituzione e la Convenzione abrogheranno e sostituiranno, tra le parti, la Convenzione internazionale delle telecomunicazioni di Nairobi (1982)<sup>[^5]</sup>. |
+| 240 | 3. In conformità con le disposizioni dell’articolo 102 della Carta delle Nazioni Unite<sup>[^6]</sup>, il Segretario generale dell’Unione registrerà la presente Costituzione e la Convenzione presso il Segretariato dell’Organizzazione delle Nazioni Unite. |
 | 241 | 4. L’originale della presente Costituzione e della Convenzione redatto in lingua araba, cinese, francese, inglese, russa e spagnola rimarrà depositato negli archivi dell’Unione. Il Segretario generale invierà nelle lingue richieste una copia certificata conforme a ciascuno Stato membro firmatario. |
 | 242 | 5. In caso di divergenze tra i testi della presente Costituzione e della Convenzione nelle diverse lingue, fa fede il testo francese. |
 
 Annesso
 
-|  | Definizione di alcuni termini utilizzati nella presente Costituzione, nella Convenzione e nei Regolamenti amministrativi dell’Unione internazionale delle telecomunicazioni |
-|---|---|
+# Definizione di alcuni termini utilizzati nella presente Costituzione, nella Convenzione e nei Regolamenti amministrativi dell’Unione internazionale delle telecomunicazioni
 
-| 1001 | Ai fini dei summenzionati strumenti dell’Unione, i termini seguenti hanno il significato loro attribuito dalle definizioni che li accompagnano. |
-|---|---|
-| 1002 | *Stato membro:* Stato che è considerato Membro dell’Unione internazionale delle telecomunicazioni in applicazione delle disposizioni dell’articolo 2 della presente Costituzione. |
-| 1003 | *Membro di Settore:* Ente o organizzazione autorizzata, conformemente alle disposizioni dell’articolo 19 della Convenzione, a partecipare alle attività di un Settore. |
-| 1004 | *Amministrazione:* Ogni servizio o dipartimento governativo responsabile delle misure da adottare per adempiere agli obblighi della Costituzione dell’Unione internazionale delle telecomunicazioni, della Convenzione dell’Unione internazionale delle telecomunicazioni e dei Regolamenti amministrativi. |
-| 1005 | *Interferenza pregiudizievole:* Interferenza che ha effetti nocivi sul funzionamento di un servizio di radionavigazione o di altri servizi di sicurezza o che degrada gravemente, interrompe ripetutamente ovvero impedisce il funzionamento di un servizio di radiocomunicazione utilizzato in conformità con il Regolamento delle radiocomunicazioni. |
-| 1006 | *Corrispondenza pubblica:* Ogni telecomunicazione che gli uffici e le stazioni devono accettare, in ragione della loro disponibilità al pubblico, ai fini della trasmissione. |
-| 1007 | *Delegazione:* Insieme di delegati e, se del caso, di rappresentanti, consiglieri, addetti o interpreti inviati dallo stesso Stato membro. |
-|  | Ciascun Stato membro è libero di comporre la sua delegazione a seconda della sua convenienza. In particolare può includervi tra gli altri, in qualità di delegati, di consiglieri o di addetti, persone appartenenti ad ogni ente od organizzazione approvata, in conformità con le disposizioni pertinenti della Convenzione. |
-| 1008 | ... |
-| 1009 | *Delegato:* Persona inviata dal Governo di uno Stato membro ad una Conferenza di plenipotenziari, o persona che rappresenta il governo o l’amministrazione di uno Stato membro a un’altra Conferenza o a una riunione dell’Unione. |
-| 1010 | *Gestione:* Ogni privato, società, azienda o istituzione governativa che ha in esercizio un impianto di telecomunicazione destinato ad assicurare un servizio internazionale di telecomunicazione o suscettibile di causare interferenze pregiudizievoli a tale servizio. |
-| 1011 | *Gestione riconosciuta:* Ogni gestione che corrisponde alla definizione di cui sopra, che ha in esercizio un servizio di corrispondenza pubblica o di radiodiffusione e alla quale gli obblighi previsti all’articolo 6 della presente Costituzione sono imposti dallo Stato membro sul cui territorio è installata la sede sociale di tale gestione, ovvero dallo Stato membro che ha autorizzato tale gestione a installare e a utilizzare un servizio di telecomunicazione sul suo territorio. |
-| 1012 | *Radiocomunicazione:* Telecomunicazione attraverso onde radioelettriche. |
-| 1013 | *Servizio di radiodiffusione*: Servizio di radiocomunicazione le cui trasmissioni sono destinate ad essere ricevute direttamente dal pubblico. Questo servizio può comprendere trasmissioni audio, trasmissioni televisive o altri tipi di trasmissione. |
-| 1014 | *Servizio internazionale di telecomunicazione:* Prestazione di telecomunicazione tra uffici o stazioni di telecomunicazione di qualunque natura, situati in Paesi diversi o appartenenti a Paesi diversi. |
-| 1015 | *Telecomunicazione:* Ogni trasmissione, emissione o ricezione di segni, segnali, scritti, immagini, audio o informazioni di qualunque natura mediante cavo, radio- elettricità, ottica o altri sistemi elettromagnetici. |
-| 1016 | *Telegramma:* Scritto destinato ad essere trasmesso a mezzo telegrafia in vista della sua consegna al destinatario. Questa parola indica altresì il radiotelegramma, salvo diversa specificazione. |
-| 1017 | *Telecomunicazioni di Stato:* Telecomunicazioni provenienti da: |
-| [tab] | – il Capo di Stato; |
-| [tab] | – il Capo del Governo o i membri di un Governo; |
-| [tab] | – il Comandante in capo delle forze militari, terrestri, navali ed aeree; |
-| [tab] | – agenti diplomatici o consolari; |
-| [tab] | – il Segretario generale dell’Organizzazione delle Nazioni Unite; i <br>Capi degli organi principali delle Nazioni Unite; |
-| [tab] | – la Corte internazionale di Giustizia,[tab]ovvero risposte alle telecomunicazioni di Stato sopra menzionate. |
-| 1018 | *Telegrammi privati:* Telegrammi diversi dai telegrammi di Stato o di servizio. |
-| 1019 | *Telegrafia:* Mezzo di telecomunicazione in cui le informazioni trasmesse sono destinate ad essere registrate all’arrivo sotto forma di un documento grafico; tali informazioni possono in alcuni casi essere presentate sotto un’altra forma o registrate in vista di una successiva utilizzazione. |
-|  | *Nota:* Per documento grafico s’intende un supporto informativo sul quale è registrato in maniera permanente un testo scritto o stampato o un’immagine fissa e che può essere classificato e consultato. |
-| 1020 | *Telefonia:* Mezzo di telecomunicazione essenzialmente destinato allo scambio di informazioni sotto forma di parole. |
+- 1001 Ai fini dei summenzionati strumenti dell’Unione, i termini seguenti hanno il significato loro attribuito dalle definizioni che li accompagnano.
+- 1002 *Stato membro:* Stato che è considerato Membro dell’Unione internazionale delle telecomunicazioni in applicazione delle disposizioni dell’articolo 2 della presente Costituzione.
+- 1003 *Membro di Settore:* Ente o organizzazione autorizzata, conformemente alle disposizioni dell’articolo 19 della Convenzione, a partecipare alle attività di un Settore.
+- 1004 *Amministrazione:* Ogni servizio o dipartimento governativo responsabile delle misure da adottare per adempiere agli obblighi della Costituzione dell’Unione internazionale delle telecomunicazioni, della Convenzione dell’Unione internazionale delle telecomunicazioni e dei Regolamenti amministrativi.
+- 1005 *Interferenza pregiudizievole:* Interferenza che ha effetti nocivi sul funzionamento di un servizio di radionavigazione o di altri servizi di sicurezza o che degrada gravemente, interrompe ripetutamente ovvero impedisce il funzionamento di un servizio di radiocomunicazione utilizzato in conformità con il Regolamento delle radiocomunicazioni.
+- 1006 *Corrispondenza pubblica:* Ogni telecomunicazione che gli uffici e le stazioni devono accettare, in ragione della loro disponibilità al pubblico, ai fini della trasmissione.
+- 1007 *Delegazione:* Insieme di delegati e, se del caso, di rappresentanti, consiglieri, addetti o interpreti inviati dallo stesso Stato membro.
+- Ciascun Stato membro è libero di comporre la sua delegazione a seconda della sua convenienza. In particolare può includervi tra gli altri, in qualità di delegati, di consiglieri o di addetti, persone appartenenti ad ogni ente od organizzazione approvata, in conformità con le disposizioni pertinenti della Convenzione.
+- 1008 ...
+- 1009 *Delegato:* Persona inviata dal Governo di uno Stato membro ad una Conferenza di plenipotenziari, o persona che rappresenta il governo o l’amministrazione di uno Stato membro a un’altra Conferenza o a una riunione dell’Unione.
+- 1010 *Gestione:* Ogni privato, società, azienda o istituzione governativa che ha in esercizio un impianto di telecomunicazione destinato ad assicurare un servizio internazionale di telecomunicazione o suscettibile di causare interferenze pregiudizievoli a tale servizio.
+- 1011 *Gestione riconosciuta:* Ogni gestione che corrisponde alla definizione di cui sopra, che ha in esercizio un servizio di corrispondenza pubblica o di radiodiffusione e alla quale gli obblighi previsti all’articolo 6 della presente Costituzione sono imposti dallo Stato membro sul cui territorio è installata la sede sociale di tale gestione, ovvero dallo Stato membro che ha autorizzato tale gestione a installare e a utilizzare un servizio di telecomunicazione sul suo territorio.
+- 1012 *Radiocomunicazione:* Telecomunicazione attraverso onde radioelettriche.
+- 1013 *Servizio di radiodiffusione*: Servizio di radiocomunicazione le cui trasmissioni sono destinate ad essere ricevute direttamente dal pubblico. Questo servizio può comprendere trasmissioni audio, trasmissioni televisive o altri tipi di trasmissione.
+- 1014 *Servizio internazionale di telecomunicazione:* Prestazione di telecomunicazione tra uffici o stazioni di telecomunicazione di qualunque natura, situati in Paesi diversi o appartenenti a Paesi diversi.
+- 1015 *Telecomunicazione:* Ogni trasmissione, emissione o ricezione di segni, segnali, scritti, immagini, audio o informazioni di qualunque natura mediante cavo, radio- elettricità, ottica o altri sistemi elettromagnetici.
+- 1016 *Telegramma:* Scritto destinato ad essere trasmesso a mezzo telegrafia in vista della sua consegna al destinatario. Questa parola indica altresì il radiotelegramma, salvo diversa specificazione.
+- 1017 *Telecomunicazioni di Stato:* Telecomunicazioni provenienti da:
+- – il Capo di Stato;
+- – il Capo del Governo o i membri di un Governo;
+- – il Comandante in capo delle forze militari, terrestri, navali ed aeree;
+- – agenti diplomatici o consolari;
+- – il Segretario generale dell’Organizzazione delle Nazioni Unite; i <br> Capi degli organi principali delle Nazioni Unite;
+- – la Corte internazionale di Giustizia,
+- ovvero risposte alle telecomunicazioni di Stato sopra menzionate.
+- 1018 *Telegrammi privati:* Telegrammi diversi dai telegrammi di Stato o di servizio.
+- 1019 *Telegrafia:* Mezzo di telecomunicazione in cui le informazioni trasmesse sono destinate ad essere registrate all’arrivo sotto forma di un documento grafico; tali informazioni possono in alcuni casi essere presentate sotto un’altra forma o registrate in vista di una successiva utilizzazione.
+- *Nota:* Per documento grafico s’intende un supporto informativo sul quale è registrato in maniera permanente un testo scritto o stampato o un’immagine fissa e che può essere classificato e consultato.
+- 1020 *Telefonia:* Mezzo di telecomunicazione essenzialmente destinato allo scambio di informazioni sotto forma di parole.
 
-Campo d’applicazione il 9 marzo 2016
+Campo d’applicazione il 20 luglio 2023
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 5 novembre | 2006 | 5 novembre | 2006 |
 | Albania | 24 giugno | 2005 | 24 giugno | 2005 |
@@ -506,13 +518,14 @@ Campo d’applicazione il 9 marzo 2016
 | Paesi Bassi<sup>*</sup> | 21 novembre | 2008 | 21 novembre | 2008 |
 | Aruba | 21 novembre | 2008 | 21 novembre | 2008 |
 | Curaçao* | 21 novembre | 2008 | 21 novembre | 2008 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba)* | 21 novembre | 2008 | 21 novembre | 2008 |
+| Parte caraibica (Bonaire,<br> Sant’Eustachio e Saba)* | 21 novembre | 2008 | 21 novembre | 2008 |
 | Sint Maarten* | 21 novembre | 2008 | 21 novembre | 2008 |
 | Pakistan | 10 gennaio | 2007 | 10 gennaio | 2007 |
 | Panama | 27 agosto | 2004 | 27 agosto | 2004 |
 | Paraguay | 9 gennaio | 2009 | 9 gennaio | 2009 |
 | Perù | 18 ottobre | 2006 | 18 ottobre | 2006 |
 | Qatar | 22 dicembre | 2004 | 22 dicembre | 2004 |
+| Regno Unito | 2 agosto | 2017 | 2 agosto | 2017 |
 | Romania* | 17 luglio | 2008 | 17 luglio | 2008 |
 | Ruanda | 5 ottobre | 2006 | 5 ottobre | 2006 |
 | Saint Kitts e Nevis | 15 marzo | 2006 A | 15 marzo | 2006 |
@@ -539,12 +552,11 @@ Campo d’applicazione il 9 marzo 2016
 | Uzbekistan | 19 gennaio | 2007 A | 19 gennaio | 2007 |
 | Vaticano, Città del | 22 luglio | 2009 | 22 luglio | 2009 |
 | Vietnam | 12 novembre | 2003 | 12 novembre | 2003 |
-| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni fatte al termine della Conferenza addizionale dei plenipotenziari dell’Unione internazionale delle telecomunicazioni sono parte integrante degli Atti finali della Conferenza. Esse non sono pubblicate nella RU. Il testo, in francese, tedesco o inglese, può essere ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni fatte al termine della Conferenza addizionale dei plenipotenziari dell’Unione internazionale delle telecomunicazioni sono parte integrante degli Atti finali della Conferenza. Esse non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’UIT: www.itu.int > Portail Histoire de l’UIT > Explore the digital collections > Constitution and Convention, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
-[^1]: Dal testo originale francese.
-[^2]: Vedi comunque la Costituzione (RS 0.784.01) e la versione consolidata dell’atto modificatore del 24 nov. 2006/22 ott. 2019 (RS 0.784.012) e i relativi campi d’applicazione.
-[^3]: Nota del Segretario generale: conformemente alla Risoluzione 70 (Rev. Marrakech, 2002) della Conferenza di plenipotenziari relativa all’integrazione del principio di parità tra donne e uomini all’UIT, si considera che gli strumenti fondamentali dell’Unione (Costituzione e Convenzione) siano redatti in un linguaggio neutro.
-[^4]: RS 0.784.02
-[^5]: RS 0.120
-[^6]: RS 0.784.16
-[^7]: RS 0.120
+[^1]: Vedi comunque la Costituzione (RS 0.784.01) e la versione consolidata dell’atto modificatore del 24 nov. 2006/22 ott. 2019 (RS 0.784.012) e i relativi campi d’applicazione.
+[^2]: Nota del Segretario generale: conformemente alla Risoluzione 70 (Rev. Marrakech, 2002) della Conferenza di plenipotenziari relativa all’integrazione del principio di parità tra donne e uomini all’UIT, si considera che gli strumenti fondamentali dell’Unione (Costituzione e Convenzione) siano redatti in un linguaggio neutro.
+[^3]: RS 0.784.02
+[^4]: RS 0.120
+[^5]: RS 0.784.16
+[^6]: RS 0.120
