@@ -4,8 +4,8 @@ sr: "0.748.127.193.251"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/431"
 title: "Abkommen vom 7. Dezember 2017 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Arabischen Emiraten über den Luftlinienverkehr zwischen ihren Gebieten und darüber hinaus (mit Anhang)"
 lang: "de"
-version: "2017-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/431/20171207/de/xml/fedlex-data-admin-ch-eli-cc-2018-431-20171207-de-xml-2.xml"
+version: "2023-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/431/20230720/de/xml/fedlex-data-admin-ch-eli-cc-2018-431-20230720-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -21,11 +21,13 @@ Abgeschlossen am 7. Dezember 2017
 
 Provisorisch angewendet ab 7. Dezember 2017
 
-(Stand am 7. Dezember 2017)
+In Kraft getreten am 20. Juli 2023[^1]
+
+(Stand am 20. Juli 2023)
 
 Die Schweizerische Eidgenossenschaft <br>und <br>die Vereinigten Arabischen Emirate <br>(nachstehend die «Vertragsparteien»):
 
-als Vertragsparteien des am 7. Dezember 1944[^1] in Chicago zur Unterzeichnung aufgelegten Übereinkommens über die internationale Zivilluftfahrt,
+als Vertragsparteien des am 7. Dezember 1944[^2] in Chicago zur Unterzeichnung aufgelegten Übereinkommens über die internationale Zivilluftfahrt,
 
 vom Wunsche geleitet, zusätzlich zum besagten Übereinkommen ein Abkommen abzuschliessen, um regelmässige Luftverkehrslinien zwischen ihren entsprechenden Gebieten und darüber hinaus zu errichten,
 
@@ -149,7 +151,7 @@ Das in den Buchstaben a, b und c erwähnte Material kann unter Zollaufsicht oder
 
 ###### Art. 10 Sicherheit der Luftfahrt
 
-<sup>1.</sup> In Übereinstimmung mit ihren Rechten und Pflichten nach internationalem Recht bekräftigen die Vertragsparteien, dass ihre gegenseitige Verpflichtung, die Sicherheit der Zivilluftfahrt gegen widerrechtliche Eingriffe zu schützen, Bestandteil dieses Abkommens bildet. Ohne die Gesamtheit ihrer Rechte und Pflichten nach internationalem Recht zu beschränken, handeln die Vertragsparteien insbesondere in Übereinstimmung mit den Bestimmungen des Abkommens über strafbare und bestimmte andere an Bord von Luftfahrzeugen begangene Handlungen, unterzeichnet am 14. September 1963[^2] in Tokio, des Übereinkommens zur Bekämpfung der widerrechtlichen Inbesitznahme von Luftfahrzeugen, unterzeichnet am 16. Dezember 1970[^3] in Den Haag, des Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Zivilluftfahrt, unterzeichnet am 23. September 1971[^4] in Montreal, des Zusatzprotokolls zur Bekämpfung gewalttätiger Handlungen auf Flughäfen, die der internationalen Zivilluftfahrt dienen, unterzeichnet am 24. Februar 1988[^5] in Montreal sowie aller weiteren Übereinkommen und Protokolle über die Sicherheit der Zivilluftfahrt, welchen die beiden Vertragsparteien beitreten.
+<sup>1.</sup> In Übereinstimmung mit ihren Rechten und Pflichten nach internationalem Recht bekräftigen die Vertragsparteien, dass ihre gegenseitige Verpflichtung, die Sicherheit der Zivilluftfahrt gegen widerrechtliche Eingriffe zu schützen, Bestandteil dieses Abkommens bildet. Ohne die Gesamtheit ihrer Rechte und Pflichten nach internationalem Recht zu beschränken, handeln die Vertragsparteien insbesondere in Übereinstimmung mit den Bestimmungen des Abkommens über strafbare und bestimmte andere an Bord von Luftfahrzeugen begangene Handlungen, unterzeichnet am 14. September 1963[^3] in Tokio, des Übereinkommens zur Bekämpfung der widerrechtlichen Inbesitznahme von Luftfahrzeugen, unterzeichnet am 16. Dezember 1970[^4] in Den Haag, des Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Zivilluftfahrt, unterzeichnet am 23. September 1971[^5] in Montreal, des Zusatzprotokolls zur Bekämpfung gewalttätiger Handlungen auf Flughäfen, die der internationalen Zivilluftfahrt dienen, unterzeichnet am 24. Februar 1988[^6] in Montreal sowie aller weiteren Übereinkommen und Protokolle über die Sicherheit der Zivilluftfahrt, welchen die beiden Vertragsparteien beitreten.
 
 <sup>2.</sup> Die Vertragsparteien gewähren sich gegenseitig auf Ersuchen hin jede erforderliche Unterstützung, um Handlungen zur widerrechtlichen Inbesitznahme von Luftfahrzeugen und andere widerrechtliche Handlungen gegen die Sicherheit solcher Luftfahrzeuge, ihrer Fluggäste und Besatzungen, gegen Flughäfen und Einrichtungen der Flugsicherung sowie jede andere Bedrohung der Sicherheit der Zivilluftfahrt zu verhindern.
 
@@ -235,9 +237,9 @@ Jede Vertragspartei kann der anderen Vertragspartei jederzeit schriftlich ihren 
 
 ###### Art. 21 Datum des Inkrafttretens des Abkommens
 
-Dieses Abkommen wird vom Zeitpunkt seiner Unterzeichnung an vorläufig angewandt und suspendiert die Anwendung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Arabischen Emiraten vom 13. März 1989[^6] über die Errichtung regelmässiger Luftverkehrslinien zwischen ihren Gebieten und darüber hinaus. Es tritt in Kraft, sobald sich die Vertragsparteien einander die Erfüllung ihrer verfassungsrechtlichen Vorschriften über den Abschluss und das Inkrafttreten von Staatsverträgen angezeigt haben.
+Dieses Abkommen wird vom Zeitpunkt seiner Unterzeichnung an vorläufig angewandt und suspendiert die Anwendung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Arabischen Emiraten vom 13. März 1989[^7] über die Errichtung regelmässiger Luftverkehrslinien zwischen ihren Gebieten und darüber hinaus. Es tritt in Kraft, sobald sich die Vertragsparteien einander die Erfüllung ihrer verfassungsrechtlichen Vorschriften über den Abschluss und das Inkrafttreten von Staatsverträgen angezeigt haben.
 
-Mit dem Inkrafttreten dieses Abkommens wird das Abkommen zwischen den beiden Vertragsparteien vom 13. März 1989[^7] über die Errichtung regelmässiger Luftverkehrslinien zwischen ihren Gebieten und darüber hinaus aufgehoben.
+Mit dem Inkrafttreten dieses Abkommens wird das Abkommen zwischen den beiden Vertragsparteien vom 13. März 1989[^8] über die Errichtung regelmässiger Luftverkehrslinien zwischen ihren Gebieten und darüber hinaus aufgehoben.
 
 *Zu Urkund dessen* haben die durch ihre Regierungen entsprechend bevollmächtigten Unterzeichnenden dieses Abkommen unterzeichnet.
 
@@ -265,6 +267,7 @@ Anmerkungen:
 - 3. Die bezeichneten Luftverkehrsunternehmen können jede der vereinbarten Linien auf dem Gebiet der anderen Vertragspartei enden lassen.
 - 4. Die bezeichneten Luftverkehrsunternehmen können nicht erwähnte Punkte unter der Bedingung bedienen, dass zwischen diesen Punkten und dem Gebiet der anderen Vertragspartei keine Verkehrsrechte ausgeübt werden.
 - 5. Punkte im Gebiet jeder Vertragspartei können in jeder Reihenfolge bedient werden, vorausgesetzt, dass zwischen diesen Punkten keine Verkehrsrechte ausgeübt werden.
+- [tab]
 
 ## Linienplan II
 
@@ -282,10 +285,11 @@ Anmerkungen:
 - 4. Die bezeichneten Luftverkehrsunternehmen können nicht erwähnte Punkte unter der Bedingung bedienen, dass zwischen diesen Punkten und dem Gebiet der anderen Vertragspartei keine Verkehrsrechte ausgeübt werden.
 - 5. Punkte im Gebiet jeder Vertragspartei können in jeder Reihenfolge bedient werden, vorausgesetzt, dass zwischen diesen Punkten keine Verkehrsrechte ausgeübt werden.
 
-[^1]: SR 0.748.0
-[^2]: SR 0.748.710.1
-[^3]: SR 0.748.710.2
-[^4]: SR 0.748.710.3
-[^5]: SR 0.748.710.31
-[^6]: SR 0.748.127.193.25
-[^7]: AS 1993 1526
+[^1]: AS 2023 469
+[^2]: SR 0.748.0
+[^3]: SR 0.748.710.1
+[^4]: SR 0.748.710.2
+[^5]: SR 0.748.710.3
+[^6]: SR 0.748.710.31
+[^7]: SR 0.748.127.193.25
+[^8]: AS 1993 1526
