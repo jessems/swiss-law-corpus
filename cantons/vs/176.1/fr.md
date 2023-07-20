@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "176.1"
 title: "Gesetz über die Einwohnerkontrolle"
 lang: "fr"
-version: "2009-03-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/176.1/versions/728/show_as_json"
+version: "2023-07-21"
+source: "https://lex.vs.ch/api/fr/texts_of_law/176.1/versions/3227/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19412"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi<br>sur le contrôle de l'habitant
 
-du 14.11.2008 (état 01.03.2009)
+du 14.11.2008 (état 21.07.2023)
 
 Le Grand Conseil du canton du Valais
 
@@ -81,9 +81,11 @@ ordonne:
 
 <sup>1</sup> La personne qui s'établit dans une commune doit s'annoncer au contrôle de l'habitant dans les 14 jours. Elle est en outre tenue de déposer son acte d'origine ou un document d'état civil analogue contre délivrance d'un accusé de réception. Les ressortissants étrangers produisent une pièce d'identité ainsi que, le cas échéant, leur permis de séjour ou d'établissement.
 
+<sup>1<sup>bis</sup></sup> Si la personne effectue son annonce par voie électronique, la commune de départ se charge de l'envoi postal de l'acte d'origine ou du document analogue à la commune d'arrivée. \*
+
 <sup>2</sup> La personne qui séjourne plus de trois mois consécutifs ou plus de trois mois par an dans une commune du canton, sans toutefois avoir l'intention de s'y établir doit s'annoncer au contrôle de l'habitant dans un délai de 14 jours. Elle présentera une pièce officielle attestant le maintien de son domicile dans une autre commune. Après un délai d'une année ou au plus tard à l'échéance dudit document, elle devra produire une nouvelle attestation de sa commune de domicile.
 
-<sup>3</sup> La personne établie ou en séjour qui quitte la commune doit annoncer son départ et indiquer sa destination.
+<sup>3</sup> La personne établie ou en séjour qui quitte la commune doit annoncer son départ personnellement ou par voie électronique et indiquer sa destination. \*
 
 <sup>4</sup> Toute personne, établie ou en séjour, qui change d'adresse à l'intérieur de la commune, doit le communiquer au contrôle de l'habitant dans les 14 jours.
 
@@ -91,13 +93,15 @@ ordonne:
 
 ###### Art. 8 Modalités d'annonce
 
-<sup>1</sup> L'annonce est faite au contrôle de l'habitant. Les personnes majeures sont tenues de se présenter personnellement à moins d'en avoir été dispensées pour de justes motifs.
+<sup>1</sup> L'annonce est faite au contrôle de l'habitant personnellement ou par voie électronique. Les personnes majeures sont tenues de se présenter personnellement à moins d'en avoir été dispensées pour de justes motifs ou de s'être annoncées par voie électronique. \*
 
 <sup>2</sup> La déclaration du conjoint, du partenaire enregistré et du titulaire de l'autorité parentale vaut pour l'autre conjoint ou partenaire enregistré et pour les enfants mineurs aussi longtemps que ces personnes font ménage commun avec lui.
 
 <sup>3</sup> La déclaration d'arrivée concernant les personnes sous tutelle incombe à leur représentant légal.
 
 <sup>4</sup> La direction des ménages collectifs veille à ce que les personnes vivant dans son établissement soient annoncées au contrôle de l'habitant; si nécessaire, elle annonce l'arrivée en lieu et place des intéressés.
+
+<sup>5</sup> Le Conseil d’Etat édicte un règlement concernant notamment les spécifications techniques, les modalités d’organisation et le format applicable à l’échange des données en matière d’annonces par voie électronique afin d’en garantir leur sécurité. \*
 
 ###### Art. 9 Obligation de renseigner
 
@@ -171,9 +175,17 @@ RCV BO/Abl. 49/2008
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 14.11.2008 | 01.03.2009 | Acte législatif | première version | BO/Abl. 49/2008 |
+| 15.06.2023 | 21.07.2023 | Art. 7 al. 1<sup>bis</sup> | introduit | RO/AGS 2023-084 |
+| 15.06.2023 | 21.07.2023 | Art. 7 al. 3 | modifié | RO/AGS 2023-084 |
+| 15.06.2023 | 21.07.2023 | Art. 8 al. 1 | modifié | RO/AGS 2023-084 |
+| 15.06.2023 | 21.07.2023 | Art. 8 al. 5 | introduit | RO/AGS 2023-084 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 14.11.2008 | 01.03.2009 | première version | BO/Abl. 49/2008 |
+| Art. 7 al. 1<sup>bis</sup> | 15.06.2023 | 21.07.2023 | introduit | RO/AGS 2023-084 |
+| Art. 7 al. 3 | 15.06.2023 | 21.07.2023 | modifié | RO/AGS 2023-084 |
+| Art. 8 al. 1 | 15.06.2023 | 21.07.2023 | modifié | RO/AGS 2023-084 |
+| Art. 8 al. 5 | 15.06.2023 | 21.07.2023 | introduit | RO/AGS 2023-084 |

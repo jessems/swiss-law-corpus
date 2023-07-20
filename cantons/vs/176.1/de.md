@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "176.1"
 title: "Gesetz über die Einwohnerkontrolle"
 lang: "de"
-version: "2009-03-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/176.1/versions/728/show_as_json"
+version: "2023-07-21"
+source: "https://lex.vs.ch/api/fr/texts_of_law/176.1/versions/3227/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19412"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Einwohnerkontrolle
 
-vom 14.11.2008 (Stand 01.03.2009)
+vom 14.11.2008 (Stand 21.07.2023)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -81,9 +81,11 @@ verordnet:
 
 <sup>1</sup> Eine Person, die sich in einer Gemeinde niederlässt, hat sich innert 14 Tagen bei der Einwohnerkontrolle anzumelden. Sie hat ausserdem ihren Heimatschein oder ein ähnliches Zivilstandsdokument gegen einen Empfangsschein zu hinterlegen. Ausländische Staatsangehörige weisen ein Identitätspapier und gegebenenfalls ihre Aufenthalts- oder Niederlassungsbewilligung vor.
 
+<sup>1<sup>bis</sup></sup> Wenn die Person die Anmeldung elektronisch vornimmt, sorgt die Wegzugsgemeinde für die postalische Übermittlung des Heimatscheins oder des analogen Dokuments an die Zuzugsgemeinde. \*
+
 <sup>2</sup> Hält sich eine Person mehr als drei Monate hintereinander oder verteilt auf ein Jahr in einer Gemeinde des Kantons auf, ohne jedoch die Absicht zu haben, sich dort niederzulassen, muss sie sich innert 14 Tagen bei der Einwohnerkontrolle anmelden. Sie hat einen offiziellen Ausweis vorzulegen, mit dem sie bezeugt, dass sie ihren Wohnsitz in einer anderen Gemeinde beibehält. Nach einem Jahr oder spätestens, wenn dieser Ausweis abläuft, muss sie eine neue Bestätigung der Wohnsitzgemeinde vorweisen.
 
-<sup>3</sup> Die Person, die in einer Gemeinde niedergelassen ist oder sich dort aufhält, muss beim Verlassen dieser Gemeinde ihren Wegzug und ihren Zielort melden.
+<sup>3</sup> Die Person, die in einer Gemeinde niedergelassen ist oder sich dort aufhält, muss beim Verlassen dieser Gemeinde ihren Wegzug und ihren Zielort persönlich oder auf elektronischem Weg melden. \*
 
 <sup>4</sup> Jede Person, die in einer Gemeinde niedergelassen ist oder sich dort aufhält und innerhalb der Gemeinde die Adresse wechselt, muss diesen Wechsel innert 14 Tagen der Einwohnerkontrolle melden.
 
@@ -91,13 +93,15 @@ verordnet:
 
 ###### Art. 8 Modalitäten der Anmeldung
 
-<sup>1</sup> Die Anmeldung erfolgt bei der Einwohnerkontrolle. Die volljährigen Personen müssen persönlich erscheinen, ausser sie seien wegen stichhaltigen Gründen dispensiert.
+<sup>1</sup> Die Anmeldung erfolgt persönlich oder auf elektronischem Weg bei der Einwohnerkontrolle. Volljährige Personen müssen persönlich erscheinen, ausser sie seien aus stichhaltigen Gründen dispensiert oder sie hätten sich elektronisch angemeldet. \*
 
 <sup>2</sup> Die Anmeldung der Ehegattin, des Ehegatten, der registrierten Partnerin, des registrierten Partners und des Inhabers der elterlichen Gewalt gilt für die Ehegattin, den Ehegatten, die registrierte Partnerin, den registrierten Partner und für die minderjährigen Kinder, solange diese Personen in einem gemeinsamen Haushalt leben.
 
 <sup>3</sup> Für die Anmeldung von bevormundeten Personen ist ihr gesetzlicher Vertreter zuständig.
 
 <sup>4</sup> Die Direktion von Gemeinschaftshaushalten achtet darauf, dass die Personen, die in ihrer Anstalt leben, bei der Einwohnerkontrolle gemeldet sind; wenn nötig meldet sie den Zuzug an Stelle der betreffenden Personen.
+
+<sup>5</sup> Der Staatsrat erlässt ein Reglement, das insbesondere die technischen Spezifikationen, die Organisationsmodalitäten und das anwendbare Format für den Austausch von Daten im Bereich der Anzeigen auf elektronischem Weg betrifft, um deren Sicherheit zu gewährleisten. \*
 
 ###### Art. 9 Auskunftspflicht
 
@@ -171,9 +175,17 @@ CSW BO/Abl. 49/2008
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 14.11.2008 | 01.03.2009 | Erlass | Erstfassung | BO/Abl. 49/2008 |
+| 15.06.2023 | 21.07.2023 | Art. 7 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2023-084 |
+| 15.06.2023 | 21.07.2023 | Art. 7 Abs. 3 | geändert | RO/AGS 2023-084 |
+| 15.06.2023 | 21.07.2023 | Art. 8 Abs. 1 | geändert | RO/AGS 2023-084 |
+| 15.06.2023 | 21.07.2023 | Art. 8 Abs. 5 | eingefügt | RO/AGS 2023-084 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 14.11.2008 | 01.03.2009 | Erstfassung | BO/Abl. 49/2008 |
+| Art. 7 Abs. 1<sup>bis</sup> | 15.06.2023 | 21.07.2023 | eingefügt | RO/AGS 2023-084 |
+| Art. 7 Abs. 3 | 15.06.2023 | 21.07.2023 | geändert | RO/AGS 2023-084 |
+| Art. 8 Abs. 1 | 15.06.2023 | 21.07.2023 | geändert | RO/AGS 2023-084 |
+| Art. 8 Abs. 5 | 15.06.2023 | 21.07.2023 | eingefügt | RO/AGS 2023-084 |
