@@ -3,377 +3,189 @@ jurisdiction: "VS"
 number: "176.1"
 title: "Gesetz über die Einwohnerkontrolle"
 lang: "fr"
-version: "2009-03-01"
-source: "https://www.lexfind.ch/tolv/99210/fr"
+version: "2023-07-21"
+source: "https://lex.vs.ch/api/fr/texts_of_law/176.1/versions/3227/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19412"
-format: "pdf"
+format: "lexwork"
 ---
 
 176.1
 
-Loi
-sur le contrôle de l'habitant
-du 14.11.2008 (état 01.03.2009)
+Loi<br>sur le contrôle de l'habitant
+
+du 14.11.2008 (état 21.07.2023)
 
 Le Grand Conseil du canton du Valais
+
 vu les articles 31 et 42 de la Constitution cantonale;
+
 sur la proposition du Conseil d'Etat,
+
 ordonne:
 
-1 Dispositions générales
-Art. 1
+# 1 Dispositions générales
 
-But
+###### Art. 1 But
 
-La présente loi a pour but de fixer les règles relatives au contrôle de l'habitant.
-1
+<sup>1</sup> La présente loi a pour but de fixer les règles relatives au contrôle de l'habitant.
 
-Elle établit les règles nécessaires à la tenue des registres communaux du
-contrôle de l'habitant.
-2
+<sup>2</sup> Elle établit les règles nécessaires à la tenue des registres communaux du contrôle de l'habitant.
 
-Art. 2
+###### Art. 2 Champ d'application
 
-Champ d'application
+<sup>1</sup> La présente loi s'applique aux ressortissants suisses et étrangers, établis ou en séjour dans une commune du canton.
 
-La présente loi s'applique aux ressortissants suisses et étrangers, établis
-ou en séjour dans une commune du canton.
-1
+<sup>2</sup> Les dispositions spéciales relatives au séjour et à l'établissement des étrangers demeurent réservées.
 
-Les dispositions spéciales relatives au séjour et à l'établissement des
-étrangers demeurent réservées.
-2
+<sup>3</sup> Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
 
-Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
-3
+###### Art. 3 Etablissement
 
-Art. 3
+<sup>1</sup> Toute personne doit avoir un domicile conformément aux dispositions du Code civil suisse.
 
-Etablissement
+<sup>2</sup> Une personne ne peut avoir qu'un domicile, par conséquent qu'une commune d'établissement.
 
-Toute personne doit avoir un domicile conformément aux dispositions du
-Code civil suisse.
-1
+<sup>3</sup> Une personne est réputée avoir son domicile et donc être établie dans la commune où elle a déposé les documents requis.
 
-Une personne ne peut avoir qu'un domicile, par conséquent qu'une commune d'établissement.
-2
+###### Art. 4 Séjour
 
-* Tableaux des modifications à la fin du document
+<sup>1</sup> Est en séjour dans une commune, la personne qui y réside dans un but particulier, sans intention d'y vivre durablement, mais pour une durée d'au moins trois mois consécutifs ou répartis sur une même année, notamment en vue d'y fréquenter les écoles ou d'y être placé dans un établissement d'éducation, un hospice, un hôpital ou une maison de détention.
 
-1
+# 2 Attributions
 
-176.1
-Une personne est réputée avoir son domicile et donc être établie dans la
-commune où elle a déposé les documents requis.
-3
+###### Art. 5 Bureau communal du contrôle de l'habitant
 
-Art. 4
+<sup>1</sup> Les communes sont tenues d'exercer un contrôle à l'égard des personnes qui s'établissent ou séjournent sur leur territoire. A cet effet, le conseil municipal désigne un office responsable du contrôle de l'habitant.
 
-Séjour
+<sup>2</sup> Le Bureau communal du contrôle de l'habitant est affecté à cette tâche et a notamment les attributions suivantes:
 
-Est en séjour dans une commune, la personne qui y réside dans un but
-particulier, sans intention d'y vivre durablement, mais pour une durée d'au
-moins trois mois consécutifs ou répartis sur une même année, notamment
-en vue d'y fréquenter les écoles ou d'y être placé dans un établissement
-d'éducation, un hospice, un hôpital ou une maison de détention.
-1
+- a) tenir le registre des personnes établies et séjournant sur le territoire communal;
+- b) recevoir et enregistrer les déclarations d'arrivée et de départ, les changements d'adresse, d'état civil et de situation;
+- c) conserver les documents de légitimation requis et les restituer à leurs titulaires lors du départ;
+- d) veiller à ce que toutes les personnes concernées remplissent les obligations que leur impose la présente loi et procéder aux contrôles nécessaires. Le concours de la force publique peut être requis en cas de besoin.
 
-2 Attributions
-Art. 5
+###### Art. 6 Autorité de surveillance
 
-Bureau communal du contrôle de l'habitant
+<sup>1</sup> Le département compétent exerce la surveillance en matière de contrôle de l'habitant par l'intermédiaire du Service de la population et des migrations.
 
-Les communes sont tenues d'exercer un contrôle à l'égard des personnes
-qui s'établissent ou séjournent sur leur territoire. A cet effet, le conseil municipal désigne un office responsable du contrôle de l'habitant.
-1
+<sup>2</sup> L'autorité de surveillance a notamment les attributions suivantes:
 
-Le Bureau communal du contrôle de l'habitant est affecté à cette tâche et
-a notamment les attributions suivantes:
-2
+- a) exercer la surveillance des préposés et veiller à assurer leur formation;
+- b) émettre les directives et les instructions nécessaires.
 
-a)
-b)
-c)
-d)
+<sup>3</sup> En cas de difficulté concernant la détermination du domicile, l'autorité de surveillance décide en se référant aux dispositions du Code civil suisse et à la jurisprudence.
 
-tenir le registre des personnes établies et séjournant sur le territoire
-communal;
-recevoir et enregistrer les déclarations d'arrivée et de départ, les
-changements d'adresse, d'état civil et de situation;
-conserver les documents de légitimation requis et les restituer à leurs
-titulaires lors du départ;
-veiller à ce que toutes les personnes concernées remplissent les obligations que leur impose la présente loi et procéder aux contrôles nécessaires. Le concours de la force publique peut être requis en cas
-de besoin.
+# 3 Déclarations
 
-Art. 6
+###### Art. 7 Obligation d'annonce
 
-Autorité de surveillance
+<sup>1</sup> La personne qui s'établit dans une commune doit s'annoncer au contrôle de l'habitant dans les 14 jours. Elle est en outre tenue de déposer son acte d'origine ou un document d'état civil analogue contre délivrance d'un accusé de réception. Les ressortissants étrangers produisent une pièce d'identité ainsi que, le cas échéant, leur permis de séjour ou d'établissement.
 
-Le département compétent exerce la surveillance en matière de contrôle
-de l'habitant par l'intermédiaire du Service de la population et des migrations.
-1
+<sup>1<sup>bis</sup></sup> Si la personne effectue son annonce par voie électronique, la commune de départ se charge de l'envoi postal de l'acte d'origine ou du document analogue à la commune d'arrivée. \*
 
-2
+<sup>2</sup> La personne qui séjourne plus de trois mois consécutifs ou plus de trois mois par an dans une commune du canton, sans toutefois avoir l'intention de s'y établir doit s'annoncer au contrôle de l'habitant dans un délai de 14 jours. Elle présentera une pièce officielle attestant le maintien de son domicile dans une autre commune. Après un délai d'une année ou au plus tard à l'échéance dudit document, elle devra produire une nouvelle attestation de sa commune de domicile.
 
-L'autorité de surveillance a notamment les attributions suivantes:
+<sup>3</sup> La personne établie ou en séjour qui quitte la commune doit annoncer son départ personnellement ou par voie électronique et indiquer sa destination. \*
 
-a)
-2
+<sup>4</sup> Toute personne, établie ou en séjour, qui change d'adresse à l'intérieur de la commune, doit le communiquer au contrôle de l'habitant dans les 14 jours.
 
-exercer la surveillance des préposés et veiller à assurer leur formation;
+<sup>5</sup> Les modifications de nom et d'état civil survenues à l'étranger doivent également être communiquées. En cas de modifications relatives au nom, à l'état civil et à l'origine, de nouveaux documents doivent être fournis.
 
-176.1
-b)
+###### Art. 8 Modalités d'annonce
 
-émettre les directives et les instructions nécessaires.
+<sup>1</sup> L'annonce est faite au contrôle de l'habitant personnellement ou par voie électronique. Les personnes majeures sont tenues de se présenter personnellement à moins d'en avoir été dispensées pour de justes motifs ou de s'être annoncées par voie électronique. \*
 
-En cas de difficulté concernant la détermination du domicile, l'autorité de
-surveillance décide en se référant aux dispositions du Code civil suisse et à
-la jurisprudence.
-3
+<sup>2</sup> La déclaration du conjoint, du partenaire enregistré et du titulaire de l'autorité parentale vaut pour l'autre conjoint ou partenaire enregistré et pour les enfants mineurs aussi longtemps que ces personnes font ménage commun avec lui.
 
-3 Déclarations
-Art. 7
+<sup>3</sup> La déclaration d'arrivée concernant les personnes sous tutelle incombe à leur représentant légal.
 
-Obligation d'annonce
+<sup>4</sup> La direction des ménages collectifs veille à ce que les personnes vivant dans son établissement soient annoncées au contrôle de l'habitant; si nécessaire, elle annonce l'arrivée en lieu et place des intéressés.
 
-La personne qui s'établit dans une commune doit s'annoncer au contrôle
-de l'habitant dans les 14 jours. Elle est en outre tenue de déposer son acte
-d'origine ou un document d'état civil analogue contre délivrance d'un accusé de réception. Les ressortissants étrangers produisent une pièce d'identité ainsi que, le cas échéant, leur permis de séjour ou d'établissement.
-1
+<sup>5</sup> Le Conseil d’Etat édicte un règlement concernant notamment les spécifications techniques, les modalités d’organisation et le format applicable à l’échange des données en matière d’annonces par voie électronique afin d’en garantir leur sécurité. \*
 
-La personne qui séjourne plus de trois mois consécutifs ou plus de trois
-mois par an dans une commune du canton, sans toutefois avoir l'intention
-de s'y établir doit s'annoncer au contrôle de l'habitant dans un délai de 14
-jours. Elle présentera une pièce officielle attestant le maintien de son domicile dans une autre commune. Après un délai d'une année ou au plus tard à
-l'échéance dudit document, elle devra produire une nouvelle attestation de
-sa commune de domicile.
-2
+###### Art. 9 Obligation de renseigner
 
-La personne établie ou en séjour qui quitte la commune doit annoncer son
-départ et indiquer sa destination.
-3
+<sup>1</sup> Tout habitant, tenu de s'annoncer, doit au besoin produire toutes les pièces complémentaires pouvant se révéler nécessaire à l'examen de son cas, son état civil et la composition de la famille ou du ménage, notamment certificat d'état civil, jugement de divorce, convention de séparation et bail à loyer.
 
-Toute personne, établie ou en séjour, qui change d'adresse à l'intérieur de
-la commune, doit le communiquer au contrôle de l'habitant dans les 14
-jours.
-4
+<sup>2</sup> Le contrôle de l'habitant peut interroger personnellement un citoyen, dans la mesure où certaines informations sont exigées par la loi.
 
-Les modifications de nom et d'état civil survenues à l'étranger doivent
-également être communiquées. En cas de modifications relatives au nom,
-à l'état civil et à l'origine, de nouveaux documents doivent être fournis.
-5
+<sup>3</sup> Ont l'obligation de communiquer au contrôle de l'habitant, sur demande et sans frais, les renseignements relatifs aux personnes tenues de s'annoncer:
 
-Art. 8
+- a) les employeurs pour leurs employés;
+- b) les bailleurs et gérants d'immeubles, pour les locataires qui habitent leurs appartements ou immeubles, qui y emménagent ou qui les quittent;
+- c) les établissements publics qui sont soumis aux dispositions topiques de la loi sur l'hébergement et la restauration;
+- d) les logeurs, pour les personnes habitant dans leur ménage.
 
-Modalités d'annonce
+<sup>4</sup> La Poste communique gratuitement aux services du contrôle de l'habitant qui en font la demande les adresses des personnes qui ne s'acquittent pas de leur obligation au sens de l'article 7 de la présente loi.
 
-L'annonce est faite au contrôle de l'habitant. Les personnes majeures
-sont tenues de se présenter personnellement à moins d'en avoir été dispensées pour de justes motifs.
-1
+###### Art. 10 Protection des données détenues par le contrôle de l'habitant
 
-3
+<sup>1</sup> La communication de données du contrôle de l'habitant est réglée par la loi qui traite de la protection des données.
 
-176.1
-La déclaration du conjoint, du partenaire enregistré et du titulaire de l'autorité parentale vaut pour l'autre conjoint ou partenaire enregistré et pour
-les enfants mineurs aussi longtemps que ces personnes font ménage commun avec lui.
-2
+###### Art. 11 Exécution par substitution
 
-La déclaration d'arrivée concernant les personnes sous tutelle incombe à
-leur représentant légal.
-3
+<sup>1</sup> Si, malgré la sommation, les documents nécessaires à l'enregistrement d'un citoyen ne sont pas déposés, le bureau du contrôle de l'habitant peut, s'il est en possession d'un avis de départ de l'ancienne commune de domicile, procéder à son enregistrement en lieu et place de l'intéressé.
 
-La direction des ménages collectifs veille à ce que les personnes vivant
-dans son établissement soient annoncées au contrôle de l'habitant; si nécessaire, elle annonce l'arrivée en lieu et place des intéressés.
-4
+<sup>2</sup> Lorsqu'une personne quitte sa commune de domicile sans annoncer son départ et que le nouveau domicile est connu, son départ est enregistré après sommation et ses documents de légitimation sont envoyés à la nouvelle commune de domicile.
 
-Art. 9
+<sup>3</sup> Si le nouveau domicile est inconnu, la commune peut enregistrer d'office un départ après un délai de six mois.
 
-Obligation de renseigner
+<sup>4</sup> Les frais administratifs en découlant sont à la charge de l'intéressé.
 
-Tout habitant, tenu de s'annoncer, doit au besoin produire toutes les
-pièces complémentaires pouvant se révéler nécessaire à l'examen de son
-cas, son état civil et la composition de la famille ou du ménage, notamment
-certificat d'état civil, jugement de divorce, convention de séparation et bail à
-loyer.
-1
+# 4 Autres dispositions
 
-Le contrôle de l'habitant peut interroger personnellement un citoyen, dans
-la mesure où certaines informations sont exigées par la loi.
-2
+###### Art. 12 Emoluments
 
-Ont l'obligation de communiquer au contrôle de l'habitant, sur demande et
-sans frais, les renseignements relatifs aux personnes tenues de s'annoncer:
-3
+<sup>1</sup> Les actes administratifs accomplis par le contrôle de l'habitant donnent droit à la perception d'émoluments.
 
-a)
-b)
+<sup>2</sup> Les émoluments sont fixés par le conseil municipal.
 
-c)
-d)
+###### Art. 13 Dispositions pénales
 
-les employeurs pour leurs employés;
-les bailleurs et gérants d'immeubles, pour les locataires qui habitent
-leurs appartements ou immeubles, qui y emménagent ou qui les
-quittent;
-les établissements publics qui sont soumis aux dispositions topiques
-de la loi sur l'hébergement et la restauration;
-les logeurs, pour les personnes habitant dans leur ménage.
+<sup>1</sup> Les infractions aux dispositions de la présente loi sont punies de l'amende jusqu'à 500 francs.
 
-La Poste communique gratuitement aux services du contrôle de l'habitant
-qui en font la demande les adresses des personnes qui ne s'acquittent pas
-de leur obligation au sens de l'article 7 de la présente loi.
-4
+<sup>2</sup> Les amendes sont prononcées par le conseil municipal et susceptibles de réclamation.
 
-Art. 10
+<sup>3</sup> La décision sur réclamation peut faire l'objet d'un appel au Tribunal cantonal.
 
-Protection des données détenues par le contrôle de l'habitant
+###### Art. 14 Procédure
 
-La communication de données du contrôle de l'habitant est réglée par la
-loi qui traite de la protection des données.
-1
+<sup>1</sup> Les décisions prises en application de la présente loi sont susceptibles de recours auprès du Conseil d'Etat.
 
-4
+<sup>2</sup> La procédure est régie par la loi sur la procédure et la juridiction administratives du 6 octobre 1976.
 
-176.1
-Art. 11
+# 5 Dispositions finales
 
-Exécution par substitution
+###### Art. 15 Modifications législatives
 
-Si, malgré la sommation, les documents nécessaires à l'enregistrement
-d'un citoyen ne sont pas déposés, le bureau du contrôle de l'habitant peut,
-s'il est en possession d'un avis de départ de l'ancienne commune de domicile, procéder à son enregistrement en lieu et place de l'intéressé.
-1
+<sup>1</sup> L'article 5 de la loi sur l'intégration et l'aide sociale du 29 mars 1996 est abrogé.
 
-Lorsqu'une personne quitte sa commune de domicile sans annoncer son
-départ et que le nouveau domicile est connu, son départ est enregistré
-après sommation et ses documents de légitimation sont envoyés à la nouvelle commune de domicile.
-2
+<sup>2</sup> L'article 2 alinéas 1 et 2 du règlement d'exécution de la loi sur l'intégration et l'aide sociale est abrogé.
 
-Si le nouveau domicile est inconnu, la commune peut enregistrer d'office
-un départ après un délai de six mois.
-3
+###### Art. 16 Référendum et entrée en vigueur
 
-4
+<sup>1</sup> La présente loi est soumise au référendum facultatif.
 
-Les frais administratifs en découlant sont à la charge de l'intéressé.
+<sup>2</sup> Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
 
-4 Autres dispositions
-Art. 12
+RCV BO/Abl. 49/2008
 
-Emoluments
+# Tableau des modifications par date de décision
 
-Les actes administratifs accomplis par le contrôle de l'habitant donnent
-droit à la perception d'émoluments.
-1
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 14.11.2008 | 01.03.2009 | Acte législatif | première version | BO/Abl. 49/2008 |
+| 15.06.2023 | 21.07.2023 | Art. 7 al. 1<sup>bis</sup> | introduit | RO/AGS 2023-084 |
+| 15.06.2023 | 21.07.2023 | Art. 7 al. 3 | modifié | RO/AGS 2023-084 |
+| 15.06.2023 | 21.07.2023 | Art. 8 al. 1 | modifié | RO/AGS 2023-084 |
+| 15.06.2023 | 21.07.2023 | Art. 8 al. 5 | introduit | RO/AGS 2023-084 |
 
-2
+# Tableau des modifications par disposition
 
-Les émoluments sont fixés par le conseil municipal.
-
-Art. 13
-
-Dispositions pénales
-
-Les infractions aux dispositions de la présente loi sont punies de l'amende
-jusqu'à 500 francs.
-1
-
-Les amendes sont prononcées par le conseil municipal et susceptibles de
-réclamation.
-2
-
-La décision sur réclamation peut faire l'objet d'un appel au Tribunal cantonal.
-3
-
-Art. 14
-
-Procédure
-
-Les décisions prises en application de la présente loi sont susceptibles de
-recours auprès du Conseil d'Etat.
-1
-
-La procédure est régie par la loi sur la procédure et la juridiction administratives du 6 octobre 1976.
-2
-
-5
-
-176.1
-5 Dispositions finales
-Art. 15
-
-Modifications législatives
-
-L'article 5 de la loi sur l'intégration et l'aide sociale du 29 mars 1996 est
-abrogé.
-1
-
-L'article 2 alinéas 1 et 2 du règlement d'exécution de la loi sur l'intégration
-et l'aide sociale est abrogé.
-2
-
-Art. 16
-
-Référendum et entrée en vigueur
-
-1
-
-La présente loi est soumise au référendum facultatif.
-
-2
-
-Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
-
-6
-
-176.1
-
-Tableau des modifications par date de décision
-Décision
-14.11.2008
-
-Entrée en
-vigueur
-01.03.2009
-
-Elément
-
-Modification
-
-Source publication
-
-Acte législatif
-
-première
-version
-
-BO/Abl. 49/2008
-
-7
-
-176.1
-
-Tableau des modifications par disposition
-Elément
-
-Décision
-
-Acte législatif
-
-14.11.2008
-
-8
-
-Entrée en
-vigueur
-01.03.2009
-
-Modification
-
-Source publication
-
-première
-version
-
-BO/Abl. 49/2008
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 14.11.2008 | 01.03.2009 | première version | BO/Abl. 49/2008 |
+| Art. 7 al. 1<sup>bis</sup> | 15.06.2023 | 21.07.2023 | introduit | RO/AGS 2023-084 |
+| Art. 7 al. 3 | 15.06.2023 | 21.07.2023 | modifié | RO/AGS 2023-084 |
+| Art. 8 al. 1 | 15.06.2023 | 21.07.2023 | modifié | RO/AGS 2023-084 |
+| Art. 8 al. 5 | 15.06.2023 | 21.07.2023 | introduit | RO/AGS 2023-084 |
