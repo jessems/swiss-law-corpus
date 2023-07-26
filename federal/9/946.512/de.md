@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904"
 title: "Verordnung vom 17. Juni 1996 über das schweizerische Akkreditierungssystem und die Bezeichnung von Prüf-, Konformitätsbewertungs-, Anmelde- und Zulassungsstellen (Akkreditierungs- und Bezeichnungsverordnung, AkkBV)"
 short: "AkkBV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1996-1904_1904_1904-20230101-de-xml-3.xml"
+version: "2023-07-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904/20230727/de/xml/fedlex-data-admin-ch-eli-cc-1996-1904_1904_1904-20230727-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung <br>über das schweizerische Akkreditierungssystem <br>und die Bezeic
 
 (Akkreditierungs‑ und Bezeichnungsverordnung, AkkBV)
 
-vom 17. Juni 1996 (Stand am 1. Januar 2023)
+vom 17. Juni 1996 (Stand am 27. Juli 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 8, 10, 15 und 16 des Bundesgesetzes vom 6. Oktober 1995[^1] über die technischen Handelshemmnisse (THG), <br>in Anwendung des Abkommens vom 3. Dezember 1998[^2] zwischen der Schweizerischen Eidgenossenschaft und Kanada über die gegenseitige Anerkennung von Konformitätsbewertungen, <br>in Anwendung des Abkommens vom 21. Juni 1999[^3] zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über die gegenseitige Anerkennung von Konformitätsbewertungen, <br>in Anwendung des Abkommens vom 21. Juni 2001[^4] zur Ergänzung des Übereinkommens vom 4. Januar 1960[^5] zur Errichtung der Europäischen Freihandels‑Assoziation (EFTA) und seines Anhanges I, <br>in Anwendung des Abkommens vom 17. November 2022[^6] zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland über die gegenseitige Anerkennung von Konformitätsbewertungen,[^7]
+gestützt auf die Artikel 8, 10, 15 und 16 des Bundesgesetzes vom 6. Oktober 1995[^1] über die technischen Handelshemmnisse, <br>in Anwendung des Abkommens vom 3. Dezember 1998[^2] zwischen der Schweiz und Kanada über die gegenseitige Anerkennung von Konformitätsbewertungen, <br>in Anwendung des Abkommens vom 21. Juni 1999[^3] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die gegenseitige Anerkennung von Konformitätsbewertungen, <br>in Anwendung des Abkommens vom 21. Juni 2001[^4] zur Änderung des Übereinkommens vom 4. Januar 1960[^5] zur Errichtung der Europäischen Freihandelsassoziation und seines Anhanges I, <br>in Anwendung des Abkommens vom 17. November 2022[^6] zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland über die gegenseitige Anerkennung von Konformitätsbewertungen, <br>in Anwendung des Abkommens vom 12. Januar 2023[^7] zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Staaten von Amerika über die gegenseitige Anerkennung betreffend die gute Herstellungspraxis für Arzneimittel,[^8]
 
 verordnet:
 
@@ -33,9 +33,9 @@ verordnet:
 Diese Verordnung regelt:
 
 - a. die Akkreditierung von Stellen, welche Produkte prüfen oder deren Konformität bewerten (Konformitätsbewertungsstellen) oder gleichartige Tätigkeiten hinsichtlich Personen, Dienstleistungen oder Verfahren ausüben;
-- b. die Bezeichnung von Konformitätsbewertungsstellen[^8] sowie von Anmelde‑ und Zulassungsstellen.
+- b. die Bezeichnung von Konformitätsbewertungsstellen[^9] sowie von Anmelde‑ und Zulassungsstellen.
 
-<sup>2</sup> Als Konformitätsbewertungsstellen gelten Stellen, die Konformitätsbewertungen einschliesslich Kalibrierungen, Prüfungen, Zertifizierungen und Inspektionen durchführen.[^9]
+<sup>2</sup> Als Konformitätsbewertungsstellen gelten Stellen, die Konformitätsbewertungen einschliesslich Kalibrierungen, Prüfungen, Zertifizierungen und Inspektionen durchführen.[^10]
 
 ###### Art. 2 Zweck der Akkreditierung
 
@@ -63,13 +63,13 @@ Die Akkreditierung steht offen:
 Unter Berücksichtigung der gesamt- und aussenwirtschaftlichen Interessen der Schweiz steht die Akkreditierung auch offen:
 
 - a. Konformitätsbewertungsstellen von Unternehmen, die im Ausland eingetragen und in der Schweiz ansässig sind;
-- b. Konformitätsbewertungsstellen im Ausland.[^10]
+- b. Konformitätsbewertungsstellen im Ausland.[^11]
 
-<sup>3</sup> Unter Berücksichtigung der gesamt‑ und aussenwirtschaftlichen Interessen der Schweiz kann ausländischen Akkreditierungsstellen erlaubt werden, Akkreditierungen in der Schweiz vorzunehmen. Artikel 38 bleibt vorbehalten.[^11]
+<sup>3</sup> Unter Berücksichtigung der gesamt‑ und aussenwirtschaftlichen Interessen der Schweiz kann ausländischen Akkreditierungsstellen erlaubt werden, Akkreditierungen in der Schweiz vorzunehmen. Artikel 38 bleibt vorbehalten.[^12]
 
 ## 2. Abschnitt: Schweizerische Akkreditierungsstelle
 
-###### Art. 5[^12]
+###### Art. 5[^13]
 
 <sup>1</sup> Das Staatssekretariat für Wirtschaft (SECO) betreibt die Schweizerische Akkreditierungsstelle (SAS).
 
@@ -79,11 +79,11 @@ Unter Berücksichtigung der gesamt- und aussenwirtschaftlichen Interessen der Sc
 
 ###### Art. 6
 
-<sup>1</sup> Der Bundesrat bestellt eine beratende Akkreditierungskommission. Diese soll die verschiedenen interessierten Kreise repräsentieren.[^13]
+<sup>1</sup> Der Bundesrat bestellt eine beratende Akkreditierungskommission. Diese soll die verschiedenen interessierten Kreise repräsentieren.[^14]
 
 <sup>2</sup> Die Akkreditierungskommission berät die mit der Akkreditierung befassten Behörden in allen Fragen der Akkreditierung.
 
-<sup>3</sup> …[^14]
+<sup>3</sup> …[^15]
 
 ## 4. Abschnitt: Voraussetzungen der Akkreditierung
 
@@ -101,7 +101,7 @@ Akkreditierungsgesuche sind mit den zur Beurteilung notwendigen Unterlagen bei d
 
 ## 6. Abschnitt: Begutachtung und Beurteilung des Akkreditierungsgesuchs
 
-###### Art. 9[^15] Regeln der Begutachtung
+###### Art. 9[^16] Regeln der Begutachtung
 
 Die Begutachtung des Akkreditierungsgesuchs hat nach den international massgebenden Anforderungen zu erfolgen, wie sie insbesondere in den Normen und Grundsätzen nach Anhang 1 zum Ausdruck kommen.
 
@@ -111,7 +111,7 @@ Die Begutachtung des Akkreditierungsgesuchs hat nach den international massgeben
 
 <sup>2</sup> Sie kann zur Begutachtung aussenstehende Experten beiziehen. Diese handeln im Namen der SAS.
 
-<sup>3</sup> In begründeten Fällen kann der Gesuchsteller innerhalb von zehn Tagen seit Bekanntgabe die Ernennung anderer Begutachter verlangen. Im Konfliktfall entscheidet der Leiter der SAS.[^16]
+<sup>3</sup> In begründeten Fällen kann der Gesuchsteller innerhalb von zehn Tagen seit Bekanntgabe die Ernennung anderer Begutachter verlangen. Im Konfliktfall entscheidet der Leiter der SAS.[^17]
 
 ###### Art. 11 Beizug weiterer Stellen
 
@@ -133,19 +133,19 @@ Der Gesuchsteller hat den Begutachtern Zutritt zu seinen Räumlichkeiten und Ein
 
 <sup>1</sup> Die SAS gibt dem Gesuchsteller das Ergebnis der Begutachtung bekannt und gibt ihm Gelegenheit zur Stellungnahme.
 
-<sup>2</sup> Auf dieser Grundlage fertigt der leitende Begutachter einen Antrag auf Akkreditierung, auf Akkreditierung mit Auflagen oder Bedingungen oder auf Nichtakkreditierung aus. Die SAS stellt diesen der Akkreditierungskommission zur Stellungnahme zu.[^17]
+<sup>2</sup> Auf dieser Grundlage fertigt der leitende Begutachter einen Antrag auf Akkreditierung, auf Akkreditierung mit Auflagen oder Bedingungen oder auf Nichtakkreditierung aus. Die SAS stellt diesen der Akkreditierungskommission zur Stellungnahme zu.[^18]
 
-<sup>3</sup> Der Antrag und die Stellungnahme der Akkreditierungskommission werden dem Leiter der SAS zum Entscheid übermittelt.[^18]
+<sup>3</sup> Der Antrag und die Stellungnahme der Akkreditierungskommission werden dem Leiter der SAS zum Entscheid übermittelt.[^19]
 
 ## 7. Abschnitt: Akkreditierungsentscheid
 
 ###### Art. 14
 
-<sup>1</sup> Auf der Grundlage des Antrags und der Stellungnahme der Akkreditierungskommission verfügt der Leiter der SAS die Erteilung oder die Verweigerung der Akkreditierung.[^19]
+<sup>1</sup> Auf der Grundlage des Antrags und der Stellungnahme der Akkreditierungskommission verfügt der Leiter der SAS die Erteilung oder die Verweigerung der Akkreditierung.[^20]
 
-<sup>2</sup> …[^20]
+<sup>2</sup> …[^21]
 
-<sup>3</sup> Die Akkreditierung kann mit Auflagen verbunden oder unter Bedingungen erteilt werden. Soweit eine akkreditierte Stelle mehrere Geschäftsstellen betreibt, bestimmt die Akkreditierungsverfügung deren Kompetenzbereiche.[^21]
+<sup>3</sup> Die Akkreditierung kann mit Auflagen verbunden oder unter Bedingungen erteilt werden. Soweit eine akkreditierte Stelle mehrere Geschäftsstellen betreibt, bestimmt die Akkreditierungsverfügung deren Kompetenzbereiche.[^22]
 
 <sup>4</sup> Als Zeichen der Akkreditierung wird dem Gesuchsteller ein Akkreditierungsdokument ausgestellt, das insbesondere den Namen und die Adresse der akkreditierten Stelle, den Geltungsbereich und die Geltungsdauer der Akkreditierung enthält. Bezieht sich die Akkreditierung auch auf die Fähigkeit der Stelle, bestimmte Vorschriften anzuwenden, so werden diese im Akkreditierungsdokument bezeichnet.
 
@@ -184,13 +184,13 @@ Die akkreditierten Stellen:
 
 <sup>2</sup> Die Artikel 11 und 12 sind entsprechend anwendbar.
 
-###### Art. 20[^22] Anpassung der Akkreditierungsdokumente
+###### Art. 20[^23] Anpassung der Akkreditierungsdokumente
 
 Ändern sich die Rechtsform oder die Verhältnisse einer akkreditierten Stelle, ohne dass sich dies auf Personal, Einrichtungen und Organisation auswirkt, so kann der Leiter der SAS auf Gesuch hin die Akkreditierungsdokumente anpassen.
 
 ###### Art. 21 Suspendierung und Entzug der Akkreditierung
 
-Der Leiter der SAS kann, nach Anhörung der Akkreditierungskommission, die Akkreditierung mit sofortiger Wirkung suspendieren oder entziehen, wenn die Akkreditierungsvoraussetzungen entfallen sind.[^23] In leichten Fällen kann die SAS bis zur Behebung der Akkreditierungsmängel zusätzliche Auflagen oder Bedingungen festlegen.
+Der Leiter der SAS kann, nach Anhörung der Akkreditierungskommission, die Akkreditierung mit sofortiger Wirkung suspendieren oder entziehen, wenn die Akkreditierungsvoraussetzungen entfallen sind.[^24] In leichten Fällen kann die SAS bis zur Behebung der Akkreditierungsmängel zusätzliche Auflagen oder Bedingungen festlegen.
 
 ## 10. Abschnitt: Internationale Zusammenarbeit
 
@@ -224,7 +224,7 @@ Die SAS erteilt auf Anfrage Auskunft über:
 
 Soweit im internationalen Abkommen nichts anderes bestimmt ist, gelten:
 
-- a.[^24] für Stellen, die nach anderen Erlassen unmittelbar ermächtigt sind, hoheitliche Prüfungen oder Konformitätsbewertungen durchzuführen oder Anmeldungen oder Zulassungen vorzunehmen, die Artikel 29, 31 Absatz 2, 33 Absätze 1 und 3, 34‑36 und 38;
+- a.[^25] für Stellen, die nach anderen Erlassen unmittelbar ermächtigt sind, hoheitliche Prüfungen oder Konformitätsbewertungen durchzuführen oder Anmeldungen oder Zulassungen vorzunehmen, die Artikel 29, 31 Absatz 2, 33 Absätze 1 und 3, 34‑36 und 38;
 - b. für alle anderen Stellen die Artikel 25‑38.
 
 ## 2. Abschnitt: Voraussetzungen der Bezeichnung
@@ -235,19 +235,19 @@ Soweit im internationalen Abkommen nichts anderes bestimmt ist, gelten:
 
 <sup>2</sup> Soweit sich das Abkommen hinsichtlich der Befähigung einer Stelle auf die Akkreditierung bezieht, begründet eine Akkreditierung nach dieser Verordnung die Vermutung, dass die diesbezüglichen Voraussetzungen für eine Bezeichnung im betreffenden Tätigkeitsbereich erfüllt sind.
 
-<sup>3</sup> Um in der Europäischen Union oder im Europäischen Wirtschaftsraum bezeichnet werden zu können, muss der Gesuchsteller die in Anhang 5 aufgeführten Voraussetzungen erfüllen; vorbehalten bleiben abweichende oder weitergehende Bestimmungen in anderen Erlassen.[^25]
+<sup>3</sup> Um in der Europäischen Union oder im Europäischen Wirtschaftsraum bezeichnet werden zu können, muss der Gesuchsteller die in Anhang 5 aufgeführten Voraussetzungen erfüllen; vorbehalten bleiben abweichende oder weitergehende Bestimmungen in anderen Erlassen.[^26]
 
-<sup>4</sup> Es besteht kein Rechtsanspruch auf Bezeichnung.[^26]
+<sup>4</sup> Es besteht kein Rechtsanspruch auf Bezeichnung.[^27]
 
-## 3. Abschnitt: Bezeichnungsgesuch und Anforderungen an die Bezeichnungsbehörde[^27]
+## 3. Abschnitt: Bezeichnungsgesuch und Anforderungen an die Bezeichnungsbehörde[^28]
 
-###### Art. 26 Gesuch[^28]
+###### Art. 26 Gesuch[^29]
 
 <sup>1</sup> Gesuche um Bezeichnung sind bei der für den betreffenden Sachbereich zuständigen Behörde (Bezeichnungsbehörde) einzureichen.
 
 <sup>2</sup> Fällt das Gesuch in die Zuständigkeit mehrerer Bundesbehörden, sprechen sich diese untereinander ab und bestimmen die für das Gesuch hauptverantwortliche Behörde.
 
-###### Art. 26a[^29] Anforderungen an die Bezeichnungsbehörde
+###### Art. 26a[^30] Anforderungen an die Bezeichnungsbehörde
 
 <sup>1</sup> Die Bezeichnungsbehörde übt ihre Tätigkeit objektiv und unparteilich aus.
 
@@ -255,7 +255,7 @@ Soweit im internationalen Abkommen nichts anderes bestimmt ist, gelten:
 
 ## 4. Abschnitt: Behandlung des Gesuchs
 
-###### Art. 27[^30] Mitteilung an das SECO
+###### Art. 27[^31] Mitteilung an das SECO
 
 Die Bezeichnungsbehörde bringt das Gesuch dem SECO zur Kenntnis.
 
@@ -263,19 +263,19 @@ Die Bezeichnungsbehörde bringt das Gesuch dem SECO zur Kenntnis.
 
 <sup>1</sup> Die Bezeichnungsbehörde überprüft, ob der Gesuchsteller die im internationalen Abkommen festgelegten Anforderungen erfüllt.
 
-<sup>2</sup> Wird hinsichtlich der Befähigung der Stelle auf die Akkreditierung Bezug genommen, handelt die Bezeichnungsbehörde in Absprache mit der SAS.[^31]
+<sup>2</sup> Wird hinsichtlich der Befähigung der Stelle auf die Akkreditierung Bezug genommen, handelt die Bezeichnungsbehörde in Absprache mit der SAS.[^32]
 
-###### Art. 29[^32] Weiterleitung des Gesuches
+###### Art. 29[^33] Weiterleitung des Gesuches
 
 <sup>1</sup> Erfüllt der Gesuchsteller die Voraussetzungen nach Artikel 25, meldet das SECO die zu bezeichnende Stelle der nach dem internationalen Abkommen zuständigen Instanz.
 
 <sup>2</sup> Werden zur Anerkennung der Stelle im internationalen Abkommen weitere Entscheidverfahren vorausgesetzt, informiert das SECO die betroffenen Behörden über das Ergebnis dieser Verfahren.
 
-###### Art. 30[^33] Ablehnung des Gesuchs
+###### Art. 30[^34] Ablehnung des Gesuchs
 
 Erfüllt der Gesuchsteller die Voraussetzungen nach Artikel 25 nicht, verfügt die Bezeichnungsbehörde die Ablehnung des entsprechenden Gesuches nach Rücksprache mit dem SECO.
 
-## 5. Abschnitt:[^34] Entscheid
+## 5. Abschnitt:[^35] Entscheid
 
 ###### Art. 31
 
@@ -301,7 +301,7 @@ Erfüllt der Gesuchsteller die Voraussetzungen nach Artikel 25 nicht, verfügt d
 
 <sup>1</sup> Die Bezeichnungsbehörde kann den Entscheid über die Bezeichnung einer Stelle widerrufen oder suspendieren, wenn diese die Voraussetzungen für die Bezeichnung oder die Auflagen nicht mehr erfüllt. In leichten Fällen kann sie Auflagen anordnen oder der bezeichneten Stelle bis zur Behebung der Mängel ihre Tätigkeit untersagen.
 
-<sup>1bis</sup> Auf Antrag der bezeichneten Stelle widerruft die Bezeichnungsbehörde die Bezeichnung, wenn die bezeichnete Stelle auf die Bezeichnung verzichtet. Sie informiert umgehend die SAS und das SECO.[^35]
+<sup>1bis</sup> Auf Antrag der bezeichneten Stelle widerruft die Bezeichnungsbehörde die Bezeichnung, wenn die bezeichnete Stelle auf die Bezeichnung verzichtet. Sie informiert umgehend die SAS und das SECO.[^36]
 
 <sup>2</sup> Die Bezeichnungsbehörde handelt im Einvernehmen mit dem SECO. Sie spricht sich mit der SAS ab, wenn die Bezeichnung sich hinsichtlich der Befähigung der Stelle auf die Akkreditierung bezieht.
 
@@ -320,13 +320,13 @@ Die Bezeichnungsbehörde erteilt auf Anfrage Auskunft über:
 
 <sup>2</sup> Das SECO führt ein Verzeichnis der im Rahmen internationaler Abkommen durch die Schweiz bezeichneten und anerkannten Stellen.
 
-###### Art. 34a[^36] Ausstellen von Konformitätsbescheinigungen
+###### Art. 34a[^37] Ausstellen von Konformitätsbescheinigungen
 
 <sup>1</sup> Die Stelle stellt dem Kunden eine Konformitätsbescheinigung aus, wenn dessen Produkt die Voraussetzungen erfüllt, die in den grundlegenden Anforderungen oder in den entsprechenden harmonisierten Normen oder technischen Spezifikationen festgelegt sind.
 
 <sup>2</sup> Erfüllt das Produkt des Kunden die Anforderungen nach Absatz 1 nicht, so fordert die Stelle ihn zu Korrekturen auf.
 
-###### Art. 34b[^37] Suspendierung und Entzug der Konformitätsbescheinigung
+###### Art. 34b[^38] Suspendierung und Entzug der Konformitätsbescheinigung
 
 <sup>1</sup> Die Stelle kann die Konformitätsbescheinigung suspendieren oder entziehen, wenn sie im Rahmen der Überwachung feststellt, dass das Produkt die Anforderungen nach Artikel 34*a* Absatz 1 nicht erfüllt.
 
@@ -334,7 +334,7 @@ Die Bezeichnungsbehörde erteilt auf Anfrage Auskunft über:
 
 <sup>3</sup> Sie informiert die Bezeichnungsbehörde, wenn sie Konformitätsbescheinigungen suspendiert oder entzieht.
 
-###### Art. 34c[^38] Beizug Dritter
+###### Art. 34c[^39] Beizug Dritter
 
 Die Stelle informiert die Bezeichnungsbehörde und den Kunden, wenn sie Dritte beizieht.
 
@@ -352,28 +352,29 @@ Mit der Akkreditierung oder der Bezeichnung überträgt der Bund den betreffende
 
 ###### Art. 37 Gebühren
 
-Die Stelle hat die Kosten zu tragen, die sie im Rahmen von Verfahren nach dieser Verordnung verursacht. Die Ansätze richten sich nach den jeweiligen Gebührenvorschriften der für das entsprechende Verfahren zuständigen Behörde.[^39]
+Die Stelle hat die Kosten zu tragen, die sie im Rahmen von Verfahren nach dieser Verordnung verursacht. Die Ansätze richten sich nach den jeweiligen Gebührenvorschriften der für das entsprechende Verfahren zuständigen Behörde.[^40]
 
 ###### Art. 38 Begutachtungen durch ausländische Stellen in der Schweiz
 
-<sup>1</sup> Das SECO kann im Einvernehmen mit dem Leiter der SAS ausländischen Akkreditierungsstellen oder Stellen mit entsprechenden Aufgaben die Bewilligung im Sinne von Artikel 271 Absatz 1 des Strafgesetzbuches[^40] erteilen, die SAS oder akkreditierte beziehungsweise zu akkreditierende schweizerische Stellen zu begutachten.[^41]
+<sup>1</sup> Das SECO kann im Einvernehmen mit dem Leiter der SAS ausländischen Akkreditierungsstellen oder Stellen mit entsprechenden Aufgaben die Bewilligung im Sinne von Artikel 271 Absatz 1 des Strafgesetzbuches[^41] erteilen, die SAS oder akkreditierte beziehungsweise zu akkreditierende schweizerische Stellen zu begutachten.[^42]
 
-<sup>2</sup> Es kann im Einvernehmen mit der Bezeichnungsbehörde zuständigen ausländischen Stellen die Bewilligung im Sinne von Artikel 271 Absatz 1 des Strafgesetzbuches erteilen, die Bezeichnungsbehörde selbst oder bezeichnete beziehungsweise zu bezeichnende Stellen zu begutachten.[^42]
+<sup>2</sup> Es kann im Einvernehmen mit der Bezeichnungsbehörde zuständigen ausländischen Stellen die Bewilligung im Sinne von Artikel 271 Absatz 1 des Strafgesetzbuches erteilen, die Bezeichnungsbehörde selbst oder bezeichnete beziehungsweise zu bezeichnende Stellen zu begutachten.[^43]
 
 <sup>3</sup> Die Bewilligung kann mit Auflagen oder Bedingungen verbunden werden und ist jederzeit widerrufbar.
 
 # 5. Kapitel: Schlussbestimmungen
 
-###### Art. 39[^43] Internationale Abkommen über die gegenseitige Anerkennung <br>von Konformitätsbewertungen
+###### Art. 39[^44] Internationale Abkommen über die gegenseitige Anerkennung <br>von Konformitätsbewertungen
 
 <sup>1</sup>
 
 Das SECO bestimmt und leitet die schweizerische Delegation in den Organen der folgenden Abkommen:
 
-- a. Abkommen vom 3. Dezember 1998[^44] zwischen der der Schweizerischen Eidgenossenschaft und Kanada über die gegenseitige Anerkennung von Konformitätsbewertungen.
-- b. Abkommen vom 21. Juni 1999[^45] zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über die gegenseitige Anerkennung von Konformitätsbewertungen.
-- c. Anhang I des Abkommens vom 21. Juni 2001[^46] zur Ergänzung des Übereinkommens vom 4. Januar 1960[^47] zur Errichtung der Europäischen Freihandels-Assoziation (EFTA).
-- d.[^48] Abkommen vom 17. November 2022 zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigtes Königreich von Grossbritannien und Nordirland über die gegenseitige Anerkennung von Konformitätsbewertungen.
+- a. Abkommen vom 3. Dezember 1998 zwischen der Schweiz und Kanada über die gegenseitige Anerkennung von Konformitätsbewertungen;
+- b. Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die gegenseitige Anerkennung von Konformitätsbewertungen;
+- c. Anhang I des Abkommens vom 21. Juni 2001 zur Änderung des Übereinkommens vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation;
+- d. Abkommen vom 17. November 2022 zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland über die gegenseitige Anerkennung von Konformitätsbewertungen;
+- e. Abkommen vom 12. Januar 2023 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Staaten von Amerika über die gegenseitige Anerkennung betreffend die gute Herstellungspraxis für Arzneimittel.[^45]
 
 <sup>2</sup>
 
@@ -385,21 +386,21 @@ Im Einvernehmen mit den zuständigen Behörden kann das SECO Beschlüssen der Or
 
 <sup>3</sup> Kommt es zu keinem Einvernehmen unter den zuständigen Behörden, entscheidet der Bundesrat.
 
-###### Art. 40[^49] Änderung der Anhänge
+###### Art. 40[^46] Änderung der Anhänge
 
-Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung[^50] kann die Anhänge im Einvernehmen mit den anderen betroffenen Departementen der internationalen Entwicklung anpassen.
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung[^47] kann die Anhänge im Einvernehmen mit den anderen betroffenen Departementen der internationalen Entwicklung anpassen.
 
 ###### Art. 41 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 30. Oktober 1991[^51] über das schweizerische Akkreditierungssystem wird aufgehoben.
+Die Verordnung vom 30. Oktober 1991[^48] über das schweizerische Akkreditierungssystem wird aufgehoben.
 
 ###### Art. 42 Übergangsbestimmungen
 
-<sup>1</sup> Akkreditierungen, welche gestützt auf die Verordnung vom 30. Oktober 1991[^52] über das schweizerische Akkreditierungssystem erteilt worden sind, bleiben nach Massgabe der darin enthaltenen Vorschriften gültig. Vorbehalten sind die Artikel 18–21.
+<sup>1</sup> Akkreditierungen, welche gestützt auf die Verordnung vom 30. Oktober 1991[^49] über das schweizerische Akkreditierungssystem erteilt worden sind, bleiben nach Massgabe der darin enthaltenen Vorschriften gültig. Vorbehalten sind die Artikel 18–21.
 
 <sup>2</sup> Neue Akkreditierungen und Verlängerungen von erteilten Akkreditierungen richten sich nach der vorliegenden Verordnung. Gesuche, die vor deren Inkrafttreten eingereicht wurden, sind nötigenfalls zu ergänzen. Die SAS sorgt für die notwendigen Informationen und räumt eine angemessene Nachfrist zur Ergänzung des Gesuchs und zur Erfüllung der Akkreditierungsvoraussetzungen ein.
 
-###### Art. 42a[^53] Übergangsbestimmung zur Änderung vom 5. Mai 2014
+###### Art. 42a[^50] Übergangsbestimmung zur Änderung vom 5. Mai 2014
 
 Die bisherigen Akkreditierungszeichen dürfen bis zum 31. Dezember 2015 verwendet werden.
 
@@ -411,7 +412,7 @@ Anhang 1
 
 (Art. 5 Abs. 2 und Art. 9)
 
-# International massgebende Anforderungen, <br>welche die Schweizerische Akkreditierungsstelle zu erfüllen hat<sup>[^54]</sup>
+# International massgebende Anforderungen, <br>welche die Schweizerische Akkreditierungsstelle zu erfüllen hat<sup>[^51]</sup>
 
 SN EN ISO/IEC 17011, Konformitätsbewertung – Allgemeine Anforderungen an Akkreditierungsstellen, die Konformitätsbewertungsstellen akkreditieren.
 
@@ -419,7 +420,7 @@ Anhang 2
 
 (Art. 7 Abs. 1)
 
-# International massgebende Anforderungen <br>an Konformitätsbewertungsstellen<sup>[^55]</sup>
+# International massgebende Anforderungen <br>an Konformitätsbewertungsstellen<sup>[^52]</sup>
 
 - a. SN EN ISO/IEC 17025, Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien;
 - b. SN EN ISO 15189, Medizinische Laboratorien – Anforderungen an die Qualität und Kompetenz;
@@ -520,52 +521,49 @@ Anhang 5
 [^4]: AS 2003 2685
 [^5]: SR 0.632.31
 [^6]: SR 0.946.536.71
-[^7]: Fassung gemäss Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 767).
-[^8]: Ausdruck gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2887). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^9]: Fassung gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2887).
-[^10]: Fassung gemäss Ziff. I der V vom 10. März 2006, in Kraft seit 1. April 2006 (AS 2006 1089).
+[^7]: SR 0.812.101.933.6
+[^8]: Fassung gemäss Ziff. I der V vom 16. Dez. 2022, in Kraft seit 27. Juli 2023 (AS 2023 418).
+[^9]: Ausdruck gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2887). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^10]: Fassung gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2887).
 [^11]: Fassung gemäss Ziff. I der V vom 10. März 2006, in Kraft seit 1. April 2006 (AS 2006 1089).
 [^12]: Fassung gemäss Ziff. I der V vom 10. März 2006, in Kraft seit 1. April 2006 (AS 2006 1089).
-[^13]: Fassung gemäss Ziff. I 6.9 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
-[^14]: Aufgehoben durch Ziff. I 6.9 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2012 (AS 2011 5227).
-[^15]: Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4323).
+[^13]: Fassung gemäss Ziff. I der V vom 10. März 2006, in Kraft seit 1. April 2006 (AS 2006 1089).
+[^14]: Fassung gemäss Ziff. I 6.9 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+[^15]: Aufgehoben durch Ziff. I 6.9 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2012 (AS 2011 5227).
 [^16]: Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4323).
 [^17]: Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4323).
 [^18]: Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4323).
 [^19]: Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4323).
-[^20]: Aufgehoben durch Ziff. I der V vom 10. März 2006, mit Wirkung seit 1. April 2006 (AS 2006 1089).
-[^21]: Fassung gemäss Ziff. II der V vom 7. Nov. 2007, in Kraft seit 1. Dez. 2007 (AS 2007 5757).
-[^22]: Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4323).
+[^20]: Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4323).
+[^21]: Aufgehoben durch Ziff. I der V vom 10. März 2006, mit Wirkung seit 1. April 2006 (AS 2006 1089).
+[^22]: Fassung gemäss Ziff. II der V vom 7. Nov. 2007, in Kraft seit 1. Dez. 2007 (AS 2007 5757).
 [^23]: Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4323).
 [^24]: Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4323).
-[^25]: Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016 (AS 2016 261).
-[^26]: Eingefügt durch Ziff. I der V vom 29. Mai 2002, in Kraft seit 1. Juni 2002 (AS 2002 2140).
-[^27]: Fassung gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2887).
-[^28]: Eingefügt durch Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2887).
+[^25]: Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4323).
+[^26]: Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016 (AS 2016 261).
+[^27]: Eingefügt durch Ziff. I der V vom 29. Mai 2002, in Kraft seit 1. Juni 2002 (AS 2002 2140).
+[^28]: Fassung gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2887).
 [^29]: Eingefügt durch Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2887).
-[^30]: Ausdruck gemäss Art. 21 Ziff. 22 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999 (AS 2000 187). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^31]: Eingefügt durch Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4323).
-[^32]: Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4323).
+[^30]: Eingefügt durch Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2887).
+[^31]: Ausdruck gemäss Art. 21 Ziff. 22 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999 (AS 2000 187). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^32]: Eingefügt durch Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4323).
 [^33]: Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4323).
 [^34]: Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4323).
-[^35]: Eingefügt durch Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2887).
+[^35]: Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4323).
 [^36]: Eingefügt durch Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2887).
 [^37]: Eingefügt durch Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2887).
 [^38]: Eingefügt durch Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2887).
-[^39]: Fassung des Satzes gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4323).
-[^40]: SR 311.0
-[^41]: Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4323).
+[^39]: Eingefügt durch Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2887).
+[^40]: Fassung des Satzes gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4323).
+[^41]: SR 311.0
 [^42]: Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4323).
-[^43]: Fassung gemäss Ziff. I der V vom 29. Mai 2002, in Kraft seit 1. Juni 2002 (AS 2002 2140).
-[^44]: SR 0.946.523.21
-[^45]: SR 0.946.526.81
-[^46]: BBl 2001 5028
-[^47]: SR 0.632.31
-[^48]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 767).
-[^49]: Fassung gemäss Ziff. I der V vom 10. März 2006, in Kraft seit 1. April 2006 (AS 2006 1089).
-[^50]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
-[^51]: [AS 1991 2317]
-[^52]: [AS 1991 2317]
-[^53]: Eingefügt durch Ziff. I der V des WBF vom 5. Mai 2014, in Kraft seit 1. Juli 2014 (AS 2014 1411).
-[^54]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^55]: Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^43]: Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4323).
+[^44]: Fassung gemäss Ziff. I der V vom 29. Mai 2002, in Kraft seit 1. Juni 2002 (AS 2002 2140).
+[^45]: Fassung gemäss Ziff. I der V vom 16. Dez. 2022, in Kraft seit 27. Juli 2023 (AS 2023 418).
+[^46]: Fassung gemäss Ziff. I der V vom 10. März 2006, in Kraft seit 1. April 2006 (AS 2006 1089).
+[^47]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
+[^48]: [AS 1991 2317]
+[^49]: [AS 1991 2317]
+[^50]: Eingefügt durch Ziff. I der V des WBF vom 5. Mai 2014, in Kraft seit 1. Juli 2014 (AS 2014 1411).
+[^51]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^52]: Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
