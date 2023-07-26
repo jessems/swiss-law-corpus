@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904"
 title: "Ordonnance du 17 juin 1996 sur le système suisse d'accréditation et la désignation de laboratoires d'essais et d'organismes d'évaluation de la conformité, d'enregistrement et d'homologation (Ordonnance sur l'accréditation et la désignation, OAccD)"
 short: "OAccD"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-1904_1904_1904-20230101-fr-xml-3.xml"
+version: "2023-07-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904/20230727/fr/xml/fedlex-data-admin-ch-eli-cc-1996-1904_1904_1904-20230727-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>sur le système suisse d’accréditation et la désignation de la
 
 (Ordonnance sur l’accréditation et la désignation, OAccD)
 
-du 17 juin 1996 (État le 1<sup>er</sup> janvier 2023)
+du 17 juin 1996 (État le 27 juillet 2023)
 
 Le Conseil fédéral suisse,
 
-vu les art. 8, 10, 15 et 16 de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce (LETC)[^1],<br>vu l’Accord du 3 décembre 1998 entre la Confédération suisse et le Canada sur la reconnaissance mutuelle d’évaluations de la conformité[^2],<br>vu l’Accord du 21 juin 1999 entre la Communauté européenne et la Confédération suisse relatif à la reconnaissance mutuelle en matière d’évaluation de la conformité[^3],<br>vu l’Accord du 21 juin 2001[^4] amendant la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange (AELE)[^5] et son annexe I,<br>vu l’Accord du 17 novembre 2022 entre la Confédération suisse et Royaume-Uni de Grande-Bretagne et d’Irlande du Nord sur la reconnaissance mutuelle en matière d’évaluations de la conformité[^6],[^7]
+vu les art. 8, 10, 15 et 16 de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce[^1], <br>vu l’Accord du 3 décembre 1998 entre la Confédération suisse et le Canada sur la reconnaissance mutuelle d’évaluations de la conformité[^2], <br>vu l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif à la reconnaissance mutuelle en matière d’évaluation de la conformité[^3], <br>vu l’Accord du 21 juin 2001[^4] amendant la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange[^5] et son annexe I, <br>vu l’Accord du 17 novembre 2022 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord sur la reconnaissance mutuelle en matière d’évaluations de la conformité[^6], <br>vu l’Accord du 12 janvier 2023 entre la Confédération suisse et les États-Unis d’Amérique sur la reconnaissance mutuelle relative aux bonnes pratiques de fabrication des médicaments[^7],[^8]
 
 arrête:
 
@@ -33,9 +33,9 @@ arrête:
 Cette ordonnance règle:
 
 - a. l’accréditation d’organismes qui procèdent à des essais ou à des évaluations de la conformité (organismes d’évaluation de la conformité) de produits ou qui exercent des activités analogues à l’égard de personnes, de services ou en matière de procédures;
-- b. la désignation d’organismes d’évaluation de la conformité[^8] ainsi que des organismes procédant à des enregistrements et à des homologations.
+- b. la désignation d’organismes d’évaluation de la conformité[^9] ainsi que des organismes procédant à des enregistrements et à des homologations.
 
-<sup>2</sup> Sont considérés comme organismes d’évaluation de la conformité, les organismes qui procèdent à des évaluations de la conformité y compris les étalonnages, les essais, les certifications et les inspections.[^9]
+<sup>2</sup> Sont considérés comme organismes d’évaluation de la conformité, les organismes qui procèdent à des évaluations de la conformité y compris les étalonnages, les essais, les certifications et les inspections.[^10]
 
 ###### Art. 2 But de l’accréditation
 
@@ -63,13 +63,13 @@ Peuvent être accrédités:
 Peuvent également être accrédités, compte tenu des intérêts de l’économie nationale et des relations économiques extérieures de la Suisse:
 
 - a. les organismes d’évaluation de la conformité qui dépendent d’entreprises enregistrées à l’étranger et qui ont leur domicile en Suisse;
-- b. les organismes d’évaluation de la conformité étrangers.[^10]
+- b. les organismes d’évaluation de la conformité étrangers.[^11]
 
-<sup>3</sup> Compte tenu des intérêts de l’économie nationale et des relations économiques extérieures de la Suisse, les organismes étrangers d’accréditation peuvent être autorisés à procéder à des accréditations en Suisse. L’art. 38 est réservé.[^11]
+<sup>3</sup> Compte tenu des intérêts de l’économie nationale et des relations économiques extérieures de la Suisse, les organismes étrangers d’accréditation peuvent être autorisés à procéder à des accréditations en Suisse. L’art. 38 est réservé.[^12]
 
 ## Section 2 Service d’accréditation suisse
 
-###### Art. 5[^12]
+###### Art. 5[^13]
 
 <sup>1</sup> Le Secrétariat d’État à l’économie (SECO) gère le Service d’accréditation suisse (SAS).
 
@@ -79,11 +79,11 @@ Peuvent également être accrédités, compte tenu des intérêts de l’économ
 
 ###### Art. 6
 
-<sup>1</sup> Le Conseil fédéral nomme une Commission d’accréditation à titre d’organe consultatif. Celle-ci doit être représentative des différents milieux intéressés.[^13]
+<sup>1</sup> Le Conseil fédéral nomme une Commission d’accréditation à titre d’organe consultatif. Celle-ci doit être représentative des différents milieux intéressés.[^14]
 
 <sup>2</sup> La Commission d’accréditation conseille les autorités qui traitent d’accréditation pour toutes les questions en la matière.
 
-<sup>3</sup> …[^14]
+<sup>3</sup> …[^15]
 
 ## Section 4 Conditions d’accréditation
 
@@ -101,7 +101,7 @@ Peuvent également être accrédités, compte tenu des intérêts de l’économ
 
 ## Section 6 Évaluation de la demande d’accréditation
 
-###### Art. 9[^15] Critères pour l’évaluation
+###### Art. 9[^16] Critères pour l’évaluation
 
 L’évaluation de la demande d’accréditation répondra aux critères internationaux pertinents, tels qu’ils sont notamment définis dans les normes et principes figurant dans l’annexe 1.
 
@@ -111,7 +111,7 @@ L’évaluation de la demande d’accréditation répondra aux critères interna
 
 <sup>2</sup> Il peut confier des travaux d’évaluation à des experts externes. Ces derniers agissent au nom du SAS.
 
-<sup>3</sup> Dans des cas fondés, le requérant peut demander dans les dix jours à compter de la communication la désignation d’autres auditeurs. S’il y a contestation, le chef du SAS est appelé à trancher.[^16]
+<sup>3</sup> Dans des cas fondés, le requérant peut demander dans les dix jours à compter de la communication la désignation d’autres auditeurs. S’il y a contestation, le chef du SAS est appelé à trancher.[^17]
 
 ###### Art. 11 Recours à d’autres organismes
 
@@ -133,19 +133,19 @@ Le requérant doit garantir aux auditeurs l’accès à ses locaux et installati
 
 <sup>1</sup> La SAS communique au requérant le résultat de son évaluation et lui donne la possibilité de s’exprimer.
 
-<sup>2</sup> Sur cette base, le responsable d’audit propose soit d’octroyer l’accréditation sans réserve, soit de l’assortir de charges ou de conditions, soit de la refuser. Le SAS transmet cette proposition pour avis à la Commission d’accréditation.[^17]
+<sup>2</sup> Sur cette base, le responsable d’audit propose soit d’octroyer l’accréditation sans réserve, soit de l’assortir de charges ou de conditions, soit de la refuser. Le SAS transmet cette proposition pour avis à la Commission d’accréditation.[^18]
 
-<sup>3</sup> La proposition et l’avis de la Commission d’accréditation sont transmis pour décision au chef du SAS.[^18]
+<sup>3</sup> La proposition et l’avis de la Commission d’accréditation sont transmis pour décision au chef du SAS.[^19]
 
 ## Section 7 Octroi de l’accréditation
 
 ###### Art. 14
 
-<sup>1</sup> Sur la base de la proposition et de l’avis de la Commission d’accréditation, le chef du SAS délivre ou refuse l’accréditation.[^19]
+<sup>1</sup> Sur la base de la proposition et de l’avis de la Commission d’accréditation, le chef du SAS délivre ou refuse l’accréditation.[^20]
 
-<sup>2</sup> …[^20]
+<sup>2</sup> …[^21]
 
-<sup>3</sup> L’octroi de l’accréditation peut être assorti de charges ou de conditions. Lorsqu’un organisme accrédité exploite plusieurs centres, la décision d’accréditation définit leurs domaines de compétences.[^21]
+<sup>3</sup> L’octroi de l’accréditation peut être assorti de charges ou de conditions. Lorsqu’un organisme accrédité exploite plusieurs centres, la décision d’accréditation définit leurs domaines de compétences.[^22]
 
 <sup>4</sup> A titre de confirmation, le requérant reçoit un document d’accréditation qui contient notamment le nom et l’adresse de l’organisme accrédité ainsi que le domaine et la durée de l’accréditation. Si l’accréditation porte sur la compétence d’un organisme d’appliquer des prescriptions spécifiques, celles-ci devront figurer dans le document d’accréditation.
 
@@ -184,13 +184,13 @@ Les organismes accrédités:
 
 <sup>2</sup> Les art. 11 et 12 s’appliquent par analogie.
 
-###### Art. 20[^22] Adaptation des documents d’accréditation
+###### Art. 20[^23] Adaptation des documents d’accréditation
 
 Si le statut juridique ou la situation d’un organisme accrédité subissent une modification sans influence sur le personnel, les installations ou l’organisation, le chef du SAS peut adapter les documents d’accréditation sur demande.
 
 ###### Art. 21 Suspension et révocation de l’accréditation
 
-Lorsque les conditions d’accréditation ne sont plus remplies, le chef du SAS peut, après avoir entendu la Commission d’accréditation, suspendre ou révoquer l’accréditation avec effet immédiat.[^23] Dans les cas de peu de gravité, le SAS peut imposer des charges ou des conditions supplémentaires jusqu’à ce que l’organisme concerné remédie aux manquements constatés.
+Lorsque les conditions d’accréditation ne sont plus remplies, le chef du SAS peut, après avoir entendu la Commission d’accréditation, suspendre ou révoquer l’accréditation avec effet immédiat.[^24] Dans les cas de peu de gravité, le SAS peut imposer des charges ou des conditions supplémentaires jusqu’à ce que l’organisme concerné remédie aux manquements constatés.
 
 ## Section 10 Collaboration internationale
 
@@ -224,7 +224,7 @@ Sur demande, le SAS fournit des renseignements sur:
 
 Pour autant que l’accord international n’en dispose pas autrement:
 
-- a.[^24] les art. 29, 31, al. 2, 33, al. 1 et 3, et 34 à 36 et 38 s’appliquent aux organismes qui, en vertu d’autres règlements, sont habilités à exercer des fonctions publiques d’essai, d’évaluation de la conformité, d’enregistrement ou d’homologation;
+- a.[^25] les art. 29, 31, al. 2, 33, al. 1 et 3, et 34 à 36 et 38 s’appliquent aux organismes qui, en vertu d’autres règlements, sont habilités à exercer des fonctions publiques d’essai, d’évaluation de la conformité, d’enregistrement ou d’homologation;
 - b. les art. 25 à 38 s’appliquent à tous les autres organismes.
 
 ## Section 2 Conditions de désignation
@@ -235,19 +235,19 @@ Pour autant que l’accord international n’en dispose pas autrement:
 
 <sup>2</sup> Si pour l’évaluation de la compétence de l’organisme, l’accord international se réfère à l’accréditation, une accréditation fondée sur la présente ordonnance constitue une présomption de conformité aux conditions de désignation dans le domaine d’activité concerné.
 
-<sup>3</sup> Pour pouvoir être désigné dans l’Union européenne ou dans l’Espace économique européen, le requérant doit satisfaire aux conditions de l’annexe 5, sauf disposition contraire d’un autre acte.[^25]
+<sup>3</sup> Pour pouvoir être désigné dans l’Union européenne ou dans l’Espace économique européen, le requérant doit satisfaire aux conditions de l’annexe 5, sauf disposition contraire d’un autre acte.[^26]
 
-<sup>4</sup> Il n’existe pas de droit à la désignation.[^26]
+<sup>4</sup> Il n’existe pas de droit à la désignation.[^27]
 
-## Section 3 Demande de désignation et exigences applicables à l’autorité de désignation[^27]
+## Section 3 Demande de désignation et exigences applicables à l’autorité de désignation[^28]
 
-###### Art. 26 Demande[^28]
+###### Art. 26 Demande[^29]
 
 <sup>1</sup> Les demandes de désignation sont à adresser à l’autorité fédérale compétente pour le domaine concerné (autorité de désignation).
 
 <sup>2</sup> Si la demande relève de la compétence de plusieurs autorités fédérales, celles-ci se concertent et désignent l’autorité principalement responsable de la demande.
 
-###### Art. 26a[^29] Exigences applicables à l’autorité de désignation
+###### Art. 26a[^30] Exigences applicables à l’autorité de désignation
 
 <sup>1</sup> L’autorité de désignation exerce ses fonctions de façon objective et impartiale.
 
@@ -255,7 +255,7 @@ Pour autant que l’accord international n’en dispose pas autrement:
 
 ## Section 4 Traitement de la demande
 
-###### Art. 27 Communication au SECO[^30]
+###### Art. 27 Communication au SECO[^31]
 
 L’autorité de désignation donne connaissance de toute demande de désignation au SECO.
 
@@ -263,19 +263,19 @@ L’autorité de désignation donne connaissance de toute demande de désignatio
 
 <sup>1</sup> L’autorité de désignation examine si le requérant répond aux exigences posées dans l’accord international.
 
-<sup>2</sup> Lors du traitement de la demande, elle collabore avec le SAS si, pour l’évaluation de la compétence de l’organisme, il est fait référence à l’accréditation.[^31]
+<sup>2</sup> Lors du traitement de la demande, elle collabore avec le SAS si, pour l’évaluation de la compétence de l’organisme, il est fait référence à l’accréditation.[^32]
 
-###### Art. 29[^32] Transmission de la demande
+###### Art. 29[^33] Transmission de la demande
 
 <sup>1</sup> Si le requérant remplit les conditions de l’art. 25, le SECO annonce l’organisme à désigner auprès de l’instance compétente en vertu de l’accord international.
 
 <sup>2</sup> Si la reconnaissance de l’organisme désigné dans l’accord international requiert des procédures de décision supplémentaires, le SECO informe les autorités concernées du résultat de ces procédures.
 
-###### Art. 30[^33] Rejet de la demande
+###### Art. 30[^34] Rejet de la demande
 
 Si le requérant ne remplit pas les conditions visée à l’art. 25, l’autorité de désignation prononce le rejet de la demande, après avoir consulté le SECO.
 
-## Section 5[^34] Décision
+## Section 5[^35] Décision
 
 ###### Art. 31
 
@@ -301,7 +301,7 @@ Si le requérant ne remplit pas les conditions visée à l’art. 25, l’autori
 
 <sup>1</sup> L’autorité de désignation peut suspendre ou révoquer la désignation d’un organisme si celui-ci ne satisfait plus aux conditions ou aux obligations de désignation. Dans les cas de peu de gravité, l’autorité de désignation peut imposer de nouvelles charges ou interdire à l’organisme désigné d’exercer son activité jusqu’à ce qu’il remédie aux manquements constatés.
 
-<sup>1bis</sup> Sur demande de l’organisme désigné, l’autorité de désignation retire la désignation si l’organisme désigné renonce à la désignation. Elle en informe immédiatement le SAS et le SECO.[^35]
+<sup>1bis</sup> Sur demande de l’organisme désigné, l’autorité de désignation retire la désignation si l’organisme désigné renonce à la désignation. Elle en informe immédiatement le SAS et le SECO.[^36]
 
 <sup>2</sup> L’autorité de désignation agit en accord avec le SECO. Elle collabore avec le SAS si pour l’évaluation de la compétence de l’organisme, la désignation se réfère à l’accréditation.
 
@@ -320,13 +320,13 @@ Sur demande, l’autorité de désignation fournit des renseignements sur:
 
 <sup>2</sup> Le SECO tient à jour un registre des organismes désignés et reconnus par la Suisse dans le cadre d’accords internationaux.
 
-###### Art. 34a[^36] Établissement de l’attestation de conformité
+###### Art. 34a[^37] Établissement de l’attestation de conformité
 
 <sup>1</sup> L’organisme désigné établit à l’attention du client une attestation de conformité, lorsque son produit remplit les conditions fixées dans les exigences essentielles ou dans les normes harmonisées ou spécifications techniques correspondantes.
 
 <sup>2</sup> Dans le cas où son produit ne remplit pas les exigences visées à l’al. 1, l’organisme désigné exige du client des mesures correctives.
 
-###### Art. 34b[^37] Suspension ou retrait de l’attestation de conformité
+###### Art. 34b[^38] Suspension ou retrait de l’attestation de conformité
 
 <sup>1</sup> L’organisme peut suspendre ou retirer l’attestation de conformité, lorsque dans le cadre de la surveillance, il conclut que le produit du client ne remplit pas les conditions visées à l’art. 34*a* al.1.
 
@@ -334,7 +334,7 @@ Sur demande, l’autorité de désignation fournit des renseignements sur:
 
 <sup>3</sup> Il informe l’autorité de désignation de tout suspension ou retrait d’une attestation de conformité.
 
-###### Art. 34c[^38] Recours à des tiers
+###### Art. 34c[^39] Recours à des tiers
 
 L’organisme informe l’autorité de désignation et les clients lorsqu’il a recours à des tiers.
 
@@ -352,28 +352,29 @@ De par l’accréditation ou la désignation, la Confédération ne transfère a
 
 ###### Art. 37 Émoluments
 
-L’organisme supporte les coûts qu’il engendre dans le cadre des procédures prévues dans la présente ordonnance. Les émoluments perçus à cet effet sont fixés sur la base des prescriptions applicables par les autorités compétentes dans le cadre des procédures correspondantes.[^39]
+L’organisme supporte les coûts qu’il engendre dans le cadre des procédures prévues dans la présente ordonnance. Les émoluments perçus à cet effet sont fixés sur la base des prescriptions applicables par les autorités compétentes dans le cadre des procédures correspondantes.[^40]
 
 ###### Art. 38 Évaluation par des organismes étrangers en Suisse
 
-<sup>1</sup> Le SECO, en accord avec le chef du SAS, peut délivrer aux organismes étrangers d’accréditation ou aux organismes effectuant des activités analogues l’autorisation, au sens de l’art. 271, al. 1, du code pénal[^40], d’évaluer le SAS ou des organismes suisses accrédités ou susceptibles de l’être.[^41]
+<sup>1</sup> Le SECO, en accord avec le chef du SAS, peut délivrer aux organismes étrangers d’accréditation ou aux organismes effectuant des activités analogues l’autorisation, au sens de l’art. 271, al. 1, du code pénal[^41], d’évaluer le SAS ou des organismes suisses accrédités ou susceptibles de l’être.[^42]
 
-<sup>2</sup> Le SECO, en accord avec l’autorité de désignation, peut délivrer aux organismes étrangers compétents l’autorisation, au sens de l’art. 271, al. 1, du code pénal, d’évaluer l’autorité de désignation ou des organismes suisses désignés ou susceptibles de l’être.[^42]
+<sup>2</sup> Le SECO, en accord avec l’autorité de désignation, peut délivrer aux organismes étrangers compétents l’autorisation, au sens de l’art. 271, al. 1, du code pénal, d’évaluer l’autorité de désignation ou des organismes suisses désignés ou susceptibles de l’être.[^43]
 
 <sup>3</sup> L’autorisation peut être assortie de charges et de conditions et elle est en tout temps révocable.
 
 # Chapitre 5 Dispositions finales
 
-###### Art. 39[^43] Accords internationaux relatif à la reconnaissance mutuelle <br>en matière d’évaluation de la conformité
+###### Art. 39[^44] Accords internationaux relatif à la reconnaissance mutuelle <br>en matière d’évaluation de la conformité
 
 <sup>1</sup>
 
 Le SECO désigne et conduit la délégation suisse auprès des organes des accords suivants:
 
 - a. Accord du 3 décembre 1998 entre la Confédération suisse et le Canada sur la reconnaissance mutuelle d’évaluations de la conformité;
-- b. Accord du 21 juin 1999 entre la Communauté européenne et la Confédération suisse relatif à la reconnaissance mutuelle en matière d’évaluation de la conformité;
-- c. Annexe I de l’Accord du 21 juin 2001 amendant la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange (AELE);
-- d.[^44] Accord du 17 novembre 2022 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord relatif à la reconnaissance mutuelle en matière d’évaluation de la conformité.
+- b. Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif à la reconnaissance mutuelle en matière d’évaluation de la conformité;
+- c. Annexe I de l’Accord du 21 juin 2001 amendant la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange.
+- d. Accord 17 novembre 2022 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord sur la reconnaissance mutuelle en matière d’évaluations de la conformité;
+- e. Accord du 12 janvier 2023 entre la Confédération suisse et les États-Unis d’Amérique sur la reconnaissance mutuelle relative aux bonnes pratiques de fabrication des médicaments.[^45]
 
 <sup>2</sup>
 
@@ -385,21 +386,21 @@ En accord avec les autorités concernées, le SECO peut consentir aux décisions
 
 <sup>3</sup> Faute d’entente entre les autorités concernées, la décision incombe au Conseil fédéral.
 
-###### Art. 40[^45] Modification des annexes
+###### Art. 40[^46] Modification des annexes
 
-En accord avec les autres départements concernés, le Département fédéral de l’économie, de la formation et de la recherche[^46] peut adapter les annexes à l’évolution internationale.
+En accord avec les autres départements concernés, le Département fédéral de l’économie, de la formation et de la recherche[^47] peut adapter les annexes à l’évolution internationale.
 
 ###### Art. 41 Abrogation du droit en vigueur
 
-L’ordonnance du 30 octobre 1991[^47] sur le système suisse d’accréditation est abrogée.
+L’ordonnance du 30 octobre 1991[^48] sur le système suisse d’accréditation est abrogée.
 
 ###### Art. 42 Dispositions transitoires
 
-<sup>1</sup> Les accréditations octroyées en vertu de l’ordonnance du 30 octobre 1991[^48] sur le système suisse d’accréditation, demeurent valables conformément aux dispositions de cette ordonnance. Les art. 18 à 21 de la présente ordonnance sont réservés.
+<sup>1</sup> Les accréditations octroyées en vertu de l’ordonnance du 30 octobre 1991[^49] sur le système suisse d’accréditation, demeurent valables conformément aux dispositions de cette ordonnance. Les art. 18 à 21 de la présente ordonnance sont réservés.
 
 <sup>2</sup> Les nouvelles accréditations et les prolongations des accréditations existantes sont régies par la présente ordonnance. Les demandes qui ont été déposées d’ici à l’entrée en vigueur de la présente ordonnance, sont à compléter en cas de nécessité. Le SAS remettra toute information utile et accordera un délai approprié afin de compléter la demande et de répondre aux conditions d’accréditation.
 
-###### Art.42a[^49] Disposition transitoire de la modification du 5 mai 2014
+###### Art.42a[^50] Disposition transitoire de la modification du 5 mai 2014
 
 Les anciens sigles d’accréditation peuvent être utilisés jusqu’au 31 décembre 2015.
 
@@ -411,7 +412,7 @@ Annexe 1
 
 (art. 5, al. 2, et art. 9)
 
-# Critères internationaux pertinents auxquels doit répondre <br>le Service d’accréditation suisse<sup>[^50]</sup>
+# Critères internationaux pertinents auxquels doit répondre <br>le Service d’accréditation suisse<sup>[^51]</sup>
 
 SN EN ISO/CEI 17011, Évaluation de la conformité – Exigences générales pour les organes d’accréditation procédant à l’accréditation des organes d’évaluation de la conformité.
 
@@ -419,7 +420,7 @@ Annexe 2
 
 (art. 7, al. 1)
 
-# Critères internationaux applicables aux organismes d’évaluation de la conformité<sup>[^51]</sup>
+# Critères internationaux applicables aux organismes d’évaluation de la conformité<sup>[^52]</sup>
 
 - a. SN EN ISO/CEI 17025, Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais;
 - b. SN EN ISO 15189, Laboratoires de biologie médicale – Exigences concernant la qualité et la compétence;
@@ -519,49 +520,50 @@ Annexe 5
 [^3]: RS 0.946.526.81
 [^4]: RO 2003 2685
 [^5]: RS 0.632.31
-[^6]: RS 0.946.536.71; RO ...
-[^7]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 767).
-[^8]: Nouvelle expression selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012 (RO 2012 2887). Il a été tenu compte de cette mod. dans tout le texte.
-[^9]: Nouvelle teneur selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012 (RO 2012 2887).
-[^10]: Nouvelle teneur selon le ch. I de l’O du 10 mars 2006, en vigueur depuis le 1er avr. 2006 (RO 2006 1089).
+[^6]: RS 0.946.536.71
+[^7]: RS 0.812.101.933.6
+[^8]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2022, en vigueur depuis le 27 juil. 2023 (RO 2023 418).
+[^9]: Nouvelle expression selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012 (RO 2012 2887). Il a été tenu compte de cette mod. dans tout le texte.
+[^10]: Nouvelle teneur selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012 (RO 2012 2887).
 [^11]: Nouvelle teneur selon le ch. I de l’O du 10 mars 2006, en vigueur depuis le 1er avr. 2006 (RO 2006 1089).
 [^12]: Nouvelle teneur selon le ch. I de l’O du 10 mars 2006, en vigueur depuis le 1er avr. 2006 (RO 2006 1089).
-[^13]: Nouvelle teneur selon le ch. I 6.9 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
-[^14]: Abrogé par le ch. I 6.9 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), avec effet au 1er janv. 2012 (RO 2011 5227).
-[^15]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4323).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 10 mars 2006, en vigueur depuis le 1er avr. 2006 (RO 2006 1089).
+[^14]: Nouvelle teneur selon le ch. I 6.9 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
+[^15]: Abrogé par le ch. I 6.9 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), avec effet au 1er janv. 2012 (RO 2011 5227).
 [^16]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4323).
 [^17]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4323).
 [^18]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4323).
 [^19]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4323).
-[^20]: Abrogé par le ch. I de l’O du 10 mars 2006, avec effet au 1er avr. 2006 (RO 2006 1089).
-[^21]: Nouvelle teneur selon le ch. II de l'O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 5757).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4323).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4323).
+[^21]: Abrogé par le ch. I de l’O du 10 mars 2006, avec effet au 1er avr. 2006 (RO 2006 1089).
+[^22]: Nouvelle teneur selon le ch. II de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 5757).
 [^23]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4323).
 [^24]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4323).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 261).
-[^26]: Introduit par le ch. I de l’O du 29 mai 2002, en vigueur depuis le 1er juin 2002 (RO 2002 2140).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012 (RO 2012 2887).
-[^28]: Introduit par le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012 (RO 2012 2887).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4323).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 261).
+[^27]: Introduit par le ch. I de l’O du 29 mai 2002, en vigueur depuis le 1er juin 2002 (RO 2002 2140).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012 (RO 2012 2887).
 [^29]: Introduit par le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012 (RO 2012 2887).
-[^30]: Nouvelle dénomination selon l’art. 21 ch. 22 de l’O du 17 nov. 1999, en vigueur depuis le 1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette mod. dans tout le texte.
-[^31]: Introduit par le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4323).
-[^32]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4323).
+[^30]: Introduit par le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012 (RO 2012 2887).
+[^31]: Nouvelle dénomination selon l’art. 21 ch. 22 de l’O du 17 nov. 1999, en vigueur depuis le 1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette mod. dans tout le texte.
+[^32]: Introduit par le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4323).
 [^33]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4323).
 [^34]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4323).
-[^35]: Introduit par le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012 (RO 2012 2887).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4323).
 [^36]: Introduit par le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012 (RO 2012 2887).
 [^37]: Introduit par le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012 (RO 2012 2887).
 [^38]: Introduit par le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012 (RO 2012 2887).
-[^39]: Nouvelle teneur de la phrase selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4323).
-[^40]: RS 311.0
-[^41]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4323).
+[^39]: Introduit par le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012 (RO 2012 2887).
+[^40]: Nouvelle teneur de la phrase selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4323).
+[^41]: RS 311.0
 [^42]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4323).
-[^43]: Nouvelle teneur selon le ch. I de l’O du 29 mai 2002, en vigueur depuis le 1er juin 2002 (RO 2002 2140).
-[^44]: Introduite par le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 767).
-[^45]: Nouvelle teneur selon le ch. I de l’O du 10 mars 2006, en vigueur depuis le 1er avr. 2006 (RO 2006 1089).
-[^46]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^47]: [RO 1991 2317]
+[^43]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4323).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 29 mai 2002, en vigueur depuis le 1er juin 2002 (RO 2002 2140).
+[^45]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2022, en vigueur depuis le 27 juil. 2023 (RO 2023 418).
+[^46]: Nouvelle teneur selon le ch. I de l’O du 10 mars 2006, en vigueur depuis le 1er avr. 2006 (RO 2006 1089).
+[^47]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 [^48]: [RO 1991 2317]
-[^49]: Introduit par le ch. I de l’O du DEFR du 5 mai 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1411).
-[^50]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^51]: Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^49]: [RO 1991 2317]
+[^50]: Introduit par le ch. I de l’O du DEFR du 5 mai 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1411).
+[^51]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^52]: Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
