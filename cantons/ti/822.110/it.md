@@ -3,17 +3,16 @@ jurisdiction: "TI"
 number: "822.110"
 title: "Regolamento della legge d’applicazione della legge federale sugli stupefacenti"
 lang: "it"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/124509/it"
+version: "2023-07-27"
+source: "https://www.lexfind.ch/tolv/231221/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22352"
 format: "pdf"
 ---
 
 822.110
-
 Regolamento
 della legge d’applicazione della legge federale sugli stupefacenti
-(del 3 settembre 2002)
+del 3 settembre 2002 (stato 27 luglio 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 -
@@ -29,26 +28,25 @@ Competenze
 A. Dipartimento della sanità e della socialità
 1Il Dipartimento della sanità e della socialità (di seguito: Dipartimento) è competente
 Art. 1
-dell’esecuzione e dell’applicazione della Legge d’applicazione della legge federale sugli
-stupefacenti (di seguito: Lcstup) e dei provvedimenti di competenza cantonale previsti dalla Legge
-federale sugli stupefacenti (di seguito: LStup).
-2Rimangono riservate al Consiglio di Stato le competenze di cui agli art. 3 cpv. 2 lett. b) e c), 21
-cpv. 2, 23, 31, 32 e 35 cpv. 2 Lcstup.1
+dell’esecuzione e dell’applicazione della legge d’applicazione della legge federale sugli stupefacenti
+(di seguito: Lcstup) e dei provvedimenti di competenza cantonale previsti dalla legge federale sugli
+stupefacenti (di seguito: LStup).
+2Rimangono riservate al Consiglio di Stato le competenze di cui agli art. 3 cpv. 2 lett. b) e c), 21 cpv.
+2, 23, 31, 32 e 35 cpv. 2 Lcstup.1
 B. Delegato
 Art. 2
 Oltre alle competenze di cui all’art. 6 Lcstup il Delegato è competente a:
 a) coordinare i provvedimenti nel campo della tossicomania previsti dalla Lcstup e dal Piano
 cantonale degli interventi;
-b) promuovere, in proprio o con altri enti, attività di informazione, prevenzione e ricerca nel
-campo delle tossicomanie e, più in generale, delle dipendenze.
-C. Divisione della
-salute pubblica2
+b) promuovere, in proprio o con altri enti, attività di informazione, prevenzione e ricerca nel campo
+delle tossicomanie e, più in generale, delle dipendenze.
+C. Divisione della salute pubblica2
 Art. 33
-La Divisione della salute pubblica è competente a concedere i sussidi per le spese di
-cui agli art. 30 e 33 Lcstup superiori a 10'000.-- e fino a fr. 30’000.--.
+La Divisione della salute pubblica è competente a concedere i sussidi per le spese di cui
+agli art. 30 e 33 Lcstup superiori a 10'000.-- e fino a fr. 30’000.--.
 D. Ufficio di sanità
 Art. 3a4 L’Ufficio di sanità è competente a:
-a) concedere e revocare le autorizzazioni previste all’art. 14 Lcstup e 18 e 19 della Legge
+a) concedere e revocare le autorizzazioni previste all’art. 14 LStup e 18 e 19 della Legge
 cantonale;
 b) decidere sull’equivalenza delle formazioni di cui agli art. 22 e 35 Lcstup;
 c) vigilare sull’attività dei servizi ambulatoriali e dei centri residenziali.
@@ -62,24 +60,22 @@ Art. 4
 Il medico cantonale è competente a:
 a) ricevere le notificazioni dei casi di dipendenza da stupefacenti secondo l’art. 15 cpv. 1 LStup;
 b) segnalare all’Ufficio giuridico della circolazione i casi di cui all’art. 15a cpv. 6 LStup.
+c) concedere i sussidi per le spese di cui agli art. 30 e 33 Lcstup fino a fr. 10'000.--.7
 
-Cpv. modificato dal DE 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 126-167.
-Nota marginale modificata dal DE 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 126-167.
-3 Art. modificato dal DE 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 126-167.
-4 Art. introdotto dal DE 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 126-167.
+Cpv. modificato dal DE 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 126 e 167.
+Nota marginale modificata dal DE 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 126 e 167.
+3 Art. modificato dal DE 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 126 e 167.
+4 Art. introdotto dal DE 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 126 e 167.
 5 Art. abrogato dal R 17.8.2011; in vigore dal 1.9.2011 - BU 2011, 461; precedente modifica: BU 2011,
-126-167.
-6 Nota marginale modificata dal DE 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 126-167.
+126 e 167.
+6 Nota marginale modificata dal DE 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 126 e 167.
+7 Lett. introdotta dal R 17.8.2011; in vigore dal 1.9.2011 - BU 2011, 461.
 1
 2
 
 1
 
 822.110
-c)
-
-concedere i sussidi per le spese di cui agli art. 30 e 33 Lcstup fino a fr. 10'000.--.7
-
 G. Farmacista cantonale8
 Art. 5
 Il Farmacista cantonale è l’autorità competente a procedere ai controlli secondo gli artt.
@@ -91,8 +87,8 @@ A. Servizi ambulatoriali
 I. Definizione
 1È considerato servizio ambulatoriale l’ente strutturato che, allo scopo di offrire
 Art. 6
-prestazioni di cui all’art. 8 lett. b) Lcstup, accoglie una cerchia indeterminata di persone con
-problemi di tossicomania senza prevedere il loro pernottamento presso il servizio.
+prestazioni di cui all’art. 8 lett. b) Lcstup, accoglie una cerchia indeterminata di persone con problemi
+di tossicomania senza prevedere il loro pernottamento presso il servizio.
 2Sono considerati servizi ambulatoriali in particolare:
 a) i centri ambulatoriali che si occupano del collocamento in strutture residenziali di
 tossicodipendenti e del loro accompagnamento durante il percorso terapeutico e riabilitativo
@@ -121,33 +117,31 @@ d) conti di esercizio e patrimoniali;
 e) atto di costituzione dell’ente.
 2Ogni cambiamento rilevante per l’autorizzazione deve essere tempestivamente notificato
 all’autorità competente.
-3Per i servizi ambulatori socio-sanitari già autorizzati in base alla Legge sulla promozione della
-salute e il coordinamento sanitario (Legge sanitaria) fa stato tale autorizzazione.
+3Per i servizi ambulatori socio-sanitari già autorizzati in base alla legge sulla promozione della salute
+e il coordinamento sanitario (Legge sanitaria) fa stato tale autorizzazione.
 B. Centri residenziali
 I. Definizione
 1È considerato centro residenziale la struttura che, allo scopo di offrire prestazioni di cui
 Art. 10
-all’art. 8 lett. b) Lcstup, accoglie una cerchia indeterminata di persone con problemi di
-tossicomania e ne prevede il loro pernottamento presso il centro.
+all’art. 8 lett. b) Lcstup, accoglie una cerchia indeterminata di persone con problemi di tossicomania
+e ne prevede il loro pernottamento presso il centro.
 2Sono considerati centri residenziali in particolare:
 a) gli appartamenti protetti;
-b) le strutture di alloggio che offrono una dimora, un’assistenza concreta per i bisogni primari
-delle persone e un sostegno sociale e psicologico;
+b) le strutture di alloggio che offrono una dimora, un’assistenza concreta per i bisogni primari delle
+persone e un sostegno sociale e psicologico;
 c) i Centri di disintossicazione fisica;
 d) i Centri educativo-riabilitativi;
 e) i Centri terapeutico-riabilitativi;
-7
+f) i Centri di riabilitazione professionale ai sensi dell’Assicurazione federale per l’invalidità.
+3Lo stesso centro residenziale può condividere più di un orientamento terapeutico.
+4Ogni centro residenziale può avere più sedi operative residenziali.
 8
 
 2
 
-Lett. introdotta dal R 17.8.2011; in vigore dal 1.9.2011 - BU 2011, 461.
-Nota marginale modificata dal DE 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 126-167.
+Nota marginale modificata dal DE 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 126 e 167.
 
 822.110
-f) i Centri di riabilitazione professionale ai sensi dell’Assicurazione federale per l’invalidità.
-3Lo stesso centro residenziale può condividere più di un orientamento terapeutico.
-4Ogni centro residenziale può avere più sedi operative residenziali.
 II. Requisiti logistici
 Art. 11
 Richiamato l’art. 22 Lcstup, per poter svolgere la propria attività il centro residenziale
@@ -172,8 +166,8 @@ IV. Procedura
 1L’istanza di autorizzazione deve essere presentata al Dipartimento per il tramite del
 Art. 13
 Delegato ed essere corredata dai seguenti documenti:
-a) descrizione del concetto terapeutico e/o educativo nonché dell’attività e delle prestazioni
-offerte dal centro;
+a) descrizione del concetto terapeutico e/o educativo nonché dell’attività e delle prestazioni offerte
+dal centro;
 b) indicazione della capacità ricettiva;
 c) curriculum vitae del responsabile e titoli di studio;
 d) elenco del personale e relativa formazione;
@@ -182,8 +176,8 @@ f) conti d’esercizio e patrimoniali;
 g) atto di costituzione dell’ente.
 2Ogni cambiamento rilevante per l’autorizzazione deve essere tempestivamente notificato
 all’autorità competente.
-3Per i centri residenziali socio-sanitari già autorizzati in base alla Legge sulla promozione della
-salute e il coordinamento sanitario (Legge sanitaria) fa stato tale autorizzazione.
+3Per i centri residenziali socio-sanitari già autorizzati in base alla legge sulla promozione della salute
+e il coordinamento sanitario (Legge sanitaria) fa stato tale autorizzazione.
 C. Rapporto di attività
 1I servizi ambulatoriali e i centri residenziali autorizzati a esercitare ai sensi dell’art. 22
 Art. 14
@@ -205,13 +199,16 @@ A. Prevenzione
 Art. 16
 l’art. 8 lett. a) Lcstup sono concessi unicamente se le prestazioni previste rientrano negli
 orientamenti generali fissati dal Piano cantonale degli interventi.
+2Le richieste di sussidio devono essere presentate preventivamente all’Ufficio del Medico cantonale
+per mezzo degli appositi formulari e corredate dai seguenti documenti:9
+Cpv. modificato dal R 17.8.2011; in vigore dal 1.9.2011 - BU 2011, 461; precedente modifica: BU 2011,
+126 e 167.
+
+9
+
 3
 
 822.110
-2Le
-
-richieste di sussidio devono essere presentate preventivamente all’Ufficio del Medico
-cantonale per mezzo degli appositi formulari e corredate dai seguenti documenti:9
 a) descrizione dell’attività, dei suoi obiettivi, dei metodi e dei mezzi;
 b) preventivo;
 c) piano di finanziamento;
@@ -219,8 +216,7 @@ d) valutazione prevista.
 3A progetto ultimato devono essere presentati i seguenti documenti:
 a) resoconto dell’attività svolta e documentazione finanziaria (consuntivo);
 b) una valutazione del progetto.
-B. Spese d’investimento di servizi e
-centri ambulatoriali e residenziali
+B. Spese d’investimento di servizi e centri ambulatoriali e residenziali
 1Le domande tese a ottenere sussidi per le spese d’investimento vanno presentate in
 Art. 17
 conformità alle direttive emanate dal Dipartimento.
@@ -228,9 +224,9 @@ conformità alle direttive emanate dal Dipartimento.
 d’investimento.
 C. Spese d’esercizio di servizi ambulatoriali
 I. Calcolo
-1Il disavanzo d’esercizio è costituito dalle spese di gestione riconosciute dal
+1Il disavanzo d’esercizio è costituito dalle spese di gestione riconosciute dal Dipartimento
 Art. 18
-Dipartimento dedotti i ricavi relativi all’attività di esercizio.
+dedotti i ricavi relativi all’attività di esercizio.
 2In particolare sono assunte le seguenti spese:
 a) gli stipendi del personale riconosciuto dal Dipartimento, al massimo nella misura corrisposta
 dallo Stato ai suoi dipendenti con funzione analoga;
@@ -249,10 +245,9 @@ redatto da un Ufficio di revisione professionale;
 2. una statistica degli utenti;
 3. una relazione sull’attività svolta.
 2Questi atti devono essere allestiti conformemente ai piani contabili ufficiali.
-3Contro la decisione può essere interposto reclamo ai sensi dell’art. 4 cpv. 3 della L concernente le
-competenze organizzative del Consiglio di Stato e dei suoi Dipartimenti del 25 giugno 1928.
-D. Documentazione, ricerca, formazione
-del personale
+3Contro la decisione può essere interposto reclamo ai sensi dell’art. 4 cpv. 3 della legge concernente
+le competenze organizzative del Consiglio di Stato e dei suoi Dipartimenti del 25 giugno 1928.
+D. Documentazione, ricerca, formazione del personale
 Art. 20
 L’istanza per ottenere i sussidi deve essere presentata preventivamente al Dipartimento
 e deve contenere:
@@ -267,29 +262,18 @@ I. Centri situati nel Cantone
 Art. 21
 Richiamato l’art. 35 Lcstup, per ottenere il riconoscimento il Centro residenziale situato
 nel Cantone deve soddisfare i seguenti requisiti:
-Cpv. modificato dal R 17.8.2011; in vigore dal 1.9.2011 - BU 2011, 461; precedente modifica: BU 2011,
-126-167.
-9
-
+a) disporre di una descrizione dettagliata delle funzioni del personale in organico;
+b) disporre di un regolamento interno in cui si definiscano in particolare le modalità di informazione
+dell’ospite con riferimento alle prestazioni e ai servizi forniti, alle regole di vita comunitaria, alle
+regole concernenti la corrispondenza personale, alle misure di controllo e alle sanzioni;
+c) partecipare alle statistiche e fornire al Dipartimento informazioni e dati relativi al funzionamento
+dell’attività del centro e ai propri ospiti nel rispetto della protezione dei dati personali;
+d) aver implementato un sistema di gestione della qualità.
 4
 
 822.110
-a)
-b)
-
-c)
-d)
 e)
 
-disporre di una descrizione dettagliata delle funzioni del personale in organico;
-disporre di un regolamento interno in cui si definiscano in particolare le modalità di
-informazione dell’ospite con riferimento alle prestazioni e ai servizi forniti, alle regole di vita
-comunitaria, alle regole concernenti la corrispondenza personale, alle misure di controllo e alle
-sanzioni;
-partecipare alle statistiche e fornire al Dipartimento informazioni e dati relativi al
-funzionamento dell’attività del centro e ai propri ospiti nel rispetto della protezione dei dati
-personali;
-aver implementato un sistema di gestione della qualità.
 aver stipulato un contratto di prestazione con lo Stato.10
 
 2. Requisiti relativi al personale
@@ -298,8 +282,7 @@ Art. 22
 può essere definito in funzione delle prestazioni un rapporto numerico diverso.
 2Il direttore della struttura e i responsabili delle équipe devono possedere un’adeguata esperienza
 rispetto al profilo della struttura e alle sue dimensioni.
-II. Centri residenziali situati in altri Cantoni
-e all’estero
+II. Centri residenziali situati in altri Cantoni e all’estero
 1Per principio possono essere riconosciuti i centri residenziali fuori Cantone e all’estero
 Art. 23
 che adempiono i requisiti previsti per i centri residenziali situati nel Cantone.
@@ -311,8 +294,7 @@ III. Disposizioni comuni
 1. Procedura
 Art. 24
 L’istanza di riconoscimento deve essere presentata al Dipartimento per il tramite del
-Delegato ed essere corredata, a complemento di quanto previsto all’art. 13, dai seguenti
-documenti:
+Delegato ed essere corredata, a complemento di quanto previsto all’art. 13, dai seguenti documenti:
 a) la certificazione di qualità;
 b) tutta la documentazione pubblica inerente il centro residenziale (prospetti, regolamenti interni,
 ecc.);
@@ -328,8 +310,8 @@ B. Ente collocante
 I. Definizione
 1È considerato ente collocante l’antenna autorizzata ai sensi dell’art. 22 Lcstup.
 Art. 26
-2Possono fungere da ente collocante altri enti, purché dimostrino di soddisfare i requisiti previsti
-agli articoli 27 - 29 del presente regolamento.
+2Possono fungere da ente collocante altri enti, purché dimostrino di soddisfare i requisiti previsti agli
+articoli 27 - 29 del presente regolamento.
 II. Obblighi
 Art. 27
 L’ente collocante deve:
@@ -340,24 +322,24 @@ della persona tossicodipendente;
 d) designare per ogni collocamento un operatore responsabile di elaborare un piano terapeutico
 e di seguire il collocamento.
 III. Compiti del responsabile del piano terapeutico
-10
-
-Lett. introdotta dal R 22.9.2004; in vigore dal 1.1.2004 - BU 2004, 333.
-5
-
-822.110
 Art. 28
 L’operatore responsabile del piano terapeutico deve in particolare:
 a) allestire un’accurata documentazione relativa al collocamento;
 b) notificare tempestivamente ogni cambiamento al Delegato;
 c) preparare un piano di partecipazione finanziaria dettagliato secondo le direttive emanate dal
 Dipartimento;
-d) curare i contatti con la struttura in cui avviene il collocamento per quanto riguarda il
-programma di presa a carico;
+d) curare i contatti con la struttura in cui avviene il collocamento per quanto riguarda il programma
+di presa a carico;
 e) seguire regolarmente il collocato nel suo percorso terapeutico-riabilitativo;
 f) stabilire con l’équipe del centro residenziale un bilancio almeno trimestrale del piano
 terapeutico e/o riabilitativo e presentarne il relativo rapporto al Delegato.
 IV. Domanda di garanzia e/o assunzione delle spese
+10
+
+Lett. introdotta dal R 22.9.2004; in vigore dal 1.1.2004 - BU 2004, 333.
+5
+
+822.110
 1La domanda di garanzia e/o assunzione delle spese deve essere inoltrata dall’ente
 Art. 29
 collocante al Delegato prima dell’inizio del collocamento e deve contenere:
@@ -373,6 +355,7 @@ cpv. 1 deve contenere:
 a) la descrizione del centro con riferimento agli obiettivi e ai mezzi terapeutici;
 b) l’elenco e le qualifiche del personale;
 c) la descrizione dei motivi che giustificano il collocamento in tale centro.
+
 V. Garanzia di pagamento e assunzione delle spese
 Art. 30
 La garanzia di pagamento e l’assunzione delle spese sono concesse a tempo
@@ -388,8 +371,8 @@ I. Autorizzazione
 Art. 31
 I servizi ambulatoriali e i centri residenziali che hanno inoltrato l’istanza di autorizzazione
 entro il 1° maggio 2000 conformemente alla risoluzione governativa del 27 settembre 1999 e che al
-momento dell’entrata in vigore del presente regolamento non soddisfano i requisiti per
-l’ottenimento dell’autorizzazione hanno un periodo di 1 anno per conformarvisi.
+momento dell’entrata in vigore del presente regolamento non soddisfano i requisiti per l’ottenimento
+dell’autorizzazione hanno un periodo di 1 anno per conformarvisi.
 II. Riconoscimento
 1I centri residenziali riconosciuti in base al diritto previgente e che intendono ottenere il
 Art. 32
@@ -398,19 +381,14 @@ vigore del presente Regolamento.
 2Essi hanno un periodo di 2 anni per conformarsi alle nuove disposizioni.
 B. Entrata in vigore
 Art. 33
-Il presente regolamento è pubblicato sul Bollettino ufficiale delle leggi e degli atti
-esecutivi ed entra immediatamente in vigore.13
+Il presente regolamento è pubblicato sul Bollettino ufficiale delle leggi e degli atti esecutivi
+ed entra immediatamente in vigore.13
+Pubblicato nel BU 2002, 312.
 
-Capitolo introdotto dal DE 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 126-167.
-Art. introdotto dal DE 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 126-167.
+Capitolo introdotto dal DE 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 126 e 167.
+Art. introdotto dal DE 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 126 e 167.
 13 Entrata in vigore: 6 settembre 2002 - BU 2002, 312.
 11
 12
 
 6
-
-822.110
-
-Pubblicato nel BU 2002, 312.
-
-7
