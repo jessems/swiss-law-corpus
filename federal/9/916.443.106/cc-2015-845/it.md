@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2023-06-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20230621/it/xml/fedlex-data-admin-ch-eli-cc-2015-845-20230621-it-xml-2.xml"
+version: "2023-07-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20230729/it/xml/fedlex-data-admin-ch-eli-cc-2015-845-20230729-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>concernente l’importazione, il transito e l’esportazion
 
 (OITE-PT-DFI)
 
-del 18 novembre 2015 (Stato 21 giugno 2023)
+del 18 novembre 2015 (Stato 29 luglio 2023)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -163,9 +163,9 @@ Allegato 1
 | 100. Regolamento di esecuzione <br>(UE) 2020/2236 | Regolamento di esecuzione (UE) 2020/2236 della Commissione, del 16 dicembre 2020, recante modalità di applicazione dei regolamenti (UE) 2016/429 e (UE) 2017/625 del Parlamento europeo e del Consiglio per quanto riguarda i modelli di certificati sanitari per l’ingresso nell’Unione e i movimenti all’interno dell’Unione di partite di animali acquatici e di determinati prodotti di origine animale ottenuti da animali acquatici nonché la certificazione ufficiale relativa a tali certificati e che abroga il regolamento (CE) n. 1251/2008, GU L 442 del 30.12.2020, pag. 410; modificato da ultimo dal regolamento di esecuzione (UE) 2023/516, GU L 71 del 9.3.2023, pag. 27. |
 | [tab]101. ... |  |
 | 102. Regolamento di esecuzione (UE) 2021/403 | Regolamento di esecuzione (UE) 2021/403 della Commissione, del 24 marzo 2021, recante modalità di applicazione dei regolamenti (UE) 2016/429 e (UE) 2017/625 del Parlamento europeo e del Consiglio per quanto riguarda i modelli di certificati sanitari e i modelli di certificati sanitari/ufficiali per l’ingresso nell’Unione e i movimenti tra Stati membri di partite di determinate categorie di animali terrestri e del relativo materiale germinale nonché la certificazione ufficiale relativa a tali certificati e che abroga la decisione 2010/470/UE, GU L 113 del 31.3.2021, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2023/308, GU L 40 del 10.2.2023, pag. 1. |
-| 103. Regolamento di esecuzione (UE) 2021/404 | Regolamento di esecuzione (UE) 2021/404 della Commissione, del 24 marzo 2021, che stabilisce gli elenchi di paesi terzi, territori o loro zone da cui è autorizzato l’ingresso nell’Unione di animali, materiale germinale e prodotti di origine animale conformemente al regolamento (UE) 2016/429 del Parlamento europeo e del Consiglio, GU L 114 del 31.3.2021, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2023/1153, GU L 152 del 13.6.2023, pag. 7. |
+| 103. Regolamento di esecuzione (UE) 2021/404 | Regolamento di esecuzione (UE) 2021/404 della Commissione, del 24 marzo 2021, che stabilisce gli elenchi di paesi terzi, territori o loro zone da cui è autorizzato l’ingresso nell’Unione di animali, materiale germinale e prodotti di origine animale conformemente al regolamento (UE) 2016/429 del Parlamento europeo e del Consiglio, GU L 114 del 31.3.2021, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2023/1466, GU L 180 del 17.7.2023, pag. 28. |
 | 104. Regolamento di esecuzione (UE) 2021/405 | Regolamento di esecuzione (UE) 2021/405 della Commissione, del 24 marzo 2021, che istituisce gli elenchi dei paesi terzi o loro regioni da cui è autorizzato l’ingresso nell’Unione di determinati animali e merci destinati al consumo umano in conformità al regolamento (UE) 2017/625 del Parlamento europeo e del Consiglio, GU L 114 del 31.3.2021, pag. 118; modificato da ultimo dal regolamento di esecuzione (UE) 2023/514, GU L 71 del 9.3.2023, pag. 11. |
-| 105. Regolamento di esecuzione (UE) 2021/1533 | Regolamento di esecuzione (UE) 2021/1533 della Commissione del 17 settembre 2021 che impone condizioni speciali per l’importazione di alimenti per animali e prodotti alimentari originari del Giappone o da esso spediti, a seguito dell’incidente alla centrale nucleare di Fukushima e che abroga il regolamento di esecuzione (UE) 2016/6, versione della GU L 330 del 20.9.2021, pag. 72. |
+| [tab]105. ... |  |
 | 106. Regolamento di<br>esecuzione (UE)<br>2021/1938 | Decisione di esecuzione (UE) 2021/1938 della Commissione del 9 novembre 2021 che stabilisce il modello di documento di identificazione per i movimenti a carattere non commerciale di uccelli da compagnia verso uno Stato membro da un territorio o un paese terzo e che abroga la decisione 2007/25/CE, versione della GU L 396 del 10.11.2021, pag. 47. |
 | 107. Regolamento<br>di esecuzione<br>(UE) 2022/478 | Regolamento di esecuzione (UE) 2022/478 della Commissione, del 24 marzo 2022, relativo al mantenimento di misure di protezione sulle importazioni di molluschi bivalvi originari della Turchia destinati al consumo umano, versione della GU L 98 del 25.3.2022, pag. 54. |
 | 108. Decisione<br>di esecuzione<br>(UE) 2022/575 | Decisione di esecuzione (UE) 2022/575 della Commissione, del 6 aprile 2022, relativa a misure di emergenza volte a impedire l’introduzione nell’Unione dell’afta epizootica tramite partite di fieno e paglia provenienti da paesi terzi o territori e che abroga il regolamento di esecuzione (UE) 2020/2208, versione della GU L 109 dell’8.4.2022, pag. 69. |
