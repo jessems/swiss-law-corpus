@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/469"
 title: "Protokoll vom 4. April 2014 zur Änderung des Abkommens über strafbare und bestimmte andere an Bord von Luftfahrzeugen begangene Handlungen"
 lang: "de"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/469/20210801/de/xml/fedlex-data-admin-ch-eli-cc-2021-469-20210801-de-xml-2.xml"
+version: "2023-07-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/469/20230731/de/xml/fedlex-data-admin-ch-eli-cc-2021-469-20230731-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Protokoll <br>zur Änderung des Abkommens über strafbare <br>und bestimmte ande
 
 Abgeschlossen in Montreal am 4. April 2014 <br>Von der Bundesversammlung genehmigt am 18. Dezember 2020[^1] <br>Beitrittsurkunde von der Schweiz hinterlegt am 10. Juni 2021 <br>In Kraft getreten für die Schweiz am 1. August 2021
 
-(Stand am 1. August 2021)
+(Stand am 31. Juli 2023)
 
 Die Vertragsstaaten dieses Protokolls –
 
@@ -219,11 +219,13 @@ Geschehen zu Montreal am vierten April zweitausendvierzehn in englischer, arabis
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 20. Juli 2021
+Geltungsbereich am 31. Juli 2023
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten | 19. Juni | 2017 B | 1. Januar | 2020 |
+| Angola | 4. Oktober | 2022 | 1. Dezember | 2022 |
+| Armenien | 17. Februar | 2022 B | 1. April | 2022 |
 | Bahrain | 26. Februar | 2016 B | 1. Januar | 2020 |
 | Botsuana | 30. April | 2021 B | 1. Juni | 2021 |
 | Côte d’Ivoire | 31. Juli | 2017 | 1. Januar | 2020 |
@@ -234,28 +236,40 @@ Geltungsbereich am 20. Juli 2021
 | Gambia | 15. Februar | 2021 B | 1. April | 2021 |
 | Ghana | 4. Juni | 2018 B | 1. Januar | 2020 |
 | Guyana | 10. Juni | 2016 B | 1. Januar | 2020 |
+| Honduras | 23. August | 2021 B | 1. Oktober | 2021 |
 | Jordanien | 10. Juni | 2016 | 1. Januar | 2020 |
 | Kasachstan | 14. Februar | 2019 B | 1. Januar | 2020 |
 | Katar | 12. Juni | 2020 | 1. August | 2020 |
+| Kenia | 7. Oktober | 2022 B | 1. Dezember | 2022 |
 | Kongo (Brazzaville) | 5. Februar | 2015 | 1. Januar | 2020 |
 | Kuba | 21. Oktober | 2020 B | 1. Dezember | 2020 |
 | Kuwait | 11. Dezember | 2018 | 1. Januar | 2020 |
+| Luxemburg | 19. November | 2021 B | 1. Januar | 2022 |
 | Malaysia | 7. März | 2019 | 1. Januar | 2020 |
 | Malta | 29. Juni | 2016 B | 1. Januar | 2020 |
 | Mosambik | 17. August | 2016 B | 1. Januar | 2020 |
 | Niederlande | 4. März | 2021 | 1. Mai | 2021 |
 | Karibische Gebiete (Bonaire, Sint Eustatius und Saba) | 4. März | 2021 | 1. Mai | 2021 |
+| Niger | 7. März | 2022 | 1. Mai | 2022 |
 | Nigeria | 26. November | 2019 | 1. Januar | 2020 |
+| Oman | 9. Februar | 2023 B | 1. April | 2023 |
 | Paraguay | 7. August | 2019 | 1. Januar | 2020 |
+| Peru | 28. September | 2022 B | 1. November | 2022 |
 | Portugal | 24. Oktober | 2017 B | 1. Januar | 2020 |
+| Ruanda | 9. Dezember | 2021 B | 1. Februar | 2022 |
+| Rumänien | 17. Mai | 2022 | 1. Juli | 2022 |
+| Russland | 17. August | 2021 B | 1. Oktober | 2021 |
 | Schweiz | 10. Juni | 2021 B | 1. August | 2021 |
 | Senegal | 4. Juli | 2018 | 1. Januar | 2020 |
+| Sierra Leone | 7. Oktober | 2022 | 1. Dezember | 2022 |
 | Singapur | 25. September | 2018 B | 1. Januar | 2020 |
 | St. Kitts und Nevis | 5. Oktober | 2020 B | 1. Dezember | 2020 |
 | Türkei | 14. März | 2019 | 1. Januar | 2020 |
 | Uganda | 28. November | 2017 B | 1. Januar | 2020 |
 | Uruguay | 5. Juni | 2019 B | 1. Januar | 2020 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtorganisation: www.icao.int/ > Français > Recueil des traités > Current lists of parties to multilateral air law treaties oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.[tab] |  |  |  |  |
+| Vereinigte Arabische Emirate | 7. März | 2023 | 1. Mai | 2023 |
+| Zypern | 10. Mai | 2023 B | 1. Juli | 2023 |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtorganisation: www.icao.int > Français > Recueil des traités > Current lists of parties to multilateral air law treaties oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.[tab] |  |  |  |  |
 
 [^1]: AS 2021 468
 [^2]: SR 0.748.710.1

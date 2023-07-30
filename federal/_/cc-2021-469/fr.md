@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/469"
 title: "Protocole du 4 avril 2014 portant amendement de la Convention relative aux infractions et à certains autres actes survenant à bord des aéronefs"
 lang: "fr"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/469/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-2021-469-20210801-fr-xml-2.xml"
+version: "2023-07-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/469/20230731/fr/xml/fedlex-data-admin-ch-eli-cc-2021-469-20230731-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Protocole <br>portant amendement de la Convention relative <br>aux infractions e
 
 Conclu à Montréal le 4 avril 2014 <br>Approuvé par l’Assemblée fédérale le 18 décembre 2020[^1] <br>Instrument d’adhésion déposé par la Suisse le 10 juin 2021 <br>Entré en vigueur pour la Suisse le 1<sup>er</sup> août 2021
 
-(Etat le 1<sup>er</sup> août 2021)
+(État le 31 juillet 2023)
 
 Les États parties au présent Protocole,
 
@@ -38,7 +38,7 @@ Le présent Protocole porte amendement de la Convention relative aux infractions
 
 L’art. 1, par. 3, de la Convention est remplacé par ce qui suit:
 
-«Art. 1
+«*Art. 1*
 
 <sup>3.</sup>
 
@@ -51,7 +51,7 @@ Aux fins de la présente Convention:
 
 L’art. 2 de la Convention est remplacé par ce qui suit:
 
-«Art. 2
+«*Art. 2*
 
 Sans préjudice des dispositions de l’art. 4 et sous réserve des exigences de la sécurité de l’aéronef et des personnes ou des biens à bord, aucune disposition de la présente Convention ne peut être interprétée comme autorisant ou prescrivant l’application de quelque mesure que ce soit dans le cas d’infractions à des lois pénales de caractère politique ou fondées sur la discrimination pour tout motif comme la race, la religion, la nationalité, l’origine ethnique, l’opinion politique ou le genre.»
 
@@ -59,7 +59,7 @@ Sans préjudice des dispositions de l’art. 4 et sous réserve des exigences de
 
 L’art. 3 de la Convention est remplacé par ce qui suit:
 
-«Art. 3
+«*Art. 3*
 
 <sup>1.</sup> L’État d’immatriculation de l’aéronef est compétent pour connaître des infractions commises et actes accomplis à bord.
 
@@ -86,7 +86,7 @@ L’art. 3 de la Convention est remplacé par ce qui suit:
 
 Le texte ci-après est ajouté en tant qu’art. 3<sup>bis</sup> de la Convention:
 
-«Art. 3<sup>bis</sup>
+«*Art.* *3**<sup>bis</sup>*
 
 Si un État contractant, exerçant sa compétence au titre de l’art. 3, a été informé ou a appris autrement qu’un ou plusieurs autres États contractants mènent une enquête, une poursuite ou une instance judiciaire concernant les mêmes infractions ou actes, ledit État contractant consulte, le cas échéant, ces autres États contractants aux fins de coordonner leurs actions. Les obligations du présent article sont sans préjudice des obligations qui incombent à un État contractant en vertu de 1’art. 13.»
 
@@ -98,7 +98,7 @@ L’art. 5, par. 2, de la Convention est supprimé.
 
 L’art. 6 de la Convention est remplacé par ce qui suit:
 
-«Art. 6
+«*Art. 6*
 
 <sup>1.</sup>
 
@@ -118,7 +118,7 @@ Lorsque le commandant d’aéronef est fondé à croire qu’une personne a comm
 
 L’art. 9 de la Convention est remplacé par ce qui suit:
 
-«Art. 9
+«*Art. 9*
 
 <sup>1.</sup> Lorsque le commandant d’aéronef est fondé à croire qu’une personne a accompli à bord de l’aéronef un acte qui, selon lui, constitue une infraction grave, il peut remettre ladite personne aux autorités compétentes de tout État contractant sur le territoire duquel atterrit l’aéronef.
 
@@ -130,7 +130,7 @@ L’art. 9 de la Convention est remplacé par ce qui suit:
 
 L’art. 10 de la Convention est remplacé par ce qui suit:
 
-«Art. 10
+«*Art. 10*
 
 Si les mesures prises sont conformes à la présente Convention, ni le commandant d’aéronef, ni un autre membre de l’équipage, ni un passager, ni un agent de sûreté en vol, ni le propriétaire, ni l’exploitant de l’aéronef, ni la personne pour le compte de laquelle le vol a été effectué, ne peuvent être tenus responsables dans une procédure engagée en raison d’un préjudice subi par la personne qui a fait l’objet de ces mesures.»
 
@@ -138,7 +138,7 @@ Si les mesures prises sont conformes à la présente Convention, ni le commandan
 
 Le texte ci-après est ajouté en tant qu’art. 15<sup>bis</sup> de la Convention:
 
-«Art. 15<sup>bis</sup>
+«*Art. 15**<sup>bis</sup>*
 
 <sup>1.</sup>
 
@@ -153,7 +153,7 @@ Tout État contractant est encouragé à prendre les mesures nécessaires pour e
 
 L’art. 16, par 1, de la Convention est remplacé par ce qui suit:
 
-«Art. 16
+«*Art. 16*
 
 Les infractions commises à bord d’aéronefs sont considérées, aux fins d’extradition entre les États contractants, comme ayant été commises tant au lieu de leur perpétration que sur le territoire des États contractants qui doivent établir leur compétence conformément aux dispositions des par. 2 et 2<sup>bis</sup> de l’art. 3.»
 
@@ -161,7 +161,7 @@ Les infractions commises à bord d’aéronefs sont considérées, aux fins d’
 
 L’art. 17 de la Convention est remplacé par ce qui suit:
 
-«Art. 17
+«*Art. 17*
 
 <sup>1.</sup> En prenant des mesures d’enquête ou d’arrestation ou en exerçant de toute autre manière leur compétence à l’égard d’une infraction commise à bord d’un aéronef, les États contractants doivent dûment tenir compte de la sécurité et des autres intérêts de la navigation aérienne et doivent agir de manière à éviter de retarder sans nécessité l’aéronef, les passagers, les membres de l’équipage ou les marchandises.
 
@@ -171,7 +171,7 @@ L’art. 17 de la Convention est remplacé par ce qui suit:
 
 Le texte ci-après est ajouté en tant qu’art. 18<sup>bis</sup> de la Convention:
 
-«Art. 18<sup>bis</sup>
+«*Art. 18**<sup>bis</sup>*
 
 Aucune disposition de la présente Convention n’exclut le droit de chercher à recouvrer, conformément au droit national, des dommages-intérêts auprès d’une personne débarquée ou remise conformément aux dispositions de l’art. 8 ou 9, respectivement.»
 
@@ -219,43 +219,57 @@ Fait à Montréal le quatrième jour du mois d’avril de l’an deux mille quat
 
 (Suivent les signatures)
 
-Champ d’application le 20 juillet 2021
+Champ d’application le 31 juillet 2023
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
+| Angola | 4 octobre | 2022 | 1<sup>er</sup> décembre | 2022 |
+| Arménie | 17 février | 2022 A | 1<sup>er</sup> avril | 2022 |
 | Bahreïn | 26 février | 2016 A | 1<sup>er</sup> janvier | 2020 |
 | Botswana | 30 avril | 2021 A | 1<sup>er</sup> juin | 2021 |
+| Chypre | 10 mai | 2023 A | 1<sup>er</sup> juillet | 2023 |
 | Congo (Brazzaville) | 5 février | 2015 | 1<sup>er</sup> janvier | 2020 |
-| Cuba | 21 octobre | 2020 A | 1<sup>er</sup> décembre | 2020 |
 | Côte d’Ivoire | 31 juillet | 2017 | 1<sup>er</sup> janvier | 2020 |
+| Cuba | 21 octobre | 2020 A | 1<sup>er</sup> décembre | 2020 |
+| Égypte | 19 juin | 2017 A | 1<sup>er</sup> janvier | 2020 |
+| Émirats arabes unis | 7 mars | 2023 | 1<sup>er</sup> mai | 2023 |
 | Finlande | 28 juin | 2021 | 1<sup>er</sup> août | 2021 |
 | France * | 25 mars | 2021 | 1<sup>er</sup> mai | 2021 |
-| Égypte | 19 juin | 2017 A | 1<sup>er</sup> janvier | 2020 |
 | Gabon | 1<sup>er</sup> décembre | 2015 A | 1<sup>er</sup> janvier | 2020 |
 | Gambie | 15 février | 2021 A | 1<sup>er</sup> avril | 2021 |
 | Ghana | 4 juin | 2018 A | 1<sup>er</sup> janvier | 2020 |
 | Guyana | 10 juin | 2016 A | 1<sup>er</sup> janvier | 2020 |
+| Honduras | 23 août | 2021 A | 1<sup>er</sup> octobre | 2021 |
 | Jordanie | 10 juin | 2016 | 1<sup>er</sup> janvier | 2020 |
 | Kazakhstan | 14 février | 2019 A | 1<sup>er</sup> janvier | 2020 |
+| Kenya | 7 octobre | 2022 A | 1<sup>er</sup> décembre | 2022 |
 | Koweït | 11 décembre | 2018 | 1<sup>er</sup> janvier | 2020 |
+| Luxembourg | 19 novembre | 2021 A | 1<sup>er</sup> janvier | 2022 |
 | Malaisie | 7 mars | 2019 | 1<sup>er</sup> janvier | 2020 |
 | Malte | 29 juin | 2016 A | 1<sup>er</sup> janvier | 2020 |
 | Mozambique | 17 août | 2016 A | 1<sup>er</sup> janvier | 2020 |
+| Niger | 7 mars | 2022 | 1<sup>er</sup> mai | 2022 |
 | Nigéria | 26 novembre | 2019 | 1<sup>er</sup> janvier | 2020 |
+| Oman | 9 février | 2023 A | 1<sup>er</sup> avril | 2023 |
 | Ouganda | 28 novembre | 2017 A | 1<sup>er</sup> janvier | 2020 |
 | Paraguay | 7 août | 2019 | 1<sup>er</sup> janvier | 2020 |
 | Pays-Bas | 4 mars | 2021 | 1<sup>er</sup> mai | 2021 |
 | Partie caraïbe (Bonaire, <br>Sint Eustatius et Saba) | 4 mars | 2021 | 1<sup>er</sup> mai | 2021 |
+| Pérou | 28 septembre | 2022 A | 1<sup>er</sup> novembre | 2022 |
 | Portugal | 24 octobre | 2017 A | 1<sup>er</sup> janvier | 2020 |
 | Qatar | 12 juin | 2020 | 1<sup>er</sup> août | 2020 |
 | République dominicaine | 21 juin | 2016 | 1<sup>er</sup> janvier | 2020 |
+| Roumanie | 17 mai | 2022 | 1<sup>er</sup> juillet | 2022 |
+| Russie | 17 août | 2021 A | 1<sup>er</sup> octobre | 2021 |
+| Rwanda | 9 décembre | 2021 A | 1<sup>er</sup> février | 2022 |
 | Saint-Kitts-et-Nevis | 5 octobre | 2020 A | 1<sup>er</sup> décembre | 2020 |
+| Sénégal | 4 juillet | 2018 | 1<sup>er</sup> janvier | 2020 |
+| Sierra Leone | 7 octobre | 2022 | 1<sup>er</sup> décembre | 2022 |
 | Singapour | 25 septembre | 2018 A | 1<sup>er</sup> janvier | 2020 |
 | Suisse | 10 juin | 2021 A | 1<sup>er</sup> août | 2021 |
-| Sénégal | 4 juillet | 2018 | 1<sup>er</sup> janvier | 2020 |
 | Turquie | 14 mars | 2019 | 1<sup>er</sup> janvier | 2020 |
 | Uruguay | 5 juin | 2019 A | 1<sup>er</sup> janvier | 2020 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation Internationale de l’Aviation Civile (OACI): www.icao.int/ > Français > Recueil des traités > Current lists of parties to multilateral air law treaties ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.[tab] |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation Internationale de l’Aviation Civile (OACI): www.icao.int > Français > Recueil des traités > Current lists of parties to multilateral air law treaties ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.[tab] |  |  |  |  |
 
 [^1]: RO 2021 468
 [^2]: RS 0.748.710.1
