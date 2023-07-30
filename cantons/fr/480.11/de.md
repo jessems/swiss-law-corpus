@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "480.11"
 title: "Reglement über die kulturellen Angelegenheiten"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/220523/de"
+version: "2023-07-31"
+source: "https://www.lexfind.ch/tolv/231240/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5946"
 format: "pdf"
 ---
 
 480.11
 Reglement über die kulturellen Angelegenheiten (KAR)
-vom 10.12.2007 (Fassung in Kraft getreten am 01.07.2022)
+vom 10.12.2007 (Fassung in Kraft getreten am 31.07.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 24. Mai 1991 über die kulturellen Angelegenheiten (KAG);
@@ -203,8 +203,7 @@ hauptberuflich tätig.
 d) Die Gesuchstellerin oder der Gesuchsteller kann mindestens die Hälfte
 der Gesamtkosten des Schaffensprojekts finanzieren.
 3
-Die Vergabe von Schaffensbeiträgen an anerkannte Theatergruppen wird in
-einer eigenen Verordnung geregelt.
+…
 Art. 13
 Mehrjahres-Schaffensbeitrag
 1
@@ -670,6 +669,7 @@ Beschluss
 04.07.2022
 04.07.2022
 04.07.2022
+06.07.2023
 
 Berührtes Element
 Erlass
@@ -704,6 +704,7 @@ Art. 34f Abs. 1
 Art. 34f Abs. 2
 Art. 34g Abs. 2
 Art. 34g Abs. 2a
+Art. 12 Abs. 3
 
 Änderungstyp
 Grunderlass
@@ -738,6 +739,7 @@ geändert
 geändert
 geändert
 eingefügt
+aufgehoben
 
 Inkrafttreten
 01.01.2008
@@ -772,6 +774,7 @@ Inkrafttreten
 01.07.2022
 01.07.2022
 01.07.2022
+31.07.2023
 
 Quelle (ASF seit 2002)
 2007_119
@@ -806,6 +809,7 @@ Quelle (ASF seit 2002)
 2022_087
 2022_087
 2022_087
+2023_064
 
 Inkrafttreten
 01.01.2008
@@ -815,10 +819,9 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.09.2012
+31.07.2023
 01.07.2010
 01.10.2011
-01.06.2019
-01.06.2019
 
 Quelle (ASF seit 2002)
 2007_119
@@ -828,10 +831,9 @@ Quelle (ASF seit 2002)
 2011_016
 2011_016
 2012_063
+2023_064
 2010_097
 2011_073
-2019_037
-2019_037
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -842,10 +844,9 @@ Art. 8 Abs. 2
 Art. 11
 Art. 12
 Art. 12
+Art. 12 Abs. 3
 Art. 15
 Art. 15
-Art. 15 Abs. 1, e)
-Art. 15 Abs. 1, f)
 
 Änderungstyp
 Grunderlass
@@ -855,10 +856,9 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 geändert
 geändert
-eingefügt
-eingefügt
 
 Beschluss
 10.12.2007
@@ -868,10 +868,9 @@ Beschluss
 22.02.2011
 22.02.2011
 02.07.2012
+06.07.2023
 21.09.2010
 13.09.2011
-28.05.2019
-28.05.2019
 
 15
 
@@ -879,6 +878,8 @@ Beschluss
 
 Kulturelle Angelegenheiten – R
 Berührtes Element
+Art. 15 Abs. 1, e)
+Art. 15 Abs. 1, f)
 Art. 15 Abs. 1, g)
 Art. 18
 Art. 25
@@ -903,6 +904,8 @@ Art. 34g Abs. 2a
 
 Änderungstyp
 eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
@@ -925,6 +928,8 @@ geändert
 eingefügt
 
 Beschluss
+28.05.2019
+28.05.2019
 24.09.2019
 21.09.2010
 22.02.2011
@@ -950,6 +955,8 @@ Beschluss
 16
 
 Inkrafttreten
+01.06.2019
+01.06.2019
 01.10.2019
 01.07.2010
 01.01.2011
@@ -973,6 +980,8 @@ Inkrafttreten
 01.07.2022
 
 Quelle (ASF seit 2002)
+2019_037
+2019_037
 2019_077
 2010_097
 2011_016

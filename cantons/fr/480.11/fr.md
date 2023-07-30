@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "480.11"
 title: "Reglement über die kulturellen Angelegenheiten"
 lang: "fr"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/220523/fr"
+version: "2023-07-31"
+source: "https://www.lexfind.ch/tolv/231240/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5946"
 format: "pdf"
 ---
 
 480.11
 Règlement sur les affaires culturelles (RAC)
-du 10.12.2007 (version entrée en vigueur le 01.07.2022)
+du 10.12.2007 (version entrée en vigueur le 31.07.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 24 mai 1991 sur les affaires culturelles (LAC);
@@ -211,7 +211,7 @@ b) le projet envisagé est jugé digne d'intérêt;
 c) le requérant ou la requérante doit justifier d'une formation professionnelle achevée et exercer une part prépondérante de son activité professionnelle dans le domaine d'expression concerné;
 d) le requérant ou la requérante doit être en mesure de financer au minimum la moitié du coût total du projet de création.
 3
-L'octroi d'aides ponctuelles à la création en faveur des compagnies théâtrales confirmées fait l'objet d'une ordonnance séparée.
+…
 Art. 13
 Aide pluriannuelle à la création
 1
@@ -690,6 +690,7 @@ Elément touché
 04.07.2022
 04.07.2022
 04.07.2022
+06.07.2023
 
 Acte
 Art. 15
@@ -723,6 +724,7 @@ Art. 34f al. 1
 Art. 34f al. 2
 Art. 34g al. 2
 Art. 34g al. 2a
+Art. 12 al. 3
 
 Type de
 modification
@@ -758,6 +760,7 @@ modifié
 modifié
 modifié
 introduit
+abrogé
 
 Entrée en
 vigueur
@@ -793,6 +796,7 @@ vigueur
 01.07.2022
 01.07.2022
 01.07.2022
+31.07.2023
 
 Source (ROF depuis 2002)
 
@@ -805,8 +809,7 @@ vigueur
 01.01.2011
 01.01.2011
 01.09.2012
-01.07.2010
-01.10.2011
+31.07.2023
 
 Source (ROF depuis 2002)
 
@@ -842,6 +845,7 @@ Source (ROF depuis 2002)
 2022_087
 2022_087
 2022_087
+2023_064
 
 Tableau des modifications – Par article
 Elément touché
@@ -852,8 +856,7 @@ Art. 8 al. 2
 Art. 11
 Art. 12
 Art. 12
-Art. 15
-Art. 15
+Art. 12 al. 3
 
 Type de
 modification
@@ -864,8 +867,7 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
+abrogé
 
 Adoption
 10.12.2007
@@ -875,8 +877,7 @@ Adoption
 22.02.2011
 22.02.2011
 02.07.2012
-21.09.2010
-13.09.2011
+06.07.2023
 
 15
 
@@ -887,13 +888,14 @@ Adoption
 2011_016
 2011_016
 2012_063
-2010_097
-2011_073
+2023_064
 
 480.11
 
 Affaires culturelles – R
 Elément touché
+Art. 15
+Art. 15
 Art. 15 al. 1, e)
 Art. 15 al. 1, f)
 Art. 15 al. 1, g)
@@ -920,6 +922,8 @@ Art. 34g al. 2a
 
 Type de
 modification
+modifié
+modifié
 introduit
 introduit
 introduit
@@ -945,6 +949,8 @@ modifié
 introduit
 
 Adoption
+21.09.2010
+13.09.2011
 28.05.2019
 28.05.2019
 24.09.2019
@@ -973,6 +979,8 @@ Adoption
 
 Entrée en
 vigueur
+01.07.2010
+01.10.2011
 01.06.2019
 01.06.2019
 01.10.2019
@@ -998,6 +1006,8 @@ vigueur
 01.07.2022
 
 Source (ROF depuis 2002)
+2010_097
+2011_073
 2019_037
 2019_037
 2019_077
