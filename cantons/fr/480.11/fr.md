@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "480.11"
 title: "Reglement über die kulturellen Angelegenheiten"
 lang: "fr"
-version: "2022-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/480.11/versions/7517/show_as_json"
+version: "2023-07-31"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/480.11/versions/7800/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5946"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur les affaires culturelles
 
 (RAC)
 
-du 10.12.2007 (version entrée en vigueur le 01.07.2022)
+du 10.12.2007 (version entrée en vigueur le 31.07.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -144,7 +144,7 @@ Arrête:
 - c) le requérant ou la requérante doit justifier d'une formation professionnelle achevée et exercer une part prépondérante de son activité professionnelle dans le domaine d'expression concerné;
 - d) le requérant ou la requérante doit être en mesure de financer au minimum la moitié du coût total du projet de création.
 
-<sup>3</sup> L'octroi d'aides ponctuelles à la création en faveur des compagnies théâtrales confirmées fait l'objet d'une ordonnance séparée.
+<sup>3</sup> …
 
 ###### Art. 13 Aide pluriannuelle à la création
 
@@ -451,6 +451,7 @@ Arrête:
 | 04.07.2022 | Art. 34f al. 2 | modifié | 01.07.2022 | 2022_087 |
 | 04.07.2022 | Art. 34g al. 2 | modifié | 01.07.2022 | 2022_087 |
 | 04.07.2022 | Art. 34g al. 2a | introduit | 01.07.2022 | 2022_087 |
+| 06.07.2023 | Art. 12 al. 3 | abrogé | 31.07.2023 | 2023_064 |
 
 # Tableau des modifications – Par article
 
@@ -463,6 +464,7 @@ Arrête:
 | Art. 11 | modifié | 22.02.2011 | 01.01.2011 | 2011_016 |
 | Art. 12 | modifié | 22.02.2011 | 01.01.2011 | 2011_016 |
 | Art. 12 | modifié | 02.07.2012 | 01.09.2012 | 2012_063 |
+| Art. 12 al. 3 | abrogé | 06.07.2023 | 31.07.2023 | 2023_064 |
 | Art. 15 | modifié | 21.09.2010 | 01.07.2010 | 2010_097 |
 | Art. 15 | modifié | 13.09.2011 | 01.10.2011 | 2011_073 |
 | Art. 15 al. 1, e) | introduit | 28.05.2019 | 01.06.2019 | 2019_037 |
