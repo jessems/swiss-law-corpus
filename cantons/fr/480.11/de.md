@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "480.11"
 title: "Reglement über die kulturellen Angelegenheiten"
 lang: "de"
-version: "2022-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/480.11/versions/7517/show_as_json"
+version: "2023-07-31"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/480.11/versions/7800/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5946"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die kulturellen Angelegenheiten
 
 (KAR)
 
-vom 10.12.2007 (Fassung in Kraft getreten am 01.07.2022)
+vom 10.12.2007 (Fassung in Kraft getreten am 31.07.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -144,7 +144,7 @@ beschliesst:
 - c) Die Gesuchstellerin oder der Gesuchsteller verfügt auf dem betreffenden Gebiet über eine abgeschlossene Berufsausbildung und ist darin hauptberuflich tätig.
 - d) Die Gesuchstellerin oder der Gesuchsteller kann mindestens die Hälfte der Gesamtkosten des Schaffensprojekts finanzieren.
 
-<sup>3</sup> Die Vergabe von Schaffensbeiträgen an anerkannte Theatergruppen wird in einer eigenen Verordnung geregelt.
+<sup>3</sup> …
 
 ###### Art. 13 Mehrjahres-Schaffensbeitrag
 
@@ -451,6 +451,7 @@ beschliesst:
 | 04.07.2022 | Art. 34f Abs. 2 | geändert | 01.07.2022 | 2022_087 |
 | 04.07.2022 | Art. 34g Abs. 2 | geändert | 01.07.2022 | 2022_087 |
 | 04.07.2022 | Art. 34g Abs. 2a | eingefügt | 01.07.2022 | 2022_087 |
+| 06.07.2023 | Art. 12 Abs. 3 | aufgehoben | 31.07.2023 | 2023_064 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -463,6 +464,7 @@ beschliesst:
 | Art. 11 | geändert | 22.02.2011 | 01.01.2011 | 2011_016 |
 | Art. 12 | geändert | 22.02.2011 | 01.01.2011 | 2011_016 |
 | Art. 12 | geändert | 02.07.2012 | 01.09.2012 | 2012_063 |
+| Art. 12 Abs. 3 | aufgehoben | 06.07.2023 | 31.07.2023 | 2023_064 |
 | Art. 15 | geändert | 21.09.2010 | 01.07.2010 | 2010_097 |
 | Art. 15 | geändert | 13.09.2011 | 01.10.2011 | 2011_073 |
 | Art. 15 Abs. 1, e) | eingefügt | 28.05.2019 | 01.06.2019 | 2019_037 |
