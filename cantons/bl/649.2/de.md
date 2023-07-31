@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "649.2"
 title: "Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/222435/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/239703/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1953"
 format: "pdf"
 ---
@@ -16,9 +16,10 @@ format: "pdf"
 Regionales Schulabkommen über die gegenseitige
 Aufnahme von Auszubildenden und Ausrichtung von
 Beiträgen (RSA 2009)
-Vom 19. August 2008 (Stand 1. August 2022)
+Vom 19. August 2008 (Stand 1. August 2023)
 Zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn, Wallis und Zürich, nachfolgend Abkommenskantone
 genannt, wird folgendes Abkommen getroffen:
+
 1 Allgemeine Bestimmungen
 Art. 1
 Zweck
@@ -270,7 +271,7 @@ Dieses Abkommen tritt durch Beschluss der Konferenz der Abkommenskantone auf Beg
 Bedingung für das Inkrafttreten ist, dass mindestens 5 Kantone den Beitritt
 zum RSA 2009 erklärt haben.
 3
-Das Regionale Schulabkommen (RSA 2000) 1) über die gegenseitige Aufnahme von Auszubildenden zwischen den Kantonen Aargau, Basel-Landschaft,
+Das Regionale Schulabkommen (RSA 2000)1) über die gegenseitige Aufnahme von Auszubildenden zwischen den Kantonen Aargau, Basel-Landschaft,
 Basel-Stadt, Bern, Freiburg, Luzern, Solothurn und Zürich wird mit der Liste
 der beitragsberechtigten Schulen vom 1. August 2008 auf den Zeitpunkt des
 Inkrafttretens2) des neuen Abkommens durch Beschluss der Konferenz der Abkommenskantone aufgehoben.
@@ -317,8 +318,8 @@ GS 37.0189
 
 8
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -337,6 +338,16 @@ Erlass
 Erstfassung
 
 GS 37.0189
+
+30.03.2023
+
+01.08.2023
+
+Anhang II
+
+Inhalt geändert
+
+GS 2024.024
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -349,7 +360,7 @@ GS 37.0189
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -366,6 +377,16 @@ Erlass
 Erstfassung
 
 GS 37.0189
+
+Anhang II
+
+30.03.2023
+
+01.08.2023
+
+Inhalt geändert
+
+GS 2024.024
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -390,6 +411,5 @@ Anhang II: Listen der beitragsberechtigten Schulen und
 Ausbildungslehrgänge der Kantone Aargau, BaselLandschaft, Basel-Stadt, Bern, Freiburg, Jura, Luzern,
 Solothurn, Wallis und Zürich RSA 2009
 
-Die Listen der beitragsberechtigten Schulen und Ausbildungslehrgänge können
-auf der entsprechenden Webseite der NW EDK http://www.nwedk.ch/regionales-schulabkommen unter den dort am linken Rand aufgeführten RSA-Listen zu
-den entsprechenden Schuljahren eingesehen werden.
+Die Listen der für das Schuljahr 2023/2024 beitragsberechtigten Schulen und
+Ausbildungslehrgänge in den Abkommenskantonen können auf der entsprechenden Webseite der NW EDK http://www.nwedk.ch/regionales-schulabkommen unter den dort am linken Rand aufgeführten RSA-Listen SJ 23/24 eingesehen werden.
