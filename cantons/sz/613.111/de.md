@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "613.111"
 title: "Weisungen über die Unterrichtsorganisation an der Volksschule"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/230394/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/245264/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16697"
 format: "pdf-layout"
 ---
@@ -21,11 +21,11 @@ beschliesst:
 
 # I. Allgemeines
 
-###### § 1 Geltungsbereich
+###### § 1[^3] Geltungsbereich
 
 <sup>1</sup> Diese Weisungen gelten für alle Schularten der öffentlichen Volksschule mit Ausnahme der Sonderschule.
 
-<sup>2</sup> Sie regeln den Kindergarten, die Primarstufe mit Primarschule und Einführungsklasse sowie die Sekundarstufe I mit Sekundar- und Realklassen bzw. Stammklassen A und B.
+<sup>2</sup> Sie regeln den Zyklus 1 (1. und 2. Kindergartenjahr, 1. und 2. Primarklasse, Einführungsklasse), den Zyklus 2 (3. bis 6. Primarklasse) sowie den Zyklus 3 (1. bis 3. Klasse der Sekundarstufe I).
 
 <sup>3</sup> Das sonderpädagogische Angebot wird in einem separaten Erlass geregelt.
 
@@ -39,7 +39,7 @@ beschliesst:
 
 Für die Unterrichtstätigkeit gelten die vom Erziehungsrat erlassenen Lehrpläne und ergänzenden Vorgaben.
 
-###### § 4[^3] Lehrmittel, Materialien
+###### § 4[^4] Lehrmittel, Materialien
 
 <sup>1</sup> Der Erziehungsrat legt für einzelne Fächer und Klassen die obligatorischen Lehrmittel fest. Diese sind im Unterricht gemäss Lehrplananforderungen einzusetzen. Als Ergänzung und in den übrigen Fächern können zusätzliche geeignete Lehrmittel eingesetzt werden.
 
@@ -51,15 +51,15 @@ Für die Unterrichtstätigkeit gelten die vom Erziehungsrat erlassenen Lehrplän
 
 # II. Kindergarten
 
-###### § 5[^4] Eintritt
+###### § 5[^5] Eintritt
 
-<sup>1</sup> Jedes Kind, das am 31. Mai das 5. Altersjahr zurückgelegt hat, besucht im nächsten Schuljahr den obligatorischen Kindergarten. Vollendet das Kind bis 31. Juli das 5. Altersjahr, ist es zum Schuleintritt berechtigt. Vollendet das Kind das 5. Altersjahr nach dem 31. März, können die Erziehungsberechtigten es um ein Jahr in der Schulpflicht zurückstellen. Sie haben ihren Entscheid um vorzeitigen Schuleintritt oder Rückstellung dem Schulrat bis 31. Januar schriftlich mitzuteilen.
+<sup>1</sup> Jedes Kind, das am 31. Mai das 5. Altersjahr zurückgelegt hat, besucht im nächsten Schuljahr das zweite Kindergartenjahr. Vollendet das Kind bis 31. Juli das 5. Altersjahr, ist es zum Schuleintritt berechtigt. Vollendet das Kind das 5. Altersjahr nach dem 31. März, können die Erziehungsberechtigten es um ein Jahr in der Schulpflicht zurückstellen. Sie haben ihren Entscheid um vorzeitigen Schuleintritt oder Rückstellung dem Schulrat bis 31. Januar schriftlich mitzuteilen.
 
-<sup>2</sup> Die Gemeinden führen einen altersgemischten Zweijahreskindergarten mit reduziertem Pensum für den jüngeren Jahrgang. Der Stichtag ist im freiwilligen Jahr des Zweijahreskindergartens um ein Jahr vorverlegt. Kinder, die bis am 31. Juli das 4. Altersjahr vollenden, sind zum Eintritt berechtigt.
+<sup>2</sup> Die Gemeinden führen einen altersgemischten Zweijahreskindergarten mit reduziertem Pensum im ersten Kindergartenjahr. Der Stichtag ist im ersten Kindergartenjahr um ein Jahr vorverlegt. Kinder, die bis am 31. Juli das 4. Altersjahr vollenden, sind zum Eintritt berechtigt. Ein früherer Eintritt in das erste Kindergartenjahr ist nicht möglich.
 
-<sup>3</sup> Das erste Jahr des Zweijahreskindergartens ist freiwillig und unentgeltlich. Nach der Aufnahme sind die Kinder zum regelmässigen Besuch verpflichtet.
+<sup>3</sup> Das erste Kindergartenjahr ist freiwillig und unentgeltlich. Nach der Aufnahme sind die Kinder zum regelmässigen Besuch verpflichtet.
 
-###### § 6[^5] Unterrichtszeit, Alternieren
+###### § 6[^6] Unterrichtszeit, Alternieren
 
 <sup>1</sup> Die wöchentliche Unterrichtszeit für das Kindergartenkind beträgt im Regelkindergarten 24 Lektionen. Die Unterrichtszeit ist auf höchstens sieben Halbtage zu verteilen. Es gilt im Weiteren die Blockzeitenregelung gemäss Gesetz.
 
@@ -75,9 +75,9 @@ Für die Unterrichtstätigkeit gelten die vom Erziehungsrat erlassenen Lehrplän
 
 <sup>2</sup> Der Schulrat entscheidet über die Aufteilung der Empfangs- und Entlassungszeit.
 
-# III. Primarstufe
+# III. Primarschule[^7]
 
-###### § 8[^6] a) Unterrichtszeit
+###### § 8[^8] a) Unterrichtszeit
 
 <sup>1</sup> Im Sinne einer offenen Lektionentafel wird der Unterricht fächerübergreifend in fünf Blöcken mit entsprechenden Fachbereichen erteilt:
 
@@ -113,7 +113,7 @@ Block A Sprachen mit Deutsch (inkl. Schrift/Tastaturschreiben, Medien), Englisch
 
 \* Der Religionsunterricht ist kein obligatorischer Bestandteil der Lektionentafel. Er wird von den Landeskirchen organisiert und finanziert.
 
-###### § 9[^7] b) Verteilung der Unterrichtszeit
+###### § 9[^9] b) Verteilung der Unterrichtszeit
 
 <sup>1</sup> Am Vormittag gilt die Blockzeitenregelung gemäss Gesetz. Die Unterrichtszeit umfasst vier Lektionen plus eine angemessene Pause.
 
@@ -121,7 +121,7 @@ Block A Sprachen mit Deutsch (inkl. Schrift/Tastaturschreiben, Medien), Englisch
 
 <sup>3</sup> Der Schulrat entscheidet nach Anhören der Lehrpersonen über das Alternieren und das Teamteaching in der ersten und zweiten Primarklasse. Es können in der ersten Primarklasse insgesamt vier, in der zweiten Primarklasse insgesamt zwei Unterrichtslektionen dafür eingesetzt werden.
 
-<sup>4</sup> Bei kurzfristigen Schulausfällen hat der Schulträger für den ersten Tag eine Betreuung zu organisieren.
+<sup>4</sup> Bei kurzfristigen Schulausfällen hat die Schulleitung für den ersten Tag eine Betreuung zu organisieren.
 
 ###### § 10 Einführungsklasse – a) Ziel und Inhalt
 
@@ -129,7 +129,7 @@ Block A Sprachen mit Deutsch (inkl. Schrift/Tastaturschreiben, Medien), Englisch
 
 <sup>2</sup> Die Einführungsklasse vermittelt die Lerninhalte der ersten Klasse in zwei Schuljahren.
 
-###### § 11[^8] b) Zuweisung
+###### § 11[^10] b) Zuweisung
 
 Über die Zuweisung in die Einführungsklasse entscheidet die Schulleitung nach Anhören der Erziehungsberechtigten und der Kindergartenlehrperson. Kommt keine Einigung über die Zuweisung zustande, ist eine Abklärung durch die Abteilung Schulpsychologie vorzunehmen.
 
@@ -147,64 +147,61 @@ Block A Sprachen mit Deutsch (inkl. Schrift/Tastaturschreiben, Medien), Englisch
 
 # IV. Sekundarstufe I
 
-###### § 14[^9] Organisationsform: Zwei Modelle
+###### § 14[^11] Organisationsform
 
-<sup>1</sup> Für die dreiteilige Sekundarstufe I gilt folgende Gliederung: Sekundarschule mit höheren Ansprüchen (erfüllt den Grundanspruch der Kompetenzen des Lehrplans und arbeitet im erweiterten Bereich), Realschule mit mittleren Ansprüchen (erfüllt den Grundanspruch der Kompetenzen) und Werkschule mit Grundansprüchen (orientiert sich am Grundanspruch der Kompetenzen).
+<sup>1</sup> Die Organisationsform muss das Profil A (erweiterte Anforderungen), das Profil B (Grundansprüche) und das Profil C (Anstreben der Grundansprüche) abdecken.
 
-<sup>2</sup> Für die kooperative Sekundarstufe I gilt folgende Gliederung: Stammklassen A, B und C sowie Niveauabteilungen A und B in den Fächern Mathematik, Französisch und Englisch. Das Niveau A mit höheren Ansprüchen erfüllt den Grundanspruch der Kompetenzen des Lehrplans und arbeitet im erweiterten Bereich, das Niveau B mit mittleren Ansprüchen erfüllt den Grundanspruch der Kompetenzen. In der Regel arbeiten mehrere Stammklassen als Betriebseinheit zusammen. Bei einer grossen Schülerzahl kann bei den Niveaufächern eine zusätzliche Abteilung geführt werden.
+<sup>2</sup> Zentrale und verbindliche Grundlagen der gesamtschulischen Organisationsform bilden der Lehrplan 21 und der Schwyzer Qualitätsrahmen für die Volksschulen.
 
-| Stammkl. A mit höheren Ansprüchen Mathematik, Französisch, Englisch, Deutsch, Realien und alle weiteren Fächer | Stammkl. B mit Grund- | mit mittleren Ansprüchen Mathematik, ansprüchen Französisch, Deutsch, Realien und | Stammkl. C Englisch, alle weiteren Fächer |
-|---|---|---|---|
-| Mathematik | A |  |  |
-| Mathematik | B |  |  |
-| Französisch | A |  |  |
-| Französisch | B |  |  |
-| Englisch | A |  |  |
-| Englisch | B |  |  |
+<sup>3</sup> Klassen im Profil C orientieren sich am Grundanspruch der Kompetenzen des Lehrplans. Sie sind besondere Klassen im Rahmen des sonderpädagogischen Angebots und werden in den entsprechenden Weisungen geregelt.
 
-# Stütz- und Förderkurse
+###### § 15[^12] Durchlässigkeit
 
-<sup>3</sup> Die Werkschule bzw. Stammklasse C orientieren sich am Grundanspruch der Kompetenzen des Lehrplans. Sie sind besondere Klassen im Rahmen des sonderpädagogischen Angebots und werden in den entsprechenden Weisungen geregelt.
+<sup>1</sup> Die Durchlässigkeit ist in allen Organisationsformen zu gewährleisten.
 
-###### § 15[^10] Durchlässigkeit
+<sup>2</sup> Sie ist Bestandteil des Schullaufbahnentscheides.
 
-<sup>1</sup> Die kooperative Sekundarstufe I ist durchlässig. Schülerinnen und Schüler können bei entsprechenden Leistungen ohne Zeitverlust in die nächst höhere Stammklasse oder in das höhere Niveau aufsteigen oder sie werden bei ungenügenden Leistungen in die nächst tiefere Stammklasse oder in das tiefere Niveau abgestuft. Für Stütz- und Förderkurse kann ausserhalb der Stundentafel maximal eine Lektion pro Klasse zusätzlich eingesetzt werden.
+<sup>3</sup> Mit einem Umstufungsverfahren – basierend auf dem Schullaufbahnentscheid
 
-<sup>2</sup> Die dreiteilige Sekundarstufe I gestaltet das erste Jahr durchlässig. Mit einem geregelten Aufstufungsverfahren werden alle Schülerinnen und Schüler überprüft, um den geeigneten eine Aufstufung in den nächst höheren Schultyp ohne Zeitverlust zu ermöglichen. Unterstützend kann dazu im ersten Jahr ein Förderpool eingesetzt werden, der max. 1 Jahreslektion pro 1. Realschulklasse umfasst. In kleineren Schulorten umfasst dieser Pool max. 2 Jahreslektionen.
+- – werden alle Schülerinnen und Schüler überprüft, um das geeignete Profil ohne Zeitverlust zu erreichen. Unterstützend kann dazu im ersten Jahr ein Förderpool eingesetzt werden, der max. 1 Jahreslektion pro 1. Profil B-Klasse umfasst. In kleineren Schulorten umfasst dieser Pool max. 2 Jahreslektionen.
 
-###### § 16[^11] Unterrichtszeit
+###### § 16[^13] Unterrichtszeit
 
 <sup>1</sup> Die wöchentliche Unterrichtszeit für die einzelnen Klassen setzt sich gemäss nachstehender Lektionentafel zusammen. Eine Lektion entspricht 45 Minuten.
 
-| Klasse Fachbereiche | 1. |  | 2. |  | 3. |  |  |  |
-|---|---|---|---|---|---|---|---|---|
-|  | Sek KOS | Real | Sek KOS | Real | Sek KOS (A) |  | Real KOS (B) |  |
-|  |  |  |  |  | Obl | WF | Obl | WF |
-| Sprachen |  |  |  |  |  |  |  |  |
-| – Deutsch | 4 | 4–5 | 4 | 4–5 | 4–5 |  | 6–7 |  |
-| – Französisch | 3–4\* | 3–4\* | 3–4\* | 2\* | mind. 3 | 3–4 |  | 2–3 |
-| – Englisch | 2–3 | 2–3 | 2–3 | 2–3 |  | 3–4 |  | 2–3 |
-| – Italienisch |  |  |  |  |  | 3 |  | 3 |
-| \*Ersatzprogramm | 3–4\* | 3–4\* | 3–4\* | 2\* |  |  |  |  |
-| Mathematik |  |  |  |  |  |  |  |  |
-| – Mathematik | 5–6 | 5–6 | 5–6 | 5–6 | 6–7 |  | 6–7 |  |
-| – Techn. Zeichnen |  |  |  |  |  | 1–2 |  | 1–2 |
-| Natur, Mensch, Gesellschaft |  |  |  |  |  |  |  |  |
-| – Lebenskunde – Berufliche Orientierung – Ethik, Relig., Gemeinsch. | 2 | 2 | 2 | 2 | 1 |  | 1 |  |
-| – Natur und Technik | 2 | 2 | 2–3 | 2–3 | 2 | 2 | 2/3\*\* | 2 |
-| – Räume, Zeiten, Gesellsch. | 3 | 3 | 2 | 2 | 4 |  | 4 |  |
-| – Medien und Informatik | 1 | 1 | 1 | 1 |  | 1–2 |  | 1–2 |
-| Musik, Gestalten, Sport |  |  |  |  |  |  |  |  |
-| – Musik | 1 | 1 | 1 | 1 |  | 1–2 |  | 1–2 |
-| – Bildn. Gestalten | 2 | 2 | 2 | 3 |  | 2 |  | 2 |
-| – Textil. & Techn. Gestalten | 3 | 3 |  |  |  | 2–3 |  | 2–3 |
-| – Wirtschaft, Arbeit, Haush. |  |  | 4 | 4 |  | 2–4 |  | 2–4 |
-| – Bewegung und Sport | 3 | 3 | 3 | 3 | 3 |  | 3 |  |
-| Flexible Lektionen | 3 | 3 | 3 | 3 | 3 |  | 3 |  |
-|  |  |  |  |  | 25 | 5–8 | 24/25\*\* | 6–9 |
-| Verbindliche Lektionenzahl | 34 | 35 | 35 | 35 | 30–33 | 30–33 / 31–33\*\* |  |  |
+| Klasse Fachbereiche | 1. Profil A/B | 2. Profil A/B | 3. |  |  |  |
+|---|---|---|---|---|---|---|
+|  |  |  | Profil A |  | Profil B |  |
+|  |  |  | Obl | WF | Obl | WF |
+| Sprachen |  |  |  |  |  |  |
+| – Deutsch | 4 | 4 | 4 |  | 6 |  |
+| – Französisch | 3–4\* | 3–4\* | mind. 3 | 3–4 |  | 3–4 |
+| – Englisch | 2–3 | 2–3 |  | 3–4 |  | 3–4 |
+| – Italienisch |  |  |  | 3 |  | 3 |
+| \*Ersatzprogramm | 3–4 | 3–4 |  |  |  |  |
+| Mathematik |  |  |  |  |  |  |
+| – Mathematik | 5–6 | 5–6 | 6 |  | 6 |  |
+| – technisches Zeichnen |  |  |  | 1–2 |  | 1–2 |
+| Natur, Mensch, Gesellschaft |  |  |  |  |  |  |
+| – Lebenskunde – Berufliche Orientierung – Ethik, Religionen, Gemeinschaft | 2 | 2 | 1–2 |  | 1–2 |  |
+| – Natur und Technik | 2 | 2–3 | 2 | 2 | 2 | 2 |
+| – Räume, Zeiten, Gesellschaften | 3 | 2 | 4 |  | 4 |  |
+| – Medien und Informatik | 1 | 1 |  | 1–2 |  | 1–2 |
+| Musik, Gestalten, Sport |  |  |  |  |  |  |
+| – Musik | 1 | 1 |  | 1–2 |  | 1–2 |
+| – Bildnerisches Gestalten | 2 | 2 |  | 2 |  | 2 |
+| – Textiles und Techn. Gestalten | 3 |  |  | 2–3 |  | 2–3 |
+| – Wirtschaft, Arbeit, Haushalt |  | 4 |  | 2–4 |  | 2–4 |
+| – Bewegung und Sport | 3 | 3 | 3 |  | 3 |  |
+| – Projektunterricht/Profilbildung |  |  | 2–3 |  | 2–3 |  |
+| – Flexible Lektionen | 3 | 3 |  |  |  |  |
+|  |  |  | 26 | 8–10 | 25 | 9–11 |
+| Verbindliche Lektionenzahl | 34 | 34 | 34–36 | 34–36 |  |  |
 
-KOS = Kooperative Sekundarstufe I WF = Wahlfachangebot Obl = Obligatorische Lektionen \* Sekundarschule und Stammklasse A: Französisch obligatorisch; Realschule und Stammklasse B: Französisch Wahlfach oder Ersatzprogramm (vor allem Sprachen und Mathematik) \*\* tieferer Wert: KOS B / höherer Wert: Realschule
+| Obl = Obligatorische Lektionen | WF = Wahlfachangebot |
+|---|---|
+
+\* Profil A: Französisch obligatorisch; Profil B: Französisch Wahlfach oder Ersatzprogramm. Das Ersatzprogramm Französisch wird primär für Deutsch und Mathematik eingesetzt. Ein Einsatz ist auch für den Bereich «Gestalten» möglich.
 
 <sup>2</sup> Die flexiblen Lektionen können auf der Grundlage eines vom Kanton bewilligten Konzepts zur bedarfsgerechten individuellen Förderung der Schülerinnen und Schüler eingesetzt werden (z.B. klassenübergreifend). Ohne Konzept sind anstelle der flexiblen Lektionen die kursiv und fett gedruckten Lektionenzahlen verbindlich.
 
@@ -212,23 +209,23 @@ KOS = Kooperative Sekundarstufe I WF = Wahlfachangebot Obl = Obligatorische Lekt
 
 <sup>4</sup> Für den Religionsunterricht stellt die Schule den Landeskirchen innerhalb der Unterrichtszeit eine Lektion zur Verfügung. Der Schulrat kann eine Lösung mit Religionstagen oder -halbtagen anstelle von Einzellektionen bewilligen. Zusätzlich können die Landeskirchen in Absprache mit den Schulen bis zu 15 Lektionen für religiöse Bildung beanspruchen. Der Religionsunterricht und die Zusatzlektionen werden von den Landeskirchen organisiert und finanziert.
 
-###### § 17[^12] Verteilung der Unterrichtszeit
+###### § 17[^14] Verteilung der Unterrichtszeit
 
-Die Unterrichtszeit ist grundsätzlich auf neun Halbtage zu verteilen und um die Wochenmitte durch einen schulfreien Nachmittag zu unterbrechen. Die tägliche Maximalbelastung der Schülerinnen und Schüler wird auf neun Lektionen bzw. mit Hauswirtschaftsunterricht auf zehn Lektionen festgelegt. In begründeten Fällen kann die Abteilung Schulcontrolling Ausnahmen bewilligen.
+Die Unterrichtszeit ist grundsätzlich auf neun Halbtage zu verteilen und um die Wochenmitte durch einen schulfreien Nachmittag zu unterbrechen. Die tägliche Maximalbelastung der Schülerinnen und Schüler wird auf neun Lektionen bzw. mit dem Fach Wirtschaft, Arbeit, Haushalt auf zehn Lektionen festgelegt. In begründeten Fällen kann die Abteilung Schulcontrolling Ausnahmen bewilligen.
 
-###### § 18 Einführung der kooperativen Sekundarstufe I
+###### § 18[^15] Wechsel zu einer anderen Organisationsform
 
-<sup>1</sup> Der Schulträger kann einen Wechsel von der dreiteiligen zur kooperativen Sekundarstufe I beschliessen. Er legt die Organisationsform auf Antrag des Schulrates fest. Die Lehrerschaft ist vorgängig anzuhören.
+<sup>1</sup> Der Bezirksrat kann einen Wechsel zu einer anderen Organisationsform beschliessen. Er legt die Organisationsform auf Antrag des Schulrates fest. Die Lehrerschaft ist vorgängig anzuhören.
 
-<sup>2</sup> Die Einführung der kooperativen Sekundarstufe I beginnt mit einem Vorbereitungsjahr und wird von einer Basisgruppe vorbereitet. Diese ist verantwortlich für den gestaffelten, jahrgangsweisen Wechsel. Die Leitungsperson und die Mitglieder sind entsprechend ihrem Aufwand mit Wochenlektionen aus dem Schulentwicklungspool zu entlasten.
+<sup>2</sup> Die Einführung einer neuen Organisationsform beginnt mit einem Vorbereitungsjahr und wird von einer Basisgruppe vorbereitet.
 
-<sup>3</sup> Ist die kooperative Sekundarstufe I eingeführt, gilt sie mindestens für sechs Jahre.
+<sup>3</sup> Ist eine neue Organisationsform eingeführt, gilt diese mindestens für sechs Jahre.
 
-###### § 19 Abschlussjahr
+###### § 19[^16] Abschlussjahr
 
-<sup>1</sup> Das Abschlussjahr der obligatorischen Schulzeit ist ein Übergangsjahr zwischen der Volksschule und der weiteren beruflichen oder schulischen Laufbahn der Jugendlichen. Diese besondere Situation der 3. Klasse der Sekundarstufe I erfordert erweiterte Möglichkeiten in der methodisch-didaktischen Gestaltung.
+<sup>1</sup> Das Abschlussjahr der obligatorischen Schulzeit bereitet auf die weitere berufliche oder schulische Laufbahn vor und erfordert erweiterte Möglichkeiten in der methodisch-didaktischen Gestaltung.
 
-<sup>2</sup> Die Wahlfächer und die Wahlpflichtfächer können bei beiden Modellen typenübergreifend durchgeführt werden.
+<sup>2</sup> Die Wahlfächer und Wahlpflichtfächer können profil- und klassenübergreifend durchgeführt werden.
 
 <sup>3</sup> Im Rahmen der geltenden Lektionentafel können bis 15% der Unterrichtszeit für den interessenspezifischen Projektunterricht eingesetzt werden. Dieser wird in der Regel mit einer Abschlussarbeit beendet.
 
@@ -236,33 +233,37 @@ Die Unterrichtszeit ist grundsätzlich auf neun Halbtage zu verteilen und um die
 
 ###### § 20 Inkrafttreten
 
-<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/07 in Kraft.[^13]
+<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/07 in Kraft.[^17]
 
 <sup>2</sup> Mit ihrem Inkrafttreten werden folgende Erlasse aufgehoben:
 
-- – Weisungen über die Führung von Kindergärten vom 3. April 1974[^14]
-- – Weisungen über die Einführungsklassen vom 3. Februar 1988[^15]
-- – Weisungen über die Unterrichtsfächer und den Lehrplan an der Primarschule vom 18. März 1993[^16]
-- – Weisungen über die Lehrmittel an der Volksschule vom 18. Dezember 1974[^17]
-- – Weisungen zur Orientierungsschule vom 5. Juni 2002[^18]
+- – Weisungen über die Führung von Kindergärten vom 3. April 1974[^18]
+- – Weisungen über die Einführungsklassen vom 3. Februar 1988[^19]
+- – Weisungen über die Unterrichtsfächer und den Lehrplan an der Primarschule vom 18. März 1993[^20]
+- – Weisungen über die Lehrmittel an der Volksschule vom 18. Dezember 1974[^21]
+- – Weisungen zur Orientierungsschule vom 5. Juni 2002[^22]
 
 <sup>3</sup> Die Weisungen werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-73 mit Berichtigung vom 23. November 2006 (Abl 2006 2123), mit Änderungen vom 2. Juli 2008 (GS 22-23c), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98), vom 10. Juni 2014 (ERB Anpassung von Erlassen betreffend Reform der Sekundarstufe I, GS 24-45a), vom 18. September 2014 (ERB Entlastungspaket 2014-2017, GS 24-26a), vom 24. April 2015 (Weisungen für das kantonale Schulcontrolling, GS 24-42c), vom 3. Dezember 2015 (GS 24-98), vom 23. September 2016 (GS 24-97) und vom 26. April 2021 (GS 26-45).
+[^1]: GS 21-73 mit Berichtigung vom 23. November 2006 (Abl 2006 2123), mit Änderungen vom 2. Juli 2008 (GS 22-23c), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98), vom 10. Juni 2014 (ERB Anpassung von Erlassen betreffend Reform der Sekundarstufe I, GS 24-45a), vom 18. September 2014 (ERB Entlastungspaket 2014-2017, GS 24-26a), vom 24. April 2015 (Weisungen für das kantonale Schulcontrolling, GS 24-42c), vom 3. Dezember 2015 (GS 24-98), vom 23. September 2016 (GS 24-97), vom 26. April 2021 (GS 26-45) und vom 26. Juni 2023 (GS 27-10).
 [^2]: SRSZ 611.210.
-[^3]: Abs. 2 in der Fassung vom 2. Juli 2008.
-[^4]: Abs. 1 und 2 in der Fassung vom 26. April 2021.
-[^5]: Abs. 1 in der Fassung vom 12. Dezember 2013; Abs. 2 in der Fassung vom 3. Dezember 2015.
-[^6]: Abs. 1 in der Fassung vom 3. Dezember 2015; Abs. 3 in der Fassung vom 26. April 2021.
-[^7]: Abs. 1 in der Fassung vom 12. Dezember 2013; Abs. 2 in der Fassung vom 24. April 2015; Abs. 3 in der Fassung vom 26. April 2021.
-[^8]: Fassung vom 2. Juli 2008.
-[^9]: Fassung vom 23. September 2016.
-[^10]: Abs. 2 in der Fassung vom 10. Juni 2014.
-[^11]: Berichtigte Fassung vom 23. November 2006; Abs. 2 neu eingefügt am 10. Juni 2014, bisheriger Abs. 2 wird zu Abs. 3 und bisheriger Abs. 3 wird zu Abs. 4; Abs. 1 und 2 in der Fassung vom 3. Dezember 2015.
-[^12]: Fassung vom 24. April 2015.
-[^13]: 1. August 2006 (Abl 2006 1111); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10), vom 10. Juni 2014 am 1. August 2015 (Abl 2015 1369), vom 18. September 2014 am 1. August 2015 (Abl 2015 228), vom 24. April 2015 am 1. August 2015 (Abl 2015 1190), vom 3. Dezember 2015 am 1. August 2017 (§§ 6 und 8) bzw. 1. August 2018 (§ 16, Abl 2017 538), vom 23. September 2016 am 1. August 2018 (Abl 2017 535) und vom 26. April 2021 am 1. August 2021 (§§ 5 und 9, Abl 2021 1347) bzw. 1. August 2022 (§ 8 Abs. 3) in Kraft getreten.
-[^14]: GS 16-407.
-[^15]: GS 17-763.
-[^16]: GS 18-333.
-[^17]: GS 16-613.
-[^18]: GS 20-229.
+[^3]: Abs. 2 in der Fassung vom 26. Juni 2023.
+[^4]: Abs. 2 in der Fassung vom 2. Juli 2008.
+[^5]: Abs. 1 bis 3 in der Fassung vom 26. Juni 2023.
+[^6]: Abs. 1 in der Fassung vom 12. Dezember 2013; Abs. 2 in der Fassung vom 3. Dezember 2015.
+[^7]: Haupttitel in der Fassung vom 26. Juni 2023.
+[^8]: Abs. 1 in der Fassung vom 3. Dezember 2015; Abs. 3 in der Fassung vom 26. April 2021.
+[^9]: Abs. 1 in der Fassung vom 12. Dezember 2013; Abs. 2 in der Fassung vom 24. April 2015; Abs. 3 in der Fassung vom 26. April 2021; Abs. 4 in der Fassung vom 26. Juni 2023.
+[^10]: Fassung vom 2. Juli 2008.
+[^11]: Überschrift, Abs. 1 bis 3 in der Fassung vom 26. Juni 2023.
+[^12]: Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 26. Juni 2023.
+[^13]: Berichtigte Fassung vom 23. November 2006; Abs. 2 neu eingefügt am 10. Juni 2014, bisheriger Abs. 2 wird zu Abs. 3 und bisheriger Abs. 3 wird zu Abs. 4; Abs. 2 in der Fassung vom 3. Dezember 2015; Abs. 1 in der Fassung vom 26. Juni 2023.
+[^14]: Abs. 1 in der Fassung vom 26. Juni 2023.
+[^15]: Überschrift, Abs. 1 bis 3 in der Fassung vom 26. Juni 2023.
+[^16]: Abs. 1 und 2 in der Fassung vom 26. Juni 2023.
+[^17]: 1. August 2006 (Abl 2006 1111); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10), vom 10. Juni 2014 am 1. August 2015 (Abl 2015 1369), vom 18. September 2014 am 1. August 2015 (Abl 2015 228), vom 24. April 2015 am 1. August 2015 (Abl 2015 1190), vom 3. Dezember 2015 am 1. August 2017 (§§ 6 und 8) bzw. 1. August 2018 (§ 16, Abl 2017 538), vom 23. September 2016 am 1. August 2018 (Abl 2017 535), vom 26. April 2021 am 1. August 2021 (§§ 5 und 9, Abl 2021 1347) bzw. 1. August 2022 (§ 8 Abs. 3) und vom 26. Juni 2023 am 1. August 2023 (Abl 2023 1589) in Kraft getreten.
+[^18]: GS 16-407.
+[^19]: GS 17-763.
+[^20]: GS 18-333.
+[^21]: GS 16-613.
+[^22]: GS 20-229.
