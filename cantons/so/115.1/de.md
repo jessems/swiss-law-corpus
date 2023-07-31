@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "115.1"
 title: "Gesetz über die wirkungsorientierte Verwaltungsführung"
 lang: "de"
-version: "2022-06-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/115.1/versions/5209/show_as_json"
+version: "2023-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/115.1/versions/5344/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15829"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die wirkungsorientierte Verwaltungsführung
 
 (WoV-G)
 
-Vom 03.09.2003 (Stand 01.06.2022)
+Vom 03.09.2003 (Stand 01.08.2023)
 
 Der Kantonsrat von Solothurn
 
@@ -542,6 +542,12 @@ Der Kantonsrat kann mit Wirkung auf ein Jahr auf die Verzinsung des Eigenkapital
 <sup>2</sup> Eine Ausgabe gilt im Übrigen als neu, wenn dem für die Ausgabenbewilligung zuständigen Organ bezüglich der Höhe, dem Zeitpunkt der Vornahme oder anderer wesentlicher Modalitäten eine verhältnismässig gros-se Handlungsfreiheit zusteht.
 
 <sup>3</sup> Bewilligungen von Ausgaben sind ab einer vom Regierungsrat zu bestimmenden Höhe mit einer Wirtschaftlichkeitsrechnung zu versehen.
+
+###### § 55<sup>bis</sup> Ausgabenbewilligung beim öffentlich-privaten Partnerschaftsmodell
+
+<sup>1</sup> Bei der Bewilligung eines öffentlich-privaten Partnerschaftsmodells gelten die Investitionen als neue und die Betriebs- und Folgekosten als gebundene Ausgaben.
+
+<sup>2</sup> Die Investitionsausgaben sind zusammengerechnet als einmalige Ausgabe zu beschliessen. Bei zeitlich gestaffelten Ausgaben bestimmt sich die Ausgabenbefugnis nach der Summe der vereinbarten jährlichen Raten.
 
 ## 5.5. Kreditarten
 
