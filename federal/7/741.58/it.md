@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/783"
 title: "Ordinanza del 30 novembre 2018 concernente il sistema d'informazione sull'ammissione alla circolazione (OSIAC)"
 short: "OSIAC"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/783/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2018-783-20220101-it-xml-2.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/783/20230801/it/xml/fedlex-data-admin-ch-eli-cc-2018-783-20230801-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente il sistema d’informazione sull’ammissione<br>alla c
 
 (OSIAC)
 
-del 30 novembre 2018 (Stato 1° gennaio 2022)
+del 30 novembre 2018 (Stato 1° agosto 2023)
 
 Il Consiglio federale svizzero,
 
@@ -164,7 +164,12 @@ La trasmissione di dati al SIAC deve avvenire attraverso le interfacce e le proc
 Oltre alle autorità di cui all’articolo 89*d*LCStr, anche l’UDSC può trattare i dati necessari per:
 
 - a. il controllo dello sdoganamento e dell’imposizione secondo la LIAut[^9];
-- b. la riscossione della tassa sul traffico pesante commisurata alle prestazioni conformemente alla legge del 19 dicembre 1997[^10] sul traffico pesante.
+- a<sup>bis</sup>.[^10]
+  i seguenti compiti in relazione con la riscossione della tassa per l’utilizzazione delle strade nazionali secondo la legge del 19 marzo 2010[^11] sul contrassegno stradale:
+  - 1. la verifica del pagamento della tassa per l’utilizzazione delle strade nazionali,
+  - 2. il perseguimento e il giudizio delle infrazioni, e
+  - 3. la verifica del trasferimento del contrassegno elettronico su un’altra targa di controllo (art. 5 dell’ordinanza del 16 giugno 2023[^12] sul contrassegno stradale);
+- b. la riscossione della tassa sul traffico pesante commisurata alle prestazioni conformemente alla legge del 19 dicembre 1997[^13] sul traffico pesante.
 
 <sup>2</sup> I servizi che possono accedere ai dati del SIAC mediante procedura di richiamo in virtù dell’articolo 89*e* LCStr designano le persone autorizzate a tal fine.
 
@@ -177,9 +182,9 @@ L’USTRA pubblica annualmente:
 - a. una statistica sulle autorizzazioni a condurre;
 - b. una statistica sui provvedimenti amministrativi.
 
-<sup>2</sup> Ogni anno compila una lista delle officine autorizzate e delle relative carte. Nella lista sono elencate le officine autorizzate all’installazione, all’esame successivo e alla riparazione di tachigrafi conformemente all’articolo 101 dell’ordinanza del 19 giugno 1995<sup>[^11]</sup> concernente le esigenze tecniche per i veicoli stradali.
+<sup>2</sup> Ogni anno compila una lista delle officine autorizzate e delle relative carte. Nella lista sono elencate le officine autorizzate all’installazione, all’esame successivo e alla riparazione di tachigrafi conformemente all’articolo 101 dell’ordinanza del 19 giugno 1995<sup>[^14]</sup> concernente le esigenze tecniche per i veicoli stradali.
 
-<sup>3</sup> L’UST pubblica la statistica dei veicoli conformemente all’articolo 127 dell’ordinanza del 27 ottobre 1976[^12] sull’ammissione alla circolazione.
+<sup>3</sup> L’UST pubblica la statistica dei veicoli conformemente all’articolo 127 dell’ordinanza del 27 ottobre 1976[^15] sull’ammissione alla circolazione.
 
 ###### Art. 18 Comunicazione dei dati
 
@@ -191,13 +196,13 @@ L’USTRA pubblica annualmente:
 
 <sup>4</sup> L’USTRA può rendere accessibili anche al pubblico informazioni anonimizzate o dati tecnici.
 
-<sup>5</sup> La comunicazione di dati a fini statistici o di ricerca è retta dalla LPD e dall’ordinanza del 14 giugno 1993[^13] relativa alla legge federale sulla protezione dei dati, nonché dalla LStat[^14] e dall’ordinanza del 30 giugno 1993[^15] sulle rilevazioni statistiche.
+<sup>5</sup> La comunicazione di dati a fini statistici o di ricerca è retta dalla LPD e dall’ordinanza del 14 giugno 1993[^16] relativa alla legge federale sulla protezione dei dati, nonché dalla LStat[^17] e dall’ordinanza del 30 giugno 1993[^18] sulle rilevazioni statistiche.
 
 ###### Art. 19 Scambio di dati con autorità estere
 
 <sup>1</sup> I dati del SIAC possono essere comunicati ad autorità estere se un trattato internazionale lo prevede.
 
-<sup>2</sup> Per verificare l’unicità della carta del conducente secondo l’articolo 13*b* capoverso 4 OLR 1[^16] è consentito lo scambio di dati con le competenti autorità estere.
+<sup>2</sup> Per verificare l’unicità della carta del conducente secondo l’articolo 13*b* capoverso 4 OLR 1[^19] è consentito lo scambio di dati con le competenti autorità estere.
 
 ###### Art. 20 Sicurezza dei dati
 
@@ -280,7 +285,7 @@ Allegato 1
 ### 16 Altri dati destinati a uno scopo specifico (art. 89b LCStr)
 
 - – blocco
-- – controllo di sdoganamento e imposizione secondo la LIAut[^17]
+- – controllo di sdoganamento e imposizione secondo la LIAut[^20]
 - – riscossione della tassa sul traffico pesante commisurata alle prestazioni
 - – razionamento di carburante nonché requisizione e locazione di veicoli a favore dell’esercito, della protezione civile e dell’approvvigionamento economico del Paese.
 
@@ -536,16 +541,16 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza del 23 agosto 2000[^18] concernente il registro delle autorizzazioni a condurre;
-- 2. l’ordinanza del 18 ottobre 2000[^19] sul registro ADMAS;
-- 3. l’ordinanza del 3 settembre 2003[^20] sul registro MOFIS;
-- 4. l’ordinanza del 29 marzo 2006[^21] sul registro delle carte per l’odocronografo.
+- 1. l’ordinanza del 23 agosto 2000[^21] concernente il registro delle autorizzazioni a condurre;
+- 2. l’ordinanza del 18 ottobre 2000[^22] sul registro ADMAS;
+- 3. l’ordinanza del 3 settembre 2003[^23] sul registro MOFIS;
+- 4. l’ordinanza del 29 marzo 2006[^24] sul registro delle carte per l’odocronografo.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^22]
+...[^25]
 
 [^1]: RS 741.01
 [^2]: RS 235.1
@@ -556,16 +561,19 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^7]: RS 822.221
 [^8]: RS 431.01
 [^9]: RS 641.51
-[^10]: RS 641.81
-[^11]: RS 741.41
-[^12]: RS 741.51
-[^13]: RS 235.11
-[^14]: RS 431.01
-[^15]: RS 431.012.1
-[^16]: RS 822.221
-[^17]: RS 641.51
-[^18]: [RU 2000 2300, 2002 3316, 2003 3375, 2004 5071, 2006 1685, 2007 105, 2010 1653, 2011 3903]
-[^19]: [RU 2000 2800, 2002 3320, 2004 2871 5073, 2007 107 5043, 2010 1655]
-[^20]: [RU 2003 3376, 2007 109, 2008 4943 I 18, 2010 1657]
-[^21]: [RU 2006 1703, 2011 3911]
-[^22]: Le mod. possono essere consultate alla RU 2018 4997.
+[^10]: Introdotta dall’all. n. 3 dell’O del 16 giu. 2023 sul contrassegno stradale, in vigore dal 1° ago. 2023 (RU 2023 338).
+[^11]: RS 741.71
+[^12]: RS 741.711
+[^13]: RS 641.81
+[^14]: RS 741.41
+[^15]: RS 741.51
+[^16]: RS 235.11
+[^17]: RS 431.01
+[^18]: RS 431.012.1
+[^19]: RS 822.221
+[^20]: RS 641.51
+[^21]: [RU 2000 2300, 2002 3316, 2003 3375, 2004 5071, 2006 1685, 2007 105, 2010 1653, 2011 3903]
+[^22]: [RU 2000 2800, 2002 3320, 2004 2871 5073, 2007 107 5043, 2010 1655]
+[^23]: [RU 2003 3376, 2007 109, 2008 4943 I 18, 2010 1657]
+[^24]: [RU 2006 1703, 2011 3911]
+[^25]: Le mod. possono essere consultate alla RU 2018 4997.
