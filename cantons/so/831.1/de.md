@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "831.1"
 title: "Sozialgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/831.1/versions/5265/show_as_json"
+version: "2023-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/831.1/versions/5338/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16393"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialgesetz
 
 (SG)
 
-Vom 31.01.2007 (Stand 01.01.2022)
+Vom 31.01.2007 (Stand 01.08.2023)
 
 Der Kantonsrat von Solothurn
 
@@ -1283,7 +1283,7 @@ beschliesst:
 
 ###### § 108 Schulsozialarbeit
 
-<sup>1</sup> Die Einwohnergemeinden können an den Volksschulen im Rahmen der Jugendhilfe für die Schulsozialarbeit sorgen.
+<sup>1</sup> Die Einwohnergemeinden können an den öffentlichen Volksschulen im Rahmen der Jugendhilfe für die Schulsozialarbeit sorgen.\*
 
 <sup>2</sup> Die Schulsozialarbeit
 
@@ -1433,7 +1433,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton führt eine Anlauf- und Koordinationsstelle für Integration und gegen Rassismus mit dem Ziel
 
-- a) die deutsche Sprache und die Mehrsprachigkeit zur Integration an Schulen zu fördern;
+- a)\* die deutsche Sprache und die Mehrsprachigkeit zur Integration an öffentlichen Schulen zu fördern;
 - b) Sprach- und Integrationskurse für ausländische Staatsangehörige zu unterstützen;
 - c) den interkulturellen und interreligiösen Dialog zu fördern, um das gegenseitige Verständnis zwischen schweizerischer und ausländischer Bevölkerung zu verbessern;
 - d) Institutionen und Aktivitäten von und für ausländische Staatsangehörige zu unterstützen;
@@ -2278,6 +2278,8 @@ GS 102, 14
 | 31.08.2021 | 01.01.2022 | § 146<sup>bis</sup> | eingefügt | GS 2021, 36 |
 | 31.08.2021 | 01.01.2022 | § 146<sup>ter</sup> | eingefügt | GS 2021, 36 |
 | 31.08.2021 | 01.01.2022 | § 181 | eingefügt | GS 2021, 36 |
+| 26.01.2022 | 01.08.2023 | § 108 Abs. 1 | geändert | GS 2022, 3 |
+| 26.01.2022 | 01.08.2023 | § 122 Abs. 1, a) | geändert | GS 2022, 3 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -2444,6 +2446,7 @@ GS 102, 14
 | § 106 Abs. 1, c) | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
 | § 106<sup>bis</sup> | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
 | § 106<sup>ter</sup> | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
+| § 108 Abs. 1 | 26.01.2022 | 01.08.2023 | geändert | GS 2022, 3 |
 | § 109 | 31.08.2021 | 01.01.2022 | aufgehoben | GS 2021, 36 |
 | § 109 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 110 Abs. 1 | 04.09.2019 | 01.01.2020 | geändert | GS 2019, 32 |
@@ -2461,6 +2464,7 @@ GS 102, 14
 | § 114 Abs. 1 | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 36 |
 | § 114 Abs. 1, e) | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 36 |
 | § 114 Abs. 1, f) | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
+| § 122 Abs. 1, a) | 26.01.2022 | 01.08.2023 | geändert | GS 2022, 3 |
 | § 126 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
 | § 134 Abs. 1 | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 63 |
 | § 137 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
