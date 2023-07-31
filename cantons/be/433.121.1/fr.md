@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121.1"
 title: "Mittelschuldirektionsverordnung"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219850/fr"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/236325/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23441"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance de Direction
 sur les écoles moyennes (ODEM)
-du 16.06.2017 (état au 01.08.2022)
+du 16.06.2017 (état au 01.08.2023)
 
 La Direction de l’instruction publique du canton de Berne,
 vu l’article 88, alinéa 1 de l’ordonnance du 7 novembre 2007 sur les écoles
@@ -332,7 +332,7 @@ Admissions extraordinaires
 1
 Un ou une élève peut être admise à titre exceptionnel en dehors des périodes
 d’admission prescrites uniquement s’il ou si elle fréquente et pourrait continuer
-à fréquenter la même formation sanctionnée par un titre de fin d’études recon nu sur le plan suisse ou une formation étrangère préparant aux mêmes institutions de formation subséquentes que la filière visée et
+à fréquenter la même formation sanctionnée par un titre de fin d’études reconnu sur le plan suisse ou une formation étrangère préparant aux mêmes institutions de formation subséquentes que la filière visée et
 a * si de justes motifs personnels tels qu’un changement de domicile rendent
 un changement d’école nécessaire;
 b * si les conditions de la fréquentation d’une filière soutenant des talents particuliers ne sont plus réunies ou
@@ -342,11 +342,10 @@ Le changement d'école dans les situations prévues à l'alinéa 1, lettres b et
 doit avoir lieu au début de l'année scolaire. *
 2
 
-Les décisions d’admission d’autres cantons sont reconnues. Si l’élève est
-issu d’un gymnase dont le certificat de maturité est reconnu sur le plan suisse
-ou d’une école de culture générale dont le certificat d’école de culture générale
-est reconnu sur le plan suisse, la décision de promotion de l’école dont l’élève
-est issu est reprise. *
+Les décisions d’admission d’autres cantons sont reconnues. Si l’élève est issu d’un gymnase dont le certificat de maturité est reconnu sur le plan suisse ou
+d’une école de culture générale dont le certificat d’école de culture générale est
+reconnu sur le plan suisse, la décision de promotion de l’école dont l’élève est
+issu est reprise. *
 3
 
 Lorsque le domicile légal en matière de subsides de formation de l’élève est
@@ -655,7 +654,7 @@ mathématiques,
 «Natur-Mensch-Gesellschaft», en vue de l'enseignement en biologie, chimie, physique, histoire et géographie.
 2
 L’autorité compétente de l’école publique dont provient l’élève statue par voie
-de décision sur son admission à la formation gymnasiale sur la base d’une re commandation et notifie cette décision aux parents à la fin du premier semestre de la deuxième ou de la troisième année du degré secondaire I.
+de décision sur son admission à la formation gymnasiale sur la base d’une recommandation et notifie cette décision aux parents à la fin du premier semestre de la deuxième ou de la troisième année du degré secondaire I.
 3
 
 Si l’autorité compétente n’émet pas de recommandation, elle inscrit l’élève
@@ -1115,21 +1114,18 @@ autant qu'aucune admission en vertu de l'alinéa 4 ne soit possible. Les disposi
 Les admissions au début du deuxième, troisième ou quatrième semestre ont
 lieu sans examen pour *
 a
-
 les titulaires d'un certificat de maturité professionnelle reconnu,
+b * les titulaires d'un certificat d’école de culture générale, si le titre obtenu
+est reconnu par la CDIP,
 
 23
 
 433.121.1
 
-b
+c*
 
-les titulaires d'un certificat d’école de culture générale, si le titre obtenu
-est reconnu par la CDIP et si l'école de culture générale a émis une re commandation les concernant,
-c
-les titulaires d'un autre diplôme délivré par une école moyenne, si leur formation post-obligatoire a duré au moins trois ans, s'ils ont été scolarisés
-dans l’école concernée pendant cinq années au minimum et si cette école
-a émis une recommandation les concernant.
+les titulaires d'un autre diplôme délivré par une école moyenne, si leur formation post-obligatoire a duré au moins trois ans et s'ils ont été scolarisés
+dans l’école concernée pendant cinq années au minimum.
 5
 En cas d'admission en vertu de l'alinéa 4, l'élève détermine le semestre de sa
 rentrée après un entretien de conseil avec la direction d'école. *
@@ -1172,13 +1168,7 @@ arts visuels ou musique,
 m option spécifique,
 n
 option complémentaire.
-
-433.121.1
-
-24
-
 2
-
 L’évaluation globale des prestations est suffisante si, parmi les notes des disciplines visées à l’alinéa 1,
 a
 
@@ -1189,9 +1179,14 @@ b
 quatre notes au plus sont inférieures à 4.
 3
 Au surplus, les promotions sont régies par l’article 18.
+
+433.121.1
+
+24
+
 Art. 50a * Changement de disciplines
 1
-Pour de justes motifs, les changements suivants sont possibles, sur demande, à la fin du premier semestre de la première année ou à la fin de la pre mière ou de la deuxième année:
+Pour de justes motifs, les changements suivants sont possibles, sur demande, à la fin du premier semestre de la première année ou à la fin de la première ou de la deuxième année:
 a
 b
 c
@@ -1222,11 +1217,6 @@ Les prescriptions relatives aux bulletins et aux promotions applicables aux fili
 
 Un bulletin insuffisant entraîne l’exclusion de la filière conduisant à une maturité bilingue. L’année scolaire peut être répétée dans une filière gymnasiale ordinaire aux conditions fixées à l’article 19. Ce redoublement est comptabilisé
 au titre de redoublement ordinaire.
-
-25
-
-433.121.1
-
 3
 
 La direction d’école peut autoriser au plus un redoublement dans la filière à
@@ -1235,6 +1225,10 @@ circonstances personnelles importantes.
 4
 
 …*
+
+25
+
+433.121.1
 
 2.2.3 Filières soutenant des talents particuliers
 Art. 52
@@ -1272,11 +1266,6 @@ Les résultats ou les progrès dans la discipline sportive concernée sont éval
 d’entente avec les responsables de l’école. Les réunions de bilan servent en
 particulier à établir les chances de succès de l’élève dans la poursuite d’une
 carrière sportive.
-
-433.121.1
-
-26
-
 2
 
 L’élève est promu dans la filière à vocation particulière si les résultats et les
@@ -1288,6 +1277,11 @@ Non-promotion
 Les élèves qui ne sont pas promus peuvent être transférés dans une classe
 de la formation gymnasiale ordinaire. L’option spécifique est en règle générale
 conservée.
+
+433.121.1
+
+26
+
 2
 
 Si le bulletin est insuffisant au vu des conditions de promotion de la filière
@@ -1328,18 +1322,14 @@ Généralités
 Les prescriptions relatives aux bulletins et aux promotions dans les filières
 gymnasiales ordinaires s’appliquent aux formations spécifiquement axées sur
 les besoins des adultes sous réserve des dispositions qui suivent.
-
-27
 1a
-
-433.121.1
-
-Les périodes d'évaluation sont *
 
 a
 b
 c
 d
+
+Les périodes d'évaluation sont *
 
 le premier semestre,
 les deuxième et troisième semestres,
@@ -1348,7 +1338,11 @@ les sixième et septième semestres.
 1b
 Les promotions ont lieu à la fin de chaque période d'évaluation. Il n'y a pas
 de promotion à la fin de la dernière période d'évaluation. *
+
+27
 2
+
+433.121.1
 
 Une évaluation formative est réalisée en cas de besoin.
 
@@ -1385,26 +1379,26 @@ Art. 59a *
 1
 Les compétences disciplinaires de base requises pour les études supérieures
 publiées dans le plan d’études cantonal pour la formation gymnasiale en vigueur dans la partie du canton correspondante permettent aux élèves d’entamer avec succès leurs études.
-
-433.121.1
-
-28
-
 2
 
 Les élèves s’attachent à acquérir ces compétences au cours de la formation
 gymnasiale, avec le soutien de l’école.
 3
 
-Chaque école règle dans un plan
-
 a
 b
 
+Chaque école règle dans un plan
 les moments auxquels l’acquisition des compétences doit être évaluée;
 si et dans quelle mesure le résultat des évaluations est pris en compte
 dans le calcul des notes de branche et
+
+433.121.1
+
+28
+
 c
+
 les mesures de soutien prévues pour aider les élèves à acquérir ces compétences.
 4
 Les élèves qui n’ont pas acquis les compétences requises sont tenus de fréquenter les mesures de soutien prévues par l’école.
@@ -1440,11 +1434,6 @@ taxe d’examen. *
 
 L’inscription peut être retirée jusqu’à 30 jours avant le début des examens de
 maturité. *
-
-29
-
-433.121.1
-
 Art. 62
 Admission à passer les examens de maturité
 1
@@ -1460,6 +1449,11 @@ a rendu un travail de maturité évaluable et
 s’est acquitté de la taxe d’examen.
 2
 La direction d’école statue sur l’admission à passer les examens de maturité.
+
+29
+
+433.121.1
+
 Art. 63
 Répétition des examens de maturité
 1
@@ -1497,11 +1491,6 @@ compétente pour les examens de maturité.
 
 Elle édicte des directives sur le déroulement des examens de maturité, leur
 étendue et les points essentiels sur lesquels ils doivent porter.
-
-433.121.1
-
-30
-
 Art. 65
 Etendue des examens de maturité
 1
@@ -1516,6 +1505,14 @@ Ils permettent de vérifier d’une part si le candidat ou la candidate est capa
 de raisonner logiquement et de penser d’une manière intuitive, analogique et
 contextuelle et, d’autre part, s’il ou elle a acquis des connaissances, capacités
 et aptitudes fondamentales. L’évaluation tient compte de la clarté de l’expression du candidat ou de la candidate.
+1)
+
+RSB 439.181.1
+
+433.121.1
+
+30
+
 3
 
 Les examens de maturité mettent l’accent sur le programme d’enseignement
@@ -1550,14 +1547,6 @@ terminé selon la grille horaire.
 3
 
 Si le soutien des talents particuliers a lieu dans une filière ordinaire, les examens de maturité peuvent être répartis sur deux sessions d’examens.
-1)
-
-RSB 439.181.1
-
-31
-
-433.121.1
-
 4
 
 Si les examens sont répartis sur deux sessions d’examens, la première
@@ -1572,6 +1561,11 @@ Même s’ils sont répartis sur deux sessions d’examens, les examens de matur
 
 Les candidats et les candidates qui échouent aux examens de maturité répètent directement après leur échec la dernière année de formation dans le
 cadre de la filière gymnasiale ordinaire correspondante. *
+
+31
+
+433.121.1
+
 Art. 69
 Notes de contrôle continu et notes d’examen
 1
@@ -1611,11 +1605,6 @@ voie de décision conformément à l’article 60. *
 
 Dans les autres disciplines de maturité, la note de maturité correspond à la
 note de contrôle continu. *
-
-433.121.1
-
-32
-
 Art. 71
 Critères de réussite
 1
@@ -1633,6 +1622,11 @@ Art. 72
 Certificat de maturité
 1
 L’école délivre le certificat de maturité conformément à l’article 20 RRM.
+
+433.121.1
+
+32
+
 2
 
 Le certificat de maturité comporte une mention spéciale pour les élèves qui
@@ -1656,11 +1650,7 @@ Certificats émis ultérieurement *
 Si des certificats de maturité doivent être émis ultérieurement, la cheffe ou le
 chef de la Section des écoles moyennes atteste l'exactitude du document nouvellement émis. *
 
-33
-
-433.121.1
-
-3 Formation en école de culture générale (ECG)
+3 Formation en école de culture générale *
 3.1 Filières ECG
 3.1.1 Admissions
 3.1.1.1 Admission des élèves en première année d’une filière ECG *
@@ -1680,6 +1670,11 @@ Les élèves d’une école privée ne peuvent être admis sur recommandation
 que si, au moment de la recommandation, ils ont déjà accompli trois semestres
 au moins dans cette école. Si tel n’est pas le cas, ils doivent passer un examen
 d’admission.
+
+33
+
+433.121.1
+
 3
 
 Les parents des élèves qui souhaitent fréquenter une filière ECG inscrivent
@@ -1691,7 +1686,12 @@ canton
 1
 L’admission des élèves à une filière ECG sur la base d’une recommandation
 repose sur l’évaluation
-a * des compétences disciplinaires en allemand, en français, en mathématiques et dans la discipline «Natur-Mensch-Gesellschaft»,
+a * des compétences dans les disciplines suivantes:
+1. * allemand,
+2. * français,
+3. * mathématiques,
+4. * Natur-Mensch-Gesellschaft en vue de l'enseignement en biologie,
+chimie, physique, histoire et géographie.
 b * des compétences méthodologiques et personnelles en allemand et en
 mathématiques, et
 c
@@ -1700,15 +1700,9 @@ de l’aptitude à fréquenter la filière de formation et à travailler dans le
 L'aptitude à fréquenter la filière de formation et à travailler dans les domaines
 professionnels concernés comprend une évaluation
 a
-
-des compétences personnelles et sociales ainsi que
-
-433.121.1
-
-34
-
 b
 
+des compétences personnelles et sociales ainsi que
 du niveau d’intérêt déjà manifesté pour la filière de formation et les domaines professionnels choisis dans le cadre du processus d’orientation
 professionnelle.
 3
@@ -1724,6 +1718,11 @@ La direction de l’école privée dont provient l’élève prend la décision 
 
 En l’absence de recommandation, les parents peuvent inscrire l’élève jusqu’à
 mi-février à l’examen d’admission auprès de l’école de culture générale compétente.
+
+433.121.1
+
+34
+
 Art. 76
 
 Evaluation et admission sans examen dans la partie francophone
@@ -1761,11 +1760,6 @@ Sur la base de l’évaluation, l’autorité compétente de l’école publique
 Si l’admission n’est pas possible sans examen, les parents peuvent inscrire
 l’élève jusqu’à mi-février à l’examen d’admission auprès de l’école de culture
 générale compétente.
-
-35
-
-433.121.1
-
 Art. 77
 Admission définitive dans la partie francophone du canton
 1
@@ -1784,7 +1778,11 @@ la partie germanophone et à l’annexe 7c pour la partie francophone du canton.
 3
 
 La direction de l’école de culture générale faisant passer l’examen d’admission décide de l’admission sur la base du résultat obtenu à l’examen d’admission.
+
+35
 4
+
+433.121.1
 
 Elle statue par voie de décision, qu’elle notifie aux parents.
 
@@ -1812,11 +1810,6 @@ en vertu de l’article 77.
 Les élèves de la partie francophone du canton admis à une filière ECG pour
 une période probatoire sont informés du niveau de prestations atteint après la
 moitié du premier semestre. Les élèves dont l’évaluation globale des prestations est insuffisante à la fin de la période probatoire doivent quitter la filière.
-
-433.121.1
-
-36
-
 4
 
 Dans des cas motivés, la direction d'école peut, sur demande, étendre la période probatoire à l’ensemble de l’année scolaire. Si l’évaluation globale des
@@ -1825,11 +1818,15 @@ la filière.
 Art. 81
 Autres formes d’admission
 1
-L’admission des candidats et des candidates qui ne fréquentent pas la troisième année du degré secondaire I dans une école publique ou qui ont fréquenté une école privée pendant moins de trois semestres repose sur un exa men d’admission.
+L’admission des candidats et des candidates qui ne fréquentent pas la troisième année du degré secondaire I dans une école publique ou qui ont fréquenté une école privée pendant moins de trois semestres repose sur un examen d’admission.
 2
 
 Les parents inscrivent leur enfant à l’examen d’admission auprès de l’école
 de culture générale compétente au moyen d’un formulaire spécifique à remettre au plus tard mi-février.
+
+433.121.1
+
+36
 
 3.1.1.2 Admission en deuxième année d’une filière ECG
 Art. 82
@@ -1847,10 +1844,6 @@ les filières ECG ordinaires
 Art. 83
 1
 Les dispositions de l’article 47 sont applicables par analogie à l’encouragement de talents particuliers dans les filières ECG ordinaires.
-
-37
-
-433.121.1
 
 3.1.2 Notes de bulletin, bulletin, promotions et choix du domaine
 professionnel *
@@ -1877,7 +1870,13 @@ h * «disciplines artistiques», comprenant les branches «arts visuels» et «m
 i * «sport et promotion de la santé»,
 j * «aperçus du domaine», comprenant les branches «biologie humaine»,
 «pédagogie/psychologie du développement» et «sociologie».
+
+37
+
+433.121.1
+
 2
+
 En troisième année de la filière ECG, sont en plus déterminantes dans le domaine professionnel Santé les notes de bulletin obtenues dans les disciplines
 et les branches suivantes: *
 a * «biologie humaine»,
@@ -1889,13 +1888,7 @@ a * «sociologie»,
 b * «société et économie», comprenant les branches «histoire et politique» et
 «économie et droit»,
 c * «l’homme et la société», comprenant les branches «psychologie», «pédagogie/psychologie du développement» et «philosophie».
-
-433.121.1
-
-38
-
 3a
-
 En troisième année de la filière ECG, sont en plus déterminantes dans le domaine professionnel Pédagogie les notes de bulletin obtenues dans les disciplines et les branches suivantes: *
 a
 
@@ -1923,6 +1916,11 @@ Choix du domaine professionnel pour la dernière année de la filière ECG
 Les élèves ont jusqu’à mi-février de la deuxième année de la filière ECG pour
 choisir le domaine professionnel qu’ils suivront en dernière année de formation.
 L’alinéa 2 est réservé.
+
+433.121.1
+
+38
+
 2
 
 La direction d’école peut, sur demande et pour de justes motifs, autoriser un
@@ -1937,11 +1935,6 @@ Restriction des possibilités de commencement de la troisième année de la fili
 1
 La troisième année de la filière ECG ne peut pas être commencée plus de
 trois fois.
-
-39
-
-433.121.1
-
 Art. 85
 
 Elèves possédant des talents particuliers scolarisés dans les filières ECG ordinaires
@@ -1976,6 +1969,11 @@ rédigé et sa présentation.
 2
 
 La direction d’école notifie aux candidats et aux candidates par voie de décision la note obtenue au travail personnel au plus tard six semaines avant le début des examens du certificat ECG. *
+
+39
+
+433.121.1
+
 3
 
 Dans les écoles moyennes privées délivrant un certificat ECG reconnu, la direction d’école arrête la note du travail personnel par voie de décision. *
@@ -1988,11 +1986,6 @@ auprès de leur direction d’école au plus tard mi-février. Ce faisant, ils s
 
 L’inscription peut être retirée jusqu’à 30 jours avant le début des examens du
 certificat ECG. *
-
-433.121.1
-
-40
-
 Art. 88
 Admission à passer les examens du certificat ECG
 1
@@ -2021,9 +2014,9 @@ la dernière année scolaire dans l’école qu’il ou elle a fréquentée jusq
 dans une autre école directement après son échec. L’article 84b est réservé. *
 2
 
-L’élève peut se représenter aux examens du certificat ECG à condition
-
 a
+
+L’élève peut se représenter aux examens du certificat ECG à condition
 
 qu’il ou elle ait répété la dernière année scolaire dans l’école en question
 et ait obtenu un bulletin complet pour cette année;
@@ -2034,6 +2027,11 @@ c
 qu’il ou elle se soit acquittée de la taxe d’examen.
 3
 La direction de l’école dans laquelle l’élève a répété son année scolaire statue sur son admission à repasser les examens du certificat ECG.
+
+433.121.1
+
+40
+
 4
 
 Toute personne ayant échoué deux fois dans le même domaine professionnel
@@ -2050,11 +2048,6 @@ La Commission cantonale d’examen pour les écoles de culture générale
 
 Elle édicte des directives sur le déroulement des examens, leur étendue et
 les points essentiels sur lesquels ils doivent porter.
-
-41
-
-433.121.1
-
 Art. 91
 Etendue des examens du certificat ECG
 1
@@ -2084,16 +2077,19 @@ Disciplines du certificat ECG
 1
 Dans le domaine de la culture générale, les disciplines du certificat ECG sont
 les suivantes: *
-a*
-b*
+a * première langue nationale,
+b * deuxième langue nationale,
+
+41
+
+433.121.1
+
 c*
 d*
 e*
 f*
 g*
 
-première langue nationale,
-deuxième langue nationale,
 troisième langue,
 mathématiques,
 biologie,
@@ -2106,13 +2102,7 @@ avec le domaine professionnel sont *
 a * biologie humaine,
 b * chimie et physique et
 c * l’homme et la société.
-
-433.121.1
-
-42
-
 3
-
 Dans le domaine professionnel Travail social, les disciplines du certificat ECG
 en lien avec le domaine professionnel sont *
 a * sociologie,
@@ -2144,6 +2134,11 @@ Notes de contrôle continu et notes d’examen
 1
 Une note de contrôle continu est attribuée pour chaque discipline du certificat
 ECG. *
+
+433.121.1
+
+42
+
 1a
 
 La note de contrôle continu correspond à la moyenne arithmétique non arrondie de toutes les notes de bulletin délivrées pour la discipline du certificat
@@ -2160,11 +2155,6 @@ moyenne arithmétique de ces notes. Le calcul se fonde sur l’article 4, aliné
 
 Dans les écoles moyennes privées délivrant un certificat ECG reconnu, la direction d’école arrête les notes de contrôle continu par voie de décision avant
 le début des examens du certificat ECG.
-
-43
-
-433.121.1
-
 3
 
 La note d’examen est la moyenne arithmétique non arrondie des notes de
@@ -2197,6 +2187,10 @@ trois notes du certificat ECG au plus sont inférieures à 4 et si
 la somme de tous les écarts vers le bas par rapport à la note 4 n’est pas
 supérieure à 2.
 
+43
+
+433.121.1
+
 Art. 97
 Certificat ECG *
 1
@@ -2211,15 +2205,6 @@ Le certificat ECG comporte une mention spéciale pour les élèves qui bénéfic
 Les certificats d’école de culture générale sont signés par le directeur ou la directrice de l’instruction publique et de la culture, le président ou la présidente
 de la CCECG ainsi que par le membre de la direction d’école responsable des
 formations en école de culture générale. *
-
-1)
-
-RSB 439.181.1
-
-433.121.1
-
-44
-
 Art. 98
 Certificats émis ultérieurement *
 1
@@ -2230,7 +2215,8 @@ Si des certificats d'école de culture générale doivent être émis ultérieur
 Art. 98a *
 1
 Les filières de maturité spécialisée orientation Santé et orientation Travail social comprennent des séquences en introduction et en accompagnement de
-l’enseignement, un stage dans le domaine professionnel correspondant, un travail écrit de maturité spécialisée et des examens de maturité spécialisée.
+l’enseignement, un stage dans le domaine professionnel correspondant et des
+examens de maturité spécialisée. *
 2
 
 La filière de maturité spécialisée orientation Pédagogie comprend un stage,
@@ -2244,6 +2230,14 @@ Procédure d’admission, inscription
 Les candidats et les candidates à une maturité spécialisée s’inscrivent au
 plus tard mi-février auprès de l’école de culture générale qu’ils ont fréquentée
 jusque-là. La direction de l’école de culture générale peut, dans des cas motivés, modifier ce délai.
+1)
+
+RSB 439.181.1
+
+433.121.1
+
+44
+
 1a
 
 En règle générale, les filières de maturité spécialisée sont suivies dans
@@ -2269,10 +2263,6 @@ Dans des cas motivés, l’admission à une filière de maturité spécialisée 
 2–6
 
 …*
-
-45
-
-433.121.1
 
 7
 
@@ -2305,7 +2295,11 @@ Admission à une filière de maturité spécialisée dans un autre domaine profe
 1
 En l’absence de certificat ECG dans le domaine professionnel considéré,
 l’élève doit avoir compensé les éléments de formation manquants pour être admis à la filière de maturité spécialisée.
+
+45
 2
+
+433.121.1
 
 Pour compenser les éléments de formation manquants, l’élève
 
@@ -2330,10 +2324,6 @@ Il est possible d’essayer de compenser les éléments de formation manquants
 une seconde fois si la dernière année de formation en ECG n’a été suivie
 qu’une fois.
 
-433.121.1
-
-46
-
 3.2.2 Conditions requises pour l’accomplissement du stage *
 Art. 100
 
@@ -2357,11 +2347,20 @@ spécialisée est suivie statue sur l’autorisation du stage. *
 Art. 100a * Stage dans le domaine professionnel Pédagogie
 1
 Dans le domaine professionnel Pédagogie, le stage dure au moins six semaines.
+
+433.121.1
+
+46
+
 2
 
-Si le stage est effectué dans un établissement public de la scolarité obligatoire du canton de Berne, il est considéré comme autorisé. Il peut également,
-pour de juste motifs, être autorisé dans une école privée ou une école située
-dans un autre canton.
+Il doit être effectué dans un établissement public de la scolarité obligatoire du
+canton. Il peut également, pour de juste motifs, être effectué dans une école
+privée ou une école située dans un autre canton. *
+2a
+
+Avant qu'il ne commence, il doit être approuvé par la direction de l'école de
+culture générale où la formation de maturité spécialisée est effectuée. *
 3
 
 La direction de l’école de culture générale dans laquelle la filière de maturité
@@ -2378,14 +2377,9 @@ Evaluation des prestations
 1
 Dans la filière de maturité spécialisée orientation Pédagogie, le travail écrit de
 maturité spécialisée et sa soutenance orale font chacun l’objet d’une note.
-
-47
-
-433.121.1
-
 2
 
-Dans les filières de maturité spécialisée orientation Santé et orientation Travail social, le travail écrit de maturité spécialisée et les prestations fournies durant le stage sont évalués.
+Dans les filières de maturité spécialisée orientation Santé et orientation Travail social, les prestations fournies durant le stage sont évaluées. *
 Art. 102
 1
 
@@ -2400,17 +2394,25 @@ qui nécessitent une prise en charge ou des soins, à prendre ses distances, à
 s’intégrer dans l’entreprise et à en comprendre les mécanismes.
 3
 
-En dérogation à l’article 2, les prestations fournies durant le stage sont sanctionnées par une note entière sur la base du barème appliqué par l’entreprise
-de stage.
+En dérogation à l’article 2, les prestations fournies durant le stage sont sanctionnées par la mention «suffisant» ou «insuffisant». *
 4
 
 L’école de culture générale notifie la note de stage attribuée par l’entreprise
 de stage par voie de décision.
+
+47
+
+433.121.1
+
 Art. 103
-Evaluation du travail écrit de maturité spécialisée - Généralités
+
+Travail écrit de maturité spécialisée dans la filière de maturité spécialisée orientation Pédagogie - Généralités *
 1
-Le travail écrit de maturité spécialisée comprend la définition d’une problématique pratique, la formulation d’une question directrice pertinente et d’un objectif, la présentation de la solution du problème et l’analyse des résultats à l’appui
-d’une conclusion. Il respecte les critères de la rédaction scientifique.
+Le travail écrit de maturité spécialisée dans la filière de maturité spécialisée
+orientation Pédagogie comprend la définition d’une problématique pratique, la
+formulation d’une question directrice pertinente et d’un objectif, la présentation
+de la solution du problème et l’analyse des résultats à l’appui d’une conclusion.
+Il respecte les critères de la rédaction scientifique. *
 2
 
 Le non-respect des délais ou des prescriptions formelles est pris en compte
@@ -2437,11 +2439,6 @@ maturité spécialisée est soutenu à l’oral.
 La note générale du travail de maturité spécialisée se calcule sur la base de
 l’évaluation du travail écrit de maturité spécialisée et de la soutenance orale de
 celui-ci, la partie écrite valant deux tiers de la note et la partie orale un tiers.
-
-433.121.1
-
-48
-
 3
 
 L’école de culture générale notifie par voie de décision la note générale obtenue pour le travail de maturité spécialisée.
@@ -2449,32 +2446,28 @@ L’école de culture générale notifie par voie de décision la note général
 
 Dans les écoles moyennes privées délivrant un certificat de maturité spécialisée reconnu, la direction d'école arrête la note générale du travail de maturité
 spécialisée par voie de décision. *
-Art. 105
+Art. 105 *
 
-Evaluation du travail de maturité spécialisée dans les filières de
-maturité spécialisée orientation Santé et orientation Travail social
-1
-Dans les filières de maturité spécialisée orientation Santé et orientation Travail social, peut remettre le travail écrit de maturité spécialisée quiconque a accompli un stage considéré au moins comme suffisant dans le domaine considéré.
-2
-
-L’évaluation du travail écrit de maturité spécialisée est effectuée par l’enseignant ou l’enseignante qui encadre le travail au sein de l’école de culture générale et par un expert ou une experte du domaine considéré. *
-3
-
-La direction d’école notifie l’évaluation du travail écrit de maturité spécialisée
-par voie de décision. *
-4
-
-Dans les écoles moyennes privées délivrant un certificat de maturité spécialisée reconnu, la direction d'école arrête l’évaluation du travail écrit de maturité
-spécialisée par voie de décision. *
+…
 
 3.2.4 Examens de maturité spécialisée
 Art. 106
 Inscription
 1
 Les candidats et les candidates s’inscrivent eux-mêmes aux examens de maturité spécialisée orientation Pédagogie au plus tard fin février. *
+
+433.121.1
+
+48
+
 2
 
-L’inscription aux examens de maturité spécialisée orientation Santé et orientation Travail social se fait automatiquement avec la notification de la note attribuée au travail écrit de maturité spécialisée. *
+L’inscription aux examens de maturité spécialisée orientation Santé et orientation Travail social se fait automatiquement avec la notification de l'évaluation
+suffisante du stage. *
+3
+
+L’inscription peut être retirée jusqu’à 30 jours avant le début des examens de
+maturité spécialisée. *
 Art. 107
 Admission
 1
@@ -2482,12 +2475,7 @@ Le candidat ou la candidate à la maturité spécialisée orientation Santé ou
 orientation Travail social est admise à passer les examens de maturité spécialisée *
 a * s’il ou si elle a suivi les séquences d’enseignement en introduction ou en
 accompagnement;
-
-49
-
-433.121.1
-
-b * s’il ou si elle a obtenu une évaluation suffisante pour son stage et son travail écrit de maturité et
+b * s’il ou si elle a obtenu une évaluation suffisante pour son stage et
 c * si la taxe d’examen a été acquittée.
 2
 Le candidat ou la candidate est admise à passer les examens de maturité
@@ -2520,6 +2508,11 @@ même domaine professionnel, même s’ils ont fait usage du droit énoncé à l
 Quiconque souhaite recommencer une filière de maturité spécialisée doit
 remplir l’ensemble des conditions d’admission à la filière et aux examens de
 maturité spécialisée. *
+
+49
+
+433.121.1
+
 Art. 109
 
 Commission cantonale d’examen pour les écoles de culture générale (CCECG)
@@ -2530,37 +2523,51 @@ maturité spécialisée.
 
 Elle peut édicter des directives sur le déroulement des examens, leur étendue
 et les points essentiels sur lesquels ils doivent porter.
-
-433.121.1
-
-50
-
 Art. 110
 
-Examens de maturité spécialisée orientation Santé ou orientation
-Travail social
+Examens de maturité spécialisée orientation Santé et orientation
+Travail social *
 1
-Les examens de maturité spécialisée orientation Santé ou orientation Travail
-social se composent d’une présentation orale du travail écrit de maturité spécialisée et d’un entretien consécutif.
+Les examens de maturité spécialisée orientation Santé et orientation Travail
+social se composent *
+a * d'un travail écrit de maturité spécialisée et
+b * de la présentation orale de ce travail, suivie d'un entretien.
+1a
+L'article 103, alinéas 1 et 2 s'applique par analogie au travail écrit de maturité
+spécialisée. *
 2
 
 La présentation orale et l'entretien durent au total 30 minutes. *
 
 2a
 
-Les examens de maturité spécialisée sont conduits conjointement par un enseignant ou une enseignante et par un expert ou une experte. *
+Les examens de maturité spécialisée sont évalués conjointement par un enseignant ou une enseignante et par un expert ou une experte. *
 3
 
-L’évaluation porte en particulier sur la clarté de la présentation et sur la capa cité à raisonner et à analyser les problématiques ainsi que sur la force de l’argumentation lors de l’entretien.
+Concernant la présentation et l'entretien consécutif, l’évaluation porte en particulier sur la clarté de la présentation, sur la capacité à raisonner et à analyser
+les problématiques ainsi que sur la force de l’argumentation lors de l’entretien. *
+3a
+
+La note générale des examens de maturité spécialisée se calcule sur la base
+de l’évaluation du travail écrit de maturité spécialisée, de la présentation orale
+de celui-ci et de l'entretien consécutif, la partie écrite valant deux tiers de la
+note et la partie orale un tiers. Elle figure dans le bulletin de notes de la maturité spécialisée comme note du travail de maturité spécialisée. *
 4
 
-Si les examens de maturité spécialisée sont jugés insuffisants, ils peuvent
-être répétés une fois dans les quatre semaines suivant l’évaluation. La note attribuée ne peut pas être supérieure à 4.
+Si les examens de maturité spécialisée sont jugés insuffisants, le travail écrit
+de maturité spécialisée peut être amélioré une fois dans les quatre semaines
+suivant l’évaluation, puis présenté oralement et défendu lors de l'entretien
+consécutif. La note générale attribuée pour les examens de maturité spécialisée retravaillés ne peut pas être supérieure à 4. *
 Art. 111
 Examens de maturité spécialisée orientation Pédagogie
 1
 Les disciplines d’examen ainsi que le type d’examen et la durée des épreuves
 figurent à l’annexe 10.
+
+433.121.1
+
+50
+
 2
 
 Les notes des cinq disciplines d’examen se composent des notes partielles
@@ -2582,17 +2589,10 @@ Certificat de maturité spécialisée *
 1
 L’école de culture générale délivre les certificats de maturité spécialisée
 conformément à l’article 26 du Règlement de la Conférence suisse des directeurs cantonaux de l’instruction publique du 25 octobre 2018 sur la reconnaissance des certificats des écoles de culture générale. *
-
-51
-
-433.121.1
-
 2
 
-Pour les maturités spécialisées orientation Santé et orientation Travail social,
-la note générale du travail de maturité spécialisée se calcule sur la base de
-l’évaluation du travail écrit de maturité spécialisée et de l’examen oral, la partie
-écrite valant deux tiers de la note et la partie orale un tiers.
+…*
+
 3
 
 Le certificat de maturité spécialisée comporte une mention spéciale pour les
@@ -2612,6 +2612,10 @@ Certificats émis ultérieurement *
 Si des certificats de maturité spécialisée doivent être émis ultérieurement, la
 cheffe ou le chef de la Section des écoles moyennes atteste l'exactitude du document nouvellement émis. *
 
+51
+
+433.121.1
+
 4 Autres formations générales débouchant sur des diplômes
 d’enseignement général du degré secondaire II reconnus et
 formations spéciales préparant à l’admission à des filières de
@@ -2626,11 +2630,6 @@ maturité professionnelle ou d’un certificat de maturité spécialisée reconn
 l’échelle suisse à l’examen complémentaire d’admission aux hautes écoles universitaires (passerelle maturité professionnelle et maturité spécialisée - hautes
 écoles universitaires) que les personnes titulaires d’un certificat fédéral de maturité professionnelle ou d’un certificat de maturité spécialisée reconnu à
 l’échelle suisse.
-
-433.121.1
-
-52
-
 Art. 115
 Inscription, taxe d’inscription
 1
@@ -2647,6 +2646,15 @@ Plan d’études
 L’enseignement dispensé dans les cours préparatoires à l’examen complémentaire est régi par les dispositions relatives aux domaines d’examen des Directives édictées par la Commission suisse de maturité conformément à l’ordonnance fédérale du 2 février 2011 relative à l’examen complémentaire permettant aux titulaires d’un certificat fédéral de maturité professionnelle ou d’un
 certificat de maturité spécialisée reconnu au niveau suisse d’être admis aux
 hautes écoles universitaires1).
+
+1)
+
+RS 413.14
+
+433.121.1
+
+52
+
 Art. 117
 Admission à passer l’examen complémentaire
 1
@@ -2669,15 +2677,6 @@ La CCM est la commission d’examen compétente pour l’examen complémentaire.
 
 Elle peut édicter des directives sur le déroulement de l’examen, son étendue
 et les points essentiels sur lesquels il doit porter.
-
-1)
-
-RS 413.14
-
-53
-
-433.121.1
-
 Art. 119
 Certificat sanctionnant l’examen complémentaire
 1
@@ -2692,7 +2691,12 @@ par le membre de la direction d’école représentant l’école vis-à-vis de 
 Art. 120
 Certificats émis ultérieurement *
 1
-Si des certificats de maturité spécialisée sont émis ultérieurement, ils sont signés par la cheffe ou le chef de la Section des écoles moyennes. *
+Si des certificats de l’examen complémentaire sont émis ultérieurement, ils
+sont signés par la cheffe ou le chef de la Section des écoles moyennes. *
+
+53
+
+433.121.1
 
 4.2 Cours préparant à l’admission à des formations de hautes écoles
 spécifiques
@@ -2712,7 +2716,7 @@ d’un diplôme de formation générale du degré secondaire II donnant accès a
 hautes écoles.
 3
 
-L’examen d’admission sert à déterminer les aptitudes particulières du candidat ou de la candidate grâce à l’exécution de tâches artistiques et à un entre tien d’admission. L’évaluation de l’examen d’admission s’effectue à l’aide de
+L’examen d’admission sert à déterminer les aptitudes particulières du candidat ou de la candidate grâce à l’exécution de tâches artistiques et à un entretien d’admission. L’évaluation de l’examen d’admission s’effectue à l’aide de
 points.
 4
 
@@ -2721,10 +2725,6 @@ aux candidats et aux candidates.
 5
 
 En cas d’échec, l’examen d’admission peut être répété deux fois.
-
-433.121.1
-
-54
 
 Art. 122
 
@@ -2746,6 +2746,11 @@ Début de l’année scolaire
 1
 Sur le plan administratif, l’année scolaire commence en règle générale le 1er
 août dans les écoles moyennes.
+
+433.121.1
+
+54
+
 Art. 125
 Demi-journées libres
 1
@@ -2769,11 +2774,6 @@ La procédure d’admission est adaptée pour les élèves en provenance d’un
 système scolaire différent qui n’ont commencé à suivre l’enseignement dans la
 première ou la deuxième langue qu’à partir de la dernière année du degré primaire ou ultérieurement. Les demandes d’adaptation doivent être déposées en
 même temps que l’inscription. *
-
-55
-
-433.121.1
-
 2
 
 La direction d’école peut arrêter des objectifs d’apprentissage individuels
@@ -2793,6 +2793,11 @@ Intégration des élèves en situation de handicap
 Lors de la procédure d’admission, la direction d’école responsable peut accorder aux élèves en situation de handicap des mesures de compensation des
 désavantages. Les demandes de mesures doivent être déposées en même
 temps que l’inscription. *
+
+55
+
+433.121.1
+
 2
 
 La direction d’école peut, après consultation du corps enseignant, autoriser
@@ -2817,11 +2822,7 @@ Demi-journées libres
 1
 Les élèves sont autorisés à manquer l’enseignement jusqu'à concurrence de
 cinq demi-journées par année scolaire.
-
-433.121.1
 2
-
-56
 
 Ces demi-journées peuvent être prises isolément ou en bloc.
 
@@ -2842,7 +2843,12 @@ Art. 131
 Absences
 1
 Est considérée comme une absence le fait de manquer l’enseignement sans
-y avoir été autorisé par la direction d’école sur la base d’une demande préa lable motivée, que l’absence soit prévisible ou non.
+y avoir été autorisé par la direction d’école sur la base d’une demande préalable motivée, que l’absence soit prévisible ou non.
+
+433.121.1
+
+56
+
 2
 
 Les absences doivent être annoncées au maître ou à la maîtresse de classe
@@ -2879,15 +2885,9 @@ direction d’école le plus tôt possible, mais en règle générale au moins h
 à l’avance.
 3
 
-a
-
 Peuvent en particulier constituer des motifs de dispense
-la convocation à des examens,
 
-57
-
-433.121.1
-
+a
 b
 c
 d
@@ -2897,7 +2897,11 @@ g
 h
 i
 k
+l
+m
+n
 
+la convocation à des examens,
 les convocations officielles,
 un déménagement,
 une maternité,
@@ -2908,14 +2912,18 @@ des obligations religieuses,
 des raisons de santé ou un handicap physique,
 le temps libre accordé individuellement pour encourager le développement de talents particuliers, notamment sur le plan intellectuel, sportif ou
 artistique,
-l
 la participation à des cours,
-m la participation à des manifestations culturelles, politiques ou sportives
+la participation à des manifestations culturelles, politiques ou sportives
 particulières ou importantes,
-n
 l’accomplissement d’engagements spéciaux sur mandat de l’école.
+
+57
 4
+
+433.121.1
+
 Les dispenses sont octroyées en règle générale pour une durée limitée.
+
 5
 
 Les demi-journées visées à l’article 130 prises par les élèves peuvent être
@@ -2945,19 +2953,11 @@ général du degré secondaire II reconnus et les formations spéciales prépara
 à l’admission à des filières de hautes écoles spécifiques, les articles 131 à 133
 s’appliquent par analogie.
 
-1)
-
-RSB 433.12
-
-433.121.1
-
-58
-
 6 Financement des formations cantonales
 6.1 Financement des cantines et internats
 Art. 135
 1
-Afin de décider si une cantine peut être exploitée selon le principe de la cou verture des coûts, les chiffres indicatifs suivants sont recueillis:
+Afin de décider si une cantine peut être exploitée selon le principe de la couverture des coûts, les chiffres indicatifs suivants sont recueillis:
 a
 b
 c
@@ -2973,6 +2973,14 @@ la branche. Les particularités locales peuvent être prises en compte.
 
 Le calcul du degré de couverture des coûts doit être effectué sur la base d’un
 modèle de calcul prédéfini.
+1)
+
+RSB 433.12
+
+433.121.1
+
+58
+
 4
 
 Pour les internats, les coûts directs (sans valeur locative) doivent être couverts.
@@ -2995,15 +3003,6 @@ concernant les indemnités journalières et de déplacement des membres des
 commissions cantonales ainsi qu'une indemnité annuelle totale de 2200 francs
 pour l'encadrement des examens du certificat ECG et une indemnité annuelle
 totale de 900 francs pour l'encadrement des examens de maturité spécialisée. *
-
-1)
-
-RSB 152.256
-
-59
-
-433.121.1
-
 3
 
 L’expert principal ou l’experte principale pour les examens de maturité spécialisée de l’orientation Santé et de l’orientation Travail social perçoit des indemnités journalières et un dédommagement de ses frais conformément à l’ordonnance concernant les indemnités journalières et de déplacement des membres
@@ -3019,11 +3018,21 @@ b
 c
 d
 
+1)
+
 1 à 100 candidats et candidates à l'examen: 900 francs
 101 à 800 candidats et candidates à l'examen: 1500 francs
 801 à 1800 candidats et candidates à l'examen: 2200 francs
 plus de 1800 candidats et candidates à l'examen: 3000 francs
+
+RSB 152.256
+
+59
+
+433.121.1
+
 5
+
 Les autres membres des commissions d’examen sont indemnisés conformément à l’ordonnance concernant les indemnités journalières et de déplacement
 des membres des commissions cantonales.
 Art. 137
@@ -3047,11 +3056,6 @@ par candidat ou candidate.
 
 L’indemnité forfaitaire des experts et des expertes pour la correction d’un travail de maturité spécialisée retravaillé en vertu de l’article 103, alinéa 3 ou pour
 la participation aux examens de maturité spécialisée répétés en vertu de l’article 110, alinéa 4 est de 90 francs par candidat ou candidate. *
-
-433.121.1
-
-60
-
 4
 
 Le paiement des frais est régi par les dispositions applicables au personnel
@@ -3065,6 +3069,11 @@ membres des commissions cantonales.
 2
 
 Une indemnité de 300 francs par série d’examens est versée pour les rapports d’évaluation ordonnés par la commission d’examen ou le service compétent de la Direction de l’instruction publique et de la culture. *
+
+433.121.1
+
+60
+
 3
 
 Le président ou la présidente de la commission d’examen ou l’expert principal
@@ -3094,10 +3103,6 @@ perçoit une indemnité de 3000 francs par année.
 
 Le ou la secrétaire perçoit une indemnité de 1500 francs par année.
 
-61
-
-433.121.1
-
 Art. 142
 Commissions scolaires
 1
@@ -3112,6 +3117,11 @@ Admissions
 1
 Dans la partie germanophone du canton, les admissions en deuxième année
 de la formation gymnasiale ont lieu, pour l’année scolaire 2017-2018, conformément à l’ancien droit.
+
+61
+
+433.121.1
+
 Art. 144
 Promotions
 1
@@ -3132,17 +3142,7 @@ L’ordonnance de Direction du 27 mai 2008 sur les écoles moyennes
 Art. 147
 Entrée en vigueur
 1
-La présente ordonnance de Direction entre en vigueur le 1 er août 2017.
-
-1)
-2)
-
-RSB 432.213.11
-RSB 433.121.1
-
-433.121.1
-
-62
+La présente ordonnance de Direction entre en vigueur le 1er août 2017.
 
 T1 Dispositions transitoires de la modification du 26 juin 2019 *
 Art. T1-1 *
@@ -3157,12 +3157,23 @@ les admissions au début de la filière en ECG des élèves de la partie germano
 2
 La disposition relative à la discipline informatique (art. 50, al. 1, lit. g1) est applicable comme suit:
 a
+b
+
+1)
+2)
 
 pour la première année de la formation gymnasiale dans la partie germanophone du canton: à compter du 1er août 2019,
-b
 pour la deuxième année de la formation gymnasiale: à compter du
 1er août 2020.
+RSB 432.213.11
+RSB 433.121.1
+
+433.121.1
+
+62
+
 3
+
 La disposition relative aux compétences disciplinaires de base requises pour
 les études supérieures (art. 59a) est applicable comme suit:
 a
@@ -3183,36 +3194,37 @@ Art. T2-1 *
 1
 Les nouvelles dispositions relatives à la filière ECG sont applicables comme
 suit:
+pour la première année de la filière ECG: à partir du 1er août 2021,
+pour la deuxième année de la filière ECG: à partir du 1er août 2022,
+pour la troisième année de la filière ECG: à partir du 1er août 2023.
+2
+Les élèves qui, la fin de l’année scolaire 2022-2023, échouent aux examens
+du certificat ECG de la partie francophone du canton dans le domaine professionnel Musique ou dans le domaine professionnel Arts et design ont la possibilité de recommencer directement après leur échec la dernière année de formation selon les anciennes dispositions au maximum une fois à condition
 a
 b
 c
 
-pour la première année de la filière ECG: à partir du 1 er août 2021,
-pour la deuxième année de la filière ECG: à partir du 1er août 2022,
-pour la troisième année de la filière ECG: à partir du 1 er août 2023.
-
-63
-
-433.121.1
-
-2
-
-Les élèves qui, la fin de l’année scolaire 2022-2023, échouent aux examens
-du certificat ECG de la partie francophone du canton dans le domaine professionnel Musique ou dans le domaine professionnel Arts et design ont la possibilité de recommencer directement après leur échec la dernière année de formation selon les anciennes dispositions au maximum une fois à condition
 a
+
+b
+c
 
 que, pour les disciplines du certificat ECG «première langue nationale»,
 «deuxième langue nationale, «troisième langue», «mathématiques» et
 «domaine disciplinaires des sciences expérimentales», les notes de
 contrôle continu et les notes d’examen soient calculées selon les nouvelles dispositions,
-b
 que, pour la discipline du certificat ECG «domaine disciplinaire des activités artistiques et du sport», la note de contrôle continu soit calculée à partir de la note de bulletin de la discipline «sport et promotion de la santé»,
-c
 que, pour la discipline du certificat ECG «domaine disciplinaire des
 sciences sociales», la note de contrôle continu soit calculée à partir de la
 moyenne arithmétique des notes de bulletin des branches en lien avec le
 domaine professionnel «histoire et politique», «géographie» et «psychologie» du domaine professionnel Pédagogie qui doivent être suivies,
+
+63
+
+433.121.1
+
 d
+
 que, pour la discipline du certificat ECG «domaine disciplinaire des
 sciences sociales», la note d’examen se fonde sur l’examen de la
 branche «psychologie» du domaine professionnel Pédagogie et
@@ -3225,20 +3237,14 @@ Les autres élèves qui échouent aux examens du certificat ECG à la fin de
 l’année scolaire 2022-2023 peuvent répéter deux fois la dernière année scolaire directement après leur échec selon les nouvelles dispositions, sachant
 que
 a
-b
 
 la note de contrôle continu de la discipline du certificat ECG «sciences humaines et sociales» correspond à la note du certificat ECG du domaine
 disciplinaire des sciences sociales de l’année scolaire 2022-2023,
+b
 la note de contrôle continu de la discipline du certificat ECG «disciplines
 artistiques et sport» du domaine professionnel Travail social et du domaine professionnel Santé est calculée, pour la partie germanophone du
 canton, à partir de la moyenne arithmétique des notes de bulletin obtenues durant l’année scolaire 2022-2023 dans la discipline artistique choisie et dans la discipline «sport» durant l’année répétée et
-
-433.121.1
-
-64
-
 c
-
 la note de contrôle continu de la discipline du certificat ECG «disciplines
 artistiques et sport» est calculée, pour la partie francophone du canton, à
 partir de la moyenne arithmétique des notes de bulletin obtenues dans les
@@ -3255,6 +3261,16 @@ première fois aux admissions pour l’année scolaire 2024-2025.
 
 Les élèves qui échouent aux examens de maturité spécialisée à la fin de l’année scolaire 2023-2024 peuvent, directement après leur échec, répéter une
 fois la filière de maturité spécialisée selon les nouvelles dispositions.
+
+433.121.1
+
+64
+
+T3 Dispositions transitoires de la modification du 09.05.2023 *
+Art. T3-1 *
+1
+La modification des articles 98a, 100a à 103, 106, 107 et 110 ainsi que l'abrogation des articles 105 et 112, alinéa 2 sont applicables à partir du 1er août
+2024.
 
 A1 Annexe 1: Remarques dans le bulletin (art. 15 et 18)
 Art. A1-1
@@ -3316,7 +3332,7 @@ Art. A2-1 Généralités
 L’évaluation de l’aptitude à fréquenter la première année de la formation gymnasiale se fonde sur les principes suivants:
 a * l’évaluation des compétences disciplinaires (évaluation des acquis) d’une
 part et des compétences méthodologiques et personnelles dans les disciplines mentionnées à l’article 24 d’autre part est déterminante;
-b * l’évaluation porte sur la période allant du 1 er août à la mi-janvier de l’année scolaire en cours;
+b * l’évaluation porte sur la période allant du 1er août à la mi-janvier de l’année scolaire en cours;
 c * l’évaluation des compétences disciplinaires d’une part et des compétences méthodologiques et personnelles d’autre part est effectuée sur les
 documents d’évaluation officiels par les enseignants et enseignantes dispensant l’enseignement dans les disciplines mentionnées;
 d * l’évaluation des enseignants et enseignantes des disciplines, pour ce qui
@@ -3494,7 +3510,7 @@ b
 l’examen oral (0,25 et 0,75 sont arrondis vers le haut) pour les candidats
 et candidates qui ont été admis à l’examen oral.
 4
-Quiconque obtient au moins 16 points et n’a pas plus de deux notes infé rieures à 4 est admis à la filière gymnasiale. *
+Quiconque obtient au moins 16 points et n’a pas plus de deux notes inférieures à 4 est admis à la filière gymnasiale. *
 Art. A3-3 Epreuves de l’examen d’admission
 1
 Les épreuves de l’examen d’admission se fondent sur le plan d’études de
@@ -3602,7 +3618,7 @@ Les épreuves de l'examen d'admission se fondent sur le Plan d'études romand. L
 2
 
 Pour les élèves de dernière année du degré secondaire I, elles tiennent
-compte du fait que les objectifs et les contenus du plan d'études pour la der nière année scolaire n'ont été traités que pour moitié au moment de l'examen
+compte du fait que les objectifs et les contenus du plan d'études pour la dernière année scolaire n'ont été traités que pour moitié au moment de l'examen
 d'admission. *
 
 A5 Annexe 5: Procédure d’examen pour l’admission au début de la
@@ -3713,6 +3729,18 @@ Allemand *
 
 –
 
+433.121.1
+
+72
+
+N°
+
+Discipline d’examen
+
+Examen écrit
+
+Examen oral
+
 2
 
 Français *
@@ -3780,22 +3808,18 @@ Deuxième langue nationale (français)2)
 
 15 min
 
-3
-
-Mathématiques
-
-120 min
-
-–
-
 1)
+
+2)
 
 Pour les candidats et les candidates ayant des connaissances limitées en allemand (enseignement dans la première langue depuis la dernière année du degré primaire ou ultérieurement), la
 durée de l’enseignement dans la première langue est prise en compte dans l’évaluation.
+Les candidats et les candidates ayant des connaissances limitées en français (enseignement
+dans la deuxième langue nationale depuis la dernière année du degré primaire ou ultérieurement) peuvent choisir s’ils préfèrent être interrogés en français ou en anglais.
+
+73
 
 433.121.1
-
-72
 
 N°
 
@@ -3804,6 +3828,14 @@ Discipline d’examen
 Examen écrit
 
 Examen oral
+
+3
+
+Mathématiques
+
+120 min
+
+–
 
 4
 
@@ -3857,26 +3889,18 @@ Deuxième langue nationale (français)2)
 
 15 min
 
-3
-
-Mathématiques
-
-120 min
-
-–
+1)
 
 2)
 
-1)
-
-Les candidats et les candidates ayant des connaissances limitées en français (enseignement
-dans la deuxième langue nationale depuis la dernière année du degré primaire ou ultérieurement) peuvent choisir s’ils préfèrent être interrogés en français ou en anglais.
 Pour les candidats et les candidates ayant des connaissances limitées en allemand (enseignement dans la première langue depuis la dernière année du degré primaire ou ultérieurement), la
 durée de l’enseignement dans la première langue est prise en compte dans l’évaluation.
-
-73
+Les candidats et les candidates ayant des connaissances limitées en français (enseignement
+dans la deuxième langue nationale depuis la dernière année du degré primaire ou ultérieurement) peuvent choisir s’ils préfèrent être interrogés en français ou en anglais.
 
 433.121.1
+
+74
 
 N°
 
@@ -3885,6 +3909,14 @@ Discipline d’examen
 Examen écrit
 
 Examen oral
+
+3
+
+Mathématiques
+
+120 min
+
+–
 
 4
 
@@ -3938,16 +3970,12 @@ lemand)2) *
 
 Mathématiques
 
-2)
-
 1)
 
 2)
 
 120 min *
 
-Les candidats et les candidates ayant des connaissances limitées en français (enseignement
-dans la deuxième langue nationale depuis la dernière année du degré primaire ou ultérieurement) peuvent choisir s’ils préfèrent être interrogés en français ou en anglais.
 Les candidates et les candidats ayant des connaissances limitées en français (enseignement
 dans la première langue depuis la dernière année du degré primaire ou ultérieurement) peuvent
 choisir si elles ou ils désirent être interrogés uniquement en rédaction, auquel cas la durée de
@@ -3955,9 +3983,9 @@ l’enseignement dans la première langue est prise en compte dans l’évaluati
 Les candidates et les candidats ayant des connaissances limitées en allemand (enseignement
 dans la deuxième langue nationale depuis la dernière année du degré primaire ou ultérieurement) peuvent choisir si elles ou ils préfèrent être interrogés en allemand ou en anglais.
 
-433.121.1
+75
 
-74
+433.121.1
 
 Art. A7c-2 Conditions d’admission
 1
@@ -3968,7 +3996,7 @@ Art. A7c-3 Epreuves de l’examen d’admission
 1
 Les épreuves de l'examen d’admission en première année d'une filière ECG
 se fondent sur le Plan d'études romand. Pour les élèves de dernière année du
-degré secondaire I, elles tiennent compte du fait que les objectifs et les conte nus du plan d'études pour la dernière année scolaire n'ont été traités que pour
+degré secondaire I, elles tiennent compte du fait que les objectifs et les contenus du plan d'études pour la dernière année scolaire n'ont été traités que pour
 moitié au moment de l'examen d’admission. Pour les candidates et les candidats qui ont terminé le degré secondaire I, les épreuves de l'examen portent
 sur l'ensemble du programme de la troisième année du degré secondaire I. Les
 exigences requises sont publiées chaque année. *
@@ -4028,9 +4056,9 @@ Examen oral
 Si l’épreuve orale dans les langues modernes a lieu de façon groupée, la durée de l’épreuve
 pour le groupe est fixée de telle manière que chaque candidat ou candidate dispose de 15 minutes.
 
-75
-
 433.121.1
+
+76
 
 N°
 
@@ -4067,29 +4095,24 @@ Examens du certificat ECG dans les disciplines de culture générale *
 
 N°
 
-Discipline d'exa- Examen écrit *
-men *
+Discipline d'examen * Examen écrit *
 
 Examen oral *
 
-*
-
 1
 
-Première langue * 240 min *
+Première langue *
+
+240 min *
 
 15 min *
-
-…
 
 2
 
-Deuxième ou troi- 120 min *
-sième langue *
+Deuxième ou troisième 120 min *
+langue *
 
 15 min *
-
-…
 
 3
 
@@ -4099,8 +4122,6 @@ Mathématiques *
 
 15 min *
 
-…
-
 4
 
 Biologie *
@@ -4109,32 +4130,11 @@ Biologie *
 
 *
 
-…
-
-5*
-
-…
-
-…
-
-…
-
-…
-
-6*
-
-…
-
-…
-
-…
-
-…
-
 2
 
 Les réglementations spéciales s’appliquant aux examens au sens de l’article
 11 sont réservées.
+
 2)
 
 3)
@@ -4153,9 +4153,9 @@ Si l’examen porte sur les arts visuels (option spécifique ou option compléme
 écrite dure 240 minutes.
 Si l’épreuve orale est pratique, elle dure 20 minutes.
 
-433.121.1
+77
 
-76
+433.121.1
 
 A9.2 Disciplines en lien avec le domaine professionnel *
 Art. A9-2
@@ -4166,12 +4166,9 @@ Domaine professionnel Santé *
 
 N°
 
-Discipline d’exa- Examen écrit *
-men *
+Discipline d’examen * Examen écrit *
 
 Examen oral *
-
-*
 
 1
 
@@ -4181,8 +4178,6 @@ Biologie humaine *
 
 15 min *
 
-…
-
 2
 
 Chimie *
@@ -4190,48 +4185,6 @@ Chimie *
 -*
 
 15 min *
-
-…
-
-3*
-
-…
-
-…
-
-…
-
-…
-
-4*
-
-…
-
-…
-
-…
-
-…
-
-5*
-
-…
-
-…
-
-…
-
-…
-
-6*
-
-…
-
-…
-
-…
-
-…
 
 2
 
@@ -4245,12 +4198,9 @@ Domaine professionnel Travail social *
 
 N°
 
-Discipline d'exa- Examen écrit *
-men *
+Discipline d'examen * Examen écrit *
 
 Examen oral *
-
-*
 
 1
 
@@ -4260,68 +4210,18 @@ Sociologie *
 
 15 min *
 
-…
-
 2
 
-Economie et
-droit *
+Economie et droit *
 
 -*
 
 15 min *
 
-…
-
-3*
-
-…
-
-…
-
-…
-
-…
-
-4*
-
-…
-
-…
-
-…
-
-…
-
-5*
-
-…
-
-…
-
-…
-
-…
-
-6*
-
-…
-
-…
-
-…
-
-…
-
 2
 
 Les réglementations spéciales s’appliquant aux examens au sens de l’article
 11 sont réservées.
-
-77
-
-433.121.1
-
 Art. A9-4 * Domaine professionnel Pédagogie
 1
 
@@ -4357,6 +4257,10 @@ A10 Annexe 10: Disciplines d’examen, type d’examen et durée des
 Pédagogie (art. 111)
 Art. A10-1
 1
+
+433.121.1
+
+78
 
 N°
 
@@ -4436,9 +4340,9 @@ Géographie
 Les réglementations spéciales s’appliquant aux examens au sens de l’article
 11 sont réservées.
 
-433.121.1
+79
 
-78
+433.121.1
 
 Tableau des modifications par date de décision
 Décision
@@ -4659,10 +4563,10 @@ modifié
 19-045
 19-045
 
-79
+433.121.1
 Décision
 
-433.121.1
+80
 
 26.06.2019
 26.06.2019
@@ -4870,7 +4774,7 @@ modifié
 21-059
 21-059
 
-433.121.1
+81
 Décision
 06.07.2021
 06.07.2021
@@ -4917,7 +4821,7 @@ Décision
 06.07.2021
 06.07.2021
 
-80
+433.121.1
 Entrée en vigueur
 01.08.2021
 01.08.2021
@@ -5105,7 +5009,7 @@ introduit
 21-059
 21-059
 
-81
+433.121.1
 Décision
 06.07.2021
 06.07.2021
@@ -5152,7 +5056,7 @@ Décision
 06.07.2021
 06.07.2021
 
-433.121.1
+82
 Entrée en vigueur
 01.08.2021
 01.08.2021
@@ -5340,7 +5244,7 @@ modifié
 21-059
 21-059
 
-433.121.1
+83
 Décision
 06.07.2021
 06.07.2021
@@ -5387,7 +5291,7 @@ Décision
 06.07.2021
 06.07.2021
 
-82
+433.121.1
 Entrée en vigueur
 01.08.2021
 01.08.2021
@@ -5575,7 +5479,7 @@ modifié
 21-059
 21-059
 
-83
+433.121.1
 Décision
 06.07.2021
 06.07.2021
@@ -5618,7 +5522,7 @@ Décision
 06.07.2021
 06.07.2021
 
-433.121.1
+84
 Entrée en vigueur
 01.08.2021
 01.08.2021
@@ -5792,10 +5696,10 @@ modifié
 21-059
 21-059
 
-433.121.1
+85
 Décision
 
-84
+433.121.1
 
 06.07.2021
 
@@ -5891,10 +5795,10 @@ Art. A9-1 al. 1,
 Tableau, "1" /
 "Examen écrit"
 Art. A9-1 al. 1,
-Tableau, "Examen oral"
-Art. A9-1 al. 1,
 Tableau, "1" /
 "Examen oral"
+Art. A9-1 al. 1,
+Tableau, "Examen oral"
 Art. A9-1 al. 1,
 Tableau, ""
 
@@ -5942,11 +5846,11 @@ modifié
 
 21-059
 
-renommé
+modifié
 
 21-059
 
-modifié
+renommé
 
 21-059
 
@@ -5954,10 +5858,10 @@ abrogé
 
 21-059
 
-85
+433.121.1
 Décision
 
-433.121.1
+86
 
 06.07.2021
 
@@ -6128,10 +6032,10 @@ modifié
 
 21-059
 
-433.121.1
+87
 Décision
 
-86
+433.121.1
 
 06.07.2021
 
@@ -6207,10 +6111,10 @@ Référence ROB
 Art. A9-2 al. 1,
 Tableau, "Examen écrit"
 Art. A9-2 al. 1,
-Tableau, "Examen oral"
-Art. A9-2 al. 1,
 Tableau, "1" /
 "Examen oral"
+Art. A9-2 al. 1,
+Tableau, "Examen oral"
 Art. A9-2 al. 1,
 Tableau, ""
 Art. A9-2 al. 1,
@@ -6233,10 +6137,10 @@ Tableau, "6"
 Art. A9-2 al. 2
 Art. A9-3
 Art. A9-3 al. 1,
+Tableau, "Discipline d'examen"
+Art. A9-3 al. 1,
 Tableau, "1" /
 "Discipline d'examen"
-Art. A9-3 al. 1,
-Tableau, "Discipline d'examen"
 Art. A9-3 al. 1,
 Tableau, "1" /
 "Examen écrit"
@@ -6247,11 +6151,11 @@ renommé
 
 21-059
 
-renommé
+modifié
 
 21-059
 
-modifié
+renommé
 
 21-059
 
@@ -6289,28 +6193,28 @@ abrogé
 
 modifié
 titre modifié
-modifié
-
-21-059
-21-059
-21-059
-
 renommé
 
+21-059
+21-059
 21-059
 
 modifié
 
 21-059
 
-renommé
+modifié
 
 21-059
 
-87
-Décision
+renommé
+
+21-059
 
 433.121.1
+Décision
+
+88
 
 06.07.2021
 
@@ -6518,7 +6422,7 @@ modifié
 22-061
 22-061
 
-433.121.1
+89
 Décision
 22.06.2022
 22.06.2022
@@ -6565,7 +6469,7 @@ Décision
 22.06.2022
 22.06.2022
 
-88
+433.121.1
 Entrée en vigueur
 01.08.2022
 01.08.2022
@@ -6753,7 +6657,7 @@ introduit
 22-061
 22-061
 
-89
+433.121.1
 Décision
 22.06.2022
 22.06.2022
@@ -6800,7 +6704,7 @@ Décision
 22.06.2022
 22.06.2022
 
-433.121.1
+90
 Entrée en vigueur
 01.08.2022
 01.08.2022
@@ -6988,7 +6892,7 @@ abrogé
 22-061
 22-061
 
-433.121.1
+91
 Décision
 22.06.2022
 22.06.2022
@@ -7035,7 +6939,7 @@ Décision
 22.06.2022
 22.06.2022
 
-90
+433.121.1
 Entrée en vigueur
 01.08.2022
 01.08.2022
@@ -7223,10 +7127,10 @@ modifié
 22-061
 22-061
 
-91
+433.121.1
 Décision
 
-433.121.1
+92
 
 22.06.2022
 22.06.2022
@@ -7390,188 +7294,6 @@ modifié
 
 22-061
 
-433.121.1
-Décision
-
-92
-
-22.06.2022
-
-Entrée en vigueur
-01.08.2022
-
-22.06.2022
-
-01.08.2022
-
-22.06.2022
-
-01.08.2022
-
-22.06.2022
-
-01.08.2022
-
-22.06.2022
-
-01.08.2022
-
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-
-22.06.2022
-
-01.08.2022
-
-22.06.2022
-
-01.08.2022
-
-22.06.2022
-
-01.08.2022
-
-Elément
-
-Modification
-
-Référence ROB
-
-Art. A6a-1 al. 1,
-Tableau, "4" /
-"Discipline d’examen"
-Art. A6a-1 al. 1,
-Tableau, "4" /
-"Examen écrit"
-Art. A6a-1 al. 1,
-Tableau, "4" /
-"Examen écrit"
-Art. A6a-1 al. 1,
-Tableau, "4" /
-"Examen oral"
-Art. A6a-1 al. 1,
-Tableau, "4" /
-"Examen oral"
-Titre A6b
-Titre A6b
-Art. A6b-1
-Art. A6b-1
-Art. A6b-2
-Art. A6b-2
-Art. A6b-3 al. 1
-Art. A6b-3 al. 1
-Art. A7a-2 al. 1
-Art. A7a-2 al. 1
-Art. A7a-3 al. 1
-Art. A7a-3 al. 1
-Art. A7b-3 al. 1
-Art. A7b-3 al. 1
-Art. A7c-1 al. 1,
-Tableau, "1" /
-"Discipline d’examen"
-Art. A7c-1 al. 1,
-Tableau, "1" /
-"Discipline d’examen"
-Art. A7c-1 al. 1,
-Tableau, "1" /
-"Examen écrit"
-Art. A7c-1 al. 1,
-Tableau, "1" /
-"Examen écrit"
-
-modifié
-
-22-061
-
-modifié
-
-22-061
-
-modifié
-
-22-061
-
-modifié
-
-22-061
-
-modifié
-
-22-061
-
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-
-modifié
-
-22-061
-
-modifié
-
-22-061
-
-modifié
-
-22-061
-
 93
 Décision
 
@@ -7595,6 +7317,19 @@ Entrée en vigueur
 01.08.2022
 
 22.06.2022
+
+01.08.2022
+
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
 22.06.2022
 22.06.2022
 22.06.2022
@@ -7607,6 +7342,225 @@ Entrée en vigueur
 01.08.2022
 01.08.2022
 01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A6a-1 al. 1,
+Tableau, "4" /
+"Discipline d’examen"
+Art. A6a-1 al. 1,
+Tableau, "4" /
+"Examen écrit"
+Art. A6a-1 al. 1,
+Tableau, "4" /
+"Examen écrit"
+Art. A6a-1 al. 1,
+Tableau, "4" /
+"Examen oral"
+Art. A6a-1 al. 1,
+Tableau, "4" /
+"Examen oral"
+Titre A6b
+Titre A6b
+Art. A6b-1
+Art. A6b-1
+Art. A6b-2
+Art. A6b-2
+Art. A6b-3 al. 1
+Art. A6b-3 al. 1
+Art. A7a-2 al. 1
+Art. A7a-2 al. 1
+Art. A7a-3 al. 1
+Art. A7a-3 al. 1
+Art. A7b-3 al. 1
+Art. A7b-3 al. 1
+Art. A7c-1 al. 1,
+Tableau, "1" /
+"Discipline d’examen"
+Art. A7c-1 al. 1,
+Tableau, "1" /
+"Discipline d’examen"
+Art. A7c-1 al. 1,
+Tableau, "1" /
+"Examen écrit"
+Art. A7c-1 al. 1,
+Tableau, "1" /
+"Examen écrit"
+
+modifié
+
+22-061
+
+modifié
+
+22-061
+
+modifié
+
+22-061
+
+modifié
+
+22-061
+
+modifié
+
+22-061
+
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+
+modifié
+
+22-061
+
+modifié
+
+22-061
+
+modifié
+
+22-061
+
+433.121.1
+Décision
+
+94
+
+22.06.2022
+
+Entrée en vigueur
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+22.06.2022
+
+01.08.2022
+
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 
 Elément
 
@@ -7632,6 +7586,31 @@ Art. A7c-3 al. 1
 Art. A7c-3 al. 1
 Art. A7c-3 al. 2
 Art. A7c-3 al. 2
+Art. 20 al. 2, f
+Art. 49 al. 4, b
+Art. 49 al. 4, c
+Titre 3
+Art. 75 al. 1, a
+Art. 75 al. 1, a, 1.
+Art. 75 al. 1, a, 2.
+Art. 75 al. 1, a, 3.
+Art. 75 al. 1, a, 4.
+Art. 98a al. 1
+Art. 100a al. 2
+Art. 100a al. 2a
+Art. 101 al. 2
+Art. 102 al. 3
+Art. 103
+Art. 103 al. 1
+Art. 105
+Art. 106 al. 2
+Art. 106 al. 3
+Art. 107 al. 1, b
+Art. 110
+Art. 110 al. 1
+Art. 110 al. 1, a
+Art. 110 al. 1, b
+Art. 110 al. 1a
 
 modifié
 
@@ -7655,6 +7634,31 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+titre modifié
+modifié
+abrogé
+modifié
+introduit
+modifié
+titre modifié
+modifié
+introduit
+introduit
+introduit
 
 22-061
 22-061
@@ -7662,10 +7666,90 @@ modifié
 22-061
 22-061
 22-061
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+
+95
+Décision
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+
+433.121.1
+Entrée en vigueur
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 110 al. 2a
+Art. 110 al. 3
+Art. 110 al. 3a
+Art. 110 al. 4
+Art. 112 al. 2
+Art. 120 al. 1
+Titre T3
+Art. T3-1
+
+modifié
+modifié
+introduit
+modifié
+abrogé
+modifié
+introduit
+introduit
+
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
 
 433.121.1
 
-94
+96
 
 Tableau des modifications par disposition
 Elément
@@ -7887,7 +7971,7 @@ modifié
 21-059
 22-061
 
-95
+97
 
 433.121.1
 
@@ -7895,6 +7979,7 @@ Elément
 
 Décision
 
+Art. 20 al. 2, f
 Art. 20 al. 2, f
 Art. 20 al. 3, b
 Art. 20 al. 3, b
@@ -7938,9 +8023,9 @@ Art. 32 al. 1c
 Art. 32 al. 1c
 Art. 32 al. 2
 Art. 32 al. 2
-Art. 32 al. 2a
 
 22.06.2022
+09.05.2023
 22.06.2022
 22.06.2022
 06.07.2021
@@ -7983,10 +8068,10 @@ Art. 32 al. 2a
 22.06.2022
 22.06.2022
 22.06.2022
-22.06.2022
 
 Entrée en vigueur
 01.08.2022
+01.08.2023
 01.08.2022
 01.08.2022
 01.08.2021
@@ -8029,7 +8114,6 @@ Entrée en vigueur
 01.08.2022
 01.08.2022
 01.08.2022
-01.08.2022
 
 Modification
 
@@ -8042,6 +8126,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 modifié
@@ -8078,9 +8163,9 @@ introduit
 introduit
 modifié
 modifié
-introduit
 
 22-061
+23-030
 22-061
 22-061
 21-059
@@ -8123,16 +8208,16 @@ introduit
 22-061
 22-061
 22-061
-22-061
 
 433.121.1
 
-96
+98
 
 Elément
 
 Décision
 
+Art. 32 al. 2a
 Art. 32 al. 2a
 Art. 32 al. 3
 Art. 32 al. 3
@@ -8176,7 +8261,6 @@ Art. 38 al. 1, a
 Art. 38 al. 1, b
 Art. 38 al. 1, c
 Art. 38 al. 1, d
-Art. 38 al. 1a
 
 22.06.2022
 22.06.2022
@@ -8213,7 +8297,7 @@ Art. 38 al. 1a
 22.06.2022
 22.06.2022
 22.06.2022
-06.07.2021
+22.06.2022
 06.07.2021
 06.07.2021
 06.07.2021
@@ -8259,7 +8343,7 @@ Entrée en vigueur
 01.08.2022
 01.08.2022
 01.08.2022
-01.08.2021
+01.08.2022
 01.08.2021
 01.08.2021
 01.08.2021
@@ -8274,6 +8358,7 @@ Modification
 Référence ROB
 
 introduit
+introduit
 modifié
 modifié
 modifié
@@ -8316,7 +8401,6 @@ abrogé
 abrogé
 abrogé
 abrogé
-introduit
 
 22-061
 22-061
@@ -8353,7 +8437,7 @@ introduit
 22-061
 22-061
 22-061
-21-059
+22-061
 21-059
 21-059
 21-059
@@ -8363,7 +8447,7 @@ introduit
 21-059
 21-059
 
-97
+99
 
 433.121.1
 
@@ -8371,6 +8455,7 @@ Elément
 
 Décision
 
+Art. 38 al. 1a
 Art. 38 al. 1a, c
 Art. 38 al. 1a, c
 Art. 38 al. 1b
@@ -8390,6 +8475,8 @@ Art. 49 al. 3
 Art. 49 al. 3
 Art. 49 al. 4
 Art. 49 al. 4
+Art. 49 al. 4, b
+Art. 49 al. 4, c
 Art. 49 al. 5
 Art. 49 al. 5
 Art. 49 al. 6
@@ -8412,10 +8499,8 @@ Art. 58 al. 3
 Art. 58 al. 3
 Art. 58 al. 4
 Art. 58 al. 4
-Art. 58 al. 4
-Art. 58 al. 5
-Art. 58 al. 5
 
+06.07.2021
 22.06.2022
 22.06.2022
 06.07.2021
@@ -8435,6 +8520,8 @@ Art. 58 al. 5
 22.06.2022
 22.06.2022
 22.06.2022
+09.05.2023
+09.05.2023
 22.06.2022
 22.06.2022
 22.06.2022
@@ -8456,12 +8543,10 @@ Art. 58 al. 5
 22.06.2022
 22.06.2022
 06.07.2021
-22.06.2022
-22.06.2022
-22.06.2022
 22.06.2022
 
 Entrée en vigueur
+01.08.2021
 01.08.2022
 01.08.2022
 01.08.2021
@@ -8481,6 +8566,8 @@ Entrée en vigueur
 01.08.2022
 01.08.2022
 01.08.2022
+01.08.2023
+01.08.2023
 01.08.2022
 01.08.2022
 01.08.2022
@@ -8502,15 +8589,13 @@ Entrée en vigueur
 01.08.2022
 01.08.2022
 01.08.2021
-01.08.2022
-01.08.2022
-01.08.2022
 01.08.2022
 
 Modification
 
 Référence ROB
 
+introduit
 modifié
 modifié
 introduit
@@ -8530,6 +8615,8 @@ modifié
 modifié
 introduit
 introduit
+modifié
+modifié
 introduit
 introduit
 introduit
@@ -8552,10 +8639,8 @@ abrogé
 abrogé
 modifié
 abrogé
-abrogé
-abrogé
-abrogé
 
+21-059
 22-061
 22-061
 21-059
@@ -8575,6 +8660,8 @@ abrogé
 22-061
 22-061
 22-061
+23-030
+23-030
 22-061
 22-061
 22-061
@@ -8596,19 +8683,19 @@ abrogé
 22-061
 22-061
 21-059
-22-061
-22-061
-22-061
 22-061
 
 433.121.1
 
-98
+100
 
 Elément
 
 Décision
 
+Art. 58 al. 4
+Art. 58 al. 5
+Art. 58 al. 5
 Art. 58 al. 6
 Art. 58 al. 6
 Art. 59 al. 1
@@ -8638,6 +8725,7 @@ Art. 73
 Art. 73
 Art. 73 al. 1
 Art. 73 al. 1
+Titre 3
 Titre 3.1.1.1
 Art. 74 al. 3
 Art. 74 al. 3
@@ -8646,18 +8734,17 @@ Art. 74 al. 3, a
 Art. 74 al. 3, b
 Art. 74 al. 3, b
 Art. 75 al. 1, a
-Art. 75 al. 1, b
-Art. 76 al. 2
-Art. 76 al. 2
-Titre 3.1.2
-Art. 84 al. 1
-Art. 84 al. 1, a
-Art. 84 al. 1, b
+Art. 75 al. 1, a
+Art. 75 al. 1, a, 1.
+Art. 75 al. 1, a, 2.
 
 22.06.2022
 22.06.2022
 22.06.2022
 22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
 06.07.2021
 22.06.2022
 22.06.2022
@@ -8683,6 +8770,7 @@ Art. 84 al. 1, b
 22.06.2022
 22.06.2022
 22.06.2022
+09.05.2023
 06.07.2021
 22.06.2022
 22.06.2022
@@ -8691,19 +8779,18 @@ Art. 84 al. 1, b
 22.06.2022
 22.06.2022
 26.06.2019
-26.06.2019
-22.06.2022
-22.06.2022
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
+09.05.2023
+09.05.2023
+09.05.2023
 
 Entrée en vigueur
 01.08.2022
 01.08.2022
 01.08.2022
 01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 01.08.2021
 01.08.2022
 01.08.2022
@@ -8729,6 +8816,7 @@ Entrée en vigueur
 01.08.2022
 01.08.2022
 01.08.2022
+01.08.2023
 01.08.2021
 01.08.2022
 01.08.2022
@@ -8737,13 +8825,9 @@ Entrée en vigueur
 01.08.2022
 01.08.2022
 01.08.2019
-01.08.2019
-01.08.2022
-01.08.2022
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
+01.08.2023
+01.08.2023
+01.08.2023
 
 Modification
 
@@ -8751,6 +8835,9 @@ Référence ROB
 
 abrogé
 abrogé
+abrogé
+abrogé
+abrogé
 modifié
 modifié
 modifié
@@ -8781,23 +8868,23 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 abrogé
 abrogé
 abrogé
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
+introduit
+introduit
 
 22-061
 22-061
 22-061
 22-061
+22-061
+22-061
+22-061
 21-059
 22-061
 22-061
@@ -8823,6 +8910,7 @@ modifié
 22-061
 22-061
 22-061
+23-030
 21-059
 22-061
 22-061
@@ -8831,15 +8919,11 @@ modifié
 22-061
 22-061
 19-045
-19-045
-22-061
-22-061
-21-059
-21-059
-21-059
-21-059
+23-030
+23-030
+23-030
 
-99
+101
 
 433.121.1
 
@@ -8847,6 +8931,15 @@ Elément
 
 Décision
 
+Art. 75 al. 1, a, 3.
+Art. 75 al. 1, a, 4.
+Art. 75 al. 1, b
+Art. 76 al. 2
+Art. 76 al. 2
+Titre 3.1.2
+Art. 84 al. 1
+Art. 84 al. 1, a
+Art. 84 al. 1, b
 Art. 84 al. 1, c
 Art. 84 al. 1, d
 Art. 84 al. 1, e
@@ -8882,21 +8975,12 @@ Art. 91 al. 3
 Art. 91 al. 4
 Art. 91a
 Art. 92 al. 1
-Art. 92 al. 1, a
-Art. 92 al. 1, b
-Art. 92 al. 1, c
-Art. 92 al. 1, d
-Art. 92 al. 1, e
-Art. 92 al. 1, f
-Art. 92 al. 1, g
-Art. 92 al. 2
-Art. 92 al. 2, a
 
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
+09.05.2023
+09.05.2023
+26.06.2019
+22.06.2022
+22.06.2022
 06.07.2021
 06.07.2021
 06.07.2021
@@ -8938,11 +9022,11 @@ Art. 92 al. 2, a
 06.07.2021
 
 Entrée en vigueur
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
+01.08.2023
+01.08.2023
+01.08.2019
+01.08.2022
+01.08.2022
 01.08.2021
 01.08.2021
 01.08.2021
@@ -8987,6 +9071,15 @@ Modification
 
 Référence ROB
 
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -9022,21 +9115,12 @@ modifié
 abrogé
 introduit
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 
-21-059
-21-059
-21-059
-21-059
-21-059
+23-030
+23-030
+19-045
+22-061
+22-061
 21-059
 21-059
 21-059
@@ -9079,12 +9163,21 @@ modifié
 
 433.121.1
 
-100
+102
 
 Elément
 
 Décision
 
+Art. 92 al. 1, a
+Art. 92 al. 1, b
+Art. 92 al. 1, c
+Art. 92 al. 1, d
+Art. 92 al. 1, e
+Art. 92 al. 1, f
+Art. 92 al. 1, g
+Art. 92 al. 2
+Art. 92 al. 2, a
 Art. 92 al. 2, b
 Art. 92 al. 2, c
 Art. 92 al. 3
@@ -9106,6 +9199,7 @@ Art. 98 al. 1
 Art. 98 al. 1
 Titre 3.2.1
 Art. 98a
+Art. 98a al. 1
 Titre 3.2.1a
 Art. 99 al. 1a
 Art. 99 al. 1b
@@ -9119,16 +9213,6 @@ Art. 99 al. 6
 Art. 99 al. 7
 Art. 99 al. 8
 Art. 99a
-Art. 99b
-Titre 3.2.2
-Art. 100
-Art. 100 al. 1
-Art. 100 al. 1, a
-Art. 100 al. 1, b
-Art. 100 al. 2
-Art. 100 al. 2a
-Art. 100 al. 3
-Art. 100a
 
 06.07.2021
 06.07.2021
@@ -9137,6 +9221,15 @@ Art. 100a
 06.07.2021
 06.07.2021
 06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
 26.06.2019
 26.06.2019
 06.07.2021
@@ -9151,16 +9244,7 @@ Art. 100a
 22.06.2022
 06.07.2021
 06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
+09.05.2023
 06.07.2021
 06.07.2021
 06.07.2021
@@ -9183,6 +9267,15 @@ Entrée en vigueur
 01.08.2021
 01.08.2021
 01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 01.08.2019
 01.08.2019
 01.08.2021
@@ -9197,16 +9290,7 @@ Entrée en vigueur
 01.08.2022
 01.08.2021
 01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
+01.08.2023
 01.08.2021
 01.08.2021
 01.08.2021
@@ -9226,6 +9310,15 @@ Modification
 Référence ROB
 
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -9235,39 +9328,30 @@ introduit
 modifié
 introduit
 modifié
-introduit
-modifié
-titre modifié
-modifié
-modifié
-titre modifié
-titre modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-introduit
-introduit
 introduit
 modifié
 titre modifié
 modifié
+modifié
+titre modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+abrogé
+abrogé
+abrogé
 abrogé
 abrogé
 modifié
 introduit
-modifié
 introduit
 
 21-059
@@ -9277,6 +9361,15 @@ introduit
 21-059
 21-059
 21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
 19-045
 19-045
 21-059
@@ -9291,16 +9384,7 @@ introduit
 22-061
 21-059
 21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
+23-030
 21-059
 21-059
 21-059
@@ -9315,7 +9399,7 @@ introduit
 21-059
 21-059
 
-101
+103
 
 433.121.1
 
@@ -9323,18 +9407,38 @@ Elément
 
 Décision
 
+Art. 99b
+Titre 3.2.2
+Art. 100
+Art. 100 al. 1
+Art. 100 al. 1, a
+Art. 100 al. 1, b
+Art. 100 al. 2
+Art. 100 al. 2a
+Art. 100 al. 3
+Art. 100a
+Art. 100a al. 2
+Art. 100a al. 2a
+Art. 101 al. 2
 Art. 102 al. 1
+Art. 102 al. 3
+Art. 103
+Art. 103 al. 1
 Art. 103 al. 4
 Art. 104 al. 4
 Art. 104 al. 4
+Art. 105
 Art. 105 al. 2
 Art. 105 al. 3
 Art. 105 al. 4
 Art. 105 al. 4
 Art. 106 al. 1
 Art. 106 al. 2
+Art. 106 al. 2
+Art. 106 al. 3
 Art. 107 al. 1
 Art. 107 al. 1, a
+Art. 107 al. 1, b
 Art. 107 al. 1, b
 Art. 107 al. 1, c
 Art. 107 al. 2
@@ -9347,13 +9451,217 @@ Art. 107 al. 4
 Art. 107 al. 5
 Art. 108 al. 1
 Art. 108 al. 2
+
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+09.05.2023
+09.05.2023
+09.05.2023
+06.07.2021
+09.05.2023
+09.05.2023
+09.05.2023
+06.07.2021
+22.06.2022
+22.06.2022
+09.05.2023
+06.07.2021
+06.07.2021
+22.06.2022
+22.06.2022
+06.07.2021
+06.07.2021
+09.05.2023
+09.05.2023
+06.07.2021
+06.07.2021
+06.07.2021
+09.05.2023
+06.07.2021
+06.07.2021
+06.07.2021
+26.06.2019
+06.07.2021
+26.06.2019
+26.06.2019
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+
+Entrée en vigueur
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2021
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2021
+01.08.2022
+01.08.2022
+01.08.2023
+01.08.2021
+01.08.2021
+01.08.2022
+01.08.2022
+01.08.2021
+01.08.2021
+01.08.2023
+01.08.2023
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2023
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2019
+01.08.2021
+01.08.2019
+01.08.2019
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+
+Modification
+
+Référence ROB
+
+introduit
+modifié
+titre modifié
+modifié
+abrogé
+abrogé
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+modifié
+abrogé
+modifié
+titre modifié
+modifié
+abrogé
+introduit
+introduit
+abrogé
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
+introduit
+introduit
+abrogé
+introduit
+modifié
+modifié
+
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+23-030
+23-030
+23-030
+21-059
+23-030
+23-030
+23-030
+21-059
+22-061
+22-061
+23-030
+21-059
+21-059
+22-061
+22-061
+21-059
+21-059
+23-030
+23-030
+21-059
+21-059
+21-059
+23-030
+21-059
+21-059
+21-059
+19-045
+21-059
+19-045
+19-045
+21-059
+21-059
+21-059
+21-059
+
+433.121.1
+
+104
+
+Elément
+
+Décision
+
 Art. 108 al. 2, a
 Art. 108 al. 2, b
 Art. 108 al. 3
+Art. 110
+Art. 110 al. 1
+Art. 110 al. 1, a
+Art. 110 al. 1, b
+Art. 110 al. 1a
 Art. 110 al. 2
 Art. 110 al. 2a
+Art. 110 al. 2a
+Art. 110 al. 3
+Art. 110 al. 3a
+Art. 110 al. 4
 Art. 112
 Art. 112 al. 1
+Art. 112 al. 2
 Art. 112 al. 3
 Art. 112 al. 4
 Art. 112 al. 5
@@ -9366,280 +9674,8 @@ Art. 120
 Art. 120
 Art. 120 al. 1
 Art. 120 al. 1
+Art. 120 al. 1
 Art. 127 al. 1
-
-06.07.2021
-06.07.2021
-22.06.2022
-22.06.2022
-06.07.2021
-06.07.2021
-22.06.2022
-22.06.2022
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-26.06.2019
-06.07.2021
-26.06.2019
-26.06.2019
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-26.06.2019
-26.06.2019
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-22.06.2022
-22.06.2022
-06.07.2021
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-26.06.2019
-
-Entrée en vigueur
-01.08.2021
-01.08.2021
-01.08.2022
-01.08.2022
-01.08.2021
-01.08.2021
-01.08.2022
-01.08.2022
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2019
-01.08.2021
-01.08.2019
-01.08.2019
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2019
-01.08.2019
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2022
-01.08.2022
-01.08.2021
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2019
-
-Modification
-
-Référence ROB
-
-abrogé
-abrogé
-introduit
-introduit
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-abrogé
-introduit
-introduit
-abrogé
-introduit
-modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-introduit
-titre modifié
-modifié
-modifié
-abrogé
-modifié
-titre modifié
-titre modifié
-modifié
-modifié
-modifié
-titre modifié
-titre modifié
-modifié
-modifié
-modifié
-
-21-059
-21-059
-22-061
-22-061
-21-059
-21-059
-22-061
-22-061
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-19-045
-21-059
-19-045
-19-045
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-19-045
-19-045
-21-059
-21-059
-21-059
-21-059
-21-059
-22-061
-22-061
-21-059
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-19-045
-
-433.121.1
-
-102
-
-Elément
-
-Décision
-
-Modification
-
-Référence ROB
-
-06.07.2021
-06.07.2021
-06.07.2021
-22.06.2022
-22.06.2022
-26.06.2019
-09.07.2020
-09.07.2020
-22.06.2022
-22.06.2022
-26.06.2019
-06.07.2021
-06.07.2021
-26.06.2019
-26.06.2019
-06.07.2021
-06.07.2021
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-
-Entrée en vigueur
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2022
-01.08.2022
-01.08.2019
-01.06.2020
-01.08.2020
-01.08.2022
-01.08.2022
-01.08.2019
-01.08.2021
-01.08.2021
-01.08.2019
-01.08.2019
-01.08.2021
-01.08.2021
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-
 Art. 127 al. 1
 Art. 127 al. 2
 Art. 127 al. 4
@@ -9653,10 +9689,263 @@ Art. 136 al. 2
 Art. 137 al. 1
 Art. 137 al. 3a
 Art. 138 al. 2
+
+06.07.2021
+06.07.2021
+06.07.2021
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+26.06.2019
+26.06.2019
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+06.07.2021
+06.07.2021
+09.05.2023
+06.07.2021
+06.07.2021
+06.07.2021
+22.06.2022
+22.06.2022
+06.07.2021
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+09.05.2023
+26.06.2019
+06.07.2021
+06.07.2021
+06.07.2021
+22.06.2022
+22.06.2022
+26.06.2019
+09.07.2020
+09.07.2020
+22.06.2022
+22.06.2022
+26.06.2019
+06.07.2021
+06.07.2021
+
+Entrée en vigueur
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2019
+01.08.2019
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2021
+01.08.2021
+01.08.2023
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2022
+01.08.2022
+01.08.2021
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2023
+01.08.2019
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2022
+01.08.2022
+01.08.2019
+01.06.2020
+01.08.2020
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2021
+01.08.2021
+
+Modification
+
+Référence ROB
+
+abrogé
+abrogé
+modifié
+titre modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+titre modifié
+modifié
+abrogé
+modifié
+abrogé
+modifié
+titre modifié
+titre modifié
+modifié
+modifié
+modifié
+titre modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+modifié
+modifié
+modifié
+introduit
+modifié
+
+21-059
+21-059
+21-059
+23-030
+23-030
+23-030
+23-030
+23-030
+19-045
+19-045
+23-030
+23-030
+23-030
+23-030
+21-059
+21-059
+23-030
+21-059
+21-059
+21-059
+22-061
+22-061
+21-059
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+23-030
+19-045
+21-059
+21-059
+21-059
+22-061
+22-061
+19-045
+20-070
+20-070
+22-061
+22-061
+19-045
+21-059
+21-059
+
+105
+
+433.121.1
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+26.06.2019
+26.06.2019
+06.07.2021
+06.07.2021
+09.05.2023
+09.05.2023
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+
+Entrée en vigueur
+01.08.2019
+01.08.2019
+01.08.2021
+01.08.2021
+01.08.2023
+01.08.2023
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+
 Titre T1
 Art. T1-1
 Titre T2
 Art. T2-1
+Titre T3
+Art. T3-1
 Art. A2-1 al. 1, a
 Art. A2-1 al. 1, b
 Art. A2-1 al. 1, c
@@ -9683,114 +9972,6 @@ Tableau, "2" /
 Art. A3-1 al. 1,
 Tableau, "3" /
 "Discipline d’examen"
-
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-abrogé
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-
-21-059
-21-059
-21-059
-22-061
-22-061
-19-045
-20-070
-20-070
-22-061
-22-061
-19-045
-21-059
-21-059
-19-045
-19-045
-21-059
-21-059
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-
-26.06.2019
-
-01.08.2019
-
-modifié
-
-19-045
-
-26.06.2019
-
-01.08.2019
-
-modifié
-
-19-045
-
-103
-
-433.121.1
-
-Elément
-
-Décision
-
-Modification
-
-Référence ROB
-
-26.06.2019
-
-Entrée en vigueur
-01.08.2019
-
 Art. A3-1 al. 1,
 Tableau, "4" /
 "Discipline d’examen"
@@ -9801,503 +9982,111 @@ Art. A3-2 al. 4
 Art. A4-2
 Art. A4-2
 Art. A4-3 al. 1
-Art. A4-3 al. 1
-Art. A4-3 al. 2
-Art. A4-3 al. 2
-Art. A4-4 al. 1
-Art. A4-4 al. 1
-Art. A4-4 al. 2
-Art. A4-4 al. 2
-Art. A5-1 al. 1,
-Tableau, "1" /
-"Discipline d’examen"
-Art. A5-1 al. 1,
-Tableau, "2" /
-"Discipline d’examen"
-Art. A5-1 al. 1,
-Tableau, "2" /
-"Examen oral"
-Art. A5-1 al. 1,
-Tableau, "4" /
-"Examen oral"
-Art. A6a-1 al. 1,
-Tableau, "1" /
-"Discipline d’examen"
-Art. A6a-1 al. 1,
-Tableau, "1" /
-"Discipline d’examen"
-Art. A6a-1 al. 1,
-Tableau, "2" /
-"Discipline d’examen"
 
-modifié
-
-19-045
-
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-06.07.2021
-
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2021
-
-modifié
 introduit
 introduit
 introduit
-abrogé
-abrogé
-modifié
-modifié
+introduit
 introduit
 introduit
 modifié
 modifié
 modifié
 modifié
+titre modifié
 modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 
 19-045
 19-045
-19-045
-19-045
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
 21-059
-
-06.07.2021
-
-01.08.2021
-
-modifié
-
 21-059
-
-06.07.2021
-
-01.08.2021
-
-modifié
-
-21-059
-
-06.07.2021
-
-01.08.2021
-
-modifié
-
-21-059
-
-22.06.2022
-
-01.08.2022
-
-modifié
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-modifié
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-modifié
-
-22-061
-
-433.121.1
-
-104
-
-Elément
-
-Décision
-
-Modification
-
-Référence ROB
-
-22.06.2022
-
-Entrée en vigueur
-01.08.2022
-
-Art. A6a-1 al. 1,
-Tableau, "2" /
-"Discipline d’examen"
-Art. A6a-1 al. 1,
-Tableau, "2" /
-"Examen écrit"
-Art. A6a-1 al. 1,
-Tableau, "2" /
-"Examen écrit"
-Art. A6a-1 al. 1,
-Tableau, "3" /
-"Discipline d’examen"
-Art. A6a-1 al. 1,
-Tableau, "3" /
-"Discipline d’examen"
-Art. A6a-1 al. 1,
-Tableau, "4" /
-"Discipline d’examen"
-Art. A6a-1 al. 1,
-Tableau, "4" /
-"Discipline d’examen"
-Art. A6a-1 al. 1,
-Tableau, "4" /
-"Examen écrit"
-Art. A6a-1 al. 1,
-Tableau, "4" /
-"Examen écrit"
-Art. A6a-1 al. 1,
-Tableau, "4" /
-"Examen oral"
-Art. A6a-1 al. 1,
-Tableau, "4" /
-"Examen oral"
-Titre A6b
-Titre A6b
-Art. A6b-1
-Art. A6b-1
-Art. A6b-2
-Art. A6b-2
-Art. A6b-3 al. 1
-Art. A6b-3 al. 1
-
-modifié
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-modifié
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-modifié
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-modifié
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-modifié
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-modifié
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-modifié
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-modifié
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-modifié
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-modifié
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-modifié
-
-22-061
-
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-
-105
-
-433.121.1
-
-Elément
-
-Décision
-
-Modification
-
-Référence ROB
-
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-26.06.2019
-
-Entrée en vigueur
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2019
-
-Art. A7a-2 al. 1
-Art. A7a-2 al. 1
-Art. A7a-3 al. 1
-Art. A7a-3 al. 1
-Art. A7b-1 al. 1,
-Tableau, "4" /
-"Examen écrit"
-Art. A7b-3 al. 1
-Art. A7b-3 al. 1
-Art. A7c-1 al. 1,
-Tableau, "1" /
-"Discipline d’examen"
-Art. A7c-1 al. 1,
-Tableau, "1" /
-"Discipline d’examen"
-Art. A7c-1 al. 1,
-Tableau, "1" /
-"Examen écrit"
-Art. A7c-1 al. 1,
-Tableau, "1" /
-"Examen écrit"
-Art. A7c-1 al. 1,
-Tableau, "2" /
-"Discipline d’examen"
-Art. A7c-1 al. 1,
-Tableau, "2" /
-"Discipline d’examen"
-Art. A7c-1 al. 1,
-Tableau, "3" /
-"Examen écrit"
-Art. A7c-1 al. 1,
-Tableau, "3" /
-"Examen écrit"
-Art. A7c-2 al. 1
-Art. A7c-2 al. 1
-Art. A7c-3 al. 1
-Art. A7c-3 al. 1
-Art. A7c-3 al. 2
-Art. A7c-3 al. 2
-
-modifié
-modifié
-modifié
-modifié
-modifié
-
-22-061
-22-061
-22-061
-22-061
+23-030
+23-030
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
 19-045
 
+26.06.2019
+
+01.08.2019
+
+modifié
+
+19-045
+
+26.06.2019
+
+01.08.2019
+
+modifié
+
+19-045
+
+26.06.2019
+
+01.08.2019
+
+modifié
+
+19-045
+
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
 22.06.2022
 22.06.2022
 22.06.2022
 
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 01.08.2022
 01.08.2022
 01.08.2022
 
 modifié
-modifié
-modifié
-
-22-061
-22-061
-22-061
-
-22.06.2022
-
-01.08.2022
-
+introduit
+introduit
+introduit
+abrogé
+abrogé
 modifié
 
-22-061
-
-22.06.2022
-
-01.08.2022
-
-modifié
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-modifié
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-modifié
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-modifié
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-modifié
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-modifié
-
-22-061
-
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-22-061
-22-061
-22-061
+19-045
+19-045
+19-045
+19-045
 22-061
 22-061
 22-061
@@ -10314,11 +10103,387 @@ Modification
 
 Référence ROB
 
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
 06.07.2021
 
 Entrée en vigueur
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 01.08.2021
 
+Art. A4-3 al. 1
+Art. A4-3 al. 2
+Art. A4-3 al. 2
+Art. A4-4 al. 1
+Art. A4-4 al. 1
+Art. A4-4 al. 2
+Art. A4-4 al. 2
+Art. A5-1 al. 1,
+Tableau, "1" /
+"Discipline d’examen"
+Art. A5-1 al. 1,
+Tableau, "2" /
+"Discipline d’examen"
+Art. A5-1 al. 1,
+Tableau, "2" /
+"Examen oral"
+Art. A5-1 al. 1,
+Tableau, "4" /
+"Examen oral"
+Art. A6a-1 al. 1,
+Tableau, "1" /
+"Discipline d’examen"
+Art. A6a-1 al. 1,
+Tableau, "1" /
+"Discipline d’examen"
+Art. A6a-1 al. 1,
+Tableau, "2" /
+"Discipline d’examen"
+Art. A6a-1 al. 1,
+Tableau, "2" /
+"Discipline d’examen"
+Art. A6a-1 al. 1,
+Tableau, "2" /
+"Examen écrit"
+Art. A6a-1 al. 1,
+Tableau, "2" /
+"Examen écrit"
+
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+21-059
+
+06.07.2021
+
+01.08.2021
+
+modifié
+
+21-059
+
+06.07.2021
+
+01.08.2021
+
+modifié
+
+21-059
+
+06.07.2021
+
+01.08.2021
+
+modifié
+
+21-059
+
+22.06.2022
+
+01.08.2022
+
+modifié
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+modifié
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+modifié
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+modifié
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+modifié
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+modifié
+
+22-061
+
+107
+
+433.121.1
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+22.06.2022
+
+Entrée en vigueur
+01.08.2022
+
+Art. A6a-1 al. 1,
+Tableau, "3" /
+"Discipline d’examen"
+Art. A6a-1 al. 1,
+Tableau, "3" /
+"Discipline d’examen"
+Art. A6a-1 al. 1,
+Tableau, "4" /
+"Discipline d’examen"
+Art. A6a-1 al. 1,
+Tableau, "4" /
+"Discipline d’examen"
+Art. A6a-1 al. 1,
+Tableau, "4" /
+"Examen écrit"
+Art. A6a-1 al. 1,
+Tableau, "4" /
+"Examen écrit"
+Art. A6a-1 al. 1,
+Tableau, "4" /
+"Examen oral"
+Art. A6a-1 al. 1,
+Tableau, "4" /
+"Examen oral"
+Titre A6b
+Titre A6b
+Art. A6b-1
+Art. A6b-1
+Art. A6b-2
+Art. A6b-2
+Art. A6b-3 al. 1
+Art. A6b-3 al. 1
+Art. A7a-2 al. 1
+Art. A7a-2 al. 1
+Art. A7a-3 al. 1
+Art. A7a-3 al. 1
+Art. A7b-1 al. 1,
+Tableau, "4" /
+"Examen écrit"
+Art. A7b-3 al. 1
+Art. A7b-3 al. 1
+
+modifié
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+modifié
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+modifié
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+modifié
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+modifié
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+modifié
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+modifié
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+modifié
+
+22-061
+
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+26.06.2019
+
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2019
+
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+19-045
+
+22.06.2022
+22.06.2022
+
+01.08.2022
+01.08.2022
+
+modifié
+modifié
+
+22-061
+22-061
+
+433.121.1
+
+108
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+22.06.2022
+
+Entrée en vigueur
+01.08.2022
+
+Art. A7c-1 al. 1,
+Tableau, "1" /
+"Discipline d’examen"
+Art. A7c-1 al. 1,
+Tableau, "1" /
+"Discipline d’examen"
+Art. A7c-1 al. 1,
+Tableau, "1" /
+"Examen écrit"
+Art. A7c-1 al. 1,
+Tableau, "1" /
+"Examen écrit"
+Art. A7c-1 al. 1,
+Tableau, "2" /
+"Discipline d’examen"
+Art. A7c-1 al. 1,
+Tableau, "2" /
+"Discipline d’examen"
+Art. A7c-1 al. 1,
+Tableau, "3" /
+"Examen écrit"
+Art. A7c-1 al. 1,
+Tableau, "3" /
+"Examen écrit"
+Art. A7c-2 al. 1
+Art. A7c-2 al. 1
+Art. A7c-3 al. 1
+Art. A7c-3 al. 1
+Art. A7c-3 al. 2
+Art. A7c-3 al. 2
 Art. A8-1 al. 1,
 Tableau, "4" /
 "Discipline d’examen"
@@ -10330,6 +10495,144 @@ Tableau, "5" /
 "Examen écrit"
 Titre A9.1
 Art. A9-1
+
+modifié
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+modifié
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+modifié
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+modifié
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+modifié
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+modifié
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+modifié
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+modifié
+
+22-061
+
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+06.07.2021
+
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2021
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+21-059
+
+06.07.2021
+
+01.08.2021
+
+modifié
+
+21-059
+
+06.07.2021
+
+01.08.2021
+
+modifié
+
+21-059
+
+06.07.2021
+06.07.2021
+
+01.08.2021
+01.08.2021
+
+modifié
+titre modifié
+
+21-059
+21-059
+
+109
+
+433.121.1
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+06.07.2021
+
+Entrée en vigueur
+01.08.2021
+
 Art. A9-1 al. 1,
 Tableau, "1" /
 "Discipline d'examen"
@@ -10356,41 +10659,21 @@ Tableau, "2" /
 Art. A9-1 al. 1,
 Tableau, "2" /
 "Examen oral"
+Art. A9-1 al. 1,
+Tableau, "3" /
+"Discipline d'examen"
+Art. A9-1 al. 1,
+Tableau, "3" /
+"Examen écrit"
+Art. A9-1 al. 1,
+Tableau, "3" /
+"Examen oral"
+Art. A9-1 al. 1,
+Tableau, "4" /
+"Discipline d'examen"
 
 modifié
 
-21-059
-
-06.07.2021
-
-01.08.2021
-
-modifié
-
-21-059
-
-06.07.2021
-
-01.08.2021
-
-modifié
-
-21-059
-
-06.07.2021
-06.07.2021
-06.07.2021
-
-01.08.2021
-01.08.2021
-01.08.2021
-
-modifié
-titre modifié
-modifié
-
-21-059
-21-059
 21-059
 
 06.07.2021
@@ -10465,9 +10748,41 @@ modifié
 
 21-059
 
-107
+06.07.2021
+
+01.08.2021
+
+modifié
+
+21-059
+
+06.07.2021
+
+01.08.2021
+
+modifié
+
+21-059
+
+06.07.2021
+
+01.08.2021
+
+modifié
+
+21-059
+
+06.07.2021
+
+01.08.2021
+
+modifié
+
+21-059
 
 433.121.1
+
+110
 
 Elément
 
@@ -10482,18 +10797,6 @@ Référence ROB
 Entrée en vigueur
 01.08.2021
 
-Art. A9-1 al. 1,
-Tableau, "3" /
-"Discipline d'examen"
-Art. A9-1 al. 1,
-Tableau, "3" /
-"Examen écrit"
-Art. A9-1 al. 1,
-Tableau, "3" /
-"Examen oral"
-Art. A9-1 al. 1,
-Tableau, "4" /
-"Discipline d'examen"
 Art. A9-1 al. 1,
 Tableau, "4" /
 "Examen écrit"
@@ -10521,38 +10824,19 @@ Tableau, "1" /
 "Examen oral"
 Art. A9-2 al. 1,
 Tableau, "Examen oral"
-
-modifié
-
-21-059
-
-06.07.2021
-
-01.08.2021
-
-modifié
-
-21-059
-
-06.07.2021
-
-01.08.2021
-
-modifié
-
-21-059
-
-06.07.2021
-
-01.08.2021
-
-modifié
-
-21-059
-
-06.07.2021
-
-01.08.2021
+Art. A9-2 al. 1,
+Tableau, ""
+Art. A9-2 al. 1,
+Tableau, "2" /
+"Discipline d’examen"
+Art. A9-2 al. 1,
+Tableau, "2" /
+"Examen écrit"
+Art. A9-2 al. 1,
+Tableau, "2" /
+"Examen oral"
+Art. A9-2 al. 1,
+Tableau, "3"
 
 modifié
 
@@ -10638,9 +10922,49 @@ renommé
 
 21-059
 
-433.121.1
+06.07.2021
 
-108
+01.08.2021
+
+abrogé
+
+21-059
+
+06.07.2021
+
+01.08.2021
+
+modifié
+
+21-059
+
+06.07.2021
+
+01.08.2021
+
+modifié
+
+21-059
+
+06.07.2021
+
+01.08.2021
+
+modifié
+
+21-059
+
+06.07.2021
+
+01.08.2021
+
+abrogé
+
+21-059
+
+111
+
+433.121.1
 
 Elément
 
@@ -10655,19 +10979,6 @@ Référence ROB
 Entrée en vigueur
 01.08.2021
 
-Art. A9-2 al. 1,
-Tableau, ""
-Art. A9-2 al. 1,
-Tableau, "2" /
-"Discipline d’examen"
-Art. A9-2 al. 1,
-Tableau, "2" /
-"Examen écrit"
-Art. A9-2 al. 1,
-Tableau, "2" /
-"Examen oral"
-Art. A9-2 al. 1,
-Tableau, "3"
 Art. A9-2 al. 1,
 Tableau, "4"
 Art. A9-2 al. 1,
@@ -10693,46 +11004,21 @@ Art. A9-3 al. 1,
 Tableau, "Examen oral"
 Art. A9-3 al. 1,
 Tableau, ""
-
-abrogé
-
-21-059
-
-06.07.2021
-
-01.08.2021
-
-modifié
-
-21-059
-
-06.07.2021
-
-01.08.2021
-
-modifié
-
-21-059
-
-06.07.2021
-
-01.08.2021
-
-modifié
-
-21-059
-
-06.07.2021
-
-01.08.2021
-
-abrogé
-
-21-059
-
-06.07.2021
-
-01.08.2021
+Art. A9-3 al. 1,
+Tableau, "2" /
+"Discipline d'examen"
+Art. A9-3 al. 1,
+Tableau, "2" /
+"Examen écrit"
+Art. A9-3 al. 1,
+Tableau, "2" /
+"Examen oral"
+Art. A9-3 al. 1,
+Tableau, "3"
+Art. A9-3 al. 1,
+Tableau, "4"
+Art. A9-3 al. 1,
+Tableau, "5"
 
 abrogé
 
@@ -10818,9 +11104,57 @@ abrogé
 
 21-059
 
-109
+06.07.2021
+
+01.08.2021
+
+modifié
+
+21-059
+
+06.07.2021
+
+01.08.2021
+
+modifié
+
+21-059
+
+06.07.2021
+
+01.08.2021
+
+modifié
+
+21-059
+
+06.07.2021
+
+01.08.2021
+
+abrogé
+
+21-059
+
+06.07.2021
+
+01.08.2021
+
+abrogé
+
+21-059
+
+06.07.2021
+
+01.08.2021
+
+abrogé
+
+21-059
 
 433.121.1
+
+112
 
 Elément
 
@@ -10836,73 +11170,10 @@ Entrée en vigueur
 01.08.2021
 
 Art. A9-3 al. 1,
-Tableau, "2" /
-"Discipline d'examen"
-Art. A9-3 al. 1,
-Tableau, "2" /
-"Examen écrit"
-Art. A9-3 al. 1,
-Tableau, "2" /
-"Examen oral"
-Art. A9-3 al. 1,
-Tableau, "3"
-Art. A9-3 al. 1,
-Tableau, "4"
-Art. A9-3 al. 1,
-Tableau, "5"
-Art. A9-3 al. 1,
 Tableau, "6"
 Art. A9-4
 Art. A10-1 al. 1,
 Tableau, "Discipline d’examen"
-
-modifié
-
-21-059
-
-06.07.2021
-
-01.08.2021
-
-modifié
-
-21-059
-
-06.07.2021
-
-01.08.2021
-
-modifié
-
-21-059
-
-06.07.2021
-
-01.08.2021
-
-abrogé
-
-21-059
-
-06.07.2021
-
-01.08.2021
-
-abrogé
-
-21-059
-
-06.07.2021
-
-01.08.2021
-
-abrogé
-
-21-059
-
-06.07.2021
-
-01.08.2021
 
 abrogé
 
