@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.100"
 title: "Verordnung über die Organisation der Mittelschulen mit kantonaler Trägerschaft"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219897/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231300/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8889"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung über die Organisation der Mittelschulen mit
 kantonaler Trägerschaft
 (Mittelschulorganisationsverordnung, MSOV)
-Vom 22. Februar 2022 (Stand 1. August 2022)
+Vom 22. Februar 2022 (Stand 1. August 2023)
 
 Gestützt auf Art. 20 Abs. 1 des Mittelschulgesetzes1)
 von der Regierung erlassen am 22. Februar 2022
@@ -68,10 +68,10 @@ Jahreslektion: Summe von Normpensum und Zusatzaufgaben geteilt durch
 Art. 4
 Mitglieder der Schulleitung, Stellenumfang, Arbeitszeiterfassung
 1
-Vorsitzende oder Vorsitzender der Schulleitung gemäss Artikel 63 Absatz 1 des
-Personalgesetzes1) ist die Rektorin oder der Rektor. Weitere Mitglieder der Schulleitung sind die Stellvertreterin oder der Stellvertreter der Rektorin beziehungsweise
-des Rektors (Konrektorin oder Konrektor) und in der Regel mindestens eine weitere
-Person (Prorektorin oder Prorektor).
+Vorsitzende oder Vorsitzender der Schulleitung ist die Rektorin oder der Rektor.
+Weitere Mitglieder der Schulleitung sind die Stellvertreterin oder der Stellvertreter
+der Rektorin beziehungsweise des Rektors (Konrektorin oder Konrektor) und in der
+Regel mindestens eine weitere Person (Prorektorin oder Prorektor). *
 2
 Der Stellenumfang für die Schulleitung sowie die Zusammensetzung der Schulleitung pro Mittelschule mit kantonaler Trägerschaft sind in Anhang 1 geregelt.
 3
@@ -89,23 +89,19 @@ das Konzept für die Schul- und Unterrichtsentwicklung, setzt diese um und über
 3
 Ihr obliegt die Betreuung der Schülerinnen und Schüler, soweit diese Aufgabe
 nicht von der Klassenlehrperson wahrgenommen wird. Neben der Betreuung der ihnen durch die Rektorin oder den Rektor zugeteilten Ressorts wirken die Schulleitungsmitglieder im Bedarfsfall bei der Erfüllung weiterer Aufgaben mit.
-
-1)
-
-2
-
-BR 170.400
-
-425.100
 Art. 6
 Unterrichtsverpflichtung für Mitglieder der Schulleitung
 1
 Die Rektorin oder der Rektor unterrichtet im Durchschnitt von vier Schuljahren
 zwei Jahreslektionen pro Schuljahr.
 2
+
+425.100
 Die Konrektorin oder der Konrektor unterrichtet im Durchschnitt von vier Schuljahren vier Jahreslektionen pro Schuljahr.
 3
 Die Prorektorin oder der Prorektor unterrichtet im Durchschnitt von vier Schuljahren sechs Jahreslektionen pro Schuljahr.
+2
+
 Art. 7
 
 Befristete Reduktion der Unterrichtsverpflichtung für Mitglieder der
@@ -138,13 +134,12 @@ Der zeitliche Aufwand für die Zusatzaufgaben, welcher 60 beziehungsweise 120
 Sollstunden über- oder unterschreitet, wird in Jahreslektionen ohne Normzuschlag
 umgerechnet und dem jährlichen Arbeitspensum gutgeschrieben beziehungsweise
 belastet.
+3
+Das Departement erlässt Bestimmungen für den Unterrichtsanteil des Normpensums sowie für obligatorische und fakultative Zusatzaufgaben.
 
 3
 
 425.100
-3
-
-Das Departement erlässt Bestimmungen für den Unterrichtsanteil des Normpensums sowie für obligatorische und fakultative Zusatzaufgaben.
 Art. 10
 Klassenlehrperson
 1
@@ -164,10 +159,13 @@ Art. 12
 Anstellung mit Bandbreitenvertrag
 1
 Nach Massgabe der betrieblichen Bedürfnisse werden Lehrpersonen befristet oder
-unbefristet mit einem Bandbreitenvertrag angestellt.
+unbefristet mit einem Bandbreitenvertrag angestellt. Die Probezeit dauert sechs Monate. *
 2
 Bandbreitenverträge für eine «befristete Anstellung» beginnen am 1. August und
-enden am 31. Juli. Die Kündigungsfrist beträgt im ersten Anstellungsjahr einen Monat, im zweiten und dritten Anstellungsjahr vier Monate.
+enden am 31. Juli. Sie können per 31. Januar oder per 31. Juli gekündigt werden.
+Die Kündigungsfrist beträgt: *
+a) * während der Probezeit: einen Monat;
+b) * nach der Probezeit: vier Monate.
 3
 Eine Anstellung mit einem Bandbreitenvertrag ohne Endzeitpunkt wird als «unbefristete Anstellung» bezeichnet. Bandbreitenverträge für eine unbefristete Anstellung beginnen in der Regel am 1. August und können per 31. Januar oder per 31. Juli
 gekündigt werden. Die Kündigungsfrist beträgt vier Monate.
@@ -184,22 +182,22 @@ fach- und berufswissenschaftliche Ausbildung erfolgreich abgeschlossen ist.
 4
 
 425.100
-3
-
 Falls eine Überführung in eine unbefristete Anstellung nach den Bestimmungen
 von Absatz 2 nicht umgesetzt werden kann, ist das Vertragsverhältnis aufzulösen
 oder dem Amt ein begründeter Antrag zur Verlängerung der befristeten Anstellung
 um ein Jahr einzureichen. Das Amt kann höchstens zweimal eine Verlängerung um
 ein Jahr bewilligen.
+3
 
 3.3. JÄHRLICHES ARBEITSPENSUM UND
 WEITERBILDUNGSPROJEKTE
 Art. 14
 Jährliches Arbeitspensum
 1
-Das jährliche Arbeitspensum für Lehrpersonen mit einer Anstellung von 100 Prozent beträgt 2016 Arbeitsstunden. Es berechnet sich aus dem Pensensaldo des vorgehenden Schuljahrs, dem Normpensum sowie den Zusatzaufgaben und umfasst 26
-Unterrichtslektionen zu 40 Minuten während 38 Unterrichtswochen bei einem
-Arbeitspensum von 100 Prozent.
+Das jährliche Arbeitspensum für Lehrpersonen mit einer Anstellung von 100 Prozent beträgt 1981,50 Arbeitsstunden. Es berechnet sich aus dem Pensensaldo des
+vorgehenden Schuljahrs, dem Normpensum sowie den Zusatzaufgaben und umfasst
+26 Unterrichtslektionen zu 40 Minuten während 38 Unterrichtswochen bei einem
+Arbeitspensum von 100 Prozent. *
 2
 Im jährlichen Arbeitspensum von 100 Prozent sind Zusatzaufgaben für schulspezifische Aufträge im Umfang von 60 Sollstunden für Fachlehrpersonen II, für Mittelschullehrpersonen I in der Funktionsklasse 20 und für Mittelschullehrpersonen II in
 der Funktionsklasse 21 enthalten.
@@ -316,9 +314,10 @@ Arbeit Fachmittelschule, interdisziplinäre Projektarbeit Handels-/Informatikmit
 
 0,250
 
-Betreuung Langzeitpraktikum Handels-/ 0,200
-Informatikmittelschule pro Praktikantin
-beziehungsweise Praktikant
+Betreuung Langzeitpraktikum
+0,200
+Handels-/Informatikmittelschule pro
+Praktikantin beziehungsweise Praktikant
 
 7
 
@@ -340,27 +339,46 @@ Normzuschlag
 2,250
 
 Art. 24
-Altersentlastung
+Individuelle Ferienanpassung *
 1
-Für Lehrpersonen, welche vor dem 1. August das 58. Altersjahr vollendet haben,
-sowie für Lehrpersonen, welche vor dem 1. August das 61. Altersjahr vollendet haben, wird folgende Altersentlastung in Form einer Pensenanpassung gewährt:
+Für den vier Wochen übersteigenden Ferienanspruch wird den Lehrpersonen folgende Pensenanpassung in Form einer individuellen Ferienanpassung inklusive
+Normzuschlag gewährt: *
 Jährliches Arbeitspensum: 26 Jahreslektionen
-Altersentlastung ab vollendetem 58. Al- 1,500
-tersjahr
-Altersentlastung ab vollendetem 61. Al- 3,500
-tersjahr
-2
+Bis und mit dem Kalenderjahr, in dem
+die oder der Mitarbeitende 57 Jahre alt
+wird *
 
-Die Altersentlastung wird direkt proportional zum jährlichen Arbeitspensum der
-Lehrperson berechnet.
+0,520 *
+
+Bis und mit dem Kalenderjahr, in dem
+die oder der Mitarbeitende 60 Jahre alt
+wird *
+
+1,560 *
+
+Bis und mit dem Kalenderjahr, in dem
+die oder der Mitarbeitende pensioniert
+wird *
+
+3,640
+
+Die nächsthöhere individuelle Ferienanpassung wird in dem Schuljahr gewährt,
+welches im Kalenderjahr der massgebenden Alterserreichung beginnt. *
+2
+Die individuelle Ferienanpassung wird direkt proportional zum jährlichen Arbeitspensum der Lehrperson berechnet. *
 3
-Der Pensensaldo aus dem letzten Jahr und die Pensenanpassung für den Dienstaltersurlaub werden nicht in die Berechnung der Altersentlastung miteinbezogen.
+Der Pensensaldo aus dem letzten Jahr und die Pensenanpassung für den Dienstaltersurlaub werden nicht in die Berechnung der individuellen Ferienanpassung miteinbezogen. *
+1bis
+
 Art. 25
 Individuelle Pensenanpassungen
 1
 Die Rektorin oder der Rektor kann aufgrund der Erfordernisse des Schulbetriebs
 beim Amt weitere Pensenanpassungen beantragen.
 
+8
+
+425.100
 4. Konferenzen und Gesamtschulanlässe
 Art. 26
 
@@ -369,11 +387,7 @@ Allgemeine Konferenz der Lehrpersonen
 1
 Der allgemeinen Konferenz der Lehrpersonen (AKL) gehören alle Lehrpersonen
 der Mittelschule mit kantonaler Trägerschaft an. Die Teilnahme an der AKL ist obli gatorisch.
-8
-
-425.100
 2
-
 Die Rektorin oder der Rektor lädt mindestens zehn Tage vor der Durchführung der
 AKL alle Lehrpersonen unter Angabe der Traktanden ein. Pro Semester ist mindestens eine AKL durchzuführen.
 3
@@ -411,7 +425,9 @@ Themenwochen, Klassenanlässe und Fachexkursionen.
 2
 Falls der Einsatz in Projektwochen, Themen- oder Blocktagen das anteilsmässige
 jährliche Arbeitspensum um 15 Prozent unter- oder überschreitet, bestimmt die Rektorin oder der Rektor mittels eines Reglements die Verrechnung der zusätzlich geleisteten Einzellektionen.
+9
 
+425.100
 5. Schlussbestimmungen
 Art. 30
 Vollzug
@@ -419,47 +435,280 @@ Vollzug
 Das Departement erlässt zum Vollzug dieser Verordnung eine Rahmenordnung.
 2
 Der Vollzug obliegt dem Amt.
-9
+
+10
 
 425.100
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 22.02.2022
-
-10
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
 
 Inkrafttreten
 01.08.2022
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+
+30.05.2023
+
+01.08.2023
+
+30.05.2023
+
+01.08.2023
+
+30.05.2023
+
+01.08.2023
+
+30.05.2023
+
+01.08.2023
+
+30.05.2023
+30.05.2023
+30.05.2023
+
+01.08.2023
+01.08.2023
+01.08.2023
 
 Element
 Erlass
+Art. 4 Abs. 1
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12 Abs. 2, a)
+Art. 12 Abs. 2, b)
+Art. 14 Abs. 1
+Art. 24
+Art. 24 Abs. 1
+Art. 24 Abs. 1, Tabelle,
+"Bis und mit dem Kalenderjahr, in dem die oder
+der Mitarbeitende
+57 Jahre alt wird"
+Art. 24 Abs. 1, Tabelle,
+"Bis und mit dem Kalenderjahr, in dem die oder
+der Mitarbeitende
+57 Jahre alt wird" /
+"Jährliches Arbeitspensum: 26 Jahreslektionen"
+Art. 24 Abs. 1, Tabelle,
+"Bis und mit dem Kalenderjahr, in dem die oder
+der Mitarbeitende
+60 Jahre alt wird"
+Art. 24 Abs. 1, Tabelle,
+"Bis und mit dem Kalenderjahr, in dem die oder
+der Mitarbeitende
+60 Jahre alt wird" /
+"Jährliches Arbeitspensum: 26 Jahreslektionen"
+Art. 24 Abs. 1, Tabelle,
+"Bis und mit dem Kalenderjahr, in dem die oder
+der Mitarbeitende pensioniert wird"
+Art. 24 Abs. 1bis
+Art. 24 Abs. 2
+Art. 24 Abs. 3
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+umbenannt
 
 AGS Fundstelle
 2022-011
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
+
+geändert
+
+2023-017
+
+umbenannt
+
+2023-017
+
+geändert
+
+2023-017
+
+eingefügt
+
+2023-017
+
+eingefügt
+geändert
+geändert
+
+2023-017
+2023-017
+2023-017
+
+11
 
 425.100
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 4 Abs. 1
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12 Abs. 2, a)
+Art. 12 Abs. 2, b)
+Art. 14 Abs. 1
+Art. 24
+Art. 24 Abs. 1
+Art. 24 Abs. 1, Tabelle,
+"Bis und mit dem Kalenderjahr, in dem die oder
+der Mitarbeitende
+57 Jahre alt wird"
+Art. 24 Abs. 1, Tabelle,
+"Bis und mit dem Kalenderjahr, in dem die oder
+der Mitarbeitende
+57 Jahre alt wird" /
+"Jährliches Arbeitspensum: 26 Jahreslektionen"
+Art. 24 Abs. 1, Tabelle,
+"Bis und mit dem Kalenderjahr, in dem die oder
+der Mitarbeitende
+60 Jahre alt wird"
+Art. 24 Abs. 1, Tabelle,
+"Bis und mit dem Kalenderjahr, in dem die oder
+der Mitarbeitende
+60 Jahre alt wird" /
+"Jährliches Arbeitspensum: 26 Jahreslektionen"
+Art. 24 Abs. 1, Tabelle,
+"Bis und mit dem Kalenderjahr, in dem die oder
+der Mitarbeitende pensioniert wird"
+Art. 24 Abs. 1bis
+Art. 24 Abs. 2
+Art. 24 Abs. 3
+
+12
 
 Beschluss
 22.02.2022
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
 
 Inkrafttreten
 01.08.2022
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+umbenannt
 
 AGS Fundstelle
 2022-011
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
 
-11
+30.05.2023
+
+01.08.2023
+
+geändert
+
+2023-017
+
+30.05.2023
+
+01.08.2023
+
+umbenannt
+
+2023-017
+
+30.05.2023
+
+01.08.2023
+
+geändert
+
+2023-017
+
+30.05.2023
+
+01.08.2023
+
+eingefügt
+
+2023-017
+
+30.05.2023
+30.05.2023
+30.05.2023
+
+01.08.2023
+01.08.2023
+01.08.2023
+
+eingefügt
+geändert
+geändert
+
+2023-017
+2023-017
+2023-017
 
 425.100-A1
 
