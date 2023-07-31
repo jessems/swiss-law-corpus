@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "184.16"
 title: "Verordnung über das kantonale Bezugssystem von Daten von Personen, von Organisationen und von Verzeichnissen (Pilotprojekt)"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/184.16/versions/7111/show_as_json"
+version: "2023-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/184.16/versions/7797/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33327"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das kantonale Bezugssystem von Daten von Personen, von Organisationen und von Verzeichnissen (Pilotprojekt)
 
-vom 24.06.2019 (Fassung in Kraft getreten am 01.01.2022)
+vom 24.06.2019 (Fassung in Kraft getreten am 01.08.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -374,7 +374,7 @@ beschliesst:
 
 ###### Art. A5-1 Allgemeine Bestimmungen
 
-<sup>1</sup> Der Schutz der Daten des kantonalen Bezugssystems wird mit den Massnahmen, die darauf abzielen, die Sicherheit der Information allgemein sicherzustellen, und Massnahmen, die innerhalb der Informatiksicherheit getroffen werden, harmonisiert. Die konkreten Informatiksicherheitsmassnahmen werden vom ITA, entsprechend den existierenden Risiken und Technologien, beantragt und umgesetzt.
+<sup>1</sup> Der Schutz der Daten des kantonalen Bezugssystems wird mit den Massnahmen für die Sicherstellung der allgemeinen Informationssicherheit harmonisiert. Die Massnahmen für die Sicherheit der Informatikmittel werden vom ITA, entsprechend den existierenden Risiken und Technologien, beantragt und umgesetzt.
 
 ###### Art. A5-2 Protokollierung und Nachprüfbarkeit der Verarbeitungsvorgänge
 
@@ -407,6 +407,7 @@ beschliesst:
 | 31.01.2022 | Art. A5-3 | Titel geändert | 01.01.2022 | 2022_010 |
 | 31.01.2022 | Art. A5-3 Abs. 1 | geändert | 01.01.2022 | 2022_010 |
 | 31.01.2022 | Art. A5-3 Abs. 2 | geändert | 01.01.2022 | 2022_010 |
+| 06.07.2023 | Art. A5-1 Abs. 1 | geändert | 01.08.2023 | 2023_062 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -420,6 +421,7 @@ beschliesst:
 | Art. 12 Abs. 2 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. A2-5 Abs. 1, f) | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. A3-1 Abs. 3 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
+| Art. A5-1 Abs. 1 | geändert | 06.07.2023 | 01.08.2023 | 2023_062 |
 | Art. A5-3 | Titel geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. A5-3 Abs. 1 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. A5-3 Abs. 2 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
