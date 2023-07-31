@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Verordnung über die Governance der Digitalisierung und der Informationssysteme des Staates"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/7243/show_as_json"
+version: "2023-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/7795/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Governance der Digitalisierung und der Informationssysteme des Staates
 
-vom 28.06.2021 (Fassung in Kraft getreten am 01.02.2022)
+vom 28.06.2021 (Fassung in Kraft getreten am 01.08.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -75,7 +75,7 @@ beschliesst:
 <sup>1</sup> Der Staatsrat hat insbesondere folgende Aufgaben:
 
 - a) Er legt die strategische Ausrichtung der Digitalisierung und der Informationssysteme fest und beaufsichtigt ihre Umsetzung.
-- b) Er legt den politischen und reglementarischen Rahmen, insbesondere bei der Informatiksicherheit, für die Entwicklung der Digitalisierung und der Informationssysteme des Staates fest.
+- b) Er legt den politischen und reglementarischen Rahmen für die Entwicklung der Digitalisierung und der Informationssysteme des Staates fest und achtet dabei besonders auf die Informationssicherheit und auf die Sicherheit der Informatikmittel.
 - c) Er entscheidet im Rahmen des jährlichen Voranschlagsverfahrens über die für die Digitalisierung und den Betrieb der Informationssysteme des Staates notwendigen Mittel.
 - d) Er erlässt den Richtplan der Digitalisierung und der Informationssysteme (Richtplan).
 
@@ -94,7 +94,7 @@ beschliesst:
 - c) Sie schlichtet zwischen den Leistungsempfänger/innen, dem ITA und den IT-Fachkommissionen.
 - d) Sie teilt die Geschäfte zwischen den verschiedenen IT-Fachkommissionen nach Massgabe ihrer Zuständigkeitsbereiche und Aufgaben auf.
 - e) Sie trägt die Verantwortung für das Projektportfolio, insbesondere was die Projektleitung, die Finanzen und die Einhaltung der vom Staatsrat festgelegten Prioritäten betrifft.
-- f) Sie wirkt bei der Aufstellung des jährlichen Informatikbudgets mit und sorgt für dessen Übereinstimmung mit den Richtplan.
+- f) Sie wirkt bei der Aufstellung des jährlichen Informatikbudgets mit und sorgt für dessen Übereinstimmung mit dem Richtplan.
 - g) Sie fungiert als IT-Fachkommission im Sinne von Artikel 15 Abs. 1 dieser Verordnung für gewisse transversale Projekte und Belange.
 
 ###### Art. 6 Delegation des Staatsrats – Arbeitsweise
@@ -189,12 +189,12 @@ beschliesst:
 
 ###### Art. 17 IT-Fachkommissionen – Allgemeine Aufgaben
 
-<sup>1</sup> Jede IT-Fachkommission - mit Ausnahme der Kommission der Generalsekretärinnen und Generalsekretäre für Informatikbelange - hat in ihrem Zuständigkeitsbereich die folgenden allgemeinen Aufgaben:
+<sup>1</sup> Jede IT-Fachkommission — mit Ausnahme der Kommission der Generalsekretärinnen und Generalsekretäre für Informatikbelange — hat in ihrem Zuständigkeitsbereich die folgenden allgemeinen Aufgaben:
 
-- a) Sie analysiert die Anträge der Leistungsempfänger/innen zur Digitalisierung und zu den Informationssystemen, wobei sie sicherstellt, dass sie kohärent sind, und beantragt ihre Aufnahme ins Projektportfolio, das sie der DIS unterbreitet.
+- a) Sie analysiert die Anträge der Leistungsempfängerinnen und -empfänger zur Digitalisierung und zu den Informationssystemen, wobei sie sicherstellt, dass sie kohärent sind, und beantragt ihre Aufnahme ins Projektportfolio, das sie der DIS unterbreitet.
 - b) Sie schlägt eine Prioritätenfolge der Projekte nach Massgabe der bewilligten finanziellen Mittel und vordefinierter Kriterien vor.
-- c) Sie wägt die finanziellen Bedürfnisse zwischen den Leistungsempfänger/innen ab und entscheidet bei Uneinigkeit..
-- d) Sie arbeitet bei der Umsetzung von Standardprojekten und Standardleistungen mit den Leistungsempfänger/innen und dem ITA zusammen.
+- c) Sie wägt die finanziellen Bedürfnisse zwischen den Leistungsempfänger/innen ab und entscheidet bei Uneinigkeit.
+- d) Sie arbeitet bei der Umsetzung von Standardprojekten und Standardleistungen mit den Leistungsempfängerinnen und -empfängern und dem ITA zusammen.
 - e) Sie schlägt Projektportfoliovarianten vor, für die es einen strategischen oder politischen Entscheid braucht.
 
 ###### Art. 18 IT-Fachkommissionen - Arbeitsweise und Entschädigung
@@ -227,7 +227,7 @@ beschliesst:
 
 <sup>4</sup> Das ITA ist zuständig für das Lieferantenmanagement, beschafft Hardware und Software und verhandelt sämtliche IT-Verträge, im Bestreben um Rationalisierung, Standardisierung und gemeinsame Nutzung der Informationstechnologien. Es berücksichtigt dabei die Kriterien und Bedürfnisse der Leistungsempfänger/innen und bezieht sie auf deren Wunsch in die Diskussionen ein.
 
-###### Art. 21 IT-Sicherheit und Datenschutz
+###### Art. 21 Sicherheit der Informatikmittel und Datenschutz
 
 <sup>1</sup> Das ITA ist für die Sicherheit der Informatikmittel des Staates verantwortlich. Dazu richtet es sich nach den anerkannten einschlägigen Standards und Normen.
 
@@ -545,7 +545,7 @@ beschliesst:
 
 <sup>1</sup> Die IKInfra hat folgende besondere Aufgaben:
 
-- a) Sie nimmt Stellung zum Gesamtkonzept des ITA zu den Infrastrukturen der Digitalisierung und der Informationssysteme des Staates und sorgt für Kohärenz und Nutzung aller möglichen Synergien und achtet besonders auf die IT-Sicherheit und die mit der technologischen Veralterung verbundenen Risiken.
+- a) Sie nimmt Stellung zum Gesamtkonzept des ITA zu den Infrastrukturen der Digitalisierung und der Informationssysteme des Staates, sorgt für Kohärenz und für die Nutzung aller möglichen Synergien und achtet besonders auf die Sicherheit der Informatikmittel und die mit der technologischen Veralterung verbundenen Risiken.
 - b) Sie nimmt Stellung zu den auf die Digitalisierung und die Informationssysteme bezogenen Budgeteingaben.
 - c) Sie fördert den Austausch von bewährten Praktiken in Zusammenhang mit den Infrastrukturen der Digitalisierung und der Informationssysteme zwischen dem ITA und den autonomen Einheiten.
 
@@ -561,14 +561,30 @@ beschliesst:
 | 18.02.2022 | Art. A1-2 Abs. 1, g) | geändert | 01.02.2022 | 2022_018 |
 | 18.02.2022 | Art. A2-1 Abs. 2 | geändert | 01.02.2022 | 2022_018 |
 | 18.02.2022 | Art. A6-1 Abs. 1 | geändert | 01.02.2022 | 2022_018 |
+| 06.07.2023 | Art. 4 Abs. 1, b) | geändert | 01.08.2023 | 2023_062 |
+| 06.07.2023 | Art. 5 Abs. 2, f) | geändert | 01.08.2023 | 2023_062 |
+| 06.07.2023 | Art. 17 Abs. 1 | geändert | 01.08.2023 | 2023_062 |
+| 06.07.2023 | Art. 17 Abs. 1, a) | geändert | 01.08.2023 | 2023_062 |
+| 06.07.2023 | Art. 17 Abs. 1, c) | geändert | 01.08.2023 | 2023_062 |
+| 06.07.2023 | Art. 17 Abs. 1, d) | geändert | 01.08.2023 | 2023_062 |
+| 06.07.2023 | Art. 21 | Titel geändert | 01.08.2023 | 2023_062 |
+| 06.07.2023 | Art. A7-3 Abs. 1, a) | geändert | 01.08.2023 | 2023_062 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 28.06.2021 | 01.07.2021 | 2021_087 |
+| Art. 4 Abs. 1, b) | geändert | 06.07.2023 | 01.08.2023 | 2023_062 |
+| Art. 5 Abs. 2, f) | geändert | 06.07.2023 | 01.08.2023 | 2023_062 |
+| Art. 17 Abs. 1 | geändert | 06.07.2023 | 01.08.2023 | 2023_062 |
+| Art. 17 Abs. 1, a) | geändert | 06.07.2023 | 01.08.2023 | 2023_062 |
+| Art. 17 Abs. 1, c) | geändert | 06.07.2023 | 01.08.2023 | 2023_062 |
+| Art. 17 Abs. 1, d) | geändert | 06.07.2023 | 01.08.2023 | 2023_062 |
+| Art. 21 | Titel geändert | 06.07.2023 | 01.08.2023 | 2023_062 |
 | Art. A1-1 Abs. 2 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. A1-2 Abs. 1, g) | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. A2-1 Abs. 2 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. A2-2 Abs. 1, a) | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. A6-1 Abs. 1 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. A7-3 Abs. 1, a) | geändert | 06.07.2023 | 01.08.2023 | 2023_062 |
