@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.123"
 title: "Verordnung über die Mittelschule"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219914/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/235263/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1738"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Mittelschule (Mittelschulverordnung)
-Vom 3. Juni 2015 (Stand 1. August 2022)
+Vom 3. Juni 2015 (Stand 1. August 2023)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 24 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW) vom
@@ -33,6 +33,7 @@ b)
 Neue Kantonsschule Aarau,
 c)
 Kantonsschule Baden,
+cbis) * Kantonsschule Stein,
 d)
 Kantonsschule Wettingen,
 e)
@@ -64,9 +65,9 @@ die Handels- und die Informatikmittelschule an der Alten Kantonsschule Aarau
 und der Kantonsschule Baden,
 c) * die Fachmittelschule mit den Berufsfeldern Pädagogik, Gesundheit/Naturwissenschaften, Soziale Arbeit, Kommunikation und Information, Gestaltung und
 Kunst sowie mit den Fachmaturitätslehrgängen Pädagogik, Gesundheit/Naturwissenschaften, Soziale Arbeit, Kommunikation und Information sowie Gestaltung und Kunst an der Neuen Kantonsschule Aarau und an der Kantonsschule
-Wettingen. An der Fachmittelschule Wohlen werden die vorerwähnten Berufsfelder und Fachmaturitätslehrgänge mit Ausnahme der Berufsfelder und der
-Fachmaturitätslehrgänge Kommunikation und Information sowie Gestaltung
-und Kunst geführt.
+Wettingen. An den Fachmittelschulen Stein, Wohlen und Zofingen werden die
+vorerwähnten Berufsfelder und Fachmaturitätslehrgänge mit Ausnahme der
+Berufsfelder und der Fachmaturitätslehrgänge Kommunikation und Information sowie Gestaltung und Kunst geführt.
 § 2
 Anhänge und Ressourcenzuteilung
 1 Die Anhänge regeln die Stundentafeln sowie die dazugehörigen Bestimmungen zum
@@ -81,8 +82,7 @@ Schülerinnen und Schüler
 § 4
 Unterrichtsbesuch
 1 Die Schülerinnen und Schüler sind verpflichtet, den Unterricht in den obligatorischen Fächern und in den gewählten Freifächern zu besuchen.
-2
-Die Schulleitung kann die Teilnahme an Veranstaltungen im Zusammenhang mit
+2 Die Schulleitung kann die Teilnahme an Veranstaltungen im Zusammenhang mit
 dem Unterricht für obligatorisch erklären.
 § 4a * Angebote zur Begabtenförderung
 1 Die Mittelschulen bieten Schülerinnen und Schülern im Rahmen der Begabtenförderung die Möglichkeit, sich selbständig oder in kleinen Gruppen intensiv mit einem
@@ -110,7 +110,8 @@ welche die von der Schule festgelegten Anforderungskriterien zum Besuch des
 gewünschten Angebots erfüllen und
 d)
 die über eine Empfehlung einer ihrer Lehrpersonen verfügen.
-2 Die Schulleitung entscheidet über die Teilnahme an einem Angebot oder über das
+2
+Die Schulleitung entscheidet über die Teilnahme an einem Angebot oder über das
 Überspringen einer Klasse und eröffnet den Entscheid.
 § 5
 Dispensation vom Unterricht
@@ -120,8 +121,7 @@ einzelner Fächer.
 beziehungsweise der Schularzt beigezogen werden.
 § 6
 Absenzen und Urlaub
-1
-Das Absenzen- und Urlaubswesen ist in der von der Schulleitung erlassenen Schulordnung geregelt. *
+1 Das Absenzen- und Urlaubswesen ist in der von der Schulleitung erlassenen Schulordnung geregelt. *
 § 7
 Schulfreie Tage
 1 In Bezug auf die schulfreien Tage ist § 9 Abs. 1 der Verordnung über die Volksschule vom 27. Juni 2012 1) anwendbar.
@@ -269,7 +269,8 @@ es sich bei der für ungültig erklärten Prüfung um den ersten Versuch gehande
 Aufnahme in die 1. Klasse aller Schultypen
 1 Wer die 3. Klasse der Bezirks- oder Sekundarschule besucht hat, jedoch aus wichtigem Grund den für die Aufnahme an eine Mittelschule erforderlichen Notendurchschnitt gemäss den §§ 14 und 15 nicht erzielt hat, kann auf Gesuch hin in eine
 1. Klasse einer Mittelschule aufgenommen werden. *
-2 Das Gesuch muss bei der Schulleitung derjenigen Mittelschule eingereicht werden,
+2
+Das Gesuch muss bei der Schulleitung derjenigen Mittelschule eingereicht werden,
 an der die Aufnahme erfolgen soll. Dem Gesuch sind beizulegen:
 a)
 ein Empfehlungsschreiben der abgebenden Schule, das die Entwicklungsprognose der Schülerin oder des Schülers im gewünschten Schultyp an der Mittelschule zu enthalten hat und
@@ -425,8 +426,7 @@ Aufgaben und Befugnisse
 5.2. Konferenzausschuss
 § 43
 Konferenzausschuss
-1
-Die Gesamtkonferenz kann einen Konferenzausschuss wählen. Dieser setzt sich aus
+1 Die Gesamtkonferenz kann einen Konferenzausschuss wählen. Dieser setzt sich aus
 drei, fünf oder sieben Mitgliedern der Gesamtkonferenz zusammen. Der Konferenzausschuss konstituiert sich selbst. Er behandelt Geschäfte, die ihm von der Rektorin beziehungsweise vom Rektor zugewiesen oder aus der Lehrerschaft an ihn herangetragen werden.
 
 5.3. Abteilungskonferenz
@@ -554,11 +554,9 @@ die Behandlung der ihr vom BKS zugewiesenen Geschäfte.
 
 8. Übergangs- und Schlussbestimmungen
 § 56
-1
-…*
+1…*
 2…*
-3
-…*
+3…*
 4…*
 5…*
 6…*
@@ -580,9 +578,13 @@ dem Schuljahr 2018/19 begonnen haben, gelten die Stundentafel gemäss Anhang 15
 und hinsichtlich der Aufnahme in den Fachmaturitätslehrgang Pädagogik die Bestimmung des bisherigen Rechts. *
 11 … *
 12 … *
-13 Für Schülerinnen und Schüler, die den Lehrgang an der Informatikmittelschule ab
+13
+Für Schülerinnen und Schüler, die den Lehrgang an der Informatikmittelschule ab
 Beginn des Schuljahrs 2015/16 und vor dem Schuljahr 2019/20 begonnen haben, gilt
 die Stundentafel gemäss Anhang 13a. *
+14 In den Schuljahren 2023/24 und 2024/25 erfolgt der organisatorische und personelle
+Aufbau der Kantonsschule Stein. Der Schulbetrieb wird erst ab Schuljahr 2025/26
+aufgenommen. *
 § 57
 Inkrafttreten
 1 Diese Verordnung tritt am 1. Juli 2016 in Kraft.
@@ -1305,6 +1307,16 @@ Anhang 03b
 04.05.2022
 04.05.2022
 04.05.2022
+15.06.2022
+10.08.2022
+10.08.2022
+10.08.2022
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
 
 01.08.2022
 01.08.2022
@@ -1313,6 +1325,16 @@ Anhang 03b
 01.08.2022
 01.08.2022
 01.08.2022
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 
 Anhang 03c
 Anhang 05
@@ -1321,6 +1343,16 @@ Anhang 07
 Anhang 08
 Anhang 09
 Anhang 10
+§ 1 Abs. 2, lit. c)
+§ 1 Abs. 1, lit. cbis)
+§ 1 Abs. 2, lit. c)
+§ 56 Abs. 14
+Anhang 11a
+Anhang 11b
+Anhang 12b
+Anhang 12c
+Anhang 13b
+Anhang 16a
 
 Änderung
 Titel geändert
@@ -1334,6 +1366,16 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+geändert
+eingefügt
+geändert
+eingefügt
+Inhalt geändert
+eingefügt
+Inhalt geändert
+eingefügt
 Inhalt geändert
 Inhalt geändert
 
@@ -1351,12 +1393,25 @@ AGS Fundstelle
 2022/12-05
 2022/12-05
 2022/12-05
+2022/18-07
+2022/18-08
+2022/18-08
+2022/18-08
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
 
 19
 
 423.123
 Änderungstabelle - Nach Paragraph
 Element
+§ 1 Abs. 1, lit. cbis)
+§ 1 Abs. 2, lit. c)
+§ 1 Abs. 2, lit. c)
 § 1 Abs. 2, lit. c)
 § 4a
 § 4b
@@ -1411,21 +1466,21 @@ Element
 § 56 Abs. 12
 § 56 Abs. 12
 § 56 Abs. 13
+§ 56 Abs. 14
 Anhang 01
 Anhang 01a
 Anhang 01a
 Anhang 01a
 Anhang 01b
 Anhang 01b
-Anhang 02
-Anhang 02
-Anhang 02a
-Anhang 03
 
 20
 
 Beschluss
+10.08.2022
 27.10.2021
+15.06.2022
+10.08.2022
 28.02.2018
 28.02.2018
 04.05.2022
@@ -1479,19 +1534,19 @@ Beschluss
 09.05.2018
 15.05.2019
 29.08.2018
+10.08.2022
 03.05.2017
 28.10.2015
 03.05.2017
 15.05.2019
 28.10.2015
 03.05.2017
-28.10.2015
-15.05.2019
-28.10.2015
-15.05.2019
 
 Inkrafttreten
+01.08.2023
 01.08.2022
+01.08.2023
+01.08.2023
 01.08.2018
 01.08.2018
 01.08.2022
@@ -1545,18 +1600,18 @@ Inkrafttreten
 01.08.2018
 01.08.2019
 01.08.2019
+01.08.2023
 01.08.2017
 01.08.2016
 01.08.2017
 01.08.2019
 01.08.2016
 01.08.2017
-01.08.2016
-01.08.2019
-01.08.2016
-01.08.2019
 
 Änderung
+eingefügt
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -1610,6 +1665,7 @@ eingefügt
 aufgehoben
 eingefügt
 aufgehoben
+eingefügt
 eingefügt
 aufgehoben
 Inhalt geändert
@@ -1617,13 +1673,12 @@ Inhalt geändert
 aufgehoben
 eingefügt
 Inhalt geändert
-Inhalt geändert
-aufgehoben
-eingefügt
-aufgehoben
 
 AGS Fundstelle
+2022/18-08
 2022/10-04
+2022/18-07
+2022/18-08
 2018/4-13
 2018/4-13
 2022/12-06
@@ -1677,19 +1732,20 @@ AGS Fundstelle
 2018/4-18
 2019/3-14
 2019/3-04
+2022/18-08
 2017/5-21
 2016/3-03
 2017/5-21
 2019/3-14
 2016/3-03
 2017/5-21
-2016/3-03
-2019/3-14
-2016/3-03
-2019/3-14
 
 423.123
 Element
+Anhang 02
+Anhang 02
+Anhang 02a
+Anhang 03
 Anhang 03a
 Anhang 03a
 Anhang 03b
@@ -1697,11 +1753,19 @@ Anhang 03b
 
 Beschluss
 28.10.2015
+15.05.2019
+28.10.2015
+15.05.2019
+28.10.2015
 04.05.2022
 28.10.2015
 04.05.2022
 
 Inkrafttreten
+01.08.2016
+01.08.2019
+01.08.2016
+01.08.2019
 01.08.2016
 01.08.2022
 01.08.2016
@@ -1732,16 +1796,21 @@ Anhang 10
 Anhang 11
 Anhang 11
 Anhang 11a
+Anhang 11a
+Anhang 11b
 Anhang 12
 Anhang 12a
 Anhang 12a
 Anhang 12a
 Anhang 12b
 Anhang 12b
+Anhang 12b
+Anhang 12c
 Anhang 13
 Anhang 13
 Anhang 13a
 Anhang 13a
+Anhang 13b
 Anhang 13b
 Anhang 14
 Anhang 14a
@@ -1760,14 +1829,6 @@ Anhang 15b
 Anhang 15b
 Anhang 15b
 Anhang 15c
-Anhang 16
-Anhang 16
-Anhang 16a
-Anhang 17
-Anhang 17
-Anhang 18
-Anhang 18
-Anhang 19
 
 04.05.2022
 28.10.2015
@@ -1794,17 +1855,22 @@ Anhang 19
 09.12.2015
 15.05.2019
 09.12.2015
+17.05.2023
+17.05.2023
 15.05.2019
 28.10.2015
 09.05.2018
 15.05.2019
 09.05.2018
 15.05.2019
+17.05.2023
+17.05.2023
 09.12.2015
 15.05.2019
 09.12.2015
 29.08.2018
 29.08.2018
+17.05.2023
 15.05.2019
 28.10.2015
 09.05.2018
@@ -1820,14 +1886,6 @@ Anhang 19
 27.10.2021
 15.05.2019
 25.09.2019
-27.10.2021
-27.10.2021
-13.05.2020
-27.10.2021
-27.10.2021
-03.05.2017
-13.05.2020
-13.05.2020
 27.10.2021
 27.10.2021
 
@@ -1856,17 +1914,22 @@ Anhang 19
 01.08.2016
 01.08.2019
 01.08.2016
+01.08.2023
+01.08.2023
 01.08.2019
 01.08.2016
 01.08.2018
 01.08.2019
 01.08.2018
 01.08.2019
+01.08.2023
+01.08.2023
 01.08.2016
 01.08.2019
 01.08.2016
 01.08.2019
 01.08.2019
+01.08.2023
 01.08.2019
 01.08.2016
 01.08.2018
@@ -1881,14 +1944,6 @@ Anhang 19
 01.08.2020
 01.08.2022
 01.08.2019
-01.08.2020
-01.08.2022
-01.08.2022
-01.08.2020
-01.08.2022
-01.08.2022
-01.08.2017
-01.08.2020
 01.08.2020
 01.08.2022
 01.08.2022
@@ -1897,6 +1952,10 @@ Anhang 19
 Inhalt geändert
 aufgehoben
 eingefügt
+aufgehoben
+Inhalt geändert
+aufgehoben
+eingefügt
 Name und Inhalt geändert
 eingefügt
 Inhalt geändert
@@ -1923,15 +1982,6 @@ Inhalt geändert
 Inhalt geändert
 aufgehoben
 Inhalt geändert
-aufgehoben
-eingefügt
-Inhalt geändert
-aufgehoben
-eingefügt
-Inhalt geändert
-Inhalt geändert
-aufgehoben
-Inhalt geändert
 Inhalt geändert
 eingefügt
 aufgehoben
@@ -1940,6 +1990,20 @@ Inhalt geändert
 aufgehoben
 eingefügt
 Inhalt geändert
+Inhalt geändert
+eingefügt
+Inhalt geändert
+aufgehoben
+Inhalt geändert
+Inhalt geändert
+eingefügt
+Inhalt geändert
+aufgehoben
+eingefügt
+Inhalt geändert
+aufgehoben
+eingefügt
+Inhalt geändert
 eingefügt
 Inhalt geändert
 Inhalt geändert
@@ -1951,16 +2015,12 @@ eingefügt
 Inhalt geändert
 Inhalt geändert
 eingefügt
-Inhalt geändert
-Inhalt geändert
-eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Name und Inhalt geändert
 
 AGS Fundstelle
+2016/3-03
+2019/3-14
+2016/3-03
+2019/3-14
 2016/3-03
 2022/12-05
 2016/3-03
@@ -1990,17 +2050,22 @@ AGS Fundstelle
 2016/3-12
 2019/3-14
 2016/3-12
+2023/05-05
+2023/05-05
 2019/3-14
 2016/3-03
 2018/4-18
 2019/3-14
 2018/4-18
 2019/3-14
+2023/05-05
+2023/05-05
 2016/3-12
 2019/3-14
 2016/3-12
 2019/3-04
 2019/3-04
+2023/05-05
 2019/3-14
 2016/3-03
 2018/4-18
@@ -2016,14 +2081,6 @@ AGS Fundstelle
 2022/10-04
 2019/3-15
 2020/9-03
-2022/10-04
-2022/10-04
-2020/9-08
-2022/10-04
-2022/10-04
-2017/5-21
-2020/9-08
-2020/9-08
 2022/10-04
 2022/10-04
 
@@ -2031,14 +2088,44 @@ AGS Fundstelle
 
 423.123
 Element
-Anhang 20
-Anhang 21
+Anhang 16
+Anhang 16
+Anhang 16a
+Anhang 16a
+Anhang 17
+Anhang 17
+Anhang 18
+Anhang 18
+Anhang 19
 
 Beschluss
+13.05.2020
+27.10.2021
+27.10.2021
+17.05.2023
+03.05.2017
+13.05.2020
+13.05.2020
 27.10.2021
 27.10.2021
 
 Inkrafttreten
+01.08.2020
+01.08.2022
+01.08.2022
+01.08.2023
+01.08.2017
+01.08.2020
+01.08.2020
+01.08.2022
+01.08.2022
+
+Anhang 20
+Anhang 21
+
+27.10.2021
+27.10.2021
+
 01.08.2022
 01.08.2022
 
@@ -2082,6 +2169,15 @@ Anhang 27
 
 Änderung
 Inhalt geändert
+Inhalt geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Name und Inhalt geändert
+Inhalt geändert
 Name und Inhalt geändert
 Name und Inhalt geändert
 Inhalt geändert
@@ -2095,6 +2191,15 @@ aufgehoben
 eingefügt
 
 AGS Fundstelle
+2020/9-08
+2022/10-04
+2022/10-04
+2023/05-05
+2017/5-21
+2020/9-08
+2020/9-08
+2022/10-04
+2022/10-04
 2022/10-04
 2022/10-04
 2022/10-04
@@ -141188,7 +141293,10 @@ Darlehensvertrag und Konsumkreditverträge vergleichen.
 300
 
 423.123
-Anhang 11a 1 (Stand 1. August 2016)
+Anhang 11a 1 (Stand 1. August 2023)
+Dieser Anhang gilt für Schülerinnen und Schüler, die den Lehrgang vor
+dem Schuljahr 2023/24 begonnen haben, längstens jedoch bis zum
+31. Dezember 2028.
 
 1. Stundentafel Handelsmittelschule
 A. Obligatorische Fächer
@@ -141204,8 +141312,7 @@ Wirtschaft und Recht
 Geschichte und Politik
 Technik und Umwelt
 4. EFZ-Fächer
-Information, Kommunikation, Administration
-(IKA)
+Information, Kommunikation, Administration (IKA)
 Projekte Vertiefen und Vernetzen
 Integrierte Praxisteile (IPT) 2)
 5. Weitere obligatorische Fächer
@@ -141297,8 +141404,8 @@ Klasse
 
 3
 
-Anhang 11a zur Verordnung über die Mittelschule (Mittelschulverordnung) vom 3. Juni
-2015 (SAR 423.123)
+Anhang 11a zur Verordnung über die Mittelschule (Mittelschulverordnung) vom 3. Juni 2015
+(SAR 423.123)
 
 1
 
@@ -141308,9 +141415,8 @@ Anhang 11a zur Verordnung über die Mittelschule (Mittelschulverordnung) vom 3. 
 Italienisch nur für Schülerinnen und Schüler ohne Vorkenntnisse in Französisch (z.B.
 anderssprachige Zugezogene).
 2)
-Bestandteil der integrierten Praxisteile ist ein Kurzzeitpraktikum (kaufmännisches
-Praktikum) von in der Regel fünf Wochen. Es kann wahlweise in die Schulferien gelegt
-werden.
+Bestandteil der integrierten Praxisteile ist ein Kurzzeitpraktikum (kaufmännisches Praktikum)
+von in der Regel fünf Wochen. Es kann wahlweise in die Schulferien gelegt werden.
 3)
 Zusätzliche, allgemeinbildende Fächer der schulisch organisierten Grundbildung (SOG)
 gemäss Bildungsplan. Die Schulen setzen das Angebot fest. Die Dotation von drei
@@ -141318,8 +141424,7 @@ Jahreslektionen in der 2. und 3. Klasse bezieht sich auf die Fächer Italienisch
 Die anderen SOG+-Fächer werden in einer Dotation von zwei Lektionen in der 2. und
 3. Klasse angeboten. Die Schülerinnen und Schüler besuchen mindestens ein SOG+-Fach.
 Italienisch oder Spanisch kann nur wählen, wer die entsprechende Fremdsprache in der
-1. Klasse als Freifach belegt hat. Italienisch als Grundlagenfach schliesst Italienisch als
-SOG+-Fach aus.
+1. Klasse als Freifach belegt hat. Italienisch als Grundlagenfach schliesst Italienisch als SOG+Fach aus.
 4)
 Zuzüglich Sporttage.
 
@@ -141332,10 +141437,10 @@ Praktika
 Die Schülerinnen und Schüler suchen ihren Praktikumsplatz selbst. Hinsichtlich der
 Praktika gelten die massgebenden Bestimmungen des Bundes.
 Begleitung
-Die Schülerinnen und Schüler werden während des Praktikums von einer
-Lehrperson der Handelsmittelschule und einer vom Praktikumsbetrieb bezeichneten
-Person begleitet. Eine Lehrperson der Handelsmittelschule ist Kontaktperson
-zwischen Schule und Praktikumsstelle.
+Die Schülerinnen und Schüler werden während des Praktikums von einer Lehrperson
+der Handelsmittelschule und einer vom Praktikumsbetrieb bezeichneten Person
+begleitet. Eine Lehrperson der Handelsmittelschule ist Kontaktperson zwischen
+Schule und Praktikumsstelle.
 
 3. Freifächer
 Die Schulen können weitere Freifächer im Rahmen der verfügbaren Ressourcen
@@ -141343,7 +141448,151 @@ anbieten.
 
 2
 
-Anhang 12b
+423.123
+Anhang 11b 1 (Stand 1. August 2023)
+
+1. Stundentafel HMS
+A. Obligatorische Fächer
+1. Grundlagenfächer
+Deutsch
+Französisch bzw. Italienisch 1)
+Englisch
+Mathematik
+2. Schwerpunktfächer
+Wirtschaft und Recht
+Finanz- und Rechnungswesen
+3. Ergänzungsfächer
+Geschichte und Politik
+Technik und Umwelt
+4. EFZ-Fächer
+Projektmanagement und Kommunikation
+Projekte und Prozesse 2)
+Technologie und Kommunikation
+5. Übrige Fächer
+SOG Flexibel 3)
+Sport 4)
+Interdisziplinäre Projektarbeit
+Total obligatorische Lektionen
+
+1.
+
+Klasse
+2.
+
+3.
+
+4
+4
+4
+3
+
+4
+3
+3
+2
+
+4
+3
+3
+3
+
+3
+3
+
+4
+3
+
+4
+3
+
+2
+4
+
+2
+-
+
+2
+-
+
+4
+
+2
+4
+3
+
+3
+
+2
+33
+
+2/3
+2
+34/35
+
+2/3
+2
+1
+30/31
+
+1.
+3
+
+Klasse
+2.
+3
+
+3.
+3
+
+B. Freifächer
+Italienisch oder Spanisch
+
+1
+
+Anhang 11b zur Verordnung über die Mittelschule (Mittelschulverordnung) vom 3. Juni 2015
+(SAR 423.123)
+
+1
+
+423.123
+1)
+
+Italienisch nur für Schülerinnen und Schüler ohne Vorkenntnisse in Französisch (z.B.
+anderssprachige Zugezogene).
+2)
+Bestandteil von Projekte und Prozesse ist ein Kurzzeitpraktikum (kaufmännisches Praktikum)
+von in der Regel fünf Wochen. Es kann wahlweise in die Schulferien gelegt werden.
+3)
+Zusätzliche, allgemeinbildende Fächer der schulisch organisierten Grundbildung (SOG). Die
+Schulen setzen das Angebot fest. Die Dotation von drei Jahreslektionen in der 2. und 3. Klasse
+bezieht sich auf die Fächer Italienisch oder Spanisch. Die anderen Fächer im Bereich SOG
+Flexibel werden in einer Dotation von zwei Lektionen in der 2. und 3. Klasse angeboten. Die
+Schülerinnen und Schüler besuchen mindestens ein Fach im Bereich SOG Flexibel. Italienisch
+oder Spanisch kann nur wählen, wer die entsprechende Fremdsprache in der 1. Klasse als
+Freifach belegt hat. Italienisch als Grundlagenfach schliesst Italienisch als Fach im Bereich
+SOG Flexibel aus.
+4)
+Zuzüglich Sporttage.
+
+2. Betrieblicher Praxisaufenthalt (Langzeitpraktikum)
+Dauer
+Der betriebliche Praxisaufenthalt (Langzeitpraktikum) dauert mindestens zwölf
+Monate Vollzeit (inkl. überbetriebliche Kurse und Ferien).
+Praktika
+Die Schülerinnen und Schüler suchen ihren Praktikumsplatz selbst. Hinsichtlich der
+Praktika gelten die massgebenden Bestimmungen des Bundes.
+Begleitung
+Die Schülerinnen und Schüler werden während des Praktikums von einer Lehrperson
+der Handelsmittelschule und einer vom Praktikumsbetrieb bezeichneten Person
+begleitet. Eine Lehrperson der Handelsmittelschule ist Kontaktperson zwischen
+Schule und Praktikumsstelle.
+
+3. Freifächer
+Die Schulen können weitere Freifächer im Rahmen der verfügbaren Ressourcen anbieten.
+
+2
+
+Anhang 12b *
 
 423.123
 
@@ -141354,6 +141603,9 @@ Lehrgang ab Eintritt Schuljahr 2015/16
 Juli 2015, Aktualisierung März 2019
 
 Aarau und Baden, März 2019
+
+* Anhang 12b zur Verordnung über die Mittelschule (Mittelschulverordnung) vom 3. Juni 2015 (SAR 423.123)
+Dieser Anhang gilt für Schülerinnen und Schüler, die den Lehrgang vor dem Schuljahr 2023/24 begonnen haben, längstens jedoch bis zum 31. Dezember 2028.
 
 Inhaltsverzeichnis
 Grundsätzliches zur Wirtschaftsmittelschule ...................................................................... 3
@@ -172188,6 +172440,26349 @@ halbe oder ganze Note gerundet.
 
 Seite 297
 
+Anhang 12c
+
+423.123
+
+LEHRPLAN
+WIRTSCHAFTSMITTELSCHULE
+(HANDELSMITTELSCHULE)
+Lehrgang ab Eintritt Schuljahr 2023/24
+August 2023
+
+Inhalt
+
+Grundlagenfächer
+Deutsch ...............................................................................................................................................3
+Französisch .......................................................................................................................................14
+Englisch .............................................................................................................................................45
+Mathematik ........................................................................................................................................75
+Schwerpunktfächer
+Wirtschaft und Recht..........................................................................................................................86
+Finanz- und Rechnungswesen .........................................................................................................104
+Ergänzungsfächer
+Geschichte und Politik .....................................................................................................................122
+Technik und Umwelt ........................................................................................................................133
+EFZ-Fächer
+Technologie und Kommunikation .....................................................................................................139
+Projektmanagement und Kommunikation .........................................................................................152
+Projekte und Prozesse .....................................................................................................................153
+Übrige Fächer
+Italienisch .........................................................................................................................................154
+Spanisch ..........................................................................................................................................184
+Wirtschaftsgeografie ........................................................................................................................194
+Naturwissenschaften........................................................................................................................201
+Wirtschaftspsychologie ....................................................................................................................211
+Physik ..............................................................................................................................................217
+Sport ................................................................................................................................................221
+IDAF / IDPA .....................................................................................................................................236
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Fach Deutsch
+1. Allgemeines
+Grundlagen
+
+- Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+- Rahmenlehrplan für die Berufsmaturität 2012
+1. Sem.
+
+Lektionenverteilung
+Schlussprüfung
+
+4
+
+2. Sem.
+4
+
+Schriftliche Prüfung: 150 Minuten
+Mündliche Prüfung: 15 Minuten
+
+3. Sem.
+4
+
+4. Sem.
+
+5. Sem.
+
+4
+
+Einbezug in Abschlusszertifikate:
+
+4
+
+6. Sem.
+4
+
+BM
+
+2. Allgemeine Bildungsziele
+Der Unterricht in der ersten Landessprache verhilft den Lernenden zu einer sicheren Beherrschung der Sprache, damit sie sich beruflich und ausserberuflich
+sowie in der wissenschaftlichen Welt zurechtfinden. Der überlegte und versierte Gebrauch der Sprache einerseits und die intensive Auseinandersetzung mit ihren
+Normen und Möglichkeiten, ihrer Wirkungsweise, ihren medialen Erscheinungen und künstlerischen Ausdrucksformen andererseits fördern
+Verantwortungsbewusstsein, kritisches Denken sowie selbstständiges Handeln und unterstützen generell die Entfaltung der Persönlichkeit.
+Diese übergeordneten Ziele werden in den drei Lerngebieten «Mündliche Kommunikation», «Schriftliche Kommunikation» und «Literatur und Medien» umgesetzt.
+Die Lerngebiete durchdringen sich im Unterricht und bilden einen Kontext, in dem sich unsere Gesellschaft spiegelt.
+Insbesondere werden die Fähigkeiten gefördert, sich korrekt und angemessen auszudrücken und andere zu verstehen (kommunikative Kompetenz), mit
+sprachlichen Mitteln die Welt zu erschliessen sowie sprachgebundenes Denken zu entwickeln und zu systematisieren (sprachbezogene Denkkompetenz) und
+schliesslich eine sprachlich-kulturelle Identität weiterzuentwickeln (kulturelle Kompetenz).
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+•
+•
+•
+•
+•
+
+Reflexive Fähigkeiten: kritisch und differenziert denken; eigene Gedanken präzis und strukturiert formulieren; das Wesentliche einer Botschaft erfassen;
+Handlungsmotive in einem grösseren Zusammenhang verstehen; eigene Urteilsfähigkeit entwickeln; eine kritische Haltung zu einem Text und zu anderen
+medialen Erzeugnissen gewinnen
+Sozialkompetenz: eigene Ansichten formulieren; anderen zuhören; sich in den Standpunkt des anderen versetzen; respektvoll kommunizieren;
+ergebnisorientiert zusammenarbeiten
+Arbeits- und Lernverhalten: Bewusstsein für die vertiefte Auseinandersetzung mit Fragestellungen (z.B. wissenschaftlichen, politischen, persönlichen etc.)
+entwickeln; schriftliche Dokumente als wissenschaftliche Quelle für die Recherche einsetzen; mit Quellen und Quellennachweisen korrekt umgehen;
+Bibliotheken als Quelle für die Recherche nutzen; individuelle Arbeiten und Gruppenarbeiten planen und ausführen
+Interessen: Interesse an Zeitfragen, an Kunst und Kultur sowie kulturelle Offenheit entwickeln
+Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): elektronische Hilfsmittel bei der Recherche, Dokumentation und
+Präsentation von Fachinhalten einsetzen
+Seite 3
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1.
+
+25
+
+1. Mündliche
+Kommunikation
+
+Die Lernenden können
+
+1.1 Sprechen und Hören
+
+•
+
+•
+1.2 Vorträge,
+Gesprächsbeiträge und
+weitere strukturierte
+Kommunikationssituatione
+n
+
+•
+
+verschiedene Formen der Präsentation anwenden
+
+•
+
+z.B. informierender
+Kurzvortrag,
+argumentierender
+Thesenvortrag,
+visualisierende Präsentation
+
+1.3 Kommunikationstheorie
+
+•
+
+ich-, sach- und adressatenbezogene Ebenen des
+Sprechens und Schreibens unterscheiden
+
+•
+
+ein
+kommunikationstheoretisches
+Modell, z.B. Bühlersches
+Organonmodell
+
+2. Schriftliche
+Kommunikation
+
+Die Lernenden können
+
+•
+
+z. B. Mitschrift, Protokoll,
+Zusammenfassung,
+Inhaltsangabe, Stellungnahme
+
+•
+
+5
+
+1.
+
+30
+
+2.1 Lesen und Schreiben
+25
+
+5
+
+•
+•
+•
+•
+
+2.2 Textanalyse und
+Textproduktion
+
+•
+•
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Wirksames Präsentieren
+(V&V, IDPA)
+Kommunikationskompetenz
+Schulung der Wahrnehmung
+
+sich flüssig und angemessen in Standarddeutsch
+ausdrücken
+Redebeiträge differenziert verstehen und das
+Wesentliche erfassen
+aufmerksam, wohlwollend und kritisch zuhören
+
+10
+
+10
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Präsentationswerkzeuge
+(IKA)
+Auftritts- und
+Präsentationskompetenz
+
+Lesetechniken und -strategien gezielt einsetzen
+grundlegende Regeln in Rechtschreibung und
+Grammatik korrekt anwenden und auf ein Repertoire
+an grammatikalischen Begriffen zurückgreifen
+Schreiben als strukturierten Prozess gestalten
+für das Schreiben relevante Schreibtechniken
+einsetzen
+Gebrauchstexte / Sachtexte verstehen und von
+literarischen Texten unterscheiden
+sich in einer Auswahl von schriftlichen Textsorten
+angemessen und korrekt ausdrücken
+
+Seite 4
+
+Lehrplan Wirtschaftsmittelschule 2023
+1.
+
+25
+
+3. Literatur und Medien
+
+Die Lernenden können
+
+3.1 Verständnis von
+literarischen Werken
+
+•
+•
+•
+
+16
+
+3
+
+3
+
+3
+
+eigene Eindrücke, Reaktionen und Beobachtungen
+zu einer Lektüre ausarbeiten und wiedergeben
+literarische Werke im Klassenverband erschliessen
+literarische Gattungen unterscheiden sowie
+grundlegende literarische Fachbegriffe für die
+Analyse von epischen Texten verwenden
+
+3.2 Methoden der Analyse
+und Interpretation
+
+•
+
+grundlegende Interpretationsverfahren unterscheiden
+und anwenden
+
+3.3 Kultur- und
+Literaturgeschichte
+
+•
+
+unterschiedliche (z.B. historische oder soziale)
+Dimensionen von Texten erkennen
+
+3.4 Medien
+
+•
+
+eigene Eindrücke, Reaktionen und Beobachtungen
+zu verschiedenen Medienprodukten formulieren
+
+•
+
+z.B. Erzählperspektive
+
+•
+
+z.B. textimmanente und
+textübergreifende Verfahren
+Porträts von Autoren /
+Epochen / Orten (z.B. mit
+Fach Geschichte /
+Geografie)
+
+Seite 5
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+2.
+
+20
+
+1. Mündliche
+Kommunikation
+
+Die Lernenden können
+
+1.1 Sprechen und Hören
+7
+
+8
+
+5
+2.
+
+24
+4
+
+•
+•
+•
+•
+•
+
+Diskussionen moderieren
+Informationen themenbezogen beschaffen und
+verarbeiten sowie die Quellen wissenschaftlich
+korrekt verwenden
+
+1.3 Kommunikationstheorie
+
+•
+
+mündliche Kommunikation in einem linguistischen,
+rhetorischen oder sozialwissenschaftlichen Modell
+beschreiben
+
+2. Schriftliche
+Kommunikation
+
+Die Lernenden können
+
+2.1 Lesen und Schreiben
+
+•
+
+Wörterbücher, Lexika, Informationskanäle und
+verschiedene Schreibmedien nutzen
+
+2.2 Textanalyse und
+Textproduktion
+
+•
+
+grundlegende Regeln in den Bereichen Syntax und
+Zeichensetzung korrekt anwenden
+zu altersgerechten Themen Pro- und KontraArgumente entwickeln und gewichten
+Kriterien für fiktionales Schreiben anwenden
+
+•
+
+20
+
+2.
+
+24
+
+12
+
+3. Literatur und Medien
+
+Die Lernenden können
+
+3.1 Verständnis von
+literarischen Werken
+
+•
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Wirksames Präsentieren
+(V&V, SA)
+
+in ausgewählten Situationen frei sprechen
+verbale und nonverbale Kommunikation bewusst
+einsetzen
+Diskussionen problemorientiert führen und das
+Gespräch weiterbringen
+
+1.2 Vorträge,
+Gesprächsbeiträge und
+weitere strukturierte
+Kommunikationssituationen
+
+•
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Recherche (V&V, SA, IDPA)
+
+•
+
+z.B. von Friedemann Schulz v.
+Thun oder Paul Watzlawick
+
+Recherche (SA), Handbuch
+Projekte S. 8ff.)
+
+•
+
+z.B. Figuren entwickeln,
+Spannung aufbauen,
+Erzählperspektiven bewusst
+wählen
+
+literarische Gattungen anhand ausgewählter
+literarischer Werke charakterisieren sowie
+grundlegende literarische Fachbegriffe für die
+Analyse von lyrischen und dramatischen Texten
+verwenden
+
+Seite 6
+
+Lehrplan Wirtschaftsmittelschule 2023
+3
+
+3.2 Methoden der Analyse
+und Interpretation
+
+•
+
+Interpretationsverfahren an komplexeren Texten
+anwenden
+
+3
+
+3.3 Kultur- und
+Literaturgeschichte
+
+•
+
+Texte als Dokumente verstehen, die in einem
+kulturellen, gesellschaftlichen und politischen
+Kontext stehen
+
+3.4 Medien
+
+•
+
+sich in der Medienlandschaft orientieren
+
+6
+
+•
+
+Produktionsbedingungen,
+Sprache, politische Tendenz
+gewisser journalistischer
+Textsorten erkennen
+
+Seite 7
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+3.
+
+25
+
+1. Mündliche
+Kommunikation
+
+Die Lernenden können
+
+1.1 Sprechen und Hören
+
+•
+
+12
+
+3.
+
+•
+
+z.B. Debatten
+
+Wirksames Präsentieren
+(V&V, IDPA, Handbuch
+Projekte)
+Interdisziplinäre Debatte
+
+rhetorische Mittel der Rede beschreiben und
+einsetzen
+gehaltvolle Feedbacks zu Vortragsleistungen geben
+
+•
+
+Einführung in die Rhetorik,
+z.B. mit (Kurz-)Vorträgen
+
+Historische Reden
+(Geschichte und Politik)
+
+13
+
+25
+
+2. Schriftliche
+Kommunikation
+
+Die Lernenden können
+
+2.1 Lesen und Schreiben
+
+•
+
+•
+•
+
+•
+•
+•
+
+3. Literatur und Medien
+
+Die Lernenden können
+
+3.1 Verständnis von
+literarischen Werken
+
+•
+
+literarische Werke als Ausgangspunkt für die
+Auseinandersetzung mit dem Ich und der
+Gesellschaft verstehen
+
+3
+
+3.2 Methoden der Analyse
+und Interpretation
+
+•
+
+wesentliche Inhalte, thematische Schwerpunkte und
+Absichten erkennen und in Bezug auf das Textganze
+erschliessen und interpretieren
+
+12
+
+3.3 Kultur- und
+Literaturgeschichte
+
+•
+
+mindestens eine literarische Epoche in ihrer
+literaturgeschichtlichen Dimension erfassen
+
+3.4 Medien
+
+•
+
+traditionelle und neue Medien in ihren
+Besonderheiten unterscheiden und deren Wirkung
+und Gebrauch reflektieren
+
+30
+12
+
+3
+
+Handbuch Projekte
+(Informationen beurteilen
+und strukturieren)
+
+schriftliche Texte differenziert verstehen und das
+Wesentliche erfassen
+stilistische Varianten in ihrer Wirkung unterscheiden
+
+2.2 Textanalyse und
+Textproduktion
+
+15
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+eigene Standpunkte, Ansichten und Ideen
+verständlich und adressatengerecht formulieren und
+begründen
+Äusserungen von anderen in ihrer Wirkung
+beschreiben und beurteilen
+
+1.2 Vorträge,
+Gesprächsbeiträge und
+weitere strukturierte
+Kommunikationssituationen
+
+10
+
+3.
+
+•
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+textsortenorientiert schreiben
+eigene und fremde Texte kriteriengeleitet
+überarbeiten
+
+•
+
+z.B. Erörterung, Interview,
+Porträt, Leserbrief, kreative
+Texte
+
+Themenreihe (z.B. soziale
+Gerechtigkeit, Migration,
+Gender, Arbeit,
+Industrialisierung etc.)
+
+Porträts von Autoren /
+Epochen / Orten (z.B. mit
+Fach Geschichte / Geo
+
+Seite 8
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+4.
+
+10
+
+1. Mündliche
+Kommunikation
+
+Die Lernenden können
+
+1.1 Sprechen und Hören
+
+•
+
+eigene Standpunkte, Ansichten und Ideen auf das
+Wesentliche fokussiert und wirkungsvoll formulieren
+und begründen
+
+•
+
+8
+
+1.2 Vorträge, Gesprächsbeiträge und weitere
+strukturierte
+Kommunikationssituationen
+
+verschiedene strukturierte
+Kommunikationssituationen gezielt planen und
+umsetzen
+
+25
+
+2. Schriftliche
+Kommunikation
+
+Die Lernenden können
+
+2.1 Lesen und Schreiben
+
+•
+
+2
+
+4.
+
+11
+
+11
+
+•
+2.2 Textanalyse und
+Textproduktion
+
+•
+
+eigene Standpunkte, Ansichten und Ideen klar und
+adressatengerecht formulieren und begründen
+
+2.3 Kommunikationstheorie
+
+•
+
+Kommunikationsstrategien und
+Kommunikationsverhalten verstehen
+
+3. Literatur und Medien
+
+Die Lernenden können
+
+3.1 Verständnis von
+literarischen Werken
+
+•
+
+3.2 Methoden der Analyse
+und Interpretation
+
+•
+
+verschiedene Methoden der Analyse und
+Interpretation verstehen und anwenden
+
+3.3 Kultur- und
+Literaturgeschichte
+
+•
+
+weitere literarische Epochen exemplarisch in ihrer
+literaturgeschichtlichen Dimension erfassen
+
+3
+4.
+
+25
+10
+
+3
+
+10
+
+verschiedene Texte verstehen und textsortengerecht
+verfassen
+sprachliche, stilistische und rhetorische Mittel
+erfassen und gezielt einsetzen
+
+•
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Wirksames Präsentieren
+(V&V, SA)
+•
+
+z.B. Gruppenarbeit, Interview,
+Vorstellungsgespräch,
+Gesprächsführung
+
+•
+
+z.B. journalistische Texte,
+Erörterung, Satire
+
+•
+
+z.B. Manipulation in Werbung
+oder Politik, Informieren und
+Kommentieren in der
+Mediensprache
+
+•
+
+z.B. erzähltheoretischer,
+persönlicher, psychologischer,
+historischer oder
+gesellschaftlicher Zugang
+
+Reportage
+Zeitungsprojekt
+
+Literatur als Konstrukt mit bestimmter Wirkung
+erfahren
+ein begründetes Werturteil über einen literarischen
+Text abgeben
+
+Seite 9
+
+Lehrplan Wirtschaftsmittelschule 2023
+3.4 Medien
+
+2
+
+•
+
+eigene und gesellschaftliche Mediengewohnheiten
+erkennen und reflektieren
+
+z.B. Analyse wirtschaftlicher
+/ gesellschaftlicher /
+ökologischer Aspekte und
+Auswirkungen der
+veränderten
+Mediengewohnheiten
+(„liken“, Datenschutz,
+„alternative Fakten“, …)
+
+Seite 10
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+5.
+
+6
+
+1. Mündliche
+Kommunikation
+
+Die Lernenden können
+
+1.1 Sprechen und Hören
+
+•
+
+sich grammatikalisch korrekt, situationsgerecht und
+mit differenziertem Wortschatz in der
+Standardsprache ausdrücken
+
+•
+
+2
+
+1.2 Vorträge, Gesprächsbeiträge und weitere
+strukturierte
+Kommunikationssituationen
+
+eigene und fremde Vorträge kriteriengeleitet und
+begründet beurteilen.
+
+32
+
+2. Schriftliche
+Kommunikation
+
+Die Lernenden können
+
+2.1 Lesen und Schreiben
+
+•
+
+komplexe Sachtexte verstehen, zusammenfassen
+und kommentieren
+
+•
+
+z.B. Hintergrundberichterstattung, historische oder
+sozialwissenschaftliche
+Fachtexte
+
+2.2 Textanalyse und
+Textproduktion
+
+•
+
+Fertigkeiten im erörternden Schreiben gezielt
+vertiefen
+weitere Formen des fiktionalen Schreibens
+themenbezogen und wirkungsvoll einsetzen
+komplexere Texte planen, umsetzen und
+überarbeiten
+
+•
+
+z. B. textgebundene
+Erörterung, innerer Monolog,
+Figurenrede, Dialog
+
+4
+
+5.
+
+9
+
+•
+
+20
+
+•
+3
+5.
+
+34
+13
+
+4
+
+2.3 Kommunikationstheorie
+
+•
+
+3. Literatur und Medien
+
+Die Lernenden können
+
+3.1 Verständnis von
+literarischen Werken
+
+•
+
+literarische Werke selbstständig oder in Gruppen
+erschliessen sowie im literarischen,
+gesellschaftlichen und kulturgeschichtlichen Umfeld
+einbetten und ihre Relevanz erkennen
+
+3.2 Methoden der Analyse
+und Interpretation
+
+•
+
+mit literarischen Fachbegriffen umgehen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Interdisziplinäre
+Vortragsreihe
+
+Verfassen von SA V&V,
+IDPA)
+
+Texte im gesellschaftlichen Umfeld verorten,
+beschreiben und verstehen
+
+•
+
+z.B. Epik, Drama, Lyrik, Motiv,
+Metapher, innerer Monolog,
+Dialog, Vers und Reim, Akt
+und Szene, Erzählperspektive,
+Sprachebene, Ironie
+
+Seite 11
+
+Lehrplan Wirtschaftsmittelschule 2023
+3.3 Kultur- und
+Literaturgeschichte
+
+•
+
+ausgewählte Texte exemplarisch in ihrem kulturellen,
+gesellschaftlichen und politischen Hintergrund
+verstehen und einordnen
+
+3.4 Medien
+
+•
+
+Nutzung und Wirkung analoger und digitaler Medien
+kritisch hinterfragen
+
+13
+
+4
+
+•
+
+z. B. Mythen der Antike;
+Heldenepen des Mittelalters;
+philosophische Texte der
+Aufklärung; Balladen der
+Klassik; Beispiele zur
+Vorkriegs-, Nachkriegs- und
+neuesten Literatur
+
+Bezüge zu Malerei, Musik,
+Architektur, …
+
+z.B. Analyse wirtschaftlicher
+/ gesellschaftlicher /
+ökologischer Aspekte und
+Auswirkungen der
+veränderten
+Mediengewohnheiten
+(„liken“, Datenschutz,
+„alternative Fakten“, …)
+
+Seite 12
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+6.
+
+10
+
+1. Mündliche
+Kommunikation
+
+Die Lernenden können
+
+2
+
+1.1 Sprechen und Hören
+
+•
+
+eigenes und fremdes Sprechverhalten reflektieren
+
+1.2 Vorträge, Gesprächsbeiträge und weitere
+strukturierte Komm.
+situationen
+
+•
+
+8
+
+ein (Prüfungs)gespräch kompetent und
+fachsprachlich adäquat gestalten
+
+10
+
+2. Schriftliche
+Kommunikation
+
+Die Lernenden können
+
+2.1 Lesen und Schreiben
+
+•
+
+eigene Lese- und Schreibprozesse bewusst planen,
+gestalten, reflektieren und verbessern
+
+5
+
+2.2 Textanalyse und
+Textproduktion
+
+•
+
+freiere Erörterungsformen umsetzen
+
+24
+
+3. Literatur und Medien
+
+Die Lernenden können
+
+3.1 Verständnis von
+literarischen Werken
+
+•
+•
+
+intertextuelle und interdisziplinäre Bezüge herstellen
+ausgehend von der Begegnung mit literarischen
+Texten eigene Positionen und Werte entwickeln und
+diese im persönlichen und gesellschaftlichen Umfeld
+einbringen
+
+3.2 Methoden der Analyse
+und Interpretation
+
+•
+
+formale und inhaltliche Aspekte in Bezug auf das
+Textganze erschliessen und interpretieren
+
+3.3 Kultur- und
+Literaturgeschichte
+
+•
+
+relevante literaturgeschichtliche Epochen von der
+Aufklärung bis zur Gegenwart überblicken und
+charakterisieren
+
+3.4 Medien
+
+•
+
+Medienprodukte unter Beachtung manipulativer und
+ideologischer Tendenzen kritisch einordnen
+
+6.
+
+5
+
+6.
+
+9
+
+3
+
+9
+
+3
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+•
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+z. B. Kolumne, Leitartikel,
+Kommentar
+Architektur, Malerei, Musik,
+Kunst, Kultur, Literatur der
+Fremdsprachen (Englisch,
+Französisch), Philosophie
+
+•
+
+z. B. Gattungen, Motive,
+sprachlich-stilistische
+Eigenheiten oder thematische
+Schwerpunkte
+Architektur, Malerei, Musik
+(Schwerpunktfach
+Gestaltung, Kunst, Kultur),
+Literatur der Fremdsprachen
+(Englisch, Französisch)
+
+Seite 13
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Fach Französisch
+1. Allgemeines
+Grundlagen
+Lektionenverteilung
+
+Schlussprüfung
+
+-
+
+Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+Rahmenlehrplan für die Berufsmaturität 2012
+1. Sem.
+4
+
+2. Sem.
+4
+
+ENTWEDER DELF B2 (extern) ODER
+Interne Schlussprüfung auf Niveau B2,
+die alle vier Sprachkompetenzen
+(Hörverstehen, Leseverstehen,
+Sprechen, Schreiben) umfasst
+(vgl. Änderungen Artikel 23 BMV gültig
+ab 1. August 2016)
+
+3. Sem.
+3
+
+4. Sem.
+
+5. Sem.
+
+3
+
+Einbezug in Abschlusszertifikate
+
+3
+
+6. Sem.
+3
+
+BM
+
+2. Allgemeine Bildungsziele
+Fremdsprachen sind in der mehrsprachigen Schweiz und in einer globalisierten Welt eine unerlässliche Voraussetzung für die Pflege zwischenmenschlicher
+Beziehungen und für eine erfolgreiche berufliche Tätigkeit im In- und Ausland. Sie sichern die Studierfähigkeit, motivieren zum selbstverantwortlichen und
+lebenslangen Lernen und bilden die Persönlichkeit, indem andere Kulturen erschlossen sowie Gemeinsamkeiten und Unterschiede zur eigenen kulturellen
+Herkunft entdeckt werden. Der Unterricht in der zweiten Landessprache leistet überdies einen wichtigen Beitrag zur Stärkung der nationalen Kohäsion.
+Die Lerngebiete und fachlichen Kompetenzen werden hauptsächlich durch interaktives Sprachhandeln vermittelt und gefestigt. Die Lernenden erweitern das
+sprachliche Repertoire und entwickeln Kommunikationsstrategien in unterschiedlichen Lernsituationen sowie in Verbindung mit anderen Fächern. Der
+Kompetenzaufbau wird auf Schulebene weiter unterstützt durch zweisprachigen Unterricht, Immersionsprojekte, Aufenthalte in anderen Sprachgebieten und
+Austausch von Lernenden.
+Im Fremdsprachenunterricht gilt der Grundsatz der integrierten Kompetenzen. Die Unterrichtseinheiten zeichnen sich dadurch aus, dass sich die Lerngebiete
+gegenseitig durchdringen und dass mehrere Kompetenzen ineinander greifen (z.B. ein Thema wird im Unterrichtsgespräch oder mittels eines Hörtexts eingeführt,
+anschliessend wird dazu ein Text gelesen und sein kultureller Hintergrund erschlossen; zum Abschluss beantworten die Lernenden schriftlich vorgegebene
+Verständnisfragen). Im gesamten Kompetenzerwerb wie auch in der Auseinandersetzung mit kulturellen Themen werden sprachliche Lernstrategien eingeübt.
+Eines der Lerngebiete ist der interkulturellen Verständigung und der Kultur gewidmet, wobei neben Literatur und anderen Künsten auch Wissenschaft, Technik,
+Wirtschaft und Politik in ihren kulturell bedeutsamen Aspekten betrachtet werden. Im Typ Wirtschaft des mit dem Beruf (EFZ) verwandten FH-Fachbereichs
+Wirtschaft und Dienstleistungen nimmt die Beschäftigung mit literarischen und anderen künstlerischen Ausdrucksformen entsprechend der höheren
+Lektionenzahl einen breiteren Raum ein.
+
+Seite 14
+
+Lehrplan Wirtschaftsmittelschule 2023
+Als Bezugsrahmen für den Unterricht im Bereich der vier Grundfertigkeiten (Hörverstehen, Lesen, Sprechen, Schreiben) dient der Gemeinsame Europäische
+Referenzrahmen für Sprachen (GER). Das jeweils zu erreichende Niveau nach GER wird im Teil «Lerngebiete und fachliche Kompetenzen» in
+zusammengefasster Form angegeben. Dies erleichtert es den Lehrkräften, sich beim Erarbeiten der Fachlehrpläne ebenfalls auf die Deskriptoren des GER und
+des Europäischen Sprachenportfolios (ESP) abzustützen. Am Ende des Berufsmaturitätsunterrichts verfügen die Lernenden über Mindestkompetenzen im
+Bereich des Niveaus B2 (Lerngebiete und fachliche Kompetenzen, Gruppe 2). Die Deskriptoren vom ersten bis vierten Semester entsprechen dem Niveau B1
+nach GER, diejenigen vom fünften und sechsten Semester dem Niveau B2.
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+•
+•
+•
+•
+•
+•
+
+Reflexive Fähigkeiten: die eigenen Sprachkenntnisse einschätzen, dazu Bilanz ziehen und Lernschritte planen
+Sozialkompetenz: mit Meinungen anderer sowie mit Widerständen und Konflikten konstruktiv umgehen
+Sprachkompetenz: Interpretations-, Kommunikations- und Präsentationsstrategien einsetzen; Sprache als grundlegendes Medium von Kommunikation,
+Welterschliessung und Identitätsbildung verstehen
+Interkulturelle Kompetenz: den eigenen kulturellen Hintergrund kennen, Offenheit gegenüber anderen Kulturen entwickeln und sich im Dialog der
+Kulturen einbringen; gesellschaftliche Entwicklungen in Gegenwart und Geschichte wahrnehmen und vergleichen
+Arbeits- und Lernverhalten: effiziente Lern- und Arbeitsstrategien entwickeln sowie diese selbstständig und kooperativ anwenden und auswerten
+Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): IKT zur Informationsgewinnung und -vermittlung selbstständig und
+bewusst einsetzen (Recherchen, Textverarbeitung, Präsentationen); Onlinehilfen wie Wörterbücher und Lernprogramme für selbstständiges Lernen
+nutzen; webbasierte Plattformen zur Kommunikation und Publikation im persönlichen und fachlichen Bereich verwenden
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Seite 15
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+1.
+
+15
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Rezeption
+
+Die Lernenden können
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+•
+•
+
+8
+
+1.2. Leseverstehen
+
+•
+•
+
+in überblickbaren Sachinformationen über alltagsoder berufsbezogene Themen die Hauptaussagen
+und Einzelinformationen erkennen
+Reden oder Gespräche vorwiegend aus dem
+eigenen Fachgebiet verstehen, wenn deutlich und
+in der Standardsprache gesprochen wird
+
+Niveau A2/B1
+• Hör- und Sehtexte aus
+Schulbüchern, einfache
+Radio- und
+Fernsehnachrichten, Lieder,
+Gebrauchsanweisungen,
+Durchsagen, Wetterberichte,
+Telefonate, etc.
+• Repetition der Zahlen
+• Hörstrategien
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+ein zweisprachiges Wörterbuch (auch online) zu Hilfe
+nehmen
+
+Niveau A2/B1
+• Schulbuchtexte zu
+verschiedenen Lebens- und
+Berufsbereichen
+• private Korrespondenz: Datum
+/ Ereignisse, Gefühle und
+Wünsche / Grussformeln
+• Statistiken: Zahlen, Brüche,
+Prozentsätze
+• vereinfachte literarische Texte
+• Bilder lesen: Bildbeschreibung
+
+7
+
+1.
+
+20
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+2.1. Mündliche Produktion
+
+•
+•
+
+10
+•
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren
+und Nachfragen beantworten
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Niveau A2/B1
+•
+Berichte über Erfahrungen
+und Ereignisse
+•
+kürzere Vorträge zu
+persönlichen
+Erfahrungsbereichen (z.B.
+Selbstporträts)
+
+Seite 16
+
+Lehrplan Wirtschaftsmittelschule 2023
+2.2. Mündliche Interaktion
+
+•
+
+•
+
+7
+
+•
+
+•
+•
+
+3
+
+1.
+
+15
+
+2.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+Niveau A2/B1
+•
+Simulation von
+Telefongesprächen,
+Rollenspiele, Interviews
+•
+einfache Ausdrücke der
+Meinungsäusserung
+
+wichtige Aussagen zu Themen von persönlichem
+oder aktuellem Interesse (z.B. den Wetterbericht
+oder technische Anweisungen) anderen Personen, je
+nach Situation, in der eigenen oder der Zielsprache
+mit einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+•
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+3.1. Schriftliche Produktion
+
+•
+•
+
+8
+
+4
+
+•
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen,
+Grammatikstrukturen) so flexibel und korrekt
+einsetzen, dass sich die Lernenden ohne allzu
+störende Pausen der Situation und dem Gegenüber
+angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche
+Meinungen ausdrücken und Informationen
+austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und
+Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen
+zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist, oder sich beschweren)
+
+•
+
+3.2. Schriftliche Interaktion
+
+•
+•
+
+die Regeln der Rechtschreibung, der Grammatik und
+der Textgestaltung so anwenden, dass die Texte
+verständlich sind
+zu vertrauten Themen einfache,
+zusammenhängende Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben
+und Handlungen zu begründen
+in Briefen und Mitteilungen einfache Informationen
+von unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+Übersetzungen,
+Zusammenfassungen und
+Vereinfachungen von
+Informationen
+
+Niveau A2/B1
+Zusammenfassungen,
+Erlebnisberichte, persönliche
+Korrespondenz; siehe auch
+1.2.
+
+•
+
+•
+•
+
+Nachfragen per Mail
+Briefwechsel
+
+Seite 17
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+3
+
+1.
+
+8
+
+3.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): schriftlich aus der
+eigenen oder der
+Zielsprache
+
+•
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der
+gemeinsamen oder in der eigenen Sprache mit
+einfachen Formulierungen oder mithilfe eines
+Wörterbuches für andere Personen notieren
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können
+
+4.1. Selbstevaluation
+
+•
+•
+
+2
+
+•
+4.2. Rezeptionsstrategien
+
+2
+
+•
+
+•
+•
+4.3. Produktionsstrategien
+
+•
+•
+
+2
+
+Sprachenlernen mittels Checklisten (und allenfalls
+Einträgen im Dossier in ihrem Sprachenportfolio
+evaluieren)
+eventuell mit Hilfe eines Sprachenportfolios und mit
+Unterstützung der Lehrperson Ziele zu ihren
+sprachlichen Kompetenzen formulieren und
+Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+•
+
+Telefonnotizen, etc.
+
+•
+
+Selbstevaluation in
+Schulbüchern
+Wichtigkeit des Erlernens von
+verschiedenen Sprachen
+Erkennung und Verbesserung
+von Fehlern
+
+•
+•
+
+eine Vielfalt von Verstehensstrategien einsetzen
+(z.B. beim Hören und Lesen Schlüsselwörter
+erkennen oder Wörter aus dem Kontext
+erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als
+Lernhilfen adäquat anwenden
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu
+erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+•
+•
+•
+•
+•
+
+4.4. Interaktionsstrategien
+2
+
+•
+•
+•
+•
+
+einfache Gespräche über vertraute oder persönlich
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+•
+•
+
+Synonymie, Antonymie,
+Definition von Wörtern,
+Paraphrasen
+Strategien zum Lernen von
+Vokabeln
+Erstellen von Mind-Maps für
+kleinere persönliche Texte
+oder mündliche Beiträge
+Gedichte
+Sprachspiele
+Rollenspiele über Hobbies,
+Ferien, zu Lektüren
+Rollenspiele zu geschäftlichen
+Situationen 
+Telefongespräche, etc.
+
+Seite 18
+
+Lehrplan Wirtschaftsmittelschule 2023
+1.
+
+5
+
+5. Soziokulturelle
+Merkmale
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventionen
+
+5
+
+1.
+
+17
+
+3
+
+Die Lernenden können
+•
+
+•
+
+6. Kultur und
+interkulturelle
+Verständigung
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und
+der eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+die wichtigsten Höflichkeitskonventionen anwenden
+
+•
+•
+•
+
+Die Lernenden können
+
+6.1. Persönliches und
+berufliches Umfeld
+
+•
+
+Erfahrungen aus ihrem gewohnten Umfeld mit
+Berichten über ähnliche Ereignisse oder Situationen
+aus fremden Kulturen vergleichen
+
+•
+
+bei Lese- und Hörtexten
+Herstellen von Bezügen zur
+eigenen Lebenswelt und
+Kultur
+
+6.2. Zeitgeschehen und
+Medien
+
+•
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der
+Sachverhalte in der eigenen Kultur vergleichen
+Untersuchen der Medienlandschaft
+
+•
+
+Presse und elektronische
+Medien
+Bedeutung, Wichtigkeit und
+Aktualität der französischen
+Sprache schweiz- und
+weltweit
+Suisse romande,
+Francophonie
+internationale Unternehmen in
+der Schweiz
+
+•
+
+4
+
+•
+
+•
+•
+6.3. Wirtschaft und
+Gesellschaft
+2
+
+z.B. Jugendsprache
+Gesprächspartner in der
+korrekten Form ansprechen
+formale Anredeformen und
+Grussformeln in Mails und
+Briefen, korrekte
+Dankesformeln
+
+•
+
+•
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+•
+•
+
+z.B. Gesundheitswesen,
+Dienstleistungsbetriebe
+Vergleich welsche und
+italienische Schweiz
+
+Seite 19
+
+Lehrplan Wirtschaftsmittelschule 2023
+6.6. Literatur und andere
+Künste
+
+•
+•
+
+8
+
+kürzere literarische Texte, Comics und Lieder lesen
+und beschreiben sowie persönliche Reaktionen
+darauf formulieren
+Beispiele aus bildender Kunst und Film nach
+Anleitung beschreiben sowie Beobachtungen und
+Eindrücke dazu formulieren
+
+•
+
+•
+•
+
+•
+•
+
+In einfacher Sprache
+geschriebene Erzählungen,
+Kurzgeschichten, Krimis,
+Drehbücher, Comics aus dem
+20./21. Jahrhundert
+Beschreibung und Erklärung
+von Figuren, Handlungen,
+Beziehungen, Themen
+narratologisches Vokabular
+(narrateur/narratrice, auteur,
+personnage, protagoniste,
+etc.)
+Zusammenfassungen
+themenbezogene Lieder
+
+Seite 20
+
+Lehrplan Wirtschaftsmittelschule 2023
+2.
+
+10
+
+1. Rezeption
+
+Die Lernenden können
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+•
+•
+
+5
+
+1.2. Leseverstehen
+
+•
+•
+
+5
+
+in überblickbaren Sachinformationen über alltagsoder berufsbezogene Themen die Hauptaussagen
+und Einzelinformationen erkennen
+Reden oder Gespräche vorwiegend aus dem
+eigenen Fachgebiet verstehen, wenn deutlich und
+in der Standardsprache gesprochen wird
+
+Niveau B1
+• Hör- und Sehtexte aus
+Schulbüchern, einfache
+Radio- und
+Fernsehnachrichten, Lieder,
+Gebrauchsanweisungen,
+Durchsagen, Wetterberichte,
+Telefonate, etc.
+• Repetition der Zahlen
+• Hörstrategien
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+ein zweisprachiges Wörterbuch (auch online) zu Hilfe
+nehmen
+
+Niveau B1
+• Schulbuchtexte zu
+verschiedenen Lebens- und
+Berufsbereichen
+• private Korrespondenz: Datum
+/ Ereignisse, Gefühle und
+Wünsche / Grussformeln
+• Statistiken: Zahlen, Brüche,
+Prozentsätze
+• vereinfachte literarische Texte
+• Bilder lesen: Bildbeschreibung
+
+Seite 21
+
+Lehrplan Wirtschaftsmittelschule 2023
+2.
+
+15
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+2.1. Mündliche Produktion
+
+•
+•
+•
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren
+und Nachfragen beantworten
+
+Niveau B1
+•
+Berichte über Erfahrungen
+und Ereignisse
+•
+kürzere Vorträge zu
+persönlichen
+Erfahrungsbereichen (z.B.
+Familienstammbaum)
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen,
+Grammatikstrukturen) so flexibel und korrekt
+einsetzen, dass sich die Lernenden ohne allzu
+störende Pausen der Situation und dem Gegenüber
+angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche
+Meinungen ausdrücken und Informationen
+austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und
+Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen
+zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist, oder sich beschweren)
+
+Niveau B1
+•
+Simulation von
+Telefongesprächen,
+Rollenspielen, Interviews,
+Vorstellungsgesprächen
+(auch im Hinblick auf ev.
+Praktika in der
+Welschschweiz)
+•
+einfache Ausdrücke der
+Meinungsäusserung
+
+6
+
+2.2. Mündliche Interaktion
+
+•
+
+•
+
+6
+
+•
+
+•
+•
+
+Deutsch / andere
+Fächer: Sinnvoller
+Aufbau und
+wirkungsvoller
+Hilfsmitteleinsatz bei
+Präsentationen
+•
+Geschichte:
+Sozial- und
+Alltagsgeschichte, Rolle der
+Ehe und moderne Formen
+des Zusammenlebens, von
+der Agrar- zur
+Dienstleistungsgesell-schaft
+•
+Geographie / Wirtschaft:
+Porträts von welschen
+Kantonen, ev. mit Exkursion
+verbunden,
+siehe auch 3.1. und 6.2.
+•
+
+•
+
+•
+
+Vorstellen von
+Lieblingsfilmszenen /
+diese im szenischen
+Spiel auf Französisch
+nachspielen
+Poetryslamprojekt
+
+Seite 22
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+3
+
+2.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+•
+
+wichtige Aussagen zu Themen von persönlichem
+oder aktuellem Interesse (z.B. den Wetterbericht
+oder technische Anweisungen) anderen Personen, je
+nach Situation, in der eigenen oder der Zielsprache
+mit einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+•
+•
+
+Übersetzungen,
+Zusammenfassungen und
+Vereinfachungen von
+Informationen
+
+Seite 23
+
+Lehrplan Wirtschaftsmittelschule 2023
+2.
+
+13
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+3.1. Schriftliche Produktion
+
+•
+•
+
+5
+
+•
+
+3.2. Schriftliche Interaktion
+
+•
+•
+
+die Regeln der Rechtschreibung, der Grammatik und
+der Textgestaltung so anwenden, dass die Texte
+verständlich sind
+zu vertrauten Themen einfache,
+zusammenhängende Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben
+und Handlungen zu begründen
+in Briefen und Mitteilungen einfache Informationen
+von unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+Niveau B1
+Zusammenfassungen,
+Erlebnisberichte, persönliche
+Korrespondenz; siehe auch
+1.2.
+
+•
+
+•
+•
+
+Lebensläufe und
+Bewerbungsschreiben im
+Hinblick auf Praktika oder
+Sommerjobs, formale
+Anpassung an aktuelle
+Anforderungen
+Nachfragen per Mail
+Briefwechsel
+
+•
+
+Telefonnotizen, etc.
+
+•
+
+Selbstevaluation in
+Schulbüchern
+Wichtigkeit des Erlernens von
+verschiedenen Sprachen
+Erkennung und Verbesserung
+von Fehlern
+
+•
+
+5
+
+3
+
+2.
+
+8
+
+2
+
+3.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): schriftlich aus der
+eigenen oder der
+Zielsprache
+
+•
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der
+gemeinsamen oder in der eigenen Sprache mit
+einfachen Formulierungen oder mithilfe eines
+Wörterbuches für andere Personen notieren
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können
+
+4.1. Selbstevaluation
+
+•
+•
+
+•
+
+Sprachenlernen mittels Checklisten (und allenfalls
+Einträgen im Dossier in ihrem Sprachenportfolio
+evaluieren)
+eventuell mit Hilfe eines Sprachenportfolios und mit
+Unterstützung der Lehrperson Ziele zu ihren
+sprachlichen Kompetenzen formulieren und
+Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+•
+•
+
+•
+
+siehe auch 2.1.
+
+• Informatik:
+Bewerbung auf Französisch
+verfassen
+
+Seite 24
+
+Lehrplan Wirtschaftsmittelschule 2023
+4.2. Rezeptionsstrategien
+
+2
+
+•
+
+•
+•
+4.3. Produktionsstrategien
+
+•
+•
+
+2
+
+eine Vielfalt von Verstehensstrategien einsetzen
+(z.B. beim Hören und Lesen Schlüsselwörter
+erkennen oder Wörter aus dem Kontext
+erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als
+Lernhilfen adäquat anwenden
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu
+erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+•
+•
+•
+•
+•
+
+4.4. Interaktionsstrategien
+
+•
+•
+•
+
+2
+
+2.
+
+5
+
+5
+
+•
+
+5. Soziokulturelle
+Merkmale
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventionen
+
+einfache Gespräche über vertraute oder persönlich
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+•
+•
+
+Synonymie, Antonymie,
+Definition von Wörtern,
+Paraphrasen
+Strategien zum Lernen von
+Vokabeln
+Erstellen von Mind-Maps für
+kleinere persönliche Texte
+oder mündliche Beiträge
+Gedichte
+Sprachspiele
+Rollenspiele zu Szenen aus
+den literarischen Textes
+Rollenspiele zu geschäftlichen
+Situationen 
+Telefongespräche, etc.
+
+Die Lernenden können
+•
+
+•
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und
+der eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+die wichtigsten Höflichkeitskonventionen anwenden
+(z.B. die formalen Anredeformen, korrekte Dankesund Grussformeln)
+
+Seite 25
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+2.
+
+17
+
+3
+
+6. Kultur und
+interkulturelle
+Verständigung
+
+Die Lernenden können
+
+6.1. Persönliches und
+berufliches Umfeld
+
+•
+
+Erfahrungen aus ihrem gewohnten Umfeld mit
+Berichten über ähnliche Ereignisse oder Situationen
+aus fremden Kulturen vergleichen
+
+6.2. Zeitgeschehen und
+Medien
+
+•
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der
+Sachverhalte in der eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+•
+
+4
+
+•
+•
+
+•
+•
+
+6.3. Wirtschaft und
+Gesellschaft
+2
+
+•
+
+•
+
+6.6. Literatur und andere
+Künste
+
+•
+•
+
+Presse und elektronische
+Medien
+Bedeutung, Wichtigkeit und
+Aktualität der französischen
+Sprache schweiz- und
+weltweit
+Suisse romande,
+Francophonie
+internationale Unternehmen in
+der Schweiz
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+•
+
+Aufbau eines Unternehmens
+behandeln (Organigramm)
+
+kürzere literarische Texte, Comics und Lieder lesen
+und beschreiben sowie persönliche Reaktionen
+darauf formulieren
+Beispiele aus bildender Kunst und Film nach
+Anleitung beschreiben sowie Beobachtungen und
+Eindrücke dazu formulieren
+
+•
+
+in einfacher Sprache
+geschriebene Erzählungen,
+Kurzgeschichten, Krimis,
+Drehbücher, Comics aus dem
+20./21. Jahrhundert / Niveau
+B1
+Beschreibung und Erklärung
+von Figuren, Handlungen,
+Beziehungen, Themen
+narratologisches Vokabular
+(narrateur/narratrice, auteur,
+personnage, protagoniste,
+etc.)
+Zusammenfassungen
+themenbezogene Lieder
+
+•
+
+8
+•
+
+•
+•
+
+•
+
+siehe 1. Semester, 2.1.
+
+Seite 26
+
+Lehrplan Wirtschaftsmittelschule 2023
+3.
+
+10
+
+1. Rezeption
+
+Die Lernenden können
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+•
+
+5
+
+•
+
+1.2. Leseverstehen
+5
+
+3.
+
+15
+
+•
+•
+
+Niveau B1
+• einfache Originaldokumente:
+Radio- und
+Fernsehnachrichten, Filme,
+Internetsendungen, Hörspiele
+• zusätzlich DELF-Hörtexte
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+ein zweisprachiges Wörterbuch (auch online) zu Hilfe
+nehmen
+
+Niveau B1
+• Schulbuchtexte, leichtere
+literarische Texte sowie
+Sachtexte
+• DELF-Textverständnis
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+2.1. Mündliche Produktion
+
+•
+•
+•
+
+5
+
+in überblickbaren Sachinformationen über alltagsoder berufsbezogene Themen die Hauptaussagen
+und Einzelinformationen erkennen
+Reden oder Gespräche vorwiegend aus dem
+eigenen Fachgebiet verstehen, wenn deutlich und
+in der Standardsprache gesprochen wird
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren
+und Nachfragen beantworten
+
+Niveau B1
+• Erklärung und Begründung
+von Vorlieben und
+Zukunftsplänen, Vergleichen
+• Mitteilen von Träumen,
+Hoffnungen und Zielen
+• Wiedergabe einer Handlung
+(Buch/Film) und Beschreibung
+von Reaktionen
+• Präsentationen zu
+verschiedenen Bereichen des
+Berufslebens und der
+Gesellschaft und Wirtschaft
+
+• Englisch:
+Probleme der Grossstadt
+anhand von Liedtexten
+
+•
+
+siehe auch 1.1.
+
+•
+
+Techniken der
+Visualisierung vertiefen
+siehe auch 1.1.
+Präsentation von
+französischen „objets
+cultes“ (von der Idee
+zum wirtschaftlichen
+Erfolgsprodukt)
+
+•
+•
+
+Seite 27
+
+Lehrplan Wirtschaftsmittelschule 2023
+2.2. Mündliche Interaktion
+
+•
+
+•
+
+5
+
+•
+
+•
+•
+
+5
+
+3.
+
+13
+
+2.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+Niveau B1
+• Konversationsübungen in
+verschiedenen Bereichen des
+beruflichen Alltags, der
+Gesellschaft, der Wirtschaft
+und Politik
+• Grundwortschatz der
+Argumentation
+• Aufbau und Stichhaltigkeit der
+Argumentation
+• Feedbackkultur (z.B.
+Schülerfeedbacks nach
+Präsentationen)
+
+wichtige Aussagen zu Themen von persönlichem
+oder aktuellem Interesse (z.B. den Wetterbericht
+oder technische Anweisungen) anderen Personen, je
+nach Situation, in der eigenen oder der Zielsprache
+mit einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+•
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+3.1. Schriftliche Produktion
+
+•
+•
+
+5
+
+•
+
+3.2. Schriftliche Interaktion
+5
+
+•
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen,
+Grammatikstrukturen) so flexibel und korrekt
+einsetzen, dass sich die Lernenden ohne allzu
+störende Pausen der Situation und dem Gegenüber
+angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche
+Meinungen ausdrücken und Informationen
+austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und
+Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen
+zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist, oder sich beschweren)
+
+•
+•
+
+•
+
+auf Interviews
+basierende Porträts von
+französischsprachigen
+Personen, die in der
+Schweiz leben (allenfalls
+im Zusammenhang mit
+Francophonie, siehe
+auch 6.2.)
+
+•
+
+siehe auch 2.1. und 2.2.
+
+Übersetzungen,
+Zusammenfassungen und
+Vereinfachungen von
+Informationen
+
+die Regeln der Rechtschreibung, der Grammatik und
+der Textgestaltung so anwenden, dass die Texte
+verständlich sind
+zu vertrauten Themen einfache,
+zusammenhängende Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben
+und Handlungen zu begründen
+
+Niveau B1
+• beschreibende Texte zu
+verschiedenen Themen der
+Gesellschaft und Umwelt,
+etc., siehe auch 4.3.
+• Optimierung von
+Internetrecherchen
+
+in Briefen und Mitteilungen einfache Informationen
+von unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+•
+•
+•
+•
+
+Nachfragen per Mail
+Briefwechsel
+SMS-Sprache
+Teilnahme in Internetforen
+
+Seite 28
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+3
+
+3.
+
+8
+
+3.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): schriftlich aus der
+eigenen oder der
+Zielsprache
+
+•
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können
+
+4.1. Selbstevaluation
+
+•
+•
+
+2
+•
+
+4.2. Rezeptionsstrategien
+
+2
+
+•
+
+•
+•
+4.3. Produktionsstrategien
+
+•
+•
+
+2
+
+4.4. Interaktionsstrategien
+2
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der
+gemeinsamen oder in der eigenen Sprache mit
+einfachen Formulierungen oder mithilfe eines
+Wörterbuches für andere Personen notieren
+
+•
+•
+•
+•
+
+Sprachenlernen mittels Checklisten (und allenfalls
+Einträgen im Dossier in ihrem Sprachenportfolio
+evaluieren)
+eventuell mit Hilfe eines Sprachenportfolios und mit
+Unterstützung der Lehrperson Ziele zu ihren
+sprachlichen Kompetenzen formulieren und
+Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+•
+•
+
+Telefonnotizen, etc.
+eigene Zusammenfassungen
+
+•
+
+Selbstevaluation in
+Schulbüchern
+Wichtigkeit des Erlernens von
+verschiedenen Sprachen
+Erkennung und Verbesserung
+von Fehlern
+Parallelen zwischen
+Französisch und Englisch
+(Italienisch...) erkennen und
+im eigenen Lernprozess
+gewinnbringend einsetzen
+
+•
+•
+•
+
+eine Vielfalt von Verstehensstrategien einsetzen
+(z.B. beim Hören und Lesen Schlüsselwörter
+erkennen oder Wörter aus dem Kontext
+erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als
+Lernhilfen adäquat anwenden
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu
+erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+•
+
+einfache Gespräche über vertraute oder persönlich
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+•
+
+•
+•
+•
+
+•
+
+Synonymie, Antonymie,
+Definition von Wörtern,
+Paraphrasen
+Erstellen von Mind-Maps für
+kleinere persönliche Texte
+oder mündliche Beiträge
+Gedichte
+Sprachspiele
+Rollenspiele zu Szenen aus
+den literarischen Textes
+Rollenspiele zu geschäftlichen
+Situationen 
+Telefongespräche, etc.
+
+Seite 29
+
+Lehrplan Wirtschaftsmittelschule 2023
+3.
+
+3
+
+3
+
+3.
+
+11
+
+5. Soziokulturelle
+Merkmale
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventionen
+
+Die Lernenden können
+•
+
+•
+
+6. Kultur und
+interkulturelle
+Verständigung
+6.2. Zeitgeschehen und
+Medien
+
+Die Lernenden können
+•
+
+•
+
+1
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und
+der eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+die wichtigsten Höflichkeitskonventionen anwenden
+(z.B. die formalen Anredeformen, korrekte Dankesund Grussformeln)
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der
+Sachverhalte in der eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+•
+•
+
+•
+•
+•
+
+6.3. Wirtschaft und
+Gesellschaft
+1
+
+•
+
+•
+
+1
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+•
+
+Aufbau eines Unternehmens
+behandeln (Organigramm)
+
+•
+
+Organisation des
+Rechtsstaats Frankreich und
+seine Parteien
+
+6.4. Staat und Recht
+
+•
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit ähnlichen
+Erscheinungen in Ländern der Zielsprache
+vergleichen
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+•
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von
+Wissenschaft, Umwelt und Kultur erkennen
+
+2
+
+Presse und elektronische
+Medien
+Bedeutung, Wichtigkeit und
+Aktualität der französischen
+Sprache schweiz- und
+weltweit
+Suisse romande,
+Francophonie
+internationale Unternehmen in
+der Schweiz
+Aufbau eines Zeitungsartikels
+
+•
+
+Diskussion von aktuellen
+politischen Themen in
+Frankreich
+
+Seite 30
+
+Lehrplan Wirtschaftsmittelschule 2023
+6.6. Literatur und andere
+Künste
+
+•
+•
+•
+
+5
+
+literarische Texte lesen und beschreiben sowie
+persönliche Reaktionen darauf formulieren
+Beispiele aus bildender Kunst und Film nach
+Anleitung beschreiben sowie Beobachtungen und
+Eindrücke dazu formulieren
+Werke im gesellschaftlichen und geschichtlichen
+Umfeld einordnen
+
+•
+
+•
+
+•
+
+•
+•
+1
+
+6.7. Dokumentation
+interkultureller Erfahrungen
+
+•
+
+Erzählungen,
+Kurzgeschichten, Krimis,
+Drehbücher, kürzere und
+einfachere Romane,
+Theaterstücke / Niveau B1
+Beschreibung und Erklärung
+von Figuren, Handlungen,
+Beziehungen, Themen,
+Struktur
+narratologisches Vokabular
+(narrateur/narratrice, auteur,
+personnage, protagoniste,
+etc.)
+gesellschaftliche Aspekte
+Buch-/Filmkritik
+
+z.B. mithilfe des Europäischen Sprachenportfolios
+(ESP) interkulturelle Erfahrungen persönlicher oder
+beruflicher Natur dokumentieren
+
+Seite 31
+
+Lehrplan Wirtschaftsmittelschule 2023
+4.
+
+7
+
+1. Rezeption
+
+Die Lernenden können
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+•
+
+4
+
+•
+
+1.2. Leseverstehen
+3
+
+4.
+
+11
+
+•
+•
+
+Niveau B1/B2
+• einfache Originaldokumente:
+Radio- und
+Fernsehnachrichten, Filme,
+Internetsendungen, Hörspiele
+• zusätzlich DELF-Hörtexte
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+ein zweisprachiges Wörterbuch (auch online) zu Hilfe
+nehmen
+
+Niveau B1/B2
+• leichtere literarische
+Originaltexte sowie Sachtexte
+• DELF-Textverständnis
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+2.1. Mündliche Produktion
+
+•
+•
+•
+
+4
+
+in überblickbaren Sachinformationen über alltagsoder berufsbezogene Themen die Hauptaussagen
+und Einzelinformationen erkennen
+Reden oder Gespräche vorwiegend aus dem
+eigenen Fachgebiet verstehen, wenn deutlich und
+in der Standardsprache gesprochen wird
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren
+und Nachfragen beantworten
+
+Niveau B1/B2
+• Erklärung und Begründung
+von Vorlieben und
+Zukunftsplänen, Vergleichen
+• Mitteilen von Träumen,
+Hoffnungen und Zielen
+• Wiedergabe einer Handlung
+(Buch/Film) und Beschreibung
+von Reaktionen
+• Präsentationen zu
+verschiedenen Bereichen der
+Gesellschaft, Wirtschaft und
+Politik
+
+•
+•
+•
+
+Techniken der
+Visualisierung vertiefen
+Wirtschaft: Länder der
+Francophonie; siehe
+auch 3.1.
+Vorstellen der
+Praktikumsfirma mit
+Erfahrungsbericht
+
+Seite 32
+
+Lehrplan Wirtschaftsmittelschule 2023
+2.2. Mündliche Interaktion
+
+•
+
+•
+
+4
+
+•
+
+•
+•
+
+3
+
+4.
+
+10
+
+2.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+Niveau B1/B2
+• Konversationsübungen in
+verschiedenen Bereichen des
+beruflichen Alltags, der
+Gesellschaft, der Wirtschaft
+und Politik
+• Grundwortschatz der
+Argumentation
+• Aufbau und Stichhaltigkeit der
+Argumentation
+• Feedbackkultur (z.B.
+Schülerfeedbacks nach
+Präsentationen)
+
+wichtige Aussagen zu Themen von persönlichem
+oder aktuellem Interesse (z.B. den Wetterbericht
+oder technische Anweisungen) anderen Personen, je
+nach Situation, in der eigenen oder der Zielsprache
+mit einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+•
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+3.1. Schriftliche Produktion
+
+•
+•
+
+4
+
+•
+
+3.2. Schriftliche Interaktion
+4
+
+•
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen,
+Grammatikstrukturen) so flexibel und korrekt
+einsetzen, dass sich die Lernenden ohne allzu
+störende Pausen der Situation und dem Gegenüber
+angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche
+Meinungen ausdrücken und Informationen
+austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und
+Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen
+zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist oder sich beschweren)
+
+•
+•
+
+•
+
+siehe 3. Semester, 2.2.
+
+•
+
+siehe auch 2.1. und 6.6.
+
+Übersetzungen,
+Zusammenfassungen und
+Vereinfachungen von
+Informationen
+
+die Regeln der Rechtschreibung, der Grammatik und
+der Textgestaltung so anwenden, dass die Texte
+verständlich sind
+zu vertrauten Themen einfache,
+zusammenhängende Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben
+und Handlungen zu begründen
+
+Niveau B1/B2
+• beschreibende Texte zu
+verschiedenen Themen der
+Politik, Gesellschaft, Umwelt,
+Wirtschaft etc., siehe auch
+4.3.
+• Film- und Literaturkritiken
+• Optimierung von
+Internetrecherchen
+
+in Briefen und Mitteilungen einfache Informationen
+von unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+•
+•
+•
+•
+
+Nachfragen per Mail
+Briefwechsel
+SMS-Sprache
+Teilnahme in Internetforen
+
+Seite 33
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+2
+
+4.
+
+4
+
+3.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): schriftlich aus der
+eigenen oder der
+Zielsprache
+
+•
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können
+
+4.1. Selbstevaluation
+
+•
+•
+
+1
+
+•
+4.2. Rezeptionsstrategien
+
+1
+
+•
+
+•
+•
+4.3. Produktionsstrategien
+
+•
+
+1
+
+4.4. Interaktionsstrategien
+1
+
+•
+
+•
+•
+•
+•
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der
+gemeinsamen oder in der eigenen Sprache mit
+einfachen Formulierungen oder mithilfe eines
+Wörterbuches für andere Personen notieren
+
+Sprachenlernen mittels Checklisten (und allenfalls
+Einträgen im Dossier in ihrem Sprachenportfolio
+evaluieren)
+eventuell mit Hilfe eines Sprachenportfolios und mit
+Unterstützung der Lehrperson Ziele zu ihren
+sprachlichen Kompetenzen formulieren und
+Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+•
+•
+
+Telefonnotizen, etc.
+eigene Zusammenfassungen
+
+•
+
+Selbstevaluation in
+Schulbüchern
+Wichtigkeit des Erlernens von
+verschiedenen Sprachen
+Erkennung und Verbesserung
+von Fehlern
+
+•
+•
+
+eine Vielfalt von Verstehensstrategien einsetzen
+(z.B. beim Hören und Lesen Schlüsselwörter
+erkennen oder Wörter aus dem Kontext
+erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als
+Lernhilfen adäquat anwenden
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu
+erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+•
+
+einfache Gespräche über vertraute oder persönlich
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+•
+
+•
+•
+•
+
+•
+
+Synonymie, Antonymie,
+Definition von Wörtern,
+Paraphrasen
+Erstellen von Mind-Maps für
+kleinere persönliche Texte
+oder mündliche Beiträge
+Gedichte
+Sprachspiele
+Rollenspiele zu Szenen aus
+den literarischen Textes
+Rollenspiele zu geschäftlichen
+Situationen 
+Telefongespräche, etc.
+
+Seite 34
+
+Lehrplan Wirtschaftsmittelschule 2023
+4.
+
+2
+
+2
+
+4.
+
+11
+
+5. Soziokulturelle
+Merkmale
+
+Die Lernenden können
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventionen
+
+•
+
+•
+
+6. Kultur und
+interkulturelle
+Verständigung
+6.2. Zeitgeschehen und
+Medien
+
+1
+
+Die Lernenden können
+•
+
+•
+
+6.3. Wirtschaft und
+Gesellschaft
+1
+
+•
+
+•
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der
+Sachverhalte in der eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+•
+•
+•
+•
+
+Presse und elektronische
+Medien
+internationale Unternehmen in
+der Schweiz
+Aufbau eines Zeitungsartikels
+eigene Meinung zum aktuellen
+Zeitgeschehen ausdrücken
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+6.4. Staat und Recht
+
+•
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit ähnlichen
+Erscheinungen in Ländern der Zielsprache
+vergleichen
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+•
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von
+Wissenschaft, Umwelt und Kultur erkennen
+
+1
+
+2
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und
+der eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+die wichtigsten Höflichkeitskonventionen anwenden
+(z.B. die formalen Anredeformen, korrekte Dankesund Grussformeln)
+
+•
+
+Organisation des
+Rechtsstaats Frankreich und
+seine Parteien
+
+•
+
+Aktuelle politische
+Themen in Frankreich
+diskutieren
+
+Seite 35
+
+Lehrplan Wirtschaftsmittelschule 2023
+6.6. Literatur und andere
+Künste
+
+•
+•
+•
+
+literarische Texte lesen und beschreiben sowie
+persönliche Reaktionen darauf formulieren
+Beispiele aus bildender Kunst und Film nach
+Anleitung beschreiben sowie Beobachtungen und
+Eindrücke dazu formulieren
+Werke im gesellschaftlichen und geschichtlichen
+Umfeld einordnen
+
+5
+
+•
+
+•
+
+•
+
+•
+•
+•
+
+1
+
+6.7. Dokumentation
+interkultureller Erfahrungen
+
+•
+
+Erzählungen,
+Kurzgeschichten, Krimis,
+Drehbücher, kürzere und
+einfachere Romane,
+Theaterstücke / Niveau B1/B2
+Beschreibung und Erklärung
+von Figuren, Handlungen,
+Beziehungen, Themen,
+Struktur
+narratologisches Vokabular
+(narrateur/narratrice, auteur,
+personnage, protagoniste,
+etc.)
+gesellschaftliche Aspekte
+Buch-/Filmkritik
+Literaturverfilmungen
+
+•
+
+Nach Lektüre von
+Kurzgeschichten eigene
+kurze Geschichten
+verfassen / gelesene
+oder selbst verfasste
+Kurzgeschichten in
+einem One Minute Film
+darstellen; ev. Teilnahme
+am One Minute Festival
+in Aarau (Mai)
+
+•
+
+Filme im Zeitraffer als
+One Minute Film
+darstellen
+
+z.B. mithilfe des Europäischen Sprachenportfolios
+(ESP) interkulturelle Erfahrungen persönlicher oder
+beruflicher Natur dokumentieren
+
+Seite 36
+
+Lehrplan Wirtschaftsmittelschule 2023
+5.
+
+10
+
+1. Rezeption
+
+Die Lernenden können
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+•
+•
+
+5
+
+1.2. Leseverstehen
+
+•
+•
+
+5
+
+5.
+
+13
+
+•
+
+2. Mündliche Produktion
+und Interaktion
+2.1. Mündliche Produktion
+
+in überblickbaren Sachinformationen über alltagsoder berufsbezogene Themen die Hauptaussagen
+und Einzelinformationen erkennen
+längere Redebeiträge und Vorträge verstehen und
+auch komplexerer Argumentation folgen, wenn das
+Thema einigermassen vertraut ist
+
+Niveau B2
+• Nachrichtensendungen,
+aktuelle Reportagen,
+Diskussionen, Spielfilme mit
+klarer Diktion in
+Standardsprache.
+• DELF-Hörtexte
+
+Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+ein einsprachiges Wörterbuch zu Hilfe nehmen
+Artikel und Berichte über Probleme der Gegenwart
+lesen und verstehen, in denen die Schreibenden
+eine bestimmte Haltung oder einen bestimmten
+Standpunkt vertreten
+
+Niveau B2
+• auch anspruchsvollere
+Originaltexte (Literatur- und
+Sachtexte)
+• DELF-Textverständnis
+
+Die Lernenden können
+•
+•
+•
+
+5
+•
+
+eine korrekte Aussprache pflegen
+mit einem erweiterten Wortschatz spontan und recht
+fliessend zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend und detailliert
+präsentieren, dabei recht frei sprechen (Stichworte)
+und den Kontakt mit dem Publikum herstellen,
+Nachfragen beantworten
+Standpunkte zu aktuellen Fragen erläutern, Vor- und
+Nachteil verschiedener Möglichkeiten angeben
+
+Niveau B2
+•
+Präsentationen, auch von
+Lektüren
+•
+Erwerb der wichtigsten
+Verknüpfungsmittel zur
+logischen Präsentation von
+Inhalten
+•
+Vorbereitung mündlicher
+Produktionen analog DELFPrüfung : Freier Bericht über
+längere Zeit anhand von
+Mind-Maps
+
+•
+•
+
+siehe auch 6.6.
+Geographie /
+Geschichte / Wirtschaft:
+Globalisierung: Vom
+Rohstoff zum
+Endprodukt
+
+Seite 37
+
+Lehrplan Wirtschaftsmittelschule 2023
+2.2. Mündliche Interaktion
+
+•
+
+•
+
+•
+
+5
+
+•
+•
+
+3
+
+5.
+
+11
+
+2.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+•
+
+Niveau B2
+• Konversationsübungen in
+verschiedenen Bereichen der
+Gesellschaft, der Wirtschaft
+und Politik, z.B.
+Gruppendiskussionen / TVDebatten
+• Grundwortschatz der
+Argumentation
+• Aufbau und Stichhaltigkeit der
+Argumentation
+• Feedbackkultur (z.B.
+Schülerfeedbacks nach
+Präsentationen)
+
+wichtige Aussagen zu Themen von persönlichem
+oder aktuellem Interesse (z.B. den Wetterbericht
+oder technische Anweisungen) anderen Personen, je
+nach Situation, in der eigenen oder der Zielsprache
+mit einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+•
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+3.1. Schriftliche Produktion
+
+•
+•
+
+4
+
+ein breites Spektrum sprachlicher Mittel (Wortschatz,
+Redewendungen, Grammatikstrukturen) flexibel und
+korrekt einsetzen, um sich der Situation und dem
+Gegenüber angepasst auszudrücken
+an Gesprächen und beruflichen Besprechungen über
+verschiedene Themen teilnehmen, persönliche
+Meinungen ausdrücken und Informationen
+austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und
+Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen
+zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist, oder sich beschweren)
+
+•
+
+die Regeln der Rechtschreibung, der Grammatik und
+der Textgestaltung so anwenden, dass die Texte
+verständlich sind
+In einem Text Argumente für und/oder gegen einen
+Standpunkt darlegen
+Verschiedene Textformen beherrschen
+
+Übersetzungen,
+Zusammenfassungen und
+Vereinfachungen von
+Informationen
+
+Niveau B2
+• Vertiefung des Wortschatzes
+zur Argumentation
+• Kennenlernen der wichtigsten
+Verknüpfungsmittel
+• Vorbereitung schriftlicher
+Produktionen analog DELFPrüfung, z.B. Leserbriefe oder
+offizielle Briefe, in denen
+Anliegen vertreten werden,
+kurze Artikel
+
+Seite 38
+
+Lehrplan Wirtschaftsmittelschule 2023
+3.2. Schriftliche Interaktion
+
+•
+•
+
+Briefe und Mitteilungen der Geschäftskorrespondenz
+adäquat auf Kundenanliegen eingehen
+
+•
+
+4
+•
+
+3
+
+5.
+
+4
+
+3.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): schriftlich aus der
+eigenen oder der
+Zielsprache
+
+•
+
+Die Lernenden können
+
+4.1. Selbstevaluation
+
+•
+
+1
+
+•
+4.2. Rezeptionsstrategien
+
+1
+
+•
+
+•
+•
+4.3. Produktionsstrategien
+
+1
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der
+gemeinsamen oder in der eigenen Sprache mit
+einfachen Formulierungen oder mithilfe eines
+Wörterbuches für andere Personen notieren
+
+4. Sprachreflexion und
+Strategien
+
+•
+
+•
+•
+
+Allgemeiner Brief,
+Reservationen, Anfragen,
+Offerten, Bestellungen,
+Reklamationen nach gängigen
+Normen
+Verwendung von
+Textbausteinen und
+Geschäftssprache
+
+Sprachenlernen mittels Checklisten (und allenfalls
+Einträgen im Dossier in ihrem Sprachenportfolio
+evaluieren)
+eventuell mit Hilfe eines Sprachenportfolios und mit
+Unterstützung der Lehrperson Ziele zu ihren
+sprachlichen Kompetenzen formulieren und
+Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+•
+•
+•
+
+Selbstevaluation in
+Schulbüchern
+Wichtigkeit des Erlernens von
+verschiedenen Sprachen
+Erkennung und Verbesserung
+von Fehlern
+
+eine Vielfalt von Verstehensstrategien einsetzen
+(z.B. beim Hören und Lesen Schlüsselwörter
+erkennen oder Wörter aus dem Kontext
+erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als
+Lernhilfen adäquat anwenden
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu
+erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+•
+•
+•
+•
+
+Synonymie, Antonymie,
+Definition von Wörtern,
+Paraphrasen
+Erstellung von Mind-Maps für
+kleinere persönliche Texte
+oder mündliche Beiträge
+Gedichte
+Sprachspiele
+
+Seite 39
+
+Lehrplan Wirtschaftsmittelschule 2023
+4.4. Interaktionsstrategien
+
+•
+•
+•
+
+1
+
+5.
+
+2
+
+2
+
+5.
+
+14
+
+1
+
+5. Soziokulturelle
+Merkmale
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventionen
+
+6. Kultur und
+interkulturelle
+Verständigung
+
+einfache Gespräche über vertraute oder persönlich
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+•
+
+Die Lernenden können
+•
+
+Erfahrungen aus ihrem gewohnten Umfeld mit
+Berichten über ähnliche Ereignisse oder Situationen
+aus fremden Kulturen vergleichen
+
+6.2. Zeitgeschehen und
+Medien
+
+•
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der
+Sachverhalte in der eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+•
+
+2
+
+•
+
+•
+
+6.4. Staat und Recht
+
+•
+
+Rollenspiele zu Szenen aus
+den literarischen Textes
+Rollenspiele zu geschäftlichen
+Situationen 
+Telefongespräche, etc.
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und
+der eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+die wichtigsten Höflichkeitskonventionen anwenden
+(z.B. die formalen Anredeformen, korrekte Dankesund Grussformeln)
+
+6.1. Persönliches und
+berufliches Umfeld
+
+6.3. Wirtschaft und
+Gesellschaft
+
+•
+
+Die Lernenden können
+
+•
+
+1
+
+1
+
+•
+
+•
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+•
+•
+•
+•
+
+Presse und elektronische
+Medien
+internationale Unternehmen in
+der Schweiz
+Aufbau eines Zeitungsartikels
+Ausdruck der eigenen
+Meinung zum aktuellen
+Zeitgeschehen
+
+•
+
+Migration mit Thementag
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit ähnlichen
+Erscheinungen in Ländern der Zielsprache
+vergleichen
+
+Seite 40
+
+Lehrplan Wirtschaftsmittelschule 2023
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+•
+
+2
+
+•
+
+•
+
+6.6. Literatur und andere
+Künste
+
+•
+
+•
+6
+•
+•
+
+1
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von
+Wissenschaft, Umwelt und Kultur erkennen
+
+6.7. Dokumentation
+interkultureller Erfahrungen
+
+•
+
+literarische Texte (Kurzgeschichten, Gedichte,
+Theaterstücke, Textausschnitte aus längeren
+Werken) von unterschiedlicher Komplexität,
+vorzugsweise aus der zeitgenössischen Literatur,
+verstehen, einordnen und diskutieren
+bis zum Ende des 6. Semesters 3 ganze literarische
+Werke inhaltlich beschreiben und in ihrem
+gesellschaftlichen, geschichtlichen und kulturellen
+Umfeld situieren
+repräsentative Werke aus bildender Kunst, Film und
+anderen Künsten beschreiben, einordnen und
+diskutieren
+eigene Beobachtungen zu kulturellen Werken und
+Phänomenen vorlegen und Interpretationsansätze
+entwickeln
+
+•
+
+•
+
+•
+
+•
+•
+•
+
+Erzählungen,
+Kurzgeschichten, Krimis,
+Drehbücher, Romane,
+Theaterstücke / Niveau B2
+Beschreibung und Erklärung
+von Figuren, Handlungen,
+Beziehungen, Themen,
+Struktur
+narratologisches Vokabular
+(narrateur/narratrice, auteur,
+personnage, protagoniste,
+etc.)
+gesellschaftliche Aspekte
+Buch-/Filmkritik
+Literaturverfilmungen
+
+Vergleich der West- und
+Deutschschweizer
+Berichterstattung zu
+einem aktuellen Anlass
+Werbung in den Medien
+und Produktion von
+Werbefilmen
+
+• Salon littéraire
+(kritische Gruppendiskussion
+über ein literarisches Werk
+mit Publikum)
+
+•
+
+Exkursion mit Vor- und
+Nachbehandlung
+(Theater, Film,
+Ausstellungen)
+
+•
+
+Geschichte: z.B. Shoa in
+Literatur und Geschichte
+
+z.B. mithilfe des Europäischen Sprachenportfolios
+(ESP) interkulturelle Erfahrungen persönlicher oder
+beruflicher Natur dokumentieren
+
+Seite 41
+
+Lehrplan Wirtschaftsmittelschule 2023
+6.
+
+8
+
+1. Rezeption
+
+Die Lernenden können
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+•
+•
+
+4
+
+1.2. Leseverstehen
+
+•
+•
+
+4
+
+6.
+
+10
+
+•
+
+2. Mündliche Produktion
+und Interaktion
+2.1. Mündliche Produktion
+
+in überblickbaren Sachinformationen über alltagsoder berufsbezogene Themen die Hauptaussagen
+und Einzelinformationen erkennen
+längere Redebeiträge und Vorträge verstehen und
+auch komplexerer Argumentation folgen, wenn das
+Thema einigermassen vertraut ist
+
+Niveau B2
+• Nachrichtensendungen,
+aktuelle Reportagen,
+Diskussionen, Spielfilme mit
+klarer Diktion in
+Standardsprache.
+• DELF-Hörtexte
+
+Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+ein einsprachiges Wörterbuch zu Hilfe nehmen
+Artikel und Berichte über Probleme der Gegenwart
+lesen und verstehen, in denen die Schreibenden
+eine bestimmte Haltung oder einen bestimmten
+Standpunkt vertreten
+
+Niveau B2
+• auch anspruchsvollere
+Originaltexte (Literatur- und
+Sachtexte)
+• DELF-Textverständnis
+
+Die Lernenden können
+•
+•
+•
+
+5
+•
+
+eine korrekte Aussprache pflegen
+mit einem erweiterten Wortschatz spontan und recht
+fliessend zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend und detailliert
+präsentieren, dabei recht frei sprechen (Stichworte)
+und den Kontakt mit dem Publikum herstellen,
+Nachfragen beantworten
+Standpunkte zu aktuellen Fragen erläutern, Vor- und
+Nachteil verschiedener Möglichkeiten angeben
+
+Niveau B2
+•
+Präsentationen, auch von
+Lektüren
+•
+Erwerb der wichtigsten
+Verknüpfungsmittel zur
+logischen Präsentation von
+Inhalten
+•
+Vorbereitung mündlicher
+Produktionen analog DELFPrüfung: Freier Bericht über
+längere Zeit anhand von
+Mind-Maps
+
+•
+
+siehe auch 6.6.
+
+Seite 42
+
+Lehrplan Wirtschaftsmittelschule 2023
+2.2. Mündliche Interaktion
+
+•
+
+•
+
+•
+
+5
+
+•
+•
+
+6.
+
+6
+
+ein breites Spektrum sprachlicher Mittel (Wortschatz,
+Redewendungen, Grammatikstrukturen) flexibel und
+korrekt einsetzen, um sich der Situation und dem
+Gegenüber angepasst auszudrücken
+an Gesprächen und beruflichen Besprechungen über
+verschiedene Themen teilnehmen, persönliche
+Meinungen ausdrücken und Informationen
+austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und
+Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen
+zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist oder sich beschweren)
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+3.1. Schriftliche Produktion
+
+•
+
+•
+
+die Regeln der Rechtschreibung, der Grammatik und
+der Textgestaltung so anwenden, dass die Texte
+verständlich sind
+In einem Text Argumente für und/oder gegen einen
+Standpunkt darlegen
+Verschiedene Textformen beherrschen
+
+Niveau B2
+• Vertiefung des Wortschatzes
+zur Argumentation
+• Kennenlernen der wichtigsten
+Verknüpfungsmittel
+• Vorbereitung schriftlicher
+Produktionen analog DELFPrüfung, z.B. Leserbriefe oder
+offizielle Briefe, in denen
+Anliegen vertreten werden,
+kurze Artikel
+
+•
+•
+
+Briefe und Mitteilungen der Geschäftskorrespondenz
+adäquat auf Kundenanliegen eingehen
+
+•
+
+•
+3
+
+3.2. Schriftliche Interaktion
+
+Niveau B2
+• Konversationsübungen in
+verschiedenen Bereichen der
+Gesellschaft, der Wirtschaft
+und Politik, z.B.
+Gruppendiskussionen / TVDebatten
+• Grundwortschatz der
+Argumentation
+• Aufbau und Stichhaltigkeit der
+Argumentation
+• Feedbackkultur (z.B.
+Schülerfeedbacks nach
+Präsentationen)
+
+3
+•
+
+6.
+
+9
+
+6. Kultur und
+interkulturelle
+Verständigung
+
+Allgemeiner Brief,
+Reservationen, Anfragen,
+Offerten, Bestellungen,
+Reklamationen nach gängigen
+Normen
+Verwendung von
+Textbausteinen und
+Geschäftssprache
+
+Die Lernenden können
+
+Seite 43
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+1
+
+6.1. Persönliches und
+berufliches Umfeld
+
+•
+
+Erfahrungen aus ihrem gewohnten Umfeld mit
+Berichten über ähnliche Ereignisse oder Situationen
+aus fremden Kulturen vergleichen
+
+6.2. Zeitgeschehen und
+Medien
+
+•
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der
+Sachverhalte in der eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+2
+
+•
+
+6.3. Wirtschaft und
+Gesellschaft
+2
+
+•
+
+•
+
+1
+
+•
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit ähnlichen
+Erscheinungen in Ländern der Zielsprache
+vergleichen
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+•
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von
+Wissenschaft, Umwelt und Kultur erkennen
+
+6.6. Literatur und andere
+Künste
+
+•
+
+literarische Originaltexte (Kurzgeschichten, Gedichte,
+Theaterstücke, Textausschnitte aus längeren
+Werken) sowie Comics und Lieder von
+unterschiedlicher Komplexität, vorzugsweise aus der
+zeitgenössischen Literatur, verstehen, einordnen und
+diskutieren
+bis zum Ende des 6. Semesters 3 ganze literarische
+Werke inhaltlich beschreiben und in ihrem
+gesellschaftlichen, geschichtlichen und kulturellen
+Umfeld situieren
+repräsentative Werke aus bildender Kunst, Film und
+anderen Künsten beschreiben, einordnen und
+diskutieren
+eigene Beobachtungen zu kulturellen Werken und
+Phänomenen vorlegen und Interpretationsansätze
+entwickeln
+
+•
+2
+•
+•
+
+•
+•
+•
+
+Presse und elektronische
+Medien
+internationale Unternehmen in
+der Schweiz
+Aufbau eines Zeitungsartikels
+Ausdruck der eigenen
+Meinung zum aktuellen
+Zeitgeschehen
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unter-schiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+6.4. Staat und Recht
+1
+
+•
+
+•
+
+•
+
+•
+
+•
+•
+•
+
+Erzählungen,
+Kurzgeschichten, Krimis,
+Drehbücher, Romane,
+Theaterstücke / Niveau B2
+Beschreibung und Erklärung
+von Figuren, Handlungen,
+Beziehungen, Themen,
+Struktur
+narratologisches Vokabular
+(narrateur/narratrice, auteur,
+personnage, protagoniste,
+etc.)
+gesellschaftliche Aspekte
+Buch-/Filmkritik
+Literaturverfilmungen
+
+•
+•
+
+Tandem- oder
+Gruppenlektüre
+siehe auch 4. und 5.
+Semester 6.6.
+
+Seite 44
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Fach Englisch
+1. Allgemeines
+Grundlagen
+
+- Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+- Rahmenlehrplan für die Berufsmaturität 2012
+1. Sem.
+
+Lektionenverteilung
+
+Schlussprüfung
+
+4
+
+2. Sem.
+4
+
+3. Sem.
+3
+
+4. Sem.
+3
+
+ENTWEDER Cambridge First (oder
+Advanced oder Proficiency) Certificate in
+English (extern) ODER
+Interne Schlussprüfung auf Niveau B2,
+Einbezug in Abschlusszertifikate
+die alle vier Sprachkompetenzen
+(Hörverstehen, Leseverstehen,
+Sprechen, Schreiben) umfasst
+(vgl. Änderungen Artikel 23 BMV gültig
+ab 1. August 2016)
+
+5. Sem.
+
+6. Sem.
+
+KSBA: 3
+AKSA: 4 (3 ab SJ
+18/19)
+
+KSBA: 3
+AKSA: 2 (3 ab SJ
+18/19)
+
+BM
+
+2. Allgemeine Bildungsziele
+Fremdsprachen sind in der mehrsprachigen Schweiz und in einer globalisierten Welt eine unerlässliche Voraussetzung für die Pflege zwischenmenschlicher
+Beziehungen und für eine erfolgreiche berufliche Tätigkeit im In- und Ausland. Sie sichern die Studierfähigkeit, motivieren zum selbstverantwortlichen und
+lebenslangen Lernen und bilden die Persönlichkeit, indem andere Kulturen erschlossen sowie Gemeinsamkeiten und Unterschiede zur eigenen kulturellen
+Herkunft entdeckt werden.
+Die Lerngebiete und fachlichen Kompetenzen werden hauptsächlich durch interaktives Sprachhandeln vermittelt und gefestigt. Die Lernenden erweitern das
+sprachliche Repertoire und entwickeln Kommunikationsstrategien in unterschiedlichen Lernsituationen sowie in Verbindung mit anderen Fächern. Der
+Kompetenzaufbau wird auf Schulebene weiter unterstützt durch Immersionsprojekte und Aufenthalte in anderen Sprachgebieten.
+Im Fremdsprachenunterricht gilt der Grundsatz der integrierten Kompetenzen. Die Unterrichtseinheiten zeichnen sich dadurch aus, dass sich die Lerngebiete
+gegenseitig durchdringen und dass mehrere Kompetenzen ineinander greifen (z.B. ein Thema wird im Unterrichtsgespräch oder mittels eines Hörbeispiels
+eingeführt, anschliessend wird dazu ein Text gelesen und sein kultureller Hintergrund erschlossen; zum Abschluss beantworten die Lernenden schriftlich
+vorgegebene Verständnisfragen). Im gesamten Kompetenzerwerb wie auch in der Auseinandersetzung mit kulturellen Themen werden sprachliche
+Lernstrategien eingeübt.
+Eines der Lerngebiete ist der interkulturellen Verständigung und der Kultur gewidmet, wobei neben Literatur und anderen Künsten auch Wissenschaft, Technik,
+Wirtschaft und Politik in ihren kulturell bedeutsamen Aspekten betrachtet werden.
+Als Bezugsrahmen für den Unterricht im Bereich der vier Grundfertigkeiten (Hörverstehen, Lesen, Sprechen, Schreiben) dient der Gemeinsame Europäische
+Referenzrahmen für Sprachen (GER). Am Ende des Berufsmaturitätsunterrichts verfügen die Lernenden über Mindestkompetenzen im Bereich des Niveaus B2,
+was durch erfolgreiches Bestehen des Cambridge First Certificate in English oder einer vergleichbaren schulinternen Schlussprüfung bestätigt wird.
+Seite 45
+
+Lehrplan Wirtschaftsmittelschule 2023
+Konkret bedeutet dies, dass der Studierende / die Studierende „[…] die Hauptinhalte komplexer Texte zu konkreten und abstrakten Themen verstehen [kann]; [er
+oder sie] versteht im eigenen Spezialgebiet auch Fachdiskussionen. Kann sich so spontan und fliessend verständigen, dass ein normales Gespräch mit
+Muttersprachlern ohne grössere Anstrengung auf beiden Seiten gut möglich ist. Kann sich zu einem breiten Themenspektrum klar und detailliert ausdrücken,
+einen Standpunkt zu einer aktuellen Frage erläutern und die Vor- und Nachteile verschiedener Möglichkeiten angeben.“ (vgl. http://www.europaeischerreferenzrahmen.de/. Zugriff: 03.05.2015).
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+•
+•
+•
+•
+•
+•
+
+Reflexive Fähigkeiten: die eigenen Sprachkenntnisse einschätzen, dazu Bilanz ziehen und Lernschritte planen
+Sozialkompetenz: mit Meinungen anderer sowie mit Widerständen und Konflikten konstruktiv umgehen
+Sprachkompetenz: Interpretations-, Kommunikations- und Präsentationsstrategien einsetzen; Sprache als grundlegendes Medium von Kommunikation,
+Welterschliessung und Identitätsbildung verstehen
+Interkulturelle Kompetenz: den eigenen kulturellen Hintergrund kennen, Offenheit gegenüber anderen Kulturen entwickeln und sich in den Dialog der
+Kulturen einbringen; gesellschaftliche Entwicklungen in Gegenwart und Geschichte wahrnehmen und vergleichen
+Arbeits- und Lernverhalten: effiziente Lern- und Arbeitsstrategien entwickeln sowie diese selbstständig und kooperativ anwenden und auswerten
+Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): IKT zur Informationsgewinnung und -vermittlung selbstständig und
+bewusst einsetzen (Recherchen, Textverarbeitung, Präsentationen); Onlinehilfen wie Wörterbücher und Lernprogramme für selbstständiges Lernen
+nutzen; webbasierte Plattformen zur Kommunikation und Publikation im persönlichen und fachlichen Bereich verwenden
+
+zusätzlich:
+Fremdsprachenaufenthalte: Sprachaufenthalte können einen echten Kontakt mit anderen Kulturen ermöglichen und die Sozialkompetenz fördern. Die
+Lernenden tauchen in die Sprache ein, sind umgeben davon und profitieren somit von einem «bain linguistique». Ausserdem befassen sie sich über einen
+Zeitraum von drei bis vier Wochen intensiver mit der Fremdsprache, als sie das während der regulären Schulzeit können, wodurch ein hoher Lernfortschritt
+gegeben ist. Die Sprachaufenthalte finden vor den Zertifikatsprüfungen statt und ermöglichen dadurch eine optimale Vorbereitung darauf.
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Seite 46
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+1
+
+18
+
+1
+
+13
+
+1
+
+5
+
+1
+
+20
+
+1
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Rezeption
+
+Die Lernenden können:
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+•
+
+•
+
+Kurze Mitteilungen (private
+und öffentliche Durchsagen)
+verstehen
+
+Interpretationsstrategien,
+reflexive Fähigkeiten,
+Konzentrationsfähigkeit
+(Bezug zu allen anderen
+Fächern)
+
+einfache und kurze Texte nach gewünschten
+Informationen durchsuchen, um eine bestimmte
+Aufgabe zu lösen
+
+•
+
+Lesen von Texten zu
+vertrauten Themen; einfache
+Zeitungsmeldungen, Berichte
+
+Lesetechniken, Methoden
+des scanning / skimming
+(Bezug Deutsch,
+Französisch)
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+
+•
+
+Aussprache anhand von
+Lernplattformen ansehen,
+lernen, üben
+
+Wege zur Selbstkontrolle der
+Aussprache
+Selbstvertrauen beim
+Anwenden und Sprechen
+einer Fremdsprache
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Strukturen) so flexibel und korrekt
+einsetzen, dass sich die Lernenden ohne allzu
+störende Pausen der Situation und dem Gegenüber
+angepasst ausdrücken
+an Gesprächen über vertraute Themen teilnehmen,
+persönliche Meinungen ausdrücken und
+Informationen austauschen
+
+•
+
+In Partnerarbeit Informationen
+erfragen
+Automatisieren von typischen
+Wendungen in
+Alltagssituationen (z.B.
+Smalltalk)
+
+Vertreten der eigenen
+Meinung und der eigenen
+Interessen
+Problemlösungsstrategien
+und Reaktionen auf
+Veränderungen
+Gesprächsführung und
+adäquate Reaktion auf das
+Gegenüber
+(Bezug zu Fächern, in denen
+das Vertreten der eigenen
+Meinung ausdrücklich
+erwünscht ist)
+
+wichtige Aussagen zu Themen von persönlichem
+oder aktuellem Interesse (z.B. den Wetterbericht
+oder technische Anweisungen) mit einfachen
+Formulierungen oder mithilfe von Umschreibungen
+weitergeben
+
+•
+
+Mediation von einer Sprache
+zur anderen Sprache,
+Informationen aus
+Diskussionsrunden
+weitergeben
+
+(Bezug zu Deutsch,
+Französisch)
+
+•
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+2.1. Mündliche Produktion
+
+•
+
+6
+
+•
+
+•
+
+•
+
+10
+
+1
+
+4
+
+2.3. Sprachmittlung/
+Mediation (Begriff
+gemäss GER):
+mündlich aus der
+eigenen oder der
+Zielsprache
+
+1
+
+20
+
+3. Schriftliche Produktion
+und Interaktion
+
+•
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+in überblickbaren Sachinformationen über
+Alltagsthemen die Hauptaussagen und
+Einzelinformationen erkennen
+Reden oder Gespräche verstehen, wenn deutlich
+und in der Standardsprache gesprochen wird
+
+1.2. Leseverstehen
+
+2.2. Mündliche Interaktion
+
+1
+
+•
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+•
+
+Die Lernenden können:
+
+Seite 47
+
+Lehrplan Wirtschaftsmittelschule 2023
+3.1. Schriftliche Produktion
+
+•
+•
+•
+
+1
+
+8
+
+die Regeln der Rechtschreibung und Textgestaltung
+so anwenden, dass die Texte verständlich sind
+zu vertrauten Themen einfache,
+zusammenhängende, kurze Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben
+und Handlungen zu begründen
+
+•
+
+•
+•
+
+3.2. Schriftliche Interaktion
+1
+
+7
+
+1
+
+5
+
+1
+
+7
+
+•
+•
+
+3.3. Sprachmittlung/
+Mediation (Begriff
+gemäss GER):
+schriftlich aus der
+eigenen oder der
+Zielsprache
+
+•
+
+1
+
+1
+
+2
+
+•
+
+Mediation von einer Sprache
+zur anderen Sprache,
+Informationen aus Texten
+weitergeben
+
+Anwendung von
+Mediationsstrategien,
+Erkennen und Wiedergabe
+von Kernpunkten eines
+Textes
+(Bezug zu Deutsch,
+Französisch)
+
+Sprachenlernen mittels Checklisten und Einträgen im
+Dossier in ihrem Sprachenportfolio evaluieren
+mit Hilfe des Sprachenportfolios und mit
+Unterstützung der Lehrperson Ziele zu ihren
+sprachlichen Kompetenzen formulieren und
+Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+•
+
+Geeignete Testformate (z.B.
+in Form eines Placement
+Tests) anbieten
+Elektronische Möglichkeiten
+des Vokabellernens anhand
+von geeigneten Apps und
+geeigneten Webseiten
+
+Reflexion über eigene
+Lernfortschritte
+Verbesserungsmassnahmen
+formulieren
+(Bezug zu allen anderen
+Fächern)
+
+einfache Verstehensstrategien einsetzen (z.B. beim
+Hören und Lesen Schlüsselwörter erkennen oder
+Wörter aus dem Kontext erschliessen)
+erste Lesestrategien wie überfliegendes Lesen,
+selektives Lesen, Querlesen gezielt einsetzen
+Wörterbücher und elektronische Medien als
+Lernhilfen adäquat anwenden
+
+•
+
+Verständigungsprobleme
+erkennen; Verwendung von
+zweisprachigen und von
+Online Wörterbüchern
+Lesetechniken, Methoden des
+scanning / skimming
+
+Verständnis von
+Kernpunkten eines Textes
+Kritisch-forschendes Denken
+Umgang mit Komplexität
+(Bezug zu Deutsch,
+Französisch)
+
+•
+
+4.2. Rezeptionsstrategien
+
+•
+•
+•
+
+Fähigkeit zur schriftlichen
+Verständigung
+(Bezug zu Deutsch,
+Französisch)
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte mit einfachen Formulierungen
+oder mithilfe eines Wörterbuches für andere
+Personen notieren
+
+4.1. Selbstevaluation
+
+•
+
+Checklisten mit
+Textbausteinen erstellen
+Stichwortartige Bemerkungen
+in adäquaten Text
+umformulieren
+
+•
+
+Die Lernenden können:
+
+1
+
+Textgestaltungskompetenz
+Bewusstsein für
+unterschiedliche
+Sprachebenen
+(Bezug zu Deutsch,
+Französisch)
+
+in Briefen und Mitteilungen einfache Informationen
+austauschen
+Notizen mit einfachen Informationen schreiben
+
+4. Sprachreflexion und
+Strategien
+
+•
+
+Elektronische und
+konventionelle Wörterbücher
+anwenden können, um
+Rechtschreibung selbständig
+zu überprüfen
+Anhand von Textbeispielen
+Kriterien zur Gestaltung und
+Gliederung erarbeiten
+Tagebucheinträge, Blogs,
+Zusammenfassungen, freies
+Schreiben,
+adressatengerechtes
+Schreiben (effect on target
+reader) üben
+
+•
+
+•
+
+•
+
+Seite 48
+
+Lehrplan Wirtschaftsmittelschule 2023
+4.3. Produktionsstrategien
+1
+
+•
+
+2
+
+4.4. Interaktionsstrategien
+
+1
+
+2
+
+1
+
+3
+
+1
+
+3
+
+1
+
+12
+
+1
+
+1
+
+1
+
+1
+
+3
+
+1
+
+1
+
+1
+
+•
+
+•
+•
+•
+
+5. Soziokulturelle
+Merkmale
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventio
+nen
+6. Kultur und
+interkulturelle
+Verständigung
+
+mit dem vorhandenen Sprachmaterial umgehen, um
+neue Ausdrucksweisen zu erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+•
+
+Textsortenmerkmale erkennen
+und variabel anwenden
+
+Bewusstsein für
+verschiedene schriftliche
+Sprachebenen (register)
+(Bezug zu Deutsch,
+Französisch)
+
+einfache Gespräche über vertraute oder
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+
+•
+•
+
+einfache Rollenspiele
+Diskussionen in kleinen
+Gruppen
+Mündliche Berichterstattung
+von einem Geschehen
+
+Bedeutung der nonverbalen
+Elemente der
+Kommunikation wie auch der
+passenden Sprachebene
+verstehen und korrekt
+einsetzen
+(Bezug zu Deutsch,
+Französisch)
+
+•
+
+Rollenspiele
+
+Kommunikationsfähigkeit,
+Sozialkompetenzen,
+Umgangsformen
+(Bezug zu allen anderen
+Fächern)
+
+•
+
+Die Lernenden können:
+•
+
+die wichtigsten Höflichkeitskonventionen anwenden
+(z.B. die formalen Anredeformen, korrekte Dankesund Grussformeln)
+
+Die Lernenden können:
+
+6.1. Persönliches und
+berufliches Umfeld
+
+•
+
+Erfahrungen aus ihrem gewohnten Umfeld mit
+Berichten über ähnliche Ereignisse oder Situationen
+aus fremden Kulturen vergleichen
+
+•
+
+Bildgeschichten, Rollenspiele,
+Alltagssituationen einsetzen
+
+Selbstbewusstsein,
+Selbstmotivation,
+Lernstrategien,
+Umgangsformen
+
+6.2. Zeitgeschehen und
+Medien
+
+•
+
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+•
+
+Nachrichtensendungen aus
+verschiedenen Medien
+vergleichen
+
+Medienbildung
+Informations- und
+Kommunikationstechnologie
+n (IKT- Kompetenzen)
+
+6.3. Wirtschaft und
+Gesellschaft
+
+•
+
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+•
+
+Unternehmen, Produkt oder
+Dienstleistungen präsentieren
+
+Kommunikationsfähigkeit
+(Bezug zu allen anderen
+Fächern)
+
+6.4. Staat und Recht
+
+•
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit anderen Ländern der
+Zielsprache vergleichen
+
+•
+
+Verschiedene Staatsformen
+und Rechtswesen vergleichen
+
+Staatsformen USA, England,
+englischsprachiger Länder
+sowie deren
+Bildungssysteme und
+Rechtsformen kennenlernen
+
+Seite 49
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+1
+
+1
+
+3
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+•
+
+offensichtliche Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von
+Wissenschaft, Umwelt und Kultur erkennen
+
+•
+
+Kulturelle Anlässe
+verschiedener Länder
+vergleichen
+
+Bewusstsein für kulturelle
+Unterschiede
+
+6.6. Literatur und andere
+Künste
+
+•
+
+kürzere literarische Texte, Comics und Lieder lesen
+und beschreiben sowie persönliche Reaktionen
+darauf formulieren
+Beispiele aus bildender Kunst und Film nach
+Anleitung beschreiben sowie Beobachtungen und
+Eindrücke dazu formulieren
+Werke im gesellschaftlichen und geschichtlichen
+Umfeld einordnen
+
+•
+
+In einfacher Sprache
+geschriebene Erzählungen
+und Kurzgeschichten
+
+Methodenkompetenzen,
+Lesetechnik, Kreativität
+Neugierde, Selbstmotivation
+(Bezug zu Deutsch,
+Französisch)
+
+Z.B. mithilfe von Lesetagebüchern interkulturelle
+Erfahrungen aus der Auseinandersetzung mit
+Medien anderer Kulturen (englische Zeitungen)
+festhalten
+
+•
+
+Lektüre von
+englischsprachigen kurzen,
+einfachen Artikeln zum
+aktuellen Zeitgeschehen
+sowie schriftliches Festhalten
+der Erfahrungen
+
+Bezug zu den Fächern
+Deutsch, Französisch sowie
+zu weiteren
+geisteswissenschaftlichen
+Fächer
+
+•
+
+2
+
+•
+
+1
+
+1
+
+6.7 Dokumentation
+interkultureller
+Erfahrung
+
+•
+
+Seite 50
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+2
+
+17
+
+2
+
+12
+
+2
+
+5
+
+2
+
+20
+
+2
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Rezeption
+
+Die Lernenden können:
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+•
+
+Interpretationsstrategien,
+reflexive Fähigkeiten,
+Konzentrationsfähigkeit
+(Bezug zu allen anderen
+Fächern)
+
+einfache und kurze Texte nach gewünschten
+Informationen durchsuchen, um eine bestimmte
+Aufgabe zu lösen
+
+•
+
+Lesen von Texten zu
+vertrauten Themen; einfache
+Zeitungsmeldungen, Berichte
+
+Lesetechniken, Methoden
+des scanning / skimming
+(Bezug zu Deutsch,
+Französisch)
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+
+•
+
+Aussprache anhand von
+Lernplattformen ansehen,
+lernen, üben
+
+Wege zur Selbstkontrolle der
+Aussprache
+Selbstvertrauen beim
+Anwenden und Sprechen
+einer Fremdsprache
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Strukturen) so flexibel und korrekt
+einsetzen, dass sich die Lernenden ohne allzu
+störende Pausen der Situation und dem Gegenüber
+angepasst ausdrücken
+an Gesprächen über vertraute Themen teilnehmen,
+persönliche Meinungen ausdrücken und
+Informationen austauschen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist, oder sich beschweren)
+
+•
+
+In Partnerarbeit Informationen
+erfragen
+Automatisieren von typischen
+Wendungen in
+Alltagssituationen (z.B.
+Smalltalk)
+Rollenspiele üben: z.B.
+Termine vereinbaren,
+verschieben, sich
+entschuldigen, Gründe für
+Terminwechsel angeben
+
+Vertreten der eigenen
+Meinung und der eigenen
+Interessen
+Problemlösungsstrategien
+und Reaktionen auf
+Veränderungen
+Gesprächsführung und
+adäquate Reaktion auf das
+Gegenüber
+(Bezug zu Fächern, in denen
+das Vertreten der eigenen
+Meinung ausdrücklich
+erwünscht ist)
+
+wichtige Aussagen zu Themen von persönlichem
+oder aktuellem Interesse (z.B. den Wetterbericht
+oder technische Anweisungen) mit einfachen
+Formulierungen oder mithilfe von Umschreibungen
+weitergeben
+
+•
+
+Mediation von einer Sprache
+zur anderen Sprache,
+Informationen aus
+Diskussionsrunden
+weitergeben
+
+(Bezug zu Deutsch,
+Französisch)
+
+Die Lernenden können:
+
+2.1. Mündliche Produktion
+
+•
+•
+
+•
+
+•
+
+10
+
+2.3.
+4
+
+Kurze Mitteilungen (private
+und öffentliche Durchsagen)
+verstehen
+
+2. Mündliche Produktion
+und Interaktion
+
+•
+
+2
+
+•
+
+•
+
+6
+
+Sprachmittlung/Medi
+ation (Begriff gemäss
+GER): mündlich aus
+der eigenen oder der
+Zielsprache
+
+•
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+in überblickbaren Sachinformationen über
+Alltagsthemen die Hauptaussagen und
+Einzelinformationen erkennen
+Reden oder Gespräche verstehen, wenn deutlich
+und in der Standardsprache gesprochen wird
+
+1.2. Leseverstehen
+
+2.2. Mündliche Interaktion
+
+2
+
+•
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+•
+
+•
+
+Seite 51
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+2
+
+20
+
+3. Schriftliche
+Produktion und
+Interaktion
+
+Die Lernenden können:
+
+3.1. Schriftliche Produktion
+
+•
+•
+•
+
+2
+
+7
+
+8
+
+5
+
+2
+
+8
+
+2
+
+3
+
+•
+•
+
+3.3.
+2
+
+•
+
+•
+•
+
+3.2. Schriftliche Interaktion
+2
+
+die Regeln der Rechtschreibung und Textgestaltung
+so anwenden, dass die Texte verständlich sind
+zu vertrauten Themen einfache,
+zusammenhängende, kurze Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben
+und Handlungen zu begründen
+
+Sprachmittlung/Medi
+ation (Begriff gemäss
+GER): schriftlich aus
+der eigenen oder der
+Zielsprache
+
+•
+
+Checklisten mit
+Textbausteinen erstellen
+Stichwortartige Bemerkungen
+in adäquaten Text
+umformulieren
+
+Fähigkeit zur schriftlichen
+Verständigung
+(Bezug zu Deutsch,
+Französisch)
+
+•
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte mit einfachen Formulierungen
+oder mithilfe eines Wörterbuches für andere
+Personen notieren
+
+•
+
+Mediation von einer Sprache
+zur anderen Sprache,
+Informationen aus Texten
+weitergeben
+
+Anwendung von
+Mediationsstrategien,
+Erkennen und Wiedergabe
+von Kernpunkten eines
+Textes
+(Bezug zu Deutsch,
+Französisch)
+
+•
+
+Verständigungsprobleme
+erkennen; Verwendung von
+zweisprachigen und von
+Online Wörterbüchern
+Lesetechniken, Methoden des
+scanning / skimming
+
+Verständnis von
+Kernpunkten eines Textes
+Kritisch-forschendes Denken
+Umgang mit Komplexität
+(Bezug zu Deutsch,
+Französisch)
+
+Die Lernenden können:
+
+4.2. Rezeptionsstrategien
+
+•
+
+•
+
+Textgestaltungskompetenz
+Bewusstsein für
+unterschiedliche
+Sprachebenen
+(Bezug zu Deutsch,
+Französisch)
+
+in Briefen und Mitteilungen einfache Informationen
+austauschen
+Notizen mit einfachen Informationen schreiben
+
+4. Sprachreflexion und
+Strategien
+
+•
+
+Elektronische und
+konventionelle Wörterbücher
+anwenden können, um
+Rechtschreibung selbständig
+zu überprüfen
+Anhand von Textbeispielen
+Kriterien zur Gestaltung und
+Gliederung erarbeiten
+Tagebucheinträge, Blogs,
+Telefon-Notizen,
+Zusammenfassungen, freies
+Schreiben,
+adressatengerechtes
+Schreiben (effect on target
+reader) üben
+
+einfache Verstehensstrategien einsetzen (z.B. beim
+Hören und Lesen Schlüsselwörter erkennen oder
+Wörter aus dem Kontext erschliessen)
+erste Lesestrategien wie überfliegendes Lesen,
+selektives Lesen, Querlesen gezielt einsetzen
+Wörterbücher und elektronische Medien als
+Lernhilfen adäquat anwenden
+
+•
+
+•
+
+Seite 52
+
+Lehrplan Wirtschaftsmittelschule 2023
+4.3. Produktionsstrategien
+2
+
+•
+
+3
+
+4.4. Interaktionsstrategien
+
+2
+
+2
+
+2
+
+2
+
+2
+
+2
+
+2
+
+13
+
+2
+
+2
+
+2
+
+2
+
+2
+
+1
+
+1
+
+1
+
+•
+
+•
+•
+•
+
+5. Soziokulturelle
+Merkmale
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventio
+nen
+6. Kultur und
+interkulturelle
+Verständigung
+
+mit dem vorhandenen Sprachmaterial umgehen, um
+neue Ausdrucksweisen zu erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+•
+
+Textsortenmerkmale erkennen
+und variabel anwenden
+
+Bewusstsein für
+verschiedene schriftliche
+Sprachebenen (register)
+(Bezug zu Deutsch,
+Französisch)
+
+einfache Gespräche über vertraute oder
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+
+•
+•
+
+einfache Rollenspiele
+Diskussionen in kleinen
+Gruppen
+Mündliche Berichterstattung
+von einem Geschehen
+
+Bedeutung der nonverbalen
+Elemente der
+Kommunikation wie auch der
+passenden Sprachebene
+verstehen und korrekt
+einsetzen
+(Bezug zu Deutsch,
+Französisch)
+
+•
+
+Rollenspiele
+
+Kommunikationsfähigkeit,
+Sozialkompetenzen,
+Umgangsformen
+(Bezug zu allen anderen
+Fächern)
+
+•
+
+Die Lernenden können:
+•
+
+Höflichkeitskonventionen anwenden (z.B. die
+formalen Anredeformen, korrekte Dankes- und
+Grussformeln)
+
+Die Lernenden können:
+
+6.1. Persönliches und
+berufliches Umfeld
+
+•
+
+Erfahrungen aus ihrem gewohnten Umfeld mit
+Berichten über ähnliche Ereignisse oder Situationen
+aus fremden Kulturen vergleichen
+
+•
+
+Bildgeschichten, Rollenspiele,
+Alltagssituationen einsetzen
+
+Selbstbewusstsein,
+Selbstmotivation,
+Lernstrategien,
+Umgangsformen
+
+6.2. Zeitgeschehen und
+Medien
+
+•
+
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+•
+
+Nachrichtensendungen aus
+verschiedenen Medien
+vergleichen
+
+Medienbildung
+Informations- und
+Kommunikationstechnologie
+n (IKT- Kompetenzen)
+
+6.3. Wirtschaft und
+Gesellschaft
+
+•
+
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+•
+
+Unternehmen, Produkt oder
+Dienstleistungen präsentieren
+
+Kommunikationsfähigkeit
+(Bezug zu allen anderen
+Fächern)
+
+6.4. Staat und Recht
+
+•
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit anderen Ländern der
+Zielsprache vergleichen
+
+•
+
+Verschiedene Staatsformen
+und Rechtswesen vergleichen
+
+Staatsformen USA, England,
+englischsprachiger Länder
+sowie deren
+Bildungssysteme und
+Rechtsformen kennenlernen
+
+Seite 53
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+2
+
+2
+
+3
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+•
+
+offensichtliche Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von
+Wissenschaft, Umwelt und Kultur erkennen
+
+•
+
+Kulturelle Anlässe
+verschiedener
+Ländervergleichen
+
+Bewusstsein für kulturelle
+Unterschiede
+
+6.6. Literatur und andere
+Künste
+
+•
+
+kürzere literarische Texte, Comics und Lieder lesen
+und beschreiben sowie persönliche Reaktionen
+darauf formulieren
+Beispiele aus bildender Kunst und Film nach
+Anleitung beschreiben sowie Beobachtungen und
+Eindrücke dazu formulieren
+Werke im gesellschaftlichen und geschichtlichen
+Umfeld einordnen
+
+•
+
+In einfacher Sprache
+geschriebene Erzählungen
+und Kurzgeschichten,
+Novellen und kürzere Romane
+
+Methodenkompetenzen,
+Lesetechnik, Kreativität
+Neugierde, Selbstmotivation
+(Bezug zu Deutsch und
+Französisch)
+
+offensichtliche Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von
+Wissenschaft, Umwelt und Kultur erkennen,
+festhalten und reflektieren
+
+•
+
+Mündliche oder schriftliche
+Präsentationen zum
+Unterschied verschiedener
+kultureller Anlässe (vgl. 6.5)
+
+Bezug zu den Fächern
+Deutsch, Französisch sowie
+zu weiteren
+geisteswissenschaftlichen
+Fächer
+
+•
+
+4
+
+•
+
+2
+
+1
+
+6.7 Dokumentation
+interkultureller
+Erfahrung
+
+•
+
+Seite 54
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+3
+
+14
+
+3
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Rezeption
+
+Die Lernenden können:
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+•
+
+8
+
+•
+
+1.2. Leseverstehen
+3
+
+•
+
+6
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+in überblickbaren Sachinformationen über alltagsoder berufsbezogene Themen die Hauptaussagen
+und Einzelinformationen erkennen
+Reden oder Gespräche vorwiegend aus dem
+eigenen Fachgebiet verstehen, wenn deutlich und in
+der Standardsprache gesprochen wird
+
+•
+
+Verschiedenste Formen der
+Kommunikation anhand von
+Interviews, Gesprächen,
+Nachrichtenausschnitten, TVProgrammen etc. vorstellen
+und diskutieren
+
+Interpretationsstrategien,
+reflexive Fähigkeiten,
+Konzentrationsfähigkeit
+(Bezug zu allen anderen
+Fächern)
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+
+•
+
+Lesen von Zeitschriften (z.B.
+Spotlight, Spot On),
+Zeitungsartikel, Reiseführer
+etc.
+Gruppenpuzzle erstellen
+
+Lesetechniken, Methoden
+des scanning / skimming
+Globalverständnis von
+Texten – nützlich nicht nur
+für Sprachfächer
+
+Aussprache anhand von
+Lernplattformen lernen und
+üben
+Kurzvorträge
+
+Wege zur Selbstkontrolle der
+Aussprache
+Selbstvertrauen beim
+Anwenden und Sprechen
+einer Fremdsprache
+Argumentationsfähigkeit
+
+•
+3
+
+17
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+2.1. Mündliche Produktion
+
+•
+•
+
+3
+
+5
+•
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen mithilfe von Umschreibungen
+zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren
+und Nachfragen beantworten
+
+•
+•
+
+Seite 55
+
+Lehrplan Wirtschaftsmittelschule 2023
+2.2. Mündliche Interaktion
+
+•
+
+•
+
+3
+
+9
+
+•
+
+•
+•
+
+2.3.
+
+3
+
+3
+
+3
+
+17
+
+Sprachmittlung/Medi
+ation (Begriff gemäss
+GER): mündlich aus
+der eigenen oder der
+Zielsprache
+
+•
+
+7
+
+wichtige Aussagen zu Themen von persönlichem
+oder aktuellem Interesse (z.B. den Wetterbericht
+oder technische Anweisungen) mit einfachen
+Formulierungen oder mithilfe von Umschreibungen
+weitergeben
+
+3. Schriftliche
+Produktion und
+Interaktion
+
+Die Lernenden können:
+
+3.1. Schriftliche Produktion
+
+•
+•
+•
+
+3
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen, Strukturen) so
+einsetzen, dass sich die Lernenden ohne allzu
+störende Pausen der Situation und dem Gegenüber
+angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche
+Meinungen ausdrücken und Informationen
+austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen teilnehmen und dabei die
+eigene Meinung und Reaktion begründen und
+erklären
+Interviews führen, detailliertere Informationen
+einholen und Aussagen zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist, oder sich beschweren)
+
+die Regeln der Rechtschreibung und Textgestaltung
+so anwenden, dass die Texte verständlich sind
+einfache, zusammenhängende Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben
+und Handlungen zu begründen
+
+In Partnerarbeit Informationen
+erfragen
+Konversationsstrategien
+erkennen und üben
+Interviews führen, Resultate
+zusammenfassen und
+vorstellen
+Rollenspiele
+
+Vertreten der eigenen
+Meinung und der eigenen
+Interessen
+Problemlösungsstrategien
+und Reaktionen auf
+Veränderungen
+Gesprächsführung und
+adäquate Reaktion auf das
+Gegenüber
+(Bezug zu Fächern, in denen
+das Vertreten der eigenen
+Meinung ausdrücklich
+erwünscht ist)
+
+•
+
+Mediation von einer Sprache
+zur anderen Sprache,
+Informationen aus
+Diskussionsrunden
+weitergeben
+
+Selbstvertrauen in Bezug auf
+die eigene Kreativität und
+den Umgang mit
+Fragestellungen
+Anteilnahme am
+Tagesgeschehen
+(Bezug zu allen
+geisteswissenschaftlichen
+Fächern)
+
+•
+
+Textbausteine erkennen und
+verwenden (linking devices,
+collocations)
+Textstrukturen üben
+Tagebucheinträge, Blogs,
+Zusammenfassungen, freies
+Schreiben,
+adressatengerechtes
+Schreiben (effect on target
+reader) üben
+Bewerbungsschreiben und CV
+verfassen
+
+Textgestaltungskompetenz
+Bewusstsein für
+unterschiedliche
+Sprachebenen
+Selbständigkeit und
+Eigenverantwortung
+(Bezug zu Deutsch,
+Französisch)
+
+•
+•
+•
+•
+
+•
+•
+
+•
+
+Seite 56
+
+Lehrplan Wirtschaftsmittelschule 2023
+3.2. Schriftliche Interaktion
+3
+
+•
+•
+
+6
+
+Anhand von Musterbriefen
+Grundlagen der
+Korrespondenz (geschäftlich
+und privat) erarbeiten und
+wirksam anwenden
+Verständlichkeit im Austausch
+in Gruppen überprüfen
+
+Kommunikations- und
+Argumentationsfähigkeit
+Umgangsformen (register)
+Sozialkompetenz
+Eigenverantwortung
+
+•
+
+Mediation von einer Sprache
+zur anderen Sprache,
+Informationen aus Texten
+weitergeben
+
+Anwendung von
+Mediationsstrategien,
+Erkennen und Wiedergabe
+von Kernpunkten eines
+Textes
+(Bezug zu Deutsch,
+Französisch)
+
+eine Vielfalt von Verstehensstrategien einsetzen
+(z.B. beim Hören und Lesen Schlüsselwörter
+erkennen oder Wörter aus dem Kontext
+erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als
+Lernhilfen adäquat anwenden
+
+•
+
+Lesestrategien anwenden,
+Querverweise visualisieren
+Sensibilität für die
+verschiedenen Leseziele mit
+Hilfe von Alltagstexten und –
+situationen fördern
+Gebrauch von Wörterbüchern
+und elektronischen Medien
+fördern und fordern
+
+Verständnis von
+Kernpunkten eines Textes
+Kritisch-forschendes Denken
+Umgang mit Komplexität
+(Bezug zu Deutsch,
+Französisch)
+
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu
+erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+•
+
+Textsortenmerkmale erkennen
+und variabel anwenden
+
+Bewusstsein für
+verschiedene schriftliche
+Sprachebenen
+Kulturelle Unterschiede in
+der schriftlichen
+Kommunikation
+(Bezug zu Deutsch,
+Französisch)
+
+einfache Gespräche über vertraute oder
+interessierende Themen führen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+•
+•
+
+einfache Rollenspiele
+Diskussionen in kleinen
+Gruppen
+Mündliche Berichterstattung
+von einem Geschehen
+Hinweise auf nonverbale und
+paraverbale Kommunikation
+geben
+
+Bedeutung der nonverbalen
+Elemente der
+Kommunikation wie auch der
+passenden Sprachebene
+verstehen und korrekt
+einsetzen
+Fähigkeit zum
+Perspektivenwechsel
+(Bezug zu Deutsch,
+Französisch)
+
+in Briefen und Mitteilungen Informationen
+austauschen
+Notizen schreiben
+
+•
+
+•
+3.3.
+3
+
+4
+
+3
+
+3
+
+3
+
+Sprachmittlung/Medi
+ation (Begriff gemäss
+GER): schriftlich aus
+der eigenen oder der
+Zielsprache
+
+•
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+4.2. Rezeptionsstrategien
+
+•
+
+1
+
+•
+•
+4.3. Produktionsstrategien
+
+3
+
+•
+•
+
+1
+
+4.4. Interaktionsstrategien
+
+•
+•
+•
+
+3
+
+1
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der
+gemeinsamen oder in der eigenen Sprache mit
+einfachen Formulierungen oder mithilfe eines
+Wörterbuches für andere Personen notieren
+
+•
+
+•
+
+•
+•
+
+Seite 57
+
+Lehrplan Wirtschaftsmittelschule 2023
+3
+
+1
+
+3
+
+1
+
+3
+
+8
+
+3
+
+3
+
+1
+
+5. Soziokulturelle
+Merkmale
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventio
+nen
+
+6. Kultur und
+interkulturelle
+Verständigung
+
+Die Lernenden können:
+•
+
+•
+
+3
+
+Kommunikationsfähigkeit,
+Sozialkompetenzen,
+Umgangsformen
+Aufgeschlossenheit und
+Neugier gegenüber einer
+anderen Kultur
+(Bezug zu allen anderen
+Fächern)
+
+•
+
+Erfahrungen aus ihrem gewohnten Umfeld mit
+Berichten über ähnliche Ereignisse oder Situationen
+aus fremden Kulturen vergleichen
+
+•
+
+Medien, Bildgeschichten,
+Rollenspiele einsetzen
+
+Selbstbewusstsein,
+Selbstmotivation,
+Lernstrategien,
+Umgangsformen
+
+6.2. Zeitgeschehen und
+Medien
+
+•
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der
+Sachverhalte in der eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+•
+
+Nachrichtensendungen aus
+verschiedenen Medien
+vergleichen, diskutieren
+Reden analysieren und
+diskutieren
+
+Medienbildung
+Informations- und
+Kommunikationstechnologie
+n (IKT- Kompetenzen)
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+•
+
+Unternehmen, Produkt oder
+Dienstleistungen präsentieren
+
+Kommunikationsfähigkeit
+Arbeiten mit Statistiken
+(Bezug zu allen anderen
+Fächern)
+
+1
+
+1
+
+•
+
+•
+
+•
+
+6.4. Staat und Recht
+
+•
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit anderen Ländern der
+Zielsprache vergleichen
+
+•
+
+Verschiedene Staatsformen
+und Rechtswesen vergleichen
+
+Staatsformen USA, England,
+englischsprachiger Länder
+sowie deren
+Bildungssysteme und
+Rechtsformen kennen
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+•
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von
+Wissenschaft, Umwelt und Kultur erkennen
+
+•
+
+Kulturelle Anlässe
+verschiedener Länder
+vergleichen
+Ausstellungen und
+Kulturanlässe einbeziehen
+
+Bewusstsein für kulturelle
+Unterschiede
+(Bezug zu anderen
+geisteswissenschaftlichen
+Fächern)
+
+1
+
+1
+
+•
+
+Anhand von Originaltexten,
+Filmen, Nachrichten kulturelle
+Unterschiede verdeutlichen
+und diskutieren
+Rollenspiele
+
+6.1. Persönliches und
+berufliches Umfeld
+
+6.3. Wirtschaft und
+Gesellschaft
+
+3
+
+•
+
+Die Lernenden können:
+
+•
+
+3
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und
+der eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+Höflichkeitskonventionen anwenden (z.B. die
+formalen Anredeformen, korrekte Dankes- und
+Grussformeln)
+
+•
+
+Seite 58
+
+Lehrplan Wirtschaftsmittelschule 2023
+6.6. Literatur und andere
+Künste
+3
+
+•
+•
+
+2
+•
+
+3
+
+1
+
+6.7 Dokumentation
+interkultureller
+Erfahrung
+
+•
+
+literarische Texte, Comics und besprechen sowie
+persönliche Reaktionen darauf formulieren
+Beispiele aus bildender Kunst und Film nach
+Anleitung beschreiben sowie Beobachtungen und
+Eindrücke dazu formulieren
+Werke im gesellschaftlichen und geschichtlichen
+Umfeld einordnen
+
+•
+
+Erfahrungen aus ihrem gewohnten Umfeld mit
+Berichten über ähnliche Ereignisse oder Situationen
+aus fremden Kulturen vergleichen und die
+Unterschiede bzw. Gemeinsamkeiten erkennen und
+kritisch hinterfragen (vgl. 6.1)
+
+•
+
+•
+
+•
+
+Lesewettbewerbe, Quizzes,
+Lesetagebuch, Texte
+weiterschreiben
+Analyse von Genre, Themen,
+Figuren, Aufbau,
+Handlungsort, Sprache
+
+Methodenkompetenzen,
+Lesetechnik, Kreativität
+Neugierde, Selbstmotivation
+
+Medien, Bildgeschichten,
+Rollenspiele einsetzen
+Feedback und Debatten im
+Plenum im Anschluss an
+Rollenspiele oder
+Auseinandersetzung mit
+Bildgeschichten
+
+Kritische
+Auseinandersetzung mit
+kulturellen Unterschieden
+sowie Wertschätzung der
+entdeckten Unterschiede
+und/oder Gemeinsamkeiten
+Bezug zu allen Fächern
+
+Präsentation
+Textinterpretation
+(Bezug zu Deutsch,
+Französisch)
+
+Seite 59
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+4
+
+13
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Rezeption
+
+Die Lernenden können:
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+•
+•
+
+4
+
+6
+
+4
+
+7
+
+4
+
+17
+
+•
+
+Verschiedenste Formen der
+beruflichen und privaten
+Kommunikation anhand von
+Gesprächen und Interviews in
+Bezug auf Hör- und
+Sehverständnis einüben. Zum
+Beispiel: Vereinbarungen
+treffen und bestätigen oder
+Termine abmachen und
+verschieben und dabei die
+Intention des Gegenübers
+verstehen
+
+Interpretationsstrategien,
+reflexive Fähigkeiten
+Konzentrationsfähigkeit
+(Bezug zu allen anderen
+Fächern)
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+
+•
+
+Lesen von gut verständlichen
+Zeitungs- oder
+Magazinartikeln
+
+Lesetechniken, Methoden
+des scanning /skimming
+Globalverständnis von
+Texten
+(Bezug zu Deutsch,
+Französisch)
+
+•
+
+Aussprache anhand von
+Lernplattformen lernen und
+üben, sich gegenseitig
+korrigieren
+Kurzvorträge
+
+Wege zur Selbstkontrolle der
+Aussprache
+Selbstvertrauen beim
+Anwenden und Sprechen
+einer Fremdsprache
+Argumentationsfähigkeit
+
+•
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+2.1. Mündliche Produktion
+
+•
+
+5
+•
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+in überblickbaren Sachinformationen über alltagsoder berufsbezogene Themen die Hauptaussagen
+und Einzelinformationen erkennen
+Reden oder Gespräche vorwiegend aus dem
+eigenen Fachgebiet verstehen, wenn deutlich und in
+der Standardsprache gesprochen wird
+
+1.2. Leseverstehen
+
+•
+4
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen mithilfe von Umschreibungen
+zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren
+und Nachfragen beantworten
+
+•
+
+Seite 60
+
+Lehrplan Wirtschaftsmittelschule 2023
+2.2. Mündliche Interaktion
+
+•
+
+•
+
+4
+
+9
+
+•
+
+•
+•
+
+2.3.
+
+4
+
+3
+
+4
+
+17
+
+4
+
+7
+
+Sprachmittlung/Medi
+ation (Begriff gemäss
+GER): mündlich aus
+der eigenen oder der
+Zielsprache
+
+•
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen, Strukturen) so
+einsetzen, dass sich die Lernenden ohne allzu
+störende Pausen der Situation und dem Gegenüber
+angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche
+Meinungen ausdrücken und Informationen
+austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen teilnehmen und dabei die
+eigene Meinung und Reaktion begründen und
+erklären
+Interviews führen, detailliertere Informationen
+einholen und Aussagen zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist, oder sich beschweren)
+wichtige Aussagen zu Themen von persönlichem
+oder aktuellem Interesse (z.B. den Wetterbericht
+oder technische Anweisungen) mit einfachen
+Formulierungen oder mithilfe von Umschreibungen
+weitergeben
+
+3. Schriftliche
+Produktion und
+Interaktion
+
+Die Lernenden können:
+
+3.1. Schriftliche Produktion
+
+•
+•
+•
+
+die Regeln der Rechtschreibung und Textgestaltung
+so anwenden, dass die Texte verständlich sind
+zusammenhängende Texte verfassen
+Berichte und andere Textsorten in einem üblichen
+Standardformat schreiben, um Sachinformationen
+weiterzugeben und Handlungen zu begründen
+
+In Partnerarbeit Informationen
+erfragen
+Konversationsstrategien
+erkennen und üben
+Interviews führen, Resultate
+zusammenfassen und
+vorstellen
+Rollenspiele
+
+Vertreten der eigenen
+Meinung und der eigenen
+Interessen
+Problemlösungsstrategien
+und Reaktionen auf
+Veränderungen
+Gesprächsführung und
+adäquate Reaktion auf das
+Gegenüber
+(Bezug zu Fächern, in denen
+das Vertreten der eigenen
+Meinung ausdrücklich
+erwünscht ist)
+
+•
+
+Mediation von einer Sprache
+zur anderen Sprache,
+Informationen aus
+Diskussionsrunden
+weitergeben
+
+Selbstvertrauen in Bezug auf
+die eigene Kreativität und
+den Umgang mit
+Fragestellungen
+Anteilnahme am
+Tagesgeschehen
+(Bezug zu Deutsch,
+Französisch)
+
+•
+
+Textbausteine erkennen und
+verwenden (linking devices,
+collocations)
+Bewerbungsschreiben und CV
+verfassen
+Textstrukturen üben
+verschiedene Textsorten (z.B.
+article, email/letter, essay,
+report, review) üben
+
+Textgestaltungskompetenz
+Bewusstsein für
+unterschiedliche
+Sprachebenen
+Selbständigkeit und
+Eigenverantwortung
+(Bezug zu Deutsch,
+Französisch)
+
+•
+•
+•
+•
+
+•
+•
+•
+
+Seite 61
+
+Lehrplan Wirtschaftsmittelschule 2023
+3.2. Schriftliche Interaktion
+4
+
+•
+•
+
+6
+
+3.3.
+4
+
+4
+
+4
+
+3
+
+4
+
+•
+
+Sprachmittlung/Medi
+ation (Begriff gemäss
+GER): schriftlich aus
+der eigenen oder der
+Zielsprache
+
+•
+
+Mediation von einer Sprache
+zur anderen Sprache,
+Informationen aus Texten
+weitergeben
+
+Anwendung von
+Mediationsstrategien,
+Erkennen und Wiedergabe
+von Kernpunkten eines
+Textes
+(Bezug zu Deutsch,
+Französisch)
+
+eine Vielfalt von Verstehensstrategien einsetzen
+(z.B. beim Hören und Lesen Schlüsselwörter
+erkennen oder Wörter aus dem Kontext
+erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als
+Lernhilfen adäquat anwenden
+
+•
+
+Lesestrategien anwenden,
+Querverweise visualisieren
+Sensibilität für die
+verschiedenen Leseziele mit
+Hilfe von Alltagstexten und situationen fördern
+Gebrauch von Wörterbüchern
+und elektronischen Medien
+fördern und fordern
+
+Verständnis von
+Kernpunkten eines Textes
+Kritisch-forschendes Denken
+Umgang mit Komplexität
+(Bezug zu Deutsch,
+Französisch)
+
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu
+erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+•
+
+Textsortenmerkmale erkennen
+und variabel anwenden
+
+Bewusstsein für
+verschiedene schriftliche
+Sprachebenen
+Kulturelle Unterschiede in
+der schriftlichen
+Kommunikation
+(Bezug zu Deutsch,
+Französisch)
+
+Gespräche über vertraute oder interessierende
+Themen führen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+•
+•
+
+Rollenspiele
+Diskussionen in kleinen
+Gruppen
+Mündliche Berichterstattung
+von einem Geschehen
+Hinweise auf nonverbale und
+paraverbale Kommunikation
+geben
+
+Bedeutung der nonverbalen
+Elemente der
+Kommunikation wie auch der
+passenden Sprachebene
+verstehen und korrekt
+einsetzen
+Fähigkeit zum
+Perspektivenwechsel
+(Bezug zu Deutsch,
+Französisch)
+
+4.2. Rezeptionsstrategien
+
+•
+
+1
+
+•
+
+•
+•
+
+1
+
+4.4. Interaktionsstrategien
+
+•
+•
+•
+
+1
+
+•
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der
+gemeinsamen oder in der eigenen Sprache mit
+einfachen Formulierungen oder mithilfe eines
+Wörterbuches für andere Personen notieren
+
+Die Lernenden können:
+
+4.3. Produktionsstrategien
+
+4
+
+Kommunikations- und
+Argumentationsfähigkeit
+Umgangsformen (register)
+Sozialkompetenz
+Eigenverantwortung
+(Bezug zu Deutsch,
+Französisch)
+
+•
+
+4. Sprachreflexion und
+Strategien
+
+•
+
+4
+
+Anhand von Musterbriefen
+Grundlagen der
+Korrespondenz (geschäftlich
+und privat) erarbeiten und
+wirksam anwenden
+Verständlichkeit im Austausch
+in Gruppen überprüfen
+
+in Briefen und Mitteilungen Informationen von
+unmittelbarer Bedeutung austauschen
+Notizen schreiben
+Verarbeitung von vorgegeben Informationen /
+Anforderungen in schriftlicher Form
+
+•
+
+•
+
+•
+
+•
+•
+
+Seite 62
+
+Lehrplan Wirtschaftsmittelschule 2023
+4
+
+1
+
+4
+
+1
+
+4
+
+9
+
+4
+
+4
+
+1
+
+5. Soziokulturelle
+Merkmale
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventio
+nen
+
+6. Kultur und
+interkulturelle
+Verständigung
+
+Die Lernenden können:
+•
+
+•
+
+4
+
+Kommunikationsfähigkeit,
+Sozialkompetenzen,
+Umgangsformen
+Aufgeschlossenheit und
+Neugier gegenüber einer
+anderen Kultur
+(Bezug zu allen anderen
+Fächern)
+
+•
+
+Erfahrungen aus ihrem gewohnten Umfeld mit
+Berichten über ähnliche Ereignisse oder Situationen
+aus fremden Kulturen vergleichen
+
+•
+
+Medien, Bildgeschichten,
+Rollenspiele einsetzen
+
+Selbstbewusstsein,
+Selbstmotivation,
+Lernstrategien,
+Umgangsformen
+
+6.2. Zeitgeschehen und
+Medien
+
+•
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der
+Sachverhalte in der eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+•
+
+Nachrichtensendungen aus
+verschiedenen Medien
+vergleichen, diskutieren
+Reden analysieren und
+diskutieren
+
+Medienbildung
+Informations- und
+Kommunikationstechnologie
+n (IKT- Kompetenzen)
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+•
+
+Unternehmen, Produkt oder
+Dienstleistungen präsentieren
+
+Kommunikationsfähigkeit
+Arbeiten mit Statistiken
+
+1
+
+1
+
+•
+
+•
+
+•
+
+6.4. Staat und Recht
+
+•
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit anderen Ländern der
+Zielsprache vergleichen
+
+•
+
+Verschiedene Staatsformen
+und Rechtswesen vergleichen
+
+Staatsformen USA, England,
+englischsprachiger Länder
+sowie deren
+Bildungssysteme und
+Rechtsformen kennen
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+•
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von
+Wissenschaft, Umwelt und Kultur erkennen
+
+•
+
+Kulturelle Anlässe
+verschiedener Länder
+vergleichen
+Ausstellungen und
+Kulturanlässe einbeziehen
+
+Bewusstsein für kulturelle
+Unterschiede
+
+1
+
+1
+
+•
+
+Anhand von Originaltexten,
+Filmen, Nachrichten kulturelle
+Unterschiede verdeutlichen
+und diskutieren
+Rollenspiele
+
+6.1. Persönliches und
+berufliches Umfeld
+
+6.3. Wirtschaft und
+Gesellschaft
+
+4
+
+•
+
+Die Lernenden können:
+
+•
+
+4
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und
+der eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+Höflichkeitskonventionen anwenden (z.B. die
+formalen Anredeformen, korrekte Dankes- und
+Grussformeln)
+
+•
+
+Seite 63
+
+Lehrplan Wirtschaftsmittelschule 2023
+6.6. Literatur und andere
+Künste
+
+4
+
+2
+
+•
+
+•
+•
+
+4
+
+2
+
+6.7 Dokumentation
+interkultureller
+Erfahrung
+
+•
+
+literarische Texte (Kurzgeschichten, Gedichte,
+Theaterstücke, Romane) von unterschiedlicher
+Komplexität, vorzugsweise aus der Literatur des
+zwanzigsten und einundzwanzigsten Jahrhunderts,
+verstehen, einordnen und diskutieren
+Werke aus bildender Kunst, Film und anderen
+Künsten beschreiben, einordnen und diskutieren
+eigene Beobachtungen zu kulturellen Werken und
+Phänomenen vorlegen und Interpretationsansätze
+entwickeln
+Z.B. mithilfe des Europäischen Sprachenportfolios
+interkulturelle Erfahrungen persönlicher und
+beruflicher Natur dokumentieren
+
+anspruchsvollere
+Klassenlektüre
+gemeinsam erarbeiten
+•
+
+Analyse von Genre, Themen,
+Figuren, Aufbau,
+Handlungsort, Sprache
+
+Methodenkompetenzen,
+Lesetechnik, Kreativität
+Neugierde, Selbstmotivation
+Präsentation
+Textinterpretation
+(Bezug zu Deutsch,
+Französisch)
+
+Begleitend zum
+Berufspraktikum konkrete
+Fragen zur Zusammenarbeit
+in einem interkulturellen
+Arbeitsumfeld schriftlich
+beantworten
+eglAnschluss an Rolhhhh
+
+•
+
+Strategien zur
+Zusammenarbeit in einem
+interkulturellen Arbeitsumfeld
+entwickeln
+Bezug zu allen Fächern
+
+Seite 64
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+AKSA/
+KSBA
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+5
+
+20/12
+
+1. Rezeption
+
+Die Lernenden können:
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+•
+•
+
+5
+
+8/7
+
+5
+
+24/18
+
+•
+
+Gesprächspartnern oder
+anderen Sendern von
+Informationen (TV, Radio,
+Hörbeispiel) zuhören,
+verstehen, was gesagt wird
+und gegebenenfalls
+situationsgemäss reagieren
+(z.B. durch Ausführen eines
+Auftrages, Nachfragen oder
+aktives Weiterführen des
+Gesprächs)
+
+Interpretationsstrategien,
+reflexive Fähigkeiten
+Konzentrationsfähigkeit
+(Bezug zu Deutsch,
+Französisch)
+
+Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+
+•
+
+Lesen von anspruchsvolleren
+Zeitungs- und Magazinartikeln
+
+Lesetechniken, Methoden
+des scanning /skimming
+Globalverständnis von
+Texten
+(Bezug zu Deutsch,
+Französisch)
+
+•
+
+über sich selbst Auskunft
+geben
+über ein vorgegebenes
+Thema oder einen
+Gegenstand selbständig und
+verständlich sprechen,
+argumentieren (z.B.
+Bildbeschreibung)
+
+Argumentationsfähigkeit
+(Bezug zu allen Fächern)
+
+1.2. Leseverstehen
+
+•
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+2.1. Mündliche Produktion
+
+8/6
+
+•
+•
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+in Sachinformationen über alltags- oder
+berufsbezogene Themen die Hauptaussagen und
+Einzelinformationen erkennen
+Reden oder Gespräche verstehen
+
+12/5
+
+5
+
+5
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+eine gut verständliche Aussprache pflegen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren
+und Nachfragen beantworten
+
+•
+
+Seite 65
+
+Lehrplan Wirtschaftsmittelschule 2023
+2.2. Mündliche Interaktion
+
+•
+•
+•
+
+5
+
+12/10
+•
+•
+
+2.3.
+
+5
+
+4/2
+
+5
+
+24/18
+
+Sprachmittlung/Medi
+ation (Begriff gemäss
+GER): mündlich aus
+der eigenen oder der
+Zielsprache
+
+•
+
+Mediation von einer Sprache
+zur anderen Sprache,
+Informationen aus
+Diskussionsrunden
+weitergeben
+
+Selbstvertrauen in Bezug auf
+die eigene Kreativität und
+den Umgang mit
+Fragestellungen
+Anteilnahme am
+Tagesgeschehen
+(Bezug zu Deutsch,
+Französisch)
+
+die Regeln der Rechtschreibung und Textgestaltung
+anwenden
+Berichte und andere Textsorten in einem üblichen
+Standardformat schreiben, um Sachinformationen
+weiterzugeben und Handlungen zu begründen
+
+•
+
+Textbausteine erkennen und
+verwenden (linking devices,
+collocations)
+Verschiedene Textsorten (z.B.
+article, email/letter, essay,
+report, review) üben
+
+Textgestaltungskompetenz
+Bewusstsein für
+unterschiedliche
+Sprachebenen
+Selbständigkeit und
+Eigenverantwortung
+(Bezug zu Deutsch,
+Französisch)
+
+in Briefen und Mitteilungen Informationen
+austauschen
+Notizen schreiben
+
+•
+
+Anhand von Musterbriefen
+Grundlagen der
+Korrespondenz (geschäftlich
+und privat) erarbeiten und
+wirksam anwenden
+Verständlichkeit im Austausch
+in Gruppen überprüfen
+
+Kommunikations- und
+Argumentationsfähigkeit
+Umgangsformen (register)
+Sozialkompetenz
+Eigenverantwortung
+(Bezug zu Deutsch,
+Französisch)
+
+3.1. Schriftliche Produktion
+
+•
+
+12/9
+
+12/9
+
+•
+
+wichtige Aussagen zu Themen von persönlichem
+oder aktuellem Interesse (z.B. den Wetterbericht
+oder technische Anweisungen) anderen Personen
+erklärend weitergeben
+
+Die Lernenden können:
+
+3.2. Schriftliche Interaktion
+5
+
+Vertreten der eigenen
+Meinung und der eigenen
+Interessen
+Problemlösungsstrategien
+und Reaktionen auf
+Veränderungen
+Gesprächsführung und
+adäquate Reaktion auf das
+Gegenüber
+Treffen gemeinsamer
+Entscheidungen
+Teamfähigkeit
+Mitverantwortung für die
+anderen
+(Bezug zu Fächern, in denen
+das Vertreten der eigenen
+Meinung ausdrücklich
+erwünscht ist)
+
+3. Schriftliche
+Produktion und
+Interaktion
+
+•
+5
+
+In Partnerarbeit Informationen
+erfragen
+Konversationsstrategien
+erkennen und üben
+Interviews führen, Resultate
+zusammenfassen und
+vorstellen
+Mit einem Gesprächspartner
+über ein vorgegebenes
+Thema diskutieren und
+verhandeln, gemeinsam
+Lösungen oder einen Konsens
+finden
+
+ein breites Spektrum sprachlicher Mittel (Wortschatz,
+Redewendungen, Strukturen) der Situation und dem
+Gegenüber angepasst einsetzen
+an Gesprächen und beruflichen Besprechungen
+teilnehmen, persönliche Meinungen ausdrücken und
+Informationen austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen teilnehmen und dabei die
+eigene Meinung und Reaktion begründen und
+erklären
+Interviews führen, detailliertere Informationen
+einholen und Aussagen zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen
+
+•
+•
+
+•
+•
+•
+•
+
+•
+
+•
+
+Seite 66
+
+Lehrplan Wirtschaftsmittelschule 2023
+5
+
+5
+
+3
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+4.2. Rezeptionsstrategien
+
+•
+
+1
+
+•
+•
+4.3. Produktionsstrategien
+
+5
+
+•
+•
+
+1
+
+4.4. Interaktionsstrategien
+
+•
+•
+
+5
+
+1
+
+5
+
+1
+
+5
+
+1
+
+5
+
+8
+
+Lesestrategien anwenden,
+Querverweise visualisieren
+Sensibilität für die
+verschiedenen Leseziele
+mithilfe von Alltagstexten und
+–situationen fördern
+
+Verständnis von
+Kernpunkten eines Textes
+Kritisch-forschendes Denken
+Umgang mit Komplexität
+(Bezug zu Deutsch,
+Französisch)
+
+•
+
+Textsortenmerkmale erkennen
+und variabel anwenden
+
+Bewusstsein für
+verschiedene schriftliche
+Sprachebenen
+Kulturelle Unterschiede in
+der schriftlichen
+Kommunikation
+(Bezug zu Deutsch,
+Französisch)
+
+•
+•
+
+Rollenspiele
+Diskussionen in kleinen
+Gruppen
+mündliche Berichterstattung
+von einem Geschehen
+Hinweise auf nonverbale und
+paraverbale Kommunikation
+geben
+
+Bedeutung der nonverbalen
+Elemente der
+Kommunikation wie auch der
+passenden Sprachebene
+verstehen und korrekt
+einsetzen
+Fähigkeit zum
+Perspektivenwechsel
+(Bezug zu Deutsch,
+Französisch)
+
+Anhand von Originaltexten,
+Filmen, Nachrichten kulturelle
+Unterschiede verdeutlichen
+und diskutieren
+
+Kommunikationsfähigkeit,
+Sozialkompetenzen,
+Umgangsformen
+Aufgeschlossenheit und
+Neugier gegenüber einer
+anderen Kultur
+(Bezug zu allen anderen
+Fächern)
+
+eine Vielfalt von Verstehensstrategien einsetzen
+(z.B. beim Hören und Lesen Schlüsselwörter
+erkennen oder Wörter aus dem Kontext
+erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien adäquat
+anwenden
+
+•
+
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu
+erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+Gespräche über vertraute oder persönlich
+interessierende Themen führen
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+•
+
+•
+•
+
+5. Soziokulturelle
+Merkmale
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventio
+nen
+
+6. Kultur und
+interkulturelle
+Verständigung
+
+Die Lernenden können:
+•
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und
+der eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+
+•
+
+Die Lernenden können:
+
+Seite 67
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+5
+
+5
+
+1
+
+6.1. Persönliches und
+berufliches Umfeld
+
+•
+
+Erfahrungen aus ihrem gewohnten Umfeld mit
+Berichten über ähnliche Ereignisse oder Situationen
+aus fremden Kulturen vergleichen
+
+•
+
+Medien, Bildgeschichten,
+Rollenspiele einsetzen
+
+Selbstbewusstsein,
+Selbstmotivation,
+Lernstrategien,
+Umgangsformen
+
+6.2. Zeitgeschehen und
+Medien
+
+•
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der
+Sachverhalte in der eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+•
+
+Nachrichtensendungen aus
+verschiedenen Medien
+vergleichen, diskutieren
+Reden analysieren und
+diskutieren
+
+Medienbildung
+Informations- und
+Kommunikationstechnologie
+n (IKT- Kompetenzen)
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+mit entsprechenden Erscheinungen im Bereich der
+Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+•
+
+Firmenpräsentationen,
+Interviews, Geschäftsporträts,
+Leitbilder einbringen
+Unternehmen, Produkt oder
+Dienstleistungen präsentieren
+
+Kommunikationsfähigkeit
+Arbeiten mit Statistiken
+(Bezug zu allen anderen
+Fächern)
+
+1
+•
+6.3. Wirtschaft und
+Gesellschaft
+
+5
+
+5
+
+5
+
+1
+
+•
+
+•
+
+•
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit anderen Ländern der
+Zielsprache vergleichen
+
+•
+
+Verschiedene Staatsformen
+und Rechtswesen vergleichen
+
+Staatsformen USA, England,
+englischsprachiger Länder
+sowie deren
+Bildungssysteme und
+Rechtsformen diskutieren
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+•
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von
+Wissenschaft, Umwelt und Kultur erkennen
+
+•
+
+Kulturelle Anlässe
+verschiedener Länder
+vergleichen
+Ausstellungen und
+Kulturanlässe einbeziehen
+
+Bewusstsein für kulturelle
+Unterschiede
+
+literarische Texte (Kurzgeschichten, Gedichte,
+Theaterstücke, Romane) von unterschiedlicher
+Komplexität, vorzugsweise aus der Literatur des
+zwanzigsten und einundzwanzigsten Jahrhunderts,
+verstehen, einordnen und diskutieren
+ca. 3 - 4 ganze literarische Werke (bzw.
+Textausschnitte aus solchen) inhaltlich beschreiben
+und in ihrem gesellschaftlichen, geschichtlichen und
+kulturellen Umfeld situieren
+Werke aus bildender Kunst, Film und anderen
+Künsten beschreiben, einordnen und diskutieren
+eigene Beobachtungen zu kulturellen Werken und
+Phänomenen vorlegen und Interpretationsansätze
+entwickeln
+
+•
+
+Individuelle Lektüre (alleine
+oder in Gruppen) und
+eigenständige
+Auseinandersetzung mit den
+Texten und ihrem
+gesellschaftlichen,
+geschichtlichen und
+kulturellen Umfeld
+Analyse von Genre, Themen,
+Figuren, Aufbau,
+Handlungsort, Sprache
+
+Methodenkompetenzen,
+Lesetechnik, Kreativität
+Neugierde, Selbstmotivation
+
+6.6. Literatur und andere
+Künste
+
+•
+
+•
+5
+
+•
+
+6.4. Staat und Recht
+1
+
+1
+
+•
+
+2
+•
+•
+
+•
+
+•
+
+Präsentation
+Textinterpretation
+Bezug zu Deutsch,
+Französisch)
+
+Seite 68
+
+Lehrplan Wirtschaftsmittelschule 2023
+6.7 Dokumentation
+interkultureller
+Erfahrung
+
+5
+
+1
+
+•
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit anderen Ländern der
+Zielsprache vergleichen und auffällige Unterschiede
+festhalten (vgl. 6.4)
+
+Verschiedene Staatsformen
+und Rechtswesen miteinander
+vergleichen und deren
+Ursprünge ergründen
+Wenn möglich praktische
+Beispiele beiziehen:
+•
+anstehende
+Präsidentschaftswahlen
+in den USA oder Wahlen
+in Grossbritannien
+•
+politische Entwicklungen
+in Afrika, Asien und
+anderen mit
+englischsprachigen
+Ländern assoziierte
+Gebiete (Stichwort
+‘Partition’, ‘Apartheid’
+etc.)
+
+•
+
+Staatsformen USA, England,
+englischsprachiger Länder
+sowie deren
+Bildungssysteme und
+Rechtsformen diskutieren
+Bezug zu vielen
+geisteswissenschaftlichen
+Fächern
+
+Seite 69
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+AKSA/
+KSBA
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+6
+
+9/11
+
+1. Rezeption
+
+Die Lernenden können:
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+•
+
+•
+
+in Sachinformationen über alltags- oder
+berufsbezogene Themen die Hauptaussagen und
+Einzelinformationen erkennen
+Reden oder Gespräche verstehen
+
+Gesprächspartnern oder
+anderen Sendern von
+Informationen (TV, Radio,
+Hörbeispiel) zuhören,
+verstehen, was gesagt wird
+und gegebenenfalls
+situationsgemäss reagieren
+(z.B. durch Ausführen eines
+Auftrages, Nachfragen oder
+aktives Weiterführen des
+Gesprächs)
+
+Interpretationsstrategien,
+reflexive Fähigkeiten
+Konzentrationsfähigkeit
+(Bezug zu allen anderen
+Fächern)
+
+1.2. Leseverstehen
+
+•
+
+Texte nach gewünschten Informationen durchsuchen
+
+•
+
+Neben der Lektüre von
+anspruchsvolleren Zeitungsund Magazinartikeln (z. B. aus
+The Guardian, The
+Economist) auch Lektüre von
+fiktionalen Texten
+
+Lesetechniken, Methoden
+des scanning /skimming
+Globalverständnis von
+Texten
+(Bezug Deutsch,
+Französisch)
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können:
+•
+
+Literarische Texte oder
+Textausschnitte inhaltlich
+beschreiben und Auskunft
+geben über ihren Bezug zu
+anderen Texten / literarischen
+Werken sowie über deren
+gesellschaftliche,
+geschichtliche und kulturelle
+Bedeutung
+
+Wege zur Selbstkontrolle der
+Aussprache
+Selbstvertrauen beim
+Anwenden und Sprechen
+einer Fremdsprache
+Argumentationsfähigkeit
+Einordnen von spezifischen
+Aspekten ins grosse Ganze
+
+•
+
+5/6
+
+6
+
+4/5
+
+6
+
+12/17
+
+2.1. Mündliche Produktion
+
+6
+
+4/6
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+•
+•
+
+eine gut verständliche Aussprache pflegen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren
+und Nachfragen beantworten
+
+Seite 70
+
+Lehrplan Wirtschaftsmittelschule 2023
+2.2. Mündliche Interaktion
+
+•
+•
+•
+
+6
+
+6/8
+•
+•
+
+2.3.
+6
+
+2/3
+
+6
+
+6/16
+
+Sprachmittlung/Medi
+ation (Begriff gemäss
+GER): mündlich aus
+der eigenen oder der
+Zielsprache
+
+•
+
+6
+
+3
+
+Mediation von einer Sprache
+zur anderen Sprache,
+Informationen aus
+Diskussionsrunden
+weitergeben
+
+Selbstvertrauen in Bezug auf
+die eigene Kreativität und
+den Umgang mit
+Fragestellungen
+Anteilnahme am
+Tagesgeschehen
+
+die Regeln der Rechtschreibung und Textgestaltung
+anwenden
+Berichte und andere Textsorten in einem üblichen
+Standardformat schreiben, um Sachinformationen
+weiterzugeben und Handlungen zu begründen
+
+•
+
+Textbausteine erkennen und
+verwenden (linking devices,
+collocations)
+
+Textgestaltungskompetenz
+Bewusstsein für
+unterschiedliche
+Sprachebenen
+Selbständigkeit und
+Eigenverantwortung
+(Bezug zu Deutsch und
+Französisch)
+
+in Briefen und Mitteilungen Informationen
+austauschen
+Notizen schreiben
+
+•
+
+Zusammenfassungen und
+Reviews von literarischen
+Werken
+Verständlichkeit im Austausch
+in Gruppen überprüfen
+
+Kommunikations- und
+Argumentationsfähigkeit
+Umgangsformen (register)
+Sozialkompetenz
+Eigenverantwortung
+(Bezug zu Deutsch und
+Französisch)
+
+3.1. Schriftliche Produktion
+
+•
+
+3.2. Schriftliche Interaktion
+3/8
+
+•
+
+wichtige Aussagen zu Themen von persönlichem
+oder aktuellem Interesse (z.B. den Wetterbericht
+oder technische Anweisungen) anderen Personen
+erklärend weitergeben
+
+Die Lernenden können:
+
+3/8
+
+6
+
+Vertreten der eigenen
+Meinung und der eigenen
+Interessen
+Problemlösungsstrategien
+und Reaktionen auf
+Veränderungen
+Gesprächsführung und
+adäquate Reaktion auf das
+Gegenüber
+Treffen gemeinsamer
+Entscheidungen
+Teamfähigkeit
+Mitverantwortung für die
+anderen
+(Bezug zu Fächern, in denen
+das Vertreten der eigenen
+Meinung ausdrücklich
+erwünscht ist)
+
+•
+
+3. Schriftliche
+Produktion und
+Interaktion
+
+•
+6
+
+In Partnerarbeit Informationen
+erfragen
+Interviews führen, Resultate
+zusammenfassen und
+vorstellen
+In einem Prüfungsgespräch
+über ein vorgegebenes
+Thema (z.B. literarischer Text)
+diskutieren und verhandeln
+
+ein breites Spektrum sprachlicher Mittel (Wortschatz,
+Redewendungen, Strukturen) der Situation und dem
+Gegenüber angepasst einsetzen
+an Gesprächen und beruflichen Besprechungen
+teilnehmen, persönliche Meinungen ausdrücken und
+Informationen austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen teilnehmen und dabei die
+eigene Meinung und Reaktion begründen und
+erklären
+Interviews führen, detailliertere Informationen
+einholen und Aussagen zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen
+
+•
+•
+
+4. Sprachreflexion und
+Strategien
+
+•
+•
+
+•
+
+Die Lernenden können:
+
+Seite 71
+
+Lehrplan Wirtschaftsmittelschule 2023
+4.2. Rezeptionsstrategien
+
+6
+
+1
+
+•
+
+•
+•
+4.3. Produktionsstrategien
+
+6
+
+•
+•
+
+1
+
+4.4. Interaktionsstrategien
+
+•
+•
+
+6
+
+1
+
+6
+
+1
+
+6
+
+1
+
+6
+
+12
+
+6
+
+1
+
+Lesestrategien anwenden,
+Querverweise visualisieren
+Sensibilität für die
+verschiedenen Leseziele
+mithilfe von Alltagstexten und
+–situationen fördern
+
+Verständnis von
+Kernpunkten eines Textes
+Kritisch-forschendes Denken
+Umgang mit Komplexität
+(Bezug Deutsch,
+Französisch)
+
+•
+
+Textsortenmerkmale erkennen
+und variabel anwenden
+
+Bewusstsein für
+verschiedene schriftliche
+Sprachebenen
+Kulturelle Unterschiede in
+der schriftlichen
+Kommunikation
+(Bezug Deutsch,
+Französisch)
+
+•
+•
+
+Rollenspiele
+Diskussionen in kleinen
+Gruppen
+Berichterstattung von einem
+Geschehen
+Hinweise auf nonverbale und
+paraverbale Kommunikation
+geben
+
+Bedeutung der nonverbalen
+Elemente der
+Kommunikation wie auch der
+passenden Sprachebene
+verstehen und korrekt
+einsetzen
+Fähigkeit zum
+Perspektivenwechsel
+(Bezug Deutsch,
+Französisch)
+
+•
+
+Anhand von Originaltexten,
+Filmen, Nachrichten kulturelle
+Unterschiede verdeutlichen
+und diskutieren
+
+Kommunikationsfähigkeit,
+Sozialkompetenzen,
+Umgangsformen
+Aufgeschlossenheit und
+Neugier gegenüber einer
+anderen Kultur
+Bezug zu allen anderen
+Fächern)
+
+•
+
+Medien, Bildgeschichten,
+Rollenspiele einsetzen
+
+Selbstbewusstsein,
+Selbstmotivation,
+Lernstrategien,
+Umgangsformen
+
+eine Vielfalt von Verstehensstrategien einsetzen
+(z.B. beim Hören und Lesen Schlüsselwörter
+erkennen oder Wörter aus dem Kontext
+erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien adäquat
+anwenden
+
+•
+
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu
+erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+Gespräche über vertraute oder persönlich
+interessierende Themen führen
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+•
+
+•
+•
+
+5. Soziokulturelle
+Merkmale
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventio
+nen
+
+6. Kultur und
+interkulturelle
+Verständigung
+6.1. Persönliches und
+berufliches Umfeld
+
+Die Lernenden können:
+•
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und
+der eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+
+Die Lernenden können:
+•
+
+Erfahrungen aus ihrem gewohnten Umfeld mit
+Berichten über ähnliche Ereignisse oder Situationen
+aus fremden Kulturen vergleichen
+
+Seite 72
+
+Lehrplan Wirtschaftsmittelschule 2023
+6.2. Zeitgeschehen und
+Medien
+6
+
+•
+
+1
+•
+6.3. Wirtschaft und
+Gesellschaft
+
+6
+
+6
+
+6
+
+1
+
+•
+
+•
+
+•
+
+Unternehmen, Produkt oder
+Dienstleistungen präsentieren
+
+Kommunikationsfähigkeit
+Arbeiten mit Statistiken
+Bezug zu vbr
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+mit entsprechenden Erscheinungen im Bereich der
+Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+•
+
+•
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit anderen Ländern der
+Zielsprache vergleichen
+
+•
+
+Verschiedene Staatsformen
+und Rechtswesen vergleichen
+
+Staatsformen USA, England,
+englischsprachiger Länder
+sowie deren
+Bildungssysteme und
+Rechtsformen diskutieren
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+•
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von
+Wissenschaft, Umwelt und Kultur erkennen
+
+•
+
+Kulturelle Anlässe
+verschiedener Länder
+vergleichen
+Ausstellungen und
+Kulturanlässe einbeziehen
+
+Bewusstsein für kulturelle
+Unterschiede
+
+literarische Texte (Kurzgeschichten, Gedichte,
+Theaterstücke, Romane) von unterschiedlicher
+Komplexität, vorzugsweise aus der Literatur des
+zwanzigsten und einundzwanzigsten Jahrhunderts,
+verstehen, einordnen und diskutieren
+ca. 3 - 4 ganze literarische Werke (bzw.
+Textausschnitte aus solchen) inhaltlich beschreiben
+und in ihrem gesellschaftlichen, geschichtlichen und
+kulturellen Umfeld situieren
+Werke aus bildender Kunst, Film und anderen
+Künsten beschreiben, einordnen und diskutieren
+eigene Beobachtungen zu kulturellen Werken und
+Phänomenen vorlegen und Interpretationsansätze
+entwickeln
+
+•
+
+Individuelle Lektüre (alleine
+oder in Gruppen) und
+eigenständige
+Auseinandersetzung mit den
+Texten und ihrem
+gesellschaftlichen,
+geschichtlichen und
+kulturellen Umfeld
+Analyse von Genre, Themen,
+Figuren, Aufbau,
+Handlungsort, Sprache
+
+Methodenkompetenzen,
+Lesetechnik, Kreativität
+Neugierde, Selbstmotivation
+
+6.6. Literatur und andere
+Künste
+
+•
+
+•
+6
+
+Medienbildung
+Informations- und
+Kommunikationstechnologie
+n (IKT- Kompetenzen)
+
+•
+
+6.4. Staat und Recht
+1
+
+1
+
+Nachrichtensendungen aus
+verschiedenen Medien
+vergleichen, diskutieren
+Reden analysieren und
+diskutieren
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der
+Sachverhalte in der eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+5
+•
+•
+
+•
+
+•
+
+Präsentation
+Textinterpretation
+(Bezug Deutsch,
+Französisch)
+
+Seite 73
+
+Lehrplan Wirtschaftsmittelschule 2023
+6.7 Dokumentation
+interkultureller
+Erfahrung
+
+6
+
+2
+
+•
+
+Kritische Auseinandersetzung mit literarischem
+Kanon sowie zeitgenössischer Literatur aus allen mit
+den englischsprachigen Sprachräumen assoziierten
+Ländern (vgl. 6.6)
+
+•
+
+Lektüre und Dokumentation
+der kritischen
+Auseinandersetzung
+(mündliche Präsentationen
+oder Erstellung von Dossiers)
+von Texten aus Afrika, Indien,
+Hongkong, Jamaica und
+vielen weiteren
+englischsprachigen Ländern
+mit kolonialem Hintergrund
+oder andersartig mit den
+englischen Sprachräumen
+verbundenen Ländern
+
+Auseinandersetzung mit und
+Analyse von (bei uns) wenig
+bekannter Literatur
+Bezug zum Fach
+Französisch aufgrund
+vergleichbarer kolonialer
+Erfahrungen
+
+Seite 74
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Fach Mathematik
+1. Allgemeines
+Grundlagen
+
+- Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+- Rahmenlehrplan für die Berufsmaturität 2012
+1. Sem.
+
+Lektionenverteilung
+Schlussprüfung
+
+3
+
+2. Sem.
+3
+
+Schriftliche Prüfung, 120 Minuten
+
+3. Sem.
+2
+
+4. Sem.
+
+5. Sem.
+
+2
+
+Einbezug in Abschlusszertifikate
+
+3
+
+6. Sem.
+3
+
+BM
+
+2. Allgemeine Bildungsziele
+Mathematik im Grundlagenbereich vermittelt fachspezifische und fachübergreifende Kenntnisse, Fähigkeiten und Fertigkeiten. Das Fach leitet die Lernenden an,
+Problemstellungen zu analysieren, zu bearbeiten und zu lösen. Dadurch werdenexaktes und folgerichtiges Denken, kritisches Urteilen sowie präziser
+Sprachgebrauch ebenso wie geistige Beweglichkeit, Konzentrationsfähigkeit und Ausdauer geübt. Durch die Förderung des mathematisch-logischen Denkens
+leistet die Mathematik einen wesentlichen Beitrag zu Bildung und Kultur.
+Der Unterricht macht die Lernenden mit den spezifischen Methoden der Mathematik vertraut. Die heutigen technischen Hilfsmittel (Taschenrechner, Computer)
+erlauben die Visualisierung der Mathematik und unterstützen die Erforschung von mathematischen Sachverhalten. Es werden Fertigkeiten erlernt, die auf andere
+Situationen übertragen und in anderen Wissenschaftsbereichen angewendet werden können.
+Mathematik im Grundlagenbereich fördert insbesondere auch Kompetenzen wie Abstrahieren, Argumentieren und experimentelles Problemlösen und schafft
+damit bei den Lernenden das für ein Fachhochschulstudium erforderliche mathematische Verständnis.
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+•
+
+Reflexive Fähigkeiten: differenzierend und kritisch denken und urteilen; logisch argumentieren;mathematische Modelle (Formeln, Gleichungen,
+Funktionen, geometrische Skizzen, strukturierte Darstellungen, Ablaufpläne) in überfachlichen Anwendungen darstellen und kritisch reflektieren
+
+•
+
+Sprachkompetenz: über die Mathematik als formale Sprache die allgemeine Sprachkompetenz in Wort und Schrift weiterentwickeln; umgangssprachliche
+Aussagen in die mathematische Fachsprache übersetzen und umgekehrt; sich in der interdisziplinären Auseinandersetzung mit Fachleuten und Laien
+sprachlich gewandt und verständlich ausdrücken
+
+•
+
+Arbeits-und Lernverhalten: Beharrlichkeit, Sorgfalt, Konzentrationsfähigkeit, Exaktheit und Problemlöseverhalten durch mathematische Strenge
+weiterentwickeln und sich neues Wissen mit Neugier und Leistungsbereitschaft aneignen
+
+Seite 75
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+4. Lerngebiete und fachliche Kompetenzen
+Sem.
+
+Richtwerte
+Lektionen
+
+1.
+
+20
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Grundlagen Algebra
+und Arithmetik
+
+Die Lernenden können
+
+1.1. Grundlagen
+
+•
+
+den Aufbau der Zahlen verstehen und Zahlen nach
+Zahlenarten klassieren
+
+•
+
+Zahlenmengen, insbesondere Intervalle, notieren und
+mit Hilfe der Zahlengeraden visualisieren
+
+4
+
+1.2. Potenzen
+
+16
+
+•
+
+Grundoperationen in verschiedenen Zahlenmengen
+unter Einhaltung der Regeln durchführen
+
+•
+
+algebraische Terme unter Einhaltung der Regeln für
+die Grundoperationen umformen
+
+•
+
+einfache Polynome 2. Grades in Linearfaktoren
+zerlegen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+•
+
+•
+
+Aufbau der Zahlen:
+Vorzeichen, Betrag, Rundung,
+Ordnungsrelationen und
+Zahlenarten (N, Z, Q, R)
+Darstellung von Mengen
+(beschreibende und
+aufzählende Form, Intervalle)
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Kurze Repetition der
+Grundlagen aus der
+Bezirksschule
+Zwingende Grundlagen für
+die Mathematik an der WMS
+
+•
+
+Grundoperationen und
+Rechenregeln
+(Vorzeichenregeln, Hierarchie
+der Operationen)
+
+•
+
+Algebraische
+Termumformungen:
+Terme zusammenfassen,
+kürzen, erweitern,
+ausmultiplizieren,
+ausklammern, vereinfachen,
+…
+
+•
+
+Zerlegung von einfachen
+Polynomen 2. Grades in
+Linearfaktoren (Faktorisieren,
+ohne Polynomdivision)
+
+• die Potenzgesetze mit ganzzahligen Exponenten
+verstehen und auf einfache Beispiele anwenden
+
+•
+
+Potenzen mit ganzzahligen
+Exponenten
+
+üben der rechnerischen
+Grundfertigkeiten
+
+• die Hierarchie der Operationen erkennen und
+anwenden
+
+•
+
+Potenzgesetze
+
+•
+
+Quadratwurzeln
+
+Grundlage für Differential-,
+Zinseszins- und
+Rentenrechnung
+
+•
+
+Potenzen von Summen,
+Pascal‘sches Dreieck
+
+Stellenwertsysteme
+(Dezimal-, Dualsystem)
+
+Seite 76
+
+Lehrplan Wirtschaftsmittelschule 2023
+1.
+
+20
+
+2. Gleichungen
+
+Die Lernenden können
+
+2.1. Grundlagen
+
+•
+
+gegebene Sachverhalte im wirtschaftlichen Kontext
+als Gleichung formulieren
+
+•
+
+algebraische Äquivalenz erklären und anwenden
+
+•
+
+lineare und einfache nicht-lineare Gleichungen
+erkennen und lösen
+
+•
+
+5
+
+2.2. Quadratische
+Gleichungen
+
+15
+
+nicht-lineare Gleichungen mit
+einem Solver lösen
+
+•
+
+lineare und einfache nichtlineare Gleichungen sowohl
+abstrakt als auch in
+wirtschaftlichem Kontext
+
+•
+
+Lösungs- und Umformungsmethoden zielführend
+einsetzen und Lösungen überprüfen
+
+Einfache nicht-lineare
+Gleichungen, die auf lineare
+Gleichungen führen
+
+•
+
+Äquivalenz-, Gewinn- und
+Verlustumformungen
+
+•
+
+quadratische Gleichungen lösen
+
+•
+
+quadratische Gleichungen
+
+Satz von Vieta
+
+•
+
+beliebige Polynome 2. Grades in Linearfaktoren
+zerlegen
+
+•
+
+quadratisches Ergänzen
+
+•
+
+die Lösbarkeit anhand der Diskriminante diskutieren
+
+•
+
+Zerlegung von Polynomen
+2. Grades in Linearfaktoren
+
+Anwendungsaufgaben
+(Optik: Linsengleichung,
+Goldener Schnitt, …)
+
+•
+
+Herleitung der Lösungsformel
+
+•
+
+Diskussion der Lösbarkeit
+(Diskriminante)
+
+Einfache quadratische
+Gleichungen mit
+Formvariablen
+
+Seite 77
+
+Lehrplan Wirtschaftsmittelschule 2023
+1.
+
+20
+
+3. Funktionen
+
+Die Lernenden können
+
+3.1. Grundlagen
+
+•
+
+reelle Funktionen als Zuordnung/Abbildung zwischen
+dem reellen Definitionsbereich und dem reellen
+Wertebereich verstehen und erläutern
+
+•
+
+Funktionsbegriff sowohl
+abstrakt als auch anhand
+praktischer Beispiele
+
+Einsatz geeigneter
+Computersoftware (z.B.
+Geogebra)
+
+•
+
+mit Funktionen beschreiben, wie sich Änderungen
+einer Grösse auf eine abhängige Grösse auswirken
+und damit auch den Zusammenhang als Ganzes
+erfassen
+
+•
+
+Praktische
+Anschauungsbeispiele aus
+verschiedenen Bereichen
+(Wirtschaft, Biologie,
+Chemie, …)
+
+•
+
+reelle Funktionen verbal, tabellarisch, grafisch und
+(stückweise) analytisch mit beliebigen Symbolen für
+Argumente und Werte lesen und interpretieren
+
+verschiedene Notationen:
+Zuordnungsvorschrift
+x ↦ y = f(x)
+Funktionsgleichung
+mit 𝑦𝑦 = 𝑓𝑓(𝑥𝑥)
+Funktionsterm f(x)
+
+•
+
+lineare Funktion sowohl
+abstrakt als auch anhand
+praktischer Beispiele
+
+Grundlagen für lineare
+Optimierung / Fixkosten,
+Erlös-und Kostenfunktion
+
+•
+
+Gerade als Graph einer
+linearen Funktion
+
+Preis-Absatz-Funktion
+
+•
+
+Steigung (Differenzenquotient)
+und Achsenabschnitte
+
+•
+
+Bestimmung der
+Geradengleichung bzw. der
+Funktionsgleichung einer
+linearen Funktion
+
+•
+
+Schnittprobleme
+
+10
+
+3.2. Lineare Funktionen
+
+10
+
+•
+
+Funktionsgleichung, Wertetabelle und Graph
+kontextspezifisch anwenden
+
+•
+
+anhand der Gleichung einer elementaren Funktion
+deren Graphen skizzieren und umgekehrt anhand
+des Graphen die Funktionsgleichung bestimmen
+
+•
+
+) in verschiedenen
+reelle Funktionen(
+Notationenlesen und schreiben
+
+•
+
+den Graphen einer linearen Funktion als Gerade in
+der kartesischen Ebene darstellen
+
+•
+
+die Koeffizienten der Funktionsgleichung geometrisch
+interpretieren (Steigung, Achsenabschnitt)
+
+•
+
+die Funktionsgleichung einer Geraden aufstellen
+
+•
+
+Schnittpunkte von Funktionsgraphen grafisch
+bestimmen und berechnen
+
+•
+
+lineare Funktionen aus wirtschaftlichem
+Kontext herleiten
+
+•
+
+Probleme der vollkommenen Konkurrenz mit linearen
+Funktionen für Angebot und Nachfrage modellieren
+und algebraisch lösen
+
+•
+
+Graphen von Funktionen im
+kartesischen
+Koordinatensystem
+
+Normale einer Gerade
+
+Seite 78
+
+Lehrplan Wirtschaftsmittelschule 2023
+2.
+
+9
+
+4. Wurzeln
+
+Die Lernenden können
+
+4.1. Wurzeln und
+Potenzen mit rationalen
+Exponenten
+
+• Wurzeln als Potenzen mit rationalen Exponenten
+schreiben
+
+•
+
+Potenzen mit rationalen
+Exponenten
+
+üben der rechnerischen
+Grundfertigkeiten
+
+• die Potenzgesetze mit rationalen Exponenten
+verstehen und auf einfache Beispiele anwenden
+
+•
+
+Wurzeln
+
+•
+
+Potenzgesetze für Potenzen
+mit rationalen Exponenten
+
+Potenzen mit reellen
+Exponenten
+
+•
+
+Lösen von elementaren
+Potenzgleichungen mit
+rationalen Exponenten
+
+• elementare Potenzgleichungen mit rationalen
+Exponenten lösen
+
+9
+
+2.
+
+21
+
+21
+
+5. Gleichungssysteme
+
+Die Lernenden können
+
+5.1. Lineare
+Gleichungssysteme
+
+•
+
+gegebene Sachverhalte im wirtschaftlichen Kontext
+als Gleichungssystem formulieren
+
+•
+
+Lösungs- und Umformungsmethoden zielführend
+einsetzen und Lösungen überprüfen
+
+•
+
+ein lineares Gleichungssystem lösen
+
+•
+
+die Lösungsmenge eines linearen
+Gleichungssystems mit zwei Variablen grafisch
+veranschaulichen und interpretieren
+
+Auflösen der
+Zinseszinsformel nach dem
+Zinssatz
+Bestimmung der
+prozentualen Zu-/Abnahme
+pro Einheit bei
+exponentiellem Wachstum
+
+•
+
+lineare Gleichungssysteme
+sowohl abstrakt als auch in
+wirtschaftlichem Kontext
+
+Einsatz geeigneter
+Computersoftware (z.B.
+Geogebra)
+
+•
+
+verschiedene
+Lösungsmethoden:
+- Einsetzmethode
+- Additionsmethode
+
+Gaussalgorithmus
+
+•
+
+Diskussion der Lösbarkeit bei
+linearen Gleichungssystemen
+mit zwei Variablen
+
+Determinantenmethode
+einfache nicht-lineare
+Gleichungssysteme
+über- und unterbestimmte
+lineare Gleichungssysteme
+
+Seite 79
+
+Lehrplan Wirtschaftsmittelschule 2023
+2.
+
+21
+
+6. Quadratische
+Funktionen
+6.1. Quadratische
+Funktionen
+
+Die Lernenden können
+•
+
+den Graphen einer quadratischen Funktion als
+Parabel 2. Ordnung visualisieren
+
+•
+
+die verschiedenen Darstellungsformen der Funktion
+geometrisch interpretieren
+
+•
+
+Schnittpunkte von Funktionsgraphen grafisch und
+rechnerisch bestimmen
+
+15
+
+6.2. Optimierungsprobleme
+6
+
+•
+
+einfache quadratische Extremalprobleme lösen
+
+•
+
+quadratische Funktion
+
+•
+
+Nullstellen- und
+Scheitelpunktsform mit
+Diskussion der Parameter
+(Parabelöffnung, Nullstellen,
+Scheitelpunkt,
+Achsenabschnitte,…)
+
+•
+
+Verschiebungen im
+Koordinatensystem
+
+•
+
+Schnittpunkte von Geraden
+und Parabeln
+
+•
+
+Schnittpunkte von zwei
+Parabeln
+
+•
+
+Lösung quadratischer
+Extremalprobleme mittels
+Bestimmung des
+Scheitelpunkts
+
+Einsatz geeigneter
+Computersoftware (z.B.
+Geogebra)
+Spiegelung von Parabeln
+Praktische
+Anschauungsbeispiele aus
+verschiedenen Bereichen
+(Wirtschaft, Physik, …)
+Z.B. Wurfparabel,
+Preisabsatzfunktion,…
+
+Optimierung
+Preisabsatzfunktion
+Statistik: Lineare Regression
+(Abstandsminimierung)
+
+Seite 80
+
+Lehrplan Wirtschaftsmittelschule 2023
+3.
+
+18
+
+7. Datenanalyse
+
+Die Lernenden können
+
+7.1. Grundlagen
+
+•
+
+Grundbegriffe der Datenanalyse erklären
+
+•
+
+Datengewinnung und -qualität diskutieren
+
+•
+
+3
+
+7.2. Diagramme
+
+6
+
+7.3. Masszahlen
+
+Grundbegriffe:
+Grundgesamtheit, Urliste,
+Stichprobe,
+Stichprobenumfang, Rang
+
+•
+
+Datengewinnung und -qualität
+(z.B.: Relevanz, Genauigkeit,
+Aktualität, Kohärenz, …)
+
+•
+
+univariate Daten charakterisieren, ordnen, klassieren
+und visualisieren
+
+•
+
+univariate Daten (kategorial,
+diskret, stetig)
+
+•
+
+Diagramme charakterisieren und interpretieren
+
+•
+
+Rangliste, Klasseneinteilung
+
+•
+
+bivariate Daten charakterisieren, visualisieren und
+interpretieren
+
+•
+
+•
+
+entscheiden, wann welches Diagramm angemessen
+ist
+
+Visualisierungen:
+Balkendiagramm,
+Kuchendiagramm,
+Histogramm, Boxplot
+
+•
+
+Diagramme charakterisieren:
+symmetrisch, schief,
+unimodal/multimodal
+
+•
+
+bivariate Daten:
+lineare Regression
+
+Darstellung von Daten mit
+Hilfe geeigneter Software
+Kritischer Aktualitätsbezug
+(veröffentlichte Statistiken
+aus Zeitungen oder vom
+BFS)
+IDAF, POU
+Üben an aktuellen Beispielen
+
+•
+
+Lagemasse und Streumasse berechnen,
+interpretieren sowie auf ihre Plausibilität hin prüfen
+
+•
+
+Lagemasse:
+Mittelwert, Median, Modus
+
+Auswertung von Daten mit
+Hilfe geeigneter Software
+
+•
+
+entscheiden, wann welche Masszahl relevant ist
+
+•
+
+Streumasse:
+Varianz,
+Standardabweichung,
+Quartilsdifferenz
+
+Üben an aktuellen Beispielen
+
+•
+
+Korrelation/Regression:
+Kovarianz, pearsonscher
+Korrelationskoeffizient
+
+9
+
+Seite 81
+
+Lehrplan Wirtschaftsmittelschule 2023
+3.
+
+6
+
+8. Potenz- und
+Wurzelfunktion
+
+Die Lernenden können
+
+8.1. Grundlagen
+
+•
+
+die Wurzelfunktion als Umkehrfunktion einer
+Potenzfunktion mit natürlichen Exponenten
+berechnen, interpretieren und grafisch darstellen
+
+•
+
+Potenzfunktion mit rationalen Exponenten erkennen
+
+6
+
+3.
+
+16
+
+9. Exponentialfunktion
+
+Die Lernenden können
+
+9.1. Exponentialfunktion
+
+•
+
+Exponentialfunktionen in Anwendungsbeispielen
+erkennen und zur Problemlösung beiziehen
+
+•
+
+die Koeffizienten in der Funktionsgleichung einer
+Exponentialfunktion interpretieren
+
+•
+
+Wachstums- , Zerfalls- und Sättigungsprozesse mit
+Hilfe der natürlichen Exponentialfunktion beschreiben
+
+12
+
+9.2. Zinsrechnung
+4
+
+•
+
+die Grundformel der Zinseszinsrechnung anwenden
+
+•
+
+Potenzfunktionen mit ganzen
+und rationalen Exponenten
+
+•
+
+Umkehrfunktion
+
+•
+
+graphischer Zusammenhang
+zwischen Funktion und
+Umkehrfunktion
+
+•
+
+Wurzelfunktion
+
+•
+
+die Koeffizienten a, b und c
+der Exponentialfunktion f: x ↦
+y = b ⋅ ax + c interpretieren
+
+•
+
+in konkreten Problemen die
+Funktionsgleichung aufstellen
+und auswerten
+
+Vorbereitung für
+Differentialrechnung und
+Wirtschaftsmathematik
+
+Populationsmodelle
+Aktualitätsbezug (z.B.
+Weltbevölkerung, globale
+Erwärmung,…)
+Grundlagen für
+Finanzmathematik
+(Zinseszins,
+Rentenrechnung)
+
+•
+
+Wachstums-, Zerfalls- und
+Sättigungsprozesse
+
+•
+
+die eulersche Zahl als Basis
+einer Exponentialfunktion
+
+Stetiges Wachstum
+
+•
+
+jährliche Verzinsung
+
+unterjährige Verzinsung
+Grenzübergang: Stetige
+Verzinsung
+Rechnungswesen
+
+Seite 82
+
+Lehrplan Wirtschaftsmittelschule 2023
+4.
+
+18
+
+10. Logarithmusfunktion
+
+Die Lernenden können
+
+10.1. Logarithmus
+
+•
+
+eine Exponentialgleichung in die entsprechende
+Logarithmusgleichung umschreiben und umgekehrt
+
+•
+
+die Logarithmengesetze bei Berechnungen
+anwenden
+
+•
+
+mit Logarithmen in verschiedenen Basen numerisch
+rechnen
+
+9
+
+6
+
+12
+
+12
+
+Logarithmus als Lösung einer
+Exponentialgleichung:
+𝑎𝑎 𝑥𝑥 = 𝑏𝑏 ⇔ 𝑥𝑥 = 𝑙𝑙𝑙𝑙𝑙𝑙𝑎𝑎 (𝑏𝑏), 𝑎𝑎, 𝑏𝑏 ∈
+ℝ+ , 𝑎𝑎 ≠ 1
+
+•
+
+Logarithmusfunktion als
+Umkehrfunktion einer
+Exponentialfunktion
+
+•
+
+Logarithmengesetze
+
+•
+
+Logarithmen in verschiedenen
+Basen und Basiswechsel
+
+Laufzeiten von
+Kapitalanlagen
+logarithmische Skalen
+
+10.2. Exponential- und
+Logarithmusgleichungen
+
+•
+
+Exponential- und Logarithmusgleichungen lösen
+
+•
+
+Exponential- und
+Logarithmusgleichungen
+
+10.3. Zinsrechnung
+
+•
+
+die Grundformel der Zinseszinsrechnung nach allen
+Variablen auflösen
+
+•
+
+Rechnungswesen
+
+•
+
+die Grundformel der Zinseszinsrechnung auf
+Schulden und andere wirtschaftliche Bereiche
+anwenden
+
+Zinseszinsformel
+insbesondere nach der
+Laufzeit auflösen
+
+•
+
+lineare Ungleichungen und
+Systeme linearer
+Ungleichungen algebraisch
+und graphisch lösen
+
+Grundlagen für lineare
+Optimierung
+
+3
+
+4.
+
+•
+
+11. Ungleichungen und
+Systeme von
+Ungleichungen
+11.1. Lineare
+Ungleichungen und
+Systeme linearer
+Ungleichungen
+
+Die Lernenden können
+•
+
+lineare Ungleichungen mit einer Variablen lösen
+
+•
+
+gegebene Sachverhalte im wirtschaftlichen Kontext
+als Ungleichung oder Ungleichungssystem
+formulieren
+
+•
+
+die Lösungsmenge eines linearen
+Ungleichungssystems mit zwei Variablen grafisch
+veranschaulichen und interpretieren
+
+•
+
+Anwendung in
+wirtschaftlichem Kontext
+
+Äquivalenzumformungen bei
+Ungleichungen
+
+Seite 83
+
+Lehrplan Wirtschaftsmittelschule 2023
+5.
+
+15
+
+12. Differentialrechnung
+
+Die Lernenden können
+
+12.1. Grundlagen
+
+•
+
+Tangenten an Funktionsgraphen (Parabeln n.
+Ordnung) bestimmen
+
+•
+
+Polynomfunktionen ableiten
+
+•
+
+Extremalprobleme für einfache Polynomfunktionen
+lösen
+
+15
+
+5.
+
+21
+
+Tangentenproblem
+
+•
+
+Differentialquotient
+
+•
+
+Ableitung von Potenz- und
+Polynomfunktionen
+
+•
+
+Extremalprobleme
+
+•
+
+Anwendung in
+wirtschaftlichem Kontext
+
+die Grundformel zur Berechnung des äquivalenten
+Zinssatzes einsetzen und nach allen Variablen
+auflösen
+
+•
+
+Äquivalenter Zinssatz
+
+•
+
+Grundformel für Annuität
+
+•
+
+die Grundformel der Annuität im wirtschaftlichen
+Kontext anwenden und dabei nach allen Variablen
+(ausser dem Zins) auflösen
+
+•
+
+Spar- und
+Abzahlungsvorgänge
+
+•
+
+die Grundformel der Annuität auf Darlehen und
+Renten anwenden
+
+•
+
+Endwert- und Barwert
+
+•
+
+lineare Optimierungsprobleme mit zwei Variablen
+grafisch veranschaulichen und lösen
+
+•
+
+Lineare Optimierung:
+
+13. Finanz- und
+Wirtschaftsmathematik
+
+Die Lernenden können
+
+13.1. Finanzmathematik
+
+•
+
+9
+
+13.2.
+Wirtschaftsmathematik:
+Lineare Optimierung
+
+12
+
+•
+
+Grundlagen für
+Wirtschaftsmathematik
+(Preisbildung)
+
+Endwert- und
+Barwertmodelle
+Renditeberechnungen für
+Finanzanlagen
+
+Logistik-Probleme
+
+- Formulierung und
+Darstellung der
+Nebenbedingungen als
+Ungleichungen
+(Planungspolygon)
+- Formulierung und
+Darstellung der Zielfunktion
+- Optimierung algebraisch
+(Geradenschnittpunkte in
+die Zielfunktion einsetzen)
+und graphisch
+(Parallelverschiebung der
+Zielfunktion)
+- Anwendung in
+wirtschaftlichem Kontext
+
+Seite 84
+
+Lehrplan Wirtschaftsmittelschule 2023
+5.-6.
+
+0-29
+
+14. WahrscheinlichkeitsRechnung
+
+Die Lernenden können
+
+14.1. Grundlagen
+
+•
+
+die Grundregeln der Wahrscheinlichkeitsrechnung
+erklären
+
+•
+
+das Zufallsexperiment und seine Elemente als Modell
+von zufälligen Vorgängen in der realen Welt erklären
+
+•
+
+die Grundbegriffe aus der Theorie der diskreten
+Zufallsexperimente erklären
+
+•
+
+Verteilungen der Ergebnisse von einstufigen
+Zufallsexperimenten beschreiben und visualisieren
+sowie für Wahrscheinlichkeitsberechnungen nutzen
+
+•
+
+Verteilungen der Ergebnisse von mehrstufigen,
+diskreten Zufallsexperimenten durch
+Baumdiagramme visualisieren sowie für
+Wahrscheinlichkeitsberechnungen nutzen
+
+0-11
+
+0-18
+
+6.
+
+22
+
+22
+
+14.2. Mehrstufige
+Zufallsexperimente
+
+13. Finanz- und
+Wirtschaftsmathematik
+13.3.
+Wirtschaftsmathematik:
+Preisbildung bei
+Monopolen
+
+•
+
+Laplace-Wahrscheinlichkeit
+
+•
+
+Grundbegriffe
+(Zufallsexperiment, Ergebnis,
+Ereignis,
+Wahrscheinlichkeitsverteilung)
+
+•
+
+Einstufige, diskrete
+Zufallsexperimente
+
+•
+
+Pfadregeln (Baumdiagramm)
+
+•
+
+Preisbildungsprobleme:
+Kosten-, Erlös- und
+Gewinnfunktion, Gewinnzone,
+Grenzkostenfunktionen,
+Optimierung (mittels
+Differentialrechnung)
+
+Lebensversicherung,
+Sterbetafel,
+Lebenserwartung
+(Glücks-) Spiele
+Bezug zur Statistik
+Gesetz der grossen Zahlen
+
+Die Lernenden können
+•
+
+die Preisbildung bei Monopolen erklären sowie mit
+einfachen Modellen den optimalen Preis und die
+Gewinnzone ermitteln
+
+Synergie zum Fach
+Wirtschaft (BWL)
+
+Seite 85
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Fach Wirtschaft und Recht
+1. Allgemeines
+Grundlagen
+Lektionenverteilung
+Schlussprüfung
+
+- Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+- Rahmenlehrplan für die Berufsmaturität 2012
+1. Sem.
+3
+
+2. Sem.
+3
+
+Schriftliche Prüfung, 120 Minuten
+
+3. Sem.
+4
+
+4. Sem.
+
+5. Sem.
+
+4
+
+Einbezug in Abschlusszertifikate
+
+4
+
+6. Sem.
+4
+
+BM
+
+2. Allgemeine Bildungsziele
+Wirtschaft und Recht im Schwerpunktbereich hilft den Lernenden, sich in der bestehenden, wandelbaren Wirtschafts- und Rechtsordnung als Mitarbeitende in
+Unternehmungen und Organisationen, als Familienmitglieder, Konsumentinnen/Konsumenten und Staatsbürgerinnen/Staatsbürger zurechtzufinden sowie einen
+Beitrag zur weiteren nachhaltigen Entwicklung dieser Ordnung zu leisten. Dieses Ziel wird erreicht, wenn die Lernenden zu einer eigenen, sachlich fundierten und
+normativ begründeten Meinung bei konkreten betriebs- und volkswirtschaftlichen sowie rechtlichen Problemstellungen gelangen (mündige Wirtschafts- und
+Rechtsbürgerinnen/Rechtsbürger), eigene Lösungsideen einbringen und von Expertinnen/Experten vorgeschlagene Lösungen einschätzen können.
+Voraussetzung dazu ist, dass die Lernenden wesentliche betriebswirtschaftliche, volkswirtschaftliche und rechtliche Strukturen und Prozesse verstehen sowie
+normative Grundlagen von Entscheidungen durchschauen. Dazu eignen sie sich ein ökonomisches und rechtliches Grundlagenwissen an, welches sie auf
+konkrete Fälle anwenden.
+Im Bereich Betriebswirtschaftslehre beschäftigen sich die Lernenden mit unternehmerischen Aspekten des Profit- und Non-Profit-Bereichs. Unternehmungen
+stellen aufgrund einer Nachfrage Güter her oder erbringen Dienstleistungen, weil es nachfragende Personen gibt, die zu einer monetären Gegenleistung bereit
+sind. Die Lernenden erwerben Kenntnisse wichtiger Aufbau- und Prozessstrukturen der Unternehmung und ihrer Umwelt sowie ein Verständnis für
+Entscheidungsprozesse, Wahlfreiheiten, Sachzwänge und Zielkonflikte im Management.
+Im Bereich Volkswirtschaftslehre befassen sich die Lernenden mit gesamtwirtschaftlichen Aspekten: Die Volkswirtschaftslehre untersucht, wie knappe
+Ressourcen zur Befriedigung der menschlichen Bedürfnisse verwendet werden. Diese sowie die arbeitsteilige Bereitschaft von Unternehmungen, die Bedürfnisse
+entgeltlich zu befriedigen, stellen den Motor der Wirtschaft dar. Die Lernenden erwerben Wissen über die wirtschaftlichen Grundvorgänge, d.h. Produktion,
+Verteilung und Konsum von Gütern, über die regulierenden monetären und nichtmonetären Rahmenbedingungen und deren Wirkung, über die damit
+verbundenen Tätigkeiten und Institutionen sowie über die Wirtschaftspolitik. Damit erhalten sie Einsicht in wichtige mikro- und makroökonomische
+Zusammenhänge und sind in der Lage, entsprechende Problemstellungen unter Einbezug gesellschaftlicher, ökologischer und technischer Entwicklungen zu
+erkennen und zu beurteilen.
+Im Bereich Recht erwerben die Lernenden ein Grundwissen über unser Rechtssystem sowie über dessen normative Grundlagen als Rahmen unserer
+Gesellschaftsordnung. Damit verbunden erlangen sie eine juristische Mithörkompetenz (juristisches Grundlagenwissen, juristische Arbeitstechniken, Beurteilung
+von Fällen) sowie die Fähigkeit, bei rechtlichen Wertkonflikten sowohl gegenüber dem Rechtsstaat als auch gegenüber anderen Rechtssubjekten
+Entscheidungen treffen zu können. Die Lernenden gelangen zur Einsicht, dass die – evolutiv veränderbaren – Gesetze die Beziehungen zwischen den
+Mitgliedern einer Gesellschaft strukturieren und organisieren, zur Konfliktlösung beitragen und dass eine Gesellschaft ohne Gesetze nicht funktionsfähig ist.
+Seite 86
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+• Reflexive Fähigkeiten: das Tagesgeschehen in Bezug auf einen verantwortungsvollen Umgang mit beschränkten Ressourcen und auf die Einhaltung
+anerkannter ethischer Normen reflektieren; Zusammenhänge zwischen wirtschaftlichen, sozialen und rechtlichen Gegebenheiten und deren
+Veränderungen beurteilen
+• Nachhaltigkeitsorientiertes Denken: sich mit Fragen der nachhaltigen Entwicklung auseinander-setzen und dabei gemeinsam Zukunftsentwürfe
+skizzieren, welche helfen, sich, seinen Mitmenschen und der Umwelt Sorge zu tragen
+• Interessen: das wirtschaftliche, rechtliche, ökologische und politische Geschehen mit Aufmerksamkeit verfolgen
+• Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): wirtschaftliche und rechtliche Problemstellungen mit Hilfe von Medien
+allein und im Team analysieren; Lösungsvarianten entwickeln, bewerten und einer Entscheidung zuführen
+
+Seite 87
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+4. Lerngebiete und fachliche Kompetenzen
+Sem.
+
+Richtwerte
+Lektionen
+
+1.
+
+36
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Unternehmerische
+Aspekte
+
+Die Lernenden können
+
+1.1 Einführung
+7
+
+•
+•
+•
+•
+
+1.2 Unternehmungsmodell
+
+•
+•
+
+10
+•
+•
+1.3 Einführung
+Unternehmungskonzept
+7
+
+•
+•
+
+1.4 Bereich Leistung:
+Organisation
+12
+
+•
+
+•
+•
+•
+•
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+den Ursprung wirtschaftlichen Handelns erklären
+die Aufgaben einer Unternehmung benennen
+den Leistungsprozess mit den betroffenen
+Güterarten beschreiben
+Betriebe anhand von Unterscheidungskriterien
+einordnen
+
+•
+•
+•
+
+die einzelnen Umweltsphären unterscheiden und
+jeweilige Entwicklungen zuordnen
+Änderungen in den Umweltsphären erkennen und
+mögliche Reaktionen der
+Wirtschaftsteilnehmerinnen/Wirtschaftsteilnehmer
+beurteilen
+Anspruchsgruppen erkennen sowie mögliche
+Zielkonflikte daraus ableiten und erklären
+ein nachhaltiges Unternehmungs-Umwelt-Modell
+anhand eines Fallbeispiels erklären
+
+•
+
+Zusammenhang zwischen Grundstrategie, Leitbild
+und Unternehmenskonzept aufzeigen
+die verschiedenen Bereiche des
+Unternehmungskonzepts abgrenzen
+anhand eines einfachen Beispiels Ziele, Mittel und
+Verfahren für einzelne Bereiche herleiten
+
+•
+•
+
+Ablauf- und Aufbauorganisation unterscheiden
+verschiedene Organisationsformen und deren Vorund Nachteile nennen
+anhand einfacher Fallbeispiele Organigramme
+zeichnen
+Tätigkeiten mit Hilfe eines Flussdiagrammes
+aufzeigen
+
+•
+•
+•
+
+•
+•
+
+•
+•
+•
+
+•
+
+•
+•
+•
+
+Bedürfnispyramide Maslow
+Wertschöpfungskette
+Wirtschaftlichkeit und
+Produktivität
+Güterarten
+Wirtschaftssektoren
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Unternehmensportrait aus
+verschiedenen Branchen
+erstellen
+
+Einfaches
+Unternehmungsmodell
+Stakeholder-Value Ansatz
+Gegenseitige Erwartungen
+zwischen Anspruchsgruppen
+und Unternehmung
+Zielbeziehungen
+
+Mit Hilfe des
+Unternehmensmodells
+aktuelle Ereignisse und
+Entwicklungen analysieren
+
+Inhalte einer Grundstrategie
+Leistungswirtschaftlicher,
+finanzwirtschaftlicher und
+sozialer Bereich
+Ziele, Ressourcen und
+Massnahmen
+
+Unternehmenskonzept aus
+Schülersicht erstellen;
+Ziele, Mittel und Verfahren
+während der Ausbildung
+
+Flussdiagramm
+Stellenbeschreib
+Funktionsorientierte,
+produktorientierte und
+marktorientierte Organisation
+Ein- und Mehrdimensionale
+Organisationsformen
+Kontrollspanne
+Informationswege
+
+Abläufe aus dem
+Rechnungswesen als
+Flussdiagramm darstellen
+
+Rollenspiel mit
+verschiedenen
+Anspruchsgruppen
+
+Geeignete Techniken:
+Mindmap, Netzplan
+
+Organisation eines
+Schulanlasses
+Vernetzung:
+Bewerbung Praktikum,
+Einführung Prozesseinheit
+
+Seite 88
+
+Lehrplan Wirtschaftsmittelschule 2023
+1
+
+24
+
+2. Rechtliche Aspekte
+
+Die Lernenden können
+
+2.1 Rechtsordnung und
+Grundbegriffe
+
+•
+
+2.2 ZGB: Personenrecht
+
+Einführung anhand konkreter
+Fälle:
+Quellen z.B. Beobachter,
+Kassensturz, Zeitungsartikel
+
+•
+
+ZGB 11 - 19, ZGB 301, ZGB
+333
+
+Einführung anhand konkreter
+Fälle:
+
+•
+
+ZGB 27 und ZGB 28
+
+Quellen z.B. Beobachter,
+Kassensturz, Zeitungsartikel
+Evtl. stark vereinfachte
+Bundesgerichtsentscheide
+
+•
+
+•
+
+gezielt und systematisch Fälle anhand praktischer
+und aktueller Rechtsfragen lösen
+
+•
+
+•
+
+allgemeine Rechtsgrundsätze auf einfache
+Rechtsfälle anwenden
+
+•
+
+•
+
+Rechts-, Urteils-, Handlungs- und Deliktfähigkeit von
+natürlichen und juristischen Personen beschreiben
+und rechtliche Konsequenzen ableiten
+die rechtlichen Folgen des Schutzes der
+Persönlichkeit erkennen und einfache Fälle dazu
+lösen
+
+•
+•
+
+12
+
+Recht / Sitte / Moral,
+Rechtsquellen
+Unterschied öffentliches privates Recht
+Staats-, Verwaltungs-, Straf-,
+Zivil-, Obligationenrecht,
+Prozessrecht
+Sachverhalt, Tatbestand,
+Tatbestandsmerkmale,
+Rechtsfolge,
+Rechtsanwendung
+Einleitungsartikel ZGB 1 - 10
+
+die Rechtsordnung als wesentlichen
+Bestimmungsgrund sozialen Verhaltens erkennen
+den Aufbau und die Aufgaben des schweizerischen
+Rechtssystems beschreiben
+grosse Rechtsgebiete charakterisieren
+
+•
+10
+
+•
+•
+
+Besuch eines Gerichtsfalls
+am jeweiligen Bezirksgericht
+Geeignete Techniken:
+Zielharmonie, -neutralität
+und -konflikt mit
+Problemlösungsstrategie,
+Umgang mit Rechtsbüchern
+(Zitiertechnik)
+
+Hinweis auf Obligationenund Strafrecht bei
+Persönlichkeitsverletzungen
+2
+
+2.3 ZGB: Sachenrecht
+
+•
+
+den Unterschied zwischen Besitz und Eigentum und
+die Regeln zum Übergang von Eigentum erklären
+
+•
+
+ZGB 641, ZGB 655ff, ZGB
+713ff, ZGB 933ff
+
+Seite 89
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+2.
+
+19
+
+Lerngebiete und
+Teilgebiete
+
+1. Unternehmerische
+Aspekte
+1.5 Bereich Leistung:
+Marketing
+
+Fachliche Kompetenzen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können
+•
+•
+•
+•
+
+19
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+•
+•
+
+verschiedene Formen der Markuntersuchung
+unterscheiden und deren Zweckmässigkeit
+beurteilen
+eine Marktsegmentierung nach verschiedenen
+Kriterien vornehmen
+für einen vorgegebenen Fall typische Produkt- bzw.
+Markziele ableiten
+wesentliche Konflikte innerhalb dieser Ziele und
+gegenüber den Anspruchsgruppen sowie der Umwelt
+beschreiben und Lösungsansätze entwickeln
+Auswirkungen von Leistungszielen auf die anderen
+Unternehmungsbereiche beurteilen
+Marketinginstrumente beschreiben und für eine
+vorgegebene Zielgruppe einen Marketing-Mix
+erstellen
+
+•
+•
+•
+•
+•
+•
+•
+
+Methoden der Marktumfrage
+Marktsegmentierungskriterien
+Unterschiedliche
+Marktgrössen
+Produktpolitik
+Preispolitik
+Distributionspolitik
+Kommunikationspolitik
+
+Beiträge zum Marketing
+(Texte, Werbespots) in
+Englisch
+Diskussionen zur
+Beeinflussbarkeit des
+Konsumverhaltens
+Aktuelle Marketingkampagne
+analysieren (z.B. Rivella,
+Nespresso)
+Geeignete Techniken:
+Brainstorming,
+Morphologischer Kasten,
+Mindmap, Nutzwertanalyse
+Vernetzung
+Einführung des YESProjekts, anschliessend
+Produkt-, evtl. Preisdefinition
+und Marktabklärung für
+Miniunternehmen
+
+Seite 90
+
+Lehrplan Wirtschaftsmittelschule 2023
+2.
+
+32
+
+2. Rechtliche Aspekte
+
+Die Lernenden können
+
+2.4 OR: Allg.
+Bestimmungen
+
+•
+
+die Entstehung einer Obligation aus Vertrag,
+unerlaubter Handlung und ungerechtfertigter
+Bereicherung unterscheiden und anhand eigener
+Beispiele erklären
+
+•
+
+Willensübereinstimmung
+OR 1ff, unerlaubte Handlung
+OR 41 ff, ungerechtfertigte
+Bereicherung OR 62ff
+
+•
+
+Verträge beurteilen bezüglich ihrer Entstehung
+
+•
+
+•
+
+Verträge beurteilen bezüglich ihrer Erfüllung
+
+•
+
+Nichtigkeit und deren Folgen;
+Anfechtbarkeit und deren
+Folgen
+Erfüllung bezüglich Person,
+Ort (bei Spezies-,
+Gattungsware und Geld), Zeit
+(Gläubigerverzug,
+Schuldnerverzug mit Mahn-,
+Fixgeschäft) und Gegenstand
+(Nicht-, Schlechterfüllung)
+Verjährung
+
+18
+•
+•
+
+einfache Problemstellungen bei Haftungsfragen
+beurteilen
+
+•
+
+Einführung anhand konkreter
+Fälle:
+Quellen z.B. Beobachter,
+Kassensturz, Zeitungsartikel
+Evtl. stark vereinfachte
+Bundesgerichtsentscheide
+Verbindung
+zum Rechnungswesen
+(Debitorenverluste) und
+zum öffentlichen Recht
+(SchKG) bei verspäteter
+Lieferung und Verjährung,
+(Strafrecht) bei
+Haftpflichtfällen
+
+Schaden, Rechtswidrigkeit,
+Verschulden,
+Vorsatz/Fahrlässigkeit bei
+Verschuldenshaftung,
+Kausalhaftung
+(Geschäftsherren-,
+Werkeigentümer-,
+Tierhalterhaftung und Haftung
+des Familienoberhauptes,
+Gefährdungshaftung), Folgen
+der Haftung
+
+Seite 91
+
+Lehrplan Wirtschaftsmittelschule 2023
+2.5 OR: Kaufvertrag
+
+•
+•
+•
+
+die rechtlichen Regeln bezüglich Übergang von
+Nutzen und Gefahr sowie Eigentum bei Gattungsund Speziesware auf einfache Fälle anwenden
+die rechtlichen Folgen einer verspäteten Lieferung im
+kaufmännischen und nicht-kaufmännischen Verkehr
+unterscheiden
+die speziellen Regeln des Kreditkaufs erklären
+
+•
+
+OR 74, OR 184f und ZGB 714
+
+•
+
+OR 102ff (nichtkaufmännischer Verkehr), OR
+190 (kaufmännischer Verkehr)
+Konsumkreditgesetz beim
+Kreditkauf und beim Leasing
+(Geltungsbereich,
+Rechtsfolgen)
+Rechtsgewährleistung OR 193
+und ZGB 933ff
+Sachgewährleistung
+(Schlechtlieferung mit offenen
+OR 197ff und verdeckten OR
+210 Mängeln sowie
+Falschlieferung)
+
+•
+
+14
+•
+
+die Regeln bei Mängeln der Kaufsache erklären und
+auf einfache Rechtssituationen anwenden
+
+•
+
+Einführung anhand konkreter
+Fälle:
+Quellen z.B. Beobachter,
+Kassensturz, Zeitungsartikel
+Evtl. stark vereinfachte
+Bundesgerichtsentscheide
+
+Konsumentenschutzorganisa
+tionen: Vertreter einladen
+Iconomix-Lehrmaterial:
+Leasing
+
+Seite 92
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+3.
+
+28
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Unternehmerische
+Aspekte
+
+Die Lernenden können
+
+1.5 Business Plan
+
+•
+•
+
+5
+
+Sinn und Zweck eines Business Planes erläutern
+unternehmerische und betriebliche Massnahmen in
+einer Unternehmensstrategie, dem
+Unternehmungskonzept und in einem Businessplan
+verorten sowie Wechselwirkungen zwischen den
+Bereichen Leistung, Finanzen und Soziales zeigen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+•
+
+Inhalt und Aufbau Business
+Plan
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Evtl. Einführung mit
+Business Canvas
+Präsentation von
+Businessplänen
+Geeignete Techniken:
+Mindmap, Nutzwertanalyse
+Vernetzung:
+Businessplan der
+Miniunternehmen
+
+1.6 Bereich Soziales:
+Personalpolitik
+
+•
+•
+•
+
+9
+
+Formen der Personalhonorierung sowie die Vor- und
+Nachteile verschiedener Lohnarten erläutern
+Bedeutung der Personalentwicklung für die
+Arbeitsproduktivität aufzeigen
+Mitwirkungsalternativen und –modelle erklären und
+beurteilen
+
+•
+•
+•
+•
+
+Zeitlohn, Akkordlohn,
+Prämienlohn
+Formen der Motivation
+Methoden der
+Personalentwicklung
+Führungsformen
+
+Diskussionen zur
+Lohngerechtigkeit
+Lohnunterschiede
+Mann/Frau
+Hinweis auf VWL und Recht:
+- Lohn in der Mikroökonomie
+- Arbeitslosigkeit
+- Arbeitsvertrag, Kündigung
+Iconomix-Lehrmaterial
+(Lohnunterschiede;
+Spitzenverdiener)
+
+1.7 Bereich Finanzen
+
+•
+•
+
+14
+
+•
+
+finanzwirtschaftliche Ziele unter Verwendung der
+Kennzahlen formulieren
+verschiedene Finanzierungsformen erläutern und
+vergleichen: Fremd- und Beteiligungsfinanzierung
+sowie Selbstfinanzierung und Finanzierung aus
+Vermögensumschichtung
+für eine konkrete Situation einen Lösungsvorschlag
+zur Kapitalbeschaffung unterbreiten
+
+•
+•
+•
+•
+
+Liquidität, Sicherheit,
+Rentabilität
+Goldene Finanzierungsregel
+Gedeckte und ungedeckte
+Kredite
+Obligationen, Namenaktien,
+Inhaberaktien,
+Partizipationsscheine
+
+Bilanz und ER von
+Unternehmen mit finanziellen
+Schwierigkeiten erstellen
+und vergleichen
+Geschäftsbericht
+ausgewählter Unternehmen
+studieren und Kennzahlen
+berechnen
+Iconomix-Lehrmaterial:
+Aktien und Obligationen,
+Anlagefonds
+Verbindung FRW
+
+Seite 93
+
+Lehrplan Wirtschaftsmittelschule 2023
+3.
+
+25
+
+2. Rechtliche Aspekte
+
+Die Lernenden können
+
+2.6 Gesellschaftsrecht und
+Handelsregister
+
+•
+
+gegenseitiger Beistand,
+Beiträge an die Gemeinschaft,
+Vertretung nach Aussen
+Errungenschaftsbeteiligung,
+Gütergemeinschaft,
+Gütertrennung
+Finanziell
+(Vermögensaufteilung,
+Vorsorgegelder,
+Unterhaltszahlungen)
+
+•
+
+wesentliche Wirkungen der Ehe erklären
+
+•
+
+die verschiedenen Güterstände charakterisieren und
+deren Eignung in konkreten Situationen abschätzen
+
+•
+
+Folgen einer Ehescheidung benennen
+
+•
+
+das Testament und den Erbvertrag in Entstehung
+und Wirkung unterscheiden
+verwandtschaftliche Verhältnisse in Form eines
+Stammbaums darstellen und daraus die gesetzlichen
+Erb- und die Pflichtteile ablesen
+
+•
+6
+
+•
+
+Formen des
+Zusammenlebens aufzeigen
+(Verbindung zur Soziologie)
+Lösen konkreter Fälle:
+Quellen z.B. Beobachter,
+Kassensturz, Zeitungsartikel
+Evtl. stark vereinfachte
+Bundesgerichtsentscheide
+Mögliche Anlaufstellen bei
+Konflikten zeigen (Mediator,
+Friedensrichter), Vertreter
+einladen
+
+die Vor- und Nachteile des Konkubinats und
+wesentlichen Inhaltspunkte eines möglichen
+Konkubinatsvertrags benennen
+
+11
+
+2.8 ZGB: Erbrecht
+
+Finanziell und rechtlich
+
+•
+
+•
+
+8
+
+•
+
+•
+
+•
+
+2.7 ZGB: Familienrecht
+
+Portraitieren von
+Unternehmen mit
+unterschiedlichen
+Gesellschaftsformen,
+Unternehmensstruktur in der
+eigenen Wohngemeinde
+aufzeigen
+
+•
+
+Kriterien: Haftung, Kapital,
+Kapitalbeschaffung, Anzahl
+Gründer, Fortbestand,
+Selbständigkeit, Steuern
+Eintragungspflicht,
+Auswirkung auf Entstehung,
+Buchführung, SchKG,
+Firmenrecht
+Konzern
+
+anhand der wichtigsten Kriterien
+Einzelunternehmung, Personen- und
+Kapitalgesellschaften unterscheiden
+anhand einfacher Beispiele mit Hilfe des
+Obligationenrechtes einen Vorschlag für eine
+geeignete Rechtsform machen. Sie begründen ihre
+Wahl
+den Sinn des Handelsregisters, die Voraussetzungen
+und wesentliche Folgen des Handelsregistereintrags
+benennen
+
+•
+
+•
+•
+
+•
+
+Entstehung und Wirkung
+
+•
+
+Erbrechtliche Regeln
+bezüglich Nachkommen,
+elterlichem und
+grosselterlichem Stamm und
+dem überlebenden Ehegatten
+
+Geeignete Technik:
+Mindmap, Nutzwertanalyse
+Iconomix-Lehrmaterial:
+Aktien und Obligationen, die
+AG in Aktion
+Verbindung
+zur BWL (Finanzierung)
+zum FRW
+(Gesellschaftsbuchungen)
+Vernetzung:
+Gründung einer AG
+
+Lösen konkreter Fälle:
+Quellen z.B. Beobachter,
+Kassensturz, Zeitungsartikel
+Evtl. stark vereinfachte
+Bundesgerichtsentscheide
+Erbschaftssteuer
+Besuch bei einem Notar oder
+beim Erbschaftsamt
+
+Seite 94
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+3.
+
+27
+
+3. Volkswirtschaftliche
+Aspekte
+3.1 Mikroökonomie:
+Marktmechanismus
+
+Die Lernenden können
+•
+•
+•
+
+12
+
+anhand eines Beispiels erklären, wie
+Wirtschaftssubjekte Entscheidungen zur
+Bedürfnisbefriedigung treffen
+die Funktionsweise des Marktes (Preismechanismus)
+beschreiben
+Folgen der Veränderung des Marktgleichgewichts im
+Preis-Mengen-Diagramm einzeichnen und erläutern
+
+•
+•
+•
+•
+•
+•
+•
+
+3.2 Marktversagen und
+wirtschaftspolitische
+Markteingriffe
+15
+
+•
+•
+•
+•
+•
+
+die verschiedenen Gründe für Marktversagen
+erklären
+die Folgen von wirtschaftspolitischen Eingriffen in
+Märkte anhand des Angebots- und
+Nachfragemodells ermitteln
+die Auswirkungen von Markteingriffen auf den
+Wohlstand beurteilen
+die Bedeutung von Lenkungsinstrumente für ein
+nachhaltiges Wirtschaften beschreiben
+eine eigene Meinung zur Wünschbarkeit der Eingriffe
+bilden und vertreten
+
+•
+•
+•
+•
+•
+•
+•
+
+Arten von Bedürfnissen
+Prinzipien zur
+Bedürfnisbefriedigung
+Homo oeconomicus
+Gleichgewichtspreis und menge
+Angebots- und
+Nachfrageüberhang
+Gründe für die Verschiebung
+der Angebots- und
+Nachfragekurve
+Elastizitäten
+
+Die Auswirkungen aktueller
+Ereignisse auf Angebot und
+Nachfrage im Preis-MengenDiagramm analysieren
+
+Externe Effekte
+Monopole
+öffentliche Güter
+Folgen von Preiskontrolle und
+Steuern
+Wohlfahrtseffekte
+Umweltpolitik
+CO2-Abgabe und
+Emissionszertifikate
+
+Fallstudien (z.B. Alcopops)
+
+Iconomix-Lehrmaterial
+
+Diskussion zur
+Trittbrettfahrer Problematik
+Beiträge zur Globalisierung
+und Nachhaltigkeit
+bearbeiten
+Iconomix-Lehrmaterial
+
+Seite 95
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+4.
+
+14
+
+Lerngebiete und
+Teilgebiete
+
+1. Unternehmerische
+Aspekte
+1.8 Spezielle BWL: Banken
+und Börse
+
+Fachliche Kompetenzen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können
+•
+•
+•
+•
+•
+
+14
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+•
+
+die Funktionsweise und die Bedeutung der Banken
+in den Grundzügen beschreiben
+einzelne Bankengruppen voneinander unterscheiden
+Merkmale verschiedener Geschäftsfelder aufzeigen.
+die Grundstruktur einer Bankbilanz erklären und die
+Bedeutung der Höhe der Eigenkapitalbasis in Bezug
+auf das Risiko einschätzen
+die Funktionsweise der Börse in den Grundzügen
+beschreiben und die an ihr gehandelten Effekten
+erläutern
+anhand vorgegebener Merkmale die gängigsten
+Anlagestrategien vorschlagen
+
+•
+•
+
+•
+•
+•
+•
+•
+
+Grössen-, Risiko-,
+Fristentransformation
+Grossbanken,
+Kantonalbanken,
+Raiffeisenbanken,
+Privatbanken
+Kreditvergabeprozess
+Zinsdifferenzgeschäft
+Kommissionsgeschäft
+Aktien, Obligationen, Fonds,
+Lebensversicherung
+Magisches Dreieck der
+Kapitalanlage
+
+Rollenspiel: Unternehmung
+(Kapitalbeschaffung) und
+Bank
+Erstellung Flussdiagramm
+Kreditvergabe
+Anlagestrategie für einen
+Schüler erstellen
+Banking Today
+Börsenspiel
+Iconomix-Lehrmaterial:
+Was ist eine Bank?
+Besuch eines
+Anlageberaters
+Verbindung
+zum Recht (KKG)
+zum FRW
+(Bankbelege/Kontenauszüge
+)
+Vernetzung
+Bankkonto Miniunternehmen
+
+Seite 96
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+4.
+
+10
+
+10
+
+2. Rechtliche Aspekte
+
+Die Lernenden können
+
+2.9 OR: Mietvertrag
+
+•
+
+die Regeln zur Entstehung und Auflösung von
+Mietsverhältnissen erklären
+
+•
+
+OR 253ff, OR 266 - 266o, OR
+267, OR 268, OR 271ff
+
+•
+
+Regeln bei Mängel an der Mietsache benennen
+
+•
+
+OR 256, OR 257g - 259h
+
+•
+
+grundsätzliche Bestimmungen zu missbräuchlichen
+Mietzinsen nennen
+
+•
+
+OR 269, OR 269a, OR 269d,
+OR 270f
+
+Lösen konkreter Fälle:
+Quellen z.B. Beobachter,
+Kassensturz, Zeitungsartikel
+Evtl. stark vereinfachte
+Bundesgerichtsentscheide
+Mietvertrag gemeinsam
+anschauen, was ist zu
+beachten bei der ersten
+eigenen Wohnung?
+Besuch eines Vertreters der
+Mieterschlichtungsstelle
+Iconomix-Lehrmaterial:
+Immobilienmarkt
+Verbindung
+zur VWL (Wohnungs-,
+Mietmarkt)
+
+Seite 97
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+4.
+
+36
+
+6
+
+3. Volkswirtschaftliche
+Aspekte
+3.3 Einführung
+Makroökonomie:
+gesamtwirtschaftliche
+Daten
+
+Die Lernenden können
+•
+•
+•
+
+3.4 Geld, Preisstabilität
+und Geldpolitik
+
+•
+•
+•
+
+14
+
+•
+•
+
+3.5 Konjunkturpolitik
+16
+
+•
+•
+•
+•
+
+das Verhalten und Zusammenwirken der
+Wirtschaftsakteure im erweiterten
+Wirtschaftskreislauf analysieren
+die drei Arten zur Berechnung des
+Bruttoinlandprodukts erklären
+neue Indikatoren für das nachhaltige Wirtschaften als
+Ergänzung zum BIP beschreiben
+
+•
+
+die Bedeutung von Geld für die Entwicklung einer
+Volkswirtschaft anhand derer Eigenschaften
+darlegen
+das in der Schweiz angewandte Konzept zur
+Messung des Preisniveaus beschreiben
+den Zusammenhang zwischen Geldmenge und
+Inflation im Modell analysieren
+die Ursachen und Folgen der Inflation und Deflation
+erklären
+die Instrumente der Nationalbank zur
+Geldmengensteuerung erklären und deren
+Wirksamkeit einschätzen
+
+•
+•
+•
+•
+
+die Phasen eines Konjunkturzyklus beschreiben
+die Ursachen für den Auf- und Abschwung erläutern
+die Instrumente einer expansiven und restriktiven
+Konjunkturpolitik erklären und deren Wirkungen
+einschätzen
+die Interdependenzen zwischen Preisstabilität,
+Arbeitslosigkeit und Konjunkturverlauf einschätzen
+
+•
+
+Geldflüsse im erweiterten
+Wirtschaftskreislauf
+Funktionen BIP
+
+Vergleich und Interpretation
+der Daten verschiedener
+Volkswirtschaften
+Bruttonationalglück am
+Beispiel Bhutan
+
+•
+
+Funktionen von Geld
+Geldmengen
+LIK
+Instrumente zur
+Geldmengensteuerung
+Geldpolitisches Konzept der
+SNB
+
+Beiträge zur aktuellen
+Geldpolitik
+Auswirkungen der
+Aufhebung des EuroMindestkurses von 2015
+Auswirkungen der
+Negativzinsen
+Iconomix-Lehrmaterial
+
+•
+•
+•
+•
+
+Konjunkturzyklus
+Konjunkturindikatoren
+Geld- und Fiskalpolitik
+Probleme der antizyklischen
+Konjunkturpolitik
+
+Analyse aktueller
+Konjunkturdaten, eigene
+Prognosen erstellen
+Iconomix-Lehrmaterial
+
+Seite 98
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+5.
+
+22
+
+Lerngebiete und
+Teilgebiete
+
+1. Unternehmerische
+Aspekte
+1.9 Spezielle BWL:
+Versicherungen
+
+14
+
+Fachliche Kompetenzen
+
+•
+•
+
+•
+
+8
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können
+
+•
+
+1.10 Bereich Soziales:
+Sozialverantwortliches
+Handeln und
+Nachhaltigkeit
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+•
+•
+
+das Grundprinzip des Versicherungswesens
+beschreiben und deren Probleme aufzeigen
+typische Risiken für Privatpersonen und für
+Unternehmungen beschreiben sowie Möglichkeiten
+des finanziellen Schutzes durch Versicherungen
+nennen
+Versicherungsvorschläge für konkrete Situationen
+entwickeln
+Merkmale und Funktionsweise staatlicher und
+privater Vorsorge nennen
+
+•
+•
+•
+•
+•
+
+die Bedeutung von Corporate Social Responsibility
+erkennen und erklären
+Instrumente für die Umsetzung der CSR anhand von
+ausgewählten Beispielen aus der
+Unternehmungswelt beschreiben
+
+•
+•
+
+Risikoanalyse
+Moral Hazard
+Privatversicherung
+Sozialversicherungen
+Drei Säulen System
+
+Erstellen eines Risikoprofils
+mit entsprechenden
+Lösungsvorschlägen
+Iconomix-Lehrmaterial:
+Altersvorsorge, Was ist eine
+Versicherung?
+Verbindung
+zum FRW (Sozialabzüge
+berechnen und verbuchen)
+zum Recht
+(Haftungsverhältnisse)
+
+Menschenrechte
+Umweltgesetze
+
+Beiträge von NGO‘s
+(Greenpeace, Erklärung von
+Bern, Amnesty International
+usw.) bearbeiten
+Verbindung
+zur VWL (externe Effekte)
+
+Seite 99
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+5.
+
+24
+
+2. Rechtliche Aspekte
+
+Die Lernenden können
+
+2.10 OR: Arbeitsvertrag
+
+•
+
+wesentliche Charakteristika des Arbeitsvertrages
+nennen
+die Regeln zur Entstehung und Inhalt von
+Arbeitsverträgen erklären
+
+•
+
+Sorgfaltspflicht
+
+•
+
+•
+
+Pflichten von Arbeitgeber und Arbeitnehmer
+benennen
+
+•
+
+•
+
+Regeln zur Beendigung des Arbeitsverhältnisses auf
+einfache Fälle anwenden
+
+•
+
+OR 319f mit Erklärung zu
+dispositiven, relativ und
+absolut zwingenden Regeln.
+Lohn, Freizeit /Ferien,
+Arbeitszeugnis; Arbeits-,
+Sorgfalts-, Treue,
+Herausgabepflicht,
+Überstunden
+ordentliche, fristlose und
+missbräuchliche Kündigung,
+Kündigung zur Unzeit
+
+•
+
+Einzel- und Gesamtvollstreckung unterscheiden
+
+•
+
+•
+
+Abläufe und Fristen mit Hilfe des Gesetzes herleiten
+
+•
+
+•
+
+13
+
+2.11 Schuldbetreibungsund Konkursgesetz
+
+11
+•
+
+einen einfachen Kollokationsplan mit Hilfe des
+Gesetzes erstellen
+
+•
+
+Pfändung/Pfandverwertung,
+Betreibung auf Konkurs und
+Wechselbetreibung
+Betreibungs-, Fortsetzungs-,
+Verwertungsbegehren;
+Verlustschein aus Pfändung
+und aus Konkurs,
+Pfandausfallschein
+Schuldner in Klasse einteilen
+
+Bewerbungsschreiben für
+das Jahrespraktikum
+optimieren
+Muster Arbeitsvertrag oder
+Lehrlingsvertrag ausfüllen
+Kündigungsschreiben
+analysieren
+Besuch beim Arbeitsgericht,
+Besuch eines
+Gewerkschaftsvertreters z.B.
+der unentgeltlichen
+Rechtsauskunft
+Einführung mit IconomixLehrmaterial:
+Budget-Spiel
+Zeitungsartikel zum Thema
+Verschuldung Jugendlicher
+Besuch eines Betreibungs-,
+Konkursamtes
+Besuch eines Vertreters der
+Schuldenberatung
+Aargau/Solothurn
+
+Seite 100
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+5.
+
+26
+
+3. Volkswirtschaftliche
+Aspekte
+
+Die Lernenden können
+
+3.6 Wachstum
+
+•
+
+Wachstum als langfristiges Phänomen erkennen
+
+•
+
+•
+
+Faktoren des Wachstums beschreiben
+
+•
+
+•
+
+nachhaltiges Wachstum erklären
+
+•
+
+•
+
+Aussagekraft des BIP als Massstab für Wohlfahrt
+beurteilen
+
+•
+
+•
+
+den Arbeitsmarkt grafisch und verbal beschreiben
+
+•
+
+•
+
+Formen der Arbeitslosigkeit beschreiben
+
+•
+
+•
+
+Kenngrössen zur Messung der Arbeitsmarktsituation
+beschreiben
+
+•
+
+12
+
+3.7 Arbeitsmarkt
+
+14
+
+Unterschied zwischen
+Konjunktur und Wachstum
+Beschäftigung und
+Arbeitsproduktivität, politische
+Stabilität, Rechtssystem
+Unterschied qualitatives und
+quantitatives Wachstum
+Wohlstand vs. Wohlfahrt,
+Wertschöpfung und
+NPO's/unbezahlte Arbeit, BIP
+und Verteilung (Lorenzkurve),
+BIP und
+Lebenshaltungskosten
+
+Iconomix-Lehrmaterial:
+Wachstum und Entwicklung
+
+Arbeitsangebot und Nachfrage im Preis-MengenDiagramm zeichnen
+Sockelarbeitslosigkeit
+(friktionell und strukturell) und
+konjunkturelle Arbeitslosigkeit
+Arbeitslosenquote,
+Erwerbsquote,
+Erwerbstätigenquote
+
+Einführung Bundesamt für
+Statistik Arbeitsmarkt
+Zeitungsartikel
+
+Verbindung
+zur BWL (Soziales:
+Sozialverantwortliches
+Handeln und Nachhaltigkeit)
+
+Iconomix:
+Lohnunterschiede
+Verbindung
+zur BWL (Personalpolitik)
+zum Recht (Arbeitsvertrag)
+
+Seite 101
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+6.
+
+12
+
+12
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+2. Rechtliche Aspekte
+
+Die Lernenden können
+
+2.12 Steuerrecht
+
+•
+
+Grundprinzipien des Steuerrechts und mindestens
+drei Steuern auf Bundes- und Kantonsebene nennen
+
+•
+
+•
+
+Steuersatz, Steuerfuss und Steuertarif
+unterscheiden, erklären und anwenden
+
+•
+
+indirekte Steuer und direkte
+Steuern, Ausfüllen einer
+einfachen Steuererklärung
+Aufgrund des steuerbaren
+Einkommens die
+Einkommenssteuer berechnen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Leitfaden Beobachter:
+Steuern leicht gemacht
+Leitfaden Bund: Leitfaden für
+zukünftige Steuerpflichtige
+Besuch auf einem Steueramt
+Ausfüllen Steuererklärung in
+Papierform und/oder easy
+tax
+Verbindung
+zur VWL (Staatsfinanzen)
+zum FRW (Mehrwerts-,
+Verrechnungssteuer)
+
+Seite 102
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+6.
+
+32
+
+3. Volkswirtschaftliche
+Aspekte
+
+Die Lernenden können
+
+3.8 Staatsfinanzen
+
+•
+
+verschiedene Staatsausgaben beschreiben
+
+•
+
+•
+
+Ursachen für die wachsende Staatsquote nennen
+
+•
+
+•
+
+Staatseinnahmen und deren Zweck beschreiben
+
+•
+
+•
+
+Vor- und Nachteile von Staatsdefiziten erklären
+
+•
+
+•
+
+Regeln der nachhaltigen Staatsverschuldung nennen
+
+16
+
+•
+
+•
+3.9 Aussenwirtschaft
+
+•
+
+komparative Kostenvorteile beschreiben
+
+•
+
+•
+
+Zahlungsbilanz und ihre Bestandteile nennen
+
+•
+
+•
+
+verschiedene Formen des Protektionismus und der
+Handelsliberalisierung beschreiben
+
+•
+
+•
+•
+
+flexible und fixe Wechselkurssysteme beschreiben
+Europäische Währungsunion und deren Auswirkung
+innerhalb der EU und bezüglich Schweiz EU
+beschreiben
+wirtschaftliche, ökologische und energiepolitische
+Aspekte der globalen wirtschaftlichen Verflechtung
+beurteilen
+
+•
+
+16
+
+•
+
+Unterschied Bundes-,
+Kantonsausgaben, wichtigste
+Ausgabenposten
+Neue Staatsaufgaben,
+Einkommenselastizität,
+Arbeitsproduktivität
+direkte und indirekte Steuern,
+Fiskal-, Lenkungs-,
+Umverteilungszweck
+Nachteile: Verdrängung,
+Zinskosten, Monetisierung,
+Demokratie
+Vorteile: Investitionen,
+Steuerglättung,
+makroökonomischer
+Stabilisator
+Goldene Finanzierungsregel,
+konstante Schuldenquote,
+Ausgaben- =
+Wirtschaftswachstum
+Schuldenbremse
+
+Einstieg: Schuldenuhr
+
+Theorie von David Riccardo;
+Vor- und Nachteile des
+internationalen Handels
+Zahlungsbilanz, Leistungs-,
+Kapitalverkehrsbilanz
+Zölle und nichttarifäre
+Handelshemmnisse
+Multilaterale, bilaterale und
+regionale Abkommen
+Wechselkurssysteme
+
+Einstieg: ECO-Kompakt
+David Ricardo
+
+Bundesamt für Statistik:
+Staatsausgaben /
+Staatseinnahmen
+Iconomix-Lehrmaterial:
+Staatsverschuldung
+Verbindung
+zur VWL (Mikro: Eingriffe in
+den Markt: Steuern)
+zum Recht (Steuerrecht)
+
+Bundesamt für Statistik:
+Zahlungsbilanz
+Iconomix-Lehrmaterial:
+Arbeitsteilung und Handel,
+Parallelimporte, Europäische
+Währungsunion
+
+Seite 103
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Fach Finanz- und Rechnungswesen
+1. Allgemeines
+Grundlagen
+Lektionenverteilung
+Schlussprüfung
+
+- Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+- Rahmenlehrplan für die Berufsmaturität 2012
+1. Sem.
+3
+
+2. Sem.
+3
+
+Schriftliche Prüfung, 180 Minuten
+
+3. Sem.
+3
+
+4. Sem.
+
+5. Sem.
+
+3
+
+Einbezug in Abschlusszertifikate
+
+3
+
+6. Sem.
+3
+
+BM
+
+2. Allgemeine Bildungsziele
+Die Lernenden erfahren das Finanz- und Rechnungswesen und die Daten, die es liefert, als wichtige Grundlagen und Instrumente unternehmenspolitischer
+Entscheidungen.
+Im Mittelpunkt steht die Informationsfunktion für interne und externe Zwecke, wobei ein besonderes Augenmerk der Rolle des Rechnungswesens bei der
+Ermittlung des Unternehmenserfolges gilt. Deshalb bildet auch die Kosten- und Leistungsrechnung mit ihrer Bedeutung für die Steuerung des Unter-nehmens
+ein zentrales Lerngebiet. Im Besonderen sind die Lernenden fähig, eine Finanzbuchhaltung (FIBU), welche den gesetzlichen Bestimmungen und
+Gepflogenheiten der Wirtschaftspraxis entspricht, zu führen und auszuwerten, die grundlegenden Zusammenhänge der Betriebsabrechnung zu verstehen, die
+notwendigen Berechnungen im kaufmännischen Bereich anzustellen und finanzwirtschaftliche Analysen durchzuführen. Überdies kennen die Lernenden das
+Buchführungs- und Rechnungslegungsrecht und setzen sich mit seinen Vorschriften auseinander. Dadurch festigt sich das Verständnis für den Stellenwert des
+Finanz- und Rechnungswesens in einer Unternehmung, für unternehmerische und betriebliche Strukturen sowie Prozesse und für die Ansprüche, die von
+verschiedenen Interessengruppen an die Unternehmung gestellt werden.
+Zudem zeigt der Unterricht die fächerübergreifenden Zusammenhänge zur Volkswirtschaftslehre, zur Betriebswirtschaftslehre, zum Wirtschaftsrecht und zu
+quantitativen Methoden. (Quelle: Rahmenlehrplan, 2012)
+
+Seite 104
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+• Reflexive Fähigkeiten: Finanzdienstleistungen und die Interessen ihrer Akteure auf einen verantwortungsvollen Umgang mit beschränkten Ressourcen und
+auf die Einhaltung anerkannter ethischer Normen beurteilen; Unternehmen mithilfe finanzieller und betrieblicher Wertgrössen positionieren
+• Arbeits- und Lernverhalten: die bei der Arbeit mit Zahlen gebotene Sorgfalt, Ausdauer und Konzentration beweisen und das Selbstvertrauen in die eigenen
+numerischen Fähigkeiten stärken
+• Interessen: das wirtschaftliche Geschehen verfolgen und Berichte über das Finanz- und Rechnungswesen in den Medien beachten
+• Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): Daten mithilfe von Tabellenkalkulation und Grafik erfassen und
+aufbereiten sowie Umgang mit Software üben (Quelle: Rahmenlehrplan 2012)
+
+Seite 105
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+4. Lerngebiete und fachliche Kompetenzen
+Sem.
+
+Richtwerte
+Lektionen
+
+1.
+
+60
+
+Lerngebiete und
+Teilgebiete
+1.
+
+Grundlagen der
+Finanzbuchhaltung
+
+1.1. Doppelte Buchhaltung
+
+Fachliche Kompetenzen
+
+•
+
+20
+
+1.2. Geschäftsfälle
+
+1
+
+15
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können
+
+•
+1
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Bilanzen von kleinen und mittleren Unternehmen
+korrekt mithilfe der Gruppen Umlaufvermögen,
+Anlagevermögen, Fremdkapital und Eigenkapital
+gliedern sowie die Gliederungsprinzipien erklären
+Kapitalbeschaffung, Kapitalrückzahlung,
+Vermögensbeschaffung und Vermögensabbau
+beschreiben und deren Auswirkungen auf die Bilanz
+zeigen
+
+•
+•
+
+•
+•
+
+•
+
+den Aufbau der Erfolgsrechnung erläutern
+
+•
+
+Aufbau und Konten einer Buchhaltung anhand der
+Klassen, Hauptgruppen und Einzelkonti 1 bis 9 nach
+«Kontenrahmen KMU» (Walter Sterchi) erklären und
+Konten richtig zuordnen
+
+•
+
+einfache, miteinander zusammenhängende
+Geschäftsabläufe verschiedenartiger Betriebe
+verbuchen und Abschlüsse mit geeigneten
+Hilfsmitteln erstellen
+
+•
+•
+
+die Auswirkungen von erfolgs- und nicht
+erfolgswirksamen sowie liquiditäts- und nicht
+liquiditätswirksamen Geschäftsfällen auf die Bilanz
+und die Erfolgsrechnung erklären
+
+•
+
+•
+
+Aufbau Bilanz und
+Erfolgsrechnung
+Einführung in die
+Notwendigkeit einer doppelten
+Buchhaltung im Gegensatz zu
+einer einfachen Buchhaltung.
+Einstufige Erfolgsrechnung
+Systematik des
+Kontenrahmens KMU
+verstehen
+
+POU:
+•
+Einstieg mit Fallstudie
+aus dem
+Erfahrungsbereich der
+Lernenden
+WIR:
+•
+Bilanzgliederung: 3
+Wirtschaftssektoren
+• Verknüpfung mit
+Rechtsformen
+POU:
+•
+Kontenplan für
+Unternehmen
+verschiedener Branchen
+analysieren
+
+•
+
+Aktiv- und Passivtausch
+•
+Buchungssätze für
+Dienstleistungsunternehmen
+•
+Aktiv-, Passiv-, Aufwands- und
+Ertragskonto
+Journal und Hauptbuch
+•
+
+Praxisbelege verbuchen
+Belegwesen und Schritte
+zur Registrierung von
+Buchungsbelegen
+(Kontierungsstempel)
+Einsatz einfache
+Buchhaltungssoftware
+(Semester 1).
+Praktisches Fallbeispiel
+mit geeignetem
+Buchhaltungsprogramm
+(Semester 4).
+
+Seite 106
+
+Lehrplan Wirtschaftsmittelschule 2023
+2.
+
+1
+
+1
+
+10
+
+Warenverkehr und
+Kalkulation
+
+2.1. Konten des
+Warenhandels (exkl.
+Verluste aus
+Forderungen)
+
+Die Lernenden können:
+•
+
+•
+
+3.
+
+1
+1
+
+5
+
+3.1. Skonto, Rabatt
+2.
+
+1
+
+Geld- und
+Kreditverkehr
+
+Warenverkehr und
+Kalkulation
+
+2.2. Mehrwertsteuer
+(MWST)
+1
+
+10
+
+Einkaufs- und Verkaufsgeschäftsfälle (inkl.
+Aufwands- und Ertragsminderungen, exkl. endgültige
+Debitorenverluste) über die Konten für den
+Warenhandel verbuchen und die Konten abschliessen
+
+•
+•
+•
+•
+
+Warenbestand nur als
+ruhendes Konto führen
+Bestandskorrektur
+Bezugskosten
+Zweistufige Erfolgsrechnung
+
+zentrale Grössen wie Einstand der eingekauften und
+verkauften Waren, Bruttoerlös, Nettoerlös und
+Bruttogewinn ermitteln
+
+WIR:
+•
+Beschaffungsprozesse
+und Lagerprogramme
+•
+Transportkosten gemäss
+Art. 189 Abs. 1 OR
+•
+Lagerhaltungskosten
+
+Die Lernenden können
+•
+
+Skonto, Rabatt berechnen
+
+•
+
+Verbuchen, sowie Storno
+vornehmen können
+
+•
+
+Besteuerung des Mehrwerts
+bei Unternehmen
+Abrechnung der
+Mehrwertsteuer nach
+vereinbartem Entgelt
+Vorsteuer und Umsatzsteuer
+berechnen
+Unterscheidung der Vorsteuer
+in Konto 1170 und 1171
+
+Die Lernenden können:
+•
+
+Grundzüge und Zweck der MWST-Systematik
+erläutern
+
+•
+
+MWST-Geschäftsfälle verbuchen und abrechnen
+(inkl. Zahlung)
+
+•
+
+Netto- und Saldosteuersatzmethode anwenden
+
+•
+
+eine MWST-Abrechnung erstellen
+
+•
+•
+•
+
+WIR:
+•
+Staatseinnahmen,
+direkte/indirekte Steuern,
+Wertschöpfungskette
+•
+Steuerrecht
+•
+Hinweis auf Abrechnung
+nach vereinnahmtem
+Entgelt
+
+Seite 107
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+2
+
+51
+
+Lerngebiete und
+Teilgebiete
+2.
+
+Warenverkehr und
+Kalkulation
+
+2.3. Mehrstufige
+Erfolgsrechnungen
+2
+
+4
+
+2.4. Gesamt- und
+Einzelkalkulation,
+Kalkulationsgrössen
+
+2
+
+6
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können:
+•
+
+die gesetzlichen Mindestgliederungsvorschriften für
+die Erfolgsrechnung anwenden
+
+•
+
+mehrstufige Erfolgsrechnungen mit Ausweis von
+Bruttogewinn, Betriebs- und Unternehmungsergebnis
+sowie EBIT und EBITDA erstellen und interpretieren
+
+•
+
+das Gesamtkalkulationsschema erstellen und die
+Kalkulationsgrössen aus den Erfolgszahlen
+errechnen
+
+•
+
+•
+
+vom Einstandspreis zum Nettoerlös und umgekehrt
+mittels Bruttogewinnmarge und -zuschlag sowie
+Gemeinkosten- und Reingewinnzuschlag rechnen
+
+•
+
+•
+
+das Einzelkalkulationsschema eines Handelbetriebs
+inkl. MWST (Vorsteuer und Umsatzsteuer)
+anwenden
+
+•
+
+Endgültige Debitorenverluste verbuchen und die
+Konten abschliessen
+
+15
+
+2.5 Verluste aus
+Forderungen
+2
+
+Fachliche Kompetenzen
+
+•
+
+•
+
+•
+
+•
+•
+
+3-stufige Erfolgsrechnung
+erstellen (Bruttogewinn,
+Betriebserfolg,
+Unternehmenserfolg)
+EBITDA und EBIT
+interpretieren
+
+POU:
+•
+Erfolgsrechnung aus
+Geschäftsbericht
+analysieren
+
+Bruttogewinnzuschlag und –
+quote
+Reingewinnzuschlag und –
+quote
+Handelsmarge
+
+POU:
+•
+Excel für Kalkulationen
+einsetzen
+
+direkte Abschreibung von
+endgültigen
+Debitorenverlusten
+Korrektur der Mehrwertsteuer
+(Umsatzsteuer)
+
+WIR:
+•
+Beschaffungsprozesse
+und Lagerprogramme
+•
+SchKG
+•
+Betreibungsverfahren
+•
+Verlustschein
+
+WIR:
+•
+Produkt- und Marktziele
+
+POU:
+•
+Mahnbrief
+
+Seite 108
+
+Lehrplan Wirtschaftsmittelschule 2023
+4.
+
+2
+
+2
+
+6
+
+4.1. Delkredere
+
+3.
+
+2
+
+Abschlussarbeiten
+und besondere
+Geschäftsfälle
+
+Geld- und
+Kreditverkehr
+
+3.2. Geschäftsfälle mit
+Fremdwährungen
+2
+
+10
+
+4.
+
+2
+
+Abschlussarbeiten
+und besondere
+Geschäftsfälle
+
+4.2. Abschreibungen
+
+2
+
+Die Lernenden können:
+•
+
+die mutmasslichen Debitorenverluste festlegen und
+auf die richtigen Konten verbuchen
+
+•
+
+Indirekte Abschreibung von
+mutmasslichen
+Debitorenverlusten
+
+•
+
+Kursgewinne bzw. –verluste
+verbuchen.
+Kurstabellen der Banken
+verstehen
+
+WIR:
+•
+Einfluss von
+Wechselkursen auf
+Exporte und Importe
+•
+Wirtschafts- und
+Währungsraum
+
+Betriebswirtschaftlich
+angemessene
+Abschreibungen vom
+Anlagevermögen berechnen
+nach der direkten oder
+indirekten Methode verbuchen
+Steuerungsmöglichkeiten des
+ausgewiesenen Gewinnes
+aufzeigen
+Gewinn oder Verlust aus
+Verkauf einer alten Anlage
+verbuchen.
+
+WIR:
+• Höchstabschreibungssät
+ze (Bundessteuer):
+Tabelle vom Eidg.
+Finanzdepartement
+
+Die Lernenden können
+•
+
+Fremdwährungen unter Anwendung von Kursen
+(Noten-/ Devisenkurse, Geld-/Briefkurse) umrechnen
+
+•
+
+Geschäftsfälle in fremder Währung inkl. Ausgleich
+der Kursdifferenz bei Zahlung und bei Bilanzierung
+(Tages-, Buch- und Bilanzkurs) erfassen und
+verbuchen
+
+•
+
+Die Lernenden können:
+•
+
+den Zweck der Abschreibungen erklären und
+Abschreibungsbeträge linear und geometrisch
+degressiv berechnen
+
+•
+
+•
+
+den Abschreibungsbetrag gemäss direkter und
+indirekter Abschreibungsmethode mithilfe der
+richtigen Konten verbuchen
+
+•
+•
+
+einen Wechsel der Abschreibungsmethode (inkl.
+Berechnungen) buchhalterisch durchführen
+
+•
+
+10
+•
+
+Seite 109
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+3
+
+60
+
+Lerngebiete und
+Teilgebiete
+5.
+
+Kosten- und
+Leistungsrechnung
+
+Fachliche Kompetenzen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Die Lernenden können:
+
+.
+
+•
+3
+
+20
+
+3.
+
+3
+
+3
+
+5.1. Deckungsbeitrag und
+Break-Even
+
+4
+
+Geld- und
+Kreditverkehr
+
+3.3. Zinsen
+
+•
+
+die zwei Systeme Vollkosten- und
+Teilkostenrechnung unterscheiden
+
+•
+
+Nutzschwellen berechnen und grafisch darstellen
+
+•
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Aufteilung der Selbstkosten in
+variable und fixe Kosten
+Berechnung von
+Deckungsbeitrag und
+Nutzschwelle (Break-EvenPoint) mengen- und
+wertmässig.
+
+POU:
+•
+Mathematik: Lineare
+Gleichungssysteme
+(graphisch und
+analytisch)
+•
+Praktisches Beispiel:
+Organisation einer
+Klassenzusammenkunft
+(Programmierung von
+Excel-Formel)
+
+Berechnen von Bank- und
+Darlehenszinsen sowie
+Marchzinsen
+
+WIR:
+•
+Original Kontoauszüge
+verwenden,
+Zinsberechnungen der
+Bank nachvollziehen und
+selbst erstellen (Excel)
+FRW:
+•
+Nutzschwelle mit
+verschiedenen
+Szenarien berechnen
+
+Die Lernenden können
+
+•
+
+die allgemeine Zinsformel nach Deutscher Usanz
+(360/30) inkl. Umformungen anwenden
+
+•
+
+Seite 110
+
+Lehrplan Wirtschaftsmittelschule 2023
+4.
+
+3
+
+Abschlussarbeiten
+und besondere
+Geschäftsfälle
+
+Die Lernenden können:
+•
+
+3
+
+15
+
+3
+
+4.3. Rechnungsabgrenzungen und
+Rückstellungen
+
+6.
+
+Personal/ Gehalt
+
+•
+
+den Periodenerfolg mithilfe der entsprechenden
+Konten korrekt abgrenzen und überspringende
+Posten bereinigen
+
+•
+
+Rückstellungen verschiedener Art bilden, auflösen
+und von den passiven Rechnungsabgrenzungen
+unterscheiden
+
+•
+•
+•
+
+11
+
+6.1. Lohnabrechnungen
+und
+Arbeitgeberbeiträge
+
+WIR:
+•
+Fallstudie: Verlust trotz
+gutem Geschäftsgang
+Hinweis: Lernkartei zu
+Begrifflichkeiten:
+leistungsguthaben,
+Leistungsschuld,
+Geldguthaben, Geldschuld
+
+Die Lernenden können:
+
+•
+3
+
+Notwendigkeit von
+Rechnungsabgrenzungen
+erkennen, abzugrenzende
+Aufwände und Erträge
+berechnen und verbuchen
+Berechnung der
+Korrekturwerte
+Vorbereiten des
+Jahresabschlusses
+Steuerungsmöglichkeiten des
+ausgewiesenen Gewinnes
+
+•
+
+Lohnabrechnungen erstellen und verbuchen
+
+•
+
+Arbeitgeberbeiträge berechnen und auf die richtigen
+Konten verbuchen
+
+•
+
+Lohnabrechnungen erstellen
+und verbuchen
+Bruttolohn und Nettolohn
+unterscheiden,
+Personalaufwand als Summe
+von Bruttolohn und
+Sozialleistungen verstehen
+
+WIR:
+•
+Einzelarbeitsvertrag
+(Lohnfortzahlung,
+Überstunden, Überzeit)
+•
+Sozialversicherungen (3
+Säulen-Prinzip, Sinn und
+Zweck für die
+Arbeitnehmer)
+•
+Personalwesen
+•
+Originalbelege lesen
+•
+Auswirkungen von
+sozialpolitischen
+Entscheiden auf
+Liquidität, Sicherheit und
+Rentabilität von
+Unternehmen beurteilen
+FRW:
+•
+Lohnabrechnung für
+Mitarbeiter
+
+Seite 111
+
+Lehrplan Wirtschaftsmittelschule 2023
+4.
+
+3
+
+3
+
+10
+
+Abschlussarbeiten
+und besondere
+Geschäftsfälle
+
+4.4. Besondere
+Geschäftsfälle und
+Abschluss bei Einzelunternehmungen
+
+Die Lernenden können:
+
+•
+
+Eigenlohn, Eigenzins, Privatbezüge,
+Kapitalveränderungen und Geschäftserfolg auf die
+richtigen Konten verbuchen und diese korrekt
+abschliessen
+
+•
+
+die Grösse Unternehmereinkommen (Eigenlohn,
+Eigenzins, Geschäftserfolg) berechnen
+
+•
+•
+•
+
+Konto Privat
+Warenentnahmen durch den
+Eigentümer
+Familie arbeitet im
+Unternehmen mit
+
+WIR:
+•
+Gesellschaftsrecht
+•
+Direkte Steuern und
+MWST
+•
+Konsequenzen: kein
+Eigenlohn
+Hinweis: Verbuchen und
+Abschluss
+Kollektivgesellschaft gemäss
+Fachschaftsrichtlinie
+
+Seite 112
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+4
+
+45
+
+4
+
+12
+
+Lerngebiete und
+Teilgebiete
+4.
+
+Abschlussarbeiten
+und besondere
+Geschäftsfälle
+
+4.5. Besondere
+Geschäftsfälle und
+Abschluss bei
+Aktiengesellschaften
+(inkl.
+Gewinnverteilung)
+
+Fachliche Kompetenzen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können:
+
+•
+
+die besonderen Konten der Aktiengesellschaft führen
+(inkl. Abschlusskonten)
+
+•
+
+einen Gewinnverteilungsplan unter Berücksichtigung
+von nicht einbezahltem Aktienkapital aufstellen und
+die Gewinnverteilung verbuchen (inkl.
+Auszahlungen)
+
+•
+
+eine Kapitalerhöhung (Agio, Zeichnung und
+Liberierung) buchhalterisch korrekt durchführen
+
+•
+
+Bilanzgewinn, Bilanzverlust, Unterbilanz und
+Überschuldung erklären sowie einen Verlust korrekt
+erfassen und verbuchen (in Abstimmung mit dem
+Schwerpunktfach Wirtschaft und Recht)
+
+•
+
+•
+
+•
+
+Konto: Aktien-,
+Partizipationskapital,
+Reserven, Dividenden,
+Verlust- und Gewinnvortrag
+Gewinnverteilungsplan unter
+Berücksichtigung der
+gesetzlichen
+Reservevorschriften erstellen
+und verbuchen
+Entsprechende OR-Artikel
+anwenden
+
+WIR:
+•
+Gesellschaftsrecht:
+Eignung und Gefahren
+verschiedener
+Rechtsformen
+•
+Börsen- und
+Fusionsgesetz
+•
+Finanzierungsformen
+•
+Möglichkeiten der
+finanziellen Sanierung
+eines Unternehmens,
+ausgehend von Art. 725
+f. OR, beurteilen
+POU / IDAF:
+•
+Geschäftsbericht
+analysieren
+•
+Gewinnverteilungsantrag
+•
+Vergleich mit
+internationalen
+Bestimmungen und
+Vorschriften
+•
+Nachtragungsbuchungen
+und Gewinnverteilung
+mit dem Computer
+
+Seite 113
+
+Lehrplan Wirtschaftsmittelschule 2023
+7.
+
+4
+
+Bilanz- und
+Erfolgsanalyse
+
+Die Lernenden können:
+
+•
+
+4
+
+12
+
+•
+
+eine Jahresrechnung formell und materiell bereinigen
+
+•
+
+Kennzahlen aus den Bereichen Finanzierung,
+Sicherheit, Liquidität und Rentabilität anhand von
+vorgegebenen Formeln berechnen und beurteilen
+
+•
+
+geeignete Massnahmen zur Verbesserung
+vorschlagen, falls die Beurteilung mittels Kennzahlen
+ungenügend ausfällt
+
+7.1. Bilanz- und
+Erfolgsanalyse
+
+•
+•
+
+•
+
+•
+
+Bilanz- Erfolgs- und
+Aktivitätskennzahlen
+berechnen und beurteilen,
+Verbesserungsvorschläge
+machen
+Branchenvergleiche
+Kaufleute nutzen die
+Informationen aus der
+Buchhaltung ihres
+Unternehmens als
+Führungsinstrument
+Original Jahresrechnungen
+von einfachen Unternehmen
+verwenden (z.B:
+Kleinbrauerei)
+Kennzahlen werden an der
+Prüfung vorgegeben, die
+optimalen Werte kennen
+
+WIR:
+•
+Finanzierung
+(finanzwirtschaftliche
+Ziele, Leverage-Effekt)
+•
+Goldene Bilanzregel
+•
+Controlling
+•
+Auswirkungen einer
+renditeorientierten
+Unternehmensführung
+und Alternativen
+erkennen und beurteilen
+POU:
+•
+Abschlussrechnungen in
+Geschäftsberichten
+analysieren
+•
+Rollenspiel: Gespräch
+bei einer Bank zwecks
+Erhöhung der
+Kreditlimite,
+Besprechung einer
+Jahresrechnung
+zwischen Treuhänder
+und Unternehmer
+IDAF:
+•
+Analyse von
+Geschäftsberichten
+
+1.
+
+4
+
+Grundlagen der
+Finanzbuchhaltung
+
+1.3. Rechtliche
+Rahmenbedingungen
+4
+
+4
+
+Die Lernenden können
+•
+
+die obligationenrechtlichen Vorschriften für die
+kaufmännische Buchführung und für die
+Rechnungslegung erfassen
+
+•
+
+die gesetzlichen Mindestgliederungsvorschriften für
+die Jahresrechnung anwenden
+
+2
+
+4.
+
+Abschlussarbeiten
+und besondere
+Geschäftsfälle
+
+•
+
+Art. 959a-c OR
+
+Kontenplan ist vorgegeben
+
+Die Lernenden können:
+
+Seite 114
+
+Lehrplan Wirtschaftsmittelschule 2023
+4.6. Konzernrechnung und
+internationale
+Rechnungslegung
+4
+
+4
+
+4
+
+•
+
+2
+
+5
+
+12
+
+4.7. Bewertungen
+
+4.8. Stille Reserven
+
+•
+
+WIR:
+•
+Rechtliche Vorschriften
+anhand eines
+Geschäftsberichtes
+prüfen, wichtige Teile
+interpretieren
+•
+Geschäftsberichte
+vergleichen
+
+nationale und internationale Regelwerke für
+Konzerne und börsenkotierte Unternehmen (SwissGAAP-FER, IFRS, US- GAAP) überblicken und
+unterscheiden
+
+die gesetzlichen Bewertungs- und
+Rechnungslegungsvorschriften anwenden
+
+•
+
+den Begriff der stillen Reserven erläutern
+
+•
+
+stille Reserven bilden und auflösen (inkl.
+Verbuchung)
+
+•
+
+eine materielle Bilanzbereinigung (Überleitung der
+externen Jahresrechnung in die interne) durchführen
+
+•
+•
+•
+•
+•
+•
+
+Art. 960ff. OR (neue
+Rechnungslegungsordnung
+seit 01.01.2013)
+Verweis auf Punkt 5.7
+
+WIR:
+•
+Bewertungsgrundsätze
+gemäss OR
+•
+Gesetzliche Folgen einer
+Missachtung der
+Bewertungsvorschriften
+erläutern
+
+Gläubigerschutz (OR)
+Auswirkungen auf den
+Jahresabschluss
+Echte und ‚frisierte’ Bilanzen
+Problematik des Vertrauens in
+Unternehmungen bei
+schwankenden Gewinnen
+diskutieren
+
+WIR:
+•
+Maximale
+Abschreibungssätze
+(Steuerrecht)
+
+Seite 115
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+5
+
+54
+
+Lerngebiete und
+Teilgebiete
+3.
+
+Geld- und
+Kreditverkehr
+
+Fachliche Kompetenzen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Die Lernenden können
+•
+
+5
+
+2
+
+3.4. Konten des Geld- und
+Kreditverkehrs
+
+•
+
+die Konten des Geld- und Kreditverkehrs inkl.
+Ausweis erklären und führen
+
+•
+
+•
+
+Geschäftsfälle nach dem System der
+Offenpostenbuchhaltung verbuchen und
+abschliessen
+
+•
+
+•
+
+5
+
+6
+
+3.5. Bank-Kontokorrent
+(inkl.
+Verrechnungssteuer)
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+•
+
+ein vorgegebenes Kontokorrentkonto interpretieren
+und kontrollieren
+
+•
+
+Geschäftsfälle des Kontokorrentkontos der
+Unternehmung (inkl. Verrechnungssteuer) verbuchen
+
+•
+
+gesetzliche Grundlage, Systematik und Zweck der
+Verrechnungssteuer erklären (in Abstimmung mit
+dem Schwerpunktfach Wirtschaft und Recht)
+
+•
+
+Einzelkonten Debitoren und
+Kreditoren und Übertrag in
+Sammelkonten
+Geschäftsfälle im
+Zusammenhang mit dem
+Bank- und Postkonto buchen
+Offenpostenbuchhaltung:
+Verbuchen, abschliessen und
+Rückbuchung der offenen
+Rechnung nach der
+Wiedereröffnung
+Verknüpfung zum Thema
+MWST-Abrechnung herstellen
+
+Brutto- und Nettoverbuchung,
+Debitor Verrechnungssteuer
+
+POU:
+• Originalbank- und
+Postbeleg verbuchen
+
+WIR:
+• Steuerrecht
+• Finanzierung
+
+Seite 116
+
+Lehrplan Wirtschaftsmittelschule 2023
+8.
+
+5
+
+5
+
+12
+
+Wertschriften,
+Immobilien und
+mobile Sachanlagen
+
+8.1. Konten im
+Zusammenhang mit
+Wertschriften,
+Immobilien und
+mobilen Sachanlagen
+
+Die Lernenden können:
+
+•
+
+Wertschriftenkäufe und -verkäufe, Rückzahlungen
+von Obligationen, Anpassung von Buchwerten,
+Dividenden- und Zinserträge (inkl.
+Verrechnungssteuer), Bankspesen und Kursverluste
+mithilfe der entsprechenden Konten buchhalterisch
+korrekt erfassen
+
+•
+
+Nominalwert, Kurswert, Marchzinsen, Schlusswert
+und Spesen korrekt ermitteln und verwenden
+
+•
+
+Immobilienkäufe und -verkäufe, Veränderung von
+Hypotheken, Hypothekarzinsen, Abschreibungen,
+Unterhalt, wertvermehrende Investitionen,
+Mietzinsen sowie Eigen- und Fremdmieten mithilfe
+der entsprechenden Konten buchhalterisch korrekt
+erfassen
+
+•
+
+Anlagenkäufe und -verkäufe (inkl. Anlageneintausch
+sowie Verbuchung von Gewinnen und Verlusten aus
+Anlagenverkäufen) mithilfe der entsprechenden
+Konten buchhalterisch korrekt erfassen
+
+Wertschriften:
+•
+Kauf- und Verkauf von
+Wertschriften simulieren
+•
+Obligationsanleihen und
+Aktien, Marchzins, Dividende,
+Kurs, Rendite von Aktien und
+Obligationen berechnen und
+interpretieren
+• Wertschriftenbestand,
+Wertschriftenaufwand und –
+ertrag, Verbuchung von
+Wertschriftentransaktionen
+und Kursgewinnen bzw. –
+verlusten
+• Die Wertschriftenverbuchung
+erfolgt nach der
+Bruttomethode (Kauf- und
+Verkaufsabrechnung inkl.
+Spesen)
+Immobilien
+• Immobilien, Hypotheken,
+Immobilienaufwand und –
+ertrag, Käufe, Verkäufe
+• Verschiedene Nutzungen von
+Liegenschaften erkennen
+• Nebenkostenabrechnungen
+erstellen und verbuchen
+• Liegenschaftsbewertung
+(Ertragswert)
+
+WIR:
+• Bankwesen, Verkaufsund Kaufsabrechnungen
+von
+Wertschriftentransaktion
+en
+• Steuern auf
+Wertschriftentransaktion
+en
+• Börse
+• Finanzierung und Cash
+Management
+• Wertpapiere
+• Mietvertrag
+• Kaufvertrag
+POU:
+• Kursblatt aus Zeitungen
+lesen und interpretieren
+• Vor- und Nachteile von
+Immobilieneigentum
+• Auswirkung von
+Hypothekarzinsänderung
+en besprechen
+
+Anlagenkäufe und -verkäufe
+• Verkaufsgewinne von
+Anlagevermögen OR-konform
+verbuchen
+
+Seite 117
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+•
+5
+
+5
+
+5.
+
+5
+
+5
+
+5
+
+8.2. Renditen bei
+Wertschriften und
+Immobilien
+
+5
+
+5
+
+Kosten- und
+Leistungsrechnung
+
+•
+
+die Renditen bei Aktien- und Obligationenanlagen
+anhand der allgemeinen Renditeformel berechnen
+und interpretieren
+
+WIR:
+• Magisches Dreieck der
+Anlagegrundsätze
+• Steuern
+• Gesellschaftsrecht
+•
+
+die Brutto- und Nettorendite bei Immobilien
+berechnen und interpretieren
+
+Die Lernenden können:
+
+5.2. Konten im
+Produktionsunternehmen
+
+•
+
+Geschäftsfälle in Produktionsunternehmen
+verbuchen (inkl. Konten Eigenleistungen,
+Bestandesänderungen, Halb- und Fertigfabrikate)
+und Produktionserfolgsrechnung
+
+5.3. Mehrstufige
+Erfolgsrechnungen
+
+•
+
+mehrstufige Erfolgsrechnung mit Ausweis von
+Betriebsergebnis, Unternehmungsergebnis, EBIT
+und EBITDA (inkl. Ertrag aus Eigenleistungen und
+Bestandesveränderungen der Halb- und
+Fertigfabrikate) erstellen und interpretieren
+
+Die Definition der Kennzahlen
+wird an der Prüfung nicht
+vorgegeben
+
+POU:
+• Anhand von Original
+Kaufs- bzw. Verkaufsund Dividenden- oder
+Zinsabrechnungen die
+Rendite berechnen
+• Vergleich von Renditen
+mit anderen
+Anlageformen
+
+.
+•
+
+Unterscheidung zum
+Handelsbetrieb und
+Dienstleistungsunternehmen
+kennen
+
+POU:
+• Bilanzen aus
+verschiedenen
+Geschäftsberichten
+interpretieren
+POU:
+• Bilanzen und
+Erfolgsrechnungen mit
+französischer und
+englischer Terminologie
+verstehen
+
+Seite 118
+
+Lehrplan Wirtschaftsmittelschule 2023
+5.4. Betriebsabrechnung
+mit Ausweis von
+Kostenarten,
+Kostenstellen und
+Kostenträgern
+
+5
+
+15
+
+•
+
+eine Kostenartenrechnung aufgrund der FIBUAufwandzahlen unter Berücksichtigung der
+sachlichen Abgrenzungen (inkl. kalkulatorischen
+Kosten) und der Differenzierung nach Einzel- und
+Gemeinkosten erstellen
+
+•
+
+eine Kostenstellenrechnung durch
+verursachergerechte Zuweisung der, bei der
+Kostenartenrechnung identifizierten, Gemeinkosten
+an die definierten Kostenstellen (inkl. Abrechnung
+der Vorkostenstellen) erstellen
+
+•
+
+eine Kostenträgerrechnung bei den einzelnen
+Produkten durch verursachergerechte Belastung der
+Einzelkosten (gemäss Kostenartenrechnung) und
+der Gemeinkosten (gemäss Kostenstellenrechnung)
+erstellen
+
+•
+
+im Rahmen der Kostenträgerrechnung
+Zuschlagssätze, Herstellkosten Produktion,
+Herstellkosten Verkauf, Selbstkosten, Nettoerlös und
+Erfolg je Produkt ermitteln
+
+•
+
+den Unterschied zwischen FIBU- und BEBU-Erfolg
+ermitteln
+
+Kostenartenrechnung
+• Unterscheidung zwischen
+effektiven und
+kalkulatorischen
+Abschreibungen, keine
+Berechnungen.
+• Berechnung des
+betriebsnotwendigen Kapitals
+und der kalkulatorischen
+Zinsen.
+• Ausserordentliche und
+Betriebsfremde Aufwände.
+Kostenstellenrechnung
+• Umlage von Vor- und
+Hauptkostenstellen ohne
+innerbetriebliche Leistungen.
+• Direkte (Verhältniszahlen
+gegeben) und indirekte (via
+einfachem Schlüssel)
+Zurechnung der Kostenarten
+auf die Kostenstellen.
+• Berechnung der
+Zuschlagssätze.
+• Umlage der Kostenstellen auf
+die Kostenträger mittels der
+Zuschlagssätze.
+
+POU:
+• Kritischen Zeitungsartikel
+über die fehlende
+Berücksichtigung von
+Eigenlohn und –zins im
+BAB einsetzen.
+WIR:
+• Produktionsprozesse,
+Wertschöpfungskette in
+Industrieunternehmen
+• Notwendigkeit der
+Kostenoptimierung (Restrukturierung) und
+deren gesellschaftliche
+Folgen thematisieren
+Informatik:
+• Excel Instrument zur
+Erstellung von einfachen
+BAB
+
+Kostenträgerrechnung
+• Umlage der Kostenstellen auf
+die Kostenträger mittels
+einfachem Schlüssel.
+• Berechnung der
+Zuschlagssätze.
+• Einzelkalkulation mit
+Zuschlagssätzen inkl.
+Gewinnzuschlag, Rabatt,
+Skonto, MWST.
+• Bestandesänderung im
+Fertigfabrikatelager (ohne
+Buchungen) berücksichtigen.
+• Begriffsspalte im BAB
+auswendig kennen.
+• Keine aktivierte
+Eigenleistungen
+
+Seite 119
+
+Lehrplan Wirtschaftsmittelschule 2023
+5.5. Gesamt- und
+Einzelkalkulation
+sowie
+Kalkulationsgrössen
+im Produktionsbetrieb
+5
+
+4
+
+•
+
+aufgrund des Betriebsabrechnungsbogens die
+Gesamtkalkulationsgrössen errechnen
+
+•
+
+von den Herstellkosten zum Nettoerlös und
+umgekehrt rechnen
+
+•
+
+das Einzelkalkulationsschema eines
+Produktionsbetriebs inkl. MWST (Umsatzsteuer) auf
+einzelne Produkte oder Aufträge anwenden
+vgl. 3.4 Die Mehrwertsteuer in der Kalkulation
+
+POU:
+• Unterschied zur
+Kalkulation in
+Handelsbetrieben
+aufzeigen und
+diskutieren
+WIR:
+Bezug zur Preiskalkulation
+herstellen
+Informatik:
+• Excel für Kalkulationen
+einsetzen
+
+Seite 120
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+6
+
+33
+
+Lerngebiete und
+Teilgebiete
+5.
+
+Kosten- und
+Leistungsrechnung
+
+5.6. Geldflussrechnung
+
+6
+
+Fachliche Kompetenzen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Die Lernenden können:
+
+.
+
+•
+
+die Bedeutung der Geldflussrechnung als dritte
+Abschlussrechnung einschätzen
+
+•
+
+eine vollständige Geldflussrechnung in Berichtsform
+aufgrund von Eröffnungs- und Schlussbilanz,
+Erfolgsrechnung und ergänzenden
+Finanzinformationen erstellen
+
+•
+
+den Cashflow des Betriebsbereichs (bzw. Cashdrain) nach direkter und indirekter
+Berechnungsmethode ermitteln
+
+•
+
+den Free Cashflow berechnen und interpretieren
+
+•
+
+eine Geldflussrechnung auswerten und interpretieren
+
+•
+•
+•
+•
+•
+
+•
+•
+
+33
+•
+
+•
+•
+
+•
+
+Zweck und Nutzen erkennen
+Liquidität versus Rentabilität
+Fonds Geld ohne
+Wertschriften (d.h. Wertschriftenkauf = Investition)
+Liquiditätswirksame und unwirksame Geschäftsfälle.
+Mittelfluss aus
+Geschäftstätigkeit,
+Investitions- und
+Finanzierungstätigkeit.
+Arten der Darstellung:
+Berichts- und Kontenform
+Berechnung des Cash Flow
+(direkt (alle Faktoren) und
+indirekt (nur Gewinn,
+Abschreibungen,
+Rückstellungen)).
+Geldflussrechnung mittels
+Interpretation von Anfangsund Schlussbilanz und
+Erfolgsrechnung (die
+entsprechenden Konten
+müssen geführt werden).
+Bestandesänderungen von
+FLL, VLL, Warenbestand
+berechnen.
+Interpretation des Mittelflusses
+aus Geschäftstätigkeit,
+Finanzierungstätigkeit,
+Investitionstätigkeit.
+Massnahmen zur
+Liquiditätsverbesserung
+erarbeiten
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+WIR:
+• Kap. Finanzierung
+• Unternehmungskonzept
+• Liquiditätsbudget eines
+privaten Haushaltes
+analysieren und
+Massnahmen ableiten
+• OR 961 b
+Rechnungslegung für
+grössere Unternehmen
+POU:
+• Praxisbeispiele aus
+Geschäftsberichten
+verwenden zur Analyse
+(wie z.B. ob Cash Flow
+direkt oder indirekt
+berechnet wurde)
+• Bedeutung als
+Planungsrechnung
+besprechen
+
+Seite 121
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Fach Geschichte und Politik
+1. Allgemeines
+Grundlagen
+Lektionenverteilung
+Schlussprüfung
+
+- Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+- Rahmenlehrplan für die Berufsmaturität 2012
+1. Sem.
+
+2. Sem.
+
+2
+
+2
+keine
+
+3. Sem.
+2
+
+4. Sem.
+2
+
+Einbezug in Abschlusszertifikate
+
+5. Sem.
+
+6. Sem.
+
+2
+
+2
+BM
+
+2. Allgemeine Bildungsziele
+Geschichte und Politik bietet den Lernenden eine historische Orientierung und hilft ihnen, sich im laufenden Prozess der gesellschaftlichen und kulturellen
+Entwicklung zu situieren. Einsichtig gemacht werden wichtige politische, wirtschaftliche und soziale Entwicklungen, die für unser Land und unsere Kultur in den
+letzten zwei bis drei Jahrhunderten bedeutsam waren und es heute noch sind. Der Unterricht beleuchtet zentrale geschichtliche Ereignisse, Personen und
+Prozesse in einer exemplarischen Auswahl und fördert so ein Grundverständnis für die Herausforderungen der Moderne und für die Probleme der Gegenwart.
+Geschichtliche Abläufe wiederholen sich nie gleich. Wer aber über Grundkenntnisse in Geschichte verfügt, kann leichter abschätzen, wie sich unsere
+Gesellschaft entwickelt und welche Kräfte wirksam sind.
+Vermittelt wird weiter das Grundwissen, um politische Prozesse zu verstehen. Die Lernenden werden über die wesentlichen Strukturen und Funktionsweisen des
+Staates sowie über ihre staatspolitischen Rechte und Pflichten informiert. Sie erkennen überdies, dass Politik und Medien in Wechselbeziehungen zueinander
+stehen und durch Interessenvertretungen beeinflusst werden. Auf dieser Basis bilden sich die jungen Menschen in politischen Fragen eine fundierte Meinung und
+tragen später als aufgeklärte Persönlichkeiten eine demokratische Kultur und pluralistische Gesellschaft mit.
+Des Weiteren lernen sie mit Quellen kritisch umzugehen, Zeugnisse aus der Vergangenheit zu befragen, sie im jeweiligen Kontext einzuordnen und ihre
+Bedeutung für die Gegenwart zu verstehen. Auf diese Weise werden die Lernenden darin unterstützt, das spezialisierte moderne Wissen in einer integrativen
+Sicht wieder zusammenzufügen.
+Durch die Auseinandersetzung mit historischen Ereignissen, Personen, Prozessen und Strukturen gewinnen die Schülerinnen und Schüler Einsichten in die
+Komplexität geschichtlicher Prozesse. Sie erkennen Faktoren und Wirkungszusammenhänge, die zum Verständnis und zur Erklärung von
+Gegenwartsphänomenen erforderlich sind und erfassen so die gegenwärtige Welt besser. Der Geschichtsunterricht lässt Gegenwartsphänomene als Folge von
+historischen Ereignissen, Prozessen und Strukturen verstehen. Das Fach Geschichte schafft ausserdem Einsichten in Daseinsformen und Denkvorstellungen
+früherer Epochen oder anderer Kulturen.
+Die reflektierte Auseinandersetzung mit dem Anderssein bewirkt eine kritische Distanz zur eigenen Gegenwart und somit die Einsicht in die historische
+Gebundenheit des eigenen Standortes. Die Schülerinnen und Schüler können sich in einer komplexen Welt orientieren, indem sie auf ihre historischen
+Kenntnisse in Politik, Gesellschaft, Wirtschaft und Kultur zurückgreifen. Sie sind fähig, differenziert persönliche und kollektive Haltungen gegenüber Fragen im
+politischen und gesellschaftlichen Leben nachzuvollziehen und zu beurteilen. Sie erlernen einen reflektierten Umgang mit Informationen aus der und über die
+Vergangenheit, weil sie erkennen, dass alle Informationen ihre eigene Entstehungsgeschichte haben und von dieser beeinflusst sind.
+Diese historische Orientierungskompetenz kann dazu beitragen, die eigene Lebenswelt und aktuelle wie zukünftige Probleme und Entwicklungen besser zu
+verstehen. Damit verbunden ist die Fähigkeit und Bereitschaft, die im Umgang mit Geschichte erworbenen Erkenntnisse und Einsichten auf die eigene Person
+und Lebenspraxis zu beziehen. Das bedeutet auch, die Fähigkeit und die Bereitschaft auszubilden, erworbenes Wissen, eigene Vorstellungen und Haltungen zu
+überprüfen, zu erweitern und gegebenenfalls zu revidieren. Und nicht zuletzt erkennen die Schülerinnen und Schüler durch den Unterricht in Geschichte und
+Seite 122
+
+Lehrplan Wirtschaftsmittelschule 2023
+Politik, dass Friede, Demokratie, Rechtsstaatlichkeit, Menschenrechte und Wohlstand nicht selbstverständlich sind und von jeder Generation neu aufgebaut,
+gefestigt und erhalten werden müssen.
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+•
+
+•
+•
+
+•
+•
+
+Reflexive Fähigkeiten: sich ein kritisch-forschendes Denken aneignen; grundlegendes Orientierungs-, Kultur- und Weltwissen aufbauen; verstehen, dass
+die Darstellung gesellschaftlicher Zusammenhänge nicht einfach als Sammlung von Fakten anzusehen ist, sondern Fragen folgt, die vom Standpunkt und
+von den jeweiligen Interessen abhängig sind; geisteswissenschaftliche Problemstellungen verstehen und sich mit ihnen auseinandersetzen;
+Fragestellungen entwickeln und differenziert Antworten dazu entwickeln.
+Sozialkompetenz: Empathie für Menschen verschiedener sozialer und geografischer Herkunft sowie Mitverantwortung für die Durchsetzung der
+Menschenrechte entwickeln; fähig und bereit sein, im Team zu arbeiten, seine eigene Werte verstehen und angemessen dafür einzustehen.
+Interessen: Interesse an Politik, Kultur und kultureller Vielfalt entwickeln; eine eigene politische Meinung bilden und diese auch einzubringen wissen; sich
+mit Fragen der nachhaltigen Entwicklung im globalen Rahmen auseinandersetzen; mit der Ungewissheit offener Situationen umgehen; Entwicklung von
+gemeinsamen Vorstellungen über die Gestaltung der Zukunft; zu sich selbst, zu den Mitmenschen und zur Umwelt Sorge tragen; die Möglichkeiten und
+Grenzen eigener Lebenschancen zu erkennen.
+Wissenstransfer: Bezüge zu anderen Fächern herstellen; eine soziale, technische und wirtschaftliche Optik entwickeln; fähig sein und bereit sein, Wissen
+und Kompetenzen auch in anderen Bereichen anzuwenden.
+Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): einen kritischen und selbstbestimmten Umgang mit den Informationsund Kommunikationstechnologien erlernen; Recherchen durchführen; Informationsquellen beurteilen; mit Quellen korrekt umgehen; historische
+Sachverhalte problemorientiert und adressatengerecht multimedial zu präsentieren; ein grundlegendes konzeptionelle Verständnis haben über die
+Funktionsweise des Internets / Computer / Datenbanken; Chancen und Risiken der neuen Technologien kennen; eigenverantwortliches Handeln im Netz.
+
+Seite 123
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+4. Lerngebiete und fachliche Kompetenzen
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Grundlagen der
+Moderne (18. bis 20.
+Jahrhundert)
+
+Die Lernenden können
+
+1.1. Demografische,
+wirtschaftliche und soziale
+Veränderungen
+
+1
+
+20
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Problematik von
+demographischen
+Entwicklungen (youth bulge)
+erkennen
+
+•
+
+politische, wirtschaftliche, soziale und kulturelle
+Wesenszüge des Ancien Régimes erschliessen
+
+•
+
+Wesenszüge des Ancien
+Régime
+
+•
+
+die Bedingungen für die Entstehung neuer Ideen und
+für ihre Weiterentwicklung erfassen
+
+•
+
+zentrale Strukturen des
+Absolutismus
+
+•
+
+die zentralen Errungenschaften der Aufklärung
+darstellen und deren Chancen und Gefahren
+diskutieren
+
+•
+
+Hauptforderungen der
+Aufklärung
+
+•
+
+ein Verständnis für die Funktion und die Rolle des
+Staates entwickeln
+
+•
+
+die Aufklärung als wesentliches Merkmal der
+westlichen Kultur erkennen
+
+Rolle der Bildung sowie der
+Meinungs- und
+Gedankenfreiheit für
+Gesellschaften
+thematisieren
+
+•
+
+Veränderbarkeit und Beharrungsvermögen sozialer
+und politischer Strukturen über längere Zeiträume an
+geeigneten Beispielen erkennen
+
+Strategien der
+Machtlegitimation
+untersuchen
+
+•
+
+wirtschaftliche und soziale Zusammenhänge mit
+historischen Sonden erforschen
+
+Die Wirkung aufklärerischer
+Ideen auf den einzelnen
+Menschen und die
+Gesellschaft darlegen
+
+Seite 124
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+1.2. Politische Umbrüche
+und Revolutionen
+
+1
+
+20
+
+Fachliche Kompetenzen
+
+•
+
+historische Quellen und Darstellungen kritisch
+analysieren, im Kontext verstehen und die Bedeutung
+für die Gegenwart erkennen
+
+•
+
+politische Strukturen und Zusammenhänge
+analysieren
+
+•
+
+die historischen Hintergründe der bürgerlichen
+Revolutionen sowie deren Ablauf und Auswirkungen
+analysieren
+
+•
+
+Verständnis entwickeln für die Ursachen von
+politischen Umbrüchen und Revolutionen
+
+•
+
+die wichtigsten Ideologien verstehen und die Vor- und
+Nachteile beschreiben können
+
+•
+
+innerhalb komplexer Abläufe und Ereignisse
+wesentliche Faktoren identifizieren und beschreiben
+können
+
+•
+
+Zusammenhänge erkennen zwischen den
+bürgerlichen Revolutionen und der heutigen Situation
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+•
+
+Bürgerliche Revolutionen
+
+•
+
+Europa nach dem Wiener
+Kongress
+
+•
+
+Liberalismus, Nationalismus
+und Konservativismus als
+prägende Ideen des 19.
+Jahrhunderts
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Grenzen der Meinungs- und
+Pressefreiheit thematisieren
+Modelle für Revolutionen
+entwickeln
+Länder mit ähnlichen
+strukturellen Problemen in
+der Gegenwart analysieren
+Rolle der technologischen
+und wirtschaftlichen
+Entwicklung für politische
+Umbrüche erörtern
+
+Seite 125
+
+Lehrplan Wirtschaftsmittelschule 2023
+2. Werden und
+Entwicklung der
+Modernen Schweiz
+(Schweizergeschichte)
+2.1. Werden des modernen
+Bundesstaates
+
+2
+
+Die Lernenden können
+•
+
+politische und wirtschaftliche Kräfte und ihre Beiträge
+zur Entwicklung der modernen Schweiz identifizieren
+und einordnen
+
+•
+
+Mythen als geschichtswirksame Kräfte wahrnehmen,
+sie von der historischen Realität unterscheiden und
+ihre Instrumentalisierung in Politik und Wirtschaft
+erkennen
+
+4
+
+•
+
+Schweiz im 18. und 19.
+Jahrhundert: Strukturen,
+Prozesse, Konflikte
+
+Beitrag der Literatur und
+Kunst zur Mythenbildung
+der Schweiz untersuchen
+Parteien in Bezug auf ihre
+Darstellung der nationalen
+Identität untersuchen
+Föderalismus als Lösung für
+innerstaatliche Konflikte
+erkennen
+Erklärungsansätze für den
+Erfolg der Schweiz
+erarbeiten
+
+2.2 Politische und
+wirtschaftliche
+Herausforderungen eines
+Kleinstaates (mit
+Schweizergeschichte)
+2
+
+4
+
+•
+
+Chancen und Grenzen der Neutralität für die moderne
+Schweiz einschätzen
+
+•
+
+den Wechsel zwischen Isolation und Öffnung als
+Konstante der Schweizer Geschichte erkennen
+
+•
+
+Schweiz im 20. Jahrhundert:
+Herausforderungen und
+Bewältigungsstrategien
+
+Die Schweiz in fünfzig
+Jahren – Szenarien
+entwerfen
+Strategien der Parteien zur
+Zukunft der Schweiz
+untersuchen
+Stärken und Schwächen
+des politischen Systems der
+Schweiz analysieren
+
+Seite 126
+
+Lehrplan Wirtschaftsmittelschule 2023
+2.3 Migration, nationale
+Identität und
+soziokultureller Wandel (mit
+Schwerpunkt
+Zeitgeschichte)
+
+2
+
+4
+
+•
+
+Modernisierungsprozesse und ihre Folgen an
+geeigneten Beispielen analysieren
+
+•
+
+die Spannung zwischen der eigenen Kultur und
+anderen Kulturen als bedeutsam erleben
+
+•
+
+kulturelle Faktoren wie Religion, Kunst, Wissenschaft
+und Technik als Bestandteil menschlichen Lebens
+erkennen.
+
+•
+
+Schweiz in der Gegenwart:
+Brennpunkte, Debatten,
+Zukunftsaussichten
+
+Reportage über eine
+Schweizer Firma schreiben
+Reportage über Flüchtlinge
+in der Schweiz verfassen
+Das Bild der Schweiz im
+Ausland untersuchen
+Geschichte des Tourismus
+in der Schweiz
+dokumentieren
+Die Schweiz als
+Einwanderungs- und
+Auswanderungsland
+thematisieren
+
+Seite 127
+
+Lehrplan Wirtschaftsmittelschule 2023
+3. Politik und Demokratie
+(Staatskunde)
+3.1. Zivilgesellschaft,
+politische Willensbildung
+und moderne
+schweizerische
+Institutionen
+
+2
+
+•
+
+Funktionen und Wirkungen von politischen Prozessen
+und die Bedeutung der Medien in Grundzügen
+erkennen
+
+•
+
+die Sprache der Politik in geeigneten Situationen
+anwenden, sich an einer Debatte beteiligen und eine
+konstruktive Streitkultur entwickeln
+
+•
+
+die staatspolitischen Rechte und Pflichten,
+insbesondere im Hinblick auf Menschenrechte und
+Demokratie, erkennen
+
+•
+
+Machtverhältnisse und Interessenvertretung kritische
+hinterfragen
+
+•
+
+das politische Modell des schweizerischen
+Bundesstaates und der halbdirekten Demokratie
+besser verstehen
+
+15
+
+3.2 internationale
+Organisationen und
+Globalisierungstendenzen
+
+2
+
+Die Lernenden können
+
+7
+
+Kommunikative Situationen
+in der Politik modellhaft
+beschreiben
+
+•
+
+Stimmrecht, Wahlrecht,
+Initiativrecht,
+Referendumsrecht,
+Petitionsrecht
+
+•
+
+Staatliche Institutionen der
+Schweiz
+
+•
+
+Parteien, Verbände,
+Interessengruppen
+
+•
+
+Verhältnis Staat-Bürger
+
+Machtverhältnisse und
+Interessenvertretung kritisch
+hinterfragen
+
+•
+
+Rolle der Medien als vierte
+Gewalt im Staat
+
+Aktuelle Abstimmungen und
+Debatten analysieren
+
+•
+
+Zielkonflikte zwischen
+Freiheit und Sicherheit
+
+Einfluss der neue Medien
+auf die Politik
+
+Englische und/oder
+französische OriginalQuellentexte oder Reden
+lesen und verarbeiten
+
+•
+
+die sich daraus ergebenen Möglichkeiten für die
+Bürgerin und den Bürger zur Wahrnehmung der
+Interessen erkennen
+
+•
+
+die Schweiz als Teil der Völkergemeinschaft begreifen
+und die wichtigsten internationalen Institutionen,
+welche der politischen, wirtschaftlichen und soziale
+Zusammenarbeit dienen, in ihren Grundzügen
+verstehen
+
+•
+
+Internationale Organisationen
+im Überblick
+
+•
+
+Meilensteine der
+Europäischen Integration
+
+•
+
+die Auswirkungen der Globalisierung erkennen
+
+•
+
+•
+
+die Rolle und Funktion des Nationalstaates im
+Zeitalter der Globalisierung analysieren
+
+Stärken und Schwächen der
+EU
+
+•
+
+Die Schweiz und die EU
+
+•
+
+Chancen und Gefahren der
+Globalisierung
+
+Politisches Modell der
+Schweiz mit politischen
+Modellen anderer Staaten
+vergleichen
+
+Globalisierung früher und
+heute vergleichen
+Globalisierungsprozesse
+aus wirtschaftlicher und
+nationalstaatlicher Sicht
+darstellen
+Lösungsansätze für globale
+Probleme entwerfen
+
+Seite 128
+
+Lehrplan Wirtschaftsmittelschule 2023
+4. Gesellschaftliche
+Bewegungen, nationale
+Ambitionen und
+politische Systeme
+4.1 Wirtschaftliche
+Systeme und ihre
+Auswirkungen
+
+Die Lernenden können
+•
+
+verschiedene Wirtschaftssystem und die jeweilige
+Rolle des Staates vergleichen
+
+•
+
+Die Ursachen und die Folgen der Industriellen
+Revolution darlegen
+
+•
+
+3
+
+•
+
+Industrialisierung und
+Wirtschaftsentwicklung von
+1750 bis heute: Triebkräfte,
+Ablauf, Phasen,
+Auswirkungen
+
+Die Digitalisierung als nächste industrielle Revolution
+diskutieren
+
+Die industrielle Revolution
+mit der Situation in
+Schwellenländern heute
+vergleichen
+Das Wirtschaftsmodell von
+Adam Smith erläutern
+Die Auswirkungen der
+digitalen Revolution auf die
+Arbeits- und Lebenswelt der
+Menschen untersuchen
+
+15
+
+Werbestrategien im Zeitalter
+der Massenproduktion
+analysieren
+Die ökologischen
+Folgeprobleme der
+industriellen Revolution
+untersuchen
+4.2 Imperialistische
+Expansion und Konflikte
+
+3
+
+10
+
+•
+
+Beispiele globaler oder regionaler Konflikte auf
+Ursachen untersuchen, den Ablauf festhalten und ihre
+Auswirkungen beschreiben
+
+•
+
+die Brutalität von Kriegen aus Sicht der Betroffenen
+verstehen
+
+•
+
+das Konzept des Selbstbestimmungsrechtes der
+Völker an aktuellen Fällen verstehen
+
+•
+
+die Wirkung von Propaganda, Feindbildern und
+Massenpsychologie erkennen
+
+•
+
+Motive der imperialen Politik kennen
+
+•
+
+Folgen der imperialen Politik differenziert beschreiben
+können
+
+•
+
+Dekolonisierungsvorgänge beschreiben und beurteilen
+
+•
+
+Zeitalter des Imperialismus:
+Triebkräfte,
+Erscheinungsformen,
+Auswirkungen
+
+Statistische Vergleiche
+zwischen Kolonialmächten
+und eroberten Gebieten
+vornehmen
+
+•
+
+Dekolonisierung
+
+Wirtschaftliche Folgen des
+Imperialismus für die
+einzelnen Länder
+abschätzen
+Gründe für die damalige
+Überlegenheit Europas
+auflisten und gewichten
+Wahrnehmung anderer
+Kulturen anhand von Bildern
+oder Werbung analysieren
+
+Seite 129
+
+Lehrplan Wirtschaftsmittelschule 2023
+4.3 Nationale Forderungen
+und Probleme der
+Identitätsfindung
+3
+
+einige wesentliche Bedingungen für die Entstehung
+und Verbreitung von Nationalismen erkennen
+
+•
+
+den Nationalismus als wichtige Ursache für
+Spannungen und Kriege begreifen
+
+•
+
+Ursachen für die zunehmende Identitätsproblematik
+kennen
+
+15
+
+4.4 Aufkommen von
+totalitären Systemen
+
+4
+
+•
+
+30
+
+•
+
+Vor- und Nachteile des Nationalismus kennen
+
+•
+
+Bedingungen für das Aufkommen totalitärer System
+analysieren
+
+•
+
+Herrschaftsinstrumente und -techniken in totalitären
+Systemen erklären
+
+•
+
+verschiedene totalitäre Ideologien vergleichen und
+ihre Folgen beurteilen
+
+•
+
+•
+
+Nationalismus und
+Nationalstaatenbildung als
+Hintergrund des Ersten
+Weltkriegs
+Erster Weltkrieg: Ursachen,
+Ablauf, Wesenszüge und
+Folgen.
+
+•
+
+Zwischenkriegszeit
+
+•
+
+Wurzeln und Wesen des
+Totalitarismus
+
+•
+
+Nationalsozialismus
+
+•
+
+Zweiter Weltkrieg
+
+•
+
+Holocaust
+
+Möglichkeiten und Grenzen
+des Nationalstaates kennen
+Das Spannungsfeld
+zwischen Nationalstaaten
+und internationalem Handel
+ausloten
+Nationalistische
+Strömungen und Symbole in
+der Politik analysieren
+Totalitäre Systeme in der
+Literatur und im Film
+analysieren
+Sozialpsychologische
+Experimente thematisieren
+Politische Propaganda einst
+und jetzt vergleichen
+Rassismus früher und heute
+vergleichen
+Konformitätsdruck in
+Gesellschaften diskutieren
+
+Seite 130
+
+Lehrplan Wirtschaftsmittelschule 2023
+4.5 Neue soziale
+Bewegungen
+
+5
+
+36
+
+5. Aktuelle
+Herausforderungen
+5.1 Politische,
+wirtschaftliche und soziale
+Aktualität
+
+6
+
+•
+
+Kalter Krieg
+
+•
+
+Vietnamkrieg
+
+•
+
+Jugendbewegungen
+
+•
+
+Die Welt nach dem Kalten
+Krieg
+
+Planwirtschaft und
+Marktwirtschaft vergleichen
+
+•
+
+Kalter Krieg als historischer Hintergrund der
+Jugendbewegungen einordnen können
+
+•
+
+Ursprung, Ausdrucksformen und Folgen von
+Jugendbewegungen aufzeigen
+
+•
+
+Den Einfluss von Mentalitäten, Lebensformen und
+Geschlechterrollen an geeigneten Themen
+untersuchen
+
+•
+
+Die Auswirkungen des Kalten Krieges auf die heutige
+Situation darlegen
+
+Der Kalte Krieg in Musik, im
+Film und im Sport
+
+•
+
+Die unterschiedlichen politischen, wirtschaftlichen und
+kulturellen Phänomene des Kalten Krieges kennen
+
+Situation der Dritten Welt
+nach dem Kalten Krieg
+analysieren
+
+•
+
+Die Konflikte nach dem Zweiten Weltkrieg im Rahmen
+des Kalten Krieges einordnen
+
+•
+
+Die Situation nach dem Ende des Kalten Krieges
+verstehen, einordnen und beurteilen können
+
+Das „Wirtschaftswunder“:
+Ursachen und Folgen
+untersuchen
+Alternative gesellschaftliche
+Modelle diskutieren
+
+Die Lernenden können
+•
+
+sich sachgerecht informieren, sich in der Vielfalt der
+Information zurechtfinden sowie eine fundierte
+Meinung bilden und begründen
+
+•
+
+den historischen und politischen Hintergrund in
+Themen anderer Fächer einbeziehen
+
+•
+
+fundierte gesellschaftliche und individuelle
+Schlussfolgerungen aus aktuellen Problemen und
+Erscheinungen ziehen und begründen
+
+•
+
+sich als verantwortungsbewusstes Mitglied unserer
+Gesellschaft einsetzen, insbesondere auch im
+Bereich des Globalen Lernens und der nachhaltigen
+Entwicklung
+
+15
+
+•
+
+•
+
+Aktuelle Konflikte und
+Herausforderungen (z.B.
+Nahostkonflikt, Nord-SüdKonflikt, Arabischer Frühling,
+Digitale Revolution)
+analysieren
+
+Fallstudien zum arabischen
+Frühling erstellen
+
+Schwellenländer im
+Längsschnitt vergleichen
+
+Die digitale Revolution und
+ihre Folgen für die Bildung
+untersuchen
+
+Die Digitalisierung als
+zweite industrielle
+Revolution thematisieren
+
+Das „Ende der Freiheit“ als
+Folge der digitalen Welt?
+Ein Blick in die Zukunft
+werfen: Szenarien bilden
+
+Seite 131
+
+Lehrplan Wirtschaftsmittelschule 2023
+5.2 Rezeption von
+Geschichte
+
+6
+
+•
+
+den Wandel als konstitutives Element der Geschichte
+verstehen
+
+•
+
+einige Gegenwartsprobleme mit historischen Mitteln
+erforschen und auf diese Weise die geschichtlichen
+Wurzeln der Gegenwart begreifen
+
+•
+
+Methodische Zugänge der Geschichtswissenschaft
+reflektieren
+
+7
+
+•
+
+•
+
+Besonderheiten der
+Verfassungsgeschichte, der
+Kultur-, Wirtschafts-, Sozial- ,
+Geschlechter- und
+Umweltgeschichte
+Wirkungsweisen von
+Vergangenheitsdeutung in
+Politik und Kultur
+
+Darstellung von Geschichte
+im Film untersuchen
+Interviews durchführen mit
+Personen aus der Politik,
+Wirtschaft, Kultur
+Vergleich der Darstellung
+geschichtlicher und
+politischer Inhalte in
+modernen Medien (bspw.
+YouTube, Wikipedia,
+Facebook, Twitter)
+
+Seite 132
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Fach Technik und Umwelt
+1. Allgemeines
+Grundlagen
+
+- Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+- Rahmenlehrplan für die Berufsmaturität 2012
+1. Sem.
+
+Lektionenverteilung
+Schlussprüfung
+
+4
+keine
+
+2. Sem.
+4
+
+3. Sem.
+0
+
+4. Sem.
+
+5. Sem.
+
+0
+
+Einbezug in Abschlusszertifikate
+
+0
+
+6. Sem.
+0
+
+BM
+
+2. Allgemeine Bildungsziele
+Der Unterricht in Technik und Umwelt hat zum Ziel, bedeutsame allgemeinbildende Themen auf der Basis der naturwissenschaftlichen, sozialwissenschaftlichen
+und technischen Grundkenntnisse der Lernenden und im Kontext zur Umwelt zu bearbeiten. Bei der Auswahl der Themen hat der Aktualitätsbezug hohe Priorität.
+Unter dem Leitbegriff Technik werden alle von Menschen gemachten Produkte und die besonderen Fähigkeiten verstanden, die direkt oder indirekt der Erhaltung
+und Entfaltung des menschlichen Lebens dienen.
+Unter dem Leitbegriff Umwelt werden primär die natürlichen Ressourcen der Lebenswelt Erde und sekundär die von den Menschen bestimmte sozio-kulturelle
+Umwelt (Technologie, Ökonomie, Kultur, Politik und Recht) verstanden.
+Die ganzheitliche Sichtweise im Spannungsfeld zwischen Technik und Umwelt fördert das vernetzte und selbstständige Erarbeiten einer persönlichen Meinung
+und verantwortungsvolles Handeln. Dadurch werden Grundlagen für den persönlichen und gesellschaftlichen Beitrag zu einer nachhaltigen Entwicklung gelegt.
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+•
+•
+•
+•
+•
+
+Reflexive Fähigkeiten: selbstorganisiert lernen (das eigene Lernen planen und auswerten); sich in neue Themengebiete einarbeiten; Kritik anbringen und
+annehmen, begründet beurteilen; Informationen und Meinungen kritisch hinterfragen; nichtlinear, vernetzt und systemisch denken
+Sozialkompetenz: im Team ergebnisorientiert arbeiten; Verantwortung wahrnehmen; die eigene Meinung hinterfragen
+Sprachkompetenz: sich schriftlich und mündlich gewandt ausdrücken; Sachtexte verstehen und zusammenfassen; Arbeitsergebnisse präsentieren
+Arbeits- und Lernverhalten: zielgerichtet recherchieren; Quellen korrekt zitieren; Initiative und Selbstvertrauen entwickeln
+Interessen: für Neues offen sein; andere Sichtweisen und Kulturen verstehen
+
+4. Lerngebiete und fachliche Kompetenzen
+Seite 133
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1.
+
+80
+
+1. Die Welt: ein
+vernetztes System
+
+Die Lernenden können
+
+1.1. Das Ökosystem und
+die Umweltbereiche
+(Atmosphäre, Boden,
+Wasser, Biosphäre)
+
+•
+•
+•
+
+1.
+
+40
+
+wichtige chemische Elemente, Verbindungen und
+Reaktionen sowie biologische Prozesse nennen und
+ihre Bedeutung an Beispielen erklären
+die vier Umweltbereiche beschreiben und ihre
+Funktion im Ökosystem erklären
+wichtige Kreisläufe und Stoffflüsse wie Kohlenstoffund Wasserkreislauf oder Energiefluss beschreiben
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+•
+
+•
+•
+•
+•
+•
+•
+•
+•
+
+Grundlagen der Chemie:
+Stoffeinteilung,
+Teilchenmodell, Atomaufbau,
+Überblick über chemische
+Bindung
+Ökologie
+Stoffwechsel, Photosynthese
+Biotische und abiotische
+Umweltfaktoren
+Artensterben, Biodiversität
+Verwitterung, Bodenbildung
+Meteorologie, Klimatologie
+Kreislauf der Gesteine
+Eutrophierung, Dünger
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Arbeit mit Modellen,
+Datenreihen, Feldarbeit
+
+Seite 134
+
+Lehrplan Wirtschaftsmittelschule 2023
+1.2. Vernetzte Systeme
+
+•
+•
+•
+•
+•
+
+1.
+
+40
+
+Elemente und Beziehungen in Systemen an
+Beispielen verstehen und darstellen
+Folgen von Eingriffen in vernetzte Systeme
+abschätzen (Luftschadstoffe, CO2 und Klima,
+Rodung des Regenwalds)
+Probleme und Zusammenhänge mit geeigneten
+Verfahren, wie Messung oder Dokumentenanalyse,
+selbstständig erarbeiten
+die erforderlichen naturwissenschaftlichen und
+technischen Grundkenntnisse nutzen bzw. erarbeiten
+Wechselbeziehungen und Rückkoppelungen in ein
+bis zwei Systemen erkennen
+
+•
+
+•
+
+•
+•
+•
+
+•
+
+Luft: Zusammensetzung,
+Luftschadstoffe: Entstehung,
+Verbreitung und Folgen,
+Verbrennung,
+Reaktionsgleichungen
+Bevölkerungsentwicklung,
+Ressourcen (Ernährung,
+Energieversorgung) und ihre
+Endlichkeit, globale
+Netzwerke des
+Güteraustausches und der
+Information
+Nahrungsnetze
+Natürlicher und anthropogener
+Klimawandel, Ursachen und
+Folgen, Klimapolitik
+Populationsdynamik,
+natürliche,
+Ressourcennutzung,
+Biodiversität
+Qualitative und quantitative
+Analyseverfahren an
+Beispielen üben: Arbeit mit
+Modellen und Simulationen,
+Messung,, Interviews,
+Fragebogen, Kartierung,
+systematische Beobachtung,
+Szenariobildung
+
+Statt Luft könnte auch
+Wasser als Medium gewählt
+werden
+Besuch einer
+Kehrichtsverbrennungsanlage (oder
+Gewässerrevitalisierung)
+Regionale Fallstudien
+
+Seite 135
+
+Lehrplan Wirtschaftsmittelschule 2023
+2.
+
+55
+
+2. Der Mensch in seiner
+Beziehung zur Umwelt
+2.1. Leben in einem
+vernetzten System
+
+2.
+
+15
+
+Die Lernenden können
+•
+•
+•
+•
+
+2.2. Material- und
+Stoffflüsse
+
+•
+•
+•
+
+2.
+
+•
+
+15
+
+2.3. Energie und
+Energieflüsse
+
+2.
+
+15
+
+•
+•
+•
+•
+•
+•
+
+den Aufbau einer Zelle und die Funktion der
+wichtigsten Organellen verstehen
+die Bedeutung der Zellteilung und die Entstehung
+von Tumoren nachvollziehen
+die Eigenschaften des Lebens (Erbgut, Stoffwechsel,
+usw.) erklären
+mikroskopieren (Analysemethoden)
+
+•
+
+erneuerbare und nichterneuerbare Ressourcen
+unterscheiden und Beispiele erläutern
+den Unterschied zwischen Recycling und
+Downcycling erklären
+den Weg vom Rohstoff bis zur Entsorgung
+(Produktlebezyklus) an Beispielen, insbesondere des
+Welthandels, erfassen und hinsichtlich seiner
+ökologischen und sozialen Folgen analysieren.
+die ökologischen und sozialen Auswirkungen der
+Rohstoffgewinnung und -nutzung (Anbau und
+Gewinnung, Transport, Verarbeitung, Entsorgung) an
+Beispielen beurteilen
+
+•
+
+chemische, thermische, kinetische und elektrische
+Energieformen nennen
+unterschiedliche Formen der Energiegewinnung
+beschreiben
+den Energieerhaltungssatz erklären
+Grundbegriffe und Einheiten verstehen und richtig
+anwenden
+die historische Entwicklung des Energieverbrauchs
+und der Energieabhängigkeit sowie deren
+Auswirkungen auf die Umwelt beschreiben
+Vor- und Nachteile der unterschiedlichen
+Energieformen abwägen
+
+•
+
+•
+•
+•
+•
+•
+
+•
+•
+
+•
+•
+
+Prinzipieller Aufbau einer
+Zelle
+Kernaufbau und Zellteilung
+Mitose
+Krebs
+Eigenschaften des Lebens
+Mikroskopier-Kenntnisse
+
+Das Ziel Mikroskopieren
+kann auch im SOG Flexibel
+erfolgen
+
+Fossile Energieträger,
+Solarenergie / Bioenergie,
+Windenergie, Wassernutzung,
+Geothermie usw. hinsichtlich
+Abbau, Handel, Emissionen,
+Welthandel,
+Gerechtigkeitsaspekte,
+Geopolitik usw. diskutieren
+Erdöl: vom Rohstoff über
+Kunststoff bis zur Entsorgung
+Vergleich natürlicher und
+anthropogener Stoffkreisläufe
+hinsichtlich Quellen und
+Senken. Stoffkreisläufe und
+Gerechtigkeit am Beispiel von
+Agrarrohstoffen,
+mineralischen Stoffen und
+organischen Stoffen
+
+Exkursionen (Kraftwerke,
+Deponien, Recyclinghöfe,
+Kehrichtverbrennungsanlage
+n), Analyse von Geodaten im
+AGIS
+
+Technische Prozesse der
+Energiegewinnung bei
+erneuerbaren und
+nichterneuerbaren
+Ressourcen
+Technikfolgenabschätzung für
+verschiedene Prozesse
+beispielshaft durchspielen
+Energie und Stoffnutzung aus
+historischer Perspektive: von
+der Industriellen Revolution
+bis zur postfossilen
+Gesellschaft
+
+Energieformen und
+Energieträger können
+exemplarisch vertieft werden
+Berücksichtigung von
+Gerechtigkeitsaspekten
+(„Zukunftstauglichkeit“)
+
+Seite 136
+
+Lehrplan Wirtschaftsmittelschule 2023
+2.4. Umwelteinwirkungen
+
+•
+•
+•
+
+wichtige globale und lokale Umwelteinwirkungen
+nennen
+die naturwissenschaftlichen Grundlagen von
+Umwelteinwirkungen und deren Folgen erklären
+Umweltdaten auswerten, interpretieren und Schlüsse
+ziehen
+
+•
+•
+•
+•
+
+2.
+
+10
+•
+•
+
+•
+
+2.
+
+25
+
+3. Lösungsansätze zu
+einer nachhaltigen
+Entwicklung
+3.1. Konzepte der
+nachhaltigen
+Entwicklung
+
+10
+
+Ausgewählte historische
+und/oder aktuelle
+Fallbeispiele
+
+Grundlagen des
+Nachhaltigkeitsverständnisses
+des Bundes, sowie
+Unterschiede zur
+forstwirtschaftlichen
+Nachhaltigkeit
+Vergleichende Diskussion der
+historischen Entwicklung von
+Nachhaltigkeitskonzeptionen:
+Grenzen des Wachstums,
+Umweltkonferenz in Rio de
+Janeiro, Agenda 21 und local
+Agenda 21, usw.
+Überblick über das
+Nachhaltigkeitsmonitoring und
+die Nachhaltigkeitsstatistiken
+des Bundes
+
+Ausgewählte historische
+und/oder aktuelle
+Fallbeispiele
+
+Die Lernenden können
+•
+•
+•
+
+2.
+
+Wirkung von Schadstoffen auf
+Lebewesen und Ökosysteme
+Massnahmen zur
+Schadensvermeidung
+Einfluss von Agrar- und
+Forstwirtschaft auf die
+globalen Ökosysteme
+Kolonialismus,
+Neokolonialismus und
+Umwandlung der Ökosysteme
+auf globaler Ebene
+Abholzung der Tropenwälder
+Stoffeinträge (Emission,
+Transmission, Immission),in
+Boden, Wasser und Luft
+(Deponien, Altlasten)
+Umweltmonitoring und Arbeit
+mit Umweltstatistiken
+
+•
+
+Verschiedene Konzepte der nachhaltigen
+Entwicklung erklären
+ökologische, soziale und ökonomische Kriterien einer
+nachhaltigen Entwicklung nennen
+anhand von Nachhaltigkeitskriterien Fallbeispiele
+beurteilen (Biosphärenreservate, lokale Agendas 21,
+Agrotreibstoffe, Tourismusprojekte, Holzwirtschaft,
+Car-Sharing, Entwicklungsprojekte, Verkehrspolitik
+usw.)
+Umwelteinwirkungen mit geeigneten Methoden wie
+ökologischer Fussabdruck, Ökobilanz (LCA) oder
+Ökosozialprodukt beurteilen
+
+•
+
+•
+
+•
+
+Seite 137
+
+Lehrplan Wirtschaftsmittelschule 2023
+3.2. Lösungsansätze
+
+•
+
+•
+•
+•
+
+2.
+
+15
+•
+•
+
+nationale und globale Instrumente des
+Umweltschutzes wie Klima- und
+Artenschutzabkommen, Umweltrecht und
+Kostenwahrheit darlegen
+die Begriffe Effizienz und Suffizienz unterscheiden
+und erklären
+das Cradle-to-Cradle-Prinzip an Beispielen erklären
+technische Produkte und Verfahren einer
+nachhaltigen Entwicklung (alternative Energien,
+Cleantech) verstehen und beurteilen; wirtschaftliche
+und politische Massnahmen wie Subventionen,
+Ökolabels, Handelsbegrenzungen, Verkehrspolitik
+oder Energiepolitik auf ihren Beitrag zu einer
+nachhaltigen Entwicklung beurteilen
+Nano-, Gen-, Kommunikations- und weitere aktuelle
+Technologien erklären und bezüglich ihres Beitrags
+zu einer nachhaltigen Entwicklung beurteilen
+persönliche Möglichkeiten einer nachhaltigen
+Entwicklung und zukunftsfähigen Lebensführung
+entwerfen
+
+•
+
+•
+
+•
+
+•
+
+Ausgewählte Abkommen oder
+Verträge in Bezug zu den
+behandelten Aspekten (z.B.
+Medien, Stoffkreisläufe)
+Grundkonzepte
+umweltpolitischer
+Lösungsansätze anhand
+konkreter Fälle untersuchen
+und beurteilen: Effizienz,
+Suffizienz, Substitution,
+Kreisläufe schliessen usw.
+Diesbezüglich die eigene
+Betroffenheit und die eigenen
+Handlungsmöglichkeiten
+reflektieren
+Grundlagen der
+Gentechnologie verstehen:
+Anwendungen, Chancen,
+Gefahren und Risiken
+analysieren und beurteilen
+Grundlagen der
+Nanotechnologie verstehen:
+Anwendungen, Chancen,
+Gefahren und Risiken
+analysieren und beurteilen
+
+Seite 138
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Fach Technologie und Kommunikation
+1. Allgemeines
+Grundlagen
+
+Bisheriger Lehrplan Fach IKA für die WMS
+Bildungsplan Kauffrau / Kaufmann EFZ für die schulisch organisierte Grundbildung vom 16. August 2021
+(BiPla Kauffrau / Kaufmann SOG)
+Ausführungsbestimmungen SKKAB
+1. Sem
+2. Sem
+3. Sem
+4. Sem
+5. Sem
+4
+4
+3
+3
+3
+Schriftliche Prüfung, 75 Minuten – Einbezug in Abschlusszertifikat EFZ
+
+Lektionen6. Sem
+verteilung
+3
+Schlussprüfung
+8. Semester EFZ
+Dieser Lernplan basiert auf den Anforderungen spezifiziert je in: Nationaler Lehrplan Berufsfachschule Kauf-frau/Kaufmann EFZ, Fokus SOG EFZ mit
+Berufsmaturität, 1. Schuljahr, 2. Schuljahr und 3. Schuljahr sowie in: Nationaler Lehrplan Berufsfachschule, Kauffrau/Kaufmann EFZ, 1. Lehrjahr, 2. Lehrjahr und
+3. Lehrjahr.
+Zusätzlich zu den weiter unten ausgewiesenen Lektionen pro Handlungskompetenz, die während des Unterrichts besucht werden, wenden die Schülerinnen und
+Schüler die erworbenen Kompetenzen in Praktika und Auslandaufenthalten an.
+
+2. Allgemeine Bildungsziele
+
+Kauffrauen und Kaufmänner mit EFZ arbeiten in vielfältiger Weise in betriebswirtschaftlichen Prozessen mit. Sie beraten Kundinnen und Kunden, verhandeln mit
+Lieferanteninnen und Lieferanten, koordinieren interne Schnittstellen und verrichten branchenspezifische Sachaufgaben.
+Kauffrauen und Kaufmänner arbeiten in Unternehmen unterschiedlicher Branchen und Grössen. Der Kontakt mit internen und externen Kundinnen und Kunden
+sowie Lieferantinnen und Lieferanten prägen das Arbeitsgebiet ebenso wie die Interaktion mit weiteren Anspruchsgruppen sowie Tätigkeiten in standardisierten
+und weniger standardisierten Prozessen und Abläufen.
+
+3. Wichtigste Handlungskompetenzen
+
+Kauffrauen und Kaufmänner sind insbesondere dienstleistungsorientierte Mitarbeitende in betriebswirtschaftlichen Prozessen. Sie handeln in agilen Arbeits- und
+Organisationsformen, interagieren in einem vernetzten Arbeitsumfeld und setzen Technologien der digitalen Arbeitswelt ein. Ihr Berufsfeld reicht von der
+Gestaltung von Kunden- oder Lieferantenbeziehungen über die Koordination unternehmerischer Arbeitsprozesse bis zur branchenspezifischen Sachbearbeitung.
+Auf der Grundlage gemeinsamer Handlungskompetenzen üben sie ihre Tätigkeit nach Branche, Unternehmensstrategie und persönlicher Eignung mit
+unterschiedlichen Schwerpunkten aus. Ihre Haltung ist durch Kundenorientierung, eigenständiges und reflektiertes Handeln sowie die Bereitschaft zum
+lebenslangen Lernen gekennzeichnet.
+Damit Kauffrauen und Kaufmänner ihre Arbeiten fachgerecht und selbstständig ausführen können, verfügen sie über Freude am Kontakt mit Menschen, ein gutes
+Verständnis von unternehmens- und wirtschaftsbezogenen Zusammenhängen und Prozessen, ein breites Verständnis moderner Kommunikations- und
+Informationstechnologien und -kanäle, Analyse- und Reflexionsfähigkeiten, gute Kommunikationsfähigkeiten einschliesslich Gesprächs- und
+Verhandlungstechniken, ein hohes Bewusstsein im Umgang mit unterschiedlichen Haltungen und Ansprüchen sowie für situationsgerechte Umgangsformen, gute
+Sprachkenntnisse in der Standardsprache des Schulortes sowie in mindestens einer Fremdsprache sowie ein hohes Mass an Flexibilität und Offenheit im
+Umgang mit Veränderungen. Kauffrauen und Kaufmänner fügen sich proaktiv und konstruktiv in Teams ein und setzen betriebliche Vorgaben sowie die Vorgaben
+im Bereich Arbeits- und Gesundheitsschutz verantwortungsbewusst um.
+Seite 139
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+4. Lehrmethodisches Vorgehen
+
+Das Aneignen von Handlungskompetenzen setzt ein verändertes methodisches Vorgehen im Unterricht voraus. Weg von der Fachorientierung (Bezug zu den
+Fachwissenschaften  zielt auf Inhalte und Strukturen der Fächer ab) hin zur interdisziplinären Situationsdidaktik welche vom Projektgedanke ausgeht: Der
+Zusammenhang von Denken und Handeln steht im Fokus und zielt auf die Bearbeitung realer gesellschaftlicher Herausforderungen ab, womit erst erfahrungsund handlungsorientiertes Lernen ermöglicht wird.
+Im Vordergrund steht das Selbstorganisierte Lernen und die Selbstorganisation der Lernenden, mit dem Ziel:
+− Stärkung der Selbstständigkeit
+− Schaffung einer sozialen Lernstruktur
+− Vermittlung und Erwerb von situativem Fachwissen
+− Erhöhung der (Selbst-) Verantwortung
+− Erwerb und Beurteilung von Projektkompetenz
+− Erwerb von Handlungskompetenz
+Die Lehrperson tritt vermehrt als Lerncoach und als gefragte Expertin, gefragter Experte auf. Lerncoaching zielt auf den Lernprozess der Lernenden ab.
+Entsprechend ist Lerncoaching sowohl für den lern-/leistungsstarken als auch für den lern-/leistungsschwachen Lernenden geeignet. Der Lerncoach fördert die
+Selbstständigkeit, das Selbstbewusstsein und die Eigenverantwortung der Lernenden und nimmt folgende zentralen Aufgaben wahr:
+Die Lehrperson
+– regt den Lernenden zur eigenen Lösungsfindung an.
+– stellt Fragen, aber gibt keine Antworten.
+– gibt Impulse, keine Ratschläge.
+– animiert zum Berichten.
+– schafft eine vertrauensvolle Atmosphäre.
+– regt Reflexionsprozesse an, in dem sie zum Beispiel
+o konstruktive Rückmeldungen gibt.
+o regelmässig Selbsteinschätzung und Standortbestimmung zum Lernprozess ermöglicht.
+o nächste Ziele und entsprechende Schritte vereinbart.
+Um in der veränderten und zukünftigen Arbeitswelt sowie der auf Kommunikation basierenden Gesellschaft und dem sozialen Umfeld erfolgreich bestehen zu
+können, sind die 4K-Kompetenzen gefragt:
+– Kreativität: Neu denken, lernen und arbeiten können
+– Kritisches Denken: Selbst denken, lernen und arbeiten können
+– Kollaboration: Mit anderen zusammen denken, lernen und arbeiten können
+– Kommunikation: Das eigene Denken, Lernen und Arbeiten mit anderen teilen können
+Für die erfolgreiche Umsetzung und Unterstützung des selbstorganisierten Lernens ist kompetenzorientiertes Unterrichtsmaterial Voraussetzung. Es fördert die
+Eigenaktivität der Lernenden und ermöglicht selbstorganisiertes Lernen, knüpft an die Lebens- und Arbeitswelt der Lernenden an und bietet
+Handlungsanweisungen, Musterbeispiele und Hilfsmittel für die Praxis.
+
+5. Schulspezifika Zertifikate
+
+Beide WMS-Schulstandorte bieten die Möglichkeit, in der Wirtschaft gefragte und anerkannte Zertifikate zu erwerben (AKSA: ECDL, KSBA: SIZ). Beide
+Lehrgänge sind modular aufgebaut und bei den Kosten in der gleichen Grössenordnung. Beide Zertifikate haben sich in den Schulen bewährt und sind fester
+Bestandteil in deren Leistungsbeurteilung. ECDL besteht aus mehreren, fein gegliederten Modulen mit verschiedenen Levels. Bei SIZ sind es vier umfangreiche
+Seite 140
+
+Lehrplan Wirtschaftsmittelschule 2023
+(Komplett-) Module. Es ist nicht möglich, die Zertifikats-Module im Lehrplan aufzuführen, da die Häufigkeit sowie der Zeitpunkt der Modulprüfungen zu
+unterschiedlich sind. Diese müssen schulintern individuell auf den Lehrplan abgestimmt werden.
+
+Seite 141
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+6. Handlungskompetenzbereiche
+1. Schuljahr
+
+Sem.
+
+Richtwerte
+Lektionen
+
+HKB-Nr.
+
+HKB-Ziel
+
+1./2.
+
+e1
+
+Lernfeld 1: Applikationen anwenden und
+Anwendungsprogramme erläutern
+
+1./2.
+
+e1.bs1a
+
+Sie wenden gängige Applikationen im
+kaufmännischen Bereich an. (K3)
+Sie gestalten mit einem Textverarbeitungsprogramm
+sauber formatierte und strukturierte Geschäftsdokumente
+(wie z.B. ein Angebot oder mehrseitige Dokumente).
+
+Unterrichtsinhalte / Konkretisierung
+
+Methodische Hinweise
+Verbindungen zu anderen
+Fächern
+
+Grundlage Textverarbeitung:
+Zeichenformatierung, Absatzformatierung,
+Seitenformatierung, Tabellen, Tabulatoren und
+Spalten.
+Formatvorlagen: Mehrseitige Dokumente
+gestalten, Suchen und ersetzen, Ansichten,
+Seitenlayout, Zeichenformate, Absatzformate,
+Rahmen und Schattierungen. Aufzählungen:
+Aufzählungszeichen: Nummerierung,
+Tabulatoren, Formeln, Tabellen, Formulare,
+Spalten, Textobjekte einfügen, Hyperlinks:
+Seitenlayout II: Abschnitte, Formatvorlagen,
+Inhaltsverzeichnis, Indexverzeichnis, Fussnoten:
+Beschriftungen, Zitate und Literaturverzeichnis,
+Kopf- und Fusszeilen. Serienbrief 1, Serienbrief 2,
+Seriendruck: Briefdarstellung
+Verständlich Formulieren (Duden Stilistik)
+
+DEU, WIR (YES)
+
+1./2.
+
+32
+
+e1.bs1a
+
+1./2.
+
+2
+
+c4.bs1d
+
+Sie kommunizieren adressatengerecht auf
+unterschiedlichen Kanälen (digital und analog). (K3)
+
+1./2.
+
+2
+
+c5.bs3a
+
+Sie nennen verschiedene Anwendungen zur Abrechnung
+und Zahlungsverfolgung.
+
+Zahlungserinnerung und Mahnung
+
+FRW
+
+Sie führen in einem Tabellenkalkulationsprogramm
+effizient Berechnungen mit Formeln und Funktionen aus
+und formatieren das Resultat ansprechend.
+
+Excel Grundlagen, Navigieren und Daten
+eingeben im Excel, Zellen Formatieren Formate
+übertragen: Anzeigeprobleme und Fehler,
+Formeln einfügen, rechnen mit Excel, Bezüge,
+Rechnen im Büroalltag, Überprüfen, Seitenlayout,
+Ansichten, Einfache Funktionen, Rechnen mit
+Datum und Zeit.
+Excel
+
+MAT
+
+1./2.
+
+40
+
+e1.bs1a
+
+1./2.
+
+2
+
+c5.bs1e
+
+Sie nutzen gängige digitale Hilfsmittel und
+Anwendungsprogramme zur Verarbeitung von
+Zahlen und Daten. (K3)
+
+Seite 142
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+HKB-Nr.
+
+1./2.
+
+2
+
+c5.bs3a
+
+1./2.
+
+36
+
+2
+
+e1.bs1b
+
+1./2.
+
+2
+
+e1.bs1b
+
+1./2.
+
+2
+
+e1.bs3a
+
+1./2.
+
+e2
+
+2
+
+e2.bs1a
+
+2
+
+FRW
+
+Grundlagen Präsentationen
+
+Regeln der Gestaltung einer Präsentation mit
+PowerPoint, Gestaltung von Präsentationsfolien,
+Folientypen, Schrift, Text, Grafiken, Bilder, Fotos,
+Zahlen und Diagramme, Animation, Ablauf einer
+Präsentation
+Office Grundlagen: Speichern, Teilen und
+Drucken, Markieren, Kopieren, Verschieben,
+Suchen, Datenschutz und Urheberrecht, sicher
+Arbeiten.
+Office Grundlagen: Arbeiten in der Cloud
+
+WIR
+
+Sie erläutern die wesentlichen Aspekte und
+Herausforderungen beim Arbeiten in der Cloud. (K2)
+Sie erläutern zielgruppengerecht die Vor- und Nachteile,
+die Datenschutzaspekte sowie die Arten von CloudSystemen.
+Sie erklären die wichtigsten Schritte bei der
+Aktualisierung von Anwendungsprogrammen und
+Betriebssystemen. (K2)
+Lernfeld 2: Recherchieren mithilfe digitaler
+Technologien
+Sie nutzen verschiedene Methoden und Hilfsmittel
+für die Recherche von Informationen aus dem
+wirtschaftlichen und kaufmännischen Bereich. (K3)
+
+e2.bs1a
+
+1./2.
+
+2
+
+e2.bs2a
+
+1./2.
+
+3
+
+e2.bs2a
+
+Methodische Hinweise
+Verbindungen zu anderen
+Fächern
+
+Word und Excel
+
+Sie erläutern das Vorgehen bei der Recherche von
+verschiedenen Informationen.
+
+1./2.
+
+Unterrichtsinhalte / Konkretisierung
+
+Sie erstellen Rechnungsdokumente und
+Zahlungsaufträge. (K3)
+
+e1.bs1a
+
+1./2.
+
+1./2.
+
+HKB-Ziel
+
+Sie wenden sicherheitsrelevante Massnahmen bei
+Recherchen im Internet an. (K3)
+Sie beschreiben die aktuellen Gefahren im Internet.
+
+Office Grundlagen
+Fehlermeldungen und Problemen
+Betriebssysteme und Programme aktualisieren
+
+Suche im Internet
+Suchstrategien
+Suchbegriffe eingeben
+Suchen mit Suchmaschinen
+Suchen in Foren
+Webseiten auswerten und Dateien runterladen
+Grundlagenwissen
+Sie erläutern Vor- und Nachteile vorhandener
+Informationskanäle und Recherchemethoden.
+Sie beschreiben die aktuellen Gefahren und
+Möglichkeiten des Internets.
+Fertigkeiten
+Sie nutzen verschiedene Methoden und Hilfsmittel
+für die Recherche von
+Informationen aus dem wirtschaftlichen und
+kaufmännischen Bereich.
+Sicherheit bei Recherchen im Internet
+Verschlüsselte Übertragung mittels TLS/SSL
+Sicherheit bei Recherchen
+Verifizierungskriterien
+Sie kennen die Bedrohungen durch Abofalle,
+betrügerische Gewinnspiele und Supportanrufe,
+
+DEU, ETEU, WIR
+
+Seite 143
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+HKB-Nr.
+
+HKB-Ziel
+
+Unterrichtsinhalte / Konkretisierung
+
+Methodische Hinweise
+Verbindungen zu anderen
+Fächern
+
+E-Banking Schadsoftware, Fake Sextortion,
+Investmentbetrug, Paketabofalle, Phishing und
+Vorschussbetrug.
+
+1./2.
+
+1./2.
+
+1./2.
+
+3
+
+3
+
+3
+
+140
+
+e2.bs2a
+
+e2.bs3b
+
+e2.bs3c
+
+Sie schützen sich bei Recherchen mit verschiedenen
+Massnahmen (Browserkonfiguration, Cookie- und
+Sicherheitseinstellungen usw.).
+
+Browserkonfiguration
+Passwörter
+Chronik, Cache und Downloads
+Cookies
+Sicherheitseinstellungen
+Sie erkennen und definieren an einfachen
+Ziel, Zweck, Zeit von Recherche Aufträgen
+Rechercheaufträgen die wichtigen Daten und
+Suchfunktionen, Differenzierung und
+Informationen. (K3)
+Strukturierung von Suchaufträgen, z. B. Mindmap,
+Matrix, Dezimalstruktur
+Sie plausibilisieren Rechercheergebnisse. (K4)
+Sie prüfen die Qualität von Informationsquellen
+anhand von relevanten Kriterien.
+Falschinformationen erkennen
+Seriosität von Informationen prüfen
+Fake-Check
+Fake-Suche in Sozialen Medien
+Total Anzahl Lektionen 1. Schuljahr
+
+DEU, WIR, ETEU
+
+DEU, WIR, ETEU
+
+Seite 144
+
+Lehrplan Wirtschaftsmittelschule 2023
+2. Schuljahr
+
+Sem.
+
+Richtwerte
+Lektionen
+
+HKB-Nr.
+
+3./4.
+
+e1
+
+3./4.
+
+e1.bs3b
+
+3./4.
+
+1
+
+e1.bs3b
+
+3./4.
+
+1
+
+e1.bs3b
+
+3./4.
+
+16
+
+e1.bs3b
+
+3./4.
+
+2
+
+e1.bs3b
+
+3./4.
+
+3./4.
+
+3./4.
+
+e1.bs5a
+
+3
+
+2
+
+HKB-Ziel
+
+Lernfeld 1: Applikationen anwenden und
+Anwendungsprogramme erläutern
+Sie aktualisieren Anwendungsprogramme sowie
+Daten und Inhalte in Datenbanken und
+Inhaltsverwaltungssystemen (Content Management
+Systemen). (K3)
+Sie erklären den Nutzen von CMS sowie dessen
+unterschiedliche Anwendungen.
+Sie richten an ihrem eigenen Gerät
+Sicherheitsmassnahmen ein.
+Sie bearbeiten Inhalte in einem CMS.
+
+Sie organisieren und führen die Rechtevergabe durch.
+Sie lösen regelmässig auftretende Probleme und
+Aufgaben bei der Nutzung gängiger digitaler
+Programme, Software und Geräte im
+kaufmännischen Bereich. (K3)
+Sie erklären verständlich die Funktionsweise und die
+Sicherheitsprobleme des Internets.
+
+e1.bs5a
+
+e1.bs5a
+
+Sie erläutern die wichtigsten Grundlagen zu ComputerHardware, Datenspeicherung und Software.
+
+Unterrichtsinhalte / Konkretisierung
+
+Methodische Hinweise
+Verbindungen zu anderen
+Fächern
+
+Was ist ein CMS? Komponenten eines CMS
+aufzeigen
+Begriffe Sicherheitssoftware und Firewall,
+Grundsätze für sichere Passworte
+Eigene CMS-Umgebung (z.B. XAMPP, lokal)
+aufbauen.
+Eigene Inhalte verwalten: Webseite erstellen,
+Inhalte hinzufügen, Webhosting und Domain
+Benutzer und Rollen zuweisen
+
+WIR (YES)
+
+Aufbau und Funktionsweise des Internets
+Beurteilung von Internetdiensten wie WWW, EMail, VoIP, Chat, Diskussionsforen
+Arten von Browser (Chrome, Google, Firefox,
+Safari) Add-ons, Register/Fenster/Tabs
+Lesezeichen, Favoriten erstellen und verwalten
+(z. B. bei mehreren Geräten) Webseiten drucken
+und speichern
+In-Private-Browser, Cookies, Temporäre Dateien
+Vorsichtsmassnahmen beim Surfen
+Malware (z. B. Viren), SPAM Unterscheidung
+Virenprogramm und Firewall Überprüfung
+Dateien/E-Mails auf Viren
+EVA-Prinzip, wichtige Ein-, Ausgabegeräte
+Einteilung Computerarten und deren
+Einsatzgebiete
+analoge und digitale Daten
+
+Seite 145
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+HKB-Nr.
+
+HKB-Ziel
+
+Sie führen mit einem Betriebssystem die wichtigsten
+Aufgaben effizient und sicher durch (Dateiablage und suche, Taskmanager usw.).
+
+3./4.
+
+4
+
+e1.bs5a
+
+Sie definieren eine für Projekte zweckmässige
+digitale Arbeitsumgebung und
+Dokumentationsstruktur. (K3)
+3./4.
+
+3
+
+b4.bs2a
+
+Unterrichtsinhalte / Konkretisierung
+
+Verarbeitungsgeräte/Zentraleinheit (Prozessor,
+interne Speicher)
+Messgrössen für Geräte (Speicher, Prozessor,
+Bildschirm, Drucker, Internetverbindungen)
+externe Speichermedien (Festplatten,
+CD/DVD/BD, USB-Stick, Memory Cards)
+Unterscheidung bzw. Aufgaben von
+Systemsoftware (Betriebssysteme) und
+Anwendersoftware (Standardsoftware, Branchensoftware, Individualsoftware), aktuelle Beispiele
+nennen
+Desktopeinstellungen vornehmen:
+Bildschirmdarstellung/-auflösung,
+Tastatursprache, Screenshots Druckmanager
+(Standarddrucker, neue Drucker installieren);
+Desktop einrichten, Taskleiste, Schnellstartleiste,
+Startmenü, Verknüpfungssymbole auf Desktop;
+Daten verschieben, kopieren, Verknüpfungen
+erstellen, Dateieigenschaften; Organisation der
+Speicherungsmittel verschiedener
+Speichermöglichkeiten (Festplatte, Netzwerk,
+CD/DVD, USB-Stick, Synchronisation der Daten,
+Backup), Dateien extrahieren und komprimieren,
+Dateien verschlüsseln, Umgang mit grossen
+Dateien; Daten nach verschiedenen Kriterien
+suchen (Name, Grösse, Datum, Dateityp) und aus
+Papierkorb wiederherstellen Suchlisten erstellen;
+Ordner erstellen, löschen, verschieben, kopieren
+und umbenennen Dateien löschen, verschieben,
+kopieren und umbenennen Grundsätze zur
+Bildung von Datei- und Ordnernamen
+Gründe für die Aufbewahrung von Akten; Führung
+und Aufbewahrung von Geschäftsdokumenten;
+Wertstufenmethode; Analoge Ordnungssysteme;
+Digitale Ordnungssysteme in Baumstrukturen von
+Ordnern, Vorlagen und Dateien organisieren;
+Standorte der Schriftgutverwaltung und
+Archivierung digitaler Daten; Datenschutz;
+Beispiel von Handlungsschritte zur Erstellung von
+einer digitalen Arbeitsumgebung sowie
+Dokumentationsstruktur.
+
+Methodische Hinweise
+Verbindungen zu anderen
+Fächern
+
+WIR (YES)
+
+Seite 146
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+3./4.
+
+Richtwerte
+Lektionen
+
+3
+
+3./4.
+3./4.
+
+HKB-Nr.
+
+b4.bs4a
+c2.bs4a
+
+2
+
+c2.bs4a
+
+3./4.
+
+3
+
+c1.bs1b
+
+3./4.
+
+2
+
+c3.bs1d
+
+3./4.
+
+1
+
+e1.bs5a
+
+3./4.
+
+e1.bs7a
+
+3./4.
+
+e3
+
+HKB-Ziel
+
+Sie definieren für einfache Projekte Instrumente für
+die Überwachung des Projektverlaufs. (K3)
+Sie erstellen Text-, Tabellen- und
+Präsentationsdokumente zielgruppengerecht. (K3)
+Sie beschreiben die Vorgehensweise (verschiedene
+Funktionen, Aufbau eines
+Dokuments) zur Erstellung von Text-, Tabellen- und
+Präsentationsdokumenten.
+Sie wenden gängige Arbeitstechniken und digitale
+Hilfsmittel zur Planung, Priorisierung und
+Bearbeitung von Aufgaben und Terminen an. (K3)
+
+Sie erstellen mit gängigen Anwendungsprogrammen
+Prozessbeschreibungen in grafischer und in
+Textform. (K3)
+Sie lösen häufig auftretende einfache Probleme mit
+Druckern, dem Netzwerk oder beim Anschluss von
+externen Geräten.
+Sie leiten Massnahmen ab, um den Energieverbrauch
+am Arbeitsplatz zu reduzieren. (K3)
+Lernfeld 3: Inhalte multimedial aufbereiten I
+
+3./4.
+
+9
+
+e4.bs1a
+
+Sie setzen die wichtigsten Aspekte bei der visuellen
+und auditiven Gestaltung (Bild, Ton, Film) von
+Informationen zielgruppenorientiert um. (K3)
+
+3./4.
+
+1
+
+e4.bs1a
+
+Sie beurteilen an konkreten Beispielen die Wirksamkeit
+von Farben und Farbtönen.
+
+3./4.
+
+9
+
+e4.bs1a
+
+Sie erstellen mit einer geeigneten Software eine
+übersichtliche Präsentation.
+
+Unterrichtsinhalte / Konkretisierung
+
+Methodische Hinweise
+Verbindungen zu anderen
+Fächern
+
+Projektorganisation
+Projektvorbereitung
+Projektdurchführung und -überwachung
+Projektauswertung
+
+WIR (YES)
+
+Pareto-Prinzip
+Alpenmethode
+Eisenhower-Prinzip
+Zeitdimensionen für Ziele
+Hilfsmittel für die Terminüberwachung
+Checklisten
+Termine verwalten und Terminplanung in App
+durchführen
+Prozesspläne in gängigen Apps erstellen und
+beschreiben
+Elemente und den Aufbau von Ablaufdiagrammen
+Netzwerke (z. B. LAN, WAN, WLAN), Begriff und
+Einsatzbereiche Server, Arbeitsstation
+
+PE in Praktikum
+
+PE in Praktikum
+
+Ökologie und Ökonomie am Arbeitsplatz
+
+Die Audio-Aufnahme, Aufnahmegeräte, Mono,
+Stereo, Mehrkanal, Audioeinstellungen, Die
+Codecs, Die Video-Aufnahme, Aufnahmegeräte,
+Objektive, Brennweiten, Blenden, die
+Videoformate, Übertragung
+Farbsymbolik
+
+GSC, Sprachen, WIR
+
+Vertiefung von: Regeln der Gestaltung einer
+Präsentation mit PowerPoint, Gestaltung von
+Präsentationsfolien, Folientypen, Schrift, Text,
+Grafiken, Bilder, Fotos, Zahlen und Diagramme,
+
+DEU, WIR, GSC usw.
+
+PSY
+
+Seite 147
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+HKB-Nr.
+
+3./4.
+
+6
+
+e4.bs1a
+
+3./4.
+
+3
+
+e4.bs1a
+
+3./4.
+
+9
+
+e4.bs1a
+
+3./4.
+
+5
+
+e4.bs1b
+
+3./4.
+
+2
+
+e4.bs1c
+
+3./4.
+
+5
+
+e4.bs1c
+
+3./4.
+
+2
+
+e4.bs1d
+
+3./4.
+
+2
+
+e4.bs1d
+
+96
+
+HKB-Ziel
+
+Sie bearbeiten und optimieren Bilder selbständig.
+Sie erstellen und optimieren Tonaufzeichnungen
+zielgruppengerecht.
+Sie erstellen und bearbeiten selbständig Filmaufnahmen
+und schneiden diese zu einem kurzen Film.
+
+Unterrichtsinhalte / Konkretisierung
+
+Methodische Hinweise
+Verbindungen zu anderen
+Fächern
+
+Animation, Ablauf einer Präsentation,
+benutzerdefinierte Präsentationen
+Bildbearbeitung mit App, Bild zuschneiden,
+Bildgrösse, Bild drehen und spiegeln, Helligkeit
+und Kontrast, rote Augen, Text in Bilder einfügen
+Audiobearbeitung (z. B. Audacity)
+Videobearbeitung (z. B. Animotica)
+Visuelle und auditive Gestaltung, Aspekte bei
+Schriften, die Wirksamkeit von Farben, Bilder
+aufbereiten und optimieren, Sound schneiden und
+bearbeiten, Video Kurzfilme-Gestaltung,
+Grundregeln Kurzfilme, Videoschnitt-Programme
+Drehbuch und/oder Storyboard, Aufbau eines
+Drehbuchs,
+Digitale Tools, Projekte, Kommunikation,
+Präsentation, Dokumentation, Daten und
+Tabellen, Texterkennung (OCR)
+Bild und Ton (Bearbeitung)
+
+Sie erläutern den Aufbau eines Drehbuchs für Audiound Videoproduktionen. (K2)
+Sie bestimmen situationsgerecht digitale Tools für
+die Aufbereitung von Unterlagen und
+Informationsmitteln. (K3)
+Sie bereiten systematisch Bilder und Aufnahmen für die
+Publikation auf verschiedenen Plattformen auf.
+Sie erstellen mit gängigen Anwendungsprogrammen
+Gestaltungsentwurf erstellen, Texte,
+einen Gestaltungsentwurf für verschiedene
+Präsentationen, Briefe, Newsletter, Website,
+Unterlagen und Informationsmittel. (K3)
+Subtraktives Farbmodell für Printerzeugnisse
+Sie wenden die wichtigsten Gestaltungsregeln für
+Acht allgemeine Gestaltungsregeln mit
+verschiedene Kanäle an (Newsletter, Geschäftsbericht,
+PowerPoint und Co.
+Blog, Website usw.).
+Total Anzahl Lektionen 2. Schuljahr
+
+WIR (YES)
+
+Seite 148
+
+Lehrplan Wirtschaftsmittelschule 2023
+3. Schuljahr
+
+Sem.
+
+Richtwerte
+Lektionen
+
+HKB-Nr.
+
+Unterrichtsinhalte / Konkretisierung
+
+Methodische Hinweise
+Verbindungen zu anderen
+Fächern
+
+Lernfeld 1: Informationen recherchieren und
+Ergebnisse datenschutzkonform aufbereiten
+
+5./6.
+5./6.
+
+HKB-Ziel
+
+2
+
+e1.bs4a
+
+Sie wenden Massnahmen und Regelungen zu
+Datensicherheit und Datenschutz an. (K3)
+
+Sie erklären die wichtigsten Massnahmen zur
+Informatiksicherheit aus Unternehmenssicht.
+
+WIR
+WIR
+
+e1.bs4a
+
+Sie erläutern zielgruppengerecht die gesetzlichen
+Datenschutzregelungen und deren konkrete
+Auswirkungen für Firmen.
+
+5./6.
+
+3
+
+e2.bs3a
+
+5./6.
+
+3
+
+e2.bs4a
+
+Sie bereiten Daten und Informationen
+empfängergerecht auf. (K3)
+
+Sensible Daten und deren Speicherung
+Auskunftsrecht
+Datenschutzwürdigkeit
+Strafmassnahmen im Fall von Verstoss gegen
+das Datenschutzgesetz
+Informationssicherheit:
+Vertraulichkeit, Verfügbarkeit und Integrität
+Schutz vor:
+Gefahren und Bedrohungen
+wirtschaftliche Schäden
+Minimierung von Risiken
+Datensicherheitsmanagement Grossvater-VaterSohn-Datensicherungsprinzip
+Massnahmen gegen Cyberangriffe, im HomeOffice und beim CMS.
+Aktualität der Information
+Glaubwürdigkeit der Information
+Urheber der Information
+Zweck der Information
+Datenqualität und Datenschutz einhalten
+Kundenorientiert, kurz, klar, korrekt
+
+5./6.
+
+3
+
+e2.bs4a
+
+Sie stellen mit einem Präsentationstool Daten und
+Informationen professionell und empfängergerecht dar.
+
+Präsentationen zielgruppengerecht organisieren
+Daten visualisieren
+
+DEU, WIR, ETEU
+
+5./6.
+
+2
+
+e2.bs5a
+
+2
+
+e2.bs5a
+
+5./6.
+
+1
+
+e3.bs1a
+
+Regeln zur Wiederverwendung von Informationen
+Zitierregeln
+Copyright, Markenrecht
+Marken, Design, Urheberrecht
+Schülerinnen und Schüler als Rechteinhaber
+Fotografien
+mögliche Methoden zur Analyse von Daten
+aufzeigen
+
+DEU, WIR, ETEU
+
+5./6.
+
+Sie setzen die Regeln des Urheberrechts und des
+Datenschutzes bei Recherchen und Verwertung von
+Informationen sicher um. (K3)
+Sie verwenden Bilder und Texte urheberrechtskonform.
+
+5./6.
+
+2
+
+Sie erklären die wichtigsten Massnahmen zur
+Informatiksicherheit aus Unternehmenssicht.
+
+5./6.
+
+3
+
+e1.bs4a
+
+Sie beschreiben die wichtigsten Möglichkeiten zur
+Überprüfung der Qualität von Informationsquellen.
+(K2)
+
+Sie erläutern gängige Methoden zur Analyse von
+Daten und Statistiken. (K2)
+
+WIR
+
+DEU, WIR, ETEU
+
+DEU, WIR, ETEU
+
+DEU, WIR, ETEU
+MAT
+
+Seite 149
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+HKB-Nr.
+
+HKB-Ziel
+
+5./6.
+
+6
+
+e3.bs1b
+
+Sie erstellen und interpretieren Statistiken und
+Datensätze. (K3)
+Sie bereiten Datensätze aus elektronischen Umfragen
+auf.
+
+5./6.
+
+5
+
+e3.bs1b
+
+Sie tauschen und verlinken Daten zwischen
+verschiedenen Programmen.
+
+5./6.
+
+e3.bs1b
+
+5./6.
+
+e3.bs1c
+
+5./6.
+
+4
+
+e3.bs1c
+
+5./6.
+
+6
+
+e3.bs1c
+
+5./6.
+
+6
+
+e3.bs1c
+
+5./6.
+
+3
+
+e3.bs2a
+
+5./6.
+
+4
+
+e3.bs2a
+
+5./6.
+5./6.
+
+e3.bs3a
+4
+
+e3.bs3a
+
+5./6.
+
+1
+
+e1.bs2a
+
+5./6.
+
+3
+
+e1.bs2a
+
+5./6.
+
+3
+
+e4.bs1e
+
+5./6.
+
+6
+
+e4.bs3a
+
+5./6.
+
+6
+
+e4.bs3a
+
+5./6.
+
+Sie führen inhaltliche Analysen und kleinere
+quantitative Auswertungen aus. (K3)
+Sie stellen Resultate aus Datenanalysen grafisch dar.
+Sie werten Datensätze mit geeigneten Werkzeugen (z.B.
+Sortierungen, Filtern, bedingte Formatierungen, Pivot)
+aus.
+Sie werten Datensätze mit statistischen Funktionen aus.
+Sie bereiten Statistiken und Datensätze auf und
+präsentieren sie zielgruppengerecht. (K3)
+Sie wählen geeignete Visualisierungsarten (z.B.
+Diagrammtypen) für die Präsentation von Datensätzen
+aus.
+Sie berechnen und interpretieren betriebliche
+Kennzahlen. (K4)
+Sie nutzen die Funktionen von
+Tabellenkalkulationsprogrammen, um betriebliche
+Kennzahlen zu berechnen.
+Lernfeld 3: Inhalte multimedial aufbereiten II
+Sie geben adressatengerechte Hilfestellungen zur
+Anwendung von Software und Systemen. (K3)
+Sie erstellen kleine Handbücher oder Arbeitsanleitungen
+digital oder in Papierform.
+Sie erstellen und präsentieren Inhalte (Texte, Bilder,
+Ton, Video) in einem gängigen Format. (K3)
+Sie erarbeiten Vorlagen für gängige
+Informationsmittel und Medienformate. (K3)
+Sie gestalten digitale und analoge Dokumente (z.B.
+Newsletter, Social-Media-Post, Blog-Post,
+Geschäftsbericht).
+
+Unterrichtsinhalte / Konkretisierung
+
+Methodische Hinweise
+Verbindungen zu anderen
+Fächern
+MAT
+
+Daten erfassen, speichern
+Datenstrukturen, Daten visualisieren, Ausreisser
+beurteilen
+Querverweise, Textmarken
+Hyperlinks, Einfügeoptionen in den Office
+Programmen, Daten einbetten und aktualisieren
+Hyperlinks, Einfügeoptionen in den Office
+Programmen, Daten einbetten und aktualisieren,
+Diagramme auswählen
+Datenlisten sortieren, filtern mit Autofilter
+(mehrere Autofilter gleichzeitig, benutzerdefinierte
+Autofilter, Autofilter löschen), Pivottabelle
+Excel-Statistikfunktionen
+
+Passende Excel-Diagramme erstellen
+Excel-Diagramme bearbeiten, um sie in
+Präsentationen zu visualisieren
+Pivot Tabellen, Was-wäre-wenn-Analyse,
+Teilergebnisse, Minimum, Maximum, Summe,
+Mittelwert
+
+MAT
+
+FRW, WIR
+FRW, WIR
+
+Gängige Office Programme kennen
+Umfangreiche Dokumente mit einem
+Textverarbeitungssystem erstellen
+Videofilme und Präsentationsprogramme
+praxisnahe anwenden
+Vorlagen für Dokumente adressatengerecht
+erstellen und anwenden
+In der digitalen und analogen Welt die
+Kommunikationsmöglichkeiten kennen und
+anwenden, Blog erstellen
+
+Seite 150
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+5./6.
+5./6.
+
+HKB-Nr.
+
+c2.bs3a
+6
+84
+
+c2.bs3a
+
+HKB-Ziel
+
+Unterrichtsinhalte / Konkretisierung
+
+Methodische Hinweise
+Verbindungen zu anderen
+Fächern
+
+Sie entwerfen physische und digitale
+Ablagestrukturen. (K3)
+
+WIR (YES)
+
+Sie beschreiben die verschiedenen Arten der physischen
+und digitalen Ablagesysteme
+sowie deren Ordnungsprinzip.
+Total Anzahl Lektionen 3. Schuljahr
+
+WIR (YES)
+
+Seite 151
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Fach Projektmanagement und Kommunikation
+Dieser Lehrplan wird auf Schuljahr 2024-25 hin aktualisiert und in Kraft gesetzt.
+
+Seite 152
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Fach Projekte und Prozesse
+Dieser Lehrplan wird auf Schuljahr 2024-25 hin aktualisiert und in Kraft gesetzt.
+
+Seite 153
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Fach Italienisch
+1. Allgemeines
+Grundlagen
+Lektionenverteilung
+Schlussprüfung
+
+- Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+- Rahmenlehrplan für die Berufsmaturität 2012
+1. Sem.
+3
+
+2. Sem.
+3
+
+3. Sem.
+3
+
+4. Sem.
+
+5. Sem.
+
+3
+
+Einbezug in Abschlusszertifikate
+
+3
+
+6. Sem.
+3
+
+BM
+
+2. Allgemeine Bildungsziele
+Fremdsprachen sind in der mehrsprachigen Schweiz und in einer globalisierten Welt eine unerlässliche Voraussetzung für die Pflege zwischenmenschlicher
+Beziehungen und für eine erfolgreiche berufliche Tätigkeit im In- und Ausland. Sie sichern die Studierfähigkeit, motivieren zum selbstverantwortlichen und
+lebenslangen Lernen und bilden die Persönlichkeit, indem andere Kulturen erschlossen sowie Gemeinsamkeiten und Unterschiede zur eigenen kulturellen
+Herkunft entdeckt werden. Der Unterricht in der dritten Landessprache leistet überdies einen wichtigen Beitrag zur Stärkung der nationalen Kohäsion.
+Die Lerngebiete und fachlichen Kompetenzen werden hauptsächlich durch interaktives Sprachhandeln vermittelt und gefestigt. Die Lernenden erweitern das
+sprachliche Repertoire und entwickeln Kommunikationsstrategien in unterschiedlichen Lernsituationen sowie in Verbindung mit anderen Fächern. Der
+Kompetenzaufbau wird auf Schulebene weiter unterstützt durch zweisprachigen Unterricht, Immersionsprojekte, Aufenthalte in anderen Sprachgebieten und
+Austausch von Lernenden.
+Im Fremdsprachenunterricht gilt der Grundsatz der integrierten Kompetenzen. Die Unterrichtseinheiten zeichnen sich dadurch aus, dass sich die Lerngebiete
+gegenseitig durchdringen und dass mehrere Kompetenzen ineinander greifen (z.B. ein Thema wird im Unterrichtsgespräch oder mittels eines Hörtexts eingeführt,
+anschliessend wird dazu ein Text gelesen und sein kultureller Hintergrund erschlossen; zum Abschluss beantworten die Lernenden schriftlich vorgegebene
+Verständnisfragen). Im gesamten Kompetenzerwerb wie auch in der Auseinandersetzung mit kulturellen Themen werden sprachliche Lernstrategien eingeübt.
+Eines der Lerngebiete ist der interkulturellen Verständigung und der Kultur gewidmet, wobei neben Literatur und anderen Künsten auch Wissenschaft, Technik,
+Wirtschaft und Politik in ihren kulturell bedeutsamen Aspekten betrachtet werden. Im Typ Wirtschaft des mit dem Beruf (EFZ) verwandten FH-Fachbereichs
+Wirtschaft und Dienstleistungen nimmt die Beschäftigung mit literarischen und anderen künstlerischen Ausdrucksformen entsprechend der höheren
+Lektionenzahl einen breiteren Raum ein.
+Als Bezugsrahmen für den Unterricht im Bereich der vier Grundfertigkeiten (Hörverstehen, Lesen, Sprechen, Schreiben) dient der Gemeinsame Europäische
+Referenzrahmen für Sprachen (GER). Das jeweils zu erreichende Niveau nach GER wird im Teil «Lerngebiete und fachliche Kompetenzen» in
+zusammengefasster Form angegeben. Dies erleichtert es den Lehrkräften, sich beim Erarbeiten der Fachlehrpläne ebenfalls auf die Deskriptoren des GER und
+des Europäischen Sprachenportfolios (ESP) abzustützen. Am Ende des Berufsmaturitätsunterrichts verfügen die Lernenden über Mindestkompetenzen im
+Bereich des Niveaus B1 (Lerngebiete und fachliche Kompetenzen).
+
+Seite 154
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+•
+•
+•
+•
+•
+•
+
+Reflexive Fähigkeiten: die eigenen Sprachkenntnisse einschätzen, dazu Bilanz ziehen und Lernschritte planen
+Sozialkompetenz: mit Meinungen anderer sowie mit Widerständen und Konflikten konstruktiv umgehen
+Sprachkompetenz: Interpretations-, Kommunikations- und Präsentationsstrategien einsetzen; Sprache als grundlegendes Medium von Kommunikation,
+Welterschliessung und Identitätsbildung verstehen
+Interkulturelle Kompetenz: den eigenen kulturellen Hintergrund kennen, Offenheit gegenüber anderen Kulturen entwickeln und sich im Dialog der
+Kulturen einbringen; gesellschaftliche Entwicklungen in Gegenwart und Geschichte wahrnehmen und vergleichen
+Arbeits- und Lernverhalten: effiziente Lern- und Arbeitsstrategien entwickeln sowie diese selbstständig und kooperativ anwenden und auswerten
+Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): IKT zur Informationsgewinnung und -vermittlung selbstständig und
+bewusst einsetzen (Recherchen, Textverarbeitung, Präsentationen); Onlinehilfen wie Wörterbücher und Lernprogramme für selbstständiges Lernen
+nutzen; webbasierte Plattformen zur Kommunikation und Publikation im persönlichen und fachlichen Bereich verwenden
+
+Seite 155
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+4. Lerngebiete und fachliche Kompetenzen
+Sem.
+
+Richtwerte
+Lektionen
+
+Sem.
+1
+
+Richtw
+erte
+Lektio
+nen
+
+1
+
+25
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Rezeption
+
+Die Lernenden können:
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+•
+
+•
+1
+
+11
+
+in überblickbaren Sachinformationen über alltagsoder berufsbezogene Themen die Hauptaussagen
+und Einzelinformationen erkennen (z.B. technische
+Anleitungen zur Bedienung von Geräten verstehen
+oder die Hauptpunkte von Radionachrichten
+erfassen)
+Reden oder Gespräche vorwiegend aus dem
+eigenen Fachgebiet verstehen, wenn deutlich und in
+der Standardsprache gesprochen wird
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+•
+•
+
+•
+
+1.2. Leseverstehen
+
+1
+
+14
+
+•
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+
+•
+
+IDAF / Hinweise /
+Empfehlungen
+
+Anweisungen der Lehrperson
+Dialoge im Lehrbuch, kurze
+und einfache Audiodateien
+verstehen (z.B. Dialog zur
+Begrüssung, sich vorstellen,
+den Tagesablauf einer
+Person, Zahlen, Bestellung
+im Restaurant),
+Freizeitaktivitäten und
+Interessen, Lieder als
+Hörverstehen
+Ausfüllen eines einfachen
+Formulars aufgrund auditiv
+erfasster Informationen auf
+einfachem Niveau (Namen,
+Alter, Wohnort etc); Vorstellen
+einer Familie anhand eines
+Stammbaums
+
+•
+•
+
+Konzentrationsfähigkeit
+Strategien erarbeiten für
+das Hörverstehen
+
+Lehrbuchtexte, Texte aus
+dem
+Alltag (z.B. eine E-mail,
+Bestätigung oder Absage
+einer Einladung, Tagesablauf,
+Reiseberichte. Speisekarten,
+Fahrpläne, Mitteilungen und
+Wetterbericht)
+Alltagssituationen, Lieder,
+filastrocche, poesie di festività
+
+•
+
+Lesetechniken
+(diagonales Lesen, aus
+dem Kontext den Inhalt
+eines Textes erkennen)
+Schlüsselbegriffe finden
+
+•
+
+Seite 156
+
+Lehrplan Wirtschaftsmittelschule 2023
+1
+
+15
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+2.1. Mündliche Produktion
+
+•
+•
+
+1
+
+7
+
+•
+
+2.2. Mündliche Interaktion
+
+•
+
+•
+
+1
+
+6
+
+•
+
+•
+•
+
+1
+
+2
+
+2.3.Sprachmittlung/Mediati
+on (Begriff gemäss
+GER): mündlich aus
+der eigenen oder der
+Zielsprache
+
+•
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren
+und Nachfragen beantworten
+
+•
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen, Strukturen) so
+flexibel und korrekt einsetzen, dass sich die
+Lernenden ohne allzu störende Pausen der Situation
+und dem Gegenüber angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche
+Meinungen ausdrücken und Informationen
+austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und
+Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen
+zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist, oder sich beschweren)
+
+•
+•
+
+wichtige Aussagen zu Themen von persönlichem
+oder aktuellem Interesse (z.B. den Wetterbericht
+oder technische Anweisungen) anderen Personen, je
+nach Situation, in der eigenen oder der Zielsprache
+mit einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+•
+
+•
+
+•
+
+•
+
+Schulbuchtexte aus dem
+Alltag in Dialog umsetzen
+Sie übernehmen eine
+bestimmte Rolle für einen
+kurzen Dialog, z. B. sich
+vorstellen, Reservation,
+Bestellung, nach dem Weg
+oder Fahrplan fragen
+Lieder und Texte zur Pflege
+der Aussprache
+
+•
+
+Lehrbuchtexte
+vereinfachte Texte aus dem
+Alltag in kurze Dialoge
+umsetzen
+Rollenspiele, Simulationen
+von Alltagssituationen
+
+•
+
+•
+
+•
+
+Aussprache anhand von
+online Videos bzw.
+Plattformen üben und
+auf autonome Weise
+verbessern
+Lieder zusammen
+singen und Gedichte
+lernen, um die
+Aussprache sowie die
+Satzmelodie zu üben
+einfache Satzstrukturen
+für den Small-Talk
+einführen (z.B. anhand
+von Videos)
+in kleinen Gruppen
+(oder Partnerarbeit)
+kleine Rollenspiele
+erstellen und
+präsentieren
+
+Einfache Audio- oder
+Textdatei hören/lesen und
+den Inhalt weitergeben
+
+Seite 157
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+1
+
+10
+
+3. Schriftliche
+Produktion und
+Interaktion
+
+Die Lernenden können:
+
+3.1. Schriftliche Produktion
+
+•
+•
+
+1
+
+•
+
+7
+
+die Regeln der Rechtschreibung, Grammatik und
+Textgestaltung so anwenden, dass die Texte
+verständlich sind
+zu vertrauten Themen einfache,
+zusammenhängende Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben
+und Handlungen zu begründen
+
+•
+•
+•
+
+•
+•
+
+1
+
+1
+
+3.2. Schriftliche Interaktion
+
+•
+3.3.
+
+1
+
+2
+
+•
+
+Sprachmittlung/Medi
+ation (Begriff gemäss
+GER): schriftlich aus
+der eigenen oder der
+Zielsprache
+
+•
+
+3
+
+•
+
+Vergleich mit anderen
+Sprachen (Französisch,
+Spanisch)
+online Übungen für den
+Spracherwerb mit
+Korrekturmöglichkeiten,
+z.B.(Vokabellernen,
+Konjugationsdrill usw.)
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der
+gemeinsamen oder in der eigenen Sprache mit
+einfachen Formulierungen oder mithilfe eines
+Wörterbuches für andere Personen notieren
+
+•
+
+Lehrbuchwortschatz. Begriffe
+aus der Unterrichtssprache
+vereinfachte Texte aus dem
+Alltag
+vielfältige Übungen zum
+Basis- Wortschatz
+Wortfeldübungen
+Synonyme und Antonyme
+
+4.1. Selbstevaluation
+
+•
+
+•
+
+Online Blogs
+recherchieren und kurze
+Texte schreiben
+
+Kurzbriefwechsel (E-Mail,
+SMS)
+
+Die Lernenden können:
+
+1
+
+•
+
+•
+
+4. Sprachreflexion und
+Strategien
+
+•
+1
+
+•
+
+in Briefen und Mitteilungen einfache Informationen
+von unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+•
+•
+•
+•
+
+1
+
+einfache Karten (Ferien) und
+E-mails
+kurze Beschreibungen
+(Bildergeschichten)
+kurze Texte in der Gegenwart
+und in der Vergangenheit
+schreiben (z.B.
+Kindheitserinnerungen,
+Ferien)
+Konjugationsübungen der
+einfachen Verben
+Basis-Übungen zur
+Grammatik
+
+Sprachenlernen mittels Checklisten und Einträgen im
+Dossier in ihrem Sprachenportfolio evaluieren
+mit Hilfe des Sprachenportfolios und mit
+Unterstützung der Lehrperson Ziele zu ihren
+sprachlichen Kompetenzen formulieren und
+Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+•
+•
+
+Fehleranalyse bei
+Korrekturen
+Selbstevaluation in
+Lehrmitteln
+
+•
+•
+
+•
+
+Verschiedene
+Sprachebenen erkennen
+(formell, informell)
+Textgestaltungskompete
+nz
+sprachlich einfaches
+Interview-Video
+studieren und eines
+selber schriftlich
+erstellen
+
+Seite 158
+
+Lehrplan Wirtschaftsmittelschule 2023
+4.2. Rezeptionsstrategien
+
+1
+
+•
+
+•
+
+1
+
+•
+
+4.3. Produktionsstrategien
+
+•
+•
+
+1
+
+1
+
+eine Vielfalt von Verstehensstrategien einsetzen
+(z.B. beim Hören und Lesen Schlüsselwörter
+erkennen oder Wörter aus dem Kontext
+erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als
+Lernhilfen adäquat anwenden
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu
+erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+•
+•
+•
+
+2
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventio
+nen
+
+1
+
+1
+
+1
+
+1
+
+5. Soziokulturelle
+Merkmale
+
+5
+
+1
+
+6. Kultur und
+interkulturelle
+Verständigung
+
+•
+•
+•
+
+•
+•
+
+•
+1
+
+Bei Audiodateien auf
+Schlüsselbegriffe achten
+Lesestrategien anwenden
+Umgang mit dem Wörterbuch
+
+Die ECHO-Strategie
+anwenden anhand der
+Hörverständnisse
+Textinhalt aus dem
+Kontext herauslesen
+einen Text anhand der
+Hilfsmittel (Wörterbuh
+online/Papierformat)
+verstehen
+
+Ableiten von Wörtern
+(Wortfeld)
+Brainstorming zu einem
+Thema erstellen für eine
+einfache kleine
+Berichterstattung zum Thema
+(Diskussionen in kleinen
+Gruppen)
+Strukturieren eines Textes
+
+•
+
+Bedeutung der nonverbalen Elemente der
+Kommunikation
+verstehen und umsetzen
+
+Didaktisch aufbereite kurze
+News
+Kurze Videosequenzen
+Sprichwörter
+Begrüssung im italienischsprechendem Raum; Mimik
+und Gestik
+
+•
+•
+
+Umgangsformen
+Aufgeschlossenheit und
+Neugier gegenüber einer
+anderen Kultur
+
+Dankes-und
+Grussformel
+Rollenspiele: die
+kulinarische Tradition
+Italiens/des Tessins
+
+Die Lernenden können:
+•
+
+•
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und
+der eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+die wichtigsten Höflichkeitskonventionen anwenden
+(z.B. die formalen Anredeformen, korrekte Dankesund Grussformeln)
+
+•
+•
+•
+•
+
+Die Lernenden können:
+
+6.1. Persönliches und
+berufliches Umfeld
+
+•
+
+6.2. Zeitgeschehen und
+Medien
+
+•
+
+2
+•
+
+Erfahrungen aus ihrem gewohnten Umfeld mit
+Berichten über ähnliche Ereignisse oder Situationen
+aus fremden Kulturen vergleichen
+
+•
+•
+•
+
+einfache Texte
+Dialoge
+Alltagssituationen szenisch
+darstellen
+
+•
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der
+Sachverhalte in der eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+•
+•
+•
+•
+
+einfache Zeitungsausschnitte
+Lieder
+Fumetti
+Veranstaltungskalender
+verstehen und kommentieren
+
+•
+
+•
+
+•
+
+Informations- und
+Kommunikationstechnol
+ogien
+Videosequenzen
+(Werbespots verstehen
+und analysieren)
+
+Seite 159
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+1
+
+1
+
+1
+
+1
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+•
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von
+Wissenschaft, Umwelt und Kultur erkennen
+
+•
+•
+•
+
+Zeitungsartikel
+Dokumentationen
+Feste und Bräuche
+kennenlernen und vergleichen
+
+•
+
+Tagesschau (Podcast)
+
+6.6. Literatur und andere
+Künste
+
+•
+
+kürzere literarische Texte, Comics und Lieder lesen
+und beschreiben sowie persönliche Reaktionen
+darauf formulieren
+Beispiele aus bildender Kunst und Film nach
+Anleitung beschreiben sowie Beobachtungen und
+Eindrücke dazu formulieren
+Werke im gesellschaftlichen und geschichtlichen
+Umfeld einordnen
+
+•
+•
+•
+•
+
+Comics
+Vignetten
+Lieder
+literarische Zitate
+
+•
+
+Wichtigkeit der Ironie in
+der italienischsprachigen
+Kulturtradition
+kurze Videosequenzen
+mit einfachem
+sprachlichem Inhalt
+(Werbung, Trickfilme)
+
+•
+•
+
+•
+
+Seite 160
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Sem.
+2
+
+Richtw
+erte
+Lektio
+nen
+
+2
+
+15
+
+2
+
+Lerngebiete und
+Teilgebiete
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Rezeption
+
+Die Lernenden können:
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+•
+
+8
+
+•
+
+1.2. Leseverstehen
+
+2
+
+Fachliche Kompetenzen
+
+in überblickbaren Sachinformationen über alltagsoder berufsbezogene Themen die Hauptaussagen
+und Einzelinformationen erkennen (z.B. technische
+Anleitungen zur Bedienung von Geräten verstehen
+oder die Hauptpunkte von Radionachrichten
+erfassen)
+Reden oder Gespräche vorwiegend aus dem
+eigenen Fachgebiet verstehen, wenn deutlich und in
+der Standardsprache gesprochen wird
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+
+7
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+•
+•
+
+•
+
+IDAF / Hinweise /
+Empfehlungen
+
+Anweisungen der
+Lehrperson,
+Dialoge im Lehrbuch,
+einfache Audiodateien
+verstehen (z.B. Dialog
+verstehen, Beschreibung
+einer Person, den Tages- und
+Wochenplan, die Uhrzeit
+verstehen, eine
+Reiseinformation: Namen,
+Reiseziel, Preis des Billets,
+Unterkunft)
+
+•
+
+Lieder als
+Hörverstehensübung
+
+Lehrbuchtexte, Texte aus
+dem
+Alltag (z.B. eine E-mail,
+Wochenplan, Ferien, die
+eigene Lebensgeschichte, die
+Arbeitswelt),
+Alltagssituationen
+
+•
+
+Lesestrategien
+entwickeln
+längere Texte lesen und
+verstehen; z.B.
+vereinfachter
+Zeitungsartikel mit
+Fragen und Übungen
+zum Vokabular
+Liedertexte verstehen
+(wörtlich) und erste
+Interpretationsstrategie
+entwickeln
+
+•
+
+•
+
+2
+
+12
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+Seite 161
+
+Lehrplan Wirtschaftsmittelschule 2023
+2.1. Mündliche Produktion
+
+•
+•
+
+2
+
+•
+
+7
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren
+und Nachfragen beantworten
+
+•
+•
+
+Schulbuchtexte aus dem
+Alltag in Dialog umsetzen
+Sie übernehmen eine
+bestimmte Rolle für einen
+kurzen Dialog, z. B. sich
+vorstellen, Reservation,
+Bestellung, nach dem Weg
+oder Fahrplan fragen
+
+•
+
+•
+2.2. Mündliche Interaktion
+
+•
+
+•
+
+2
+
+4
+
+•
+
+•
+•
+
+2.3.
+2
+
+1
+
+2
+
+12
+
+Sprachmittlung/Medi
+ation (Begriff gemäss
+GER): mündlich aus
+der eigenen oder der
+Zielsprache
+
+3. Schriftliche
+Produktion und
+Interaktion
+
+•
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen, Strukturen) so
+flexibel und korrekt einsetzen, dass sich die
+Lernenden ohne allzu störende Pausen der Situation
+und dem Gegenüber angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche
+Meinungen ausdrücken und Informationen
+austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und
+Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen
+zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist, oder sich beschweren)
+
+•
+•
+
+wichtige Aussagen zu Themen von persönlichem
+oder aktuellem Interesse (z.B. den Wetterbericht
+oder technische Anweisungen) anderen Personen, je
+nach Situation, in der eigenen oder der Zielsprache
+mit einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+•
+
+•
+
+Lehrbuchtexte
+Texte aus dem Alltag in
+Dialog umsetzen
+Rollenspiele, Simulationen
+von Alltagssituationen
+
+•
+
+•
+
+•
+
+Einfache Audio- oder
+Textdatei hören/lesen und
+den Inhalt weitergeben
+
+•
+•
+
+Sie übernehmen eine
+bestimmte Rolle für
+einen einfachen Dialog,
+z. B. sich und die
+Familie vorstellen, über
+sich und die Kindheit
+sprechen, Reservation,
+Bestellung, nach dem
+Weg oder Fahrplan
+fragen, über die Ferien
+sprechen
+Lieder und Texte zur
+Pflege der Aussprache
+einfache Satzstrukturen
+für den Small-Talk
+einführen (z.B. anhand
+von Videos)
+in Partnerarbeit
+komplexere Rollenspiele
+erstellen und
+präsentieren
+einfache vorgegebene
+Satzstrukturen
+aneignen, um die eigene
+Meinung zu äussern
+
+Informationen mündlich
+weitergeben
+zu einer Aussage
+Stellung nehmen
+
+Die Lernenden können:
+
+Seite 162
+
+Lehrplan Wirtschaftsmittelschule 2023
+3.1. Schriftliche Produktion
+
+•
+•
+
+2
+
+7
+
+•
+
+die Regeln der Rechtschreibung, Grammatik und
+Textgestaltung so anwenden, dass die Texte
+verständlich sind
+zu vertrauten Themen einfache,
+zusammenhängende Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben
+und Handlungen zu begründen
+
+•
+•
+
+•
+•
+
+2
+
+2
+
+3
+
+2
+
+3.2. Schriftliche Interaktion
+
+•
+•
+
+3.3.Sprachmittlung/Mediati
+on (Begriff gemäss
+GER): schriftlich aus
+der eigenen oder der
+Zielsprache
+
+•
+
+Kurzbriefe
+kurze Texte in der Gegenwart
+und in der Vergangenheit
+schreiben
+(Wochenendaktivitäten,
+Hobbys)
+Konjugationsübungen der
+einfachen und irregulären
+Verbgruppen
+Übungen zur BasisGrammatik
+
+•
+•
+
+in Briefen und Mitteilungen einfache Informationen
+von unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+•
+•
+
+erste Briefe schreiben
+
+•
+
+Chatkorrespondenz,
+Emailwechsel
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der
+gemeinsamen oder in der eigenen Sprache mit
+einfachen Formulierungen oder mithilfe eines
+Wörterbuches für andere Personen notieren
+
+•
+
+Lehrbuchwortschatz. Begriffe
+aus der Unterrichtssprache
+Texte aus dem Alltag
+
+•
+
+vielfältige Übungen zum
+Wortschatz:
+Lückentexte,
+Wortfeldübungen,
+Synonyme und
+Antonyme
+kleine Übersetzungen
+
+•
+
+•
+2
+
+3
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+4.1. Selbstevaluation
+
+•
+•
+
+2
+
+1
+•
+4.2. Rezeptionsstrategien
+
+2
+
+1
+
+•
+
+•
+•
+
+Zusammenfassungen zu
+einfachen Texten
+schreiben
+kurze Beschreibungen
+(Bildergeschichten)
+
+Sprachenlernen mittels Checklisten und Einträgen im
+Dossier in ihrem Sprachenportfolio evaluieren
+mit Hilfe des Sprachenportfolios und mit
+Unterstützung der Lehrperson Ziele zu ihren
+sprachlichen Kompetenzen formulieren und
+Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+•
+
+eine Vielfalt von Verstehensstrategien einsetzen
+(z.B. beim Hören und Lesen Schlüsselwörter
+erkennen oder Wörter aus dem Kontext
+erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als
+Lernhilfen adäquat anwenden
+
+•
+
+•
+
+•
+•
+
+Fehleranalyse bei
+Korrekturen
+Selbstevaluation in
+Lehrmitteln
+
+•
+
+Bei Audiodateien auf
+Schlüsselbegriffe achten
+Lesestrategien anwenden
+Umgang mit dem Wörterbuch
+
+•
+
+•
+
+•
+
+Vergleich mit anderen
+Sprachen (Französisch,
+Spanisch)
+online-Übungen für den
+Spracherwerb mit
+Korrekturmöglichkeiten,
+z.B.(Vokabellernen,
+Konjugationsdrill usw.)
+Die ECHO-Strategie
+anwenden anhand der
+Hörverständnisse
+Textinhalt aus dem
+Kontext herauslesen
+
+Seite 163
+
+Lehrplan Wirtschaftsmittelschule 2023
+4.3. Produktionsstrategien
+2
+
+1
+
+2
+
+1
+
+2
+
+1
+
+2
+
+8
+
+•
+•
+
+5. Soziokulturelle
+Merkmale
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventio
+nen
+
+6. Kultur und
+interkulturelle
+Verständigung
+6.2. Zeitgeschehen und
+Medien
+
+•
+
+•
+
+2
+
+1
+
+•
+•
+
+Ableiten von Wörtern
+(Wortfeld)
+Brainstorming
+Strukturieren eines Textes
+
+•
+
+Bedeutung der nonverbalen Elemente der
+Kommunikation
+verstehen und umsetzen
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und
+der eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+die wichtigsten Höflichkeitskonventionen anwenden
+(z.B. die formalen Anredeformen, korrekte Dankesund Grussformeln)
+
+•
+
+Didaktisch aufbereite kurze
+News und Sachtexte
+Kurze Videosequenzen
+
+•
+
+Jugendsprache, SMSSprache: Bedeutung und
+Gebrauch verstehen und
+reflektieren
+Sozialkompetenzen
+reflektieren
+
+•
+
+•
+
+Die Lernenden können:
+•
+
+1
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+•
+
+Die Lernenden können:
+
+•
+2
+
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu
+erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+•
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der
+Sachverhalte in der eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+•
+•
+•
+•
+•
+
+einfache Zeitungsausschnitte
+Lieder
+Videosequenzen/Kurzdokus
+Fumetti
+Das italienische Schulsystem
+in Grundzügen
+
+•
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von
+Wissenschaft, Umwelt und Kultur erkennen
+
+•
+•
+•
+
+Zeitungsartikel
+Tagesschau
+Dokumentationen
+
+•
+
+•
+
+Informations- und
+Kommunikationstechnol
+ogien
+Videosequenzen
+einfacher Dokumente zu
+versch. Themen (z.B:
+Mafia (zur Literatur),
+wichtige aktuelle
+Ereignisse vereinfacht
+vermitteln anhand von
+Zeitungsartikeln oder
+Videosequenzen)
+Kulturelle Unterschiede
+erkennen und sich
+darüber äussern anhand
+von Podcasts, Texte
+oder Bilder
+
+Seite 164
+
+Lehrplan Wirtschaftsmittelschule 2023
+6.6. Literatur und andere
+Künste
+2
+
+•
+•
+
+6
+
+•
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Sem.
+
+Richtw
+erte
+Lektio
+nen
+
+3
+
+16
+
+3
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Rezeption
+
+Die Lernenden können:
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+•
+
+8
+•
+
+1.2. Leseverstehen
+
+3
+
+8
+
+3
+
+15
+
+kürzere literarische Texte, Comics und Lieder lesen
+und beschreiben sowie persönliche Reaktionen
+darauf formulieren
+Beispiele aus bildender Kunst und Film nach
+Anleitung beschreiben sowie Beobachtungen und
+Eindrücke dazu formulieren
+Werke im gesellschaftlichen und geschichtlichen
+Umfeld einordnen
+
+2. Mündliche Produktion
+und Interaktion
+
+•
+
+•
+
+•
+
+Erste literarische Texte (z.B.
+Mafia, amore e polizia, ALMA
+Ed.), mit Einführung des
+entspr. Basisvokabulars
+Didaktisch aufbereitete
+Belletristik
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+in überblickbaren Sachinformationen über alltagsoder berufsbezogene Themen die Hauptaussagen
+und Einzelinformationen erkennen (z.B. technische
+Anleitungen zur Bedienung von Geräten verstehen
+oder die Hauptpunkte von Radionachrichten
+erfassen)
+Reden oder Gespräche vorwiegend aus dem
+eigenen Fachgebiet verstehen, wenn deutlich und in
+der Standardsprache gesprochen wird
+
+•
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+
+•
+
+•
+
+IDAF / Hinweise /
+Empfehlungen
+
+Komplexere
+Unterrichtssprache,
+Tondokumente, Video
+verschiedenen
+Schwierigkeitsgrades mit
+Fragen zum Hörverständnis
+Liedtexte mit Analyse
+
+•
+
+Vereinfachte Literatur oder
+didaktisch bearbeitete
+Zeitungen und Zeitschriften,
+Gedichte, Lieder
+
+•
+
+•
+
+•
+•
+
+Lieder als
+Hörverstehensübung
+Bewusstsein für
+verschiedene Textsorten
+und verschiedener
+Typen von
+Hörverständnis
+entwickeln
+Lesestrategien
+entwickeln
+längere Texte lesen und
+verstehen
+Liedertexte verstehen
+und
+Interpretationsstrategie
+vertiefen
+
+Die Lernenden können:
+
+Seite 165
+
+Lehrplan Wirtschaftsmittelschule 2023
+2.1. Mündliche Produktion
+
+•
+•
+
+3
+
+8
+•
+
+2.2. Mündliche Interaktion
+
+•
+
+•
+
+3
+
+5
+
+•
+
+•
+•
+
+2.3.
+3
+
+2
+
+3
+
+11
+
+Sprachmittlung/Medi
+ation (Begriff gemäss
+GER): mündlich aus
+der eigenen oder der
+Zielsprache
+
+3. Schriftliche
+Produktion und
+Interaktion
+
+•
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren
+und Nachfragen beantworten
+
+•
+•
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen, Strukturen) so
+flexibel und korrekt einsetzen, dass sich die
+Lernenden ohne allzu störende Pausen der Situation
+und dem Gegenüber angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche
+Meinungen ausdrücken und Informationen
+austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und
+Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen
+zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist, oder sich beschweren)
+
+•
+
+wichtige Aussagen zu Themen von persönlichem
+oder aktuellem Interesse (z.B. den Wetterbericht
+oder technische Anweisungen) anderen Personen, je
+nach Situation, in der eigenen oder der Zielsprache
+mit einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+•
+•
+
+•
+
+•
+
+szenische Darstellungen
+Dialoge nach Rollenvorgaben
+gestalten z. B: Reise buchen,
+Verkauf und
+Einkaufssituationen, eigene
+Mini-Autobiographie darstellen
+
+•
+
+Diskussionen zu aktuellen
+Themen
+Dialoge nach Rollenvorgaben
+gestalten z. B: Reise buchen,
+Verkauf und
+Einkaufssituationen, eigene
+Mini-Autobiographie
+darstellen
+Präsentation mit
+anschliessendem
+Peerfeedback
+
+•
+
+Kurzzusammenfassungen
+einfache Übersetzungen
+
+Selbstvertrauen in Bezug auf
+die eigene Kreativität und
+den Umgang mit
+Fragestellungen
+
+•
+
+•
+•
+
+Kurzvorträge zu
+verschiedenen Themen
+mit Internetrecherche
+(z.B. versch. Regionen)
+Diskussionen zu
+aktuellen Themen
+
+Vertreten der eigenen
+Meinung
+Teamfähigkeit
+Theaterstücke/Drehbüch
+er auszugsweise
+szenisch umsetzen
+
+Die Lernenden können:
+
+Seite 166
+
+Lehrplan Wirtschaftsmittelschule 2023
+3.1. Schriftliche Produktion
+
+•
+•
+
+3
+
+3
+
+•
+
+6
+
+4
+
+3.2. Schriftliche Interaktion
+
+•
+3.3.
+
+3
+
+1
+
+3
+
+3
+
+3
+
+•
+
+Sprachmittlung/Medi
+ation (Begriff gemäss
+GER): schriftlich aus
+der eigenen oder der
+Zielsprache
+
+•
+
+in Briefen und Mitteilungen einfache Informationen
+von unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+•
+
+Bewerbungsbriefe mit Zu/Absage
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der
+gemeinsamen oder in der eigenen Sprache mit
+einfachen Formulierungen oder mithilfe eines
+Wörterbuches für andere Personen notieren
+
+•
+
+Lehrbuchwortschatz. Begriffe
+aus der Unterrichtssprache
+vielfältige Übungen zum
+Wortschatz
+
+•
+
+Bei Audiodateien auf
+Schlüsselbegriffe achten
+Lesestrategien anwenden
+Umgang mit dem Wörterbuch
+
+•
+
+Die Lernenden können:
+
+4.2. Rezeptionsstrategien
+
+•
+
+1
+
+•
+
+4.3. Produktionsstrategien
+1
+
+•
+•
+
+4. Sprachreflexion und
+Strategien
+
+•
+
+3
+
+die Regeln der Rechtschreibung, Grammatik und
+Textgestaltung so anwenden, dass die Texte
+verständlich sind
+zu vertrauten Themen einfache,
+zusammenhängende Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben
+und Handlungen zu begründen
+
+•
+•
+
+eine Vielfalt von Verstehensstrategien einsetzen
+(z.B. beim Hören und Lesen Schlüsselwörter
+erkennen oder Wörter aus dem Kontext
+erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als
+Lernhilfen adäquat anwenden
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu
+erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+•
+
+Zusammenfassungen
+längere Berichte und
+Beschreibungen erfassen
+Verschiedene komplexere
+Grammatikübungen
+
+•
+•
+
+•
+
+•
+
+•
+•
+•
+
+•
+
+•
+•
+
+•
+•
+•
+
+Ableiten von Wörtern
+(Wortfeld)
+Brainstorming
+Strukturieren eines Textes
+
+•
+
+Texte im
+Zusammenhang mit der
+Lektüre schreiben
+Die Ausdrucksformen
+für einen
+argumentativen Text
+entwickeln
+kurze Texte schreiben
+(Meinung zu einem
+Thema, fiktionaler Text
+usw.)
+
+Texte aus dem Alltag in
+Zeitschriften/Zeitungen/
+Blogs recherchieren
+Erweiterung des
+Vokabulars anhand
+verschiedener
+Textsorten und
+Vokabularübungen
+
+Die ECHO-Strategie
+anwenden anhand der
+Hörverständnisse
+Textinhalt aus dem
+Kontext herauslesen
+Selbstevaluation anhand
+der Online-Prüfungen
+PLIDA/CELI ecc.
+Vergleich mit anderen
+Sprachen (Französisch,
+Spanisch)
+
+Seite 167
+
+Lehrplan Wirtschaftsmittelschule 2023
+4.4. Interaktionsstrategien
+3
+
+3
+
+3
+
+3
+
+•
+•
+•
+
+1
+
+3
+
+3
+
+12
+
+5. Soziokulturelle
+Merkmale
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventio
+nen
+
+6. Kultur und
+interkulturelle
+Verständigung
+6.2. Zeitgeschehen und
+Medien
+
+3
+
+3
+
+1
+
+3
+
+1
+
+3
+
+2
+
+einfache Gespräche über vertraute oder persönlich
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+Die Lernenden können:
+•
+
+•
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und
+der eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+die wichtigsten Höflichkeitskonventionen anwenden
+(z.B. die formalen Anredeformen, korrekte Dankesund Grussformeln)
+
+•
+
+Diskussionen in kleinen
+Gruppen
+
+•
+
+•
+
+Bedeutung der nonverbalen Elemente der
+Kommunikation
+verstehen und umsetzen
+Fähigkeit zum
+Perspektivenwechsel
+
+•
+•
+•
+•
+
+Versch. komplexere Artikel
+Videosequenzen
+Gedichte
+
+•
+
+•
+
+Lebensweise in
+Italien/Tessin;
+Lebensphilosophie (z.B.
+ein Tag am Strand/See,
+Feiertage, usw.)
+Unterschiede sprachlich
+und kulturell festlegen
+anhand von Sprichwörter
+
+Die Lernenden können:
+•
+
+•
+
+6.3. Wirtschaft und
+Gesellschaft
+3
+
+•
+
+•
+
+•
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der
+Sachverhalte in der eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+•
+•
+•
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+•
+
+Zeitungsausschnitte
+Lieder
+Videosequenzen
+
+•
+•
+•
+•
+
+Verschiedene wichtige
+Unternehmen Italiens/des
+Tessins kennenlernen
+
+6.4. Staat und Recht
+
+•
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit ähnlichen
+Erscheinungen in Ländern der Zielsprache
+vergleichen
+
+•
+
+Italiens Bildungssystem und
+Staatsform kennen
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+•
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von
+Wissenschaft, Umwelt und Kultur erkennen
+
+•
+•
+•
+
+Zeitungsartikel
+Tagesschau
+Dokumentarfilme
+
+•
+•
+•
+
+Geschichte
+(Faschismus)
+Geographie (Inselleben,
+Vulkanismus)
+Medienbildung, IKT
+Recherche von
+Medienbeiträgen zu
+aktuellen Themen
+Kommunikationsfähigkei
+t
+Arbeiten mit Statistiken
+kurze Stellenanzeigen
+lesen und verstehen
+
+Seite 168
+
+Lehrplan Wirtschaftsmittelschule 2023
+6.6. Literatur und andere
+Künste
+
+•
+•
+
+3
+
+5
+
+•
+
+kürzere literarische Texte, Comics und Lieder lesen
+und beschreiben sowie persönliche Reaktionen
+darauf formulieren
+Beispiele aus bildender Kunst und Film nach
+Anleitung beschreiben sowie Beobachtungen und
+Eindrücke dazu formulieren
+Werke im gesellschaftlichen und geschichtlichen
+Umfeld einordnen
+
+•
+
+•
+•
+
+Didaktisch aufbereite Lektüre
+von Kurzprosa, ersten
+Romanen etc. begleitet von
+Filmanalyse
+Einführung in die italienische
+Filmkunst und Entwicklung
+des italienischen Films
+Die italienische Musik:
+Geschichte, Bedeutung,
+Aktualität
+
+•
+•
+
+Methodenkompetenzen,
+Lesetechnik, Kreativität
+Selbstmotivation
+kurze und einfache
+Filmsequenzen anhand
+von didaktisch
+aufbereitetemTextaussc
+hnitt verstehen,
+analysieren und
+interpretieren
+
+Seite 169
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+4
+
+12
+
+4
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Rezeption
+
+Die Lernenden können:
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+•
+
+5
+•
+
+4
+
+7
+
+4
+
+8
+
+in überblickbaren Sachinformationen über alltagsoder berufsbezogene Themen die Hauptaussagen
+und Einzelinformationen erkennen (z.B. technische
+Anleitungen zur Bedienung von Geräten verstehen
+oder die Hauptpunkte von Radionachrichten
+erfassen)
+Reden oder Gespräche vorwiegend aus dem
+eigenen Fachgebiet verstehen, wenn deutlich und in
+der Standardsprache gesprochen wird
+
+•
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+
+•
+
+Didaktisch aufbereitete
+Zeitungs- und
+Zeitschriftenbeiträge,
+Kurzgedichte, Liedtexte
+
+•
+
+Fragen/Antworten,
+Konjugationsdrill,
+Erzählübungen,
+Satztransformationen
+Kurzpräsentationen, Vorträge
+Vorstellung von Liedern und
+italienischen Spezialitäten
+
+1.2. Leseverstehen
+
+•
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+2.1. Mündliche Produktion
+
+•
+•
+
+4
+•
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren
+und Nachfragen beantworten
+
+•
+
+•
+•
+
+Komplexere Dokumente im
+Lehrmittel
+Originaldokumente wie
+Kurzfilme, Radio-und
+Fernsehclips
+
+IDAF / Hinweise /
+Empfehlungen
+
+•
+
+Radio-und Fernsehclips
+online recherchieren,
+
+Seite 170
+
+Lehrplan Wirtschaftsmittelschule 2023
+2.2. Mündliche Interaktion
+
+•
+
+•
+
+4
+
+•
+
+•
+•
+
+2.3.
+4
+
+4
+
+8
+
+Sprachmittlung/Medi
+ation (Begriff gemäss
+GER): mündlich aus
+der eigenen oder der
+Zielsprache
+
+3. Schriftliche
+Produktion und
+Interaktion
+
+•
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen, Strukturen) so
+flexibel und korrekt einsetzen, dass sich die
+Lernenden ohne allzu störende Pausen der Situation
+und dem Gegenüber angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche
+Meinungen ausdrücken und Informationen
+austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und
+Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen
+zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist, oder sich beschweren)
+
+•
+
+wichtige Aussagen zu Themen von persönlichem
+oder aktuellem Interesse (z.B. den Wetterbericht
+oder technische Anweisungen) anderen Personen, je
+nach Situation, in der eigenen oder der Zielsprache
+mit einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+•
+
+•
+
+•
+•
+
+•
+
+Diskussionen zu aktuellen
+Themen
+Dialoge und Rollenspiele in
+Gruppen (Termine
+besprechen, geschäftliche
+Verabredungen)
+Simulation
+Bewerbungsgespräch
+Vermutungen über die
+persönliche und berufliche
+Zukunft anstellen
+(Horoskope, Pläne, Wünsche,
+etc.)
+
+•
+
+IKA: Podcasts von
+Bewerbungsgesprächen
+/ Peer-Feedback als
+Podcast auf Schulserver
+
+praxis- und
+grammatikorientierte
+Übersetzungen
+Zusammenfassungen und
+Vereinfachungen von
+Informationen
+
+•
+
+Vergleich mit
+Muttersprache
+
+Die Lernenden können:
+
+Seite 171
+
+Lehrplan Wirtschaftsmittelschule 2023
+3.1. Schriftliche Produktion
+
+•
+•
+•
+
+die Regeln der Rechtschreibung, Grammatik und
+Textgestaltung so anwenden, dass die Texte
+verständlich sind
+zu vertrauten Themen einfache,
+zusammenhängende Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben
+und Handlungen zu begründen
+
+•
+•
+
+4
+•
+
+•
+•
+•
+3.2. Schriftliche Interaktion
+
+4
+4
+
+•
+•
+
+3
+
+Sprachenlernen mittels Checklisten und Einträgen im
+Dossier in ihrem Sprachenportfolio evaluieren
+mit Hilfe des Sprachenportfolios und mit
+Unterstützung der Lehrperson Ziele zu ihren
+sprachlichen Kompetenzen formulieren und
+Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+•
+
+Selbstevaluation mit
+Checklisten in Lehrmitteln
+Bewusstwerdung der
+Bedeutung des
+Spracherwerbs
+Erkennen und Verbesserung
+von Fehlern
+
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu
+erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+•
+
+4.1. Selbstevaluation
+
+•
+
+1
+
+4.3. Produktionsstrategien
+
+•
+•
+
+1
+
+Briefe nach Inhaltsvorgaben
+Schriftliche Anliegen äussern
+und beantworten
+
+Die Lernenden können:
+
+•
+
+4
+
+•
+•
+
+4. Sprachreflexion und
+Strategien
+
+•
+4
+
+in Briefen und Mitteilungen einfache Informationen
+von unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+fortgeschrittener
+Konjugationsdrill,
+Satztransformationen
+Repetierendes Vertiefen der
+wichtigsten
+Grammatikthemen (Komplexe
+nominale und verbale
+Strukturen, Futur I und II,
+Plusquamperfekt, Konditional,
+Imperativ, Gerundium,
+Präpositionen,
+Doppelpronomina)
+Kurze Texte wie
+Zusammenfassungen,
+Stellungsnahmen; Einstieg in
+Diskussionen
+Kurzprotokolle von
+Gesprächen
+Erzählübungen
+Bewerbungsdossiers
+
+•
+•
+
+•
+•
+
+Synonyme, Antonyme,
+Wortdefinitionen,
+Paraphrasen,
+Wortfelderschliessungen
+Stab- und Merkreime,
+filastrocche, Gedichte,
+einfache Sprachspiele
+Erstellen von
+Checklisten/Mind-Maps als
+Vorbereitung von schriftlichen
+oder mündlichen Beiträgen
+
+Seite 172
+
+Lehrplan Wirtschaftsmittelschule 2023
+4.4. Interaktionsstrategien
+4
+
+4
+
+5. Soziokulturelle
+Merkmale
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventio
+nen
+
+4
+
+4
+
+12
+
+4
+
+1
+
+4
+
+•
+•
+•
+
+1
+
+2
+
+•
+
+6. Kultur und
+interkulturelle
+Verständigung
+
+•
+
+•
+
+1
+
+•
+•
+•
+•
+
+Versch. Artikel
+Videosequenzen
+Sprichwörter
+Gedichte
+
+•
+
+Sinn und Zweck der
+italienische
+Alltagsgesten
+
+•
+
+Erstellen einer
+Linksammlung auf
+Schulserver
+
+•
+
+Recherche im Internet
+
+•
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und
+der eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+die wichtigsten Höflichkeitskonventionen anwenden
+(z.B. die formalen Anredeformen, korrekte Dankesund Grussformeln)
+
+6.1. Persönliches und
+berufliches Umfeld
+
+•
+
+Erfahrungen aus ihrem gewohnten Umfeld mit
+Berichten über ähnliche Ereignisse oder Situationen
+aus fremden Kulturen vergleichen
+
+•
+
+Erfahrungsbericht nach
+Sprachaufenthalt
+
+6.2. Zeitgeschehen und
+Medien
+
+•
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der
+Sachverhalte in der eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+•
+
+•
+
+Presse und elektronische
+Medien
+Die Presselandschaft der
+italienischen Schweiz und
+Italiens im Vergleich
+Aufbau eines Zeitungsartikels
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+•
+•
+•
+
+Werbespots
+Traditionen und Feste
+Stadt/Land-Gesellschaft
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von
+Wissenschaft, Umwelt und Kultur erkennen
+
+•
+•
+
+Kurze Dokumentarfilme
+Lektüre von Zeitungen
+
+6.3. Wirtschaft und
+Gesellschaft
+
+4
+
+Gebrauch und
+Bedeutung des
+kritischen Denkens
+
+Die Lernenden können:
+
+•
+
+1
+
+•
+
+•
+
+Rollenspiele basierend auf
+Dialogen / Kurzdramen oder
+Erzähltexten
+Rollenspiele Geschäftsleben:
+Telefongespräche, EmailBerichte
+Notizen am Telefon
+
+•
+
+Die Lernenden können:
+
+1
+
+4
+
+einfache Gespräche über vertraute oder persönlich
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+•
+
+•
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+•
+
+•
+
+Seite 173
+
+Lehrplan Wirtschaftsmittelschule 2023
+6.6. Literatur und andere
+Künste
+
+•
+•
+
+4
+
+8
+
+•
+
+kürzere literarische Texte, Comics und Lieder lesen
+und beschreiben sowie persönliche Reaktionen
+darauf formulieren
+Beispiele aus bildender Kunst und Film nach
+Anleitung beschreiben sowie Beobachtungen und
+Eindrücke dazu formulieren
+Werke im gesellschaftlichen und geschichtlichen
+Umfeld einordnen
+
+•
+•
+
+•
+
+•
+
+Schwierigere vereinfachte
+Belletristik
+Kurzgeschichten/Erzählungen
+(z.B. Baricco, Ammaniti),
+Krimis, Kurzromane,
+Theaterstücke, Hörspiele
+Literaturverfilmungen, Film als
+Spiegel sozialer Realitäten
+(Neorealismo in Auszügen:
+Rossellini, De Sica, Visconti,
+Fellini)
+Musica leggera (Festival di
+Sanremo)
+
+Seite 174
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+5
+
+23
+
+5
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Rezeption
+
+Die Lernenden können:
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+•
+
+9
+•
+
+5
+
+14
+
+5
+
+8
+
+5
+
+•
+
+Authentische Dokumente
+(z.B. Filme, Kurzhörspiele,
+Sketches Radio-und
+Fernsehreportagen)
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+
+•
+•
+
+Lesetexte in Lehrmittel
+Mittlere bis längere
+Originaltexte aus der Praxis
+(Zeitungsnachrichten,
+Werbung, Wirtschaft)
+
+•
+
+Selbstständige
+Recherche im Internet;
+Auswahl von geeigneten
+Texten
+
+•
+
+Konjugationsdrill,
+Satztransformationen
+Kurzpräsentationen, Vorträge
+Vorstellung von Liedern,
+Filmen, Zeitungsartikeln;
+Einführung in die besonderen
+Merkmal eder Regionen
+Italiens und der Südschweiz
+(Monumente,
+Persönlichkeiten, Kulinarik)
+
+•
+
+Erstellen von kurzen
+Audiobeiträgen/Podcast
+s
+
+•
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+2.1. Mündliche Produktion
+
+•
+
+•
+
+IDAF / Hinweise /
+Empfehlungen
+
+in überblickbaren Sachinformationen über alltagsoder berufsbezogene Themen die Hauptaussagen
+und Einzelinformationen erkennen (z.B. technische
+Anleitungen zur Bedienung von Geräten verstehen
+oder die Hauptpunkte von Radionachrichten
+erfassen)
+Reden oder Gespräche vorwiegend aus dem
+eigenen Fachgebiet verstehen, wenn deutlich und in
+der Standardsprache gesprochen wird
+
+1.2. Leseverstehen
+
+•
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren
+und Nachfragen beantworten
+
+•
+
+Seite 175
+
+Lehrplan Wirtschaftsmittelschule 2023
+2.2. Mündliche Interaktion
+
+•
+
+•
+
+5
+
+•
+
+•
+•
+
+2.3.
+5
+
+5
+
+10
+
+Sprachmittlung/Medi
+ation (Begriff gemäss
+GER): mündlich aus
+der eigenen oder der
+Zielsprache
+
+•
+
+•
+
+wichtige Aussagen zu Themen von persönlichem
+oder aktuellem Interesse (z.B. den Wetterbericht
+oder technische Anweisungen) anderen Personen, je
+nach Situation, in der eigenen oder der Zielsprache
+mit einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+•
+
+3. Schriftliche
+Produktion und
+Interaktion
+
+Die Lernenden können:
+
+3.1. Schriftliche Produktion
+
+•
+•
+
+5
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen, Strukturen) so
+flexibel und korrekt einsetzen, dass sich die
+Lernenden ohne allzu störende Pausen der Situation
+und dem Gegenüber angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche
+Meinungen ausdrücken und Informationen
+austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und
+Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen
+zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist, oder sich beschweren)
+
+•
+
+die Regeln der Rechtschreibung, Grammatik und
+Textgestaltung so anwenden, dass die Texte
+verständlich sind
+zu vertrauten Themen einfache,
+zusammenhängende Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben
+und Handlungen zu begründen
+
+•
+
+•
+
+•
+•
+
+•
+•
+•
+
+Diskussionen zu aktuellen
+Themen
+Dialoge und Rollenspiele in
+Gruppen
+
+s. 2.1.
+
+praxis- und
+grammatikorientierte
+Übersetzungen
+Zusammenfassungen und
+Vereinfachungen von
+Informationen
+
+s. 2.1.
+
+Konjugationsdrill als
+Repetition,
+Satztransformationen
+Kurze Texte wie
+Zusammenfassungen,
+Stellungsnahmen; Einstieg in
+Diskussionen
+Kurzprotokolle von
+Diskussionen oder
+Gesprächen
+Erzählübungen
+Verschiedene Textsorten
+
+Seite 176
+
+Lehrplan Wirtschaftsmittelschule 2023
+3.2. Schriftliche Interaktion
+
+•
+
+5
+
+5
+
+•
+
+1
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+4.1. Selbstevaluation
+
+•
+•
+
+5
+•
+4.2. Rezeptionsstrategien
+
+5
+
+•
+
+•
+•
+4.3. Produktionsstrategien
+
+•
+•
+
+5
+
+4.4. Interaktionsstrategien
+5
+
+in Briefen und Mitteilungen einfache Informationen
+von unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+•
+•
+•
+•
+
+Sprachenlernen mittels Checklisten und Einträgen im
+Dossier in ihrem Sprachenportfolio evaluieren
+mit Hilfe des Sprachenportfolios und mit
+Unterstützung der Lehrperson Ziele zu ihren
+sprachlichen Kompetenzen formulieren und
+Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+•
+•
+
+•
+•
+•
+
+Handelskorrespondenz:
+Anfragen und Buchungen im
+Tourismusbereich
+Erstellen eines
+Reiseprogramms mit
+Buchung/Absage, Fragen, u.ä.
+
+Selbstevaluation mit
+Checklisten in Lehrmitteln
+Bewusstwerdung der
+Bedeutung des
+Spracherwerbs
+Erkennen und Verbesserung
+von Fehlern
+
+eine Vielfalt von Verstehensstrategien einsetzen
+(z.B. beim Hören und Lesen Schlüsselwörter
+erkennen oder Wörter aus dem Kontext
+erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als
+Lernhilfen adäquat anwenden
+
+•
+
+•
+
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu
+erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+•
+
+einfache Gespräche über vertraute oder persönlich
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+•
+
+•
+•
+
+•
+
+In Anlehnung an
+Verstehens- und
+Lesestrategien in der
+Erstsprache (Deutsch)
+Linksammlung
+elektronischer Lernhilfen
+auf Schul-Server
+
+Synonyme, Antonyme,
+Wortdefinitionen,
+Paraphrasen,
+Wortfelderschliessungen
+Stab- und Merkreime,
+filastrocche, Gedichte,
+Sprachspiele generell
+Erstellen von Mind-Maps als
+Vorbereitung von schriftlichen
+oder mündlichen Beiträgen
+
+•
+
+•
+
+Querverweise auf
+andere romanische
+Sprachen (Französisch,
+Spanisch)
+Deutsch / IDPA
+
+Rollenspiele basierend auf
+Dialogen / Kurzdramen oder
+Erzähltexten
+Rollenspiele Geschäftsleben:
+Telefongespräch/-konferenz,
+Notizen am Telefon, Szenen
+im Grossraumbüro
+
+•
+
+s. 4.2.
+
+Seite 177
+
+Lehrplan Wirtschaftsmittelschule 2023
+5
+
+6
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventio
+nen
+
+5
+
+5
+
+5
+
+5. Soziokulturelle
+Merkmale
+
+6
+
+6. Kultur und
+interkulturelle
+Verständigung
+
+Die Lernenden können:
+•
+
+•
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und
+der eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+die wichtigsten Höflichkeitskonventionen anwenden
+(z.B. die formalen Anredeformen, korrekte Dankesund Grussformeln)
+
+•
+
+•
+
+•
+
+Evt. Videoaufnahmen
+von Rollenspielen
+zwecks Visionierung/
+Besprechung
+
+Die Lernenden können:
+
+6.1. Persönliches und
+berufliches Umfeld
+
+•
+
+Erfahrungen aus ihrem gewohnten Umfeld mit
+Berichten über ähnliche Ereignisse oder Situationen
+aus fremden Kulturen vergleichen
+
+•
+
+Erfahrungsbericht nach
+Sprachaufenthalt
+
+6.2. Zeitgeschehen und
+Medien
+
+•
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der
+Sachverhalte in der eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+•
+
+Presse und elektronische
+Medien
+Die Presselandschaft der
+italienischen Schweiz und
+Italiens im Vergleich
+Aufbau eines Zeitungsartikels
+
+•
+
+Umgang mit div.
+Elektronischen Medien
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+•
+
+Wirtschaft, organisierte
+Kriminalität & Korruption
+Die moderne italienische
+Gesellschaft
+(Gleichstellungsfragen; die
+Familie im Wandel; Tradition
+und Gegenwart)
+Sachbücher/Reportagen in
+Auszügen (z.B. Arbeitswelt:
+Nove, Mi chiamo Roberta…)
+La questione meridionale
+(Nord-Süd-Gefälle)
+Problematik des Meridione
+(Jugend, Arbeit, u.ä.)
+
+•
+
+Vergleiche mit
+Wirtschafts- und
+Arbeitswelt in der
+Deutschschweiz bzw.
+der italienischsprachigen
+Schweiz
+
+•
+
+Parallelen zu
+Geschichte/Staatkundeu
+nterricht
+
+5
+•
+6.3. Wirtschaft und
+Gesellschaft
+
+•
+
+•
+5
+
+•
+•
+
+•
+
+•
+•
+•
+
+6.4. Staat und Recht
+
+•
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit ähnlichen
+Erscheinungen in Ländern der Zielsprache
+vergleichen
+
+•
+
+Verständnis für die historische
+Bedingtheit der Prima bzw.
+Seconda Repubblica
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+•
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von
+Wissenschaft, Umwelt und Kultur erkennen
+
+•
+
+Kurze Dokumentarfilme,
+Lektüre von Zeitungen
+Sachbücher in Auszügen
+
+5
+
+5
+
+Simulation Restaurant /
+Geschäftsessen: Bezahlung
+am Ende, Verhaltenskodex
+u.ä.
+Aberglaube, regionale
+Unterschiede
+
+•
+
+Seite 178
+
+Lehrplan Wirtschaftsmittelschule 2023
+6.6. Literatur und andere
+Künste
+
+•
+•
+
+5
+•
+
+kürzere literarische Texte, Comics und Lieder lesen
+und beschreiben sowie persönliche Reaktionen
+darauf formulieren
+Beispiele aus bildender Kunst und Film nach
+Anleitung beschreiben sowie Beobachtungen und
+Eindrücke dazu formulieren
+Werke im gesellschaftlichen und geschichtlichen
+Umfeld einordnen
+
+•
+
+•
+
+Kurzgeschichten/Erzählungen,
+und Novellen, Krimis,
+Romane, Theaterstücke,
+Hörspiele
+Literaturverfilmungen, Film als
+Kunstform und Spiegel
+sozialer Realitäten (Benigni,
+Tornatore, Giordana, Özpetek,
+Sorrentino)
+
+•
+
+Basale Element der
+Filmanalyse
+
+Seite 179
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+6
+
+10
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Rezeption
+
+Die Lernenden können:
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+•
+
+4
+•
+
+6
+
+6
+
+6
+
+6
+
+6
+
+in überblickbaren Sachinformationen über alltagsoder berufsbezogene Themen die Hauptaussagen
+und Einzelinformationen erkennen (z.B. technische
+Anleitungen zur Bedienung von Geräten verstehen
+oder die Hauptpunkte von Radionachrichten
+erfassen)
+Reden oder Gespräche vorwiegend aus dem
+eigenen Fachgebiet verstehen, wenn deutlich und in
+der Standardsprache gesprochen wird
+
+•
+
+Authentische Dokumente
+(z.B. Filme, Kurzhörspiele,
+Sketches Radio-und
+Fernsehreportagen)
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+
+•
+•
+
+Lesetexte in Lehrmittel
+Mittlere bis längere
+Originaltexte aus der Praxis
+(Zeitungsnachrichten,
+Werbung, Wirtschaft,
+literarische Texte)
+
+•
+
+Repetierendes Vertiefen der
+wichtigsten
+Grammatikthemen
+Satztransformationen
+Kurzpräsentationen, Vorträge
+Vorstellung von
+Zeitungsartikeln
+
+1.2. Leseverstehen
+
+•
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+2.1. Mündliche Produktion
+
+•
+•
+
+3
+•
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren
+und Nachfragen beantworten
+
+•
+•
+•
+
+IDAF / Hinweise /
+Empfehlungen
+
+•
+
+Selbstständige
+Recherche im Internet;
+Auswahl von geeigneten
+Texten
+
+Seite 180
+
+Lehrplan Wirtschaftsmittelschule 2023
+2.2. Mündliche Interaktion
+
+•
+
+•
+
+6
+
+2
+
+•
+
+•
+•
+
+2.3.
+6
+
+1
+
+6
+
+6
+
+Sprachmittlung/Medi
+ation (Begriff gemäss
+GER): mündlich aus
+der eigenen oder der
+Zielsprache
+
+•
+
+wichtige Aussagen zu Themen von persönlichem
+oder aktuellem Interesse (z.B. den Wetterbericht
+oder technische Anweisungen) anderen Personen, je
+nach Situation, in der eigenen oder der Zielsprache
+mit einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+•
+
+Die Lernenden können:
+
+3.1. Schriftliche Produktion
+
+•
+
+•
+4
+
+•
+
+3. Schriftliche
+Produktion und
+Interaktion
+
+•
+
+6
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen, Strukturen) so
+flexibel und korrekt einsetzen, dass sich die
+Lernenden ohne allzu störende Pausen der Situation
+und dem Gegenüber angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche
+Meinungen ausdrücken und Informationen
+austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und
+Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen
+zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist, oder sich beschweren)
+
+die Regeln der Rechtschreibung und Textgestaltung
+so anwenden, dass die Texte verständlich sind
+zu vertrauten Themen einfache,
+zusammenhängende Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben
+und Handlungen zu begründen
+
+•
+
+•
+
+•
+•
+•
+
+•
+•
+•
+
+Diskussionen zu aktuellen
+Themen
+Dialoge und Rollenspiele in
+Gruppen
+
+•
+
+Podcastmitschnitt von
+Diskussionen
+
+praxis- und
+grammatikorientierte
+Übersetzungen
+Zusammenfassungen und
+Vereinfachungen von
+Informationen
+
+Satztransformationen auf
+fortgeschrittenem Niveau
+Repetierendes Vertiefen der
+wichtigsten
+Grammatikthemen
+Kurze Texte wie
+Zusammenfassungen,
+Stellungsnahmen; Einstieg in
+Diskussionen
+Kurzprotokolle von
+Diskussionen oder
+Gesprächen
+Erzählübungen
+Verschiedene Textsorten
+
+Seite 181
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+6
+
+2
+
+6
+
+4
+
+3.2. Schriftliche Interaktion
+
+•
+•
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+4.1. Selbstevaluation
+
+•
+•
+
+6
+
+1
+•
+4.2. Rezeptionsstrategien
+
+6
+
+•
+
+•
+•
+4.3. Produktionsstrategien
+
+•
+•
+
+6
+
+1
+
+4.4. Interaktionsstrategien
+6
+
+6
+
+in Briefen und Mitteilungen einfache Informationen
+von unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+•
+•
+•
+•
+
+2
+
+5. Soziokulturelle
+Merkmale
+
+Sprachenlernen mittels Checklisten und Einträgen im
+Dossier in ihrem Sprachenportfolio evaluieren
+mit Hilfe des Sprachenportfolios und mit
+Unterstützung der Lehrperson Ziele zu ihren
+sprachlichen Kompetenzen formulieren und
+Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+•
+
+Diskussionsforen
+
+•
+
+Selbstevaluation mit
+Checklisten in Lehrmitteln
+Erkennen und Verbesserung
+von Fehlern
+Selbsteinschätzung anhand
+von CELI/PLIDA
+
+•
+•
+
+eine Vielfalt von Verstehensstrategien einsetzen
+(z.B. beim Hören und Lesen Schlüsselwörter
+erkennen oder Wörter aus dem Kontext
+erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als
+Lernhilfen adäquat anwenden
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu
+erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+•
+
+einfache Gespräche über vertraute oder persönlich
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+•
+
+•
+•
+
+•
+
+Synonyme, Antonyme,
+Wortdefinitionen,
+Paraphrasen,
+Wortfelderschliessungen
+Stab- und Merkreime,
+filastrocche, Gedichte,
+Sprachspiele generell
+Erstellen von Mind-Maps als
+Vorbereitung von schriftlichen
+oder mündlichen Beiträgen
+
+•
+
+IKA
+
+•
+
+In Anlehnung an
+Verstehens- und
+Lesestrategien in der
+Erstsprache (Deutsch)
+
+•
+
+Querverweise auf
+andere romanische
+Sprachen (Französisch,
+Spanisch)
+
+Rollenspiele basierend auf
+Dialogen / Kurzdramen oder
+Erzähltexten
+Rollenspiele Geschäftsleben:
+Telefongespräch/-konferenz,
+
+Die Lernenden können:
+
+Seite 182
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+6
+
+7
+
+6
+
+2
+
+6
+
+6. Kultur und
+interkulturelle
+Verständigung
+
+Die Lernenden können:
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+•
+
+6.6. Literatur und andere
+Künste
+
+•
+
+5
+
+•
+•
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von
+Wissenschaft, Umwelt und Kultur erkennen
+
+•
+
+kürzere literarische Texte, Comics und Lieder lesen
+und beschreiben sowie persönliche Reaktionen
+darauf formulieren
+Beispiele aus bildender Kunst und Film nach
+Anleitung beschreiben sowie Beobachtungen und
+Eindrücke dazu formulieren
+Werke im gesellschaftlichen und geschichtlichen
+Umfeld einordnen
+
+•
+
+•
+
+•
+•
+
+Kurze Dokumentarfilme,
+Lektüre von Zeitungen
+Sachbücher in Auszügen
+Kurzgeschichten/Erzählungen
+und Novellen, Krimis,
+Romane, Theaterstücke:
+Gruppenlektüre/-diskussion
+Literaturverfilmungen, Film als
+Kunstform
+Musica
+
+5. Sprachzertifikat (freiwillig)
+Die Kaufleute haben die Möglichkeit, ihre Italienischkenntnisse in speziellen Diplomvorbereitungskursen zu vertiefen und ein international anerkanntes
+Sprachdiplom auf Niveau B1/B2 (letzteres vor allem für Kaufleute mit muttersprachlichem Hintergrund) zu erwerben (PLIDA/CELI).
+
+Seite 183
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Fach Spanisch
+1. Allgemeines
+Grundlagen
+
+- Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+- Rahmenlehrplan für die Berufsmaturität 2012
+1. Sem.
+
+Lektionenverteilung
+Schlussprüfung
+
+3
+keine
+
+2. Sem.
+3
+
+3. Sem.
+3
+
+4. Sem.
+
+5. Sem.
+
+3
+
+Einbezug in Abschlusszertifikate
+
+3
+
+6. Sem.
+3
+
+nein
+
+2. Allgemeine Bildungsziele
+Der Spanischunterricht befähigt die Lernenden sich in der Zielsprache auszudrücken und andere zu verstehen, um sich in der spanischsprachigen Welt
+zurechtzufinden.
+Dem Einblick in verschiedene Kulturen wird im Spanischunterricht auf sehr vielseitige Art Rechnung getragen, zumal die spanischen Sprachgebiete zahlreiche,
+sehr unterschiedliche Kulturen umfassen.
+Das Beherrschen der spanischen Sprache mit dem entsprechenden Fachwortschatz eröffnet vielfältige Möglichkeiten in Bezug auf weitere Ausbildung, Praktikum
+und Beruf und im Hinblick auf ein weiterführendes Studium.
+Der Spanischunterricht erleichtert den Absolventinnen und Absolventen der HMS den Erwerb internationaler Sprachdiplome. Die Lernenden verfügen über die
+sprachlichen Instrumente, welche das Erreichen von Niveau B1 des Europäischen Sprachenportfolios ermöglichen. Besonders leistungsfähige Studierende
+können das Niveau B2 erreichen.
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+•
+•
+
+Strategien: Wirksame Techniken des Spracherwerbs und der Kommunikation entwickeln
+Interessen: Tagesaktualitäten und ihre kulturellen, wirtschaftlichen, ökologischen und politischen Zusammenhänge mit Aufmerksamkeit verfolgen und
+reflektieren
+
+Seite 184
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+4. Lerngebiete und fachliche Kompetenzen
+Sem.
+
+Richtwerte
+Lektionen
+
+1.
+
+60
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Hören / Verstehen
+
+Die Lernenden können
+•
+
+2. Sprechen
+
+einfache spanisch gesprochene Anweisungen und
+Erklärungen verstehen.
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+•
+•
+
+Anweisungen der Lehrkraft
+Hörverständnis aus dem
+Lehrbuch
+
+•
+
+Ausspracheübungen
+(Zungenbrecher, Lieder,
+Reime)
+Auf einfache Fragen
+antworten
+Sich oder andere vorstellen
+Lehrbuchtexte, einfache
+Dialoge
+
+Die Lernenden können
+•
+•
+
+spanische Wörter korrekt aussprechen.
+einfache Aussagen über sich selbst und andere
+machen.
+
+•
+•
+•
+
+3. Lesen
+
+Die Lernenden können
+•
+
+4. Schreiben
+
+einfache Sätze verstehen und korrekt lesen.
+
+•
+
+Lehrbuchtexte, Dialoge
+
+•
+
+E-Mails, SMS
+
+•
+
+Nominale und verbale
+Strukturen, Adjektive, einige
+Pronomen
+
+Die Lernenden können
+•
+
+5. Grammatik
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+kurze informelle Mitteilungen und Dialoge verfassen.
+
+Die Lernenden können
+•
+
+einfachste grammatikalische Strukturen erkennen
+und anwenden.
+
+Seite 185
+
+Lehrplan Wirtschaftsmittelschule 2023
+6. Wortschatz
+
+Die Lernenden können
+•
+
+7. Kultur
+
+ca. 300 Wörter verstehen und anwenden.
+
+•
+
+Wortschatzübungen
+
+Lernstrategien
+Vergleich und Erschliessung
+über andere Fremdsprachen
+(Französisch, Englisch,
+Italienisch)
+Umgang mit dem
+Wörterbuch
+
+•
+
+Speisekarte, Öffnungszeiten
+
+Vergleiche mit anderen
+Kulturen
+
+Die Lernenden können
+•
+
+ausgewählte Aspekte der spanischsprachigen Welt
+mit anderen Kulturen vergleichen.
+
+Seite 186
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+2.
+
+51
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Hören / Verstehen
+
+Die Lernenden können
+•
+•
+
+2. Sprechen
+
+Sem.
+
+Lerngebiete und
+Teilgebiete
+
+einfache Texte verstehen und korrekt lesen
+
+•
+
+Lehrbuchtexte, Dialoge,
+einfache Texte aus dem Alltag
+
+kurze Texte verfassen
+
+•
+•
+
+Tagebucheintrag
+einfache Beschreibungen
+
+einfache grammatikalische Strukturen erkennen und
+anwenden.
+
+•
+•
+•
+
+erste Vergangenheitszeit
+weitere Pronomen
+Verlaufsform
+
+ca. 600 Wörter verstehen und anwenden.
+
+•
+
+Lehrbuchvokabular erarbeiten,
+anwenden und erweitern
+
+•
+
+Videosequenzen, einfache
+Artikel, Werbung, Flyer
+
+Die Lernenden können
+•
+
+Richtwerte
+Lektionen
+
+einfache Dialoge, Monologe,
+Tandemübungen, Rollenspiele
+(z.B. Telefongespräche)
+
+Die Lernenden können
+•
+
+7. Kultur
+
+•
+
+Die Lernenden können
+•
+
+6. Wortschatz
+
+einfache Alltagsgespräche mit korrekter Aussprache
+führen.
+
+Die Lernenden können
+•
+
+5. Grammatik
+
+Hörverstehensübungen
+
+Die Lernenden können
+•
+
+4. Schreiben
+
+•
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können
+•
+
+3. Lesen
+
+einfachen Alltagsgesprächen folgen.
+auditiv erhaltene Informationen zur Lösung einer
+weiterführenden Aufgabe verarbeiten.
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+sich mit Dokumenten aus der spanischsprachigen
+Kultur auseinandersetzen.
+Fachliche Kompetenzen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Seite 187
+
+Lehrplan Wirtschaftsmittelschule 2023
+3
+
+60
+
+1. Hören
+
+Die Lernenden können
+•
+•
+
+2. Sprechen
+
+anspruchsvollere Dialoge und
+Tandemübungen
+
+einfache Texte über Kultur, Wirtschaft und
+Geschichte verstehen.
+
+•
+
+Lehrbuchtexte, adaptiertes
+Material, Lecturas fáciles
+
+komplexere Texte verfassen.
+
+•
+•
+•
+
+Zusammenfassungen
+Beschreibungen
+kurze Berichte
+
+anspruchsvollere Strukturen anwenden.
+
+•
+•
+
+Vergangenheitszeiten
+doppelte Pronomen
+
+•
+•
+•
+
+Wortschatzübungen
+Lehrbuch
+Lektüre
+
+•
+•
+•
+•
+
+Filmmaterial
+Interviews
+Zeitungsartikel
+Sachtexte
+
+Die Lernenden können
+•
+
+7. Kultur
+
+•
+
+Die Lernenden können
+•
+
+6. Wortschatz
+
+zunehmend komplexere Gedankengänge
+formulieren.
+
+Die Lernenden können
+•
+
+5. Grammatik
+
+einfache Hörverstehensaufgaben mit authentischem
+Material
+
+Die Lernenden können
+•
+
+4. Schreiben
+
+•
+
+Die Lernenden können
+•
+
+3. Lesen
+
+Alltagsgesprächen folgen.
+auditiv erhaltene Informationen zur Lösung einer
+weiterführenden Aufgabe angemessen verarbeiten.
+
+ca. 1000 Wörter korrekt anwenden.
+
+Die Lernenden können
+•
+
+sich zu typischen kulturellen und landeskundlichen
+Gegebenheiten äussern.
+
+Landeskunde (Regionen,
+Länder, Städte, soziale
+Realitäten)
+
+Seite 188
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+4
+
+45
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Hören
+
+Die Lernenden können
+•
+
+2. Sprechen
+
+szenische Spiele
+Diskussionen
+
+längere adaptierte und einfache authentische Texte
+verstehen.
+
+•
+•
+•
+•
+
+ECOS
+didaktisch bearbeitete
+Zeitungsartikel
+Gedichte
+Lieder
+
+Texte nach Inhaltsvorgaben verfassen.
+
+•
+•
+•
+
+Kurze Aufsätze
+Berichte
+Beschreibungen
+
+anspruchsvollere Strukturen korrekt anwenden.
+
+•
+•
+•
+•
+
+Präpositionen
+Futur
+Verbalperiphrasen
+Komparativ
+
+•
+
+Wortschatz systematisch
+verfestigen und erweitern
+
+•
+•
+•
+•
+
+Kurzfilme
+Podcasts
+Artikel
+Musik- und Tanzvideos
+
+Die Lernenden können
+•
+
+7. Kultur
+
+•
+•
+
+Die Lernenden können
+•
+
+6. Wortschatz
+
+eigene Ausdrucksformen entwickeln.
+
+Die Lernenden können
+•
+
+5. Grammatik
+
+anspruchsvollere
+Hörverstehensübungen mit
+authentischem Material
+
+Die Lernenden können
+•
+
+4. Schreiben
+
+•
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können
+•
+
+3. Lesen
+
+komplexere Tondokumente im Wesentlichen
+verstehen.
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+ca. 1500 Wörter aktiv verstehen und anwenden.
+
+Die Lernenden können
+•
+
+sich kontrastiv zu kulturellen Themen äussern.
+
+Verschiedene Musik- und
+Tanzstile erkennen und
+vergleichen
+
+Seite 189
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+5
+
+54
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Hören
+
+Die Lernenden können
+•
+
+2. Sprechen
+
+•
+•
+
+Lektürebesprechungen
+Kurzpräsentationen
+
+•
+•
+•
+•
+
+Kurzgeschichten
+Novelas gráficas
+Theaterstücke
+Zeitungs- und Internetartikel
+
+•
+•
+•
+
+Kurzaufsätze
+Leserbriefe
+Stellungnahmen
+
+•
+•
+•
+•
+
+Konjunktiv Präsens
+Nebensätze
+Futur
+Plusquamperfekt
+
+Aktuelle Themen,
+Tagesgeschehen aus Politik
+und Wirtschaft
+
+an Gesprächen und Diskussionen aktiv teilnehmen.
+
+ausgewählte literarische und nicht literarische
+Originaltexte verstehen.
+
+Selbständige
+Internetrecherchen
+
+Die Lernenden können
+•
+
+5. Grammatik
+
+authentische Beiträge aus
+Radio, Fernsehen und Internet
+
+Die Lernenden können
+•
+
+4. Schreiben
+
+•
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können
+•
+
+3. Lesen
+
+Originalbeiträge im Wesentlichen verstehen.
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Meinungsäusserungen zu verschiedenen Themen
+angemessen formulieren.
+
+Die Lernenden können
+•
+
+anspruchsvollere Strukturen korrekt anwenden.
+
+Vergleiche Französisch,
+Englisch
+
+Seite 190
+
+Lehrplan Wirtschaftsmittelschule 2023
+6. Wortschatz
+
+Die Lernenden können
+•
+
+7. Kultur
+
+ca. 2000 Wörter aktiv anwenden.
+
+•
+
+Wortschatzübungen
+(Wortfelder, Wortfamilien,
+Synonyme, Antonyme
+
+•
+•
+•
+•
+
+Dokumentarfilme
+Literatur
+Balladen
+Gedichte
+
+Die Lernenden können
+•
+
+sich zu verschiedenen kulturellen Themen auf
+differenzierterem Niveau äussern.
+
+Seite 191
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+6
+
+33
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Hören
+
+Die Lernenden können
+•
+
+2. Sprechen
+
+Nachrichten
+Reportagen
+Kurzfilme
+Spots
+Ausschnitte aus Telenovelas
+
+•
+•
+•
+•
+
+Debatten
+Vorträge
+Präsentationen
+Literaturbesprechungen
+
+•
+•
+•
+•
+•
+
+Romane
+Kurzgeschichten
+Drehbücher
+Kolumnen
+Kurzbiographien
+
+•
+•
+•
+•
+
+Handelskorrespondenz
+kreative Texte
+Filmanalyse
+Buchkritiken
+
+Analysieren
+unterschiedlicher
+Sprachregister (z.B.
+Jugendsprache, Dialekte)
+
+spontan oder vorbereitet in verschiedenen
+Gesprächssituationen Stellung nehmen.
+
+Die Lernenden können
+•
+
+4. Schreiben
+
+•
+•
+•
+•
+•
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können
+•
+
+3. Lesen
+
+im Detail Originalbeiträge verstehen.
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+literarische und nicht literarische Originaltexte
+verstehen.
+
+Persönlichkeiten aus Sport,
+Kultur, Wirtschaft, Politik
+
+Die Lernenden können
+•
+
+sich sprachlich korrekt ausdrücken und verschiedene
+Textsorten produzieren.
+
+Vergleiche Französisch,
+Deutsch
+
+Seite 192
+
+Lehrplan Wirtschaftsmittelschule 2023
+5. Grammatik
+
+Die Lernenden können
+•
+
+6. Wortschatz
+
+•
+•
+•
+
+Konditional
+Imperativ
+Vertiefen der bereits
+bekannten Themata
+
+•
+
+Übungen zur Verfestigung und
+Erweiterung
+
+•
+
+Vielfältiges aus Film, Kunst,
+Literatur, Geschichte, Politik,
+Musik, Presse
+
+Die Lernenden können
+•
+
+7. Kultur
+
+komplexe und idiomatisch korrekte Satzstrukturen
+anwenden.
+
+2500 - 3000 Wörter anwenden.
+
+Die Lernenden können
+•
+
+sich zu verschiedenen kulturspezifischen Themen
+differenziert äussern.
+
+Parallelen zu Geschichte,
+Bildnerisches Gestalten,
+politische Bildung, Wirtschaft
+
+Seite 193
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Fach Wirtschaftsgeografie
+1. Allgemeines
+Grundlagen
+
+- Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+- Rahmenlehrplan für die Berufsmaturität 2012
+1. Sem.
+
+Lektionenverteilung
+Schlussprüfung
+
+0
+keine
+
+2. Sem.
+0
+
+3. Sem.
+2
+
+4. Sem.
+
+5. Sem.
+
+2
+
+Einbezug in Abschlusszertifikate
+
+2
+
+6. Sem.
+2
+
+nein
+
+2. Allgemeine Bildungsziele
+Die Wirtschaftsgeographie untersucht die vielfältigen Zusammenhänge zwischen wirtschaftlichen Aktivitäten und ihrem grösseren gesellschaftlichen und
+naturräumlichen Kontext.
+Der Unterricht vermittelt Kenntnisse über Naturgegebenheiten, gesellschaftliche Verhältnisse und wichtige Institutionen auf globaler Ebene, mit besonderer
+Berücksichtigung der Schweiz. Er baut auf Grundlagen des Faches „Technik und Umwelt“ auf, und führt in analytischer wie in anschaulicher Weise in
+wirtschaftliche, soziale und ökologische Denkweisen ein. Damit befähigt er die Lernenden, sich in der modernen Welt zu orientieren, ihre Veränderungen zu
+analysieren, zu beurteilen und zu beeinflussen. Er trägt dazu bei, Verantwortung für die natürliche Umwelt zu entwickeln und anderen Kulturen mit Offenheit und
+Respekt zu begegnen.
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+•
+•
+•
+•
+
+Analytische Fähigkeiten: sich gezielt über aktuelle Vorgänge in der modernen Weltgesellschaft informieren können. Die verfügbaren Informationen,
+insbesondere statistische Daten, Karten, Aussagen von Betroffenen und Experten, zueinander in Beziehung setzen, um sich daraus ein tieferes
+Verständnis und Grundlagen für eine Beurteilung erarbeiten zu können.
+Reflexive Fähigkeiten: sich der unterschiedlichen kulturellen Hintergründe und Handlungsmöglichkeiten von anderen Akteuren und seiner selbst bewusst
+werden und dies im eigenen Urteilen und Handeln berücksichtigen. Dabei erkennen die Lernenden insbesondere auch die Chancen und Risiken der
+globalen wirtschaftlichen Entwicklung und ihre eigenen Handlungsmöglichkeiten.
+Nachhaltigkeitsorientiertes Denken: sich mit Fragen der Gerechtigkeit im Umgang mit Ressourcen und Entwicklungschancen auseinandersetzen und
+daraus Einsichten zugunsten einer verallgemeinerbaren Entwicklung gewinnen.
+Aspekte der Sozial- und Medienkompetenz: überlegter Umgang mit Informationsquellen und verschiedensten Darstellungsformen; höflich-taktvoller
+Umgang mit Gesprächspartnern und gewinnend-souveränes Auftreten vor einem Publikum.
+
+Seite 194
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Seite 195
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+3.
+
+20
+0
+(option
+al)
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können
+A. Visualisierung
+räumlicher Vorstellungen,
+Arbeit mit geographischen
+Daten und Modellen
+
+• mit thematischen und topografischen Karten arbeiten.
+• Luft- und Satellitenbilder interpretieren.
+• Einfache GIS-Anwendungen nutzen (AGIS, Google
+Earth)
+• Daten aus Karten lesen und Daten in Karten darstellen
+• Modelle erstellen, bearbeiten und beurteilen.
+
+Interpretation von thematischen
+und topographischen Karten.
+GPS, Fernerkundung, GIS
+Räumliche Daten und Statistiken
+
+Dieses Lernziel wird situativ
+während des ganzen SOG
+Flexibel umgesetzt.
+Spezifische Übungen (evtl.
+im Gelände) in den
+verschiedenen Lerngebieten.
+
+B. Kulturgeographische
+oder länderkundliche
+Grundlagen
+
+•
+
+Eine Ethnie, einen Staat oder eine Grossregion
+hinsichtlich klimatischer, naturräumlicher,
+demographischer, gesellschaftlicher, kultureller,
+wirtschaftlicher und politischer Aspekte analysieren.
+die im besprochenen Gebiet auftretenden Prozesse
+hinsichtlich ihrer Nachhaltigkeit beurteilen.
+
+Vernetzung des erworbenen
+Wissens im Rahmen eines
+konkreten kulturellen oder
+länderkundlichen Kontextes
+Anwendung der Prinzipien der
+Nachhaltigkeit an einem Beispiel
+
+Dieses Lernziel kann als
+eigener Block (integrative
+Fallstudie) oder situativ
+während des ganzen SOG
+Flexibel (kulturgeografische
+oder länderkundliche
+Aspekte mitberücksichtigen)
+umgesetzt werden.
+
+•
+0
+(option
+al)
+
+3.
+
+10
+
+Gruppenarbeit, Poster,
+Vorträge, Fachartikel
+problematische
+naturalistische oder
+geodeterministische
+Deutungen sollen sichtbar
+gemacht werden.
+1. Klimazonen,
+Landschaften, Vegetation
+Wirtschaftsweisen und
+Lebensraum
+
+•
+•
+•
+
+das lokale Klima anhand der globalen Meteorologie
+erklären.
+aus Klimadaten auf die anzutreffende Vegetation
+schliessen.
+sich exemplarisch mit den zentralen Typen von
+Wirtschaftsweisen und den damit einhergehenden
+Formen der Wahrnehmung, Nutzung und
+Veränderung des Lebensraumes auseinandersetzen.
+
+Klima und Vegetation nach
+Breitengraden, nach Höhenlage,
+Kontinentalität.
+Wahrnehmung, Nutzung und
+Veränderung des Lebensraumes
+im Laufe der kulturellen
+Entwicklung der Menschheit
+Klare Abgrenzung zum
+geodeterministischen Ansatz
+
+Zusammenspiel von
+Abstraktion und Anschauung
+In Frage stellen von
+Stereotypen und Vorurteilen;
+Filme.
+
+Seite 196
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+3.
+
+10
+
+2. Globale und lokale
+Perspektiven der
+wirtschaftlichen Nutzung
+von Rohstoffen und
+Energie
+
+•
+•
+
+•
+
+sich exemplarisch mit einer Auswahl wichtiger
+Grundgüter des Welthandels auseinandersetzen.
+die Konsequenzen der weltweiten Nutzung von
+Rohstoffen und Energie aufzeigen und ihre
+Bedeutung für die Wirtschaft der Schweiz
+abschätzen.
+Perspektiven und Szenarien zukünftiger Rohstoffund Energienutzungen erklären und beurteilen.
+
+Z.B. Produktion, Handel, Konsum
+diverser Grundgüter (Erdöl,
+Baumwolle, Reis, Fisch, Eisen
+usw.), sowie daraus erwachsende
+ökologische und soziale Folgen.
+Perspektiven und Szenarien
+zukünftiger Ressourcennutzung
+(z.B. ökologischer Fussabdruck,
+2000W-Gesellschaft, Peak Oil
+usw.).
+
+Recherche, Präsentation,
+Diskussion
+Exkursionen, Arbeit mit
+Modellen.
+
+Seite 197
+
+Lehrplan Wirtschaftsmittelschule 2023
+4.
+
+20
+
+Die Lernenden können
+3. Grundkonzepte der
+Wirtschaftsgeographie,
+wirtschaftlicher
+Strukturwandel
+
+•
+•
+
+•
+
+4.
+
+Grundkonzepte der
+Wirtschaftsgeographie (Bsp:
+Ressourcen, Produktion,
+Distribution, Sektoren,
+Standortfaktoren und
+Standortwahl, Standorttheorien,
+Standortförderung,
+Transportkosten, Lagerente,
+Zentralität; Wertschöpfungsketten,
+Konzentrationsprozesse, Handel
+und komparative Vorteile)
+Strukturwandel in verschiedenen
+Sektoren und Branchen (Bsp:
+Wirtschaftsstruktur der Schweiz;
+Industrialisierung und
+Desindustrialisierung,
+Tertiärisierung; Krisen,
+internationale Märkte und
+Verlagerung der Arbeitsplätze),
+Verkehrsinfrastruktur, Entstehung
+von Verkehrsnetzen, Neat, LSVA,
+usw.)
+Zusammenhang von lokalen und
+globalen Prozessen, sowie von
+verschiedenen lokalen Prozessen
+untereinander, durch
+wirtschaftliche und politische
+Beziehungen
+
+Geographische Aspekte von
+grundlegenden
+wirtschaftlichen Aktivitäten
+sowie von Grundbegriffen
+und Grundkonzepten der
+Ökonomie aufzeigen
+Arbeit mit Modellen,
+Abstraktionsleistungen
+Regionaler Bezug,
+Recherche, Präsentation,
+schriftliche Arbeit,
+Exkursionen,
+Interviewpartner.
+
+die aus den weltweiten wechselseitigen
+Abhängigkeiten entstehenden Probleme und
+Chancen, sowie das Handeln der daran beteiligten
+Akteure erkennen und analysieren.
+
+Aspekte des Welthandels und
+Auswirkungen der Globalisierung,
+(z.B.: komparative Vorteile, Terms
+of Trade, Abhängigkeiten,
+Regulation des Welthandels,
+Funktion von WTO, Weltbank und
+IMF, Arbeitsbedingungen, Fair
+Trade- und Ökolabels,
+Mikrofinanzdienstleistungen).
+Institutionelle Strukturen der
+Europäischen Union,
+Handelsstatistiken, bilaterale
+Verträge
+
+Fallstudien, Filmanalyse,
+Internetrecherche.
+
+12
+
+4. wirtschaftliche
+Verflechtungen, global und
+mit der EU
+
+4.
+
+Fachbegriffe und theoretische Konzepte zur Analyse
+wirtschaftsgeographischer Sachverhalte nutzen.
+sich exemplarisch in den Strukturwandel auf globaler
+und nationaler Ebene vertiefen, seine Ursachen,
+Zusammenhänge und seine Konsequenzen
+analysieren.
+die Raumwirksamkeit von Steuern, Subventionen und
+Lenkungsabgaben erkennen.
+
+8
+
+•
+
+Seite 198
+
+Lehrplan Wirtschaftsmittelschule 2023
+5.
+
+20
+
+Die Lernenden können
+5. Migration und
+Bevölkerungspolitik
+
+•
+
+•
+•
+10
+
+6. Entwicklungszusammenarbeit und nachhaltige
+Entwicklung
+
+10
+
+•
+•
+
+die unterschiedlichen Handlungsweisen der an der
+Migration beteiligten Akteure (Migranten, Behörden,
+NGOs, lokale Bevölkerung, Schlepper usw.) sowie ihr
+Zusammenspiel verstehen und kritisch beurteilen.
+bevölkerungspolitische Massnahmen exemplarisch
+erklären, beurteilen und deren Konsequenzen an
+einem Fallbeispiel aufzeigen.
+migrationspolitische Diskurse hinsichtlich Fakten und
+Vorurteilen, Emotionen und Ideologien analysieren
+und kritisch beurteilen.
+
+Migration: globale und lokale
+Aspekte (Bsp.: Push- und
+Pullfaktoren; Geschichte der
+Emigration und Immigration in der
+Schweiz; Asylwesen,
+Binnenmigration; globale
+Migrationsströme; kulturelle und
+soziale Integration, Konflikte;
+ethnische Minoritäten).
+Demographische Daten,
+Zeitreihen, historische Debatten
+und Ereignisse (z.B. Initiativen,
+internationale Abkommen)
+Perspektiven und Konsequenzen
+der demographischen
+Entwicklung,
+bevölkerungspolitische
+Massnahmen.
+
+Statistiken, Diagramme,
+Graphiken
+Filme, Gespräche mit
+Akteuren, Rollenspiele,
+Diskussionen, Migration in
+den Medien
+
+die wichtigsten wirtschaftlichen und gesellschaftlichen
+Probleme der Entwicklungsländer beurteilen.
+die unterschiedlichen Handlungsmöglichkeiten der
+Entwicklungszusammenarbeit erkennen.
+
+Probleme der Bevölkerung und
+der Behörden in Entwicklungsund Schwellenländern,
+Erklärungsmodelle und Theorien
+der Unterentwicklung, aktuelle
+Lösungsansätze und
+Entwicklungsperspektiven,
+Entwicklungszusammenarbeit.
+Macht- und Genderaspekte
+Eigene Sichtweisen und
+Handlungsmöglichkeiten
+reflektieren
+
+Filme, Interviews,
+Diskussionen, Rollenspiele.
+
+Seite 199
+
+Lehrplan Wirtschaftsmittelschule 2023
+6.
+
+20
+
+Die Lernenden können
+7. Landschaftswandel,
+Siedlungsentwicklung und
+Raumplanung
+
+•
+•
+•
+
+10
+
+8. Umgang mit Naturrisiken
+und Klimawandel
+
+•
+•
+
+10
+•
+
+die Entwicklung der Raumnutzung in der Schweiz
+analysieren, in Fallstudien raumordnungspolitische
+Prozesse verfolgen und sich ein Urteil bilden.
+den Prozess der Urbanisierung aus historischer und
+aktueller Perspektive verstehen.
+sich exemplarisch mit Raumnutzungsproblemen in
+anderen Ländern, insbesondere der Entwicklungsund Schwellenländer auseinandersetzen.
+
+Wandel der Flächennutzung in der
+Schweiz; Ursachen und Folgen.
+Auftrag und Instrumente der
+Raumplanung auf Ebene
+Gemeinde, Kanton und Bund.
+Aktuelle Probleme der
+Raumnutzung in der Schweiz und
+international (z.B.: Zersiedelung,
+Verlust des Kulturlandes,
+Tourismus und Brachflächen im
+Alpenraum, Slums, Megacities,
+Infrastrukturprojekte,
+Waldrodungen usw.)
+
+Recherche, Präsentation,
+schriftliche Arbeit
+Analysen von Karten,
+Zeitreihen und statistischen
+Daten
+Rollenspiel, Exkursionen
+
+sich in Fallstudien zu verschiedenen Naturgefahren
+und den Handlungsoptionen, Massnahmen und
+Kostenfolgen auseinandersetzen.
+den Einfluss des Klimawandels auf die
+verschiedenen Naturgefahren aufzeigen sowie die
+Argumentationsweisen von wissenschaftlichen
+Berichten und Massenmedien analysieren.
+sich kritisch mit dem Wissensstand über den
+anthropogenen Einfluss auf das Klima
+auseinandersetzen und Prognosen von Szenarien
+unterscheiden
+
+Ausgewählte Naturgefahren
+hinsichtlich Ursachen, Wirkungen
+und Folgen,
+Aspekte des Umgangs mit
+Naturrisiken (z.B.:
+Risikomanagement,
+Raumplanung, Vorsorge,
+Katastrophenhilfe,
+Versicherungen, Restrisiko,
+Umweltforschung, Politischer
+Umgang mit wissenschaftlichen
+Erkenntnissen, Wahrnehmung in
+den Massenmedien)
+
+Recherchen, Präsentationen,
+schriftliche Arbeiten.
+Analyse von Berichten und
+Artikeln, Rollenspiel,
+Argumentationsweisen.
+
+Seite 200
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Fach Naturwissenschaften
+1. Allgemeines
+Grundlagen
+
+- Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+- Rahmenlehrplan für die Berufsmaturität 2012
+1. Sem.
+
+Lektionenverteilung
+Schlussprüfung
+
+0
+keine
+
+2. Sem.
+0
+
+3. Sem.
+2
+
+4. Sem.
+
+5. Sem.
+
+2
+
+Einbezug in Abschlusszertifikate
+
+2
+
+6. Sem.
+2
+
+nein
+
+2. Allgemeine Bildungsziele
+Der naturwissenschaftliche Unterricht beinhaltet Biologie sowie Chemie und hat zum Ziel, die Neugier für alltägliche Phänomene zu wecken. Er schärft das
+Beobachten, Analysieren, Abstrahieren, Interpretieren und das logische Denken und befähigt die Lernenden zu deduktiven Gedankengängen.
+Der Unterricht orientiert sich an den drei Hauptbereichen Natur, Wissenschaft und Mensch:
+•
+
+Natur: Die Lernenden werden mit den natürlichen Prozessen vertraut. Sie verfeinern ihre ganzheitliche Sicht dieser Prozesse und werden zu einem
+umweltbewussten Verhalten ermutigt.
+
+•
+
+Wissenschaft: Die Lernenden werden an die stringente und exakte Denkweise der Wissenschaft sowie an die Methoden wissenschaftlichen Arbeitens
+herangeführt, wobei Experiment, Modellierung und Anwendung miteinander verbunden werden. Sie eignen sich das nötige Grundwissen an, um eigene
+Überlegungen zum Thema Technologie und Umwelt anzustellen, mit Sicht auf eine nachhaltige Entwicklung.
+
+•
+
+Mensch: Die Lernenden erkennen sich im Umgang mit den Naturwissenschaften selbst und erhalten Anhaltspunkte für die Gesunderhaltung des
+Menschen und seiner Umwelt.
+
+Der Biologieunterricht beleuchtet aus wissenschaftlicher Sicht das Phänomen Leben. Die Prinzipien zur Funktionsweise von Lebewesen und die der
+Beziehungen des Menschen zu anderen Lebewesen und zu seiner Umwelt, werden von den Lernenden einbezogen.
+Der Chemieunterricht vermittelt grundlegende Einsichten in den Aufbau, die Eigenschaften und die Umwandlung von Stoffen und erweitert so die
+naturwissenschaftlichen Kenntnisse und das Weltbild der Lernenden. Besonders in der Beschäftigung mit dem Atom- und Molekülmodell lassen sich alltägliche
+Erscheinungen auf exemplarische Weise verstehen, darstellen und erklären.
+Gesamthaft vermittelt der Unterricht in diesen Fächern den Lernenden die Grundlagen der Wissenschaftskultur und lässt das Verständnis für die Wichtigkeit und
+für die Bedeutung der Naturwissenschaften in ihren Beziehungen zu Gesellschaft, Technik, Umwelt, Wirtschaft und Politik reifen. Die Lernenden erwerben die
+notwendigen konzeptionellen Werkzeuge, um sich mit Ihresgleichen über Themen mit Wissenschaftsbezug auszutauschen und werden dadurch in
+gesellschaftlich bedeutsame Debatten eingeführt.
+Generell stehen die Naturwissenschaften im Zentrum technologischer Entwicklungen und ihrer Realisierung (Produktion, Nutzung, Entsorgung). Sie bieten eine
+vorzügliche Gelegenheit, auf interdisziplinäre Weise an Fragen der nachhaltigen Entwicklung heranzutreten.
+
+Seite 201
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+•
+
+Reflexive Fähigkeiten: Phänomene untersuchen, verknüpfen und ganzheitlich betrachten; sich eine Meinung zu einem aktuellen Thema bilden; ethische
+Fragen zum Verhältnis von Experimentalwissenschaften, Mensch und Umwelt diskutieren; kritische Auseinandersetzung mit den in den Medien
+verbreiteten Informationen
+
+•
+
+Sozialkompetenz: Aufgaben im Team erarbeiten, Treffen und Umsetzen gemeinsamer Entscheidungen, Empathie für Mitmenschen und Umwelt
+
+•
+
+Nachhaltigkeitsorientiertes Denken: Auswirkungen des eigenen Verhaltens auf Mitmenschen und Umwelt abschätzen
+
+•
+
+Sprachkompetenz: Naturwissenschaftliche Fachbegriffe klar verstehen und präzise verwenden; einfache wissenschaftliche Texte verstehen und
+zusammenfassen; sich in verschiedenen Fachsprachen ausdrücken und diskutieren
+
+•
+
+Interessen: Interesse und Neugier gegenüber wissenschaftlichen Fragen entwickeln; für Fragen zur Umwelt, Technologie, nachhaltigen Entwicklung und
+Gesundheit zugänglich sein
+
+•
+
+Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): Informationen zu wissenschaftlichen und insbesondere
+naturwissenschaftlichen Themen gezielt recherchieren
+
+4. Lerngebiete und fachliche Kompetenzen
+Die fachlichen Grundkompetenzen entsprechen den minimalen Anforderungen an die Lernenden am Ende ihres Lehrganges zur Berufsmaturität. Im Fach
+Naturwissenschaften werden folgende fachlichen Grundkompetenzen vertieft und entwickelt:
+•
+
+Grössenordnung von Ergebnissen voraussehen und deren Relevanz abschätzen.
+
+•
+
+Natürliche Phänomene mit Hilfe wissenschaftlicher Konzepte beschreiben.
+
+•
+
+In grafischen Darstellungen enthaltenen Informationen qualitativ interpretieren.
+
+•
+
+Wissenschaftliche Modelle innerhalb ihres Anwendungsbereichs anwenden.
+
+•
+
+Naturwissenschaftliche Beobachtung selbstständig beschreiben.
+
+•
+
+Experimente selbstständig durchführen, auswerten und in einem Bericht darstellen.
+
+•
+
+Technische Geräte mit Bezug zu den Unterrichtsfächern benutzen.
+
+Seite 202
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+3.
+
+10
+1
+
+Lerngebiete und
+Teilgebiete
+1.
+
+Mikrobiologie
+(Biologie)
+
+1.1 Systematik
+
+1.2 Bakterien
+3
+
+Fachliche Kompetenzen
+
+3
+
+•
+•
+
+den Begriff „Mikroorganismen“ beschreiben
+die Bedeutung der Mikroorganismen für den
+Menschen verdeutlichen
+
+•
+
+•
+
+Vorkommen, Bedeutung und
+Wachstumsbedingungen nennen
+bakterielle Infektionskrankheiten nennen und über
+ihre Behandlungsmöglichkeiten Auskunft geben
+(Antibiotika)
+
+•
+
+Eigenschaften und Bedeutung der Viren beschreiben
+spezielle Bedeutung der Viren zwischen belebter und
+unbelebter Natur erläutern
+virale Infektionskrankheiten nennen
+allgemeine Merkmale, Vorkommen, Lebensweisen
+und Bedeutung beschreiben
+
+•
+•
+•
+
+1.4 Pilze
+
+•
+
+3
+
+10
+
+2.
+
+Genetik
+(Biologie)
+
+2.1 Klassische Genetik
+6
+
+4
+
+•
+
+Mikroorganismen als
+Destruenten
+Eukaryoten vs. Prokaryoten
+Aufbau und Vermehrung von
+Bakterien
+Bedeutung von Infektionskrankheiten in IL/EL
+Resistenzbildung
+
+•
+•
+
+Mikroskopieren
+Antibiotika in Landwirtschaft und Medizin
+
+•
+
+Lebenszyklen von Bakteriophagen und Retroviren
+erklären (z.B. anhand HIV)
+
+•
+
+globale Verbreitung und
+politische Lösungsansätze
+
+•
+
+Pilze als Destruenten,
+Symbionten und Parasiten
+Vertreter der niederen und
+höheren Pilze
+
+•
+•
+
+Mikroskopieren
+wirtschaftliche
+Bedeutung
+
+•
+•
+
+ethische Aspekte
+Vaterschaftstest
+
+•
+•
+
+•
+
+Die Lernenden können
+•
+•
+
+2.2 Molekulargenetik
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können
+
+•
+
+1.3 Viren
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+•
+•
+•
+
+verschiedene Arten, wie ein Merkmal vererbt wird,
+erklären
+die Darstellung eines Erbgangs interpretieren
+
+•
+•
+•
+•
+
+Vererbungslehre nach Mendel
+Genotyp / Phänotyp
+Erbkrankheiten
+Blutgruppenerbgänge
+
+den Aufbau der DNA und die Verschlüsselung des
+genetischen Codes erklären
+erläutern, wie die genetische Information in ein
+Merkmal umgesetzt wird
+die Gründe und mögliche Folgen von Mutationen in
+der DNA benennen
+
+•
+•
+•
+•
+
+Bau der DNA
+Genexpression
+Replikation
+Mutationen
+
+Seite 203
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+3.
+
+20
+
+Lerngebiete und
+Teilgebiete
+1.
+
+Aufbau von Stoffen
+(Chemie)
+
+Fachliche Kompetenzen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können
+
+1.1 Elektronenpaarbindung
+
+•
+•
+•
+•
+•
+
+die Elektronenpaarbindung erläutern
+die Molekülgeometrie beschreiben
+die Polaritäten von Bindungen erklären
+die zwischenmolekularen Kräfte beschreiben
+die Eigenschaften von molekularen Stoffen und von
+solchen mit Atomgittern erläutern
+
+•
+
+die Bedeutung der zwischen
+molekularen Kräfte im Alltag
+z.B. Siedepunkte,
+Mischbarkeiten
+
+•
+
+Duftstoffe
+
+1.2 Ionenbindung
+
+•
+•
+
+die Ionenbindung erläutern
+die Ionenbildung erklären und die dazugehörigen
+Reaktionsgleichungen schreiben
+geladene Atomverbände (mehratomige Ionen)
+beschreiben
+Ionengitter beschreiben und den Unterschied zu
+Molekülen erklären
+Salzformeln herleiten
+das Lösen von Salzen beschreiben
+Reaktionsgleichung der Lösereaktion schreiben
+die Eigenschaften von Salzen anhand der
+Ionenbindung erläutern
+
+•
+
+die Bedeutung der Eigenschaften von Salzen im Alltag
+
+•
+
+Salze im menschlichen
+Körper, in der Landwirtschaft
+
+10
+
+•
+10
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+•
+•
+•
+•
+•
+
+Seite 204
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+4.
+
+4
+
+Lerngebiete und
+Teilgebiete
+3.
+
+Evolution
+(Biologie)
+
+3.
+
+Evolution
+
+4
+
+11
+
+4
+
+4.
+
+Biologie des
+Menschen
+(Biologie)
+
+4.1 Systeme und Struktur
+des Menschen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können
+•
+•
+•
+
+die Entstehung der Vielfalt von Lebewesen erklären
+die Evolutionstheorie nach Darwin nachvollziehen
+die Bedeutung und praktische Anwendung der
+Lebensvielfalt in unserer heutigen Welt erkennen
+
+•
+•
+•
+
+Evolutionstheorien
+Mutation, Selektion und
+Rekombination
+sexuelle vs. asexuelle
+Selektion
+
+•
+•
+
+Züchtungen (z.B.
+Obstsorten,
+Hunderassen
+Religion (Schöpfungslehre)
+
+Die Lernenden können
+•
+•
+
+4.2 Herz- und Kreislaufsystem
+7
+
+Fachliche Kompetenzen
+
+•
+•
+•
+•
+
+den verschiedenen Systemen des menschlichen
+Organismus ihrer Hauptfunktion zuweisen und mit
+ausgewählten tierischen Organismen vergleichen
+hierarchische Ebenen im System „Mensch“ erkennen
+und zuordnen
+
+•
+
+Zellen, Gewebetypen,
+Organe
+
+•
+•
+
+Mikroskopieren
+Fischsektion
+
+die wichtigsten Bestandteile des Blutes und ihre
+Funktionen nennen
+den Weg des Blutes durch das Kreislaufsystem und
+das Herz beschreiben
+die wichtigsten anatomischen Unterschiede zwischen
+Venen, Arterien und Kapillargefässen erfassen
+den Zusammenhang zwischen Herzminutenvolumen,
+Blutdruck, Gasaustausch und Muskelarbeit
+analysieren
+
+•
+•
+
+Blutwerte
+Wirbeltierkreisläufe und deren
+Entwicklung im Vergleich zum
+Menschen
+Blutdruck (Systole und
+Diastole), Puls
+Anatomie und Funktion des
+Herzens
+
+•
+•
+
+Herzinfarkt
+Blutausstrich und
+Blutuntersuchung
+Blutdruckmessung
+Herzsektion
+
+•
+•
+
+•
+•
+
+Seite 205
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+4.
+
+2
+
+Lerngebiete und
+Teilgebiete
+1.
+
+Aufbau von Stoffen
+(Chemie)
+
+1.3 Metallbindung
+
+Fachliche Kompetenzen
+
+2.
+
+Chemische
+Reaktionen
+(Chemie)
+
+2.1 Grundlagen
+5
+
+•
+•
+
+8
+
+die Metallbindung erläutern
+die Eigenschaften von Metallen anhand der
+Metallbindung erklären
+
+•
+
+die Bedeutung der
+Eigenschaften von Metallen
+im Alltag:
+Verwendungszwecke (Leiter
+im Vergleich zu Isolatoren),
+technische Verarbeitung,
+Recycling,
+
+Die Lernenden können
+•
+•
+•
+
+2.2 Säure-BaseReaktionen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können
+
+2
+
+13
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+•
+•
+
+das allgemeine Prinzip chemischer Reaktionen
+beschreiben
+einfache chemische Gleichungen aufstellen
+einfache stöchiometrische Berechnungen
+durchführen
+die Gleichung der Dissoziation von Säuren und
+Basen in wässriger Lösung aufstellen
+das allgemeine Prinzip der Neutralisationsreaktionen
+erklären und die entsprechende chemische
+Gleichung aufstellen
+
+•
+•
+
+•
+•
+•
+•
+•
+
+Säure-Base-Reihe
+Säuren und Basen in Haushalt
+und Technik
+pH Wert in Nahrung, Umwelt
+und Kosmetik
+Säuren als
+Konservierungsmittel
+Entkalken
+
+•
+•
+•
+•
+•
+•
+
+sinnvoller Umgang mit
+Ressourcen
+Medikamentendotation
+
+pH Wert der Blutes
+Magensäure
+Hyperventilieren
+Zähne, Zahnbelag,
+Zahnpasta
+Brausetablette (Funktion
+der Bestandteile)
+Feuerlöscher
+
+Seite 206
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+5.
+
+18
+
+8
+
+Lerngebiete und
+Teilgebiete
+4.
+
+Biologie des
+Menschen
+(Biologie)
+
+4.3 Ernährung, Verdauung und Ausscheidung
+
+Fachliche Kompetenzen
+
+•
+•
+
+•
+•
+
+7
+
+•
+•
+•
+4.5 Entwicklungsbiologie
+
+3
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können
+
+•
+4.4 Fortpflanzung
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+•
+•
+•
+
+die Bedeutung von Kohlenhydraten, Fetten,
+Proteinen, Mineralstoffen und Vitaminen in der
+Ernährung verstehen
+Bau und Funktion des Verdauungsapparates
+erklären sowie die dabei beteiligten Organe
+Stoffwechselstörungen und -Krankheiten verstehen
+
+•
+•
+•
+•
+
+ausgewogene Ernährung
+Kopfdarm und Rumpfdarm
+Darmflora
+ausgesuchte Krankheiten
+(z.B. Diabetes)
+
+•
+•
+
+Ernährungstrends
+Ernährungsstörungen
+(z.B. Magersucht)
+
+männlichen und weiblichen Geschlechtsorgane
+benennen und ihre Funktion erklären
+die Bildung der Spermien und der Ei-Follikel
+beschreiben
+den Ei- und Gebärmutterzyklus erklären
+die hormonellen Regulation bei der männlichen und
+weiblichen Gametenbildung beschreiben
+die Übertragung von Geschlechtskrankheiten und
+den Schutz davor erläutern
+
+•
+•
+•
+
+Meiose
+weiblicher Zyklus
+Verhütung
+
+•
+
+Verhütungsmittel und
+deren Wirkung
+pränatale Diagnostik
+
+die zentralen Mechanismen und Stadien der
+menschlichen Embryonalentwicklung aufzeigen
+den Einfluss der Lebensweise auf die Entwicklung
+erkennen
+die Geburt und den Geburtsvorgang beschreiben
+
+•
+•
+
+Schwangerschaftsstadien
+Frühgeburten
+
+•
+
+•
+
+Abtreibung (gesetzliche
+Regelung)
+
+Seite 207
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+5.
+
+18
+
+Lerngebiete und
+Teilgebiete
+2.
+
+Chemische
+Reaktionen
+(Chemie)
+
+2.3 Säure-BaseReaktionen
+(Fortsetzung)
+
+Fachliche Kompetenzen
+
+•
+•
+
+die pH-Wert-Skala erklären
+die wichtigsten Säuren und Basen aus dem Alltag
+nennen
+die Reaktion der Indikatoren erklären
+
+•
+•
+•
+•
+
+2.4 Redoxreaktionen
+
+14
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können
+
+•
+
+4
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+•
+•
+•
+•
+•
+
+das allgemeine Prinzip der Redoxreaktion erklären
+Redoxreaktionen (Elektronenbilanz, Spontaneität,
+Potentialdifferenz) analysieren und die
+entsprechende chemische Gleichung aufstellen
+das Prinzip der Korrosion und die Wirkungsweise
+von Batterien und Akkumulatoren erklären
+die Wirkungsweise von Opferanode und der
+Brennstoffzelle erklären
+das Prinzip der Elektrolyse erklären
+
+•
+•
+•
+•
+•
+•
+
+Säuren und Basen in Haushalt
+und Technik
+pH Wert in Nahrung, Umwelt
+und Kosmetik
+Säuren als Konservierungsmittel (E-Nummern)
+Entkalken
+
+•
+•
+•
+•
+
+Redox-Reihe
+Metallgewinnung
+Korrosion in Haushalt und
+Technik
+Aufbau von Batterie und
+Akkumulatoren
+Brennstoffzelle
+Elektrolytische Abscheidung
+von Metallen
+
+•
+
+•
+•
+
+•
+•
+
+pH Wert der Blutes
+Magensäure
+Hyperventilieren
+Zähne, Zahnbelag,
+Zahnpasta
+Brausetablette (Funktion
+der Bestandteile)
+Feuerlöscher
+ökonomische
+Konsequenzen der
+Korrosion
+Überblick über
+verschiedene
+Batterieformen
+alternative
+Energieformen zu
+Batterien
+
+Seite 208
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+6.
+
+11
+
+Lerngebiete und
+Teilgebiete
+4.
+
+Biologie des
+Menschen
+(Biologie)
+
+4.6 Bewegungsapparat
+5-6
+
+Fachliche Kompetenzen
+
+•
+•
+
+5-6
+
+•
+•
+•
+
+4.8 Immunsystem
+5-6
+
+•
+•
+•
+
+4.9 Sinnesorgane und
+Neurobiologie
+5-6
+
+•
+•
+•
+•
+
+4.10 Ein Körperorgan
+nach Wahl
+
+•
+
+5-6
+•
+
+IDAF / POU / Hinweise /
+Empfehlungen
+Aus den Teilgebieten 4.6 –
+4.10 können im 6. Semester
+zwei frei gewählt werden.
+
+Die Lernenden können
+
+•
+•
+4.7 Atmungssystem
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+die wichtigsten Teile des Skeletts benennen
+Aufbau und Funktion der Skelettmuskulatur
+beschreiben
+die Funktionen der Gelenke beschreiben
+die Reaktion des Muskels auf Trainingsbelastung
+beschreiben
+
+•
+
+Atmungsorgane und Atemmechanik beschreiben
+sowie die Ursachen und Folgen wichtiger
+Erkrankungen erläutern
+Blutkreislauforgane und Herzpumpenmechanik
+beschreiben
+die Verknüpfung zwischen Atmung, Blutkreislauf und
+Muskelfunktion erläutern
+
+•
+•
+•
+•
+
+Gasaustausch
+Atemvolumina
+Säure-Base-Haushalt
+Erkrankungen der
+Atemorgane (z.B. Asthma)
+
+•
+
+Rauchen
+
+die Bedeutung des Immunsystems erläutern
+die Organe des Immunsystems nennen sowie deren
+Funktion beschreiben
+die Bedeutung von Impfung und Immunisierung
+erklären
+
+•
+
+humorale und zelluläre
+Abwehr
+aktive und passive
+Schutzimpfung
+ausgesuchte Krankheiten
+(z.B. HIV, Grippe)
+
+•
+•
+•
+
+Allergien
+Autoimmunerkrankungen
+Impfpolitik
+
+die Funktion eines Sinnesorganes erklären
+den Aufbau und die Funktionsweise unseres
+Nervensystems erklären
+die Signalübertragung vom Reiz bis zur Handlung
+nachvollziehen
+neurologische Phänomene experimentell erforschen
+
+•
+
+Seh-, Gehör-, Geruchs-, Tastoder Geschmacksinn
+vegetatives vs. somatisches
+Nervensystem
+Bau von Nervenzellen
+
+•
+•
+
+Drogen
+Psychopharmaka
+
+die wesentlichen Aufgaben, die das Organ vollbringt,
+erklären und die erworbenen physiologischen und
+anatomischen Kenntnisse über die im System
+vorhandenen Organe einsetzen
+zwei Interaktionen zwischen dem gewählten Organ
+und anderen Systemen des Organismus analysieren
+
+•
+
+•
+•
+•
+
+•
+•
+
+•
+•
+
+schnelles vs. langsames
+Muskelgewebe
+Muskelkater
+Erkrankung der
+Skelettmuskulatur
+Fehlhaltungen
+
+mögliche Beispiele der
+Organe sind:
+o Leber
+o Niere
+o Gehirn
+
+Seite 209
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+6.
+
+7
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+3.
+
+Organische Chemie
+(Chemie)
+
+Die Lernenden können
+
+3.
+
+Grundlagen
+
+•
+•
+
+7-11
+
+•
+4.
+4
+
+2-3
+
+2
+
+2-3
+
+Energetische und
+kinetische Aspekte
+von Reaktionen
+(Chemie)
+
+die Stoffgruppen der organischen Chemie
+beschreiben und die dazugehörigen funktionellen
+Gruppen zeichnen
+die Konstitutionsformel von einfachen organischen
+Verbindungen interpretieren und die dazugehörige
+Valenzstrichformel zeichnen
+die Verbrennungsgleichung von Kohlenwasserstoffen
+und Alkoholen aufstellen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+Aus den Teilgebieten 3 – 4.3
+können im 6. Semester zwei
+frei gewählt werden.
+
+•
+•
+
+Stoffgruppen aus dem Alltag
+kennenlernen
+Kohlenwasserstoffe als
+Energieformen
+
+•
+•
+•
+
+Alkoholproblematik für
+die Gesellschaft
+Zucker und
+Zuckerersatzstoffe,
+Süsskraft, Übergewicht
+ökologische
+Konsequenzen der
+Erdölverarbeitung
+
+Die Lernenden können
+
+4.1 Energieumsatz von
+Reaktionen
+
+•
+
+4.2 Geschwindigkeit von
+Reaktionen
+4.3 Katalyse
+
+endotherm und exotherm verlaufende Reaktionen
+erkennen
+die Energieerhaltung in chemischen Reaktionen
+erklären
+
+•
+
+Bedeutung 2. Hauptsatz der
+Thermodynamik
+
+•
+
+den Einfluss verschiedener Parameter auf die
+Reaktionsgeschwindigkeit erläutern
+
+•
+
+Parameter kennenlernen, z.B.
+Konzentration, Temperatur,
+Zerteilungsgrad, Katalysator
+
+•
+
+Bedeutung für die
+chemische Industrie
+
+•
+
+den Einfluss von Katalysatoren auf die chemische
+Reaktion erklären
+
+•
+
+Haber-Bosch-Verfahren
+
+•
+
+Bedeutung Ammoniakgewinnung auf die
+Düngergewinnung
+Enzyme
+
+•
+
+•
+
+Seite 210
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Fach Wirtschaftspsychologie
+1. Allgemeines
+Grundlagen
+
+- Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+- Rahmenlehrplan für die Berufsmaturität 2012
+1. Sem.
+
+Lektionenverteilung
+Schlussprüfung
+
+0
+keine
+
+2. Sem.
+0
+
+3. Sem.
+0
+
+4. Sem.
+
+5. Sem.
+
+0
+
+Einbezug in Abschlusszertifikate
+
+2
+
+6. Sem.
+2
+
+nein
+
+2. Allgemeine Bildungsziele
+Der Unterricht im Fach Psychologie vermittelt ein Orientierungswissen, das den Lernenden ermöglicht, exemplarisch anhand von einzelnen Themen ihr bereits
+vorhandenes psychologisches Vorwissen zu ergänzen, zu vertiefen, aber auch kritisch zu hinterfragen. Sie setzen sich mit dem Erleben und Verhalten des
+Menschen auseinander, d.h. mit individuellen und psychosozialen Prozessen im Alltag, in der Schule und im Berufsleben. Sie sollen verschiedene Wirkfaktoren
+kennen lernen, die einerseits das Erleben und Verhalten des Menschen beeinflussen oder sogar manipulieren. Diese neu erworbenen Kenntnisse sollen die
+Lernenden dazu befähigen, sich ein Stück weit von diesen Einflüssen emanzipieren zu können. Andererseits ist beabsichtigt, dass sie ein erstes Verständnis
+dafür gewinnen, dass und wie solche Techniken in einem für die Lebensgestaltung förderlichen Sinn von Nutzen sind. Zudem besteht ein Ziel darin, in Ansätzen
+die Einsicht in die Störanfälligkeit des Menschen in seinem Alltags- und Berufsleben zu vermitteln. Der Unterricht soll dazu beitragen, dass die Lernenden dabei
+die Fähigkeit entwickeln, menschliches Erleben und Verhalten im weitesten Sinn nicht eindimensional zu verstehen und zu beurteilen, sondern dazu,
+verschiedene Erklärungsansätze zuzulassen. Dazu gehört ebenso die Sensibilisierung für eine respektvolle Haltung gegenüber jedem Menschen mit seinen
+jeweils eigenen Kompetenzen und Entwicklungsmöglichkeiten.
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+•
+•
+•
+
+•
+
+Reflexive Fähigkeiten: sich in komplexen psychologischen Zusammenhängen mit Hilfe von erworbenen Begriffen, Modellen und Fragestellungen
+zurechtfinden und die äussere Realität in Ansätzen mit dem Menschen als handelndes und erlebendes Subjekt verknüpfen
+Nachhaltigkeitsorientiertes Denken: sich mit Fragen des menschlichen Entwicklungspotentials auseinandersetzen, sowohl in Bezug allgemein auf den
+Menschen mit seinen begrenzten Ressourcen (z.B. in der Arbeitswelt) als auch auf die eigene Person; im Hinblick auf die weitere Karriere Wertschätzung
+für den Menschen als grundlegende Ressource entwickeln
+Interessen: sich für die Vielfalt an möglichen menschlichen Lebens- und Erlebensweisen interessieren und diese mit mehrdimensionalen
+Erklärungsansätzen hinterfragen
+Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): verantwortungsvoll und kritisch mit Informations- und KommunikationsTechnologien umgehen
+
+Seite 211
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+4. Lerngebiete und fachliche Kompetenzen
+Sem.
+
+Richtwerte
+Lektionen
+
+5.
+
+12
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Einführung in die
+Psychologie
+
+Die Lernenden können
+
+1.1. Gegenstand der
+Psychologie
+
+4
+
+•
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+•
+
+die Wichtigkeit von psychologischen Alltagstheorien
+in ihren Funktionen erkennen
+
+•
+
+Erwerb und Sicherung von
+Orientierungswissen in der
+individuellen und sozialen
+Lebensführung
+
+Beispiele aus konkreten
+Lebenserfahrungen
+beiziehen
+
+•
+
+erläutern, womit sich das Fachgebiet Psychologie
+beschäftigt: Wahrnehmung, Denken, Emotion /
+Motivation und Verhalten im Kontext von Person
+und Umwelt / Situation
+
+•
+
+Integratives Modell von
+Nolting und Paulus
+
+Mit praktischen Beispielen
+aus verschiedenen
+Lebensbereichen
+verdeutlichen
+
+•
+
+psychische Vorgänge im Alltag auf dem
+Hintergrund eines multikausalen
+Bedingungsgefüges beschreiben
+
+•
+
+Gemäss dem erlernten
+Modell mit Fallbeispielen die
+mehrdimensionale
+Betrachtungsweise erarbeiten
+
+subjektives Erleben und Verhalten von Menschen im
+ökonomischen Umfeld und in sozialen
+Zusammenhängen in groben Zügen beschreiben und
+erläutern
+
+•
+
+Bisher erarbeitete Inhalte auf
+Beispiele im Alltags- und
+Arbeitsleben anwenden, z.B.
+in der Werbung, beim Kaufen
+und Verkaufen, bei
+Personalfragen, am
+Arbeitsplatz und im
+Zusammenhang mit der
+Arbeitstätigkeit
+
+8
+
+1.2. Wirtschaftspsychologie
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Eigene Erfahrungen oder
+solche aus dem näheren
+sozialen Umfeld einbeziehen
+
+Seite 212
+
+Lehrplan Wirtschaftsmittelschule 2023
+5.
+
+28
+
+10
+
+2. Ich und die anderen
+
+Die Lernenden können
+
+2.1. Beeinflussung der
+Wahrnehmung und des
+Denkens
+
+•
+
+Vorteile und Gefahren von Schemata und
+Stereotypen benennen und anhand von Beispielen
+aus dem Alltag erläutern
+
+•
+
+Z.B. selbsterfüllende
+Prophezeiung,
+Geschlechtsstereotypen
+
+•
+
+verschiedene Heuristiken nennen und an konkreten
+Beispielen erläutern
+
+•
+
+Z.B. Reziprozitätsheuristik,
+„Teuer gleich gut“-Heuristik
+Einfache Szenarien werden
+entwickelt, wie Heuristiken in
+Werbung und Verkauf
+eingesetzt werden können.
+
+•
+
+Strategien nennen, um sich vor der Beeinflussung
+von Heuristiken zu schützen
+
+•
+
+Z.B. Reziprozitätsheuristik
+(Geschenke als Tricks
+umdefinieren)
+
+•
+
+erläutern, was man unter kognitiver Dissonanz
+versteht und wie sie das alltägliche Erleben und
+Verhalten beeinflusst
+
+•
+
+Z.B. Lowballing-Technik,
+Strafen mit unzureichender
+Rechtfertigung, BenjaminFranklin-Effekt
+
+•
+
+erläutern, was man unter Einstellungen versteht und
+wie sie entstehen
+
+•
+
+Z.B. Aufbau durch klassische
+Konditionierung
+
+•
+
+an konkreten Beispielen erläutern, wie Menschen
+dazu gebracht werden können, ihre Einstellungen zu
+ändern und welche Abwehrstrategien sie zur
+Verfügung haben
+
+•
+
+Z.B. Yale-Ansatz zur
+Einstellungsänderung,
+ElaborationsWahrscheinlichkeits-Modell,
+furchterregende Botschaft
+Z.B. Einstellungsimpfung, „auf
+der Hut sein“
+
+Die betrachteten
+Einflussarten kritisch in
+Bezug setzen zu
+persönlichen Erfahrungen
+der Lernenden,
+insbesondere zu
+Erfahrungen aus Schule,
+Praktikum, Werbung und
+Verkauf
+Die Effekte mit eigenen
+Experimenten und
+Versuchen erfahrbar machen
+
+Seite 213
+
+Lehrplan Wirtschaftsmittelschule 2023
+2.2. Verhalten in Gruppen
+
+10
+
+2.3. Verhalten gegenüber
+anderen
+
+•
+
+Vorteile und Gefahren von Gruppenbildung nennen
+und an konkreten Beispielen aus dem Alltag
+erläutern
+
+•
+
+Verschiedene Vorteile sowie
+Gefahren von Gruppenbildung
+werden besprochen:
+z.B. Mobbing, »basking in
+reflected glory«, soziale
+Erleichterung, soziales
+Faulenzen, Gruppendenken,
+Deindividualisierung
+
+•
+
+Techniken gegen ungünstige Effekte von
+Gruppenbildung aufzeigen
+
+•
+
+Z.B. Kontakthypothese und
+deren Weiterentwicklung
+
+•
+
+ausgewählte Führungsmodelle skizzieren und sie in
+Bezug zu eigenen Erfahrungen setzen
+
+•
+
+Z.B. Great-Man-Theorie,
+Führungsstile nach Kurt
+Lewin, transaktionale und
+transformationale Führung
+
+Befragung von
+Führungsverantwortlichen
+über deren eigene
+Erfahrungen
+
+•
+
+verschiedene Arten der Beeinflussung, die
+Konformitätsdruck erzeugen, nennen und deren
+Wirkungsweise anhand einfacher Beispiele aus dem
+persönlichen Alltag und der Wirtschaft erläutern
+sowie mögliche Chancen und Gefahren benennen
+
+•
+
+Z.B. normativer sozialer
+Einfluss (Experiment von
+Asch), informationaler sozialer
+Einfluss (Experiment von
+Sherif), Gehorsam gegenüber
+Autoritäten (Experiment von
+Milgram)
+
+Die Effekte durch Film oder
+Textdokumente (die Welle,
+Experiment von Milgram,
+Judenverfolgung usw.)
+verdeutlichen
+
+•
+
+erläutern, was man unter prosozialem Verhalten
+versteht und welche Faktoren diesem Verhalten
+entgegen wirken
+
+•
+
+Z.B. Bystander-Effekt,
+pluralistische Ignoranz und
+Verantwortungsdiffusion,
+Geschlechtsunterschiede,
+Stadt vs. Land
+
+Kleine Experimente und
+Beobachtungsstudien
+durchführen
+
+•
+
+anhand konkreter Beispiele aufzeigen, wie sich eine
+Person verhalten sollte, damit die Bereitschaft zu
+helfen erhöht wird
+
+•
+
+die zentralen Merkmale von Vorurteilen nennen und
+Vorurteile im Alltag erkennen
+
+•
+
+verschiedene Ansätze nennen, welche die
+Entstehung von Vorurteilen erklären, und Vorschläge
+entwickeln, wie diesen entgegen gewirkt werden
+kann
+
+8
+
+•
+
+Z.B. Personen konkret
+ansprechen, Zivilcourage
+
+•
+
+Z.B. soziale Ungleichheit,
+Eigengruppe vs.
+Fremdgruppe, Erinnerungen
+an beeindruckende Fälle
+
+Mögliche
+Verhaltensstrategien
+entwickeln, um das Gelernte
+sinnvoll im Alltag (bspw.
+Schule, Praktikum, Beruf)
+einzusetzen
+
+Seite 214
+
+Lehrplan Wirtschaftsmittelschule 2023
+6.
+
+18
+
+3. Psychische Störungen
+und Gesundheit
+
+Die Lernenden können
+
+8
+
+3.1. Psychische Störungen
+
+•
+
+Kriterien für eine psychische Störung nennen und in
+groben Zügen abwägen
+
+•
+
+sich mit der Problematik der Norm, Etikettierung und
+Krankenrolle auseinandersetzen
+
+•
+
+einige psychische Störungen, die im Berufsalltag
+auftreten können, erkennen und benennen
+
+•
+
+Z.B. anhaltende
+Stresssymptome
+(Aufmerksamkeit,
+Konzentration, emotionale
+Labilität und Suchtverhalten)
+und Burnout-Syndrom
+
+•
+
+Symptome und Ursachen psychischer Störungen
+beschreiben
+
+•
+
+Z.B. Depression,
+Schizophrenie,
+Angststörungen auf dem
+Hintergrund des bio-psychosozialen Entstehungsmodells
+
+•
+
+einige Beispiele bestehender Behandlungsansätze
+nennen
+
+•
+
+Neben psychologischen
+Therapiemethoden auch
+medikamentöse
+Behandlungsformen und
+präventive Massnahmen
+
+•
+
+verschiedene Faktoren, welche die körperliche und
+psychische Gesundheit beeinflussen, erläutern
+
+•
+
+Z.B. SOC-Modell nach
+Antonovsky, in Verbindung mit
+Zufriedenheit am Arbeitsplatz
+
+•
+
+grundlegende stresspsychologische Erkenntnisse
+erläutern
+
+•
+
+In ausgewählten Beispielen
+aus dem Alltag und der
+Arbeitswelt typische
+Wahrnehmungs- und
+Denkmuster sowie
+emotionales Missbefinden
+identifizieren und diese mit
+einzelnen Stressoren
+verbinden
+
+10
+
+3.2. Gesundheit
+
+•
+
+Fallbeispiele mit besonderer
+Berücksichtigung von
+psychisch bedingten
+Einschränkungen im Alltagsund Arbeitsleben, sowie
+Leidensdruck und
+Gefährdung, erarbeiten
+Mit versicherungs- und
+arbeitsrechtlichen
+Fragestellungen verbinden
+Gesundheitsökonomische
+Daten für die Erhellung der
+gesellschaftspolitischen
+Relevanz einbeziehen
+
+Mit vielfältigem
+Behandlungsangebot in der
+Region bekannt machen
+
+Eigene Lebenserfahrungen
+einbeziehen
+
+Seite 215
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+6.
+
+•
+
+das Phänomen Stress mit Fragen nach der
+Entstehung von Mobbing und Suchtverhalten in
+Beziehung setzen
+
+•
+
+verschiedene Umgangsformen mit Stress darstellen
+und diese in ausgewählten Beispielen anwenden
+
+•
+
+Verschiedene CopingStrategien mit den
+entsprechenden Ressourcen
+(z.B. Work-Life-Balance,
+Achtsamkeit)
+
+12
+
+4. Der Mensch als
+Ressource
+
+Die Lernenden können
+
+2
+
+4.1. Menschenbilder
+
+•
+
+verschiedene psychologische Menschenbilder
+benennen und deren Konsequenzen für Schule,
+Beruf und Politik aufzeigen
+
+•
+
+Z.B. Erbtheorie, Milieutheorie,
+Wechselwirkungsmodell,
+verschiedene psychologische
+Schulen
+
+10
+
+4.2. Personalauswahl
+
+•
+
+verschiedene Arten von Personalauswahlverfahren
+nennen und anhand konkreter Beispiele deren
+Aufbau und Leitgedanken erläutern
+
+•
+
+Biographieorientierte
+Verfahren (z.B. biografisches
+Interview,
+Bewerbungsunterlagen);
+eigenschaftsorientierte
+Verfahren (z.B.
+Intelligenztests,
+Persönlichkeitstests);
+simulationsorientierte
+Verfahren (z.B. Arbeitsproben,
+Praktika und Probezeit,
+Assessment Center)
+
+•
+
+•
+
+für ihr Berufsleben relevante Kompetenzen
+benennen
+
+verschiedene Techniken der Selbstdarstellung
+nennen, verstehen und anwenden
+
+•
+
+Die Lernenden erarbeiten sich
+im Unterricht einen für ihr
+zukünftiges Berufsfeld
+relevanten
+Kompetenzenkatalog
+
+•
+
+Z.B. „was sagt die Kleidung
+über uns aus“, „Stellenwert
+des ersten Eindrucks“,
+„adäquate Redensart“
+
+Exkurse in Bereichen wie
+bspw.: Persönlichkeit,
+Intelligenz,
+Biographie/Entwicklung
+Befragen von
+Personalverantwortlichen,
+Durchführung von Tests
+
+Seite 216
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Fach Physik
+1. Allgemeines
+Grundlagen
+
+- Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+- Rahmenlehrplan für die Berufsmaturität 2012
+1. Sem.
+
+Lektionenverteilung
+Schlussprüfung
+
+0
+keine
+
+2. Sem.
+0
+
+3. Sem.
+0
+
+4. Sem.
+
+5. Sem.
+
+0
+
+Einbezug in Abschlusszertifikate
+
+2
+
+6. Sem.
+2
+
+nein
+
+2. Allgemeine Bildungsziele
+Der Unterricht im Grundlagenfach Physik vermittelt einen Überblick über die experimentellen und theoretischen Methoden zur Erforschung der Natur. Er
+ermöglicht Einblicke in die technischen Anwendungen der Physik.
+Die Schülerinnen und Schüler werden befähigt, Naturphänomene und Prozesse der Technik mathematisch und sprachlich zu beschreiben. Sie lernen mit
+Modellvorstellungen umzugehen, in kausalen Zusammenhängen zu denken und Experimente zur Erkenntnisgewinnung einzusetzen.
+Der Unterricht vermittelt allgemeinbildende Aspekte und zeigt die Bedeutung von Physik und Technik für die moderne Gesellschaft auf. Schliesslich gibt der
+Unterricht auch Einblick in die historische Entwicklung des physikalischen Denkens.
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+•
+•
+
+Reflexive Fähigkeiten: Sachverhalte auf das Wesentliche reduzieren und mathematisch formalisieren; Grössenordnungen richtig abschätzen und
+Resultate auf Plausibilität prüfen
+Sprachkompetenz: Sachverhalte verständlich formulieren und erklären; Gesetze und Diagramme als Kommunikationsmittel sinnvoll einsetzen; sich
+präzise in der Fachsprache ausdrücken
+
+Seite 217
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+4. Lerngebiete und fachliche Kompetenzen
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+5.
+
+2
+
+1. Grundlagen
+
+Die Lernenden können
+
+1.1. Physikalische Grössen
+und Einheiten
+
+•
+•
+
+2. Kräfte und Bewegung
+
+Die Lernenden können
+
+2.1. Unbeschleunigte und
+beschleunigte Bewegung
+
+•
+
+18
+
+zwischen Grösse und Einheit unterscheiden.
+formale Lösungen erstellen, die nur von gegebenen
+Grössen abhängen.
+Bewegungen mathematisch beschreiben.
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+•
+
+•
+•
+•
+
+2.2. s-t-, v-t- und a-tDiagramme
+
+•
+
+Diagramme erstellen und interpretieren.
+
+•
+
+2.3. Kräfte, Masse und
+Beschleunigung
+
+•
+•
+
+Kräfte als Vektoren graphisch darstellen.
+für ein bestimmtes System Kräfte einzeichnen.
+
+•
+•
+
+gleichförmige Bewegung
+gleichmässig beschleunigte
+Bewegung
+freier Fall
+
+Systeme im Gleichgewicht
+beschleunigte Systeme
+
+Seite 218
+
+Lehrplan Wirtschaftsmittelschule 2023
+5.
+
+18
+
+3. Arbeit, Energie und
+Leistung
+
+Die Lernenden können
+
+3.1. Arbeit
+
+•
+
+verschiedene Arbeitsformen benennen und
+berechnen.
+
+•
+•
+
+Hubarbeit
+Beschleunigungsarbeit
+
+3.2. Energie
+
+•
+
+Energieformen den entsprechenden Arbeitsformen
+zuordnen.
+
+•
+•
+
+potentielle Energie
+kinetische Energie
+
+3.3. Leistung
+
+•
+
+die Leistung als Energiefluss erkennen.
+
+•
+
+3.4. Energieerhaltung
+
+•
+
+die Energieerhaltung in konkreten Situationen
+formulieren.
+
+•
+
+3.5. Wirkungsgrad
+
+•
+
+den Wirkungsgrad einer Maschine ermitteln.
+
+•
+
+Seite 219
+
+Lehrplan Wirtschaftsmittelschule 2023
+6.
+
+6.
+
+8
+
+12*
+
+4. Elektrizität
+
+Die Lernenden können
+
+4.1. Ladung
+
+•
+
+die wichtigsten Begriffe definieren und
+Zusammenhänge zwischen diesen Grössen
+formulieren.
+
+•
+
+4.2. Ein Auswahl aus:
+Strom, Spannung, el.
+Energie, el. Leistung,
+Ohm’scher Widerstand,
+Serien- und
+Parallelschaltung
+
+•
+
+einige dieser Begriffe definieren und die
+Zusammenhänge zwischen diesen Grössen
+qualitativ oder auch quantitativ erklären
+Schaltungen aufbauen und ausmessen
+
+•
+
+5.* Wärmelehre
+
+Die Lernenden können
+
+5.1. Temperatur
+
+•
+
+die Temp. als mittlere kin. Energie erkennen.
+
+•
+
+5.2. Wärme und Energie
+
+•
+
+Unterschiede/Gemeinsamkeiten dieser beiden
+Begriffe aufzeigen.
+
+•
+
+5.3. Aggregatszustände
+
+•
+
+die Zustände aufzählen und beschreiben.
+
+•
+
+5.4. Umwandlungswärme
+
+•
+
+Phasenübergänge mathematisch beschreiben und
+damit klimarelevante Aussagen machen.
+die physikalischen Grundlagen für einen verantwortungsbewussten Umgang mit Ressourcen erläutern.
+
+•
+
+•
+
+•
+6.
+
+6.
+
+12*
+
+12*
+
+6.* Technik, Physik im
+Alltag
+
+Die Lernenden können
+
+•
+
+•
+
+•
+
+6.1. Theoretische
+Grundlagen
+
+•
+
+ausgewählte Phänomene (z.B. der Kernphysik,
+Solarzellen, Windenergieanlagen, Akustik oder
+Optik) erklären.
+
+•
+
+6.2. Anwendungen
+
+•
+
+ausgewählte Zusammenhänge mathematisch
+formulieren.
+
+•
+
+7.* Neuere Physik
+
+Die Lernenden können
+
+7.1. Theoretische
+Grundlagen
+
+•
+
+ausgewählte Zusammenhänge (z.B. der speziellen
+Relativitätstheorie, Quanten-, Astro- oder
+Teilchenphysik) erklären.
+
+•
+
+7.2. Anwendungen
+
+•
+
+ausgewählte Zusammenhänge mathematisch
+formulieren.
+
+•
+
+•
+
+Bei den Themengebieten 5*, 6.* und 7.* soll eine Wahl getroffen werden
+
+Seite 220
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Fach Sport 1
+1. Allgemeines
+Grundlagen
+
+-
+
+1. Sem.
+
+Lektionenverteilung
+Schlussprüfung
+
+Bisheriger Lehrplan Fach Sport für die IMS
+Rahmenlehrplan für die Berufsmaturität vom 18. Dezember 2012
+2
+
+2. Sem.
+2
+
+keine
+
+3. Sem.
+2
+
+4. Sem.
+
+5. Sem.
+
+2
+
+Einbezug in Abschlusszertifikate
+
+6. Sem.
+
+2
+
+2
+
+nein
+
+2. Allgemeine Bildungsziele
+Der Sportunterricht leistet einen wesentlichen Beitrag zur ganzheitlichen Bildung und fördert die Lernenden in ihrer Körperwahrnehmung,
+Persönlichkeitsentwicklung und in ihrem sozialen Verhalten.
+Er dient durch vielseitige Beanspruchung der Erhaltung und Förderung der Gesundheit und verbessert das physische, psychische und soziale Wohlbefinden.
+Der Sportunterricht fördert die Beziehungs-, die Kommunikations-, Team-, Konflikt- und Leistungsfähigkeit – Eigenschaften, die im Berufsleben gefragt sind.
+Durch gezielte Haltungsschulung und Vermittlung von Kraft- und Ausdauertrainingsformen lernen die Studierenden einen Ausgleich zu ihrer sitzenden Tätigkeit
+zu schaffen.
+Der Sportunterricht erweitert die Bewegungserfahrung, das Bewegungslernen, stärkt die Leistungs- und Ausdrucksfähigkeit und ermöglicht intensives
+emotionales Erleben.
+Durch eine gezielte Auswahl von Sportarten lernen die Studierenden Möglichkeiten kennen, wie sie sich lebenslang sportlich betätigen können und erfahren
+dadurch einen verantwortungsvollen Umgang mit sich selbst.
+Der Sportunterricht prägt mit umfassenden Anlässen die Schulkultur mit.
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+1
+
+Dieser Lehrplan wurde aufgrund der Reduktion der Dotation auf Beginn des SJ 2019/20 aktualisiert.
+
+Seite 221
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+•
+
+Sozialkompetenz: Sich in ein Team integrieren und eine unterstützende oder tragende Rolle übernehmen. Sich gegenüber anderen fair verhalten.
+Kommunikation und Kooperation in der Gruppe, rivalisierende Auseinandersetzung im Wettkampf, Konflikte lösen können. Entwicklung von
+Selbstvertrauen, Selbständigkeit und Eigenverantwortung. Leistungsgrenzen erfahren, akzeptieren und steigern.
+
+•
+
+Reflexive Fähigkeiten: Die sportliche Leistungsfähigkeit als Teil der Gesundheit und des Wohlbefindens erkennen und verinnerlichen.
+Den eigenen Körper in Bewegungssituationen einschätzen. Erkennen eigener Wirksamkeit, aber auch der Grenzen der eigenen Kompetenzen/des
+eigenen Verhaltens.
+
+•
+
+Nachhaltigkeitsorientiertes Denken: Verantwortungsvolles sportliches Handeln entwickeln, der Umwelt, den Mitmenschen und sich selbst Sorge tragen.
+Den Wert der Natur als Ort für sportliche Betätigung erkennen und sich rücksichtsvoll verhalten.
+
+•
+
+Interessen: Gesunde Lebenshaltung erlernen, erfahren und erleben (nicht nur wissen/kennen) und dadurch physisch und psychisch gesund bleiben, um
+dem Druck und den Belastungen des (Berufs-)Alltags standhalten zu können. Sich selbst als ganzheitliches Wesen (Körper, Seele, Geist) bewusst sein
+und eine positive Einstellung zum eigenen Körper haben. Bewegung, Sport und Spiel als Teil des gesellschaftlichen und kulturellen Lebens wahrnehmen.
+Veränderungen, Tendenzen und Neuerungen verfolgen.
+
+•
+
+Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): Den korrekten Umgang mit technischen Hilfsmitteln
+beherrschenDigitale Medien zur Bewegungsanalyse einsetzen können.
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Der Sportunterricht besteht aus den folgenden 6 Lerngebieten:
+- Spielen
+- Leichtathletik
+- Geräteturnen
+- Fitness
+- Bewegung gestalten und Rhythmisieren
+- Schwimmen und ergänzende Schwimmsportarten
+Jeweils im ersten Semester pro Schuljahr werden daraus mindestens zwei Lerngebiete behandelt, im darauffolgenden Semester mindestens zwei weitere.
+
+Seite 222
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+1.
+
+1.
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+10
+
+1. Spielen
+
+Die Lernenden können
+
+8
+
+1.1. Spielsportarten
+
+•
+
+2
+
+1.2 ergänzende
+Spielsportarten
+(Trendsportarten)
+
+•
+
+6
+
+2. Leichtathletik
+
+Die Lernenden können
+
+2.1 Laufen, Werfen,
+Springen
+
+•
+
+6
+
+1.
+
+8
+
+•
+
+Mögliche Spielsportarten:
+Basket-, Volley-, Hand-,
+Fussball, Unihockey,
+Badminton
+
+Technik- und/ oder
+Spielprüfung
+
+die technischen Grundlagen sowie die Spielregeln im
+Spiel anwenden.
+
+•
+
+Mögliche Trendsportarten:
+Baseball, Ultimate,
+Intercrosse, Tchoukball,
+Smolball, Touchrugby, usw.
+
+Ganzheitliche Lernmethode
+
+•
+
+Mögliche Bereiche: Laufen,
+Werfen, Springen
+
+Technik- und/ oder
+Leistungsprüfung
+
+aus einem vorgegebenen Bereich mindestens in
+einer Disziplin die Fertigkeiten praktisch anwenden.
+
+Umgang mit digitalen Medien
+zur Bewegungsanalyse
+Die Lernenden können
+
+3.1 Balancieren, Drehen,
+Schwingen
+
+•
+
+7
+
+4. Fitness
+
+Die Lernenden können
+
+3
+
+4.1 Ausdauer
+
+•
+
+ihre Ausdauer mittels angepassten Übungs- und
+Trainingsformen fördern und ihr eigenes
+Leistungsvermögen erfahren.
+
+•
+
+Dauerlauf
+
+•
+
+Grundsätze der Trainingslehre in diesem Bereich
+verstehen.
+
+•
+
+Vermittlung der
+Trainingsgrundsätze
+
+•
+
+Kraft und Beweglichkeit mittels angepassten
+Übungs- und Trainingsformen fördern.
+
+•
+
+Gesundheitsorientiertes
+Basisprogramm im Bereich
+von Kraft und Beweglichkeit
+
+4
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+die technischen und taktischen Grundlagen sowie
+die Spielregeln in mindestens einer von sechs
+vorgegebenen Spielsportarten anwenden.
+
+3. Geräteturnen
+
+8
+1.
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+4.2 Kraft und Beweglichkeit
+
+aus mindestens einem vorgegebenen Bereich eine
+Bewegungsabfolge vorzeigen.
+
+•
+
+Mögliche Bereiche:
+Balancieren, Drehen,
+Schwingen
+
+Technikprüfung
+Umgang mit digitalen Medien
+zur Bewegungsanalyse
+
+Literatur: HEGNER, Jost, 5.,
+überarbeitete Auflage 2012,
+Training fundiert erklärt:
+Handbuch der Trainingslehre
+
+Seite 223
+
+Lehrplan Wirtschaftsmittelschule 2023
+1.
+
+2
+
+2
+
+1.
+
+5
+
+5. Bewegung gestalten
+und Rhythmisieren
+5.1 Rhythmische
+Bewegungsabfolge
+
+Die Lernenden können
+•
+
+Rhythmus erkennen, diesen übernehmen und halten.
+
+•
+•
+
+6. Schwimmen und
+ergänzende
+Schwimmsportarten
+
+Bewegungsmuster
+reproduzieren (mit/ohne
+Hilfsmittel)
+Ropeskipping, Aerobic,
+Gymnastik oder Tanz
+
+Die Lernenden können
+
+Nach Möglichkeit ein
+Thema aus den folgenden
+Bereichen:
+
+5
+
+Umgang mit digitalen Medien
+zur Bewegungsanalyse
+
+6.1 Schwimmtechniken
+
+•
+
+eine der vier vorgegebenen Schwimmtechniken
+demonstrieren.
+
+•
+
+Crawl, Brustgleichschlag,
+Rückencrawl oder Delphin
+
+6.2 Distanzschwimmen
+
+•
+
+ihr eigenes Leistungsvermögen erfahren.
+
+•
+
+Distanzschwimmen
+
+6.3 Wasserspringen
+
+•
+
+Sprünge mit Eintauchen fusswärts und kopfwärts
+demonstrieren.
+
+•
+
+Mögliche Sprünge: Vorformen,
+100a, 101c, 400a, 401c
+(Herren), 102c (Damen)
+
+6.4 Schwimmsportart
+
+AVU-Methode (Aufnehmen –
+Verarbeiten – Umsetzen)
+
+•
+
+ihr Bewegungsrepertoire und Know How im Wasser
+erweitern.
+
+•
+
+Technik- und/ oder
+Leistungsprüfung
+
+Ganzheitliche Lernmethode
+
+Mögliche Bereiche: Tauchen,
+Synchronschwimmen,
+Wasserball,
+Wassergymnastik,
+Rettungsschwimmen
+
+Seite 224
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+2.
+
+2.
+
+Fachliche Kompetenzen
+
+10
+
+1. Spielen
+
+Die Lernenden können
+
+8
+
+1.1. Spielsportarten
+
+•
+
+die technischen und taktischen Grundlagen sowie
+die Spielregeln in mindestens einer weiteren von
+sechs vorgegebenen Spielsportarten anwenden.
+
+•
+
+Mögliche Spielsportarten:
+Basket-, Volley-, Hand-,
+Fussball, Unihockey,
+Badminton
+
+Technik- und/ oder
+Spielprüfung
+
+2
+
+1.2. Ergänzende
+Spielsportarten
+(Trendsportarten)
+
+•
+
+die technischen Grundlagen sowie die Spielregeln
+in einer weiteren Trendsportart anwenden.
+
+•
+
+Mögliche Trendsportarten:
+Baseball, Ultimate,
+Intercrosse, Tchoukball,
+Smolball, Touchrugby, usw
+
+Ganzheitliche Lernmethode
+
+8
+
+2. Leichtathletik
+
+Die Lernenden können
+
+2.1 Laufen, Werfen,
+Springen
+
+•
+
+•
+
+Mögliche Bereiche: Laufen,
+Werfen, Springen
+
+Technik- und/ oder
+Leistungsprüfung
+
+8
+
+2.
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Lerngebiete und
+Teilgebiete
+
+6
+
+aus einem vorgegebenen Bereich mindestens in
+einer weiteren Disziplin die Fertigkeiten praktisch
+anwenden.
+
+3. Geräteturnen
+
+Die Lernenden können
+
+3.1 Balancieren, Drehen,
+Schwingen
+
+•
+
+aus mindestens einem weiteren vorgegebenen
+Bereich eine Bewegungsabfolge vorzeigen.
+
+Umgang mit digitalen Medien
+zur Bewegungsanalyse
+•
+
+Mögliche Bereiche:
+Balancieren, Drehen,
+Schwingen
+
+6
+
+2.
+
+5
+
+4. Fitness
+
+Die Lernenden können
+
+3
+
+4.1 Ausdauer
+
+•
+
+ihre Ausdauer mittels angepassten Übungs- und
+Trainingsformen weiterentwickeln und ihr eigenes
+Leistungsvermögen erfahren.
+
+•
+
+Dauerlauf
+
+•
+
+Grundsätze der Trainingslehre in diesem Bereich
+verstehen und praktisch anwenden.
+
+•
+
+Vermittlung der
+Trainingsgrundsätze
+
+•
+
+Kraft und Beweglichkeit mittels angepassten
+Übungs- und Trainingsformen weiterentwickeln.
+
+•
+
+Gesundheitsorientiertes
+Basisprogramm im Bereich
+von Kraft und Beweglichkeit
+
+2
+
+4.2 Kraft und Beweglichkeit
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Technikprüfung
+Umgang mit digitalen Medien
+zur Bewegungsanalyse
+
+Literatur: HEGNER, Jost, 5.,
+überarbeitete Auflage 2012,
+Training fundiert erklärt:
+Handbuch der Trainingslehre
+
+Seite 225
+
+Lehrplan Wirtschaftsmittelschule 2023
+2.
+
+2
+2
+
+2.
+
+5
+
+5. Bewegung gestalten
+und Rhythmisieren
+5.1 Rhythmische
+Bewegungsabfolge
+6. Schwimmen und
+ergänzende
+Schwimmsportarten
+
+Die Lernenden können
+•
+
+Rhythmus erkennen, diesen übernehmen und halten.
+
+•
+
+Einfache Bewegungsformen
+(Ropeskipping, Aerobic,
+Gymnastik oder Tanz)
+
+Die Lernenden können
+
+Nach Möglichkeit ein
+weiteres Thema aus den
+folgenden Bereichen:
+
+5
+
+AVU-Methode (Aufnehmen –
+Verarbeiten – Umsetzen)
+
+Umgang mit digitalen Medien
+zur Bewegungsanalyse
+
+6.1 Schwimmtechniken
+
+•
+
+eine weitere der vier vorgegebenen
+Schwimmtechniken demonstrieren.
+
+•
+
+Crawl, Brustgleichschlag,
+Rückencrawl oder Delphin
+
+6.2 Distanzschwimmen
+
+•
+
+ihr eigenes Leistungsvermögen erfahren.
+
+•
+
+Distanzschwimmen
+
+6.3 Wasserspringen
+
+•
+
+weitere Sprünge mit Eintauchen fusswärts und
+kopfwärts demonstrieren.
+
+•
+
+Mögliche Sprünge: Vorformen,
+100a, 101c, 400a, 401c
+(Herren), 102c (Damen)
+
+6.4 Schwimmsportart
+
+•
+
+ihr Bewegungsrepertoire und Know How im Wasser
+erweitern.
+
+•
+
+Mögliche Bereiche: Tauchen,
+Synchronschwimmen,
+Wasserball,
+Wassergymnastik,
+Rettungsschwimmen
+
+Technik- und/ oder
+Leistungsprüfung
+
+Ganzheitliche Lernmethode
+
+Seite 226
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+3.
+
+3.
+
+Fachliche Kompetenzen
+
+10
+
+1. Spielen
+
+Die Lernenden können
+
+8
+
+1.1. Spielsportarten
+
+•
+
+die technischen und taktischen Grundlagen sowie
+die Spielregeln in mindestens einer weiteren von
+sechs vorgegebenen Spielsportarten anwenden.
+
+•
+
+Mögliche Spielsportarten:
+Basket-, Volley-, Hand-,
+Fussball, Unihockey,
+Badminton
+
+Technik- und/ oder
+Spielprüfung
+
+2
+
+1.2. Ergänzende
+Spielsportarten
+(Trendsportarten)
+
+•
+
+in einer ausgewählten Trendsportart die
+anzuwendende Technik / Taktik verstehen und
+anwenden.
+
+•
+
+Mögliche Trendsportarten:
+Baseball, Ultimate,
+Intercrosse, Tchoukball,
+Smolball, Touchrugby, usw.
+
+Ganzheitliche Lernmethode
+
+7
+
+2. Leichtathletik
+
+Die Lernenden können
+
+2.1 Laufen, Werfen,
+Springen
+
+•
+
+•
+
+Mögliche Bereiche: Laufen,
+Werfen, Springen
+
+Technik- und/ oder
+Leistungsprüfung
+
+7
+
+3.
+
+7
+
+3.
+
+aus einem vorgegebenen Bereich mindestens in
+einer weiteren Disziplin die Fertigkeiten praktisch
+anwenden.
+
+3. Geräteturnen
+
+Die Lernenden können
+
+3.1 Balancieren, Drehen,
+Schwingen
+
+•
+
+7
+
+4. Fitness
+
+Die Lernenden können
+
+3
+
+4.1 Ausdauer
+
+•
+
+ihre Kenntnisse und ihr Hintergrundwissen im
+Ausdauerbereich anwenden.
+
+4
+
+4.2 Kraft und Beweglichkeit
+
+•
+
+ihre Kenntnisse im Bereich Kraft und Beweglichkeit
+im Hinblick auf ein gesundheitsorientiertes
+Basisprogramm anwenden.
+
+7
+3.
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Lerngebiete und
+Teilgebiete
+
+2
+
+5. Bewegung gestalten
+und Rhythmisieren
+
+aus einem vorgegebenen Bereich eine weitere
+Bewegungsabfolge vorzeigen.
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Umgang mit digitalen Medien
+zur Bewegungsanalyse
+Mögliche Bereiche:
+Balancieren, Drehen,
+Schwingen
+
+Technikprüfung
+
+•
+
+pulsanalysierendes Training
+
+•
+
+selbständiges Kraft- und
+Beweglichkeitstraining
+
+Umgang mit technischen
+Hilfsmitteln (Pulsuhr,
+Auswertung auf digitalen
+Medien)
+
+•
+
+Umgang mit digitalen Medien
+zur Bewegungsanalyse
+
+Literatur: HEGNER, Jost, 5.,
+überarbeitete Auflage 2012,
+Training fundiert erklärt:
+Handbuch der Trainingslehre
+
+Die Lernenden können
+
+Seite 227
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+2
+
+3.
+
+5
+
+5.1 Rhythmische
+Bewegungsabfolge
+
+6. Schwimmen und
+ergänzende
+Schwimmsportarten
+
+•
+
+ihr Bewegungsrepertoire zu Musik vertiefen.
+
+•
+
+Rhythmische Bewegungsfolge
+gestalten
+
+•
+
+Ropeskipping, Aerobic,
+Gymnastik oder Tanz
+
+Die Lernenden können
+
+Nach Möglichkeit ein
+weiteres Thema aus den
+folgenden Bereichen:
+
+5
+
+AVU-Methode (Aufnehmen –
+Verarbeiten – Umsetzen)
+
+Umgang mit digitalen Medien
+zur Bewegungsanalyse
+Technik- und/ oder
+Leistungsprüfung
+
+6.1 Schwimmtechniken
+
+•
+
+eine weitere der vier vorgegebenen
+Schwimmtechniken demonstrieren.
+
+•
+
+Crawl, Brustgleichschlag,
+Rückencrawl oder Delphin
+
+6.2 Distanzschwimmen
+
+•
+
+ihr eigenes Leistungsvermögen verbessern.
+
+•
+
+Distanzschwimmen
+
+Technikprüfung
+
+6.3 Wasserspringen
+
+•
+
+weitere Sprünge mit Eintauchen fusswärts und
+kopfwärts demonstrieren.
+
+•
+
+Mögliche Sprünge: Vorformen,
+100a, 101c, 400a, 401c
+(Herren), 102c (Damen)
+
+Ganzheitliche Lernmethode
+
+ihr Bewegungsrepertoire und Know How im Wasser
+erweitern.
+
+•
+
+6.4 Schwimmsportart
+
+•
+
+Mögliche Bereiche: Tauchen,
+Synchronschwimmen,
+Wasserball,
+Wassergymnastik,
+Rettungsschwimmen
+
+Seite 228
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+4.
+
+4.
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+10
+
+1. Spielen
+
+Die Lernenden können
+
+8
+
+1.1. Spielsportarten
+
+•
+
+2
+
+1.2. Ergänzende
+Spielsportarten
+(Trendsportarten)
+
+•
+
+7
+
+2. Leichtathletik
+
+Die Lernenden können
+
+2.1 Laufen, Werfen,
+Springen
+
+•
+
+7
+
+4.
+
+5
+
+5
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+die technischen und taktischen Grundlagen sowie
+die Spielregeln in mindestens einer weiteren von
+sechs vorgegebenen Spielsportarten anwenden.
+
+•
+
+Mögliche Spielsportarten:
+Basket-, Volley-, Hand-,
+Fussball, Unihockey,
+Badminton
+
+Technik- und/ oder
+Spielprüfung
+
+in einer ausgewählten Trendsportart die
+anzuwendende Technik / Taktik verstehen und
+anwenden.
+
+•
+
+Mögliche Trendsportarten:
+Baseball, Ultimate,
+Intercrosse, Tchoukball,
+Smolball, Touchrugby, usw.
+
+Ganzheitliche Lernmethode
+
+•
+
+Mögliche Bereiche: Laufen,
+Werfen, Springen
+
+Technik- und/ oder
+Leistungsprüfung
+
+aus einem vorgegebenen Bereich mindestens in
+einer weiteren Disziplin die Fertigkeiten praktisch
+anwenden.
+
+3. Geräteturnen
+
+Die Lernenden können
+
+3.1 Balancieren, Drehen,
+Schwingen
+
+•
+
+aus einem vorgegebenen Bereich eine weitere
+Bewegungsabfolge vorzeigen.
+
+Umgang mit digitalen Medien
+zur Bewegungsanalyse
+
+•
+
+Mögliche Bereiche:
+Balancieren, Drehen,
+Schwingen
+
+Technikprüfung
+Umgang mit digitalen Medien
+zur Bewegungsanalyse
+
+Seite 229
+
+Lehrplan Wirtschaftsmittelschule 2023
+4.
+
+4.
+
+7
+
+4. Fitness
+
+Die Lernenden können
+
+3
+
+4.1 Ausdauer
+
+•
+
+ihre vertieften Kenntnisse und ihr Hintergrundwissen
+im Ausdauerbereich anwenden.
+
+•
+
+pulsanalysierendes Training
+
+4
+
+4.2 Kraft und Beweglichkeit
+
+•
+
+ihre vertieften Kenntnisse im Bereich Kraft und
+Beweglichkeit im Hinblick auf ein
+gesundheitsorientiertes Basisprogramm anwenden.
+
+•
+
+selbständiges Kraft- und
+Beweglichkeitstraining
+
+2
+
+5. Bewegung gestalten
+und Rhythmisieren
+5.1 Rhythmische
+Bewegungsabfolge
+
+5
+
+6. Schwimmen und
+ergänzende
+Schwimmsportarten
+
+•
+
+ihr Bewegungsrepertoire zu Musik erweitern und
+verbessern.
+
+•
+
+Rhythmische Bewegungsfolge
+gestalten
+
+•
+
+Choreographie in
+Kleingruppen erarbeiten
+
+•
+
+Ropeskipping, Aerobic,
+Gymnastik oder Tanz
+
+AVU-Methode (Aufnehmen –
+Verarbeiten – Umsetzen)
+
+Die Lernenden können
+
+Nach Möglichkeit ein
+weiteres Thema aus den
+folgenden Bereichen:
+
+5
+
+Literatur: HEGNER, Jost, 5.,
+überarbeitete Auflage 2012,
+Training fundiert erklärt:
+Handbuch der Trainingslehre
+
+Die Lernenden können
+
+2
+
+4.
+
+Umgang mit technischen
+Hilfsmitteln (Pulsuhr,
+Auswertung auf digitalen
+Medien)
+
+Umgang mit digitalen Medien
+zur Bewegungsanalyse
+
+6.1 Schwimmtechniken
+
+•
+
+eine weitere der vier vorgegebenen
+Schwimmtechniken demonstrieren.
+
+•
+
+Crawl, Brustgleichschlag,
+Rückencrawl oder Delphin
+
+6.2 Distanzschwimmen
+
+•
+
+ihr eigenes Leistungsvermögen verbessern.
+
+•
+
+Distanzschwimmen
+
+6.3 Wasserspringen
+
+•
+
+weitere Sprünge mit Eintauchen fusswärts und
+kopfwärts demonstrieren.
+
+•
+
+Mögliche Sprünge: Vorformen,
+100a, 101c, 400a, 401c
+(Herren), 102c (Damen)
+
+6.4 Schwimmsportart
+
+•
+
+ihr Bewegungsrepertoire und Know How im Wasser
+erweitern.
+
+•
+
+Mögliche Bereiche: Tauchen,
+Synchronschwimmen,
+Wasserball,
+Wassergymnastik,
+Rettungsschwimmen
+
+Technik- und/ oder
+Leistungsprüfung
+
+Technikprüfung
+
+Ganzheitliche Lernmethode
+
+Seite 230
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+5.
+
+5.
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+10
+
+1. Spielen
+
+Die Lernenden können
+
+8
+
+1.3. Spielsportarten
+
+•
+
+2
+
+1.4. Ergänzende
+Spielsportarten
+(Trendsportarten)
+
+•
+
+7
+
+2. Leichtathletik
+
+Die Lernenden können
+
+2.1 Laufen, Werfen,
+Springen
+
+•
+
+7
+
+5.
+
+5
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+die technischen und taktischen Grundlagen sowie
+die Spielregeln in mindestens einer weiteren von
+sechs vorgegebenen Spielsportarten anwenden.
+
+•
+
+Mögliche Spielsportarten:
+Basket-, Volley-, Hand-,
+Fussball, Unihockey,
+Badminton
+
+Technik- und/ oder
+Spielprüfung
+
+in einer ausgewählten Trendsportart die
+anzuwendende Technik / Taktik verstehen und
+anwenden.
+
+•
+
+Mögliche Trendsportarten:
+Baseball, Ultimate,
+Intercrosse, Tchoukball,
+Smolball, Touchrugby, usw.
+
+Ganzheitliche Lernmethode
+
+•
+
+Mögliche Bereiche: Laufen,
+Werfen, Springen
+
+Technik- und/ oder
+Leistungsprüfung
+
+aus einem vorgegebenen Bereich mindestens in
+einer weiteren Disziplin die Fertigkeiten praktisch
+anwenden.
+
+3. Geräteturnen
+
+Die Lernenden können
+
+3.1 Balancieren, Drehen,
+Schwingen
+
+•
+
+aus einem vorgegebenen Bereich eine weitere
+Bewegungsabfolge vorzeigen.
+
+Umgang mit digitalen Medien
+zur Bewegungsanalyse
+•
+
+Mögliche Bereiche:
+Balancieren, Drehen,
+Schwingen
+
+Technikprüfung
+Umgang mit digitalen Medien
+zur Bewegungsanalyse
+
+5
+
+Seite 231
+
+Lehrplan Wirtschaftsmittelschule 2023
+5.
+
+5.
+
+7
+
+4. Fitness
+
+Die Lernenden können
+
+3
+
+4.1 Ausdauer
+
+•
+
+ihre vertieften Kenntnisse und ihr Hintergrundwissen
+im Ausdauerbereich anwenden.
+
+•
+
+pulsanalysierendes Training
+
+4
+
+4.2 Kraft und Beweglichkeit
+
+•
+
+ihre vertieften Kenntnisse im Bereich Kraft und
+Beweglichkeit im Hinblick auf ein
+gesundheitsorientiertes Basisprogramm anwenden.
+
+•
+
+selbständiges Kraft- und
+Beweglichkeitstraining
+
+2
+
+5. Bewegung gestalten
+und Rhythmisieren
+5.1 Rhythmische
+Bewegungsabfolge
+
+2
+
+Umgang mit technischen
+Hilfsmitteln (Pulsuhr,
+Auswertung auf digitalen
+Medien)
+Literatur: HEGNER, Jost, 5.,
+überarbeitete Auflage 2012,
+Training fundiert erklärt:
+Handbuch der Trainingslehre
+
+Die Lernenden können
+•
+
+ihr Bewegungsrepertoire zu Musik ergänzen und
+weiter verbessern.
+
+•
+
+Rhythmische Bewegungsfolge
+gestalten
+
+•
+
+Choreographie in
+Kleingruppen erarbeiten
+
+•
+
+Ropeskipping, Aerobic,
+Gymnastik oder Tanz
+
+AVU-Methode (Aufnehmen –
+Verarbeiten – Umsetzen)
+
+Seite 232
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+5.
+
+5
+
+6. Schwimmen und
+ergänzende
+Schwimmsportarten
+
+Die Lernenden können
+
+Nach Möglichkeit ein
+weiteres Thema aus den
+folgenden Bereichen:
+
+5
+
+Umgang mit digitalen Medien
+zur Bewegungsanalyse
+
+6.1 Schwimmtechniken
+
+•
+
+eine weitere der vier vorgegebenen
+Schwimmtechniken demonstrieren.
+
+•
+
+Crawl, Brustgleichschlag,
+Rückencrawl oder Delphin
+
+6.2 Distanzschwimmen
+
+•
+
+ihr eigenes Leistungsvermögen verbessern.
+
+•
+
+Distanzschwimmen
+
+6.3 Wasserspringen
+
+•
+
+weitere Sprünge mit Eintauchen fusswärts und
+kopfwärts demonstrieren.
+
+•
+
+Mögliche Sprünge: Vorformen,
+100a, 101c, 400a, 401c
+(Herren), 102c (Damen)
+
+6.4 Schwimmsportart
+
+•
+
+ihr Bewegungsrepertoire und Know How im Wasser
+erweitern.
+
+•
+
+Mögliche Bereiche: Tauchen,
+Synchronschwimmen,
+Wasserball,
+Wassergymnastik,
+Rettungsschwimmen
+
+Technik- und/ oder
+Leistungsprüfung
+
+Technikprüfung
+
+Ganzheitliche Lernmethode
+
+Der Sportunterricht im 6. Semester an der Alten Kantonsschule Aarau:
+• Es soll eine Wahl aus den 6 Lerngebieten getroffen werden.
+• Der Unterricht ist teilweise koedukativ und abteilungsübergreifend (Sporttagteambildung und Sporttagvorbereitung).
+• Der Unterricht wird insgesamt in 2 Unterrichtseinheiten aufgeteilt.
+Der Sportunterricht im 6. Semester an der Kanti Baden:
+• Der Unterricht findet als Wahlsport statt.
+• Der Unterricht ist koedukativ und abteilungsübergreifend.
+• Der Unterricht wird insgesamt in 2 Kurse (Unterrichtseinheiten) aufgeteilt.
+• Pro Kurs werden parallel mehrere Themen angeboten.
+• Die Lernenden wählen aus vorgegeben Inhalten nach ihren Interessen bestimmte Sportarten aus.
+Aus den 6 Lerngebieten werden 2 Lerngebiete ausgewählt:
+Seite 233
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Sem.
+
+Richtwerte
+Lektionen
+
+6.
+
+10
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Spielen
+
+Die Lernenden können
+
+1.1. Nach Möglichkeit
+Spielsportarten
+
+•
+
+1.2. Ergänzende
+Spielsportarten
+(Trendsportarten) und
+Outdoorsportarten
+
+•
+
+2. Leichtathletik
+
+Die Lernenden können
+
+2.1 Nach Möglichkeit
+Laufen, Werfen, Springen
+
+•
+
+•
+
+10
+
+6.
+
+10
+10
+
+6.
+
+10
+
+10
+
+3. Geräteturnen und
+Klettern
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+im ausgewählten Sportspiel ihre spielspezifischen
+Fertigkeiten verbessern.
+in spezifischen Spielsituationen individuell- und
+kollektivtaktisch angemessen handeln.
+
+•
+
+Schwerpunkte aus den
+folgenden Spielsportarten:
+Basketball, Handball, Futsal /
+Fussball, Volleyball,
+Unihockey, Badminton
+
+Technik- und/ oder
+Spielprüfung
+
+anhand ihrer Fähigkeiten die verlangten
+technischen und taktischen Kompetenzen
+anwenden und zu einem gelungenen Spielerlebnis
+beitragen.
+
+•
+
+ein Spiel aus den bereits
+Erworbenen vertiefen:
+Baseball, Ultimate,
+Intercrosse, Tchoukball,
+Smolball, Touchrugby oder
+weitere Outdoorsportarten
+Eishockey, Curling, Rudern
+usw.
+
+Ganzheitliche Lernmethode
+
+•
+
+Mehrkampf aus folgenden
+Bereichen: Laufen, Werfen,
+Springen
+
+Leistungsprüfung
+
+folgende Bereiche:
+Geräteturnen, Parkour
+
+Technikprüfung
+
+die disziplinspezifischen Fertigkeiten unter
+Wettkampfbedingungen differenziert anwenden.
+
+Umgang mit digitalen Medien
+zur Bewegungsanalyse
+
+Die Lernenden können
+
+3.1 Nach Möglichkeit
+Balancieren, Drehen,
+Schwingen
+
+•
+
+3.2 Nach Möglichkeit
+Klettern
+
+•
+
+•
+
+einzelne Elemente zu einer Verbindung
+zusammenstellen.
+Bewegungsaufgaben situationsangepasst lösen.
+
+•
+
+sich gegenseitig korrekt sichern und die
+Grundtechniken des Sportkletterns anwenden.
+
+•
+
+Einführung Sportklettern
+(indoor)
+
+Umgang mit digitalen Medien
+zur Bewegungsanalyse
+
+Seite 234
+
+Lehrplan Wirtschaftsmittelschule 2023
+6.
+
+10
+
+10
+
+6.
+
+10
+
+10
+
+6.
+
+10
+
+4. Fitness
+
+Die Lernenden können
+
+5.1 Nach Möglichkeit
+Ausdauer
+
+•
+
+Grundlagenausdauer mittels angepassten Übungsund Trainingsformen trainieren und erhalten.
+
+•
+
+Schwerpunkte in den
+Bereichen Ausdauer, Kraft
+und Beweglichkeit setzen
+
+5.2 Nach Möglichkeit Kraft
+und Beweglichkeit
+
+•
+
+Kräftigungsübungen mit dem eigenen Körpergewicht
+und an Krafttrainingsgeräten korrekt ausführen.
+
+•
+
+Kräftigungsübungen im
+Kraftraum
+
+•
+
+das Beweglichkeitstraining selbständig und korrekt
+anwenden.
+
+•
+
+Beweglichkeitstraining
+allgemein und
+sportartenspezifisch
+
+•
+
+Ropeskipping, Aerobic,
+Gymnastik oder Tanz
+
+Technikprüfung
+
+ihre Bewegungserfahrungen in den bekannten
+Schwimmstilen und im Wasserspringen erweitern
+und vertiefen.
+
+•
+
+Crawl, Brustgleichschlag,
+Rückencrawl oder Delphin
+
+Technikprüfung
+
+•
+
+Mögliche Sprünge: Vorformen,
+100a, 101c, 400a, 401c
+(Herren), 102c (Damen)
+
+Technikprüfung
+
+Ihr Bewegungsrepertoire auf die ergänzenden
+Wassersportarten übertragen.
+
+•
+
+Mögliche Bereiche: Tauchen,
+Synchronschwimmen,
+Wasserball,
+Wassergymnastik,
+Rettungsschwimmen
+
+Ganzheitliche Lernmethode
+
+5. Bewegung gestalten
+und Rhythmisieren
+
+Die Lernenden können
+
+6.1 Nach Möglichkeit
+weiterführende,
+fortgeschrittene
+Tanzschritte und/oder
+Bewegungsformen
+
+•
+
+in verschiedenen Raum- und Bewegungsebenen
+(Spiegelungen, zeitlich versetzt) gestaltend arbeiten.
+
+6.2 Nach Möglichkeit
+vorgegebene,
+weiterführende
+Bewegungsfolgen mit oder
+ohne Requisiten
+
+•
+
+ein vorgegebenes Bewegungsmuster mit oder ohne
+Requisiten in Kraft, Raum und Zeit variierend
+gestalten.
+
+6. Schwimmen und
+ergänzende
+Schwimmsportarten
+
+Technik- und/ oder
+Leistungsprüfung
+
+Die Lernenden können
+
+6.1 Nach Möglichkeit
+weitere Schwimmstile oder
+Sprünge
+
+•
+
+6.2 Nach Möglichkeit
+ergänzende
+Wassersportarten wie
+Wasserball, Tauchen,
+Synchronschwimmen,
+Rettungsschwimmen
+
+•
+
+10
+
+Umgang mit digitalen Medien
+zur Bewegungsanalyse
+
+Seite 235
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+Fach IDAF / IDPA
+1. Allgemeines
+- Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+- Rahmenlehrplan für die Berufsmaturität 2012
+Grundlagen
+
+10% des Berufsmaturitätsunterrichts und der Lernstunden sind dem interdisziplinären Arbeiten gewidmet. Es umfasst das
+interdisziplinäre Arbeiten in den Fächern aller Unterrichtsbereiche (IDAF) und die interdisziplinäre Projektarbeit (IDPA). Die
+entsprechenden Lektionen und Lernstunden verteilen sich wie folgt auf die Ausrichtungen der Berufsmaturität:
+1. Sem.
+
+3. Sem.
+2 IDAF Deutsch /+?
+1 IDAF VBR/FRW
+
+Lektionenverteilung
+
+Schlussprüfung
+
+2. Sem.
+
+keine
+
+4. Sem.
+
+5. Sem.
+
+2 IDAF IKA / + ?
+1 IDAF VBR/FRW
+
+Einbezug in Abschlusszertifikate
+
+6. Sem.
+1 L. IDPA
+Abschluss der
+IDPA im 4. Jahr
+
+BM
+
+2. Allgemeine Bildungsziele
+Die Lernenden sind in der Lage, ein Thema selbstständig zu untersuchen oder zu gestalten sowie die Ergebnisse in geeigneter Form zu präsentieren. Sie
+erweitern und relativieren ihr disziplinäres Wissen und Können und wenden es in einem neuen Kontext an. Sie lernen weiter, in Zusammenhängen und Systemen
+zu denken, wissenschaftlich zu recherchieren und zu dokumentieren sowie im Team oder allein zu arbeiten. Begleitend zu ihrem Erarbeitungsprozess üben sich
+die Lernenden in der kritischen Reflexion und Diskussion. Ausschlaggebend für den Gesamterfolg von interdisziplinärem Arbeiten (IDAF und IDPA) ist, ob
+Erkenntnisse, Denkweisen und Methoden aus zwei oder mehreren Fächern so integriert werden, dass der Kompetenz- und Erkenntnisgewinn die Möglichkeiten
+eines Einzelfaches übersteigt.
+Eine sachkundige und unterstützende Betreuung durch die Lehrpersonen ist für den Kompetenzzuwachs der Lernenden sowie für die Qualität von IDAF und
+IDPA unabdingbar. IDAF und IDPA bereiten die Lernenden auf die Bewältigung komplexer Aufgaben und selbstständiger Arbeiten auf Fachhochschulstufe vor.
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden im Rahmen von IDAF und IDPA in den folgenden überfachlichen Kompetenzen gefördert:
+• Methodisches Vorgehen: sich in ein Thema einarbeiten; eine Fragestellung, Hypothese oder Gestaltungsidee formulieren; disziplinäres Wissen und
+Können zur Problemlösung nutzen; geeignete methodische Vorgehensweisen für die Untersuchung und Gestaltung anwenden oder entwickeln
+• Planung und Durchführung von Projekten: konzeptionell denken; ein Projekt in Grundzügen skizzieren; die Arbeit nach einem Zeitplan strukturieren;
+selbstständig und beharrlich auf ein Ziel hin arbeiten; den Erarbeitungsprozess und insbesondere die verwendeten Methoden kritisch reflektieren
+• Sozialkompetenz: im Falle von Teamarbeit die Verantwortlichkeiten im Team festlegen, sachorientiert zusammenarbeiten, eigene Stärken einbringen
+sowie mit Widerständen und Konflikten umgehen; mit den Betreuungspersonen konstruktiv zusammenarbeiten, Vereinbarungen mit ihnen einhalten und
+Unterstützung bei ihnen holen, wenn sie nötig ist
+• Informationssuche: verschiedenartige Informationsquellen nutzen und bewerten; Gewährspersonen befragen; das Ergebnis von Recherchen im
+geeigneten Medium festhalten; korrekt zitieren
+Seite 236
+
+Lehrplan Wirtschaftsmittelschule 2023
+•
+•
+•
+
+Nachhaltigkeitsorientiertes Denken: die eigenen und fremden Werte und Haltungen kritisch reflektieren; mit der Ungewissheit offener Situationen
+umgehen; sich an einem konkreten Fall mit gesellschaftlichen und ökologischen Fragen auseinandersetzen; gemeinsame Vorstellungen über die
+Gestaltung der Zukunft entwickeln
+Kreative Betätigung: handwerkliches Geschick, Kreativität und künstlerisches Talent an den Tag legen
+Kommunikation und Präsentation: die Ergebnisse strukturieren und in geeigneter Form festhalten; die Ergebnisse und ihre Erarbeitung vor Publikum
+präsentieren und kommentieren
+
+Diese überfachlichen Kompetenzen werden im interdisziplinären Arbeiten in den Fächern aller Unterrichtsbereiche (IDAF) erworben und in der interdisziplinären
+Projektarbeit (IDPA) eingesetzt. Sie ergänzen die fachlichen Kompetenzen, die in den verschiedenen Beiträgen der Lernenden zum IDAF sowie in der IDPA zum
+Zuge kommen und die hier nicht weiter ausgeführt werden.
+Die überfachlichen Kompetenzen werden soweit überprüft, als sie beobachtbar und mit Kriterien bewertbar sind.
+
+4. IDAF-Elemente
+IDAF Modul 1
+IDAF Modul 2
+IDAF Modul 3
+IDAF Modul 4
+IDAF Modul 5
+IDAF Modul 6
+
+Deutsch und zusätzliches BM-Fach (Fach Projektmanagement & Kommunikation)
+Deutsch und zusätzliches BM-Fach (Fach Projektmanagement & Kommunikation)
+IKA und zusätzliches BM-Fach (Fach Projektmanagement & Kommunikation)
+IKA und zusätzliches BM-Fach (Fach Projektmanagement & Kommunikation)
+VBR und FRW (Fach Projekte & Prozesse)
+VBR und FRW (Fach Projekte & Prozesse)
+
+Die Details sind im Papier „Reglement IDAF“ geregelt.
+
+Seite 237
+
+Lehrplan Wirtschaftsmittelschule 2023
+
+5. IDPA
+Die Einzelheiten zur IDPA werden in einem besonderen Reglement „Reglement interdisziplinäre Projektarbeit WIMS, ab Schuljahr 2019-20“ festgelegt.
+
+6. Note „Interdisziplinäres Arbeiten“ in der BM
+Die Note für das interdisziplinäre Arbeiten ergibt sich je zur Hälfte aus der Note für die Interdisziplinäre Projektarbeit und der Erfahrungsnote IDAF. (BMV Art. 24,
+Abs. 5). Die Erfahrungsnote IDAF wird aus dem Durschnitt der 6 Arbeiten auf eine halbe oder ganze Note gerundet. Die Note der IDPA wird ebenfalls auf eine
+halbe oder ganze Note gerundet.
+
+Seite 238
+
 423.123
 Anhang 13a * (Stand 1. August 2019)
 
@@ -172326,7 +198921,7 @@ anbieten.
 2
 
 423.123
-Anhang 13b * (Stand 1. August 2019)
+Anhang 13b 1 (Stand 1. August 2023)
 
 1. Stundentafel Informatikmittelschule
 A. Obligatorische Fächer
@@ -172352,7 +198947,7 @@ Total Wochenlektionen 4)
 B. Freifächer
 Italienisch oder Spanisch
 
-*
+1
 
 1.
 
@@ -172439,15 +199034,14 @@ Der Unterricht im EFZ-Fach Informatikkompetenzen (Fachrichtung Applikationsentwi
 Das Lernatelier Informatik dient dem Transfer zwischen Theorie und beruflicher Praxis und
 findet an einer Berufsfachschule statt.
 4)
-Durchschnitt beider Semester..
+Durchschnitt beider Semester.
 5)
 Zuzüglich Sporttage.
 
 2. Betrieblicher Praxisaufenthalt (Langzeitpraktikum)
 Dauer
-Der betriebliche Praxisaufenthalt (Langzeitpraktikum) dauert mindestens ein
-Kalenderjahr (inkl. der individuellen praktischen Arbeit (IPA) von zehn Tagen, inkl.
-Ferien von fünf Wochen).
+Der betriebliche Praxisaufenthalt (Langzeitpraktikum) dauert mindestens zwölf
+Monate Vollzeit (inkl. der individuellen praktischen Arbeit [IPA] und Ferien).
 Praktika
 Die Schülerinnen und Schüler suchen ihren Praktikumsplatz selbst. Hinsichtlich der
 Praktika gelten die massgebenden Bestimmungen des Bundes.
@@ -223973,6 +250567,8 @@ Informatik
 
 99
 
+423.123
+
 Departement
 Bildung, Kultur und Sport
 Abteilung Berufsbildung
@@ -223983,6 +250579,7 @@ Aargau
 Lehrplan FMS
 
 August 2022
+(aktualisierte Fassung vom 1. August 2023)
 
 Anhang 16a Mittelschulverordnung
 
@@ -224025,9 +250622,10 @@ Philosophie/Ethik (Berufsfelder: Gesundheit/Naturwissenschaften, Soziale Arbeit)
 Individuum und Gesellschaft (2. Klasse) (Berufsfeld: Soziale Arbeit) ........................................................................................................ 144
 Individuum und Gesellschaft (3. Klasse) (Berufsfeld: Soziale Arbeit) ........................................................................................................ 147
 Bildnerisches und Technisches Gestalten (Berufsfeld: Pädagogik) .......................................................................................................... 151
-Bildnerisches und Technisches Gestalten (Berufsfeld: Gestaltung und Kunst) ......................................................................................... 154
-Theater/Auftrittskompetenz (Berufsfeld: Kommunikation und Information) ............................................................................................... 159
-Projektunterricht (PU) / Selbständige Arbeit (SAR) .............................................................................................................................. 165
+Blockkurs Bildnerisches und Technisches Gestalten (Berufsfeld: Pädagogik) ....................................................................................... 154
+Bildnerisches und Technisches Gestalten (Berufsfeld: Gestaltung und Kunst) ......................................................................................... 158
+Theater/Auftrittskompetenz (Berufsfeld: Kommunikation und Information) ............................................................................................... 163
+Projektunterricht (PU) / Selbständige Arbeit (SAR) .............................................................................................................................. 169
 
 GRUNDLAGENFÄCHER
 
@@ -224145,7 +250743,7 @@ das Angebot von Mediatheken als Hilfsmittel selbstständig nutzen.
 
 
 Sachtexte mithilfe des Einsatzes von Lesestrategien verstehen
-und erschliessen, z. B. Unterstreichen, Randnotizen, Zwischentitel
+und erschliessen , z. B. Unterstreichen, Randnotizen, Zwischentitel
 etc.
 
 
@@ -230103,18 +256701,18 @@ unterrichtet werden.
 1. ALLGEMEINE BILDUNGSZIELE
 Das Fach Sport bietet den Lernenden den Zugang zur Entwicklung des menschlichen Körpers und zum Sozialverhalten des Menschen. Der Sportunterricht fördert die psychomotorischen Fähigkeiten sowie die Schulung des Körpers als Organismus und als Ausdrucksmittel. Er ermöglicht es den Lernenden, Körpererfahrung und Bewegung zu
 reflektieren.
-Durch vielfältige Körper- und Bewegungserfahrungen entwickeln die Lernenden im Sportunterricht einen persönlichen Zugang zur Sportkultur, zu Gesundheitsverständnis, Fitness und Bewegungsfreude. Im Sportunterricht kann
-eine gesunde Lebenshaltung erlernt, erfahren und erlebt werden. Er animiert dazu, au ch über die Schulzeit hinaus
+Durch vielfältige Körper- und Bewegungserfahrungen entwickeln die Lernenden im Sportunterricht einen persönlichen Zugang zur Sportkultur, zu Gesundheitsverständnis, Fitness un d Bewegungsfreude. Im Sportunterricht kann
+eine gesunde Lebenshaltung erlernt, erfahren und erlebt werden. Er animiert dazu, auch über die Schulzeit hinaus
 Sport zu treiben.
 Im Sportunterricht lernen die Lernenden, mit persönlichen Leistungsgrenzen umzugehen, sich bei Spiel und Wettkampf mit anderen zu messen und sich dabei wichtige soziale Verhaltensnormen wie Hilfsbereitschaft, Fairplay,
-Durchsetzungsvermögen und Selbstdisziplin anzueignen. Das Fach Sport fördert dadurch Team - und Kooperationsfähigkeit, die im Berufsleben von grosser Bedeutung sind.
+Durchsetzungsvermögen und Selbstdisziplin anzueignen. Das Fach Sport fördert dadurch Team- und Kooperationsfähigkeit, die im Berufsleben von grosser Bedeutung sind.
 Für die Lernenden sollen durch den Sport verschiedene Sinn- und Eindrucksperspektiven eröffnet werden. Anhand
 von Leistungserfahrungen, von Erfahrungen des Miteinanders, im Entdecken von Ausdruckmöglichkeiten mit dem
 eigenen Körper in Bewegung, im Erfahren von speziellen Körperwahrnehmungen, im Eingehen von Wagnissen und
 im Erfahren von gesundheitsrelevantem Sporttreiben lässt sich ein positives und der Realität angemessenes
 Selbstbild entwickeln.
 2. BEITRAG DES FACHS ZU DEN ÜBERFACHLICHEN KOMPETENZEN
-Im Sportunterricht lernen die Lernenden einen verantwortungsvollen Umgang mit ihre m Körper. Sie entwickeln damit ihre Selbstkompetenz. In sozialen Lernsituationen übernehmen sie verschiedene Rollen und werden in Werthaltungen wie Fairness, Rücksichtnahme und Solidarität gefördert. Leistungserfahrungen im Bereich der Ausdauer,
+Im Sportunterricht lernen die Lernenden einen verantwortungsvollen Umgang mit ihrem Körper. Sie entwickeln damit ihre Selbstkompetenz. In sozialen Lernsituationen übernehmen sie verschiedene Rollen und werden in Werthaltungen wie Fairness, Rücksichtnahme und Solidarität gefördert. Leistungserfahrungen im Bereich der Ausdauer,
 Koordination und Motorik verstärken insbesondere emotionale, motivationale und volitionale Kompetenzen der Lernenden.
 Selbstständigkeit
 • Zielorientiert und ausdauernd an einem Thema arbeiten können
@@ -230140,7 +256738,7 @@ Sprachkompetenz
 Arbeits- und Lernfähigkeiten
 • Organisatorische Fähigkeiten entwickeln können
 • Misserfolge im Lernprozess akzeptieren, reflektieren und weiter an sich arbeiten können
-• Den positiven Einfluss von Bewegung und Sport auf die Konzentrations- und Lernfähigkeit erleben
+• Den positiven Einfluss von Bewegung und Sport auf die Konzentrations - und Lernfähigkeit erleben
 IKT-Kompetenzen
 • Den korrekten Umgang mit technischen Hilfsmitteln beherrschen können
 • Digitale Medien zur Bewegungsanalyse einsetzen können
@@ -230149,18 +256747,18 @@ Interessen
 können
 • Veränderungen, Tendenzen und Neuerungen im Sport kritisch verfolgen können
 Praktische Fähigkeiten
-• Die richtigen Handgriffe bei Geräteaufbau und Hilfestellungen kennen und anwenden könn en
+• Die richtigen Handgriffe bei Geräteaufbau und Hilfestellungen kennen und anwenden können
 • Sich in organisatorische Abläufe eingliedern, sich in ihnen zurechtfinden und sie mitgestalten können
 
 Vorbereitung der Lernenden auf die Fachmaturitätsarbeit
-Die Lernenden erhalten durch eine breite Palette praktischer, theoretischer und überfachlic her Inhalte Anregungen
+Die Lernenden erhalten durch eine breite Palette praktischer, theoretischer und überfachlicher Inhalte Anregungen
 für Themen einer Fachmaturitätsarbeit.
 Berufsfeldbezogene Schwerpunkte setzen
 • Pädagogik, z. B. für sportpädagogische Inhalte sensibilisieren
 • Kommunikation, z. B. Sportmarketing
 • Gesundheit, z. B. Sport und Gesundheit als Prävention, Ergonomie im Berufsalltag, Ernährung und Entspannung
 • Gestaltung und Kunst, z. B. mit Fotografie und Film Bewegung thematisieren, Vorführungen besuchen
-• Soziale Arbeit, z. B. Organisation eines kleinen Sportevents oder Turniers mit einer Gruppe ode r der Klasse
+• Soziale Arbeit, z. B. Organisation eines kleinen Sportevents oder Turniers mit einer Gruppe oder der Klasse
 
 Lehrplan FMS
 
@@ -230204,7 +256802,7 @@ Die Schülerinnen und Schüler können
 
 •
 
-ein tänzerisches und gymnastisches Bewegungsrepertoire erwerben.
+ein tänzerisches und gymnastisches Bewegungsrepertoire erwerben .
 
 •
 
@@ -230347,7 +256945,7 @@ ihre Grundlagenausdauer verbessern und verstehen die gesundheitsrelevante Bedeut
 
 • verschiedene Dehnmethoden anwenden und damit ihre Beweglichkeit
 verbessern.
-• eine Entspannungsmethode erfahren und mit Anleitung oder selbstständig anwenden.
+• eine Entspannungsmethode erfahren und mit Anleitung oder selbst ständig anwenden.
 • ein Bewusstsein für Zustände von Entspannung und Stress entwickeln.
 
 2 Gestaltung und Darstellung
@@ -230552,7 +257150,7 @@ rhythmische Folgen und/oder Tanzstile übernehmen.
 
 •
 
-alleine oder in Gruppen eine Bewegungskombination oder Choreografie
+alleine oder in Gruppen eine Bewegungskombination oder Choreogra fie
 gestalten und präsentieren.
 
 •
@@ -230582,7 +257180,7 @@ Die Schülerinnen und Schüler können
 
 •
 
-die Grundfertigkeiten der Leichtathletik disziplinspezifisch einsetzen.
+die Grundfertigkeiten der Leichtathletik disziplinspezifisch einsetzen .
 
 •
 
@@ -230661,7 +257259,7 @@ gesundheitsrelevante Verhaltensweisen vertiefend reflektieren und nachhaltig ums
 
 •
 
-den Nutzen einer lebenslangen sportlichen Betätigung erkennen, z. B.
+den Nutzen einer lebenslangen sportlichen Betätigung erkennen , z. B.
 Lifetime-Sport.
 
 •
@@ -235404,7 +262002,8 @@ In der Auseinandersetzung mit sozialen Fragen können die Lernenden sich eine ei
 Einflussmöglichkeiten sowie Handlungsspielräume auf Basis der rechtlichen Grundlagen.
 Der Unterricht orientiert sich an realen Gegebenheiten in der Praxis und fördert durch Exkursionen oder Projekte Einblicke in
 bestehende Institutionen und konkrete Abläufe.
-Die Lernenden können in privaten Haushalten und sozialen Institutionen Probleme sachgerecht und nachhaltig lösen. Sie sind in der Lage, unterschiedliche Meinungen zu vertreten und verantwortungsvoll zu handeln.
+Die Lernenden können in privaten Haushalten und sozialen Institutionen Probleme sachgerecht und nachhaltig lösen. Sie
+sind in der Lage, unterschiedliche Meinungen zu vertreten und verantwortungsvoll zu handeln.
 2. BEITRAG DES FACHS ZU DEN ÜBERFACHLICHEN KOMPETENZEN
 Selbstständigkeit
 • Informationsquellen evaluieren und beurteilen
@@ -235748,11 +262347,12 @@ Sprachkompetenz
 Arbeits- und Lernverhalten
  Auf Unvorhersehbares reagieren können und sich für Problemlösungsprozesse interessieren
  Verschiedene Strategien beim Lösen von Aufgaben gezielt einsetzen
- Ökologisch bewusst mit Materialien, Werkzeugen und Medien umgehen
+
 Lehrplan FMS
 
 Seite 151
 
+ Ökologisch bewusst mit Materialien, Werkzeugen und Medien umgehen
 IKT-Kompetenzen
  Digitale Medien reflektiert und kompetent nutzen
  Layout- und Präsentationstechniken gezielt einsetzen
@@ -235975,6 +262575,308 @@ Lehrplan FMS
 
 Seite 153
 
+FACHLEHRPLAN BLOCKKURS BILDNERISCHES UND TECHNISCHES GESTALTEN
+BERUFSFELDER
+PÄDAGOGIK
+STUNDENDOTATION
+Klasse
+Blockwoche
+
+1. Klasse
+
+2. Klasse
+
+3. Klasse
+
+–
+
+1
+
+1
+
+1. ALLGEMEINE BILDUNGSZIELE
+Der Unterricht sensibilisiert die Schülerinnen und Schüler in den zwei Blockwochen für die Funktion und Ästhetik alltäglicher
+Designobjekte. Insbesondere das Verstehen ihrer funktionalen Aspekte wird ins Zentrum gerückt.
+Übung in der Anwendung von Verfahren und von experimentellen Ansätzen wirkt sich direkt auf das Selbstwertgefühl aus,
+macht neugierig und regt die Kreativität an. Die Selbstbeurteilungskompetenz ist integraler Bestandteil im Prozess des
+Gestaltens. Überfachliche Kompetenzen wie Ausdauer, Selbstständigkeit und lösungsorientiertes Denken werden geübt,
+gefordert und gestärkt.
+Die Schülerinnen und Schüler eignen sich durch die handwerklich-gestalterische Praxis fundierte Kompetenzen an, mit Hilfe
+derer sie exemplarisch einen gestalterischen Prozess bewältigen lernen. Dabei wird das Augenmerk im Besonderen auf die
+drei Schwerpunkte Entwurfsprozess, Planung und Ausführung gelegt.
+Die erste Blockwoche in der 2. Klasse setzt das Material und die dazugehörigen Verfahren ins Zentrum. Haptische
+Erfahrungen werden ermöglicht, Verfahrenssicherheit und Materialkenntnisse gezielt gefördert.
+In der zweiten Blockwoche in der 3. Klasse bildet ein vorgegebenes Thema den Rahmen für ein eigenes Projekt. Es gilt
+eigene Ideen in der Realisierung eines selbstständigen Produktes in Abhängigkeit der technischen Möglichkeiten sichtbar zu
+machen. Dabei steht der Designprozess im Vordergrund, an welchem exemplarisch die Planung und Umsetzung von
+Projekten gelernt wird.
+2. BEITRAG DES FACHS ZU DEN ÜBERFACHLICHEN KOMPETENZEN
+Selbstständigkeit
+ Eigene Gestaltungsweise in der Formfindung entwickeln
+ Im eigenen Projekt Fragestellungen formulieren
+Reflexive Fähigkeiten
+ Prozesse analysieren und das Rezeptions- und Produktionsverhalten kritisch hinterfragen
+ Umfangreiche und komplexe Zusammenhänge erfassen und einordnen
+ Durch die Auseinandersetzung mit der Produktion und mit Werkstoffen Konsumthemen aufgreifen und das eigene Konsumverhalten reflektieren
+Sozialkompetenz
+ Teamfähig und kooperativ sein und die Zusammenarbeit suchen
+ Toleranz und Wertschätzung für Vielfalt zeigen
+Sprachkompetenz
+ Gestalterische und visuelle Phänomene in Sprache ausdrücken
+ Einen systematischen Zugang zum dreidimensionalen Gestalten als nonverbale Kommunikationsform finden
+Arbeits- und Lernverhalten
+ Auf Unvorhersehbares reagieren können und sich für Problemlösungsprozesse interessieren
+ Verschiedene Strategien beim Lösen von Aufgaben gezielt einsetzen
+
+Lehrplan FMS
+
+Seite 154
+
+
+
+Ökologisch bewusst mit Materialien, Werkzeugen und Medien umgehen
+
+IKT-Kompetenzen
+ Digitale Medien reflektiert und kompetent nutzen
+ Layout- und Präsentationstechniken gezielt einsetzen
+Interessen
+ Die Bedeutung von Produktdesign im Alltag erkennen und verstehen lernen
+ sich neugierig zeigen und das eigene Interesse einbringen
+Praktische Fähigkeiten
+ Handwerkliche Fertigkeiten erlangen
+ Maschinen und technische Gerätschaften kennen und anwenden könne n
+ Die Bedeutung einer kritischen Auseinandersetzung mit Design für die Pädagogik erkennen
+ Vorbereitung der Schülerinnen und Schüler auf die Zukunft als Lehrpersonen
+
+3. LERNGEBIETE, FACHLICHE KOMPETENZEN UND QUERVERBINDUNGEN 2. KLASSE
+3.1 LERNGEBIETE UND FACHLICHE KOMPETENZEN 2. KLASSE
+Lerngebiete
+
+Fachliche Kompetenzen
+
+1. Aneignung und Entwicklung
+
+Die Schülerinnen und Schüler können
+
+1.1 Raum und Körper
+
+
+
+ein räumliches Vorstellungsvermögen für Formen, Proportionen und
+Raum entwickeln und anwenden.
+
+
+
+die Gestaltungskriterien einer plastischen Form benennen, z. B. Volumen, Form, Raum-Körper-Lagebezug, Konturwirkung und Oberflächenbeschaffenheit.
+
+
+
+das Zusammenspiel von Material, Form und Funktion erkennen.
+
+
+
+Recherchen zu einem Material oder einem Verfahren anstellen.
+
+
+
+den Nutzen eines Experiments erkennen.
+
+
+
+Experimente als gestalterische Herangehensweise einsetzen.
+
+
+
+eigene Gestaltungsabsichten in Skizzen, Planzeichnungen oder Modellen konkretisieren.
+
+
+
+unterschiedliche Verfahren zur Bearbeitung eines Materials anwenden
+und eine eigene Form finden.
+
+
+
+die Auswahl des favorisierten Entwurfs begründen.
+
+1.2 Recherche und Experiment
+
+1.3 Entwurf
+
+2. Umsetzung und Produktion
+
+Die Schülerinnen und Schüler können bei der Umsetzung ins Endprodukt
+
+2.1 Werkstoffe und Materialien
+
+
+
+Technische Vorgehensweisen unterscheiden und fachgerecht im eigenen, konkreten Vorhaben anwenden.
+
+
+
+einzelne Materialien, deren Herkunft, Eigenschaften und Herstellungsweisen benennen.
+
+
+
+verantwortungsvoll mit Material umgehen.
+
+
+
+Maschinen und Werkzeuge korrekt handhaben und alle Sicherheitsvorkehrungen anwenden.
+
+2.2 Werkzeug- und Maschinenkenntnisse
+
+Lehrplan FMS
+
+Seite 155
+
+3. Auswertung und Präsentation
+
+Die Schülerinnen und Schüler können
+
+3.1 Auswertung und Vernetzung
+
+
+
+ihren Arbeitsprozess konstruktiv kritisch reflektieren und erkennen, wo
+noch eigener Handlungsbedarf besteht.
+
+
+
+eigene und andere Arbeiten differenziert nach gestalterischen und
+handwerklichen Gesichtspunkten (Kriterien) diskutieren.
+
+
+
+das eigene Produkt in einen Kontext von Design und Kunst setzen.
+
+
+
+Arbeitsprozesse und Produkte dokumentieren.
+
+3.2 Dokumentation
+
+4. LERNGEBIETE, FACHLICHE KOMPETENZEN UND QUERVERBINDUNGEN 3. KLASSE
+4.1 LERNGEBIETE UND FACHLICHE KOMPETENZEN 3. KLASSE
+Lerngebiete
+
+Fachliche Kompetenzen
+
+1. Aneignung und Entwicklung
+
+Die Schülerinnen und Schüler können
+
+1.1 Idee
+
+
+
+zu einem vorgegebenen Thema eigene Projektideen entwickeln.
+
+
+
+verschiedene Ideen gegeneinander abwägen und ihr Potential erkennen.
+
+
+
+Recherchen zu einem Thema anstellen.
+
+
+
+Experimente als gestalterische Herangehensweise einsetzen.
+
+
+
+Gewonnene Handlungsaspekte aus der ersten Blockwoche aufgreifen
+und vertiefen.
+
+
+
+eigene Gestaltungsabsichten in Skizzen, Planzeichnungen oder Modellen konkretisieren.
+
+
+
+unterschiedliche Verfahren zur Bearbeitung eines Materials anwenden
+und eine eigene Form finden.
+
+
+
+die Auswahl des favorisierten Entwurfs begründen.
+
+1.2 Recherche und Experiment
+
+1.3 Entwurf
+
+2. Umsetzung und Produktion
+
+Die Schülerinnen und Schüler können
+
+2.1 Prototyp
+
+
+
+sich über Versuche einem Endprodukt annähern.
+
+
+
+einen Prototyp realisieren, kritisch analysieren und anpassen.
+
+
+
+Projektspezifisch Verfahren festlegen und fachgerecht anwenden.
+
+
+
+das geeignete Material für das eigene Projekt auswählen.
+
+
+
+verantwortungsvoll und ökologisch sinnvoll mit Material umgehen und
+dieses ressourcenschonend verwenden.
+
+2.3 Werkzeug- und Maschinenkenntnisse
+
+
+
+Maschinen und Werkzeuge korrekt handhaben und alle Sicherheitsvorkehrungen anwenden.
+
+3. Auswertung und Präsentation
+
+Die Schülerinnen und Schüler können
+
+3.1 Auswertung und Vernetzung
+
+
+
+ihren Arbeitsprozess konstruktiv und kritisch reflektieren sowie erkennen, wo noch eigener Handlungsbedarf besteht.
+
+
+
+eigene und andere Arbeiten differenziert nach gestalterischen, technischen und handwerklichen Gesichtspunkten (Kriterien) diskutieren.
+
+2.2 Werkstoffe und Materialien
+
+Lehrplan FMS
+
+Seite 156
+
+Lerngebiete
+
+3.2 Präsentation
+
+Lehrplan FMS
+
+Fachliche Kompetenzen
+
+
+das eigene Produkt in einen Kontext von Design und Kunst setzen.
+
+
+
+den Arbeitsprozess dokumentieren und das Produkt inszenieren und
+präsentieren.
+
+Seite 157
+
 FACHLEHRPLAN BERUFSFELDFACH BILDNERISCHES UND TECHNISCHES GESTALTEN
 BERUFSFELDER
 GESTALTUNG UND KUNST
@@ -236030,7 +262932,7 @@ Sprachkompetenz
 
 Lehrplan FMS
 
-Seite 154
+Seite 158
 
 Arbeits- und Lernverhalten
 • Auf Unvorhersehbares reagieren können und sich für Problemlösungsprozesse interessieren
@@ -236131,7 +263033,7 @@ und anwenden.
 
 Lehrplan FMS
 
-Seite 155
+Seite 159
 
 Lerngebiete
 2.3 Produktion
@@ -236270,7 +263172,7 @@ Bereich Medienkunde: Werbung und visuelle Kommunikation, Typografie
 
 Lehrplan FMS
 
-Seite 156
+Seite 160
 
 4. LERNGEBIETE, FACHLICHE KOMPETENZEN UND QUERVERBINDUNGEN 3. KLASSE
 4.1 LERNGEBIETE UND FACHLICHE KOMPETENZEN 3. KLASSE
@@ -236386,7 +263288,7 @@ wählen.
 
 auf geeigneten Plattformen recherchieren und eine Bildersammlung anlegen.
 
-Seite 157
+Seite 161
 
 5. Projekt
 5.1 Freie Abschlussarbeit
@@ -236443,7 +263345,7 @@ Bereich Musik: Filmvertonung, Musikvideo
 
 Lehrplan FMS
 
-Seite 158
+Seite 162
 
 FACHLEHRPLAN BERUFSFELDFACH THEATER/AUFTRITTSKOMPETENZ
 BERUFSFELDER
@@ -236498,7 +263400,7 @@ Sozialkompetenz
 
 Lehrplan FMS
 
-Seite 159
+Seite 163
 
 Sprachkompetenz
 • Rezeptive und produktive Kommunikationskompetenzen sowie das Bewusstsein für Sprache weiterentwickeln
@@ -236573,7 +263475,7 @@ Wortschatz und Satzbau variieren und dem Kontext anpassen.
 
 Lehrplan FMS
 
-Seite 160
+Seite 164
 
 •
 
@@ -236692,7 +263594,7 @@ technische Mittel zur Aufzeichnung des eigenen Auftritts einsetzen.
 
 elementare ästhetische Grundprinzipien bei der Gestaltung von Präsentationsmedien erkennen und anwenden.
 
-Seite 161
+Seite 165
 
 5. Theater
 
@@ -236795,7 +263697,7 @@ analysieren, z. B. mithilfe von Audio- und Videoaufnahmen.
 • die verschiedenen Dimensionen eines Auftritts in ihrer Wirkung analysieren,
 z. B. Körperhaltung, Gestik, Mimik, Blickkontakt, Stimme und Sprache.
 
-Seite 162
+Seite 166
 
 •
 
@@ -236859,14 +263761,14 @@ Ton und Musik.
 
 Lehrplan FMS
 
-Seite 163
+Seite 167
 
 PROJEKTUNTERRICHT (PU) /
 SELBSTÄNDIGE ARBEIT (SAR)
 
 Lehrplan FMS
 
-Seite 164
+Seite 168
 
 FACHLEHRPLAN PROJEKTUNTERRICHT (PU) / SELBSTÄNDIGE ARBEIT (SAR)
 STUNDENDOTATION
@@ -236918,7 +263820,7 @@ Sozialkompetenz
 
 Lehrplan FMS
 
-Seite 165
+Seite 169
 
 Sprachkompetenz
 • Sie können sich auf den Grundlagen wissenschaftlichen Schreibens sachgemäss und korrekt ausdrücken
@@ -236972,7 +263874,7 @@ Informationen beschaffen, kritisch prüfen und für das eigene Vorhaben nutzen.
 
 verschiedene Mittel und Verfahren der Informationsbeschaffung anwenden.
 
-Seite 166
+Seite 170
 
 3. Durchführung eines Projekts
 
@@ -237064,7 +263966,7 @@ auf die Fragestellung bezogen geeignete fachliche Verfahren wählen.
 
 die Instrumente zur Projektplanung selbständig anwenden, z. B. Projektvertrag, Projektplan.
 
-Seite 167
+Seite 171
 
 2. Beschaffung von Informationen
 
@@ -237136,7 +264038,7 @@ Querverbindungen können zu allen Fächern stattfinden, z. B. zum wissenschaftli
 
 Lehrplan FMS
 
-Seite 168
+Seite 172
 
 423.123
 
