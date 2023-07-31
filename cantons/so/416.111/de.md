@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "416.111"
 title: "Gesetz über die Berufsbildung"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/416.111/versions/3878/show_as_json"
+version: "2023-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/416.111/versions/5340/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16142"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Berufsbildung
 
 (GBB)
 
-Vom 03.09.2008 (Stand 01.01.2012)
+Vom 03.09.2008 (Stand 01.08.2023)
 
 Der Kantonsrat von Solothurn
 
@@ -160,7 +160,7 @@ beschliesst:
 
 ###### § 20 Schuljahr
 
-<sup>1</sup> Das Schuljahr umfasst 38 Unterrichtswochen.
+<sup>1</sup> Das Schuljahr umfasst 38 Unterrichtswochen bei 52 Kalenderwochen und 39 Unterrichtswochen bei 53 Kalenderwochen.\*
 
 <sup>2</sup> Das Departement legt den Beginn des Schuljahres fest.
 
@@ -324,7 +324,8 @@ beschliesst:
 - b) ist im Rahmen der bundesrechtlichen Vorgaben verantwortlich für die Weiterentwicklung der Berufsbildung;
 - c) trifft geeignete Massnahmen für die Qualitätssicherung und -entwicklung;
 - d) berät den Regierungsrat in allen Fragen der beruflichen Bildung.
-- e)\* führt zur Steuerung und Entwicklung des Bildungswesens eine Bildungsstatistik; es bestimmt die zu erhebenden Daten in den Bereichen Lernende, Bildungsabschlüsse, Schulpersonal und Bildungsausgaben sowie die zuständige Stelle für die Datenbearbeitung; der Datenschutz richtet sich nach der Informations- und Datenschutzgesetzgebung.
+- e)\* führt zur Steuerung und Entwicklung des Bildungswesens eine Bildungsstatistik; es bestimmt die zu erhebenden Daten in den Bereichen Lernende, Bildungsabschlüsse, Schulpersonal und Bildungsausgaben sowie die zuständige Stelle für die Datenbearbeitung; der Datenschutz richtet sich nach der Informations- und Datenschutzgesetzgebung;
+- f)\* erteilt die Bewilligung zum Betrieb privater Schulen.
 
 ###### § 45 Amt
 
@@ -536,14 +537,20 @@ GS 103, 97
 | 03.09.2008 | 01.01.2009 | Erlass | Erstfassung | GS 103, 97 |
 | 03.11.2010 | 01.01.2011 | § 44 Abs. 1, e) | eingefügt | GS 105 |
 | 23.08.2011 | 01.01.2012 | § 25 Abs. 4 | eingefügt | GS 2011, 24 |
+| 26.01.2022 | 01.08.2023 | § 20 Abs. 1 | geändert | GS 2022, 3 |
+| 26.01.2022 | 01.08.2023 | § 44 Abs. 1, e) | geändert | GS 2022, 3 |
+| 26.01.2022 | 01.08.2023 | § 44 Abs. 1, f) | eingefügt | GS 2022, 3 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.09.2008 | 01.01.2009 | Erstfassung | GS 103, 97 |
+| § 20 Abs. 1 | 26.01.2022 | 01.08.2023 | geändert | GS 2022, 3 |
 | § 25 Abs. 4 | 23.08.2011 | 01.01.2012 | eingefügt | GS 2011, 24 |
 | § 44 Abs. 1, e) | 03.11.2010 | 01.01.2011 | eingefügt | GS 105 |
+| § 44 Abs. 1, e) | 26.01.2022 | 01.08.2023 | geändert | GS 2022, 3 |
+| § 44 Abs. 1, f) | 26.01.2022 | 01.08.2023 | eingefügt | GS 2022, 3 |
 
 [^1]: SR 412.10.
 [^2]: BGS 111.1.
