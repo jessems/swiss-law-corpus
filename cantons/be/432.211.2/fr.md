@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.211.2"
 title: "Tagesschulverordnung"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219835/fr"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231275/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23377"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les écoles à journée continue (OEC)
-du 28.05.2008 (état au 01.08.2022)
+du 28.05.2008 (état au 01.08.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 14d, alinéa 5,14e, alinéa 2,14f, alinéa 3,14h, alinéa 3, 17, alinéa
@@ -54,11 +54,10 @@ qu’il existe une demande ferme pour dix élèves au moins.
 Elles établissent les besoins en modules d’école à journée continue une fois
 par an.
 
-1)
-
 RSB 432.210
 * Tableaux des modifications à la fin du document
 08-64
+1)
 
 432.211.2
 
@@ -81,10 +80,9 @@ formation pédagogique ou sociopédagogique.
 Dans les modules d’école à journée continue dont le niveau d’exigences pédagogiques est peu élevé, l’encadrement des élèves peut être assumé par des
 personnes disposant des aptitudes et de l’expérience nécessaires dans la prise
 en charge d’enfants et d’adolescents.
-3
-
 La formation ou l’expérience du personnel d’encadrement doit être adaptée à
 l’âge des élèves.
+3
 
 4 Coefficient d’encadrement
 Art. 5
@@ -94,10 +92,9 @@ La prise en charge de dix élèves requiert la présence d’au moins une person
 
 Du personnel d’encadrement supplémentaire peut être engagé pour les
 élèves nécessitant un encadrement particulier.
-3
-
 Pour l’encadrement des élèves dans des modules d’école à journée continue
 au sens de l’article 4, alinéa 1, une personne au moins du personnel d’encadrement présent dans l’établissement doit disposer d’une formation pédagogique ou sociopédagogique.
+3
 
 5 Site et locaux
 Art. 6
@@ -110,9 +107,9 @@ d’école à journée continue et conçus de manière à répondre aux besoins 
 
 432.211.2
 
+Il y a lieu de prévoir un espace suffisant pour les repas et les devoirs surveillés ainsi que pour permettre des occupations communautaires, des possibilités de s’isoler et des activités en plein air. En règle générale, les locaux offri ront au moins deux pièces séparées.
 2
 
-Il y a lieu de prévoir un espace suffisant pour les repas et les devoirs surveillés ainsi que pour permettre des occupations communautaires, des possibilités de s’isoler et des activités en plein air. En règle générale, les locaux offri ront au moins deux pièces séparées.
 3
 
 Il y a lieu d’observer les prescriptions en matière de construction, d’hygiène et
@@ -123,18 +120,18 @@ Art. 7
 1
 Les modules d’école à journée continue doivent être administrés selon un
 système de gestion de la qualité.
-2
-
 Le système de gestion de la qualité comprend au moins un programme d’exploitation écrit posant les principes organisationnels et pédagogiques dans
 deux volets distincts.
+2
+
 3
 
 Le volet organisationnel comprend en particulier les responsabilités, les modalités d’exploitation, la gestion du personnel, la collaboration avec l’école, les
 principes nutritionnels et le financement.
-4
-
 Le volet pédagogique comprend en particulier les principes, les objectifs et
 les modalités d’encadrement, de formation et d’instruction des élèves des modules d’école à journée continue.
+4
+
 5
 
 Les modules d’école à journée continue observent les principes fondamentaux d’une alimentation équilibrée et adaptée aux besoins des élèves.
@@ -145,8 +142,8 @@ Art. 8
 Coûts de traitements normatifs
 1
 Les coûts de traitements normatifs par heure et par enfant se montent à
-a * 10,59 francs pour les modules d’école à journée continue au sens de l’article 4, alinéa 1,
-b * 5,30 francs pour les modules d’école à journée continue dont le niveau
+a * 10,72 francs pour les modules d’école à journée continue au sens de l’article 4, alinéa 1,
+b * 5,36 francs pour les modules d’école à journée continue dont le niveau
 d’exigences pédagogiques est peu élevé.
 2
 Les coûts de traitements normatifs par heure de prise en charge d’enfants nécessitant des mesures pédagogiques particulières ou un encadrement particulier peuvent atteindre jusqu’à une fois et demi le tarif mentionné à l’alinéa 1,
@@ -156,11 +153,11 @@ lettre a. *
 
 4
 
-3
-
 Le montant admis à la compensation des charges est calculé en tenant
 compte au maximum des coûts de traitements normatifs pour huit heures par
 jour et 195 jours par an. *
+3
+
 4
 
 Au début de chaque année scolaire, la Direction de l’instruction publique et de
@@ -173,20 +170,19 @@ Les communes annoncent à l’Office de l’école obligatoire et du conseil
 (OECO) les nouveaux modules d’école à journée continue et ceux ayant été
 développés ainsi que leur niveau d’exigences pédagogiques, au moins deux
 mois avant le début de l’année scolaire. *
-2
-
 Elles annoncent à l’OECO le nombre d’heures de prise en charge effectuées
 et les coûts de traitements normatifs selon l’article 8, alinéa 1, au plus tard
 deux mois après la fin de l’année scolaire.
+2
+
 3
 
 Dans le calcul du montant admis à la compensation des charges, les émolu ments versés à la commune par les parents au titre de la prise en charge sont
 déduits des coûts de traitements normatifs. *
-4
-
 Le service compétent de la Direction de l’instruction publique et de la culture
 verse aux communes le montant admis à la compensation des charges en
 deux tranches par année scolaire. Le versement de la première tranche correspond au maximum à 80 pour cent du budget présenté. *
+4
 
 8 Emoluments
 Art. 10
@@ -197,10 +193,10 @@ de prise en charge convenues au sein des modules d’école à journée continue
 2
 
 Elles peuvent facturer aux parents un émolument supplémentaire pour les repas.
-3
-
 Elles prennent en charge les frais de transport entre l’école et le lieu où le
 module d’école à journée continue est offert.
+3
+
 Art. 11
 Calcul
 1
@@ -295,24 +291,25 @@ la déduction pour enfant prévue à l’article 40, alinéas 3 et 4 de la loi d
 Art. 15 *
 Tarif
 1
-Le tarif minimal pouvant être facturé se monte à 0,79 franc par heure de prise
+Le tarif minimal pouvant être facturé se monte à 0,80 franc par heure de prise
 en charge. *
 2
 
+à
+
 Le tarif maximal pouvant être facturé par heure de prise en charge se monte
 
-à
-a * 12,40 francs pour les modules d’école à journée continue au sens de l’article 4, alinéa 1,
-b * 6,20 francs pour les modules d’école à journée continue dont le niveau
+a * 12,55 francs pour les modules d’école à journée continue au sens de l’article 4, alinéa 1,
+b * 6,27 francs pour les modules d’école à journée continue dont le niveau
 d’exigences pédagogiques est peu élevé.
 3
 Le tarif minimal est facturé jusqu’à un revenu déterminant de 43'000 francs; le
 tarif maximal est facturé à partir d’un revenu déterminant de 160'000 francs. *
-4
-
 Le tarif par heure de prise en charge est fixé de manière linéaire entre le tarif
 minimal et le tarif maximal en fonction du revenu déterminant compte tenu
 d’éventuelles déductions.
+4
+
 5
 
 Au début de chaque année scolaire, la Direction de l’instruction publique et de
@@ -871,6 +868,11 @@ Décision
 27.01.2022
 23.02.2022
 23.02.2022
+25.01.2023
+25.01.2023
+25.01.2023
+25.01.2023
+25.01.2023
 
 432.211.2
 Entrée en vigueur
@@ -892,6 +894,11 @@ Entrée en vigueur
 01.08.2022
 01.01.2022
 01.01.2022
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 
 Elément
 
@@ -917,6 +924,11 @@ Art. 15 al. 2, a
 Art. 15 al. 2, b
 Titre T2
 Art. T2-1
+Art. 8 al. 1, a
+Art. 8 al. 1, b
+Art. 15 al. 1
+Art. 15 al. 2, a
+Art. 15 al. 2, b
 
 modifié
 modifié
@@ -936,6 +948,11 @@ modifié
 modifié
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
 
 21-123
 21-123
@@ -955,6 +972,11 @@ introduit
 22-008
 22-015
 22-015
+23-008
+23-008
+23-008
+23-008
+23-008
 
 432.211.2
 
@@ -975,6 +997,8 @@ Art. 8 al. 1, a
 Art. 8 al. 1, a
 Art. 8 al. 1, a
 Art. 8 al. 1, a
+Art. 8 al. 1, a
+Art. 8 al. 1, b
 Art. 8 al. 1, b
 Art. 8 al. 1, b
 Art. 8 al. 1, b
@@ -1004,8 +1028,6 @@ Art. 12 al. 3, b
 Art. 12 al. 4
 Art. 12 al. 4, a
 Art. 12 al. 4, b
-Art. 12 al. 4, c
-Art. 12 al. 5
 
 28.05.2008
 22.04.2009
@@ -1017,6 +1039,7 @@ Art. 12 al. 5
 08.02.2019
 03.03.2020
 27.01.2022
+25.01.2023
 22.04.2009
 18.01.2012
 20.02.2014
@@ -1026,6 +1049,7 @@ Art. 12 al. 5
 08.02.2019
 03.03.2020
 27.01.2022
+25.01.2023
 18.01.2012
 18.01.2012
 29.01.2020
@@ -1046,8 +1070,6 @@ Art. 12 al. 5
 24.11.2021
 24.11.2021
 24.11.2021
-24.11.2021
-24.11.2021
 
 Entrée en vigueur
 01.08.2008
@@ -1060,6 +1082,7 @@ Entrée en vigueur
 01.08.2019
 01.08.2020
 01.08.2022
+01.08.2023
 01.08.2009
 01.08.2012
 01.08.2014
@@ -1069,6 +1092,7 @@ Entrée en vigueur
 01.08.2019
 01.08.2020
 01.08.2022
+01.08.2023
 01.08.2012
 01.08.2012
 01.03.2020
@@ -1083,8 +1107,6 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.04.2019
-01.01.2022
-01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
@@ -1120,23 +1142,23 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-introduit
-modifié
-modifié
 modifié
 modifié
 introduit
 modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
 modifié
 introduit
 introduit
 modifié
 introduit
 introduit
-introduit
-modifié
 
 08-64
 09-48
@@ -1148,6 +1170,7 @@ modifié
 19-008
 20-042
 22-008
+23-008
 09-48
 12-20
 14-30
@@ -1157,6 +1180,7 @@ modifié
 19-008
 20-042
 22-008
+23-008
 12-20
 12-20
 20-015
@@ -1177,8 +1201,6 @@ modifié
 21-123
 21-123
 21-123
-21-123
-21-123
 
 13
 
@@ -1188,6 +1210,8 @@ Elément
 
 Décision
 
+Art. 12 al. 4, c
+Art. 12 al. 5
 Art. 14
 Art. 14 al. 1
 Art. 14 al. 1
@@ -1222,6 +1246,7 @@ Art. 15 al. 1
 Art. 15 al. 1
 Art. 15 al. 1
 Art. 15 al. 1
+Art. 15 al. 1
 Art. 15 al. 2, a
 Art. 15 al. 2, a
 Art. 15 al. 2, a
@@ -1229,10 +1254,9 @@ Art. 15 al. 2, a
 Art. 15 al. 2, a
 Art. 15 al. 2, a
 Art. 15 al. 2, a
-Art. 15 al. 2, a
-Art. 15 al. 2, b
-Art. 15 al. 2, b
 
+24.11.2021
+24.11.2021
 18.01.2012
 03.09.2008
 18.01.2012
@@ -1267,6 +1291,7 @@ Art. 15 al. 2, b
 30.01.2018
 08.02.2019
 03.03.2020
+25.01.2023
 22.04.2009
 20.02.2014
 29.01.2016
@@ -1274,11 +1299,10 @@ Art. 15 al. 2, b
 30.01.2018
 08.02.2019
 03.03.2020
-27.01.2022
-22.04.2009
-20.02.2014
 
 Entrée en vigueur
+01.01.2022
+01.01.2022
 01.08.2012
 01.08.2008
 01.08.2012
@@ -1313,6 +1337,7 @@ Entrée en vigueur
 01.08.2018
 01.08.2019
 01.08.2020
+01.08.2023
 01.08.2009
 01.08.2014
 01.08.2016
@@ -1320,14 +1345,13 @@ Entrée en vigueur
 01.08.2018
 01.08.2019
 01.08.2020
-01.08.2022
-01.08.2009
-01.08.2014
 
 Modification
 
 Référence ROB
 
+introduit
+modifié
 titre modifié
 modifié
 modifié
@@ -1370,9 +1394,9 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
 
+21-123
+21-123
 12-20
 08-98
 12-20
@@ -1407,6 +1431,7 @@ modifié
 18-022
 19-008
 20-042
+23-008
 09-48
 14-30
 16-015
@@ -1414,9 +1439,6 @@ modifié
 18-022
 19-008
 20-042
-22-008
-09-48
-14-30
 
 432.211.2
 
@@ -1426,6 +1448,11 @@ Elément
 
 Décision
 
+Art. 15 al. 2, a
+Art. 15 al. 2, a
+Art. 15 al. 2, b
+Art. 15 al. 2, b
+Art. 15 al. 2, b
 Art. 15 al. 2, b
 Art. 15 al. 2, b
 Art. 15 al. 2, b
@@ -1445,12 +1472,17 @@ Titre T2
 Art. T2-1
 Annexe 1
 
+27.01.2022
+25.01.2023
+22.04.2009
+20.02.2014
 29.01.2016
 06.02.2017
 30.01.2018
 08.02.2019
 03.03.2020
 27.01.2022
+25.01.2023
 20.02.2014
 29.01.2016
 06.02.2017
@@ -1465,12 +1497,17 @@ Annexe 1
 18.01.2012
 
 Entrée en vigueur
+01.08.2022
+01.08.2023
+01.08.2009
+01.08.2014
 01.08.2016
 01.08.2017
 01.08.2018
 01.08.2019
 01.08.2020
 01.08.2022
+01.08.2023
 01.08.2014
 01.08.2016
 01.08.2017
@@ -1501,18 +1538,28 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 introduit
 introduit
 Contenu modifié
 
+22-008
+23-008
+09-48
+14-30
 16-015
 17-016
 18-022
 19-008
 20-042
 22-008
+23-008
 14-30
 16-015
 17-016
