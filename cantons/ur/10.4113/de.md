@@ -3,17 +3,16 @@ jurisdiction: "UR"
 number: "10.4113"
 title: "REGLEMENT über die Förderung des Sports"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/90406/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/250961/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18204"
 format: "pdf"
 ---
 
 10.4113
 REGLEMENT
-über die Förderung des Sports
-(Sportreglement)
-(vom 7. Februar 20121; Stand am 1. Januar 2019)
+über die Förderung des Sports (Sportreglement)
+(vom 7. Februar 20121; Stand am 1. August 2023)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 23 der Verordnung vom 20. September 2006 über die
@@ -136,15 +135,7 @@ Jugendlichen widmen und regelmässige Trainings für Kinder und Jugendliche durc
 Jahr, in dem die Schulpflicht beginnt, bis Ende des Jahrs, in dem das
 20. Altersjahr vollendet wird, einen Beitrag. Der Beitrag pro Jahr beträgt
 5 Franken pro Teilnehmerin und Teilnehmer und 45 Rappen pro Teilnehmerin und Teilnehmer und Trainingsstunde.7
-2. Abschnitt:
 
-Nachwuchsförderung
-
-Artikel 6
-
-Kostenbeteiligung der Gemeinden
-
-Besucht eine Schülerin oder ein Schüler während der obligatorischen Schulzeit im Rahmen einer Schulgeldvereinbarung nach Artikel 12 der Sportverordnung eine spezialisierte ausserkantonale Schule, hat sich die Wohnsitzgemeinde im Umfang von 20 Prozent, mindestens jedoch in der Höhe des
 RB 10.4111
 Fassung gemäss RRB vom 13. Januar 2015, in Kraft gesetzt auf den 1. Februar 2015
 (AB vom 23. Januar 2015).
@@ -160,7 +151,11 @@ Fassung gemäss RRB vom 26. November 2013, in Kraft gesetzt auf den 1. Januar 20
 3
 
 10.4113
-Pauschalbeitrags nach Artikel 3 Absatz 1 der Schulischen Beitragsverordnung8, an den Kosten des Schulgeldbeitrags zu beteiligen.
+2. Abschnitt:
+
+Nachwuchsförderung
+
+Artikel 68
 Artikel 7
 
 Beiträge an die ungedeckten Kosten der Ausbildung
@@ -197,19 +192,20 @@ ordnung erfüllen, werden mit einem Beitrag unterstützt. Dieser beträgt pro
 Jahr höchstens:
 a) 12 000 Franken für olympische Sportarten;
 b) 6 000 Franken für nichtolympische oder paralympische Sportarten.
-2 Die Bildungs- und Kulturdirektion erlässt Richtlinien für die Bemessung
 
-des finanziellen Bedarfs und der Beitragshöhe.
-
-RB 10.1222
+Aufgehoben durch RRB vom 16. August 2023, in Kraft gesetzt auf den 1. August 2023
+(AB vom 25. August 2023).
+9
 Eingefügt durch RRB vom 23. Oktober 2018, in Kraft gesetzt auf den 1. Januar 2019 (AB
 vom 9. November 2018).
 8
-9
 
 4
 
 10.4113
+2 Die Bildungs- und Kulturdirektion erlässt Richtlinien für die Bemessung
+
+des finanziellen Bedarfs und der Beitragshöhe.
 3. Abschnitt:
 
 Erwachsenensport
@@ -274,6 +270,14 @@ oder Erwachsenenkategorie
 3 Als Meisterschaftsbetrieb gemäss Absatz 2 gelten zwei und mehr Wett-
 
 kämpfe, die am Schluss zu einer Gesamtrangliste führen.
+
+Fassung gemäss RRB vom 13. Januar 2015, in Kraft gesetzt auf den 1. Februar 2015
+(AB vom 23. Januar 2015).
+10
+
+5
+
+10.4113
 4. Abschnitt:
 
 Weitere Förderungsmassnahmen
@@ -286,13 +290,6 @@ Organisation von Kursen durch die Abteilung Sport
 
 Zusammenarbeit mit privaten Organisationen, die sich der Sportförderung
 widmen, Kurse für Personen organisieren, die Führungs- und Ausbildungsaufgaben in privaten Sportverbänden, Sportvereinen und andern Organisationen wahrnehmen, die sich der Sportförderung widmen.
-Fassung gemäss RRB vom 13. Januar 2015, in Kraft gesetzt auf den 1. Februar 2015
-(AB vom 23. Januar 2015).
-10
-
-5
-
-10.4113
 2 Erfolgt die Organisation in Zusammenarbeit mit privaten Organisationen,
 
 die sich der Sportförderung widmen, können diesen Beiträge an die
@@ -330,28 +327,19 @@ regionale Ausrichtung, Funktionalität, nachhaltiges Energiekonzept, kostengüns
 3 An die Erstellung und Sanierung von Sportanlagen oder Anlageteilen wird
 
 ein Beitrag von 10 bis 20 Prozent der anrechenbaren Bruttobausumme
+
+6
+
+10.4113
 ausgerichtet, höchstens jedoch 200 000 Franken sowie 5 Franken pro
 ausgewiesene Frondienststunde.
-
 4 Nicht beitragsberechtigt sind die Erstellung und Sanierung von Sportan-
 
 lagen oder Anlageteilen, die aufgrund eines gesetzlichen Auftrags durchzuführen sind, vorwiegend kommerziellen Zwecken dienen oder aus Überlegungen des Umweltschutzes abzulehnen sind. Nicht beitragsberechtigt sind
 zudem bauliche Massnahmen und Sanierungen, die aufgrund der Umweltgesetzgebung ausgeführt werden müssen.
 5 Gesuche um Beiträge sind vor Baubeginn einzureichen.
 
-6
-
-10.4113
-Artikel 12a11 aa) Beiträge an Fussballfelder mit Kunstrasen
-1 An die Umrüstung bestehender Naturrasenfussballfelder auf Kunstrasen
-
-oder an die Erstellung neuer Kunstrasenfussballfelder wird ein Beitrag von
-50 Prozent der anrechenbaren Bruttobausumme, höchstens jedoch 500 000
-Franken gewährt.
-2 Ein Beitrag ist mit der Auflage verbunden, das entsprechende Fussballfeld
-
-auch nichtortsansässigen Fussballvereinen zu gleichen Bedingungen wie
-den ortsansässigen Vereinen zur Verfügung zu stellen, sofern es die Belegung zulässt.
+Artikel 12a11
 Artikel 13
 
 b) zinslose Darlehen
@@ -387,16 +375,14 @@ Hand finanziert werden.
 
 dem ungebundenen Freizeitsport dienen, wie etwa VITA-Parcours und
 Langlaufloipen, erhalten Pauschalbeiträge. Die Bildungs- und Kulturdirektion
-schliesst mit den entsprechenden privaten Organisationen Leistungsverein-
-
-Eingefügt durch RRB vom 23. Januar 2018, in Kraft gesetzt auf den 1. Februar 2018
-(AB vom 2. Februar 2018). Er gilt bis zum 31. Dezember 2020.
+Aufgehoben durch RRB vom 16. August 2023, in Kraft gesetzt auf den 1. August 2023
+(AB vom 25. August 2023).
 11
 
 7
 
 10.4113
-barungen ab. Die Leistungsvereinbarungen regeln die Art der Leistung und
+schliesst mit den entsprechenden privaten Organisationen Leistungsvereinbarungen ab. Die Leistungsvereinbarungen regeln die Art der Leistung und
 deren Abgeltung.
 Artikel 15
 
@@ -440,15 +426,19 @@ Artikel 17
 
 Beiträge an Sportanlässe
 
-1 An private Organisationen, die kantonale, regionale, nationale oder inter-
+1 An private Organisationen, die kantonale, regionale und nationale Sport-
 
-nationale Sportanlässe im Kanton Uri durchführen, können Pauschalbeiträge von 300 bis 3 000 Franken ausgerichtet werden.
-2 Ist ein Anlass im Kanton Uri geplant und muss dieser aus Gründen der
+anlässe im Kanton Uri durchführen, können Pauschalbeiträge von 300 bis
+3 000 Franken ausgerichtet werden. An private Organisationen, die interna-
 
-Witterung (beispielsweise wegen Schneemangels) an einen ausserkantonalen Ort verlegt werden, werden gleichwohl Beiträge ausgerichtet.
 8
 
 10.4113
+tionale Sportanlässe im Kanton Uri durchführen, können Pauschalbeiträge
+bis 10 000 Franken ausgerichtet werden.12
+2 Ist ein Anlass im Kanton Uri geplant und muss dieser aus Gründen der
+
+Witterung (beispielsweise wegen Schneemangels) an einen ausserkantonalen Ort verlegt werden, werden gleichwohl Beiträge ausgerichtet.
 3 Die Höhe des Beitrags richtet sich nach einem Punktesystem, das die
 
 Dauer des Sportanlasses, die Zahl der Teilnehmerinnen und Teilnehmer
@@ -488,22 +478,22 @@ Artikel 11, Artikel 14 Absatz 1 und 2 und Artikel 15 werden einmal jährlich
 auf entsprechendes Gesuch hin ausbezahlt. Die Abteilung Sport stellt die
 entsprechenden Unterlagen zur Verfügung, prüft die Eingaben und stellt der
 Bildungs- und Kulturdirektion einen Auszahlungsantrag.
-2 Gesuche nach Artikel 7, Artikel 7a, Artikel 12, Artikel 13 und Artikel 17
 
-können im Einzelfall bei der Abteilung Sport eingereicht werden. 12 Gesuche
-sind in der Regel einzureichen, bevor die entsprechenden Massnahmen
-umgesetzt werden.
-3 Für nicht fristgerecht eingereichte Gesuche werden keine Beiträge ausge-
-
-richtet. Beiträge, die zu Unrecht bezogen wurden, werden zurückgefordert.
-
-Fassung gemäss RRB vom 23. Oktober 2018, in Kraft gesetzt auf den 1. Januar 2019
-(AB vom 9. November 2018).
+Fassung gemäss RRB vom 16. August 2023, in Kraft gesetzt auf den 1. August 2023
+(AB vom 25. August 2023).
 12
 
 9
 
 10.4113
+2 Gesuche nach Artikel 7, Artikel 7a, Artikel 12, Artikel 13 und Artikel 17
+
+können im Einzelfall bei der Abteilung Sport eingereicht werden. 13 Gesuche
+sind in der Regel einzureichen, bevor die entsprechenden Massnahmen
+umgesetzt werden.
+3 Für nicht fristgerecht eingereichte Gesuche werden keine Beiträge ausge-
+
+richtet. Beiträge, die zu Unrecht bezogen wurden, werden zurückgefordert.
 Artikel 20
 
 Vollzug
@@ -515,7 +505,7 @@ die Bildungs- und Kulturdirektion.
 2 Beiträge, bei denen nach diesem Reglement ein Ermessensspielraum
 
 besteht, verfügt bis zu einem Betrag von 12 000 Franken die Bildungs- und
-Kulturdirektion, darüber der Regierungsrat. 13
+Kulturdirektion, darüber der Regierungsrat. 14
 Artikel 21
 
 Rechtsanspruch und finanzieller Rahmen
@@ -543,6 +533,17 @@ rektion und die Abteilung Sport in allen Fragen des Sports und der Sportförderu
 a) der Bildungs- und Kulturdirektion Anträge für die Ausrichtung von
 Beiträgen zu unterbreiten;
 b) periodisch Ehrungen von Sportlerinnen und Sportlern zu organisieren.
+
+Fassung gemäss RRB vom 23. Oktober 2018, in Kraft gesetzt auf den 1. Januar 2019
+(AB vom 9. November 2018).
+14
+Fassung gemäss RRB vom 23. Oktober 2018, in Kraft gesetzt auf den 1. Januar 2019
+(AB vom 9. November 2018).
+13
+
+10
+
+10.4113
 5. Kapitel:
 
 SCHLUSSBESTIMMUNGEN
@@ -551,7 +552,7 @@ Artikel 23
 
 Aufhebung bisherigen Rechts
 
-Das Reglement vom 14. August 2007 über die Förderung des Sports14 wird
+Das Reglement vom 14. August 2007 über die Förderung des Sports15 wird
 aufgehoben.
 Artikel 24
 
@@ -559,17 +560,12 @@ Inkrafttreten
 
 Dieses Reglement tritt am 1. Januar 2012 in Kraft.
 
-Fassung gemäss RRB vom 23. Oktober 2018, in Kraft gesetzt auf den 1. Januar 2019
-(AB vom 9. November 2018).
-14
-RB 10.4113
-13
-
-10
-
-10.4113
 Im Namen des Regierungsrats
 Der Landammann: Markus Züst
 Der Kanzleidirektor: Roman Balli
+
+15
+
+RB 10.4113
 
 11
