@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "122.515"
 title: "Verordnung über die Integration der ausländischen Bevölkerung"
 lang: "de"
-version: "2020-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.515/versions/2866/show_as_json"
+version: "2023-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.515/versions/3561/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1409"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Integration der ausländischen Bevölkerung
 
 (IntegrationsV)
 
-Vom 14.01.2009 (Stand 01.09.2020)
+Vom 14.01.2009 (Stand 01.08.2023)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -57,7 +57,7 @@ beschliesst:
 
 ###### § 6a \* Beiträge an Gemeinden
 
-<sup>1</sup> Das Departement Bildung, Kultur und Sport (BKS) kann Gemeinden Beiträge an die Kosten von Pilotprojekten der Deutschförderung vor dem Kindergarten für Kinder mit unzureichenden Deutschkenntnissen an zwei Halbtagen pro Woche in den Schuljahren 2021/22 bis 2023/24 ausrichten.
+<sup>1</sup> Das Departement Bildung, Kultur und Sport (BKS) kann Gemeinden Beiträge an die Kosten von Pilotprojekten der Deutschförderung vor dem Kindergarten für Kinder mit unzureichenden Deutschkenntnissen an zwei Halbtagen pro Woche ausrichten. \*
 
 <sup>2</sup> Beitragsberechtigt sind Pilotprojekte, die alltagsintegriert in einer Kindertagesstätte, Spielgruppe oder Tagesfamilie an mindestens zwei Halbtagen pro Woche im Schuljahr vor dem Kindergarteneintritt stattfinden.
 
@@ -139,6 +139,8 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. März 2009 in Kraft.
 
+<sup>2</sup> Die §§ 6a–6d gelten bis 31. Dezember 2025. \*
+
 Aarau, 14. Januar 2009
 
 Regierungsrat Aargau
@@ -171,6 +173,8 @@ Dr. Grünenfelder
 | 03.06.2020 | 01.09.2020 | § 6b | eingefügt | 2020/9-11 |
 | 03.06.2020 | 01.09.2020 | § 6c | eingefügt | 2020/9-11 |
 | 03.06.2020 | 01.09.2020 | § 6d | eingefügt | 2020/9-11 |
+| 17.05.2023 | 01.08.2023 | § 6a Abs. 1 | geändert | 2023/05-03 |
+| 17.05.2023 | 01.08.2023 | § 13 Abs. 2 | eingefügt | 2023/05-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -185,11 +189,13 @@ Dr. Grünenfelder
 | § 6 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | Titel 2a. | 03.06.2020 | 01.09.2020 | eingefügt | 2020/9-11 |
 | § 6a | 03.06.2020 | 01.09.2020 | eingefügt | 2020/9-11 |
+| § 6a Abs. 1 | 17.05.2023 | 01.08.2023 | geändert | 2023/05-03 |
 | § 6b | 03.06.2020 | 01.09.2020 | eingefügt | 2020/9-11 |
 | § 6c | 03.06.2020 | 01.09.2020 | eingefügt | 2020/9-11 |
 | § 6d | 03.06.2020 | 01.09.2020 | eingefügt | 2020/9-11 |
 | § 8 Abs. 5 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | § 9 Abs. 2 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 13 Abs. 2 | 17.05.2023 | 01.08.2023 | eingefügt | 2023/05-03 |
 
 [^1]: SAR 122.600
 [^2]: SAR 612.300
