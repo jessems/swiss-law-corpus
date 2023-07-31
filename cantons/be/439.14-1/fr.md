@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.14-1"
 title: "Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219858/fr"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/253778/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23962"
 format: "pdf"
 ---
@@ -15,13 +15,12 @@ format: "pdf"
 
 Convention scolaire régionale concernant l'accueil réciproque d'élèves et
 le versement de contributions (CSR 2009)
-du 23.11.2007 (état au 01.08.2022)
+du 23.11.2007 (état au 01.08.2024)
 
 Les cantons d'Argovie, de Bâle-Campagne, de Bâle-Ville, de Berne, de Fribourg, de Lucerne, de Soleure, du Valais et de Zurich, ci-après nommés cantons signataires, concluent la convention suivante:
 
 1 Dispositions générales
-Art. 1
-But
+Art. 1 But
 1
 La présente convention règle pour les écoles enfantines, les établissements
 de la scolarité obligatoire, les écoles d’enseignement général du cycle secondaire II ainsi que les filières d’études du degré tertiaire non reconnues par la
@@ -34,15 +33,13 @@ l’accès intercantonal,
 le statut des élèves,
 la contribution que le canton de domicile des élèves doit verser.
 
-Art. 2
-Champ d’application
+Art. 2 Champ d’application
 1
 La présente convention s’applique aux écoles enfantines, établissements de
 la scolarité obligatoire et écoles d’enseignement général du cycle secondaire II
 publics ou privés et subventionnés par le canton siège ainsi qu’aux filières
 d’études du degré tertiaire non reconnues par la Confédération.
-Art. 3
-Principes
+Art. 3 Principes
 1
 Les élèves issus des cantons signataires bénéficient des mêmes droits que
 ceux du canton siège, notamment en ce qui concerne la composition des
@@ -65,8 +62,7 @@ scolaire et type d’école.
 3
 
 Les cantons signataires veillent, par des contacts institutionnalisés et réguliers, à l’application et au développement coordonnés de la CSR 2009.
-Art. 4
-Canton de domicile débiteur
+Art. 4 Canton de domicile débiteur
 1
 Est réputé canton de domicile débiteur
 a
@@ -98,8 +94,7 @@ dans tous les autres cas, le canton dans lequel les parents de l’élève ont
 leur domicile civil à la date déterminante de facturation, ou dans lequel
 l’autorité tutélaire compétente en dernier lieu a son siège.
 
-Art. 5
-Conditions du versement de contributions
+Art. 5 Conditions du versement de contributions
 1
 Le versement de contributions cantonales conformément à l’annexe 1 pour la
 fréquentation d’écoles extracantonales est subordonné à la délivrance d’une
@@ -116,8 +111,7 @@ d’admission du canton siège et du canton de domicile.
 
 439.14-1
 
-Art. 6
-Liste des écoles ayant droit à des contributions
+Art. 6 Liste des écoles ayant droit à des contributions
 1
 La liste des écoles et des filières de formation ayant droit à des contributions
 est annexée à la présente convention (annexe 2).
@@ -132,8 +126,7 @@ Les élèves ne peuvent prétendre légalement à la prise en charge des contrib
 canton débiteur.
 
 2 Contributions cantonales
-Art. 7
-Fixation des contributions cantonales
+Art. 7 Fixation des contributions cantonales
 1
 Les contributions cantonales sont fixées pour une durée de deux ans sous
 forme de contributions forfaitaires, échelonnées selon le degré scolaire et la filière de formation, par élève et par année (cf. annexe 1). Elles sont dues pour
@@ -146,8 +139,7 @@ nets moyens et pondérés, c’est-à-dire les frais d’exploitation et d’inf
 de scolarité, de cours ou d’études ou de contributions de tiers.
 
 3 Elèves
-Art. 8
-Elèves n’ayant pas droit à des contributions
+Art. 8 Elèves n’ayant pas droit à des contributions
 1
 Les élèves ainsi que les candidats et candidates issus d’un canton non signataire de la présente convention ou issus d’un canton signataire mais suivant
 une formation non admise par ce dernier sur la liste des écoles ayant droit à
@@ -164,8 +156,7 @@ contributions y ont trouvé une place et si le financement est réglé.
 
 Les élèves issus d’un canton non signataire de la présente convention ou issus d’un canton signataire mais suivant une formation non admise par ce dernier sur la liste des écoles ayant droit à des contributions se voient facturer en
 sus des taxes de scolarité, de cours ou d’études, un écolage au moins équivalent aux contributions prévues dans l’annexe 1 de la présente convention.
-Art. 9
-Changement de domicile des élèves
+Art. 9 Changement de domicile des élèves
 1
 Si les parents transfèrent leur domicile civil dans un autre canton signataire,
 les élèves peuvent, moyennant l’autorisation du canton de domicile, continuer
@@ -176,8 +167,7 @@ Pour les élèves fréquentant une filière d’études du degré tertiaire non 
 la formation est valable pour toute la durée de la formation.
 
 4 Application
-Art. 10
-Procédure d’inscription
+Art. 10 Procédure d’inscription
 1
 La demande d’inscription des élèves s’effectue auprès de l’établissement
 d’accueil. Avant le début de l’année scolaire, ce dernier remet les demandes
@@ -186,8 +176,7 @@ d’accueil. Avant le début de l’année scolaire, ce dernier remet les demand
 
 Les refus de prise en charge de la contribution cantonale sont notifiés à l’établissement d’accueil, à l’élève concerné ainsi qu’au département compétent du
 canton d’accueil dans un délai de 40 jours.
-Art. 11
-Facturation des contributions cantonales
+Art. 11 Facturation des contributions cantonales
 1
 Les dates déterminantes pour le calcul du nombre d’élèves issus des cantons
 signataires et pour la facturation des contributions cantonales sont le 15 novembre et le 15 mai.
@@ -196,8 +185,7 @@ signataires et pour la facturation des contributions cantonales sont le 15 novem
 Le canton siège détermine à qui ressortit la facturation des contributions aux
 cantons signataires. Celle-ci intervient semestriellement le 15 novembre et le
 15 mai. La facture est à payer dans les 60 jours.
-Art. 12
-Conférence des cantons signataires
+Art. 12 Conférence des cantons signataires
 1
 La Conférence des cantons signataires se compose d’une délégation de chacun des cantons ayant adhéré à la convention.
 
@@ -228,8 +216,7 @@ membres de la Conférence des cantons signataires.
 
 Elle nomme le Secrétariat et désigne la Commission d’exécution de la
 convention.
-Art. 13
-Secrétariat
+Art. 13 Secrétariat
 1
 Le Secrétariat assume les tâches suivantes:
 a
@@ -238,8 +225,7 @@ b
 informer les cantons signataires de l’application de la convention,
 préparer les affaires de la Commission d’exécution de la convention à l’intention de la Commission des secrétaires et de la Conférence des cantons signataires.
 
-Art. 14
-Commission d’exécution de la convention
+Art. 14 Commission d’exécution de la convention
 1
 La Commission d’exécution de la convention assume les tâches suivantes:
 a
@@ -273,15 +259,13 @@ règlement des questions de procédure,
 préparation de directives sur la CSR 2009,
 autres tâches d’application.
 
-Art. 15
-Instance d’arbitrage
+Art. 15 Instance d’arbitrage
 1
 La Conférence des cantons signataires tranche définitivement les éventuels
 litiges découlant de l’application ou de l’interprétation de la présente convention.
 
 5 Dispositions transitoires et dispositions finales
-Art. 16
-Adhésion
+Art. 16 Adhésion
 1
 Les adhésions à la présente convention doivent être communiquées au secrétariat de la CDIP Nord-Ouest.
 2
@@ -292,8 +276,7 @@ les données nécessaires à l’application de la présente convention.
 
 Avec l’accord des cantons signataires, d’autres cantons peuvent adhérer à la
 présente convention.
-Art. 17
-Entrée en vigueur
+Art. 17 Entrée en vigueur
 1
 La présente convention entre en vigueur par décision de la Conférence des
 cantons signataires au début d’une année scolaire, au plus tôt le 1er août 2009.
@@ -308,8 +291,7 @@ d’élèves passée entre les cantons d’Argovie, de Bâle-Campagne, de Bâle-
 de Berne, de Fribourg, de Lucerne, de Soleure et de Zurich ainsi que la liste
 des écoles ayant droit à des contributions du 1 er août 2008 sont abrogées par
 décision de la Conférence des cantons signataires à la date d’entrée en vigueur de la nouvelle convention.
-Art. 18
-Dénonciation
+Art. 18 Dénonciation
 1
 La présente convention peut être dénoncée au 31 juillet de chaque année par
 déclaration écrite adressée à la Conférence des cantons signataires, moyennant un préavis de deux ans, mais au plus tôt après cinq années d’adhésion.
@@ -318,14 +300,12 @@ déclaration écrite adressée à la Conférence des cantons signataires, moyenn
 
 439.14-1
 
-Art. 19
-Maintien des obligations
+Art. 19 Maintien des obligations
 1
 Si un canton dénonce l’accord ou s’il n’est plus disposé à financer une filière
 de formation, les obligations qu’il avait contractées en adhérant au présent accord demeurent inchangées à l’égard des personnes se trouvant en formation
 au moment de la dénonciation de l’accord. De même, le droit à l’égalité de traitement est maintenu.
-Art. 20
-Révision de la convention
+Art. 20 Révision de la convention
 1
 La convention peut être révisée par décision majoritaire de la Conférence des
 cantons signataires.
@@ -333,15 +313,14 @@ cantons signataires.
 
 La liste des écoles ayant droit à des contributions est révisée tous les deux
 ans par la Conférence des cantons signataires, au plus tôt le 1 er août 2011. Si
-nécessaire, la liste peut être révisée au bout d’un an, au plus tôt le 1 er août
+nécessaire, la liste peut être révisée au bout d’un an, au plus tôt le 1er août
 2010.
 3
 
 Les contributions cantonales fixées dans l’annexe 1 de la présente convention sont révisées tous les deux ans, pour la première fois le 1 er août 2011, et
 adaptées par décision de la Conférence des cantons signataires. Les critères
 déterminants sont les principes de calcul énoncés à l’article 7.
-Art. 21
-Disposition transitoire
+Art. 21 Disposition transitoire
 1
 Le canton de domicile débiteur verse les contributions cantonales pour ses
 élèves qui suivent une filière de formation au sens de la CSR 2000 dans un
@@ -363,15 +342,16 @@ par semestre CHF1) *
 
 Ecole enfantine (y c. Basisstufe) *
 
-10'100 / 5'050 *
+11'400 / 5'700 *
 
-Art. A1-2 Catégorie de contribution 7.2: Ecole obligatoire
+Art. A1-2
+Catégorie de contribution 7.2: Ecole obligatoire
 1
 7.2.1 Degré primaire (y c. Basisstufe) *
 
 1)
 
-Montants arrondis à 100 francs
+Montants par année scolaire arrondis à 100 francs
 
 439.14-1
 
@@ -381,20 +361,20 @@ Degrés scolaires, types d'écoles et filières
 de formation
 
 Contribution cantonale par année scolaire /
-par semestre CHF1) *
+par semestre CHF2) *
 
 Classes régulières
 
-13'600 / 6'800 *
+14'600 / 7'300 *
 
 Classes spéciales (+ supplément de 50% par
-rapport au tarif de base)2) *
+rapport au tarif de base)3) *
 
-20'400 / 10'200 *
+21'900 / 10'950 *
 
 Formations pour les élèves particulièrement
-15'000 / 7'500 *
-doués (+ supplément de 10% par rapport au tarif de base)3)
+16'000 / 8'000 *
+doués (+ supplément de 10% par rapport au tarif de base)4)
 2
 
 7.2.2 Degré secondaire I *
@@ -403,49 +383,49 @@ Degrés scolaires, types d'écoles et filières
 de formation
 
 Contribution cantonale par année scolaire /
-par semestre CHF4) *
+par semestre CHF5) *
 
 Classes régulières (classes générales, secondaires et secondaires spéciales) *
 
-18'000 / 9'000 *
+18'100 / 9'050 *
 
 Classes spéciales (+ supplément de 50% par
-rapport au tarif de base)5) *
+rapport au tarif de base)6) *
 
-27'000 / 13'500 *
+27'100 / 13'550 *
 
 Année scolaire en langue étrangère (enseignement de 11e année) *
 
-18'000 / 9'000 *
+18'100 / 9'050 *
 
 Formation de rattrapage (lien avec la profession)
 
-18'000 / 9'000 *
+18'100 / 9'050 *
 
 Formations pour les élèves particulièrement
-19'800 / 9'900 *
-doués (+ supplément de 10% par rapport au tarif de base)6)
+19'900 / 9'950 *
+doués (+ supplément de 10% par rapport au tarif de base)7)
 Enseignement gymnasial à l'école obligatoire
 
-1)
 2)
-
 3)
 
 4)
-5)
 
+5)
 6)
 
-18'000 / 9'000 *
+7)
 
-Montants arrondis à 100 francs
+18'100 / 9'050 *
+
+Montants par année scolaire arrondis à 100 francs
 Supplément de 50% pour les écoles proposant en plus un enseignement spécialisé (p. ex.
-classes à effectif réduits)
+classes à effectif réduit)
 Le supplément de 10% correspond à 20% (= 1/5) du supplément prévu pour les classes spéciales
-Montants arrondis à 100 francs
+Montants par année scolaire arrondis à 100 francs
 Supplément de 50% pour les écoles proposant en plus un enseignement spécialisé (p. ex.
-classes à effectif réduits)
+classes à effectif réduit)
 Le supplément de 10% correspond à 20% (= 1/5) du supplément prévu pour les classes spéciales
 
 9
@@ -453,76 +433,82 @@ Le supplément de 10% correspond à 20% (= 1/5) du supplément prévu pour les c
 439.14-1
 
 Art. A1-3
-
-Catégorie de contribution 7.3: Degré secondaire II (écoles d'enseignement général) *
-
+Catégorie de contribution 7.3: Degré secondaire II (écoles
+d'enseignement général) *
 1
 
 Degrés scolaires, types d'écoles et filières
 de formation
 
 Contribution cantonale par année scolaire /
-par semestre CHF1) *
+par semestre CHF8) *
 
 Cours préparatoires généraux, année scolaire
 de préparation professionnelle, formations d'intégration (IBK et IIK)
 
-18'000 / 9'000 *
+18'100 / 9'050 *
 
 Ecoles de maturité
 
-20'400 / 10'200 *
+20'500 / 10'250 *
 
 Ecoles de maturité pour adultes, temps plein
 (Tpl)
 
-20'400 / 10'200 *
+20'500 / 10'250 *
 
 Ecoles de maturité pour adultes, temps partiel
 700 / 350 *
-(Tpa) par leçon hebdomadaire sur une base annuelle / semestrielle2) *
+(Tpa) par leçon hebdomadaire sur une base annuelle / semestrielle9) *
 Ecoles de culture générale et de maturité spé18'000 / 9'000 *
 cialisée (EMSp); formation jusqu'au certificat de
 culture générale
 Ecoles de culture générale et de maturité spécialisée (EMSp); formation pour le certificat de
 maturité spécialisée, par leçon hebdomadaire
-sur une base annuelle / semestrielle3) *
+sur une base annuelle / semestrielle10) *
 
 600 / 300 *
 
 Cours préparatoires aux filières des hautes
 écoles, par leçon hebdomadaire sur une base
-annuelle / semestrielle4) *
+annuelle / semestrielle11) *
 
 700 / 350 *
 
 Formations pour les élèves particulièrement
-22'400 / 11'200 *
-doués (+ supplément de 10% par rapport au ta5)
+22'500 / 11'250 *
+doués (+ supplément de 10% par rapport au ta12)
 rif de base) , écoles de maturité *
-Formations pour les élèves particulièrement
-19'800 / 9'900
-doués (+ supplément de 10% par rapport au tarif de base)6), écoles de culture générale et de
-maturité spécialisée (EMSp) *
-1)
-2)
-3)
-4)
-5)
 
-Montants arrondis à 100 francs
+8)
+
+Montants par année scolaire arrondis à 100 francs
 Par leçon hebdomadaire sur une base annuelle ou semestrielle ; base : 28 leçons par semaine
 Par leçon hebdomadaire sur une base annuelle ou semestrielle ; base : 28 leçons par semaine
+11)
 Par leçon hebdomadaire sur une base annuelle ou semestrielle ; base : 28 leçons par semaine
+12)
 Le supplément de 10% correspond à 20% (= 1/5) du supplément prévu pour les classes spéciales
+9)
+
+10)
 
 439.14-1
-Art. A1-4
+Degrés scolaires, types d'écoles et filières
+de formation
 
 10
-Catégorie de contribution 7.4: Filières d'études du degré tertiaire
-non reconnues par la Confédération
+Contribution cantonale par année scolaire /
+par semestre CHF) *
 
+Formations pour les élèves particulièrement
+19'800 / 9'900
+doués (+ supplément de 10% par rapport au ta13)
+rif de base) , écoles de culture générale et de
+maturité spécialisée (EMSp) *
+
+Art. A1-4
+Catégorie de contribution 7.4: Filières d'études du degré tertiaire non reconnues par la Confédération
 1
 
 Degrés scolaires, types d'écoles et filières
@@ -537,13 +523,14 @@ Formation générale, temps plein (Tpl) *
 
 Formation générale, temps partiel (Tpa) *
 
-700 / 3505) *
+700 / 35014) *
 
 Formation générale en cours d'emploi (modulaire) *
 
 --- *
 
-A2 Annexe 2
+A2 Annexe 2: Liste des écoles et des filières de formation ayant
+droit à des contributions (art. 6 CSR 2009) *
 Art. A2-1 *
 1
 L'annexe 2 à la CSR 2009 est publiée sous la forme d'un renvoi.
@@ -553,17 +540,10 @@ Secrétariat général
 Sulgeneckstrasse 70
 3005 Berne
 Elle est également disponible sur Internet à l'adresse suivante:
-https://gesetzessammlungen.ag.ch/frontend/versions/2122
-Art. A2-2 *
-1
-La modification du 25 février 2016 de l’annexe II à la CSR 2009 est publiée
-uniquement sous la forme d’un renvoi.
-Elle peut être obtenue à l’adresse suivante:
-6)
-
-5)
+13)
 
 Le supplément de 10% correspond à 20% (= 1/5) du supplément prévu pour les classes spéciales
+14)
 Contribution RSA selon la position tarifaire 7.3 (cours préparatoires aux filières des hautes
 écoles)
 
@@ -571,6 +551,12 @@ Contribution RSA selon la position tarifaire 7.3 (cours préparatoires aux fili�
 
 439.14-1
 
+https://gesetzessammlungen.ag.ch/frontend/versions/2122
+Art. A2-2 *
+1
+La modification du 25 février 2016 de l’annexe II à la CSR 2009 est publiée
+uniquement sous la forme d’un renvoi.
+Elle peut être obtenue à l’adresse suivante:
 Direction de l’instruction publique du canton de Berne
 Secrétariat général
 Sulgeneckstrasse 70
@@ -587,16 +573,16 @@ Sulgeneckstrasse 70
 3005 Berne
 Elle est également disponible sur Internet à l’adresse suivante:
 http://nwedk.d-edk.ch/regionales-schulabkommen-rsa-2009-7
-Art. A2-4 *
-1
-La modification du 10 avril 2018 de l’annexe II à la CSR 2009 est publiée uniquement sous la forme d’un renvoi.
-Elle peut être obtenue à l’adresse suivante:
-Direction de l’instruction publique du canton de Berne
 
 439.14-1
 
 12
 
+Art. A2-4 *
+1
+La modification du 10 avril 2018 de l’annexe II à la CSR 2009 est publiée uniquement sous la forme d’un renvoi.
+Elle peut être obtenue à l’adresse suivante:
+Direction de l’instruction publique du canton de Berne
 Secrétariat général
 Sulgeneckstrasse 70
 3005 Berne
@@ -612,17 +598,17 @@ Sulgeneckstrasse 70
 3005 Berne
 Elle est également disponible sur Internet à l’adresse suivante:
 http://www.nwedk.ch/rsa-listen-sj-1920
+
+13
+
+439.14-1
+
 Art. A2-6 *
 1
 La modification du 17 avril 2020 de l’annexe II à la CSR 2009 est publiée uniquement sous la forme d’un renvoi.
 Elle peut être obtenue à l’adresse suivante:
 Direction de l’instruction publique et de la culture du canton de Berne
 Secrétariat général
-
-13
-
-439.14-1
-
 Sulgeneckstrasse 70
 3005 Berne
 Elle est également disponible sur Internet à l’adresse suivante:
@@ -651,18 +637,44 @@ suivante:
 Art. A2-8 *
 1
 La modification du 12 avril 2022 de l’annexe II à la CSR 2009 est publiée uniquement sous la forme d’un renvoi.
-Elle peut être obtenue à l’adresse suivante:
-Direction de l’instruction publique et de la culture du canton de Berne
-Office des écoles moyennes et de la formation professionnelle
-Kasernenstrasse 27
-3000 Berne 22
 
 439.14-1
 
 14
 
+Elle peut être obtenue à l’adresse suivante:
+Direction de l’instruction publique et de la culture du canton de Berne
+Office des écoles moyennes et de la formation professionnelle
+Kasernenstrasse 27
+3000 Berne 22
 Elle est également disponible sur Internet à l’adresse suivante:
 https://www.nwedk.ch/node/261
+Art. A2-9 *
+1
+La modification du 30 mars 2023 de l’annexe II à la CSR 2009 est publiée
+uniquement sous la forme d’un renvoi.
+Elle peut être obtenue à l’adresse suivante:
+Direction de l’instruction publique et de la culture du canton de Berne
+Office des écoles moyennes et de la formation professionnelle
+Kasernenstrasse 27
+3000 Berne 22
+Elle est également disponible sur Internet à l’adresse suivante:
+https://www.nwedk.ch/node/264
+Art. A2-10 *
+1
+La modification du 9 avril 2024 de l’annexe II à la CSR 2009 est publiée uniquement sous la forme d’un renvoi.
+Elle peut être obtenue à l’adresse suivante:
+
+15
+
+439.14-1
+
+Direction de l’instruction publique et de la culture du canton de Berne
+Office des écoles moyennes et de la formation professionnelle
+Kasernenstrasse 27
+3000 Berne 22
+Elle est également disponible sur Internet à l’adresse suivante:
+https://www.nwedk.ch/node/266
 
 Aarau, le 23 novembre 2007
 
@@ -674,9 +686,9 @@ le secrétaire régional: Walter Weibel
 Le canton de Berne approuve l'adhésion du canton du Jura à la CSR 2009 au
 1er août 2010 (ROB 10–36).
 
-15
-
 439.14-1
+
+16
 
 Tableau des modifications par date de décision
 Décision
@@ -744,23 +756,23 @@ Tableau, "Ecole
 enfantine (y c.
 Basisstufe)"
 Art. A1-1 al. 1,
-Tableau, "Contribution cantonale
-par année scolaire / par semestre CHF"
-Art. A1-1 al. 1,
 Tableau, "Ecole
 enfantine (y c.
 Basisstufe)" /
 "Contribution cantonale par année
 scolaire / par semestre CHF"
-Art. A1-2 al. 1
-Art. A1-2 al. 1,
+Art. A1-1 al. 1,
 Tableau, "Contribution cantonale
 par année scolaire / par semestre CHF"
+Art. A1-2 al. 1
 Art. A1-2 al. 1,
 Tableau, "Classes
 régulières" /
 "Contribution cantonale par année
 scolaire / par semestre CHF"
+Art. A1-2 al. 1,
+Tableau, "Contribution cantonale
+par année scolaire / par semestre CHF"
 
 première version
 modifié
@@ -786,99 +798,16 @@ renommé
 20-046
 20-046
 
-renommé
-
-20-046
-
 modifié
 
 20-046
-
-modifié
-renommé
-
-20-046
-20-046
-
-modifié
-
-20-046
-
-439.14-1
-Décision
-
-16
-
-12.12.2017
-
-Entrée en vigueur
-01.08.2019
-
-12.12.2017
-
-01.08.2019
-
-12.12.2017
-
-01.08.2019
-
-12.12.2017
-12.12.2017
-
-01.08.2019
-01.08.2019
-
-12.12.2017
-
-01.08.2019
-
-Elément
-
-Modification
-
-Référence ROB
-
-Art. A1-2 al. 1,
-Tableau, "Classes
-spéciales (+ supplément de 50%
-par rapport au tarif de base)"
-Art. A1-2 al. 1,
-Tableau, "Classes
-spéciales (+ supplément de 50%
-par rapport au tarif de base)" /
-"Contribution cantonale par année
-scolaire / par semestre CHF"
-Art. A1-2 al. 1,
-Tableau, "Formations pour les
-élèves particulièrement doués (+
-supplément de
-10% par rapport
-au tarif de
-base)" / "Contribution cantonale
-par année scolaire / par semestre CHF"
-Art. A1-2 al. 2
-Art. A1-2 al. 2,
-Tableau, "Classes
-régulières
-(classes générales, secondaires et secondaires spéciales)"
-Art. A1-2 al. 2,
-Tableau, "Contribution cantonale
-par année scolaire / par semestre CHF"
 
 renommé
 
 20-046
 
 modifié
-
-20-046
-
 modifié
-
-20-046
-
-modifié
-renommé
 
 20-046
 20-046
@@ -906,6 +835,89 @@ Entrée en vigueur
 01.08.2019
 
 12.12.2017
+12.12.2017
+
+01.08.2019
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-2 al. 1,
+Tableau, "Classes
+spéciales (+ supplément de 50%
+par rapport au tarif de base)"
+Art. A1-2 al. 1,
+Tableau, "Classes
+spéciales (+ supplément de 50%
+par rapport au tarif de base)" /
+"Contribution cantonale par année
+scolaire / par semestre CHF"
+Art. A1-2 al. 1,
+Tableau, "Formations pour les
+élèves particulièrement doués (+
+supplément de
+10% par rapport
+au tarif de
+base)" / "Contribution cantonale
+par année scolaire / par semestre CHF"
+Art. A1-2 al. 2
+Art. A1-2 al. 2,
+Tableau, "Classes
+régulières
+(classes générales, secondaires et secondaires spéciales)"
+Art. A1-2 al. 2,
+Tableau, "Contribution cantonale
+par année scolaire / par semestre CHF"
+
+renommé
+
+20-046
+
+modifié
+
+20-046
+
+modifié
+
+20-046
+
+modifié
+renommé
+
+20-046
+20-046
+
+renommé
+
+20-046
+
+439.14-1
+Décision
+
+18
+
+12.12.2017
+
+Entrée en vigueur
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+12.12.2017
 
 01.08.2019
 
@@ -971,10 +983,10 @@ modifié
 
 20-046
 
-439.14-1
+19
 Décision
 
-18
+439.14-1
 
 12.12.2017
 
@@ -1043,10 +1055,10 @@ modifié
 20-046
 20-046
 
-19
+439.14-1
 Décision
 
-439.14-1
+20
 
 12.12.2017
 
@@ -1129,10 +1141,10 @@ modifié
 
 20-046
 
-439.14-1
+21
 Décision
 
-20
+439.14-1
 
 12.12.2017
 
@@ -1155,33 +1167,33 @@ Art. A1-3 al. 1,
 modifié
 Tableau, "Ecoles
 de culture générale et de maturité
-spécialisée
-(EMSp); formation jusqu'au certificat de culture
-générale" /
-"Contribution cantonale par année
-scolaire / par semestre CHF"
+spécialisée (EMSp); formation
+jusqu'au certificat
+de culture générale" / "Contribution cantonale par
+année scolaire /
+par semestre
+CHF"
 Art. A1-3 al. 1,
 renommé
 Tableau, "Ecoles
 de culture générale et de maturité
-spécialisée
-(EMSp); formation pour le certificat de maturité
-spécialisée, par
-leçon hebdomadaire sur une
-base annuelle /
-semestrielle"
+spécialisée (EMSp); formation
+pour le certificat
+de maturité spécialisée, par leçon
+hebdomadaire sur
+une base annuelle / semestrielle"
 Art. A1-3 al. 1,
 modifié
 Tableau, "Ecoles
 de culture générale et de maturité
-spécialisée
-(EMSp); formation pour le certificat de maturité
-spécialisée, par
-leçon hebdomadaire sur une
-base annuelle /
-semestrielle" /
-"Contribution cantonale par année
-scolaire / par semestre CHF"
+spécialisée (EMSp); formation
+pour le certificat
+de maturité spécialisée, par leçon
+hebdomadaire sur
+une base annuelle / semestrielle" / "Contribution cantonale par
+année scolaire /
+par semestre
+CHF"
 
 Référence ROB
 20-046
@@ -1190,10 +1202,10 @@ Référence ROB
 
 20-046
 
-21
+439.14-1
 Décision
 
-439.14-1
+22
 
 12.12.2017
 
@@ -1268,10 +1280,10 @@ modifié
 
 20-046
 
-439.14-1
+23
 Décision
 
-22
+439.14-1
 
 12.12.2017
 
@@ -1362,10 +1374,10 @@ modifié
 
 20-046
 
-23
+439.14-1
 Décision
 
-439.14-1
+24
 
 12.12.2017
 
@@ -1381,12 +1393,26 @@ Entrée en vigueur
 17.04.2020
 15.04.2021
 12.04.2022
+30.03.2023
 
 01.08.2018
 01.08.2019
 01.08.2020
 01.08.2021
 01.08.2022
+01.08.2023
+
+30.03.2023
+
+01.08.2023
+
+30.03.2023
+
+01.08.2023
+
+30.03.2023
+
+01.08.2023
 
 Elément
 
@@ -1409,6 +1435,23 @@ Art. A2-5
 Art. A2-6
 Art. A2-7
 Art. A2-8
+Art. A1-1 al. 1,
+Tableau, "Ecole
+enfantine (y c.
+Basisstufe)" /
+"Contribution cantonale par année
+scolaire / par semestre CHF"
+Art. A1-1 al. 1,
+Tableau, "Contribution cantonale
+par année scolaire / par semestre CHF"
+Art. A1-2 al. 1,
+Tableau, "Contribution cantonale
+par année scolaire / par semestre CHF"
+Art. A1-2 al. 1,
+Tableau, "Classes
+régulières" /
+"Contribution cantonale par année
+scolaire / par semestre CHF"
 
 renommé
 
@@ -1423,16 +1466,321 @@ introduit
 introduit
 introduit
 introduit
+modifié
 
 18-035
 19-060
 20-043
 21-043
 22-043
+23-039
+
+renommé
+
+23-039
+
+renommé
+
+23-039
+
+modifié
+
+23-039
+
+25
+Décision
 
 439.14-1
 
-24
+30.03.2023
+
+Entrée en vigueur
+01.08.2023
+
+30.03.2023
+
+01.08.2023
+
+30.03.2023
+
+01.08.2023
+
+30.03.2023
+
+01.08.2023
+
+30.03.2023
+
+01.08.2023
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-2 al. 1,
+Tableau, "Classes
+spéciales (+ supplément de 50%
+par rapport au tarif de base)"
+Art. A1-2 al. 1,
+Tableau, "Classes
+spéciales (+ supplément de 50%
+par rapport au tarif de base)" /
+"Contribution cantonale par année
+scolaire / par semestre CHF"
+Art. A1-2 al. 1,
+Tableau, "Formations pour les
+élèves particulièrement doués (+
+supplément de
+10% par rapport
+au tarif de
+base)" / "Contribution cantonale
+par année scolaire / par semestre CHF"
+Art. A1-2 al. 2,
+Tableau, "Classes
+régulières
+(classes générales, secondaires et secondaires spéciales)"
+/ "Contribution
+cantonale par année scolaire / par
+semestre CHF"
+Art. A1-2 al. 2,
+Tableau, "Contribution cantonale
+par année scolaire / par semestre CHF"
+
+renommé
+
+23-039
+
+modifié
+
+23-039
+
+modifié
+
+23-039
+
+modifié
+
+23-039
+
+renommé
+
+23-039
+
+439.14-1
+Décision
+
+26
+
+30.03.2023
+
+Entrée en vigueur
+01.08.2023
+
+30.03.2023
+
+01.08.2023
+
+30.03.2023
+
+01.08.2023
+
+30.03.2023
+
+01.08.2023
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-2 al. 2,
+Tableau, "Classes
+spéciales (+ supplément de 50%
+par rapport au tarif de base)"
+Art. A1-2 al. 2,
+Tableau, "Classes
+spéciales (+ supplément de 50%
+par rapport au tarif de base)" /
+"Contribution cantonale par année
+scolaire / par semestre CHF"
+Art. A1-2 al. 2,
+Tableau, "Année
+scolaire en
+langue étrangère
+(enseignement de
+11 année)" /
+"Contribution cantonale par année
+scolaire / par semestre CHF"
+Art. A1-2 al. 2,
+Tableau, "Formation de rattrapage
+(lien avec la profession)" / "Contribution cantonale
+par année scolaire / par semestre CHF"
+
+renommé
+
+23-039
+
+modifié
+
+23-039
+
+modifié
+
+23-039
+
+modifié
+
+23-039
+
+27
+Décision
+
+439.14-1
+
+30.03.2023
+
+Entrée en vigueur
+01.08.2023
+
+30.03.2023
+
+01.08.2023
+
+30.03.2023
+
+01.08.2023
+
+30.03.2023
+
+01.08.2023
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-2 al. 2,
+Tableau, "Formations pour les
+élèves particulièrement doués (+
+supplément de
+10% par rapport
+au tarif de
+base)" / "Contribution cantonale
+par année scolaire / par semestre CHF"
+Art. A1-2 al. 2,
+Tableau, "Enseignement gymnasial à l'école obligatoire" / "Contribution cantonale
+par année scolaire / par semestre CHF"
+Art. A1-3 al. 1,
+Tableau, "Contribution cantonale
+par année scolaire / par semestre CHF"
+Art. A1-3 al. 1,
+Tableau, "Cours
+préparatoires généraux, année
+scolaire de préparation professionnelle, formations
+d'intégration (IBK
+et IIK)" / "Contribution cantonale
+par année scolaire / par semestre CHF"
+
+modifié
+
+23-039
+
+modifié
+
+23-039
+
+renommé
+
+23-039
+
+modifié
+
+23-039
+
+439.14-1
+Décision
+
+28
+
+30.03.2023
+
+Entrée en vigueur
+01.08.2023
+
+30.03.2023
+
+01.08.2023
+
+30.03.2023
+
+01.08.2023
+
+30.03.2023
+30.03.2023
+09.04.2024
+
+01.08.2023
+01.08.2023
+01.08.2024
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-3 al. 1,
+Tableau, "Ecoles
+de maturité" /
+"Contribution cantonale par année
+scolaire / par semestre CHF"
+Art. A1-3 al. 1,
+Tableau, "Ecoles
+de maturité pour
+adultes, temps
+plein (Tpl)" /
+"Contribution cantonale par année
+scolaire / par semestre CHF"
+Art. A1-3 al. 1,
+Tableau, "Formations pour les
+élèves particulièrement doués (+
+supplément de
+10% par rapport
+au tarif de base),
+écoles de maturité" / "Contribution
+cantonale par année scolaire / par
+semestre CHF"
+Titre A2
+Art. A2-9
+Art. A2-10
+
+modifié
+
+23-039
+
+modifié
+
+23-039
+
+modifié
+
+23-039
+
+modifié
+introduit
+introduit
+
+23-039
+23-039
+25-037
+
+29
+
+439.14-1
 
 Tableau des modifications par disposition
 Elément
@@ -1459,6 +1807,15 @@ Tableau, "Ecole
 enfantine (y c.
 Basisstufe)"
 Art. A1-1 al. 1,
+Tableau, "Contribution cantonale
+par année scolaire / par semestre CHF"
+Art. A1-1 al. 1,
+Tableau, "Ecole
+enfantine (y c.
+Basisstufe)" /
+"Contribution cantonale par année
+scolaire / par semestre CHF"
+Art. A1-1 al. 1,
 Tableau, "Ecole
 enfantine (y c.
 Basisstufe)" /
@@ -1473,13 +1830,6 @@ Tableau, "Classes
 régulières" /
 "Contribution cantonale par année
 scolaire / par semestre CHF"
-Art. A1-2 al. 1,
-Tableau, "Contribution cantonale
-par année scolaire / par semestre CHF"
-Art. A1-2 al. 1,
-Tableau, "Classes
-spéciales (+ supplément de 50%
-par rapport au tarif de base)"
 
 première version
 titre modifié
@@ -1493,179 +1843,6 @@ renommé
 
 01.08.2019
 
-modifié
-
-20-046
-
-12.12.2017
-
-01.08.2019
-
-renommé
-
-20-046
-
-12.12.2017
-12.12.2017
-
-01.08.2019
-01.08.2019
-
-modifié
-modifié
-
-20-046
-20-046
-
-12.12.2017
-
-01.08.2019
-
-renommé
-
-20-046
-
-12.12.2017
-
-01.08.2019
-
-renommé
-
-20-046
-
-25
-
-439.14-1
-
-Elément
-
-Décision
-
-Modification
-
-Référence ROB
-
-12.12.2017
-
-Entrée en vigueur
-01.08.2019
-
-Art. A1-2 al. 1,
-Tableau, "Classes
-spéciales (+ supplément de 50%
-par rapport au tarif de base)" /
-"Contribution cantonale par année
-scolaire / par semestre CHF"
-Art. A1-2 al. 1,
-Tableau, "Formations pour les
-élèves particulièrement doués (+
-supplément de
-10% par rapport
-au tarif de
-base)" / "Contribution cantonale
-par année scolaire / par semestre CHF"
-Art. A1-2 al. 2
-Art. A1-2 al. 2,
-Tableau, "Classes
-régulières
-(classes générales, secondaires et secondaires spéciales)"
-Art. A1-2 al. 2,
-Tableau, "Classes
-régulières
-(classes générales, secondaires et secondaires spéciales)"
-/ "Contribution
-cantonale par année scolaire / par
-semestre CHF"
-
-modifié
-
-20-046
-
-12.12.2017
-
-01.08.2019
-
-modifié
-
-20-046
-
-12.12.2017
-12.12.2017
-
-01.08.2019
-01.08.2019
-
-modifié
-renommé
-
-20-046
-20-046
-
-12.12.2017
-
-01.08.2019
-
-modifié
-
-20-046
-
-439.14-1
-
-26
-
-Elément
-
-Décision
-
-Modification
-
-Référence ROB
-
-12.12.2017
-
-Entrée en vigueur
-01.08.2019
-
-Art. A1-2 al. 2,
-Tableau, "Contribution cantonale
-par année scolaire / par semestre CHF"
-Art. A1-2 al. 2,
-Tableau, "Classes
-spéciales (+ supplément de 50%
-par rapport au tarif de base)"
-Art. A1-2 al. 2,
-Tableau, "Classes
-spéciales (+ supplément de 50%
-par rapport au tarif de base)" /
-"Contribution cantonale par année
-scolaire / par semestre CHF"
-Art. A1-2 al. 2,
-Tableau, "Année
-scolaire en
-langue étrangère
-(enseignement de
-11 année)"
-Art. A1-2 al. 2,
-Tableau, "Année
-scolaire en
-langue étrangère
-(enseignement de
-11 année)" /
-"Contribution cantonale par année
-scolaire / par semestre CHF"
-Art. A1-2 al. 2,
-Tableau, "Formation de rattrapage
-(lien avec la profession)" / "Contribution cantonale
-par année scolaire / par semestre CHF"
-
-renommé
-
-20-046
-
-12.12.2017
-
-01.08.2019
-
 renommé
 
 20-046
@@ -1678,237 +1855,32 @@ modifié
 
 20-046
 
-12.12.2017
+30.03.2023
 
-01.08.2019
+01.08.2023
+
+modifié
+
+23-039
+
+30.03.2023
+
+01.08.2023
 
 renommé
 
-20-046
+23-039
 
 12.12.2017
+12.12.2017
 
+01.08.2019
 01.08.2019
 
 modifié
-
-20-046
-
-12.12.2017
-
-01.08.2019
-
 modifié
 
 20-046
-
-27
-
-439.14-1
-
-Elément
-
-Décision
-
-Modification
-
-Référence ROB
-
-12.12.2017
-
-Entrée en vigueur
-01.08.2019
-
-Art. A1-2 al. 2,
-Tableau, "Formations pour les
-élèves particulièrement doués (+
-supplément de
-10% par rapport
-au tarif de
-base)" / "Contribution cantonale
-par année scolaire / par semestre CHF"
-Art. A1-2 al. 2,
-Tableau, "Enseignement gymnasial à l'école obligatoire" / "Contribution cantonale
-par année scolaire / par semestre CHF"
-Art. A1-3
-Art. A1-3 al. 1,
-Tableau, "Cours
-préparatoires généraux, année
-scolaire de préparation professionnelle, formations
-d'intégration (IBK
-et IIK)" / "Contribution cantonale
-par année scolaire / par semestre CHF"
-Art. A1-3 al. 1,
-Tableau, "Contribution cantonale
-par année scolaire / par semestre CHF"
-
-modifié
-
-20-046
-
-12.12.2017
-
-01.08.2019
-
-modifié
-
-20-046
-
-12.12.2017
-12.12.2017
-
-01.08.2019
-01.08.2019
-
-titre modifié
-modifié
-
-20-046
-20-046
-
-12.12.2017
-
-01.08.2019
-
-renommé
-
-20-046
-
-439.14-1
-
-28
-
-Elément
-
-Décision
-
-Modification
-
-Référence ROB
-
-12.12.2017
-
-Entrée en vigueur
-01.08.2019
-
-Art. A1-3 al. 1,
-Tableau, "Ecoles
-de maturité" /
-"Contribution cantonale par année
-scolaire / par semestre CHF"
-Art. A1-3 al. 1,
-Tableau, "Ecoles
-de maturité pour
-adultes, temps
-plein (Tpl)" /
-"Contribution cantonale par année
-scolaire / par semestre CHF"
-Art. A1-3 al. 1,
-Tableau, "Ecoles
-de maturité pour
-adultes, temps
-partiel (Tpa) par
-leçon hebdomadaire sur une
-base annuelle /
-semestrielle"
-Art. A1-3 al. 1,
-Tableau, "Ecoles
-de maturité pour
-adultes, temps
-partiel (Tpa) par
-leçon hebdomadaire sur une
-base annuelle /
-semestrielle" /
-"Contribution cantonale par année
-scolaire / par semestre CHF"
-
-modifié
-
-20-046
-
-12.12.2017
-
-01.08.2019
-
-modifié
-
-20-046
-
-12.12.2017
-
-01.08.2019
-
-renommé
-
-20-046
-
-12.12.2017
-
-01.08.2019
-
-modifié
-
-20-046
-
-29
-Elément
-
-439.14-1
-Décision
-
-Art. A1-3 al. 1,
-12.12.2017
-Tableau, "Ecoles
-de culture générale et de maturité
-spécialisée
-(EMSp); formation jusqu'au certificat de culture
-générale" /
-"Contribution cantonale par année
-scolaire / par semestre CHF"
-Art. A1-3 al. 1,
-12.12.2017
-Tableau, "Ecoles
-de culture générale et de maturité
-spécialisée
-(EMSp); formation pour le certificat de maturité
-spécialisée, par
-leçon hebdomadaire sur une
-base annuelle /
-semestrielle"
-Art. A1-3 al. 1,
-12.12.2017
-Tableau, "Ecoles
-de culture générale et de maturité
-spécialisée
-(EMSp); formation pour le certificat de maturité
-spécialisée, par
-leçon hebdomadaire sur une
-base annuelle /
-semestrielle" /
-"Contribution cantonale par année
-scolaire / par semestre CHF"
-
-Entrée en vigueur
-01.08.2019
-
-Modification
-
-Référence ROB
-
-modifié
-
-20-046
-
-01.08.2019
-
-renommé
-
-20-046
-
-01.08.2019
-
-modifié
-
 20-046
 
 439.14-1
@@ -1928,51 +1900,51 @@ Référence ROB
 Entrée en vigueur
 01.08.2019
 
-Art. A1-3 al. 1,
-Tableau, "Cours
-préparatoires aux
-filières des hautes
-écoles, par leçon
-hebdomadaire sur
-une base annuelle / semestrielle"
-Art. A1-3 al. 1,
-Tableau, "Cours
-préparatoires aux
-filières des hautes
-écoles, par leçon
-hebdomadaire sur
-une base annuelle / semestrielle" / "Contribution cantonale par
-année scolaire /
-par semestre
-CHF"
-Art. A1-3 al. 1,
-Tableau, "Formations pour les
-élèves particulièrement doués (+
-supplément de
-10% par rapport
-au tarif de base),
-écoles de maturité"
-Art. A1-3 al. 1,
-Tableau, "Formations pour les
-élèves particulièrement doués (+
-supplément de
-10% par rapport
-au tarif de base),
-écoles de maturité" / "Contribution
-cantonale par année scolaire / par
-semestre CHF"
+Art. A1-2 al. 1,
+Tableau, "Contribution cantonale
+par année scolaire / par semestre CHF"
+Art. A1-2 al. 1,
+Tableau, "Classes
+régulières" /
+"Contribution cantonale par année
+scolaire / par semestre CHF"
+Art. A1-2 al. 1,
+Tableau, "Contribution cantonale
+par année scolaire / par semestre CHF"
+Art. A1-2 al. 1,
+Tableau, "Classes
+spéciales (+ supplément de 50%
+par rapport au tarif de base)"
+Art. A1-2 al. 1,
+Tableau, "Classes
+spéciales (+ supplément de 50%
+par rapport au tarif de base)"
+Art. A1-2 al. 1,
+Tableau, "Classes
+spéciales (+ supplément de 50%
+par rapport au tarif de base)" /
+"Contribution cantonale par année
+scolaire / par semestre CHF"
 
 renommé
 
 20-046
 
-12.12.2017
+30.03.2023
 
-01.08.2019
+01.08.2023
 
 modifié
 
-20-046
+23-039
+
+30.03.2023
+
+01.08.2023
+
+renommé
+
+23-039
 
 12.12.2017
 
@@ -1981,6 +1953,14 @@ modifié
 renommé
 
 20-046
+
+30.03.2023
+
+01.08.2023
+
+renommé
+
+23-039
 
 12.12.2017
 
@@ -2002,11 +1982,686 @@ Modification
 
 Référence ROB
 
+30.03.2023
+
+Entrée en vigueur
+01.08.2023
+
+Art. A1-2 al. 1,
+Tableau, "Classes
+spéciales (+ supplément de 50%
+par rapport au tarif de base)" /
+"Contribution cantonale par année
+scolaire / par semestre CHF"
+Art. A1-2 al. 1,
+Tableau, "Formations pour les
+élèves particulièrement doués (+
+supplément de
+10% par rapport
+au tarif de
+base)" / "Contribution cantonale
+par année scolaire / par semestre CHF"
+Art. A1-2 al. 1,
+Tableau, "Formations pour les
+élèves particulièrement doués (+
+supplément de
+10% par rapport
+au tarif de
+base)" / "Contribution cantonale
+par année scolaire / par semestre CHF"
+Art. A1-2 al. 2
+Art. A1-2 al. 2,
+Tableau, "Classes
+régulières
+(classes générales, secondaires et secondaires spéciales)"
+
+modifié
+
+23-039
+
+12.12.2017
+
+01.08.2019
+
+modifié
+
+20-046
+
+30.03.2023
+
+01.08.2023
+
+modifié
+
+23-039
+
+12.12.2017
+12.12.2017
+
+01.08.2019
+01.08.2019
+
+modifié
+renommé
+
+20-046
+20-046
+
+439.14-1
+
+32
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
 12.12.2017
 
 Entrée en vigueur
 01.08.2019
 
+Art. A1-2 al. 2,
+Tableau, "Classes
+régulières
+(classes générales, secondaires et secondaires spéciales)"
+/ "Contribution
+cantonale par année scolaire / par
+semestre CHF"
+Art. A1-2 al. 2,
+Tableau, "Contribution cantonale
+par année scolaire / par semestre CHF"
+Art. A1-2 al. 2,
+Tableau, "Classes
+régulières
+(classes générales, secondaires et secondaires spéciales)"
+/ "Contribution
+cantonale par année scolaire / par
+semestre CHF"
+Art. A1-2 al. 2,
+Tableau, "Contribution cantonale
+par année scolaire / par semestre CHF"
+Art. A1-2 al. 2,
+Tableau, "Classes
+spéciales (+ supplément de 50%
+par rapport au tarif de base)"
+Art. A1-2 al. 2,
+Tableau, "Classes
+spéciales (+ supplément de 50%
+par rapport au tarif de base)"
+
+modifié
+
+20-046
+
+12.12.2017
+
+01.08.2019
+
+renommé
+
+20-046
+
+30.03.2023
+
+01.08.2023
+
+modifié
+
+23-039
+
+30.03.2023
+
+01.08.2023
+
+renommé
+
+23-039
+
+12.12.2017
+
+01.08.2019
+
+renommé
+
+20-046
+
+30.03.2023
+
+01.08.2023
+
+renommé
+
+23-039
+
+33
+
+439.14-1
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+12.12.2017
+
+Entrée en vigueur
+01.08.2019
+
+Art. A1-2 al. 2,
+Tableau, "Classes
+spéciales (+ supplément de 50%
+par rapport au tarif de base)" /
+"Contribution cantonale par année
+scolaire / par semestre CHF"
+Art. A1-2 al. 2,
+Tableau, "Classes
+spéciales (+ supplément de 50%
+par rapport au tarif de base)" /
+"Contribution cantonale par année
+scolaire / par semestre CHF"
+Art. A1-2 al. 2,
+Tableau, "Année
+scolaire en
+langue étrangère
+(enseignement de
+11 année)"
+Art. A1-2 al. 2,
+Tableau, "Année
+scolaire en
+langue étrangère
+(enseignement de
+11 année)" /
+"Contribution cantonale par année
+scolaire / par semestre CHF"
+Art. A1-2 al. 2,
+Tableau, "Année
+scolaire en
+langue étrangère
+(enseignement de
+11 année)" /
+"Contribution cantonale par année
+scolaire / par semestre CHF"
+
+modifié
+
+20-046
+
+30.03.2023
+
+01.08.2023
+
+modifié
+
+23-039
+
+12.12.2017
+
+01.08.2019
+
+renommé
+
+20-046
+
+12.12.2017
+
+01.08.2019
+
+modifié
+
+20-046
+
+30.03.2023
+
+01.08.2023
+
+modifié
+
+23-039
+
+439.14-1
+
+34
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+12.12.2017
+
+Entrée en vigueur
+01.08.2019
+
+Art. A1-2 al. 2,
+Tableau, "Formation de rattrapage
+(lien avec la profession)" / "Contribution cantonale
+par année scolaire / par semestre CHF"
+Art. A1-2 al. 2,
+Tableau, "Formation de rattrapage
+(lien avec la profession)" / "Contribution cantonale
+par année scolaire / par semestre CHF"
+Art. A1-2 al. 2,
+Tableau, "Formations pour les
+élèves particulièrement doués (+
+supplément de
+10% par rapport
+au tarif de
+base)" / "Contribution cantonale
+par année scolaire / par semestre CHF"
+Art. A1-2 al. 2,
+Tableau, "Formations pour les
+élèves particulièrement doués (+
+supplément de
+10% par rapport
+au tarif de
+base)" / "Contribution cantonale
+par année scolaire / par semestre CHF"
+
+modifié
+
+20-046
+
+30.03.2023
+
+01.08.2023
+
+modifié
+
+23-039
+
+12.12.2017
+
+01.08.2019
+
+modifié
+
+20-046
+
+30.03.2023
+
+01.08.2023
+
+modifié
+
+23-039
+
+35
+
+439.14-1
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+12.12.2017
+
+Entrée en vigueur
+01.08.2019
+
+Art. A1-2 al. 2,
+Tableau, "Enseignement gymnasial à l'école obligatoire" / "Contribution cantonale
+par année scolaire / par semestre CHF"
+Art. A1-2 al. 2,
+Tableau, "Enseignement gymnasial à l'école obligatoire" / "Contribution cantonale
+par année scolaire / par semestre CHF"
+Art. A1-3
+Art. A1-3 al. 1,
+Tableau, "Cours
+préparatoires généraux, année
+scolaire de préparation professionnelle, formations
+d'intégration (IBK
+et IIK)" / "Contribution cantonale
+par année scolaire / par semestre CHF"
+Art. A1-3 al. 1,
+Tableau, "Contribution cantonale
+par année scolaire / par semestre CHF"
+Art. A1-3 al. 1,
+Tableau, "Contribution cantonale
+par année scolaire / par semestre CHF"
+
+modifié
+
+20-046
+
+30.03.2023
+
+01.08.2023
+
+modifié
+
+23-039
+
+12.12.2017
+12.12.2017
+
+01.08.2019
+01.08.2019
+
+titre modifié
+modifié
+
+20-046
+20-046
+
+12.12.2017
+
+01.08.2019
+
+renommé
+
+20-046
+
+30.03.2023
+
+01.08.2023
+
+renommé
+
+23-039
+
+439.14-1
+
+36
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+30.03.2023
+
+Entrée en vigueur
+01.08.2023
+
+Art. A1-3 al. 1,
+Tableau, "Cours
+préparatoires généraux, année
+scolaire de préparation professionnelle, formations
+d'intégration (IBK
+et IIK)" / "Contribution cantonale
+par année scolaire / par semestre CHF"
+Art. A1-3 al. 1,
+Tableau, "Ecoles
+de maturité" /
+"Contribution cantonale par année
+scolaire / par semestre CHF"
+Art. A1-3 al. 1,
+Tableau, "Ecoles
+de maturité" /
+"Contribution cantonale par année
+scolaire / par semestre CHF"
+Art. A1-3 al. 1,
+Tableau, "Ecoles
+de maturité pour
+adultes, temps
+plein (Tpl)" /
+"Contribution cantonale par année
+scolaire / par semestre CHF"
+Art. A1-3 al. 1,
+Tableau, "Ecoles
+de maturité pour
+adultes, temps
+plein (Tpl)" /
+"Contribution cantonale par année
+scolaire / par semestre CHF"
+
+modifié
+
+23-039
+
+12.12.2017
+
+01.08.2019
+
+modifié
+
+20-046
+
+30.03.2023
+
+01.08.2023
+
+modifié
+
+23-039
+
+12.12.2017
+
+01.08.2019
+
+modifié
+
+20-046
+
+30.03.2023
+
+01.08.2023
+
+modifié
+
+23-039
+
+37
+Elément
+
+439.14-1
+Décision
+
+Art. A1-3 al. 1,
+12.12.2017
+Tableau, "Ecoles
+de maturité pour
+adultes, temps
+partiel (Tpa) par
+leçon hebdomadaire sur une
+base annuelle /
+semestrielle"
+Art. A1-3 al. 1,
+12.12.2017
+Tableau, "Ecoles
+de maturité pour
+adultes, temps
+partiel (Tpa) par
+leçon hebdomadaire sur une
+base annuelle /
+semestrielle" /
+"Contribution cantonale par année
+scolaire / par semestre CHF"
+Art. A1-3 al. 1,
+12.12.2017
+Tableau, "Ecoles
+de culture générale et de maturité
+spécialisée (EMSp); formation
+jusqu'au certificat
+de culture générale" / "Contribution cantonale par
+année scolaire /
+par semestre
+CHF"
+
+Entrée en vigueur
+01.08.2019
+
+Modification
+
+Référence ROB
+
+renommé
+
+20-046
+
+01.08.2019
+
+modifié
+
+20-046
+
+01.08.2019
+
+modifié
+
+20-046
+
+439.14-1
+Elément
+
+38
+Décision
+
+Art. A1-3 al. 1,
+12.12.2017
+Tableau, "Ecoles
+de culture générale et de maturité
+spécialisée (EMSp); formation
+pour le certificat
+de maturité spécialisée, par leçon
+hebdomadaire sur
+une base annuelle / semestrielle"
+Art. A1-3 al. 1,
+12.12.2017
+Tableau, "Ecoles
+de culture générale et de maturité
+spécialisée (EMSp); formation
+pour le certificat
+de maturité spécialisée, par leçon
+hebdomadaire sur
+une base annuelle / semestrielle" / "Contribution cantonale par
+année scolaire /
+par semestre
+CHF"
+Art. A1-3 al. 1,
+12.12.2017
+Tableau, "Cours
+préparatoires aux
+filières des hautes
+écoles, par leçon
+hebdomadaire sur
+une base annuelle / semestrielle"
+
+Entrée en vigueur
+01.08.2019
+
+Modification
+
+Référence ROB
+
+renommé
+
+20-046
+
+01.08.2019
+
+modifié
+
+20-046
+
+01.08.2019
+
+renommé
+
+20-046
+
+39
+Elément
+
+439.14-1
+Décision
+
+Art. A1-3 al. 1,
+12.12.2017
+Tableau, "Cours
+préparatoires aux
+filières des hautes
+écoles, par leçon
+hebdomadaire sur
+une base annuelle / semestrielle" / "Contribution cantonale par
+année scolaire /
+par semestre
+CHF"
+Art. A1-3 al. 1,
+12.12.2017
+Tableau, "Formations pour les
+élèves particulièrement doués (+
+supplément de
+10% par rapport
+au tarif de base),
+écoles de maturité"
+Art. A1-3 al. 1,
+12.12.2017
+Tableau, "Formations pour les
+élèves particulièrement doués (+
+supplément de
+10% par rapport
+au tarif de base),
+écoles de maturité" / "Contribution
+cantonale par année scolaire / par
+semestre CHF"
+
+Entrée en vigueur
+01.08.2019
+
+Modification
+
+Référence ROB
+
+modifié
+
+20-046
+
+01.08.2019
+
+renommé
+
+20-046
+
+01.08.2019
+
+modifié
+
+20-046
+
+439.14-1
+
+40
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+30.03.2023
+
+Entrée en vigueur
+01.08.2023
+
+Art. A1-3 al. 1,
+Tableau, "Formations pour les
+élèves particulièrement doués (+
+supplément de
+10% par rapport
+au tarif de base),
+écoles de maturité" / "Contribution
+cantonale par année scolaire / par
+semestre CHF"
 Art. A1-3 al. 1,
 Tableau, "Formations pour les
 élèves particulièrement doués (+
@@ -2029,17 +2684,14 @@ CHF"
 Art. A1-4 al. 1,
 Tableau, "Contribution cantonale
 par année scolaire / par semestre CHF"
-Art. A1-4 al. 1,
-Tableau, "Formation générale,
-temps partiel
-(Tpa)"
-Art. A1-4 al. 1,
-Tableau, "Formation générale,
-temps partiel
-(Tpa)" / "Contribution cantonale par
-année scolaire /
-par semestre
-CHF"
+
+modifié
+
+23-039
+
+12.12.2017
+
+01.08.2019
 
 introduit
 
@@ -2069,25 +2721,9 @@ renommé
 
 20-046
 
-12.12.2017
-
-01.08.2019
-
-renommé
-
-20-046
-
-12.12.2017
-
-01.08.2019
-
-modifié
-
-20-046
+41
 
 439.14-1
-
-32
 
 Elément
 
@@ -2103,6 +2739,17 @@ Entrée en vigueur
 01.08.2019
 
 Art. A1-4 al. 1,
+Tableau, "Formation générale,
+temps partiel
+(Tpa)"
+Art. A1-4 al. 1,
+Tableau, "Formation générale,
+temps partiel
+(Tpa)" / "Contribution cantonale par
+année scolaire /
+par semestre
+CHF"
+Art. A1-4 al. 1,
 Tableau, "Formation générale en
 cours d'emploi
 (modulaire)"
@@ -2112,6 +2759,7 @@ cours d'emploi
 (modulaire)" /
 "Contribution cantonale par année
 scolaire / par semestre CHF"
+Titre A2
 Art. A2-1
 Art. A2-1
 Art. A2-1
@@ -2125,6 +2773,8 @@ Art. A2-5
 Art. A2-6
 Art. A2-7
 Art. A2-8
+Art. A2-9
+Art. A2-10
 
 renommé
 
@@ -2138,6 +2788,23 @@ modifié
 
 20-046
 
+12.12.2017
+
+01.08.2019
+
+renommé
+
+20-046
+
+12.12.2017
+
+01.08.2019
+
+modifié
+
+20-046
+
+30.03.2023
 28.04.2010
 20.05.2011
 04.05.2012
@@ -2151,7 +2818,10 @@ modifié
 17.04.2020
 15.04.2021
 12.04.2022
+30.03.2023
+09.04.2024
 
+01.08.2023
 01.06.2010
 01.08.2011
 01.08.2012
@@ -2165,6 +2835,8 @@ modifié
 01.08.2020
 01.08.2021
 01.08.2022
+01.08.2023
+01.08.2024
 
 modifié
 modifié
@@ -2172,6 +2844,9 @@ modifié
 modifié
 modifié
 modifié
+modifié
+introduit
+introduit
 introduit
 introduit
 introduit
@@ -2180,6 +2855,7 @@ introduit
 introduit
 introduit
 
+23-039
 10-36
 11-58
 12-42
@@ -2193,3 +2869,5 @@ introduit
 20-043
 21-043
 22-043
+23-039
+25-037
