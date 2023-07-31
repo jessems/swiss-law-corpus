@@ -1,540 +1,303 @@
 ---
 jurisdiction: "UR"
 number: "10.1213"
-title: "PERSONALREGLEMENT für die kantonalen Lehrpersonen"
+title: "Personalreglement für die kantonalen Lehrpersonen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/231199/de"
+version: "2023-08-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/10.1213/versions/853/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17582"
-format: "pdf"
+format: "lexwork"
 ---
 
 10.1213
-PERSONALREGLEMENT
-für die kantonalen Lehrpersonen (PRL)
-(vom 15. April 20081; Stand am 1. Januar 2015)
+
+Personalreglement für die kantonalen Lehrpersonen
+
+(PRL)
+
+Vom 15.04.2008 (Stand 01.08.2023)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 74 der Personalverordnung vom 15. Dezember 1999
-(PV)2,
+
+gestützt auf Artikel 74 der Personalverordnung vom 15. Dezember 1999 (PV, RB 2.4211),
+
 beschliesst:
-1. Abschnitt:
 
-Allgemeine Bestimmungen
+# 1 Allgemeine Bestimmungen
 
-Artikel 1
+###### Artikel 1 Zweck und Geltungsbereich
 
-Zweck und Geltungsbereich
+<sup>1</sup> Dieses Reglement vollzieht die Personalverordnung im Bereich der kantonalen Lehrpersonen.
 
-1 Dieses Reglement vollzieht die Personalverordnung im Bereich der kanto-
+<sup>2</sup> Soweit es keine besonderen Bestimmungen enthält, gilt die Personalverordnung und das Personalreglement (RB 2.4213).
 
-nalen Lehrpersonen.
+###### Artikel 2 Anstellung
 
-2 Soweit es keine besonderen Bestimmungen enthält, gilt die Personalver-
+<sup>1</sup> Die Anstellung erfolgt in der Regel auf den Beginn des Schuljahrs.
 
-ordnung und das Personalreglement3.
-Artikel 2
+<sup>2</sup> Befristete Anstellungsverhältnisse sind auf das notwendige Minimum zu beschränken.
 
-Anstellung
+###### Artikel 3 Aufgaben ausserhalb des beruflichen Auftrags
 
-1 Die Anstellung erfolgt in der Regel auf den Beginn des Schuljahrs.
-2 Befristete Anstellungsverhältnisse sind auf das notwendige Minimum zu
+<sup>1</sup> Lehrpersonen, die Aufgaben übernehmen, die den Auftrag gemäss Reglement über den beruflichen Auftrag der kantonalen Lehrpersonen (RB 10.1219) übersteigen, haben Anrecht auf eine entsprechende Entschädigung oder separate Anrechnung an die Arbeitszeit in Form von Anstellungsprozenten.
 
-beschränken.
-Artikel 3
+<sup>2</sup> Für die Entschädigung der Funktion als Klassenlehrperson wird den Schulen, der Kantonalen Mittelschule ab der 3. Klasse des Gymnasiums, pro Schülerin und Schüler ein Betrag von 50 Franken pro Schuljahr zur Verfügung gestellt. Die Schulleitungen regeln die Entschädigung bzw. Anrechnung an die Arbeitszeit der Funktion Klassenlehrperson im Einzelfall.
 
-Aufgaben ausserhalb des beruflichen Auftrags
+<sup>3</sup> Der Regierungsrat regelt die Entschädigung der Prorektorate bzw. der Mitglieder der Schulleitung. Er hört vorher die zuständige Schulkommission an.
 
-1 Lehrpersonen, die Aufgaben übernehmen, die den Auftrag gemäss Regle-
+###### Artikel 4 Überschrittene und nicht erreichte Pflichtlektionenzahl: Grundsatz
 
-ment über den beruflichen Auftrag der kantonalen Lehrpersonen 4 übersteigen, haben Anrecht auf eine entsprechende Entschädigung oder
-separate Anrechnung an die Arbeitszeit in Form von Anstellungsprozenten.
-2 Für die Entschädigung der Funktion als Klassenlehrperson wird den
+<sup>1</sup> Lehrpersonen, denen für ein Schuljahr die im Anstellungsvertrag festgelegten Pflichtlektionen nicht zugeteilt werden konnten, können die fehlenden Lektionen im kommenden Schuljahr nachholen, sofern der Schulbetrieb das erlaubt.
 
-Schulen, der Kantonalen Mittelschule ab der 3. Klasse des Gymnasiums,
-AB vom 2. Mai 2008
-RB 2.4211
-RB 2.4213
-4
-RB 10.1219
-1
-2
-3
+<sup>2</sup> Erteilt die Lehrperson während eines Schuljahrs mehr Lektionen als der Anstellungsvertrag das vorsieht, kann sie die überzähligen Lektionen in den kommenden Jahren kompensieren.
 
-1
+###### Artikel 5 Überschrittene und nicht erreichte Pflichtlektionenzahl: Entschädigung
 
-10.1213
-pro Schülerin und Schüler ein Betrag von 50 Franken pro Schuljahr zur
-Verfügung gestellt. Die Schulleitungen regeln die Entschädigung bzw.
-Anrechnung an die Arbeitszeit der Funktion Klassenlehrperson im Einzelfall.
-3 Der Regierungsrat regelt die Entschädigung der Prorektorate bzw. der
+<sup>1</sup> Lehrpersonen, die nicht die im Anstellungsvertrag festgelegten Pflichtlektionen leisten, wird der Lohn entsprechend gekürzt.
 
-Mitglieder der Schulleitung. Er hört vorher die zuständige Schulkommission
-an.
-Artikel 4
+<sup>2</sup> Mehrleistungen, die ein Vollpensum überschreiten und wegen eines reduzierten Pflichtpensums gemäss Artikel 29a Absatz 4 der Personalverordnung (Altersentlastung) entstehen, werden auf der Grundlage der Lohnklasse entschädigt, in der die betroffene Lehrperson eingereiht ist. Massgeblich ist aber in jedem Fall die Stufe Minimum.
 
-Überschrittene und nicht erreichte Pflichtlektionenzahl
-a) Grundsatz
+<sup>3</sup> Wird das Arbeitsverhältnis aufgelöst, bevor die überschrittene oder nicht erreichte Pflichtlektionenzahl ausgeglichen ist, ist die Differenz zu entschädigen bzw. vom Lohn abzuziehen.
 
-1 Lehrpersonen, denen für ein Schuljahr die im Anstellungsvertrag fest-
+###### Artikel 6 Ferien
 
-gelegten Pflichtlektionen nicht zugeteilt werden konnten, können die
-fehlenden Lektionen im kommenden Schuljahr nachholen, sofern der Schulbetrieb das erlaubt.
-2 Erteilt die Lehrperson während eines Schuljahrs mehr Lektionen als der
+<sup>1</sup> Die Ferien der Lehrpersonen richten sich grundsätzlich nach den Schulferien.
 
-Anstellungsvertrag das vorsieht, kann sie die überzähligen Lektionen in den
-kommenden Jahren kompensieren.
-Artikel 5
+<sup>2</sup> Weiterbildung, Militärdienst, Zivilschutz, Krankheit, Unfall, Mutterschaft und arbeitsfreie Tage, die in die Schulferien fallen, werden nicht ausgeglichen. In Härtefällen kann die Anstellungsbehörde Ausnahmen bewilligen.
 
-b) Entschädigung
+###### Artikel 6a \* Unbezahlte Absenzen
 
-1 Lehrpersonen, die nicht die im Anstellungsvertrag festgelegten Pflichtlek-
+<sup>1</sup> Der Mittelschulrat bzw. die Schulkommission der Berufsfachschule können in Ergänzung zu Artikel 25 Absatz 2 des Personalreglements (RB 2.4213) einer Lehrperson für maximal zwei Semester einen unbezahlten Urlaub gewähren.
 
-tionen leisten, wird der Lohn entsprechend gekürzt.
+<sup>2</sup> Es besteht kein Rechtsanspruch auf unbezahlten Urlaub.
 
-2 Mehrleistungen, die ein Vollpensum überschreiten und wegen eines redu-
+###### Artikel 7 Einreihung von Lehrpersonen in eine Lohnklasse
 
-zierten Pflichtpensums gemäss Artikel 29a Absatz 4 der Personalverordnung (Altersentlastung) entstehen, werden auf der Grundlage der Lohnklasse entschädigt, in der die betroffene Lehrperson eingereiht ist. Massgeblich ist aber in jedem Fall die Stufe Minimum.
-3 Wird das Arbeitsverhältnis aufgelöst, bevor die überschrittene oder nicht
+<sup>1</sup> Die Einreihung von Lehrpersonen in eine Lohnklasse richtet sich nach der Lohntabelle im Anhang, der Bestandteil dieses Reglements ist.
 
-erreichte Pflichtlektionenzahl ausgeglichen ist, ist die Differenz zu entschädigen bzw. vom Lohn abzuziehen.
-Artikel 6
+<sup>2</sup> Lehrpersonen mit entsprechender Ausbildung, aber ohne Diplom, sind in die Anlaufstufen der entsprechenden Lohnklasse einzureihen.
 
-Ferien
+<sup>3</sup> Über die Gleichwertigkeit ausländischer Diplome entscheidet die Anstellungsbehörde nach Rücksprache mit der Bildungs- und Kulturdirektion.
 
-1 Die Ferien der Lehrpersonen richten sich grundsätzlich nach den Schul-
+<sup>4</sup> Bei einer Neuanstellung sind die bisherige Erfahrung im Schuldienst und, bei den Fachlehrpersonen der Berufsfachschule, die Berufserfahrung im entsprechenden Bereich angemessen zu berücksichtigen. Tätigkeiten in der Pädagogik verwandten Bereichen wie Betreuung von Lernenden sind zur Hälfte anzurechnen. Pro Jahr anderweitige Berufserfahrung sowie Familienarbeit ist ein Vierteljahr anzurechnen. Die Einreihung ist mit dem Amt für Personal zu koordinieren. \*
 
-ferien.
+<sup>5</sup> Absatz 4 findet keine Anwendung für die Zeitdauer der Ausbildungs- und Studienzeit. \*
 
-2 Weiterbildung, Militärdienst, Zivilschutz, Krankheit, Unfall, Mutterschaft
+###### Artikel 8 Besondere Anstellungsverhältnisse
 
-und arbeitsfreie Tage, die in die Schulferien fallen, werden nicht ausgeglichen. In Härtefällen kann die Anstellungsbehörde Ausnahmen bewilligen.
+<sup>1</sup> Für Lehrpersonen, die nicht während eines ganzen Schuljahrs unterrichten, reduziert sich der Lohn pro fehlende Schulwoche um 1/40.
 
-2
+<sup>2</sup> Bei Teilpensen bemisst sich der Lohn nach dem Grad der Anstellung. Schwankt die Zahl der erteilten Lektionen während dem Schuljahr stark, ist die Zahl der erteilten Lektionen pro Monat bei der Lohnzahlung zu berücksichtigen.
 
-10.1213
-Artikel 6a5
+<sup>3</sup> Bei befristeten Anstellungsverhältnissen bis und mit fünf Monaten richtet sich der Lohn nach pauschalen Ansätzen pro erteilte Lektion. Dabei gelten folgende Ansätze:
 
-Unbezahlte Absenzen
+| Lohnklasse | Lehrpersonen mit Diplom: 1.–7. Dienstjahr | Lehrpersonen mit Diplom: ab 8. Dienstjahr | ohne Diplom |
+|---|---|---|---|
+| 2 | 64 Franken | 81 Franken | 51 Franken |
+| 3 | 66 Franken | 84 Franken | 53 Franken |
+| 4 | 71 Franken | 91 Franken | 57 Franken |
+| 5 | 75 Franken | 95 Franken | 60 Franken |
+| 6 | 80 Franken | 102 Franken | 64 Franken |
+| 7 | 89 Franken | 113 Franken | 71 Franken |
 
-1 Der Mittelschulrat bzw. die Schulkommission der Berufsfachschule können
+<sup>4</sup> Die Ansätze entsprechen dem Indexstand der Konsumentenpreise von 100 Punkten gemäss dem Landesindex der Konsumentenpreise per 1. Mai 1993. Die Ansätze werden jährlich der Teuerung so angepasst, wie der Regierungsrat das für die kantonalen Angestellten beschliesst.
 
-in Ergänzung zu Artikel 25 Absatz 2 des Personalreglements6 einer Lehrperson für maximal zwei Semester einen unbezahlten Urlaub gewähren.
-2 Es besteht kein Rechtsanspruch auf unbezahlten Urlaub.
-
-Artikel 7
-
-Einreihung von Lehrpersonen in eine Lohnklasse
+# 2 Kantonale Mittelschule Uri
 
-1 Die Einreihung von Lehrpersonen in eine Lohnklasse richtet sich nach der
+###### Artikel 9 Pflichtlektionen
 
-Lohntabelle im Anhang, der Bestandteil dieses Reglements ist.
+<sup>1</sup> Als Untergymnasium im Sinne von Artikel 29a Absatz 2 Buchstabe a der Personalverordnung gelten die 1. bis und mit 2. Gymnasialklasse.
 
-2 Lehrpersonen mit entsprechender Ausbildung, aber ohne Diplom, sind in
-
-die Anlaufstufen der entsprechenden Lohnklasse einzureihen.
+<sup>2</sup> Abweichend von Artikel 29a Absatz 2 der Personalverordnung betragen die Pflichtlektionen an der Kantonalen Mittelschule Uri:
 
-3 Über die Gleichwertigkeit ausländischer Diplome entscheidet die Anstel-
+- a) in den Fächern technisches Gestalten, Hauswirtschaft und Tastaturschreiben in der 1. bis und mit 3. Klasse:
+- b) Instrumentalunterricht:
+- c) Sport:
 
-lungsbehörde nach Rücksprache mit der Bildungs- und Kulturdirektion.
+###### Artikel 10 \* Entschädigung für besondere Aufgaben
 
-4 Bei einer Neuanstellung sind die bisherige Erfahrung im Schuldienst und,
+<sup>1</sup> Pro begleitete Maturaarbeit wird eine Entschädigung von 1'000 Franken ausgerichtet. Wenn zwei Lehrpersonen die gleiche Arbeit begleiten, beträgt die Entschädigung pro Person 750 Franken.
 
-bei den Fachlehrpersonen der Berufsfachschule, die Berufserfahrung im
-entsprechenden Bereich angemessen zu berücksichtigen. Tätigkeiten in der
-Pädagogik verwandten Bereichen wie Betreuung von Lernenden sind zur
-Hälfte anzurechnen. Pro Jahr anderweitige Berufserfahrung sowie Familienarbeit ist ein Vierteljahr anzurechnen. Die Einreihung ist mit dem Amt für
-Personal zu koordinieren.7
-5 Absatz 4 findet keine Anwendung für die Zeitdauer der Ausbildungs- und
+<sup>2</sup> Nimmt eine Lehrperson im Rahmen einer Maturaarbeit ein Koreferat wahr, ohne die Arbeit zu begleiten, wird ihr pro Koreferat eine Entschädigung von 250 Franken ausgerichtet.
 
-Studienzeit.8
-Artikel 8
+# 3 Kantonale Berufsfachschule Uri
 
-Besondere Anstellungsverhältnisse
+###### Artikel 11 Pflichtlektionen
 
-1 Für Lehrpersonen, die nicht während eines ganzen Schuljahrs unter-
+<sup>1</sup> In Abweichung von Artikel 29a Absatz 2 der Personalverordnung betragen die Pflichtlektionen für das Fach Sport an der Kantonalen Berufsfachschule Uri 25 Lektionen.
 
-richten, reduziert sich der Lohn pro fehlende Schulwoche um 1⁄40.
+###### Artikel 12 Entschädigung für besondere Aufgaben
 
-2 Bei Teilpensen bemisst sich der Lohn nach dem Grad der Anstellung.
+<sup>1</sup> Für besondere Aufgaben werden folgende Entschädigungen ausgerichtet:
 
-Schwankt die Zahl der erteilten Lektionen während dem Schuljahr stark, ist
-die Zahl der erteilten Lektionen pro Monat bei der Lohnzahlung zu berücksichtigen.
+- a) \* Korrektur und Benotung der Vertiefungsarbeit: 150 Franken pro Arbeit; ist ausnahmsweise eine zweite Korrektur durch eine zweite Lehrperson notwendig, wird auch für diese eine Entschädigung von 150 Franken ausgerichtet
+- b) \* Korrektur und Benotung der Selbstständigen Arbeit in der Ausbildung zur Detailhandelsfachfrau bzw. zum Detailhandelsfachmann: 300 Franken pro Arbeit
+- c) \* …
+- d) \* Für die Arbeit als Korrektorin bzw. Korrektor bei der selbständigen Arbeit im Beruf Kauffrau / Kaufmann:zwei Einzellektionen pro Arbeit
+- e) Betreuung der Inderdisziplinären Arbeit im M Profil Kauffrau / Kaufmann: fünf Einzellektionen pro Arbeit
+- f) Für die Arbeit als Korrektorin bzw. Korrektor bei der Inderdisziplinären Arbeit im M Profil Kauffrau / Kaufmann: zwei Einzellektionen pro Arbeit
 
-Eingefügt durch RRB vom 27. Januar 2015, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 6. Februar 2015).
-6
-RB 2.4213
-7
-Fassung gemäss RRB vom 11. Dezember 2012, in Kraft gesetzt auf den 1. Januar 2013
-(AB vom 21. Dezember 2012).
-8
-Eingefügt durch RRB vom 11. Dezember 2012, in Kraft gesetzt auf den 1. Januar 2013
-(AB vom 21. Dezember 2012).
-5
+<sup>2</sup> Die Schulkommission regelt die Entschädigung für die Mitarbeit im Qualifikationsverfahren, wenn sie umfangmässig den Auftrag gemäss Reglement über den beruflichen Auftrag der kantonalen Lehrpersonen (RB 10.1219) übersteigt.
 
-3
+###### Artikel 12a \* Entschädigung für Kursleitungen im Rahmen der Erwachsenenbildung
 
-10.1213
-3 Bei befristeten Anstellungsverhältnissen bis und mit fünf Monaten richtet
+<sup>1</sup> Die Festlegung der Ansätze für die Entschädigung für Kursleitungen im Rahmen der Erwachsenenbildung obliegt der Schulkommission. Es gelten die ordentlichen Finanzkompetenzen.
 
-sich der Lohn nach pauschalen Ansätzen pro erteilte Lektion. Dabei gelten
-folgende Ansätze:
-LohnLehrpersonen mit Diplom
-ohne Diplom
-klasse
-1.-7. Dienstjahr
-ab 8. Dienstjahr
-2
-Fr.64.00
-Fr.81.00
-Fr.51.00
-3
-Fr. 66.00
-Fr.84.00
-Fr.53.00
-4
-Fr. 71.00
-Fr.91.00
-Fr.57.00
-5
-Fr. 75.00
-Fr.95.00
-Fr.60.00
-6
-Fr. 80.00
-Fr.102.00
-Fr.64.00
-7
-Fr. 89.00
-Fr.113.00
-Fr.71.00
-4 Die Ansätze entsprechen dem Indexstand der Konsumentenpreise von
-100 Punkten gemäss dem Landesindex der Konsumentenpreise per
-1. Mai 1993. Die Ansätze werden jährlich der Teuerung so angepasst, wie
-der Regierungsrat das für die kantonalen Angestellten beschliesst.
-2. Abschnitt:
-
-Kantonale Mittelschule Uri
-
-Artikel 9
-
-Pflichtlektionen
-
-1 Als Untergymnasium im Sinne von Artikel 29a Absatz 2 Buchstabe a der
-
-Personalverordnung gelten die 1. bis und mit 2. Gymnasialklasse.
-
-2 Abweichend von Artikel 29a Absatz 2 der Personalverordnung betragen
-
-die Pflichtlektionen an der Kantonalen Mittelschule Uri:
-a) in den Fächern technisches Gestalten, Hauswirtschaft und Tastaturschreiben in der 1. bis und mit 3. Klasse: 27 Lektionen;
-b) Instrumentalunterricht: 40 Lektionen;
-c) Sport: 25 Lektionen.
-Artikel 109
+# 4 Weiterbildung
 
-Entschädigung für besondere Aufgaben
+###### Artikel 13 Zweck
 
-1 Pro begleitete Maturaarbeit wird eine Entschädigung von 1 000 Franken
+<sup>1</sup> Die Weiterbildung unterstützt die Lehrperson während der ganzen Dauer ihrer Berufstätigkeit, um ihre Fach-, Sozial- und Selbstkompetenz im Hinblick auf die Berufsausübung zu erhalten und zu erweitern.
 
-ausgerichtet. Wenn zwei Lehrpersonen die gleiche Arbeit begleiten, beträgt
-die Entschädigung pro Person 750 Franken.
-2 Nimmt eine Lehrperson im Rahmen einer Maturaarbeit ein Koreferat wahr,
+<sup>2</sup> Sie fördert die Fähigkeit der Lehrperson, Neuerungen in der Schule umzusetzen und mit Lehrpersonen, Schulleitung, Erziehungsberechtigten und weiteren Ausbildungspartnern zusammenzuarbeiten.
 
-ohne die Arbeit zu begleiten, wird ihr pro Koreferat eine Entschädigung von
-250 Franken ausgerichtet.
+###### Artikel 14 Umfang und Art
 
-Fassung gemäss RRB vom 11. Dezember 2012, in Kraft gesetzt auf den 1. Januar 2013
-(AB vom 21. Dezember 2012).
-9
+<sup>1</sup> Der Umfang der schulinternen und individuellen Weiterbildung richtet sich nach dem Reglement über den beruflichen Auftrag der kantonalen Lehrpersonen (RB 10.1219).
 
-4
+<sup>2</sup> Die Art und der konkrete Umfang der individuellen Weiterbildung werden im Gespräch zwischen Lehrperson und Schulleitung festgelegt. In diesem Rahmen und im Rahmen des entsprechenden Schulbudgets trägt der Kanton die Kosten der Weiterbildung.
 
-10.1213
-3. Abschnitt:
+<sup>3</sup> Die Schulleitung überprüft, ob die Weiterbildungsverpflichtungen erfüllt werden. Sie kann Weisungen erteilen.
 
-Kantonale Berufsfachschule Uri
+###### Artikel 15 Intensivfortbildung: Definition
 
-Artikel 11
+<sup>1</sup> Die Intensivfortbildung ist eine bezahlte Vollzeitfortbildung von längstens zwölf Wochen Dauer. Davon dürfen höchstens zehn Wochen in die Unterrichtszeit fallen.
 
-Pflichtlektionen
+<sup>2</sup> Sie kann mit einer entsprechenden Reduktion des Unterrichtspensums auch über einen längeren Zeitraum verteilt oder mit unbezahltem Urlaub verbunden werden.
 
-In Abweichung von Artikel 29a Absatz 2 der Personalverordnung betragen
-die Pflichtlektionen für das Fach Sport an der Kantonalen Berufsfachschule
-Uri 25 Lektionen.
-Artikel 12
+<sup>3</sup> Die Intensivfortbildung dient:
 
-Entschädigung für besondere Aufgaben
+- a) der umfassenden beruflichen Standortbestimmung
+- b) der vertieften Auseinandersetzung mit Schul- und Unterrichtsfragen
+- c) dem Ziel, die berufliche Motivation zu erhalten
 
-1 Für besondere Aufgaben werden folgende Entschädigungen ausgerichtet:
+###### Artikel 16 Intensivfortbildung: Formen
 
-a) Korrektur und Benotung der Vertiefungsarbeit: 150 Franken pro Arbeit;
-ist ausnahmsweise eine zweite Korrektur durch eine zweite Lehrperson
-notwendig, wird auch für diese eine Entschädigung von 150 Franken
-ausgerichtet;10
-b) Korrektur und Benotung der Selbstständigen Arbeit in der Ausbildung zur
-Detailhandelsfachfrau bzw. zum Detailhandelsfachmann: 300 Franken
-pro Arbeit;11
-c) ...12
-d) Für die Arbeit als Korrektorin bzw. Korrektor bei der selbständigen Arbeit
-im Beruf Kauffrau/Kaufmann:zwei Einzellektionen pro Arbeit; 13
-e) Betreuung der Inderdisziplinären Arbeit im M Profil Kauffrau/Kaufmann:
-fünf Einzellektionen pro Arbeit;
-f) Für die Arbeit als Korrektorin bzw. Korrektor bei der Inderdisziplinären
-Arbeit im M Profil Kauffrau/Kaufmann: zwei Einzellektionen pro Arbeit.
-2 Die Schulkommission regelt die Entschädigung für die Mitarbeit im Qualifi-
+<sup>1</sup> Die Intensivfortbildung besteht:
 
-kationsverfahren, wenn sie umfangmässig den Auftrag gemäss Reglement
-über den beruflichen Auftrag der kantonalen Lehrpersonen 14 übersteigt.
+- a) in der Teilnahme an einem organisierten Angebot einer Pädagogischen Hochschule oder eines anderen Anbieters
+- b) aus einem individuellen, bewilligungspflichtigen Projekt
 
-Fassung gemäss RRB vom 11. Dezember 2012, in Kraft gesetzt auf den 1. Januar 2013
-(AB vom 21. Dezember 2012).
-11
-Fassung gemäss RRB vom 11. Dezember 2012, in Kraft gesetzt auf den 1. Januar 2013
-(AB vom 21. Dezember 2012).
-12
-Aufgehoben durch RRB vom 9. September 2014, in Kraft gesetzt auf den 1. Oktober 2014 (AB vom 19. September 2014).
-13
-Fassung gemäss RRB vom 9. September 2014, in Kraft gesetzt auf den 1. Oktober 2014
-(AB vom 19. September 2014).
-14
-RB 10.1219
-10
+<sup>2</sup> Ausgeschlossen sind Projekte, die auf eine andere schulische Funktion oder auf eine nicht schulische Tätigkeit vorbereiten oder dem Zweck gemäss Artikel 15 Absatz 3 nicht genügen.
 
-5
+###### Artikel 17 Intensivfortbildung: Voraussetzungen
 
-10.1213
-Artikel 12a15 Entschädigung für Kursleitungen im Rahmen der Erwachsenenbildung
-1 Die Entschädigungen für Kursleitungen im Rahmen der Erwachsenenbil-
+<sup>1</sup> Intensivfortbildungen sind frühestens nach zehn Dienstjahren an einer kantonalen Schule im Kanton Uri möglich.
 
-dung betragen pro Lektion:
-a) für Kurse mit 1 bis 4 Teilnehmenden generell 43 Franken;
-b) für die übrigen Kurse:
-– für Kursleitungen mit Ausbildung auf Stufe SVEB III, pädagogischer
-Ausbildung, Diplom als Fachlehrperson 82 Franken;
-– für Kursleitungen mit Ausbildung auf Stufe SVEB I 60 Franken.
+<sup>2</sup> Sie setzen die Bewilligung durch die zuständige Schulkommission voraus.
 
-2 Zu den Ansätzen nach Absatz 1 wird eine Entschädigung für den Ferien-
+<sup>3</sup> Gesuche um Kostenübernahme müssen die persönliche Motivation, die Zielsetzungen, die inhaltlichen Schwerpunkte, den gewünschten Zeitraum und ein Budget enthalten.
 
-anspruch und der 13. Monatslohn hinzugerechnet. Die Ansätze entsprechen
-dem Indexstand der Konsumentenpreise von 100 Punkten gemäss dem
-Landesindex der Konsumentenpreise per 1. Mai 1993. Die Ansätze werden
-jährlich der Teuerung so angepasst, wie der Regierungsrat das für die
-kantonalen Angestellten beschliesst.
-4. Abschnitt:
+###### Artikel 18 Intensivfortbildung: Kosten und Kostenbeteiligung
 
-Weiterbildung
+<sup>1</sup> Die maximalen Kosten ohne Stellvertretungskosten dürfen die Kosten des organisierten Angebots einer Pädagogischen Hochschule nicht übersteigen.
 
-Artikel 13
+<sup>2</sup> Die Lehrpersonen haben sich mit 15 Prozent an den Kosten der Intensivfortbildung (ohne Stellvertretungskosten) zu beteiligen.
 
-Zweck
+# 5 Schlussbestimmungen
 
-1 Die Weiterbildung unterstützt die Lehrperson während der ganzen Dauer
+###### Artikel 19 Aufhebung bisherigen Rechts
 
-ihrer Berufstätigkeit, um ihre Fach-, Sozial- und Selbstkompetenz im
-Hinblick auf die Berufsausübung zu erhalten und zu erweitern.
+<sup>1</sup> Das Personalreglement vom 19. Dezember 2000 für die kantonalen Lehrpersonen (PRL) wird aufgehoben.
 
-2 Sie fördert die Fähigkeit der Lehrperson, Neuerungen in der Schule umzu-
+###### Artikel 20 Inkrafttreten
 
-setzen und mit Lehrpersonen, Schulleitung, Erziehungsberechtigten und
-weiteren Ausbildungspartnern zusammenzuarbeiten.
-Artikel 14
+<sup>1</sup> Dieses Reglement tritt am 1. August 2008 in Kraft.
 
-Umfang und Art
+# A1 Anhang 1: Einreihung von Lehrpersonen in eine Lohnklasse nach Artikel 7
 
-1 Der Umfang der schulinternen und individuellen Weiterbildung richtet sich
+###### Artikel A1-1 \*
 
-nach dem Reglement über den beruflichen Auftrag der kantonalen Lehrpersonen16.
-2 Die Art und der konkrete Umfang der individuellen Weiterbildung werden
+<sup>1</sup> Klasse 7:
 
-im Gespräch zwischen Lehrperson und Schulleitung festgelegt. In diesem
-Rahmen und im Rahmen des entsprechenden Schulbudgets trägt der
-Kanton die Kosten der Weiterbildung.
+- a) Kantonale Mittelschule:
+  -  Lehrperson mit Hochschulabschluss (Lizenziat, Master of Arts oder Science oder gleichwertige Ausbildung) und Diplom für das höhere Lehramt oder einer anderen fachlichen und pädagogischen Ausbildung mit gleichem Niveau
+  -  Schulmusikdiplom II
+  -  Sportlehrdiplom II
+  -  Lehrperson für Zeichnen mit Abschluss für das höhere Lehramt
+- b) Kantonale Berufsfachschule:
+  -  Lehrperson mit Hochschulabschluss (Lizenziat, Master of Arts oder Science oder gleichwertige Ausbildung) und Diplomabschluss EHB (früher SIBP) oder Diplom für das höhere Lehramt oder einer anderen fachlichen und pädagogischen Ausbildung mit gleichem Niveau
+  -  Sportlehrdiplom II
 
-Eingefügt durch RRB vom 11. Dezember 2012, in Kraft gesetzt auf den 1. Januar 2013
-(AB vom 21. Dezember 2012).
-16
-RB 10.1219
-15
+<sup>2</sup> Klasse 6:
 
-6
+- a) Kantonale Mittelschule:
+  -  Lehrperson mit Hochschulabschluss (Lizenziat, Master of Arts oder Science oder gleichwertige Ausbildung) ohne Diplom für das höhere Lehramt
+  -  Lehrperson mit Hochschulabschluss (Stufe Bachelor) und Diplomabschluss EHB oder eine andere pädagogische Ausbildung mit gleichem Niveau
+- b) Kantonale Berufsfachschule:
+  -  Lehrperson mit Hochschulabschluss (Lizenziat, Master of Arts oder Science oder gleichwertige Ausbildung) ohne Diplomabschluss EHB
+  -  Lehrperson mit Hochschulabschluss (Stufe Bachelor) und Diplom-abschluss EHB oder eine andere pädagogische Ausbildung mit gleichem Niveau
+  -  Sportlehrperson ESSM
+  -  Lehrperson mit höherer Fachprüfung und Diplomabschluss EHB
+  -  Lehrpersonen mit Abschluss für die Sekundarstufe I und einer fachspezifischen Zusatzausbildung
 
-10.1213
-3 Die Schulleitung überprüft, ob die Weiterbildungsverpflichtungen erfüllt
+<sup>3</sup> Klasse 5:
 
-werden. Sie kann Weisungen erteilen.
-Artikel 15
+- a) Kantonale Mittelschule:
+  -  Lehrperson mit Abschluss für die Sekundarstufe I (Master)
+  -  Musiklehrperson mit Schulmusikdiplom I
+  -  Sportlehrperson ESSM (Unterricht 1. bis 3. Klasse)
+  -  Lehrperson für Zeichnen und Werken mit Abschluss nur für diese Fächer
+  -  Sportlehrperson I
+- b) Kantonale Berufsfachschule:
+  -  Lehrperson mit Abschluss für die Sekundarstufe I (Master)
+  -  Lehrperson mit höherer Fachprüfung und langjähriger Berufserfahrung, ergänzt durch Didaktikkurse
+  -  Sportlehrperson I
 
-Intensivfortbildung
-a) Definition
+<sup>4</sup> Klasse 4:
 
-1 Die Intensivfortbildung ist eine bezahlte Vollzeitfortbildung von längstens
+- a) Kantonale Mittelschule: Lehrperson für technisches Gestalten und Hauswirtschaft, die beide Diplome besitzt
+- b) Kantonale Berufsfachschule:
+  -  Lehrpersonen mit höherer Fachprüfung, ergänzt durch Didaktikkurse
+  -  Lehrperson mit Abschluss für die Primarschulstufe und einer fachspezifischen Zusatzausbildung
 
-zwölf Wochen Dauer. Davon dürfen höchstens zehn Wochen in die Unterrichtszeit fallen.
-2 Sie kann mit einer entsprechenden Reduktion des Unterrichtspensums
+<sup>5</sup> Klasse 3:
 
-auch über einen längeren Zeitraum verteilt oder mit unbezahltem Urlaub
-verbunden werden.
-3 Die Intensivfortbildung dient:
+- a) Kantonale Mittelschule:
+  -  Lehrperson in Ausbildung mit Abschluss auf Bachelorstufe
+  -  Lehrperson technisches Gestalten
+  -  Lehrperson Hauswirtschaft
+- b) Kantonale Berufsfachschule:
+  -  übrige Lehrpersonen
+  -  Lehrperson in Ausbildung mit Abschluss auf Bachelorstufe
 
-a) der umfassenden beruflichen Standortbestimmung;
-b) der vertieften Auseinandersetzung mit Schul- und Unterrichtsfragen;
-c) dem Ziel, die berufliche Motivation zu erhalten.
-Artikel 16
+<sup>6</sup> Klasse 2:
 
-b) Formen
+- a) Kantonale Mittelschule: Lehrperson in Ausbildung
+- b) Kantonale Berufsfachschule: Lehrperson in Ausbildung
 
-1 Die Intensivfortbildung besteht:
+AB 02.08.2008
 
-a) in der Teilnahme an einem organisierten Angebot einer Pädagogischen
-Hochschule oder eines anderen Anbieters, oder
-b) aus einem individuellen, bewilligungspflichtigen Projekt.
-2 Ausgeschlossen sind Projekte, die auf eine andere schulische Funktion
+# Änderungstabelle - Nach Beschluss
 
-oder auf eine nicht schulische Tätigkeit vorbereiten oder dem Zweck
-gemäss Artikel 15 Absatz 3 nicht genügen.
-Artikel 17
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 15.04.2008 | 01.08.2008 | Erlass | Erstfassung | AB 02.08.2008 |
+| 11.12.2012 | 01.01.2013 | Artikel 7 Abs. 4 | geändert | AB 21.12.2012 |
+| 11.12.2012 | 01.01.2013 | Artikel 7 Abs. 5 | geändert | AB 21.12.2012 |
+| 11.12.2012 | 01.01.2013 | Artikel 10 | totalrevidiert | AB 21.12.2012 |
+| 11.12.2012 | 01.01.2013 | Artikel 12 Abs. 1, a) | geändert | AB 21.12.2012 |
+| 11.12.2012 | 01.01.2013 | Artikel 12 Abs. 1, b) | geändert | AB 21.12.2012 |
+| 11.12.2012 | 01.01.2013 | Artikel 12a | eingefügt | AB 21.12.2012 |
+| 09.09.2014 | 01.10.2014 | Artikel 12 Abs. 1, c) | aufgehoben | AB 19.09.2014 |
+| 09.09.2014 | 01.10.2014 | Artikel 12 Abs. 1, d) | geändert | AB 19.09.2014 |
+| 27.01.2015 | 01.01.2015 | Artikel 6a | eingefügt | AB 06.02.2015 |
+| 04.07.2023 | 01.08.2023 | Artikel 12a | totalrevidiert | AB 14.07.2023 |
+| 04.07.2023 | 01.08.2023 | Artikel A1-1 | totalrevidiert | AB 14.07.2023 |
 
-c) Voraussetzungen
+# Änderungstabelle - Nach Artikel
 
-1 Intensivfortbildungen sind frühestens nach zehn Dienstjahren an einer
-
-kantonalen Schule im Kanton Uri möglich.
-
-2 Sie setzen die Bewilligung durch die zuständige Schulkommission voraus.
-3 Gesuche um Kostenübernahme müssen die persönliche Motivation, die
-
-Zielsetzungen, die inhaltlichen Schwerpunkte, den gewünschten Zeitraum
-und ein Budget enthalten.
-Artikel 18
-
-d) Kosten und Kostenbeteiligung
-
-1 Die maximalen Kosten ohne Stellvertretungskosten dürfen die Kosten des
-
-organisierten Angebots einer Pädagogischen Hochschule nicht übersteigen.
-7
-
-10.1213
-2 Die Lehrpersonen haben sich mit 15 Prozent an den Kosten der Intensiv-
-
-fortbildung (ohne Stellvertretungskosten) zu beteiligen.
-5. Abschnitt:
-
-Schlussbestimmungen
-
-Artikel 19
-
-Aufhebung bisherigen Rechts
-
-Das Personalreglement vom 19. Dezember 2000 für die kantonalen Lehrpersonen (PRL)17 wird aufgehoben.
-Artikel 20
-
-Inkrafttreten
-
-Dieses Reglement tritt am 1. August 2008 in Kraft.
-Im Namen des Regierungsrats
-Der Landammann: Dr. Markus Stadler
-Der Kanzleidirektor: Dr. Peter Huber
-Anhang:
-– Einreihung von Lehrpersonen in eine Lohnklasse nach Artikel 7
-
-17
-
-8
-
-RB 10.1213
-
-10.1213
-Anhang
-Einreihung von Lehrpersonen in eine Lohnklasse nach Artikel 718
-Klasse
-7
-
-6
-
-Kantonale Mittelschule
-- Lehrperson mit Hochschulabschluss (Lizenziat, Master of Arts
-oder Science oder gleichwertige
-Ausbildung) und Diplom für das
-höhere Lehramt oder einer anderen fachlichen und pädagogischen
-Ausbildung mit gleichem Niveau
-- Schulmusikdiplom II
-- Sportlehrdiplom II
-- Lehrperson für Zeichnen mit Abschluss für das höhere Lehramt
-- Lehrperson mit Hochschulabschluss (Lizenziat, Master of Arts
-oder Science oder gleichwertige
-Ausbildung) ohne Diplom für das
-höhere Lehramt
-- Lehrperson mit Hochschulabschluss (Stufe Bachelor) und Diplomabschluss EHB oder eine andere
-pädagogische Ausbildung mit
-gleichem Niveau
-
-5
-
-- Lehrperson mit Abschluss für die
-Sekundarstufe I (Master)
-- Musiklehrperson mit Schulmusikdiplom I
-- Sportlehrperson ESSM
-(Unterricht 1. bis 3. Klasse)
-- Lehrperson für Zeichnen und Werken mit Abschluss nur für diese
-Fächer
-- Sportlehrperson I
-
-4
-
-- Lehrperson für technisches Gestalten und Hauswirtschaft, die beide
-Diplome besitzt.
-
-Kantonale Berufsfachschule
-Lehrperson mit
-- Hochschulabschluss (Lizenziat,
-Master of Arts oder Science oder
-gleichwertige Ausbildung) und
-Diplomabschluss EHB (früher
-SIBP) oder Diplom für das höhere
-Lehramt oder einer anderen fachlichen und pädagogischen Ausbildung mit
-gleichem Niveau
-- Sportlehrdiplom II
-- Lehrperson mit Hochschulabschluss (Lizenziat, Master of Arts
-oder Science oder gleichwertige
-Ausbildung) ohne Diplomabschluss EHB
-- Lehrperson mit Hochschulabschluss (Stufe Bachelor) und Diplom-abschluss EHB oder eine
-andere
-pädagogische Ausbildung mit
-gleichem Niveau
-- Sportlehrperson ESSM
-- Lehrperson mit höherer Fachprüfung und Diplomabschluss EHB
-- Lehrpersonen mit Abschluss für
-die Sekundarstufe I und einer
-fachspezifischen Zusatzausbildung
-- Lehrperson mit Abschluss für die
-Sekundarstufe I (Master)
-- Lehrperson mit höherer Fachprüfung und langjähriger Berufserfahrung, ergänzt durch Didaktikkurse
-- Sportlehrperson I
-
-- Lehrpersonen mit höherer Fachprüfung, ergänzt durch Didaktikkurse
-- Lehrperson mit Abschluss für die
-Primarschulstufe und einer fachspezifischen Zusatzausbildung
-
-Fassung gemäss RRB vom 11. Dezember 2012, in Kraft gesetzt auf den 1. Januar 2013
-(AB vom 21. Dezember 2012).
-18
-
-9
-
-10.1213
-3
-
-2
-
-10
-
-- Lehrperson in Ausbildung mit Abschluss auf Bachelorstufe
-- Lehrperson technisches Gestalten
-- Lehrperson Hauswirtschaft
-- Lehrperson in Ausbildung
-
-- übrige Lehrpersonen
-- Lehrperson in Ausbildung mit Abschluss auf Bachelorstufe
-- Lehrperson in Ausbildung
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 15.04.2008 | 01.08.2008 | Erstfassung | AB 02.08.2008 |
+| Artikel 6a | 27.01.2015 | 01.01.2015 | eingefügt | AB 06.02.2015 |
+| Artikel 7 Abs. 4 | 11.12.2012 | 01.01.2013 | geändert | AB 21.12.2012 |
+| Artikel 7 Abs. 5 | 11.12.2012 | 01.01.2013 | geändert | AB 21.12.2012 |
+| Artikel 10 | 11.12.2012 | 01.01.2013 | totalrevidiert | AB 21.12.2012 |
+| Artikel 12 Abs. 1, a) | 11.12.2012 | 01.01.2013 | geändert | AB 21.12.2012 |
+| Artikel 12 Abs. 1, b) | 11.12.2012 | 01.01.2013 | geändert | AB 21.12.2012 |
+| Artikel 12 Abs. 1, c) | 09.09.2014 | 01.10.2014 | aufgehoben | AB 19.09.2014 |
+| Artikel 12 Abs. 1, d) | 09.09.2014 | 01.10.2014 | geändert | AB 19.09.2014 |
+| Artikel 12a | 11.12.2012 | 01.01.2013 | eingefügt | AB 21.12.2012 |
+| Artikel 12a | 04.07.2023 | 01.08.2023 | totalrevidiert | AB 14.07.2023 |
+| Artikel A1-1 | 04.07.2023 | 01.08.2023 | totalrevidiert | AB 14.07.2023 |
