@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "612.110"
 title: "Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/230396/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/245256/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17196"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule (PGL) 1
 Der Kantonsrat des Kantons Schwyz,
 nach Einsicht in Bericht und Vorlage des Regierungsrates,
 beschliesst:
-
 I. Allgemeine Bestimmungen
 §1
 
@@ -33,7 +32,6 @@ Ausschreibung
 
 fentlich auszuschreiben.
 2 Auf die Ausschreibung kann bei der Anstellung von bisher befristet beschäftigten Lehrpersonen verzichtet werden.
-
 II. Arbeitsverhältnis
 §32
 
@@ -57,19 +55,19 @@ b) Anstellungsbehörde
 
 1 Anstellungsbehörde ist:
 
-SRSZ 1.2.2023
+a) der Schulrat. Er kann die Anstellungskompetenz ganz oder teilweise der
+hauptverantwortlichen Schulleitung übertragen.
+SRSZ 1.2.2024
 
 1
 
 612.110
-a) der Bezirksrat bzw. der Gemeinderat, wenn der Bezirk bzw. die Gemeinde
-Schulträger ist. Der Bezirks- bzw. Gemeinderat kann die Anstellungskompetenz ganz oder teilweise dem Schulrat oder der Schulleitung übertragen.
 b) das zuständige Amt für die Lehrpersonen und das Therapiepersonal der Heilpädagogischen Zentren. Das Amt kann die Anstellungskompetenz ganz oder
 teilweise der Schulleitung übertragen.
 c) das in den Statuten als zuständig erklärte Organ, wenn ein Zweckverband
 Schulträger ist.
-2 Ist der Schulrat nicht zugleich Anstellungsbehörde, ist er bei Anstellung einer
-Lehrperson vorgängig anzuhören.
+2 Haben der Schulrat oder das zuständige Amt die Anstellungskompetenz übertragen, bleibt die Kompetenz zur Beendigung des Arbeitsverhältnisses trotzdem
+bei ihnen.
 §6
 
 Anforderungen
@@ -83,7 +81,7 @@ angestellt werden. Der Erziehungsrat regelt die Einzelheiten.
 §7
 
 Dauer
-a) unbefristet
+unbefristet
 
 Das Arbeitsverhältnis der Lehrpersonen mit anerkanntem Ausbildungsabschluss
 oder definitiver Lehrbewilligung des Erziehungsrates ist in der Regel unbefristet.
@@ -152,9 +150,8 @@ einer Bewährungsfrist kann verzichtet werden, wenn diese ihren Zweck nicht erf�
 
 b) sachlicher Kündigungsschutz
 
-1 Die
+1 Die Kündigung durch die Anstellungsbehörde darf nicht missbräuchlich sein
 
-Kündigung durch die Anstellungsbehörde darf nicht missbräuchlich sein
 nach den Bestimmungen des Obligationenrechts und setzt einen sachlich zureichenden Grund voraus.
 2 Ein sachlich zureichender Grund liegt vor, wenn:
 a) eine Lehrperson längerfristig oder dauernd verhindert ist, ihren schulischen
@@ -168,8 +165,7 @@ vereinbar ist;
 e) das zuständige Organ des Schulträgers die Zahl der Lehrerstellen vermindert
 und es nicht möglich ist, der Lehrperson eine andere, zumutbare Stelle anzubieten oder wenn die Aufgaben unter den Lehrpersonen neu verteilt werden
 und die Lehrperson nicht bereit ist, eine Stelle mit einem andern Auftrag anzunehmen.
-
-SRSZ 1.2.2023
+SRSZ 1.2.2024
 
 3
 
@@ -203,8 +199,8 @@ Auflösung aus wichtigen Gründen
 1 Das Arbeitsverhältnis kann aus wichtigen Gründen jederzeit aufgelöst werden.
 
 Das rechtliche Gehör ist vor der Auflösung zu gewähren. Die Auflösung hat schriftlich und mit Begründung zu erfolgen.
-2 Als wichtiger Grund gilt jeder Umstand, bei dessen Vorhandensein nach Treu
-und Glauben die Fortsetzung des Arbeitsverhältnisses nicht zumutbar ist.
+2 Als wichtiger Grund gilt jeder Umstand, bei dessen Vorhandensein nach Treu und
+Glauben die Fortsetzung des Arbeitsverhältnisses nicht zumutbar ist.
 § 16 8
 
 Vorzeitige Pensionierung
@@ -260,7 +256,6 @@ geführt hat.
 3 Ist eine Kündigung missbräuchlich nach den Bestimmungen des Obligationenrechts, ist eine Kündigung ohne sachlich zureichenden Grund nach § 13 oder in
 Missachtung der Verfahrensvorschriften nach § 12 ausgesprochen worden oder ist
 eine fristlose Entlassung nach § 15 ohne wichtigen Grund erfolgt, hat die betroffene Lehrperson Anspruch auf eine Abfindung nach Abs. 2 und auf eine zusätzliche Entschädigung, die höchstens dem letzten halben Jahreslohn entspricht.
-
 III. Rechte und Pflichten
 § 20
 
@@ -273,7 +268,7 @@ Ferien
 
 1 Die Ferien der Lehrpersonen entsprechen grundsätzlich den Schulferien.
 
-SRSZ 1.2.2023
+SRSZ 1.2.2024
 
 5
 
@@ -364,9 +359,9 @@ Kantonsbeiträge ausrichten.
 
 d) Auftragsurlaub
 
-1 Die
+1 Die Anstellungsbehörden können Lehrkräfte zur Ausführung bestimmter Auf-
 
-Anstellungsbehörden können Lehrkräfte zur Ausführung bestimmter Aufträge vom Unterricht beurlauben.
+träge vom Unterricht beurlauben.
 2 Die Besoldung während des Urlaubs geht zu Lasten des Auftraggebers.
 § 27
 
@@ -398,7 +393,7 @@ b) Arbeitszeit
 
 Der Regierungsrat regelt den Umfang der persönlichen Arbeitsleistung der Lehrpersonen in den Vollzugserlassen.
 
-SRSZ 1.2.2023
+SRSZ 1.2.2024
 
 7
 
@@ -473,18 +468,32 @@ Maximum
 
 Primarstufe
 (Kindergarten und Primarschule):
-75 739 116 637
+
+75 739
+
+116 637
+
 Sonderpädagogik, Sonderschulung:
-82 466 126 997
+
+82 466
+
+126 997
+
 Therapie:
-82 466 126 997
+
+82 466
+
+126 997
+
 Sekundarstufe I:
-Die Schulträger reihen die Lehrkräfte in eine dieser Lohn- 85 829 132 176
-klassen ein.
-Massgebend für die Einreihung sind die vom Regierungsrat 87 510 134 766
-nach der Art und Dauer der Ausbildung sowie der Funktion
-festzulegenden Richtpositionen.
-89 192 137 356
+132 176
+Die Schulträger reihen die Lehrkräfte in eine dieser 85 829
+Lohnklassen ein.
+134 766
+Massgebend für die Einreihung sind die vom Regie- 87 510
+rungsrat nach der Art und Dauer der Ausbildung
+sowie der Funktion festzulegenden Richtpositionen. 89 192
+137 356
 2 Der Regierungsrat regelt die Besoldung der Stellvertretungen und der Lehrpersonen, die Schulleitungsaufgaben übernehmen, sowie die Zulagen auf der Sekundarstufe I und für den Unterricht an mehrklassigen Abteilungen.
 3 Die Lohnansätze gemäss Absatz 1 entsprechen dem Landesindex der Konsumentenpreise von 160.6 Punkten (Basisindex Dezember 1982 = 100).
 § 36 20
@@ -514,17 +523,17 @@ Einreihung
 
 1 Die Anstellungsbehörde reiht die Lehrpersonen in die Lohnstufen ein.
 2 Für die Einreihung in die Lohnstufen sind die erfüllten Dienstjahre massgebend.
-3 Als volle Dienstjahre zählen die Jahre, während denen eine Lehrperson unter-
 
-richtet hat oder an der Volksschule therapeutisch tätig war. Der Regierungsrat
-regelt, inwieweit andere Tätigkeiten und Kindererziehung als Dienstjahre angerechnet werden.
-SRSZ 1.2.2023
+SRSZ 1.2.2024
 
 9
 
 612.110
-4 In Abzug gebracht werden die Jahre, während denen der Lohnanstieg gemäss
+3 Als volle Dienstjahre zählen die Jahre, während denen eine Lehrperson unter-
 
+richtet hat oder an der Volksschule therapeutisch tätig war. Der Regierungsrat
+regelt, inwieweit andere Tätigkeiten und Kindererziehung als Dienstjahre angerechnet werden.
+4 In Abzug gebracht werden die Jahre, während denen der Lohnanstieg gemäss
 § 36 Abs. 3 ausgesetzt war.
 § 39
 
@@ -554,7 +563,7 @@ Treueprämie
 1 Wenn
 
 eine Lehrperson ihr fünftes Anstellungsjahr beim gleichen Schulträger
-erfüllt, wird ihr eine Treueprämie von 2 % des Jahreslohnes nach § 35 ausgerichtet. Nach je fünf weiteren erfüllten Anstellungsjahren wird ihr eine jeweils um 1 %
+erfüllt, wird ihr eine Treueprämie von 2% des Jahreslohnes nach § 35 ausgerichtet. Nach je fünf weiteren erfüllten Anstellungsjahren wird ihr eine jeweils um 1%
 höhere Treueprämie ausgerichtet.
 2 Endet das Arbeitsverhältnis einer anspruchsberechtigten Lehrperson zufolge
 Pensionierung, Arbeitsunfähigkeit oder Aufhebung der Stelle, so wird ihr die
@@ -575,12 +584,12 @@ Anteilmässige Besoldung
 
 Ein anteilmässiger Besoldungsanspruch auf Leistungen nach den §§ 35, 40, 42
 und 43 besteht, wenn:
-a) ein Teilpensum unterrichtet wird;
-b) das Arbeitsverhältnis nicht während des ganzen Kalenderjahres besteht;
-c) während eines Kalenderjahres ein unbesoldeter Urlaub bezogen wird.
 10
 
 612.110
+a) ein Teilpensum unterrichtet wird;
+b) das Arbeitsverhältnis nicht während des ganzen Kalenderjahres besteht;
+c) während eines Kalenderjahres ein unbesoldeter Urlaub bezogen wird.
 § 45 23
 
 Lohnfortzahlung
@@ -591,7 +600,6 @@ b) Krankheit und Unfall sowie im Todesfall;
 c) Schwangerschaft und nach der Niederkunft;
 d) Urlaub bei Geburt oder Adoption eines Kindes;
 e) Betreuungsurlaub.
-
 V. Finanzierung
 § 46
 
@@ -609,7 +617,6 @@ dieses Gesetz einhalten und die Anstellungsverträge mit den Lehrpersonen und
 Stellvertretungen sofort nach Abschluss dem zuständigen Departement einreichen. Der Regierungsrat kürzt oder verweigert die Beitragsleistungen, wenn die
 Beitragsvoraussetzungen nicht eingehalten werden.
 § 48 25
-
 VI. Rechtsschutz
 § 49
 
@@ -619,20 +626,21 @@ Verwaltungsgerichtliche Klage
 
 gesetzlichen oder vertraglichen Pflichten aus dem Arbeitsverhältnis zwischen den
 Schulträgern und den Lehrpersonen und Stellvertretungen.
-2 Bevor die Klage beim Verwaltungsgericht eingereicht wird, hat die klagende Partei der beklagten Partei ihre Forderung schriftlich anzumelden. Die beklagte Partei
-hat dazu innert 60 Tagen Stellung zu nehmen. Das Verwaltungsgericht tritt auf die
-Klage nur ein, wenn dieses Vorverfahren durchgeführt oder auf seine Veranlassung
-nachgeholt wurde und wenn die beklagte Partei die Forderung nicht anerkennt.
+2 Bevor die Klage beim Verwaltungsgericht eingereicht wird, hat die klagende
+Partei der beklagten Partei ihre Forderung schriftlich anzumelden. Die beklagte
+Partei hat dazu innert 60 Tagen Stellung zu nehmen. Das Verwaltungsgericht tritt
+auf die Klage nur ein, wenn dieses Vorverfahren durchgeführt oder auf seine Veranlassung nachgeholt wurde und wenn die beklagte Partei die Forderung nicht
+anerkennt.
 3 Für Streitigkeiten bis zu einem Streitwert von Fr. 30 000.-- werden den Parteien
 keine Kosten auferlegt.
-4 Vorbehalten bleiben die Verfahrensregelungen bei Diskriminierungen im
-Erwerbsleben.
-
-SRSZ 1.2.2023
+SRSZ 1.2.2024
 
 11
 
 612.110
+4 Vorbehalten bleiben die Verfahrensregelungen bei Diskriminierungen im
+
+Erwerbsleben.
 § 50
 
 Verjährung
@@ -680,13 +688,13 @@ Mit Inkrafttreten dieses Erlasses wird die Verordnung über die Besoldung der Le
 
 a) Die Verordnung vom 25. Januar 1973 über die Volksschulen29 wird wie folgt
 geändert:
+12
+
+612.110
 § 39
 1. Arbeitsverhältnis
 Das Arbeitsverhältnis der Lehrer an den öffentlichen Volksschulen wird in einem
 besonderen Erlass geregelt.
-12
-
-612.110
 § 40
 2. Lehrbewilligung
 Der Erziehungsrat kann einem Bewerber, der über keinen anerkannten Ausbildungsabschluss verfügt, ausnahmsweise eine Lehrbewilligung erteilen, sofern
@@ -721,26 +729,25 @@ Lehrer leistet der Kanton Beiträge. Die Kursspesen tragen die Teilnehmer.
 c) Auftragsurlaub
 1 Die Anstellungsbehörden können Lehrkräfte zur Ausführung bestimmter Aufträge vom Unterricht beurlauben.
 2 Die Besoldung während des Urlaubs geht zu Lasten des Auftraggebers.
-§§ 52 bis 54 werden aufgehoben.
-§ 56 Abs. 2
-
-2 Er stellt die Lehrer und das übrige Personal der Schule an, soweit die Anstel-
-
-lungskompetenz nicht dem Schulrat oder der Schulleitung übertragen worden ist.
-
-SRSZ 1.2.2023
+§§ 52–54 werden aufgehoben.
+SRSZ 1.2.2024
 
 13
 
 612.110
+§ 56 Abs. 2
+2 Er stellt die Lehrer und das übrige Personal der Schule an, soweit die Anstellungskompetenz nicht dem Schulrat oder der Schulleitung übertragen worden ist.
 § 59 Abs. 2
 2 Er weist nach Anhören der Lehrerschaft den Lehrern ihre Klassen oder Abteilungen zu. Ihm obliegen ferner alle weiteren Aufgaben, die nicht einem andern Organ
 des Schulträgers zugewiesen sind.
-b)	Das Gesetz vom 29. Oktober 1969 über die Organisation der Gemeinden und
+b) Das Gesetz vom 29. Oktober 1969 über die Organisation der Gemeinden und
 Bezirke30 wird wie folgt geändert:
 § 60
+
 1 Der Gemeinderat stellt die Lehrer an. Er hört vorher den Schulrat an.
-2 Der Gemeinderat kann die Anstellungskompetenz ganz oder teilweise dem
+2 Der
+
+Gemeinderat kann die Anstellungskompetenz ganz oder teilweise dem
 Schulrat oder der Schulleitung übertragen.
 3 Die Anstellungsvoraussetzungen, das Arbeitsverhältnis und die Besoldung der
 Lehrer richten sich nach den kantonalen Vorschriften.
@@ -765,10 +772,12 @@ Dieses Gesetz tritt am 1. Januar 200332 in Kraft.
 (GS 20-575), vom 19. Oktober 2005 (V über die Volksschule, GS 21-38b), vom 28. März 2012
 (GS 23-29), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97),
 vom 21. Mai 2014 (Pensionskassengesetz, GS 24-7b), vom 25. Oktober 2017 (GOG, GS 25-10l),
-vom 28. April 2021 (GS 26-47) und vom 25. Mai 2022 (PG, 26-79c).
+vom 28. April 2021 (GS 26-47), vom 25. Mai 2022 (PG, 26-79c) und vom 23. November 2022
+(VSG, GS 26-92a).
 2 Abs. 2 in der Fassung vom 25. Mai 2022.
 3 SRSZ 145.110.
-4 Abs. 1 Bst. b in der Fassung vom 28. März 2012; Abs. 2 neu eingefügt am 25. Oktober 2017.
+4 Abs. 1 Bst. b in der Fassung vom 28. März 2012; Abs. 1 Bst a und Abs. 2 in der Fassung vom
+23. November 2022.
 5 Abs. 3 Bst. c in der Fassung vom und Abs. 4 neu eingefügt am 25. Mai 2022.
 6 Abs. 3 in der Fassung vom 25. Mai 2022.
 7 Abs. 1 Bst. d in der Fassung vom und Bst. e neu eingefügt am 25. Mai 2022.
@@ -777,6 +786,9 @@ vom 28. April 2021 (GS 26-47) und vom 25. Mai 2022 (PG, 26-79c).
 9 Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 und 4 neu eingefügt am 25. Mai 2022.
 10 SRSZ 145.210.
 11 Abs. 2 und 3 in der Fassung vom 28. März 2012.
+14
+
+612.110
 12 Abs. 3 in der Fassung vom 25. Mai 2022.
 13 Überschrift in der Fassung vom 19. Oktober 2005.
 14 Neu eingefügt am 19. Oktober 2005.
@@ -784,9 +796,6 @@ vom 28. April 2021 (GS 26-47) und vom 25. Mai 2022 (PG, 26-79c).
 16 Neu eingefügt am 19. Oktober 2005.
 17 Überschrift und Abs. 2 in der Fassung vom 25. Mai 2022.
 18 Abs. 2 in der Fassung vom, Abs. 3 neu eingefügt am 25. Mai 2022.
-14
-
-612.110
 19 Abs. 3 in der Fassung vom 28. März 2012; Abs. 1 in der Fassung vom 28. April 2021; Abs. 2
 
 in der Fassung vom 25. Mai 2022.
@@ -806,9 +815,10 @@ in der Fassung vom 25. Mai 2022.
 (Abl 2004 1418, 1530), vom 19. Oktober 2005 am 1. August 2006 (Abl 2006 1058), vom
 28. März 2012 am 1. August 2013 (Abl 2012 1538), vom 17. Dezember 2013 am 1. Januar 2014
 (Abl 2013 2974), vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 1906), vom 25. Oktober 2017
-am 1. Juli 2018 (Abl 2018 498), vom 28. April 2021 am 1. Januar 2022 (Abl 2021 2420) und
-vom 25. Mai 2022 am 1. Januar 2023 (Abl 2022 3081) in Kraft getreten.
+am 1. Juli 2018 (Abl 2018 498), vom 28. April 2021 am 1. Januar 2022 (Abl 2021 2420), vom
+25. Mai 2022 am 1. Januar 2023 (Abl 2022 3081) und vom 23. November 2022 am 1. August
+2023 (Abl 2023 659) in Kraft getreten.
 
-SRSZ 1.2.2023
+SRSZ 1.2.2024
 
 15
