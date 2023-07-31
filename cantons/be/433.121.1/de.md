@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121.1"
 title: "Mittelschuldirektionsverordnung"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219850/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/236325/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23441"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 433.121.1
 
 Mittelschuldirektionsverordnung (MiSDV)
-vom 16.06.2017 (Stand 01.08.2022)
+vom 16.06.2017 (Stand 01.08.2023)
 
 Die Erziehungsdirektion des Kantons Bern,
 gestützt auf Artikel 88 Absatz 1 der Mittelschulverordnung vom 7. November
@@ -482,9 +482,8 @@ Die Schulleitung kann eine weitere Wiederholung bewilligen, wenn die Nichtpromot
 3
 
 Ist die Gesamtleistung am Ende des wiederholten Schuljahrs ungenügend,
-muss die Schülerin oder der Schüler aus dem Bildungsgang austreten. Am
-Ende des letzten Ausbildungsjahrs bleibt eine ungenügende Gesamtleistung
-ohne Wirkung.
+muss die Schülerin oder der Schüler aus dem Bildungsgang austreten. Am Ende des letzten Ausbildungsjahrs bleibt eine ungenügende Gesamtleistung ohne
+Wirkung.
 Art. 19a * Zuweisung in anderes Schuljahr
 1
 Die Schulleitung kann eine Schülerin oder einen Schüler aus wichtigen Gründen einem anderen Schuljahr des Bildungsgangs zuweisen.
@@ -508,8 +507,7 @@ Eine Wiederholung wird nicht an die ordentlichen Wiederholungsmöglichkeiten ang
 Art. 20
 Zeugnis
 1
-Bei mehrjährigen Bildungsgängen wird der Schülerin oder dem Schüler für
-jede Beurteilungsperiode ein Zeugnis ausgestellt.
+Bei mehrjährigen Bildungsgängen wird der Schülerin oder dem Schüler für jede Beurteilungsperiode ein Zeugnis ausgestellt.
 2
 
 Das Zeugnis enthält
@@ -522,14 +520,14 @@ b
 gegebenenfalls bei einzelnen Fächern den Hinweis «Bewertet nach individuellen Lernzielen»,
 c
 gegebenenfalls im gymnasialen Bildungsgang beim Fach Sport der Hinweis «dispensiert», falls eine Dispensation aus medizinischen Gründen
-notwendig ist oder falls im Rahmen der Förderung besonders Begabter
-eine Dispensation vom Fach gesprochen wurde,
+notwendig ist oder falls im Rahmen der Förderung besonders Begabter eine Dispensation vom Fach gesprochen wurde,
 d * die Zeugnisnoten oder die Bestätigung des Besuchs für weiteren obligatorischen Unterricht und Fakultativfächer, allenfalls mit der Bemerkung «auf
 Anspruchsniveau des Promotionsfachs»,
 e
 die Bemerkung, „Zeugnis genügend“ bzw. „Zeugnis ungenügend“ in Abhängigkeit von der Beurteilung der Gesamtleistung sowie den Promotionsentscheid gemäss Artikel 18,
 f * die Anzahl der entschuldigten und unentschuldigten Absenzen gemäss
-Artikel 130 und 131, die spezifisch auf die Bedürfnisse Erwachsener ausgerichtet sind,
+Artikel 130 und 131, ausser bei Bildungsgängen, die spezifisch auf die
+Bedürfnisse Erwachsener ausgerichtet sind,
 g
 eine Rechtsmittelbelehrung und
 h
@@ -561,9 +559,8 @@ Nach dem ersten Semester von mehrjährigen Bildungsgängen erhalten die
 Schülerinnen und Schüler neben dem Zeugnis ebenfalls eine formative Beurteilung. *
 2
 
-Ab dem zweiten Ausbildungsjahr wird den Schülerinnen und Schülern am
-Ende des ersten Semesters ein Zwischenbericht ausgestellt. Dieser enthält
-den bis dahin erreichten Notenstand, eine formative Beurteilung und die Absenzen. *
+Ab dem zweiten Ausbildungsjahr wird den Schülerinnen und Schülern am Ende des ersten Semesters ein Zwischenbericht ausgestellt. Dieser enthält den
+bis dahin erreichten Notenstand, eine formative Beurteilung und die Absenzen. *
 3
 
 Bis zum Zwischenbericht liegt in den bis dahin unterrichteten Fächern mindestens eine Einzelnote pro Fach vor.
@@ -679,7 +676,7 @@ Aufnahmeentscheid
 Die Schulleitung der prüfungsleitenden Schule ist die für die Aufnahmeprüfung zuständige kantonale Behörde.
 2
 
-Sie entscheidet über die Aufnahme gestützt auf das Ergebnis der Aufnahme prüfung.
+Sie entscheidet über die Aufnahme gestützt auf das Ergebnis der Aufnahmeprüfung.
 3
 
 Sie eröffnet den Eltern den Aufnahmeentscheid durch Verfügung.
@@ -696,7 +693,7 @@ Art. 29
 Die Beurteilung und die Schullaufbahnentscheide im zweiten und dritten
 Schuljahr der Sekundarstufe I einer öffentlichen Schule des Kantons Bern sind
 in der Direktionsverordnung vom 6. März 2018 über die Beurteilung und
-Schullaufbahnentscheide in der Volksschule (DVBS) 1) geregelt und definieren
+Schullaufbahnentscheide in der Volksschule (DVBS)1) geregelt und definieren
 für die «sections préparant aux écoles de maturité (section p)» die Aufnahme
 in den gymnasialen Bildungsgang auf den Beginn des dritten Jahrs der Sekundarstufe I. *
 
@@ -1096,15 +1093,11 @@ Aufnahmen auf den Beginn des zweiten Semesters erfolgen mit einer Aufnahmeprüfu
 
 Auf den Beginn des zweiten, dritten oder vierten Semesters werden prüfungsfrei aufgenommen: *
 a
-b
-
 Inhaberinnen und Inhaber von anerkannten Berufsmaturitätsausweisen,
-Inhaberinnen und Inhaber von Fachmittelschulausweisen, sofern der Abschluss von der EDK anerkannt ist und eine entsprechende Empfehlung
-der Fachmittelschule vorliegt,
-c
-Inhaberinnen und Inhaber von andern Mittelschulabschlüssen, wenn der
+b * Inhaberinnen und Inhaber von Fachmittelschulausweisen, sofern der Abschluss von der EDK anerkannt ist,
+c * Inhaberinnen und Inhaber von andern Mittelschulabschlüssen, wenn der
 Bildungsgang nachobligatorisch mindestens drei Jahre umfasst und während mindestens fünf Jahren an der betreffenden Schule besucht worden
-ist sowie eine entsprechende Empfehlung der Schule vorliegt.
+ist.
 5
 Bei Aufnahmen gemäss Absatz 4 bestimmt die oder der Eintretende nach einem Beratungsgespräch mit der Schulleitung das Eintrittssemester. *
 6
@@ -1120,26 +1113,25 @@ Für die Bewertung der Gesamtleistung massgebende Zeugnisnoten *
 Die Zeugnisnoten der folgenden Fächer legen fest, ob die Gesamtleistung in
 einer Beurteilungsperiode genügend oder ungenügend ist:
 a
-b
-c
-d
-e
-f
-g
-
 Erstsprache,
+b
 zweite Landessprache,
+c
 dritte Sprache (Englisch oder Italienisch oder Latein),
+d
 Mathematik,
+e
 Biologie,
+f
 Chemie,
+g
 Physik,
+g1 * Informatik
 
 433.121.1
 
 24
 
-g1 * Informatik
 h
 Geschichte,
 i
@@ -1337,9 +1329,8 @@ wobei eine Wiederholung gemäss Absatz 3 mitzählt. *
 
 3
 
-In das dritte Semester aufgenommene Schülerinnen und Schüler, die am
-Ende des dritten Semesters ein ungenügendes Zeugnis haben und von der
-Wiederholungsmöglichkeit Gebrauch machen, nehmen den Unterricht im zweiten Semester wieder auf. *
+In das dritte Semester aufgenommene Schülerinnen und Schüler, die am Ende des dritten Semesters ein ungenügendes Zeugnis haben und von der Wiederholungsmöglichkeit Gebrauch machen, nehmen den Unterricht im zweiten
+Semester wieder auf. *
 
 2.2.5 Basale fachliche Studierkompetenzen *
 Art. 59a *
@@ -1599,7 +1590,7 @@ des neu ausgestellten Dokuments. *
 
 433.121.1
 
-3 Fachmittelschulbildungsgänge
+3 Fachmittelschulbildungsgänge *
 3.1 FMS-Bildungsgang
 3.1.1 Aufnahmen
 3.1.1.1 Aufnahmen auf den Beginn des FMS-Bildungsgangs *
@@ -1627,7 +1618,12 @@ Art. 75
 Empfehlungsverfahren im deutschsprachigen Kantonsteil
 1
 Die Aufnahme aufgrund einer Empfehlung für den Besuch eines FMS-Bildungsgangs erfolgt gestützt auf die Beurteilung
-a * der fachlichen Kompetenzen in den Fächern Deutsch, Französisch, Mathematik und Natur-Mensch-Gesellschaft,
+a * der fachlichen Kompetenzen in folgenden Fächern:
+1. * Deutsch,
+2. * Französisch,
+3. * Mathematik,
+4. * Natur-Mensch-Gesellschaft im Hinblick auf den Unterricht in Biologie,
+Chemie, Physik, Geschichte und Geographie,
 b * der methodischen und personalen Kompetenzen in den Fächern Deutsch
 und Mathematik und
 c
@@ -1635,19 +1631,20 @@ der Eignung für den Bildungsgang und die Berufsfelder.
 2
 Die Eignung für den Bildungsgang und die Berufsfelder umfasst eine Beurteilung
 a
-b
 
 der Selbst- und Sozialkompetenz sowie
-der Qualität der Auseinandersetzung mit dem Bildungsgang und den
-Berufsfeldern im Rahmen des Berufswahlprozesses.
-3
-Im Übrigen gelten die Bestimmungen für das Empfehlungsverfahren für den
-Besuch des gymnasialen Bildungsgangs sinngemäss (Anhang 2).
 
 433.121.1
 
 34
 
+b
+
+der Qualität der Auseinandersetzung mit dem Bildungsgang und den
+Berufsfeldern im Rahmen des Berufswahlprozesses.
+3
+Im Übrigen gelten die Bestimmungen für das Empfehlungsverfahren für den
+Besuch des gymnasialen Bildungsgangs sinngemäss (Anhang 2).
 4
 
 Die zuständige Behörde der abgebenden öffentlichen Schule eröffnet den Eltern am Ende des ersten Semesters des dritten Jahrs der Sekundarstufe I die
@@ -2132,8 +2129,11 @@ Art. 98a *
 1
 Die Fachmaturitätsbildungsgänge Gesundheit und Soziale Arbeit setzen sich
 zusammen aus einführenden und begleitenden Unterrichtseinheiten, dem
-Praktikum im Berufsfeld, der schriftlichen Fachmaturitätsarbeit und den Fachmaturitätsprüfungen.
+Praktikum im Berufsfeld und den Fachmaturitätsprüfungen. *
+2
 
+Der Fachmaturitätsbildungsgang Pädagogik setzt sich zusammen aus dem
+Praktikum, der Fachmaturitätsarbeit, dem schulischen Teil von einem Semester und den Fachmaturitätsprüfungen.
 1)
 
 BSG 439.181.1
@@ -2141,11 +2141,6 @@ BSG 439.181.1
 433.121.1
 
 44
-
-2
-
-Der Fachmaturitätsbildungsgang Pädagogik setzt sich zusammen aus dem
-Praktikum, der Fachmaturitätsarbeit, dem schulischen Teil von einem Semester und den Fachmaturitätsprüfungen.
 
 3.2.1a Aufnahmen *
 Art. 99
@@ -2189,20 +2184,20 @@ Art. 99a * Aufnahmebedingungen
 Die Aufnahme in den Fachmaturitätsbildungsgang erfolgt unter der Voraussetzung, dass
 a
 b
+c
 
 ein Fachmittelschulausweis im entsprechenden Berufsfeld vorliegt, vorbehalten bleibt Artikel 99b,
 bis spätestens zu Beginn des Bildungsgangs ein Vertrag für den Besuch
 eines genehmigten Praktikums vorliegt und
+für den Fachmaturitätsbildungsgang Pädagogik ein vierwöchiges Arbeitswelterfahrungspraktikum in der zweiten Landessprache gemäss Lehrplan
+absolviert wurde.
 
 45
 
 433.121.1
 
-c
-
-für den Fachmaturitätsbildungsgang Pädagogik ein vierwöchiges Arbeitswelterfahrungspraktikum in der zweiten Landessprache gemäss Lehrplan
-absolviert wurde.
 2
+
 Für die Fachmaturität im Berufsfeld Gesundheit kann anstelle eines Vertrags
 für den Besuch eines genehmigten Praktikums auch die Zulassung zu einer
 tertiären Ausbildung mit integriertem äquivalentem Praktikum vorliegen.
@@ -2249,23 +2244,26 @@ betreuenden Personen sicherstellen. *
 2a
 
 Im Berufsfeld Gesundheit kann das Praktikum mit vergleichbarer Dauer innerhalb einer entsprechenden tertiären Ausbildung absolviert werden. *
+3
+
+Über die Genehmigung des Praktikums entscheidet die Schulleitung der
+Fachmittelschule, an welcher der Fachmaturitätsbildungsgang absolviert wird. *
 
 433.121.1
 
 46
 
-3
-
-Über die Genehmigung des Praktikums entscheidet die Schulleitung der
-Fachmittelschule, an welcher der Fachmaturitätsbildungsgang absolviert wird. *
 Art. 100a * Praktikum im Berufsfeld Pädagogik
 1
 Das Praktikum im Berufsfeld Pädagogik dauert mindestens sechs Wochen.
 2
 
-Erfolgt das Praktikum an einer öffentlichen Volksschule des Kantons, gilt es
-als genehmigt. Aus wichtigen Gründen kann das Praktikum auch an privaten
-oder ausserkantonalen Schulen genehmigt werden.
+Es muss an einer öffentlichen Volksschule des Kantons absolviert werden.
+Aus wichtigen Gründen kann es auch an privaten oder ausserkantonalen Schulen absolviert werden. *
+2a
+
+Es muss vor Beginn von der Schulleitung der Fachmittelschule, an welcher
+der Fachmaturitätsbildungsgang absolviert wird, genehmigt werden. *
 3
 
 Die Schulleitung der Fachmittelschule, an welcher der Fachmaturitätsbildungsgang absolviert wird, bestätigt nach Abschluss des Praktikums, dass es
@@ -2282,8 +2280,7 @@ Leistungsbewertung
 Im Fachmaturitätsbildungsgang Pädagogik werden die schriftliche Fachmaturitätsarbeit sowie deren Präsentation bewertet.
 2
 
-Im Fachmaturitätsbildungsgang Gesundheit oder Soziale Arbeit werden die
-schriftliche Fachmaturitätsarbeit und die Leistungen im Praktikum bewertet.
+Im Fachmaturitätsbildungsgang Gesundheit oder Soziale Arbeit wird die Leistung im Praktikum bewertet. *
 Art. 102
 1
 
@@ -2297,7 +2294,8 @@ Die Bewertung des Praktikums für die Berufsfelder Gesundheit und Soziale
 Arbeit bezieht sich auf die Fähigkeit, auf die zu betreuenden bzw. zu pflegenden Personen eingehen, sich abgrenzen, sich in den Betrieb einfügen und Zusammenhänge verstehen zu können.
 3
 
-Die Leistungen im Praktikum werden in Abweichung zu Artikel 2 mit ganzzahligen Noten aufgrund der Skala des Praktikumsbetriebs bewertet.
+Die Leistung im Praktikum wird in Abweichung zu Artikel 2 mit dem Prädikat
+genügend oder ungenügend bewertet. *
 4
 
 Die Bewertung des Praktikumsanbieters wird durch die Fachmittelschule
@@ -2308,11 +2306,11 @@ durch Verfügung eröffnet.
 433.121.1
 
 Art. 103
-Bewertung der schriftlichen Fachmaturitätsarbeit - Allgemeines
+
+Schriftliche Fachmaturitätsarbeit im Fachmaturitätsbildungsgang
+Pädagogik - Allgemeines *
 1
-Die schriftliche Fachmaturitätsarbeit umfasst die Definition einer praxisrelevanten Problemstellung, die Formulierung einer geeigneten Leitfrage und eines
-Ziels, die Darstellung der Problemlösung und die Überprüfung der Resultate
-mit einer Schlussfolgerung. Sie orientiert sich an den Kriterien wissenschaftlichen Schreibens.
+Die schriftliche Fachmaturitätsarbeit im Fachmaturitätsbildungsgang Pädagogik umfasst die Definition einer praxisrelevanten Problemstellung, die Formulierung einer geeigneten Leitfrage und eines Ziels, die Darstellung der Problemlösung und die Überprüfung der Resultate mit einer Schlussfolgerung. Sie orientiert sich an den Kriterien wissenschaftlichen Schreibens. *
 2
 
 Das Nichteinhalten von Terminen oder formalen Vorgaben wird bei der Beurteilung des Teilbereichs Arbeitsprozess berücksichtigt. Im Wiederholungsfall
@@ -2344,31 +2342,9 @@ durch Verfügung eröffnet.
 
 An Mittelschulen privater Anbieter mit anerkanntem Fachmaturitätsabschluss
 legt die Schulleitung die Gesamtnote für die Fachmaturitätsarbeit durch Verfügung fest. *
-Art. 105
+Art. 105 *
 
-Bewertung der schriftlichen Fachmaturitätsarbeit für die Berufsfelder Gesundheit oder Soziale Arbeit
-1
-Die schriftliche Fachmaturitätsarbeit für die Berufsfelder Gesundheit oder
-Soziale Arbeit einreichen kann, wer ein mindestens als genügend bewertetes
-Praktikum im Berufsfeld absolviert hat.
-2
-
-Die Bewertung der schriftlichen Fachmaturitätsarbeit erfolgt durch die betreuende Lehrkraft der Fachmittelschule und eine Expertin oder einen Experten
-aus dem betreffenden Berufsfeld. *
-
-433.121.1
-
-48
-
-3
-
-Die Schulleitung eröffnet die Bewertung der schriftlichen Fachmaturitätsarbeit
-durch Verfügung. *
-4
-
-An Mittelschulen privater Anbieter mit anerkanntem Fachmaturitätsabschluss
-legt die Schulleitung die Bewertung der schriftlichen Fachmaturitätsarbeit durch
-Verfügung fest. *
+…
 
 3.2.4 Fachmaturitätsprüfungen
 Art. 106
@@ -2376,18 +2352,27 @@ Anmeldung
 1
 Zu den Fachmaturitätsprüfungen Pädagogik melden sich die Kandidatinnen
 und Kandidaten selber bis spätestens Ende Februar an. *
+
+433.121.1
+
+48
+
 2
 
 Die Anmeldung zu den Fachmaturitätsprüfungen Gesundheit oder Soziale
-Arbeit erfolgt automatisch mit der Verfügung der Note für die schriftliche Fachmaturitätsarbeit. *
+Arbeit erfolgt automatisch mit der Verfügung über die genügende Bewertung
+des Praktikums. *
+3
+
+Eine Abmeldung ist bis 30 Tage vor Beginn der Fachmaturitätsprüfungen
+möglich. *
 Art. 107
 Zulassung
 1
 Die Kandidatin oder der Kandidat für eine Fachmaturität Gesundheit oder
 Soziale Arbeit wird zu den Fachmaturitätsprüfungen zugelassen, wenn *
 a * die einführenden oder begleitenden Unterrichtseinheiten besucht wurden,
-b * das Praktikum und die schriftliche Fachmaturitätsarbeit mindestens als
-genügend bewertet wurden und
+b * das Praktikum als genügend bewertet wurde und
 c * die Prüfungsgebühr entrichtet wurde.
 2
 Die Kandidatin oder der Kandidat wird zu den Fachmaturitätsprüfungen für
@@ -2410,11 +2395,6 @@ Art. 108
 Wiederholung der Fachmaturitätsprüfungen
 1
 Kandidatinnen und Kandidaten, die die Fachmaturitätsprüfungen nicht bestanden haben, können direkt anschliessend wieder in den Fachmaturitätsbildungsgang eintreten. Vorbehalten bleibt Artikel 99 Absatz 7. *
-
-49
-
-433.121.1
-
 2
 
 Sie können die Fachmaturitätsprüfungen im gleichen Berufsfeld einmal wiederholen; dies gilt auch, wenn von Artikel 110 Absatz 4 Gebrauch gemacht
@@ -2426,16 +2406,25 @@ Art. 109
 Kantonale Prüfungskommission Fachmittelschulen (KPFMS)
 1
 Die KPFMS ist die für die Fachmaturitätsprüfungen zuständige Prüfungskommission.
+
+49
+
+433.121.1
+
 2
 
 Sie kann Weisungen zum Prüfungsablauf, zum Prüfungsumfang und zu Prüfungsschwerpunkten erlassen.
 Art. 110
 
 Fachmaturitätsprüfungen für die Fachmaturität Gesundheit oder
-Soziale Arbeit
+Soziale Arbeit *
 1
 Die Fachmaturitätsprüfungen für die Fachmaturität Gesundheit oder Soziale
-Arbeit bestehen aus einer mündlichen Präsentation der schriftlichen Fachmaturitätsarbeit und einem Prüfungsgespräch.
+Arbeit bestehen aus *
+a * einer schriftlichen Fachmaturitätsarbeit und
+b * deren mündlichen Präsentation mit Prüfungsgespräch.
+1a
+Für die schriftliche Fachmaturitätsarbeit gilt Artikel 103 Absätze 1 und 2 sinngemäss. *
 2
 
 Die mündliche Präsentation und das Prüfungsgespräch dauern zusammen 30
@@ -2443,15 +2432,22 @@ Minuten. *
 2a
 
 Die Fachmaturitätsprüfungen werden von einer Lehrkraft und einer Expertin
-oder einem Experten gemeinsam abgenommen. *
+oder einem Experten gemeinsam bewertet. *
 3
 
-Bewertet werden insbesondere die Klarheit der Präsentation und die Darstellung der Zusammenhänge und Problemfelder sowie die überzeugende Argumentation im Prüfungsgespräch.
+Bei der Präsentation und dem Prüfungsgespräch werden insbesondere die
+Klarheit der Präsentation, die Darstellung der Zusammenhänge und Problemfelder sowie die überzeugende Argumentation im Prüfungsgespräch bewertet. *
+3a
+
+Die Gesamtnote der Fachmaturitätsprüfungen berechnet sich aus der Bewertung der schriftlichen Fachmaturitätsarbeit und deren mündlichen Präsentation
+mit Prüfungsgespräch, wobei der schriftliche Teil zu zwei Dritteln, der mündliche Teil zu einem Drittel gewichtet wird. Sie wird im Fachmaturitätszeugnis als
+Note der Fachmaturitätsarbeit ausgewiesen. *
 4
 
-Werden die Fachmaturitätsprüfungen als ungenügend bewertet, können sie
-innert vier Wochen einmal wiederholt und höchstens mit der Note 4 bewertet
-werden.
+Werden die Fachmaturitätsprüfungen als ungenügend bewertet, kann die
+schriftliche Fachmaturitätsarbeit innert vier Wochen einmal nachgebessert, im
+Anschluss präsentiert und im Prüfungsgespräch verteidigt werden. Die nachgebesserten Fachmaturitätsprüfungen können höchstens mit der Gesamtnote 4
+bewertet werden. *
 Art. 111
 Fachmaturitätsprüfungen für die Fachmaturität Pädagogik
 1
@@ -2481,8 +2477,8 @@ Die Fachmittelschule stellt das Fachmaturitätszeugnis gemäss Artikel 26 des
 Reglements der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 25. Oktober 2018 über die Anerkennung der Abschlüsse von Fachmittelschulen aus. *
 2
 
-Die Gesamtnote der Fachmaturitätsarbeit berechnet sich für die Fachmaturität Gesundheit oder Soziale Arbeit aus der Bewertung der schriftlichen Fachmaturitätsarbeit und der mündlichen Prüfung, wobei der schriftliche Teil zu zwei
-Dritteln, der mündliche Teil zu einem Drittel gewichtet wird.
+…*
+
 3
 
 Das Fachmaturitätszeugnis enthält bei Schülerinnen und Schülern mit einer
@@ -2577,8 +2573,7 @@ Rektorin oder Rektor unterschrieben
 Art. 120
 Nachträglich erneut ausgestellte Ausweise *
 1
-Werden Fachmaturitätszeugnisse nachträglich erneut ausgestellt, erfolgt dies
-mit Unterschrift der Vorsteherin oder des Vorstehers der Abteilung Mittelschulen. *
+Werden Ausweise über die Ergänzungsprüfung nachträglich erneut ausgestellt, erfolgt dies mit Unterschrift der Vorsteherin oder des Vorstehers der Abteilung Mittelschulen. *
 
 4.2 Vorbereitungskurse auf den Eintritt in bestimmte
 Hochschulstudiengänge
@@ -2854,7 +2849,7 @@ Art. 136
 Prüfungskommissionen
 1
 Der Präsidentin oder dem Präsidenten der KMK werden die Taggelder und
-Spesen nach der Verordnung vom 2. Juli 1980 über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen 2) sowie pro Jahr
+Spesen nach der Verordnung vom 2. Juli 1980 über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen2) sowie pro Jahr
 eine Entschädigung von 3000 Franken für die Betreuung der gymnasialen Maturitätsprüfung sowie von 900 Franken für die Betreuung der Ergänzungsprüfung ausgerichtet.
 2
 
@@ -2928,8 +2923,7 @@ einberufen werden, richtet sich die Entschädigung der Expertinnen und Experten 
 Mitglieder staatlicher Kommissionen.
 2
 
-Für von der Prüfungskommission oder der zuständigen Stelle der Bildungsund Kulturdirektion angeordnete Evaluationsberichte wird pro Prüfungsserie
-eine Entschädigung von 300 Franken ausgerichtet. *
+Für von der Prüfungskommission oder der zuständigen Stelle der Bildungsund Kulturdirektion angeordnete Evaluationsberichte wird pro Prüfungsserie eine Entschädigung von 300 Franken ausgerichtet. *
 3
 
 Für deutlich über die normale Beanspruchung hinausgehende Experten- oder
@@ -2993,7 +2987,7 @@ Die Direktionsverordnung vom 14. Mai 2013 über Beurteilung und Schullaufbahnent
 Art. 146
 Aufhebung eines Erlasses
 1
-Die Mittelschuldirektionsverordnung vom 27. Mai 2008 (MiSDV) 2) wird aufgehoben.
+Die Mittelschuldirektionsverordnung vom 27. Mai 2008 (MiSDV)2) wird aufgehoben.
 Art. 147
 Inkrafttreten
 1
@@ -3012,7 +3006,7 @@ b
 die Aufnahmen aus dem dritten Jahr der Sekundarstufe I auf den Beginn
 des FMS-Bildungsgangs im deutschsprachigen Kantonsteil.
 2
-Die Bestimmung zum Fach Informatik (Art. 50 Abs. 1 Bst. g1) ist wie folgt an wendbar:
+Die Bestimmung zum Fach Informatik (Art. 50 Abs. 1 Bst. g1) ist wie folgt anwendbar:
 a
 
 für das erste gymnasiale Ausbildungsjahr im deutschsprachigen Kantonsteil: ab dem 1. August 2019,
@@ -3111,10 +3105,21 @@ anwendbar. Die übrigen Bestimmungen für den Übertritt vom Fachmittelschulbild
 Schülerinnen und Schüler, welche die Fachmaturitätsprüfungen Ende Schuljahr 2023/2024 nicht bestehen, können den Fachmaturitätsbildungsgang direkt
 anschliessend unter Anwendung der neuen Bestimmungen einmal wiederholen.
 
+T3 Übergangsbestimmungen der Änderung vom 09.05.2023 *
+Art. T3-1 *
+1
+Die Änderung von Artikel 98a, 100a bis 103, 106 und 107 und 110 sowie die
+Aufhebung von Artikel 105 und 112 Absatz 2 sind ab 1. August 2024 anwendbar.
+
 A1 Anhang 1: Zeugnisbemerkungen (Artikel 15 und Artikel 18)
 Art. A1-1
 1
 Die Zeugnisbemerkungen in mehrjährigen Bildungsgängen sind die folgenden:
+
+433.121.1
+
+64
+
 Zeitpunkt
 
 Zeugnis genügend
@@ -3127,16 +3132,6 @@ Einsemestrige Probezeit
 aufgenommen»
 
 «Zeugnis ungenügend, Probezeit verlängert»
-
-433.121.1
-
-64
-
-Zeitpunkt
-
-Zeugnis genügend
-
-Zeugnis ungenügend
 
 Einjährige Probezeit
 
@@ -3183,19 +3178,18 @@ b * Die Beurteilung umfasst jeweils die Zeitspanne vom 1. August bis Mitte
 Januar des betreffenden Schuljahrs.
 c * Die Beurteilung der fachlichen Kompetenzen sowie der methodischen und
 personalen Kompetenzen erfolgt auf den offiziellen Beurteilungsdokumenten durch die Lehrkräfte, welche die Schülerinnen und Schüler in den genannten Fächern unterrichten.
-d * Die Beurteilung der Fachlehrkräfte in den Bereichen fachliche Kompetenzen sowie methodische und personale Kompetenzen mündet je in eine
-Empfehlung mit folgenden Stufen (ohne Zwischenstufen):
-1. Empfohlen,
 
 65
 
 433.121.1
 
+d * Die Beurteilung der Fachlehrkräfte in den Bereichen fachliche Kompetenzen sowie methodische und personale Kompetenzen mündet je in eine
+Empfehlung mit folgenden Stufen (ohne Zwischenstufen):
+1. Empfohlen,
 2. Nicht empfohlen.
+2
 Diese Grundsätze entbinden die Lehrkräfte nicht von der Verpflichtung, im
 Rahmen der Beurteilung den einzelnen Fall sorgfältig zu prüfen und gegebenenfalls zu begründen.
-2
-
 Art. A2-2 Empfehlung im Bereich fachliche Kompetenzen *
 1
 Massgebend für die Empfehlung sind die Anforderungen im Hinblick auf den
@@ -3470,7 +3464,7 @@ Mündliche Prüfung1)
 1
 
 Erstsprache (Deutsch
-oder Französisch) 2) *
+oder Französisch)2) *
 
 120 Min.
 
@@ -3883,11 +3877,7 @@ Nr
 
 Prüfungsfach *
 
-Schriftliche Prüfung *
-
-Mündliche Prüfung *
-
-*
+Schriftliche Prüfung * Mündliche Prüfung *
 
 1
 
@@ -3897,18 +3887,12 @@ Erstsprache *
 
 15 Min. *
 
-…
-
 2
 
-Zweitsprache
-oder dritte Sprache *
-
-120 Min. *
+Zweitsprache oder drit- 120 Min. *
+te Sprache *
 
 15 Min. *
-
-…
 
 3
 
@@ -3918,7 +3902,13 @@ Mathematik *
 
 15 Min. *
 
-…
+4
+
+Biologie *
+
+90 Min. *
+
+-*
 
 1)
 
@@ -3941,50 +3931,9 @@ Die schriftliche Prüfung für Bildnerisches Gestalten als Schwerpunktfach oder 
 Wird die mündliche Prüfung praktisch durchgeführt, dauert sie 20 Minuten.
 
 75
+2
 
 433.121.1
-
-Nr
-
-Prüfungsfach *
-
-Schriftliche Prüfung *
-
-Mündliche Prüfung *
-
-*
-
-4
-
-Biologie *
-
-90 Min. *
-
--*
-
-…
-
-5*
-
-…
-
-…
-
-…
-
-…
-
-6*
-
-…
-
-…
-
-…
-
-…
-
-2
 
 Vorbehalten bleiben Sonderregelungen für die Prüfungen gemäss Artikel 11.
 
@@ -3999,11 +3948,7 @@ Nr.
 
 Prüfungsfach *
 
-Schriftliche Prüfung *
-
-Mündliche Prüfung *
-
-*
+Schriftliche Prüfung * Mündliche Prüfung *
 
 1
 
@@ -4013,8 +3958,6 @@ Humanbiologie *
 
 15 Min. *
 
-…
-
 2
 
 Chemie *
@@ -4022,48 +3965,6 @@ Chemie *
 -*
 
 15 Min. *
-
-…
-
-3*
-
-…
-
-…
-
-…
-
-…
-
-4*
-
-…
-
-…
-
-…
-
-…
-
-5*
-
-…
-
-…
-
-…
-
-…
-
-6*
-
-…
-
-…
-
-…
-
-…
 
 2
 
@@ -4079,11 +3980,7 @@ Nr.
 
 Prüfungsfach *
 
-Schriftliche Prüfung *
-
-Mündliche Prüfung *
-
-*
+Schriftliche Prüfung * Mündliche Prüfung *
 
 1
 
@@ -4093,72 +3990,13 @@ Soziologie *
 
 15 Min. *
 
-…
-
 2
 
-Wirtschaft und
-Recht *
+Wirtschaft und Recht *
 
 -*
 
 15 Min. *
-
-…
-
-3*
-
-…
-
-…
-
-…
-
-…
-
-433.121.1
-
-76
-
-Nr.
-
-Prüfungsfach *
-
-Schriftliche Prüfung *
-
-Mündliche Prüfung *
-
-*
-
-4*
-
-…
-
-…
-
-…
-
-…
-
-5*
-
-…
-
-…
-
-…
-
-…
-
-6*
-
-…
-
-…
-
-…
-
-…
 
 2
 
@@ -4197,6 +4035,14 @@ A10 Anhang 10: Prüfungsfächer, Prüfungsart und Prüfungsdauer
 der Fachmaturitätsprüfungen Pädagogik (Artikel 111)
 Art. A10-1
 1
+
+1)
+
+Wird die mündliche Prüfung praktisch durchgeführt, dauert sie 20 Minuten.
+
+433.121.1
+
+76
 
 Nr.
 
@@ -4240,38 +4086,15 @@ Biologie
 
 15 Min.
 
+5
+
 Chemie
 
 -
 
 15 Min.
 
-5
-
-1)
-
-Teilfach
-
-Wird die mündliche Prüfung praktisch durchgeführt, dauert sie 20 Minuten.
-
-77
-Nr.
-
-433.121.1
-Prüfungsfach *
-
 6
-7
-8
-2
-
-Sozialwissenschaften
-
-Teilfach
-
-Schriftliche Prüfung
-
-Mündliche Prüfung
 
 Physik
 
@@ -4291,15 +4114,23 @@ Geografie
 
 15 Min.
 
+7
+8
+2
+
+Sozialwissenschaften
+
+Teilfach
+
 Vorbehalten bleiben Sonderregelungen für die Prüfungen gemäss Artikel 11.
 
 Bern,
 
 Der Erziehungsdirektor: Pulver
 
-433.121.1
+77
 
-78
+433.121.1
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -4517,9 +4348,9 @@ eingefügt
 19-045
 19-045
 
-79
-
 433.121.1
+
+78
 
 Beschluss
 26.06.2019
@@ -4729,9 +4560,9 @@ eingefügt
 19-045
 19-045
 
-433.121.1
+79
 
-80
+433.121.1
 
 Beschluss
 26.06.2019
@@ -4959,7 +4790,7 @@ geändert
 21-059
 21-059
 
-81
+433.121.1
 Beschluss
 06.07.2021
 06.07.2021
@@ -5007,7 +4838,7 @@ Beschluss
 06.07.2021
 06.07.2021
 
-433.121.1
+80
 Inkrafttreten
 01.08.2021
 01.08.2021
@@ -5196,7 +5027,7 @@ BAG-Fundstelle
 21-059
 21-059
 
-433.121.1
+81
 Beschluss
 06.07.2021
 06.07.2021
@@ -5244,7 +5075,7 @@ Beschluss
 06.07.2021
 06.07.2021
 
-82
+433.121.1
 Inkrafttreten
 01.08.2021
 01.08.2021
@@ -5433,7 +5264,7 @@ BAG-Fundstelle
 21-059
 21-059
 
-83
+433.121.1
 Beschluss
 06.07.2021
 06.07.2021
@@ -5481,7 +5312,7 @@ Beschluss
 06.07.2021
 06.07.2021
 
-433.121.1
+82
 Inkrafttreten
 01.08.2021
 01.08.2021
@@ -5670,9 +5501,9 @@ BAG-Fundstelle
 21-059
 21-059
 
-433.121.1
+83
 
-84
+433.121.1
 
 Beschluss
 06.07.2021
@@ -5769,7 +5600,8 @@ Art. A9-1 Abs. 1,
 Tabelle, "1" /
 "Schriftliche Prüfung"
 Art. A9-1 Abs. 1,
-Tabelle, "Mündliche Prüfung"
+Tabelle, "1" /
+"Mündliche Prüfung"
 
 Änderung
 eingefügt
@@ -5825,8 +5657,177 @@ geändert
 
 21-059
 
+geändert
+
+21-059
+
+433.121.1
+
+84
+
+Beschluss
+06.07.2021
+
+Inkrafttreten
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+
+01.08.2021
+
+06.07.2021
+06.07.2021
+06.07.2021
+
+01.08.2021
+01.08.2021
+01.08.2021
+
+Element
+Art. A9-1 Abs. 1,
+Tabelle, "Mündliche Prüfung"
+Art. A9-1 Abs. 1,
+Tabelle, ""
+Art. A9-1 Abs. 1,
+Tabelle, "2" /
+"Prüfungsfach"
+Art. A9-1 Abs. 1,
+Tabelle, "2" /
+"Schriftliche Prüfung"
+Art. A9-1 Abs. 1,
+Tabelle, "2" /
+"Mündliche Prüfung"
+Art. A9-1 Abs. 1,
+Tabelle, "3" /
+"Prüfungsfach"
+Art. A9-1 Abs. 1,
+Tabelle, "3" /
+"Schriftliche Prüfung"
+Art. A9-1 Abs. 1,
+Tabelle, "3" /
+"Mündliche Prüfung"
+Art. A9-1 Abs. 1,
+Tabelle, "4" /
+"Prüfungsfach"
+Art. A9-1 Abs. 1,
+Tabelle, "4" /
+"Schriftliche Prüfung"
+Art. A9-1 Abs. 1,
+Tabelle, "4" /
+"Mündliche Prüfung"
+Art. A9-1 Abs. 1,
+Tabelle, "5"
+Art. A9-1 Abs. 1,
+Tabelle, "6"
+Titel A9.2
+Art. A9-2
+Art. A9-2 Abs. 1,
+Tabelle, "Prüfungsfach"
+
+Änderung
 umbenannt
 
+BAG-Fundstelle
+21-059
+
+aufgehoben
+
+21-059
+
+geändert
+
+21-059
+
+geändert
+
+21-059
+
+geändert
+
+21-059
+
+geändert
+
+21-059
+
+geändert
+
+21-059
+
+geändert
+
+21-059
+
+geändert
+
+21-059
+
+geändert
+
+21-059
+
+geändert
+
+21-059
+
+aufgehoben
+
+21-059
+
+aufgehoben
+
+21-059
+
+geändert
+Titel geändert
+umbenannt
+
+21-059
+21-059
 21-059
 
 85
@@ -5889,54 +5890,77 @@ Inkrafttreten
 
 06.07.2021
 06.07.2021
+06.07.2021
 
 01.08.2021
+01.08.2021
+01.08.2021
+
+06.07.2021
+
 01.08.2021
 
 Element
-Art. A9-1 Abs. 1,
+Art. A9-2 Abs. 1,
+Tabelle, "1" /
+"Prüfungsfach"
+Art. A9-2 Abs. 1,
+Tabelle, "1" /
+"Schriftliche Prüfung"
+Art. A9-2 Abs. 1,
+Tabelle, "Schriftliche Prüfung"
+Art. A9-2 Abs. 1,
 Tabelle, "1" /
 "Mündliche Prüfung"
-Art. A9-1 Abs. 1,
+Art. A9-2 Abs. 1,
+Tabelle, "Mündliche Prüfung"
+Art. A9-2 Abs. 1,
 Tabelle, ""
-Art. A9-1 Abs. 1,
+Art. A9-2 Abs. 1,
 Tabelle, "2" /
 "Prüfungsfach"
-Art. A9-1 Abs. 1,
+Art. A9-2 Abs. 1,
 Tabelle, "2" /
 "Schriftliche Prüfung"
-Art. A9-1 Abs. 1,
+Art. A9-2 Abs. 1,
 Tabelle, "2" /
 "Mündliche Prüfung"
-Art. A9-1 Abs. 1,
-Tabelle, "3" /
-"Prüfungsfach"
-Art. A9-1 Abs. 1,
-Tabelle, "3" /
-"Schriftliche Prüfung"
-Art. A9-1 Abs. 1,
-Tabelle, "3" /
-"Mündliche Prüfung"
-Art. A9-1 Abs. 1,
-Tabelle, "4" /
-"Prüfungsfach"
-Art. A9-1 Abs. 1,
-Tabelle, "4" /
-"Schriftliche Prüfung"
-Art. A9-1 Abs. 1,
-Tabelle, "4" /
-"Mündliche Prüfung"
-Art. A9-1 Abs. 1,
+Art. A9-2 Abs. 1,
+Tabelle, "3"
+Art. A9-2 Abs. 1,
+Tabelle, "4"
+Art. A9-2 Abs. 1,
 Tabelle, "5"
-Art. A9-1 Abs. 1,
+Art. A9-2 Abs. 1,
 Tabelle, "6"
-Titel A9.2
-Art. A9-2
+Art. A9-2 Abs. 2
+Art. A9-3
+Art. A9-3 Abs. 1,
+Tabelle, "Prüfungsfach"
+Art. A9-3 Abs. 1,
+Tabelle, "1" /
+"Prüfungsfach"
 
 Änderung
 geändert
 
 BAG-Fundstelle
+21-059
+
+geändert
+
+21-059
+
+umbenannt
+
+21-059
+
+geändert
+
+21-059
+
+umbenannt
+
 21-059
 
 aufgehoben
@@ -5955,27 +5979,11 @@ geändert
 
 21-059
 
-geändert
+aufgehoben
 
 21-059
 
-geändert
-
-21-059
-
-geändert
-
-21-059
-
-geändert
-
-21-059
-
-geändert
-
-21-059
-
-geändert
+aufgehoben
 
 21-059
 
@@ -5989,8 +5997,14 @@ aufgehoben
 
 geändert
 Titel geändert
+umbenannt
 
 21-059
+21-059
+21-059
+
+geändert
+
 21-059
 
 433.121.1
@@ -6048,187 +6062,6 @@ Inkrafttreten
 01.08.2021
 
 06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-06.07.2021
-06.07.2021
-
-01.08.2021
-01.08.2021
-01.08.2021
-
-Element
-Art. A9-2 Abs. 1,
-Tabelle, "Prüfungsfach"
-Art. A9-2 Abs. 1,
-Tabelle, "1" /
-"Prüfungsfach"
-Art. A9-2 Abs. 1,
-Tabelle, "1" /
-"Schriftliche Prüfung"
-Art. A9-2 Abs. 1,
-Tabelle, "Schriftliche Prüfung"
-Art. A9-2 Abs. 1,
-Tabelle, "Mündliche Prüfung"
-Art. A9-2 Abs. 1,
-Tabelle, "1" /
-"Mündliche Prüfung"
-Art. A9-2 Abs. 1,
-Tabelle, ""
-Art. A9-2 Abs. 1,
-Tabelle, "2" /
-"Prüfungsfach"
-Art. A9-2 Abs. 1,
-Tabelle, "2" /
-"Schriftliche Prüfung"
-Art. A9-2 Abs. 1,
-Tabelle, "2" /
-"Mündliche Prüfung"
-Art. A9-2 Abs. 1,
-Tabelle, "3"
-Art. A9-2 Abs. 1,
-Tabelle, "4"
-Art. A9-2 Abs. 1,
-Tabelle, "5"
-Art. A9-2 Abs. 1,
-Tabelle, "6"
-Art. A9-2 Abs. 2
-Art. A9-3
-Art. A9-3 Abs. 1,
-Tabelle, "1" /
-"Prüfungsfach"
-
-Änderung
-umbenannt
-
-BAG-Fundstelle
-21-059
-
-geändert
-
-21-059
-
-geändert
-
-21-059
-
-umbenannt
-
-21-059
-
-umbenannt
-
-21-059
-
-geändert
-
-21-059
-
-aufgehoben
-
-21-059
-
-geändert
-
-21-059
-
-geändert
-
-21-059
-
-geändert
-
-21-059
-
-aufgehoben
-
-21-059
-
-aufgehoben
-
-21-059
-
-aufgehoben
-
-21-059
-
-aufgehoben
-
-21-059
-
-geändert
-Titel geändert
-geändert
-
-21-059
-21-059
-21-059
-
-87
-
-433.121.1
-
-Beschluss
-06.07.2021
-
-Inkrafttreten
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
-
-01.08.2021
-
-06.07.2021
 06.07.2021
 
 01.08.2021
@@ -6239,7 +6072,13 @@ Inkrafttreten
 22.06.2022
 22.06.2022
 22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
 
+01.08.2022
+01.08.2022
+01.08.2022
 01.08.2022
 01.08.2022
 01.08.2022
@@ -6247,8 +6086,6 @@ Inkrafttreten
 01.08.2022
 
 Element
-Art. A9-3 Abs. 1,
-Tabelle, "Prüfungsfach"
 Art. A9-3 Abs. 1,
 Tabelle, "1" /
 "Schriftliche Prüfung"
@@ -6286,17 +6123,16 @@ Art. 13 Abs. 1
 Art. 13 Abs. 1a
 Art. 13 Abs. 1a
 Art. 13 Abs. 5
+Art. 13 Abs. 5
+Art. 14 Abs. 1a
+Art. 14 Abs. 1a
 
 Änderung
-umbenannt
+geändert
 
 BAG-Fundstelle
 21-059
 
-geändert
-
-21-059
-
 umbenannt
 
 21-059
@@ -6352,7 +6188,250 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+eingefügt
+eingefügt
 
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+
+87
+Beschluss
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+
+433.121.1
+Inkrafttreten
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+
+Element
+Art. 16 Abs. 1
+Art. 16 Abs. 1
+Art. 16 Abs. 1a
+Art. 16 Abs. 1a
+Art. 17 Abs. 3
+Art. 17 Abs. 3
+Art. 20 Abs. 2, f
+Art. 20 Abs. 2, f
+Art. 20 Abs. 3, b
+Art. 20 Abs. 3, b
+Art. 21 Abs. 5
+Art. 21 Abs. 5
+Art. 23 Abs. 3
+Art. 23 Abs. 3
+Art. 30 Abs. 2
+Art. 30 Abs. 2
+Art. 30 Abs. 3
+Art. 30 Abs. 3
+Art. 31
+Art. 31
+Art. 32
+Art. 32
+Art. 32 Abs. 1
+Art. 32 Abs. 1
+Art. 32 Abs. 1, a
+Art. 32 Abs. 1, a
+Art. 32 Abs. 1, b
+Art. 32 Abs. 1, b
+Art. 32 Abs. 1, c
+Art. 32 Abs. 1, c
+Art. 32 Abs. 1a
+Art. 32 Abs. 1a
+Art. 32 Abs. 1b
+Art. 32 Abs. 1b
+Art. 32 Abs. 1c
+Art. 32 Abs. 1c
+Art. 32 Abs. 2
+Art. 32 Abs. 2
+Art. 32 Abs. 2a
+Art. 32 Abs. 2a
+Art. 32 Abs. 3
+Art. 32 Abs. 3
+Art. 33 Abs. 1
+Art. 33 Abs. 1
+Art. 33 Abs. 1, a
+
+Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
 22-061
 22-061
 22-061
@@ -6456,86 +6535,76 @@ Inkrafttreten
 01.08.2022
 
 Element
-Art. 13 Abs. 5
-Art. 14 Abs. 1a
-Art. 14 Abs. 1a
-Art. 16 Abs. 1
-Art. 16 Abs. 1
-Art. 16 Abs. 1a
-Art. 16 Abs. 1a
-Art. 17 Abs. 3
-Art. 17 Abs. 3
-Art. 20 Abs. 2, f
-Art. 20 Abs. 2, f
-Art. 20 Abs. 3, b
-Art. 20 Abs. 3, b
-Art. 21 Abs. 5
-Art. 21 Abs. 5
-Art. 23 Abs. 3
-Art. 23 Abs. 3
-Art. 30 Abs. 2
-Art. 30 Abs. 2
-Art. 30 Abs. 3
-Art. 30 Abs. 3
-Art. 31
-Art. 31
-Art. 32
-Art. 32
-Art. 32 Abs. 1
-Art. 32 Abs. 1
-Art. 32 Abs. 1, a
-Art. 32 Abs. 1, a
-Art. 32 Abs. 1, b
-Art. 32 Abs. 1, b
-Art. 32 Abs. 1, c
-Art. 32 Abs. 1, c
-Art. 32 Abs. 1a
-Art. 32 Abs. 1a
-Art. 32 Abs. 1b
-Art. 32 Abs. 1b
-Art. 32 Abs. 1c
-Art. 32 Abs. 1c
-Art. 32 Abs. 2
-Art. 32 Abs. 2
-Art. 32 Abs. 2a
-Art. 32 Abs. 2a
-Art. 32 Abs. 3
-Art. 32 Abs. 3
+Art. 33 Abs. 1, a
+Art. 33 Abs. 1, b
+Art. 33 Abs. 1, b
+Art. 33 Abs. 1, c
+Art. 33 Abs. 1, c
+Art. 33 Abs. 2
+Art. 33 Abs. 2
+Art. 34
+Art. 34
+Art. 34 Abs. 1
+Art. 34 Abs. 1
+Art. 34 Abs. 2
+Art. 34 Abs. 2
+Art. 35 Abs. 1
+Art. 35 Abs. 1
+Art. 35 Abs. 4
+Art. 35 Abs. 4
+Art. 35 Abs. 5
+Art. 35 Abs. 5
+Art. 36 Abs. 1
+Art. 36 Abs. 1
+Art. 36 Abs. 1, a
+Art. 36 Abs. 1, a
+Art. 36 Abs. 1, b
+Art. 36 Abs. 1, b
+Art. 36 Abs. 1, c
+Art. 36 Abs. 1, c
+Art. 36 Abs. 1a
+Art. 36 Abs. 1a
+Art. 38 Abs. 1a, c
+Art. 38 Abs. 1a, c
+Art. 49 Abs. 2
+Art. 49 Abs. 2
+Art. 49 Abs. 3
+Art. 49 Abs. 3
+Art. 49 Abs. 4
+Art. 49 Abs. 4
+Art. 49 Abs. 5
+Art. 49 Abs. 5
+Art. 49 Abs. 6
+Art. 49 Abs. 6
+Art. 57 Abs. 1a
+Art. 57 Abs. 1a
+Art. 57 Abs. 1b
+Art. 57 Abs. 1b
 
 Änderung
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
+eingefügt
+eingefügt
+eingefügt
 Titel geändert
 Titel geändert
 geändert
 geändert
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -6544,10 +6613,20 @@ eingefügt
 eingefügt
 geändert
 geändert
-eingefügt
-eingefügt
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 22-061
@@ -6693,59 +6772,87 @@ Inkrafttreten
 01.08.2022
 
 Element
-Art. 33 Abs. 1
-Art. 33 Abs. 1
-Art. 33 Abs. 1, a
-Art. 33 Abs. 1, a
-Art. 33 Abs. 1, b
-Art. 33 Abs. 1, b
-Art. 33 Abs. 1, c
-Art. 33 Abs. 1, c
-Art. 33 Abs. 2
-Art. 33 Abs. 2
-Art. 34
-Art. 34
-Art. 34 Abs. 1
-Art. 34 Abs. 1
-Art. 34 Abs. 2
-Art. 34 Abs. 2
-Art. 35 Abs. 1
-Art. 35 Abs. 1
-Art. 35 Abs. 4
-Art. 35 Abs. 4
-Art. 35 Abs. 5
-Art. 35 Abs. 5
-Art. 36 Abs. 1
-Art. 36 Abs. 1
-Art. 36 Abs. 1, a
-Art. 36 Abs. 1, a
-Art. 36 Abs. 1, b
-Art. 36 Abs. 1, b
-Art. 36 Abs. 1, c
-Art. 36 Abs. 1, c
-Art. 36 Abs. 1a
-Art. 36 Abs. 1a
-Art. 38 Abs. 1a, c
-Art. 38 Abs. 1a, c
-Art. 49 Abs. 2
-Art. 49 Abs. 2
-Art. 49 Abs. 3
-Art. 49 Abs. 3
-Art. 49 Abs. 4
-Art. 49 Abs. 4
-Art. 49 Abs. 5
-Art. 49 Abs. 5
-Art. 49 Abs. 6
-Art. 49 Abs. 6
-Art. 57 Abs. 1a
+Art. 58 Abs. 1
+Art. 58 Abs. 1
+Art. 58 Abs. 2
+Art. 58 Abs. 2
+Art. 58 Abs. 3
+Art. 58 Abs. 3
+Art. 58 Abs. 4
+Art. 58 Abs. 4
+Art. 58 Abs. 5
+Art. 58 Abs. 5
+Art. 58 Abs. 6
+Art. 58 Abs. 6
+Art. 59 Abs. 1
+Art. 59 Abs. 1
+Art. 59 Abs. 2
+Art. 59 Abs. 2
+Art. 59 Abs. 3
+Art. 59 Abs. 3
+Art. 73
+Art. 73
+Art. 73 Abs. 1
+Art. 73 Abs. 1
+Art. 74 Abs. 3
+Art. 74 Abs. 3
+Art. 74 Abs. 3, a
+Art. 74 Abs. 3, a
+Art. 74 Abs. 3, b
+Art. 74 Abs. 3, b
+Art. 76 Abs. 2
+Art. 76 Abs. 2
+Art. 98
+Art. 98
+Art. 98 Abs. 1
+Art. 98 Abs. 1
+Art. 104 Abs. 4
+Art. 104 Abs. 4
+Art. 105 Abs. 4
+Art. 105 Abs. 4
+Art. 113
+Art. 113
+Art. 113 Abs. 1
+Art. 113 Abs. 1
+Art. 120
+Art. 120
+Art. 120 Abs. 1
 
 Änderung
 geändert
 geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
-eingefügt
-eingefügt
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -6754,37 +6861,9 @@ Titel geändert
 Titel geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
+Titel geändert
+Titel geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
 BAG-Fundstelle
 22-061
@@ -6834,6 +6913,9 @@ BAG-Fundstelle
 22-061
 
 433.121.1
+
+90
+
 Beschluss
 22.06.2022
 22.06.2022
@@ -6851,37 +6933,7 @@ Beschluss
 22.06.2022
 22.06.2022
 22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
 
-90
 Inkrafttreten
 01.08.2022
 01.08.2022
@@ -6899,127 +6951,105 @@ Inkrafttreten
 01.08.2022
 01.08.2022
 01.08.2022
+
+22.06.2022
+
 01.08.2022
+
+22.06.2022
+
 01.08.2022
+
+22.06.2022
+
 01.08.2022
+
+22.06.2022
+
 01.08.2022
+
+22.06.2022
+
 01.08.2022
+
+22.06.2022
+
 01.08.2022
+
+22.06.2022
+
 01.08.2022
+
+22.06.2022
+
 01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
+
+22.06.2022
+
 01.08.2022
 
 Element
-Art. 57 Abs. 1a
-Art. 57 Abs. 1b
-Art. 57 Abs. 1b
-Art. 58 Abs. 1
-Art. 58 Abs. 1
-Art. 58 Abs. 2
-Art. 58 Abs. 2
-Art. 58 Abs. 3
-Art. 58 Abs. 3
-Art. 58 Abs. 4
-Art. 58 Abs. 4
-Art. 58 Abs. 5
-Art. 58 Abs. 5
-Art. 58 Abs. 6
-Art. 58 Abs. 6
-Art. 59 Abs. 1
-Art. 59 Abs. 1
-Art. 59 Abs. 2
-Art. 59 Abs. 2
-Art. 59 Abs. 3
-Art. 59 Abs. 3
-Art. 73
-Art. 73
-Art. 73 Abs. 1
-Art. 73 Abs. 1
-Art. 74 Abs. 3
-Art. 74 Abs. 3
-Art. 74 Abs. 3, a
-Art. 74 Abs. 3, a
-Art. 74 Abs. 3, b
-Art. 74 Abs. 3, b
-Art. 76 Abs. 2
-Art. 76 Abs. 2
-Art. 98
-Art. 98
-Art. 98 Abs. 1
-Art. 98 Abs. 1
-Art. 104 Abs. 4
-Art. 104 Abs. 4
-Art. 105 Abs. 4
-Art. 105 Abs. 4
-Art. 113
-Art. 113
-Art. 113 Abs. 1
-Art. 113 Abs. 1
+Art. 120 Abs. 1
+Art. 127 Abs. 4
+Art. 127 Abs. 4
+Art. 136 Abs. 2
+Art. 136 Abs. 2
+Art. A4-2
+Art. A4-2
+Art. A4-3 Abs. 1
+Art. A4-3 Abs. 1
+Art. A4-3 Abs. 2
+Art. A4-3 Abs. 2
+Art. A4-4 Abs. 1
+Art. A4-4 Abs. 1
+Art. A4-4 Abs. 2
+Art. A4-4 Abs. 2
+Art. A6a-1 Abs. 1,
+Tabelle, "1" /
+"Prüfungsfach"
+Art. A6a-1 Abs. 1,
+Tabelle, "1" /
+"Prüfungsfach"
+Art. A6a-1 Abs. 1,
+Tabelle, "2" /
+"Prüfungsfach"
+Art. A6a-1 Abs. 1,
+Tabelle, "2" /
+"Prüfungsfach"
+Art. A6a-1 Abs. 1,
+Tabelle, "2" /
+"Schriftliche Prüfung"
+Art. A6a-1 Abs. 1,
+Tabelle, "2" /
+"Schriftliche Prüfung"
+Art. A6a-1 Abs. 1,
+Tabelle, "3" /
+"Prüfungsfach"
+Art. A6a-1 Abs. 1,
+Tabelle, "3" /
+"Prüfungsfach"
+Art. A6a-1 Abs. 1,
+Tabelle, "4" /
+"Prüfungsfach"
+Art. A6a-1 Abs. 1,
+Tabelle, "4" /
+"Prüfungsfach"
 
 Änderung
-eingefügt
-eingefügt
-eingefügt
+geändert
 geändert
 geändert
 geändert
 geändert
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
 geändert
 geändert
 eingefügt
 eingefügt
-Titel geändert
-Titel geändert
 geändert
 geändert
 geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-Titel geändert
 geändert
 geändert
 
@@ -7040,34 +7070,41 @@ BAG-Fundstelle
 22-061
 22-061
 22-061
+
+geändert
+
 22-061
+
+geändert
+
 22-061
+
+geändert
+
 22-061
+
+geändert
+
 22-061
+
+geändert
+
 22-061
+
+geändert
+
 22-061
+
+geändert
+
 22-061
+
+geändert
+
 22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
+
+geändert
+
 22-061
 
 91
@@ -7076,45 +7113,9 @@ BAG-Fundstelle
 
 Beschluss
 22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
 
 Inkrafttreten
 01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
 
 22.06.2022
 
@@ -7126,6 +7127,38 @@ Inkrafttreten
 
 22.06.2022
 
+01.08.2022
+
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 01.08.2022
 
 22.06.2022
@@ -7145,90 +7178,53 @@ Inkrafttreten
 01.08.2022
 
 Element
-Art. 120
-Art. 120
-Art. 120 Abs. 1
-Art. 120 Abs. 1
-Art. 127 Abs. 4
-Art. 127 Abs. 4
-Art. 136 Abs. 2
-Art. 136 Abs. 2
-Art. A4-2
-Art. A4-2
-Art. A4-3 Abs. 1
-Art. A4-3 Abs. 1
-Art. A4-3 Abs. 2
-Art. A4-3 Abs. 2
-Art. A4-4 Abs. 1
-Art. A4-4 Abs. 1
-Art. A4-4 Abs. 2
-Art. A4-4 Abs. 2
 Art. A6a-1 Abs. 1,
-Tabelle, "1" /
-"Prüfungsfach"
-Art. A6a-1 Abs. 1,
-Tabelle, "1" /
-"Prüfungsfach"
-Art. A6a-1 Abs. 1,
-Tabelle, "2" /
-"Prüfungsfach"
-Art. A6a-1 Abs. 1,
-Tabelle, "2" /
-"Prüfungsfach"
-Art. A6a-1 Abs. 1,
-Tabelle, "2" /
+Tabelle, "4" /
 "Schriftliche Prüfung"
 Art. A6a-1 Abs. 1,
-Tabelle, "2" /
+Tabelle, "4" /
 "Schriftliche Prüfung"
 Art. A6a-1 Abs. 1,
-Tabelle, "3" /
-"Prüfungsfach"
+Tabelle, "4" /
+"Mündliche Prüfung"
 Art. A6a-1 Abs. 1,
-Tabelle, "3" /
+Tabelle, "4" /
+"Mündliche Prüfung"
+Titel A6b
+Titel A6b
+Art. A6b-1
+Art. A6b-1
+Art. A6b-2
+Art. A6b-2
+Art. A6b-3 Abs. 1
+Art. A6b-3 Abs. 1
+Art. A7a-2 Abs. 1
+Art. A7a-2 Abs. 1
+Art. A7a-3 Abs. 1
+Art. A7a-3 Abs. 1
+Art. A7b-3 Abs. 1
+Art. A7b-3 Abs. 1
+Art. A7c-1 Abs. 1,
+Tabelle, "1" /
+"Prüfungsfach"
+Art. A7c-1 Abs. 1,
+Tabelle, "1" /
+"Prüfungsfach"
+Art. A7c-1 Abs. 1,
+Tabelle, "1" /
+"Schriftliche Prüfung"
+Art. A7c-1 Abs. 1,
+Tabelle, "1" /
+"Schriftliche Prüfung"
+Art. A7c-1 Abs. 1,
+Tabelle, "2" /
 "Prüfungsfach"
 
 Änderung
-Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
 geändert
 
 BAG-Fundstelle
 22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
 
 geändert
 
@@ -7240,6 +7236,38 @@ geändert
 
 geändert
 
+22-061
+
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
 22-061
 
 geändert
@@ -7277,32 +7305,17 @@ Inkrafttreten
 01.08.2022
 
 22.06.2022
-
-01.08.2022
-
-22.06.2022
-
-01.08.2022
-
-22.06.2022
-
-01.08.2022
-
 22.06.2022
 22.06.2022
 22.06.2022
 22.06.2022
 22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
 
 01.08.2022
 01.08.2022
@@ -7310,66 +7323,104 @@ Inkrafttreten
 01.08.2022
 01.08.2022
 01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 
-22.06.2022
+09.05.2023
 
-01.08.2022
+01.08.2023
 
-22.06.2022
+09.05.2023
 
-01.08.2022
+01.08.2023
+
+09.05.2023
+
+01.08.2023
+
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 
 Element
-Art. A6a-1 Abs. 1,
-Tabelle, "4" /
-"Prüfungsfach"
-Art. A6a-1 Abs. 1,
-Tabelle, "4" /
-"Prüfungsfach"
-Art. A6a-1 Abs. 1,
-Tabelle, "4" /
-"Schriftliche Prüfung"
-Art. A6a-1 Abs. 1,
-Tabelle, "4" /
-"Schriftliche Prüfung"
-Art. A6a-1 Abs. 1,
-Tabelle, "4" /
-"Mündliche Prüfung"
-Art. A6a-1 Abs. 1,
-Tabelle, "4" /
-"Mündliche Prüfung"
-Titel A6b
-Titel A6b
-Art. A6b-1
-Art. A6b-1
-Art. A6b-2
-Art. A6b-2
-Art. A6b-3 Abs. 1
-Art. A6b-3 Abs. 1
-Art. A7a-2 Abs. 1
-Art. A7a-2 Abs. 1
-Art. A7a-3 Abs. 1
-Art. A7a-3 Abs. 1
-Art. A7b-3 Abs. 1
-Art. A7b-3 Abs. 1
 Art. A7c-1 Abs. 1,
-Tabelle, "1" /
+Tabelle, "2" /
 "Prüfungsfach"
 Art. A7c-1 Abs. 1,
-Tabelle, "1" /
-"Prüfungsfach"
-Art. A7c-1 Abs. 1,
-Tabelle, "1" /
+Tabelle, "3" /
 "Schriftliche Prüfung"
+Art. A7c-1 Abs. 1,
+Tabelle, "3" /
+"Schriftliche Prüfung"
+Art. A7c-2 Abs. 1
+Art. A7c-2 Abs. 1
+Art. A7c-3 Abs. 1
+Art. A7c-3 Abs. 1
+Art. A7c-3 Abs. 2
+Art. A7c-3 Abs. 2
+Art. 20 Abs. 2, f
+Art. 49 Abs. 4, b
+Art. 49 Abs. 4, c
+Titel 3
+Art. 75 Abs. 1, a
+Art. 75 Abs. 1, a,
+1.
+Art. 75 Abs. 1, a,
+2.
+Art. 75 Abs. 1, a,
+3.
+Art. 75 Abs. 1, a,
+4.
+Art. 98a Abs. 1
+Art. 100a Abs. 2
+Art. 100a Abs. 2a
+Art. 101 Abs. 2
+Art. 102 Abs. 3
+Art. 103
+Art. 103 Abs. 1
+Art. 105
+Art. 106 Abs. 2
+Art. 106 Abs. 3
+Art. 107 Abs. 1, b
+Art. 110
+Art. 110 Abs. 1
+Art. 110 Abs. 1, a
+Art. 110 Abs. 1, b
+Art. 110 Abs. 1a
 
 Änderung
 geändert
@@ -7386,155 +7437,128 @@ geändert
 22-061
 
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+
+eingefügt
+
+23-030
+
+eingefügt
+
+23-030
+
+eingefügt
+
+23-030
 
 geändert
-
-22-061
-
 geändert
-
-22-061
-
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 geändert
+eingefügt
 geändert
+Titel geändert
 geändert
-geändert
-geändert
-geändert
-geändert
+eingefügt
+eingefügt
+eingefügt
 
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-
-geändert
-
-22-061
-
-geändert
-
-22-061
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
 
 93
+Beschluss
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
 
 433.121.1
-
-Beschluss
-22.06.2022
-
 Inkrafttreten
-01.08.2022
-
-22.06.2022
-
-01.08.2022
-
-22.06.2022
-
-01.08.2022
-
-22.06.2022
-
-01.08.2022
-
-22.06.2022
-
-01.08.2022
-
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 
 Element
-Art. A7c-1 Abs. 1,
-Tabelle, "1" /
-"Schriftliche Prüfung"
-Art. A7c-1 Abs. 1,
-Tabelle, "2" /
-"Prüfungsfach"
-Art. A7c-1 Abs. 1,
-Tabelle, "2" /
-"Prüfungsfach"
-Art. A7c-1 Abs. 1,
-Tabelle, "3" /
-"Schriftliche Prüfung"
-Art. A7c-1 Abs. 1,
-Tabelle, "3" /
-"Schriftliche Prüfung"
-Art. A7c-2 Abs. 1
-Art. A7c-2 Abs. 1
-Art. A7c-3 Abs. 1
-Art. A7c-3 Abs. 1
-Art. A7c-3 Abs. 2
-Art. A7c-3 Abs. 2
+Art. 110 Abs. 2a
+Art. 110 Abs. 3
+Art. 110 Abs. 3a
+Art. 110 Abs. 4
+Art. 112 Abs. 2
+Art. 120 Abs. 1
+Titel T3
+Art. T3-1
 
 Änderung
 geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
-22-061
-
-geändert
-
-22-061
-
-geändert
-
-22-061
-
-geändert
-
-22-061
-
-geändert
-
-22-061
-
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
+23-030
 
 433.121.1
 
@@ -7763,6 +7787,7 @@ BAG-Fundstelle
 
 95
 Element
+Art. 20 Abs. 2, f
 Art. 20 Abs. 3, b
 Art. 20 Abs. 3, b
 Art. 20 Abs. 3, c
@@ -7807,10 +7832,10 @@ Art. 32 Abs. 2
 Art. 32 Abs. 2
 Art. 32 Abs. 2a
 Art. 32 Abs. 2a
-Art. 32 Abs. 3
 
 433.121.1
 Beschluss
+09.05.2023
 22.06.2022
 22.06.2022
 06.07.2021
@@ -7855,9 +7880,9 @@ Beschluss
 22.06.2022
 22.06.2022
 22.06.2022
-22.06.2022
 
 Inkrafttreten
+01.08.2023
 01.08.2022
 01.08.2022
 01.08.2021
@@ -7902,7 +7927,6 @@ Inkrafttreten
 01.08.2022
 01.08.2022
 01.08.2022
-01.08.2022
 
 Änderung
 geändert
@@ -7911,6 +7935,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -7949,9 +7974,9 @@ geändert
 geändert
 eingefügt
 eingefügt
-geändert
 
 BAG-Fundstelle
+23-030
 22-061
 22-061
 21-059
@@ -7996,10 +8021,10 @@ BAG-Fundstelle
 22-061
 22-061
 22-061
-22-061
 
 433.121.1
 Element
+Art. 32 Abs. 3
 Art. 32 Abs. 3
 Art. 33 Abs. 1
 Art. 33 Abs. 1
@@ -8044,7 +8069,6 @@ Art. 38 Abs. 1, d
 Art. 38 Abs. 1a
 Art. 38 Abs. 1a, c
 Art. 38 Abs. 1a, c
-Art. 38 Abs. 1b
 
 96
 Beschluss
@@ -8081,6 +8105,7 @@ Beschluss
 22.06.2022
 22.06.2022
 22.06.2022
+22.06.2022
 06.07.2021
 06.07.2021
 06.07.2021
@@ -8092,7 +8117,6 @@ Beschluss
 06.07.2021
 22.06.2022
 22.06.2022
-06.07.2021
 
 Inkrafttreten
 01.08.2022
@@ -8128,6 +8152,7 @@ Inkrafttreten
 01.08.2022
 01.08.2022
 01.08.2022
+01.08.2022
 01.08.2021
 01.08.2021
 01.08.2021
@@ -8139,12 +8164,12 @@ Inkrafttreten
 01.08.2021
 01.08.2022
 01.08.2022
-01.08.2021
 
 Änderung
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -8186,7 +8211,6 @@ aufgehoben
 eingefügt
 geändert
 geändert
-eingefügt
 
 BAG-Fundstelle
 22-061
@@ -8222,6 +8246,7 @@ BAG-Fundstelle
 22-061
 22-061
 22-061
+22-061
 21-059
 21-059
 21-059
@@ -8233,10 +8258,10 @@ BAG-Fundstelle
 21-059
 22-061
 22-061
-21-059
 
 97
 Element
+Art. 38 Abs. 1b
 Art. 38 Abs. 1c
 Art. 38 Abs. 2
 Art. 38 Abs. 3
@@ -8253,6 +8278,8 @@ Art. 49 Abs. 3
 Art. 49 Abs. 3
 Art. 49 Abs. 4
 Art. 49 Abs. 4
+Art. 49 Abs. 4, b
+Art. 49 Abs. 4, c
 Art. 49 Abs. 5
 Art. 49 Abs. 5
 Art. 49 Abs. 6
@@ -8279,9 +8306,6 @@ Art. 58 Abs. 4
 Art. 58 Abs. 5
 Art. 58 Abs. 5
 Art. 58 Abs. 6
-Art. 58 Abs. 6
-Art. 59 Abs. 1
-Art. 59 Abs. 1
 
 433.121.1
 Beschluss
@@ -8294,6 +8318,7 @@ Beschluss
 06.07.2021
 06.07.2021
 06.07.2021
+06.07.2021
 22.06.2022
 22.06.2022
 26.06.2019
@@ -8301,6 +8326,8 @@ Beschluss
 22.06.2022
 22.06.2022
 22.06.2022
+09.05.2023
+09.05.2023
 22.06.2022
 22.06.2022
 22.06.2022
@@ -8322,9 +8349,6 @@ Beschluss
 22.06.2022
 22.06.2022
 06.07.2021
-22.06.2022
-22.06.2022
-22.06.2022
 22.06.2022
 22.06.2022
 22.06.2022
@@ -8341,6 +8365,7 @@ Inkrafttreten
 01.08.2021
 01.08.2021
 01.08.2021
+01.08.2021
 01.08.2022
 01.08.2022
 01.08.2019
@@ -8348,6 +8373,8 @@ Inkrafttreten
 01.08.2022
 01.08.2022
 01.08.2022
+01.08.2023
+01.08.2023
 01.08.2022
 01.08.2022
 01.08.2022
@@ -8369,9 +8396,6 @@ Inkrafttreten
 01.08.2022
 01.08.2022
 01.08.2021
-01.08.2022
-01.08.2022
-01.08.2022
 01.08.2022
 01.08.2022
 01.08.2022
@@ -8380,6 +8404,7 @@ Inkrafttreten
 
 Änderung
 eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -8395,6 +8420,8 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -8421,9 +8448,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
-geändert
-geändert
 
 BAG-Fundstelle
 21-059
@@ -8435,6 +8459,7 @@ BAG-Fundstelle
 21-059
 21-059
 21-059
+21-059
 22-061
 22-061
 19-045
@@ -8442,6 +8467,8 @@ BAG-Fundstelle
 22-061
 22-061
 22-061
+23-030
+23-030
 22-061
 22-061
 22-061
@@ -8463,9 +8490,6 @@ BAG-Fundstelle
 22-061
 22-061
 21-059
-22-061
-22-061
-22-061
 22-061
 22-061
 22-061
@@ -8474,6 +8498,9 @@ BAG-Fundstelle
 
 433.121.1
 Element
+Art. 58 Abs. 6
+Art. 59 Abs. 1
+Art. 59 Abs. 1
 Art. 59 Abs. 2
 Art. 59 Abs. 2
 Art. 59 Abs. 2
@@ -8499,6 +8526,7 @@ Art. 73
 Art. 73
 Art. 73 Abs. 1
 Art. 73 Abs. 1
+Titel 3
 Titel 3.1.1.1
 Art. 74 Abs. 3
 Art. 74 Abs. 3
@@ -8507,6 +8535,199 @@ Art. 74 Abs. 3, a
 Art. 74 Abs. 3, b
 Art. 74 Abs. 3, b
 Art. 75 Abs. 1, a
+Art. 75 Abs. 1, a
+Art. 75 Abs. 1, a,
+1.
+Art. 75 Abs. 1, a,
+2.
+Art. 75 Abs. 1, a,
+3.
+
+98
+Beschluss
+22.06.2022
+22.06.2022
+22.06.2022
+06.07.2021
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+26.06.2019
+26.06.2019
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+26.06.2019
+06.07.2021
+26.06.2019
+26.06.2019
+26.06.2019
+06.07.2021
+06.07.2021
+06.07.2021
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+09.05.2023
+06.07.2021
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+26.06.2019
+09.05.2023
+09.05.2023
+
+Inkrafttreten
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2021
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2019
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2019
+01.08.2021
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2023
+01.08.2021
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2023
+01.08.2023
+
+Änderung
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
+22-061
+22-061
+22-061
+21-059
+22-061
+22-061
+22-061
+22-061
+19-045
+19-045
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+19-045
+21-059
+19-045
+19-045
+19-045
+21-059
+21-059
+21-059
+22-061
+22-061
+22-061
+22-061
+23-030
+21-059
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+19-045
+23-030
+23-030
+
+09.05.2023
+
+01.08.2023
+
+eingefügt
+
+23-030
+
+09.05.2023
+
+01.08.2023
+
+eingefügt
+
+23-030
+
+99
+Element
+Art. 75 Abs. 1, a,
+4.
 Art. 75 Abs. 1, b
 Art. 76 Abs. 2
 Art. 76 Abs. 2
@@ -8519,198 +8740,6 @@ Art. 84 Abs. 1, d
 Art. 84 Abs. 1, e
 Art. 84 Abs. 1, f
 Art. 84 Abs. 1, g
-
-98
-Beschluss
-06.07.2021
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-26.06.2019
-26.06.2019
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-26.06.2019
-06.07.2021
-26.06.2019
-26.06.2019
-26.06.2019
-06.07.2021
-06.07.2021
-06.07.2021
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-06.07.2021
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-26.06.2019
-26.06.2019
-22.06.2022
-22.06.2022
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-
-Inkrafttreten
-01.08.2021
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2019
-01.08.2019
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2019
-01.08.2021
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2021
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2019
-01.08.2019
-01.08.2022
-01.08.2022
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-
-Änderung
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-21-059
-22-061
-22-061
-22-061
-22-061
-19-045
-19-045
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-19-045
-21-059
-19-045
-19-045
-19-045
-21-059
-21-059
-21-059
-22-061
-22-061
-22-061
-22-061
-21-059
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-19-045
-19-045
-22-061
-22-061
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-
-99
-Element
 Art. 84 Abs. 1, h
 Art. 84 Abs. 1, i
 Art. 84 Abs. 1, j
@@ -8742,75 +8771,67 @@ Art. 91 Abs. 4
 Art. 91a
 Art. 92 Abs. 1
 Art. 92 Abs. 1, a
-Art. 92 Abs. 1, b
-Art. 92 Abs. 1, c
-Art. 92 Abs. 1, d
-Art. 92 Abs. 1, e
-Art. 92 Abs. 1, f
-Art. 92 Abs. 1, g
-Art. 92 Abs. 2
-Art. 92 Abs. 2, a
-Art. 92 Abs. 2, b
-Art. 92 Abs. 2, c
-Art. 92 Abs. 3
-Art. 92 Abs. 3, a
-Art. 92 Abs. 3, b
-Art. 92 Abs. 3, c
 
 433.121.1
 Beschluss
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
+09.05.2023
 
 Inkrafttreten
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
+01.08.2023
+
+Änderung
+eingefügt
+
+BAG-Fundstelle
+23-030
+
+26.06.2019
+22.06.2022
+22.06.2022
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+
+01.08.2019
+01.08.2022
+01.08.2022
 01.08.2021
 01.08.2021
 01.08.2021
@@ -8852,7 +8873,18 @@ Inkrafttreten
 01.08.2021
 01.08.2021
 
-Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -8884,27 +8916,10 @@ aufgehoben
 eingefügt
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
 
-BAG-Fundstelle
-21-059
-21-059
-21-059
-21-059
-21-059
+19-045
+22-061
+22-061
 21-059
 21-059
 21-059
@@ -8948,6 +8963,20 @@ BAG-Fundstelle
 
 433.121.1
 Element
+Art. 92 Abs. 1, b
+Art. 92 Abs. 1, c
+Art. 92 Abs. 1, d
+Art. 92 Abs. 1, e
+Art. 92 Abs. 1, f
+Art. 92 Abs. 1, g
+Art. 92 Abs. 2
+Art. 92 Abs. 2, a
+Art. 92 Abs. 2, b
+Art. 92 Abs. 2, c
+Art. 92 Abs. 3
+Art. 92 Abs. 3, a
+Art. 92 Abs. 3, b
+Art. 92 Abs. 3, c
 Art. 92 Abs. 3a
 Art. 94 Abs. 1
 Art. 94 Abs. 1a
@@ -8963,6 +8992,7 @@ Art. 98 Abs. 1
 Art. 98 Abs. 1
 Titel 3.2.1
 Art. 98a
+Art. 98a Abs. 1
 Titel 3.2.1a
 Art. 99 Abs. 1a
 Art. 99 Abs. 1b
@@ -8978,6 +9008,198 @@ Art. 99 Abs. 8
 Art. 99a
 Art. 99b
 Titel 3.2.2
+
+100
+Beschluss
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+26.06.2019
+26.06.2019
+06.07.2021
+26.06.2019
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+06.07.2021
+06.07.2021
+09.05.2023
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+
+Inkrafttreten
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2019
+01.08.2019
+01.08.2021
+01.08.2019
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2021
+01.08.2021
+01.08.2023
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+BAG-Fundstelle
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+19-045
+19-045
+21-059
+19-045
+21-059
+21-059
+21-059
+21-059
+22-061
+22-061
+22-061
+22-061
+21-059
+21-059
+23-030
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+
+101
+Element
 Art. 100
 Art. 100 Abs. 1
 Art. 100 Abs. 1, a
@@ -8986,210 +9208,28 @@ Art. 100 Abs. 2
 Art. 100 Abs. 2a
 Art. 100 Abs. 3
 Art. 100a
+Art. 100a Abs. 2
+Art. 100a Abs. 2a
+Art. 101 Abs. 2
 Art. 102 Abs. 1
+Art. 102 Abs. 3
+Art. 103
+Art. 103 Abs. 1
 Art. 103 Abs. 4
 Art. 104 Abs. 4
 Art. 104 Abs. 4
+Art. 105
 Art. 105 Abs. 2
 Art. 105 Abs. 3
 Art. 105 Abs. 4
-
-100
-Beschluss
-06.07.2021
-26.06.2019
-26.06.2019
-06.07.2021
-26.06.2019
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-22.06.2022
-22.06.2022
-06.07.2021
-06.07.2021
-22.06.2022
-
-Inkrafttreten
-01.08.2021
-01.08.2019
-01.08.2019
-01.08.2021
-01.08.2019
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2022
-01.08.2022
-01.08.2021
-01.08.2021
-01.08.2022
-
-Änderung
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-
-BAG-Fundstelle
-21-059
-19-045
-19-045
-21-059
-19-045
-21-059
-21-059
-21-059
-21-059
-22-061
-22-061
-22-061
-22-061
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-22-061
-22-061
-21-059
-21-059
-22-061
-
-101
-Element
 Art. 105 Abs. 4
 Art. 106 Abs. 1
 Art. 106 Abs. 2
+Art. 106 Abs. 2
+Art. 106 Abs. 3
 Art. 107 Abs. 1
 Art. 107 Abs. 1, a
+Art. 107 Abs. 1, b
 Art. 107 Abs. 1, b
 Art. 107 Abs. 1, c
 Art. 107 Abs. 2
@@ -9205,11 +9245,213 @@ Art. 108 Abs. 1
 Art. 108 Abs. 2
 Art. 108 Abs. 2, a
 Art. 108 Abs. 2, b
+
+433.121.1
+Beschluss
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+09.05.2023
+09.05.2023
+09.05.2023
+06.07.2021
+09.05.2023
+09.05.2023
+09.05.2023
+06.07.2021
+22.06.2022
+22.06.2022
+09.05.2023
+06.07.2021
+06.07.2021
+22.06.2022
+22.06.2022
+06.07.2021
+06.07.2021
+09.05.2023
+09.05.2023
+06.07.2021
+06.07.2021
+06.07.2021
+09.05.2023
+06.07.2021
+06.07.2021
+06.07.2021
+26.06.2019
+06.07.2021
+26.06.2019
+
+Inkrafttreten
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2021
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2021
+01.08.2022
+01.08.2022
+01.08.2023
+01.08.2021
+01.08.2021
+01.08.2022
+01.08.2022
+01.08.2021
+01.08.2021
+01.08.2023
+01.08.2023
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2023
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2019
+01.08.2021
+01.08.2019
+
+Änderung
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+
+BAG-Fundstelle
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+23-030
+23-030
+23-030
+21-059
+23-030
+23-030
+23-030
+21-059
+22-061
+22-061
+23-030
+21-059
+21-059
+22-061
+22-061
+21-059
+21-059
+23-030
+23-030
+21-059
+21-059
+21-059
+23-030
+21-059
+21-059
+21-059
+19-045
+21-059
+19-045
+
+26.06.2019
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+
+01.08.2019
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+
+19-045
+21-059
+21-059
+21-059
+21-059
+21-059
+21-059
+
+433.121.1
+Element
 Art. 108 Abs. 3
+Art. 110
+Art. 110 Abs. 1
+Art. 110 Abs. 1, a
+Art. 110 Abs. 1, b
+Art. 110 Abs. 1a
 Art. 110 Abs. 2
 Art. 110 Abs. 2a
+Art. 110 Abs. 2a
+Art. 110 Abs. 3
+Art. 110 Abs. 3a
+Art. 110 Abs. 4
 Art. 112
 Art. 112 Abs. 1
+Art. 112 Abs. 2
 Art. 112 Abs. 3
 Art. 112 Abs. 4
 Art. 112 Abs. 5
@@ -9222,6 +9464,7 @@ Art. 120
 Art. 120
 Art. 120 Abs. 1
 Art. 120 Abs. 1
+Art. 120 Abs. 1
 Art. 127 Abs. 1
 Art. 127 Abs. 1
 Art. 127 Abs. 2
@@ -9230,198 +9473,6 @@ Art. 127 Abs. 4
 Art. 127 Abs. 4
 Art. 128 Abs. 1
 Art. 135a
-
-433.121.1
-Beschluss
-22.06.2022
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-26.06.2019
-06.07.2021
-26.06.2019
-
-Inkrafttreten
-01.08.2022
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2019
-01.08.2021
-01.08.2019
-
-Änderung
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-
-BAG-Fundstelle
-22-061
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-19-045
-21-059
-19-045
-
-26.06.2019
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-26.06.2019
-26.06.2019
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-22.06.2022
-22.06.2022
-06.07.2021
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-26.06.2019
-06.07.2021
-06.07.2021
-06.07.2021
-22.06.2022
-22.06.2022
-26.06.2019
-09.07.2020
-
-01.08.2019
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2019
-01.08.2019
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2022
-01.08.2022
-01.08.2021
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2019
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2022
-01.08.2022
-01.08.2019
-01.06.2020
-
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-aufgehoben
-geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-
-19-045
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-21-059
-19-045
-19-045
-21-059
-21-059
-21-059
-21-059
-21-059
-22-061
-22-061
-21-059
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-19-045
-21-059
-21-059
-21-059
-22-061
-22-061
-19-045
-20-070
-
-433.121.1
-Element
 Art. 135a
 Art. 136 Abs. 2
 Art. 136 Abs. 2
@@ -9431,7 +9482,201 @@ Art. 138 Abs. 2
 Titel T1
 Art. T1-1
 Titel T2
+
+102
+Beschluss
+06.07.2021
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+26.06.2019
+26.06.2019
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+06.07.2021
+06.07.2021
+09.05.2023
+06.07.2021
+06.07.2021
+06.07.2021
+22.06.2022
+22.06.2022
+06.07.2021
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+09.05.2023
+26.06.2019
+06.07.2021
+06.07.2021
+06.07.2021
+22.06.2022
+22.06.2022
+26.06.2019
+09.07.2020
+09.07.2020
+22.06.2022
+22.06.2022
+26.06.2019
+06.07.2021
+06.07.2021
+26.06.2019
+26.06.2019
+06.07.2021
+
+Inkrafttreten
+01.08.2021
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2019
+01.08.2019
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2021
+01.08.2021
+01.08.2023
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2022
+01.08.2022
+01.08.2021
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2023
+01.08.2019
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2022
+01.08.2022
+01.08.2019
+01.06.2020
+01.08.2020
+01.08.2022
+01.08.2022
+01.08.2019
+01.08.2021
+01.08.2021
+01.08.2019
+01.08.2019
+01.08.2021
+
+Änderung
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+21-059
+23-030
+23-030
+23-030
+23-030
+23-030
+19-045
+19-045
+23-030
+23-030
+23-030
+23-030
+21-059
+21-059
+23-030
+21-059
+21-059
+21-059
+22-061
+22-061
+21-059
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+23-030
+19-045
+21-059
+21-059
+21-059
+22-061
+22-061
+19-045
+20-070
+20-070
+22-061
+22-061
+19-045
+21-059
+21-059
+19-045
+19-045
+21-059
+
+103
+Element
 Art. T2-1
+Titel T3
+Art. T3-1
 Art. A2-1 Abs. 1,
 a
 Art. A2-1 Abs. 1,
@@ -9464,178 +9709,6 @@ Tabelle, "Mündliche Prüfung"
 Art. A3-1 Abs. 1,
 Tabelle, "2" /
 "Schriftliche Prüfung"
-
-102
-Beschluss
-09.07.2020
-22.06.2022
-22.06.2022
-26.06.2019
-06.07.2021
-06.07.2021
-26.06.2019
-26.06.2019
-06.07.2021
-06.07.2021
-26.06.2019
-
-Inkrafttreten
-01.08.2020
-01.08.2022
-01.08.2022
-01.08.2019
-01.08.2021
-01.08.2021
-01.08.2019
-01.08.2019
-01.08.2021
-01.08.2021
-01.08.2019
-
-Änderung
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-
-BAG-Fundstelle
-20-070
-22-061
-22-061
-19-045
-21-059
-21-059
-19-045
-19-045
-21-059
-21-059
-19-045
-
-26.06.2019
-
-01.08.2019
-
-geändert
-
-19-045
-
-26.06.2019
-
-01.08.2019
-
-geändert
-
-19-045
-
-26.06.2019
-
-01.08.2019
-
-geändert
-
-19-045
-
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-
-19-045
-19-045
-19-045
-19-045
-19-045
-
-26.06.2019
-
-01.08.2019
-
-geändert
-
-19-045
-
-26.06.2019
-
-01.08.2019
-
-geändert
-
-19-045
-
-26.06.2019
-
-01.08.2019
-
-geändert
-
-19-045
-
-26.06.2019
-
-01.08.2019
-
-geändert
-
-19-045
-
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-
-19-045
-19-045
-19-045
-19-045
-19-045
-19-045
-
-26.06.2019
-
-01.08.2019
-
-geändert
-
-19-045
-
-103
-Element
 Art. A3-1 Abs. 1,
 Tabelle, "3" /
 "Prüfungsfach"
@@ -9645,6 +9718,182 @@ Tabelle, "4" /
 Art. A3-2 Abs. 1
 Art. A3-2 Abs. 2
 Art. A3-2 Abs. 3
+
+433.121.1
+Beschluss
+06.07.2021
+09.05.2023
+09.05.2023
+26.06.2019
+
+Inkrafttreten
+01.08.2021
+01.08.2023
+01.08.2023
+01.08.2019
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+BAG-Fundstelle
+21-059
+23-030
+23-030
+19-045
+
+26.06.2019
+
+01.08.2019
+
+geändert
+
+19-045
+
+26.06.2019
+
+01.08.2019
+
+geändert
+
+19-045
+
+26.06.2019
+
+01.08.2019
+
+geändert
+
+19-045
+
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+
+19-045
+19-045
+19-045
+19-045
+19-045
+
+26.06.2019
+
+01.08.2019
+
+geändert
+
+19-045
+
+26.06.2019
+
+01.08.2019
+
+geändert
+
+19-045
+
+26.06.2019
+
+01.08.2019
+
+geändert
+
+19-045
+
+26.06.2019
+
+01.08.2019
+
+geändert
+
+19-045
+
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+
+26.06.2019
+
+01.08.2019
+
+geändert
+
+19-045
+
+26.06.2019
+
+01.08.2019
+
+geändert
+
+19-045
+
+26.06.2019
+
+01.08.2019
+
+geändert
+
+19-045
+
+26.06.2019
+26.06.2019
+26.06.2019
+
+01.08.2019
+01.08.2019
+01.08.2019
+
+geändert
+eingefügt
+eingefügt
+
+19-045
+19-045
+19-045
+
+433.121.1
+Element
 Art. A3-2 Abs. 4
 Art. A4-2
 Art. A4-2
@@ -9680,80 +9929,58 @@ Tabelle, "2" /
 Art. A6a-1 Abs. 1,
 Tabelle, "2" /
 "Prüfungsfach"
+Art. A6a-1 Abs. 1,
+Tabelle, "2" /
+"Schriftliche Prüfung"
+Art. A6a-1 Abs. 1,
+Tabelle, "2" /
+"Schriftliche Prüfung"
 
-433.121.1
+104
 Beschluss
 26.06.2019
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+06.07.2021
 
 Inkrafttreten
 01.08.2019
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2021
 
 Änderung
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
 19-045
-
-26.06.2019
-
-01.08.2019
-
-geändert
-
-19-045
-
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-06.07.2021
-
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2021
-
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-
-19-045
-19-045
-19-045
-19-045
 22-061
 22-061
 22-061
@@ -9822,14 +10049,24 @@ geändert
 
 22-061
 
-433.121.1
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+105
 Element
-Art. A6a-1 Abs. 1,
-Tabelle, "2" /
-"Schriftliche Prüfung"
-Art. A6a-1 Abs. 1,
-Tabelle, "2" /
-"Schriftliche Prüfung"
 Art. A6a-1 Abs. 1,
 Tabelle, "3" /
 "Prüfungsfach"
@@ -9865,148 +10102,152 @@ Art. A6b-3 Abs. 1
 Art. A7a-2 Abs. 1
 Art. A7a-2 Abs. 1
 Art. A7a-3 Abs. 1
-
-104
-Beschluss
-22.06.2022
-
-Inkrafttreten
-01.08.2022
-
-Änderung
-geändert
-
-BAG-Fundstelle
-22-061
-
-22.06.2022
-
-01.08.2022
-
-geändert
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-geändert
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-geändert
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-geändert
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-geändert
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-geändert
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-geändert
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-geändert
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-geändert
-
-22-061
-
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-
-105
-Element
 Art. A7a-3 Abs. 1
 Art. A7b-1 Abs. 1,
 Tabelle, "4" /
 "Schriftliche Prüfung"
 Art. A7b-3 Abs. 1
 Art. A7b-3 Abs. 1
+
+433.121.1
+Beschluss
+22.06.2022
+
+Inkrafttreten
+01.08.2022
+
+Änderung
+geändert
+
+BAG-Fundstelle
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+26.06.2019
+
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2019
+
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+19-045
+
+22.06.2022
+22.06.2022
+
+01.08.2022
+01.08.2022
+
+geändert
+geändert
+
+22-061
+22-061
+
+433.121.1
+Element
 Art. A7c-1 Abs. 1,
 Tabelle, "1" /
 "Prüfungsfach"
@@ -10040,130 +10281,6 @@ Art. A7c-3 Abs. 2
 Art. A8-1 Abs. 1,
 Tabelle, "4" /
 "Prüfungsfach"
-
-433.121.1
-Beschluss
-22.06.2022
-26.06.2019
-
-Inkrafttreten
-01.08.2022
-01.08.2019
-
-Änderung
-geändert
-geändert
-
-BAG-Fundstelle
-22-061
-19-045
-
-22.06.2022
-22.06.2022
-22.06.2022
-
-01.08.2022
-01.08.2022
-01.08.2022
-
-geändert
-geändert
-geändert
-
-22-061
-22-061
-22-061
-
-22.06.2022
-
-01.08.2022
-
-geändert
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-geändert
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-geändert
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-geändert
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-geändert
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-geändert
-
-22-061
-
-22.06.2022
-
-01.08.2022
-
-geändert
-
-22-061
-
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-06.07.2021
-
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2021
-
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-22-061
-22-061
-22-061
-22-061
-22-061
-22-061
-21-059
-
-433.121.1
-Element
 Art. A8-1 Abs. 1,
 Tabelle, "4" /
 "Schriftliche Prüfung"
@@ -10172,6 +10289,138 @@ Tabelle, "5" /
 "Schriftliche Prüfung"
 Titel A9.1
 Art. A9-1
+
+106
+Beschluss
+22.06.2022
+
+Inkrafttreten
+01.08.2022
+
+Änderung
+geändert
+
+BAG-Fundstelle
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+
+01.08.2022
+
+geändert
+
+22-061
+
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+06.07.2021
+
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2021
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+22-061
+22-061
+22-061
+22-061
+22-061
+22-061
+21-059
+
+06.07.2021
+
+01.08.2021
+
+geändert
+
+21-059
+
+06.07.2021
+
+01.08.2021
+
+geändert
+
+21-059
+
+06.07.2021
+06.07.2021
+
+01.08.2021
+01.08.2021
+
+geändert
+Titel geändert
+
+21-059
+21-059
+
+107
+Element
 Art. A9-1 Abs. 1,
 Tabelle, "1" /
 "Prüfungsfach"
@@ -10201,8 +10450,17 @@ Tabelle, "2" /
 Art. A9-1 Abs. 1,
 Tabelle, "3" /
 "Prüfungsfach"
+Art. A9-1 Abs. 1,
+Tabelle, "3" /
+"Schriftliche Prüfung"
+Art. A9-1 Abs. 1,
+Tabelle, "3" /
+"Mündliche Prüfung"
+Art. A9-1 Abs. 1,
+Tabelle, "4" /
+"Prüfungsfach"
 
-106
+433.121.1
 Beschluss
 06.07.2021
 
@@ -10213,30 +10471,6 @@ Inkrafttreten
 geändert
 
 BAG-Fundstelle
-21-059
-
-06.07.2021
-
-01.08.2021
-
-geändert
-
-21-059
-
-06.07.2021
-06.07.2021
-06.07.2021
-
-01.08.2021
-01.08.2021
-01.08.2021
-
-geändert
-Titel geändert
-geändert
-
-21-059
-21-059
 21-059
 
 06.07.2021
@@ -10319,17 +10553,32 @@ geändert
 
 21-059
 
-107
+06.07.2021
+
+01.08.2021
+
+geändert
+
+21-059
+
+06.07.2021
+
+01.08.2021
+
+geändert
+
+21-059
+
+06.07.2021
+
+01.08.2021
+
+geändert
+
+21-059
+
+433.121.1
 Element
-Art. A9-1 Abs. 1,
-Tabelle, "3" /
-"Schriftliche Prüfung"
-Art. A9-1 Abs. 1,
-Tabelle, "3" /
-"Mündliche Prüfung"
-Art. A9-1 Abs. 1,
-Tabelle, "4" /
-"Prüfungsfach"
 Art. A9-1 Abs. 1,
 Tabelle, "4" /
 "Schriftliche Prüfung"
@@ -10359,8 +10608,17 @@ Art. A9-2 Abs. 1,
 Tabelle, "Mündliche Prüfung"
 Art. A9-2 Abs. 1,
 Tabelle, ""
+Art. A9-2 Abs. 1,
+Tabelle, "2" /
+"Prüfungsfach"
+Art. A9-2 Abs. 1,
+Tabelle, "2" /
+"Schriftliche Prüfung"
+Art. A9-2 Abs. 1,
+Tabelle, "2" /
+"Mündliche Prüfung"
 
-433.121.1
+108
 Beschluss
 06.07.2021
 
@@ -10371,30 +10629,6 @@ Inkrafttreten
 geändert
 
 BAG-Fundstelle
-21-059
-
-06.07.2021
-
-01.08.2021
-
-geändert
-
-21-059
-
-06.07.2021
-
-01.08.2021
-
-geändert
-
-21-059
-
-06.07.2021
-
-01.08.2021
-
-geändert
-
 21-059
 
 06.07.2021
@@ -10485,17 +10719,32 @@ aufgehoben
 
 21-059
 
-433.121.1
+06.07.2021
+
+01.08.2021
+
+geändert
+
+21-059
+
+06.07.2021
+
+01.08.2021
+
+geändert
+
+21-059
+
+06.07.2021
+
+01.08.2021
+
+geändert
+
+21-059
+
+109
 Element
-Art. A9-2 Abs. 1,
-Tabelle, "2" /
-"Prüfungsfach"
-Art. A9-2 Abs. 1,
-Tabelle, "2" /
-"Schriftliche Prüfung"
-Art. A9-2 Abs. 1,
-Tabelle, "2" /
-"Mündliche Prüfung"
 Art. A9-2 Abs. 1,
 Tabelle, "3"
 Art. A9-2 Abs. 1,
@@ -10526,8 +10775,18 @@ Tabelle, ""
 Art. A9-3 Abs. 1,
 Tabelle, "2" /
 "Prüfungsfach"
+Art. A9-3 Abs. 1,
+Tabelle, "2" /
+"Schriftliche Prüfung"
+Art. A9-3 Abs. 1,
+Tabelle, "2" /
+"Mündliche Prüfung"
+Art. A9-3 Abs. 1,
+Tabelle, "3"
+Art. A9-3 Abs. 1,
+Tabelle, "4"
 
-108
+433.121.1
 Beschluss
 06.07.2021
 
@@ -10535,33 +10794,9 @@ Inkrafttreten
 01.08.2021
 
 Änderung
-geändert
-
-BAG-Fundstelle
-21-059
-
-06.07.2021
-
-01.08.2021
-
-geändert
-
-21-059
-
-06.07.2021
-
-01.08.2021
-
-geändert
-
-21-059
-
-06.07.2021
-
-01.08.2021
-
 aufgehoben
 
+BAG-Fundstelle
 21-059
 
 06.07.2021
@@ -10660,18 +10895,40 @@ geändert
 
 21-059
 
-109
+06.07.2021
+
+01.08.2021
+
+geändert
+
+21-059
+
+06.07.2021
+
+01.08.2021
+
+geändert
+
+21-059
+
+06.07.2021
+
+01.08.2021
+
+aufgehoben
+
+21-059
+
+06.07.2021
+
+01.08.2021
+
+aufgehoben
+
+21-059
+
+433.121.1
 Element
-Art. A9-3 Abs. 1,
-Tabelle, "2" /
-"Schriftliche Prüfung"
-Art. A9-3 Abs. 1,
-Tabelle, "2" /
-"Mündliche Prüfung"
-Art. A9-3 Abs. 1,
-Tabelle, "3"
-Art. A9-3 Abs. 1,
-Tabelle, "4"
 Art. A9-3 Abs. 1,
 Tabelle, "5"
 Art. A9-3 Abs. 1,
@@ -10680,7 +10937,7 @@ Art. A9-4
 Art. A10-1 Abs. 1,
 Tabelle, "Prüfungsfach"
 
-433.121.1
+110
 Beschluss
 06.07.2021
 
@@ -10688,41 +10945,9 @@ Inkrafttreten
 01.08.2021
 
 Änderung
-geändert
+aufgehoben
 
 BAG-Fundstelle
-21-059
-
-06.07.2021
-
-01.08.2021
-
-geändert
-
-21-059
-
-06.07.2021
-
-01.08.2021
-
-aufgehoben
-
-21-059
-
-06.07.2021
-
-01.08.2021
-
-aufgehoben
-
-21-059
-
-06.07.2021
-
-01.08.2021
-
-aufgehoben
-
 21-059
 
 06.07.2021
