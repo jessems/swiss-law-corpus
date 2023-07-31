@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.154"
 title: "Promotionsordnung für die Wirtschaftsmittelschule Zug"
 lang: "de"
-version: "2015-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.154/versions/1456/show_as_json"
+version: "2023-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.154/versions/2460/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21589"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Promotionsordnung für die Wirtschaftsmittelschule Zug
 
 (PO WMS)
 
-Vom 29. April 2015 (Stand 1. August 2015)
+Vom 29. April 2015 (Stand 1. August 2023)
 
 Die Schulkommission der kantonalen Mittelschulen des Kantons Zug,
 
@@ -64,9 +64,9 @@ beschliesst:
 
 <sup>1</sup> Promotionsfächer sind:
 
-- a) 4. Klasse: Deutsch, Französisch, Englisch, Mathematik, Finanz- und Rechnungswesen, Wirtschaft und Recht, Geschichte und Politik, Technik und Umwelt, Information/Kommunikation/Administration, Informatik
-- b) 5. Klasse: Deutsch, Französisch, Englisch, Mathematik, Finanz- und Rechnungswesen, Wirtschaft und Recht, Geschichte und Politik, Technik und Umwelt, Information/Kommunikation/Administration, Informatik
-- c) 6. Klasse: Deutsch, Französisch, Englisch, Mathematik, Finanz- und Rechnungswesen, Wirtschaft und Recht, Geschichte und Politik, Technik und Umwelt, Informatik
+- a) \* 4. Klasse: Deutsch, Französisch, Englisch, Mathematik, Finanz- und Rechnungswesen, Wirtschaft und Recht, Geschichte und Politik, Technik und Umwelt, Applikationen/Daten/Multimedia, Medien - Recht und Prävention, Grundwissen Gestaltung
+- b) \* 5. Klasse: Deutsch, Französisch, Englisch, Mathematik, Finanz- und Rechnungswesen, Wirtschaft und Recht, Geschichte und Politik, Technik und Umwelt, Applikationen/Daten/Multimedia
+- c) \* 6. Klasse: Deutsch, Französisch, Englisch, Mathematik, Finanz- und Rechnungswesen, Wirtschaft und Recht, Geschichte und Politik, Technik und Umwelt, Applikationen/Daten/Multimedia
 
 ###### § 6 Promotion und provisorische Promotion
 
@@ -97,7 +97,7 @@ beschliesst:
 
 ###### § 9 Übergangsbestimmung
 
-<sup>1</sup> Diese Promotionsordnung gilt erstmals für die Schülerinnen und Schüler, die im Schuljahr 2015/16 in die 4. Klasse eintreten.
+<sup>1</sup> Diese Promotionsordnung gilt erstmals für die Schülerinnen und Schüler, die im Schuljahr 2023/24 in die 4. Klasse eintreten. \*
 
 <sup>2</sup> Wechselt eine Schülerin oder ein Schüler aufgrund einer Rückversetzung oder eines Austauschjahrs in eine Klasse, für die bereits diese Promotionsordnung gilt, so werden die neuen Bestimmungen angewendet.
 
@@ -110,11 +110,19 @@ GS 2015/035
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 29.04.2015 | 01.08.2015 | Erlass | Erstfassung | GS 2015/035 |
+| 22.05.2023 | 01.08.2023 | § 5 Abs. 1, a) | geändert | GS 2023/040 |
+| 22.05.2023 | 01.08.2023 | § 5 Abs. 1, b) | geändert | GS 2023/040 |
+| 22.05.2023 | 01.08.2023 | § 5 Abs. 1, c) | geändert | GS 2023/040 |
+| 22.05.2023 | 01.08.2023 | § 9 Abs. 1 | geändert | GS 2023/040 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.04.2015 | 01.08.2015 | Erstfassung | GS 2015/035 |
+| § 5 Abs. 1, a) | 22.05.2023 | 01.08.2023 | geändert | GS 2023/040 |
+| § 5 Abs. 1, b) | 22.05.2023 | 01.08.2023 | geändert | GS 2023/040 |
+| § 5 Abs. 1, c) | 22.05.2023 | 01.08.2023 | geändert | GS 2023/040 |
+| § 9 Abs. 1 | 22.05.2023 | 01.08.2023 | geändert | GS 2023/040 |
 
 [^1]: BGS 414.11
