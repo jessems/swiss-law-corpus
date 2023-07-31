@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "922.010"
 title: "Verordnung zum Jagdgesetz"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/227123/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/244296/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/833"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Verordnung zum Jagdgesetz *
 (JaV)
-vom 13. Juni 1989 (Stand 1. November 2020)
+vom 13. Juni 1989 (Stand 1. August 2023)
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat
 1872 und Art. 3 Abs. 1 des Jagdgesetzes vom 30. April 1989 (JaG), *
@@ -31,16 +31,16 @@ insbesondere zuständig für:
 1
 
 a) *
-
 b) *
 c) *
 d) *
 e) *
 
-1)
+f)
+g)
 
 die Wahl der Jagdkommission, der Jagdprüfungskommission, der
-Wildschadenkommission, der Hegekommission, des Jagdverwalters1), des Wildhüters und der Jagdaufseher sowie die Bestimmung
+Wildschadenkommission, der Hegekommission und die Bestimmung
 der Jagdverwaltung;
 den Erlass von Reglementen (Jagdprüfung, Treffsicherheitsnachweis, Wildschaden, Hege etc.);
 das Aussetzen jagdbarer Tiere (Art. 6 Abs. 1 des Bundesgesetzes
@@ -51,16 +51,15 @@ die Bestimmung der Jagdzeiten, zusätzlicher Schontage, der Abschusszahlen, der 
 des Hegeabschusses geschützter Tierarten (Art. 3 Abs. 1 JSG; Art. 4
 Abs. 1 der Verordnung über die Jagd und den Schutz wildlebender
 Säugetiere und Vögel vom 29. Februar 1988, JSV);
-
-Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+den Erlass von Schutzbestimmungen für gefährdete einheimische
+Tierarten (Art. 5 Abs. 4 JSG);
+den Erlass von Schutzbestimmungen für Mutter- und Jungtiere (Art. 7
+Abs. 5 JSG);
+1
 
 * vgl. Änderungstabelle am Schluss des Erlasses
 
-1
-
 922.010
-f)
-g)
 h) *
 i)
 k)
@@ -70,10 +69,6 @@ n)
 
 Kanton Appenzell Innerrhoden
 
-den Erlass von Schutzbestimmungen für gefährdete einheimische
-Tierarten (Art. 5 Abs. 4 JSG);
-den Erlass von Schutzbestimmungen für Mutter- und Jungtiere (Art. 7
-Abs. 5 JSG);
 die Einschränkung der Jagdgebiete für bestimmte Wildarten (Art. 3
 Abs. 2 JSG), der Gästebewilligungen sowie der Zulassung von Jägern mit ausserkantonaler Jagdprüfung;
 die Ausscheidung von Jagdbann- und Schongebieten (Art. 11 Abs. 4
@@ -105,31 +100,35 @@ Es ist zuständig für: *
 a) *
 b)
 c)
-d)
+d) *
 e)
 f)
-
-2
 
 die Aufsicht über den Nachweis der Treffsicherheit;
 den Einzug von verbotenen Geräten, Waffen und gefrevelten Tieren;
 vorbehalten bleibt die Zuständigkeit der Strafverfolgungsbehörde;
 die Bewilligung von Gesuchen für Veranstaltungen sportlicher oder
 anderer Natur gemäss Art. 37 Abs. 2 dieser Verordnung;
-die Instruktion und die Beaufsichtigung des Wildhüters (Art. 14 Abs. 2
+die Aus- und Weiterbildung der Wildschutzorgane (Art. 14 Abs. 2
 JSG);
 die Vernehmlassungen zu Bewilligungsgesuchen für Bauten und Anlagen (Art. 7 Abs. 6 JSG);
 die Anordnung von Hege- und Sonderjagden.
 
-Kanton Appenzell Innerrhoden
+Dem Vorsteher des Bau- und Umweltdepartements und weiteren gegenüber der Jagdverwaltung weisungsbefugten Personen ist die private Teilnahme an der Jagd im Kanton untersagt. *
+3
+
 Art. 3
 1
 
-922.010
+2
 
 Jagdkommission
 
 Die Jagdkommission ist das beratende Organ der Standeskommission.
+
+Kanton Appenzell Innerrhoden
+
+922.010
 
 Sie besteht aus maximal zehn Mitgliedern. Ihr gehören unter dem Vorsitz
 des Vorstehers des Bau- und Umweltdepartementes der Landeshauptmann,
@@ -165,8 +164,7 @@ Jagdverwaltung
 
 Soweit weder Bundesrecht noch kantonales Recht ein anderes Organ für
 zuständig erklären, vollzieht die Jagdverwaltung die Vorschriften über die
-Jagd und den Schutz wildlebender Säugetiere und Vögel. Sie untersteht
-dem Vorsteher des Bau- und Umweltdepartementes. *
+Jagd und den Schutz wildlebender Säugetiere und Vögel. *
 1
 
 2
@@ -177,6 +175,8 @@ a)
 b) *
 c)
 d)
+e)
+f)
 
 den Vollzug der Jagdvorschriften sowie der Beschlüsse und Verfügungen der ihr übergeordneten Organe;
 die Überprüfung der Jagdberechtigung der Patentbewerber und die
@@ -185,12 +185,14 @@ die Erstellung der Statistiken und der Jahresberichte;
 die Erteilung der Bewilligung an Jagdpolizeiorgane und Jäger, welche
 verbotene Hilfsmittel einsetzen dürfen, sowie die Führung der Liste
 dieser Berechtigten (Art. 3 Abs. 2 JSV);
+die Führung des Registers der im Kanton wohnhaften Personen, die
+geschützte Tiere präparieren (Art. 5 Abs. 2 JSV);
+die Anordnung von Massnahmen gegen Tiere gemäss Art. 8 Abs. 1
+JSV, die in Freiheit gelangt sind (Art. 8 Abs. 2 JSV);
 
 3
 
 922.010
-e)
-f)
 g)
 h) *
 i) *
@@ -198,10 +200,6 @@ j) *
 
 Kanton Appenzell Innerrhoden
 
-die Führung des Registers der im Kanton wohnhaften Personen, die
-geschützte Tiere präparieren (Art. 5 Abs. 2 JSV);
-die Anordnung von Massnahmen gegen Tiere gemäss Art. 8 Abs. 1
-JSV, die in Freiheit gelangt sind (Art. 8 Abs. 2 JSV);
 die Erteilung der Bewilligung zur Markierung jagdbarer Säugetiere
 und Vögel (Art. 13 JSV);
 die vorübergehende und dauernde Einstellung der offenen, lauten
@@ -210,11 +208,14 @@ die Anordnung des Abschusses von schadenstiftenden Tieren ausserhalb der ordentl
 die Erteilung von Bewilligungen für das Halten geschützter Tiere (Art.
 10 Abs. 1 JSG).
 
+Dem Jagdverwalter ist die private Teilnahme an einer Jagd im Kanton untersagt. *
+3
+
 Art. 7
 
 Wildhüter
 
-Der Wildhüter übt insbesondere hegerische und jagdpolizeiliche Funktionen aus. Er untersteht dem Vorsteher des Bau- und Umweltdepartementes. *
+Der Wildhüter übt insbesondere hegerische und jagdpolizeiliche Funktionen aus. *
 1
 
 Der Wildhüter wird auf Kosten des Kantons ausgerüstet, bewaffnet und besoldet.
@@ -223,6 +224,9 @@ Der Wildhüter wird auf Kosten des Kantons ausgerüstet, bewaffnet und besoldet.
 3
 
 …*
+
+Dem Wildhüter ist die private Teilnahme an einer Jagd im Kanton untersagt. *
+4
 
 II. Jagdberechtigung
 Art. 8 *
@@ -294,7 +298,7 @@ I.Rh. jagdberechtigt sind.
 1
 
 Die Jagdpatente sind für ein Jagdjahr gültig; das Jagdjahr beginnt am
-1. September.
+1. August. *
 2
 
 Art. 10
@@ -320,7 +324,7 @@ e)
 f)
 g)
 h) *
-i)
+i) *
 j)
 2
 
@@ -333,8 +337,7 @@ die fällige Jagdbussen, Verfahrenskosten und Patenttaxen nicht bezahlt haben;
 die für eine weidgerechte Jagdausübung und Waffenhandhabung
 keine Gewähr bieten;
 die keinen für das Jagdjahr gültigen Treffsicherheitsnachweis haben;
-die der Hegetätigkeit trotz zweimaliger Aufforderung des Wildhüters
-oder einer von diesem bevollmächtigten Person nicht Folge leisteten;
+die der Hegetätigkeit trotz zweimaliger Aufforderung des Jagdverwalters oder einer von diesem bevollmächtigten Person nicht Folge leisteten;
 auf die Dauer von mindestens zwei Jahren: die wegen Tierquälerei
 verurteilt worden sind.
 
@@ -371,6 +374,10 @@ Niederwildjagd auf alles jagdbare Niederwild.
 Die Ausübung der Passjagd bedarf einer Bewilligung. Sie wird nur Inhabern des Hoch- oder Niederwildjagdpatentes erteilt.
 2
 
+An Sonderjagden auf Rotwild und Steinwild darf nur teilnehmen, wer im
+Besitz des Hochwildjagdpatents ist. *
+2a
+
 Im Interesse einer artgerechten Bejagung, zur Anpassung der Bestände an
 die Belastbarkeit des Lebensraumes, zur Begrenzung der Wildschäden und
 aus seuchenpolizeilichen Gründen kann die Standeskommission weitere
@@ -388,12 +395,12 @@ Patenterwerb
 a. Anmeldung
 
 Die Anmeldung zur Jagd wird alljährlich im amtlichen Publikationsorgan
-ausgeschrieben. Es ist eine Einschreibegebühr zu entrichten.
+ausgeschrieben. *
 1
 
 2
 
-Für zu spät eingereichte Gesuche wird eine zusätzliche Gebühr erhoben. *
+Für zu spät eingereichte Gesuche wird eine Gebühr erhoben. *
 
 Das Verzeichnis der patentierten Jäger wird im amtlichen Publikationsorgan veröffentlicht.
 3
@@ -415,7 +422,7 @@ Rückerstattung von Taxen und Gebühren
 
 Kann die Jagd wegen Erkrankung, Unfall oder Tod nicht ausgeübt werden,
 besteht Anspruch auf teilweise Rückerstattung der Taxen und Gebühren
-nach Ermessen des Vorstehers des Bau- und Umweltdepartementes.
+nach Ermessen des Jagdverwalters. *
 1
 
 2
@@ -431,11 +438,11 @@ Wild zu hegen.
 1
 
 Der Jagdpatentinhaber hat insbesondere bei hegerischen Massnahmen
-und bei der Bekämpfung von Tierseuchen, zu welchen er vom Wildhüter
-oder von einer von diesem bevollmächtigten Person aufgeboten wird, Hegestunden zu leisten.
+und bei der Bekämpfung von Tierseuchen, zu welchen er vom Jagdverwalter
+oder von einer von diesem bevollmächtigten Person aufgeboten wird, Hegestunden zu leisten. *
 2
 
-Er ist verpflichtet, über das von ihm und seinen Gästen erlegte Wild auf Ersuchen der Jagdverwaltung innert der von dieser festgesetzten Frist die Abschussliste einzureichen.
+Er ist verpflichtet, über das von ihm und seinen Gästen erlegte Wild die Abschussliste einzureichen. *
 3
 
 Nicht rechtzeitig eingereichte Abschusslisten werden unter Kostenfolge
@@ -480,12 +487,12 @@ Jagdzeiten
 
 Für die Ausübung der Jagd werden folgende Rahmenzeiten festgelegt:
 
-a)
+a) *
 b)
 
 c)
 
-Hochwildjagd: 1. September – 31. Dezember;
+Hochwildjagd: 16. August – 31. Dezember;
 Niederwildjagd
 1.
 laute Niederwildjagd: 23. September – 31. Dezember
@@ -499,16 +506,15 @@ Sonderjagden.
 2
 
 Art. 19
+1
 
 Schontage, Schonzeiten
 
-1
-
 Das Jagen ist an Sonn- und Feiertagen verboten.
 
+Das Jagen in der Nacht ist untersagt. Ausgenommen sind die Passjagd
+und die Schwarzwildjagd. *
 2
-
-Das Jagen ist mit Ausnahme der Passjagd zur Nachtzeit untersagt.
 
 Während der offenen, lauten Niederwildjagd sind auch der Mittwoch und
 der Freitag Schontage.
@@ -540,7 +546,7 @@ auf der Niederwildjagd: Einlaufflinten, Doppelflinten und Bockdoppelflinten der 
 auf der Pass-, Hege- und Sonderjagd: erlaubte Waffen der Hoch- und
 Niederwildjagd sowie kombinierte Waffen, deren Kaliber mit denjenigen der Hoch- und Niederwildjagd identisch sind.
 
-Nicht gestattet sind Flinten mit mehr als zwei Läufen sowie halb- oder vollautomatische Flinten und Kugelgewehre.
+Nicht gestattet sind Flinten mit mehr als zwei Läufen sowie halb- oder voll automatische Flinten und Kugelgewehre.
 2
 
 Für die Betriebssicherheit der Waffen ist der Jagdausübende selber verantwortlich.
@@ -559,9 +565,9 @@ Die Verwendung von Jagdkugelpatronen mit geringerer Auftreffenergie als
 ist verboten. Ausgenommen sind Fangschusswaffen und deren Munition. *
 1
 
-Die Verwendung von Flintenlaufgeschossen und Schrotgrössen über
-4,25 mm ist nicht gestattet. *
 2
+
+…*
 
 Für die Erlegung des Niederwildes muss die nach weidmännischen Regeln
 richtige Schrotgrösse der Jagdpatrone gewählt werden. Das Mittragen und
@@ -569,20 +575,20 @@ der Gebrauch von Übungspatronen und nicht zugelassener Munition auf der
 Jagd sind untersagt.
 3
 
-9
-
-922.010
 Art. 22 *
 
-Kanton Appenzell Innerrhoden
 Ausnahmen
 
 Für seuchenpolizeiliche und hegerische Massnahmen kann die Standeskommission die Verwendung anderer Waffen, Munitionsarten und Geräte
 bewilligen.
 1
 
+9
+
+922.010
 Art. 23
 
+Kanton Appenzell Innerrhoden
 Einschiessen; Übungsschiessen
 
 Das Einschiessen von und das Üben mit Jagdwaffen, inklusive Spezialwaffen für den Nachweis der Treffsicherheit, sind nur in den dafür bestimmten
@@ -597,10 +603,9 @@ Art. 24
 Jagdhunde
 a. Schweisshunde *
 
-Für eine Nachsuche auf Schweiss dürfen geprüfte Schweisshunde und auf
-Schweiss geschulte Jagdhunde, die mindestens eine 500 Meter-Prüfung gemäss den Vorgaben der Technischen Kommission für das Jagdhundewesen
-bestanden haben, eingesetzt werden. Der Wildhüter oder die Jagdaufseher
-können einzelfallweise den Einsatz von nicht geprüften Hunden bewilligen. *
+Für eine Nachsuche auf Schweiss dürfen geprüfte Schweisshunde, die
+mindestens eine 500 Meter-Prüfung gemäss den Vorgaben der Technischen
+Kommission für das Jagdhundewesen bestanden haben, eingesetzt werden. *
 1
 
 Geprüfte Schweisshunde dürfen von deren Führer auf der Jagd mit jährlicher Bewilligung des Jagdverwalters an der Leine mitgeführt werden. *
@@ -614,13 +619,15 @@ Auf der Hochwildjagd dürfen vorbehältlich Art. 24 dieser Verordnung keine
 Hunde mitgeführt werden. *
 1
 
-Auf der offenen, lauten Niederwildjagd sind nur spur- oder sichtlaute Jagdgebrauchshunde zulässig. Vorsteherhunde, Apportierhunde und Baujagdhunde müssen über eine von der Jagdverwaltung anerkannte Ausbildung
-verfügen. *
+Auf der offenen, lauten Niederwildjagd sind nur spur- oder sichtlaute Jagdgebrauchshunde zulässig. *
 2
 
-Das Laufenlassen von Jagdgebrauchshunden durch Nichtjagdberechtigte
-ist mit Ausnahme der Jagdanwärter verboten.
+Vorsteherhunde, Apportierhunde und Baujagdhunde gemäss der Gruppeneinteilung der Fédération Cynologique Internationale müssen über eine von
+der Jagdverwaltung anerkannte Ausbildung verfügen. *
 3
+
+Auf der Jagd ist das Laufenlassen von Jagdgebrauchshunden durch Nichtjagdberechtigte mit Ausnahme der Jagdanwärter verboten. *
+4
 
 Art. 26
 
@@ -630,32 +637,31 @@ Die Jagdgebrauchshunde sind mit Rasse, Geschlecht, Farbe und Rufname
 im Jagdpatent einzutragen.
 1
 
-10
-
-Kanton Appenzell Innerrhoden
-
-922.010
-
 Das Verwenden von Hunden, die in keinem Jagdpatent eingetragen sind,
 ist auf der Jagd untersagt.
 2
 
+10
+
+Kanton Appenzell Innerrhoden
 Art. 27 *
+
+922.010
 
 Einschränkung der Jagdausübung
 
 Neben den Beschränkungen gemäss Art. 2 JSV sind nachfolgende Hilfsmittel und Methoden bei der Jagdausübung untersagt:
 1
 
-a)
-b)
+a) *
+b) *
 c)
 d)
 e)
 f)
 
-Durchführung von Treibjagden und nicht von der Jagdverwaltung organisierten Drückjagden auf Rotwild;
-Durchführung von Treib- und Drückjagden durch Nichtjagdberechtigte oder durch Personen, die nicht den Jagdlehrgang absolvieren;
+…
+…
 Ausübung der Jagd auf Skis mit Ausnahme des Hin- und Rückweges
 auf den Ansitz während der Hege- und Sonderjagd;
 Treibschüsse, Knallkörper, absichtliches Anrollen von Steinen, Holz
@@ -664,7 +670,8 @@ Schussabgabe ohne Einsicht in das Zielgelände und ohne sicheren
 Kugelfang;
 Schussabgabe aus fahrenden und stehenden Transportmitteln.
 
-Drückjagden auf Rotwild sind erst nach der ordentlichen Rotwildjagd zulässig. Sie werden von der Jagdverwaltung angeordnet und organisiert.
+Die Beteiligung an Treib- und Drückjagden ist nur Jagdberechtigten oder
+Personen, welche den Jagdlehrgang absolvieren, erlaubt. *
 2
 
 Art. 28
@@ -673,8 +680,7 @@ Weidgerechte Jagdausübung
 
 Bei der Ausübung der Jagd hat sich der Jäger weidgerecht zu verhalten.
 Insbesondere hat er sich vor der Schussabgabe zu vergewissern, dass das
-Wild jagdbar und kein führendes Muttertier ist, die Schussdistanz genügt sowie die Stellung des Tieres eine weidgerechte Erlegung ohne Gefährdung
-von Menschen und Dritteigentum zulässt.
+Wild jagdbar ist, die Schussdistanz genügt sowie die Stellung des Tieres eine weidgerechte Erlegung ohne Gefährdung von Menschen und Dritteigentum zulässt. *
 1
 
 Die zulässige Schussdistanz beträgt für Kugelschüsse maximal 200 Meter
@@ -682,8 +688,7 @@ und für Schrotschüsse maximal 35 Meter. *
 2
 
 Liegt das Wild nicht im Feuer, ist der Ort des Anschusses zu markieren
-und eine gründliche Nachsuche durchzuführen. Der Schütze ist für die
-Nachsuche persönlich verantwortlich.
+und eine gründliche Nachsuche durchzuführen. Der Schütze ist dafür verantwortlich, dass eine Nachsuche durchgeführt wird. *
 3
 
 Art. 29
@@ -693,28 +698,25 @@ Unweidmännische Jagdausübung
 
 Als unweidmännisch sind insbesondere verboten:
 
-a)
-
-Schüsse aus spitzem Winkel von hinten;
-11
-
-922.010
+a) *
 b) *
-c)
+c) *
 d) *
 e)
 
-Kanton Appenzell Innerrhoden
-
-Kugelschüsse auf flüchtiges Wild, es sei denn es handelt sich um
-angeschossenes Wild, und ein zweiter, sicherer Schuss ist möglich;
-Schüsse bei ungenügendem Büchsenlicht;
+…
+Kugelschüsse auf flüchtiges Wild, es sei denn es handle sich um
+angeschossenes Wild, und ein sicherer Schuss ist möglich;
+Schüsse ausserhalb der festgelegten Schusszeiten;
 Unterlassung der raschen Tötung eines angeschossenen, nicht mehr
 fortbewegungsfähigen Wildes durch Fangschuss;
 Verfolgen von Wild mit Motorfahrzeugen.
+11
 
+922.010
 Art. 30 *
 
+Kanton Appenzell Innerrhoden
 Transportmittel
 
 Sonderberechtigungen zur Benützung von Strassen und Fahrwegen gelten
@@ -722,17 +724,20 @@ für die Jagdausübung nicht.
 1
 
 Art. 31
+1
 
 Eigentum am erlegten Wild
 
-Bei Ausübung der Jagd rechtmässig erlegtes Wild verfällt dem Erleger,
-andernfalls gehört es dem Kanton.
-1
+Bei Ausübung der Jagd rechtmässig erlegtes Wild verfällt dem Erleger. *
+
+Nicht rechtmässig erlegtes Wild ist vom Erleger unter Entrichtung einer
+Gebühr und unter Anrechnung an das Abschusskontingent zu übernehmen.
+Die Trophäe verbleibt beim Kanton. *
+1a
 
 Schiessen verschiedene Jäger auf dasselbe Tier, gehört es dem Erleger,
 vorausgesetzt es habe nicht ein früherer Schütze einen weidmännisch
-einwandfreien Schuss angebracht. Im Streitfall entscheidet der Vorsteher
-des Bau- und Umweltdepartementes endgültig. *
+einwandfreien Schuss angebracht. Im Streitfall entscheidet der Jagdverwalter endgültig. *
 2
 
 Art. 32 *
@@ -747,15 +752,13 @@ Kontrolle.
 Art. 33 *
 1
 
+Selbsthilfe
+
 Jagdberechtigten ist es ohne besondere Bewilligung gestattet:
 
 a)
 b)
 c)
-
-12
-
-Selbsthilfe
 
 jagdbares Haarraubwild, das in Gebäulichkeiten eindringt und dort
 Schaden anrichtet oder anzurichten droht, unschädlich zu machen;
@@ -765,10 +768,7 @@ Fang von jagdbarem Haarraubwild zu stellen;
 Krähen und Elstern ausserhalb der Brutzeit mit Kleinkaliber- und
 Schrotwaffen zu erlegen.
 
-Kanton Appenzell Innerrhoden
 Art. 34
-
-922.010
 
 Kranke und verletzte Tiere
 
@@ -780,13 +780,19 @@ oder der Jagdverwaltung abzuliefern und bleibt Eigentum des Kantons.
 Ausserhalb der Jagdzeit sind nur der Wildhüter, allenfalls von diesem Beauftragte berechtigt, kranke und verletzte Tiere zu erlegen.
 2
 
+12
+
+Kanton Appenzell Innerrhoden
+
+922.010
+
 V. Schutz der Wildarten und ihrer Lebensräume
 Art. 35
 
 Geschützte Tiere und gefährdete Tiere
 
 In Ergänzung zu den bundesrechtlichen Bestimmungen sind geschützt:
-Birkhahn, Ringeltaube, Schneehase und Schneehuhn. *
+Birkhahn, Schneehase und Schneehuhn. *
 1
 
 Die Standeskommission kann gefährdete Wild- und Vogelarten auch durch
@@ -798,8 +804,8 @@ Art. 36
 
 Bestandesregulierung
 
-Der Wildbestand ist mittels Abschusszahlen so zu regulieren, dass er für
-den Lebensraum sowie für die Land- und Forstwirtschaft tragbar ist.
+Zur Regulierung des Wildbestands werden Abschusspläne erlassen, welche die Abschusszahlen enthalten. Diese sind so zu wählen, dass der Wildbestand für den Lebensraum sowie für die Land- und Forstwirtschaft tragbar
+ist. *
 1
 
 Die Abschusspläne sind insbesondere aufgrund der Wildzählungen, Jagdstrecken, Fallwildzahlen, nachgewiesenen Wildschäden sowie des Gesundheitszustandes des Wildes zu erstellen.
@@ -807,6 +813,10 @@ Die Abschusspläne sind insbesondere aufgrund der Wildzählungen, Jagdstrecken, 
 
 Bei der Abschussplanung ist auch auf die Erhaltung eines natürlichen Alters- und Geschlechtsaufbaus zu achten.
 3
+
+Der Wildhüter kann Abschüsse zur Erfüllung der Abschusspläne tätigen. Er
+kann hierfür Jagdhelfer zuziehen oder sie mit Abschüssen beauftragen. *
+4
 
 Art. 37
 
@@ -846,7 +856,7 @@ Schutzmassnahmen anordnen oder Ruhezonen erlassen. *
 
 5
 
-Die systematische Suche nach Abwurfstangen ist verboten.2) *
+…*
 
 Art. 38
 
@@ -873,24 +883,28 @@ Bundes.
 
 Art. 40 *
 
-Errichten von Wildfütterungsstellen
+Fütterung von Wild *
 
-Für die Errichtung von Wildfütterungsstellen sowie von Salzstellen ist das
-Einverständnis des Grundeigentümers, des Oberforstamtes und der Jagdverwaltung erforderlich.
+Die Errichtung von Wildfütterungsstellen und das Füttern von wildlebenden
+Säugetieren ist verboten. Der Jagdverwalter kann im Einverständnis mit dem
+Grundeigentümer Ausnahmen bewilligen. *
 1
 
 1)
-2)
 
 14
 
 Revision vom 19. November 2020 vom Bundesrat genehmigt am 15. Februar 2021
-Revision vom 19. November 2020 vom Bundesrat genehmigt am 15. Februar 2021
 
 Kanton Appenzell Innerrhoden
-Art. 41
 
 922.010
+
+Die Errichtung von Salzstellen in Jungwaldflächen und im Abstandsbereich
+von 100m dazu ist verboten. Im übrigen Gebiet ist für die Errichtung das Einverständnis des Grundeigentümers erforderlich. *
+2
+
+Art. 41
 
 Jagende Hunde und streunende Katzen
 
@@ -933,22 +947,22 @@ Zweck
 Durch die Jagdprüfung wird die Befähigung zu weidgerechter Jagdausübung festgestellt. Der Prüfung hat ein dreijähriger Jagdlehrgang vorauszugehen.
 1
 
-Die Standeskommission erlässt ein Reglement über die Vorbereitung und
-Durchführung der Jagdprüfung.
-2
-
 15
 
 922.010
 
 Kanton Appenzell Innerrhoden
 
+Die Standeskommission erlässt ein Reglement über die Vorbereitung und
+Durchführung der Jagdprüfung.
+2
+
 VIII. Jagdpolizei
 Art. 45
 
 Jagdpolizei
 
-Die Jagdpolizei wird von Amtes wegen durch den Wildhüter, die Polizeiorgane, das kantonale Forstpersonal und die freiwilligen Jagdaufseher ausgeübt.
+Die Jagdpolizei wird von Amtes wegen durch den Wildhüter, den Jagdverwalter und die Kantonspolizei ausgeübt. *
 1
 
 Art. 46 *
@@ -981,16 +995,18 @@ Art. 48 *
 
 Irrtumsabschuss
 
-Wer innerhalb der festgelegten Abschusszahlen Wild irrtümlich erlegt, hat
-das Tier unverzüglich dem Wildhüter oder einem von diesem bestimmten
-Stellvertreter vorzuweisen und den Sachverhalt wahrheitsgetreu zu schildern.
+Der Jäger muss das Wildtier richtig ansprechen. Es dürfen nur im Kanton
+jagdbare Tiere erlegt werden. Mit dem Abschuss dürfen die festgelegten Abschusszahlen nicht überschritten werden. *
 1
 
-Die Jagdverwaltung bezeichnet die Fälle, in denen das Wild dem Erleger
-unter Entrichtung einer Gebühr und unter Anrechnung an das Abschusskontingent verbleibt. Im übrigen gilt Art. 31 Abs. 1 dieser Verordnung. *
+Fälschlicherweise erlegte Tiere sind unverzüglich der Wildhut vorzuweisen. *
+1a
+
 2
 
 16
+
+…*
 
 Kanton Appenzell Innerrhoden
 Art. 49
@@ -1000,7 +1016,8 @@ Art. 49
 Säugende Tiere
 
 Besteht ein Irrtum im Abschuss eines säugenden (führenden) Tieres, und
-anerkennt der Erleger den Kontrollbefund über den Milchgehalt des Gesäuges nicht, so ist eine Gesäugehälfte wissenschaftlich begutachten zu lassen.
+anerkennt der Erleger den Kontrollbefund über den Milchgehalt des Gesäuges nicht, so ist das Gesäuge durch die Jagdverwaltung wissenschaftlich
+begutachten zu lassen. *
 1
 
 Bestätigt der Befund den Milchgehalt, trägt der Erleger die Kosten der Begutachtung, andernfalls werden sie zulasten des Jagdregals vom Kanton
@@ -1015,9 +1032,9 @@ Tot aufgefundene Wildtiere und geschützte Vögel gemäss der Bundesgesetzgebung
 Kanton. Der Fund ist dem Wildhüter oder der Kantonspolizei zu melden.
 1
 
-Trophäen ungeschützter Tiere und Abwurfstangen gehören dem Finder,
-sofern sie dem Wildhüter gemeldet werden. *
 2
+
+…*
 
 IX. Strafbestimmungen
 Art. 51
@@ -1037,9 +1054,9 @@ Versuch und Gehilfenschaft sind strafbar.
 
 Handelt der Täter fahrlässig, wird er mit Busse bis Fr. 2000.-- bestraft.
 
-Wer einen Irrtumsabschuss gemäss Art. 48 Abs. 1 dieser Verordnung in
-leichter Fahrlässigkeit begeht, ist nicht strafbar. *
 4
+
+…*
 
 Art. 52
 
@@ -1065,11 +1082,11 @@ Bedingungen gilt Art. 267 der Schweizerischen Strafprozessordnung vom
 3
 
 Art. 53 *
-1
 
 Verfahren
 
-Das Verfahren richtet sich nach der Strafprozessgesetzgebung.
+Das Verfahren richtet sich nach der Strafprozessgesetzgebung. Vorbehalten bleibt das Ordnungsbussenverfahren in den dafür vorgesehenen Fällen. *
+1
 
 Art. 54
 
@@ -1082,14 +1099,15 @@ Bundesamt und der kantonalen Jagdverwaltung mitzuteilen.
 X. Entzug der Jagdberechtigung
 Art. 55
 
-Entzug der Jagdberechtigung
+Administrative Massnahmen *
 
 Die Jagdberechtigung wird durch den Vorsteher des Bau- und Umweltdepartementes für ein bis fünf Jahre entzogen, wenn der Täter gestützt auf Art.
 18 JSG oder Art. 51 dieser Verordnung bestraft wurde. *
 1
 
-In leichten Fällen kann statt dessen innerhalb von fünf Jahren einmal eine
-Verwarnung ausgesprochen werden.
+In leichten Fällen kann stattdessen innerhalb von fünf Jahren einmal eine
+Verwarnung ausgesprochen werden. Im Falle von Ordnungsbussen werden
+keine administrativen Massnahmen ergriffen. *
 2
 
 Vorbehalten bleibt die Zuständigkeit des Richters zum Entzug der Jagdberechtigung gestützt auf Art. 20 Abs. 1 JSG.
@@ -1105,26 +1123,24 @@ Rapport an den Vorsteher des Bau- und Umweltdepartementes zu erstatten,
 welcher über den Fortbestand des vorläufigen Entzuges unverzüglich entscheidet.
 1
 
-XI. Rechtspflege
-Art. 57 *
 18
-
-…
 
 Kanton Appenzell Innerrhoden
 
 922.010
 
+XI. Rechtspflege
+Art. 57 *
+
+…
+
 XII. Schluss- und Übergangsbestimmungen
 Art. 58 *
+1
 
 Ausserkantonale Patentbewerber
 
-Ausserkantonale Jagdberechtigte des Jahres 1988 bleiben jagdberechtigt,
-sofern sie die übrigen Voraussetzungen gemäss Art. 8 dieser Verordnung
-erfüllen und keine Verweigerungsgründe gemäss Art. 10 dieser Verordnung
-vorliegen.
-1
+…*
 
 Art. 59 *
 
@@ -1135,12 +1151,12 @@ Art. 60 *
 Inkrafttreten
 
 Diese Verordnung tritt nach Annahme durch den Grossen Rat unter dem
-Vorbehalt der Genehmigung des Bundesrates1) in Kraft. *
+Vorbehalt der Genehmigung des Bundesrates2) in Kraft. *
 1
 
 Art. 61 *
 
-1)
+2)
 
 …
 
@@ -2271,7 +2287,533 @@ eingefügt
 
 2020-36
 
+19.06.2023
+
+01.08.2023
+
+Art. 1 Abs. 1, a)
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 2 Abs. 2, d)
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 2 Abs. 3
+
+eingefügt
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 6 Abs. 1
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 6 Abs. 3
+
+eingefügt
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 7 Abs. 1
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 7 Abs. 4
+
+eingefügt
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 9 Abs. 2
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 10 Abs. 1, i)
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 11 Abs. 2a
+
+eingefügt
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 12 Abs. 1
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 12 Abs. 2
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 14 Abs. 1
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 15 Abs. 2
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 15 Abs. 3
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 18 Abs. 1, a)
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 19 Abs. 2
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 21 Abs. 2
+
+aufgehoben
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 24 Abs. 1
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 25 Abs. 2
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 25 Abs. 3
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 25 Abs. 4
+
+eingefügt
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 27 Abs. 1, a)
+
+aufgehoben
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 27 Abs. 1, b)
+
+aufgehoben
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 27 Abs. 2
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 28 Abs. 1
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 28 Abs. 3
+
+geändert
+
+2023-8
+
 23
+
+922.010
+
+Kanton Appenzell Innerrhoden
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+19.06.2023
+
+01.08.2023
+
+Art. 29 Abs. 1, a)
+
+aufgehoben
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 29 Abs. 1, b)
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 29 Abs. 1, c)
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 31 Abs. 1
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 31 Abs. 1a
+
+eingefügt
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 31 Abs. 2
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 35 Abs. 1
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 36 Abs. 1
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 36 Abs. 4
+
+eingefügt
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 37 Abs. 5
+
+aufgehoben
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 40
+
+Titel geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 40 Abs. 1
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 40 Abs. 2
+
+eingefügt
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 45 Abs. 1
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 48 Abs. 1
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 48 Abs. 1a
+
+eingefügt
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 48 Abs. 2
+
+aufgehoben
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 49 Abs. 1
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 50 Abs. 2
+
+aufgehoben
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 51 Abs. 4
+
+aufgehoben
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 53 Abs. 1
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 55
+
+Titel geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 55 Abs. 2
+
+geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Art. 58 Abs. 1
+
+aufgehoben
+
+2023-8
+
+24
 
 922.010
 
@@ -2327,6 +2869,16 @@ Art. 1 Abs. 1, a)
 geändert
 
 -
+
+Art. 1 Abs. 1, a)
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
 
 Art. 1 Abs. 1, b)
 
@@ -2408,6 +2960,26 @@ geändert
 
 -
 
+Art. 2 Abs. 2, d)
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
+
+Art. 2 Abs. 3
+
+19.06.2023
+
+01.08.2023
+
+eingefügt
+
+2023-8
+
 Art. 3 Abs. 2
 
 13.09.1999
@@ -2447,6 +3019,16 @@ Art. 6 Abs. 1
 geändert
 
 -
+
+Art. 6 Abs. 1
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
 
 Art. 6 Abs. 2, b)
 
@@ -2488,6 +3070,16 @@ eingefügt
 
 -
 
+Art. 6 Abs. 3
+
+19.06.2023
+
+01.08.2023
+
+eingefügt
+
+2023-8
+
 Art. 7 Abs. 1
 
 13.09.1999
@@ -2497,6 +3089,16 @@ Art. 7 Abs. 1
 geändert
 
 -
+
+Art. 7 Abs. 1
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
 
 Art. 7 Abs. 3
 
@@ -2508,6 +3110,16 @@ aufgehoben
 
 -
 
+Art. 7 Abs. 4
+
+19.06.2023
+
+01.08.2023
+
+eingefügt
+
+2023-8
+
 Art. 8
 
 25.03.2002
@@ -2527,6 +3139,22 @@ Art. 8
 geändert
 
 -
+
+25
+
+922.010
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
 
 Art. 8
 
@@ -2568,6 +3196,16 @@ aufgehoben
 
 -
 
+Art. 9 Abs. 2
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
+
 Art. 10 Abs. 1
 
 25.03.2002
@@ -2588,6 +3226,16 @@ geändert
 
 -
 
+Art. 10 Abs. 1, i)
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
+
 Art. 10 Abs. 2
 
 25.03.2002
@@ -2597,21 +3245,6 @@ Art. 10 Abs. 2
 eingefügt
 
 -
-
-24
-
-922.010
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 10 Abs. 2, c)
 
@@ -2623,6 +3256,26 @@ geändert
 
 -
 
+Art. 11 Abs. 2a
+
+19.06.2023
+
+01.08.2023
+
+eingefügt
+
+2023-8
+
+Art. 12 Abs. 1
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
+
 Art. 12 Abs. 2
 
 25.03.2002
@@ -2642,6 +3295,16 @@ Art. 12 Abs. 2
 geändert
 
 -
+
+Art. 12 Abs. 2
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
 
 Art. 13
 
@@ -2673,6 +3336,16 @@ geändert
 
 -
 
+Art. 14 Abs. 1
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
+
 Art. 15
 
 25.03.2002
@@ -2682,6 +3355,26 @@ Art. 15
 geändert
 
 -
+
+Art. 15 Abs. 2
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
+
+Art. 15 Abs. 3
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
 
 Art. 16
 
@@ -2723,6 +3416,26 @@ geändert
 
 -
 
+Art. 18 Abs. 1, a)
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
+
+Art. 19 Abs. 2
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
+
 Art. 20
 
 25.03.2002
@@ -2763,6 +3476,16 @@ geändert
 
 -
 
+Art. 21 Abs. 2
+
+19.06.2023
+
+01.08.2023
+
+aufgehoben
+
+2023-8
+
 Art. 22
 
 25.10.2004
@@ -2772,6 +3495,21 @@ Art. 22
 geändert
 
 -
+
+26
+
+922.010
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
 
 Art. 23 Abs. 1
 
@@ -2823,6 +3561,16 @@ geändert
 
 -
 
+Art. 24 Abs. 1
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
+
 Art. 24 Abs. 2
 
 13.09.1999
@@ -2863,6 +3611,36 @@ geändert
 
 -
 
+Art. 25 Abs. 2
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
+
+Art. 25 Abs. 3
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
+
+Art. 25 Abs. 4
+
+19.06.2023
+
+01.08.2023
+
+eingefügt
+
+2023-8
+
 Art. 27
 
 25.03.2002
@@ -2882,6 +3660,46 @@ Art. 27
 geändert
 
 -
+
+Art. 27 Abs. 1, a)
+
+19.06.2023
+
+01.08.2023
+
+aufgehoben
+
+2023-8
+
+Art. 27 Abs. 1, b)
+
+19.06.2023
+
+01.08.2023
+
+aufgehoben
+
+2023-8
+
+Art. 27 Abs. 2
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
+
+Art. 28 Abs. 1
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
 
 Art. 28 Abs. 2
 
@@ -2893,6 +3711,26 @@ eingefügt
 
 -
 
+Art. 28 Abs. 3
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
+
+Art. 29 Abs. 1, a)
+
+19.06.2023
+
+01.08.2023
+
+aufgehoben
+
+2023-8
+
 Art. 29 Abs. 1, b)
 
 22.06.2015
@@ -2902,6 +3740,26 @@ Art. 29 Abs. 1, b)
 geändert
 
 -
+
+Art. 29 Abs. 1, b)
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
+
+Art. 29 Abs. 1, c)
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
 
 Art. 29 Abs. 1, d)
 
@@ -2923,6 +3781,26 @@ geändert
 
 -
 
+Art. 31 Abs. 1
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
+
+Art. 31 Abs. 1a
+
+19.06.2023
+
+01.08.2023
+
+eingefügt
+
+2023-8
+
 Art. 31 Abs. 2
 
 13.09.1999
@@ -2933,6 +3811,16 @@ geändert
 
 -
 
+Art. 31 Abs. 2
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
+
 Art. 32
 
 25.03.2002
@@ -2953,7 +3841,17 @@ geändert
 
 -
 
-25
+Art. 33
+
+25.03.2002
+
+25.03.2002
+
+geändert
+
+-
+
+27
 
 922.010
 
@@ -2968,16 +3866,6 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
-
-Art. 33
-
-25.03.2002
-
-25.03.2002
-
-geändert
-
--
 
 Art. 33
 
@@ -2998,6 +3886,36 @@ Art. 35 Abs. 1
 geändert
 
 -
+
+Art. 35 Abs. 1
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
+
+Art. 36 Abs. 1
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
+
+Art. 36 Abs. 4
+
+19.06.2023
+
+01.08.2023
+
+eingefügt
+
+2023-8
 
 Art. 37 Abs. 2a
 
@@ -3059,6 +3977,16 @@ geändert
 
 2020-36
 
+Art. 37 Abs. 5
+
+19.06.2023
+
+01.08.2023
+
+aufgehoben
+
+2023-8
+
 Art. 38 Abs. 1
 
 25.03.2002
@@ -3099,6 +4027,36 @@ geändert
 
 -
 
+Art. 40
+
+19.06.2023
+
+01.08.2023
+
+Titel geändert
+
+2023-8
+
+Art. 40 Abs. 1
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
+
+Art. 40 Abs. 2
+
+19.06.2023
+
+01.08.2023
+
+eingefügt
+
+2023-8
+
 Art. 42 Abs. 4
 
 25.03.2002
@@ -3108,6 +4066,16 @@ Art. 42 Abs. 4
 eingefügt
 
 -
+
+Art. 45 Abs. 1
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
 
 Art. 46
 
@@ -3159,6 +4127,26 @@ geändert
 
 -
 
+Art. 48 Abs. 1
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
+
+Art. 48 Abs. 1a
+
+19.06.2023
+
+01.08.2023
+
+eingefügt
+
+2023-8
+
 Art. 48 Abs. 2
 
 25.10.2004
@@ -3168,6 +4156,26 @@ Art. 48 Abs. 2
 geändert
 
 -
+
+Art. 48 Abs. 2
+
+19.06.2023
+
+01.08.2023
+
+aufgehoben
+
+2023-8
+
+Art. 49 Abs. 1
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
 
 Art. 50 Abs. 2
 
@@ -3179,6 +4187,16 @@ geändert
 
 -
 
+Art. 50 Abs. 2
+
+19.06.2023
+
+01.08.2023
+
+aufgehoben
+
+2023-8
+
 Art. 51 Abs. 4
 
 25.10.2004
@@ -3188,6 +4206,31 @@ Art. 51 Abs. 4
 geändert
 
 -
+
+28
+
+922.010
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Art. 51 Abs. 4
+
+19.06.2023
+
+01.08.2023
+
+aufgehoben
+
+2023-8
 
 Art. 52 Abs. 1
 
@@ -3239,6 +4282,26 @@ geändert
 
 -
 
+Art. 53 Abs. 1
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
+
+Art. 55
+
+19.06.2023
+
+01.08.2023
+
+Titel geändert
+
+2023-8
+
 Art. 55 Abs. 1
 
 13.09.1999
@@ -3258,6 +4321,16 @@ Art. 55 Abs. 1
 geändert
 
 -
+
+Art. 55 Abs. 2
+
+19.06.2023
+
+01.08.2023
+
+geändert
+
+2023-8
 
 Art. 56
 
@@ -3309,20 +4382,15 @@ geändert
 
 -
 
-26
+Art. 58 Abs. 1
 
-922.010
+19.06.2023
 
-Kanton Appenzell Innerrhoden
-Element
+01.08.2023
 
-Beschluss
+aufgehoben
 
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
+2023-8
 
 Art. 59
 
@@ -3394,7 +4462,7 @@ eingefügt
 
 2020-36
 
-27
+29
 
 Anhang
 Gebiet Drohnenflugverbot
