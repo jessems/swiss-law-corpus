@@ -1,20 +1,19 @@
 ---
 jurisdiction: "TG"
 number: "413.141"
-title: "Verordnung des Regierungsrates über die Rechtsstellung der Lehrpersonen an den Berufsfach- und Mittelschulen"
+title: "Verordnung über die Rechtsstellung der Lehrpersonen an den Berufsfach- und Mittelschulen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211834/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231366/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18051"
 format: "pdf"
 ---
 
 413.141
 
-Verordnung des Regierungsrates über die Rechtsstellung
-der Lehrpersonen an den Berufsfach- und Mittelschulen *
-(RSV BM)
-vom 2. März 2004 (Stand 1. Januar 2022)
+Verordnung über die Rechtsstellung der Lehrpersonen an
+den Berufsfach- und Mittelschulen * (RSV BM)
+vom 2. März 2004 (Stand 1. August 2023)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -39,6 +38,8 @@ Ergänzendes Recht
 Abgangsentschädigung gemäss § 27
 1a. * Mehrfachanstellungen gemäss § 4a
 1b. * Sozialplan gemäss § 28
+2.
+Einvernehmliche Auflösung gemäss § 29
 1)
 2)
 
@@ -53,8 +54,6 @@ RB 177.112
 
 RSV BM
 
-2.
-Einvernehmliche Auflösung gemäss § 29
 3. * Untertitel Schutz der Persönlichkeit gemäss § 35, § 35a und § 36
 4.
 Untertitel Datenschutz gemäss § 37 und § 38
@@ -397,9 +396,9 @@ Schule liegender Weiterbildung. *
 § 31
 Bildungssemester
 1 Das Departement kann einer Lehrperson auf Gesuch hin unter folgenden Voraussetzungen ein einmalig besoldetes Bildungssemester gewähren: *
-1. * sie muss mindestens zehn Jahre mit einem durchschnittlichen Pensum von wenigstens 50 % als Hauptlehrperson an einer kantonalen Schule unterrichtet haben, davon die letzten fünf Jahre ohne Unterbruch und unmittelbar vor dem
-Bildungssemester; nach einer Tätigkeit in einer thurgauischen Schulleitung
-kann von den letzten beiden Voraussetzungen abgesehen werden
+1. * sie muss mindestens zehn Jahre mit einem durchschnittlichen Pensum von wenigstens 50 % im thurgauischen Schuldienst unterrichtet haben, davon die
+letzten fünf Jahre als Hauptlehrperson an einer kantonalen Schule ohne Unterbruch und unmittelbar vor dem Bildungssemester; nach einer Tätigkeit in einer thurgauischen Schulleitung kann von den letzten beiden Voraussetzungen
+abgesehen werden
 
 9
 
@@ -418,12 +417,11 @@ die Stellvertretung muss sichergestellt sein
 5. * das Bildungssemester muss die Lehrperson in ihren beruflichen Fähigkeiten
 fördern
 2 Das Bildungssemester darf längstens ein Schulsemester dauern und ist in der Regel
-bis zum vollendeten 55. Altersjahr anzutreten. Er ist in der Regel zusammenhängend
+bis zum vollendeten 55. Altersjahr anzutreten. Es ist in der Regel zusammenhängend
 zu beziehen. In begründeten Fällen kann eine Aufteilung bewilligt werden. *
 3 § 46 Abs. 3 und Abs. 4 gelten sinngemäss.
-4 Das Departement erlässt ergänzende Richtlinien zum Bildungssemester, namentlich über die Mindestanforderungen an das Bildungsprogramm, die Kostentragung
-unter den Schulen, die Pensengrenze und Besoldungsberechnung bei Teilübertritten
-an die Pädagogische Hochschule Thurgau und das Verfahren. *
+4 Das Departement erlässt ergänzende Richtlinien zum Bildungssemester, namentlich über die Anrechnung von weiteren Tätigkeiten im Bildungsbereich, die Mindestanforderungen an das Bildungsprogramm, die Kostentragung unter den Schulen,
+die Pensengrenze und Besoldungsberechnung bei Teilübertritten an die Pädagogische Hochschule Thurgau und das Verfahren. *
 § 32
 Finanzierung und Rückzahlung
 1 Die Besoldung richtet sich nach dem durchschnittlichen Beschäftigungsgrad als
@@ -467,9 +465,6 @@ eigene Kinder oder Stiefkinder
 8.4.
 Enkelkinder und weitere Nachkommen
 1 Tag
-8.5.
-Eltern
-2 Tage
 
 10
 
@@ -477,12 +472,15 @@ RSV BM
 
 413.141
 
+8.5.
 8.6.
 8.7.
 8.8.
 8.9.
 8.10.
 
+Eltern
+2 Tage
 Geschwister
 2 Tage
 Schwiegereltern
@@ -577,7 +575,7 @@ RSV BM
 Mitwirkung
 1 Unter Vorbehalt abweichender Regelungen in anderen Erlassen gibt der Kanton
 vor Erlass, materieller Änderung oder Aufhebung von personalrechtlichen Bestimmungen sowie in grundlegenden Personal-, Führungs- und Organisationsfragen, die
-sich auf grosse Teile der Lehrerschaft oder ihre Gesamtheit auswirken, den Rektorenkonferenzen sowie dem Verband Bildung Thurgau Gelegenheit zur Vernehmlassung. *
+sich auf grosse Teile der Lehrerschaft oder ihre Gesamtheit auswirken, den Konferenzen der Rektoren und Rektorinnen sowie dem Verband Bildung Thurgau Gelegenheit zur Vernehmlassung. *
 2 Die genannten Partner können in ihrem Bereich Anträge auf Erlass und Vollzug
 personalrechtlicher Bestimmungen stellen.
 3 In Fragen der Arbeitssicherheit und des Gesundheitsschutzes zieht der Kanton sie
@@ -763,7 +761,8 @@ die auch der Lehrperson mitgeteilt wird. *
 § 54
 Grundsatz
 1 Die Pflichten der Lehrpersonen richten sich nach den gesetzlichen Zielen und werden konkretisiert durch diese Verordnung, Lehrpläne, Berufsaufträge, Leitbilder in
-den Schulen, Pflichtenhefte, Leistungsvorgaben und Weisungen der zuständigen Organe. *
+den Schulen, Pflichtenhefte, Leistungsvorgaben und Weisungen der zuständigen
+Organe. *
 2 Das Departement erlässt Berufsaufträge sowie Pflichtenhefte für besondere Aufgaben.
 
 17
@@ -933,6 +932,7 @@ Element
 Erlass
 Erlasstitel
 Erlasstitel
+Erlasstitel
 §1
 § 1 Abs. 1
 § 1 Abs. 1
@@ -973,7 +973,6 @@ Erlasstitel
 §8
 § 8 Abs. 1
 § 8 Abs. 2
-§ 8a
 
 22
 
@@ -981,6 +980,7 @@ Beschluss
 02.03.2004
 16.08.2011
 03.10.2017
+09.05.2023
 10.11.2015
 28.06.2005
 16.08.2011
@@ -1021,12 +1021,12 @@ Beschluss
 16.05.2006
 16.08.2011
 16.08.2011
-16.01.2006
 
 Inkrafttreten
 01.06.2004
 01.08.2011
 01.01.2018
+01.08.2023
 01.01.2016
 01.08.2005
 01.08.2011
@@ -1067,12 +1067,12 @@ Inkrafttreten
 01.08.2006
 01.08.2011
 01.08.2011
-01.01.2006
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -1113,12 +1113,12 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 
 Amtsblatt
 ABl. 10/2004
 33/2011
 40/2017
+19/2023
 46/2015
 26/2005
 33/2011
@@ -1159,13 +1159,13 @@ ABl. 48/2021
 22/2006
 33/2011
 33/2011
-3/2006
 
 413.141
 
 RSV BM
 
 Element
+§ 8a
 § 9 Abs. 2
 § 10 Abs. 3
 § 10 Abs. 3
@@ -1207,13 +1207,13 @@ Titel 4.
 § 31 Abs. 1, 1.
 § 31 Abs. 1, 1.
 § 31 Abs. 1, 1.
+§ 31 Abs. 1, 1.
 § 31 Abs. 1, 3.
 § 31 Abs. 1, 5.
 § 31 Abs. 2
-§ 31 Abs. 4
-§ 32 Abs. 1
 
 Beschluss
+16.01.2006
 16.08.2011
 16.05.2006
 16.08.2011
@@ -1255,13 +1255,13 @@ Beschluss
 16.05.2006
 16.08.2011
 03.10.2017
-16.08.2011
-16.08.2011
+09.05.2023
 16.08.2011
 16.08.2011
 16.08.2011
 
 Inkrafttreten
+01.01.2006
 01.08.2011
 01.08.2006
 01.08.2011
@@ -1303,13 +1303,13 @@ Inkrafttreten
 01.08.2006
 01.08.2011
 01.01.2018
-01.08.2011
-01.08.2011
+01.08.2023
 01.08.2011
 01.08.2011
 01.08.2011
 
 Änderung
+eingefügt
 geändert
 geändert
 geändert
@@ -1343,7 +1343,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
 geändert
 geändert
 geändert
@@ -1358,6 +1357,7 @@ geändert
 geändert
 
 Amtsblatt
+3/2006
 33/2011
 22/2006
 33/2011
@@ -1399,8 +1399,7 @@ ABl. 48/2021
 22/2006
 33/2011
 40/2017
-33/2011
-33/2011
+19/2023
 33/2011
 33/2011
 33/2011
@@ -1409,6 +1408,10 @@ ABl. 48/2021
 
 413.141
 Element
+§ 31 Abs. 2
+§ 31 Abs. 4
+§ 31 Abs. 4
+§ 32 Abs. 1
 § 32 Abs. 1
 § 32 Abs. 1
 § 33 Abs. 1
@@ -1427,6 +1430,7 @@ Element
 § 34 Abs. 3
 § 34 Abs. 3, 1.
 § 35 Abs. 1
+§ 37 Abs. 1
 § 37 Abs. 1
 § 37 Abs. 1
 § 38 Abs. 1
@@ -1450,17 +1454,16 @@ Element
 § 47 Abs. 2
 § 49 Abs. 1
 § 49 Abs. 2
-§ 50 Abs. 2
-§ 50 Abs. 3, 1.
-§ 50 Abs. 3, 2.
-§ 51 Abs. 3
-§ 52 Abs. 1
 
 24
 
 RSV BM
 
 Beschluss
+09.05.2023
+16.08.2011
+09.05.2023
+16.08.2011
 10.11.2015
 03.10.2017
 16.08.2011
@@ -1481,6 +1484,7 @@ Beschluss
 16.08.2011
 16.05.2006
 10.11.2015
+09.05.2023
 16.08.2011
 16.08.2011
 16.08.2011
@@ -1502,13 +1506,12 @@ Beschluss
 16.01.2006
 16.08.2011
 16.08.2011
-16.08.2011
-10.11.2015
-16.08.2011
-16.08.2011
-16.08.2011
 
 Inkrafttreten
+01.08.2023
+01.08.2011
+01.08.2023
+01.08.2011
 01.01.2016
 01.01.2018
 01.08.2011
@@ -1529,6 +1532,7 @@ Inkrafttreten
 01.08.2011
 01.08.2006
 01.01.2016
+01.08.2023
 01.08.2011
 01.08.2011
 01.08.2011
@@ -1550,11 +1554,6 @@ Inkrafttreten
 01.01.2006
 01.08.2011
 01.08.2011
-01.08.2011
-01.01.2016
-01.08.2011
-01.08.2011
-01.08.2011
 
 Änderung
 geändert
@@ -1563,6 +1562,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 eingefügt
@@ -1570,14 +1573,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 aufgehoben
@@ -1586,6 +1581,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1605,6 +1604,10 @@ geändert
 geändert
 
 Amtsblatt
+19/2023
+33/2011
+19/2023
+33/2011
 46/2015
 40/2017
 33/2011
@@ -1625,6 +1628,7 @@ ABl. 48/2021
 33/2011
 22/2006
 46/2015
+19/2023
 33/2011
 33/2011
 33/2011
@@ -1646,17 +1650,17 @@ ABl. 48/2021
 3/2006
 33/2011
 33/2011
-33/2011
-46/2015
-33/2011
-33/2011
-33/2011
 
 413.141
 
 RSV BM
 
 Element
+§ 50 Abs. 2
+§ 50 Abs. 3, 1.
+§ 50 Abs. 3, 2.
+§ 51 Abs. 3
+§ 52 Abs. 1
 § 52 Abs. 1
 § 52 Abs. 2
 § 52 Abs. 3
@@ -1698,13 +1702,13 @@ Titel 8a.
 § 67
 § 67 Abs. 1
 § 67 Abs. 2, 1.
-§ 67 Abs. 2, 2.
-§ 67 Abs. 2, 3.
-§ 68
-§ 69
-§ 69 Abs. 1
 
 Beschluss
+16.08.2011
+10.11.2015
+16.08.2011
+16.08.2011
+16.08.2011
 03.10.2017
 16.11.2011
 16.08.2011
@@ -1746,13 +1750,13 @@ Beschluss
 14.01.2014
 16.08.2011
 16.08.2011
-16.08.2011
-16.08.2011
-14.01.2014
-14.01.2014
-16.08.2011
 
 Inkrafttreten
+01.08.2011
+01.01.2016
+01.08.2011
+01.08.2011
+01.08.2011
 01.01.2018
 01.08.2011
 01.08.2011
@@ -1794,16 +1798,16 @@ Inkrafttreten
 01.02.2014
 01.08.2011
 01.08.2011
-01.08.2011
-01.08.2011
-01.02.2014
-01.02.2014
-01.08.2011
 
 Änderung
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -1841,14 +1845,14 @@ geändert
 geändert
 aufgehoben
 geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
 geändert
 
 Amtsblatt
+33/2011
+46/2015
+33/2011
+33/2011
+33/2011
 40/2017
 33/2011
 33/2011
@@ -1890,16 +1894,16 @@ ABl. 48/2021
 3/2014
 33/2011
 33/2011
-33/2011
-33/2011
-3/2014
-3/2014
-33/2011
 
 25
 
 413.141
 Element
+§ 67 Abs. 2, 2.
+§ 67 Abs. 2, 3.
+§ 68
+§ 69
+§ 69 Abs. 1
 § 70
 Titel 9.
 § 72
@@ -1916,6 +1920,11 @@ Anhang 2
 RSV BM
 
 Beschluss
+16.08.2011
+16.08.2011
+14.01.2014
+14.01.2014
+16.08.2011
 14.01.2014
 14.01.2014
 16.08.2011
@@ -1928,6 +1937,11 @@ Beschluss
 03.10.2017
 
 Inkrafttreten
+01.08.2011
+01.08.2011
+01.02.2014
+01.02.2014
+01.08.2011
 01.02.2014
 01.02.2014
 01.08.2011
@@ -1940,6 +1954,11 @@ Inkrafttreten
 01.01.2018
 
 Änderung
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1952,6 +1971,11 @@ Inhalt geändert
 Inhalt geändert
 
 Amtsblatt
+33/2011
+33/2011
+3/2014
+3/2014
+33/2011
 3/2014
 3/2014
 33/2011
