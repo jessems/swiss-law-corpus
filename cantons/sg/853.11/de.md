@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "853.11"
 title: "Jagdverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224478/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/238215/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14123"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ Gesetzessammlung des Kantons St.Gallen
 853.11
 
 Jagdverordnung
-vom 19. Mai 2015 (Stand 1. Januar 2023)
+vom 19. Mai 2015 (Stand 1. August 2023)
 
 Die Regierung des Kantons St.Gallen
 erlässt
-gestützt auf die eidgenössische Jagdgesetzgebung 1 und das Jagdgesetz vom 17. November 19942
+gestützt auf die eidgenössische Jagdgesetzgebung1 und das Jagdgesetz vom 17. November 19942
 als Verordnung:3
 
 I. Allgemeines
@@ -113,14 +113,14 @@ Art. 7
 
 Formelles
 
-Die Bewerbung wird von allen Bewerberinnen und Bewerbern unterzeichnet.
+Die Bewerbung wird von allen Mitgliedern der Jagdgesellschaft unterzeichnet.*
 
 Art. 8
 
 Inhalt
 
 Die Bewerbung enthält:
-a) von allen Bewerberinnen und Bewerbern:
+a)* von allen Mitgliedern der Jagdgesellschaft:
 1. Personalien mit Wohnsitz und Geburtsdatum;
 2. Fähigkeitsausweis;
 3. Nachweis der Treffsicherheit, der wenigstens bis zum Pachtbeginn gültig
@@ -129,30 +129,27 @@ ist;
 5. aktueller Auszug aus dem Strafregister;
 6. aktuelles Passfoto.
 b) eine Vertreterin oder einen Vertreter für das Vergabeverfahren.
+c)* die Statuten.
 1
 
 2
 
 853.11
-Bewerberinnen und Bewerber, die sich für mehr als ein Revier bewerben, bezeichnen das Revier, in dem sie an die notwendige Anzahl Pächterinnen und
-Pächter anzurechnen sind.
+Personen, die Mitglied mehrerer Jagdgesellschaften sind, bezeichnen das Revier,
+in dem sie an die notwendige Mitgliederzahl der Jagdgesellschaft anzurechnen
+sind.*
 2
 
 3. Pachtverfügung
-Art. 9
+Art. 9*
 
-(2.3.)
-
-Anhörung der Standortgemeinde vor der Vergabe
-
-Das Amt für Natur, Jagd und Fischerei teilt der Standortgemeinde des Reviers
-wenigstens 20 Tage vor der Vergabe mit, an welche Bewerberinnen und Bewerber
-das Revier vergeben werden soll, und gibt ihr Gelegenheit zur Stellungnahme.
-1
+…
 
 Art. 10
 
 Anpassung der Pachtverfügung
+
+(2.3.)
 
 Das Amt für Natur, Jagd und Fischerei bewilligt durch Anpassung der Pachtverfügung:
 a) die Aufnahme einer neuen Pächterin oder eines neuen Pächters in die Jagdgesellschaft;
@@ -160,7 +157,7 @@ b) den Austritt einer Pächterin oder eines Pächters aus der Jagdgesellschaft;
 c) der Pächterin oder dem Pächter, die Anrechenbarkeit an die notwendige Anzahl Pächterinnen und Pächter zu ändern.
 1
 
-Die Bewilligung wird erteilt, wenn die Voraussetzungen der Pachtvergabe 4 erfüllt
+Die Bewilligung wird erteilt, wenn die Voraussetzungen der Pachtvergabe4 erfüllt
 bleiben.
 2
 
@@ -176,7 +173,7 @@ Art. 11
 Einzelheiten der Bemessung
 
 Die Betragsgrenze für Beiträge an Lebensraum- und Artenschutzmassnahmen 5
-und die Pauschale für Wildschadenentschädigungen 6 richten sich nach Anhang 3
+und die Pauschale für Wildschadenentschädigungen6 richten sich nach Anhang 3
 dieses Erlasses.
 1
 
@@ -285,8 +282,8 @@ Art. 17
 b) revierübergreifende Bejagungen
 
 Erfordert die Regulierung des Wildbestandes eine revierübergreifende Bejagung,
-so organisieren die betroffenen Jagdgesellschaften auf Anordnung der Hegegemeinschaft Drückjagden, die in mehreren Revieren gleichzeitig und aufeinander
-abgestimmt durchgeführt werden.
+organisieren die betroffenen Jagdgesellschaften auf Anordnung der Hegegemeinschaft oder des Amtes für Natur, Jagd und Fischerei Drückjagden, die in mehreren
+Revieren gleichzeitig und aufeinander abgestimmt durchgeführt werden.*
 1
 
 Art. 18
@@ -350,9 +347,8 @@ Art. 22
 
 Nichterfüllen einer Abschussvorgabe
 
-Erfüllt die Jagdgesellschaft eine Abschussvorgabe schuldhaft nicht, kann das Amt
-für Natur, Jagd und Fischerei gegenüber der Jagdgesellschaft die Ersatzvornahme
-anordnen.
+Erfüllt die Jagdgesellschaft eine Abschussvorgabe nicht, kann das Amt für Natur,
+Jagd und Fischerei gegenüber der Jagdgesellschaft die Ersatzvornahme anordnen.*
 1
 
 Art. 23
@@ -750,7 +746,7 @@ b) Tierarten
 Selbsthilfemassnahmen sind zulässig gegen:
 a) Fuchs, Dachs und Steinmarder;
 b) verwilderten Haustauben, Türkentauben, Ringeltauben, Rabenkrähen, Kolkraben;
-c) geschützte Tiere, gegen die das Bundesrecht Selbsthilfemassnahmen zulässt 7.
+c) geschützte Tiere, gegen die das Bundesrecht Selbsthilfemassnahmen zulässt7.
 1
 
 Art. 50
@@ -836,7 +832,7 @@ Art. 56
 c) Verhütung in der Landwirtschaft
 
 Ackerflächen und Spezialkulturen werden mit einem Zaun, der dem Leitfaden
-«Schutzzäune gegen Wildtiere in der Landwirtschaft» 8 entspricht, vor Wildschäden geschützt.
+«Schutzzäune gegen Wildtiere in der Landwirtschaft»8 entspricht, vor Wildschäden geschützt.
 1
 
 2
@@ -998,7 +994,7 @@ Gebühr für Tätigkeiten zugunsten von Privaten
 a) Gebührenhöhe
 
 Die Höhe der Gebühr für Tätigkeiten zugunsten von Privaten bemisst sich nach
-dem Gebührentarif für die Kantons- und Gemeindeverwaltung vom 2. Mai 2000 11.
+dem Gebührentarif für die Kantons- und Gemeindeverwaltung vom 2. Mai 200011.
 1
 
 Art. 65
@@ -1093,11 +1089,18 @@ Der Vollzugsbeginn wird nicht aufgeführt.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 7, Abs. 1
+Art. 8, Abs. 1, a)
+Art. 8, Abs. 1, c)
+Art. 8, Abs. 2
+Art. 9
 Art. 13, Abs. 1
 Art. 13, Abs. 2
 Art. 13, Abs. 3
+Art. 17, Abs. 1
 Art. 20, Abs. 1
 Art. 20, Abs. 2
+Art. 22, Abs. 1
 Art. 24, Abs. 2
 Art. 24, Abs. 2
 Art. 24, Abs. 3
@@ -1113,6 +1116,13 @@ Anhang 2
 Grunderlass
 geändert
 geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1129,11 +1139,18 @@ Inhalt geändert
 
 nGS-Fundstelle
 2015-064
+2023-016
+2023-016
+2023-016
+2023-016
+2023-016
 2022-061
 2022-061
 2022-061
+2023-016
 2022-061
 2022-061
+2023-016
 2020-015
 ----2020-015
 2020-015
@@ -1144,11 +1161,18 @@ nGS-Fundstelle
 
 Erlassdatum
 19.05.2015
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
 06.12.2022
 06.12.2022
 06.12.2022
+24.01.2023
 06.12.2022
 06.12.2022
+24.01.2023
 31.03.2020
 31.03.2020
 31.03.2020
@@ -1162,11 +1186,18 @@ Erlassdatum
 
 Vollzugsbeginn
 01.04.2016
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 01.01.2023
 01.01.2023
 01.01.2023
+01.08.2023
 01.01.2023
 01.01.2023
+01.08.2023
 16.03.2020
 16.03.2021
 16.03.2021
@@ -1191,20 +1222,12 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-Inhalt geändert
 
 nGS-Fundstelle
 2015-064
 2020-015
-----2020-015
 --2020-015
-2022-061
-2022-061
-2022-061
-2022-061
+----2020-015
 2022-061
 2022-061
 2022-061
@@ -1225,23 +1248,15 @@ Erlassdatum
 06.12.2022
 06.12.2022
 06.12.2022
-06.12.2022
-06.12.2022
-06.12.2022
-06.12.2022
 
 Vollzugsbeginn
 01.04.2016
 16.03.2020
 16.03.2021
-16.03.2021
 16.03.2020
 16.03.2021
+16.03.2021
 16.03.2020
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
 01.01.2023
 01.01.2023
 01.01.2023
@@ -1261,12 +1276,76 @@ Art. 13, Abs. 2
 Art. 13, Abs. 3
 Art. 20, Abs. 1
 Art. 20, Abs. 2
+
+19
+
+853.11
+Erlassdatum
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+
+20
+
+Vollzugsbeginn
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+
+Bestimmung
 Art. 38, Abs. 2
 Art. 38, Abs. 3
 Art. 40, Abs. 1, d)
 Anhang 2
+Art. 7, Abs. 1
+Art. 8, Abs. 1, a)
+Art. 8, Abs. 1, c)
+Art. 8, Abs. 2
+Art. 9
+Art. 17, Abs. 1
+Art. 22, Abs. 1
 
-19
+Änderungstyp
+geändert
+geändert
+geändert
+Inhalt geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+
+nGS-Fundstelle
+2022-061
+2022-061
+2022-061
+2022-061
+2023-016
+2023-016
+2023-016
+2023-016
+2023-016
+2023-016
+2023-016
 
 853.11
 Anhang 1
