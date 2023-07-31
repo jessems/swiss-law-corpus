@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/704"
 title: "Ordonnance du 8 novembre 2006 sur les émoluments perçus par le DDPS (Ordonnance sur les émoluments du DDPS, OEmol-DDPS)"
 short: "OEmol-DDPS"
 lang: "fr"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/704/20121001/fr/xml/fedlex-data-admin-ch-eli-cc-2006-704-20121001-fr-xml-5.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/704/20230801/fr/xml/fedlex-data-admin-ch-eli-cc-2006-704-20230801-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les émoluments perçus par le DDPS
 
 (Ordonnance sur les émoluments du DDPS, OEmol-DDPS)
 
-du 8 novembre 2006 (État le 1<sup>er</sup> octobre 2012)
+du 8 novembre 2006 (État le 1<sup>er</sup> août 2023)
 
 Le Conseil fédéral suisse,
 
@@ -60,13 +60,7 @@ Les exploitants d’installations nucléaires doivent participer aux coûts d’
 
 <sup>2</sup> Lorsque les émoluments sont calculés en fonction des charges, les tarifs horaires figurant à l’annexe sont applicables. Les frais du matériel utilisé sont en principe inclus dans ces tarifs horaires.
 
-<sup>3</sup>
-
-Les prestations de vol sont facturées compte tenu de l’ensemble des coûts afférents. Ces derniers se composent, d’une part, des tarifs horaires de vol des Forces aériennes au sens du ch. 2 de l’annexe, d’autre part, des frais liés:
-
-- a. aux assurances spécifiques à contracter;
-- b. aux prestations qui ne sont pas en rapport avec le vol proprement dit et qui sont fournies par les Forces aériennes à titre exceptionnel et à la demande du mandant;
-- c. aux dépassements ou économies notables de frais de carburant.[^4]
+<sup>3</sup> …[^4]
 
 <sup>4</sup> …[^5]
 
@@ -109,25 +103,12 @@ Annexe
 |---|---|
 | Selon la spécialité requise et selon la fonction assurée par la personne | 90.– à 150.– |
 
-## 2 Tarifs horaires pour les prestations de vol des Forces aériennes
-
-| Type d’avion | Tarif horaire<br> |
-|---|---|
-| 2.1 Falcon 50 | 8 600.– |
-| 2.2 Excel Citation | 6 200.– |
-| 2.3 Beech 1900D | 4 650.– |
-| 2.4 Super King Air | 4 500.– |
-| 2.5 Porter PC-6 | 2 300.– |
-| 2.6 PC-12 | 5 000.– |
-| 2.7 Twin Otter | 3 200.– |
-| 2.8 Super Puma/Cougar | 10 900.– |
-| 2.9 EC 635 | 5 300.– |
-| 2.10 Drone ADS-95 (sans aéronef d’accompagnement) | 7 300.– |
+## 2 …
 
 [^1]: RS 172.010
 [^2]: RS 172.041.1
 [^3]: Introduit par l’art. 20 ch. 1 de l’O du 20 oct. 2010 sur la protection d’urgence, en vigueur depuis le 1er janv. 2011 (RO 2010 5191).
-[^4]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5447).
+[^4]: Abrogé par le ch. II de l’O du 16 juin 2023, avec effet au 1er août 2023 (RO 2023 324).
 [^5]: Abrogé par le ch. I de l’O du 17 nov. 2010, avec effet au 1er janv. 2011 (RO 2010 5447).
 [^6]: RS 172.041.1
 [^7]: RS 172.041.1
