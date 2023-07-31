@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/420"
 title: "Verordnung vom 24. Juni 2009 über den Lufttransportdienst des Bundes (V-LTDB)"
 short: "V-LTDB"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/420/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2009-420-20190101-de-xml-2.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/420/20230801/de/xml/fedlex-data-admin-ch-eli-cc-2009-420-20230801-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Lufttransportdienst des Bundes
 
 (V-LTDB)
 
-vom 24. Juni 2009 (Stand am 1. Januar 2019)
+vom 24. Juni 2009 (Stand am 1. August 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -44,17 +44,19 @@ Folgende Personen können die Dienstleistungen des LTDB beanspruchen:
 - a. die Mitglieder des Bundesrats;
 - b. die Bundeskanzlerin oder der Bundeskanzler;
 - c. die Präsidentin oder der Präsident des Nationalrates und die Präsidentin oder der Präsident des Ständerates;
-- d. die Präsidentin oder der Präsident des Bundesgerichts;
-- e.[^2] die vom Bundesrat eingeladenen Staatsgäste sowie die von ihm oder der Bundesversammlung im Einzelfall bezeichneten in- und ausländischen Mandatsträger, Gäste und Delegationen;
-- f.[^3] die Staatssekretärinnen und Staatssekretäre.
+- d.[^2] die Präsidentin oder der Präsident des Bundesgerichts, die Präsidentin oder der Präsident des Bundesstrafgerichts und die Präsidentin oder der Präsident des Bundesverwaltungsgerichts;
+- e.[^3] die vom Bundesrat eingeladenen Staatsgäste sowie die von ihm oder der Bundesversammlung im Einzelfall bezeichneten in- und ausländischen Mandatsträger, Gäste und Delegationen;
+- f.[^4] die Staatssekretärinnen und Staatssekretäre;
+- g.[^5] die Bundesanwältin oder der Bundesanwalt.
 
 <sup>2</sup>
 
 Weitere Personen können mit schriftlicher Bewilligung die Dienstleistungen des LTDB beanspruchen. Zuständig für die Bewilligung sind:
 
 - a. jedes Departement sowie die Bundeskanzlei für die ihm oder ihr unterstellten oder zugeordneten Mitarbeiterinnen und Mitarbeiter sowie für die von ihm oder ihr im Einzelfall bezeichneten in- und ausländischen Mandatsträger, Gäste oder Delegationen;
-- b.[^4] die Bundesversammlung für Mitglieder des National- und des Ständerates sowie für Mitarbeiterinnen und Mitarbeiter der Parlamentsdienste;
-- c. das Bundesgericht für seine Mitglieder.
+- b.[^6] die Bundesversammlung für Mitglieder des National- und des Ständerates sowie für Mitarbeiterinnen und Mitarbeiter der Parlamentsdienste;
+- c.[^7] das Bundesgericht, das Bundesstrafgericht und das Bundesverwaltungsgericht für ihre Mitglieder;
+- d.[^8] die Bundesanwaltschaft für die ihr unterstellten oder zugeordneten Mitarbeiterinnen und Mitarbeiter.
 
 <sup>3</sup> Die zuständige Stelle erteilt die Bewilligung nach Vorliegen des Transportangebots.
 
@@ -96,7 +98,7 @@ Eine Dienstleistung des LTDB kann nur beansprucht werden, wenn eine der folgende
 
 <sup>4</sup> Kann der LTDB einen Flug nicht mit eigenen Mitteln durchführen, so kann die Luftwaffe, gegebenenfalls in Zusammenarbeit mit der Bundesreisezentrale, private Lufttransportmittel mieten oder Dritte mit der Leistungserbringung beauftragen.
 
-###### Art. 6[^5]
+###### Art. 6[^9]
 
 ###### Art. 7 Berichterstattung
 
@@ -104,15 +106,19 @@ Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 
 ###### Art. 8 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 19. Dezember 2001[^6] über die Lufttransportdienste des Bundes wird aufgehoben.
+Die Verordnung vom 19. Dezember 2001[^10] über die Lufttransportdienste des Bundes wird aufgehoben.
 
 ###### Art. 9 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 
 [^1]: SR 172.010
-[^2]: Fassung gemäss Ziff. I der V vom 21. April 2010, in Kraft seit 1. Mai 2010 (AS 2010 1571).
-[^3]: Eingefügt durch Ziff. I der V vom 28. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3351).
-[^4]: Fassung gemäss Ziff. I der V vom 21. April 2010, in Kraft seit 1. Mai 2010 (AS 2010 1571).
-[^5]: Aufgehoben durch Ziff. I der V vom 28. Sept. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 3351).
-[^6]: [AS 2002 215]
+[^2]: Fassung gemäss Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 324).
+[^3]: Fassung gemäss Ziff. I der V vom 21. April 2010, in Kraft seit 1. Mai 2010 (AS 2010 1571).
+[^4]: Eingefügt durch Ziff. I der V vom 28. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3351).
+[^5]: Eingefügt durch Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 324).
+[^6]: Fassung gemäss Ziff. I der V vom 21. April 2010, in Kraft seit 1. Mai 2010 (AS 2010 1571).
+[^7]: Fassung gemäss Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 324).
+[^8]: Eingefügt durch Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 324).
+[^9]: Aufgehoben durch Ziff. I der V vom 28. Sept. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 3351).
+[^10]: [AS 2002 215]

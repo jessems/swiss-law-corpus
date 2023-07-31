@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/420"
 title: "Ordonnance du 24 juin 2009 concernant le service de transport aérien de la Confédération (O-STAC)"
 short: "O-STAC"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/420/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-420-20190101-fr-xml-2.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/420/20230801/fr/xml/fedlex-data-admin-ch-eli-cc-2009-420-20230801-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant le service de transport aérien de la Confédération
 
 (O-STAC)
 
-du 24 juin 2009 (État le 1<sup>er</sup> janvier 2019)
+du 24 juin 2009 (État le 1<sup>er</sup> août 2023)
 
 Le Conseil fédéral suisse,
 
@@ -43,18 +43,20 @@ Les personnes suivantes peuvent faire appel aux prestations du STAC:
 
 - a. les membres du Conseil fédéral;
 - b. le Chancelier de la Confédération;
-- c. le président ou les présidents du Conseil national et le président du Conseil des Etats;
-- d. le président du Tribunal fédéral;
-- e.[^2] les hôtes d’Etat invités par le Conseil fédéral ainsi que les élus, hôtes et délégations suisses et étrangers désignés dans des cas particuliers par lui ou l’Assemblée fédérale;
-- f.[^3] les secrétaires d’Etat.
+- c. le président ou les présidents du Conseil national et le président du Conseil des États;
+- d.[^2] le président du Tribunal fédéral, le président du Tribunal pénal fédéral et le président du Tribunal administratif fédéral;
+- e.[^3] les hôtes d’État invités par le Conseil fédéral ainsi que les élus, hôtes et délégations suisses et étrangers désignés dans des cas particuliers par lui ou l’Assemblée fédérale;
+- f.[^4] les secrétaires d’État;
+- g.[^5] le procureur général de la Confédération.
 
 <sup>2</sup>
 
 D’autres personnes peuvent faire appel aux prestations du STAC moyennant une autorisation écrite. Sont habilités à délivrer une autorisation:
 
 - a. Les départements et la Chancellerie fédérale pour les collaborateurs qui sont subordonnés ou attribués ainsi que pour les élus, hôtes ou délégations suisses et étrangers qu’ils ont désignés au cas par cas;
-- b.[^4] l’Assemblée fédérale pour les membres du Conseil national et du Conseil des Etats et pour les collaborateurs des Services du Parlement;
-- c. le tribunal fédéral pour ses membres.
+- b.[^6] l’Assemblée fédérale pour les membres du Conseil national et du Conseil des États et pour les collaborateurs des Services du Parlement;
+- c.[^7] le Tribunal fédéral, le Tribunal pénal fédéral et le Tribunal administratif fédéral pour leurs membres;
+- d.[^8] le Ministère public de la Confédération pour les collaborateurs qui lui sont subordonnés ou attribués.
 
 <sup>3</sup> L’organe compétent délivre l’autorisation après présentation de l’offre de transport.
 
@@ -96,7 +98,7 @@ Une prestation du STAC peut être sollicitée seulement si l’une des condition
 
 <sup>4</sup> Si le STAC n’est pas en mesure d’assurer un vol avec ses propres moyens, les Forces aériennes peuvent, éventuellement en collaboration avec la Centrale des voyages de la Confédération, louer des moyens de transport aérien privés ou mandater une tierce personne pour l’accomplissement des prestations.
 
-###### Art. 6[^5]
+###### Art. 6[^9]
 
 ###### Art. 7 Rapport
 
@@ -104,15 +106,19 @@ D’entente avec le Département fédéral des finances, le Département fédér
 
 ###### Art. 8 Abrogation du droit en vigueur
 
-L’ordonnance du 19 décembre 2001 sur les services de transport aérien de la Confédération[^6] est abrogée.
+L’ordonnance du 19 décembre 2001 sur les services de transport aérien de la Confédération[^10] est abrogée.
 
 ###### Art. 9 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2010.
 
 [^1]: RS 172.010
-[^2]: Nouvelle teneur selon le ch. I de l’O du 21 avr. 2010, en vigueur depuis le 1er mai 2010 (RO 2010 1571).
-[^3]: Introduite par le ch. I de l’O du 28 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3351).
-[^4]: Nouvelle teneur selon le ch. I de l’O du 21 avr. 2010, en vigueur depuis le 1er mai 2010 (RO 2010 1571).
-[^5]: Abrogé par le ch. I de l’O du 28 sept. 2018, avec effet au 1er janv. 2019 (RO 2018 3351).
-[^6]: [RO 2002 215]
+[^2]: Nouvelle teneur selon le ch. I de l’O du 16 juin. 2023, en vigueur depuis le 1er aout 2023 (RO 2023 324).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 21 avr. 2010, en vigueur depuis le 1er mai 2010 (RO 2010 1571).
+[^4]: Introduite par le ch. I de l’O du 28 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3351).
+[^5]: Introduite par le ch. I de l’O du 16 juin 2023, en vigueur depuis le 1er aout 2023 (RO 2023 324).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 21 avr. 2010, en vigueur depuis le 1er mai 2010 (RO 2010 1571).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 16 juin. 2023, en vigueur depuis le 1er aout 2023 (RO 2023 324).
+[^8]: Introduite par le ch. I de l’O du 16 juin 2023, en vigueur depuis le 1er aout 2023 (RO 2023 324).
+[^9]: Abrogé par le ch. I de l’O du 28 sept. 2018, avec effet au 1er janv. 2019 (RO 2018 3351).
+[^10]: [RO 2002 215]

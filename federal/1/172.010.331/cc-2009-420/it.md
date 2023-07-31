@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/420"
 title: "Ordinanza del 24 giugno 2009 sul Servizio di trasporto aereo della Confederazione (O-STAC)"
 short: "O-STAC"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/420/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2009-420-20190101-it-xml-2.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/420/20230801/it/xml/fedlex-data-admin-ch-eli-cc-2009-420-20230801-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul Servizio di trasporto aereo della Confederazione
 
 (O-STAC)
 
-del 24 giugno 2009 (Stato 1° gennaio 2019)
+del 24 giugno 2009 (Stato 1° agosto 2023)
 
 Il Consiglio federale svizzero,
 
@@ -44,17 +44,19 @@ Delle prestazioni dello STAC possono beneficiare le persone seguenti:
 - a. i membri del Consiglio federale;
 - b. il cancelliere della Confederazione;
 - c. i presidenti del Consiglio nazionale e del Consiglio degli Stati;
-- d. il presidente del Tribunale federale;
-- e.[^2] gli ospiti di Stato invitati dal Consiglio federale nonché i mandatari, gli ospiti e le delegazioni svizzeri e stranieri designati caso per caso dal Consiglio federale o dall’Assemblea federale;
-- f.[^3] i segretari di Stato.
+- d.[^2] il presidente del Tribunale federale, il presidente del Tribunale penale federale e il presidente del Tribunale amministrativo federale
+- e.[^3] gli ospiti di Stato invitati dal Consiglio federale nonché i mandatari, gli ospiti e le delegazioni svizzeri e stranieri designati caso per caso dal Consiglio federale o dall’Assemblea federale;
+- f.[^4] i segretari di Stato;
+- g.[^5] il procuratore generale della Confederazione.
 
 <sup>2</sup>
 
 Altre persone possono beneficiare delle prestazioni dello STAC sulla base di un’autorizzazione scritta. Sono competenti per l’autorizzazione:
 
 - a. i Dipartimenti e la Cancelleria federale, per i collaboratori che sono loro subordinati o attribuiti nonché per i mandatari, gli ospiti o le delegazioni svizzere e straniere da essi designati caso per caso;
-- b.[^4] l’Assemblea federale, per i membri del Consiglio nazionale e del Consiglio degli Stati nonché per i collaboratori dei Servizi del Parlamento;
-- c. il Tribunale federale, per i propri membri.
+- b.[^6] l’Assemblea federale, per i membri del Consiglio nazionale e del Consiglio degli Stati nonché per i collaboratori dei Servizi del Parlamento;
+- c.[^7] il Tribunale federale, il Tribunale penale federale e il Tribunale amministrativo federale, per i propri membri;
+- d.[^8] il Ministero pubblico della Confederazione, per i collaboratori che gli sono subordinati o attribuiti.
 
 <sup>3</sup> L’organo competente rilascia l’autorizzazione sulla base dell’offerta di trasporto.
 
@@ -96,7 +98,7 @@ Di una prestazione dello STAC si può beneficiare solo se è adempiuta una delle
 
 <sup>4</sup> Se lo STAC non è in grado di eseguire un volo con mezzi propri, le Forze aeree, se del caso in collaborazione con la Centrale viaggi della Confederazione, possono noleggiare mezzi di trasporto aereo privati oppure incaricare terzi di fornire la prestazione.
 
-###### Art. 6[^5]
+###### Art. 6[^9]
 
 ###### Art. 7 Resoconti
 
@@ -104,15 +106,19 @@ Il Dipartimento federale della difesa, della protezione della popolazione e dell
 
 ###### Art. 8 Diritto previgente: abrogazione
 
-L’ordinanza del 19 dicembre 2001[^6] sui servizi di trasporto aereo della Confederazione è abrogata.
+L’ordinanza del 19 dicembre 2001[^10] sui servizi di trasporto aereo della Confederazione è abrogata.
 
 ###### Art. 9 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2010.
 
 [^1]: RS 172.010
-[^2]: Nuovo testo giusta il n. I dell’O del 21 apr. 2010, in vigore dal 1° mag. 2010 (RU 2010 1571).
-[^3]: Introdotta dal n. I dell’O del 28 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3351).
-[^4]: Nuovo testo giusta il n. I dell’O del 21 apr. 2010, in vigore dal 1° mag. 2010 (RU 2010 1571).
-[^5]: Abrogato dal n. I dell’O del 28 set. 2018, con effetto dal 1° gen. 2019 (RU 2018 3351).
-[^6]: [RU 2002 215]
+[^2]: Nuovo testo giusta il n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 324).
+[^3]: Nuovo testo giusta il n. I dell’O del 21 apr. 2010, in vigore dal 1° mag. 2010 (RU 2010 1571).
+[^4]: Introdotta dal n. I dell’O del 28 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3351).
+[^5]: Introdotta dal n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 324).
+[^6]: Nuovo testo giusta il n. I dell’O del 21 apr. 2010, in vigore dal 1° mag. 2010 (RU 2010 1571).
+[^7]: Nuovo testo giusta il n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 324).
+[^8]: Introdotta dal n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 324).
+[^9]: Abrogato dal n. I dell’O del 28 set. 2018, con effetto dal 1° gen. 2019 (RU 2018 3351).
+[^10]: [RU 2002 215]
