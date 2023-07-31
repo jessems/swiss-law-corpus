@@ -1,19 +1,19 @@
 ---
 jurisdiction: "SO"
 number: "413.614"
-title: "Verordnung über die Gemeindebeiträge an die Kosten der progymnasialen und gymnasialen Ausbildung während der obligatorischen Schulzeit"
+title: "Verordnung über die Gemeindebeiträge an die Kosten der gymnasialen Ausbildung während der obligatorischen Schulzeit"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/413.614/versions/4449/show_as_json"
+version: "2023-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/413.614/versions/5371/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16368"
 format: "lexwork"
 ---
 
 413.614
 
-Verordnung über die Gemeindebeiträge an die Kosten der progymnasialen und gymnasialen Ausbildung während der obligatorischen Schulzeit
+Verordnung über die Gemeindebeiträge an die Kosten der gymnasialen Ausbildung während der obligatorischen Schulzeit\*
 
-Vom 06.06.2006 (Stand 01.01.2016)
+Vom 06.06.2006 (Stand 01.08.2023)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -29,34 +29,34 @@ beschliesst:
 
 ###### § 2 Geltungsbereich
 
-<sup>1</sup> Gemeindebeiträge sind an die Kosten für den gymnasialen Unterricht während der obligatorischen Schulzeit an folgenden Schulen zu leisten:\*
+<sup>1</sup> Gemeindebeiträge sind an die Kosten für den gymnasialen Unterricht während der obligatorischen Schulzeit für das 11. Schuljahr an den Kantonsschulen Olten und Solothurn zu leisten.\*
 
-- a)\* für das 11. Schuljahr an den Kantonsschulen Olten und Solothurn;
+- a)\* …
 - b)\* …
 
-<sup>2</sup> Bei der Verrechnung durch innerkantonale Schulträger gilt das Nettoprinzip.\*
+<sup>2</sup> …\*
 
 ###### § 3 Nettobeitrag der einzelnen Gemeinden\*
 
-<sup>1</sup> Der Nettobeitrag der einzelnen Gemeinde errechnet sich nach der Formel: Massgebende Schülerzahl der Gemeinde multipliziert mit dem Schulgeldansatz multipliziert mit dem gemäss § 47<sup>bis</sup> des Volksschulgesetzes vom 30. November 2014[^3] festgelegten Beitragsprozentsatz.\*
+<sup>1</sup> Der Nettobeitrag der einzelnen Gemeinde errechnet sich nach der folgenden Formel: Schülerzahl multipliziert mit dem Schulgeldansatz abzüglich Kantonsbeitrag.\*
 
 ###### § 4 Massgebende Schülerzahl der Gemeinde
 
-<sup>1</sup> Stichdaten für die Ermittlung der Schüler und Schülerinnen, welche den Unterricht nach § 2 besuchen, sind der 15. November und der 15. Mai.\*
+<sup>1</sup> Stichtag für die Ermittlung der Schüler und Schülerinnen, welche den Unterricht nach § 2 besuchen, ist der 15. November.\*
 
 ###### § 5 Schulgeld
 
-<sup>1</sup> Das Schulgeld pro Schüler oder Schülerin entspricht dem Schulgeldansatz für den gymnasialen Unterricht innerhalb der Schulpflicht gemäss Regionalem Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009) vom 23. November 2007[^4].\*
+<sup>1</sup> Das Schulgeld pro Schüler oder Schülerin entspricht dem Schulgeldansatz für den gymnasialen Unterricht innerhalb der Schulpflicht gemäss Regionalem Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009) vom 23. November 2007[^3].\*
 
 ###### § 6 Staatsbeitrag
 
-<sup>1</sup> Der Kanton trägt den gemäss § 47<sup>bis</sup> des Volksschulgesetzes vom 14. September 1969[^5] festgelegten Kostenanteil des Schulgeldes.\*
+<sup>1</sup> Der Kanton trägt den gemäss dem Gesetz über den Finanz- und Lastenausgleich der Einwohnergemeinden (Finanz- und Lastenausgleichsgesetz, FILAG EG) vom 30. November 2014[^4] festgelegten Kostenanteil (Beitragsprozentsatz) des Schulgeldes.\*
 
 ###### § 7 Berechnungsperiode und Verrechnung
 
-<sup>1</sup> Die Berechnung der Nettobeiträge erfolgt pro Kalenderjahr.\*
+<sup>1</sup> Die Berechnung der Nettobeiträge erfolgt pro Schuljahr.\*
 
-<sup>2</sup> Die Abrechnung erfolgt für das laufende Kalenderjahr im vierten Quartal basierend auf dem abgeschlossenen Schuljahr.\*
+<sup>2</sup> Die Abrechnung erfolgt für das laufende Schuljahr bis Ende Juni.\*
 
 # 2. Übergangs- und Schlussbestimmungen
 
@@ -96,28 +96,45 @@ GS 101, 84
 | 16.12.2014 | 01.01.2016 | § 6 Abs. 1 | geändert | GS 2014, 70 |
 | 16.12.2014 | 01.01.2016 | § 7 Abs. 1 | geändert | GS 2014, 70 |
 | 16.12.2014 | 01.01.2016 | § 7 Abs. 2 | geändert | GS 2014, 70 |
+| 05.09.2022 | 01.08.2023 | Erlasstitel | geändert | GS 2022, 33 |
+| 05.09.2022 | 01.08.2023 | § 2 Abs. 1 | geändert | GS 2022, 33 |
+| 05.09.2022 | 01.08.2023 | § 2 Abs. 1, a) | aufgehoben | GS 2022, 33 |
+| 05.09.2022 | 01.08.2023 | § 2 Abs. 2 | aufgehoben | GS 2022, 33 |
+| 05.09.2022 | 01.08.2023 | § 3 Abs. 1 | geändert | GS 2022, 33 |
+| 05.09.2022 | 01.08.2023 | § 4 Abs. 1 | geändert | GS 2022, 33 |
+| 05.09.2022 | 01.08.2023 | § 6 Abs. 1 | geändert | GS 2022, 33 |
+| 05.09.2022 | 01.08.2023 | § 7 Abs. 1 | geändert | GS 2022, 33 |
+| 05.09.2022 | 01.08.2023 | § 7 Abs. 2 | geändert | GS 2022, 33 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.06.2006 | 01.01.2007 | Erstfassung | GS 101, 84 |
+| Erlasstitel | 05.09.2022 | 01.08.2023 | geändert | GS 2022, 33 |
 | § 1 Abs. 1 | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
 | § 2 Abs. 1 | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
+| § 2 Abs. 1 | 05.09.2022 | 01.08.2023 | geändert | GS 2022, 33 |
 | § 2 Abs. 1, a) | 31.08.2010 | 01.08.2011 | geändert | GS 105, 177 |
 | § 2 Abs. 1, a) | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
+| § 2 Abs. 1, a) | 05.09.2022 | 01.08.2023 | aufgehoben | GS 2022, 33 |
 | § 2 Abs. 1, b) | 16.12.2014 | 01.01.2016 | aufgehoben | GS 2014, 70 |
 | § 2 Abs. 2 | 16.12.2014 | 01.01.2016 | eingefügt | GS 2014, 70 |
+| § 2 Abs. 2 | 05.09.2022 | 01.08.2023 | aufgehoben | GS 2022, 33 |
 | § 3 | 16.12.2014 | 01.01.2016 | Sachüberschrift geändert | GS 2014, 70 |
 | § 3 Abs. 1 | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
+| § 3 Abs. 1 | 05.09.2022 | 01.08.2023 | geändert | GS 2022, 33 |
 | § 4 Abs. 1 | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
+| § 4 Abs. 1 | 05.09.2022 | 01.08.2023 | geändert | GS 2022, 33 |
 | § 5 Abs. 1 | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
 | § 6 Abs. 1 | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
+| § 6 Abs. 1 | 05.09.2022 | 01.08.2023 | geändert | GS 2022, 33 |
 | § 7 Abs. 1 | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
+| § 7 Abs. 1 | 05.09.2022 | 01.08.2023 | geändert | GS 2022, 33 |
 | § 7 Abs. 2 | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
+| § 7 Abs. 2 | 05.09.2022 | 01.08.2023 | geändert | GS 2022, 33 |
 
 [^1]: BGS 414.11.
 [^2]: BGS 413.111.
-[^3]: BGS 413.111.
-[^4]: BGS 411.241.
-[^5]: BGS 413.111.
+[^3]: BGS 411.241.
+[^4]: BGS 131.73.
