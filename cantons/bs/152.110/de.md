@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.110"
 title: "Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2023-02-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.110/versions/5825/show_as_json"
+version: "2023-08-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.110/versions/5896/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2820"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rate
 
 (AB)
 
-Vom 29. Juni 2006 (Stand 1. Februar 2023)
+Vom 29. Juni 2006 (Stand 1. August 2023)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -27,19 +27,21 @@ erlässt folgende Ausführungsbestimmungen:
 
 ###### § 1 Sitzungsort
 
-<sup>1</sup> Die Beratungen des Grossen Rates finden im Rathaus statt.
+<sup>1</sup> Die Sitzungen des Grossen Rates finden im Rathaus oder bei Vorliegen besonderer Umstände an einem anderen Ort statt. Das Vorliegen besonderer Umstände beschliesst das Ratsbüro. \*
 
-<sup>2</sup> Das Ratsbüro und die Kommissionen halten ihre Sitzungen im Rathaus oder anderen von ihren Präsidien bestimmten geeigneten Sitzungsräumen ab.
+<sup>2</sup> Das Ratsbüro und die Kommissionen halten ihre Sitzungen im Rathaus oder anderen von ihren Präsidien bestimmten geeigneten Sitzungsräumen ab. Mit der Zustimmung von zwei Drittel der Mitglieder des Ratsbüros bzw. der Kommission können Sitzungen digital abgehalten werden. Die diesbezügliche Beschlussfassung kann elektronisch oder digital erfolgen. \*
 
 ###### § 2 Sitzordnung
 
 <sup>1</sup> Die Mitglieder des Grossen Rates nehmen im Plenum ihre Sitze nach Wahlkreisen und in der Reihenfolge der von ihren Parteien und ihnen persönlich erhaltenen Stimmen ein.
 
-###### § 3 Sitzungsdaten
+<sup>2</sup> Das Ratsbüro kann in begründeten Fällen Änderungen an der Sitzordnung vornehmen. \*
 
-<sup>1</sup> Die monatliche Sitzung beginnt in der Regel am zweiten Mittwoch eines Monats und wird am dritten Mittwoch fortgesetzt.
+###### § 3 Sessionsdaten \*
 
-<sup>2</sup> In den Monaten Juli und August finden keine ordentlichen Sitzungen des Grossen Rates statt.
+<sup>1</sup> Die Sessionen beginnen in der Regel am zweiten Mittwoch eines Monats und werden am dritten Mittwoch fortgesetzt. \*
+
+<sup>2</sup> In den Schulsommerferien und im August finden in der Regel keine Sessionen des Grossen Rates statt. \*
 
 ###### § 4 Sitzungszeiten
 
@@ -55,7 +57,7 @@ erlässt folgende Ausführungsbestimmungen:
 
 ###### § 6 Einladung
 
-<sup>1</sup> Die Einladung zur Sitzung ist spätestens sechs Tage vorher zusammen mit der vorgeschlagenen Tagesordnung und dem Geschäftsverzeichnis den Mitgliedern des Grossen Rates zuzustellen und der Öffentlichkeit zugänglich zu machen. \*
+<sup>1</sup> Die Einladung zur Session ist spätestens sechs Tage vorher zusammen mit der vorgeschlagenen Tagesordnung und dem Geschäftsverzeichnis den Mitgliedern des Grossen Rates zuzustellen und der Öffentlichkeit zugänglich zu machen. \*
 
 <sup>2</sup> Der Grosse Rat legt den Gegenstand und den Ablauf einer Sondersitzung gemäss § 97 Abs. 3 lit. b der Kantonsverfassung in einer ordentlichen Sitzung fest.
 
@@ -129,7 +131,7 @@ Für jede halbtägige Sitzung im Plenum:
 
 <sup>1</sup> Der Anspruch auf das Sitzungsgeld entfällt für Mitglieder, die bei Sitzungsbeginn nicht anwesend waren.
 
-<sup>2</sup> Er entfällt auch für Mitglieder, die bei der Feststellung der Beschlussfähigkeit gemäss § 23 Abs. 2 GO oder nach Aufforderung den Saal zu verlassen gemäss § 21 Abs. 2 GO nicht anwesend sind. \*
+<sup>2</sup> Er entfällt auch für Mitglieder, die bei der Feststellung der Beschlussfähigkeit gemäss § 23 Abs. 2 GO oder nach Aufforderung die Parlamentszone zu verlassen gemäss § 21 Abs. 2 GO nicht anwesend sind. \*
 
 ###### § 14 \* Fraktionsentschädigungen
 
@@ -226,9 +228,9 @@ Für jede halbtägige Sitzung im Plenum:
 
 <sup>3</sup> Die Redezeit für die Beantwortung von Interpellationen durch ein Mitglied des Regierungsrates ist auf zehn Minuten beschränkt. \*
 
-###### § 27 Schliessung der Rednerliste
+###### § 27 Schliessung der Redeliste \*
 
-<sup>1</sup> Mit zwei Dritteln der Stimmen kann der Grosse Rat die Rednerliste schliessen. Bereits für Voten eingeschriebenen Ratsmitgliedern ist das Wort noch zu erteilen.
+<sup>1</sup> Mit zwei Dritteln der Stimmen kann der Grosse Rat einen Ordnungsantrag auf Schliessung der Redeliste annehmen. Bereits für Voten eingeschriebenen Ratsmitgliedern ist das Wort noch zu erteilen. \*
 
 ###### § 28 Voten der Mitglieder des Regierungsrates und der Gerichte \*
 
@@ -316,21 +318,23 @@ Für jede halbtägige Sitzung im Plenum:
 
 ###### § 39 Interpellation
 
-<sup>1</sup> Eine Interpellation ist spätestens am Montag 12.00 Uhr vor der ersten Grossratssitzung eines Monats beim Parlamentsdienst schriftlich und unterzeichnet einzureichen.
+<sup>1</sup> Eine Interpellation ist spätestens am Montag 12.00 Uhr vor der Session beim Parlamentsdienst schriftlich und unterzeichnet einzureichen. \*
 
 <sup>2</sup> Interpellationen werden auf den Nachmittag des ersten Sitzungstages traktandiert.
 
-<sup>3</sup> Nach der Beantwortung der Interpellation erklärt das interpellierende Mitglied des Grossen Rates, ob es von der Antwort befriedigt ist. Das mit der Beantwortung beauftragte Mitglied des Regierungsrats hat danach das Recht auf eine kurze Erklärung. Der Rat kann Diskussion beschliessen.
+<sup>3</sup> Nach der Beantwortung der Interpellation erklärt das interpellierende Mitglied des Grossen Rates, ob es mit der Antwort zufrieden ist. Das mit der Beantwortung beauftragte Mitglied des Regierungsrats hat danach das Recht auf eine kurze Erklärung. Der Rat kann Diskussion beschliessen. \*
 
 <sup>4</sup> Das Mitglied des Regierungsrates, dessen Aufgabenbereich die Interpellation betrifft, ist gehalten, bei der Stellungnahme zur Interpellationsbeantwortung anwesend zu sein.
 
+<sup>5</sup> Das interpellierende Ratsmitglied darf bei schriftlicher Beantwortung der Interpellation anstatt der mündlichen Stellungnahme, eine Stellungnahme von nicht mehr als 5000 Zeichen schriftlich zu Protokoll geben. \*
+
 ###### § 40 Dringliche Interpellation
 
-<sup>1</sup> Bei ausserordentlichen Vorkommnissen kann eine dringliche Interpellation bis spätestens eine halbe Stunde vor Sitzungsbeginn beim Ratspräsidium schriftlich eingereicht werden.
+<sup>1</sup> Bei ausserordentlichen Vorkommnissen kann eine dringliche Interpellation bis spätestens eine halbe Stunde vor Sessionsbeginn beim Ratspräsidium schriftlich eingereicht werden. \*
 
 <sup>2</sup> Der Grosse Rat entscheidet bei der Behandlung der Tagesordnung ohne Diskussion mit zwei Dritteln der Stimmen, ob dem Dringlichkeitsbegehren stattgegeben wird. \*
 
-<sup>3</sup> Eine dringliche Interpellation muss in der gleichen Sitzung mündlich beantwortet werden.
+<sup>3</sup> Eine dringliche Interpellation muss in der gleichen Session mündlich beantwortet werden. \*
 
 ###### § 41 Schriftliche Anfrage
 
@@ -446,7 +450,7 @@ Für jede halbtägige Sitzung im Plenum:
 
 ###### § 52 Zwischenberichte
 
-<sup>1</sup> Die Präsidien der Spezialkommissionen haben für die letzte Sitzung eines Amtsjahres einen schriftlichen Kurzbericht über den Stand der bei ihnen liegenden unerledigten Geschäfte vorzulegen.
+<sup>1</sup> Die Präsidien der Spezialkommissionen haben für die letzte Session eines Amtsjahres einen schriftlichen Kurzbericht über den Stand der bei ihnen liegenden unerledigten Geschäfte vorzulegen. \*
 
 <sup>2</sup> Auf Ende einer Amtsperiode haben diese Kommissionen ausführliche Rechenschaftsberichte über ihre Tätigkeit und die bereits gefassten Beschlüsse abzuliefern. Über weitere Zwischenberichte entscheiden die Kommissionen selbst.
 
@@ -537,6 +541,22 @@ KB 05.07.2006
 | 29.06.2016 | 03.07.2016 | § 46 Abs. 1 | geändert | KB 02.07.2016 |
 | 29.06.2016 | 03.07.2016 | § 50 Abs. 1 | geändert | KB 02.07.2016 |
 | 29.06.2016 | 03.07.2016 | § 51 Abs. 1 | geändert | KB 02.07.2016 |
+| 08.02.2023 | 01.08.2023 | § 1 Abs. 1 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 1 Abs. 2 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 2 Abs. 2 | eingefügt | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 3 | Titel geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 3 Abs. 1 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 3 Abs. 2 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 6 Abs. 1 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 13 Abs. 2 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 27 | Titel geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 27 Abs. 1 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 39 Abs. 1 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 39 Abs. 3 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 39 Abs. 5 | eingefügt | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 40 Abs. 1 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 40 Abs. 3 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 52 Abs. 1 | geändert | KB 11.02.2023 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -544,8 +564,15 @@ KB 05.07.2006
 |---|---|---|---|---|
 | Erlass | 29.06.2006 | 09.09.2006 | Erstfassung | KB 05.07.2006 |
 | Ingress | 29.06.2016 | 03.07.2016 | geändert | KB 02.07.2016 |
+| § 1 Abs. 1 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
+| § 1 Abs. 2 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
+| § 2 Abs. 2 | 08.02.2023 | 01.08.2023 | eingefügt | KB 11.02.2023 |
+| § 3 | 08.02.2023 | 01.08.2023 | Titel geändert | KB 11.02.2023 |
+| § 3 Abs. 1 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
+| § 3 Abs. 2 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
 | § 5 Abs. 2 | 07.12.2011 | 06.06.2012 | geändert | - |
 | § 6 Abs. 1 | 17.10.2012 | 01.02.2013 | geändert | - |
+| § 6 Abs. 1 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
 | § 7 Abs. 1, lit. d) | 17.10.2012 | 01.02.2013 | geändert | - |
 | § 8 Abs. 3, lit. e) | 07.12.2011 | 06.06.2012 | geändert | - |
 | § 8 Abs. 3, lit. f) | 07.12.2011 | 06.06.2012 | geändert | - |
@@ -555,6 +582,7 @@ KB 05.07.2006
 | § 12 | 17.10.2012 | 01.02.2013 | totalrevidiert | - |
 | § 13 | 07.12.2011 | 06.06.2012 | totalrevidiert | - |
 | § 13 Abs. 2 | 09.09.2015 | 13.09.2015 | geändert | - |
+| § 13 Abs. 2 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
 | § 14 | 05.12.2007 | 01.02.2009 | totalrevidiert | - |
 | § 20 | 17.10.2012 | 01.02.2013 | Titel geändert | - |
 | § 20 Abs. 1 | 17.10.2012 | 01.02.2013 | geändert | - |
@@ -563,6 +591,8 @@ KB 05.07.2006
 | § 26 Abs. 1 | 29.06.2016 | 03.07.2016 | geändert | KB 02.07.2016 |
 | § 26 Abs. 2 | 17.10.2012 | 01.02.2013 | geändert | - |
 | § 26 Abs. 3 | 12.11.2008 | 01.02.2009 | eingefügt | - |
+| § 27 | 08.02.2023 | 01.08.2023 | Titel geändert | KB 11.02.2023 |
+| § 27 Abs. 1 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
 | § 28 | 29.06.2016 | 03.07.2016 | Titel geändert | KB 02.07.2016 |
 | § 28 Abs. 1 | 29.06.2016 | 03.07.2016 | geändert | KB 02.07.2016 |
 | § 29 Abs. 1 | 29.06.2016 | 03.07.2016 | geändert | KB 02.07.2016 |
@@ -571,7 +601,12 @@ KB 05.07.2006
 | § 30 Abs. 2 | 17.10.2012 | 01.02.2013 | geändert | - |
 | § 30a | 07.12.2011 | 06.06.2012 | eingefügt | - |
 | § 30a Abs. 2 | 09.09.2015 | 13.09.2015 | geändert | - |
+| § 39 Abs. 1 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
+| § 39 Abs. 3 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
+| § 39 Abs. 5 | 08.02.2023 | 01.08.2023 | eingefügt | KB 11.02.2023 |
+| § 40 Abs. 1 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
 | § 40 Abs. 2 | 09.09.2015 | 13.09.2015 | geändert | - |
+| § 40 Abs. 3 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
 | § 42a | 12.11.2008 | 01.02.2009 | eingefügt | - |
 | § 43a | 11.05.2011 | 01.02.2013 | eingefügt | - |
 | § 44 Abs. 1 | 11.05.2011 | 01.02.2013 | geändert | - |
@@ -583,6 +618,7 @@ KB 05.07.2006
 | § 48 | 12.11.2008 | 01.02.2009 | aufgehoben | - |
 | § 50 Abs. 1 | 29.06.2016 | 03.07.2016 | geändert | KB 02.07.2016 |
 | § 51 Abs. 1 | 29.06.2016 | 03.07.2016 | geändert | KB 02.07.2016 |
+| § 52 Abs. 1 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
 | § 54 Abs. 1 | 11.05.2011 | 01.02.2013 | geändert | - |
 | § 55 | 09.09.2015 | 13.09.2015 | totalrevidiert | - |
 
