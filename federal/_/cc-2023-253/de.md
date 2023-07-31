@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/253"
 title: "Verordnung des BLV vom 25. Mai 2023 über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza"
 lang: "de"
-version: "2023-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/253/20230527/de/xml/fedlex-data-admin-ch-eli-cc-2023-253-20230527-de-xml-2.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/253/20230801/de/xml/fedlex-data-admin-ch-eli-cc-2023-253-20230801-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV<br>über Massnahmen zur Verhinderung<br>der Weiterverbreitung der Aviären Influenza
 
-vom 25. Mai 2023 (Stand am 27. Mai 2023)
+vom 25. Mai 2023 (Stand am 1. August 2023)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -36,9 +36,9 @@ verordnet:
 
 Das Beobachtungsgebiet umfasst die ganze Schweiz sowie die Enklave Büsingen.
 
-###### Art. 3 Kontrollgebiet
+###### Art. 3[^3] Kontrollgebiet
 
-Der Umfang von Kontrollgebieten um Brutgebiete, die ein Risiko für Geflügelhaltungen darstellen, beträgt in der Regel 1 km.
+Der Umfang von Kontrollgebieten um Orte, die ein Risiko für Geflügelhaltungen darstellen, beträgt in der Regel 1 km.
 
 # 3. Abschnitt: Massnahmen
 
@@ -73,7 +73,11 @@ Auf Anordnung des BLV sorgt die Kantonstierärztin oder der Kantonstierarzt daf�
 
 ###### Art. 8
 
-Diese Verordnung tritt am 27. Mai 2023 in Kraft und gilt bis zum 31. Juli 2023.
+<sup>1</sup> Diese Verordnung tritt am 27. Mai 2023 in Kraft und gilt bis zum 31. Juli 2023.
+
+<sup>2</sup> Die Geltungsdauer dieser Verordnung wird bis zum 15. Oktober 2023 verlängert.[^4]
 
 [^1]: SR 916.40
 [^2]: SR 916.401
+[^3]: Fassung gemäss Ziff. I der V vom 25. Juli 2023 des BLV, in Kraft seit 1. Aug. 2023 (AS 2023 416).
+[^4]: Eingefügt durch Ziff. I der V vom 25. Juli 2023 des BLV, in Kraft seit 1. Aug. 2023 (AS 2023 416).

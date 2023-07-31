@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/253"
 title: "Ordonnance de l’OSAV du 25 mai 2023 instituant des mesures destinées à prévenir la propagation de l’influenza aviaire"
 lang: "fr"
-version: "2023-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/253/20230527/fr/xml/fedlex-data-admin-ch-eli-cc-2023-253-20230527-fr-xml-2.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/253/20230801/fr/xml/fedlex-data-admin-ch-eli-cc-2023-253-20230801-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance de l’OSAV<br>instituant des mesures destinées à prévenir la propagation de l’influenza aviaire
 
-du 25 mai 2023 (État le 27 mai 2023)
+du 25 mai 2023 (État le 1<sup>er</sup> août 2023)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -36,9 +36,9 @@ arrête:
 
 La région d’observation englobe toute la Suisse et l’enclave de Büsingen.
 
-###### Art. 3 Région de contrôle
+###### Art. 3[^3] Région de contrôle
 
-Le rayon des régions de contrôle est en règle générale de 1 km autour des nichoirs présentant un risque pour des unités d’élevage de volailles.
+Le rayon des régions de contrôle est en règle générale de 1 km autour des lieux présentant un risque pour des unités d’élevage de volailles.
 
 # Section 3 Mesures
 
@@ -73,7 +73,11 @@ Sur ordre de l’OSAV, le vétérinaire cantonal veille à ce qu’un dépistage
 
 ###### Art. 8
 
-La présente ordonnance entre en vigueur le 27 mai 2023 et a effet jusqu’au 31 juillet 2023.
+<sup>1</sup> La présente ordonnance entre en vigueur le 27 mai 2023 et a effet jusqu’au 31 juillet 2023.
+
+<sup>2</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 15 octobre 2023.[^4]
 
 [^1]: RS 916.40
 [^2]: RS 916.401
+[^3]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 25 juil. 2023, en vigueur depuis le 1er août 2023 (RO 2023 416).
+[^4]: Introduit par le ch. I de l’O de l’OSAV du 25 juil. 2023, en vigueur depuis le 1er août 2023 (RO 2023 416).
