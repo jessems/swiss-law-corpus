@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZH"
 number: "414.253.411"
-title: "Studienordnung für die Bachelorstudiengänge Kommunikation, Mehrsprachige Kommunikation und Sprachliche Integration – Deutsch als Fremd- und Zweitsprache an der Zürcher Hochschule für Angewandte Wissenschaften"
+title: "Studienordnung für die Bachelorstudiengänge Kommunikation und Medien, Mehrsprachige Kommunikation und Sprachliche Integration – Deutsch als Fremd- und Zweitsprache an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2023-04-01"
-source: "https://zh.odat.ch/cc/414.253.411-120.html"
+version: "2023-08-01"
+source: "https://zh.odat.ch/cc/414.253.411-122.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23660"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -116,17 +116,17 @@ Das Bachelordiplom wird erteilt, wenn
 
 - a. die Assessmentstufe und das Hauptstudium bestanden sind und b.[^6] 180 ECTS-Credits erreicht sind.
 
-###### § 17 Abschlussnote
+###### § 17 Abschlussnote – a. Allgemein
 
-<sup>1</sup> Die Abschlussnote setzt sich aus den Noten der promotionsrelevanten Module im Assessment und im Hauptstudium zusammen.[^8]
+<sup>1</sup> Die Abschlussnote setzt sich aus den Noten der gemäss Anhang relevanten Module im Assessment und im Hauptstudium zusammen.[^8]
 
 <sup>2</sup> Die Modulnoten werden nach Credits gewichtet.
 
-###### § 17a[^9] Überzählige Credits aus Wahlpflichtmodulen
+###### § 17a[^9] b. Credits aus Wahlpflichtmodulen
 
 <sup>1</sup> Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
 
-<sup>2</sup> Die Studiengangleitung regelt,
+<sup>2</sup> Der Anhang regelt:[^8]
 
 - a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich ist,
 - b. wie die Studierenden bei der Wahl der Module bestimmen, welche Wahlpflichtmodule überzählig sind.
@@ -210,11 +210,12 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^5]: Aufgehoben durch B vom 24. September 2020 (OS 76, 7; ABl 2020-11-20). In Kraft seit 1. April 2021.
 [^6]: Fassung gemäss B vom 24. September 2020 (OS 76, 7; ABl 2020-11-20). In Kraft seit 1. April 2021.
 [^7]: Fassung gemäss B vom 20. März 2014 (OS 69, 285; ABl 2014-04-25). In Kraft seit 1. August 2014.
-[^8]: Fassung gemäss B vom 9. Mai 2019 (OS 74, 496; ABl 2019-07-26). In Kraft seit 1. Oktober 2019.
+[^8]: Fassung gemäss B vom 7. Juli 2022 (OS 77, 564; ABl 2022-10-28). In Kraft seit 1. April 2023.
 [^9]: Eingefügt durch B vom 9. Mai 2019 (OS 74, 496; ABl 2019-07-26). In Kraft seit 1. Oktober 2019.
 [^10]: Fassung gemäss B vom 26. August 2010 (OS 65, 699; ABl 2010, 2118). In Kraft seit 1. Januar 2011.
 [^11]: Eingefügt durch B vom 24. September 2020 (OS 76, 7; ABl 2020-11-20). In Kraft seit 1. April 2021.
 [^12]: Eingefügt durch B vom 7. Juli 2022 (OS 77, 564; ABl 2022-10-28). In Kraft seit 1. Januar 2023.
 [^13]: Eingefügt durch B vom 20. März 2014 (OS 69, 285; ABl 2014-04-25). In Kraft seit 1. August 2014.
 [^14]: Fassung gemäss B vom 30. Oktober 2014 (OS 70, 13; ABl 2014-12-19). In Kraft seit 1. April 2015.
-[^15]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 504; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^15]: Fassung gemäss B vom 9. Mai 2019 (OS 74, 496; ABl 2019-07-26). In Kraft seit 1. Oktober 2019.
+[^16]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 504; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
