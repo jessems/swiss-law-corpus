@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/588"
 title: "Ordonnance du 21 septembre 2018 sur les médicaments (OMéd)"
 short: "OMéd"
 lang: "fr"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20230601/fr/xml/fedlex-data-admin-ch-eli-cc-2018-588-20230601-fr-xml-2.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20230801/fr/xml/fedlex-data-admin-ch-eli-cc-2018-588-20230801-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les médicaments
 
 (OMéd)
 
-du 21 septembre 2018 (État le 1<sup>er</sup> juin 2023)
+du 21 septembre 2018 (État le 1<sup>er</sup> août 2023)
 
 Le Conseil fédéral suisse,
 
@@ -373,9 +373,9 @@ Si une nouvelle indication, un nouveau mode d’administration, une nouvelle for
 
 <sup>3</sup> Toute modification apportée au procédé doit être soumise au préalable à l’approbation de Swissmedic.
 
-###### Art. 32 Procédés pour la fabrication de transplants non standardisés
+###### Art. 32[^20] Procédés pour la fabrication de transplants non standardisés
 
-Les transplants non standardisés dont le procédé de fabrication peut être standardisé ne peuvent être mis sur le marché que si le procédé a été autorisé par Swissmedic.
+Les transplants non standardisés dont le procédé de fabrication peut être standardisé ne peuvent être mis sur le marché ou utilisés pour une transplantation autologue que si le procédé a été autorisé par Swissmedic.
 
 ###### Art. 33 Procédés pour la fabrication de médicaments non standardisés
 
@@ -478,7 +478,7 @@ Pour la classification dans une catégorie de remise, il tient compte en particu
 
 <sup>4</sup> Il publie sur son site Internet la liste des principes actifs contenus dans les médicaments qu’il a autorisés. Cette liste répertorie également la catégorie de remise des médicaments.
 
-<sup>5</sup> Les stupéfiants et les substances psychotropes sont soumis aux dispositions particulières de l’ordonnance du 25 mai 2011 sur le contrôle des stupéfiants[^20].
+<sup>5</sup> Les stupéfiants et les substances psychotropes sont soumis aux dispositions particulières de l’ordonnance du 25 mai 2011 sur le contrôle des stupéfiants[^21].
 
 ## Section 2 Catégories de médicaments soumis à ordonnance
 
@@ -549,7 +549,7 @@ Les pharmaciens peuvent, sans présentation d’une ordonnance, remettre les mé
 
 ###### Art. 46 Médicaments prescrits par des chiropraticiens (art. 24, al. 1, let. a, ch. 1, LPTh)
 
-Les pharmaciens peuvent remettre les médicaments visés à l’art. 4, let. b, de l’ordonnance du 29 septembre 1995 sur les prestations de l’assurance des soins[^21] qui ont été prescrits par un chiropraticien.
+Les pharmaciens peuvent remettre les médicaments visés à l’art. 4, let. b, de l’ordonnance du 29 septembre 1995 sur les prestations de l’assurance des soins[^22] qui ont été prescrits par un chiropraticien.
 
 ###### Art. 47 Remise en personne
 
@@ -571,7 +571,7 @@ Les informations suivantes doivent être consignées:
 - d. date de la remise;
 - e. informations justifiant la décision de remise.
 
-<sup>3</sup> Si les informations sont enregistrées dans le dossier électronique du patient selon la loi fédérale du 19 juin 2015 sur le dossier électronique du patient (LDEP)[^22], les formats d’échange prévus par le Département fédéral de l’intérieur (DFI) en vertu de l’art. 10, al. 3, let. b, de l’ordonnance du 22 mars 2017 sur le dossier électronique du patient (ODEP)[^23] doivent être respectés.
+<sup>3</sup> Si les informations sont enregistrées dans le dossier électronique du patient selon la loi fédérale du 19 juin 2015 sur le dossier électronique du patient (LDEP)[^23], les formats d’échange prévus par le Département fédéral de l’intérieur (DFI) en vertu de l’art. 10, al. 3, let. b, de l’ordonnance du 22 mars 2017 sur le dossier électronique du patient (ODEP)[^24] doivent être respectés.
 
 ###### Art. 49 Remise par les professionnels de la médecine complémentaire
 
@@ -589,7 +589,7 @@ Le canton peut autoriser les conseillers des services de planification familiale
 
 L’ordonnance d’un médecin ou d’un chiropraticien prescrivant un médicament à usage humain doit contenir au moins les données suivantes:
 
-- a. nom, prénom et adresse du cabinet médical de la personne qui rédige l’ordonnance ainsi que son numéro d’identification inscrit dans le registre des professions médicales (GLN)[^24];
+- a. nom, prénom et adresse du cabinet médical de la personne qui rédige l’ordonnance ainsi que son numéro d’identification inscrit dans le registre des professions médicales (GLN)[^25];
 - b. signature légalement valable de la personne qui rédige l’ordonnance;
 - c. nom, prénom, date de naissance et sexe du patient;
 - d. date de rédaction de l’ordonnance;
@@ -601,7 +601,7 @@ L’ordonnance d’un médecin ou d’un chiropraticien prescrivant un médicame
 
 <sup>3</sup> Les al. 1 et 2 s’appliquent par analogie aux ordonnances d’autres professionnels de la santé prescrivant des médicaments à usage humain.
 
-<sup>4</sup> Si l’ordonnance électronique est enregistrée dans le dossier électronique du patient au sens de la LDEP[^25], les formats d’échange prévus par le DFI en vertu de l’art. 10, al. 3, let. b, ODEP[^26] doivent être respectés.
+<sup>4</sup> Si l’ordonnance électronique est enregistrée dans le dossier électronique du patient au sens de la LDEP[^26], les formats d’échange prévus par le DFI en vertu de l’art. 10, al. 3, let. b, ODEP[^27] doivent être respectés.
 
 # Chapitre 5 Administration de médicaments soumis à ordonnance
 
@@ -618,7 +618,7 @@ Outre les personnes exerçant une profession médicale, les personnes des catég
 - c. les chiropraticiens diplômés;
 - d. les titulaires d’un diplôme d’ambulancier ES;
 - e. les personnes visées à l’art. 49;
-- f.[^27] les titulaires d’un *Bachelor of science*(HES) d’optométriste.
+- f.[^28] les titulaires d’un *Bachelor of science*(HES) d’optométriste.
 
 <sup>3</sup> Le canton précise les médicaments que les personnes visées à l’al. 2 peuvent administrer.
 
@@ -630,7 +630,7 @@ Le canton peut autoriser les médecins-dentistes au bénéfice d’une autorisat
 
 # Chapitre 6 Restrictions à la distribution
 
-###### Art. 54[^28]
+###### Art. 54[^29]
 
 Le titulaire de l’autorisation ne peut distribuer les médicaments immunologiques à usage vétérinaire, à l’exception des allergènes, qu’aux vétérinaires ou aux autorités compétentes.
 
@@ -652,7 +652,7 @@ De surcroît, le requérant doit, à l’aide d’un système d’assurance-qual
 - f. le patient a été informé du fait qu’il doit prendre contact avec son médecin traitant si des problèmes surgissent en relation avec le médicament envoyé, et que
 - g. les conseils ont été fournis dans les règles de l’art par un professionnel de la santé.
 
-<sup>3</sup> Les exigences concernant la prescription, la remise et l’utilisation de médicaments vétérinaires doivent être respectées conformément à l’ordonnance du 18 août 2004 sur les médicaments vétérinaires[^29].
+<sup>3</sup> Les exigences concernant la prescription, la remise et l’utilisation de médicaments vétérinaires doivent être respectées conformément à l’ordonnance du 18 août 2004 sur les médicaments vétérinaires[^30].
 
 ###### Art. 56 Liste des pharmacies disposant d’une autorisation
 
@@ -705,7 +705,7 @@ De plus, il contrôle régulièrement, en vertu de l’art. 58, al. 2, LPTh, si 
 
 <sup>1</sup> Swissmedic peut en tout temps effectuer des inspections axées sur le produit, s’il le juge nécessaire.
 
-<sup>2</sup> Les inspections à l’étranger et les attributions des inspecteurs sont régies par les art. 60, al. 2 et 3, et 62 OAMéd[^30].
+<sup>2</sup> Les inspections à l’étranger et les attributions des inspecteurs sont régies par les art. 60, al. 2 et 3, et 62 OAMéd[^31].
 
 ## Section 2 Rapport périodique sur la sécurité et le rapport bénéfice-risque des médicaments
 
@@ -713,9 +713,9 @@ De plus, il contrôle régulièrement, en vertu de l’art. 58, al. 2, LPTh, si 
 
 <sup>1</sup> Le titulaire d’une autorisation pour un médicament contenant un principe actif nouveau ou contenant un biosimilaire doit remettre à Swissmedic, périodiquement et spontanément pendant les quatre ans suivant l’octroi de l’autorisation, un rapport actualisé sur la sécurité et le rapport bénéfice-risque du médicament.
 
-<sup>1bis</sup> Pour les médicaments vétérinaires, le rapport actualisé visé à l’al. 1 peut être soumis sous la forme d’un rapport annuel présentant les résultats et les conclusions du bilan bénéfice-risque ainsi que les références à la littérature scientifique pertinente, qui sont consignés dans la base de données sur la pharmacovigilance de l’Union européenne dans le cadre du processus de gestion des signaux.[^31]
+<sup>1bis</sup> Pour les médicaments vétérinaires, le rapport actualisé visé à l’al. 1 peut être soumis sous la forme d’un rapport annuel présentant les résultats et les conclusions du bilan bénéfice-risque ainsi que les références à la littérature scientifique pertinente, qui sont consignés dans la base de données sur la pharmacovigilance de l’Union européenne dans le cadre du processus de gestion des signaux.[^32]
 
-<sup>2</sup> Les rapports doivent être établi conformément aux bonnes pratiques de vigilance reconnues désignées à l’annexe 3.[^32]
+<sup>2</sup> Les rapports doivent être établi conformément aux bonnes pratiques de vigilance reconnues désignées à l’annexe 3.[^33]
 
 ## Section 3 Vigilance
 
@@ -743,7 +743,7 @@ Le fabricant ou le titulaire de l’autorisation doit déclarer à Swissmedic:
 - a. les défauts de qualité constatés en Suisse;
 - b. les défauts de qualité constatés à l’étranger pouvant concerner des lots mis sur le marché en Suisse.
 
-<sup>7</sup> Pour les produits sanguins labiles, la déclaration des défauts de qualité est régie par l’art. 37 OAMéd[^33].
+<sup>7</sup> Pour les produits sanguins labiles, la déclaration des défauts de qualité est régie par l’art. 37 OAMéd[^34].
 
 ###### Art. 62 Délais de déclaration
 
@@ -766,7 +766,7 @@ Les signaux de sécurité doivent être déclarés après la constatation:
 
 <sup>3</sup> Les défauts de qualité constatés en Suisse ou à l’étranger au sens de l’art. 61, al. 6, doivent être déclarés à Swissmedic immédiatement et au plus tard dans les 15 jours suivant la constatation.
 
-###### Art. 62a[^34] Obligation de déclarer tout soupçon de trafic illégal
+###### Art. 62a[^35] Obligation de déclarer tout soupçon de trafic illégal
 
 Quiconque fabrique ou met sur le marché des médicaments est tenu de déclarer à Swissmedic sans tarder, mais au plus tard dans un délai de cinq jours, tout soupçon de trafic illégal, commis par des tiers, ayant un rapport avec son activité, l’un de ses produits ou un composant de ceux-ci.
 
@@ -795,7 +795,7 @@ L’obligation de déclarer les événements et les effets indésirables liés �
 
 <sup>2</sup> L’organe visé à l’al. 1 doit garantir que les informations à déclarer sont transmises à Swissmedic conformément aux dispositions en vigueur. Il doit fournir à Swissmedic, dans les délais fixés par celui-ci, des réponses complètes sur les risques liés à l’emploi des médicaments concernés.
 
-<sup>3</sup> Le titulaire de l’autorisation ou le fabricant désigne un responsable technique qualifié chargé d’assumer l’obligation de déclarer les effets indésirables de médicaments. Il peut déléguer cette tâche à une tierce personne qualifiée. Les exigences auxquelles doit satisfaire celle-ci sont définies à l’art. 12, al. 1, let. d et 2, OAMéd[^35].
+<sup>3</sup> Le titulaire de l’autorisation ou le fabricant désigne un responsable technique qualifié chargé d’assumer l’obligation de déclarer les effets indésirables de médicaments. Il peut déléguer cette tâche à une tierce personne qualifiée. Les exigences auxquelles doit satisfaire celle-ci sont définies à l’art. 12, al. 1, let. d et 2, OAMéd[^36].
 
 <sup>4</sup> Les établissements qui utilisent des produits sanguins labiles mettent en place à cet effet un système d’assurance-qualité conformément à l’état des connaissances scientifiques et techniques. Ils désignent un responsable chargé d’assumer l’obligation de déclarer.
 
@@ -811,7 +811,7 @@ L’obligation de déclarer les événements et les effets indésirables liés �
 
 <sup>1</sup> Le requérant doit s’assurer que les programmes d’essais, la réalisation des différents essais, les méthodes appliquées et l’évaluation des résultats correspondent à l’état des connaissances scientifiques et techniques.
 
-<sup>2</sup> Les essais non cliniques visant à établir les propriétés ou la sécurité de l’objet testé doivent être réalisés selon les principes de bonnes pratiques de laboratoire conformément à l’ordonnance du 18 mai 2005 sur les bonnes pratiques de laboratoire[^36].
+<sup>2</sup> Les essais non cliniques visant à établir les propriétés ou la sécurité de l’objet testé doivent être réalisés selon les principes de bonnes pratiques de laboratoire conformément à l’ordonnance du 18 mai 2005 sur les bonnes pratiques de laboratoire[^37].
 
 <sup>3</sup> Les dispositions de l’al. 2 ne sont pas applicables aux essais d’efficacité.
 
@@ -945,19 +945,19 @@ Swissmedic peut préciser les exigences techniques et les modalités nécessaire
 
 <sup>2</sup> Il procède aux adaptations susceptibles de créer des entraves techniques au commerce en accord avec le Département fédéral de l’économie, de la formation et de la recherche.
 
-<sup>3</sup> L’annexe 1 est mise à jour après consultation de la Commission des produits radiopharmaceutiques, conformément à l’art. 32 de l’ordonnance du 22 juin 1994 sur la radioprotection[^37].
+<sup>3</sup> L’annexe 1 est mise à jour après consultation de la Commission des produits radiopharmaceutiques, conformément à l’art. 32 de l’ordonnance du 22 juin 1994 sur la radioprotection[^38].
 
 <sup>4</sup> Le DFI peut faire appel à des experts pour adapter l’annexe 2.
 
-###### Art. 80[^38]
+###### Art. 80[^39]
 
 ###### Art. 81 Collaboration de l’Office fédéral de l’environnement
 
 <sup>1</sup> Avant la première autorisation d’un principe actif pour un médicament vétérinaire, il y a lieu d’obtenir l’accord de l’Office fédéral de l’environnement (OFEV). Pour l’exécution des autres dispositions, l’OFEV est consulté en cas d’incidence particulière sur l’environnement ou s’il en fait la demande.
 
-<sup>2</sup> Avant la première utilisation d’un principe actif pour un médicament à usage humain, il y a lieu d’évaluer les risques pour l’environnement. L’évaluation s’effectue selon le guide du 1<sup>er</sup> juin 2006 pour l’évaluation du risque environnemental des médicaments à usage humain de l’EMA[^39]. L’OFEV est consulté en cas d’incidence particulière sur l’environnement ou s’il en fait la demande.
+<sup>2</sup> Avant la première utilisation d’un principe actif pour un médicament à usage humain, il y a lieu d’évaluer les risques pour l’environnement. L’évaluation s’effectue selon le guide du 1<sup>er</sup> juin 2006 pour l’évaluation du risque environnemental des médicaments à usage humain de l’EMA[^40]. L’OFEV est consulté en cas d’incidence particulière sur l’environnement ou s’il en fait la demande.
 
-<sup>3</sup> Pour l’exécution des dispositions concernant des médicaments contenant des OGM, la collaboration est régie par l’ordonnance du 10 septembre 2008 sur la dissémination dans l’environnement[^40].
+<sup>3</sup> Pour l’exécution des dispositions concernant des médicaments contenant des OGM, la collaboration est régie par l’ordonnance du 10 septembre 2008 sur la dissémination dans l’environnement[^41].
 
 ###### Art. 82 Communication de données
 
@@ -997,7 +997,7 @@ L’exclusivité des données prévue à l’art. 11*b* LPTh est octroyée uniqu
 
 ###### Art. 89 Droguistes sans diplôme fédéral
 
-Les droguistes non titulaires d’un diplôme fédéral qui, au 1<sup>er</sup> janvier 2019, étaient habilités à remettre des médicaments de la catégorie de remise D en vertu de l’art. 44*c* de l’ordonnance du 17 octobre 2001 sur les médicaments[^41] peuvent remettre ces médicaments jusqu’au 1<sup>er</sup> janvier 2024.
+Les droguistes non titulaires d’un diplôme fédéral qui, au 1<sup>er</sup> janvier 2019, étaient habilités à remettre des médicaments de la catégorie de remise D en vertu de l’art. 44*c* de l’ordonnance du 17 octobre 2001 sur les médicaments[^42] peuvent remettre ces médicaments jusqu’au 1<sup>er</sup> janvier 2024.
 
 ## Section 3 Entrée en vigueur
 
@@ -1055,7 +1055,7 @@ Annexe 2
 
 (art. 45, al. 2)
 
-# Indications et médicaments visés à l’art. 45, al. 1, let. a<sup>[^42]</sup>
+# Indications et médicaments visés à l’art. 45, al. 1, let. a<sup>[^43]</sup>
 
 Annexe 3
 
@@ -1065,16 +1065,16 @@ Annexe 3
 
 - 1.
   Les directives suivantes s’appliquent en tant que règles de bonnes pratiques de vigilance dans le domaine des médicaments à usage humain:
-  - a. pour le plan de gestion des risques : ligne directrice E2E de la Conférence internationale sur l’harmonisation (ICH) dans sa version du 18 novembre 2004[^43], directive de l’EMA du 31 mars 2017 (*Guideline on good pharmacovigilance practices* [GVP] – Module V.A und V.B, EMA/838713/2011 Rev 2)[^44];
-  - b. pour le rapport périodique sur la sécurité du médicament et le rapport bénéfice-risque: ligne directrice E2C (R2) de l’ICH dans sa version du 17 décembre 2012[^45];
-  - c. pour les déclarations d’effets indésirables présumés d’un médicament: ligne directrice E2B (R2) de l’ICH dans sa version du 5 février 2001[^46], ligne directrice E2B (R3) de l’ICH dans sa version du 10 novembre 2016[^47], ligne directrice E2D de l’ICH dans sa version du 1<sup>er</sup> novembre 2003[^48];
-  - d. pour le système de déclaration: la directive de l’EMA du 2 juillet 2012[^49] (Guideline on good pharmacovigilance practices [GVP] – Module I, EMA/541760/2011);
-  - e. pour la pharmacovigilance: directive de la Food and Drug Administration (FDA) de mars 2005 (Good Pharmacovigilance Practices and Pharmacoepidemiologic Assessment)[^50].
+  - a. pour le plan de gestion des risques : ligne directrice E2E de la Conférence internationale sur l’harmonisation (ICH) dans sa version du 18 novembre 2004[^44], directive de l’EMA du 31 mars 2017 (*Guideline on good pharmacovigilance practices* [GVP] – Module V.A und V.B, EMA/838713/2011 Rev 2)[^45];
+  - b. pour le rapport périodique sur la sécurité du médicament et le rapport bénéfice-risque: ligne directrice E2C (R2) de l’ICH dans sa version du 17 décembre 2012[^46];
+  - c. pour les déclarations d’effets indésirables présumés d’un médicament: ligne directrice E2B (R2) de l’ICH dans sa version du 5 février 2001[^47], ligne directrice E2B (R3) de l’ICH dans sa version du 10 novembre 2016[^48], ligne directrice E2D de l’ICH dans sa version du 1<sup>er</sup> novembre 2003[^49];
+  - d. pour le système de déclaration: la directive de l’EMA du 2 juillet 2012[^50] (Guideline on good pharmacovigilance practices [GVP] – Module I, EMA/541760/2011);
+  - e. pour la pharmacovigilance: directive de la Food and Drug Administration (FDA) de mars 2005 (Good Pharmacovigilance Practices and Pharmacoepidemiologic Assessment)[^51].
 - 2.
   Les directives suivantes s’appliquent en tant que règles de bonnes pratiques de vigilance dans le domaine des médicaments vétérinaires:
-  - a. pour le rapport périodique sur la sécurité du médicament: ligne directrice VICH GL29 (Pharmacovigilance) de la Conférence internationale sur l’harmonisation dans le domaine des médicaments vétérinaires (VICH) dans sa version de juin 2006[^51];
-  - a<sup>bis</sup>. pour le rapport périodique sur la sécurité des médicaments vétérinaires sous forme d’un rapport annuel: règlement d’exécution (UE) 2021/1281[^52];
-  - b. pour la pharmacovigilance: ligne directrice VICH GL 24 (Pharmocovigilance) de la VICH dans sa version d’octobre 2007[^53].
+  - a. pour le rapport périodique sur la sécurité du médicament: ligne directrice VICH GL29 (Pharmacovigilance) de la Conférence internationale sur l’harmonisation dans le domaine des médicaments vétérinaires (VICH) dans sa version de juin 2006[^52];
+  - a<sup>bis</sup>. pour le rapport périodique sur la sécurité des médicaments vétérinaires sous forme d’un rapport annuel: règlement d’exécution (UE) 2021/1281[^53];
+  - b. pour la pharmacovigilance: ligne directrice VICH GL 24 (Pharmocovigilance) de la VICH dans sa version d’octobre 2007[^54].
 
 Annexe 4
 
@@ -1137,15 +1137,15 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 17 octobre 2001 sur les médicaments[^54];
-- 2. l’ordonnance du 28 septembre 2001 sur le personnel de l’Institut suisse des produits thérapeutiques[^55];
-- 3. l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut suisse des produits thérapeutiques[^56].
+- 1. l’ordonnance du 17 octobre 2001 sur les médicaments[^55];
+- 2. l’ordonnance du 28 septembre 2001 sur le personnel de l’Institut suisse des produits thérapeutiques[^56];
+- 3. l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut suisse des produits thérapeutiques[^57].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^57]
+…[^58]
 
 [^1]: RS 812.21
 [^2]: RS 814.01
@@ -1166,41 +1166,42 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^17]: Introduite par le ch. I 2 de l’O du 12 janv. 2022 portant adaptation d’ordonnances au nouveau droit européen sur les médicaments vétérinaires, en vigueur depuis le 28 janv. 2022 (RO 2022 16).
 [^18]: Règlement (UE) 2019/6 du Parlement européen et du Conseil du 11 décembre 2018 relatif aux médicaments vétérinaires et abrogeant la directive 2001/82/CE; version du JO L 4 du 7.1.2019, p. 43.
 [^19]: Nouvelle teneur selon le ch. I 2 de l’O du 12 janv. 2022 portant adaptation d’ordonnances au nouveau droit européen sur les médicaments vétérinaires, en vigueur depuis le 28 janv. 2022 (RO 2022 16).
-[^20]: RS 812.121.1
-[^21]: RS 832.112.31
-[^22]: RS 816.1
-[^23]: RS 816.11
-[^24]: GLN = Global Location Number
-[^25]: RS 816.1
-[^26]: RS 816.11
-[^27]: Introduite par le ch. I de l’O du 25 janv. 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 41).
-[^28]: Nouvelle teneur selon l’annexe 8 ch. II 3 de l’O du 14 nov. 2018 sur les autorisations dans le domaine des médicaments, en vigueur depuis le 1er janv. 2019 (RO 2018 5029).
-[^29]: RS 812.212.27
-[^30]: RS 812.212.1. Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
-[^31]: Introduit par le ch. I 2 de l’O du 12 janv. 2022 portant adaptation d’ordonnances au nouveau droit européen sur les médicaments vétérinaires, en vigueur depuis le 28 janv. 2022 (RO 2022 16).
-[^32]: Nouvelle teneur selon le ch. I 2 de l’O du 12 janv. 2022 portant adaptation d’ordonnances au nouveau droit européen sur les médicaments vétérinaires, en vigueur depuis le 28 janv. 2022 (RO 2022 16).
-[^33]: RS 812.212.1. Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
-[^34]: Introduit par l’annexe 8 ch. II 3 de l’O du 14 nov. 2018 sur les autorisations dans le domaine des médicaments, en vigueur depuis le 1er janv. 2019 (RO 2018 5029).
-[^35]: RS 812.212.1. Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
-[^36]: RS 813.112.1
-[^37]: RS 814.501
-[^38]: Abrogé par l’annexe ch. 2 de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 723).
-[^39]: EMEA/CHMP/SWP/4447/00 du 1er juin 2006. Ce document peut être obtenu auprès de l’EMA à l’adresse: www.ema.europa.eu.
-[^40]: RS 814.911
-[^41]: Dans la teneur du RO 2004 4037.
-[^42]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/230 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^43]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
+[^20]: Nouvelle teneur selon le ch. III de l’O du 16 juin 2023, en vigueur depuis le 1er aout 2023 (RO 2023 306).
+[^21]: RS 812.121.1
+[^22]: RS 832.112.31
+[^23]: RS 816.1
+[^24]: RS 816.11
+[^25]: GLN = Global Location Number
+[^26]: RS 816.1
+[^27]: RS 816.11
+[^28]: Introduite par le ch. I de l’O du 25 janv. 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 41).
+[^29]: Nouvelle teneur selon l’annexe 8 ch. II 3 de l’O du 14 nov. 2018 sur les autorisations dans le domaine des médicaments, en vigueur depuis le 1er janv. 2019 (RO 2018 5029).
+[^30]: RS 812.212.27
+[^31]: RS 812.212.1. Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
+[^32]: Introduit par le ch. I 2 de l’O du 12 janv. 2022 portant adaptation d’ordonnances au nouveau droit européen sur les médicaments vétérinaires, en vigueur depuis le 28 janv. 2022 (RO 2022 16).
+[^33]: Nouvelle teneur selon le ch. I 2 de l’O du 12 janv. 2022 portant adaptation d’ordonnances au nouveau droit européen sur les médicaments vétérinaires, en vigueur depuis le 28 janv. 2022 (RO 2022 16).
+[^34]: RS 812.212.1. Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
+[^35]: Introduit par l’annexe 8 ch. II 3 de l’O du 14 nov. 2018 sur les autorisations dans le domaine des médicaments, en vigueur depuis le 1er janv. 2019 (RO 2018 5029).
+[^36]: RS 812.212.1. Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
+[^37]: RS 813.112.1
+[^38]: RS 814.501
+[^39]: Abrogé par l’annexe ch. 2 de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 723).
+[^40]: EMEA/CHMP/SWP/4447/00 du 1er juin 2006. Ce document peut être obtenu auprès de l’EMA à l’adresse: www.ema.europa.eu.
+[^41]: RS 814.911
+[^42]: Dans la teneur du RO 2004 4037.
+[^43]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/230 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^44]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
 [^45]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
 [^46]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
 [^47]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
 [^48]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
-[^49]: Le texte de la directive peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
+[^49]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
 [^50]: Le texte de la directive peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
-[^51]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
-[^52]: Règlement d’exécution (UE) 2021/1281 de la Commission du 2 août 2021 portant modalités d’application du règlement (UE) 2019/6 du Parlement européen et du Conseil en ce qui concerne les bonnes pratiques de pharmacovigilance et le format, le contenu et le résumé du dossier permanent du système de pharmacovigilance pour les médicaments vétérinaires; version du JO L 279 du 3.8.2021, p. 15.
-[^53]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
-[^54]: [RO 2001 3420; 2004 4037 I 3, 4057; 2005 2695 II 6; 2007 1961; 2008 4377; 2009 2643; 2010 1295 I 3439, 3863, 4039 I; 2016 277, 1171 I 4; 2017 2787 I II]
-[^55]: [RO 2001 3010; 2006 4705 II 79; 2007 2235; 2008 1919 I; 2015 5019 I 3]
-[^56]: [RO 2001 3025]
-[^57]: Les mod. peuvent être consultées au RO 2018 3577.
+[^51]: Le texte de la directive peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
+[^52]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
+[^53]: Règlement d’exécution (UE) 2021/1281 de la Commission du 2 août 2021 portant modalités d’application du règlement (UE) 2019/6 du Parlement européen et du Conseil en ce qui concerne les bonnes pratiques de pharmacovigilance et le format, le contenu et le résumé du dossier permanent du système de pharmacovigilance pour les médicaments vétérinaires; version du JO L 279 du 3.8.2021, p. 15.
+[^54]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
+[^55]: [RO 2001 3420; 2004 4037 I 3, 4057; 2005 2695 II 6; 2007 1961; 2008 4377; 2009 2643; 2010 1295 I 3439, 3863, 4039 I; 2016 277, 1171 I 4; 2017 2787 I II]
+[^56]: [RO 2001 3010; 2006 4705 II 79; 2007 2235; 2008 1919 I; 2015 5019 I 3]
+[^57]: [RO 2001 3025]
+[^58]: Les mod. peuvent être consultées au RO 2018 3577.
