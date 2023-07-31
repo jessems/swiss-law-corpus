@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.120"
 title: "Dekret über die Mittelschulen"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/193694/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/243833/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1489"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Dekret
 über die Mittelschulen (Mittelschuldekret)
-Vom 20. Oktober 2009 (Stand 1. August 2017)
+Vom 20. Oktober 2009 (Stand 1. August 2023)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 33 des Schulgesetzes vom 17. März 1981 1),
@@ -36,13 +36,13 @@ e)
 Kantonsschule Wohlen,
 f)
 Kantonsschule Zofingen,
-g)
-Aargauische Maturitätsschule für Erwachsene.
+g) * Aargauische Maturitätsschule für Erwachsene,
+h) * Kantonsschule Stein.
 § 2
 Abteilungsbildung
 1
-Das Departement Bildung, Kultur und Sport entscheidet über die Anzahl der an den
-einzelnen Mittelschulen zu führenden Abteilungen pro Klasse.
+Das Departement Bildung, Kultur und Sport entscheidet über die Anzahl der an
+den einzelnen Mittelschulen zu führenden Abteilungen pro Klasse.
 § 3
 Schülermitsprache
 1
@@ -53,7 +53,6 @@ Der Regierungsrat regelt die Mitsprache der Schülerinnen und Schüler.
 SAR 401.100
 
 * Änderungstabellen am Schluss des Erlasses
-2010 S. 61
 
 1
 
@@ -102,7 +101,8 @@ Angebot verlängern.
 § 8
 Religionsunterricht
 1
-Den Landeskirchen werden zur Erteilung des Religionsunterrichts an den Mittelschulen innerhalb der ordentlichen Schulzeit bis zwei Stunden pro Woche und Abteilung eingeräumt und geeignete Unterrichtszimmer unentgeltlich zur Verfügung gestellt. Die Kosten dieses Unterrichts tragen die Landeskirchen.
+Den Landeskirchen werden zur Erteilung des Religionsunterrichts an den Mittelschulen innerhalb der ordentlichen Schulzeit bis zwei Stunden pro Woche und Abteilung eingeräumt und geeignete Unterrichtszimmer unentgeltlich zur Verfügung
+gestellt. Die Kosten dieses Unterrichts tragen die Landeskirchen.
 § 9
 Verpflegung
 1
@@ -141,7 +141,7 @@ Der Regierungsrat regelt je Schultyp die Promotionen, die Zulassung zu den Prüf
 Aufgabe
 1
 Das Gymnasium bereitet auf das Studium an universitären Hochschulen, Fachhochschulen sowie höheren Fachschulen vor. Der Bildungsauftrag wird durch die
-eidgenössischen Vorschriften über die Anerkennung von Maturitätsausweisen 1) umschrieben.
+eidgenössischen Vorschriften über die Anerkennung von Maturitätsausweisen 2) umschrieben.
 § 14
 Dauer
 1
@@ -166,15 +166,15 @@ Der Regierungsrat regelt den Übertritt von der Fachmittelschule ans Gymnasium. 
 Aufgabe
 1
 Die Handelsmittelschule vermittelt eine berufliche Grundbildung im kaufmännischen Bereich gemäss Bundesgesetz über die Berufsbildung (Berufsbildungsgesetz,
-BBG) vom 13. Dezember 2002 2) und führt mit der Berufsmaturität zur Fachhochschulreife.
+BBG) vom 13. Dezember 2002 3) und führt mit der Berufsmaturität zur Fachhochschulreife.
 § 19
 Dauer
 1
 Die Ausbildung an der Handelsmittelschule dauert vier Jahre.
 
-1)
-
 2)
+
+3)
 
 4
 
@@ -337,7 +337,8 @@ Dienstleistungen abschliessen.
 § 43
 Schulleitung
 1
-Die Schulleitungen der Mittelschulen gemäss § 1 lit. a–f bestehen je aus einer Rektorin oder einem Rektor, einer Stellvertreterin oder einem Stellvertreter sowie min destens einem weiteren Mitglied. Die Schulleitung der Aargauischen Maturitätsschule für Erwachsene setzt sich aus einer Rektorin oder einem Rektor und einer Stellvertreterin oder einem Stellvertreter zusammen.
+Die Schulleitungen der Mittelschulen gemäss § 1 lit. a–f bestehen je aus einer Rektorin oder einem Rektor, einer Stellvertreterin oder einem Stellvertreter sowie mindestens einem weiteren Mitglied. Die Schulleitung der Aargauischen Maturitätsschule für Erwachsene setzt sich aus einer Rektorin oder einem Rektor und einer
+Stellvertreterin oder einem Stellvertreter zusammen.
 2
 Der Regierungsrat regelt die Aufgaben und Befugnisse der Schulleitungen.
 § 44
@@ -407,8 +408,8 @@ schriftlicher Verweis durch die Schulleitung,
 b)
 Androhung der Wegweisung durch die Schulleitung,
 c)
-Wegweisung aus der Schule durch das Departement Bildung, Kultur und Sport
-auf Antrag der Schulleitung.
+Wegweisung aus der Schule durch das Departement Bildung, Kultur und
+Sport auf Antrag der Schulleitung.
 § 49 *
 
 …
@@ -454,44 +455,59 @@ Inkrafttreten: 1. August 2010
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+20.10.2009
 01.03.2011
 01.03.2011
 01.03.2011
 13.09.2016
 13.09.2016
 13.09.2016
+09.11.2021
+09.11.2021
 
 Inkrafttreten
+01.08.2010
 01.08.2011
 01.07.2011
 01.08.2011
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2023
+01.08.2023
 
 Element
+Erlass
 § 17 Abs. 1
 § 49
 § 51 Abs. 3
 § 4 Abs. 1
 §6
 § 41
+§ 1 Abs. 1, lit. g)
+§ 1 Abs. 1, lit. h)
 
 Änderung
+Erstfassung
 geändert
 aufgehoben
 eingefügt
 geändert
 aufgehoben
 aufgehoben
+geändert
+eingefügt
 
 AGS Fundstelle
+2010 S. 61
 2011/3-18
 2011/3-18
 2011/3-18
 2017/5-08
 2017/5-08
 2017/5-08
+2022/15-03
+2022/15-03
 
 11
 
@@ -499,6 +515,9 @@ AGS Fundstelle
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
+§ 1 Abs. 1, lit. g)
+§ 1 Abs. 1, lit. h)
 § 4 Abs. 1
 §6
 § 17 Abs. 1
@@ -509,6 +528,9 @@ Element
 12
 
 Beschluss
+20.10.2009
+09.11.2021
+09.11.2021
 13.09.2016
 13.09.2016
 01.03.2011
@@ -517,6 +539,9 @@ Beschluss
 01.03.2011
 
 Inkrafttreten
+01.08.2010
+01.08.2023
+01.08.2023
 01.08.2017
 01.08.2017
 01.08.2011
@@ -525,6 +550,9 @@ Inkrafttreten
 01.08.2011
 
 Änderung
+Erstfassung
+geändert
+eingefügt
 geändert
 aufgehoben
 geändert
@@ -533,6 +561,9 @@ aufgehoben
 eingefügt
 
 AGS Fundstelle
+2010 S. 61
+2022/15-03
+2022/15-03
 2017/5-08
 2017/5-08
 2011/3-18
