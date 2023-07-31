@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.100"
 title: "Loi sur l’Université de Neuchâtel"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/226082/fr"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/232277/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12471"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur l’Université de Neuchâtel (LUNE)
 
 État au
-1er janvier 2017
+1er août 2023
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d’État, du 12 août 2016,
@@ -57,8 +57,8 @@ leur mise en valeur au sein de la société.
 Autres missions
 
 Art. 3 Dans le respect de ses missions fondamentales, l’Université :
-a) contribue au développement culturel, social, scientifique et économique de
-la société ;
+a) contribue au développement culturel, social, scientifique et économique de la
+société ;
 b) contribue à la formation continue de niveau supérieur ;
 c) encourage l’innovation et le transfert de connaissances ;
 d) favorise l’enseignement et la recherche pluridisciplinaires ;
@@ -118,20 +118,20 @@ La langue officielle de l’Université est le français.
 
 1
 
-L’Université décide en quelles autres langues des enseignements peuvent
-être donnés, des examens effectués et des travaux présentés en son sein.
+L’Université décide en quelles autres langues des enseignements peuvent être
+donnés, des examens effectués et des travaux présentés en son sein.
 2
 
-Elle encourage l’usage des langues nationales et la compréhension des
-valeurs culturelles qu’elles véhiculent, ainsi que les études bilingues.
+Elle encourage l’usage des langues nationales et la compréhension des valeurs
+culturelles qu’elles véhiculent, ainsi que les études bilingues.
 3
 
 CHAPITRE 2
 Valeurs fondamentales et moyens
 Principes
 
-Art. 7 1L’Université contribue à la démocratisation du savoir et promeut
-l’égalité des chances.
+Art. 7 1L’Université contribue à la démocratisation du savoir et promeut l’égalité
+des chances.
 2
 
 Elle accomplit ses missions dans le respect des principes déontologiques,
@@ -165,10 +165,10 @@ Elle se dote d’un plan d’assurance qualité lui permettant de recevoir
 l’accréditation prévue par la législation fédérale.
 3
 
+Le Rectorat informe sur les résultats du contrôle de la qualité de l’enseignement
+et de la recherche dans son rapport de gestion annuel.
 4
 
-Le Rectorat informe sur les résultats du contrôle de la qualité de
-l’enseignement et de la recherche dans son rapport de gestion annuel.
 Collaboration et
 coordination
 
@@ -183,8 +183,8 @@ européen et international de l’enseignement supérieur et de la recherche.
 416.100
 3
 
-Elle collabore avec les hautes écoles spécialisées et pédagogiques, en
-portant une attention particulière et spécifique à celles de l’Arc jurassien.
+Elle collabore avec les hautes écoles spécialisées et pédagogiques, en portant
+une attention particulière et spécifique à celles de l’Arc jurassien.
 4
 
 Elle peut collaborer également avec les milieux économiques, les
@@ -243,8 +243,8 @@ droit de réunion
 
 Art. 14 Les associations universitaires à but non lucratif constituées par les
 corps ou des membres de la communauté universitaire et qui ont déposé leurs
-statuts auprès du Rectorat peuvent obtenir de celui-ci l’autorisation de tenir
-des réunions dans les locaux de l’Université.
+statuts auprès du Rectorat peuvent obtenir de celui-ci l’autorisation de tenir des
+réunions dans les locaux de l’Université.
 
 Services à la
 communauté
@@ -255,8 +255,8 @@ individuels ou collectifs aux membres de la communauté universitaire,
 notamment au corps estudiantin.
 2
 
-Elle prend des mesures pour faciliter la conciliation entre vie professionnelle
-et vie familiale.
+Elle prend des mesures pour faciliter la conciliation entre vie professionnelle et
+vie familiale.
 
 3
 
@@ -285,19 +285,19 @@ contrat de prestations.
 
 5
 
-Il exerce à cet effet toutes les compétences que lui confère la loi. En
-particulier, il approuve les statuts de l’Université.
+Il exerce à cet effet toutes les compétences que lui confère la loi. En particulier,
+il approuve les statuts de l’Université.
 6
 
 Le Conseil peut être appelé à trancher en cas de différend persistant entre
-l’Assemblée de l’Université et le Rectorat en matière d’adoption et
-d’approbation de règlements. Les statuts de l’Université règlent la procédure.
+l’Assemblée de l’Université et le Rectorat en matière d’adoption et d’approbation
+de règlements. Les statuts de l’Université règlent la procédure.
 Si des événements d’une grande portée survenus au sein de la communauté
 universitaire l’exigent, le Conseil peut, d’office ou sur demande, après avoir
-entendu le Conseil d’État et le Rectorat, instituer, à la majorité de ses
-membres, une commission d’enquête chargée d’établir les faits, de réunir les
-moyens de preuve et d’appréciation adéquats, de porter une appréciation et de
-formuler des propositions.
+entendu le Conseil d’État et le Rectorat, instituer, à la majorité de ses membres,
+une commission d’enquête chargée d’établir les faits, de réunir les moyens de
+preuve et d’appréciation adéquats, de porter une appréciation et de formuler des
+propositions.
 7
 
 Composition,
@@ -308,9 +308,10 @@ Art. 17 1Le Conseil est composé de neuf membres nommés par le Conseil
 d’État, pour un mandat de quatre ans, reconductible deux fois.
 2
 
-Cinq de ses membres, externes à la communauté universitaire, sont choisis
-par le Conseil d’État ; les quatre autres, dont un au moins externe à la
-communauté universitaire, sont proposés par l’Assemblée de l’Université (ciaprès : l'Assemblée).
+Cinq de ses membres, externes à la communauté universitaire, sont choisis par
+le Conseil d’État ; les quatre autres, dont un au moins externe à la communauté
+universitaire, sont proposés par l’Assemblée de l’Université (ci-après :
+l'Assemblée).
 L’âge limite des membres du Conseil est fixé à 70 ans révolus au moment de
 leur nomination.
 3
@@ -334,12 +335,12 @@ Le Conseil prend ses décisions à la majorité des voix des membres présents.
 En cas d’égalité, la voix de la présidente ou du président est prépondérante.
 3
 
-Il désigne sa vice-présidente ou son vice-président et nomme les
-commissions nécessaires à l’exécution de ses missions. Pour le surplus, il
-pourvoit librement à son organisation interne.
-Dans les limites du budget de l’Université, le Conseil dispose pour ses
-propres besoins et ceux de son secrétariat des ressources financières
-nécessaires pour mener à bien l’ensemble de ses tâches.
+Il désigne sa vice-présidente ou son vice-président et nomme les commissions
+nécessaires à l’exécution de ses missions. Pour le surplus, il pourvoit librement
+à son organisation interne.
+Dans les limites du budget de l’Université, le Conseil dispose pour ses propres
+besoins et ceux de son secrétariat des ressources financières nécessaires pour
+mener à bien l’ensemble de ses tâches.
 4
 
 4
@@ -358,24 +359,24 @@ d’une rectrice ou d’un recteur ainsi que de deux à quatre vice-rectrices ou
 l’Université.
 2
 
-Le Rectorat détermine les grandes orientations de la politique et de la
-stratégie de l’Université.
+Le Rectorat détermine les grandes orientations de la politique et de la stratégie
+de l’Université.
 3
 
 Il nomme les membres du corps professoral.
 
 Il détermine la politique salariale de l’ensemble du personnel de l’Université ;
-les limites minimales et maximales des traitements annuels sont approuvées
-par le Conseil.
+les limites minimales et maximales des traitements annuels sont approuvées par
+le Conseil.
 4
 
 Il adopte les réglementations d’application générale que la loi place dans sa
-compétence et approuve les règlements organiques, les règlements d’études
-et d’examens et les plans d’études des facultés.
+compétence et approuve les règlements organiques, les règlements d’études et
+d’examens et les plans d’études des facultés.
 5
 
-Il gère l’Université et, à ce titre, exerce toutes les compétences qui ne sont
-pas attribuées à un autre organe ; il adopte le budget et les comptes.
+Il gère l’Université et, à ce titre, exerce toutes les compétences qui ne sont pas
+attribuées à un autre organe ; il adopte le budget et les comptes.
 6
 
 Il participe aux séances du Conseil et de l’Assemblée, avec voix consultative.
@@ -424,9 +425,9 @@ a) représenter l’Université sur le plan cantonal, intercantonal, fédéral e
 international ;
 b) nommer les membres du corps intermédiaire ainsi que les cadres et le
 personnel administratif, technique et de bibliothèque ;
-c) diriger l’Université et, à ce titre, prendre en cas d’urgence toutes les
-mesures nécessaires au maintien ou au rétablissement de son bon
-fonctionnement.
+c) diriger l’Université et, à ce titre, prendre en cas d’urgence toutes les mesures
+nécessaires au maintien ou au rétablissement de son bon fonctionnement.
+
 5
 
 416.100
@@ -440,8 +441,8 @@ d’enseignement et
 de recherche
 
 Art. 22 Les statuts de l’Université règlent les modalités de libération, totale ou
-partielle, des tâches d’enseignement et de recherche des membres du
-Rectorat durant leur mandat.
+partielle, des tâches d’enseignement et de recherche des membres du Rectorat
+durant leur mandat.
 
 Congé scientifique
 
@@ -449,9 +450,9 @@ Art. 23 1À la fin de leur mandat et pour autant que celui-ci ait duré quatre a
 les membres du Rectorat peuvent bénéficier, s’ils le souhaitent, d’un congé
 scientifique d'une année au maximum pour favoriser leur retour dans
 l’enseignement et la recherche.
-L’étendue de ce congé scientifique est déterminée, de cas en cas, par la
-nature et la durée du ou des mandats assumés et par le nombre d’années qui
-se sont écoulées depuis l’octroi d’un éventuel congé antérieur.
+L’étendue de ce congé scientifique est déterminée, de cas en cas, par la nature
+et la durée du ou des mandats assumés et par le nombre d’années qui se sont
+écoulées depuis l’octroi d’un éventuel congé antérieur.
 2
 
 3
@@ -467,8 +468,8 @@ de mandat de la
 rectrice ou du
 recteur
 
-Art. 24 La rectrice ou le recteur sortant de charge et qui n’est pas issu du
-corps professoral peut bénéficier d’une indemnité qui constitue une garantie du
+Art. 24 La rectrice ou le recteur sortant de charge et qui n’est pas issu du corps
+professoral peut bénéficier d’une indemnité qui constitue une garantie du
 traitement antérieur pendant un an au maximum.
 
 Organisation
@@ -527,8 +528,8 @@ de
 
 la
 
-Elle adopte les statuts de l’Université ainsi que tous les règlements
-d’application générale qui ne sont pas de la compétence d’un autre organe.
+Elle adopte les statuts de l’Université ainsi que tous les règlements d’application
+générale qui ne sont pas de la compétence d’un autre organe.
 2
 
 Elle participe dans la mesure prévue par la loi à l’élaboration des grandes
@@ -538,8 +539,8 @@ orientations de la politique et de la stratégie de l’Université.
 6
 
 416.100
-Elle préavise à l’attention du Rectorat la vision stratégique à long terme (10
-ans) ainsi que le plan d’intentions quadriennal et l’enveloppe budgétaire
+Elle préavise à l’attention du Rectorat la vision stratégique à long terme (10 ans)
+ainsi que le plan d’intentions quadriennal et l’enveloppe budgétaire
 correspondante.
 4
 
@@ -556,20 +557,13 @@ L’Assemblée est composée de :
 
 1
 
-a) douze représentantes et représentants du corps professoral, trois par
-faculté, dont la doyenne ou le doyen ;
+a) douze représentantes et représentants du corps professoral, trois par faculté,
+dont la doyenne ou le doyen ;
 b) quatre représentantes et représentants du corps intermédiaire, un par
 faculté ;
 c) quatre représentantes et représentants du corps estudiantin, un par faculté ;
-d) quatre représentantes et représentants
-technique et de bibliothèque.
-
-du
-
-personnel
-
-administratif,
-
+d) quatre représentantes et représentants du personnel administratif, technique
+et de bibliothèque.
 Les membres de l’Assemblée sont désignés par leurs pairs pour un mandat
 d’une durée de quatre ans, reconductible, à l’exception des représentantes et
 représentants du corps estudiantin, élus pour deux ans, reconductible
@@ -603,12 +597,12 @@ but d’assurer le conseil, la consultation et la préparation des décisions du
 Rectorat et des facultés.
 2
 
-Y participent les doyennes et les doyens des facultés, les membres du
-Rectorat, ainsi que d’autres personnes que celui-ci invite.
+Y participent les doyennes et les doyens des facultés, les membres du Rectorat,
+ainsi que d’autres personnes que celui-ci invite.
 3
 
-Les membres de cette plate-forme se réunissent aussi souvent que
-nécessaire à la demande du Rectorat ou d’une doyenne ou d’un doyen.
+Les membres de cette plate-forme se réunissent aussi souvent que nécessaire
+à la demande du Rectorat ou d’une doyenne ou d’un doyen.
 
 7
 
@@ -719,16 +713,16 @@ Faculté.
 2
 
 Il prend ses décisions à la majorité des voix des membres présents, sous
-réserve de l’article 32, alinéa 2, lettre c. En cas d’égalité, la voix de la
-présidente ou du président est prépondérante.
+réserve de l’article 32, alinéa 2, lettre c. En cas d’égalité, la voix de la présidente
+ou du président est prépondérante.
 3
 
 Au surplus, le Conseil de faculté pourvoit librement à son organisation interne.
 Il nomme les commissions nécessaires à l’exécution de ses missions.
 4
 
-Une séance extraordinaire du Conseil de faculté est convoquée si la rectrice
-ou le recteur le demande.
+Une séance extraordinaire du Conseil de faculté est convoquée si la rectrice ou
+le recteur le demande.
 
 Section 2 : Décanat
 Fonction et
@@ -744,8 +738,8 @@ Le Décanat dirige et administre la faculté.
 
 Ses compétences sont notamment :
 
-a) assurer la relation avec les organes centraux de l’Université et la
-coordination avec les services qui en dépendent ;
+a) assurer la relation avec les organes centraux de l’Université et la coordination
+avec les services qui en dépendent ;
 b) répartir les moyens financiers mis à disposition de la faculté ;
 c) veiller au respect des cahiers des charges ;
 d) organiser les examens et surveiller leur déroulement régulier ;
@@ -774,16 +768,13 @@ interne et
 délégation
 
 Art. 37 1Le Décanat prend ses décisions à la majorité des voix des membres
-présents. En cas d’égalité, la voix de la doyenne ou du doyen est
-prépondérante.
-
-9
-
-416.100
+présents. En cas d’égalité, la voix de la doyenne ou du doyen est prépondérante.
 2
 
 Il pourvoit librement à son organisation interne.
+9
 
+416.100
 3
 
 Sur sa proposition, la rectrice ou le recteur engage le personnel administratif
@@ -803,13 +794,13 @@ que, éventuellement, des autres membres du Décanat durant leur mandat.
 
 Congé scientifique
 
-Art. 39 1À la fin de son mandat et pour autant que celui-ci ait duré deux ans,
-la doyenne ou le doyen peut solliciter auprès du Rectorat et bénéficier d’un
-congé scientifique de six mois au maximum pour favoriser son retour dans
+Art. 39 1À la fin de son mandat et pour autant que celui-ci ait duré deux ans, la
+doyenne ou le doyen peut solliciter auprès du Rectorat et bénéficier d’un congé
+scientifique de six mois au maximum pour favoriser son retour dans
 l’enseignement et la recherche.
-L’étendue de ce congé scientifique est déterminée, de cas en cas, par la
-durée du ou des mandats assumés et par le nombre d’années qui se sont
-écoulées depuis l’octroi d’un éventuel congé antérieur.
+L’étendue de ce congé scientifique est déterminée, de cas en cas, par la durée
+du ou des mandats assumés et par le nombre d’années qui se sont écoulées
+depuis l’octroi d’un éventuel congé antérieur.
 2
 
 3
@@ -847,8 +838,8 @@ Présidence et
 organisation
 interne
 
-Art. 41 1Le Conseil des professeurs est présidé par la doyenne ou le doyen
-de la faculté.
+Art. 41 1Le Conseil des professeurs est présidé par la doyenne ou le doyen de
+la faculté.
 2
 
 Il prend ses décisions à la majorité des voix des membres présents. En cas
@@ -887,9 +878,9 @@ prolongée de deux ans. À l’issue de cette période, la confirmation de leur
 engagement dépend d’une évaluation.
 4
 
-Elles ou ils sont alors nommés pour une période indéterminée et soumis à
-une évaluation tous les six ans ; en cas de résultats jugés insuffisants, le
-renvoi peut être prononcé.
+Elles ou ils sont alors nommés pour une période indéterminée et soumis à une
+évaluation tous les six ans ; en cas de résultats jugés insuffisants, le renvoi peut
+être prononcé.
 Lorsqu’elles ou ils cessent honorablement leur fonction, les professeures et
 professeurs ordinaires reçoivent le titre de professeure et de professeur
 émérite ; les droits et obligations spécifiques de ceux-ci sont réglés par les
@@ -917,16 +908,16 @@ titulaires
 
 Art. 44 Le titre honorifique de professeure et de professeur titulaire peut être
 conféré à une personne qui participe à un enseignement ou partage la
-responsabilité de recherche tout en exerçant une autre activité à l’extérieur ou
-à l’intérieur de l’Université.
+responsabilité de recherche tout en exerçant une autre activité à l’extérieur ou à
+l’intérieur de l’Université.
 
 Chargées et
 chargés de cours
 
 Art. 45 1Les chargées et chargés de cours, tout en exerçant une autre activité
-à l’intérieur ou à l’extérieur de l’Université, sont responsables d’un
-enseignement permanent figurant au plan d’études et qu’elles ou ils organisent
-de manière autonome.
+à l’intérieur ou à l’extérieur de l’Université, sont responsables d’un enseignement
+permanent figurant au plan d’études et qu’elles ou ils organisent de manière
+autonome.
 2
 
 Elles ou ils sont nommés pour une période de quatre ans, renouvelable.
@@ -953,10 +944,9 @@ Privat-docents
 Art. 47 1Les privat-docents, titulaires d’un doctorat, sont autorisés par le
 Rectorat, à leur demande et avec l’accord préalable de la faculté concernée, à
 donner des cours.
-2
+Leurs droits et obligations spécifiques sont réglés par les statuts de l’Université.
 
-Leurs droits et obligations spécifiques sont réglés par les statuts de
-l’Université.
+2
 
 Section 2 : Procédure de nomination
 Nomination
@@ -964,8 +954,8 @@ Nomination
 Art. 48 1Les membres du corps professoral sont nommés par le Rectorat, sur
 proposition de la faculté concernée ; ils sont titulaires d’un doctorat ou d’un titre
 jugé équivalent.
-Les postes vacants font l’objet d’une mise au concours publique ; avec
-l’accord préalable du Rectorat, la faculté peut procéder par voie d’appel.
+Les postes vacants font l’objet d’une mise au concours publique ; avec l’accord
+préalable du Rectorat, la faculté peut procéder par voie d’appel.
 2
 
 3
@@ -998,15 +988,15 @@ l’Université, ainsi que les autres dispositions d’exécution.
 
 La loi sur le statut de la fonction publique (LSt), du 28 juin 19951), et ses
 dispositions d’exécution ne s’appliquent qu’à titre de droit supplétif ; dans ce
-cadre, les compétences du Conseil d’État comme employeur sont exercées
-par le Rectorat.
+cadre, les compétences du Conseil d’État comme employeur sont exercées par
+le Rectorat.
 Activités annexes
 et gains
 accessoires
 
 Art. 51 1Les membres du corps professoral à plein temps qui entendent
-exercer une activité annexe importante doivent l’annoncer au Rectorat et
-obtenir préalablement de celui-ci une autorisation formelle.
+exercer une activité annexe importante doivent l’annoncer au Rectorat et obtenir
+préalablement de celui-ci une autorisation formelle.
 Si l’infrastructure de l’Université est utilisée pour les besoins de l’activité
 annexe, le Rectorat perçoit une redevance proportionnée à l’utilisation qui en
 est faite.
@@ -1033,15 +1023,14 @@ Congé scientifique
 
 Art. 52 1Sur demande justifiée et avec l’accord du Décanat, les professeures
 et professeurs ordinaires peuvent obtenir du Rectorat, après six années
-d’enseignement au moins, un congé scientifique d’une durée maximale d’un
-an.
+d’enseignement au moins, un congé scientifique d’une durée maximale d’un an.
 Le Rectorat règle les modalités d’obtention de ce congé scientifique ; son
 règlement est approuvé par le Conseil de l’Université.
 2
 
 CHAPITRE 2
-Corps des collaboratrices et collaborateurs de l’enseignement et
-de la recherche (corps intermédiaire)
+Corps des collaboratrices et collaborateurs de l’enseignement et de
+la recherche (corps intermédiaire)
 Section 1 : Composition
 Maîtres
 d’enseignement
@@ -1052,8 +1041,8 @@ l’enseignement et à la recherche sous la responsabilité d’un membre du cor
 professoral. Les statuts de l’Université déterminent le nombre d’heures
 d’enseignement hebdomadaire qu’elles ou ils peuvent se voir confier.
 Elles et ils sont titulaires d’un doctorat et sont nommés pour une période
-probatoire de quatre ans, qui peut être prolongée de deux ans. À l’issue de
-cette période, la confirmation de leur engagement dépend d’une évaluation.
+probatoire de quatre ans, qui peut être prolongée de deux ans. À l’issue de cette
+période, la confirmation de leur engagement dépend d’une évaluation.
 2
 
 L’article 42, alinéa 4, est applicable par analogie.
@@ -1068,9 +1057,9 @@ formation sous la responsabilité d’un membre du corps professoral. Les statut
 de l’Université déterminent le nombre d’heures d’enseignement hebdomadaire
 qu’elles ou ils peuvent se voir confier.
 Elles et ils sont titulaires d’un master ou d’un titre jugé équivalent et sont
-nommés pour une période probatoire de quatre ans, qui peut être prolongée
-de deux ans. A l’issue de cette période, la confirmation de leur engagement
-dépend d’une évaluation.
+nommés pour une période probatoire de quatre ans, qui peut être prolongée de
+deux ans. A l’issue de cette période, la confirmation de leur engagement dépend
+d’une évaluation.
 2
 
 L’article 42, alinéa 4, est applicable par analogie.
@@ -1098,8 +1087,8 @@ membre du corps professoral. Elles et ils consacrent une partie de leur temps à
 la constitution d’un dossier de publications scientifiques.
 2
 
-Elles et ils sont nommés pour une période de quatre ans qui peut être
-prolongée de deux ans.
+Elles et ils sont nommés pour une période de quatre ans qui peut être prolongée
+de deux ans.
 
 13
 
@@ -1114,9 +1103,9 @@ collaborateurs
 scientifiques
 seniors
 
-Art. 57 1Les collaboratrices et les collaborateurs scientifiques seniors
-assurent la continuité des activités scientifiques de l’Université, notamment la
-gestion de certains équipements spécifiques.
+Art. 57 1Les collaboratrices et les collaborateurs scientifiques seniors assurent
+la continuité des activités scientifiques de l’Université, notamment la gestion de
+certains équipements spécifiques.
 Elles et ils peuvent participer sous la direction d’un membre du corps
 professoral ou d’une ou un maître d’enseignement et de recherche à la
 réalisation de projets de recherche et/ou à l’encadrement des étudiantes et des
@@ -1137,9 +1126,9 @@ et post-doctorants
 
 Art. 58 1Les post-doctorantes et les post-doctorants, titulaires d’un doctorat,
 participent à la recherche sous la responsabilité d’un membre du corps
-professoral. Elles et ils consacrent une partie de leur temps à la constitution
-d’un dossier de publications scientifiques. Elles et ils peuvent être appelés à
-assurer un enseignement de deux heures hebdomadaires.
+professoral. Elles et ils consacrent une partie de leur temps à la constitution d’un
+dossier de publications scientifiques. Elles et ils peuvent être appelés à assurer
+un enseignement de deux heures hebdomadaires.
 Elles et ils sont nommés pour une période initiale d’un an ou de deux ans, qui
 peut être prolongée, la durée totale ne pouvant excéder trois ans.
 2
@@ -1147,8 +1136,7 @@ peut être prolongée, la durée totale ne pouvant excéder trois ans.
 3
 
 Une personne ne peut être nommée post-doctorante plus de trois ans en
-principe, mais en aucun cas plus de cinq ans, après l’obtention de son
-doctorat.
+principe, mais en aucun cas plus de cinq ans, après l’obtention de son doctorat.
 Elle doit être titulaire d’un titre ou d’une expérience de recherche acquis dans
 une autre université ou un autre institut de recherche équivalent.
 4
@@ -1158,12 +1146,11 @@ doctorantes et
 assistants
 doctorants
 
-Art. 59 1Les assistantes doctorantes et les assistants doctorants, titulaires
-d’un master ou d’un titre jugé équivalent, préparent une thèse de doctorat et
-consacrent au maximum 50% de leur temps à des activités autres que la
-thèse, soit, sous la direction d’un membre du corps professoral, à
-l’enseignement et à la recherche, ainsi qu’aux travaux administratifs ou
-techniques.
+Art. 59 1Les assistantes doctorantes et les assistants doctorants, titulaires d’un
+master ou d’un titre jugé équivalent, préparent une thèse de doctorat et
+consacrent au maximum 50% de leur temps à des activités autres que la thèse,
+soit, sous la direction d’un membre du corps professoral, à l’enseignement et à
+la recherche, ainsi qu’aux travaux administratifs ou techniques.
 Elles et ils doivent être immatriculés à l’Université au moment de leur
 engagement et leur projet de thèse doit être validé après trois semestres à
 compter de leur engagement. L’état d’avancement du projet de thèse doit être
@@ -1172,27 +1159,27 @@ compter de leur engagement. L’état d’avancement du projet de thèse doit ê
 
 3
 
-Les assistantes doctorantes et les assistants doctorants sont nommés pour
-une période initiale d’un an, renouvelable trois fois. Exceptionnellement, la
+Les assistantes doctorantes et les assistants doctorants sont nommés pour une
+période initiale d’un an, renouvelable trois fois. Exceptionnellement, la
 nomination peut être renouvelée pour une cinquième année.
 
 Section 2 : Nomination, droits et obligations
 Autorité de
 nomination
 
-14
-
-Art. 60 Les membres du corps intermédiaire sont nommés par la rectrice ou
-le recteur sur la proposition de la faculté ou de l’unité d’enseignement et de
-recherche intéressée.
-
-416.100
 Obligations liées à
 la fonction
 
+14
+
+Art. 60 Les membres du corps intermédiaire sont nommés par la rectrice ou le
+recteur sur la proposition de la faculté ou de l’unité d’enseignement et de
+recherche intéressée.
+
+416.100
 Art. 61 1Les membres du corps intermédiaire exercent leurs fonctions
-personnellement, selon un cahier des charges établi par le Conseil de faculté
-et approuvé par le Rectorat.
+personnellement, selon un cahier des charges établi par le Conseil de faculté et
+approuvé par le Rectorat.
 Ils assument les tâches de gestion et d’organisation qui sont liées à leur
 fonction.
 2
@@ -1200,40 +1187,40 @@ fonction.
 Statut de droit
 public
 
-Art. 62 1Les membres du corps intermédiaire ont un statut de droit public,
-dont les droits et les obligations sont régis par la présente loi, les statuts de
+Art. 62 1Les membres du corps intermédiaire ont un statut de droit public, dont
+les droits et les obligations sont régis par la présente loi, les statuts de
 l’Université, ainsi que les autres dispositions d’exécution.
 2
 
 La loi sur le statut de la fonction publique (LSt), du 28 juin 1995, et ses
 dispositions d’exécution ne s’appliquent qu’à titre de droit supplétif ; dans ce
-cadre, les compétences du Conseil d’État comme employeur sont exercées
-par le Rectorat.
+cadre, les compétences du Conseil d’État comme employeur sont exercées par
+le Rectorat.
 Collaborateurs et Art. 63 1Les membres du corps professoral, les maîtres d’enseignement et de
 collaboratrices
 recherche et les maîtres assistants peuvent engager des collaboratrices et des
 sous statut de droit
-collaborateurs sur la base de contrats de droit privé si elles ou ils sont
+collaborateurs sur la base de contrats de droit privé si elles ou ils sont rémunérés
 privé
 
-rémunérés par des fonds de tiers ou pour des projets limités dans le temps.
+par des fonds de tiers ou pour des projets limités dans le temps.
 2
 
 Le Rectorat en règle les modalités.
 
 3
 
-Ces personnes font partie de droit du corps intermédiaire si elles occupent
-une fonction équivalente à celles énumérées aux articles 52 à 59.
+Ces personnes font partie de droit du corps intermédiaire si elles occupent une
+fonction équivalente à celles énumérées aux articles 52 à 59.
 
 CHAPITRE 3
 Corps estudiantin
 Composition et
 définitions
 
-Art. 64 1Est étudiante ou étudiant toute personne admise à l’Université en
-vue d’y obtenir un baccalauréat universitaire (bachelor) ou une maîtrise
-universitaire (master).
+Art. 64 1Est étudiante ou étudiant toute personne admise à l’Université en vue
+d’y obtenir un baccalauréat universitaire (bachelor) ou une maîtrise universitaire
+(master).
 Est doctorante ou doctorant toute personne admise à l’Université en vue d’y
 obtenir un doctorat.
 2
@@ -1264,9 +1251,9 @@ l’immatriculation :
 médecine
 
 Art. 66 1Le Conseil d’État est autorisé, après avoir pris l’avis des organes
-centraux de l’Université et du Conseil de l’Université, à limiter l’accès aux
-études des candidates et des candidats en médecine, médecine dentaire et
-médecine vétérinaire à la Faculté des sciences de l’Université.
+centraux de l’Université et du Conseil de l’Université, à limiter l’accès aux études
+des candidates et des candidats en médecine, médecine dentaire et médecine
+vétérinaire à la Faculté des sciences de l’Université.
 
 15
 
@@ -1281,12 +1268,12 @@ stages
 professionnels
 
 Art. 67 1Lorsqu’une formation universitaire de niveau master exige qu’une
-partie du programme soit effectuée hors de l’Université dans le cadre de
-stages professionnels, le Rectorat, sur proposition de la faculté concernée,
-peut limiter le nombre d’étudiantes et d’étudiants admissibles à cette formation
-compte tenu des possibilités d’accueil en stage.
-Dans ce cas, l’admission intervient sur dossier, par examen ou selon toute
-autre forme d’évaluation arrêtée par le Rectorat.
+partie du programme soit effectuée hors de l’Université dans le cadre de stages
+professionnels, le Rectorat, sur proposition de la faculté concernée, peut limiter
+le nombre d’étudiantes et d’étudiants admissibles à cette formation compte tenu
+des possibilités d’accueil en stage.
+Dans ce cas, l’admission intervient sur dossier, par examen ou selon toute autre
+forme d’évaluation arrêtée par le Rectorat.
 2
 
 Fédération des
@@ -1316,8 +1303,8 @@ Composition,
 nomination et
 statut
 
-Art. 69 1Le personnel administratif, technique et de bibliothèque forme le
-corps du même nom (PATB).
+Art. 69 1Le personnel administratif, technique et de bibliothèque forme le corps
+du même nom (PATB).
 2
 
 Ses membres sont nommés par la rectrice ou le recteur.
@@ -1326,14 +1313,14 @@ Ses membres sont nommés par la rectrice ou le recteur.
 
 Ils ont un statut de droit public et sont soumis à la LSt et à ses dispositions
 d’application, les dispositions contraires de la présente loi et des statuts de
-l’Université étant réservées ; dans ce cadre, les compétences du Conseil
-d’État comme employeur sont exercées par la rectrice ou le recteur.
+l’Université étant réservées ; dans ce cadre, les compétences du Conseil d’État
+comme employeur sont exercées par la rectrice ou le recteur.
 4
 
-La rectrice ou le recteur peut engager des membres du personnel
-administratif, technique et de bibliothèque par contrat de droit privé
-conformément à l’article 7 LSt, notamment aussi lorsqu’ils sont rémunérés par
-des fonds de tiers ou si leurs activités sont très partielles.
+La rectrice ou le recteur peut engager des membres du personnel administratif,
+technique et de bibliothèque par contrat de droit privé conformément à l’article
+7 LSt, notamment aussi lorsqu’ils sont rémunérés par des fonds de tiers ou si
+leurs activités sont très partielles.
 Commission du
 PATB
 
@@ -1378,9 +1365,9 @@ et plan d’intentions la vision stratégique à long terme (10 ans) de l’Univ
 
 Sur cette base et tous les quatre ans, après consultation de l’Assemblée, le
 Rectorat soumet au Conseil d’État un plan d’intentions qui définit ses objectifs en
-matière d’enseignement, de recherche et de services et qui indique les
-moyens financiers, sous forme d’une enveloppe quadriennale, qu’il juge
-nécessaires à sa réalisation.
+matière d’enseignement, de recherche et de services et qui indique les moyens
+financiers, sous forme d’une enveloppe quadriennale, qu’il juge nécessaires à
+sa réalisation.
 2
 
 Le Conseil se prononce sur ce plan à l’intention du Conseil d’État.
@@ -1389,9 +1376,9 @@ Le Conseil se prononce sur ce plan à l’intention du Conseil d’État.
 
 Mandat d’objectifs
 
-Art. 74 1Le Conseil d’État et l’Université négocient un mandat définissant
-pour quatre ans les objectifs stratégiques à atteindre et comprenant
-l’enveloppe financière quadriennale qui s’y rapporte.
+Art. 74 1Le Conseil d’État et l’Université négocient un mandat définissant pour
+quatre ans les objectifs stratégiques à atteindre et comprenant l’enveloppe
+financière quadriennale qui s’y rapporte.
 Le Grand Conseil ratifie ce mandat d’objectifs et arrête son enveloppe
 financière.
 2
@@ -1399,18 +1386,15 @@ financière.
 Contrat de
 prestations
 
-Art. 75 Le Conseil d’État et l’Université négocient un contrat de prestations
-qui met en œuvre ce mandat d’objectifs, fixe les modalités de cette mise en
-œuvre et détermine les indicateurs permettant d’évaluer sa réalisation.
+Art. 75 Le Conseil d’État et l’Université négocient un contrat de prestations qui
+met en œuvre ce mandat d’objectifs, fixe les modalités de cette mise en œuvre
+et détermine les indicateurs permettant d’évaluer sa réalisation.
 
 Renégociation en
 cours de contrat
 
-Art. 76 1Le Grand Conseil ne peut modifier l’enveloppe
-quadriennale que si des circonstances exceptionnelles le justifient.
-
-financière
-
+Art. 76 1Le Grand Conseil ne peut modifier l’enveloppe financière quadriennale
+que si des circonstances exceptionnelles le justifient.
 2
 
 Sont considérées comme telles, si elles sont soudaines et importantes, la
@@ -1455,8 +1439,8 @@ Le financement de l’Université est assuré par :
 
 1
 
-a) une subvention cantonale, sous forme d’indemnité, fixée dans le cadre
-d’une enveloppe financière quadriennale ;
+a) une subvention cantonale, sous forme d’indemnité, fixée dans le cadre d’une
+enveloppe financière quadriennale ;
 b) les contributions de la Confédération et des autres cantons ;
 c) les finances d’inscription, les émoluments universitaires et les recettes
 diverses ;
@@ -1510,17 +1494,16 @@ Ces adaptations doivent se compenser de manière à ne pas modifier
 l’enveloppe financière quadriennale initiale.
 3
 
-Si la quatrième tranche annuelle est adaptée, sa compensation est reportée
-sur l’enveloppe financière quadriennale suivante.
+Si la quatrième tranche annuelle est adaptée, sa compensation est reportée sur
+l’enveloppe financière quadriennale suivante.
 3. Part variable
 
 18
 
-Art. 83 1L’enveloppe quadriennale peut prévoir, à titre de part variable
-payable par l’État, un montant forfaitaire pour chaque étudiante et étudiant,
-quel que soit par ailleurs son domicile légal au moment de l’obtention de sa
-maturité ou d’un titre jugé équivalant, en fonction des objectifs stratégiques
-fixés à l’Université.
+Art. 83 1L’enveloppe quadriennale peut prévoir, à titre de part variable payable
+par l’État, un montant forfaitaire pour chaque étudiante et étudiant, quel que soit
+par ailleurs son domicile légal au moment de l’obtention de sa maturité ou d’un
+titre jugé équivalant, en fonction des objectifs stratégiques fixés à l’Université.
 
 416.100
 Cette part ne peut être supérieure au 5% du montant total de l’enveloppe
@@ -1542,8 +1525,8 @@ Le Rectorat crée un fonds de compensation et un fonds d’innovation.
 2
 
 Le fonds de compensation est destiné à constituer une réserve propre à
-compenser les éventuels excédents de dépenses d’un exercice annuel à
-charge des ressources publiques.
+compenser les éventuels excédents de dépenses d’un exercice annuel à charge
+des ressources publiques.
 Le fonds d’innovation est destiné à soutenir des activités spécifiques de
 l’Université dans le but de lui permettre d’assurer sa compétitivité dans
 l’enseignement et la recherche.
@@ -1563,8 +1546,8 @@ plafonnement
 des fonds
 
 Art. 85 1L’excédent de recettes d’un exercice annuel des ressources
-publiques, après l’amortissement prévu à l’article 86, est attribué aux deux
-fonds selon la clé de répartition suivante :
+publiques, après l’amortissement prévu à l’article 86, est attribué aux deux fonds
+selon la clé de répartition suivante :
 a) 60% au fonds de compensation ;
 b) 40% au fonds d’innovation.
 Le fonds de compensation ne peut dépasser 2% du montant de l’enveloppe
@@ -1572,8 +1555,7 @@ quadriennale, l’excédent étant automatiquement versé au fonds d’innovatio
 2
 
 Le fonds d’innovation ne peut dépasser 2% du montant de l’enveloppe
-quadriennale, l’excédent, au terme de la période quadriennale, revenant à
-l’État.
+quadriennale, l’excédent, au terme de la période quadriennale, revenant à l’État.
 3
 
 3. Découvert au
@@ -1595,9 +1577,9 @@ intégralement versées par l’État.
 des autres cantons
 2
 débiteurs
-Les contributions des cantons débiteurs revenant à l’Université lui sont
+Les contributions des cantons débiteurs revenant à l’Université lui sont versées
 
-versées par l’État dans la mesure prévue par le contrat de prestations.
+par l’État dans la mesure prévue par le contrat de prestations.
 Finances
 d’inscription et
 émoluments
@@ -1608,26 +1590,24 @@ universitaires pour les enseignements réguliers.
 
 Fonds de tiers
 
-Art. 90 Le Rectorat adopte un règlement sur la gestion et l’utilisation des
-fonds de tiers attribués à l’Université directement ou par l’intermédiaire des
-membres de la communauté universitaire, notamment par les personnes
+Art. 90 Le Rectorat adopte un règlement sur la gestion et l’utilisation des fonds
+de tiers attribués à l’Université directement ou par l’intermédiaire des membres
+de la communauté universitaire, notamment par les personnes physiques ou
+morales, de droit public ou de droit privé, qui financent la recherche.
 
-Le Rectorat fixe les finances d’inscription et les émoluments universitaires
-pour les formations particulières.
+Le Rectorat fixe les finances d’inscription et les émoluments universitaires pour
+les formations particulières.
 2
 
 19
 
 416.100
-physiques ou morales, de droit public ou de droit privé, qui financent la
-recherche.
 Gestion financière
 
 Art. 91 1Le Rectorat adopte un règlement fixant les principes de gestion
-financière, de présentation des comptes ainsi que les règles de gestion qui
-sont applicables à l’Université, la loi sur les finances de l’État et des
-communes (LFinEC), du 24 juin 20142), s’appliquant alors à titre de droit
-supplétif.
+financière, de présentation des comptes ainsi que les règles de gestion qui sont
+applicables à l’Université, la loi sur les finances de l’État et des communes
+(LFinEC), du 24 juin 20142), s’appliquant alors à titre de droit supplétif.
 Les ressources publiques sont versées par l’État sur la base d’un plan de
 trésorerie préalablement établi par l’Université.
 2
@@ -1636,11 +1616,11 @@ Révision et
 publication des
 comptes
 
-Art. 92 1L’Université soumet chaque année sa gestion au contrôle cantonal
-des finances (CCF), dont le rapport est transmis par le Rectorat au Conseil
+Art. 923) 1L’Université soumet chaque année sa gestion au contrôle cantonal
+des finances (CCFI), dont le rapport est transmis par le Rectorat au Conseil
 d’État avec le rapport de gestion.
-L’Université publie chaque année ses comptes détaillés dans un rapport
-qu’elle adresse au Conseil d’État et au Grand Conseil.
+L’Université publie chaque année ses comptes détaillés dans un rapport qu’elle
+adresse au Conseil d’État et au Grand Conseil.
 2
 
 Fortune
@@ -1673,47 +1653,48 @@ service de l’Université.
 
 Elle peut assurer la protection et la valorisation des résultats de la recherche,
 notamment par des demandes de brevets et par leur exploitation commerciale
-directe ou l’octroi de licences. À défaut, les droits dont elle est investie
-retournent aux membres de la communauté universitaire qui sont à l’origine
-des créations considérées.
+directe ou l’octroi de licences. À défaut, les droits dont elle est investie retournent
+aux membres de la communauté universitaire qui sont à l’origine des créations
+considérées.
 L’Université peut, de cas en cas et en tout ou en partie, céder à des tiers ses
 droits de propriété intellectuelle.
 3
 
-Les membres de la communauté universitaire qui sont à l’origine d’une
-création intellectuelle au sens de l’alinéa 1 participent aux revenus générés par
-la valorisation des résultats de leurs recherches, après déduction des coûts de
+Les membres de la communauté universitaire qui sont à l’origine d’une création
+intellectuelle au sens de l’alinéa 1 participent aux revenus générés par la
+valorisation des résultats de leurs recherches, après déduction des coûts de
 protection et de valorisation. S’ils assument eux-mêmes la valorisation des
-résultats conformément à l’alinéa 2, l’Université peut être associée aux
-revenus ainsi générés dans la mesure de l’utilisation de son infrastructure. Le
-Rectorat édicte les dispositions d’application.
+résultats conformément à l’alinéa 2, l’Université peut être associée aux revenus
+ainsi générés dans la mesure de l’utilisation de son infrastructure. Le Rectorat
+édicte les dispositions d’application.
 4
 
-2)
-
-20
-
-RSN 601
-
-416.100
 Lorsque l’Université cède à des tiers ses droits de propriété intellectuelle, elle
 s’assure notamment que le transfert garantit les droits des inventeurs prévus à
 l’alinéa 4.
 5
 
+2)
+3)
+
+20
+
+RSN 601
+Teneur selon L du 7 décembre 2021 (RSN 601.3 ; FO 2022 N° 37) avec effet au 1er août 2023
+
+416.100
 6
 
-Les dispositions particulières prévues par les organismes de financement de
-la recherche sont réservées.
+Les dispositions particulières prévues par les organismes de financement de la
+recherche sont réservées.
 Protection des
 données
 
 Art. 95 L’Université peut, dans la mesure nécessaire à l’accomplissement de
 ses tâches, traiter des données personnelles et, en particulier, les rendre
-accessibles en ligne, sous réserve du respect des dispositions de la
-Convention intercantonale relative à la protection des données et à la
-transparence dans les cantons du Jura et de Neuchâtel (CPDT-JUNE), du 9
-mai 20123).
+accessibles en ligne, sous réserve du respect des dispositions de la Convention
+intercantonale relative à la protection des données et à la transparence dans les
+cantons du Jura et de Neuchâtel (CPDT-JUNE), du 9 mai 20124).
 
 Vidéosurveillance
 1. Principes
@@ -1722,20 +1703,16 @@ Art. 96 1L’Université peut, à des fins sécuritaires, équiper de systèmes 
 vidéosurveillance l’intérieur et les abords des bâtiments qu’elle utilise.
 2
 
-Les données recueillies par ces systèmes de vidéosurveillance peuvent être
-ou non enregistrées et visionnées en direct sur un écran ou ultérieurement.
-Le Rectorat définit par règlement les modalités
-d’enregistrement des systèmes de vidéosurveillance.
+Les données recueillies par ces systèmes de vidéosurveillance peuvent être ou
+non enregistrées et visionnées en direct sur un écran ou ultérieurement.
+Le Rectorat définit par règlement les modalités d’utilisation et d’enregistrement
+des systèmes de vidéosurveillance.
 3
 
 2. Consultation,
 traitement et
 suppression
 des données
-
-d’utilisation
-
-et
 
 Art. 97 1Le Rectorat est l’organe responsable du traitement des données
 résultant de la vidéosurveillance.
@@ -1746,13 +1723,13 @@ données, ainsi que les mesures organisationnelles et techniques propres à
 assurer l’intégrité, la disponibilité et la confidentialité de ces données.
 3
 
-Il prend position sur les demandes de consultation de ces données qui sont
-de la compétence du maître de fichier selon la législation en matière de
-protection des données et de transparence.
+Il prend position sur les demandes de consultation de ces données qui sont de
+la compétence du maître de fichier selon la législation en matière de protection
+des données et de transparence.
 4
 
-Ces données peuvent être conservées pour une durée maximale de 96
-heures avant d'être effacées.
+Ces données peuvent être conservées pour une durée maximale de 96 heures
+avant d'être effacées.
 
 TITRE XI
 Commission de recours – Voies de droit – Droit disciplinaire –
@@ -1768,33 +1745,32 @@ Le Conseil d’État nomme les membres de la Commission et arrête son
 fonctionnement ainsi que la procédure de recours.
 2
 
-Il peut instituer une commission de recours commune à l’Université et à
-d’autres hautes écoles.
+Il peut instituer une commission de recours commune à l’Université et à d’autres
+hautes écoles.
 3
 
 Voies de droit
 
 Art. 99 1Les décisions de la Commission peuvent faire l’objet d’un recours
 auprès de la Cour de droit public du Tribunal cantonal.
+Les autres décisions des facultés ou de l’une de leurs subdivisions peuvent
+faire l’objet d’un recours auprès du Rectorat ; celles du Rectorat ainsi que celles
+de la rectrice ou du recteur, auprès du département désigné par le Conseil
+d’État ; celles du département, auprès de la Cour de droit public du Tribunal
+cantonal.
+2
 
-3)
+4)
 
 RSN 150.30
 
 21
 
 416.100
-Les autres décisions des facultés ou de l’une de leurs subdivisions peuvent
-faire l’objet d’un recours auprès du Rectorat ; celles du Rectorat ainsi que
-celles de la rectrice ou du recteur, auprès du département désigné par le
-Conseil d’État ; celles du département, auprès de la Cour de droit public du
-Tribunal cantonal.
-2
-
 Droit disciplinaire
 
-Art. 100 1Les statuts de l’Université règlent le droit disciplinaire applicable
-aux membres du corps estudiantin.
+Art. 100 1Les statuts de l’Université règlent le droit disciplinaire applicable aux
+membres du corps estudiantin.
 lls en confient l’application au Rectorat.
 
 2
@@ -1808,7 +1784,7 @@ c) l’exclusion.
 Procédure
 
 Art. 101 La loi sur la procédure et la juridiction administratives (LPJA), du 27
-juin 19794), est applicable à l’Université.
+juin 19795), est applicable à l’Université.
 
 Médiation et
 gestion des
@@ -1851,8 +1827,8 @@ La présente loi entre en vigueur le 1er janvier 2017.
 Les articles 17, 21, 28 et 29, ainsi que 111 entrent en vigueur le jour suivant
 l’échéance du délai pour l’annonce préalable du référendum.
 Abrogation de la
-Art. 105 1La loi sur l’Université (LU), du 5 novembre 20025), est abrogée,
-loi et modification sous réserve des dispositions de l’article 106.
+Art. 105 1La loi sur l’Université (LU), du 5 novembre 20026), est abrogée, sous
+loi et modification réserve des dispositions de l’article 106.
 du droit en vigueur
 
 La modification du droit en vigueur est réglée dans l’annexe.
@@ -1865,15 +1841,17 @@ dispositions
 d’application de la
 LU
 
-Art. 106 1Les dispositions d’application de la loi sur l’Université, du 5
-novembre 2002, qui sont contraires aux règles directement applicables de la
-présente loi sont abrogées.
+Art. 106 1Les dispositions d’application de la loi sur l’Université, du 5 novembre
+2002, qui sont contraires aux règles directement applicables de la présente loi
+sont abrogées.
 Pour le reste, les dispositions d’application de la loi sur l’Université, du 5
 novembre 2002, demeurent en vigueur tant que les dispositions d’application
+requises par la présente loi n’auront pas été édictées, mais au plus tard dans
+les trente mois dès son entrée en vigueur.
 2
 
-4)
 5)
+6)
 
 22
 
@@ -1881,8 +1859,6 @@ RSN 152.130
 FO 2002 N° 86
 
 416.100
-requises par la présente loi n’auront pas été édictées, mais au plus tard dans
-les trente mois dès son entrée en vigueur.
 Entrée en vigueur
 des dispositions
 d’application
@@ -1907,10 +1883,9 @@ recteur
 2. Statut des vicerectrices et des
 vice-recteurs
 
-Art. 109 Les vice-rectrices et les vice-recteurs en fonction à l’entrée en
-vigueur de la loi conservent le bénéfice de leur nomination pour la durée de
-leur premier mandat ; la reconduction de celui-ci à son échéance est soumise
-à la loi.
+Art. 109 Les vice-rectrices et les vice-recteurs en fonction à l’entrée en vigueur
+de la loi conservent le bénéfice de leur nomination pour la durée de leur premier
+mandat ; la reconduction de celui-ci à son échéance est soumise à la loi.
 
 3. Statuts
 personnels des
@@ -1919,21 +1894,21 @@ corps
 universitaires
 
 Art. 110 1Les personnes qui, à l’entrée en vigueur de la présente loi, sont au
-bénéfice d’une fonction qui n’a pas été reprise dans la loi (directrice ou
-directeur de recherche, lectrice ou lecteur) conservent leur statut jusqu’à la fin
-de leur activité au service de l’Université.
+bénéfice d’une fonction qui n’a pas été reprise dans la loi (directrice ou directeur
+de recherche, lectrice ou lecteur) conservent leur statut jusqu’à la fin de leur
+activité au service de l’Université.
 2
 
 Les professeures et professeurs extraordinaires qui ont la responsabilité de
 l’enseignement et de la recherche dans une matière sont intégrés dans la
-fonction de professeures et professeurs ordinaires, quel que soit le degré de
-leur activité dans la fonction concernée (plus ou moins 50%), jusqu’à la fin de
-leur fonction.
+fonction de professeures et professeurs ordinaires, quel que soit le degré de leur
+activité dans la fonction concernée (plus ou moins 50%), jusqu’à la fin de leur
+fonction.
 3
 
-Les droits acquis des membres du corps professoral ou du corps
-intermédiaire au bénéfice d’un engagement à durée déterminée à l’entrée en
-vigueur de la loi sont assurés jusqu’à l’échéance de cet engagement.
+Les droits acquis des membres du corps professoral ou du corps intermédiaire
+au bénéfice d’un engagement à durée déterminée à l’entrée en vigueur de la loi
+sont assurés jusqu’à l’échéance de cet engagement.
 4
 
 Les professeures et professeurs ordinaires et extraordinaires dont la
@@ -1944,28 +1919,22 @@ présente loi ; le Rectorat prévoit un plan d’évaluation sur douze ans.
 
 Les professeures et professeurs ordinaires et extraordinaires dont la
 nomination n’a pas été confirmée à l’entrée en vigueur de la loi conservent leur
-nomination provisoire ; elles ou ils doivent être confirmés au plus tard quatre
-ans après leur entrée en fonction ; conformément à l’article 42, alinéa 3, le
-Rectorat peut prolonger de deux ans la période initiale.
+nomination provisoire ; elles ou ils doivent être confirmés au plus tard quatre ans
+après leur entrée en fonction ; conformément à l’article 42, alinéa 3, le Rectorat
+peut prolonger de deux ans la période initiale.
 Les membres du PATB au bénéfice d’une nomination ou d’un contrat à durée
-déterminée ou indéterminée à l’entrée en vigueur de la loi conservent leur
-statut jusqu’à la cessation de leur fonction ou à la fin du contrat.
+déterminée ou indéterminée à l’entrée en vigueur de la loi conservent leur statut
+jusqu’à la cessation de leur fonction ou à la fin du contrat.
 6
 
 4. Procédure de
-nomination des
+Art. 111 Le Rectorat définit la procédure de désignation des membres de la
+nomination des première Assemblée de l’Université de manière à ce que cet organe soit
 membres de la
+constitué dans les trois mois au plus tard dès l’entrée en vigueur de la loi.
 première
 Assemblée de
 l’Université
-
-Art. 111 Le Rectorat définit la procédure de désignation des membres de la
-première Assemblée de l’Université de manière à ce que cet organe soit
-constitué dans les trois mois au plus tard dès l’entrée en vigueur de la loi.
-
-23
-
-416.100
 5. Affectation de la Art. 112 1La réserve « financements spéciaux » inscrite dans les comptes de
 réserve
 l’Université au 31 décembre 2016 est transférée à raison de 60% dans le fonds
@@ -1974,18 +1943,21 @@ de compensation et de 40% dans le fonds d’innovation dès l’entrée en vigue
 spéciaux»
 
 de la loi.
+
+23
+
+416.100
 2
 
 Ces sommes initiales ne sont pas prises en compte dans le mécanisme de
-plafonnement de chacun des deux fonds prévus par l’article 85, lequel n’est
-ainsi pas d’application rétroactive.
+plafonnement de chacun des deux fonds prévus par l’article 85, lequel n’est ainsi
+pas d’application rétroactive.
 6. Locaux de
 l’Université
 
 Art. 113 1Les loyers des locaux de l’Université sont pris en compte dans
-l’enveloppe financière qui accompagne le mandat d’objectifs 2014 – 2017
-confié à l’Université, lequel a été ratifié par le Grand Conseil le 30 septembre
-2014.
+l’enveloppe financière qui accompagne le mandat d’objectifs 2014 – 2017 confié
+à l’Université, lequel a été ratifié par le Grand Conseil le 30 septembre 2014.
 Ces loyers et leur prise en compte subsistent jusqu’à l’échéance du mandat
 d’objectifs en cours et l’entrée en vigueur du premier contrat de prestations
 résultant de la présente loi.
@@ -2014,13 +1986,13 @@ ANNEXE À L’ARTICLE 105, ALINÉA 2
 Les actes législatifs suivants sont abrogés :
 1. Décret concernant l’admission des candidats en médecine, médecine
 dentaire et médecine vétérinaire à la faculté des sciences de l’Université de
-Neuchâtel, du 29 juin 19826) (RSN 416.324) ;
+Neuchâtel, du 29 juin 19827) (RSN 416.324) ;
 2. Décret concernant l’admission des candidats et candidates à des formations
-professionnalisantes à l’Université de Neuchâtel, du 27 mai 20087) (RSN
+professionnalisantes à l’Université de Neuchâtel, du 27 mai 20088) (RSN
 416.101.6).
 
-6)
 7)
+8)
 
 RLN IX 40
 FO 2008 N° 29
