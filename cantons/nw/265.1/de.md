@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "265.1"
 title: "Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege"
 lang: "de"
-version: "2020-11-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/265.1/versions/1071/show_as_json"
+version: "2023-08-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/265.1/versions/1289/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13016"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Verwaltungsverfahren und die Verwaltungsrechtspflege \*
 
 (Verwaltungsrechtspflegegesetz, VRG)
 
-vom 08.02.1985 (Stand 01.11.2020)
+vom 08.02.1985 (Stand 01.08.2023)
 
 Der Landrat von Nidwalden,
 
@@ -143,7 +143,7 @@ beschliesst:
 
 ###### Art. 16 \* 2. Voraussetzungen
 
-<sup>1</sup> Die Parteivertretung muss unbeschränkte Handlungsfähigkeit besitzen; für die vertragliche Vertretung vor dem Verwaltungsgericht gelten die Bestimmungen des Gerichtsgesetzes und des kantonalen Anwaltsgesetzes.
+<sup>1</sup> Die Parteivertretung muss unbeschränkte Handlungsfähigkeit besitzen; für die berufsmässige Parteivertretung vor dem Verwaltungsgericht ist Art. 70 GerG[^1] anwendbar. \*
 
 <sup>2</sup> Die Parteivertretung hat als Ausweis eine Vollmacht zu den Akten zu legen; legt die Parteivertretung binnen angesetzter Frist keine Vollmacht auf, tritt die Behörde auf ihre Eingabe nicht ein.
 
@@ -181,11 +181,11 @@ beschliesst:
 
 ###### Art. 21 \* Verwaltungsverfahren
 
-<sup>1</sup> Im Verwaltungs- und Verwaltungsbeschwerdeverfahren richtet sich der Ausstand nach den Bestimmungen des Behörden-[^1] beziehungsweise des Personalgesetzes[^2].
+<sup>1</sup> Im Verwaltungs- und Verwaltungsbeschwerdeverfahren richtet sich der Ausstand nach den Bestimmungen des Behörden-[^2] beziehungsweise des Personalgesetzes[^3].
 
 ###### Art. 21a \* Gerichtsverfahren
 
-<sup>1</sup> Im Verfahren vor dem Verwaltungsgericht und dem Verfassungsgericht gelten für den Ausstand die Bestimmungen der Zivilprozessordnung[^3] sinngemäss.
+<sup>1</sup> Im Verfahren vor dem Verwaltungsgericht und dem Verfassungsgericht gelten für den Ausstand die Bestimmungen der Zivilprozessordnung[^4] sinngemäss.
 
 <sup>2</sup> Über streitige Ausstandsbegehren entscheidet:
 
@@ -468,7 +468,7 @@ beschliesst:
 
 ###### Art. 53 \* Ergänzende Bestimmungen
 
-<sup>1</sup> Auf das Beweisverfahren finden ergänzend die Art. 150–193 der Schweizerischen Zivilprozessordnung (ZPO)[^4] Anwendung.
+<sup>1</sup> Auf das Beweisverfahren finden ergänzend die Art. 150–193 der Schweizerischen Zivilprozessordnung (ZPO)[^5] Anwendung.
 
 # 4 Entscheid
 
@@ -596,7 +596,7 @@ beschliesst:
 
 ###### Art. 64a \* Koordination baurechtlicher Verfahren 1. Grundsatz
 
-<sup>1</sup> Erfordert die Errichtung oder Änderung einer Baute oder Anlage Verfügungen mehrerer Behörden, stellt eine Leitbehörde die Koordination gemäss Art. 25a RPG[^5] sicher.
+<sup>1</sup> Erfordert die Errichtung oder Änderung einer Baute oder Anlage Verfügungen mehrerer Behörden, stellt eine Leitbehörde die Koordination gemäss Art. 25a RPG[^6] sicher.
 
 <sup>2</sup> Auf die Nutzungsplanung sind die Bestimmungen zur Koordination baurechtlicher Verfahren sinngemäss anwendbar.
 
@@ -998,15 +998,15 @@ beschliesst:
 
 ###### Art. 116 \* Weitere Bestimmungen
 
-<sup>1</sup> Die Erhebung der amtlichen Kosten im erstinstanzlichen Verwaltungsverfahren einschliesslich des Einwendungs- und Einspracheverfahrens richtet sich nach der Gebührengesetzgebung[^6]. \*
+<sup>1</sup> Die Erhebung der amtlichen Kosten im erstinstanzlichen Verwaltungsverfahren einschliesslich des Einwendungs- und Einspracheverfahrens richtet sich nach der Gebührengesetzgebung[^7]. \*
 
-<sup>2</sup> Im verwaltungsinternen Rechtsmittelverfahren richtet sich die Erhebung der amtlichen Kosten unter Vorbehalt der Kostentragung nach der Gebührengesetzgebung. Die Festlegung der Parteientschädigung richtet sich nach der Gesetzgebung über die Prozesskosten[^7].
+<sup>2</sup> Im verwaltungsinternen Rechtsmittelverfahren richtet sich die Erhebung der amtlichen Kosten unter Vorbehalt der Kostentragung nach der Gebührengesetzgebung. Die Festlegung der Parteientschädigung richtet sich nach der Gesetzgebung über die Prozesskosten[^8]. \*
 
 <sup>3</sup> Die Festlegung der amtlichen Kosten sowie der Parteientschädigung im Verfahren vor dem Verwaltungsgericht richtet sich nach der Gesetzgebung über die Prozesskosten.
 
 ###### Art. 117 \* Sicherstellung der Kosten 1. Kostenvorschuss
 
-<sup>1</sup> Im erstinstanzlichen Verwaltungsverfahren und im verwaltungsinternen Beschwerdeverfahren ist ein Kostenvorschuss gemäss Art. 17 des Gebührengesetzes[^8] zu leisten.
+<sup>1</sup> Im erstinstanzlichen Verwaltungsverfahren und im verwaltungsinternen Beschwerdeverfahren ist ein Kostenvorschuss gemäss Art. 17 des Gebührengesetzes[^9] zu leisten.
 
 <sup>2</sup> Im Verwaltungsgerichts- und dem Verfassungsgerichtsverfahren hat die beschwerdeführende oder klagende Partei einen angemessenen Kostenvorschuss für die amtlichen Kosten zu leisten. Die Gegenpartei kann zur Leistung eines Kostenvorschusses verpflichtet werden, wenn dies aufgrund der Beweisanträge angezeigt erscheint.
 
@@ -1084,7 +1084,7 @@ beschliesst:
 
 <sup>2</sup> Die gesuchstellende Person hat ihre Einkommens- und Vermögensverhältnisse darzulegen und sich zur Sache sowie über ihre Beweismittel zu äussern. Sie kann die Person der gewünschten Rechtsbeiständin oder des gewünschten Rechtsbeistands im Gesuch bezeichnen.
 
-<sup>3</sup> Der oder die Vorsitzende der Rechtsmittelinstanz entscheidet über das Gesuch im summarischen Verfahren gemäss der ZPO[^9]. Die Gegenpartei kann angehört werden. Sie ist immer anzuhören, wenn die unentgeltliche Rechtspflege die Leistung der Sicherheit für die Parteientschädigung umfassen soll.
+<sup>3</sup> Der oder die Vorsitzende der Rechtsmittelinstanz entscheidet über das Gesuch im summarischen Verfahren gemäss der ZPO[^10]. Die Gegenpartei kann angehört werden. Sie ist immer anzuhören, wenn die unentgeltliche Rechtspflege die Leistung der Sicherheit für die Parteientschädigung umfassen soll.
 
 <sup>4</sup> Die unentgeltliche Rechtspflege kann ausnahmsweise rückwirkend bewilligt werden.
 
@@ -1135,13 +1135,13 @@ beschliesst:
 
 ###### Art. 127 Vollstreckungsarten 1. Schuldbetreibung
 
-<sup>1</sup> Entscheide, die eine Pflicht zur Geldzahlung oder Sicherheitsleistung begründen, werden bei Verzug des Pflichtigen nach den Bestimmungen des Bundesgesetzes über Schuldbetreibung und Konkurs[^10] vollstreckt; sie sind vollstreckbaren Urteilen gemäss Art. 80 dieses Bundesgesetzes gleichgestellt, sobald sie in Rechtskraft erwachsen sind.
+<sup>1</sup> Entscheide, die eine Pflicht zur Geldzahlung oder Sicherheitsleistung begründen, werden bei Verzug des Pflichtigen nach den Bestimmungen des Bundesgesetzes über Schuldbetreibung und Konkurs[^11] vollstreckt; sie sind vollstreckbaren Urteilen gemäss Art. 80 dieses Bundesgesetzes gleichgestellt, sobald sie in Rechtskraft erwachsen sind.
 
 ###### Art. 128 2. Handlung, Dulden, Unterlassen
 
 <sup>1</sup> Ist der Entscheid auf Vornahme einer Handlung, auf Dulden oder Unterlassen gerichtet, können folgende Vollstreckungsmassnahmen getroffen werden:
 
-- 1. Einleitung der Strafverfolgung wegen Ungehorsams gemäss Art. 292 des Schweizerischen Strafgesetzbuches[^11];
+- 1. Einleitung der Strafverfolgung wegen Ungehorsams gemäss Art. 292 des Schweizerischen Strafgesetzbuches[^12];
 - 2. Ersatzvornahme;
 - 3. polizeiliche Hilfe.
 
@@ -1165,7 +1165,7 @@ beschliesst:
 
 ###### Art. 132 Verwaltungsgerichtliche Klagen
 
-<sup>1</sup> Die Urteile des Verwaltungsgerichts gemäss Art. 95 und folgende werden nach den Vorschriften der Zivilprozessordnung[^12] vollstreckt.
+<sup>1</sup> Die Urteile des Verwaltungsgerichts gemäss Art. 95 und folgende werden nach den Vorschriften der Zivilprozessordnung[^13] vollstreckt.
 
 ###### Art. 133 Auswärtige Entscheide
 
@@ -1189,31 +1189,31 @@ beschliesst:
 
 ###### Art. 136 Änderung bestehender Verordnungen 1. Regierungsratsverordnung
 
-<sup>1</sup> § 6 Abs. 2, § 25, § 27 sowie §§ 94–112 der Verordnung vom 21. April 1978 über die Organisation und die Geschäftsführung des Regierungsrates und der Kantonsverwaltung (Regierungsratsverordnung)[^13] werden aufgehoben.
+<sup>1</sup> § 6 Abs. 2, § 25, § 27 sowie §§ 94–112 der Verordnung vom 21. April 1978 über die Organisation und die Geschäftsführung des Regierungsrates und der Kantonsverwaltung (Regierungsratsverordnung)[^14] werden aufgehoben.
 
 <sup>2</sup> Die Regierungsratsverordnung lautet neu: …
 
 ###### Art. 137 2. Einführungsverordnung zur Bundesgesetzgebung über die Unfallversicherung
 
-<sup>1</sup> § 7 Abs. 2 der Einführungsverordnung vom 16. Dezember 1983 zur Bundesgesetzgebung über die Unfallversicherung[^14] wird aufgehoben.
+<sup>1</sup> § 7 Abs. 2 der Einführungsverordnung vom 16. Dezember 1983 zur Bundesgesetzgebung über die Unfallversicherung[^15] wird aufgehoben.
 
 <sup>2</sup> § 7 Abs. 2 lautet neu: …
 
 ###### Art. 138 3. Anwaltsverordnung
 
-<sup>1</sup> § 5 der Verordnung vom 8. April 1972 über die vertragliche Vertretung der Parteien vor den Gerichten (Anwaltsverordnung)[^15] wird aufgehoben.
+<sup>1</sup> § 5 der Verordnung vom 8. April 1972 über die vertragliche Vertretung der Parteien vor den Gerichten (Anwaltsverordnung)[^16] wird aufgehoben.
 
 <sup>2</sup> Die Anwaltsverordnung lautet neu: …
 
 ###### Art. 139 4. Beurkundungsverordnung
 
-<sup>1</sup> § 4 der Vollziehungsverordnung zum Gesetz über die öffentliche Beurkundung (Beurkundungsverordnung)[^16] wird aufgehoben.
+<sup>1</sup> § 4 der Vollziehungsverordnung zum Gesetz über die öffentliche Beurkundung (Beurkundungsverordnung)[^17] wird aufgehoben.
 
 <sup>2</sup> Die Beurkundungsverordnung lautet neu: …
 
 ###### Art. 140 5. Einführungsgesetz zum Bundesgesetz über Investitionskredite und Betriebshilfe in der Landwirtschaft
 
-<sup>1</sup> § 9 und § 10 der Einführungsverordnung vom 22. Dezember 1962 zum Bundesgesetz über Investitionskredite und Betriebshilfe in der Landwirtschaft[^17] werden aufgehoben.
+<sup>1</sup> § 9 und § 10 der Einführungsverordnung vom 22. Dezember 1962 zum Bundesgesetz über Investitionskredite und Betriebshilfe in der Landwirtschaft[^18] werden aufgehoben.
 
 <sup>2</sup> Die Einführungsverordnung zum Bundesgesetz über Investitionskredite und Betriebshilfe in der Landwirtschaft lautet neu: …
 
@@ -1239,7 +1239,7 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen.
 
-<sup>2</sup> Sie tritt gemäss Art. 46 des Organisationsgesetzes[^18] in Kraft und ist in die Gesetzessammlung aufzunehmen.
+<sup>2</sup> Sie tritt gemäss Art. 46 des Organisationsgesetzes[^19] in Kraft und ist in die Gesetzessammlung aufzunehmen.
 
 A 1985, 183, 489
 
@@ -1330,6 +1330,8 @@ A 1985, 183, 489
 | 28.02.2018 | 01.06.2018 | Art. 64d | eingefügt | A 2018, 427, 981 |
 | 12.02.2020 | 01.11.2020 | Art. 116 Abs. 1 | geändert | A 2020, 327, 2029 |
 | 12.02.2020 | 01.11.2020 | Art. 123 Abs. 1 | geändert | A 2020, 327, 2029 |
+| 29.03.2023 | 01.08.2023 | Art. 16 Abs. 1 | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 116 Abs. 2 | geändert | 2023-025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1344,6 +1346,7 @@ A 1985, 183, 489
 | Art. 5 Abs. 1 | 27.05.2015 | 01.01.2016 | geändert | A 2015, 881, 1338 |
 | Art. 12 | 27.05.2015 | 01.01.2016 | totalrevidiert | A 2015, 881, 1338 |
 | Art. 16 | 09.06.2010 | 01.01.2011 | totalrevidiert | A 2010, 1031, 1575 |
+| Art. 16 Abs. 1 | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
 | Art. 21 | 09.06.2010 | 01.01.2011 | totalrevidiert | A 2010, 1031, 1575 |
 | Art. 21a | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1031, 1575 |
 | Art. 24 Abs. 3 | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1031, 1575 |
@@ -1399,6 +1402,7 @@ A 1985, 183, 489
 | Titel 7.1 | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1031, 1575 |
 | Art. 116 | 09.06.2010 | 01.01.2011 | totalrevidiert | A 2010, 1031, 1575 |
 | Art. 116 Abs. 1 | 12.02.2020 | 01.11.2020 | geändert | A 2020, 327, 2029 |
+| Art. 116 Abs. 2 | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
 | Art. 117 | 09.06.2010 | 01.01.2011 | totalrevidiert | A 2010, 1031, 1575 |
 | Art. 118 | 09.06.2010 | 01.01.2011 | totalrevidiert | A 2010, 1031, 1575 |
 | Art. 119 | 09.06.2010 | 01.01.2011 | totalrevidiert | A 2010, 1031, 1575 |
@@ -1419,21 +1423,22 @@ A 1985, 183, 489
 | Art. 140a | 27.05.2015 | 01.01.2016 | eingefügt | A 2015, 881, 1338 |
 | Art. 140b | 27.05.2015 | 01.01.2016 | eingefügt | A 2015, 881, 1338 |
 
-[^1]: NG 161
-[^2]: NG 165
-[^3]: SR 272
+[^1]: NG 261.1
+[^2]: NG 161
+[^3]: NG 165
 [^4]: SR 272
-[^5]: SR 700
-[^6]: NG 265.5
-[^7]: NG 261.11
-[^8]: NG 265.5
-[^9]: SR 272
-[^10]: SR 281.1
-[^11]: SR 311.0
-[^12]: SR 272
-[^13]: NG 151.12 (heute aufgehoben)
-[^14]: NG 742.2
-[^15]: NG 267.1
-[^16]: NG 268.11
-[^17]: NG 823.1
-[^18]: NG 151.1 (heute aufgehoben)
+[^5]: SR 272
+[^6]: SR 700
+[^7]: NG 265.5
+[^8]: NG 261.2
+[^9]: NG 265.5
+[^10]: SR 272
+[^11]: SR 281.1
+[^12]: SR 311.0
+[^13]: SR 272
+[^14]: NG 151.12 (heute aufgehoben)
+[^15]: NG 742.2
+[^16]: NG 267.1
+[^17]: NG 268.11
+[^18]: NG 823.1
+[^19]: NG 151.1 (heute aufgehoben)
