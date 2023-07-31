@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "132.11"
 title: "Geschäftsordnung des Kantonsrats"
 lang: "de"
-version: "2023-03-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/132.11/versions/1785/show_as_json"
+version: "2023-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/132.11/versions/1811/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13462"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsordnung<br>des Kantonsrats
 
 (GO KR)
 
-vom 21.04.2005 (Stand 01.03.2023)
+vom 21.04.2005 (Stand 01.08.2023)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -79,7 +79,7 @@ beschliesst:
 
 ###### Art. 8 Sitzungseinladung
 
-<sup>1</sup> Mindestens zehn Tage vor der Sitzung werden Ort und Zeit sowie Verhandlungsgegenstände im Amtsblatt veröffentlicht und die Einladung an die Ratsmitglieder zusammen mit den Verhandlungsunterlagen versandt.
+<sup>1</sup> Mindestens zehn Tage vor der Sitzung werden Ort und Zeit sowie Verhandlungsgegenstände im Amtsblatt veröffentlicht und die Einladung den Ratsmitgliedern zusammen mit den Verhandlungsunterlagen zugestellt. \*
 
 <sup>2</sup> Unterlagen, die sich für eine Zustellung nicht eignen, werden während zwei Wochen vor der Sitzung zur Einsichtnahme beim Ratssekretariat aufgelegt.
 
@@ -156,7 +156,7 @@ beschliesst:
 - a. die Namen der an- und abwesenden Ratsmitglieder,
 - b. die Bezeichnung der Beratungsgegenstände und -unterlagen,
 - c. die nach einer elektronischen Aufzeichnung verfassten Voten und die Anträge der Sprechenden,
-- d. die Ergebnisse der Abstimmungen und gefassten Entscheide des Rats, mit Angabe der Namen bei Abstimmungen unter Namensaufruf.
+- d. \* die Ergebnisse der Abstimmungen und gefassten Entscheide des Rats, mit Angabe der Namen und des einzelnen Stimmverhaltens bei elektronischen Abstimmungen und bei Abstimmungen unter Namensaufruf.
 
 ###### Art. 19 b. Aufzeichnung
 
@@ -379,13 +379,17 @@ beschliesst:
 
 ###### Art. 44 Stimmabgabe
 
-<sup>1</sup> Die Stimmabgabe erfolgt durch Handaufheben. Der Rat kann geheime schriftliche Abstimmung beschliessen.
+<sup>1</sup> Die Stimmabgabe erfolgt in der Regel elektronisch. Ist das elektronische Abstimmungssystem nicht verfügbar, erfolgt die Stimmabgabe durch Handaufheben. \*
 
-<sup>2</sup> Ist das Ergebnis offenkundig, so kann auf die Ermittlung der Stimmenzahlen verzichtet werden, wenn nicht ein Ratsmitglied die Zählung oder die Feststellung des Gegenmehrs verlangt. Bei Schlussabstimmungen findet immer eine Zählung statt; dabei werden auch die Enthaltungen bekannt gegeben.
+<sup>1a</sup> Der Rat kann mit einfachem Mehr die Stimmabgabe durch Handaufheben oder geheime schriftliche Abstimmung beschliessen. \*
+
+<sup>2</sup> Ist das Ergebnis bei der Stimmabgabe durch Handaufheben offenkundig, so kann auf die Ermittlung der Stimmenzahlen verzichtet werden, wenn nicht ein Ratsmitglied die Zählung verlangt. \*
+
+<sup>2a</sup> Bei der Zählung der Stimmen werden das Mehr, das Gegenmehr und auch die Enthaltungen bekannt gegeben. Bei Schlussabstimmungen findet immer eine Zählung statt. \*
 
 <sup>3</sup> Über unbestrittene Anträge wird nicht abgestimmt.
 
-<sup>4</sup> Ein Drittel der anwesenden Ratsmitglieder kann verlangen, dass sowohl die Stimmen als auch die Enthaltungen bekannt gegeben werden oder dass eine Abstimmung unter Namensaufruf durchgeführt wird.
+<sup>4</sup> Ein Drittel der anwesenden Ratsmitglieder kann verlangen, dass eine Abstimmung unter Namensaufruf durchgeführt wird. \*
 
 ###### Art. 45 Ergebnis
 
@@ -491,7 +495,8 @@ Ursprüngliche Fundstelle: OGS 2005, 28
 geändert durch
 
 - Nachtrag zum Gesetz über den Kantonsrat (Kantonsratsgesetz) vom 15. März 2012, in Kraft seit 1. Juli 2012 (OGS 2012, 15 und 27),
-- Gesetz über das Öffentlichkeitsprinzip vom 1. Dezember 2022 (OGS 2022, 29), Botschaft und Vorlage des Regierungsrats vom 13. Juni 2022, Kantonsratssitzungen vom 27. Oktober und 1. Dezember 2022 (22.22.01), in Kraft seit 1. März 2023 (OGS 2023, 1)
+- Gesetz über das Öffentlichkeitsprinzip vom 1. Dezember 2022 (OGS 2022, 29), Botschaft und Vorlage des Regierungsrats vom 13. Juni 2022, Kantonsratssitzungen vom 27. Oktober und 1. Dezember 2022 (22.22.01), in Kraft seit 1. März 2023 (OGS 2023, 1),
+- Nachtrag vom 30. Juni 2023, in Kraft seit 1. August 2023 (OGS 2023, 20)
 
 OGS 2005, 28
 
@@ -511,12 +516,21 @@ OGS 2005, 28
 | 01.12.2022 | 01.03.2023 | Art. 23 Abs. 1 | geändert | OGS 2022, 29 |
 | 01.12.2022 | 01.03.2023 | Art. 23 Abs. 2 | geändert | OGS 2022, 29 |
 | 01.12.2022 | 01.03.2023 | Art. 23 Abs. 3 | aufgehoben | OGS 2022, 29 |
+| 30.06.2023 | 01.08.2023 | Art. 8 Abs. 1 | geändert | OGS 2023, 20 |
+| 30.06.2023 | 01.08.2023 | Art. 18 Abs. 1, d. | geändert | OGS 2023, 20 |
+| 30.06.2023 | 01.08.2023 | Art. 44 Abs. 1 | geändert | OGS 2023, 20 |
+| 30.06.2023 | 01.08.2023 | Art. 44 Abs. 1a | eingefügt | OGS 2023, 20 |
+| 30.06.2023 | 01.08.2023 | Art. 44 Abs. 2 | geändert | OGS 2023, 20 |
+| 30.06.2023 | 01.08.2023 | Art. 44 Abs. 2a | eingefügt | OGS 2023, 20 |
+| 30.06.2023 | 01.08.2023 | Art. 44 Abs. 4 | geändert | OGS 2023, 20 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.04.2005 | 30.06.2006 | Erstfassung | OGS 2005, 28 |
+| Art. 8 Abs. 1 | 30.06.2023 | 01.08.2023 | geändert | OGS 2023, 20 |
+| Art. 18 Abs. 1, d. | 30.06.2023 | 01.08.2023 | geändert | OGS 2023, 20 |
 | Art. 19 Abs. 2 | 01.12.2022 | 01.03.2023 | geändert | OGS 2022, 29 |
 | Art. 23 Abs. 1 | 01.12.2022 | 01.03.2023 | geändert | OGS 2022, 29 |
 | Art. 23 Abs. 2 | 01.12.2022 | 01.03.2023 | geändert | OGS 2022, 29 |
@@ -525,6 +539,11 @@ OGS 2005, 28
 | Art. 28 Abs. 4 | 15.03.2012 | 01.07.2012 | eingefügt | OGS 2012, 15 |
 | Art. 30 Abs. 5 | 15.03.2012 | 01.07.2012 | geändert | OGS 2012, 15 |
 | Art. 30 Abs. 6 | 15.03.2012 | 01.07.2012 | eingefügt | OGS 2012, 15 |
+| Art. 44 Abs. 1 | 30.06.2023 | 01.08.2023 | geändert | OGS 2023, 20 |
+| Art. 44 Abs. 1a | 30.06.2023 | 01.08.2023 | eingefügt | OGS 2023, 20 |
+| Art. 44 Abs. 2 | 30.06.2023 | 01.08.2023 | geändert | OGS 2023, 20 |
+| Art. 44 Abs. 2a | 30.06.2023 | 01.08.2023 | eingefügt | OGS 2023, 20 |
+| Art. 44 Abs. 4 | 30.06.2023 | 01.08.2023 | geändert | OGS 2023, 20 |
 | Art. 50 Abs. 4 | 15.03.2012 | 01.07.2012 | eingefügt | OGS 2012, 15 |
 | Art. 53 Abs. 3 | 15.03.2012 | 01.07.2012 | geändert | OGS 2012, 15 |
 | Art. 53 Abs. 4 | 15.03.2012 | 01.07.2012 | geändert | OGS 2012, 15 |
