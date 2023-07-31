@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.15-1"
 title: "Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg über die Beiträge an die Unterrichtskosten"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/231082/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/253780/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24042"
 format: "pdf"
 ---
@@ -15,13 +15,12 @@ format: "pdf"
 
 Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg über
 die Beiträge an die Unterrichtskosten (BEJUNE-Vereinbarung)
-vom 01.07.2015 (Stand 01.08.2022)
+vom 01.07.2015 (Stand 01.08.2024)
 
 Der Regierungsrat des Kantons Bern, der Staatsrat des Kantons Neuenburg,
 die Regierung des Kantons Jura,
 vereinbaren Folgendes:
-Art. 1
-Geltungsbereich und Zweck
+Art. 1 Geltungsbereich und Zweck
 1
 Diese Vereinbarung regelt den Beitrag der Vereinbarungskantone an die Unterrichtskosten im Bereich der nachobligatorischen Ausbildung, einschliesslich
 der Übergangsangebote, mit Ausnahme der höheren Berufsbildung, der Universitäten, der Fachhochschulen und der Pädagogischen Hochschulen.
@@ -46,8 +45,7 @@ zu vereinheitlichen.
 3
 Zwei Vereinbarungskantone können Bestimmungen erlassen, die von denen
 dieser Vereinbarung abweichen.
-Art. 2
-Grundsätze
+Art. 2 Grundsätze
 1
 Um an einer Einrichtung eines Vereinbarungskantons zugelassen zu werden,
 muss die Person in Ausbildung
@@ -77,11 +75,10 @@ beschränken.
 3
 
 Die Personen in Ausbildung unterstehen der Schulgesetzgebung des Ausbildungskantons, namentlich was die Versetzung, den Ausschluss und die Ausbildungsgebühren betrifft.
-In Bezug auf Stipendien und andere Studienförderungsmassnahmen unterstehen die Personen in Ausbildung der Gesetzgebung ihres Wohnsitzkantons.
 4
 
-Art. 3
-Gründe
+In Bezug auf Stipendien und andere Studienförderungsmassnahmen unterstehen die Personen in Ausbildung der Gesetzgebung ihres Wohnsitzkantons.
+Art. 3 Gründe
 1
 Die Vereinbarungskantone können Beiträge an die Unterrichtskosten leisten,
 wenn
@@ -104,8 +101,7 @@ des Semesters, in dessen Verlauf der Grund weggefallen ist, zu entrichten.
 
 439.15-1
 
-Art. 4
-Zahlungspflichtiger Kanton
+Art. 4 Zahlungspflichtiger Kanton
 1
 Für den beruflichen Unterricht in der dualen Ausbildung ist derjenige Kanton
 zahlungspflichtig, der den Lehrvertrag validiert hat. Dieser entscheidet im Einvernehmen mit dem Schulortskanton über eine Zuweisung zu einer ausserkantonalen Berufsfachschule. Die Anmeldung erfolgt gemäss Praxis des Schulortskantons.
@@ -135,8 +131,7 @@ der Kanton, in dem mündige Lernende mindestens zwei Jahre ununterbrochen gewohn
 Führung eines Familienhaushalts und das Leisten von Militärdienst;
 in allen übrigen Fällen der Kanton, in dem sich der zivilrechtliche Wohnsitz der Eltern bzw. der Sitz der zuletzt zuständigen Vormundschaftsbehörde befindet.
 
-Art. 5
-Beiträge an die Unterrichtskosten
+Art. 5 Beiträge an die Unterrichtskosten
 1
 Ein Anhang legt die Beiträge an die Unterrichtskosten fest, dies auf der
 Grundlage der um 35 Prozent reduzierten Tarife, die in der interkantonalen
@@ -157,15 +152,12 @@ pro Semester, Modul oder Lektion
 
 4
 
+3
+
 Die im Anhang festgelegten Beiträge werden bis spätestens am 31. Mai für
 das folgende Schuljahr von den betreffenden Departementsvorsteherinnen und
 Departementsvorstehern überarbeitet und angepasst.
-3
-
-Art. 6
-
-Behandlung von Personen in Ausbildung ohne Bewilligung zum
-Besuch einer Einrichtung
+Art. 6 Behandlung von Personen in Ausbildung ohne Bewilligung zum Besuch einer Einrichtung
 1
 Die Vereinbarungskantone verlangen von den Personen in Ausbildung, die
 keine Bewilligung zum Besuch einer Einrichtung ausserhalb ihres Wohnsitzkantons erhalten haben, zusätzlich zu den Ausbildungsgebühren einen Betrag,
@@ -175,15 +167,14 @@ oder westschweizerischen Vereinbarungen entspricht.
 
 Die Gesetzgebung der Vereinbarungskantone bleibt vorbehalten.
 
-Art. 7
-Vollzugskommission
+Art. 7 Vollzugskommission
 1
 Eine aus drei bis sechs Mitgliedern bestehende Kommission überwacht den
 Vollzug dieser Vereinbarung.
-Die Kommissionsmitglieder werden zu gleichen Teilen von den zuständigen
-Ämtern und Stellen der Vereinbarungskantone bezeichnet.
 2
 
+Die Kommissionsmitglieder werden zu gleichen Teilen von den zuständigen
+Ämtern und Stellen der Vereinbarungskantone bezeichnet.
 3
 
 a
@@ -196,18 +187,15 @@ Sie schlägt mögliche Änderungen dieser Vereinbarung und ihres Anhangs
 vor.
 Sie erlässt Empfehlungen für den Vollzug dieser Vereinbarung.
 
-Art. 8
-Stichdaten
+Art. 8 Stichdaten
 1
 Die Stichdaten für die Berechnung der Anzahl Personen in Ausbildung sind
 der 15. November und der 15. Mai.
-Art. 9
-Geschuldete Beiträge
+Art. 9 Geschuldete Beiträge
 1
 Die Beiträge werden für ein ganzes Semester oder ein vollständiges Modul
 geschuldet.
-Art. 10
-Gesuch und Anmeldung
+Art. 10 Gesuch und Anmeldung
 1
 Personen in Ausbildung richten ihre Gesuche um Übernahme der Beiträge an
 die Unterrichtskosten
@@ -227,25 +215,21 @@ Beginn der Ausbildung zur Entscheidung an die zuständige Stelle des
 Wohnsitzkantons weiterleitet.
 2
 Jeder Vereinbarungskanton legt das Vollzugsverfahren unter Berücksichtigung der Empfehlungen der Vollzugskommission fest.
-Art. 11
-Rechnung
+Art. 11 Rechnung
 1
 Die Rechnungen werden zwei Mal pro Jahr, spätestens am 30. November
 und am 31. Mai, von den Bildungseinrichtungen oder von den zuständigen
 Stellen der Vereinbarungskantone ausgestellt. Die Rechnungen sind innerhalb
 von 30 Tagen zu begleichen.
-Art. 12
-Kündigung
+Art. 12 Kündigung
 1
 Diese Vereinbarung kann mit einer Kündigungsfrist von zwei Jahren jeweils
 auf den 31. Juli gekündigt werden.
-Art. 13
-Eingegangene Verpflichtungen
+Art. 13 Eingegangene Verpflichtungen
 1
 Kündigt ein Vereinbarungskanton die Vereinbarung, bleiben die mit der Vereinbarung eingegangenen Verpflichtungen in Bezug auf Personen, die sich
 zum Zeitpunkt der Vereinbarungskündigung noch in Ausbildung befinden, unverändert bestehen.
-Art. 14
-Aufhebung und Übergangsbestimmungen
+Art. 14 Aufhebung und Übergangsbestimmungen
 1
 Die Vereinbarung vom 5./6./13. Mai 2009 zwischen den Kantonen Bern, Jura
 und Neuenburg über die Beiträge an die Unterrichtskosten (BEJUNE-Vereinbarung) wird aufgehoben.
@@ -253,8 +237,7 @@ und Neuenburg über die Beiträge an die Unterrichtskosten (BEJUNE-Vereinbarung)
 
 Die Verpflichtungen, die die Vereinbarungskantone gemäss der in Absatz 1
 erwähnten Vereinbarung eingegangen sind, bleiben für Personen, die ihre Ausbildung vor dem 1. August 2015 begonnen haben, mit Ausnahme der Tarife unverändert. Ab dem Schuljahr 2015 gelten die im neuen Anhang der Vereinbarung festgelegten Tarife für das Schuljahr 2015/2016.
-Art. 15
-Inkrafttreten
+Art. 15 Inkrafttreten
 1
 Diese Vereinbarung tritt nach dem entsprechenden Entscheid der drei Kantone auf das folgende Schuljahr hin, aber frühestens am 1. August 2015, in Kraft.
 
@@ -273,6 +256,7 @@ Generalsekretariat
 Sulgeneckstrasse 70
 3005 Bern
 Er ist auch auf Internet verfügbar unter: http://www.erz.be.ch > Formation professionnelle > Projets > Fréquentation d’une école extracantonale > Conventions sur les écolages
+
 Art. A1-2 *
 1
 Die Änderung vom 5. April 2017 des Anhangs zur BEJUNE-Vereinbarung
@@ -317,6 +301,7 @@ Sulgeneckstrasse 70
 8
 
 Er ist auch auf Internet verfügbar unter: http://www.erz.be.ch > Formation professionnelle > Ecoles professionnelles > Fréquentation d’une école extracantonale > Conventions sur les contributions aux frais d'enseignement
+
 Art. A1-5 *
 1
 Die Änderung vom 12./16./17. Februar 2020 des Anhangs zur BEJUNE-Vereinbarung wird nur in Form eines Verweises veröffentlicht.
@@ -355,10 +340,38 @@ Postfach
 3000 Bern 22
 Sie ist auch auf Internet verfügbar unter: http://www.bkd.be.ch > E-Services &
 Dienstleistungen > Finanzierung ausserkantonaler Schulbesuch > Ausserkantonaler Schulbesuch Gymnasium und Fachmittelschule > BEJUNE-Vereinbarung
+Art. A1-8 *
+1
+Die Änderung vom 12. Mai / 12. Juni / 4. Juli 2023 des Anhangs zur BEJUNEVereinbarung wird nur in Form eines Verweises veröffentlicht.
+Sie kann bei folgender Stelle bezogen werden:
+Bildungs- und Kulturdirektion des Kantons Bern
+Mittelschul- und Berufsbildungsamt
+Kasernenstrasse 27
+Postfach
+3000 Bern 22
 
 439.15-1
 
 10
+
+Sie ist auch auf Internet verfügbar unter: http://www.bkd.be.ch > E-Services &
+Dienstleistungen > Finanzierung ausserkantonaler Schulbesuch > Ausserkantonaler Schulbesuch Gymnasium und Fachmittelschule > BEJUNE-Vereinbarung
+Art. A1-9 *
+1
+Die Änderung vom 31. Mai 2024 des Anhangs zur BEJUNE-Vereinbarung
+wird nur in Form eines Verweises veröffentlicht.
+Sie kann bei folgender Stelle bezogen werden:
+Bildungs- und Kulturdirektion des Kantons Bern
+Mittelschul- und Berufsbildungsamt
+Kasernenstrasse 27
+Postfach
+3000 Bern 22
+Sie ist auch auf Internet verfügbar unter: http://www.bkd.be.ch > E-Services &
+Dienstleistungen > Finanzierung ausserkantonaler Schulbesuch > Ausserkantonaler Schulbesuch Gymnasium und Fachmittelschule > BEJUNE-Vereinbarung
+
+11
+
+439.15-1
 Neuenburg, 6. Juli 2015
 Im Namen des Staatsrates
 Die Präsidentin: Monika Maire-Hefti
@@ -372,9 +385,9 @@ Im Namen des Regierungsrates
 Der Präsident: Hans-Jürg Käser
 Der Staatsschreiber: Christoph Auer
 
-11
-
 439.15-1
+
+12
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -386,6 +399,8 @@ Beschluss
 17.02.2020
 26.04.2021
 13.10.2022
+04.07.2023
+31.05.2024
 
 Inkrafttreten
 01.08.2015
@@ -396,6 +411,8 @@ Inkrafttreten
 01.08.2020
 01.08.2021
 01.08.2022
+01.08.2023
+01.08.2024
 
 Element
 Erlass
@@ -406,9 +423,13 @@ Art. A1-5
 Art. A1-6
 Art. A1-6
 Art. A1-7
+Art. A1-8
+Art. A1-9
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -426,10 +447,12 @@ BAG-Fundstelle
 20-045
 21-051
 23-038
+23-055
+25-039
+
+13
 
 439.15-1
-
-12
 
 Änderungstabelle - nach Artikel
 Element
@@ -441,6 +464,8 @@ Art. A1-5
 Art. A1-6
 Art. A1-6
 Art. A1-7
+Art. A1-8
+Art. A1-9
 
 Beschluss
 01.07.2015
@@ -451,6 +476,8 @@ Beschluss
 17.02.2020
 26.04.2021
 13.10.2022
+04.07.2023
+31.05.2024
 
 Inkrafttreten
 01.08.2015
@@ -461,9 +488,13 @@ Inkrafttreten
 01.08.2020
 01.08.2021
 01.08.2022
+01.08.2023
+01.08.2024
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -481,3 +512,5 @@ BAG-Fundstelle
 20-045
 21-051
 23-038
+23-055
+25-039

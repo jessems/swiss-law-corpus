@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.15-1"
 title: "Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg über die Beiträge an die Unterrichtskosten"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/231082/fr"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/253780/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24042"
 format: "pdf"
 ---
@@ -15,13 +15,12 @@ format: "pdf"
 
 Convention entre Berne, Jura et Neuchâtel sur les contributions aux frais
 d'enseignement (Convention BEJUNE)
-du 01.07.2015 (état au 01.08.2022)
+du 01.07.2015 (état au 01.08.2024)
 
 Le Conseil-exécutif du Canton de Berne, Le Gouvernement de la République
 et Canton du Jura, Le Conseil d'Etat de la République et canton de Neuchâtel,
 conviennent de ce qui suit:
-Art. 1
-Champ d’application et objectifs
+Art. 1 Champ d’application et objectifs
 1
 La Convention règle la contribution des cantons signataires aux frais d’enseignement dans le domaine de la formation post-obligatoire, y compris les transitions, à l’exclusion de la formation professionnelle supérieure, des universités,
 des hautes écoles spécialisées et des hautes écoles pédagogiques
@@ -48,8 +47,7 @@ de calcul et de prélèvement des dites contributions.
 3
 Deux cantons signataires peuvent adopter des dispositions qui divergent de
 celles de la présente convention.
-Art. 2
-Principes
+Art. 2 Principes
 1
 Pour pouvoir être admise dans un établissement d’un canton signataire, la
 personne en formation doit
@@ -69,23 +67,22 @@ le canton de domicile.
 
 2
 
+2
+
 Les élèves admis issus des cantons signataires bénéficient des mêmes droits
 que ceux du canton siège, notamment en ce qui concerne la composition des
 classes, la promotion, l’exclusion ainsi que les taxes de scolarité, de cours et
 d’études. Les cantons signataires peuvent cependant limiter l’admission des
 personnes en formation des autres cantons signataires.
-2
-
 3
 
 Les personnes en formation sont soumises à la législation scolaire du canton
 de formation, notamment en ce qui concerne la promotion, l’exclusion et les
 émoluments de formation.
-En matière de bourse ou de mesures d’encouragement aux études, les personnes en formation sont soumises à la législation de leur canton de domicile.
 4
 
-Art. 3
-Motifs
+En matière de bourse ou de mesures d’encouragement aux études, les personnes en formation sont soumises à la législation de leur canton de domicile.
+Art. 3 Motifs
 1
 Les cantons signataires peuvent verser des contributions aux frais d’enseignement si
 a
@@ -107,16 +104,16 @@ personne en formation de concilier de manière manifestement plus aisée sa
 formation scolaire avec les exigences d’une pratique artistique, musicale ou
 sportive de haut niveau. Ces contributions sont versées au plus tard jusqu’à la
 fin du semestre au cours duquel le motif a disparu.
-Art. 4
-Canton débiteur
+Art. 4 Canton débiteur
 1
 S’agissant de l’enseignement professionnel en formation duale, le canton débiteur est le canton qui a validé le contrat d’apprentissage. Celui-ci décide de
 l’affectation d’un apprenti ou d’une apprentie dans une école professionnelle
 sise en dehors des frontières cantonales en accord avec le canton siège de ladite école, et les inscriptions se font conformément à la procédure en vigueur
 dans ce dernier.
+2
+
 S’agissant des autres formations régies par la présente convention, le canton
 débiteur est le canton de domicile au début de la formation.
-2
 
 3
 3
@@ -153,8 +150,7 @@ dans tous les autres cas, le canton dans lequel se trouve le domicile civil
 des parents ou le siège des autorités tutélaires compétentes en dernier
 lieu.
 
-Art. 5
-Contributions aux frais d’enseignement
+Art. 5 Contributions aux frais d’enseignement
 1
 L’annexe fixe les contributions aux frais d’enseignement sur la base des tarifs
 définis dans la convention intercantonale réglant la fréquentation d’une école
@@ -181,9 +177,7 @@ RSB 439.16
 
 4
 
-Art. 6
-
-Traitement des personnes en formation n’ayant pas reçu l’autorisation de fréquenter un établissement
+Art. 6 Traitement des personnes en formation n’ayant pas reçu l’autorisation de fréquenter un établissement
 1
 Les cantons signataires demandent aux personnes en formation qui n’ont pas
 reçu l’autorisation de fréquenter un établissement hors de leur canton de domicile, en plus des émoluments de formation, un montant au moins équivalent
@@ -192,15 +186,14 @@ aux contributions aux frais d’enseignement conformément aux conventions natio
 
 La législation des cantons signataires est réservée.
 
-Art. 7
-Commission d’application
+Art. 7 Commission d’application
 1
 Une commission de trois à six membres est instituée pour veiller à l’application de la convention.
+2
+
 Les membres de la commission sont désignés par les services ou offices
 compétents des cantons signataires, à raison d’une représentation équivalente
 par canton signataire..
-2
-
 3
 
 a
@@ -213,16 +206,13 @@ propose les modifications susceptibles d’être apportées à la présente
 convention et à son annexe;
 édicte des recommandations pour l’application de la convention.
 
-Art. 8
-Dates déterminantes
+Art. 8 Dates déterminantes
 1
 Les dates déterminantes pour le calcul du nombre des personnes en formation sont le 15 novembre et le 15 mai.
-Art. 9
-Contributions dues
+Art. 9 Contributions dues
 1
 Les contributions sont dues pour un semestre ou un module entier.
-Art. 10
-Demande et inscription
+Art. 10 Demande et inscription
 1
 Les personnes en formation adressent leurs demandes de prise en charge
 des contributions aux frais d’enseignement
@@ -239,27 +229,23 @@ de domicile.
 
 439.15-1
 
-Chaque canton signataire fixe la procédure d’application en tenant compte
-des recommandations de la commission d’application.
 2
 
-Art. 11
-Facture
+Chaque canton signataire fixe la procédure d’application en tenant compte
+des recommandations de la commission d’application.
+Art. 11 Facture
 1
 Les factures sont établies deux fois par année, au plus tard le 30 novembre et
 le 31 mai, par les établissements ou les services compétents des cantons signataires. Cette facture est payable dans les 30 jours.
-Art. 12
-Dénonciation
+Art. 12 Dénonciation
 1
 La convention peut être dénoncée deux ans à l’avance pour le 31 juillet.
-Art. 13
-Maintien des obligations
+Art. 13 Maintien des obligations
 1
 Lorsqu’un canton signataire dénonce la convention, les obligations qu’il avait
 contractées demeurent inchangées concernant des personnes se trouvant en
 formation au moment de la dénonciation de la convention.
-Art. 14
-Abrogation et dispositions transitoires
+Art. 14 Abrogation et dispositions transitoires
 1
 La convention des 5, 6 et 13 mai 2009 entre Berne, Jura et Neuchâtel sur les
 contributions aux frais d’enseignement (Convention BEJUNE) est abrogée.
@@ -269,8 +255,7 @@ Les obligations que les cantons signataires avaient contractées selon la
 Convention mentionnée à l’alinéa 1 demeurent inchangées pour les personnes
 qui ont débuté leur formation avant le 1er août 2015, à l’exception des tarifs. A
 partir de la rentrée 2015, les tarifs appliqués sont ceux figurant dans la nouvelle annexe de l’année scolaire 2015/2016.
-Art. 15
-Entrée en vigueur
+Art. 15 Entrée en vigueur
 1
 La présente convention entre en vigueur après décision des trois cantons au
 début de l’année scolaire suivante, mais au plus tôt le 1er août 2015.
@@ -384,6 +369,37 @@ Elle est également disponible sur Internet à l’adresse suivante:
 http://www.bkd.be.ch > Services numériques & prestations > Financement de
 la fréquentation d’une école extracantonale > Fréquentation d’un gymnase extracantonal ou d’une école de culture générale extracantonale > Convention
 BEJUNE
+Art. A1-8 *
+1
+La modification des 12 mai / 12 juin / 4 juillet 2023 de l’annexe à la Convention BEJUNE est uniquement publiée sous la forme d’un renvoi.
+Elle peut être obtenue à l’adresse suivante:
+Direction de l’instruction publique et de la culture du canton de Berne
+Office des écoles moyennes et de la formation professionnelle
+Kasernenstrasse 27
+Case postale
+3000 Berne 22
+Elle est également disponible sur Internet à l’adresse suivante:
+http://www.bkd.be.ch > Services numériques & prestations > Financement de
+la fréquentation d’une école extracantonale > Fréquentation d’un gymnase extracantonal ou d’une école de culture générale extracantonale > Convention
+BEJUNE
+
+439.15-1
+
+10
+
+Art. A1-9 *
+1
+La modification du 31 mai 2024 de l’annexe à la Convention BEJUNE est uniquement publiée sous la forme d’un renvoi.
+Elle peut être obtenue à l’adresse suivante:
+Direction de l’instruction publique et de la culture du canton de Berne
+Office des écoles moyennes et de la formation professionnelle
+Kasernenstrasse 27
+Case postale
+3000 Berne 22
+Elle est également disponible sur Internet à l’adresse suivante:
+http://www.bkd.be.ch > Services numériques & prestations > Financement de
+la fréquentation d’une école extracantonale > Fréquentation d’un gymnase extracantonal ou d’une école de culture générale extracantonale > Convention
+BEJUNE
 
 Neuchâtel, le 6 juillet 2015
 Au nom du Conseil d’Etat,
@@ -398,9 +414,9 @@ Au nom du Conseil-exécutif,
 le président: Hans-Jürg Käser
 le chancelier: Christoph Auer
 
-439.15-1
+11
 
-10
+439.15-1
 
 Tableau des modifications par date de décision
 Décision
@@ -412,6 +428,8 @@ Décision
 17.02.2020
 26.04.2021
 13.10.2022
+04.07.2023
+31.05.2024
 
 Entrée en vigueur
 01.08.2015
@@ -422,6 +440,8 @@ Entrée en vigueur
 01.08.2020
 01.08.2021
 01.08.2022
+01.08.2023
+01.08.2024
 
 Elément
 
@@ -437,8 +457,12 @@ Art. A1-5
 Art. A1-6
 Art. A1-6
 Art. A1-7
+Art. A1-8
+Art. A1-9
 
 première version
+introduit
+introduit
 introduit
 introduit
 introduit
@@ -455,10 +479,12 @@ introduit
 20-045
 21-051
 23-038
-
-11
+23-055
+25-039
 
 439.15-1
+
+12
 
 Tableau des modifications par disposition
 Elément
@@ -473,6 +499,8 @@ Art. A1-5
 Art. A1-6
 Art. A1-6
 Art. A1-7
+Art. A1-8
+Art. A1-9
 
 01.07.2015
 05.04.2017
@@ -482,6 +510,8 @@ Art. A1-7
 17.02.2020
 26.04.2021
 13.10.2022
+04.07.2023
+31.05.2024
 
 Entrée en vigueur
 01.08.2015
@@ -492,12 +522,16 @@ Entrée en vigueur
 01.08.2020
 01.08.2021
 01.08.2022
+01.08.2023
+01.08.2024
 
 Modification
 
 Référence ROB
 
 première version
+introduit
+introduit
 introduit
 introduit
 introduit
@@ -514,3 +548,5 @@ introduit
 20-045
 21-051
 23-038
+23-055
+25-039
