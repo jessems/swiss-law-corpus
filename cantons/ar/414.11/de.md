@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "414.11"
 title: "Einführungsgesetz zum Bundesgesetz über die Berufsbildung"
 lang: "de"
-version: "2016-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/414.11/versions/994/show_as_json"
+version: "2023-08-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/414.11/versions/1496/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2153"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zum Bundesgesetz über die Berufsbildung
 
 (EG zum BBG)
 
-vom 24.09.2007 (Stand 01.01.2016)
+vom 24.09.2007 (Stand 01.08.2023)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -85,9 +85,7 @@ beschliesst:
 - c) die Aufsicht über die Berufsfachschule;
 - d) die Wahrnehmung der übrigen Aufgaben und Kompetenzen, die das Berufsbildungsgesetz dem Kanton überträgt.
 
-###### Art. 7 Berufsbildungskommission
-
-<sup>1</sup> Der Regierungsrat wählt eine Berufsbildungskommission, welche das Departement Bildung und Kultur in Fragen der Berufsbildung, der Berufs- und Laufbahnberatung sowie in der Weiterbildung berät und unterstützt. Er regelt die Zusammensetzung und die Aufgaben sowie die weiteren Einzelheiten. \*
+###### Art. 7 \* …
 
 ###### Art. 8 Prüfungskommission
 
@@ -367,6 +365,7 @@ Lf. Nr. / Abl. 1003
 | 11.05.2015 | 01.01.2016 | Art. 36 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 36 Abs. 2, c) | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 37 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 27.03.2023 | 01.08.2023 | Art. 7 | aufgehoben | 26 / 30.06.2023 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -377,6 +376,7 @@ Lf. Nr. / Abl. 1003
 | Art. 4a | 24.03.2014 | 01.01.2015 | eingefügt | 1271 / 2014, S. 351 |
 | Art. 6 | 11.05.2015 | 01.01.2016 | Titel geändert | 1287 / 2015, S. 588 |
 | Art. 6 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 7 | 27.03.2023 | 01.08.2023 | aufgehoben | 26 / 30.06.2023 |
 | Art. 7 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 10 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 12 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
