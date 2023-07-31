@@ -3,244 +3,200 @@ jurisdiction: "SH"
 number: "411.111"
 title: "Verordnung über die Bildung von Schulkreisen für die Orientierungsschulen und die Sonderklassen"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/220108/de"
+version: "2023-08-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/411.111/versions/797/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14444"
-format: "pdf"
+format: "lexwork"
 ---
 
 411.111
-Verordnung
-über die Bildung von Schulkreisen für die
-Orientierungsschulen und die Sonderklassen
-vom 13. Dezember 1983
+
+Verordnung über die Bildung von Schulkreisen für die Orientierungsschulen und die Sonderklassen
+
+Vom 13.12.1983 (Stand 01.08.2023)
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 6 und 73 des Schulgesetzes vom 27. April 1981 1),
+
+gestützt auf Art. 6 und 73 des Schulgesetzes vom 27. April 1981[^1],
+
 beschliesst:
-§ 1
-Für die Orientierungsschulen werden folgende Schulkreise bezeichnet:
-1. Beringen und Löhningen. 11)
-2. Hallau mit Oberhallau.
-3. … 15)
-4. Neuhausen am Rheinfall.
-5. Neunkirch mit Gächlingen und Siblingen.
-6. … 13)
-7. Rüdlingen mit Buchberg.
-8. Schaffhausen mit Büttenhardt, Dörflingen, Lohn, Stetten, Merishausen und Bargen. 16)
-9. Schleitheim mit Beggingen.
-10. Stein am Rhein mit Ramsen, Hemishofen und Buch. 14)
-11. Thayngen. 9)
-12. Wilchingen und Trasadingen 6)
-2 Die erstgenannte Gemeinde ist jeweils Schulortsgemeinde.
-1
 
-Amtsblatt 1983, S. 1025; Rechtsbuch 1964, Nr. 77a.
-Schaffhauser Rechtsbuch 1997
+###### § 1
 
-1/2023
+<sup>1</sup> Für die Orientierungsschulen werden folgende Schulkreise bezeichnet:
 
-1
+- 1. \* Beringen mit Löhningen
+- 2.–3. \* …
+- 4. Neuhausen am Rheinfall
+- 5. \* Neunkirch, Hallau und Wilchingen (Zweckverband «GOSU») mit Gächlingen, Siblingen, Oberhallau und Trasadingen
+- 6. \* …
+- 7. \* Rüdlingen und Buchberg (Zweckverband «Schulen Rüdlingen-Buchberg»)
+- 8. \* Schaffhausen mit Büttenhardt, Dörflingen, Lohn, Stetten, Merishausen und Bargen
+- 9. \* Schleitheim und Beggingen (Zweckverband «Schule Randental»)
+- 10. \* Stein am Rhein mit Ramsen, Hemishofen und Buch
+- 11. \* Thayngen
+- 12. \* …
 
-411.111
+<sup>2</sup> Die erstgenannte Gemeinde ist in der Regel Schulortsgemeinde. \*
 
-Schulkreise für die Orientierungsschulen und die Sonderklassen
-§ 2
-Für die Sonderklassen werden unter Vorbehalt von § 3 folgende
-Schulkreise bezeichnet:
-1. Beringen mit Beggingen, Gächlingen, … 12), Hallau, Löhningen,
-Neunkirch, Oberhallau, Schleitheim, Siblingen, Trasadingen und
-Wilchingen. 6)
-2. Neuhausen am Rheinfall.
-3. Schaffhausen mit Bargen, Büttenhardt, Dörflingen, Lohn, Merishausen und Stetten. 9)
-4. Stein am Rhein mit Buch, Hemishofen und Ramsen.
-5. Thayngen. 9)
-2 Die erstgenannte Gemeinde ist jeweils Schulortsgemeinde. Entscheidet sich die Schulortsgemeinde für die integrative Schulform,
-wird sie von der Pflicht zur Führung von Sonderklassen entbunden.
-In diesem Fall müssen die verbleibenden Gemeinden mit separativen Schulformen die Schulung ihrer Sonderklassenschüler bzw. schülerinnen in ihrer oder einer anderen Gemeinde inner- oder ausserhalb ihres Schulkreises sicherstellen. 7)
-3 … 8)
-1
+###### § 2
 
-§ 3
-Für die Abschlussklassen der Sonderklassen (Werkklassen) bilden
-alle Gemeinden des Kantons einen einzigen Schulkreis.
-2
-Schulortsgemeinden sind:
-1. Neuhausen am Rheinfall für Klassen mit Ausbildung in vorwiegend handwerklicher Richtung.
-2. Schaffhausen für Klassen mit Ausbildung in vorwiegend hauswirtschaftlich/handwerklicher Richtung.
-1
+<sup>1</sup> Für die Sonderklassen werden unter Vorbehalt von § 3 folgende Schulkreise bezeichnet:
 
-§ 4
-In Schulkreisen mit kleinen Schülerzahlen können Schüler der Orientierungsschule Nachbarschulkreisen zugewiesen werden, wenn
-die Schülerzahlen dies erfordern.
-2
-In besonderen Fällen kann der Gemeinde die Führung einer eigenen Sonderklasse bewilligt werden, oder es können Schüler einer
-anderen Gemeinde zugewiesen werden.
-3
-Diese Ausnahmen bedürfen der Bewilligung des Regierungsrates.
-1
+- 1. \* Beringen mit Beggingen, Gächlingen, Hallau, Löhningen, Neunkirch, Oberhallau, Schleitheim, Siblingen, Trasadingen und Wilchingen
+- 2. Neuhausen am Rheinfall
+- 3. \* Schaffhausen mit Bargen, Büttenhardt, Dörflingen, Lohn, Merishausen und Stetten
+- 4. Stein am Rhein mit Buch, Hemishofen und Ramsen
+- 5. \* Thayngen
 
-2
+<sup>2</sup> Die erstgenannte Gemeinde ist jeweils Schulortsgemeinde. Entscheidet sich die Schulortsgemeinde für die integrative Schulform, wird sie von der Pflicht zur Führung von Sonderklassen entbunden. In diesem Fall müssen die verbleibenden Gemeinden mit separativen Schulformen die Schulung ihrer Sonderklassenschüler bzw. ‑schülerinnen in ihrer oder einer anderen Gemeinde inner- oder ausserhalb ihres Schulkreises sicherstellen. \*
 
-Schaffhauser Rechtsbuch 1997
+<sup>3</sup> … \*
 
-Schulkreise für die Orientierungsschulen und die Sonderklassen
+###### § 3
 
-411.111
+<sup>1</sup> Für die Abschlussklassen der Sonderklassen (Werkklassen) bilden alle Gemeinden des Kantons einen einzigen Schulkreis.
 
-§ 5
-1 Die Kreisschulbehörden für Orientierungsschulen bestehen aus
-der Schulbehörde der Trägergemeinde und den Vertretern derjenigen Gemeinden, die nicht Schulort sind. Sie umfassen 5-11 Mitglieder.
-2 In Gemeinden, welche nicht Schulort sind, ordnen die Schulbehörden die folgende Anzahl Vertreter in die Kreisschulbehörde ab:
+<sup>2</sup> Schulortsgemeinden sind:
 
-Schulkreis
+- 1. Neuhausen am Rheinfall für Klassen mit Ausbildung in vorwiegend handwerklicher Richtung
+- 2. Schaffhausen für Klassen mit Ausbildung in vorwiegend hauswirtschaftlich / handwerklicher Richtung
 
-Gemeinde
+###### § 4
 
-Beringen
+<sup>1</sup> In Schulkreisen mit kleinen Schülerzahlen können Schüler der Orientierungsschule Nachbarschulkreisen zugewiesen werden, wenn die Schülerzahlen dies erfordern.
 
-… 12)
-Löhningen
-Oberhallau
-Bargen
+<sup>2</sup> In besonderen Fällen kann der Gemeinde die Führung einer eigenen Sonderklasse bewilligt werden, oder es können Schüler einer anderen Gemeinde zugewiesen werden.
 
-Hallau
-Merishausen
-Neuhausen am Rheinfall
-Neunkirch
-Ramsen
-Rüdlingen
-Schaffhausen 16)
+<sup>3</sup> Diese Ausnahmen bedürfen der Bewilligung des Regierungsrates.
 
-Gächlingen
-Siblingen
-Buch
-Buchberg
-Büttenhardt
-Dörflingen
-Lohn
-Stetten
-Merishausen
-Bargen
+###### § 5 \*
 
-Schleitheim
-Stein am Rhein
+<sup>1</sup> Die Kreisschulbehörden für Orientierungsschulen bestehen aus der Schulbehörde der Schulortsgemeinde bzw. der Verbandsschulbehörde und den Vertretern derjenigen Gemeinden, die nicht Schulort bzw. nicht im Zweckverband sind. Sie umfassen 5–11 Mitglieder.
 
-Beggingen
-Ramsen 14)
-Hemishofen 14)
-Buch 14)
+<sup>2</sup> In Gemeinden, welche nicht Schulort bzw. nicht im Zweckverband sind, ordnen die Schulbehörden die folgende Anzahl Vertreter in die Kreisschulbehörde bzw. Verbandsschulbehörde ab:
 
-Thayngen
+- a) Schulkreis Beringen:
+  -  …
+  -  Löhningen: 2 Vertreter
+- b) Schulkreis Neuhausen am Rheinfall: keine Vertreter
+- c) Schulkreis Neunkirch, Hallau und Wilchingen:
+  -  Gächlingen: 1 Vertreter
+  -  Siblingen: 1 Vertreter
+  -  Oberhallau: 1 Vertreter
+  -  Trasadingen: 1 Vertreter
+- d) Schulkreis Rüdlingen:
+  -  Buchberg: Vertreter 2
+- e) \* Schulkreis Schaffhausen: insgesamt mehr als 3 Vertreter
+  -  Büttenhardt
+  -  Dörflingen
+  -  Lohn
+  -  Stetten
+  -  Merishausen
+  -  Bargen
+- f) Schulkreis Schleitheim:
+  -  Beggingen: 1 Vertreter
+- g) Schulkreis Stein am Rhein:
+  -  Ramsen: 2 Vertreter
+  -  Hemishofen: 1 Vertreter
+  -  Buch 1 Vertreter
+- h) Schulkreis Thayngen:
 
-... 5)
+<sup>3</sup> Ist die Anzahl der Vertreter für die Kreisschulbehörden bzw. Verbandsschulbehörden kleiner als die Zahl der Gemeinden, welche nicht Schulort bzw. nicht im Zweckverband sind, einigen sich die Schulbehörden über die Vertretung. Können sie sich nicht einigen, entscheidet das Erziehungsdepartement.
 
-Wilchingen
+<sup>4</sup> Die Schulbehörden der Gemeinden, die keinen Vertreter in der Kreisschulbehörde bzw. Verbandsschulbehörde haben, sind über die Verhandlungen der Kreisschulbehörde bzw. Verbandsschulbehörde durch Zustellung eines Protokolls zu informieren. Für wichtige Geschäfte sind alle Gemeinden zur Vernehmlassung einzuladen.
 
-Schaffhauser Rechtsbuch 1997
+###### § 6
 
-… 10)
-… 10)
-… 10)
-… 10)
-... 6)
-Trasadingen
+<sup>1</sup> Schulbehörde der Sonderklassen ist die Schulbehörde der Gemeinde, in der Sonderklassen geführt werden. \*
 
-Anzahl
-Vertreter
-2
-2
-2
-2
-2
-1
-2
+<sup>2</sup> Die Vertretung der Gemeinden, die nicht Schulort sind, richtet sich nach der Verordnung des Erziehungsrates über die Sonderklassen vom 8. September 1983[^2].
 
-> 3
+###### § 7
 
-1
-2 14)
-1 14)
-1 14)
+<sup>1</sup> Diese Verordnung tritt auf Beginn des Schuljahres 1984/85 in Kraft. Sie ist im Amtsblatt zu veröffentlichen[^3] und in die kantonale Gesetzessammlung aufzunehmen.
 
-2
+<sup>2</sup> Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 
-1/2023
+- a) der Beschluss des Regierungsrates des Kantons Schaffhausen über die Kreisbildung für die Oberklassen der Elementarschule, die Berufswahlklassen und die Werkklassen vom 17. September 1974
+- b) der Beschluss des Regierungsrates des Kantons Schaffhausen über die Kreisbildung für die Hilfsschulen ab Beginn des Schuljahres 1970/71 vom 18. Februar 1970
 
-3
+Abl. 1983, S. 1025
 
-411.111
+# Änderungstabelle - Nach Beschluss
 
-Schulkreise für die Orientierungsschulen und die Sonderklassen
-3 Ist die Anzahl der Vertreter für die Kreisschulbehörden kleiner als
-die Zahl der Gemeinden, welche nicht Schulort sind, einigen sich die
-Schulbehörden über die Vertretung. Können sie sich nicht einigen,
-entscheidet die Erziehungsdirektion.
-4 Die Schulbehörden der Gemeinden, die keinen Vertreter in der
-Kreisschulbehörde haben, sind über die Verhandlungen der Kreisschulbehörde durch Zustellung eines Protokolls zu informieren. Für
-wichtige Geschäfte sind alle Gemeinden zur Vernehmlassung einzuladen.
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 13.12.1983 | 01.04.1984 | Erlass | Erstfassung | Abl. 1983, S. 1025 |
+| 16.12.2003 | 01.01.2004 | § 5 Abs. 2, h), 1. | aufgehoben | Abl. 2003, S. 1807 |
+| 07.12.2004 | 01.01.2005 | § 2 Abs. 1, 1. | geändert | Abl. 2004, S. 1787 |
+| 07.12.2004 | 01.01.2005 | § 5 Abs. 2, h), 6. | aufgehoben | Abl. 2004, S. 1787 |
+| 04.03.2008 | 01.08.2008 | § 2 Abs. 2 | geändert | Abl. 2008, S. 301 |
+| 04.03.2008 | 01.08.2008 | § 2 Abs. 3 | aufgehoben | Abl. 2008, S. 301 |
+| 04.03.2008 | 01.08.2008 | § 6 Abs. 1 | geändert | Abl. 2008, S. 301 |
+| 02.12.2008 | 01.01.2009 | § 1 Abs. 1, 11. | geändert | Abl. 2008, S. 1783 |
+| 02.12.2008 | 01.01.2009 | § 2 Abs. 1, 3. | geändert | Abl. 2008, S. 1783 |
+| 02.12.2008 | 01.01.2009 | § 2 Abs. 1, 5. | geändert | Abl. 2008, S. 1783 |
+| 02.12.2008 | 01.01.2009 | § 5 Abs. 2, h), 2. | aufgehoben | Abl. 2008, S. 1783 |
+| 02.12.2008 | 01.01.2009 | § 5 Abs. 2, h), 3. | aufgehoben | Abl. 2008, S. 1783 |
+| 02.12.2008 | 01.01.2009 | § 5 Abs. 2, h), 4. | aufgehoben | Abl. 2008, S. 1783 |
+| 02.12.2008 | 01.01.2009 | § 5 Abs. 2, h), 5. | aufgehoben | Abl. 2008, S. 1783 |
+| 20.11.2012 | 01.01.2013 | § 1 Abs. 1, 6. | aufgehoben | Abl. 2012, S. 1729 |
+| 20.11.2012 | 01.01.2013 | § 2 Abs. 1, 1. | geändert | Abl. 2012, S. 1729 |
+| 20.11.2012 | 01.01.2013 | § 5 Abs. 2, a), 1. | aufgehoben | Abl. 2012, S. 1729 |
+| 10.01.2017 | 01.08.2017 | § 1 Abs. 1, 10. | geändert | Abl. 2017, S. 59 |
+| 10.01.2017 | 01.08.2017 | § 5 Abs. 2, g), 1. | geändert | Abl. 2017, S. 59 |
+| 10.01.2017 | 01.08.2017 | § 5 Abs. 2, g), 2. | geändert | Abl. 2017, S. 59 |
+| 10.01.2017 | 01.08.2017 | § 5 Abs. 2, g), 3. | geändert | Abl. 2017, S. 59 |
+| 07.09.2021 | 01.08.2023 | § 1 Abs. 1, 1. | geändert | Abl. 2021, S. 1741 |
+| 07.09.2021 | 01.08.2023 | § 1 Abs. 1, 2. | aufgehoben | Abl. 2021, S. 1741 |
+| 07.09.2021 | 01.08.2023 | § 1 Abs. 1, 5. | geändert | Abl. 2021, S. 1741 |
+| 07.09.2021 | 01.08.2023 | § 1 Abs. 1, 7. | geändert | Abl. 2021, S. 1741 |
+| 07.09.2021 | 01.08.2023 | § 1 Abs. 1, 9. | geändert | Abl. 2021, S. 1741 |
+| 07.09.2021 | 01.08.2023 | § 1 Abs. 1, 12. | aufgehoben | Abl. 2021, S. 1741 |
+| 07.09.2021 | 01.08.2023 | § 1 Abs. 2 | geändert | Abl. 2021, S. 1741 |
+| 07.09.2021 | 01.08.2023 | § 5 | totalrevidiert | Abl. 2021, S. 1741 |
+| 22.03.2022 | 01.08.2022 | § 1 Abs. 1, 3. | aufgehoben | Abl. 2022, S. 553 |
+| 22.03.2022 | 01.08.2022 | § 1 Abs. 1, 8. | geändert | Abl. 2022, S. 553 |
+| 22.03.2022 | 01.08.2022 | § 5 Abs. 2, e) | geändert | Abl. 2022, S. 553 |
 
-§ 6
-Schulbehörde der Sonderklassen ist die Schulbehörde der Gemeinde, in der Sonderklassen geführt werden. 7)
-2 Die Vertretung der Gemeinden, die nicht Schulort sind, richtet sich
-nach der Verordnung des Erziehungsrates über die Sonderklassen
-vom 8. September 1983 2).
-1
+# Änderungstabelle - Nach Artikel
 
-§ 7
-Diese Verordnung tritt auf Beginn des Schuljahres 1984/85 in Kraft.
-Sie ist im Amtsblatt zu veröffentlichen 3) und in die kantonale Gesetzessammlung aufzunehmen.
-2 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
-a) der Beschluss des Regierungsrates des Kantons Schaffhausen
-über die Kreisbildung für die Oberklassen der Elementarschule,
-die Berufswahlklassen und die Werkklassen vom 17. September
-1974;
-b) der Beschluss des Regierungsrates des Kantons Schaffhausen
-über die Kreisbildung für die Hilfsschulen ab Beginn des Schuljahres 1970/71 vom 18. Februar 1970.
-1
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 13.12.1983 | 01.04.1984 | Erstfassung | Abl. 1983, S. 1025 |
+| § 1 Abs. 1, 1. | 07.09.2021 | 01.08.2023 | geändert | Abl. 2021, S. 1741 |
+| § 1 Abs. 1, 2. | 07.09.2021 | 01.08.2023 | aufgehoben | Abl. 2021, S. 1741 |
+| § 1 Abs. 1, 3. | 22.03.2022 | 01.08.2022 | aufgehoben | Abl. 2022, S. 553 |
+| § 1 Abs. 1, 5. | 07.09.2021 | 01.08.2023 | geändert | Abl. 2021, S. 1741 |
+| § 1 Abs. 1, 6. | 20.11.2012 | 01.01.2013 | aufgehoben | Abl. 2012, S. 1729 |
+| § 1 Abs. 1, 7. | 07.09.2021 | 01.08.2023 | geändert | Abl. 2021, S. 1741 |
+| § 1 Abs. 1, 8. | 22.03.2022 | 01.08.2022 | geändert | Abl. 2022, S. 553 |
+| § 1 Abs. 1, 9. | 07.09.2021 | 01.08.2023 | geändert | Abl. 2021, S. 1741 |
+| § 1 Abs. 1, 10. | 10.01.2017 | 01.08.2017 | geändert | Abl. 2017, S. 59 |
+| § 1 Abs. 1, 11. | 02.12.2008 | 01.01.2009 | geändert | Abl. 2008, S. 1783 |
+| § 1 Abs. 1, 12. | 07.09.2021 | 01.08.2023 | aufgehoben | Abl. 2021, S. 1741 |
+| § 1 Abs. 2 | 07.09.2021 | 01.08.2023 | geändert | Abl. 2021, S. 1741 |
+| § 2 Abs. 1, 1. | 07.12.2004 | 01.01.2005 | geändert | Abl. 2004, S. 1787 |
+| § 2 Abs. 1, 1. | 20.11.2012 | 01.01.2013 | geändert | Abl. 2012, S. 1729 |
+| § 2 Abs. 1, 3. | 02.12.2008 | 01.01.2009 | geändert | Abl. 2008, S. 1783 |
+| § 2 Abs. 1, 5. | 02.12.2008 | 01.01.2009 | geändert | Abl. 2008, S. 1783 |
+| § 2 Abs. 2 | 04.03.2008 | 01.08.2008 | geändert | Abl. 2008, S. 301 |
+| § 2 Abs. 3 | 04.03.2008 | 01.08.2008 | aufgehoben | Abl. 2008, S. 301 |
+| § 5 | 07.09.2021 | 01.08.2023 | totalrevidiert | Abl. 2021, S. 1741 |
+| § 5 Abs. 2, a), 1. | 20.11.2012 | 01.01.2013 | aufgehoben | Abl. 2012, S. 1729 |
+| § 5 Abs. 2, e) | 22.03.2022 | 01.08.2022 | geändert | Abl. 2022, S. 553 |
+| § 5 Abs. 2, g), 1. | 10.01.2017 | 01.08.2017 | geändert | Abl. 2017, S. 59 |
+| § 5 Abs. 2, g), 2. | 10.01.2017 | 01.08.2017 | geändert | Abl. 2017, S. 59 |
+| § 5 Abs. 2, g), 3. | 10.01.2017 | 01.08.2017 | geändert | Abl. 2017, S. 59 |
+| § 5 Abs. 2, h), 1. | 16.12.2003 | 01.01.2004 | aufgehoben | Abl. 2003, S. 1807 |
+| § 5 Abs. 2, h), 2. | 02.12.2008 | 01.01.2009 | aufgehoben | Abl. 2008, S. 1783 |
+| § 5 Abs. 2, h), 3. | 02.12.2008 | 01.01.2009 | aufgehoben | Abl. 2008, S. 1783 |
+| § 5 Abs. 2, h), 4. | 02.12.2008 | 01.01.2009 | aufgehoben | Abl. 2008, S. 1783 |
+| § 5 Abs. 2, h), 5. | 02.12.2008 | 01.01.2009 | aufgehoben | Abl. 2008, S. 1783 |
+| § 5 Abs. 2, h), 6. | 07.12.2004 | 01.01.2005 | aufgehoben | Abl. 2004, S. 1787 |
+| § 6 Abs. 1 | 04.03.2008 | 01.08.2008 | geändert | Abl. 2008, S. 301 |
 
-Fussnoten:
-1)
-2)
-3)
-5)
-
-SHR 410.100.
-SHR 411.121.
-Amtsblatt 1983, S. 1025.
-Aufgehoben durch RRB vom 16. Dezember 2003, in Kraft getreten am
-1. Januar 2004 (Amtsblatt 2003, S. 1807).
-6) Aufgehoben durch RRB vom 7. Dezember 2004, in Kraft getreten am
-1. Januar 2005 (Amtsblatt 2004, S. 1787).
-7) Fassung gemäss RRB vom 4. März 2008, in Kraft getreten am 1. August 2008 (Amtsblatt 2008, S. 301).
-8) Aufgehoben durch RRB vom 4. März 2008, in Kraft getreten am 1. August 2008 (Amtsblatt 2008, S. 301).
-
-4
-
-Schaffhauser Rechtsbuch 1997
-
-Schulkreise für die Orientierungsschulen und die Sonderklassen
-
-411.111
-
-9) Fassung gemäss RRB vom 2. Dezember 2008, in Kraft getreten am
-1. Januar 2009 (Amtsblatt 2008, S. 1783).
-10) Aufgehoben durch RRB vom 2. Dezember 2008, in Kraft getreten am
-1. Januar 2009 (Amtsblatt 2008, S. 1783).
-11) Fassung gemäss RRB vom 20. November 2012, in Kraft getreten am
-1. Januar 2013 (Amtsblatt 2012, S. 1729).
-12) Aufgehoben durch RRB vom 20. November 2012, in Kraft getreten am
-1. Januar 2013 (Amtsblatt 2012, S. 1729).
-13) Aufgehoben durch RRB vom 10. Januar 2017, in Kraft getreten am
-1. August 2017 (Amtsblatt 2017, S. 59).
-14) Fassung gemäss RRB vom 10. Januar 2017, in Kraft getreten am
-1. August 2017 (Amtsblatt 2017, S. 59).
-15) Aufgehoben durch RRB vom 22. März 2022, in Kraft getreten am
-1. August 2022 (Amtsblatt 2022, S. 553).
-16) Fassung gemäss RRB vom 22. März 2022, in Kraft getreten am 1. August 2022 (Amtsblatt 2022, S. 553).
-
-Schaffhauser Rechtsbuch 1997
-
-1/2023
-
-5
+[^1]: SHR 410.100.
+[^2]: SHR 411.121.
+[^3]: Amtsblatt 1983, S. 1025.
