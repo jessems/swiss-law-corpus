@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.100"
 title: "Verordnung über die Organisation der Mittelschulen mit kantonaler Trägerschaft"
 lang: "rm"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219897/rm"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231300/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8889"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinaziun davart l'organisaziun da las scolas medias
 purtadas dal chantun (Ordinaziun davart l'organisaziun da
 las scolas medias, OOSM)
-dals 22-02-2022 (versiun dals 01-08-2022)
+dals 22-02-2022 (versiun dals 01-08-2023)
 
 Sa basond sin l'art. 20 al. 1 da la Lescha davart las scolas medias1)
 relaschada da la Regenza ils 22 da favrer 2022
@@ -78,10 +78,10 @@ Art. 4
 Commembras e commembers da la direcziun da la scola, grad
 d'occupaziun, registraziun dal temp da lavur
 1
-Parsura da la direcziun da la scola tenor l'artitgel 63 alinea 1 da la Lescha da
-persunal1) è la rectura u il rectur. Ulteriuras commembras e commembers da la
-direcziun da scola èn la substituta u il substitut da la rectura u dal rectur (conrectura
-u conrectur) e per regla almain in'ulteriura persuna (prorectura u prorectur).
+Parsura da la direcziun da la scola è la rectura u il rectur. Ulteriuras commembras e
+commembers da la direcziun da la scola èn la substituta u il substitut da la rectura u
+dal rectur (conrectura u conrectur) e per regla almain in'ulteriura persuna (prorectura
+u prorectur). *
 2
 Il grad d'occupaziun per la direcziun da la scola sco er la cumposiziun da la
 direcziun da la scola da mintga scola media purtada dal chantun èn reglads en
@@ -103,20 +103,16 @@ Ella fa il concept da qualitad ed elavura – ensemen cun las persunas d'instruc
 il concept per il svilup da la scola e da l'instrucziun, realisescha quests concepts ed
 als repassa periodicamain.
 
-1)
-
 2
 
-DG 170.400
-
 425.100
-3
-
 Ella sto tgirar las scolaras ed ils scolars, uschenavant che questa incumbensa na
 vegn betg ademplida da la persuna d'instrucziun da classa. Ultra da la tgira dals
 ressorts che la rectura u il rectur ha attribuì ad ellas ed els, gidan las commembras ed
 ils commembers da la direcziun da la scola en cas da basegn ad ademplir ulteriuras
 incumbensas.
+3
+
 Art. 6
 
 Obligaziun d'instrucziun per las commembras ed ils commembers da
@@ -194,23 +190,25 @@ Art. 12
 Engaschament cun in contract cun in pensum variabel
 1
 A norma dals basegns dal manaschi vegnan persunas d'instrucziun engaschadas per
-ina durada limitada ubain illimitada cun in contract cun in pensum variabel.
+ina durada limitada ubain illimitada cun in contract cun in pensum variabel. Il temp
+d'emprova dura 6 mais. *
 2
 Ils contracts cun in pensum variabel per «engaschaments da durada limitada»
-cumenzan il 1. d'avust e duran fin ils 31 da fanadur. Il termin da disditga importa 1
-mais per l'emprim onn d'engaschament, 4 mais per il segund e per il terz onn
-d'engaschament.
+cumenzan il 1. d'avust e duran fin ils 31 da fanadur. Quests contracts pon vegnir
+disditgs per ils 31 da schaner u per ils 31 da fanadur. Il termin da disditga importa: *
+a) * durant il temp d'emprova: 1 mais;
+b) * suenter il temp d'emprova: 4 mais.
 
 4
 
 425.100
-3
-
 In engaschament cun in contract cun in pensum variabel senza termin final vegn
 designà sco «engaschament da durada illimitada». Contracts cun in pensum variabel
 per in engaschament da durada illimitada cumenzan per regla il 1. d'avust e pon
 vegnir disditgs per ils 31 da schaner u per ils 31 da fanadur. Il termin da disditga
 importa 4 mais.
+3
+
 Art. 13
 Prolungaziun e modificaziun da l'engaschament
 1
@@ -235,10 +233,10 @@ Art. 14
 Pensum da lavur annual
 1
 Il pensum da lavur annual per persunas d'instrucziun cun in engaschament da 100
-pertschient importa 2016 uras da lavur. El vegn calculà sin basa dal saldo dal
+pertschient importa 1981,50 uras da lavur. El vegn calculà sin basa dal saldo dal
 pensum da l'onn da scola precedent, dal pensum da norma sco er da las incumbensas
 supplementaras e cumpiglia 26 lecziuns d'instrucziun a 40 minutas durant 38 emnas
-d'instrucziun en cas d'in pensum da 100 pertschient.
+d'instrucziun en cas d'in pensum da 100 pertschient. *
 2
 Il pensum da lavur annual da 100 pertschient cuntegna incumbensas
 supplementaras per incaricas specificas da la scola da 60 uras regularas per persunas
@@ -322,8 +320,8 @@ persuna d'instrucziun spezialisada I
 
 persuna d'instrucziun spezialisada II
 18
-(persuna d'instrucziun per lavur a maun/
-zambregiar,
+(persuna d'instrucziun per lavur a
+maun/zambregiar,
 infurmaziun/communicaziun/administra
 ziun ed economia/lavur/tegnairchasa)
 persuna d'instrucziun da scola media I
@@ -406,36 +404,47 @@ inclusiv supplement da norma
 2,250
 
 Art. 24
-Facilitaziun da vegliadetgna
+Adattaziun individuala da las vacanzas *
 1
-Per las persunas d'instrucziun che han cumplenì il 58. onn da vegliadetgna avant il
-1. d'avust sco er per las persunas d'instrucziun che han cumplenì il 61. onn da
-vegliadetgna avant il 1. d'avust vegn concedida ina facilitaziun da vegliadetgna en
-furma d'ina adattaziun dal pensum:
+Per il dretg da vacanzas che surpassa 4 emnas vegn concedida a las persunas
+d'instrucziun la suandanta adattaziun dal pensum en furma d'ina adattaziun
+individuala da las vacanzas inclusiv in supplement da norma: *
 
 8
 
 425.100
 Pensum da lavur annual: 26 lecziuns
 per emna ed onn
-facilitaziun da vegliadetgna a partir dal
-58. onn da vegliadetgna cumplenì
+Fin e cun l'onn chalendar, en il qual la
+collavuratura u il collavuratur
+cumplenescha 57 onns *
 
-1,500
+0,520 *
 
-facilitaziun da vegliadetgna a partir dal
-61. onn da vegliadetgna cumplenì
+Fin e cun l'onn chalendar, en il qual la
+collavuratura u il collavuratur
+cumplenescha 60 onns *
 
-3,500
+1,560 *
 
+Fin e cun l'onn chalendar, en il qual la
+collavuratura u il collavuratur vegn
+pensiunà *
+
+3,640
+
+La proxima adattaziun individuala da las vacanzas pli auta vegn concedida en
+quel onn da scola che cumenza durant l'onn chalendar che la vegliadetgna decisiva
+vegn cuntanschida. *
 2
-
-La facilitaziun da vegliadetgna vegn calculada en moda directproporziunala al
-pensum da lavur annual da la persuna d'instrucziun.
+L'adattaziun individuala da las vacanzas vegn calculada en moda
+directproporziunala al pensum da lavur annual da la persuna d'instrucziun. *
 3
 Il saldo dal pensum da l'ultim onn e l'adattaziun dal pensum per il congedi per onns
-da lavur na vegnan betg resguardads en la calculaziun da la facilitaziun da
-vegliadetgna.
+da lavur na vegnan betg resguardads en la calculaziun da l'adattaziun individuala da
+las vacanzas. *
+1bis
+
 Art. 25
 Adattaziuns individualas dals pensums
 1
@@ -458,6 +467,10 @@ ina CGPI.
 3
 La rectura u il rectur sto convocar la CGPI, sche quai vegn pretendì d'almain in terz
 da las persunas d'instrucziun.
+
+9
+
+425.100
 Art. 27
 2. cumpetenzas
 1
@@ -472,10 +485,6 @@ c)
 po delegar duas persunas d'instrucziun en in eventual comité per chattar
 candidatas e candidats per engaschar commembras e commembers da la
 direcziun da la scola tenor l'artitgel 8 alinea 1.
-
-9
-
-425.100
 Art. 28
 Conferenzas parzialas
 1
@@ -522,18 +531,149 @@ L'execuziun è chaussa da l'uffizi.
 Tabella da las modificaziuns - tenor conclus
 Conclus
 22-02-2022
+30-05-2023
+30-05-2023
+30-05-2023
+30-05-2023
+30-05-2023
+30-05-2023
+30-05-2023
+30-05-2023
+30-05-2023
 
 Entrada en vigur
 01-08-2022
+01-08-2023
+01-08-2023
+01-08-2023
+01-08-2023
+01-08-2023
+01-08-2023
+01-08-2023
+01-08-2023
+01-08-2023
+
+30-05-2023
+
+01-08-2023
+
+30-05-2023
+
+01-08-2023
+
+30-05-2023
+
+01-08-2023
+
+30-05-2023
+
+01-08-2023
+
+30-05-2023
+30-05-2023
+30-05-2023
+
+01-08-2023
+01-08-2023
+01-08-2023
 
 Element
 relasch
+Art. 4 al. 1
+Art. 12 al. 1
+Art. 12 al. 2
+Art. 12 al. 2, a)
+Art. 12 al. 2, b)
+Art. 14 al. 1
+Art. 24
+Art. 24 al. 1
+Art. 24 al. 1, tabella,
+"Fin e cun l'onn
+chalendar, en il qual la
+collavuratura u il
+collavuratur
+cumplenescha 57 onns"
+Art. 24 al. 1, tabella,
+"Fin e cun l'onn
+chalendar, en il qual la
+collavuratura u il
+collavuratur
+cumplenescha 57 onns" /
+"Pensum da lavur
+annual: 26 lecziuns per
+emna ed onn"
+Art. 24 al. 1, tabella,
+"Fin e cun l'onn
+chalendar, en il qual la
+collavuratura u il
+collavuratur
+cumplenescha 60 onns"
+Art. 24 al. 1, tabella,
+"Fin e cun l'onn
+chalendar, en il qual la
+collavuratura u il
+collavuratur
+cumplenescha 60 onns" /
+"Pensum da lavur
+annual: 26 lecziuns per
+emna ed onn"
+Art. 24 al. 1, tabella,
+"Fin e cun l'onn
+chalendar, en il qual la
+collavuratura u il
+collavuratur vegn
+pensiunà"
+Art. 24 al. 1bis
+Art. 24 al. 2
+Art. 24 al. 3
 
 Modificaziun
 emprima versiun
+midada
+midada
+midada
+integraziun
+integraziun
+midada
+midada dal titel
+midada
+nova denominaziun
 
 Publicaziun en la CUL
 2022-011
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
+
+midada
+
+2023-017
+
+nova denominaziun
+
+2023-017
+
+midada
+
+2023-017
+
+integraziun
+
+2023-017
+
+integraziun
+midada
+midada
+
+2023-017
+2023-017
+2023-017
 
 11
 
@@ -542,20 +682,151 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 4 al. 1
+Art. 12 al. 1
+Art. 12 al. 2
+Art. 12 al. 2, a)
+Art. 12 al. 2, b)
+Art. 14 al. 1
+Art. 24
+Art. 24 al. 1
+Art. 24 al. 1, tabella,
+"Fin e cun l'onn
+chalendar, en il qual la
+collavuratura u il
+collavuratur
+cumplenescha 57 onns"
+Art. 24 al. 1, tabella,
+"Fin e cun l'onn
+chalendar, en il qual la
+collavuratura u il
+collavuratur
+cumplenescha 57 onns" /
+"Pensum da lavur
+annual: 26 lecziuns per
+emna ed onn"
+Art. 24 al. 1, tabella,
+"Fin e cun l'onn
+chalendar, en il qual la
+collavuratura u il
+collavuratur
+cumplenescha 60 onns"
+Art. 24 al. 1, tabella,
+"Fin e cun l'onn
+chalendar, en il qual la
+collavuratura u il
+collavuratur
+cumplenescha 60 onns" /
+"Pensum da lavur
+annual: 26 lecziuns per
+emna ed onn"
+Art. 24 al. 1, tabella,
+"Fin e cun l'onn
+chalendar, en il qual la
+collavuratura u il
+collavuratur vegn
+pensiunà"
+Art. 24 al. 1bis
+Art. 24 al. 2
+Art. 24 al. 3
 
 12
 
 Conclus
 22-02-2022
+30-05-2023
+30-05-2023
+30-05-2023
+30-05-2023
+30-05-2023
+30-05-2023
+30-05-2023
+30-05-2023
+30-05-2023
 
 Entrada en vigur
 01-08-2022
+01-08-2023
+01-08-2023
+01-08-2023
+01-08-2023
+01-08-2023
+01-08-2023
+01-08-2023
+01-08-2023
+01-08-2023
 
 Modificaziun
 emprima versiun
+midada
+midada
+midada
+integraziun
+integraziun
+midada
+midada dal titel
+midada
+nova denominaziun
 
 Publicaziun en la CUL
 2022-011
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
+
+30-05-2023
+
+01-08-2023
+
+midada
+
+2023-017
+
+30-05-2023
+
+01-08-2023
+
+nova denominaziun
+
+2023-017
+
+30-05-2023
+
+01-08-2023
+
+midada
+
+2023-017
+
+30-05-2023
+
+01-08-2023
+
+integraziun
+
+2023-017
+
+30-05-2023
+30-05-2023
+30-05-2023
+
+01-08-2023
+01-08-2023
+01-08-2023
+
+integraziun
+midada
+midada
+
+2023-017
+2023-017
+2023-017
 
 425.100-A1
 
