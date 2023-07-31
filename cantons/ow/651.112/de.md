@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.112"
 title: "Ausführungsbestimmungen über die Jagdbann-, Wildschutz- und Sondergebiete"
 lang: "de"
-version: "2017-07-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/651.112/versions/1234/show_as_json"
+version: "2023-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/651.112/versions/1806/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13000"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Jagdbann-, Wildschutz- und Sondergebiete
 
-vom 21.05.1991 (Stand 01.07.2017)
+vom 21.05.1991 (Stand 01.08.2023)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -46,6 +46,8 @@ beschliesst:
 
 <sup>1</sup> Die Vorschriften der Verordnung über die eidgenössischen Jagdbanngebiete[^4], über das Jagdverbot, das Tragen von Schusswaffen, die Wildhut und die Hegeabschüsse sind auf die kantonalen Wildschutzgebiete sachgemäss anwendbar.
 
+<sup>2</sup> Der Regierungsrat kann in begründeten Ausnahmefällen zeitlich befristete Massnahmen zur Regulierung bestimmter Arten anordnen. \*
+
 ###### Art. 4 \* Sondergebiete
 
 <sup>1</sup> Als Sondergebiete mit besonderen Abschussbestimmungen, welche in den jährlichen Ausführungsbestimmungen über die Jagdausübung festgelegt werden, gelten:
@@ -75,7 +77,8 @@ geändert durch
 - Nachtrag vom 7. Juni 2011, in Kraft seit 1. Juli 2011 (OGS 2011, 34),
 - Nachtrag vom 26. Mai 2014, in Kraft seit 1. Juli 2014 (OGS 2014, 26),
 - Nachtrag vom 2. Juni 2015, in Kraft seit 1. Juli 2015 (OGS 2015, 33),
-- Nachtrag vom 30. Mai 2017, in Kraft seit 1. Juli 2017 (OGS 2017, 34)
+- Nachtrag vom 30. Mai 2017, in Kraft seit 1. Juli 2017 (OGS 2017, 34),
+- Nachtrag vom 23. Mai 2023, in Kraft seit 1. August 2023 (OGS 2023, 14)
 
 OGS 1991, 62 / ABl 1991, 582
 
@@ -103,6 +106,7 @@ OGS 1991, 62 / ABl 1991, 582
 | 30.05.2017 | 01.07.2017 | Art. 2 Abs. 1, a. | geändert | OGS 2017, 34 |
 | 30.05.2017 | 01.07.2017 | Art. 2 Abs. 1, b. | geändert | OGS 2017, 34 |
 | 30.05.2017 | 01.07.2017 | Art. 2 Abs. 1, f. | geändert | OGS 2017, 34 |
+| 23.05.2023 | 01.08.2023 | Art. 3 Abs. 2 | eingefügt | OGS 2023, 14 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -121,6 +125,7 @@ OGS 1991, 62 / ABl 1991, 582
 | Art. 2 Abs. 1, f. | 02.06.2015 | 01.07.2015 | geändert | OGS 2015, 33 |
 | Art. 2 Abs. 1, f. | 30.05.2017 | 01.07.2017 | geändert | OGS 2017, 34 |
 | Art. 2 Abs. 1, h. | 07.06.2011 | 01.07.2011 | eingefügt | OGS 2011, 34 |
+| Art. 3 Abs. 2 | 23.05.2023 | 01.08.2023 | eingefügt | OGS 2023, 14 |
 | Art. 4 | 25.05.1999 | 01.07.1999 | totalrevidiert | OGS 1999, 79 |
 | Art. 4 | 03.06.2003 | 01.07.2003 | totalrevidiert | OGS 2003, 22 |
 | Art. 4 | 25.05.2004 | 01.07.2004 | totalrevidiert | OGS 2004, 42 |
