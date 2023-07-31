@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "700.11.1"
 title: "RÈGLEMENT d'application de la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/231192/fr"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/256102/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19108"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2023 jusqu'au 31.07.2023 (Actuelle)
-Document généré le : 19.07.2023
+Entrée en vigueur dès le 01.08.2023 jusqu'au 31.12.2025 (Actuelle)
+Document généré le : 23.10.2025
 
 RÈGLEMENT
 700.11.1
@@ -974,6 +974,59 @@ distances 10
 calcul du coefficient d'occupation du sol et peuvent être implantées dans les espaces réglementaires
 et entre bâtiments et limites de propriété.
 
+Art. 68c
+
+17
+
+1 L'installation d'une pompe à chaleur air/eau ou air/air à l'intérieur d'un bâtiment existant est dispensé
+
+d'autorisation de construire.
+
+2 L'installation d'une pompe à chaleur air/eau ou air/air à l'extérieur d'un bâtiment existant est dispensé
+
+d'autorisation de construire lorsque les conditions cumulatives suivantes sont réalisées :
+a.
+
+elle s'intègre au bâti existant ;
+
+b.
+
+son volume ne dépasse pas 2 m3 ;
+
+c.
+
+elle ne porte pas atteinte à d'autres intérêts publics prépondérants ;
+
+d.
+
+le rapport entre sa puissance de chauffe, la puissance acoustique maximale de nuit et la distance
+minimale au récepteur, selon les valeurs déterminées dans les tableaux contenus à l'annexe IV, est
+respecté.
+
+3 Les pompes à chaleur air/eau et air/air installées à l'extérieur d'un bâtiment doivent être placées et
+
+orientées de manière à minimiser autant que possible les immissions de bruit auprès des voisins et
+dans le respect du principe de prévention (art. 11 LPE).
+
+10
+17
+
+Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
+Modifié par le règlement du 14.06.2023 entré en vigueur le 01.08.2023
+
+15
+
+4 Les installations visées aux alinéas 1 et 2 doivent être annoncées à la commune au moyen du
+
+formulaire d'annonce mis à disposition par le service en charge de l'environnement en y joignant le plan
+de situation et la fiche technique. L'article 103, alinéas 4 et 5 de la loi, est applicable pour le surplus.
+5 A une altitude de plus de 1'000 mètres, une pompe à chaleur air/eau ou air/air n'est dispensée
+
+d'autorisation que pour un bâtiment existant Minergie ou équivalent. L'équivalence Minergie est admise
+pour un bâtiment dont la performance énergétique correspond au minimum à la classe C de la
+catégorie enveloppe du Certificat énergétique cantonal des bâtiments (CECB). L'installation d'un
+chauffe-eau à pompe à chaleur n'est pas visée par la présente disposition.
+
 Art. 69
 
 Pièces et indications à fournir avec la demande de permis de construire 2, 3, 6, 7,
@@ -985,17 +1038,55 @@ d'immeubles ou de changement de leur destination, la demande est accompagnée d'
 format A4 comprenant les plans pliés au même format (210 x 297 millimètres) et les pièces suivantes :
 1.
 
-un plan de situation extrait du plan cadastral et portant les indications suivantes :
-a.le nom et prénom ou la raison sociale du propriétaire du fonds ;
-b.les noms et prénoms ou la raison sociale des propriétaires voisins ;
-c. les coordonnées cartographiques du bâtiment concerné ou projeté avec indication sur le plan
-de leur localisation ;
-d.l'indication des limites de construction, des limites de zones, l'affectation réglementaire et les
-servitudes ;
+un plan de situation extrait du plan cadastral et portant les indications suivantes:
+a.
 
-Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
+le nom et prénom ou la raison sociale du propriétaire du fonds;
+
+b.
+
+les noms et prénoms ou la raison sociale des propriétaires voisins;
+
+c.
+
+les coordonnées cartographiques du bâtiment concerné ou projeté avec indication sur le plan
+de leur localisation;
+
+d.
+
+l'indication des limites de construction, des limites de zones, l'affectation réglementaire et les
+servitudes;
+
+e.
+
+le projet de construction, selon les cotes tirées du plan établi par l'architecte;
+
+f.
+
+les distances de la construction aux limites du terrain et, au besoin, aux bâtiments existants
+ainsi que la distance au lac et cours d'eau si celle-ci est inférieure à 20 m;
+
+g.
+
+l'emplacement des arbres protégés et de tous les arbres d'un diamètre supérieur à 0,30m
+(mesuré à 1m du sol), des boqueteaux et des haies vives dont la construction projetée
+entraînerait l'abattage ainsi que la limite de l'aire forestière et de toutes surfaces soumises au
+régime forestier;
+
+h.
+
+en cas de transformation, de démolition ou de changement de destination, le numéro
+d'assurance et la note au recensement architectural du ou des bâtiments;
+
+i.
+
+le ou les accès des véhicules;
+
+j.
+
+les limites ou l'indication des secteurs de protection des eaux.
+
 Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
-3
 Modifié par le règlement du 23.12.1993 entré en vigueur le 01.02.1994
 6
 Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
@@ -1004,59 +1095,44 @@ Modifié par le règlement du 16.12.2004 entré en vigueur le 01.12.2004
 9
 Modifié par le règlement du 04.10.2006 entré en vigueur le 01.11.2006
 10 Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
-10
 2
-
-15
-
-e. le projet de construction, selon les cotes tirées du plan établi par l'architecte ;
-f. les distances de la construction aux limites du terrain et, au besoin, aux bâtiments existants
-ainsi que la distance au lac et cours d'eau si celle-ci est inférieure à 20 m ;
-g.l'emplacement des arbres protégés et de tous les arbres d'un diamètre supérieur à 0,30m
-(mesuré à1m du sol), des boqueteaux et des haies vives dont la construction projetée
-entraînerait l'abattage ainsi que la limite de l'aire forestière et de toutes surfaces soumises au
-régime forestier ;
-h.en cas de transformation, de démolition ou de changement de destination, le numéro
-d'assurance et la note au recensement architectural du ou des bâtiments ;
-i. le ou les accès des véhicules ;
-j. les limites ou l'indication des secteurs de protection des eaux.
+3
 
 16
 
 -
 
-L'ingénieur géomètre breveté authentifie la conformité du plan de situation au plan cadastral mis
-à jour et les indications mentionnées ;
+L'ingénieur géomètre breveté authentifie la conformité du plan de situation au plan cadastral
+mis à jour et les indications mentionnées.
 
-1bis s'agissant des objets pouvant être dispensés d'enquête publique ou des transformations ou des
-.
-changements d'affectation de constructions ou d'installations conformesaux dispositions légales
-et réglementaires n'impliquant pas de modification de volumesou de surfaces au sol, un extrait
-cadastral ou une copie du plan de situation à jour comportant les indications nécessaires
+1bis. s'agissant des objets pouvant être dispensés d'enquête publique ou des transformations ou des
+changements d'affectation de constructions ou d'installations conformes aux dispositions légales et
+réglementaires n'impliquant pas de modification de volumes ou de surfaces au sol, un extrait
+cadastral ou une copie du plan de situation à jour comportant les indications nécessaires;
 2.
 
 les plans à l'échelle du 1 :100 ou du 1 :50 des sous-sols, rez-de-chaussée, étages et combles avec
-destination de tous les locaux et l'indication des mesures de prévention contre les incendies ;
-pour les constructions de grandes dimensions ou présentant des éléments répétitifs, l'échelle
-du 1 :200 peut être autorisée par la municipalité qui indique, cas échéant, les parties du projet
-devant être établies à l'échelle du 1 :100;
+destination de tous les locaux et l'indication des mesures de prévention contre les incendies ; pour
+les constructions de grandes dimensions ou présentant des éléments répétitifs, l'échelle du 1 :200
+peut être autorisée par la municipalité qui indique, cas échéant, les parties du projet devant être
+établies à l'échelle du 1 :100;
 
 3.
 
 les coupes nécessaires à la compréhension du projet comprenant les profils du terrain naturel et
-aménagé ;
+aménagé;
 
 4.
 
-les dessins de toutes les façades ;
+les dessins de toutes les façades;
 
 5.
 
-Les plans des canalisations d'eau et d'égouts sur lesquels figureront les différents réseaux,
-dessinés en utilisant les symboles de la recommandation SIA n° 410, ainsi que les indications
-des pentes et des diamètres jusqu'au raccordement avec les canalisations principales ou, dans
-les cas exceptionnels, avec les installations privées, autorisées par le département en charge de
-la gestion des eaux ;
+les plans des canalisations d'eau et d'égouts sur lesquels figureront les différents réseaux, dessinés
+en utilisant les symboles de la recommandation SIA n° 410, ainsi que les indications des pentes et
+des diamètres jusqu'au raccordement avec les canalisations principales ou, dans les cas
+exceptionnels, avec les installations privées, autorisées par le département en charge de la gestion
+des eaux;
 
 6.
 
@@ -1065,46 +1141,68 @@ renvoie au besoin le questionnaire général ;
 
 7.
 
-les documents et pièces démontrant que la construction est conforme aux dispositions
-applicables à l'utilisation rationnelle et aux économies d'énergie, ainsi qu'aux énergies
-renouvelables dans les constructions (voir la loi cantonale sur l'énergie [Q] et son règlement
-d'application [H] ) ;
+les documents et pièces démontrant que la construction est conforme aux dispositions applicables
+à l'utilisation rationnelle et aux économies d'énergie, ainsi qu'aux énergies renouvelables dans les
+constructions (voir la loi cantonale sur l'énergie et son règlement d'application );
 
 8.
 
-les plans des aménagements extérieurs avec le tracé précis du raccordement au réseau routier ;
+les plans des aménagements extérieurs avec le tracé précis du raccordement au réseau routier;
 
 9.
 
 pour les transformations, agrandissements, surélévations d'immeubles, les plans fourniront les
-indications suivantes :
-- état ancien : teinte grise
-- démolition : teinte jaune
-- ouvrage projeté : teinte rouge
+indications suivantes:
+-
 
-10. le rapport d'impact sur l'environnement quand l'ouvrage est soumis à l'étude d'impact sur
-l'environnement ;
-11. pour les projets touchant des locaux à usage sensible au bruit au sens de l'article 2, alinéa 6, de
-l'ordonnance sur la protection contre le bruit (OPB [R] ), des pièces renseignant sur :
-a.le bruit extérieur, dans la mesure où les valeurs limites d'immissions sont dépassées ;
+état ancien : teinte grise
+
+-
+
+démolition : teinte jaune
+
+-
+
+ouvrage projeté : teinte rouge
+
+10.
+
+le rapport d'impact sur l'environnement quand l'ouvrage est soumis à l'étude d'impact sur
+l'environnement;
+
+11.
+
+pour les projets touchant des locaux à usage sensible au bruit au sens de l'article 2, alinéa 6, de
+l'ordonnance sur la protection contre le bruit (OPB ), des pièces renseignant sur:
+a.
+
+le bruit extérieur, dans la mesure où les valeurs limites d'immissions sont dépassée;
+
+b.
+
+l'affectation des locaux;
+
+c.
+
+les éléments extérieurs et les éléments de séparation des locaux à usage sensible au bruit;
+
 17
 
-b.l'affectation des locaux ;
-c. les éléments extérieurs et les éléments de séparation des locaux à usage sensible au bruit ;
-12. La proposition du constructeur relative au degré de sensibilité et le préavis du Service de
-l'environnement et de l'énergie[S] , lorsqu'il y a lieu à détermination cas par cas des degrés de
-sensibilité au bruit en vertu de l'article 44, alinéa 3, de l'ordonnance fédérale sur la protection
-contre le bruit (OPB) ;
-13. la demande de défrichement, si le projet nécessite une autorisation de défrichement, cantonale
-ou fédérale, au sens de l'article 5, alinéa 2, de la loi fédérale sur les forêts (LFo)[S] .
+12.
+
+la proposition du constructeur relative au degré de sensibilité et le préavis du Service de
+l'environnement et de l'énergie , lorsqu'il y a lieu à détermination cas par cas des degrés de
+sensibilité au bruit en vertu de l'article 44, alinéa 3, de l'ordonnance fédérale sur la protection contre
+le bruit (OPB);
+
+13.
+
+la demande de défrichement, si le projet nécessite une autorisation de défrichement, cantonale ou
+fédérale, au sens de l'article 5, alinéa 2, de la loi fédérale sur les forêts (LFo).
+
 2 Dans tous les autres cas, la demande est accompagnée de toutes les indications nécessaires pour se
 
 rendre compte de l'importance et de la nature des travaux projetés.
-
-[H] Règlement du 04.10.2006 d'application de la loi du 16.05.2006 sur l'énergie (BLV 730.01.1)
-[Q] Loi du 16.05.2006 sur l'énergie (BLV 730.01)
-[R] Ordonnance du 15.12.1986 sur la protection contre le bruit (RS 814.41)
-[S] Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
 
 Art. 70
 
@@ -1147,16 +1245,6 @@ b.
 
 le(s) numéro(s) de parcelle(s) sur le(s)quel(s) se réalisera le projet,
 
-Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
-Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
-3
-Modifié par le règlement du 23.12.1993 entré en vigueur le 01.02.1994
-10 Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
-2
-6
-
-18
-
 c.
 
 le(s) numéro(s) d'assurance incendie et la(les) note(s) au recensement architectural (NRA) pour les
@@ -1180,6 +1268,16 @@ g.
 les dérogations requises, avec l'indication des dispositions légales ou réglementaires sur lesquelles
 elles sont fondées,
 
+Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
+Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
+3
+Modifié par le règlement du 23.12.1993 entré en vigueur le 01.02.1994
+10 Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
+2
+6
+
+18
+
 h.
 
 ...
@@ -1198,7 +1296,7 @@ k.
 
 la mention que le projet contient une proposition de détermination cas par cas des degrés de
 sensibilité au bruit, en application de l'article 44, alinéa 3, de l'ordonnance fédérale sur la protection
-contre le bruit (OPB [R] ),
+contre le bruit (OPB [Q] ),
 
 l.
 
@@ -1228,9 +1326,7 @@ datées et signées.
 7 Les oppositions et observations sont jointes au dossier et peuvent être consultées par les intéressés.
 
 [A] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
-[R] Ordonnance du 15.12.1986 sur la protection contre le bruit (RS 814.41)
-
-19
+[Q] Ordonnance du 15.12.1986 sur la protection contre le bruit (RS 814.41)
 
 Art. 72a
 
@@ -1250,6 +1346,14 @@ P pour une demande de permis de construire,
 -
 
 C pour une mise à l'enquête complémentaire,
+
+Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
+Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
+10 Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
+2
+6
+
+19
 
 -
 
@@ -1301,20 +1405,6 @@ commencent à courir qu'à partir de la rectification.
 
 [A] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
 
-Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
-Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
-10 Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
-2
-Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
-3
-Modifié par le règlement du 23.12.1993 entré en vigueur le 01.02.1994
-6
-Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
-2
-6
-
-20
-
 Art. 72d
 
 Objets pouvant être dispensés d'enquête publique 6, 10
@@ -1330,6 +1420,16 @@ professionnelle, telles que cabane, garage à deux voitures, place de stationnem
 voitures, chemin d'accès privé pour véhicules motorisés, piscine non couverte, clôture fixe ou mur de
 clôture, ouvrage lié à l'utilisation des énergies renouvelables et antenne réceptrice privée ou
 collective de petites dimensions ;
+
+Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
+Modifié par le règlement du 23.12.1993 entré en vigueur le 01.02.1994
+6
+Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
+10 Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
+2
+3
+
+20
 
 -
 
@@ -1376,22 +1476,6 @@ Signature, nombre d'exemplaires, transmission du dossier aux autorités 2, 3, 6,
 auteur, le propriétaire du fonds et, le cas échéant, par le promettant-acquéreur et le maître de l'ouvrage.
 Si les circonstances le justifient, ces derniers peuvent donner une procuration au mandataire. Celle-ci
 doit être jointe au dossier.
-
-Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
-Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
-3
-Modifié par le règlement du 23.12.1993 entré en vigueur le 01.02.1994
-6
-Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
-8
-Modifié par le règlement du 21.12.2005 entré en vigueur le 01.02.2006
-10 Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
-15 Modifié par le règlement du 18.05.2022 entré en vigueur le 01.07.2022
-10
-2
-
-21
-
 1bis Le questionnaire général est saisi par le requérant ou son mandataire sur le site officiel de la
 
 CAMAC. Les questionnaires particuliers concernés et leurs annexes sont saisis par le requérant ou son
@@ -1408,6 +1492,19 @@ papier. En cas de divergence, la version papier fait foi.
 1quinquies La Municipalité contrôle les documents transmis ainsi que l'identité de leur version
 
 électronique.
+
+Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
+Modifié par le règlement du 23.12.1993 entré en vigueur le 01.02.1994
+6
+Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
+8
+Modifié par le règlement du 21.12.2005 entré en vigueur le 01.02.2006
+10 Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
+15 Modifié par le règlement du 18.05.2022 entré en vigueur le 01.07.2022
+2
+3
+
+21
 
 2 La Municipalité transmet la demande complète à la CAMAC par voie électronique par le biais du
 
@@ -1453,14 +1550,6 @@ a) Objets et conditions
 
 mentionnées à l'annexe II au règlement.
 
-Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
-Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
-10 Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
-2
-6
-
-22
-
 2 Les conditions générales à l'octroi d'une délégation sont les suivantes :
 
 a.
@@ -1476,6 +1565,14 @@ le plan informatique.
 3 La décision de délégation peut contenir des conditions ou restrictions particulières. Le Conseil d'Etat
 
 établit des directives.
+
+Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
+Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
+10 Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
+2
+6
+
+22
 
 Art. 74b
 
@@ -1534,6 +1631,12 @@ Octroi du permis d'implantation ou du permis de construire 2, 6, 8
 
 particulières posées par celles-ci pour l'exécution de l'ouvrage.
 
+3 La municipalité saisit ou transfère électroniquement le permis de construire ou d'implantation sur le
+
+site Internet officiel de la CAMAC ou transmet un double du permis de construire à la CAMAC, en même
+temps qu'elle le communique à celui qui l'a requis.
+4…
+
 10
 2
 6
@@ -1545,12 +1648,6 @@ Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
 Modifié par le règlement du 21.12.2005 entré en vigueur le 01.02.2006
 
 23
-
-3 La municipalité saisit ou transfère électroniquement le permis de construire ou d'implantation sur le
-
-site Internet officiel de la CAMAC ou transmet un double du permis de construire à la CAMAC, en même
-temps qu'elle le communique à celui qui l'a requis.
-4…
 
 Section II
 Art. 76
@@ -1614,11 +1711,6 @@ b.
 si la construction est conforme aux plans approuvés et aux conditions posées dans le permis de
 construire;
 
-Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
-Modifié par le règlement du 21.12.2005 entré en vigueur le 01.02.2006
-
-24
-
 c.
 
 si les travaux extérieurs et intérieurs sont suffisamment achevés pour assurer la sécurité et la santé
@@ -1627,6 +1719,11 @@ des habitants ou des utilisateurs;
 d.
 
 si l'équipement du terrain est réalisé.
+
+Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
+Modifié par le règlement du 21.12.2005 entré en vigueur le 01.02.2006
+
+24
 
 2 La municipalité saisit ou transfère électroniquement le permis d'habiter ou d'utiliser sur le site Internet
 
@@ -1656,13 +1753,13 @@ Autorisation d'exploiter 6, 7
 
 1 Les entreprises industrielles et non industrielles présentant des risques importants au sens de la
 
-législation fédérale sur le travail [T] doivent obtenir, en plus du permis d'utiliser, l'autorisation d'exploiter,
+législation fédérale sur le travail [R] doivent obtenir, en plus du permis d'utiliser, l'autorisation d'exploiter,
 délivrée par le département en charge de l'économie.
 2 Les permis d'exploiter prévus par d'autres dispositions légales pour des constructions ou installations
 
 spéciales sont réservés.
 
-[T] Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
+[R] Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
 
 Chapitre IV
 Art. 83
@@ -1681,14 +1778,6 @@ dépend notamment du choix de leur implantation, de leur volume, des matériaux 
 existants et former un ensemble architectural. Des dérogations peuvent être accordées par le
 département si le propriétaire apporte la preuve que les impératifs de l'exploitation agricole le justifient.
 
-Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
-Modifié par le règlement du 16.12.2004 entré en vigueur le 01.12.2004
-10 Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
-6
-7
-
-25
-
 Art. 84
 
 Constructions ou installations existantes non conformes à l'affectation de la zone
@@ -1697,6 +1786,14 @@ Constructions ou installations existantes non conformes à l'affectation de la z
 1 Les constructions ou installations existantes non conformes à l'affectation de la zone sont soumises
 
 aux dispositions de la législation fédérale et cantonale sur l'aménagement du territoire[A].
+
+Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
+Modifié par le règlement du 16.12.2004 entré en vigueur le 01.12.2004
+10 Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
+6
+7
+
+25
 
 [A] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
 
@@ -1736,12 +1833,6 @@ Début des travaux
 l'inscription d'une charge foncière, aucun travail ne peut être entrepris avant que cette inscription ne
 soit effectuée.
 
-10
-
-Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
-
-26
-
 Art. 88
 
 …6
@@ -1769,6 +1860,16 @@ Autorisations spéciales cantonales
 
 d'une approbation spéciale de l'autorité cantonale est annexée au présent règlement dont elle fait
 partie intégrante (annexe II).
+
+10
+6
+2
+
+Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
+Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
+Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
+
+26
 
 Chapitre VI
 Art. 90
@@ -1821,32 +1922,26 @@ Autorité chargée de l'exécution du règlement 6
 
 1 Le département est chargé de l'exécution du présent règlement.
 
-6
-2
-6
-
-Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
-Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
-Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
-
-27
-
-Annexes 2, 3, 6, 7, 9, 16
+Annexes 2, 3, 6, 7, 9, 16, 17
 1. Annexe I
 2. Annexe II
 3. Annexe III
+4. Annexe IV
 
+Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
 Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
+3
 Modifié par le règlement du 23.12.1993 entré en vigueur le 01.02.1994
 7
 Modifié par le règlement du 16.12.2004 entré en vigueur le 01.12.2004
 9
 Modifié par le règlement du 04.10.2006 entré en vigueur le 01.11.2006
 16 Modifié par le règlement du 14.12.2022 entré en vigueur le 01.01.2023
+17 Modifié par le règlement du 14.06.2023 entré en vigueur le 01.08.2023
+6
 2
-3
 
-28
+27
 
 Annexe I
 
@@ -2422,3 +2517,64 @@ législation concernant les prescriptions sur la prévention des incendies ainsi
 qu’aux dispositions des articles 42 à 47 RLATC.
 
 Chiffres 9 et 10 : inchangés.
+
+Annexe IV
+
+Annexe IV
+au règle me nt du 19 se pte mbre 1986 d'application de la loi du 4 décembre
+1985 sur l'aménage me nt du te rritoire e t le s constructions (LATC)
+De gré de se nsibilité au bruit du réce pte ur II
+
+Puissance de chauffe
+A-7/W35
+Inférieure à 10 kW
+Entre 10 et 15 kW
+Entre 16 et 20 kW
+Entre 21 et 30 kW
+Supérieure à 30 kW
+
+Puissance acoustique
+maximale de nuit LwA,
+max. nuit [dB(A}]
+49
+53
+57
+59
+61
+
+Distance minimale au
+récepteur le plus
+exposé [m]
+6
+9
+15
+18
+23
+
+Degré de sensibilité au bruit du récepteur III et IV
+Puissance de chauffe Puissance acoustique Distance minimale au
+maximale de nuit LwA, récepteur le plus
+A-7/W35
+exposé [m]
+max. nuit [dB(A}]
+4
+à
+10
+kW
+49
+Inférieure
+6
+53
+Entre 10 et 15 kW
+9
+57
+Entre 16 et 20 kW
+11
+Entre 21 et 30 kW
+59
+14
+Supérieure à 30 kW
+61
+La distance minimale au récepteur le plus exposé doit être mesurée
+entre la source de bruit et le local de réception voisin le plus
+exposé.
