@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.413"
 title: "Reglement über die Studiengänge der Pädagogischen Hochschule Zug"
 lang: "de"
-version: "2022-09-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.413/versions/2378/show_as_json"
+version: "2023-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.413/versions/2463/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21537"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Studiengänge der Pädagogischen Hochschule Zug
 
 (Studienreglement, StuR)
 
-Vom 14. Juni 2013 (Stand 1. September 2022)
+Vom 14. Juni 2013 (Stand 1. August 2023)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 
@@ -33,15 +33,17 @@ verfügt:
 
 ###### § 2 Ausbildungsziele
 
-<sup>1</sup> Der Studiengang Kindergarten/Unterstufe führt zur Lehrbefähigung für die Schuljahre 1-5 der Primarstufe (gemäss Zählweise HarmoS-Konkordat). \*
+<sup>1</sup> Der Bachelorstudiengang Kindergarten/Unterstufe führt zur Lehrbefähigung für die Schuljahre 1-5 der Primarstufe (gemäss Zählweise HarmoS-Konkordat). \*
 
-<sup>2</sup> Der Studiengang Primarstufe führt zur Lehrbefähigung für die Schuljahre 3-8 der Primarstufe (gemäss Zählweise HarmoS-Konkordat). \*
+<sup>2</sup> Der Bachelorstudiengang Primarstufe führt zur Lehrbefähigung für die Schuljahre 3-8 der Primarstufe (gemäss Zählweise HarmoS-Konkordat). \*
+
+<sup>2a</sup> Der Masterstudiengang Sonderpädagogik (Vertiefungsrichtung Schulische Heilpädagogik) führt zur Lehrbefähigung als Schulische Heilpädagogin beziehungsweise Schulischer Heilpädagoge für alle Stufen, alle Schulformen und alle Bereiche von Entwicklungsbeeinträchtigungen. \*
 
 <sup>3</sup> Das Studienprogramm zur Stufenerweiterung führt zur Lehrbefähigung in einer zusätzlichen Stufe.
 
 <sup>4</sup> Das Studienprogramm zur Facherweiterung führt zur Erweiterung der Lehrbefähigung in einem zusätzlichen Fach. \*
 
-###### § 3 Stufenprofil
+###### § 3 Profil \*
 
 <sup>1</sup> Der Studiengang Kindergarten/Unterstufe bildet Studierende für den Unterricht in allen unterrichtsrelevanten Fächern und Fachbereichen aus. Das Fach Englisch kann fakultativ im Rahmen des Wahlstudiums studiert werden. \*
 
@@ -57,6 +59,8 @@ verfügt:
 
 <sup>4</sup> In der personalisierten und individualisierten Studienvariante ("pi") kann die zu belegende Fremdsprache von der Studienleitung vorgegeben werden. \*
 
+<sup>5</sup> Der Studiengang Sonderpädagogik (Vertiefungsrichtung Schulische Heilpädagogik) bildet Studierende für die Erziehungs- und Bildungsarbeit mit Schülerinnen und Schülern mit besonderem Bildungsbedarf für die Tätigkeitsfelder der integrativen Förderung (IF), der integrativen Sonderschulung (IS) und der verstärkten Massnahmen aus. \*
+
 ###### § 4 Informationspflicht
 
 <sup>1</sup> Die Pädagogische Hochschule Zug informiert die Öffentlichkeit und die vorbildenden kantonalen Schulen über das Studienangebot, die Zulassungsvoraussetzungen und das Aufnahmeverfahren.
@@ -69,6 +73,7 @@ verfügt:
 
 - a) \* die Studierenden des Studiengangs Kindergarten/Unterstufe;
 - b) \* die Studierenden des Studiengangs Primarstufe;
+- b1) \* die Studierenden des Studiengangs Sonderpädagogik (Vertiefungsrichtung Schulische Heilpädagogik);
 - c) die Studierenden der Studienprogramme zur Stufen- und Facherweiterung.
 
 ###### § 6 Austauschstudierende der Pädagogischen Hochschule Zug
@@ -102,9 +107,9 @@ verfügt:
 
 <sup>3</sup> Sie informieren die Studierenden über Abs. 2 Bst. a im Voraus. \*
 
-###### § 9 Bachelorprüfungen \*
+###### § 9 Bachelor- und Masterprüfungen \*
 
-<sup>1</sup> Die Dozierenden nehmen als Prüfende die Bachelorprüfungen ab. \*
+<sup>1</sup> Die Dozierenden nehmen als Prüfende die Bachelor- respektive Masterprüfungen ab. \*
 
 <sup>2</sup> Sie bewerten in Absprache mit der jeweiligen Expertin oder dem jeweiligen Experten die von der Studentin oder dem Studenten erbrachte Leistung. \*
 
@@ -114,15 +119,15 @@ verfügt:
 
 ###### § 10 Einsetzung und Aufgabe
 
-<sup>1</sup> Die Leiterin oder der Leiter Ausbildung setzt die Expertinnen und Experten für die Bachelorprüfungen ein. \*
+<sup>1</sup> Die Leiterin oder der Leiter Ausbildung setzt die Expertinnen und Experten für die Bachelor- respektive Masterprüfungen ein. \*
 
 <sup>2</sup> Als Expertin oder Experte kann eingesetzt werden:
 
 - a) eine Dozentin oder ein Dozent einer Pädagogischen Hochschule;
-- b) Praxislehrpersonen, Schulmentorinnen oder –mentoren;
+- b) \* Praxislehrpersonen, Schulmentorinnen oder -mentoren;
 - c) eine oder ein fachlich ausgewiesene/r Expertin oder Experte.
 
-<sup>3</sup> Die Expertin oder der Experte wirkt an den Bachelorprüfungen mit und überwacht deren ordnungsgemässen Verlauf. \*
+<sup>3</sup> Die Expertin oder der Experte wirkt an den Bachelor- respektive Masterprüfungen mit und überwacht deren ordnungsgemässen Verlauf. \*
 
 ## 3.3. Prüfungskommission
 
@@ -152,7 +157,7 @@ verfügt:
 - e) \* …
 - ea) \* allfällige Auflagen bei mangelnder Deutschkompetenz;
 - f) \* …
-- g) \* das Bestehen der Bachelorprüfungen und das Erteilen des entsprechenden Lehrdiploms.
+- g) \* das Bestehen der Bachelor- respektive Masterprüfungen und das Erteilen des entsprechenden Lehrdiploms.
 
 # 4. Zulassung zu einem Studiengang
 
@@ -160,13 +165,15 @@ verfügt:
 
 ###### § 13 Abschlüsse
 
-<sup>1</sup> Zum Studium an der Pädagogischen Hochschule Zug wird zugelassen, wer über einen der folgenden Abschlüsse verfügt:
+<sup>1</sup> Zum Bachelorstudium an der Pädagogischen Hochschule Zug wird zugelassen, wer über einen der folgenden Abschlüsse verfügt: \*
 
 - a) eine gymnasiale Maturität;
 - b) ein von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Lehrdiplom;
 - c) \* einen Bachelor-, Master- oder Lizentiatsabschluss einer Hochschule;
 - d) \* eine eidgenössische Berufsmaturität oder eine gesamtschweizerisch anerkannte Fachmaturität mit einer Ergänzungsprüfung gemäss dem Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen[^2];
 - e) eine anerkannte Fachmaturität für das Berufsfeld Pädagogik.
+
+<sup>1a</sup> Zum Masterstudium an der Pädagogischen Hochschule Zug wird zugelassen, wer über ein von der EDK anerkanntes Lehrdiplom für den Unterricht in Regelklassen verfügt, das mindestens einem Bachelor-Abschluss entspricht. \*
 
 <sup>2</sup> Die Zulassung zu den Studienprogrammen zur Fach- oder Stufenerweiterung setzt ein von der EDK anerkanntes Lehrdiplom für die Vorschul- und/oder Primarstufe voraus[^3]. \*
 
@@ -188,7 +195,7 @@ verfügt:
 
 ###### § 15 Ausländische Vorbildung
 
-<sup>1</sup> Die Anerkennung von ausländischen Vorbildungen für die Zulassung zu einem Studiengang der Pädagogischen Hochschule Zug richtet sich nach den Empfehlungen der Rektorenkonferenz der Schweizer Universitäten.
+<sup>1</sup> Die Anerkennung von ausländischen Vorbildungen für die Zulassung zu einem Studiengang der Pädagogischen Hochschule Zug richtet sich nach den Empfehlungen der Rektorenkonferenz der Schweizerischen Hochschulen. \*
 
 ###### § 16 Anmeldung
 
@@ -214,11 +221,23 @@ verfügt:
 
 ###### § 19 Grundsatz
 
-<sup>1</sup> Bewerberinnen und Bewerber, welche nicht über die erforderlichen Ausbildungsabschlüsse gemäss § 13 verfügen, werden zum Studium zugelassen, wenn sie das Aufnahmeverfahren mit Aufnahmeprüfung oder das Aufnahmeverfahren sur Dossier[^4] bestehen. \*
+<sup>1</sup> Bewerberinnen und Bewerber, welche nicht über die erforderlichen Ausbildungsabschlüsse gemäss § 13 Abs. 1 verfügen, werden zum Bachelorstudium zugelassen, wenn sie das Aufnahmeverfahren mit Aufnahmeprüfung oder das Aufnahmeverfahren sur Dossier[^4] bestehen. \*
 
 <sup>2</sup> Die Rektorin oder der Rektor kann bestandene, äquivalente Aufnahmeverfahren anderer Pädagogischen Hochschulen anerkennen.
 
 <sup>3</sup> Bewerberinnen und Bewerber werden zur personalisierten und individualisierten Studienvariante ("pi") zugelassen, wenn sie die Voraussetzungen gemäss § 13 Abs. 1 erfüllen oder wenn sie das Aufnahmeverfahren mit Aufnahmeprüfung oder das Aufnahmeverfahren sur Dossier und zusätzlich das Aufnahmeverfahren für die personalisierte und individualisierte Studienvariante ("pi") bestehen. Näheres regeln die Ausführungsbestimmungen zum Studienreglement. \*
+
+<sup>4</sup> Bewerberinnen und Bewerber, welche nicht über den erforderlichen Ausbildungsabschluss gemäss § 13 Abs. 1a verfügen, werden zum Masterstudium zugelassen, wenn sie: \*
+
+- a) über ein Diplom in Logopädie oder Psychomotorik, das mindestens einem Bachelor-Abschluss entspricht, oder einen Bachelor-Abschluss in einem verwandten Studienbereich, insbesondere Erziehungswissenschaften, Sozialpädagogik, Sonderpädagogik, Psychologie oder Ergotherapie, verfügen; und
+- b) theoretische und praktische Zusatzleistungen im Bereich Ausbildung für den Unterricht in der Regelschule erbringen.
+
+<sup>5</sup> Zum Masterstudium zugelassen werden können auch Personen, die: \*
+
+- a) im Rahmen eines integrierten Studiengangs für das Lehrdiplom der Sekundarstufe I den Bachelor-Abschluss erlangt haben, oder bereits über ein Diplom in Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung) verfügen; und
+- b) theoretische und/oder praktische Zusatzleistungen im Bereich Ausbildung für den Unterricht in der Regelschule erbringen.
+
+Näheres regeln die Ausführungsbestimmungen zum Studienreglement.
 
 ### 4.2.1a Aufnahmeverfahren mit Aufnahmeprüfung \*
 
@@ -304,7 +323,9 @@ verfügt:
 
 <sup>3</sup> Die Anmeldung für den Vorbereitungskurs ist verbindlich und verpflichtet zur Einhaltung der geltenden Erlasse und Weisungen.
 
-### 4.2.2a Aufnahme sur Dossier \*
+#### 4.2.5. Aufnahme sur Dossier \*
+
+## 4.2.2a … \*
 
 ###### § 25a \* Teilnahme und Anmeldung \*
 
@@ -345,27 +366,80 @@ verfügt:
 
 <sup>2</sup> Studierende, die unter Angabe falscher Tatsachen sur Dossier aufgenommen wurden, werden vom Studium ausgeschlossen.
 
+### 4.2.6 Aufnahme mit Zusatzleistungen \*
+
+###### § 25e \* Umfang und Zeitpunkt der Zusatzleistungen
+
+<sup>1</sup> Die Zusatzleistungen für die Zulassung zum Studium der Sonderpädagogik umfassen 30 bis 60 ECTS-Punkte beziehungsweise 900 bis 1800 Arbeitsstunden und richten sich nach Ziff. 2.2 der Richtlinien für den Vollzug des Reglements über die Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik)[^5].
+
+<sup>2</sup> Den Inhaberinnen und Inhabern eines Bachelor-Diploms, das im Rahmen des Studiums zur Lehrperson für die Sekundarstufe I erworben wurde, können bereits erworbene Kreditpunkte für Didaktiken und Unterrichtspraxis angerechnet werden. Die Zusatzleistungen für die Zulassung zum Studium der Sonderpädagogik können in diesem Fall auf insgesamt weniger als 30 ECTS-Punkte reduziert werden.
+
+<sup>3</sup> Art und Umfang der Zusatzleistungen werden von der Pädagogischen Hochschule Zug zusammen mit der Ausbildungsinstitution, welche die Zusatzleistungen anbietet, individuell festgelegt.
+
+<sup>4</sup> Studierende, welche Zusatzleistungen erbringen müssen, können mit Auflagen zum Studium zugelassen werden. Die Zusatzleistungen müssen vor dem Abschluss des Studiums erbracht werden.
+
 # 5. Studium
 
-###### § 26 Struktur
+###### § 26 Struktur der Bachelorstudiengänge \*
 
-<sup>1</sup> Die Studiengänge der Pädagogischen Hochschule Zug gliedern sich: \*
-
-- a) \* in ein Basisstudium;
-- b) \* in ein Vertiefungsstudium.
-
-<sup>2</sup> Das Basisstudium dient dem Erwerb grundlegender Kompetenzen für das Unterrichten in den einzelnen Fächern. \*
+<sup>1</sup> Die Bachelorstudiengänge der Pädagogischen Hochschule Zug gliedern sich in: \*
 
 - a) \* …
+- a1) \* bildungs- und sozialwissenschaftliche Studienanteile;
 - b) \* …
+- b1) \* fachlich-fachdidaktische Studienanteile;
+- c) \* interdisziplinäre bzw. übergreifende Studienanteile;
+- d) \* berufspraktische Studienanteile.
 
-<sup>2a</sup> Das Vertiefungsstudium dient der Kompetenzerweiterung mit individueller Schwerpunktsetzung. \*
+<sup>2</sup> … \*
+
+<sup>2a</sup> … \*
+
+<sup>2b</sup> Die bildungs- und sozialwissenschaftlichen Studienanteile dienen dem berufsspezifischen Kompetenzerwerb in den Bereichen Pädagogik, Psychologie, Soziologie und Heilpädagogik. \*
+
+<sup>2c</sup> Die fachlich-fachdidaktischen Studienanteile dienen dem berufsspezifischen Kompetenzerwerb in den Fächern der jeweiligen Schulstufen. \*
+
+<sup>2d</sup> Die interdisziplinären bzw. übergreifenden Studienanteile fördern überfachliche und fächerverbindende Perspektiven sowie das wissenschaftliche Arbeiten. \*
+
+<sup>2e</sup> Die berufspraktischen Studienanteile dienen der Kompetenzerweiterung im Sinne der Anwendung auf das berufspraktische Handeln. \*
 
 <sup>3</sup> … \*
 
-<sup>4</sup> Die Studiengänge werden mit dem Bachelorabschluss beendet. \*
+<sup>4</sup> Die Bachelorstudiengänge werden mit dem Bachelorabschluss beendet. \*
 
-<sup>5</sup> Das Studium umfasst 180 ECTS-Punkte. \*
+<sup>5</sup> Das Bachelorstudium umfasst 180 ECTS-Punkte. \*
+
+###### § 26a \* Struktur des Masterstudiengangs
+
+<sup>1</sup> Der Masterstudiengang der Pädagogischen Hochschule Zug gliedert sich:
+
+- a) in ein Kernstudium mit Lern- und Entwicklungsbereichen sowie Professionsbereichen;
+- b) in ein Berufsstudium mit komplementärem Bereich und eigenem Berufsbereich.
+
+<sup>2</sup> Das Kernstudium dient dem Erwerb grundlegender Kompetenzen für die diagnostische und fördernde Tätigkeit.
+
+<sup>3</sup> Das Berufsstudium dient der Kompetenzerweiterung mit Anwendungsmöglichkeiten und Forschungsaufgaben.
+
+<sup>4</sup> Der Studiengang wird mit dem Masterbschluss beendet.
+
+<sup>5</sup> Das Masterstudium umfasst 100 ECTS-Punkte.
+
+###### § 26b \* Studiendauer
+
+<sup>1</sup> Als Regelstudiendauer wird im Hinblick auf die maximale Studiendauer festgelegt:
+
+- a) je sechs Semester für die Bachelorstudiengänge Kindergarten/Unterstufe und Primarstufe sowie für den in der Regel berufsbegleitend absolvierten Masterstudiengang Sonderpädagogik (Vertiefungsrichtung Schulische Heilpädagogik);
+- b) je vier Semester für die in der Regel berufsbegleitend absolvierten Studienprogramme zur Stufen- und Facherweiterung.
+
+<sup>2</sup> Das Studium muss spätestens nach Ablauf der doppelten Regelstudiendauer beendet sein. Studierende, welche das Studium bis dahin nicht beendet haben, werden vom Studium ausgeschlossen.
+
+<sup>3</sup> Aus wichtigen Gründen kann eine Verlängerung des Studiums bewilligt werden.
+
+###### § 26c \* Studienunterbruch
+
+<sup>1</sup> Studienunterbrüche können auf Gesuch hin bewilligt werden.
+
+<sup>2</sup> Bewilligte Studienunterbrüche sind nicht Teil der maximal möglichen Studiendauer gemäss § 26b Abs. 2.
 
 ###### § 27 Aufbau und Anforderungen
 
@@ -385,9 +459,9 @@ verfügt:
 
 ###### § 28 Unregelmässigkeiten
 
-<sup>1</sup> Studierende, die unerlaubte Hilfsmittel verwenden oder sich anderweitig unrechtmässige Vorteile bei Leistungsnachweisen, bei Bachelorprüfungen oder bei der Bachelorarbeit verschaffen, haben diese in der Regel nicht erfüllt bzw. nicht bestanden. Wird der Leistungsnachweis, die Prüfung oder die Arbeit mit einer Note bewertet, wird in der Regel die Note 1 gesetzt. \*
+<sup>1</sup> Studierende, die unerlaubte Hilfsmittel verwenden oder sich anderweitig unrechtmässige Vorteile bei Leistungsnachweisen, bei Bachelor- respektive Masterprüfungen oder bei der Bachelor-respektive Masterarbeit verschaffen, haben diese in der Regel nicht erfüllt bzw. nicht bestanden. Wird der Leistungsnachweis, die Prüfung oder die Arbeit mit einer Note bewertet, wird in der Regel die Note 1 gesetzt. \*
 
-## 6.1a. Eignungsabklärung \*
+## 6.1a. Eignungsabklärung in den Bachelorstudiengängen \*
 
 ###### § 28a \* Bestehen der Eignungsabklärung
 
@@ -408,7 +482,7 @@ verfügt:
 
 <sup>3</sup> Ergibt sich draus eine Nicht-Eignung für den Lehrberuf, wird die Studentin oder der Student in Rücksprache mit der Prüfungskommission vom weiteren Studium ausgeschlossen.
 
-## 6.1b. Nachweis der Sprachkompetenzen \*
+## 6.1b. Nachweis der Sprachkompetenzen in den Bachelorstudiengängen \*
 
 ###### § 28c \* Fremdsprachen
 
@@ -428,9 +502,9 @@ verfügt:
 
 ###### § 29 Anerkennung von Vorleistungen
 
-<sup>1</sup> Die Leiterin oder der Leiter Ausbildung entscheidet über die Anerkennung von Studienleistungen, die an anderen Hochschulen erbracht wurden. Massgebend sind dazu die Richtlinien der EDK. [^5] \*
+<sup>1</sup> Die Leiterin oder der Leiter Ausbildung entscheidet über die Anerkennung von Studienleistungen, die an anderen Hochschulen erbracht wurden. Massgebend sind dazu die Richtlinien der EDK. [^6] \*
 
-<sup>2</sup> Zur Erlangung eines Diploms der Pädagogischen Hochschule Zug sind Leistungen im Umfang von mindestens 60 ECTS-Punkten in einem Studiengang der Pädagogischen Hochschule Zug zu erbringen. Ausgenommen sind Diplomerweiterungsstudien. \*
+<sup>2</sup> Zur Erlangung eines Diploms der Pädagogischen Hochschule Zug sind Leistungen im Umfang von mindestens 60 ECTS-Punkten im entsprechenden Studiengang der Pädagogischen Hochschule Zug zu erbringen. Ausgenommen sind das Masterstudium Sonderpädagogik (Vertiefungsrichtung Schulische Heilpädagogik) bei bereits erfolgreich absolvierten Studienleistungen im Rahmen eines anderen Diplomstudiums sowie Studienprogramme zur Stufen- und Facherweiterung. \*
 
 ###### § 30 Leistungsnachweise
 
@@ -460,7 +534,7 @@ verfügt:
 
 <sup>1</sup> Die Bewertung der Leistung erfolgt entweder mit Noten oder mit der Beurteilung «erfüllt» bzw. «nicht erfüllt».
 
-<sup>2</sup> Die Bachelorprüfungen und die Bachelorarbeit müssen mit Noten bewertet werden. In den übrigen Fällen bestimmt die Leiterin oder der Leiter Ausbildung, wann die Bewertung durch Noten oder durch die Beurteilung «erfüllt» bzw. «nicht erfüllt» erfolgt. \*
+<sup>2</sup> Die Bachelor- respektive Masterprüfungen und die Bachelor- respektive Masterarbeit müssen mit Noten bewertet werden. In den übrigen Fällen bestimmt die Leiterin oder der Leiter Ausbildung, wann die Bewertung durch Noten oder durch die Beurteilung «erfüllt» bzw. «nicht erfüllt» erfolgt. \*
 
 <sup>3</sup> Die Bewertung mit Noten erfolgt auf einer Skala von 6 bis 1 mit ganzen und halben Noten. 6 ist die beste, 1 ist die schlechteste Note. Die Noten weisen folgende Leistungen aus:
 
@@ -502,7 +576,7 @@ verfügt:
 
 ###### § 35 Voraussetzungen für das weitere Studium \*
 
-<sup>1</sup> Die Leiterin oder der Leiter Ausbildung kann bestimmen, welche Module erfolgreich absolviert sein müssen, damit eine weiterführende Lehrveranstaltung besucht oder die Bachelorprüfungen absolviert werden können. \*
+<sup>1</sup> Die Leiterin oder der Leiter Ausbildung kann bestimmen, welche Module erfolgreich absolviert sein müssen, damit eine weiterführende Lehrveranstaltung besucht oder die Bachelor- respektive Masterprüfungen absolviert werden können. \*
 
 <sup>2</sup> Die Leiterin oder der Leiter Ausbildung kann die Überprüfung der Sprachkompetenz Deutsch veranlassen. Bei ungenügender Sprachkompetenz kann die Prüfungskommission das Weiterstudium der Studentin oder des Studenten mit Auflagen verbinden. \*
 
@@ -526,7 +600,17 @@ verfügt:
 
 <sup>2</sup> Der Abschluss des Bachelorstudiums befähigt zur Aufnahme der Lehrtätigkeit im Bereich des absolvierten Studienganges.
 
-## 6.4. Bachelorarbeit
+###### § 39a \* Abschluss des Masterstudiums
+
+<sup>1</sup> Das Masterstudium gilt als erfolgreich bestanden, wenn:
+
+- a) alle Module des Studiengangs im vorgegebenen Umfang erfolgreich absolviert worden sind;
+- b) die Masterarbeit angenommen wurde;
+- c) die Masterprüfungen bestanden wurden.
+
+<sup>2</sup> Der Abschluss des Masterstudiums befähigt zur Aufnahme einer Tätigkeit im Bereich der Sonderpädagogik (Schulische Heilpädagogik).
+
+## 6.4. Bachelor- und Masterarbeit \*
 
 ###### § 40 Bachelorarbeit
 
@@ -538,29 +622,39 @@ verfügt:
 
 <sup>4</sup> Sie wird von einem Dozenten oder einer Dozentin betreut und bewertet sowie zusätzlich von einer Expertin oder einem Experten bewertet.
 
+###### § 40a \* Masterarbeit
+
+<sup>1</sup> Mit der Masterarbeit weisen die Studierenden nach, dass sie eine berufsrelevante Fragestellung unter Berücksichtigung wissenschaftlicher und didaktischer Erkenntnisse eigenständig bearbeiten können.
+
+<sup>2</sup> Die Masterarbeit ist schriftlich abzufassen.
+
+<sup>3</sup> Sie ist in Einzelarbeit oder in Partnerarbeit zu verfassen.
+
+<sup>4</sup> Sie wird von einem Dozenten oder einer Dozentin betreut und bewertet sowie zusätzlich von einer Expertin oder einem Experten bewertet.
+
 ###### § 41 Annahme
 
-<sup>1</sup> Eine Bachelorarbeit gilt als angenommen, wenn sie
+<sup>1</sup> Eine Bachelor- respektive Masterarbeit gilt als angenommen, wenn sie: \*
 
 - a) fristgerecht eingereicht wird;
 - b) mindestens mit der Note 4 bewertet wird;
 - c) ohne Verwendung von unerlaubten Hilfsmittel verfasst wurde.
 
-<sup>2</sup> Die Leiterin oder der Leiter Ausbildung kann gestützt auf ein Gesuch derStudentin oder des Studenten in begründeten Fällen die Abgabefrist verlängern.
+<sup>2</sup> Die Leiterin oder der Leiter Ausbildung kann gestützt auf ein Gesuch der Studentin oder des Studenten in begründeten Fällen die Abgabefrist verlängern. \*
 
 ###### § 42 Nachbesserung
 
-<sup>1</sup> Wird eine Bachelorarbeit mit der Note 3.5 bewertet, ist eine einmalige Nachbesserung innerhalb der von der Prüfungskommission gesetzten Frist möglich. \*
+<sup>1</sup> Wird eine Bachelor- respektive Masterarbeit mit der Note 3.5 bewertet, ist eine einmalige Nachbesserung innerhalb der von der Prüfungskommission gesetzten Frist möglich. \*
 
-<sup>2</sup> Wird eine Bachelorarbeit mit einer Note unter 3.5 bewertet, muss eine neue Bachelorarbeit verfasst werden. \*
+<sup>2</sup> Wird eine Bachelor- respektive Masterarbeit mit einer Note unter 3.5 bewertet, muss eine neue Bachelor- respektive Masterarbeit verfasst werden. \*
 
-<sup>3</sup> Wird eine nachgebesserte oder neu erarbeitete Bachelorarbeit erneut mit einer ungenügenden Note beurteilt oder unterbleibt eine Nachbesserung, dann schliesst die Hochschulleitung die Studentin oder den Studenten vom Studium aus.
+<sup>3</sup> Wird eine nachgebesserte oder neu erarbeitete Bachelor- respektive Masterarbeit erneut mit einer ungenügenden Note beurteilt oder unterbleibt eine Nachbesserung, dann schliesst die Hochschulleitung die Studentin oder den Studenten vom Studium aus. \*
 
-## 6.5. Bachelorprüfungen \*
+## 6.5. Bachelor- und Masterprüfungen \*
 
 ###### § 43 Zulassung
 
-<sup>1</sup> Zu den Bachelorprüfungen wird zugelassen, wer \*
+<sup>1</sup> Zu den Bachelor- respektive Masterprüfungen wird zugelassen, wer: \*
 
 - a) \* die bis zum Zeitpunkt der Anmeldung vorgeschriebenen Module erfolgreich absolviert hat;
 - b) zur Prüfung angemeldet ist;
@@ -568,33 +662,38 @@ verfügt:
 
 ###### § 44 Prüfungsform
 
-<sup>1</sup> Die Bachelorprüfungen bestehen aus schriftlichen, mündlichen und/oder praktischen Prüfungen. Es können auch multimediale Produkte eingereicht werden. Eine Bachelorprüfung kann verschiedene Prüfungsteile umfassen. Der bewertete Abschluss eines Moduls kann als Bachelorprüfung gelten. \*
+<sup>1</sup> Die Bachelor- respektive Masterprüfungen bestehen aus schriftlichen, mündlichen und praktischen Prüfungen. Es können auch multimediale Produkte eingereicht werden. Eine Bachelor- respektive Masterprüfung kann verschiedene Prüfungsteile umfassen. Der bewertete Abschluss eines Moduls kann als Bachelor- respektive Masterprüfung gelten. \*
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Die Prüfungsbereiche sind: \*
+<sup>3</sup> Die Prüfungsbereiche im Bachelorstudium sind: \*
 
 - a) Berufspraxis;
 - b) \* Bildungs- und Sozialwissenschaften;
 - c) \* Fachstudium bzw. Fachdidaktik der Fächer, welche zum absolvierten Studiengang gehören.
 
+<sup>4</sup> Die Prüfungsbereiche im Masterstudium sind: \*
+
+- a) Theorie des Kernstudiums;
+- b) Berufspraxis.
+
 ###### § 45 Durchführung
 
-<sup>1</sup> Die Leiterin oder der Leiter Ausbildung ist für die Organisation und Durchführung der Bachelorprüfungen verantwortlich. \*
+<sup>1</sup> Die Leiterin oder der Leiter Ausbildung ist für die Organisation und Durchführung der Bachelor- respektive Masterprüfungen verantwortlich. \*
 
 ###### § 46 Verhinderung
 
-<sup>1</sup> Wer aus wichtigen Gründen nicht zu einer Bachelorprüfung antreten kann, hat die Leiterin oder den Leiter Ausbildung umgehend zu informieren. Die Information erfolgt über die Kanzlei. Wird Krankheit als Hinderungsgrund angeführt, so ist ein Arztzeugnis einzureichen. \*
+<sup>1</sup> Wer aus wichtigen Gründen nicht zu einer Bachelor- respektive Masterprüfung antreten kann, hat die Leiterin oder den Leiter Ausbildung umgehend zu informieren. Die Information erfolgt über die Studienadministration- und organisation. Wird Krankheit als Hinderungsgrund angeführt, so ist ein Arztzeugnis einzureichen. \*
 
-<sup>2</sup> Können keine wichtigen Gründe für die Verhinderung geltend gemacht werden, gilt die entsprechende Bachelorprüfung als nicht bestanden und es wird die Note 1 gesetzt. \*
+<sup>2</sup> Können keine wichtigen Gründe für die Verhinderung geltend gemacht werden, gilt die entsprechende Bachelor- respektive Masterprüfung als nicht bestanden und es wird die Note 1 gesetzt. \*
 
 ###### § 47 Bestehen
 
-<sup>1</sup> Eine Bachelorprüfung ist bestanden, wenn sie mindestens mit der Note 4 bewertet wird. \*
+<sup>1</sup> Eine Bachelor- respektive Masterprüfung ist bestanden, wenn sie mindestens mit der Note 4 bewertet wird. \*
 
 ###### § 48 Wiederholung
 
-<sup>1</sup> Eine nicht bestandene Bachelorprüfung kann innerhalb eines Jahres einmal wiederholt werden. Die Prüfungskommission kann die Wiederholung auf einzelne Elemente beschränken. \*
+<sup>1</sup> Eine nicht bestandene Bachelor- respektive Masterprüfung kann innerhalb eines Jahres einmal wiederholt werden. Die Prüfungskommission kann die Wiederholung auf einzelne Elemente beschränken. \*
 
 <sup>1a</sup> Die Leiterin oder der Leiter Ausbildung legt den Zeitpunkt für die Prüfungswiederholung fest. \*
 
@@ -608,11 +707,17 @@ verfügt:
 
 <sup>1a</sup> Das Bachelordiplom bestätigt den Abschluss mit einem Bachelor of Arts. Es wird von der Rektorin oder dem Rektor und von der Leiterin oder dem Leiter Ausbildung unterzeichnet. \*
 
-<sup>2</sup> Die verliehenen Titel richten sich nach Art. 18 des Reglements über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen[^6]. \*
+<sup>2</sup> Die mit dem Lehrdiplom verliehenen Titel richten sich nach Art. 18 des Reglements über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen[^7]. \*
+
+<sup>2a</sup> Das Masterdiplom bestätigt den Abschluss mit einem Master of Arts. Es enthält die in Art. 15 des Reglements über die Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik)[^8] vorgesehenen Angaben. Das Diplom wird von der Rektorin oder dem Rektor und von der Leiterin oder dem Leiter Ausbildung unterzeichnet. \*
+
+<sup>2b</sup> Die Benennung des Masterdiploms richtet sich nach dem Titelreglement der EDK[^9]. \*
+
+<sup>2c</sup> Die Bezeichnung des mit dem Masterdiplom verliehenen Titels richtet sich nach Art. 16 Abs. 1 des Reglements über die Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik)[^10]. \*
 
 <sup>3</sup> Zusätzlich zum Diplom werden folgende Dokumente ausgestellt:
 
-- a) \* ein Diplomzeugnis, welches die Prüfungsbewertung der Bachelorprüfungen, das Thema und die Bewertung der Bachelorarbeit enthält;
+- a) \* ein Diplomzeugnis, welches die Prüfungsbewertung der Bachelor- respektive Masterprüfungen, das Thema und die Bewertung der Bachelor- respektive Masterarbeit enthält;
 - b) \* ein Diplomzusatz, welcher den absolvierten Studiengang näher beschreibt (Diploma Supplement);
 - c) \* eine Bescheinigung über die absolvierten Vertiefungs- und Wahlmodule;
 - d) \* eine Lern- und Leistungsdokumentation (Transcript of Records).
@@ -654,19 +759,11 @@ verfügt:
 
 <sup>3</sup> Art und Dauer der Disziplinarmassnahme richten sich nach der Bedeutung der beeinträchtigten oder gefährdeten Interessen der Pädagogischen Hochschule Zug sowie nach dem Verschulden, den Beweggründen und dem bisherigen Verhalten des Studenten oder der Studentin.
 
-# 8. Übergangs- und Schlussbestimmungen
+# 8. … \*
 
-###### § 53 Übergangsbestimmung
+###### § 53 \* …
 
-<sup>1</sup> Studierende, die ihr Studium vor Inkrafttreten dieses Reglements an der Pädagogischen Hochschule Zentralschweiz Teilschule Zug aufgenommen haben, können das Studium an der Pädagogischen Hochschule Zug nach bisherigem Recht weiterführen und beenden.
-
-<sup>2</sup> … \*
-
-<sup>3</sup> Diplome, die sich auf Studienleistungen aus aufgehobenen Studiengängen beziehen, können bis maximal fünf Jahre nach Ersatz des entsprechenden Reglements ausgestellt werden. Über allfällige Ausnahmen entscheidet die Rektorin oder der Rektor. \*
-
-###### § 54 Inkrafttreten
-
-<sup>1</sup> Das Reglement tritt am 1. August 2013 in Kraft.
+###### § 54 \* …
 
 GS 2013/026
 
@@ -858,6 +955,79 @@ GS 2013/026
 | 01.09.2022 | 01.09.2022 | § 34 Abs. 4 | eingefügt | GS 2022/051 |
 | 01.09.2022 | 01.09.2022 | § 44 Abs. 1 | geändert | GS 2022/051 |
 | 01.09.2022 | 01.09.2022 | § 49 Abs. 2 | geändert | GS 2022/051 |
+| 07.07.2023 | 01.08.2023 | § 2 Abs. 1 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 2 Abs. 2 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 2 Abs. 2a | eingefügt | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 3 | Titel geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 3 Abs. 5 | eingefügt | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 5 Abs. 1, b1) | eingefügt | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 9 | Titel geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 9 Abs. 1 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 10 Abs. 1 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 10 Abs. 2, b) | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 10 Abs. 3 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 12 Abs. 1, g) | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 13 Abs. 1 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 13 Abs. 1a | eingefügt | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 15 Abs. 1 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 19 Abs. 1 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 19 Abs. 4 | eingefügt | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 19 Abs. 5 | eingefügt | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | Titel 4.2.5. | eingefügt | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | Titel 4.2.2a | aufgehoben | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | Titel 4.2.6 | eingefügt | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 25e | eingefügt | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 26 | Titel geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 26 Abs. 1 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 26 Abs. 1, a) | aufgehoben | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 26 Abs. 1, a1) | eingefügt | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 26 Abs. 1, b) | aufgehoben | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 26 Abs. 1, b1) | eingefügt | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 26 Abs. 1, c) | eingefügt | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 26 Abs. 1, d) | eingefügt | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 26 Abs. 2 | aufgehoben | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 26 Abs. 2a | aufgehoben | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 26 Abs. 2b | eingefügt | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 26 Abs. 2c | eingefügt | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 26 Abs. 2d | eingefügt | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 26 Abs. 2e | eingefügt | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 26 Abs. 4 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 26 Abs. 5 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 26a | eingefügt | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 26b | eingefügt | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 26c | eingefügt | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 28 Abs. 1 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | Titel 6.1a. | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | Titel 6.1b. | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 29 Abs. 2 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 32 Abs. 2 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 35 Abs. 1 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 39a | eingefügt | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | Titel 6.4. | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 40a | eingefügt | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 41 Abs. 1 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 41 Abs. 2 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 42 Abs. 1 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 42 Abs. 2 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 42 Abs. 3 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | Titel 6.5. | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 43 Abs. 1 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 44 Abs. 1 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 44 Abs. 3 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 44 Abs. 4 | eingefügt | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 45 Abs. 1 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 46 Abs. 1 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 46 Abs. 2 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 47 Abs. 1 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 48 Abs. 1 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 49 Abs. 2 | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 49 Abs. 2a | eingefügt | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 49 Abs. 2b | eingefügt | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 49 Abs. 2c | eingefügt | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 49 Abs. 3, a) | geändert | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | Titel 8. | aufgehoben | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 53 | aufgehoben | GS 2023/045 |
+| 07.07.2023 | 01.08.2023 | § 54 | aufgehoben | GS 2023/045 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -866,27 +1036,38 @@ GS 2013/026
 | Erlass | 14.06.2013 | 01.08.2013 | Erstfassung | GS 2013/026 |
 | § 2 Abs. 1 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 2 Abs. 1 | 01.09.2022 | 01.09.2022 | geändert | GS 2022/051 |
+| § 2 Abs. 1 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
 | § 2 Abs. 2 | 01.09.2022 | 01.09.2022 | geändert | GS 2022/051 |
+| § 2 Abs. 2 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
+| § 2 Abs. 2a | 07.07.2023 | 01.08.2023 | eingefügt | GS 2023/045 |
 | § 2 Abs. 4 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 3 | 07.07.2023 | 01.08.2023 | Titel geändert | GS 2023/045 |
 | § 3 Abs. 1 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 3 Abs. 2 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 3 Abs. 2 | 01.09.2022 | 01.09.2022 | geändert | GS 2022/051 |
 | § 3 Abs. 3 | 01.09.2022 | 01.09.2022 | eingefügt | GS 2022/051 |
 | § 3 Abs. 4 | 01.09.2022 | 01.09.2022 | eingefügt | GS 2022/051 |
+| § 3 Abs. 5 | 07.07.2023 | 01.08.2023 | eingefügt | GS 2023/045 |
 | § 5 Abs. 1, a) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 5 Abs. 1, b) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 5 Abs. 1, b1) | 07.07.2023 | 01.08.2023 | eingefügt | GS 2023/045 |
 | § 8 Abs. 1 | 01.09.2022 | 01.09.2022 | geändert | GS 2022/051 |
 | § 8 Abs. 2 | 01.09.2022 | 01.09.2022 | geändert | GS 2022/051 |
 | § 8 Abs. 2, a) | 01.09.2022 | 01.09.2022 | geändert | GS 2022/051 |
 | § 8 Abs. 2, b) | 01.09.2022 | 01.09.2022 | geändert | GS 2022/051 |
 | § 8 Abs. 3 | 01.09.2022 | 01.09.2022 | geändert | GS 2022/051 |
 | § 9 | 23.02.2015 | 17.10.2015 | Titel geändert | GS 2015/053 |
+| § 9 | 07.07.2023 | 01.08.2023 | Titel geändert | GS 2023/045 |
 | § 9 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 9 Abs. 1 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
 | § 9 Abs. 2 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 9 Abs. 3 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 10 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 10 Abs. 1 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 10 Abs. 1 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
+| § 10 Abs. 2, b) | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
 | § 10 Abs. 3 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 10 Abs. 3 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
 | § 11 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 11 Abs. 1, a) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 11 Abs. 1, b) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
@@ -902,8 +1083,11 @@ GS 2013/026
 | § 12 Abs. 1, ea) | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
 | § 12 Abs. 1, f) | 23.02.2015 | 17.10.2015 | aufgehoben | GS 2015/053 |
 | § 12 Abs. 1, g) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 12 Abs. 1, g) | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
+| § 13 Abs. 1 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
 | § 13 Abs. 1, c) | 25.06.2014 | 15.11.2014 | geändert | GS 2014/060 |
 | § 13 Abs. 1, d) | 01.09.2022 | 01.09.2022 | geändert | GS 2022/051 |
+| § 13 Abs. 1a | 07.07.2023 | 01.08.2023 | eingefügt | GS 2023/045 |
 | § 13 Abs. 2 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 13 Abs. 2 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 13 Abs. 2 | 26.01.2017 | 04.02.2017 | geändert | GS 2017/006 |
@@ -911,10 +1095,14 @@ GS 2013/026
 | § 13 Abs. 3 | 18.08.2016 | 01.08.2016 | aufgehoben | GS 2016/032 |
 | § 13a | 01.09.2022 | 01.09.2022 | eingefügt | GS 2022/051 |
 | § 14 Abs. 1 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 15 Abs. 1 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
 | § 17 Abs. 2 | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
 | Titel 4.2.1. | 23.02.2015 | 17.10.2015 | aufgehoben | GS 2015/053 |
 | § 19 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 19 Abs. 1 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
 | § 19 Abs. 3 | 01.09.2022 | 01.09.2022 | eingefügt | GS 2022/051 |
+| § 19 Abs. 4 | 07.07.2023 | 01.08.2023 | eingefügt | GS 2023/045 |
+| § 19 Abs. 5 | 07.07.2023 | 01.08.2023 | eingefügt | GS 2023/045 |
 | Titel 4.2.1a | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
 | § 20 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 20 Abs. 1, b) | 01.09.2022 | 01.09.2022 | geändert | GS 2022/051 |
@@ -947,7 +1135,9 @@ GS 2013/026
 | Titel 4.2.4. | 23.02.2015 | 17.10.2015 | aufgehoben | GS 2015/053 |
 | § 25 | 23.02.2015 | 17.10.2015 | Titel geändert | GS 2015/053 |
 | § 25 Abs. 2 | 01.09.2022 | 01.09.2022 | geändert | GS 2022/051 |
+| Titel 4.2.5. | 07.07.2023 | 01.08.2023 | eingefügt | GS 2023/045 |
 | Titel 4.2.2a | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
+| Titel 4.2.2a | 07.07.2023 | 01.08.2023 | aufgehoben | GS 2023/045 |
 | § 25a | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
 | § 25a | 18.08.2016 | 01.08.2016 | Titel geändert | GS 2016/032 |
 | § 25a Abs. 2 | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
@@ -957,38 +1147,64 @@ GS 2013/026
 | § 25c | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
 | § 25c Abs. 5 | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
 | § 25d | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
+| Titel 4.2.6 | 07.07.2023 | 01.08.2023 | eingefügt | GS 2023/045 |
+| § 25e | 07.07.2023 | 01.08.2023 | eingefügt | GS 2023/045 |
+| § 26 | 07.07.2023 | 01.08.2023 | Titel geändert | GS 2023/045 |
 | § 26 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 26 Abs. 1 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
 | § 26 Abs. 1, a) | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 26 Abs. 1, a) | 07.07.2023 | 01.08.2023 | aufgehoben | GS 2023/045 |
+| § 26 Abs. 1, a1) | 07.07.2023 | 01.08.2023 | eingefügt | GS 2023/045 |
 | § 26 Abs. 1, b) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 26 Abs. 1, b) | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 26 Abs. 1, b) | 07.07.2023 | 01.08.2023 | aufgehoben | GS 2023/045 |
+| § 26 Abs. 1, b1) | 07.07.2023 | 01.08.2023 | eingefügt | GS 2023/045 |
+| § 26 Abs. 1, c) | 07.07.2023 | 01.08.2023 | eingefügt | GS 2023/045 |
+| § 26 Abs. 1, d) | 07.07.2023 | 01.08.2023 | eingefügt | GS 2023/045 |
 | § 26 Abs. 2 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 26 Abs. 2 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 26 Abs. 2 | 07.07.2023 | 01.08.2023 | aufgehoben | GS 2023/045 |
 | § 26 Abs. 2, a) | 18.08.2016 | 01.08.2016 | aufgehoben | GS 2016/032 |
 | § 26 Abs. 2, b) | 18.08.2016 | 01.08.2016 | aufgehoben | GS 2016/032 |
 | § 26 Abs. 2a | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
+| § 26 Abs. 2a | 07.07.2023 | 01.08.2023 | aufgehoben | GS 2023/045 |
+| § 26 Abs. 2b | 07.07.2023 | 01.08.2023 | eingefügt | GS 2023/045 |
+| § 26 Abs. 2c | 07.07.2023 | 01.08.2023 | eingefügt | GS 2023/045 |
+| § 26 Abs. 2d | 07.07.2023 | 01.08.2023 | eingefügt | GS 2023/045 |
+| § 26 Abs. 2e | 07.07.2023 | 01.08.2023 | eingefügt | GS 2023/045 |
 | § 26 Abs. 3 | 18.08.2016 | 01.08.2016 | aufgehoben | GS 2016/032 |
 | § 26 Abs. 4 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 26 Abs. 4 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
 | § 26 Abs. 5 | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
+| § 26 Abs. 5 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
+| § 26a | 07.07.2023 | 01.08.2023 | eingefügt | GS 2023/045 |
+| § 26b | 07.07.2023 | 01.08.2023 | eingefügt | GS 2023/045 |
+| § 26c | 07.07.2023 | 01.08.2023 | eingefügt | GS 2023/045 |
 | § 27 Abs. 2 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 27 Abs. 2, b) | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 27 Abs. 2, c) | 01.09.2022 | 01.09.2022 | geändert | GS 2022/051 |
 | Titel 6. | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 28 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 28 Abs. 1 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
 | Titel 6.1a. | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
+| Titel 6.1a. | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
 | § 28a | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
 | § 28b | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
 | § 28b1 | 01.09.2022 | 01.09.2022 | eingefügt | GS 2022/051 |
 | Titel 6.1b. | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
+| Titel 6.1b. | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
 | § 28c | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
 | § 28d | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
 | § 29 Abs. 1 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 29 Abs. 1 | 01.09.2022 | 01.09.2022 | geändert | GS 2022/051 |
 | § 29 Abs. 2 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 29 Abs. 2 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
 | § 30 Abs. 2 | 01.09.2022 | 01.09.2022 | geändert | GS 2022/051 |
 | § 30 Abs. 4 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 31 Abs. 1, f) | 01.09.2022 | 01.09.2022 | geändert | GS 2022/051 |
 | § 31 Abs. 1, g) | 01.09.2022 | 01.09.2022 | eingefügt | GS 2022/051 |
 | § 32 Abs. 2 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 32 Abs. 2 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
 | § 33 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 33 Abs. 3 | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
 | § 33a | 01.09.2022 | 01.09.2022 | eingefügt | GS 2022/051 |
@@ -1001,6 +1217,7 @@ GS 2013/026
 | § 35 | 23.02.2015 | 17.10.2015 | Titel geändert | GS 2015/053 |
 | § 35 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 35 Abs. 1 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 35 Abs. 1 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
 | § 35 Abs. 2 | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
 | Titel 6.3. | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 36 | 18.08.2016 | 01.08.2016 | aufgehoben | GS 2016/032 |
@@ -1016,22 +1233,40 @@ GS 2013/026
 | § 39 Abs. 1, c) | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 39 Abs. 1, d) | 23.02.2015 | 17.10.2015 | aufgehoben | GS 2015/053 |
 | § 39 Abs. 1, e) | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
+| § 39a | 07.07.2023 | 01.08.2023 | eingefügt | GS 2023/045 |
+| Titel 6.4. | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
+| § 40a | 07.07.2023 | 01.08.2023 | eingefügt | GS 2023/045 |
+| § 41 Abs. 1 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
+| § 41 Abs. 2 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
 | § 42 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 42 Abs. 1 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
 | § 42 Abs. 2 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 42 Abs. 2 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
+| § 42 Abs. 3 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
 | Titel 6.5. | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| Titel 6.5. | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
 | § 43 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 43 Abs. 1 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
 | § 43 Abs. 1, a) | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 44 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 44 Abs. 1 | 01.09.2022 | 01.09.2022 | geändert | GS 2022/051 |
+| § 44 Abs. 1 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
 | § 44 Abs. 2 | 23.02.2015 | 17.10.2015 | aufgehoben | GS 2015/053 |
 | § 44 Abs. 3 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 44 Abs. 3 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
 | § 44 Abs. 3, b) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 44 Abs. 3, c) | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
+| § 44 Abs. 4 | 07.07.2023 | 01.08.2023 | eingefügt | GS 2023/045 |
 | § 45 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 45 Abs. 1 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
 | § 46 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 46 Abs. 1 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
 | § 46 Abs. 2 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 46 Abs. 2 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
 | § 47 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 47 Abs. 1 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
 | § 48 Abs. 1 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 48 Abs. 1 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
 | § 48 Abs. 1a | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
 | § 48 Abs. 1a | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | Titel 6.6. | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
@@ -1041,16 +1276,28 @@ GS 2013/026
 | § 49 Abs. 2 | 25.06.2014 | 15.11.2014 | geändert | GS 2014/060 |
 | § 49 Abs. 2 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 49 Abs. 2 | 01.09.2022 | 01.09.2022 | geändert | GS 2022/051 |
+| § 49 Abs. 2 | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
+| § 49 Abs. 2a | 07.07.2023 | 01.08.2023 | eingefügt | GS 2023/045 |
+| § 49 Abs. 2b | 07.07.2023 | 01.08.2023 | eingefügt | GS 2023/045 |
+| § 49 Abs. 2c | 07.07.2023 | 01.08.2023 | eingefügt | GS 2023/045 |
 | § 49 Abs. 3, a) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 49 Abs. 3, a) | 07.07.2023 | 01.08.2023 | geändert | GS 2023/045 |
 | § 49 Abs. 3, b) | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 49 Abs. 3, c) | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 49 Abs. 3, d) | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
+| Titel 8. | 07.07.2023 | 01.08.2023 | aufgehoben | GS 2023/045 |
+| § 53 | 07.07.2023 | 01.08.2023 | aufgehoben | GS 2023/045 |
 | § 53 Abs. 2 | 23.02.2015 | 17.10.2015 | aufgehoben | GS 2015/053 |
 | § 53 Abs. 3 | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
+| § 54 | 07.07.2023 | 01.08.2023 | aufgehoben | GS 2023/045 |
 
 [^1]: BGS 414.41
 [^2]: Rechtssammlung EDK, Reglement über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen vom 28. März 2019
 [^3]: Rechtssammlung EDK, Reglement über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen vom 28. März 2019
 [^4]: Rechtssammlung EDK 4.2.2.3. Art. 5 Abs. 2 Bst. c
-[^5]: Richtlinien der EDK-Anerkennungskommissionen für die Anrechnung bereits erbrachter formaler Bildungs- und Studienleistungen vom 2. Dezember 2019
-[^6]: Reglement über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen vom 28. März 2019
+[^5]: Rechtssammlung EDK Ziff. 4.2.2.2.1. Art. 5 Abs. 2 Bst. c
+[^6]: Richtlinien der EDK-Anerkennungskommissionen für die Anrechnung bereits erbrachter formaler Bildungs- und Studienleistungen vom 2. Dezember 2019
+[^7]: Reglement über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen vom 28. März 2019
+[^8]: Reglement über die Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik)
+[^9]: Reglement über die Benennung der Diplome der schulischen Berufe der Sonderpädagogik im Rahmen der Bologna-Reform und der Weiterbildungsabschlüsse im Bereich der Lehrerinnen- und Lehrerbildung, EDK-Rechtssammlung: Ziff. 4.2.2.6
+[^10]: Reglement über die Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik)
