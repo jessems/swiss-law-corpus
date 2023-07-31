@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "412.12.1"
 title: "RÈGLEMENT de l'École de maturité"
 lang: "fr"
-version: "2022-08-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2122955/html"
+version: "2023-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/412.12.1?id=706ca56f-62bf-467e-a4ca-42462d295cac"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34004"
 format: "portal-html"
 ---
@@ -160,7 +160,7 @@ arrête
 
 ###### Art. 11 Nombre de notes[^7]
 
-<sup>1</sup> Le nombre minimum de notes pour établir la note annuelle d'une discipline correspond au nombre de périodes d'enseignement hebdomadaires dans la discipline considérée, plus 1.
+<sup>1</sup> Le nombre minimum de notes pour établir la note annuelle d'une discipline correspond, en principe, au nombre de périodes d'enseignement hebdomadaires dans la discipline considérée, plus 1.
 
 <sup>2</sup> Dans les disciplines incluant des travaux pratiques, une note de travaux pratiques au moins doit être attribuée.
 
