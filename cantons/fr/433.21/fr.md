@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "433.21"
 title: "Studien- und Prüfungsreglement für die Grundausbildung an der Pädagogischen Hochschule Freiburg"
 lang: "fr"
-version: "2022-03-08"
-source: "https://www.lexfind.ch/tolv/220566/fr"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231292/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6677"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 433.21
 Règlement d'études et d'examens de la formation initiale de
 la Haute Ecole pédagogique Fribourg
-du 28.11.2017 (version entrée en vigueur le 08.03.2022)
+du 28.11.2017 (version entrée en vigueur le 01.08.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 30 septembre 2011 sur l'encouragement des hautes
@@ -82,21 +82,19 @@ L'année académique comprend deux semestres.
 Art. 5
 Durée de formation (art. 11 al. 3 LHEPF)
 1
-La durée de formation est en principe de trois ans (six semestres).
+La durée de formation est en principe de six semestres.
 2
-Chaque année de formation peut être répartie sur deux ans, mais la formation dans son entier ne peut excéder cinq ans.
+Chaque année de formation peut être répartie sur deux ans. La formation
+dans son entier ne peut excéder douze semestres.
 3
-Si la formation excède la durée maximale de cinq ans, un échec définitif est
-prononcé. Les cas exceptionnels sont réservés. Le conseil de direction adopte
-les lignes directrices y relatives.
+Si la formation excède la durée maximale de douze semestres, un échec définitif est prononcé.
+4
+En cas de demande écrite de la part d'un étudiant ou d'une étudiante invoquant de justes motifs, le Conseil de direction peut lui accorder une dérogation à la durée maximale des études, en particulier en cas de formation à
+temps partiel.
 Art. 6
 Echec définitif
 1
 Un échec définitif entraîne une exmatriculation d'office.
-Art. 7
-Plan d'études
-1
-Le plan d'études est élaboré par le doyen ou la doyenne de la formation initiale et soumis pour approbation au conseil de direction.
 
 2
 
@@ -104,6 +102,11 @@ Haute Ecole pédagogique, études et examens – R
 
 433.21
 
+Art. 7
+Plan d'études
+1
+Le plan d'études est élaboré par le doyen ou la doyenne de la formation initiale et soumis pour approbation au conseil de direction.
+2
 Le plan d'études:
 a) détermine les dispositifs de formation obligatoires, facultatifs ou à option dans chaque domaine;
 b) définit les contenus qui y sont liés;
@@ -111,8 +114,6 @@ c) règle le nombre de crédits ECTS («European Credit Transfer System»)
 à obtenir par domaine et dispositif de formation;
 d) détermine les dispositifs de formation à suivre dans la langue partenaire;
 e) décrit les modes de validation de chaque dispositif de formation.
-2
-
 Art. 8
 Langue d'enseignement
 1
@@ -144,20 +145,20 @@ Art. 10
 Volume d'études
 1
 La formation est régie par le système de crédits ECTS.
-2
-Un crédit ECTS correspond à un volume de travail de 25 à 30 heures.
-3
-L'ensemble de la formation compte 180 crédits ECTS, répartis à raison de
-60 crédits ECTS par année d'études.
 3
 
 Haute Ecole pédagogique, études et examens – R
 
 433.21
 
+Un crédit ECTS correspond à un volume de travail de 25 à 30 heures.
+L'ensemble de la formation compte 180 crédits ECTS, répartis à raison de
+60 crédits ECTS par année d'études.
+4
 Dans des cas particuliers, notamment dans celui de la formation bilingue,
 des dispositifs de formation complémentaires peuvent être demandés.
-4
+2
+3
 
 Art. 11
 Domaines
@@ -194,18 +195,19 @@ Font partie de la pratique professionnelle les stages proprement dits, les séqu
 3
 Les stages peuvent varier dans la durée, d'une journée à plusieurs semaines
 consécutives.
-4
-La pratique professionnelle comprend au moins un stage dans la langue partenaire.
-5
-Pendant les stages, l'étudiant ou l'étudiante est accompagné-e par un formateur ou une formatrice de terrain (maître ou maîtresse de stage).
+
 4
 
 Haute Ecole pédagogique, études et examens – R
-6
 
 433.21
 
+La pratique professionnelle comprend au moins un stage dans la langue partenaire.
+5
+Pendant les stages, l'étudiant ou l'étudiante est accompagné-e par un formateur ou une formatrice de terrain.
+6
 Le conseil de direction adopte les lignes directrices y relatives.
+4
 
 Art. 14
 Approfondissements
@@ -237,6 +239,13 @@ Une présence et une participation active dans tous les dispositifs de formation
 Le contrôle des présences et de la participation active ainsi que les éventuelles compensations incombent au membre du personnel enseignant responsable du dispositif de formation.
 3
 La commission de la HEP-PH FR adopte les directives y relatives.
+
+5
+
+Haute Ecole pédagogique, études et examens – R
+
+433.21
+
 4 Evaluations certificatives
 4.1
 
@@ -249,17 +258,8 @@ En cours d'études, les évaluations certificatives se présentent sous les
 formes suivantes:
 a) examens;
 b) tâches complexes;
-c)
-d)
-
-validations internes dans le cadre des cours;
-validations des stages;
-5
-
-Haute Ecole pédagogique, études et examens – R
-
-433.21
-
+c) validations internes dans le cadre des cours;
+d) validations des stages;
 e) tests de connaissances.
 2
 La certification de fin de formation est composée de cinq évaluations certificatives finales:
@@ -269,8 +269,9 @@ c) examen pratique;
 d) travail de bachelor (art. 12);
 e) stage final.
 Art. 18
+
 Organisation
-1
+
 L'organisation de chaque évaluation certificative est fixée par le membre du
 personnel enseignant responsable. Elle est soumise pour préavis au doyen ou
 à la doyenne de la formation initiale et pour approbation au conseil de direction.
@@ -282,11 +283,19 @@ L'organisation des évaluations certificatives est portée à la connaissance de
 étudiants et étudiantes de la HEP-PH FR.
 4
 Les dates des évaluations certificatives sont publiées.
+1
+
 Art. 19
 Inscription, absence et taxes
 1
 L'inscription aux évaluations certificatives, à l'exception des validations internes dans le cadre des cours et des stages (art. 17 al. 1 let. c et d), est obligatoire.
-2
+
+6
+
+Haute Ecole pédagogique, études et examens – R
+
+433.21
+
 L'inscription à la session d'évaluations certificatives finales n'est autorisée
 que si l'étudiant ou l'étudiante a obtenu l'ensemble des crédits ECTS des cinq
 premiers semestres prévus par le plan d'études et a réussi tous les tests de
@@ -299,44 +308,46 @@ let. d) et sa soutenance.
 Un étudiant ou une étudiante inscrit-e à une évaluation certificative peut retirer son inscription dans les délais fixés par publication. Sont réservés les cas
 de force majeure (notamment maladie, accident, décès d'une personne
 proche) dûment attestés dans les trois jours suivant l'évaluation certificative.
-
-6
-
-Haute Ecole pédagogique, études et examens – R
-
-433.21
-
+5
 Un étudiant ou une étudiante inscrit-e à une évaluation certificative et qui ne
 s'y présente pas est en situation d'échec. Sont réservés les cas de force majeure (notamment maladie, accident, décès d'une personne proche) dûment attestés dans les trois jours suivant l'évaluation certificative.
 6
 Le Conseil d'Etat fixe le montant des taxes des évaluations certificatives.
-5
+2
 
 Art. 20
 Validation de l'année d'études et interruption de formation
 1
-Pour le passage d'une année de formation à la suivante, l'étudiant ou l'étudiante doit avoir obtenu tous les crédits ECTS annuels et avoir réussi les évaluations certificatives liées à l'année de formation, sans quoi la durée des
-études est prolongée.
+Un étudiant ou une étudiante peut passer d'une année de formation à la suivante sans avoir obtenu tous les crédits ECTS annuels ou avoir réussi les évaluations certificatives liées à l'année de formation. Toutefois, les crédits
+ECTS annuels et les évaluations certificatives de la première année doivent
+avoir été réussis au plus tard le 1er octobre de la troisième année.
 2
-Si les crédits ECTS relatifs à un stage ou une tâche complexe liée à un stage
-n'ont pas été acquis, l'étudiant ou l'étudiante peut tout de même poursuivre sa
-formation. Une prolongation de la durée des études peut en résulter.
+Un étudiant ou une étudiante peut demander une interruption volontaire de
+sa formation, sous réserve des conditions de l'article 5. La demande doit être
+transmise au doyen ou à la doyenne de la formation initiale au plus tard trois
+semaines avant le début du semestre en question.
 4.2 Evaluations certificatives en cours d'études
 Art. 21
 Déroulement
 1
 Les évaluations certificatives sont conduites par les membres du personnel
 enseignant, à l'exception de la validation des stages (art. 17 al. 1 let. d) qui est
-faite par les formateurs et formatrices de terrain (maîtres et maîtresses de
-stage).
+faite par les formateurs et formatrices de terrain.
 2
 Lors de la première tentative à une évaluation certificative orale, le membre
 du personnel enseignant peut décider de se faire assister par un ou une assesseur-e.
 3
 L'assesseur-e assiste aux tentatives suivantes. Il ou elle peut toutefois être
 remplacé-e par un expert ou une experte.
+7
+
+Haute Ecole pédagogique, études et examens – R
 4
+
+433.21
+
 Le conseil de direction adopte les lignes directrices y relatives.
+
 Art. 22
 Premier échec
 1
@@ -347,31 +358,21 @@ cours d'études, l'étudiant ou l'étudiante n'est tenu-e de répéter que cette
 Il ou elle peut alors se présenter à la session prévue à cet effet, sans devoir
 répéter le ou les cours qui y sont liés.
 Art. 23
+Deuxième échec
 1
 …
-
-Deuxième échec
-
-7
-
-Haute Ecole pédagogique, études et examens – R
-
-433.21
-
+2
 En cas de deuxième échec à une évaluation certificative en cours d'études,
-l'étudiant ou l'étudiante peut se présenter une troisième fois sans devoir répéter le cours qui y est lié. Une prolongation des études en résulte.
+l'étudiant ou l'étudiante peut se présenter une troisième fois sans devoir répéter le cours qui y est lié.
 3
 Toutefois, seules deux tentatives sont possibles pour la validation des stages
 (art. 17 al. 1 let. d). Sur la durée totale de la formation, seuls deux stages non
 consécutifs peuvent être répétés, sous peine d'échec définitif.
 4
-En cas de deuxième échec au test de connaissances de la langue partenaire,
-l'étudiant ou l'étudiante doit interrompre sa formation pendant deux semestres
-et fournir un certificat C1 (compréhension écrite et orale, expression écrite et
-orale) réussi à l'extérieur et reconnu par la HEP-PH FR. Une prolongation des
-études en résulte.
-2
-
+En cas de troisième échec au test de connaissances de la langue partenaire,
+l'étudiant ou l'étudiante doit fournir un certificat C1 (compréhension écrite et
+orale, expression écrite et orale) réussi à l'extérieur et reconnu par la HEP-PH
+FR à la fin de la formation.
 Art. 24
 Troisième échec
 1
@@ -381,8 +382,7 @@ Art. 25
 Déroulement
 1
 Les évaluations certificatives finales sont conduites par les membres du personnel enseignant, à l'exception de la validation des stages (art. 17 al. 2 let. e)
-qui est faite par les formateurs et formatrices de terrain (maîtres et maîtresses
-de stage).
+qui est faite par les formateurs et formatrices de terrain.
 2
 Un expert ou une experte assiste aux évaluations certificatives finales
 orales. Un ou une assesseur-e peut également être présent-e. Le rôle d'assesseur-e peut toutefois être rempli par l'expert ou l'experte.
@@ -390,27 +390,30 @@ orales. Un ou une assesseur-e peut également être présent-e. Le rôle d'asses
 La HEP-PH FR peut faire appel à des experts et expertes externes.
 4
 La commission de la HEP-PH FR adopte les directives y relatives.
-Art. 26
-Echec
-1
-Lors d'un premier échec à une ou plusieurs évaluations certificatives finales,
-l'étudiant ou l'étudiante n'est tenu-e de répéter que cette ou ces évaluations.
-2
-Il ou elle peut alors se présenter à la session prévue à cet effet.
-3
-En cas de premier échec à la tâche complexe didactique (art. 17 al. 2 let. b)
-ou à l'examen pratique (art. 17 al. 2 let. c), l'étudiant ou l'étudiante effectue la
-seconde tentative dans une classe du cycle I ou II.
-4
-Un second échec entraîne un échec définitif.
 
 8
 
 Haute Ecole pédagogique, études et examens – R
 
-4.4
-
 433.21
+
+Art. 26
+Echec
+1
+Lors d'un échec à une ou plusieurs évaluations certificatives finales, l'étudiant ou l'étudiante n'est tenu-e de répéter que cette ou ces évaluations.
+2
+Il ou elle peut alors se présenter à la session prévue à cet effet.
+3
+En cas d'échec à la tâche complexe didactique (art. 17 al. 2 let. b) ou à l'examen pratique (art. 17 al. 2 let. c), l'étudiant ou l'étudiante peut effectuer les
+tentatives suivantes dans une classe du cycle I ou II.
+4
+Un troisième échec à la tâche complexe sciences de l'éducation et sociales
+(art. 17 al. 2 let. a), à la tâche complexe didactique (art. 17 al. 2 let. b) ou au
+travail de bachelor (art. 17 al. 2 let. d) entraîne un échec définitif.
+5
+Un second échec à l'examen pratique (art. 17 al. 2 let. c) ou au stage final
+(art. 17 al. 2 let. e) entraîne un échec définitif.
+4.4
 
 Résultat
 
@@ -441,8 +444,15 @@ Communication des résultats
 1
 Le doyen ou la doyenne de la formation initiale communique aux étudiants
 et étudiantes les résultats obtenus aux évaluations certificatives.
+9
+
+Haute Ecole pédagogique, études et examens – R
 2
+
+433.21
+
 En cas d'échec, les résultats sont communiqués sous forme de décision.
+
 4.5
 
 Dossier d'évaluation
@@ -458,15 +468,8 @@ En cas d'échec à une tâche complexe (art. 17 al. 1 let. b et art. 17 al. 2 le
 et b), au travail de bachelor (art. 12 et art. 17 al. 2 let. d) ou à une validation
 de stage (art. 17 al. 1 let. d et art. 17 al. 2 let. e), l'étudiant ou l'étudiante re çoit d'office une copie du rapport y relatif. Ce rapport doit être succinctement
 motivé.
-9
-
-Haute Ecole pédagogique, études et examens – R
 3
-
-433.21
-
 Le conseil de direction adopte les lignes directrices y relatives.
-
 Art. 31
 Conservation du dossier d'évaluation
 1
@@ -492,6 +495,13 @@ Conditions d'obtention des diplômes
 Pour obtenir le grade de bachelor et le titre d'aptitude à enseigner au degré
 primaire (art. 26 al. 1 LHEPF), l'étudiant ou l'étudiante doit avoir acquis les
 180 crédits ECTS requis et avoir réussi toutes les évaluations certificatives finales.
+
+10
+
+Haute Ecole pédagogique, études et examens – R
+
+433.21
+
 Art. 33
 Mention «bilingue»
 1
@@ -503,13 +513,6 @@ b) avoir suivi les dispositifs de formation complémentaires prévus dans le
 plan d'études.
 2
 La commission de la HEP-PH FR adopte les directives y relatives.
-
-10
-
-Haute Ecole pédagogique, études et examens – R
-
-433.21
-
 6 Sanctions disciplinaires
 Art. 34
 Fraude ou tentative de fraude
@@ -535,22 +538,26 @@ Abrogation
 Le règlement d'études du 28 août 2003 de la formation initiale à la Haute
 Ecole pédagogique fribourgeoise est abrogé.
 Art. 36
-
 Disposition transitoire
-
+1
 En dérogation à l'article 26 al. 4, une troisième passation est accordée aux
 étudiants et étudiantes qui présentent leur première tentative aux évaluations
 certificatives finales jusqu'à la session d'automne 2018, à condition qu'il ou
 elle ne soit pas en situation de premier échec dans une autre des cinq évaluations certificatives des examens finals et qu'il ne s'agisse pas du stage final.
 Une prolongation des études en résulte.
-1
+
+11
+
+Haute Ecole pédagogique, études et examens – R
+
+433.21
 
 Art. 37
 Entrée en vigueur
 1
 Le présent règlement entre en vigueur avec effet rétroactif au 1er août 2017.
 
-11
+12
 
 433.21
 
@@ -564,11 +571,41 @@ Elément touché
 08.03.2022
 08.03.2022
 08.03.2022
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
 
 Acte
 Art. 23 al. 1
 Art. 23 al. 2
 Art. 26 al. 3
+Art. 5 al. 1
+Art. 5 al. 2
+Art. 5 al. 3
+Art. 5 al. 4
+Art. 13 al. 5
+Art. 20 al. 1
+Art. 20 al. 2
+Art. 21 al. 1
+Art. 23 al. 2
+Art. 23 al. 4
+Art. 25 al. 1
+Art. 26 al. 1
+Art. 26 al. 3
+Art. 26 al. 4
+Art. 26 al. 5
 
 Type de
 modification
@@ -576,6 +613,21 @@ acte de base
 abrogé
 modifié
 modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 
 Entrée en
 vigueur
@@ -583,15 +635,45 @@ vigueur
 08.03.2022
 08.03.2022
 08.03.2022
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.08.2017
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 08.03.2022
 08.03.2022
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 08.03.2022
+01.08.2023
+01.08.2023
+01.08.2023
 
 Source (ROF depuis 2002)
 
@@ -599,30 +681,105 @@ Source (ROF depuis 2002)
 2022_027
 2022_027
 2022_027
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 5 al. 1
+Art. 5 al. 2
+Art. 5 al. 3
+Art. 5 al. 4
+Art. 13 al. 5
+Art. 20 al. 1
+Art. 20 al. 2
+Art. 21 al. 1
 Art. 23 al. 1
 Art. 23 al. 2
+Art. 23 al. 2
+Art. 23 al. 4
+Art. 25 al. 1
+Art. 26 al. 1
 Art. 26 al. 3
+Art. 26 al. 3
+Art. 26 al. 4
+Art. 26 al. 5
 
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
 abrogé
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 
 Adoption
 28.11.2017
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
 08.03.2022
 08.03.2022
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
 08.03.2022
+10.01.2023
+10.01.2023
+10.01.2023
 
-12
+13
 
 2017_103
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
 2022_027
 2022_027
+2023_002
+2023_002
+2023_002
+2023_002
 2022_027
+2023_002
+2023_002
+2023_002

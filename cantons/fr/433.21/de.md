@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "433.21"
 title: "Studien- und Prüfungsreglement für die Grundausbildung an der Pädagogischen Hochschule Freiburg"
 lang: "de"
-version: "2022-03-08"
-source: "https://www.lexfind.ch/tolv/220566/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231292/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6677"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 433.21
 Studien- und Prüfungsreglement für die Grundausbildung
 an der Pädagogischen Hochschule Freiburg
-vom 28.11.2017 (Fassung in Kraft getreten am 08.03.2022)
+vom 28.11.2017 (Fassung in Kraft getreten am 01.08.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 30. September 2011 über die Förderung
@@ -76,12 +76,16 @@ Das Studienjahr umfasst zwei Semester.
 Art. 5
 Dauer der Ausbildung (Art. 11 Abs. 3 PHFG)
 1
-Die Ausbildungsdauer beträgt grundsätzlich drei Jahre (sechs Semester).
+Die Ausbildungsdauer beträgt grundsätzlich sechs Semester.
 2
-Jedes Ausbildungsjahr kann auf zwei Jahre verteilt werden, aber die gesamte Ausbildung darf nicht länger als fünf Jahre dauern.
+Jedes Ausbildungsjahr kann auf zwei Jahre verteilt werden, aber die gesamte Ausbildung darf nicht länger als 12 Semester dauern.
 3
-Wenn die Ausbildung die Höchstdauer von fünf Jahren überschreitet, hat
-dies ein endgültiges Nichtbestehen zur Folge. Ausnahmefälle sind vorbehalten. Der Direktionsrat erlässt die entsprechenden Weisungen.
+Wenn die Ausbildung die Höchstdauer von 12 Semestern überschreitet, hat
+dies ein endgültiges Nichtbestehen zur Folge.
+4
+Auf schriftliches Gesuch einer Studentin oder eines Studenten, die oder der
+wichtige Gründe geltend macht, kann der Direktionsrat eine Ausnahme von
+der maximalen Studiendauer gewähren, insbesondere im Falle einer Teilzeitausbildung.
 Art. 6
 Endgültiges Nichtbestehen
 1
@@ -92,23 +96,18 @@ Studienplan
 Der Studienplan wird von der Abteilungsleiterin oder vom Abteilungsleiter
 der Grundausbildung erarbeitet und dem Direktionsrat zur Genehmigung unterbreitet.
 2
-Der Studienplan:
-a) legt für jeden Ausbildungsbereich die Pflichtveranstaltungen, die Wahlpflichtveranstaltungen und die Wahlveranstaltungen fest;
-2
 
 Pädagogische Hochschule, Studien und Prüfungen – R
 
-b)
-c)
-d)
-e)
-
 433.21
 
-bestimmt den Inhalt dieser Lehrveranstaltungen;
-regelt die Anzahl ECTS-Kreditpunkte («European Credit Transfer System») pro Ausbildungsbereich und Lehrveranstaltung;
-regelt die Ausbildungsinhalte, die in der Partnersprache besucht werden;
-benennt die Leistungsnachweise für jede Lehrveranstaltung.
+Der Studienplan:
+a) legt für jeden Ausbildungsbereich die Pflichtveranstaltungen, die Wahlpflichtveranstaltungen und die Wahlveranstaltungen fest;
+b) bestimmt den Inhalt dieser Lehrveranstaltungen;
+c) regelt die Anzahl ECTS-Kreditpunkte («European Credit Transfer System») pro Ausbildungsbereich und Lehrveranstaltung;
+d) regelt die Ausbildungsinhalte, die in der Partnersprache besucht werden;
+e) benennt die Leistungsnachweise für jede Lehrveranstaltung.
+2
 
 Art. 8
 Unterrichtssprache
@@ -140,6 +139,13 @@ Als Ausbildungszeit gelten auch Arbeitsphasen, in denen alleine oder in
 Gruppen gearbeitet wird.
 3
 Während der Ausbildungszeit wird jede Studentin und jeder Student von einer Mentorin oder einem Mentor begleitet. Der Direktionsrat erlässt die entsprechenden Weisungen.
+
+3
+
+Pädagogische Hochschule, Studien und Prüfungen – R
+
+433.21
+
 Art. 10
 Studienumfang
 1
@@ -148,17 +154,10 @@ Die Ausbildung ist nach dem europäischen Kreditpunktesystem ECTS (European Cred
 Ein ECTS-Kreditpunkt entspricht einem Arbeitsaufwand von 25 bis 30
 Stunden.
 3
-
-Pädagogische Hochschule, Studien und Prüfungen – R
-
-433.21
-
 Die gesamte Ausbildung umfasst 180 ECTS-Kreditpunkte, aufgeteilt in
 60 ECTS-Kreditpunkte pro Studienjahr.
 4
 In besonderen Fällen, namentlich bei der zweisprachigen Ausbildung, können zusätzliche Studienleistungen verlangt werden.
-3
-
 Art. 11
 Ausbildungsbereiche
 1
@@ -188,11 +187,6 @@ Praktische Ausbildung (Art. 15 Abs. 3 PHFG)
 1
 Die Anzahl ECTS-Kreditpunkte für die berufspraktische Ausbildung wird
 im Studienplan festgelegt und liegt zwischen 36 und 54 ECTS-Kreditpunkten.
-2
-Zur praktischen Ausbildung gehören die eigentlichen Praktika, die entsprechende Vor- und Nachbereitungszeit, die integrativen Lehrveranstaltungen,
-Ateliertage und gewisse Spezialwochen.
-3
-Die Dauer der Praktika kann variieren, von einem Tag bis zu mehreren aufeinanderfolgenden Wochen.
 
 4
 
@@ -200,12 +194,17 @@ Pädagogische Hochschule, Studien und Prüfungen – R
 
 433.21
 
+Zur praktischen Ausbildung gehören die eigentlichen Praktika, die entsprechende Vor- und Nachbereitungszeit, die integrativen Lehrveranstaltungen,
+Ateliertage und gewisse Spezialwochen.
+3
+Die Dauer der Praktika kann variieren, von einem Tag bis zu mehreren aufeinanderfolgenden Wochen.
+4
 Die praktische Ausbildung beinhaltet mindestens ein Praktikum in der Partnersprache.
 5
 Während des Praktikums werden die Studierenden von einer Praktikumslehrperson begleitet.
 6
 Der Direktionsrat erlässt die entsprechenden Weisungen.
-4
+2
 
 Art. 14
 Vertiefung
@@ -317,32 +316,38 @@ Der Staatsrat legt die Gebühren für die zertifizierenden Beurteilungen fest.
 Art. 20
 Validierung des Studienjahres und Ausbildungsunterbruch
 1
-Um in das folgende Ausbildungsjahr übertreten zu können, müssen die Studierenden alle jährlichen ECTS-Kreditpunkte erworben und alle im betreffenden Studienjahr vorgesehenen zertifizierenden Beurteilungen bestanden haben. Andernfalls wird die Dauer des Studiums verlängert.
+Eine Studentin oder ein Student kann von einem Ausbildungsjahr in das
+nächste übertreten, ohne alle jährlichen ECTS-Kreditpunkte erworben oder
+die im Ausbildungsjahr vorgesehenen zertifizierenden Beurteilungen bestanden zu haben. Die jährlichen ECTS-Kreditpunkte und die zertifizierenden
+Beurteilungen des ersten Jahres müssen jedoch bis zum 1. Oktober des dritten
+Jahres erworben bzw. bestanden worden sein.
 2
-Hat eine Studentin oder ein Student die ECTS-Kreditpunkte eines Praktikums oder einer komplexen Aufgabe im Zusammenhang mit einem Praktikum nicht erworben, so kann sie oder er die Ausbildung trotzdem fortsetzen.
-Daraus kann eine Verlängerung des Studiums resultieren.
+Eine Studentin oder ein Student kann einen freiwilligen Unterbruch der
+Ausbildung beantragen; die Bedingungen nach Artikel 5 bleiben vorbehalten.
+Der Antrag muss der Abteilungsleiterin oder dem Abteilungsleiter der
+Grundausbildung spätestens drei Wochen vor Beginn des betreffenden Semesters übermittelt werden.
 4.2 Zertifizierende Beurteilungen während des Studiums
 Art. 21
 Ablauf
 1
 Die zertifizierenden Beurteilungen werden in der Regel von Lehrpersonen
 durchgeführt. Eine Ausnahme bildet die Validierung der Praktika (Art. 17
-Abs. 1 Bst. d). Die Praktika werden von der zuständigen Praktikumslehrperson bewertet.
-2
-Beim ersten Durchgang einer mündlichen zertifizierenden Beurteilung kann
-sich das Lehrpersonal von einer Beisitzerin oder einem Beisitzer unterstützen
-lassen.
+Abs. 1 Bst. d). Die Praktika werden von den Praktikumslehrpersonen bewertet.
 7
 
 Pädagogische Hochschule, Studien und Prüfungen – R
 
 433.21
 
+Beim ersten Durchgang einer mündlichen zertifizierenden Beurteilung kann
+sich das Lehrpersonal von einer Beisitzerin oder einem Beisitzer unterstützen
+lassen.
+3
 Eine Beisitzerin oder ein Beisitzer beteiligt sich an den nachfolgenden
 Durchgängen. Ihre oder seine Funktion kann auch von einer Expertin oder einem Experten erfüllt werden.
 4
 Der Direktionsrat erlässt die entsprechenden Weisungen.
-3
+2
 
 Art. 22
 Erstes Nichtbestehen
@@ -360,32 +365,34 @@ Zweites Nichtbestehen
 Im Falle eines zweiten Misserfolgs in einer zertifizierenden Beurteilung im
 Laufe des Studiums kann die Studentin oder der Student diese ein drittes Mal
 ablegen, ohne die dazugehörige Lehrveranstaltung wiederholen zu müssen.
-Dies hat jedoch eine Verlängerung des Studiums zur Folge.
 3
 Für die Validierung der Praktika sind jedoch nur zwei Versuche möglich
 (Art. 17 Abs. 1 Bst. d). Während der gesamten Dauer der Ausbildung dürfen
 nur zwei nicht aufeinanderfolgende Praktika wiederholt werden. Ansonsten
 wird ein endgültiges Nichtbestehen mitgeteilt.
 4
-Wer eine Überprüfung der Grundkenntnisse der Partnersprache zum zweiten Mal nicht besteht, muss die Ausbildung während zwei Semestern unterbrechen und ein extern erworbenes, von der HEP-PH FR anerkanntes Zertifikat C1 (mündliches und schriftliches Verständnis sowie mündlicher und
-schriftlicher Ausdruck) vorweisen. Dies hat eine Verlängerung des Studiums
-zur Folge.
+Wer eine Überprüfung der Grundkenntnisse der Partnersprache zum dritten
+Mal nicht besteht, muss am Ende der Ausbildung ein extern erworbenes, von
+der HEP-PH FR anerkanntes Zertifikat C1 (mündliches und schriftliches Verständnis sowie mündlicher und schriftlicher Ausdruck) vorweisen.
 Art. 24
 Drittes Nichtbestehen
 1
 Ein drittes Nichtbestehen hat ein endgültiges Nichtbestehen zur Folge.
-4.3 Zertifizierende Abschlussbeurteilungen
-Art. 25
-Ablauf
-1
-Die zertifizierenden Abschlussbeurteilungen werden in der Regel von Lehrpersonen durchgeführt. Eine Ausnahme bildet die Validierung der Praktika
-(Art. 17 Abs. 2 Bst. e). Die Praktika werden von der zuständigen Praktikumslehrperson bewertet.
+
 8
 
 Pädagogische Hochschule, Studien und Prüfungen – R
 
 433.21
 
+4.3 Zertifizierende Abschlussbeurteilungen
+Art. 25
+Ablauf
+1
+Die zertifizierenden Abschlussbeurteilungen werden in der Regel von Lehrpersonen durchgeführt. Eine Ausnahme bildet die Validierung der Praktika
+(Art. 17 Abs. 2 Bst. e). Die Praktika werden von den Praktikumslehrpersonen
+bewertet.
+2
 Für die mündlichen zertifizierenden Abschlussbeurteilungen werden Expertinnen oder Experten beigezogen. Eine Beisitzerin oder ein Beisitzer kann
 ebenfalls anwesend sein. Die Expertin oder der Experte kann jedoch auch die
 Funktion der Beisitzerin oder des Beisitzers übernehmen.
@@ -393,22 +400,26 @@ Funktion der Beisitzerin oder des Beisitzers übernehmen.
 Die HEP-PH FR kann externe Expertinnen und Experten beiziehen.
 4
 Die Kommission der HEP-PH FR erlässt die entsprechenden Richtlinien.
-2
-
 Art. 26
 Nichtbestehen
 1
 Besteht eine Studentin oder ein Student eine oder mehrere zertifizierende
-Abschlussbeurteilungen beim ersten Mal nicht, so kann sie oder er diese wiederholen.
+Abschlussbeurteilungen nicht, so kann sie oder er nur diese wiederholen.
 2
 Die Studentin oder der Student kann zur dazu vorgesehenen Prüfungssession erscheinen.
 3
 Im Falle eines Misserfolgs in der komplexen Aufgabe Didaktik (Art. 17
-Abs. 2 Bst. b) oder in der praktischen Prüfung (Art. 17 Abs. 2 Bst. c) macht
-die Studentin oder der Student den zweiten Versuch in einer Klasse des 1.
-oder 2. Zyklus.
+Abs. 2 Bst. b) oder einer praktischen Prüfung (Art. 17 Abs. 2 Bst. c) kann die
+Studentin oder der Student einen erneuten Versuch in einer Klasse des 1.
+oder 2. Zyklus machen.
 4
-Ein zweiter Misserfolg hat ein endgültiges Nichtbestehen zur Folge.
+Ein dritter Misserfolg in der komplexen Aufgabe Erziehungs- und Sozialwissenschaften (Art. 17 Abs. 2 Bst. a), der komplexen Aufgabe Didaktik
+(Art. 17 Abs. 2 Bst. b) oder der Bachelorarbeit (Art. 17 Abs. 2 Bst. d) hat ein
+endgültiges Nichtbestehen zur Folge.
+5
+Ein zweiter Misserfolg in der praktischen Prüfung (Art. 17 Abs. 2 Bst. c)
+oder im Abschlusspraktikum (Art. 17 Abs. 2 Bst. e) hat ein endgültiges
+Nichtbestehen zur Folge.
 4.4 Ergebnis
 Art. 27
 Validierung
@@ -417,6 +428,12 @@ Die Abteilungsleiterin oder der Abteilungsleiter der Grundausbildung validiert d
 2
 Sie oder er entscheidet über die Anerkennung von zertifizierenden Beurteilungen und Lehrveranstaltungen, die an einer anderen Hochschule absolviert
 wurden.
+9
+
+Pädagogische Hochschule, Studien und Prüfungen – R
+
+433.21
+
 Art. 28
 Ergebnisse und Bewertungen
 1
@@ -429,12 +446,6 @@ B: sehr gut
 C: gut
 D: befriedigend
 E: genügend
-9
-
-Pädagogische Hochschule, Studien und Prüfungen – R
-
-433.21
-
 F: ungenügend (nicht erfüllt).
 3
 Eine zertifizierende Beurteilung, die an einer anderen Hochschule absolviert
@@ -468,7 +479,12 @@ Aufbewahrung der Beurteilungsunterlagen
 Im Falle einer Beschwerde muss das Sekretariat die Protokolle, Berichte
 und gegebenenfalls auch die Prüfungskopien bis zum Ablauf des Verfahrens
 aufbewahren.
-2
+10
+
+Pädagogische Hochschule, Studien und Prüfungen – R
+
+433.21
+
 In den übrigen Fällen können die Dokumente im Archiv der HEP-PH FR
 abgelegt werden.
 3
@@ -479,12 +495,7 @@ fünfzig Jahren im Archiv der HEP-PH FR aufbewahrt werden. Nach Ablauf
 der fünfzigjährigen Frist werden die Angaben zur Identität und zum Ausbildungsgang im Staatsarchiv Freiburg aufbewahrt.
 4
 Die Kommission der HEP-PH FR erlässt die entsprechenden Richtlinien.
-
-10
-
-Pädagogische Hochschule, Studien und Prüfungen – R
-
-433.21
+2
 
 5 Erlangung der Diplome
 Art. 32
@@ -510,7 +521,13 @@ Betrug oder Betrugsversuch
 Studierende, die bei einer zertifizierenden Beurteilung zum eigenen Nutzen
 oder zum Nutzen anderer namentlich unerlaubte Hilfsmittel verwenden, sich
 unerlaubterweise die Prüfungsfragen beschaffen, diese unerlaubt und mit Hilfe einer dritten Person beantworten oder von dieser abschreiben oder in irgendeiner Weise die Prüfungsrichtlinien verletzen, erhalten für diese Beurteilung die Bewertung F.
-2
+
+11
+
+Pädagogische Hochschule, Studien und Prüfungen – R
+
+433.21
+
 Studierende, die in einer schriftlichen Arbeit die Arbeiten und Kenntnisse
 einer anderen Person in ihrem eigenen Namen veröffentlichen oder als eigene
 ausgeben oder eine ganz oder teilweise von einer dritten Person verfasste
@@ -518,18 +535,14 @@ Arbeit einreichen, erhalten für diese schriftliche Arbeit die Bewertung F.
 3
 Der Direktionsrat kann schärfere Disziplinarmassnahmen verhängen, die bis
 hin zum Ausschluss aus der Grundausbildung der HEP-PH FR reichen.
+2
+
 7 Schlussbestimmungen
 Art. 35
 Aufhebung bisherigen Rechts
 1
 Das Studienreglement vom 28. August 2003 der Grundausbildung der
 Pädagogischen Hochschule Freiburg wird aufgehoben.
-11
-
-Pädagogische Hochschule, Studien und Prüfungen – R
-
-433.21
-
 Art. 36
 Übergangsbestimmung
 1
@@ -551,60 +564,210 @@ Beschluss
 08.03.2022
 08.03.2022
 08.03.2022
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
 
 Berührtes Element
 Erlass
 Art. 23 Abs. 1
 Art. 23 Abs. 2
 Art. 26 Abs. 3
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 5 Abs. 3
+Art. 5 Abs. 4
+Art. 13 Abs. 5
+Art. 20 Abs. 1
+Art. 20 Abs. 2
+Art. 21 Abs. 1
+Art. 23 Abs. 2
+Art. 23 Abs. 4
+Art. 25 Abs. 1
+Art. 26 Abs. 1
+Art. 26 Abs. 3
+Art. 26 Abs. 4
+Art. 26 Abs. 5
 
 Änderungstyp
 Grunderlass
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 Inkrafttreten
 01.08.2017
 08.03.2022
 08.03.2022
 08.03.2022
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 
 Quelle (ASF seit 2002)
 2017_103
 2022_027
 2022_027
 2022_027
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
 
 Inkrafttreten
 01.08.2017
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 08.03.2022
 08.03.2022
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 08.03.2022
+01.08.2023
+01.08.2023
+01.08.2023
 
 Quelle (ASF seit 2002)
 2017_103
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
+2023_002
 2022_027
 2022_027
+2023_002
+2023_002
+2023_002
+2023_002
 2022_027
+2023_002
+2023_002
+2023_002
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 5 Abs. 3
+Art. 5 Abs. 4
+Art. 13 Abs. 5
+Art. 20 Abs. 1
+Art. 20 Abs. 2
+Art. 21 Abs. 1
 Art. 23 Abs. 1
 Art. 23 Abs. 2
+Art. 23 Abs. 2
+Art. 23 Abs. 4
+Art. 25 Abs. 1
+Art. 26 Abs. 1
 Art. 26 Abs. 3
+Art. 26 Abs. 3
+Art. 26 Abs. 4
+Art. 26 Abs. 5
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 Beschluss
 28.11.2017
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
 08.03.2022
 08.03.2022
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
 08.03.2022
+10.01.2023
+10.01.2023
+10.01.2023
 
 13
