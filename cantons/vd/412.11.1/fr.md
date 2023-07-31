@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "412.11.1"
 title: "RÈGLEMENT des gymnases"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/231008/fr"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231385/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18423"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.08.2022 jusqu'au 31.07.2023 (Actuelle)
-Document généré le : 04.07.2023
+Entrée en vigueur dès le 01.08.2023 (Actuelle)
+Document généré le : 01.08.2023
 
 RÈGLEMENT
 des gymnases
@@ -492,16 +492,16 @@ Formations organisées, classes et options
 
 de classes ainsi que les options ouvertes dans les établissements pour toutes les voies de formation.
 
+7
+
 Art. 22
 
-Mesures d'encouragement pour les artistes et les sportifs d'élite
+Mesures d'encouragement pour les artistes et les sportifs d'élite 1
 
 1 Le Département peut autoriser la mise en place de mesures d'encouragement pour les artistes et les
 
 sportifs d'élite, notamment par l'ouverture de classes spéciales et par la mise en place de dispositions
 individuelles.
-7
-
 2 Pour pourvoir bénéficier de ces mesures, le candidat doit satisfaire à des critères artistiques ou
 
 sportifs et scolaires fixés par le Département et les instances concernées.
@@ -515,9 +515,10 @@ l'appréciation obtenues aux critères définis à l'alinéa 2.
 conformément à l'alinéa 3.
 
 5 Aucune admission en classe spéciale n'est possible en 3e année.
-6 Si un élève échoue son année ou ne satisfait plus aux critères artistiques ou sportifs au sens de
+6 Si un élève échoue son année plus d'une fois sur l'ensemble de son cursus d'études ou ne satisfait
 
-l'alinéa 2, il ne peut pas poursuivre sa formation en classe spéciale.
+plus aux critères artistiques ou sportifs au sens de l'alinéa 2, il ne peut pas poursuivre sa formation en
+classe spéciale.
 
 Art. 23
 1
@@ -528,7 +529,7 @@ Le Département peut autoriser la mise en place d'autres mesures d'encouragement
 
 Art. 24
 
-Effectif des classes et des cours
+Effectif des classes et des cours 1
 
 1 En principe, l'effectif d'une classe ou d'un cours ne dépasse pas 26 élèves et n'est pas inférieur à 10
 
@@ -539,7 +540,10 @@ Effectif des classes et des cours
 même pour les cours d'options complémentaires de 3e année.
 
 3 Le Département peut déterminer des exceptions et en fixe les modalités.
-4 L'effectif est limité à 20 élèves dans les classes spéciales pour artistes et sportifs d'élite.
+4 L'effectif est limité à 20 élèves dans les classes spéciales pour artistes et sportifs d'élite. Des
+
+exceptions sont possibles uniquement afin de permettre l'enclassement d'élèves redoublant leur année
+en classe pour artistes et sportifs d'élite.
 
 Art. 25
 
@@ -549,6 +553,12 @@ Admission en cours d'année scolaire et cas particuliers
 2 La CDGV statue sur les exceptions motivées, notamment par un changement de domicile ou par le
 
 caractère particulier de certaines formations.
+
+1
+
+Modifié par le règlement du 28.06.2023 entré en vigueur le 01.08.2023
+
+8
 
 Art. 26
 
@@ -571,9 +581,6 @@ l'effectif de la classe permet de le recevoir.
 son assiduité ou son travail ne donnent pas satisfaction.
 
 4 Au terme de l'année scolaire, l'élève auditeur ne peut prétendre à aucune promotion ni certification.
-
-8
-
 5 L'élève auditeur ne peut devenir élève régulier dans la même année scolaire.
 
 Art. 27
@@ -622,6 +629,8 @@ domicile que l'élève admissible sans examen, ou être au bénéfice d'une dér
 
 cours tout ou partie du programme d'une classe de l'école publique obligatoire.
 
+9
+
 3 Aucun candidat ne peut se présenter aux examens d'admission s'il suit ou a suivi, même
 
 partiellement, un enseignement dans un gymnase vaudois. Le passage d'une École à une autre
@@ -643,8 +652,6 @@ de culture générale, de l'École de commerce et en maturité professionnelle i
 3 Ils sont composés d'épreuves écrites déterminées par le Département et portent sur les objectifs du
 
 plan d'études romand de la dernière année de scolarité obligatoire.
-
-9
 
 4 Les modalités générales d'organisation sont fixées par le Département, sur préavis de la CDGV.
 5 Les modalités de défraiement des maîtres en charge des examens sont fixées par le Département.
@@ -694,6 +701,8 @@ Journée d'enseignement
 demi-journées ne peuvent comporter plus de cinq périodes consécutives. La pause de midi a une durée
 de 45 minutes au moins.
 
+10
+
 Art. 35
 
 Répartition horaire des disciplines
@@ -720,8 +729,6 @@ Plan d'études
 1 Le Département arrête le plan d'études de chaque discipline sur proposition de la Conférence des
 
 chefs de file et sur préavis de la CDGV.
-
-10
 
 2 Ces plans d'études respectent les plans d'études cadres édictés par les autorités intercantonales et
 
@@ -768,6 +775,8 @@ Activités parascolaires
 
 pour des activités parascolaires. Le Département émet des instructions à ce sujet.
 
+11
+
 Chapitre VI
 Art. 42
 
@@ -788,8 +797,6 @@ Fraude et plagiat
 1 En cas de fraude ou de tentative de fraude dans un travail scolaire, en particulier en cas de plagiat, la
 
 note 1 est attribuée.
-
-11
 
 Chapitre VII
 Art. 44
@@ -843,6 +850,8 @@ Jury
 
 enseignant qui fonctionne comme examinateur et d'un expert extérieur à l'établissement désigné par le
 directeur.
+12
+
 2 Pour les autres sessions, le jury est composé, en règle générale, du maître enseignant et d'au moins
 
 un expert.
@@ -862,8 +871,6 @@ Absence lors des examens
 1 Le directeur autorise l'élève qui, pour des raisons de force majeure, n'a pu se présenter aux examens
 
 de la session ordinaire ou les terminer, à les subir ou à les achever lors d'une session de rattrapage.
-
-12
 
 Art. 51
 
@@ -914,6 +921,8 @@ Absence lors d'une épreuve
 
 à l'élève. L'élève qui ne se présente pas à cette épreuve de rattrapage sans motif reconnu valable reçoit
 la note 1.
+13
+
 2 Une absence dont le motif n'est pas reconnu valable conduit, en principe, à l'attribution de la note 1 à
 
 l'épreuve annoncée et manquée.
@@ -934,8 +943,6 @@ Congés
 1 Pour toute absence prévisible, une demande de congé écrite et clairement motivée doit être adressée
 
 d'avance au directeur, qui en apprécie le bien-fondé et décide de l'accorder ou non.
-
-13
 
 2 Immédiatement avant ou après les vacances scolaires ou un jour férié, il n'est accordé de congé que
 
@@ -984,6 +991,8 @@ Relations avec les représentants légaux de l'élève mineur
 scolarité et de la fréquentation de l'école par le maître de classe, le doyen ou le directeur, sous la
 responsabilité de ce dernier.
 
+14
+
 Art. 60
 
 Données personnelles de l'élève
@@ -1005,8 +1014,6 @@ son dossier personnel est transmis intégralement au directeur et aux profession
 surplus.
 
 [I] Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
-
-14
 
 Art. 61
 
@@ -1055,6 +1062,8 @@ Cérémonie de promotion et prix
 1 Les titres sont remis aux impétrants lors d'une cérémonie organisée par l'établissement.
 2 Des prix peuvent être décernés aux élèves méritants.
 
+15
+
 Chapitre X
 Art. 66
 
@@ -1071,9 +1080,6 @@ concernant la reconnaissance des diplômes d'enseignement pour les Écoles de ma
 
 l'enseignant doit remplir les conditions prévues par les lois fédérales et cantonales sur la formation
 professionnelle.
-
-15
-
 [J] Règlement de la CDIP du 16.01.1995 sur la reconnaissance des certificats de maturité
 
 gymnasiale
@@ -1125,6 +1131,9 @@ Procédure d'engagement des maîtres
 concours en concertation avec la CDGV.
 
 2 Avant de mettre un poste au concours, le directeur vérifie que l'article 35a de la loi[A] a été appliqué.
+
+16
+
 3 Le Service publie le concours en précisant la nature du poste, les titres exigés, les conditions requises
 
 (au sens de l'article 66 du présent règlement) et le délai de postulation.
@@ -1141,9 +1150,6 @@ Premier engagement par contrat de durée déterminée d'une année, puis
 désignation par contrat de durée indéterminée
 
 1 L'engagement initial est d'une durée d'un an conformément à l'article 80 de la loi scolaire[G].
-
-16
-
 2 À la fin de la première année d'engagement, si l'enseignement du maître a donné satisfaction, un
 
 nouveau contrat est établi pour une durée indéterminée, sur la base d'un rapport d'évaluation et d'un
@@ -1193,6 +1199,8 @@ Maître détaché
 1 En cas de détachement partiel, au sens de l'article 35a de la loi[A], les directeurs concernés se
 
 concertent pour la répartition et l'horaire d'enseignement afin de limiter les déplacements nécessaires.
+17
+
 2 Toutefois, si des déplacements ont lieu dans une même demi-journée, le maître bénéficie des
 
 indemnités prévues par le Département pour les maîtres itinérants.
@@ -1211,8 +1219,6 @@ Absences
 1 Sauf cas d'urgence, un maître ne peut manquer une leçon sans en avoir préalablement obtenu
 
 l'autorisation du directeur.
-
-17
 
 2 Le directeur tient un contrôle écrit des absences des maîtres.
 
@@ -1260,6 +1266,8 @@ statut est celui d'une assemblée des maîtres qui n'est alors pas présidée pa
 de la direction.
 3 Avec l'autorisation du directeur, elles peuvent avoir lieu dans les locaux scolaires.
 
+18
+
 Art. 80
 
 Dossier personnel
@@ -1275,8 +1283,6 @@ autorité d'engagement.
 3 De plus, le Service autorité d'engagement conserve les pièces du dossier qui lui sont soumises ou
 
 qu'il émet ; un bordereau est tenu à jour.
-
-18
 
 Art. 81
 
@@ -1335,6 +1341,8 @@ Plaintes
 
 concerné. Après les avoir entendus, il peut transmettre au Département un rapport, dont le maître reçoit
 copie.
+19
+
 2 Les plaintes contre un directeur sont adressées par écrit au Département, qui en informe le directeur.
 
 Chapitre XI
@@ -1345,8 +1353,6 @@ Discipline et sanctions
 Responsabilité des représentants légaux de l'élève mineur
 
 1 Les représentants légaux d'un élève mineur s'engagent à lui faire observer les règlements scolaires.
-
-19
 
 Art. 88
 
@@ -1408,6 +1414,8 @@ base de ces derniers.
 
 le directeur.
 
+20
+
 Art. 93
 
 Taxe annuelle d'inscription
@@ -1419,8 +1427,6 @@ Elle s'élève au maximum à 100 francs.
 2 Cette taxe est utilisée conformément au règlement du 3 mars 2000 des fonds des gymnases[L].
 
 [L] Règlement du 03.03.2000 des fonds des élèves des gymnases (BLV 412.11.3)
-
-20
 
 Art. 94
 
