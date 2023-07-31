@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/267"
 title: "Codice di diritto processuale penale svizzero del 5 ottobre 2007 (Codice di procedura penale, CPP)"
 short: "CPP"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2010-267-20230701-it-xml-4.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20230801/it/xml/fedlex-data-admin-ch-eli-cc-2010-267-20230801-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Codice di diritto processuale penale svizzero
 
 (Codice di procedura penale, CPP)
 
-del 5 ottobre 2007 (Stato 1° luglio 2023)
+del 5 ottobre 2007 (Stato 1° agosto 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -2650,7 +2650,7 @@ Le ispezioni corporali e gli interventi nell’integrità fisica sono effettuati
 
 Se risulta necessario per chiarire la fattispecie, può essere ordinata l’esumazione o l’apertura dell’urna cineraria.
 
-## Capitolo 5: Analisi del DNA
+## Sezione 1: Profilo del DNA[^78]
 
 ###### Art. 255 Condizioni in generale
 
@@ -2670,9 +2670,13 @@ La polizia può disporre:
 - a. il prelievo di campioni su persone, se non invasivo;
 - b. l’allestimento di un profilo del DNA a partire da materiale biologico pertinente al reato.
 
-###### Art. 256 Indagini a tappeto
+<sup>3</sup> Se il materiale biologico pertinente al reato permette di allestire soltanto il profilo del DNA del cromosoma Y, per far luce su un crimine il pubblico ministero può disporre il confronto di tale profilo nel sistema d’informazione di cui all’articolo 10 della legge del 20 giugno 2003[^79] sui profili del DNA.[^80]
 
-Per far luce su un crimine, ad istanza del pubblico ministero il giudice dei provvedimenti coercitivi può disporre il prelievo di campioni e l’allestimento di profili del DNA su persone che presentano determinate caratteristiche accertate in relazione alla commissione del reato.
+###### Art. 256[^81] Indagini a tappeto
+
+<sup>1</sup> Per far luce su un crimine, ad istanza del pubblico ministero il giudice dei provvedimenti coercitivi può disporre il prelievo di campioni e l’allestimento di profili del DNA su persone che presentano determinate caratteristiche accertate in relazione alla commissione del reato. La cerchia delle persone da sottoporre a prelievo può essere ulteriormente ristretta mediante una fenotipizzazione ai sensi dell’articolo 258*b*.
+
+<sup>2</sup> Se il confronto del profilo ai sensi del capoverso 1 non dà esito, ad istanza del pubblico ministero il giudice dei provvedimenti coercitivi può disporre che le indagini proseguano con la verifica di un legame di parentela con il donatore della traccia.
 
 ###### Art. 257 Prelievi effettuati su condannati
 
@@ -2686,9 +2690,19 @@ Nella sentenza il giudice può disporre il prelievo di un campione e l’allesti
 
 I prelievi invasivi di campioni sono effettuati da un medico o da altro personale medico specializzato.
 
+###### Art. 258a[^82] Ricerca di legami di parentela
+
+Per far luce su uno dei crimini di cui agli articoli 111–113, 118 capoverso 2, 122, 124, 140, 156 numeri 2–4, 182, 184, 185, 187, 189 capoversi 1 e 3, 190 capoversi 1 e 3, 191, 260<sup>ter</sup> o 264–264*l* CP[^83], può essere disposta una ricerca di legami di parentela ai sensi dell’articolo 2*a* della legge del 20 giugno 2003[^84] sui profili del DNA se le operazioni d’inchiesta già svolte non hanno dato esito positivo oppure se altrimenti le indagini risulterebbero vane o eccessivamente difficili.
+
+## Sezione 2: Fenotipizzazione[^85]
+
+###### Art. 258b[^86] Fenotipizzazione
+
+Per far luce su uno dei crimini di cui agli articoli 111–113, 118 capoverso 2, 122, 124, 140, 156 numeri 2–4, 182, 184, 185, 187, 189 capoversi 1 e 3, 190 capoversi 1 e 3, 191, 260<sup>ter</sup> o 264–264*l* CP[^87], può essere disposta una fenotipizzazione ai sensi dell’articolo 2*b* della legge del 20 giugno 2003[^88] sui profili del DNA.
+
 ###### Art. 259 Applicabilità della legge sui profili del DNA
 
-Per altro è applicabile la legge del 20 giugno 2003[^78] sui profili del DNA.
+Per altro è applicabile la legge del 20 giugno 2003[^89] sui profili del DNA.
 
 ## Capitolo 6: Rilevamenti segnaletici, campioni grafologici e vocali
 
@@ -2702,14 +2716,14 @@ Per altro è applicabile la legge del 20 giugno 2003[^78] sui profili del DNA.
 
 <sup>4</sup> Se l’interessato rifiuta di sottomettersi all’ordine della polizia, decide il pubblico ministero.
 
-###### Art. 261[^79] Conservazione e impiego di documenti segnaletici
+###### Art. 261[^90] Conservazione e impiego di documenti segnaletici
 
 <sup>1</sup>
 
 I documenti segnaletici concernenti l’imputato possono essere conservati fuori dal fascicolo, nonché impiegati in caso di sufficiente indizio di nuovo reato:
 
-- a. sino alla scadenza dei termini di cancellazione dei profili del DNA di cui agli articoli 16–18 della legge del 20 giugno 2003[^80] sui profili del DNA; o
-- b. in caso di condanna per contravvenzione, nei cinque anni successivi al pagamento di una multa o all’esecuzione di una corrispondente pena detentiva sostitutiva.
+- a. sino alla scadenza dei termini di cancellazione dei profili del DNA di cui agli articoli 16–18 della legge del 20 giugno 2003[^91] sui profili del DNA; o
+- b.[^92] in caso di condanna per contravvenzione, per cinque anni a decorrere dalla data della sentenza, purché passata in giudicato.
 
 <sup>2</sup> I documenti segnaletici concernenti persone non imputate devono essere distrutti non appena il procedimento contro l’imputato è chiuso oppure è oggetto di un decreto di abbandono o di non luogo a procedere.
 
@@ -2746,8 +2760,8 @@ Non possono essere sequestrati, indipendentemente dal luogo in cui si trovano e 
 
 - a. documenti inerenti ai contatti dell’imputato con il difensore;
 - b. carte e registrazioni personali e corrispondenza dell’imputato, se l’interesse alla protezione della sua personalità prevale su quello del perseguimento penale;
-- c.[^81] oggetti e documenti inerenti ai contatti tra l’imputato e persone aventi facoltà di non deporre conformemente agli articoli 170–173, sempre che tali persone non siano a loro volta imputate nello stesso contesto fattuale;
-- d.[^82] oggetti e documenti inerenti ai contatti tra un’altra persona e il proprio avvocato autorizzato a esercitare la rappresentanza in giudizio in Svizzera secondo la legge del 23 giugno 2000[^83] sugli avvocati, sempre che l’avvocato non sia a sua volta imputato nello stesso contesto fattuale.
+- c.[^93] oggetti e documenti inerenti ai contatti tra l’imputato e persone aventi facoltà di non deporre conformemente agli articoli 170–173, sempre che tali persone non siano a loro volta imputate nello stesso contesto fattuale;
+- d.[^94] oggetti e documenti inerenti ai contatti tra un’altra persona e il proprio avvocato autorizzato a esercitare la rappresentanza in giudizio in Svizzera secondo la legge del 23 giugno 2000[^95] sugli avvocati, sempre che l’avvocato non sia a sua volta imputato nello stesso contesto fattuale.
 
 <sup>2</sup> Le limitazioni di cui al capoverso 1 non sono applicabili a oggetti e valori patrimoniali che devono essere sequestrati in vista della loro restituzione al danneggiato o in vista della loro confisca.
 
@@ -2768,7 +2782,7 @@ Non sottostanno all’obbligo di consegna:
   - 1. poterle rendere penalmente responsabili, oppure
   - 2. poterle rendere civilmente responsabili allorquando l’interesse alla loro protezione prevale su quello del perseguimento penale.
 
-<sup>3</sup> L’autorità penale può ingiungere all’obbligato di procedere alla consegna e impartirgli un termine a tal fine, avvertendolo che in caso di inadempienza sarà punibile in base all’articolo 292 CP[^84] o con la multa disciplinare.
+<sup>3</sup> L’autorità penale può ingiungere all’obbligato di procedere alla consegna e impartirgli un termine a tal fine, avvertendolo che in caso di inadempienza sarà punibile in base all’articolo 292 CP[^96] o con la multa disciplinare.
 
 <sup>4</sup> Provvedimenti coercitivi sono ammissibili soltanto se l’obbligo di consegna è disatteso o se vi è motivo di ritenere che l’ingiunzione di consegna ne vanificherebbe lo scopo.
 
@@ -2782,7 +2796,7 @@ Non sottostanno all’obbligo di consegna:
 
 <sup>4</sup> Il sequestro di crediti è comunicato al debitore unitamente all’avviso che il pagamento al creditore non estingue il debito.
 
-<sup>5</sup> Gli oggetti esposti a rapido deprezzamento o che necessitano di una costosa manutenzione, come pure le cartevalori o altri valori quotati in borsa o con un valore di mercato possono essere immediatamente realizzati conformemente alle disposizioni della legge federale dell’11 aprile 1889[^85] sulla esecuzione e sul fallimento. I proventi di tale realizzazione sono quindi sequestrati.
+<sup>5</sup> Gli oggetti esposti a rapido deprezzamento o che necessitano di una costosa manutenzione, come pure le cartevalori o altri valori quotati in borsa o con un valore di mercato possono essere immediatamente realizzati conformemente alle disposizioni della legge federale dell’11 aprile 1889[^97] sulla esecuzione e sul fallimento. I proventi di tale realizzazione sono quindi sequestrati.
 
 <sup>6</sup> Il Consiglio federale disciplina le modalità di collocamento dei valori patrimoniali sequestrati.
 
@@ -2811,7 +2825,7 @@ Il patrimonio dell’imputato può essere sequestrato nella misura presumibilmen
 
 <sup>2</sup> Nell’operare il sequestro l’autorità penale tiene conto del reddito e della situazione patrimoniale dell’imputato e della sua famiglia.
 
-<sup>3</sup> Sono esclusi dal sequestro i valori patrimoniali non pignorabili ai sensi degli articoli 92–94 della legge federale dell’11 aprile 1889[^86] sulla esecuzione e sul fallimento.
+<sup>3</sup> Sono esclusi dal sequestro i valori patrimoniali non pignorabili ai sensi degli articoli 92–94 della legge federale dell’11 aprile 1889[^98] sulla esecuzione e sul fallimento.
 
 ## Capitolo 8: Misure di sorveglianza segrete
 
@@ -2831,24 +2845,24 @@ Il pubblico ministero può disporre la sorveglianza della corrispondenza postale
 
 La sorveglianza può essere disposta per perseguire i reati di cui alle disposizioni seguenti:
 
-- a.[^87] CP[^88]: articoli 111–113, 115, 118 capoverso 2, 122, 124, 127, 129, 135, 138–140, 143, 144 capoverso 3, 144<sup>bis</sup> numero 1 secondo comma e numero 2 secondo comma, 146–148, 156, 157 numero 2, 158 numero 1 terzo comma e numero 2, 160, 163 numero 1, 180–185<sup>bis</sup>, 187, 188 numero 1, 189–191, 192 capoverso 1, 195–197, 220, 221 capoversi 1 e 2, 223 numero 1, 224 capoverso 1, 226, 227 numero 1 primo comma, 228 numero 1 primo comma, 230<sup>bis</sup>, 231, 232 numero 1, 233 numero 1, 234 capoverso 1, 237 numero 1, 240 capoverso 1, 242, 244, 251 numero 1, 258, 259 capoverso 1, 260<sup>bis</sup>–260<sup>sexies</sup>, 261<sup>bis</sup>, 264–267, 271, 272 numero 2, 273, 274 numero 1 secondo comma, 285, 301, 303 numero 1, 305, 305<sup>bis</sup> numero 2, 310, 312, 314, 317 numero 1, 319, 322<sup>ter</sup>, 322<sup>quater</sup> e 322<sup>septies</sup>;
-- b.[^89] legge federale del 16 dicembre 2005[^90] sugli stranieri e la loro integrazione[^91]: articoli 116 capoverso 3 e 118 capoverso 3;
-- c. legge federale del 22 giugno 2001[^92] relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali: articolo 24;
-- d.[^93] legge federale del 13 dicembre 1996[^94] sul materiale bellico: articoli 33 capoverso 2 e 34–35*b*;
-- e. legge federale del 21 marzo 2003[^95] sull’energia nucleare: articoli 88 capoversi 1 e 2, 89 capoversi 1 e 2 e 90 capoverso 1;
-- f.[^96] legge del 3 ottobre 1951[^97] sugli stupefacenti: articoli 19 capoverso 2 e 20 capoverso 2;
-- g. legge del 7 ottobre 1983[^98] sulla protezione dell’ambiente: articolo 60 capoverso 1 lettere g–i, nonché m ed o;
-- h. legge del 13 dicembre 1996[^99] sul controllo dei beni a duplice impiego: articolo 14 capoverso 2;
-- i.[^100] legge del 17 giugno 2011[^101] sulla promozione dello sport: articoli 22 capoverso 2 e 25*a* capoverso 3;
-- j.[^102] legge del 19 giugno 2015[^103] sull’infrastruttura finanziaria: articoli 154 e 155;
-- k.[^104] legge del 20 giugno 1997[^105] sulle armi: articolo 33 capoverso 3;
-- l.[^106] legge del 15 dicembre 2000[^107] sugli agenti terapeutici: articolo 86 capoversi 2 e 3;
-- m.[^108] legge federale del 29 settembre 2017[^109] sui giochi in denaro: articolo 130 capoverso 2 per i reati di cui all’articolo 130 capoverso 1 lettera a;
-- n.[^110] legge federale del 25 settembre 2015[^111] sulle attività informative: articolo 74 capoverso 4.
+- a.[^99] CP[^100]: articoli 111–113, 115, 118 capoverso 2, 122, 124, 127, 129, 135, 138–140, 143, 144 capoverso 3, 144<sup>bis</sup> numero 1 secondo comma e numero 2 secondo comma, 146–148, 156, 157 numero 2, 158 numero 1 terzo comma e numero 2, 160, 163 numero 1, 180–185<sup>bis</sup>, 187, 188 numero 1, 189–191, 192 capoverso 1, 195–197, 220, 221 capoversi 1 e 2, 223 numero 1, 224 capoverso 1, 226, 227 numero 1 primo comma, 228 numero 1 primo comma, 230<sup>bis</sup>, 231, 232 numero 1, 233 numero 1, 234 capoverso 1, 237 numero 1, 240 capoverso 1, 242, 244, 251 numero 1, 258, 259 capoverso 1, 260<sup>bis</sup>–260<sup>sexies</sup>, 261<sup>bis</sup>, 264–267, 271, 272 numero 2, 273, 274 numero 1 secondo comma, 285, 301, 303 numero 1, 305, 305<sup>bis</sup> numero 2, 310, 312, 314, 317 numero 1, 319, 322<sup>ter</sup>, 322<sup>quater</sup> e 322<sup>septies</sup>;
+- b.[^101] legge federale del 16 dicembre 2005[^102] sugli stranieri e la loro integrazione[^103]: articoli 116 capoverso 3 e 118 capoverso 3;
+- c. legge federale del 22 giugno 2001[^104] relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali: articolo 24;
+- d.[^105] legge federale del 13 dicembre 1996[^106] sul materiale bellico: articoli 33 capoverso 2 e 34–35*b*;
+- e. legge federale del 21 marzo 2003[^107] sull’energia nucleare: articoli 88 capoversi 1 e 2, 89 capoversi 1 e 2 e 90 capoverso 1;
+- f.[^108] legge del 3 ottobre 1951[^109] sugli stupefacenti: articoli 19 capoverso 2 e 20 capoverso 2;
+- g. legge del 7 ottobre 1983[^110] sulla protezione dell’ambiente: articolo 60 capoverso 1 lettere g–i, nonché m ed o;
+- h. legge del 13 dicembre 1996[^111] sul controllo dei beni a duplice impiego: articolo 14 capoverso 2;
+- i.[^112] legge del 17 giugno 2011[^113] sulla promozione dello sport: articoli 22 capoverso 2 e 25*a* capoverso 3;
+- j.[^114] legge del 19 giugno 2015[^115] sull’infrastruttura finanziaria: articoli 154 e 155;
+- k.[^116] legge del 20 giugno 1997[^117] sulle armi: articolo 33 capoverso 3;
+- l.[^118] legge del 15 dicembre 2000[^119] sugli agenti terapeutici: articolo 86 capoversi 2 e 3;
+- m.[^120] legge federale del 29 settembre 2017[^121] sui giochi in denaro: articolo 130 capoverso 2 per i reati di cui all’articolo 130 capoverso 1 lettera a;
+- n.[^122] legge federale del 25 settembre 2015[^123] sulle attività informative: articolo 74 capoverso 4.
 
-<sup>3</sup> Se il giudizio di un reato che sottostà alla giurisdizione militare è deferito alla giurisdizione ordinaria, la sorveglianza può inoltre essere disposta per perseguire i reati di cui all’articolo 70 capoverso 2 della procedura penale militare del 23 marzo 1979[^112].
+<sup>3</sup> Se il giudizio di un reato che sottostà alla giurisdizione militare è deferito alla giurisdizione ordinaria, la sorveglianza può inoltre essere disposta per perseguire i reati di cui all’articolo 70 capoverso 2 della procedura penale militare del 23 marzo 1979[^124].
 
-###### Art. 269<sup>bis</sup>[^113] Impiego di apparecchi tecnici speciali di sorveglianza del traffico delle telecomunicazioni
+###### Art. 269<sup>bis</sup>[^125] Impiego di apparecchi tecnici speciali di sorveglianza del traffico delle telecomunicazioni
 
 <sup>1</sup>
 
@@ -2860,7 +2874,7 @@ Il pubblico ministero può disporre l’impiego di apparecchi tecnici speciali d
 
 <sup>2</sup> Il pubblico ministero tiene una statistica di tali sorveglianze. Il Consiglio federale disciplina i dettagli.
 
-###### Art. 269<sup>ter</sup>[^114] Impiego di programmi informatici speciali di sorveglianza del traffico delle telecomunicazioni
+###### Art. 269<sup>ter</sup>[^126] Impiego di programmi informatici speciali di sorveglianza del traffico delle telecomunicazioni
 
 <sup>1</sup>
 
@@ -2881,7 +2895,7 @@ L’ordine di sorveglianza del pubblico ministero indica:
 
 <sup>4</sup> Il pubblico ministero tiene una statistica di tali sorveglianze. Il Consiglio federale disciplina i dettagli.
 
-###### Art. 269<sup>quater</sup>[^115] Requisiti dei programmi informatici speciali di sorveglianza del traffico delle telecomunicazioni
+###### Art. 269<sup>quater</sup>[^127] Requisiti dei programmi informatici speciali di sorveglianza del traffico delle telecomunicazioni
 
 <sup>1</sup> I programmi informatici speciali di sorveglianza del traffico delle telecomunicazioni possono essere impiegati soltanto se verbalizzano sistematicamente e in modo non modificabile la sorveglianza. Il verbale è parte integrante degli atti procedurali.
 
@@ -2891,15 +2905,15 @@ L’ordine di sorveglianza del pubblico ministero indica:
 
 ###### Art. 270 Oggetto della sorveglianza
 
-Possono essere sorvegliati la corrispondenza postale e il traffico delle telecomunicazioni:[^116]
+Possono essere sorvegliati la corrispondenza postale e il traffico delle telecomunicazioni:[^128]
 
 - a. dell’imputato;
 - b.
   di terzi, se sulla base di determinati fatti si debba presumere che:
-  - 1.[^117] l’imputato ne utilizzi l’indirizzo postale o il servizio di telecomunicazione, oppure
+  - 1.[^129] l’imputato ne utilizzi l’indirizzo postale o il servizio di telecomunicazione, oppure
   - 2. il terzo riceva determinate comunicazioni per l’imputato o trasmetta ad altri comunicazioni di quest’ultimo.
 
-###### Art. 271[^118] Salvaguardia del segreto professionale
+###### Art. 271[^130] Salvaguardia del segreto professionale
 
 <sup>1</sup> In caso di sorveglianza di una persona appartenente a una delle categorie professionali di cui agli articoli 170–173, la cernita delle informazioni estranee all’oggetto delle indagini e al motivo per cui tale persona è posta sotto sorveglianza deve essere svolta sotto la direzione di un giudice. La cernita è effettuata in modo che l’autorità di perseguimento penale non venga a conoscenza di fatti coperti dal segreto professionale. I dati scartati devono essere immediatamente distrutti; non possono essere utilizzati.
 
@@ -2916,13 +2930,13 @@ La cernita delle informazioni secondo il capoverso 1 non è necessaria se:
 
 <sup>1</sup> La sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni sottostà all’approvazione del giudice dei provvedimenti coercitivi.
 
-<sup>2</sup> Se dalle indagini risulta che la persona da sorvegliare cambia in rapida successione il servizio di telecomunicazione, il giudice dei provvedimenti coercitivi può autorizzare, a titolo eccezionale, la sorveglianza di tutti i servizi identificati utilizzati da tale persona, senza nuova approvazione per ogni singolo caso (autorizzazione di massima).[^119] Ogni mese e a sorveglianza conclusa il pubblico ministero presenta un rapporto, per approvazione, al giudice dei provvedimenti coercitivi.
+<sup>2</sup> Se dalle indagini risulta che la persona da sorvegliare cambia in rapida successione il servizio di telecomunicazione, il giudice dei provvedimenti coercitivi può autorizzare, a titolo eccezionale, la sorveglianza di tutti i servizi identificati utilizzati da tale persona, senza nuova approvazione per ogni singolo caso (autorizzazione di massima).[^131] Ogni mese e a sorveglianza conclusa il pubblico ministero presenta un rapporto, per approvazione, al giudice dei provvedimenti coercitivi.
 
-<sup>3</sup> Se la sorveglianza di un servizio nell’ambito di un’autorizzazione di massima necessita di provvedimenti per la salvaguardia del segreto professionale non previsti dall’autorizzazione medesima, tale sorveglianza deve essere sottoposta per approvazione al giudice dei provvedimenti coercitivi.[^120]
+<sup>3</sup> Se la sorveglianza di un servizio nell’ambito di un’autorizzazione di massima necessita di provvedimenti per la salvaguardia del segreto professionale non previsti dall’autorizzazione medesima, tale sorveglianza deve essere sottoposta per approvazione al giudice dei provvedimenti coercitivi.[^132]
 
-###### Art. 273[^121] Identificazione degli utenti, localizzazione e caratteristiche tecniche della corrispondenza
+###### Art. 273[^133] Identificazione degli utenti, localizzazione e caratteristiche tecniche della corrispondenza
 
-<sup>1</sup> Se sussiste il grave sospetto che sia stato commesso un crimine o un delitto e se le condizioni di cui all’articolo 269 capoverso 1 lettere b e c del presente Codice sono soddisfatte, il pubblico ministero può esigere che gli siano forniti i metadati delle telecomunicazioni ai sensi dell’articolo 8 lettera b della legge federale del 18 marzo 2016[^122] sulla sorveglianza della corrispondenza postale e del traffico delle telecomu-nicazioni (LSCPT) e i metadati postali ai sensi dell’articolo 19 capoverso 1 lettera b LSCPT relativi alla persona sorvegliata.[^123]
+<sup>1</sup> Se sussiste il grave sospetto che sia stato commesso un crimine o un delitto e se le condizioni di cui all’articolo 269 capoverso 1 lettere b e c del presente Codice sono soddisfatte, il pubblico ministero può esigere che gli siano forniti i metadati delle telecomunicazioni ai sensi dell’articolo 8 lettera b della legge federale del 18 marzo 2016[^134] sulla sorveglianza della corrispondenza postale e del traffico delle telecomu-nicazioni (LSCPT) e i metadati postali ai sensi dell’articolo 19 capoverso 1 lettera b LSCPT relativi alla persona sorvegliata.[^135]
 
 <sup>2</sup> L’ordine di fornire tali informazioni sottostà all’approvazione del giudice dei provvedimenti coercitivi.
 
@@ -2939,14 +2953,14 @@ Entro 24 ore dal momento in cui ha disposto la sorveglianza od ordinato di racco
 
 <sup>2</sup> Il giudice dei provvedimenti coercitivi decide con succinta motivazione entro cinque giorni dal momento in cui è stata disposta la sorveglianza od ordinata la raccolta d’informazioni. Può accordare l’approvazione a titolo provvisorio o vincolarla a oneri come pure esigere un complemento degli atti o ulteriori chiarimenti.
 
-<sup>3</sup> Il giudice dei provvedimenti coercitivi comunica senza indugio la decisione al pubblico ministero nonché al servizio di sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni di cui all’articolo 3 LSCPT[^124].[^125]
+<sup>3</sup> Il giudice dei provvedimenti coercitivi comunica senza indugio la decisione al pubblico ministero nonché al servizio di sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni di cui all’articolo 3 LSCPT[^136].[^137]
 
 <sup>4</sup>
 
 L’approvazione menziona espressamente:
 
 - a. i provvedimenti da prendere per la salvaguardia di segreti professionali;
-- b. se è lecito accedere a spazi non accessibili al pubblico per introdurre programmi informatici speciali nel corrispondente sistema di trattamento dei dati ai fini della sorveglianza del traffico delle telecomunicazioni.[^126]
+- b. se è lecito accedere a spazi non accessibili al pubblico per introdurre programmi informatici speciali nel corrispondente sistema di trattamento dei dati ai fini della sorveglianza del traffico delle telecomunicazioni.[^138]
 
 <sup>5</sup> Il giudice dei provvedimenti coercitivi accorda l’approvazione per tre mesi al massimo. L’approvazione può essere prorogata di volta in volta per un periodo di tre mesi al massimo. Se è necessaria una proroga, il pubblico ministero presenta una domanda motivata prima della scadenza della durata autorizzata.
 
@@ -2977,11 +2991,11 @@ Il pubblico ministero pone fine senza indugio alla sorveglianza se:
 
 <sup>1</sup> Se nell’ambito della sorveglianza sono scoperti reati diversi da quelli indicati nell’ordine di sorveglianza, le informazioni ottenute possono essere utilizzate contro l’imputato nella misura in cui una sorveglianza avrebbe potuto essere disposta anche per il perseguimento di tali reati.
 
-<sup>1bis</sup> Se nell’ambito di una sorveglianza di cui agli articoli 35 e 36 LSCPT[^127] sono scoperti reati, le informazioni ottenute possono essere utilizzate alle condizioni previste dai capoversi 2 e 3.[^128]
+<sup>1bis</sup> Se nell’ambito di una sorveglianza di cui agli articoli 35 e 36 LSCPT[^139] sono scoperti reati, le informazioni ottenute possono essere utilizzate alle condizioni previste dai capoversi 2 e 3.[^140]
 
 <sup>2</sup> Le informazioni concernenti reati commessi da una persona estranea ai reati menzionati nell’ordine di sorveglianza possono essere utilizzate se le condizioni per la sorveglianza di tale persona sono soddisfatte.
 
-<sup>3</sup> Nei casi di cui ai capoversi 1, 1<sup>bis</sup> e 2 il pubblico ministero dispone senza indugio la sorveglianza e avvia la procedura di approvazione.[^129]
+<sup>3</sup> Nei casi di cui ai capoversi 1, 1<sup>bis</sup> e 2 il pubblico ministero dispone senza indugio la sorveglianza e avvia la procedura di approvazione.[^141]
 
 <sup>4</sup> Le registrazioni che non possono essere utilizzate come reperti casuali devono essere conservate separatamente dagli atti procedurali e devono essere distrutte dopo la chiusura del procedimento.
 
@@ -2998,7 +3012,7 @@ Con il consenso del giudice dei provvedimenti coercitivi, la comunicazione può 
 - a. le informazioni non sono utilizzate a scopo probatorio; e
 - b. il differimento o la non comunicazione sono necessari per salvaguardare interessi pubblici o privati preponderanti.
 
-<sup>3</sup> Le persone la cui corrispondenza postale o il cui traffico delle telecomunicazioni sono stati sorvegliati oppure che hanno utilizzato l’indirizzo postale o il servizio di telecomunicazione sorvegliato possono interporre reclamo conformemente agli articoli 393–397.[^130] Il termine di reclamo decorre dalla ricezione della comunicazione.
+<sup>3</sup> Le persone la cui corrispondenza postale o il cui traffico delle telecomunicazioni sono stati sorvegliati oppure che hanno utilizzato l’indirizzo postale o il servizio di telecomunicazione sorvegliato possono interporre reclamo conformemente agli articoli 393–397.[^142] Il termine di reclamo decorre dalla ricezione della comunicazione.
 
 ### Sezione 2: Sorveglianza mediante apparecchi tecnici di sorveglianza
 
@@ -3031,7 +3045,7 @@ L’impiego di apparecchi tecnici di sorveglianza non può essere disposto per:
 
 <sup>1</sup>
 
-Nei luoghi accessibili al pubblico, il pubblico ministero e, nella procedura investigativa, la polizia possono far osservare in segreto persone e cose ed effettuare registrazioni su supporto visivo o sonoro se:[^131]
+Nei luoghi accessibili al pubblico, il pubblico ministero e, nella procedura investigativa, la polizia possono far osservare in segreto persone e cose ed effettuare registrazioni su supporto visivo o sonoro se:[^143]
 
 - a. in base a indizi concreti si può ritenere che sia stato commesso un crimine o un delitto;
 - b. altrimenti le indagini risulterebbero vane o eccessivamente difficili.
@@ -3075,9 +3089,9 @@ La banca e l’istituto analogo non sono tenuti a fornire informazioni o documen
 
 <sup>4</sup> Le persone il cui traffico bancario è stato sorvegliato possono interporre reclamo conformemente agli articoli 393–397. Il termine di reclamo decorre dalla ricezione della comunicazione.
 
-### Sezione 5:[^132] Inchiesta mascherata
+### Sezione 5:[^144] Inchiesta mascherata
 
-###### Art. 285a[^133] Definizione
+###### Art. 285a[^145] Definizione
 
 Per inchiesta mascherata s’intende un’operazione nella quale gli agenti di polizia o le persone assunte a titolo provvisorio per svolgere compiti di polizia, con un comportamento ingannevole e avvalendosi di una falsa identità attestata da documenti (identità fittizia), allacciano contatti con persone per instaurare con esse una relazione di fiducia e infiltrarsi in un ambiente criminale allo scopo di fare luce su reati particolarmente gravi.
 
@@ -3095,20 +3109,20 @@ Il pubblico ministero può disporre un’inchiesta mascherata se:
 
 L’inchiesta mascherata può essere disposta per perseguire i reati di cui alle disposizioni seguenti:
 
-- a.[^134] CP[^135]: articoli 111–113, 122, 124, 129, 135, 138–140, 143 capoverso 1, 144 capoverso 3, 144<sup>bis</sup> numero 1 secondo comma e numero 2 secondo comma, 146 capoversi 1 e 2, 147 capoversi 1 e 2, 148, 156, 160, 182–185<sup>bis</sup>, 187, 188 numero 1, 189 capoversi 1 e 3, 190 capoversi 1 e 3, 191, 192 capoverso 1, 195, 196, 197 capoversi 3–5, 221 capoversi 1 e 2, 223 numero 1, 224 capoverso 1, 227 numero 1 primo comma, 228 numero 1 primo comma, 230<sup>bis</sup>, 231, 232 numero 1, 233 numero 1, 234 capoverso 1, 237 numero 1, 240 capoverso 1, 242, 244 capoverso 2, 251 numero 1, 260<sup>bis</sup>–260<sup>sexies</sup>, 264–267, 271, 272 numero 2, 273, 274 numero 1 secondo comma, 301, 305<sup>bis</sup> numero 2, 310, 322<sup>ter</sup>, 322<sup>quater</sup> e 322<sup>septies</sup>;
-- b.[^136] legge federale del 16 dicembre 2005[^137] sugli stranieri e la loro integrazione: articoli 116 capoverso 3 e 118 capoverso 3;
-- c. legge federale del 22 giugno 2001[^138] relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali: articolo 24;
-- d.[^139] legge federale del 13 dicembre 1996[^140] sul materiale bellico: articoli 33 capoverso 2 e 34–35*b*;
-- e. legge federale del 21 marzo 2003[^141] sull’energia nucleare: articoli 88 capoversi 1 e 2, 89 capoversi 1 e 2 e 90 capoverso 1;
-- f.[^142] legge del 3 ottobre 1951[^143] sugli stupefacenti: articoli 19 capoverso 2 e 20 capoverso 2;
-- g. legge del 13 dicembre 1996[^144] sul controllo dei beni a duplice impiego: articolo 14 capoverso 2;
-- h.[^145] legge del 17 giugno 2011[^146] sulla promozione dello sport: articoli 22 capoverso 2 e 25*a* capoverso 3;
-- i.[^147] legge del 20 giugno 1997[^148] sulle armi: articolo 33 capoverso 3;
-- j.[^149] legge del 15 dicembre 2000[^150] sugli agenti terapeutici: articolo 86 capoversi 2 e 3;
-- k.[^151] legge federale del 29 settembre 2017[^152] sui giochi in denaro: articolo 130 capoverso 2 per i reati di cui all’articolo 130 capoverso 1 lettera a;
-- l.[^153] legge federale del 25 settembre 2015[^154] sulle attività informative: articolo 74 capoverso 4.
+- a.[^146] CP[^147]: articoli 111–113, 122, 124, 129, 135, 138–140, 143 capoverso 1, 144 capoverso 3, 144<sup>bis</sup> numero 1 secondo comma e numero 2 secondo comma, 146 capoversi 1 e 2, 147 capoversi 1 e 2, 148, 156, 160, 182–185<sup>bis</sup>, 187, 188 numero 1, 189 capoversi 1 e 3, 190 capoversi 1 e 3, 191, 192 capoverso 1, 195, 196, 197 capoversi 3–5, 221 capoversi 1 e 2, 223 numero 1, 224 capoverso 1, 227 numero 1 primo comma, 228 numero 1 primo comma, 230<sup>bis</sup>, 231, 232 numero 1, 233 numero 1, 234 capoverso 1, 237 numero 1, 240 capoverso 1, 242, 244 capoverso 2, 251 numero 1, 260<sup>bis</sup>–260<sup>sexies</sup>, 264–267, 271, 272 numero 2, 273, 274 numero 1 secondo comma, 301, 305<sup>bis</sup> numero 2, 310, 322<sup>ter</sup>, 322<sup>quater</sup> e 322<sup>septies</sup>;
+- b.[^148] legge federale del 16 dicembre 2005[^149] sugli stranieri e la loro integrazione: articoli 116 capoverso 3 e 118 capoverso 3;
+- c. legge federale del 22 giugno 2001[^150] relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali: articolo 24;
+- d.[^151] legge federale del 13 dicembre 1996[^152] sul materiale bellico: articoli 33 capoverso 2 e 34–35*b*;
+- e. legge federale del 21 marzo 2003[^153] sull’energia nucleare: articoli 88 capoversi 1 e 2, 89 capoversi 1 e 2 e 90 capoverso 1;
+- f.[^154] legge del 3 ottobre 1951[^155] sugli stupefacenti: articoli 19 capoverso 2 e 20 capoverso 2;
+- g. legge del 13 dicembre 1996[^156] sul controllo dei beni a duplice impiego: articolo 14 capoverso 2;
+- h.[^157] legge del 17 giugno 2011[^158] sulla promozione dello sport: articoli 22 capoverso 2 e 25*a* capoverso 3;
+- i.[^159] legge del 20 giugno 1997[^160] sulle armi: articolo 33 capoverso 3;
+- j.[^161] legge del 15 dicembre 2000[^162] sugli agenti terapeutici: articolo 86 capoversi 2 e 3;
+- k.[^163] legge federale del 29 settembre 2017[^164] sui giochi in denaro: articolo 130 capoverso 2 per i reati di cui all’articolo 130 capoverso 1 lettera a;
+- l.[^165] legge federale del 25 settembre 2015[^166] sulle attività informative: articolo 74 capoverso 4.
 
-<sup>3</sup> Se il giudizio di un reato che sottostà alla giurisdizione militare è deferito alla giurisdizione ordinaria, l’inchiesta mascherata può inoltre essere disposta per perseguire i reati di cui all’articolo 70 capoverso 2 della procedura penale militare del 23 marzo 1979[^155].
+<sup>3</sup> Se il giudizio di un reato che sottostà alla giurisdizione militare è deferito alla giurisdizione ordinaria, l’inchiesta mascherata può inoltre essere disposta per perseguire i reati di cui all’articolo 70 capoverso 2 della procedura penale militare del 23 marzo 1979[^167].
 
 ###### Art. 287 Requisiti degli agenti infiltrati
 
@@ -3125,7 +3139,7 @@ Possono essere impiegati quali agenti infiltrati:
 
 ###### Art. 288 Identità fittizia e garanzia dell’anonimato
 
-<sup>1</sup> La polizia assegna un’identità fittizia all’agente infiltrato.[^156]
+<sup>1</sup> La polizia assegna un’identità fittizia all’agente infiltrato.[^168]
 
 <sup>2</sup> Il pubblico ministero può garantire all’agente infiltrato che non rivelerà la sua vera identità nemmeno nell’ambito di un procedimento giudiziario in cui questi compaia come persona informata sui fatti o come testimone.
 
@@ -3191,7 +3205,7 @@ La persona di contatto ha in particolare i compiti seguenti:
 
 ###### Art. 294 Intervento in occasione del perseguimento di reati contro la legge sugli stupefacenti
 
-L’agente infiltrato che agisce nell’ambito di un’inchiesta mascherata approvata non è punibile secondo gli articoli 19 e 20–22 della legge del 3 ottobre 1951[^157] sugli stupefacenti.
+L’agente infiltrato che agisce nell’ambito di un’inchiesta mascherata approvata non è punibile secondo gli articoli 19 e 20–22 della legge del 3 ottobre 1951[^169] sugli stupefacenti.
 
 ###### Art. 295 Importi necessari alla conclusione di una transazione fittizia
 
@@ -3234,7 +3248,7 @@ Con il consenso del giudice dei provvedimenti coercitivi tale comunicazione può
 
 <sup>3</sup> Le persone nei confronti delle quali è stata svolta un’inchiesta mascherata possono interporre reclamo conformemente agli articoli 393–397. Il termine di reclamo decorre dalla ricezione della comunicazione.
 
-### Sezione 5a:[^158] Indagine in incognito
+### Sezione 5a:[^170] Indagine in incognito
 
 ###### Art. 298a Definizione
 
@@ -3330,18 +3344,18 @@ La procedura preliminare è avviata mediante:
 
 <sup>2</sup> Anche la rinuncia alla querela e il suo ritiro richiedono la forma scritta o la forma orale a verbale.
 
-###### Art. 305[^159] Informazione della vittima e annuncio dei casi[^160]
+###### Art. 305[^171] Informazione della vittima e annuncio dei casi[^172]
 
 <sup>1</sup> Durante il primo interrogatorio la polizia e il pubblico ministero informano compiutamente la vittima in merito ai suoi diritti e obblighi nel procedimento penale.
 
 <sup>2</sup>
 
-Nella stessa occasione la polizia e il pubblico ministero informano inoltre la vittima in merito a:[^161]
+Nella stessa occasione la polizia e il pubblico ministero informano inoltre la vittima in merito a:[^173]
 
 - a. l’indirizzo e i compiti dei consultori per le vittime di reati;
 - b. la possibilità di chiedere diverse prestazioni dell’aiuto alle vittime;
 - c. il termine per la presentazione di una domanda d’indennizzo e di riparazione morale;
-- d.[^162] il diritto di cui all’articolo 92*a* CP di chiedere di essere informata sulle decisioni e i fatti relativi all’esecuzione di una pena o di una misura a carico del condannato.
+- d.[^174] il diritto di cui all’articolo 92*a* CP di chiedere di essere informata sulle decisioni e i fatti relativi all’esecuzione di una pena o di una misura a carico del condannato.
 
 <sup>3</sup> La polizia e il pubblico ministero trasmettono a un consultorio il nome e l’indirizzo della vittima se quest’ultima vi acconsente.
 
@@ -3471,7 +3485,7 @@ Il pubblico ministero può sospendere l’istruzione in particolare se:
 
 <sup>1</sup> Se il procedimento concerne reati perseguibili a querela di parte, il pubblico ministero può convocare il querelante e l’imputato a un’udienza di conciliazione. La mancata comparizione del querelante vale quale ritiro della querela.
 
-<sup>2</sup> Se entra in considerazione un’impunità a seguito di riparazione secondo l’articolo 53 CP[^163], il pubblico ministero convoca il danneggiato e l’imputato a un’udienza allo scopo di ottenere la riparazione.
+<sup>2</sup> Se entra in considerazione un’impunità a seguito di riparazione secondo l’articolo 53 CP[^175], il pubblico ministero convoca il danneggiato e l’imputato a un’udienza allo scopo di ottenere la riparazione.
 
 <sup>3</sup> L’avvenuta conciliazione è messa a verbale e l’accordo è firmato dagli interessati. Il pubblico ministero abbandona quindi il procedimento.
 
@@ -3819,7 +3833,7 @@ Chiusa la procedura probatoria, le parti espongono e motivano le loro proposte. 
 
 - a. pubblico ministero;
 - b. accusatore privato;
-- c. terzi colpiti dalla confisca di oggetti pericolosi o valori patrimoniali (art. 69–73 CP[^164]);
+- c. terzi colpiti dalla confisca di oggetti pericolosi o valori patrimoniali (art. 69–73 CP[^176]);
 - d. imputato o suo difensore.
 
 <sup>2</sup> Le parti hanno diritto a una seconda arringa.
@@ -3870,10 +3884,10 @@ Se nell’ambito della procedura preliminare i fatti sono stati ammessi dall’i
 
 - a. una multa;
 - b. una pena pecuniaria non superiore a 180 aliquote giornaliere;
-- c.[^165] ...
+- c.[^177] ...
 - d. una pena detentiva non superiore a sei mesi.
 
-<sup>2</sup> Ciascuna delle pene di cui al capoverso 1 può essere cumulata con una misura di cui agli articoli 66 e 67*e*–73 CP[^166].[^167]
+<sup>2</sup> Ciascuna delle pene di cui al capoverso 1 può essere cumulata con una misura di cui agli articoli 66 e 67*e*–73 CP[^178].[^179]
 
 <sup>3</sup> Le pene di cui al capoverso 1 lettere b–d possono essere cumulate sempre che non risulti una pena detentiva complessiva superiore a sei mesi. Il cumulo con la multa è sempre possibile.
 
@@ -3889,6 +3903,7 @@ Nel decreto d’accusa sono indicati:
 - d. le fattispecie penali realizzate;
 - e. la sanzione;
 - f. la revoca, motivata succintamente, dell’eventuale sospensione condizionale o della liberazione condizionale;
+- f<sup>bis</sup>.[^180] il termine di cancellazione di un eventuale profilo del DNA;
 - g. le conseguenze in materia di spese e indennità;
 - h. gli oggetti e valori patrimoniali dissequestrati o confiscati;
 - i. la possibilità di interporre opposizione e gli effetti di una mancata opposizione;
@@ -4046,7 +4061,7 @@ Il tribunale di primo grado decide liberamente se:
 
 <sup>4</sup> Il giudice offre alle persone e autorità interessate l’opportunità di esprimersi sulla decisione prevista e di presentare istanze e conclusioni.
 
-###### Art. 364a[^168] Carcerazione di sicurezza in vista di una decisione giudiziaria indipendente successiva
+###### Art. 364a[^181] Carcerazione di sicurezza in vista di una decisione giudiziaria indipendente successiva
 
 <sup>1</sup>
 
@@ -4062,7 +4077,7 @@ L’autorità cui compete l’avvio della procedura per l’emanazione di una de
 
 <sup>3</sup> L’autorità competente trasmette quanto prima gli atti corrispondenti, unitamente alla sua richiesta, al giudice cui compete la decisione indipendente successiva.
 
-###### Art. 364b[^169] Carcerazione di sicurezza durante il procedimento giudiziario
+###### Art. 364b[^182] Carcerazione di sicurezza durante il procedimento giudiziario
 
 <sup>1</sup> Chi dirige il procedimento può far arrestare il condannato alle condizioni di cui all’articolo 364*a* capoverso 1.
 
@@ -4147,7 +4162,7 @@ La procedura contumaciale può essere svolta soltanto se:
 
 ###### Art. 372 Presupposti e competenza
 
-<sup>1</sup> Se la prestazione di una cauzione preventiva secondo l’articolo 66 CP[^170] non può essere ordinata nell’ambito del procedimento penale contro l’imputato, è avviata una procedura indipendente.
+<sup>1</sup> Se la prestazione di una cauzione preventiva secondo l’articolo 66 CP[^183] non può essere ordinata nell’ambito del procedimento penale contro l’imputato, è avviata una procedura indipendente.
 
 <sup>2</sup> La prestazione di una cauzione preventiva non è ordinata qualora l’imputato sia incarcerato per pericolo di recidiva o di messa in atto della minaccia proferita.
 
@@ -4155,7 +4170,7 @@ La procedura contumaciale può essere svolta soltanto se:
 
 ###### Art. 373 Procedura
 
-<sup>1</sup> Il pubblico ministero interroga le persone coinvolte e trasmette in seguito gli atti al giudice dei provvedimenti coercitivi. Questi ordina le misure di cui all’articolo 66 CP[^171]. Se è disposta la carcerazione l’interessato può interporre reclamo presso la giurisdizione di reclamo.
+<sup>1</sup> Il pubblico ministero interroga le persone coinvolte e trasmette in seguito gli atti al giudice dei provvedimenti coercitivi. Questi ordina le misure di cui all’articolo 66 CP[^184]. Se è disposta la carcerazione l’interessato può interporre reclamo presso la giurisdizione di reclamo.
 
 <sup>2</sup> Il minacciato dispone degli stessi diritti dell’accusatore privato. In casi motivati, può essere obbligato a prestare una cauzione per le spese procedurali e le indennità.
 
@@ -4169,7 +4184,7 @@ La procedura contumaciale può essere svolta soltanto se:
 
 ###### Art. 374 Presupposti e procedura
 
-<sup>1</sup> Se lʼimputato non è penalmente imputabile e se lʼapplicazione degli articoli 19 capoverso 4 o 263 CP[^172] non entra in considerazione, il pubblico ministero propone per scritto al tribunale di primo grado una misura di cui agli articoli 59–61, 63, 64, 67, 67*b* o 67*e* CP, senza prima abbandonare il procedimento per incapacità penale dellʼimputato.[^173]
+<sup>1</sup> Se lʼimputato non è penalmente imputabile e se lʼapplicazione degli articoli 19 capoverso 4 o 263 CP[^185] non entra in considerazione, il pubblico ministero propone per scritto al tribunale di primo grado una misura di cui agli articoli 59–61, 63, 64, 67, 67*b* o 67*e* CP, senza prima abbandonare il procedimento per incapacità penale dellʼimputato.[^186]
 
 <sup>2</sup>
 
@@ -4243,7 +4258,7 @@ Il pubblico ministero della Confederazione può interporre ricorso contro le dec
 
 <sup>2</sup> L’accusatore privato non può impugnare una decisione riguardo alla sanzione inflitta.
 
-<sup>3</sup> Alla morte dell’imputato, del condannato o dell’accusatore privato, i congiunti giusta l’articolo 110 capoverso 1 CP[^174] sono legittimati, nell’ordine di successibilità, a interporre ricorso o a continuare la procedura di ricorso già avviata dal defunto, purché siano lesi nei loro interessi giuridicamente protetti.
+<sup>3</sup> Alla morte dell’imputato, del condannato o dell’accusatore privato, i congiunti giusta l’articolo 110 capoverso 1 CP[^187] sono legittimati, nell’ordine di successibilità, a interporre ricorso o a continuare la procedura di ricorso già avviata dal defunto, purché siano lesi nei loro interessi giuridicamente protetti.
 
 ###### Art. 383 Cauzione
 
@@ -4520,7 +4535,7 @@ Il tribunale d’appello può trattare l’appello in procedura scritta se:
 - b. sono impugnati soltanto i punti della sentenza relativi agli aspetti civili;
 - c. la sentenza di primo grado concerne unicamente contravvenzioni e nell’appello non si chiede una condanna per un crimine o un delitto;
 - d. sono impugnate soltanto le conseguenze in materia di spese, di indennità e di riparazione del torto morale;
-- e. sono impugnate soltanto misure ai sensi degli articoli 66–73 CP[^175].
+- e. sono impugnate soltanto misure ai sensi degli articoli 66–73 CP[^188].
 
 <sup>2</sup>
 
@@ -4575,9 +4590,9 @@ Chi è aggravato da una sentenza passata in giudicato, da un decreto d’accusa,
 
 <sup>2</sup>
 
-La revisione per violazione della Convenzione europea del 4 novembre 1950[^176] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU) può essere chiesta se:
+La revisione per violazione della Convenzione europea del 4 novembre 1950[^189] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU) può essere chiesta se:
 
-- a.[^177] la Corte europea dei diritti dell’uomo ha accertato con sentenza definitiva (art. 44 CEDU) che la CEDU o i suoi Protocolli sono stati violati oppure ha chiuso la causa con una composizione amichevole (art. 39 CEDU);
+- a.[^190] la Corte europea dei diritti dell’uomo ha accertato con sentenza definitiva (art. 44 CEDU) che la CEDU o i suoi Protocolli sono stati violati oppure ha chiuso la causa con una composizione amichevole (art. 39 CEDU);
 - b. un’indennità non è atta a compensare le conseguenze della violazione; e
 - c. la revisione è necessaria per porre fine alla violazione.
 
@@ -4694,7 +4709,7 @@ Sono ritenute disborsi in particolare le spese per:
 
 <sup>1</sup> Le spese procedurali sono sostenute dalla Confederazione o dal Cantone che ha condotto il procedimento; sono fatte salve disposizioni derogatorie del presente Codice.
 
-<sup>2</sup> e<sup>3</sup> …[^178]
+<sup>2</sup> e<sup>3</sup> …[^191]
 
 ###### Art. 424 Calcolo ed emolumenti
 
@@ -4875,7 +4890,7 @@ Le sentenze e le altre decisioni che concludono il procedimento contro le quali 
 
 ###### Art. 439 Esecuzione delle pene e delle misure
 
-<sup>1</sup> La Confederazione e i Cantoni designano le autorità competenti per l’esecuzione delle pene e delle misure e stabiliscono la relativa procedura; sono fatte salve le norme speciali previste nel presente Codice e nel CP[^179].
+<sup>1</sup> La Confederazione e i Cantoni designano le autorità competenti per l’esecuzione delle pene e delle misure e stabiliscono la relativa procedura; sono fatte salve le norme speciali previste nel presente Codice e nel CP[^192].
 
 <sup>2</sup> L’autorità d’esecuzione emette un ordine d’esecuzione.
 
@@ -4914,7 +4929,7 @@ Entro cinque giorni dall’incarcerazione, l’autorità d’esecuzione sottopon
 
 ###### Art. 442 Esecuzione delle decisioni concernenti le spese procedurali e le altre prestazioni finanziarie
 
-<sup>1</sup> Le spese procedurali, le pene pecuniarie, le multe e le altre prestazioni finanziarie da fornire nell’ambito del procedimento penale sono riscosse conformemente alle disposizioni della legge federale dell’11 aprile 1889[^180] sull’esecuzione e sul fallimento.
+<sup>1</sup> Le spese procedurali, le pene pecuniarie, le multe e le altre prestazioni finanziarie da fornire nell’ambito del procedimento penale sono riscosse conformemente alle disposizioni della legge federale dell’11 aprile 1889[^193] sull’esecuzione e sul fallimento.
 
 <sup>2</sup> Le pretese per spese procedurali si prescrivono in dieci anni a decorrere dal giudicato della decisione sulle spese. L’interesse moratorio è del 5 per cento.
 
@@ -4924,7 +4939,7 @@ Entro cinque giorni dall’incarcerazione, l’autorità d’esecuzione sottopon
 
 ###### Art. 443 Esecuzione delle sentenze penali quanto agli aspetti civili
 
-Nella misura in cui concernono pretese civili, le sentenze sono eseguite conformemente alla procedura civile vigente nel luogo dell’esecuzione e alla legge federale dell’11 aprile 1889[^181] sull’esecuzione e sul fallimento.
+Nella misura in cui concernono pretese civili, le sentenze sono eseguite conformemente alla procedura civile vigente nel luogo dell’esecuzione e alla legge federale dell’11 aprile 1889[^194] sull’esecuzione e sul fallimento.
 
 ###### Art. 444 Pubblicazioni ufficiali
 
@@ -5008,7 +5023,7 @@ All’opposizione contro i decreti d’accusa si applica per analogia l’artico
 
 Sino alla chiusura del procedimento di primo grado, i procedimenti su azione penale privata secondo il diritto cantonale anteriore pendenti dinanzi a un giudice di primo grado al momento dell’entrata in vigore del presente Codice sono continuati secondo il diritto anteriore dal medesimo giudice.
 
-### Sezione 5:[^182] Disposizione transitoria della modifica del 28 settembre 2012
+### Sezione 5:[^195] Disposizione transitoria della modifica del 28 settembre 2012
 
 ###### Art. 456a
 
@@ -5022,7 +5037,7 @@ Nei procedimenti pendenti al momento dell’entrata in vigore della modifica del
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:[^183] 1° gennaio 2011
+Data dell’entrata in vigore:[^196] 1° gennaio 2011
 
 Allegato 1
 
@@ -5034,14 +5049,14 @@ I
 
 Sono abrogate:
 
-- 1. la legge federale del 15 giugno 1934[^184] sulla procedura penale;
-- 2. la legge federale del 20 giugno 2003[^185] sull’inchiesta mascherata.
+- 1. la legge federale del 15 giugno 1934[^197] sulla procedura penale;
+- 2. la legge federale del 20 giugno 2003[^198] sull’inchiesta mascherata.
 
 II
 
 Le leggi federali qui appresso sono modificate come segue:
 
-…[^186]
+…[^199]
 
 Allegato 2
 
@@ -5049,9 +5064,9 @@ Allegato 2
 
 # Disposizioni di coordinamento con altri nuovi atti normativi
 
-## 1. Coordinamento dell’art. 305 cpv. 2 lett. b del Codice di procedura penale con la nuova legge concernente l’aiuto alle vittime di reati[^187]
+## 1. Coordinamento dell’art. 305 cpv. 2 lett. b del Codice di procedura penale con la nuova legge concernente l’aiuto alle vittime di reati[^200]
 
-*Indipendentemente dal fatto che entri prima in vigore la legge federale del 23 marzo 2007*[^188]*concernente l’aiuto alle vittime di reati (nuova LAV) o il Codice di procedura penale del 5 ottobre 2007* *(CPP), alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, l’ar**ticolo 305 capoverso 2 lettera b del presente Codice avrà il seguente tenore:*
+*Indipendentemente dal fatto che entri prima in vigore la legge federale del 23 marzo 2007*[^201]*concernente l’aiuto alle vittime di reati (nuova LAV) o il Codice di procedura penale del 5 ottobre 2007* *(CPP), alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, l’ar**ticolo 305 capoverso 2 lettera b del presente Codice avrà il seguente tenore:*
 
 …
 
@@ -5061,13 +5076,13 @@ Allegato 2
 
 ## 3. Coordinamento della procedura penale militare (allegato 1 n. 12 CPP) con la nuova LAV
 
-*Indipendentemente dal fatto che entri prima in vigore la nuova LAV o il CPP, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, gli ar**ticoli 84a, 104 capoverso 3 e 118 capoverso 2 della procedura penale militare del 23 marzo 1979*[^189]*nel tenore del numero 12 dell’allegato 1 CPP risulteranno modificate come segue:*
+*Indipendentemente dal fatto che entri prima in vigore la nuova LAV o il CPP, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, gli ar**ticoli 84a, 104 capoverso 3 e 118 capoverso 2 della procedura penale militare del 23 marzo 1979*[^202]*nel tenore del numero 12 dell’allegato 1 CPP risulteranno modificate come segue:*
 
 …
 
 ## Coordinamento della presente modifica del Codice di procedura penale con il decreto federale del 18 dicembre 2015 che approva e traspone nel diritto svizzero la Convenzione internazionale per la protezione di tutte le persone dalla sparizione forzata, allegato 2 numero 2 (Codice di procedura penale)
 
-*Indipendentemente dal fatto che entri prima in vigore la presente modifica del Codice di procedura penale o la modifica del 18 dicembre 2015*[^190]*, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due modi**fiche l’articolo 269 capoverso 2 lettera a del Codice di procedura penale avrà il tenore seguente:*
+*Indipendentemente dal fatto che entri prima in vigore la presente modifica del Codice di procedura penale o la modifica del 18 dicembre 2015*[^203]*, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due modi**fiche l’articolo 269 capoverso 2 lettera a del Codice di procedura penale avrà il tenore seguente:*
 
 *...*
 
@@ -5148,116 +5163,129 @@ Allegato 2
 [^75]: RS 311.0
 [^76]: RS 311.0
 [^77]: Nuovo testo giusta il n. III della LF del 30 set. 2011, in vigore dal 1° lug. 2012 (RU 2012 2575; FF 2010 4941 4967).
-[^78]: RS 363
-[^79]: Nuovo testo giusta l’all. 1 n. 5 della L del 17 giu. 2016 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 600; FF 2014 4929).
-[^80]: RS 363
-[^81]: Nuovo testo giusta il n. I 6 della LF del 28 set. 2012 che adegua disposizioni di diritto procedurale sul segreto professionale degli avvocati, in vigore dal 1° mag. 2013 (RU 2013 847; FF 2011 7255).
-[^82]: Introdotta dal n. I 6 della LF del 28 set. 2012 che adegua disposizioni di diritto procedurale sul segreto professionale degli avvocati, in vigore dal 1° mag. 2013 (RU 2013 847; FF 2011 7255).
-[^83]: RS 935.61
-[^84]: RS 311.0
-[^85]: RS 281.1
-[^86]: RS 281.1
-[^87]: Nuovo testo giusta il n. I 12 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^88]: RS 311.0
-[^89]: Nuovo testo giusta l’all. n. II 7 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
-[^90]: RS 142.20
-[^91]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
-[^92]: RS 211.221.31
-[^93]: Nuovo testo giusta il n. II della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^94]: RS 514.51
-[^95]: RS 732.1
-[^96]: Correzione della Commissione di redazione dell’AF dell’AF del 19 set. 2011, pubblicata il 4 ott. 2011 (RU 2011 4487).
-[^97]: RS 812.121
-[^98]: RS 814.01
-[^99]: RS 946.202
-[^100]: Introdotto dall’art. 34 n. 2 della L del 17 giu. 2011 sulla promozione dello sport (RU 2012 3953; FF 2009 7113). Nuovo testo giusta l’all. n. II 2 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
-[^101]: RS 415.0
-[^102]: Introdotta dal n. II 4 della LF del 28 set. 2012 (RU 2013 1103; FF 2011 6109). Nuovo testo giusta l’all. n. 4 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^103]: RS 958.1
-[^104]: Introdotta dall’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
-[^105]: RS 514.54
-[^106]: Introdotta dall’all. n. 1 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2749).
-[^107]: RS 812.21
-[^108]: Introdotta dall’all. n. II 2 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
-[^109]: RS 935.51
-[^110]: Introdotta dall’all. n. II 3 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
-[^111]: RS 121
-[^112]: RS 322.1
-[^113]: Introdotto dall’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
-[^114]: Introdotto dall’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
-[^115]: Introdotto dall’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
-[^116]: Nuovo testo giusta l’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
-[^117]: Nuovo testo giusta l’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
-[^118]: Nuovo testo giusta l’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
-[^119]: Nuovo testo giusta l’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
-[^120]: Nuovo testo giusta l’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
-[^121]: Nuovo testo giusta l’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
-[^122]: RS 780.1
-[^123]: Nuovo testo giusta il n. I 12 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^124]: RS 780.1
-[^125]: Nuovo testo giusta l’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
-[^126]: Nuovo testo giusta l’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
-[^127]: RS 780.1
-[^128]: Introdotto dall’all. n. II 7 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, (RU 2010 3267;FF 2008 7093). Nuovo testo giusta l’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
-[^129]: Nuovo testo giusta l’all. n. II 7 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
+[^78]: Introdotto dall’all. 1 n. 2 della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
+[^79]: RS 363
+[^80]: Introdotto dall’all. 1 n. 2 della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
+[^81]: Nuovo testo giusta l’all. 1 n. 2 della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
+[^82]: Introdotto dall’all. 1 n. 2 della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
+[^83]: RS 311.0
+[^84]: RS 363
+[^85]: Introdotto dall’all. 1 n. 2 della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
+[^86]: Introdotto dall’all. 1 n. 2 della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
+[^87]: RS 311.0
+[^88]: RS 363
+[^89]: RS 363
+[^90]: Nuovo testo giusta l’all. 1 n. 5 della L del 17 giu. 2016 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 600; FF 2014 4929).
+[^91]: RS 363
+[^92]: Nuovo testo giusta l’all. 1 n. 2 della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
+[^93]: Nuovo testo giusta il n. I 6 della LF del 28 set. 2012 che adegua disposizioni di diritto procedurale sul segreto professionale degli avvocati, in vigore dal 1° mag. 2013 (RU 2013 847; FF 2011 7255).
+[^94]: Introdotta dal n. I 6 della LF del 28 set. 2012 che adegua disposizioni di diritto procedurale sul segreto professionale degli avvocati, in vigore dal 1° mag. 2013 (RU 2013 847; FF 2011 7255).
+[^95]: RS 935.61
+[^96]: RS 311.0
+[^97]: RS 281.1
+[^98]: RS 281.1
+[^99]: Nuovo testo giusta il n. I 12 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^100]: RS 311.0
+[^101]: Nuovo testo giusta l’all. n. II 7 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
+[^102]: RS 142.20
+[^103]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
+[^104]: RS 211.221.31
+[^105]: Nuovo testo giusta il n. II della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^106]: RS 514.51
+[^107]: RS 732.1
+[^108]: Correzione della Commissione di redazione dell’AF dell’AF del 19 set. 2011, pubblicata il 4 ott. 2011 (RU 2011 4487).
+[^109]: RS 812.121
+[^110]: RS 814.01
+[^111]: RS 946.202
+[^112]: Introdotto dall’art. 34 n. 2 della L del 17 giu. 2011 sulla promozione dello sport (RU 2012 3953; FF 2009 7113). Nuovo testo giusta l’all. n. II 2 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
+[^113]: RS 415.0
+[^114]: Introdotta dal n. II 4 della LF del 28 set. 2012 (RU 2013 1103; FF 2011 6109). Nuovo testo giusta l’all. n. 4 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^115]: RS 958.1
+[^116]: Introdotta dall’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
+[^117]: RS 514.54
+[^118]: Introdotta dall’all. n. 1 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2749).
+[^119]: RS 812.21
+[^120]: Introdotta dall’all. n. II 2 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
+[^121]: RS 935.51
+[^122]: Introdotta dall’all. n. II 3 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
+[^123]: RS 121
+[^124]: RS 322.1
+[^125]: Introdotto dall’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
+[^126]: Introdotto dall’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
+[^127]: Introdotto dall’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
+[^128]: Nuovo testo giusta l’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
+[^129]: Nuovo testo giusta l’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
 [^130]: Nuovo testo giusta l’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
-[^131]: Correzione della Commissione di redazione dell’AF del 20 feb. 2013, pubblicata il 12 mar. 2013 (RU 2013 807).
-[^132]: Originario avanti art. 286.
-[^133]: Introdotto dal n. I della LF del 14 dic. 2012 sull’inchiesta mascherata e l’indagine in incognito, in vigore dal 1° mag. 2013 (RU 2013 1051; FF 2012 4939 4955).
-[^134]: Nuovo testo giusta il n. I 12 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^135]: RS 311.0
-[^136]: Nuovo testo giusta l’all. n. II 7 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
-[^137]: RS 142.20
-[^138]: RS 211.221.31
-[^139]: Nuovo testo giusta il n. II della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^140]: RS 514.51
-[^141]: RS 732.1
-[^142]: Correzione della Commissione di redazione dell’AF del 19 set. 2011, pubblicata il 4 ott. 2011 (RU 2011 4487).
-[^143]: RS 812.121
-[^144]: RS 946.202
-[^145]: Introdotto dall’art. 34 n. 2 della L del 17 giu. 2011 sulla promozione dello sport (RU 2012 3953; FF 2009 7113). Nuovo testo giusta l’all. n. II 2 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
-[^146]: RS 415.0
-[^147]: Introdotta dall’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
-[^148]: RS 514.54
-[^149]: Introdotta dall’all. n. 1 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2749).
-[^150]: RS 812.21
-[^151]: Introdotta dall’all. n. II 2 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
-[^152]: RS 935.51
-[^153]: Introdotta dall’all. n. II 3 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
-[^154]: RS 121
-[^155]: RS 322.1
-[^156]: Nuovo testo giusta il n. I della LF del 14 dic. 2012 sull’inchiesta mascherata e l’indagine in incognito, in vigore dal 1° mag. 2013 (RU 2013 1051; FF 2012 4939 4955).
-[^157]: RS 812.121
-[^158]: Introdotta dal n. I della LF del 14 dic. 2012 sull’inchiesta mascherata e l’indagine in incognito, in vigore dal 1° mag. 2013 (RU 2013 1051; FF 2012 4939 4955).
-[^159]: Nuovo testo giusta l’all. n. II 7 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
-[^160]: Nuovo testo giusta il n. I 3 della LF del 26 set. 2014 sul diritto d’informazione delle vittime di reati, in vigore dal 1° gen. 2016 (RU 2015 1623; FF 2014 833 855).
-[^161]: Nuovo testo giusta il n. I 3 della LF del 26 set. 2014 sul diritto d’informazione delle vittime di reati, in vigore dal 1° gen. 2016 (RU 2015 1623; FF 2014 833 855).
-[^162]: Introdotta dal n. I 3 della LF del 26 set. 2014 sul diritto d’informazione delle vittime di reati, in vigore dal 1° gen. 2016 (RU 2015 1623; FF 2014 833 855).
-[^163]: RS 311.0
-[^164]: RS 311.0
-[^165]: Abrogata dall’all. n. 3 della LF del 19 giu. 2015 (Modifica della disciplina delle sanzioni), con effetto dal 1° gen. 2018 (RU 2016 1249; FF 2012 4181).
-[^166]: RS 311.0
-[^167]: Nuovo testo giusta l’all. n. 5 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
-[^168]: Introdotto dal n. I della LF del 25 set. 2020 (Carcerazione di sicurezza nel quadro di una procedura indipendente successiva), in vigore dal 1° mar. 2021 (RU 2021 75; FF 2019 5523).
-[^169]: Introdotto dal n. I della LF del 25 set. 2020 (Carcerazione di sicurezza nel quadro di una procedura indipendente successiva), in vigore dal 1° mar. 2021 (RU 2021 75; FF 2019 5523).
-[^170]: RS 311.0
-[^171]: RS 311.0
-[^172]: RS 311.0
-[^173]: Nuovo testo giusta l’all. n. 1 della LF del 13 dic. 2013 sull’interdizione di esercitare unʼattività e sul divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015 (RU 2014 2055;FF 2012 7765).
-[^174]: RS 311.0
+[^131]: Nuovo testo giusta l’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
+[^132]: Nuovo testo giusta l’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
+[^133]: Nuovo testo giusta l’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
+[^134]: RS 780.1
+[^135]: Nuovo testo giusta il n. I 12 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^136]: RS 780.1
+[^137]: Nuovo testo giusta l’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
+[^138]: Nuovo testo giusta l’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
+[^139]: RS 780.1
+[^140]: Introdotto dall’all. n. II 7 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, (RU 2010 3267;FF 2008 7093). Nuovo testo giusta l’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
+[^141]: Nuovo testo giusta l’all. n. II 7 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
+[^142]: Nuovo testo giusta l’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
+[^143]: Correzione della Commissione di redazione dell’AF del 20 feb. 2013, pubblicata il 12 mar. 2013 (RU 2013 807).
+[^144]: Originario avanti art. 286.
+[^145]: Introdotto dal n. I della LF del 14 dic. 2012 sull’inchiesta mascherata e l’indagine in incognito, in vigore dal 1° mag. 2013 (RU 2013 1051; FF 2012 4939 4955).
+[^146]: Nuovo testo giusta il n. I 12 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^147]: RS 311.0
+[^148]: Nuovo testo giusta l’all. n. II 7 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
+[^149]: RS 142.20
+[^150]: RS 211.221.31
+[^151]: Nuovo testo giusta il n. II della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^152]: RS 514.51
+[^153]: RS 732.1
+[^154]: Correzione della Commissione di redazione dell’AF del 19 set. 2011, pubblicata il 4 ott. 2011 (RU 2011 4487).
+[^155]: RS 812.121
+[^156]: RS 946.202
+[^157]: Introdotto dall’art. 34 n. 2 della L del 17 giu. 2011 sulla promozione dello sport (RU 2012 3953; FF 2009 7113). Nuovo testo giusta l’all. n. II 2 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
+[^158]: RS 415.0
+[^159]: Introdotta dall’all. n. II 1 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
+[^160]: RS 514.54
+[^161]: Introdotta dall’all. n. 1 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2749).
+[^162]: RS 812.21
+[^163]: Introdotta dall’all. n. II 2 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
+[^164]: RS 935.51
+[^165]: Introdotta dall’all. n. II 3 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
+[^166]: RS 121
+[^167]: RS 322.1
+[^168]: Nuovo testo giusta il n. I della LF del 14 dic. 2012 sull’inchiesta mascherata e l’indagine in incognito, in vigore dal 1° mag. 2013 (RU 2013 1051; FF 2012 4939 4955).
+[^169]: RS 812.121
+[^170]: Introdotta dal n. I della LF del 14 dic. 2012 sull’inchiesta mascherata e l’indagine in incognito, in vigore dal 1° mag. 2013 (RU 2013 1051; FF 2012 4939 4955).
+[^171]: Nuovo testo giusta l’all. n. II 7 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
+[^172]: Nuovo testo giusta il n. I 3 della LF del 26 set. 2014 sul diritto d’informazione delle vittime di reati, in vigore dal 1° gen. 2016 (RU 2015 1623; FF 2014 833 855).
+[^173]: Nuovo testo giusta il n. I 3 della LF del 26 set. 2014 sul diritto d’informazione delle vittime di reati, in vigore dal 1° gen. 2016 (RU 2015 1623; FF 2014 833 855).
+[^174]: Introdotta dal n. I 3 della LF del 26 set. 2014 sul diritto d’informazione delle vittime di reati, in vigore dal 1° gen. 2016 (RU 2015 1623; FF 2014 833 855).
 [^175]: RS 311.0
-[^176]: RS 0.101
-[^177]: Nuovo testo giusta l’all. n. 3 della LF del 1° ott. 2021, in vigore dal 1° lug. 2022 (RU 2022 289; FF 2021 300, 889).
-[^178]: Abrogati dall’all. n. II 7 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, con effetto dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
-[^179]: RS 311.0
-[^180]: RS 281.1
-[^181]: RS 281.1
-[^182]: Introdotta dal n. I 2 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055).
-[^183]: DCF del 31 mar. 2010.
-[^184]: [CS 3 286; RU 1971 777 n. III 4; 1974 1857 all. n. 2; 1978 688 art. 88 n. 4; 1979 1170; 1992 288 all. n. 15, 2465 all. n. 2; 1993 1993; 1997 2465 all. n. 7; 2000 505 n. I 3, 2719 n. II 3, 2725n. II; 2001 118 n. I 3, 3071 n. II 1, 3096 all. n. 2, 3308; 2003 2133 all. n. 9; 2004 1633 n. I 4; 2005 5685 all. n. 19; 2006 1205 all. n. 10; 2007 6087; 2008 1607 all. n. 1, 4989 all. 1 n. 6, 5463 all. n. 3; 2009 6605 all. n. II 3]
-[^185]: [RU 2004 1409; 2006 2197 all. n. 29, 5437 art. 2 n. 2; 2007 5437 all. n. II 6]
-[^186]: Le mod. possono essere consultate alla RU 2010 1881.
-[^187]: La nuova LAV è entrata in vigore il 1° gen. 2009.
-[^188]: RS 312.5
-[^189]: RS 322.0
-[^190]: RU 2016 4687
+[^176]: RS 311.0
+[^177]: Abrogata dall’all. n. 3 della LF del 19 giu. 2015 (Modifica della disciplina delle sanzioni), con effetto dal 1° gen. 2018 (RU 2016 1249; FF 2012 4181).
+[^178]: RS 311.0
+[^179]: Nuovo testo giusta l’all. n. 5 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
+[^180]: Introdotta dall’all. 1 n. 2 della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
+[^181]: Introdotto dal n. I della LF del 25 set. 2020 (Carcerazione di sicurezza nel quadro di una procedura indipendente successiva), in vigore dal 1° mar. 2021 (RU 2021 75; FF 2019 5523).
+[^182]: Introdotto dal n. I della LF del 25 set. 2020 (Carcerazione di sicurezza nel quadro di una procedura indipendente successiva), in vigore dal 1° mar. 2021 (RU 2021 75; FF 2019 5523).
+[^183]: RS 311.0
+[^184]: RS 311.0
+[^185]: RS 311.0
+[^186]: Nuovo testo giusta l’all. n. 1 della LF del 13 dic. 2013 sull’interdizione di esercitare unʼattività e sul divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015 (RU 2014 2055;FF 2012 7765).
+[^187]: RS 311.0
+[^188]: RS 311.0
+[^189]: RS 0.101
+[^190]: Nuovo testo giusta l’all. n. 3 della LF del 1° ott. 2021, in vigore dal 1° lug. 2022 (RU 2022 289; FF 2021 300, 889).
+[^191]: Abrogati dall’all. n. II 7 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, con effetto dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
+[^192]: RS 311.0
+[^193]: RS 281.1
+[^194]: RS 281.1
+[^195]: Introdotta dal n. I 2 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055).
+[^196]: DCF del 31 mar. 2010.
+[^197]: [CS 3 286; RU 1971 777 n. III 4; 1974 1857 all. n. 2; 1978 688 art. 88 n. 4; 1979 1170; 1992 288 all. n. 15, 2465 all. n. 2; 1993 1993; 1997 2465 all. n. 7; 2000 505 n. I 3, 2719 n. II 3, 2725n. II; 2001 118 n. I 3, 3071 n. II 1, 3096 all. n. 2, 3308; 2003 2133 all. n. 9; 2004 1633 n. I 4; 2005 5685 all. n. 19; 2006 1205 all. n. 10; 2007 6087; 2008 1607 all. n. 1, 4989 all. 1 n. 6, 5463 all. n. 3; 2009 6605 all. n. II 3]
+[^198]: [RU 2004 1409; 2006 2197 all. n. 29, 5437 art. 2 n. 2; 2007 5437 all. n. II 6]
+[^199]: Le mod. possono essere consultate alla RU 2010 1881.f
+[^200]: La nuova LAV è entrata in vigore il 1° gen. 2009.
+[^201]: RS 312.5
+[^202]: RS 322.0
+[^203]: RU 2016 4687

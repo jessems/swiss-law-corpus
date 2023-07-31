@@ -5,20 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/267"
 title: "Swiss Criminal Procedure Code of 5 October 2007 (Criminal Procedure Code, CrimPC)"
 short: "CrimPC"
 lang: "en"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20230701/en/xml/fedlex-data-admin-ch-eli-cc-2010-267-20230701-en-xml-3.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20230801/en/xml/fedlex-data-admin-ch-eli-cc-2010-267-20230801-en-xml-4.xml"
 format: "akn"
 ---
 
 312.0
 
-English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
+English is not an official language of the Swiss Confederation. This translation is provided for information purposes only, has no legal force and may not be relied on in legal proceedings.
 
 Swiss Criminal Procedure Code
 
 (Criminal Procedure Code, CrimPC)
 
-of 5 October 2007 (Status as of 1 July 2023)
+of 5 October 2007 (Status as of 1 August 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -676,7 +676,7 @@ The Confederation and the cantons may regulate the accreditation and rights and 
 
 <sup>2</sup> The director of proceedings may require private claimants and other persons involved in the proceedings and their legal agents, under caution as to Article 292 SCC[^20], to maintain confidentiality with regard to the proceedings and the persons concerned if the object of the proceedings or a private interest so requires. A time limit must be placed on this obligation.
 
-###### Art. 74 Information to thepublic
+###### Art. 74 Provision of information to thepublic
 
 <sup>1</sup>
 
@@ -2550,7 +2550,7 @@ The warrant shall indicate:
 
 ###### Art. 243 Accidental finds
 
-<sup>1</sup> Evidence or property found that is not connected with the offence under investigation but which appears to relate to a different offence shall be secured.
+<sup>1</sup> Forensic evidence or items found that are not connected with the offence under investigation but which appears to relate to a different offence shall be secured.
 
 <sup>2</sup> The property shall be handed over with a report thereon to the director of proceedings, who shall decide on the further course of action.
 
@@ -2607,7 +2607,7 @@ If it files a request for the removal of the seals, the following courts shall i
 
 ###### Art. 249 Principle
 
-Persons and property may only be searched without consent if it is suspected that forensic evidence or property or assets that must be seized may be found.
+Persons and property may only be searched without consent if it is suspected that forensic evidence or items or assets that must be seized may be found.
 
 ###### Art. 250 Conduct
 
@@ -2654,11 +2654,13 @@ If it appears necessary in for the proper investigation of an offence, the exhum
 
 ## Chapter 5 DNA Analyses
 
+### Section 1 DNA Profiles[^78]
+
 ###### Art. 255 General requirements
 
 <sup>1</sup>
 
-In order to investigate a felony or a misdemeanour, a sample may be taken to create a DNA profile from:
+In order to investigate a felony or a misdemeanour, a sample may be taken to create a DNA profile of:
 
 - a. the accused;
 - b. other persons, in particular victims or persons entitled to be present at the place of commission, insofar as this is necessary to distinguish their biological material from that of the accused;
@@ -2672,9 +2674,13 @@ The police may order:
 - a. a sample to be taken from persons by non-invasive methods;
 - b. the creation of a DNA profile from biological material relevant to the offence.
 
-###### Art. 256 Mass testing
+<sup>3</sup> If it is only possible to create the Y-DNA profile from biological material relevant to the offence, the public prosecutor may when investigating a felony order its comparison with data in the information system in accordance with Article 10 of the DNA Profiling Act of 20 June 2003[^79].[^80]
 
-In an investigation into a felony, the compulsory measures court may at the request of the public prosecutor order that samples be taken to create DNA profiles from persons who display specific characteristics established as being relevant to the commission of the offence.
+###### Art. 256[^81] Mass testing
+
+<sup>1</sup> In an investigation into a felony, the compulsory measures court may at the request of the public prosecutor order that samples be taken to create DNA profiles from persons who display specific characteristics established as being relevant to the commission of the offence. The group of persons to be investigated may be more strictly defined by means of phenotyping in accordance with Article 258*b*.
+
+<sup>2</sup> If the profile comparison in accordance with paragraph 1 does not produce a match, the compulsory measures court may, at the request of the public prosecutor, order that a familial relationship with the person to whom forensic evidence pertains be used as a basis for further investigations.
 
 ###### Art. 257 Convicted persons
 
@@ -2688,9 +2694,19 @@ The court may in its judgment order that a sample be taken to create a DNA profi
 
 Where invasive methods are used to take samples, the sample shall be taken by a doctor or another medical specialist.
 
+###### Art. 258a[^82] Familial searches
+
+In order to investigate a felony under Articles 111−113, 118 paragraph 2, 122, 124, 140, 156 numbers 2−4, 182, 184, 185, 187, 189 paragraphs 1 and 3, 190 paragraphs 1 and 3, 191, 260<sup>ter</sup> or 264−264*l* SCC[^83], a familial DNA search may be ordered in accordance with Article 2*a* of the DNA Profiling Act of 20 June 2003[^84], provided the investigative measures up to that point have been unsuccessful or the investigation would otherwise have no prospect of success or would be made disproportionately more difficult.
+
+### Section 2 Phenotyping[^85]
+
+###### Art. 258b[^86] Phenotyping
+
+Phenotyping in accordance with Article 2*b*of the DNA Profiling Act of 20 June 2003[^87] may be ordered when investigating felonies under the following Articles: Articles 111−113, 118 paragraph 2, 122, 124, 140, 156 numbers 2−4, 182, 184, 185, 187, 189 paragraphs 1 and 3, 190 paragraphs 1 and 3, 191, 260<sup>ter</sup> or 264−264*l*SCC[^88].
+
 ###### Art. 259 Application of the DNA Profiling Act
 
-The DNA Profiling Act of 20 June 2003[^78] also applies.
+The DNA Profiling Act of 20 June 2003[^89] also applies.
 
 ## Chapter 6 Recording Identification Data, Handwriting and Voice Samples
 
@@ -2704,14 +2720,14 @@ The DNA Profiling Act of 20 June 2003[^78] also applies.
 
 <sup>4</sup> If the person concerned refuses to accept the police order, the public prosecutor shall decide.
 
-###### Art. 261[^79] Retention and use of identifying documents
+###### Art. 261[^90] Retention and use of identifying documents
 
 <sup>1</sup>
 
 Documents that identify the accused may be retained outside the case file and, in the event of a reasonable suspicion that a new offence has been committed, may also be used:
 
-- a. until the expiry the time limits for the deletion of DNA profiles in accordance with Articles 16–18 of the DNA Profiles Act of 20 June 2003[^80]; or
-- b. in the event of a conviction for a contravention: for up to five years after payment of a fine or after completion of the corresponding alternative custodial sentence.
+- a. until the expiry the time limits for the deletion of DNA profiles in accordance with Articles 16–18 of the DNA Profiles Act of 20 June 2003[^91]; or
+- b.[^92] in the event of a conviction for a contravention: for five years from the date of the judgment, provided the judgment is final.
 
 <sup>2</sup> Documents identifying persons other than the accused must be destroyed as soon as the proceedings against the accused have been concluded or abandoned or it has been decided not to bring proceedings.
 
@@ -2748,8 +2764,8 @@ The following items may not be seized irrespective of their location and of when
 
 - a. documents used in communications between the accused and his or her defence lawyer;
 - b. personal records and correspondence belonging to the accused if the interest in protecting his or her privacy outweighs the interest in prosecution;
-- c.[^81] items and documents used in communications between the accused and persons who may refuse to testify in accordance with Articles 170–173 and who are not accused of an offence relating to the same case;
-- d.[^82] items and documents used in communications between another person and his or her lawyer provided the lawyer is entitled to represent clients before Swiss courts in accordance with the Lawyers Act of 23 June 2000[^83] and is not accused an offence relating to the same case.
+- c.[^93] items and documents used in communications between the accused and persons who may refuse to testify in accordance with Articles 170–173 and who are not accused of an offence relating to the same case;
+- d.[^94] items and documents used in communications between another person and his or her lawyer provided the lawyer is entitled to represent clients before Swiss courts in accordance with the Lawyers Act of 23 June 2000[^95] and is not accused an offence relating to the same case.
 
 <sup>2</sup> The restrictions in accordance with paragraph 1 do not apply to items and assets that must be seized with a view to their return to the person suffering harm or their forfeiture.
 
@@ -2770,7 +2786,7 @@ The following persons are not required to hand over items or assets:
   - 1. could be held liable under criminal law or
   - 2. could be held liable under civil law and if their interest in protection outweighs the interest in prosecution.
 
-<sup>3</sup> The criminal justice authority may demand that the person obliged to hand over items or assets does so, may fix a deadline, and notify him or her that in the event of non-compliance the penalties mentioned in Article 292 SCC[^84] or a fixed penalty fine may be imposed.
+<sup>3</sup> The criminal justice authority may demand that the person obliged to hand over items or assets does so, may fix a deadline, and notify him or her that in the event of non-compliance the penalties mentioned in Article 292 SCC[^96] or a fixed penalty fine may be imposed.
 
 <sup>4</sup> Compulsory measures are only permitted if the person concerned refuses to hand over the items or assets or if it may be assumed that a demand to hand over the items or assets may prejudice the success of the measure.
 
@@ -2784,7 +2800,7 @@ The following persons are not required to hand over items or assets:
 
 <sup>4</sup> The seizure of a debt shall be notified to the debtor, who shall be advised that repayment to the creditor will not settle the debt.
 
-<sup>5</sup> Property that is subject to rapid depreciation or requires expensive maintenance, as well as securities or other assets with a stock exchange or market price may be sold immediately in accordance with the Federal Act of 11 April 1889[^85] on Debt Enforcement and Bankruptcy (DEBA). The proceeds shall be seized.
+<sup>5</sup> Property that is subject to rapid depreciation or requires expensive maintenance, as well as securities or other assets with a stock exchange or market price may be sold immediately in accordance with the Federal Act of 11 April 1889[^97] on Debt Enforcement and Bankruptcy (DEBA). The proceeds shall be seized.
 
 <sup>6</sup> The Federal Council shall regulate the investment of seized assets.
 
@@ -2813,7 +2829,7 @@ Assets belonging to the accused may be seized to the extent that is anticipated 
 
 <sup>2</sup> The criminal justice authority shall take account of the financial circumstances of the accused and his or her family when deciding on seizure.
 
-<sup>3</sup> Exempted from seizure are assets that may not be seized in accordance with Articles 92–94 DEBA[^86].
+<sup>3</sup> Exempted from seizure are assets that may not be seized in accordance with Articles 92–94 DEBA[^98].
 
 ## Chapter 8 Covert Surveillance Measures
 
@@ -2833,24 +2849,24 @@ The public prosecutor may arrange for post and telecommunications to be monitore
 
 Surveillance may be ordered in the investigation of the offences under the following Articles:
 
-- a.[^87] SCC: Articles 111–113, 115, 118 paragraph 2, 122, 124, 127, 129, 135, 138–140, 143, 144 paragraph 3, 144<sup>bis</sup> number 1 paragraph 2 and number 2 paragraph 2, 146–148, 156, 157 number 2, 158 number 1 paragraph 3 and number 2, 160, 163 number 1, 180, 181, 182–185, 187, 188 number 1, 189–191, 192 paragraph 1, 195–197, 220, 221 paragraphs 1 and 2, 223 number 1, 224 paragraph 1, 226, 227 number 1 paragraph 1, 228 number 1 paragraph 1, 230<sup>bis</sup>, 231 number 1, 232 number 1, 233 number 1, 234 paragraph 1, 237 number 1, 240 paragraph 1, 242, 244, 251 number 1, 258, 259 paragraph 1, 260<sup>bis</sup>–260<sup>sexies</sup>, 261<sup>bis</sup>, 264–267, 271, 272 number 2, 273, 274 number 1 paragraph 2, 285, 301, 303 number 1, 305, 305<sup>bis</sup> number 2, 310, 312, 314, 317 number 1, 319, 322<sup>ter</sup>, 322<sup>quater</sup> and 322<sup>septies</sup>;
-- b.[^88] Foreign Nationals and Integration Act[^89] of 16 December 2005[^90]: Articles 116 paragraph 3 and 118 paragraph 3;
-- c. Federal Act of 22 June 2001[^91] on the Hague Convention on Adoption and on Measures to Protect Children in International Adoption Cases: Article 24;
-- d.[^92] War Material Act of 13 December 1996[^93]: Articles 33 paragraph 2 and 34–35*b*;
-- e. Nuclear Energy Act of 21 March 2003[^94]: Articles 88 paragraphs 1 and 2, 89 paragraphs 1 and 2 and 90 paragraph 1;
-- f.[^95] Narcotics Act of 3 October 1951[^96]: Articles 19 number 1 second sentence and number 2, and 20 number 1 second sentence;
-- g. Environmental Protection Act of 7 October 1983[^97]: Article 60 paragraph 1 letters g–i as well as m and o;
-- h. Goods Control Act of 13 December 1996[^98]: Article 14 paragraph 2;
-- i.[^99] Sport Promotion Act of 17 June 2011[^100]: Article 22 paragraphs 2 and 25*a* paragraph 3;
-- j.[^101] Financial Market Infrastructure Act of 19 June 2015[^102]: Articles 154 and 155;
-- k.[^103] Weapons Act of 20 June 1997[^104]: Article 33 paragraph 3;
-- l.[^105] Medicinal Products Act of 15 December 2000[^106]: Article 86 paragraphs 2 and 3;
-- m.[^107] Gambling Act of 29 September 2017[^108]: Article 130 paragraph 2 for the offences under Article 130 paragraph 1 letter a;
-- n.[^109] Intelligence Service Act of 25 September 2015[^110]: Article 74 paragraph 4.
+- a.[^99] SCC: Articles 111–113, 115, 118 paragraph 2, 122, 124, 127, 129, 135, 138–140, 143, 144 paragraph 3, 144<sup>bis</sup> number 1 paragraph 2 and number 2 paragraph 2, 146–148, 156, 157 number 2, 158 number 1 paragraph 3 and number 2, 160, 163 number 1, 180, 181, 182–185, 187, 188 number 1, 189–191, 192 paragraph 1, 195–197, 220, 221 paragraphs 1 and 2, 223 number 1, 224 paragraph 1, 226, 227 number 1 paragraph 1, 228 number 1 paragraph 1, 230<sup>bis</sup>, 231 number 1, 232 number 1, 233 number 1, 234 paragraph 1, 237 number 1, 240 paragraph 1, 242, 244, 251 number 1, 258, 259 paragraph 1, 260<sup>bis</sup>–260<sup>sexies</sup>, 261<sup>bis</sup>, 264–267, 271, 272 number 2, 273, 274 number 1 paragraph 2, 285, 301, 303 number 1, 305, 305<sup>bis</sup> number 2, 310, 312, 314, 317 number 1, 319, 322<sup>ter</sup>, 322<sup>quater</sup> and 322<sup>septies</sup>;
+- b.[^100] Foreign Nationals and Integration Act[^101] of 16 December 2005[^102]: Articles 116 paragraph 3 and 118 paragraph 3;
+- c. Federal Act of 22 June 2001[^103] on the Hague Convention on Adoption and on Measures to Protect Children in International Adoption Cases: Article 24;
+- d.[^104] War Material Act of 13 December 1996[^105]: Articles 33 paragraph 2 and 34–35*b*;
+- e. Nuclear Energy Act of 21 March 2003[^106]: Articles 88 paragraphs 1 and 2, 89 paragraphs 1 and 2 and 90 paragraph 1;
+- f.[^107] Narcotics Act of 3 October 1951[^108]: Articles 19 number 1 second sentence and number 2, and 20 number 1 second sentence;
+- g. Environmental Protection Act of 7 October 1983[^109]: Article 60 paragraph 1 letters g–i as well as m and o;
+- h. Goods Control Act of 13 December 1996[^110]: Article 14 paragraph 2;
+- i.[^111] Sport Promotion Act of 17 June 2011[^112]: Article 22 paragraphs 2 and 25*a* paragraph 3;
+- j.[^113] Financial Market Infrastructure Act of 19 June 2015[^114]: Articles 154 and 155;
+- k.[^115] Weapons Act of 20 June 1997[^116]: Article 33 paragraph 3;
+- l.[^117] Medicinal Products Act of 15 December 2000[^118]: Article 86 paragraphs 2 and 3;
+- m.[^119] Gambling Act of 29 September 2017[^120]: Article 130 paragraph 2 for the offences under Article 130 paragraph 1 letter a;
+- n.[^121] Intelligence Service Act of 25 September 2015[^122]: Article 74 paragraph 4.
 
-<sup>3</sup> If the adjudication an offence subject to military jurisdiction is assigned to the jurisdiction of the civil courts, the surveillance of post and telecommunications may also be ordered in the investigation of the offences under Article 70 paragraph 2 of the Military Criminal Procedure Code of 23 March 1979[^111].
+<sup>3</sup> If the adjudication an offence subject to military jurisdiction is assigned to the jurisdiction of the civil courts, the surveillance of post and telecommunications may also be ordered in the investigation of the offences under Article 70 paragraph 2 of the Military Criminal Procedure Code of 23 March 1979[^123].
 
-###### Art. 269<sup>bis</sup>[^112] Use of special technical devices for the surveillance of telecommunications
+###### Art. 269<sup>bis</sup>[^124] Use of special technical devices for the surveillance of telecommunications
 
 <sup>1</sup>
 
@@ -2862,7 +2878,7 @@ The public prosecutor may order the use of special technical devices for the sur
 
 <sup>2</sup> The public prosecutor shall keep statistics on the use of these forms of surveillance. The Federal Council shall regulate the details.
 
-###### Art. 269<sup>ter</sup>[^113] Use of special software for the surveillance of telecommunications
+###### Art. 269<sup>ter</sup>[^125] Use of special software for the surveillance of telecommunications
 
 <sup>1</sup>
 
@@ -2883,7 +2899,7 @@ In the surveillance order, the public prosecutor shall specify:
 
 <sup>4</sup> The public prosecutor shall keep statistics on these forms of surveillance. The Federal Council shall regulate the details.
 
-###### Art. 269<sup>quater</sup>[^114] Requirements applicable to special software for the surveillance of telecommunications
+###### Art. 269<sup>quater</sup>[^126] Requirements applicable to special software for the surveillance of telecommunications
 
 <sup>1</sup> The only special software that may be used is that which records the surveillance unalterably and without interruption. The record forms part of the case files.
 
@@ -2893,15 +2909,15 @@ In the surveillance order, the public prosecutor shall specify:
 
 ###### Art. 270 Subject matter of surveillance
 
-The post and telecommunications of the following persons may be monitored:[^115]
+The post and telecommunications of the following persons may be monitored:[^127]
 
 - a. the accused;
 - b.
   third parties if there is reason to believe based on specific information that:
-  - 1.[^116] the accused uses the postal address or the telecommunications service of the third party, or
+  - 1.[^128] the accused uses the postal address or the telecommunications service of the third party, or
   - 2. the third party receives certain communications on behalf of the accused or passes on communications from the accused to another person.
 
-###### Art. 271[^117] Preservation of professional confidentiality
+###### Art. 271[^129] Preservation of professional confidentiality
 
 <sup>1</sup> When monitoring a person belonging to one of the professions mentioned in Articles 170–173, the court must ensure that information that is relevant to the enquiries or the reason why this person is being monitored is separated from information that is relevant, in order to guarantee that no professional secrets come to the knowledge of the criminal justice authority. The separated data must be destroyed immediately; it may not be evaluated.
 
@@ -2918,13 +2934,13 @@ Information under paragraph 1 need not be separated beforehand if:
 
 <sup>1</sup> The surveillance of post and telecommunications requires the authorisation of the compulsory measures court.
 
-<sup>2</sup> If enquiries reveal that the person under surveillance is changing his or her telecommunications service regularly, the compulsory measures court may by way of exception authorise the surveillance of all identified services used by the person under surveillance for telecommunications so that authorisation is not required in each individual case (general authorisation).[^118] The public prosecutor shall submit a report to the compulsory measures court for approval every month and on conclusion of the surveillance.
+<sup>2</sup> If enquiries reveal that the person under surveillance is changing his or her telecommunications service regularly, the compulsory measures court may by way of exception authorise the surveillance of all identified services used by the person under surveillance for telecommunications so that authorisation is not required in each individual case (general authorisation).[^130] The public prosecutor shall submit a report to the compulsory measures court for approval every month and on conclusion of the surveillance.
 
-<sup>3</sup> If during the surveillance of a service in terms of a general authorisation, measures are required to protect professional confidentiality and such measures are not mentioned in the general authorisation, an application for authorisation for the individual surveillance operation concerned must be submitted to the compulsory measures court.[^119]
+<sup>3</sup> If during the surveillance of a service in terms of a general authorisation, measures are required to protect professional confidentiality and such measures are not mentioned in the general authorisation, an application for authorisation for the individual surveillance operation concerned must be submitted to the compulsory measures court.[^131]
 
-###### Art. 273[^120] Subscriber information, location identification and technical transmission features
+###### Art. 273[^132] Subscriber information, location identification and technical transmission features
 
-<sup>1</sup> If there is a strong suspicion that a felony or misdemeanour has been committed, and if the requirements of Article 269 paragraph 1 letters b and c of this Code are met, the public prosecutor may request metadata relating to telecommunications in accordance with Article 8 letter b of the Federal Act of 18 March 2016[^121] on the Surveillance of Postal and Telecommunications Traffic (SPTA) and metadata relating to post in accordance with Article 19 paragraph 1 letter b SPTA relating to the person under surveillance.[^122]
+<sup>1</sup> If there is a strong suspicion that a felony or misdemeanour has been committed, and if the requirements of Article 269 paragraph 1 letters b and c of this Code are met, the public prosecutor may request metadata relating to telecommunications in accordance with Article 8 letter b of the Federal Act of 18 March 2016[^133] on the Surveillance of Postal and Telecommunications Traffic (SPTA) and metadata relating to post in accordance with Article 19 paragraph 1 letter b SPTA relating to the person under surveillance.[^134]
 
 <sup>2</sup> The order requires the approval of the compulsory measures court.
 
@@ -2941,14 +2957,14 @@ The public prosecutor shall submit the following documents to the compulsory mea
 
 <sup>2</sup> The compulsory measures court shall decide and provide a brief statement of the reasons within 5 days of the surveillance or the release of information being ordered. It may grant authorisation subject to a time limit or other conditions, or request further information or investigations.
 
-<sup>3</sup> The compulsory measures court shall give notice of the decision immediately to the public prosecutor and to the Post and Telecommunications Surveillance Bureau in terms of Article 3 SPTA[^123].[^124]
+<sup>3</sup> The compulsory measures court shall give notice of the decision immediately to the public prosecutor and to the Post and Telecommunications Surveillance Bureau in terms of Article 3 SPTA[^135].[^136]
 
 <sup>4</sup>
 
 The authorisation shall expressly state:
 
 - a. which measures must be taken to protect professional confidentiality;
-- b. whether non-public spaces may be entered in order to introduce special software into the relevant data processing system.[^125]
+- b. whether non-public spaces may be entered in order to introduce special software into the relevant data processing system.[^137]
 
 <sup>5</sup> The compulsory measures court shall grant authorisation for a maximum of 3 months. The authorisation may be extended on one or more occasions for a maximum of 3 months at a time. If an extension is required, the public prosecutor shall file an application for the extension, stating the reasons therefor, before expiry of the current authorisation.
 
@@ -2979,11 +2995,11 @@ The public prosecutor shall stop surveillance immediately if:
 
 <sup>1</sup> If in the course of surveillance operations offences other than those specified in the surveillance order come to light, these findings may be used against the accused provided surveillance would have been permitted in the investigation of the offences concerned.
 
-<sup>1bis</sup> If offences come to light during surveillance operations in terms of Articles 35 and 36 SPTA[^126], the findings may be used subject to the requirements specified in paragraphs 2 and 3.[^127]
+<sup>1bis</sup> If offences come to light during surveillance operations in terms of Articles 35 and 36 SPTA[^138], the findings may be used subject to the requirements specified in paragraphs 2 and 3.[^139]
 
 <sup>2</sup> Findings relating to offences committed by a person who is not named as a suspect in the surveillance order may be used if the requirements for the surveillance of this person are fulfilled.
 
-<sup>3</sup> In cases under paragraphs 1, 1<sup>bis</sup> and 2, the public prosecutor shall order surveillance immediately and begin the authorisation procedure.[^128]
+<sup>3</sup> In cases under paragraphs 1, 1<sup>bis</sup> and 2, the public prosecutor shall order surveillance immediately and begin the authorisation procedure.[^140]
 
 <sup>4</sup> Records that may not be used as accidental finds must be stored separately from the case documents and destroyed on conclusion of the proceedings.
 
@@ -3000,7 +3016,7 @@ With the consent of the compulsory measures court, notice may be deferred or dis
 - a. the findings are not used as evidence in court proceedings; and
 - b. deferring or dispensing with notice is necessary to protect overriding public or private interests.
 
-<sup>3</sup> Persons whose post or telecommunications have been under surveillance or who have used a postal address or telecommunications service that has been under surveillance may file an objection under Articles 393–397.[^129] The period for filing the objection begins on receipt of the notice.
+<sup>3</sup> Persons whose post or telecommunications have been under surveillance or who have used a postal address or telecommunications service that has been under surveillance may file an objection under Articles 393–397.[^141] The period for filing the objection begins on receipt of the notice.
 
 ### Section 2 Surveillance using Technical Surveillance Devices
 
@@ -3077,9 +3093,9 @@ The bank or bank-type institution is not required to provide information or docu
 
 <sup>4</sup> Persons whose banking transactions have been monitored may file an objection in accordance with Articles 393–397. The period for filing the objection begins on receipt of the notice.
 
-### Section 5[^130] Undercover Investigations
+### Section 5[^142] Undercover Investigations
 
-###### Art. 285a[^131] Definition
+###### Art. 285a[^143] Definition
 
 In an undercover investigation, police officers or persons temporarily appointed to carry out police duties make contact with persons under false pretences by using a false identity (cover) supported by documents with the aim of gaining the trust of those persons and infiltrating a criminal environment in order to investigate particularly serious offences.
 
@@ -3097,20 +3113,20 @@ The public prosecutor may order an undercover investigation if:
 
 An undercover investigation is permitted in respect of offences under the following Articles:
 
-- a.[^132] SCC: Articles 111–113, 122, 124, 129, 135, 138–140, 143 paragraph 1, 144 paragraph 3, 144<sup>bis</sup> number 1 paragraph 2 and number 2 paragraph 2, 146 paragraphs 1 and 2, 147 paragraphs 1 and 2, 148, 156, 160, 182–185, 187, 188 number 1, 189 paragraphs 1 and 3, 190 paragraphs 1 and 3, 191, 192 paragraph 1, 195, 196, 197 paragraphs 3–5, 221 paragraphs 1 and 2, 223 number 1, 224 paragraph 1, 227 number 1 paragraph 1, 228 number 1 paragraph 1, 230<sup>bis</sup>, 231 number 1, 232 number 1, 233 number 1, 234 paragraph 1, 237 number 1, 240 paragraph 1, 242, 244 paragraph 2, 251 number 1, 260<sup>bis</sup>–260<sup>sexies</sup>, 264–267, 271, 272 number 2, 273, 274 number 1 paragraph 2, 301, 305<sup>bis</sup> number 2, 310, 322<sup>ter</sup>, 322<sup>quater</sup> and 322<sup>septies</sup>;
-- b.[^133] Foreign Nationals and Integration Act of 16. December 2005[^134]: Articles 116 paragraph 3 and 118 paragraph 3;
-- c. Federal Act of 22. June 2001[^135] on the Hague Convention on Adoption and on Measures to Protect Children in International Adoption Cases: Article 24;
-- d.[^136] War Material Act of 13 December 1996[^137]: Articles 33 paragraph 2 and 34–35*b*;
-- e. Nuclear Energy Act of 21 March 2003[^138]: Articles 88 paragraphs 1 and 2, 89 paragraphs 1 and 2 and 90 paragraph 1;
-- f.[^139] Narcotics Act of 3 October 1951[^140]: Articles 19 number 1 second sentence and number 2, and 20 number 1 second sentence;
-- g. Goods Control Act of 13 December 1996[^141]: Article 14 paragraph 2;
-- h.[^142] Sport Promotion Act of 17 June 2011[^143]: Articles 22 paragraph 2 and 25*a* paragraph 3;
-- i.[^144] Weapons Act of 20 June 1997[^145]: Article 33 paragraph 3;
-- j.[^146] Medicinal Products Act of 15 December 2000[^147]: Article 86 paragraphs 2 and 3;
-- k.[^148] Gambling Act of 29 September 2017[^149]: Article 130 paragraph 2 for the offences under Article 130 paragraph 1 letter a;
-- l.[^150] Intelligence Service Act of 25 September 2015[^151]: Article 74 paragraph 4.
+- a.[^144] SCC: Articles 111–113, 122, 124, 129, 135, 138–140, 143 paragraph 1, 144 paragraph 3, 144<sup>bis</sup> number 1 paragraph 2 and number 2 paragraph 2, 146 paragraphs 1 and 2, 147 paragraphs 1 and 2, 148, 156, 160, 182–185, 187, 188 number 1, 189 paragraphs 1 and 3, 190 paragraphs 1 and 3, 191, 192 paragraph 1, 195, 196, 197 paragraphs 3–5, 221 paragraphs 1 and 2, 223 number 1, 224 paragraph 1, 227 number 1 paragraph 1, 228 number 1 paragraph 1, 230<sup>bis</sup>, 231 number 1, 232 number 1, 233 number 1, 234 paragraph 1, 237 number 1, 240 paragraph 1, 242, 244 paragraph 2, 251 number 1, 260<sup>bis</sup>–260<sup>sexies</sup>, 264–267, 271, 272 number 2, 273, 274 number 1 paragraph 2, 301, 305<sup>bis</sup> number 2, 310, 322<sup>ter</sup>, 322<sup>quater</sup> and 322<sup>septies</sup>;
+- b.[^145] Foreign Nationals and Integration Act of 16. December 2005[^146]: Articles 116 paragraph 3 and 118 paragraph 3;
+- c. Federal Act of 22. June 2001[^147] on the Hague Convention on Adoption and on Measures to Protect Children in International Adoption Cases: Article 24;
+- d.[^148] War Material Act of 13 December 1996[^149]: Articles 33 paragraph 2 and 34–35*b*;
+- e. Nuclear Energy Act of 21 March 2003[^150]: Articles 88 paragraphs 1 and 2, 89 paragraphs 1 and 2 and 90 paragraph 1;
+- f.[^151] Narcotics Act of 3 October 1951[^152]: Articles 19 number 1 second sentence and number 2, and 20 number 1 second sentence;
+- g. Goods Control Act of 13 December 1996[^153]: Article 14 paragraph 2;
+- h.[^154] Sport Promotion Act of 17 June 2011[^155]: Articles 22 paragraph 2 and 25*a* paragraph 3;
+- i.[^156] Weapons Act of 20 June 1997[^157]: Article 33 paragraph 3;
+- j.[^158] Medicinal Products Act of 15 December 2000[^159]: Article 86 paragraphs 2 and 3;
+- k.[^160] Gambling Act of 29 September 2017[^161]: Article 130 paragraph 2 for the offences under Article 130 paragraph 1 letter a;
+- l.[^162] Intelligence Service Act of 25 September 2015[^163]: Article 74 paragraph 4.
 
-<sup>3</sup> If the adjudication an offence subject to military jurisdiction is assigned to the jurisdiction of the civil courts, an undercover investigation may also be ordered in respect of offences under Article 70 paragraph 2 of the Military Criminal Procedure Code of 23 March 1979[^152].
+<sup>3</sup> If the adjudication an offence subject to military jurisdiction is assigned to the jurisdiction of the civil courts, an undercover investigation may also be ordered in respect of offences under Article 70 paragraph 2 of the Military Criminal Procedure Code of 23 March 1979[^164].
 
 ###### Art. 287 Requirements for the persons deployed
 
@@ -3127,9 +3143,9 @@ The following persons may be deployed as undercover investigators:
 
 ###### Art. 288 Cover and guarantee of anonymity
 
-<sup>1</sup> The police shall provide undercover investigators with a cover.[^153]
+<sup>1</sup> The police shall provide undercover investigators with a cover.[^165]
 
-<sup>2</sup> The public prosecutor may guarantee to undercover investigators that their true identity will not be revealed even if they appear in court proceedings as a person providing information or as a witness.[^154]
+<sup>2</sup> The public prosecutor may guarantee to undercover investigators that their true identity will not be revealed even if they appear in court proceedings as a person providing information or as a witness.[^166]
 
 <sup>2</sup> It may guarantee to undercover investigators that their true identity will not be disclosed even if they appear in court proceedings as persons providing information or witnesses.
 
@@ -3195,7 +3211,7 @@ The commanding officer has the following duties in particular:
 
 ###### Art. 294 Deployment in investigations under the Narcotics Act
 
-Undercover investigators may not be convicted of an offence under Articles 19 and 20–22 of the Narcotics Act of 3 October 1951[^155] if they are acting in the course of an authorised undercover investigation.
+Undercover investigators may not be convicted of an offence under Articles 19 and 20–22 of the Narcotics Act of 3 October 1951[^167] if they are acting in the course of an authorised undercover investigation.
 
 ###### Art. 295 Money for simulated transactions
 
@@ -3238,7 +3254,7 @@ Notice may be deferred or dispensed with, subject to the consent of the compulso
 
 <sup>3</sup> Persons who have been the subject of an undercover investigation may file an objection in accordance with Articles 393–397. The period for filing the objection begins on receipt of notice of the investigation.
 
-### Section 5a[^156] Undercover Enquiries
+### Section 5a[^168] Undercover Enquiries
 
 ###### Art. 298a Definition
 
@@ -3334,18 +3350,18 @@ Preliminary proceedings commence when:
 
 <sup>2</sup> Where a person waives the right to file a complaint or withdraws a complaint, the same form is required.
 
-###### Art. 305[^157] Information and referral for the victim<sup>[^158]</sup>
+###### Art. 305[^169] Information and referral for the victim<sup>[^170]</sup>
 
 <sup>1</sup> The police and the public prosecutor shall inform the victim in full at their first examination hearing of his or her rights and obligations in the criminal proceedings.
 
 <sup>2</sup>
 
-They shall at the same time inform the victim of:[^159]
+They shall at the same time inform the victim of:[^171]
 
 - a. the addresses and services provided by victim counselling services;
 - b. the possibility of claiming various victim support benefits;
 - c. the time limit for the filing claims for damages and satisfaction;
-- d.[^160] the right under Article 92*a* SCC to request information on the decisions and and circumstances of the execution of penalties and measure in relation to the offender.
+- d.[^172] the right under Article 92*a* SCC to request information on the decisions and and circumstances of the execution of penalties and measure in relation to the offender.
 
 <sup>3</sup> If the victim agrees, they shall pass his or her name and address on to a counselling service.
 
@@ -3475,7 +3491,7 @@ The public prosecutor may suspend an investigation, in particular if:
 
 <sup>1</sup> Where the proceedings relate to an offence that is prosecuted only on complaint, the public prosecutor may summon the complainant and the accused to a hearing with the aim of achieving a settlement. If the complainant fails to attend, the complaint is deemed to have been withdrawn.
 
-<sup>2</sup> If consideration is being given to an exemption from punishment due to reparation being made in accordance with Article 53 SCC[^161], the public prosecutor shall invite the person suffering harm and the accused to a hearing with the aim of agreeing on reparation.
+<sup>2</sup> If consideration is being given to an exemption from punishment due to reparation being made in accordance with Article 53 SCC[^173], the public prosecutor shall invite the person suffering harm and the accused to a hearing with the aim of agreeing on reparation.
 
 <sup>3</sup> If an agreement is reached, this shall be placed on record and signed by those involved. The public prosecutor shall then abandon the proceedings.
 
@@ -3823,7 +3839,7 @@ On conclusion of the procedure for taking evidence, the parties shall present an
 
 - a. the public prosecutor;
 - b. the private claimant;
-- c. third parties affected by an application for forfeiture (Art. 69–73 SCC[^162]);
+- c. third parties affected by an application for forfeiture (Art. 69–73 SCC[^174]);
 - d. the accused or his or her defence lawyer.
 
 <sup>2</sup> The parties have the right to make a second party submission.
@@ -3874,10 +3890,10 @@ If the accused has accepted responsibility for the offence in the preliminary pr
 
 - a. a fine;
 - b. a monetary penalty of no more than 180 daily penalty units;
-- c.[^163] …
+- c.[^175] …
 - d. a custodial sentence of no more than 6 months.
 
-<sup>2</sup> Any of these sentences may be combined with a measure in accordance with Articles 66 and 67*e*–73 SCC[^164].[^165]
+<sup>2</sup> Any of these sentences may be combined with a measure in accordance with Articles 66 and 67*e*–73 SCC[^176].[^177]
 
 <sup>3</sup> Sentences in accordance with paragraph 1 letters b–d may be combined with each other provided the total sentence imposed corresponds to a custodial sentence of no more than 6 months. A fine may always be combined with any another sentence.
 
@@ -3893,6 +3909,7 @@ The summary penalty order contains:
 - d. the offence constituted by the act;
 - e. the sanction;
 - f. notice of the revocation of a suspended sanction or of parole with a brief statement of the reasons;
+- f<sup>bis</sup>.[^178] the date on which any DNA profile created must be deleted;
 - g. the costs and damages due;
 - h. details of any seized property or assets that are to be released or forfeited;
 - i. reference to the possibility of rejecting the order and the consequences of failing to reject the order;
@@ -4050,7 +4067,7 @@ The court shall be free to decide whether:
 
 <sup>4</sup> It shall give the persons and authorities concerned the opportunity to comment on the intended decision and to submit applications.
 
-###### Art. 364a[^166] Preventive detention with a view to a separate subsequent court decision
+###### Art. 364a[^179] Preventive detention with a view to a separate subsequent court decision
 
 <sup>1</sup>
 
@@ -4066,7 +4083,7 @@ The authority responsible for initiating the proceedings to issue a separate dec
 
 <sup>3</sup> The competent authority shall submit the relevant files and its application to the court responsible for the separate subsequent decision as quickly as possible.
 
-###### Art. 364b[^167] Preventive detention during the court proceedings
+###### Art. 364b[^180] Preventive detention during the court proceedings
 
 <sup>1</sup> The director of proceedings may order the arrest of the convicted person subject to the requirements of Article 364*a*paragraph 1.
 
@@ -4151,7 +4168,7 @@ Proceedings in absentia may only be held if:
 
 ###### Art. 372 Requirements and jurisdiction
 
-<sup>1</sup> If it is not competent to order a good behaviour bond in terms of Article 66 SCC[^168] in the course of the criminal proceedings against the accused, separate proceedings shall be held.
+<sup>1</sup> If it is not competent to order a good behaviour bond in terms of Article 66 SCC[^181] in the course of the criminal proceedings against the accused, separate proceedings shall be held.
 
 <sup>2</sup> If the accused is in detention due to a risk that he or she will commit a threatened felony or misdemeanour or that he or she will commit that felony or misdemeanour again, a good behaviour bond order is not competent.
 
@@ -4159,7 +4176,7 @@ Proceedings in absentia may only be held if:
 
 ###### Art. 373 Procedure
 
-<sup>1</sup> The public prosecutor shall question the persons involved and then pass the files to the compulsory measures court. The court shall order the measures mentioned in Article 66 SCC[^169]. The person concerned may file an objection against an order of detention with the objections authority.
+<sup>1</sup> The public prosecutor shall question the persons involved and then pass the files to the compulsory measures court. The court shall order the measures mentioned in Article 66 SCC[^182]. The person concerned may file an objection against an order of detention with the objections authority.
 
 <sup>2</sup> The person threatened has the same rights as a private claimant. He or she may where this is justified be required to lodge security for the costs of the proceedings and for damages.
 
@@ -4173,7 +4190,7 @@ Proceedings in absentia may only be held if:
 
 ###### Art. 374 Requirements andprocedure
 
-<sup>1</sup> If an accused is not legally responsible due to a mental disorder and if the application of Article 19 paragraph 4 or 263 SCC[^170] is not an option, the public prosecutor shall make a written application to the court of first instance for a measure in accordance with Articles 59–61, 63, 64, 67 or 67*b* or 67*e* SCC, without abandoning the proceedings beforehand due to the accused not being legally responsible due to a mental disorder.[^171]
+<sup>1</sup> If an accused is not legally responsible due to a mental disorder and if the application of Article 19 paragraph 4 or 263 SCC[^183] is not an option, the public prosecutor shall make a written application to the court of first instance for a measure in accordance with Articles 59–61, 63, 64, 67 or 67*b* or 67*e* SCC, without abandoning the proceedings beforehand due to the accused not being legally responsible due to a mental disorder.[^184]
 
 <sup>2</sup>
 
@@ -4247,7 +4264,7 @@ The Office of the Attorney General of Switzerland may seek an appellate remedy i
 
 <sup>2</sup> A private claimant may not contest a decision on a sanction that has been imposed.
 
-<sup>3</sup> In the event of the death of the accused, the person convicted or a private claimant the next-of-kin in terms of Article 110 paragraph 1 SCC[^172] and in accordance with their ranking under the law of succession may seek an appellate remedy or continue the appellate proceedings provided their legitimate interests are affected.
+<sup>3</sup> In the event of the death of the accused, the person convicted or a private claimant the next-of-kin in terms of Article 110 paragraph 1 SCC[^185] and in accordance with their ranking under the law of succession may seek an appellate remedy or continue the appellate proceedings provided their legitimate interests are affected.
 
 ###### Art. 383 Payment of security
 
@@ -4524,7 +4541,7 @@ The court of appeal may deal with the appeal in written proceedings if:
 - b. only the civil aspect is being contested;
 - c. the subject matter of the judgment of the court of first instance is a contravention and the appeal does not request a conviction for a felony or misdemeanour;
 - d. only an award of costs, damages or satisfaction is being contested;
-- e. only measures under Article 66–73 SCC[^173] are being contested.
+- e. only measures under Article 66–73 SCC[^186] are being contested.
 
 <sup>2</sup>
 
@@ -4579,9 +4596,9 @@ Any person who is adversely affected by a legally binding final judgment, a summ
 
 <sup>2</sup>
 
-The review of a case due to a violation of the Convention of 4 November 1950[^174] for the Protection of Human Rights and Fundamental Freedoms (ECHR) may be requested if:
+The review of a case due to a violation of the Convention of 4 November 1950[^187] for the Protection of Human Rights and Fundamental Freedoms (ECHR) may be requested if:
 
-- a.[^175] the European Court of Human Rights has held in a final judgment (Art. 44 ECHR) that the ECHR or its Protocols have been violated or the case has been concluded by means of a friendly settlement (Art. 39 ECHR);
+- a.[^188] the European Court of Human Rights has held in a final judgment (Art. 44 ECHR) that the ECHR or its Protocols have been violated or the case has been concluded by means of a friendly settlement (Art. 39 ECHR);
 - b. the consequences the violation cannot be compensated for by the payment of damages; and
 - c. the review of a case is necessary in order to redress the violation.
 
@@ -4698,7 +4715,7 @@ Outlays are in particular:
 
 <sup>1</sup> The procedural costs shall be borne by the Confederation or the canton that conducts the proceedings, unless otherwise provided in this Code.
 
-<sup>2</sup> and <sup>3</sup> …[^176]
+<sup>2</sup> and <sup>3</sup> …[^189]
 
 ###### Art. 424 Calculation and fees
 
@@ -4879,7 +4896,7 @@ Judgments and other decisions concluding proceedings against which an appellate 
 
 ###### Art. 439 Execution of sentences and measures
 
-<sup>1</sup> The Confederation and the cantons shall determine the authorities responsible for the execution of sentences and measures as well as the relevant procedure; special regulations in this Code and in the SCC[^177] are reserved.
+<sup>1</sup> The Confederation and the cantons shall determine the authorities responsible for the execution of sentences and measures as well as the relevant procedure; special regulations in this Code and in the SCC[^190] are reserved.
 
 <sup>2</sup> The executive authority shall issue an execution order.
 
@@ -4918,7 +4935,7 @@ It shall submit the case within 5 days of the person's detention:
 
 ###### Art. 442 Enforcement of decisions onprocedural costs and other financial payments
 
-<sup>1</sup> Procedural costs, monetary penalties, fines and other financial payments to be made in connection with criminal proceedings shall be collected in accordance with the provisions of the DEBA[^178].
+<sup>1</sup> Procedural costs, monetary penalties, fines and other financial payments to be made in connection with criminal proceedings shall be collected in accordance with the provisions of the DEBA[^191].
 
 <sup>2</sup> Claims in respect of procedural costs must be filed within 10 years of the date on which the decision on costs becomes legally binding. Default interest amounts to 5 per cent.
 
@@ -4928,7 +4945,7 @@ It shall submit the case within 5 days of the person's detention:
 
 ###### Art. 443 Enforcement of criminal judgments on civil matters
 
-Insofar as the judgment relates to civil claims, it shall be enforced in accordance with the civil procedure law applicable at the place of execution and the DEBA[^179].
+Insofar as the judgment relates to civil claims, it shall be enforced in accordance with the civil procedure law applicable at the place of execution and the DEBA[^192].
 
 ###### Art. 444 Official notices
 
@@ -5012,7 +5029,7 @@ Rejections of summary penalty orders are governed by Article 453 *mutatis mutand
 
 Private prosecutions under the previous cantonal law that are pending before a court of first instance when this Code comes into force shall be continued to the conclusion of first instance proceedings in accordance with the previous law by the court that was competent under the previous law.
 
-### Section 5[^180] Transitional Provision to the Amendment of 28 September 2012
+### Section 5[^193] Transitional Provision to the Amendment of 28 September 2012
 
 ###### Art. 456a
 
@@ -5026,7 +5043,7 @@ In proceedings that are pending when the Amendment of 28 September 2012 to this 
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 January 2011[^181]
+Commencement date: 1 January 2011[^194]
 
 Annex 1
 
@@ -5038,14 +5055,14 @@ I
 
 The following Federal Acts are repealed:
 
-- 1. Federal Act of 15 June 1934[^182] on the Administration of Federal Criminal Justice;
-- 2. Federal Act of 20 June 2003[^183] on Covert Investigations.
+- 1. Federal Act of 15 June 1934[^195] on the Administration of Federal Criminal Justice;
+- 2. Federal Act of 20 June 2003[^196] on Covert Investigations.
 
 II
 
 The federal acts below are amended as follows:
 
-…[^184]
+…[^197]
 
 Annex 2
 
@@ -5053,9 +5070,9 @@ Annex 2
 
 # Coordination Provisions
 
-## 1. Coordination of Article 305 paragraph 2 letter b of the Criminal Procedure Code with the new Victim Support Act[^185]
+## 1. Coordination of Article 305 paragraph 2 letter b of the Criminal Procedure Code with the new Victim Support Act[^198]
 
-Irrespective of whether the new Victim Support Act of 23 March 2007[^186] (new VSA) comes into force before or after the Criminal Procedure Code of 5 October 2007 (CPC), on commencement of whichever comes into force later or if both come into force at the same time, Article 305 paragraph 2 letter b CPC shall be amended as follows:
+Irrespective of whether the new Victim Support Act of 23 March 2007[^199] (new VSA) comes into force before or after the Criminal Procedure Code of 5 October 2007 (CPC), on commencement of whichever comes into force later or if both come into force at the same time, Article 305 paragraph 2 letter b CPC shall be amended as follows:
 
 …
 
@@ -5063,7 +5080,7 @@ Irrespective of whether the new Victim Support Act of 23 March 2007[^186] (new V
 
 Irrespective of whether the new VSA comes into force before or after the CPC, on commencement of whichever comes into force later or if both come into force at the same time Number 9 of Annex 1 of the CPC shall cease to have effect and the new VSA shall be amended in accordance with number 10 of Annex 1 of the CPC.
 
-## 3. Coordination of the Military Criminal Procedure Code of 23 March 1979<sup>[^187]</sup> (Annex 1 number 12) with the new VSA
+## 3. Coordination of the Military Criminal Procedure Code of 23 March 1979<sup>[^200]</sup> (Annex 1 number 12) with the new VSA
 
 Irrespective of whether the new VSA comes into force before or after the CPC, on commencement of whichever comes into force later or if both come into force at the same time Articles 84a, 104 paragraph 3 and 118 paragraph 2 shall be amended by number 12 of the Annex 1 the CPC as follows:
 
@@ -5071,7 +5088,7 @@ Irrespective of whether the new VSA comes into force before or after the CPC, on
 
 ## 4. Coordination of Article 269 paragraph 2 letter a with the Federal Decree of 18 December 2015 on the Adoption and Implementation of the International Convention for the Protection of All Persons from Enforced Disappearance
 
-Irrespective of whether the present amendment to the Criminal Procedure Code or the Amendment of 18 December 2015[^188] comes into force first, on commencement of whichever comes into force later or if both come into force at the same time, the following provision shall be worded as follows:
+Irrespective of whether the present amendment to the Criminal Procedure Code or the Amendment of 18 December 2015[^201] comes into force first, on commencement of whichever comes into force later or if both come into force at the same time, the following provision shall be worded as follows:
 
 …
 
@@ -5152,114 +5169,127 @@ Irrespective of whether the present amendment to the Criminal Procedure Code or 
 [^75]: SR 311.0
 [^76]: SR 311.0
 [^77]: Amended by No III of the FA of 30 Sept. 2011, in force since 1 July 2012 (AS 2012 2575; BBl 2010 5651 5677).
-[^78]: SR 363
-[^79]: Amended by Annex 1 No 5 of the Criminal Records Register Act of 17 June 2016, in force since 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
-[^80]: SR 363
-[^81]: Amended by No I 6 of the FA of 28 Sept. 2012 on the Amendment of Procedural Provisions on Professional Confidentiality for Lawyers, in force since 1 May 2013 (AS 2013 847; BBl 2011 8181).
-[^82]: Inserted by No I 6 of the FA of 28 Sept. 2012 on the Amendment of Procedural Provisions on Professional Confidentiality for Lawyers, in force since 1 May 2013 (AS 2013 847; BBl 2011 8181).
-[^83]: SR 935.61
-[^84]: SR 311.0
-[^85]: SR 281.1
-[^86]: SR 281.1
-[^87]: Amended by No I 12 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^88]: Amended by Annex No II 7 of the Criminal Justice Authorities Act of 19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^89]: Title amended on 1 Jan. 2019 in application of Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512). This change has been made throughout the text.
-[^90]: SR 142.20
-[^91]: SR 211.221.31
-[^92]: Amended by No II of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
-[^93]: SR 514.51
-[^94]: SR 732.1
-[^95]: Correction by the Federal Assembly Drafting Committee dated 19 Sept. 2014, published on 4 Oct. 2014 (AS 2011 4487).
-[^96]: SR 812.121
-[^97]: SR 814.01
-[^98]: SR 946.202
-[^99]: Inserted by Art. 34 No 2 of the Sport Promotion Act of 17 June 2011 (AS 2012 3953; BBl 2009 8189). Amended by Annex No II 2 of the Gambling Act of 29 Sept. 2017, in force since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
-[^100]: SR 415.0
-[^101]: Inserted by No II 4 of the FA of 28 Sept. 2012 (AS 2013 1103; BBl 2011 6873). Amended by Annex No 4 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^102]: SR 958.1
-[^103]: Inserted by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
-[^104]: SR 514.54
-[^105]: Inserted by Annex No 1 of the FD of 29 Sept. 2017 (Medicrime Convention), in force since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-[^106]: SR 812.21
-[^107]: Inserted by Annex No II 2 of the Gambling Act of 29 Sept. 2017, in force since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
-[^108]: SR 935.51
-[^109]: Inserted by Annex No II 3 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
-[^110]: SR 121
-[^111]: SR 322.1
-[^112]: Inserted by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
-[^113]: Inserted by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
-[^114]: Inserted by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
-[^115]: Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
-[^116]: Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
-[^117]: Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
-[^118]: Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
-[^119]: Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
-[^120]: Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
-[^121]: SR 780.1
-[^122]: Amended by No I 12 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^123]: SR 780.1
-[^124]: Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
-[^125]: Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
-[^126]: SR 780.1
-[^127]: Inserted by Annex No II 7 of the Criminal Justice Authorities Act of 19 March 2010 (AS 2010 3267; BBl 2008 8125). Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
-[^128]: Amended by Annex No II 7 of the Criminal Justice Authorities Act of 19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^78]: Inserted by Annex 1 No 2 of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
+[^79]: SR 363
+[^80]: Inserted by Annex 1 No 2 of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
+[^81]: Amended by Annex 1 No 2 of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
+[^82]: Inserted by Annex 1 No 2 of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
+[^83]: SR 311.0
+[^84]: SR 363
+[^85]: Inserted by Annex 1 No 2 of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
+[^86]: Inserted by Annex 1 No 2 of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
+[^87]: SR 363
+[^88]: SR 311.0
+[^89]: SR 363
+[^90]: Amended by Annex 1 No 5 of the Criminal Records Register Act of 17 June 2016, in force since 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^91]: SR 363
+[^92]: Amended by Annex 1 No 2 of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
+[^93]: Amended by No I 6 of the FA of 28 Sept. 2012 on the Amendment of Procedural Provisions on Professional Confidentiality for Lawyers, in force since 1 May 2013 (AS 2013 847; BBl 2011 8181).
+[^94]: Inserted by No I 6 of the FA of 28 Sept. 2012 on the Amendment of Procedural Provisions on Professional Confidentiality for Lawyers, in force since 1 May 2013 (AS 2013 847; BBl 2011 8181).
+[^95]: SR 935.61
+[^96]: SR 311.0
+[^97]: SR 281.1
+[^98]: SR 281.1
+[^99]: Amended by No I 12 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^100]: Amended by Annex No II 7 of the Criminal Justice Authorities Act of 19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^101]: Title amended on 1 Jan. 2019 in application of Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512). This change has been made throughout the text.
+[^102]: SR 142.20
+[^103]: SR 211.221.31
+[^104]: Amended by No II of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
+[^105]: SR 514.51
+[^106]: SR 732.1
+[^107]: Correction by the Federal Assembly Drafting Committee dated 19 Sept. 2014, published on 4 Oct. 2014 (AS 2011 4487).
+[^108]: SR 812.121
+[^109]: SR 814.01
+[^110]: SR 946.202
+[^111]: Inserted by Art. 34 No 2 of the Sport Promotion Act of 17 June 2011 (AS 2012 3953; BBl 2009 8189). Amended by Annex No II 2 of the Gambling Act of 29 Sept. 2017, in force since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
+[^112]: SR 415.0
+[^113]: Inserted by No II 4 of the FA of 28 Sept. 2012 (AS 2013 1103; BBl 2011 6873). Amended by Annex No 4 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^114]: SR 958.1
+[^115]: Inserted by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
+[^116]: SR 514.54
+[^117]: Inserted by Annex No 1 of the FD of 29 Sept. 2017 (Medicrime Convention), in force since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
+[^118]: SR 812.21
+[^119]: Inserted by Annex No II 2 of the Gambling Act of 29 Sept. 2017, in force since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
+[^120]: SR 935.51
+[^121]: Inserted by Annex No II 3 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^122]: SR 121
+[^123]: SR 322.1
+[^124]: Inserted by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
+[^125]: Inserted by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
+[^126]: Inserted by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
+[^127]: Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
+[^128]: Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
 [^129]: Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
-[^130]: Originally before Art. 286.
-[^131]: Inserted by No I of the FA of 14 Dec. 2012 on Undercover Investigations and Enquiries, in force since 1 May 2013 (AS 2013 1051; BBl 2012 5591 5609).
-[^132]: Amended by No I 12 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^133]: Amended by Annex No II 7 of the Criminal Justice Authorities Act of 19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^134]: SR 142.20
-[^135]: SR 211.221.31
-[^136]: Amended by No II of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
-[^137]: SR 514.51
-[^138]: SR 732.1
-[^139]: Correction by the Federal Assembly Drafting Committee dated 19 Sept. 2014, published on 4 Oct. 2014 (AS 2011 4487).
-[^140]: SR 812.121
-[^141]: SR 946.202
-[^142]: Inserted by Art. 34 No 2 of the Sport Promotion Act of 17 June 2012 (AS 2012 3953; BBl 2009 8189). Amended by Annex No II 2 of the Gambling Act of 29 Sept. 2017, in force since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
-[^143]: SR 415.0
-[^144]: Inserted by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
-[^145]: SR 514.54
-[^146]: Inserted by Annex No 1 of the FD of 29 Sept. 2017 (Medicrime Convention), in force since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-[^147]: SR 812.21
-[^148]: Inserted by Annex No II 2 of the Gambling Act of 29 Sept. 2017, in force since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
-[^149]: SR 935.51
-[^150]: Inserted by Annex No II 3 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
-[^151]: SR 121
-[^152]: SR 322.1
-[^153]: Amended by No I of the FA of 14 Dec. 2012 on Undercover Investigations and Enquiries, in force since 1 May 2013 (AS 2013 1051; BBl 2012 5591 5609).
-[^154]: Amended by No I of the FA of 14 Dec. 2012 on Undercover Investigations and Enquiries, in force since 1 May 2013 (AS 2013 1051; BBl 2012 5591 5609).
-[^155]: SR 812.121
-[^156]: Inserted by No I of the FA of 14 Dec. 2012 on Undercover Investigations and Enquiries, in force since 1 May 2013 (AS 2013 1051; BBl 2012 5591 5609).
-[^157]: Amended by Annex No II 7 of the Criminal Justice Authorities Act of 19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^158]: Amended by No I 3 of the FA of 26 Sept. 2014 on Victims’ Right to Information, in force since 1 Jan. 2016 (AS 2015 1623; BBl 2014 889 913).
-[^159]: Amended by No I 3 of the FA of 26 Sept. 2014 on Victims’ Right to Information, in force since 1 Jan. 2016 (AS 2015 1623; BBl 2014 889 913).
-[^160]: Inserted by No I 3 of the FA of 26 Sept. 2014 on Victims’ Right to Information, in force since 1 Jan. 2016 (AS 2015 1623; BBl 2014 889 913).
-[^161]: SR 311.0
-[^162]: SR 311.0
-[^163]: Repealed by Annex No 3 of the FA of 19 June 2015 (Amendments to the Law of Criminal Sanctions), with effect from 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^164]: SR 311.0
-[^165]: Amended by Annex No 5 of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain criminal offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
-[^166]: Inserted by No I of the FA of 25 Sept. 2020 (Preventive Detention in the Procedure for Separate Subsequent Decisions), in force since 1 March 2021 (AS 2021 75; BBl 2019 6697).
-[^167]: Inserted by No I of the FA of 25 Sept. 2020 (Preventive Detention in the Procedure for Separate Subsequent Decisions), in force since 1 March 2021 (AS 2021 75; BBl 2019 6697).
-[^168]: SR 311.0
-[^169]: SR 311.0
-[^170]: SR 311.0
-[^171]: Amended by Annex No 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders, in force since 1 Jan. 2015 (AS 2014 2055; BBl 2012 8819).
-[^172]: SR 311.0
+[^130]: Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
+[^131]: Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
+[^132]: Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
+[^133]: SR 780.1
+[^134]: Amended by No I 12 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^135]: SR 780.1
+[^136]: Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
+[^137]: Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
+[^138]: SR 780.1
+[^139]: Inserted by Annex No II 7 of the Criminal Justice Authorities Act of 19 March 2010 (AS 2010 3267; BBl 2008 8125). Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
+[^140]: Amended by Annex No II 7 of the Criminal Justice Authorities Act of 19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^141]: Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
+[^142]: Originally before Art. 286.
+[^143]: Inserted by No I of the FA of 14 Dec. 2012 on Undercover Investigations and Enquiries, in force since 1 May 2013 (AS 2013 1051; BBl 2012 5591 5609).
+[^144]: Amended by No I 12 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^145]: Amended by Annex No II 7 of the Criminal Justice Authorities Act of 19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^146]: SR 142.20
+[^147]: SR 211.221.31
+[^148]: Amended by No II of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
+[^149]: SR 514.51
+[^150]: SR 732.1
+[^151]: Correction by the Federal Assembly Drafting Committee dated 19 Sept. 2014, published on 4 Oct. 2014 (AS 2011 4487).
+[^152]: SR 812.121
+[^153]: SR 946.202
+[^154]: Inserted by Art. 34 No 2 of the Sport Promotion Act of 17 June 2012 (AS 2012 3953; BBl 2009 8189). Amended by Annex No II 2 of the Gambling Act of 29 Sept. 2017, in force since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
+[^155]: SR 415.0
+[^156]: Inserted by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
+[^157]: SR 514.54
+[^158]: Inserted by Annex No 1 of the FD of 29 Sept. 2017 (Medicrime Convention), in force since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
+[^159]: SR 812.21
+[^160]: Inserted by Annex No II 2 of the Gambling Act of 29 Sept. 2017, in force since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
+[^161]: SR 935.51
+[^162]: Inserted by Annex No II 3 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^163]: SR 121
+[^164]: SR 322.1
+[^165]: Amended by No I of the FA of 14 Dec. 2012 on Undercover Investigations and Enquiries, in force since 1 May 2013 (AS 2013 1051; BBl 2012 5591 5609).
+[^166]: Amended by No I of the FA of 14 Dec. 2012 on Undercover Investigations and Enquiries, in force since 1 May 2013 (AS 2013 1051; BBl 2012 5591 5609).
+[^167]: SR 812.121
+[^168]: Inserted by No I of the FA of 14 Dec. 2012 on Undercover Investigations and Enquiries, in force since 1 May 2013 (AS 2013 1051; BBl 2012 5591 5609).
+[^169]: Amended by Annex No II 7 of the Criminal Justice Authorities Act of 19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^170]: Amended by No I 3 of the FA of 26 Sept. 2014 on Victims’ Right to Information, in force since 1 Jan. 2016 (AS 2015 1623; BBl 2014 889 913).
+[^171]: Amended by No I 3 of the FA of 26 Sept. 2014 on Victims’ Right to Information, in force since 1 Jan. 2016 (AS 2015 1623; BBl 2014 889 913).
+[^172]: Inserted by No I 3 of the FA of 26 Sept. 2014 on Victims’ Right to Information, in force since 1 Jan. 2016 (AS 2015 1623; BBl 2014 889 913).
 [^173]: SR 311.0
-[^174]: SR 0.101
-[^175]: Amended by Annex No 3 of the FA of 1 Oct. 2021, in force since 1 July 2022 (AS 2022 289; BBl 2021 300, 889).
-[^176]: Repealed by Annex No II 7 of the Criminal Justice Authorities Act of 19 March 2010, with effect from 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^177]: SR 311.0
-[^178]: SR 281.1
-[^179]: SR 281.1
-[^180]: Inserted by No I 2 of the FA of 28 Sept. 2012 (Transcription Regulations), in force since 1 May 2013 (AS 2013 851; BBl 2012 5707 5719).
-[^181]: FCD of 31 March 2010.
-[^182]: [BS 3 303; AS 1971 777 No III 4; 1974 1857 Annex No 2; 1978 688 Art. 88 No 4; 1979 1170; 1992 288 Annex No 15, 2465 Annex No 2; 1993 1993; 1997 2465 Annex No 7; 2000 505 No I 3, 2719 No II 3, 2725 No II; 2001 118 No I 3, 3071 No II 1, 3096 Annex No 2, 3308; 2003 2133 Annex No 9; 2004 1633 No I 4; 2005 5685 Annex No 19; 2006 1205 Annex No 10; 2007 6087; 2008 1607 Annex No 1, 4989 Annex 1 No 6, 5463 Annex No 3; 2009 6605 Annex No II 3]
-[^183]: [AS 2004 1409; 2006 2197 Annex No 29; 2007 5437 Annex No II 6; 2006 5437 Art. 2 No 2. AS 2010 1881 Annex 1 No I 2]
-[^184]: The amendments may be consulted under AS 2010 1881.
-[^185]: The new VSA came into force on 1 Jan. 2009.
-[^186]: SR 312.5
-[^187]: SR 322.1
-[^188]: AS 2016 4687
+[^174]: SR 311.0
+[^175]: Repealed by Annex No 3 of the FA of 19 June 2015 (Amendments to the Law of Criminal Sanctions), with effect from 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^176]: SR 311.0
+[^177]: Amended by Annex No 5 of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain criminal offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+[^178]: Inserted by Annex 1 No 2 of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
+[^179]: Inserted by No I of the FA of 25 Sept. 2020 (Preventive Detention in the Procedure for Separate Subsequent Decisions), in force since 1 March 2021 (AS 2021 75; BBl 2019 6697).
+[^180]: Inserted by No I of the FA of 25 Sept. 2020 (Preventive Detention in the Procedure for Separate Subsequent Decisions), in force since 1 March 2021 (AS 2021 75; BBl 2019 6697).
+[^181]: SR 311.0
+[^182]: SR 311.0
+[^183]: SR 311.0
+[^184]: Amended by Annex No 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders, in force since 1 Jan. 2015 (AS 2014 2055; BBl 2012 8819).
+[^185]: SR 311.0
+[^186]: SR 311.0
+[^187]: SR 0.101
+[^188]: Amended by Annex No 3 of the FA of 1 Oct. 2021, in force since 1 July 2022 (AS 2022 289; BBl 2021 300, 889).
+[^189]: Repealed by Annex No II 7 of the Criminal Justice Authorities Act of 19 March 2010, with effect from 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^190]: SR 311.0
+[^191]: SR 281.1
+[^192]: SR 281.1
+[^193]: Inserted by No I 2 of the FA of 28 Sept. 2012 (Transcription Regulations), in force since 1 May 2013 (AS 2013 851; BBl 2012 5707 5719).
+[^194]: FCD of 31 March 2010.
+[^195]: [BS 3 303; AS 1971 777 No III 4; 1974 1857 Annex No 2; 1978 688 Art. 88 No 4; 1979 1170; 1992 288 Annex No 15, 2465 Annex No 2; 1993 1993; 1997 2465 Annex No 7; 2000 505 No I 3, 2719 No II 3, 2725 No II; 2001 118 No I 3, 3071 No II 1, 3096 Annex No 2, 3308; 2003 2133 Annex No 9; 2004 1633 No I 4; 2005 5685 Annex No 19; 2006 1205 Annex No 10; 2007 6087; 2008 1607 Annex No 1, 4989 Annex 1 No 6, 5463 Annex No 3; 2009 6605 Annex No II 3]
+[^196]: [AS 2004 1409; 2006 2197 Annex No 29; 2007 5437 Annex No II 6; 2006 5437 Art. 2 No 2. AS 2010 1881 Annex 1 No I 2]
+[^197]: The amendments may be consulted under AS 2010 1881.
+[^198]: The new VSA came into force on 1 Jan. 2009.
+[^199]: SR 312.5
+[^200]: SR 322.1
+[^201]: AS 2016 4687
