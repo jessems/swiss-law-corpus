@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.11"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.11/versions/4380/show_as_json"
+version: "2023-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.11/versions/5342/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16370"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Mittelschulgesetz
 
-Vom 29.06.2005 (Stand 01.01.2015)
+Vom 29.06.2005 (Stand 01.08.2023)
 
 Der Kantonsrat von Solothurn
 
@@ -77,7 +77,7 @@ beschliesst:
 
 <sup>1</sup> Der Beginn des Schuljahres richtet sich nach den Vorschriften für die Volksschule.
 
-<sup>2</sup> Das Schuljahr umfasst 38 Unterrichtswochen. Das Departement legt den Zeitpunkt der Unterrichtswochen und der unterrichtsfreien Zeit fest.
+<sup>2</sup> Das Schuljahr umfasst 38 Unterrichtswochen bei 52 Kalenderwochen und 39 Unterrichtswochen bei 53 Kalenderwochen. Das Departement legt den Zeitpunkt der Unterrichtswochen und der unterrichtsfreien Zeit fest.\*
 
 ###### § 8 Qualitätsentwicklung und Beurteilung der Schulen
 
@@ -237,7 +237,7 @@ beschliesst:
 
 ###### § 27 Private Mittelschulen
 
-<sup>1</sup> Wer eine private Mittelschule betreibt, bedarf der Bewilligung des Regierungsrates.
+<sup>1</sup> Wer eine private Mittelschule betreibt, bedarf der Bewilligung des Departements.\*
 
 <sup>2</sup> Die Bewilligung ist zu erteilen, wenn
 
@@ -307,6 +307,8 @@ GS 100, 180
 | 10.12.2014 | 01.01.2015 | § 19 Abs. 3 | geändert | GS 2014, 71 |
 | 10.12.2014 | 01.01.2015 | § 19<sup>bis</sup> | eingefügt | GS 2014, 71 |
 | 10.12.2014 | 01.01.2015 | § 22 Abs. 4<sup>bis</sup> | eingefügt | GS 2014, 71 |
+| 26.01.2022 | 01.08.2023 | § 7 Abs. 2 | geändert | GS 2022, 3 |
+| 26.01.2022 | 01.08.2023 | § 27 Abs. 1 | geändert | GS 2022, 3 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -320,6 +322,7 @@ GS 100, 180
 | § 6 Abs. 1 | 10.12.2014 | 01.01.2015 | geändert | GS 2014, 71 |
 | § 6 Abs. 2 | 10.12.2014 | 01.01.2015 | eingefügt | GS 2014, 71 |
 | § 6 Abs. 3 | 10.12.2014 | 01.01.2015 | eingefügt | GS 2014, 71 |
+| § 7 Abs. 2 | 26.01.2022 | 01.08.2023 | geändert | GS 2022, 3 |
 | § 8<sup>bis</sup> | 03.11.2010 | 01.01.2011 | eingefügt | GS 105 |
 | § 15 Abs. 2 | 10.12.2014 | 01.01.2015 | aufgehoben | GS 2014, 71 |
 | § 16 Abs. 3 | 10.12.2014 | 01.01.2015 | aufgehoben | GS 2014, 71 |
@@ -328,6 +331,7 @@ GS 100, 180
 | § 22 Abs. 4<sup>bis</sup> | 10.12.2014 | 01.01.2015 | eingefügt | GS 2014, 71 |
 | § 24 | 29.10.2008 | 01.01.2009 | totalrevidiert | - |
 | § 25 | 29.10.2008 | 01.01.2009 | totalrevidiert | - |
+| § 27 Abs. 1 | 26.01.2022 | 01.08.2023 | geändert | GS 2022, 3 |
 
 [^1]: BGS 111.1.
 [^2]: BGS 124.11.
