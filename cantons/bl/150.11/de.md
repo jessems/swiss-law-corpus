@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.11"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/231106/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231282/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3049"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Personalgesetz * (Personalverordnung)
-Vom 19. Dezember 2000 (Stand 1. Januar 2022)
+Vom 19. Dezember 2000 (Stand 1. August 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 5, § 6 Bst. b, c und e, § 13 Abs. 2, § 16 Abs. 2, § 19 Abs. 4,
 § 41 Abs. 4 und § 42 Abs. 3 des Gesetzes vom 25. September 19971) über die
@@ -3642,6 +3642,16 @@ geändert
 
 GS 2021.118
 
+27.06.2023
+
+01.08.2023
+
+Anhang I
+
+Inhalt geändert
+
+GS 2023.051
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
@@ -5910,7 +5920,7 @@ Anhang I
 
 15.01.2019
 
-01.01.2019
+01.08.2019
 
 Inhalt geändert
 
@@ -5920,7 +5930,7 @@ Anhang I
 
 15.01.2019
 
-01.08.2019
+01.01.2019
 
 Inhalt geändert
 
@@ -5956,6 +5966,16 @@ Inhalt geändert
 
 GS 2021.080
 
+Anhang I
+
+27.06.2023
+
+01.08.2023
+
+Inhalt geändert
+
+GS 2023.051
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
@@ -5964,7 +5984,7 @@ Anhang I zur Verordnung zum Personalgesetz: Modellumschreibungen
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-01/2022
+08/2023
 
 S. 1
 
@@ -6702,6 +6722,7 @@ Forschungsarbeiten
 Fachwissenschaftliche Publikationen
 oder
 − Errichten komplexer öffentlicher Urkunden
+
 −
 −
 −
@@ -10317,57 +10338,15 @@ Logopädie / Psychomotorik
 Die Modellumschreibungen der Funktionsketten 415 Pädagogische Hochschule und 413
 Berufsschule für Pflege wurden in der Version 12/2007 gelöscht.
 Die Modellumschreibungen der Funktionskette 403 Realschule, 404 Berufswahlklasse und 406
-Werkjahr wurden in der Version 8/2016 gelöscht.
+Werkjahr wurden in der Version 08/2016 gelöscht.
+Die Modellumschreibungen der Funktionskette 415 Sozialpädagogik mit Unterrichtsbezug
+wurden mit der Version 08/2023 gelöscht.
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-12/2020
+08/2023
 
 S. 106
-
-Vorschulheilpädagogischer Dienst
-
-401 B.12
-
-Aufgaben - Selbständigkeit - Verantwortung
-Erfassen und Fördern entwicklungsauffälliger Kinder im Kindergartenalter
-−
-−
-−
-−
-
-Selbständiges Erstellen von Anamnese und Diagnose
-Festlegen, Durchführen und Kontrolle von heilpädagogischen Massnahmen
-Abfassen von Berichten
-Beraten der Erziehungsberechtigten sowie der Kindergartenlehrpersonen
-
-Die Aufgaben sind nur allgemein umschrieben und müssen nach den Ideen des Stufenlehrplanes
-selbständig gelöst werden
-Besondere Anforderungen
-− Teamfähigkeit
-− Korrekter Umgang mit Kindern im Vorschulalter
-Hinweise
-− Die Arbeitsbedingungen, insbesondere Arbeitszeit und Ferienregelung, richten sich nach dem
-jeweiligen Arbeitgeber/Betrieb
-
-Ausbildung - Erfahrung
-−
-
-DMS III
-2 Jahre Kindergartenseminar
-2 Jahre heilpädagogisches Diplom (oder 4 Jahre berufsbegleitend) und
-4 Jahre Berufserfahrung
-
-Pflichtstunden pro Woche
-−
-
-vgl. Personaldekret § 5
-
-Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
-
-07/2010
-
-S. 107
 
 Lehrperson Primarstufe (1.-8. SJ)
 
@@ -10419,96 +10398,107 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2019
 
-S. 108
+S. 107
 
-Heilpädagogik Unterstufe/Mittelstufe
+Schulische Heilpädagogik
+Primarstufe
 
 405 A.11
 
 Aufgaben - Selbständigkeit - Verantwortung
-Planen und Durchführen von Unterricht in allgemein bildenden Fächern an Kleinklassen der Primarstufe
-Führen einer Schulklasse als Klassenlehrerin oder Klassenlehrer
-Kinder im Einzel- oder Gruppenunterricht fördern (ambulante Massnahmen)
-Abfassen von Berichten und Anträgen
-Mitwirken bei der Erarbeitung von Lehrplänen, sowie der Durchführung von Lehrerinnen/Lehrer- und
-Fachkonferenzen
-− Mitwirken bei Tätigkeiten an der Schule
-− Tätigkeit im Umfeld der Schule: Elternabende, Sprechstunden, etc.
-−
-−
-−
-−
-
-Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen des Lehrplanes selbständig gelöst
-werden
+− Führung der Schulklasse
+− Schüler/innen mit besonderem Bildungs- und Förderbedarf im gesamten Entwicklungsspektrum
+betreffend besonderen Begabungen, Behinderungen, Entwicklungs- oder Verhaltensstörungen beraten,
+unterstützen, unterrichten und beurteilen
+− Sonderpädagogische Massnahmen gestützt auf lern- und förderdiagnostische Verfahren planen,
+durchführen und auswerten
+− Umsetzung der heilpädagogischen Förderung gemäss Schulprogramm
+− Gesamtverantwortung für das Umsetzen des pädagogischen und heilpädagogischen Auftrags und des
+Erziehungsauftrags für die gesamte Klasse im Rahmen des Lehrplans
+− Gesamtverantwortung für das Einleiten und Durchführen von Massnahmen der heilpädagogischen
+Förderung
+− Sonderpädagogische Massnahmen im Einzel-, im Gruppen- oder im Klassenunterricht umsetzen
+− Ausarbeiten und Gestalten von Unterrichtseinheiten und -materialien
+− Erstellen von Jahres-, Quartals-, Wochen- und Tagesplänen auf Basis der individuellen
+Förderdiagnostik
+− Gesamtbeurteilung, inkl. Promotionsrelevante Beurteilungen, der Schüler/innen
+− Förderdiagnose und Förderplanung erstellen, durchführen, dokumentieren und evaluieren
+− Beurteilung, Begleitung und Beratung der Schüler/innen mit Förderbedarf
+− Organisation und Durchführung von Klassenaktivitäten, Mitwirkung an Fachbereichsaufgaben
+− Beratung der Erziehungsberechtigten von Schüler/innen mit Förderbedarf
+Die Aufgaben sind nur allgemein umschrieben und müssen nach den Vorgaben der jeweiligen Schulstufe
+und -organisation, des Stufenlehrplans, des Schulprogramms und des Berufsauftrags selbständig gelöst
+werden.
 Besondere Anforderungen
 − Teamfähigkeit
-− Korrekter Umgang mit Kindern
+− Verantwortung für Schüler/innen mit speziellem Förderbedarf
 Hinweise
+− Integrative Spezielle Förderung (ISF) und Separative Spezielle Förderung (EK, KK) an Regelschulen
 
 Ausbildung - Erfahrung
 −
-
-DMS III
-3 Jahre Primarlehrerseminar
-2 Jahre Heilpädagogisches Diplom (oder 4 Jahre berufsbegleitend) und
-4 Jahre Berufserfahrung
-
-Pflichtstunden pro Woche
 −
 
-vgl. Personaldekret § 5
+Master of Arts Sonderpädagogik (MA in Special Needs Education) oder Diplom als Sonderpädagogin/Sonderpädagoge (EDK) mit Vertiefungsrichtung Schulische Heilpädagogik
+3 Jahre Berufserfahrung
 
+Pflichtstunden pro Woche
+vgl. Personaldekret
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+08/2023
 
-S. 109
+S. 108
 
-Heilpädagogik Oberstufe
+Schulische Heilpädagogik
+Sekundarstufe I
 
 405 B.10
 
 Aufgaben - Selbständigkeit - Verantwortung
-Planen und Durchführen von Unterricht in allgemein bildenden Fächern an Kleinklassen der Oberstufe
-Führen einer Schulklasse als Klassenlehrerin oder Klassenlehrer
-Kinder im Einzel- oder Gruppenunterricht fördern (ambulante Massnahmen)
-Abfassen von Berichten und Anträgen
-Mitwirken bei der Erarbeitung von Lehrplänen, sowie der Durchführung von Lehrerinnen/Lehrer- und
-Fachkonferenzen
-− Mitwirken bei Tätigkeiten an der Schule
-− Tätigkeit im Umfeld der Schule: Elternabende, Sprechstunden, etc.
-−
-−
-−
-−
-
-Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen des Lehrplanes selbständig gelöst
-werden
+− Führung der Schulklasse
+− Schüler/innen mit besonderem Bildungs- und Förderbedarf im gesamten Entwicklungsspektrum
+betreffend besonderen Begabungen, Behinderungen, Entwicklungs- oder Verhaltensstörungen beraten,
+unterstützen, unterrichten und beurteilen
+− Sonderpädagogische Massnahmen gestützt auf lern- und förderdiagnostische Verfahren planen,
+durchführen und auswerten
+− Umsetzung der heilpädagogischen Förderung gemäss Schulprogramm
+− Gesamtverantwortung für das Umsetzen des pädagogischen und heilpädagogischen Auftrags und des
+Erziehungsauftrags für die gesamte Klasse im Rahmen des Lehrplans
+− Gesamtverantwortung für das Einleiten und Durchführen von Massnahmen der heilpädagogischen
+Förderung
+− Sonderpädagogische Massnahmen im Einzel-, im Gruppen- oder im Klassenunterricht umsetzen
+− Ausarbeiten und Gestalten von Unterrichtseinheiten und -materialien
+− Erstellen von Jahres-, Quartals-, Wochen- und Tagesplänen auf Basis der individuellen
+Förderdiagnostik
+− Gesamtbeurteilung, inkl. Promotionsrelevante Beurteilungen, der Schüler/innen
+− Förderdiagnose und Förderplanung erstellen, durchführen, dokumentieren und evaluieren
+− Beurteilung, Begleitung und Beratung der Schüler/innen mit Förderbedarf
+− Organisation und Durchführung von Klassenaktivitäten, Mitwirkung an Fachbereichsaufgaben
+− Beratung der Erziehungsberechtigten von Schüler/innen mit Förderbedarf
+Die Aufgaben sind nur allgemein umschrieben und müssen nach den Vorgaben der jeweiligen Schulstufe
+und -organisation, des Stufenlehrplans, des Schulprogramms und des Berufsauftrags selbständig gelöst
+werden.
 Besondere Anforderungen
 − Teamfähigkeit
-− Korrekter Umgang mit Kindern
+− Verantwortung für Schüler/innen mit speziellem Förderbedarf
 Hinweise
+− Integrative Spezielle Förderung (ISF) und Separative Spezielle Förderung (EK, KK) an Regelschulen
 
 Ausbildung - Erfahrung
 −
+−
 
-DMS III
-3 Jahre Primarlehrerseminar
-1 Jahr Reallehrerseminar
-2 Jahre Heilpädagogisches Diplom (oder 4 Jahre berufsbegleitend) und
+Master of Arts Sonderpädagogik (MA in Special Needs Education) oder Diplom als Sonderpädagogin/Sonderpädagoge (EDK) mit Vertiefungsrichtung Schulische Heilpädagogik
 4 Jahre Berufserfahrung
 
 Pflichtstunden pro Woche
-−
-
-vgl. Personaldekret § 5
-
+vgl. Personaldekret
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+08/2023
 
-S. 110
+S. 109
 
 Lehrperson Sek I (9.-11. SJ)
 
@@ -10558,7 +10548,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 01/2019
 
-S. 111
+S. 110
 
 Schulsozialarbeit Sek I
 
@@ -10594,7 +10584,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2019
 
-S. 112
+S. 111
 
 Lehrperson Sek II Gymnasium/FMS
 
@@ -10641,7 +10631,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2019
 
-S. 113
+S. 112
 
 Lehrperson Sek II Individual- und Gruppenunterricht
 
@@ -10687,7 +10677,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2019
 
-S. 114
+S. 113
 
 Gymnasium Instrumental
 
@@ -10724,7 +10714,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2019
 
-S. 115
+S. 114
 
 GIB / BMS
 
@@ -10762,7 +10752,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 116
+S. 115
 
 GIB / BMS
 
@@ -10801,7 +10791,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 117
+S. 116
 
 GIB / BMS Sport und wiss. Fach
 
@@ -10844,7 +10834,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 118
+S. 117
 
 GIB / BMS Sport und wiss. Fach
 
@@ -10886,7 +10876,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 119
+S. 118
 
 GIB Fachabteilung
 
@@ -10924,7 +10914,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 120
+S. 119
 
 GIB Fachabteilung
 
@@ -10961,7 +10951,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 121
+S. 120
 
 GIB Fachabteilung
 
@@ -10998,7 +10988,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 122
+S. 121
 
 GIB / Fachabteilung Sport und wiss. Fach
 
@@ -11040,7 +11030,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 123
+S. 122
 
 GIB Vorlehre
 
@@ -11079,7 +11069,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 124
+S. 123
 
 Handelsschule/KV M-Strang
 
@@ -11122,7 +11112,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 125
+S. 124
 
 Handelsschule/KV M-Strang Sport und wiss. Fach
 
@@ -11170,7 +11160,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 126
+S. 125
 
 Handelsschule/KV E-Strang
 
@@ -11214,7 +11204,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 127
+S. 126
 
 Handelsschule/KV E-Strang Sport und wiss. Fach
 
@@ -11263,7 +11253,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 128
+S. 127
 
 Handelsschule/KV G-Strang
 
@@ -11309,7 +11299,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 129
+S. 128
 
 Handelsschule/KV G-Strang
 
@@ -11349,7 +11339,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 130
+S. 129
 
 Handelsschule/KV G-Strang
 
@@ -11390,7 +11380,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 131
+S. 130
 
 Handelsschule/KV G-Strang Sport und wiss. Fach
 
@@ -11431,7 +11421,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 132
+S. 131
 
 Handelsschule/KV Kunst
 
@@ -11469,7 +11459,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 133
+S. 132
 
 Handelsschule/KV Warenkunde
 
@@ -11506,7 +11496,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 134
+S. 133
 
 Handelsschule/KV Verkaufskunde
 
@@ -11543,7 +11533,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 135
+S. 134
 
 Jugendmusikschule
 
@@ -11577,7 +11567,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 136
+S. 135
 
 Kantonale Technikerschule
 
@@ -11620,29 +11610,25 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 137
+S. 136
 
-Logopädie
+Logopädie für den Vorschul- und Schulbereich
 
 414 A.13
 
 Aufgaben - Selbständigkeit - Verantwortung
-Behandeln von sprachgebrechlichen Menschen mit dem Ziel, die Sprache zu entwickeln, zu verbessern
-oder wieder zu erwerben.
-−
-−
-−
-−
-−
-
-Selbständiges Erstellen von Anamnese und Differentialdiagnose sowie Festlegen der Therapie
-Führen von Verlaufs- und Therapieerfolgskontrollen
-Abfassen von Berichten
-Einbezug des individuellen Umfeldes in die Abklärungs-, Therapie- und Rehabilitationsmassnahmen
-In klinischer Tätigkeit: Anleitung/Ausbildung von Logopädie-Studenten und -Studentinnen
-
+Prävention, Diagnostik, Beratung und Therapie bei allen Arten von Störungen der gesprochenen und
+geschriebenen Sprache sowie bei Sprech-, Stimm- und Schluckstörungen bei Schülerinnen und Schülern
+und Vorschulkindern.
+− Selbständiges Erstellen von Anamnese und Diagnose sowie Gestalten und Durchführen der Therapie in
+Einzel- oder Gruppensettings
+− Führen von Verlaufs- und Therapiekontrollen
+− Abfassen von Berichten
+− Beraten der Erziehungsberechtigten, des schulischen Umfelds, der Klassen- und Regellehrpersonen
+sowie der Schulleitungen
+− Interdisziplinäre Zusammenarbeit mit Klassen- und Regellehrpersonen
 Besondere Anforderungen
-− Einfühlungsvermögen
+
 Hinweise
 − Die Arbeitsbedingungen, insbesondere Arbeitszeit und Ferienregelung, richten sich nach dem
 jeweiligen Arbeitgeber/Betrieb
@@ -11650,9 +11636,7 @@ jeweiligen Arbeitgeber/Betrieb
 Ausbildung - Erfahrung
 −
 
-Matura
-Sozialpraktikum 1 Jahr
-3 Jahre Pädagogisches Seminar und
+Bachelor of Arts in Speech and Language Therapy / Diplom als Logopädin / Logopäde (EDK) und
 2 Jahre Berufserfahrung
 
 Pflichtstunden pro Woche
@@ -11662,9 +11646,9 @@ vgl. Personaldekret § 5
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-12/2020
+08/2023
 
-S. 138
+S. 137
 
 Psychomotorik
 
@@ -11706,7 +11690,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 139
+S. 138
 
 Auszug Einreihungsplan
 Funktionsbereich 5: Justiz
@@ -11739,7 +11723,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 140
+S. 139
 
 Funktionskette: Untersuchungsfunktion
 Untersuchungsfunktion I
@@ -11776,7 +11760,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 141
+S. 140
 
 Funktionskette: Untersuchungsfunktion
 Untersuchungsfunktion II
@@ -11819,7 +11803,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 142
+S. 141
 
 Funktionskette: Untersuchungsfunktion
 Untersuchungsfunktion WK I
@@ -11857,7 +11841,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 143
+S. 142
 
 Funktionskette: Untersuchungsfunktion
 Untersuchungsfunktion III
@@ -11899,7 +11883,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 144
+S. 143
 
 Funktionskette: Untersuchungsfunktion
 Untersuchungsfunktion WK II
@@ -11943,7 +11927,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 145
+S. 144
 
 Funktionskette: Staatsanwalt/-anwältin
 Staatsanwalt/-anwältin I
@@ -12000,7 +11984,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 146
+S. 145
 
 Funktionskette: Staatsanwalt/-anwältin
 Staatsanwalt/-anwältin II
@@ -12057,7 +12041,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 147
+S. 146
 
 Funktionskette: Staatsanwalt/-anwältin
 Staatsanwalt/-anwältin GK/RV/StB
@@ -12115,7 +12099,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 148
+S. 147
 
 Funktionskette: Staatsanwalt/-anwältin
 Staatsanwalt/-anwältin III
@@ -12172,7 +12156,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 149
+S. 148
 
 Funktionskette: Staatsanwalt/-anwältin
 Staatsanwalt/-anwältin WK
@@ -12233,7 +12217,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 150
+S. 149
 
 Funktionskette: Gerichtsschreiber/in
 Gerichtsschreiber/in 1
@@ -12280,7 +12264,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 151
+S. 150
 
 Funktionskette: Gerichtsschreiber/in
 Gerichtsschreiber/in 2
@@ -12335,7 +12319,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 152
+S. 151
 
 Funktionskette: Gerichtsschreiber/in
 Gerichtsschreiber/in 2. Instanz
@@ -12375,7 +12359,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 153
+S. 152
 
 Funktionskette: Gerichtspräsident/in 1. Instanz
 Gerichtspräsident/in 1. Instanz
@@ -12427,7 +12411,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 154
+S. 153
 
 Auszug Einreihungsplan
 Funktionsbereich 6: Polizei
@@ -12470,7 +12454,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 155
+S. 154
 
 Funktionskette: Polizeiaspirant/-in
 Polizeiaspirant/-in
@@ -12500,7 +12484,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2013
 
-S. 156
+S. 155
 
 Funktionskette: Polizeiliche Sachbearbeitung
 Inspektor-/in III
@@ -12549,7 +12533,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2013
 
-S. 157
+S. 156
 
 Funktionskette: Polizeiliche Sachbearbeitungsfunktion
 Polizeiliche Sicherheitsassistenz II
@@ -12612,7 +12596,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2013
 
-S. 158
+S. 157
 
 Funktionskette: Polizeiliche Sachbearbeitungsfunktion
 Inspektor-/in III
@@ -12664,7 +12648,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2013
 
-S. 159
+S. 158
 
 Funktionskette: Polizeiliche Sachbearbeitungsfunktion
 Polizeiliche Sicherheitsassistenz I
@@ -12714,7 +12698,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2013
 
-S. 160
+S. 159
 
 Funktionskette: Polizeiliche Sachbearbeitungsfunktion
 Inspektor-/in II
@@ -12742,7 +12726,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 161
+S. 160
 
 Funktionskette: Polizeiliche Sachbearbeitungsfunktion
 Inspektor-/in I
@@ -12770,7 +12754,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 162
+S. 161
 
 Funktionskette: Polizeiliche Sachbearbeitungsfunktion
 Hauptinspektor-/in II
@@ -12797,7 +12781,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 163
+S. 162
 
 Funktionskette: Polizeiliche Führungsfunktion – Fachspezialist/in
 Hauptinspektor/in I
@@ -12836,7 +12820,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 164
+S. 163
 
 Funktionskette: Polizeiliche Führungsfunktion – Fachspezialist/in
 Kommissar/in II
@@ -12868,7 +12852,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 165
+S. 164
 
 Funktionskette: Polizeiliche Führungsfunktion – Fachspezialist/in
 Kommissar/in I
@@ -12898,7 +12882,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 166
+S. 165
 
 Auszug Einreihungsplan
 Funktionsbereich 7: Allgemeine Führungsfunktionen
@@ -12918,7 +12902,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 167
+S. 166
 
 Allgemeine Führungsfunktion 2
 
@@ -12957,7 +12941,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 168
+S. 167
 
 Allgemeine Führungsfunktion 2
 
@@ -13000,7 +12984,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 169
+S. 168
 
 Schulleitung Primarstufe
 
@@ -13035,7 +13019,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 01/2022
 
-S. 170
+S. 169
 
 Konrektorat Primarstufe
 
@@ -13071,7 +13055,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 01/2022
 
-S. 171
+S. 170
 
 Schulleitung Sekundarstufe I
 
@@ -13110,7 +13094,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 01/2022
 
-S. 172
+S. 171
 
 Konrektorat Sekundarstufe I
 
@@ -13149,7 +13133,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 01/2022
 
-S. 173
+S. 172
 
 Allgemeine Führungsfunktion 2
 
@@ -13192,7 +13176,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 174
+S. 173
 
 Rektorat Volksschule (Primarstufe + Sekundarstufe I)
 
@@ -13228,7 +13212,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 01/2022
 
-S. 175
+S. 174
 
 Allgemeine Führungsfunktion 1
 
@@ -13255,7 +13239,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 176
+S. 175
 
 Allgemeine Führungsfunktion 1
 
@@ -13282,7 +13266,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 177
+S. 176
 
 Allgemeine Führungsfunktion 1
 
@@ -13309,4 +13293,4 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 178
+S. 177
