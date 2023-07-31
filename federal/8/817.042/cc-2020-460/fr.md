@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/460"
 title: "Ordonnance du 27 mai 2020 sur l'exécution de la législation sur les denrées alimentaires (OELDAl)"
 short: "OELDAl"
 lang: "fr"
-version: "2023-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20230301/fr/xml/fedlex-data-admin-ch-eli-cc-2020-460-20230301-fr-xml-2.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20230801/fr/xml/fedlex-data-admin-ch-eli-cc-2020-460-20230801-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’exécution de la législation sur les denrées alimentaire
 
 (OELDAl)
 
-du 27 mai 2020 (État le 1<sup>er</sup> mars 2023)
+du 27 mai 2020 (État le 1<sup>er</sup> août 2023)
 
 Le Conseil fédéral suisse,
 
@@ -1441,6 +1441,13 @@ S’ils ont déjà été envoyés au moment de l’entrée en vigueur de la modi
 - e. comboux ou gombos en provenance du Vietnam;
 - f. extrait de vanille en provenance des États-Unis.
 
+###### Art. 118d[^54] Disposition transitoire de la modification du 7 juillet 2023
+
+S’ils ont déjà été envoyés au moment de l’entrée en vigueur de la modification du 7 juillet 2023, les lots des denrées alimentaires ci-après peuvent être importés jusqu’au 10 septembre 2023 sans certificat officiel ni résultats d’échantillonnages et d’analyses:
+
+- a. amandes d’abricot non transformées provenant de Turquie;
+- b. pistaches et de produits dérivés provenant des États-Unis qui ont été expédiés à partir de la Turquie.
+
 ###### Art. 119 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2020.
@@ -1460,7 +1467,7 @@ Annexe 2
 
 # Denrées alimentaires d’origine non animale provenant de certains pays, temporairement soumises à des contrôles renforcés en vertu des art. 37 à 43
 
-- 1. Ensemble des denrées alimentaires figurant à l’annexe I du règlement d’exécution (UE) 2019/1793[^54].
+- 1. Ensemble des denrées alimentaires figurant à l’annexe I du règlement d’exécution (UE) 2019/1793[^55].
 - 2. Les procédures d’échantillonnage et les méthodes d’analyses sont régies par l’annexe III du règlement d’exécution, dans la mesure où l’annexe I du règlement d’exécution y renvoie.
 
 Annexe 3
@@ -1469,9 +1476,10 @@ Annexe 3
 
 # Denrées alimentaires d’origine non animale provenant de certains pays, dont l’importation est soumise à des contrôles renforcés avec conditions supplémentaires en vertu des art. 37 à 43, en raison d’un risque de contamination par des mycotoxines, par des résidus de pesticides ou en raison d’un risque de contamination microbienne
 
-- 1. Ensemble des denrées alimentaires figurant à l’annexe II, tableau 1, du règlement d’exécution (UE) 2019/1793[^55], à l’exception de de la gomme de guar originaire d’Inde.
-- 2. Denrées alimentaires composées au sens de l’annexe II, tableau 2, énumérées à l’annexe II, tableau 1, du règlement d’exécution, en raison d’un risque de contamination par les mycotoxines et contenant plus de 20 % de la denrée alimentaire concernée dans le tableau 1.
-- 3. Les procédures d’échantillonnage et les méthodes d’analyses sont régies par l’annexe III du règlement d’exécution, dans la mesure où l’annexe II du règlement d’exécution y renvoie.
+- 1. Ensemble des denrées alimentaires figurant à l’annexe II, tableau 1, du règlement d’exécution (UE) 2019/1793[^56], à l’exception de la gomme de guar originaire d’Inde.
+- 2. Denrées alimentaires au sens de l’annexe II, tableau 2, énumérées à l’annexe II, tableau 1, du règlement d’exécution, en raison d’un risque de contamination par les mycotoxines et contenant plus de 20 % de la denrée alimentaire concernée dans le tableau 1.
+- 3. Tous les denrées alimentaires figurant à l’annexe II, tableau 3, du règlement d’exécution.
+- 4. Les procédures d’échantillonnage et les méthodes d’analyses sont régies par l’annexe III du règlement d’exécution, dans la mesure où l’annexe II du règlement d’exécution y renvoie.
 
 Annexe 4
 
@@ -1493,7 +1501,7 @@ Annexe 4
 
 |  | Francs |  |  |
 |---|---|---|---|
-| 2.1 | Autorisations selon les art. 17, 29, 31, 35, 38 et 50 <br>ODAlOUs[^56] |  | 200–50 000 |
+| 2.1 | Autorisations selon les art. 17, 29, 31, 35, 38 et 50 <br>ODAlOUs[^57] |  | 200–50 000 |
 | 2.2 | Autorisations selon les dispositions du DFI sur les nouvelles sortes de denrées alimentaires |  | 200–50 000 |
 
 ## 3. Examens
@@ -1529,16 +1537,16 @@ Annexe 5
 
 | Analyte(s) | Produit | Méthode |
 |---|---|---|
-| Nitrate | toutes denrées alimentaires | conformément à l’annexe au règlement (CE) n° 1882/2006 de la Commission du 19 décembre 2006[^57] |
-| Mycotoxines | toutes denrées alimentaires | conformément aux annexes I et II au règlement (CE) n° 401/2006 de la Commission du 23 février 2006[^58] |
-| Arsenic (inorganique), plomb, cadmium, mercure et étain (inorganique) | toutes denrées alimentaires | conformément à l’annexe au règlement (CE) n° 333/2007 de la Commission du 28 mars 2007[^59] |
+| Nitrate | toutes denrées alimentaires | conformément à l’annexe au règlement (CE) n° 1882/2006 de la Commission du 19 décembre 2006[^58] |
+| Mycotoxines | toutes denrées alimentaires | conformément aux annexes I et II au règlement (CE) n° 401/2006 de la Commission du 23 février 2006[^59] |
+| Arsenic (inorganique), plomb, cadmium, mercure et étain (inorganique) | toutes denrées alimentaires | conformément à l’annexe au règlement (CE) n° 333/2007 de la Commission du 28 mars 2007[^60] |
 | 3-monochloro-propane-1,2-<br>diol et esters d’acides gras de glycidol | toutes denrées alimentaires | conformément à l’annexe au règlement (CE) n° 333/2007 de la Commission du 28 mars 2007 |
-| Dioxines et PCB | toutes denrées alimentaires | conformément aux annexes I à IV au règlement (UE) 2017/644 de la Commission du 5 avril 2017[^60] |
+| Dioxines et PCB | toutes denrées alimentaires | conformément aux annexes I à IV au règlement (UE) 2017/644 de la Commission du 5 avril 2017[^61] |
 | Hydrocarbures aromatiques polycycliques | toutes denrées alimentaires | conformément à l’annexe au règlement (CE) n° 333/2007 de la Commission du 28 mars 2007 |
-| Acide érucique | toutes denrées alimentaires | conformément à l’annexe au règlement (UE) 2015/705 de la Commission du 30 avril 2015[^61] |
+| Acide érucique | toutes denrées alimentaires | conformément à l’annexe au règlement (UE) 2015/705 de la Commission du 30 avril 2015[^62] |
 | Atropine et scopolamine | toutes denrées alimentaires | conformément à l’annexe 1, partie J au règlement (CE) n° 401/2006 de la Commission du 23 février 2006 |
-| Toxines microbiennes en vertu de l’annexe 9 à l’OCont | toutes denrées alimentaires | conformément à l’annexe III au règlement (UE) n° 2074/2005 de la Commission du 5 décembre 2005[^62] |
-| Divers contaminants | gélatine et collagène | conformément à la *Pharmacopoea Europaea*, 10<sup>e</sup> édition (Ph. Eur. 10), de novembre 2018[^63] |
+| Toxines microbiennes en vertu de l’annexe 9 à l’OCont | toutes denrées alimentaires | conformément à l’annexe III au règlement (UE) n° 2074/2005 de la Commission du 5 décembre 2005[^63] |
+| Divers contaminants | gélatine et collagène | conformément à la *Pharmacopoea Europaea*, 10<sup>e</sup> édition (Ph. Eur. 10), de novembre 2018[^64] |
 
 Annexe 6
 
@@ -1561,7 +1569,7 @@ Annexe 6
   - k. linéarité;
   - l. incertitude de mesure;
   - m. autres critères pouvant être retenus selon les besoins.
-- 2. Les valeurs caractérisant la précision visée au ch. 1, let. e, sont obtenues grâce à un essai interlaboratoires mené selon un protocole admis sur le plan international pour ce type d’essai [par ex., ISO 5725, Application des méthodes statistiques, «Exactitude (justesse et fidélité) des résultats et méthodes de mesure»[^64]] ou basées sur des tests de conformité à d’éventuels critères de performance établis pour les méthodes d’analyse.
+- 2. Les valeurs caractérisant la précision visée au ch. 1, let. e, sont obtenues grâce à un essai interlaboratoires mené selon un protocole admis sur le plan international pour ce type d’essai [par ex., ISO 5725, Application des méthodes statistiques, «Exactitude (justesse et fidélité) des résultats et méthodes de mesure»[^65]] ou basées sur des tests de conformité à d’éventuels critères de performance établis pour les méthodes d’analyse.
 - 3. Les valeurs de la répétabilité et de la reproductibilité au sens du ch. 1, let. f et g, sont exprimées sous une forme reconnue sur le plan international [par ex., intervalles de confiance de 95 %, tels que définis dans la norme ISO 5725, Application des méthodes statistiques, «Exactitude (justesse et fidélité) des résultats et méthodes de mesure»].
 - 4. Les résultats de l’essai interlaboratoires sont rendus publics ou accessibles sans restriction.
 - 5. La préférence doit être accordée aux méthodes d’analyse uniformément applicables à divers groupes de produits plutôt qu’aux méthodes applicables uniquement à des produits spécifiques.
@@ -1606,7 +1614,7 @@ Annexe 8
 - 2. coordination des activités des laboratoires officiels avec pour objectif d’harmoniser et d’améliorer les méthodes d’analyse, d’essai ou de diagnostic en laboratoire et leur utilisation;
 - 3. organisation, le cas échéant, d’essais interlaboratoires ou d’essais d’aptitude entre les laboratoires officiels, prise de mesures consécutives adaptées après de tels essais et notification des résultats de ces essais et des mesures consécutives à l’OSAV;
 - 4. garantie de transfert à l’OSAV et aux laboratoires officiels des informations collectées auprès du laboratoire de référence de l’Union européenne;
-- 5. soutien scientifique et technique de l’OSAV dans le domaine d’activité, dans le cadre de la mise en œuvre du plan de contrôle national et des programmes de contrôle coordonnés et adoptés en vertu de l’art. 18 OPCNP[^65];
+- 5. soutien scientifique et technique de l’OSAV dans le domaine d’activité, dans le cadre de la mise en œuvre du plan de contrôle national et des programmes de contrôle coordonnés et adoptés en vertu de l’art. 18 OPCNP[^66];
 - 6. validation, le cas échéant, des réactifs et des lots de réactifs, gestion et mise à jour des listes des substances de référence et des réactifs disponibles, ainsi que des fabricants et fournisseurs de ces substances et réactifs;
 - 7. organisation de sessions d’échange d’expériences et, si nécessaire, de formations destinées au personnel des laboratoires officiels;
 - 8. le cas échéant, soutien de l’OSAV dans le diagnostic des foyers de maladies et zoonoses d’origine alimentaire, ainsi que, pour les lots non conformes aux prescriptions, dans l’étude des isolats d’agents pathogènes dans le cadre de la confirmation du diagnostic, de la caractérisation et de la classification taxonomique.
@@ -1663,7 +1671,7 @@ Annexe 9
 [^35]: RS 817.02
 [^36]: RS 916.402
 [^37]: RS 172.010.1
-[^38]: www.fao.org/ fao-who-codexalimentarius > Textes du Codex > Code d’usages > Recherche: CXC 1-1969 > CAC/RCP1-1969, Principes généraux d’hygiène alimentaire, modifiés en dernier lieu en 2003
+[^38]: www.fao.org/fao-who-codexalimentarius > Textes du Codex > Code d’usages > Recherche: CXC 1-1969 > CAC/RCP1-1969, Principes généraux d’hygiène alimentaire, modifiés en dernier lieu en 2003
 [^39]: Erratum du 14 juil. 2020, ne concerne que le texte italien (RO 2020 2907).
 [^40]: RS 811.11
 [^41]: RS 414.20
@@ -1679,15 +1687,16 @@ Annexe 9
 [^51]: Introduit par le ch. I de l’O de l’OSAV du 10 janv. 2022, en vigueur depuis le 12 janv. 2022 (RO 2022 4).
 [^52]: Introduit par le ch. I de l’O de l’OSAV du 26 sept. 2022, en vigueur depuis le 15 oct. 2022 (RO 2022 565).
 [^53]: Introduit par le ch. I de l’O de l’OSAV du 8 fév. 2023, en vigueur depuis le 1er mars 2023 (RO 2023 63).
-[^54]: Règlement d’exécution (UE) 2019/1793 de la Commission du 22 octobre 2019 relatif au renforcement temporaire des contrôles officiels et aux mesures d’urgence régissant l’entrée dans l’Union de certains biens provenant de certains pays tiers, mettant en œuvre les règlements (UE) 2017/625 et (CE) no 178/2002 du Parlement européen et du Conseil et abrogeant les règlements (CE) no 669/2009, (UE) no 884/2014, (UE) 2015/175, (UE) 2017/186 et (UE) 2018/1660 de la Commission, JO L 277 du 29.10.2019, p. 89; modifié en dernier lieu par le règlement d’exécution (UE) 2023/174, JO L 25 du 27.1.2013, p. 36.
-[^55]: Cf. note de bas de page relative à l’annexe 2.
-[^56]: RS 817.02
-[^57]: Règlement (CE) n° 1882/2006 de la Commission du 19 décembre 2006 portant fixation des méthodes de prélèvement et d’analyse d’échantillons utilisées pour le contrôle officiel des teneurs en nitrates de certaines denrées alimentaires, JO L 364 du 20.12.2006, p. 25
-[^58]: Règlement (CE) n° 401/2006 de la Commission du 23 février 2006 portant fixation des modes de prélèvement d’échantillons et des méthodes d’analyse pour le contrôle officiel des teneurs en mycotoxines des denrées alimentaires, JO L 70 du 9.3.2006, p. 12, modifié en dernier lieu par le règlement (UE) n° 519/2014, JO L 147 du 17.5.2014, p. 29
-[^59]: Règlement (CE) n° 333/2007 de la Commission du 28 mars 2007 portant fixation des modes de prélèvement d’échantillons et des méthodes d’analyse pour le contrôle officiel des teneurs en plomb, en cadmium, en mercure, en étain inorganique, en 3-MCPD et en benzo(a)pyrène dans les denrées alimentaires, JO L 88 du 29.3.2007, p. 29, modifié en dernier lieu par le règlement (UE) n° 2016/582, JO L 101 du 16.4.2016, p. 3
-[^60]: Règlement (UE) 2017/644 de la Commission du 5 avril 2017 portant fixation des méthodes de prélèvement et d’analyse d’échantillons à utiliser pour le contrôle des teneurs en dioxines, en PCB de type dioxine et en PCB autres que ceux de type dioxine de certaines denrées alimentaires et abrogeant le règlement (UE) n° 589/2014, JO L 92 du 6.4.2017, p. 9
-[^61]: Règlement (UE) 2015/705 de la Commission du 30 avril 2015 portant fixation des modes de prélèvement d’échantillons et des critères de performance des méthodes d’analyse pour le contrôle officiel des teneurs en acide érucique dans les denrées alimentaires et abrogeant la directive 80/891/CEE de la Commission, JO L 113 du 1.5.2015, p. 29
-[^62]: Règlement (CE) n° 2074/2005 de la Commission du 5 décembre 2005 établissant les mesures d’application relatives à certains produits régis par le Règlement (CE) n° 853/2004 du Parlement européen et du Conseil et à l’organisation des contrôles officiels prévus par les règlements (CE) n° 854/2004 du Parlement européen et du Conseil et (CE) n° 882/2004 du Parlement européen et du Conseil, portant dérogation au règlement (CE) n° 852/2004 du Parlement européen et du Conseil et modifiant les règlements (CE) n° 853/2004 et (CE) n° 854/2004, JO L 338 du 22.12.2005, p. 27, modifié en dernier lieu par le règlement (UE)2019/1139, JO L 180 du 4.7.2019, p. 12
-[^63]: Les versions originales de la Pharmacopoea Europaea sont publiées par le Conseil de l’Europe. L’édition originale française peut être obtenue auprès de l’Office fédéral des constructions et de la logistique (OFCL), Vente des publications fédérales, 3003 Berne, www.publicationsfederales.admin.ch, aux conditions fixées par l’ordonnance du 19 nov. 2014 sur les émoluments relatifs aux publications (OEmol-Publ; RS 172.041.11). Jusqu’à la publication de la version allemande, les épreuves des textes en langue allemande peuvent être obtenues auprès de la division Pharmacopée de l’Institut suisse des produits thérapeutiques (Swissmedic).
-[^64]: La norme peut être consultée gratuitement et obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^65]: RS 817.032
+[^54]: Introduit par le ch. I de l’O de l’OSAV du 7 juil. 2023, en vigueur depuis le 1er août 2023 (RO 2023 380).
+[^55]: Règlement d’exécution (UE) 2019/1793 de la Commission du 22 octobre 2019 relatif au renforcement temporaire des contrôles officiels et aux mesures d’urgence régissant l’entrée dans l’Union de certains biens provenant de certains pays tiers, mettant en œuvre les règlements (UE) 2017/625 et (CE) n° 178/2002 du Parlement européen et du Conseil et abrogeant les règlements (CE) n° 669/2009, (UE) n° 884/2014, (UE) 2015/175, (UE) 2017/186 et (UE) 2018/1660 de la Commission, JO L 277 du 29.10.2019, p. 89; modifié en dernier lieu par le règlement d’exécution (UE) 2023/1110, JO L 147 du 7.6.2023, p. 111.
+[^56]: Cf. note de bas de page relative à l’annexe 2.
+[^57]: RS 817.02
+[^58]: Règlement (CE) n° 1882/2006 de la Commission du 19 décembre 2006 portant fixation des méthodes de prélèvement et d’analyse d’échantillons utilisées pour le contrôle officiel des teneurs en nitrates de certaines denrées alimentaires, JO L 364 du 20.12.2006, p. 25
+[^59]: Règlement (CE) n° 401/2006 de la Commission du 23 février 2006 portant fixation des modes de prélèvement d’échantillons et des méthodes d’analyse pour le contrôle officiel des teneurs en mycotoxines des denrées alimentaires, JO L 70 du 9.3.2006, p. 12, modifié en dernier lieu par le règlement (UE) n° 519/2014, JO L 147 du 17.5.2014, p. 29
+[^60]: Règlement (CE) n° 333/2007 de la Commission du 28 mars 2007 portant fixation des modes de prélèvement d’échantillons et des méthodes d’analyse pour le contrôle officiel des teneurs en plomb, en cadmium, en mercure, en étain inorganique, en 3-MCPD et en benzo(a)pyrène dans les denrées alimentaires, JO L 88 du 29.3.2007, p. 29, modifié en dernier lieu par le règlement (UE) n° 2016/582, JO L 101 du 16.4.2016, p. 3
+[^61]: Règlement (UE) 2017/644 de la Commission du 5 avril 2017 portant fixation des méthodes de prélèvement et d’analyse d’échantillons à utiliser pour le contrôle des teneurs en dioxines, en PCB de type dioxine et en PCB autres que ceux de type dioxine de certaines denrées alimentaires et abrogeant le règlement (UE) n° 589/2014, JO L 92 du 6.4.2017, p. 9
+[^62]: Règlement (UE) 2015/705 de la Commission du 30 avril 2015 portant fixation des modes de prélèvement d’échantillons et des critères de performance des méthodes d’analyse pour le contrôle officiel des teneurs en acide érucique dans les denrées alimentaires et abrogeant la directive 80/891/CEE de la Commission, JO L 113 du 1.5.2015, p. 29
+[^63]: Règlement (CE) n° 2074/2005 de la Commission du 5 décembre 2005 établissant les mesures d’application relatives à certains produits régis par le Règlement (CE) n° 853/2004 du Parlement européen et du Conseil et à l’organisation des contrôles officiels prévus par les règlements (CE) n° 854/2004 du Parlement européen et du Conseil et (CE) n° 882/2004 du Parlement européen et du Conseil, portant dérogation au règlement (CE) n° 852/2004 du Parlement européen et du Conseil et modifiant les règlements (CE) n° 853/2004 et (CE) n° 854/2004, JO L 338 du 22.12.2005, p. 27, modifié en dernier lieu par le règlement (UE)2019/1139, JO L 180 du 4.7.2019, p. 12
+[^64]: Les versions originales de la Pharmacopoea Europaea sont publiées par le Conseil de l’Europe. L’édition originale française peut être obtenue auprès de l’Office fédéral des constructions et de la logistique (OFCL), Vente des publications fédérales, 3003 Berne, www.publicationsfederales.admin.ch, aux conditions fixées par l’ordonnance du 19 nov. 2014 sur les émoluments relatifs aux publications (OEmol-Publ; RS 172.041.11). Jusqu’à la publication de la version allemande, les épreuves des textes en langue allemande peuvent être obtenues auprès de la division Pharmacopée de l’Institut suisse des produits thérapeutiques (Swissmedic).
+[^65]: La norme peut être consultée gratuitement et obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^66]: RS 817.032
