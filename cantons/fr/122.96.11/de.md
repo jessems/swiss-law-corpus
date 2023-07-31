@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Verordnung über die Governance der Digitalisierung und der Informationssysteme des Staates"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/220410/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231293/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.96.11
 Verordnung über die Governance der Digitalisierung und
 der Informationssysteme des Staates
-vom 28.06.2021 (Fassung in Kraft getreten am 01.02.2022)
+vom 28.06.2021 (Fassung in Kraft getreten am 01.08.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 16. Oktober 2001 über die Organisation des
@@ -107,9 +107,9 @@ Staatsrat
 1
 Der Staatsrat hat insbesondere folgende Aufgaben:
 a) Er legt die strategische Ausrichtung der Digitalisierung und der Informationssysteme fest und beaufsichtigt ihre Umsetzung.
-b) Er legt den politischen und reglementarischen Rahmen, insbesondere
-bei der Informatiksicherheit, für die Entwicklung der Digitalisierung
-und der Informationssysteme des Staates fest.
+b) Er legt den politischen und reglementarischen Rahmen für die Entwicklung der Digitalisierung und der Informationssysteme des Staates fest
+und achtet dabei besonders auf die Informationssicherheit und auf die
+Sicherheit der Informatikmittel.
 c) Er entscheidet im Rahmen des jährlichen Voranschlagsverfahrens über
 die für die Digitalisierung und den Betrieb der Informationssysteme des
 Staates notwendigen Mittel.
@@ -127,11 +127,12 @@ sorgt für die Umsetzung der vom Staatsrat zu diesem Zweck getroffenen Entscheid
 2
 Sie hat insbesondere folgende Aufgaben:
 a) Sie prüft den Richtplan und nimmt zuhanden des Staatsrats dazu Stellung.
-b) Sie erlässt das Leitschema der Digitalisierung und der Informationssysteme (Leitschema).
+
 3
 
 Governance der Digitalisierung und der Informationssysteme des Staates – V
 
+b)
 c)
 d)
 e)
@@ -140,6 +141,7 @@ g)
 
 122.96.11
 
+Sie erlässt das Leitschema der Digitalisierung und der Informationssysteme (Leitschema).
 Sie schlichtet zwischen den Leistungsempfänger/innen, dem ITA und
 den IT-Fachkommissionen.
 Sie teilt die Geschäfte zwischen den verschiedenen IT-Fachkommissionen nach Massgabe ihrer Zuständigkeitsbereiche und Aufgaben auf.
@@ -147,7 +149,7 @@ Sie trägt die Verantwortung für das Projektportfolio, insbesondere was
 die Projektleitung, die Finanzen und die Einhaltung der vom Staatsrat
 festgelegten Prioritäten betrifft.
 Sie wirkt bei der Aufstellung des jährlichen Informatikbudgets mit und
-sorgt für dessen Übereinstimmung mit den Richtplan.
+sorgt für dessen Übereinstimmung mit dem Richtplan.
 Sie fungiert als IT-Fachkommission im Sinne von Artikel 15 Abs. 1
 dieser Verordnung für gewisse transversale Projekte und Belange.
 
@@ -176,15 +178,16 @@ a) den Präsidentinnen und Präsidenten der IT-Fachkommissionen;
 b) Mitgliedern, die im Gebiet der IT tätig, aber nicht Mitglied der IT-Fachkommissionen sind.
 3
 Das ITA ist mit beratender Stimme in der IKS vertreten und führt das Sekretariat.
-4
-Die IKS nimmt zuhanden der DIS Stellung zum Projektportfolio sowie zum
-jährlichen Informatikbudget.
 
 4
 
 Governance der Digitalisierung und der Informationssysteme des Staates – V
 
 122.96.11
+
+Die IKS nimmt zuhanden der DIS Stellung zum Projektportfolio sowie zum
+jährlichen Informatikbudget.
+4
 
 Art. 8
 Direktionen
@@ -229,7 +232,6 @@ Amt für Informatik und Telekommunikation – Im Allgemeinen
 1
 Das ITA ist der zentrale Dienst des Staates für die Digitalisierung und die
 Informationssysteme.
-
 5
 
 Governance der Digitalisierung und der Informationssysteme des Staates – V
@@ -299,13 +301,13 @@ Das ITA ist in allen IT-Fachkommissionen mit beratender Stimme vertreten.
 Art. 17
 IT-Fachkommissionen – Allgemeine Aufgaben
 1
-Jede IT-Fachkommission - mit Ausnahme der Kommission der Generalsekretärinnen und Generalsekretäre für Informatikbelange - hat in ihrem Zuständigkeitsbereich die folgenden allgemeinen Aufgaben:
-a) Sie analysiert die Anträge der Leistungsempfänger/innen zur Digitalisierung und zu den Informationssystemen, wobei sie sicherstellt, dass
-sie kohärent sind, und beantragt ihre Aufnahme ins Projektportfolio, das
-sie der DIS unterbreitet.
+Jede IT-Fachkommission — mit Ausnahme der Kommission der Generalsekretärinnen und Generalsekretäre für Informatikbelange — hat in ihrem Zuständigkeitsbereich die folgenden allgemeinen Aufgaben:
+a) Sie analysiert die Anträge der Leistungsempfängerinnen und -empfänger zur Digitalisierung und zu den Informationssystemen, wobei sie sicherstellt, dass sie kohärent sind, und beantragt ihre Aufnahme ins
+Projektportfolio, das sie der DIS unterbreitet.
 b) Sie schlägt eine Prioritätenfolge der Projekte nach Massgabe der bewilligten finanziellen Mittel und vordefinierter Kriterien vor.
-c) Sie wägt die finanziellen Bedürfnisse zwischen den Leistungsempfänger/innen ab und entscheidet bei Uneinigkeit..
-d) Sie arbeitet bei der Umsetzung von Standardprojekten und Standardleistungen mit den Leistungsempfänger/innen und dem ITA zusammen.
+c) Sie wägt die finanziellen Bedürfnisse zwischen den Leistungsempfänger/innen ab und entscheidet bei Uneinigkeit.
+d) Sie arbeitet bei der Umsetzung von Standardprojekten und Standardleistungen mit den Leistungsempfängerinnen und -empfängern und dem
+ITA zusammen.
 e) Sie schlägt Projektportfoliovarianten vor, für die es einen strategischen
 oder politischen Entscheid braucht.
 Art. 18
@@ -368,7 +370,7 @@ ein.
 4
 
 Art. 21
-IT-Sicherheit und Datenschutz
+Sicherheit der Informatikmittel und Datenschutz
 1
 Das ITA ist für die Sicherheit der Informatikmittel des Staates verantwortlich. Dazu richtet es sich nach den anerkannten einschlägigen Standards und
 Normen.
@@ -898,9 +900,9 @@ Art. A7-3 Besondere Aufgaben
 1
 Die IKInfra hat folgende besondere Aufgaben:
 a) Sie nimmt Stellung zum Gesamtkonzept des ITA zu den Infrastrukturen
-der Digitalisierung und der Informationssysteme des Staates und sorgt
-für Kohärenz und Nutzung aller möglichen Synergien und achtet besonders auf die IT-Sicherheit und die mit der technologischen Veralterung
-verbundenen Risiken.
+der Digitalisierung und der Informationssysteme des Staates, sorgt für
+Kohärenz und für die Nutzung aller möglichen Synergien und achtet
+besonders auf die Sicherheit der Informatikmittel und die mit der technologischen Veralterung verbundenen Risiken.
 b) Sie nimmt Stellung zu den auf die Digitalisierung und die Informationssysteme bezogenen Budgeteingaben.
 c) Sie fördert den Austausch von bewährten Praktiken in Zusammenhang
 mit den Infrastrukturen der Digitalisierung und der Informationssysteme zwischen dem ITA und den autonomen Einheiten.
@@ -919,6 +921,14 @@ Beschluss
 18.02.2022
 18.02.2022
 18.02.2022
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
 
 Berührtes Element
 Erlass
@@ -927,6 +937,14 @@ Art. A1-1 Abs. 2
 Art. A1-2 Abs. 1, g)
 Art. A2-1 Abs. 2
 Art. A6-1 Abs. 1
+Art. 4 Abs. 1, b)
+Art. 5 Abs. 2, f)
+Art. 17 Abs. 1
+Art. 17 Abs. 1, a)
+Art. 17 Abs. 1, c)
+Art. 17 Abs. 1, d)
+Art. 21
+Art. A7-3 Abs. 1, a)
 
 Änderungstyp
 Grunderlass
@@ -935,6 +953,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
 
 Inkrafttreten
 01.07.2021
@@ -943,6 +969,14 @@ Inkrafttreten
 01.02.2022
 01.02.2022
 01.02.2022
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 
 Quelle (ASF seit 2002)
 2021_087
@@ -951,34 +985,74 @@ Quelle (ASF seit 2002)
 2022_018
 2022_018
 2022_018
+2023_062
+2023_062
+2023_062
+2023_062
+2023_062
+2023_062
+2023_062
+2023_062
 
 Inkrafttreten
 01.07.2021
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 01.02.2022
 01.02.2022
 01.02.2022
 01.01.2022
 01.02.2022
+01.08.2023
 
 Quelle (ASF seit 2002)
 2021_087
+2023_062
+2023_062
+2023_062
+2023_062
+2023_062
+2023_062
+2023_062
 2022_018
 2022_018
 2022_018
 2021_186
 2022_018
+2023_062
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 4 Abs. 1, b)
+Art. 5 Abs. 2, f)
+Art. 17 Abs. 1
+Art. 17 Abs. 1, a)
+Art. 17 Abs. 1, c)
+Art. 17 Abs. 1, d)
+Art. 21
 Art. A1-1 Abs. 2
 Art. A1-2 Abs. 1, g)
 Art. A2-1 Abs. 2
 Art. A2-2 Abs. 1, a)
 Art. A6-1 Abs. 1
+Art. A7-3 Abs. 1, a)
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -987,10 +1061,18 @@ geändert
 
 Beschluss
 28.06.2021
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
 18.02.2022
 18.02.2022
 18.02.2022
 14.12.2021
 18.02.2022
+06.07.2023
 
 22

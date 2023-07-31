@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Verordnung über die Governance der Digitalisierung und der Informationssysteme des Staates"
 lang: "fr"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/220410/fr"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231293/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.96.11
 Ordonnance sur la gouvernance de la digitalisation et des
 systèmes d'information de l'Etat
-du 28.06.2021 (version entrée en vigueur le 01.02.2022)
+du 28.06.2021 (version entrée en vigueur le 01.08.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 16 octobre 2001 sur l'organisation du Conseil d'Etat et de l'administration (LOCEA);
@@ -110,8 +110,8 @@ Conseil d'Etat
 1
 Le Conseil d'Etat exerce notamment les attributions suivantes:
 a) il définit les orientations stratégiques de l'Etat concernant la digitalisation et les systèmes d'information et en supervise la mise en œuvre;
-b) il fixe le cadre politique et réglementaire, notamment en matière de sécurité informatique, dans lequel doivent évoluer la digitalisation et les
-systèmes d'information de l'Etat;
+b) il fixe le cadre politique et réglementaire dans lequel doivent évoluer la
+digitalisation et les systèmes d'information de l'Etat en accordant une attention particulière à la sécurité de l'information et des moyens informatiques;
 c) il décide, dans le cadre du processus budgétaire annuel, des moyens nécessaires à la digitalisation et au fonctionnement des systèmes d'information de l'Etat;
 d) il adopte le Plan directeur de la digitalisation et des systèmes d'information (ci-après: le PDI).
 Art. 5
@@ -129,7 +129,6 @@ effet.
 Elle a en particulier les attributions suivantes:
 a) elle examine et préavise le PDI à l'intention du Conseil d'Etat;
 b) elle adopte le Schéma directeur de la digitalisation et des systèmes d'information (ci-après: le SDI);
-
 3
 
 Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
@@ -367,7 +366,7 @@ les exigences informatiques, d'autre part.
 Le SITel gère les fournisseurs, procède à l'acquisition du matériel et des logiciels et négocie l'ensemble des contrats informatiques, en recherchant la rationalisation, la standardisation et la mutualisation des technologies de l'information. Il prend en compte à cet égard les critères et besoins des bénéficiaires
 et, à leur demande, les intègre dans les discussions.
 Art. 21
-Sécurité informatique et protection des données
+Sécurité des moyens informatiques et protection des données
 1
 Le SITel est responsable de la sécurité des moyens informatiques de l'Etat.
 Il utilise pour ce faire les standards et normes reconnus en la matière.
@@ -903,7 +902,8 @@ Art. A7-3 Attributions spécifiques
 1
 La CIInfra a les attributions spécifiques suivantes:
 a) elle préavise le concept général du SITel se rapportant aux infrastructures de la digitalisation et des systèmes d'information de l'Etat, en
-veillant à assurer la cohérence et à promouvoir toutes les synergies possibles, tout en portant une attention particulière à la sécurité informatique et aux risques liés à l'obsolescence technologique;
+veillant à assurer la cohérence et à promouvoir toutes les synergies possibles, tout en portant une attention particulière à la sécurité des moyens
+informatiques et aux risques liés à l'obsolescence technologique;
 b) elle préavise les demandes budgétaires spécifiques des infrastructures
 de la digitalisation et des systèmes d'information;
 c) elle promeut l'échange de bonnes pratiques liées aux infrastructures de
@@ -926,6 +926,14 @@ Elément touché
 18.02.2022
 18.02.2022
 18.02.2022
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
 
 Acte
 Art. A2-2 al. 1, a)
@@ -933,6 +941,14 @@ Art. A1-1 al. 2
 Art. A1-2 al. 1, g)
 Art. A2-1 al. 2
 Art. A6-1 al. 1
+Art. 4 al. 1, b)
+Art. 5 al. 2, f)
+Art. 17 al. 1
+Art. 17 al. 1, a)
+Art. 17 al. 1, c)
+Art. 17 al. 1, d)
+Art. 21
+Art. A7-3 al. 1, a)
 
 Type de
 modification
@@ -942,6 +958,14 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
 
 Entrée en
 vigueur
@@ -951,17 +975,33 @@ vigueur
 01.02.2022
 01.02.2022
 01.02.2022
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.07.2021
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 01.02.2022
 01.02.2022
 01.02.2022
 01.01.2022
 01.02.2022
+01.08.2023
 
 Source (ROF depuis 2002)
 
@@ -971,19 +1011,43 @@ Source (ROF depuis 2002)
 2022_018
 2022_018
 2022_018
+2023_062
+2023_062
+2023_062
+2023_062
+2023_062
+2023_062
+2023_062
+2023_062
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 4 al. 1, b)
+Art. 5 al. 2, f)
+Art. 17 al. 1
+Art. 17 al. 1, a)
+Art. 17 al. 1, c)
+Art. 17 al. 1, d)
+Art. 21
 Art. A1-1 al. 2
 Art. A1-2 al. 1, g)
 Art. A2-1 al. 2
 Art. A2-2 al. 1, a)
 Art. A6-1 al. 1
+Art. A7-3 al. 1, a)
 
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -992,17 +1056,33 @@ modifié
 
 Adoption
 28.06.2021
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
 18.02.2022
 18.02.2022
 18.02.2022
 14.12.2021
 18.02.2022
+06.07.2023
 
 22
 
 2021_087
+2023_062
+2023_062
+2023_062
+2023_062
+2023_062
+2023_062
+2023_062
 2022_018
 2022_018
 2022_018
 2021_186
 2022_018
+2023_062
