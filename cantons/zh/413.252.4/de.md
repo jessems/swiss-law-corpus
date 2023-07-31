@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.252.4"
 title: "Prüfungsreglement für die Fachmittelschulen des Kantons Zürich"
 lang: "de"
-version: "2017-08-21"
-source: "https://zh.odat.ch/cc/413.252.4-098.html"
+version: "2023-08-01"
+source: "https://zh.odat.ch/cc/413.252.4-121.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23473"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -25,43 +25,55 @@ Dieses Reglement regelt die Abschlüsse an den Fachmittelschulen. Diese sind:
 
 # A. Fachmittelschulausweis
 
-###### § 2[^2] Massgebende Fächer
+###### § 2 Massgebende Fächer
 
-<sup>1</sup> Der Abschluss mit Fachmittelschulausweis umfasst die Noten der selbstständigen Arbeit und folgender Fächer:
+<sup>1</sup> Der Abschluss mit Fachmittelschulausweis umfasst die Noten der selbstständigen Arbeit und folgender Fächer:[^3]
 
 - a. Deutsch,
 - b. Französisch,
 - c. Englisch,
 - d. Mathematik,
-- e. drei Fächer oder integrierte Fächer aus den Lernbereichen Naturwissenschaften, Sozialwissenschaften oder musische Aktivitäten und
-- f. ein berufsfeldbezogenes Fach gemäss gewähltem Berufsfeld, welches nicht identisch ist mit den Fächern gemäss lit. a–e.
+- e. Informatik,
+- f. ein weiteres Fach oder integriertes Fach aus dem Lernbereich Mathematik, Naturwissenschaften, Informatik,
+- g. ein Fach oder integriertes Fach aus dem Lernbereich Geistes- und Sozialwissenschaften,
+- h. ein Fach oder integriertes Fach aus dem Lernbereich Musische Fächer,
+- i. ein berufsfeldbezogenes Fach gemäss gewähltem Berufsfeld, das nicht identisch ist mit den Fächern gemäss lit. a–h.
 
 <sup>2</sup> Die Schulleitung legt für jedes angebotene Profil die für den Abschluss massgebenden Fächer fest.
 
-###### § 3 Noten
+###### § 2a[^4] Selbstständige Arbeit
 
-Die Noten für den Erwerb des Fachmittelschulausweises setzen sich aus Erfahrungsnoten und in Fächern, in denen Prüfungen stattfinden, aus Prüfungsnoten zusammen.
+Die Einzelheiten zur Einreichung, Präsentation und Beurteilung der selbstständigen Arbeit sind in Richtlinien der Fachmittelschulen geregelt.
 
-###### § 4 Prüfungsfächer
+###### § 2b[^4] Wechsel des gewählten Berufsfeldes
+
+Der Wechsel des gewählten Berufsfeldes ist bis zum Ende der zweiten Klasse zulässig. Die berufsfeldspezifischen Ausbildungssemester sind zu wiederholen.
+
+###### § 3[^3] Noten
+
+Die Noten für den Erwerb des Fachmittelschulausweises setzen sich aus Erfahrungsnoten der Fächer oder Fachbereiche und in den Fächern, in denen eine Abschlussprüfung abgelegt wird, aus dem arithmetischen Mittel aus Erfahrungsnote und Prüfungsnote zusammen.
+
+###### § 4[^3] Prüfungsfächer
 
 <sup>1</sup> Die Prüfungen umfassen die Fächer:
 
 - a. Deutsch,
 - b. eine Fremdsprache (Französisch oder Englisch),
 - c. Mathematik,
-- d. drei Fächer aus den Lernbereichen Sprachen, Naturwissenschaften, Gesellschaftswissenschaften sowie musische Aktivitäten.
+- d. ein berufsfeldbezogenes Fach sowie
+- e. zwei weitere Fächer, wovon eines ein weiteres berufsfeldbezogenes Fach sein kann.
 
-<sup>2</sup> Mindestens eines und höchstens zwei Fächer gemäss lit. d sind berufsfeldbezogene Fächer.
+<sup>2</sup> ...[^5]
 
 <sup>3</sup> Die Bedingungen für die Auswahl oder die Zuteilung der Prüfungsfächer richten sich nach den von der Schulleitung hierzu erlassenen Bestimmungen.
 
-###### § 5 Zeitpunkt der Prüfungen
+###### § 5[^3] Zeitpunkt der Prüfungen
 
-Die Prüfungen werden in der Regel am Ende der zweiten und dritten Klasse abgenommen.
+Die Prüfungen werden in der Regel am Ende der dritten Klasse abgenommen.
 
-###### § 6 Zulassung
+###### § 6[^3] Zulassung
 
-Zu den Prüfungen des dritten Jahres werden nur Kandidatinnen und Kandidaten zugelassen, die an der entsprechenden Schule den Unterricht des dritten Schuljahres besucht haben.
+Zu den Prüfungen werden nur Kandidatinnen und Kandidaten zugelassen, die an der entsprechenden Schule den Unterricht des dritten Schuljahres besucht haben.
 
 ###### § 7 Prüfungsart
 
@@ -89,10 +101,10 @@ Eine schriftliche Prüfung dauert zwei bis vier Stunden, eine mündliche durchsc
 
 ###### § 12 Ermittlung der Noten
 
-Die Noten werden wie folgt ermittelt:[^2]
+Die Noten werden wie folgt ermittelt:[^3]
 
 - In den Fächern, in denen Prüfungen abgelegt werden, entspricht die Note dem arithmetischen Mittel aus Erfahrungsnote und Prüfungsnote. Sie wird auf ganze und halbe Noten gerundet. In den Fächern, in denen keine Prüfungen abgelegt werden, entspricht die Note der auf ganze und halbe Noten gerundeten Erfahrungsnote.
-- In allen für das Abschlusszeugnis zählenden Fächern wird eine Erfahrungsnote gebildet. Sie ist entweder die Zeugnisnote des letzten Schuljahres oder das ungerundete Mittel der Zeugnisnoten der beiden letzten Semester, in denen das Fach unterrichtet wurde.
+- In allen für das Abschlusszeugnis zählenden Fächern oder Fachbereichen wird eine Erfahrungsnote gebildet. Sie ist entweder die Zeugnisnote des letzten Schuljahres oder das ungerundete Mittel der Zeugnisnoten der beiden letzten Semester, in denen das Fach oder die Fächer des Fachbereichs unterrichtet wurden.
 - Für die schriftlichen und mündlichen Prüfungen werden ganze und halbe Noten erteilt. Als Prüfungsnote gilt das ungerundete arithmetische Mittel aus den beiden Noten. In Fächern mit einer schriftlichen, einer praktischen und einer mündlichen Prüfung gilt das ungerundete arithmetische Mittel der Noten als Prüfungsnote.
 
 ###### § 13 Bedingungen für die Erteilung des Fachmittelschulausweises
@@ -107,11 +119,11 @@ Der Fachmittelschulausweis wird erteilt, wenn gleichzeitig
 
 Der Entscheid über das Bestehen der Prüfung wird auf Antrag der Rektorin oder des Rektors durch die Schulkommission gefällt.
 
-###### § 15 Wiederholung der Prüfungen
+###### § 15[^3] Wiederholung der Prüfungen
 
-Wer die Prüfungen für den Fachmittelschulausweis gemäss § 13 nicht besteht, kann sie nach Wiederholung des dritten Schuljahres ein zweites Mal ablegen. Bereits am Ende der zweiten Klasse abgelegte Prüfungen behalten ihre Gültigkeit, sofern die Kandidatin oder der Kandidat sie nicht zu wiederholen wünscht.
+Wer die Prüfungen für den Fachmittelschulausweis gemäss § 13 nicht besteht, kann sie nach Wiederholung des dritten Schuljahres ein zweites Mal ablegen.
 
-###### § 16 Unregelmässigkeiten
+###### § 16
 
 <sup>1</sup> Die Benützung unerlaubter Hilfsmittel während der Prüfungen sowie jede andere Unredlichkeit kann den Ausschluss von der entsprechenden Prüfung, die Verweigerung der Erteilung oder Ungültigkeitserklärung des Fachmittelschulausweises zur Folge haben. Über den Ausschluss entscheidet die Schulleitung, über die Verweigerung oder Ungültigkeitserklärung des Fachmittelschulausweises die Schulkommission. Die Prüfung gilt in diesen Fällen als nicht bestanden.
 
@@ -130,27 +142,38 @@ Der Fachmittelschulausweis enthält:
 - a. die Bezeichnung der Schule mit der Aufschrift «Kanton Zürich»,
 - b. Name, Vorname, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin oder des Inhabers,
 - c. den Vermerk «gesamtschweizerisch anerkannter Fachmittelschulausweis»,
-- d. die Bestätigung und Bewertung der Fächer der Allgemeinbildung,
-- e. die Bestätigung und Bewertung der berufsfeldbezogenen Fächer,
-- f. das Thema und die Bewertung der selbstständigen Arbeit,
-- g. die Unterschrift der zuständigen kantonalen Behörde und der Rektorin oder des Rektors der Schule sowie
-- h. den Ort und das Datum der Ausstellung.
+- d. [^4] die Bezeichnung des Berufsfeldes,
+- e. die Bestätigung und Bewertung der Fächer der Allgemeinbildung,
+- f. die Bestätigung und Bewertung der berufsfeldbezogenen Fächer,
+- g. das Thema und die Bewertung der selbstständigen Arbeit,
+- h. die Unterschrift der zuständigen kantonalen Behörde und der Rektorin oder des Rektors der Schule sowie
+- i. den Ort und das Datum der Ausstellung.
 
 # B. Fachmaturität
 
-## I. Allgemein[^3]
+## I. Allgemein[^6]
 
-###### § 18[^4] Voraussetzung zur Erlangung der Fachmaturität
+###### § 17a[^4] Zulassung zum Lehrgang
 
-<sup>1</sup> Die Fachmaturität ist bestanden, wenn die Voraussetzungen für die Erteilung des Fachmittelschulausweises gemäss Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003 der EDK erfüllt sind und die praktischen Leistungen sowie die Fachmaturitätsarbeit mindestens mit der Note 4 bewertet werden.
+Zum Lehrgang zur Fachmaturität werden Schülerinnen und Schüler zugelassen, die am Ende des vorangegangenen Schuljahres den Fachmittelschulausweis erworben haben. In begründeten Fällen kann der Lehrgang bis längstens drei Jahre nach dem Erwerb des Fachmittelschulausweises angetreten werden. Über die Zulassung entscheidet die Schulleitung.
 
-<sup>2</sup> Für die Fachmaturität im Berufsfeld Pädagogik gelten zusätzlich die §§ 27 ff.[^5]
+###### § 18 Voraussetzung zur Erlangung der Fachmaturität
 
-###### § 19 Praktische Leistungen und Fachmaturitätsarbeit
+<sup>1</sup> Die Fachmaturität ist bestanden, wenn der Fachmittelschulausweis vorliegt und die zusätzlichen Leistungen gemäss dem Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen vom 25. Oktober 2018 der EDK sowie die Fachmaturitätsarbeit mindestens mit der Note 4 bzw. als «bestanden» bewertet werden.[^3]
 
-<sup>1</sup> Die praktischen Leistungen und die Fachmaturitätsarbeit werden von der Fachmittelschule unter Beizug einer Expertin oder eines Experten gemäss Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003 der EDK bewertet. Expertin oder Experte und die Lehrperson, welche die Fachmaturitätsarbeit betreut, setzen die Note für die Fachmaturitätsarbeit gemeinsam fest. Falls keine Einigung erzielt werden kann, entscheidet die Rektorin oder der Rektor.
+<sup>2</sup> Für die Fachmaturität im Berufsfeld Pädagogik gelten zusätzlich die §§ 27 ff.[^7]
 
-<sup>2</sup> Einzelheiten zur Einreichung, Präsentation und Beurteilung der Fachmaturitätsarbeit sind in Richtlinien der Fachmittelschulen geregelt.
+###### § 19[^3] Zusätzliche Leistungen
+
+<sup>1</sup> Die Fachmittelschulen begleiten und validieren die zusätzlichen praktischen Leistungen in Zusammenarbeit mit den für die zusätzlichen Leistungen zuständigen Institutionen.
+
+<sup>2</sup> Die Fachmittelschulen regeln die Einzelheiten.
+
+###### § 19a[^4] Fachmaturitätsarbeit
+
+<sup>1</sup> Die Fachmaturitätsarbeit wird von der Fachmittelschule unter Beizug einer Expertin oder eines Experten bewertet. Die Expertin oder der Experte und die Lehrperson, welche die Fachmaturitätsarbeit betreut, setzen die Note für die Fachmaturitätsarbeit gemeinsam fest. Falls keine Einigung erzielt werden kann, entscheidet die Rektorin oder der Rektor.
+
+<sup>2</sup> Die Fachmittelschulen regeln die Einzelheiten zur Einreichung, Präsentation und Beurteilung der Fachmaturitätsarbeit.
 
 ###### § 20 Entscheid
 
@@ -160,9 +183,9 @@ Der Entscheid über die Erteilung des Fachmaturitätszeugnisses wird auf Antrag 
 
 <sup>1</sup> Die Fachmaturität kann einmal wiederholt werden. Dabei sind nur diejenigen Teile im Sinne von § 18 zu wiederholen, in denen eine ungenügende Leistung erzielt worden ist.
 
-<sup>2</sup> Die Wiederholung der Fachmaturität Pädagogik richtet sich nach § 27 n.[^6]
+<sup>2</sup> Die Wiederholung der Fachmaturität Pädagogik richtet sich nach § 27 n.[^8]
 
-###### § 22 Unregelmässigkeiten
+###### § 22
 
 Die nicht rechtzeitige Abgabe der Fachmaturitätsarbeit, das Nichtbeenden der praktischen Leistungen oder die Benützung unerlaubter Hilfsmittel kann die Nichtabnahme der Fachmaturitätsarbeit, die Nichtbenotung der praktischen Leistungen oder die Ungültigkeitserklärung der Fachmaturität zur Folge haben. Über die Nichtabnahme der Fachmaturitätsarbeit und die Nichtbeurteilung der praktischen Leistungen entscheidet die Schulleitung, über die Ungültigkeitserklärung der Fachmaturität die Schulkommission.
 
@@ -173,33 +196,32 @@ Das Fachmaturitätszeugnis umfasst:
 - a. die Bezeichnung der Schule mit der Aufschrift «Kanton Zürich»,
 - b. Name, Vorname, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin oder des Inhabers,
 - c. den Vermerk «gesamtschweizerisch anerkanntes Fachmaturitätszeugnis»,
-- d. die Bestätigung und Bewertung der Fächer der Allgemeinbildung,
-- e. die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer,
-- f. das Thema und die Bewertung der selbstständigen Arbeit,
-- g. die Beurteilung der praktischen Leistungen beziehungsweise der zusätzlichen Allgemeinbildung für den Zugang zu den Pädagogischen Hochschulen,
-- h. das Thema und die Beurteilung der Fachmaturitätsarbeit,
-- i. die Unterschrift der zuständigen kantonalen Behörde und der Rektorin oder des Rektors der Schule sowie
-- j. den Ort und das Datum der Ausstellung.
+- d. [^4] die Bezeichnung des Berufsfeldes,
+- e. die Bestätigung und Bewertung der Fächer der Allgemeinbildung,
+- f. die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer,
+- g. das Thema und die Bewertung der selbstständigen Arbeit,
+- h. [^4] Bestätigung und Beurteilung der zusätzlichen Leistungen,
+- i. das Thema und die Beurteilung der Fachmaturitätsarbeit,
+- j. die Unterschrift der zuständigen kantonalen Behörde und der Rektorin oder des Rektors der Schule sowie
+- k. den Ort und das Datum der Ausstellung.
 
-§§ 24–27.[^7]
+§§ 24–27.[^9]
 
-## II. Berufsfeld Pädagogik[^3]
+## II. Berufsfeld Pädagogik[^6]
 
-###### § 27[^6] Voraussetzung zur Erlangung der Fachmaturität im Berufsfeld Pädagogik
+###### § 27[^3] Voraussetzung zur Erlangung der Fachmaturität im Berufsfeld Pädagogik
 
-Zur Erlangung der Fachmaturität im Berufsfeld Pädagogik müssen zusätzlich zu den Voraussetzungen gemäss
-
-§ 18 Abs. 1 die Voraussetzungen in den Richtlinien über die zusätzlichen Leistungen für die Fachmaturität im Berufsfeld Pädagogik vom 11. Mai 2012 der EDK[^8] unter Vorbehalt der nachfolgenden Bestimmungen erfüllt sein.
+Zur Erlangung der Fachmaturität im Berufsfeld Pädagogik müssen zusätzlich zu den Voraussetzungen gemäss § 18 Abs. 1 die Voraussetzungen in den Richtlinien über die zusätzlichen Leistungen für die Fachmaturität im Berufsfeld Pädagogik vom 25. Oktober 2018 der EDK unter Vorbehalt der nachfolgenden Bestimmungen erfüllt sein.
 
 ###### § 27a[^3] Dauer des Lehrgangs
 
-Der Lehrgang zur Fachmaturität Pädagogik dauert ein Semester.
+Der Lehrgang zur Fachmaturität Pädagogik dauert zwei Semester.
 
-###### § 27b[^3] Zulassung zum Lehrgang
+###### § 27b[^6] Zulassung zum Lehrgang
 
 Zum Lehrgang der Fachmaturität Pädagogik werden Schülerinnen und Schüler zugelassen, die über den Fachmittelschulausweis im Berufsfeld Pädagogik verfügen.
 
-###### § 27c[^3] Prüfungsfächer
+###### § 27c[^6] Prüfungsfächer
 
 Die Prüfungen umfassen die Fächer:
 
@@ -211,13 +233,13 @@ Die Prüfungen umfassen die Fächer:
 
 ###### § 27d[^3] Zeitpunkt der Prüfungen
 
-Die Prüfungen werden in der Regel im April abgenommen.
+Die Prüfungen werden in der Regel am Ende des Lehrgangs zur Fachmaturität Pädagogik abgenommen.
 
-###### § 27e[^3] Zulassung zu den Prüfungen
+###### § 27e[^6] Zulassung zu den Prüfungen
 
 Für eine Zulassung zu den Prüfungen muss die Fachmaturitätsarbeit mindestens mit der Note 4 bewertet sein.
 
-###### § 27f[^3] Prüfungsmodalitäten
+###### § 27f[^6] Prüfungsmodalitäten
 
 <sup>1</sup> Die Prüfungen orientieren sich an einem Kompetenzmodell, das aus Wissen und Kenntnissen, Fähigkeiten und Fertigkeiten sowie Einstellungen besteht. Diese Kompetenzen werden anhand exemplarisch ausgewählter Themen geprüft.
 
@@ -225,19 +247,19 @@ Für eine Zulassung zu den Prüfungen muss die Fachmaturitätsarbeit mindestens 
 
 <sup>3</sup> Für die mündlichen Prüfungen kann eine Vorbereitungszeit von 15 Minuten gewährt werden.
 
-###### § 27g[^3] Prüfungsplan und Aufgaben
+###### § 27g[^6] Prüfungsplan und Aufgaben
 
 <sup>1</sup> Die Prüfungen finden nach einem von der Schulleitung erlassenen Prüfungsplan statt.
 
 <sup>2</sup> Die Aufgaben werden im Einvernehmen mit der Schulleitung von den Fachlehrpersonen gestellt.
 
-###### § 27h[^3] Hilfsmittel
+###### § 27h[^6] Hilfsmittel
 
 Die Fachlehrpersonen legen im Einvernehmen mit der Schulleitung die Hilfsmittel fest und orientieren die Schülerinnen und Schüler im Voraus.
 
-*Prüfungsfächer,-teile und -dauer*
+*Prüfungsfächer, -teile und -dauer*
 
-| § 27 i.<sup>[^5]</sup> Prüfungsfach | Unterrichtsfach | Prüfungsteile und Dauer |
+| § 27 i.<sup>[^7]</sup> Prüfungsfach | Unterrichtsfach | Prüfungsteile und Dauer |
 |---|---|---|
 | Deutsch | Deutsch | 1. 180 Minuten schriftlich 2. 15 Minuten mündlich |
 | Fremdsprachen | Französisch | 1. 120 Minuten schriftlich 2. 15 Minuten mündlich |
@@ -249,7 +271,7 @@ Die Fachlehrpersonen legen im Einvernehmen mit der Schulleitung die Hilfsmittel 
 | Geistes- und Sozialwissenschaften | Geschichte | 15 Minuten mündlich oder 60 Minuten schriftlich |
 | Geografie | 15 Minuten mündlich oder 60 Minuten schriftlich |  |
 
-###### § 27j[^5] Bewertung
+###### § 27j[^7] Bewertung
 
 <sup>1</sup> In den 13 Prüfungsteilen werden jeweils ganze oder halbe Noten gesetzt.
 
@@ -257,13 +279,13 @@ Die Fachlehrpersonen legen im Einvernehmen mit der Schulleitung die Hilfsmittel 
 
 <sup>3</sup> Die Noten der fünf Prüfungsfächer werden auf ganze oder halbe Noten gerundet. Sie setzen sich aus dem Durchschnitt der Noten der jeweiligen Unterrichtsfächer zusammen.
 
-<sup>4</sup> Wer in einer zweiten Landessprache oder in Englisch ein international anerkanntes Sprachzertifikat auf mindestens Niveau B2 GER erworben hat, wird auf Antrag in diesem Fach vom Unterricht und von der Prüfung befreit. Die Umrechnung der im Sprachzertifikat nachgewiesenen Leistungen in die Prüfungsnote erfolgt nach Ziff. 4.2 der Richtlinien über die zusätzlichen Leistungen für die Fachmaturität im Berufsfeld Pädagogik vom 11. Mai 2012 der EDK[^8].
+<sup>4</sup> Wer in einer zweiten Landessprache oder in Englisch ein international anerkanntes Sprachzertifikat auf mindestens Niveau B2 GER erworben hat, kann auf Antrag in diesem Fach vom Unterricht und von der Prüfung befreit werden. Die Umrechnung der im Sprachzertifikat nachgewiesenen Leistungen in die Prüfungsnote erfolgt nach Ziff. 4.2 der Richtlinien über die zusätzlichen Leistungen für die Fachmaturität im Berufsfeld Pädagogik vom 25. Oktober 2018 der EDK.[^3]
 
-###### § 27k[^3] Beurteilung
+###### § 27k[^6] Beurteilung
 
 Die Beurteilung erfolgt gemäss § 11 dieses Reglements. Die Expertin oder der Experte soll vorzugsweise von der Pädagogischen Hochschule Zürich stammen.
 
-###### § 27l[^5] Bedingungen für die Erteilung des Fachmaturitätszeugnisses
+###### § 27l[^7] Bedingungen für die Erteilung des Fachmaturitätszeugnisses
 
 Das Fachmaturitätszeugnis wird erteilt, wenn
 
@@ -271,11 +293,11 @@ Das Fachmaturitätszeugnis wird erteilt, wenn
 - b. höchstens zwei Noten der Prüfungsfächer ungenügend sind und
 - c. die Summe der Notenabweichungen der fünf Prüfungsfächer von 4,0 nach unten nicht mehr als 1,0 Punkte beträgt.
 
-###### § 27m[^3] Entscheid über das Bestehen der Prüfung
+###### § 27m[^6] Entscheid über das Bestehen der Prüfung
 
 Der Entscheid über das Bestehen der Prüfung wird auf Antrag der Rektorin oder des Rektors durch die Schulkommission gefällt.
 
-###### § 27n[^5] Wiederholung
+###### § 27n[^7] Wiederholung
 
 <sup>1</sup> Wer die Fachmaturität nicht bestanden hat, kann die Prüfungen einmal an der nächsten Prüfungssession wiederholen.
 
@@ -285,7 +307,7 @@ Der Entscheid über das Bestehen der Prüfung wird auf Antrag der Rektorin oder 
 
 ###### § 28 Rekurs
 
-Der Rechtsmittelweg richtet sich nach § 39 Abs. 1 des Mittelschulgesetzes vom 13. Juni 1999[^9].
+Der Rechtsmittelweg richtet sich nach § 39 Abs. 1 des Mittelschulgesetzes vom 13. Juni 1999[^10].
 
 # D. Schlussbestimmung[^2]
 
@@ -293,16 +315,25 @@ Der Rechtsmittelweg richtet sich nach § 39 Abs. 1 des Mittelschulgesetzes vom 1
 
 Dieses Reglement tritt auf Schuljahresbeginn 2007/2008 (20. August 2007) in Kraft.
 
-###### § 30[^3] Übergangsbestimmung
+###### § 30[^6] Übergangsbestimmung
 
 In Abweichung von § 27 b dieses Reglements werden auch Schülerinnen und Schüler zum Lehrgang der Fachmaturität Pädagogik zugelassen, die Ende Schuljahr 2013/14 sowie Ende Schuljahr 2014/15 den Fachmittelschulausweis in den Berufsfeldern Kommunikation und Information, Gesundheit und Naturwissenschaften sowie Musik und Theater erhalten.
 
+# Übergangsbestimmung zur Änderung vom 6. März 2023
+
+(OS 78, 151)
+
+Für Schülerinnen und Schüler, die die Ausbildung vor dem Schuljahr 2023/2024 begonnen haben, richten sich die für den Abschluss mit dem Fachmittelschulausweis massgebenden Fächer nach § 2 in der Fassung vom 22. August 2011.
+
 [^1]: OS 62, 410.
-[^2]: Fassung gemäss B vom 20. Juni 2011 (OS 66, 506; ABl 2011, 1995). In Kraft seit 22. August 2011.
-[^3]: Eingefügt durch B vom 9. Dezember 2013 (OS 69, 246; ABl 2013-12-20). In Kraft seit 18. August 2014.
-[^4]: Fassung gemäss B vom 9. Dezember 2013 (OS 69, 246; ABl 2013-12-20). In Kraft seit 18. August 2014.
-[^5]: Fassung gemäss B vom 26. Juni 2017 (OS 72, 424; ABl 2017-07-07). In Kraft seit 21. August 2017.
-[^6]: Eingefügt durch B vom 26. Juni 2017 (OS 72, 424; ABl 2017-07-07). In Kraft seit 21. August 2017.
-[^7]: Aufgehoben durch B vom 20. Juni 2011 (OS 66, 506; ABl 2011, 1995). In Kraft seit 22. August 2011.
-[^8]: Erlasssammlung EDK, Ziff. 4.2.1.2.2.
-[^9]: LS 413.21.
+[^2]: Fassung gemäss Beschluss des Bildungsrates vom 20. Juni 2011 (OS 66, 506; ABl 2011, 1995). In Kraft seit 22. August 2011.
+[^3]: Fassung gemäss Beschluss des Bildungsrates vom 6. März 2023 (OS 78, 151; ABl 2023-03-10). In Kraft seit 1. August 2023.
+[^4]: Eingefügt durch Beschluss des Bildungsrates vom 6. März 2023 (OS 78, 151; ABl 2023-03-10). In Kraft seit 1. August 2023.
+[^5]: Aufgehoben durch Beschluss des Bildungsrates vom 6. März 2023 (OS 78, 151; ABl 2023-03-10). In Kraft seit 1. August 2023.
+[^6]: Eingefügt durch Beschluss des Bildungsrates vom 9. Dezember 2013 (OS 69, 246; ABl 2013-12-20). In Kraft seit 18. August 2014.
+[^7]: Fassung gemäss Beschluss des Bildungsrates vom 26. Juni 2017 (OS 72, 424; ABl 2017-07-07). In Kraft seit 21. August 2017.
+[^8]: Eingefügt durch Beschluss des Bildungsrates vom 26. Juni 2017 (OS 72, 424; ABl 2017-07-07). In Kraft seit 21. August 2017.
+[^9]: Aufgehoben durch Beschluss des Bildungsrates vom 20. Juni 2011 (OS 66, 506; ABl 2011, 1995). In Kraft seit 22. August 2011.
+[^10]: LS 413.21.
+[^11]: Fassung gemäss Beschluss des Bildungsrates vom 9. Dezember 2013 (OS 69, 246; ABl 2013-12-20). In Kraft seit 18. August 2014.
+[^12]: Erlasssammlung EDK, Ziff. 4.2.1.2.2.
