@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.132"
 title: "Promotionsordnung für das Langzeitgymnasium der Kantonsschule Menzingen"
 lang: "de"
-version: "2020-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.132/versions/2117/show_as_json"
+version: "2023-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.132/versions/2459/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21586"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Promotionsordnung für das Langzeitgymnasium der Kantonsschule Menzingen
 
 (PO LZG KSM)
 
-Vom 26. März 2015 (Stand 1. August 2020)
+Vom 26. März 2015 (Stand 1. August 2023)
 
 Die Schulkommission der kantonalen Mittelschulen des Kantons Zug,
 
@@ -31,7 +31,7 @@ beschliesst:
 
 ###### § 2 Information
 
-<sup>1</sup> Die Schule informiert die Schülerinnen und Schüler über den Leistungsstand gemäss Zeugnis, Zwischenbericht und Lernbericht.
+<sup>1</sup> Die Schule informiert die Schülerinnen und Schüler über den Leistungsstand gemäss Zeugnis, Zwischenzeugnis und gegebenenfalls Zwischenbericht. \*
 
 <sup>2</sup> Die Schule regelt die Information der Erziehungsberechtigten minderjähriger Schülerinnen und Schüler.
 
@@ -41,10 +41,10 @@ beschliesst:
 
 ###### § 3 Beurteilungszeitpunkt
 
-<sup>1</sup> Die promotionswirksame Beurteilung der Schülerinnen und Schüler mittels Zeugnis erfolgt:
+<sup>1</sup> Die promotionswirksame Beurteilung der Schülerinnen und Schüler erfolgt am Ende jedes Schuljahrs. \*
 
-- a) in der 1. bis 3. Klasse am Ende beider Semester;
-- b) in der 4. bis 6. Klasse am Ende jeden Schuljahrs.
+- a) \* …
+- b) \* …
 
 ###### § 4 Inhalt
 
@@ -53,7 +53,7 @@ beschliesst:
 - a) den Promotionsentscheid;
 - b) Angaben über die Leistungen in den einzelnen Fächern;
 - c) die Bestätigung über den Besuch des Unterrichts in weiteren Fächern;
-- d) den Vermerk über unentschuldigte Absenzen im abgelaufenen Semester respektive Schuljahr;
+- d) \* den Vermerk über unentschuldigte Absenzen im abgelaufenen Schuljahr;
 - e) den Vermerk über einen Ein- oder Austritt während des Schuljahrs;
 - f) Beschlüsse und allfällige Bemerkungen der Promotionskonferenz.
 
@@ -68,25 +68,25 @@ beschliesst:
 - e) 2 = schwach
 - f) 1 = sehr schwach
 
-## 2.2. Zwischenbericht und Lernbericht
+## 2.2. Zwischenbericht und Zwischenzeugnis \*
 
 ###### § 5 Grundsatz
 
-<sup>1</sup> Die Beurteilung der Schülerinnen und Schüler mittels Zwischenbericht beziehungsweise Lernbericht ist nicht promotionswirksam.
+<sup>1</sup> Die Beurteilung der Schülerinnen und Schüler mittels Zwischenbericht und Zwischenzeugnis ist nicht promotionswirksam. \*
 
 ###### § 6 Zwischenbericht
 
-<sup>1</sup> In Klassenstufen mit Semesterpromotion wird Mitte des Semesters der Leistungsstand der Schülerinnen und Schüler erhoben.
+<sup>1</sup> In der Mitte des Semesters kann der Leistungsstand der Schülerinnen und Schüler erhoben werden. \*
 
-<sup>2</sup> Die Schulleitung legt zu Beginn des Schuljahrs die Termine der Zwischenberichte fest.
+<sup>2</sup> Die Schulleitung legt die Termine der Zwischenberichte fest. \*
 
-###### § 7 Lernbericht
+###### § 7 Zwischenzeugnis \*
 
-<sup>1</sup> In den Klassenstufen mit Jahrespromotion nimmt die Lernberichtskonferenz die Beurteilung der Schülerinnen und Schüler sowie der Klasse vor.
+<sup>1</sup> Die Klassenkonferenz nimmt die Beurteilung der Schülerinnen und Schüler sowie der Klasse vor. \*
 
-<sup>2</sup> Über die Zusammensetzung und Organisation der Lernberichtskonferenz entscheidet die Schulleitung.
+<sup>2</sup> Über die Zusammensetzung und Organisation der Klassenkonferenz entscheidet die Schulleitung. \*
 
-<sup>3</sup> Die Beurteilung aller Schülerinnen und Schüler mittels Lernbericht erfolgt am Ende des 1. Semesters.
+<sup>3</sup> Die Beurteilung aller Schülerinnen und Schüler mittels Zwischenzeugnis erfolgt am Ende des 1. Semesters jedes Schuljahrs. \*
 
 # 3. Promotion
 
@@ -127,6 +127,8 @@ beschliesst:
 - e) 5. Klasse: Deutsch, zweite Landessprache (Französisch oder Italienisch), dritte Sprache (Englisch, Italienisch oder Latein), Geschichte, Geografie, Mathematik, Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach, Ergänzungsfach;
 - f) 6. Klasse: Deutsch, zweite Landessprache (Französisch oder Italienisch), dritte Sprache (Englisch, Italienisch oder Latein), Integrationsfach Geistes- und Sozialwissenschaften, Mathematik, Integrationsfach Naturwissenschaften, Bildnerisches Gestalten oder Musik, Schwerpunktfach, Ergänzungsfach.
 
+<sup>2</sup> Fächer, die nur während eines Semesters unterrichtet werden, zählen als eigenständige Note mit der Gewichtung 0.5. \*
+
 ## 3.3. Promotionsbedingungen
 
 ###### § 11 Promotion
@@ -138,14 +140,11 @@ beschliesst:
 
 ###### § 12 Rückversetzung
 
-<sup>1</sup> Die Schülerinnen und Schüler der 1. bis 3. Klasse werden zurückversetzt, wenn innerhalb von drei aufeinanderfolgenden Semestern die Promotionsbedingungen zwei Mal nicht erfüllt sind.
+<sup>1</sup> Die Schülerinnen und Schüler der 2. bis 5. Klasse werden zurückversetzt, wenn am Ende des Schuljahrs die Promotionsbedingungen nicht erfüllt sind. \*
 
-<sup>2</sup> Schülerinnen und Schüler der 3. Klasse werden aufgrund ihrer Leistungen während beider Semester der 3. Klasse beurteilt, wenn sie am Ende des 2. Semesters die Promotionsbedingungen nicht erfüllen. Eine Rückversetzung erfolgt, wenn in den beiden Zeugnissen der 3. Klasse:
+<sup>2</sup> … \*
 
-- a) insgesamt die doppelte Summe aller Notenabweichungen von 4 nach unten grösser ist als die Summe aller Notenabweichungen von 4 nach oben;
-- b) insgesamt mehr als sechs Noten unter 4 erteilt wurden.
-
-<sup>3</sup> Die Schülerinnen und Schüler der 4. und 5. Klasse werden zurückversetzt, wenn am Ende des Schuljahrs die Promotionsbedingungen nicht erfüllt sind.
+<sup>3</sup> … \*
 
 <sup>4</sup> Schülerinnen und Schüler, die am Ende der 6. Klasse die Promotionsbedingungen nicht erfüllen, sind zu den Maturitätsprüfungen zugelassen.
 
@@ -161,11 +160,11 @@ beschliesst:
 
 ###### § 14 Wegweisung von der Schule
 
-<sup>1</sup> Die Schülerinnen und Schüler der 1. Klasse werden von der Schule weggewiesen, wenn sie am Ende des 2. Semesters zurückversetzt werden müssten.
+<sup>1</sup> Die Schülerinnen und Schüler der 1. Klasse werden von der Schule weggewiesen, wenn sie am Ende der 1. Klasse die Promotionsbedingungen nicht erfüllen. \*
 
-<sup>2</sup> Schülerinnen und Schüler, die aufgrund von § 13 Abs. 1 des Reglements betreffend das Übertrittsverfahren[^2] bis am 1. Dezember in die 1. Klasse eingetreten sind, werden von der Schule weggewiesen, wenn sie am Ende der 1. Klasse die Promotionsbedingungen nicht erfüllen.
+<sup>2</sup> … \*
 
-<sup>3</sup> Die Schülerinnen und Schüler der 1. bis 3. Klasse werden von der Schule weggewiesen, wenn sie bei einer Rückversetzung oder freiwilligen Repetition im ersten oder zweiten Semester nach Eintritt in die neue Klasse die Promotionsbedingungen nicht erfüllen.
+<sup>3</sup> … \*
 
 <sup>4</sup> Die Schülerinnen und Schüler werden von der Schule weggewiesen, wenn sie zum zweiten Mal zurückversetzt werden müssten. Dies gilt auch bei freiwilliger Repetition.
 
@@ -183,17 +182,56 @@ GS 2015/026
 | 17.06.2019 | 01.08.2019 | § 10 Abs. 1, b) | geändert | GS 2019/044 |
 | 23.10.2019 | 01.08.2020 | § 10 Abs. 1, c) | geändert | GS 2020/037 |
 | 23.10.2019 | 01.08.2020 | § 10 Abs. 1, d) | geändert | GS 2020/037 |
+| 22.05.2023 | 01.08.2023 | § 2 Abs. 1 | geändert | GS 2023/041 |
+| 22.05.2023 | 01.08.2023 | § 3 Abs. 1 | geändert | GS 2023/041 |
+| 22.05.2023 | 01.08.2023 | § 3 Abs. 1, a) | aufgehoben | GS 2023/041 |
+| 22.05.2023 | 01.08.2023 | § 3 Abs. 1, b) | aufgehoben | GS 2023/041 |
+| 22.05.2023 | 01.08.2023 | § 4 Abs. 1, d) | geändert | GS 2023/041 |
+| 22.05.2023 | 01.08.2023 | Titel 2.2. | geändert | GS 2023/041 |
+| 22.05.2023 | 01.08.2023 | § 5 Abs. 1 | geändert | GS 2023/041 |
+| 22.05.2023 | 01.08.2023 | § 6 Abs. 1 | geändert | GS 2023/041 |
+| 22.05.2023 | 01.08.2023 | § 6 Abs. 2 | geändert | GS 2023/041 |
+| 22.05.2023 | 01.08.2023 | § 7 | Titel geändert | GS 2023/041 |
+| 22.05.2023 | 01.08.2023 | § 7 Abs. 1 | geändert | GS 2023/041 |
+| 22.05.2023 | 01.08.2023 | § 7 Abs. 2 | geändert | GS 2023/041 |
+| 22.05.2023 | 01.08.2023 | § 7 Abs. 3 | geändert | GS 2023/041 |
+| 22.05.2023 | 01.08.2023 | § 10 Abs. 2 | eingefügt | GS 2023/041 |
+| 22.05.2023 | 01.08.2023 | § 12 Abs. 1 | geändert | GS 2023/041 |
+| 22.05.2023 | 01.08.2023 | § 12 Abs. 2 | aufgehoben | GS 2023/041 |
+| 22.05.2023 | 01.08.2023 | § 12 Abs. 3 | aufgehoben | GS 2023/041 |
+| 22.05.2023 | 01.08.2023 | § 14 Abs. 1 | geändert | GS 2023/041 |
+| 22.05.2023 | 01.08.2023 | § 14 Abs. 2 | aufgehoben | GS 2023/041 |
+| 22.05.2023 | 01.08.2023 | § 14 Abs. 3 | aufgehoben | GS 2023/041 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.03.2015 | 01.08.2015 | Erstfassung | GS 2015/026 |
+| § 2 Abs. 1 | 22.05.2023 | 01.08.2023 | geändert | GS 2023/041 |
+| § 3 Abs. 1 | 22.05.2023 | 01.08.2023 | geändert | GS 2023/041 |
+| § 3 Abs. 1, a) | 22.05.2023 | 01.08.2023 | aufgehoben | GS 2023/041 |
+| § 3 Abs. 1, b) | 22.05.2023 | 01.08.2023 | aufgehoben | GS 2023/041 |
+| § 4 Abs. 1, d) | 22.05.2023 | 01.08.2023 | geändert | GS 2023/041 |
+| Titel 2.2. | 22.05.2023 | 01.08.2023 | geändert | GS 2023/041 |
+| § 5 Abs. 1 | 22.05.2023 | 01.08.2023 | geändert | GS 2023/041 |
+| § 6 Abs. 1 | 22.05.2023 | 01.08.2023 | geändert | GS 2023/041 |
+| § 6 Abs. 2 | 22.05.2023 | 01.08.2023 | geändert | GS 2023/041 |
+| § 7 | 22.05.2023 | 01.08.2023 | Titel geändert | GS 2023/041 |
+| § 7 Abs. 1 | 22.05.2023 | 01.08.2023 | geändert | GS 2023/041 |
+| § 7 Abs. 2 | 22.05.2023 | 01.08.2023 | geändert | GS 2023/041 |
+| § 7 Abs. 3 | 22.05.2023 | 01.08.2023 | geändert | GS 2023/041 |
 | § 10 Abs. 1, b) | 06.06.2016 | 16.07.2016 | geändert | GS 2016/024 |
 | § 10 Abs. 1, b) | 23.01.2017 | 01.08.2017 | geändert | GS 2017/011 |
 | § 10 Abs. 1, b) | 17.06.2019 | 01.08.2019 | geändert | GS 2019/044 |
 | § 10 Abs. 1, c) | 23.10.2019 | 01.08.2020 | geändert | GS 2020/037 |
 | § 10 Abs. 1, d) | 23.10.2019 | 01.08.2020 | geändert | GS 2020/037 |
+| § 10 Abs. 2 | 22.05.2023 | 01.08.2023 | eingefügt | GS 2023/041 |
+| § 12 Abs. 1 | 22.05.2023 | 01.08.2023 | geändert | GS 2023/041 |
+| § 12 Abs. 2 | 22.05.2023 | 01.08.2023 | aufgehoben | GS 2023/041 |
+| § 12 Abs. 3 | 22.05.2023 | 01.08.2023 | aufgehoben | GS 2023/041 |
+| § 14 Abs. 1 | 22.05.2023 | 01.08.2023 | geändert | GS 2023/041 |
+| § 14 Abs. 2 | 22.05.2023 | 01.08.2023 | aufgehoben | GS 2023/041 |
+| § 14 Abs. 3 | 22.05.2023 | 01.08.2023 | aufgehoben | GS 2023/041 |
 
 [^1]: BGS 414.11
-[^2]: BGS 412.114
