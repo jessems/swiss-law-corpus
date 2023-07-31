@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/23"
 title: "Verordnung vom 6. Dezember 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten"
 lang: "de"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2014-23-20230123-de-xml-3.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20230801/de/xml/fedlex-data-admin-ch-eli-cc-2014-23-20230801-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über die Bearbeitung biometrischer <br>erkennungsdienstlicher Daten
 
-vom 6. Dezember 2013 (Stand am 23. Januar 2023)
+vom 6. Dezember 2013 (Stand am 1. August 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -214,9 +214,9 @@ Bei der Bekanntgabe des Vergleichsergebnisses nach Artikel 3 Buchstabe e teilt d
 
 # 5. Abschnitt: Löschung der Daten
 
-###### Art. 17[^20] Löschung von ausländischen biometrischen erkennungsdienstlichen Daten
+###### Art. 17[^20] Löschung von ausländischen biometrischen erkennungsdienstlichen Daten bei der internationalen Zusammenarbeit
 
-Ausländische biometrische erkennungsdienstliche Daten werden 30 Jahre nach deren Erfassung im IPAS gelöscht, falls sie nicht bereits nach den Artikeln 16–19 des DNA-Profil-Gesetzes vom 20. Juni 2003[^21] gelöscht worden sind.
+Erhält fedpol biometrische erkennungsdienstliche Daten einer Person bei der internationalen Zusammenarbeit, so löscht es diese auf Verlangen der ausländischen Behörde. Ohne entsprechende Meldung löscht es die Daten 30 Jahre nach der Erfassung im IPAS.
 
 ###### Art. 18 Einzelheiten der Löschung
 
@@ -224,7 +224,7 @@ Ausländische biometrische erkennungsdienstliche Daten werden 30 Jahre nach dere
 
 <sup>2</sup> Wird im Zeitpunkt der Löschung der biometrischen erkennungsdienstlichen Daten einer bestimmten Person im IPAS aufgrund der dort verzeichneten Angaben festgestellt, dass diese Daten einen Treffer auf eine Spur erzielt haben, so wird die Löschung der Daten dem Kanton, der diese Spur besitzt, mitgeteilt.
 
-###### Art. 19–21[^22]
+###### Art. 19–21[^21]
 
 ###### Art. 22 Meldung über zu löschende Daten
 
@@ -242,13 +242,26 @@ Die folgenden Behörden melden dem für die Führung von AFIS zuständigen Diens
 
 ###### Art. 23 Bearbeitung der Löschmeldungen
 
-Der für die Führung von AFIS zuständige Dienst löscht aufgrund der Meldung nach Artikel 22 die Daten im IPAS gemäss Artikel 9 der IPAS-Verordnung vom 15. Oktober 2008[^23]. Gleichzeitig löst er die Löschung der biometrischen erkennungsdienstlichen Daten im AFIS aus.
+<sup>1</sup> Der für die Führung von AFIS zuständige Dienst löscht aufgrund der Meldung nach Artikel 22 die Daten im IPAS gemäss Artikel 9 der IPAS-Verordnung vom 15. Oktober 2008[^22]. Gleichzeitig löst er die Löschung der biometrischen erkennungsdienstlichen Daten im AFIS aus.
+
+<sup>2</sup> Ohne entsprechende Meldung löscht fedpol die biometrischen erkennungsdienstlichen Daten 30 Jahre nach der erkennungsdienstlichen Erfassung der betroffenen Person.[^23]
+
+###### Art. 23a[^24] Zurverfügungstellung von Daten aus dem AFIS zu Forschungszwecken
+
+<sup>1</sup> Fedpol kann Daten aus dem AFIS auf Ersuchen der für die Durchführung des Forschungsprojekts verantwortlichen Institution in anonymisierter Form für Forschungszwecke zur Verfügung stellen.
+
+<sup>2</sup>
+
+Es vereinbart mit der verantwortlichen Institution schriftlich:
+
+- a. die Einzelheiten der Bearbeitung der Daten wie deren Speicherung oder Löschung nach Abschluss des Forschungsprojekts;
+- b. die Zugriffsrechte der Forschungsmitarbeiterinnen und -mitarbeiter.
 
 # 6. Abschnitt: Schlussbestimmungen
 
 ###### Art. 24 Aufhebung eines andern Erlasses
 
-Die Verordnung vom 21. November 2001[^24] über die Bearbeitung biometrischer erkennungsdienstlicher Daten wird aufgehoben.
+Die Verordnung vom 21. November 2001[^25] über die Bearbeitung biometrischer erkennungsdienstlicher Daten wird aufgehoben.
 
 ###### Art. 25 Änderung anderer Erlasse
 
@@ -272,7 +285,7 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^25]
+…[^26]
 
 [^1]: SR 311.0
 [^2]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 650).
@@ -293,9 +306,10 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^17]: Fassung gemäss Anhang Ziff. 20 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
 [^18]: SR 120.73
 [^19]: Fassung gemäss Ziff. I 2 der V vom 3. April 2019 über die Lieferung von biometrischen Daten an und Zugriffe im Migrationsbereich auf das N-SIS, in Kraft seit 6. Mai 2019 (AS 2019 1257).
-[^20]: Fassung gemäss Anhang 10 Ziff. II 15 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
-[^21]: SR 363
-[^22]: Aufgehoben durch Anhang 10 Ziff. II 15 der Strafregisterverordnung vom 19. Okt. 2022, mit Wirkung seit 23. Jan. 2023 (AS 2022 698).
-[^23]: SR 361.2
-[^24]: [AS 2002 171; 2004 2577, 4813 Anhang Ziff. 11; 2006 957, 1945 Anhang 3 Ziff. 7; 2008 4943 Ziff. I 13]
-[^25]: Die Änderungen können unter AS 2014 163 konsultiert werden.
+[^20]: Fassung gemäss Anhang Ziff. 2 der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
+[^21]: Aufgehoben durch Anhang 10 Ziff. II 15 der Strafregisterverordnung vom 19. Okt. 2022, mit Wirkung seit 23. Jan. 2023 (AS 2022 698).
+[^22]: SR 361.2
+[^23]: Eingefügt durch Anhang Ziff. 2 der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
+[^24]: Eingefügt durch Anhang Ziff. 2 der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
+[^25]: [AS 2002 171; 2004 2577, 4813 Anhang Ziff. 11; 2006 957, 1945 Anhang 3 Ziff. 7; 2008 4943 Ziff. I 13]
+[^26]: Die Änderungen können unter AS 2014 163 konsultiert werden.
