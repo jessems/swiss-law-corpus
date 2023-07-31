@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "417.42.1"
 title: "RÈGLEMENT relatif aux formations gymnasiales pour adultes"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/231003/fr"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/255860/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34007"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.08.2022 jusqu'au 31.07.2023 (Actuelle)
-Document généré le : 04.07.2023
+Entrée en vigueur dès le 01.08.2023 (Actuelle)
+Document généré le : 09.10.2025
 
 RÈGLEMENT
 relatif aux formations gymnasiales pour adultes
@@ -326,11 +326,11 @@ fonction du nombre d'inscriptions.
 
 Art. 22
 
-Nombre de notes
+Nombre de notes 1
 
-1 Le nombre minimum de notes requis pour établir la note annuelle d'une discipline correspond au
+1 Le nombre minimum de notes requis pour établir la note annuelle d'une discipline correspond, en
 
-nombre de périodes d'enseignement hebdomadaires dans la discipline considérée, plus 2.
+principe, au nombre de périodes d'enseignement hebdomadaires dans la discipline considérée, plus 2.
 
 Art. 23
 
@@ -401,6 +401,10 @@ consacrées à l'enseignement des disciplines fondamentales.
 
 2 La 3e année de la formation est consacrée à l'enseignement relatif au domaine professionnel choisi.
 
+1
+
+Modifié par le règlement du 28.06.2023 entré en vigueur le 01.08.2023
+
 6
 
 Art. 28
@@ -444,11 +448,11 @@ culture générale pour adultes.
 
 Art. 31
 
-Nombre de notes
+Nombre de notes 1
 
-1 Le nombre minimum de notes requis pour établir la note annuelle d'une discipline correspond au
+1 Le nombre minimum de notes requis pour établir la note annuelle d'une discipline correspond, en
 
-nombre de périodes d'enseignement hebdomadaires dans la discipline considérée, plus 2.
+principe, au nombre de périodes d'enseignement hebdomadaires dans la discipline considérée, plus 2.
 
 Art. 32
 
@@ -471,6 +475,10 @@ Art. 34
 Conditions lors du redoublement
 
 1 L'article 16 alinéa 1 RECG ne s'applique pas à l'étudiant de l'Ecole de culture générale pour adultes.
+
+1
+
+Modifié par le règlement du 28.06.2023 entré en vigueur le 01.08.2023
 
 7
 
