@@ -3,495 +3,165 @@ jurisdiction: "SO"
 number: "126.161"
 title: "Verordnung über die Bearbeitung von Personendaten des Staatspersonals"
 lang: "de"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/76163/de"
+version: "2023-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/126.161/versions/5367/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15227"
-format: "pdf"
+format: "lexwork"
 ---
 
 126.161
-Verordnung über die Bearbeitung von
-Personendaten des Staatspersonals*
-Vom 20. November 1990 (Stand 1. Juni 2014)
+
+Verordnung über die Bearbeitung von Personendaten des Staatspersonals\*
+
+Vom 20.11.1990 (Stand 01.08.2023)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf Artikel 79 Absatz 2 der Verfassung des Kantons Solothurn (KV)
-vom 8. Juni 19861) und § 54 des Gesetzes über das Staatspersonal (StPG)
-vom 27. September 19922)*
+
+gestützt auf Artikel 79 Absatz 2 der Verfassung des Kantons Solothurn (KV) vom 8. Juni 1986[^1] und § 54 des Gesetzes über das Staatspersonal (StPG) vom 27. September 1992[^2]\*
+
 beschliesst:
-§ 1
-Zweck
-1
-Diese Verordnung regelt die einheitliche elektronische und manuelle Bearbeitung von Personendaten des Staatspersonals, wie Erhebung, Aufbewahrung, Verwendung, Veränderung, Bekanntgabe und Vernichtung.*
-§ 2*
 
-…
+###### § 1 Zweck
 
-§ 3
-Geltungsbereich
-1
-Diese Verordnung gilt für das voll- und teilzeitlich beschäftigte Personal
-der kantonalen Verwaltung, der Gerichte, der kantonalen Schulen, der
-kantonalen Anstalten, des kantonalen Polizeikorps und der Solothurner
-Spitäler AG.*
-2
-…*
-§ 4*
-Zuständigkeit*
-1
-Zuständig zur Bearbeitung von Personendaten sind:
-a)*
-die Anstellungsbehörden für Daten betreffend das Anstellungsverhältnis;
-b)* die Dienststellen für Daten betreffend das Führungsverhältnis.
-c)*
-…
-d)* …
-e)*
-…
-2
-Die Verantwortlichen bei den Dienststellen bearbeiten die Personendaten
-des ihnen unterstellten Personals.*
-3
-…*
-§ 5*
+<sup>1</sup> Diese Verordnung regelt die einheitliche elektronische und manuelle Bearbeitung von Personendaten des Staatspersonals, wie Erhebung, Aufbewahrung, Verwendung, Veränderung, Bekanntgabe und Vernichtung.\*
 
-…
+###### § 2\* …
 
-§ 6*
+###### § 3 Geltungsbereich
 
-…
+<sup>1</sup> Diese Verordnung gilt für das voll- und teilzeitlich beschäftigte Personal der kantonalen Verwaltung, der Gerichte, der kantonalen Schulen, der kantonalen Anstalten, des kantonalen Polizeikorps, der Solothurner Spitäler AG und der Lehrpersonen der Volksschule.\*
 
-§ 7*
+<sup>2</sup> …\*
 
-…
+###### § 4\* Zuständigkeit\*
 
-1)
-2)
+<sup>1</sup> Zuständig zur Bearbeitung von Personendaten sind:
 
-BGS 111.1.
-BGS 126.1.
+- a)\* die Anstellungsbehörden für Daten betreffend das Anstellungsverhältnis;
+- b)\* die Dienststellen für Daten betreffend das Führungsverhältnis.
+- c)\* …
+- d)\* …
+- e)\* …
+
+<sup>2</sup> Die Verantwortlichen bei den Dienststellen bearbeiten die Personendaten des ihnen unterstellten Personals.\*
+
+<sup>3</sup> …\*
+
+###### § 5\* …
+
+###### § 6\* …
+
+###### § 7\* …
+
+###### § 8\* …
+
+###### § 9\* …
+
+###### § 10\* …
+
+###### § 11\* …
+
+###### § 12\* …
+
+###### § 13\* Aufbewahrung und Vernichtung\*
+
+<sup>1</sup> Personendaten über ehemalige Angestellte müssen während 10 Jahren seit dem Austritt durch die in § 4 genannten Stellen aufbewahrt werden. Nach Ablauf dieser Frist sind sie zu vernichten, wenn nicht gestützt auf eine gesetzliche Grundlage eine längere oder dauernde Aufbewahrung vorgeschrieben ist. Absatz 2 bleibt vorbehalten.\*
+
+<sup>2</sup> Die Dienststellen sind verpflichtet, die letzten zwei Mitarbeiterinnen- und Mitarbeiterbeurteilungen, sowie das Schlusszeugnis während 10 Jahren seit dem Austritt aufzubewahren. Die übrigen bei den Dienststellen vorhandenen Personendaten sind beim Austritt zu vernichten.\*
+
+<sup>3</sup> …\*
+
+###### § 14\* …
+
+###### § 15\* …
+
+###### § 16 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. März 1991 in Kraft. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
 
 GS 91, 831
 
-1
+# \* Änderungstabelle - Nach Beschluss
 
-126.161
-§ 8*
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 20.11.1990 | 01.03.1991 | Erlass | Erstfassung | GS 91, 831 |
+| 29.08.1994 | 01.01.1995 | Erlasstitel | geändert | - |
+| 29.08.1994 | 01.01.1995 | § 3 Abs. 1 | geändert | - |
+| 29.08.1994 | 01.01.1995 | § 4 | totalrevidiert | - |
+| 29.08.1994 | 01.01.1995 | § 5 | totalrevidiert | - |
+| 29.08.1994 | 01.01.1995 | § 12 Abs. 1 | geändert | - |
+| 29.08.1994 | 01.01.1995 | § 13 | totalrevidiert | - |
+| 10.12.2001 | 01.01.2003 | § 15 | aufgehoben | - |
+| 04.03.2014 | 01.06.2014 | Erlasstitel | geändert | GS 2014, 5 |
+| 04.03.2014 | 01.06.2014 | Ingress | geändert | GS 2014, 5 |
+| 04.03.2014 | 01.06.2014 | § 1 Abs. 1 | geändert | GS 2014, 5 |
+| 04.03.2014 | 01.06.2014 | § 2 | aufgehoben | GS 2014, 5 |
+| 04.03.2014 | 01.06.2014 | § 3 Abs. 1 | geändert | GS 2014, 5 |
+| 04.03.2014 | 01.06.2014 | § 3 Abs. 2 | aufgehoben | GS 2014, 5 |
+| 04.03.2014 | 01.06.2014 | § 4 | Sachüberschrift geändert | GS 2014, 5 |
+| 04.03.2014 | 01.06.2014 | § 4 Abs. 1, a) | geändert | GS 2014, 5 |
+| 04.03.2014 | 01.06.2014 | § 4 Abs. 1, b) | geändert | GS 2014, 5 |
+| 04.03.2014 | 01.06.2014 | § 4 Abs. 1, c) | aufgehoben | GS 2014, 5 |
+| 04.03.2014 | 01.06.2014 | § 4 Abs. 1, d) | aufgehoben | GS 2014, 5 |
+| 04.03.2014 | 01.06.2014 | § 4 Abs. 1, e) | aufgehoben | GS 2014, 5 |
+| 04.03.2014 | 01.06.2014 | § 4 Abs. 2 | geändert | GS 2014, 5 |
+| 04.03.2014 | 01.06.2014 | § 4 Abs. 3 | aufgehoben | GS 2014, 5 |
+| 04.03.2014 | 01.06.2014 | § 5 | aufgehoben | GS 2014, 5 |
+| 04.03.2014 | 01.06.2014 | § 6 | aufgehoben | GS 2014, 5 |
+| 04.03.2014 | 01.06.2014 | § 7 | aufgehoben | GS 2014, 5 |
+| 04.03.2014 | 01.06.2014 | § 8 | aufgehoben | GS 2014, 5 |
+| 04.03.2014 | 01.06.2014 | § 9 | aufgehoben | GS 2014, 5 |
+| 04.03.2014 | 01.06.2014 | § 10 | aufgehoben | GS 2014, 5 |
+| 04.03.2014 | 01.06.2014 | § 11 | aufgehoben | GS 2014, 5 |
+| 04.03.2014 | 01.06.2014 | § 12 | aufgehoben | GS 2014, 5 |
+| 04.03.2014 | 01.06.2014 | § 13 | Sachüberschrift geändert | GS 2014, 5 |
+| 04.03.2014 | 01.06.2014 | § 13 Abs. 1 | geändert | GS 2014, 5 |
+| 04.03.2014 | 01.06.2014 | § 13 Abs. 2 | geändert | GS 2014, 5 |
+| 04.03.2014 | 01.06.2014 | § 13 Abs. 3 | aufgehoben | GS 2014, 5 |
+| 04.03.2014 | 01.06.2014 | § 14 | aufgehoben | GS 2014, 5 |
+| 05.09.2022 | 01.08.2023 | § 3 Abs. 1 | geändert | GS 2022, 33 |
 
-…
+# \* Änderungstabelle - Nach Artikel
 
-§ 9*
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.11.1990 | 01.03.1991 | Erstfassung | GS 91, 831 |
+| Erlasstitel | 29.08.1994 | 01.01.1995 | geändert | - |
+| Erlasstitel | 04.03.2014 | 01.06.2014 | geändert | GS 2014, 5 |
+| Ingress | 04.03.2014 | 01.06.2014 | geändert | GS 2014, 5 |
+| § 1 Abs. 1 | 04.03.2014 | 01.06.2014 | geändert | GS 2014, 5 |
+| § 2 | 04.03.2014 | 01.06.2014 | aufgehoben | GS 2014, 5 |
+| § 3 Abs. 1 | 29.08.1994 | 01.01.1995 | geändert | - |
+| § 3 Abs. 1 | 04.03.2014 | 01.06.2014 | geändert | GS 2014, 5 |
+| § 3 Abs. 1 | 05.09.2022 | 01.08.2023 | geändert | GS 2022, 33 |
+| § 3 Abs. 2 | 04.03.2014 | 01.06.2014 | aufgehoben | GS 2014, 5 |
+| § 4 | 29.08.1994 | 01.01.1995 | totalrevidiert | - |
+| § 4 | 04.03.2014 | 01.06.2014 | Sachüberschrift geändert | GS 2014, 5 |
+| § 4 Abs. 1, a) | 04.03.2014 | 01.06.2014 | geändert | GS 2014, 5 |
+| § 4 Abs. 1, b) | 04.03.2014 | 01.06.2014 | geändert | GS 2014, 5 |
+| § 4 Abs. 1, c) | 04.03.2014 | 01.06.2014 | aufgehoben | GS 2014, 5 |
+| § 4 Abs. 1, d) | 04.03.2014 | 01.06.2014 | aufgehoben | GS 2014, 5 |
+| § 4 Abs. 1, e) | 04.03.2014 | 01.06.2014 | aufgehoben | GS 2014, 5 |
+| § 4 Abs. 2 | 04.03.2014 | 01.06.2014 | geändert | GS 2014, 5 |
+| § 4 Abs. 3 | 04.03.2014 | 01.06.2014 | aufgehoben | GS 2014, 5 |
+| § 5 | 29.08.1994 | 01.01.1995 | totalrevidiert | - |
+| § 5 | 04.03.2014 | 01.06.2014 | aufgehoben | GS 2014, 5 |
+| § 6 | 04.03.2014 | 01.06.2014 | aufgehoben | GS 2014, 5 |
+| § 7 | 04.03.2014 | 01.06.2014 | aufgehoben | GS 2014, 5 |
+| § 8 | 04.03.2014 | 01.06.2014 | aufgehoben | GS 2014, 5 |
+| § 9 | 04.03.2014 | 01.06.2014 | aufgehoben | GS 2014, 5 |
+| § 10 | 04.03.2014 | 01.06.2014 | aufgehoben | GS 2014, 5 |
+| § 11 | 04.03.2014 | 01.06.2014 | aufgehoben | GS 2014, 5 |
+| § 12 | 04.03.2014 | 01.06.2014 | aufgehoben | GS 2014, 5 |
+| § 12 Abs. 1 | 29.08.1994 | 01.01.1995 | geändert | - |
+| § 13 | 29.08.1994 | 01.01.1995 | totalrevidiert | - |
+| § 13 | 04.03.2014 | 01.06.2014 | Sachüberschrift geändert | GS 2014, 5 |
+| § 13 Abs. 1 | 04.03.2014 | 01.06.2014 | geändert | GS 2014, 5 |
+| § 13 Abs. 2 | 04.03.2014 | 01.06.2014 | geändert | GS 2014, 5 |
+| § 13 Abs. 3 | 04.03.2014 | 01.06.2014 | aufgehoben | GS 2014, 5 |
+| § 14 | 04.03.2014 | 01.06.2014 | aufgehoben | GS 2014, 5 |
+| § 15 | 10.12.2001 | 01.01.2003 | aufgehoben | - |
 
-…
-
-§ 10*
-
-…
-
-§ 11*
-
-…
-
-§ 12*
-
-…
-
-§ 13* Aufbewahrung und Vernichtung*
-1
-Personendaten über ehemalige Angestellte müssen während 10 Jahren
-seit dem Austritt durch die in § 4 genannten Stellen aufbewahrt werden.
-Nach Ablauf dieser Frist sind sie zu vernichten, wenn nicht gestützt auf
-eine gesetzliche Grundlage eine längere oder dauernde Aufbewahrung
-vorgeschrieben ist. Absatz 2 bleibt vorbehalten.*
-2
-Die Dienststellen sind verpflichtet, die letzten zwei Mitarbeiterinnen- und
-Mitarbeiterbeurteilungen, sowie das Schlusszeugnis während 10 Jahren
-seit dem Austritt aufzubewahren. Die übrigen bei den Dienststellen vorhandenen Personendaten sind beim Austritt zu vernichten.*
-3
-…*
-§ 14*
-
-…
-
-§ 15*
-
-…
-
-§ 16
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. März 1991 in Kraft. Vorbehalten bleibt das
-Einspruchsrecht des Kantonsrates.
-
-2
-
-126.161
-* Änderungstabelle - Nach Beschluss
-Beschluss
-29.08.1994
-29.08.1994
-29.08.1994
-29.08.1994
-29.08.1994
-29.08.1994
-10.12.2001
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-
-Inkrafttreten
-01.01.1995
-01.01.1995
-01.01.1995
-01.01.1995
-01.01.1995
-01.01.1995
-01.01.2003
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-
-Element
-Erlasstitel
-§ 3 Abs. 1
-§4
-§5
-§ 12 Abs. 1
-§ 13
-§ 15
-Erlasstitel
-Ingress
-§ 1 Abs. 1
-§2
-§ 3 Abs. 1
-§ 3 Abs. 2
-§4
-
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-
-§ 4 Abs. 1, a)
-§ 4 Abs. 1, b)
-§ 4 Abs. 1, c)
-§ 4 Abs. 1, d)
-§ 4 Abs. 1, e)
-§ 4 Abs. 2
-§ 4 Abs. 3
-§5
-§6
-§7
-§8
-§9
-§ 10
-§ 11
-§ 12
-§ 13
-
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-
-§ 13 Abs. 1
-§ 13 Abs. 2
-§ 13 Abs. 3
-§ 14
-
-Änderung
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-totalrevidiert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-
-GS Fundstelle
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-
-3
-
-126.161
-* Änderungstabelle - Nach Artikel
-Element
-Erlasstitel
-Erlasstitel
-Ingress
-§ 1 Abs. 1
-§2
-§ 3 Abs. 1
-§ 3 Abs. 1
-§ 3 Abs. 2
-§4
-§4
-
-Beschluss
-29.08.1994
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-29.08.1994
-04.03.2014
-04.03.2014
-29.08.1994
-04.03.2014
-
-Inkrafttreten
-01.01.1995
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-01.01.1995
-01.06.2014
-01.06.2014
-01.01.1995
-01.06.2014
-
-§ 4 Abs. 1, a)
-§ 4 Abs. 1, b)
-§ 4 Abs. 1, c)
-§ 4 Abs. 1, d)
-§ 4 Abs. 1, e)
-§ 4 Abs. 2
-§ 4 Abs. 3
-§5
-§5
-§6
-§7
-§8
-§9
-§ 10
-§ 11
-§ 12
-§ 12 Abs. 1
-§ 13
-§ 13
-
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-29.08.1994
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-29.08.1994
-29.08.1994
-04.03.2014
-
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-01.01.1995
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-01.01.1995
-01.01.1995
-01.06.2014
-
-§ 13 Abs. 1
-§ 13 Abs. 2
-§ 13 Abs. 3
-§ 14
-§ 15
-
-04.03.2014
-04.03.2014
-04.03.2014
-04.03.2014
-10.12.2001
-
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-01.01.2003
-
-4
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-totalrevidiert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-
-GS Fundstelle
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
-GS 2014, 5
--
+[^1]: BGS 111.1.
+[^2]: BGS 126.1.
