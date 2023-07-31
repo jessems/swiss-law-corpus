@@ -4,8 +4,8 @@ sr: "363.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/812"
 title: "Verordnung vom 3. Dezember 2004 über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Verordnung)"
 lang: "de"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/812/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2004-812-20230123-de-xml-3.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/812/20230801/de/xml/fedlex-data-admin-ch-eli-cc-2004-812-20230801-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Verordnung <br>über die Verwendung von DNA-Profilen im <br>Strafverfahren und z
 
 (DNA-Profil-Verordnung)
 
-vom 3. Dezember 2004 (Stand am 23. Januar 2023)
+vom 3. Dezember 2004 (Stand am 1. August 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 22 des Bundesgesetzes vom 20. Juni 2003[^1] <br>über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Gesetz),
+gestützt auf die Artikel 10 Absatz 3 und 22 des Bundesgesetzes vom 20. Juni 2003[^1] über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Gesetz) <br>und auf Artikel 46*a* Absätze 1 und 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^2],[^3]
 
 verordnet:
 
@@ -27,36 +27,36 @@ verordnet:
 
 ###### Art. 1 Verfahren, technische Mittel und Vorgehen
 
-Das Eidgenössische Justiz- und Polizeidepartement (EJPD) legt fest:[^2]
+Das Eidgenössische Justiz- und Polizeidepartement (EJPD) legt fest:[^4]
 
 - a. nach welchen Verfahren und mit welchen technischen Mitteln Proben abgenommen werden müssen;
 - b. welche Qualitätsanforderungen bei der Abnahme der Proben zu erfüllen sind.
 
-###### Art. 2[^3] Analyselabors und ihre Anerkennung
+###### Art. 2[^5] Analyselabors und ihre Anerkennung
 
 <sup>1</sup> Die forensischen DNA-Analysen dürfen nur von anerkannten Prüflaboratorien für forensische Genetik (Labors) erstellt werden.
 
 <sup>2</sup>
 
-Das EJPD[^4] kann Labors auf Gesuch hin anerkennen, wenn:
+Das EJPD[^6] kann Labors auf Gesuch hin anerkennen, wenn:
 
-- a. sie auf dem Gebiet der forensischen Genetik gemäss der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^5] durch die Schweizerische Akkreditierungsstelle (SAS) akkreditiert sind;
+- a. sie auf dem Gebiet der forensischen Genetik gemäss der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^7] durch die Schweizerische Akkreditierungsstelle (SAS) akkreditiert sind;
 - b. sie jederzeit die Leistungs- und Qualitätsanforderungen erfüllen;
-- c. sie innerhalb der letzten zwölf Monate erfolgreich an mindestens vier Eignungsprüfungen (Ringversuchen) teilgenommen haben; das EJPD legt die Voraussetzungen für die Anerkennung dieser Ringversuche fest;
-- d.[^6] der fachliche Leiter oder die fachliche Leiterin des Labors und dessen oder deren Stellvertretung den Abschluss als «Forensischer Genetiker/Forensische Genetikerin SGRM» der Schweizerischen Gesellschaft für Rechtsmedizin erworben hat oder eine gleichwertige Qualifikation nachweisen kann;
+- c.[^8] sie innerhalb der letzten zwölf Monate erfolgreich an mindestens vier Ringversuchen teilgenommen haben, bei denen DNA-Profile nach Artikel 1 Buchstabe a Ziffer 1 des DNA-Profil-Gesetzes erstellt wurden; das EJPD legt fest, aufgrund welcher Ringversuche einem Labor die Anerkennung erteilt wird;
+- d.[^9] der fachliche Leiter oder die fachliche Leiterin des Labors und dessen oder deren Stellvertretung den Abschluss als «Forensischer Genetiker/Forensische Genetikerin SGRM» der Schweizerischen Gesellschaft für Rechtsmedizin erworben hat oder eine gleichwertige Qualifikation nachweisen kann;
 - e. die mit der Geschäftsführung des Labors betrauten Personen einen guten Ruf geniessen und Gewähr für eine einwandfreie Geschäftstätigkeit bieten; und
 - f. die mit der Geschäftsführung des Labors betrauten Personen die Geschäftsleitung am Sitz des Labors tatsächlich und verantwortlich ausüben können.
 
 <sup>3</sup> Es legt die Leistungs- und Qualitätsanforderungen nach Absatz 2 Buchstabe b fest.
 
-###### Art. 2a[^7] Dem Anerkennungsgesuch beizulegende Unterlagen
+###### Art. 2a[^10] Dem Anerkennungsgesuch beizulegende Unterlagen
 
 Dem Gesuch um Anerkennung sind folgende Unterlagen beizulegen:
 
 - a. Akkreditierung nach Artikel 2 Absatz 2 Buchstabe a;
-- b. Bescheinigung der erfolgreichen Teilnahme an mindestens vier Eignungsprüfungen nach Artikel 2 Absatz 2 Buchstabe c;
+- b.[^11] Bescheinigung der erfolgreichen Teilnahme an den Ringversuchen nach Artikel 2 Absatz 2 Buchstabe c;
 - c. Nachweis der Qualifikation nach Artikel 2 Absatz 2 Buchstabe d;
-- d.[^8] Privatauszug aus dem Strafregister-Informationssystem VOSTRA sowie Auszug aus dem Schuldbetreibungs- und Konkursregister der mit der Geschäftsführung betrauten Personen;
+- d.[^12] Privatauszug aus dem Strafregister-Informationssystem VOSTRA sowie Auszug aus dem Schuldbetreibungs- und Konkursregister der mit der Geschäftsführung betrauten Personen;
 - e. Liste aller Strafuntersuchungen sowie straf- und zivilrechtlichen Prozesse der letzten zehn Jahre der mit der Geschäftsführung betrauten Personen;
 - f. Auszug aus dem Handelsregister;
 - g. Geschäftsbericht oder Rechenschaftsbericht des vergangenen Jahres;
@@ -65,41 +65,62 @@ Dem Gesuch um Anerkennung sind folgende Unterlagen beizulegen:
 - j. Angaben über die technischen Ressourcen, die für die Analyse von forensischen DNA-Proben permanent zur Verfügung stehen;
 - k. Nachweis der Sicherstellung der Datensicherheit.
 
-###### Art. 3[^9] Kontrolle
+###### Art. 3[^13] Kontrolle
 
-<sup>1</sup> Das Bundesamt für Polizei (fedpol) prüft, ob die Labors die Vorschriften im Zusammenhang mit forensischen DNA-Analysen sowie die Datenschutz- und Datensicherheitsvorschriften einhalten.[^10] Es kann hierzu Kontrollen und angemeldete oder unangemeldete Inspektionen vor Ort durchführen.
+<sup>1</sup> Das Bundesamt für Polizei (fedpol) prüft, ob die Labors die Vorschriften im Zusammenhang mit forensischen DNA-Analysen sowie die Datenschutz- und Datensicherheitsvorschriften einhalten.[^14] Es kann hierzu Kontrollen und angemeldete oder unangemeldete Inspektionen vor Ort durchführen.
 
 <sup>2</sup> Es kann unentgeltlich die erforderlichen Auskünfte oder Unterlagen verlangen und jede andere erforderliche Unterstützung anfordern. Insbesondere kann es allfällige Auflagen der Akkreditierung und der Folgeüberprüfungen sowie Begründungen für einen Entzug der Akkreditierung verlangen.
 
 <sup>3</sup> Es kann zur Erfüllung seiner Aufgaben Grundstücke, Betriebe und Räume betreten.
 
-<sup>4</sup> Es prüft mindestens alle drei Jahre, ob die Leistungs- und Qualitätsanforderungen eingehalten werden, und erstattet dem EJPD Bericht.
+<sup>4</sup> Es prüft mindestens alle fünf Jahre, ob die Leistungs- und Qualitätsanforderungen eingehalten werden, und erstattet dem EJPD Bericht.[^15]
 
-###### Art. 3a[^11] Beizug der Schweizerischen Akkreditierungsstelle
+###### Art. 3a[^16] Beizug der Schweizerischen Akkreditierungsstelle
 
 Fedpol kann zur Erfüllung seiner Aufgaben die Schweizerische Akkreditierungsstelle (SAS) beiziehen.
 
-###### Art. 4[^12] Entzug der Anerkennung
+###### Art. 4[^17] Entzug der Anerkennung
 
 Das EJPD kann die Anerkennung jederzeit entziehen, falls das Labor die Voraussetzungen nicht mehr erfüllt.
 
-###### Art. 4a[^13] Gebühren
+###### Art. 4a[^18] Gebühren im Zusammenhang mit der Anerkennung von Labors
 
-<sup>1</sup> Die Gebühren für die Anerkennung und die Kontrolle (Art. 2–4) richten sich nach der Allgemeinen Gebührenverordnung vom 8. September 2004[^14].
+<sup>1</sup> Die Gebühren für den Erlass von Verfügungen im Zusammenhang mit der Anerkennung von Labors betragen:
 
-<sup>2</sup> Die Gebühren für die Tätigkeit der SAS im Rahmen dieser Verordnung richten sich nach der Verordnung vom 10. März 2006[^15] über die Gebühren des Staatssekretariats für Wirtschaft im Bereich der Akkreditierung.
+|  |  |  | Franken |
+|---|---|---|---|
+|  | a. | für die Erteilung | 500.– |
+|  | b. | für die Ablehnung | 500.– |
+|  | c. | für die Änderung | 200.– |
+|  | d. | für die Sistierung | 200.– |
+|  | e. | für den Entzug | 500.– |
+
+<sup>2</sup> Der Gebührenansatz für Tätigkeiten im Bereich der DNA-Labor-Aufsicht beträgt pro Arbeitsstunde:
+
+|  |  |  | Franken |
+|---|---|---|---|
+|  | a. | für Mitarbeiterinnen und Mitarbeiter des administrativen Bereichs | 97.– |
+|  | b. | für Mitarbeiterinnen und Mitarbeiter des Bereichs Planung, Qualitätsmanagement und DNA-Labor-Aufsicht | <br>128.– |
+
+<sup>3</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^19].
+
+<sup>4</sup> Die Gebühren für die Tätigkeit der SAS im Rahmen dieser Verordnung richten sich nach der Verordnung vom 10. März 2006[^20] über die Gebühren des Staatssekretariats für Wirtschaft im Bereich der Akkreditierung.
 
 ###### Art. 5 Meldepflicht
 
 Die Labors melden dem EJPD innert 30 Tagen sämtliche Änderungen von Angaben, die sie zur Erfüllung der Voraussetzungen für ihre Anerkennung gemacht haben.
 
+###### Art. 5a[^21] Interessenvertretung der Labors gegenüber dem Bund
+
+Die Labors vertreten gemeinsam ihre Interessen gegenüber dem Bund.
+
 ###### Art. 6 Aufbewahrung und Vernichtung des Analysematerials
 
 <sup>1</sup> Die Labors vernichten zusammen mit der Probe nach Artikel 9 Absatz 2 des DNA-Profil-Gesetzes auch die aus der Probe extrahierte DNA und die Zwischenprodukte der Profilerstellung.
 
-<sup>2</sup> Sie senden das Basismaterial einer Spur, das für die Erstellung des forensischen DNA-Profils (Profil) nicht benötigt wurde, umgehend an die auftraggebende Behörde zurück. Sie bewahren die aus der Spur extrahierte, bei der DNA-Analyse nicht verbrauchte DNA als Beweismaterial auf und vernichten sie 15 Jahre nach dem Eingang der Probe im Labor, ausgenommen bei unverjährbaren Straftaten. Die 15‑jährige Aufbewahrungsfrist kann von der Polizei oder von der Staatsanwaltschaft höchstens bis zum Ablauf der Verfolgungsverjährung verlängert werden.[^16]
+<sup>2</sup> Sie senden das Basismaterial einer Spur, das für die Erstellung des forensischen DNA-Profils (Profil) nicht benötigt wurde, umgehend an die auftraggebende Behörde zurück. Sie bewahren die aus der Spur extrahierte, bei der DNA-Analyse nicht verbrauchte DNA als Beweismaterial auf und vernichten sie 15 Jahre nach dem Eingang der Probe im Labor, ausgenommen bei unverjährbaren Straftaten. Die 15‑jährige Aufbewahrungsfrist kann von der Polizei oder von der Staatsanwaltschaft höchstens bis zum Ablauf der Verfolgungsverjährung verlängert werden.[^22]
 
-###### Art. 6a[^17] Verwendung der nicht in das Informationssystem aufgenommenen Spurenprofile
+###### Art. 6a[^23] Verwendung der nicht in das Informationssystem aufgenommenen Spurenprofile
 
 <sup>1</sup> Mit den in den Laboranalysedaten enthaltenen Profilen von Spuren, die nicht in das DNA-Profil-Informationssystem (Informationssystem) aufgenommen worden sind, kann das Labor auf besonderen Auftrag hin einen Vergleich mit anderen DNA-Profilen von Personen oder Spuren durchführen (lokaler Vergleich).
 
@@ -114,13 +135,17 @@ Der lokale Vergleich kann durchgeführt werden:
 
 <sup>3</sup> Das Labor prüft vor der Durchführung des lokalen Vergleichs, ob das DNA-Profil der Person, das mit dem lokal vorliegenden Spurenprofil verglichen werden soll, im Informationssystem einen aktiven Status hat.
 
-###### Art. 7[^18]
+<sup>4</sup> Die Polizei kann im Einzelfall die Koordinationsstelle (Art. 9*a*) beauftragen, auch das DNA-Profil einer Spur abzugleichen, das mangels Erfüllung der Aufnahmekriterien nach Artikel 9 Absatz 2 nicht in das Informationssystem aufgenommen wird, sofern dies notwendig ist, um Ermittlungshinweise zu erhalten.[^24]
+
+###### Art. 7[^25] Weiterverwendung eines bereits vorhandenen DNA-Personenprofils
+
+Die anordnende Behörde informiert fedpol innerhalb von sechs Monaten ab dem Zeitpunkt der erkennungsdienstlichen Erfassung, wenn ein bereits im Informationssystem gespeichertes Personenprofil für das vorliegende Verfahren weiterzuverwenden ist.
 
 # 2. Abschnitt: DNA-Profil-Informationssystem
 
-###### Art. 8[^19] Grundsatz
+###### Art. 8[^26] Grundsatz
 
-<sup>1</sup> Fedpol ist Inhaber des Informationssystems im Sinne des Bundesgesetzes vom 19. Juni 1992[^20] über den Datenschutz und für dessen Gesamtbetrieb verantwortlich.
+<sup>1</sup> Fedpol ist Inhaber des Informationssystems im Sinne des Bundesgesetzes vom 19. Juni 1992[^27] über den Datenschutz und für dessen Gesamtbetrieb verantwortlich.
 
 <sup>2</sup> Es erlässt ein Bearbeitungsreglement.
 
@@ -140,46 +165,83 @@ Im Informationssystem werden Daten folgender Kategorien bearbeitet:
 - h. Materialtyp;
 - i. Angaben zur Verarbeitung.
 
-<sup>2</sup> In das Informationssystem werden nur Profile aufgenommen, welche die von fedpol festgelegten Aufnahmekriterien erfüllen.[^21]
+<sup>2</sup> In das Informationssystem werden nur Profile aufgenommen, welche die von fedpol festgelegten Aufnahmekriterien erfüllen.[^28]
 
-###### Art. 9a[^22] Koordinationsstelle
+###### Art. 9a[^29] Koordinationsstelle: Zuständigkeit
 
-<sup>1</sup> Das EJPD bestimmt eines der anerkannten Labors als Koordinationsstelle.
+Das Institut für Rechtsmedizin (IRM) der Universität Zürich führt die Koordinationsstelle nach Artikel 10 Absatz 2 des DNA-Profil-Gesetzes.
 
-<sup>2</sup>
+###### Art. 9b[^30] Koordinationsstelle: Aufgaben
+
+<sup>1</sup>
 
 Die Koordinationsstelle hat folgende Aufgaben:
 
-- a. Sie überprüft die von den Labors erstellten Profile auf die Erfüllung der Vorgaben von fedpol.
+- a. Sie prüft, ob die von den Labors erstellten Profile die Vorgaben von fedpol erfüllen.
 - b. Sie betreibt das Informationssystem auf operativer Ebene.
 - c. Sie arbeitet bei internationalen Ersuchen mit fedpol zusammen.
-- d. Sie vertritt die Interessen der anerkannten Labors gegenüber dem Bund.
+- d. Sie unterstützt fedpol bei fachlichen Anliegen im Zusammenhang mit dem Betrieb des Informationssystems nach Artikel 10 des DNA-Profil-Gesetzes.
 
-<sup>3</sup> Sie gleicht auf besonderen Auftrag hin auch das DNA-Profil einer Spur ab, das die Kriterien für eine Aufnahme in das Informationssystem nicht erfüllt.
+<sup>2</sup> Sie verfügt über ein Qualitätsmanagementsystem; fedpol überprüft dessen Umsetzung.
 
-<sup>4</sup> Sie muss über ein Qualitätsmanagementsystem verfügen; fedpol überprüft dessen Umsetzung.
+<sup>3</sup> Sie legt fedpol jährlich einen Finanzbericht vor.
 
-<sup>5</sup>
+<sup>4</sup> Fedpol regelt die Einzelheiten der Aufgaben, die das IRM der Universität Zürich in seiner Funktion als Koordinationsstelle wahrzunehmen hat, in einem öffentlich-rechtlichen Vertrag mit der Universität Zürich.
 
-Sie erhebt die folgenden Gebühren:
+<sup>5</sup> Es überprüft die Erfüllung der Aufgaben durch die Koordinationsstelle alle fünf Jahre und erstattet dem Bundesrat Bericht.
 
-- a. für die Bearbeitung eines Wangenschleimhautabstrichs: 20 Franken;
-- b. für die Bearbeitung einer Spur: 40 Franken;
-- c. für die Bearbeitung eines Profils aus dem Ausland: 20 Franken.
+###### Art. 9c[^31] Koordinationsstelle: Bearbeitungsgebühren
+
+<sup>1</sup>
+
+Die Koordinationsstelle erhebt die folgenden Gebühren:
+
+- a. für die Bearbeitung eines Personenprofils: 20 Franken;
+- b. für die Bearbeitung eines Spurenprofils: 40 Franken;
+- c. für den Suchlauf nach Artikel 6*a* Absatz 4: 60 Franken;
+- d. für die Bearbeitung eines Y-DNA-Profils: 40 Franken;
+- e. für den Suchlauf nach Verwandtschaftsbezug: 200 Franken;
+- f. für den Suchlauf bezüglich einer vermissten Person: 40 Franken;
+- g. für den Suchlauf bezüglich einer unbekannten Leiche: 60 Franken;
+- h. für den Suchlauf bezüglich Verwandter von vermissten Personen: 40 Franken.
+
+<sup>2</sup>
+
+Bei ausserordentlichen Fällen ausserhalb der regulären Dienstzeiten erhebt die Koordinationsstelle die folgenden Gebühren:
+
+- a. Grundgebühr pro Fall: 300 Franken;
+- b. Gebühr pro angefangene Arbeitsstunde: 128 Franken.
 
 ###### Art. 10 Verfahren
 
-<sup>1</sup> Die auftraggebende Behörde teilt die Prozesskontrollnummer mit den bekannten Personalien oder den Tatortangaben den AFIS DNA Services mit. Sie sendet das Analysematerial zusammen mit der Prozesskontrollnummer einem anerkannten Labor zur Analyse zu.
+<sup>1</sup> Die auftraggebende Behörde teilt die Prozesskontrollnummer mit den bekannten Personalien oder den Tatortangaben fedpol[^32] mit. Sie sendet das Analysematerial zusammen mit der Prozesskontrollnummer einem anerkannten Labor zur Analyse zu.
 
-<sup>2</sup> Die AFIS DNA Services bearbeiten die Prozesskontrollnummer, die Personen- oder Spurendaten und die Tatortangaben im Informationssystem IPAS.[^23]
+<sup>2</sup> Fedpol bearbeitet die Prozesskontrollnummer, die Personen- oder Spurendaten und die Tatortangaben im Informationssystem IPAS.[^33]
 
-<sup>3</sup> Das Labor erstellt das Profil und leitet es mit der Prozesskontrollnummer ausschliesslich an die Koordinationsstelle weiter.[^24]
+<sup>3</sup> Das Labor erstellt das Profil und leitet es mit der Prozesskontrollnummer ausschliesslich an die Koordinationsstelle weiter.[^34]
 
-<sup>4</sup> Die Koordinationsstelle gibt das Profil in das Informationssystem ein, prüft es auf Übereinstimmung mit den im Informationssystem vorhandenen Profilen (Profilabgleich) und leitet das Ergebnis an die AFIS-DNA-Services weiter.[^25]
+<sup>4</sup> Die Koordinationsstelle gibt das Profil in das Informationssystem ein, prüft es auf Übereinstimmung mit den im Informationssystem vorhandenen Profilen (Profilabgleich) und leitet das Ergebnis an die AFIS-DNA-Services weiter.[^35]
 
-<sup>5</sup> Die AFIS DNA Services verknüpfen mittels der Prozesskontrollnummer die von der Koordinationsstelle mitgeteilten Profil- oder Spurentreffer mit den im IPAS vorhandenen Personen- oder Spurendaten und Tatortangaben. Das Ergebnis stellen sie der auftraggebenden Behörde und allfälligen weiteren betroffenen Behörden zur Verfügung.
+<sup>5</sup> Fedpol bearbeitet mittels der Prozesskontrollnummer die von der Koordinationsstelle mitgeteilten Profil- oder Spurentreffer mit den im IPAS vorhandenen Personen- oder Spurendaten und Tatortangaben. Das Ergebnis stellt es der auftraggebenden Behörde und allfälligen weiteren betroffenen Behörden zur Verfügung.
 
 <sup>6</sup> Das Falldossier muss während des gesamten Verfahrens folgende Angaben enthalten: Prozesskontrollnummer des Profils, Name, Vorname und Geburtsdatum der betroffenen Person.
+
+###### Art. 10a[^36] Verfahren beim Suchlauf nach Verwandtschaftsbezug
+
+<sup>1</sup> Liegt eine Verfügung nach Artikel 258*a* der Strafprozessordnung[^37] (StPO) vor, so beauftragt die Polizei die Koordinationsstelle, den Suchlauf mit dem DNA-Profil der Spurenlegerin oder des Spurenlegers durchzuführen.
+
+<sup>2</sup> Die Koordinationsstelle grenzt die Anzahl der Personenprofile mit möglichem Verwandtschaftsbezug ein, indem sie in Absprache mit der Polizei und dem Labor den Schwellenwert des Wahrscheinlichkeitsquotienten festlegt. Sie übermittelt die Ergebnisliste mit den Prozesskontrollnummern der betroffenen Personen an fedpol.
+
+<sup>3</sup>
+
+Die Koordinationsstelle erstattet der Polizei Bericht mit mindestens folgenden Informationen:
+
+- a. dem gesuchten Verwandtschaftsverhältnis;
+- b. den verwendeten Populationsfrequenzen;
+- c. dem Schwellenwert des Wahrscheinlichkeitsquotienten;
+- d. der Ergebnisliste mit den Prozesskontrollnummern und den verwendeten Wahrscheinlichkeitsquotienten.
+
+<sup>4</sup> Fedpol ergänzt die Ergebnisliste gestützt auf die jeweilige Prozesskontrollnummer mit den dazugehörigen Personendaten aus dem IPAS und übermittelt sie an die Polizei.
 
 ###### Art. 11 Profile von tatortberechtigten Personen im Strafverfahren
 
@@ -195,50 +257,44 @@ Sie erhebt die folgenden Gebühren:
 
 ###### Art. 12 Meldung von Löschungsereignissen
 
-<sup>1</sup> Die Kantone melden den AFIS DNA Services das Eintreten der gesetzlichen Voraussetzungen für die Löschung von Profilen nach den Artikeln 16–19 des DNA-Profil-Gesetzes. Sie bestimmen eine zentrale Stelle, welche für die Meldung verantwortlich ist.
+<sup>1</sup> Die Kantone melden fedpol das Eintreten der gesetzlichen Voraussetzungen für die Löschung von Profilen nach den Artikeln 16–19 des DNA-Profil-Gesetzes. Es bestimmt eine zentrale Stelle, welche für die Meldung verantwortlich ist.
 
 <sup>2</sup> Die Meldung hat elektronisch und innert 30 Tagen nach Eintritt des für die Löschung massgeblichen Ereignisses zu erfolgen.
 
 <sup>3</sup>
 
-Folgende Bundesbehörden melden den AFIS DNA Services das Eintreten der gesetzlichen Voraussetzungen für die Löschung von Profilen nach den Artikeln 16–19 des DNA-Profil-Gesetzes:
+Folgende Bundesbehörden melden fedpol das Eintreten der gesetzlichen Voraussetzungen für die Löschung von Profilen nach den Artikeln 16–19 des DNA-Profil-Gesetzes:
 
 - a. die Bundeskriminalpolizei und die Bundesanwaltschaft;
 - b. das Oberauditorat für die Behörden der Militärjustiz;
 - c. die Behörden des Bundes, die verwaltungsstrafrechtliche Verfahren führen;
 - d. das Bundesstrafgericht und das Bundesgericht.
 
-###### Art. 13 Bearbeitung der Löschungsmeldungen
+###### Art. 13[^38] Bearbeitung der Löschmeldungen
 
-Sind die gesetzlichen Voraussetzungen für die Löschung erfüllt, so löschen die AFIS DNA Services auf Grund der Meldung die Daten im IPAS gemäss Artikel 16 Absatz 2 der IPAS-Verordnung vom 21. November 2001[^26]. Gleichzeitig lösen sie die Löschung des Profils im Informationssystem aus.
+<sup>1</sup> Erhält Fedpol die Meldung zur Löschung eines DNA-Datensatzes nach Artikel 12, so nimmt es die Löschung der Daten im IPAS gemäss Artikel 9 der IPAS-Verordnung vom 15. Oktober 2008[^39] vor und löst gleichzeitig die Löschung des DNA-Profils im Informationssystem aus.
 
-###### Art. 14[^27] Fristenlauf
+<sup>2</sup> Ohne entsprechende Meldung löscht fedpol das DNA-Personenprofil 30 Jahre nach der erkennungsdienstlichen Erfassung der betroffenen Person.
 
-Die Frist zur Löschung nach Artikel 16 Absatz 3 des DNA-Profil-Gesetzes läuft ab der erkennungsdienstlichen Behandlung.
+###### Art. 14 und 15[^40]
 
-###### Art. 15 Zustimmungsbedürftige Löschungen
+###### Art. 15a[^41] Löschung eines Profils bei der Trennung oder Vereinigung <br>eines Strafverfahrens
 
-Bei zustimmungsbedürftigen Löschungen nach Artikel 17 des DNA-Profil-Gesetzes beantragt die auftraggebende Behörde den AFIS DNA Services die Löschung erst, wenn ihr die erforderliche richterliche Zustimmung vorliegt.
+Wird ein Strafverfahren nach Artikel 30 der Strafprozessordnung[^42] getrennt oder mit dem eines anderen Kantons oder einer anderen Behörde vereint, so bleibt der Kanton oder die Behörde, der oder die im Rahmen dieses Verfahrens die Erstellung eines DNA-Profils angeordnet hat, für die Löschung dieses Profils verantwortlich.
 
-###### Art. 15a[^28] Löschung eines Profils bei der Trennung oder Vereinigung <br>eines Strafverfahrens
+###### Art. 16[^43] Löschung von ausländischen Profilen bei der internationalen Zusammenarbeit
 
-Wird ein Strafverfahren nach Artikel 30 der Strafprozessordnung[^29] getrennt oder mit dem eines anderen Kantons oder einer anderen Behörde vereint, so bleibt der Kanton oder die Behörde, der oder die im Rahmen dieses Verfahrens die Erstellung eines DNA-Profils angeordnet hat, für die Löschung dieses Profils verantwortlich.
-
-###### Art. 16 Löschung von ausländischen Profilen im Rahmen<br>der internationalen Zusammenarbeit
-
-<sup>1</sup> Wird die Schweiz im Rahmen der internationalen Zusammenarbeit um einen Profilvergleich mit einem ausländischen Profil ersucht, so gilt fedpol als anordnende Behörde nach Artikel 7 des DNA-Profil-Gesetzes.[^30]
-
-<sup>2</sup> Ist ein solches Profil mit einem Löschungsdatum versehen, so wird dieses im IPAS vermerkt.
+Erhält fedpol das DNA-Profil einer Person bei der internationalen Zusammenarbeit, so löscht es dieses auf Verlangen der ausländischen Behörde. Ohne entsprechende Meldung löscht es das Profil 30 Jahre nach der Erfassung im IPAS.
 
 # 4. Abschnitt: Datenschutz und Datensicherheit
 
-###### Art. 17 Datenschutz und Geheimhaltung der Informationen[^31]
+###### Art. 17 Datenschutz und Geheimhaltung der Informationen[^44]
 
-<sup>1</sup> Die Datenbearbeitung im Rahmen dieser Verordnung richtet sich nach dem Bundesgesetz vom 19. Juni 1992[^32] über den Datenschutz.
+<sup>1</sup> Die Datenbearbeitung im Rahmen dieser Verordnung richtet sich nach dem Bundesgesetz vom 19. Juni 1992[^45] über den Datenschutz.
 
 <sup>2</sup> Jede Person, die im Informationssystem Daten bearbeitet, vergewissert sich über deren Richtigkeit.
 
-<sup>3</sup> Die Mitarbeiterinnen und Mitarbeiter der Labors sind zur Verschwiegenheit nach Artikel 35 des Bundesgesetzes vom 19. Juni 1992 über den Datenschutz verpflichtet. Sind sie in amtlicher Funktion tätig, so unterstehen sie zusätzlich dem Amtsgeheimnis nach Artikel 320 des Strafgesetzbuches[^33].[^34]
+<sup>3</sup> Die Mitarbeiterinnen und Mitarbeiter der Labors sind zur Verschwiegenheit nach Artikel 35 des Bundesgesetzes vom 19. Juni 1992 über den Datenschutz verpflichtet. Sind sie in amtlicher Funktion tätig, so unterstehen sie zusätzlich dem Amtsgeheimnis nach Artikel 320 des Strafgesetzbuches[^46].[^47]
 
 ###### Art. 18 Planung und Statistik
 
@@ -248,18 +304,29 @@ Wird ein Strafverfahren nach Artikel 30 der Strafprozessordnung[^29] getrennt od
 
 <sup>3</sup> Das fedpol stellt dem Bundesamt für Statistik die für dessen Aufgabenerfüllung erforderlichen Daten aus dem Informationssystem anonymisiert zur Verfügung.
 
+###### Art. 18a[^48] Zurverfügungstellung von Daten aus dem Informationssystem zu Forschungszwecken
+
+<sup>1</sup> Fedpol kann Daten aus dem Personen- sowie aus dem Spuren-Index des Informationssystems auf Ersuchen der für die Durchführung des Forschungsprojekts verantwortlichen Institution in anonymisierter Form für Forschungszwecke zur Verfügung stellen.
+
+<sup>2</sup>
+
+Es vereinbart mit der verantwortlichen Institution schriftlich:
+
+- a. die Einzelheiten der Bearbeitung der Daten wie deren Speicherung oder Löschung nach Abschluss des Forschungsprojekts;
+- b. die Zugriffsrechte der Forschungsmitarbeiterinnen und -mitarbeiter.
+
 ###### Art. 19 Datensicherheit
 
 <sup>1</sup>
 
 Die Datensicherheit richtet sich nach:
 
-- a. den Artikeln 20–23 der Verordnung vom 14. Juni 1993[^35] zum Bundesgesetz über den Datenschutz;
-- b. der Cyberrisikenverordnung vom 27. Mai 2020[^36].[^37]
+- a. den Artikeln 20–23 der Verordnung vom 14. Juni 1993[^49] zum Bundesgesetz über den Datenschutz;
+- b. der Cyberrisikenverordnung vom 27. Mai 2020[^50].[^51]
 
 <sup>2</sup> Die Kantone gewährleisten die Datensicherheit in ihrem Bereich gemäss den Vorgaben nach Absatz 1. Weitergehende kantonale Bestimmungen zur Datensicherheit bleiben vorbehalten.
 
-<sup>3</sup> Die AFIS DNA Services und die Koordinationsstelle treffen in ihrem Bereich die erforderlichen organisatorischen und technischen Massnahmen zur Sicherung der Personendaten.
+<sup>3</sup> Fedpol und die Koordinationsstelle treffen in ihrem Bereich die erforderlichen organisatorischen und technischen Massnahmen zur Sicherung der Personendaten.
 
 # 5. Abschnitt: Schlussbestimmungen
 
@@ -269,54 +336,80 @@ Das EJPD und die Kantone vollziehen diese Verordnung in ihrem jeweiligen Bereich
 
 ###### Art. 21 Änderung bisherigen Rechts
 
-…[^38]
+…[^52]
 
 ###### Art. 22 Übergangsbestimmungen
 
-<sup>1</sup> Die Kantone melden dem fedpol bis zum 31. Dezember 2009 das Datum der Löschung für jedes DNA-Profil im Informationssystem, das gestützt auf die EDNA-Verordnung vom 31. Mai 2000[^39] erstellt worden ist.
+<sup>1</sup> Die Kantone melden dem fedpol bis zum 31. Dezember 2009 das Datum der Löschung für jedes DNA-Profil im Informationssystem, das gestützt auf die EDNA-Verordnung vom 31. Mai 2000[^53] erstellt worden ist.
 
 <sup>2</sup> In begründeten Fällen kann das EJPD eine Fristverlängerung gewähren.
+
+###### Art. 22a[^54] Evaluation der Änderung vom 17. Dezember 2021[^55] des DNA-Profil-Gesetzes
+
+<sup>1</sup> Die Staatsanwaltschaften der Kantone, die Bundesanwaltschaft sowie das Oberauditorat für die Militärjustiz melden fedpol im Hinblick auf die Evaluation nach Artikel 20*a* des DNA-Profil-Gesetzes die Verfügungen, die gestützt auf Artikel 255 Absatz 3, 256, 258*a* oder 258*b* StPO[^56] oder auf Artikel 73*s*Absatz 2, 73*t*, 73*w* oder 73*x* des Militärstrafprozesseses vom 23. März 1979[^57] erlassen wurden. Die Meldungen erfolgen in anonymisierter Form und unter Angabe der Fallnummer.
+
+<sup>2</sup> Fedpol kann zusätzliche Informationen bei den kriminaltechnischen Diensten der Kantone, bei der Koordinationsstelle sowie bei den Labors, die Analyseaufträge der Behörden nach Absatz 1 bearbeiten, einholen.
+
+<sup>3</sup> Für spezielle molekulargenetische Fragestellungen kann es externe Gutachteraufträge erteilen.
 
 ###### Art. 23 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
 [^1]: SR 363
-[^2]: Fassung gemäss Ziff. I der V vom 22. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3467).
-[^3]: Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005 (AS 2005 3337).
-[^4]: Ausdruck gemäss Ziff. I der V vom 22. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3467). Diese Änd. wurde im ganzen Text berücksichtigt.
-[^5]: SR 946.512
-[^6]: Fassung gemäss Ziff. I der V vom 22. Okt. 2014, in Kraft seit 1. Jan. 2018 (AS 2014 3467).
-[^7]: Eingefügt durch Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005 (AS 2005 3337).
-[^8]: Fassung gemäss Anhang 10 Ziff. II 13 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
-[^9]: Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005 (AS 2005 3337).
-[^10]: Fassung gemäss Ziff. I 14 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
-[^11]: Eingefügt durch Art. 22 der V vom 14. Febr. 2007 über die Erstellung von DNA-Profilen im Zivil- und im Verwaltungsbereich (AS 2007 669). Fassung gemäss Ziff. I 14 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
-[^12]: Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005 (AS 2005 3337).
-[^13]: Eingefügt durch Art. 22 der V vom 14. Febr. 2007 über die Erstellung von DNA-Profilen im Zivil- und im Verwaltungsbereich, in Kraft seit 1. April 2007 (AS 2007 669).
-[^14]: SR 172.041.1
-[^15]: SR 946.513.7
-[^16]: Fassung gemäss Ziff. I der V vom 22. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3467).
-[^17]: Eingefügt durch Ziff. I der V vom 22. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3467).
-[^18]: Aufgehoben durch Ziff. I der V vom 22. Okt. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 3467).
-[^19]: Fassung gemäss Ziff. I der V vom 22. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3467).
-[^20]: SR 235.1
-[^21]: Eingefügt durch Ziff. I der V vom 22. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3467).
-[^22]: Eingefügt durch Ziff. I der V vom 22. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3467).
-[^23]: Fassung gemäss Ziff. I 14 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
-[^24]: Fassung gemäss Ziff. I der V vom 22. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3467).
-[^25]: Fassung gemäss Ziff. I der V vom 22. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3467).
-[^26]: [AS 2002 111, 4174; 2004 4813 Anhang Ziff. 10, 5279 Art. 21; 2006 945. AS 2008 5043 Art. 14]. Siehe heute: die V vom 15. Okt. 2008 (SR 361.2).
-[^27]: Fassung gemäss Ziff. I 14 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
+[^2]: SR 172.010
+[^3]: Fassung gemäss Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
+[^4]: Fassung gemäss Ziff. I der V vom 22. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3467).
+[^5]: Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005 (AS 2005 3337).
+[^6]: Ausdruck gemäss Ziff. I der V vom 22. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3467). Diese Änd. wurde im ganzen Text berücksichtigt.
+[^7]: SR 946.512
+[^8]: Fassung gemäss Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
+[^9]: Fassung gemäss Ziff. I der V vom 22. Okt. 2014, in Kraft seit 1. Jan. 2018 (AS 2014 3467).
+[^10]: Eingefügt durch Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005 (AS 2005 3337).
+[^11]: Fassung gemäss Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
+[^12]: Fassung gemäss Anhang 10 Ziff. II 13 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^13]: Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005 (AS 2005 3337).
+[^14]: Fassung gemäss Ziff. I 14 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
+[^15]: Fassung gemäss Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
+[^16]: Eingefügt durch Art. 22 der V vom 14. Febr. 2007 über die Erstellung von DNA-Profilen im Zivil- und im Verwaltungsbereich (AS 2007 669). Fassung gemäss Ziff. I 14 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
+[^17]: Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005 (AS 2005 3337).
+[^18]: Eingefügt durch Art. 22 der V vom 14. Febr. 2007 über die Erstellung von DNA-Profilen im Zivil- und im Verwaltungsbereich (AS 2007 669). Fassung gemäss Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
+[^19]: SR 172.041.1
+[^20]: SR 946.513.7
+[^21]: Eingefügt durch Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
+[^22]: Fassung gemäss Ziff. I der V vom 22. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3467).
+[^23]: Eingefügt durch Ziff. I der V vom 22. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3467).
+[^24]: Eingefügt durch Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
+[^25]: Fassung gemäss Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
+[^26]: Fassung gemäss Ziff. I der V vom 22. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3467).
+[^27]: SR 235.1
 [^28]: Eingefügt durch Ziff. I der V vom 22. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3467).
-[^29]: SR 312.0
-[^30]: Fassung gemäss Ziff. I 14 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
-[^31]: Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005 (AS 2005 3337).
-[^32]: SR 235.1
-[^33]: SR 311.0
-[^34]: Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005 (AS 2005 3337).
-[^35]: SR 235.11
-[^36]: SR 120.73
-[^37]: Fassung gemäss Anhang Ziff. 23 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^38]: Die Änderung kann unter AS 2004 5279 konsultiert werden.
-[^39]: [AS 2000 1715; 2002 111 Art. 19 Ziff. 1]
+[^29]: Eingefügt durch Ziff. I der V vom 22. Okt. 2014 (AS 2014 3467). Fassung gemäss Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
+[^30]: Eingefügt durch Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
+[^31]: Eingefügt durch Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
+[^32]: Ausdruck gemäss Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^33]: Fassung gemäss Ziff. I 14 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
+[^34]: Fassung gemäss Ziff. I der V vom 22. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3467).
+[^35]: Fassung gemäss Ziff. I der V vom 22. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3467).
+[^36]: Eingefügt durch Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
+[^37]: SR 312.0
+[^38]: Fassung gemäss Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
+[^39]: SR 361.2
+[^40]: Aufgehoben durch Ziff. I der V vom 16. Juni 2023, mit Wirkung seit 1. Aug. 2023 (AS 2023 325).
+[^41]: Eingefügt durch Ziff. I der V vom 22. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3467).
+[^42]: SR 312.0
+[^43]: Fassung gemäss Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
+[^44]: Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005 (AS 2005 3337).
+[^45]: SR 235.1
+[^46]: SR 311.0
+[^47]: Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005 (AS 2005 3337).
+[^48]: Eingefügt durch Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
+[^49]: SR 235.11
+[^50]: SR 120.73
+[^51]: Fassung gemäss Anhang Ziff. 23 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^52]: Die Änderung kann unter AS 2004 5279 konsultiert werden.
+[^53]: [AS 2000 1715; 2002 111 Art. 19 Ziff. 1]
+[^54]: Eingefügt durch Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
+[^55]: AS 2023 309
+[^56]: SR 312.0
+[^57]: SR 322.1
