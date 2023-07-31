@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "413.05.1"
 title: "RÈGLEMENT de l'École de culture générale"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/231004/fr"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231388/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34006"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.08.2022 jusqu'au 31.07.2023 (Actuelle)
-Document généré le : 04.07.2023
+Entrée en vigueur dès le 01.08.2023 (Actuelle)
+Document généré le : 01.08.2023
 
 RÈGLEMENT
 de l'École de culture générale
@@ -233,11 +233,11 @@ début de l'année. Elles sont exprimées en notes entières et en notes au demi
 
 Art. 9
 
-Nombre de notes
+Nombre de notes 1
 
-1 Le nombre minimum de notes pour établir la note annuelle d'une discipline correspond au nombre de
+1 Le nombre minimum de notes pour établir la note annuelle d'une discipline correspond, en principe, au
 
-périodes d'enseignement hebdomadaires dans la discipline considérée, plus 1.
+nombre de périodes d'enseignement hebdomadaires dans la discipline considérée, plus 1.
 
 2 Dans les disciplines incluant des travaux pratiques, une note de travaux pratiques au moins doit être
 
@@ -281,6 +281,9 @@ Travail personnel
 1 Dans le cadre fixé par le Département, le directeur arrête les modalités de mise en œuvre du travail
 
 personnel.
+1
+
+Modifié par le règlement du 28.06.2023 entré en vigueur le 01.08.2023
 
 4
 
