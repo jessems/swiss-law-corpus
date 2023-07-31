@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.111"
 title: "Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227127/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/243884/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1250"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Standeskommissionsbeschluss über die
 Departemente, Amtsstellen und
 Kommissionen *
 (StKB Dep)
-vom 3. April 2001 (Stand 1. Januar 2023)
+vom 3. April 2001 (Stand 1. August 2023)
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 10 der Verordnung über die Departemente (DepV) vom
 26. März 2001 und Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat 1872, *
@@ -48,9 +48,8 @@ einzureichen. *
 
 Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-* vgl. Änderungstabelle am Schluss des Erlasses
-
 1
+* vgl. Änderungstabelle am Schluss des Erlasses
 
 172.111
 
@@ -72,7 +71,7 @@ a)
 b)
 c)
 d)
-e)
+e) *
 f) *
 2
 
@@ -93,7 +92,7 @@ Departementssekretariat
 Amt für Raumentwicklung
 Landesbauamt
 Amt für Umwelt
-Jagd- und Fischereiverwaltung
+...
 Amt für Hochbau und Energie
 Nomenklaturkommission
 Fachkommission Heimatschutz
@@ -121,7 +120,7 @@ Erziehungsdepartement *
 
 a)
 b) *
-c)
+c) *
 d)
 e)
 f)
@@ -132,7 +131,7 @@ Erziehungsdepartement
 
 Departementssekretariat
 Volksschulamt
-Amt für Pädagogisch-therapeutische Dienste
+...
 Amt für Mittel- und Hochschulen
 Amt für Berufsbildung und Berufsberatung
 Kulturamt
@@ -148,14 +147,14 @@ Herausgabekommission "Innerrhoder Schriften"
 Kommission für Erwachsenenbildung
 Sportkommission
 Maturitätskommission
-Stiftungsrat "Innerrhoder Kunststiftung"
+...
 Kinder- und Jugendkommission
 Fachkommission Denkmalpflege
 
 Weitere Aufgaben:
 
-a)
-b)
+a) *
+b) *
 4
 
 Gymnasium
@@ -168,13 +167,13 @@ b)
 c)
 d)
 e)
-f)
+f) *
 g)
 h)
 3
 
-Freizeitgestaltung
-Erwachsenenbildung
+Innerrhoder Kunststiftung
+Stiftung Pro Innerrhoden
 
 Administrativ zugewiesen:
 
@@ -332,7 +331,7 @@ f) *
 g)
 h) *
 i) *
-j)
+j) *
 k) *
 l)
 2
@@ -341,7 +340,7 @@ Amt für Militär und Bevölkerungsschutz
 Zivilstandsamt
 ...
 …
-Gerichtskanzlei
+...
 …
 Staatsanwaltschaft
 Signalisationskommission
@@ -468,6 +467,7 @@ d)
 e)
 f)
 g) *
+
 6
 
 Volkswirtschaftsdepartement
@@ -505,7 +505,7 @@ Weibel- und Supportdienst
 Kommunikationsstelle
 Landesarchiv
 Kantonsbibliothek
-Beauftragte oder Beauftragter digitale Verwaltung
+Fachbereich digitale Verwaltung
 
 Kommissionen:
 
@@ -535,10 +535,10 @@ Schlichtungsstelle für Mietverhältnisse
 
 Weitere Aufgaben: *
 
-a)
+a) *
 b)
 
-Stiftung Pro Innerrhoden
+...
 Stiftung Landammann Dr. Albert Broger
 
 Art. 10 *
@@ -1384,6 +1384,86 @@ geändert
 
 2022-42
 
+04.07.2023
+
+01.08.2023
+
+Art. 2 Abs. 1, e)
+
+geändert
+
+2023-13
+
+04.07.2023
+
+01.08.2023
+
+Art. 3 Abs. 1, c)
+
+geändert
+
+2023-13
+
+04.07.2023
+
+01.08.2023
+
+Art. 3 Abs. 2, f)
+
+geändert
+
+2023-13
+
+04.07.2023
+
+01.08.2023
+
+Art. 3 Abs. 3, a)
+
+geändert
+
+2023-13
+
+04.07.2023
+
+01.08.2023
+
+Art. 3 Abs. 3, b)
+
+geändert
+
+2023-13
+
+04.07.2023
+
+01.08.2023
+
+Art. 6 Abs. 1, j)
+
+geändert
+
+2023-13
+
+04.07.2023
+
+01.08.2023
+
+Art. 9 Abs. 1, g)
+
+geändert
+
+2023-13
+
+04.07.2023
+
+01.08.2023
+
+Art. 9 Abs. 3, a)
+
+geändert
+
+2023-13
+
 10
 
 172.111
@@ -1490,6 +1570,16 @@ Art. 2 Abs. 1
 geändert
 
 -
+
+Art. 2 Abs. 1, e)
+
+04.07.2023
+
+01.08.2023
+
+geändert
+
+2023-13
 
 Art. 2 Abs. 1, f)
 
@@ -1601,6 +1691,16 @@ geändert
 
 2020-17
 
+Art. 3 Abs. 1, c)
+
+04.07.2023
+
+01.08.2023
+
+geändert
+
+2023-13
+
 Art. 3 Abs. 2
 
 05.12.2017
@@ -1610,6 +1710,36 @@ Art. 3 Abs. 2
 geändert
 
 -
+
+Art. 3 Abs. 2, f)
+
+04.07.2023
+
+01.08.2023
+
+geändert
+
+2023-13
+
+Art. 3 Abs. 3, a)
+
+04.07.2023
+
+01.08.2023
+
+geändert
+
+2023-13
+
+Art. 3 Abs. 3, b)
+
+04.07.2023
+
+01.08.2023
+
+geändert
+
+2023-13
 
 Art. 3 Abs. 4, a)
 
@@ -1661,6 +1791,22 @@ geändert
 
 -
 
+11
+
+172.111
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 4 Abs. 4
 
 22.01.2019
@@ -1710,22 +1856,6 @@ Art. 5 Abs. 1, f)
 geändert
 
 -
-
-11
-
-172.111
-
-Kanton Appenzell Innerrhoden
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 5 Abs. 1, f)
 
@@ -1957,6 +2087,16 @@ aufgehoben
 
 2020-17
 
+Art. 6 Abs. 1, j)
+
+04.07.2023
+
+01.08.2023
+
+geändert
+
+2023-13
+
 Art. 6 Abs. 1, k)
 
 23.06.2020
@@ -2006,6 +2146,21 @@ Art. 6 Abs. 4, c)
 eingefügt
 
 2020-17
+
+12
+
+172.111
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
 
 Art. 6 Abs. 4, d)
 
@@ -2066,21 +2221,6 @@ Art. 7 Abs. 3, c)
 aufgehoben
 
 2020-17
-
-12
-
-172.111
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 8
 
@@ -2162,6 +2302,16 @@ eingefügt
 
 2021-29
 
+Art. 9 Abs. 1, g)
+
+04.07.2023
+
+01.08.2023
+
+geändert
+
+2023-13
+
 Art. 9 Abs. 2, b)
 
 28.09.2021
@@ -2211,6 +2361,16 @@ Art. 9 Abs. 3
 eingefügt
 
 2021-29
+
+Art. 9 Abs. 3, a)
+
+04.07.2023
+
+01.08.2023
+
+geändert
+
+2023-13
 
 Art. 10
 
