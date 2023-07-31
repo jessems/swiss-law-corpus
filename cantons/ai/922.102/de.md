@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "922.102"
 title: "Standeskommissionsbeschluss über die Jagd"
 lang: "de"
-version: "2022-07-15"
-source: "https://www.lexfind.ch/tolv/227157/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231254/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33541"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über die
 Jagd
 (StKB Jagd)
-vom 6. Juli 2021 (Stand 15. Juli 2022)
+vom 6. Juli 2021 (Stand 1. August 2023)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 1 Abs. 1 der Verordnung zum Jagdgesetz vom 13. Juni
 1989 (JaV),
@@ -181,6 +181,9 @@ ausgeübt werden. Es dürfen Gamswild, Rehwild, Schwarzwild, Murmeltiere,
 Füchse, Dachse, Waschbären und Marderhunde erlegt werden.
 9
 
+Bei der Ausübung der Drück- und Treibjagd ist eine Signalweste zu tragen. *
+10
+
 3
 
 922.102
@@ -219,9 +222,9 @@ Art. 14
 Besondere Bestimmungen
 
 Die Abschussberechtigung für die Kontingente auf der Niederwildjagd kann
-innerhalb der Gruppe an andere Jagdberechtigte abgetreten werden, sofern
-die Kontingentgeberin oder der Kontingentgeber bei der Jagd anwesend ist.
-Mit der Kugel erlegte Niederwildrehe sind in der Abschussliste der Niederwildjagd einzuschreiben.
+an andere Jagdberechtigte abgetreten werden, sofern die Kontingentgeberin
+oder der Kontingentgeber bei der Jagd anwesend ist. Mit der Kugel erlegte
+Niederwildrehe sind in der Abschussliste der Niederwildjagd einzuschreiben. *
 1
 
 Nach frühzeitigem Erfüllen des Abschusskontingents ist es nicht mehr erlaubt, Rehwild durch Hunde zu jagen, wenn keine andere noch auf Rehabschuss berechtigte Jägerin oder kein anderer noch auf Rehabschuss berechtigter Jäger anwesend ist.
@@ -613,6 +616,46 @@ Inhalt geändert
 
 2022-27
 
+04.07.2023
+
+01.08.2023
+
+Art. 10 Abs. 10
+
+eingefügt
+
+2023-14
+
+04.07.2023
+
+01.08.2023
+
+Art. 14 Abs. 1
+
+geändert
+
+2023-14
+
+04.07.2023
+
+01.08.2023
+
+Anhang 2
+
+Inhalt geändert
+
+2023-14
+
+04.07.2023
+
+01.08.2023
+
+Anhang 3
+
+Inhalt geändert
+
+2023-14
+
 10
 
 922.102
@@ -639,6 +682,26 @@ Erlass
 Erstfassung
 
 2021-19
+
+Art. 10 Abs. 10
+
+04.07.2023
+
+01.08.2023
+
+eingefügt
+
+2023-14
+
+Art. 14 Abs. 1
+
+04.07.2023
+
+01.08.2023
+
+geändert
+
+2023-14
 
 Art. 25 Abs. 1
 
@@ -700,6 +763,16 @@ Inhalt geändert
 
 2022-27
 
+Anhang 2
+
+04.07.2023
+
+01.08.2023
+
+Inhalt geändert
+
+2023-14
+
 Anhang 3
 
 28.06.2022
@@ -709,6 +782,16 @@ Anhang 3
 Inhalt geändert
 
 2022-27
+
+Anhang 3
+
+04.07.2023
+
+01.08.2023
+
+Inhalt geändert
+
+2023-14
 
 11
 
@@ -730,31 +813,33 @@ Kanton Appenzell Innerrhoden
 922.102-A2
 
 Anhang 2: Jagd- und Schusszeiten
-(Stand 22. Juni 2022)
+(Stand 4. Juli 2023)
 
 Hochwildjagd
-Die ordentliche Hochwildjagd findet vom 5. September 2022 bis zum 1. Oktober 2022 statt. Während der dritten Hochwildjagdwoche darf die Hochwildjagd nur ausserhalb des Rotwildlebensraums (grüner Bereich) ausgeübt
-werden (s. Karte). Es dürfen Gamswild, Rehwild, Schwarzwild, Murmeltiere,
-Füchse, Dachse, Waschbären und Marderhunde erlegt werden.
+Die ordentliche Hochwildjagd findet vom 4. bis zum 30. September 2023
+statt. Während der dritten Hochwildjagdwoche darf die Hochwildjagd nur
+ausserhalb des Rotwildlebensraums (grüner Bereich) ausgeübt werden
+(s. Karte). Es dürfen Gamswild, Rehwild, Schwarzwild, Murmeltiere, Füchse,
+Dachse, Waschbären und Marderhunde erlegt werden.
 
 Es gelten die folgenden Schusszeiten:
-5. September 2022 bis
-10. September 2022
+4. September 2023 bis
+19. September 2023
 
 05:45 Uhr bis 20:20 Uhr
 
-12. September 2022 bis
-17. September 2022
+11. September 2023 bis
+16. September 2023
 
 05:50 Uhr bis 20:10 Uhr
 
-19. September 2022 bis
-24. September 2022
+18. September 2023 bis
+23. September 2023
 
 06:00 Uhr bis 20:05 Uhr
 
-26. September 2022 bis
-1. Oktober 2022
+25. September 2023 bis
+30. September 2023
 
 06:15 Uhr bis 19:45 Uhr
 
@@ -765,49 +850,48 @@ Es gelten die folgenden Schusszeiten:
 Kanton Appenzell Innerrhoden
 
 Niederwildjagd
-Die ordentliche Niederwildjagd findet vom 3. Oktober 2022 bis zum 12. November 2022 statt.
+Die ordentliche Niederwildjagd findet vom 2. Oktober 2023 bis zum 11. November 2023 statt.
 Es gelten die folgenden Schusszeiten:
-3. Oktober 2022 bis
-8. Oktober 2022
+2. Oktober 2023 bis
+7. Oktober 2023
 
 06:30 Uhr bis 19:15 Uhr
 
-10. Oktober 2022 bis
-15. Oktober 2022
+9. Oktober 2023 bis
+14. Oktober 2023
 
 06:45 Uhr bis 19:00 Uhr
 
-17. Oktober 2022 bis
-22. Oktober 2022
+16. Oktober 2023 bis
+21. Oktober 2023
 
 07:00 Uhr bis 18:45 Uhr
 
-24. Oktober 2022 bis
-29. Oktober 2022
+23. Oktober 2023 bis
+28. Oktober 2023
 
-06:15 Uhr bis 17:30 Uhr
-(Winterzeit)
+07:15 Uhr bis 18:30 Uhr
 
-31. Oktober 2022 bis
-5. November 2022
+30. Oktober 2023 bis
+4. November 2023
 
 06:30 Uhr bis 17:15 Uhr
 (Winterzeit)
 
-7. November 2022 bis
-12. November 2022
+6. November 2023 bis
+11. November 2023
 
 06:30 Uhr bis 17:15 Uhr
 (Winterzeit)
 
 Bau- und Vogeljagd
-Die ordentliche Bau- und Vogeljagd findet vom 3. Oktober 2022 bis zum
-17. Dezember 2022 statt.
-Die verlängerte Bau- und Vogeljagd findet vom 2. Januar 2023 bis zum
-31. Januar 2023 statt. Dachse dürfen nur bis am 14. Januar 2023 erlegt
-werden. Marder, Fuchs, Waschbär und Marderhund dürfen bis am 31. Januar 2023 erlegt werden.
+Die ordentliche Bau- und Vogeljagd findet vom 2. Oktober 2023 bis zum
+16. Dezember 2023 statt.
+Die verlängerte Bau- und Vogeljagd findet vom 2. Januar 2024 bis zum 31. Januar 2024 statt. Dachse dürfen nur bis am 13. Januar 2024 erlegt werden.
+Marder, Fuchs, Waschbär und Marderhund dürfen bis am 31. Januar 2024
+erlegt werden.
 Der Abschuss von Rabenkrähen und Elstern aus festen Gebäuden ist vom
-15. November 2022 bis zum 31. Januar 2023 erlaubt.
+15. November 2023 bis zum 31. Januar 2024 erlaubt.
 
 2
 
@@ -816,57 +900,56 @@ Kanton Appenzell Innerrhoden
 922.102-A2
 
 Passjagd
-Die Passjagd findet vom 15. November 2022 bis zum 28. Februar 2023 statt.
+Die Passjagd findet vom 15. November 2023 bis zum 29. Februar 2024 statt.
 Es gelten die folgenden Einschränkungen:
 -
 
-Dachse dürfen nur bis zum 14. Januar 2023 erlegt werden.
+Dachse dürfen nur bis zum 13. Januar 2024 erlegt werden.
 
 -
 
-Schwarzwild darf nur bis zum 31. Januar 2023 erlegt werden.
+Schwarzwild darf nur bis zum 31. Januar 2024 erlegt werden.
 
 -
 
-Marder dürfen nur bis zum 14. Februar 2023 erlegt werden.
+Marder dürfen nur bis zum 14. Februar 2024 erlegt werden.
 
 -
 
-Füchse, Waschbären und Marderhunde dürfen nur bis zum 28. Februar
-2023 erlegt werden.
+Füchse, Waschbären und Marderhunde dürfen nur bis zum 29. Februar
+2024 erlegt werden.
 
-Die Anmeldung zur Passjagd muss bis zum 29. Oktober 2022 eingereicht
-werden.
-Der Luderplatz muss bis zum 4. März 2023 gereinigt sein.
+Die Anmeldung zur Passjagd muss bis zum 27. Oktober 2023 eingereicht werden.
+Der Luderplatz muss bis zum 2. März 2024 gereinigt sein.
 
 Fallenjagd
-Die Fallenjagd findet vom 3. Oktober 2022 bis zum 28. Februar 2023 statt.
-Es gelten die folgenden Einschränkungen bzw. Ausweitungen:
+Die Fallenjagd findet vom 2. Oktober 2023 bis zum 29. Februar 2024 statt. Es
+gelten die folgenden Einschränkungen bzw. Ausweitungen:
 -
 
 Füchse, Waschbären, Marderhunde und Bisamratten dürfen bis am
-28. Februar 2023 erlegt werden.
+29. Februar 2024 erlegt werden.
 
 -
 
-Marder dürfen bis am 14. Februar 2023 erlegt werden.
+Marder dürfen bis am 14. Februar 2024 erlegt werden.
 
 3
 
-922.102-A3
-
 Kanton Appenzell Innerrhoden
 
+922.102-A3
+
 Anhang 3: Kontingente und Wildbretpreise
-(Stand 22. Juni 2022)
+(Stand 4. Juli 2023)
 
 Hochwildkontingente
 Es bestehen die folgenden Abschusspläne:
 -
 
-Gamsabschussplan: 13 Geissen, 13 Böcke, 13 Jährlinge. Im Bezirk
-Oberegg dürfen im Rahmen dieses Kontingents höchstens 1 Bock, 1
-Geiss und vier Jährlinge erlegt werden.
+Gamsabschussplan: 15 Geissen, 15 Böcke, 15 Jährlinge. Im Bezirk
+Oberegg dürfen im Rahmen dieses Kontingents höchstens 1 Bock,
+1 Geiss und vier Jährlinge erlegt werden.
 
 -
 
@@ -877,42 +960,36 @@ Rehabschussplan: 45 Böcke, 45 Geissen
 Hirschabschussplan:
 o beidseitige Kronenhirsche mit einer Stangelänge von über 60cm:
 5 Tiere
-o Hirsche (Spiesser und Stiere) im Wildraum: 15 Tiere
+o Hirsche (Spiesser und Stiere) im Wildraum: 10 Tiere
+o Hirsche (Spiesser und Stiere) ausserhalb Wildraum: 5 Tiere
 
 -
 
 Murmeltiere: pro Jägerin oder Jäger ein Tier
 
 Vom Gams- und Rehwild darf jede Jägerin und jeder Jäger bis zur Erfüllung
-des Kontingents in der Summe maximal drei Tiere erlegen. Die Anzahl
-Gamswild ist auf ein Stück begrenzt. Die Anzahl Reh- oder Gamsböcke ist
-auf ein Stück begrenzt. Es dürfen maximal zwei Stück Rehwild erlegt werden.
-Mögliche Abschussvarianten
+des Kontingents in der Summe maximal drei Tiere erlegen. Die Anzahl Gamswild ist auf zwei Stück begrenzt. Die Anzahl Reh- oder Gamsböcke ist auf ein
+Stück begrenzt. Es dürfen maximal zwei Stück Rehwild erlegt werden.
+
+Mögliche Abschussvarianten Hochwildjagd
 Gamsbock
-
 1
-
 Gamsgeiss
-
 1
-
-Gamsjährling
-
 1
-
-Rehbock
-
-1
-
-1
-
-1
-
-1
-
-Rehgeiss
-
 2
+Gamsjährling
+1
+1
+Rehbock
+1
+1
+Rehgeiss
+2
+1
+1
+1
+1
 
 1
 
