@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI E/22/4"
 title: "Beschluss über die Schaffung von Schongebieten für Feldhasen"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/22/4/versions/1534/show_as_json"
+version: "2023-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/22/4/versions/2440/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6901"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VI E/22/4
 
 Beschluss über die Schaffung von Schongebieten für Feldhasen
 
-Vom 31.03.1998 (Stand 01.09.2014)
+Vom 31.03.1998 (Stand 01.08.2023)
 
 (Erlassen vom Regierungsrat am 31. März 1998)
 
@@ -72,6 +72,14 @@ Die sechs nachfolgend umschriebenen Gebiete werden mit Wirkung ab 1. Mai 1998 al
 - c. im Südwesten: dem Waldrand entlang bis zum Schiessstand Niederurnen;
 - d. im Südosten: vom Schiessstand in Luftlinie zur Linthkolonie und dem Weg entlang zur Fussgängerbrücke über die Linth.
 
+###### Ziff. 7 \* Ämpächli (Elm)
+
+<sup>1</sup> Begrenzungen:
+
+- a. im Talboden: linkes Sernfufer zwischen der Einmündung des Bischofbaches und der Einmündung der Chüebodenrus;
+- b. im Norden: die Chüebodenrus und Grenze des Eidgenössischen Jagdbanngebiets Kärpf (Chüebodenrus–Cuenz–P. 1875–Schabell–Schabellgrat);
+- c. im Westen: der Bischofbach bis zur Grenze des Eidgenössischen Jagdbanngebiets Kärpf.
+
 SBE VII/1 15
 
 # Änderungstabelle - Nach Beschluss
@@ -93,6 +101,7 @@ SBE VII/1 15
 | 22.04.2014 | 01.09.2014 | Ziff. 5 Abs. 1, b. | geändert | SBE 2014 25 |
 | 22.04.2014 | 01.09.2014 | Ziff. 5 Abs. 1, c. | geändert | SBE 2014 25 |
 | 22.04.2014 | 01.09.2014 | Ziff. 6 | Sachüberschrift geänd. | SBE 2014 25 |
+| 06.07.2023 | 01.08.2023 | Ziff. 7 | eingefügt | SBE 2023 28 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -113,3 +122,4 @@ SBE VII/1 15
 | Ziff. 5 Abs. 1, b. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
 | Ziff. 5 Abs. 1, c. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
 | Ziff. 6 | 22.04.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 25 |
+| Ziff. 7 | 06.07.2023 | 01.08.2023 | eingefügt | SBE 2023 28 |
