@@ -3,111 +3,74 @@ jurisdiction: "FR"
 number: "122.0.31"
 title: "Reglement der Konferenz der Generalsekretäre"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/220154/fr"
+version: "2023-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.31/versions/7794/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4574"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.0.31
+
 Règlement de la Conférence des secrétaires généraux
-du 11.12.1990 (version entrée en vigueur le 01.01.2003)
+
+du 11.12.1990 (version entrée en vigueur le 01.08.2023)
 
 Le Conseil d'Etat du canton de Fribourg
+
 Sur la proposition de la Chancellerie d'Etat,
 
 Arrête:
-Art. 1
-1
-Une conférence des secrétaires généraux (ci-après: la Conférence) est instituée pour examiner, en qualité d'organe consultatif du Conseil d'Etat, les
-questions qui intéressent l'ensemble de l'administration cantonale.
-2
-Elle donne son avis, en particulier sous l'angle de la planification, de la coordination et de la mise en œuvre, sur les projets et questions qui concernent:
-a) les structures et les procédures administratives;
-b) le personnel, la gestion financière, l'informatique et l'équipement;
-c) l'information et les publications;
-d) les dossiers qui intéressent l'ensemble des Directions.
-3
-Elle peut être chargée par le Conseil d'Etat d'examiner d'autres questions.
-Art. 2
-1
-La Conférence est composée du chancelier d'Etat, qui la préside, et des secrétaires généraux des Directions du Conseil d'Etat.
-2
-Elle se réunit en règle générale une fois par mois. Chaque membre peut toutefois demander la convocation d'une séance extraordinaire.
-3
-Son secrétariat est assumé par la Chancellerie d'Etat.
-4
-Les procès-verbaux des séances sont transmis aux membres du Conseil
-d'Etat.
-Art. 3
-1
-La Conférence peut être saisie par le Conseil d'Etat, chacun de ses membres
-ainsi que par chaque membre de la Conférence.
 
-1
+###### Art. 1
 
-122.0.31
-Les services centraux de l'administration cantonale peuvent également saisir
-la Conférence, par l'intermédiaire du conseiller d'Etat-Directeur, dont ils dépendent.
-2
+<sup>1</sup> Une conférence des secrétaires généraux (ci-après: la Conférence) est instituée pour examiner, en qualité d'organe consultatif du Conseil d'Etat, les questions qui intéressent l'ensemble de l'administration cantonale.
 
-Art. 4
-1
-Ce règlement entre en vigueur le 1er janvier 1991.
-2
-Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets.
+<sup>2</sup> Elle donne son avis, en particulier sous l'angle de la planification, de la coordination et de la mise en œuvre, sur les projets et questions qui concernent:
 
-2
+- a) les structures et les procédures administratives;
+- b) le personnel, la gestion financière, l'informatique et l'équipement;
+- b1) la sécurité de l'information;
+- c) l'information et les publications;
+- d) les dossiers qui intéressent l'ensemble des Directions.
 
-122.0.31
-Tableau des modifications – Par date d'adoption
-Adoption
+<sup>3</sup> Elle peut être chargée par le Conseil d'Etat d'examiner d'autres questions.
 
-Elément touché
+###### Art. 2
 
-11.12.1990
-14.11.2002
+<sup>1</sup> La Conférence est composée du chancelier d'Etat, qui la préside, et des secrétaires généraux des Directions du Conseil d'Etat.
 
-Acte
-Art. 3
+<sup>2</sup> Elle se réunit en règle générale une fois par mois. Chaque membre peut toutefois demander la convocation d'une séance extraordinaire.
 
-Type de
-modification
-acte de base
-modifié
+<sup>3</sup> Son secrétariat est assumé par la Chancellerie d'Etat.
 
-Entrée en
-vigueur
-01.01.1991
-01.01.2003
+<sup>4</sup> Les procès-verbaux des séances sont transmis aux membres du Conseil d'Etat.
 
-Source (ROF depuis 2002)
+###### Art. 3
 
-Entrée en
-vigueur
-01.01.1991
-01.01.2003
+<sup>1</sup> La Conférence peut être saisie par le Conseil d'Etat, chacun de ses membres ainsi que par chaque membre de la Conférence.
 
-Source (ROF depuis 2002)
+<sup>2</sup> Les services centraux de l'administration cantonale peuvent également saisir la Conférence, par l'intermédiaire du conseiller d'Etat-Directeur, dont ils dépendent.
+
+###### Art. 4
+
+<sup>1</sup> Ce règlement entre en vigueur le 1<sup>er</sup> janvier 1991.
+
+<sup>2</sup> Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets.
 
 BL/AGS 1990 f 588 / d 598
-2002_120
 
-Tableau des modifications – Par article
-Elément touché
-Acte
-Art. 3
+# Tableau des modifications – Par date d'adoption
 
-Type de
-modification
-acte de base
-modifié
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 11.12.1990 | Acte | acte de base | 01.01.1991 | BL/AGS 1990 f 588 / d 598 |
+| 14.11.2002 | Art. 3 | modifié | 01.01.2003 | 2002_120 |
+| 06.07.2023 | Art. 1 al. 2, b1) | introduit | 01.08.2023 | 2023_062 |
 
-Adoption
-11.12.1990
-14.11.2002
+# Tableau des modifications – Par article
 
-3
-
-BL/AGS 1990 f 588 / d 598
-2002_120
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 11.12.1990 | 01.01.1991 | BL/AGS 1990 f 588 / d 598 |
+| Art. 1 al. 2, b1) | introduit | 06.07.2023 | 01.08.2023 | 2023_062 |
+| Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
