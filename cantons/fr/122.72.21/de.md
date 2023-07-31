@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Verordnung über die Einreihung der Funktionen des Staatspersonals"
 lang: "de"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.21/versions/7781/show_as_json"
+version: "2023-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.21/versions/7805/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Einreihung der Funktionen des Staatspersonals
 
-vom 29.11.2022 (Fassung in Kraft getreten am 01.01.2023)
+vom 29.11.2022 (Fassung in Kraft getreten am 01.08.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -399,7 +399,8 @@ beschliesst:
 | 2 30 290 | Stellvertretende Brigadenchefin/Stellvertretender Brigadenchef | 21 |  |
 | 2 30 410 | Brigadenchef/in | 23–24 |  |
 | 2 30 430 | Spezialisierte Polizei-Offizierin/Spezialisierter Polizei-Offizier | 24–26 |  |
-| 2 30 470 | Chef/in des Kommissariats | 26–28 |  |
+| 2 30 460 | Stellvertretende Kommissariatschefin/Stellvertretender Kommissariatschef | 24–25 |  |
+| 2 30 470 | Kommissariatschefin/Kommissariatschef | 26–28 |  |
 | 2 30 490 | Stellvertretende Korps-Chefin/Stellvertretender Korps-Chef | 29 |  |
 | 2 30 510 | Korps-Chef/in | 30–32 |  |
 
@@ -974,11 +975,15 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 29.11.2022 | Erlass | Grunderlass | 01.01.2023 | 2022_122 |
+| 06.07.2023 | Art. A2-10 Abs. 1, Tabelle, "2 30 460" | eingefügt | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. A2-10 Abs. 1, Tabelle, "2 30 470" / "Funktionen" | geändert | 01.08.2023 | 2023_066 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 29.11.2022 | 01.01.2023 | 2022_122 |
+| Art. A2-10 Abs. 1, Tabelle, "2 30 460" | eingefügt | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. A2-10 Abs. 1, Tabelle, "2 30 470" / "Funktionen" | geändert | 06.07.2023 | 01.08.2023 | 2023_066 |
 
 [^1]: Siehe Reglement der HES-SO//FR über den Zugang zur Funktion Ordentliche Professorin/Ordentlicher Professor FH für den Lehrkörper der Fachhochschule Westschweiz//Freiburg (HES-SO//FR).
