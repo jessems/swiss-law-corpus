@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.332"
 title: "Verordnung über die Fachmittelschule"
 lang: "de"
-version: "2022-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.332/versions/3181/show_as_json"
+version: "2023-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.332/versions/3315/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1496"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Fachmittelschule
 
 (V FMS)
 
-Vom 19.05.2010 (Stand 01.08.2022)
+Vom 19.05.2010 (Stand 01.08.2023)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -102,7 +102,7 @@ beschliesst:
 
 <sup>1</sup> Zeugnisse werden an den Promotionsterminen und am Ende des 3. Schuljahrs ausgestellt.
 
-<sup>2</sup> Das Zeugnis enthält die Noten sämtlicher Grundlagenfächer, die Note des Berufsfeldunterrichts und die Noten sämtlicher berufsfeldbezogener Fächer, an den Promotionsterminen den Promotionsentscheid und in den Fällen von § 5 Abs. 2 eine zusätzliche Begründung. \*
+<sup>2</sup> Das Zeugnis enthält die Noten sämtlicher Grundlagenfächer, die Note des Berufsfeldunterrichts und die Noten sämtlicher berufsfeldbezogener Fächer, an den Promotionsterminen den Promotionsentscheid und gegebenenfalls einen Hinweis auf § 5 Abs. 2. \*
 
 <sup>3</sup> Die Zeugnisnoten werden in ganzen oder halben Noten ausgewiesen. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen. \*
 
@@ -192,7 +192,7 @@ beschliesst:
 
 - a) ein Mitglied des Erziehungsrats, welches den Vorsitz innehat,
 - b) sechs Vertreterinnen beziehungsweise Vertreter der Höheren Fachschulen und von Fachhochschulen,
-- c) \* je ein Mitglied der Schulleitungen der Neuen Kantonsschule Aarau und der Kantonsschulen Wettingen und Wohlen, welches für die administrative Geschäftsführung der Fachmittelschule zuständig ist, mit beratender Stimme.
+- c) \* je ein Mitglied der Schulleitungen der Neuen Kantonsschule Aarau und der Kantonsschulen Wettingen, Wohlen und Zofingen, welches für die administrative Geschäftsführung der Fachmittelschule zuständig ist, mit beratender Stimme.
 
 <sup>2</sup> Die Prüfungskommission ist insbesondere zuständig für
 
@@ -604,6 +604,8 @@ Dr. Grünenfelder
 | 27.10.2021 | 01.08.2022 | § 45a Abs. 1 | aufgehoben | 2022/10-04 |
 | 27.10.2021 | 01.08.2022 | § 45a Abs. 2 | aufgehoben | 2022/10-04 |
 | 27.10.2021 | 01.08.2022 | § 45b | eingefügt | 2022/10-04 |
+| 15.06.2022 | 01.08.2023 | § 17 Abs. 1, lit. c) | geändert | 2022/18-07 |
+| 17.05.2023 | 01.08.2023 | § 8 Abs. 2 | geändert | 2023/05-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -630,6 +632,7 @@ Dr. Grünenfelder
 | § 4 Abs. 5 | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
 | § 4a | 27.10.2021 | 01.08.2022 | eingefügt | 2022/10-04 |
 | § 8 Abs. 2 | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
+| § 8 Abs. 2 | 17.05.2023 | 01.08.2023 | geändert | 2023/05-04 |
 | § 8 Abs. 3 | 27.10.2021 | 01.08.2022 | eingefügt | 2022/10-04 |
 | § 11 Abs. 2 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-18 |
 | § 13 Abs. 1, lit. a) | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
@@ -659,6 +662,7 @@ Dr. Grünenfelder
 | § 16 Abs. 1 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-18 |
 | § 16 Abs. 2 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-18 |
 | § 17 Abs. 1, lit. c) | 27.03.2013 | 01.08.2013 | geändert | 2013/3-15 |
+| § 17 Abs. 1, lit. c) | 15.06.2022 | 01.08.2023 | geändert | 2022/18-07 |
 | § 17 Abs. 2, lit. f) | 28.10.2015 | 01.08.2016 | geändert | 2016/3-03 |
 | § 17 Abs. 2, lit. g) | 28.10.2015 | 01.08.2016 | eingefügt | 2016/3-03 |
 | § 18 Abs. 1 | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
