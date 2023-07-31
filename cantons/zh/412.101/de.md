@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.101"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193134/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231405/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23319"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ Empfehlungen über Mindestanforderungen, Richtraumflächen und weitere Erfordern
 4 Bei der Subventionierung von besonderen Privatschulen im Sinne
 von § 72 VSG3 sind die Empfehlungen gemäss Abs. 3 verbindlich.
 
-1. 1. 21 - 111
+1. 7. 23 - 121
 
 1
 
@@ -86,8 +86,7 @@ A ist die kognitiv anspruchsvollste.
 in den Anforderungsstufen I, II und III unterrichtet werden. Die
 Anforderungsstufe I ist die kognitiv anspruchsvollste.
 3 Anforderungsstufen sind in den Fächern Mathematik, Deutsch,
-Französisch oder Englisch möglich. Sie werden abteilungsübergreifend
-geführt.13
+Französisch oder Englisch möglich. Sie werden in der Regel abteilungsübergreifend geführt.29
 4 Die Schulpflege legt in der Gemeinde einheitlich die Anzahl Abteilungen fest und regelt, ob und in welchen Fächern Anforderungsstufen
 geführt werden.
 
@@ -140,7 +139,7 @@ a. es für sie oder ihn oder für die Lehrpersonen unzumutbar ist, dass Schulort
 die Schülerin oder der Schüler weiterhin die angestammte Klasse Abs. 3 VSG)
 besucht,
 
-1. 1. 21 - 111
+1. 7. 23 - 121
 
 3
 
@@ -235,7 +234,7 @@ Richtlinien.
 den Schulen sowie den Fachstellen in Fragen der Gesundheitsberatung, Gesundheitserziehung, Gesundheitsförderung und Prävention
 zusammen.
 
-1. 1. 21 - 111
+1. 7. 23 - 121
 
 5
 
@@ -316,7 +315,7 @@ Unterricht zu verwenden.
 3 Können die Lehrmittel nur mit technischer Ausstattung, insbesondere Informatikmitteln oder audiovisuellen Geräten, benützt werden,
 kann die Bildungsdirektion qualitative und quantitative Mindestanforderungen an die Ausstattung festlegen.
 
-1. 1. 21 - 111
+1. 7. 23 - 121
 
 7
 
@@ -405,7 +404,7 @@ die Organisation einer Schule erfordert, kann die Schulpflege die Blockzeiten um
 4 Kann eine Lehrperson den Unterricht nicht erteilen, ist eine Stellvertretung zu organisieren oder eine anderweitige Betreuung zu gewährleisten.
 § 27.26
 
-1. 1. 21 - 111
+1. 7. 23 - 121
 
 9
 
@@ -506,7 +505,7 @@ Zeit nach den Blockzeiten abdecken.
 
 a. Anwendbarkeit
 
-1. 1. 21 - 111
+1. 7. 23 - 121
 
 11
 
@@ -599,7 +598,7 @@ a. die pädagogischen Leitideen,
 b. die Ziele der Betreuung,
 c. die Ausgestaltung des Angebots,
 
-1. 1. 21 - 111
+1. 7. 23 - 121
 
 13
 
@@ -695,7 +694,7 @@ Sekundarstufe dem Unterricht zu folgen vermögen, besuchen im fol- die nächste
 genden Schuljahr die nächste Klasse. Die Promotion erfolgt in diesen Klasse
 Fällen stillschweigend.
 
-1. 1. 21 - 111
+1. 7. 23 - 121
 
 15
 
@@ -789,7 +788,7 @@ Schulpflege
 2 Die Schulpflege kann die Vorbereitung ihrer Geschäfte einer Schul- (§ 42 VSG)
 leitung oder mehreren Schulleitungen gemeinsam, der Schulverwaltung, der Leitung Bildung oder einer anderen von ihr angestellten Person übertragen.27
 
-1. 1. 21 - 111
+1. 7. 23 - 121
 
 17
 
@@ -880,7 +879,7 @@ lungsteam die für die Beurteilung erforderliche Akteneinsicht.
 2 Die Schulleitung organisiert den für die Beurteilung erforderlichen Einbezug der Eltern, Schülerinnen und Schülern und weiterer
 Personen. Sie wird dabei von der Fachstelle unterstützt.15
 
-1. 1. 21 - 111
+1. 7. 23 - 121
 
 19
 
@@ -959,7 +958,7 @@ nisse in der Schule und über organisatorische Belange.
 2 Aussergewöhnliche Ereignisse werden sofort mitgeteilt.
 3 Die erste Kontaktnahme erfolgt unmittelbar vor oder nach Übernahme einer neuen Klasse, wenn möglich in Form einer Elternzusammenkunft.
 
-1. 1. 21 - 111
+1. 7. 23 - 121
 
 21
 
@@ -1058,7 +1057,7 @@ d. Offenlegungsa. die Namen der Personen, welche Eigentums- oder Mitwirkungs- pf
 rechte in der Trägerschaft ausüben, insbesondere Teilhaber von
 Gesellschaften sowie Mitglieder von Vereinen und Genossenschaften,
 
-1. 1. 21 - 111
+1. 7. 23 - 121
 
 23
 
@@ -1151,7 +1150,7 @@ c. auf Beginn des Schuljahres 2008/09 (18. August 2008):
 2 Die Gemeinden bezeichnen bis spätestens 31. Juli 2017 eine Schulärztin oder einen Schularzt.
 3 Die Gemeinde trägt die Kosten der Untersuchung durch eine Privatärztin oder einen Privatarzt gemäss § 17 c Abs. 3, bis sie eine Schulärztin oder einen Schularzt bezeichnet hat.
 
-1. 1. 21 - 111
+1. 7. 23 - 121
 
 25
 
@@ -1219,6 +1218,8 @@ Kraft seit 1. August 2019.
 Kraft seit 1. Januar 2021.
 28 Aufgehoben durch RRB vom 21. Oktober 2020 (OS 75, 568; ABl 2020-10-30).
 In Kraft seit 1. Januar 2021.
-1. 1. 21 - 111
+29 Fassung gemäss RRB vom 5. Oktober 2022 (OS 77, 557; ABl 2022-10-14). In
+Kraft seit 1. August 2023.
+1. 7. 23 - 121
 
 27
