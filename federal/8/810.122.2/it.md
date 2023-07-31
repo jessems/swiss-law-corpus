@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/134"
 title: "Ordinanza del 14 febbraio 2007 sull'allestimento di profili del DNA in materia civile e amministrativa (ODCA)"
 short: "ODCA"
 lang: "it"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/134/20221201/it/xml/fedlex-data-admin-ch-eli-cc-2007-134-20221201-it-xml-3.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/134/20230801/it/xml/fedlex-data-admin-ch-eli-cc-2007-134-20230801-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sull’allestimento di profili del DNA in materia civile e <br>amm
 
 (ODCA)
 
-del 14 febbraio 2007 (Stato 1° dicembre 2022)
+del 14 febbraio 2007 (Stato 1° agosto 2023)
 
 Il Consiglio federale svizzero,
 
@@ -59,7 +59,7 @@ I laboratori che vogliono allestire profili del DNA volti a determinare la filia
 - a. sono accreditati dal Servizio d’accreditamento svizzero (SAS) nel settore dei profili del DNA volti a determinare la filiazione o l’identità di una persona per uno dei campi d’applicazione di cui all’articolo 5, conformemente all’ordinanza del 17 giugno 1996[^8] sull’accreditamento e sulla designazione;
 - b. il responsabile del settore è in possesso del titolo richiesto giusta l’articolo 6 ed esercita la gestione effettiva e responsabile nonché la vigilanza del suo settore presso la sede del laboratorio.
 
-<sup>2</sup> La norma determinante per l’accreditamento giusta il capoverso 1 lettera a è stabilita nell’allegato 1. Il DFGP aggiorna l’allegato a seconda degli sviluppi internazionali e dei progressi della tecnica.[^9]
+<sup>2</sup> La norma determinante per l’accreditamento giusta il capoverso 1 lettera a è stabilita nell’allegato 1.[^9]
 
 <sup>3</sup> Il riconoscimento è accordato per il campo d’applicazione corrispondente a quello dell’accreditamento.
 
@@ -293,11 +293,17 @@ Il DFGP[^27] revoca il riconoscimento se il laboratorio:
 
 <sup>4</sup> Per il resto si applica l’ordinanza generale dell’8 settembre 2004[^30] sugli emolumenti.
 
+# Capitolo 4a:[^31] Adeguamento degli allegati
+
+###### Art. 20a
+
+Il DFGP può adeguare gli allegati 1–3 ai più recenti sviluppi a livello internazionale o nel campo della tecnica.
+
 # Capitolo 5: Disposizioni finali
 
-###### Art. 21[^31]
+###### Art. 21[^32]
 
-###### Art. 22 Modifica del diritto vigente[^32]
+###### Art. 22 Modifica del diritto vigente[^33]
 
 ###### Art. 23 Entrata in vigore
 
@@ -309,7 +315,7 @@ Allegato 1
 
 # Norma determinante per l’accreditamento dei laboratori giusta l’articolo 4 capoverso 1 lettera a
 
-SN EN ISO/IEC 17025:2018, Requisiti generali per la competenza dei laboratori di prova e taratura[^33]
+SN EN ISO/IEC 17025:2018, Requisiti generali per la competenza dei laboratori di prova e taratura[^34]
 
 Allegato 2
 
@@ -317,8 +323,8 @@ Allegato 2
 
 # Norme applicabili al sistema di gestione della qualità determinanti ai fini dell’affidamento di un mandato in subappalto a un laboratorio non riconosciuto in Svizzera o a un laboratorio all’estero
 
-- 1. ISO/IEC 17025:2017, Requisiti generali per la competenza dei laboratori di prova e taratura[^34]
-- 2. ISO 15189:2012, Laboratori medici – Requisiti riguardanti la qualità e la competenza[^35]
+- 1. ISO/IEC 17025:2017, Requisiti generali per la competenza dei laboratori di prova e taratura[^35]
+- 2. ISO 15189:2022, Laboratori medici – Requisiti riguardanti la qualità e la competenza[^36]
 
 Allegato 3
 
@@ -384,7 +390,7 @@ Il laboratorio identifica, analizza e valuta possibili rischi nelle operazioni r
 [^6]: Nuovo testo giusta il n. I dell’O del 23 set. 2022, in vigore dal 1° dic. 2022 (RU 2022 586).
 [^7]: RS 363
 [^8]: RS 946.512
-[^9]: Nuovo testo giusta il n. I dell’O del 23 set. 2022, in vigore dal 1° dic. 2022 (RU 2022 586).
+[^9]: Nuovo testo giusta il n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 328).
 [^10]: Nuova espr. giusta il n. I dell’O del 23 set. 2022, in vigore dal 1° dic. 2022 (RU 2022 586). Di detta mod. é tenuto conto in tutto il presente testo.
 [^11]: Nuovo testo giusta il n. I dell’O del 23 set. 2022, in vigore dal 1° dic. 2022 (RU 2022 586).
 [^12]: Nuovo testo giusta il n. I dell’O del 23 set. 2022, in vigore dal 1° dic. 2022 (RU 2022 586).
@@ -402,12 +408,13 @@ Il laboratorio identifica, analizza e valuta possibili rischi nelle operazioni r
 [^24]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 1° dic. 2022 (RU 2022 586).
 [^25]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 1° dic. 2022 (RU 2022 586).
 [^26]: Nuovo testo giusta il n. I dell’O del 23 set. 2022, in vigore dal 1° dic. 2022 (RU 2022 586).
-[^27]: Nuova espr. giusta il n. I dell’O del 23 set. 2022, in vigore dal 1° dic. 2022 (RU 2022 586).
+[^27]: Nuova espressione giusta il n. I dell’O del 23 set. 2022, in vigore dal 1° dic. 2022 (RU 2022 586).
 [^28]: Nuovo testo giusta il n. I dell’O del 23 set. 2022, in vigore dal 1° dic. 2022 (RU 2022 586).
 [^29]: RS 946.513.7
 [^30]: RS 172.041.1
-[^31]: Abrogato dal n. I dell’O del 23 set. 2022, con effetto dal 1° dic. 2022 (RU 2022 586).
-[^32]: La mod. può essere consultata alla RU 2007 669
-[^33]: Il testo di questa norma può essere consultato gratuitamente presso una delle quattro sedi dell’Associazione svizzera di normalizzazione (SNV). Può essere ottenuto a pagamento presso la SNV, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^34]: Questa norma corrisponde alla norma SN EN ISO/IEC 17025:2018. Entrambe le norme possono essere consultate gratuitamente presso una delle quattro sedi dell’Associazione svizzera di normalizzazione (SNV). Possono essere ottenute a pagamento presso la SNV, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^35]: Questa norma corrisponde alla norma SN EN ISO 15189:2013. Entrambe le norme possono essere consultate gratuitamente presso una delle quattro sedi dell’Associazione svizzera di normalizzazione (SNV). Possono essere ottenute a pagamento presso la SNV, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^31]: Introdotta giusta il n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 328).
+[^32]: Abrogato dal n. I dell’O del 23 set. 2022, con effetto dal 1° dic. 2022 (RU 2022 586).
+[^33]: La mod. può essere consultata alla RU 2007 669
+[^34]: Il testo di questa norma può essere consultato gratuitamente presso una delle quattro sedi dell’Associazione svizzera di normalizzazione (SNV). Può essere ottenuto a pagamento presso la SNV, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^35]: Questa norma corrisponde alla norma SN EN ISO/IEC 17025:2018. Entrambe le norme possono essere consultate gratuitamente presso una delle quattro sedi dell’Associazione svizzera di normalizzazione (SNV). Possono essere ottenute a pagamento presso la SNV, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^36]: Questa norma corrisponde alla norma SN EN ISO 15189:2022. Entrambe le norme possono essere consultate gratuitamente presso una delle quattro sedi dell’Associazione svizzera di normalizzazione (SNV). Possono essere ottenute a pagamento presso la SNV, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
