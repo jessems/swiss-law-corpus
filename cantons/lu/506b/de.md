@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "506b"
 title: "Reglement über den Passerellen-Lehrgang und die Ergänzungsprüfungen für die Zulassung zu den universitären Hochschulen"
 lang: "de"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/53291/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/237053/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10022"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Reglement
 über den Passerellen-Lehrgang und die
 Ergänzungsprüfungen für die Zulassung zu den
 universitären Hochschulen *
-vom 16. November 2004 (Stand 1. März 2017)
+vom 16. November 2004 (Stand 1. August 2023)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 36 Absatz 1a des Gesetzes über die Berufsbildung und die Weiterbildung
@@ -125,17 +125,17 @@ Luzern ist für sämtliche Belange des Passerellen-Lehrgangs und der Ergänzungs
 Aufnahme
 Voraussetzungen für die Aufnahme in den Passerellen-Lehrgang sind:
 a. * ein Berufsmaturitätszeugnis oder ein gesamtschweizerisch anerkanntes Fachmaturitätszeugnis und
-b.
-ein Aufnahmegespräch mit der Schulleitung.
+b. * die Teilnahme an einer Informationsveranstaltung.
 2
-Die Schulleitung entscheidet gestützt auf die eingereichten Anmeldeunterlagen und das
-Aufnahmegespräch über die Aufnahme.
+Die Schulleitung entscheidet gestützt auf die eingereichten Anmeldeunterlagen über
+die Aufnahme. *
 1
 
 3
 
-Bei beschränkter Platzzahl werden Personen mit höherem Notendurchschnitt im
-Berufsmaturitäts- beziehungsweise im Fachmaturitätszeugnis zuerst berücksichtigt. *
+Bei beschränkter Platzzahl sind für die Aufnahme folgende Kriterien massgebend: *
+a. * Wohnort im Kanton Luzern oder in einem Vereinbarungskanton,
+b. * Reihenfolge des Eingangs der Anmeldungen.
 
 § 8
 1
@@ -180,7 +180,7 @@ aufzukommen.
 § 13
 
 Beschwerden
-Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 6 beim Bildungsund Kulturdepartement schriftlich und begründet Beschwerde geführt werden.
+Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 19726 beim Bildungsund Kulturdepartement schriftlich und begründet Beschwerde geführt werden.
 1
 
 2
@@ -216,7 +216,12 @@ Ingress
 § 3 Abs. 1
 § 6 Abs. 1
 § 7 Abs. 1, a.
+§ 7 Abs. 1, b.
+§ 7 Abs. 2
 § 7 Abs. 3
+§ 7 Abs. 3
+§ 7 Abs. 3, a.
+§ 7 Abs. 3, b.
 
 Beschlussdatum
 16.11.2004
@@ -230,7 +235,12 @@ Beschlussdatum
 27.10.2009
 14.02.2017
 14.02.2017
+04.04.2023
+04.04.2023
 14.02.2017
+04.04.2023
+04.04.2023
+04.04.2023
 
 Inkrafttreten
 01.08.2004
@@ -244,7 +254,12 @@ Inkrafttreten
 01.08.2010
 01.03.2017
 01.03.2017
+01.08.2023
+01.08.2023
 01.03.2017
+01.08.2023
+01.08.2023
+01.08.2023
 
 Änderung
 Erstfassung
@@ -259,6 +274,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2004 523
@@ -272,7 +292,12 @@ G 2017-038
 G 2009 341
 G 2017-038
 G 2017-038
+G 2023-032
+G 2023-032
 G 2017-038
+G 2023-032
+G 2023-032
+G 2023-032
 
 6
 
@@ -292,6 +317,11 @@ Beschlussdatum
 14.02.2017
 14.02.2017
 14.02.2017
+04.04.2023
+04.04.2023
+04.04.2023
+04.04.2023
+04.04.2023
 
 Inkrafttreten
 01.08.2004
@@ -306,6 +336,11 @@ Inkrafttreten
 01.03.2017
 01.03.2017
 01.03.2017
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 
 Element
 Erlass
@@ -320,6 +355,11 @@ Ingress
 § 6 Abs. 1
 § 7 Abs. 1, a.
 § 7 Abs. 3
+§ 7 Abs. 1, b.
+§ 7 Abs. 2
+§ 7 Abs. 3
+§ 7 Abs. 3, a.
+§ 7 Abs. 3, b.
 
 Änderung
 Erstfassung
@@ -334,6 +374,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2004 523
@@ -348,3 +393,8 @@ G 2017-038
 G 2017-038
 G 2017-038
 G 2017-038
+G 2023-032
+G 2023-032
+G 2023-032
+G 2023-032
+G 2023-032
