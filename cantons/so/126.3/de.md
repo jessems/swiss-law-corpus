@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/229716/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231356/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. April 2023)
+vom 25. Oktober 2004 (Stand 1. August 2023)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -60,7 +60,7 @@ Verfassung und Gesetze
 Der Gesamtarbeitsvertrag (GAV) ist öffentlich-rechtlicher Natur.
 2
 Er stützt sich auf § 45bis des Gesetzes über das Staatspersonal vom
-27. September 1992 (Staatspersonalgesetz StPG1) und auf § 7quater des Lehrerbesoldungsgesetzes vom 8. Dezember 1963 (LBG)2).
+27. September 1992 (Staatspersonalgesetz StPG1)).2)
 3
 Verfassung und Gesetz gehen dem GAV vor. Können dem GAV und dem
 Gesetz keine Vorschriften entnommen werden, so gelten die anerkannten
@@ -99,6 +99,7 @@ BGS 126.161)
 - die Benützung von Parkplätzen (Verordnung über das Parkieren auf
 Staatsareal; RRB Nr. 2000/1243 vom19. Juni 2000)
 - sowie weitere Regelungen, welche die GAV-Kommission bezeichnet.
+
 )
 )
 3
@@ -109,13 +110,13 @@ Staatsareal; RRB Nr. 2000/1243 vom19. Juni 2000)
 2
 
 BGS 126.1.
-BGS 126.515.851.1.
+§ 3 Absatz 2 Fassung vom 24. Oktober 2022.
 SR 220.
 
 126.3
 2. Geltungsbereich
 § 5.
-Geltungsbereich (§§ 2, 3, und 45bis Abs. 2 StPG, § 51bis VSG)1)
+§ 5. Geltungsbereich (§§ 2, 3 und 45bis Abs. 2 StPG, § 73 VSG)1)
 1
 Dieser GAV gilt für das gesamte voll- und teilzeitlich beschäftigte Personal der kantonalen Verwaltung, der Gerichte, der kantonalen Schulen, der
 kantonalen Anstalten und des kantonalen Polizeikorps, für das Personal
@@ -158,7 +159,7 @@ GAV genannten Spitäler, die Zentralbibliothek Solothurn sowie, bezüglich der L
 1
 2
 
-Sachüberschrift Fassung vom 7. Juni 2016.
+Sachüberschrift Fassung vom 24. Oktober 2022.
 § 5 Absatz 1 Fassung vom 26. Juni 2012.
 § 5 Absatz 4 Fassung vom 21. Februar 2017.
 § 5 Absatz 4bis eingefügt am 21. Februar 2017.
@@ -4538,47 +4539,9 @@ Mitarbeitende mit Stellenantritt ab dem 1. Januar 2016 gilt der Erfahrungszuschl
 § 243 Fassung vom 11. August 2015.
 § 244 Fassung vom 24. Oktober 2016.
 
-LK
-
-83
-
-126.3
-
 1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
 
-NB AT Anhang 2 AHV-Ersatzrente (§ 203 ff. GAV)
-
-§ 245 Fassung vom 24. Oktober 2016.
+)
 
 1
 2
@@ -4828,15 +4791,53 @@ E20
 45%
 45%
 
+LK Erfahrungsstufen
+
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+
+LK
+
+126.3
+
+NB AT Anhang 2 AHV-Ersatzrente (§ 203 ff. GAV)
+
 §245.
 Berechnung der AHV-Ersatzrente1)
 Die AHV-Ersatzrente berechnet sich wie folgt: Jahresbruttolohn inkl. 13 Monatslohn und unkl. Teuerungszulagen ohne Leistungsbonus.
 
-)
+§ 245 Fassung vom 24. Oktober 2016.
 
-1
-
-LK Erfahrungsstufen
+83
 
 126.3
 Normative Bestimmungen,
@@ -5953,13 +5954,12 @@ Teil nichts anderes bestimmt, findet der Allgemeine Teil Anwendung.
 
 B. Entstehung und Dauer des
 Anstellungsverhältnisses
-§ 337. Entstehung des Anstellungsverhältnisses
-(§ 52 Volksschulgesetz; VSG; BGS 413.111)
+§ 337. Entstehung des Anstellungsverhältnisses3)
 Das Anstellungsverhältnis wird mit schriftlichem öffentlich-rechtlichem
 Vertrag begründet.
 
 C. Anstellungsformen
-§ 337bis.3) Kategorien von Lehrpersonen
+§ 337bis.4) Kategorien von Lehrpersonen
 1
 Der Lehrkörper setzt sich zusammen aus:
 a) Lehrpersonen;
@@ -5973,7 +5973,7 @@ entsprechende Schulart und Schulstufe.
 Lehrbeauftragte erfüllen nicht alle an die Lehrpersonen gestellten fachlichen und pädagogischen Anforderungen.
 4
 Stellvertretende werden für Lehrpersonen oder Lehrbeauftragte eingesetzt, die ihren Unterricht vorübergehend nicht erteilen können.
-§ 338.4) Unbefristete Anstellung
+§ 338.5) Unbefristete Anstellung
 Grundsätzlich werden die Lehrpersonen unbefristet angestellt.
 2
 Soweit das Pensum oder ein Teil davon voraussichtlich für nicht mehr als
@@ -5985,12 +5985,15 @@ zwei Jahre sichergestellt ist, wird im unbefristeten Vertrag der gesicherte
 )
 4
 )
+5
+)
 1
 2
 3
 
 Titel VIII Fassung vom 26. Juni 2012.
 § 336 erster Satz Fassung vom 26. Juni 2012.
+§ 337 Sachüberschrift Fassung vom 24. Oktober 2022.
 § 337bis eingefügt am 20. Juni 2011.
 § 338 Fassung vom 12. August 2014.
 
@@ -6012,7 +6015,7 @@ Das Pensum im zweiten Jahr der Anstellung muss sich nicht mit dem Pensum im erst
 Lehrbeauftragte und Stellvertretende werden befristet angestellt.
 
 D. Auflösung des Anstellungsverhältnisses
-§ 339.4) Kündigungsfristen und -termine (§ 57 VSG; BGS 413.111)
+§ 339.4) Kündigungsfristen und -termine5)
 1
 Die Kündigung ist grundsätzlich nur auf Ende eines Schuljahres möglich.
 Erfolgt die Kündigung infolge Pensionierung, kann sie auch auf Ende eines
@@ -6036,6 +6039,8 @@ c) zwei Monate vor Ende des Mutterschaftsurlaubes.
 )
 4
 )
+5
+)
 2
 
 110
@@ -6044,12 +6049,13 @@ c) zwei Monate vor Ende des Mutterschaftsurlaubes.
 § 338bis Absatz 1 aufgehoben am 28. April 2020.
 § 338bis Absatz 1bis eingefügt am 28. April 2020.
 § 339 Fassung vom 17. Februar 2015.
+§ 339 Sachüberschrift Fassung vom 24. Oktober 2022.
 
 126.3
 E. Inhalt des Anstellungsverhältnisses
 1. Pflichten der Lehrpersonen
 a. Allgemeines
-§ 340. Grundsatz (§ 60 VSG)
+§ 340. Grundsatz1)
 1
 Die Lehrperson soll bestrebt sein, den Unterricht mit der erzieherischen
 Führung der ihr anvertrauten Kinder zu verbinden.
@@ -6062,7 +6068,7 @@ Sie pflegt die Verbindung zwischen Schule und Elternhaus.
 4
 Der Pflichtenkreis der Lehrpersonen wird im Einzelnen durch die Schulgesetzgebung, die darauf beruhenden Regelungen, den GAV und die im
 Bildungsplan festgesetzten Unterrichtsziele bestimmt.
-§ 341.1) Auftrag und Tätigkeitsbereiche
+§ 341.2) Auftrag und Tätigkeitsbereiche
 1
 Der Auftrag der Lehrpersonen ist ganzheitlich zu verstehen. Den Rahmen
 bilden der GAV sowie das Volksschulgesetz und dessen Vollzugserlasse,
@@ -6072,14 +6078,14 @@ Der Auftrag gliedert sich in folgende Tätigkeitsbereiche:
 a) Unterricht (inkl. Vor- und Nachbearbeitung);
 b) Aufgaben ausserhalb des Unterrichts: Elternarbeit, Schülerberatung,
 Gemeinschaftsaufgaben (insbesondere Konferenzen, Qualitätsmanagement, kollektive Weiterbildung, Schulanlässe), individuelle Weiterbildung, Administration.
-§ 342.2) Teilzeitbeschäftigung
+§ 342.3) Teilzeitbeschäftigung
 Für Teilzeitbeschäftigte reduzieren sich die Anteile aller Tätigkeitsbereiche gemäss § 341 Absatz 2 im Verhältnis zum vereinbarten Beschäftigungsgrad.
 2
 Lehrpersonen mit einem Teilpensum von weniger als 6 Lektionen können
 bis maximal 16 Stunden pro Jahr für Gemeinschaftsaufgaben gemäss § 341
-Absatz 2 Buchstabe b verpflichtet werden.3)
+Absatz 2 Buchstabe b verpflichtet werden.4)
 3
-…4)
+…5)
 1
 
 )
@@ -6087,10 +6093,13 @@ Absatz 2 Buchstabe b verpflichtet werden.3)
 )
 4
 )
+5
+)
 1
 2
 3
 
+§ 340 Sachüberschrift Fassung vom 24. Oktober 2022.
 § 341 Fassung vom 9. Mai 2011.
 § 342 Fassung vom 9. Mai 2011.
 § 342 Absatz 2 Fassung vom 26. Juni 2012.
@@ -6160,12 +6169,11 @@ sicherzustellen.
 …2)
 
 c. Weiterbildung3)
-§ 349.4) Weiterbildung (§ 67 Abs. 1 VSG)
+§ 349.4) Weiterbildung5)
 1
 Die kantonale Aufsichtsbehörde und die Schulleitungen können die
-Lehrpersonen sowohl während der Schulzeit als auch während der unterrichtsfreien Zeit zu obligatorischen Weiterbildungskursen und
--veranstaltungen verpflichten. Die Schulleitungen holen vorgängig das
-Einverständnis der kantonalen Aufsichtsbehörde ein.5)
+Lehrpersonen zur Teilnahme an obligatorischen Weiterbildungskursen und
+Weiterbildungsveranstaltungen verpflichten (§ 81 Abs. 4 VSG).6)
 2
 Die Weiterbildung ist zwischen den Lehrpersonen und der Schulleitung
 zu planen und zu vereinbaren.
@@ -6173,13 +6181,13 @@ zu planen und zu vereinbaren.
 Obligatorische angeordnete Weiterbildung muss der teilnehmenden
 Lehrperson mindestens neun Monate vor Kursbeginn eröffnet werden.
 4
-Die Weiterbildung der Lehrpersonen soll nach Möglichkeit in der unterrichtsfreien Zeit absolviert werden.
+…7)
 
 2. Rechte der Lehrpersonen
 a. Arbeitszeit
 
 1. Arbeitszeit
-§ 350.6) Gesamtarbeitszeit
+§ 350.8) Gesamtarbeitszeit
 1
 Die jährliche Gesamtarbeitszeit der Lehrpersonen entspricht grundsätzlich jener der Arbeitnehmenden des Kantons. Die Wochenarbeitszeit der
 Lehrpersonen wird jedoch mit Rücksicht auf die unterschiedliche Belastung
@@ -6188,8 +6196,8 @@ Ein Teil der zeitlichen Mehrbelastung wird in der unterrichtsfreien Arbeitszeit 
 2
 Die Arbeitszeit gliedert sich in
 a) Unterricht, definiert durch die Lektionenzahl pro Woche;
-
-)
+b) weitere Arbeit mit Präsenzverpflichtung wie Teilnahme an Sitzungen
+und Konferenzen, Beurteilungsgespräche, Material- und EDV)
 )
 )
 4
@@ -6197,6 +6205,10 @@ a) Unterricht, definiert durch die Lektionenzahl pro Woche;
 5
 )
 6
+)
+7
+)
+8
 )
 1
 2
@@ -6206,20 +6218,22 @@ a) Unterricht, definiert durch die Lektionenzahl pro Woche;
 § 348 Absatz 2 aufgehoben am 12. Januar 2016.
 Titel Fassung vom 9. Mai 2011.
 § 349 Fassung vom 9. Mai 2011.
-§ 349 Absatz 1 Fassung vom 26. Juni 2012.
+§ 349 Sachüberschrift Fassung vom 24. Oktober 2022.
+§ 349 Absatz 1 Fassung vom 24. Oktober 2022.
+§ 349 Absatz 4 aufgehoben am 24. Oktober 2022.
 § 350 Fassung vom 9. Mai 2011.
 
 113
 
 126.3
-b) weitere Arbeit mit Präsenzverpflichtung wie Teilnahme an Sitzungen
-und Konferenzen, Beurteilungsgespräche, Material- und EDVBetreuung, Medienverwaltung, Durchführung von Schul- und Sportanlässen, Gespräche mit den Spezialdiensten, Weiterbildung im Kollegium, Elternabende usw.;
+Betreuung, Medienverwaltung, Durchführung von Schul- und Sportanlässen, Gespräche mit den Spezialdiensten, Weiterbildung im Kollegium, Elternabende usw.;
 c) Arbeit ohne Präsenzverpflichtung wie Unterrichtsvorbereitung, Auswertung des Unterrichts, persönliche Weiterbildung usw.
 3
 Der Tätigkeitsbereich gemäss § 341 Absatz 2 Buchstabe a umfasst mindestens 85 Prozent der Jahresarbeitszeit einer Lehrperson.
-§ 351. Schuljahr (§ 8 VSG)
+§ 351. Schuljahr1)
 1
-Das Schuljahr umfasst 38 Unterrichtswochen.
+Das Schuljahr umfasst 38 Unterrichtswochen bei 52 Kalenderwochen und
+39 Unterrichtswochen bei 53 Kalenderwochen (§ 53 Abs. 1 VSG).2)
 2
 Die Weihnachtsferien sind Teil der unterrichtsfreien Zeit und dauern zwei
 Wochen.
@@ -6238,8 +6252,8 @@ für gemeinsame Aktivitäten der Lehrerschaft vorzusehen (Konferenzen,
 Projektarbeit usw.).
 4
 Lehrpersonen mit Klassenleitungsfunktion werden mit einer Lektion pro
-Klasse und Woche entlastet.1)
-§ 353. …2)
+Klasse und Woche entlastet.3)
+§ 353. …4)
 § 354. Unterrichtspensum der Logopädinnen und Logopäden
 Ein volles Pensum beträgt 29 Lektionen zu 45 Minuten. Abklärung und
 Beratung werden auf das Unterrichtspensum angerechnet, nicht aber Vorbereitungen, Berichte und administrative Arbeiten.
@@ -6254,12 +6268,17 @@ Ein Teilpensum beträgt in der Regel mindestens 10 Lektionen.
 
 )
 )
-
+)
+4
+)
 1
 2
+3
 
 114
 
+§ 351 Sachüberschrift Fassung vom 24. Oktober 2022.
+§ 351 Absatz 1 Fassung vom 24. Oktober 2022.
 § 352 Absatz 4 angefügt am 26. August 2013.
 § 353 aufgehoben am 26. Juni 2012.
 
@@ -6383,23 +6402,14 @@ b. Löhne, Lohnnebenleistungen und Treueprämie
 Der Lohn besteht aus
 a) dem Grundlohn und
 b) dem Erfahrungszuschlag.
-§ 368. Anrechnung von Schuldienst (§ 18 Lehrerbesoldungsgesetz;
-LBG; BGS 126.515.851.1)
-1
-Für den Lohn wird folgender Schuldienst angerechnet:
-a) Schuldienst an andern Schulen, auch ausserkantonalen, in der Regel
-vom Zeitpunkt an, da eine Lehrperson die solothurnische Lehrberechtigung erworben hat;
-b) Stellvertretungen an einer öffentlichen solothurnischen Schule sowie
-die Dienstzeit an einer staatlichen oder staatlich anerkannten solothurnischen Anstalt, wenn sie zusammen wenigstens ein Schuljahr ergeben.
-2
-Im Einzelfall entscheidet das Departement für Bildung und Kultur.
-§ 369. Berechnung der Dienstjahre (§ 19 LBG)
+§ 368. …1)
+§ 369. Berechnung der Dienstjahre2)
 Bei der Berechnung der Dienstjahre wird Schuldienst von weniger als einem halben Jahr nicht berücksichtigt. Schuldienst von einem halben Jahr
 und mehr gilt als ein ganzes Dienstjahr.
 § 370. Beginn und Ende des Lohnanspruches
 Der Lohnanspruch für das erste Schulhalbjahr beginnt am 1. August und
 endigt am 31. Januar, der Lohnanspruch für das zweite Schulhalbjahr beginnt am 1. Februar und endigt am 31. Juli.
-§ 371.1) Einreihung
+§ 371.3) Einreihung
 Die Einreihung der Lehrpersonen, Lehrbeauftragten und Stellvertretenden
 ist in Anhang 1 geregelt.
 1.2. Zusatzlektionen
@@ -6407,27 +6417,31 @@ ist in Anhang 1 geregelt.
 1
 Als Zusatzlektionen gelten Lektionen, welche die Lehrperson zusätzlich
 zu einem Vollpensum unterrichtet. An verschiedenen Schulen erteilte Pensen werden für die Berechnung des Vollpensums addiert.
-
-)
-
-1
-
-§ 371 Fassung vom 20. Juni 2011.
-
-117
-
-126.3
+2
 Zusatzlektionen werden nach Möglichkeit im nächsten Schulhalbjahr
 oder im folgenden Schuljahr kompensiert. Sofern eine Kompensation nicht
 möglich ist, werden die Zusatzlektionen entschädigt.
-
-2
-
 § 373. Entschädigung der Zusatzlektionen von Lehrpersonen an der
 Volksschule
 Die Entschädigung für Lektionen, die das Pflichtpensum von 29 Lektionen
 übersteigen, beträgt pro Lektion 1/29 des individuellen Lohnes inklusive
 Teuerungszulage. Dazu kommt der Anteil des 13. Monatslohnes.
+
+)
+)
+)
+
+1
+2
+3
+
+§ 368 aufgehoben am 24. Oktober 2022.
+§ 369 Sachüberschrift Fassung vom 24. Oktober 2022.
+§ 371 Fassung vom 20. Juni 2011.
+
+117
+
+126.3
 § 374. …1)
 § 375. Beschränkung der Zusatzlektionen
 Den Lehrpersonen dürfen grundsätzlich höchstens 3 Zusatzlektionen zugeteilt werden. Lektionen an andern Schulen gelten ebenfalls als Zusatzlektionen. In zwingenden Fällen kann das Departement für Bildung und Kultur Ausnahmen gestatten.
@@ -6475,7 +6489,7 @@ haben keine Geltung.
 Regelungen über Lohn und Rechtsstellung einzelner Kategorien von Lehrpersonen sind in Anhang 3 (§ 401 GAV) geregelt.
 
 c. Leistungen bei Krankheit, Unfall und Militärdienst
-§ 380. Abtretung von Versicherungs- und Ersatzansprüchen (§ 16 LBG)
+§ 380. Abtretung von Versicherungs- und Ersatzansprüchen2)
 Im Umfang der krankheits- oder unfallbedingten Fortzahlung des Lohnes
 durch die Schulgemeinden (§ 47 Abs. 1 StPG bzw. § 173 ff. GAV) gehen die
 Ansprüche der Lehrperson gegenüber einer staatlichen Sozialversicherung,
@@ -6499,10 +6513,13 @@ Die Entschädigung für Zusatzstunden, die vor dem 1. Februar 2005 geleistet wor
 (LehrerbesoldungsVO, KRB vom 17. Mai 1995; BGS 126.515.851.11).
 
 )
+)
 
 1
+2
 
 § 378 Absatz 1bis eingefügt am 8. Mai 2012.
+§ 380 Sachüberschrift Fassung vom 24. Oktober 2022.
 
 119
 
@@ -6547,29 +6564,6 @@ Kantonales Bezirkslehrerpatent
 
 Lehrbeauftragte4)
 
-Diplom gemäss Art. 19* des Reglementes über die
-Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I vom 26. August 19993)
-(ausgenommen sind Hauswirtschaftslehrerinnenund Arbeitslehrerinnenpatente)
-Sekundarstufenpatente oder Sonderpädagogikbzw. Heilpädagogik-Patente anderer Kantone
-Hauswirtschaftslehrerinnen- und Arbeitslehrerinnenpatent mit Präsenzstudium als Fachvertiefung
-von mindestens 100 Stunden
-Hauswirtschaftslehrerinnen- und Arbeitslehrerinnenpatent
-Hochschuldiplom oder kantonales Primarschulpatent
-Absolvierende der Studienvariante Quereinstieg
-
-20
-
-20
-20
-17
-18
-18
-
-Hochschulstudium ohne Abschluss oder Studie- 15
-rende
-Berufsausbildung oder Maturität
-12
-
 )
 )
 )
@@ -6579,10 +6573,32 @@ Berufsausbildung oder Maturität
 2
 3
 
+Diplom gemäss Art. 19* des Reglementes über die
+Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I vom 26. August 19993)
+(ausgenommen sind Hauswirtschaftslehrerinnenund Arbeitslehrerinnenpatente)
+Sekundarstufenpatente oder Sonderpädagogikbzw. Heilpädagogik-Patente anderer Kantone
+Hauswirtschaftslehrerinnen- und Arbeitslehrerinnenpatent mit Präsenzstudium als Fachvertiefung
+von mindestens 100 Stunden
+Hauswirtschaftslehrerinnen- und Arbeitslehrerinnenpatent
+Hochschuldiplom oder kantonales Primarschulpatent
+Absolvierende der Studienvarianten «Quereinstieg» oder «BachelorPlus/MasterPlus»
+Hochschulstudium ohne Abschluss oder Studierende
+Berufsausbildung oder Maturität
+
+20
+
+20
+20
+17
+18
+18
+15
+12
+
 § 384 Fassung vom 20. Juni 2011.
 EDK Rechtssammlung 4.2.2.4.
 EDK Rechtssammlung 4.2.2.4.
-§ 384 Absatz 1 Kategorie «Lehrbeauftragte» Fassung vom 31. Mai 2022.
+§ 384 Absatz 1 Kategorie «Lehrbeauftragte» Fassung vom 4. Juli 2023.
 
 121
 
@@ -6693,6 +6709,21 @@ Arbeitslehrerinnenpatent
 
 Lehrbeauftragte2)
 
+Kantonales Kindergärtnerinnendiplom
+
+17
+
+Hochschuldiplom
+
+15
+
+Absolvierende der Studienvarianten «Querein- 15
+stieg» oder «BachelorPlus/MasterPlus»
+Hochschulstudium ohne Abschluss
+12
+oder Studierende
+Berufsausbildung oder Maturität
+9
 4
 
 )
@@ -6703,29 +6734,10 @@ Lehrbeauftragte2)
 2
 3
 
-Kantonales Kindergärtnerinnendiplom
-
-17
-
-Hochschuldiplom
-
-15
-
-Absolvierende der Studienvariante Quereinstieg
-
-15
-
-Hochschulstudium ohne Abschluss
-oder Studierende
-Berufsausbildung oder Maturität
-
-12
-9
-
 …3)
 
 EDK Rechtssammlung 4.2.2.3.
-§ 384 Absatz 3 Kategorie «Lehrbeauftragte» Fassung vom 31. Mai 2022.
+§ 384 Absatz 3 Kategorie «Lehrbeauftragte» Fassung vom 4. Juli 2023.
 § 384 Absatz 4 aufgehoben am 26. Juni 2012.
 
 123
@@ -6746,13 +6758,14 @@ Kantonales Kindergärtnerinnendiplom
 
 Lehrbeauftragte2)
 
-Hochschuldiplom oder kantonales Primarschulpa- 15
-tent
-Absolvierende der Studienvariante Quereinstieg
-15
-Hochschulstudium ohne Abschluss oder Studie- 12
-rende
+Hochschuldiplom oder kantonales Primarschulpatent
+Absolvierende der Studienvarianten «Quereinstieg» oder «BachelorPlus/MasterPlus»
+Hochschulstudium ohne Abschluss oder Studierende
 Berufsausbildung oder Maturität
+
+15
+15
+12
 9
 
 Lehrpersonen und Lehrbeauftragte für den pädagogisch-therapeutischen
@@ -6794,7 +6807,7 @@ und die Teuerungszulage.
 124
 
 EDK Rechtssammlung 4.2.2.3.
-§ 384 Absatz 5 Kategorie «Lehrbeauftragte» Fassung vom 31. Mai 2022.
+§ 384 Absatz 5 Kategorie «Lehrbeauftragte» Fassung vom 4. Juli 2023.
 EDK Rechtssammlung 4.2.2.5.
 § 385 Fassung vom 20. Juni 2011.
 
@@ -7147,28 +7160,32 @@ a. Arbeitszeit und Urlaub
 1a. Arbeitszeit
 § 412. Schuljahr
 1
-Das Schuljahr umfasst 38 Unterrichtswochen.
+Das Schuljahr umfasst 38 Unterrichtswochen bei 52 Kalenderwochen und
+39 Unterrichtswochen bei 53 Kalenderwochen (§ 7 Abs. 2 Mittelschulgesetz).2)
 2
 Die Weihnachtsferien sind Teil der unterrichtsfreien Zeit und dauern zwei
 Wochen.
 3
 Das Departement für Bildung und Kultur legt den Zeitpunkt fest.
-§ 412bis. 2) Gesamtarbeitsleistung
-Die jährliche Gesamtarbeitsleistung der Lehrpersonen entspricht grundsätzlich jener der übrigen Arbeitnehmenden des Kantons. Die Wochenarbeitszeit der Lehrpersonen wird jedoch mit Rücksicht auf die unterschiedliche Belastung während und ausserhalb der Unterrichtswochen nicht expli1
+§ 412bis. 3) Gesamtarbeitsleistung
+Die jährliche Gesamtarbeitsleistung der Lehrpersonen entspricht grundsätzlich jener der übrigen Arbeitnehmenden des Kantons. Die Wochenar1
 
+)
 )
 )
 
 1
 2
+3
 
 132
 
 § 409 Absatz 2 Fassung vom 15. Dezember 2020.
+§ 412 Absatz 1 Fassung vom 24. Oktober 2022.
 § 412bis eingefügt am 9. Mai 2011.
 
 126.3
-zit festgesetzt. Die zeitliche Mehrbelastung wird in der unterrichtsfreien
+beitszeit der Lehrpersonen wird jedoch mit Rücksicht auf die unterschiedliche Belastung während und ausserhalb der Unterrichtswochen nicht explizit festgesetzt. Die zeitliche Mehrbelastung wird in der unterrichtsfreien
 Arbeitszeit ausgeglichen.
 2
 Die Arbeitszeit gliedert sich in
@@ -7412,17 +7429,7 @@ b. Löhne und Lohnnebenleistungen
 § 425.1) Einreihung
 Die Einreihung der Lehrpersonen, Lehrbeauftragten und Stellvertretenden
 ist in den §§ 442 – 444 geregelt.
-§ 426. Anrechnung von Schuldienst
-1
-
-Für die Entlöhnung wird folgender Schuldienst angerechnet:
-
-a) Schuldienst an andern Schulen, auch ausserkantonalen, in der Regel
-vom Zeitpunkt an, da eine Lehrperson die solothurnische Lehrberechtigung erworben hat;
-b) Stellvertretungen an einer öffentlichen solothurnischen Schule sowie
-die Dienstzeit an einer staatlichen oder staatlich anerkannten solothurnischen Anstalt, wenn sie zusammen wenigstens ein Schuljahr ergeben.
-2
-Im Einzelfall entscheidet das Departement für Bildung und Kultur.
+§ 426. …2)
 § 427. Berechnung der Dienstjahre
 Bei der Berechnung der Dienstjahre wird Schuldienst von weniger als einem halben Jahr nicht berücksichtigt. Schuldienst von einem halben Jahr
 und mehr gilt als ein ganzes Dienstjahr.
@@ -7432,19 +7439,22 @@ am 1. August und endigt am folgenden 31. Januar, jener für das zweite
 Schulhalbjahr beginnt am 1. Februar und endigt am 31. Juli.
 1.2. Zusatzlektionen
 § 429. Grundsatz
-1
 Als Zusatzlektionen gelten Lektionen, welche eine Lehrperson zusätzlich
 zu einem Vollpensum unterrichtet. An verschiedenen Schulen erteilte Pensen werden für die Berechnung des Vollpensums addiert.
 2
 Zusatzlektionen werden nach Möglichkeit im nächsten Schulhalbjahr
 oder im folgenden Schuljahr kompensiert. Sofern eine Kompensation nicht
 möglich ist, werden die Zusatzlektionen entschädigt.
+1
 
+)
 )
 
 1
+2
 
 § 425 Fassung vom 20. Juni 2011.
+§ 426 aufgehoben am 24. Oktober 2022.
 
 137
 
@@ -7859,13 +7869,15 @@ a. Arbeitszeit und Urlaub
 1. Arbeitszeit
 § 463. Schuljahr
 1
-Das Schuljahr umfasst 38 Unterrichtswochen.
+Das Schuljahr umfasst 38 Unterrichtswochen bei 52 Kalenderwochen und
+39 Unterrichtswochen bei 53 Kalenderwochen (§ 20 Abs. 1 Gesetz über die
+Berufsbildung).1)
 2
 Die Weihnachtsferien sind Teil der unterrichtsfreien Zeit und dauern zwei
 Wochen.
 3
 Das Departement für Bildung und Kultur legt den Zeitpunkt fest.
-§ 463bis.1) Gesamtarbeitszeit
+§ 463bis.2) Gesamtarbeitszeit
 Die jährliche Gesamtarbeitszeit der Lehrpersonen entspricht grundsätzlich jener der übrigen Arbeitnehmenden des Kantons. Die Wochenarbeitszeit der Lehrpersonen wird jedoch mit Rücksicht auf die unterschiedliche
 Belastung während und ausserhalb der Unterrichtswochen nicht explizit
 festgesetzt. Die zeitliche Mehrbelastung wird in der unterrichtsfreien Arbeitszeit ausgeglichen.
@@ -7875,11 +7887,14 @@ a) Unterricht, definiert durch die Lektionenzahl pro Woche;
 1
 
 )
+)
 
 1
+2
 
 146
 
+§ 463 Absatz 1 Fassung vom 24. Oktober 2022.
 § 463bis eingefügt am 9. Mai 2011.
 
 126.3
@@ -8123,15 +8138,7 @@ b. Löhne und Lohnnebenleistungen
 § 482.1) Einreihung
 Die Einreihung der Lehrpersonen, Lehrbeauftragten und Stellvertretenden
 ist in den §§ 498 - 500 geregelt.
-§ 483. Anrechnung von Schuldienst
-1
-Für die Entlöhnung wird folgender Schuldienst angerechnet:
-a) Schuldienst an andern Schulen, auch ausserkantonalen, in der Regel
-vom Zeitpunkt an, da eine Lehrperson die solothurnische Lehrberechtigung erworben hat;
-b) Stellvertretungen an einer öffentlichen solothurnischen Schule sowie
-die Dienstzeit an einer staatlichen oder staatlich anerkannten solothurnischen Anstalt, wenn sie zusammen wenigstens ein Schuljahr ergeben.
-2
-Im Einzelfall entscheidet das Departement für Bildung und Kultur.
+§ 483. …2)
 § 484. Berechnung der Dienstjahre
 Bei der Berechnung der Dienstjahre wird Schuldienst von weniger als einem halben Jahr nicht berücksichtigt. Schuldienst von einem halben Jahr
 und mehr gilt als ein ganzes Dienstjahr.
@@ -8141,10 +8148,13 @@ am 1. August und endigt am folgenden 31. Januar, jener für das zweite
 Schulhalbjahr beginnt am 1. Februar und endigt am 31. Juli.
 
 )
+)
 
 1
+2
 
 § 482 Fassung vom 20. Juni 2011.
+§ 483 aufgehoben am 24. Oktober 2022.
 
 151
 
@@ -8523,6 +8533,8 @@ Bst. d);
 30. August 2022 am 1. September 2022;
 24. Oktober 2022 am 1. November 2022;
 31. Januar 2023 am 1. Januar 2023;
-28. März 2023 am 1. April 2023.
+28. März 2023 am 1. April 2023;
+24. Oktober 2022 am 1. August 2023;
+4. Juli 2023 am 1. August 2023.
 
 161
