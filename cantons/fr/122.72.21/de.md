@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Verordnung über die Einreihung der Funktionen des Staatspersonals"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/230999/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231295/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.72.21
 Verordnung über die Einreihung der Funktionen des
 Staatspersonals
-vom 29.11.2022 (Fassung in Kraft getreten am 01.01.2023)
+vom 29.11.2022 (Fassung in Kraft getreten am 01.08.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Reglement vom 17. Dezember 2002 über das Staatspersonal
@@ -1073,9 +1073,15 @@ Spezialisierte Polizei-Offizierin/Spezialisierter Polizei-Offizier
 
 24–26
 
+2 30 460
+
+Stellvertretende Kommissariatschefin/Stellvertretender Kommissariatschef
+
+24–25
+
 2 30 470
 
-Chef/in des Kommissariats
+Kommissariatschefin/Kommissariatschef
 
 26–28
 
@@ -3237,36 +3243,68 @@ Betriebsleiter/in
 
 Status
 
-Personnel de l'Etat, classification des fonctions – O
-
 122.72.21
 
+Personnel de l'Etat, classification des fonctions – O
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 29.11.2022
+06.07.2023
+06.07.2023
 
 Berührtes Element
 Erlass
+Art. A2-10 Abs. 1,
+Tabelle, "2 30 460"
+Art. A2-10 Abs. 1,
+Tabelle, "2 30 470" /
+"Funktionen"
 
 Änderungstyp
 Grunderlass
+eingefügt
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.01.2023
 2022_122
+01.08.2023
+2023_066
+
+geändert
+
+01.08.2023
+
+2023_066
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. A2-10 Abs. 1,
+Tabelle, "2 30 460"
+Art. A2-10 Abs. 1,
+Tabelle, "2 30 470" /
+"Funktionen"
 
 Änderungstyp
 Grunderlass
+eingefügt
 
 Beschluss
 29.11.2022
-
-28
+06.07.2023
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.01.2023
 2022_122
+01.08.2023
+2023_066
+
+geändert
+
+06.07.2023
+
+01.08.2023
+
+28
+
+2023_066

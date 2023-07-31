@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Verordnung über die Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/230999/fr"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231295/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.72.21
 Ordonnance relative à la classification des fonctions du
 personnel de l'Etat
-du 29.11.2022 (version entrée en vigueur le 01.01.2023)
+du 29.11.2022 (version entrée en vigueur le 01.08.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu le règlement du 17 décembre 2002 du personnel de l'Etat (RPers);
@@ -1004,6 +1004,12 @@ Officier/ière spécialisé/e
 
 24–26
 
+2 30 460
+
+Sous-chef/fe de commissariat
+
+24–25
+
 2 30 470
 
 Chef/fe de commissariat
@@ -1100,12 +1106,6 @@ Officier/ière spécialisé/e
 
 24–26
 
-2 35 470
-
-Chef/fe de secteur
-
-24–26
-
 11
 
 122.72.21
@@ -1116,6 +1116,12 @@ Codes
 Fonctions
 
 Classes
+
+2 35 470
+
+Chef/fe de secteur
+
+24–26
 
 2 35 490
 
@@ -1179,10 +1185,11 @@ Chef/fe de division
 Sécurité civile et militaire (SCM)
 
 Art. A2-13
-1
 La classification des fonctions du personnel de l'Etat du domaine «Sécurité
 – Justice» est la suivante pour le sous-domaine «Sécurité civile et militaire
 (SCM)»:
+1
+
 Codes
 
 Fonctions
@@ -1223,14 +1230,6 @@ Enseignant/e primaire 1H–2H
 
 m
 
-3 10 030
-
-Enseignant/e d'activités créatrices
-
-16
-
-m
-
 12
 
 122.72.21
@@ -1243,6 +1242,14 @@ Fonctions
 Classes
 
 Statut
+
+3 10 030
+
+Enseignant/e d'activités créatrices
+
+16
+
+m
 
 3 10 050
 
@@ -1290,11 +1297,11 @@ Classes Statut
 
 18–22
 
-m
-
 3 20 060 Educateur/trice spécialisé/e
 
 18
+
+m
 
 3 20 070 Enseignant/e de classe de soutien CO
 
@@ -3093,38 +3100,68 @@ Adoption
 Elément touché
 
 29.11.2022
+06.07.2023
 
 Acte
+Art. A2-10 al. 1, Tableau, "2 30 460"
+Art. A2-10 al. 1, Tableau, "2 30 470" /
+"Fonctions"
+
+06.07.2023
 
 Type de
 modification
 acte de base
+introduit
 
 Entrée en
 vigueur
 01.01.2023
+01.08.2023
 
 Source (ROF depuis 2002)
 
-Entrée en
-vigueur
-01.01.2023
+modifié
+
+01.08.2023
+
+2023_066
 
 Source (ROF depuis 2002)
+
+2023_066
 
 2022_122
+2023_066
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. A2-10 al. 1, Tableau, "2 30 460"
+Art. A2-10 al. 1, Tableau, "2 30 470" /
+"Fonctions"
 
 Type de
 modification
 acte de base
+introduit
 
 Adoption
 29.11.2022
+06.07.2023
+
+Entrée en
+vigueur
+01.01.2023
+01.08.2023
+
+modifié
+
+06.07.2023
+
+01.08.2023
 
 27
 
 2022_122
+2023_066
