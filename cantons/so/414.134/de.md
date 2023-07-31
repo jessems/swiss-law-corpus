@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.134"
 title: "Verordnung über die Erteilung des Fachmittelschulausweises an kantonalen Fachmittelschulen"
 lang: "de"
-version: "2021-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.134/versions/5140/show_as_json"
+version: "2023-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.134/versions/5392/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16336"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Erteilung des Fachmittelschulausweises an kantonalen Fachmi
 
 (Prüfungsverordnung für die Abschlussprüfungen der Fachmittelschule FMS)
 
-Vom 10.05.2004 (Stand 01.08.2021)
+Vom 10.05.2004 (Stand 01.08.2023)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -41,7 +41,7 @@ beschliesst
 
 <sup>2</sup> Schüler und Schülerinnen, welche die Prüfung nicht bestanden haben, können diese einmal wiederholen, nachdem sie grundsätzlich den Unterricht des letzten Schuljahres noch einmal besucht haben. Über Dispensationen entscheidet die Schulleitung der Fachmittelschule.\*
 
-<sup>3</sup> Im Falle einer Wiederholung der Prüfung kann eine weitere selbstständige Abschlussarbeit auf Wunsch des Kandidaten oder der Kandidatin eingereicht werden. Wird dies nicht gewünscht, so zählt die Note der bereits eingereichten Abschlussarbeit.
+<sup>3</sup> Schüler und Schülerinnen können bei nicht bestandener Prüfung im Falle einer Wiederholung eine weitere selbstständige Arbeit mit engem Bezug zum gewählten Berufsfeld einreichen. Reichen sie keine weitere selbstständige Arbeit ein, zählt die Note der bereits eingereichten Arbeit.\*
 
 <sup>4</sup> Wer zweimal eine Abschlussprüfung der Fachmittelschule nicht bestanden hat, wird zu keiner weiteren Abschlussprüfung der Fachmittelschule zugelassen.
 
@@ -64,7 +64,7 @@ beschliesst
 - i)\* Für das Berufsfeld Gesundheit: Biologie sowie Ethik / Philosophie;
 - j)\* Für das Berufsfeld Pädagogik: Bildnerisches Gestalten und Kunst sowie Naturwissenschaftliche Phänomene;
 - k)\* Für das Berufsfeld Soziale Arbeit: Wirtschaft und Recht sowie Psychologie;
-- l)\* selbstständige Arbeit.
+- l)\* selbstständige Arbeit mit engem Bezug zum gewählten Berufsfeld.
 
 <sup>2</sup> Die Leistungen in den Fächern gemäss Absatz 1 werden in ganzen und halben Noten ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.\*
 
@@ -270,6 +270,8 @@ GS 99, 116
 | 27.04.2021 | 01.08.2021 | § 16 Abs. 2 | eingefügt | GS 2021, 15 |
 | 27.04.2021 | 01.08.2021 | § 19 | aufgehoben | GS 2021, 15 |
 | 14.09.2021 | 01.08.2021 | § 23<sup>bis</sup> | eingefügt | GS 2021, 35 |
+| 30.05.2023 | 01.08.2023 | § 3 Abs. 3 | geändert | GS 2023, 19 |
+| 30.05.2023 | 01.08.2023 | § 5 Abs. 1, l) | geändert | GS 2023, 19 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -277,6 +279,7 @@ GS 99, 116
 |---|---|---|---|---|
 | Erlass | 10.05.2004 | 01.08.2004 | Erstfassung | GS 99, 116 |
 | § 3 Abs. 2 | 12.05.2009 | 01.08.2009 | geändert | - |
+| § 3 Abs. 3 | 30.05.2023 | 01.08.2023 | geändert | GS 2023, 19 |
 | § 5 | 12.05.2009 | 01.08.2009 | totalrevidiert | - |
 | § 5 Abs. 1 | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
 | § 5 Abs. 1, e) | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
@@ -286,6 +289,7 @@ GS 99, 116
 | § 5 Abs. 1, j) | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
 | § 5 Abs. 1, k) | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
 | § 5 Abs. 1, l) | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
+| § 5 Abs. 1, l) | 30.05.2023 | 01.08.2023 | geändert | GS 2023, 19 |
 | § 5 Abs. 2 | 27.04.2021 | 01.08.2021 | eingefügt | GS 2021, 15 |
 | § 6 | 12.05.2009 | 01.08.2009 | totalrevidiert | - |
 | § 6 Abs. 1 | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
