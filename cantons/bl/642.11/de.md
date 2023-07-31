@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "642.11"
 title: "Verordnung für die Sekundarschule"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/221960/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231284/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2043"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 für die Sekundarschule
-Vom 13. Mai 2003 (Stand 1. August 2022)
+Vom 13. Mai 2003 (Stand 1. August 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -915,8 +915,8 @@ q.
 den Erlass von Reglementen für die Schulen nach Rücksprache mit dem
 Schulträger;
 r. * …
-s.
-die Festlegung der Leitungszeit der Schulleitungen und deren Überprüfung.
+s. * die Festlegung der Leitungszeit der Schulleitungen und der Arbeitszeit
+der Schulsekretariate und deren Überprüfung.
 3
 Über Ausnahmen in Bezug auf Regelungen in dieser Verordnung entscheidet
 das Amt für Volksschulen auf Antrag der Schulleitung, bzw. des Schulrats. *
@@ -2203,6 +2203,16 @@ eingefügt
 
 GS 2021.111
 
+17.01.2023
+
+01.08.2023
+
+§ 51 Abs. 2, lit. s.
+
+geändert
+
+GS 2023.006
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
@@ -3205,6 +3215,16 @@ wg. GS 2014.073
 aufgehoben
 
 GS 2021.058
+
+§ 51 Abs. 2, lit. s.
+
+17.01.2023
+
+01.08.2023
+
+geändert
+
+GS 2023.006
 
 § 51 Abs. 3
 
