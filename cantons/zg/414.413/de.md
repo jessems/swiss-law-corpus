@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.413"
 title: "Reglement über die Studiengänge der Pädagogischen Hochschule Zug"
 lang: "de"
-version: "2022-09-01"
-source: "https://www.lexfind.ch/tolv/227520/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/243714/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21537"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Reglement
 über die Studiengänge der Pädagogischen Hochschule Zug
 (Studienreglement, StuR)
-Vom 14. Juni 2013 (Stand 1. September 2022)
+Vom 14. Juni 2013 (Stand 1. August 2023)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 gestützt auf § 8 Abs. 2 Bst. c des Gesetzes über die Pädagogische Hochschule Zug vom 28. Februar 20131),
@@ -36,17 +36,11 @@ das Studienreglement.
 § 2
 Ausbildungsziele
 1
-Der Studiengang Kindergarten/Unterstufe führt zur Lehrbefähigung für die
-Schuljahre 1-5 der Primarstufe (gemäss Zählweise HarmoS-Konkordat). *
+Der Bachelorstudiengang Kindergarten/Unterstufe führt zur Lehrbefähigung für die Schuljahre 1-5 der Primarstufe (gemäss Zählweise HarmoSKonkordat). *
 2
-Der Studiengang Primarstufe führt zur Lehrbefähigung für die Schuljahre
-3-8 der Primarstufe (gemäss Zählweise HarmoS-Konkordat). *
-3
-Das Studienprogramm zur Stufenerweiterung führt zur Lehrbefähigung in
-einer zusätzlichen Stufe.
-4
-Das Studienprogramm zur Facherweiterung führt zur Erweiterung der
-Lehrbefähigung in einem zusätzlichen Fach. *
+Der Bachelorstudiengang Primarstufe führt zur Lehrbefähigung für die
+Schuljahre 3-8 der Primarstufe (gemäss Zählweise HarmoS-Konkordat). *
+
 1)
 
 BGS 414.41
@@ -56,8 +50,17 @@ GS 2013/026
 1
 
 414.413
+2a
+
+Der Masterstudiengang Sonderpädagogik (Vertiefungsrichtung Schulische Heilpädagogik) führt zur Lehrbefähigung als Schulische Heilpädagogin beziehungsweise Schulischer Heilpädagoge für alle Stufen, alle Schulformen und alle Bereiche von Entwicklungsbeeinträchtigungen. *
+3
+Das Studienprogramm zur Stufenerweiterung führt zur Lehrbefähigung in
+einer zusätzlichen Stufe.
+4
+Das Studienprogramm zur Facherweiterung führt zur Erweiterung der
+Lehrbefähigung in einem zusätzlichen Fach. *
 § 3
-Stufenprofil
+Profil *
 1
 Der Studiengang Kindergarten/Unterstufe bildet Studierende für den Unterricht in allen unterrichtsrelevanten Fächern und Fachbereichen aus. Das
 Fach Englisch kann fakultativ im Rahmen des Wahlstudiums studiert werden. *
@@ -77,6 +80,14 @@ e) eine Fremdsprache.
 4
 In der personalisierten und individualisierten Studienvariante ("pi") kann
 die zu belegende Fremdsprache von der Studienleitung vorgegeben werden. *
+5
+Der Studiengang Sonderpädagogik (Vertiefungsrichtung Schulische
+Heilpädagogik) bildet Studierende für die Erziehungs- und Bildungsarbeit
+mit Schülerinnen und Schülern mit besonderem Bildungsbedarf für die Tätigkeitsfelder der integrativen Förderung (IF), der integrativen Sonderschulung (IS) und der verstärkten Massnahmen aus. *
+
+2
+
+414.413
 § 4
 Informationspflicht
 1
@@ -90,11 +101,8 @@ Studierende
 Studierende der Pädagogischen Hochschule Zug sind:
 a) * die Studierenden des Studiengangs Kindergarten/Unterstufe;
 b) * die Studierenden des Studiengangs Primarstufe;
+b1) * die Studierenden des Studiengangs Sonderpädagogik (Vertiefungsrichtung Schulische Heilpädagogik);
 c) die Studierenden der Studienprogramme zur Stufen- und Facherweiterung.
-
-2
-
-414.413
 § 6
 Austauschstudierende der Pädagogischen Hochschule Zug
 1
@@ -117,7 +125,12 @@ ihre Studiengebühren.
 3
 Sie können Leistungsnachweise erbringen, haben aber keinen Anspruch
 auf die Ausstellung von Abschlusszeugnissen.
+
+3
+
+414.413
 4
+
 Der Status als Austauschstudentin oder –student ist auf zwei Semester beschränkt.
 
 3. Dozierende, Expertinnen und Experten sowie
@@ -133,14 +146,10 @@ a) * legen die Voraussetzungen und Anforderungen für das Modul fest;
 b) * entscheiden über Bestehen oder nicht Bestehen des Moduls.
 3
 Sie informieren die Studierenden über Abs. 2 Bst. a im Voraus. *
-
-3
-
-414.413
 § 9
-Bachelorprüfungen *
+Bachelor- und Masterprüfungen *
 1
-Die Dozierenden nehmen als Prüfende die Bachelorprüfungen ab. *
+Die Dozierenden nehmen als Prüfende die Bachelor- respektive Masterprüfungen ab. *
 2
 Sie bewerten in Absprache mit der jeweiligen Expertin oder dem jeweiligen Experten die von der Studentin oder dem Studenten erbrachte Leistung. *
 3
@@ -150,16 +159,18 @@ Bei Uneinigkeit richtet sich die Bewertung nach der Einschätzung der Expertin o
 § 10
 Einsetzung und Aufgabe
 1
-Die Leiterin oder der Leiter Ausbildung setzt die Expertinnen und Experten für die Bachelorprüfungen ein. *
+Die Leiterin oder der Leiter Ausbildung setzt die Expertinnen und Experten für die Bachelor- respektive Masterprüfungen ein. *
 2
 Als Expertin oder Experte kann eingesetzt werden:
 a) eine Dozentin oder ein Dozent einer Pädagogischen Hochschule;
-b) Praxislehrpersonen, Schulmentorinnen oder –mentoren;
+b) * Praxislehrpersonen, Schulmentorinnen oder -mentoren;
 c) eine oder ein fachlich ausgewiesene/r Expertin oder Experte.
 3
-Die Expertin oder der Experte wirkt an den Bachelorprüfungen mit und
-überwacht deren ordnungsgemässen Verlauf. *
+Die Expertin oder der Experte wirkt an den Bachelor- respektive Masterprüfungen mit und überwacht deren ordnungsgemässen Verlauf. *
 
+4
+
+414.413
 3.3. Prüfungskommission
 § 11
 Zusammensetzung und Wahl
@@ -175,10 +186,6 @@ Die Hochschulleitung wählt die Fachpersonen. *
 3
 Die Prüfungskommission konstituiert sich selbst und bestimmt aus ihrer
 Mitte die Präsidentin oder den Präsidenten. *
-
-4
-
-414.413
 § 12
 Entscheidbefugnisse
 1
@@ -191,35 +198,33 @@ d) * …
 e) * …
 ea) * allfällige Auflagen bei mangelnder Deutschkompetenz;
 f) * …
-g) * das Bestehen der Bachelorprüfungen und das Erteilen des entsprechenden Lehrdiploms.
+g) * das Bestehen der Bachelor- respektive Masterprüfungen und das Erteilen des entsprechenden Lehrdiploms.
 
 4. Zulassung zu einem Studiengang
 4.1. Voraussetzungen
 § 13
 Abschlüsse
 1
-Zum Studium an der Pädagogischen Hochschule Zug wird zugelassen, wer
-über einen der folgenden Abschlüsse verfügt:
+Zum Bachelorstudium an der Pädagogischen Hochschule Zug wird zugelassen, wer über einen der folgenden Abschlüsse verfügt: *
 a) eine gymnasiale Maturität;
-b) ein von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Lehrdiplom;
-c) * einen Bachelor-, Master- oder Lizentiatsabschluss einer Hochschule;
-d) * eine eidgenössische Berufsmaturität oder eine gesamtschweizerisch
-anerkannte Fachmaturität mit einer Ergänzungsprüfung gemäss dem
-Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen1);
-e) eine anerkannte Fachmaturität für das Berufsfeld Pädagogik.
-
-1)
-
-Rechtssammlung EDK, Reglement über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen vom 28. März 2019
-
 5
 
 414.413
-Die Zulassung zu den Studienprogrammen zur Fach- oder Stufenerweiterung setzt ein von der EDK anerkanntes Lehrdiplom für die Vorschulund/oder Primarstufe voraus2). *
+b)
+
+ein von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Lehrdiplom;
+c) * einen Bachelor-, Master- oder Lizentiatsabschluss einer Hochschule;
+d) * eine eidgenössische Berufsmaturität oder eine gesamtschweizerisch
+anerkannte Fachmaturität mit einer Ergänzungsprüfung gemäss dem
+Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen2);
+e) eine anerkannte Fachmaturität für das Berufsfeld Pädagogik.
+1a
+Zum Masterstudium an der Pädagogischen Hochschule Zug wird zugelassen, wer über ein von der EDK anerkanntes Lehrdiplom für den Unterricht
+in Regelklassen verfügt, das mindestens einem Bachelor-Abschluss entspricht. *
+2
+Die Zulassung zu den Studienprogrammen zur Fach- oder Stufenerweiterung setzt ein von der EDK anerkanntes Lehrdiplom für die Vorschulund/oder Primarstufe voraus3). *
 3
 …*
-2
-
 § 13a *
 Persönliche Voraussetzungen
 1
@@ -235,6 +240,17 @@ Bewerbern zusätzliche Auskünfte und Unterlagen verlangen.
 4
 Die Aufnahme in einen Studiengang der Pädagogischen Hochschule Zug
 wird verweigert, wenn die persönlichen Voraussetzungen fehlen.
+
+2)
+
+3)
+
+6
+
+Rechtssammlung EDK, Reglement über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen vom 28. März 2019
+Rechtssammlung EDK, Reglement über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen vom 28. März 2019
+
+414.413
 § 14
 Sprachnachweis
 1
@@ -248,22 +264,14 @@ Ausländische Vorbildung
 1
 Die Anerkennung von ausländischen Vorbildungen für die Zulassung zu
 einem Studiengang der Pädagogischen Hochschule Zug richtet sich nach
-den Empfehlungen der Rektorenkonferenz der Schweizer Universitäten.
+den Empfehlungen der Rektorenkonferenz der Schweizerischen Hochschulen. *
 § 16
 Anmeldung
 1
 Die Leiterin oder der Leiter Ausbildung legt die Anmeldetermine für die
 Studiengänge fest und publiziert sie.
-2)
-
-6
-
-Rechtssammlung EDK, Reglement über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen vom 28. März 2019
-
-414.413
-Der Anmeldung sind sämtliche für die Zulassung erforderlichen Unterlagen beizulegen, namentlich der Lebenslauf sowie Nachweise über Ausbildungs- und Studienabschlüsse. Es können zusätzliche Unterlagen einverlangt werden.
 2
-
+Der Anmeldung sind sämtliche für die Zulassung erforderlichen Unterlagen beizulegen, namentlich der Lebenslauf sowie Nachweise über Ausbildungs- und Studienabschlüsse. Es können zusätzliche Unterlagen einverlangt werden.
 § 17
 Wartefrist
 1
@@ -282,28 +290,44 @@ Der Rektor oder die Rektorin entscheidet über die Zulassung der Studierenden.
 Die Immatrikulation der Studierenden, welche die Zulassungsvoraussetzungen erfüllen, erfolgt mit dem Vorliegen der zur Zulassung erforderlichen
 Unterlagen sowie der Zeugnisse im Original.
 
+7
+
+414.413
 4.2. Aufnahme
 4.2.1. … *
 § 19
 Grundsatz
 1
-Bewerberinnen und Bewerber, welche nicht über die erforderlichen Ausbildungsabschlüsse gemäss § 13 verfügen, werden zum Studium zugelassen,
-wenn sie das Aufnahmeverfahren mit Aufnahmeprüfung oder das Aufnahmeverfahren sur Dossier1) bestehen. *
+Bewerberinnen und Bewerber, welche nicht über die erforderlichen Ausbildungsabschlüsse gemäss § 13 Abs. 1 verfügen, werden zum Bachelorstudium zugelassen, wenn sie das Aufnahmeverfahren mit Aufnahmeprüfung
+oder das Aufnahmeverfahren sur Dossier4) bestehen. *
 2
 Die Rektorin oder der Rektor kann bestandene, äquivalente Aufnahmeverfahren anderer Pädagogischen Hochschulen anerkennen.
-
-1)
-
-Rechtssammlung EDK 4.2.2.3. Art. 5 Abs. 2 Bst. c
-
-7
-
-414.413
+3
 Bewerberinnen und Bewerber werden zur personalisierten und individualisierten Studienvariante ("pi") zugelassen, wenn sie die Voraussetzungen gemäss § 13 Abs. 1 erfüllen oder wenn sie das Aufnahmeverfahren mit Aufnahmeprüfung oder das Aufnahmeverfahren sur Dossier und zusätzlich das
 Aufnahmeverfahren für die personalisierte und individualisierte Studienvariante ("pi") bestehen. Näheres regeln die Ausführungsbestimmungen zum
 Studienreglement. *
-3
+4
+Bewerberinnen und Bewerber, welche nicht über den erforderlichen Ausbildungsabschluss gemäss § 13 Abs. 1a verfügen, werden zum Masterstudium zugelassen, wenn sie: *
+a) über ein Diplom in Logopädie oder Psychomotorik, das mindestens einem Bachelor-Abschluss entspricht, oder einen Bachelor-Abschluss in
+einem verwandten Studienbereich, insbesondere Erziehungswissenschaften, Sozialpädagogik, Sonderpädagogik, Psychologie oder Ergotherapie, verfügen; und
+b) theoretische und praktische Zusatzleistungen im Bereich Ausbildung
+für den Unterricht in der Regelschule erbringen.
+5
+Zum Masterstudium zugelassen werden können auch Personen, die: *
+a) im Rahmen eines integrierten Studiengangs für das Lehrdiplom der
+Sekundarstufe I den Bachelor-Abschluss erlangt haben, oder bereits
+über ein Diplom in Sonderpädagogik (Vertiefungsrichtung
+Heilpädagogische Früherziehung) verfügen; und
+b) theoretische und/oder praktische Zusatzleistungen im Bereich Ausbildung für den Unterricht in der Regelschule erbringen.
+Näheres regeln die Ausführungsbestimmungen zum Studienreglement.
 
+4)
+
+8
+
+Rechtssammlung EDK 4.2.2.3. Art. 5 Abs. 2 Bst. c
+
+414.413
 4.2.1a Aufnahmeverfahren mit Aufnahmeprüfung *
 § 20
 Teilnahme und Anmeldung
@@ -329,9 +353,6 @@ das Aufnahmeverfahren. *
 4
 …*
 
-8
-
-414.413
 4.2.2. … *
 § 22
 Aufnahmegespräch
@@ -344,7 +365,12 @@ Aufnahmeprüfung
 1
 Die Aufnahmeprüfung orientiert sich an den Richtlinien der EDK für die
 Umsetzung der Fachmaturität im Berufsfeld Pädagogik.
+
+9
+
+414.413
 2
+
 Sie besteht aus Prüfungen in folgenden Prüfungsbereichen: *
 a) * Erstsprache (Deutsch);
 b) * Zweitsprache (Englisch oder Französisch);
@@ -367,10 +393,7 @@ a) * Notendurchschnitt über alle Prüfungsbereiche hinweg mindestens 4;
 b) * nicht mehr als zwei Prüfungsbereiche mit Noten unter 4;
 c) * nicht mehr als gesamthaft ein Notenpunkt unter 4;
 d) * Erst- und Zweitsprache je mindestens Note 4.
-
-9
-
-414.413
+2
 Ist die Aufnahmeprüfung nicht bestanden, kann sie in der Nachprüfungswoche oder im folgenden Jahr wiederholt werden. Dabei gelten folgende
 Regelungen: *
 a) * Es müssen innerhalb des nicht bestandenen Prüfungsbereichs oder der
@@ -384,14 +407,18 @@ Hochschule Zug oder an einer anderen Pädagogischen Hochschule nicht bestanden, 
 …*
 4
 …*
+
+10
+
+414.413
 5
+
 Die Abmeldung von der Aufnahmeprüfung muss begründet werden und
 bis spätestens vier Wochen vor der Prüfung erfolgen. Bleibt eine Bewerberin oder ein Bewerber ohne rechtzeitige Angabe wichtiger Gründe einem
 Prüfungstermin fern, gilt die gesamte Aufnahmeprüfung als nicht bestanden. Wird die Abmeldung mit einer Krankheit begründet, ist ein Arztzeugnis vorzulegen.
 6
 Teilnehmende, die unerlaubte Hilfsmittel verwenden oder sich anderweitig
 unrechtmässige Vorteile verschaffen, haben die Aufnahmeprüfung nicht bestanden.
-2
 
 4.2.4. … *
 § 25
@@ -406,10 +433,8 @@ Besuch des Vorbereitungskurses verpflichtet. *
 Die Anmeldung für den Vorbereitungskurs ist verbindlich und verpflichtet
 zur Einhaltung der geltenden Erlasse und Weisungen.
 
-10
-
-414.413
-4.2.2a Aufnahme sur Dossier *
+4.2.5. Aufnahme sur Dossier *
+4.2.2a … *
 § 25a *
 Teilnahme und Anmeldung *
 1
@@ -422,6 +447,10 @@ Umfang von mindestens 300 Stellenprozenten; dieser Umfang kann
 auf Berufstätigkeiten im Zeitraum von maximal 7 Jahren verteilt sein.
 2
 Der Anmeldung sind sämtliche erforderlichen Unterlagen gemäss Anmeldeformular beizulegen. Es können zusätzliche Unterlagen einverlangt werden. *
+
+11
+
+414.413
 § 25b *
 Verfahren *
 1
@@ -449,9 +478,6 @@ nicht bestanden bzw. die Wiederholung nicht angetreten haben, können
 nicht mehr sur Dossier aufgenommen werden.
 5
 Während einer Wartefrist nach nicht bestandener Aufnahmeprüfung gemäss § 24 Abs. 2a kann nicht zum Aufnahmeverfahren sur Dossier angetreten werden. *
-11
-
-414.413
 § 25d *
 Ausschluss vom Verfahren
 1
@@ -460,26 +486,115 @@ Pädagogischen Hochschule nicht bestanden haben, werden an der Pädagogischen Ho
 2
 Studierende, die unter Angabe falscher Tatsachen sur Dossier aufgenommen wurden, werden vom Studium ausgeschlossen.
 
+12
+
+414.413
+4.2.6 Aufnahme mit Zusatzleistungen *
+§ 25e *
+Umfang und Zeitpunkt der Zusatzleistungen
+1
+Die Zusatzleistungen für die Zulassung zum Studium der Sonderpädagogik umfassen 30 bis 60 ECTS-Punkte beziehungsweise 900 bis 1800
+Arbeitsstunden und richten sich nach Ziff. 2.2 der Richtlinien für den
+Vollzug des Reglements über die Anerkennung der Diplome im Bereich der
+Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung
+und Vertiefungsrichtung Schulische Heilpädagogik)5).
+2
+Den Inhaberinnen und Inhabern eines Bachelor-Diploms, das im Rahmen
+des Studiums zur Lehrperson für die Sekundarstufe I erworben wurde, können bereits erworbene Kreditpunkte für Didaktiken und Unterrichtspraxis
+angerechnet werden. Die Zusatzleistungen für die Zulassung zum Studium
+der Sonderpädagogik können in diesem Fall auf insgesamt weniger als 30
+ECTS-Punkte reduziert werden.
+3
+Art und Umfang der Zusatzleistungen werden von der Pädagogischen
+Hochschule Zug zusammen mit der Ausbildungsinstitution, welche die Zusatzleistungen anbietet, individuell festgelegt.
+4
+Studierende, welche Zusatzleistungen erbringen müssen, können mit Auflagen zum Studium zugelassen werden. Die Zusatzleistungen müssen vor
+dem Abschluss des Studiums erbracht werden.
+
 5. Studium
 § 26
-Struktur
+Struktur der Bachelorstudiengänge *
 1
-Die Studiengänge der Pädagogischen Hochschule Zug gliedern sich: *
-a) * in ein Basisstudium;
-b) * in ein Vertiefungsstudium.
-2
-Das Basisstudium dient dem Erwerb grundlegender Kompetenzen für das
-Unterrichten in den einzelnen Fächern. *
+Die Bachelorstudiengänge der Pädagogischen Hochschule Zug gliedern
+sich in: *
 a) * …
+a1) * bildungs- und sozialwissenschaftliche Studienanteile;
 b) * …
+b1) * fachlich-fachdidaktische Studienanteile;
+c) * interdisziplinäre bzw. übergreifende Studienanteile;
+d) * berufspraktische Studienanteile.
+2
+…*
 2a
-Das Vertiefungsstudium dient der Kompetenzerweiterung mit individueller Schwerpunktsetzung. *
+…*
+
+5)
+
+Rechtssammlung EDK Ziff. 4.2.2.2.1. Art. 5 Abs. 2 Bst. c
+
+13
+
+414.413
+2b
+
+Die bildungs- und sozialwissenschaftlichen Studienanteile dienen dem
+berufsspezifischen Kompetenzerwerb in den Bereichen Pädagogik, Psychologie, Soziologie und Heilpädagogik. *
+2c
+Die fachlich-fachdidaktischen Studienanteile dienen dem berufsspezifischen Kompetenzerwerb in den Fächern der jeweiligen Schulstufen. *
+2d
+Die interdisziplinären bzw. übergreifenden Studienanteile fördern überfachliche und fächerverbindende Perspektiven sowie das wissenschaftliche
+Arbeiten. *
+2e
+Die berufspraktischen Studienanteile dienen der Kompetenzerweiterung
+im Sinne der Anwendung auf das berufspraktische Handeln. *
 3
 …*
 4
-Die Studiengänge werden mit dem Bachelorabschluss beendet. *
+Die Bachelorstudiengänge werden mit dem Bachelorabschluss beendet. *
 5
-Das Studium umfasst 180 ECTS-Punkte. *
+Das Bachelorstudium umfasst 180 ECTS-Punkte. *
+§ 26a *
+Struktur des Masterstudiengangs
+1
+Der Masterstudiengang der Pädagogischen Hochschule Zug gliedert sich:
+a) in ein Kernstudium mit Lern- und Entwicklungsbereichen sowie Professionsbereichen;
+b) in ein Berufsstudium mit komplementärem Bereich und eigenem
+Berufsbereich.
+2
+Das Kernstudium dient dem Erwerb grundlegender Kompetenzen für die
+diagnostische und fördernde Tätigkeit.
+3
+Das Berufsstudium dient der Kompetenzerweiterung mit Anwendungsmöglichkeiten und Forschungsaufgaben.
+4
+Der Studiengang wird mit dem Masterbschluss beendet.
+5
+Das Masterstudium umfasst 100 ECTS-Punkte.
+§ 26b *
+Studiendauer
+1
+Als Regelstudiendauer wird im Hinblick auf die maximale Studiendauer
+festgelegt:
+a) je sechs Semester für die Bachelorstudiengänge Kindergarten/Unterstufe und Primarstufe sowie für den in der Regel berufsbegleitend absolvierten Masterstudiengang Sonderpädagogik (Vertiefungsrichtung
+Schulische Heilpädagogik);
+b) je vier Semester für die in der Regel berufsbegleitend absolvierten
+Studienprogramme zur Stufen- und Facherweiterung.
+
+14
+
+414.413
+2
+
+Das Studium muss spätestens nach Ablauf der doppelten Regelstudiendauer beendet sein. Studierende, welche das Studium bis dahin nicht beendet
+haben, werden vom Studium ausgeschlossen.
+3
+Aus wichtigen Gründen kann eine Verlängerung des Studiums bewilligt
+werden.
+§ 26c *
+Studienunterbruch
+1
+Studienunterbrüche können auf Gesuch hin bewilligt werden.
+2
+Bewilligte Studienunterbrüche sind nicht Teil der maximal möglichen Studiendauer gemäss § 26b Abs. 2.
 § 27
 Aufbau und Anforderungen
 1
@@ -492,9 +607,6 @@ c) * legen die Anzahl der Punkte des Europäischen Systems zur Anrechnung von St
 3
 Die Studierenden führen eine Lern- und Leistungsdokumentation.
 
-12
-
-414.413
 6. Eignungsabklärung, Nachweis der Sprachkompetenzen,
 Leistungsnachweise und Abschluss *
 6.1. Allgemeines
@@ -502,11 +614,15 @@ Leistungsnachweise und Abschluss *
 Unregelmässigkeiten
 1
 Studierende, die unerlaubte Hilfsmittel verwenden oder sich anderweitig
-unrechtmässige Vorteile bei Leistungsnachweisen, bei Bachelorprüfungen
-oder bei der Bachelorarbeit verschaffen, haben diese in der Regel nicht erfüllt bzw. nicht bestanden. Wird der Leistungsnachweis, die Prüfung oder
-die Arbeit mit einer Note bewertet, wird in der Regel die Note 1 gesetzt. *
+unrechtmässige Vorteile bei Leistungsnachweisen, bei Bachelor- respektive
+Masterprüfungen oder bei der Bachelor-respektive Masterarbeit verschaffen, haben diese in der Regel nicht erfüllt bzw. nicht bestanden. Wird der
+Leistungsnachweis, die Prüfung oder die Arbeit mit einer Note bewertet,
+wird in der Regel die Note 1 gesetzt. *
 
-6.1a. Eignungsabklärung *
+15
+
+414.413
+6.1a. Eignungsabklärung in den Bachelorstudiengängen *
 § 28a *
 Bestehen der Eignungsabklärung
 1
@@ -528,10 +644,8 @@ Die Eignungsabklärung kann das Einholen eines aktuellen Strafregisterauszugs bz
 3
 Ergibt sich draus eine Nicht-Eignung für den Lehrberuf, wird die Studentin oder der Student in Rücksprache mit der Prüfungskommission vom weiteren Studium ausgeschlossen.
 
-13
-
-414.413
-6.1b. Nachweis der Sprachkompetenzen *
+6.1b. Nachweis der Sprachkompetenzen in den
+Bachelorstudiengängen *
 § 28c *
 Fremdsprachen
 1
@@ -543,6 +657,10 @@ durch ein externes Zertifikat erfolgen.
 3
 Wird der Nachweis nicht bis zum vorgegebenen Zeitpunkt erbracht, kann
 das Studium erst fortgesetzt werden, wenn ein externes Zertifikat vorliegt.
+
+16
+
+414.413
 § 28d *
 Sprachkompetenz Deutsch
 1
@@ -559,32 +677,32 @@ Anerkennung von Vorleistungen
 1
 Die Leiterin oder der Leiter Ausbildung entscheidet über die Anerkennung
 von Studienleistungen, die an anderen Hochschulen erbracht wurden.
-Massgebend sind dazu die Richtlinien der EDK. 1) *
+Massgebend sind dazu die Richtlinien der EDK. 6) *
 2
 Zur Erlangung eines Diploms der Pädagogischen Hochschule Zug sind
-Leistungen im Umfang von mindestens 60 ECTS-Punkten in einem Studiengang der Pädagogischen Hochschule Zug zu erbringen. Ausgenommen
-sind Diplomerweiterungsstudien. *
+Leistungen im Umfang von mindestens 60 ECTS-Punkten im entsprechenden Studiengang der Pädagogischen Hochschule Zug zu erbringen. Ausgenommen sind das Masterstudium Sonderpädagogik (Vertiefungsrichtung
+Schulische Heilpädagogik) bei bereits erfolgreich absolvierten Studienleistungen im Rahmen eines anderen Diplomstudiums sowie Studienprogramme zur Stufen- und Facherweiterung. *
 § 30
 Leistungsnachweise
 1
 Ein erfüllter Leistungsnachweis bestätigt die erfolgreiche Absolvierung eines Moduls oder mehrerer Module.
 2
 Leistungsnachweise werden von den zuständigen Dozierenden beurteilt. *
-1)
-
-14
-
-Richtlinien der EDK-Anerkennungskommissionen für die Anrechnung bereits erbrachter
-formaler Bildungs- und Studienleistungen vom 2. Dezember 2019
-
-414.413
+3
 Die Leiterin oder der Leiter Ausbildung kann bei nachgewiesener genügender Leistungsfähigkeit einzelne Studierende von Leistungsnachweisen
 befreien. Leistungsnachweise gelten in diesen Fällen als erfüllt.
 4
 Die Leistungsnachweise von Austauschstudierenden der Pädagogischen
 Hochschule Zug werden gemäss der individuellen Vereinbarung anerkannt. *
-3
 
+6)
+
+Richtlinien der EDK-Anerkennungskommissionen für die Anrechnung bereits erbrachter
+formaler Bildungs- und Studienleistungen vom 2. Dezember 2019
+
+17
+
+414.413
 § 31
 Formen von Leistungsnachweisen
 1
@@ -603,8 +721,9 @@ Leistungsbewertung
 1
 Die Bewertung der Leistung erfolgt entweder mit Noten oder mit der Beurteilung «erfüllt» bzw. «nicht erfüllt».
 2
-Die Bachelorprüfungen und die Bachelorarbeit müssen mit Noten bewertet
-werden. In den übrigen Fällen bestimmt die Leiterin oder der Leiter Ausbildung, wann die Bewertung durch Noten oder durch die Beurteilung «erfüllt» bzw. «nicht erfüllt» erfolgt. *
+Die Bachelor- respektive Masterprüfungen und die Bachelor- respektive
+Masterarbeit müssen mit Noten bewertet werden. In den übrigen Fällen bestimmt die Leiterin oder der Leiter Ausbildung, wann die Bewertung durch
+Noten oder durch die Beurteilung «erfüllt» bzw. «nicht erfüllt» erfolgt. *
 3
 Die Bewertung mit Noten erfolgt auf einer Skala von 6 bis 1 mit ganzen
 und halben Noten. 6 ist die beste, 1 ist die schlechteste Note. Die Noten
@@ -619,10 +738,6 @@ f)
 4
 Ein Leistungsnachweis gilt als erfüllt, wenn er mindestens mit der Note 4
 beurteilt wird.
-
-15
-
-414.413
 § 33
 Wiederholung des Leistungsnachweises
 1
@@ -632,7 +747,12 @@ spätestens zum Ende des jeweils nächsten Semesters. *
 2
 Wird der Leistungsnachweis erneut nicht bestanden, muss das betreffende
 Modul wiederholt werden.
+
+18
+
+414.413
 3
+
 Wird ein Modul aufgrund der nicht eingehaltenen vorgeschriebenen Präsenzpflicht oder aufgrund von Unregelmässigkeiten nicht bestanden, muss
 das Modul wiederholt werden. *
 § 33a *
@@ -665,21 +785,21 @@ Bei berufspraktischen Modulen ist eine einmalige Wiederholung möglich.
 Die Wiederholung erfolgt zum nächstmöglichen ordentlichen Termin. Die
 nachfolgenden berufspraktischen Module können erst nach erfolgreicher
 Wiederholdung absolviert werden. *
-
-16
-
-414.413
+4
 In der personalisierten und individualisierten Variante des Studiengangs
 Primarstufe ("pi") ist eine einmalige Wiederholung von berufspraktischen
 Modulen möglich. Die Wiederholung erfolgt zum nächstmöglichen ordentlichen Termin. *
-4
-
 § 35
 Voraussetzungen für das weitere Studium *
 1
 Die Leiterin oder der Leiter Ausbildung kann bestimmen, welche Module
-erfolgreich absolviert sein müssen, damit eine weiterführende Lehrveranstaltung besucht oder die Bachelorprüfungen absolviert werden können. *
+erfolgreich absolviert sein müssen, damit eine weiterführende Lehrveranstaltung besucht oder die Bachelor- respektive Masterprüfungen absolviert
+werden können. *
+19
+
+414.413
 2
+
 Die Leiterin oder der Leiter Ausbildung kann die Überprüfung der Sprachkompetenz Deutsch veranlassen. Bei ungenügender Sprachkompetenz kann
 die Prüfungskommission das Weiterstudium der Studentin oder des Studenten mit Auflagen verbinden. *
 
@@ -709,11 +829,22 @@ e) * die Vorgaben betreffend des Sprachkompetenzniveaus und des
 Fremdsprachenaufenthalts erfüllt worden sind.
 2
 Der Abschluss des Bachelorstudiums befähigt zur Aufnahme der Lehrtätigkeit im Bereich des absolvierten Studienganges.
+§ 39a *
+Abschluss des Masterstudiums
+1
+Das Masterstudium gilt als erfolgreich bestanden, wenn:
+a) alle Module des Studiengangs im vorgegebenen Umfang erfolgreich
+absolviert worden sind;
+b) die Masterarbeit angenommen wurde;
+c) die Masterprüfungen bestanden wurden.
+2
+Der Abschluss des Masterstudiums befähigt zur Aufnahme einer Tätigkeit
+im Bereich der Sonderpädagogik (Schulische Heilpädagogik).
 
-17
+20
 
 414.413
-6.4. Bachelorarbeit
+6.4. Bachelor- und Masterarbeit *
 § 40
 Bachelorarbeit
 1
@@ -724,86 +855,98 @@ Die Bachelorarbeit ist schriftlich abzufassen.
 Sie ist in Einzelarbeit oder in Partnerarbeit zu verfassen.
 4
 Sie wird von einem Dozenten oder einer Dozentin betreut und bewertet sowie zusätzlich von einer Expertin oder einem Experten bewertet.
+§ 40a *
+Masterarbeit
+1
+Mit der Masterarbeit weisen die Studierenden nach, dass sie eine berufsrelevante Fragestellung unter Berücksichtigung wissenschaftlicher und didaktischer Erkenntnisse eigenständig bearbeiten können.
+2
+Die Masterarbeit ist schriftlich abzufassen.
+3
+Sie ist in Einzelarbeit oder in Partnerarbeit zu verfassen.
+4
+Sie wird von einem Dozenten oder einer Dozentin betreut und bewertet sowie zusätzlich von einer Expertin oder einem Experten bewertet.
 § 41
 Annahme
 1
-Eine Bachelorarbeit gilt als angenommen, wenn sie
+Eine Bachelor- respektive Masterarbeit gilt als angenommen, wenn sie: *
 a) fristgerecht eingereicht wird;
 b) mindestens mit der Note 4 bewertet wird;
 c) ohne Verwendung von unerlaubten Hilfsmittel verfasst wurde.
 2
-Die Leiterin oder der Leiter Ausbildung kann gestützt auf ein Gesuch derStudentin oder des Studenten in begründeten Fällen die Abgabefrist verlängern.
+Die Leiterin oder der Leiter Ausbildung kann gestützt auf ein Gesuch der
+Studentin oder des Studenten in begründeten Fällen die Abgabefrist verlängern. *
 § 42
 Nachbesserung
 1
-Wird eine Bachelorarbeit mit der Note 3.5 bewertet, ist eine einmalige
-Nachbesserung innerhalb der von der Prüfungskommission gesetzten Frist
-möglich. *
+Wird eine Bachelor- respektive Masterarbeit mit der Note 3.5 bewertet, ist
+eine einmalige Nachbesserung innerhalb der von der Prüfungskommission
+gesetzten Frist möglich. *
 2
-Wird eine Bachelorarbeit mit einer Note unter 3.5 bewertet, muss eine
-neue Bachelorarbeit verfasst werden. *
-3
-Wird eine nachgebesserte oder neu erarbeitete Bachelorarbeit erneut mit
-einer ungenügenden Note beurteilt oder unterbleibt eine Nachbesserung,
-dann schliesst die Hochschulleitung die Studentin oder den Studenten vom
-Studium aus.
+Wird eine Bachelor- respektive Masterarbeit mit einer Note unter 3.5 bewertet, muss eine neue Bachelor- respektive Masterarbeit verfasst werden. *
 
-18
+21
 
 414.413
-6.5. Bachelorprüfungen *
+3
+
+Wird eine nachgebesserte oder neu erarbeitete Bachelor- respektive Masterarbeit erneut mit einer ungenügenden Note beurteilt oder unterbleibt eine
+Nachbesserung, dann schliesst die Hochschulleitung die Studentin oder den
+Studenten vom Studium aus. *
+
+6.5. Bachelor- und Masterprüfungen *
 § 43
 Zulassung
 1
-Zu den Bachelorprüfungen wird zugelassen, wer *
+Zu den Bachelor- respektive Masterprüfungen wird zugelassen, wer: *
 a) * die bis zum Zeitpunkt der Anmeldung vorgeschriebenen Module erfolgreich absolviert hat;
 b) zur Prüfung angemeldet ist;
 c) die Prüfungsgebühr entrichtet hat.
 § 44
 Prüfungsform
 1
-Die Bachelorprüfungen bestehen aus schriftlichen, mündlichen und/oder
-praktischen Prüfungen. Es können auch multimediale Produkte eingereicht
-werden. Eine Bachelorprüfung kann verschiedene Prüfungsteile umfassen.
-Der bewertete Abschluss eines Moduls kann als Bachelorprüfung gelten. *
+Die Bachelor- respektive Masterprüfungen bestehen aus schriftlichen,
+mündlichen und praktischen Prüfungen. Es können auch multimediale Produkte eingereicht werden. Eine Bachelor- respektive Masterprüfung kann
+verschiedene Prüfungsteile umfassen. Der bewertete Abschluss eines Moduls kann als Bachelor- respektive Masterprüfung gelten. *
 2
 …*
 3
-Die Prüfungsbereiche sind: *
+Die Prüfungsbereiche im Bachelorstudium sind: *
 a) Berufspraxis;
 b) * Bildungs- und Sozialwissenschaften;
 c) * Fachstudium bzw. Fachdidaktik der Fächer, welche zum absolvierten
 Studiengang gehören.
+4
+Die Prüfungsbereiche im Masterstudium sind: *
+a) Theorie des Kernstudiums;
+b) Berufspraxis.
 § 45
 Durchführung
 1
 Die Leiterin oder der Leiter Ausbildung ist für die Organisation und
-Durchführung der Bachelorprüfungen verantwortlich. *
+Durchführung der Bachelor- respektive Masterprüfungen verantwortlich. *
+
+22
+
+414.413
 § 46
 Verhinderung
 1
-Wer aus wichtigen Gründen nicht zu einer Bachelorprüfung antreten kann,
-hat die Leiterin oder den Leiter Ausbildung umgehend zu informieren. Die
-Information erfolgt über die Kanzlei. Wird Krankheit als Hinderungsgrund
-angeführt, so ist ein Arztzeugnis einzureichen. *
+Wer aus wichtigen Gründen nicht zu einer Bachelor- respektive Masterprüfung antreten kann, hat die Leiterin oder den Leiter Ausbildung umgehend zu informieren. Die Information erfolgt über die Studienadministration- und organisation. Wird Krankheit als Hinderungsgrund angeführt, so
+ist ein Arztzeugnis einzureichen. *
 2
 Können keine wichtigen Gründe für die Verhinderung geltend gemacht
-werden, gilt die entsprechende Bachelorprüfung als nicht bestanden und es
-wird die Note 1 gesetzt. *
+werden, gilt die entsprechende Bachelor- respektive Masterprüfung als nicht
+bestanden und es wird die Note 1 gesetzt. *
 § 47
 Bestehen
 1
-Eine Bachelorprüfung ist bestanden, wenn sie mindestens mit der Note 4
-bewertet wird. *
-19
-
-414.413
+Eine Bachelor- respektive Masterprüfung ist bestanden, wenn sie mindestens mit der Note 4 bewertet wird. *
 § 48
 Wiederholung
 1
-Eine nicht bestandene Bachelorprüfung kann innerhalb eines Jahres einmal
-wiederholt werden. Die Prüfungskommission kann die Wiederholung auf
-einzelne Elemente beschränken. *
+Eine nicht bestandene Bachelor- respektive Masterprüfung kann innerhalb
+eines Jahres einmal wiederholt werden. Die Prüfungskommission kann die
+Wiederholung auf einzelne Elemente beschränken. *
 1a
 Die Leiterin oder der Leiter Ausbildung legt den Zeitpunkt für die Prüfungswiederholung fest. *
 2
@@ -821,23 +964,49 @@ dem Rektor sowie der Leiterin oder dem Leiter Ausbildung unterzeichnet. *
 Das Bachelordiplom bestätigt den Abschluss mit einem Bachelor of Arts.
 Es wird von der Rektorin oder dem Rektor und von der Leiterin oder dem
 Leiter Ausbildung unterzeichnet. *
+
+23
+
+414.413
 2
-Die verliehenen Titel richten sich nach Art. 18 des Reglements über die
-Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der
-Sekundarstufe I und an Maturitätsschulen1). *
+
+Die mit dem Lehrdiplom verliehenen Titel richten sich nach Art. 18 des
+Reglements über die Anerkennung von Lehrdiplomen für den Unterricht auf
+der Primarstufe, der Sekundarstufe I und an Maturitätsschulen7). *
+2a
+Das Masterdiplom bestätigt den Abschluss mit einem Master of Arts. Es
+enthält die in Art. 15 des Reglements über die Anerkennung der Diplome
+im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische
+Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik)8) vorgesehenen Angaben. Das Diplom wird von der Rektorin oder dem Rektor und
+von der Leiterin oder dem Leiter Ausbildung unterzeichnet. *
+2b
+Die Benennung des Masterdiploms richtet sich nach dem Titelreglement
+der EDK9). *
+2c
+Die Bezeichnung des mit dem Masterdiplom verliehenen Titels richtet
+sich nach Art. 16 Abs. 1 des Reglements über die Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik)10). *
 3
 Zusätzlich zum Diplom werden folgende Dokumente ausgestellt:
-a) * ein Diplomzeugnis, welches die Prüfungsbewertung der Bachelorprüfungen, das Thema und die Bewertung der Bachelorarbeit enthält;
+a) * ein Diplomzeugnis, welches die Prüfungsbewertung der Bachelor- respektive Masterprüfungen, das Thema und die Bewertung der Bachelor- respektive Masterarbeit enthält;
 b) * ein Diplomzusatz, welcher den absolvierten Studiengang näher beschreibt (Diploma Supplement);
 c) * eine Bescheinigung über die absolvierten Vertiefungs- und Wahlmodule;
 d) * eine Lern- und Leistungsdokumentation (Transcript of Records).
 
-1)
-
-20
+7)
 
 Reglement über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe,
 der Sekundarstufe I und an Maturitätsschulen vom 28. März 2019
+8)
+Reglement über die Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische
+Heilpädagogik)
+9)
+Reglement über die Benennung der Diplome der schulischen Berufe der Sonderpädagogik
+im Rahmen der Bologna-Reform und der Weiterbildungsabschlüsse im Bereich der Lehrerinnen- und Lehrerbildung, EDK-Rechtssammlung: Ziff. 4.2.2.6
+10)
+Reglement über die Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische
+Heilpädagogik)
+
+24
 
 414.413
 7. Disziplinarordnung
@@ -873,7 +1042,7 @@ h) eine strafrechtliche Verfehlung, die zu einer Verurteilung geführt hat
 und durch welche die Interessen der Pädagogischen Hochschule Zug
 beeinträchtigt oder gefährdet werden.
 
-21
+25
 
 414.413
 § 52
@@ -893,27 +1062,17 @@ gemäss Abs. 1 Bst. a bis d. Der Ausschluss gemäss Bst. e obliegt der Hochschul
 Art und Dauer der Disziplinarmassnahme richten sich nach der Bedeutung
 der beeinträchtigten oder gefährdeten Interessen der Pädagogischen Hochschule Zug sowie nach dem Verschulden, den Beweggründen und dem bisherigen Verhalten des Studenten oder der Studentin.
 
-8. Übergangs- und Schlussbestimmungen
-§ 53
-Übergangsbestimmung
-1
-Studierende, die ihr Studium vor Inkrafttreten dieses Reglements an der
-Pädagogischen Hochschule Zentralschweiz Teilschule Zug aufgenommen
-haben, können das Studium an der Pädagogischen Hochschule Zug nach
-bisherigem Recht weiterführen und beenden.
-2
-…*
-3
-Diplome, die sich auf Studienleistungen aus aufgehobenen Studiengängen
-beziehen, können bis maximal fünf Jahre nach Ersatz des entsprechenden
-Reglements ausgestellt werden. Über allfällige Ausnahmen entscheidet die
-Rektorin oder der Rektor. *
-§ 54
-Inkrafttreten
-1
-Das Reglement tritt am 1. August 2013 in Kraft.
+8. … *
 
-22
+26
+
+§ 53 *
+
+…
+
+§ 54 *
+
+…
 
 414.413
 
@@ -1108,7 +1267,7 @@ GS 2015/053
 GS 2015/053
 GS 2015/053
 
-23
+27
 
 414.413
 Beschluss
@@ -1152,7 +1311,7 @@ Beschluss
 23.02.2015
 18.08.2016
 
-24
+28
 
 Inkrafttreten
 17.10.2015
@@ -1524,7 +1683,7 @@ GS 2016/032
 GS 2016/032
 GS 2016/032
 
-25
+29
 
 414.413
 Beschluss
@@ -1568,7 +1727,7 @@ Beschluss
 18.08.2016
 18.08.2016
 
-26
+30
 
 Inkrafttreten
 01.08.2016
@@ -1767,6 +1926,14 @@ Beschluss
 01.09.2022
 01.09.2022
 01.09.2022
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
 
 Inkrafttreten
 01.08.2016
@@ -1800,6 +1967,14 @@ Inkrafttreten
 01.09.2022
 01.09.2022
 01.09.2022
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 
 Element
 § 49 Abs. 3, d)
@@ -1833,6 +2008,14 @@ Element
 § 34 Abs. 4
 § 44 Abs. 1
 § 49 Abs. 2
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 2 Abs. 2a
+§3
+§ 3 Abs. 5
+§ 5 Abs. 1, b1)
+§9
+§ 9 Abs. 1
 
 Änderung
 eingefügt
@@ -1865,6 +2048,14 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+eingefügt
+eingefügt
+Titel geändert
 geändert
 
 GS Fundstelle
@@ -1899,8 +2090,367 @@ GS 2022/051
 GS 2022/051
 GS 2022/051
 GS 2022/051
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
 
-27
+31
+
+414.413
+Beschluss
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+
+32
+
+Inkrafttreten
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+
+Element
+§ 10 Abs. 1
+§ 10 Abs. 2, b)
+§ 10 Abs. 3
+§ 12 Abs. 1, g)
+§ 13 Abs. 1
+§ 13 Abs. 1a
+§ 15 Abs. 1
+§ 19 Abs. 1
+§ 19 Abs. 4
+§ 19 Abs. 5
+Titel 4.2.5.
+Titel 4.2.2a
+Titel 4.2.6
+§ 25e
+§ 26
+§ 26 Abs. 1
+§ 26 Abs. 1, a)
+§ 26 Abs. 1, a1)
+§ 26 Abs. 1, b)
+§ 26 Abs. 1, b1)
+§ 26 Abs. 1, c)
+§ 26 Abs. 1, d)
+§ 26 Abs. 2
+§ 26 Abs. 2a
+§ 26 Abs. 2b
+§ 26 Abs. 2c
+§ 26 Abs. 2d
+§ 26 Abs. 2e
+§ 26 Abs. 4
+§ 26 Abs. 5
+§ 26a
+§ 26b
+§ 26c
+§ 28 Abs. 1
+Titel 6.1a.
+Titel 6.1b.
+§ 29 Abs. 2
+§ 32 Abs. 2
+§ 35 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+
+414.413
+Beschluss
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+
+Inkrafttreten
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+
+Element
+§ 39a
+Titel 6.4.
+§ 40a
+§ 41 Abs. 1
+§ 41 Abs. 2
+§ 42 Abs. 1
+§ 42 Abs. 2
+§ 42 Abs. 3
+Titel 6.5.
+§ 43 Abs. 1
+§ 44 Abs. 1
+§ 44 Abs. 3
+§ 44 Abs. 4
+§ 45 Abs. 1
+§ 46 Abs. 1
+§ 46 Abs. 2
+§ 47 Abs. 1
+§ 48 Abs. 1
+§ 49 Abs. 2
+§ 49 Abs. 2a
+§ 49 Abs. 2b
+§ 49 Abs. 2c
+§ 49 Abs. 3, a)
+Titel 8.
+§ 53
+§ 54
+
+Änderung
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+
+GS Fundstelle
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+
+33
 
 414.413
 
@@ -1909,117 +2459,117 @@ Element
 Erlass
 § 2 Abs. 1
 § 2 Abs. 1
+§ 2 Abs. 1
 § 2 Abs. 2
+§ 2 Abs. 2
+§ 2 Abs. 2a
 § 2 Abs. 4
+§3
 § 3 Abs. 1
 § 3 Abs. 2
 § 3 Abs. 2
 § 3 Abs. 3
 § 3 Abs. 4
+§ 3 Abs. 5
 § 5 Abs. 1, a)
 § 5 Abs. 1, b)
+§ 5 Abs. 1, b1)
 § 8 Abs. 1
 § 8 Abs. 2
 § 8 Abs. 2, a)
 § 8 Abs. 2, b)
 § 8 Abs. 3
 §9
+§9
+§ 9 Abs. 1
 § 9 Abs. 1
 § 9 Abs. 2
 § 9 Abs. 3
 § 10 Abs. 1
 § 10 Abs. 1
+§ 10 Abs. 1
+§ 10 Abs. 2, b)
+§ 10 Abs. 3
 § 10 Abs. 3
 § 11 Abs. 1
-§ 11 Abs. 1, a)
-§ 11 Abs. 1, b)
-§ 11 Abs. 1, c)
-§ 11 Abs. 1, d)
-§ 11 Abs. 1, e)
-§ 11 Abs. 2
-§ 11 Abs. 3
-§ 12 Abs. 1, b)
-§ 12 Abs. 1, b1)
-§ 12 Abs. 1, d)
-§ 12 Abs. 1, e)
 
-28
+34
 
 Beschluss
 14.06.2013
 18.08.2016
 01.09.2022
+07.07.2023
 01.09.2022
+07.07.2023
+07.07.2023
+18.08.2016
+07.07.2023
 18.08.2016
 18.08.2016
-18.08.2016
 01.09.2022
 01.09.2022
 01.09.2022
+07.07.2023
 23.02.2015
 23.02.2015
+07.07.2023
 01.09.2022
 01.09.2022
 01.09.2022
 01.09.2022
 01.09.2022
 23.02.2015
+07.07.2023
 23.02.2015
-23.02.2015
-23.02.2015
-23.02.2015
-18.08.2016
-23.02.2015
-23.02.2015
-23.02.2015
-23.02.2015
-23.02.2015
-23.02.2015
+07.07.2023
 23.02.2015
 23.02.2015
 23.02.2015
 18.08.2016
-18.08.2016
-18.08.2016
-18.08.2016
+07.07.2023
+07.07.2023
+23.02.2015
+07.07.2023
+23.02.2015
 
 Inkrafttreten
 01.08.2013
 01.08.2016
 01.09.2022
+01.08.2023
 01.09.2022
+01.08.2023
+01.08.2023
+01.08.2016
+01.08.2023
 01.08.2016
 01.08.2016
-01.08.2016
 01.09.2022
 01.09.2022
 01.09.2022
+01.08.2023
 17.10.2015
 17.10.2015
+01.08.2023
 01.09.2022
 01.09.2022
 01.09.2022
 01.09.2022
 01.09.2022
 17.10.2015
+01.08.2023
 17.10.2015
-17.10.2015
-17.10.2015
-17.10.2015
-01.08.2016
-17.10.2015
-17.10.2015
-17.10.2015
-17.10.2015
-17.10.2015
-17.10.2015
+01.08.2023
 17.10.2015
 17.10.2015
 17.10.2015
 01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
+01.08.2023
+01.08.2023
+17.10.2015
+01.08.2023
+17.10.2015
 
 Änderung
 Erstfassung
@@ -2028,17 +2578,24 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+Titel geändert
+geändert
 geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
 geändert
 geändert
-geändert
-geändert
+Titel geändert
 Titel geändert
 geändert
 geändert
@@ -2051,59 +2608,66 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-aufgehoben
-aufgehoben
 
 GS Fundstelle
 GS 2013/026
 GS 2016/032
 GS 2022/051
+GS 2023/045
 GS 2022/051
+GS 2023/045
+GS 2023/045
+GS 2016/032
+GS 2023/045
 GS 2016/032
 GS 2016/032
-GS 2016/032
 GS 2022/051
 GS 2022/051
 GS 2022/051
+GS 2023/045
 GS 2015/053
 GS 2015/053
+GS 2023/045
 GS 2022/051
 GS 2022/051
 GS 2022/051
 GS 2022/051
 GS 2022/051
 GS 2015/053
+GS 2023/045
 GS 2015/053
-GS 2015/053
-GS 2015/053
-GS 2015/053
-GS 2016/032
-GS 2015/053
-GS 2015/053
-GS 2015/053
-GS 2015/053
-GS 2015/053
-GS 2015/053
+GS 2023/045
 GS 2015/053
 GS 2015/053
 GS 2015/053
 GS 2016/032
-GS 2016/032
-GS 2016/032
-GS 2016/032
+GS 2023/045
+GS 2023/045
+GS 2015/053
+GS 2023/045
+GS 2015/053
 
 414.413
 Element
+§ 11 Abs. 1, a)
+§ 11 Abs. 1, b)
+§ 11 Abs. 1, c)
+§ 11 Abs. 1, d)
+§ 11 Abs. 1, e)
+§ 11 Abs. 2
+§ 11 Abs. 3
+§ 12 Abs. 1, b)
+§ 12 Abs. 1, b1)
+§ 12 Abs. 1, d)
+§ 12 Abs. 1, e)
 § 12 Abs. 1, ea)
 § 12 Abs. 1, f)
 § 12 Abs. 1, g)
+§ 12 Abs. 1, g)
+§ 13 Abs. 1
 § 13 Abs. 1, c)
 § 13 Abs. 1, d)
+§ 13 Abs. 1a
 § 13 Abs. 2
 § 13 Abs. 2
 § 13 Abs. 2
@@ -2111,15 +2675,188 @@ Element
 § 13 Abs. 3
 § 13a
 § 14 Abs. 1
+§ 15 Abs. 1
 § 17 Abs. 2
 Titel 4.2.1.
 § 19 Abs. 1
+§ 19 Abs. 1
 § 19 Abs. 3
+§ 19 Abs. 4
+§ 19 Abs. 5
 Titel 4.2.1a
 § 20 Abs. 1
 § 20 Abs. 1, b)
 § 20 Abs. 1, c)
 § 20 Abs. 1, e)
+
+Beschluss
+23.02.2015
+23.02.2015
+23.02.2015
+23.02.2015
+23.02.2015
+23.02.2015
+23.02.2015
+18.08.2016
+18.08.2016
+18.08.2016
+18.08.2016
+23.02.2015
+23.02.2015
+23.02.2015
+07.07.2023
+07.07.2023
+25.06.2014
+01.09.2022
+07.07.2023
+23.02.2015
+18.08.2016
+26.01.2017
+01.09.2022
+18.08.2016
+01.09.2022
+18.08.2016
+07.07.2023
+18.08.2016
+23.02.2015
+23.02.2015
+07.07.2023
+01.09.2022
+07.07.2023
+07.07.2023
+23.02.2015
+23.02.2015
+01.09.2022
+01.09.2022
+01.09.2022
+
+Inkrafttreten
+17.10.2015
+17.10.2015
+17.10.2015
+17.10.2015
+17.10.2015
+17.10.2015
+17.10.2015
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+17.10.2015
+17.10.2015
+17.10.2015
+01.08.2023
+01.08.2023
+15.11.2014
+01.09.2022
+01.08.2023
+17.10.2015
+01.08.2016
+04.02.2017
+01.09.2022
+01.08.2016
+01.09.2022
+01.08.2016
+01.08.2023
+01.08.2016
+17.10.2015
+17.10.2015
+01.08.2023
+01.09.2022
+01.08.2023
+01.08.2023
+17.10.2015
+17.10.2015
+01.09.2022
+01.09.2022
+01.09.2022
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+
+GS Fundstelle
+GS 2015/053
+GS 2015/053
+GS 2015/053
+GS 2015/053
+GS 2015/053
+GS 2015/053
+GS 2015/053
+GS 2016/032
+GS 2016/032
+GS 2016/032
+GS 2016/032
+GS 2015/053
+GS 2015/053
+GS 2015/053
+GS 2023/045
+GS 2023/045
+GS 2014/060
+GS 2022/051
+GS 2023/045
+GS 2015/053
+GS 2016/032
+GS 2017/006
+GS 2022/051
+GS 2016/032
+GS 2022/051
+GS 2016/032
+GS 2023/045
+GS 2016/032
+GS 2015/053
+GS 2015/053
+GS 2023/045
+GS 2022/051
+GS 2023/045
+GS 2023/045
+GS 2015/053
+GS 2015/053
+GS 2022/051
+GS 2022/051
+GS 2022/051
+
+35
+
+414.413
+Element
 § 21 Abs. 2
 § 21 Abs. 4
 Titel 4.2.2.
@@ -2138,175 +2875,6 @@ Titel 4.2.3.
 § 24 Abs. 1, b)
 § 24 Abs. 1, c)
 § 24 Abs. 1, d)
-
-Beschluss
-23.02.2015
-23.02.2015
-23.02.2015
-25.06.2014
-01.09.2022
-23.02.2015
-18.08.2016
-26.01.2017
-01.09.2022
-18.08.2016
-01.09.2022
-18.08.2016
-18.08.2016
-23.02.2015
-23.02.2015
-01.09.2022
-23.02.2015
-23.02.2015
-01.09.2022
-01.09.2022
-01.09.2022
-23.02.2015
-23.02.2015
-23.02.2015
-23.02.2015
-18.08.2016
-18.08.2016
-18.08.2016
-18.08.2016
-18.08.2016
-18.08.2016
-18.08.2016
-18.08.2016
-18.08.2016
-23.02.2015
-18.08.2016
-18.08.2016
-18.08.2016
-18.08.2016
-
-Inkrafttreten
-17.10.2015
-17.10.2015
-17.10.2015
-15.11.2014
-01.09.2022
-17.10.2015
-01.08.2016
-04.02.2017
-01.09.2022
-01.08.2016
-01.09.2022
-01.08.2016
-01.08.2016
-17.10.2015
-17.10.2015
-01.09.2022
-17.10.2015
-17.10.2015
-01.09.2022
-01.09.2022
-01.09.2022
-17.10.2015
-17.10.2015
-17.10.2015
-17.10.2015
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-17.10.2015
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-
-Änderung
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-eingefügt
-aufgehoben
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-
-GS Fundstelle
-GS 2015/053
-GS 2015/053
-GS 2015/053
-GS 2014/060
-GS 2022/051
-GS 2015/053
-GS 2016/032
-GS 2017/006
-GS 2022/051
-GS 2016/032
-GS 2022/051
-GS 2016/032
-GS 2016/032
-GS 2015/053
-GS 2015/053
-GS 2022/051
-GS 2015/053
-GS 2015/053
-GS 2022/051
-GS 2022/051
-GS 2022/051
-GS 2015/053
-GS 2015/053
-GS 2015/053
-GS 2015/053
-GS 2016/032
-GS 2016/032
-GS 2016/032
-GS 2016/032
-GS 2016/032
-GS 2016/032
-GS 2016/032
-GS 2016/032
-GS 2016/032
-GS 2015/053
-GS 2016/032
-GS 2016/032
-GS 2016/032
-GS 2016/032
-
-29
-
-414.413
-Element
 § 24 Abs. 2
 § 24 Abs. 2, a)
 § 24 Abs. 2, b)
@@ -2316,6 +2884,8 @@ Element
 Titel 4.2.4.
 § 25
 § 25 Abs. 2
+Titel 4.2.5.
+Titel 4.2.2a
 Titel 4.2.2a
 § 25a
 § 25a
@@ -2326,30 +2896,28 @@ Titel 4.2.2a
 § 25c
 § 25c Abs. 5
 § 25d
-§ 26 Abs. 1
-§ 26 Abs. 1, a)
-§ 26 Abs. 1, b)
-§ 26 Abs. 1, b)
-§ 26 Abs. 2
-§ 26 Abs. 2
-§ 26 Abs. 2, a)
-§ 26 Abs. 2, b)
-§ 26 Abs. 2a
-§ 26 Abs. 3
-§ 26 Abs. 4
-§ 26 Abs. 5
-§ 27 Abs. 2
-§ 27 Abs. 2, b)
-§ 27 Abs. 2, c)
-Titel 6.
-§ 28 Abs. 1
-Titel 6.1a.
-§ 28a
-§ 28b
 
-30
+36
 
 Beschluss
+23.02.2015
+23.02.2015
+23.02.2015
+23.02.2015
+18.08.2016
+18.08.2016
+18.08.2016
+18.08.2016
+18.08.2016
+18.08.2016
+18.08.2016
+18.08.2016
+18.08.2016
+23.02.2015
+18.08.2016
+18.08.2016
+18.08.2016
+18.08.2016
 18.08.2016
 18.08.2016
 18.08.2016
@@ -2359,38 +2927,38 @@ Beschluss
 23.02.2015
 23.02.2015
 01.09.2022
+07.07.2023
 23.02.2015
-23.02.2015
-18.08.2016
-18.08.2016
-23.02.2015
-18.08.2016
-18.08.2016
+07.07.2023
 23.02.2015
 18.08.2016
-23.02.2015
-23.02.2015
-18.08.2016
-23.02.2015
 18.08.2016
 23.02.2015
 18.08.2016
 18.08.2016
-18.08.2016
-18.08.2016
-18.08.2016
-18.08.2016
-18.08.2016
-18.08.2016
-18.08.2016
-01.09.2022
-18.08.2016
 23.02.2015
 18.08.2016
-18.08.2016
-18.08.2016
+23.02.2015
 
 Inkrafttreten
+17.10.2015
+17.10.2015
+17.10.2015
+17.10.2015
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+17.10.2015
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 01.08.2016
 01.08.2016
 01.08.2016
@@ -2400,38 +2968,38 @@ Inkrafttreten
 17.10.2015
 17.10.2015
 01.09.2022
+01.08.2023
 17.10.2015
-17.10.2015
-01.08.2016
-01.08.2016
-17.10.2015
-01.08.2016
-01.08.2016
+01.08.2023
 17.10.2015
 01.08.2016
-17.10.2015
-17.10.2015
-01.08.2016
-17.10.2015
 01.08.2016
 17.10.2015
 01.08.2016
 01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.09.2022
-01.08.2016
 17.10.2015
 01.08.2016
-01.08.2016
-01.08.2016
+17.10.2015
 
 Änderung
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -2443,36 +3011,36 @@ Titel geändert
 geändert
 eingefügt
 eingefügt
+aufgehoben
+eingefügt
 Titel geändert
 eingefügt
 eingefügt
 Titel geändert
 aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 eingefügt
 eingefügt
 eingefügt
 
 GS Fundstelle
+GS 2015/053
+GS 2015/053
+GS 2015/053
+GS 2015/053
+GS 2016/032
+GS 2016/032
+GS 2016/032
+GS 2016/032
+GS 2016/032
+GS 2016/032
+GS 2016/032
+GS 2016/032
+GS 2016/032
+GS 2015/053
+GS 2016/032
+GS 2016/032
+GS 2016/032
+GS 2016/032
 GS 2016/032
 GS 2016/032
 GS 2016/032
@@ -2482,50 +3050,247 @@ GS 2016/032
 GS 2015/053
 GS 2015/053
 GS 2022/051
+GS 2023/045
 GS 2015/053
-GS 2015/053
-GS 2016/032
-GS 2016/032
-GS 2015/053
-GS 2016/032
-GS 2016/032
+GS 2023/045
 GS 2015/053
 GS 2016/032
-GS 2015/053
-GS 2015/053
-GS 2016/032
-GS 2015/053
 GS 2016/032
 GS 2015/053
 GS 2016/032
 GS 2016/032
-GS 2016/032
-GS 2016/032
-GS 2016/032
-GS 2016/032
-GS 2016/032
-GS 2016/032
-GS 2016/032
-GS 2022/051
-GS 2016/032
 GS 2015/053
 GS 2016/032
-GS 2016/032
-GS 2016/032
+GS 2015/053
 
 414.413
 Element
+Titel 4.2.6
+§ 25e
+§ 26
+§ 26 Abs. 1
+§ 26 Abs. 1
+§ 26 Abs. 1, a)
+§ 26 Abs. 1, a)
+§ 26 Abs. 1, a1)
+§ 26 Abs. 1, b)
+§ 26 Abs. 1, b)
+§ 26 Abs. 1, b)
+§ 26 Abs. 1, b1)
+§ 26 Abs. 1, c)
+§ 26 Abs. 1, d)
+§ 26 Abs. 2
+§ 26 Abs. 2
+§ 26 Abs. 2
+§ 26 Abs. 2, a)
+§ 26 Abs. 2, b)
+§ 26 Abs. 2a
+§ 26 Abs. 2a
+§ 26 Abs. 2b
+§ 26 Abs. 2c
+§ 26 Abs. 2d
+§ 26 Abs. 2e
+§ 26 Abs. 3
+§ 26 Abs. 4
+§ 26 Abs. 4
+§ 26 Abs. 5
+§ 26 Abs. 5
+§ 26a
+§ 26b
+§ 26c
+§ 27 Abs. 2
+§ 27 Abs. 2, b)
+§ 27 Abs. 2, c)
+Titel 6.
+§ 28 Abs. 1
+§ 28 Abs. 1
+
+Beschluss
+07.07.2023
+07.07.2023
+07.07.2023
+23.02.2015
+07.07.2023
+18.08.2016
+07.07.2023
+07.07.2023
+23.02.2015
+18.08.2016
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+23.02.2015
+18.08.2016
+07.07.2023
+18.08.2016
+18.08.2016
+18.08.2016
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+18.08.2016
+18.08.2016
+07.07.2023
+18.08.2016
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+18.08.2016
+18.08.2016
+01.09.2022
+18.08.2016
+23.02.2015
+07.07.2023
+
+Inkrafttreten
+01.08.2023
+01.08.2023
+01.08.2023
+17.10.2015
+01.08.2023
+01.08.2016
+01.08.2023
+01.08.2023
+17.10.2015
+01.08.2016
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+17.10.2015
+01.08.2016
+01.08.2023
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2016
+01.08.2016
+01.08.2023
+01.08.2016
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2016
+01.08.2016
+01.09.2022
+01.08.2016
+17.10.2015
+01.08.2023
+
+Änderung
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2015/053
+GS 2023/045
+GS 2016/032
+GS 2023/045
+GS 2023/045
+GS 2015/053
+GS 2016/032
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2015/053
+GS 2016/032
+GS 2023/045
+GS 2016/032
+GS 2016/032
+GS 2016/032
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2016/032
+GS 2016/032
+GS 2023/045
+GS 2016/032
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2016/032
+GS 2016/032
+GS 2022/051
+GS 2016/032
+GS 2015/053
+GS 2023/045
+
+37
+
+414.413
+Element
+Titel 6.1a.
+Titel 6.1a.
+§ 28a
+§ 28b
 § 28b1
+Titel 6.1b.
 Titel 6.1b.
 § 28c
 § 28d
 § 29 Abs. 1
 § 29 Abs. 1
 § 29 Abs. 2
+§ 29 Abs. 2
 § 30 Abs. 2
 § 30 Abs. 4
 § 31 Abs. 1, f)
 § 31 Abs. 1, g)
+§ 32 Abs. 2
 § 32 Abs. 2
 § 33 Abs. 1
 § 33 Abs. 3
@@ -2539,6 +3304,7 @@ Titel 6.1b.
 § 35
 § 35 Abs. 1
 § 35 Abs. 1
+§ 35 Abs. 1
 § 35 Abs. 2
 Titel 6.3.
 § 36
@@ -2546,109 +3312,110 @@ Titel 6.3.
 § 37
 § 37 Abs. 1, a)
 § 37 Abs. 2
-§ 38
-§ 38 Abs. 1
-§ 38 Abs. 2
-§ 39 Abs. 1, a)
-§ 39 Abs. 1, c)
-§ 39 Abs. 1, c)
-§ 39 Abs. 1, d)
-§ 39 Abs. 1, e)
+
+38
 
 Beschluss
-01.09.2022
 18.08.2016
-18.08.2016
-18.08.2016
-18.08.2016
-01.09.2022
-18.08.2016
-01.09.2022
-23.02.2015
-01.09.2022
-01.09.2022
-23.02.2015
-23.02.2015
-18.08.2016
-01.09.2022
-23.02.2015
-18.08.2016
-23.02.2015
+07.07.2023
 18.08.2016
 18.08.2016
 01.09.2022
+18.08.2016
+07.07.2023
+18.08.2016
+18.08.2016
+18.08.2016
+01.09.2022
+18.08.2016
+07.07.2023
+01.09.2022
 23.02.2015
+01.09.2022
+01.09.2022
+23.02.2015
+07.07.2023
+23.02.2015
+18.08.2016
+01.09.2022
 23.02.2015
 18.08.2016
 23.02.2015
 18.08.2016
 18.08.2016
+01.09.2022
+23.02.2015
+23.02.2015
+18.08.2016
+07.07.2023
+23.02.2015
+18.08.2016
+18.08.2016
 23.02.2015
 18.08.2016
 23.02.2015
 23.02.2015
-18.08.2016
-23.02.2015
-23.02.2015
-18.08.2016
-23.02.2015
-18.08.2016
-23.02.2015
-18.08.2016
 
 Inkrafttreten
-01.09.2022
 01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.09.2022
-01.08.2016
-01.09.2022
-17.10.2015
-01.09.2022
-01.09.2022
-17.10.2015
-17.10.2015
-01.08.2016
-01.09.2022
-17.10.2015
-01.08.2016
-17.10.2015
+01.08.2023
 01.08.2016
 01.08.2016
 01.09.2022
+01.08.2016
+01.08.2023
+01.08.2016
+01.08.2016
+01.08.2016
+01.09.2022
+01.08.2016
+01.08.2023
+01.09.2022
 17.10.2015
+01.09.2022
+01.09.2022
+17.10.2015
+01.08.2023
+17.10.2015
+01.08.2016
+01.09.2022
 17.10.2015
 01.08.2016
 17.10.2015
 01.08.2016
 01.08.2016
+01.09.2022
+17.10.2015
+17.10.2015
+01.08.2016
+01.08.2023
+17.10.2015
+01.08.2016
+01.08.2016
 17.10.2015
 01.08.2016
 17.10.2015
 17.10.2015
-01.08.2016
-17.10.2015
-17.10.2015
-01.08.2016
-17.10.2015
-01.08.2016
-17.10.2015
-01.08.2016
 
 Änderung
 eingefügt
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
 geändert
+eingefügt
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -2662,82 +3429,268 @@ eingefügt
 Titel geändert
 geändert
 geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-aufgehoben
 geändert
 eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
 geändert
 aufgehoben
+geändert
+aufgehoben
+geändert
 eingefügt
 
 GS Fundstelle
-GS 2022/051
 GS 2016/032
-GS 2016/032
-GS 2016/032
-GS 2016/032
-GS 2022/051
-GS 2016/032
-GS 2022/051
-GS 2015/053
-GS 2022/051
-GS 2022/051
-GS 2015/053
-GS 2015/053
-GS 2016/032
-GS 2022/051
-GS 2015/053
-GS 2016/032
-GS 2015/053
+GS 2023/045
 GS 2016/032
 GS 2016/032
 GS 2022/051
+GS 2016/032
+GS 2023/045
+GS 2016/032
+GS 2016/032
+GS 2016/032
+GS 2022/051
+GS 2016/032
+GS 2023/045
+GS 2022/051
 GS 2015/053
+GS 2022/051
+GS 2022/051
+GS 2015/053
+GS 2023/045
+GS 2015/053
+GS 2016/032
+GS 2022/051
 GS 2015/053
 GS 2016/032
 GS 2015/053
 GS 2016/032
 GS 2016/032
+GS 2022/051
+GS 2015/053
+GS 2015/053
+GS 2016/032
+GS 2023/045
+GS 2015/053
+GS 2016/032
+GS 2016/032
 GS 2015/053
 GS 2016/032
 GS 2015/053
 GS 2015/053
-GS 2016/032
-GS 2015/053
-GS 2015/053
-GS 2016/032
-GS 2015/053
-GS 2016/032
-GS 2015/053
-GS 2016/032
-
-31
 
 414.413
 Element
+§ 38
+§ 38 Abs. 1
+§ 38 Abs. 2
+§ 39 Abs. 1, a)
+§ 39 Abs. 1, c)
+§ 39 Abs. 1, c)
+§ 39 Abs. 1, d)
+§ 39 Abs. 1, e)
+§ 39a
+Titel 6.4.
+§ 40a
+§ 41 Abs. 1
+§ 41 Abs. 2
+§ 42 Abs. 1
 § 42 Abs. 1
 § 42 Abs. 2
+§ 42 Abs. 2
+§ 42 Abs. 3
 Titel 6.5.
+Titel 6.5.
+§ 43 Abs. 1
 § 43 Abs. 1
 § 43 Abs. 1, a)
 § 44 Abs. 1
 § 44 Abs. 1
+§ 44 Abs. 1
 § 44 Abs. 2
+§ 44 Abs. 3
 § 44 Abs. 3
 § 44 Abs. 3, b)
 § 44 Abs. 3, c)
+§ 44 Abs. 4
+§ 45 Abs. 1
 § 45 Abs. 1
 § 46 Abs. 1
+§ 46 Abs. 1
+§ 46 Abs. 2
 § 46 Abs. 2
 § 47 Abs. 1
+
+Beschluss
+18.08.2016
+23.02.2015
+23.02.2015
+18.08.2016
+23.02.2015
+18.08.2016
+23.02.2015
+18.08.2016
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+23.02.2015
+07.07.2023
+23.02.2015
+07.07.2023
+07.07.2023
+23.02.2015
+07.07.2023
+23.02.2015
+07.07.2023
+18.08.2016
+23.02.2015
+01.09.2022
+07.07.2023
+23.02.2015
+23.02.2015
+07.07.2023
+23.02.2015
+23.02.2015
+07.07.2023
+23.02.2015
+07.07.2023
+23.02.2015
+07.07.2023
+23.02.2015
+07.07.2023
+23.02.2015
+
+Inkrafttreten
+01.08.2016
+17.10.2015
+17.10.2015
+01.08.2016
+17.10.2015
+01.08.2016
+17.10.2015
+01.08.2016
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+17.10.2015
+01.08.2023
+17.10.2015
+01.08.2023
+01.08.2023
+17.10.2015
+01.08.2023
+17.10.2015
+01.08.2023
+01.08.2016
+17.10.2015
+01.09.2022
+01.08.2023
+17.10.2015
+17.10.2015
+01.08.2023
+17.10.2015
+17.10.2015
+01.08.2023
+17.10.2015
+01.08.2023
+17.10.2015
+01.08.2023
+17.10.2015
+01.08.2023
+17.10.2015
+
+Änderung
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2016/032
+GS 2015/053
+GS 2015/053
+GS 2016/032
+GS 2015/053
+GS 2016/032
+GS 2015/053
+GS 2016/032
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2015/053
+GS 2023/045
+GS 2015/053
+GS 2023/045
+GS 2023/045
+GS 2015/053
+GS 2023/045
+GS 2015/053
+GS 2023/045
+GS 2016/032
+GS 2015/053
+GS 2022/051
+GS 2023/045
+GS 2015/053
+GS 2015/053
+GS 2023/045
+GS 2015/053
+GS 2015/053
+GS 2023/045
+GS 2015/053
+GS 2023/045
+GS 2015/053
+GS 2023/045
+GS 2015/053
+GS 2023/045
+GS 2015/053
+
+39
+
+414.413
+Element
+§ 47 Abs. 1
+§ 48 Abs. 1
 § 48 Abs. 1
 § 48 Abs. 1a
 § 48 Abs. 1a
@@ -2748,32 +3701,27 @@ Titel 6.6.
 § 49 Abs. 2
 § 49 Abs. 2
 § 49 Abs. 2
+§ 49 Abs. 2
+§ 49 Abs. 2a
+§ 49 Abs. 2b
+§ 49 Abs. 2c
+§ 49 Abs. 3, a)
 § 49 Abs. 3, a)
 § 49 Abs. 3, b)
 § 49 Abs. 3, c)
 § 49 Abs. 3, d)
+Titel 8.
+§ 53
 § 53 Abs. 2
 § 53 Abs. 3
+§ 54
 
-32
+40
 
 Beschluss
-23.02.2015
-23.02.2015
-23.02.2015
-23.02.2015
+07.07.2023
 18.08.2016
-23.02.2015
-01.09.2022
-23.02.2015
-23.02.2015
-23.02.2015
-23.02.2015
-23.02.2015
-23.02.2015
-23.02.2015
-23.02.2015
-18.08.2016
+07.07.2023
 23.02.2015
 18.08.2016
 18.08.2016
@@ -2783,30 +3731,25 @@ Beschluss
 25.06.2014
 18.08.2016
 01.09.2022
+07.07.2023
+07.07.2023
+07.07.2023
+07.07.2023
+23.02.2015
+07.07.2023
+18.08.2016
+18.08.2016
+18.08.2016
+07.07.2023
+07.07.2023
 23.02.2015
 18.08.2016
-18.08.2016
-18.08.2016
-23.02.2015
-18.08.2016
+07.07.2023
 
 Inkrafttreten
-17.10.2015
-17.10.2015
-17.10.2015
-17.10.2015
+01.08.2023
 01.08.2016
-17.10.2015
-01.09.2022
-17.10.2015
-17.10.2015
-17.10.2015
-17.10.2015
-17.10.2015
-17.10.2015
-17.10.2015
-17.10.2015
-01.08.2016
+01.08.2023
 17.10.2015
 01.08.2016
 01.08.2016
@@ -2816,27 +3759,22 @@ Inkrafttreten
 15.11.2014
 01.08.2016
 01.09.2022
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+17.10.2015
+01.08.2023
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2023
+01.08.2023
 17.10.2015
 01.08.2016
-01.08.2016
-01.08.2016
-17.10.2015
-01.08.2016
+01.08.2023
 
 Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -2850,29 +3788,24 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
 geändert
 geändert
 eingefügt
 aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
+aufgehoben
 
 GS Fundstelle
-GS 2015/053
-GS 2015/053
-GS 2015/053
-GS 2015/053
+GS 2023/045
 GS 2016/032
-GS 2015/053
-GS 2022/051
-GS 2015/053
-GS 2015/053
-GS 2015/053
-GS 2015/053
-GS 2015/053
-GS 2015/053
-GS 2015/053
-GS 2015/053
-GS 2016/032
+GS 2023/045
 GS 2015/053
 GS 2016/032
 GS 2016/032
@@ -2882,9 +3815,17 @@ GS 2016/032
 GS 2014/060
 GS 2016/032
 GS 2022/051
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2023/045
+GS 2015/053
+GS 2023/045
+GS 2016/032
+GS 2016/032
+GS 2016/032
+GS 2023/045
+GS 2023/045
 GS 2015/053
 GS 2016/032
-GS 2016/032
-GS 2016/032
-GS 2015/053
-GS 2016/032
+GS 2023/045
