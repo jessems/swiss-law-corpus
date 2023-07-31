@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.252.1"
 title: "Reglement für die Maturitätsprüfungen an den Gymnasien des Kantons Zürich"
 lang: "de"
-version: "2022-08-01"
-source: "https://zh.odat.ch/cc/413.252.1-117.html"
+version: "2023-08-01"
+source: "https://zh.odat.ch/cc/413.252.1-125.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21849"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -18,21 +18,23 @@ Reglement für die Maturitätsprüfungen an den Gymnasien des Kantons Zürich
 
 ###### § 1 Beziehung
 
-Das vorliegende Reglement beruht auf den Vorschriften des Bundesrates und der EDK über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar/15. Februar 1995 sowie auf den kantonalen Vorgaben zur Maturität vom 4. Juni 1996.
+Das vorliegende Reglement beruht auf den Vorschriften des Bundesrates und der EDK über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar / 15. Februar 1995 sowie auf den kantonalen Vorgaben zur Maturität vom 4. Juni 1996.
 
 ###### § 2[^3] Zeitpunkt der Prüfungen
 
-Die Maturitätsprüfungen beginnen grundsätzlich im Juni des letzten Schuljahres und werden vor den Sommerferien abgeschlossen. Einzelne Prüfungen können vorgezogen und frühestens am Ende des zweitletzten Schuljahres durchgeführt werden.
+<sup>1</sup> Die Maturitätsprüfungen beginnen grundsätzlich im Juni des letzten Schuljahres und werden vor den Sommerferien abgeschlossen. Einzelne Prüfungen können vorgezogen und frühestens am Ende des zweitletzten Schuljahres durchgeführt werden.
 
-###### § 3[^4] Zulassung
+<sup>2</sup> An der Kantonalen Maturitätsschule für Erwachsene (KME) werden die Maturitätsprüfungen am Ende des letzten Semesters der Ausbildung durchgeführt.[^4]
+
+###### § 3[^5] Zulassung
 
 Zur Prüfung werden nur Kandidatinnen und Kandidaten zugelassen, die mindestens das volle letzte Schuljahr vor der Maturität am betreffenden Gymnasium absolviert haben.
 
 # B. Massgebende Fächer
 
-###### § 4[^4] Maturitätsfächer
+###### § 4[^5] Maturitätsfächer
 
-<sup>1</sup> Zehn Grundlagenfächer, ein Schwerpunktfach, ein Ergänzungsfach und die Maturitätsarbeit bilden die Maturitätsfächer.
+<sup>1</sup> Zehn Grundlagenfächer, ein Schwerpunktfach, ein Ergänzungsfach und die Maturaarbeit[^6] bilden die Maturitätsfächer.
 
 <sup>2</sup> Grundlagenfächer sind:
 
@@ -58,11 +60,13 @@ Zur Prüfung werden nur Kandidatinnen und Kandidaten zugelassen, die mindestens 
 - 3. Mathematik
 - 4. Schwerpunktfach
 
-<sup>2</sup> Die Fächer 5 und 6 werden von den Schülerinnen und Schülern im Rahmen der an der Schule angebotenen Möglichkeiten gewählt, wobei das Schwerpunktfach oder Teilfächer daraus ausgeschlossen sind. Unter den Fächern 4, 5 und 6 muss eines Biologie oder Chemie oder Physik und eines Geschichte oder Geographie oder Wirtschaft und Recht[^5] enthalten.
+<sup>2</sup> Die Fächer 5 und 6 werden von den Schülerinnen und Schülern im Rahmen der an der Schule angebotenen Möglichkeiten gewählt, wobei das Schwerpunktfach oder Teilfächer daraus ausgeschlossen sind. Unter den Fächern 4, 5 und 6 muss eines Biologie oder Chemie oder Physik und eines Geschichte oder Geographie oder Wirtschaft und Recht enthalten.[^7]
 
 <sup>3</sup> Die Fächer 1, 2, 3 und 4 werden schriftlich und mündlich geprüft; von den Fächern 5 und 6 muss mindestens eines schriftlich geprüft werden. Eine praktische Prüfung in Bildnerischem Gestalten, Musik oder Sport ersetzt den mündlichen oder schriftlichen Teil einer Prüfung.
 
-<sup>4</sup> Die Schulleitung bestimmt die Prüfungsart. Sie kann ergänzende Regelungen treffen.
+<sup>4</sup> An der KME werden die Fächer 5 und 6 von den Schülerinnen und Schülern im Rahmen der an der Schule angebotenen Möglichkeiten gewählt, wobei das Schwerpunktfach oder Teilfächer daraus ausgeschlossen sind. Unter den Fächern 4, 5 und 6 muss eines Biologie, Chemie oder Physik und eines Geschichte, Geografie, Wirtschaft und Recht, Ergänzungsfach Philosophie oder Anwendungen der Mathematik enthalten.[^4]
+
+<sup>5</sup> Die Schulleitung bestimmt die Prüfungsart. Sie kann ergänzende Regelungen treffen.
 
 ###### § 6 Prüfungsinhalte
 
@@ -94,13 +98,23 @@ Die Prüfungen werden durch die Fachlehrpersonen unter Beizug von Expertinnen un
 
 ###### § 12 Unregelmässigkeiten
 
-<sup>1</sup> Die Benützung unerlaubter Hilfsmittel sowie jede andere Unredlichkeit kann den Ausschluss von der Prüfung, die Verweigerung oder die Ungültigerklärung des Maturitätszeugnisses zur Folge haben. Über den Ausschluss entscheidet die Schulleitung, über die Verweigerung oder Ungültigerklärung des Maturitätszeugnisses die Schulkommission[^4]. Die Maturitätsprüfung gilt in diesen Fällen als nicht bestanden.
+<sup>1</sup> Die Benützung unerlaubter Hilfsmittel sowie jede andere Unredlichkeit kann den Ausschluss von der Prüfung, die Verweigerung oder die Ungültigerklärung des Maturitätszeugnisses zur Folge haben. Über den Ausschluss entscheidet die Schulleitung, über die Verweigerung oder Ungültigerklärung des Maturitätszeugnisses die Schulkommission[^5]. Die Maturitätsprüfung gilt in diesen Fällen als nicht bestanden.
 
 <sup>2</sup> Kandidatinnen und Kandidaten, die aus diesen Gründen abgewiesen werden, haben in der Regel die ganze Prüfung zu wiederholen und können erst zur folgenden ordentlichen Maturitätsprüfung wieder zugelassen werden. Über Ausnahmen entscheidet die Schulleitung.
 
-<sup>3</sup> In schweren Fällen kann der Kandidatin oder dem Kandidaten eine Wiederholung der Prüfung durch Beschluss der Schulkommission[^4] verweigert werden.
+<sup>3</sup> In schweren Fällen kann der Kandidatin oder dem Kandidaten eine Wiederholung der Prüfung durch Beschluss der Schulkommission[^5] verweigert werden.
 
 <sup>4</sup> Die Kandidatinnen und Kandidaten sind vor den Prüfungen auf diese Bestimmungen aufmerksam zu machen.
+
+###### § 12a[^4] Verhinderung
+
+<sup>1</sup> Wer die Prüfung oder Teile davon aufgrund eines zwingenden, unvorhersehbaren und unabwendbaren Verhinderungsgrundes nicht antreten oder zu Ende führen kann, meldet dies unverzüglich der Schulleitung oder der Prüfungsaufsicht.
+
+<sup>2</sup> Der Verhinderungsgrund ist zu belegen. Wer medizinische Gründe geltend macht, reicht der Schulleitung innert dreier Tage nach dem Prüfungstermin ein ärztliches Zeugnis ein.
+
+<sup>3</sup> Wer einer Prüfung oder Teilen davon unentschuldigt fernbleibt, hat die Prüfung nicht bestanden.
+
+<sup>4</sup> Verhinderungsgründe, die zum Zeitpunkt der Prüfung bekannt oder erkennbar waren, können nicht mehr geltend gemacht werden, nachdem die Prüfung ganz oder teilweise abgelegt wurde.
 
 # D. Beurteilung der Leistungen und Ermittlung der Noten
 
@@ -108,41 +122,41 @@ Die Prüfungen werden durch die Fachlehrpersonen unter Beizug von Expertinnen un
 
 Die Leistungen in den für die Maturität massgeblichen Fächern werden mit ganzen und halben Noten bewertet. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
 
-###### § 14[^4] Ermittlung der Noten
+###### § 14[^5] Ermittlung der Noten
 
 <sup>1</sup> Die Maturitätsnoten setzen sich aus den Erfahrungsnoten und in Fächern, in denen Prüfungen stattfinden, zusätzlich aus den Prüfungsnoten zusammen. Die Noten werden wie folgt ermittelt:
 
-<sup>2</sup> Erfahrungsnote: In allen Maturitätsfächern wird eine Erfahrungsnote gebildet. Die Erfahrungsnote ist das ungerundete Mittel der Noten der letzten beiden Semester, in denen das Fach unterrichtet wurde. Wird ein Fach in beiden Semestern des zweitletzten oder in beiden Semestern des letzten Schuljahres vor der Maturität unterrichtet, ist die Erfahrungsnote die Note aus dem entsprechenden Jahreszeugnis.[^6]
+<sup>2</sup> Erfahrungsnote: In allen Maturitätsfächern wird eine Erfahrungsnote gebildet. Die Erfahrungsnote ist das ungerundete Mittel der Noten der letzten beiden Semester, in denen das Fach unterrichtet wurde. Wird ein Fach in beiden Semestern des zweitletzten oder in beiden Semestern des letzten Schuljahres vor der Maturität unterrichtet, ist die Erfahrungsnote die Note aus dem entsprechenden Jahreszeugnis.[^8]
 
 <sup>3</sup> Die Schulleitung bezeichnet die Semester, deren Zeugnisnoten für die Erfahrungsnote zählen, entsprechend dem Lehrplan der Schule.
 
 <sup>4</sup> Prüfungsnote: Für die schriftlichen und mündlichen Prüfungen werden ganze und halbe Noten erteilt. Als Prüfungsnote wird das ungerundete Mittel aus den beiden Noten bezeichnet; in Fächern mit nur einer Prüfung gilt die erteilte Note als Prüfungsnote.
 
-<sup>5</sup> Maturitätsarbeitsnote: Die Maturitätsnote für die Maturitätsarbeit wird aufgrund der Bewertung des Arbeitsprozesses, der schriftlichen Arbeit und ihrer Präsentation gesetzt. Jede dieser drei Teilleistungen wird nach der von der Schule festgelegten Gewichtung zu mindestens 25% in Noten bewertet. Das gewichtete Mittel wird nach der nächsten ganzen oder halben Zahl gerundet und ergibt die Maturitätsarbeitsnote. Wird eine dieser drei Teilleistungen ohne zwingenden Grund nicht oder nicht rechtzeitig erbracht, so wird dies bei der Bewertung der Teilleistung, bis zur Erteilung der Note 1, angemessen berücksichtigt.[^3]
+<sup>5</sup> Maturaarbeitsnote[^6]: Die Maturitätsnote für die Maturaarbeit[^6] wird aufgrund der Bewertung des Arbeitsprozesses, der schriftlichen Arbeit und ihrer Präsentation gesetzt. Jede dieser drei Teilleistungen wird nach der von der Schule festgelegten Gewichtung zu mindestens 25% in Noten bewertet. Das gewichtete Mittel wird nach der nächsten ganzen oder halben Zahl gerundet und ergibt die Maturaarbeitsnote[^6]. Wird eine dieser drei Teilleistungen ohne zwingenden Grund nicht oder nicht rechtzeitig erbracht, so wird dies bei der Bewertung der Teilleistung, bis zur Erteilung der Note 1, angemessen berücksichtigt.[^3]
 
 <sup>6</sup> Maturitätsnote: Das Mittel aus Erfahrungs- und Prüfungsnote wird nach der nächsten ganzen oder halben Zahl gerundet. Ist der Bruchteil des Mittels eine Viertelnote, so ist aufzurunden. Die so ermittelte Note ist die Maturitätsnote im betreffenden Fach. In Fächern, in denen keine Prüfung stattfindet, wird die Rundung auf die Maturitätsnote direkt von der Erfahrungsnote aus vorgenommen.
 
-###### § 15[^4] Maturitätsarbeit
+###### § 15[^5] Maturaarbeit
 
-<sup>1</sup> Einzelheiten zur Einreichung, Präsentation und Bewertung der Maturitätsarbeit sind in den Richtlinien der Schulen geregelt. Die Maturitätsarbeit kann in anonymisierter Form zum Zweck der Feststellung von Plagiaten in einer Datenbank erfasst werden.
+<sup>1</sup> Einzelheiten zur Einreichung, Präsentation und Bewertung der Maturaarbeit[^6] sind in den Richtlinien der Schulen geregelt. Die Maturaarbeit[^6] kann in anonymisierter Form zum Zweck der Feststellung von Plagiaten in einer Datenbank erfasst werden.
 
-<sup>2</sup> Mit der Einreichung der Maturitätsarbeit ist eine persönlich unterzeichnete Erklärung abzugeben, in welcher die selbstständige Abfassung der Arbeit ohne Benützung anderer als der angegebenen Quellen oder Hilfsmittel bestätigt wird.
+<sup>2</sup> Mit der Einreichung der Maturaarbeit[^6] ist eine persönlich unterzeichnete Erklärung abzugeben, in welcher die selbstständige Abfassung der Arbeit ohne Benützung anderer als der angegebenen Quellen oder Hilfsmittel bestätigt wird.
 
 <sup>3</sup> Die Bestimmungen von § 12 gelten sinngemäss.
 
 # E. Prüfungsentscheid
 
-###### § 16[^4] Bedingungen für die Erteilung des Maturitätsausweises
+###### § 16[^5] Bedingungen für die Erteilung des Maturitätsausweises
 
 Die Maturität ist bestanden, wenn
 
-- a. die Prüfungen in allen Maturitätsfächern abgelegt und die Maturitätsarbeit abgegeben wurden,
-- b. in den 12 Maturitätsfächern sowie der Maturitätsarbeit die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe aller Notenabweichungen von 4 nach oben,
+- a. die Prüfungen in allen Maturitätsfächern abgelegt und die Maturaarbeit[^6] abgegeben wurden,
+- b. in den 12 Maturitätsfächern sowie der Maturaarbeit[^6] die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe aller Notenabweichungen von 4 nach oben,
 - c. nicht mehr als vier Noten unter 4 erteilt wurden.
 
 ###### § 17 Entscheid
 
-Der Entscheid über das Bestehen der Maturität wird auf Antrag der Rektorin oder des Rektors durch die Schulkommission[^4] gefällt. Er kann für Einzelfälle, in denen sich der Abschluss einer Kandidatin oder eines Kandidaten verzögert, an die Präsidentin oder den Präsidenten der Schulkommission[^4]
+Der Entscheid über das Bestehen der Maturität wird auf Antrag der Rektorin oder des Rektors durch die Schulkommission[^5] gefällt. Er kann für Einzelfälle, in denen sich der Abschluss einer Kandidatin oder eines Kandidaten verzögert, an die Präsidentin oder den Präsidenten der Schulkommission[^5]
 
 delegiert werden.
 
@@ -152,11 +166,11 @@ delegiert werden.
 
 <sup>2</sup> Zu einer Wiederholung des letzten Schuljahres und der Prüfung werden auch Kandidatinnen und Kandidaten zugelassen, die bereits ein Jahr repetiert haben.
 
-<sup>3</sup> Die Maturitätsarbeit muss nicht wiederholt werden.
+<sup>3</sup> Die Maturaarbeit[^6] muss nicht wiederholt werden.
 
 # F. Maturitätsausweis
 
-###### § 19[^4] Maturitätsausweis
+###### § 19[^5] Maturitätsausweis
 
 <sup>1</sup> Der Maturitätsausweis enthält:
 
@@ -165,11 +179,13 @@ delegiert werden.
 - c. Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin oder des Inhabers,
 - d. die Angabe der Zeit, während der die Inhaberin oder der Inhaber die Schule besucht hat, mit Datum des Eintritts und des Austritts,
 - e. die Noten der 12 Maturitätsfächer gemäss § 4 und des Faches Sport im Grundlagenbereich,
-- f. das Thema und die Note der Maturitätsarbeit,
+- f. das Thema und die Note der Maturaarbeit[^6],
 - g. gegebenenfalls einen Hinweis auf die Zweisprachigkeit der Maturität mit Angabe der zweiten Sprache,
-- h. die Unterschriften der Rektorin oder des Rektors der Schule und der zur Unterzeichnung berechtigten Person der kantonalen Bildungsdirektion[^4].
+- h. die Unterschriften der Rektorin oder des Rektors der Schule und der zur Unterzeichnung berechtigten Person der kantonalen Bildungsdirektion[^5].
 
-<sup>2</sup> Die Bildungsdirektion[^4] erlässt Ausführungsbestimmungen.
+<sup>2</sup> Der Maturitätsausweis der KME enthält die Angaben gemäss Abs. 1 lit. a–d sowie lit. f–h sowie die Angaben nach lit. e jedoch ohne Sport.[^4]
+
+<sup>3</sup> Die Bildungsdirektion[^5] erlässt Ausführungsbestimmungen.
 
 ###### § 20 Weitere Fächer
 
@@ -177,11 +193,11 @@ Der Maturitätsausweis kann ausser den Noten für die massgebenden Fächer und f
 
 # G. Rechtsmittel
 
-###### § 21[^4] Rekurs
+###### § 21[^5] Rekurs
 
-Entscheide der Schulleitung oder der Schulkommission unterliegen dem Rekurs an die Bildungsdirektion. Die Rekursfrist und das Verfahren richten sich nach dem Verwaltungsrechtspflegegesetz[^7] des Kantons Zürich.
+Entscheide der Schulleitung oder der Schulkommission unterliegen dem Rekurs an die Bildungsdirektion. Die Rekursfrist und das Verfahren richten sich nach dem Verwaltungsrechtspflegegesetz[^9] des Kantons Zürich.
 
-# H. Schlussbestimmungen[^4]
+# H. Schlussbestimmungen[^5]
 
 ###### § 22[^3] Inkrafttreten
 
@@ -196,7 +212,10 @@ Die Änderung des Reglements tritt auf Beginn des Schuljahrs 2011/2012 (22. Augu
 [^1]: OS 54, 560.
 [^2]: Vom Erziehungsrat erlassen.
 [^3]: Fassung gemäss Beschluss des Bildungsrates vom 30. August 2010 (OS 66, 315; ABl 2011, 631). In Kraft seit 22. August 2011.
-[^4]: Fassung gemäss Beschluss des Bildungsrates vom 26. Mai 2008 (OS 63, 451). In Kraft seit 18. August 2008.
-[^5]: Dieses Reglement gilt mit den folgenden Abweichungen auch für die Kantonale Maturitätsschule für Erwachsene (KME): – § 2: an der KME am Ende des letzten Semesters der Ausbildung. –§ 5 Abs. 2: an der KME statt Geschichte, Geographie oder Wirtschaft und Recht auch die Ergänzungsfächer Philosophie und Anwendungen der Mathematik. – § 19 lit. e: an der KME ohne Sport. – § 22 Abs. 2: an der KME Reglement für die Maturitätsprüfungen an der Lehramtsabteilung der KME vom 10. August 1982.
-[^6]: Fassung gemäss Beschluss des Bildungsrates vom 14. März 2022 (OS 77, 282; ABl 2022-03-25). In Kraft seit 1. August 2022.
-[^7]: LS 175.2.
+[^4]: Eingefügt durch Beschluss des Bildungsrates vom 25. August 2021 (OS 77, 97; ABl 2021-09-03). In Kraft seit 1. August 2023.
+[^5]: Fassung gemäss Beschluss des Bildungsrates vom 26. Mai 2008 (OS 63, 451). In Kraft seit 18. August 2008.
+[^6]: Fassung gemäss Beschluss des Bildungsrates vom 25. August 2021 (OS 77, 97; ABl 2021-09-03). In Kraft seit 1. August 2023.
+[^7]: Fassung gemäss Berichtigung vom 25. April 2024 (OS 79, 162). In Kraft seit 1. August 2023.
+[^8]: Fassung gemäss Beschluss des Bildungsrates vom 14. März 2022 (OS 77, 282; ABl 2022-03-25). In Kraft seit 1. August 2022.
+[^9]: LS 175.2.
+[^10]: Dieses Reglement gilt mit den folgenden Abweichungen auch für die Kantonale Maturitätsschule für Erwachsene (KME): –§ 2: an der KME am Ende des letzten Semesters der Ausbildung. –§ 19 lit. e: an der KME ohne Sport. –§ 22 Abs. 2: an der KME Reglement für die Maturitätsprüfungen an der Lehramtsabteilung der KME vom 10. August 1982.
