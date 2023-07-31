@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "417.42.1"
 title: "RÈGLEMENT relatif aux formations gymnasiales pour adultes"
 lang: "fr"
-version: "2022-08-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2122945/html"
+version: "2023-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/cf55b541-5e30-4441-989e-e73ae13a1001/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34007"
 format: "portal-html"
 ---
@@ -179,7 +179,7 @@ arrête
 
 ###### Art. 22 Nombre de notes[^17]
 
-<sup>1</sup> Le nombre minimum de notes requis pour établir la note annuelle d'une discipline correspond au nombre de périodes d'enseignement hebdomadaires dans la discipline considérée, plus 2.
+<sup>1</sup> Le nombre minimum de notes requis pour établir la note annuelle d'une discipline correspond, en principe, au nombre de périodes d'enseignement hebdomadaires dans la discipline considérée, plus 2.
 
 ###### Art. 23 Promotion annuelle[^18]
 
@@ -237,7 +237,7 @@ arrête
 
 ###### Art. 31 Nombre de notes[^22]
 
-<sup>1</sup> Le nombre minimum de notes requis pour établir la note annuelle d'une discipline correspond au nombre de périodes d'enseignement hebdomadaires dans la discipline considérée, plus 2.
+<sup>1</sup> Le nombre minimum de notes requis pour établir la note annuelle d'une discipline correspond, en principe, au nombre de périodes d'enseignement hebdomadaires dans la discipline considérée, plus 2.
 
 ###### Art. 32 Stage extrascolaire[^23]
 
