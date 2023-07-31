@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.16-1"
 title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219853/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231270/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24017"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten
 in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV)
-vom 22.06.2006 (Stand 01.08.2022)
+vom 22.06.2006 (Stand 01.08.2023)
 
 1 Allgemeine Bestimmungen
 Art. 1
@@ -338,6 +338,16 @@ Kasernenstrasse 27
 
 3000 Bern 22
 Sie ist auch auf Internet verfügbar unter: http://www.edk.ch > Themen > Bildungsfinanzierung > Berufsfachschulen
+Art. A1-6 *
+1
+Die Änderung vom 21. Oktober 2021 des Anhangs zur BFSV wird nur in Form
+eines Verweises publiziert.
+Sie kann bei folgender Stelle bezogen werden:
+Bildungs- und Kulturdirektion des Kantons Bern
+Mittelschul- und Berufsbildungsamt
+Kasernenstrasse 27
+3000 Bern 22
+Sie ist auch auf Internet verfügbar unter: http://www.edk.ch > Themen > Bildungsfinanzierung > Berufsfachschulen
 
 Bern, 22. Juni 2006
 
@@ -359,6 +369,7 @@ Beschluss
 30.10.2015
 25.10.2019
 30.10.2020
+21.10.2021
 
 Inkrafttreten
 01.08.2007
@@ -368,6 +379,7 @@ Inkrafttreten
 01.08.2017
 01.08.2021
 01.08.2022
+01.08.2023
 
 Element
 Erlass
@@ -377,11 +389,13 @@ Art. A1-2
 Art. A1-3
 Art. A1-4
 Art. A1-5
+Art. A1-6
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -395,6 +409,7 @@ BAG-Fundstelle
 16-008
 21-024
 21-086
+22-017
 
 439.16-1
 
@@ -409,6 +424,7 @@ Art. A1-2
 Art. A1-3
 Art. A1-4
 Art. A1-5
+Art. A1-6
 
 Beschluss
 22.06.2006
@@ -418,6 +434,7 @@ Beschluss
 30.10.2015
 25.10.2019
 30.10.2020
+21.10.2021
 
 Inkrafttreten
 01.08.2007
@@ -427,11 +444,13 @@ Inkrafttreten
 01.08.2017
 01.08.2021
 01.08.2022
+01.08.2023
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -445,3 +464,4 @@ BAG-Fundstelle
 16-008
 21-024
 21-086
+22-017
