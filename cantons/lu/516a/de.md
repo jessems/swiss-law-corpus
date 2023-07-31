@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "516a"
 title: "Studienreglement über die Ausbildung der Pädagogischen Hochschule Luzern"
 lang: "de"
-version: "2021-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/516a/versions/3771/show_as_json"
+version: "2023-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/516a/versions/4114/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11843"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Studienreglement<br>über die Ausbildung der Pädagogischen Hochschule Luzern
 
 (PH-Ausbildungsreglement)
 
-vom 20.09.2013 (Stand 01.08.2021)
+vom 20.09.2013 (Stand 01.08.2023)
 
 Der Rektor der Pädagogischen Hochschule Luzern,
 
@@ -88,9 +88,9 @@ beschliesst:
 
 ###### Art. 7 Aufnahmevoraussetzung Studiengang Schulische Heilpädagogik
 
-<sup>1</sup> Bewerberinnen und Bewerber mit EDK-anerkanntem Lehrdiplom haben nachzuweisen, dass sie über unterrichtspraktische Erfahrung im Umfang von mindestens 40 Prozent Beschäftigungsgrad während eines Jahres verfügen. \*
+<sup>1</sup> … \*
 
-<sup>2</sup> Bewerberinnen und Bewerber ohne EDK-anerkanntes Lehrdiplom haben nachzuweisen, dass sie über unterrichtspraktische Erfahrung oder praktische Erfahrung im Arbeitsfeld eines verwandten Studienbereichs im Umfang von mindestens 40 Prozent Beschäftigungsgrad während eines Jahres verfügen. \*
+<sup>2</sup> … \*
 
 <sup>3</sup> Die Zulassung zum berufsbegleitenden Studium im Studiengang Schulische Heilpädagogik setzt eine Bestätigung über ein bestehendes Anstellungsverhältnis oder eine Absichtserklärung über ein ab Studienbeginn geplantes Anstellungsverhältnis im heilpädagogischen Bereich voraus. Studierende ohne EDK-anerkanntes Lehrdiplom sind davon ausgenommen, solange sie ausschliesslich Zusatzleistungen erbringen. \*
 
@@ -284,7 +284,7 @@ beschliesst:
 
 ###### Art. 25 Wiederholung
 
-<sup>1</sup> Ein nichtbestandener Leistungsnachweis, der als Anforderung für das Bestehen eines Teilmoduls gilt, kann zweimal wiederholt werden. Praktika sowie Teilmodule, die aufgrund verletzter Präsenzpflicht nicht bestanden werden, können einmal wiederholt werden.
+<sup>1</sup> Ein nichtbestandener Leistungsnachweis, der als Anforderung für das Bestehen eines Teilmoduls gilt, kann zweimal wiederholt werden. Praktika, Teilmodule der Eignungsabklärung sowie Teilmodule, die aufgrund verletzter Präsenzpflicht nicht bestanden werden, können einmal wiederholt werden. \*
 
 <sup>2</sup> In den Studiengängen Kindergarten/Unterstufe, Primarstufe und Sekundarstufe I müssen Studierende alle Teilmodule, die zur Eignungsabklärung gehören, wiederholen, wenn ein Teilmodul nicht erfüllt ist. \*
 
@@ -564,8 +564,10 @@ G 2013 452
 | Art. 6 Abs. 1, b. | 01.06.2021 | 01.08.2021 | geändert | G 2021-049 |
 | Art. 6 Abs. 1, c. | 20.11.2015 | 01.02.2016 | geändert | G 2015 353 |
 | Art. 7 Abs. 1 | 01.06.2021 | 01.08.2021 | geändert | G 2021-049 |
+| Art. 7 Abs. 1 | 27.04.2023 | 01.08.2023 | aufgehoben | G 2023-049 |
 | Art. 7 Abs. 2 | 20.11.2015 | 01.02.2016 | geändert | G 2015 353 |
 | Art. 7 Abs. 2 | 01.06.2021 | 01.08.2021 | geändert | G 2021-049 |
+| Art. 7 Abs. 2 | 27.04.2023 | 01.08.2023 | aufgehoben | G 2023-049 |
 | Art. 7 Abs. 3 | 01.06.2021 | 01.08.2021 | geändert | G 2021-049 |
 | Art. 7a | 29.05.2017 | 01.08.2017 | eingefügt | G 2017-074 |
 | Art. 7a Abs. 1, b. | 30.05.2018 | 01.08.2018 | geändert | G 2018-040 |
@@ -637,6 +639,7 @@ G 2013 452
 | Art. 23 Abs. 1 | 01.06.2021 | 01.08.2021 | geändert | G 2021-049 |
 | Art. 23 Abs. 2 | 29.05.2017 | 01.08.2017 | geändert | G 2017-074 |
 | Art. 23 Abs. 2 | 01.06.2021 | 01.08.2021 | aufgehoben | G 2021-049 |
+| Art. 25 Abs. 1 | 27.04.2023 | 01.08.2023 | geändert | G 2023-049 |
 | Art. 25 Abs. 2 | 01.06.2021 | 01.08.2021 | geändert | G 2021-049 |
 | Art. 25 Abs. 3 | 01.06.2021 | 01.08.2021 | geändert | G 2021-049 |
 | Art. 26 | 01.06.2021 | 01.08.2021 | Titel geändert | G 2021-049 |
@@ -888,6 +891,9 @@ G 2013 452
 | 01.06.2021 | 01.08.2021 | Art. 43 Abs. 1 | geändert | G 2021-049 |
 | 01.06.2021 | 01.08.2021 | Art. 43 Abs. 2 | geändert | G 2021-049 |
 | 01.06.2021 | 01.08.2021 | Art. 45a | eingefügt | G 2021-049 |
+| 27.04.2023 | 01.08.2023 | Art. 7 Abs. 1 | aufgehoben | G 2023-049 |
+| 27.04.2023 | 01.08.2023 | Art. 7 Abs. 2 | aufgehoben | G 2023-049 |
+| 27.04.2023 | 01.08.2023 | Art. 25 Abs. 1 | geändert | G 2023-049 |
 
 [^1]: SRL Nr. 515
 [^2]: SRL Nr. 516
