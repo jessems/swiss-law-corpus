@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/704"
 title: "Ordinanza dell' 8 novembre 2006 sugli emolumenti del DDPS (OEm-DDPS)"
 short: "OEm-DDPS"
 lang: "it"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/704/20121001/it/xml/fedlex-data-admin-ch-eli-cc-2006-704-20121001-it-xml-5.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/704/20230801/it/xml/fedlex-data-admin-ch-eli-cc-2006-704-20230801-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli emolumenti del DDPS
 
 (OEm-DDPS)
 
-dell’8 novembre 2006 (Stato 1° ottobre 2012)
+dell’8 novembre 2006 (Stato 1° agosto 2023)
 
 Il Consiglio federale svizzero,
 
@@ -60,15 +60,9 @@ Gli esercenti d’impianti nucleari partecipano alla copertura dei costi d’ese
 
 <sup>2</sup> Se l’emolumento è calcolato in funzione degli oneri, sono applicabili le tariffe orarie di cui all’allegato. Esse comprendono i costi del materiale usualmente necessario.
 
-<sup>3</sup>
+<sup>3</sup> ...[^4]
 
-Per le prestazioni fornite con aeromobili sono fatturati i costi integrali. I costi sono composti dalle tariffe orarie per le prestazioni fornite con aeromobili delle Forze aeree secondo il numero 2 dell’allegato e dagli esborsi per:
-
-- a. la conclusione di assicurazioni speciali;
-- b. le prestazioni non connesse al volo vero e proprio che, su richiesta del committente, sono fornite a titolo eccezionale per il tramite delle Forze aeree;
-- c. maggiori o minori costi considerevoli dovuti al carburante.[^4]
-
-<sup>4</sup> …[^5]
+<sup>4</sup> ...[^5]
 
 <sup>5</sup> Oltre agli esborsi di cui all’articolo 6 capoverso 2 OgeEm[^6], è considerata un esborso anche l’imposta sul valore aggiunto.
 
@@ -109,25 +103,12 @@ Allegato
 |---|---|
 | A dipendenza delle conoscenze specialistiche richieste e del livello di funzione | <br>90.– a 150.– |
 
-## 2 Tariffe orarie per le prestazioni fornite con aeromobili delle Forze aeree
-
-| Tipo di aeromobile | Tariffa oraria in franchi |
-|---|---|
-| 2.1 Falcon 50 | 8 600.– |
-| 2.2 Excel Citation | 6 200.– |
-| 2.3 Beech 1900D | 4 650.– |
-| 2.4 Super King Air | 4 500.– |
-| 2.5 Porter PC-6 | 2 300.– |
-| 2.6 PC-12 | 5 000.– |
-| 2.7 Twin Otter | 3 200.– |
-| 2.8 Super Puma/Cougar | 10 900.– |
-| 2.9 EC 635 | 5 300.– |
-| 2.10 Ricognitore telecomandato ADS 95 (senza aeromobile di scorta) | 7 300.– |
+## 2 ...
 
 [^1]: RS 172.010
 [^2]: RS 172.041.1
 [^3]: Introdotto dall’art. 20 n. 1 dell’O del 20 ott. 2010 sulla protezione d’emergenza in prossimità degli impianti nucleari, in vigore dal 1° gen. 2011 (RU 2010 5191).
-[^4]: Nuovo testo giusta il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5447).
+[^4]: Abrogato dal n. II dell’O del 16 giu. 2023, con effetto dal 1° ago. 2023 (RU 2023 324).
 [^5]: Abrogato dal n. I dell’O del 17 nov. 2010, con effetto dal 1° gen. 2011 (RU 2010 5447).
 [^6]: RS 172.041.1
 [^7]: RS 172.041.1
