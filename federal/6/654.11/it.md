@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/646"
 title: "Ordinanza del 29 settembre 2017 sullo scambio automatico internazionale delle rendicontazioni Paese per Paese di gruppi di imprese multinazionali (OSRPP)"
 short: "OSRPP"
 lang: "it"
-version: "2020-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/646/20201201/it/xml/fedlex-data-admin-ch-eli-cc-2017-646-20201201-it-xml-2.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/646/20230801/it/xml/fedlex-data-admin-ch-eli-cc-2017-646-20230801-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sullo scambio automatico internazionale <br>delle rendicontazioni P
 
 (OSRPP)
 
-del 29 settembre 2017 (Stato 1° dicembre 2020)
+del 29 settembre 2017 (Stato 1° agosto 2023)
 
 Il Consiglio federale svizzero,
 
@@ -58,7 +58,7 @@ Una rendicontazione Paese per Paese contiene, distinti per Stato e territorio (G
 
 ###### Art. 2[^2] Opzioni (art. 3 cpv. 2 LSRPP)
 
-Laddove le Linee Guida dell’OCSE del 23 dicembre 2019[^3] consentono a uno Stato o a un territorio di scegliere tra più opzioni per la rendicontazione Paese per Paese, ogni ente notificante ha diritto di disporre delle medesime opzioni.
+Laddove le Linee Guida dell’OCSE del 7 ottobre 2022[^3] consentono a uno Stato o a un territorio di scegliere tra più opzioni per la rendicontazione Paese per Paese, ogni ente notificante ha diritto di disporre delle medesime opzioni.
 
 ###### Art. 3 Soglia per l’obbligo di presentare una rendicontazione Paese per Paese (art. 6 LSRPP)
 
@@ -112,7 +112,7 @@ Tabella 1
 
 |  |  |  |  |  | Nome del gruppo di imprese multinazionale *[Name of the MNE group]*: <br>Periodo fiscale oggetto della rendicontazione *[Fiscal year concerned]*:<br>Valuta degli importi indicati *[Currency used]*: |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Giurisdizione fiscale <br>*[Tax Jurisdiction]* |  | Cifra d’affari *[Revenues]* |  | Utili/perdite al lordo delle imposte *[Profit (Loss) before Income Tax]* | Imposte sugli utili pagate (principio di cassa) *[Income Tax Paid (on Cash <br>Basis)]* | Imposte sugli utili dovute anno corrente<br>*[Income Tax Accrued – Current Year]* | Capitale dichiarato *[Stated Capital]* | Utili non distribuiti prima del loro impiego *[Accumulated Earnings]* | Numero di impiegati *[Number of Employees]* | Valori patrimoniali materiali senza liquidità *[Tangible Assets other than Cash and Cash Equivalents]* |
+| Giurisdizione fiscale <br>*[Tax Jurisdiction]* |  | Cifra d’affari *[Revenues]* |  | Utili/perdite al lordo delle imposte *[Profit (Loss) before Income Tax]* | Imposte sugli utili pagate (principio di cassa) *[Income Tax Paid (on Cash**<br>Basis)]* | Imposte sugli utili dovute anno corrente<br>*[Income Tax Accrued – Current Year]* | Capitale dichiarato *[Stated Capital]* | Utili non distribuiti prima del loro impiego *[Accumulated Earnings]* | Numero di impiegati *[Number of Employees]* | Valori patrimoniali materiali senza liquidità *[Tangible Assets other than Cash and Cash Equivalents]* |
 |  | tramite transazioni con imprese indipendenti *[Unrelated Party**]* | tramite transazioni con imprese associate *[Related Party]* | complessiva<br>*[Total]* |  |  |  |  |  |  |  |
 
 Tabella 2
@@ -135,6 +135,6 @@ Tabella 3
 | Si prega di fornire ogni ulteriore informazione o spiegazione che si ritenga necessaria o che possa agevolare la comprensione delle informazioni obbligatorie fornite nella rendicontazione Paese per Paese. *[**Please include any further brief information or explanation you consider necessary or that would facilitate the understanding of the compulsory information provided in the Country-by-Country Report.]* |
 
 [^1]: RS 654.1
-[^2]: Nuovo testo giusta il n. I dell’O del 28 ott. 2020, in vigore dal 1° dic. 2020 (RU 2020 4089).
-[^3]: Le Linee Guida dell’OCSE possono essere scaricate gratuitamente dal sito Internet dell’AFC all’indirizzo www.estv.admin.ch > Diritto fiscale internazionale > Informazioni specifiche > Country-by-Country-Reporting CbCR > Pubblicazioni > Documenti dell’OCSE.
+[^2]: Nuovo testo giusta il n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 350).
+[^3]: Le Linee Guida dell’OCSE possono essere scaricate gratuitamente dal sito Internet dell’AFC all’indirizzo www.estv.admin.ch > Diritto fiscale internazionale > Country‑by‑Country-Reporting CbCR > Pubblicazioni CbCR > Documenti dell’OCSE > Guidance on the Implementation of Country-by-Country Reporting (testo originale in francese e inglese).
 [^4]: Indicare il genere delle altre attività esercitate dall’ente costitutivo del gruppo di imprese multinazionale come informazione aggiuntiva nella tabella 3.
