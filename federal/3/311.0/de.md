@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
 title: "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937"
 short: "StGB"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20230701/de/xml/fedlex-data-admin-ch-eli-cc-54-757_781_799-20230701-de-xml-13.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20230801/de/xml/fedlex-data-admin-ch-eli-cc-54-757_781_799-20230801-de-xml-14.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Schweizerisches Strafgesetzbuch
 
-vom 21. Dezember 1937 (Stand am 1. Juli 2023)
+vom 21. Dezember 1937 (Stand am 1. August 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -2212,7 +2212,7 @@ Der Schuldner, der in der Absicht, seinen Gläubiger zu schädigen, diesem eine 
 
 ###### Art. 147
 
-<sup>1</sup> Wer in der Absicht, sich oder einen andern unrechtmässig zu bereichern, durch unrichtige, unvollständige oder unbefugte Verwendung von Daten oder in vergleichbarer Weise auf einen elektronischen oder vergleichbaren Datenverarbeitungs- oder Datenübermittlungsvorgang einwirkt und dadurch eine Vermögensverschiebung zum Schaden eines andern herbeiführt oder eine Vermögensverschiebung unmittelbar darnach verdeckt, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
+<sup>1</sup> Wer in der Absicht, sich oder einen andern unrechtmässig zu bereichern, durch unrichtige, unvollständige oder unbefugte Verwendung von Daten oder in vergleichbarer Weise auf einen elektronischen oder vergleichbaren Datenverarbeitungs- oder Datenübermittlungsvorgang einwirkt und dadurch eine Vermögensverschiebung zum Schaden eines andern herbeiführt oder eine Vermögensverschiebung unmittelbar danach verdeckt, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
 <sup>2</sup> Handelt der Täter gewerbsmässig, so wird er mit Freiheitsstrafe von sechs Monaten bis zu zehn Jahren bestraft.[^199]
 
@@ -4899,81 +4899,81 @@ Folgende Behörden können Daten nach Absatz 1 vergleichen und bearbeiten:
 Die Daten dürfen verwendet werden:
 
 - a. bis zum Ablauf der Fristen für die Löschung von DNA-Profilen nach den Artikeln 16–19 des DNA-Profil-Gesetzes vom 20. Juni 2003[^520]; oder
-- b. bei einer Verurteilung wegen einer Übertretung: bis zu fünf Jahre nach Zahlung einer Busse oder nach dem Vollzug einer entsprechenden Ersatzfreiheitsstrafe.[^521]
+- [tab] b.[^521] bei einer Verurteilung wegen einer Übertretung: für eine Dauer von fünf Jahren ab dem Datum des Urteils, sofern dieses in Rechtskraft erwachsen ist.[^522]
 
-<sup>5</sup> Der Bundesrat regelt die Einzelheiten, insbesondere die Aufbewahrungsdauer der Daten, die ausserhalb von Strafverfahren erfasst worden sind, das Löschverfahren und die Zusammenarbeit mit den Kantonen. Er regelt die Übermittlung der erkennungsdienstlichen Daten durch die zuständigen Bundesbehörden und die Kantone.[^522]
+<sup>5</sup> Der Bundesrat regelt die Einzelheiten, insbesondere die Aufbewahrungsdauer der Daten, die ausserhalb von Strafverfahren erfasst worden sind, das Löschverfahren und die Zusammenarbeit mit den Kantonen. Er regelt die Übermittlung der erkennungsdienstlichen Daten durch die zuständigen Bundesbehörden und die Kantone.[^523]
 
-<sup>6</sup> Das SEM oder das Bundesamt für Polizei (fedpol) können die Daten zwecks Ausschreibungen im Schengener Informationssystem (SIS) in einem automatisierten Verfahren in den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIS überführen.[^523]
+<sup>6</sup> Das SEM oder das Bundesamt für Polizei (fedpol) können die Daten zwecks Ausschreibungen im Schengener Informationssystem (SIS) in einem automatisierten Verfahren in den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIS überführen.[^524]
 
 ### 4. …
 
-###### Art. 355[^524]
+###### Art. 355[^525]
 
 ### 5. Zusammenarbeit mit Europol
 
-#### a. Datenaustausch[^525]
+#### a. Datenaustausch[^526]
 
-###### Art. 355a[^526]
+###### Art. 355a[^527]
 
-<sup>1</sup> Das fedpol und der Nachrichtendienst des Bundes (NDB) können dem Europäischen Polizeiamt (Europol) Personendaten, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofile, weitergeben.[^527]
+<sup>1</sup> Das fedpol und der Nachrichtendienst des Bundes (NDB) können dem Europäischen Polizeiamt (Europol) Personendaten, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofile, weitergeben.[^528]
 
-<sup>2</sup> Für die Weitergabe dieser Daten gelten insbesondere die Voraussetzungen nach den Artikeln 3 und 10–13 des Abkommens vom 24. September 2004[^528] zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt.
+<sup>2</sup> Für die Weitergabe dieser Daten gelten insbesondere die Voraussetzungen nach den Artikeln 3 und 10–13 des Abkommens vom 24. September 2004[^529] zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt.
 
 <sup>3</sup> Gleichzeitig mit der Weitergabe von Daten unterrichtet das Bundesamt für Polizei Europol über die Zweckbestimmung der Daten sowie über alle Beschränkungen hinsichtlich ihrer Bearbeitung, die ihm selbst nach Massgabe der eidgenössischen oder der kantonalen Gesetzgebung auferlegt sind.
 
-<sup>4</sup> Der Austausch von Personendaten mit Europol wird dem Austausch mit einer zuständigen Behörde eines Schengen-Staates gleichgesetzt (Art. 349*b*).[^529]
+<sup>4</sup> Der Austausch von Personendaten mit Europol wird dem Austausch mit einer zuständigen Behörde eines Schengen-Staates gleichgesetzt (Art. 349*b*).[^530]
 
-#### b. Mandatserweiterung[^530]
+#### b. Mandatserweiterung[^531]
 
-###### Art. 355b[^531]
+###### Art. 355b[^532]
 
-Der Bundesrat wird ermächtigt, mit Europol im Rahmen von Artikel 3 Absatz 3 des Abkommens vom 24. September 2004[^532] zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt Änderungen des Mandatsbereichs zu vereinbaren.
+Der Bundesrat wird ermächtigt, mit Europol im Rahmen von Artikel 3 Absatz 3 des Abkommens vom 24. September 2004[^533] zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt Änderungen des Mandatsbereichs zu vereinbaren.
 
 ### 5<sup>bis</sup>. Zusammenarbeit im Rahmen der Schengen Assoziierungsabkommen.
 
 #### Zuständigkeit
 
-###### Art. 355c[^533]
+###### Art. 355c[^534]
 
-Die Polizeiorgane des Bundes und der Kantone vollziehen die Bestimmungen der Schengen-Assoziierungsabkommen[^534] nach Massgabe des innerstaatlichen Rechts.
+Die Polizeiorgane des Bundes und der Kantone vollziehen die Bestimmungen der Schengen-Assoziierungsabkommen[^535] nach Massgabe des innerstaatlichen Rechts.
 
 ### 5<sup>ter</sup>. …
 
-###### Art. 355d[^535]
+###### Art. 355d[^536]
 
 ### 5<sup>quater</sup>. SIRENE-Büro
 
-###### Art. 355e[^536]
+###### Art. 355e[^537]
 
-<sup>1</sup> Das fedpol führt die zentrale Stelle für den Austausch von Zusatzinformationen mit den Schengen Staaten (SIRENE-Büro).[^537]
+<sup>1</sup> Das fedpol führt die zentrale Stelle für den Austausch von Zusatzinformationen mit den Schengen Staaten (SIRENE-Büro).[^538]
 
 <sup>2</sup> Das SIRENE-Büro ist Anlauf-, Koordinations- und Konsultationsstelle für den Informationsaustausch im Zusammenhang mit den Ausschreibungen im SIS. Es überprüft die formelle Zulässigkeit der in- und ausländischen Ausschreibungen im SIS.
 
-###### Art. 355f und 355g[^538]
+###### Art. 355f und 355g[^539]
 
-###### Art. 356–361[^539]
+###### Art. 356–361[^540]
 
 ### 6. Mitteilung bei <br>Pornografie
 
-###### Art. 362[^540]
+###### Art. 362[^541]
 
 Stellt eine Untersuchungsbehörde fest, dass pornografische Gegenstände (Art. 197 Abs. 4) in einem fremden Staate hergestellt oder von dort aus eingeführt worden sind, so informiert sie sofort die zur Bekämpfung der Pornografie eingesetzte Zentralstelle des Bundes.
 
 ## Fünfter Titel: …
 
-###### Art. 363[^541]
+###### Art. 363[^542]
 
-###### Art. 364[^542]
+###### Art. 364[^543]
 
 ## Sechster Titel: …
 
-###### Art. 365–369[^543]
+###### Art. 365–369[^544]
 
-###### Art. 369a[^544]
+###### Art. 369a[^545]
 
-###### Art. 370 und 371[^545]
+###### Art. 370 und 371[^546]
 
-###### Art. 371a[^546]
+###### Art. 371a[^547]
 
 ## Siebenter Titel: Straf- und Massnahmenvollzug, Bewährungshilfe, <br>Anstalten und Einrichtungen
 
@@ -4985,7 +4985,7 @@ Stellt eine Untersuchungsbehörde fest, dass pornografische Gegenstände (Art. 1
 
 <sup>2</sup> Den Urteilen sind die von Polizeibehörden und andern zuständigen Behörden erlassenen Strafentscheide und die Beschlüsse der Einstellungsbehörden gleichgestellt.
 
-<sup>3</sup> Die Kantone gewährleisten einen einheitlichen Vollzug strafrechtlicher Sanktionen.[^547]
+<sup>3</sup> Die Kantone gewährleisten einen einheitlichen Vollzug strafrechtlicher Sanktionen.[^548]
 
 ### 2. Geldstrafen, Bussen, Kosten und Einziehungen.
 
@@ -5001,11 +5001,11 @@ Die auf Grund des Strafrechts des Bundes oder der Kantone ergangenen rechtskräf
 
 <sup>1</sup> Über die auf Grund dieses Gesetzes verhängten Geldstrafen, Bussen und Einziehungen verfügen die Kantone.
 
-<sup>2</sup> In den von der Straf- oder Berufungskammer des Bundesstrafgerichts beurteilten Fällen verfügt darüber der Bund.[^548]
+<sup>2</sup> In den von der Straf- oder Berufungskammer des Bundesstrafgerichts beurteilten Fällen verfügt darüber der Bund.[^549]
 
 <sup>3</sup> Die Verwendung zu Gunsten des Geschädigten nach Artikel 73 bleibt vorbehalten.
 
-<sup>4</sup> Vorbehalten sind die Bestimmungen des Bundesgesetzes vom 19. März 2004[^549] über die Teilung eingezogener Vermögenswerte.[^550]
+<sup>4</sup> Vorbehalten sind die Bestimmungen des Bundesgesetzes vom 19. März 2004[^550] über die Teilung eingezogener Vermögenswerte.[^551]
 
 ### 3. Gemeinnützige Arbeit
 
@@ -5076,19 +5076,19 @@ Der Verurteilte wird in angemessener Weise an den Kosten des Vollzugs beteiligt:
 
 - a. durch deren Verrechnung mit seiner Arbeitsleistung im Straf- oder Massnahmenvollzug;
 - b. nach Massgabe seines Einkommens und Vermögens, wenn er eine ihm zugewiesene Arbeit verweigert, obwohl sie den Vorgaben der Artikel 81 oder 90 Absatz 3 genügt; oder
-- c.[^551] durch Abzug eines Teils des Einkommens, das er auf Grund einer Tätigkeit im Rahmen der Halbgefangenschaft, des Vollzugs durch elektronische Überwachung, des Arbeitsexternats oder des Wohn- und Arbeitsexternats erzielt.
+- c.[^552] durch Abzug eines Teils des Einkommens, das er auf Grund einer Tätigkeit im Rahmen der Halbgefangenschaft, des Vollzugs durch elektronische Überwachung, des Arbeitsexternats oder des Wohn- und Arbeitsexternats erzielt.
 
 <sup>3</sup> Die Kantone erlassen nähere Vorschriften über die Kostenbeteiligung der Verurteilten.
 
-## 7a. Titel:[^552] Haftung bei Aufhebung der lebenslänglichen Verwahrung
+## 7a. Titel:[^553] Haftung bei Aufhebung der lebenslänglichen Verwahrung
 
 ###### Art. 380a
 
 <sup>1</sup> Wird eine lebenslänglich verwahrte Person bedingt entlassen oder wird ihre Verwahrung aufgehoben und begeht diese Person erneut ein Verbrechen nach Artikel 64 Absatz 1<sup>bis</sup>, so haftet das zuständige Gemeinwesen für den daraus entstandenen Schaden.
 
-<sup>2</sup> Für den Rückgriff auf den Täter und die Verjährung des Anspruchs auf Schadenersatz oder Genugtuung gelten die Bestimmungen des Obligationenrechts[^553] über die unerlaubten Handlungen.
+<sup>2</sup> Für den Rückgriff auf den Täter und die Verjährung des Anspruchs auf Schadenersatz oder Genugtuung gelten die Bestimmungen des Obligationenrechts[^554] über die unerlaubten Handlungen.
 
-<sup>3</sup> Für den Rückgriff auf die Mitglieder der anordnenden Behörde ist das kantonale Recht beziehungsweise das Verantwortlichkeitsgesetz vom 14. März 1958[^554] massgebend.
+<sup>3</sup> Für den Rückgriff auf die Mitglieder der anordnenden Behörde ist das kantonale Recht beziehungsweise das Verantwortlichkeitsgesetz vom 14. März 1958[^555] massgebend.
 
 ## Achter Titel: Begnadigung, Amnestie, Wiederaufnahme des Verfahrens
 
@@ -5100,14 +5100,14 @@ Der Verurteilte wird in angemessener Weise an den Kosten des Vollzugs beteiligt:
 
 Das Recht der Begnadigung mit Bezug auf Urteile, die auf Grund dieses oder eines andern Bundesgesetzes ergangen sind, wird ausgeübt:
 
-- a.[^555] in den Fällen, in denen die Straf- oder Berufungskammer des Bundesstrafgerichts oder eine Verwaltungsbehörde des Bundes geurteilt hat, durch die Bundesversammlung;
+- a.[^556] in den Fällen, in denen die Straf- oder Berufungskammer des Bundesstrafgerichts oder eine Verwaltungsbehörde des Bundes geurteilt hat, durch die Bundesversammlung;
 - b. in den Fällen, in denen eine kantonale Behörde geurteilt hat, durch die Begnadigungsbehörde des Kantons.
 
 #### Begnadigungsgesuch
 
 ###### Art. 382
 
-<sup>1</sup> Das Begnadigungsgesuch kann vom Verurteilten, von seinem gesetzlichen Vertreter und, mit Einwilligung des Verurteilten, von seinem Verteidiger oder von seinem Ehegatten, seiner eingetragenen Partnerin oder seinem eingetragenen Partner gestellt werden.[^556]
+<sup>1</sup> Das Begnadigungsgesuch kann vom Verurteilten, von seinem gesetzlichen Vertreter und, mit Einwilligung des Verurteilten, von seinem Verteidiger oder von seinem Ehegatten, seiner eingetragenen Partnerin oder seinem eingetragenen Partner gestellt werden.[^557]
 
 <sup>2</sup> Bei politischen Verbrechen und Vergehen und bei Straftaten, die mit einem politischen Verbrechen oder Vergehen zusammenhängen, ist überdies der Bundesrat oder die Kantonsregierung zur Einleitung des Begnadigungsverfahrens befugt.
 
@@ -5139,7 +5139,7 @@ Die Kantone haben gegenüber Urteilen, die auf Grund dieses oder eines andern Bu
 
 ### 1. Präventionsmassnahmen
 
-###### Art. 386[^557]
+###### Art. 386[^558]
 
 <sup>1</sup> Der Bund kann Aufklärungs‑, Erziehungs- und weitere Massnahmen ergreifen, die darauf hinzielen, Straftaten zu verhindern und der Kriminalität vorzubeugen.
 
@@ -5163,11 +5163,11 @@ Der Bundesrat ist befugt, nach Anhörung der Kantone Bestimmungen zu erlassen ü
 - d. den Vollzug von Strafen und Massnahmen an Frauen nach Artikel 80;
 - e. das Arbeitsentgelt des Gefangenen nach Artikel 83.
 
-<sup>1bis</sup> Der Bundesrat erlässt die für die Bildung der Eidgenössischen Fachkommission zur Beurteilung der Behandelbarkeit lebenslänglich verwahrter Straftäter (Art. 64*c* Abs. 1) notwendigen Bestimmungen über die Wahl der Kommissionsmitglieder und deren Entschädigung, über das Verfahren und die Organisation der Kommission.[^558]
+<sup>1bis</sup> Der Bundesrat erlässt die für die Bildung der Eidgenössischen Fachkommission zur Beurteilung der Behandelbarkeit lebenslänglich verwahrter Straftäter (Art. 64*c* Abs. 1) notwendigen Bestimmungen über die Wahl der Kommissionsmitglieder und deren Entschädigung, über das Verfahren und die Organisation der Kommission.[^559]
 
 <sup>2</sup> Der Bundesrat kann über die Trennung der Anstalten des Kantons Tessin auf Antrag der zuständigen kantonalen Behörde besondere Bestimmungen aufstellen.
 
-<sup>3</sup> …[^559]
+<sup>3</sup> …[^560]
 
 <sup>4</sup>
 
@@ -5220,42 +5220,42 @@ Die Kantone teilen dem Bund die nötigen Einführungsbestimmungen zum Schweizeri
 
 Dieses Gesetz tritt am 1. Januar 1942 in Kraft.
 
-# Schlussbestimmungen der Änderung vom 18. März 1971[^560]
+# Schlussbestimmungen der Änderung vom 18. März 1971[^561]
 
-# Schlussbestimmungen der Änderung vom 13. Dezember 2002[^561]
+# Schlussbestimmungen der Änderung vom 13. Dezember 2002[^562]
 
 1. Vollzug von Strafen
 
 <sup>1</sup> Artikel 46 ist auf den Widerruf des bedingten Strafvollzugs, der nach bisherigem Recht angeordnet wurde, anwendbar. Das Gericht kann an Stelle der Freiheitsstrafe eine Geldstrafe (Art. 34–36) oder gemeinnützige Arbeit (Art. 37–39) anordnen.
 
-<sup>2</sup> Die nach bisherigem Recht ausgesprochenen Nebenstrafen Amtsunfähigkeit (alt-Art. 51[^562]), Entziehung der elterlichen Gewalt und der Vormundschaft (alt-Art. 53[^563]), Landesverweisung auf Grund eines Strafurteils (alt-Art. 55[^564]), Wirtshausverbot (alt-Art. 56[^565]) sind mit Inkrafttreten des neuen Rechts aufgehoben.
+<sup>2</sup> Die nach bisherigem Recht ausgesprochenen Nebenstrafen Amtsunfähigkeit (alt-Art. 51[^563]), Entziehung der elterlichen Gewalt und der Vormundschaft (alt-Art. 53[^564]), Landesverweisung auf Grund eines Strafurteils (alt-Art. 55[^565]), Wirtshausverbot (alt-Art. 56[^566]) sind mit Inkrafttreten des neuen Rechts aufgehoben.
 
 <sup>3</sup> Die Bestimmungen des neuen Rechts über den Vollzug von Freiheitsstrafen (Art. 74–85, 91 und 92) sowie über die Bewährungshilfe, die Weisungen und die freiwillige soziale Betreuung (Art. 93–96) sind auch auf die Täter anwendbar, die nach bisherigem Recht verurteilt worden sind.
 
-2.[^566] Anordnung und Vollzug von Massnahmen
+2.[^567] Anordnung und Vollzug von Massnahmen
 
 <sup>1</sup> Die Bestimmungen des neuen Rechts über die Massnahmen (Art. 56–65) und über den Massnahmenvollzug (Art. 90) sind auch auf die Täter anwendbar, die vor deren Inkrafttreten eine Tat begangen haben oder beurteilt worden sind. Jedoch gilt:
 
 - a. Die nachträgliche Anordnung der Verwahrung nach Artikel 65 Absatz 2 ist nur zulässig, wenn die Verwahrung auch gestützt auf Artikel 42 oder 43 Ziffer 1 Absatz 2 des bisherigen Rechts möglich gewesen wäre.
-- b. Die Einweisung junger Erwachsener in eine Arbeitserziehungsanstalt (Art. 100<sup>bis</sup> in der Fassung vom 18. März 1971[^567]) und eine Massnahme für junge Erwachsene (Art. 61) dürfen nicht länger als vier Jahre dauern.
+- b. Die Einweisung junger Erwachsener in eine Arbeitserziehungsanstalt (Art. 100<sup>bis</sup> in der Fassung vom 18. März 1971[^568]) und eine Massnahme für junge Erwachsene (Art. 61) dürfen nicht länger als vier Jahre dauern.
 
 <sup>2</sup> Bis spätestens zwölf Monate nach Inkrafttreten des neuen Rechts überprüft das Gericht, ob bei Personen, die nach den Artikeln 42 oder 43 Ziffer 1 Absatz 2 des bisherigen Rechts verwahrt sind, die Voraussetzungen für eine therapeutische Massnahme (Art. 59–61 oder 63) erfüllt sind. Trifft dies zu, so ordnet das Gericht die entsprechende Massnahme an; andernfalls wird die Verwahrung nach neuem Recht weitergeführt.
 
-3.[^568] …
+3.[^569] …
 
 4. Einrichtungen für den Massnahmenvollzug
 
 Die Kantone errichten bis spätestens zehn Jahre nach Inkrafttreten dieser Änderungen Einrichtungen für den Vollzug der Massnahmen nach den Artikeln 59 Absatz 3 sowie 64 Absatz 3.
 
-# Übergangsbestimmung zur Änderung vom 26. September 2014[^569]
+# Übergangsbestimmung zur Änderung vom 26. September 2014[^570]
 
 Das Informationsrecht nach Artikel 92*a* ist auch auf den Vollzug anwendbar, der nach bisherigem Recht angeordnet worden ist.
 
-# Übergangsbestimmung der Änderung vom 12. Dezember 2014[^570]
+# Übergangsbestimmung der Änderung vom 12. Dezember 2014[^571]
 
 Artikel 305<sup>bis</sup> ist nicht anwendbar auf qualifizierte Steuervergehen im Sinne von Artikel 305<sup>bis</sup> Ziffer 1<sup>bis</sup>, die vor dem Inkrafttreten der Änderung vom 12. Dezember 2014 begangen wurden.
 
-# Übergangsbestimmung zur Änderung vom 19. Juni 2015[^571]
+# Übergangsbestimmung zur Änderung vom 19. Juni 2015[^572]
 
 Wurde der Täter innerhalb der letzten fünf Jahre vor der Tat nach bisherigem Recht zu einer Geldstrafe von mehr als 180 Tagessätzen verurteilt, so ist der Aufschub des Vollzugs einer Strafe (Art. 42 Abs. 1) nur zulässig, wenn besonders günstige Umstände vorliegen.
 
@@ -5779,54 +5779,55 @@ Wurde der Täter innerhalb der letzten fünf Jahre vor der Tat nach bisherigem R
 [^518]: SR 142.20
 [^519]: SR 631.0
 [^520]: SR 363
-[^521]: Fassung gemäss Anhang 2 Ziff. 1 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 23. Jan. 2023 (AS 2021 365; 2022 638; BBl 2020 3465).
+[^521]: Fassung gemäss Anhang 1 Ziff. 1 des BG vom 17. Dez. 2021, in Kraft seit 1. Aug. 2023 (AS 2023 309; BBl 2021 44).
 [^522]: Fassung gemäss Anhang 2 Ziff. 1 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 23. Jan. 2023 (AS 2021 365; 2022 638; BBl 2020 3465).
-[^523]: Eingefügt durch Anhang 2 Ziff. 1 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 23. Jan. 2023 (AS 2021 365; 2022 638; BBl 2020 3465).
-[^524]: Aufgehoben durch Anhang 1 Ziff. 5 des BG vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes, mit Wirkung seit 5. Dez. 2008 (AS 2008 4989; BBl 2006 5061).
-[^525]: Fassung gemäss Anhang 1 Ziff. II 8 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^526]: Eingefügt durch Art. 2 des BB vom 7. Okt. 2005 über die Genehmigung und die Umsetzung des Abk. zwischen der Schweiz und dem Europol, in Kraft seit 1. April 2006 (AS 2006 1017; BBl 2005 983).
-[^527]: Fassung gemäss Anhang 1 Ziff. 4 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 22. Nov. 2022 (AS 2021 365; 2022 638; BBl 2020 3465).
-[^528]: SR 0.362.2
-[^529]: Eingefügt durch Ziff. II 2 des BG vom 28. Sept. 2018 über die Umsetzung der Richtlinie (EU) 2016/680 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung, in Kraft seit 1. März 2019 (AS 2019 625; BBl 2017 6941).
-[^530]: Fassung gemäss Anhang 1 Ziff. II 8 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^531]: Eingefügt durch Art. 2 des BB vom 7. Okt. 2005 über die Genehmigung und die Umsetzung des Abk. zwischen der Schweiz und dem Europol, in Kraft seit 1. April 2006 (AS 2006 1017; BBl 2005 983).
-[^532]: SR 0.362.2
-[^533]: Eingefügt durch Art. 3 Ziff. 4 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin, in Kraft seit 1. Juni 2008 (AS 2008 447 2179 2227; BBl 2004 5965).
-[^534]: Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäi-schen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SR 0.362.31); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Kö-nigreich Dänemark über die Begründung von Rechten und Pflichten zwischen diesen bei-den Staaten hinsichtlich der Schengener Zusammenarbeit (SR 0.362.33); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zustän- digen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.362.32); Prot. vom 28. Febr. 2008 zwischen der Schweizerischen Eid-genossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Für-stentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SR 0.362.311).
-[^535]: Eingefügt durch Art. 3 Ziff. 4 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin (AS 2008 447 2179; BBl 2004 5965). Aufgehoben durch Anhang 2 Ziff. II des BG vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes, mit Wirkung seit 5. Dez. 2008 (AS 2008 4989; BBl 2006 5061).
-[^536]: Eingefügt durch Art. 3 Ziff. 4 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin, in Kraft seit 1. Juni 2008 (AS 2008 447 2179 2227; BBl 2004 5965).
-[^537]: Fassung gemäss Anhang 1 Ziff. 4 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 22. Nov. 2022 (AS 2021 365, 2022 638; BBl 2020 3465).
-[^538]: Eingefügt durch Ziff. 4 des BG vom 19. März 2010 über die Umsetzung des Rahmenbe-schlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen und justiziellen Zusammenarbeit in Strafsachen (AS 2010 3387; BBl 2009 6749). Aufgehoben durch Ziff. II 2 des BG vom 28. Sept. 2018 über die Umsetzung der Richtlinie (EU) 2016/680 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung, mit Wirkung seit 1. März 2019 (AS 2019 625; BBl 2017 6941).
-[^539]: Aufgehoben durch Anhang 1 Ziff. II 8 der Strafprozessordnung vom 5. Okt. 2007, mit Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^540]: Fassung gemäss Anhang Ziff. 1 des BB vom 27. Sept. 2013 (Lanzarote-Konvention), in Kraft seit 1. Juli 2014 (AS 2014 1159; BBl 2012 7571).
-[^541]: Aufgehoben durch Anhang 1 Ziff. II 8 der Strafprozessordnung vom 5. Okt. 2007, mit Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085). Berichtigt durch die Redaktionskommission der BVers am 20. Febr. 2013 (AS 2013 845).
-[^542]: Aufgehoben durch Anhang Ziff. 1 des BG vom 15. Dez. 2017 (Kindesschutz), mit Wirkung seit 1. Jan. 2019 (AS 2018 2947; BBl 2015 3431).
-[^543]: Aufgehoben durch Anhang 1 Ziff. 3 des Strafregistergesetzes vom 17. Juni 2016, mit Wirkung seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
-[^544]: Eingefügt durch Ziff. I 1 des BG vom 13. Dez. 2013 über das Tätigkeitsverbot und das Kontakt- und Rayonverbot (AS 2014 2055; BBl 2012 8819). Aufgehoben durch Anhang 1 Ziff. 3 des Strafregistergesetzes vom 17. Juni 2016, mit Wirkung seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
-[^545]: Aufgehoben durch Anhang 1 Ziff. 3 des Strafregistergesetzes vom 17. Juni 2016, mit Wirkung seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
-[^546]: Eingefügt durch Ziff. I 1 des BG vom 13. Dez. 2013 über das Tätigkeitsverbot und das Kontakt- und Rayonverbot (AS 2014 2055; BBl 2012 8819). Aufgehoben durch Anhang 1 Ziff. 3 des Strafregistergesetzes vom 17. Juni 2016, mit Wirkung seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
-[^547]: Eingefügt durch Ziff. II 2 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^548]: Fassung gemäss Ziff. II 2 des BG vom 17. März 2017 (Schaffung einer Berufungskammer am Bundesstrafgericht), in Kraft seit 1. Jan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
-[^549]: SR 312.4
-[^550]: Eingefügt durch Anhang Ziff. 1 des BG vom 19. März 2004 über die Teilung eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (AS 2004 3503; BBl 2002 441).
-[^551]: Fassung gemäss Ziff. I 1 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^552]: Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Lebenslängliche Verwahrung extrem gefährlicher Straftäter), in Kraft seit 1. Aug. 2008 (AS 2008 2961; BBl 2006 889).
-[^553]: SR 220
-[^554]: SR 170.32
-[^555]: Fassung gemäss Ziff. II 2 des BG vom 17. März 2017 (Schaffung einer Berufungskammer am Bundesstrafgericht), in Kraft seit 1. Jan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
-[^556]: Fassung gemäss Anhang Ziff. 18 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^557]: In Kraft seit 1. Jan. 2006 gemäss V vom 2. Dez. 2005 (AS 2005 5723).
-[^558]: Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Lebenslängliche Verwahrung extrem gefährlicher Straftäter), in Kraft seit 1. Aug. 2008 (AS 2008 2961; BBl 2006 889).
-[^559]: Aufgehoben durch Anhang 1 Ziff. 3 des Strafregistergesetzes vom 17. Juni 2016, mit Wirkung seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
-[^560]: BG vom 18. März 1971, in Kraft seit 1. Juli 1971 (AS 1971 777; BBl 1965 I 561) und für die Art. 49 Ziff. 4 Abs. 2, 82–99, 370, 372, 373, 379 Ziff. 1 Abs. 2, 385 und 391 in Kraft seit 1. Jan. 1974 (AS 1973 1840). Aufgehoben durch Ziff. IV des BG vom 13. Dez. 2002, mit Wirkung seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^561]: AS 2006 3459; BBl 1999 1979
-[^562]: AS 1971 777
-[^563]: BS 3 203
-[^564]: AS 1951 1
-[^565]: BS 3 203
-[^566]: Fassung gemäss Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539; BBl 2005 4689).
-[^567]: AS 1971 777
-[^568]: Aufgehoben durch Anhang 1 Ziff. 3 des Strafregistergesetzes vom 17. Juni 2016, mit Wirkung seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
-[^569]: AS 2015 1623; BBl 2014 889 913
-[^570]: AS 2015 1389; BBl 2014 605
-[^571]: AS 2016 1249; BBl 2012 4721
+[^523]: Fassung gemäss Anhang 2 Ziff. 1 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 23. Jan. 2023 (AS 2021 365; 2022 638; BBl 2020 3465).
+[^524]: Eingefügt durch Anhang 2 Ziff. 1 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 23. Jan. 2023 (AS 2021 365; 2022 638; BBl 2020 3465).
+[^525]: Aufgehoben durch Anhang 1 Ziff. 5 des BG vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes, mit Wirkung seit 5. Dez. 2008 (AS 2008 4989; BBl 2006 5061).
+[^526]: Fassung gemäss Anhang 1 Ziff. II 8 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^527]: Eingefügt durch Art. 2 des BB vom 7. Okt. 2005 über die Genehmigung und die Umsetzung des Abk. zwischen der Schweiz und dem Europol, in Kraft seit 1. April 2006 (AS 2006 1017; BBl 2005 983).
+[^528]: Fassung gemäss Anhang 1 Ziff. 4 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 22. Nov. 2022 (AS 2021 365; 2022 638; BBl 2020 3465).
+[^529]: SR 0.362.2
+[^530]: Eingefügt durch Ziff. II 2 des BG vom 28. Sept. 2018 über die Umsetzung der Richtlinie (EU) 2016/680 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung, in Kraft seit 1. März 2019 (AS 2019 625; BBl 2017 6941).
+[^531]: Fassung gemäss Anhang 1 Ziff. II 8 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^532]: Eingefügt durch Art. 2 des BB vom 7. Okt. 2005 über die Genehmigung und die Umsetzung des Abk. zwischen der Schweiz und dem Europol, in Kraft seit 1. April 2006 (AS 2006 1017; BBl 2005 983).
+[^533]: SR 0.362.2
+[^534]: Eingefügt durch Art. 3 Ziff. 4 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin, in Kraft seit 1. Juni 2008 (AS 2008 447 2179 2227; BBl 2004 5965).
+[^535]: Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäi-schen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SR 0.362.31); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Kö-nigreich Dänemark über die Begründung von Rechten und Pflichten zwischen diesen bei-den Staaten hinsichtlich der Schengener Zusammenarbeit (SR 0.362.33); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zustän- digen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.362.32); Prot. vom 28. Febr. 2008 zwischen der Schweizerischen Eid-genossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Für-stentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SR 0.362.311).
+[^536]: Eingefügt durch Art. 3 Ziff. 4 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin (AS 2008 447 2179; BBl 2004 5965). Aufgehoben durch Anhang 2 Ziff. II des BG vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes, mit Wirkung seit 5. Dez. 2008 (AS 2008 4989; BBl 2006 5061).
+[^537]: Eingefügt durch Art. 3 Ziff. 4 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin, in Kraft seit 1. Juni 2008 (AS 2008 447 2179 2227; BBl 2004 5965).
+[^538]: Fassung gemäss Anhang 1 Ziff. 4 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 22. Nov. 2022 (AS 2021 365, 2022 638; BBl 2020 3465).
+[^539]: Eingefügt durch Ziff. 4 des BG vom 19. März 2010 über die Umsetzung des Rahmenbe-schlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen und justiziellen Zusammenarbeit in Strafsachen (AS 2010 3387; BBl 2009 6749). Aufgehoben durch Ziff. II 2 des BG vom 28. Sept. 2018 über die Umsetzung der Richtlinie (EU) 2016/680 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung, mit Wirkung seit 1. März 2019 (AS 2019 625; BBl 2017 6941).
+[^540]: Aufgehoben durch Anhang 1 Ziff. II 8 der Strafprozessordnung vom 5. Okt. 2007, mit Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^541]: Fassung gemäss Anhang Ziff. 1 des BB vom 27. Sept. 2013 (Lanzarote-Konvention), in Kraft seit 1. Juli 2014 (AS 2014 1159; BBl 2012 7571).
+[^542]: Aufgehoben durch Anhang 1 Ziff. II 8 der Strafprozessordnung vom 5. Okt. 2007, mit Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085). Berichtigt durch die Redaktionskommission der BVers am 20. Febr. 2013 (AS 2013 845).
+[^543]: Aufgehoben durch Anhang Ziff. 1 des BG vom 15. Dez. 2017 (Kindesschutz), mit Wirkung seit 1. Jan. 2019 (AS 2018 2947; BBl 2015 3431).
+[^544]: Aufgehoben durch Anhang 1 Ziff. 3 des Strafregistergesetzes vom 17. Juni 2016, mit Wirkung seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^545]: Eingefügt durch Ziff. I 1 des BG vom 13. Dez. 2013 über das Tätigkeitsverbot und das Kontakt- und Rayonverbot (AS 2014 2055; BBl 2012 8819). Aufgehoben durch Anhang 1 Ziff. 3 des Strafregistergesetzes vom 17. Juni 2016, mit Wirkung seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^546]: Aufgehoben durch Anhang 1 Ziff. 3 des Strafregistergesetzes vom 17. Juni 2016, mit Wirkung seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^547]: Eingefügt durch Ziff. I 1 des BG vom 13. Dez. 2013 über das Tätigkeitsverbot und das Kontakt- und Rayonverbot (AS 2014 2055; BBl 2012 8819). Aufgehoben durch Anhang 1 Ziff. 3 des Strafregistergesetzes vom 17. Juni 2016, mit Wirkung seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^548]: Eingefügt durch Ziff. II 2 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^549]: Fassung gemäss Ziff. II 2 des BG vom 17. März 2017 (Schaffung einer Berufungskammer am Bundesstrafgericht), in Kraft seit 1. Jan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
+[^550]: SR 312.4
+[^551]: Eingefügt durch Anhang Ziff. 1 des BG vom 19. März 2004 über die Teilung eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (AS 2004 3503; BBl 2002 441).
+[^552]: Fassung gemäss Ziff. I 1 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^553]: Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Lebenslängliche Verwahrung extrem gefährlicher Straftäter), in Kraft seit 1. Aug. 2008 (AS 2008 2961; BBl 2006 889).
+[^554]: SR 220
+[^555]: SR 170.32
+[^556]: Fassung gemäss Ziff. II 2 des BG vom 17. März 2017 (Schaffung einer Berufungskammer am Bundesstrafgericht), in Kraft seit 1. Jan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
+[^557]: Fassung gemäss Anhang Ziff. 18 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^558]: In Kraft seit 1. Jan. 2006 gemäss V vom 2. Dez. 2005 (AS 2005 5723).
+[^559]: Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Lebenslängliche Verwahrung extrem gefährlicher Straftäter), in Kraft seit 1. Aug. 2008 (AS 2008 2961; BBl 2006 889).
+[^560]: Aufgehoben durch Anhang 1 Ziff. 3 des Strafregistergesetzes vom 17. Juni 2016, mit Wirkung seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^561]: BG vom 18. März 1971, in Kraft seit 1. Juli 1971 (AS 1971 777; BBl 1965 I 561) und für die Art. 49 Ziff. 4 Abs. 2, 82–99, 370, 372, 373, 379 Ziff. 1 Abs. 2, 385 und 391 in Kraft seit 1. Jan. 1974 (AS 1973 1840). Aufgehoben durch Ziff. IV des BG vom 13. Dez. 2002, mit Wirkung seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^562]: AS 2006 3459; BBl 1999 1979
+[^563]: AS 1971 777
+[^564]: BS 3 203
+[^565]: AS 1951 1
+[^566]: BS 3 203
+[^567]: Fassung gemäss Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539; BBl 2005 4689).
+[^568]: AS 1971 777
+[^569]: Aufgehoben durch Anhang 1 Ziff. 3 des Strafregistergesetzes vom 17. Juni 2016, mit Wirkung seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^570]: AS 2015 1623; BBl 2014 889 913
+[^571]: AS 2015 1389; BBl 2014 605
+[^572]: AS 2016 1249; BBl 2012 4721
