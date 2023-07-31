@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/577"
 title: "Legge federale del 19 marzo 2010 concernente la tassa per l'utilizzazione delle strade nazionali (Legge sul contrassegno stradale, LUSN)"
 short: "LUSN"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/577/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2011-577-20220101-it-xml-2.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/577/20230801/it/xml/fedlex-data-admin-ch-eli-cc-2011-577-20230801-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>concernente la tassa per l’utilizzazione<br>delle strade naz
 
 (Legge sul contrassegno stradale, LUSN)
 
-del 19 marzo 2010 (Stato 1° gennaio 2022)
+del 19 marzo 2010 (Stato 1° agosto 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -32,15 +32,15 @@ La presente legge disciplina la riscossione della tassa per l’utilizzazione de
 
 ###### Art. 2[^3] Campo d’applicazione
 
-Sono soggette alla tassa per la loro utilizzazione (strade nazionali assoggettate alla tassa) le strade nazionali di prima e di seconda classe menzionate nel decreto federale del 10 dicembre 2012[^4] concernente la rete delle strade nazionali.
+La tassa è riscossa per l’utilizzazione delle strade nazionali di prima e di seconda classe (strade nazionali I e II) menzionate nel decreto federale del 10 dicembre 2012[^4] concernente la rete delle strade nazionali.
 
 # Sezione 2: Assoggettamento
 
-###### Art. 3 Oggetto della tassa
+###### Art. 3[^5] Oggetto della tassa
 
-<sup>1</sup> La tassa deve essere pagata per i veicoli a motore e i rimorchi immatricolati in Svizzera o all’estero con i quali vengono utilizzate le strade nazionali assoggettate alla tassa.
+<sup>1</sup> La tassa è dovuta per i veicoli a motore e i rimorchi immatricolati in Svizzera o all’estero con i quali vengono utilizzate le strade nazionali I e II.
 
-<sup>2</sup> La tassa non deve essere versata per i veicoli assoggettati alla tassa sul traffico pesante secondo la legge del 19 dicembre 1997[^5] sul traffico pesante.
+<sup>2</sup> La tassa non è dovuta per i veicoli assoggettati alla tassa sul traffico pesante secondo la legge del 19 dicembre 1997[^6] sul traffico pesante.
 
 ###### Art. 4 Eccezioni
 
@@ -69,17 +69,24 @@ Non soggiacciono alla tassa:
 
 Il conducente e, in subordine, il detentore del veicolo sono assoggettati alla tassa.
 
-# Sezione 3: Riscossione della tassa
+# Sezione 3: Riscossione e pagamento della tassa[^7]
 
 ###### Art. 6 Importo della tassa
 
 La tassa ammonta a 40 franchi.
 
-###### Art. 7 Contrassegno
+###### Art. 6a[^8] Forma del pagamento
 
-<sup>1</sup> La tassa è pagata con l’acquisto di un contrassegno.
+La tassa è pagata:
 
-<sup>2</sup> Il contrassegno deve essere incollato direttamente sul veicolo prima dell’utilizzazione di una strada nazionale assoggettata alla tassa.
+- a. con l’acquisto di un contrassegno adesivo; o
+- b. con la registrazione della targa di controllo nel sistema d’informazione dell’Ufficio federale della dogana e della sicurezza dei confini (UDSC) (contrassegno elettronico).
+
+###### Art. 7 Contrassegno adesivo[^9]
+
+<sup>1</sup> ... [^10]
+
+<sup>2</sup> Il contrassegno adesivo deve essere incollato direttamente sul veicolo prima della prima utilizzazione di una strada nazionale I o II nel corso del periodo di tassazione.[^11]
 
 <sup>3</sup> Il contrassegno può essere ceduto soltanto con il veicolo.
 
@@ -90,70 +97,177 @@ Il contrassegno è considerato annullato se:
 - a. viene tolto dal veicolo dopo essere stato incollato correttamente; oppure
 - b. viene staccato dal supporto a cui aderisce e non viene incollato direttamente sul veicolo.
 
+<sup>5</sup> Il Consiglio federale disciplina l’apposizione del contrassegno adesivo.[^12]
+
+###### Art. 7a[^13] Contrassegno elettronico
+
+<sup>1</sup> La targa di controllo deve essere registrata prima della prima utilizzazione di una strada nazionale I o II nel corso del periodo di tassazione.
+
+<sup>2</sup> La tassa è considerata pagata per ogni veicolo regolarmente autorizzato a circolare con la targa di controllo registrata.
+
+###### Art. 7b[^14] Verifica del diritto a utilizzare le strade nazionali I e II
+
+Il sistema d’informazione consente a chiunque di verificare l’avvenuto pagamento della tassa, a condizione che la persona che registra la targa di controllo vi acconsenta al momento della registrazione.
+
 ###### Art. 8 Periodo di tassazione
 
 <sup>1</sup> La tassa è riscossa per un anno civile. Essa non viene rimborsata.
 
-<sup>2</sup> Il contrassegno dà diritto a utilizzare le strade nazionali assoggettate alla tassa dal 1° dicembre dell’anno precedente al 31 gennaio dell’anno seguente.
+<sup>2</sup> Il contrassegno adesivo e il contrassegno elettronico danno diritto a utilizzare le strade nazionali I e II dal 1° dicembre dell’anno precedente al 31 gennaio dell’anno seguente.[^15]
 
-###### Art. 9 Competenza per la riscossione della tassa
+###### Art. 9[^16] Rilascio del contrassegno adesivo
 
-<sup>1</sup> Il contrassegno è rilasciato dall’Ufficio federale delle dogane (UDSC). Esso riscuote la tassa al confine e all’estero.[^6]
+Il contrassegno adesivo è rilasciato dall’UDSC.
 
-<sup>2</sup> I Cantoni riscuotono la tassa all’interno del Paese.
+###### Art. 9a[^17] Riscossione della tassa
+
+<sup>1</sup>
+
+La riscossione della tassa mediante contrassegno adesivo compete:
+
+- a. all’UDSC, al confine;
+- b. ai Cantoni, all’interno del Paese.
+
+<sup>2</sup> La riscossione della tassa mediante contrassegno elettronico compete all’UDSC.
 
 # Sezione 4: Utilizzazione del prodotto della tassa
 
 ###### Art. 10
 
-<sup>1</sup> Il prodotto netto della tassa è utilizzato secondo le disposizioni della legge federale del 22 marzo 1985[^7] concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata.
+<sup>1</sup> Il prodotto netto della tassa è utilizzato secondo le disposizioni della legge federale del 22 marzo 1985[^18] concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale e aereo.[^19]
 
 <sup>2</sup> Il prodotto netto è il prodotto dopo deduzione dei compensi di cui all’articolo 19.
 
 # Sezione 5: Controlli e prestazione di garanzie
 
-###### Art. 11 Controlli
+###### Art. 11[^20] Controlli
 
-Ai fini dell’applicazione della tassa eseguono controlli:
+<sup>1</sup>
 
-- a. l’UDSC[^8] al confine;
-- b. i Cantoni all’interno del Paese.
+Ai fini della verifica del pagamento della tassa eseguono controlli:
 
-###### Art. 12[^9] Prestazione di garanzia
+- a. l’UDSC, al confine e nell’area di confine ai sensi dell’articolo 3 capoverso 5 della legge del 18 marzo 2005[^21] sulle dogane;
+- b. i Cantoni, all’interno del Paese.
+
+<sup>2</sup> Se necessario ai fini della verifica del pagamento della tassa, l’UDSC registra le targhe di controllo dei veicoli per i quali secondo l’articolo 4 la tassa non è dovuta.
+
+<sup>3</sup> L’UDSC e i Cantoni possono utilizzare dispositivi mobili e impianti per effettuare controlli automatizzati e a campione.
+
+<sup>4</sup> Il Consiglio federale disciplina i requisiti per gli impianti di controllo automatizzati.
+
+###### Art. 12[^22] Prestazione di garanzia
 
 Le persone non domiciliate in Svizzera che, durante un controllo, contestano l’assoggettamento o non pagano immediatamente la tassa devono depositare gli importi corrispondenti oppure fornire un’altra garanzia appropriata.
 
-# Sezione 6: Tutela giurisdizionale
+# Sezione 5a:[^23] Protezione dei dati e assistenza amministrativa
 
-###### Art. 13
+###### Art. 12a Gestione di un sistema d’informazione
 
-<sup>1</sup> Le decisioni degli uffici doganali o delle autorità cantonali di prima istanza possono essere impugnate con ricorso amministrativo alla Direzione generale delle dogane.
+L’UDSC gestisce un sistema d’informazione per l’adempimento dei seguenti compiti in relazione con il contrassegno elettronico:
+
+- a. la riscossione della tassa;
+- b. la verifica del pagamento della tassa;
+- c. il perseguimento e il giudizio delle infrazioni.
+
+###### Art. 12b Contenuto del sistema d’informazione
+
+<sup>1</sup> L’UDSC può trattare dati personali sempre che ciò sia necessario per l’esecuzione della presente legge.
+
+<sup>2</sup>
+
+Ai fini del perseguimento e del giudizio delle infrazioni può trattare i seguenti dati personali degni di particolare protezione:
+
+- a. indicazioni sui controlli eseguiti;
+- b. indicazioni relative a contravvenzioni secondo l’articolo 14.
+
+<sup>3</sup>
+
+Sempre che la presente legge non preveda altrimenti, il Consiglio federale disciplina:
+
+- a. l’organizzazione e la gestione del sistema d’informazione;
+- b. i dati da rilevare;
+- c. l’autorizzazione al trattamento dei dati;
+- d. l’acquisizione e la trasmissione dei dati;
+- e. la durata di conservazione dei dati;
+- f. la sicurezza dei dati.
+
+###### Art. 12c Acquisizione dei dati
+
+Ai fini dell’adempimento dei loro compiti, gli organi incaricati della riscossione della tassa e della verifica del pagamento della stessa possono trattare i dati che riguardano detentori di veicoli e provengono da sistemi d’informazione di altre autorità della Confederazione e dei Cantoni, sempre che ciò sia previsto da altri disposti federali o cantonali. Essi utilizzano i dati esclusivamente per gli scopi previsti.
+
+###### Art. 12d Interfacce
+
+<sup>1</sup> Il sistema d’informazione dell’UDSC può essere collegato con gli altri sistemi d’informazione dell’UDSC per la riscossione di tasse sul traffico stradale e per la gestione dei dati di persone e clienti in maniera tale da consentire agli utenti che dispongono dei diritti d’accesso di verificare con un’unica interrogazione se una determinata persona od organizzazione è registrata in un sistema d’informazione.
+
+<sup>2</sup> Il collegamento del sistema d’informazione dell’UDSC con altri sistemi d’informazione dell’Amministrazione federale ai quali l’UDSC ha accesso è possibile soltanto nella misura in cui la legislazione relativa a tali altri sistemi lo preveda.
+
+###### Art. 12e Comunicazione di dati ad autorità e organizzazioni con compiti di diritto pubblico
+
+<sup>1</sup> L’UDSC può rendere accessibili alle autorità cantonali di polizia e di perseguimento penale, mediante procedura di richiamo, i dati del sistema d’informazione, sempre che ciò sia necessario per l’esecuzione dei controlli nonché per il perseguimento e il giudizio delle infrazioni alla presente legge.
+
+<sup>2</sup> L’UDSC può rendere accessibili alle organizzazioni con compiti di diritto pubblico della Confederazione, mediante procedura di richiamo, i dati del sistema d’informazione, sempre che ciò sia necessario per l’esecuzione dei controlli secondo la presente legge.
+
+<sup>3</sup> I dati comunicati sono utilizzati esclusivamente per gli scopi previsti. Essi non possono essere trasmessi senza il consenso dell’UDSC.
+
+###### Art. 12f Archiviazione e distruzione dei dati
+
+<sup>1</sup> I dati rilevati sono conservati soltanto per il tempo necessario allo scopo per il quale sono stati rilevati.
+
+<sup>2</sup> I dati rilevati durante un controllo sono distrutti immediatamente, se dal controllo emerge che la targa di controllo è registrata nel sistema d’informazione dell’UDSC.
+
+###### Art. 12g Assistenza amministrativa e obbligo di denuncia
+
+<sup>1</sup> Le autorità incaricate dell’esecuzione della presente legge collaborano nell’adempimento dei rispettivi compiti; si trasmettono le necessarie informazioni e si accordano, su richiesta, l’accesso reciproco ai documenti ufficiali.
+
+<sup>2</sup> Le autorità della Confederazione, dei Cantoni e dei Comuni trasmettono, su ri-chiesta, tutte le informazioni necessarie alle autorità incaricate dell’esecuzione della presente legge.
+
+<sup>3</sup> Gli organi amministrativi della Confederazione e dei Cantoni che nell’adempimento della loro attività di servizio constatano un’infrazione o ne vengono a conoscenza, sono tenuti a denunciarla all’autorità competente per il perseguimento penale.
+
+<sup>4</sup> L’assistenza in materia penale tra le autorità federali e cantonali si fonda sull’articolo 30 della legge federale del 22 marzo 1974[^24] sul diritto penale amministrativo.
+
+# Sezione 6: Prescrizione del credito fiscale e tutela giurisdizionale[^25]
+
+###### Art. 12h[^26] Prescrizione del credito fiscale
+
+<sup>1</sup> Il credito fiscale si prescrive alla fine dell’anno successivo a quello in cui la tassa è divenuta esigibile.
+
+<sup>2</sup> La prescrizione è interrotta da qualsiasi atto d’esazione dell’autorità competente. Essa è sospesa fintanto che la persona assoggettata al pagamento della tassa non può essere escussa in Svizzera.
+
+<sup>3</sup> In ogni caso, il credito fiscale si prescrive cinque anni dopo che la tassa è divenuta esigibile.
+
+<sup>4</sup> Se il credito fiscale risulta da una contravvenzione secondo l’articolo 14, la prescrizione si fonda sull’articolo 17.
+
+###### Art. 13 Tutela giurisdizionale[^27]
+
+<sup>1</sup> Le decisioni delle autorità cantonali di prima istanza possono essere impugnate entro 30 giorni mediante ricorso all’UDSC.[^28]
+
+<sup>1bis</sup> Le decisioni di prima istanza dell’UDSC possono essere impugnate entro 30 giorni mediante opposizione.[^29]
 
 <sup>2</sup> La procedura di ricorso è retta dalle disposizioni generali sull’amministrazione della giustizia federale.
 
 # Sezione 7: Disposizioni penali
 
-###### Art. 14 Delitti e contravvenzioni[^10]
+###### Art. 14 Delitti e contravvenzioni[^30]
 
-<sup>1</sup> Chiunque, in violazione degli articoli 3–5, 7 e 8, utilizza intenzionalmente o per negligenza, al volante di un veicolo, una strada nazionale assoggettata alla tassa o utilizza il contrassegno in modo non conforme alle prescrizioni è punito con una multa di 200 franchi.
+<sup>1</sup> Chiunque, intenzionalmente o per negligenza, utilizza senza aver pagato la tassa una strada nazionale I o II al volante di un veicolo per il quale la tassa è dovuta oppure utilizza il contrassegno adesivo in violazione delle prescrizioni di cui all’articolo 7 è punito con una multa di 200 franchi.[^31]
 
-<sup>2</sup> ...[^11]
+<sup>2</sup> ...[^32]
 
-<sup>3</sup> è applicabile l’articolo 245 del codice penale[^12].
+<sup>3</sup> è applicabile l’articolo 245 del codice penale[^33].
 
-###### Art. 15[^13] Perseguimento penale da parte dell’UDSC
+###### Art. 15[^34] Perseguimento penale da parte dell’UDSC[^35]
 
-<sup>1</sup> L’UDSC persegue e giudica le contravvenzioni che rientrano nella sua sfera di competenza (art. 11 lett. a). Le violazioni dell’articolo 245 del Codice penale[^14] sono perseguite e giudicate dai Cantoni.
+<sup>1</sup> L’UDSC persegue e giudica le contravvenzioni che rientrano nella sua sfera di competenza (art. 11 cpv. 1 lett. a).[^36] Le violazioni dell’articolo 245 del Codice penale[^37] sono perseguite e giudicate dai Cantoni.
 
-<sup>2</sup> La procedura dinnanzi all’UDSC è retta dalla legge del 18 marzo 2016[^15] sulle multe disciplinari.
+<sup>2</sup> La procedura dinnanzi all’UDSC è retta dalla legge del 18 marzo 2016[^38] sulle multe disciplinari.
 
-<sup>3</sup> Se il contravventore rifiuta la procedura della multa disciplinare o non paga la multa entro 30 giorni, l’UDSC persegue e giudica la contravvenzione conformemente alla legge federale del 22 marzo 1974[^16] sul diritto penale amministrativo.
+<sup>3</sup> Se il contravventore rifiuta la procedura della multa disciplinare o non paga la multa entro 30 giorni, l’UDSC persegue e giudica la contravvenzione conformemente alla legge federale del 22 marzo 1974[^39] sul diritto penale amministrativo.
 
 ###### Art. 16 Perseguimento penale da parte dei Cantoni
 
-<sup>1</sup> I Cantoni perseguono le contravvenzioni che rientrano nella loro sfera di competenza (art. 11 lett. b).
+<sup>1</sup> I Cantoni perseguono le contravvenzioni che rientrano nella loro sfera di competenza (art. 11 cpv. 1 lett. b).[^40]
 
-<sup>2</sup> e <sup>3</sup> ... [^17]
+<sup>2</sup> e <sup>3</sup> ... [^41]
 
 <sup>4</sup> Il provento delle multe è devoluto ai Cantoni.
 
@@ -165,17 +279,21 @@ Il perseguimento penale delle contravvenzioni e la pena si prescrivono in tre an
 
 ###### Art. 18 Esecuzione
 
-<sup>1</sup> Il Consiglio federale emana le disposizioni d’esecuzione. In particolare disciplina l’apposizione del contrassegno.
+<sup>1</sup> Il Consiglio federale emana le disposizioni d’esecuzione.[^42]
 
 <sup>2</sup> Il Consiglio federale può stipulare accordi internazionali sulla collaborazione transfrontaliera con autorità estere ai fini dell’applicazione della tassa.
 
-<sup>3</sup> Il Dipartimento federale delle finanze può delegare interamente o parzialmente a terzi, mediante contratto, il controllo e il perseguimento penale nella procedura della multa disciplinare.[^18]
+<sup>3</sup> Il Dipartimento federale delle finanze può delegare interamente o parzialmente a terzi, mediante contratto, il controllo.[^43]
 
-<sup>4</sup> L’UDSC e i Cantoni possono delegare interamente o parzialmente a terzi, mediante contratto, la riscossione della tassa.
+<sup>4</sup> L’UDSC e i Cantoni possono delegare interamente o parzialmente a terzi, mediante contratto, la riscossione della tassa mediante contrassegno adesivo.[^44]
 
 ###### Art. 19 Compenso
 
 L’UDSC, i Cantoni e i terzi incaricati ricevono un compenso per le loro prestazioni. Il compenso è fissato dal Dipartimento federale delle finanze.
+
+###### Art. 19a[^45] Abolizione del contrassegno adesivo
+
+Se la parte di contrassegni adesivi corrisponde a meno del dieci per cento di tutti i contrassegni adesivi ed elettronici venduti, il contrassegno adesivo è abolito.
 
 ###### Art. 20 Referendum ed entrata in vigore
 
@@ -183,24 +301,51 @@ L’UDSC, i Cantoni e i terzi incaricati ricevono un compenso per le loro presta
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: 1° dicembre 2011[^19]
+Data dell'entrata in vigore: 1° dicembre 2011[^46]
 
 [^1]: RS 101
 [^2]: FF 2008 1151
-[^3]: Nuovo testo giusta l’all. n. II 6 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2020 (RU 2017 6825; FF 2015 1717).
+[^3]: Nuovo testo giusta il n. I della LF del 18 dic. 2020, in vigore dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).
 [^4]: FF 2017 6695
-[^5]: RS 641.81
-[^6]: Nuovo testo giusta il n. I 27 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^7]: RS 725.116.2
-[^8]: Nuova espr. giusta il n. I 27 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743). Di detta mod. è tenuto conto in tutto il presente testo.
-[^9]: Nuovo testo giusta l’all. n. II 2 della LF del 18 mar. 2016 sulle multe disciplinari, in vigore dal 1° gen. 2020 (RU 2017 6559, 2019 527; FF 2015 869).
-[^10]: Nuovo testo giusta l’all. n. II 2 della LF del 18 mar. 2016 sulle multe disciplinari, in vigore dal 1° gen. 2020 (RU 2017 6559, 2019 527; FF 2015 869).
-[^11]: Abrogato dall’all. n. II 2 della LF del 18 mar. 2016 sulle multe disciplinari, con effetto dal 1° gen. 2020 (RU 2017 6559, 2019 527; FF 2015 869).
-[^12]: RS 311.0
-[^13]: Nuovo testo giusta l’all. n. II 2 della LF del 18 mar. 2016 sulle multe disciplinari, in vigore dal 1° gen. 2020, il cpv. 1 dal 1° gen. 2018 (RU 2017 6559, 2019 527; FF 2015 869).
-[^14]: RS 311.0
-[^15]: RS 314.1
-[^16]: RS 313.0
-[^17]: Abrogati dall’all. n. II 2 della LF del 18 mar. 2016 sulle multe disciplinari, con effetto dal 1° gen. 2020 (RU 2017 6559, 2019 527; FF 2015 869).
-[^18]: Nuovo testo giusta l’all. n. II 2 della LF del 18 mar. 2016 sulle multe disciplinari, in vigore dal 1° gen. 2020 (RU 2017 6559, 2019 527; FF 2015 869).
-[^19]: DFC del 24 ago. 2011.
+[^5]: Nuovo testo giusta il n. I della LF del 18 dic. 2020, in vigore dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).
+[^6]: RS 641.81
+[^7]: Nuovo testo giusta il n. I della LF del 18 dic. 2020, in vigore dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).
+[^8]: Introdotto dal n. I della LF del 18 dic. 2020, in vigore dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).
+[^9]: Nuovo testo giusta il n. I della LF del 18 dic. 2020, in vigore dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).
+[^10]: Abrogato dal n. I della LF del 18 dic. 2020, con effetto dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).
+[^11]: Nuovo testo giusta il n. I della LF del 18 dic. 2020, in vigore dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).
+[^12]: Introdotto dal n. I della LF del 18 dic. 2020, in vigore dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).
+[^13]: Introdotto dal n. I della LF del 18 dic. 2020, in vigore dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).
+[^14]: Introdotto dal n. I della LF del 18 dic. 2020, in vigore dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).
+[^15]: Nuovo testo giusta il n. I della LF del 18 dic. 2020, in vigore dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).
+[^16]: Nuovo testo giusta il n. I della LF del 18 dic. 2020, in vigore dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).
+[^17]: Introdotto dal n. I della LF del 18 dic. 2020, in vigore dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).
+[^18]: RS 725.116.2
+[^19]: Nuovo testo giusta il n. I della LF del 18 dic. 2020, in vigore dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).
+[^20]: Nuovo testo giusta il n. I della LF del 18 dic. 2020, in vigore dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).
+[^21]: RS 631.0
+[^22]: Nuovo testo giusta l’all. n. II 2 della LF del 18 mar. 2016 sulle multe disciplinari, in vigore dal 1° gen. 2020 (RU 2017 6559, 2019 527; FF 2015 869).
+[^23]: Introdotta dal n. I della LF del 18 dic. 2020, in vigore dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).
+[^24]: RS 313.0
+[^25]: Nuovo testo giusta il n. I della LF del 18 dic. 2020, in vigore dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).
+[^26]: Introdotto dal n. I della LF del 18 dic. 2020, in vigore dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).
+[^27]: Introdotto dal n. I della LF del 18 dic. 2020, in vigore dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).
+[^28]: Nuovo testo giusta il n. I della LF del 18 dic. 2020, in vigore dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).
+[^29]: Introdotto dal n. I della LF del 18 dic. 2020, in vigore dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).
+[^30]: Nuovo testo giusta l’all. n. II 2 della LF del 18 mar. 2016 sulle multe disciplinari, in vigore dal 1° gen. 2020 (RU 2017 6559, 2019 527; FF 2015 869).
+[^31]: Nuovo testo giusta il n. I della LF del 18 dic. 2020, in vigore dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).
+[^32]: Abrogato dall’all. n. II 2 della LF del 18 mar. 2016 sulle multe disciplinari, con effetto dal 1° gen. 2020 (RU 2017 6559, 2019 527; FF 2015 869).
+[^33]: RS 311.0
+[^34]: Nuovo testo giusta l’all. n. II 2 della LF del 18 mar. 2016 sulle multe disciplinari, in vigore dal 1° gen. 2020, il cpv. 1 dal 1° gen. 2018 (RU 2017 6559, 2019 527; FF 2015 869).
+[^35]: Nuova espr. giusta il n. I 27 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’AFD nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^36]: Nuovo testo giusta il n. I della LF del 18 dic. 2020, in vigore dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).
+[^37]: RS 311.0
+[^38]: RS 314.1
+[^39]: RS 313.0
+[^40]: Nuovo testo giusta il n. I della LF del 18 dic. 2020, in vigore dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).
+[^41]: Abrogati dall’all. n. II 2 della LF del 18 mar. 2016 sulle multe disciplinari, con effetto dal 1° gen. 2020 (RU 2017 6559, 2019 527; FF 2015 869).
+[^42]: Nuovo testo giusta il n. I della LF del 18 dic. 2020, in vigore dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).
+[^43]: Nuovo testo giusta il n. I della LF del 18 dic. 2020, in vigore dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).
+[^44]: Nuovo testo giusta il n. I della LF del 18 dic. 2020, in vigore dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).
+[^45]: Introdotto dal n. I della LF del 18 dic. 2020, in vigore dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).
+[^46]: DFC del 24 ago. 2011.
