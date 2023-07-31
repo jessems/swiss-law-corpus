@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "311.311"
 title: "Regionales Schulabkommen Zentralschweiz"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/229313/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231331/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12952"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 311.311
 Regionales Schulabkommen Zentralschweiz
 (RSZ)
-vom 19. Mai 2011 (Stand 1. August 2022)
+vom 19. Mai 2011 (Stand 1. August 2023)
 Die Vereinbarungskantone Luzern, Uri, Schwyz, Obwalden, Nidwalden
 und Zug treffen folgendes Abkommen:
 1 Allgemeine Bestimmungen
@@ -517,9 +517,9 @@ für ein zusätzliches
 Fach) je ECTS-Punkt
 
 Je ECTS-Punkt 1/60
-von 25'100.– *
+von 25'300.– *
 
-Interkantonale Fachhochschulvereinb *
+Interkantonale Fachhochschulvereinbarung *
 
 A2 Anhang 2: Liste der Schulen
 Art. A2-1
@@ -692,6 +692,26 @@ Art. A1-1 Abs. 2, Tabelle, "Berufsfachschulen: Validierungsverfahren, Teilpausch
 
 aufgehoben 2022-013
 
+09.02.2023 01.08.2023
+
+Art. A1-1 Abs. 3, Tabelle, "Pädagogigeändert
+sche Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer
+Lehrbefähigung für ein zusätzliches
+Fach) je ECTS-Punkt" / "Beitrag pro
+Schuljahr"
+
+2023-010
+
+09.02.2023 01.08.2023
+
+Art. A1-1 Abs. 3, Tabelle, "Pädagogigeändert
+sche Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer
+Lehrbefähigung für ein zusätzliches
+Fach) je ECTS-Punkt" / "Anwendbare
+Wohnsitzregelung"
+
+2023-010
+
 11
 
 311.311
@@ -847,6 +867,16 @@ geändert
 
 2022-014
 
+Art. A1-1 Abs. 3, Tabelle, "Pädagogi09.02.2023 01.08.2023
+sche Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer
+Lehrbefähigung für ein zusätzliches
+Fach) je ECTS-Punkt" / "Beitrag pro
+Schuljahr"
+
+geändert
+
+2023-010
+
 Art. A1-1 Abs. 3, Tabelle, "Pädagogi06.03.2017 01.08.2017
 sche Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer
 Lehrbefähigung für ein zusätzliches
@@ -857,5 +887,15 @@ geändert
 
 A 2017, 500; A
 2018, 441
+
+Art. A1-1 Abs. 3, Tabelle, "Pädagogi09.02.2023 01.08.2023
+sche Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer
+Lehrbefähigung für ein zusätzliches
+Fach) je ECTS-Punkt" / "Anwendbare
+Wohnsitzregelung"
+
+geändert
+
+2023-010
 
 13
