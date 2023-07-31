@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.117"
 title: "Vollzugsverordnung betreffend die Lehrpersonen"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/229846/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231325/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13179"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Vollzugsverordnung
 betreffend die Lehrpersonen *
 (Lehrpersonalverordnung, LPV)
-vom 24. Juni 2008 (Stand 1. August 2021)
+vom 24. Juni 2008 (Stand 1. August 2023)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung
@@ -445,24 +445,11 @@ Personen ohne pädagogische Ausbildung werden unter Berücksichtigung von Vorbil
 Festlegung des Anfangslohns
 
 Der Anfangslohn liegt grundsätzlich innerhalb der Bandposition C des
-massgebenden Lebensalters.
+Lebensalters. *
 1
 
-Bei der Festlegung des massgebenden Lebensalters berücksichtigt die
-Anstellungsinstanz die bisherige berufliche Erfahrung angemessen. Sie
-orientiert sich dabei an den folgenden Richtlinien:
-1.
-Jahre im Schuldienst mit einem Pensum von mindestens 70%
-werden voll angerechnet;
-2.
-Jahre im Schuldienst mit einem Pensum von mindestens 30%
-können voll angerechnet werden, sofern nachweislich die Weiterbildungsverpflichtung erfüllt worden ist;
-3.
-Jahre mit anderen beruflichen oder berufsbezogenen Tätigkeiten
-sowie die Dauer der Führung eines Familienhaushalts werden zur
-Hälfte angerechnet;
-4.
-nicht angerechnet wird insbesondere die Ausbildungszeit.
+Bei der Festlegung des Anfangslohns innerhalb der Bandposition C ist
+insbesondere die bisherige berufliche Erfahrung angemessen zu berücksichtigen. *
 2
 
 § 23 *
@@ -485,13 +472,6 @@ Die Zulage für Mentorinnen und Mentoren entspricht der Auszahlung
 von Überzeit gemäss § 24 der Entlöhnungsverordnung11).
 1
 
-11)
-
-8
-
-NG 165.113
-
-165.117
 § 25
 
 Entlöhnung der Stellvertretung
@@ -504,6 +484,14 @@ Stellvertretungen werden anhand ganzer Schulwochen beziehungsweise Lektionen bei
 Die Entlöhnung je ganze Schulwoche wird wie folgt berechnet:
 
 «Jahreslohn einschliesslich 13. Monatslohn» / «Schulwochen der Schule»
+
+11)
+
+8
+
+NG 165.113
+
+165.117
 Die Entlöhnung bei angebrochenen Schulwochen wird je Lektion wie
 folgt berechnet:
 3
@@ -550,21 +538,19 @@ Die Bestimmungen dieses Abschnitts gelten für die Volksschule und
 sind anwendbar für die Beratung von:
 1.
 Lehrpersonen während der Berufseinführung;
-1
-
-9
-
-165.117
 2.
-3.
-
 Lehrpersonen in Ausbildung während ihrer Tätigkeit im Praktikum;
+3.
 neu in den Schuldienst einer Gemeinde oder des Kantons eintretenden Lehrpersonen nach Abschluss der Berufseinführung, insbesondere auch für Stellvertreterinnen und Stellvertreter.
+1
 
 Für die Beratung von Lehrpersonen in Ausbildung gelten ergänzend
 die Weisungen der betreffenden Ausbildungsstätten.
 2
 
+9
+
+165.117
 § 28
 
 Mentorinnen und Mentoren
@@ -609,24 +595,22 @@ Sie umfasst:
 den Unterricht, insbesondere Unterrichtsorganisation und -planung, Methodik und Didaktik, Schülerinnen- und Schülerbeurteilung, Umgang mit Lehrmitteln und Schulmaterial, Arbeit mit technischen Hilfsmitteln, Hausaufgaben;
 2.
 die Erziehung, insbesondere Klassenführung und Unterrichtsklima;
-2
-
-10
-
-165.117
 3.
-
 eine Einführung in die lokalen Schulverhältnisse, in die Teamarbeit und die Qualitätsentwicklung;
+4.
 die Zusammenarbeit mit Eltern und Behörden;
+5.
 eine Einführung in die kantonalen Rahmenbedingungen und die
 Bildungsgesetzgebung.
+2
 
-4.
-5.
 3
 
 Sie beinhaltet auch gegenseitige Schulbesuche.
 
+10
+
+165.117
 § 31
 
 3. Praxisgruppe
@@ -676,13 +660,6 @@ Die Lehrpersonen sorgen in Absprache mit der Schulleitung für eine
 zweckmässige Weiterbildung.
 1
 
-12)
-
-NG 311.1
-
-11
-
-165.117
 Weiterbildungen gemäss § 36 Ziff. 1, 3, 4 und 5 bedürfen der Bewilligung durch die Schulleitung.
 2
 
@@ -690,6 +667,13 @@ Weiterbildungen gemäss § 36 Ziff. 1, 3, 4 und 5 bedürfen der Bewilligung durc
 
 Die Gesuche sind mit den entsprechenden Unterlagen einzureichen.
 
+12)
+
+NG 311.1
+
+11
+
+165.117
 § 35
 
 Umfang
@@ -748,13 +732,13 @@ Weiterbildung während der Unterrichtszeit
 In begründeten Ausnahmefällen kann die Bildungsdirektion schulinterne Weiterbildungen an höchstens zwei Halbtagen während der Unterrichtszeit bewilligen.
 1
 
-12
-
-165.117
 Die Bildungsdirektion kann für die Lehrpersonen der Gemeindeschulen
 in Absprache mit der Schulpräsidentenkonferenz Weiterbildungen während der Unterrichtszeit anordnen.
 2
 
+12
+
+165.117
 Die Schulbehörden können für Hospitationen in den Gemeindeschulen
 je Schuljahr höchstens zwei Halbtage festlegen, welche in die Unterrichtszeit fallen.
 3
@@ -807,17 +791,17 @@ die Erarbeitung des Jahresprogramms;
 die Planung, Durchführung und Evaluation von Kursen;
 4.
 die Erarbeitung des Voranschlags;
+5.
+die Beratung von Lehrpersonen, Schulleitung und Schulbehörden
+in Weiterbildungsfragen;
 2
 
 13
 
 165.117
-5.
 6.
 § 43
 
-die Beratung von Lehrpersonen, Schulleitung und Schulbehörden
-in Weiterbildungsfragen;
 die Zusammenarbeit mit Ausbildungs- und anderen Weiterbildungsinstitutionen.
 Abteilung für Sport
 
@@ -866,9 +850,6 @@ die Vollzeitweiterbildung gemäss Richtlinien;
 die Kaderbildung im Auftrag der Gemeinden.
 2
 
-14
-
-165.117
 § 45
 
 2. Lehrpersonen
@@ -881,6 +862,9 @@ ansprechen;
 freiwillige Kurse mit grossem Materialaufwand.
 1
 
+14
+
+165.117
 2
 
 Der Kostenanteil ist in der Ausschreibung anzugeben.
@@ -928,6 +912,14 @@ Die Rückerstattung der Kostenbeteiligung der Arbeitgeberin oder des
 Arbeitgebers richtet sich nach § 9–13 der Weiterbildungsverordnung 15).
 1
 
+7 Übergangs- und Schlussbestimmungen
+§ 50
+
+Arbeitszeit für Teilzeitlehrpersonen an der Volksschule
+
+Die Schulgemeinden führen die Arbeitszeit für Teilzeitlehrpersonen gemäss § 13 bis spätestens auf den Beginn des Schuljahres 2009/10 ein.
+1
+
 NG 165.114
 NG 165.114
 15)
@@ -938,14 +930,6 @@ NG 165.114
 15
 
 165.117
-7 Übergangs- und Schlussbestimmungen
-§ 50
-
-Arbeitszeit für Teilzeitlehrpersonen an der Volksschule
-
-Die Schulgemeinden führen die Arbeitszeit für Teilzeitlehrpersonen gemäss § 13 bis spätestens auf den Beginn des Schuljahres 2009/10 ein.
-1
-
 § 51
 
 Schulinterne Weiterbildung während der
@@ -994,6 +978,20 @@ Berufliche Tätigkeiten
 
 Die Dauer einer Lektion beträgt 45 Minuten.
 
+§ A1-2 *
+
+Lehrperson für den Kindergarten
+
+Unterricht und Betreuung einer Klasse
+1. * Unterrichtsverpflichtung:
+1a. * Entlastung für Klassenlehrpersonen:
+2.
+Lohnband:
+a)
+mit Kindergartendiplom:
+b) * mit Lehrdiplom Kindergarten/Unterstufe:
+1
+
 16)
 17)
 
@@ -1002,88 +1000,54 @@ NG 314.11
 
 16
 
-165.117
-§ A1-2 *
-
-Lehrperson für den Kindergarten
-
-Unterricht und Betreuung einer Klasse
-1. * Unterrichtsverpflichtung:
-2.
-Lohnband:
-a)
-mit Kindergartendiplom:
-b)
-mit Lehrdiplom Kindergarten / Unterstufe:
-1
-
-§ A1-3
-
-28 Lektionen
+29 Lektionen
+1 Lektion
 L9
 L10
 
+165.117
+§ A1-3
+
 Lehrperson für den Heilpädagogischen Kindergarten
 
-1
-
+Unterricht und Betreuung einer Klasse *
 1.
-2.
-
 Unterrichtsverpflichtung:
-Lohnband:
+1a. * Entlastung für Klassenlehrpersonen:
+2. * Lohnband:
+a) * mit Kindergartendiplom:
+b) * mit Lehrdiplom Kindergarten/Unterstufe:
+1
 
 § A1-4
 
 29 Lektionen
+1 Lektion
 L11
+L12
 
 Lehrperson Deutsch für fremdsprachige Kinder
 
 1
 
 1.
-2.
+2. *
 
 Unterrichtsverpflichtung:
 a)
 im Einzelunterricht:
+34 Lektionen
 b)
 im Gruppenunterricht:
-Lohnband:
-
-§ A1-5
-
-34 Lektionen
 29 Lektionen
+Lohnband:
+a) * mit Diplom in Deutsch als Zweitsprache (DaZ):
 L9
-
-Legasthenie- oder Dyskalkulietherapeutin und -therapeut
-
-Einzel- oder Gruppenunterricht
-1.
-Unterrichtsverpflichtung:
-2.
-Lohnband:
-1
-
-§ A1-6
-
-32 Lektionen
+b) * mit Lehrdiplom Kindergarten/Unterstufe oder
+Primarstufe:
 L10
 
-Fachlehrperson für die Primarschule
-
-Unterricht in einem oder zwei Fächern (z.B. Textiles Werken, Sport,
-Bildnerisches Gestalten); in der Regel in Halbklassenunterricht
-1.
-Unterrichtsverpflichtung:
-29 Lektionen
-2.
-Lohnband:
-L10
-1
-
+§ A1-5–A1-6 * …
 § A1-7
 
 Fachlehrperson für die Heilpädagogische Schule
@@ -1101,69 +1065,43 @@ L10
 § A1-8 *
 
 …
-17
 
-165.117
 § A1-9 *
 
-Klassenlehrperson an der 1. bis 4. Klasse
-der Primarschule
+Lehrperson für die Primarschule *
 
 Unterricht und Betreuung einer Klasse
-1.
-Unterrichtsverpflichtung:
+1. * Unterrichtsverpflichtung:
+1a. * Entlastung für Klassenlehrpersonen:
 2.
 Lohnband:
 1
 
 § A1-10 *
 
-28 Lektionen
+29 Lektionen
+1 Lektion
 L10
 
-Klassenlehrperson an der 1. bis 4. Kleinklasse der Primarschule
+Lehrperson für die Kleinklasse der Primarschule *
 
 Unterricht und Betreuung einer Klasse
-1.
-Unterrichtsverpflichtung:
+1. * Unterrichtsverpflichtung:
+1a. * Entlastung für Klassenlehrpersonen:
 2.
 Lohnband:
 1
 
-§ A1-11
-
-28 Lektionen
+29 Lektionen
+1 Lektion
 L12
+17
 
-Klassenlehrperson an der 5. und 6. Klasse
-der Primarschule
-
-Unterricht und Betreuung einer Klasse
-1.
-Unterrichtsverpflichtung:
-2.
-Lohnband:
-1
-
-§ A1-12
-
-28 Lektionen
-L10
-
-Klassenlehrperson an der 5. und 6. Kleinklasse
-der Primarschule
-
-Unterricht und Betreuung einer Klasse
-1.
-Unterrichtsverpflichtung:
-2.
-Lohnband:
-1
-
+165.117
+§ A1-11–A1-12 *
 § A1-13
 
-28 Lektionen
-L12
+…
 
 Schulische Heilpädagogin und Schulischer
 Heilpädagoge
@@ -1182,42 +1120,27 @@ L12
 
 Lehrperson für die Heilpädagogische Schule
 
-Unterricht als Klassenlehrperson und Betreuung einer Klasse
+Unterricht als Lehrperson und Betreuung einer Klasse *
 1.
 Unterrichtsverpflichtung:
-29 Lektionen
+1a. * Entlastung für Klassenlehrpersonen:
 2.
 Lohnband:
-L12
 1
 
-§ A1-15–A1-16 *
+§ A1-15–A1-17 *
+§ A1-18
 
-18
+29 Lektionen
+1 Lektion
+L12
 
 …
 
-165.117
-§ A1-17
-
-Fachlehrperson II für die Sekundarstufe I
-
-Unterrichten in einem oder zwei Fächern (z.B. Textiles Werken, Hauswirtschaft, Sport, Bildnerisches Gestalten) in der Regel in Halbklassenoder Gruppenunterricht an der Orientierungsschule oder dem Untergymnasium; Lehrdiplom mit seminaristischer Ausbildung
-1.
-Unterrichtsverpflichtung:
-28 Lektionen
-2.
-Lohnband:
-L11
-1
-
-§ A1-18
-
-Fachlehrperson I für die Sekundarstufe I
+Fachlehrperson für die Sekundarstufe I *
 
 Unterrichten in einem oder zwei Fächern an der Orientierungsschule
-oder dem Untergymnasium; Lehrdiplom mit universitärer Ausbildung
-oder Ausbildung an höherer Fachschule
+oder dem Untergymnasium; Lehrdiplom mit seminaristischer oder universitärer Ausbildung oder Ausbildung an einer pädagogischen Hochschule *
 1.
 Unterrichtsverpflichtung:
 28 Lektionen
@@ -1226,31 +1149,20 @@ Lohnband:
 L12
 1
 
-§ A1-19
+§ A1-19 *
 
-Fächergruppen-Lehrperson für die Sekundarstufe I
-ohne Klassenlehrerfunktion
-
-Unterrichten einer Fächergruppe im Klassenunterricht ohne Betreuen
-einer Klasse; Lehrdiplom für die Sekundarstufe I (Integrierte Orientierungsschule, Kooperative Orientierungsschule oder Werkschule)
-1.
-Unterrichtsverpflichtung:
-28 Lektionen
-2.
-Lohnband:
-L13
-1
+…
 
 § A1-20
 
-Fächergruppen-Lehrperson für die Sekundarstufe I mit
-Klassenlehrerfunktion
+Fächergruppen-Lehrperson für die Sekundarstufe I *
 
-Unterrichten einer Fächergruppe im Klassenunterricht und Betreuen
-einer Klasse; Lehrdiplom für die Sekundarstufe I (Integrierte Orientierungsschule, Kooperative Orientierungsschule oder Werkschule)
-1.
-Unterrichtsverpflichtung:
-27 Lektionen
+Unterrichten einer Fächergruppe im Klassenunterricht; Lehrdiplom für
+die Sekundarstufe I (Integrierte Orientierungsschule, Kooperative Orientierungsschule oder Werkschule) *
+1. * Unterrichtsverpflichtung:
+28 Lektionen
+1a. * Entlastung für Klassenlehrpersonen:
+1 Lektion
 2.
 Lohnband:
 L13
@@ -1266,13 +1178,13 @@ Maturitätsschulen voraus oder eine andere pädagogische Ausbildung
 mit gleichem Niveau.
 1
 
+18
+
+165.117
 Fachausbildung auf Tertiärstufe A (Universität oder ETH mit Master,
 Lizentiat, Diplom als Turn- und Sportlehrperson II oder Diplom als Musiklehrperson II) im zu unterrichtenden Fachbereich.
 2
 
-19
-
-165.117
 3
 
 Unterrichtsverpflichtung:
@@ -1324,29 +1236,44 @@ Weiterbildungskurse mit Zertifikatsabschluss
 
 Lohnband: L16
 
-Für Lehrpersonen, die Hauswirtschaft, Technisches Gestalten und
-Tastaturschreiben / Informatik ausschliesslich im Untergymnasium unterrichten, gelten die entsprechenden Bestimmungen für Fachlehrpersonen II für die Sekundarstufe I bzw. für Fachlehrpersonen I für die Sekundarstufe I in diesem Anhang. Für Instrumentalunterricht und Sologesangslektionen gelten die entsprechenden Bestimmungen in diesem
-Anhang.
+Für Lehrpersonen, die Wirtschaft/Arbeit/Haushalt, Technisches Gestalten oder Medien und Informatik im Untergymnasium unterrichten und
+über eine Ausbildung an einer pädagogischen Hochschule verfügen,
+gelten die entsprechenden Bestimmungen für Fachlehrpersonen für die
+Sekundarstufe I gemäss § A1-18. *
 5
+
+Für Instrumentalunterricht und Sologesangslektionen gelten die Bestimmungen gemäss § A1-23. *
+6
 
 § A1-22
 
-Lehrperson für die Berufsfachschule
+Lehrperson an der Berufsfachschule für die berufliche
+Grundausbildung *
 
-Eine stufengerechte pädagogische Ausbildung setzt die Lehrbefähigung für die Sekundarstufe II (Höheres Lehramt, berufspädagogische
-Bildung von 1'800 Lernstunden, Diplom als Turn- und Sportlehrperson II) voraus oder eine andere pädagogische Ausbildung mit gleichem
-Niveau.
+Eine stufengerechte pädagogische Ausbildung erfordert die Lehrbefähigung für die Sekundarstufe II gemäss Art. 46 der Verordnung über die
+Berufsbildung (Berufsbildungsverordnung, BBV) 18) oder eine andere
+pädagogisch gleichwertige Qualifikation. *
 1
 
-Folgende Ausbildungen werden als gleichwertig beurteilt:
-1.
-eidg. Fachausweis Ausbilder/-in entspricht einer Lehrbefähigung
-für die Sekundarstufe I;
-2.
-berufspädagogische Bildung von 300 Lernstunden entspricht einer Lehrbefähigung für die Primarstufe.
+Folgende Ausbildungen werden als pädagogisch gleichwertig zu einer
+Lehrbefähigung für die Sekundarstufe I beurteilt: *
+1. * Ausbildnerin und Ausbildner FA;
+2. * Betriebsausbildnerin und Betriebsausbildner HFP;
 2
 
+18)
+
+SR 412.101
+
+19
+
+165.117
+3. *
+4. *
 3
+
+dipl. Erwachsenenbildnerin und dipl. Erwachsenenbildner HF;
+dipl. Ausbildungsleiterin und dipl. Ausbildungsleiter HF.
 
 Unterrichtsverpflichtung:
 
@@ -1357,13 +1284,6 @@ Lektionen
 Berufsmaturitätsunterricht
 
 23 Lektionen
-
-20
-
-165.117
-Fach
-
-Lektionen
 
 Weiterbildungskurse
 
@@ -1380,9 +1300,9 @@ alle übrigen Fächer
 Lehrperson I:
 1.
 Lohnband: L16
-2.
-Fachausbildung auf Tertiärstufe A (Fachhochschule, Universität
-oder ETH mit Master, Lizentiat oder Diplom als Turn- und Sportlehrperson II) im zu unterrichtenden Fachbereich
+2. * Fachausbildung auf Tertiärstufe A mit Master (Fachhochschule,
+Universität, ETH oder Diplom als Turn- und Sportlehrperson II) im
+zu unterrichtenden Fachbereich
 4
 
 Lehrperson II:
@@ -1390,21 +1310,18 @@ Lehrperson II:
 Lohnband: L15
 2.
 Ausbildung:
-a)
-Fachausbildung auf Tertiärstufe A (Fachhochschule, Universität oder ETH mit Bachelor, Sekundarlehrdiplom oder
-b)
-Diplom als Turn- und Sportlehrperson I) im zu unterrichtenden Fachbereich oder
-c)
-Fachausbildung auf Tertiärstufe B (Höhere Fachschule
-oder eidg. höhere Fachprüfung) im zu unterrichtenden
-Fachbereich
+a) * Fachausbildung auf Tertiärstufe A mit Bachelor (Fachhochschule, Universität, ETH oder Diplom als Turn- und Sportlehrperson I) im zu unterrichtenden Fachbereich; oder
+b) * Diplom als Turn- und Sportlehrperson I im zu unterrichtenden Fachbereich; oder
+c) * Lehrdiplom für den allgemeinbildenden Unterricht
 5
 
 Lehrperson III:
 1.
 Lohnband: L14
-2.
-Fachausbildung auf Tertiärstufe B (Eidg. Berufsprüfung) im zu unterrichtenden Fachbereich
+2. * Ausbildung:
+a) * Fachausbildung auf Tertiärstufe B (Eidg. Berufsprüfung) im
+zu unterrichtenden Fachbereich; oder
+b) * Lehrdiplom für die obligatorische Schule
 6
 
 Lehrperson IV:
@@ -1414,6 +1331,22 @@ Lohnband: L13
 Fachausbildung auf Sekundarstufe II (Eidg. Fähigkeitszeugnis)
 mit Berufspraxis
 7
+
+20
+
+165.117
+§ A1-22a * Lehrperson an der Berufsfachschule für Brückenangebote
+Unterrichten einer Fächergruppe im Klassenunterricht sowie Coaching
+der Lernenden und Zusammenarbeit mit der Berufs- und Studienberatung, Fach- und Amtsstellen, Schnupperlehr- und Praktikumsbetrieben
+sowie Erziehungsberechtigten; Lehrdiplom für die obligatorische Schule
+mit Nachqualifikation in pädagogischen Fördermassnahmen
+1.
+Unterrichtsverpflichtung:
+25 Lektionen
+2.
+Lohnband:
+L13
+1
 
 § A1-23 *
 
@@ -1437,16 +1370,11 @@ Lohnband: L12
 Ausbildung:
 a)
 Master of Arts in Musikpädagogik
-2
-
-21
-
-165.117
 b)
-c)
-
 Master of Arts in Music (Dirigieren), ausgenommen bei Erteilung von Instrumentalunterricht
+c)
 Lehrdiplom staatlich anerkannter Musikberufsschulen
+2
 
 Lehrperson II:
 1.
@@ -1477,16 +1405,21 @@ Lohnband: L9
 Ausbildung:
 a)
 Bachelor of Arts in Music
+5
+
+21
+
+165.117
 b)
+c)
+d)
+e)
+
 Diploma of Advanced Studies (DAS) mit Diplom einer
 pädagogischen Hochschule
-c)
 Master of Arts in Music (Dirigieren), bei Erteilung von Instrumentalunterricht
-d)
 Primarschul- oder Kindergartendiplom mit anerkannter Zusatzausbildung im Grundschulbereich
-e)
 vergleichbare Ausbildung
-5
 
 Lehrperson V:
 1.
@@ -1508,9 +1441,6 @@ A2 Anhang 2 *
 
 Lohnbänder:
 
-22
-
-165.117
 Band Funktionswert Funktions- Effektiver erreichba- theoretilohn, 5/8
 Höchstbe- rer Maxi- sches
 des theo- trag des mallohn
@@ -1638,6 +1568,16 @@ L 10
 
 9'072
 
+22
+
+165.117
+Band Funktionswert Funktions- Effektiver erreichba- theoretilohn, 5/8
+Höchstbe- rer Maxi- sches
+des theo- trag des mallohn
+Bandmaretischen Erfahin % des ximum
+Bandmaxi- rungsBandmamums
+lohnanximums
+teils
 L 11
 
 29
@@ -1716,15 +1656,15 @@ Parameter für die Berechnung der Lohnleitlinien:
 
 Lohnband
 
-massge- Minimal- jährlijährlijährlijährlibendes lohn je cher An- cher An- cher An- cher AnLebensa Monat
+Lebensa Minimal- jährlijährlijährlijährlilter
+lohn je cher An- cher An- cher An- cher An(StartMonat
 stieg in stieg in stieg in stieg in
-lter
+jahr) *
 (62.5%) den
 den
 den
 den
-(StartJahren Jahren Jahren Jahren
-jahr)
+Jahren Jahren Jahren Jahren
 1–6
 7–12
 13–18
@@ -1771,24 +1711,6 @@ L3
 1.05%
 
 0.50%
-23
-
-165.117
-Lohnband
-
-massge- Minimal- jährlijährlijährlijährlibendes lohn je cher An- cher An- cher An- cher AnLebensa Monat
-stieg in stieg in stieg in stieg in
-lter
-(62.5%) den
-den
-den
-den
-(StartJahren Jahren Jahren Jahren
-jahr)
-1–6
-7–12
-13–18
-19–25
 
 L4
 
@@ -1929,6 +1851,24 @@ L 13
 1.05%
 
 0.50%
+23
+
+165.117
+Lohnband
+
+Lebensa Minimal- jährlijährlijährlijährlilter
+lohn je cher An- cher An- cher An- cher An(StartMonat
+stieg in stieg in stieg in stieg in
+jahr) *
+(62.5%) den
+den
+den
+den
+Jahren Jahren Jahren Jahren
+1–6
+7–12
+13–18
+19–25
 
 L 14
 
@@ -1979,19 +1919,10 @@ L1
 
 Lohnband L 1:
 
-24
-
-165.117
-
 2
 
-Massgebendes
-Lebensalter
-
-Bandposition c Lohnleitlinie Bandposition c
-oben
+Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
-
 19
 
 3'780
@@ -2038,6 +1969,11 @@ unten
 
 5'212
 
+24
+
+165.117
+Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
+unten
 55
 
 5'534
@@ -2063,25 +1999,17 @@ unten
 5'212
 
 § A2-3
-1
 
 L2
 
+1
+
 Lohnband L 2:
-
-25
-
-165.117
 
 2
 
-Massgebendes
-Lebensalter
-
-Bandposition c Lohnleitlinie Bandposition c
-oben
+Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
-
 19
 
 3'966
@@ -2151,7 +2079,9 @@ unten
 5'636
 
 5'467
+25
 
+165.117
 § A2-4
 1
 
@@ -2159,19 +2089,10 @@ L3
 
 Lohnband L 3:
 
-26
-
-165.117
-
 2
 
-Massgebendes
-Lebensalter
-
-Bandposition c Lohnleitlinie Bandposition c
-oben
+Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
-
 20
 
 4'161
@@ -2243,25 +2164,21 @@ unten
 5'737
 
 § A2-5
-1
 
 L4
 
+1
+
 Lohnband L 4:
 
-27
+26
 
 165.117
 
 2
 
-Massgebendes
-Lebensalter
-
-Bandposition c Lohnleitlinie Bandposition c
-oben
+Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
-
 20
 
 4'367
@@ -2333,25 +2250,21 @@ unten
 6'021
 
 § A2-6
-1
 
 L5
 
+1
+
 Lohnband L 5:
 
-28
+27
 
 165.117
 
 2
 
-Massgebendes
-Lebensalter
-
-Bandposition c Lohnleitlinie Bandposition c
-oben
+Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
-
 21
 
 4'584
@@ -2423,25 +2336,21 @@ unten
 6'319
 
 § A2-7
-1
 
 L6
 
+1
+
 Lohnband L 6:
 
-29
+28
 
 165.117
 
 2
 
-Massgebendes
-Lebensalter
-
-Bandposition c Lohnleitlinie Bandposition c
-oben
+Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
-
 21
 
 4'810
@@ -2513,25 +2422,21 @@ unten
 6'632
 
 § A2-8
-1
 
 L7
 
+1
+
 Lohnband L 7:
 
-30
+29
 
 165.117
 
 2
 
-Massgebendes
-Lebensalter
-
-Bandposition c Lohnleitlinie Bandposition c
-oben
+Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
-
 22
 
 5'047
@@ -2603,25 +2508,21 @@ unten
 6'958
 
 § A2-9
-1
 
 L8
 
+1
+
 Lohnband L 8:
 
-31
+30
 
 165.117
 
 2
 
-Massgebendes
-Lebensalter
-
-Bandposition c Lohnleitlinie Bandposition c
-oben
+Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
-
 22
 
 5'294
@@ -2693,25 +2594,21 @@ unten
 7'299
 
 § A2-10
-1
 
 L9
 
+1
+
 Lohnband L 9:
 
-32
+31
 
 165.117
 
 2
 
-Massgebendes
-Lebensalter
-
-Bandposition c Lohnleitlinie Bandposition c
-oben
+Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
-
 22
 
 5'562
@@ -2783,25 +2680,21 @@ unten
 7'668
 
 § A2-11
-1
 
 L 10
 
+1
+
 Lohnband L 10:
 
-33
+32
 
 165.117
 
 2
 
-Massgebendes
-Lebensalter
-
-Bandposition c Lohnleitlinie Bandposition c
-oben
+Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
-
 22
 
 5'840
@@ -2873,25 +2766,21 @@ unten
 8'052
 
 § A2-12
-1
 
 L 11
 
+1
+
 Lohnband L 11:
 
-34
+33
 
 165.117
 
 2
 
-Massgebendes
-Lebensalter
-
-Bandposition c Lohnleitlinie Bandposition c
-oben
+Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
-
 22
 
 6'129
@@ -2963,25 +2852,21 @@ unten
 8'449
 
 § A2-13
-1
 
 L 12
 
+1
+
 Lohnband L 12:
 
-35
+34
 
 165.117
 
 2
 
-Massgebendes
-Lebensalter
-
-Bandposition c Lohnleitlinie Bandposition c
-oben
+Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
-
 25
 
 6'438
@@ -3045,25 +2930,21 @@ unten
 8'876
 
 § A2-14
-1
 
 L 13
 
+1
+
 Lohnband L 13:
 
-36
+35
 
 165.117
 
 2
 
-Massgebendes
-Lebensalter
-
-Bandposition c Lohnleitlinie Bandposition c
-oben
+Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
-
 25
 
 6'757
@@ -3127,25 +3008,21 @@ unten
 9'316
 
 § A2-15
-1
 
 L 14
 
+1
+
 Lohnband L 14:
 
-37
+36
 
 165.117
 
 2
 
-Massgebendes
-Lebensalter
-
-Bandposition c Lohnleitlinie Bandposition c
-oben
+Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
-
 25
 
 7'097
@@ -3209,25 +3086,21 @@ unten
 9'784
 
 § A2-16
-1
 
 L 15
 
+1
+
 Lohnband L 15:
 
-38
+37
 
 165.117
 
 2
 
-Massgebendes
-Lebensalter
-
-Bandposition c Lohnleitlinie Bandposition c
-oben
+Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
-
 28
 
 7'447
@@ -3291,25 +3164,21 @@ unten
 10'267
 
 § A2-17
-1
 
 L 16
 
+1
+
 Lohnband L 16:
 
-39
+38
 
 165.117
 
 2
 
-Massgebendes
-Lebensalter
-
-Bandposition c Lohnleitlinie Bandposition c
-oben
+Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
-
 28
 
 7'818
@@ -3378,7 +3247,7 @@ A3 Anhang 3: *
 
 Lohnentwicklungsindex:
 
-40
+39
 
 165.117
 Bandposition sofern erreichbarer Maximal- bei ungenügenden
@@ -3414,7 +3283,7 @@ e
 
 0
 
-41
+40
 
 165.117
 Änderungstabelle - Nach Beschluss
@@ -3422,11 +3291,15 @@ Beschluss Inkrafttreten Element
 
 Änderung
 
+Fundstelle
+
 24.06.2008 01.08.2008
 
 Erlass
 
-Erstfassung A 2008, 1527
+Erstfassung
+
+A 2008, 1527
 
 03.03.2009 01.08.2009
 
@@ -3480,13 +3353,17 @@ A 2009, 359
 
 § A1-23
 
-totalrevidiert A 2009, 1060
+totalrevidiert
+
+A 2009, 1060
 
 19.10.2010 01.12.2010
 
 § 23
 
-totalrevidiert A 2010, 1847
+totalrevidiert
+
+A 2010, 1847
 
 19.10.2010 01.12.2010
 
@@ -3524,31 +3401,41 @@ A 2018, 525
 
 § A1-2
 
-totalrevidiert A 2018, 525
+totalrevidiert
+
+A 2018, 525
 
 22.11.2016 01.08.2018
 
 § A1-8
 
-aufgehoben A 2018, 525
+aufgehoben
+
+A 2018, 525
 
 22.11.2016 01.08.2018
 
 § A1-9
 
-totalrevidiert A 2018, 525
+totalrevidiert
+
+A 2018, 525
 
 22.11.2016 01.08.2018
 
 § A1-10
 
-totalrevidiert A 2018, 525
+totalrevidiert
+
+A 2018, 525
 
 22.11.2016 01.08.2018
 
 § A1-23
 
-totalrevidiert A 2018, 525
+totalrevidiert
+
+A 2018, 525
 
 21.01.2020 01.08.2020
 
@@ -3556,17 +3443,23 @@ totalrevidiert A 2018, 525
 
 eingefügt
 
+A 2020, 183
+
 21.01.2020 01.08.2020
 
 § A1-15
 
-aufgehoben A 2020, 183
+aufgehoben
+
+A 2020, 183
 
 21.01.2020 01.08.2020
 
 § A1-16
 
-aufgehoben A 2020, 183
+aufgehoben
+
+A 2020, 183
 
 23.06.2020 01.08.2021
 
@@ -3574,13 +3467,456 @@ aufgehoben A 2020, 183
 
 geändert
 
-42
+A 2020, 1391
+
+27.06.2023 01.08.2023
+
+§ 22 Abs. 1
+
+geändert
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ 22 Abs. 2
+
+geändert
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ 22 Abs. 2, 1.
+
+aufgehoben
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ 22 Abs. 2, 2.
+
+aufgehoben
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ 22 Abs. 2, 3.
+
+aufgehoben
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ 22 Abs. 2, 4.
+
+aufgehoben
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-2 Abs. 1, 1.
+
+geändert
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-2 Abs. 1, 1a.
+
+eingefügt
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-2 Abs. 1, 2., b)
+
+geändert
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-3 Abs. 1
+
+geändert
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-3 Abs. 1, 1a.
+
+eingefügt
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-3 Abs. 1, 2.
+
+geändert
+
+2023-027
+
+41
+
+165.117
+Beschluss Inkrafttreten Element
+
+Änderung
 
 Fundstelle
 
-A 2020, 183
+27.06.2023 01.08.2023
 
-A 2020, 1391
+§ A1-3 Abs. 1, 2., a)
+
+eingefügt
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-3 Abs. 1, 2., b)
+
+eingefügt
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-4 Abs. 1, 2.
+
+geändert
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-4 Abs. 1, 2., a)
+
+eingefügt
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-4 Abs. 1, 2., b)
+
+eingefügt
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-5
+
+aufgehoben
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-6
+
+aufgehoben
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-9
+
+Titel geändert 2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-9 Abs. 1, 1.
+
+geändert
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-9 Abs. 1, 1a.
+
+eingefügt
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-10
+
+Titel geändert 2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-10 Abs. 1, 1.
+
+geändert
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-10 Abs. 1, 1a.
+
+eingefügt
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-11
+
+aufgehoben
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-12
+
+aufgehoben
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-14 Abs. 1
+
+geändert
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-14 Abs. 1, 1a.
+
+eingefügt
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-17
+
+aufgehoben
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-18
+
+Titel geändert 2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-18 Abs. 1
+
+geändert
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-19
+
+aufgehoben
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-20
+
+Titel geändert 2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-20 Abs. 1
+
+geändert
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-20 Abs. 1, 1.
+
+geändert
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-20 Abs. 1, 1a.
+
+eingefügt
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-21 Abs. 5
+
+geändert
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-21 Abs. 6
+
+eingefügt
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-22
+
+Titel geändert 2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-22 Abs. 1
+
+geändert
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-22 Abs. 2
+
+geändert
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-22 Abs. 2, 1.
+
+geändert
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-22 Abs. 2, 2.
+
+geändert
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-22 Abs. 2, 3.
+
+eingefügt
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-22 Abs. 2, 4.
+
+eingefügt
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-22 Abs. 4, 2.
+
+geändert
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-22 Abs. 5, 2., a)
+
+geändert
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-22 Abs. 5, 2., b)
+
+geändert
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-22 Abs. 5, 2., c)
+
+geändert
+
+2023-027
+
+42
+
+165.117
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+27.06.2023 01.08.2023
+
+§ A1-22 Abs. 6, 2.
+
+geändert
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-22 Abs. 6, 2., a)
+
+eingefügt
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-22 Abs. 6, 2., b)
+
+eingefügt
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A1-22a
+
+eingefügt
+
+2023-027
+
+27.06.2023 01.08.2023
+
+§ A2-1 Abs. 2, Tabelle, "Lebensalter (Start- umbenannt
+jahr)"
+
+2023-027
+
+43
 
 165.117
 Änderungstabelle - Nach Artikel
@@ -3588,13 +3924,15 @@ Element
 
 Beschluss Inkrafttreten Änderung
 
+Fundstelle
+
 Erlass
 
 24.06.2008 01.08.2008
 
-Erstfassung A 2008, 1527
+Erstfassung
 
-Fundstelle
+A 2008, 1527
 
 Erlasstitel
 
@@ -3644,11 +3982,61 @@ geändert
 
 A 2009, 359
 
+§ 22 Abs. 1
+
+27.06.2023 01.08.2023
+
+geändert
+
+2023-027
+
+§ 22 Abs. 2
+
+27.06.2023 01.08.2023
+
+geändert
+
+2023-027
+
+§ 22 Abs. 2, 1.
+
+27.06.2023 01.08.2023
+
+aufgehoben
+
+2023-027
+
+§ 22 Abs. 2, 2.
+
+27.06.2023 01.08.2023
+
+aufgehoben
+
+2023-027
+
+§ 22 Abs. 2, 3.
+
+27.06.2023 01.08.2023
+
+aufgehoben
+
+2023-027
+
+§ 22 Abs. 2, 4.
+
+27.06.2023 01.08.2023
+
+aufgehoben
+
+2023-027
+
 § 23
 
 19.10.2010 01.12.2010
 
-totalrevidiert A 2010, 1847
+totalrevidiert
+
+A 2010, 1847
 
 § 51a
 
@@ -3670,7 +4058,9 @@ A 2009, 359
 
 22.11.2016 01.08.2018
 
-totalrevidiert A 2018, 525
+totalrevidiert
+
+A 2018, 525
 
 § A1-2 Abs. 1, 1.
 
@@ -3678,35 +4068,366 @@ totalrevidiert A 2018, 525
 
 geändert
 
+A 2020, 1391
+
+§ A1-2 Abs. 1, 1.
+
+27.06.2023 01.08.2023
+
+geändert
+
+2023-027
+
+§ A1-2 Abs. 1, 1a.
+
+27.06.2023 01.08.2023
+
+eingefügt
+
+2023-027
+
+§ A1-2 Abs. 1, 2., b)
+
+27.06.2023 01.08.2023
+
+geändert
+
+2023-027
+
+§ A1-3 Abs. 1
+
+27.06.2023 01.08.2023
+
+geändert
+
+2023-027
+
+§ A1-3 Abs. 1, 1a.
+
+27.06.2023 01.08.2023
+
+eingefügt
+
+2023-027
+
+§ A1-3 Abs. 1, 2.
+
+27.06.2023 01.08.2023
+
+geändert
+
+2023-027
+
+§ A1-3 Abs. 1, 2., a)
+
+27.06.2023 01.08.2023
+
+eingefügt
+
+2023-027
+
+§ A1-3 Abs. 1, 2., b)
+
+27.06.2023 01.08.2023
+
+eingefügt
+
+2023-027
+
+§ A1-4 Abs. 1, 2.
+
+27.06.2023 01.08.2023
+
+geändert
+
+2023-027
+
+§ A1-4 Abs. 1, 2., a)
+
+27.06.2023 01.08.2023
+
+eingefügt
+
+2023-027
+
+§ A1-4 Abs. 1, 2., b)
+
+27.06.2023 01.08.2023
+
+eingefügt
+
+2023-027
+
+§ A1-5
+
+27.06.2023 01.08.2023
+
+aufgehoben
+
+2023-027
+
+§ A1-6
+
+27.06.2023 01.08.2023
+
+aufgehoben
+
+2023-027
+
 § A1-8
 
 22.11.2016 01.08.2018
 
-aufgehoben A 2018, 525
+aufgehoben
+
+A 2018, 525
 
 § A1-9
 
 22.11.2016 01.08.2018
 
-totalrevidiert A 2018, 525
+totalrevidiert
+
+A 2018, 525
+
+§ A1-9
+
+27.06.2023 01.08.2023
+
+Titel geändert 2023-027
+
+§ A1-9 Abs. 1, 1.
+
+27.06.2023 01.08.2023
+
+geändert
+
+44
+
+2023-027
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A1-9 Abs. 1, 1a.
+
+27.06.2023 01.08.2023
+
+eingefügt
+
+2023-027
 
 § A1-10
 
 22.11.2016 01.08.2018
 
-totalrevidiert A 2018, 525
+totalrevidiert
+
+A 2018, 525
+
+§ A1-10
+
+27.06.2023 01.08.2023
+
+Titel geändert 2023-027
+
+§ A1-10 Abs. 1, 1.
+
+27.06.2023 01.08.2023
+
+geändert
+
+2023-027
+
+§ A1-10 Abs. 1, 1a.
+
+27.06.2023 01.08.2023
+
+eingefügt
+
+2023-027
+
+§ A1-11
+
+27.06.2023 01.08.2023
+
+aufgehoben
+
+2023-027
+
+§ A1-12
+
+27.06.2023 01.08.2023
+
+aufgehoben
+
+2023-027
+
+§ A1-14 Abs. 1
+
+27.06.2023 01.08.2023
+
+geändert
+
+2023-027
+
+§ A1-14 Abs. 1, 1a.
+
+27.06.2023 01.08.2023
+
+eingefügt
+
+2023-027
 
 § A1-15
 
 21.01.2020 01.08.2020
 
-aufgehoben A 2020, 183
+aufgehoben
+
+A 2020, 183
 
 § A1-16
 
 21.01.2020 01.08.2020
 
-aufgehoben A 2020, 183
+aufgehoben
+
+A 2020, 183
+
+§ A1-17
+
+27.06.2023 01.08.2023
+
+aufgehoben
+
+2023-027
+
+§ A1-18
+
+27.06.2023 01.08.2023
+
+Titel geändert 2023-027
+
+§ A1-18 Abs. 1
+
+27.06.2023 01.08.2023
+
+geändert
+
+2023-027
+
+§ A1-19
+
+27.06.2023 01.08.2023
+
+aufgehoben
+
+2023-027
+
+§ A1-20
+
+27.06.2023 01.08.2023
+
+Titel geändert 2023-027
+
+§ A1-20 Abs. 1
+
+27.06.2023 01.08.2023
+
+geändert
+
+2023-027
+
+§ A1-20 Abs. 1, 1.
+
+27.06.2023 01.08.2023
+
+geändert
+
+2023-027
+
+§ A1-20 Abs. 1, 1a.
+
+27.06.2023 01.08.2023
+
+eingefügt
+
+2023-027
+
+§ A1-21 Abs. 5
+
+27.06.2023 01.08.2023
+
+geändert
+
+2023-027
+
+§ A1-21 Abs. 6
+
+27.06.2023 01.08.2023
+
+eingefügt
+
+2023-027
+
+§ A1-22
+
+27.06.2023 01.08.2023
+
+Titel geändert 2023-027
+
+§ A1-22 Abs. 1
+
+27.06.2023 01.08.2023
+
+geändert
+
+2023-027
+
+§ A1-22 Abs. 2
+
+27.06.2023 01.08.2023
+
+geändert
+
+2023-027
+
+§ A1-22 Abs. 2, 1.
+
+27.06.2023 01.08.2023
+
+geändert
+
+2023-027
+
+§ A1-22 Abs. 2, 2.
+
+27.06.2023 01.08.2023
+
+geändert
+
+2023-027
+
+§ A1-22 Abs. 2, 3.
+
+27.06.2023 01.08.2023
+
+eingefügt
+
+2023-027
+
+§ A1-22 Abs. 2, 4.
+
+27.06.2023 01.08.2023
+
+eingefügt
+
+2023-027
 
 § A1-22 Abs. 3, Tabelle, "alle übrigen Fächer" / "Lektionen"
 
@@ -3714,17 +4435,96 @@ aufgehoben A 2020, 183
 
 geändert
 
+A 2012, 491
+
+§ A1-22 Abs. 4, 2.
+
+27.06.2023 01.08.2023
+
+geändert
+
+2023-027
+
+§ A1-22 Abs. 5, 2., a)
+
+27.06.2023 01.08.2023
+
+geändert
+
+2023-027
+
+§ A1-22 Abs. 5, 2., b)
+
+27.06.2023 01.08.2023
+
+geändert
+
+2023-027
+
+§ A1-22 Abs. 5, 2., c)
+
+27.06.2023 01.08.2023
+
+geändert
+
+2023-027
+
+§ A1-22 Abs. 6, 2.
+
+27.06.2023 01.08.2023
+
+geändert
+
+2023-027
+
+§ A1-22 Abs. 6, 2., a)
+
+27.06.2023 01.08.2023
+
+eingefügt
+
+2023-027
+
+§ A1-22 Abs. 6, 2., b)
+
+27.06.2023 01.08.2023
+
+eingefügt
+
+2023-027
+
+§ A1-22a
+
+27.06.2023 01.08.2023
+
+eingefügt
+
+2023-027
+
+45
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 § A1-23
 
 09.06.2009 01.08.2009
 
-totalrevidiert A 2009, 1060
+totalrevidiert
+
+A 2009, 1060
 
 § A1-23
 
 22.11.2016 01.08.2018
 
-totalrevidiert A 2018, 525
+totalrevidiert
+
+A 2018, 525
 
 Titel A2
 
@@ -3734,16 +4534,19 @@ geändert
 
 A 2010, 1847
 
-Titel A3
+§ A2-1 Abs. 2, Tabelle, "Lebensalter (Start- 27.06.2023 01.08.2023
+jahr)"
 
-19.10.2010 01.12.2010
+umbenannt
+
+2023-027
+
+Titel A3
 
 geändert
 
 A 2010, 1847
 
-A 2020, 1391
+46
 
-A 2012, 491
-
-43
+19.10.2010 01.12.2010
