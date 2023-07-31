@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "800.01"
 title: "LOI sur la santé publique"
 lang: "fr"
-version: "2019-09-01"
-source: "https://www.lexfind.ch/tolv/231140/fr"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231381/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20836"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.09.2019 jusqu'au 31.07.2023 (Actuelle)
+Entrée en vigueur dès le 01.08.2023 (Future)
 Document généré le : 14.07.2023
 
 LOI
@@ -2265,22 +2265,23 @@ traitements.
 
 Art. 70b
 
-Aide à l'identification 33
+Traitement des données 33, 36
 
-1 Afin de garantir la fiabilité et la sécurité des données traitées en la forme électronique, en assurant
+1 Les autorités cantonales compétentes d'une part, et, d'autre part, les personnes et entités de droit
 
-notamment l'identification univoque d'un patient, son numéro d'assuré au sens de l'article 50c de la loi
-fédérale du 20 décembre 1946 sur l'assurance vieillesse et survivants[V] peut être utilisé à des fins
-d'aide à l'identification par les personnes et entités suivantes :
+public ou privé mentionnées ci-après sont habilitées à traiter et à communiquer des données
+personnelles, y compris des données sensibles, dans la mesure nécessaire à l'accomplissement de
+leurs tâches légales:
 1.
 
 les professionnels de la santé, ainsi que les établissements, institutions et organisations régis par la
-présente loi,
+présente loi;
 
 Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
 26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
 33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+36 Modifié par la loi du 25.04.2023 entrée en vigueur le 01.08.2023
 30
 13
 
@@ -2289,8 +2290,49 @@ Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
 2.
 
 les personnes et entités chargées par le département compétent de développer des projets et
-d'effectuer des recherches ou d'établir des statistiques dans le domaine de la santé publique.
-[V] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
+d'effectuer des recherches ou d'établir des statistiques dans le domaine de la santé publique;
+
+3.
+
+les entités chargées par le département notamment de la gestion des factures des prestataires de
+soins.
+
+Art. 70c
+
+Utilisation systématique du numéro AVS 36
+
+1 Les personnes et entités désignées à l'article 70b peuvent, dans la mesure nécessaire à l'exercice de
+
+leurs tâches légales, utiliser systématiquement le numéro AVS au sens de l'article 50c de la loi fédérale
+du 20 décembre 1946 sur l'assurance vieillesse et survivants.
+
+Art. 70d
+
+Accès au Registre cantonal des personnes 36
+
+1 Les entités mentionnées à l'article 70b, alinéa 1, chiffre 3, ont accès au Registre cantonal des
+
+personnes (RCPers) s'agissant des données au sens de l'article 6 alinéa 1 de la loi d'application de la loi
+fédérale du 23 juin 2006 sur l'harmonisation des registres des habitants et d'autres registres officiels
+de personnes.
+
+Art. 70e
+
+Modalités d'accès au RCPers 36
+
+1 L'accès aux données du RCPers se fait par procédure d'appel.
+2 Seuls les personnes ou les collaborateurs dont l'exécution des tâches légales l'exigent ont accès au
+
+RCPers.
+
+Art. 70f
+
+Sensibilisation 36
+
+1 Les entités qui ont accès au RCPers sensibilisent les utilisateurs des données aux normes en matière
+
+de protection et de sécurité des données, notamment quant à l'interdiction de communiquer des
+données du RCPers à des tiers.
 
 Art. 71
 
@@ -2306,16 +2348,24 @@ Art. 72
 
 Procréation humaine assistée 26
 
-1 La pratique de la procréation médicalement assistée, régie par la législation fédérale [W] , est soumise
+1 La pratique de la procréation médicalement assistée, régie par la législation fédérale [V] , est soumise à
 
-à autorisation du département, sur préavis du médecin cantonal.
+autorisation du département, sur préavis du médecin cantonal.
 
 2 La surveillance relève de la compétence du médecin cantonal, conformément aux dispositions de la
 
 loi fédérale.
+36
+26
+
+Modifié par la loi du 25.04.2023 entrée en vigueur le 01.08.2023
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+
+32
+
 3…
 
-[W] Loi fédérale du 18.12.1998 sur la procréation médicalement assistée (RS 810.11)
+[V] Loi fédérale du 18.12.1998 sur la procréation médicalement assistée (RS 810.11)
 
 Art. 72a
 
@@ -2323,9 +2373,9 @@ Transports médicalement nécessaires 33
 
 1 Le Conseil d'Etat peut désigner les entreprises admises à effectuer les transports médicalement
 
-nécessaires au sens de la LAMal[X] .
+nécessaires au sens de la LAMal[W] .
 
-[X] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[W] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
 Art. 73
 
@@ -2333,9 +2383,9 @@ Pompes funèbres et opérations mortuaires 2
 
 1 L'inhumation, l'incinération et le transport de cadavres humains, ainsi que les interventions pratiquées
 
-sur eux font l'objet de règlements spéciaux [Y] .
+sur eux font l'objet de règlements spéciaux [X] .
 
-[Y] Règlement du 12.09.2012 sur les décès, les sépultures et les pompes funèbres ( BLV 818.41.1)
+[X] Règlement du 12.09.2012 sur les décès, les sépultures et les pompes funèbres ( BLV 818.41.1)
 
 Art. 73a
 
@@ -2345,17 +2395,8 @@ Entreprises de pompes funèbres 2, 26
 2 Le responsable de l'entreprise doit :
 
 a.
-26
-33
-2
 
 avoir l'exercice des droits civils ;
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-
-32
 
 b.
 
@@ -2390,6 +2431,14 @@ Règles et usages professionnels 2, 26
 2…
 3…
 
+Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
+26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+33
+2
+
+33
+
 Chapitre VII
 
 Professions de la santé
@@ -2404,12 +2453,12 @@ Champ d'application 2, 4, 10, 13, 26
 
 1 Le Conseil d'Etat énumère les professions de la santé qui sont soumises au chapitre VII de la présente
 
-loi. Il en fixe les conditions et en réglemente l'exercice [Z] . Il prend préalablement l'avis des associations
+loi. Il en fixe les conditions et en réglemente l'exercice [Y] . Il prend préalablement l'avis des associations
 professionnelles concernées.
 2 Il peut soumettre l'exercice de ces professions à l'acquisition d'une expérience pratique.
 3…
 
-[Z] Règlement du 26.01.2011 sur l'exercice des professions de la santé ( BLV 811.01.1)
+[Y] Règlement du 26.01.2011 sur l'exercice des professions de la santé ( BLV 811.01.1)
 
 Art. 75
 
@@ -2418,20 +2467,6 @@ Autorisation de pratiquer à titre indépendant 13, 26, 31, 33
 1 L'exercice d'une profession de la santé à titre indépendant est soumis à autorisation du département
 
 qui fixe la procédure.
-
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-4
-Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
-10 Modifié par la loi du 17.12.1997 entrée en vigueur le 01.01.1998
-13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-2
-
-26
-
-33
 
 2 Le département examine les demandes d'autorisation de pratiquer la profession de médecin à titre
 
@@ -2466,6 +2501,18 @@ conclue une assurance responsabilité civile couvrant son activité.
 
 linguistiques. Le département fixe ces exigences.
 
+Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
+Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
+10 Modifié par la loi du 17.12.1997 entrée en vigueur le 01.01.1998
+13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
+33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+2
+4
+
+34
+
 3ter Le Conseil d'Etat peut prévoir des conditions particulières de contrôle de l'aptitude à continuer à
 
 exercer pour les professionnels de la santé désireux de poursuivre leur activité professionnelle au-delà
@@ -2499,12 +2546,6 @@ diplôme ou d'un titre postgrade délivré par un Etat avec lequel la Suisse n'a
 reconnaissance réciproque des diplômes. Le professionnel doit être titulaire d'un diplôme ou d'un titre
 postgrade équivalent à un diplôme ou à un titre postgrade fédéral et disposer de connaissances
 suffisantes du français.
-31
-
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-
-34
-
 2 Pour le surplus, le requérant doit remplir les conditions prévues par l'article 75.
 
 Art. 76
@@ -2520,8 +2561,20 @@ même discipline.
 2 Les médecins titulaires du seul diplôme fédéral ou d'un titre équivalent sont dispensés de
 
 l'autorisation lorsqu'ils suivent une formation postgrade au sens de l'article 25 de la loi sur les
-professions médicales[AA]. Ils doivent pratiquer sous la surveillance directe d'un médecin au bénéfice
+professions médicales[Z]. Ils doivent pratiquer sous la surveillance directe d'un médecin au bénéfice
 d'une autorisation de pratique dans la même discipline.
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
+Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
+10 Modifié par la loi du 17.12.1997 entrée en vigueur le 01.01.1998
+13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+31
+2
+
+35
+
 3 L'exercice à titre dépendant des autres professions de la santé citées dans la présente loi ne
 
 nécessite pas d'autorisation. Il requiert toutefois la possession d'un titre admis en Suisse
@@ -2539,7 +2592,7 @@ s'appliquent alors par analogie.
 d'interdiction dont il a connaissance.
 6 Les articles 86 et 93 sont réservés.
 
-[AA] Loi fédérale du 23.06.2006 sur les professions médicales universitaires (RS 811.11)
+[Z] Loi fédérale du 23.06.2006 sur les professions médicales universitaires (RS 811.11)
 
 Art. 76a
 
@@ -2557,18 +2610,6 @@ Appellation 26
 1…
 2 L'usage de titres ou de termes susceptibles de créer une confusion dans l'esprit du public est interdit.
 
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-Modifié par la loi du 17.12.1997 entrée en vigueur le 01.01.1998
-13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-2
-
-10
-
-35
-
 Art. 78
 
 … 2, 26
@@ -2585,6 +2626,16 @@ connaissances et les compétences nécessaires au bon exercice de leur professio
 
 système de santé vaudois. Il peut confier l'organisation de la formation aux associations et
 organisations professionnelles.
+
+31
+26
+2
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
+
+36
 
 Art. 79
 
@@ -2628,18 +2679,6 @@ Déclaration 13, 26, 27, 33
 susceptibles de constituer un cas de maltraitance ou de soins dangereux émanant d'autres
 professionnels de la santé.
 
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-27 Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-2
-
-26
-
-36
-
 2 Elle ne peut pas se prévaloir du secret professionnel pour refuser de renseigner les autorités
 
 sanitaires sur les faits dont elle est elle-même accusée, ni pour refuser de témoigner devant les
@@ -2651,6 +2690,15 @@ professionnel peut s'adresser au médecin cantonal et aux autorités compétente
 4 D'autres droits et obligations d'informer prévus dans la législation spéciale, en particulier en matière
 
 de protection de l'adulte et de l'enfant, sont réservés.
+
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+27 Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
+26
+33
+
+37
 
 Art. 81
 
@@ -2701,15 +2749,6 @@ s'intituler spécialistes.
 
 bénéfice de ce droit.
 
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-2
-
-26
-
-37
-
 Art. 84
 
 Changement de nom, de domicile, d'activité 33
@@ -2721,6 +2760,15 @@ département de tout changement de nom, de domicile ou d'activité professionnel
 2 A défaut et si le service doit procéder à des investigations, il peut facturer des frais jusqu'à cinq cents
 
 francs. Les articles 184 et suivants sont réservés.
+
+Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+2
+
+26
+
+38
 
 Art. 85
 
@@ -2781,15 +2829,6 @@ a produit un titre faux à la base de son engagement.
 inadéquats chez un professionnel, ou s'il apprend que des poursuites judiciaires sont en cours pour
 des faits représentant des risques pour les patients, ou encore si les comportements en cause donnent
 lieu à la cessation des rapports de travail, il en informe le département.
-
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-33
-26
-
-38
-
 4bis L'alinéa 3 s'applique par analogie dans les cas où la personne employée n'est pas un professionnel
 
 de la santé au sens de la présente loi.
@@ -2799,6 +2838,14 @@ de la santé au sens de la présente loi.
 qu'il emploie.
 
 5 Le département peut effectuer des contrôles.
+
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+26
+33
+
+39
 
 Art. 87
 
@@ -2817,13 +2864,13 @@ d'optique ne pratiquant ni les examens de la vue, ni les adaptations des lentill
 sanitaire ou l'organisation de soins. Il doit être accessible au remplaçant au sens de l'article 85, au
 successeur désigné par le patient ainsi qu'aux personnes chargées d'évaluer les soins requis dans les
 établissements médico-sociaux pour répondre aux exigences de la législation fédérale sur l'assurance
-maladie [X] .
+maladie [W] .
 4 Les articles 24 et 151 sont réservés.
 5 Le dossier doit être conservé au moins pendant dix ans dès la dernière consultation. Les autres règles
 
 relatives à la conservation des dossiers sont fixées par le Conseil d'Etat. Ce dernier peut déroger à ce
 principe et fixer d'autres règles en cas de cessation d'activité ou de décès du praticien.
-[X] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[W] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
 Art. 88
 
@@ -2845,14 +2892,6 @@ d'application.
 
 exigences de la santé publique et de la sécurité des patients.
 
-13
-26
-
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-
-39
-
 Section II
 Art. 90
 
@@ -2862,6 +2901,14 @@ Définition 13
 1 Les professions médicales au sens de la présente loi sont celles de médecin, médecin-dentiste,
 
 médecin-vétérinaire, pharmacien et chiropraticien.
+
+13
+26
+
+Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+
+40
 
 Art. 91
 
@@ -2902,17 +2949,6 @@ d'engagement des professionnels assujettis à la garde, les motifs de dispense, 
 des demandes de dispense comprenant une voie de recours interne et le montant de la taxe
 d'exemption. Elle conserve le produit de la taxe qui est comptabilisé de manière distincte et affecté
 exclusivement à l'exécution des tâches confiées par la présente disposition.
-
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 20.05.1996 entrée en vigueur le 23.07.1996
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-13
-7
-
-40
-
 5 Par convention, l'Etat peut accorder à l'association professionnelle délégataire une subvention
 
 destinée à financer la rémunération des professionnels de la santé astreints à un dispositif de garde et
@@ -2922,6 +2958,18 @@ d'urgence.
 l'obligation de participer au dispositif de garde et sur le paiement de la taxe de compensation peuvent
 faire l'objet d'un recours au département. Les membres des professions médicales qui ne respectent
 pas leur obligation de participer au dispositif de garde sont dénoncés au département.
+
+Modifié par la loi du 20.05.1996 entrée en vigueur le 23.07.1996
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
+33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+7
+
+26
+
+41
+
 7 Si aucune convention n'est signée ou si une association professionnelle ne met pas en place des
 
 mesures suffisantes, le département peut prendre directement les mesures d'organisation et veiller à
@@ -2957,10 +3005,21 @@ d'un médecin-dentiste, d'un médecin-vétérinaire d'un pharmacien ou d'un chir
 pratiquer.
 1bis Lorsqu'une liste d'établissements ou de cabinets de formation reconnus par l'institut fédéral
 
-désigné par la loi fédérale sur les professions médicales[AA] existe dans une discipline médicale donnée,
+désigné par la loi fédérale sur les professions médicales[Z] existe dans une discipline médicale donnée,
 seuls les établissements et cabinets figurant sur cette liste sont habilités à superviser un assistant au
 sens de la présente disposition.
 2…
+2bis L'assistant est porteur d'un titre admis en Suisse conformément à un accord international, au droit
+
+fédéral ou à un accord intercantonal. L'employeur avise le département ou le département en charge
+des affaires vétérinaires de son engagement en précisant le but de formation poursuivi. Les
+dispositions transitoires concernant les pharmaciens sont réservées.
+3…
+
+3bis Le département peut, sur demande motivée de l'employeur, autoriser au titre d'assistant au sens du
+
+présent article un professionnel de la santé non titulaire d'un titre admis au sens de l'alinéa 2bis en vue
+de l'obtention de ce titre.
 
 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
 Modifié par la loi du 24.09.1996 entrée en vigueur le 03.12.1996
@@ -2974,19 +3033,8 @@ Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
 31
 8
 
-41
+42
 
-2bis L'assistant est porteur d'un titre admis en Suisse conformément à un accord international, au droit
-
-fédéral ou à un accord intercantonal. L'employeur avise le département ou le département en charge
-des affaires vétérinaires de son engagement en précisant le but de formation poursuivi. Les
-dispositions transitoires concernant les pharmaciens sont réservées.
-3…
-
-3bis Le département peut, sur demande motivée de l'employeur, autoriser au titre d'assistant au sens du
-
-présent article un professionnel de la santé non titulaire d'un titre admis au sens de l'alinéa 2bis en vue
-de l'obtention de ce titre.
 3ter Le département en charge des affaires vétérinaires peut, sur demande motivée de l'employeur,
 
 autoriser au titre d'assistant au sens du présent article un médecin-vétérinaire non titulaire d'un titre
@@ -3008,7 +3056,7 @@ plusieurs assistants.
 
 assistants. Le département ou le département en charge des affaires vétérinaires peut limiter ce
 nombre en fonction de l'organisation du service médical de l'établissement.
-[AA] Loi fédérale du 23.06.2006 sur les professions médicales universitaires (RS 811.11)
+[Z] Loi fédérale du 23.06.2006 sur les professions médicales universitaires (RS 811.11)
 
 Art. 94
 
@@ -3030,12 +3078,6 @@ pour délivrer des déclarations et des certificats médicaux ou médico-légaux
 
 2 Sont réservées les attributions que la loi confère aux autres professions visées par la présente loi.
 
-9
-
-Modifié par la loi du 20.05.1997 entrée en vigueur le 22.07.1997
-
-42
-
 Art. 95
 
 b) Cabinets secondaires 2
@@ -3055,6 +3097,14 @@ assimilés aux cabinets individuels.
 2 Le département émet des directives d'application en collaboration avec les associations
 
 professionnelles concernées.
+
+Modifié par la loi du 20.05.1997 entrée en vigueur le 22.07.1997
+Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
+26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+9
+2
+
+43
 
 Art. 97
 
@@ -3085,7 +3135,7 @@ Déclarations au médecin cantonal
 
 a.
 
-tous les cas de maladies soumis à déclaration obligatoire en vertu de la législation fédérale [AB] ;
+tous les cas de maladies soumis à déclaration obligatoire en vertu de la législation fédérale [AA] ;
 
 b.
 
@@ -3100,18 +3150,9 @@ les atteintes à la santé causées par des radiations ionisantes.
 
 tiers.
 
-[AB] Loi fédérale du 28.09.2012 sur la lutte contre les maladies transmissibles de l'homme, RS
+[AA] Loi fédérale du 28.09.2012 sur la lutte contre les maladies transmissibles de l'homme, RS
 
 818.101
-
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-2
-
-26
-
-43
 
 Art. 99
 
@@ -3133,9 +3174,17 @@ a) Compétences
 
 1 Le médecin-dentiste a seul qualité:
 
+26
+31
+
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
+
+44
+
 a.
 
-pour donner les soins et effectuer les interventions que nécessitent les affections odontostomatologiques, dans les limites fixées par le règlement des examens fédéraux [AC] , ainsi que pour
+pour donner les soins et effectuer les interventions que nécessitent les affections odontostomatologiques, dans les limites fixées par le règlement des examens fédéraux [AB] , ainsi que pour
 prescrire les mesures propres à la conservation de la santé bucco-dentaire;
 
 b.
@@ -3147,7 +3196,7 @@ médico-légaux.
 
 présente loi. Les articles 13 et 19 à 25 sont applicables par analogie.
 
-[AC] Voir ordonnance du 19.11.1980 concernant les examens de médecin-dentiste (RS 811.112.3)
+[AB] Voir ordonnance du 19.11.1980 concernant les examens de médecin-dentiste (RS 811.112.3)
 
 Art. 101
 
@@ -3186,14 +3235,6 @@ Ils sont assimilés aux cabinets individuels.
 
 professionnelles concernées.
 
-26
-2
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-
-44
-
 Art. 105
 
 Institutions de soins dentaires ambulatoires 26, 31
@@ -3206,6 +3247,14 @@ médico-dentaires par des médecins-dentistes exerçant à titre dépendant.
 3 Si l'institution compte trois médecins-dentistes ou moins autorisés à pratiquer à titre dépendant, ils
 
 sont assimilés à un cabinet de groupe.
+
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
+31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
+26
+2
+
+45
 
 4 Après consultation des associations professionnelles concernées, le département peut assimiler des
 
@@ -3262,19 +3311,6 @@ d) Cliniques vétérinaires 4
 
 opérés sont gardés en traitement et en pension, et qui fonctionne 24 heures sur 24, tous les jours de
 l'année, sous la surveillance permanente du personnel soignant.
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-2
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-4
-Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
-26
-31
-
-45
-
 2 Les cliniques vétérinaires sont soumises par analogie aux dispositions des articles 145 à 151.
 
 Art. 109a
@@ -3284,6 +3320,16 @@ e) Permanences vétérinaires 4
 1 Par permanence vétérinaire, on entend une institution dans laquelle des animaux malades ou
 
 accidentés sont accueillis 24 heures sur 24, tous les jours de l'année, pour des soins ambulatoires.
+
+2
+33
+4
+
+Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
+Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
+
+46
 
 Art. 110
 
@@ -3318,11 +3364,11 @@ la fabrication des médicaments conformément à l'article 169 de la présente l
 2 Sont réservés les articles 140 et 176 à 179.
 3 Le pharmacien peut exécuter les analyses médicales autorisées en pharmacie par la législation
 
-fédérale sur l'assurance maladie [X] .
+fédérale sur l'assurance maladie [W] .
 
 4 Le département peut confier au pharmacien des tâches de santé publique.
 
-[X] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[W] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
 Art. 111
 
@@ -3341,16 +3387,6 @@ de cercles de qualité.
 département peut autoriser les médecins et les pharmaciens d'une même région à exercer des
 compétences supplémentaires dans les limites du droit fédéral.
 
-Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-4
-
-26
-
-46
-
 Art. 112
 
 c) Abus de produits thérapeutiques 26
@@ -3364,6 +3400,15 @@ Art. 113
 Pharmacien adjoint 33
 
 1 Le pharmacien responsable peut s'adjoindre un ou plusieurs pharmaciens adjoints.
+
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
+26
+33
+
+47
+
 2 Le pharmacien adjoint est titulaire d'un titre admis en Suisse conformément à un accord international,
 
 au droit fédéral ou à un accord intercantonal. Le cas des assistants titulaires du certificat d'examen de
@@ -3414,14 +3459,6 @@ Vente par correspondance 26
 
 autorisation du département.
 
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-26
-33
-
-47
-
 2 Le Conseil d'Etat réglemente la procédure d'autorisation.
 
 Art. 117
@@ -3433,6 +3470,14 @@ Pharmacie d'établissement 26
 établissements de détention à tenir une pharmacie non accessible au public pour les traitements
 effectués dans ces établissements. Cette pharmacie est placée sous le contrôle du pharmacien.
 2 L'article 169 est réservé.
+
+Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+13
+26
+
+48
 
 Art. 117a
 
@@ -3483,20 +3528,10 @@ présente loi.
 
 prescrire des examens d'imagerie diagnostique, des analyses de laboratoire et d'autres examens
 paracliniques ainsi qu'à prescrire des médicaments dans les limites fixées par la législation fédérale
-sur l'assurance maladie[X].
+sur l'assurance maladie[W].
 3bis Il est habilité à utiliser les médicaments soumis à ordonnance médicale nécessaire à l'exercice de
 
 sa profession. Le département fixe la liste de ces médicaments.
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-8
-Modifié par la loi du 24.09.1996 entrée en vigueur le 03.12.1996
-13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-26
-33
-
-48
 
 4 Le chiropraticien participe à la prévention des maladies et des accidents ainsi qu'au maintien et à la
 
@@ -3507,7 +3542,17 @@ promotion de la santé.
 
 seul diplôme fédéral ou d'un titre jugé équivalent par le droit fédéral, il exerce sous la supervision d'un
 chiropraticien autorisé à pratiquer dans le canton de Vaud.
-[X] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+
+Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+Modifié par la loi du 24.09.1996 entrée en vigueur le 03.12.1996
+13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+33
+8
+
+49
+
+[W] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
 Art. 120
 
@@ -3554,18 +3599,6 @@ dossier du patient.
 3 ...
 4 Le psychologue psychothérapeute pratique à titre dépendant ou indépendant.
 
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-2
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-8
-Modifié par la loi du 24.09.1996 entrée en vigueur le 03.12.1996
-13
-26
-
-49
-
 Art. 122b
 
 2, 33
@@ -3577,6 +3610,18 @@ b) Autorisation de pratiquer
 que d'un titre postgrade en psychothérapie admis en Suisse conformément à un accord international
 ou au droit fédéral.
 
+Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+2
+Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
+8
+Modifié par la loi du 24.09.1996 entrée en vigueur le 03.12.1996
+13
+26
+
+50
+
 2 Le psychologue psychothérapeute qui effectue une formation postgrade pratique sous la supervision
 
 directe d'un psychiatre ou d'un psychologue psychothérapeute autorisé à pratiquer. Le département
@@ -3584,9 +3629,9 @@ peut émettre des directives concernant la pratique de la psychothérapie délé
 au nombre autorisé d'assistants en formation.
 3 Le psychologue psychothérapeute titulaire d'une autorisation de pratiquer délivrée avant l'entrée en
 
-vigueur de la loi fédérale sur les psychologues[AD] reste au bénéfice de cette autorisation.
+vigueur de la loi fédérale sur les psychologues[AC] reste au bénéfice de cette autorisation.
 
-[AD] Loi fédérale du 18.03.2011 sur les professions relevant du domaine de la psychologie (RS
+[AC] Loi fédérale du 18.03.2011 sur les professions relevant du domaine de la psychologie (RS
 
 935.81)
 
@@ -3601,9 +3646,9 @@ a) Rôle et compétence
 communication (langage oral et écrit, voix). Il exerce également des activités de conseil et de
 prévention dans les mêmes domaines.
 2 Le logopédiste-orthophoniste exerce à titre dépendant ou indépendant.
-3 La législation sur la pédagogie spécialisée[AE] est réservée.
+3 La législation sur la pédagogie spécialisée[AD] est réservée.
 
-[AE] Loi du 01.09.2015 sur la pédagogie spécialisée(BLV 417.31)
+[AD] Loi du 01.09.2015 sur la pédagogie spécialisée(BLV 417.31)
 
 Art. 122d
 
@@ -3629,21 +3674,20 @@ qui proviennent de modifications réversibles des structures de l'organisme, cec
 
 de mobilité et par des dysfonctionnements de l'organisme à l'aide des techniques et des manipulations
 ostéopathiques.
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-2
-
-33
-
-50
-
 3 L'ostéopathe doit attirer l'attention du patient sur l'opportunité d'en référer à un médecin lorsque son
 
 état exige un examen ou un traitement d'ordre médical; cette indication figure au dossier du patient.
 4 L'ostéopathe n'est pas habilité à procéder à d'autres interventions, à prescrire, à remettre ou
 
 administrer des médicaments ni à pratiquer des actes de radiologie et de laboratoire.
+
+13
+33
+
+Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+
+51
 
 5 L'ostéopathe est porteur d'un titre admis en Suisse conformément à un accord international, au droit
 
@@ -3705,18 +3749,18 @@ e.
 contribuer à l'amélioration de la qualité et de l'efficacité des soins, au développement de la
 profession et collaborer à des programmes de promotion de la santé publique.
 
+2 La sage-femme pratique à titre dépendant ou indépendant.
+3 La sage-femme peut délivrer des certificats d'incapacité dans le cadre de situations de grossesse ou
+
+d'allaitement.
+
 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
 33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
 13
 26
 
-51
-
-2 La sage-femme pratique à titre dépendant ou indépendant.
-3 La sage-femme peut délivrer des certificats d'incapacité dans le cadre de situations de grossesse ou
-
-d'allaitement.
+52
 
 Art. 122i
 
@@ -3737,9 +3781,9 @@ psychogène ou psychosociale et par la sensibilisation des autres professionnels
 échéant.
 
 4 Le thérapeute de la psychomotricité pratique à titre dépendant ou indépendant.
-5 La législation sur la pédagogie spécialisée[AE] est réservée.
+5 La législation sur la pédagogie spécialisée[AD] est réservée.
 
-[AE] Loi du 01.09.2015 sur la pédagogie spécialisée(BLV 417.31)
+[AD] Loi du 01.09.2015 sur la pédagogie spécialisée(BLV 417.31)
 
 Art. 122j
 
@@ -3771,6 +3815,12 @@ réhabilitation du patient.
 
 moyens auxiliaires et confectionne des moyens adaptés individuellement aux besoins du patient
 (orthèses, supports de positionnement, aides techniques pour les activités quotidiennes).
+4 L'ergothérapeute pratique à titre dépendant ou indépendant.
+
+5 L'ergothérapeute est porteur d'un titre admis en Suisse conformément à un accord international, au
+
+droit fédéral ou à un accord intercantonal.
+
 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
 10 Modifié par la loi du 17.12.1997 entrée en vigueur le 01.01.1998
@@ -3778,12 +3828,7 @@ Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
 13
 33
 
-52
-
-4 L'ergothérapeute pratique à titre dépendant ou indépendant.
-5 L'ergothérapeute est porteur d'un titre admis en Suisse conformément à un accord international, au
-
-droit fédéral ou à un accord intercantonal.
+53
 
 Art. 123a
 
@@ -3832,14 +3877,6 @@ l'exercice de sa profession. Le département fixe la liste de ces médicaments.
 
 fédéral ou à un accord intercantonal.
 
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-13
-26
-
-53
-
 Art. 123b
 
 … 13, 26, 33
@@ -3863,6 +3900,14 @@ accompagnement dans les situations de crise et dans la période de fin de vie ;
 c.
 
 participation aux mesures préventives, diagnostiques et thérapeutiques ;
+
+Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+13
+26
+
+54
 
 d.
 
@@ -3894,7 +3939,7 @@ délégation du médecin.
 5 Pour être admis à pratiquer à la charge de l'assurance obligatoire des soins et bénéficier du
 
 versement par l'Etat des montants destinés à couvrir la part résiduelle du coût des soins en application
-de la législation fédérale sur l'assurance-maladie[X], l'infirmier doit remplir les conditions suivantes :
+de la législation fédérale sur l'assurance-maladie[W], l'infirmier doit remplir les conditions suivantes :
 a.
 
 être titulaire d'une autorisation de pratiquer à titre indépendant délivrée par le département ;
@@ -3907,29 +3952,21 @@ l'exigent, avec d'autres prestataires de soins ;
 
 c.
 
-adhérer aux réseaux de soins conformément à l'article 3 de la loi vaudoise sur les réseaux [AF] ;
+adhérer aux réseaux de soins conformément à l'article 3 de la loi vaudoise sur les réseaux [AE] ;
 
 d.
 
 fournir au département toutes les informations utiles à la vérification du caractère approprié et
-économique des prestations délivrées, conformément à l'article 32 de la loi fédérale sur l'assurancemaladie[X] , ainsi que la qualité des prestations délivrées sous un angle de santé publique. Le Conseil
+économique des prestations délivrées, conformément à l'article 32 de la loi fédérale sur l'assurancemaladie[W] , ainsi que la qualité des prestations délivrées sous un angle de santé publique. Le Conseil
 d'Etat fixe les principes applicables à la vérification de ces informations. Il peut notamment limiter le
 nombre d'heures donnant droit au financement de l'Etat.
-
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-13
-26
-
-54
 
 6 Le département est chargé de la mise en œuvre du versement par l'Etat des montants destinés à
 
 couvrir la part résiduelle du coût des soins au sens de l'alinéa 5. Il peut confier cette tâche à des
 instances privées.
-[X] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-[AF] Loi du 30.01.2007 sur les réseaux de soins (BLV 810.02)
+[W] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[AE] Loi du 30.01.2007 sur les réseaux de soins (BLV 810.02)
 
 Art. 124a
 
@@ -3940,6 +3977,13 @@ Assistante en soins et en santé communautaire 26
 activités de la vie quotidienne.
 
 2 Elle travaille au sein d'équipes pluridisciplinaires dans des institutions sanitaires et sociales.
+
+26
+
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+
+55
+
 3 Elle assure des soins et des prestations relevant des domaines tant administratif que logistique et,
 
 sur délégation, médico-technique.
@@ -3990,14 +4034,6 @@ malades chroniques.
 
 3 L'infirmière assistante pratique exclusivement à titre dépendant.
 
-26
-33
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-
-55
-
 Art. 125a
 
 Masseurs médicaux 13, 26, 33
@@ -4014,6 +4050,14 @@ accord intercantonal.
 3 Le masseur médical titulaire d'une autorisation délivrée sur la base d'un certificat de capacité reconnu
 
 par le département reste au bénéfice de cette autorisation.
+
+Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+33
+13
+
+56
 
 4 Le massage sportif, de bien-être, de confort ou à but esthétique pratiqué sur une personne présumée
 
@@ -4056,14 +4100,6 @@ santé, la prescription médicale n'est pas requise.
 
 au droit fédéral ou à un accord intercantonal.
 
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-13
-26
-
-56
-
 Art. 128
 
 …2
@@ -4090,6 +4126,16 @@ c.
 prendre, dans son champ de compétences, les mesures propres à maintenir ou rétablir les fonctions
 vitales ;
 
+Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+2
+Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
+26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+13
+33
+
+57
+
 d.
 
 utiliser les médicaments nécessaires à l'exercice de sa profession selon les algorithmes fixés par le
@@ -4107,9 +4153,9 @@ droit fédéral ou à un accord intercantonal.
 5 L'ambulancier n'est pas astreint à la tenue d'un dossier du patient. Il établit toutefois un rapport
 
 d'intervention. L'article 87 alinéa 5 de la présente loi s'applique par analogie.
-6 Le Conseil d'Etat [AG] règle les modalités d'interventions et de transports.
+6 Le Conseil d'Etat [AF] règle les modalités d'interventions et de transports.
 
-[AG] Règlement du 26.01.2011 sur les urgences préhospitalières et le transport des patients (
+[AF] Règlement du 26.01.2011 sur les urgences préhospitalières et le transport des patients (
 
 BLV 810.81.1)
 
@@ -4133,16 +4179,6 @@ transferts interhospitaliers stables.
 3 Le technicien ambulancier est titulaire d'un titre admis en Suisse conformément à un accord
 
 international, au droit fédéral ou à un accord intercantonal.
-
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-2
-
-13
-
-57
 
 4 Le Conseil d'Etat règle les modalités d'intervention et de transport des patients.
 
@@ -4168,6 +4204,15 @@ a.
 
 organiser, surveiller et expliquer la préparation des régimes alimentaires dans les établissements
 sanitaires;
+
+Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+Modifié par la loi du 24.09.1996 entrée en vigueur le 03.12.1996
+10 Modifié par la loi du 17.12.1997 entrée en vigueur le 01.01.1998
+13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+33
+8
+
+58
 
 b.
 
@@ -4221,17 +4266,6 @@ b.
 
 effectuer le travail d'instrumentation durant l'opération.
 
-Modifié par la loi du 24.09.1996 entrée en vigueur le 03.12.1996
-Modifié par la loi du 17.12.1997 entrée en vigueur le 01.01.1998
-13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-4
-Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
-8
-
-10
-
-58
-
 2 Le technicien en salle d'opération pratique exclusivement à titre dépendant.
 
 Art. 133
@@ -4247,6 +4281,14 @@ ou d'un titre jugé équivalent par l'autorité fédérale compétente.
 laboratoire sur du matériel humain en vue de fournir les données nécessaires au médecin pour
 l'établissement du diagnostic et la surveillance du traitement.
 3 La technicienne en analyses biomédicales pratique exclusivement à titre dépendant.
+
+4
+26
+
+Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+
+59
 
 Art. 134
 
@@ -4296,14 +4338,6 @@ a.
 les magasins de type A (avec équipement pour l'exécution des examens de la vue ou l'adaptation des
 lentilles de contact) doivent être placés sous la responsabilité d'un opticien diplômé;
 
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-26
-13
-
-59
-
 b.
 
 les magasins de type B (sans équipement pour l'exécution des examens de la vue et l'adaptation des
@@ -4321,6 +4355,14 @@ c) Obligations professionnelles 13, 26
 
 déceler un élément pathologique ou en fait craindre l'existence.
 2…
+
+Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+13
+26
+
+60
 
 Art. 137
 
@@ -4371,16 +4413,6 @@ a) Définition et compétences
 
 1 Il existe deux catégories de droguistes :
 
-13
-26
-4
-
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
-
-60
-
 a.
 
 les titulaires du certificat fédéral de capacité, qui pratiquent exclusivement sous la supervision d'un
@@ -4396,6 +4428,16 @@ indépendant.
 
 sur les produits chimiques, le droguiste est autorisé à vendre des médicaments conformément aux
 dispositions de la législation fédérale sur les produits thérapeutiques.
+
+13
+26
+4
+
+Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
+
+61
 
 Art. 141
 
@@ -4443,14 +4485,6 @@ Définition 10
 professions soignantes au sens de l'article 74 et qui dispensent des soins à des patients non hébergés
 dans un établissement sanitaire.
 
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-10 Modifié par la loi du 17.12.1997 entrée en vigueur le 01.01.1998
-26
-33
-
-61
-
 Art. 143b
 
 Autorisation d'exploiter 10, 33
@@ -4467,6 +4501,13 @@ par l'Etat.
 [K] Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt
 
 public et des réseaux de soins (BLV 810.01)
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+10 Modifié par la loi du 17.12.1997 entrée en vigueur le 01.01.1998
+26
+33
+
+62
 
 Art. 143c
 
@@ -4515,18 +4556,10 @@ b.
 
 physiothérapie, l'ergothérapie, ainsi que des activités de conseil et de prévention.
 
-Modifié par la loi du 17.12.1997 entrée en vigueur le 01.01.1998
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-28 Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
-10
-33
-
-62
-
 3 Une organisation de soins à domicile peut également fournir des "soins aigus et de transition" au sens
 
-de la législation fédérale sur l'assurance-maladie [X] si elle dispose d'un mandat du département et si les
-conditions cumulatives suivantes sont remplies :
+de la législation fédérale sur l'assurance-maladie [W] si elle dispose d'un mandat du département et si
+les conditions cumulatives suivantes sont remplies :
 a.
 
 les problèmes de santé aigus du patient sont connus et stabilisés. Des prestations diagnostiques et
@@ -4547,10 +4580,18 @@ d.
 l'objectif de la prise en charge est que le patient puisse de nouveau exploiter dans son
 environnement habituel les aptitudes disponibles avant le séjour hospitalier ;
 
+Modifié par la loi du 17.12.1997 entrée en vigueur le 01.01.1998
+Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+28 Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
+10
+33
+
+63
+
 e.
 
 un plan de soins avec les mesures en vue d'atteindre les objectifs conformes à la lettre d. est établi.
-[X] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[W] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
 Art. 143g
 
@@ -4597,16 +4638,8 @@ de la loi sur la planification et le financement des établissements sanitaires 
 bénéficier d'un mandat accordé par le département, sur la base des conditions suivantes :
 a.
 
-10
-28
-
 capacité de répondre à la couverture des besoins, notamment du point de vue des soins, du champ
 géographique d'intervention et du type de patientèle ;
-
-Modifié par la loi du 17.12.1997 entrée en vigueur le 01.01.1998
-Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
-
-63
 
 b.
 
@@ -4634,6 +4667,15 @@ engagement à autoriser l'Etat à s'assurer de la qualité de la prise en charge
 g.
 
 capacité à fournir des "soins aigus et de transition" au sens de l'article143f.
+
+10
+28
+
+Modifié par la loi du 17.12.1997 entrée en vigueur le 01.01.1998
+Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
+
+64
+
 [K] Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt
 
 public et des réseaux de soins (BLV 810.01)
@@ -4684,14 +4726,6 @@ b.
 d'un système d'information permettant de fournir au département les renseignements statistiques
 nécessaires ;
 
-Modifié par la loi du 17.12.1997 entrée en vigueur le 01.01.1998
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-10
-26
-
-64
-
 c.
 
 d'un système d'évaluation et d'amélioration de la qualité agréé par le département.
@@ -4711,6 +4745,14 @@ a.
 
 du personnel et des équipements nécessaires à la fourniture des traitements mentionnés à
 l'article 130c ;
+
+Modifié par la loi du 17.12.1997 entrée en vigueur le 01.01.1998
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+10
+26
+
+65
 
 b.
 
@@ -4745,9 +4787,9 @@ Autorisation de construire et de transformer
 1 La construction, la reconstruction, la transformation ou l'agrandissement d'un établissement sanitaire
 
 doit faire l'objet d'une autorisation préalable du département; un règlement du Conseil d'Etat fixe les
-conditions [AH]. Demeure réservée la législation sur les constructions et l'aménagement du territoire .
+conditions [AG]. Demeure réservée la législation sur les constructions et l'aménagement du territoire .
 
-[AH] Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés
+[AG] Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés
 
 de droit privé dans le Canton de Vaud ( BLV 810.03.1)
 
@@ -4756,17 +4798,6 @@ Art. 146
 Autorisation d'exploiter 26
 
 1 L'exploitation d'un établissement sanitaire est soumise à l'autorisation préalable du département.
-
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-5
-Modifié par la loi du 11.12.1991 entrée en vigueur le 01.01.1992
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-33
-2
-
-65
-
 2 Cette autorisation délivrée au requérant n'est pas transmissible.
 3 Lorsque le requérant n'entend pas diriger lui-même l'établissement, il désigne un responsable de
 
@@ -4782,6 +4813,17 @@ a.
 
 l'établissement est dirigé par un responsable d'exploitation répondant aux conditions énumérées à
 l'article 148 de la présente loi;
+
+Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
+Modifié par la loi du 11.12.1991 entrée en vigueur le 01.01.1992
+26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
+33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+2
+5
+
+66
 
 b.
 
@@ -4825,9 +4867,9 @@ la législation sanitaire. Le département fixe les modalités.
 
 établissement sanitaire de la part du département.
 
-3 Le Conseil d'Etat [AH] règle les conditions d'octroi et d'exercice de l'autorisation.
+3 Le Conseil d'Etat [AG] règle les conditions d'octroi et d'exercice de l'autorisation.
 
-[AH] Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés
+[AG] Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés
 
 de droit privé dans le Canton de Vaud ( BLV 810.03.1)
 
@@ -4836,15 +4878,6 @@ Art. 148
 Responsable de l'exploitation 13, 26
 
 1 Le responsable de l'exploitation doit :
-
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-13
-26
-
-66
 
 a.
 
@@ -4874,18 +4907,25 @@ suivre la formation continue fixée par le département.
 2 Le département prend l'avis des associations concernées pour fixer les exigences mentionnées sous
 
 lettres a) et f).
-3…
+13
+26
 
+Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+
+67
+
+3…
 4 Le responsable d'exploitation qui répond aux conditions précitées reçoit une autorisation de diriger un
 
 établissement sanitaire.
 
-5 Le Conseil d'Etat [AH] règle les conditions d'octroi et d'exercice de l'autorisation.
+5 Le Conseil d'Etat [AG] règle les conditions d'octroi et d'exercice de l'autorisation.
 6 L'autorisation peut être refusée si le requérant a été frappé d'interdiction de pratiquer pour
 
 manquements à ses devoirs professionnels.
 
-[AH] Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés
+[AG] Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés
 
 de droit privé dans le Canton de Vaud ( BLV 810.03.1)
 
@@ -4901,9 +4941,9 @@ des exigences légales.
 
 ou événement grave intervenu dans le cadre de l'établissement et susceptible d'engager sa
 responsabilité ou celle d'une personne exerçant ou ayant exercé une profession de la présente loi.
-3 Le Conseil d'Etat [AH] précise les conditions d'application de cette disposition.
+3 Le Conseil d'Etat [AG] précise les conditions d'application de cette disposition.
 
-[AH] Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés
+[AG] Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés
 
 de droit privé dans le Canton de Vaud ( BLV 810.03.1)
 
@@ -4916,14 +4956,6 @@ Responsabilité médicale 13
 pratiquer dans le canton de Vaud et choisi parmi les médecins ayant une activité régulière dans
 l'établissement.
 
-26
-13
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-
-67
-
 2 Le médecin a pour tâche d'organiser le service médical, de veiller à ce que l'activité médicale soit
 
 conforme à la législation en la matière, de veiller à ce que les patients aient accès aux soins que
@@ -4935,6 +4967,14 @@ direction administrative de l'établissement et avec l'infirmier responsable des
 5 Le renvoi du médecin responsable de l'établissement fait l'objet d'un rapport circonstancié au
 
 département.
+
+26
+13
+
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+
+68
 
 6 La responsabilité médicale d'un établissement peut être confiée à une personne pratiquant une autre
 
@@ -4970,23 +5010,13 @@ Art. 150
 
 Publicité 4, 26
 
-1 Le Conseil d'Etat [AH] réglemente la publicité directe ou indirecte des établissements sanitaires dans le
+1 Le Conseil d'Etat [AG] réglemente la publicité directe ou indirecte des établissements sanitaires dans le
 
 sens prévu à l'article 82, alinéas 1 et 2.
 
-[AH] Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés
+[AG] Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés
 
 de droit privé dans le Canton de Vaud ( BLV 810.03.1)
-
-13
-26
-4
-
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
-
-68
 
 Art. 151
 
@@ -5004,6 +5034,16 @@ l'établissement et aux renseignements sur la dotation et les qualifications du 
 3 Elles peuvent entendre le personnel ainsi que les patients ou résidents. Elles ont accès aux dossiers
 
 de ces derniers sous réserve de leur consentement lorsqu'ils ont leur capacité de discernement.
+
+13
+26
+4
+
+Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
+
+69
 
 Art. 151a
 
@@ -5044,25 +5084,15 @@ humaines et vétérinaires ainsi que les instituts de radiologie.
 2bis Les articles 145 à 151c s'appliquent par analogie aux établissements apparentés de droit privé.
 3 Le Conseil d'Etat établit la liste des établissements apparentés.
 
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-2
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-13
-26
-
-69
-
 Art. 153
 
 2
 
 1 La création, l'exploitation, l'agrandissement et la transformation d'un établissement apparenté sont
 
-soumis à l'autorisation du département. Le règlement [AI] fixe les conditions qui régissent la création et
+soumis à l'autorisation du département. Le règlement [AH] fixe les conditions qui régissent la création et
 l'exploitation de l'établissement apparenté.
-[AI] Voir règlement du 05.03.1986 sur les laboratoires d'analyses pour la médecine humaine (BLV
+[AH] Voir règlement du 05.03.1986 sur les laboratoires d'analyses pour la médecine humaine (BLV
 
 812.05.1)
 
@@ -5074,6 +5104,17 @@ Art. 153a
 
 laboratoires mandatés par d'autres fournisseurs de prestations et qui font d'autres analyses que celles
 effectuées dans le cadre des soins de base au sens de la législation fédérale sur l'assurance-maladie.
+
+Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+2
+Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
+33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+13
+26
+
+70
+
 2 Le directeur du laboratoire indépendant est au bénéfice du titre de spécialiste en analyses de
 
 laboratoire médical FAMH (Association suisse des chefs de laboratoire d'analyses médicales) ou d'une
@@ -5105,17 +5146,6 @@ articles 144 et 152, ainsi que des instituts scientifiques créés et exploités
 sous l'autorité du département.
 2…
 
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-6
-Modifié par la loi du 16.11.1993 entrée en vigueur le 01.01.1995
-2
-
-13
-
-70
-
 Art. 155a
 
 Etablissements sanitaires autonomes de droit public 33
@@ -5140,6 +5170,16 @@ Conventions
 1 Le Conseil d'Etat peut conclure avec des institutions publiques ou privées des conventions portant
 
 sur l'enseignement, la recherche, les soins ou d'autres prestations.
+
+13
+33
+6
+
+Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+Modifié par la loi du 16.11.1993 entrée en vigueur le 01.01.1995
+
+71
 
 Art. 158
 
@@ -5188,22 +5228,9 @@ Art. 166a
 
 Produits thérapeutiques 26
 
-1 La législation fédérale [AJ] sur les produits thérapeutiques est applicable.
+1 La législation fédérale [AI] sur les produits thérapeutiques est applicable.
 
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-4
-Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
-6
-Modifié par la loi du 16.11.1993 entrée en vigueur le 01.01.1995
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-24 Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-33
-2
-
-71
-
-[AJ] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
+[AI] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
 
 Art. 167
 
@@ -5219,12 +5246,23 @@ Autorisation de fabrication 26
 
 1 La fabrication de médicaments dans une pharmacie pour sa propre clientèle dans les limites fixées
 
-par la législation fédérale [AJ] est soumise à autorisation du département.
+par la législation fédérale [AI] est soumise à autorisation du département.
 2…
 
 3 L'alinéa 1 est applicable à la fabrication de médicaments dans les drogueries, dans les limites fixées
 
 par la réglementation cantonale.
+
+Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
+Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
+6
+Modifié par la loi du 16.11.1993 entrée en vigueur le 01.01.1995
+26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+24 Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
+2
+4
+
+72
 
 4 Les remplissages et mélanges simples sans mise en forme galénique ne sont pas soumis à
 
@@ -5232,7 +5270,7 @@ autorisation.
 
 5 Le Conseil d'Etat fixe les conditions d'octroi et la procédure d'autorisation.
 
-[AJ] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
+[AI] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
 
 Art. 169a
 
@@ -5269,15 +5307,6 @@ Autorisation de mise sur le marché 4, 26
 
 limites fixées par la législation fédérale et cantonale conformément à l'article 169, alinéa 1 doivent
 obtenir une autorisation de mise sur le marché du département.
-
-26
-4
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
-
-72
-
 2…
 3 ...
 4 Le Conseil d'Etat fixe les conditions d'octroi et la procédure d'autorisation de mise sur le marché.
@@ -5299,6 +5328,15 @@ Art. 175
 Mise dans le commerce 9, 24, 26
 
 1…
+
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
+13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+26
+4
+
+73
+
 2 Lorsqu'un motif de santé publique le justifie, le département peut limiter ou interdire la mise dans le
 
 commerce de médicaments ou d'associations de médicaments, ainsi que leur prescription.
@@ -5307,11 +5345,11 @@ Art. 176
 
 26
 
-1 Le Conseil d'Etat réglemente [AK] la remise des médicaments vétérinaires par les médecins-
+1 Le Conseil d'Etat réglemente [AJ] la remise des médicaments vétérinaires par les médecins-
 
 vétérinaires.
 
-[AK] Règlement du 12.05.2010 sur la remise des médicaments vétérinaires ( BLV 812.07.1)
+[AJ] Règlement du 12.05.2010 sur la remise des médicaments vétérinaires ( BLV 812.07.1)
 
 Art. 177
 
@@ -5330,16 +5368,6 @@ autorisée qu'en cas d'urgence.
 conditions fixées par la législation fédérale.
 
 4 La législation fédérale en matière de remise de médicaments est réservée.
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-9
-Modifié par la loi du 20.05.1997 entrée en vigueur le 22.07.1997
-24 Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-26
-13
-
-73
 
 Art. 178
 
@@ -5360,8 +5388,17 @@ Revente 26
 1 Il est interdit aux fabricants ou grossistes, aux pharmaciens et aux droguistes de fournir à un
 
 revendeur les médicaments ou appareils thérapeutiques que ce dernier n'a pas le droit de revendre aux
-termes de la présente loi ou de la législation fédérale sur les produits thérapeutiques [AJ] .
-[AJ] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
+termes de la présente loi ou de la législation fédérale sur les produits thérapeutiques [AI] .
+[AI] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
+
+Modifié par la loi du 20.05.1997 entrée en vigueur le 22.07.1997
+Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
+26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+9
+
+24
+
+74
 
 Chapitre XI
 Art. 180
@@ -5411,14 +5448,6 @@ contraindre les établissements sanitaires de droit public et de droit privé à
 dispositif propre à accueillir et à traiter les patients qui leur sont confiés par des organes de
 conduite.
 
-26
-16
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 23.11.2004 entrée en vigueur le 01.02.2005
-
-74
-
 Art. 183
 
 Urgences préhospitalières 13, 33
@@ -5430,6 +5459,15 @@ des urgences préhospitalières. Ces dernières sont gérées par une Centrale d
 3 Il met en place un dispositif cantonal dont les modalités de fonctionnement sont fixées dans un
 
 règlement. L'Etat participe à son financement.
+
+Modifié par la loi du 23.11.2004 entrée en vigueur le 01.02.2005
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+16
+26
+
+75
 
 Art. 183a
 
@@ -5476,20 +5514,6 @@ Complicité, tentative et instigation 26
 
 dispositions d'exécution sont punissables.
 
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-2
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-4
-Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-20 Modifié par la loi du 04.07.2006 entrée en vigueur le 01.01.2007
-13
-33
-
-75
-
 Art. 188
 
 Mesures spéciales 26
@@ -5507,6 +5531,19 @@ prendre une décision similaire à l'endroit d'une personne non condamnée si, p
 provoqué de tels contrôles. Il peut agir de même à l'égard de l'auteur d'une dénonciation faite à la
 légère.
 
+Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
+2
+Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
+4
+Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
+26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+20 Modifié par la loi du 04.07.2006 entrée en vigueur le 01.01.2007
+13
+31
+
+76
+
 Art. 189
 1 Lorsque les mesures ordonnées en application de l'article 35 ne sont pas exécutées, l'autorité
 
@@ -5518,8 +5555,8 @@ Procédure
 
 1 La poursuite et la répression des contraventions à la présente loi, ainsi qu'aux arrêtés et règlements
 
-d'application, ont lieu conformément à la loi sur les contraventions [AL] .
-[AL] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+d'application, ont lieu conformément à la loi sur les contraventions [AK] .
+[AK] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
 
 Art. 191
 
@@ -5556,15 +5593,6 @@ f.
 
 l'interdiction de pratiquer.
 
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-26
-13
-
-76
-
 1bis En cas de violation du devoir de formation continue au sens de l'article 78a de la présente loi, seules
 
 peuvent être prononcées les sanctions visées à l'alinéa 1 lettres a à c.
@@ -5582,6 +5610,15 @@ l'association professionnelle dont la personne sanctionnée est membre.
 4 Les compétences de la Commission d'examen des plaintes, figurant à l'article 15d, alinéa 4, lettre c de
 
 la présente loi sont réservées.
+
+Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
+33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+13
+26
+
+77
 
 5 Le département en charge des affaires vétérinaires est compétent lorsque les mesures ont trait à
 
@@ -5621,14 +5658,6 @@ Art. 191b
 
 1 Le Conseil d'Etat réglemente la procédure des mesures prévues aux articles 191 et 191a.
 
-26
-33
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-
-77
-
 Art. 192
 
 Procédure 26
@@ -5655,6 +5684,15 @@ Expropriation 4
 1 Les droits nécessaires à la construction et à l'exploitation rationnelle d'un établissement sanitaire
 
 d'intérêt public peuvent être acquis par voie d'expropriation.
+26
+33
+4
+
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
+
+78
 
 Art. 193
 
@@ -5689,20 +5727,6 @@ Emoluments 34
 de publication, est perçu en sus.
 
 5 En règle générale, les émoluments et les frais sont supportés par le requérant.
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
-2
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-3
-Modifié par la loi du 27.02.1991 entrée en vigueur le 01.07.1991
-13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-34 Modifié par la loi du 11.12.2018 entrée en vigueur le 01.01.2019
-26
-4
-
-78
-
 6 Le service peut les mettre à la charge d'un tiers si les circonstances le justifient, notamment lorsque
 
 celui-ci a rendu nécessaire l'intervention de l'autorité ou a adopté un comportement téméraire ou
@@ -5728,6 +5752,16 @@ sans être au bénéfice de la formation prévue par l'article 135.
 3 Le Conseil d'Etat peut soumettre les opticiens à de nouvelles restrictions en vertu de l'article 135,
 
 alinéa 2, de la présente loi.
+
+Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
+Modifié par la loi du 27.02.1991 entrée en vigueur le 01.07.1991
+13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+34 Modifié par la loi du 11.12.2018 entrée en vigueur le 01.01.2019
+26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+2
+3
+
+79
 
 Art. 198
 1 Dès son entrée en vigueur, la présente loi abroge :
@@ -5768,14 +5802,6 @@ Art. 199
 
 Conseil d'Etat en application des lois du 4 septembre 1928 et du 9 décembre 1952 sur l'organisation
 sanitaire demeureront en vigueur jusqu'à leur remplacement par de nouvelles dispositions.
-
-26
-13
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-
-79
 
 Art. 199a
 
