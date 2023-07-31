@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.311"
 title: "Lehrpersonalverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/226530/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231404/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22767"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ tung der Gemeinde. Er liegt zwischen den Werten 100 für die tiefste
 soziale Belastung und 120 für die höchste soziale Belastung und wird
 auf eine Stelle nach dem Komma berechnet.
 
-1. 4. 23 - 120
+1. 7. 23 - 121
 
 1
 
@@ -126,7 +126,7 @@ bewilligt hat,
 g. den zusätzlichen Mittelbedarf aufgrund des erhöhten Ferienanspruchs für Lehrpersonen vom Beginn des Schuljahres an, in
 dem sie das 50. Altersjahr vollenden.
 
-1. 4. 23 - 120
+1. 7. 23 - 121
 
 3
 
@@ -198,9 +198,9 @@ a. die Pausen zwischen zwei aufeinanderfolgenden Unterrichtslektionen und
 b. die begleiteten Pausen und die Auffangzeit in der Regelklasse der
 Kindergartenstufe.
 3 Eine Lektion dauert 45 Minuten.
-4 Lehrpersonen in der Berufseinführung gemäss der Verordnung
-über die Berufseinführung der Lehrpersonen der Volksschule vom
-29. Januar 200310 wird pro Wochenlektion jährlich pauschal eine zusätzliche Arbeitszeit von 1,5 Stunden angerechnet.
+4 Lehrpersonen in der Berufseinführung gemäss der Verordnung über
+die Berufseinführung der Lehrpersonen der Volksschule vom 1. März
+202310 wird pro Wochenlektion jährlich pauschal eine zusätzliche Arbeitszeit von 1,5 Stunden angerechnet.61
 § 7 a.43 1 Die Lehrpersonen an Regelklassen der Kindergarten- b. Auf Kinderstufe erteilen in der Regel an den Vormittagen je vier Lektionen und gartenstufe43
 an zwei Nachmittagen je zwei Lektionen.
 2 Teilen sich zwei Lehrpersonen das ganze Pensum einer Regelklasse, können sie im Einverständnis mit der Schulleitung den Unterricht am Mittwoch abwechslungsweise erteilen. Der Beschäftigungsgrad wird als Durchschnitt von zwei Wochen bestimmt.25
@@ -210,7 +210,7 @@ Schulleiter können nicht zur Erhöhung ihres Pensums verpflichtet werden.
 personen
 2 Der Beschäftigungsgrad einer Lehrperson bestimmt die zu leistende Arbeitszeit.
 
-1. 4. 23 - 120
+1. 7. 23 - 121
 
 5
 
@@ -314,7 +314,7 @@ auf das nächste
 b. die Lehrperson in Bezug auf die Tätigkeitsbereiche gemäss §§ 10 a Schuljahr
 und 10 b ausserordentliche, nicht vorgesehene Leistungen erbringen muss und darüber die Schulleitung innert zweier Wochen informiert hat.
 
-1. 4. 23 - 120
+1. 7. 23 - 121
 
 7
 
@@ -398,7 +398,7 @@ ab dem vollendeten 23. (Kindergarten- und Primarstufe) oder dem vollendeten 24. 
 wie folgt angerechnet58:
 a. zu 100%: Unterrichtstätigkeiten in Klassen und als Förderlehrpersonen sowie Schulleitungstätigkeit an der Volksschule, an Privatschulen gemäss § 68 VSG5, an Sonderschulen oder in Sonderschulheimen,
 
-1. 4. 23 - 120
+1. 7. 23 - 121
 
 9
 
@@ -483,7 +483,7 @@ teilweise vergüten.31
 4 Bei freiwilligen Weiterbildungsveranstaltungen kann die Gemeinde
 die Spesen vergüten.50
 
-1. 4. 23 - 120
+1. 7. 23 - 121
 
 11
 
@@ -567,7 +567,7 @@ Wochenlektionenzahl der betroffenen Klasse kann angemessen eingeschränkt werden
 Volksschulverordnung vom 28. Juni 20066 gewährleistet sind. In Ausnahmefällen kann die Gemeinde von der Stellvertretung absehen, insbesondere bei Aussenwachtschulen oder nicht in eine Schulanlage integrierten Kindergärten.50
 4 Die Gemeinde sorgt unverzüglich für einen Ersatz.
 
-1. 4. 23 - 120
+1. 7. 23 - 121
 
 13
 
@@ -654,7 +654,7 @@ b. ein Lehrdiplom für die Sekundarstufe verfügt: um zwei Lohnstufen.
 Ferien während der Schulferien.
 2 . . .51
 
-1. 4. 23 - 120
+1. 7. 23 - 121
 
 15
 
@@ -736,7 +736,7 @@ der bisherigen Altersentlastung. Bei Änderung des Beschäftigungsgrads entfäll
 treten am 1. Januar 2001 in Kraft.
 4 Die Lehrerbesoldungsverordnung vom 5. März 1986 wird mit Ausnahme von § 33, der bis 15. August 2009 in Kraft bleibt, aufgehoben.17
 
-1. 4. 23 - 120
+1. 7. 23 - 121
 
 17
 
@@ -807,7 +807,7 @@ Lohneinstufung übernommen. Die weitere Lohnentwicklung wird ausgesetzt, bis die
 3 Hat die Gemeinde eine Lehrperson gegenüber den kantonalen
 Vorgaben betragsmässig tiefer eingestuft, wird die Lehrperson gemäss
 den kantonalen Vorgaben eingestuft.
-1. 4. 23 - 120
+1. 7. 23 - 121
 
 19
 
@@ -881,20 +881,20 @@ seit 16. August 2007.
 Kraft seit 31. Dezember 2007.
 16 Fassung gemäss RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft
 seit 1. Januar 2008.
+17 Fassung gemäss RRB vom 23. April 2008 (OS 63, 191; ABl 2008, 652). In Kraft
+seit 1. Mai 2008.
 2
 
-1. 4. 23 - 120
+1. 7. 23 - 121
 
 21
 
 412.311
-17
+18
 
 Lehrpersonalverordnung (LPVO)
 
-Fassung gemäss RRB vom 23. April 2008 (OS 63, 191; ABl 2008, 652). In Kraft
-seit 1. Mai 2008.
-18 Eingefügt durch RRB vom 11. Juli 2007 (OS 62, 313; ABl 2007, 1407). In Kraft
+Eingefügt durch RRB vom 11. Juli 2007 (OS 62, 313; ABl 2007, 1407). In Kraft
 seit 16. August 2008.
 19 Eingefügt gemäss RRB vom 13. August 2008 (OS 63, 479; ABl 2008, 1417). In
 Kraft seit 16. August 2008.
@@ -935,6 +935,8 @@ Kraft seit 1. August 2014.
 In Kraft seit 1. August 2015.
 38 Fassung gemäss RRB vom 9. Juli 2014 (OS 69, 386; ABl 2014-08-22). In Kraft
 seit 1. August 2015.
+39 Eingefügt durch RRB vom 25. Mai 2016 (OS 71, 232; ABl 2016-06-03). In Kraft
+seit 1. Juli 2016.
 
 22
 
@@ -942,11 +944,9 @@ Lehrpersonalverordnung (LPVO)
 
 412.311
 
-39
+40
 
-Eingefügt durch RRB vom 25. Mai 2016 (OS 71, 232; ABl 2016-06-03). In Kraft
-seit 1. Juli 2016.
-40 Fassung gemäss RRB vom 26. Oktober 2016 (OS 71, 454; ABl 2016-11-04). In
+Fassung gemäss RRB vom 26. Oktober 2016 (OS 71, 454; ABl 2016-11-04). In
 Kraft seit 1. Dezember 2016.
 41 Fassung gemäss RRB vom 26. Oktober 2016 (OS 71, 478; ABl 2016-11-04). In
 Kraft seit 1. Januar 2017.
@@ -988,8 +988,10 @@ Kraft seit 1. Januar 2023.
 Kraft seit 1. Januar 2023.
 60 Fassung gemäss RRB vom 21. September 2022 (OS 78, 21; ABl 2022-09-30).
 In Kraft seit 1. Januar 2023.
+61 Fassung gemäss RRB vom 1. März 2023 (OS 78, 165; ABl 2023-03-10). In Kraft
+seit 1. August 2023.
 
-1. 4. 23 - 120
+1. 7. 23 - 121
 
 23
 
@@ -1164,7 +1166,7 @@ k. Förderlehrperson und Lehrperson ohne Lehrdiplom in Schulischer Heilpädagogi
 l. Förderlehrperson und Lehrperson an Kleinklassen der Sekundarstufe mit Lehrdiplom
 in Schulischer Heilpädagogik
 
-1. 4. 23 - 120
+1. 7. 23 - 121
 
 Lohn pro Unterrichtslektion
 in Franken
