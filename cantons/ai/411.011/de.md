@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.011"
 title: "Standeskommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/227155/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231260/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/809"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss zum
 Schulgesetz *
 (StKB SchG)
-vom 16. August 2005 (Stand 1. August 2022)
+vom 16. August 2005 (Stand 1. August 2023)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 39 des Schulgesetzes vom 25. April 2004 (SchG) sowie Art.
 11 und Art. 11a der Schulverordnung vom 21. Juni 2004 (SchV), *
@@ -62,6 +62,10 @@ Fachlehrpersonen, welche die nötige Qualifikation zum Unterrichten auf
 der entsprechenden Stufe vorweisen, erhalten das Gehalt der Stufe, in welcher sie unterrichten. Das Volksschulamt stellt die Qualifikation anhand der
 Ausbildungsabschlüsse und den bisherigen beruflichen Tätigkeiten fest. *
 3
+
+Das Volksschulamt kann Personen, die an einer pädagogischen Hochschule immatrikuliert sind, schon vor Erlangen des Lehrdiploms eine befristete Lehrbewilligung erteilen. Sie erhalten maximal 90% des Lohns für die jeweilige Besoldungskategorie; die Schulgemeinde legt den Prozentsatz in
+Rücksprache mit dem Volksschulamt fest. *
+3a
 
 Die Hausaufgabenhilfen sowie die Lehrpersonen für den Unterricht in
 Deutsch als Zweitsprache werden nach den Ansätzen gemäss der Besoldungstabelle entschädigt. Die Schulgemeinden können weitere Punkte im
@@ -1857,6 +1861,36 @@ eingefügt
 
 2022-30
 
+20.06.2023
+
+01.08.2023
+
+Anhang 3
+
+aufgehoben
+
+2023-11
+
+20.06.2023
+
+01.08.2023
+
+Anhang 4
+
+eingefügt
+
+2023-11
+
+20.06.2023
+
+01.08.2023
+
+Art. 2 Abs. 3a
+
+eingefügt
+
+2023-9
+
 15
 
 411.011
@@ -1983,6 +2017,16 @@ Art. 2 Abs. 3
 geändert
 
 2019-11
+
+Art. 2 Abs. 3a
+
+20.06.2023
+
+01.08.2023
+
+eingefügt
+
+2023-9
 
 Art. 2 Abs. 4
 
@@ -2174,16 +2218,6 @@ geändert
 
 -
 
-Art. 7 Abs. 4
-
-18.09.2018
-
-01.08.2018
-
-geändert
-
-2019-11
-
 16
 
 411.011
@@ -2198,6 +2232,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 7 Abs. 4
+
+18.09.2018
+
+01.08.2018
+
+geändert
+
+2019-11
 
 Art. 7 Abs. 4
 
@@ -2529,16 +2573,6 @@ geändert
 
 -
 
-Art. 19 Abs. 2
-
-16.02.2016
-
-01.08.2016
-
-geändert
-
--
-
 17
 
 411.011
@@ -2554,6 +2588,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 19 Abs. 2
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
 
 Art. 19 Abs. 3
 
@@ -2885,16 +2929,6 @@ geändert
 
 2022-45
 
-Art. 27a
-
-26.04.2022
-
-01.04.2022
-
-eingefügt
-
-2022-45
-
 18
 
 411.011
@@ -2909,6 +2943,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 27a
+
+26.04.2022
+
+01.04.2022
+
+eingefügt
+
+2022-45
 
 Art. 28
 
@@ -3094,6 +3138,26 @@ eingefügt
 
 2022-30
 
+Anhang 3
+
+20.06.2023
+
+01.08.2023
+
+aufgehoben
+
+2023-11
+
+Anhang 4
+
+20.06.2023
+
+01.08.2023
+
+eingefügt
+
+2023-11
+
 19
 
 Kanton Appenzell Innerrhoden
@@ -3101,11 +3165,11 @@ Kanton Appenzell Innerrhoden
 411.011-A1
 
 Anhang 1: Besoldung der Lehrpersonen für
-das Schuljahr 2022/2023
-(Stand 28. Juni 2022)
+das Schuljahr 2023/2024
+(Stand 20. Juni 2023)
 
-Besoldung der Lehrpersonen für das Schuljahr 2022/2023
-(Entscheid der Schulrätekonferenz vom 15. Juni 2022)
+Besoldung der Lehrpersonen für das Schuljahr 2023/2024
+(Entscheid der Schulrätekonferenz vom 14. Juni 2023)
 Stufe
 1
 2
@@ -3140,70 +3204,70 @@ Stufe
 
 Kindergarten / Primarstufe
 Grundgehalt bei 31 Lektionen
-77’903
-77’903
-80’667
-83’430
-86’159
-89’188
-91’942
-94’559
-97’177
-99’808
-102’427
-105’962
-106’703
-108’344
-110’004
-111’663
-113’305
-114’965
-116’604
-118’266
-118’501
-118’501
-118’501
-118’501
-118’501
-118’501
-118’501
-120’028
-121’553
-123’444
+79'929
+79'929
+82'764
+85'599
+88'399
+91'507
+94'333
+97'017
+99'704
+102'403
+105'090
+108'717
+109'477
+111'161
+112'864
+114'566
+116'251
+117'954
+119'636
+121'341
+121'583
+121'583
+121'583
+121'583
+121'583
+121'583
+121'583
+123'148
+124'713
+126'653
 
 Sekundarstufe I und
 Schulische Heilpädagogik
 Grundgehalt bei 29 Lektionen
-96’221
-96’221
-100’316
-104’396
-108’512
-112’933
-117’044
-120’205
-123’363
-126’490
-129’647
-132’789
-133’828
-134’880
-135’932
-136’969
-138’005
-139’041
-141’112
-141’112
-141’394
-141’394
-141’394
-141’394
-141’394
-141’394
-141’394
-142’213
-143’063
-144’310
+98'722
+98'722
+102'924
+107'110
+111'334
+115'869
+120'087
+123'330
+126'570
+129'779
+133'018
+136'241
+137'307
+138'387
+139'466
+140'530
+141'593
+142'656
+144'781
+144'781
+145'070
+145'070
+145'070
+145'070
+145'070
+145'070
+145'070
+145'910
+146'782
+148'062
 
 1
 
