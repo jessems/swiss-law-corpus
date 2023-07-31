@@ -1,1062 +1,592 @@
 ---
 jurisdiction: "UR"
 number: "10.1111"
-title: "GESETZ über Schule und Bildung"
+title: "Gesetz über Schule und Bildung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224595/de"
+version: "2023-08-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/10.1111/versions/531/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17854"
-format: "pdf"
+format: "lexwork"
 ---
 
 10.1111
-GESETZ
-über Schule und Bildung
+
+Gesetz<br>über Schule und Bildung
+
 (Bildungsgesetz)
-(vom 25. September 20221; Stand am 1. Januar 2023)
+
+Vom 25.09.2022 (Stand 01.08.2023)
 
 Das Volk des Kantons Uri,
-gestützt auf Artikel 42 und Artikel 90 Absatz 1 der Verfassung des Kantons
-Uri2,
+
+gestützt auf Artikel 42 und Artikel 90 Absatz 1 der Verfassung des Kantons Uri (RB 10.1101),
+
 beschliesst:
-1. Kapitel:
 
-ALLGEMEINE BESTIMMUNGEN
+# 1 Allgemeine Bestimmungen
 
-Artikel 1
+###### Artikel 1 Gegenstand
 
-Gegenstand
+<sup>1</sup> Dieses Gesetz regelt die Bildung und Erziehung an den öffentlichen Schulen, die Privatschulen sowie andere Bildungsbereiche.
 
-Dieses Gesetz regelt die Bildung und Erziehung an den öffentlichen
-Schulen, die Privatschulen sowie andere Bildungsbereiche.
-Artikel 2
+###### Artikel 2 Bildungsziele
 
-Bildungsziele
+<sup>1</sup> Die Schule dient der Bildung und Erziehung der Lernenden.
 
-1 Die Schule dient der Bildung und Erziehung der Lernenden.
-2 Bildung ist ein umfassender und lebenslanger Prozess, der die Menschen
+<sup>2</sup> Bildung ist ein umfassender und lebenslanger Prozess, der die Menschen in ihren geistigen, körperlichen, seelischen, kulturellen und sozialen Fähigkeiten altersgemäss fördert und von ihnen Lern- und Leistungsbereitschaft fordert. Das gesamte Bildungswesen weiss sich der christlichen, humanistischen und demokratischen Tradition verpflichtet.
 
-in ihren geistigen, körperlichen, seelischen, kulturellen und sozialen Fähigkeiten altersgemäss fördert und von ihnen Lern- und Leistungsbereitschaft
-fordert. Das gesamte Bildungswesen weiss sich der christlichen, humanistischen und demokratischen Tradition verpflichtet.
-3 Alle Bildungsstätten und Lernorte vermitteln ihren Lernenden die für ihr
+<sup>3</sup> Alle Bildungsstätten und Lernorte vermitteln ihren Lernenden die für ihr Leben nötigen Kompetenzen. Die Kompetenzbereiche und Unterrichtsformen passen sich gesellschaftlichen Anforderungen an und berücksichtigen den Erwerb neuer Kulturtechniken.
 
-Leben nötigen Kompetenzen. Die Kompetenzbereiche und Unterrichtsformen passen sich gesellschaftlichen Anforderungen an und berücksichtigen den Erwerb neuer Kulturtechniken.
-4 Die Bildungsstätten und Lernorte achten die geschlechtliche und kulturelle
+<sup>4</sup> Die Bildungsstätten und Lernorte achten die geschlechtliche und kulturelle Identität der Lernenden und geben ihnen Werte weiter, die sie zu einem verantwortlichen Verhalten gegenüber den Menschen und der Umwelt befähigen.
 
-Identität der Lernenden und geben ihnen Werte weiter, die sie zu einem
-verantwortlichen Verhalten gegenüber den Menschen und der Umwelt befähigen.
+###### Artikel 3 Begriffe
 
-1
-2
+<sup>1</sup> Als öffentliche Schulen gelten die von den Einwohnergemeinden, den Gemeindeverbänden oder dem Kanton geführten Schulen.
 
-AB vom 24. Juni 2022
-RB 10.1101
+<sup>2</sup> Als private Schulen gelten alle nicht öffentlichen Schulen.
 
-1
+<sup>3</sup> Als Lernende gelten alle Schülerinnen und Schüler, Studierenden und Lernenden, die ein schulisches Angebot nach diesem Gesetz nutzen.
 
-10.1111
-Artikel 3
+<sup>4</sup> Als Eltern gelten die Personen, denen die elterliche Sorge zusteht und die berechtigt sind, das Kind bei Entscheiden in Belangen der Ausbildung zu vertreten.
 
-Begriffe
+# 2 Trägerschaft der Schulen
 
-1 Als öffentliche Schulen gelten die von den Einwohnergemeinden, den
+###### Artikel 4 Einwohnergemeinden
 
-Gemeindeverbänden oder dem Kanton geführten Schulen.
+<sup>1</sup> Die Einwohnergemeinden sind Trägerinnen der Volksschule.
 
-2 Als private Schulen gelten alle nicht öffentlichen Schulen.
-3 Als Lernende gelten alle Schülerinnen und Schüler, Studierenden und
+<sup>2</sup> Erweisen sich die selbstständige Führung einer Schule, Filialschule, Schulart, Schulstufe oder eine besondere Unterrichtsform zur Förderung von Kindern mit Schul- oder Lernschwierigkeiten sowie mit ausserordentlichen Begabungen als unzweckmässig, so hat die Gemeinde den Besuch durch Zusammenschluss mit einer andern Schule oder durch Vereinbarung sicherzustellen. Der Regierungsrat kann Gemeinden zur Zusammenarbeit verpflichten.
 
-Lernenden, die ein schulisches Angebot nach diesem Gesetz nutzen.
+###### Artikel 5 Kanton
 
-4 Als Eltern gelten die Personen, denen die elterliche Sorge zusteht und die
+<sup>1</sup> Der Kanton führt eine Mittelschule und ein Berufs- und Weiterbildungszentrum.
 
-berechtigt sind, das Kind bei Entscheiden in Belangen der Ausbildung zu
-vertreten.
-2. Kapitel:
+<sup>2</sup> Der Landrat regelt die Einzelheiten durch Verordnung.
 
-TRÄGERSCHAFT DER SCHULEN
+<sup>3</sup> Der Regierungsrat bestimmt die Höhe der Schulgelder.
 
-Artikel 4
+<sup>4</sup> Der Regierungsrat kann Schulgeld- und Leistungsvereinbarungen abschliessen, um Lernenden den Zugang zu ausserkantonalen Schulen und Bildungsstätten der Sekundarstufe II sicherzustellen. Er ist abschliessend zuständig, die damit verbundenen Ausgaben zu bewilligen.
 
-Einwohnergemeinden
+###### Artikel 6 Privatschulen
 
-1 Die Einwohnergemeinden sind Trägerinnen der Volksschule.
-2 Erweisen sich die selbstständige Führung einer Schule, Filialschule,
+<sup>1</sup> Privatschulen, an denen die Schulpflicht erfüllt werden kann, benötigen eine Bewilligung des Erziehungsrats.
 
-Schulart, Schulstufe oder eine besondere Unterrichtsform zur Förderung
-von Kindern mit Schul- oder Lernschwierigkeiten sowie mit ausserordentlichen Begabungen als unzweckmässig, so hat die Gemeinde den Besuch
-durch Zusammenschluss mit einer andern Schule oder durch Vereinbarung
-sicherzustellen. Der Regierungsrat kann Gemeinden zur Zusammenarbeit
-verpflichten.
-Artikel 5
+<sup>2</sup> Privatschulen im Bereich der Sekundarstufe II benötigen eine Bewilligung des Regierungsrats.
 
-Kanton
+<sup>3</sup> Die Bewilligung wird erteilt, wenn die an die öffentlichen Schulen gestellten Anforderungen erfüllt sind.
 
-1 Der Kanton führt eine Mittelschule und ein Berufs- und Weiterbildungs-
+<sup>4</sup> Privatschulen unterliegen der Aufsicht der jeweiligen Bewilligungsbehörde.
 
-zentrum.
+<sup>5</sup> Der Kanton kann mit bewilligten Privatschulen Leistungsvereinbarungen abschliessen und finanzielle Beiträge gewähren.
 
-2 Der Landrat regelt die Einzelheiten durch Verordnung.
-3 Der Regierungsrat bestimmt die Höhe der Schulgelder.
-4 Der Regierungsrat kann Schulgeld- und Leistungsvereinbarungen absch-
+# 3 Einzelne Bildungsstufen
 
-liessen, um Lernenden den Zugang zu ausserkantonalen Schulen und
-Bildungsstätten der Sekundarstufe II sicherzustellen. Er ist abschliessend
-zuständig, die damit verbundenen Ausgaben zu bewilligen.
-Artikel 6
+## 3.1 Volksschule
 
-Privatschulen
+###### Artikel 7 Gliederung
 
-1 Privatschulen, an denen die Schulpflicht erfüllt werden kann, benötigen
+<sup>1</sup> Die Volksschule umfasst:
 
-eine Bewilligung des Erziehungsrats.
+- a) das freiwillige erste Jahr und das obligatorische zweite Jahr des Kindergartens
+- b) die Primarstufe
+- c) die Sekundarstufe I
+- d) besondere Organisationsformen zur Förderung von Lernenden
 
-2 Privatschulen im Bereich der Sekundarstufe II benötigen eine Bewilligung
+###### Artikel 8 Kindergarten
 
-des Regierungsrats.
-2
+<sup>1</sup> Der Kindergarten ist die erste Stufe der Volksschule und dauert im Minimum ein Jahr.
 
-10.1111
-3 Die Bewilligung wird erteilt, wenn die an die öffentlichen Schulen gestellten
+<sup>2</sup> Er fördert das Kind auf spielerische Art in seiner Entwicklung und hilft ihm, schulreif für die Primarschule und gemeinschaftsfähig zu werden.
 
-Anforderungen erfüllt sind.
+<sup>3</sup> Die Einwohnergemeinden ermöglichen allen Kindern den Besuch von einem zusätzlichen Jahr vor dem Eintritt in den obligatorischen Kindergarten.
 
-4 Privatschulen unterliegen der Aufsicht der jeweiligen Bewilligungsbehörde.
-5 Der Kanton kann mit bewilligten Privatschulen Leistungsvereinbarungen
+<sup>4</sup> Der Landrat regelt die Möglichkeit und die Voraussetzungen, um den Kindergarten und die ersten ein bis zwei Jahre der Primarstufe in einer gemeinsamen Abteilung zu führen.
 
-abschliessen und finanzielle Beiträge gewähren.
-3. Kapitel:
+###### Artikel 9 Primarstufe
 
-EINZELNE BILDUNGSSTUFEN
+<sup>1</sup> Die Primarstufe vermittelt wichtige, grundlegende Kenntnisse und Kompetenzen. Sie bereitet auf die Sekundarstufe I vor. Sie schafft die Grundlagen für die Urteilsfähigkeit, das selbstständige Denken sowie das eigenverantwortliche und soziale Handeln.
 
-1. Abschnitt:
+<sup>2</sup> Sie umfasst sechs Schuljahre.
 
-Volksschule
+###### Artikel 10 Sekundarstufe 1: Gliederung
 
-Artikel 7
+<sup>1</sup> Die Sekundarstufe I umfasst:
 
-Gliederung
+- a) die dreijährige Oberstufe
+- b) die ersten zwei Klassen des Gymnasiums
 
-Die Volksschule umfasst:
-a) das freiwillige erste Jahr und das obligatorische zweite Jahr des Kindergartens;
-b) die Primarstufe;
-c) die Sekundarstufe I;
-d) besondere Organisationsformen zur Förderung von Lernenden.
-Artikel 8
+<sup>2</sup> Oberstufe und Gymnasium schliessen an die sechste Klasse der Primarstufe an.
 
-Kindergarten
+###### Artikel 11 Sekundarstufe I: Zweck
 
-1 Der Kindergarten ist die erste Stufe der Volksschule und dauert im
+<sup>1</sup> Die Sekundarstufe 1 vermittelt den Lernenden eine niveauspezifische Ausbildung, die ihnen den Eintritt in eine berufliche Grundbildung oder in eine weiterführende Schule ermöglicht. Sie fördert ihre Handlungsfähigkeit und ihr Verantwortungsbewusstsein.
 
-Minimum ein Jahr.
+## 3.2 Sekundarstufe II
 
-2 Er fördert das Kind auf spielerische Art in seiner Entwicklung und hilft ihm,
+###### Artikel 12 Gliederung
 
-schulreif für die Primarschule und gemeinschaftsfähig zu werden.
+<sup>1</sup> Die Sekundarstufe II umfasst:
 
-3 Die Einwohnergemeinden ermöglichen allen Kindern den Besuch von
+- a) die Maturitätsschulen
+- b) die Berufsfachschulen
+- c) die Lehrbetriebe
+- d) andere berufsorientierte und allgemeinbildende Schulen und Lernorte
 
-einem zusätzlichen Jahr vor dem Eintritt in den obligatorischen Kindergarten.
-4 Der Landrat regelt die Möglichkeit und die Voraussetzungen, um den
+###### Artikel 13 Maturitätsschulen
 
-Kindergarten und die ersten ein bis zwei Jahre der Primarstufe in einer
-gemeinsamen Abteilung zu führen.
-Artikel 9
+<sup>1</sup> Die Maturitätsschulen vermitteln eine umfassende Allgemeinbildung nach humanistischen, sozialen und demokratischen Grundsätzen.
 
-Primarstufe
+<sup>2</sup> Sie bereiten auf das Hochschulstudium vor und ermöglichen den Zutritt zu höheren Bildungslehrgängen.
 
-1 Die Primarstufe vermittelt wichtige, grundlegende Kenntnisse und
+###### Artikel 14 Berufsfachschule
 
-Kompetenzen. Sie bereitet auf die Sekundarstufe I vor. Sie schafft die
-Grundlagen für die Urteilsfähigkeit, das selbstständige Denken sowie das
-eigenverantwortliche und soziale Handeln.
-2 Sie umfasst sechs Schuljahre.
+<sup>1</sup> Die Berufsfachschule vermittelt die schulische Bildung. Diese besteht aus beruflichem und allgemeinbildendem Unterricht.
 
-3
+<sup>2</sup> Der Kanton sorgt für ein bedarfsgerechtes Angebot an Berufsfachschulunterricht.
 
-10.1111
-Artikel 10
+## 3.3 Tertiärstufe
 
-Sekundarstufe I
-a) Gliederung
+###### Artikel 15 Hochschulen und höhere Berufsbildung
 
-1 Die Sekundarstufe I umfasst:
+<sup>1</sup> Die Bildungsangebote auf der Tertiärstufe schliessen an die Ausbildungsgänge der Sekundarstufe II an.
 
-a) die dreijährige Oberstufe;
-b) die ersten zwei Klassen des Gymnasiums.
-2 Oberstufe und Gymnasium schliessen an die sechste Klasse der Primar-
+<sup>2</sup> Der Landrat kann beschliessen, Hochschulen zu führen und Bildungsgänge im Bereich der höheren Berufsbildung anzubieten.
 
-stufe an.
+<sup>3</sup> Der Regierungsrat kann Schulgeldvereinbarungen abschliessen, um für Lernende aus dem Kanton Uri den Zugang zu ausserkantonalen Bildungsangeboten der Tertiärstufe sicherzustellen. Er ist abschliessend zuständig, die damit verbundenen Ausgaben zu beschliessen.
 
-Artikel 11
+<sup>4</sup> Der Kanton fördert die Forschung, die wissenschaftliche Weiterbildung sowie den Wissens- und Technologietransfer.
 
-b) Zweck
+<sup>5</sup> Der Regierungsrat beschliesst über Beteiligungen, Pilotprojekte und andere Formen der Zusammenarbeit im tertiären Bildungsbereich. Es gelten die ordentlichen Finanzkompetenzen.
 
-Die Sekundarstufe I vermittelt den Lernenden eine niveauspezifische Ausbildung, die ihnen den Eintritt in eine berufliche Grundbildung oder in eine
-weiterführende Schule ermöglicht. Sie fördert ihre Handlungsfähigkeit und
-ihr Verantwortungsbewusstsein.
-2. Abschnitt:
+<sup>6</sup> Der Landrat kann durch Verordnung die Lernenden zur Kostenbeteiligung verpflichten.
 
-Sekundarstufe II
+## 3.4 Weiterbildung
 
-Artikel 12
+###### Artikel 16 Allgemeine und berufsorientierte Weiterbildung
 
-Gliederung
+<sup>1</sup> Die Weiterbildung vermittelt im Sinne des lebenslangen Lernens Kompetenzen, die zur Bewältigung der sich wandelnden Anforderungen der Gesellschaft notwendig sind.
 
-Die Sekundarstufe II umfasst:
-a) die Maturitätsschulen;
-b) die Berufsfachschulen;
-c) die Lehrbetriebe;
-d) andere berufsorientierte und allgemeinbildende Schulen und Lernorte.
-Artikel 13
+<sup>2</sup> Der Kanton und die Gemeinden fördern die allgemeine Weiterbildung.
 
-Maturitätsschulen
+<sup>3</sup> Der Kanton sorgt für ein bedarfsgerechtes Angebot an berufsorientierter Weiterbildung.
 
-1 Die Maturitätsschulen vermitteln eine umfassende Allgemeinbildung nach
+## 3.5 Musikunterricht
 
-humanistischen, sozialen und demokratischen Grundsätzen.
+###### Artikel 17 Freiwilliger Musikunterricht
 
-2 Sie bereiten auf das Hochschulstudium vor und ermöglichen den Zutritt zu
+<sup>1</sup> Der Kanton und die Gemeinden stellen gemeinsam ein Angebot des freiwilligen Musikunterrichts sicher.
 
-höheren Bildungslehrgängen.
-Artikel 14
+<sup>2</sup> Der Kanton unterstützt den freiwilligen Musikunterricht für Lernende der Volksschule und der Sekundarstufe II durch Beiträge.
 
-Berufsfachschule
+<sup>3</sup> Die Gemeinden stellen auf ihre Kosten Beschaffung und Unterhalt der nötigen Infrastruktur sicher.
 
-1 Die Berufsfachschule vermittelt die schulische Bildung. Diese besteht aus
+# 4 Schulpflicht
 
-beruflichem und allgemeinbildendem Unterricht.
+###### Artikel 18 Beginn der Schulpflicht
 
-2 Der Kanton sorgt für ein bedarfsgerechtes Angebot an Berufsfachschulun-
+<sup>1</sup> Jedes im Kanton Uri wohnhafte Kind, das bis zum 31. Juli das fünfte Altersjahr vollendet, wird mit Beginn des nächsten Schuljahrs schulpflichtig.
 
-terricht.
+<sup>2</sup> Erfüllt das Kind das fünfte Altersjahr nach dem 31. März, können die Eltern es um ein Jahr in der Schulpflicht zurückstellen. Sie haben ihren Entscheid der vom Schulrat bezeichneten Stelle rechtzeitig in schriftlicher Form mitzuteilen.
 
-4
+###### Artikel 19 Dauer der Schulpflicht
 
-10.1111
-3. Abschnitt:
+<sup>1</sup> Die Schulpflicht dauert zehn Jahre, längstens aber bis zum Beenden der 3. Klasse der Oberstufe bzw. der 3. Klasse des Gymnasiums.
 
-Tertiärstufe
+<sup>2</sup> Die letzten drei Jahre der Schulpflicht können an der Mittelschule absolviert werden.
 
-Artikel 15
+###### Artikel 20 Vorzeitige Entlassung
 
-Hochschulen und höhere Berufsbildung
+<sup>1</sup> Lernende, die wenigstens neun Schuljahre abgeschlossen haben, können vom Schulrat aus wichtigen Gründen vorzeitig aus der Schulpflicht entlassen werden. Bei seinem Entscheid zieht er die Eltern und Sachverständige bei.
 
-1 Die Bildungsangebote auf der Tertiärstufe schliessen an die Ausbildungs-
+###### Artikel 21 Erfüllungsort
 
-gänge der Sekundarstufe II an.
+<sup>1</sup> Die Schulpflicht ist am Ort zu erfüllen, an dem sich das Kind ständig aufhält.
 
-2 Der Landrat kann beschliessen, Hochschulen zu führen und Bildungs-
+<sup>2</sup> In besonderen Fällen regeln die beteiligten Gemeinden den Erfüllungsort abweichend durch Vereinbarung.
 
-gänge im Bereich der höheren Berufsbildung anzubieten.
+###### Artikel 22 Unentgeltlichkeit
 
-3 Der Regierungsrat kann Schulgeldvereinbarungen abschliessen, um für
+<sup>1</sup> Für den Unterricht an der öffentlichen Volksschule und in den ersten drei Gymnasialklassen darf von den Lernenden kein Schulgeld verlangt werden.
 
-Lernende aus dem Kanton Uri den Zugang zu ausserkantonalen Bildungsangeboten der Tertiärstufe sicherzustellen. Er ist abschliessend zuständig,
-die damit verbundenen Ausgaben zu beschliessen.
-4 Der Kanton fördert die Forschung, die wissenschaftliche Weiterbildung
+<sup>2</sup> Die Wohnsitzgemeinde übernimmt das entsprechende Schulgeld.
 
-sowie den Wissens- und Technologietransfer.
+<sup>3</sup> Lernende können an den Kosten für Exkursionen, besondere Unterrichtswochen oder für elektronische Infrastruktur beteiligt werden, soweit ihnen Einsparungen erwachsen oder wesentliche Vorteile entstehen.
 
-5 Der Regierungsrat beschliesst über Beteiligungen, Pilotprojekte und
+###### Artikel 23 Privatschulunterricht und privater Unterricht
 
-andere Formen der Zusammenarbeit im tertiären Bildungsbereich. Es gelten
-die ordentlichen Finanzkompetenzen.
-6 Der Landrat kann durch Verordnung die Lernenden zur Kostenbeteiligung
+<sup>1</sup> Die Eltern können ihre Kinder an bewilligten Privatschulen unterrichten lassen. Sie teilen das dem Schulrat mit.
 
-verpflichten.
+<sup>2</sup> Privater Unterricht (Homeschooling) ist ausgeschlossen.
 
-4. Abschnitt:
+###### Artikel 24 Besondere Förderung
 
-Weiterbildung
+<sup>1</sup> Um alle Lernenden entsprechend ihren Begabungen und körperlichen Eigenheiten zu fördern, treffen die Schulen mit Unterstützung des Kantons geeignete Massnahmen.
 
-Artikel 16
+<sup>2</sup> Die besondere Förderung aller Lernenden erfolgt in der Regel integrativ.
 
-Allgemeine und berufsorientierte Weiterbildung
+<sup>3</sup> Der Landrat regelt die besondere Förderung und das sonderpädagogische Angebot durch Verordnung.
 
-1 Die Weiterbildung vermittelt im Sinne des lebenslangen Lernens
+###### Artikel 25 Sonderschulen und Heime: Grundsatz
 
-Kompetenzen, die zur Bewältigung der sich wandelnden Anforderungen der
-Gesellschaft notwendig sind.
-2 Der Kanton und die Gemeinden fördern die allgemeine Weiterbildung.
-3 Der Kanton sorgt für ein bedarfsgerechtes Angebot an berufsorientierter
+<sup>1</sup> Lernende mit besonderem Bildungsbedarf besuchen eine Sonderschule, wenn:
 
-Weiterbildung.
-5. Abschnitt:
+- a) sie nicht mehr vom Regelunterricht profitieren können oder das soziale Gefüge der Klasse erheblich beeinträchtigen
+- b) der Besuch für die Förderung und für die Erfüllung des Bildungsauftrags geeignet, erforderlich und zumutbar ist
 
-Musikunterricht
+<sup>2</sup> Der Landrat regelt das Verfahren für die Abklärung und die Zuweisung der Lernenden zur Sonderschulung durch Verordnung.
 
-Artikel 17
+###### Artikel 26 Sonderschulen und Heime: Organisation
 
-Freiwilliger Musikunterricht
+<sup>1</sup> Der Kanton führt oder unterstützt Sonderschulen und Heime. Er kann die Gemeinden zu angemessenen Leistungen beiziehen.
 
-1 Der Kanton und die Gemeinden stellen gemeinsam ein Angebot des frei-
+<sup>2</sup> Der Regierungsrat kann Schulgeldvereinbarungen abschliessen, um Lernenden aus dem Kanton Uri den Zugang zu ausserkantonalen Sonderschulen und Heimen sicherzustellen. Er ist abschliessend zuständig, die damit verbundenen Ausgaben zu beschliessen. Der Landrat regelt die Kostenaufteilung zwischen dem Kanton, den Gemeinden und allfälligen unterstützungspflichtigen Dritten durch Verordnung.
 
-willigen Musikunterrichts sicher.
+# 5 Organisation der Schule
 
-2 Der Kanton unterstützt den freiwilligen Musikunterricht für Lernende der
+###### Artikel 27 \* Tagesstrukturen und Tagesschulen
 
-Volksschule und der Sekundarstufe II durch Beiträge.
+<sup>1</sup> Tagesstrukturen sind Betreuungsangebote, die Lernende ergänzend zum Unterricht besuchen können.
 
-3 Die Gemeinden stellen auf ihre Kosten Beschaffung und Unterhalt der
+<sup>2</sup> In Tagesschulen werden Unterricht und Betreuung durch pädagogische, organisatorische und personelle Massnahmen verbunden und an mehreren Tagen pro Woche angeboten.
 
-nötigen Infrastruktur sicher.
+<sup>3</sup> Die Gemeinden und der Kanton können in ihrem Zuständigkeitsbereich alleine oder mit Dritten ein bedarfsgerechtes Angebot zur Verfügung stellen. Der Kanton unterstützt Angebote der Gemeinden mit Beiträgen.
 
-5
+<sup>4</sup> Der Besuch ist freiwillig. Für Angebote ausserhalb der Unterrichtszeiten gemäss Stundenplan können Beiträge erhoben werden.
 
-10.1111
-4. Kapitel:
+###### Artikel 28 Langzeiturlaub
 
-SCHULPFLICHT
+<sup>1</sup> Während der obligatorischen Schulzeit kann Lernenden einmalig ein Langzeiturlaub für die Dauer eines Unterrichtsquartals gewährt werden.
 
-Artikel 18
+<sup>2</sup> Der Landrat regelt die Einzelheiten in der Verordnung.
 
-Beginn der Schulpflicht
+# 6 Dienste
 
-1 Jedes im Kanton Uri wohnhafte Kind, das bis zum 31. Juli das fünfte
+###### Artikel 29 Beratung
 
-Altersjahr vollendet, wird mit Beginn des nächsten Schuljahrs schulpflichtig.
-2 Erfüllt das Kind das fünfte Altersjahr nach dem 31. März, können die Eltern
+<sup>1</sup> Kanton und Gemeinden treffen Massnahmen zur Beratung von Schulbehörden, Schulleitungen, Lehrpersonen, Lernenden sowie Eltern.
 
-es um ein Jahr in der Schulpflicht zurückstellen. Sie haben ihren Entscheid
-der vom Schulrat bezeichneten Stelle rechtzeitig in schriftlicher Form mitzuteilen.
-Artikel 19
+###### Artikel 30 \* Schulsozialarbeit
 
-Dauer der Schulpflicht
+<sup>1</sup> Die Schulträger stellen in der Volksschule den Zugang zur Schulsozialarbeit sicher.
 
-1 Die Schulpflicht dauert zehn Jahre, längstens aber bis zum Beenden der
+<sup>2</sup> Die Schulsozialarbeit steht Lernenden, Lehrpersonen, Schulleitungen, Eltern und Fachstellen der Jugendarbeit beratend zu Verfügung. Sie hat zum Ziel, die Lernenden in der individuellen und sozialen Entwicklung der Persönlichkeit zu beraten, zu begleiten, zu stärken und zu fördern.
 
-3. Klasse der Oberstufe bzw. der 3. Klasse des Gymnasiums.
+###### Artikel 31 Schulpsychologischer Dienst
 
-2 Die letzten drei Jahre der Schulpflicht können an der Mittelschule absol-
+<sup>1</sup> Der Kanton führt einen schulpsychologischen Dienst, der den Schulbehörden, Schulleitungen, Lehrpersonen, Eltern sowie Lernenden zur Verfügung steht.
 
-viert werden.
-Artikel 20
+<sup>2</sup> Der Schulpsychologische Dienst führt Abklärungen durch, erstellt Gutachten und leistet Beratung für die besondere Förderung gemäss Artikel 24.
 
-Vorzeitige Entlassung
+###### Artikel 32 Schulmedizinischer Dienst
 
-Lernende, die wenigstens neun Schuljahre abgeschlossen haben, können
-vom Schulrat aus wichtigen Gründen vorzeitig aus der Schulpflicht
-entlassen werden. Bei seinem Entscheid zieht er die Eltern und Sachverständige bei.
-Artikel 21
+<sup>1</sup> Kanton und Gemeinden fördern in der Volksschule die Gesundheit der Lernenden durch die Führung eines Schulmedizinischen Diensts.
 
-Erfüllungsort
+<sup>2</sup> Der Schulmedizinische Dienst umfasst die Bereiche Schularzt und Schulzahnarzt.
 
-1 Die Schulpflicht ist am Ort zu erfüllen, an dem sich das Kind ständig
+###### Artikel 33 Berufs-, Studien- und Laufbahnberatung
 
-aufhält.
+<sup>1</sup> Der Kanton sorgt für eine Berufs-, Studien- und Laufbahnberatung.
 
-2 In besonderen Fällen regeln die beteiligten Gemeinden den Erfüllungsort
+<sup>2</sup> Die Berufs-, Studien- und Laufbahnberatung unterstützt Jugendliche und Erwachsene bei der Berufs- und Studienwahl sowie bei der Gestaltung der beruflichen Laufbahn.
 
-abweichend durch Vereinbarung.
-Artikel 22
+###### Artikel 34 Weitere Dienste
 
-Unentgeltlichkeit
+<sup>1</sup> Der Landrat kann die Aufgaben der Schul- und Beratungsdienste durch Verordnung weiter ausführen und zusätzliche Dienste einführen.
 
-1 Für den Unterricht an der öffentlichen Volksschule und in den ersten drei
+# 7 Massnahmen zur Erleichterung der Ausbildung
 
-Gymnasialklassen darf von den Lernenden kein Schulgeld verlangt werden.
-2 Die Wohnsitzgemeinde übernimmt das entsprechende Schulgeld.
-3 Lernende können an den Kosten für Exkursionen, besondere Unterrichts-
+###### Artikel 35 Transport, Verpflegung und Unterkunft
 
-wochen oder für elektronische Infrastruktur beteiligt werden, soweit ihnen
-Einsparungen erwachsen oder wesentliche Vorteile entstehen.
+<sup>1</sup> Die Gemeinden sorgen für den Transport, die Verpflegung und die Unterkunft von Lernenden der Volksschule mit unzumutbarem Schulweg.
 
-6
+###### Artikel 36 Ausbildungsbeiträge
 
-10.1111
-Artikel 23
+<sup>1</sup> Der Kanton leistet Personen, deren finanzielle Leistungsfähigkeit nicht ausreicht, Beiträge an die Ausbildungs- und Lebenshaltungskosten während der Ausbildung nach der Volksschulzeit.
 
-Privatschulunterricht und privater Unterricht
+<sup>2</sup> Der Landrat regelt die Art und die Höhe der Ausbildungsbeiträge sowie die Voraussetzungen für den Bezug durch Verordnung.
 
-1 Die Eltern können ihre Kinder an bewilligten Privatschulen unterrichten
+# 8 Infrastrukturen (Schulanlagen und Schuleinrichtungen)
 
-lassen. Sie teilen das dem Schulrat mit.
+###### Artikel 37 Schulanlagen
 
-2 Privater Unterricht (Homeschooling) ist ausgeschlossen.
+<sup>1</sup> Die Schulträger erstellen und unterhalten die für einen zeitgemässen Unterricht erforderlichen Räumlichkeiten und Einrichtungen.
 
-Artikel 24
+###### Artikel 38 Schulbibliotheken
 
-Besondere Förderung
+<sup>1</sup> Die Schulträger führen Schulbibliotheken.
 
-1 Um alle Lernenden entsprechend ihren Begabungen und körperlichen
+<sup>2</sup> Sie können diese Aufgabe an Dritte übertragen.
 
-Eigenheiten zu fördern, treffen die Schulen mit Unterstützung des Kantons
-geeignete Massnahmen.
-2 Die besondere Förderung aller Lernenden erfolgt in der Regel integrativ.
-3 Der Landrat regelt die besondere Förderung und das sonderpädagogische
+###### Artikel 39 Didaktisches Zentrum
 
-Angebot durch Verordnung.
-Artikel 25
+<sup>1</sup> Die Gemeinden führen ein didaktisches Zentrum.
 
-Sonderschulen und Heime
-a) Grundsatz
+<sup>2</sup> Sie können diese Aufgabe an Dritte übertragen.
 
-1 Lernende mit besonderem Bildungsbedarf besuchen eine Sonderschule,
+<sup>3</sup> Der Kanton fördert das didaktische Zentrum durch Beiträge.
 
-wenn:
-a) sie nicht mehr vom Regelunterricht profitieren können oder das soziale
-Gefüge der Klasse erheblich beeinträchtigen;
-b) der Besuch für die Förderung und für die Erfüllung des Bildungsauftrags
-geeignet, erforderlich und zumutbar ist.
-2 Der Landrat regelt das Verfahren für die Abklärung und die Zuweisung der
+# 9 Eltern und Lernende
 
-Lernenden zur Sonderschulung durch Verordnung.
-Artikel 26
+## 9.1 Eltern
 
-b) Organisation
+###### Artikel 40 Zusammenarbeit
 
-1 Der Kanton führt oder unterstützt Sonderschulen und Heime. Er kann die
+<sup>1</sup> Schule, andere Bildungsstätten und Eltern arbeiten zum Wohle des Kinds in Bildung und Erziehung zusammen. Sie pflegen ein kooperatives Verhältnis zueinander und informieren sich gegenseitig über die Entwicklung des Kinds.
 
-Gemeinden zu angemessenen Leistungen beiziehen.
+###### Artikel 41 Rechte
 
-2 Der Regierungsrat kann Schulgeldvereinbarungen abschliessen, um
+<sup>1</sup> Die Eltern werden regelmässig über die Lernfortschritte, Arbeits- und Sozialverhalten in geeigneter Weise orientiert.
 
-Lernenden aus dem Kanton Uri den Zugang zu ausserkantonalen Sonderschulen und Heimen sicherzustellen. Er ist abschliessend zuständig, die
-damit verbundenen Ausgaben zu beschliessen. Der Landrat regelt die
-Kostenaufteilung zwischen dem Kanton, den Gemeinden und allfälligen
-unterstützungspflichtigen Dritten durch Verordnung.
+<sup>2</sup> Die Lehrpersonen geben ihnen Gelegenheit zur Aussprache zur schulischen Entwicklung, insbesondere bei Promotionen, dem Treffen besonderer Massnahmen oder bei schwerwiegendem disziplinarischen Fehlverhalten.
 
-7
+<sup>3</sup> Die Eltern können nach Absprache mit der Lehrperson den Unterricht besuchen.
 
-10.1111
-5. Kapitel:
+###### Artikel 42 Verletzung von Schulpflichten
 
-ORGANISATION DER SCHULE
+<sup>1</sup> Mit Busse von 100 Franken bis 5'000 Franken wird bestraft, wer vorsätzlich oder fahrlässig ein Kind an der Erfüllung seiner Schulpflicht hindert, indem sie oder er das Kind:
 
-Artikel 273
+- a) ohne Bewilligung vom Schulbesuch fernhält
+- b) nicht in die Schule oder Klasse schickt, in die es eingeteilt ist
+- c) in einer nicht bewilligten Privatschule unterrichten lässt
 
-Tagesstrukturen und Tagesschulen
+<sup>2</sup> In leichten Fällen kann von einer Strafe abgesehen und eine Verwarnung ausgesprochen werden.
 
-1 Tagesstrukturen sind Betreuungsangebote, die Lernende ergänzend zum
+## 9.2 Lernende
 
-Unterricht besuchen können.
+###### Artikel 43 Recht auf Unterricht
 
-2 In Tagesschulen werden Unterricht und Betreuung durch pädagogische,
+<sup>1</sup> Jedes schulpflichtige Kind hat im Rahmen des bestehenden Bildungsangebots das Recht auf einen geeigneten Unterricht, der seinem Alter und seinen Fähigkeiten entspricht und dessen Anforderungen es erfüllt.
 
-organisatorische und personelle Massnahmen verbunden und an mehreren
-Tagen pro Woche angeboten.
-3 Die Gemeinden und der Kanton können in ihrem Zuständigkeitsbereich
+###### Artikel 44 Pflichten der Lernenden
 
-alleine oder mit Dritten ein bedarfsgerechtes Angebot zur Verfügung stellen.
-Der Kanton unterstützt Angebote der Gemeinden mit Beiträgen.
-4 Der Besuch ist freiwillig. Für Angebote ausserhalb der Unterrichtszeiten
+<sup>1</sup> Die Lernenden:
 
-gemäss Stundenplan können Beiträge erhoben werden.
-Artikel 28
+- a) sind ihrem Alter und ihrer Schulstufe entsprechend für ihren Bildungsprozess mitverantwortlich
+- b) tragen mit ihrem Verhalten zum Erfolg des Unterrichts sowie der Klassen und Schulgemeinschaft bei
+- c) besuchen alle obligatorischen Fächer, besonderen Veranstaltungen, Projektwochen, Exkursionen, Lager und Schulveranstaltungen. Vorbehalten bleibt eine Dispensation oder ein Urlaub aus wichtigem Grund im Einzelfall
+- d) halten die Weisungen der Lehrperson, Schulleitung sowie der Schulbehörde ein und tragen zu Material und Einrichtung Sorge
 
-Langzeiturlaub
+###### Artikel 45 Disziplinarmassnahmen
 
-1 Während der obligatorischen Schulzeit kann Lernenden einmalig ein Lang-
+<sup>1</sup> Gegen Lernende, deren Verhalten zu Beanstandungen Anlass gibt, können erzieherisch sinnvolle Disziplinarmassnahmen angeordnet werden.
 
-zeiturlaub für die Dauer eines Unterrichtsquartals gewährt werden.
-2 Der Landrat regelt die Einzelheiten in der Verordnung.
+<sup>2</sup> Die schwerste Disziplinarmassnahme ist der Ausschluss aus der Schule. Während der ersten neun Jahre der obligatorischen Schulzeit ist der Ausschluss aus der Schule mit der Anordnung einer anderen geeigneten Schulung oder erzieherisch sinnvollen Massnahme zu verbinden.
 
-6. Kapitel:
+<sup>3</sup> Der Landrat regelt durch Verordnung die Massnahmen, die Zuständigkeiten und das Verfahren in Disziplinarfragen.
 
-DIENSTE
+# 10 Schulisches Personal
 
-Artikel 29
+## 10.1 Lehrpersonen
 
-Beratung
+###### Artikel 46 Aufgabe
 
-Kanton und Gemeinden treffen Massnahmen zur Beratung von Schulbehörden, Schulleitungen, Lehrpersonen, Lernenden sowie Eltern.
-Artikel 304
+<sup>1</sup> Die Lehrperson ist beauftragt, die ihr anvertrauten Lernenden entsprechend den Zielsetzungen dieses Gesetzes und des Berufsauftrags zu bilden und zu erziehen. Sie erfüllt diese Aufgabe in Zusammenarbeit mit den Eltern, dem Lehrerkollegium und den Schulinstanzen.
 
-Schulsozialarbeit
+###### Artikel 47 Zulassung zum Schuldienst
 
-1 Die Schulträger stellen in der Volksschule den Zugang zur Schulsozialar-
+<sup>1</sup> Zum Schuldienst an den Volksschulen wird zugelassen, wer die Lehrbewilligung der zuständigen Direktion[^1] besitzt.
 
-beit sicher.
+<sup>2</sup> Die Lehrbewilligung wird nur Personen erteilt, die über eine ausreichende Ausbildung, genügende Gesundheit und die für die Unterrichtstätigkeit erforderliche charakterliche Eignung verfügen.
 
-2 Die Schulsozialarbeit steht Lernenden, Lehrpersonen, Schulleitungen,
+###### Artikel 48 Entzug der Zulassung
 
-Eltern und Fachstellen der Jugendarbeit beratend zu Verfügung. Sie hat
-zum Ziel, die Lernenden in der individuellen und sozialen Entwicklung der
-Persönlichkeit zu beraten, zu begleiten, zu stärken und zu fördern.
+<sup>1</sup> Die zuständige Direktion[^2] kann Lehrpersonen aus wichtigen Gründen die Lehrbewilligung entziehen.
 
-3
-4
+<sup>2</sup> Als wichtige Gründe gelten namentlich ungenügende Lehrfähigkeit, grobe Pflichtvernachlässigung oder ein Verhalten, das sich mit der Stellung als Lehr- und Erziehungsperson nicht verträgt.
 
-In Kraft gesetzt auf den 1. August 2023 (AB vom 23. Dezember 2022).
-In Kraft gesetzt auf den 1. August 2023 (AB vom 23. Dezember 2022).
+###### Artikel 49 Wahl und Anstellungsverhältnis
 
-8
+<sup>1</sup> Lehrpersonen dürfen nur mit einer gültigen Lehrbewilligung angestellt werden.
 
-10.1111
-Artikel 31
+<sup>2</sup> Vor der Anstellung von schulischem Personal muss ein Sonderprivatauszug aus dem Strafregister eingeholt werden.
 
-Schulpsychologischer Dienst
+<sup>3</sup> Vor Abschluss des Arbeitsvertrags werden am letzten Arbeitsort Referenzen eingeholt. Können keine Referenzen eingeholt werden, werden Erkundigungen über die Berufszulassung angestellt.
 
-1 Der Kanton führt einen schulpsychologischen Dienst, der den Schulbe-
+###### Artikel 50 Altersreduktion
 
-hörden, Schulleitungen, Lehrpersonen, Eltern sowie Lernenden zur Verfügung steht.
-2 Der Schulpsychologische Dienst führt Abklärungen durch, erstellt
+<sup>1</sup> Ab dem 55. Altersjahr wird das Pflichtpensum bei einem Anstellungsgrad ab 30 Prozent um 7 Prozent und ab dem 60. Altersjahr um 10 Prozent reduziert.
 
-Gutachten und leistet Beratung für die besondere Förderung gemäss
-Artikel 24.
-Artikel 32
+<sup>2</sup> Die Reduktion wird ab jenem Jahr gewährt, in dem das Altersjahr erfüllt wird.
 
-Schulmedizinischer Dienst
+## 10.2 Weiteres Personal
 
-1 Kanton und Gemeinden fördern in der Volksschule die Gesundheit der
+###### Artikel 51 Schulische Heilpädagoginnen und Heilpädagogen und Fachkräfte für Therapie
 
-Lernenden durch die Führung eines Schulmedizinischen Diensts.
+<sup>1</sup> Schulische Heilpädagoginnen und Heilpädagogen und therapeutisch ausgebildete Fachpersonen sind in ihren Rechten und Pflichten den Lehrpersonen gleichgestellt.
 
-2 Der Schulmedizinische Dienst umfasst die Bereiche Schularzt und Schul-
+###### Artikel 52 Assistenzpersonal
 
-zahnarzt.
+<sup>1</sup> Assistenzpersonen arbeiten als nicht pädagogisch ausgebildetes Personal im Schulunterricht mit.
 
-Artikel 33
+<sup>2</sup> Die Assistenzperson übernimmt Aufgaben, die ihr durch die Lehrperson zugewiesen werden. Dies können die aktive Mithilfe und Präsenz im Unterricht oder die Betreuung einzelner Lernenden sein.
 
-Berufs-, Studien- und Laufbahnberatung
+<sup>3</sup> Assistenzpersonen dürfen nicht für Tätigkeiten eingesetzt werden wie Stellvertretungen von Lehrpersonen, Übernahme von Unterrichtssequenzen, Verantwortung für die Förderung eines Kinds, einer Gruppe oder einer Klasse oder die Bearbeitung von komplexen Situationen.
 
-1 Der Kanton sorgt für eine Berufs-, Studien- und Laufbahnberatung.
-2 Die Berufs-, Studien- und Laufbahnberatung unterstützt Jugendliche und
+# 11 Schulinstanzen
 
-Erwachsene bei der Berufs- und Studienwahl sowie bei der Gestaltung der
-beruflichen Laufbahn.
-Artikel 34
+## 11.1 Gemeindeinstanzen
 
-Weitere Dienste
+###### Artikel 53 Schulrat: Wahl und Zusammensetzung
 
-Der Landrat kann die Aufgaben der Schul- und Beratungsdienste durch
-Verordnung weiter ausführen und zusätzliche Dienste einführen.
-7. Kapitel:
+<sup>1</sup> Wahl und Zusammensetzung des Schulrates richten sich im Rahmen der Verfassung des Kantons Uri und des Gemeindegesetzes (RB 1.1111) nach der Gemeindesatzung.
 
-MASSNAHMEN ZUR ERLEICHTERUNG
-DER AUSBILDUNG
+###### Artikel 54 Schulrat: Zuständigkeiten
 
-Artikel 35
+<sup>1</sup> Der Schulrat organisiert und führt die Schule in strategischer Hinsicht.
 
-Transport, Verpflegung und Unterkunft
+<sup>2</sup> Er erfüllt alle Aufgaben des Schulträgers, die nicht ausdrücklich einem anderen Organ übertragen sind.
 
-Die Gemeinden sorgen für den Transport, die Verpflegung und die Unterkunft von Lernenden der Volksschule mit unzumutbarem Schulweg.
-Artikel 36
+###### Artikel 55 Kreisschulrat
 
-Ausbildungsbeiträge
+<sup>1</sup> Gemeinden, die sich zur gemeinsamen Führung einer Schule, einer Schulart oder Schulstufe zusammengeschlossen haben, können einen Kreisschulrat wählen, in dem die angeschlossenen Gemeinden angemessen vertreten sind.
 
-1 Der Kanton leistet Personen, deren finanzielle Leistungsfähigkeit nicht
+<sup>2</sup> Die Aufgabe des Kreisschulrates richtet sich im Einzelnen sinngemäss nach den für den Schulrat geltenden Bestimmungen.
 
-ausreicht, Beiträge an die Ausbildungs- und Lebenshaltungskosten während
-der Ausbildung nach der Volksschulzeit.
+###### Artikel 56 Schulleitung
 
-9
+<sup>1</sup> Die Schulen werden operativ von Schulleitungen gemäss den kantonalen Vorgaben geführt.
 
-10.1111
-2 Der Landrat regelt die Art und die Höhe der Ausbildungsbeiträge sowie die
+<sup>2</sup> Die Schulleitung ist für die pädagogische, personelle und betriebliche Führung und Entwicklung der Schule verantwortlich. Sie wird dabei vom Schulsekretariat unterstützt.
 
-Voraussetzungen für den Bezug durch Verordnung.
-8. Kapitel:
+<sup>3</sup> Die Zuständigkeiten und Aufgaben der Schulleitung im Einzelnen regelt die Anstellungsbehörde.
 
-INFRASTRUKTUREN (SCHULANLAGEN UND
-SCHULEINRICHTUNGEN)
+## 11.2 Kantonale Instanzen
 
-Artikel 37
+###### Artikel 57 Regierungsrat
 
-Schulanlagen
+<sup>1</sup> Der Regierungsrat übt die Oberaufsicht über das gesamte Schul- und Bildungswesen im Kanton aus.
 
-Die Schulträger erstellen und unterhalten die für einen zeitgemässen Unterricht erforderlichen Räumlichkeiten und Einrichtungen.
-Artikel 38
+<sup>2</sup> Er nimmt alle Aufgaben wahr, die nicht ausdrücklich einer anderen Behörde zugewiesen sind.
 
-Schulbibliotheken
+###### Artikel 58 Zuständige Direktion
 
-1 Die Schulträger führen Schulbibliotheken.
-2 Sie können diese Aufgabe an Dritte übertragen.
+<sup>1</sup> Die zuständige Direktion[^3] leitet das gesamte Schul- und Bildungswesen des Kantons.
 
-Artikel 39
+<sup>2</sup> Sie hat:
 
-Didaktisches Zentrum
+- a) für die Planung und Koordination im Schul- und Bildungsbereich zu sorgen
+- b) die vom Regierungsrat und Erziehungsrat erlassenen Beschlüsse zu vollziehen und
+- c) die Lehrbewilligung für den Schuldienst an den Volksschulen zu erteilen und zu entziehen
 
-1 Die Gemeinden führen ein didaktisches Zentrum.
-2 Sie können diese Aufgabe an Dritte übertragen.
-3 Der Kanton fördert das didaktische Zentrum durch Beiträge.
+###### Artikel 59 Erziehungsrat: Wahl und Zusammensetzung
 
-9. Kapitel:
+<sup>1</sup> Wahl und Zusammensetzung des Erziehungsrats richten sich nach der Verfassung des Kantons Uri.
 
-ELTERN UND LERNENDE
+###### Artikel 60 Erziehungsrat: Zuständigkeiten
 
-1. Abschnitt:
+<sup>1</sup> Der Erziehungsrat übt im Rahmen der Gesetzgebung die unmittelbare Aufsicht über das Volksschulwesen aus.
 
-Eltern
+<sup>2</sup> Er unterstützt die zuständige Direktion[^4] bei der Planung und Koordination im Schul- und Bildungswesen.
 
-Artikel 40
+<sup>3</sup> Er hat insbesondere für die Volksschule:
 
-Zusammenarbeit
+- a) die Lehrpläne und die Stundentafel zu erlassen
+- b) die Lehrmittel festzulegen
+- c) die Beurteilung der Lernenden sowie die Promotion und den Übertritt zu regeln
+- d) die Bewilligung für die Führung von Privatschulen zu erteilen
+- e) die Lehrerinnen- und Lehrerfortbildung anzuordnen
+- f) die Schulversuche zu bewilligen
+- g) die Vertretung des Kantons in interkantonale Kommissionen zu wählen
+- h) über Beschwerden gegen Verfügungen des Schulrats zu entscheiden
+- i) allgemeine Weisungen gegenüber den Schulen und den Lehrpersonen zu erlassen
+- j) Vorschriften zur Qualitätssicherung der Schulen zu erlassen
 
-Schule, andere Bildungsstätten und Eltern arbeiten zum Wohle des Kinds in
-Bildung und Erziehung zusammen. Sie pflegen ein kooperatives Verhältnis
-zueinander und informieren sich gegenseitig über die Entwicklung des
-Kinds.
-Artikel 41
+<sup>4</sup> Er ist vom Regierungsrat und der zuständigen Direktion[^5] vor wichtigen Entscheidungen, die die Volksschule betreffen, anzuhören.
 
-Rechte
+<sup>5</sup> Er kann zur Vorbereitung und Durchführung bestimmter Aufgaben Kommissionen einsetzen.
 
-1 Die Eltern werden regelmässig über die Lernfortschritte, Arbeits- und Sozi-
+###### Artikel 61 Kantonale Schulaufsicht
 
-alverhalten in geeigneter Weise orientiert.
+<sup>1</sup> Die kantonale Schulaufsicht überwacht die Einhaltung der kantonalen Vorgaben.
 
-2 Die Lehrpersonen geben ihnen Gelegenheit zur Aussprache zur schuli-
+<sup>2</sup> Die Organe der kantonalen Schulaufsicht arbeiten mit den Schulbehörden und Schulleitungen zusammen.
 
-schen Entwicklung, insbesondere bei Promotionen, dem Treffen besonderer
-Massnahmen oder bei schwerwiegendem disziplinarischen Fehlverhalten.
+<sup>3</sup> Die Schulträger sind verpflichtet, der kantonalen Schulaufsicht die notwendigen Informationen und Daten zu liefern. Dazu gehören auch jene Daten, die der Kanton dem Bund im Rahmen der Schulstatistik weiterzuleiten hat.
 
-10
+<sup>4</sup> Die Schulen nutzen verschiedene Möglichkeiten der Evaluation ihrer Schulqualität und stellen die Ergebnisse der kantonalen Schulaufsicht und den Beteiligten zur Verfügung.
 
-10.1111
-3 Die Eltern können nach Absprache mit der Lehrperson den Unterricht
+<sup>5</sup> Der Landrat regelt die kantonale Schulaufsicht durch Verordnung.
 
-besuchen.
-Artikel 42
+###### Artikel 62 Führung der kantonalen Schulen
 
-Verletzung von Schulpflichten
+<sup>1</sup> Soweit nicht ausdrücklich etwas anderes geregelt ist, gelten die Bestimmungen des 1. Abschnitts für die Organe der kantonalen Schulen sinngemäss.
 
-1 Mit Busse von 100 bis 5 000 Franken wird bestraft, wer vorsätzlich oder
+# 12 Kosten und Beiträge
 
-fahrlässig ein Kind an der Erfüllung seiner Schulpflicht hindert, indem sie
-oder er das Kind:
-a) ohne Bewilligung vom Schulbesuch fernhält;
-b) nicht in die Schule oder Klasse schickt, in die es eingeteilt ist;
-c) in einer nicht bewilligten Privatschule unterrichten lässt.
+###### Artikel 63 Grundsatz
 
-2 In leichten Fällen kann von einer Strafe abgesehen und eine Verwarnung
+<sup>1</sup> Kanton und Gemeinden tragen die Kosten der Schule, soweit sie Träger der Schule sind und die Gesetzgebung keine Ausnahmen vorsieht.
 
-ausgesprochen werden.
-2. Abschnitt:
+###### Artikel 64 Kantonsbeiträge
 
-Lernende
+<sup>1</sup> Der Kanton leistet den Gemeinden Beiträge an deren Aufwendungen im Schulbereich.
 
-Artikel 43
+<sup>2</sup> Der Landrat regelt die Art, die Voraussetzungen und die Höhe der Beitragsleistung durch Verordnung. Er kann Pauschalen einführen.
 
-Recht auf Unterricht
+# 13 Rechtsschutz
 
-Jedes schulpflichtige Kind hat im Rahmen des bestehenden Bildungsangebots das Recht auf einen geeigneten Unterricht, der seinem Alter und
-seinen Fähigkeiten entspricht und dessen Anforderungen es erfüllt.
-Artikel 44
+###### Artikel 65 Grundsatz
 
-Pflichten der Lernenden
+<sup>1</sup> An den Schulen werden Lösungen im einvernehmlichen Austausch zwischen Schulträgern, Lernenden sowie deren Eltern erarbeitet.
 
-Die Lernenden:
-a) sind ihrem Alter und ihrer Schulstufe entsprechend für ihren Bildungsprozess mitverantwortlich;
-b) tragen mit ihrem Verhalten zum Erfolg des Unterrichts sowie der Klassen
-und Schulgemeinschaft bei;
-c) besuchen alle obligatorischen Fächer, besonderen Veranstaltungen,
-Projektwochen, Exkursionen, Lager und Schulveranstaltungen. Vorbehalten bleibt eine Dispensation oder ein Urlaub aus wichtigem Grund im
-Einzelfall;
-d) halten die Weisungen der Lehrperson, Schulleitung sowie der Schulbehörde ein und tragen zu Material und Einrichtung Sorge.
-Artikel 45
+<sup>2</sup> Im Übrigen gelten die Bestimmungen der Verordnung über die Verwaltungsrechtspflege (RB 2.2345), soweit die Gesetzgebung nichts anderes bestimmt.
 
-Disziplinarmassnahmen
+###### Artikel 66 Weiterzug von Verwaltungsverfügungen
 
-1 Gegen Lernende, deren Verhalten zu Beanstandungen Anlass gibt,
+<sup>1</sup> Verfügungen der Schulträger können mit Verwaltungsbeschwerde beim Erziehungsrat angefochten werden, soweit das kantonale Recht nicht ausdrücklich etwas anderes regelt. Vorbehalten ist insbesondere der Rechtsweg für personalrechtliche Verfügungen.
 
-können erzieherisch sinnvolle Disziplinarmassnahmen angeordnet werden.
+<sup>2</sup> Erstinstanzliche Verfügungen des Erziehungsrats können beim Regierungsrat mit Verwaltungsbeschwerde angefochten werden.
 
-11
+<sup>3</sup> Gegen Beschwerdeentscheide des Erziehungsrats kann beim Obergericht Verwaltungsgerichtsbeschwerde erhoben werden.
 
-10.1111
-2 Die schwerste Disziplinarmassnahme ist der Ausschluss aus der Schule.
+<sup>4</sup> Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345).
 
-Während der ersten neun Jahre der obligatorischen Schulzeit ist der
-Ausschluss aus der Schule mit der Anordnung einer anderen geeigneten
-Schulung oder erzieherisch sinnvollen Massnahme zu verbinden.
-3 Der Landrat regelt durch Verordnung die Massnahmen, die Zuständig-
+###### Artikel 67 Weiterzug von Strafverfügungen
 
-keiten und das Verfahren in Disziplinarfragen.
-10. Kapitel:
+<sup>1</sup> Der Weiterzug von Strafverfügungen des Schulrats zur gerichtlichen Beurteilung richtet sich nach den Bestimmungen der Verordnung über die Verwaltungsrechtspflege (RB 2.2345).
 
-SCHULISCHES PERSONAL
+# 14 Schluss- und Übergangsbestimmungen
 
-1. Abschnitt:
+###### Artikel 68 Ausführungsrecht
 
-Lehrpersonen
+<sup>1</sup> Der Landrat ergänzt dieses Gesetz durch Verordnung und führt dieses näher aus.
 
-Artikel 46
+<sup>2</sup> Er kann einzelne Rechtsetzungsbefugnisse an den Regierungsrat oder den Erziehungsrat weiterdelegieren.
 
-Aufgabe
+###### Artikel 69 Aufhebung bisherigen Rechts
 
-Die Lehrperson ist beauftragt, die ihr anvertrauten Lernenden entsprechend
-den Zielsetzungen dieses Gesetzes und des Berufsauftrags zu bilden und
-zu erziehen. Sie erfüllt diese Aufgabe in Zusammenarbeit mit den Eltern,
-dem Lehrerkollegium und den Schulinstanzen.
-Artikel 47
+<sup>1</sup> Das Gesetz vom 2. März 1997 über Schule und Bildung und das Gesetz vom 26. November 2006 über die Berufs- und Weiterbildung werden aufgehoben.
 
-Zulassung zum Schuldienst
+###### Artikel 70 Übergangsbestimmung
 
-1 Zum Schuldienst an den Volksschulen wird zugelassen, wer die Lehrbewil-
+<sup>1</sup> Für Lehrpersonen, die bei Inkrafttreten dieses Gesetzes das 55. Altersjahr bereits erreicht haben und in einem Vollpensum angestellt sind, erfolgt die Altersreduktion weiterhin nach den Regeln des bisherigen Rechts, sofern dieses für die Betroffenen günstiger ist.
 
-ligung der zuständigen Direktion5 besitzt.
+###### Artikel 71 Inkrafttreten
 
-2 Die Lehrbewilligung wird nur Personen erteilt, die über eine ausreichende
+<sup>1</sup> Dieses Gesetz unterliegt der Volksabstimmung.
 
-Ausbildung, genügende Gesundheit und die für die Unterrichtstätigkeit erforderliche charakterliche Eignung verfügen.
-Artikel 48
+<sup>2</sup> Der Regierungsrat bestimmt, wann das Gesetz in Kraft tritt. Er kann es schrittweise in Kraft setzen.
 
-Entzug der Zulassung
+AB 24.06.2022
 
-1 Die zuständige Direktion6 kann Lehrpersonen aus wichtigen Gründen die
+# Änderungstabelle - Nach Beschluss
 
-Lehrbewilligung entziehen.
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 25.09.2022 | 01.01.2023 | Erlass | Erstfassung | AB 24.06.2022 |
+| 25.09.2022 | 01.08.2023 | Artikel 27 | eingefügt | AB 23.12.2022 |
+| 25.09.2022 | 01.08.2023 | Artikel 30 | eingefügt | AB 23.12.2022 |
 
-2 Als wichtige Gründe gelten namentlich ungenügende Lehrfähigkeit, grobe
+# Änderungstabelle - Nach Artikel
 
-Pflichtvernachlässigung oder ein Verhalten, das sich mit der Stellung als
-Lehr- und Erziehungsperson nicht verträgt.
-Artikel 49
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.09.2022 | 01.01.2023 | Erstfassung | AB 24.06.2022 |
+| Artikel 27 | 25.09.2022 | 01.08.2023 | eingefügt | AB 23.12.2022 |
+| Artikel 30 | 25.09.2022 | 01.08.2023 | eingefügt | AB 23.12.2022 |
 
-Wahl und Anstellungsverhältnis
-
-1 Lehrpersonen dürfen nur mit einer gültigen Lehrbewilligung angestellt
-
-werden.
-
-5
-6
-
-Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
-Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
-
-12
-
-10.1111
-2 Vor der Anstellung von schulischem Personal muss ein Sonderprivat-
-
-auszug aus dem Strafregister eingeholt werden.
-
-3 Vor Abschluss des Arbeitsvertrags werden am letzten Arbeitsort Refe-
-
-renzen eingeholt. Können keine Referenzen eingeholt werden, werden
-Erkundigungen über die Berufszulassung angestellt.
-Artikel 50
-
-Altersreduktion
-
-1 Ab dem 55. Altersjahr wird das Pflichtpensum bei einem Anstellungsgrad
-
-ab 30 Prozent um 7 Prozent und ab dem 60. Altersjahr um 10 Prozent reduziert.
-2 Die Reduktion wird ab jenem Jahr gewährt, in dem das Altersjahr erfüllt
-
-wird.
-
-2. Abschnitt:
-
-Weiteres Personal
-
-Artikel 51
-
-Schulische Heilpädagoginnen und Heilpädagogen und Fachkräfte für Therapie
-
-Schulische Heilpädagoginnen und Heilpädagogen und therapeutisch ausgebildete Fachpersonen sind in ihren Rechten und Pflichten den Lehrpersonen
-gleichgestellt.
-Artikel 52
-
-Assistenzpersonal
-
-1 Assistenzpersonen arbeiten als nicht pädagogisch ausgebildetes Personal
-
-im Schulunterricht mit.
-
-2 Die Assistenzperson übernimmt Aufgaben, die ihr durch die Lehrperson
-
-zugewiesen werden. Dies können die aktive Mithilfe und Präsenz im Unterricht oder die Betreuung einzelner Lernenden sein.
-3 Assistenzpersonen dürfen nicht für Tätigkeiten eingesetzt werden wie
-
-Stellvertretungen von Lehrpersonen, Übernahme von Unterrichtssequenzen, Verantwortung für die Förderung eines Kinds, einer Gruppe oder
-einer Klasse oder die Bearbeitung von komplexen Situationen.
-
-13
-
-10.1111
-11. Kapitel:
-
-SCHULINSTANZEN
-
-1. Abschnitt:
-
-Gemeindeinstanzen
-
-Artikel 53
-
-Schulrat
-a) Wahl und Zusammensetzung
-
-Wahl und Zusammensetzung des Schulrates richten sich im Rahmen der
-Verfassung des Kantons Uri und des Gemeindegesetzes 7 nach der Gemeindesatzung.
-Artikel 54
-
-b) Zuständigkeiten
-
-1 Der Schulrat organisiert und führt die Schule in strategischer Hinsicht.
-2 Er erfüllt alle Aufgaben des Schulträgers, die nicht ausdrücklich einem
-
-anderen Organ übertragen sind.
-Artikel 55
-
-Kreisschulrat
-
-1 Gemeinden, die sich zur gemeinsamen Führung einer Schule, einer
-
-Schulart oder Schulstufe zusammengeschlossen haben, können einen
-Kreisschulrat wählen, in dem die angeschlossenen Gemeinden angemessen vertreten sind.
-2 Die Aufgabe des Kreisschulrates richtet sich im Einzelnen sinngemäss
-
-nach den für den Schulrat geltenden Bestimmungen.
-Artikel 56
-
-Schulleitung
-
-1 Die Schulen werden operativ von Schulleitungen gemäss den kantonalen
-
-Vorgaben geführt.
-
-2 Die Schulleitung ist für die pädagogische, personelle und betriebliche
-
-Führung und Entwicklung der Schule verantwortlich. Sie wird dabei vom
-Schulsekretariat unterstützt.
-3 Die Zuständigkeiten und Aufgaben der Schulleitung im Einzelnen regelt
-
-die Anstellungsbehörde.
-
-7
-
-RB 1.1111
-
-14
-
-10.1111
-2. Abschnitt:
-
-Kantonale Instanzen
-
-Artikel 57
-
-Regierungsrat
-
-1 Der Regierungsrat übt die Oberaufsicht über das gesamte Schul- und
-
-Bildungswesen im Kanton aus.
-
-2 Er nimmt alle Aufgaben wahr, die nicht ausdrücklich einer anderen
-
-Behörde zugewiesen sind.
-Artikel 58
-
-Zuständige Direktion
-
-1 Die zuständige Direktion8 leitet das gesamte Schul- und Bildungswesen
-
-des Kantons.
-2 Sie hat:
-
-a) für die Planung und Koordination im Schul- und Bildungsbereich zu
-sorgen;
-b) die vom Regierungsrat und Erziehungsrat erlassenen Beschlüsse zu
-vollziehen und
-c) die Lehrbewilligung für den Schuldienst an den Volksschulen zu erteilen
-und zu entziehen.
-Artikel 59
-
-Erziehungsrat
-a) Wahl und Zusammensetzung
-
-Wahl und Zusammensetzung des Erziehungsrats richten sich nach der
-Verfassung des Kantons Uri.
-Artikel 60
-
-b) Zuständigkeiten
-
-1 Der Erziehungsrat übt im Rahmen der Gesetzgebung die unmittelbare
-
-Aufsicht über das Volksschulwesen aus.
-
-2 Er unterstützt die zuständige Direktion9 bei der Planung und Koordination
-
-im Schul- und Bildungswesen.
-
-3 Er hat insbesondere für die Volksschule:
-
-a) die Lehrpläne und die Stundentafel zu erlassen;
-b) die Lehrmittel festzulegen;
-c) die Beurteilung der Lernenden sowie die Promotion und den Übertritt zu
-regeln;
-8
-9
-
-Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
-Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
-
-15
-
-10.1111
-d) die Bewilligung für die Führung von Privatschulen zu erteilen;
-e) die Lehrerinnen- und Lehrerfortbildung anzuordnen;
-f) die Schulversuche zu bewilligen;
-g) die Vertretung des Kantons in interkantonale Kommissionen zu wählen;
-h) über Beschwerden gegen Verfügungen des Schulrats zu entscheiden;
-i) allgemeine Weisungen gegenüber den Schulen und den Lehrpersonen
-zu erlassen;
-j) Vorschriften zur Qualitätssicherung der Schulen zu erlassen.
-4 Er ist vom Regierungsrat und der zuständigen Direktion 10 vor wichtigen
-
-Entscheidungen, die die Volksschule betreffen, anzuhören.
-
-5 Er kann zur Vorbereitung und Durchführung bestimmter Aufgaben
-
-Kommissionen einsetzen.
-Artikel 61
-
-Kantonale Schulaufsicht
-
-1 Die kantonale Schulaufsicht überwacht die Einhaltung der kantonalen
-
-Vorgaben.
-
-2 Die Organe der kantonalen Schulaufsicht arbeiten mit den Schulbehörden
-
-und Schulleitungen zusammen.
-
-3 Die Schulträger sind verpflichtet, der kantonalen Schulaufsicht die notwen-
-
-digen Informationen und Daten zu liefern. Dazu gehören auch jene Daten,
-die der Kanton dem Bund im Rahmen der Schulstatistik weiterzuleiten hat.
-4 Die Schulen nutzen verschiedene Möglichkeiten der Evaluation ihrer
-
-Schulqualität und stellen die Ergebnisse der kantonalen Schulaufsicht und
-den Beteiligten zur Verfügung.
-5 Der Landrat regelt die kantonale Schulaufsicht durch Verordnung.
-
-Artikel 62
-
-Führung der kantonalen Schulen
-
-Soweit nicht ausdrücklich etwas anderes geregelt ist, gelten die Bestimmungen des 1. Abschnitts für die Organe der kantonalen Schulen sinngemäss.
-
-10
-
-Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
-
-16
-
-10.1111
-12. Kapitel:
-
-KOSTEN UND BEITRÄGE
-
-Artikel 63
-
-Grundsatz
-
-Kanton und Gemeinden tragen die Kosten der Schule, soweit sie Träger der
-Schule sind und die Gesetzgebung keine Ausnahmen vorsieht.
-Artikel 64
-
-Kantonsbeiträge
-
-1 Der Kanton leistet den Gemeinden Beiträge an deren Aufwendungen im
-
-Schulbereich.
-
-2 Der Landrat regelt die Art, die Voraussetzungen und die Höhe der
-
-Beitragsleistung durch Verordnung. Er kann Pauschalen einführen.
-13. Kapitel:
-
-RECHTSSCHUTZ
-
-Artikel 65
-
-Grundsatz
-
-1 An den Schulen werden Lösungen im einvernehmlichen Austausch
-
-zwischen Schulträgern, Lernenden sowie deren Eltern erarbeitet.
-
-2 Im Übrigen gelten die Bestimmungen der Verordnung über die Verwal-
-
-tungsrechtspflege11, soweit die Gesetzgebung nichts anderes bestimmt.
-Artikel 66
-
-Weiterzug von Verwaltungsverfügungen
-
-1 Verfügungen der Schulträger können mit Verwaltungsbeschwerde beim
-
-Erziehungsrat angefochten werden, soweit das kantonale Recht nicht
-ausdrücklich etwas anderes regelt. Vorbehalten ist insbesondere der
-Rechtsweg für personalrechtliche Verfügungen.
-
-2 Erstinstanzliche Verfügungen des Erziehungsrats können beim Regie-
-
-rungsrat mit Verwaltungsbeschwerde angefochten werden.
-
-3 Gegen Beschwerdeentscheide des Erziehungsrats kann beim Obergericht
-
-Verwaltungsgerichtsbeschwerde erhoben werden.
-
-4 Das Verfahren richtet sich nach der Verordnung über die Verwaltungs-
-
-rechtspflege.
-
-11
-
-RB 2.2345
-
-17
-
-10.1111
-Artikel 67
-
-Weiterzug von Strafverfügungen
-
-Der Weiterzug von Strafverfügungen des Schulrats zur gerichtlichen Beurteilung richtet sich nach den Bestimmungen der Verordnung über die
-Verwaltungsrechtspflege12.
-14. Kapitel:
-
-SCHLUSS- UND ÜBERGANGSBESTIMMUNGEN
-
-Artikel 68
-
-Ausführungsrecht
-
-1 Der Landrat ergänzt dieses Gesetz durch Verordnung und führt dieses
-
-näher aus.
-
-2 Er kann einzelne Rechtsetzungsbefugnisse an den Regierungsrat oder
-
-den Erziehungsrat weiterdelegieren.
-Artikel 69
-
-Aufhebung bisherigen Rechts
-
-Das Gesetz vom 2. März 1997 über Schule und Bildung 13 und das Gesetz
-vom 26. November 2006 über die Berufs- und Weiterbildung14 werden
-aufgehoben.
-Artikel 70
-
-Übergangsbestimmung
-
-Für Lehrpersonen, die bei Inkrafttreten dieses Gesetzes das 55. Altersjahr
-bereits erreicht haben und in einem Vollpensum angestellt sind, erfolgt die
-Altersreduktion weiterhin nach den Regeln des bisherigen Rechts, sofern
-dieses für die Betroffenen günstiger ist.
-Artikel 71
-
-Inkrafttreten
-
-1 Dieses Gesetz unterliegt der Volksabstimmung.
-2 Der Regierungsrat bestimmt, wann das Gesetz in Kraft tritt. Er kann es
-
-schrittweise in Kraft setzen.
-
-Im Namen des Volkes
-Der Landammann: Urs Janett
-Der Kanzleidirektor: Roman Balli
-
-RB 2.2345
-RB 10.1111
-14
-RB 70.1101
-12
-13
-
-18
+[^1]: Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+[^2]: Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+[^3]: Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+[^4]: Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+[^5]: Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
