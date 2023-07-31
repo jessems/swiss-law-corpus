@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "811.11"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2023-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/811.11/versions/5364/show_as_json"
+version: "2023-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/811.11/versions/5365/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16161"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-Vom 19.12.2018 (Stand 01.07.2023)
+Vom 19.12.2018 (Stand 01.08.2023)
 
 Der Kantonsrat von Solothurn
 
@@ -551,13 +551,13 @@ beschliesst:
 
 <sup>1</sup> Der schulärztliche Dienst unterstützt die Gesundheitsversorgung der Kinder und Jugendlichen während der obligatorischen Schulzeit und ist in besonderen Situationen Ansprechpartner für medizinische Belange.
 
-<sup>2</sup> Die Gemeinden stellen den schulärztlichen Dienst in der Regelschule sicher, indem sie:
+<sup>2</sup> Die Gemeinden stellen den schulärztlichen Dienst in den kommunalen Volksschulangeboten sicher, indem sie: \*
 
 - a) Schulärzte und Schulärztinnen, die über eine Berufsausübungsbewilligung verfügen, bezeichnen und mit diesen entsprechende Vereinbarungen abschliessen;
 - b) die Kosten der freiwilligen Vorsorgeuntersuchungen tragen;
 - c) die Einzelheiten, insbesondere die Aufgaben des schulärztlichen Dienstes, die Vorsorgeuntersuchungen, die Kosten und den Miteinbezug der Privatschulen, in einem Reglement regeln.
 
-<sup>3</sup> Der Kanton stellt den schulärztlichen Dienst in den Heilpädagogischen Sonderschulen und den kantonalen Spezialangeboten sicher, indem er:
+<sup>3</sup> Der Kanton stellt den schulärztlichen Dienst in den kantonalen Volksschulangeboten sicher, indem er:\*
 
 - a) Schulärzte und Schulärztinnen, die über eine Berufsausübungsbewilligung verfügen, bezeichnet und mit diesen entsprechende Vereinbarungen abschliesst;
 - b) die Kosten der freiwilligen Vorsorgeuntersuchungen trägt.
@@ -842,6 +842,8 @@ GS 2018, 34
 | 19.12.2018 | 01.09.2019 | Erlass | Erstfassung | GS 2018, 34 |
 | 31.08.2021 | 01.01.2022 | § 43<sup>bis</sup> | eingefügt | GS 2021, 36 |
 | 31.08.2021 | 01.01.2022 | § 48<sup>bis</sup> | eingefügt | GS 2021, 36 |
+| 26.01.2022 | 01.08.2023 | § 47 Abs. 2 | geändert | GS 2022, 3 |
+| 26.01.2022 | 01.08.2023 | § 47 Abs. 3 | geändert | GS 2022, 3 |
 | 18.06.2023 | 01.07.2023 | Ingress | geändert | GS 2023, 26 |
 | 18.06.2023 | 01.07.2023 | Titel 4<sup>bis</sup> | eingefügt | GS 2023, 26 |
 | 18.06.2023 | 01.07.2023 | § 25<sup>bis</sup> | eingefügt | GS 2023, 26 |
@@ -858,6 +860,8 @@ GS 2018, 34
 | § 25<sup>bis</sup> | 18.06.2023 | 01.07.2023 | eingefügt | GS 2023, 26 |
 | § 25<sup>ter</sup> | 18.06.2023 | 01.07.2023 | eingefügt | GS 2023, 26 |
 | § 43<sup>bis</sup> | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
+| § 47 Abs. 2 | 26.01.2022 | 01.08.2023 | geändert | GS 2022, 3 |
+| § 47 Abs. 3 | 26.01.2022 | 01.08.2023 | geändert | GS 2022, 3 |
 | § 48<sup>bis</sup> | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
 | § 48<sup>bis</sup> Abs. 1 | 18.06.2023 | 01.07.2023 | geändert | GS 2023, 26 |
 
