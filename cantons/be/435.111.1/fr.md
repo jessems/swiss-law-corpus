@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111.1"
 title: "Direktionsverordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219837/fr"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/236301/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21090"
 format: "pdf"
 ---
@@ -16,10 +16,10 @@ format: "pdf"
 Ordonnance de Direction
 sur la formation professionnelle, la formation continue et l'orientation
 professionnelle (ODFOP)
-du 06.04.2006 (état au 01.08.2022)
+du 06.04.2006 (état au 01.08.2023)
 
 La Direction de l’instruction publique du canton de Berne,
-vu l’article 141 de l’ordonnance du 9 novembre 2005 sur la formation professionnelle, la formation continue et l’orientation professionnelle (OFOP) 1),
+vu l’article 141 de l’ordonnance du 9 novembre 2005 sur la formation professionnelle, la formation continue et l’orientation professionnelle (OFOP)1),
 arrête:
 
 1 Dispositions générales
@@ -68,8 +68,7 @@ est âgé de 25 ans au plus;
 ne possède pas de diplôme du degré secondaire II;
 dispose de compétences scolaires de base suffisantes pour la préparation
 professionnelle;
-d * a le niveau linguistique A1 à l'oral et à l'écrit selon le Cadre européen
-commun de référence pour les langues (CECR) et
+d* …
 e * est très motivé à suivre l’enseignement.
 f* …
 2
@@ -290,12 +289,13 @@ Art. 7
 Mesures
 1
 Les mesures de promotion des places d’apprentissage dans le domaine de la
-santé doivent être prises en concertation avec la Direction de la santé, des af faires sociales et de l’intégration. *
+santé doivent être prises en concertation avec la Direction de la santé, des affaires sociales et de l’intégration. *
 Art. 8 *
 
 …
 
 2.3 Ecoles professionnelles
+2.3.1a Généralités *
 Art. 9
 Tâches de la direction d’école
 1
@@ -322,8 +322,8 @@ i
 conseille et dirige le corps enseignant du point de vue technique et pédagogique;
 k
 conclut les contrats de formation avec les personnes suivant une formation à plein temps;
-l
-recrute des entreprises de stage et surveille leur activité de formation;
+l * recrute des entreprises de stage et surveille leur activité de formation, la
+compétence fixée à l'article 21g étant réservée;
 m arrête des descriptifs de poste;
 n
 est responsable de l’organisation de l’enseignement et de la grille horaire;
@@ -333,17 +333,17 @@ est responsable de la vérification des conditions à remplir pour être admis
 p* …
 q
 est compétente pour la réglementation des vacances;
-r
-règle l’utilisation des installations scolaires et veille à leur entretien en collaboration avec les services cantonaux compétents;
-s
-est l’organe compétent pour le prélèvement d’émoluments;
 
 7
 
 435.111.1
 
-t
+r
 
+règle l’utilisation des installations scolaires et veille à leur entretien en collaboration avec les services cantonaux compétents;
+s
+est l’organe compétent pour le prélèvement d’émoluments;
+t
 est l’organe compétent pour les décisions d’admission et de promotion
 ainsi que pour les bulletins semestriels et finaux;
 t1 * autorise les mesures visant à compenser les inégalités qui frappent les
@@ -384,15 +384,15 @@ Art. 10a * Leçons n’ayant pas lieu
 1
 La direction d’école peut décider que des leçons n’auront pas lieu afin de
 prendre, dans des cas particuliers, des mesures d’organisation scolaire appropriées, sans pour autant compromettre la réussite de la formation.
-Art. 11
-Début de l’année scolaire
-1
-Dans les écoles professionnelles, l’année scolaire commence en règle générale le 1er août sur le plan administratif.
 
 435.111.1
 
 8
 
+Art. 11
+Début de l’année scolaire
+1
+Dans les écoles professionnelles, l’année scolaire commence en règle générale le 1er août sur le plan administratif.
 2
 
 Pour les filières de la formation professionnelle supérieure, la direction
@@ -436,16 +436,15 @@ Dans la formation professionnelle initiale sanctionnée par une attestation prof
 
 …*
 
+9
+
+435.111.1
+
 Art. 14
 Redistribution des personnes en formation
 1
 Si l’optimisation des effectifs de classes impose une redistribution des personnes en formation, celles qui viennent des autres cantons sont traitées
 comme celles du canton de Berne.
-
-9
-
-435.111.1
-
 2
 
 Si pour un lieu scolaire, le nombre de demandes dépasse celui des places
@@ -459,7 +458,7 @@ Fréquentation scolaire intercantonale
 1
 La Section des écoles professionnelles de l’Office des écoles moyennes et de
 la formation professionnelle autorise les personnes en formation, sur demande
-motivée, à fréquenter une école en dehors du canton, pour autant que cela dé charge considérablement les personnes concernées. *
+motivée, à fréquenter une école en dehors du canton, pour autant que cela décharge considérablement les personnes concernées. *
 Art. 16
 Dispense de cours de sport
 1
@@ -496,7 +495,7 @@ formatrice.
 
 2
 
-Les informations fournies par les écoles professionnelles à l’entreprise formatrice conformément à l’article 19 de la loi du 14 juin 2005 sur la formation professionnelle, la formation continue et l’orientation professionnelle (LFOP) 1)
+Les informations fournies par les écoles professionnelles à l’entreprise formatrice conformément à l’article 19 de la loi du 14 juin 2005 sur la formation professionnelle, la formation continue et l’orientation professionnelle (LFOP)1)
 doivent être documentées.
 Art. 19
 
@@ -511,7 +510,7 @@ Les personnes souhaitant fréquenter une école professionnelle doivent posséde
 2
 
 Les personnes adultes au sens de l’article 32 de l’ordonnance fédérale du 19
-novembre 2003 sur la formation professionnelle (OFPr) 2) souhaitant fréquenter
+novembre 2003 sur la formation professionnelle (OFPr)2) souhaitant fréquenter
 une école professionnelle doivent présenter une autorisation de la Section de
 la formation en entreprise de l’Office des écoles moyennes et de la formation
 professionnelle. *
@@ -560,7 +559,8 @@ Les personnes qui suivent un cours d'appui ne peuvent en règle générale pas
 suivre de cours facultatifs. La direction d'école statue par voie de décision sur
 les exceptions. *
 
-2.3.1 Cours de culture générale étendue (cours CGE) *
+2.3.1 … *
+2.3.2 Cours de culture générale étendue (cours CGE) *
 Art. 21a * Offre
 1
 Les écoles professionnelles peuvent proposer un cours CGE pendant la formation professionnelle initiale. Aucun cours CGE n'est proposé pour la formation professionnelle initiale menant au certificat fédéral de capacité (CFC)
@@ -583,16 +583,15 @@ Sont admis en cours CGE les personnes en formation dans une école professionnel
 
 L'admission est provisoire pour le premier semestre.
 
+435.111.1
+
+12
+
 Art. 21c * Diplômes de langues
 1
 La direction d'école peut dispenser des élèves de suivre l'enseignement de
 deuxième langue nationale ou d'anglais lorsqu'ils possèdent un diplôme de
 langue international correspondant.
-
-435.111.1
-
-12
-
 2
 
 La note de bulletin est déterminée sur la base du résultat figurant sur le diplôme de langue conformément au tableau en annexe 2.
@@ -641,6 +640,33 @@ mention. *
 
 435.111.1
 
+2.3.3 Formation à la pratique professionnelle dans les écoles de
+commerce (EC) avec maturité professionnelle (MP) *
+Art. 21f * Conférence spécialisée
+1
+Les directions des écoles de commerce (EC) cantonales proposant la MP
+constituent la Conférence spécialisée des écoles de commerce.
+2
+
+La Conférence spécialisée des écoles de commerce définit les conditions
+stratégiques applicables aux stages de longue durée organisés par les EC.
+3
+
+Elle engage la ou le responsable du Secrétariat central pour les stages de
+longue durée organisés par les EC avec MP (Secrétariat central EC Stages).
+Art. 21g * Secrétariat central
+1
+Le Secrétariat central EC Stages
+a
+c
+
+veille à ce que le nombre de places de stage soit suffisant pour les EC
+cantonales avec MP et
+conclut des contrats-cadres avec les entreprises de stage (art. 15 de l'ordonnance fédérale du 19 novembre 2003 sur la formation professionnelle
+[OFPr]1)), par lesquels les entreprises de stage s'engagent notamment à
+fournir une formation à la pratique professionnelle conforme aux prescriptions, à garantir la qualité des stages et à verser le cas échéant un salaire
+aux personnes en formation.
+
 2.4 Ecoles de commerce (EC) sans maturité professionnelle (MP) *
 2.4.1 Procédure d’admission
 Art. 22
@@ -655,7 +681,17 @@ b * à la fin du premier semestre de la troisième année du degré secondaire I
 est jugé apte, en ce qui concerne les compétences disciplinaires, méthodologiques et personnelles en allemand, français, mathématiques et dans
 la discipline «Natur-Mensch-Gesellschaft», à suivre l’enseignement en
 EC.
+
+1)
+
+RS 412.101
+
+435.111.1
+
+14
+
 2
+
 L’autorité compétente pour l’école obligatoire évalue l’aptitude à suivre l’enseignement en EC et statue par voie de décision sur l'admission. *
 3
 
@@ -676,36 +712,21 @@ la partie francophone du canton
 Sous réserve de l'article 27, est admis sans examen en EC quiconque totalise, lors de l’évaluation à la fin du premier semestre de la troisième année du
 degré secondaire I fréquentée dans une école publique de la partie francophone du canton, le nombre de points suivants en français, en allemand et en
 mathématiques *
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-
-Niveau AAA:
-Niveau AAB:
-Niveau AAC:
-Niveau ABB:
-Niveau BBB:
-Niveau ABC:
-Niveau BBC:
-
+1. Niveau AAA:
 11,0 points
+2. Niveau AAB:
 11,5 points
+3. Niveau AAC:
 12,0 points
+4. Niveau ABB:
 12,0 points
+5. Niveau BBB:
 12,0 points
+6. Niveau ABC:
 13,0 points
+7. Niveau BBC:
 13,0 points
-
-435.111.1
-
-14
-
 2
-
 Si le candidat ou la candidate n'est pas admise sans examen, le représentant
 légal ou la représentante légale peut l'inscrire à l'examen d'admission.
 Art. 22b * Limite d'âge
@@ -722,6 +743,11 @@ Admission sans examen pour les élèves issus d'écoles privées *
 L'organe compétent d'une école privée peut recommander des élèves pour
 l'admission sans examen dans une EC sans MP si les conditions énoncées
 aux articles 22b et 22 ou 22a sont remplies. *
+
+15
+
+435.111.1
+
 2
 
 Au moment de l’évaluation, l’élève doit avoir fréquenté l’école privée concernée pendant au moins les trois derniers semestres.
@@ -771,11 +797,7 @@ I. Elles sont publiées dans la Feuille officielle scolaire au début de l'anné
 L’examen d’admission est réussi si la moyenne de toutes les notes de
 branche s’élève au moins à 4,0 et si le candidat ou la candidate a obtenu au
 plus une note insuffisante.
-
-15
 3
-
-435.111.1
 
 La direction de l’EC statue par voie de décision sur l'admission. *
 
@@ -791,6 +813,10 @@ L’admission est provisoire pour un semestre. *
 Art. 26 *
 
 …
+
+435.111.1
+
+16
 
 Art. 27
 Capacité d’accueil
@@ -822,20 +848,29 @@ L’admission est provisoire pour un semestre.
 Art. 29 *
 Branches comptant pour la promotion
 1
-Les branches comptant pour la promotion sont définies dans le plan de formation fédéral pour la formation initiale en école du Secrétariat d'Etat à la formation, à la recherche et à l'innovation (SEFRI) et dans le plan d’études cantonal. Les écoles peuvent définir une ou deux branches supplémentaires comptant pour la promotion dans leurs plans d’études respectifs. *
+Le plan de formation de la Conférence suisse des branches de formation et
+d'examens commerciales (CSBFC) du 24 juin 2021 relatif à l'ordonnance du
+Secrétariat d'État à la formation, à la recherche et à l'innovation (SEFRI) du
+16 août 2021 sur la formation professionnelle initiale d'employée de
+commerce / employé de commerce avec certificat fédéral de capacité (CFC) 1)
+définit les compétences opérationnelles que les personnes en formation
+doivent acquérir. *
 2
 
-Comptent pour la promotion dix branches en première année de formation,
-neuf branches en deuxième année et huit branches en troisième.
+Comptent pour la promotion les cinq domaines de compétences opérationnelles qui sont définis dans le plan de formation fédéral. *
+3
+
+Les notes de bulletin délivrées dans le domaine «sport» ainsi que dans les
+domaines facultatifs ne comptent pas pour la promotion. *
+
+1)
+
+https://www.becc.admin.ch/becc/public/bvz/beruf/show/68800
+
+17
 
 435.111.1
 
-16
-
-3
-
-Les notes de bulletin délivrées dans la branche «sport» ainsi que dans les
-branches facultatives ne comptent pas pour la promotion.
 Art. 30
 Admission définitive
 1
@@ -855,10 +890,8 @@ L’élève est admis au semestre suivant si les conditions suivantes sont
 réunies: *
 a * la moyenne, arrondie à une décimale, de toutes les notes comptant pour
 la promotion est d’au moins 4,0,
-b * le nombre de notes de branche insuffisantes ne dépasse pas deux, et
-c
-l’écart entre les notes de branche insuffisantes et la note 4,0 ne dépasse
-pas 2,0 au total.
+b * le nombre de notes insuffisantes ne dépasse pas un, et
+c * l’écart entre la note insuffisante et la note 4,0 ne dépasse pas 1,0.
 Art. 33
 Promotion provisoire ou non-promotion, répétition et exclusion
 1
@@ -887,9 +920,9 @@ Art. 33a–33i *
 
 …
 
-17
-
 435.111.1
+
+18
 
 2.4a Ecoles moyennes d’informatique *
 Art. 33k * Admission
@@ -933,9 +966,9 @@ Examen d'admission
 L'examen d'admission porte sur les disciplines suivantes et la durée des
 épreuves est fixée comme suit: *
 
-435.111.1
+19
 
-18
+435.111.1
 
 Discipline
 
@@ -1008,9 +1041,9 @@ Est définitivement admis quiconque remplit les conditions de promotion prévues
 
 Si les conditions de promotion ne sont pas remplies, l’exclusion est prononcée.
 
-19
-
 435.111.1
+
+20
 
 3
 
@@ -1068,9 +1101,9 @@ exclu des cours.
 Dans des cas motivés, la direction d’école peut autoriser des exceptions aux
 alinéas 2 à 4.
 
-435.111.1
+21
 
-20
+435.111.1
 
 Art. 33t * Procédure de qualification et examen de maturité professionnelle
 1
@@ -1090,16 +1123,14 @@ Art. 35
 Admission sans examen à la MP 1 *
 1
 Est admis sans examen en MP 1 quiconque, *
-a * dans la partie germanophone du canton, a été admis définitivement dans
-un gymnase ou une ECG;
+a * a été admis définitivement dans un gymnase ou une ECG;
 b * dans la partie germanophone du canton, à la fin du premier semestre de
 la troisième année du degré secondaire I, est jugé apte, en ce qui
 concerne les compétences disciplinaires, méthodologiques et personnelles en allemand, en français, en mathématiques et dans la discipline
 «Natur-Mensch-Gesellschaft», à suivre l'enseignement de MP, l’évaluation se faisant en appliquant par analogie les dispositions régissant les recommandations pour la fréquentation de la filière gymnasiale;
-b1 * a été admis définitivement à la formation gymnasiale bilingue allemandfrançais dans un gymnase des régions Bienne-Seeland et Bienne-Jura
-bernois;
+b1 * …
 c * dans la partie francophone du canton, fréquente une «section préparant
-aux écoles de maturité (section p)».
+aux écoles de maturité (section p)» à la fin du premier semestre de la troisième année du degré secondaire I.
 2
 Dans la partie germanophone du canton, l'autorité compétente pour l'école
 obligatoire juge l'aptitude du candidat ou de la candidate à suivre l'enseignement de MP 1 et statue par voie de décision sur l'admission. *
@@ -1108,14 +1139,14 @@ obligatoire juge l'aptitude du candidat ou de la candidate à suivre l'enseignem
 Si le candidat ou la candidate n'est pas admise sans examen, le représentant
 légal ou la représentante légale peut l'inscrire à l'examen d'admission en
 MP 1. *
-
-21
-
-435.111.1
-
 4
 
 L'admission à la MP orientation Arts visuels et arts appliqués suppose la réussite d'un examen d'aptitude. *
+
+435.111.1
+
+22
+
 5
 
 Les personnes qui effectuent un second apprentissage peuvent être admises
@@ -1148,32 +1179,24 @@ Dans la partie francophone du canton, est admis sans examen à une formation de 
 nombre de points suivants, lors de l’évaluation à la fin du premier semestre de
 la troisième année du degré secondaire I fréquentée dans une école publique,
 dans les disciplines français, allemand et mathématiques: *
-1.
-2.
-3.
-4.
-5.
-
-Niveau AAA:
-Niveau AAB:
-Niveau AAC:
-Niveau ABB:
-Niveau BBB:
-
+1. Niveau AAA:
 12,0 points
+2. Niveau AAB:
 12,0 points
+3. Niveau AAC:
 13,0 points
+4. Niveau ABB:
 13,0 points
+5. Niveau BBB:
 14,0 points
+3
+Si le nombre d'élèves pouvant être admis sans examen à une formation de
+trois ans dans une EC avec MP est supérieur au nombre de places disponibles, l'école organise un examen d'admission pour tous les candidats et candidates.
+
+23
 
 435.111.1
 
-22
-
-3
-
-Si le nombre d'élèves pouvant être admis sans examen à une formation de
-trois ans dans une EC avec MP est supérieur au nombre de places disponibles, l'école organise un examen d'admission pour tous les candidats et candidates.
 4
 
 Si le nombre d'élèves pouvant être admis sans examen à une formation de
@@ -1213,11 +1236,6 @@ l'anglais,
 d * les mathématiques.
 2
 …*
-
-23
-
-435.111.1
-
 2a
 
 Les candidates et les candidates qui ne résident pas en Suisse depuis plus
@@ -1228,6 +1246,11 @@ peuvent être dispensés de l’examen en deuxième langue nationale. *
 
 Pour l'admission en MP orientation Arts visuels et arts appliqués, un examen
 d’aptitude est organisé en plus en éducation visuelle et manuelle. *
+
+435.111.1
+
+24
+
 Art. 38
 2. Programme d’examen
 1
@@ -1291,31 +1314,23 @@ deux examens ont la même pondération. *
 
 L'examen d'aptitude en éducation visuelle et manuelle pour la MP orientation
 Arts visuels et arts appliqués dure 360 minutes. *
-
-435.111.1
-
-24
-
 Art. 41 *
 5. Pondération des notes
 1
 Les notes de l'examen d'admission sont pondérées comme suit:
-Orientation
-de MP
 
-1re langue na- 2e langue nationale
-tionale
+25
+
+435.111.1
+2e langue nationale
 
 Anglais
 
 Mathématiques
 
-Education visuelle et manuelle *
-
-Technique, ar- 1
-chitecture et
-sciences de la
-vie
+Technique, archi- 1
+tecture et
+sciences de la vie
 
 1
 
@@ -1323,23 +1338,8 @@ vie
 
 3
 
-…
-
-Nature, paysage et alimentation
-
-1
-
-1
-
-1
-
-2
-
-…
-
-Economie et
-services, type
-économie
+Nature, paysage
+et alimentation
 
 1
 
@@ -1349,11 +1349,16 @@ services, type
 
 2
 
-…
+Economie et ser- 1
+vices, type économie
 
-Economie et
-services, type
-services
+1
+
+1
+
+2
+
+Economie et services, type services
 
 1
 
@@ -1362,8 +1367,6 @@ services
 1
 
 2
-
-…
 
 Arts visuels et
 arts appliqués
@@ -1376,9 +1379,9 @@ arts appliqués
 
 2
 
-…
+Santé et social
 
-Santé et social 1
+1
 
 1
 
@@ -1386,7 +1389,10 @@ Santé et social 1
 
 2
 
-…
+Orientation de
+MP
+
+1re langue nationale
 
 Art. 42 *
 6. Réussite de l’examen
@@ -1407,27 +1413,39 @@ Admissions extraordinaires
 Lorsque les candidats et candidates proviennent d’autres filières du degré secondaire II, la direction de l’école statue par voie de décision, sur la base de
 leur formation préparatoire, sur leur dispense totale ou partielle de l’examen
 d’admission. L’admission sans examen est provisoire pour un semestre. *
-
-25
-
-435.111.1
-
 2
 
 Les candidats et les candidates domiciliés en dehors du canton et qui, dans
 leur canton de résidence, remplissent les conditions d'admission en MP sont
 admis sans examen. *
 Art. 45
-Décision d’admission
+Admission *
 1
 La direction d’école statue par voie de décision sur l’admission et notifie sa
 décision en y joignant le relevé des notes. *
+
+435.111.1
+
+26
+
 2
 
 La décision prise sur la base d'un examen ou de la procédure de recommandation autorise à démarrer les cours *
 a * dans l’année scolaire qui suit si elle concerne l'admission à une EC avec
 MP;
 b * dans les deux années qui suivent si elle concerne l'admission à la MP 1.
+3
+L’admission en EC avec MP est provisoire pour un semestre. *
+4
+
+Est définitivement admis en EC avec MP quiconque remplit les conditions de
+promotion prévues à l’article 50a à la fin du semestre probatoire. *
+5
+
+Quiconque ne remplit pas les conditions de promotion prévues à l’article 50a
+à la fin du semestre probatoire est exclu de la formation en EC avec MP. Dans
+des cas motivés, la direction d’école peut prolonger l’admission provisoire d’un
+semestre. *
 
 2.6.2 Admission à l'enseignement de maturité professionnelle pour les
 professionnels qualifiés (MP 2) *
@@ -1436,12 +1454,12 @@ Admission sans examen
 1
 Est admis sans examen en MP orientation Economie et services, type «économie» quiconque obtient une moyenne d'au moins 4,8 au cinquième semestre
 de la formation professionnelle initiale menant au CFC d'employé de commerce/employée de commerce (profil E) en tenant compte des branches suivantes: allemand, français, anglais et économie et société (compte double). La
-note du quatrième semestre compte si une langue n'est plus enseignée au cin quième semestre. *
+note du quatrième semestre compte si une langue n'est plus enseignée au cinquième semestre. *
 2
 
 Est admis sans examen en MP 2 d'une autre orientation quiconque possède
 une attestation de cours CGE ou remplit les conditions énoncées à l'alinéa 1.
-L'examen d'aptitude pour la MP orientation Arts visuels et arts appliqués est ré servé. *
+L'examen d'aptitude pour la MP orientation Arts visuels et arts appliqués est réservé. *
 3
 
 L'admission sans examen en MP 2 est possible dans les trois ans suivant
@@ -1460,34 +1478,25 @@ Examen d'admission *
 L'admission en MP 2 suppose la réussite d'un examen d'admission dans les
 branches suivantes, avec la pondération suivante: *
 
-435.111.1
-
-26
-
-Orientation 1re langue
+27
+Orientation
 de MP
-nationale
 
-2e langue
-nationale
+435.111.1
+1re langue na- 2e langue nationale
+tionale
 
 Anglais
 
 Mathématiques
 
-Economie
-et société
+Economie et
+société
 
-Education
-visuelle et
-manuelle *
-
-Technique,
-architecture
-et sciences
-de la vie
-
-1
+Technique, ar- 1
+chitecture et
+sciences de la
+vie
 
 1
 
@@ -1497,38 +1506,9 @@ de la vie
 
 –
 
-…
-
-Nature, pay- 1
-sage et alimentation
+Nature, paysage et alimentation
 
 1
-
-1
-
-2
-
-–
-
-…
-
-Economie et 1
-services,
-type économie
-
-1
-
-1
-
-–
-
-2
-
-…
-
-Economie et 1
-services,
-type services
 
 1
 
@@ -1538,10 +1518,25 @@ type services
 
 –
 
-…
+Economie et
+services, type
+économie
 
-Arts visuels 1
-et arts appliqués
+1
+
+1
+
+1
+
+–
+
+2
+
+Economie et
+services, type
+services
+
+1
 
 1
 
@@ -1551,10 +1546,10 @@ et arts appliqués
 
 –
 
-…
+Arts visuels et
+arts appliqués
 
-Santé et so- 1
-cial
+1
 
 1
 
@@ -1564,7 +1559,15 @@ cial
 
 –
 
-…
+Santé et social 1
+
+1
+
+1
+
+2
+
+–
 
 3
 
@@ -1583,11 +1586,6 @@ pour valider la formation initiale d’employé de commerce/employée de commerc
 Art. 47a * Durée des examens
 1
 La durée des examens écrits est fixée comme suit: *
-
-27
-
-435.111.1
-
 Branche
 
 MP 2 orientation Economie
@@ -1600,6 +1598,17 @@ Première langue nationale
 90 minutes
 
 75 minutes
+
+435.111.1
+
+28
+
+Branche
+
+MP 2 orientation Economie
+et services, type «économie» *
+
+Autres orientations de MP 2 *
 
 Deuxième langue nationale
 
@@ -1653,34 +1662,65 @@ dans l’ordre de réception des inscriptions.
 
 Les candidats et les candidates qui ne sont pas admis dans une filière multilingue faute de place sont admis dans la filière ordinaire de l’orientation correspondante.
 
-435.111.1
+29
 
-28
+435.111.1
 
 2.6.3 Promotion
 Art. 50 *
-1. MP 1, y compris EC
+1. MP 1 *
 1
-En MP 1, la promotion est régie par l'article 17, alinéas 4 et 5, lettre a de l'or donnance fédérale du 24 juin 2009 sur la maturité professionnelle fédérale
+En MP 1, la promotion est régie par l'article 17, alinéas 4 et 5, lettre a de l'ordonnance fédérale du 24 juin 2009 sur la maturité professionnelle fédérale
 (OMPr)1). *
 2
 
 Les branches comptant pour la promotion sont définies dans le plan d'études
 cadre pour la maturité professionnelle (PEC MP) du SEFRI, édicté le 18 décembre 20122). *
+3–4
+
+…*
+
+Art. 50a * 2. EC avec MP
+1
+La promotion dans les EC avec MP est régie par l'article 17 OMPr. Comptent
+également pour la promotion la branche «domaine de compétences opérationnelles e» et la branche «connaissances professionnelles» (somme des évaluations obtenues lors d'un semestre dans les domaines de compétences opérationnelles b à d). Les notes de bulletin délivrées dans la branche «sport» ainsi
+que dans les branches facultatives ne comptent pas pour la promotion.
+2
+
+Quiconque ne remplit pas les conditions de promotion est promu provisoirement. Cela est possible pour la dernière fois à la fin du cinquième semestre de
+formation.
 3
 
-Les autres branches comptant pour la promotion dans une EC avec MP sont
-définies dans le plan d'études cantonal des écoles de commerce.
+Quiconque ne remplit pas pour la seconde fois les conditions de promotion
+n'est pas promu et doit répéter les deux derniers semestres. Une prolongation
+de l'admission provisoire visée à l'article 45, alinéa 5 n'est pas prise en compte.
 4
 
-Dans les EC avec MP, les notes de bulletin délivrées dans la branche «sport»
-ainsi que dans les branches facultatives ne comptent pas pour la promotion.
+Durant la formation, une seule année scolaire peut être répétée.
+
+5
+
+Quiconque ne remplit pas une nouvelle fois les conditions de promotion est
+exclu des cours.
+6
+
+Dans des cas motivés, la direction d'école peut autoriser des exceptions aux
+alinéas 3 à 5.
 Art. 51 *
-2. MP 2
+3. MP 2 *
 1
 Les élèves doivent, chaque semestre, assister à au moins 80 pour cent des
 cours dans chacune des branches. Le fait de ne pas remplir cette condition revient à ne pas remplir les conditions de promotion. La direction d'école statue
 par voie de décision sur les exceptions. *
+1)
+2)
+
+RS 412.103.1
+https://www.sbfi.admin.ch/sbfi/fr/home/formation/maturite/maturite-professionnelle.html
+
+435.111.1
+
+30
 
 2.6.4 Examen de maturité professionnelle (EMP)
 Art. 52
@@ -1698,16 +1738,6 @@ Art. 52a * Mesures de compensation des inégalités
 La Commission cantonale de maturité professionnelle (CCMP) statue sur les
 demandes d’octroi de mesures visant à compenser les inégalités qui frappent
 les personnes en formation handicapées.
-1)
-2)
-
-RS 412.103.1
-https://www.sbfi.admin.ch/sbfi/fr/home/themes/l-espace-suisse-de-formation/maturite/maturiteprofessionnelle.html
-
-29
-
-435.111.1
-
 2
 
 Les demandes doivent être remises à la CCMP au plus tard trois mois avant
@@ -1720,7 +1750,7 @@ pour les différentes orientations de MP ainsi qu’à la maturité professionne
 multilingue figurent dans le PEC MP. *
 2
 
-Les examens ne sont pas publics. La direction d'école peut édicter une régle mentation dérogatoire pour le TIP. *
+Les examens ne sont pas publics. La direction d'école peut édicter une réglementation dérogatoire pour le TIP. *
 Art. 53a * Prise en compte des acquis
 1
 La CCMP est l’autorité compétente pour accorder les dispenses au sens de
@@ -1729,14 +1759,16 @@ Art. 54
 Examens anticipés
 1
 La CCMP détermine sur proposition des directions d’école les branches qui
-peuvent faire l’objet d’un examen anticipé en vertu de l’article 22, alinéa 2
-OMPr. *
+peuvent faire l’objet d’un examen anticipé en vertu de l’article 22, alinéa 2 OMPr. *
 Art. 55 *
 Evaluation des prestations et établissement des notes
 1
 L'évaluation des prestations et l'établissement des notes sont régis par l'article 16 OMPr.
+
+31
 Art. 56
 
+435.111.1
 …
 
 Art. 57 *
@@ -1751,12 +1783,7 @@ Art. 58 *
 Art. 59
 Délais de conservation des documents *
 1
-Les travaux écrits et les procès-verbaux des examens oraux, les bulletins semestriels et annuels ainsi que le TIP sont conservés par l’école jusqu’à l’expiration du délai de recours ou jusqu’à l’entrée en force de la décision s’il y a eu re cours, mais au moins pendant une année. *
-
-435.111.1
-
-30
-
+Les travaux écrits et les procès-verbaux des examens oraux, les bulletins semestriels et annuels ainsi que le TIP sont conservés par l’école jusqu’à l’expiration du délai de recours ou jusqu’à l’entrée en force de la décision s’il y a eu recours, mais au moins pendant une année. *
 2
 
 Les certificats de maturité professionnelle et les bulletins de notes sont
@@ -1794,16 +1821,16 @@ L’examen peut en règle générale être répété après une année. La CCMP 
 
 …*
 
+435.111.1
+
+32
+
 2.7 Evaluation de la procédure d’admission
 Art. 64
 1
 Après l’examen, les écoles professionnelles mettent à la disposition des
 écoles préparatoires les sujets de l’examen d’admission et les informent après
 le premier semestre sur les résultats des élèves issus de leurs classes. *
-
-31
-
-435.111.1
 
 2.8 Procédure de qualification et certificats
 2.8.1 Procédure de qualification
@@ -1838,6 +1865,11 @@ f
 veille à l’uniformité des critères d’évaluation;
 g * rédige une prise de position à l’intention de la commission d’examen dans
 les cas où un recours a été formé contre une décision d’examen;
+
+33
+
+435.111.1
+
 h * rédige une prise de position à l’intention de l’organe de validation dans les
 cas où un recours a été formé contre l’attestation des acquis délivrée
 dans le cadre de la procédure de validation.
@@ -1846,11 +1878,6 @@ Expert, experte
 1
 L’engagement de l’expert ou de l’experte dépend des instructions de l’expert
 ou de l’experte en chef et du ou de la responsable des examens.
-
-435.111.1
-
-32
-
 2
 
 L’expert ou l’experte consigne ses observations relatives à une formation insuffisante du candidat ou de la candidate ou à l’absence de conditions suffisantes dans l’entreprise formatrice sur le formulaire de notes ou dans un rapport séparé.
@@ -1883,10 +1910,18 @@ Art. 70a * 2. Note d’école
 La note d’école correspond à la moyenne des notes semestrielles obtenues
 dans les domaines d’enseignement «société» et «langue et communication»
 arrondie au point ou au demi-point.
+1)
+
+RS 412.101.241
+
+435.111.1
+
+34
+
 2
 
-Aucune note semestrielle n’est attribuée durant le semestre au cours duquel
-le travail d’approfondissement est réalisé.
+Si les cours de culture générale sont répartis sur toute la durée de la formation professionnelle initiale, aucune note semestrielle n’est attribuée durant le
+semestre au cours duquel le travail d’approfondissement est réalisé. *
 Art. 70b
 
 …
@@ -1895,14 +1930,8 @@ Art. 70c * 4. Examen final
 1
 L’examen final consiste en un examen écrit individuel d’une durée de 120 à
 180 minutes.
-1)
-
-RS 412.101.241
-
-33
 Art. 70d–70i *
 
-435.111.1
 …
 
 2.8.2 Procédure de qualification en cas de formation acquise par des
@@ -1930,6 +1959,11 @@ Conditions d'admission générales
 1
 Les candidats et les candidates doivent justifier des connaissances nécessaires dans la première langue nationale, faute de quoi un examen des
 connaissances linguistiques est exigé.
+
+35
+
+435.111.1
+
 Art. 73
 Compétence
 1
@@ -1942,10 +1976,6 @@ de la formation professionnelle doivent être consultées. *
 
 Les prescriptions en matière de qualité édictées par la Confédération ou les
 prescriptions convenues au niveau intercantonal sont applicables.
-
-435.111.1
-
-34
 
 3 Formation continue
 Art. 74
@@ -1973,6 +2003,10 @@ Art. 75 *
 
 …
 
+435.111.1
+
+36
+
 Art. 76
 
 Formations destinées à un public spécifique conformément à l’article 104, alinéa 1, lettres a, b et c OFOP *
@@ -1980,10 +2014,8 @@ Formations destinées à un public spécifique conformément à l’article 104,
 Sont soutenus par une subvention correspondant au plus à 80 pour cent des
 frais totaux jusqu’à concurrence d’un montant maximal de 200 francs par heure
 de cours de 60 minutes les publics spécifiques suivants: *
-a
-
-personnes défavorisées en matière de formation telles que personnes accédant difficilement à la formation ou présentant des lacunes sur le plan
-des compétences fondamentales;
+a * personnes défavorisées en matière de formation telles que personnes accédant difficilement à la formation ou présentant des lacunes sur le plan
+des compétences de base;
 b * personnes sans première qualification au degré secondaire II et souhaitant en acquérir une;
 c
 personnes en cours d’intégration;
@@ -1994,18 +2026,14 @@ Sont soutenus par une subvention correspondant au plus à 60 pour cent des
 frais totaux jusqu’à concurrence d’un montant maximal de 190 francs par heure
 de cours de 60 minutes les publics spécifiques suivants: *
 a
+b
+c
+d*
 
 personnes diminuées par un handicap, une maladie ou une dépendance;
-
-35
-
-435.111.1
-
-b
 personnes désirant reprendre une activité professionnelle;
-c
 personnes souhaitant se reconvertir;
-d * personnes concernées par de profondes mutations économiques et technologiques, et
+personnes concernées par de profondes mutations économiques et technologiques, et
 e * personnes actives dans la formation continue.
 3
 La Section de la formation continue et de la formation professionnelle supérieure de l’Office des écoles moyennes et de la formation professionnelle peut
@@ -2025,14 +2053,20 @@ l’article 104, alinéa 1, lettre d OFOP
 Les activités concernant les domaines et les contenus suivants donnent droit
 à une subvention:
 a
+b
 
 questions liées au vieillissement, aux générations, à la jeunesse et à la famille,
-b
 compétences de base dans la gestion du quotidien (ménage, santé,
 consommation),
+
+37
+
+435.111.1
+
 c
-conciliation du travail et de la vie privée (work-life-balance),
 d
+
+conciliation du travail et de la vie privée (work-life-balance),
 évolution sociale et répercussions (technologie, économie, migration, valeurs et normes),
 e * échange interculturel et identité culturelle en vue de l’intégration de l’individu dans la société et dans le monde du travail,
 f
@@ -2043,18 +2077,10 @@ h
 éducation politique et participation,
 i
 formation continue pour les activités bénévoles, et
-k
-compétences fondamentales (basic skills) prévues par les plans d’études
-en vigueur pour l’école obligatoire dans les domaines des mathématiques,
-de l’informatique et des langues, y compris les cours de dialecte pour les
-francophones.
-
-435.111.1
-
-36
-
+k * contenus prévus par les plans d’études en vigueur pour l’école obligatoire
+dans les domaines des mathématiques, de l’informatique et des langues,
+y compris les cours de dialecte pour les francophones.
 2
-
 Sont versées une subvention correspondant au plus à 40 pour cent des frais
 ou des subventions forfaitaires par heure de cours de 60 minutes s'élevant aux
 montants suivants: *
@@ -2075,6 +2101,11 @@ Subventions allouées pour des mesures d’atténuation de disparités régional
 Dans les régions à faible densité de population, les formations portant sur des
 thèmes spécifiques sont également subventionnées à partir de six participants
 et participantes. Les cours encouragés qui sont faiblement fréquentés reçoivent une subvention supplémentaire représentant 80 pour cent de l’émolument de cours (EC) conformément au tableau suivant:
+
+435.111.1
+
+38
+
 Nombre de participants
 
 Formations destinées à un
@@ -2117,11 +2148,6 @@ thèmes spécifiques
 
 Sont considérés comme des régions à faible densité de population les arrondissements administratifs du Jura bernois, du Haut-Simmental- Gessenay, de
 Frutigen-Bas-Simmental, d’Interlaken-Oberhasli et de l’Emmental hors agglomération de Berthoud. Le critère déterminant est le lieu de cours. *
-
-37
-
-435.111.1
-
 Art. 79
 1. Subventions au conseil de groupes d’experts et d’organisations
 1
@@ -2130,9 +2156,9 @@ des groupes d’experts appartenant à des organisations actives dans la formati
 en vue du développement de la qualité.
 2
 
-Les conditions suivantes doivent être respectées:
-
 a
+
+Les conditions suivantes doivent être respectées:
 
 le conseiller ou la conseillère est mandatée par le groupement à
 conseiller. Celui-ci négocie avec le conseiller ou la conseillère les objectifs, les contenus, la manière de procéder, les délais et l’honoraire.
@@ -2149,6 +2175,11 @@ processus lui-même.
 La subvention correspond à 80 pour cent des frais d’honoraires jusqu’à
 concurrence de 150 francs par heure de conseil et couvre les frais de transport
 jusqu’à concurrence du tarif de 2 e classe des transports publics.
+
+39
+
+435.111.1
+
 Art. 80
 
 2. Subventions allouées pour la publication d’un programme de
@@ -2156,24 +2187,17 @@ cours régional
 1
 Les institutions qui publient un programme de cours régional peuvent bénéficier d’une participation aux frais d’impression aux conditions suivantes:
 a
-b
-
-c
 
 la page de couverture de la publication montre qu’il s’agit d’un programme
 régional recensant des formations dispensées par plusieurs organisations
 (identité visuelle);
+b
 tous les organismes d'utilité publique qui dispensent des cours dans la région, écoles professsionnelles comprises, ont été invités à insérer leur
 programme de cours pour adultes, ou au moins leur adresse et leurs spécialités, dans la publication. Des preuves de cette invitation doivent être
 fournies. Un programme régional peut également présenter des formations proposées par des entreprises commerciales;
+c
 en règle générale, moins de 60 pour cent des cours figurant dans un programme régional sont proposés par la même organisation responsable;
-
-435.111.1
-
-38
-
 d
-
 la publication contient en règle générale plus de 50 cours et un sommaire
 thématique renvoyant à des numéros de page;
 e
@@ -2196,6 +2220,11 @@ ou des campagnes de sensibilisation. *
 
 Les subventions sont accordées au cas par cas conformément à l’article 131,
 alinéa 1, lettre d OFOP.
+
+435.111.1
+
+40
+
 Art. 81a * Ordre de priorité
 1
 Si les crédits disponibles ne suffisent pas à satisfaire toutes les demandes de
@@ -2216,10 +2245,6 @@ les coûts de l’offre pour le canton.
 Art. 82 *
 
 …
-
-39
-
-435.111.1
 
 Art. 83 *
 Offre élargie
@@ -2247,6 +2272,10 @@ les conseils à des groupes de personnes adressées par les offices régionaux d
 accords contractuels ont été passés;
 d’autres prestations pour le compte de tiers.
 
+41
+
+435.111.1
+
 5 Délégation à des prestataires privés
 5.1 Procédure d’appel d’offres
 Art. 84
@@ -2266,14 +2295,6 @@ Une adjudication intervient en fonction des critères de qualité et de prix.
 
 L’adjudication est notifiée et motivée par écrit. Elle ne peut être attaquée par
 les voies de recours ordinaires.
-
-1)
-
-RSB 731.2
-
-435.111.1
-
-40
 
 6 Autres dispositions régissant le financement
 6.1 Budget et comptes annuels de formations subventionnées
@@ -2300,6 +2321,7 @@ c
 d
 e
 f
+1)
 
 projet du contrat de bail,
 justification des besoins et degré d’occupation des locaux,
@@ -2308,6 +2330,11 @@ plan de situation,
 plan des locaux, et
 nombre de mètres carrés et indication des hauteurs sous plafond pour
 chaque pièce.
+RSB 731.2
+
+435.111.1
+
+42
 
 Art. 87
 Frais du corps enseignant
@@ -2326,24 +2353,18 @@ acomptes aux prestataires de formations subventionnées. *
 6.2 Cantines et internats
 Art. 89
 1
-Afin de décider si une cantine peut être exploitée selon le principe de la cou verture des coûts, les chiffres indicatifs suivants sont recueillis: *
+Afin de décider si une cantine peut être exploitée selon le principe de la couverture des coûts, les chiffres indicatifs suivants sont recueillis: *
 a
-b
-
 coût de la marchandise par rapport au chiffre d’affaires,
+b
 charges de personnel par rapport au chiffre d’affaires, et
-
-41
-
-435.111.1
-
 c * frais de gestion et bénéfice par rapport au chiffre d’affaires.
 2
 La valeur des chiffres indicatifs doit se situer dans les fourchettes usuelles de
 la branche. Les particularités locales peuvent être prises en compte. *
 3
 
-Le calcul du degré de couverture des coûts est réalisé sur la base d’un sché ma prédéfini. *
+Le calcul du degré de couverture des coûts est réalisé sur la base d’un schéma prédéfini. *
 
 6.3 … *
 Art. 90 *
@@ -2368,6 +2389,10 @@ des demandes d'autorisation de former. *
 
 Les frais de repas sont compris dans l’indemnité visée à l’alinéa 1.
 
+43
+
+435.111.1
+
 3
 
 Le remboursement des autres frais est soumis aux dispositions applicables
@@ -2390,11 +2415,6 @@ quatre heures par examen partiel et par examen principal et
 nombre d'heures prévu dans le tableau en annexe 3.
 3
 Les frais de repas sont compris dans l’indemnité visée à l’alinéa 1. *
-
-435.111.1
-
-42
-
 4
 
 Le remboursement des autres frais est soumis aux dispositions applicables
@@ -2425,23 +2445,19 @@ moins. *
 L’indemnité versée aux experts et expertes de MP se monte à 18 francs par
 candidat ou candidate pour les examens oraux de toutes les branches, le montant versé par demi-journée d’examen équivalant à six examens au moins. Le
 montant versé par école équivaut à huit examens au moins. *
+
+435.111.1
+
+44
+
 3
 
 Le président ou la présidente de la commission d’examen ou l’expert principal
 ou l’experte principale peut octroyer une indemnité de 30 francs par heure pour
-les activités des experts et des expertes ou des experts principaux et des ex pertes principales qui dépassent largement les exigences normales, en particulier pour celles liées à une procédure de recours. *
+les activités des experts et des expertes ou des experts principaux et des expertes principales qui dépassent largement les exigences normales, en particulier pour celles liées à une procédure de recours. *
 4
 
 Le remboursement des frais est soumis aux dispositions applicables au personnel du canton.1)
-
-1)
-
-Anciens alinéas 3 à 5
-
-43
-
-435.111.1
-
 5
 
 Si des experts principaux et des expertes principales ainsi que des experts et
@@ -2454,7 +2470,7 @@ l’Office des écoles moyennes et de la formation professionnelle. *
 
 Lors des visites d’examens, les membres de la CCMP ainsi que les experts
 principaux et les expertes principales de MP sont indemnisés selon les dispositions cantonales relatives aux indemnités journalières et de déplacement des
-membres des commissions cantonales.1)
+membres des commissions cantonales.2)
 Art. 93a *
 
 …
@@ -2476,20 +2492,22 @@ Art. 95
 Les indemnités suivantes sont également versées:
 a
 b
+1)
+2)
 
 président ou présidente de la CCMP: 3000 francs par année,
 président ou présidente de la Conférence des écoles professionnelles du
 canton de Berne: 3000 francs par année.
-2
-Une indemnité de 60 francs par heure peut être versée aux experts et expertes ainsi qu'aux experts principaux et expertes principales pour des mandats spéciaux en lien avec la maturité professionnelle. *
-
-1)
-
 Anciens alinéas 3 à 5
+Anciens alinéas 3 à 5
+
+45
 
 435.111.1
 
-44
+2
+
+Une indemnité de 60 francs par heure peut être versée aux experts et expertes ainsi qu'aux experts principaux et expertes principales pour des mandats spéciaux en lien avec la maturité professionnelle. *
 
 7 Dispositions transitoires et dispositions finales
 Art. 96
@@ -2514,7 +2532,7 @@ Entrée en vigueur
 Le tarif d’indemnisation prévu aux articles 91 et 92 s’applique avec effet rétroactif au 1er janvier 2006.
 2
 
-Les dispositions régissant l’admission dans les écoles de maturité professionnelle contenues dans les articles 35 à 49 s’appliquent à partir du 1 er août 2006.
+Les dispositions régissant l’admission dans les écoles de maturité professionnelle contenues dans les articles 35 à 49 s’appliquent à partir du 1er août 2006.
 3
 
 Les autres dispositions de l’ordonnance de Direction entrent en vigueur le 1 er
@@ -2531,19 +2549,20 @@ défini à l'article 50, alinéa 2 ne s'applique pas à ces catégories d'élèv
 
 En cas de répétition, les élèves de la dernière volée ayant débuté la formation
 selon l'ancien droit continuent leur formation selon le nouveau droit. Les modules de formation manquants doivent être rattrapés.
+
+435.111.1
+
+46
+
 3
 
 Les élèves de la dernière volée ayant débuté la formation selon l'ancien droit
 qui échouent à l'examen de diplôme répètent cet examen selon l'ancien droit.
 
-45
-
-435.111.1
-
 T2 Dispositions transitoires de la modification du 18.06.2013 *
 Art. T2-1 *
 1
-Est admis sans examen dans une EMP 2 commerciale au 1 er août 2013
+Est admis sans examen dans une EMP 2 commerciale au 1er août 2013
 quiconque obtient une moyenne d'au moins 4,8 dans le bulletin de 5 e semestre d'une école professionnelle en allemand, français et anglais ainsi
 qu'en économie et société (compte double), et n'a aucune note insuffisante dans ces branches;
 b
@@ -2573,7 +2592,7 @@ T3 Dispositions transitoires de la modification du 12.12.2014 *
 Art. T3-1 *
 1
 L'ancien droit s'applique aux candidats et aux candidates qui ont commencé
-la formation menant à la maturité professionnelle avant le 1 er janvier 2015.
+la formation menant à la maturité professionnelle avant le 1er janvier 2015.
 2
 
 L'examen de maturité professionnelle est répété selon l'ancien droit pour la
@@ -2583,6 +2602,11 @@ dernière fois en 2019.
 En ce qui concerne l'admission sans examen en MP 2 de type «économie »
 selon l'article 46, l'ancien droit s'applique jusqu'au 30 juin 2020 aux personnes
 qui ont obtenu un CFC ou un diplôme de commerce avant 2015.
+
+47
+
+435.111.1
+
 4
 
 Les émoluments pour les filières de formation en école supérieure dont les
@@ -2590,10 +2614,6 @@ cours ont débuté avant le 1er août 2015 sont calculés selon l'ancien droit.
 5
 
 Les émoluments pour les cours préparatoires qui ont débuté avant le 1 er janvier 2015 sont calculés selon l'ancien droit.
-
-435.111.1
-
-46
 
 T4 Dispositions transitoires de la modification du 01.05.2015 *
 Art. T4-1 *
@@ -2626,6 +2646,11 @@ Art. T5-2 * Subventions attribuées aux mesures d’atténuation de disparités
 régionales durant l'année de cours 2020
 1
 Durant l'année de cours 2020, une subvention supplémentaire pour l'émolument de cours (EC) est attribuée, conformément au tableau suivant, aux formations continues proposées en vertu de l'article 78:
+
+435.111.1
+
+48
+
 Nombre de participants et
 participantes
 
@@ -2650,10 +2675,6 @@ thèmes spécifiques
 2
 
 Au surplus, l'article 78 s'applique aussi à l'année de cours 2020.
-
-47
-
-435.111.1
 
 T6 Dispositions transitoires de la modification du 30.03.2021 *
 Art. T6-1 * Subventions attribuées aux formations continues destinées à un
@@ -2687,13 +2708,14 @@ Les montants maximaux par heure de cours ne s’appliquent pas.
 Les subventions définitives qui sont attribuées aux formations continues proposées durant l’année de cours 2022 conformément à l’article 77 et qui sont
 supérieures à 20'000 francs sont calculées sur la base du pourcentage des
 frais en vigueur. Les subventions forfaitaires par heure de cours ne s’appliquent pas.
-3
 
-Le plafond promis pour une subvention attribuée au moment de l’entrée en vigueur de la présente modification est maintenu.
+49
 
 435.111.1
 
-48
+3
+
+Le plafond promis pour une subvention attribuée au moment de l’entrée en vigueur de la présente modification est maintenu.
 
 T6a Dispositions transitoires de la modification du 30.11.2021 *
 Art. T6a-1 *
@@ -2701,15 +2723,34 @@ Art. T6a-1 *
 La modification de l’article 4e s’applique à partir de l’année scolaire 20222023.
 2
 
-Le titre de la sous-section 2.1.3 ainsi que les articles 6 et 6a s’appliquent jus qu’au 31 juillet 2022.
+Le titre de la sous-section 2.1.3 ainsi que les articles 6 et 6a s’appliquent jusqu’au 31 juillet 2022.
+
+T8 Dispositions transitoires de la modification du 15.06.2023 *
+Art. T8-1 *
+1
+La modification de l'article 2a s'applique pour la première fois à compter de
+l'année scolaire 2024-2025.
+2
+
+Les modifications des articles 35 et 45 s'appliquent pour la première fois à
+compter de l'année scolaire 2023-2024.
+3
+
+L'ancien droit s'applique aux personnes qui ont commencé leur formation
+dans une EC avant le 1er août 2023.
+4
+
+La procédure de qualification avec examen final pour la formation d'employée
+ou d'employé de commerce CFC est répétée selon l'ancien droit pour la dernière fois en 2027 s'agissant des personnes qui suivent une formation dans
+une EC sans MP et en 2028 s'agissant des personnes qui suivent une formation dans une EC avec MP.
 
 Berne, le 20 octobre 2016
 
 Le Directeur de l'instruction publique: Pulver
 
-49
-
 435.111.1
+
+50
 
 Tableau des modifications par date de décision
 Décision
@@ -2930,7 +2971,7 @@ abrogé
 11-87
 11-87
 
-435.111.1
+51
 Décision
 27.05.2011
 27.05.2011
@@ -2977,7 +3018,7 @@ Décision
 18.06.2013
 18.06.2013
 
-50
+435.111.1
 Entrée en vigueur
 01.08.2011
 01.08.2011
@@ -3165,7 +3206,7 @@ titre modifié
 13-57
 13-57
 
-51
+435.111.1
 Décision
 18.06.2013
 18.06.2013
@@ -3212,7 +3253,7 @@ Décision
 12.12.2014
 12.12.2014
 
-435.111.1
+52
 Entrée en vigueur
 01.01.2014
 01.01.2014
@@ -3362,241 +3403,6 @@ titre modifié
 13-57
 13-57
 13-57
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-
-435.111.1
-Décision
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-12.12.2014
-
-52
-Entrée en vigueur
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-
-Elément
-
-Modification
-
-Référence ROB
-
-Art. 26
-Art. 29 al. 1
-Art. 33m al. 1
-Art. 33n
-Art. 33r al. 1, e
-Art. 33r al. 1, i
-Titre 2.6.1
-Art. 35 al. 1
-Art. 35 al. 2
-Art. 35 al. 3
-Art. 35 al. 4
-Art. 35a
-Art. 35b
-Art. 36 al. 1
-Art. 37 al. 1
-Art. 37 al. 1, d
-Art. 37 al. 2
-Art. 37 al. 3
-Art. 38 al. 3
-Art. 39
-Art. 40
-Art. 41
-Art. 42
-Art. 43
-Art. 44 al. 2
-Titre 2.6.2
-Art. 46
-Art. 47
-Art. 47 al. 1
-Art. 47 al. 2
-Art. 47a
-Art. 49 al. 1
-Art. 49 al. 2
-Art. 50
-Art. 51
-Art. 52 al. 1, a
-Art. 53
-Art. 54 al. 1
-Art. 55
-Art. 56 al. 2
-Art. 57
-Art. 58
-Art. 60
-Art. 62
-
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-abrogé
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-titre modifié
-abrogé
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-abrogé
-abrogé
-modifié
-
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
-15-8
 15-8
 15-8
 15-8
@@ -3654,6 +3460,241 @@ Décision
 12.12.2014
 12.12.2014
 12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+
+435.111.1
+Entrée en vigueur
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 26
+Art. 29 al. 1
+Art. 33m al. 1
+Art. 33n
+Art. 33r al. 1, e
+Art. 33r al. 1, i
+Titre 2.6.1
+Art. 35 al. 1
+Art. 35 al. 2
+Art. 35 al. 3
+Art. 35 al. 4
+Art. 35a
+Art. 35b
+Art. 36 al. 1
+Art. 37 al. 1
+Art. 37 al. 1, d
+Art. 37 al. 2
+Art. 37 al. 3
+Art. 38 al. 3
+Art. 39
+Art. 40
+Art. 41
+Art. 42
+Art. 43
+Art. 44 al. 2
+Titre 2.6.2
+Art. 46
+Art. 47
+Art. 47 al. 1
+Art. 47 al. 2
+Art. 47a
+Art. 49 al. 1
+Art. 49 al. 2
+Art. 50
+Art. 51
+Art. 52 al. 1, a
+Art. 53
+Art. 54 al. 1
+Art. 55
+Art. 56 al. 2
+Art. 57
+Art. 58
+Art. 60
+Art. 62
+
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+abrogé
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+titre modifié
+abrogé
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+modifié
+
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+
+435.111.1
+Décision
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
 01.05.2015
 01.05.2015
 01.05.2015
@@ -3682,7 +3723,7 @@ Décision
 20.10.2016
 20.10.2016
 
-435.111.1
+54
 Entrée en vigueur
 01.01.2015
 01.01.2015
@@ -3870,7 +3911,7 @@ introduit
 16-066
 16-066
 
-435.111.1
+55
 Décision
 20.10.2016
 20.10.2016
@@ -3917,7 +3958,7 @@ Décision
 30.06.2017
 30.06.2017
 
-54
+435.111.1
 Entrée en vigueur
 01.11.2016
 01.11.2016
@@ -4105,7 +4146,7 @@ modifié
 17-034
 17-034
 
-55
+435.111.1
 Décision
 30.06.2017
 30.06.2017
@@ -4152,7 +4193,7 @@ Décision
 30.06.2017
 30.06.2017
 
-435.111.1
+56
 Entrée en vigueur
 01.08.2017
 01.08.2017
@@ -4340,10 +4381,10 @@ modifié
 17-034
 17-034
 
-435.111.1
+57
 Décision
 
-56
+435.111.1
 
 30.06.2017
 30.06.2017
@@ -4539,10 +4580,10 @@ introduit
 17-034
 17-034
 
-57
+435.111.1
 Décision
 
-435.111.1
+58
 
 30.06.2017
 30.06.2017
@@ -4745,7 +4786,7 @@ modifié
 18-014
 18-014
 
-435.111.1
+59
 Décision
 06.02.2018
 06.02.2018
@@ -4792,7 +4833,7 @@ Décision
 25.01.2019
 25.01.2019
 
-58
+435.111.1
 Entrée en vigueur
 01.02.2018
 01.02.2018
@@ -4980,7 +5021,7 @@ introduit
 19-007
 19-007
 
-59
+435.111.1
 Décision
 25.01.2019
 25.01.2019
@@ -5027,7 +5068,7 @@ Décision
 30.03.2021
 30.03.2021
 
-435.111.1
+60
 Entrée en vigueur
 01.03.2019
 01.03.2019
@@ -5215,7 +5256,7 @@ modifié
 21-032
 21-032
 
-435.111.1
+61
 Décision
 30.03.2021
 30.03.2021
@@ -5259,8 +5300,10 @@ Décision
 22.06.2022
 22.06.2022
 22.06.2022
+15.06.2023
+15.06.2023
 
-60
+435.111.1
 Entrée en vigueur
 01.05.2021
 01.05.2021
@@ -5304,6 +5347,8 @@ Entrée en vigueur
 01.08.2022
 01.08.2022
 01.08.2022
+01.08.2023
+01.08.2023
 
 Elément
 
@@ -5353,6 +5398,8 @@ Art. 35b al. 1, 2
 Art. 35b al. 2
 Art. 59a
 Art. 59a al. 1
+Art. 2a al. 1, d
+Titre 2.3.1a
 
 modifié
 modifié
@@ -5396,6 +5443,8 @@ introduit
 modifié
 titre modifié
 modifié
+abrogé
+introduit
 
 21-032
 21-032
@@ -5439,8 +5488,180 @@ modifié
 22-061
 22-061
 22-061
+23-034
+23-034
 
-61
+435.111.1
+Décision
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+
+62
+Entrée en vigueur
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 9 al. 1, g
+Art. 9 al. 1, l
+Titre 2.3.1
+Titre 2.3.2
+Titre 2.3.3
+Art. 21f
+Art. 21g
+Art. 29 al. 1
+Art. 29 al. 2
+Art. 29 al. 3
+Art. 32 al. 1, b
+Art. 32 al. 1, c
+Art. 35 al. 1, a
+Art. 35 al. 1, b1
+Art. 35 al. 1, c
+Art. 45
+Art. 45 al. 3
+Art. 45 al. 4
+Art. 45 al. 5
+Art. 50
+Art. 50 al. 1
+Art. 50 al. 2
+Art. 50 al. 3
+Art. 50 al. 4
+Art. 50a
+Art. 51
+Art. 70a al. 2
+Art. 76 al. 1, a
+Art. 77 al. 1, k
+Titre T8
+Art. T8-1
+
+modifié
+modifié
+abrogé
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+titre modifié
+introduit
+introduit
+introduit
+titre modifié
+modifié
+modifié
+abrogé
+abrogé
+introduit
+titre modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+
+63
 
 435.111.1
 
@@ -5462,6 +5683,7 @@ Art. 2 al. 1, a1
 Art. 2 al. 1, a1
 Art. 2 al. 1, a2
 Art. 2a
+Art. 2a al. 1, d
 Art. 2a al. 1, d
 Art. 2a al. 1, d
 Art. 2a al. 1, e
@@ -5489,7 +5711,6 @@ Art. 3 al. 1, e
 Art. 3 al. 1, e
 Art. 3 al. 1, e
 Art. 3 al. 1, f
-Art. 3 al. 1, f
 
 06.04.2006
 12.12.2014
@@ -5506,6 +5727,7 @@ Art. 3 al. 1, f
 20.10.2016
 30.06.2017
 25.01.2019
+15.06.2023
 25.01.2019
 25.01.2019
 30.06.2017
@@ -5531,7 +5753,6 @@ Art. 3 al. 1, f
 30.06.2017
 25.01.2019
 20.10.2016
-25.01.2019
 
 Entrée en vigueur
 01.01.2006
@@ -5549,6 +5770,7 @@ Entrée en vigueur
 01.11.2016
 01.08.2017
 01.03.2019
+01.08.2023
 01.03.2019
 01.03.2019
 01.08.2017
@@ -5574,7 +5796,6 @@ Entrée en vigueur
 01.08.2017
 01.03.2019
 01.11.2016
-01.03.2019
 
 Modification
 
@@ -5595,6 +5816,7 @@ introduit
 introduit
 modifié
 modifié
+abrogé
 modifié
 abrogé
 modifié
@@ -5620,7 +5842,6 @@ modifié
 modifié
 modifié
 modifié
-abrogé
 
 06-45
 15-8
@@ -5637,6 +5858,7 @@ abrogé
 16-066
 17-034
 19-007
+23-034
 19-007
 19-007
 17-034
@@ -5662,16 +5884,16 @@ abrogé
 17-034
 19-007
 16-066
-19-007
 
 435.111.1
 
-62
+64
 
 Elément
 
 Décision
 
+Art. 3 al. 1, f
 Art. 3 al. 2
 Art. 3 al. 2
 Art. 3 al. 3
@@ -5715,8 +5937,8 @@ Art. 4c al. 2
 Titre 2.1.2
 Art. 4d
 Art. 4d al. 2
-Art. 4d al. 2
 
+25.01.2019
 01.05.2015
 20.10.2016
 01.05.2015
@@ -5760,9 +5982,9 @@ Art. 4d al. 2
 12.12.2014
 12.12.2014
 25.01.2019
-30.11.2021
 
 Entrée en vigueur
+01.03.2019
 01.07.2015
 01.11.2016
 01.07.2015
@@ -5806,12 +6028,12 @@ Entrée en vigueur
 01.01.2015
 01.01.2015
 01.03.2019
-01.01.2022
 
 Modification
 
 Référence ROB
 
+abrogé
 modifié
 abrogé
 modifié
@@ -5855,8 +6077,8 @@ modifié
 introduit
 introduit
 modifié
-modifié
 
+19-007
 15-39
 16-066
 15-39
@@ -5900,9 +6122,8 @@ modifié
 15-8
 15-8
 19-007
-22-030
 
-63
+65
 
 435.111.1
 
@@ -5910,6 +6131,7 @@ Elément
 
 Décision
 
+Art. 4d al. 2
 Art. 4d al. 2, a
 Art. 4d al. 2, b
 Art. 4d al. 2, c
@@ -5946,17 +6168,17 @@ Art. 6a
 Art. 6a al. 2
 Art. 7 al. 1
 Art. 8
+Titre 2.3.1a
 Art. 9 al. 1, b
 Art. 9 al. 1, b
 Art. 9 al. 1, g
+Art. 9 al. 1, g
+Art. 9 al. 1, l
 Art. 9 al. 1, p
-Art. 9 al. 1, p
-Art. 9 al. 1, t1
-Art. 9 al. 4
-Art. 9 al. 4
 
 30.11.2021
 30.11.2021
+30.11.2021
 20.10.2016
 30.11.2021
 30.11.2021
@@ -5991,18 +6213,18 @@ Art. 9 al. 4
 20.10.2016
 30.03.2021
 27.05.2011
+15.06.2023
 27.05.2011
 30.03.2021
 27.05.2011
+15.06.2023
+15.06.2023
 27.05.2011
-30.06.2017
-30.06.2017
-27.05.2011
-12.12.2014
 
 Entrée en vigueur
 01.01.2022
 01.01.2022
+01.01.2022
 01.11.2016
 01.01.2022
 01.01.2022
@@ -6037,33 +6259,33 @@ Entrée en vigueur
 01.11.2016
 01.05.2021
 01.08.2011
+01.08.2023
 01.08.2011
 01.05.2021
 01.08.2011
+01.08.2023
+01.08.2023
 01.08.2011
-01.08.2017
-01.08.2017
-01.08.2011
-01.01.2015
 
 Modification
 
 Référence ROB
 
+modifié
 abrogé
 abrogé
 modifié
 abrogé
 abrogé
+modifié
+abrogé
+introduit
 modifié
 abrogé
 introduit
 modifié
 abrogé
 introduit
-modifié
-abrogé
-introduit
 abrogé
 modifié
 introduit
@@ -6086,17 +6308,17 @@ abrogé
 modifié
 modifié
 abrogé
-modifié
-modifié
-modifié
-modifié
-abrogé
 introduit
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 
 22-030
 22-030
+22-030
 16-066
 22-030
 22-030
@@ -6131,23 +6353,26 @@ modifié
 16-066
 21-032
 11-87
+23-034
 11-87
 21-032
 11-87
+23-034
+23-034
 11-87
-17-034
-17-034
-11-87
-15-8
 
 435.111.1
 
-64
+66
 
 Elément
 
 Décision
 
+Art. 9 al. 1, p
+Art. 9 al. 1, t1
+Art. 9 al. 4
+Art. 9 al. 4
 Art. 9 al. 5
 Art. 10 al. 2
 Art. 10a
@@ -6174,6 +6399,8 @@ Art. 21 al. 2
 Art. 21 al. 3
 Art. 21 al. 4
 Titre 2.3.1
+Titre 2.3.1
+Titre 2.3.2
 Art. 21a
 Art. 21a al. 1
 Art. 21a al. 1
@@ -6186,13 +6413,11 @@ Art. 21d al. 4
 Art. 21e
 Art. 21e al. 1
 Art. 21e al. 2
-Art. 21e al. 3
-Titre 2.4
-Art. 22
-Art. 22 al. 1
-Art. 22 al. 1
-Art. 22 al. 1, a
 
+30.06.2017
+30.06.2017
+27.05.2011
+12.12.2014
 12.12.2014
 30.03.2021
 27.05.2008
@@ -6219,6 +6444,8 @@ Art. 22 al. 1, a
 30.03.2021
 30.06.2017
 12.12.2014
+15.06.2023
+15.06.2023
 12.12.2014
 30.06.2017
 06.02.2018
@@ -6231,14 +6458,12 @@ Art. 22 al. 1, a
 12.12.2014
 30.06.2017
 30.06.2017
-30.06.2017
-12.12.2014
-12.12.2014
-30.06.2017
-22.06.2022
-30.06.2017
 
 Entrée en vigueur
+01.08.2017
+01.08.2017
+01.08.2011
+01.01.2015
 01.01.2015
 01.05.2021
 01.08.2008
@@ -6265,6 +6490,8 @@ Entrée en vigueur
 01.05.2021
 01.08.2017
 01.01.2015
+01.08.2023
+01.08.2023
 01.01.2015
 01.08.2017
 01.02.2018
@@ -6277,17 +6504,15 @@ Entrée en vigueur
 01.01.2015
 01.08.2017
 01.08.2017
-01.08.2017
-01.01.2015
-01.01.2015
-01.08.2017
-01.08.2022
-01.08.2017
 
 Modification
 
 Référence ROB
 
+abrogé
+introduit
+modifié
+modifié
 introduit
 modifié
 introduit
@@ -6314,25 +6539,25 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
+abrogé
 introduit
 introduit
 modifié
+modifié
+modifié
+modifié
 introduit
 introduit
+introduit
+introduit
+introduit
 modifié
-titre modifié
-modifié
-modifié
-modifié
+introduit
 
+17-034
+17-034
+11-87
+15-8
 15-8
 21-032
 08-65
@@ -6359,6 +6584,8 @@ modifié
 21-032
 17-034
 15-8
+23-034
+23-034
 15-8
 17-034
 18-014
@@ -6371,14 +6598,8 @@ modifié
 15-8
 17-034
 17-034
-17-034
-15-8
-15-8
-17-034
-22-061
-17-034
 
-65
+67
 
 435.111.1
 
@@ -6390,6 +6611,15 @@ Modification
 
 Référence ROB
 
+30.06.2017
+15.06.2023
+15.06.2023
+15.06.2023
+12.12.2014
+12.12.2014
+30.06.2017
+22.06.2022
+30.06.2017
 30.06.2017
 22.06.2022
 30.06.2017
@@ -6410,6 +6640,15 @@ Référence ROB
 
 Entrée en vigueur
 01.08.2017
+01.08.2023
+01.08.2023
+01.08.2023
+01.01.2015
+01.01.2015
+01.08.2017
+01.08.2022
+01.08.2017
+01.08.2017
 01.08.2022
 01.08.2017
 01.08.2008
@@ -6427,6 +6666,15 @@ Entrée en vigueur
 01.02.2018
 01.02.2018
 
+Art. 21e al. 3
+Titre 2.3.3
+Art. 21f
+Art. 21g
+Titre 2.4
+Art. 22
+Art. 22 al. 1
+Art. 22 al. 1
+Art. 22 al. 1, a
 Art. 22 al. 1, b
 Art. 22 al. 1, b
 Art. 22 al. 2
@@ -6459,16 +6707,16 @@ Art. 25 al. 2
 Art. 26
 Art. 27 al. 1
 Art. 27 al. 1
-Art. 27 al. 2
-Art. 27 al. 3
-Art. 28 al. 1
-Art. 28 al. 1
-Art. 29
-Art. 29 al. 1
-Art. 32 al. 1
-Art. 32 al. 1, a
-Art. 32 al. 1, b
 
+introduit
+introduit
+introduit
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -6487,6 +6735,15 @@ modifié
 modifié
 introduit
 
+17-034
+23-034
+23-034
+23-034
+15-8
+15-8
+17-034
+22-061
+17-034
 17-034
 22-061
 17-034
@@ -6532,15 +6789,6 @@ introduit
 12.12.2014
 27.05.2011
 30.06.2017
-30.06.2017
-30.06.2017
-18.06.2013
-30.06.2017
-27.05.2011
-12.12.2014
-27.05.2011
-18.06.2013
-27.05.2011
 
 01.02.2018
 01.03.2019
@@ -6553,15 +6801,6 @@ introduit
 01.01.2015
 01.08.2011
 01.08.2017
-01.08.2017
-01.08.2017
-01.08.2013
-01.08.2017
-01.08.2011
-01.01.2015
-01.08.2011
-01.08.2013
-01.08.2011
 
 introduit
 modifié
@@ -6574,15 +6813,6 @@ introduit
 abrogé
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 
 18-014
 19-007
@@ -6595,24 +6825,29 @@ modifié
 15-8
 11-87
 17-034
-17-034
-17-034
-13-57
-17-034
-11-87
-15-8
-11-87
-13-57
-11-87
 
 435.111.1
 
-66
+68
 
 Elément
 
 Décision
 
+Art. 27 al. 2
+Art. 27 al. 3
+Art. 28 al. 1
+Art. 28 al. 1
+Art. 29
+Art. 29 al. 1
+Art. 29 al. 1
+Art. 29 al. 2
+Art. 29 al. 3
+Art. 32 al. 1
+Art. 32 al. 1, a
+Art. 32 al. 1, b
+Art. 32 al. 1, b
+Art. 32 al. 1, c
 Art. 33 al. 2
 Titre 2.4.3
 Art. 33a
@@ -6643,21 +6878,21 @@ Art. 33n al. 3
 Art. 33o
 Art. 33o al. 1
 Art. 33p
-Art. 33p al. 1
-Art. 33q
-Art. 33r
-Art. 33r al. 1, e
-Art. 33r al. 1, i
-Art. 33s
-Art. 33t
-Titre 2.5
-Art. 34
-Art. 34 al. 2
-Art. 34 al. 3
-Titre 2.6.1
-Art. 35
-Art. 35 al. 1
 
+30.06.2017
+30.06.2017
+18.06.2013
+30.06.2017
+27.05.2011
+12.12.2014
+15.06.2023
+15.06.2023
+15.06.2023
+27.05.2011
+18.06.2013
+27.05.2011
+15.06.2023
+15.06.2023
 27.05.2011
 18.06.2013
 18.06.2013
@@ -6688,22 +6923,22 @@ Art. 35 al. 1
 18.06.2013
 30.06.2017
 18.06.2013
-30.06.2017
-18.06.2013
-18.06.2013
-12.12.2014
-12.12.2014
-18.06.2013
-18.06.2013
-30.06.2017
-30.06.2017
-27.05.2011
-15.01.2008
-12.12.2014
-25.01.2019
-12.12.2014
 
 Entrée en vigueur
+01.08.2017
+01.08.2017
+01.08.2013
+01.08.2017
+01.08.2011
+01.01.2015
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2011
+01.08.2013
+01.08.2011
+01.08.2023
+01.08.2023
 01.08.2011
 01.08.2014
 01.08.2014
@@ -6734,26 +6969,26 @@ Entrée en vigueur
 01.08.2013
 01.08.2017
 01.08.2013
-01.08.2017
-01.08.2013
-01.08.2013
-01.01.2015
-01.01.2015
-01.08.2013
-01.08.2013
-01.08.2017
-01.08.2017
-01.08.2011
-01.03.2008
-01.01.2015
-01.03.2019
-01.01.2015
 
 Modification
 
 Référence ROB
 
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
 abrogé
 abrogé
@@ -6783,21 +7018,21 @@ modifié
 introduit
 modifié
 introduit
-modifié
-introduit
-introduit
-modifié
-modifié
-introduit
-introduit
-abrogé
-abrogé
-abrogé
-introduit
-modifié
-titre modifié
-modifié
 
+17-034
+17-034
+13-57
+17-034
+11-87
+15-8
+23-034
+23-034
+23-034
+11-87
+13-57
+11-87
+23-034
+23-034
 11-87
 13-57
 13-57
@@ -6828,22 +7063,8 @@ modifié
 13-57
 17-034
 13-57
-17-034
-13-57
-13-57
-15-8
-15-8
-13-57
-13-57
-17-034
-17-034
-11-87
-08-13
-15-8
-19-007
-15-8
 
-67
+69
 
 435.111.1
 
@@ -6851,8 +7072,23 @@ Elément
 
 Décision
 
+Art. 33p al. 1
+Art. 33q
+Art. 33r
+Art. 33r al. 1, e
+Art. 33r al. 1, i
+Art. 33s
+Art. 33t
+Titre 2.5
+Art. 34
+Art. 34 al. 2
+Art. 34 al. 3
+Titre 2.6.1
+Art. 35
 Art. 35 al. 1
 Art. 35 al. 1
+Art. 35 al. 1
+Art. 35 al. 1, a
 Art. 35 al. 1, a
 Art. 35 al. 1, a
 Art. 35 al. 1, a
@@ -6861,6 +7097,8 @@ Art. 35 al. 1, b
 Art. 35 al. 1, b
 Art. 35 al. 1, b1
 Art. 35 al. 1, b1
+Art. 35 al. 1, b1
+Art. 35 al. 1, c
 Art. 35 al. 1, c
 Art. 35 al. 2
 Art. 35 al. 2
@@ -6878,6 +7116,239 @@ Art. 35b al. 1, 1
 Art. 35b al. 1, 2
 Art. 35b al. 2
 Art. 35b al. 2
+
+30.06.2017
+18.06.2013
+18.06.2013
+12.12.2014
+12.12.2014
+18.06.2013
+18.06.2013
+30.06.2017
+30.06.2017
+27.05.2011
+15.01.2008
+12.12.2014
+25.01.2019
+12.12.2014
+30.06.2017
+25.01.2019
+18.06.2013
+30.06.2017
+25.01.2019
+15.06.2023
+27.05.2008
+30.06.2017
+22.06.2022
+30.06.2017
+25.01.2019
+15.06.2023
+27.05.2008
+15.06.2023
+12.12.2014
+30.06.2017
+12.12.2014
+12.12.2014
+30.06.2017
+25.01.2019
+12.12.2014
+25.01.2019
+30.06.2017
+12.12.2014
+30.06.2017
+22.06.2022
+22.06.2022
+22.06.2022
+30.06.2017
+22.06.2022
+
+Entrée en vigueur
+01.08.2017
+01.08.2013
+01.08.2013
+01.01.2015
+01.01.2015
+01.08.2013
+01.08.2013
+01.08.2017
+01.08.2017
+01.08.2011
+01.03.2008
+01.01.2015
+01.03.2019
+01.01.2015
+01.08.2017
+01.03.2019
+01.08.2013
+01.08.2017
+01.03.2019
+01.08.2023
+01.08.2008
+01.08.2017
+01.08.2022
+01.08.2017
+01.03.2019
+01.08.2023
+01.08.2008
+01.08.2023
+01.01.2015
+01.08.2017
+01.01.2015
+01.01.2015
+01.08.2017
+01.03.2019
+01.01.2015
+01.03.2019
+01.08.2017
+01.01.2015
+01.08.2017
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2017
+01.08.2022
+
+Modification
+
+Référence ROB
+
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+abrogé
+abrogé
+abrogé
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+
+17-034
+13-57
+13-57
+15-8
+15-8
+13-57
+13-57
+17-034
+17-034
+11-87
+08-13
+15-8
+19-007
+15-8
+17-034
+19-007
+13-57
+17-034
+19-007
+23-034
+08-65
+17-034
+22-061
+17-034
+19-007
+23-034
+08-65
+23-034
+15-8
+17-034
+15-8
+15-8
+17-034
+19-007
+15-8
+19-007
+17-034
+15-8
+17-034
+22-061
+22-061
+22-061
+17-034
+22-061
+
+435.111.1
+
+70
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+25.01.2019
+12.12.2014
+12.12.2014
+30.06.2017
+12.12.2014
+12.12.2014
+30.06.2017
+12.12.2014
+30.06.2017
+30.06.2017
+12.12.2014
+12.12.2014
+06.02.2018
+12.12.2014
+06.02.2018
+06.02.2018
+
+Entrée en vigueur
+01.03.2019
+01.01.2015
+01.01.2015
+01.08.2017
+01.01.2015
+01.01.2015
+01.08.2017
+01.01.2015
+01.08.2017
+01.08.2017
+01.01.2015
+01.01.2015
+01.02.2018
+01.01.2015
+01.02.2018
+01.02.2018
+
 Art. 35c
 Art. 36 al. 1
 Art. 37 al. 1
@@ -6893,201 +7364,6 @@ Art. 39
 Art. 39 al. 1
 Art. 40
 Art. 40 al. 1
-
-30.06.2017
-25.01.2019
-18.06.2013
-30.06.2017
-25.01.2019
-27.05.2008
-30.06.2017
-22.06.2022
-30.06.2017
-25.01.2019
-27.05.2008
-12.12.2014
-30.06.2017
-12.12.2014
-12.12.2014
-30.06.2017
-25.01.2019
-12.12.2014
-25.01.2019
-30.06.2017
-12.12.2014
-30.06.2017
-22.06.2022
-22.06.2022
-22.06.2022
-30.06.2017
-22.06.2022
-25.01.2019
-12.12.2014
-12.12.2014
-30.06.2017
-12.12.2014
-12.12.2014
-30.06.2017
-12.12.2014
-30.06.2017
-30.06.2017
-12.12.2014
-12.12.2014
-06.02.2018
-12.12.2014
-06.02.2018
-
-Entrée en vigueur
-01.08.2017
-01.03.2019
-01.08.2013
-01.08.2017
-01.03.2019
-01.08.2008
-01.08.2017
-01.08.2022
-01.08.2017
-01.03.2019
-01.08.2008
-01.01.2015
-01.08.2017
-01.01.2015
-01.01.2015
-01.08.2017
-01.03.2019
-01.01.2015
-01.03.2019
-01.08.2017
-01.01.2015
-01.08.2017
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2017
-01.08.2022
-01.03.2019
-01.01.2015
-01.01.2015
-01.08.2017
-01.01.2015
-01.01.2015
-01.08.2017
-01.01.2015
-01.08.2017
-01.08.2017
-01.01.2015
-01.01.2015
-01.02.2018
-01.01.2015
-01.02.2018
-
-Modification
-
-Référence ROB
-
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-abrogé
-introduit
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-
-17-034
-19-007
-13-57
-17-034
-19-007
-08-65
-17-034
-22-061
-17-034
-19-007
-08-65
-15-8
-17-034
-15-8
-15-8
-17-034
-19-007
-15-8
-19-007
-17-034
-15-8
-17-034
-22-061
-22-061
-22-061
-17-034
-22-061
-19-007
-15-8
-15-8
-17-034
-15-8
-15-8
-17-034
-15-8
-17-034
-17-034
-15-8
-15-8
-18-014
-15-8
-18-014
-
-435.111.1
-
-68
-
-Elément
-
-Décision
-
-Modification
-
-Référence ROB
-
-06.02.2018
-
-Entrée en vigueur
-01.02.2018
-
 Art. 40 al. 1, Tableau, "Première
 langue nationale"
 Art. 40 al. 1, Tableau, "Durée de
@@ -7107,11 +7383,187 @@ Art. 42 al. 2
 Art. 43
 Art. 44 al. 1
 Art. 44 al. 2
+Art. 45
 Art. 45 al. 1
 Art. 45 al. 2
 Art. 45 al. 2
 Art. 45 al. 2, a
+
+introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+renommé
+
+19-007
+15-8
+15-8
+17-034
+15-8
+15-8
+17-034
+15-8
+17-034
+17-034
+15-8
+15-8
+18-014
+15-8
+18-014
+18-014
+
+06.02.2018
+
+01.02.2018
+
+renommé
+
+18-014
+
+06.02.2018
+
+01.02.2018
+
+introduit
+
+18-014
+
+06.02.2018
+
+01.02.2018
+
+renommé
+
+18-014
+
+06.02.2018
+25.01.2019
+30.06.2017
+12.12.2014
+30.06.2017
+
+01.02.2018
+01.03.2019
+01.08.2017
+01.01.2015
+01.08.2017
+
+introduit
+modifié
+modifié
+modifié
+abrogé
+
+18-014
+19-007
+17-034
+15-8
+17-034
+
+12.12.2014
+30.06.2017
+12.12.2014
+30.06.2017
+12.12.2014
+15.06.2023
+30.06.2017
+01.05.2015
+25.01.2019
+25.01.2019
+
+01.01.2015
+01.08.2017
+01.01.2015
+01.08.2017
+01.01.2015
+01.08.2023
+01.08.2017
+01.07.2015
+01.03.2019
+01.03.2019
+
+modifié
+modifié
+abrogé
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+
+15-8
+17-034
+15-8
+17-034
+15-8
+23-034
+17-034
+15-39
+19-007
+19-007
+
+71
+
+435.111.1
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+25.01.2019
+15.06.2023
+15.06.2023
+15.06.2023
+12.12.2014
+30.06.2017
+12.12.2014
+30.06.2017
+06.02.2018
+30.06.2017
+30.06.2017
+12.12.2014
+12.12.2014
+12.12.2014
+30.06.2017
+
+Entrée en vigueur
+01.03.2019
+01.08.2023
+01.08.2023
+01.08.2023
+01.01.2015
+01.08.2017
+01.01.2015
+01.08.2017
+01.02.2018
+01.08.2017
+01.08.2017
+01.01.2015
+01.01.2015
+01.01.2015
+01.08.2017
+
 Art. 45 al. 2, b
+Art. 45 al. 3
+Art. 45 al. 4
+Art. 45 al. 5
 Titre 2.6.2
 Titre 2.6.2
 Art. 46
@@ -7125,182 +7577,6 @@ Art. 47 al. 2
 Art. 47 al. 2, Tableau, "Education
 visuelle et manuelle"
 Art. 47 al. 3
-
-renommé
-
-18-014
-
-06.02.2018
-
-01.02.2018
-
-renommé
-
-18-014
-
-06.02.2018
-
-01.02.2018
-
-introduit
-
-18-014
-
-06.02.2018
-
-01.02.2018
-
-renommé
-
-18-014
-
-06.02.2018
-25.01.2019
-30.06.2017
-12.12.2014
-30.06.2017
-
-01.02.2018
-01.03.2019
-01.08.2017
-01.01.2015
-01.08.2017
-
-introduit
-modifié
-modifié
-modifié
-abrogé
-
-18-014
-19-007
-17-034
-15-8
-17-034
-
-12.12.2014
-30.06.2017
-12.12.2014
-30.06.2017
-12.12.2014
-30.06.2017
-01.05.2015
-25.01.2019
-25.01.2019
-25.01.2019
-12.12.2014
-30.06.2017
-12.12.2014
-30.06.2017
-06.02.2018
-30.06.2017
-30.06.2017
-12.12.2014
-12.12.2014
-12.12.2014
-30.06.2017
-
-01.01.2015
-01.08.2017
-01.01.2015
-01.08.2017
-01.01.2015
-01.08.2017
-01.07.2015
-01.03.2019
-01.03.2019
-01.03.2019
-01.01.2015
-01.08.2017
-01.01.2015
-01.08.2017
-01.02.2018
-01.08.2017
-01.08.2017
-01.01.2015
-01.01.2015
-01.01.2015
-01.08.2017
-
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-abrogé
-modifié
-abrogé
-
-15-8
-17-034
-15-8
-17-034
-15-8
-17-034
-15-39
-19-007
-19-007
-19-007
-15-8
-17-034
-15-8
-17-034
-18-014
-17-034
-17-034
-15-8
-15-8
-15-8
-17-034
-
-06.03.2007
-
-01.04.2007
-
-introduit
-
-07-38
-
-69
-
-435.111.1
-
-Elément
-
-Décision
-
-Modification
-
-Référence ROB
-
-30.06.2017
-30.06.2017
-06.02.2018
-12.12.2014
-30.06.2017
-30.06.2017
-
-Entrée en vigueur
-01.08.2017
-01.08.2017
-01.02.2018
-01.01.2015
-01.08.2017
-01.08.2017
-
 Art. 47 al. 3
 Art. 47 al. 4
 Art. 47 al. 5
@@ -7318,8 +7594,148 @@ Art. 49 al. 1
 Art. 49 al. 2
 Art. 49a
 Art. 50
+Art. 50
+Art. 50 al. 1
 Art. 50 al. 1
 Art. 50 al. 2
+Art. 50 al. 2
+Art. 50 al. 3
+
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+abrogé
+modifié
+abrogé
+
+19-007
+23-034
+23-034
+23-034
+15-8
+17-034
+15-8
+17-034
+18-014
+17-034
+17-034
+15-8
+15-8
+15-8
+17-034
+
+06.03.2007
+30.06.2017
+30.06.2017
+06.02.2018
+12.12.2014
+30.06.2017
+30.06.2017
+
+01.04.2007
+01.08.2017
+01.08.2017
+01.02.2018
+01.01.2015
+01.08.2017
+01.08.2017
+
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+renommé
+
+07-38
+17-034
+17-034
+18-014
+15-8
+17-034
+17-034
+
+30.06.2017
+
+01.08.2017
+
+renommé
+
+17-034
+
+30.06.2017
+06.03.2007
+12.12.2014
+12.12.2014
+30.06.2017
+12.12.2014
+15.06.2023
+06.02.2018
+15.06.2023
+30.06.2017
+15.06.2023
+15.06.2023
+
+01.08.2017
+01.04.2007
+01.01.2015
+01.01.2015
+01.08.2017
+01.01.2015
+01.08.2023
+01.02.2018
+01.08.2023
+01.08.2017
+01.08.2023
+01.08.2023
+
+modifié
+abrogé
+modifié
+modifié
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+
+17-034
+07-38
+15-8
+15-8
+17-034
+15-8
+23-034
+18-014
+23-034
+17-034
+23-034
+23-034
+
+435.111.1
+
+72
+
+Elément
+
+Décision
+
+Art. 50 al. 4
+Art. 50a
+Art. 51
 Art. 51
 Art. 51 al. 1
 Art. 52 al. 1, a
@@ -7343,38 +7759,29 @@ Art. 59 al. 1
 Art. 59 al. 1
 Art. 59 al. 2
 Art. 59 al. 2
+Art. 59 al. 2
+Art. 59 al. 2, a
+Art. 59 al. 2, a
+Art. 59 al. 2, b
+Art. 59 al. 2, b
+Art. 59 al. 2, c
+Art. 59 al. 2, c
+Art. 59a
+Art. 59a
+Art. 59a al. 1
+Art. 59a al. 1
+Art. 60
+Art. 62
+Art. 62
+Art. 62 al. 1
+Art. 63 al. 1
+Art. 63 al. 2
+Art. 63 al. 3
 
-modifié
-introduit
-introduit
-introduit
-modifié
-renommé
-
-17-034
-17-034
-18-014
-15-8
-17-034
-17-034
-
-30.06.2017
-
-01.08.2017
-
-renommé
-
-17-034
-
-30.06.2017
-06.03.2007
+15.06.2023
+15.06.2023
 12.12.2014
-12.12.2014
-30.06.2017
-12.12.2014
-06.02.2018
-30.06.2017
-12.12.2014
+15.06.2023
 30.06.2017
 18.06.2013
 12.12.2014
@@ -7397,16 +7804,30 @@ renommé
 25.01.2019
 30.06.2017
 06.02.2018
+25.01.2019
+06.02.2018
+25.01.2019
+06.02.2018
+25.01.2019
+06.02.2018
+25.01.2019
+30.06.2017
+22.06.2022
+30.03.2021
+22.06.2022
+12.12.2014
+12.12.2014
+30.06.2017
+30.06.2017
+12.12.2014
+30.06.2017
+12.12.2014
 
-01.08.2017
-01.04.2007
+Entrée en vigueur
+01.08.2023
+01.08.2023
 01.01.2015
-01.01.2015
-01.08.2017
-01.01.2015
-01.02.2018
-01.08.2017
-01.01.2015
+01.08.2023
 01.08.2017
 01.08.2013
 01.01.2015
@@ -7429,16 +7850,33 @@ renommé
 01.03.2019
 01.08.2017
 01.02.2018
+01.03.2019
+01.02.2018
+01.03.2019
+01.02.2018
+01.03.2019
+01.02.2018
+01.03.2019
+01.08.2017
+01.08.2022
+01.05.2021
+01.08.2022
+01.01.2015
+01.01.2015
+01.08.2017
+01.08.2017
+01.01.2015
+01.08.2017
+01.01.2015
 
-modifié
+Modification
+
+Référence ROB
+
 abrogé
-modifié
-modifié
 introduit
 modifié
-modifié
-modifié
-modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -7461,16 +7899,29 @@ modifié
 modifié
 introduit
 modifié
+modifié
+introduit
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+introduit
+titre modifié
+modifié
+modifié
+abrogé
+modifié
+titre modifié
+modifié
+modifié
+modifié
+abrogé
 
-17-034
-07-38
+23-034
+23-034
 15-8
-15-8
-17-034
-15-8
-18-014
-17-034
-15-8
+23-034
 17-034
 13-57
 15-8
@@ -7493,33 +7944,33 @@ modifié
 19-007
 17-034
 18-014
+19-007
+18-014
+19-007
+18-014
+19-007
+18-014
+19-007
+17-034
+22-061
+21-032
+22-061
+15-8
+15-8
+17-034
+17-034
+15-8
+17-034
+15-8
+
+73
 
 435.111.1
-
-70
 
 Elément
 
 Décision
 
-Art. 59 al. 2
-Art. 59 al. 2, a
-Art. 59 al. 2, a
-Art. 59 al. 2, b
-Art. 59 al. 2, b
-Art. 59 al. 2, c
-Art. 59 al. 2, c
-Art. 59a
-Art. 59a
-Art. 59a al. 1
-Art. 59a al. 1
-Art. 60
-Art. 62
-Art. 62
-Art. 62 al. 1
-Art. 63 al. 1
-Art. 63 al. 2
-Art. 63 al. 3
 Art. 64 al. 1
 Art. 65 al. 1
 Art. 65 al. 1, b
@@ -7533,6 +7984,7 @@ Art. 67 al. 3
 Art. 70
 Art. 70 al. 1
 Art. 70a
+Art. 70a al. 2
 Art. 70b al. 1
 Art. 70c
 Art. 70d
@@ -7546,200 +7998,6 @@ Art. 71 al. 1
 Art. 71 al. 2
 Art. 71 al. 4
 Art. 72
-
-25.01.2019
-06.02.2018
-25.01.2019
-06.02.2018
-25.01.2019
-06.02.2018
-25.01.2019
-30.06.2017
-22.06.2022
-30.03.2021
-22.06.2022
-12.12.2014
-12.12.2014
-30.06.2017
-30.06.2017
-12.12.2014
-30.06.2017
-12.12.2014
-06.02.2018
-30.03.2021
-12.12.2014
-27.05.2011
-12.12.2014
-27.05.2011
-12.12.2014
-27.05.2011
-27.05.2011
-27.05.2011
-27.05.2011
-12.12.2014
-27.05.2011
-27.05.2011
-27.05.2011
-27.05.2011
-27.05.2011
-27.05.2011
-27.05.2011
-27.05.2011
-27.05.2011
-12.12.2014
-12.12.2014
-27.05.2011
-27.05.2011
-12.12.2014
-
-Entrée en vigueur
-01.03.2019
-01.02.2018
-01.03.2019
-01.02.2018
-01.03.2019
-01.02.2018
-01.03.2019
-01.08.2017
-01.08.2022
-01.05.2021
-01.08.2022
-01.01.2015
-01.01.2015
-01.08.2017
-01.08.2017
-01.01.2015
-01.08.2017
-01.01.2015
-01.02.2018
-01.05.2021
-01.01.2015
-01.08.2011
-01.01.2015
-01.08.2011
-01.01.2015
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.01.2015
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.01.2015
-01.01.2015
-01.08.2011
-01.08.2011
-01.01.2015
-
-Modification
-
-Référence ROB
-
-modifié
-introduit
-abrogé
-introduit
-abrogé
-introduit
-abrogé
-introduit
-titre modifié
-modifié
-modifié
-abrogé
-modifié
-titre modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-titre modifié
-modifié
-modifié
-abrogé
-modifié
-
-19-007
-18-014
-19-007
-18-014
-19-007
-18-014
-19-007
-17-034
-22-061
-21-032
-22-061
-15-8
-15-8
-17-034
-17-034
-15-8
-17-034
-15-8
-18-014
-21-032
-15-8
-11-87
-15-8
-11-87
-15-8
-11-87
-11-87
-11-87
-11-87
-15-8
-11-87
-11-87
-11-87
-11-87
-11-87
-11-87
-11-87
-11-87
-11-87
-15-8
-15-8
-11-87
-11-87
-15-8
-
-71
-
-435.111.1
-
-Elément
-
-Décision
-
 Art. 73 al. 1
 Art. 73 al. 1
 Art. 73 al. 1
@@ -7753,14 +8011,210 @@ Art. 74 al. 3
 Art. 75
 Art. 76
 Art. 76 al. 1
+Art. 76 al. 1, a
 Art. 76 al. 1, b
 Art. 76 al. 2
 Art. 76 al. 2, d
+
+06.02.2018
+30.03.2021
+12.12.2014
+27.05.2011
+12.12.2014
+27.05.2011
+12.12.2014
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+12.12.2014
+27.05.2011
+15.06.2023
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+12.12.2014
+12.12.2014
+27.05.2011
+27.05.2011
+12.12.2014
+12.12.2014
+25.01.2019
+30.03.2021
+18.06.2013
+30.03.2021
+30.03.2021
+30.03.2021
+25.01.2019
+30.03.2021
+18.06.2013
+15.01.2008
+30.06.2017
+18.06.2013
+15.06.2023
+30.06.2017
+18.06.2013
+30.03.2021
+
+Entrée en vigueur
+01.02.2018
+01.05.2021
+01.01.2015
+01.08.2011
+01.01.2015
+01.08.2011
+01.01.2015
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2015
+01.08.2011
+01.08.2023
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2015
+01.01.2015
+01.08.2011
+01.08.2011
+01.01.2015
+01.01.2015
+01.03.2019
+01.05.2021
+01.01.2014
+01.05.2021
+01.05.2021
+01.05.2021
+01.03.2019
+01.05.2021
+01.01.2014
+01.03.2008
+01.08.2017
+01.01.2014
+01.08.2023
+01.08.2017
+01.01.2014
+01.05.2021
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+titre modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+18-014
+21-032
+15-8
+11-87
+15-8
+11-87
+15-8
+11-87
+11-87
+11-87
+11-87
+15-8
+11-87
+23-034
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+15-8
+15-8
+11-87
+11-87
+15-8
+15-8
+19-007
+21-032
+13-57
+21-032
+21-032
+21-032
+19-007
+21-032
+13-57
+08-13
+17-034
+13-57
+23-034
+17-034
+13-57
+21-032
+
+435.111.1
+
+74
+
+Elément
+
+Décision
+
 Art. 76 al. 2, e
 Art. 76 al. 3
 Art. 76 al. 3
 Art. 76 al. 4
 Art. 77 al. 1, e
+Art. 77 al. 1, k
 Art. 77 al. 2
 Art. 77 al. 2, a
 Art. 77 al. 2, b
@@ -7784,200 +8238,6 @@ Art. 88 al. 1
 Art. 89 al. 1
 Art. 89 al. 1, c
 Art. 89 al. 2
-
-12.12.2014
-25.01.2019
-30.03.2021
-18.06.2013
-30.03.2021
-30.03.2021
-30.03.2021
-25.01.2019
-30.03.2021
-18.06.2013
-15.01.2008
-30.06.2017
-18.06.2013
-30.06.2017
-18.06.2013
-30.03.2021
-30.03.2021
-25.01.2019
-30.03.2021
-18.06.2013
-30.03.2021
-18.06.2013
-30.03.2021
-30.03.2021
-30.03.2021
-25.01.2019
-30.03.2021
-27.05.2011
-25.01.2019
-30.03.2021
-27.05.2011
-27.05.2011
-18.06.2013
-18.06.2013
-18.06.2013
-27.05.2011
-18.06.2013
-18.06.2013
-12.12.2014
-27.05.2011
-30.03.2021
-27.05.2011
-27.05.2011
-27.05.2011
-
-Entrée en vigueur
-01.01.2015
-01.03.2019
-01.05.2021
-01.01.2014
-01.05.2021
-01.05.2021
-01.05.2021
-01.03.2019
-01.05.2021
-01.01.2014
-01.03.2008
-01.08.2017
-01.01.2014
-01.08.2017
-01.01.2014
-01.05.2021
-01.05.2021
-01.03.2019
-01.05.2021
-01.01.2014
-01.05.2021
-01.01.2014
-01.05.2021
-01.05.2021
-01.05.2021
-01.03.2019
-01.05.2021
-01.08.2011
-01.03.2019
-01.05.2021
-01.08.2011
-01.08.2011
-01.01.2014
-01.01.2014
-01.01.2014
-01.08.2011
-01.08.2013
-01.08.2013
-01.01.2015
-01.08.2011
-01.05.2021
-01.08.2011
-01.08.2011
-01.08.2011
-
-Modification
-
-Référence ROB
-
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-abrogé
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-titre modifié
-modifié
-introduit
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-15-8
-19-007
-21-032
-13-57
-21-032
-21-032
-21-032
-19-007
-21-032
-13-57
-08-13
-17-034
-13-57
-17-034
-13-57
-21-032
-21-032
-19-007
-21-032
-13-57
-21-032
-13-57
-21-032
-21-032
-21-032
-19-007
-21-032
-11-87
-19-007
-21-032
-11-87
-11-87
-13-57
-13-57
-13-57
-11-87
-13-57
-13-57
-15-8
-11-87
-21-032
-11-87
-11-87
-11-87
-
-435.111.1
-
-72
-
-Elément
-
-Décision
-
 Art. 89 al. 3
 Titre 6.3
 Titre 6.3
@@ -7993,6 +8253,200 @@ Art. 92a
 Art. 93 al. 1
 Art. 93 al. 1
 Art. 93 al. 2
+
+30.03.2021
+25.01.2019
+30.03.2021
+18.06.2013
+30.03.2021
+15.06.2023
+18.06.2013
+30.03.2021
+30.03.2021
+30.03.2021
+25.01.2019
+30.03.2021
+27.05.2011
+25.01.2019
+30.03.2021
+27.05.2011
+27.05.2011
+18.06.2013
+18.06.2013
+18.06.2013
+27.05.2011
+18.06.2013
+18.06.2013
+12.12.2014
+27.05.2011
+30.03.2021
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+12.12.2014
+06.02.2018
+12.12.2014
+06.02.2018
+04.12.2019
+25.01.2019
+04.12.2019
+01.05.2015
+01.05.2015
+01.05.2015
+25.01.2019
+12.12.2014
+27.05.2015
+27.05.2015
+
+Entrée en vigueur
+01.05.2021
+01.03.2019
+01.05.2021
+01.01.2014
+01.05.2021
+01.08.2023
+01.01.2014
+01.05.2021
+01.05.2021
+01.05.2021
+01.03.2019
+01.05.2021
+01.08.2011
+01.03.2019
+01.05.2021
+01.08.2011
+01.08.2011
+01.01.2014
+01.01.2014
+01.01.2014
+01.08.2011
+01.08.2013
+01.08.2013
+01.01.2015
+01.08.2011
+01.05.2021
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2015
+01.02.2018
+01.01.2015
+01.02.2018
+01.01.2020
+01.03.2019
+01.01.2020
+01.07.2015
+01.07.2015
+01.07.2015
+01.03.2019
+01.01.2015
+01.01.2016
+01.01.2016
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+titre modifié
+modifié
+introduit
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+modifié
+abrogé
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+
+21-032
+19-007
+21-032
+13-57
+21-032
+23-034
+13-57
+21-032
+21-032
+21-032
+19-007
+21-032
+11-87
+19-007
+21-032
+11-87
+11-87
+13-57
+13-57
+13-57
+11-87
+13-57
+13-57
+15-8
+11-87
+21-032
+11-87
+11-87
+11-87
+11-87
+15-8
+18-014
+15-8
+18-014
+19-085
+19-007
+19-085
+15-39
+15-39
+15-39
+19-007
+15-8
+15-47
+15-47
+
+75
+
+435.111.1
+
+Elément
+
+Décision
+
 Art. 93 al. 3
 Art. 93 al. 3
 Art. 93 al. 5
@@ -8017,26 +8471,13 @@ Titre T7
 Art. T7-1
 Titre T6a
 Art. T6a-1
+Titre T8
+Art. T8-1
 Annexe 1
 Annexe 2
 Annexe 2
 Annexe 3
 
-27.05.2011
-12.12.2014
-06.02.2018
-12.12.2014
-06.02.2018
-04.12.2019
-25.01.2019
-04.12.2019
-01.05.2015
-01.05.2015
-01.05.2015
-25.01.2019
-12.12.2014
-27.05.2015
-27.05.2015
 18.06.2013
 27.05.2015
 30.06.2017
@@ -8061,27 +8502,14 @@ Annexe 3
 25.02.2022
 30.11.2021
 30.11.2021
+15.06.2023
+15.06.2023
 27.05.2011
 12.12.2014
 30.06.2017
 01.05.2015
 
 Entrée en vigueur
-01.08.2011
-01.01.2015
-01.02.2018
-01.01.2015
-01.02.2018
-01.01.2020
-01.03.2019
-01.01.2020
-01.07.2015
-01.07.2015
-01.07.2015
-01.03.2019
-01.01.2015
-01.01.2016
-01.01.2016
 01.08.2013
 01.01.2016
 01.08.2017
@@ -8106,6 +8534,8 @@ Entrée en vigueur
 01.04.2022
 01.01.2022
 01.01.2022
+01.08.2023
+01.08.2023
 01.08.2011
 01.01.2015
 01.08.2017
@@ -8115,27 +8545,14 @@ Modification
 
 Référence ROB
 
-introduit
-modifié
-abrogé
-modifié
-abrogé
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
 modifié
 introduit
 abrogé
+introduit
+introduit
 introduit
 introduit
 introduit
@@ -8159,21 +8576,6 @@ Contenu modifié
 Contenu modifié
 introduit
 
-11-87
-15-8
-18-014
-15-8
-18-014
-19-085
-19-007
-19-085
-15-39
-15-39
-15-39
-19-007
-15-8
-15-47
-15-47
 13-57
 15-47
 17-034
@@ -8198,6 +8600,8 @@ introduit
 22-021
 22-030
 22-030
+23-034
+23-034
 11-87
 15-8
 17-034
