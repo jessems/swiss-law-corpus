@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "730.01.1"
 title: "RÈGLEMENT d'application de la loi du 16 mai 2006 sur l'énergie"
 lang: "fr"
-version: "2022-06-03"
-source: "https://www.lexfind.ch/tolv/231623/fr"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/255856/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18902"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 03.06.2022 (Actuelle)
-Document généré le : 21.08.2023
+Entrée en vigueur dès le 01.08.2023 jusqu'au 31.12.2025 (Actuelle)
+Document généré le : 07.10.2025
 
 RÈGLEMENT
 d'application de la loi du 16 mai 2006 sur l'énergie
@@ -92,7 +92,7 @@ tant que propriétaire ou partenaire foncier et en contrôler l'application.
 
 Art. 3
 
-Champ d'application 1, 3
+Champ d'application 1, 3, 5
 
 1 Le présent règlement s'applique :
 
@@ -134,14 +134,15 @@ aux transports.
 2 Les exigences du présent règlement sont applicables, même si les travaux entrepris ne sont pas
 
 soumis à autorisation en vertu des dispositions de la législation en matière de police des
-constructions.
-
+constructions. L'article 68c RLATC qui dispense d'autorisation de construire l'installation de certaines
+pompes à chaleur est applicable pour tous les bâtiments existants, sans réserve du présent règlement.
 3 Les exigences s'appliquant aux nouvelles constructions sont également valables dans les cas
 
 suivants :
 
 1
 3
+5
 
 a.
 
@@ -151,15 +152,16 @@ b.
 
 constructions annexes ;
 
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+Modifié par le règlement du 10.11.2021 entré en vigueur le 15.11.2021
+Modifié par le règlement du 14.06.2023 entré en vigueur le 01.08.2023
+
+2
+
 c.
 
 transformations conséquentes pouvant s'apparenter à une nouvelle construction, notamment
 lorsque les murs intérieurs et les dalles sont évacués.
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-Modifié par le règlement du 10.11.2021 entré en vigueur le 15.11.2021
-
-2
 
 Art. 4
 
@@ -233,16 +235,16 @@ destinée à être déplacée périodiquement ou à un usage limité dans le tem
 destinés à un usage scolaire ou administratif. Ne sont pas considérées comme des constructions
 provisoires les tentes mobiles destinées à des manifestations de très courte durée.
 
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+Modifié par le règlement du 10.11.2021 entré en vigueur le 15.11.2021
+
+3
+
 i.
 
 Rénovation lourde : Rénovation dont le montant total des travaux selon le code des frais de
 construction (CFC 2) représente plus de 50% de la valeur ECA du bâtiment au moment de
 l'établissement des documents nécessaires à l'obtention du permis de construire.
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-Modifié par le règlement du 10.11.2021 entré en vigueur le 15.11.2021
-
-3
 
 j.
 
@@ -307,17 +309,18 @@ accompagnées de justificatifs techniques et financiers, en particulier d'un bil
 
 leurs prises de position avant de les transmettre aux services ou autorités communales concernés.
 
-3 En règle générale, l'utilisation d'énergie électrique, de carburant ou de combustible renouvelables pour
-
-alimenter des appareils dédiés à la production d'énergie thermique ne peut être invoqué pour obtenir
-une dérogation.
 1
 
 Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
 
 4
 
+3 En règle générale, l'utilisation d'énergie électrique, de carburant ou de combustible renouvelables pour
+
+alimenter des appareils dédiés à la production d'énergie thermique ne peut être invoqué pour obtenir
+une dérogation.
 4 Des dérogations peuvent être accordées pour des projets pilotes ou de démonstration.
+
 5 Le service peut assortir l'octroi de dérogations de conditions et de charges ou d'une limitation dans le
 
 temps.
@@ -542,7 +545,7 @@ possible, dimensionné afin d'améliorer les performances énergétiques préexi
 
 Art. 17
 
-Pompes à chaleur 1
+Pompes à chaleur 1, 5
 
 1 Le règlement cantonal sur l'utilisation des pompes à chaleur[H] est applicable.
 2 Les équipements sont dimensionnés de manière à fournir le meilleur coefficient de performance
@@ -551,7 +554,12 @@ annuel (COPA) possible à un coût raisonnable.
 
 3 A une altitude de plus de 1'000 mètres, les pompes à chaleur utilisant l'air comme source de chaleur
 
-ne sont, d'une manière générale, autorisées que pour les bâtiments Minergie ou équivalent.
+(pompes à chaleur air/eau ou air/air) ne sont, d'une manière générale, autorisées que pour les
+nouveaux bâtiments Minergie ou équivalent. L'équivalence Minergie est admise pour un bâtiment dont
+la performance énergétique correspond au minimum à la classe C de la catégorie enveloppe du
+Certificat énergétique cantonal des bâtiments (CECB). Pour les bâtiments existants n'atteignant pas
+ces exigences, l'autorisation ne peut être délivrée qu'en cas de travaux permettant de les atteindre.
+L'installation d'un chauffe-eau à pompe à chaleur n'est pas visée par la présente disposition.
 [H] Règlement du 31.08.2011 sur l'utilisation des pompes à chaleur ( BLV 730.05.1)
 
 Titre III
@@ -580,6 +588,14 @@ solaire par des mesures appropriées sur l'enveloppe du bâtiment conformément 
 écrit au maître de l'ouvrage une estimation des consommations énergétiques du bâtiment
 (combustible et électricité) dans des conditions standards d'utilisation clairement définies.
 
+1
+5
+
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+Modifié par le règlement du 14.06.2023 entré en vigueur le 01.08.2023
+
+8
+
 Art. 19
 
 Exigences et justification – protection thermique en hiver (art. 28 al. 2 let. a
@@ -590,13 +606,6 @@ LVLEne) 1
 les bâtiments et les structures hivernales placées durant toute la saison froide sur diverses
 installations sont soumis aux exigences requises en matière d'isolation thermique des constructions
 telles que définies dans la norme SIA 380/1, édition 2009.
-
-1
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-
-8
-
 2 ...
 3 Les exigences et le calcul des besoins de chauffage se basent sur les données climatiques :
 
@@ -654,6 +663,12 @@ un autre site.
 en respectant les valeurs de transformation conformément à la norme SIA 380/1, édition 2009.
 [A] Loi du 16.05.2006 sur l'énergie (BLV 730.01)
 
+1
+
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+
+9
+
 Art. 19c
 
 Exigences et justification – protection thermique en été 1
@@ -666,13 +681,6 @@ Exigences et justification – protection thermique en été 1
 
 les exigences à respecter concernant la valeur g, la commande et la résistance au vent de la protection
 solaire sont celles fixées par l'état de la technique.
-
-1
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-
-9
-
 3 Pour les autres locaux, les exigences relatives à la valeur g de la protection solaire sont celles fixées
 
 par l'état de la technique.
@@ -729,6 +737,12 @@ cantonaux de l'énergie (CSCE/EnFK), édition 2007, sont applicables.
 
 [D] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
 
+1
+
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+
+10
+
 Art. 22
 
 Dispenses et allègement 1
@@ -736,9 +750,6 @@ Dispenses et allègement 1
 1 Un allègement des exigences en matière d'isolation thermique en hiver peut être accordé par le
 
 service pour les cas suivants :
-
-1
-
 a.
 
 les bâtiments chauffés à moins de 10°C de manière active, excepté les locaux frigorifiques ;
@@ -750,10 +761,6 @@ les locaux frigorifiques qui ne sont pas refroidis à moins de 8°C ;
 c.
 
 ...
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-
-10
 
 d.
 
@@ -792,8 +799,10 @@ respectée, il peut être renoncé à la justification du respect de la valeur l
 annuelle d'électricité pour l'éclairage.
 3 Ventilation : s'il est démontré que la valeur limite de la puissance spécifique pour la ventilation p
 
-V est
 respectée ou quand la surface nette ventilée est inférieure à 500 m2, il peut être renoncé à la
+
+V est
+
 justification du respect de la valeur limite de la consommation annuelle d'électricité pour la ventilation.
 4 Ventilation et climatisation : s'il est démontré que la puissance électrique pour la ventilation et la
 
@@ -814,6 +823,12 @@ et du règlement, aux contraintes suivantes :
 2
 4
 
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+Modifié par le règlement du 25.03.2020 entré en vigueur le 31.03.2020
+Modifié par le règlement du 25.05.2022 entré en vigueur le 03.06.2022
+
+11
+
 a.
 
 pour les nouvelles constructions, le standard Minergie-P-ECO ou une performance équivalente.
@@ -824,12 +839,6 @@ b.
 pour les rénovations, les éléments d'enveloppe concernés doivent répondre aux valeurs-cibles de la
 norme SIA 380/1, édition 2009, ou les bâtiments doivent respecter le standard Minergie ou une
 performance équivalente.
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-Modifié par le règlement du 25.03.2020 entré en vigueur le 31.03.2020
-Modifié par le règlement du 25.05.2022 entré en vigueur le 03.06.2022
-
-11
 
 2 Pour les nouvelles constructions et les bâtiments à rénover dont l'Etat de Vaud est propriétaire ou
 
@@ -885,15 +894,15 @@ conformément à la norme SIA 382/2, édition 2010.
 
 exclusivement au séjour de personnes.
 
-5 Les dispenses mentionnées à l'article 30b alinéa 3 de la loi sont applicables.
-
-[A] Loi du 16.05.2006 sur l'énergie (BLV 730.01)
-
 1
 
 Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
 
 12
+
+5 Les dispenses mentionnées à l'article 30b alinéa 3 de la loi sont applicables.
+
+[A] Loi du 16.05.2006 sur l'énergie (BLV 730.01)
 
 Art. 28
 
