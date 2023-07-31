@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.21"
 title: "Verordnung über die schulische Laufbahn"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/222218/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/238960/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2079"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die schulische Laufbahn (Laufbahnverordnung)
-Vom 11. Juni 2013 (Stand 1. August 2022)
+Vom 11. Juni 2013 (Stand 1. August 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 88 Bst. f des Bildungsgesetzes vom 6. Juni 20021),
 beschliesst:
@@ -249,7 +249,7 @@ Zahl einen Wert von 1 Viertel (0,25) oder 3 Vierteln (0,75), ist dieser auf die
 nächst höhere Zeugnisnote aufzurunden.
 5
 Das Zeugnis wird der Schülerin oder dem Schüler spätestens am Ende der
-zweitletzten, im Gymnasium spätestens am Ende der letzten Woche der Beur teilungsperiode abgegeben. *
+zweitletzten, im Gymnasium spätestens am Ende der letzten Woche der Beurteilungsperiode abgegeben. *
 6
 Die Erziehungsberechtigten oder die volljährigen Schülerinnen und Schüler
 bestätigen durch ihre Unterschrift, dass sie das Zeugnis zur Kenntnis genommen haben. Wird die Unterschrift verweigert, lautet der Vermerk im Zeugnis
@@ -304,7 +304,7 @@ Der Klassenkonvent bestätigt die Zeugnisnoten bzw. die Prädikate und fällt
 den Beförderungsentscheid.
 2
 Die Mitsprache- und Entscheidkompetenz steht denjenigen Lehrerinnen und
-Lehrern zu, die die Schülerin oder den Schüler in der Beurteilungsperiode un terrichtet haben.
+Lehrern zu, die die Schülerin oder den Schüler in der Beurteilungsperiode unterrichtet haben.
 3
 Bei der Inanspruchnahme von Spezieller Förderung und Sonderschulung
 werden zudem die für die Schülerin oder für den Schüler zuständigen Personen mit einem erweiterten pädagogischen, sozialpädagogischen oder
@@ -330,7 +330,7 @@ GS 38.0147
 § 17
 Reglemente
 1
-Auf Antrag des Amtes für Volksschulen, der Hauptabteilung Mittelschulen und
+Auf Antrag des Amts für Volksschulen, der Hauptabteilung Mittelschulen und
 der Hauptabteilung Berufsbildung der Dienststelle Berufsbildung, Mittelschulen
 und Hochschulen (BMH) erlässt die Bildungs-, Kultur- und Sportdirektion Reglemente zur Leistungsbeurteilung, insbesondere über die Art, Durchführung
 und Gewichtung der Leistungserhebungen, je für die einzelnen Bereiche. *
@@ -362,7 +362,7 @@ die Festlegung der Massnahme beiziehen. *
 Leistungserhebung und -beurteilung bei individuellen Lernzielen *
 1
 Mit der Anordnung von individuellen Lernzielen im Rahmen der Speziellen
-Förderung oder der Sonderschulung legt die Schulleitung auf Antrag des Klas senkonvents oder von sich aus fest, wie in den Fächern oder Fachbereichen,
+Förderung oder der Sonderschulung legt die Schulleitung auf Antrag des Klassenkonvents oder von sich aus fest, wie in den Fächern oder Fachbereichen,
 für die individuelle Lernziele festgelegt wurden, die Leistungserhebungen und
 deren Beurteilung an die Leistungsfähigkeit der Schülerinnen und Schüler
 angepasst werden. *
@@ -413,10 +413,10 @@ Eine besonders leistungsfähige Schülerin oder ein besonders leistungsfähiger
 Schüler kann ein Schuljahr überspringen.
 2
 Die Erziehungsberechtigten oder die volljährige Schülerin oder der volljährige
-Schüler richten ein schriftliches Gesuch an den Klassenlehrer bzw. die Klas senlehrerin.
+Schüler richten ein schriftliches Gesuch an den Klassenlehrer bzw. die Klassenlehrerin.
 3
 Die Schulleitung entscheidet über das Gesuch auf Antrag der Klassenlehrerin
-bzw. des Klassenlehrers oder des Klassenkonventes.
+bzw. des Klassenlehrers oder des Klassenkonvents.
 4
 Das Überspringen der 6. Klasse der Primarschule oder der 3. Klasse der Sekundarstufe I bedingt eine Empfehlung der Klassenlehrerin bzw. des Klassenlehrers oder des Klassenkonvents. *
 4bis
@@ -452,7 +452,7 @@ Schülerinnen und Schüler am Gymnasium und an der Fachmittelschule, die
 gemäss dem Reglement über die Förderung zugezogener Schülerinnen und
 Schüler in den Sprachen Deutsch und Französisch einen Förderunterricht während maximal 2 Schuljahren besuchen, wird die Note des Fachs, in der Förderunterricht besucht wird, im Zeugnis nicht angerechnet. Der Vermerk im Zeugnis lautet «keine Anrechnung der Note gemäss § 23 Abs. 4».
 5
-Im letzten Unterrichtsjahr eines Faches werden keine Ausnahmeregelungen
+Im letzten Unterrichtsjahr eines Fachs werden keine Ausnahmeregelungen
 bewilligt.
 § 24
 Leistungsstörungen
@@ -460,7 +460,7 @@ Leistungsstörungen
 Die Schulleitung kann auf Antrag des Klassenkonvents aufgrund von vorübergehenden Umständen, welche die Schülerin oder den Schüler im Lernen erheblich behindern, nötigenfalls auf der Grundlage der Abklärung durch eine
 Fachstelle, von den Bestimmungen dieser Verordnung abweichen. Der Vermerk im Zeugnis lautet «Leistungsbeurteilung gemäss § 24 Abs. 1».
 2
-Beim Übertritt von der Primarstufe in die Sekundarstufe I und von der Sekundarstufe I in die Sekundarstufe II sowie im letzten Unterrichtsjahr eines Faches
+Beim Übertritt von der Primarstufe in die Sekundarstufe I und von der Sekundarstufe I in die Sekundarstufe II sowie im letzten Unterrichtsjahr eines Fachs
 kommt Abs. 1 nicht zur Anwendung.
 
 * Änderungstabellen am Schluss des Erlasses
@@ -483,7 +483,7 @@ Gesamtbeurteilung. *
 § 26
 Formen der Beurteilung im Kindergarten
 1
-In der Mitte jeden Schuljahres führt die Lehrerin oder der Lehrer mit den Er ziehungsberechtigten ein Standortgespräch auf der Grundlage der Leistungsbeurteilung, der Gesamtbeurteilung, der allgemeinen Lerndiagnostik und der
+In der Mitte jeden Schuljahres führt die Lehrerin oder der Lehrer mit den Erziehungsberechtigten ein Standortgespräch auf der Grundlage der Leistungsbeurteilung, der Gesamtbeurteilung, der allgemeinen Lerndiagnostik und der
 Selbsteinschätzung. Im Standortgespräch erfolgt eine Empfehlung für die weitere schulische Laufbahn. *
 2
 Über das Standortgespräch wird eine Aktennotiz erstellt. *
@@ -565,6 +565,7 @@ In der 6. Klasse erfolgt kein Beförderungsentscheid.
 Wiederholung eines Schuljahres
 1
 Wird eine Schülerin oder ein Schüler nicht befördert, muss das Schuljahr wiederholt werden.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0147
@@ -576,7 +577,7 @@ GS 38.0147
 § 33
 Wiederholte Nichtbeförderung
 1
-Erfüllt die Schülerin oder der Schüler ein 2. Mal die Beförderungsbedingun gen nicht, führt die Klassenlehrerin oder der Klassenlehrer mit den Erziehungsberechtigten ein Gespräch über Massnahmen der Speziellen Förderung oder
+Erfüllt die Schülerin oder der Schüler ein 2. Mal die Beförderungsbedingungen nicht, führt die Klassenlehrerin oder der Klassenlehrer mit den Erziehungsberechtigten ein Gespräch über Massnahmen der Speziellen Förderung oder
 der Sonderschulung durch. *
 2
 …*
@@ -600,7 +601,7 @@ Empfehlung der zuständigen Fachstelle bewilligen.
 Die Klassenlehrerin oder der Klassenlehrer bespricht in der 6. Klasse der Primarschule mit den Erziehungsberechtigten im Rahmen des jährlichen
 Standortgesprächs den Übertritt und unterbreitet ihren oder seinen Vorschlag
 für die Zuweisung der Schülerin oder des Schülers zum Leistungszug A, E
-oder P der Sekundarstufe I aufgrund des Zwischenstandes in der Leistungsbeurteilung in allen Fächern und der Gesamtbeurteilung.
+oder P der Sekundarstufe I aufgrund des Zwischenstands in der Leistungsbeurteilung in allen Fächern und der Gesamtbeurteilung.
 2
 Im Anschluss an das Gespräch händigt die Klassenlehrerin oder der Klassenlehrer den Erziehungsberechtigten den schriftlichen Zuweisungsvorschlag aus.
 3
@@ -641,7 +642,7 @@ weist das Amt für Volksschulen aufgrund des Prüfungsergebnisses gemäss
 § 36 Abs. 4 dem Leistungszug A, E oder P der Sekundarstufe I zu.
 3
 Für Schülerinnen und Schüler, deren Prüfungsergebnis auf einen Leistungszug mit tieferen Anforderungen als der Vorschlag der Klassenlehrerin oder des
-Klassenlehrers hinweist, richtet sich der Entscheid des Amtes für Volksschulen
+Klassenlehrers hinweist, richtet sich der Entscheid des Amts für Volksschulen
 nach dem Vorschlag.
 4
 Schülerinnen und Schüler, die nicht an der Übertrittsprüfung teilgenommen
@@ -784,7 +785,7 @@ Der Wechsel des Leistungszugs erfolgt in der Regel jeweils auf Schuljahresbeginn
 Die Schulleitung entscheidet auf Gesuch der Erziehungsberechtigten über
 den Wechsel des Leistungszugs.
 5
-Beim Wechsel eines Leistungszuges oder der Wahlpflicht werden die erforderlichen Kenntnisse vorausgesetzt.
+Beim Wechsel eines Leistungszugs oder der Wahlpflicht werden die erforderlichen Kenntnisse vorausgesetzt.
 2
 
 2.3.3 Volksschulabschluss und Abschlusszertifikat
@@ -804,7 +805,7 @@ Notendurchschnitt von 4.0 erreicht wird.
 Bei Schülerinnen und Schülern mit reduzierten individuellen Lernzielen entscheidet der Klassenkonvent, ob die grundlegenden Anforderungen erfüllt sind.
 5
 Sind im Zeugnis am Ende der 3. Klasse die grundlegenden Anforderungen für
-den Volksschulabschluss nicht erfüllt, wird die 3. Klasse einmal wiederholt, so fern keine Anschlusslösung in der beruflichen Grundbildung oder einem
+den Volksschulabschluss nicht erfüllt, wird die 3. Klasse einmal wiederholt, sofern keine Anschlusslösung in der beruflichen Grundbildung oder einem
 Brückenangebot vorliegt.
 6
 Über Ausnahmen zu Abs. 4 entscheidet das Amt für Volksschulen auf Antrag
@@ -872,7 +873,7 @@ In begründeten Fällen sind Ausnahmen möglich. Zur Klärung des Sachverhalts k
 § 48b * Zugangsverfahren
 1
 Die Anmeldung für den Besuch eines Brückenangebots im schulischen oder
-kombinierten Profil erfolgt schriftlich in Form einer Bewerbung an die Hauptab teilung Berufsbildung der Dienststelle BMH, Koordinationsstelle Brückenangebote, bis zum Anmeldedatum für das darauffolgende Schuljahr. *
+kombinierten Profil erfolgt schriftlich in Form einer Bewerbung an die Hauptabteilung Berufsbildung der Dienststelle BMH, Koordinationsstelle Brückenangebote, bis zum Anmeldedatum für das darauffolgende Schuljahr. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -956,7 +957,7 @@ Brückenangebote von der jeweiligen Schulleitung der Sekundarstufe I gemeldet.
 3
 Die Meldung gemäss den Absätzen 1 und 2 hat mit Einverständnis der Erziehungsberechtigten beziehungsweise der volljährigen Schülerin oder des volljährigen Schülers zu erfolgen.
 4
-Bei Schülerinnen und Schülern mit sonderpädagogischen Massnahmen, deren Anschlusslösung in die Sekundarstufe II unklar ist, ist die Koordinations stelle Brückenangebote ab dem Fachkonvent im zweitletzten Schuljahr der Sekundarstufe I beizuziehen.
+Bei Schülerinnen und Schülern mit sonderpädagogischen Massnahmen, deren Anschlusslösung in die Sekundarstufe II unklar ist, ist die Koordinationsstelle Brückenangebote ab dem Fachkonvent im zweitletzten Schuljahr der Sekundarstufe I beizuziehen.
 § 49 *
 
 …
@@ -1002,7 +1003,7 @@ zudem das vorgängige Absolvieren einer von der Bildungs-, Kultur- und Sportdire
 …*
 4
 Werden die Bedingungen gemäss den Abs. 1 und 2 in beiden Zeugnissen der
-3. Klasse der Sekundarschule erreicht, erfolgt die Aufnahme an die Maturitäts abteilung des Gymnasiums und die Fachmittelschule definitiv; werden sie nur
+3. Klasse der Sekundarschule erreicht, erfolgt die Aufnahme an die Maturitätsabteilung des Gymnasiums und die Fachmittelschule definitiv; werden sie nur
 in einem der Zeugnisse erreicht, erfolgt die Aufnahme provisorisch. *
 5
 Die Aufnahme in die Berufsmaturitätsschule und die Wirtschaftsmittelschule
@@ -1172,13 +1173,14 @@ Beförderung an der Wirtschaftsmittelschule
 Die definitive Beförderung an der Wirtschaftsmittelschule erfolgt, wenn die folgenden Bedingungen erfüllt sind: *
 a. * die Promotionsbedingungen gemäss Art. 17 der Verordnung vom 24. Juni
 20094) über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) sind erfüllt;
-b. * die 3 folgenden Bedingungen für diejenigen Fächer, welche für das EFZ,
-jedoch nicht für die Berufsmaturität zählen, sowie für die weiteren Fächer
-der schulisch organisierten Grundbildung (SOG+) sind erfüllt:
-1. * höchstens 1 Note unter 4;
-2. * höchstens 1 Minuspunkt (Summe der Abweichungen aller Noten unter 4 von der Note 4);
-3. * Notendurchschnitt mindestens 4.0.
+b. * in den Fächern der Berufsmaturität, dem Fach Information, Kommunikation, Technologie (IKT) und den weiteren Fächern der schulisch organisierten Grundbildung (SOG flexibel) sind insgesamt höchstens 3 Noten unter
+4, davon nicht mehr als 2 Noten in den unterrichteten Berufsmaturitätsfächern;
+1. * …
+2. * …
+3. * …
 c. * …
+d. * die Summe der Notenabweichungen von 4.0 nach unten beträgt nicht
+mehr als 2.0 Punkte.
 2
 Wer die Voraussetzungen nach Abs. 1 nicht erfüllt, wird provisorisch befördert.
 3
@@ -1282,7 +1284,7 @@ Die Schulleitungen der aufnehmenden Schulen entscheiden bei Übertritten,
 die weder durch diese Verordnung noch durch die Reglemente der Dienststellen bestimmt sind.
 2
 Ist voraussehbar, dass die Nachfrage nach Ausbildungsplätzen an der
-Wirtschaftsmittelschule das Angebot an Praktikumsplätzen im 4. Ausbildungsjahr übersteigen wird, kann die Bildungs-, Kultur- und Sportdirektion die Zulas sung beschränken und vom Bestehen eines Eignungsverfahrens abhängig machen.
+Wirtschaftsmittelschule das Angebot an Praktikumsplätzen im 4. Ausbildungsjahr übersteigen wird, kann die Bildungs-, Kultur- und Sportdirektion die Zulassung beschränken und vom Bestehen eines Eignungsverfahrens abhängig machen.
 3
 Die Hauptabteilungen Mittelschulen und Berufsbildung der Dienststelle BMH
 regeln je für ihren Bereich: *
@@ -1334,9 +1336,9 @@ Zeugnis und Übertritt wird aufgehoben.
 4.
 
 Die Verordnung vom 13. Mai 2003 9) für den Kindergarten und die Primarschule wird wie folgt geändert: ...10)
-Die Verordnung vom 13. Mai 2003 11) für die Sekundarschule wird wie folgt
+Die Verordnung vom 13. Mai 200311) für die Sekundarschule wird wie folgt
 geändert: ...12)
-Die Verordnung vom 13. Mai 200313) über das Gymnasium (Maturitätsschule und Fachmittelschule) wird wie folgt geändert: ... 14)
+Die Verordnung vom 13. Mai 200313) über das Gymnasium (Maturitätsschule und Fachmittelschule) wird wie folgt geändert: ...14)
 Die Verordnung vom 17. März 200915) für die Berufsbildung wird wie folgt
 geändert: ...16)
 
@@ -1394,6 +1396,9 @@ Für Schülerinnen und Schüler, die bis und mit Schuljahr 2020/21 die BVS
 1quinquies
 Für Schülerinnen und Schüler, die bis und mit Schuljahr 2020/21 in die
 FMS eingetreten sind, gilt § 60 in der am 1. Januar 2021 gültigen Fassung. *
+1sexies
+Für Schülerinnen und Schüler, die bis und mit dem Schuljahr 2022/2023
+in die WMS eingetreten sind, gelten § 61 sowie Anhang 5a in der am 1. August 2022 geltenden Fassung. *
 2
 Die Verordnung vom 9. November 200418) über Beurteilung, Beförderung,
 Zeugnis und Übertritt (VO BBZ) gilt für Schülerinnen und Schüler beziehungsweise Lernende, die: *
@@ -1406,8 +1411,6 @@ eingetreten sind (für die Sekundarstufe II);
 c. * auf die Schuljahre 2015/2016, 2016/2017, 2017/2018 und 2018/2019 in
 die Sekundarstufe II übertreten (für die Übertrittsbedingungen, unter Vorbehalt von § 70 Absatz 1ter), wobei die Aufnahme an die Wirtschaftsmittelschule bei Erfüllung der Bedingungen in den §§ 41, 42, 42a und 42b VO
 BBZ in einem der beiden Zeugnisse definitiv erfolgt.
-3
-Bei Remotionen oder anderen Verzögerungen der schulischen Laufbahn sowie bei Beschleunigungen derselben kommen die Bestimmungen für die entsprechende Jahrgangsstufe zur Anwendung.
 17) GS 38.0147
 18) GS 35.0273
 
@@ -1418,6 +1421,9 @@ GS 38.0147
 28
 
 640.21
+
+Bei Remotionen oder anderen Verzögerungen der schulischen Laufbahn sowie bei Beschleunigungen derselben kommen die Bestimmungen für die entsprechende Jahrgangsstufe zur Anwendung.
+3
 
 § 70a *
 
@@ -1459,10 +1465,6 @@ In den berufsbildenden Schulen gelten die Leistungserhebungen für das
 Zeugnis des 1. Semesters sowie die Leistungserhebungen gemäss den
 Bst. a und b als Grundlage für die Berechnung der Noten im Zeugnis des
 2. Semesters.
-i.
-Bei Nichtbeförderungen auf der Sekundarstufe II gemäss §§ 63 und 64
-kann die Schulleitung auf Antrag des Klassenkonvents insbesondere unter Berücksichtigung der Gesamtbeurteilung gemäss § 5 Abs. 2 während
-dem gesamten Schuljahr Ausnahmen bewilligen.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0147
@@ -1471,8 +1473,11 @@ GS 38.0147
 
 640.21
 
-j.
+i.
 
+Bei Nichtbeförderungen auf der Sekundarstufe II gemäss §§ 63 und 64
+kann die Schulleitung auf Antrag des Klassenkonvents insbesondere unter Berücksichtigung der Gesamtbeurteilung gemäss § 5 Abs. 2 während
+dem gesamten Schuljahr Ausnahmen bewilligen.
 Sind in Fächern, die einen Einfluss auf die Erfahrungsnoten oder den Abschluss der Sekundarstufe II haben, bis zum 16. März 2020 an den Gymnasien und Fachmittelschulen weniger als 4 und an den berufsbildenden
 Schulen weniger als 2 Noten generiert worden, kann die Schulleitung in
 Rücksprache mit der zuständigen Lehrerin oder dem zuständigen Lehrer
@@ -1480,6 +1485,8 @@ die Durchführung der fehlenden Leistungserhebungen anordnen.
 Nicht absolvierte Leistungserhebungen, die einen Einfluss auf die Erfahrungsnoten oder den Abschluss der Maturität oder die Fachmittelschule
 haben, können nachgeholt werden, solange und soweit dies den Bundesvorgaben nicht widerspricht. Die Schulleitung entscheidet auf Antrag der
 Schülerin oder des Schülers.
+
+j.
 
 k.
 
@@ -1496,8 +1503,8 @@ GS 38.0147
 
 30
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -1894,7 +1901,7 @@ GS 38.0147
 640.21
 
 31
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -2321,7 +2328,7 @@ GS 38.0147
 640.21
 
 32
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -2748,7 +2755,7 @@ GS 38.0147
 640.21
 
 33
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -3158,6 +3165,16 @@ Inhalt geändert
 
 GS 2022.070
 
+20.06.2023
+
+01.08.2023
+
+§ 61 Abs. 1, lit. b.
+
+geändert
+
+GS 2023.048
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0147
@@ -3165,11 +3182,88 @@ GS 38.0147
 640.21
 
 34
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+20.06.2023
+
+01.08.2023
+
+§ 61 Abs. 1, lit. b., 1.
+
+aufgehoben
+
+GS 2023.048
+
+20.06.2023
+
+01.08.2023
+
+§ 61 Abs. 1, lit. b., 2.
+
+aufgehoben
+
+GS 2023.048
+
+20.06.2023
+
+01.08.2023
+
+§ 61 Abs. 1, lit. b., 3.
+
+aufgehoben
+
+GS 2023.048
+
+20.06.2023
+
+01.08.2023
+
+§ 61 Abs. 1, lit. d.
+
+eingefügt
+
+GS 2023.048
+
+20.06.2023
+
+01.08.2023
+
+§ 70 Abs. 1sexies
+
+eingefügt
+
+GS 2023.048
+
+20.06.2023
+
+01.08.2023
+
+Anhang 5a
+
+Inhalt geändert
+
+GS 2023.048
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0147
+
+640.21
+
+35
 
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -3563,10 +3657,10 @@ GS 38.0147
 
 640.21
 
-35
+36
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -3990,10 +4084,10 @@ GS 38.0147
 
 640.21
 
-36
+37
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -4417,16 +4511,26 @@ GS 38.0147
 
 640.21
 
-37
+38
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
+
+§ 61 Abs. 1, lit. b.
+
+20.06.2023
+
+01.08.2023
+
+geändert
+
+GS 2023.048
 
 § 61 Abs. 1, lit. b., 1.
 
@@ -4438,6 +4542,16 @@ eingefügt
 
 GS 2015.015
 
+§ 61 Abs. 1, lit. b., 1.
+
+20.06.2023
+
+01.08.2023
+
+aufgehoben
+
+GS 2023.048
+
 § 61 Abs. 1, lit. b., 2.
 
 10.03.2015
@@ -4447,6 +4561,16 @@ GS 2015.015
 eingefügt
 
 GS 2015.015
+
+§ 61 Abs. 1, lit. b., 2.
+
+20.06.2023
+
+01.08.2023
+
+aufgehoben
+
+GS 2023.048
 
 § 61 Abs. 1, lit. b., 3.
 
@@ -4458,6 +4582,16 @@ eingefügt
 
 GS 2015.015
 
+§ 61 Abs. 1, lit. b., 3.
+
+20.06.2023
+
+01.08.2023
+
+aufgehoben
+
+GS 2023.048
+
 § 61 Abs. 1, lit. c.
 
 10.03.2015
@@ -4467,6 +4601,16 @@ GS 2015.015
 aufgehoben
 
 GS 2015.015
+
+§ 61 Abs. 1, lit. d.
+
+20.06.2023
+
+01.08.2023
+
+eingefügt
+
+GS 2023.048
 
 § 61 Abs. 3
 
@@ -4668,6 +4812,16 @@ eingefügt
 
 GS 2021.064
 
+§ 70 Abs. 1sexies
+
+20.06.2023
+
+01.08.2023
+
+eingefügt
+
+GS 2023.048
+
 § 70 Abs. 2
 
 10.03.2015
@@ -4778,6 +4932,23 @@ Inhalt geändert
 
 GS 2019.026
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0147
+
+640.21
+
+39
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 Anhang 2
 
 28.06.2022
@@ -4827,6 +4998,16 @@ Anhang 4
 aufgehoben
 
 GS 2019.035
+
+Anhang 5a
+
+20.06.2023
+
+01.08.2023
+
+Inhalt geändert
+
+GS 2023.048
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -5665,6 +5846,7 @@ x
 
 A. Anhang zur Verordnung über die schulische Laufbahn (SGS 640.21)
 Übersicht der für die Promotion, resp. für den Übertritt relevanten Fächer
+
 A5a WMS
 
 Anhang Verordnung über die schulische Laufbahn
@@ -5694,22 +5876,22 @@ x
 
 Sport
 
-Information/Kommunikation/Administration
-(IKA)
+Information/Kommunikation/Technologie
+(IKT)
 
 Geschichte und Politik
 x
 x
 x
 
-Wahlpflichtfach 2
+Schwerpunktfach 2
 
 Englisch
 x
 x
 x
 
-Wahlpflichtfach 1
+Schwerpunktfach 1
 
 Französisch
 x
