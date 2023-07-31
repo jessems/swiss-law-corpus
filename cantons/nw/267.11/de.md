@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "267.11"
 title: "Vollzugsverordnung zum Gesetz über die Ausübung des Anwaltsberufes"
 lang: "de"
-version: "2018-03-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/267.11/versions/859/show_as_json"
+version: "2023-08-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/267.11/versions/1163/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12995"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>zum Gesetz über die Ausübung des Anwaltsberufes
 
 (Anwaltsverordnung)
 
-vom 23.11.2004 (Stand 01.03.2018)
+vom 23.11.2004 (Stand 01.08.2023)
 
 Der Regierungsrat von Nidwalden,
 
@@ -70,9 +70,9 @@ beschliesst:
 
 ###### § 6 Schriftliche Prüfung
 
-<sup>1</sup> Die schriftliche Prüfung umfasst zwei Klausurarbeiten von je 8 Stunden.
+<sup>1</sup> Die schriftliche Prüfung umfasst eine Klausurarbeit von 8 Stunden. \*
 
-<sup>2</sup> Im Rahmen der Klausurarbeiten sind in verschiedenen Gebieten des Prüfungsstoffes insbesondere Gutachten, Rechtsschriften, Verträge oder Plädoyers auszuarbeiten.
+<sup>2</sup> Im Rahmen dieser Klausurarbeit sind in verschiedenen Gebieten des Prüfungsstoffes insbesondere Gutachten, Rechtsschriften, Verträge oder Plädoyers auszuarbeiten. \*
 
 <sup>3</sup> Die Anwaltskommission bestimmt die zulässigen Hilfsmittel. Es dürfen nur die zur Verfügung gestellten technischen Einrichtungen (PC, Drucker usw.) verwendet werden.
 
@@ -90,9 +90,7 @@ beschliesst:
 
 <sup>2</sup> Die Aufsichtsperson meldet mutmassliche Regelverstösse unverzüglich der Präsidentin oder dem Präsidenten der Anwaltskommission.
 
-###### § 9 Wiederholungen
-
-<sup>1</sup> Als Prüfungsteile im Sinne von Art. 11 des kantonalen Anwaltsgesetzes[^3] gelten die einzelnen Klausurarbeiten und die mündliche Prüfung.
+###### § 9 \* …
 
 ###### § 10 Urkunde
 
@@ -104,7 +102,7 @@ beschliesst:
 
 ###### § 11 Einsicht, Veröffentlichung
 
-<sup>1</sup> Die Einsicht in das Anwaltsregister richtet sich nach Art. 10 des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte (BGFA)[^4].
+<sup>1</sup> Die Einsicht in das Anwaltsregister richtet sich nach Art. 10 des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte (BGFA)[^3].
 
 <sup>2</sup> Die Liste der im Anwaltsregister eingetragenen Anwältinnen und Anwälte (Name, Vorname und Geschäftsadresse) sowie die Liste gemäss Art. 28 BGFA sind öffentlich und können bei der Kanzlei des Obergerichts bezogen werden.
 
@@ -183,13 +181,13 @@ beschliesst:
 
 ###### § 22 Übergangsbestimmung
 
-<sup>1</sup> Die Anwaltsprüfung findet erstmals im Frühjahr 2005 nach den Bestimmungen des kantonalen Anwaltsgesetzes[^5] und dieser Vollzugsverordnung statt.
+<sup>1</sup> Die Anwaltsprüfung findet erstmals im Frühjahr 2005 nach den Bestimmungen des kantonalen Anwaltsgesetzes[^4] und dieser Vollzugsverordnung statt.
 
-<sup>2</sup> Für die Wiederholung nicht bestandener Prüfungen nach altem Recht gelten die Bestimmungen der Verordnung vom 8. April 1972 über die vertragliche Vertretung der Parteien vor den Gerichten (Anwaltsverordnung)[^6] und des Reglementes vom 12. Februar 1993 zur Verordnung über die vertragliche Vertretung der Parteien vor den Gerichten (Anwaltsreglement)[^7].
+<sup>2</sup> Für die Wiederholung nicht bestandener Prüfungen nach altem Recht gelten die Bestimmungen der Verordnung vom 8. April 1972 über die vertragliche Vertretung der Parteien vor den Gerichten (Anwaltsverordnung)[^5] und des Reglementes vom 12. Februar 1993 zur Verordnung über die vertragliche Vertretung der Parteien vor den Gerichten (Anwaltsreglement)[^6].
 
 ###### § 23 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Reglement vom 12. Februar 1993 zur Verordnung über die vertragliche Vertretung der Parteien vor den Gerichten (Anwaltsreglement)[^8] wird aufgehoben.
+<sup>1</sup> Das Reglement vom 12. Februar 1993 zur Verordnung über die vertragliche Vertretung der Parteien vor den Gerichten (Anwaltsreglement)[^7] wird aufgehoben.
 
 ###### § 24 Inkrafttreten
 
@@ -203,19 +201,24 @@ A 2004, 1979
 |---|---|---|---|---|
 | 23.11.2004 | 01.12.2004 | Erlass | Erstfassung | A 2004, 1979 |
 | 12.12.2017 | 01.03.2018 | § 21 | aufgehoben | A 2018, 16 |
+| 20.06.2023 | 01.08.2023 | § 6 Abs. 1 | geändert | 2023-026 |
+| 20.06.2023 | 01.08.2023 | § 6 Abs. 2 | geändert | 2023-026 |
+| 20.06.2023 | 01.08.2023 | § 9 | aufgehoben | 2023-026 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.11.2004 | 01.12.2004 | Erstfassung | A 2004, 1979 |
+| § 6 Abs. 1 | 20.06.2023 | 01.08.2023 | geändert | 2023-026 |
+| § 6 Abs. 2 | 20.06.2023 | 01.08.2023 | geändert | 2023-026 |
+| § 9 | 20.06.2023 | 01.08.2023 | aufgehoben | 2023-026 |
 | § 21 | 12.12.2017 | 01.03.2018 | aufgehoben | A 2018, 16 |
 
 [^1]: NG 267.1
 [^2]: NG 267.1
-[^3]: NG 267.1
-[^4]: SR 935.61
-[^5]: NG 267.1
-[^6]: A 1972 519, 981
+[^3]: SR 935.61
+[^4]: NG 267.1
+[^5]: A 1972 519, 981
+[^6]: A 1993, 407
 [^7]: A 1993, 407
-[^8]: A 1993, 407
