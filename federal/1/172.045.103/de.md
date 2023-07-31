@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/704"
 title: "Verordnung vom 8. November 2006 über die Gebühren des VBS (Gebührenverordnung VBS, GebV-VBS)"
 short: "GebV-VBS"
 lang: "de"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/704/20121001/de/xml/fedlex-data-admin-ch-eli-cc-2006-704-20121001-de-xml-5.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/704/20230801/de/xml/fedlex-data-admin-ch-eli-cc-2006-704-20230801-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Gebühren des VBS
 
 (Gebührenverordnung VBS, GebV-VBS)
 
-vom 8. November 2006 (Stand am 1. Oktober 2012)
+vom 8. November 2006 (Stand am 1. August 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -60,13 +60,7 @@ Die Betreiber von Kernanlagen haben sich an den Kosten für den Betrieb der NAZ 
 
 <sup>2</sup> Wird die Gebühr nach Aufwand berechnet, so gelten dafür die Stundenansätze gemäss Anhang. In den Stundenansätzen sind die Kosten des üblicherweise benötigten Materials enthalten.
 
-<sup>3</sup>
-
-Flugdienstleistungen werden zu den vollen Kosten in Rechnung gestellt. Die Kosten setzen sich zusammen aus den Stundenansätzen für Flugdienstleistungen der Luftwaffe gemäss Anhang Ziffer 2 und den Auslagen für:
-
-- a. speziell abzuschliessende Versicherungen;
-- b. nicht mit dem eigentlichen Flug zusammenhängende Leistungen, die durch die Luftwaffe auf Wunsch des Bestellers ausnahmsweise vermittelt werden;
-- c. erhebliche treibstoffbedingte Mehr- oder Minderkosten.[^4]
+<sup>3</sup> …[^4]
 
 <sup>4</sup> …[^5]
 
@@ -109,27 +103,14 @@ Anhang
 |---|---|---|
 |  | Je nach erforderlicher Sachkenntnis und <br>nach Funktionsstufe | <br>90.– bis 150.– |
 
-## 2 Stundenansätze für Flugdienstleistungen der Luftwaffe
-
-|  | Flugzeugtyp | Franken pro Stunde |
-|---|---|---|
-| 2.1 | Falcon 50 | 8 600.– |
-| 2.2 | Excel Citation | 6 200.– |
-| 2.3 | Beech 1900D | 4 650.– |
-| 2.4 | Super King Air | 4 500.– |
-| 2.5 | Porter PC-6 | 2 300.– |
-| 2.6 | PC-12 | 5 000.– |
-| 2.7 | Twin Otter | 3 200.– |
-| 2.8 | Super Puma/Cougar | 10 900.– |
-| 2.9 | EC 635 | 5 300.– |
-| 2.10 | Drohne ADS-95 (ohne Begleitflugzeug) | 7 300.– |
+## 2 …
 
 [^1]: SR 172.010
 [^2]: SR 172.041.1
 [^3]: Eingefügt durch Art. 20 Ziff. 1 der Notfallschutzverordnung vom 20. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5191).
-[^4]: Fassung gemäss Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5447).
+[^4]: Aufgehoben durch Ziff. II der V vom 16. Juni 2023, mit Wirkung seit 1. Aug. 2023 (AS 2023 324).
 [^5]: Aufgehoben durch Ziff. I der V vom 17. Nov. 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 5447).
 [^6]: SR 172.041.1
 [^7]: SR 172.041.1
-[^8]: [AS 1991 91,1997 2779 Ziff. II 27,1998 2653, 2002 127]
+[^8]: [AS 1991 91;1997 2779 Ziff. II 27;1998 2653; 2002 127]
 [^9]: Die Änderungen können unter AS 2006 4647 konsultiert werden.
