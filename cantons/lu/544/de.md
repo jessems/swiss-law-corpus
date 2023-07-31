@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219781/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231322/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9855"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gebühren an kantonalen Schulen, privaten
 Berufsfachschulen und den Hochschulen des
 Kantons Luzern
 (Schulgeldverordnung)
-vom 3. März 2015 (Stand 1. August 2022)
+vom 3. März 2015 (Stand 1. August 2023)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993 1, auf die
@@ -89,14 +89,13 @@ Die übrigen Studierenden bzw. Doktorierenden haben eine zusätzliche Studiengeb
 3
 Es werden folgende Studiengebühren für Kooperationsstudiengänge mit anderen Hochschulen erhoben: Diese Gebühren entsprechen den ordentlichen Studiengebühren gemäss Absatz 2. Zur Angleichung der Studiengebühren an jene der Kooperationspartner
 kann der Regierungsrat abweichende Gebühren festlegen.
-4
-
 Von den Hörerinnen und Hörern wird pro Semesterwochenstunde eine Gebühr von 150
 Franken erhoben (max. Fr. 800.– pro Semester).
-5
+4
 
 Die Gebühren für Weiterbildungsangebote werden je nach Dauer und Umfang vom
 Rektorat im Rahmen von 300 bis 45 000 Franken festgelegt, wobei weitgehende Kostendeckung zu erreichen ist.
+5
 
 § 2
 
@@ -169,22 +168,21 @@ der allgemeinen Studiengebühr eine Gebühr auferlegt, welche dem Beitrag
 der Vereinbarungskantone entspricht.
 3bis
 Bei Abbruch des Studiums oder des Vorbereitungskurses bis vier Wochen nach Semesterbeginn wird maximal die Hälfte der regulären Schul- und Studiengelder erhoben. *
-3ter
-
 Die Gebühren für Angebote zur Kompensation des obligatorischen Sprachaufenthaltes betragen maximal 450 Franken pro Woche und werden von der Prorektorin oder vom
 Prorektor Ausbildung festgelegt. *
-4
+3ter
 
 Von den Hörerinnen und Hörern wird pro Semesterwochenstunde eine Gebühr von 150
 Franken erhoben.
-5
+4
 
 Die Gebühren für Weiterbildungsangebote werden je nach Dauer und Umfang von der
 Prorektorin oder vom Prorektor Weiterbildung im Rahmen von 50 bis 60 000 Franken
 festgelegt, wobei weitgehende Kostendeckung zu erreichen ist.
-6
+5
 
 Bei Kooperationsstudiengängen können je nach anwendbarem Recht auch die Studiengebühren sowie weitere Abgaben der Kooperationspartner zur Anwendung kommen.
+6
 
 § 3
 
@@ -297,8 +295,6 @@ Berufsbildungszentrum Natur und Ernährung
 
 …*
 
-2
-
 Es werden pro Woche folgende Gebühren für Unterkunft und Verpflegung erhoben:
 a. * intern
 Fr. 185.–
@@ -306,6 +302,7 @@ b. * extern für Lernende (Mittagessen)
 Fr. 55.–
 c. * extern für Berufsleute (Mittagessen)
 Fr. 80.–
+2
 
 § 6
 
@@ -415,11 +412,10 @@ der Schulleitung im Rahmen von 300 bis 45 000 Franken festgelegt, wobei weitgehe
 Kostendeckung zu erreichen ist.
 1
 
-2
-
 Bei Angeboten zum Erwerb und zum Erhalt von Grundkompetenzen Erwachsener
 kann die Schulleitung zugunsten der Lernenden von der Mindestgebühr gemäss Absatz
 1 abweichen. *
+2
 
 § 9
 
@@ -474,14 +470,18 @@ Pädagogische Hochschule Luzern:
 1.
 Aufnahmeprüfung
 Fr. 250.– (im Wiederholungsfall: Fr. 125.–)
-2.
-Bachelor-Abschlussprüfung
+2. * Bachelor-Abschlussprüfung, Master-Abschlussprüfung Sekundarstufe I
 Fr. 400.– (im Wiederholungsfall: Fr. 200.–)
-3.
-Master-Abschlussprüfung, Prüfung Erweiterungsdiplom oder Lehrdiplom
-Sekundarstufe II
+3. * übrige Master-Abschlussprüfungen, Prüfung Erweiterungsdiplom, Diplomprüfung Sekundarstufe II - gymnasiale Bildung
 Fr. 200.– (im Wiederholungsfall: Fr. 100.–)
+1
+
+8
+
+Nr. 544
+
 c.
+
 Gymnasien und Maturitätsschule für Erwachsene:
 1.
 Maturitätsprüfung
@@ -489,12 +489,6 @@ Fr. 250.–
 2.
 Diplomprüfung
 Fr. 250.–
-1
-
-8
-
-Nr. 544
-
 3.
 Sprachprüfung
 Fr. 250.–
@@ -505,9 +499,7 @@ c.bis * Fachmittelschulen:
 1.
 Fachmittelschulabschlussprüfung
 Fr. 250.–
-d.
-Berufsfachschulen: Nachholbildung, Modulprüfung ohne Unterrichtsbesuch
-Fr. 125.–
+d. * …
 e.
 alle übrigen Diplomprüfungen
 Fr. 250.–
@@ -546,6 +538,10 @@ Als Wohnsitz im Sinn dieser Verordnung gilt bei mündigen Lernenden und Studiere
 der zivilrechtliche Wohnsitz der gesetzlichen Vertreterinnen und Vertreter. Als Wohnsitz gilt auch ein unter der Schulgeldverordnung für das Schuljahr 2007/2008 begründeter Wohnsitz.
 1
 
+Nr. 544
+
+9
+
 § 13
 
 Weitere Kosten
@@ -554,16 +550,6 @@ den Schulleitungen in Rechnung gestellt. Vorbehalten bleiben § 39 der Verordnun
 Gesetz über die Gymnasialbildung vom 19. Juni 20018 sowie § 33 der Verordnung zum
 Gesetz über die Berufsbildung und die Weiterbildung vom 6. Juni 20069.
 1
-
-8
-9
-
-SRL Nr. 502
-SRL Nr. 432
-
-Nr. 544
-
-9
 
 § 14
 
@@ -604,6 +590,16 @@ der Gebühren für Aufnahmeverfahren und Prüfungen nicht erbringen, können von
 Schulleitungen abgewiesen werden.
 1
 
+8
+9
+
+SRL Nr. 502
+SRL Nr. 432
+
+10
+
+Nr. 544
+
 § 18
 
 Unzeitiger Ein- und Austritt ausserkantonaler Lernender
@@ -618,10 +614,6 @@ Austritt vor Beginn des zweiten Semesters wird die Hälfte des Schul- oder Studi
 Aufnahmebestätigung und Abmeldung
 Die Schul- und Studiengelder werden auch geschuldet, wenn eine Abmeldung nicht innert 30 Tagen seit Erhalt der schriftlichen Aufnahmebestätigung der Schule erfolgt. *
 1
-
-10
-
-Nr. 544
 
 § 20
 
@@ -654,7 +646,11 @@ Gebühr von höchstens 50 Franken erheben, sofern dies im Voraus schriftlich ang
 
 …
 
+Nr. 544
+
 § 23
+
+11
 
 Aufhebung eines Erlasses
 Die Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen
@@ -670,9 +666,9 @@ Die Verordnung tritt am 1. Juli 2015 in Kraft. Sie ist zu veröffentlichen.
 
 G 2007 517 (SRL Nr. 544)
 
-Nr. 544
+12
 
-11
+Nr. 544
 
 Änderungstabelle - nach Paragraf
 Element
@@ -985,7 +981,7 @@ G 2016 90
 G 2016 90
 G 2016 90
 
-12
+Nr. 544
 Element
 § 6 Abs. 3, a.
 § 6 Abs. 3, b.
@@ -1000,7 +996,10 @@ Element
 § 7 Abs. 1, b., 2.
 § 8 Abs. 2
 § 10 Abs. 1, a., 3.bis
+§ 10 Abs. 1, b., 2.
+§ 10 Abs. 1, b., 3.
 § 10 Abs. 1, c.bis
+§ 10 Abs. 1, d.
 § 11 Abs. 1, b.
 § 14 Abs. 1
 § 14a
@@ -1013,7 +1012,7 @@ Element
 § 22a
 § 22a
 
-Nr. 544
+13
 Beschlussdatum
 31.05.2016
 31.05.2016
@@ -1028,7 +1027,10 @@ Beschlussdatum
 07.04.2020
 25.08.2020
 07.04.2020
+16.05.2023
+16.05.2023
 13.03.2018
+16.05.2023
 13.03.2018
 16.06.2017
 16.06.2017
@@ -1055,7 +1057,10 @@ Inkrafttreten
 01.08.2021
 01.09.2020
 01.08.2020
+01.08.2023
+01.08.2023
 01.08.2018
+01.08.2023
 01.08.2018
 01.08.2017
 01.08.2017
@@ -1082,7 +1087,10 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
 eingefügt
+aufgehoben
 geändert
 geändert
 eingefügt
@@ -1109,7 +1117,10 @@ G 2020-030
 G 2020-030
 G 2020-069
 G 2020-030
+G 2023-050
+G 2023-050
 G 2018-021
+G 2023-050
 G 2018-021
 G 2017-067
 G 2017-067
@@ -1122,9 +1133,9 @@ G 2020-017
 G 2017-095
 G 2021-036
 
-Nr. 544
+14
 
-13
+Nr. 544
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1437,7 +1448,7 @@ G 2020-017
 G 2020-017
 G 2020-017
 
-14
+Nr. 544
 Beschlussdatum
 10.03.2020
 10.03.2020
@@ -1464,8 +1475,11 @@ Beschlussdatum
 18.05.2021
 29.03.2022
 29.03.2022
+16.05.2023
+16.05.2023
+16.05.2023
 
-Nr. 544
+15
 Inkrafttreten
 01.08.2020
 01.08.2020
@@ -1492,6 +1506,9 @@ Inkrafttreten
 01.08.2021
 01.08.2022
 01.08.2022
+01.08.2023
+01.08.2023
+01.08.2023
 
 Element
 § 3 Abs. 1, b., 4.
@@ -1519,6 +1536,9 @@ Element
 § 22a
 § 2 Abs. 3, a.
 § 2 Abs. 3, c. bis
+§ 10 Abs. 1, b., 2.
+§ 10 Abs. 1, b., 3.
+§ 10 Abs. 1, d.
 
 Änderung
 aufgehoben
@@ -1546,6 +1566,9 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+aufgehoben
 
 Fundstelle G
 G 2020-017
@@ -1573,3 +1596,6 @@ G 2021-036
 G 2021-036
 G 2022-019
 G 2022-019
+G 2023-050
+G 2023-050
+G 2023-050
