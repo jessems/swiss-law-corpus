@@ -4,23 +4,23 @@ sr: "412.101.221.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/810"
 title: "Ordonnance du SEFRI du 20 septembre 2011 sur la formation professionnelle initiale de peintre en décors de théâtre avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/810/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-810-20130101-fr-xml-2.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/810/20230801/fr/xml/fedlex-data-admin-ch-eli-cc-2011-810-20230801-fr-xml-2.xml"
 format: "akn"
 ---
 
 412.101.221.72
 
-Ordonnance du SEFRI**<sup>[^1]</sup>**<br>sur la formation professionnelle initiale <br>de peintre en décors de théâtre <br>avec certificat fédéral de capacité (CFC)**[^2]***
+Ordonnance du SEFRI<sup>[^1]</sup><br>sur la formation professionnelle initiale <br>de peintre en décors de théâtre <br>avec certificat fédéral de capacité (CFC)[^2]*
 
-du 20 septembre 2011 (Etat le 1<sup>er</sup> janvier 2013)
+du 20 septembre 2011 (État le 1<sup>er</sup> août 2023)
 
 | 53107 | Peintre en décors de théâtre CFC Theatermalerin EFZ/Theatermaler EFZ Pittrice di scenari AFC/Pittore di scenari AFC |
 |---|---|
 
 Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation <br>professionnelle (LFPr)[^3], <br>vu l’art. 12 de l’ordonnance correspondante du 19 novembre 2003 (OFPr)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 <br>sur la formation professionnelle[^3],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 <br>sur la formation professionnelle (OFPr)[^4],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 <br>sur la protection des jeunes travailleurs (OLT 5)[^5],[^6]
 
 arrête:
 
@@ -74,13 +74,19 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
   - 7. garantir la sécurité au travail et la protection de la santé,
   - 8. garantir la protection de l’environnement.
 
-# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+# Section 3[^7] Sécurité au travail, protection de la santé, protection de l’environnement et développement durable
 
 ###### Art. 5
 
-<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement.
+<sup>1</sup> Dès le début de la formation et tout au long de celle-ci, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier les directives et les recommandations relatives à la communication des dangers et des mesures de sécurité dans ces trois domaines.
 
-<sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
+<sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et sont prises en considération dans les procédures de qualification.
+
+<sup>3</sup> Les aspects liés au développement durable spécifiques à la profession sont transmis dans tous les lieux de formation.
+
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe 2 du plan de formation.
+
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe 2 du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
 # Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
 
@@ -90,7 +96,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 <sup>2</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 1620 périodes d’enseignement. Parmi celles-ci, 180 périodes sont consacrées à l’enseignement du sport.
 
-<sup>3</sup> Les cours interentreprises comprennent au total 42 jours de cours au minimum et 48 au maximum, à raison de 8 heures de cours par jour. Durant le dernier semestre de la formation professionnelle initiale, aucun cours interentreprises n’a lieu.
+<sup>3</sup> Les cours interentreprises comprennent au total 37 jours de cours, à raison de 8 heures de cours par jour. Durant le dernier semestre de la formation professionnelle initiale, aucun cours interentreprises n’a lieu.[^8]
 
 ###### Art. 7 Langue d’enseignement
 
@@ -104,7 +110,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 ###### Art. 8 Plan de formation
 
-<sup>1</sup> Un plan de formation, élaboré par l’organisation compétente du monde du travail et approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^9] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.[^10]
 
 <sup>2</sup>
 
@@ -127,49 +133,50 @@ En outre, le plan de formation fixe:
 
 ###### Art. 9 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
 
-# Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
+# Section 6[^12] Exigences posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise
 
-###### Art. 10 Exigences minimales posées aux formateurs
+###### Art. 10 Exigences posées aux formateurs
 
-Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, let. a et b, OFPr, sont remplies par:
+Les personnes ci-après remplissent les exigences posées aux formateurs:
 
-- a. les peintres en décors de théâtre CFC justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation;
-- b. les peintres en décors de théâtre qualifiés justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation;
-- c. les personnes de professions apparentées titulaires d’un CFC et justifiant des connaissances professionnelles requises propres aux peintres en décors de théâtre CFC et d’au moins 5 ans d’expérience professionnelle dans le domaine de la formation;
-- d. les personnes titulaires d’un titre correspondant de la formation professionnelle supérieure;
-- e. les personnes titulaires d’un diplôme correspondant d’une haute école spécialisée et justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation;
-- f. les personnes titulaires d’un diplôme correspondant d’une haute école universitaire et justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation.
+- a. les peintres en décors de théâtre CFC justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
+- b. les peintres en décors de théâtre qualifiés justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
+- c. les titulaires d’un CFC dans une profession apparentée justifiant des connaissances professionnelles requises propres aux peintres en décors de théâtre CFC et d’au moins 5 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
+- d. les titulaires d’un diplôme correspondant d’une haute école justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent.
 
 ###### Art. 11 Nombre maximal de personnes en formation
 
-<sup>1</sup>
+<sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
 
-Une personne peut être formée dans une entreprise si:
+<sup>2</sup> Une autre personne peut être formée pour chaque professionnel supplémentaire occupé à 100 % ou pour chaque groupe supplémentaire de deux professionnels occupés chacun au moins à 60 %.
 
-- a. un formateur qualifié à cette fin est occupé à 100 %, ou
-- b. deux formateurs qualifiés à cette fin sont occupés chacun au moins à 60 %.
+<sup>3</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité ou d’une qualification équivalente dans le domaine de la personne en formation.
 
-<sup>2</sup> Lorsqu’une personne entre dans sa dernière année de formation professionnelle initiale, une seconde personne peut commencer sa formation.
-
-<sup>3</sup> Une autre personne peut être formée pour chaque professionnel occupé à 100 % ou pour chaque groupe de deux professionnels occupés chacun au moins à 60 % dans l’entreprise.
-
-<sup>4</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité dans le domaine de la personne en formation ou d’une qualification équivalente.
+<sup>4</sup> Dans les entreprises qui ne sont autorisées à former qu’une seule personne, une seconde personne peut commencer sa formation si la première entame sa dernière année de formation professionnelle initiale.
 
 <sup>5</sup> Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
 
-# Section 7 Dossier de formation et dossier des prestations
+# Section 7 Dossier de formation, rapport de formation et dossier des prestations[^13]
 
-###### Art. 12 Entreprise formatrice
+###### Art. 12[^14] Dossier de formation
 
-<sup>1</sup> La personne en formation constitue un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants accomplis ainsi que les compétences et l’expérience acquises dans l’entreprise.
+<sup>1</sup> Pendant la formation à la pratique professionnelle, la personne en formation tient un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants concernant les compétences opérationnelles à acquérir.
 
-<sup>2</sup> Une fois par trimestre, le formateur contrôle et signe le dossier de formation. Il en discute avec la personne en formation au moins une fois par trimestre.
+<sup>2</sup> Au moins une fois par semestre, le formateur contrôle et signe le dossier de formation et en discute avec la personne en formation.
 
-<sup>3</sup> Le formateur établit à la fin de chaque semestre un rapport attestant le niveau atteint par la personne en formation.
+###### Art. 12a[^15] Rapport de formation
 
-###### Art. 13 Formation scolaire et formation initiale en école
+<sup>1</sup> À la fin de chaque semestre, le formateur établit un rapport de formation attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations fournies durant la formation à la pratique professionnelle, à l’école professionnelle et durant les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
+
+<sup>2</sup> Le formateur et la personne en formation conviennent si nécessaire de mesures permettant d’atteindre les objectifs de la formation et fixent des délais en conséquence. Ils consignent les décisions et les mesures prises par écrit.
+
+<sup>3</sup> Au terme du délai fixé, le formateur vérifie l’efficacité des mesures prises; il consigne ses conclusions dans le rapport de formation suivant.
+
+<sup>4</sup> Si les objectifs ne sont pas atteints malgré les mesures prises ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
+
+###### Art. 13 Dossier des prestations fournies dans la formation scolaire et dans la formation initiale en école[^16]
 
 Les prestataires de formations scolaires et de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils établissent un bulletin à son intention au terme de chaque semestre.
 
@@ -199,7 +206,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 36 à 40 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 2 heures et demie à 3 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit et un examen oral. L’examen oral dure 1 heure au maximum;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^17].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -258,28 +265,35 @@ Si le CFC a été obtenu par le biais de la procédure de qualification avec exa
 - a. la note globale;
 - b. les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 19, al. 1, la note d’expérience.
 
-# Section 10 Commission suisse pour le développement professionnel et la qualité
+# Section 10[^18] Commission suisse pour le développement de la profession et la qualité de la formation des peintres en décors de théâtre CFC
 
 ###### Art. 21
 
 <sup>1</sup>
 
-La Commission suisse pour le développement professionnel et la qualité (commission) comprend:
+La Commission suisse pour le développement de la profession et la qualité de la formation despeintres en décors de théâtre CFC (commission) comprend:
 
-- a. trois à cinq représentants de l’association suisse des peintres de décors au théâtre (STMV);
-- b. un à deux représentants du corps des enseignants spécialisés;
-- c. au moins un représentant de la Confédération et au moins un représentant des cantons.
+- a. 3 à 5 représentants de l’Association suisse des peintres en décors de théâtre;
+- b. 1 ou 2 représentants des enseignants des connaissances professionnelles;
+- c. au moins 1 représentant de la Confédération et au moins 1 représentant des cantons.
 
-<sup>2</sup> Les régions linguistiques sont représentées équitablement.
+<sup>2</sup>
 
-<sup>3</sup> La commission s’auto-constitue.
+La composition de la commission doit également:
+
+- a. tendre à une représentation paritaire des sexes;
+- b. garantir une représentation équitable des régions linguistiques.
+
+<sup>3</sup> La commission se constitue elle-même.
 
 <sup>4</sup>
 
-La commission est chargée des tâches suivantes:
+Elle est notamment chargée des tâches suivantes:
 
-- a. adapter régulièrement, au moins tous les 5 ans, le plan de formation décrit à l’art. 8 aux développements économiques, technologiques, écologiques et didactiques. Intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale. Toute modification requiert, d’une part, l’approbation des représentants de la Confédération et des cantons et, d’autre part, l’approbation du SEFRI;
-- b. proposer au SEFRI toute modification de la présente ordonnance induite par des développements constatés, pour autant que ceux-ci touchent aux dispositions de la présente ordonnance, notamment à celles concernant les compétences opérationnelles décrites à l’art. 4.
+- a. examiner la présente ordonnance et le plan de formation au moins tous les 5 ans en fonction des développements économiques, technologiques, écologiques et didactiques; intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale;
+- b. identifier les développements qui requièrent une modification de l’ordonnance et demander à l’organisation du monde du travail compétente de proposer au SEFRI les modifications voulues;
+- c. identifier les développements qui requièrent une adaptation du plan de formation et proposer à l’organisation du monde du travail compétente d’effectuer les adaptations voulues;
+- d. prendre position sur les instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, en particulier les dispositions d’exécution relatives à la procédure de qualification avec examen final.
 
 # Section 11 Dispositions finales
 
@@ -287,14 +301,18 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 26 avril 1993 concernant l’apprentissage et l’examen de fin d’apprentissage de peintre en décors de théâtre[^7];
-- b. le programme d’enseignement professionnel du 26 avril 1993 pour les peintres en décors de théâtre[^8].
+- a. le règlement du 26 avril 1993 concernant l’apprentissage et l’examen de fin d’apprentissage de peintre en décors de théâtre[^19];
+- b. le programme d’enseignement professionnel du 26 avril 1993 pour les peintres en décors de théâtre[^20].
 
 ###### Art. 23 Dispositions transitoires
 
 <sup>1</sup> Les personnes qui ont commencé leur formation de peintre en décors de théâtre avant le 1<sup>er</sup> janvier 2012 l’achèvent selon l’ancien droit.
 
 <sup>2</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2017 l’examen de fin d’apprentissage de peintre en décors de théâtre verront leurs prestations appréciées selon l’ancien droit.
+
+###### Art. 23a[^21] Disposition transitoire concernant la modification du 7 juin 2023
+
+Pour les personnes qui ont commencé leur formation de peintre en décors de théâtre CFC avant l’entrée en vigueur de la modification du 7 juin 2023, les dispositions relatives aux cours interentreprises de l’ancien droit sont applicables.
 
 ###### Art. 24 Entrée en vigueur
 
@@ -306,7 +324,20 @@ Sont abrogés:
 [^2]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^3]: RS 412.10
 [^4]: RS 412.101
-[^5]: RS 412.101.241
-[^6]: RS 412.101.241
-[^7]: FF 1993 II 642
-[^8]: FF 1993 II 642
+[^5]: RS 822.115
+[^6]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
+[^7]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
+[^8]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
+[^9]: Le plan de formation du 7 juin 2023 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^10]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
+[^11]: RS 412.101.241
+[^12]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
+[^13]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
+[^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
+[^15]: Introduit par le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
+[^16]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
+[^17]: RS 412.101.241
+[^18]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
+[^19]: FF 1993 II 642
+[^20]: FF 1993 II 642
+[^21]: Introduit par le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
