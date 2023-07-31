@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224255/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/232231/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.12
 Verordnung über die Zuständigkeitsbereiche der
 Direktionen des Staatsrats und der Staatskanzlei (ZDirV)
-vom 12.03.2002 (Fassung in Kraft getreten am 01.01.2023)
+vom 12.03.2002 (Fassung in Kraft getreten am 01.08.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 45, 46 und 48 Abs. 2 des Gesetzes vom 16. Oktober
@@ -110,9 +110,11 @@ die Advokatur und das Notariat;
 die Aufsicht über die Einrichtungen der beruflichen Vorsorge und die
 Stiftungen;
 o) die Integration der Migrantinnen und Migranten und die Rassismusprävention;
-p) die Entwicklungszusammenarbeit,
+p) die Entwicklungszusammenarbeit;
 q) die Förderung und die Entwicklung des Sports, der Bewegung sowie
-die Massnahmen zur Förderung der Ausübung des Leistungssports,
+die Massnahmen zur Förderung der Ausübung des Leistungssports;
+r)
+die Informationssicherheit;
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 Art. 4
 Direktion der Institutionen und der Land- und Forstwirtschaft
@@ -141,15 +143,16 @@ o) den Tierschutz;
 p) den Wald, die Schutzmassnahmen gegen Naturkatastrophen und das
 Wild;
 q) die Staatsreben,
-r)
-den Natur- und Landschaftsschutz und die Begleitung der Natur-pärke,
-und die weiteren Aufgaben, die ihr zugewiesen werden.
+
 3
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
+r)
+den Natur- und Landschaftsschutz und die Begleitung der Natur-pärke,
+und die weiteren Aufgaben, die ihr zugewiesen werden.
 Art. 5
 Volkswirtschafts- und Berufsbildungsdirektion
 1
@@ -185,16 +188,15 @@ a) die Gesundheitsförderung und -vorsorge;
 b) die Gesundheitsplanung;
 c) die Institutionen des Gesundheitswesens;
 d) die Berufe des Gesundheitswesens;
-e) die Gesundheitspolizei;
-f)
-die Schulzahnpflege;
-g) die Schwangerschaftsberatung und die Sexualinformation;
 4
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
+e)
+f)
+g)
 h)
 i)
 j)
@@ -203,6 +205,9 @@ l)
 m)
 n)
 
+die Gesundheitspolizei;
+die Schulzahnpflege;
+die Schwangerschaftsberatung und die Sexualinformation;
 die nicht veterinärmedizinische Heilmittelkontrolle;
 die Sozialhilfe;
 die Sozialversicherungen;
@@ -237,14 +242,17 @@ das Grundbuch;
 m) die Digitalisierung und die Informationssysteme des Staates;
 n) die Eintreibung von Forderungen des Staates;
 o) die Grundsätze für die Organisation und Führung der Verwaltung;
-p) die Beziehungen zur Gesellschaft der Loterie de la Suisse Romande;
-q) die Kundenbeziehungen zu den Post- und Telekommunikationsunternehmen;
 5
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
+p)
+q)
+
+die Beziehungen zur Gesellschaft der Loterie de la Suisse Romande;
+die Kundenbeziehungen zu den Post- und Telekommunikationsunternehmen;
 r)
 die humanitäre Hilfe,
 und die weiteren Aufgaben, die ihr zugewiesen werden.
@@ -282,14 +290,16 @@ Staatskanzlei
 1
 Der Zuständigkeitsbereich der Staatskanzlei umfasst:
 a) das Sekretariat des Staatsrates;
-b) die Beziehungen zwischen dem Staatsrat und dem Grossen Rat, in Zusammenarbeit mit dem Sekretariat des Grossen Rates;
-c) die Information und den Zugang zu den Dokumenten;
 6
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
+b)
+
+die Beziehungen zwischen dem Staatsrat und dem Grossen Rat, in Zusammenarbeit mit dem Sekretariat des Grossen Rates;
+c) die Information und den Zugang zu den Dokumenten;
 cbis) den Datenschutz;
 cter) die Archivierung der Dokumente der öffentlichen Organe;
 d) die amtlichen Veröffentlichungen;
@@ -325,12 +335,19 @@ Art. 11
 Vollzug
 1
 Die Finanzdirektion wird zusammen mit der Konferenz der Generalsekretäre mit dem Vollzug dieser Verordnung beauftragt.
+
+7
+
+Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
+
 Art. 12
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
-7
+8
+
+122.0.12
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
@@ -493,7 +510,7 @@ Titel geändert
 geändert
 eingefügt
 
-8
+9
 
 Inkrafttreten
 01.01.2003
@@ -606,6 +623,7 @@ Beschluss
 31.01.2022
 31.01.2022
 20.12.2022
+06.07.2023
 
 Berührtes Element
 Art. 5
@@ -613,6 +631,7 @@ Art. 5 Abs. 1
 Art. 8
 Art. 8 Abs. 1
 Art. 8 Abs. 1, h)
+Art. 3 Abs. 1, r)
 
 Änderungstyp
 Titel geändert
@@ -620,6 +639,7 @@ geändert
 Titel geändert
 geändert
 geändert
+eingefügt
 
 122.0.12
 
@@ -629,6 +649,7 @@ Inkrafttreten
 01.02.2022
 01.02.2022
 01.01.2023
+01.08.2023
 
 Quelle (ASF seit 2002)
 2022_009
@@ -636,6 +657,7 @@ Quelle (ASF seit 2002)
 2022_009
 2022_009
 2022_147
+2023_062
 
 Inkrafttreten
 01.01.2003
@@ -664,6 +686,7 @@ Inkrafttreten
 01.02.2022
 01.02.2022
 01.02.2022
+01.08.2023
 01.01.2008
 01.01.2010
 01.04.2019
@@ -676,8 +699,6 @@ Inkrafttreten
 01.01.2008
 01.01.2010
 01.10.2011
-01.04.2012
-01.07.2021
 
 Quelle (ASF seit 2002)
 2002_034
@@ -706,6 +727,7 @@ Quelle (ASF seit 2002)
 2022_009
 2022_009
 2022_009
+2023_062
 2007_126
 2009_102
 2019_023
@@ -718,8 +740,6 @@ Quelle (ASF seit 2002)
 2007_126
 2009_102
 2011_090
-2012_021
-2021_087
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -749,6 +769,7 @@ Art. 3
 Art. 3
 Art. 3 Abs. 1
 Art. 3 Abs. 1, q)
+Art. 3 Abs. 1, r)
 Art. 4
 Art. 4
 Art. 4 Abs. 1, r)
@@ -761,8 +782,6 @@ Art. 6
 Art. 6
 Art. 6
 Art. 6
-Art. 7
-Art. 7 Abs. 1, m)
 
 Änderungstyp
 Grunderlass
@@ -791,6 +810,7 @@ geändert
 Titel geändert
 geändert
 eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
@@ -798,8 +818,6 @@ geändert
 geändert
 geändert
 Titel geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -833,6 +851,7 @@ Beschluss
 31.01.2022
 31.01.2022
 31.01.2022
+06.07.2023
 10.12.2007
 15.09.2009
 02.04.2019
@@ -845,13 +864,13 @@ Beschluss
 10.12.2007
 15.09.2009
 27.09.2011
-06.03.2012
-28.06.2021
 
-9
+10
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 Berührtes Element
+Art. 7
+Art. 7 Abs. 1, m)
 Art. 8
 Art. 8
 Art. 8
@@ -873,6 +892,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 Titel geändert
 geändert
 aufgehoben
@@ -886,6 +907,8 @@ geändert
 eingefügt
 
 Beschluss
+06.03.2012
+28.06.2021
 03.06.2008
 13.04.2010
 06.12.2011
@@ -902,9 +925,11 @@ Beschluss
 15.05.2017
 29.02.2016
 
-10
+11
 
 Inkrafttreten
+01.04.2012
+01.07.2021
 01.07.2008
 01.05.2010
 01.01.2012
@@ -923,6 +948,8 @@ Inkrafttreten
 
 122.0.12
 Quelle (ASF seit 2002)
+2012_021
+2021_087
 2008_058
 2010_047
 2011_135
