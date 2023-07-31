@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "412.11.1"
 title: "RÈGLEMENT des gymnases"
 lang: "fr"
-version: "2022-08-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2122936/html"
+version: "2023-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/87c9cf12-1061-4f1b-ae50-ae6988f9cbad/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18423"
 format: "portal-html"
 ---
@@ -238,7 +238,7 @@ arrête
 
 <sup>5</sup> Aucune admission en classe spéciale n'est possible en 3<sup>e</sup> année.
 
-<sup>6</sup> Si un élève échoue son année ou ne satisfait plus aux critères artistiques ou sportifs au sens de l'alinéa 2, il ne peut pas poursuivre sa formation en classe spéciale.
+<sup>6</sup> Si un élève échoue son année plus d'une fois sur l'ensemble de son cursus d'études ou ne satisfait plus aux critères artistiques ou sportifs au sens de l'alinéa 2, il ne peut pas poursuivre sa formation en classe spéciale.
 
 ###### Art. 23 Autres mesures d'encouragement
 
@@ -252,7 +252,7 @@ arrête
 
 <sup>3</sup> Le Département peut déterminer des exceptions et en fixe les modalités.
 
-<sup>4</sup> L'effectif est limité à 20 élèves dans les classes spéciales pour artistes et sportifs d'élite.
+<sup>4</sup> L'effectif est limité à 20 élèves dans les classes spéciales pour artistes et sportifs d'élite. Des exceptions sont possibles uniquement afin de permettre l'enclassement d'élèves redoublant leur année en classe pour artistes et sportifs d'élite.
 
 ###### Art. 25 Admission en cours d'année scolaire et cas particuliers
 
