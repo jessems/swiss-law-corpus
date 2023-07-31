@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordinanza del 16 gennaio 2019 concernente le multe disciplinari (OMD)"
 short: "OMD"
 lang: "it"
-version: "2023-04-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20230403/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20230403-it-xml-2.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20230801/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20230801-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente le multe disciplinari
 
 (OMD)
 
-del 16 gennaio 2019 (Stato 3 aprile 2023) (Stato 3 aprile 2023)
+del 16 gennaio 2019 (Stato 1° agosto 2023)
 
 Il Consiglio federale svizzero,
 
@@ -579,8 +579,8 @@ Allegato 2
 | 5001. Omissione di recare con sé il permesso di porto di armi (art. 34 cpv. 1 lett. h LArm) | [tab]20 |
 | 5002. Trasporto di un’arma da fuoco senza tenere separate arma e munizioni (art. 34 cpv. 1 lett. n LArm) | [tab]300 |
 | VI. Legge del 19 marzo 2010[^21] sul contrassegno stradale (LUSN) |  |
-| 6001. Utilizzo di una strada nazionale assoggettata alla tassa senza il contrassegno necessario per il periodo di tassazione (art. 14 cpv. 1 in combinato disposto con art. 7 e 8 LUSN) | [tab]200 |
-| 6002. Utilizzo di una strada nazionale assoggettata alla tassa con il contrassegno necessario per il periodo di tassazione non incollato direttamente sul veicolo oppure non al posto prescritto o danneggiato (art. 14 cpv. 1 in combinato disposto con art. 7 e 8 LUSN) | [tab]200 |
+| 6001. Utilizzo di una strada nazionale di prima o di seconda classe senza il contrassegno necessario per il periodo di tassazione (art. 14 cpv. 1 in combinato disposto con art. 6*a*–7*a* e 8 LUSN). | 200 |
+| 6002. Utilizzo di una strada nazionale di prima o di seconda classe con il contrassegno adesivo necessario per il periodo di tassazione non incollato direttamente sul veicolo oppure non al posto prescritto o danneggiato (art. 14 cpv. 1 in combinato disposto con art. 6*a*, 7 e 8 LUSN). | 200 |
 | VII. Legge federale del 3 ottobre 1975[^22] sulla navigazione interna (LNI) |  |
 | **1.****Disposizioni amministrative** | [tab] |
 | 7100. Omissione di tenere a bordo i documenti necessari (art. 45 e 46 LNI, art. 8 ONI[^23], art. 1.06 RNC[^24]) |  |
