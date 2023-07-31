@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.155"
 title: "Verordnung über die Handelsmittelschule"
 lang: "de"
-version: "2019-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.155/versions/2734/show_as_json"
+version: "2023-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.155/versions/3724/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1490"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Handelsmittelschule
 
 (V HMS)
 
-Vom 19.05.2010 (Stand 01.08.2019)
+Vom 19.05.2010 (Stand 01.08.2023)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt die Beurteilungen, die Promotionsentscheide, das Qualifikationsverfahren zur Erlangung des eidgenössischen Fähigkeitszeugnisses (EFZ) Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) sowie die Berufsmaturität kaufmännischer Richtung an Handelsmittelschulen. \*
+<sup>1</sup> Diese Verordnung regelt die Beurteilungen, die Promotionsentscheide, das Qualifikationsverfahren zur Erlangung des eidgenössischen Fähigkeitszeugnisses (EFZ) Kauffrau beziehungsweise Kaufmann sowie die Berufsmaturität mit Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft, an Handelsmittelschulen. \*
 
 ###### § 2 Beurteilung
 
@@ -62,7 +62,7 @@ beschliesst:
 - a) \* die Grundlagenfächer Deutsch, Französisch beziehungsweise Italienisch, Englisch und Mathematik;
 - b) \* die Schwerpunktfächer Finanz und Rechnungswesen sowie Wirtschaft und Recht;
 - c) \* die Ergänzungsfächer Geschichte und Politik sowie Technik und Umwelt;
-- d) \* das für das eidgenössische Fähigkeitszeugnis erforderliche Fach (EFZ-Fach) Information, Kommunikation, Administration (IKA);
+- d) \* das auf den Handlungskompetenzbereichen b.–e. (b. Interagieren in einem vernetzten Arbeitsumfeld, c. Koordinieren von unternehmerischen Arbeitsprozessen, d. Gestalten von Kunden- oder Lieferantenbeziehungen, e. Einsetzen von Technologien der digitalen Arbeitswelt) beruhende Fach Technologie und Kommunikation;
 - e) \* das Fach Sport.
 
 <sup>2</sup> Promotionswirksam in der 2. Klasse sind: \*
@@ -70,16 +70,16 @@ beschliesst:
 - a) \* die Grundlagenfächer Deutsch, Französisch beziehungsweise Italienisch, Englisch und Mathematik;
 - b) \* die Schwerpunktfächer Wirtschaft und Recht sowie Finanz- und Rechnungswesen;
 - c) \* das Ergänzungsfach Geschichte und Politik;
-- d) \* die EFZ-Fächer Information, Kommunikation, Administration (IKA), Projekte Vertiefen und Vernetzen sowie Integrierte Praxisteile (IPT);
-- e) \* ein zusätzliches, allgemeinbildendes Fach der schulisch organisierten Grundbildung gemäss Bildungsplan (SOG+-Fach) und das Fach Sport. Wenn mehr als ein SOG+-Fach belegt wird, zählt dasjenige mit der besseren Note.
+- d) \* die auf den Handlungskompetenzbereichen b.–e. beruhenden Fächer Projektmanagement und Kommunikation, Projekte und Prozesse sowie Technologie und Kommunikation;
+- e) \* ein zusätzliches, allgemeinbildendes Fach der schulisch organisierten Grundbildung (Fach SOG Flexibel) und das Fach Sport. Wenn mehr als ein Fach SOG Flexibel belegt wird, zählt dasjenige mit der besseren Note.
 
 <sup>3</sup> Promotionswirksam im 1. Semester der 3. Klasse sind: \*
 
 - a) die Grundlagenfächer Deutsch, Französisch beziehungsweise Italienisch, Englisch und Mathematik;
 - b) die Schwerpunktfächer Wirtschaft und Recht sowie Finanz- und Rechnungswesen;
 - c) das Ergänzungsfach Geschichte und Politik;
-- d) das EFZ-Fach Information, Kommunikation, Administration (IKA);
-- e) ein SOG+-Fach und das Fach Sport. Wenn mehr als ein SOG+-Fach belegt wird, zählt dasjenige mit der besseren Note.
+- d) \* das auf den Handlungskompetenzbereichen b.–e. beruhende Fach Technologie und Kommunikation;
+- e) \* ein Fach SOG Flexibel und das Fach Sport. Wenn mehr als ein Fach SOG Flexibel belegt wird, zählt dasjenige mit der besseren Note.
 
 ###### § 4a \* Anrechnung bereits erbrachter Lernleistungen
 
@@ -105,7 +105,9 @@ beschliesst:
 
 <sup>1</sup> Wer am Ende der Probezeit die Voraussetzungen gemäss § 5 nicht erfüllt, wird aus der Schule entlassen. \*
 
-<sup>2</sup> Wer nach erfolgter Nichtbeförderung die Voraussetzungen gemäss § 5 ein weiteres Mal nicht erfüllt, wird aus der Schule entlassen. \*
+<sup>2</sup> Wer nach erfolgter Nichtbeförderung die Voraussetzungen gemäss § 5 ein weiteres Mal nicht erfüllt, wird aus der Schule entlassen. Vorbehalten bleibt Absatz 3. \*
+
+<sup>3</sup> Wer das letzte Schuljahr gemäss § 26 Abs. 2 lit. b wiederholt und die Voraussetzungen gemäss § 5 am Ende des 1. Semesters des zu wiederholenden Schuljahrs ein weiteres Mal nicht erfüllt, wird nicht aus der Schule entlassen. \*
 
 ###### § 8 \* …
 
@@ -115,27 +117,25 @@ beschliesst:
 
 ###### § 11 \* …
 
-# 3. EFZ Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) \*
+# 3. EFZ Kauffrau beziehungsweise Kaufmann \*
 
 ###### § 12 Qualifikationsverfahren
 
-<sup>1</sup> Das Qualifikationsverfahren zur Erlangung des eidgenössischen Fähigkeitszeugnisses Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) richtet sich nach den massgebenden Bestimmungen des Bundes und der Verordnung über die Berufs- und Weiterbildung (VBW) vom 7. November 2007[^4].
+<sup>1</sup> Das Qualifikationsverfahren zur Erlangung des eidgenössischen Fähigkeitszeugnisses Kauffrau beziehungsweise Kaufmann richtet sich nach den massgebenden Bestimmungen des Bundes und der Verordnung über die Berufs- und Weiterbildung (VBW) vom 7. November 2007[^4]. \*
 
-<sup>2</sup> Das BKS entscheidet auf Antrag der Schulleitung über das Bestehen des schulischen Teils des Qualifikationsverfahrens. \*
+<sup>2</sup> … \*
 
-# 3.<sup>bis</sup> Betrieblicher Praxisaufenthalt (Langzeitpraktikum) und Ersatzprüfung \*
+<sup>3</sup> Das Qualifikationsverfahren für die Erlangung des EFZ Kauffrau beziehungsweise Kaufmann findet am Ende des betrieblichen Praxisaufenthalts (Langzeitpraktikum) statt. \*
 
-###### § 12a \* Nichteintritt in das Langzeitpraktikum
+# 3.<sup>bis</sup> Betrieblicher Praxisaufenthalt (Langzeitpraktikum) \*
 
-<sup>1</sup> Wer selbst mit einer hypothetischen Note 6,0 in der interdisziplinären Projektarbeit (IDPA) weder den schulischen Teil des Qualifikationsverfahrens für den Erwerb des EFZ Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) noch die Bedingungen für das Bestehen des Berufsmaturitätsabschlusses erfüllt, muss das letzte Schuljahr vor einem zweiten Versuch wiederholen. Erst danach darf ein Eintritt in das Langzeitpraktikum erfolgen.
+###### § 12a \* …
 
-<sup>2</sup> Wer nach Wiederholung des letzten Schuljahrs die Bedingungen gemäss Absatz 1 ein weiteres Mal nicht erfüllt, wird aus der Schule entlassen.
+###### § 12b \* …
 
-###### § 12b \* Ersatzprüfung
+###### § 12c \* Absolvierung des Langzeitpraktikums
 
-<sup>1</sup> Wer selbst mit einer hypothetischen Note 6,0 in der IDPA die schulischen Bedingungen für den Erwerb des EFZ Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) nicht erfüllt, jedoch diejenigen für das Bestehen des Berufsmaturitätsabschlusses, kann eine Ersatzprüfung für alle ungenügenden Fächer des E-Profils absolvieren. Die Ersatzprüfung kann im Anschluss an die Prüfungsperiode oder im Rahmen der nächsten ordentlichen Prüfungsperiode abgelegt werden.
-
-<sup>2</sup> Es zählen lediglich die Noten der Ersatzprüfung ohne Berücksichtigung der Vorschlagsnoten.
+<sup>1</sup> Das Langzeitpraktikum wird in der Regel unmittelbar nach dem schulischen Teil des Lehrgangs absolviert. In begründeten Fällen kann die Schulleitung einen Beginn des Langzeitpraktikums bis maximal zwei Jahre nach dem Abschluss des schulischen Teils gestatten.
 
 # 4. Berufsmaturität
 
@@ -145,7 +145,7 @@ beschliesst:
 
 <sup>1</sup> Die Abschlussprüfung findet am Ende der schulischen Ausbildung statt. \*
 
-<sup>2</sup> Die Zulassung zur Abschlussprüfung setzt den Besuch des letzten Schuljahrs in der Regel an derjenigen Lehranstalt voraus, an welcher die Prüfung abgelegt wird. \*
+<sup>2</sup> Die Zulassung zur Abschlussprüfung setzt den Besuch des letzten Schuljahrs in der Regel an derjenigen Handelsmittelschule voraus, an welcher die Prüfung abgelegt wird. \*
 
 ###### § 13a \* Prüfungsorganisation
 
@@ -189,7 +189,7 @@ beschliesst:
 
 <sup>2</sup> Die Abschlussprüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich bei der für ungültig erklärten Prüfung um den ersten Versuch gehandelt hat. \*
 
-<sup>3</sup> Das letzte Schuljahr muss wiederholt werden. Erst danach darf ein Eintritt in den betrieblichen Praxisaufenthalt (Langzeitpraktikum) erfolgen. Es zählen die Zeugnisnoten des Wiederholungsjahrs für die Abschlussprüfung. \*
+<sup>3</sup> Das letzte Schuljahr muss wiederholt werden. Erst danach darf ein Eintritt in das Langzeitpraktikum erfolgen. Es zählen die Zeugnisnoten des Wiederholungsjahrs als Erfahrungsnoten des 3. Schuljahrs für den Berufsmaturitätsabschluss. \*
 
 ###### § 20 \* …
 
@@ -201,7 +201,7 @@ beschliesst:
 
 ###### § 23 Notengebung und Antrag
 
-<sup>1</sup> Die Notenkonferenz der jeweiligen Schule setzt die Fachnoten fest und die Schulleitung stellt dem BKS Antrag auf Bestehen beziehungsweise Nichtbestehen des Berufsmaturitätsabschlusses. \*
+<sup>1</sup> Die Notenkonferenz der jeweiligen Schule setzt die Fachnoten fest und die Schulleitung erarbeitet die Grundlagen für die Entscheide betreffend Berufsmaturitätsabschluss zuhanden des BKS. \*
 
 ###### § 24 \* …
 
@@ -218,15 +218,11 @@ beschliesst:
 - a) \* die Abschlussprüfung in denjenigen Fächern wiederholen, in denen eine ungenügende Note erzielt wurde,
 - b) \* vor einem zweiten Versuch das letzte Schuljahr wiederholen. Die Abschlussprüfung ist in diesem Fall in allen Fächern zu wiederholen.
 
-<sup>3</sup> Wer weder den schulischen Teil des Qualifikationsverfahrens für den Erwerb des EFZ Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) noch die Bedingungen für das Bestehen des Berufsmaturitätsabschlusses erfüllt, muss das letzte Schuljahr vor einem zweiten Versuch wiederholen. \*
+<sup>3</sup> … \*
 
-<sup>4</sup> Wer nach Wiederholung des letzten Schuljahrs und absolviertem Langzeitpraktikum die Bestehensbedingungen nicht erfüllt, wird aus der Schule entlassen. \*
+<sup>4</sup> … \*
 
-###### § 27 Ersatzprüfung
-
-<sup>1</sup> Wer die Bedingungen für das Bestehen des Berufsmaturitätsabschlusses erfüllt, nicht aber die schulischen Bedingungen für den Erwerb des EFZ Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil), kann eine Ersatzprüfung für alle ungenügenden Fächer des E-Profils absolvieren. Die Ersatzprüfung kann im Anschluss an die Prüfungsperiode oder im Rahmen der nächsten ordentlichen Prüfungsperiode abgelegt werden. \*
-
-<sup>2</sup> Es zählen lediglich die Noten der Ersatzprüfung ohne Berücksichtigung der Vorschlagsnoten.
+###### § 27 \* …
 
 ###### § 28 Erlangung des Berufsmaturitätszeugnisses
 
@@ -250,7 +246,13 @@ beschliesst:
 
 <sup>6</sup> … \*
 
-<sup>7</sup> Für Schülerinnen und Schüler, die den Lehrgang vor dem Schuljahr 2017/18 begonnen haben, gelten die Bestimmungen des bisherigen Rechts. \*
+<sup>7</sup> … \*
+
+<sup>8</sup> Für Schülerinnen und Schüler, die den Lehrgang vor dem Schuljahr 2023/24 begonnen haben, gelten die Bestimmungen des bisherigen Rechts, längstens jedoch bis zum 31. Dezember 2028. \*
+
+<sup>9</sup> Im Falle der Repetition eines Schuljahrs gelten für Schülerinnen und Schüler, die den Lehrgang im Schuljahr 2022/23 begonnen haben, die Bestimmungen des neuen Rechts. \*
+
+<sup>10</sup> Für Schülerinnen und Schüler, die den Lehrgang vor dem Schuljahr 2023/24 begonnen haben und das Qualifikationsverfahren für die Erlangung des EFZ Kauffrau beziehungsweise Kaufmann wiederholen, gelten bis längstens zum 31. Dezember 2028 die Bestimmungen des bisherigen Rechts. Auf ihren schriftlichen Antrag hin werden sie nach neuem Recht beurteilt. \*
 
 ###### § 31 Publikation und Inkrafttreten
 
@@ -367,6 +369,32 @@ Dr. Grünenfelder
 | 15.05.2019 | 01.08.2019 | § 30 Abs. 5 | aufgehoben | 2019/3-14 |
 | 15.05.2019 | 01.08.2019 | § 30 Abs. 6 | aufgehoben | 2019/3-14 |
 | 15.05.2019 | 01.08.2019 | § 30 Abs. 7 | eingefügt | 2019/3-14 |
+| 17.05.2023 | 01.08.2023 | § 1 Abs. 1 | geändert | 2023/05-05 |
+| 17.05.2023 | 01.08.2023 | § 4 Abs. 1, lit. d) | geändert | 2023/05-05 |
+| 17.05.2023 | 01.08.2023 | § 4 Abs. 2, lit. d) | geändert | 2023/05-05 |
+| 17.05.2023 | 01.08.2023 | § 4 Abs. 2, lit. e) | geändert | 2023/05-05 |
+| 17.05.2023 | 01.08.2023 | § 4 Abs. 3, lit. d) | geändert | 2023/05-05 |
+| 17.05.2023 | 01.08.2023 | § 4 Abs. 3, lit. e) | geändert | 2023/05-05 |
+| 17.05.2023 | 01.08.2023 | § 7 Abs. 2 | geändert | 2023/05-05 |
+| 17.05.2023 | 01.08.2023 | § 7 Abs. 3 | eingefügt | 2023/05-05 |
+| 17.05.2023 | 01.08.2023 | Titel 3. | geändert | 2023/05-05 |
+| 17.05.2023 | 01.08.2023 | § 12 Abs. 1 | geändert | 2023/05-05 |
+| 17.05.2023 | 01.08.2023 | § 12 Abs. 2 | aufgehoben | 2023/05-05 |
+| 17.05.2023 | 01.08.2023 | § 12 Abs. 3 | eingefügt | 2023/05-05 |
+| 17.05.2023 | 01.08.2023 | Titel 3.<sup>bis</sup> | geändert | 2023/05-05 |
+| 17.05.2023 | 01.08.2023 | § 12a | aufgehoben | 2023/05-05 |
+| 17.05.2023 | 01.08.2023 | § 12b | aufgehoben | 2023/05-05 |
+| 17.05.2023 | 01.08.2023 | § 12c | eingefügt | 2023/05-05 |
+| 17.05.2023 | 01.08.2023 | § 13 Abs. 2 | geändert | 2023/05-05 |
+| 17.05.2023 | 01.08.2023 | § 19 Abs. 3 | geändert | 2023/05-05 |
+| 17.05.2023 | 01.08.2023 | § 23 Abs. 1 | geändert | 2023/05-05 |
+| 17.05.2023 | 01.08.2023 | § 26 Abs. 3 | aufgehoben | 2023/05-05 |
+| 17.05.2023 | 01.08.2023 | § 26 Abs. 4 | aufgehoben | 2023/05-05 |
+| 17.05.2023 | 01.08.2023 | § 27 | aufgehoben | 2023/05-05 |
+| 17.05.2023 | 01.08.2023 | § 30 Abs. 7 | aufgehoben | 2023/05-05 |
+| 17.05.2023 | 01.08.2023 | § 30 Abs. 8 | eingefügt | 2023/05-05 |
+| 17.05.2023 | 01.08.2023 | § 30 Abs. 9 | eingefügt | 2023/05-05 |
+| 17.05.2023 | 01.08.2023 | § 30 Abs. 10 | eingefügt | 2023/05-05 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -376,6 +404,7 @@ Dr. Grünenfelder
 | Ingress | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
 | § 1 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
 | § 1 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | 2019/3-14 |
+| § 1 Abs. 1 | 17.05.2023 | 01.08.2023 | geändert | 2023/05-05 |
 | § 2a | 25.09.2013 | 01.01.2014 | eingefügt | 2013/7-16 |
 | Titel 2. | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
 | § 3 Abs. 2 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
@@ -385,32 +414,48 @@ Dr. Grünenfelder
 | § 4 Abs. 1, lit. b) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
 | § 4 Abs. 1, lit. c) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
 | § 4 Abs. 1, lit. d) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| § 4 Abs. 1, lit. d) | 17.05.2023 | 01.08.2023 | geändert | 2023/05-05 |
 | § 4 Abs. 1, lit. e) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
 | § 4 Abs. 2 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
 | § 4 Abs. 2, lit. a) | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
 | § 4 Abs. 2, lit. b) | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
 | § 4 Abs. 2, lit. c) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
 | § 4 Abs. 2, lit. d) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| § 4 Abs. 2, lit. d) | 17.05.2023 | 01.08.2023 | geändert | 2023/05-05 |
 | § 4 Abs. 2, lit. e) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| § 4 Abs. 2, lit. e) | 17.05.2023 | 01.08.2023 | geändert | 2023/05-05 |
 | § 4 Abs. 3 | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| § 4 Abs. 3, lit. d) | 17.05.2023 | 01.08.2023 | geändert | 2023/05-05 |
+| § 4 Abs. 3, lit. e) | 17.05.2023 | 01.08.2023 | geändert | 2023/05-05 |
 | § 4a | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
 | § 5 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
 | § 5 Abs. 2 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
 | § 6 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
 | § 7 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
 | § 7 Abs. 2 | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| § 7 Abs. 2 | 17.05.2023 | 01.08.2023 | geändert | 2023/05-05 |
+| § 7 Abs. 3 | 17.05.2023 | 01.08.2023 | eingefügt | 2023/05-05 |
 | § 8 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
 | § 9 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
 | § 10 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
 | § 11 | 11.05.2011 | 01.08.2011 | aufgehoben | 2011/3-32 |
 | Titel 3. | 15.05.2019 | 01.08.2019 | geändert | 2019/3-14 |
+| Titel 3. | 17.05.2023 | 01.08.2023 | geändert | 2023/05-05 |
+| § 12 Abs. 1 | 17.05.2023 | 01.08.2023 | geändert | 2023/05-05 |
 | § 12 Abs. 2 | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| § 12 Abs. 2 | 17.05.2023 | 01.08.2023 | aufgehoben | 2023/05-05 |
+| § 12 Abs. 3 | 17.05.2023 | 01.08.2023 | eingefügt | 2023/05-05 |
 | Titel 3.<sup>bis</sup> | 15.05.2019 | 01.08.2019 | eingefügt | 2019/3-14 |
+| Titel 3.<sup>bis</sup> | 17.05.2023 | 01.08.2023 | geändert | 2023/05-05 |
 | § 12a | 15.05.2019 | 01.08.2019 | eingefügt | 2019/3-14 |
+| § 12a | 17.05.2023 | 01.08.2023 | aufgehoben | 2023/05-05 |
 | § 12b | 15.05.2019 | 01.08.2019 | eingefügt | 2019/3-14 |
+| § 12b | 17.05.2023 | 01.08.2023 | aufgehoben | 2023/05-05 |
+| § 12c | 17.05.2023 | 01.08.2023 | eingefügt | 2023/05-05 |
 | Titel 4.1. | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
 | § 13 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
 | § 13 Abs. 2 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 13 Abs. 2 | 17.05.2023 | 01.08.2023 | geändert | 2023/05-05 |
 | § 13a | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
 | § 13b | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
 | § 14 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
@@ -430,11 +475,13 @@ Dr. Grünenfelder
 | § 19 Abs. 2 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-18 |
 | § 19 Abs. 3 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
 | § 19 Abs. 3 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-18 |
+| § 19 Abs. 3 | 17.05.2023 | 01.08.2023 | geändert | 2023/05-05 |
 | § 20 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
 | Titel 4.2. | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
 | § 21 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
 | § 22 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
 | § 23 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 23 Abs. 1 | 17.05.2023 | 01.08.2023 | geändert | 2023/05-05 |
 | § 24 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
 | § 25 | 20.05.2015 | 01.08.2015 | Titel geändert | 2015/3-15 |
 | § 25 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
@@ -445,7 +492,10 @@ Dr. Grünenfelder
 | § 26 Abs. 2, lit. b) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
 | § 26 Abs. 3 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
 | § 26 Abs. 3 | 15.05.2019 | 01.08.2019 | geändert | 2019/3-14 |
+| § 26 Abs. 3 | 17.05.2023 | 01.08.2023 | aufgehoben | 2023/05-05 |
 | § 26 Abs. 4 | 15.05.2019 | 01.08.2019 | eingefügt | 2019/3-14 |
+| § 26 Abs. 4 | 17.05.2023 | 01.08.2023 | aufgehoben | 2023/05-05 |
+| § 27 | 17.05.2023 | 01.08.2023 | aufgehoben | 2023/05-05 |
 | § 27 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
 | § 27 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | 2019/3-14 |
 | § 28 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | 2019/3-14 |
@@ -465,6 +515,10 @@ Dr. Grünenfelder
 | § 30 Abs. 6 | 03.05.2017 | 01.08.2017 | eingefügt | 2017/5-20 |
 | § 30 Abs. 6 | 15.05.2019 | 01.08.2019 | aufgehoben | 2019/3-14 |
 | § 30 Abs. 7 | 15.05.2019 | 01.08.2019 | eingefügt | 2019/3-14 |
+| § 30 Abs. 7 | 17.05.2023 | 01.08.2023 | aufgehoben | 2023/05-05 |
+| § 30 Abs. 8 | 17.05.2023 | 01.08.2023 | eingefügt | 2023/05-05 |
+| § 30 Abs. 9 | 17.05.2023 | 01.08.2023 | eingefügt | 2023/05-05 |
+| § 30 Abs. 10 | 17.05.2023 | 01.08.2023 | eingefügt | 2023/05-05 |
 
 [^1]: SAR 422.200
 [^2]: SAR 423.120
