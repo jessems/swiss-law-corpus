@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.100"
 title: "Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/5823/show_as_json"
+version: "2023-08-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/6475/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2877"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Geschäftsordnung des Grossen Rates
 
 (GO)
 
-Vom 29. Juni 2006 (Stand 1. Januar 2023)
+Vom 29. Juni 2006 (Stand 1. August 2023)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -31,7 +31,7 @@ erlässt folgendes Gesetz:
 
 <sup>1</sup> Der Grosse Rat wird von seiner Präsidentin oder seinem Präsidenten einberufen.
 
-<sup>2</sup> Er tagt, sooft es die Geschäfte erfordern.
+<sup>2</sup> Er tagt, sooft es die Geschäfte erfordern. Er versammelt sich in der Regel monatlich zu einer Session. Eine Session besteht aus mehreren Sitzungen. \*
 
 <sup>3</sup> Ausserordentlich wird er einberufen,
 
@@ -142,13 +142,13 @@ erlässt folgendes Gesetz:
 
 ###### § 15 Amtsperiode und Amtsjahr
 
-<sup>1</sup> Die Amtsperiode beträgt vier Jahre. Sie beginnt jeweils in der ersten Hälfte des Februars nach der Wahl.
+<sup>1</sup> Die Amtsperiode beträgt vier Jahre. Sie beginnt jeweils am 1. Februar nach den Neuwahlen. Die konstituierende Sitzung findet in der Regel am ersten Mittwoch im Februar nach den Neuwahlen statt. \*
 
 <sup>2</sup> Das Amtsjahr des Grossen Rates beginnt am 1. Februar und endet am 31. Januar.
 
 ###### § 16 Wahl des Präsidiums
 
-<sup>1</sup> Der Grosse Rat wählt in der letzten ordentlichen Sitzung eines Amtsjahres seine Präsidentin oder seinen Präsidenten und seine Statthalterin oder seinen Statthalter für die Dauer des folgenden Amtsjahres.
+<sup>1</sup> Der Grosse Rat wählt in der letzten Session eines Amtsjahres seine Präsidentin oder seinen Präsidenten und seine Statthalterin oder seinen Statthalter für die Dauer des folgenden Amtsjahres. \*
 
 <sup>2</sup> Nach Neuwahlen erfolgt die Wahl in der ersten Sitzung der neuen Amtsperiode. Das älteste und das jüngste anwesende Mitglied des Grossen Rates eröffnen gemeinsam die konstituierende Sitzung. Sie halten ihre Ansprache in alphabetischer Reihenfolge. Das Mitglied, das als zweites gesprochen hat, führt die Wahl der Präsidentin oder des Präsidenten durch. Die Präsidentin oder der Präsident übernimmt anschliessend den Vorsitz.
 
@@ -177,7 +177,8 @@ erlässt folgendes Gesetz:
 - g) es schlägt dem Grossen Rat die Leiterin oder den Leiter des Parlamentsdienstes vor und wählt dessen übrige Mitarbeiterinnen und Mitarbeiter,
 - h) es koordiniert die Öffentlichkeitsarbeit des Grossen Rates und seiner Organe,
 - i) \* es entscheidet über die Einreihung der Stellen sowie ad personam-Einreihungen der dem Grossen Rat unterstellten oder zugeordneten Dienste,
-- j) \* es entscheidet über die Teilnahme der Gerichte an den Grossratssitzungen gemäss § 27a.
+- j) \* es entscheidet über die Teilnahme der Gerichte an den Grossratssitzungen gemäss § 27a,
+- k) \* es vertritt den Grossen Rat in allen ihn betreffenden rechtlichen Verfahren.
 
 ###### § 19 Parlamentsdienst
 
@@ -195,6 +196,8 @@ erlässt folgendes Gesetz:
 
 <sup>1</sup> Die Präsidentin oder der Präsident, in seiner Vertretung die Statthalterin oder der Statthalter, leitet die Verhandlungen des Rats und des Ratsbüros. Sie oder er sorgt dafür, dass die Geschäftsordnung eingehalten und der parlamentarische Anstand gewahrt wird.
 
+<sup>1<sup>bis</sup></sup> Die Präsidentin oder der Präsident orientiert sich bei der Wahrung des parlamentarischen Anstands an den in der Kantonsverfassung verankerten Grundrechten und Grundrechtszielen. \*
+
 <sup>2</sup> Die Grossratspräsidentin oder der Grossratspräsident vertritt den Rat als oberste Behörde des Kantons und der Stadt Basel gegenüber den anderen Behörden, der Bevölkerung und einer weiteren Öffentlichkeit.
 
 <sup>3</sup> Die Grossratspräsidentin oder der Grossratspräsident vertritt das Ratsbüro gegenüber den einzelnen Mitgliedern des Rats und dem Parlamentsdienst.
@@ -203,11 +206,15 @@ erlässt folgendes Gesetz:
 
 <sup>1</sup> Wer sich in beleidigender Weise äussert oder die Verhandlungen stört, ist vom Präsidium zur Ordnung zu rufen. Dieses entzieht Votierenden, die in der gleichen Sitzung zum zweiten Mal zur Ordnung gerufen werden, gleichzeitig das Wort.
 
-<sup>2</sup> Das Präsidium fordert Mitglieder, die fortgesetzt die Ordnung stören, auf, den Saal zu verlassen. Eine Rückkehr ist frühestens auf den folgenden Sitzungshalbtag möglich. Kommt ein Mitglied der Aufforderung zum Verlassen des Saales nicht nach, beschliesst das Plenum über den Ausschluss für die Dauer der Sitzung. Weigern sich Ausgeschlossene, den Saal zu verlassen, lässt sie das Präsidium abführen. \*
+<sup>2</sup> Das Präsidium fordert Mitglieder, die fortgesetzt die Ordnung stören, auf, die Parlamentszone zu verlassen. Eine Rückkehr ist frühestens auf die folgende Sitzung möglich und der Ausschluss darf längstens für die Dauer der Session ausgesprochen werden. Kommt ein Mitglied der Aufforderung zum Verlassen der Parlamentszone nicht nach, beschliesst das Plenum über den Ausschluss für die Dauer der Session. Weigern sich Ausgeschlossene, die Parlamentszone zu verlassen, lässt sie das Präsidium abführen. \*
 
 <sup>3</sup> Im Falle der Ruhestörung ist das Präsidium befugt, die Sitzung zu unterbrechen oder zu vertagen.
 
 <sup>4</sup> Das Präsidium kann Ruhestörende von der Tribüne weisen oder die ganze Tribüne räumen lassen.
+
+<sup>5</sup> Verstösst ein Mitglied an den Sitzungstagen ausserhalb des Ratssaals, aber innerhalb der Parlamentszone gegen den parlamentarischen Anstand, entscheidet das Ratsbüro auf Antrag des Präsidiums über die Sanktion analog Abs. 1 und 2. Dem betroffenen Mitglied ist das rechtliche Gehör zu gewähren. \*
+
+<sup>6</sup> Das Präsidium weist Vorstösse, die den parlamentarischen Anstand verletzen, zur Verbesserung innert kurzer Frist zurück. Wird der Vorstoss innert Frist nicht verbessert neu eingereicht, entscheidet das Ratsbüro über das weitere Vorgehen. \*
 
 # 2. Behandlung der Geschäfte
 
@@ -230,7 +237,7 @@ erlässt folgendes Gesetz:
 
 ###### § 24 Tagesordnung
 
-<sup>1</sup> Zu Beginn der Sitzung wird die von der Präsidentin oder vom Präsidenten im Einvernehmen mit dem Regierungsrat aufgestellte Tagesordnung bereinigt. Hat der Grosse Rat die Tagesordnung genehmigt, kann nur mit einem Mehr von zwei Dritteln der Stimmen davon abgewichen werden.
+<sup>1</sup> Zu Beginn der Session wird die von der Präsidentin oder vom Präsidenten im Einvernehmen mit dem Regierungsrat aufgestellte Tagesordnung bereinigt. Hat der Grosse Rat die Tagesordnung genehmigt, kann nur mit einem Mehr von zwei Dritteln der Stimmen davon abgewichen werden. \*
 
 ###### § 25 Rückzug von Vorlagen
 
@@ -264,7 +271,7 @@ erlässt folgendes Gesetz:
 
 ###### § 29 Mehr \*
 
-<sup>1</sup> Sofern Verfassung und Gesetz nichts anderes festlegen, entscheidet das einfache Mehr der Stimmen
+<sup>1</sup> Sofern Verfassung und Gesetz nichts anderes festlegen, entscheidet das einfache Mehr der Stimmen.
 
 <sup>1<sup>bis</sup></sup> Benötigt ein Beschluss zwei Drittel der Stimmen, bleiben die Enthaltungen unberücksichtigt. \*
 
@@ -314,7 +321,7 @@ erlässt folgendes Gesetz:
 
 ###### § 37 \* Jahresbericht
 
-<sup>1</sup> Der Jahresbericht für das verflossene Jahr muss bis spätestens am 15. April im Besitz des Präsidiums der Finanzkommission und der Sachkommissionen und im Besitz des Präsidiums der Geschäftsprüfungskommission sein. Die Sachkommissionen erstatten ihre Berichte an die Finanzkommission bis spätestens Ende Mai. Die Finanzkommission hat bis spätestens Mitte Juni ihren schriftlichen Bericht zu erstatten.
+<sup>1</sup> Der Jahresbericht für das vergangene Jahr muss bis spätestens am 15. April im Besitz des Präsidiums der Finanzkommission und der Sachkommissionen und im Besitz des Präsidiums der Geschäftsprüfungskommission sein. Die Sachkommissionen erstatten ihre Berichte an die Finanzkommission bis spätestens Ende Mai. Die Finanzkommission hat bis spätestens Mitte Juni ihren schriftlichen Bericht zu erstatten. \*
 
 <sup>2</sup> Die Geschäftsprüfungskommission hat bis spätestens Mitte September ihren schriftlichen Bericht zu erstatten.
 
@@ -368,7 +375,7 @@ erlässt folgendes Gesetz:
 
 <sup>4</sup> Der Grosse Rat kann jederzeit bei der Beratung eines Zwischenberichtes des Regierungsrates entscheiden, ob die Motion stehen zu lassen oder ob sie abzuschreiben sei. \*
 
-<sup>4<sup>bis</sup></sup> Beschliesst der Grosse Rat, die Motion stehen zu lassen, so entscheidet er, wer sie zu behandeln hat und gegebenenfalls in welcher Frist. Er kann die Motion zur weiteren Bearbeitung dem Regierungsrat oder, wenn keine Motion gemäss § 42 Abs. 1<sup>bis</sup> vorliegt, an das Ratsbüro oder eine Grossratskommission überweisen. \*
+<sup>4<sup>bis</sup></sup> Beschliesst der Grosse Rat, die Motion stehen zu lassen, so entscheidet er, wer sie zu behandeln hat und gegebenenfalls in welcher Frist. Die Frist beträgt höchstens zwei Jahre. Er kann die Motion zur weiteren Bearbeitung dem Regierungsrat oder, wenn keine Motion gemäss § 42 Abs. 1<sup>bis</sup> vorliegt, an das Ratsbüro oder eine Grossratskommission überweisen. \*
 
 <sup>5</sup> Die Motion ist erfüllt, wenn der Regierungsrat dem Grossen Rat die darin verlangte Vorlage unterbreitet oder die Massnahme ergriffen hat. Mit dem Entscheid über Eintreten auf die Vorlage ist die Motion abgeschrieben. Bei bereits ergriffenen Massnahmen entscheidet der Grosse Rat über die Abschreibung der Motion anhand des Berichts des Regierungsrates. \*
 
@@ -388,11 +395,11 @@ erlässt folgendes Gesetz:
 
 ###### § 46 Inhalt und Eintretensbeschluss
 
-<sup>1</sup> In der Form des Planungsanzugs kann der Grosse Rat, auf Antrag eines seiner Mitglieder oder einer ständigen Kommission, dem Regierungsrat im Bericht zum Budget eine Änderung der Schwerpunkte sowie eine Änderung der politischen Ziele pro Aufgaben- und Ressourcenfeld beantragen. \*
+<sup>1</sup> In der Form des Planungsanzugs kann der Grosse Rat, auf Antrag eines seiner Mitglieder oder einer ständigen Kommission, dem Regierungsrat im Bericht zum Budget eine Änderung der Schwerpunkte sowie der politischen Ziele und Massnahmen beantragen. \*
 
-<sup>2</sup> Der Grosse Rat entscheidet in der Budgetsitzung, ob der Planungsanzug an den Regierungsrat zur Stellungnahme bis zur Sitzung vor den nächsten Sommerferien überwiesen werden soll. \*
+<sup>2</sup> Der Grosse Rat entscheidet in der Budgetsitzung, ob der Planungsanzug an den Regierungsrat zur Stellungnahme bis zur Session vor den nächsten Sommerferien überwiesen werden soll. \*
 
-<sup>3</sup> Vor dem Überweisungsentscheid findet nur dann eine Diskussion statt, wenn ein Antrag auf Nichteintreten vorliegt.
+<sup>3</sup> … \*
 
 ###### § 47 Weiteres Verfahren
 
@@ -410,7 +417,7 @@ erlässt folgendes Gesetz:
 
 <sup>1</sup> Mit einem Budgetpostulat kann jedes Mitglied des Grossen Rates oder eine ständige Kommission dem Regierungsrat Antrag auf eine Verminderung der Einnahmen oder eine Erhöhung der Ausgaben im Budget stellen. Das Budgetpostulat ist dem Präsidium bis zum Schluss der Budgetsitzung schriftlich einzureichen.
 
-<sup>2</sup> Der Grosse Rat entscheidet an der nächstfolgenden ordentlichen Sitzung, ob ein Budgetpostulat dem Regierungsrat überwiesen wird.
+<sup>2</sup> Der Grosse Rat entscheidet an der nächstfolgenden Session, ob ein Budgetpostulat dem Regierungsrat überwiesen wird. \*
 
 <sup>3</sup> Der Regierungsrat hat zu einem überwiesenen Budgetpostulat so rechtzeitig zu berichten, dass es spätestens im April im Rat behandelt werden kann.
 
@@ -420,7 +427,7 @@ erlässt folgendes Gesetz:
 
 <sup>1</sup> Mit einem Vorgezogenen Budgetpostulat kann jedes Mitglied des Grossen Rates oder eine ständige Kommission dem Regierungsrat beantragen, in einem zukünftigen Budget Veränderungen vorzunehmen.
 
-<sup>2</sup> Vorgezogene Budgetpostulate, die das nächste Budget betreffen, sind so einzureichen, dass ihre Überweisung an der Februar-Sitzung des Grossen Rates behandelt werden kann.
+<sup>2</sup> Vorgezogene Budgetpostulate, die das nächste Budget betreffen, sind so einzureichen, dass ihre Überweisung an der Februar-Session des Grossen Rates behandelt werden kann. \*
 
 <sup>3</sup> Bei Einreichung des Vorgezogenen Budgetpostulats findet nur dann eine Diskussion statt, wenn ein Antrag auf Nichteintreten vorliegt.
 
@@ -446,9 +453,9 @@ erlässt folgendes Gesetz:
 
 <sup>1</sup> Jedes Mitglied des Grossen Rates oder die ständigen Kommissionen haben das Recht, den Antrag auf Ergreifung des Standesreferendums gemäss Art. 141 Abs. 1 der Bundesverfassung zu stellen.
 
-<sup>2</sup> Der Antrag ist mit einer kurzen Begründung und einer Kopie des Erlasses, gegen den sich das Referendum richten soll, beim Parlamentsdienst einzureichen. Er ist von diesem unverzüglich an die Mitglieder des Grossen Rates und des Regierungsrates zu versenden und auf die Tagesordnung der nächsten Sitzung des Grossen Rates zu setzen.
+<sup>2</sup> Der Antrag ist mit einer kurzen Begründung und einer Kopie des Erlasses, gegen den sich das Referendum richten soll, beim Parlamentsdienst einzureichen. Er ist von diesem unverzüglich an die Mitglieder des Grossen Rates und des Regierungsrates zu versenden und auf die Tagesordnung der nächsten Session des Grossen Rates zu setzen. \*
 
-<sup>3</sup> Über die Ergreifung des Referendums kann an dieser Sitzung Beschluss gefasst werden.
+<sup>3</sup> Über die Ergreifung des Referendums kann an dieser Session Beschluss gefasst werden. \*
 
 ## (3.)VII. Resolution und Parlamentarische Erklärung
 
@@ -466,9 +473,9 @@ erlässt folgendes Gesetz:
 
 <sup>1</sup> In der Form einer Interpellation hat jedes Mitglied des Grossen Rates das Recht, vom Regierungsrat Auskunft zu verlangen. Gegenstand einer Interpellation können die Verwaltung oder Angelegenheiten sein, die die Interessen des Kantons berühren.
 
-<sup>2</sup> Ein Ratsmitglied kann an einer Sitzung nicht mehr als eine Interpellation einreichen.
+<sup>2</sup> Ein Ratsmitglied darf an einer Session höchstens eine Interpellation einreichen. \*
 
-<sup>3</sup> Der Regierungsrat beantwortet die Interpellation mündlich oder schriftlich. Sofern der Grosse Rat nicht anders beschliesst, erfolgt die mündliche Beantwortung in der Sitzung, für welche die Interpellation eingereicht wurde, oder in der Fortsetzungssitzung. Die schriftliche Beantwortung ist den Ratsmitgliedern vor der nächsten Sitzung zuzustellen.
+<sup>3</sup> Der Regierungsrat beantwortet die Interpellation mündlich oder schriftlich. Sofern der Grosse Rat nicht anders beschliesst, erfolgt die mündliche Beantwortung in der Session, für welche die Interpellation eingereicht wurde. Die schriftliche Beantwortung ist den Ratsmitgliedern vor der nächsten Session zuzustellen. \*
 
 ###### § 57 Schriftliche Anfrage
 
@@ -504,13 +511,15 @@ erlässt folgendes Gesetz:
 
 <sup>2</sup> Besteht für Verwaltungsangelegenheiten, über die eine Kommission von der zuständigen Amtsstelle Auskunft erhält, eine besondere gesetzliche Pflicht zur Verschwiegenheit, so sind auch die Mitglieder der Kommission dieser Pflicht ohne besonderen Beschluss unterworfen.
 
+<sup>3</sup> Die Kommissionspräsidien der Oberaufsichtskommissionen und parlamentarischer Untersuchungskommissionen dürfen sich ohne Rücksprache mit der jeweiligen Kommission über die Geschäfte in den Oberaufsichtskommissionen und parlamentarischen Untersuchungskommissionen austauschen. Dieser Informationsaustausch unterliegt der Vertraulichkeitsstufe des jeweiligen Geschäfts. Die Kommissionspräsidien sind verpflichtet, der Kommission über die Absprache Bericht zu erstatten, dies ist zu protokollieren. \*
+
 ###### § 62 Verletzung der Vertraulichkeit oder der Geheimhaltung
 
 <sup>1</sup> Bei Verletzung der Vertraulichkeit oder der Geheimhaltung sorgt das Ratsbüro für die Abklärung des Sachverhaltes. Es kann diese Aufgabe selber übernehmen oder eine geeignete bestehende Grossratskommission, insbesondere die Disziplinarkommission für die Gerichte und die Staatsanwaltschaft, damit betrauen oder aber die Untersuchung den Strafverfolgungsbehörden überlassen. Es erteilt die nötigen Aussageermächtigungen. Die Präsidentin oder der Präsident des Grossen Rates hat dem fehlbaren Ratsmitglied einen Verweis zu erteilen und den Grossen Rat zu orientieren. Sie oder er kann zudem Anträge stellen. \*
 
 ###### § 63 Amtsdauer
 
-<sup>1</sup> Die ständigen Kommissionen und ihre Präsidien werden an der ersten Grossratssitzung jeder Amtsperiode für deren Dauer vom Grossen Rat gewählt.
+<sup>1</sup> Die ständigen Kommissionen und ihre Präsidien werden an der ersten Session jeder Amtsperiode für deren Dauer vom Grossen Rat gewählt. \*
 
 <sup>2</sup> Die Amtsdauer der Mitglieder der ständigen und der besonderen Kommissionen endet mit ihrem Ausscheiden aus der Fraktion oder mit der Amtsperiode des Grossen Rates. \*
 
@@ -527,11 +536,13 @@ erlässt folgendes Gesetz:
 
 ###### § 64 Stellvertretung
 
-<sup>1</sup> Falls ein Mitglied einer ständigen oder einer besonderen Kommission aus persönlichen oder beruflichen Gründen länger als zwei Monate verhindert ist, an der Ratstätigkeit teilzunehmen, kann die Fraktion eine Stellvertretung bezeichnen.
+<sup>1</sup> Falls ein Mitglied einer ständigen oder einer besonderen Kommission sowie des Ratsbüros aus persönlichen oder beruflichen Gründen länger als zwei Monate verhindert ist, an der Kommissions- oder Ratsbüroarbeit teilzunehmen, kann die Fraktion eine Stellvertretung bezeichnen. \*
 
 <sup>1<sup>bis</sup></sup> Bei staatsvertraglichen Gremien bezeichnet das Ratsbüro die Stellvertretung auf Antrag der betreffenden Kommission. \*
 
 <sup>2</sup> Dauert die Stellvertretung länger als sechs Monate, so muss der Grosse Rat die Stellvertretung genehmigen.
+
+<sup>3</sup> Eine Stellvertretung in den Kommissionen schliesst die Teilnahme des vertretenen Ratsmitglieds an den Sitzungen im Plenum und weiteren Kommissionen nicht aus. \*
 
 ## (4.)II. Ständige Kommissionen
 
@@ -679,6 +690,8 @@ erlässt folgendes Gesetz:
 
 <sup>2</sup> Spezialkommissionen bestehen aus dreizehn Mitgliedern. Der Grosse Rat kann mit einer Mehrheit von zwei Dritteln der Stimmen eine andere Zahl von Mitgliedern festlegen. \*
 
+<sup>2<sup>bis</sup></sup> Spezialkommissionen bleiben auch über einen Legislaturwechsel hinaus bestehen. \*
+
 <sup>3</sup> Nach Verabschiedung des Schlussberichts durch den Grossen Rat erlischt das Mandat der Spezialkommission.
 
 ###### § 83 Bestellung durch das Ratsbüro
@@ -825,12 +838,39 @@ KB 05.07.2006
 | 19.05.2021 | 29.07.2021 | § 72 Abs. 2 | geändert | KB 22.05.2021 |
 | 19.05.2021 | 29.07.2021 | § 88a | eingefügt | KB 22.05.2021 |
 | 20.10.2021 | 24.10.2021 | § 1a | eingefügt | KB 23.10.2021 |
+| 08.02.2023 | 01.08.2023 | § 1 Abs. 2 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 15 Abs. 1 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 16 Abs. 1 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 18 Abs. 2, lit. j) | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 18 Abs. 2, lit. k) | eingefügt | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 20 Abs. 1<sup>bis</sup> | eingefügt | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 21 Abs. 2 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 21 Abs. 5 | eingefügt | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 21 Abs. 6 | eingefügt | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 24 Abs. 1 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 37 Abs. 1 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 43 Abs. 4<sup>bis</sup> | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 46 Abs. 1 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 46 Abs. 2 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 46 Abs. 3 | aufgehoben | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 49 Abs. 2 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 50 Abs. 2 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 53 Abs. 2 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 53 Abs. 3 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 56 Abs. 2 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 56 Abs. 3 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 61 Abs. 3 | eingefügt | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 63 Abs. 1 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 64 Abs. 1 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 64 Abs. 3 | eingefügt | KB 11.02.2023 |
+| 08.02.2023 | 01.08.2023 | § 82 Abs. 2<sup>bis</sup> | eingefügt | KB 11.02.2023 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.06.2006 | 09.09.2006 | Erstfassung | KB 05.07.2006 |
+| § 1 Abs. 2 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
 | § 1a | 20.10.2021 | 24.10.2021 | eingefügt | KB 23.10.2021 |
 | § 2 Abs. 2 | 17.10.2012 | 01.02.2013 | aufgehoben | - |
 | § 9 | 05.12.2007 | 01.02.2009 | Titel geändert | - |
@@ -842,13 +882,22 @@ KB 05.07.2006
 | § 14 Abs. 1<sup>bis</sup> | 06.12.2017 | 01.02.2018 | eingefügt | KB 09.12.2017 |
 | § 14 Abs. 2 | 11.05.2011 | 01.02.2013 | aufgehoben | - |
 | § 14 Abs. 3 | 11.05.2011 | 01.02.2013 | aufgehoben | - |
+| § 15 Abs. 1 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
+| § 16 Abs. 1 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
 | § 18 Abs. 1 | 13.03.2013 | 28.04.2013 | geändert | - |
 | § 18 Abs. 2, lit. f) | 13.03.2013 | 28.04.2013 | geändert | - |
 | § 18 Abs. 2, lit. i) | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 18 Abs. 2, lit. j) | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
+| § 18 Abs. 2, lit. j) | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
+| § 18 Abs. 2, lit. k) | 08.02.2023 | 01.08.2023 | eingefügt | KB 11.02.2023 |
+| § 20 Abs. 1<sup>bis</sup> | 08.02.2023 | 01.08.2023 | eingefügt | KB 11.02.2023 |
 | § 21 Abs. 2 | 09.09.2015 | 25.10.2015 | geändert | KB 12.09.2015 |
+| § 21 Abs. 2 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
+| § 21 Abs. 5 | 08.02.2023 | 01.08.2023 | eingefügt | KB 11.02.2023 |
+| § 21 Abs. 6 | 08.02.2023 | 01.08.2023 | eingefügt | KB 11.02.2023 |
 | § 23 | 07.12.2011 | 06.06.2012 | Titel geändert | - |
 | § 23 Abs. 2 | 07.12.2011 | 06.06.2012 | geändert | - |
+| § 24 Abs. 1 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
 | § 27a | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
 | § 29 | 09.09.2015 | 25.10.2015 | Titel geändert | KB 12.09.2015 |
 | § 29 Abs. 1<sup>bis</sup> | 09.09.2015 | 25.10.2015 | eingefügt | KB 12.09.2015 |
@@ -857,6 +906,7 @@ KB 05.07.2006
 | § 31 Abs. 1 | 06.12.2017 | 01.02.2018 | geändert | KB 09.12.2017 |
 | § 35 | 07.01.2009 | 17.05.2009 | totalrevidiert | - |
 | § 37 | 14.03.2012 | 01.04.2012 | totalrevidiert | - |
+| § 37 Abs. 1 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
 | § 38 Abs. 1<sup>bis</sup> | 09.09.2015 | 25.10.2015 | eingefügt | KB 12.09.2015 |
 | § 38 Abs. 2 | 09.09.2015 | 25.10.2015 | geändert | KB 12.09.2015 |
 | § 38 Abs. 3 | 09.09.2015 | 25.10.2015 | geändert | KB 12.09.2015 |
@@ -865,25 +915,39 @@ KB 05.07.2006
 | § 42 Abs. 2 | 09.09.2015 | 24.04.2016 | geändert | KB 12.03.2016 |
 | § 43 Abs. 4 | 06.12.2017 | 01.02.2018 | geändert | KB 09.12.2017 |
 | § 43 Abs. 4<sup>bis</sup> | 06.12.2017 | 01.02.2018 | eingefügt | KB 09.12.2017 |
+| § 43 Abs. 4<sup>bis</sup> | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
 | § 43 Abs. 5 | 09.09.2015 | 24.04.2016 | geändert | KB 12.03.2016 |
 | § 43 Abs. 5 | 06.12.2017 | 01.02.2018 | geändert | KB 09.12.2017 |
 | § 46 Abs. 1 | 07.01.2009 | 17.05.2009 | geändert | - |
+| § 46 Abs. 1 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
 | § 46 Abs. 2 | 07.01.2009 | 17.05.2009 | geändert | - |
+| § 46 Abs. 2 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
+| § 46 Abs. 3 | 08.02.2023 | 01.08.2023 | aufgehoben | KB 11.02.2023 |
 | § 47 Abs. 1 | 07.01.2009 | 17.05.2009 | geändert | - |
 | § 48 | 07.01.2009 | 17.05.2009 | aufgehoben | - |
+| § 49 Abs. 2 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
+| § 50 Abs. 2 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
 | § 52 Abs. 1 | 12.11.2008 | 01.02.2009 | geändert | - |
 | § 52 Abs. 2 | 09.09.2015 | 25.10.2015 | geändert | KB 12.09.2015 |
 | § 52 Abs. 3 | 17.10.2012 | 01.02.2013 | geändert | - |
 | § 52 Abs. 4 | 17.10.2012 | 01.02.2013 | geändert | - |
 | § 52 Abs. 5 | 12.11.2008 | 01.02.2009 | geändert | - |
+| § 53 Abs. 2 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
+| § 53 Abs. 3 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
 | § 55 | 12.11.2008 | 01.02.2009 | eingefügt | - |
+| § 56 Abs. 2 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
+| § 56 Abs. 3 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
 | § 60 Abs. 2 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 60 Abs. 3 | 09.09.2015 | 25.10.2015 | geändert | KB 12.09.2015 |
+| § 61 Abs. 3 | 08.02.2023 | 01.08.2023 | eingefügt | KB 11.02.2023 |
 | § 62 Abs. 1 | 06.12.2017 | 01.02.2018 | geändert | KB 09.12.2017 |
+| § 63 Abs. 1 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
 | § 63 Abs. 2 | 11.05.2011 | 01.02.2013 | geändert | - |
 | § 63 Abs. 3 | 11.05.2011 | 01.02.2013 | eingefügt | - |
 | § 63a | 11.05.2011 | 01.02.2013 | eingefügt | - |
+| § 64 Abs. 1 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
 | § 64 Abs. 1<sup>bis</sup> | 06.12.2017 | 01.02.2018 | eingefügt | KB 09.12.2017 |
+| § 64 Abs. 3 | 08.02.2023 | 01.08.2023 | eingefügt | KB 11.02.2023 |
 | § 67 | 11.05.2011 | 01.02.2013 | totalrevidiert | - |
 | § 68 | 14.03.2012 | 01.04.2012 | totalrevidiert | - |
 | § 69 Abs. 3 | 06.12.2017 | 01.02.2018 | geändert | KB 09.12.2017 |
@@ -896,6 +960,7 @@ KB 05.07.2006
 | § 77 Abs. 1 | 06.12.2017 | 01.02.2018 | geändert | KB 09.12.2017 |
 | § 79 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 82 Abs. 2 | 11.05.2011 | 01.02.2013 | geändert | - |
+| § 82 Abs. 2<sup>bis</sup> | 08.02.2023 | 01.08.2023 | eingefügt | KB 11.02.2023 |
 | Titel 4.III.c) | 06.12.2017 | 01.02.2018 | eingefügt | KB 09.12.2017 |
 | § 84a | 06.12.2017 | 01.02.2018 | eingefügt | KB 09.12.2017 |
 | Titel (4.)IV. | 17.10.2012 | 01.02.2013 | geändert | - |
