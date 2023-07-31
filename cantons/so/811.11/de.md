@@ -3,18 +3,18 @@ jurisdiction: "SO"
 number: "811.11"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/230797/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/237849/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16161"
 format: "pdf"
 ---
 
 811.11
 Gesundheitsgesetz (GesG)
-Vom 19. Dezember 2018 (Stand 1. Juli 2023)
+Vom 19. Dezember 2018 (Stand 1. August 2023)
 
 Der Kantonsrat von Solothurn
-gestützt auf die Artikel 36, 38 Absatz 1 und 55a Absätze 1 und 6 des Bun desgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 1) sowie die Artikel 100 und 101 der Verfassung des Kantons Solothurn (KV)
+gestützt auf die Artikel 36, 38 Absatz 1 und 55a Absätze 1 und 6 des Bun desgesetzes über die Krankenversicherung (KVG) vom 18. März 19941) sowie die Artikel 100 und 101 der Verfassung des Kantons Solothurn (KV)
 vom 8. Juni 19862)
 nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
 29. Mai 2018 (RRB Nr. 2018/820)*
@@ -103,10 +103,8 @@ Kantons Solothurn richten, können Verfügungen der Ethikkommission innert 10 Ta
 
 SR 810.30.
 
-2.2. Kommunale Gesundheitsbehörden
-
 811.11
-
+2.2. Kommunale Gesundheitsbehörden
 § 7
 Gemeinderat
 1
@@ -162,12 +160,8 @@ Tätigkeiten von der Bewilligungspflicht befreien, sofern dies mit dem
 § 9
 Ausnahmen von der Bewilligungspflicht
 1
-Inhaber und Inhaberinnen einer ausländischen Berufsausübungsbewilligung, die gemäss Artikel 5 des bilateralen Übereinkommens vom
-21. Juni 1999 über die Freizügigkeit1) eine bewilligungspflichtige Tätigkeit
-während höchstens 90 Arbeitstagen im Kanton Solothurn ausüben möchten, benötigen keine Berufsausübungsbewilligung. Einschränkungen und
-Auflagen ihrer Bewilligungen gelten auch für diese Tätigkeiten. Die
-betreffenden Personen haben sich vor der Aufnahme ihrer Tätigkeit beim
-Departement zu melden.
+Inhaber und Inhaberinnen einer ausländischen Berufsausübungsbewilligung, die gemäss Artikel 5 des bilateralen Übereinkommens vom 21. Juni 1999 über die Freizügigkeit1) eine bewilligungspflichtige Tätigkeit während höchstens 90 Arbeitstagen im Kanton Solothurn ausüben möchten,
+benötigen keine Berufsausübungsbewilligung. Einschränkungen und Auflagen ihrer Bewilligungen gelten auch für diese Tätigkeiten. Die betreffenden Personen haben sich vor der Aufnahme ihrer Tätigkeit beim Departement zu melden.
 2
 Das Departement prüft die Voraussetzungen für die Aufnahme der Tätigkeit in einem beschleunigten, kostenlosen Verfahren und teilt der betreffenden Person mit, ob sie die betreffende Tätigkeit aufnehmen darf.
 3
@@ -301,7 +295,7 @@ mit dem Ablauf einer Befristung;
 f)
 aufgrund eines in einem Strafverfahren rechtskräftig ausgesprochenen Berufsverbots;
 g)
-mit Vollendung des 75. Altersjahres, sofern nicht der ärztliche Nachweis für eine in physischer und psychischer Hinsicht einwandfreie Berufsausübung erbracht wird; der Nachweis ist alle zwei Jahre zu er bringen.
+mit Vollendung des 75. Altersjahres, sofern nicht der ärztliche Nachweis für eine in physischer und psychischer Hinsicht einwandfreie Berufsausübung erbracht wird; der Nachweis ist alle zwei Jahre zu erbringen.
 2
 Sofern ein Inhaber oder eine Inhaberin einer Berufsausübungsbewilligung, dessen oder deren Stellvertretung sowie Mitarbeitende länger als
 drei Monate nicht erreicht werden können, wird dem Inhaber oder der Inhaberin der Berufsausübungsbewilligung vom Departement eine angemessene Frist gesetzt, sich bei diesem zu melden. Erfolgt dies nicht innert der
@@ -482,8 +476,7 @@ Unstimmigkeiten hinsichtlich der von einer notfalldienstpflichtigen
 Person geltend gemachten gesundheitlichen Gründen auf Kosten
 der betreffenden Person ein medizinisches Gutachten erstellt;
 e)
-die Erhebung einer Ersatzabgabe von den von der Notfalldienstpflicht befreiten Personen; diese beträgt 300 Franken bis 1'000 Franken pro Notfalldienst und maximal 15'000 Franken pro Jahr. Die
-Höhe richtet sich nach dem Umfang der von den Angehörigen der
+die Erhebung einer Ersatzabgabe von den von der Notfalldienstpflicht befreiten Personen; diese beträgt 300 Franken bis 1'000 Franken pro Notfalldienst und maximal 15'000 Franken pro Jahr. Die Höhe richtet sich nach dem Umfang der von den Angehörigen der
 Berufsgruppe jährlich zu leistenden Notfalldienste.
 3
 Tierärzte und Tierärztinnen sorgen im gegenseitigen Einvernehmen für
@@ -574,7 +567,7 @@ mit der Konkurseröffnung;
 f)
 mit dem Ablauf einer Befristung.
 2
-Eine Einrichtung ist gemäss § 25 Buchstabe a verpflichtet, dem Departe ment den Wechsel oder den Tod der gesamtverantwortlichen Person unverzüglich zu melden. Anschliessend wird der betreffenden Einrichtung
+Eine Einrichtung ist gemäss § 25 Buchstabe a verpflichtet, dem Departement den Wechsel oder den Tod der gesamtverantwortlichen Person unverzüglich zu melden. Anschliessend wird der betreffenden Einrichtung
 vom Departement eine angemessene Frist zur Bezeichnung einer neuen
 gesamtverantwortlichen Person gesetzt. Erfolgt dies nicht innert der bezeichneten Frist, so erlischt die Bewilligung.
 3
@@ -696,8 +689,7 @@ Mitwirkungspflichten
 Die Patienten und Patientinnen haben im Rahmen der erforderlichen Untersuchungen und Behandlungen in zumutbarer Weise mitzuwirken.
 2
 Sie sind verpflichtet, die für eine sachgemässe Untersuchung, Behandlung
-und Administration notwendigen Auskünfte über ihre Gesundheit
-und ihre Person zu erteilen.
+und Administration notwendigen Auskünfte über ihre Gesundheit und ihre Person zu erteilen.
 3
 Sie nehmen auf andere Patienten und Patientinnen sowie auf Personen, die eine Tätigkeit im Bereich des Gesundheitswesens ausüben, Rücksicht und respektieren die Hausordnung der betreffenden Betriebe
 und Einrichtungen.
@@ -705,8 +697,7 @@ und Einrichtungen.
 Einsicht und Herausgabe
 1
 Die Patienten und Patientinnen oder ihre gesetzlichen und vertraglichen
-Vertreter und Vertreterinnen können die betreffende Patientendokumentation einsehen, Kopien davon verlangen oder diese im Original gegen
-eine schriftliche Verzichtserklärung hinsichtlich der Aufbewahrungspflicht gemäss § 18 Absatz 3 ausgehändigt erhalten. Für persönliche Notizen der behandelnden und pflegenden Fachpersonen besteht hingegen kein Einsichtsrecht.
+Vertreter und Vertreterinnen können die betreffende Patientendokumentation einsehen, Kopien davon verlangen oder diese im Original gegen eine schriftliche Verzichtserklärung hinsichtlich der Aufbewahrungspflicht gemäss § 18 Absatz 3 ausgehändigt erhalten. Für persönliche Notizen der behandelnden und pflegenden Fachpersonen besteht hingegen kein Einsichtsrecht.
 2
 Das Einsichts- und Herausgaberecht kann aus überwiegenden schützenswerten Interessen Dritter eingeschränkt werden.
 3
@@ -742,9 +733,10 @@ Das Behandlungsverhältnis beinhaltet sämtliche Massnahmen, welche gemäss den 
 2
 Die Vornahme einzelner medizinischer Eingriffe sowie die Medikamenteneinnahme können jederzeit vom Patienten oder der Patientin abgelehnt werden. Ferner ist die Auflösung des Behandlungsverhältnisses jederzeit möglich.
 3
-Lehnen der Patient oder die Patientin oder die gesetzliche Vertretung eine medizinische Massnahme ab, ist dies auf Verlangen hin unterschriftlich, zusammen mit einer entsprechenden Haftungsentbindung, zu
-bestätigen. Für die Patientenverfügung gelten die Bestimmungen des
-Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 19071).
+Lehnen der Patient oder die Patientin oder die gesetzliche Vertretung eine medizinische Massnahme ab, ist dies auf Verlangen hin unterschriftlich,
+zusammen mit einer entsprechenden Haftungsentbindung, zu bestätigen.
+Für die Patientenverfügung gelten die Bestimmungen des Schweizerischen
+Zivilgesetzbuches (ZGB) vom 10. Dezember 19071).
 4
 Die behandelnden Personen können in begründeten Fällen, insbesondere
 aus medizinischen, pflegerischen oder ethischen Gründen, diagnostische,
@@ -799,8 +791,7 @@ Obduktion
 1
 Ohne klare Willensäusserung der verstorbenen Person bedarf eine Obduktion der Zustimmung der gemäss ZGB1) vertretungsberechtigten Person.
 2
-Vorbehalten bleibt die Anordnung einer Obduktion bei Verdacht auf
-eine übertragbare Krankheit des Menschen durch das Departement sowie
+Vorbehalten bleibt die Anordnung einer Obduktion bei Verdacht auf eine übertragbare Krankheit des Menschen durch das Departement sowie
 die Anordnung einer Obduktion gemäss der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 20072) und ihrer
 Nebenerlasse durch die Strafverfolgungsbehörden.
 § 38
@@ -846,7 +837,7 @@ Funktionen und melden dies den zuständigen Stellen, namentlich der Kindes- und 
 § 40
 Behandlung ohne Zustimmung
 1
-Für Behandlungen von Patienten und Patientinnen ohne deren Zustimmung gelten die Bestimmungen des ZGB 2) über die fürsorgerische Unterbringung.
+Für Behandlungen von Patienten und Patientinnen ohne deren Zustimmung gelten die Bestimmungen des ZGB2) über die fürsorgerische Unterbringung.
 2
 In Einrichtungen mit ärztlicher Leitung gelten als Chefärzte und Chefärztinnen der Abteilung gemäss Artikel 434 ZGB3) die diensthabenden Kaderärzte und Kaderärztinnen sowie die Ärzte und Ärztinnen der Wohnund Pflegeeinrichtungen.
 3
@@ -858,8 +849,7 @@ Der mündliche oder schriftliche Verkehr der Patienten und Patientinnen
 mit ihren Angehörigen und mit Dritten kann einer ärztlichen Kontrolle unterstellt und eingeschränkt werden, sofern dies zum Schutz der Patienten
 und Patientinnen sowie Drittpersonen notwendig ist. Davon ausgenommen ist der Verkehr mit Behörden sowie Rechtsvertretern und Rechtsvertreterinnen.
 2
-Die betroffene Person oder eine ihr nahestehende Person kann gegen
-eine solche Massnahme jederzeit die Kindes- und Erwachsenenschutzbehörde am Sitz der Einrichtung anrufen.
+Die betroffene Person oder eine ihr nahestehende Person kann gegen eine solche Massnahme jederzeit die Kindes- und Erwachsenenschutzbehörde am Sitz der Einrichtung anrufen.
 3
 Erachtet die Kindes- und Erwachsenenschutzbehörde die Massnahme als
 unangemessen, so hebt sie diese unverzüglich auf oder passt sie an.
@@ -990,7 +980,8 @@ Der schulärztliche Dienst unterstützt die Gesundheitsversorgung der Kinder und
 SR 831.10.
 
 811.11
-Die Gemeinden stellen den schulärztlichen Dienst in der Regelschule sicher, indem sie:
+Die Gemeinden stellen den schulärztlichen Dienst in den kommunalen
+Volksschulangeboten sicher, indem sie: *
 a)
 Schulärzte und Schulärztinnen, die über eine Berufsausübungsbewilligung verfügen, bezeichnen und mit diesen entsprechende Vereinbarungen abschliessen;
 b)
@@ -999,8 +990,7 @@ c)
 die Einzelheiten, insbesondere die Aufgaben des schulärztlichen
 Dienstes, die Vorsorgeuntersuchungen, die Kosten und den Miteinbezug der Privatschulen, in einem Reglement regeln.
 3
-Der Kanton stellt den schulärztlichen Dienst in den Heilpädagogischen
-Sonderschulen und den kantonalen Spezialangeboten sicher, indem er:
+Der Kanton stellt den schulärztlichen Dienst in den kantonalen Volksschulangeboten sicher, indem er:*
 a)
 Schulärzte und Schulärztinnen, die über eine Berufsausübungsbewilligung verfügen, bezeichnet und mit diesen entsprechende Vereinbarungen abschliesst;
 b)
@@ -1176,7 +1166,7 @@ die fachgerechte Lagerung, Überwachung und Abgabe der Arzneimittel gewährleist
 2
 Für die unmittelbare Anwendung von Arzneimitteln an Patienten und Patientinnen sowie für die Abgabe in Notfällen und bei Hausbesuchen ist keine Bewilligung erforderlich.
 3
-Die direkte Abgabe von Arzneimitteln ist lediglich für den eigenen Praxis bedarf gestattet und hat durch den Bewilligungsinhaber oder die Bewilligungsinhaberin selber oder unter dessen oder deren unmittelbaren Aufsicht und Verantwortung zu erfolgen. Der Handverkauf an Dritte und die
+Die direkte Abgabe von Arzneimitteln ist lediglich für den eigenen Praxisbedarf gestattet und hat durch den Bewilligungsinhaber oder die Bewilligungsinhaberin selber oder unter dessen oder deren unmittelbaren Aufsicht und Verantwortung zu erfolgen. Der Handverkauf an Dritte und die
 Belieferung von Wiederverkäufern und Wiederverkäuferinnen ist verboten.
 4
 Selbstdispensierende Ärzte und Ärztinnen, Zahnärzte und Zahnärztinnen
@@ -1510,6 +1500,8 @@ Publiziert im Amtsblatt vom 5. Juli 2019.
 Beschluss
 31.08.2021
 31.08.2021
+26.01.2022
+26.01.2022
 18.06.2023
 18.06.2023
 18.06.2023
@@ -1519,6 +1511,8 @@ Beschluss
 Inkrafttreten
 01.01.2022
 01.01.2022
+01.08.2023
+01.08.2023
 01.07.2023
 01.07.2023
 01.07.2023
@@ -1528,6 +1522,8 @@ Inkrafttreten
 Element
 § 43bis
 § 48bis
+§ 47 Abs. 2
+§ 47 Abs. 3
 Ingress
 Titel 4bis
 § 25bis
@@ -1538,6 +1534,8 @@ Titel 4bis
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1546,6 +1544,8 @@ geändert
 GS Fundstelle
 GS 2021, 36
 GS 2021, 36
+GS 2022, 3
+GS 2022, 3
 GS 2023, 26
 GS 2023, 26
 GS 2023, 26
@@ -1562,6 +1562,8 @@ Titel 4bis
 § 25bis
 § 25ter
 § 43bis
+§ 47 Abs. 2
+§ 47 Abs. 3
 § 48bis
 § 48bis Abs. 1
 
@@ -1573,6 +1575,8 @@ Beschluss
 18.06.2023
 18.06.2023
 31.08.2021
+26.01.2022
+26.01.2022
 31.08.2021
 18.06.2023
 
@@ -1582,6 +1586,8 @@ Inkrafttreten
 01.07.2023
 01.07.2023
 01.01.2022
+01.08.2023
+01.08.2023
 01.01.2022
 01.07.2023
 
@@ -1591,6 +1597,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
 eingefügt
 geändert
 
@@ -1600,5 +1608,7 @@ GS 2023, 26
 GS 2023, 26
 GS 2023, 26
 GS 2021, 36
+GS 2022, 3
+GS 2022, 3
 GS 2021, 36
 GS 2023, 26
