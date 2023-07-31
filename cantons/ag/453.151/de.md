@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "453.151"
 title: "Verordnung über die Promotion, die Maturitätsprüfung und die Erlangung der Maturität an der Aargauischen Maturitätsschule für Erwachsene"
 lang: "de"
-version: "2022-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/453.151/versions/3215/show_as_json"
+version: "2023-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/453.151/versions/3316/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/227"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Promotion, die Maturitätsprüfung und die Erlangung der
 
 (VPAME)
 
-Vom 07.01.1998 (Stand 01.08.2022)
+Vom 07.01.1998 (Stand 01.08.2023)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -86,7 +86,7 @@ beschliesst:
 
 <sup>1</sup> Zeugnisse werden am Ende des Grundkurses sowie am Ende des ersten, zweiten und dritten Jahres des Aufbaukurses ausgestellt.
 
-<sup>2</sup> Das Zeugnis enthält die Noten sämtlicher Fächer, an den Promotionsterminen den Promotionsentscheid und in den Fällen von § 4 Abs. 1<sup>bis</sup> eine zusätzliche Begründung.
+<sup>2</sup> Das Zeugnis enthält die Noten sämtlicher Fächer, an den Promotionsterminen den Promotionsentscheid und gegebenenfalls einen Hinweis auf § 4 Abs. 1<sup>bis</sup>. \*
 
 ###### § 5b \* Zwischenbeurteilung
 
@@ -310,6 +310,7 @@ Pfirter
 | 04.05.2022 | 01.08.2022 | § 6 | aufgehoben | 2022/12-06 |
 | 04.05.2022 | 01.08.2022 | § 10 Abs. 4 | geändert | 2022/12-06 |
 | 04.05.2022 | 01.08.2022 | § 11 Abs. 2 | geändert | 2022/12-06 |
+| 17.05.2023 | 01.08.2023 | § 5a Abs. 2 | geändert | 2023/05-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -339,6 +340,7 @@ Pfirter
 | § 5 Abs. 3 | 15.05.2019 | 01.02.2020 | geändert | 2019/3-16 |
 | § 5 Abs. 4 | 04.05.2022 | 01.08.2022 | aufgehoben | 2022/12-06 |
 | § 5a | 04.05.2022 | 01.08.2022 | eingefügt | 2022/12-06 |
+| § 5a Abs. 2 | 17.05.2023 | 01.08.2023 | geändert | 2023/05-04 |
 | § 5b | 04.05.2022 | 01.08.2022 | eingefügt | 2022/12-06 |
 | § 6 | 21.05.2008 | 01.01.2009 | totalrevidiert | 2008 S. 464 |
 | § 6 | 04.05.2022 | 01.08.2022 | aufgehoben | 2022/12-06 |
