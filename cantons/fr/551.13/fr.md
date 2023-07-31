@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.13"
 title: "Verordnung über das Vorrücken und die Beförderung der Beamtinnen und Beamten der Kantonspolizei"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.13/versions/7495/show_as_json"
+version: "2023-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.13/versions/7806/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4828"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant l'avancement et la promotion des agents et agentes de la Police cantonale
 
-du 02.05.2017 (version entrée en vigueur le 01.02.2022)
+du 02.05.2017 (version entrée en vigueur le 01.08.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -64,13 +64,13 @@ Arrête:
 
 ## 2.2 Gendarmerie
 
-###### Art. 5 Convoyeur ou convoyeuse
+###### Art. 5 Assistant ou assistante en sécurité publique – Convoyeur ou convoyeuse
 
-<sup>1</sup> Le convoyeur ou la convoyeuse II ayant exercé cette fonction pendant cinq ans au moins peut accéder à la fonction de convoyeur ou convoyeuse I.
+<sup>1</sup> L'assistant ou l'assistante en sécurité publique – convoyeur ou convoyeuse II ayant exercé cette fonction pendant cinq ans au moins peut accéder à la fonction d'assistant ou assistante en sécurité publique – convoyeur ou convoyeuse I.
 
-###### Art. 6 Hôte ou hôtesse
+###### Art. 6 Assistant ou assistante en sécurité publique
 
-<sup>1</sup> L'hôte ou l'hôtesse II ayant exercé cette fonction pendant cinq ans au moins peut accéder à la fonction d'hôte ou hôtesse I.
+<sup>1</sup> L'assistant ou l'assistante en sécurité publique II ayant exercé cette fonction pendant cinq ans au moins peut accéder à la fonction d'assistant ou assistante en sécurité publique I.
 
 ###### Art. 7 Policier ou policière
 
@@ -86,9 +86,9 @@ Arrête:
 
 <sup>1</sup> Le ou la sous-chef-fe de région II ayant exercé cette fonction pendant deux ans au moins peut accéder à la fonction de sous-chef-fe de région I.
 
-###### Art. 10 Sous-chef-fe de la police de la circulation
+###### Art. 10 Sous-chef-fe de la sécurité routière
 
-<sup>1</sup> Le ou la sous-chef-fe de la police de la circulation II ayant exercé cette fonction pendant deux ans au moins peut accéder à la fonction de sous-chef-fe de la police de la circulation I.
+<sup>1</sup> Le ou la sous-chef-fe de la sécurité routière II ayant exercé cette fonction pendant deux ans au moins peut accéder à la fonction de sous-chef-fe de la sécurité routière I.
 
 ###### Art. 11 Officier ou officière spécialisé-e
 
@@ -98,9 +98,9 @@ Arrête:
 
 <sup>1</sup> Le ou la chef-fe de région III ou II ayant exercé cette fonction pendant deux ans au moins peut accéder à la fonction de chef-fe de région I.
 
-###### Art. 13 Chef-fe de la police de la circulation
+###### Art. 13 Chef-fe de la sécurité routière
 
-<sup>1</sup> Le ou la chef-fe de la circulation III ou II ayant exercé cette fonction pendant deux ans au moins peut accéder à la fonction de chef-fe de la police de la circulation I.
+<sup>1</sup> Le ou la chef-fe de la sécurité routière III ou II ayant exercé cette fonction pendant deux ans au moins peut accéder à la fonction de chef-fe de la sécurité routière I.
 
 ###### Art. 14 Chef-fe de corps
 
@@ -120,23 +120,31 @@ Arrête:
 
 <sup>2</sup> Le sous-officier ou la sous-officière spécialisé-e II ayant exercé cette fonction pendant huit ans au moins peut accéder à la fonction de sous-officier ou sous-officière spécialisé-e I.
 
-###### Art. 17 Chef-fe de secteur
+###### Art. 16a Sous-chef-fe de commissariat
 
-<sup>1</sup> Le ou la chef-fe de secteur III ou II ayant exercé cette fonction pendant deux ans au moins peut accéder à la fonction de chef-fe de secteur I.
+<sup>1</sup> Le ou la sous-chef-fe de commissariat II ayant exercé cette fonction pendant deux ans au moins peut accéder à la fonction de sous-chef-fe de commissariat I.
+
+###### Art. 17 Chef-fe de commissariat
+
+<sup>1</sup> Le ou la chef-fe de commissariat III ou II ayant exercé cette fonction pendant deux ans au moins peut accéder à la fonction de chef-fe de commissariat I.
 
 ###### Art. 18 Chef-fe de corps
 
 <sup>1</sup> Le ou la chef-fe de corps III ou II ayant exercé cette fonction pendant deux ans au moins peut accéder à la fonction de chef-fe de corps I.
 
-## 2.4 Services généraux, ressources humaines et commandement
+## 2.4 Divisions (Commandement, Logistique & Informatique, RH et Formation)
 
 ###### Art. 19 Chef-fe de secteur
 
 <sup>1</sup> Le ou la chef-fe de secteur II ayant exercé cette fonction pendant deux ans au moins peut accéder à la fonction de chef-fe de secteur I.
 
-###### Art. 20 Chef-fe des services généraux
+###### Art. 20 Chef-fe de division
 
-<sup>1</sup> Le ou la chef-fe des services généraux III ou II ayant exercé cette fonction pendant deux ans au moins peut accéder à la fonction de chef-fe des services généraux I.
+<sup>1</sup> Le ou la chef-fe de division III ou II ayant exercé cette fonction pendant deux ans au moins peut accéder à la fonction de chef-fe de division I.
+
+###### Art. 20a Assistant ou assistante en sécurité publique, policier ou policière, inspecteur ou inspectrice
+
+<sup>1</sup> Les articles 6, 7 et 15 de la présente ordonnance, s'appliquent par analogie aux fonctions d'assistant ou assistante en sécurité publique, policier ou policière et inspecteur ou inspectrice.
 
 # 3 Promotion
 
@@ -150,9 +158,9 @@ Arrête:
 
 ###### Art. 22 Compétence
 
-<sup>1</sup> Les promotions aux fonctions rangées en classe 25 et plus (officiers et officières) de l'échelle des traitements du personnel de l'Etat sont décidées par le Conseil d'Etat.
+<sup>1</sup> Les promotions aux fonctions rangées en classe 25 et plus (officiers et officières) de l'échelle des traitements du personnel de l'Etat sont décidées par la Direction de la sécurité, de la justice et du sport.
 
-<sup>2</sup> Les promotions aux fonctions rangées en dessous de la classe 25 sont décidées par la Direction de la sécurité, de la justice et du sport, sur la proposition du commandant ou de la commandante de la Police cantonale.
+<sup>2</sup> Les promotions aux autres fonctions sont de la compétence de l'Etat-major de la Police cantonale.
 
 # 4 Dispositions finales
 
@@ -174,6 +182,23 @@ Arrête:
 | 11.03.2022 | Art. 2 al. 1 | modifié | 01.02.2022 | 2022_030 |
 | 11.03.2022 | Art. 4 al. 3 | modifié | 01.02.2022 | 2022_030 |
 | 11.03.2022 | Art. 22 al. 2 | modifié | 01.02.2022 | 2022_030 |
+| 06.07.2023 | Art. 5 | titre modifié | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 5 al. 1 | modifié | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 6 | titre modifié | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 6 al. 1 | modifié | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 10 | titre modifié | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 10 al. 1 | modifié | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 13 | titre modifié | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 13 al. 1 | modifié | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 16a | introduit | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 17 | titre modifié | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 17 al. 1 | modifié | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Section 2.4 | modifié | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 20 | titre modifié | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 20 al. 1 | modifié | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 20a | introduit | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 22 al. 1 | modifié | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 22 al. 2 | modifié | 01.08.2023 | 2023_066 |
 
 # Tableau des modifications – Par article
 
@@ -182,4 +207,21 @@ Arrête:
 | Acte | acte de base | 02.05.2017 | 01.01.2017 | 2017_035 |
 | Art. 2 al. 1 | modifié | 11.03.2022 | 01.02.2022 | 2022_030 |
 | Art. 4 al. 3 | modifié | 11.03.2022 | 01.02.2022 | 2022_030 |
+| Art. 5 | titre modifié | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. 5 al. 1 | modifié | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. 6 | titre modifié | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. 6 al. 1 | modifié | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. 10 | titre modifié | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. 10 al. 1 | modifié | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. 13 | titre modifié | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. 13 al. 1 | modifié | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. 16a | introduit | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. 17 | titre modifié | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. 17 al. 1 | modifié | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Section 2.4 | modifié | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. 20 | titre modifié | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. 20 al. 1 | modifié | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. 20a | introduit | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. 22 al. 1 | modifié | 06.07.2023 | 01.08.2023 | 2023_066 |
 | Art. 22 al. 2 | modifié | 11.03.2022 | 01.02.2022 | 2022_030 |
+| Art. 22 al. 2 | modifié | 06.07.2023 | 01.08.2023 | 2023_066 |

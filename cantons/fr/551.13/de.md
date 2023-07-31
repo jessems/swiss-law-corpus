@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.13"
 title: "Verordnung über das Vorrücken und die Beförderung der Beamtinnen und Beamten der Kantonspolizei"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.13/versions/7495/show_as_json"
+version: "2023-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.13/versions/7806/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4828"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Vorrücken und die Beförderung der Beamtinnen und Beamten der Kantonspolizei
 
-vom 02.05.2017 (Fassung in Kraft getreten am 01.02.2022)
+vom 02.05.2017 (Fassung in Kraft getreten am 01.08.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -64,13 +64,13 @@ beschliesst:
 
 ## 2.2 Gendarmerie
 
-###### Art. 5 Gefangenenbegleiter/in
+###### Art. 5 Polizeiliche Sicherheitsassistentin-Gefangenenbegleiterin und polizeilicher Sicherheitsassistent-Gefangenenbegleiter
 
-<sup>1</sup> Gefangenenbegleiterinnen und Gefangenenbegleiter II, die ihre Funktion während mindestens 5 Jahren bekleidet haben, können zur Gefangenenbegleiterin I bzw. zum Gefangenenbegleiter I vorrücken.
+<sup>1</sup> Polizeiliche Sicherheitsassistentinnen-Gefangenenbegleiterinnen und Sicherheitsassistenten-Gefangenenbegleiter II, die ihre Funktion während mindestens 5 Jahren bekleidet haben, können zur polizeilichen Sicherheitsassistentin-Gefangenenbegleiterin I bzw. zum polizeilichen Sicherheitsassistenten-Gefangenenbegleiter I vorrücken.
 
-###### Art. 6 Polizeihostess und Polizeihost
+###### Art. 6 Polizeiliche Sicherheitsassistentin und polizeilicher Sicherheitsassistent
 
-<sup>1</sup> Polizeihostessen II und Polizeihosts II, die ihre Funktion während mindestens 8 Jahren bekleidet haben, können zur Polizeihostess I bzw. zum Polizeihost I vorrücken.
+<sup>1</sup> Polizeiliche Sicherheitsassistentinnen und Sicherheitsassistenten II, die ihre Funktion während mindestens 5 Jahren bekleidet haben, können zur polizeilichen Sicherheitsassistentin I bzw. zum polizeilichen Sicherheitsassistenten I vorrücken.
 
 ###### Art. 7 Polizist/in
 
@@ -86,9 +86,9 @@ beschliesst:
 
 <sup>1</sup> Stellvertretende Regionschefinnen und Regionschefs II, die ihre Funktion während mindestens 2 Jahren bekleidet haben, können zur stellvertretenden Regionschefin I bzw. zum stellvertretenden Regionschef I vorrücken.
 
-###### Art. 10 Stellvertretende Chefin und stellvertretender Chef der Verkehrspolizei
+###### Art. 10 Stellvertretende Chefin Verkehrssicherheit und stellvertretender Chef Verkehrssicherheit
 
-<sup>1</sup> Stellvertretende Chefinnen und Chefs der Verkehrspolizei II, die ihre Funktion während mindestens 2 Jahren bekleidet haben, können zur stellvertretenden Chefin bzw. zum stellvertretenden Chef der Verkehrspolizei I vorrücken.
+<sup>1</sup> Stellvertretende Chefinnen und Chefs Verkehrssicherheit II, die ihre Funktion während mindestens 2 Jahren bekleidet haben, können zur stellvertretenden Chefin Verkehrssicherheit I bzw. zum stellvertretenden Chef Verkehrssicherheit I vorrücken.
 
 ###### Art. 11 Spezialisierte Polizei-Offizierin und spezialisierter Polizei-Offizier
 
@@ -98,9 +98,9 @@ beschliesst:
 
 <sup>1</sup> Regionschefinnen und Regionschefs III und II, die ihre Funktion während mindestens 2 Jahren bekleidet haben, können zur Regionschefin I bzw. zum Regionschef I vorrücken.
 
-###### Art. 13 Chef/in der Verkehrspolizei
+###### Art. 13 Chefin Verkehrssicherheit und Chef Verkehrssicherheit
 
-<sup>1</sup> Chefinnen und Chefs der Verkehrspolizei III und II, die ihre Funktion während mindestens 2 Jahren bekleidet haben, können zur Chefin bzw. zum Chef der Verkehrspolizei I vorrücken.
+<sup>1</sup> Chefinnen und Chefs Verkehrssicherheit III oder II, die ihre Funktion während mindestens 2 Jahren bekleidet haben, können zur Chefin Verkehrssicherheit I bzw. zum Chef Verkehrssicherheit I vorrücken.
 
 ###### Art. 14 Korps-Chef/in
 
@@ -120,23 +120,31 @@ beschliesst:
 
 <sup>2</sup> Spezialisierte Polizei-Unteroffizierinnen und -Unteroffiziere II, die ihre Funktion während mindestens 8 Jahren bekleidet haben, können zur spezialisierten Polizei-Unteroffizierin I bzw. zum spezialisierten Polizei-Unteroffizier I vorrücken.
 
-###### Art. 17 Sektorchef/in
+###### Art. 16a Stellvertretende Kommissariatschefin und stellvertretender Kommissariatschef
 
-<sup>1</sup> Sektorchefinnen und Sektorchefs III und II, die ihre Funktion während mindestens 2 Jahren bekleidet haben, können zur Sektorchefin I bzw. zum Sektorchef I vorrücken.
+<sup>1</sup> Stellvertretende Kommissariatschefinnen und Kommissariatschefs II, die ihre Funktion während mindestens 2 Jahren bekleidet haben, können zur stellvertretenden Kommissariatschefin I bzw. zum stellvertretenden Kommissariatschef I vorrücken.
+
+###### Art. 17 Kommissariatschefin und Kommissariatschef
+
+<sup>1</sup> Kommissariatschefinnen und Kommissariatschefs III und II, die ihre Funktion während mindestens 2 Jahren bekleidet haben, können zur Kommissariatschefin I bzw. zum Kommissariatschef I vorrücken.
 
 ###### Art. 18 Korps-Chef/in
 
 <sup>1</sup> Korps-Chefinnen und -Chefs III und II, die ihre Funktion während mindestens 2 Jahren bekleidet haben, können zur Korps-Chefin I bzw. zum Korps-Chef I vorrücken.
 
-## 2.4 Stabsdienste, Personalwesen und Kommando
+## 2.4 Abteilungen (Kommando, Logistik & Informatik, HR und Ausbildung)
 
 ###### Art. 19 Sektorchef/in
 
 <sup>1</sup> Sektorchefinnen und Sektorchefs II, die ihre Funktion während mindestens 2 Jahren bekleidet haben, können zur Sektorchefin I bzw. zum Sektorchef I vorrücken.
 
-###### Art. 20 Chef/in der Stabsdienste
+###### Art. 20 Abteilungsleiterin und Abteilungsleiter
 
-<sup>1</sup> Chefinnen und Chefs der Stabsdienste III und II, die ihre Funktion während mindestens 2 Jahren bekleidet haben, können zur Chefin bzw. zum Chef der Stabsdienste I vorrücken.
+<sup>1</sup> Abteilungsleiterinnen und Abteilungsleiter III oder II, die ihre Funktion während mindestens 2 Jahren bekleidet haben, können zur Abteilungsleiterin I bzw. zum Abteilungsleiter I vorrücken.
+
+###### Art. 20a Polizeiliche Sicherheitsassistentin und polizeilicher Sicherheitsassistent, Polizistin und Polizist, Inspektorin und Inspektor
+
+<sup>1</sup> Die Artikel 6, 7 und 15 dieser Verordnung gelten sinngemäss für die Funktionen polizeiliche Sicherheitsassistentin und polizeilicher Sicherheitsassistent, Polizistin und Polizist sowie Inspektorin und Inspektor.
 
 # 3 Beförderung
 
@@ -150,9 +158,9 @@ beschliesst:
 
 ###### Art. 22 Zuständigkeit
 
-<sup>1</sup> Die Beförderungen in Funktionen, die in der Klasse 25 und höher der Gehaltsskala des Staatspersonals eingereiht sind (Offizierinnen und Offiziere), werden vom Staatsrat beschlossen.
+<sup>1</sup> Beförderungen in Funktionen, die in der Klasse 25 und höher der Gehaltsskala des Staatspersonals eingereiht sind (Offizierinnen und Offiziere), werden von der Sicherheits-, Justiz- und Sportdirektion beschlossen.
 
-<sup>2</sup> Die Beförderungen in Funktionen, die in tieferen Klassen als 25 eingereiht sind, werden von der Sicherheits-, Justiz- und Sportdirektion auf Antrag der Kommandantin oder des Kommandanten der Kantonspolizei beschlossen.
+<sup>2</sup> Für Beförderungen in andere Funktionen ist der Stab der Kantonspolizei zuständig.
 
 # 4 Schlussbestimmungen
 
@@ -174,6 +182,23 @@ beschliesst:
 | 11.03.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_030 |
 | 11.03.2022 | Art. 4 Abs. 3 | geändert | 01.02.2022 | 2022_030 |
 | 11.03.2022 | Art. 22 Abs. 2 | geändert | 01.02.2022 | 2022_030 |
+| 06.07.2023 | Art. 5 | Titel geändert | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 5 Abs. 1 | geändert | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 6 | Titel geändert | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 6 Abs. 1 | geändert | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 10 | Titel geändert | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 10 Abs. 1 | geändert | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 13 | Titel geändert | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 13 Abs. 1 | geändert | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 16a | eingefügt | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 17 | Titel geändert | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 17 Abs. 1 | geändert | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Abschnitt 2.4 | geändert | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 20 | Titel geändert | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 20 Abs. 1 | geändert | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 20a | eingefügt | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 22 Abs. 1 | geändert | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. 22 Abs. 2 | geändert | 01.08.2023 | 2023_066 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -182,4 +207,21 @@ beschliesst:
 | Erlass | Grunderlass | 02.05.2017 | 01.01.2017 | 2017_035 |
 | Art. 2 Abs. 1 | geändert | 11.03.2022 | 01.02.2022 | 2022_030 |
 | Art. 4 Abs. 3 | geändert | 11.03.2022 | 01.02.2022 | 2022_030 |
+| Art. 5 | Titel geändert | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. 5 Abs. 1 | geändert | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. 6 | Titel geändert | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. 6 Abs. 1 | geändert | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. 10 | Titel geändert | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. 10 Abs. 1 | geändert | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. 13 | Titel geändert | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. 13 Abs. 1 | geändert | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. 16a | eingefügt | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. 17 | Titel geändert | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. 17 Abs. 1 | geändert | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Abschnitt 2.4 | geändert | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. 20 | Titel geändert | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. 20 Abs. 1 | geändert | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. 20a | eingefügt | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. 22 Abs. 1 | geändert | 06.07.2023 | 01.08.2023 | 2023_066 |
 | Art. 22 Abs. 2 | geändert | 11.03.2022 | 01.02.2022 | 2022_030 |
+| Art. 22 Abs. 2 | geändert | 06.07.2023 | 01.08.2023 | 2023_066 |
