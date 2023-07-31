@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.11"
 title: "Loi sur le personnel de l'Etat"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224662/fr"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231459/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9343"
 format: "pdf"
 ---
@@ -698,8 +698,7 @@ autres institutions de prévoyance en faveur du personnel.
 
 Aménagement
 du temps de
-travail
-a) en général
+travail21)
 
 Art. 46 1 Le Gouvernement règle l'aménagement du temps de travail.
 2 Il peut décider d'annualiser certains horaires.
@@ -724,21 +723,7 @@ e) une convention écrite formalise les modalités applicables. 16)
 
 173.11
 
-b) lié à l'âge
-
-Art. 47 1 Le Gouvernement édicte un programme de baisse progressive
-volontaire du temps de travail en faveur des employés proches de l'âge de la
-retraite.
-2
-
-Ce programme est défini par voie d'ordonnance, notamment en ce qui
-concerne :
-a)
-le taux de réduction d'activité pour chaque année d'anticipation;
-b)15) les critères donnant droit aux différents paliers de programme, tels que
-les années de service et le taux d'occupation minimum;
-c)15) la répartition individualisée du financement du programme entre
-l'employeur et les employés.
+Art. 4722)
 Durée du travail
 
 Art. 48 1 La durée de travail hebdomadaire maximale pour le personnel de
@@ -771,11 +756,6 @@ Art. 4915) 1 Le personnel de l'administration cantonale est tenu d’accomplir l
 heures valorisées que peut exiger le service, soit celles effectuées entre
 20h00 et 6h00 du matin, les dimanches, les jours de pont ainsi que les jours
 fériés; il peut être soumis à un horaire spécial.
-
-14
-
-173.11
-
 2 Le Gouvernement règle, par voie d'ordonnance, le mode de compensation
 
 des heures valorisées.
@@ -788,6 +768,11 @@ vacances auxquelles ont droit les employés, soit au minimum 20 jours
 ouvrables, ainsi que le mode de réduction du temps de vacances en cas
 d'empêchement de travailler. La durée du droit aux vacances pour les
 employés dès 50 ans est fixée à 25 jours ouvrables au minimum.
+
+14
+
+173.11
+
 2 Les enseignants ont droit à une période de vacances correspondantes. Ces
 
 vacances sont toutefois prises durant le temps des vacances scolaires.
@@ -826,11 +811,6 @@ publique.15)
 
 de charges publiques, notamment en ce qui concerne la prise en charge des
 frais occasionnés par l’exercice de ce droit.
-
-15
-
-173.11
-
 Congé non payé
 
 Art. 53 1 L'employé peut solliciter un congé non payé pour accomplir une
@@ -841,6 +821,10 @@ par lui.
 Le Gouvernement règle, par voie d’ordonnance, les conditions d’un tel
 congé.
 3
+
+15
+
+173.11
 
 Appui
 
@@ -880,11 +864,6 @@ professionnelles, ainsi que de protection de la santé.
 
 Il prend en outre les mesures assurant la protection des données
 personnelles.
-
-16
-
-173.11
-
 b) Groupe de
 confiance
 
@@ -899,7 +878,12 @@ Dans la mesure nécessaire, les employés sont autorisés à exposer aux
 membres du groupe de confiance les faits relatifs aux difficultés rencontrées
 ainsi qu'à produire des documents, même si ces faits ou ces documents sont
 soumis au secret de fonction et susceptibles de contenir des données
-personnelles, y compris sensibles.
+personnelles, y compris sensibles..
+
+16
+
+173.11
+
 3 Les membres du groupe de confiance suppriment toutes les données en leur
 
 possession après l'accomplissement de leur tâche.
@@ -939,10 +923,6 @@ conformément à la Constitution de la République et Canton du Jura4).
 
 En cas de grève, aucune rémunération n'est versée pour les heures de
 travail non effectuées.
-
-17
-
-173.11
 4 La participation licite d'un employé à une grève ne peut entraîner de mesure
 
 à son encontre, ni constituer un motif de licenciement.
@@ -955,6 +935,10 @@ Consultation
 
 Art. 60 Les employés sont consultés par le supérieur hiérarchique dans
 toutes les affaires importantes qui les concernent.
+
+17
+
+173.11
 
 Inventions, droits
 d’auteur
@@ -987,26 +971,28 @@ travail
 a) Principe
 
 Art. 6215) L’employé peut demander en tout temps :
+
+b) Requête
+
+Art. 62a16) 1 L’employé de l'administration cantonale adresse sa requête au
+Service des ressources humaines.
+
 a) un certificat de travail portant sur la nature et la durée des rapports de
 service, ainsi que sur la qualité de ses prestations, sur son comportement
 et sur ses aptitudes;
 b) une attestation de travail portant uniquement sur la nature et la durée des
 rapports de service.
 
-18
-
-173.11
-
-b) Requête
-
-Art. 62a16) 1 L’employé de l'administration cantonale adresse sa requête au
-Service des ressources humaines.
 L’enseignant adresse sa demande de certificat à la direction du cercle
 scolaire ou de la division du Service de la formation postobligatoire
 concernée. Lorsqu'il requiert une attestation, il peut présenter sa demande
 directement au Service de l'enseignement ou au Service de la formation
 postobligatoire.
 2
+
+18
+
+173.11
 
 Art. 62b16) 1 Pour les employés de l’administration cantonale, le Service des
 ressources humaines et le supérieur hiérarchique ou le chef de l'unité
@@ -1036,11 +1022,6 @@ tiers
 Art. 63 1 L'Etat répond du dommage causé sans droit à un tiers par un
 employé dans l'exercice de sa charge.
 2 Le lésé n'a aucune action contre l'employé.
-
-19
-
-173.11
-
 3 L'action en dommages-intérêts se prescrit par trois ans à compter du jour où
 
 le lésé a eu connaissance du dommage et, dans tous les cas, par dix ans dès
@@ -1053,6 +1034,11 @@ cessé.15)
 
 Lorsqu'un tiers réclame des dommages-intérêts, l'Etat en informe
 immédiatement l'employé.
+
+19
+
+173.11
+
 5 Lorsqu'il est tenu de réparer le dommage causé, l'Etat dispose, même après
 
 la résiliation des rapports de service, d'une action récursoire contre l'employé
@@ -1090,11 +1076,6 @@ violation des devoirs de sa charge.
 
 l’objet de poursuites pénales pour violation des devoirs de leur charge
 qu’avec l’autorisation du Parlement.
-
-20
-
-173.11
-
 SECTION 6BIS : Traitement des données personnelles liées à
 l'utilisation des ressources informatiques et de
 télécommunication16)
@@ -1108,6 +1089,11 @@ aux articles 66c à 66i l’exige.
 2 Le traitement de données au sens de la présente section peut également
 
 porter sur des données sensibles.
+
+20
+
+173.11
+
 Ressources
 informatiques et
 de télécommunication
@@ -1146,12 +1132,9 @@ télécommunication;
 – pour facturer les coûts à chaque unité d’imputation;
 c) les données concernant le temps de travail des employés, pour gérer le
 temps de travail du personnel;
-
-21
-
-173.11
 d) les données concernant la présence de personnes dans les locaux de
 l'Etat ainsi que les entrées et les sorties, pour garantir la sécurité.
+
 Analyse ne se
 rapportant pas
 aux personnes
@@ -1174,13 +1157,17 @@ ressources
 télécommunication;
 b) contrôler le temps de travail du personnel.
 
-b) Nominative
-
 informatiques
 
 et
 
 de
+
+21
+
+173.11
+
+b) Nominative
 
 Art. 66f16) 1 Les données enregistrées peuvent être analysées en rapport
 avec des personnes et de manière nominative dans les buts suivants :
@@ -1211,11 +1198,6 @@ magistrat au sens de la loi d'organisation judiciaire3);
 temps de travail d'un employé;
 b) elle suit une information écrite à la personne concernée, si celle-ci a pu
 être identifiée.
-
-22
-
-173.11
-
 3
 
 Selon les circonstances, l'autorité au sens de l'alinéa 2, lettre a, peut
@@ -1235,6 +1217,10 @@ abus
 Art. 66g16)
 Le Gouvernement prend les mesures d’information,
 organisationnelles et techniques nécessaires pour prévenir les abus.
+
+22
+
+173.11
 
 Dispositions
 particulières
@@ -1272,10 +1258,6 @@ occupe.
 2 L’employé transféré acquiert le statut afférant à son nouveau poste. Il est
 
 rémunéré conformément à la classification valable pour ce dernier.
-23
-
-173.11
-
 b) Lorsque
 l’organisation ou
 la rationalisation
@@ -1288,6 +1270,10 @@ emploi en principe de niveau équivalent à celui qu’il occupait.
 L’employé transféré a droit en principe au maintien de son traitement
 nominal pour un même taux d’occupation.
 2
+
+23
+
+173.11
 
 3
 
@@ -1333,15 +1319,16 @@ Causes
 Art. 7115) Les rapports de service prennent fin par :
 a) le décès;
 b) la retraite;
-24
-
-173.11
 c) l’invalidité ou l’échéance de 730 jours d’incapacité de travail, pour le degré
 d’incapacité encore subi;
 d) le défaut d’obtention du titre exigé;
 e) la résiliation d’un commun accord;
 f) la démission;
 g) le licenciement pour suppression d’emploi;
+
+24
+
+173.11
 h) l’échéance du contrat, uniquement en cas d’engagement de durée
 déterminée;
 i) le licenciement ordinaire;
@@ -1396,15 +1383,16 @@ Art. 76 1 En lieu et place d'un licenciement ordinaire, pour suppression
 d'emploi ou suite à une réorganisation de l'unité administrative, l’autorité
 d'engagement peut proposer à l'employé une retraite anticipée, totale ou
 partielle, pour autant que celle-ci intervienne aux conditions de la législation
-concernant la Caisse de pensions de la République et Canton du Jura. 15)
-
-25
-
-173.11
+concernant la Caisse de pensions de la République et Canton du Jura.15)
 2
 
 Dans ce cas, l'autorité alloue une indemnité sous forme de capital, qui
 équivaut à neuf mois de traitement au maximum.
+
+25
+
+173.11
+
 Encouragement
 à la retraite
 anticipée
@@ -1459,14 +1447,15 @@ commun accord
 Art. 80 Les rapports de service peuvent être résiliés d’un commun accord
 pour un terme choisi et selon des modalités convenues entre les parties.
 
-26
-
-173.11
-
 Démission
 
 Art. 81 1 L'employé peut démissionner, moyennant le respect des délais
 prévus à l'article 79.
+
+26
+
+173.11
+
 2 La démission est notifiée à l'autorité d'engagement ou à l'instance désignée
 
 par elle.
@@ -1512,16 +1501,15 @@ Art. 8315) 1 Lorsque son emploi est supprimé et qu'il n'est pas possible de lui
 trouver, dans l'administration ou dans une école publique, un emploi analogue
 correspondant à son profil ou qu’il le refuse, l’employé peut être licencié,
 moyennant un délai de congé de six mois.
-
-27
-
-173.11
 En cas d’engagement de durée déterminée, un licenciement pour
 suppression d’emploi est possible uniquement en cas de circonstances
 exceptionnelles et si cette possibilité a été réservée dans le contrat, lequel
 doit énumérer de manière exhaustive les motifs qui pourraient s’appliquer.
 2
 
+27
+
+173.11
 3
 
 Dans le cas où un nouveau poste est attribué à l'employé, les règles
@@ -1566,10 +1554,6 @@ L'indemnité ne peut en aucun cas excéder 12 mois.
 où les rapports de service prennent fin ou au moment où la diminution du taux
 d’occupation devient effective. Dans cette dernière hypothèse, le montant est
 versé au pro rata du taux d'occupation supprimé.
-28
-
-173.11
-
 Échéance de
 l’engagement de
 durée
@@ -1578,6 +1562,10 @@ déterminée
 Art. 8515) Sous réserve de l’article 19, alinéa 4, l’engagement de durée
 déterminée prend fin automatiquement, à moins de la conclusion d’un
 nouveau contrat.
+
+28
+
+173.11
 
 Licenciement
 ordinaire
@@ -1625,15 +1613,15 @@ versement d’une indemnité de six à douze mois de salaire, en lieu et place
 d’une réintégration. En outre, aux mêmes conditions, l'autorité d’engagement
 peut d'office prononcer la non-réintégration et allouer une indemnité de six à
 douze mois de salaire.
+6
+
+Les droits envers les assurances et institutions de prévoyance sont
+réservés.
 
 29
 
 173.11
 
-6
-
-Les droits envers les assurances et institutions de prévoyance sont
-réservés.
 c) Prescription
 
 Art. 88 L’autorité ne peut pas ouvrir la procédure de licenciement plus d’une
@@ -1827,7 +1815,7 @@ présente loi
 Art. 9415) 1 Les décisions soumises à l'autorité de conciliation peuvent faire
 l'objet d'un recours auprès de la Cour administrative du Tribunal cantonal
 dans les trente jours qui suivent la délivrance de l'autorisation de procéder.
-2 Les dispositions du Code de procédure administrative 2) s'appliquent dans les
+2 Les dispositions du Code de procédure administrative2) s'appliquent dans les
 
 cas où la procédure de conciliation est exclue.
 3 La personne dont la candidature à un poste a été rejetée ne peut pas exiger
@@ -1979,14 +1967,16 @@ magistrat accordé aux préposés des Offices des poursuites et faillites, en vi
 8 décembre 2015
 14) Nouvelle teneur du titre selon ch. I de la loi du 9 décembre 2020, en vigueur depuis le
 1er mars 2021
-15) Nouvelle teneur selon ch. I de la loi du 9 décembre 2020, en vigueur depuis le 1er mars
+15) Nouvelle teneur selon ch. I de la loi du 9 décembre 2020, en vigueur depuis le 1 er mars
 2021
 16) Introduit(e) par le ch. I de la loi du 9 décembre 2020, en vigueur depuis le 1 er mars 2021
-17) Abrogé(s) par le ch. I de la loi du 9 décembre 2020, en vigueur depuis le 1 er mars 2021
+17) Abrogé(s) par le ch. I de la loi du 9 décembre 2020, en vigueur depuis le 1er mars 2021
 18) RS 151.1
 19) Nouvelle teneur selon le ch. I de la loi du 31 août 2022, en vigueur depuis le 1 er janvier
 2023
 20) RS 311.0
+21) Nouvelle teneur selon le ch. I de la loi du 29 mars 2023, en vigueur depuis le 1 er août 2023
+22) Abrogé par le ch. I de la loi du 29 mars 2023, en vigueur depuis le 1 er août 2023
 2)
 
 36
