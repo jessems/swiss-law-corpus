@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "438"
 title: "Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern"
 lang: "de"
-version: "2020-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/438/versions/3611/show_as_json"
+version: "2023-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/438/versions/4110/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10092"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern
 
-vom 14.12.2004 (Stand 01.08.2020)
+vom 14.12.2004 (Stand 01.08.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -99,13 +99,15 @@ beschliesst:
 
 ###### § 9 Verhaltensbeurteilungen
 
-<sup>1</sup> Das Arbeitsverhalten und das Verhalten in der Gemeinschaft werden mit folgenden ganzen Noten beurteilt:
+<sup>1</sup> An den Schulstandorten Baldegg und Sursee werden das Arbeitsverhalten und das Verhalten in der Gemeinschaft mit folgenden ganzen Noten beurteilt: \*
 
 | Note | Bedeutung |
 |---|---|
 | I | gut |
 | II | mangelhaft |
 | III | ungenügend |
+
+<sup>2</sup> Am Schulstandort Luzern werden das Arbeitsverhalten und das Verhalten in der Gemeinschaft je mit den Prädikaten «übertroffen», «erreicht», «teilweise erreicht» und «nicht erreicht» beurteilt. Im Arbeitsverhalten werden die Kompetenzen «eigenverantwortlich arbeiten», «eigene Fähigkeiten einschätzen» und «Methoden und Arbeitswerkzeuge effektiv einsetzen» beurteilt. Im Verhalten in der Gemeinschaft werden die Kompetenzen «aktiv mit anderen zusammenarbeiten», «konstruktiv mit Kritik umgehen» und «respektvoll mit anderen umgehen» beurteilt. \*
 
 # 3 Organe
 
@@ -172,8 +174,9 @@ beschliesst:
 
 <sup>1</sup> Voraussetzungen für die Aufnahme in eine Fachmittelschule sind neben dem Abschluss der obligatorischen Schulzeit im laufenden Schuljahr \*
 
-- a. \* das Erfüllen der Richtwerte für den Übertritt in ein Kurzzeitgymnasium im ersten Semester der 3. Klasse einer öffentlichen Sekundarschule,
-- a<sup>bis</sup>. \* das Erzielen mindestens je der Note 4,5 in den Fächern Deutsch, Französisch, Englisch und Mathematik im ersten Semester der 3. Klasse eines Langzeitgymnasiums oder der 1. Klasse eines Kurzeitgymnasiums oder
+- a. \* im getrennt geführten Sekundarschulmodell das Erzielen von mindestens drei Zeugnisnoten von mindestens 4,5 und maximal einer Zeugnisnote von mindestens 4 in allen Niveaufächern im Niveau A und im Fach Natur und Technik die Zeugnisnote von mindestens 4,5 im Anforderungsniveau A/B, und zwar im ersten Semester der 3. Klasse einer öffentlichen Sekundarschule im laufenden oder im vorangegangenen Schuljahr,
+- a<sup>bis</sup>. \* im kooperativen und im integriert geführten Sekundarschulmodell das Erzielen einer Zeugnisnote von mindestens 4,5 in mindestens drei Niveaufächern des Niveaus A, einer Zeugnisnote von mindestens 4,5 in einem Niveaufach im Niveau B und im Fach Natur und Technik die Zeugnisnote von mindestens 4,5 im Anforderungsniveau A/B, und zwar im ersten Semester der 3. Klasse einer öffentlichen Sekundarschule im laufenden oder im vorangegangenen Schuljahr
+- a<sup>ter</sup>. \* das Erzielen mindestens je der Zeugnisnote 4,5 in den Fächern Deutsch, Französisch, Englisch und Mathematik im ersten Semester der 3. Klasse eines Langzeitgymnasiums oder der 1. Klasse eine Kurzzeitgymnasiums oder
 - b. \* …
 - c. \* das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik.
 
@@ -441,6 +444,8 @@ G 2004 612
 | § 6 Abs. 3 | 10.03.2020 | 01.08.2020 | geändert | G 2020-017 |
 | § 6 Abs. 4 | 12.11.2019 | 01.01.2020 | aufgehoben | G 2019-050 |
 | § 7 Abs. 2 | 05.06.2018 | 01.08.2018 | geändert | G 2018-037 |
+| § 9 Abs. 1 | 13.06.2023 | 01.08.2023 | geändert | G 2023-058 |
+| § 9 Abs. 2 | 13.06.2023 | 01.08.2023 | eingefügt | G 2023-058 |
 | § 10 | 02.07.2013 | 01.08.2013 | geändert | G 2013 296 |
 | § 10 | 05.06.2018 | 01.08.2018 | Titel geändert | G 2018-037 |
 | § 10 Abs. 1 | 05.06.2018 | 01.08.2018 | geändert | G 2018-037 |
@@ -461,7 +466,10 @@ G 2004 612
 | § 16 | 07.06.2005 | 01.08.2005 | geändert | G 2005 129 |
 | § 16 Abs. 1 | 12.11.2019 | 01.01.2020 | geändert | G 2019-050 |
 | § 16 Abs. 1, a. | 12.11.2019 | 01.01.2020 | geändert | G 2019-050 |
+| § 16 Abs. 1, a. | 13.06.2023 | 01.08.2023 | geändert | G 2023-059 |
 | § 16 Abs. 1, a<sup>bis</sup>. | 12.11.2019 | 01.01.2020 | eingefügt | G 2019-050 |
+| § 16 Abs. 1, a<sup>bis</sup>. | 13.06.2023 | 01.08.2023 | geändert | G 2023-059 |
+| § 16 Abs. 1, a<sup>ter</sup>. | 13.06.2023 | 01.08.2023 | eingefügt | G 2023-059 |
 | § 16 Abs. 1, b. | 02.07.2013 | 01.08.2013 | geändert | G 2013 296 |
 | § 16 Abs. 1, b. | 12.11.2019 | 01.01.2020 | aufgehoben | G 2019-050 |
 | § 16 Abs. 1, c. | 12.11.2019 | 01.01.2020 | geändert | G 2019-050 |
@@ -649,6 +657,11 @@ G 2004 612
 | 12.11.2019 | 01.01.2020 | § 32 Abs. 2, b<sup>bis</sup>. | eingefügt | G 2019-050 |
 | 12.11.2019 | 01.01.2020 | § 35a | eingefügt | G 2019-050 |
 | 10.03.2020 | 01.08.2020 | § 6 Abs. 3 | geändert | G 2020-017 |
+| 13.06.2023 | 01.08.2023 | § 9 Abs. 1 | geändert | G 2023-058 |
+| 13.06.2023 | 01.08.2023 | § 9 Abs. 2 | eingefügt | G 2023-058 |
+| 13.06.2023 | 01.08.2023 | § 16 Abs. 1, a. | geändert | G 2023-059 |
+| 13.06.2023 | 01.08.2023 | § 16 Abs. 1, a<sup>bis</sup>. | geändert | G 2023-059 |
+| 13.06.2023 | 01.08.2023 | § 16 Abs. 1, a<sup>ter</sup>. | eingefügt | G 2023-059 |
 
 [^1]: SRL Nr. 430
 [^2]: vgl. www.edk.ch, Rechtssammlung der EDK, Nr. 4.2.1.2
