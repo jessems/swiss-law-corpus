@@ -4,8 +4,8 @@ sr: "810.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/280"
 title: "Ordonnance du 16 mars 2007 sur la transplantation d'organes, de tissus et de cellules d'origine humaine (Ordonnance sur la transplantation)"
 lang: "fr"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20221201/fr/xml/fedlex-data-admin-ch-eli-cc-2007-280-20221201-fr-xml-4.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20230801/fr/xml/fedlex-data-admin-ch-eli-cc-2007-280-20230801-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur la transplantation d’organes, de tissus et de cellules d’o
 
 (Ordonnance sur la transplantation)
 
-du 16 mars 2007 (État le 1<sup>er</sup> décembre 2022)
+du 16 mars 2007 (État le 1<sup>er</sup> août 2023)
 
 Le Conseil fédéral suisse,
 
@@ -110,7 +110,7 @@ La personne requérante peut admettre, pour autant qu’aucun élément ne puiss
 
 S’il existe plusieurs proches au sens de l’al. 1, le prélèvement est autorisé si:
 
-- a. toutes les personnes joignables dans un délai raisonnable donnent leur accord; et si
+- a. toutes les personnes joignables dans un délai raisonnable donnent leur accord, et si
 - b. aucune opposition de la part des proches non joignables n’est connue.
 
 ###### Art. 6 Personne de confiance
@@ -121,20 +121,22 @@ S’il existe plusieurs proches au sens de l’al. 1, le prélèvement est autor
 
 Si la personne décédée a désigné plusieurs personnes de confiance, le prélèvement est autorisé si:
 
-- a. toutes les personnes joignables dans un délai raisonnable donnent leur accord; et si
+- a. toutes les personnes joignables dans un délai raisonnable donnent leur accord, et si
 - b. aucune opposition de la part des personnes de confiance non joignables n’est connue.
 
 ## Section 2 Constatation du décès et mesures médicales préliminaires
 
 ###### Art. 7[^12] Constatation du décès
 
-Le décès doit être constaté conformément aux directives mentionnées à l’annexe 1.
+<sup>1</sup> Le décès doit être constaté conformément aux directives mentionnées à l’annexe 1.
 
-###### Art. 8[^13] Durée des mesures médicales préliminaires
+<sup>2</sup> Si seuls des tissus ou des cellules, et non des organes, sont prélevés sur une personne décédée, un certificat de décès conforme au droit cantonal suffit. La personne responsable du prélèvement vérifie au préalable s’il existe un certificat de décès valable et le joint à la documentation relative au prélèvement.[^13]
+
+###### Art. 8[^14] Durée des mesures médicales préliminaires
 
 Les mesures médicales préliminaires ne doivent pas durer plus de 72 heures après le décès du patient.
 
-###### Art. 8a[^14] Mesures médicales préliminaires interdites
+###### Art. 8a[^15] Mesures médicales préliminaires interdites
 
 Les mesures médicales préliminaires interdites en vertu de l’art. 10, al. 4, de la loi sur la transplantation sont fixées dans les directives visées à l’annexe 1.
 
@@ -153,7 +155,7 @@ Ils l’informent notamment:
 - c. des risques à court et à long terme que le don peut présenter pour la santé du donneur;
 - d. de la durée probable de son hospitalisation et de l’étendue de l’incapacité de travail ou des autres contraintes qui pourraient lui être imposées;
 - e. de la nécessité, pour le donneur, de se soumettre à des examens de santé réguliers;
-- f.[^15] de l’obligation, pour le service chargé du suivi des donneurs vivants, d’assurer le suivi de l’état de santé du donneur;
+- f.[^16] de l’obligation, pour le service chargé du suivi des donneurs vivants, d’assurer le suivi de l’état de santé du donneur;
 - g. de l’assurance prévue à l’art. 11 et de l’indemnisation des frais en vertu de l’art. 12;
 - h. des principes généraux du traitement des données;
 - i. du droit qu’il a de s’opposer au don sans avoir à motiver son refus ou de révoquer son consentement sans aucune condition de forme;
@@ -172,7 +174,7 @@ Ils l’informent notamment:
 
 <sup>3</sup> Si un donneur potentiel vivant est exclu du don, il a le droit de requérir un deuxième avis.
 
-###### Art. 10a[^16] Suivi de l’état de santé des donneurs vivants
+###### Art. 10a[^17] Suivi de l’état de santé des donneurs vivants
 
 <sup>1</sup>
 
@@ -193,11 +195,11 @@ Le service chargé du suivi des donneurs vivants d’organes ou de cellules souc
 
 ###### Art. 11 Assurance
 
-<sup>1</sup> Quiconque prélève des organes, des tissus ou des cellules sur une personne vivante doit veiller à ce qu’un contrat d’assurance au sens de la loi du 2 avril 1908 sur le contrat d’assurance[^17] ait été conclu pour cette personne pour les risques de décès et d’invalidité liés au prélèvement et pour une durée de douze mois au minimum à compter de la date du prélèvement.
+<sup>1</sup> Quiconque prélève des organes, des tissus ou des cellules sur une personne vivante doit veiller à ce qu’un contrat d’assurance au sens de la loi du 2 avril 1908 sur le contrat d’assurance[^18] ait été conclu pour cette personne pour les risques de décès et d’invalidité liés au prélèvement et pour une durée de douze mois au minimum à compter de la date du prélèvement.
 
 <sup>2</sup> En cas de décès, la prestation d’assurance s’élève à 250 000 francs. Le droit à la prestation revient aux survivants.
 
-<sup>3</sup> Le montant à assurer pour une éventuelle invalidité est de 250 000 francs. La prestation d’assurance est calculée d’après les dispositions sur l’évaluation des indemnités pour atteinte à l’intégrité prévues dans l’annexe 3 de l’ordonnance du 20 décembre 1982 sur l’assurance-accidents[^18].
+<sup>3</sup> Le montant à assurer pour une éventuelle invalidité est de 250 000 francs. La prestation d’assurance est calculée d’après les dispositions sur l’évaluation des indemnités pour atteinte à l’intégrité prévues dans l’annexe 3 de l’ordonnance du 20 décembre 1982 sur l’assurance-accidents[^19].
 
 ###### Art. 12 Indemnisation des frais
 
@@ -205,18 +207,18 @@ Sont considérés comme autres coûts à rembourser en vertu de l’art. 14, al.
 
 - a. les frais de déplacement;
 - b. les frais liés à la vérification de l’aptitude du donneur;
-- c.[^19] …
+- c.[^20] …
 - d. les frais engagés pour les auxiliaires rémunérés auxquels le donneur doit faire appel, notamment les aides ménagères ou les aides nécessaires à la prise en charge de personnes.
 
-###### Art. 12a[^20] Versement de la somme forfaitaire pour le suivi de l’état de santé d’un donneur vivant
+###### Art. 12a[^21] Versement de la somme forfaitaire pour le suivi de l’état de santé d’un donneur vivant
 
 <sup>1</sup> La somme forfaitaire visée à l’art. 15*a*, al. 4, let. a, de la loi sur la transplantation est fixée dans l’annexe 3.
 
 <sup>2</sup> La somme est due dès que le service chargé du suivi des donneurs vivants a déclaré le don auprès de l’institution commune. Cette dernière réclame le montant en question à l’assureur concerné.
 
-<sup>3</sup> En cas de litige sur le versement de la somme forfaitaire entre l’assureur et l’institution commune, celle-ci rend une décision au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^21].
+<sup>3</sup> En cas de litige sur le versement de la somme forfaitaire entre l’assureur et l’institution commune, celle-ci rend une décision au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^22].
 
-###### Art. 12b[^22] Fonds chargé du suivi des donneurs vivants
+###### Art. 12b[^23] Fonds chargé du suivi des donneurs vivants
 
 <sup>1</sup>
 
@@ -227,11 +229,11 @@ L’institution commune informe l’Office fédéral de la santé publique (OFSP
 
 <sup>2</sup> Elle effectue en deux tranches le versement visé à l’art. 15*b*, al. 3, de la loi sur la transplantation au service chargé du suivi des donneurs vivants; la première est payée au 15 janvier et la deuxième au 15 juillet.
 
-<sup>3</sup> Elle veille à la sécurité des placements de la fortune du fonds et garantit les liquidités nécessaires.
+<sup>3</sup> Elle veille à la sécurité des placements de la fortune du fonds et garantit les liquidités nécessaires. Le Conseil de fondation de l’institution commune édicte un règlement en la matière. Le revenu des capitaux est versé au Fonds chargé du suivi des donneurs vivants.[^24]
 
-<sup>4</sup> Elle remet à l’OFSP un rapport annuel sur son activité, au plus tard à la fin juin. Ce document fait partie des rapports visés à l’art. 46 de la loi du 26 septembre 2014 sur la surveillance de l’assurance-maladie[^23].
+<sup>4</sup> L’institution commune remet à l’OFSP un rapport annuel sur son activité, au plus tard à la fin juin. Ce document fait partie des rapports visés à l’art. 46 de la loi du 26 septembre 2014 sur la surveillance de l’assurance-maladie[^25].[^26]
 
-###### Art. 12c[^24] Gestion du service chargé du suivi des donneurs vivants
+###### Art. 12c[^27] Gestion du service chargé du suivi des donneurs vivants
 
 <sup>1</sup>
 
@@ -242,19 +244,21 @@ La gestion du service chargé du suivi des donneurs vivants est confiée à:
 
 <sup>2</sup> À cet effet, l’OFSP conclut avec la Fondation pour le suivi des donneurs vivants d’organes et Transfusion CRS Suisse SA un accord, en règle générale limité à quatre ans. Cet accord règle notamment les prestations à fournir et la rémunération versée par la Confédération.
 
-###### Art. 12d[^25] Contribution de la Confédération
+###### Art. 12d[^28] Contribution de la Confédération
 
 La Confédération verse en deux tranches la contribution visée à l’art. 15*a*, al. 3, de la loi sur la transplantation au service chargé du suivi des donneurs vivants. La contribution peut être versée sous forme forfaitaire.
 
-###### Art. 12e[^26] Estimation et décompte des coûts
+###### Art. 12e[^29] Estimation et décompte des coûts
 
 <sup>1</sup> Le service chargé du suivi des donneurs vivants communique à l’institution commune et à l’OFSP, jusqu’à la fin du mois d’octobre, une estimation des coûts pour le suivi de l’état de santé des donneurs vivants pour l’année suivante et il les justifie.
 
-<sup>2</sup> Il présente à l’OFSP et à l’institution commune, jusqu’à la fin du mois de mars, le décompte des coûts de l’année précédente. Une éventuelle différence entre l’estimation et le décompte des coûts est compensée lors du versement de la deuxième tranche de versement visée à l’art. 12*b*, al. 2, ou à l’art. 12*d.*
+<sup>2</sup> Il présente à l’OFSP et à l’institution commune, jusqu’à la fin du mois d’avril, le décompte des coûts de l’année précédente. Une éventuelle différence entre l’estimation et le décompte des coûts est compensée lors du versement de la deuxième tranche de versement visée à l’art. 12*b*, al. 2, ou à l’art. 12*d*.[^30]
 
-###### Art. 12f[^27] Cas spéciaux de prise en charge des coûts
+###### Art. 12f[^31] Cas spéciaux de prise en charge des coûts
 
-<sup>1</sup> Quiconque en Suisse prélève sur une personne vivante un organe destiné à une personne assurée auprès d’un assureur étranger doit veiller à ce que ce dernier paie par avance les coûts du suivi de l’état de santé du donneur ou qu’il fourni au préalable une garantie de prise en charge de ces frais.
+<sup>1</sup> Quiconque en Suisse prélève sur une personne vivante un organe destiné à un receveur qui n’est pas assuré auprès d’un assureur suisse (art. 14, al. 2, de la loi sur la transplantation) doit veiller à ce que le receveur ou son assureur étranger paie par avance les coûts du suivi de l’état de santé du donneur au Fonds chargé du suivi des donneurs vivants.[^32]
+
+<sup>1bis</sup> Quiconque en Suisse prélève sur une personne vivante des cellules souches hématopoïétiques destinées à un receveur résidant en Suisse qui n’est pas assuré auprès d’un assureur suisse (art. 14, al. 2, de la loi sur la transplantation) doit veiller à ce que le receveur ou son assureur étranger paie par avance les coûts du suivi de l’état de santé du donneur au Fonds chargé du suivi des donneurs vivants.[^33]
 
 <sup>2</sup> En cas de prélèvement en Suisse de cellules souches hématopoïétiques sur un donneur vivant qui sont destinées à une personne à l’étranger, le service chargé du suivi des donneurs vivants réclame au registre des cellules souches étranger ou au service chargé du suivi des donneurs vivants étranger le montant couvrant les coûts relatifs au suivi de l’état de santé du donneur et il verse les moyens financiers reçus au fonds chargé du suivi des donneurs vivants.
 
@@ -266,7 +270,7 @@ La Confédération verse en deux tranches la contribution visée à l’art. 15*
 
 ## Section 1 Dispositions générales
 
-###### Art. 13[^28] Assurance qualité
+###### Art. 13[^34] Assurance qualité
 
 <sup>1</sup> Quiconque utilise des organes, des tissus ou des cellules doit disposer d’un système d’assurance qualité correspondant à l’état de la science et de la technique.
 
@@ -278,7 +282,7 @@ L’état de la science et de la technique est notamment déterminé par:
 - b. les recommandations d’organisations spécialisées nationales et internationales;
 - c. les guides de l’OFSP.
 
-###### Art. 14[^29] Devoir de diligence
+###### Art. 14[^35] Devoir de diligence
 
 <sup>1</sup> L’utilisation d’organes, de tissus ou de cellules doit être adaptée à l’état de la science et de la technique.
 
@@ -292,7 +296,7 @@ L’état de la science et de la technique est notamment déterminé par:
 
 ## Section 2 Obligation de déclarer
 
-###### Art. 15[^30] Communication à l’OFSP des transplantations effectuées à l’étranger
+###### Art. 15[^36] Communication à l’OFSP des transplantations effectuées à l’étranger
 
 <sup>1</sup>
 
@@ -312,13 +316,13 @@ En cas de transplantation effectuée à l’étranger, le médecin qui assure le
 
 <sup>3</sup> L’OFSP transmet régulièrement les données au Comité européen sur la transplantation d’organes, sous une forme anonymisée.
 
-###### Art. 15a[^31] Communication à l’OFSP des dons faits par des donneurs vivants
+###### Art. 15a[^37] Communication à l’OFSP des dons faits par des donneurs vivants
 
 <sup>1</sup>
 
 Quiconque prélève des organes sur un donneur vivant doit communiquer les données suivantes à l’OFSP:
 
-- a. la nationalité du donneur et du receveur;
+- a.[^38] l’année de naissance, le sexe, le groupe sanguin et la nationalité du donneur et du receveur;
 - b. le pays de résidence du donneur et du receveur; si l’installation en Suisse date de moins de trois mois, le pays de résidence précédent doit également être communiqué;
 - c. le lien existant entre le donneur et le receveur; en cas de don croisé, le lien existant entre le donneur et le receveur de la paire incompatible;
 - d. l’organe qui a été prélevé et la date du prélèvement;
@@ -329,7 +333,9 @@ Quiconque prélève des organes sur un donneur vivant doit communiquer les donn�
 
 <sup>3</sup> Elle est saisie en ligne dans la banque de données Swiss Organ Allocation Software (SOAS).
 
-###### Art. 15b[^32] Communication des dons au service chargé du suivi des donneurs vivants et à l’institution commune
+<sup>4</sup> Si le domicile du donneur ou du receveur se trouve à l’étranger, l’OFSP peut transmettre les données anonymisées au Comité européen sur la transplantation d’organes.[^39]
+
+###### Art. 15b[^40] Communication des dons au service chargé du suivi des donneurs vivants et à l’institution commune
 
 <sup>1</sup>
 
@@ -353,15 +359,15 @@ Quiconque transplante des cellules souches hématopoïétiques doit communiquer 
 
 <sup>6</sup> La communication doit s’effectuer au plus tard une semaine après le prélèvement d’organe ou de cellules souches hématopoïétiques ou après la prise de mesures médicales. La personne à laquelle incombe l’obligation de déclarer communique les données visées à l’annexe 2, ch. 1.1, let. i et j, ainsi que ch. 1.2, let. c et j, au plus tard une semaine après qu’elle en a eu connaissance.
 
-###### Art. 15c[^33] Communication à l’institution commune des dons faits par des donneurs vivants
+###### Art. 15c[^41] Communication à l’institution commune des dons faits par des donneurs vivants
 
 Le service chargé du suivi des donneurs vivants communique immédiatement à l’institution commune les dons ainsi que les données visées à l’annexe 2, ch. 2 et 3, let. a et b.
 
-###### Art. 15d[^34] Déclaration à l’Institut suisse des produits thérapeutiques des activités impliquant des tissus et des cellules
+###### Art. 15d[^42] Déclaration à l’Institut suisse des produits thérapeutiques des activités impliquant des tissus et des cellules
 
 Quiconque souhaite préparer, transmettre, stocker, importer ou exporter des tissus ou des cellules en vue d’une transplantation autogène doit le déclarer à l’Institut suisse des produits thérapeutiques avant le début de l’activité.
 
-###### Art. 15e[^35] Déclaration sommaire à l’OFSP des prélèvements et transplantations d’organes, de tissus ou de cellules
+###### Art. 15e[^43] Déclaration sommaire à l’OFSP des prélèvements et transplantations d’organes, de tissus ou de cellules
 
 <sup>1</sup>
 
@@ -402,26 +408,26 @@ L’autorisation de transplanter des organes est délivrée si:
 - a. l’entreprise dispose d’un responsable technique ayant les connaissances et l’expérience nécessaires, habilité à donner des instructions dans son domaine d’activité et responsable de la qualité;
 - b. les spécialités médicales requises à l’annexe 6, ch. 1, sont représentées et que le personnel médical nécessaire est disponible;
 - c. les locaux, les appareils et les équipements techniques sont adaptés à l’intervention en question et à l’état de la science et de la technique (annexe 6, ch. 2);
-- d.[^36] le système d’assurance qualité correspond à l’état de la science et de la technique.
-- e.[^37] …
+- d.[^44] le système d’assurance qualité correspond à l’état de la science et de la technique.
+- e.[^45] …
 
 ###### Art. 17 Stockage de tissus ou de cellules
 
 L’autorisation de stocker des tissus ou des cellules est délivrée si:
 
 - a. l’entreprise dispose d’un responsable technique ayant les connaissances et l’expérience nécessaires, habilité à donner des instructions dans son domaine d’activité et responsable de la qualité;
-- b.[^38] le système d’assurance qualité correspond à l’état de la science et de la technique.
+- b.[^46] le système d’assurance qualité correspond à l’état de la science et de la technique.
 
 ###### Art. 18 Importation et exportation de tissus ou de cellules ainsi que d’organes dont l’attribution n’est pas définie selon les art. 16 à 23 de la loi sur la transplantation
 
 L’autorisation d’importer ou d’exporter des tissus ou des cellules ainsi que des organes dont l’attribution n’est pas définie selon les art. 16 à 23 de la loi sur la transplantation est délivrée si:
 
 - a. l’entreprise dispose d’un responsable technique ayant les connaissances et l’expérience nécessaires, habilité à donner des instructions dans son domaine d’activité et responsable de la qualité;
-- b.[^39] le système d’assurance qualité correspond à l’état de la science et de la technique.
+- b.[^47] le système d’assurance qualité correspond à l’état de la science et de la technique.
 
 ###### Art. 19 Utilisation d’organes, de tissus ou de cellules génétiquement modifiés
 
-<sup>1</sup> Toute personne qui souhaite transplanter, dans le cadre d’un traitement standard, des organes, des tissus ou des cellules génétiquement modifiés, ou les remettre à des tiers, doit être titulaire d’une autorisation de l’OFSP.[^40]
+<sup>1</sup> Toute personne qui souhaite transplanter, dans le cadre d’un traitement standard, des organes, des tissus ou des cellules génétiquement modifiés, ou les remettre à des tiers, doit être titulaire d’une autorisation de l’OFSP.[^48]
 
 <sup>2</sup>
 
@@ -444,11 +450,11 @@ Les résultats doivent notamment indiquer:
 - a. la nature et le nombre de transplantations et de retransplantations ainsi que le taux de retransplantations;
 - b. le taux de survie des receveurs après un, six et douze mois, puis annuellement;
 - c. le taux de survie des organes après un, six et douze mois, puis annuellement;
-- d.[^41] les informations importantes concernant les effets et effets secondaires de la thérapie immunosuppressive;
-- d<sup>bis</sup>.[^42] les facteurs importants, comme le type de don, les caractéristiques tissulaires et le groupe sanguin, qui influent sur le taux de survie des organes et des receveurs;
-- d<sup>ter</sup>.[^43] l’âge et le sexe des donneurs et des receveurs;
+- d.[^49] les informations importantes concernant les effets et effets secondaires de la thérapie immunosuppressive;
+- d<sup>bis</sup>.[^50] les facteurs importants, comme le type de don, les caractéristiques tissulaires et le groupe sanguin, qui influent sur le taux de survie des organes et des receveurs;
+- d<sup>ter</sup>.[^51] l’âge et le sexe des donneurs et des receveurs;
 - e. le nombre de patients ayant développé un cancer après une transplantation, les types de cancer concernés et le temps écoulé entre la transplantation et l’apparition du cancer;
-- f. toute autre donnée que les centres de transplantation collectent à partir d’études ou de registres nationaux et internationaux ainsi que les évaluations y relatives.[^44]
+- f. toute autre donnée que les centres de transplantation collectent à partir d’études ou de registres nationaux et internationaux ainsi que les évaluations y relatives.[^52]
 
 <sup>3</sup>
 
@@ -464,7 +470,7 @@ Tout centre de transplantation qui interrompt provisoirement ou durablement un p
 - a. prendre immédiatement les mesures nécessaires pour que les transplantations puissent être effectuées dans un autre centre si les patients concernés le souhaitent;
 - b. informer les patients concernés et le service national des attributions.
 
-###### Art. 20a[^45] Correspondance des données entre l’OFSP et les centres de transplantation
+###### Art. 20a[^53] Correspondance des données entre l’OFSP et les centres de transplantation
 
 <sup>1</sup>
 
@@ -525,11 +531,11 @@ Il est tenu de déclarer à l’OFSP, au plus tard à la fin du mois d’avril, 
 
 Les organes, tissus ou cellules génétiquement modifiés doivent porter la mention «génétiquement modifiés».
 
-# Chapitre 5[^46] Essais cliniques
+# Chapitre 5[^54] Essais cliniques
 
 ###### Art. 26
 
-L’ordonnance du 20 septembre 2013 sur les essais cliniques[^47] est applicable aux essais cliniques de transplantation d’organes, de tissus ou de cellules d’origine humaine.
+L’ordonnance du 20 septembre 2013 sur les essais cliniques[^55] est applicable aux essais cliniques de transplantation d’organes, de tissus ou de cellules d’origine humaine.
 
 ###### Art. 27 à 33
 
@@ -542,7 +548,7 @@ Abrogés
 L’autorisation de transplanter des tissus ou des cellules issus d’embryons ou de fœtus est délivrée si:
 
 - a. l’entreprise dispose d’un responsable technique ayant les connaissances et l’expérience nécessaires, habilité à donner des instructions dans son domaine d’activité et responsable de la qualité;
-- b.[^48] le système d’assurance qualité correspond à l’état de la science et de la technique.
+- b.[^56] le système d’assurance qualité correspond à l’état de la science et de la technique.
 
 ###### Art. 35 Information de la donneuse
 
@@ -572,18 +578,18 @@ Le couple concerné visé à l’art. 40 de la loi sur la transplantation doit r
 
 <sup>1</sup> La demande d’autorisation doit être adressée à l’OFSP.
 
-<sup>2</sup> …[^49]
+<sup>2</sup> …[^57]
 
 <sup>3</sup>
 
 La demande d’autorisation pour la transplantation, dans le cadre d’un traitement standard, d’organes, de tissus ou de cellules génétiquement modifiés ou pour leur remise à des tiers doit comprendre:
 
 - a. une documentation scientifique faisant état des résultats des essais cliniques et des examens précliniques;
-- b. les données relatives aux risques que les organes, les tissus ou les cellules présentent pour l’être humain, l’animal et l’environnement, y compris les analyses de risques effectuées en vertu de l’ordonnance du 25 août 1999 sur l’utilisation confinée[^50] ou en vertu d’une procédure à l’étranger relative aux systèmes confinés;
+- b. les données relatives aux risques que les organes, les tissus ou les cellules présentent pour l’être humain, l’animal et l’environnement, y compris les analyses de risques effectuées en vertu de l’ordonnance du 25 août 1999 sur l’utilisation confinée[^58] ou en vertu d’une procédure à l’étranger relative aux systèmes confinés;
 - c. une évaluation des risques liés à la transplantation pour l’être humain, l’animal et l’environnement;
-- d. une description des mesures de sécurité nécessaires à la protection de l’être humain, de l’animal et de l’environnement, notamment afin d’empêcher la libération de microorganismes dans l’environnement pendant et après la transplantation, lors du transport, du stockage et du traitement des déchets.[^51]
+- d. une description des mesures de sécurité nécessaires à la protection de l’être humain, de l’animal et de l’environnement, notamment afin d’empêcher la libération de microorganismes dans l’environnement pendant et après la transplantation, lors du transport, du stockage et du traitement des déchets.[^59]
 
-<sup>4</sup> …[^52]
+<sup>4</sup> …[^60]
 
 <sup>5</sup>
 
@@ -592,7 +598,7 @@ La demande d’autorisation pour la transplantation, dans le cadre d’un traite
 - a. une documentation scientifique faisant état des résultats des essais cliniques et des examens précliniques;
 - b. les documents et les formulaires rendant compte de l’information fournie à la donneuse ou au couple concerné et de leur consentement.
 
-###### Art. 38 Evaluation scientifique de la demande d’autorisation
+###### Art. 38 Évaluation scientifique de la demande d’autorisation
 
 <sup>1</sup> L’OFSP peut faire appel à des experts ou des organismes indépendants pour l’évaluation scientifique de la demande d’autorisation.
 
@@ -610,13 +616,13 @@ La demande d’autorisation pour la transplantation, dans le cadre d’un traite
 
 <sup>2</sup> Il peut, en tout temps, procéder à des inspections complémentaires. Il peut charger les cantons ou des tiers de procéder à des inspections.
 
-###### Art. 41 Etendue et durée de validité de l’autorisation
+###### Art. 41 Étendue et durée de validité de l’autorisation
 
 <sup>1</sup> L’autorisation est délivrée au nom du requérant; elle n’est pas transmissible.
 
 <sup>2</sup> Sa durée de validité est de cinq ans au maximum.
 
-<sup>3</sup> …[^53]
+<sup>3</sup> …[^61]
 
 ###### Art. 42 Suspension et retrait
 
@@ -696,13 +702,13 @@ Le coordinateur local veille à ce qu’au sein de l’hôpital les procédures 
 
 <sup>2</sup> Ils peuvent transmettre les données non confidentielles à des autorités ou des institutions étrangères et à des organisations internationales.
 
-<sup>3</sup> Le traitement des données et les droits des personnes qui font l’objet d’un traitement de données sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^54].
+<sup>3</sup> Le traitement des données et les droits des personnes qui font l’objet d’un traitement de données sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^62].
 
 ###### Art. 49 Sécurité des données
 
-Les organes chargés de l’exécution de la législation prennent les mesures techniques et organisationnelles prévues par la législation sur la protection des données pour empêcher que des données personnelles ne soient perdues, traitées ou consultées sans autorisation, ou encore volées par des tiers. Ils établissent notamment le règlement de traitement prévu par l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^55].
+Les organes chargés de l’exécution de la législation prennent les mesures techniques et organisationnelles prévues par la législation sur la protection des données pour empêcher que des données personnelles ne soient perdues, traitées ou consultées sans autorisation, ou encore volées par des tiers. Ils établissent notamment le règlement de traitement prévu par l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^63].
 
-## Section 2a[^56] Délégation de tâches à l’Institut suisse des produits thérapeutiques
+## Section 2a[^64] Délégation de tâches à l’Institut suisse des produits thérapeutiques
 
 ###### Art. 49a
 
@@ -710,9 +716,9 @@ Les organes chargés de l’exécution de la législation prennent les mesures t
 
 <sup>2</sup> La surveillance inclut le contrôle et la prise de mesures selon les art. 63 et 65 de la loi sur la transplantation.
 
-<sup>3</sup> L’Institut suisse des produits thérapeutiques prélève des émoluments pour son activité de surveillance conformément à l’ordonnance du 2 décembre 2011 sur les émoluments des produits thérapeutiques[^57].
+<sup>3</sup> L’Institut suisse des produits thérapeutiques prélève des émoluments pour son activité de surveillance conformément à l’ordonnance du 2 décembre 2011 sur les émoluments des produits thérapeutiques[^65].
 
-## Section 2b[^58] Registre du service chargé du suivi des donneurs vivants
+## Section 2b[^66] Registre du service chargé du suivi des donneurs vivants
 
 ###### Art. 49b But et contenu du registre
 
@@ -759,7 +765,7 @@ En outre:
 - b.
   les centres de prélèvement peuvent:
   - 1. enregistrer les données visées à l’annexe 2, ch. 1.2, let. a à f, h et j, et ch. 2.2, let. a et c, et
-  - 2. compléter les données enregistrées par les donneurs de cellules souches hématopoïétiques pour le suivi de leur état de santé avec les données des contrôles médicaux.[^59]
+  - 2. compléter les données enregistrées par les donneurs de cellules souches hématopoïétiques pour le suivi de leur état de santé avec les données des contrôles médicaux.[^67]
 
 ###### Art. 49e Consultation des données
 
@@ -787,7 +793,7 @@ Pour accomplir les tâches qui leur incombent, les services suivants peuvent con
   les centres de prélèvement:
   - 1. les données concernant les donneurs qu’ils ont eux-mêmes enregistrées,
   - 2. les données enregistrées par les donneurs de cellules souches hématopoïétiques pour le suivi de leur état de santé;
-- b. le service chargé du suivi des donneurs vivants: toutes les données.[^60]
+- b. le service chargé du suivi des donneurs vivants: toutes les données.[^68]
 
 ###### Art. 49f Personnes bénéficiant des droits d’accès
 
@@ -819,7 +825,7 @@ Les personnes ci-après ont accès en ligne aux données relatives aux dons de c
   dans les centres de prélèvement:
   - 1. les personnes en charge de la coordination locale,
   - 2. les médecins en charge des prélèvements de cellules souches hématopoïétiques et du suivi,
-  - 3. les personnes chargées de communiquer les données relatives aux dons de cellules souches hématopoïétiques faits par des donneurs vivants.[^61]
+  - 3. les personnes chargées de communiquer les données relatives aux dons de cellules souches hématopoïétiques faits par des donneurs vivants.[^69]
 
 ###### Art. 49g Communication des données
 
@@ -829,23 +835,23 @@ Lorsque des mesures s’avèrent nécessaires au vu des résultats des examens, 
 
 <sup>1</sup> Les demandes concernant les données personnelles ou des rectifications sont adressées au service chargé du suivi des donneurs vivants.
 
-<sup>2</sup> Pour le traitement des données à des fins de recherche, l’art. 34*m* de l’ordonnance du 16 mars 2007 sur l’attribution d’organes[^62] s’applique par analogie.
+<sup>2</sup> Pour le traitement des données à des fins de recherche, l’art. 34*m* de l’ordonnance du 16 mars 2007 sur l’attribution d’organes[^70] s’applique par analogie.
 
 ## Section 3 Registre des cellules souches
 
 ###### Art. 50 Tenue du registre des cellules souches
 
-<sup>1</sup> La tenue du registre des cellules souches visé à l’art. 62 de la loi sur la transplantation est confiée à Transfusion CRS Suisse SA (Transfusion CRS)[^63].
+<sup>1</sup> La tenue du registre des cellules souches visé à l’art. 62 de la loi sur la transplantation est confiée à Transfusion CRS Suisse SA (Transfusion CRS)[^71].
 
-<sup>2</sup> A cet effet, l’OFSP conclut avec Transfusion CRS un accord qui règle notamment la rémunération, par la Confédération, des tâches déléguées.
+<sup>2</sup> À cet effet, l’OFSP conclut avec Transfusion CRS un accord qui règle notamment la rémunération, par la Confédération, des tâches déléguées.
 
 ###### Art. 51 Tâches
 
 <sup>1</sup> Transfusion CRS traite toutes les demandes de recherche de cellules souches hématopoïétiques histocompatibles avec un patient donné qui émanent de la Suisse ou de l’étranger.
 
-<sup>2</sup> Elle coordonne le prélèvement, le typage tissulaire et la transplantation des cellules hématopoïétiques.[^64]
+<sup>2</sup> Elle coordonne le prélèvement, le typage tissulaire et la transplantation des cellules hématopoïétiques.[^72]
 
-<sup>3</sup> Elle accomplit ses tâches conformément à l’état de la science et de la technique.[^65]
+<sup>3</sup> Elle accomplit ses tâches conformément à l’état de la science et de la technique.[^73]
 
 ###### Art. 52 Obligation de communiquer des données
 
@@ -863,7 +869,7 @@ La communication se fait sous une forme pseudonymisée et comprend notamment:
 
 # Chapitre 9 Dispositions finales
 
-###### Art. 53[^66] Mise à jour des annexes
+###### Art. 53[^74] Mise à jour des annexes
 
 <sup>1</sup> Le Département fédéral de l’intérieur peut mettre à jour les annexes 3 et 6. Ce faisant, il tient compte des développements internationaux, des progrès techniques, de l’évolution des coûts et du renchérissement.
 
@@ -871,17 +877,17 @@ La communication se fait sous une forme pseudonymisée et comprend notamment:
 
 ###### Art. 54 Abrogation du droit en vigueur
 
-L’ordonnance du 26 juin 1996 sur le contrôle des transplants[^67] est abrogée.
+L’ordonnance du 26 juin 1996 sur le contrôle des transplants[^75] est abrogée.
 
 ###### Art. 55 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée dans l’annexe 7.
 
-###### Art. 56[^68] Disposition transitoire relative à la modification du 18 octobre 2017
+###### Art. 56[^76] Disposition transitoire relative à la modification du 18 octobre 2017
 
 <sup>1</sup> Le service chargé du suivi des donneurs vivants déclare à l’institution commune, au plus tard le 14 février 2018, les dons antérieurs à l’entrée en vigueur de la modification du 18 octobre 2017. Pour les dons d’organe, il joint à sa déclaration les données visées à l’art. 15*c*.
 
-<sup>2</sup> L’institution commune calcule pour chaque don d’organe effectué avant le 1<sup>er</sup> janvier 2012 la différence par rapport à la somme forfaitaire visée à l’art. 12*a*, al. 1, en se basant sur la durée de vie restante prévisible pour le donneur et les coûts annuels résultant du suivi de son état de santé, et elle réclame le versement du montant en question. Elle calcule la durée de vie restante prévisible à l’aide des tables de mortalité transversales pour la Suisse (1900–2150) de l’Office fédéral de la statistique[^69].
+<sup>2</sup> L’institution commune calcule pour chaque don d’organe effectué avant le 1<sup>er</sup> janvier 2012 la différence par rapport à la somme forfaitaire visée à l’art. 12*a*, al. 1, en se basant sur la durée de vie restante prévisible pour le donneur et les coûts annuels résultant du suivi de son état de santé, et elle réclame le versement du montant en question. Elle calcule la durée de vie restante prévisible à l’aide des tables de mortalité transversales pour la Suisse (1900–2150) de l’Office fédéral de la statistique[^77].
 
 <sup>3</sup> Les institutions ayant assuré, avant l’entrée en vigueur de la modification du 18 octobre 2017, le suivi de l’état de santé des donneurs d’organes ou de cellules souches hématopoïétiques, transfèrent au fonds chargé du suivi des donneurs vivants, au plus tard le 14 février 2018, les moyens financiers qu’elles ont reçus des assureurs à cette fin.
 
@@ -900,7 +906,7 @@ Elles présentent en même temps à ce fonds un décompte indiquant les moyens f
 
 <sup>7</sup> L’institution commune verse au service chargé du suivi des donneurs vivants la somme provenant des assureurs, visée à l’al. 6, pour payer les frais administratifs du registre de l’année concernée.
 
-###### Art. 56a[^70]
+###### Art. 56a[^78]
 
 ###### Art. 57 Entrée en vigueur
 
@@ -912,7 +918,7 @@ Annexe 1
 
 # Directives
 
-Ch. II. 3. et ch. III. C.-H. des directives médico-éthiques de l’Académie Suisse des Sciences Médicales Diagnostic de la mort et préparation du prélèvement d’organes en vue de la transplantation d’organes, dans leur version du 16 mai 2017[^71].
+Ch. II. 3. et ch. III. C.-H. des directives médico-éthiques de l’Académie Suisse des Sciences Médicales Diagnostic de la mort et préparation du prélèvement d’organes en vue de la transplantation d’organes, dans leur version du 16 mai 2017[^79].
 
 Annexe 2
 
@@ -980,7 +986,7 @@ Pour ce qui est de l’assurance, les données suivantes doivent être communiqu
 
 - a. si l’assurance-maladie est compétente: le nom de l’assureur, le numéro de la carte européenne d’assurance maladie ou le numéro de la carte d’assurance du receveur pour l’assurance obligatoire des soins;
 - b. si l’assurance-accidents est compétente: le nom de l’assureur-accidents, le numéro de sinistre et le nom de l’employeur;
-- c. si l’assurance-invalidité est compétente: le numéro AVS.
+- c. si l’assurance-invalidité est compétente: l’office AI compétent au sens de l’art. 40 du règlement du 17 janvier 1961 sur l’assurance-invalidité[^80] et le numéro AVS.
 
 Annexe 3
 
@@ -1001,7 +1007,7 @@ Annexe 5
 
 # Évaluation de l’aptitude au don, exclusion du don, obligation d’effectuer des tests, tests à effectuer, exigences auxquelles ils doivent satisfaire et procédure à suivre en cas de réactivité aux tests VIH, VHB et VHC
 
-## 1 Evaluation de l’aptitude au don
+## 1 Évaluation de l’aptitude au don
 
 -
   Dans l’évaluation de l’aptitude au don visée à l’art. 23, al. 1, il y a lieu d’inclure:
@@ -1016,14 +1022,12 @@ Annexe 5
 
 ## 2 Exclusion du don
 
--
+- 2.1
   Sont exclues de tout don les personnes:
   - a. atteintes d’une infection systémique grave incurable ou d’origine inconnue;
   - b. atteintes d’une maladie à prions, présentant un risque d’être infectées par une telle maladie, suspectées d’être infectées par le virus de la rage ou souffrant d’une autre maladie dégénérative d’origine inconnue affectant le système nerveux central;
-  - c.
-    atteintes d’un néoplasme malin, quelle que soit sa localisation, à l’exception de certaines tumeurs primaires du système nerveux central ne formant pas de métastases, du carcinome primaire des cellules basales de la peau ou d’un carcinome in situ du col de l’utérus; ne sont toutefois pas exclues du don:
-    - 1. les personnes qui n’ont pas développé de tumeur pendant au moins cinq ans;
-    - 2. les personnes atteintes par une affection maligne pour les dons de cornée, à l’exception toutefois des personnes atteintes d’un rétinoblastome, d’un néoplasme hématologique ou d’une tumeur maligne susceptible d’affecter le pôle antérieur de l’œil.
+  - c. atteintes de leucémies, de lymphomes ou de plasmocytomes actifs (aigus ou chroniques).
+- 2.2 Sont également exclues de tout don de cornée les personnes atteintes d’un rétinoblastome, d’un mélanome malin avec maladie métastatique connue ou de tumeurs malignes du segment antérieur de l’œil.
 
 ## 3 Obligation d’effectuer des tests
 
@@ -1143,7 +1147,7 @@ Annexe 7
 
 # Modification du droit en vigueur
 
-…[^72]
+…[^81]
 
 [^1]: RS 810.21
 [^2]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
@@ -1157,63 +1161,72 @@ Annexe 7
 [^10]: Introduite par le ch. I 1 de l’O du 23 mars 2016 sur l’exécution de la législation relative à la transplantation, en vigueur depuis le 1er mai 2016 (RO 2016 1171).
 [^11]: RS 810.305
 [^12]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^14]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^15]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^16]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^17]: RS 221.229.1
-[^18]: RS 832.202
-[^19]: Abrogée par le ch. I de l’O du 18 oct. 2017, avec effet au 15 nov. 2017 (RO 2017 5631).
-[^20]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^21]: RS 172.021
-[^22]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^23]: RS 832.12
-[^24]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^25]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^26]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^13]: Introduit par le ch. I de l’O du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 306).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^15]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^17]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^18]: RS 221.229.1
+[^19]: RS 832.202
+[^20]: Abrogée par le ch. I de l’O du 18 oct. 2017, avec effet au 15 nov. 2017 (RO 2017 5631).
+[^21]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^22]: RS 172.021
+[^23]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 306).
+[^25]: RS 832.12
+[^26]: Nouvelle teneur selon le ch. I de l’O du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 306).
 [^27]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^29]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^31]: Introduit par le ch. I de l’O du 10 sept. 2008 (RO 2008 4461). Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^32]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^33]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^34]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^35]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^28]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^29]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 306).
+[^31]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 306).
+[^33]: Introduit par le ch. I de l’O du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 306).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
 [^36]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^37]: Abrogée par le ch. I de l’O du 18 oct. 2017, avec effet au 15 nov. 2017 (RO 2017 5631).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^39]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^40]: Nouvelle teneur selon le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2008 (RO 2008 4461).
-[^41]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^42]: Introduite par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^43]: Introduite par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^44]: Nouvelle teneur selon le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2008 (RO 2008 4461).
-[^45]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^46]: Nouvelle teneur selon l’annexe 6 ch. 1 de l’O du 20 sept. 2013 sur les essais cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
-[^47]: RS 810.305
-[^48]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^49]: Abrogé par l’annexe 6 ch. 1 de l’O du 20 sept. 2013 sur les essais cliniques, avec effet au 1er janv. 2014 (RO 2013 3407).
-[^50]: RS 814.912
-[^51]: Nouvelle teneur selon l’annexe 6 ch. 1 de l’O du 20 sept. 2013 sur les essais cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
-[^52]: Abrogé par l’annexe 6 ch. 1 de l’O du 20 sept. 2013 sur les essais cliniques, avec effet au 1er janv. 2014 (RO 2013 3407).
-[^53]: Abrogé par l’annexe 6 ch. 1 de l’O du 20 sept. 2013 sur les essais cliniques, avec effet au 1er janv. 2014 (RO 2013 3407).
-[^54]: RS 235.1
-[^55]: RS 235.11
-[^56]: Introduite par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^57]: [RO 2012 705. RO 2018 3719 art. 15]. Voir actuellement l’O du 14 septembre 2018 de l’Institut suisse des produits thérapeutiques sur ses émoluments (RS 812.214.5).
-[^58]: Introduite par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^59]: Introduit par l’annexe 6 ch. II 3 de l’O du 23 sept. 2022 sur l’analyse génétique humaine, en vigueur depuis le 1er déc. 2022 (RO 2022 585).
-[^60]: Nouvelle teneur selon l’annexe 6 ch. II 3 de l’O du 23 sept. 2022 sur l’analyse génétique humaine, en vigueur depuis le 1er déc. 2022 (RO 2022 585).
-[^61]: Nouvelle teneur selon l’annexe 6 ch. II 3 de l’O du 23 sept. 2022 sur l’analyse génétique humaine, en vigueur depuis le 1er déc. 2022 (RO 2022 585).
-[^62]: RS 810.212.4
-[^63]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^64]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^65]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^66]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^67]: [RO 1996 2309, 1999 1403, 2001 1508 3294 ch. II 10, 2002 82]
-[^68]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^69]: Les tables de mortalité transversales pour la Suisse (1900–2150) selon l’année, le sexe et l’âge sont disponibles à l’adresse Internet suivante: www.bfs.admin.ch>Trouver des statistiques>Catalogues et banques de données>Données>Thème: Naissances et décès 01.04
-[^70]: Introduit par le ch. I de l’O du 10 sept. 2008 (RO 2008 4461). Abrogé par ch. I de l’O du 18 oct. 2017, avec effet au 15 nov. 2017 (RO 2017 5631).
-[^71]: Ce texte peut être consulté gratuitement auprès de l’OFSP, division Biomédecine, 3003 Berne. Il peut aussi être obtenu auprès de l’Académie Suisse des Sciences Médicales, Laupenstrasse 7, 3001 Berne, ou à l’adresse Internet www.samw.ch > Publications > Directives.
-[^72]: Les mod. peuvent être consultées au RO 2007 1961.
+[^37]: Introduit par le ch. I de l’O du 10 sept. 2008 (RO 2008 4461). Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 306).
+[^39]: Introduit par le ch. I de l’O du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 306).
+[^40]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^41]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^42]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^43]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^45]: Abrogée par le ch. I de l’O du 18 oct. 2017, avec effet au 15 nov. 2017 (RO 2017 5631).
+[^46]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^47]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2008 (RO 2008 4461).
+[^49]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^50]: Introduite par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^51]: Introduite par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^52]: Nouvelle teneur selon le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2008 (RO 2008 4461).
+[^53]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^54]: Nouvelle teneur selon l’annexe 6 ch. 1 de l’O du 20 sept. 2013 sur les essais cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
+[^55]: RS 810.305
+[^56]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^57]: Abrogé par l’annexe 6 ch. 1 de l’O du 20 sept. 2013 sur les essais cliniques, avec effet au 1er janv. 2014 (RO 2013 3407).
+[^58]: RS 814.912
+[^59]: Nouvelle teneur selon l’annexe 6 ch. 1 de l’O du 20 sept. 2013 sur les essais cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
+[^60]: Abrogé par l’annexe 6 ch. 1 de l’O du 20 sept. 2013 sur les essais cliniques, avec effet au 1er janv. 2014 (RO 2013 3407).
+[^61]: Abrogé par l’annexe 6 ch. 1 de l’O du 20 sept. 2013 sur les essais cliniques, avec effet au 1er janv. 2014 (RO 2013 3407).
+[^62]: RS 235.1
+[^63]: RS 235.11
+[^64]: Introduite par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^65]: [RO 2012 705. RO 2018 3719 art. 15]. Voir actuellement l’O du 14 septembre 2018 de l’Institut suisse des produits thérapeutiques sur ses émoluments (RS 812.214.5).
+[^66]: Introduite par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^67]: Introduit par l’annexe 6 ch. II 3 de l’O du 23 sept. 2022 sur l’analyse génétique humaine, en vigueur depuis le 1er déc. 2022 (RO 2022 585).
+[^68]: Nouvelle teneur selon l’annexe 6 ch. II 3 de l’O du 23 sept. 2022 sur l’analyse génétique humaine, en vigueur depuis le 1er déc. 2022 (RO 2022 585).
+[^69]: Nouvelle teneur selon l’annexe 6 ch. II 3 de l’O du 23 sept. 2022 sur l’analyse génétique humaine, en vigueur depuis le 1er déc. 2022 (RO 2022 585).
+[^70]: RS 810.212.4
+[^71]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^72]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^73]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^74]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^75]: [RO 1996 2309, 1999 1403, 2001 1508 3294 ch. II 10, 2002 82]
+[^76]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^77]: Les tables de mortalité transversales pour la Suisse (1900–2150) selon l’année, le sexe et l’âge sont disponibles à l’adresse Internet suivante: www.bfs.admin.ch>Trouver des statistiques>Catalogues et banques de données>Données>Thème: Naissances et décès 01.04
+[^78]: Introduit par le ch. I de l’O du 10 sept. 2008 (RO 2008 4461). Abrogé par ch. I de l’O du 18 oct. 2017, avec effet au 15 nov. 2017 (RO 2017 5631).
+[^79]: Ce texte peut être consulté gratuitement auprès de l’OFSP, division Biomédecine, 3003 Berne. Il peut aussi être obtenu auprès de l’Académie Suisse des Sciences Médicales, Laupenstrasse 7, 3001 Berne, ou à l’adresse Internet www.samw.ch > Publications > Directives.
+[^80]: RS 831.201
+[^81]: Les mod. peuvent être consultées au RO 2007 1961.

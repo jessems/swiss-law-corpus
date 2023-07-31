@@ -4,8 +4,8 @@ sr: "810.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/280"
 title: "Verordnung vom 16. März 2007 über die Transplantation von menschlichen Organen, Geweben und Zellen (Transplantationsverordnung)"
 lang: "de"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20221201/de/xml/fedlex-data-admin-ch-eli-cc-2007-280-20221201-de-xml-4.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20230801/de/xml/fedlex-data-admin-ch-eli-cc-2007-280-20230801-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Transplantation von menschlichen <br>Organen, Geweben u
 
 (Transplantationsverordnung)
 
-vom 16. März 2007 (Stand am 1. Dezember 2022)
+vom 16. März 2007 (Stand am 1. August 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -128,13 +128,15 @@ Hat die verstorbene Person mehrere Personen ihres Vertrauens bestimmt, so ist di
 
 ###### Art. 7[^12] Feststellung des Todes
 
-Der Tod ist nach den Richtlinien nach Anhang 1 festzustellen.
+<sup>1</sup> Der Tod ist nach den Richtlinien nach Anhang 1 festzustellen.
 
-###### Art. 8[^13] Dauer der vorbereitenden medizinischen Massnahmen
+<sup>2</sup> Sollen einer verstorbenen Person nur Gewebe oder Zellen, nicht aber Organe entnommen werden, so ist eine Todesbescheinigung nach kantonalem Recht ausreichend. Die für die Entnahme verantwortliche Person prüft vorgängig, ob eine gültige Todesbescheinigung vorliegt, und legt diese den Entnahme-Dokumenten bei.[^13]
+
+###### Art. 8[^14] Dauer der vorbereitenden medizinischen Massnahmen
 
 Vorbereitende medizinische Massnahmen dürfen nach dem Tod der Patientin oder des Patienten während längstens 72 Stunden durchgeführt werden.
 
-###### Art. 8a[^14] Unzulässige vorbereitende medizinische Massnahmen
+###### Art. 8a[^15] Unzulässige vorbereitende medizinische Massnahmen
 
 Die vorbereitenden medizinischen Massnahmen, die nach Artikel 10 Absatz 4 des Transplantationsgesetzes unzulässig sind, sind in den Richtlinien nach Anhang 1 festgelegt.
 
@@ -153,7 +155,7 @@ Sie informieren die Person namentlich über:
 - c. die Kurz- und Langzeitrisiken für die Gesundheit der Spenderin oder des Spenders;
 - d. die voraussichtliche Dauer des Spitalaufenthalts und das Ausmass der Arbeitsunfähigkeit oder anderer Einschränkungen für die Spenderin oder den Spender;
 - e. die Notwendigkeit, sich als Spenderin oder Spender einer regelmässigen Überprüfung des Gesundheitszustands zu unterziehen;
-- f.[^15] die Pflicht der Lebendspende-Nachsorgestelle, die Nachverfolgung des Gesundheitszustands der Spenderin oder des Spenders sicherzustellen;
+- f.[^16] die Pflicht der Lebendspende-Nachsorgestelle, die Nachverfolgung des Gesundheitszustands der Spenderin oder des Spenders sicherzustellen;
 - g. den Versicherungsschutz nach Artikel 11 und den Aufwandersatz nach Artikel 12;
 - h. die Grundzüge der Datenbearbeitung;
 - i. das Recht, die Spende ohne Angabe von Gründen abzulehnen oder die erteilte Zustimmung formlos zu widerrufen;
@@ -172,7 +174,7 @@ Sie informieren die Person namentlich über:
 
 <sup>3</sup> Wird die für eine Lebendspende in Frage kommende Person als Spenderin oder als Spender abgelehnt, so hat sie das Recht, eine Zweitmeinung einzuholen.
 
-###### Art. 10a[^16] Nachverfolgung des Gesundheitszustands von Lebendspenderinnen und Lebendspendern
+###### Art. 10a[^17] Nachverfolgung des Gesundheitszustands von Lebendspenderinnen und Lebendspendern
 
 <sup>1</sup>
 
@@ -193,11 +195,11 @@ Die Lebendspende-Nachsorgestelle stellt die Nachverfolgung des Gesundheitszustan
 
 ###### Art. 11 Versicherungsschutz
 
-<sup>1</sup> Wer einer lebenden Person Organe, Gewebe oder Zellen entnimmt, muss sicherstellen, dass für diese Person mindestens für die Dauer von 12 Monaten ab der Entnahme ein Versicherungsvertrag nach dem Versicherungsvertragsgesetz vom 2. April 1908[^17] besteht für die Risiken Tod und Invalidität, die als Folge der Entnahme eintreten.
+<sup>1</sup> Wer einer lebenden Person Organe, Gewebe oder Zellen entnimmt, muss sicherstellen, dass für diese Person mindestens für die Dauer von 12 Monaten ab der Entnahme ein Versicherungsvertrag nach dem Versicherungsvertragsgesetz vom 2. April 1908[^18] besteht für die Risiken Tod und Invalidität, die als Folge der Entnahme eintreten.
 
 <sup>2</sup> Im Todesfall beträgt die Versicherungsleistung 250 000 Franken. Anspruchsberechtigt sind die Hinterbliebenen.
 
-<sup>3</sup> Für den Invaliditätsfall ist eine Summe von 250 000 Franken zu versichern. Die Versicherungsleistung ist nach den Bestimmungen über die Bemessung der Integritätsentschädigung nach Anhang 3 der Verordnung vom 20. Dezember 1982[^18] über die Unfallversicherung zu berechnen.
+<sup>3</sup> Für den Invaliditätsfall ist eine Summe von 250 000 Franken zu versichern. Die Versicherungsleistung ist nach den Bestimmungen über die Bemessung der Integritätsentschädigung nach Anhang 3 der Verordnung vom 20. Dezember 1982[^19] über die Unfallversicherung zu berechnen.
 
 ###### Art. 12 Aufwandersatz
 
@@ -205,18 +207,18 @@ Als anderer Aufwand, der nach Artikel 14 Absatz 2 Buchstabe b des Transplantatio
 
 - a. Reisekosten;
 - b. die Kosten der Abklärungen betreffend die Eignung als Spenderin oder als Spender;
-- c.[^19] …
+- c.[^20] …
 - d. die Kosten für den notwendigen Beizug entgeltlicher Hilfen, namentlich Haushalthilfen oder Hilfen für die Betreuung von Personen.
 
-###### Art. 12a[^20] Entrichtung der Pauschale für die Nachverfolgung des Gesundheitszustands von Lebendspenderinnen und Lebendspendern
+###### Art. 12a[^21] Entrichtung der Pauschale für die Nachverfolgung des Gesundheitszustands von Lebendspenderinnen und Lebendspendern
 
 <sup>1</sup> Die Pauschale nach Artikel 15*a* Absatz 4 Buchstabe a des Transplantationsgesetzes ist in Anhang 3 festgelegt.
 
 <sup>2</sup> Sie ist fällig, sobald die Lebendspende-Nachsorgestelle der gemeinsamen Einrichtung die Lebendspende gemeldet hat. Die gemeinsame Einrichtung fordert die Pauschale beim zuständigen Versicherer ein.
 
-<sup>3</sup> Bei Streitigkeiten zwischen dem Versicherer und der gemeinsamen Einrichtung über die Entrichtung der Pauschale entscheidet die gemeinsame Einrichtung in der Form einer Verfügung im Sinne von Artikel 5 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^21].
+<sup>3</sup> Bei Streitigkeiten zwischen dem Versicherer und der gemeinsamen Einrichtung über die Entrichtung der Pauschale entscheidet die gemeinsame Einrichtung in der Form einer Verfügung im Sinne von Artikel 5 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^22].
 
-###### Art. 12b[^22] Lebendspende-Nachsorgefonds
+###### Art. 12b[^23] Lebendspende-Nachsorgefonds
 
 <sup>1</sup>
 
@@ -227,11 +229,11 @@ Die gemeinsame Einrichtung informiert das Bundesamt für Gesundheit (BAG):
 
 <sup>2</sup> Sie entrichtet der Lebendspende-Nachsorgestelle die Ausschüttung nach Artikel 15*b* Absatz 3 des Transplantationsgesetzes in zwei Tranchen; die erste Tranche wird per 15. Januar entrichtet, die zweite per 15. Juli.
 
-<sup>3</sup> Sie achtet auf die Sicherheit der Anlagen des Fondsvermögens und gewährleistet die erforderliche Liquidität.
+<sup>3</sup> Sie achtet auf die Sicherheit der Anlagen des Fondsvermögens und gewährleistet die erforderliche Liquidität. Der Stiftungsrat der gemeinsamen Einrichtung erlässt ein Anlagereglement. Der Kapitalertrag kommt dem Lebendspende-Nachsorgefonds zugute.[^24]
 
-<sup>4</sup> Sie reicht dem BAG jeweils bis Ende Juni einen Jahresbericht über ihre Tätigkeit ein. Der Bericht ist Teil der Berichterstattung nach Artikel 46 des Krankenversicherungsaufsichtsgesetzes vom 26. September 2014[^23].
+<sup>4</sup> Die gemeinsame Einrichtung reicht dem BAG jeweils bis Ende Juni einen Jahresbericht über ihre Tätigkeit ein. Der Bericht ist Teil der Berichterstattung nach Artikel 46 des Krankenversicherungsaufsichtsgesetzes vom 26. September 2014[^25].[^26]
 
-###### Art. 12c[^24] Führung der Lebendspende-Nachsorgestelle
+###### Art. 12c[^27] Führung der Lebendspende-Nachsorgestelle
 
 <sup>1</sup>
 
@@ -242,19 +244,21 @@ Die Führung der Lebendspende-Nachsorgestelle wird übertragen an:
 
 <sup>2</sup> Das BAG schliesst zu diesem Zweck mit der Stiftung zur Nachbetreuung von Organ-Lebendspendern und der Blutspende SRK Schweiz AG eine in der Regel auf vier Jahre befristete Vereinbarung ab. Diese legt namentlich die zu erbringenden Leistungen und die finanzielle Abgeltung durch den Bund fest.
 
-###### Art. 12d[^25] Beitrag des Bundes
+###### Art. 12d[^28] Beitrag des Bundes
 
 Der Bund entrichtet den Beitrag nach Artikel 15*a* Absatz 3 des Transplantationsgesetzes zugunsten der Lebendspende-Nachsorgestelle jeweils in zwei Tranchen. Der Beitrag kann pauschal geleistet werden.
 
-###### Art. 12e[^26] Kostenplanung und Abrechnung
+###### Art. 12e[^29] Kostenplanung und Abrechnung
 
 <sup>1</sup> Die Lebendspende-Nachsorgestelle informiert die gemeinsame Einrichtung und das BAG jeweils bis Ende Oktober über die für das Folgejahr zu erwartenden Kosten für die Nachverfolgung des Gesundheitszustands der Lebendspenderinnen und Lebendspender und begründet sie.
 
-<sup>2</sup> Sie legt dem BAG und der gemeinsamen Einrichtung jeweils bis Ende März die Abrechnung über die im Vorjahr entstandenen Kosten vor. Allfällige Differenzen aus dem Vorjahr werden jeweils mit der zweiten Tranche nach Artikel 12*b* Absatz 2 beziehungsweise 12*d* ausgeglichen.
+<sup>2</sup> Sie legt dem BAG und der gemeinsamen Einrichtung jeweils bis Ende April die Abrechnung über die im Vorjahr entstandenen Kosten vor. Allfällige Differenzen aus dem Vorjahr werden jeweils mit der zweiten Tranche nach Artikel 12*b* Absatz 2 beziehungsweise 12*d* ausgeglichen.[^30]
 
-###### Art. 12f[^27] Sonderfälle der Kostentragung
+###### Art. 12f[^31] Sonderfälle der Kostentragung
 
-<sup>1</sup> Wer einer lebenden Person in der Schweiz ein Organ entnimmt, das für eine Empfängerin oder einen Empfänger bestimmt ist, die oder der bei einem ausländischen Versicherer versichert ist, hat sicherzustellen, dass dieser Versicherer die Kosten für die Nachverfolgung des Gesundheitszustands der Spenderin oder des Spenders dem Lebendspende-Nachsorgefonds im Voraus bezahlt oder dafür eine Kostengutsprache leistet.
+<sup>1</sup> Wer einer lebenden Person in der Schweiz ein Organ entnimmt, das für eine Empfängerin oder einen Empfänger bestimmt ist, die oder der bei keinem Schweizer Versicherer (Art. 14 Abs. 2 des Transplantationsgesetzes) versichert ist, muss sicherstellen, dass die Empfängerin oder der Empfänger beziehungsweise deren oder dessen ausländischer Versicherer die Kosten für die Nachverfolgung des Gesundheitszustands der Spenderin oder des Spenders dem Lebendspende-Nachsorgefonds im Voraus bezahlt.[^32]
+
+<sup>1bis</sup> Wer einer lebenden Person in der Schweiz Blut-Stammzellen entnimmt, die für eine Empfängerin oder einen Empfänger mit Wohnsitz in der Schweiz bestimmt sind, die oder der bei keinem Schweizer Versicherer (Art. 14 Abs. 2 des Transplantationsgesetzes) versichert ist, muss sicherstellen, dass die Empfängerin oder der Empfänger beziehungsweise deren oder dessen ausländischer Versicherer die Kosten für die Nachverfolgung des Gesundheitszustands der Spenderin oder des Spenders dem Lebendspende-Nachsorgefonds im Voraus bezahlt.[^33]
 
 <sup>2</sup> Werden einer lebenden Person in der Schweiz Blut-Stammzellen für eine Empfängerin oder einen Empfänger im Ausland entnommen, so fordert die Lebendspende-Nachsorgestelle die Kosten für die Nachverfolgung des Gesundheitszustands der Spenderin oder des Spenders beim ausländischen Stammzellenregister oder bei der ausländischen Lebendspende-Nachsorgestelle ein und überweist die erhaltenen finanziellen Mittel dem Lebendspende-Nachsorgefonds.
 
@@ -266,7 +270,7 @@ Der Bund entrichtet den Beitrag nach Artikel 15*a* Absatz 3 des Transplantations
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
-###### Art. 13[^28] Qualitätssicherung
+###### Art. 13[^34] Qualitätssicherung
 
 <sup>1</sup> Wer mit Organen, Geweben oder Zellen umgeht, muss über ein Qualitätssicherungssystem verfügen, das dem Stand von Wissenschaft und Technik entspricht.
 
@@ -278,7 +282,7 @@ Der Stand von Wissenschaft und Technik ergibt sich insbesondere aus:
 - b. Empfehlungen von nationalen und internationalen Fachorganisationen;
 - c. Wegleitungen des BAG.
 
-###### Art. 14[^29] Sorgfaltspflicht
+###### Art. 14[^35] Sorgfaltspflicht
 
 <sup>1</sup> Der Umgang mit Organen, Geweben und Zellen muss dem Stand von Wissenschaft und Technik entsprechen.
 
@@ -290,9 +294,9 @@ Der Stand von Wissenschaft und Technik ergibt sich insbesondere aus:
 - b. Empfehlungen von nationalen und internationalen Fachorganisationen;
 - c. Wegleitungen des BAG.
 
-## 2. Abschnitt: Meldepflichten[^30]
+## 2. Abschnitt: Meldepflichten[^36]
 
-###### Art. 15[^31] Meldung an das BAG von Transplantationen im Ausland
+###### Art. 15[^37] Meldung an das BAG von Transplantationen im Ausland
 
 <sup>1</sup>
 
@@ -312,22 +316,26 @@ Wurde das Organ im Ausland transplantiert, so meldet die für die medizinische N
 
 <sup>3</sup> Das BAG leitet die Daten in anonymisierter Form regelmässig an das Komitee für Organtransplantationen des Europarats weiter.
 
-###### Art. 15a[^32] Meldung von Lebendspenden an das BAG
+###### Art. 15a[^38] Meldung von Lebendspenden an das BAG
 
 <sup>1</sup>
 
 Wer einer lebenden Person Organe entnimmt, muss dem BAG die folgenden Daten melden:
 
-- a. die Nationalität der Spenderin oder des Spenders und der Empfängerin oder des Empfängers;
+- a.[^39] das Geburtsjahr, das Geschlecht, die Blutgruppe und die Nationalität der Spenderin oder des Spenders und der Empfängerin oder des Empfängers;
 - b. das Wohnsitzland der Spenderin oder des Spenders und der Empfängerin oder des Empfängers; ist der Wohnsitz in der Schweiz vor weniger als drei Monaten begründet worden, so muss zudem das vorhergehende Wohnsitzland angegeben werden;
 - c. die Beziehung zwischen der Spenderin oder dem Spender und der Empfängerin oder dem Empfänger; bei einer Überkreuz-Lebendspende die Beziehung zwischen der spendenden und der empfangenden Person des inkompatiblen Paars;
 - d. die Angabe, welches Organ wann entnommen wurde;
 - e. die Angabe, ob und wenn ja wann das entnommene Organ transplantiert wurde;
 - f. die Angabe, ob die Spenderin oder der Spender mit der Nachverfolgung des Gesundheitszustands einverstanden ist, und gegebenenfalls den Grund, warum sie oder er nicht einverstanden ist.
-- [tab] <sup>2</sup> Die Meldung muss bis spätestens eine Woche nach der Entnahme erfolgen.
-- [tab] <sup>3</sup> Sie erfolgt durch einen Online-Eintrag in die Datenbank Swiss Organ Allocation System (SOAS).
 
-###### Art. 15b[^33] Meldung von Lebendspenden an die Lebendspende-Nachsorgestelle und an die gemeinsame Einrichtung
+<sup>2</sup> Die Meldung muss bis spätestens eine Woche nach der Entnahme erfolgen.
+
+<sup>3</sup> Sie erfolgt durch einen Online-Eintrag in die Datenbank Swiss Organ Allocation System (SOAS).
+
+<sup>4</sup> Befindet sich der Wohnsitz der Spenderin oder des Spenders beziehungsweise der Empfängerin oder des Empfängers im Ausland, so kann das BAG die Daten in anonymisierter Form an das Komitee für Organtransplantation des Europarats weiterleiten.[^40]
+
+###### Art. 15b[^41] Meldung von Lebendspenden an die Lebendspende-Nachsorgestelle und an die gemeinsame Einrichtung
 
 <sup>1</sup>
 
@@ -351,15 +359,15 @@ Wer einer Person Blut-Stammzellen transplantiert, muss den folgenden Stellen die
 
 <sup>6</sup> Die Meldung muss bis spätestens eine Woche nach der Entnahme des Organs oder der Blut-Stammzellen oder der Einleitung der medizinischen Massnahmen erfolgen. Die meldepflichtige Person meldet die Daten nach Anhang 2 Ziffer 1.1 Buchstaben i und j sowie Ziffer 1.2 Buchstaben c und j bis spätestens eine Woche, nachdem sie davon Kenntnis erhalten hat.
 
-###### Art. 15c[^34] Meldung von Lebendspenden an die gemeinsame Einrichtung
+###### Art. 15c[^42] Meldung von Lebendspenden an die gemeinsame Einrichtung
 
 Die Lebendspende-Nachsorgestelle meldet der gemeinsamen Einrichtung Lebendspenden umgehend und stellt ihr die Daten nach Anhang 2 Ziffern 2 und 3 Buchstaben a und b zu.
 
-###### Art. 15d[^35] Meldung von Tätigkeiten mit Geweben und Zellen an das Schweizerische Heilmittelinstitut
+###### Art. 15d[^43] Meldung von Tätigkeiten mit Geweben und Zellen an das Schweizerische Heilmittelinstitut
 
 Wer Gewebe oder Zellen zur autogenen Transplantation aufbereiten, weitergeben, lagern, ein- oder ausführen will, muss dies dem Schweizerischen Heilmittelinstitut vorgängig melden.
 
-###### Art. 15e[^36] Summarische Meldung der Entnahme und Transplantation von Organen, Geweben und Zellen an das BAG
+###### Art. 15e[^44] Summarische Meldung der Entnahme und Transplantation von Organen, Geweben und Zellen an das BAG
 
 <sup>1</sup>
 
@@ -400,26 +408,26 @@ Die Bewilligung für die Transplantation von Organen wird erteilt, wenn:
 - a. der Betrieb über eine fachtechnisch verantwortliche Person mit der notwendigen Sachkenntnis und Erfahrung verfügt, die in ihrem Tätigkeitsbereich weisungsbefugt ist und die Verantwortung für die Qualität trägt;
 - b. Personen der erforderlichen Fachbereiche nach Anhang 6 Ziffer 1 sowie medizinisches Personal vorhanden sind;
 - c. die räumliche, apparative und technische Infrastruktur dem jeweiligen Eingriff angepasst ist und dem Stand von Wissenschaft und Technik entspricht (Anhang 6 Ziff. 2);
-- d.[^37] das Qualitätssicherungssystem dem Stand von Wissenschaft und Technik entspricht;
-- e.[^38] …
+- d.[^45] das Qualitätssicherungssystem dem Stand von Wissenschaft und Technik entspricht;
+- e.[^46] …
 
 ###### Art. 17 Lagerung von Geweben oder Zellen
 
 Die Bewilligung für die Lagerung von Geweben oder Zellen wird erteilt, wenn:
 
 - a. der Betrieb über eine fachtechnisch verantwortliche Person mit der notwendigen Sachkenntnis und Erfahrung verfügt, die in ihrem Tätigkeitsbereich weisungsbefugt ist und die Verantwortung für die Qualität trägt;
-- b.[^39] das Qualitätssicherungssystem dem Stand von Wissenschaft und Technik entspricht.
+- b.[^47] das Qualitätssicherungssystem dem Stand von Wissenschaft und Technik entspricht.
 
 ###### Art. 18 Ein- und Ausfuhr von Geweben oder Zellen sowie von Organen, <br>die nicht nach den Artikeln 16–23 des Transplantationsgesetzes <br>zugeteilt werden
 
 Die Bewilligung für die Ein- und Ausfuhr von Geweben oder Zellen sowie von Organen, die nicht nach den Artikeln 16–23 des Transplantationsgesetzes zugeteilt werden, wird erteilt, wenn:
 
 - a. der Betrieb über eine fachtechnisch verantwortliche Person mit der notwendigen Sachkenntnis und Erfahrung verfügt, die in ihrem Tätigkeitsbereich weisungsbefugt ist und die Verantwortung für die Qualität trägt;
-- b.[^40] das Qualitätssicherungssystem dem Stand von Wissenschaft und Technik entspricht.
+- b.[^48] das Qualitätssicherungssystem dem Stand von Wissenschaft und Technik entspricht.
 
 ###### Art. 19 Umgang mit gentechnisch veränderten Organen, Geweben <br>oder Zellen
 
-<sup>1</sup> Wer gentechnisch veränderte Organe, Gewebe oder Zellen im Rahmen einer Standardbehandlung transplantieren oder an Dritte abgeben will, braucht eine Bewilligung des BAG.[^41]
+<sup>1</sup> Wer gentechnisch veränderte Organe, Gewebe oder Zellen im Rahmen einer Standardbehandlung transplantieren oder an Dritte abgeben will, braucht eine Bewilligung des BAG.[^49]
 
 <sup>2</sup>
 
@@ -439,14 +447,14 @@ Die Bewilligung wird erteilt, wenn:
 
 Die Ergebnisse müssen namentlich beinhalten:
 
-- a.[^42] Art und Anzahl der Erst- und Retransplantationen sowie die Retransplantationsrate;
+- a.[^50] Art und Anzahl der Erst- und Retransplantationen sowie die Retransplantationsrate;
 - b. die Überlebensrate der Empfängerinnen und Empfänger nach einem, nach sechs und nach zwölf Monaten, danach jährlich;
 - c. die Überlebensrate der Organe nach einem, nach sechs und nach zwölf Monaten, danach jährlich;
-- d.[^43] wichtige Erkenntnisse über die Wirkungen und Nebenwirkungen der immunsuppressiven Therapie;
-- d<sup>bis</sup>.[^44] wichtige Faktoren, die die Überlebensrate der Organe sowie der Empfängerinnen und Empfänger beeinflussen, wie Art der Spende, Gewebemerkmale und Blutgruppe;
-- d<sup>ter</sup>.[^45] Alter und Geschlecht der Spenderinnen und Spender sowie der Empfängerinnen und Empfänger;
+- d.[^51] wichtige Erkenntnisse über die Wirkungen und Nebenwirkungen der immunsuppressiven Therapie;
+- d<sup>bis</sup>.[^52] wichtige Faktoren, die die Überlebensrate der Organe sowie der Empfängerinnen und Empfänger beeinflussen, wie Art der Spende, Gewebemerkmale und Blutgruppe;
+- d<sup>ter</sup>.[^53] Alter und Geschlecht der Spenderinnen und Spender sowie der Empfängerinnen und Empfänger;
 - e. die Anzahl von Patientinnen und Patienten, bei denen nach der Transplantation Krebserkrankungen aufgetreten sind, die Art der Krebserkrankungen und das Zeitintervall ihres Auftretens nach der Transplantation;
-- f. alle weiteren Daten, welche die Transplantationszentren im Rahmen von nationalen und internationalen Studien oder Registern erheben, sowie die dazugehörigen Auswertungen.[^46]
+- f. alle weiteren Daten, welche die Transplantationszentren im Rahmen von nationalen und internationalen Studien oder Registern erheben, sowie die dazugehörigen Auswertungen.[^54]
 
 <sup>3</sup>
 
@@ -462,7 +470,7 @@ Stellt ein Transplantationszentrum ein Transplantationsprogramm vorübergehend o
 - a. unverzüglich die erforderlichen Massnahmen treffen, damit die Transplantationen für Patientinnen und Patienten, die das wünschen, in einem anderen Zentrum vorgenommen werden können;
 - b. die betroffenen Patientinnen und Patienten sowie die Nationale Zuteilungsstelle darüber informieren.
 
-###### Art. 20a[^47] Abgleich von Daten zwischen dem BAG und den Transplantationszentren
+###### Art. 20a[^55] Abgleich von Daten zwischen dem BAG und den Transplantationszentren
 
 <sup>1</sup>
 
@@ -523,11 +531,11 @@ Sie oder er muss dem BAG für das vergangene Kalenderjahr jeweils bis Ende April
 
 Organe, Gewebe oder Zellen, die gentechnisch verändert wurden, müssen mit den Worten «gentechnisch verändert» oder «genetisch verändert» gekennzeichnet werden.
 
-# 5. Kapitel:[^48] Klinische Versuche
+# 5. Kapitel:[^56] Klinische Versuche
 
 ###### Art. 26
 
-Für klinische Versuche der Transplantation menschlicher Organe, Gewebe und Zellen ist die Verordnung vom 20. September 2013[^49] über klinische Versuche anwendbar.
+Für klinische Versuche der Transplantation menschlicher Organe, Gewebe und Zellen ist die Verordnung vom 20. September 2013[^57] über klinische Versuche anwendbar.
 
 ###### Art. 27–33
 
@@ -540,7 +548,7 @@ Aufgehoben
 Die Bewilligung für die Transplantation von embryonalen oder fötalen Geweben oder Zellen wird erteilt, wenn:
 
 - a. der Betrieb über eine fachtechnisch verantwortliche Person mit der notwendigen Sachkenntnis und Erfahrung verfügt, die in ihrem Tätigkeitsbereich weisungsbefugt ist und die Verantwortung für die Qualität trägt;
-- b.[^50] das Qualitätssicherungssystem dem Stand von Wissenschaft und Technik entspricht.
+- b.[^58] das Qualitätssicherungssystem dem Stand von Wissenschaft und Technik entspricht.
 
 ###### Art. 35 Information der Spenderin
 
@@ -570,18 +578,18 @@ Das betroffene Paar nach Artikel 40 des Transplantationsgesetzes muss von einer 
 
 <sup>1</sup> Das Gesuch um Erteilung einer Bewilligung ist beim BAG einzureichen.
 
-<sup>2</sup> …[^51]
+<sup>2</sup> …[^59]
 
 <sup>3</sup>
 
 Für die Transplantation gentechnisch veränderter Organe, Gewebe oder Zellen im Rahmen einer Standardbehandlung oder für deren Abgabe an Dritte sind vorzulegen:
 
 - a. eine wissenschaftliche Dokumentation, welche die Ergebnisse der klinischen und präklinischen Versuche enthält;
-- b. Angaben zu den Risiken der Organe, Gewebe oder Zellen für Mensch, Tier und Umwelt, einschliesslich der im Rahmen der Einschliessungsverordnung vom 25. August 1999[^52] oder in einem ausländischen Verfahren für geschlossene Systeme erstellten Risikoermittlungen;
+- b. Angaben zu den Risiken der Organe, Gewebe oder Zellen für Mensch, Tier und Umwelt, einschliesslich der im Rahmen der Einschliessungsverordnung vom 25. August 1999[^60] oder in einem ausländischen Verfahren für geschlossene Systeme erstellten Risikoermittlungen;
 - c. eine Bewertung des mit der Transplantation verbundenen Risikos für Mensch, Tier und Umwelt;
-- d. eine Beschreibung der für den Schutz von Mensch, Tier und Umwelt notwendigen Sicherheitsmassnahmen, namentlich zur Verhinderung einer Freisetzung von Mikroorganismen in die Umwelt während und nach der Transplantation, beim Transport, bei der Lagerung und der Entsorgung.[^53]
+- d. eine Beschreibung der für den Schutz von Mensch, Tier und Umwelt notwendigen Sicherheitsmassnahmen, namentlich zur Verhinderung einer Freisetzung von Mikroorganismen in die Umwelt während und nach der Transplantation, beim Transport, bei der Lagerung und der Entsorgung.[^61]
 
-<sup>4</sup> …[^54]
+<sup>4</sup> …[^62]
 
 <sup>5</sup>
 
@@ -614,7 +622,7 @@ Für die Transplantation embryonaler oder fötaler Gewebe oder Zellen im Rahmen 
 
 <sup>2</sup> Sie ist längstens fünf Jahre gültig.
 
-<sup>3</sup> …[^55]
+<sup>3</sup> …[^63]
 
 ###### Art. 42 Sistierung und Entzug
 
@@ -694,13 +702,13 @@ Die für die lokale Koordination zuständige Person muss sicherstellen, dass im 
 
 <sup>2</sup> Sie dürfen Daten, die nicht vertraulich sind, an ausländische Behörden und Institutionen sowie internationale Organisationen weitergeben.
 
-<sup>3</sup> Alle Datenbearbeitungen sowie die Rechte der Personen, deren Daten bearbeitet werden, richten sich nach dem Bundesgesetz vom 19. Juni 1992[^56] über den Datenschutz.
+<sup>3</sup> Alle Datenbearbeitungen sowie die Rechte der Personen, deren Daten bearbeitet werden, richten sich nach dem Bundesgesetz vom 19. Juni 1992[^64] über den Datenschutz.
 
 ###### Art. 49 Datensicherheit
 
-Die mit dem Vollzug beauftragten Stellen treffen die nach den datenschutzrechtlichen Bestimmungen erforderlichen organisatorischen und technischen Massnahmen, um die bearbeiteten Personendaten vor Verlust und unbefugter Bearbeitung, Kenntnisnahme oder Entwendung durch Dritte zu schützen. Sie erstellen namentlich die nach der Verordnung vom 14. Juni 1993[^57] zum Bundesgesetz über den Datenschutz notwendigen Bearbeitungsreglemente.
+Die mit dem Vollzug beauftragten Stellen treffen die nach den datenschutzrechtlichen Bestimmungen erforderlichen organisatorischen und technischen Massnahmen, um die bearbeiteten Personendaten vor Verlust und unbefugter Bearbeitung, Kenntnisnahme oder Entwendung durch Dritte zu schützen. Sie erstellen namentlich die nach der Verordnung vom 14. Juni 1993[^65] zum Bundesgesetz über den Datenschutz notwendigen Bearbeitungsreglemente.
 
-## 2a. Abschnitt:[^58] Übertragung von Aufgaben an das Schweizerische Heilmittelinstitut
+## 2a. Abschnitt:[^66] Übertragung von Aufgaben an das Schweizerische Heilmittelinstitut
 
 ###### Art. 49a
 
@@ -708,9 +716,9 @@ Die mit dem Vollzug beauftragten Stellen treffen die nach den datenschutzrechtli
 
 <sup>2</sup> Die Aufsicht beinhaltet die Kontrolle und die Anordnung von Massnahmen nach den Artikeln 63 und 65 des Transplantationsgesetzes.
 
-<sup>3</sup> Das Schweizerische Heilmittelinstitut erhebt die Gebühren für die Aufsicht nach der Heilmittel-Gebührenverordnung vom 2. Dezember 2011[^59].
+<sup>3</sup> Das Schweizerische Heilmittelinstitut erhebt die Gebühren für die Aufsicht nach der Heilmittel-Gebührenverordnung vom 2. Dezember 2011[^67].
 
-## 2b. Abschnitt:[^60] Register der Lebendspende-Nachsorgestelle
+## 2b. Abschnitt:[^68] Register der Lebendspende-Nachsorgestelle
 
 ###### Art. 49b Zweck und Inhalt des Registers
 
@@ -757,7 +765,7 @@ Zusätzlich können:
 - b.
   Entnahmezentren:
   - 1. die Daten nach Anhang 2 Ziffer 1.2 Buchstaben a–f, h und j sowie Ziffer 2.2 Buchstaben a und c eintragen,
-  - 2. die von den Spenderinnen und Spendern von Blut-Stammzellen zur Nachverfolgung ihres Gesundheitszustands erfassten Daten mit den Daten der medizinischen Kontrolle ergänzen.[^61]
+  - 2. die von den Spenderinnen und Spendern von Blut-Stammzellen zur Nachverfolgung ihres Gesundheitszustands erfassten Daten mit den Daten der medizinischen Kontrolle ergänzen.[^69]
 
 ###### Art. 49e Einsicht in Daten
 
@@ -785,7 +793,7 @@ Die folgenden Stellen können zur Erfüllung ihrer Aufgaben die nachstehenden Da
   die Entnahmezentren:
   - 1. die Daten von Spenderinnen und Spendern, die sie selber in das Register eingetragen haben,
   - 2. die von den Spenderinnen und Spendern von Blut-Stammzellen zur Nachverfolgung ihres Gesundheitszustands erfassten Daten;
-- b. die Lebendspende-Nachsorgestelle: alle Daten.[^62]
+- b. die Lebendspende-Nachsorgestelle: alle Daten.[^70]
 
 ###### Art. 49f Zugriffsberechtigte Personen
 
@@ -817,7 +825,7 @@ Online-Zugriff auf die im Register erfassten Daten zur Lebendspende von Blut-Sta
   in den Entnahmezentren:
   - 1. die für die lokale Koordination zuständigen Personen,
   - 2. die für die Blut-Stammzellentnahme und die Nachsorge zuständigen Ärztinnen und Ärzte,
-  - 3. die für die Meldung von Daten über die Lebendspende von Blut-Stammzellen zuständigen Personen.[^63]
+  - 3. die für die Meldung von Daten über die Lebendspende von Blut-Stammzellen zuständigen Personen.[^71]
 
 ###### Art. 49g Bekanntgabe von Daten
 
@@ -827,13 +835,13 @@ Sind nach einer Lebendspende aufgrund der Untersuchungsergebnisse Massnahmen ang
 
 <sup>1</sup> Begehren um Auskunft über Personendaten und um Berichtigung sind an die Lebendspende-Nachsorgestelle zu richten.
 
-<sup>2</sup> Für die Bearbeitung von Daten zu Forschungszwecken gilt Artikel 34*m* der Organzuteilungsverordnung vom 16. März 2007[^64] sinngemäss.
+<sup>2</sup> Für die Bearbeitung von Daten zu Forschungszwecken gilt Artikel 34*m* der Organzuteilungsverordnung vom 16. März 2007[^72] sinngemäss.
 
 ## 3. Abschnitt: Stammzellenregister
 
 ###### Art. 50 Führung des Registers
 
-<sup>1</sup> Die Blutspende SRK Schweiz AG (Blutspende SRK)[^65] wird mit der Führung des Stammzellenregisters nach Artikel 62 des Transplantationsgesetzes beauftragt.
+<sup>1</sup> Die Blutspende SRK Schweiz AG (Blutspende SRK)[^73] wird mit der Führung des Stammzellenregisters nach Artikel 62 des Transplantationsgesetzes beauftragt.
 
 <sup>2</sup> Das BAG schliesst mit der Blutspende SRK zu diesem Zweck eine Vereinbarung ab, die namentlich auch die finanzielle Abgeltung der übertragenen Aufgaben durch den Bund regelt.
 
@@ -841,9 +849,9 @@ Sind nach einer Lebendspende aufgrund der Untersuchungsergebnisse Massnahmen ang
 
 <sup>1</sup> Die Blutspende SRK bearbeitet alle Anfragen aus dem In- und Ausland, mit denen für eine Patientin oder einen Patienten gewebeverträgliche Blut-Stammzellen gesucht werden.
 
-<sup>2</sup> Sie koordiniert die Entnahme, die Gewebetypisierung und die Transplantation von Blut-Stammzellen.[^66]
+<sup>2</sup> Sie koordiniert die Entnahme, die Gewebetypisierung und die Transplantation von Blut-Stammzellen.[^74]
 
-<sup>3</sup> Sie erfüllt ihre Aufgaben nach dem Stand von Wissenschaft und Technik.[^67]
+<sup>3</sup> Sie erfüllt ihre Aufgaben nach dem Stand von Wissenschaft und Technik.[^75]
 
 ###### Art. 52 Meldepflicht
 
@@ -861,7 +869,7 @@ Die Meldung erfolgt in pseudonymisierter Form und umfasst namentlich:
 
 # 9. Kapitel: Schlussbestimmungen
 
-###### Art. 53[^68] Nachführung der Anhänge
+###### Art. 53[^76] Nachführung der Anhänge
 
 <sup>1</sup> Das Eidgenössische Departement des Innern kann die Anhänge 3 und 6 nachführen. Es berücksichtigt dabei die internationale Entwicklung, die Entwicklung der Technik und der Kosten und die Teuerung.
 
@@ -869,17 +877,17 @@ Die Meldung erfolgt in pseudonymisierter Form und umfasst namentlich:
 
 ###### Art. 54 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 26. Juni 1996[^69] über die Kontrolle von Transplantaten wird aufgehoben.
+Die Verordnung vom 26. Juni 1996[^77] über die Kontrolle von Transplantaten wird aufgehoben.
 
 ###### Art. 55 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird in Anhang 7 geregelt.
 
-###### Art. 56[^70] Übergangsbestimmungen zur Änderung vom 18. Oktober 2017
+###### Art. 56[^78] Übergangsbestimmungen zur Änderung vom 18. Oktober 2017
 
 <sup>1</sup> Die Lebendspende-Nachsorgestelle meldet der gemeinsamen Einrichtung bis spätestens 14. Februar 2018 die Lebendspenden, die vor dem Inkrafttreten der Änderung vom 18. Oktober 2017 erfolgt sind. Sie legt der Meldung für Lebendspenden von Organen die Daten nach Artikel 15*c* bei.
 
-<sup>2</sup> Die gemeinsame Einrichtung berechnet für jede Lebendspende eines Organs, die vor dem 1. Januar 2012 erfolgt ist, den Fehlbetrag zur Pauschale nach Artikel 12*a* Absatz 1 unter Berücksichtigung der erwarteten verbleibenden Lebenszeit der Lebendspenderin oder des Lebendspenders und der jährlichen Kosten der Nachsorge und fordert ihn ein. Sie berechnet die erwartete verbleibende Lebenszeit nach den Periodensterbetafeln des Bundesamts für Statistik für die Schweiz (1900–2150)[^71].
+<sup>2</sup> Die gemeinsame Einrichtung berechnet für jede Lebendspende eines Organs, die vor dem 1. Januar 2012 erfolgt ist, den Fehlbetrag zur Pauschale nach Artikel 12*a* Absatz 1 unter Berücksichtigung der erwarteten verbleibenden Lebenszeit der Lebendspenderin oder des Lebendspenders und der jährlichen Kosten der Nachsorge und fordert ihn ein. Sie berechnet die erwartete verbleibende Lebenszeit nach den Periodensterbetafeln des Bundesamts für Statistik für die Schweiz (1900–2150)[^79].
 
 <sup>3</sup> Institutionen, die vor dem Inkrafttreten der Änderung vom 18. Oktober 2017 die Nachverfolgung des Gesundheitszustands der Spenderinnen und Spender von Organen oder Blut-Stammzellen sichergestellt haben, überweisen die finanziellen Mittel, die sie von den Versicherern dafür erhalten haben, dem Lebendspende-Nachsorgefonds bis spätestens 14. Februar 2018.
 
@@ -898,7 +906,7 @@ Sie legen dem Lebendspende-Nachsorgefonds gleichzeitig eine Abrechnung über die
 
 <sup>7</sup> Die gemeinsame Einrichtung entrichtet der Lebendspende-Nachsorgestelle die für das betreffende Jahr bestimmten Zahlungen der Versicherer nach Absatz 6 für die administrativen Registerkosten.
 
-###### Art. 56a[^72]
+###### Art. 56a[^80]
 
 ###### Art. 57 Inkrafttreten
 
@@ -910,7 +918,7 @@ Anhang 1
 
 # Richtlinien
 
-Ziffer II. 3. sowie Ziffer III. C–H der Medizinisch-ethischen Richtlinien der Schweizerischen Akademie der Medizinischen Wissenschaften zur Feststellung des Todes im Hinblick auf Organtransplantationen und Vorbereitung der Organentnahme in der Fassung vom 16. Mai 2017[^73].
+Ziffer II. 3. sowie Ziffer III. C–H der Medizinisch-ethischen Richtlinien der Schweizerischen Akademie der Medizinischen Wissenschaften zur Feststellung des Todes im Hinblick auf Organtransplantationen und Vorbereitung der Organentnahme in der Fassung vom 16. Mai 2017[^81].
 
 Anhang 2
 
@@ -978,7 +986,8 @@ Der gemeinsamen Einrichtung müssen folgende Angaben zur Versicherung gemeldet w
 
 - a. bei Zuständigkeit der Krankenversicherung: Name des Krankenversicherers, Nummer der europäischen Krankenversicherungskarte oder Nummer der Versichertenkarte der Empfängerin oder des Empfängers für die obligatorische Krankenpflegeversicherung;
 - b. bei Zuständigkeit der Unfallversicherung: Name des Unfallversicherers, Schadennummer und Arbeitgeber;
-- c. bei Zuständigkeit der Invalidenversicherung: AHV-Nummer.
+- c. bei Zuständigkeit der Invalidenversicherung: die zuständige IV-Stelle nach Artikel 40 der Verordnung vom 17. Januar 1961[^82] über die Invalidenversicherung und die AHV-Nummer.
+- [tab]
 
 Anhang 3
 
@@ -1015,14 +1024,12 @@ Anhang 5
 
 ## 2 Ausschluss von der Spende
 
--
+- 2.1
   Von der Spende auszuschliessen sind Personen:
   - a. mit schweren systemischen Infektionen, die nicht behandelbar oder unbekannten Ursprungs sind;
   - b. mit einer Prionenerkrankung, dem Risiko für eine solche Erkrankung, dem Verdacht auf eine Infektion mit dem Tollwutvirus oder mit einer anderen degenerativen Erkrankung des zentralen Nervensystems unbekannten Ursprungs;
-  - c.
-    mit bösartigen Neoplasien jeder Lokalisation, mit Ausnahme von einzelnen primären nicht metastasierenden Tumoren des Zentralnervensystems, des primären Basalzellkarzinoms der Haut und des *Carcinoma in situ* des Gebärmutterhalses; vom Ausschluss kann abgesehen werden bei Personen:
-    - 1. die seit mindestens fünf Jahren tumorfrei sind;
-    - 2. mit malignen Erkrankungen für Augenhornhautspenden, jedoch mit Ausnahme von Personen mit Retinoblastom, hämatologischen Neoplasien oder malignen Tumoren des Augenhintergrunds.
+  - c. mit aktiven (akuten oder chronischen) Leukämien, Lymphomen oder Plasmozytomen.
+- 2.2 Bei Augenhornhautspenden zusätzlich auszuschliessen sind Personen mit Retinoblastom, malignem Melanom mit bekannter metastasierender Erkrankung oder malignen Tumoren des vorderen Augenabschnitts.
 
 ## 3 Testpflicht
 
@@ -1139,7 +1146,7 @@ Anhang 7
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^74]
+…[^83]
 
 [^1]: SR 810.21
 [^2]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
@@ -1153,65 +1160,74 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^10]: Eingefügt durch Ziff. I 1 der V vom 23. März 2016 über den Vollzug der Transplantationsgesetzgebung, in Kraft seit 1. Mai 2016 (AS 2016 1171).
 [^11]: SR 810.305
 [^12]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^13]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^14]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^15]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^16]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^17]: SR 221.229.1
-[^18]: SR 832.202
-[^19]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 15. Nov. 2017 (AS 2017 5631).
-[^20]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^21]: SR 172.021
-[^22]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^23]: SR 832.12
-[^24]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^25]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^26]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^13]: Eingefügt durch Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 306).
+[^14]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^15]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^16]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^17]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^18]: SR 221.229.1
+[^19]: SR 832.202
+[^20]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 15. Nov. 2017 (AS 2017 5631).
+[^21]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^22]: SR 172.021
+[^23]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^24]: Fassung gemäss Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 306).
+[^25]: SR 832.12
+[^26]: Fassung gemäss Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 306).
 [^27]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^28]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^29]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^30]: Fassung gemäss Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008 (AS 2008 4461).
-[^31]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^32]: Eingefügt durch Ziff. I der V vom 10. Sept. 2008 (AS 2008 4461). Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^33]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^34]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^35]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^36]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^28]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^29]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^30]: Fassung gemäss Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 306).
+[^31]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^32]: Fassung gemäss Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 306).
+[^33]: Eingefügt durch Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 306).
+[^34]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^35]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^36]: Fassung gemäss Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008 (AS 2008 4461).
 [^37]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^38]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 15. Nov. 2017 (AS 2017 5631).
-[^39]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^40]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^41]: Fassung gemäss Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008 (AS 2008 4461).
-[^42]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^43]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^38]: Eingefügt durch Ziff. I der V vom 10. Sept. 2008 (AS 2008 4461). Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^39]: Fassung gemäss Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 306).
+[^40]: Eingefügt durch Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 306).
+[^41]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^42]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^43]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
 [^44]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^45]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^46]: Fassung gemäss Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008 (AS 2008 4461).
-[^47]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^48]: Fassung gemäss Anhang 6 Ziff. 1 der V über klinische Versuche vom 20. Sept. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3407).
-[^49]: SR 810.305
+[^45]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^46]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 15. Nov. 2017 (AS 2017 5631).
+[^47]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^48]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^49]: Fassung gemäss Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008 (AS 2008 4461).
 [^50]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^51]: Aufgehoben durch Anhang 6 Ziff. 1 der V vom 20. Sept. 2013 über klinische Versuche, mit Wirkung seit 1. Jan. 2014 (AS 2013 3407).
-[^52]: SR 814.912
-[^53]: Fassung gemäss Anhang 6 Ziff. 1 der V über klinische Versuche vom 20. Sept. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3407).
-[^54]: Aufgehoben durch Anhang 6 Ziff. 1 der V vom 20. Sept. 2013 über klinische Versuche, mit Wirkung seit 1. Jan. 2014 (AS 2013 3407).
-[^55]: Aufgehoben durch Anhang 6 Ziff. 1 der V vom 20. Sept. 2013 über klinische Versuche, mit Wirkung seit 1. Jan. 2014 (AS 2013 3407).
-[^56]: SR 235.1
-[^57]: SR 235.11
-[^58]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^59]: SR 812.214.5
-[^60]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^61]: Eingefügt durch Anhang 6 Ziff. II 3 der V vom 23. Sept. 2022 über genetische Untersuchungen beim Menschen, in Kraft seit 1. Dez. 2022 (AS 2022 585).
-[^62]: Fassung gemäss Anhang 6 Ziff. II 3 der V vom 23. Sept. 2022 über genetische Untersuchungen beim Menschen, in Kraft seit 1. Dez. 2022 (AS 2022 585).
-[^63]: Fassung gemäss Anhang 6 Ziff. II 3 der V vom 23. Sept. 2022 über genetische Untersuchungen beim Menschen, in Kraft seit 1. Dez. 2022 (AS 2022 585).
-[^64]: SR 810.212.4
-[^65]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^66]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^67]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^68]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^69]: [AS 1996 2309; 1999 1403; 2001 1508, 3294 Ziff. II 10; 2002 82]
-[^70]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
-[^71]: Die Periodensterbetafeln für die Schweiz (1900–2150) nach Jahr, Geschlecht und Alter können abgerufen werden unter www.bfs.admin.ch ˃ Statistiken finden > Kataloge und Datenbanken > Daten > Thema: Geburten und Todesfälle 01.04.
-[^72]: Eingefügt durch Ziff. I der V vom 10. Sept. 2008 (AS 2008 4461). Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 15. Nov. 2017 (AS 2017 5631).
-[^73]: Der Text der Richtlinien kann beim BAG, Abteilung Biomedizin, 3003 Bern, kostenlos eingesehen werden. Er kann zudem bezogen werden bei der Schweizerischen Akademie der Medizinischen Wissenschaften, Laupenstrasse 7, 3001 Bern, oder unter www.samw.ch > Publikationen > Richtlinien.
-[^74]: Die Änderungen können unter AS 2007 1961 konsultiert werden.
+[^51]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^52]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^53]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^54]: Fassung gemäss Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008 (AS 2008 4461).
+[^55]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^56]: Fassung gemäss Anhang 6 Ziff. 1 der V über klinische Versuche vom 20. Sept. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3407).
+[^57]: SR 810.305
+[^58]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^59]: Aufgehoben durch Anhang 6 Ziff. 1 der V vom 20. Sept. 2013 über klinische Versuche, mit Wirkung seit 1. Jan. 2014 (AS 2013 3407).
+[^60]: SR 814.912
+[^61]: Fassung gemäss Anhang 6 Ziff. 1 der V über klinische Versuche vom 20. Sept. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3407).
+[^62]: Aufgehoben durch Anhang 6 Ziff. 1 der V vom 20. Sept. 2013 über klinische Versuche, mit Wirkung seit 1. Jan. 2014 (AS 2013 3407).
+[^63]: Aufgehoben durch Anhang 6 Ziff. 1 der V vom 20. Sept. 2013 über klinische Versuche, mit Wirkung seit 1. Jan. 2014 (AS 2013 3407).
+[^64]: SR 235.1
+[^65]: SR 235.11
+[^66]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^67]: SR 812.214.5
+[^68]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^69]: Eingefügt durch Anhang 6 Ziff. II 3 der V vom 23. Sept. 2022 über genetische Untersuchungen beim Menschen, in Kraft seit 1. Dez. 2022 (AS 2022 585).
+[^70]: Fassung gemäss Anhang 6 Ziff. II 3 der V vom 23. Sept. 2022 über genetische Untersuchungen beim Menschen, in Kraft seit 1. Dez. 2022 (AS 2022 585).
+[^71]: Fassung gemäss Anhang 6 Ziff. II 3 der V vom 23. Sept. 2022 über genetische Untersuchungen beim Menschen, in Kraft seit 1. Dez. 2022 (AS 2022 585).
+[^72]: SR 810.212.4
+[^73]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^74]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^75]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^76]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^77]: [AS 1996 2309; 1999 1403; 2001 1508, 3294 Ziff. II 10; 2002 82]
+[^78]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^79]: Die Periodensterbetafeln für die Schweiz (1900–2150) nach Jahr, Geschlecht und Alter können abgerufen werden unter www.bfs.admin.ch ˃ Statistiken finden > Kataloge und Datenbanken > Daten > Thema: Geburten und Todesfälle 01.04.
+[^80]: Eingefügt durch Ziff. I der V vom 10. Sept. 2008 (AS 2008 4461). Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 15. Nov. 2017 (AS 2017 5631).
+[^81]: Der Text der Richtlinien kann beim BAG, Abteilung Biomedizin, 3003 Bern, kostenlos eingesehen werden. Er kann zudem bezogen werden bei der Schweizerischen Akademie der Medizinischen Wissenschaften, Laupenstrasse 7, 3001 Bern, oder unter www.samw.ch > Publikationen > Richtlinien.
+[^82]: SR 831.201
+[^83]: Die Änderungen können unter AS 2007 1961 konsultiert werden.
