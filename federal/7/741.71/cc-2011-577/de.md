@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/577"
 title: "Bundesgesetz vom 19. März 2010 über die Abgabe für die Benützung von Nationalstrassen (Nationalstrassenabgabegesetz, NSAG)"
 short: "NSAG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/577/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2011-577-20220101-de-xml-2.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/577/20230801/de/xml/fedlex-data-admin-ch-eli-cc-2011-577-20230801-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Abgabe für die Benützung <br>von Nationalstrassen
 
 (Nationalstrassenabgabegesetz, NSAG)
 
-vom 19. März 2010 (Stand am 1. Januar 2022)
+vom 19. März 2010 (Stand am 1. August 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -32,15 +32,15 @@ Dieses Gesetz regelt die Erhebung der Abgabe für die Benützung von Nationalstr
 
 ###### Art. 2[^3] Geltungsbereich
 
-Die Abgabe wird für die Benützung von Nationalstrassen erster und zweiter Klasse (abgabepflichtige Nationalstrassen) gemäss Bundesbeschlusses vom 10. Dezember 2012[^4] über das Nationalstrassennetz erhoben.
+Die Abgabe wird für die Benützung von Nationalstrassen erster und zweiter Klasse (Nationalstrassen I und II) nach dem Netzbeschluss vom 10. Dezember 2012[^4] erhoben.
 
 # 2. Abschnitt: Abgabepflicht
 
 ###### Art. 3 Abgabeobjekt
 
-<sup>1</sup> Die Abgabe muss entrichtet werden für Motorfahrzeuge und Anhänger, die im In‑ oder Ausland immatrikuliert sind und mit denen abgabepflichtige Nationalstrassen benützt werden.
+<sup>1</sup> Die Abgabe muss entrichtet werden für Motorfahrzeuge und Anhänger, die im In- oder Ausland immatrikuliert sind und mit denen Nationalstrassen I und II benützt werden.[^5]
 
-<sup>2</sup> Sie ist nicht zu entrichten für Fahrzeuge, die der Schwerverkehrsabgabe nach dem Schwerverkehrsabgabegesetz vom 19. Dezember 1997[^5] unterliegen.
+<sup>2</sup> Sie ist nicht zu entrichten für Fahrzeuge, die der Schwerverkehrsabgabe nach dem Schwerverkehrsabgabegesetz vom 19. Dezember 1997[^6] unterliegen.
 
 ###### Art. 4 Ausnahmen
 
@@ -69,17 +69,24 @@ Von der Abgabe ausgenommen sind:
 
 Abgabepflichtig sind die Fahrzeugführerin oder der Fahrzeugführer und subsidiär die Halterin oder der Halter.
 
-# 3. Abschnitt: Erhebung der Abgabe
+# 3. Abschnitt: Erhebung und Entrichtung der Abgabe[^7]
 
 ###### Art. 6 Abgabebetrag
 
 Die Abgabe beträgt 40 Franken.
 
-###### Art. 7 Vignette
+###### Art. 6a[^8] Form der Entrichtung
 
-<sup>1</sup> Die Abgabe ist durch den Kauf einer Vignette zu entrichten.
+Die Abgabe ist zu entrichten:
 
-<sup>2</sup> Bevor eine abgabepflichtige Nationalstrasse benützt wird, ist die Vignette direkt am Fahrzeug aufzukleben.
+- a. mit dem Kauf einer Klebevignette; oder
+- b. mit der Registrierung des Kontrollschildes im Informationssystem des Bundesamts für Zoll und Grenzsicherheit (BAZG) (E-Vignette).
+
+###### Art. 7 Klebevignette[^9]
+
+<sup>1</sup> …[^10]
+
+<sup>2</sup> Die Klebevignette ist direkt am Fahrzeug aufzukleben, bevor erstmals in einer Abgabeperiode eine Nationalstrasse I oder II benützt wird.[^11]
 
 <sup>3</sup> Sie darf nur zusammen mit dem Fahrzeug übertragen werden.
 
@@ -90,70 +97,177 @@ Sie gilt als entwertet, wenn sie:
 - a. nach korrekter Befestigung vom Fahrzeug entfernt wird; oder
 - b. vom Trägerpapier entfernt und nicht direkt am Fahrzeug aufgeklebt wird.
 
+<sup>5</sup> Der Bundesrat regelt das Anbringen der Klebevignette.[^12]
+
+###### Art. 7a[^13] E-Vignette
+
+<sup>1</sup> Das Kontrollschild ist zu registrieren, bevor erstmals in einer Abgabeperiode eine Nationalstrasse I oder II benützt wird.
+
+<sup>2</sup> Die Abgabe gilt als für jedes Fahrzeug entrichtet, das mit dem registrierten Kontrollschild rechtmässig verkehren darf.
+
+###### Art. 7b[^14] Abfrage der Berechtigung zur Benützung der Nationalstrassen I und II
+
+Die Person, die das Kontrollschild registriert, kann sich bei der Registrierung damit einverstanden erklären, dass im Informationssystem öffentlich abrufbar ist, dass die Abgabe entrichtet worden ist.
+
 ###### Art. 8 Abgabeperiode
 
 <sup>1</sup> Die Abgabe wird für ein Kalenderjahr erhoben. Sie wird nicht zurückerstattet.
 
-<sup>2</sup> Die Vignette berechtigt zur Benützung von abgabepflichtigen Nationalstrassen vom 1. Dezember des Vorjahres bis zum 31. Januar des Folgejahres.
+<sup>2</sup> Die Klebevignette und die E-Vignette berechtigen zur Benützung der Nationalstrassen I und II vom 1. Dezember des Vorjahres bis zum 31. Januar des Folgejahres.[^15]
 
-###### Art. 9 Zuständigkeit für die Abgabeerhebung
+###### Art. 9[^16] Herausgabe der Klebevignette
 
-<sup>1</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG) gibt die Vignette heraus. Es erhebt die Abgabe an der Grenze und im Ausland.[^6]
+Das BAZG gibt die Klebevignette heraus.
 
-<sup>2</sup> Die Kantone erheben die Abgabe im Landesinnern.
+###### Art. 9a[^17] Erhebung der Abgabe
+
+<sup>1</sup>
+
+Für die Erhebung der Abgabe mittels Klebevignette sind zuständig:
+
+- a. das BAZG an der Grenze;
+- b. die Kantone im Landesinnern.
+
+<sup>2</sup> Für die Erhebung der Abgabe mittels E-Vignette ist das BAZG zuständig.
 
 # 4. Abschnitt: Verwendung des Abgabeertrags
 
 ###### Art. 10
 
-<sup>1</sup> Der Reinertrag der Abgabe wird nach den Bestimmungen des Bundesgesetzes vom 22. März 1985[^7] über die Verwendung der zweckgebundenen Mineralölsteuer verwendet.
+<sup>1</sup> Der Reinertrag der Abgabe wird nach den Bestimmungen des Bundesgesetzes vom 22. März 1985[^18] über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassen- und Luftverkehr zweckgebundener Mittel verwendet.[^19]
 
 <sup>2</sup> Als Reinertrag gilt der Ertrag nach Abzug der Aufwandsentschädigungen gemäss Artikel 19.
 
 # 5. Abschnitt: Kontrollen und Sicherheitsleistung
 
-###### Art. 11 Kontrollen
+###### Art. 11[^20] Kontrollen
 
-Zur Durchsetzung der Abgabe führen Kontrollen durch:
+<sup>1</sup>
 
-- a. das BAZG[^8] an der Grenze;
+Zur Überprüfung der Abgabeentrichtung führen Kontrollen durch:
+
+- a. das BAZG an der Grenze und im Grenzraum nach Artikel 3 Absatz 5 des Zollgesetzes vom 18. März 2005[^21];
 - b. die Kantone im Landesinnern.
 
-###### Art. 12[^9] Sicherheitsleistung
+<sup>2</sup> Soweit es für die Überprüfung der Abgabeentrichtung notwendig ist, registriert das BAZG die Kontrollschilder von Fahrzeugen, für die nach Artikel 4 keine Abgabe entrichtet werden muss.
+
+<sup>3</sup> Das BAZG und die Kantone können Anlagen und mobile Geräte für automatisierte und stichprobenartige Kontrollen einsetzen.
+
+<sup>4</sup> Der Bundesrat regelt die Anforderungen an die Anlagen für automatisierte Kontrollen.
+
+###### Art. 12[^22] Sicherheitsleistung
 
 Bestreitet eine Person, die nicht in der Schweiz Wohnsitz hat, bei einer Kontrolle die Abgabepflicht oder bezahlt sie die Abgabe nicht sofort, so muss sie die entsprechenden Beträge hinterlegen oder eine andere angemessene Sicherheit leisten.
 
-# 6. Abschnitt: Rechtsschutz
+# 5a. Abschnitt:[^23] Datenschutz und Amtshilfe
 
-###### Art. 13
+###### Art. 12a Betrieb eines Informationssystems
 
-<sup>1</sup> Gegen Verfügungen der Zollstellen oder erster kantonaler Instanzen kann bei der Oberzolldirektion Verwaltungsbeschwerde erhoben werden.
+Das BAZG betreibt für die Erfüllung der folgenden Aufgaben im Zusammenhang mit der E-Vignette ein Informationssystem:
+
+- a. Erhebung der Abgabe;
+- b. Überprüfung der Abgabeentrichtung;
+- c. Verfolgung und Beurteilung von Widerhandlungen.
+
+###### Art. 12b Inhalt des Informationssystems
+
+<sup>1</sup> Das BAZG darf Personendaten bearbeiten, sofern dies für den Vollzug dieses Gesetzes notwendig ist.
+
+<sup>2</sup>
+
+Für die Verfolgung und die Beurteilung von Widerhandlungen darf es die folgenden besonders schützenswerten Personendaten bearbeiten:
+
+- a. Angaben über durchgeführte Kontrollen;
+- b. Angaben im Zusammenhang mit Übertretungen nach Artikel 14.
+
+<sup>3</sup>
+
+Der Bundesrat regelt, soweit dieses Gesetz nichts anderes vorsieht:
+
+- a. die Organisation und den Betrieb des Informationssystems;
+- b. den Katalog der zu erfassenden Daten;
+- c. die Berechtigung zum Bearbeiten der Daten;
+- d. die Beschaffung und die Weitergabe der Daten;
+- e. die Dauer der Aufbewahrung der Daten;
+- f. die Datensicherheit.
+
+###### Art. 12c Datenbeschaffung
+
+Die mit der Erhebung der Abgabe und der Überprüfung der Abgabeentrichtung betrauten Stellen dürfen zur Erfüllung ihrer Aufgaben Fahrzeughalterdaten aus Informationssystemen anderer Behörden des Bundes und der Kantone bearbeiten, sofern dies in anderen Erlassen des Bundes oder in kantonalen Erlassen vorgesehen ist. Sie verwenden die Daten ausschliesslich für die jeweils vorgesehenen Zwecke.
+
+###### Art. 12d Schnittstellen
+
+<sup>1</sup> Das Informationssystem des BAZG kann so mit den anderen Informationssystemen des BAZG zur Erhebung von Strassenverkehrsabgaben und zur Personen- und Kundendatenverwaltung verbunden werden, dass die Benutzerinnen und Benutzer im Rahmen ihrer Zugriffsrechte mit einer einzigen Abfrage prüfen können, ob eine bestimmte Person oder Organisation in einem Informationssystem verzeichnet ist.
+
+<sup>2</sup> Eine Verbindung des Informationssystems des BAZG mit anderen Informationssystemen der Bundesverwaltung, auf die das BAZG Zugriff hat, ist nur zulässig, soweit die Gesetzgebung über die letztgenannten Informationssysteme dies vorsieht.
+
+###### Art. 12e Datenbekanntgabe an Behörden und an mit öffentlich-rechtlichen Aufgaben betraute Organisationen
+
+<sup>1</sup> Das BAZG darf den kantonalen Polizei- und Strafverfolgungsbehörden im Abrufverfahren Daten des Informationssystems zugänglich machen, soweit diese für die Durchführung von Kontrollen sowie für die Verfolgung und die Beurteilung von Widerhandlungen gegen dieses Gesetz erforderlich sind.
+
+<sup>2</sup> Es darf Organisationen, die mit öffentlich-rechtlichen Aufgaben des Bundes betraut sind, im Abrufverfahren Daten des Informationssystems zugänglich machen, soweit diese für die Durchführung von Kontrollen nach diesem Gesetz erforderlich sind.
+
+<sup>3</sup> Die bekanntgegebenen Daten sind ausschliesslich für die jeweils vorgesehenen Zwecke zu verwenden. Sie dürfen ohne die Zustimmung des BAZG nicht weitergegeben werden.
+
+###### Art. 12f Archivierung und Vernichtung der Daten
+
+<sup>1</sup> Die erhobenen Daten werden nur so lange aufbewahrt, wie es zur Erfüllung des Zweckes, für den sie erhoben wurden, notwendig ist.
+
+<sup>2</sup> Die bei einer Kontrolle erhobenen Daten werden unmittelbar vernichtet, wenn die Kontrolle ergibt, dass das Kontrollschild im Informationssystem des BAZG registriert ist.
+
+###### Art. 12g Amtshilfe und Anzeigepflicht
+
+<sup>1</sup> Die mit dem Vollzug dieses Gesetzes betrauten Behörden unterstützen sich gegenseitig in der Erfüllung ihrer Aufgabe; sie erteilen sich die benötigten Auskünfte und gewähren einander auf Verlangen Einsicht in amtliche Akten.
+
+<sup>2</sup> Die Behörden von Bund, Kantonen und Gemeinden erteilen den mit dem Vollzug dieses Gesetzes betrauten Behörden auf Ersuchen alle erforderlichen Auskünfte.
+
+<sup>3</sup> Verwaltungsorgane des Bundes und der Kantone, die in ihrer dienstlichen Tätigkeit eine Widerhandlung wahrnehmen oder von einer solchen Kenntnis erhalten, sind verpflichtet, sie der für die Strafverfolgung zuständigen Behörde anzuzeigen.
+
+<sup>4</sup> Die Gewährung der Amtshilfe in Strafsachen zwischen Bundesbehörden und kantonalen Behörden richtet sich nach Artikel 30 des Bundesgesetzes vom 22. März 1974[^24] über das Verwaltungsstrafrecht.
+
+# 6. Abschnitt: Verjährung der Abgabeforderung und Rechtsschutz[^25]
+
+###### Art. 12h[^26] Verjährung der Abgabeforderung
+
+<sup>1</sup> Die Abgabeforderung verjährt am Ende des Jahres, das auf das Jahr folgt, in dem die Abgabe fällig geworden ist.
+
+<sup>2</sup> Die Verjährung wird durch jede Einforderungshandlung der zuständigen Behörde unterbrochen. Sie steht still, solange die abgabepflichtige Person in der Schweiz nicht betrieben worden ist.
+
+<sup>3</sup> In jedem Fall verjährt die Abgabeforderung fünf Jahre, nachdem die Abgabe fällig geworden ist.
+
+<sup>4</sup> Ist die Abgabeforderung die Folge einer Übertretung nach Artikel 14, so richtet sich die Verjährung nach Artikel 17.
+
+###### Art. 13 Rechtsschutz[^27]
+
+<sup>1</sup> Gegen Verfügungen erster kantonaler Instanzen kann innerhalb von dreissig Tagen bei des BAZG Beschwerde erhoben werden.[^28]
+
+<sup>1bis</sup> Gegen erstinstanzliche Verfügungen des BAZG kann innerhalb von dreissig Tagen Einsprache erhoben werden.[^29]
 
 <sup>2</sup> Das Beschwerdeverfahren richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
 # 7. Abschnitt: Strafbestimmungen
 
-###### Art. 14 Vergehen und Übertretungen[^10]
+###### Art. 14 Vergehen und Übertretungen[^30]
 
-<sup>1</sup> Wer entgegen den Artikeln 3–5, 7 und 8 vorsätzlich oder fahrlässig mit einem Fahrzeug eine abgabepflichtige Nationalstrasse benützt oder die Vignette vorschriftswidrig verwendet, wird mit einer Busse von 200 Franken bestraft.
+<sup>1</sup> Wer ohne Entrichtung der Abgabe vorsätzlich oder fahrlässig mit einem Fahrzeug, für das die Abgabe entrichtet werden muss, eine Nationalstrasse I oder II benützt oder die Klebevignette entgegen den Vorschriften nach Artikel 7 verwendet, wird mit einer Busse von 200 Franken bestraft.[^31]
 
-<sup>2</sup> ...[^11]
+<sup>2</sup> …[^32]
 
-<sup>3</sup> Artikel 245 des Strafgesetzbuchs[^12] ist anwendbar.
+<sup>3</sup> Artikel 245 des Strafgesetzbuchs[^33] ist anwendbar.
 
-###### Art. 15[^13] Strafverfolgung durch das BAZG
+###### Art. 15[^34] Strafverfolgung durch das BAZG[^35]
 
-<sup>1</sup> Das BAZG verfolgt und beurteilt Übertretungen, die es in seinem Zuständigkeitsbereich feststellt (Art. 11 Bst. a). Verstösse gegen Artikel 245 des Strafgesetzbuchs[^14] werden von den Kantonen verfolgt und beurteilt.
+<sup>1</sup> Das BAZG verfolgt und beurteilt Übertretungen, die es in ihrem Zuständigkeitsbereich feststellt (Art. 11 Abs. 1 Bst. a).[^36] Verstösse gegen Artikel 245 des Strafgesetzbuchs[^37] werden von den Kantonen verfolgt und beurteilt.
 
-<sup>2</sup> Für das Verfahren des BAZG gilt das Ordnungsbussengesetz vom 18. März 2016[^15].
+<sup>2</sup> Für das Verfahren des BAZG gilt das Ordnungsbussengesetz vom 18. März 2016[^38].
 
-<sup>3</sup> Lehnt die Täterin oder der Täter das Ordnungsbussenverfahren ab oder wird die Busse nicht innerhalb von 30 Tagen bezahlt, so verfolgt und beurteilt das BAZG die Übertretung nach dem Bundesgesetz vom 22. März 1974[^16] über das Verwaltungsstrafrecht.
+<sup>3</sup> Lehnt die Täterin oder der Täter das Ordnungsbussenverfahren ab oder wird die Busse nicht innerhalb von 30 Tagen bezahlt, so verfolgt und beurteilt das BAZG die Übertretung nach dem Bundesgesetz vom 22. März 1974[^39] über das Verwaltungsstrafrecht.
 
 ###### Art. 16 Strafverfolgung durch die Kantone
 
-<sup>1</sup> Die Kantone verfolgen Übertretungen, die sie in ihrem Zuständigkeitsbereich feststellen (Art. 11 Bst. b).
+<sup>1</sup> Die Kantone verfolgen Übertretungen, die sie in ihrem Zuständigkeitsbereich feststellen (Art. 11 Abs. 1 Bst. b).[^40]
 
-<sup>2</sup> und <sup>3</sup> ...[^17]
+<sup>2</sup> und <sup>3</sup> …[^41]
 
 <sup>4</sup> Der Bussenertrag fällt den Kantonen zu.
 
@@ -165,17 +279,21 @@ Die Strafverfolgung und die Strafe für Übertretungen verjähren in drei Jahren
 
 ###### Art. 18 Vollzug
 
-<sup>1</sup> Der Bundesrat erlässt die Ausführungsbestimmungen. Er regelt insbesondere das Anbringen der Vignette.
+<sup>1</sup> Der Bundesrat erlässt die Ausführungsbestimmungen.[^42]
 
 <sup>2</sup> Er kann völkerrechtliche Vereinbarungen abschliessen über die grenzüberschreitende Zusammenarbeit mit ausländischen Behörden zur Durchsetzung der Abgabe.
 
-<sup>3</sup> Das Eidgenössische Finanzdepartement kann die Kontrolle und die Strafverfolgung im Ordnungsbussenverfahren durch Vertrag ganz oder teilweise Dritten übertragen.[^18]
+<sup>3</sup> Das Eidgenössische Finanzdepartement kann die Kontrolle durch Vertrag ganz oder teilweise Dritten übertragen.[^43]
 
-<sup>4</sup> Das BAZG und die Kantone können die Abgabeerhebung durch Vertrag ganz oder teilweise Dritten übertragen.
+<sup>4</sup> Das BAZG und die Kantone können die Erhebung der Abgabe mittels Klebevignette durch Vertrag ganz oder teilweise Dritten übertragen.[^44]
 
 ###### Art. 19 Aufwandsentschädigung
 
 Das BAZG, die Kantone und beauftragte Dritte erhalten eine Aufwandsentschädigung. Diese wird vom Eidgenössischen Finanzdepartement festgelegt.
+
+###### Art. 19a[^45] Abschaffung der Klebevignette
+
+Beträgt der Anteil der Klebevignette weniger als 10 Prozent aller verkauften Klebevignetten und E-Vignetten, so wird die Klebevignette abgeschafft.
 
 ###### Art. 20 Referendum und Inkrafttreten
 
@@ -183,24 +301,51 @@ Das BAZG, die Kantone und beauftragte Dritte erhalten eine Aufwandsentschädigun
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten: 1. Dezember 2011[^19]
+Inkrafttreten: 1. Dezember 2011[^46]
 
 [^1]: SR 101
 [^2]: BBl 2008 1337
-[^3]: Fassung gemäss Anhang Ziff. II 6 des BG vom 30. Sept. 2016 über den Fonds für die Nationalstrassen und den Agglomerationsverkehr, in Kraft seit 1. Jan. 2020 (AS 2017 6825; BBl 2015 2065).
+[^3]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).
 [^4]: BBl 2017 7807
-[^5]: SR 641.81
-[^6]: Fassung gemäss Ziff. I 27 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^7]: SR 725.116.2
-[^8]: Ausdruck gemäss Ziff. I 27 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^9]: Fassung gemäss Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016, in Kraft seit 1. Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
-[^10]: Fassung gemäss Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016, in Kraft seit 1. Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
-[^11]: Aufgehoben durch Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016, mit Wirkung seit 1. Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
-[^12]: SR 311.0
-[^13]: Fassung gemäss Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016, in Kraft seit 1. Jan. 2020, Abs. 1 seit 1. Jan. 2018 (AS 2017 6559; BBl 2015 959).
-[^14]: SR 311.0
-[^15]: SR 314.1
-[^16]: SR 313.0
-[^17]: Aufgehoben durch Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016, mit Wirkung seit 1. Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
-[^18]: Fassung gemäss Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016, in Kraft seit 1. Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
-[^19]: BRB vom 24. Aug. 2011
+[^5]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).
+[^6]: SR 641.81
+[^7]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).
+[^8]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).
+[^9]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).
+[^10]: Aufgehoben durch Ziff. I des BG vom 18. Dez. 2020, mit Wirkung seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).
+[^11]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).
+[^12]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).
+[^13]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).
+[^14]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).
+[^15]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).
+[^16]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).
+[^17]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).
+[^18]: SR 725.116.2
+[^19]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).
+[^20]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).
+[^21]: SR 631.0
+[^22]: Fassung gemäss Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016, in Kraft seit 1. Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
+[^23]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).
+[^24]: SR 313.0
+[^25]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).
+[^26]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).
+[^27]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).
+[^28]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).
+[^29]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).
+[^30]: Fassung gemäss Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016, in Kraft seit 1. Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
+[^31]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).
+[^32]: Aufgehoben durch Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016, mit Wirkung seit 1. Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
+[^33]: SR 311.0
+[^34]: Fassung gemäss Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016, in Kraft seit 1. Jan. 2020, Abs. 1 seit 1. Jan. 2018 (AS 2017 6559; BBl 2015 959).
+[^35]: Ausdruck gemäss Ziff. I 27 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^36]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).
+[^37]: SR 311.0
+[^38]: SR 314.1
+[^39]: SR 313.0
+[^40]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).
+[^41]: Aufgehoben durch Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016, mit Wirkung seit 1. Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
+[^42]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).
+[^43]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).
+[^44]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).
+[^45]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).
+[^46]: BRB vom 24. Aug. 2011
