@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "122.515"
 title: "Verordnung über die Integration der ausländischen Bevölkerung"
 lang: "de"
-version: "2020-09-01"
-source: "https://www.lexfind.ch/tolv/190090/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/245202/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1409"
 format: "pdf"
 ---
@@ -14,12 +14,11 @@ format: "pdf"
 Verordnung
 über die Integration der ausländischen Bevölkerung
 (IntegrationsV)
-Vom 14. Januar 2009 (Stand 1. September 2020)
+Vom 14. Januar 2009 (Stand 1. August 2023)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 29 Abs. 3 des Einführungsgesetzes zum Ausländerrecht (EGAR) vom
-25. November 2008 1) und § 47 Abs. 1 des Gesetzes über die wirkungsorientierte
-Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012 2), *
+25. November 2008 1) und § 47 Abs. 1 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012 2), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -32,8 +31,7 @@ von Integrationsmassnahmen für Ausländerinnen und Ausländer sowie die Organis
 § 2
 Beitragsgewährung
 1 Das Amt für Migration und Integration Kanton Aargau (MIKA) richtet nach Massgabe des Bundesrechts und des kantonalen Rechts finanzielle Beiträge an Integrationsmassnahmen aus. *
-2 Als Integrationsmassnahmen gelten Kurse und andere Veranstaltungen, welche
-öffentlich zugänglich sowie politisch und konfessionell neutral sind.
+2 Als Integrationsmassnahmen gelten Kurse und andere Veranstaltungen, welche öffentlich zugänglich sowie politisch und konfessionell neutral sind.
 
 1)
 2)
@@ -42,21 +40,22 @@ SAR 122.600
 SAR 612.300
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2009 S. 40
 
 1
 
 122.515
 § 3
 Beitragsempfängerinnen
-1 Adressatinnen der finanziellen Beiträge können Vereine, Gruppen oder Institutionen des privaten oder öffentlichen Rechts sein, die sich um die Förderung der Integration von Ausländerinnen und Ausländern bemühen.
+1 Adressatinnen der finanziellen Beiträge können Vereine, Gruppen oder Institutionen
+des privaten oder öffentlichen Rechts sein, die sich um die Förderung der Integration
+von Ausländerinnen und Ausländern bemühen.
 § 4
 Förderungsbereiche
 1 Gesuche um Finanzierung haben den Zielen der Förderungsbereiche gemäss den
 Vorgaben des Staatssekretariats für Migration (SEM) möglichst zu entsprechen.
 Übersteigt die Zahl der eingereichten oder zu erwartenden Gesuche die verfügbaren
-Mittel, haben die Gesuche Vorrang, welche den Zielen dieser Förderungsbereiche
-am besten entsprechen. *
+Mittel, haben die Gesuche Vorrang, welche den Zielen dieser Förderungsbereiche am
+besten entsprechen. *
 § 5
 Leistungsverträge *
 1 Mit den Beitragsempfängerinnen werden Leistungsverträge abgeschlossen. Diese
@@ -70,11 +69,11 @@ Weisungen über die Modalitäten des Gesuchsverfahrens und der Auszahlung. *
 2a. Finanzierung von Pilotprojekten der Deutschförderung vor
 dem Kindergarten *
 § 6a * Beiträge an Gemeinden
-1 Das Departement Bildung, Kultur und Sport (BKS) kann Gemeinden Beiträge an
-die Kosten von Pilotprojekten der Deutschförderung vor dem Kindergarten für Kinder mit unzureichenden Deutschkenntnissen an zwei Halbtagen pro Woche in den
-Schuljahren 2021/22 bis 2023/24 ausrichten.
-2 Beitragsberechtigt sind Pilotprojekte, die alltagsintegriert in einer Kindertagesstätte, Spielgruppe oder Tagesfamilie an mindestens zwei Halbtagen pro Woche im
-Schuljahr vor dem Kindergarteneintritt stattfinden.
+1 Das Departement Bildung, Kultur und Sport (BKS) kann Gemeinden Beiträge an die
+Kosten von Pilotprojekten der Deutschförderung vor dem Kindergarten für Kinder
+mit unzureichenden Deutschkenntnissen an zwei Halbtagen pro Woche ausrichten. *
+2 Beitragsberechtigt sind Pilotprojekte, die alltagsintegriert in einer Kindertagesstätte,
+Spielgruppe oder Tagesfamilie an mindestens zwei Halbtagen pro Woche im Schuljahr vor dem Kindergarteneintritt stattfinden.
 3 Die Gemeinden können Dritte durch Leistungsverträge beauftragen.
 § 6b * Leistungsverträge
 1 Das BKS schliesst mit den Gemeinden Leistungsverträge ab. § 5 Abs. 1 gilt sinngemäss.
@@ -83,14 +82,16 @@ Schuljahr vor dem Kindergarteneintritt stattfinden.
 
 122.515
 § 6c * Datenbearbeitungen
-1 Die zuständigen Stellen der Gemeinden oder beauftragte Dritte erhalten auf Anfrage von der Einwohnerkontrolle folgende Daten von Kindern, die im übernächsten
-Schuljahr in den Kindergarten eintreten:
+1 Die zuständigen Stellen der Gemeinden oder beauftragte Dritte erhalten auf Anfrage
+von der Einwohnerkontrolle folgende Daten von Kindern, die im übernächsten Schuljahr in den Kindergarten eintreten:
 a)
 Vor- und Nachnamen, Geburtsdatum und Wohnadresse des Kinds,
 b)
 Vor- und Nachnamen der Mutter und des Vaters sowie deren Wohnadressen,
 soweit diese Daten bei der Einwohnerkontrolle vorhanden sind.
-2 Das BKS, die zuständigen Stellen der Gemeinden oder beauftragte Dritte bearbeiten und geben einander die Personendaten der Kinder bekannt, die für die Vorbereitung, Durchführung und Evaluation der Pilotprojekte notwendig sind.
+2 Das BKS, die zuständigen Stellen der Gemeinden oder beauftragte Dritte bearbeiten
+und geben einander die Personendaten der Kinder bekannt, die für die Vorbereitung,
+Durchführung und Evaluation der Pilotprojekte notwendig sind.
 3 Die Personendaten werden vor der Weitergabe anonymisiert, soweit es der Bearbeitungszweck erlaubt.
 § 6d * Leistungen des BKS
 1 Das BKS erbringt übergeordnete Leistungen für die Pilotprojekte, insbesondere
@@ -110,10 +111,10 @@ der Integration der ausländischen Bevölkerung.
 § 8
 Zusammensetzung und Wahl
 1 Die Migrationskommission besteht aus 10–12 Mitgliedern.
-2 Die Mitglieder sollen die wichtigsten gesellschaftlichen Bereiche vertreten, namentlich die Wirtschaft, Bildung, Religion, Kultur, Gesundheit, Stadt- und Quartierplanung sowie Freizeit. Rund die Hälfte der Mitglieder soll nach Möglichkeit über
-einen Migrationshintergrund verfügen.
-3 Der Regierungsrat wählt die Mitglieder auf Vorschlag des Departements Volkswirtschaft und Inneres. Er sorgt nach Möglichkeit für eine angemessene Vertretung
-der verschiedenen Herkunftsregionen, Religionen sowie beider Geschlechter.
+2 Die Mitglieder sollen die wichtigsten gesellschaftlichen Bereiche vertreten, namentlich die Wirtschaft, Bildung, Religion, Kultur, Gesundheit, Stadt- und Quartierplanung sowie Freizeit. Rund die Hälfte der Mitglieder soll nach Möglichkeit über einen
+Migrationshintergrund verfügen.
+3 Der Regierungsrat wählt die Mitglieder auf Vorschlag des Departements Volkswirtschaft und Inneres. Er sorgt nach Möglichkeit für eine angemessene Vertretung der
+verschiedenen Herkunftsregionen, Religionen sowie beider Geschlechter.
 4 Die Amtsdauer beträgt 4 Jahre. Eine Wiederwahl ist möglich.
 5 Die Vorsteherin oder der Vorsteher des Departements Volkswirtschaft und Inneres
 und die Leitung des MIKA sind von Amtes wegen Mitglieder der Migrationskommission. *
@@ -123,8 +124,8 @@ und die Leitung des MIKA sind von Amtes wegen Mitglieder der Migrationskommissio
 122.515
 § 9
 Organisation
-1 Die Migrationskommission ist administrativ dem Departement Volkswirtschaft
-und Inneres angegliedert.
+1 Die Migrationskommission ist administrativ dem Departement Volkswirtschaft und
+Inneres angegliedert.
 2 Die Vorsteherin oder der Vorsteher des Departements Volkswirtschaft und Inneres
 präsidiert die Migrationskommission. Die Leitung des MIKA bekleidet das Vizepräsidium. *
 3 Die Kommissionssprache ist Deutsch.
@@ -134,8 +135,7 @@ Aufgaben
 a)
 beobachtet die Entwicklung im Ausländerbereich,
 b)
-klärt die Bedürfnisse beim Zusammenleben der ausländischen und der
-schweizerischen Bevölkerung ab und entwickelt Lösungsvorschläge,
+klärt die Bedürfnisse beim Zusammenleben der ausländischen und der schweizerischen Bevölkerung ab und entwickelt Lösungsvorschläge,
 c)
 erfüllt im Einzelfall besondere Aufträge des Regierungsrats, insbesondere das
 Verfassen von Stellungnahmen und Berichten zu Integrationsfragen.
@@ -143,29 +143,28 @@ Verfassen von Stellungnahmen und Berichten zu Integrationsfragen.
 Kompetenzen
 1 Die Migrationskommission kann
 a)
-im Rahmen ihres Aufgabenbereichs von Behörden und Privaten Auskünfte
-einholen,
+im Rahmen ihres Aufgabenbereichs von Behörden und Privaten Auskünfte einholen,
 b)
 Vertreterinnen oder Vertreter von Departementen sowie weitere geeignete
 Fachleute zu ihren Sitzungen einladen.
 § 12
 Entschädigung
 1 Die Entschädigung der Kommissionsmitglieder richtet sich nach dem Dekret über
-Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000 1).
+Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000 3).
 
-1)
+3)
 
 4
 
 SAR 165.170
 
 122.515
-
 4. Schlussbestimmung
 § 13
 Publikation und Inkrafttreten
 1 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. März
 2009 in Kraft.
+2 Die §§ 6a–6d gelten bis 31. Dezember 2025. *
 
 Aarau, 14. Januar 2009
 
@@ -178,9 +177,9 @@ DR. GRÜNENFELDER
 5
 
 122.515
-
 Änderungstabelle - Nach Beschluss
 Beschluss
+14.01.2009
 11.05.2011
 11.05.2011
 11.05.2011
@@ -194,10 +193,13 @@ Beschluss
 03.06.2020
 03.06.2020
 03.06.2020
+17.05.2023
+17.05.2023
 
 6
 
 Inkrafttreten
+01.03.2009
 01.08.2011
 01.08.2011
 01.08.2011
@@ -211,8 +213,11 @@ Inkrafttreten
 01.09.2020
 01.09.2020
 01.09.2020
+01.08.2023
+01.08.2023
 
 Element
+Erlass
 § 2 Abs. 1
 § 6 Abs. 1
 § 8 Abs. 5
@@ -226,8 +231,11 @@ Titel 2a.
 § 6b
 § 6c
 § 6d
+§ 6a Abs. 1
+§ 13 Abs. 2
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -241,26 +249,31 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
 
 AGS Fundstelle
-AGS 2011/3-28
-AGS 2011/3-28
-AGS 2011/3-28
-AGS 2011/3-28
-AGS 2020/9-11
-AGS 2020/9-11
-AGS 2020/9-11
-AGS 2020/9-11
-AGS 2020/9-11
-AGS 2020/9-11
-AGS 2020/9-11
-AGS 2020/9-11
-AGS 2020/9-11
+2009 S. 40
+2011/3-28
+2011/3-28
+2011/3-28
+2011/3-28
+2020/9-11
+2020/9-11
+2020/9-11
+2020/9-11
+2020/9-11
+2020/9-11
+2020/9-11
+2020/9-11
+2020/9-11
+2023/05-03
+2023/05-03
 
 122.515
-
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 Ingress
 § 2 Abs. 1
 § 4 Abs. 1
@@ -269,13 +282,16 @@ Ingress
 § 6 Abs. 1
 Titel 2a.
 § 6a
+§ 6a Abs. 1
 § 6b
 § 6c
 § 6d
 § 8 Abs. 5
 § 9 Abs. 2
+§ 13 Abs. 2
 
 Beschluss
+14.01.2009
 03.06.2020
 11.05.2011
 03.06.2020
@@ -284,13 +300,16 @@ Beschluss
 11.05.2011
 03.06.2020
 03.06.2020
+17.05.2023
 03.06.2020
 03.06.2020
 03.06.2020
 11.05.2011
 11.05.2011
+17.05.2023
 
 Inkrafttreten
+01.03.2009
 01.09.2020
 01.08.2011
 01.09.2020
@@ -299,13 +318,16 @@ Inkrafttreten
 01.08.2011
 01.09.2020
 01.09.2020
+01.08.2023
 01.09.2020
 01.09.2020
 01.09.2020
 01.08.2011
 01.08.2011
+01.08.2023
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -314,25 +336,30 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
 
 AGS Fundstelle
-AGS 2020/9-11
-AGS 2011/3-28
-AGS 2020/9-11
-AGS 2020/9-11
-AGS 2020/9-11
-AGS 2011/3-28
-AGS 2020/9-11
-AGS 2020/9-11
-AGS 2020/9-11
-AGS 2020/9-11
-AGS 2020/9-11
-AGS 2011/3-28
-AGS 2011/3-28
+2009 S. 40
+2020/9-11
+2011/3-28
+2020/9-11
+2020/9-11
+2020/9-11
+2011/3-28
+2020/9-11
+2020/9-11
+2023/05-03
+2020/9-11
+2020/9-11
+2020/9-11
+2011/3-28
+2011/3-28
+2023/05-03
 
 7
