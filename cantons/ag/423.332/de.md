@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.332"
 title: "Verordnung über die Fachmittelschule"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219918/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231251/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1496"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Fachmittelschule (V FMS)
-Vom 19. Mai 2010 (Stand 1. August 2022)
+Vom 19. Mai 2010 (Stand 1. August 2023)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 12 und 17 des Dekrets über die Mittelschulen (Mittelschuldekret)
@@ -65,7 +65,8 @@ Promotionsfächer
 1 Promotionswirksam in allen Klassen sind die Grundlagenfächer gemäss Stundentafel. *
 2 Promotionswirksam in der 2. und 3. Klasse sind neben den Grundlagenfächern gemäss Stundentafel der Berufsfeldunterricht, der sich gemäss § 4a berechnet. *
 2bis Die Zeugnisnoten in den Grundlagenfächern zählen jeweils einfach. Die Zeugnisnote im Berufsfeldunterricht zählt dreifach. *
-3…*
+3
+…*
 3bis Wird das Grundlagenfach Musik mit Instrument gewählt, zählt bei der Promotion
 das Mittel der beiden Noten. *
 3ter … *
@@ -107,15 +108,15 @@ Schule entlassen.
 Zeugnis
 1
 Zeugnisse werden an den Promotionsterminen und am Ende des 3. Schuljahrs ausgestellt.
-2 Das Zeugnis enthält die Noten sämtlicher Grundlagenfächer, die Note des Berufsfeldunterrichts und die Noten sämtlicher berufsfeldbezogener Fächer, an den Promotionsterminen den Promotionsentscheid und in den Fällen von § 5 Abs. 2 eine zusätzliche Begründung. *
+2 Das Zeugnis enthält die Noten sämtlicher Grundlagenfächer, die Note des Berufsfeldunterrichts und die Noten sämtlicher berufsfeldbezogener Fächer, an den Promotionsterminen den Promotionsentscheid und gegebenenfalls einen Hinweis auf § 5
+Abs. 2. *
 3 Die Zeugnisnoten werden in ganzen oder halben Noten ausgewiesen. 6 ist die
 höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen. *
 § 9
 Zwischenbeurteilung
 1 Die Zwischenbeurteilung ist eine Standortbestimmung. Sie wird jeweils am Ende
 des 1. Semesters vorgenommen.
-2
-Die Promotionskonferenz nimmt die Zwischenbeurteilungen vor.
+2 Die Promotionskonferenz nimmt die Zwischenbeurteilungen vor.
 3 In den Promotions- beziehungsweise Abschlussfächern werden den Schülerinnen
 und Schülern die Noten der Beurteilung mitgeteilt.
 
@@ -142,7 +143,8 @@ Prüfungsziel, Inhalte und Anforderungen
 der Schule vermittelten Kenntnisse und von Höheren Fachschulen beziehungsweise
 Fachhochschulen geforderte allgemeine Bildung auszuweisen.
 2 Es sind die Fachkenntnisse und die Selbstständigkeit im Denken zu prüfen.
-3 Inhalte und Anforderungen in den einzelnen Prüfungsfächern entsprechen den Lehrplanzielen.
+3
+Inhalte und Anforderungen in den einzelnen Prüfungsfächern entsprechen den Lehrplanzielen.
 § 13
 Prüfungsfächer
 1 Prüfungsfächer sind
@@ -166,8 +168,7 @@ Praktikum im Berufsfeld Gesundheit/Naturwissenschaften,
 4. * Pädagogik/Psychologie oder Informatik und Naturwissenschaften mit
 Praktikum, Bildnerisches und Technisches Gestalten oder Musik im Berufsfeld Pädagogik,
 5. * Medienkunde oder Theater/Auftrittskompetenz im Berufsfeld Kommunikation und Information.
-2
-…*
+2…*
 2bis Folgende Prüfungsfächer schliessen sich gegenseitig aus: *
 a) * Die Grundlagenfächer Musik, Musik mit Instrument, Bildnerisches und Technisches Gestalten sowie Sport,
 b) * das Grundlagenfach Informatik und Naturwissenschaften und das berufsfeldbezogene Fach Informatik und Naturwissenschaften mit Praktikum in den Berufsfeldern Pädagogik und Gesundheit/Naturwissenschaften,
@@ -214,7 +215,8 @@ b)
 sechs Vertreterinnen beziehungsweise Vertreter der Höheren Fachschulen und
 von Fachhochschulen,
 c) * je ein Mitglied der Schulleitungen der Neuen Kantonsschule Aarau und der
-Kantonsschulen Wettingen und Wohlen, welches für die administrative Geschäftsführung der Fachmittelschule zuständig ist, mit beratender Stimme.
+Kantonsschulen Wettingen, Wohlen und Zofingen, welches für die administrative Geschäftsführung der Fachmittelschule zuständig ist, mit beratender
+Stimme.
 2 Die Prüfungskommission ist insbesondere zuständig für
 a)
 die Leitung und Überwachung der Prüfungen,
@@ -231,16 +233,15 @@ f) * die Erarbeitung der Grundlagen für die Prüfungsentscheide des Departement
 Bildung, Kultur und Sport,
 g) * die Berichterstattung über die Prüfungen im Allgemeinen zuhanden der Schulkommission und des Departements Bildung, Kultur und Sport.
 
+6
+
+423.332
 4. Abschluss mit Fachmittelschulausweis
 § 18
 Selbstständige Arbeit
 1 Die Schülerinnen und Schüler müssen im letzten Ausbildungsjahr wahlweise in einer Gruppe oder alleine eine grössere eigenständige schriftliche oder schriftlich kommentierte Arbeit erstellen und mündlich präsentieren. Diese Arbeit muss in der Regel
 thematisch im eigenen Berufsfeldbereich angesiedelt sein. *
-6
-
-423.332
 2 Die selbstständige Arbeit wird mit einer Note entsprechend § 15 bewertet.
-
 § 19
 Abschlussfächer
 1 Abschlussfächer sind *
@@ -269,18 +270,18 @@ die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser
 ist als die Summe aller Notenabweichungen von 4 nach oben, und
 b)
 nicht mehr als drei Noten unter 4 erzielt wurden.
+
+7
+
+423.332
 § 23
 Entscheid
-1
-Das Departement Bildung, Kultur und Sport entscheidet über das Bestehen des Abschlusses und stellt den Fachmittelschulausweis aus.
+1 Das Departement Bildung, Kultur und Sport entscheidet über das Bestehen des Abschlusses und stellt den Fachmittelschulausweis aus.
 § 24
 Übertritt ans Gymnasium
 1 Schülerinnen und Schüler, die in den Abschlussfächern einen arithmetisch auf eine
 Dezimalstelle gerundeten Notendurchschnitt von mindestens 5 erreichen, können in
 die 3. Klasse des Gymnasiums übertreten. *
-7
-
-423.332
 § 25
 Wiederholung bei Nichtbestehen, Dispensation
 1 Schülerinnen und Schüler, welche den Abschluss im ersten Versuch nicht bestehen,
@@ -316,25 +317,21 @@ Vorstehers des Departements und der Rektorin beziehungsweise des Rektors
 der Schule.
 3 Zusätzlich werden im Fachmittelschulausweis die Noten der in der 3. Klasse besuchten Freifächer aufgeführt.
 
+8
+
+423.332
 5. Fachmaturität
 5.1. Pädagogik
 § 27
 Prüfungstermine, Zulassung
 1 Die Fachmaturitätsprüfung findet am Ende des Lehrgangs statt. Die Prüfungskommission FMS legt jeweils die Prüfungstermine fest.
-
-8
-
-423.332
 2 Zur Prüfung wird zugelassen, wer
-
 a)
-b)
-
 die Fachmaturitätsarbeit mit einer Note von mindestens 4,0 erfolgreich beendet
 hat und
+b)
 den Fachmaturitätslehrgang in der Regel an derjenigen Schule besucht hat, an
 der die Prüfung abgelegt wird.
-
 § 28
 Fachmaturitätsarbeit
 1 Die Schülerinnen und Schüler müssen während des Lehrgangs alleine oder in einer
@@ -352,28 +349,28 @@ für die Studiengänge Vorschul- und Unterstufe sowie Primarstufe auszuweisen.
 Fremdsprachen
 1 Wer im Fach Französisch oder Englisch ein international anerkanntes Sprachzertifikat auf mindestens Niveau B2 GER 1) erfolgreich abgeschlossen hat, wird auf Gesuch
 hin von der Schulleitung vom Unterricht und von der Fachmaturitätsprüfung dispensiert. *
-2 Anstelle der Prüfungsnoten werden in den Fremdsprachen die Ergebnisse der internationalen Prüfungen gemäss der Empfehlung Nr. 11 der Schweizerischen Berufsbildungsämter-Konferenz betreffend die Anrechnung der Fremdsprachendiplome im
+
+1)
+
+Gemeinsamer Europäischer Referenzrahmen
+
+9
+
+423.332
+2 Anstelle der Prüfungsnoten werden in den Fremdsprachen die Ergebnisse der inter-
+
+nationalen Prüfungen gemäss der Empfehlung Nr. 11 der Schweizerischen Berufsbildungsämter-Konferenz betreffend die Anrechnung der Fremdsprachendiplome im
 Zusammenhang mit der Berufsmaturität und der kaufmännischen Grundbildung EFZ
-vom 24. Mai 2017 2) berücksichtigt. *
+vom 24. Mai 2017 1) berücksichtigt. *
 § 31
 Prüfungsfächer
-1
-Prüfungsfächer sind:
+1 Prüfungsfächer sind:
 a)
 Deutsch,
 b)
 Französisch oder Englisch,
 c)
 Mathematik,
-1)
-2)
-
-Gemeinsamer Europäischer Referenzrahmen
-https://edudoc.ch/record/217072/files/empf_fremdsprachendiplome_d.pdf
-
-9
-
-423.332
 d) * Naturwissenschaften, bestehend aus Biologie, Chemie und Physik,
 e) * Geistes- und Sozialwissenschaften, bestehend aus Geschichte und Geografie.
 f) * …
@@ -402,23 +399,25 @@ sowie bei unentschuldigtem Nichterscheinen zu einer der Prüfungen. Die Kandidat
 darauf aufmerksam zu machen. *
 2 Die Prüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich bei
 der für ungültig erklärten Prüfung um den ersten Versuch gehandelt hat. *
+1)
+
+10
+
+https://edudoc.ch/record/217072/files/empf_fremdsprachendiplome_d.pdf
+
+423.332
 3 Auf Gesuch kann der Fachmaturitätslehrgang wiederholt werden.
+
 § 34
 Fachmaturitätsnoten
 1 Die Fachmaturitätsnote in den Fächern Deutsch, Französisch oder Englisch sowie
 Mathematik entspricht dem gerundeten arithmetischen Mittel der jeweiligen schriftlichen und mündlichen Prüfungsnoten. *
-2
-Die Fachmaturitätsnote im Fach Naturwissenschaften entspricht dem gerundeten
+2 Die Fachmaturitätsnote im Fach Naturwissenschaften entspricht dem gerundeten
 arithmetischen Mittel der Prüfungsnoten in den Fächern Biologie, Chemie und Physik. *
 3 Die Fachmaturitätsnote im Fach Geistes- und Sozialwissenschaften entspricht dem
 gerundeten arithmetischen Mittel der Prüfungsnoten in den Fächern Geschichte und
 Geografie.
-
-10
-
-423.332
 4 Die Fachmaturitätsnoten werden auf halbe oder ganze Noten gerundet. Bei einem
-
 exakten Viertelswert wird auf die nächsthöhere halbe oder ganze Note gerundet.
 § 35 *
 
@@ -442,6 +441,9 @@ haben. Diese Noten zählen auch beim zweiten Versuch.
 3 Die Note der Fachmaturitätsarbeit des ersten Versuchs wird übernommen.
 4 Eine dritte Fachmaturitätsprüfung ist nicht gestattet.
 
+11
+
+423.332
 5.2. Gesundheit/Naturwissenschaften, Soziale Arbeit,
 Kommunikation und Information sowie Gestaltung und Kunst *
 5.2.1. Praktikum
@@ -453,9 +455,6 @@ in schriftlicher Form durch den Praktikumsbetrieb.
 2 Schülerinnen und Schüler können ein mit dem Prädikat «ungenügend» bewertetes
 Praktikum einmal wiederholen.
 
-11
-
-423.332
 5.2.2. Fachmaturitätsarbeit
 § 39
 Fachmaturitätsarbeit
@@ -474,6 +473,10 @@ und der Schülerin beziehungsweise dem Schüler vereinbart wurde. *
 nicht der Fall, wird die Fachmaturitätsarbeit auf Antrag der Prüfungskommission
 FMS durch das Departement Bildung, Kultur und Sport als ungültig und die Fachmaturität als nicht bestanden erklärt.
 3 Die Fachmaturitätsarbeit kann im darauffolgenden Schuljahr einmal wiederholt werden.
+
+12
+
+423.332
 § 41
 Notengebung, Nachbesserung und Wiederholung
 1 Die Fachmaturitätsarbeit wird mit einer Note entsprechend § 15 bewertet.
@@ -483,12 +486,10 @@ welche die Schülerin oder den Schüler betreuen. Die Bewertung der Fachmaturit�
 oder schriftlich kommentierten Arbeit und aufgrund der durchgeführten Präsentation. *
 3 Wird die Fachmaturitätsarbeit mit einer ungenügenden Note bewertet, muss diese
 nachgebessert werden und wird höchstens mit der Note 4 bewertet.
-4 Wird die Fachmaturitätsarbeit nach der Nachbesserung erneut mit einer ungenügenden Note bewertet, kann im darauffolgenden Schuljahr eine neue Fachmaturitätsarbeit
+4
+Wird die Fachmaturitätsarbeit nach der Nachbesserung erneut mit einer ungenügenden Note bewertet, kann im darauffolgenden Schuljahr eine neue Fachmaturitätsarbeit
 verfasst werden. Das Verfassen einer dritten Fachmaturitätsarbeit ist nicht gestattet.
 
-12
-
-423.332
 5.2.3. Bestehen
 § 42 *
 
@@ -512,12 +513,18 @@ Fachmaturitätsentscheid
 § 45
 Fachmaturitätszeugnis
 1 Das Fachmaturitätszeugnis wird vom Departement Bildung, Kultur und Sport ausgestellt, wenn die Fachmaturität bestanden ist.
+
+13
+
+423.332
 2 Das Fachmaturitätszeugnis enthält
+
 a)
-die Überschrift «Kanton Aargau» und die Bezeichnung der Schule,
 b)
-den Vermerk «gesamtschweizerisch anerkanntes Fachmaturitätszeugnis»,
 c)
+
+die Überschrift «Kanton Aargau» und die Bezeichnung der Schule,
+den Vermerk «gesamtschweizerisch anerkanntes Fachmaturitätszeugnis»,
 den Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Absolventin oder des
 Absolventen,
 cbis) * die Bezeichnung des Berufsfelds,
@@ -534,11 +541,7 @@ h)
 den Ort, das Datum und die Unterschrift der Vorsteherin beziehungsweise des
 Vorstehers des Departements und der Rektorin beziehungsweise des Rektors
 der Schule.
-13
-
-423.332
 3 Das Fachmaturitätszeugnis einer Absolventin beziehungsweise eines Absolventen
-
 des Fachmaturitätslehrgangs Pädagogik enthält zusätzlich zu den vorerwähnten Angaben die
 a)
 Fachmaturitätsnoten der Prüfungsfächer gemäss § 31,
@@ -554,7 +557,12 @@ Auflistung der besuchten Fächer, die nicht geprüft wurden.
 § 45b * Übergangsbestimmung zur Änderung vom 27. Oktober 2021
 1 Für Schülerinnen und Schüler, die den Bildungsgang vor dem Schuljahr 2022/23
 begonnen haben, gelten im Zusammenhang mit dem Erwerb des Fachmittelschulausweises die Bestimmungen des bisherigen Rechts.
+
+14
+
+423.332
 2 Im Falle der Repetition gelten für Schülerinnen und Schüler, die den Bildungsgang
+
 im Schuljahr 2021/22 begonnen haben, die Bestimmungen des neuen Rechts, wobei
 die Schülerinnen und Schüler, die den Fachmittelschulabschluss im ersten Versuch
 nicht bestehen, sich in den folgenden Fächern nicht vom Unterrichtsbesuch und der
@@ -563,10 +571,6 @@ Prüfung dispensieren lassen können:
 Den Grundlagenfächern Informatik und Naturwissenschaften sowie Bildnerisches und Technisches Gestalten,
 2.
 im Berufsfeld Gesundheit/Naturwissenschaften dem Fach Informatik und Naturwissenschaften mit Praktikum.
-
-14
-
-423.332
 § 46
 Publikation und Inkrafttreten
 1 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. August
@@ -960,6 +964,8 @@ Beschluss
 27.10.2021
 27.10.2021
 27.10.2021
+15.06.2022
+17.05.2023
 
 Inkrafttreten
 01.08.2022
@@ -1004,6 +1010,8 @@ Inkrafttreten
 01.08.2022
 01.08.2022
 01.08.2022
+01.08.2023
+01.08.2023
 
 Element
 § 8 Abs. 2
@@ -1048,6 +1056,8 @@ Titel 5.2.
 § 45a Abs. 1
 § 45a Abs. 2
 § 45b
+§ 17 Abs. 1, lit. c)
+§ 8 Abs. 2
 
 Änderung
 geändert
@@ -1092,6 +1102,8 @@ Titel geändert
 aufgehoben
 aufgehoben
 eingefügt
+geändert
+geändert
 
 AGS Fundstelle
 2022/10-04
@@ -1136,6 +1148,8 @@ AGS Fundstelle
 2022/10-04
 2022/10-04
 2022/10-04
+2022/18-07
+2023/05-04
 
 17
 
@@ -1161,6 +1175,7 @@ Element
 § 4 Abs. 5
 § 4 Abs. 5
 § 4a
+§ 8 Abs. 2
 § 8 Abs. 2
 § 8 Abs. 3
 § 11 Abs. 2
@@ -1191,6 +1206,7 @@ Element
 § 16 Abs. 1
 § 16 Abs. 2
 § 17 Abs. 1, lit. c)
+§ 17 Abs. 1, lit. c)
 § 17 Abs. 2, lit. f)
 § 17 Abs. 2, lit. g)
 § 18 Abs. 1
@@ -1204,8 +1220,6 @@ Element
 § 21
 § 24 Abs. 1
 § 24 Abs. 1
-§ 25 Abs. 3
-§ 28 Abs. 1
 
 18
 
@@ -1230,6 +1244,7 @@ Beschluss
 27.10.2021
 27.10.2021
 27.10.2021
+17.05.2023
 27.10.2021
 09.05.2018
 27.10.2021
@@ -1259,6 +1274,7 @@ Beschluss
 09.05.2018
 09.05.2018
 27.03.2013
+15.06.2022
 28.10.2015
 28.10.2015
 27.10.2021
@@ -1272,8 +1288,6 @@ Beschluss
 28.10.2015
 11.05.2011
 27.10.2021
-27.10.2021
-27.03.2013
 
 Inkrafttreten
 01.01.2014
@@ -1296,6 +1310,7 @@ Inkrafttreten
 01.08.2022
 01.08.2022
 01.08.2022
+01.08.2023
 01.08.2022
 01.08.2018
 01.08.2022
@@ -1325,6 +1340,7 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2013
+01.08.2023
 01.08.2016
 01.08.2016
 01.08.2022
@@ -1338,8 +1354,6 @@ Inkrafttreten
 01.08.2016
 01.08.2011
 01.08.2022
-01.08.2022
-01.08.2013
 
 Änderung
 eingefügt
@@ -1362,25 +1376,13 @@ geändert
 geändert
 eingefügt
 geändert
-eingefügt
-geändert
-geändert
 geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
 eingefügt
-aufgehoben
 eingefügt
-geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1388,22 +1390,34 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
 geändert
 geändert
 eingefügt
 aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
 geändert
 geändert
 
@@ -1428,6 +1442,7 @@ AGS Fundstelle
 2022/10-04
 2022/10-04
 2022/10-04
+2023/05-04
 2022/10-04
 2018/4-18
 2022/10-04
@@ -1457,6 +1472,7 @@ AGS Fundstelle
 2018/4-18
 2018/4-18
 2013/3-15
+2022/18-07
 2016/3-03
 2016/3-03
 2022/10-04
@@ -1470,11 +1486,11 @@ AGS Fundstelle
 2016/3-03
 2011/3-33
 2022/10-04
-2022/10-04
-2013/3-15
 
 423.332
 Element
+§ 25 Abs. 3
+§ 28 Abs. 1
 § 28 Abs. 2
 § 28 Abs. 2
 § 29 Abs. 2
@@ -1519,6 +1535,8 @@ Titel 6.
 § 45b
 
 Beschluss
+27.10.2021
+27.03.2013
 27.03.2013
 27.10.2021
 27.03.2013
@@ -1563,6 +1581,8 @@ Beschluss
 27.10.2021
 
 Inkrafttreten
+01.08.2022
+01.08.2013
 01.08.2013
 01.08.2022
 01.08.2013
@@ -1607,6 +1627,8 @@ Inkrafttreten
 01.08.2022
 
 Änderung
+geändert
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -1651,6 +1673,8 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+2022/10-04
+2013/3-15
 2013/3-15
 2022/10-04
 2013/3-15
