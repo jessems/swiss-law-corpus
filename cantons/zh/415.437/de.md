@@ -3,165 +3,435 @@ jurisdiction: "ZH"
 number: "415.437"
 title: "Verordnung über das Zentrum für Zahnmedizin der Universität Zürich"
 lang: "de"
-version: "2021-04-01"
-source: "https://zh.odat.ch/cc/415.437-112.html"
+version: "2023-08-01"
+source: "https://zh.odat.ch/cc/415.437-122.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22437"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über das Zentrum für Zahnmedizin der Universität Zürich (V-ZZM)[^1]
+Verordnung über das Zentrum für Zahnmedizin der Universität Zürich (V-ZZM)
 
-(vom 28. Juni 2010)[^2]
+(vom 8. Mai 2023)[^1][^2]
 
-Der Universitätsrat beschliesst:
+Der Universitätsrat,
 
-# 1. Teil: Allgemeines
+gestützt auf § 29 Abs. 5 Ziff. 1 des Universitätsgesetzes vom 15. März 1998 (UniG)[^3],
 
-###### § 1 Aufgaben
+beschliesst:
 
-<sup>1</sup> Das Zentrum für Zahnmedizin hat die Aufgabe, für die wissenschaftliche und praktische Ausbildung von Studierenden der Zahnmedizin und für die Weiter- und Fortbildung von Zahnärztinnen und Zahnärzten zu sorgen. Zudem betreibt und fördert das Zentrum für Zahnmedizin die Forschung auf allen Gebieten der Zahnmedizin.
+# 1. Abschnitt: Zweck, Gliederung und Aufgaben
 
-<sup>2</sup> Primär zur Erfüllung dieser Aufgaben werden am Zentrum für Zahnmedizin Patientinnen und Patienten behandelt.
+###### § 1 Regelungsbereich
 
-# 2. Teil: Organisation und Zusammensetzung
+<sup>1</sup> Der Fachbereich Zahnmedizin der Medizinischen Fakultät der Universität Zürich (MeF) ist als Zentrum für Zahnmedizin (ZZM) organisiert.
 
-###### § 2[^3] Organisation
+<sup>2</sup> Diese Verordnung regelt die Organisation und die Aufgaben des ZZM und seiner Organe.
 
-Das Zentrum besteht aus sechs Kliniken, dem Institut für Orale Biologie und der Verwaltung. Diese Einheiten werden je von einer Direktorin oder einem Direktor geleitet.
+<sup>3</sup> Die Geschäftsordnung ZZM führt die Bestimmungen dieser Verordnung weiter aus.
 
-###### § 3 Zentrumsvorsteherin oder Zentrumsvorsteher
+###### § 2 Gliederung
 
-<sup>1</sup> Das Zentrum wird von einer Zentrumsvorsteherin oder einem Zentrumsvorsteher geführt. Sie oder er verfügt über ein entsprechendes Weisungsrecht.
+<sup>1</sup> Das ZZM gliedert sich in klinische und nicht klinische wissenschaftliche Organisationseinheiten.
 
-<sup>2</sup> Die Zentrumsvorsteherin oder der Zentrumsvorsteher trägt die Verantwortung für die Führung des Zentrums für Zahnmedizin. Während ihrer oder seiner Tätigkeit als Zentrumsvorsteherin oder Zentrumsvorsteher wird sie oder er von allfälligen Verpflichtungen in Lehre und Forschung teilweise freigestellt. Es bleibt ihr oder ihm jedoch unbenommen, eine privatärztliche Tätigkeit im Rahmen der entsprechenden Regelungen auszuüben.
+<sup>2</sup> Es verfügt über einen zentralen Bereich Finanzen und Administration.
 
-###### § 4 Zentrumsleitung – a. Zusammensetzung und Beschlussfassung
+###### § 3 Aufgaben
 
-<sup>1</sup> Die Zentrumsleitung besteht aus der Zentrumsvorsteherin oder dem Zentrumsvorsteher sowie der Direktorin oder dem Direktor Forschung, der Direktorin oder dem Direktor Lehre sowie der Direktorin oder dem Direktor Verwaltung.
+<sup>1</sup> Das ZZM hat die folgenden Aufgaben auf den Gebieten der Zahnmedizin und der enoralen Medizin:
 
-<sup>2</sup> Die Mitglieder der Zentrumsleitung, ohne die Direktorin oder den Direktor Verwaltung, sowie deren Stellvertretungen werden auf Antrag der Zentrumsversammlung von der Universitätsleitung für eine Amtszeit von vier Jahren gewählt. Wiederwahl in derselben Funktion ist maximal einmal für eine direkt folgende Amtsperiode möglich. Wählbar sind Mitglieder der Medizinischen Fakultät am Zentrum für Zahnmedizin.[^3]
+- a. klinische und nicht klinische Forschung, Lehre und Nachwuchsförderung,
+- b. wissenschaftliche und praktische Ausbildung von Studierenden,
+- c. Weiterbildung und Fortbildung von Zahnärztinnen und Zahnärzten,
+- d. Erbringung von Dienstleistungen.
 
-<sup>3</sup> Die Direktorin oder der Direktor Verwaltung, die oder der für diese Aufgabe angestellt wird, ist ex officio Mitglied der Zentrumsleitung. Bei der Auswahl bezieht die Zentrumsleitung die anderen Mitglieder der Medizinischen Fakultät am Zentrum für Zahnmedizin ein.
+<sup>2</sup> Es betreibt zur Erfüllung seiner Aufgaben eine Poliklinik.
 
-<sup>4</sup> Die Zentrumsleitung entscheidet mit einfacher Mehrheit. Bei Stimmengleichheit gibt die Zentrumsvorsteherin oder der Zentrumsvorsteher den Stichentscheid.
+<sup>3</sup> Es verfügt über ein elektronisches Klinikinformationssystem.
 
-<sup>5</sup> Die Zentrumsleitung kann weitere Personen mit beratender Stimme zu ihren Sitzungen einladen.
+# 2. Abschnitt: Organisation
 
-###### § 5 b. Aufgaben
+## A. Organe
 
-<sup>1</sup> Die Zentrumsleitung steht den Kliniken, dem Institut für Orale Biologie und der Verwaltung vor. Die Zentrumsleitung ist insbesondere zuständig für die
+###### § 4 Aufsichtsorgan
 
-- 1. Leitung und Verwaltung des Zentrums,
-- 2. Vertretung des Zentrums gegen innen und aussen,
-- 3. Sicherstellung des Lehrbetriebes und der Prüfungen,
-- 4. Koordination der Forschung am Zentrum,
-- 5. Koordination des Klinikbetriebes,
-- 6. Auswahl der Direktorin oder des Direktors Verwaltung,
-- 7. Antragstellung betreffend Gebührenordnung für das Zentrum an das Dekanat der Medizinischen Fakultät zuhanden der Universitätsleitung,
-- 8. Antragstellung zur Entwicklungs- und Finanzplanung des Zentrums, zuhanden der Medizinischen Fakultät,
-- 9. Leistungsvereinbarung mit der Universität.
+Der Zentrumsrat ist das unmittelbare Aufsichtsorgan des ZZM. Er ist ein Organ der MeF.
 
-<sup>2</sup> Die Zentrumsleitung kann unter Einbezug der Zentrumsversammlung Kommissionen schaffen und diesen Aufgaben übertragen.
+###### § 5 Organe des ZZM
 
-###### § 6 Zentrumsversammlung
+<sup>1</sup> Das ZZM verfügt über folgende Organe:
 
-<sup>1</sup> Die Mitglieder der Zentrumsleitung, die Direktorinnen und Direktoren der Kliniken und des Instituts für Orale Biologie sowie eine Delegierte oder ein Delegierter jeden Standes bilden die Zentrumsversammlung und nehmen an deren Sitzungen als stimmberechtigte Mitglieder teil. Die Zentrumsvorsteherin oder der Zentrumsvorsteher beruft die Sitzungen mindestens zweimal pro Semester ein und leitet diese.
+- a. Zentrumsversammlung,
+- b. Direktion ZZM,
+- c. Zentrumsleitung.
 
-<sup>2</sup> Der Zentrumsversammlung obliegt die Beratung und Antragstellung zuhanden der Zentrumsleitung in zahnärztlichen, strukturellen, logistischen, betrieblichen und organisatorischen Belangen des Zentrums im Zusammenhang mit dessen Aufgaben in Lehre, Forschung und Klinikbetrieb.
+<sup>2</sup> Dazu kommen die ständigen Kommissionen des ZZM.
 
-<sup>3</sup> Die Zentrumsversammlung stellt Antrag auf Wahl der Zentrumsvorsteherin oder des Zentrumsvorstehers und der Direktorin oder des Direktors Forschung sowie der Direktorin oder des Direktors Lehre an das Dekanat der Medizinischen Fakultät zuhanden der Universitätsleitung.
+## B. Zentrumsrat
 
-<sup>4</sup> Zu den Sitzungen der Zentrumsversammlung können bei Bedarf weitere Personen mit beratender Stimme eingeladen werden.
+###### § 6 Zusammensetzung und Stellvertretung
 
-# 3. Teil: Privatärztliche Tätigkeit am Zentrum
+<sup>1</sup> Der Zentrumsrat setzt sich zusammen aus der Direktorin oder dem Direktor Universitäre Medizin, der Dekanin oder dem Dekan der MeF, der Direktorin oder dem Direktor Finanzen und zwei weiteren, von der Universitätsleitung eingesetzten Expertinnen und Experten im Bereich Klinikbetrieb und Zahnmedizin.
 
-###### § 7[^1] Privatpraxis – a. Allgemeine Bestimmungen
+<sup>2</sup> Ist die Dekanin oder der Dekan der MeF Professorin oder Professor am ZZM, nimmt die stellvertretende Dekanin oder der stellvertretende Dekan an ihrer oder seiner Stelle Einsitz im Zentrumsrat.
 
-<sup>1</sup> Die Universitätsleitung kann gemäss § 62 der Personalverordnung der Universität Zürich[^4] Professorinnen und Professoren, leitenden Ärztinnen und leitenden Ärzten, Oberärztinnen und Oberärzten, Oberassistentinnen und Oberassistenten sowie wissenschaftlichen Abteilungsleiterinnen und wissenschaftlichen Abteilungsleitern die Bewilligung erteilen, Patientinnen und Patienten privatärztlich zu behandeln.
+<sup>3</sup> Der Zentrumsrat bestimmt für jedes seiner Mitglieder eine Stellvertretung im Rahmen der geltenden organisationsrechtlichen Vorgaben.
 
-<sup>2</sup> Die Universitätsleitung erlässt Ausführungsbestimmungen zur privatärztlichen Tätigkeit am Zentrum.
+<sup>4</sup> Die Dekanin oder der Dekan der MeF führt den Vorsitz im Zentrumsrat.
 
-###### § 8 b. Ärztinnen und Ärzte in leitender Stellung
+<sup>5</sup> Die Mitglieder der Direktion ZZM nehmen mit beratender Stimme an den Sitzungen des Zentrumsrates teil.
 
-<sup>1</sup> Für die Ausübung privatärztlicher Tätigkeit durch leitende Ärztinnen und leitende Ärzte, Oberärztinnen und Oberärzte sowie Oberassistentinnen und Oberassistenten werden höchstens 40 Bewilligungen erteilt. Auf Antrag der Zentrumsversammlung bezeichnet die Zentrumsvorsteherin oder der Zentrumsvorsteher zuhanden der Universitätsleitung die Personen, denen die Bewilligung erteilt werden soll.
+<sup>6</sup> Der Zentrumsrat kann sachverständige Personen als ständige Gäste oder für einzelne Geschäfte mit beratender Stimme beiziehen.
 
-<sup>2</sup> Die Bewilligung setzt einen Beschäftigungsgrad von mindestens 80% voraus. Die aufgewendete Arbeitszeit ist zu kompensieren.
+###### § 7 Aufgaben
 
-<sup>3</sup> Die Ausübung der privatärztlichen Tätigkeit steht unter der Aufsicht der jeweiligen Klinikdirektorin oder des jeweiligen Klinikdirektors.
+Der Zentrumsrat hat als strategisches Führungsorgan insbesondere folgende Aufgaben:
 
-###### § 9 c. Gemeinsame Bestimmungen
+- a. Aufsicht über die strategische und finanzielle Führung des ZZM,
+- b. Aufsicht über die Ausübung der privatzahnärztlichen Tätigkeiten am ZZM,
+- c. Genehmigung der Geschäftsordnung ZZM,
+- d. Rekrutierung und Anstellung der Finanzdirektorin oder des Finanzdirektors ZZM.
 
-<sup>1</sup> Die Ausübung privatärztlicher Tätigkeit darf die universitäre Aufgabenerfüllung nicht beeinträchtigen.
+## C. Zentrumsversammlung
 
-<sup>2</sup> Die Bewilligung wird in der Regel für die Dauer der Anstellung erteilt und kann aus besonderen Gründen widerrufen werden.
+###### § 8 Zusammensetzung
 
-<sup>3</sup> Die Bewilligung gilt nur für persönliche Verrichtungen der Bewilligungsinhaberin und des Bewilligungsinhabers. Bei deren oder dessen Abwesenheit kann eine Stellvertreterin oder ein Stellvertreter die Privatpatientinnen und Privatpatienten vorübergehend behandeln.[^1]
+<sup>1</sup> Die Zentrumsversammlung setzt sich zusammen aus den ordentlichen und ausserordentlichen Professorinnen und Professoren, den Assistenzprofessorinnen und -professoren mit und ohne Anspruch auf Prüfung einer unbefristeten Anstellung sowie den Förderungsprofessorinnen und -professoren des ZZM.
 
-<sup>4</sup> Die weiteren Einzelheiten werden in der Bewilligung geregelt.
+<sup>2</sup> Dazu kommen je zwei Delegierte aller Stände der Universität Zürich.
 
-###### § 10[^1] Honorarabgabe – a. Allgemeine Bestimmungen
+<sup>3</sup> Die Zahnärztliche Direktorin oder der Zahnärztliche Direktor hat den Vorsitz.
+
+<sup>4</sup> Die Titularprofessorinnen und die Titularprofessoren, die hauptberuflich am ZZM angestellt sind, sowie die Finanzdirektorin oder der Finanzdirektor ZZM und die Vorsitzenden der ständigen Kommissionen des ZZM nehmen mit beratender Stimme an den Sitzungen der Zentrumsversammlung teil.
+
+<sup>5</sup> Die Zentrumsversammlung kann für einzelne Geschäfte weitere Personen mit beratender Stimme beiziehen.
+
+###### § 9 Aufgaben
+
+<sup>1</sup> Die Zentrumsversammlung ist zuständig für:
+
+- a. die Vorbereitung und Antragstellung an das gemäss Organisationsreglement der Medizinischen Fakultät der Universität Zürich (OrgR MeF)[^4] zuständige Fakultätsorgan in Bezug auf:
+- 1. die Erstellung von Konzepten zur langfristigen Entwicklung des Fachbereichs Zahnmedizin und des ZZM, insbesondere zur Lehrstuhlplanung,
+- 2. die Einrichtung und Besetzung von Gastprofessuren.
+  - b. die Einreichung von Stellungnahmen an die Fakultätsversammlung zuhanden der Universitätsleitung in Bezug auf:
+- 1. die Genehmigung der Umbenennung von Kliniken und ihnen gleichgestellten Instituten,
+- 2. die Schaffung, Umwandlung und Aufhebung von Kliniken und ihnen gleichgestellten Instituten sowie weiteren Organisationseinheiten des ZZM.
+
+<sup>2</sup> Sie kann auf dem Dienstweg
+
+- a. Vorschläge für die Ernennung der Zahnärztlichen Direktorin oder des Zahnärztlichen Direktors zuhanden der Universitätsleitung einreichen,
+- b. zum Erlass, zur Änderung oder zur Aufhebung dieser Verordnung zuhanden der Universitätsleitung Stellung nehmen.
+
+<sup>3</sup> Sie ist abschliessend zuständig für:
+
+- a. die Zustimmung zu Förderungsprofessuren am ZZM,
+- b. die Verabschiedung der Lehr- und Semesterplanung,
+- c. die Wahl der Mitglieder der ständigen und nicht ständigen Kommissionen des ZZM, soweit nicht ein anderes Wahlorgan gemäss Reglement für die Wahl der Delegierten der Stände in die Organe und weitere Gremien der Universität Zürich[^5] für die Wahl der Standesdelegierten zuständig ist.
+
+## D. Direktion ZZM
+
+###### § 10 Zusammensetzung
+
+<sup>1</sup> Die Direktion ZZM setzt sich zusammen aus der Zahnärztlichen Direktorin oder dem Zahnärztlichen Direktor und der Finanzdirektorin oder dem Finanzdirektor ZZM.
+
+<sup>2</sup> Die Zahnärztliche Direktorin oder der Zahnärztliche Direktor gehört der Professorenschaft gemäss § 8 Abs. 1 an.
+
+<sup>3</sup> Die Amtsdauer der Zahnärztlichen Direktorin oder des Zahnärztlichen Direktors beträgt vier Jahre. Wiederwahl ist möglich.
+
+<sup>4</sup> Die Stelle der Finanzdirektorin oder des Finanzdirektors ZZM entspricht einer Vollzeitstelle und ist öffentlich auszuschreiben.
+
+###### § 11 Aufgaben
+
+<sup>1</sup> Die Direktion ZZM führt das ZZM unter Einbezug der Zentrumsleitung.
+
+<sup>2</sup> Sie ist, nach Prüfung durch den Zentrumsrat, zuständig für die Antragstellung an das gemäss OrgR MeF zuständige Fakultätsorgan in Bezug auf:
+
+- a. die Entwicklungs- und Finanzplanung,
+- b. das konsolidierte Zentrumsbudget,
+- c. Räume und Infrastruktur,
+- d. den Erlass der Gebührenverordnung für das Zentrum für Zahnmedizin der Universität Zürich[^6] zuhanden der Universitätsleitung.
+
+<sup>3</sup> Die Direktion ZZM ist verantwortlich für:
+
+- a. die Vorbereitung der Geschäfte der Zentrumsleitung,
+- b. die Allokation der Finanz- und Stellenbudgets auf die Kliniken und weiteren Organisationseinheiten im Rahmen der universitären Vorgaben,
+- c. Dienstanweisungen im Rahmen der personalrechtlichen Grundlagen bei Bedarf,
+- d. die regelmässige Berichterstattung an den Zentrumsrat und die Zentrumsversammlung über wichtige Angelegenheiten, insbesondere über den Einsatz und die Verteilung der Ressourcen des ZZM.
+
+<sup>4</sup> Sie ist für alle Angelegenheiten des ZZM zuständig, die keinem anderen Organ übertragen sind.
+
+<sup>5</sup> Die Mitglieder der Direktion ZZM sind gleichberechtigte Vorsitzende der Zentrumsleitung. Sie können sich gegenseitig vertreten, sofern der Gegenstand der jeweiligen Geschäfte dies zulässt.
+
+###### § 12 Zahnärztliche Direktorin oder Zahnärztlicher Direktor – a. Funktion
+
+<sup>1</sup> Der Zahnärztlichen Direktorin oder dem Zahnärztlichen Direktor obliegt die zahnmedizinische und klinische Gesamtleitung des ZZM.
+
+<sup>2</sup> Sie oder er hat insbesondere die folgenden Aufgaben:
+
+- a. Führungsverantwortung gegenüber den Professorinnen und Professoren im Rahmen der universitären Vorgaben,
+- b. Verantwortung für die Qualitätssicherung und -entwicklung der Forschung und Lehre am ZZM.
+
+###### § 13 b. Freistellung und weitere Rahmenbedingungen
+
+<sup>1</sup> Während der Ausübung der Funktion als Zahnärztliche Direktorin oder Zahnärztlicher Direktor wird sie oder er in angemessenem Rahmen von Verpflichtungen in Forschung und Lehre freigestellt. Zuständig ist die Dekanin oder der Dekan der MeF.
+
+<sup>2</sup> Die Ausübung einer privatärztlichen Tätigkeit am ZZM darf den Interessen der Universität Zürich, die sich aus der Funktion der Zahnärztlichen Direktorin oder des Zahnärztlichen Direktors ergeben, nicht entgegenstehen.
+
+###### § 14 Finanzdirektorin oder Finanzdirektor ZZM
+
+<sup>1</sup> Der Finanzdirektorin oder dem Finanzdirektor ZZM obliegt die finanzielle Führung des ZZM.
+
+<sup>2</sup> Sie oder er führt den zentralen Bereich Finanzen und Administration gemäss § 2 Abs. 2 und gewährleistet die Zusammenarbeit mit den Zentralen Diensten der Universität Zürich.
+
+<sup>3</sup> Sie oder er hat umfassende Einsicht in die finanziellen Unterlagen aller Kliniken, Bereiche und Privatpraxen am ZZM. Sie oder er entscheidet über die Ausgestaltung des Controllings.
+
+## E. Zentrumsleitung
+
+###### § 15 Zusammensetzung
+
+<sup>1</sup> Die Zentrumsleitung besteht aus den Mitgliedern der Direktion ZZM als Vorsitzende sowie von Amtes wegen aus den Direktorinnen und Direktoren der Kliniken und Institute am ZZM.
+
+<sup>2</sup> Sie kann weitere sachverständige Personen als Gäste mit beratender Stimme zu ihren Sitzungen einladen.
+
+###### § 16 Aufgaben
+
+<sup>1</sup> Der Zentrumsleitung obliegt die Verantwortung für Organisations- und Koordinationsaufgaben innerhalb des ZZM.
+
+<sup>2</sup> Die Zentrumsleitung erlässt die Geschäftsordnung ZZM. Diese unterliegt der Genehmigung durch den Zentrumsrat.
+
+<sup>3</sup> Sie ist verantwortlich für:
+
+- a. die nachhaltige Führung und Entwicklung des ZZM,
+- b. die Koordination der Verteilung und Bewirtschaftung der zugewiesenen Ressourcen an die Organisationseinheiten innerhalb des Zentrums,
+- c. die Sicherstellung des Lehrbetriebs und der Prüfungen,
+- d. die Koordination der Forschung am ZZM,
+- e. die Koordination des Klinikbetriebs.
+
+# 3. Abschnitt: Verfahrensvorschriften
+
+## A. Sitzungen
+
+###### § 17 Ordentliche Sitzungen
+
+<sup>1</sup> Der Zentrumsrat tritt mindestens zweimal im Jahr zusammen.
+
+<sup>2</sup> Die Zentrumsversammlung tritt in der Regel zweimal im Semester zusammen.
+
+<sup>3</sup> Die Direktion ZZM stimmt sich in ihrer Arbeit regelmässig ab.
+
+<sup>4</sup> Die Zentrumsleitung tritt mindestens einmal im Monat zusammen.
+
+<sup>5</sup> Die Klinik- und Institutsleitenden legen den Sitzungskalender für ihre Einheiten nach Bedarf selbst fest.
+
+###### § 18 Ausserordentliche Sitzungen
+
+<sup>1</sup> Ausserordentliche Sitzungen des Zentrumsrates werden durch die Vorsitzende oder den Vorsitzenden nach Bedarf oder auf Begehren eines Mitglieds des Zentrumsrates einberufen.
+
+<sup>2</sup> Ausserordentliche Sitzungen der Zentrumsversammlung werden durch die Vorsitzende oder den Vorsitzenden nach Bedarf oder auf Begehren von mindestens einem Drittel der stimmberechtigten Mitglieder der Zentrumsversammlung einberufen.
+
+<sup>3</sup> Ausserordentliche Sitzungen der Zentrumsleitung werden durch die Vorsitzenden nach Bedarf oder auf Begehren von mindestens zwei Mitgliedern der Zentrumsleitung einberufen.
+
+###### § 19 Teilnahmepflicht
+
+Die Teilnahme an den Sitzungen des Zentrumsrates, der Zentrumsversammlung und der Zentrumsleitung ist Amtspflicht.
+
+###### § 20 Einberufung
+
+<sup>1</sup> Einladungen und Traktandenlisten für die Sitzungen des Zentrumsrates, der Zentrumsversammlung, der Zentrumsleitung und der Kommissionen sind spätestens sechs Tage vor dem Sitzungsdatum zu versenden.
+
+<sup>2</sup> Die Sitzungsdaten werden nach Möglichkeit jeweils zwei Semester im Voraus bekannt gemacht.
+
+###### § 21 Traktanden
+
+<sup>1</sup> Anträge auf Behandlung eines Traktandums sind der oder dem Vorsitzenden bis spätestens zehn Tage vor Sitzungsbeginn schriftlich einzureichen.
+
+<sup>2</sup> Nicht traktandierte Geschäfte können bei Beginn der Sitzung in die Traktandenliste aufgenommen werden. Dafür erforderlich ist für
+
+- a. den Zentrumsrat und die Zentrumsleitung: ein einstimmiger Beschluss,
+- b. die Zentrumsversammlung: die Anwesenheit von drei Vierteln der stimmberechtigten Mitglieder und ein Beschluss von mindestens drei Vierteln der Anwesenden.
+
+###### § 22 Protokoll
+
+<sup>1</sup> Über die Sitzungen des Zentrumsrates, der Zentrumsversammlung, der Zentrumsleitung und der Kommissionen wird ein Protokoll geführt.
+
+<sup>2</sup> Es ist an der nächsten Sitzung zur Genehmigung vorzulegen.
+
+## B. Abstimmungen und Wahlen
+
+###### § 23 Beschlussfähigkeit
+
+<sup>1</sup> Der Zentrumsrat ist beschlussfähig, wenn vier seiner Mitglieder anwesend sind.
+
+<sup>2</sup> Die Zentrumsversammlung ist beschlussfähig, wenn mindestens die Hälfte der stimmberechtigten Mitglieder anwesend ist.
+
+<sup>3</sup> Die Zentrumsleitung ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist. Sie beschliesst mit einfacher Mehrheit.
+
+###### § 24 Abstimmungen
+
+<sup>1</sup> Der Zentrumsrat, die Zentrumsversammlung, die Zentrumsleitung und die Kommissionen beschliessen mit einfacher Mehrheit der abgegebenen Stimmen. Bei Stimmengleichheit in der Zentrumsversammlung und der Zentrumsleitung hat die Zahnärztliche Direktorin oder der Zahnärztliche Direktor den Stichentscheid.
+
+<sup>2</sup> Ist in der Zentrumsversammlung die Anzahl der Professorinnen und Professoren im Sinne von § 8 Abs. 1 kleiner oder gleich der Anzahl der Delegierten im Sinne von § 8 Abs. 2, wird bei einer Abstimmung zusätzlich die einfache Mehrheit der abgegebenen gültigen Stimmen der Professorinnen und Professoren benötigt.
+
+###### § 25 Wahlen
+
+<sup>1</sup> Wahlen oder Wahlanträge der Zentrumsversammlung bedürfen des absoluten Mehrs der abgegebenen gültigen Stimmen.
+
+<sup>2</sup> Ist die Anzahl der Professorinnen und Professoren gemäss § 8 Abs. 1 kleiner oder gleich der Anzahl der Delegierten gemäss § 8 Abs. 2, bedarf die Wahl zusätzlich des absoluten Mehrs der abgegebenen gültigen Stimmen der Professorinnen und Professoren.
+
+<sup>3</sup> Wird im zweiten Wahlgang das absolute Mehr nicht erreicht, genügt im dritten Wahlgang das relative Mehr der abgegebenen Stimmen.
+
+# 4. Abschnitt: Privatärztliche Tätigkeit am ZZM
+
+###### § 26 Bewilligungspflicht und -umfang
+
+<sup>1</sup> Die Universitätsleitung kann gemäss § 62 der Personalverordnung der Universität Zürich vom 29. September 2014 (PVO-UZH)[^7] Professorinnen und Professoren, leitenden Ärztinnen und Ärzten, Oberärztinnen und Oberärzten, Oberassistentinnen und Oberassistenten sowie wissenschaftlichen Abteilungsleiterinnen und Abteilungsleitern die Bewilligung erteilen, Patientinnen und Patienten auf eigene Rechnung und in eigener Verantwortung privatärztlich zu behandeln.
+
+<sup>2</sup> Es werden höchstens 40 Bewilligungen erteilt.
+
+<sup>3</sup> Die Bewilligung setzt einen Beschäftigungsgrad von mindestens 80% voraus. Bei einem Vollpensum darf die privatärztliche Tätigkeit nicht mehr als im Jahresmittel einen Tag pro Kalenderwoche überschreiten (§ 56 Abs. 1 lit. e PVO-UZH).
+
+<sup>4</sup> Die bewilligte privatärztliche Tätigkeit beschränkt sich in der Regel auf das Spezialgebiet der zugehörigen Klinik.
+
+<sup>5</sup> Die Bewilligung gilt nur für persönliche Verrichtungen der Bewilligungsinhaberin und des Bewilligungsinhabers. Bei deren oder dessen Abwesenheit kann eine Stellvertreterin oder ein Stellvertreter die Privatpatientinnen und Privatpatienten vorübergehend behandeln.
+
+<sup>6</sup> Weitere Einzelheiten, insbesondere die Auflage zur Reduktion des Beschäftigungsgrades, können in der Bewilligung geregelt werden.
+
+###### § 27 Ausübung und Aufsicht
+
+<sup>1</sup> Die Ausübung der privatärztlichen Tätigkeit darf die gemäss Anstellung zu erbringenden Arbeitsleistungen der Bewilligungsinhaberin oder des Bewilligungsinhabers nicht beeinträchtigen.
+
+<sup>2</sup> Die Klinikdirektorinnen und Klinikdirektoren sorgen in ihrer Organisationseinheit für die Einhaltung der rechtmässigen Ausübung der Bewilligung.
+
+<sup>3</sup> Sie melden auftretende Unregelmässigkeiten der Direktion ZZM. Andere Angestellte des ärztlichen Personals sind zu einer entsprechenden Meldung berechtigt.
+
+<sup>4</sup> Jede Zuweisung einer Patientin oder eines Patienten an eine Privatpraxis am ZZM erfordert einen nachvollziehbar dokumentierten Zuweisungsweg.
+
+<sup>5</sup> Die Universitätsleitung erlässt Ausführungsbestimmungen zur privatärztlichen Tätigkeit am ZZM.
+
+###### § 28 Bewilligungsverfahren
+
+<sup>1</sup> Das Gesuch um Bewilligung zur Führung einer Privatpraxis am ZZM ist bei der Direktion ZZM einzureichen.
+
+<sup>2</sup> Die Gesuchstellerin oder der Gesuchsteller hat eine Berufsausübungsbewilligung der Gesundheitsdirektion sowie eine Berufshaftpflichtversicherung nach Massgabe des Bundesgesetzes über die universitären Medizinalberufe[^8] vorzuweisen.
+
+<sup>3</sup> Die Direktion ZZM erstellt eine wirtschaftliche und betriebliche Folgeabschätzung der privatärztlichen Tätigkeit an der betroffenen Organisationseinheit und nimmt zuhanden des Zentrumsrates Stellung zum Gesuch. Sie berücksichtigt dabei auch die Auswirkungen auf Forschung und Lehre.
+
+<sup>4</sup> Der Zentrumsrat prüft die Unterlagen und stellt der Universitätsleitung Antrag auf Bewilligung oder Nichtbewilligung des Gesuchs.
+
+<sup>5</sup> Die Bewilligung wird in der Regel für die Dauer der Anstellung erteilt und kann aus besonderen Gründen widerrufen werden. Abs. 3 und 4 gelten sinngemäss.
+
+###### § 29 Honorarabgabe – a. allgemeine Bestimmungen
 
 <sup>1</sup> Die Bewilligungsinhaberinnen und Bewilligungsinhaber entrichten dem Zentrum für die Nutzung von Infrastruktur, Material und Personal im Rahmen der privatärztlichen Tätigkeit eine Honorarabgabe.
 
 <sup>2</sup> Entschädigungen für honorarberechtigte Konsilien sowie Berichte, Zeugnisse und Gutachten über Privatpatientinnen und Privatpatienten werden zu den Gesamteinnahmen aus der privatärztlichen Tätigkeit hinzugezählt.
 
-###### § 11[^1] b. Abgabesatz und Nettoeinnahmen
+###### § 30 b. Abgabesatz und Nettoeinnahmen
 
 <sup>1</sup> Der Abgabesatz beträgt 30% der Nettoeinnahmen pro Kalenderjahr.
 
 <sup>2</sup> Zur Ermittlung der Nettoeinnahmen sind die folgenden Kosten von den Gesamteinnahmen in Abzug zu bringen:
 
-- 1. die externen Kosten für die Leistungserbringung, wie zahntechnische Anfertigungen und Apparaturen,
-- 2. die für den Betrieb der Privatpraxis anfallenden direkten Kosten, wie für Versicherungen, Mitgliedschaften, Bewilligungen und weitere mit der privatärztlichen Tätigkeit verbundene Gebühren.
+- a. die externen Kosten für die Leistungserbringung wie zahntechnische Anfertigungen und Apparaturen,
+- b. die für den Betrieb der Privatpraxis anfallenden direkten Kosten wie für Versicherungen, Mitgliedschaften, Bewilligungen und weitere mit der privatärztlichen Tätigkeit verbundene Gebühren.
 
-###### § 12[^1] c. Obergrenze der privatärztlichen Nettoeinnahmen nach Abzug gemäss § 11 Abs. 1
+###### § 31 c. Obergrenze der privatärztlichen Nettoeinnahmen nach Abzug gemäss § 30 Abs. 1
 
-<sup>1</sup> Die im Kalenderjahr erzielten privatärztlichen Nettoeinnahmen nach Abzug gemäss § 11 Abs. 1 unterliegen den folgenden finanziellen Obergrenzen:
+<sup>1</sup> Die im Kalenderjahr erzielten privatärztlichen Nettoeinnahmen nach Abzug gemäss § 30 Abs. 1 unterliegen den folgenden finanziellen Obergrenzen:
 
-| a. | für Professorinnen und Professoren: | Fr. 140 000 |
-|---|---|---|
-| b. | für leitende Ärztinnen und leitende Ärzte sowie wissenschaftliche Abteilungsleiterinnen und wissenschaftliche Abteilungsleiter: | Fr. 120 000 |
-| c. | für Oberärztinnen und Oberärzte sowie Oberassistentinnen und Oberassistenten: | Fr. 95 000 |
+| a. für Professorinnen und Professoren: | Fr. 140 000, |
+|---|---|
+| b. für leitende Ärztinnen und leitende Ärzte sowie wissenschaftliche Abteilungsleiterinnen und wissenschaftliche Abteilungsleiter: | Fr. 120 000, |
+| c. für Oberärztinnen und Oberärzte sowie Oberassistentinnen und Oberassistenten: | Fr. 95 000. |
 
-<sup>2</sup> Der Betrag der Nettoeinnahmen nach Abzug gemäss § 11 Abs. 1, der die jeweilige Obergrenze übersteigt, fliesst in die Betriebsrechnung des Zentrums und ist abzugeben.
+<sup>2</sup> Der Betrag der Nettoeinnahmen nach Abzug gemäss § 30 Abs. 1, der die jeweilige Obergrenze übersteigt, fliesst in die Betriebsrechnung des ZZM und ist abzugeben.
 
 <sup>3</sup> Es besteht kein Anspruch auf Erzielung der finanziellen Obergrenze gemäss Abs. 1.
 
-# 4. Teil: Patientenschutz
+# 5. Abschnitt: Aufklärung und Information
 
-###### § 13 Einsichtsrecht
+###### § 32 Aufklärung und Information – a. gegenüber der Patientin oder dem Patienten
 
-<sup>1</sup> Patientinnen und Patienten können Einsicht in die zur Krankengeschichte gehörenden Unterlagen verlangen wie:
+<sup>1</sup> Die behandelnden Personen klären im Rahmen ihrer Verantwortlichkeit Patientinnen und Patienten rechtzeitig, angemessen und in verständlicher Form über die Vor- und Nachteile sowie die Risiken der zahnmedizinischen Behandlung und möglicher Alternativen auf. Sie beantworten Fragen zum Gesundheitszustand und dessen voraussichtlicher Entwicklung.
 
-- 1. Ergebnisse apparativer Untersuchungen wie Röntgenbilder, Laborbefunde,
-- 2. Aufzeichnungen über diagnostische und therapeutische Massnahmen,
-- 3. klinischer Status,
-- 4. anamnestische Angaben,
-- 5. Ergebnisse von Tests,
-- 6. Behandlungsprotokolle.
+<sup>2</sup> Die Aufklärung umfasst auch die von ihnen persönlich zu übernehmenden voraussichtlichen Kosten der Behandlung sowie die Zuweisung in eine Privatpraxis am ZZM.
 
-<sup>2</sup> Die Einsichtnahme in persönliche Notizen der Ärztinnen und Ärzte ist ausgeschlossen.
+<sup>3</sup> Soweit die urteilsfähigen Patientinnen und Patienten zustimmen, erfolgt die Aufklärung auch gegenüber der gesetzlichen Vertretung bei
 
-<sup>3</sup> Für die Anfertigung von Kopien wird in der Regel eine kostendeckende Gebühr erhoben.
+- a. minderjährigen Patientinnen und Patienten,
+- b. Patientinnen und Patienten, die mit Bezug auf Fragen der medizinischen Behandlung unter Beistandschaft stehen.
 
-###### § 14 Auskünfte
+###### § 33 b. gegenüber Drittpersonen
 
-<sup>1</sup> Dritten darf Auskunft über Patientinnen und Patienten nur mit deren Einverständnis erteilt werden.
+<sup>1</sup> Informationen an Dritte über Patientinnen und Patienten dürfen nur mit deren Einverständnis erteilt werden.
 
-<sup>2</sup> Vorbehalten bleiben Auskünfte aufgrund gesetzlich geregelter Meldepflichten oder -befugnisse.
+<sup>2</sup> Das Einverständnis für Informationen über den Gesundheitszustand an die gesetzliche Vertretung, die Bezugspersonen sowie die vorbehandelnde Zahnärztin oder den vorbehandelnden Zahnarzt wird vermutet, soweit die Patientin oder der Patient sich nicht dagegen ausgesprochen hat.
 
-###### § 15 Krankengeschichte
+<sup>3</sup> Informationen aufgrund gesetzlicher Meldepflichten und -rechte oder einer Entbindung vom Amts- und Berufsgeheimnis gemäss Art. 320 und 321 StGB[^9] bleiben vorbehalten.
 
-Über jede Patientin und jeden Patienten wird eine Krankengeschichte geführt. Sie bleibt Eigentum des Zentrums und wird während mindestens zehn Jahren nach Abschluss der Behandlung aufbewahrt.
+###### § 34 c. gegenüber weiteren Behandlungspersonen
 
-# 5. Teil: Schlussbestimmung
+Vor- und nachbehandelnde Zahnärztinnen und Zahnärzte sowie andere weiterbehandelnde Personen werden über den Gesundheitszustand und die weiteren erforderlichen Massnahmen rechtzeitig orientiert, sofern sich die Patientin oder der Patient nicht dagegen ausspricht.
 
-###### § 16 Inkrafttreten
+###### § 35 Weiterverwendung von gesundheitsbezogenen Personendaten und biologischem Material für die Forschung
 
-Diese Verordnung tritt am 1. August 2010 in Kraft. Die Verordnung über das Zentrum für Zahn-, Mund- und Kieferheilkunde vom 5. Mai 2000 wird aufgehoben.
+<sup>1</sup> Für die Weiterverwendung von gesundheitsbezogenen Daten oder biologischem Material ist ein vorgängiger Forschungskonsent mit Aufklärungsblatt und schriftlicher Einwilligungserklärung der Patientin oder des Patienten erforderlich.
 
-[^1]: Fassung gemäss URB vom 21. Januar 2021 (OS 76, 94; ABl 2021-01-29). In Kraft seit 1. April 2021.
-[^2]: OS 65, 480.
-[^3]: Fassung gemäss URB vom 12. November 2018 (OS 74, 67; ABl 2018-11-30). In Kraft seit 1. Februar 2019.
-[^4]: LS 415.21.
+<sup>2</sup> Die hierfür erforderlichen Dokumente müssen den geltenden Standards der Schweizerischen Ethikkommission für die Forschung am Menschen entsprechen.
+
+# 6. Abschnitt: Patientendokumentation
+
+###### § 36 Inhalt und Art der Patientendokumentation
+
+<sup>1</sup> Über jede Patientin und jeden Patienten wird eine laufend nachzuführende Patientendokumentation über die Aufklärung und Behandlung angelegt. Als Behandlung gelten insbesondere Untersuchungen, Diagnosen, Therapie und Pflege.
+
+<sup>2</sup> Bewilligungsinhaberinnen und Bewilligungsinhaber von Privatpraxen am ZZM dokumentieren die Behandlung in ihrer Privatpraxis im System und nach den Vorgaben des ZZM.
+
+<sup>3</sup> Die Patientendokumentation wird elektronisch geführt. Sie soll auf einfache Weise anonymisiert werden können.
+
+<sup>4</sup> Die Urheberschaft der Daten muss unmittelbar ersichtlich sein. Die Berichtigung einer Eintragung erfolgt durch entsprechende Ergänzung.
+
+<sup>5</sup> Eintragungen müssen datiert, unabänderbar gespeichert und jederzeit abrufbar sein.
+
+<sup>6</sup> Patientinnen und Patienten können eine Ergänzung verlangen, wenn sie ein schützenswertes Interesse haben.
+
+###### § 37 Aufbewahrungspflicht
+
+<sup>1</sup> Das ZZM bewahrt die Patientendokumentation während mindestens 20 Jahren nach Abschluss der letzten Behandlung auf.
+
+<sup>2</sup> Es kann die Aufbewahrungsfrist im Interesse der Patientin oder des Patienten oder zu Forschungszwecken auf 30 Jahre oder, in Absprache mit dem zuständigen Archiv, auf 50 Jahre verlängern.
+
+###### § 38 Archivierung
+
+<sup>1</sup> Das ZZM bietet Patientendokumentationen nach Ablauf der Aufbewahrungsfrist ungeachtet der beruflichen Schweigepflicht dem zuständigen Archiv zur Übernahme an.
+
+<sup>2</sup> Patientinnen und Patienten können verlangen, dass
+
+- a. ihre Patientendokumentation herausgegeben oder vernichtet wird, wenn sie vom zuständigen Archiv nicht übernommen wird oder keine Anbietepflicht gemäss Abs. 1 besteht,
+- b. ihre vom Archiv übernommene Patientendokumentation nicht öffentlich zugänglich ist, sondern Dritten nur zu nicht personenbezogenen Forschungszwecken zugänglich gemacht wird.
+
+<sup>3</sup> Die Herausgabe gemäss Abs. 2 kann mit Rücksicht auf schutzwürdige Interessen Dritter eingeschränkt werden.
+
+###### § 39 Vernichtung oder Anonymisierung
+
+Das ZZM vernichtet oder anonymisiert Patientendokumentationen, die weder archiviert noch herausgegeben werden.
+
+###### § 40 Einsichtsrecht
+
+<sup>1</sup> Patientinnen und Patienten wird auf Wunsch Einsicht in die Patientendokumentation gewährt. Das Einsichtsrecht der gesetzlichen Vertretung richtet sich nach ihrem Recht auf Aufklärung. Die Akteneinsicht kann mit Rücksicht auf schutzwürdige Interessen Dritter eingeschränkt werden.
+
+<sup>2</sup> Bezugspersonen und Dritten darf Einsicht in die Patientendokumentation nur mit dem Einverständnis der Patientinnen und Patienten oder aufgrund besonderer gesetzlicher Meldepflichten und -rechte oder einer Entbindung vom Amts- und Berufsgeheimnis gemäss Art. 320 und 321 StGB[^9] gewährt werden.
+
+<sup>3</sup> Das Verfahren richtet sich nach der Datenschutzgesetzgebung.
+
+<sup>4</sup> Für die Abgabe von Kopien aus Patientendokumentationen wird eine kostendeckende Gebühr erhoben.
+
+[^1]: OS 78, 273; Begründung siehe ABl 2023-06-02.
+[^2]: Inkrafttreten: 1. August 2023.
+[^3]: LS 415.11.
+[^4]: LS 415.431.
+[^5]: LS 415.111.2.
+[^6]: LS 415.439.5.
+[^7]: LS 415.21.
+[^8]: SR 811.11.
+[^9]: SR 311.0.
