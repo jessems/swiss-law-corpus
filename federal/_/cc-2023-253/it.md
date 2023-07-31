@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/253"
 title: "Ordinanza dell’USAV del 25 maggio 2023 che istituisce misure destinate a evitare l’ulteriore diffusione dell’influenza aviaria"
 lang: "it"
-version: "2023-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/253/20230527/it/xml/fedlex-data-admin-ch-eli-cc-2023-253-20230527-it-xml-2.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/253/20230801/it/xml/fedlex-data-admin-ch-eli-cc-2023-253-20230801-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza dell’USAV<br>che istituisce misure destinate a evitare l’ulteriore diffusione dell’influenza aviaria
 
-del 25 maggio 2023 (Stato 27 maggio 2023)
+del 25 maggio 2023 (Stato 1° agosto 2023)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -36,9 +36,9 @@ ordina:
 
 La zona di osservazione comprende tutta la Svizzera, inclusa l’enclave di Büsingen.
 
-###### Art. 3 Zona di controllo
+###### Art. 3[^3] Zona di controllo
 
-L’estensione delle zone di controllo intorno alle zone di riproduzione che rappresentano un rischio per le aziende detentrici di pollame è di regola di 1 km.
+L’estensione delle zone di controllo intorno ai luoghi che rappresentano un rischio per le aziende detentrici di pollame è di regola di 1 km.
 
 # Sezione 3: Misure
 
@@ -73,7 +73,11 @@ Su ordine dell’USAV, il veterinario cantonale provvede affinché nelle zone di
 
 ###### Art. 8
 
-La presente ordinanza entra in vigore il 27 maggio 2023 con effetto sino al 31 luglio 2023.
+<sup>1</sup> La presente ordinanza entra in vigore il 27 maggio 2023 con effetto sino al 31 luglio 2023.
+
+<sup>2</sup> La durata di validità della presente ordinanza è prorogata sino al 15 ottobre 2023.[^4]
 
 [^1]: RS 916.40
 [^2]: RS 916.401
+[^3]: Nuovo testo giusta il n. I dell’O dell’USAV del 25 lug. 2023, in vigore dal 1° ago. 2023 (RU 2023 416).
+[^4]: Introdotto dal n. I dell’O dell’USAV del 25 lug. 2023, in vigore dal 1° ago. 2023 (RU 2023 416).
