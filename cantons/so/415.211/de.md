@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "415.211"
 title: "Fachhochschulgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/415.211/versions/3312/show_as_json"
+version: "2023-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/415.211/versions/5341/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15561"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Fachhochschulgesetz
 
 (FHG)
 
-Vom 31.10.2007 (Stand 01.01.2011)
+Vom 31.10.2007 (Stand 01.08.2023)
 
 Der Kantonsrat von Solothurn
 
@@ -126,14 +126,14 @@ beschliesst:
 
 ###### § 15 Betriebsbewilligung
 
-<sup>1</sup> Soweit nicht der Bund zuständig ist, bedarf die Errichtung und Führung einer privaten Fachhochschule der Bewilligung des Regierungsrates.
+<sup>1</sup> Soweit nicht der Bund zuständig ist, bedarf die Errichtung und Führung einer privaten Fachhochschule der Bewilligung des Departements.\*
 
 <sup>2</sup> Die Bewilligung wird erteilt, wenn
 
 - a) die Schule die für ihren Zweck erforderlichen fachlichen, personellen, infrastrukturellen und finanziellen Anforderungen erfüllt;
 - b) die Vorgaben des Bundes und des Kantons eingehalten werden.
 
-<sup>3</sup> Der Regierungsrat entzieht auf Antrag des Departementes die Bewilligung, wenn die Voraussetzungen gemäss Absatz 2 nicht mehr erfüllt sind.
+<sup>3</sup> Das Departement entzieht die Bewilligung, wenn die Voraussetzungen gemäss Absatz 2 nicht mehr erfüllt sind.\*
 
 ###### § 16 Aufsicht
 
@@ -204,6 +204,8 @@ GS 102, 264
 |---|---|---|---|---|
 | 31.10.2007 | 01.03.2008 | Erlass | Erstfassung | GS 102, 264 |
 | 03.11.2010 | 01.01.2011 | § 14<sup>bis</sup> | eingefügt | GS 105 |
+| 26.01.2022 | 01.08.2023 | § 15 Abs. 1 | geändert | GS 2022, 3 |
+| 26.01.2022 | 01.08.2023 | § 15 Abs. 3 | geändert | GS 2022, 3 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -211,6 +213,8 @@ GS 102, 264
 |---|---|---|---|---|
 | Erlass | 31.10.2007 | 01.03.2008 | Erstfassung | GS 102, 264 |
 | § 14<sup>bis</sup> | 03.11.2010 | 01.01.2011 | eingefügt | GS 105 |
+| § 15 Abs. 1 | 26.01.2022 | 01.08.2023 | geändert | GS 2022, 3 |
+| § 15 Abs. 3 | 26.01.2022 | 01.08.2023 | geändert | GS 2022, 3 |
 
 [^1]: BGS 111.1.
 [^2]: BGS 411.251.
