@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.110"
 title: "Regolamento dei dipendenti dello Stato"
 lang: "it"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224594/it"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231369/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20292"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 dei dipendenti dello Stato
 (RDSt)1
-dell’11 luglio 2017 (stato 1° gennaio 2023)
+dell’11 luglio 2017 (stato 1° agosto 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 viste la legge sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995 (LORD)
@@ -986,6 +986,9 @@ Operatore/trice pedagogico/a per l’integrazione
 Ispettore/trice di formazione senza titolo
 7
 3
+Docente Centro federale d’asilo
+7
+4
 Docente SP senza titolo
 7
 5
@@ -1004,11 +1007,8 @@ Logopedista della pedagogia speciale
 Pedagogista con orientamento pedagogia precoce
 8
 4
-Psicopedagogista
-8
-4
-29 Cpv. modificato dal R 19.10.2022; in vigore dal 21.10.2022 - BU 2022, 247; precedenti modifiche: BU
-2017, 483; BU 2020, 204, 377 e 379.
+29 Cpv. modificato dal R 19.10.2022; in vigore dal 1.8.2023 - BU 2022, 244 e 247; precedenti modifiche:
+BU 2017, 483; BU 2020, 204, 377 e 379.
 
 14
 
@@ -1016,6 +1016,9 @@ Psicopedagogista
 Funzione
 Classe
 Aumenti
+Psicopedagogista
+8
+4
 Psicomotricista della pedagogia speciale
 8
 4
@@ -1134,7 +1137,6 @@ corrispondente a due aumenti di stipendio per rapporto a quanto indicato nell’
 settori ove il titolo è requisito di assunzione.
 2Nel caso la funzione prevedesse una classe di stipendio minima con meno di due aumenti, la
 riduzione di cui al cpv. 1 va applicata ricercando l’importo in una classe di riferimento inferiore.
-
 30
 
 Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
