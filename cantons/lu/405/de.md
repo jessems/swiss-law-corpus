@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 lang: "de"
-version: "2022-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/405/versions/3934/show_as_json"
+version: "2023-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/405/versions/4095/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10137"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Volksschulbildung
 
 (Volksschulbildungsverordnung, VBV)
 
-vom 16.12.2008 (Stand 01.08.2022)
+vom 16.12.2008 (Stand 01.08.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -251,7 +251,7 @@ Die Zeiten der vier Betreuungselemente können von den Gemeinden an die Stundenp
 <sup>2</sup> Für die Erteilung einer Bewilligung gemäss Absatz 1 wird vorausgesetzt, dass
 
 - a. die Trägerschaft der Privatschule oder die Privatunterricht erteilende Person die für die Ausübung dieser öffentlichen Aufgabe notwendige Vertrauenswürdigkeit besitzt,
-- b. die Privatunterricht erteilende Person oder die an der Privatschule unterrichtenden Lehrpersonen eine gleichwertige pädagogische Ausbildung vorweisen können wie die der öffentlichen Schulen und
+- b. \* die Privatunterricht erteilende Person über eine stufen- und fachgemässe Ausbildung verfügt oder die an der Privatschule unterrichtenden Lehrpersonen in der Regel über eine stufen- und fachgemässe Ausbildung verfügen und
 - c. der Lehrplan den kantonalen Vorschriften entspricht.
 
 <sup>3</sup> Eine Privatunterricht erteilende Person darf nicht mehr als vier Lernende unterrichten.
@@ -476,6 +476,10 @@ Die Zeiten der vier Betreuungselemente können von den Gemeinden an die Stundenp
 
 <sup>1</sup> § 14a dieser Verordnung bleibt für eine Gemeinde so lange in der Fassung vom 1. August 2020 anwendbar, als sie die frühe Sprachförderung nicht eingeführt hat, längstens jedoch bis zum 31. Juli 2024.
 
+###### § 33b \* Übergangsbestimmung zur Änderung vom 9. Mai 2023
+
+<sup>1</sup> Kinder, die vor Inkrafttreten der Änderung vom 9. Mai 2023 von ihren Eltern privat unterrichtet worden sind, können bis zum Ende der Primarstufe weiterhin nach bisherigem Recht von ihren Eltern privat unterrichtet werden.
+
 ###### § 34 Aufhebung eines Erlasses
 
 <sup>1</sup> Die Verordnung zum Gesetz über die Volksschulbildung (Volksschulbildungsverordnung) vom 21. Dezember 1999[^5] wird aufgehoben.
@@ -541,6 +545,7 @@ G 2008 478
 | § 14a | 24.05.2016 | 01.08.2016 | eingefügt | G 2016 83 |
 | § 14a Abs. 1 | 04.01.2022 | 01.08.2022 | geändert | G 2022-003 |
 | § 14a Abs. 3 | 04.01.2022 | 01.08.2022 | geändert | G 2022-003 |
+| § 15 Abs. 2, b. | 09.05.2023 | 01.08.2023 | geändert | G 2023-047 |
 | § 18 Abs. 3 | 04.12.2012 | 01.01.2013 | geändert | G 2012 353 |
 | § 21 Abs. 1 | 24.05.2011 | 01.08.2011 | geändert | G 2011 162 |
 | § 21 Abs. 1 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
@@ -587,6 +592,7 @@ G 2008 478
 | § 33 Abs. 2 | 24.05.2011 | 01.08.2011 | eingefügt | G 2011 162 |
 | § 33 Abs. 3 | 24.05.2011 | 01.08.2011 | eingefügt | G 2011 162 |
 | § 33a | 04.01.2022 | 01.08.2022 | eingefügt | G 2022-003 |
+| § 33b | 09.05.2023 | 01.08.2023 | eingefügt | G 2023-047 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -689,6 +695,8 @@ G 2008 478
 | 04.01.2022 | 01.08.2022 | § 24 Abs. 3 | geändert | G 2022-003 |
 | 04.01.2022 | 01.08.2022 | § 33 | aufgehoben | G 2022-003 |
 | 04.01.2022 | 01.08.2022 | § 33a | eingefügt | G 2022-003 |
+| 09.05.2023 | 01.08.2023 | § 15 Abs. 2, b. | geändert | G 2023-047 |
+| 09.05.2023 | 01.08.2023 | § 33b | eingefügt | G 2023-047 |
 
 [^1]: SRL Nr. 400a
 [^2]: SRL Nr. 400a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
