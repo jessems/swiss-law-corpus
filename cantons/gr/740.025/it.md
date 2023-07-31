@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.025"
 title: "Verordnung über den Jagdbetrieb"
 lang: "it"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219895/it"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231298/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9925"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 
 Ordinanza relativa all'esercizio della caccia (Prescrizioni
 per l'esercizio della caccia; PEC)
-del 28 giugno 2022 (stato 1 agosto 2022)
+del 27 giugno 2023 (stato 1 agosto 2023)
 
-emanata dal Governo il 28 giugno 2022
+emanata dal Governo il 27 giugno 2023
 visti l'art. 45 cpv. 1 della Costituzione cantonale1), l'art. 19, l'art. 28 e l'art. 38 della
 legge cantonale sulla caccia 2) nonché l'art. 34 cpv. 2 della legge cantonale sulle foreste3)
 
@@ -35,7 +35,9 @@ Documenti
 Il cacciatore è tenuto a portare con sé i seguenti documenti durante l'esercizio della
 caccia: libretto di licenza di caccia, licenza di caccia ed elenco degli abbattimenti.
 Art. 3
-Armi da caccia e mezzi tecnici ausiliari 1. Controllo delle armi
+
+Armi da caccia e mezzi tecnici ausiliari
+1. Controllo delle armi
 1
 I controlli delle armi vengono effettuati dal competente organo di vigilanza della
 caccia4) previo appuntamento telefonico.
@@ -92,21 +94,22 @@ dopo un'interruzione è permesso utilizzare veicoli a motore per recarsi nella z
 caccia. In questi giorni è permesso recarsi in assetto di caccia negli alloggi, a piedi o
 con veicoli a motore, a partire dalle ore 12.00. I veicoli a motore devono essere portati in un parcheggio autorizzato la sera stessa. Sono fatte salve le disposizioni particolari per la caccia speciale (art. 64).
 Art. 9
-2. Piazza di tiro Hinterrhein
+2. Piazze di tiro Hinterrhein e S-chanf
 1
-Chi accede al territorio di caccia all'interno dell'area militare a Hinterrhein è tenuto
-a informarsi in precedenza in merito agli orari di tiro e alle eventuali sospensioni dei
-tiri 1).
-
+Chi accede al territorio di caccia all'interno del perimetro delle piazze di tiro Hin terrhein e S-chanf è tenuto a informarsi in precedenza in merito agli orari di tiro e
+alle eventuali sospensioni dei tiri1).
 1)
 
 2
 
-Informazioni: pubblicazioni di tiro e bacheca all'entrata del poligono/guardie di tiro e il servizio informazioni telefonico 081 660 11 11
+Hinterrhein: pubblicazioni di tiro e bacheca all'entrata della piazza di tiro/guardie di tiro e
+servizio informazioni telefonico 081 660 11 11; S-chanf: pubblicazioni di tiro e bacheca
+all'entrata nonché servizio informazioni telefonico per orari di tiro precisi piazza di tiro
+DCA S-chanf: 058 469 32 78, 058 469 32 80, 058 480 23 31
 
 740.025
 Art. 10
-3. Mezzi di trasporto pubblico
+3. Trasporti pubblici
 1
 Per recarsi nella zona di caccia è permesso utilizzare i treni previsti dall'orario, i
 mezzi di trasporto pubblico stradale (corse di autopostali, linee di autobus, ecc.),
@@ -124,26 +127,35 @@ bianchi e neri si possono parcheggiare veicoli a motore all'interno del nucleo c
 3
 I seguenti parcheggi sono esclusi dal divieto di parcheggio:
 a)
-distretto di caccia I: passo del Lucomagno (galleria di protezione dalle valanghe, uscita sud); passo del Lucomagno (galleria di protezione dalle valanghe,
-portale nord), Medel-Lucmagn (ponte Fuorns); Laus (Hettas); Schlans (al di
-sopra del villaggio); Dardin (scuola);
+distretto di caccia I: passo del Lucomagno (300 m a nord della diga); MedelLucmagn (ponte Fuorns); Laus (Hettas); Schlans (al di sopra del villaggio);
+Dardin (scuola);
 b)
 distretto di caccia II: Zervreila (parcheggio ristorante); Lunschania (parcheggio strada cantonale, galleria Schöntobel); Peiden (Peiden Bad); Arezen (Fatscha); Valendas (Oberdutjen); Valendas (Bild); Ilanz (Tischinas); Ilanz (Mulin da Pitasch); Ruschein (punto 1229); Vattiz (Davos Munts);
 c)
 distretto di caccia III: Safien-Camana (bir Saga, punto 1643); Safien-Egschi
 (presso la diga Egschi); Safien-Neukirch (Treuschbach); Safien-Acla; Ausserglas; Präz (inizio sentiero per l'alpe Präz); Rongellen (Eggawald); Thusis (altana da caccia Übernolla); Sils i.D. (ex stazione FR); Scharans (presso il poli gono di tiro); Pignia (Vitali); Wergenstein (Lavanos); Avers-Juppa (parcheggio pony lift); solo durante la caccia alta: Scharans (strada forestale verso
-l'alte Schin, punto 995)2); Sils i.D. (Versasca); durante la caccia alta e speciale:
-Rothenbrunnen (Plaun Bel);
+l'alte Schin, punto 995)2); Sils i.D. (Versasca);
+d)
+distretto di caccia IV: San Bernardino (Du Lac); San Bernardino (cantina Toscano, campeggio); Mesocco (parcheggio presso lo svincolo A13 Mesoccosud); Sorte; Soazza (ponte di Vigna, 2'736'680/1'134'075); gli ultimi quattro
+giorni della caccia alta: Rossa (Valbella, 2'730'170/1'140'517); Rossa (Alp de
+Cascinarsa, 2'728'817/1'137'679); Mesocco (Siu Sot, 2'738'665/1'137'914);
+Mesocco
+(Panieru,
+2'738'604/1'140'333);
+Arvigo
+(Zanella,
+2'727'583/1'127'624); Soazza (Bec, 2'735'050/1'134'870); San Vittore (Folcetta, 2'727'751/1'124'339); Lostallo (La Pala 2'737'534/1'131'096); Lostallo
+(2'736'800/1'129'900); Roveredo (diga Roggiasca, 2'733'470/1'118'259); Roveredo (Vif, bivio Monti di Laura, 2'730'548/1'119'820); Braggio (Motta della
+vacca, 2'730'128/1'130'173); S. Maria i.C. (Bedolì, 2'731'554/1'126'723); S.
+Maria i.C. (Viderla, 2'732'260/1'127'141);
 
 2)
 
-Può essere utilizzata gratuitamente con veicoli a motore per l'esercizio della caccia alta.
+può essere utilizzata gratuitamente con veicoli a motore per l'esercizio della caccia alta
 
 3
 
 740.025
-d)
-
 e)
 
 f)
@@ -156,42 +168,29 @@ k)
 
 l)
 
-4
-
-distretto di caccia IV: San Bernardino (Du Lac); San Bernardino (cantina Toscano, campeggio); Mesocco (parcheggio presso lo svincolo A13 Mesoccosud); Sorte; Soazza (Ponte di Vigna, 2'736'680/1'134'075); gli ultimi quattro
-giorni della caccia alta: Rossa (Valbella, 2'730'170/1'140'517); Rossa (Pian del
-Sescpet, 2'728'340/1'136'819); Mesocco (Siu Sot, 2'738'665/1'137'914); Mesocco (Panieru, 2'738'604/1'140'333); Arvigo (Zanella, 2'727'583/1'127'624);
-Soazza
-(Bec,
-2'735'050/1'134'870);
-San
-Vittore
-(Folcetta,
-2'727'751/1'124'339); Lostallo (La Pala, 2'737'534/1'131'096); Lostallo
-(2'736'800/1'129'900); Roveredo (diga Roggiasca, 2'733'470/1'118'259); Roveredo (Vif, bivio Monti di Laura, 2'730'548/1'119'820); Braggio (Motta della
-vacca, 2'730'128/1'130'173); S. Maria i.C. (Bedolì, 2'731'554/1'126'723); S.
-Maria i.C. (Viderla, 2'732'260/1'127'141);
-distretto di caccia V/VI: Dischma (cava di ghiaia Chintsch Hus); Jenisberg;
-Bergün (parcheggio strada per Latsch captazione d'acqua ALK Ava da Tuors);
-Vaz/Obervaz (parcheggio all'altezza di Sporz); Mutten-Stafel (parcheggio cacciatori e all'interno dei cartelli "parcheggio cacciatori"); parcheggio stazione
-Solis; Solis (parcheggio Muttenstrasse, piazzale deposito legname davanti al
-portale della galleria Muttnertobel Nord); Bivio (parcheggio Tua, Sportanlagen AG); Bivio (strada dello Julier, parcheggio La Veduta); Marmorera (parcheggio galleria lago di Marmorera); Rona-Mulegns (parcheggio deviazione
-Nascharegnas); Cunter (Burvagn parcheggio silo per lo stoccaggio del sale)
-distretto di caccia VII: Bever (parcheggio discarica, punto 1693); Pontresina
+distretto di caccia V/VI: Dischma (cava di ghiaia Chintsch Hus); parcheggio
+Schmelzoboden; Jenisberg; Bergün (parcheggio strada per Latsch captazione
+d'acqua ALK Ava da Tuors); Vaz/Obervaz (parcheggio all'altezza di Sporz);
+parcheggio Mutten-Stafel; parcheggio stazione di Solis; Solis (parcheggio
+strada per Mutten, piazzale deposito legname prima del portale della galleria
+Muttnertobel nord); Lantsch/Lenz (parcheggio Biathlon Arena); Bivio, (parcheggio Tua, Sportanlagen AG); Bivio (strada dello Julier, parcheggio La Veduta); Marmorera (parcheggio galleria lago di Marmorera); Rona-Mulegns
+(parcheggio deviazione Nascharegnas); Cunter (Burvagn parcheggio silo per
+lo stoccaggio del sale);
+distretto di caccia VII: Bever (parcheggio discarica, punto 1693);Pontresina
 (Seiler);
 distretto di caccia VIII-1: Maloja (Capolago, 2'774'205/1'142'362), Maloja
 (Kulm, 2'773'481/1'140'946); Bondo (Crot Alt, 2'762'593/1'133'428);
 distretto di caccia VIII-2: La Rösa; Sfazù; Pozzolascio (parcheggio ristorante);
 distretto di caccia IX: Zernez (discarica Tantermozza); Ardez (diramazione
 Sur En – Val Sampuoir);
-distretto di caccia X: S-charl (parcheggio); Sent (Kurhaus Val Sinestra); Tarasp (Nairs Chasa Corola); Fimbertal (parcheggio presso il confine di Stato);
-San Niclà (parcheggio per cacciatori); Ramosch (Ruinas Serviezel); Sclamischot (parcheggio del poligono); Tschlin (Zavranza); parcheggio Vinadi; parcheggio Pfandshof;
-distretto di caccia XI: Ascharina (parcheggio locanda Bellawiese); Pany (stazione di valle impianto di risalita); Fideris (Strahlegg); Jenaz (in der Au); Furna (Riedji, punto 1404); Furna (Ronggji); Seewis (parcheggio Ganda); Conters (Eierloch); Klosters Dorf, strada per Schlappin, Ober Ganda;
-distretto di caccia XII: Coira (protezione civile Meiersboden); Langwies (parcheggio comunale centro di manutenzione); Churwalden (Passugg, deviazione
-Polenweg); Mastrils (Saga), gli ultimi quattro giorni della caccia alta: Bonaduz (Sigl Ault all'altezza della diramazione Scardanal – Sculms,
-2'746'166/1'184'816); Trin (Coma).
+distretto di caccia X: S-charl (parcheggio); Sent (Kurhaus Val Sinestra); Tarasp (Nairs Chasa Carola); Tarasp (Sguendel Sura); Fimbertal (parcheggio presso il confine di Stato)2); San Niclà (parcheggio per cacciatori); Bargia (svincolo Ramosch est); Ramosch (Ruinas Serviezel); Sclamischot (parcheggio del
+poligono); Tschlin (Zavranza); parcheggio Vinadi; parcheggio Pfandshof;
+distretto di caccia XI: Ascharina (parcheggio locanda Bellawiese); Pany (stazione a valle impianto di risalita); Fideris (Strahlegg); Jenaz (in der Au); Furna ("Sattlerparkplatz"); Seewis (parcheggio Ganda); Conters (Eierloch); Klosters Dorf, strada per Schlappin Ober Ganda;
+distretto di caccia XII: Coira (impianto della protezione civile Meiersboden);
+Langwies (parcheggio comunale centro di manutenzione); Churwalden (Passugg, deviazione Polenweg); Mastrils (Saga); Bonaduz (Bot Mulins);
+Domat/Ems (Saletg); Domat/Ems (campo da golf); Felsberg (Hinder d'Wingert); gli ultimi quattro giorni della caccia alta: Bonaduz (Sigl Ault all'altezza
+della deviazione Scardanal – Sculms, 2'746'166/1'184'816).
 
-740.025
 Art. 12
 5. Trasporto di ungulati in giorni in cui non viene esercitata la caccia
 1
@@ -202,9 +201,18 @@ Campeggio
 1
 Per l'esercizio della caccia, il montaggio di tende e teli, nonché l'utilizzo di roulotte, camper o altri veicoli a motore per il pernottamento sono consentiti soltanto in
 campeggi segnalati.
-2
+2)
+
+4
+
+I cacciatori che desiderano accedere alla Fimbertal devono annunciarsi preventivamente
+all'organo di vigilanza della caccia del distretto di caccia X.
+
+740.025
 Sono vietati misure edilizie volte alla creazione di posti per dormire nonché
 l'approntamento di depositi, scorte e simili.
+2
+
 Art. 14
 Gestione della selvaggina minuta abbattuta
 1
@@ -237,17 +245,16 @@ una targhetta ufficiale in plastica a un tendine d'Achille dell'animale abbattut
 GR/GL e numero d'ordine). Ciò riguarda tutti gli ungulati, indipendentemente dallo
 scopo di utilizzo. La targhetta in plastica può essere rimossa solamente al momento
 del sezionamento della carcassa.
-
-5
-
-740.025
 2
-
 Le targhette vengono consegnate a ciascun cacciatore in occasione del rilascio annuale delle licenze. Ulteriori targhette possono essere ritirate durante la stagione di
 caccia presso gli organi di vigilanza della caccia, i servizi di analisi dell'Ufficio e
 presso il Museo della natura dei Grigioni.
 3
 Animali abbattuti che vengono sezionati sul posto o in capanne per cacciatori devono essere notificati in precedenza agli organi di vigilanza della caccia.
+
+5
+
+740.025
 Art. 18
 4. Lavorazione e utilizzo della carne, autodichiarazione
 1
@@ -278,12 +285,8 @@ Art. 21
 2. Perizia
 1
 Se gli organi di vigilanza sulla caccia giudicano la selvaggina abbattuta non caccia bile e questa decisione non viene riconosciuta, l'Ufficio richiede una perizia su domanda scritta del cacciatore. Rinunciare a una perizia equivale a riconoscere la deci sione.
-
-6
-
-740.025
 Art. 22
-3. Prezzi per la cacciagione
+3. Rimborso del valore della cacciagione
 1
 Per selvaggina abbattuta illegalmente e per la determinazione del rimborso del valore valgono i seguenti prezzi per la cacciagione:
 a)
@@ -299,14 +302,20 @@ d)
 stambecchi
 fr. 9.–/kg
 e)
-cinghiali
+Cinghiale
 fr. 8.–/kg
 f)
 marmotte oltre 3 kg
 fr. 20.–/unità
+6
+
+740.025
 g)
+
 marmotte sotto 3 kg
+
 fr. 10.–/unità
+
 Art. 23
 Multe disciplinari
 1
@@ -332,6 +341,17 @@ Abbattimento di animali che arrecano danni
 1
 Per l'abbattimento di animali che arrecano danni è possibile coinvolgere i cacciato ri. Le relative autorizzazioni vengono rilasciate dall'Ufficio.
 
+2. Caccia alta
+2.1. PERIODI DI CACCIA E ORARI DI TIRO
+Art. 27
+Periodi di caccia
+1
+La caccia alta 2023 si svolge in due fasi. Essa dura dal 2 al 10 settembre 2023 com preso nonché dal 19 al 30 settembre 2023 compreso. Dall'11 al 18 settembre 2023
+compreso la caccia è interrotta.
+2
+Cervi, caprioli, cinghiali, marmotte, volpi, tassi, procioni e cani procioni possono
+essere cacciati durante l'intero periodo di caccia.
+
 1)
 
 CSC 740.030
@@ -339,34 +359,22 @@ CSC 740.030
 7
 
 740.025
-2. Caccia alta
-2.1. PERIODI DI CACCIA E ORARI DI TIRO
-Art. 27
-Periodi di caccia
-1
-La caccia alta 2022 si svolge in due fasi. Essa dura dal 3 all'11 settembre 2022
-compreso nonché dal 19 al 30 settembre 2022 compreso. Dal 12 al 18 settembre
-2022 compreso la caccia è interrotta.
-2
-Cervi, caprioli, cinghiali, marmotte, volpi, tassi, procioni e cani procioni possono
-essere cacciati durante l'intero periodo di caccia.
+La caccia ai camosci è ammessa dal 2 al 10 settembre 2023 compreso e dal 19 al
+26 settembre 2023 compreso. Nei distretti di caccia I Vorderrhein e II Glenner nonché in parti dei distretti di caccia III Hinterrhein – Heinzenberg e IV Moesa (settori
+C02 – C07, D01, D03 – D10) al di sopra del limite altimetrico vigente le femmine di
+camoscio possono essere cacciate solo fino al 22 settembre 2023 compreso.
 3
-La caccia ai camosci è ammessa dal 3 all'11 settembre 2022 compreso e dal 19 al
-26 settembre 2022 compreso. Nei distretti di caccia I Vorderrhein und II Glenner, in
-parti dei distretti di caccia III Hinterrhein – Heinzenberg e IV Moesa (settori C02 –
-C07, D01, D03 – D10) nonché del distretto di caccia XII Imboden – Plessur – V
-Dörfer (settore C01) le femmine di camoscio possono essere cacciate solo fino al 22
-settembre 2022 compreso.
+
 Art. 28
 Orari di tiro
 1
 Valgono i seguenti orari di tiro:
 a)
-dal 3 all'11 settembre 2022 compreso dalle ore 6.00 alle ore 20.30;
+dal 2 al 10 settembre 2023 compreso dalle ore 06.00 alle ore 20.30;
 b)
-dal 19 al 26 settembre 2022 compreso dalle ore 6.30 alle ore 20.00;
+dal 19 al 26 settembre 2023 compreso dalle ore 06.30 alle ore 20.00;
 c)
-dal 27 al 30 settembre 2022 compreso dalle ore 6.30 alle ore 19.45.
+dal 27 al 30 settembre 2023 compreso dalle ore 06.30 alle ore 19.45.
 
 2.2. CERVI
 Art. 29
@@ -378,32 +386,32 @@ più, delle femmine allattanti di cervo e dei cerbiatti.
 2
 Sono fatte salve le disposizioni divergenti riguardo alla caccia al cervo con corona
 conformemente all'articolo 30 e al fusone conformemente all'articolo 31 capoverso 3.
+3
+I cervi abbattuti con marchi auricolari devono essere presentati allo stato fresco
+agli organi di vigilanza della caccia durante l'intero periodo di caccia.
 Art. 30
 Cervi con corona
 1
-Dal 7 al 9 settembre 2022 compreso è cacciabile anche il cervo con corona su am bedue le aste con una lunghezza d'asta di 60 cm e più. Nel corso di queste giornate
+Durante l'intero periodo di caccia alta tutti i cervi con corona su una o su ambedue
+le aste devono essere presentati agli organi di vigilanza della caccia allo stato fresco
+indipendentemente dalla lunghezza d'asta.
+2
+Dal 6 all'8 settembre 2023 compreso è cacciabile anche il cervo con corona su am bedue le aste con una lunghezza d'asta di 60 cm e più. Nel corso di queste giornate
 ogni cacciatore può abbattere al massimo un cervo con corona su una o su ambedue
 le aste con una lunghezza d'asta di 60 cm e più.
+3
+Un cervo con corona su ambedue le aste è ritenuto tale quando su ambedue le aste
+presenta tre o più punte sopra il mediano. Un cervo con corona su una sola asta è ritenuto tale quando una delle aste presenta tre o più punte sopra il mediano.
+4
+Le punte sono ritenute tali quando misurano 3 cm e più dalla superficie delle aste.
+Viene misurata la distanza più corta dalla superficie d'asta alla base della punta fino
+all'estremità della stessa.
+5
+Per valutare la cacciabilità di cervi con corona fa stato l'asta più corta.
 
 8
 
 740.025
-2
-
-Un cervo con corona su ambedue le aste è ritenuto tale quando su ambedue le aste
-presenta tre o più punte sopra il mediano. Un cervo con corona su una sola asta è ritenuto tale quando una delle aste presenta tre o più punte sopra il mediano.
-3
-Le punte sono ritenute tali quando misurano 3 cm e più dalla superficie delle aste.
-Viene misurata la distanza più corta dalla superficie d'asta alla base della punta fino
-all'estremità della stessa.
-4
-Per valutare la cacciabilità di cervi con corona fa stato l'asta più corta.
-5
-Nel distretto di caccia XI per la zona con intervento venatorio particolare St. Antö nien fanno stato le disposizioni di cui all'allegato 3.
-6
-Tutti i cervi con corona su una o su ambedue le aste devono essere presentati agli
-organi di vigilanza della caccia allo stato fresco indipendentemente dalla lunghezza
-d'asta.
 Art. 31
 Fusoni
 1
@@ -411,7 +419,7 @@ Per verificare se nel fusone le aste superano o meno gli orecchi, i padiglioni a
 2
 Per valutare la cacciabilità di fusoni fa stato l'asta più corta.
 3
-Dal 29 al 30 settembre 2022 compreso la caccia al fusone è ammessa indipendentemente dalla lunghezza d'asta, con un contingente complessivo di un fusone per cacciatore.
+Dal 29 al 30 settembre 2023 compreso la caccia al fusone è ammessa indipendentemente dalla lunghezza d'asta, con un contingente complessivo di un fusone per cacciatore.
 Art. 32
 
 Misure di regolazione in zone di protezione della selvaggina
@@ -433,31 +441,32 @@ di colore rosso (parte chiusa) e blu (parte aperta).
 5
 Per abbattimenti in bandite federali fanno stato le disposizioni particolari di cui
 all'allegato 2 lettera f.
-
-9
-
-740.025
-Art. 32a
-2. Eccezioni dal divieto di accesso
-1
-In singole zone di protezione della selvaggina durante la caccia alta vigono ecce zioni dal divieto di accesso conformemente all'allegato 2 lettera e.
 Art. 33
-3. Cartine delle aree aperte per la caccia
+2. Cartine delle aree aperte per la caccia
 1
 Per le aree di zone di protezione della selvaggina aperte integralmente o parzial mente per la caccia oppure per le quali vale la possibilità di sparare da fuori al loro
 interno sono disponibili delle cartine sul sito web dell'Ufficio 1).
 Art. 34
-4. Obbligo di notifica
+3. Obbligo di notifica
 1
 Tutti i capi abbattuti nel quadro delle misure in zone di protezione della selvaggina
 conformemente all'articolo 32 devono essere notificati immediatamente agli organi
 competenti di vigilanza della caccia.
-2
+
+1)
+
+http://www.wildasyl.gr.ch
+
+9
+
+740.025
 Per le zone parzialmente aperte con divieto di accesso occorre contattare gli organi
 di vigilanza della caccia prima di raggiungere un animale abbattuto o il punto nel
 quale la selvaggina è stata colpita all'interno della zona di protezione. Se non è pos sibile stabilire un collegamento telefonico, l'animale può essere raggiunto, eviscerato
 e recuperato. L'abbattimento deve essere notificato immediatamente non appena è
 possibile stabilire un collegamento.
+2
+
 Art. 35
 Piano degli abbattimenti
 1
@@ -478,18 +487,6 @@ Per evitare danni causati dalla selvaggina nei boschi di protezione e all'agrico
 in diverse zone delle macroregioni Surselva e Grigioni centrale sono previsti interventi venatori particolari (allegato 3). Per queste regioni valgono prescrizioni per
 quanto concerne il numero minimo di femmine da abbattere.
 
-1)
-
-10
-
-http://www.wildasyl.gr.ch
-
-740.025
-2
-
-Nel distretto di caccia XI nella zona St Antönien fanno stato prescrizioni agevolate
-per evitare danni causati dalla selvaggina nei boschi di protezione (allegato 3).
-
 2.3. CAPRIOLI E CAMOSCI
 2.3.1. Caprioli
 Art. 37
@@ -504,13 +501,16 @@ i forcuti e i fusoni, con un'altezza d'asta inferiore a 16 cm;
 c)
 femmine non allattanti di capriolo.
 2
-Nel corso degli ultimi quattro giorni della caccia alta, in tutto il Cantone dei Grigioni ogni cacciatore può abbattere un piccolo di capriolo nel quadro del contingente
-del capriolo. Le femmine, le femmine sottili e i piccoli di capriolo abbattuti devono
-essere presentati allo stato fresco agli organi di vigilanza della caccia.
-3
+Durante gli ultimi quattro giorni della caccia alta, nelle regioni previste a tale scopo
+(allegato 6) ogni cacciatore può abbattere un piccolo di capriolo nel quadro del con tingente del capriolo. Le femmine, le femmine sottili e i piccoli di capriolo abbattuti
+devono essere presentati allo stato fresco agli organi di vigilanza della caccia.
+10
+
+740.025
 I caprioli abbattuti e marcati devono essere presentati allo stato fresco agli organi
-di vigilanza della caccia durante tutto il periodo di caccia. Quale compenso viene
-versato un premio pari a 20 franchi.
+di vigilanza della caccia durante tutto il periodo di caccia.
+3
+
 Art. 38
 Valutazione della cacciabilità dei maschi di capriolo
 1
@@ -536,9 +536,6 @@ Per la valutazione della cacciabilità fa stato la lunghezza del corno più cort
 cacciatore richiede una perizia, per quanto riguarda la successione di abbattimento il
 relativo camoscio è considerato abbattuto illegalmente finché non è disponibile una
 decisione definitiva.
-11
-
-740.025
 Art. 41
 Obbligo di presentazione e di notifica
 1
@@ -554,6 +551,10 @@ camoscio si conformano e si differenziano secondo le curve altimetriche conforme
 2
 Per camosci di un anno e femmine di camoscio di due anni al di sopra delle curve
 altimetriche valgono le restrizioni conformemente all'allegato 6.
+
+11
+
+740.025
 Art. 42a
 Zone con interventi venatori particolari
 1
@@ -563,7 +564,7 @@ a)
 Comune di Sumvitg, Uaul Puzzastg
 5 camosci
 b)
-Comuni di Rhäzüns e di Cazis, Prau Pign – Plattawald
+Comuni di Rhäzüns e di Cazis , Prau Pign – Plattawald
 8 camosci
 c)
 Comune di Medel-Lucmagn, Stagias – Muota Pigniel nessun limite altimetrico
@@ -591,10 +592,6 @@ Per l'abbattimento di caprioli esiste un contingente. In base al contingente del
 maschio R1 o un animale maschio G1.
 2
 L'allegato 6 elenca le prescrizioni inerenti il contingente del capriolo.
-
-12
-
-740.025
 Art. 44
 Contingente del camoscio
 1
@@ -613,6 +610,9 @@ Art. 45
 Cinghiali cacciabili
 1
 Fatta eccezione per le scrofe allattanti, i cinghiali sono cacciabili in tutto il Cantone.
+12
+
+740.025
 Art. 46
 Obbligo di presentazione
 1
@@ -641,9 +641,6 @@ Divieto di foraggiamento
 allo scopo di foraggiamento, di mangiatoia diversiva e di mangiatoia d'adescamento
 (esche).
 
-13
-
-740.025
 2.5. MARMOTTE
 Art. 48
 Marmotte cacciabili, contingente
@@ -661,6 +658,9 @@ Cacciabilità
 1
 Volpi, tassi, procioni e cani procioni sono cacciabili in tutto il Cantone senza limitazioni.
 
+13
+
+740.025
 2.7. ULTERIORI DISPOSIZIONI
 Art. 51
 Permesso d'ospite
@@ -680,10 +680,6 @@ Esche
 1
 È vietato l'adescamento di ungulati mediante la posa di esche (mele, vinacce, pane
 e simili).
-
-14
-
-740.025
 Art. 54
 Esame del bottino di caccia
 1
@@ -695,18 +691,21 @@ caso i trofei e le mandibole di questi animali non devono più essere consegnati
 3
 Dopo la caccia alta le mandibole complete di cervi, caprioli e camosci abbattuti
 nonché i trofei di caprioli e camosci abbattuti devono essere presentati preparati e
-ben puliti all'organo di vigilanza della caccia competente per il luogo di abbattimento nel periodo dal 21 ottobre al 29 ottobre 2022.
+ben puliti all'organo di vigilanza della caccia competente per il luogo di abbattimento nel periodo dal 20 ottobre al 28 ottobre 2023.
 4
 In questo periodo l'Ufficio organizza dei posti di accettazione regionali. Luoghi e
 orari vengono resi noti dall'Ufficio.
 5
 In caso di impedimento il materiale d'analisi è da inviare per raccomandata
-all'organo di vigilanza della caccia competente per il luogo di abbattimento entro il 3
-novembre 2022.
+all'organo di vigilanza della caccia competente per il luogo di abbattimento entro il 2
+novembre 2023.
 6
 Per contrassegnare mandibole e trofei occorre utilizzare le etichette ufficiali che
 devono essere compilate integralmente.
 
+14
+
+740.025
 3. Cacce speciali per la regolazione degli effettivi di cervo,
 capriolo e cinghiale
 3.1. DISPOSIZIONI COMUNI
@@ -728,14 +727,9 @@ Art. 56
 Periodo e durata delle cacce
 1
 Le cacce speciali al cervo, al capriolo e al cinghiale hanno luogo nel periodo tra il
-29 ottobre e il 18 dicembre 2022 compreso. All'interno di una regione l'inizio,
+28 ottobre e il 17 dicembre 2023 compreso. All'interno di una regione l'inizio,
 l'interruzione e la fine possono essere scaglionati a seconda della zona.
-
-15
-
-740.025
 2
-
 La caccia inizia di mercoledì o di sabato. Per il cervo e per il capriolo essa termina
 con l'adempimento del piano di abbattimento. Eventualmente la caccia può essere
 conclusa già dopo un solo giorno. In singole regioni il Dipartimento può disporre la
@@ -749,13 +743,17 @@ Giorni di caccia, orari di tiro
 1
 Le cacce si svolgono di mercoledì, di sabato e di domenica. Gli orari di tiro vengo no stabiliti come segue:
 a)
-29 ottobre 2022 dalle ore 07.15 alle ore 14.00;
+28 ottobre 2023 dalle ore 07.15 alle ore 14.00;
 b)
-dal 30 ottobre al 15 novembre 2022 dalle ore 06.30 alle ore 14.00;
+dal 29 ottobre al 15 novembre 2023 dalle ore 06.30 alle ore 14.00;
 c)
-dal 16 al 30 novembre 2022 dalle ore 06.45 alle ore 14.00;
+dal 16 al 30 novembre 2023 dalle ore 06.45 alle ore 14.00;
 d)
-dal 1° al 18 dicembre 2022 dalle ore 07.00 alle ore 14.00.
+dal 1° al 17 dicembre 2023 dalle ore 07.00 alle ore 14.00.
+
+15
+
+740.025
 Art. 58
 Requisiti per la partecipazione
 1
@@ -776,12 +774,7 @@ possibile. Gli uffici dove annunciarsi sono gli uffici di rilascio delle licenze
 dall'Ufficio. I moduli d'annuncio possono essere ritirati presso tali uffici.
 5
 I cacciatori devono indicare la regione in cui intendono esercitare la caccia specia le.
-
-16
-
-740.025
 6
-
 Durante la caccia speciale, nelle macroregioni Surselva e Grigioni centrale come
 pure nelle regioni Dreibündenstein, Heinzenberg, Hinterrhein e Schanfigg i cacciatori sono autorizzati a cacciare unicamente in una determinata parte della regione.
 All'atto dell'annuncio devono indicare la parte di regione preferita:
@@ -808,6 +801,10 @@ Il cacciatore interessato può esercitare la caccia solo in una regione o parte 
 8
 La regione o la parte di regione annunciata viene indicata sulla licenza per la caccia
 alta o per la caccia allo stambecco.
+
+16
+
+740.025
 Art. 59
 Pubblicazione
 1
@@ -818,6 +815,23 @@ Contingente
 1
 Ogni cacciatore può abbattere al massimo quattro capi di selvaggina nello stesso
 giorno.
+Art. 60a
+Selvaggina malata e ferita di specie non cacciabili
+1
+Durante la caccia speciale è possibile abbattere animali gravemente malati o feriti
+di specie non cacciabili di caprioli e cervi senza previo consenso dell'organo di vigilanza della caccia. L'abbattimento deve essere notificato immediatamente all'organo
+di vigilanza della caccia.
+2
+L'organo di vigilanza della caccia decide in merito all'autorizzazione ad abbattere
+selvaggina gravemente malata o ferita sulla base di motivi relativi alla protezione
+degli animali. In caso di dubbio richiede una perizia veterinaria. Se l'abbattimento
+non è giustificato da motivi relativi alla protezione degli animali, l'abbattimento è
+considerato illegale.
+3
+L'abbattimento legale di animali gravemente malati o feriti non viene calcolato nel
+contingente.
+4
+Il trofeo spetta al Cantone e viene distrutto, a meno che non sia di interesse pubblico.
 Art. 61
 
 Obbligo di presentazione, controllo, determinazione e calcolo della
@@ -829,15 +843,15 @@ competente di vigilanza della caccia dopo la conclusione della caccia.
 La selvaggina viene lasciata al cacciatore non appena egli ha confermato con la
 propria firma il peso da conteggiare e quindi l'ammontare della tassa di abbattimento. Per il calcolo del peso da conteggiare, dal cervo e dal capriolo vengono dedotti rispettivamente tre chilogrammi e un chilogrammo. La tassa di abbattimento viene
 fatturata dall'Ufficio.
-
-17
-
-740.025
 Art. 62
 Misure particolari per adempiere i piani di abbattimento
 1
 Se in una regione o in parti di essa la caccia non viene esercitata o viene esercitata
 in misura insufficiente, anche gli organi di vigilanza della caccia procedono ad abbattimenti. Su disposizione del Dipartimento, eventualmente possono essere coinvolti anche cacciatori di altre regioni, parti di regioni o aree.
+
+17
+
+740.025
 Art. 63
 Tassa di base
 1
@@ -870,20 +884,18 @@ corrispondente.
 7
 Per tutti i cacciatori durante la caccia speciale è obbligatorio indossare gilè fluorescenti, giacche fluorescenti o cappelli dal colore segnaletico. Una fascia sul cappello
 non è sufficiente.
+8
+Per quanto le disposizioni riguardo alla caccia speciale non prevedano nulla di diverso, trovano applicazione le medesime disposizioni valide per l'esercizio della caccia alta.
 
 1)
 2)
 
 18
 
-Numero di telefono 0900 820 844 (tedesco) rispettivamente 0900 820 845 (italiano)
+numero di telefono 0900 820 844 (tedesco) rispettivamente 0900 820 845 (italiano)
 http://www.ajf.gr.ch
 
 740.025
-8
-
-Per quanto le disposizioni riguardo alla caccia speciale non prevedano nulla di diverso, trovano applicazione le medesime disposizioni valide per l'esercizio della caccia alta.
-
 3.2. CERVI
 Art. 65
 Zona di caccia
@@ -926,22 +938,23 @@ per cervi di un anno
 c)
 per femmine di cervo di due anni e più
 d)
-animali malati e feriti che sono inutilizzabili
+per animali malati e feriti che sono inutilizzabili
 
 fr. 2.–/kg
 fr. 4.–/kg
 fr. 4.–/kg
 nessuna tassa
 
-19
-
-740.025
 3.3. CAPRIOLI
 Art. 69
 Zona di caccia
 1
 Le cacce speciali al capriolo vengono svolte nelle regioni e nelle aree in cui i piani
 di abbattimento non sono stati adempiuti già durante la caccia alta ordinaria.
+
+19
+
+740.025
 Art. 70
 Piani di abbattimento
 1
@@ -986,10 +999,6 @@ Art. 73
 Zona di caccia, cinghiali cacciabili
 1
 Tutti i cinghiali sono cacciabili nelle regioni in cui viene svolta la caccia speciale.
-
-20
-
-740.025
 Art. 74
 Diritto di caccia, obbligo di presentazione
 1
@@ -997,8 +1006,14 @@ Sono autorizzati a cacciare i titolari di un'autorizzazione per l'esercizio dell
 speciale.
 2
 Gli animali abbattuti sono da presentare senza indugio all'organo competente di vigilanza della caccia dopo la conclusione della caccia.
+
+20
+
+740.025
 3
+
 L'articolo 46 vale per analogia anche per la caccia speciale.
+
 Art. 75
 Tasse di abbattimento
 1
@@ -1012,11 +1027,11 @@ La caccia allo stambecco si svolge nel periodo dal 5 ottobre al 5 novembre compr
 2
 Valgono i seguenti orari di tiro:
 a)
-dal 5 al 15 ottobre 2022 dalle ore 07.00 alle ore 19.30;
+dal 5 al 15 ottobre 2023 dalle ore 07.00 alle ore 19.30;
 b)
-dal 16 al 29 ottobre 2022 dalle ore 07.15 alle ore 19.00;
+dal 16 al 28 ottobre 2023 dalle ore 07.15 alle ore 19.00;
 c)
-dal 30 ottobre al 5 novembre 2022 dalle ore 06.30 alle ore 17.30.
+dal 29 ottobre al 5 novembre 2023 dalle ore 06.30 alle ore 17.30.
 Art. 77
 Cacciatori autorizzati
 1
@@ -1026,16 +1041,26 @@ l'esercizio della caccia allo stambecco.
 2
 Le istruzioni impartite dagli organi di vigilanza della caccia sono vincolanti per i
 cacciatori.
+Art. 77a
+Iscrizione
+1
+I presupposti per l'iscrizione alla caccia allo stambecco ordinaria sono disciplinati
+nell'articolo 6 dell'ordinanza cantonale sugli stambecchi1).
+2
+Fa eccezione l'iscrizione alla caccia alle femmine di stambecco a scopo regolativo
+in singole zone. Per la partecipazione si presuppone che il cacciatore abbia già eser citato almeno una volta la caccia allo stambecco.
 Art. 78
 Piano degli abbattimenti
 1
 Il piano degli abbattimenti stabilisce il numero di maschi e di femmine di stambecco che deve essere prelevato dall'effettivo per ciascuna colonia di stambecchi. Per i
-maschi di stambecco il piano è ripartito in aggiunta secondo classi d'età. Il piano degli abbattimenti 20221) approvato dall'Ufficio federale dell'ambiente è contenuto
+maschi di stambecco il piano è ripartito in aggiunta secondo classi d'età. Il piano degli abbattimenti 20232) approvato dall'Ufficio federale dell'ambiente è contenuto
 nell'allegato 8.
 
 1)
+2)
 
-approvato il 16 maggio 2022
+CSC 740.330
+approvato il 30 aprile 2023
 
 21
 
@@ -1053,17 +1078,19 @@ Art. 81
 Riporto del diritto di partecipazione
 1
 In caso di disdette entro il 30 giugno il diritto di partecipazione alla caccia allo
-stambecco viene riportato senza limitazione all'anno successivo. Se la caccia non
-viene svolta nell'anno successivo, la caccia è considerata non esercitata e il diritto
-viene meno.
+stambecco ordinaria viene riportato senza limitazione all'anno successivo. Se la caccia non viene svolta nell'anno successivo, la caccia è considerata non esercitata e il
+diritto viene meno.
 2
 In caso di disdette dal 1° luglio in poi il diritto di partecipazione alla caccia allo
-stambecco viene riportato solo in caso di malattia o di infortunio presentando un cer tificato medico. Se la caccia non viene svolta nell'anno successivo, la caccia è considerata non esercitata e il diritto viene meno.
+stambecco ordinaria viene riportato solo in caso di malattia o di infortunio presentando un certificato medico. Se la caccia non viene svolta nell'anno successivo, la
+caccia è considerata non esercitata e il diritto viene meno.
 3
-Se un cacciatore è costretto a interrompere la caccia a causa di malattia o infortu nio, il diritto di partecipazione alla caccia allo stambecco viene riportato all'anno
-successivo, limitatamente ai giorni di caccia non utilizzati, a condizione che l'inter ruzione della caccia avvenga prima del terzultimo giorno di caccia. Se la caccia non
-viene svolta nell'anno successivo, la caccia è considerata esercitata e conclusa nella
-classe d'età assegnata.
+Se un cacciatore è costretto a interrompere la caccia a causa di malattia o infortu nio, il diritto di partecipazione alla caccia allo stambecco ordinaria viene riportato
+all'anno successivo, limitatamente ai giorni di caccia non utilizzati, a condizione che
+l'interruzione della caccia avvenga prima del terzultimo giorno di caccia. Se la cac cia non viene svolta nell'anno successivo, la caccia è considerata esercitata e conclusa nella classe d'età assegnata.
+4
+Per la caccia alle femmine di stambecco a scopo regolativo, nel caso di disiscrizione, infortunio o malattia il diritto di partecipazione alla caccia non viene riportato
+all'anno successivo.
 
 5. Caccia bassa
 5.1. DISPOSIZIONI COMUNI
@@ -1074,14 +1101,13 @@ La caccia bassa dura dal 1° ottobre al 30 novembre.
 2
 Valgono i seguenti orari di tiro:
 a)
-dal 1° al 15 ottobre 2022 dalle ore 07.00 alle ore 19.30;
+dal 1° al 15 ottobre 2023 dalle ore 07.00 alle ore 19.30;
 b)
-dal 16 al 29 ottobre 2022 dalle ore 07.15 alle ore 19.00;
+dal 16 al 28 ottobre 2023 dalle ore 07.15 alle ore 19.00;
 c)
-dal 30 ottobre al 15 novembre 2022 dalle ore 06.30 alle ore 17.30;
+dal 29 ottobre al 15 novembre 2023 dalle ore 06.30 alle ore 17.30;
 d)
-dal 16 al 30 novembre 2022 dalle ore 06.45 alle ore 17.30.
-
+dal 16 al 30 novembre 2023 dalle ore 06.45 alle ore 17.30.
 22
 
 740.025
@@ -1093,9 +1119,9 @@ gazze, ghiandaie, cormorani, folaghe e germani reali.
 Art. 84
 Limitazioni locali
 1
-Dal 3 al 17 ottobre 2022 compreso volpi, tassi, martore e faine nonché procioni,
-cani procioni e topi muschiati sono cacciabili senza limitazioni temporali nei distretti
-di caccia I, II, III, V, VI, X, XI e XII.
+Dal 1° ottobre al 6 ottobre 2023 compreso nonché dal 22 ottobre al 31 ottobre 2023
+compreso volpi, tassi, martore e faine nonché procioni, cani procioni e topi muschia ti sono cacciabili senza limitazioni temporali nei distretti di caccia I, II, III, V, VI, X,
+XI e XII.
 2
 I distretti di caccia corrispondono alla ripartizione di cui all'allegato 4.
 Art. 85
@@ -1116,7 +1142,7 @@ degli abbattimenti è punita con una multa disciplinare conformemente all'allega
 Art. 87
 Limitazione temporale, contingente
 1
-La lepre non può essere cacciata dal 21 novembre al 30 novembre 2022 compreso.
+La lepre non può essere cacciata dal 21 novembre al 30 novembre 2023 compreso.
 2
 Ogni cacciatore può abbattere in totale otto lepri, tuttavia al massimo due lepri nel
 corso della stessa giornata.
@@ -1131,7 +1157,6 @@ Ogni cacciatore può abbattere un fagiano di monte.
 3
 Fagiani di monte abbattuti devono essere presentati allo stato fresco agli organi di
 vigilanza della caccia.
-
 23
 
 740.025
@@ -1154,8 +1179,8 @@ Caccia con il cane, contingente
 La caccia alla selvaggina acquatica (cormorani, folaghe, germani reali) può essere
 praticata solo con un cane da caccia appositamente addestrato e solo con pallini senza piombo.
 2
-Ogni cacciatore può abbattere al massimo o due folaghe, due germani reali o una
-folaga e un germano reale. Per i cormorani non ci sono contingenti giornalieri.
+Ogni cacciatore può abbattere al massimo o due folaghe, o due germani reali o una
+folaga e un germano reale al giorno. Per i cormorani non ci sono contingenti giornalieri.
 3
 Il numero di capi permesso per lo stesso cane da caccia è di al massimo quattro al
 giorno.
@@ -1170,7 +1195,7 @@ Ogni cacciatore può abbattere al massimo quattro ghiandaie al giorno.
 Art. 92
 Periodi di caccia e orari di tiro
 1
-La caccia d'agguato dura dal 1° novembre 2022 al 28 febbraio 2023 compreso, con
+La caccia d'agguato dura dal 1° novembre 2023 al 29 febbraio 2024 compreso, con
 una sospensione per Natale (dal 24 dicembre al 26 dicembre compreso). L'esercizio
 della caccia d'agguato è permesso dalle ore 17.30 alle ore 06.30.
 
@@ -1189,9 +1214,9 @@ caccia bassa o caccia allo stambecco per l'anno di caccia in corso nonché da ca
 Art. 94
 Selvaggina cacciabile, limitazione temporale e locale
 1
-Sono cacciabili: volpi (fino al 28 febbraio 2023), tassi (fino al 15 gennaio 2023),
-martore e faine (fino al 15 febbraio 2023), cani procioni, procioni e topi muschiati
-(fino al 28 febbraio 2023).
+Sono cacciabili: volpi (fino al 29 febbraio 2024), tassi (fino al 15 gennaio 2024),
+martore e faine (fino al 15 febbraio 2024), cani procioni, procioni e topi muschiati
+(fino al 29 febbraio 2024).
 2
 Nelle zone di riposo per la selvaggina delimitate con effetto esecutivo la caccia
 d'agguato è vietata. In zone con regolare presenza del lupo gli organi di vigilanza
@@ -1227,10 +1252,9 @@ La caccia d'agguato può essere esercitata solo da case, stalle o altre struttur
 25
 
 740.025
-2
-
 È obbligatorio indicare la specie dei mustelidi abbattuti (faina o martora). L'indicazione non corretta della specie nell'elenco degli abbattimenti è punita con una multa
 disciplinare conformemente all'allegato 1.
+2
 
 7. Disposizioni finali
 Art. 98
@@ -1248,10 +1272,10 @@ CSC 740.000
 
 Tabella modifiche - Secondo decisione
 Decisione
-28.06.2022
+27.06.2023
 
 Entrata in vigore
-01.08.2022
+01.08.2023
 
 Elemento
 atto normativo
@@ -1260,7 +1284,7 @@ Cambiamento
 prima versione
 
 Rimando AGS
-2022-026
+2023-022
 
 27
 
@@ -1273,21 +1297,21 @@ atto normativo
 28
 
 Decisione
-28.06.2022
+27.06.2023
 
 Entrata in vigore
-01.08.2022
+01.08.2023
 
 Cambiamento
 prima versione
 
 Rimando AGS
-2022-026
+2023-022
 
 740.025-A1
 
 Allegato 1: Multe disciplinari (art. 23)
-(Stato 1° agosto 2022)
+(Stato 1° agosto 2023)
 
 I. Disposizioni generali
 1. Se il cacciatore interessato si è autodenunciato ai sensi dell'articolo 33 dell'ordinanza governativa sulla caccia (OGC), gli abbattimenti illegali vengono sanzionati secondo la procedura di multa disciplinare.
@@ -1373,7 +1397,7 @@ fr.
 termine di consegna stabilito)
 9.
 
-Mancata presentazione di capi abbattuti per i quali vige il relativo obbligo, per capo (art. 30 cpv. 6, art. 37 cpv. 3, art. 41 e
+Mancata presentazione di capi abbattuti per i quali vige il relativo obbligo, per capo (art. 30 cpv. 1, art. 37 cpv. 3, art. 41 e
 art. 88 cpv. 3 PEC)
 
 fr.
@@ -1437,7 +1461,7 @@ fr.
 16.
 
 Portare con sé e utilizzare munizioni contenenti piombo (art. 5
-PEC)
+cpv. 1 PEC)
 
 fr.
 
@@ -1445,8 +1469,8 @@ fr.
 
 17.
 
-Posa e utilizzo di trappole fotografiche durante la caccia (art. 6
-cpv. 2 PEC)
+Posa e utilizzo di trappole fotografiche durante la caccia, per
+trappola fotografica (art. 6 cpv. 2 PEC)
 
 fr.
 
@@ -1566,7 +1590,7 @@ fr.
 
 100.–
 
-2.4
+2,4
 
 Superamento del contingente del capriolo, per capo (art. 43 PEC)
 
@@ -1596,7 +1620,7 @@ fr.
 
 3.3
 
-Maschio di camoscio fino a 3¼ anni (art. 43 PEC)
+Maschio di camoscio fino a 3¼ anni (art. 44 PEC)
 
 fr.
 
@@ -1605,7 +1629,7 @@ fr.
 3.4
 
 Maschio di camoscio di 4¼ anni e più vecchio, fino a 28 kg, peso
-pulito, con la testa (art. 43 PEC)
+pulito, con la testa (art. 44 PEC)
 
 fr.
 
@@ -1614,7 +1638,7 @@ fr.
 3.5
 
 Maschio di camoscio di 4¼ anni e più vecchio, oltre 28 kg, peso
-pulito, con la testa (art. 43 PEC)
+pulito, con la testa (art. 44 PEC)
 
 fr.
 
@@ -1670,9 +1694,8 @@ fr.
 IV. Esercizio della caccia bassa e della caccia d'agguato
 1.
 
-Superamento del contingente giornaliero per il fagiano di monte,
-la pernice bianca, la selvaggina acquatica o per la ghiandaia
-(art. 89, art. 90 e art. 91 PEC)
+Superamento del contingente giornaliero per la lepre, il fagiano di
+monte, la pernice bianca, la selvaggina acquatica o per la ghiandaia (art. 87, art. 88, art. 89, art. 90 e art. 91 PEC)
 
 fr.
 
@@ -1688,7 +1711,7 @@ fr.
 
 3.
 
-Approntamento di carnai con carcasse o parti di carcasse di animali da reddito o di animali selvatici abbattuti (art. 96 PEC)
+Approntamento di carnai con carcasse o parti di carcasse di animali da reddito o di animali selvatici abbattuti (art. 96 PEC).
 
 fr.
 
@@ -1790,7 +1813,7 @@ fr.
 8.
 
 Maschio di capriolo con una lunghezza d'asta di 10 cm e oltre
-(art. 71 cpv. 1 PEC)
+(art. 71 cpv. PEC)
 
 fr.
 
@@ -1815,7 +1838,7 @@ fr.
 11.
 
 Superamento del contingente giornaliero, per capo (art. 60,
-art. 67 cpv. 3 e art. 71 cpv. 2 PEC)
+art. 67 cpv. 2 e art. 71 cpv. 2 PEC)
 
 fr.
 
@@ -1933,20 +1956,18 @@ fr.
 740.025-A2
 
 Allegato 2: Misure di regolazione nelle zone di protezione
-della selvaggina (art. 32 cpv. 2 e art. 32a)
-(Stato 1° agosto 2022)
+della selvaggina (art. 32 cpv. 2)
+(stato 1° agosto 2023)
 
-a) Aperture totali o parziali per la caccia al cervo, nessun
-divieto di accesso
-Durata: tutta la caccia alta
+a) Aperture totali o parziali per la caccia al cervo, nessun divieto
+di accesso
+Orario: tutta la caccia alta
 Prescrizioni: sono cacciabili femmine non allattanti di cervo e sottili
 -
 
-104. Nalps (Tujetsch)
-Confini: diga – torrente – captazione d'acqua Stavel Crap (demarcazione) –
-corso del torrente a Runs – sentiero escursionistico – sentiero escursionistico
-da Alpetta – Val dil Run (demarcazione) – Val dil Run – Rein da Nalps
-(demarcazione) – Rein da Nalps – diga (punto di partenza).
+100. Bandita federale Piz Vial (Sumvitg)1
+Confini: parte nord-orientale della bandita federale – curva altimetrica
+1600 m slm (punto di inizio e fine demarcati).
 
 -
 
@@ -1977,10 +1998,9 @@ demarcazione lungo il sentiero pedonale per la Val da Raschil.
 -
 
 400. Trescolmen versante Mesolcina (Mesocco)1
-Confini: Ri d'Anzon (855) – ponte Cet – sentiero per Pundelon – strada carrozzabile – pendio sopra la strada forestale di Nan, orlo piantagione (vedi
-demarcazione sul territorio) – Ri de Nan deviazione per settore sovrastante
-(vedi segnalazione in loco) – sentiero superiore per Quadea – orlo superiore
-pendio Quadea – strada Valineu – Sei – strada forestale direzione sud – strada cantonale – Ri d'Anzon (punto di partenza).
+Confini: Ri d'Anzon (855) – ponte Cet – sentiero per Pundelon – strada carrozzabile – pendio sopra la strada forestale di Nan, margine piantagione (vedi demarcazione sul terreno) – Ri de Nan deviazione per settore sovrastante
+(vedi segnalazione in loco) – sentiero superiore per Quadea – margine superiore pendio Quadea – strada Valineu – Sei – strada forestale direzione sud –
+strada cantonale – Ri d'Anzon (punto di partenza).
 
 -
 
@@ -1996,48 +2016,19 @@ Segnalazioni visive verranno apposte sul terreno.
 400. Trescolmen versante Val Calanca (Pianca Prada)1
 Confini: Rià de Pianca Prada – sentiero ufficiale Val Largé – demarcazione
 sul terreno – Rià de Campalesc – sentiero pecore – demarcazione sul terreno
-– Selim de Pianca Prada – orlo bosco gronda Rià de Pianca Prada – punto di
-partenza.
+– Selim de Pianca Prada – margine bosco gronda Rià de Pianca Prada – punto di partenza.
 Segnalazioni visive verranno apposte sul terreno.
 
--
-
-922. Muotta Preir (Zernez)
-Apertura totale.
-
-b) Aperture totali o parziali per la caccia al cervo, nessun
-divieto di accesso
-Durata: dal 3 all'11 settembre 2022 compreso (1a fase)
+b) Aperture totali o parziali per la caccia al cervo, nessun divieto
+di accesso
+Orario: dal 2 al 10 settembre 2023 compreso (1a fase)
 Prescrizioni: sono cacciabili femmine non allattanti di cervo e sottili
+-
 
 1
-
 2
 
--
-
-100. Bandita federale Pez Vial (Sumvitg)1
-Confini: parte nord-orientale della bandita federale – curva altimetrica
-1600 m slm (punto di inizio e fine demarcati).
-
--
-
-105. Cazirauns (Medel/Lucmagn)
-Confini: parte occidentale della zona di protezione della selvaggina – curva
-altimetrica 1850 m slm (punto di partenza e di arrivo demarcati).
-
--
-
-107. Cristallina (Medel/Lucmagn)
-Confini: parte orientale della zona di protezione della selvaggina – curva
-altimetrica 2100 m slm (punto di partenza e di arrivo demarcati).
-
-misura di regolazione in una bandita federale di caccia secondo la lettera f.
-
-740.025-A2
--
-
-500. Ela (Bergün Filisur)1
+500. Ela (Bergün Filisur)2
 Apertura parziale: Piz Mulix (2887) – punto 2770 – cresta – sorgenti Foras
 d'Nes – demarcazione Fallò – punto 2252 – demarcazione in direzione Val
 Rots – Ava da Rots – linea della FR – viadotto Albula II (km 81,210) – Albula – Rabgiugsa – ponte al di sopra di Naz – sentiero per l'alpe Mulix –
@@ -2045,9 +2036,15 @@ demarcazione base della parete rocciosa Sur la Crappa – demarcazione –
 punto 2710 – punto 2874 – punto di partenza.
 Divieto di accesso prima dell'orario di tiro.
 
+Misura di regolazione in una bandita federale di caccia secondo la lettera f.
+Misura di regolazione in una bandita federale di caccia secondo la lettera f.
+
+2
+
+740.025-A2
 c) Aperture parziali, con divieto di accesso, tutta la caccia alta,
 femmine
-Durata: tutta la caccia alta
+Orario: tutta la caccia alta
 Prescrizioni: sono cacciabili femmine non allattanti di cervo e sottili
 Durante tutta la caccia alta nelle zone di protezione elencate di seguito e nell'area a una distanza massima di 150 m dal confine è permesso abbattere cervi da
 fuori dei confini della zona di protezione. È possibile accedere alle zone di protezione solo per recuperare la selvaggina abbattuta nonché per il controllo del
@@ -2055,23 +2052,6 @@ punto in cui la selvaggina è stata colpita. In caso di necessità, l'inizio e l
 delle "fasce cuscinetto" vengono marcati con cartelli rossi/blu.
 
 1
-
--
-
-105. Cazirauns (Medel/Lucmagn)
-Versante occidentale.
-
--
-
-107. Cristallina (Medel/Lucmagn)
-Punt da Cristallina, punto 1616 – demarcazione – Rein da Cristallina – demarcazione – sbocco del Ual da Garviel nel Rein da Cristallina e parte del
-versante meridionale (adiacente al versante orientale esistente – curva altimetrica 1800).
-
--
-
-109. Las Vals (Disentis/Mustér)
-Versante orientale e parte del versante settentrionale (adiacente al versante
-orientale esistente – curva altimetrica 1400).
 
 -
 
@@ -2091,17 +2071,7 @@ Parte del versante orientale (demarcazione).
 -
 
 202. Cresta (Lumnezia)
-
-misura di regolazione in una bandita federale di caccia secondo la lettera f.
-
-3
-
-740.025-A2
 Settori versante nordorientale e occidentale.
-
-1
-
-4
 
 -
 
@@ -2110,7 +2080,7 @@ Settore versante settentrionale – Val Macorta (demarcazione).
 
 -
 
-211. Ladral (Waltensburg/Vuorz)
+211. Ladral (Breil/Brigels)
 Settore versante occidentale.
 
 -
@@ -2127,7 +2097,7 @@ Settore 2 Rütiwang – Under da Flüa – Chüawang.
 -
 
 301. Eggschiwald (Safiental)
-Settore 1 Güner Hütta – "im Spitz"
+Settore 1 Güner Hütta – "im Spitz".
 
 -
 
@@ -2136,8 +2106,16 @@ Settore 1 Schlund – Tanna –"grossi Fluh".
 
 -
 
-305. Hinterrhein (Hinterrhein)
+305. Hinterrhein (Rheinwald)
 Settore 1 Breewald – strada comunale – torrente Platta – curva altimetrica 1680 m slm.
+
+Misura di regolazione in una bandita federale di caccia secondo la lettera f.
+
+3
+
+740.025-A2
+
+4
 
 -
 
@@ -2167,28 +2145,8 @@ altimetrica 2200 m slm.
 
 -
 
-361. Vizan (Andeer-Casti-Wergenstein)
+361. Vizan (Andeer-Muntogna da Schons)
 Lungo il confine della zona di protezione.
-
--
-
-502. Dischma (Davos)
-Settore 1 torrente Rüedischtälli.
-Settore 2 torrente Dischma (Chintsch Hus-Gadmen) – Börterhorn.
-
--
-
-504. Val Tuors (Bergün/Bravuogn)
-Settore 1 Val Mela – Saneva – Fatschel.
-
-misura di regolazione in una bandita federale di caccia secondo la lettera f.
-
-740.025-A2
-Settore 2 Ava da Crealetsch.
--
-
-505. Val Tisch (Bergün/Bravuogn)
-Settore Blais.
 
 -
 
@@ -2212,17 +2170,25 @@ Settore 2 Prapadiera.
 
 -
 
+1251 Clasaurertobel (Arosa)
+A partire dal punto 2'767'115/1'190'039 Pardels lungo il confine della zona
+di protezione (strada carrozzabile in direzione gola Clasaurer) – demarcazione punto 2'767'127/1'190'148.
+
+-
+
 1256. Haupt (Churwalden)
 Settore confine sudorientale tra Joch e Haupt.
 
 -
 
 1258. Valaulta (Domat/Ems)
-Settore versante settentrionale.
+Settore versante settentrionale dalla demarcazione punto 2'756'794/1'187'004
+lungo il confine della zona di protezione (sentiero pedonale e strada forestale) – demarcazione punto 2'756'002/1'187'016.
 
+740.025-A2
 d) Aperture parziali, con divieto di accesso, tutta la caccia alta,
 cervi in conformità alle prescrizioni per la caccia alta
-Durata: tutta la caccia alta
+Orario: tutta la caccia alta
 Prescrizioni: cervi in conformità alle prescrizioni per la caccia alta
 Durante tutta la caccia alta nelle zone di protezione elencate di seguito e nell'area a una distanza massima di 150 m dal confine è permesso abbattere cervi da
 fuori dei confini della zona di protezione. È possibile accedere alle zone di protezione solo per recuperare la selvaggina abbattuta nonché per il controllo del
@@ -2234,22 +2200,14 @@ delle "fasce cuscinetto" vengono marcati con cartelli rossi/blu.
 -
 
 400. Trescolmen versante Mesolcina (Mesocco – Andrana)1
-Andrana: solo zona aperta (2'736'849/1'142'770), limite perimetrale (orlo bosco), nessuna demarcazione in loco.
+Andrana: solo zona aperta (2'736'849/1'142'770), limite perimetrale (margine bosco), nessuna demarcazione in loco.
 Usenich – Cif: lungo la tratta della strada tra Usenich (2'736'261/1'143'012),
 fino a Cif (2'735'267/1'143'405).
 
 -
 
 702. Spinas (Bever)
-
-misura di regolazione in una bandita federale di caccia secondo la lettera f.
-
-5
-
-740.025-A2
 Settore Alp Spinas.
-
-6
 
 -
 
@@ -2287,23 +2245,30 @@ Fascia a ovest-nord/ovest e nord/est della ZdP: demarcazione a nord di Pilinghel
 834. Motta Rossa (Poschiavo)
 Confine ovest-sud ovest (Munt da San Franzesch) tra 2100 e 2240 m slm.
 
+Misura di regolazione in una bandita federale di caccia secondo la lettera f.
+
+5
+
+740.025-A2
+
+6
+
 -
 
 902. Sursassa (Zernez)
 Confine verticale meridionale: punto 1776 – Val Gondas – 2000 m slm.
-Confine verticale settentrionale: Ils Lavinars – 2000 m slm.
+Confine verticale settentrionale: Ils Lavinars – 2000 m ü. M.
 
 -
 
 903. Champatsch (Zernez)
-Confine verticale occidentale: Breita Zug – 2500 m slm.
+Confine verticale occidentale: Breita Zug – 2500 m ü. M.
 
 -
 
-919. Vallanzun (Zernez)
-Confine verticale meridionale: Vallun Quadratscha – sentiero escursionistico
-2185 m slm.
-Confine verticale settentrionale: punto 1597 – Val Schivò – sentiero escursionistico 2185 m slm.
+919. God dal Brüt (Zernez)
+Confine sud-occidentale Ova Val Sparsa.
+Confine nord-orientale Ova da Sarsura.
 
 -
 
@@ -2326,7 +2291,6 @@ Confine verticale orientale: Truoi Vallun Laschadura – Foppinas.
 1001. Tardanna (Scuol)
 Settore sul versante settentrionale tra Val da Cuas Pitschna e Bocca da Tiral.
 
-740.025-A2
 -
 
 1005. Sesvenna (Scuol)
@@ -2348,12 +2312,13 @@ Punto 2469 – Falle Engi – Aebiboden – punto 1512.
 -
 
 1103. Schlappin (Klosters)
-Settore torrente Schlappin.
+Settore sentiero escursionistico - diga (1641) – demarcazione – Aebiwiese –
+torrente Schlappin.
 
 -
 
 1104. Schaniela (Küblis, Luzein)
-Settore 1 gola Läger (arginatura) – torrente Schaniela.
+Settore 1 gola Läger (Wurstläger) – torrente Schaniela.
 Settore 2 gola Egga.
 
 -
@@ -2361,14 +2326,14 @@ Settore 2 gola Egga.
 1105. Gola Buchner (Luzein)
 Settore 1 gola Schaf.
 Settore 2 Vamalazug.
-Settore 3 Plan di Stafel.
-Settore 4 Gauis.
+Settore 3 – Traza – Gauis.
 
 -
 
 1106. Schafnüd-Stein (Luzein, Schiers)
-Settore torrente Chlei – Sattel.
 
+740.025-A2
+Settore torrente Chlei – Sattel.
 -
 
 1107. Chuonzen (Jenaz)
@@ -2398,20 +2363,19 @@ Torrente Cani – Tütschiboda.
 -
 
 1132. Picardi (Seewis, Grüsch)
-Ludera Furggli punto 2050 – Scheri – gola Eggen – torrente Valser – demarcazione al di sotto di Freschidörsch.
+Picardi Grat – Scheri – gola Eggen – torrente Valser – demarcazione al di
+sotto di Freschidörsch.
 
 -
 
 1138. Sardasca (Klosters)
-Settore torrente Verstankla.
-7
+Settore Mässbden scarpata spondale sinistra torrente Verstancla – demarcazione
 
-740.025-A2
 -
 
 1139. Badwald (Fideris)
 Settore confine superiore della zona di protezione Badwald – confine della
-zona di protezione – Malanserbach – sbocco del torrente Ariesch.
+zona di protezione – torrente Malanser– sbocco del torrente Ariesch.
 
 -
 
@@ -2424,30 +2388,23 @@ Lungo tutto il confine della zona di protezione.
 Settore demarcazione gola Brand – gola Brand – parte inferiore del confine
 della zona di protezione Brand – gola Hirzen punto 1701 – confine della zona di protezione – cresta altitudine 2000.
 
-e) Eccezioni dai divieti di accesso nelle zone di protezione della
-selvaggina
-Per le seguenti zone di protezione della selvaggina vigono le seguenti eccezioni
-al divieto generale di accesso per i cacciatori.
+e) Aperture totali o parziali per la caccia al cervo, divieto di
+accesso al di fuori degli orari di tiro
+Orario: tutta la caccia alta
+Prescrizioni: Cervi in conformità alle prescrizioni per la caccia alta, limitati
+(contingente) a 2 animali per cacciatore e al giorno.
 -
 
-146. Plaun Petschen
-Eccezione limitata nel tempo al divieto di passaggio dalle ore 10.00 alle ore
-15.00 sul sentiero escursionistico marcato Caischavedra – Stgeinas.
+637. Platta Gaglina (Surses)
 
--
+7
 
-147. Badugna
-Eccezione limitata nel tempo al divieto di passaggio per il trasporto di ungulati dalle ore 10.00 alle ore 15.00, previa comunicazione all'organo di vigilanza della caccia locale, sul sentiero escursionistico marcato Punteglias –
-Alp da Schlans Sut.
-
+740.025-A2
 f) Abbattimenti di regolazione in bandite federali di caccia,
 disposizioni particolari
 Per misure di regolazione in bandite federali di caccia conformemente all'art. 8
 dell'ordinanza relativa alle zone di protezione della selvaggina (OZPS) trovano
 applicazione le disposizioni seguenti:
-
-8
-
 -
 
 Le misure di regolazione possono essere eseguite la mattina dall'inizio
@@ -2459,7 +2416,6 @@ bandita e non vi si può più sparare da fuori.
 I cacciatori che desiderano eseguire le misure di regolazione devono contattare il guardiano della selvaggina competente entro le ore 18.00 del giorno
 precedente. Le autorizzazioni possono essere rilasciate anche per tutta la durata della caccia.
 
-740.025-A2
 -
 
 Il guardiano della selvaggina competente tiene un elenco dei cacciatori autorizzati a partecipare.
@@ -2475,38 +2431,38 @@ Gli abbattimenti devono essere notificati immediatamente.
 Elenco delle aperture parziali e dei guardiani della selvaggina competenti:
 -
 
-100. Pez Vial/Greina (Sumvitg) (all. 2b)
-Guardiano della selvaggina Andriu Degonda
+8
+
+100. Piz Vial/Greina (Sumvitg) (all. 2a)
+GS Andriu Degonda
 
 079 755 14 76
 
 300. Beverin (Tschappina, Flerden) (all. 2c)
-Guardiano della selvaggina Kevin Gugelmann
+GS Kevin Gugelmann
 
 079 798 72 49
 
-400. Trescolmen versante Mesolcina (all. 2a e all. 2b)
-Guardiano della selvaggina Nicola De Tann
+400. Trescolmen versante Mesolcina (all. 2a e all. 2d)
+GS Nicola De Tann
 
 079 685 06 50
 
 400. Trescolmen versante Val Calanca (all. 2a)
-Guardiano della selvaggina Fabio Pregaldini
+GS Fabio Pregaldini
 
 079 440 57 63
 
 500. Piz Ela (Bergün Filisur) (all. 2b)
-Guardiano della selvaggina Johannes Tomaschett
+GS Johannes Tomaschett
 
 079 245 49 22
 
-9
-
 740.025-A3
 
-Allegato 3: Interventi venatori particolari cervi (art. 36
-cpv. 2)
-(Stato 1° agosto 2022)
+Allegato 3: Interventi venatori particolari cervi
+(art. 36 cpv. 2)
+(stato 1° agosto 2023)
 
 a)
 
@@ -2527,7 +2483,7 @@ c)
 Regione di caccia al cervo Surselva, distretto di caccia II,
 area di caccia 2.2
 Sul versante sinistro della valle nell'area Ilanz – Rueun nei settori A15, A16 e
-A17 devono essere abbattute almeno 110 femmine secondo la ripartizione seguente: nel settore A15 80 femmine, nei settori A16 e A17 un totale di 30
+A17 devono essere abbattute almeno 100 femmine secondo la ripartizione seguente: nel settore A15 70 femmine, nei settori A16 e A17 un totale di 30
 femmine.
 
 d)
@@ -2536,9 +2492,6 @@ Regione di caccia al cervo Grigioni centrale, distretto di
 caccia V/VI, area 5.2 Bergün-Filisur
 Nei settori F09, F10 e F11 devono essere abbattute almeno 115 femmine.
 
-1
-
-740.025-A3
 e)
 
 Regione di caccia al cervo Grigioni centrale, distretto di
@@ -2546,26 +2499,14 @@ caccia V/VI, area 6.2. Tinizong
 Per gli effettivi di selvaggina all'interno dell'area di influenza dei boschi di
 protezione al di sopra di Tinizong, in sede di pianificazione della caccia speciale di ottobre saranno emanate direttive quantitative per quanto riguarda il
 numero di cervi e di caprioli da abbattere.
-
-f)
-
-Intervento venatorio particolare St. Antönien
-Durante tutta la caccia alta 2022, nei territori parziali qui di seguito elencati
-del Comune di Luzein possono essere cacciati tutti i maschi di cervo, compresi
-i fusoni con altezza d'asta superiore alle orecchie e i cervi a corona sia su ambedue le aste, sia su una sola asta, senza limitazioni e senza contingentamento:
-stazione di valle dell'impianto di risalita Junker – impianto di risalita – Junker
-– sentiero – Spitzi Obersäss – punto 1773 – confine zona di protezione della
-selvaggina Schafnüd-Stein – Tschatschuggen – Chüenihorn– Girenspitz – Alp
-Garschina – torrente Alp Garschina – torrente Schaniela – ponte Innerascharina – strada cantonale – punto 1393 - punto di partenza. Tutti gli animali abbattuti all'interno di questo perimetro devono essere presentati al controllo.
-
-2
+1
 
 740.025-A4
 
 Allegato 4: Regioni di caccia al cervo, regioni di caccia al
 capriolo, distretti di caccia, aree di caccia e piano di
-abbattimento dei cervi 2022 (art. 35 cpv. 3)
-(Stato 1° agosto 2022)
+abbattimento dei cervi 2023 (art. 35 cpv. 3)
+(stato 1° agosto 2023)
 
 Regioni di caccia al
 cervo e al capriolo
@@ -2610,8 +2551,9 @@ III
 3.2. Nolla
 
 C02-C03,
-C06 parti Verdus
-e Carnusa
+C02-C03, C06
+parti Verdus e
+Carnusa
 
 III
 
@@ -2625,7 +2567,7 @@ XII
 
 12.4. Bonaduz
 
-940 (564**)
+833 (500**)
 Heinzenberg
 
 C01
@@ -2650,7 +2592,7 @@ III
 3.5. Ferrera-Avers
 
 D07-D10
-240
+195
 
 Dreibündenstein
 
@@ -2665,7 +2607,7 @@ XII
 12.5. Coira-EmsChurwalden
 
 B01-B03
-290 (174**)
+300 (180**)
 
 *L'attuazione del piano degli abbattimenti avviene secondo gli articoli 35 e 66 dell'ordinanza relativa all'esercizio della caccia (prescrizioni per l'esercizio della caccia)
 **Numero di femmine se la quota di femmine è superiore al 50 per cento
@@ -2731,9 +2673,9 @@ F19-F27
 Calanca
 
 430 (258**)
-Grigioni centrale
+Mittelbünden
 
-930 (558**)
+870 (522**)
 Sur Funtauna Merla
 
 VII
@@ -2742,7 +2684,7 @@ VII
 Merla
 
 G01-G11
-70
+80
 
 Suot Funtauna
 Merla
@@ -2759,15 +2701,15 @@ VIII
 8.1. Bregaglia
 
 H01-H09
-170
+190
 J01-J10
-100 (60**)
+100 (55**)
 
-Val Poschiavo
+Valposchiavo
 
 VIII
 
-8.2. Val Poschiavo
+8.2. Valposchiavo
 
 Zernez-Ardez
 
@@ -2796,7 +2738,7 @@ X
 10.1. TschlinRamosch-Samnaun
 
 N01-N04
-130 (72**)
+150 (83**)
 
 *L'attuazione del piano degli abbattimenti avviene secondo gli articoli 35 e 66 dell'ordinanza relativa all'esercizio della caccia (prescrizioni per l'esercizio della caccia)
 **Numero di femmine se la quota di femmine è superiore al 50 per cento
@@ -2842,7 +2784,7 @@ XI
 11.1. HerrschaftSeewis
 
 P01-P03
-200 (120**)
+225 (135**)
 
 Bassa Prettigovia
 
@@ -2857,7 +2799,7 @@ XI
 11.3. Prettigovia centrale/Alta Prettigovia
 
 P04
-180 (108**)
+155 (93**)
 P05-P13
 210 (126**)
 
@@ -2903,7 +2845,7 @@ T01-T07
 Totale Cantone dei
 Grigioni
 
-5430 (3145**)
+5278 (3050**)
 Cervi
 
 *L'attuazione del piano degli abbattimenti avviene secondo gli articoli 35 e 66 dell'ordinanza relativa all'esercizio della caccia (prescrizioni per l'esercizio della caccia)
@@ -2917,13 +2859,13 @@ Cervi
 Allegato 5: Curve altimetriche per la caccia al camoscio
 (art. 42 cpv. 1) e confini delle zone con interventi venatori
 particolari per camosci (art. 42a)
-(Stato 1° agosto 2022)
+(stato 1° agosto 2023)
 
 a) Fino a 1400 m slm compresi
-Distretti di caccia IV e VIII.2.
-b) Fino a 1600 m slm compresi
 Distretti di caccia I (senza i territori di Stagias – Muota Pigniel e Uaul Puzzastg),
-II, III, V, VI, X, XI, XII.
+IV e VIII.2.
+b) Fino a 1600 m slm compresi
+Distretti di caccia II, III, V, VI, X, XI, XII.
 c) Fino a 1800 m slm compresi
 Distretti di caccia VII, VIII.1 (senza il settore J09) e IX (senza i settori M01 e
 M02).
@@ -2970,7 +2912,7 @@ k) Nessun limite altimetrico, zona problematica sotto il profilo forestale "Surm
 Ponte sull'Albula Frevgias (punto 1019) – Albula in direzione Filisur – sbocco
 nel torrente Falein – corso del torrente gola di Falein – punto 1570 – piazza di
 giro Lochwaldstrasse – strada forestale – Curtins dador – strada carrozzabile –
-Plattialas – sentiero escursionistico – punto 1778 – sentiero escursionistico –
+Plattialas – sentiero escursionistico – punto1778 – sentiero escursionistico –
 Runsolas (punto 1724) – Ava da Stugl in direzione Alp da Stugl – ponte del sentiero escursionistico Alp da Stugl – Alp Zavretta - punto 2190 – Val Striela
 (Hexentobel) – corso del torrente in direzione Ava da Tuors - Resgia da Latsch Ava da Tuors in direzione Bergün – sbocco nell'Albula – Albula in direzione Filisur – punto di partenza.
 
@@ -3003,9 +2945,9 @@ limite altimetrico di 1600 m slm nel quadro dei contingenti del camoscio G1 e
 G5.
 q) Zona problematica sotto il profilo forestale Trimmis "gola Hag/gola Falir –
 Maschänserrüfi"
-Tra la gola Hag e la gola Falir-Maschänserrüfi vale il limite altimetrico di
-1800 m slm. In questa zona i camosci sono cacciabili fino al 30 settembre nel
-quadro dei contingenti del camoscio G1 e G5.
+Tra la gola Hag e la gola Falir-Maschänserrüfi vale il limite altimetrico di 1800
+m slm. In questa zona i camosci sono cacciabili fino al 30 settembre nel quadro
+dei contingenti del camoscio G1 e G5.
 r) Zona problematica sotto il profilo forestale Schwarzwald (Tamins)
 Nella zona "Girsch – Foppaloch – passo del Kunkel – Scalaripis – Sennastein –
 Scalasita – Girsch" i camosci sono cacciabili fino al 30 settembre nel quadro dei
@@ -3028,7 +2970,7 @@ Nel settore B04 a nord della Val Tgaglias i camosci sono cacciabili fino al
 Allegato 6: Prescrizioni riguardanti l'esercizio della caccia
 al capriolo e al camoscio nel quadro del contingente del
 capriolo e del contingente del camoscio (art. 43 e art. 44)
-(Stato 1° agosto 2022)
+(Stato 1° agosto 2023)
 
 a) Contingente del capriolo
 Nel quadro del contingente del capriolo ogni cacciatore può abbattere:
@@ -3075,7 +3017,9 @@ R5
 1 piccolo di
 capriolo
 
-Un piccolo di capriolo dal 27 al 30 settembre compreso.
+Un piccolo di capriolo dal 27 al 30 settembre compreso. Il contingente R5 è limitato ai distretti di caccia III (settori B04, B05,
+C02 – 03), IV, V/VI (settori F1 – F7, F14 – F18), VII, VIII.1,
+VIII.2, IX, X, XI e XII.
 
 R6
 
@@ -3105,9 +3049,10 @@ Sono cacciabili:
 - i maschi di capriolo con trofeo palcuto o superiore (con numero di punte sia pari sia dispari) con un'altezza d'asta di almeno
 16 cm;
 - i forcuti e i fusoni, con un'altezza d'asta inferiore a 16 cm.
-Il contingente R7 è limitato al distretto di caccia III (settore
-B04) nel quadro di un progetto pilota. Sia entrambe le femmine di capriolo sia il capriolo R7 devono essere abbattuti nel
-settore B04.
+Il contingente R7 è limitato ai distretti di caccia III (settore
+B04), VIII.1, VIII.2, IX e XI. Sia entrambe le femmine di
+capriolo sia il capriolo R7 devono essere abbattuti nello stesso distretto. Nel distretto di caccia III entrambe le femmine e
+il capriolo R7 devono essere abbattuti nel settore B04.
 
 b) Contingente del camoscio
 Nel quadro del contingente del camoscio ogni cacciatore può abbattere:
@@ -3154,7 +3099,6 @@ abbatte illegalmente una seconda femmina di camoscio secondo
 G2 egli non può più abbattere un maschio di camoscio secondo G1 o un maschio di capriolo secondo R1.
 
 740.025-A6
-
 G3
 
 1 maschio di
@@ -3162,48 +3106,45 @@ un anno al di
 sotto della
 curva altimetrica
 
-Un maschio di camoscio di un anno al di sotto della curva
-altimetrica stabilita, indipendentemente dal peso e dalla misura delle corna.
+Un maschio di camoscio di un anno al di sotto della curva altimetrica stabilita, indipendentemente dal peso e dalla misura
+delle corna.
 
 G4
 
 1 abbattimento selettivo di camoscio
 
-Un abbattimento selettivo di camoscio previa presentazione e conferma da parte dell'organo di vigilanza della caccia
-nell'elenco degli abbattimenti, se sono soddisfatti i criteri
-seguenti:
-- femmina di camoscio di un anno o maschio di camoscio
-di un anno sotto i 13 kg, oppure
-- femmina di camoscio, 2¼ anni, non allattante, sotto i 16
-kg, oppure
-- femmina di camoscio, 3¼ anni e più vecchia, non allattante, sotto i 18 kg oppure
-- maschio di camoscio, 2¼ anni, sotto i 21 kg, oppure un
-maschio di camoscio, 3¼ anni o più vecchio, sotto i 23
-kg, entrambe le categorie tuttavia solo dopo l'abbattimento
-di una femmina di camoscio cacciabile e se il cacciatore
-non ha ancora abbattuto un maschio secondo G1 o R1.
+Un abbattimento selettivo di camoscio previa presentazione e
+conferma da parte dell'organo di vigilanza della caccia nell'elenco degli abbattimenti, se sono soddisfatti i criteri seguenti:
+- femmina di camoscio di un anno o maschio di camoscio di
+un anno sotto i 13 kg, oppure
+- femmina di camoscio, 2¼ anni, non allattante, sotto i 16 kg,
+oppure
+- femmina di camoscio, 3¼ anni e più vecchia, non allattante,
+sotto i 18 kg oppure
+- maschio di camoscio, 2¼ anni, sotto i 21 kg, oppure un maschio di camoscio, 3¼ anni o più vecchio, sotto i 23 kg, entrambe le categorie tuttavia solo dopo l'abbattimento di una
+femmina di camoscio cacciabile e se il cacciatore non ha ancora abbattuto un maschio secondo G1 o R1.
 L'animale viene pesato in pelle con la testa. È determinante il
-peso dell'animale sventrato al momento della presentazione.
-Uno scambio a posteriori non è possibile.
-Per le aree di dimora dei camosci 1.5 e 1.6 in zona Crap da
-Flem – Calanda (settori S01 – S05, distretto di caccia XII) e
-per l'area di dimora dei camosci 3.2 Signina ovest (settore
-A18, distretto di caccia II) valgono pesi inferiori di 1 kg.
+peso dell'animale sventrato al momento della presentazione. Uno
+scambio a posteriori non è possibile.
+Per le aree di dimora dei camosci 1.5 e 1.6 in zona Crap da Flem
+– Calanda (settori S01 – S05, distretto di caccia XII) e per l'area
+di dimora dei camosci 3.2 Signina ovest (settore A18, distretto di
+caccia II) per gli abbattimenti selettivi valgono pesi inferiori di 1
+kg.
 
 G5
 
-1 maschio /
-femmina di
-un anno al di
-sotto della
-curva altimetrica
+1 maschio/femmin
+a di un anno
+al di sotto
+della curva
+altimetrica
 
-Una femmina/un maschio di camoscio di un anno al di
-sotto della curva altimetrica stabilita indipendentemente
-dal peso e dalla misura delle corna tra il 27 e il 30 settembre.
-Il contingente G5 è limitato ai distretti di caccia III (settore B04 al di sotto di 1400 m slm), VIII.2 (settore K07),
-XI (settori P01 – P06 nonché P13, R03 e R04) e XII (tutti
-i settori).
+Una femmina/un maschio di camoscio di un anno al di sotto
+della curva altimetrica stabilita indipendentemente dal peso e
+dalla misura delle corna tra il 27 e il 30 settembre.
+Il contingente G5 è limitato ai distretti di caccia III (settore
+B04 al di sotto di 1400 m slm), VIII.2 (settore K07), XI (settori P01 – P06 nonché P13, R03 e R04) e XII (tutti i settori).
 
 3
 
@@ -3216,11 +3157,10 @@ cacciabili.
 d) Disposizioni particolari inerenti la caccia al camoscio per i
 distretti di caccia I, II, III, IV, V/VI, XI e XII
 Nei distretti di caccia I Vorderrhein e II Glenner, in parti dei distretti di caccia
-III Hinterrhein – Heinzenberg e IV Moesa (settori C02 – C06, D01, D03 – D10)
-nonché del distretto di caccia XII Imboden – Plessur – V Dörfer (settore C01) la
-caccia alle femmine di camoscio dura dal 3 al 12 settembre 2022 compreso e dal
-20 al 22 settembre 2022 compreso. Al di sopra del limite altimetrico le femmine di camoscio di due anni sono protette. Non sono cacciabili nemmeno
-quali abbattimenti selettivi.
+III Hinterrhein – Heinzenberg e IV Moesa (settori C02 – C07, D01, D03 – D10)
+la caccia alle femmine di camoscio al di sopra del limite altimetrico dura dal 2 al
+10 settembre 2023 compreso e dal 19 al 22 settembre 2023 compreso. Al di sopra del limite altimetrico le femmine di camoscio di due anni sono protette.
+Non sono cacciabili nemmeno quali abbattimenti selettivi.
 Nel distretto di caccia V/VI Davos-Albula-Surses nonché nel distretto di caccia
 XI, a est della linea Grünhorn – gola Dros – torrente Schlappin – torrente Büelen
 – torrente Furgga – Schlappiner Joch, valgono le seguenti disposizioni di protezione, divergenti dal resto del territorio cantonale: le femmine di un anno con
@@ -3233,11 +3173,11 @@ protetti al di sopra del limite altimetrico.
 740.025-A7
 
 Allegato 7: Permesso d'ospite (art. 51 cpv. 2)
-(Stato 1° agosto 2022)
+(Stato 1° agosto 2023)
 
 a) Principio
 I cacciatori grigionesi sono legittimati a invitare un ospite a esercitare insieme a
-loro la caccia per un massimo di due giornate non prima del 5 settembre 2022. A
+loro la caccia per un massimo di due giornate non prima del 4 settembre 2023. A
 tale scopo è necessario acquistare in precedenza un permesso d'ospite. L'ospite
 può esercitare la caccia solo se accompagnato dal cacciatore ospitante. La selvaggina abbattuta è computata nel contingente del cacciatore ospitante. Un ospite può ottenere permessi d'ospite da diversi cacciatori ospitanti (al massimo due
 da ciascun cacciatore ospitante).
@@ -3255,16 +3195,16 @@ copia dell'attestato della precisione di tiro valido per il rispettivo anno;
 c) Documenti necessari del cacciatore ospitante
 Moduli consueti per cacciatori grigionesi
 I permessi d'ospite possono essere acquistati presso ogni ufficio di rilascio delle
-licenze dal 16 agosto al 2 settembre 2022 incluso e dal 12 al 16 settembre 2022
+licenze dal 15 agosto al 1 settembre 2023 incluso e dal 11 al 15 settembre 2023
 incluso.
 
-d) Entrata nel territorio di caccia
-Il cacciatore ospite può recarsi in assetto di caccia all'alloggio della persona
-ospitante a partire dalle ore 12.00 del giorno precedente la caccia. L'uso di un
-veicolo a motore è consentito unicamente il 18 settembre 2022.
 1
 
 740.025-A7
+d) Entrata nel territorio di caccia
+Il cacciatore ospite può recarsi in assetto di caccia all'alloggio della persona
+ospitante a partire dalle ore 12.00 del giorno precedente la caccia. L'uso di un
+veicolo a motore è consentito unicamente il 18 settembre 2023.
 Non è possibile modificare in un momento successivo le date di caccia selezionate.
 
 e) Esercizio della caccia
@@ -3291,30 +3231,14 @@ cacciatore, ma non può esercitare attivamente la caccia nemmeno quale battitore
 
 740.025-A8
 
-Allegato 8: Piano degli abbattimenti degli stambecchi 2022
+Allegato 8: Piano degli abbattimenti degli stambecchi 2023
 (art. 78)
-(Stato 1° agosto 2022)
+(Stato 1° agosto 2023)
 
 Femmine
 
 Maschi
 Colonie
-Albris
-Val Bever
-Julier
-
-FlüelaRätikon
-MacunTerzaSesvenna
-Umbrail
-RothornWeissfluhHochwang
-
-SafienRheinwaldAdulaMesocco
-
-Julier sud
-
-OberalpTödiCalanda
-Totale
-
 4-5
 
 6-10
@@ -3329,9 +3253,9 @@ Totale
 
 8
 
-14
+15
 
-13
+12
 
 45
 
@@ -3339,25 +3263,9 @@ Totale
 
 90
 
-4
-4
-
 3
 
 4
-
-3
-
-3
-
-11
-10
-
-11
-10
-
-22
-20
 
 13
 
@@ -3365,44 +3273,20 @@ Totale
 
 26
 
-45
-
-45
-
-90
-
-3
-5
-
-3
-5
+Julier sud
 
 6
+4
+
+3
+
+3
+
 10
 
-13
+10
 
-13
-
-26
-
-18
-
-18
-
-36
-
-9
-
-9
-
-18
-
-9
-
-9
-
-18
+20
 
 Julier nord
 
@@ -3410,27 +3294,48 @@ Julier nord
 
 4
 
-4
-
-Flüela
+5
 
 14
 
-15
+16
 
-15
+30
+
+Flüela
+
+18
+
+14
+
+17
+
+50
+
+78
+
+128
 
 Fergen Seetal
 Falknis
 
-1
 2
+1
 
 1
 1
 
 1
-2
+1
+
+4
+3
+
+4
+3
+
+8
+6
 
 Macun
 
@@ -3440,6 +3345,12 @@ Macun
 
 4
 
+13
+
+19
+
+32
+
 Sesvenna/Terza
 
 7
@@ -3448,33 +3359,51 @@ Sesvenna/Terza
 
 5
 
+18
+
+18
+
+36
+
 4
 
 2
 
 3
 
+9
+
+13
+
+22
+
 Rothorn/Weissfluh
+
+3
+
+2
 
 4
 
-1
+11
 
-3
+11
+
+22
 
 Hochwang
 
-4
-
 3
 
 3
 
-10
+3
 
-10
+9
 
-20
+13
+
+22
 
 Safien-Rheinwald
 
@@ -3504,52 +3433,74 @@ Safien-Rheinwald
 
 3
 
+3
+
+3
+
+9
+
+9
+
+18
+
+Caschleglia-Vial
+
+4
+
+1
+
+2
+
+7
+
+13
+
+20
+
+Maighels
+
+1
+
+1
+
+2
+
 2
 
 4
 
-9
-
-9
-
-18
-
-5
-
-2
-
-2
-
-9
-
-9
-
-18
-
-1
-
-1
-
-2
-
-2
-
-4
+Oberalp-Frisal
+Crap da Flem
 
 2
 1
 
-5
-1
-
-9
+10
 3
 
-9
+10
 3
 
-18
+20
 6
+
+Albris
+Val Bever
+Julier
+
+FlüelaRätikon
+MacunTerzaSesvenna
+Umbrail
+RothornWeissfluhHochwang
+
+SafienRheinwaldAdulaMesocco
+CadagnoUnteralpMaighels
+OberalpTödiCalanda
+Totale
+
+Totale
+
+1-3
 
 Vals
 Grenerberg
@@ -3558,26 +3509,22 @@ Mesocco
 1
 
 2
-1
+2
 
 Brione
-Caschleglia-Vial
 
-CadagnoUnteralpMaighels
-
-Totale
-
-1-3
+Calanda
 
 0
 
-Maighels
-Oberalp-Frisal
-Crap da Flem
-Calanda
-
 2
 1
+
+5
+1
+
+1
+
 3
 
 2
@@ -3588,24 +3535,24 @@ Calanda
 
 7
 
-7
-
-14
-
-84
-
-62
-
-81
+11
 
 18
 
-245
+88
 
-245
+61
 
-490
+84
 
-Piano approvato dall'Ufficio federale dell'ambiente il 16 maggio 2022
+19
+
+252
+
+306
+
+558
+
+Piano approvato dall'Ufficio federale dell'ambiente il 30 aprile 2023
 
 1
