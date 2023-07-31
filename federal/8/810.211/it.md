@@ -4,8 +4,8 @@ sr: "810.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/280"
 title: "Ordinanza del 16 marzo 2007 concernente il trapianto di organi, tessuti e cellule umani (Ordinanza sui trapianti)"
 lang: "it"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20221201/it/xml/fedlex-data-admin-ch-eli-cc-2007-280-20221201-it-xml-4.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20230801/it/xml/fedlex-data-admin-ch-eli-cc-2007-280-20230801-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>concernente il trapianto di organi, tessuti e cellule umani
 
 (Ordinanza sui trapianti)
 
-del 16 marzo 2007 (Stato 1° dicembre 2022) (Stato 1° dicembre 2022)
+del 16 marzo 2007 (Stato 1° agosto 2023)
 
 Il Consiglio federale svizzero,
 
@@ -128,13 +128,15 @@ Se la persona deceduta ha designato più persone di fiducia, il prelievo è amme
 
 ###### Art. 7[^13] Accertamento della morte
 
-La morte è accertata secondo le direttive dell’allegato 1.
+<sup>1</sup> La morte è accertata secondo le direttive dell’allegato 1.
 
-###### Art. 8[^14] Durata dei provvedimenti medici preparatori
+<sup>2</sup> Qualora si prelevino soltanto tessuti o cellule, ma non organi, da una persona deceduta, è sufficiente un certificato di morte ai sensi del diritto cantonale. La persona responsabile del prelievo verifica preventivamente se è disponibile un certificato di morte valido e lo allega alla documentazione del prelievo.[^14]
+
+###### Art. 8[^15] Durata dei provvedimenti medici preparatori
 
 I provvedimenti medici preparatori possono essere eseguiti al più tardi entro 72 ore dopo la morte del paziente.
 
-###### Art. 8a[^15] Provvedimenti medici preparatori non ammessi
+###### Art. 8a[^16] Provvedimenti medici preparatori non ammessi
 
 I provvedimenti medici preparatori non ammessi ai sensi dell’articolo 10 capoverso 4 della legge sui trapianti sono stabiliti nelle direttive dell’allegato 1.
 
@@ -153,7 +155,7 @@ Essi informano la persona segnatamente in merito:
 - c. ai rischi a corto e a lungo termine per la salute del donatore;
 - d. alla durata probabile della degenza ospedaliera e all’entità dell’incapacità al lavoro oppure ad altre limitazioni per il donatore;
 - e. alla necessità di sottoporsi, in quanto donatore, a un esame regolare dello stato di salute;
-- f.[^16] all’obbligo del servizio dei controlli postdonazione di assicurare il controllo postoperatorio dello stato di salute del donatore;
+- f.[^17] all’obbligo del servizio dei controlli postdonazione di assicurare il controllo postoperatorio dello stato di salute del donatore;
 - g. alla garanzia di una copertura assicurativa di cui all’articolo 11 e del risarcimento spese di cui all’articolo 12;
 - h. ai principi di base del trattamento di dati;
 - i. al diritto di rifiutare la donazione senza indicarne i motivi o di revocare senza formalità un consenso dato;
@@ -172,7 +174,7 @@ Essi informano la persona segnatamente in merito:
 
 <sup>3</sup> Se gli è rifiutata la qualità di donatore, il potenziale donatore ha il diritto di chiedere un secondo parere medico.
 
-###### Art. 10a[^17] Controllo postoperatorio dello stato di salute dei donatori viventi
+###### Art. 10a[^18] Controllo postoperatorio dello stato di salute dei donatori viventi
 
 <sup>1</sup>
 
@@ -193,11 +195,11 @@ Il servizio dei controlli postdonazione garantisce il controllo postoperatorio d
 
 ###### Art. 11 Copertura assicurativa
 
-<sup>1</sup> Chi preleva organi, tessuti o cellule da una persona vivente deve accertarsi che la stessa abbia concluso un contratto di assicurazione in virtù della legge federale del 2 aprile 1908[^18] sul contratto d’assicurazione, a copertura, durante almeno dodici mesi dal prelievo, dei rischi di morte e invalidità che potrebbero insorgere in questo periodo in conseguenza del prelievo.
+<sup>1</sup> Chi preleva organi, tessuti o cellule da una persona vivente deve accertarsi che la stessa abbia concluso un contratto di assicurazione in virtù della legge federale del 2 aprile 1908[^19] sul contratto d’assicurazione, a copertura, durante almeno dodici mesi dal prelievo, dei rischi di morte e invalidità che potrebbero insorgere in questo periodo in conseguenza del prelievo.
 
 <sup>2</sup> In caso di morte la prestazione assicurativa ammonta a 250 000 franchi. Ne hanno diritto i superstiti.
 
-<sup>3</sup> In caso di invalidità dev’essere assicurata una somma di 250 000 franchi. La prestazione assicurativa si calcola secondo le disposizioni sulle indennità per menomazione dell’integrità di cui all’allegato 3 dell’ordinanza del 20 dicembre 1982[^19] sull’assicurazione contro gli infortuni.
+<sup>3</sup> In caso di invalidità dev’essere assicurata una somma di 250 000 franchi. La prestazione assicurativa si calcola secondo le disposizioni sulle indennità per menomazione dell’integrità di cui all’allegato 3 dell’ordinanza del 20 dicembre 1982[^20] sull’assicurazione contro gli infortuni.
 
 ###### Art. 12 Risarcimento spese
 
@@ -205,18 +207,18 @@ Sono considerate altre spese secondo l’articolo 14 capoverso 2 lettera b della
 
 - a. le spese di viaggio;
 - b. i costi degli accertamenti volti a stabilire l’idoneità di donatore;
-- c.[^20] ...
+- c.[^21] ...
 - d. i costi concernenti gli aiuti necessari retribuiti, segnatamente l’assistenza domestica o l’assistenza di persone.
 
-###### Art. 12a[^21] Versamento dell’importo forfettario per il controllo postoperatorio dello stato di salute dei donatori
+###### Art. 12a[^22] Versamento dell’importo forfettario per il controllo postoperatorio dello stato di salute dei donatori
 
 <sup>1</sup> L’importo forfettario di cui all’articolo 15*a* capoverso 4 lettera a della legge sui trapianti è stabilito nell’allegato 3.
 
 <sup>2</sup> L’importo forfettario è esigibile nel momento in cui il servizio dei controlli postdonazione ha notificato all’istituzione comune la donazione da parte di una persona vivente. L’istituzione comune esige dall’assicuratore competente il pagamento dell’importo forfettario.
 
-<sup>3</sup> In caso di contestazione tra l’assicuratore e l’istituzione comune in merito al versamento dell’importo forfettario, l’istituzione comune emana una decisione ai sensi dell’articolo 5 della legge federale del 20 dicembre 1968[^22] sulla procedura amministrativa.
+<sup>3</sup> In caso di contestazione tra l’assicuratore e l’istituzione comune in merito al versamento dell’importo forfettario, l’istituzione comune emana una decisione ai sensi dell’articolo 5 della legge federale del 20 dicembre 1968[^23] sulla procedura amministrativa.
 
-###### Art. 12b[^23] Fondo per i controlli postdonazione
+###### Art. 12b[^24] Fondo per i controlli postdonazione
 
 <sup>1</sup>
 
@@ -227,11 +229,11 @@ L’istituzione comune informa l’Ufficio federale della sanità pubblica (UFSP
 
 <sup>2</sup> Essa versa al servizio dei controlli postdonazione il dividendo di cui all’articolo 15*b* capoverso 3 della legge sui trapianti in due rate; la prima è versata entro il 15 gennaio e la seconda entro il 15 luglio.
 
-<sup>3</sup> Essa vigila sulla sicurezza degli investimenti del patrimonio del fondo e garantisce la liquidità necessaria.
+<sup>3</sup> Essa vigila sulla sicurezza degli investimenti del patrimonio del fondo e garantisce la liquidità necessaria. Il consiglio di fondazione dell’istituzione comune emana un regolamento sugli investimenti. Il reddito da capitale è destinato al fondo per i controlli postdonazione.[^25]
 
-<sup>4</sup> Trasmette all’UFSP entro la fine di giugno un rapporto annuale sulla sua attività. Il rapporto è parte integrante dei rapporti di cui all’articolo 46 della legge del 26 settembre 2014[^24] sulla vigilanza sull’assicurazione malattie.
+<sup>4</sup> L’istituzione comune trasmette all’UFSP entro la fine di giugno un rapporto annuale sulla sua attività. Il rapporto è parte integrante dei rapporti di cui all’articolo 46 della legge del 26 settembre 2014[^26] sulla vigilanza sull’assicurazione malattie.[^27]
 
-###### Art. 12c[^25] Direzione del servizio dei controlli postdonazione
+###### Art. 12c[^28] Direzione del servizio dei controlli postdonazione
 
 <sup>1</sup>
 
@@ -242,19 +244,21 @@ La direzione del servizio dei controlli postdonazione è affidata a:
 
 <sup>2</sup> A tale scopo, l’UFSP stipula una convenzione, di norma limitata a quattro anni, con la Fondazione svizzera per il controllo dei donatori d’organo viventi e con Trasfusione CRS Svizzera SA. Tale convenzione disciplina segnatamente le prestazioni da fornire e l’indennizzo finanziario da parte della Confederazione.
 
-###### Art. 12d[^26] Contributo della Confederazione
+###### Art. 12d[^29] Contributo della Confederazione
 
 La Confederazione versa il contributo di cui all’articolo 15*a* capoverso 3 della legge sui trapianti al servizio dei controlli postdonazione in due rate. Il contributo può essere corrisposto a titolo forfettario.
 
-###### Art. 12e[^27] Preventivo delle spese e conteggio
+###### Art. 12e[^30] Preventivo delle spese e conteggio
 
 <sup>1</sup> Il servizio dei controlli postdonazione informa l’istituzione comune e l’UFSP entro la fine di ottobre sulle spese previste per l’anno successivo per il controllo postoperatorio dello stato di salute dei donatori e le motiva.
 
-<sup>2</sup> Presenta all’UFSP e all’istituzione comune entro la fine di marzo il conteggio delle spese sostenute l’anno precedente. Eventuali differenze dall’anno precedente vengono compensate con la seconda rata di cui all’articolo 12*b*capoverso 2 o all’articolo 12*d*.
+<sup>2</sup> Presenta all’UFSP e all’istituzione comune entro la fine di aprile il conteggio delle spese sostenute l’anno precedente. Eventuali differenze dall’anno precedente vengono compensate con la seconda rata di cui all’articolo 12*b* capoverso 2 o all’articolo 12*d*.[^31]
 
-###### Art. 12f[^28] Casi particolari di assunzione delle spese
+###### Art. 12f[^32] Casi particolari di assunzione delle spese
 
-<sup>1</sup> Chi in Svizzera preleva da una persona vivente un organo destinato a un ricevente assicurato presso un assicuratore estero deve assicurarsi che quest’ultimo paghi in anticipo al fondo per i controlli postdonazione le spese per il controllo postoperatorio dello stato di salute del donatore oppure fornisca una garanzia di assunzione di queste spese.
+<sup>1</sup> Chi in Svizzera preleva da una persona vivente un organo destinato a un ricevente non assicurato presso un assicuratore svizzero (art. 14 cpv. 2 della legge sui trapianti) deve assicurarsi che il ricevente o il suo assicuratore estero paghi in anticipo al fondo per i controlli postdonazione le spese per il controllo postoperatorio dello stato di salute del donatore.[^33]
+
+<sup>1bis</sup> Chi in Svizzera preleva da una persona vivente cellule staminali del sangue destinate a un ricevente con domicilio in Svizzera non assicurato presso un assicuratore svizzero (art. 14 cpv. 2 della legge sui trapianti) deve assicurarsi che il ricevente o il suo assicuratore estero paghi in anticipo al fondo per i controlli postdonazione le spese per il controllo postoperatorio dello stato di salute del donatore.[^34]
 
 <sup>2</sup> Se in Svizzera da una persona vivente vengono prelevate cellule staminali del sangue destinate a un ricevente all’estero, il servizio dei controlli postdonazione esige dal registro delle cellule staminali estero o dal servizio dei controlli postdonazione estero il pagamento delle spese per il controllo postoperatorio dello stato di salute del donatore e versa i mezzi finanziari ricevuti al fondo per i controlli postdonazione.
 
@@ -266,7 +270,7 @@ La Confederazione versa il contributo di cui all’articolo 15*a* capoverso 3 de
 
 ## Sezione 1: Disposizioni generali
 
-###### Art. 13[^29] Garanzia della qualità
+###### Art. 13[^35] Garanzia della qualità
 
 <sup>1</sup> Chi impiega organi, tessuti o cellule deve disporre di un sistema di garanzia della qualità corrispondente allo stato della scienza e della tecnica.
 
@@ -278,7 +282,7 @@ Lo stato della scienza e della tecnica si desume in particolare da:
 - b. le raccomandazioni di organizzazioni specializzate nazionali e internazionali;
 - c. le linee guida dell’UFSP.
 
-###### Art. 14[^30] Obbligo di diligenza
+###### Art. 14[^36] Obbligo di diligenza
 
 <sup>1</sup> L’impiego di organi, tessuti e cellule deve corrispondere allo stato della scienza e della tecnica.
 
@@ -286,13 +290,13 @@ Lo stato della scienza e della tecnica si desume in particolare da:
 
 Lo stato della scienza e della tecnica si desume in particolare da:
 
-- a. le direttive nazionali e internazionali;<br>
+- a. le direttive nazionali e internazionali;
 - b. le raccomandazioni di organizzazioni specializzate nazionali e internazionali;
 - c. le linee guida dell’UFSP.
 
 ## Sezione 2: Obblighi di notifica
 
-###### Art. 15[^31] Notifica all’UFSP di trapianti all’estero
+###### Art. 15[^37] Notifica all’UFSP di trapianti all’estero
 
 <sup>1</sup>
 
@@ -312,13 +316,13 @@ Se l’organo è stato trapiantato all’estero, il medico responsabile del cont
 
 <sup>3</sup> L’UFSP trasmette regolarmente i dati in forma anonimizzata al Comitato per i trapianti di organi del Consiglio d’Europa.
 
-###### Art. 15a[^32] Notifica all’UFSP di donazioni da parte di persone viventi
+###### Art. 15a[^38] Notifica all’UFSP di donazioni da parte di persone viventi
 
 <sup>1</sup>
 
 Chi preleva organi a una persona vivente deve notificare all’UFSP i seguenti dati:
 
-- a. la nazionalità del donatore e del ricevente;
+- a.[^39] l’anno di nascita, il sesso, il gruppo sanguigno e la nazionalità del donatore e del ricevente;
 - b. il Paese di domicilio del donatore e del ricevente; se il domicilio in Svizzera è stato stabilito da meno di tre mesi, deve essere indicato anche il Paese di domicilio precedente;
 - c. la relazione tra il donatore e il ricevente; in caso di trapianto incrociato tra vivi la relazione tra il donatore e il ricevente della coppia incompatibile;
 - d. l’organo prelevato e la data del prelievo;
@@ -329,7 +333,9 @@ Chi preleva organi a una persona vivente deve notificare all’UFSP i seguenti d
 
 <sup>3</sup> La notifica avviene per mezzo di una registrazione online nella banca dati Swiss Organ Allocation System (SOAS).
 
-###### Art. 15b[^33] Notifica al servizio dei controlli postdonazione e all’istituzione comune di donazioni da parte di persone viventi
+<sup>4</sup> Se il domicilio del donatore o del ricevente è all’estero, l’UFSP può trasmettere i dati in forma anonimizzata al Comitato per i trapianti di organi del Consiglio d’Europa.[^40]
+
+###### Art. 15b[^41] Notifica al servizio dei controlli postdonazione e all’istituzione comune di donazioni da parte di persone viventi
 
 <sup>1</sup>
 
@@ -353,15 +359,15 @@ Chi effettua il trapianto di cellule staminali del sangue in una persona deve no
 
 <sup>6</sup> La notifica deve avvenire al più tardi entro una settimana dal prelievo dell’organo o delle cellule staminali del sangue o dall’avvio dei provvedimenti medici. La persona soggetta all’obbligo di notifica trasmette i dati di cui all’allegato 2 numero 1.1 lettere i e j nonché numero 1.2 lettere c e j al più tardi entro una settimana da quando ne viene a conoscenza.
 
-###### Art. 15c[^34] Notifica all’istituzione comune di donazioni da parte di persone viventi
+###### Art. 15c[^42] Notifica all’istituzione comune di donazioni da parte di persone viventi
 
 Il servizio dei controlli postdonazione notifica immediatamente all’istituzione comune le donazioni da parte di persone viventi e le trasmette i dati di cui all’allegato 2 numeri 2 e 3 lettere a e b.
 
-###### Art. 15d[^35] Notifica all’Istituto svizzero per gli agenti terapeutici di attività con tessuti e cellule
+###### Art. 15d[^43] Notifica all’Istituto svizzero per gli agenti terapeutici di attività con tessuti e cellule
 
 Chi intende preparare, consegnare, conservare, importare o esportare tessuti o cellule destinati a un trapianto autogeno deve preventivamente notificare queste attività all’Istituto svizzero per gli agenti terapeutici.
 
-###### Art. 15e[^36] Notifica sommaria all’UFSP del prelievo e trapianto di organi, tessuti e cellule
+###### Art. 15e[^44] Notifica sommaria all’UFSP del prelievo e trapianto di organi, tessuti e cellule
 
 <sup>1</sup>
 
@@ -402,26 +408,26 @@ L’autorizzazione per un trapianto di organi è rilasciata se:
 - a. la struttura dispone di un responsabile tecnico con le conoscenze specifiche e l’esperienza necessarie, il quale è autorizzato a emanare istruzioni nel suo campo d’attività e risponde della qualità;
 - b. vi sono persone dei settori specifici richiesti di cui all’allegato 6 numero 1 nonché personale medico;
 - c. i locali, gli apparecchi e l’infrastruttura tecnica sono idonei all’intervento e corrispondono allo stato della scienza e della tecnica (all. 6 n. 2);
-- d.[^37] il sistema di garanzia della qualità corrisponde allo stato della scienza e della tecnica;
-- e.[^38] ...
+- d.[^45] il sistema di garanzia della qualità corrisponde allo stato della scienza e della tecnica;
+- e.[^46] ...
 
 ###### Art. 17 Conservazione di tessuti o cellule
 
 L’autorizzazione per la conservazione di tessuti o cellule è rilasciata se:
 
 - a. la struttura dispone di un responsabile tecnico con le necessarie conoscenze specifiche, il quale è autorizzato a emanare istruzioni nel suo campo d’attività e risponde della qualità;
-- b.[^39] il sistema di garanzia della qualità corrisponde allo stato della scienza e della tecnica.
+- b.[^47] il sistema di garanzia della qualità corrisponde allo stato della scienza e della tecnica.
 
 ###### Art. 18 Importazione ed esportazione di tessuti o cellule nonché di organi la cui attribuzione non è disciplinata dagli articoli 16–23 della legge sui trapianti
 
 L’autorizzazione per l’importazione e l’esportazione di tessuti o cellule nonché di organi, la cui attribuzione non è disciplinata dagli articoli 16–23 della legge sui trapianti è rilasciata se:
 
 - a. la struttura dispone di un responsabile tecnico con le conoscenze specifiche e l’esperienza necessarie, il quale è autorizzato a emanare istruzioni nel suo campo d’attività e risponde della qualità;
-- b.[^40] il sistema di garanzia della qualità corrisponde allo stato della scienza e della tecnica.
+- b.[^48] il sistema di garanzia della qualità corrisponde allo stato della scienza e della tecnica.
 
 ###### Art. 19 Impiego di organi, tessuti o cellule geneticamente modificati
 
-<sup>1</sup> Chi, nell’ambito di un trattamento standard, intende trapiantare o consegnare a terzi organi, tessuti o cellule geneticamente modificati, necessita di un’autorizzazione dell’UFSP.[^41]
+<sup>1</sup> Chi, nell’ambito di un trattamento standard, intende trapiantare o consegnare a terzi organi, tessuti o cellule geneticamente modificati, necessita di un’autorizzazione dell’UFSP.[^49]
 
 <sup>2</sup>
 
@@ -444,11 +450,11 @@ I risultati devono contenere segnatamente:
 - a. il tipo e il numero di primi trapianti e di ritrapianti nonché i tassi di ritrapianto;
 - b. i tassi di sopravvivenza dei riceventi dopo un mese, dopo sei mesi e dopo dodici mesi, dopodichè annualmente;
 - c. i tassi di sopravvivenza degli organi dopo un mese, dopo sei mesi e dopo dodici mesi, dopodichè annualmente;
-- d.[^42] importanti conoscenze sugli effetti e sugli effetti secondari della terapia immunosoppressiva;
-- d<sup>bis</sup>.[^43] fattori importanti che influiscono sul tasso di sopravvivenza degli organi e dei riceventi, come il tipo di donazione, le caratteristiche tissutali e il gruppo sanguigno;
-- d<sup>ter</sup>.[^44] l’età e il sesso dei donatori e dei riceventi;
+- d.[^50] importanti conoscenze sugli effetti e sugli effetti secondari della terapia immunosoppressiva;
+- d<sup>bis</sup>.[^51] fattori importanti che influiscono sul tasso di sopravvivenza degli organi e dei riceventi, come il tipo di donazione, le caratteristiche tissutali e il gruppo sanguigno;
+- d<sup>ter</sup>.[^52] l’età e il sesso dei donatori e dei riceventi;
 - e. il numero di pazienti colpiti da malattie cancerogene dopo il trapianto, il tipo di malattia cancerogena e il tempo trascorso fra il trapianto e l’insorgere della malattia cancerogena;
-- f. tutti i dati ulteriori rilevati dai centri di trapianto nell’ambito di studi nazionali e internazionali o registri nonché le relative valutazioni.[^45]
+- f. tutti i dati ulteriori rilevati dai centri di trapianto nell’ambito di studi nazionali e internazionali o registri nonché le relative valutazioni.[^53]
 
 <sup>3</sup>
 
@@ -464,7 +470,7 @@ Il centro di trapianto che sospende temporaneamente o durevolmente un programma 
 - a. prendere senza indugio le misure necessarie affinché i trapianti possano aver luogo, per i pazienti che lo desiderino, in un altro centro;
 - b. informarne i pazienti interessati nonché il servizio nazionale di attribuzione.
 
-###### Art. 20a[^46] Confronto di dati tra l’UFSP e i centri di trapianto
+###### Art. 20a[^54] Confronto di dati tra l’UFSP e i centri di trapianto
 
 <sup>1</sup>
 
@@ -525,11 +531,11 @@ Egli notifica annualmente all’UFSP, entro la fine di aprile, i seguenti dati p
 
 Gli organi, i tessuti o le cellule che sono stati geneticamente modificati devono essere contrassegnati in quanto tali con i termini «geneticamente modificati».
 
-# Capitolo 5:[^47] Sperimentazioni cliniche
+# Capitolo 5:[^55] Sperimentazioni cliniche
 
 ###### Art. 26
 
-Per le sperimentazioni cliniche di trapianti di organi, tessuti e cellule umane si applica l’ordinanza del 20 settembre 2013[^48] sulle sperimentazioni cliniche nella ricerca umana.
+Per le sperimentazioni cliniche di trapianti di organi, tessuti e cellule umane si applica l’ordinanza del 20 settembre 2013[^56] sulle sperimentazioni cliniche nella ricerca umana.
 
 ###### Art. 27 a 33
 
@@ -542,7 +548,7 @@ Abrogati
 L’autorizzazione per il trapianto di tessuti o cellule provenienti da embrioni o feti è rilasciata se:
 
 - a. la struttura dispone di un responsabile tecnico con le conoscenze specifiche e l’esperienza necessarie, il quale è autorizzato a emanare istruzioni nel suo campo d’attività e risponde della qualità;
-- b.[^49] il sistema di garanzia della qualità corrisponde allo stato della scienza e della tecnica.
+- b.[^57] il sistema di garanzia della qualità corrisponde allo stato della scienza e della tecnica.
 
 ###### Art. 35 Informazione della donna donatrice
 
@@ -572,18 +578,18 @@ La coppia interessata ai sensi dell’articolo 40 della legge sui trapianti deve
 
 <sup>1</sup> La domanda per il rilascio di un’autorizzazione deve essere presentata all’UFSP.
 
-<sup>2</sup> ...[^50]
+<sup>2</sup> ...[^58]
 
 <sup>3</sup>
 
 Per il trapianto di organi, tessuti o cellule geneticamente modificati nell’ambito di un trattamento standard o ai fini della loro consegna a terzi devono essere presentate:
 
 - a. una documentazione scientifica contenente i risultati delle sperimentazioni cliniche e precliniche;
-- b. indicazioni concernenti i rischi che gli organi, i tessuti o le cellule comportano per gli esseri umani, gli animali e l’ambiente, inclusi gli accertamenti dei rischi allestiti conformemente all’ordinanza del 25 agosto 1999[^51] sull’impiego confinato o nell’ambito di una procedura estera relativa a sistemi confinati;
+- b. indicazioni concernenti i rischi che gli organi, i tessuti o le cellule comportano per gli esseri umani, gli animali e l’ambiente, inclusi gli accertamenti dei rischi allestiti conformemente all’ordinanza del 25 agosto 1999[^59] sull’impiego confinato o nell’ambito di una procedura estera relativa a sistemi confinati;
 - c. una valutazione del rischio insito nel trapianto per gli esseri umani, gli animali e l’ambiente;
-- d. una descrizione delle misure di sicurezza necessarie per la protezione degli esseri umani, degli animali e dell’ambiente, segnatamente al fine di impedire un’immissione di microrganismi nell’ambiente durante e dopo il trapianto o durante il trasporto, la conservazione e l’eliminazione.[^52]
+- d. una descrizione delle misure di sicurezza necessarie per la protezione degli esseri umani, degli animali e dell’ambiente, segnatamente al fine di impedire un’immissione di microrganismi nell’ambiente durante e dopo il trapianto o durante il trasporto, la conservazione e l’eliminazione.[^60]
 
-<sup>4</sup> ...[^53]
+<sup>4</sup> ...[^61]
 
 <sup>5</sup>
 
@@ -616,7 +622,7 @@ Per il trapianto di tessuti o cellule di embrioni o feti nell’ambito di un tra
 
 <sup>2</sup> Essa è valida al massimo cinque anni.
 
-<sup>3</sup> ...[^54]
+<sup>3</sup> ...[^62]
 
 ###### Art. 42 Sospensione e revoca
 
@@ -696,13 +702,13 @@ La persona competente del coordinamento locale deve assicurare l’avvio e il co
 
 <sup>2</sup> Possono trasmettere dati non confidenziali ad autorità e istituzioni esteri nonché a organizzazioni internazionali.
 
-<sup>3</sup> Tutti i trattamenti di dati nonché i diritti delle persone i cui dati sono trattati, sono retti dalla legge federale del 19 giugno 1992[^55] sulla protezione dei dati.
+<sup>3</sup> Tutti i trattamenti di dati nonché i diritti delle persone i cui dati sono trattati, sono retti dalla legge federale del 19 giugno 1992[^63] sulla protezione dei dati.
 
 ###### Art. 49 Sicurezza dei dati
 
-I servizi incaricati dell’esecuzione prendono le misure organizzative e tecniche necessarie secondo le disposizioni in materia di protezione dei dati affinché i dati personali trattati siano protetti dalla perdita e da qualsiasi trattamento o consultazione non autorizzati o da sottrazione da parte di terzi. Essi emanano segnatamente i necessari regolamenti per il trattamento dei dati secondo l’ordinanza del 14 giugno 1993[^56] relativa alla legge federale sulla protezione dei dati.
+I servizi incaricati dell’esecuzione prendono le misure organizzative e tecniche necessarie secondo le disposizioni in materia di protezione dei dati affinché i dati personali trattati siano protetti dalla perdita e da qualsiasi trattamento o consultazione non autorizzati o da sottrazione da parte di terzi. Essi emanano segnatamente i necessari regolamenti per il trattamento dei dati secondo l’ordinanza del 14 giugno 1993[^64] relativa alla legge federale sulla protezione dei dati.
 
-## Sezione 2a:[^57] Delega di compiti all’Istituto svizzero per gli agenti terapeutici
+## Sezione 2a:[^65] Delega di compiti all’Istituto svizzero per gli agenti terapeutici
 
 ###### Art. 49a
 
@@ -710,9 +716,9 @@ I servizi incaricati dell’esecuzione prendono le misure organizzative e tecnic
 
 <sup>2</sup> La vigilanza include il controllo e l’adozione di provvedimenti ai sensi degli articoli 63 e 65 della legge sui trapianti.
 
-<sup>3</sup> Per l’attività di vigilanza, l’Istituto svizzero per gli agenti terapeutici riscuote emolumenti ai sensi dell’ordinanza del 2 dicembre 2011[^58] sugli emolumenti per gli agenti terapeutici.
+<sup>3</sup> Per l’attività di vigilanza, l’Istituto svizzero per gli agenti terapeutici riscuote emolumenti ai sensi dell’ordinanza del 2 dicembre 2011[^66] sugli emolumenti per gli agenti terapeutici.
 
-## Sezione 2b:[^59] Registro del servizio dei controlli postdonazione dei donatori viventi
+## Sezione 2b:[^67] Registro del servizio dei controlli postdonazione dei donatori viventi
 
 ###### Art. 49b Scopo e contenuto del registro
 
@@ -749,7 +755,7 @@ Per adempiere i loro compiti, i servizi qui appresso inseriscono online nel regi
 - a. i centri di trapianto: i dati di cui all’allegato 2 numeri 1.1, 2 e 3 lettere a e b;
 - b. il servizio dei controlli postdonazione: i dati sull’attività professionale attuale e l’autovalutazione dell’efficienza psicofisica prima del prelievo nonché i dati che il servizio genera nel quadro del controllo postoperatorio dello stato di salute dei donatori.
 
-<sup>2</sup> Il servizio dei controlli postdonazione inserisce nel registro i dati sulla donazione di cellule staminali del sangue da parte di persone viventi.<sup><br></sup>
+<sup>2</sup> Il servizio dei controlli postdonazione inserisce nel registro i dati sulla donazione di cellule staminali del sangue da parte di persone viventi.
 
 <sup>3</sup>
 
@@ -759,7 +765,7 @@ In aggiunta:
 - b.
   i centri di prelievo possono:
   - 1. inserire nel registro i dati di cui all’allegato 2 numero 1.2 lettere a–f, h e j e numero 2.2 lettere a e c,
-  - 2. integrare con i dati del controllo medico i dati registrati dai donatori di cellule staminali del sangue per il controllo postoperatorio del proprio stato di salute.[^60]
+  - 2. integrare con i dati del controllo medico i dati registrati dai donatori di cellule staminali del sangue per il controllo postoperatorio del proprio stato di salute.[^68]
 
 ###### Art. 49e Consultazione dei dati
 
@@ -787,7 +793,7 @@ Per adempiere i loro compiti, i servizi qui appresso possono consultare online n
   i centri di prelievo:
   - 1. i dati di donatori da loro inseriti nel registro,
   - 2. i dati registrati dai donatori di cellule staminali del sangue per il controllo postoperatorio del proprio stato di salute;
-- b. il servizio dei controlli postdonazione: tutti i dati.[^61]
+- b. il servizio dei controlli postdonazione: tutti i dati.[^69]
 
 ###### Art. 49f Persone autorizzate all’accesso
 
@@ -819,7 +825,7 @@ Hanno accesso online ai dati contenuti nel registro relativi alla donazione di c
   presso i centri di prelievo:
   - 1. le persone responsabili del coordinamento a livello locale,
   - 2. i medici responsabili del prelievo di cellule staminali del sangue e dei controlli postdonazione,
-  - 3. le persone responsabili della notifica di dati sulla donazione di cellule staminali del sangue da parte di persone viventi.[^62]
+  - 3. le persone responsabili della notifica di dati sulla donazione di cellule staminali del sangue da parte di persone viventi.[^70]
 
 ###### Art. 49g Comunicazione dei dati
 
@@ -829,13 +835,13 @@ Se, dopo una donazione da parte di persona vivente, i risultati degli esami indi
 
 <sup>1</sup> Le domande di accesso ai dati personali e di rettifica devono essere indirizzate al servizio dei controlli postdonazione.
 
-<sup>2</sup> L’articolo 34*m* dell’ordinanza del 16 marzo 2007[^63] sull’attribuzione di organi si applica per analogia al trattamento dei dati per scopi di ricerca.
+<sup>2</sup> L’articolo 34*m* dell’ordinanza del 16 marzo 2007[^71] sull’attribuzione di organi si applica per analogia al trattamento dei dati per scopi di ricerca.
 
 ## Sezione 3: Registro delle cellule staminali
 
 ###### Art. 50 Tenuta del registro
 
-<sup>1</sup> Trasfusione CRS Svizzera SpA (Trasfusione CRS)[^64] è incaricata della tenuta del registro delle cellule staminali secondo l’articolo 62 della legge sui trapianti.
+<sup>1</sup> Trasfusione CRS Svizzera SpA (Trasfusione CRS)[^72] è incaricata della tenuta del registro delle cellule staminali secondo l’articolo 62 della legge sui trapianti.
 
 <sup>2</sup> L’UFSP conclude un pertinente accordo con Trasfusione CRS disciplinante segnatamente anche l’indennizzo finanziario dei compiti attribuiti da parte della Confederazione.
 
@@ -843,9 +849,9 @@ Se, dopo una donazione da parte di persona vivente, i risultati degli esami indi
 
 <sup>1</sup> Trasfusione CRS elabora tutte le richieste dall’interno e dall’estero, destinate alla ricerca di cellule staminali del sangue compatibili con i tessuti di un paziente.
 
-<sup>2</sup> Coordina il prelievo, la tipizzazione dei tessuti e il trapianto di cellule staminali del sangue.[^65]
+<sup>2</sup> Coordina il prelievo, la tipizzazione dei tessuti e il trapianto di cellule staminali del sangue.[^73]
 
-<sup>3</sup> Adempie i suoi compiti secondo lo stato della scienza e della tecnica.[^66]
+<sup>3</sup> Adempie i suoi compiti secondo lo stato della scienza e della tecnica.[^74]
 
 ###### Art. 52 Obbligo di notifica
 
@@ -863,7 +869,7 @@ La notifica ha luogo in forma pseudonimizzata e include segnatamente:
 
 # Capitolo 9: Disposizioni finali
 
-###### Art. 53[^67] Adeguamento degli allegati
+###### Art. 53[^75] Adeguamento degli allegati
 
 <sup>1</sup> Il Dipartimento federale dell’interno può adeguare gli allegati 3 e 6, tenendo conto degli sviluppi internazionali, dei progressi tecnici, dell’evoluzione dei costi e del rincaro.
 
@@ -871,17 +877,17 @@ La notifica ha luogo in forma pseudonimizzata e include segnatamente:
 
 ###### Art. 54 Diritto previgente: abrogazione
 
-L’ordinanza del 26 giugno 1996[^68] concernente il controllo degli espianti è abrogata.
+L’ordinanza del 26 giugno 1996[^76] concernente il controllo degli espianti è abrogata.
 
 ###### Art. 55 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato 7.
 
-###### Art. 56[^69] Disposizioni transitorie della modifica del 18 ottobre 2017
+###### Art. 56[^77] Disposizioni transitorie della modifica del 18 ottobre 2017
 
 <sup>1</sup> Il servizio dei controlli postdonazione notifica all’istituzione comune al più tardi entro il 14 febbraio 2018 le donazioni da parte di persone viventi avvenute prima dell’entrata in vigore della modifica del 18 ottobre 2017. Esso allega alla notifica delle donazioni di organi da parte di persone viventi i dati di cui all’articolo 15*c*.
 
-<sup>2</sup> L’istituzione comune calcola per ogni donazione di organi da parte di persone viventi avvenuta prima del 1° gennaio 2012 la differenza rispetto all’importo forfettario di cui all’articolo 12*a* capoverso 1 in considerazione della speranza di vita residua attesa del donatore e delle spese annuali dei controlli postdonazione, e ne esige il pagamento. La speranza di vita residua attesa è calcolata mediante le tavole di mortalità trasversali per la Svizzera (1900–2150) dell’Ufficio federale di statistica[^70].
+<sup>2</sup> L’istituzione comune calcola per ogni donazione di organi da parte di persone viventi avvenuta prima del 1° gennaio 2012 la differenza rispetto all’importo forfettario di cui all’articolo 12*a* capoverso 1 in considerazione della speranza di vita residua attesa del donatore e delle spese annuali dei controlli postdonazione, e ne esige il pagamento. La speranza di vita residua attesa è calcolata mediante le tavole di mortalità trasversali per la Svizzera (1900–2150) dell’Ufficio federale di statistica[^78].
 
 <sup>3</sup> Le istituzioni che hanno garantito il controllo postoperatorio dello stato di salute dei donatori di organi o di cellule staminali del sangue prima dell’entrata in vigore della modifica del 18 ottobre 2017 versano al fondo per i controlli postdonazione al più tardi entro il 14 febbraio 2018 i mezzi finanziari ricevuti dagli assicuratori a tale scopo.
 
@@ -900,7 +906,7 @@ Esse presentano nel contempo al fondo per i controlli postdonazione un conteggio
 
 <sup>7</sup> L’istituzione comune versa al servizio dei controlli postdonazione i pagamenti di cui al capoverso 6 destinati alla copertura delle spese amministrative di tenuta del registro per l’anno in questione, effettuati dagli assicuratori.
 
-###### Art. 56a[^71]
+###### Art. 56a[^79]
 
 ###### Art. 57 Entrata in vigore
 
@@ -912,11 +918,11 @@ Allegato 1
 
 # Direttive
 
-Numero II. 3. nonché numero III. C–H delle Direttive medico-etiche dell’Accademia svizzera delle scienze mediche concernenti l’accertamento della morte nel contesto del trapianto di organi e della preparazione all’espianto, nella versione del 16 maggio 2017[^72].
+Numero II. 3. nonché numero III. C–H delle Direttive medico-etiche dell’Accademia svizzera delle scienze mediche concernenti l’accertamento della morte nel contesto del trapianto di organi e della preparazione all’espianto, nella versione del 16 maggio 2017[^80].
 
 Allegato 2
 
-(art. 10*a*cpv. 1 lett. a, 15*b* cpv. 1–3 e 6, 15*c*)
+(art. 10*a* cpv. 1 lett. a, 15*b* cpv. 1–3 e 6, 15*c*)
 
 # Notifica al servizio dei controlli postdonazione e all’istituzione comune di donazioni di organi e cellule staminali del sangue da parte di persone viventi
 
@@ -980,7 +986,7 @@ All’istituzione comune devono essere notificati i seguenti dati concernenti gl
 
 - a. se la competenza è dell’assicurazione malattie: il nome dell’assicuratore-malattie, il numero della tessera europea di assicurazione malattia o il numero della tessera d’assicurato del ricevente per l’assicurazione obbligatoria delle cure medico-sanitarie;
 - b. se la competenza è dell’assicurazione contro gli infortuni: il nome dell’assicuratore-infortuni, il numero del danno e il datore di lavoro;
-- c. se la competenza è dell’assicurazione per l’invalidità: il numero AVS sull’assicurazione per la vecchiaia e per i superstiti.
+- c. se la competenza è dell’assicurazione per l’invalidità: il competente ufficio AI ai sensi dell’articolo 40 dell’ordinanza del 17 gennaio 1961[^81] sull’assicurazione per l’invalidità e il numero AVS.
 
 Allegato 3
 
@@ -1016,14 +1022,12 @@ Allegato 5
 
 ## 2 Esclusione dalla donazione
 
--
+- 2.1
   Sono escluse dalla donazione le persone:
   - a. con infezioni sistemiche gravi incurabili o di origine sconosciuta;
   - b. con una malattia prionica o che presentano il rischio di essere colpite da una tale malattia, il sospetto di un’infezione con il virus della rabbia o con un’altra malattia degenerativa del sistema nervoso centrale di origine sconosciuta;
-  - c.
-    con neoplasie maligne, indipendentemente dalla loro localizzazione, ad eccezione di singoli tumori primari del sistema nervoso centrale che non danno metastasi, del carcinoma primario basocellulare della cute e del carcinoma *in situ* del collo dell’utero. È possibile prescindere da un’esclusione:
-    - 1. nel caso di persone in fase di remissione da almeno cinque anni;
-    - 2. nel caso di donatori di cornea che soffrono di affezioni maligne, purché non si tratti di persone affette da retinoblastoma, da neoplasie ematologiche o da tumori maligni del fondo dell’occhio.
+  - c. con leucemia (acuta o cronica) attiva, linfoma o plasmocitoma.
+- 2.2 Nel caso di una donazione di cornea sono inoltre escluse le persone con retinoblastoma, melanoma maligno con malattia metastatica nota o tumori maligni del segmento anteriore dell’occhio.
 
 ## 3 Test obbligatori
 
@@ -1139,7 +1143,7 @@ Allegato 7
 
 # Modifica del diritto vigente
 
-…[^73]
+…[^82]
 
 [^1]: RS 810.21
 [^2]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
@@ -1154,63 +1158,72 @@ Allegato 7
 [^11]: Introdotta dal n. I 1 dell’O del 23 mar. 2016 concernente l’esecuzione della legislazione sui trapianti, in vigore dal 1° mag. 2016 (RU 2016 1171).
 [^12]: RS 810.305
 [^13]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^14]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^15]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^16]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^17]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^18]: RS 221.229.1
-[^19]: RS 832.202
-[^20]: Abrogata dal n. I dell’O del 18 ott. 2017, con effetto dal 15 nov. 2017 (RU 2017 5631).
-[^21]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^22]: RS 172.021
-[^23]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^24]: RS 832.12
-[^25]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^26]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^27]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^14]: Introdotto dal n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 306).
+[^15]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^16]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^17]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^18]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^19]: RS 221.229.1
+[^20]: RS 832.202
+[^21]: Abrogata dal n. I dell’O del 18 ott. 2017, con effetto dal 15 nov. 2017 (RU 2017 5631).
+[^22]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^23]: RS 172.021
+[^24]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^25]: Nuovo testo giusta il n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 306).
+[^26]: RS 832.12
+[^27]: Nuovo testo giusta il n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 306).
 [^28]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^29]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^30]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^31]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^32]: Introdotto dal n. I dell’O del 10 set. 2008 (RU 2008 4461). Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^33]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^34]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^35]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^36]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^29]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^30]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^31]: Nuovo testo giusta il n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 306).
+[^32]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^33]: Nuovo testo giusta il n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 306).
+[^34]: Introdotto dal n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 306).
+[^35]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^36]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
 [^37]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^38]: Abrogata dal n. I dell’O del 18 ott. 2017, con effetto dal 15 nov. 2017 (RU 2017 5631).
-[^39]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^40]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^41]: Nuovo testo giusta il n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4461).
-[^42]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^43]: Introdotta dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^44]: Introdotta dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^45]: Nuovo testo giusta il n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4461).
-[^46]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^47]: Nuovo testo giusta l’all. 6 n. 1 dell’O del 20 set. 2013 sulle sperimentazioni cliniche, in vigore dal 1° gen. 2014 (RU 2013 3407).
-[^48]: RS 810.305
-[^49]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^50]: Abrogato dall’all. 6 n. 1 dell’O del 20 set. 2013 sulle sperimentazioni cliniche, con effetto dal 1° gen. 2014 (RU 2013 3407).
-[^51]: RS 814.912
-[^52]: Nuovo testo giusta l’all. 6 n. 1 dell’O del 20 set. 2013 sulle sperimentazioni cliniche, in vigore dal 1° gen. 2014 (RU 2013 3407).
-[^53]: Abrogato dall’all. 6 n. 1 dell’O del 20 set. 2013 sulle sperimentazioni cliniche, con effetto dal 1° gen. 2014 (RU 2013 3407).
-[^54]: Abrogato dall’all. 6 n. 1 dell’O del 20 set. 2013 sulle sperimentazioni cliniche, con effetto dal 1° gen. 2014 (RU 2013 3407).
-[^55]: RS 235.1
-[^56]: RS 235.11
-[^57]: Introdotta dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^58]: RS 812.214.5
-[^59]: Introdotta dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^60]: Introdotto dall’all. 6 n. II 3 dell’O del 23 set. 2022 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 585).
-[^61]: Nuovo testo giusta l’all. 6 n. II 3 dell’O del 23 set. 2022 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 585).
-[^62]: Nuovo testo giusta l’all. 6 n. II 3 dell’O del 23 set. 2022 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 585).
-[^63]: RS 810.212.4
-[^64]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
-[^65]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^66]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^67]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^68]: [RU 1996 2309; 1999 1403; 2001 1508, 3294 n. II 10; 2002 82]
-[^69]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^70]: Le tavole di mortalità trasversali per la Svizzera (1900–2150) suddivise per anno, sesso ed età sono consultabili in tedesco e francese all’indirizzo www.ust.admin.ch ˃ Trovare statistiche > Cataloghi e banche dati > Dati > Tema: Nascite e decessi 01.04.
-[^71]: Introdotto dal n. I dell’O del 10 set. 2008 (RU 2008 4461). Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 15 nov. 2017 (RU 2017 5631).
-[^72]: Il testo delle Direttive può essere consultato gratuitamente presso l’UFSP, Divisione biomedicina, 3003 Berna. Può inoltre essere ottenuto presso l’Accademia svizzera delle scienze mediche, Laupenstrasse 7, 3001 Berna o all’indirizzo www.samw.ch > Pubblicazioni > Direttive.
-[^73]: Le mod. possono essere consultate alla RU 2007 1961.
+[^38]: Introdotto dal n. I dell’O del 10 set. 2008 (RU 2008 4461). Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^39]: Nuovo testo giusta il n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 306).
+[^40]: Introdotto dal n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 306).
+[^41]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^42]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^43]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^44]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^45]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^46]: Abrogata dal n. I dell’O del 18 ott. 2017, con effetto dal 15 nov. 2017 (RU 2017 5631).
+[^47]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^48]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^49]: Nuovo testo giusta il n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4461).
+[^50]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^51]: Introdotta dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^52]: Introdotta dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^53]: Nuovo testo giusta il n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4461).
+[^54]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^55]: Nuovo testo giusta l’all. 6 n. 1 dell’O del 20 set. 2013 sulle sperimentazioni cliniche, in vigore dal 1° gen. 2014 (RU 2013 3407).
+[^56]: RS 810.305
+[^57]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^58]: Abrogato dall’all. 6 n. 1 dell’O del 20 set. 2013 sulle sperimentazioni cliniche, con effetto dal 1° gen. 2014 (RU 2013 3407).
+[^59]: RS 814.912
+[^60]: Nuovo testo giusta l’all. 6 n. 1 dell’O del 20 set. 2013 sulle sperimentazioni cliniche, in vigore dal 1° gen. 2014 (RU 2013 3407).
+[^61]: Abrogato dall’all. 6 n. 1 dell’O del 20 set. 2013 sulle sperimentazioni cliniche, con effetto dal 1° gen. 2014 (RU 2013 3407).
+[^62]: Abrogato dall’all. 6 n. 1 dell’O del 20 set. 2013 sulle sperimentazioni cliniche, con effetto dal 1° gen. 2014 (RU 2013 3407).
+[^63]: RS 235.1
+[^64]: RS 235.11
+[^65]: Introdotta dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^66]: RS 812.214.5
+[^67]: Introdotta dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^68]: Introdotto dall’all. 6 n. II 3 dell’O del 23 set. 2022 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 585).
+[^69]: Nuovo testo giusta l’all. 6 n. II 3 dell’O del 23 set. 2022 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 585).
+[^70]: Nuovo testo giusta l’all. 6 n. II 3 dell’O del 23 set. 2022 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 585).
+[^71]: RS 810.212.4
+[^72]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
+[^73]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^74]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^75]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^76]: [RU 1996 2309; 1999 1403; 2001 1508, 3294 n. II 10; 2002 82]
+[^77]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^78]: Le tavole di mortalità trasversali per la Svizzera (1900–2150) suddivise per anno, sesso ed età sono consultabili in tedesco e francese all’indirizzo www.ust.admin.ch ˃ Trovare statistiche > Cataloghi e banche dati > Dati > Tema: Nascite e decessi 01.04.
+[^79]: Introdotto dal n. I dell’O del 10 set. 2008 (RU 2008 4461). Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 15 nov. 2017 (RU 2017 5631).
+[^80]: Il testo delle Direttive può essere consultato gratuitamente presso l’UFSP, Divisione biomedicina, 3003 Berna. Può inoltre essere ottenuto presso l’Accademia svizzera delle scienze mediche, Laupenstrasse 7, 3001 Berna o all’indirizzo www.samw.ch > Pubblicazioni > Direttive.
+[^81]: RS 831.201
+[^82]: Le mod. possono essere consultate alla RU 2007 1961.
