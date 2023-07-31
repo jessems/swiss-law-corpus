@@ -3,579 +3,446 @@ jurisdiction: "NW"
 number: "267.1"
 title: "Gesetz über die Ausübung des Anwaltsberufes"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/229586/de"
+version: "2023-08-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/267.1/versions/1296/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12998"
-format: "pdf"
+format: "lexwork"
 ---
 
 267.1
-Gesetz
-über die Ausübung des Anwaltsberufes *
+
+Gesetz<br>über die Ausübung des Anwaltsberufes \*
+
 (Kantonales Anwaltsgesetz, AnwG)
-vom 4. Februar 2004 (Stand 1. Januar 2011)
+
+vom 04.02.2004 (Stand 01.08.2023)
 
 Der Landrat von Nidwalden,
-gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 3
-und 34 des Bundesgesetzes vom 23. Juni 2000 über die Freizügigkeit
-der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA) 1),
+
+gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 3 und 34 des Bundesgesetzes vom 23. Juni 2000 über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA)[^1],
+
 beschliesst:
-1 Allgemeine Bestimmungen
-Art. 1
-
-Gegenstand
 
-Dieses Gesetz vollzieht das Bundesgesetz über die Freizügigkeit der
-Anwältinnen und Anwälte und regelt die Vertretung der Parteien vor den
-Gerichten und den Strafuntersuchungsbehörden, den Erwerb des Anwaltspatentes, die Ausübung des Anwaltsberufes im Kanton sowie die
-Aufsicht über die Anwältinnen und Anwälte.
-1
+# 1 Allgemeine Bestimmungen
 
-Art. 2
+###### Art. 1 Gegenstand
 
-Anwaltskommission
-1. Wahl, Organisation
+<sup>1</sup> Dieses Gesetz vollzieht das Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte und regelt die Vertretung der Parteien vor den Gerichten und den Strafuntersuchungsbehörden, den Erwerb des Anwaltspatentes, die Ausübung des Anwaltsberufes im Kanton sowie die Aufsicht über die Anwältinnen und Anwälte.
 
-Der Regierungsrat wählt die Anwaltskommission mit fünf Mitgliedern,
-in der die Gerichte und die im Kanton registrierten Anwältinnen und Anwälte vertreten sind; er bezeichnet das Präsidium und das Vizepräsidium.
-1
+###### Art. 2 Anwaltskommission 1. Wahl, Organisation
 
-Das Sekretariat wird durch eine Gerichtsschreiberin oder einen Gerichtsschreiber des Obergerichts besorgt.
-2
+<sup>1</sup> Der Regierungsrat wählt die Anwaltskommission mit fünf Mitgliedern, in der die Gerichte und die im Kanton registrierten Anwältinnen und Anwälte vertreten sind; er bezeichnet das Präsidium und das Vizepräsidium.
 
-1)
+<sup>2</sup> Die Anwaltskommission bezeichnet für das Kommissionssekretariat und die Stellvertretung je eine Gerichtsschreiberin oder einen Gerichtsschreiber des Obergerichts. \*
 
-SR 935.61
+###### Art. 3 2. Zuständigkeiten
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Die Anwaltskommission ist die Aufsichtsbehörde über die Anwältinnen und Anwälte gemäss BGFA[^2]. \*
 
-1
+<sup>2</sup> Sie ist insbesondere zuständig für: \*
 
-267.1
-Art. 3
+- 1. die Führung des kantonalen Anwaltsregisters und der öffentlichen Liste gemäss BGFA;
+- 2. die Durchführung von Aufsichts- und Disziplinarverfahren;
+- 3. den Entscheid über die Entbindung vom Berufsgeheimnis;
+- 4. die Durchführung der Anwaltsprüfung;
+- 5. die Erteilung und den Entzug des Anwaltspatentes;
+- 6. die Abnahme der Eignungsprüfung gemäss Art. 31 BGFA;
+- 7. die Führung des Eignungsgespräches gemäss Art. 32 BGFA;
+- 8. den Entscheid über den Registereintrag;
+- 9. die Veranlassung der nach diesem Gesetz oder dem BGFA erforderlichen Veröffentlichungen im Amtsblatt.
 
-2. Zuständigkeiten
+<sup>3</sup> Die Anwaltskommission trifft alle Anordnungen und Verfügungen, die durch die Gesetzgebung nicht einer anderen Instanz zugewiesen werden. \*
 
-Die Anwaltskommission ist die Aufsichtsbehörde im Sinne von Art. 14
-BGFA und hat folgende Aufgaben:
-1.
-Führung des kantonalen Anwaltsregisters und der öffentliche Liste gemäss BGFA;
-2.
-Durchführung und Entscheide in Aufsichts- und Disziplinarverfahren;
-3.
-Befreiung vom Berufsgeheimnis;
-4.
-Erteilung der Praktikantenbewilligung;
-5.
-Abnahme der Anwaltsprüfung und Erteilung des Anwaltspatentes;
-6.
-Abnahme der Eignungsprüfung nach Art. 31 BGFA und Führung
-des Eignungsgespräches nach Art. 32 BGFA;
-7.
-Entscheid über den Registereintrag;
-8.
-Veranlassung der nach diesem Gesetz oder dem BGFA erforderlichen Veröffentlichungen im Amtsblatt;
-9.
-alle weiteren Entscheide im Zusammenhang mit der Aufsicht über
-die Anwältinnen und Anwälte, soweit sie nicht ausdrücklich einer
-anderen Instanz übertragen sind.
-1
+# 2 Berufsausübung \*
 
-2 Parteivertretung
-Art. 4
+###### Art. 4 Anwaltsberuf \*
 
-Recht zur Parteivertretung
-1. Grundsatz
+<sup>1</sup> Den Anwaltsberuf übt aus, wer: \*
 
-Zur vertraglichen Vertretung von Parteien vor den Gerichten und den
-Strafuntersuchungsbehörden des Kantons ist berechtigt, wer im kantonalen Anwaltsregister eingetragen ist oder die Freizügigkeit nach dem
-BGFA geniesst.
-1
+- 1. \* über ein Anwaltspatent verfügt; und
+- 2. \* Personen in Verfahren vor Gericht, anderen Behörden oder gegenüber Dritten vertritt oder in Rechtsfragen berät und dabei unter der Berufsbezeichnung Anwältin oder Anwalt oder einer gleichwertigen Bezeichnung auftritt.
 
-2
+<sup>2</sup> … \*
 
-…*
+<sup>3</sup> Die berufsmässige Parteivertretung beziehungsweise die Verteidigung von Parteien in Zivil-, Straf- und Verwaltungsverfahren richtet sich nach Art. 70 des Gesetzes über die Gerichte und die Justizbehörden (Gerichtsgesetz, GerG)[^3]. \*
 
-Art. 5
+###### Art. 5 Praktikantenbewilligung \*
 
-2. Praktikantenbewilligung
+<sup>1</sup> Personen, die zu Ausbildungszwecken bei einer Anwältin oder einem Anwalt mit Eintrag im kantonalen Anwaltsregister tätig sind und Parteien im Sinne von Art. 70 Abs. 1 oder 2 GerG[^4] vertreten, bedürfen einer Bewilligung des Präsidiums der Anwaltskommission. \*
 
-Personen, die zu Ausbildungszwecken bei einer Anwältin oder einem
-Anwalt mit Eintrag im kantonalen Anwaltsregister tätig sind und Parteien
-vor den Gerichten und den Strafuntersuchungsbehörden vertreten wollen, bedürfen einer Praktikantenbewilligung der Anwaltskommission.
-1
+<sup>2</sup> Die Bewilligung wird erteilt, wenn:
 
-Die Bewilligung wird erteilt, wenn:
-1.
-die Voraussetzungen nach Art. 7 Abs. 1 Buchstabe a und Art. 8
-Abs. 1 Buchstabe a–c BGFA erfüllt sind;
-2
+- 1. \* die Voraussetzungen nach Art. 7 Abs. 3 und Art. 8 Abs. 1 Buchstabe a–c BGFA erfüllt sind;
+- 2. \* sichergestellt ist, dass die Tätigkeit der Praktikantin beziehungsweise des Praktikanten unter der Verantwortung der Anwältin oder des Anwaltes erfolgt.
+- 3. \*
 
-2
+<sup>3</sup> Die Bewilligung gilt für zwei Jahre. Sie kann widerrufen werden, wenn das Verhalten der Praktikantin oder des Praktikanten zu begründeter Beanstandung Anlass gibt. \*
 
-267.1
-2.
-3.
+<sup>4</sup> Ausserkantonale Praktikantenbewilligungen gelten als anerkannt, wenn der jeweilige Kanton Gegenrecht hält. \*
 
-die Gesuchstellerin oder der Gesuchsteller zwei Monate bei der
-verantwortlichen Anwältin beziehungsweise dem Anwalt oder in
-der Rechtspflege tätig war;
-sicher gestellt ist, dass die Tätigkeit der Praktikantin beziehungsweise des Praktikanten unter der Verantwortung der Anwältin
-oder des Anwaltes erfolgt.
+###### Art. 6 Nachweis der Berechtigung
 
-Die Bewilligung gilt für zwei Jahre und kann widerrufen werden, wenn
-das Verhalten der Praktikantin oder des Praktikanten zu begründeter
-Beanstandung Anlass gibt.
-3
+<sup>1</sup> Anwältinnen und Anwälte haben sich auf Verlangen der Gerichte und der Strafuntersuchungsbehörden über ihren Registereintrag gemäss BGFA auszuweisen.
 
-Art. 6
+<sup>2</sup> Die Gerichte und die Strafuntersuchungsbehörden sowie die Anwaltskommission können von dienstleistungserbringenden Anwältinnen und Anwälten aus Mitgliedstaaten der EU verlangen, dass sie ihre Anwaltsqualifikation nachweisen.
 
-Nachweis der Berechtigung
+# 3 Anwaltspatent
 
-Anwältinnen und Anwälte haben sich auf Verlangen der Gerichte und
-der Strafuntersuchungsbehörden über ihren Registereintrag gemäss
-BGFA auszuweisen.
-1
+###### Art. 7 Erwerb, Berufsbezeichnung
 
-Die Gerichte und die Strafuntersuchungsbehörden sowie die Anwaltskommission können von dienstleistungserbringenden Anwältinnen und
-Anwälten aus Mitgliedstaaten der EU verlangen, dass sie ihre Anwaltsqualifikation nachweisen.
-2
+<sup>1</sup> Wer das Anwaltspatent des Kantons erwerben will, hat die Anwaltsprüfung zu bestehen.
 
-3 Anwaltspatent
-Art. 7
+<sup>2</sup> Wer die Prüfung im Kanton bestanden hat, ist berechtigt, die Berufsbezeichnung Rechtsanwältin oder Rechtsanwalt zu verwenden.
 
-Erwerb, Berufsbezeichnung
+###### Art. 8 Anwaltsprüfung 1. Zulassungsvoraussetzungen
 
-Wer das Anwaltspatent des Kantons erwerben will, hat die Anwaltsprüfung zu bestehen.
-1
+<sup>1</sup> Zur Anwaltsprüfung wird zugelassen, wer:
 
-Wer die Prüfung im Kanton bestanden hat, ist berechtigt, die Berufsbezeichnung Rechtsanwältin oder Rechtsanwalt zu verwenden.
-2
+- 1. \* die Voraussetzungen gemäss Art. 7 Abs. 1 lit. a und Art. 8 Abs. 1 lit. a - c BGFA[^5] erfüllt;
+- 2. \* in der Regel vollberuflich während 12 Monaten in der Schweiz bei einer oder einem im kantonalen Anwaltsregister nach dem BGFA eingetragenen Anwältin oder Anwalt oder in der Rechtspflege praktisch tätig war; und
+- 3. \* das schweizerische Bürgerrecht besitzt oder rechtmässig in der Schweiz Wohnsitz hat und zur selbständigen Erwerbstätigkeit berechtigt ist.
 
-Art. 8
+<sup>2</sup> Die praktische Tätigkeit gemäss Abs. 1 Ziff. 2 ist mindestens sechs Monate bei einer Anwältin oder einem Anwalt sowie mindestens sechs Monate im Kanton auszuüben. \*
 
-Anwaltsprüfung
-1. Zulassungsvoraussetzungen
+<sup>3–4</sup> … \*
 
-Zur Anwaltsprüfung wird zugelassen, wer:
-1.
-die Voraussetzungen nach Art. 7 Abs.1 Buchstabe a und Art. 8
-Abs. 1 Buchstabe a–c BGFA erfüllt;
-2.
-hauptberuflich während achtzehn Monaten in der Schweiz bei einer oder einem im Anwaltsregister nach BGFA eingetragenen Anwältin oder Anwalt oder in der Rechtspflege praktisch tätig war,
-und
-3.
-vor der Einreichung des Gesuches mindestens ein Jahr ununterbrochen Wohnsitz im Kanton hatte.
-1
+###### Art. 9 2. Inhalt, Umfang
 
-3
+<sup>1</sup> Die Kandidatin oder der Kandidat hat sich bei der Anwaltsprüfung über die zur Ausübung des Anwaltsberufes erforderlichen juristischen Kenntnisse auszuweisen. \*
 
-267.1
-Von der praktischen Tätigkeit gemäss Abs. 1 Ziffer 2 sind mindestens
-sechs Monate bei einer Anwältin oder einem Anwalt auszuüben.
-2
+<sup>2</sup> Die Anwaltsprüfung besteht aus einer schriftlichen und einer mündlichen Prüfung. \*
 
-Auf die Erfüllung des Wohnsitzerfordernisses gemäss Abs. 1 Ziffer 3
-wird verzichtet, wenn die Kandidatin oder der Kandidat während mindestens zwölf Monaten eine praktische Tätigkeit im Sinne von Abs. 1
-Ziffer 2 im Kanton ausübte.
-3
+###### Art. 10 3. Bewertung
 
-Zur mündlichen Prüfung wird nur zugelassen, wer die schriftliche Prüfung bestanden hat.
-4
+<sup>1</sup> Die Anwaltskommission bewertet die schriftliche und die mündliche Prüfung je mit „bestanden“ oder „nicht bestanden“. \*
 
-Art. 9
+<sup>2</sup> Wird die schriftliche Prüfung nicht bestanden, gilt die Anwaltsprüfung als nicht bestanden. Zur mündlichen Prüfung wird zugelassen, wer die schriftliche Prüfung bestanden hat. \*
 
-2. Inhalt, Umfang
+<sup>3</sup> Die Anwaltsprüfung ist bestanden, wenn die schriftliche und die mündliche Prüfung mit „bestanden“ bewertet sind. \*
 
-Die Prüfung besteht mindestens aus zwei schriftlichen und einem
-mündlichen Teil. Sie ist auf die anwaltliche Tätigkeit ausgerichtet.
-1
+###### Art. 11 4. Wiederholung
 
-Die Kandidatin oder der Kandidat hat sich bei der Prüfung über die zur
-Ausübung des Anwaltsberufes erforderlichen juristischen Kenntnisse
-auszuweisen.
-2
+<sup>1</sup> Die Kandidatin oder der Kandidat kann die nicht bestandene mündliche Prüfung binnen eines Jahres einmal wiederholen. \*
 
-Art. 10
+<sup>2</sup> Eine nicht bestandene Anwaltsprüfung kann wiederholt werden. \*
 
-3. Bewertung
+<sup>3</sup> … \*
 
-Die Prüfungsteile werden mit «bestanden» oder mit «nicht bestanden»
-bewertet.
-1
+###### Art. 12 5. Anwaltspatent, Veröffentlichung
 
-Die Anwaltsprüfung ist bestanden, wenn alle Teile mit bestanden bewertet sind.
-2
+<sup>1</sup> Nach bestandener Prüfung stellt die Anwaltskommission das Anwaltspatent aus.
 
-Art. 11
-1
+<sup>2</sup> Die Erteilung des Anwaltspatentes ist im Amtsblatt zu veröffentlichen.
 
-4. Wiederholung
+###### Art. 13 6. Gebühren
 
-Jeder nicht bestandene Prüfungsteil kann zwei Mal wiederholt werden.
+<sup>1</sup> Für die Durchführung der Anwaltsprüfung werden Gebühren erhoben. Sie sind im Voraus zu entrichten.
 
-Ein bestandener Prüfungsteil wird während drei Jahren an die Anwaltsprüfung angerechnet.
-2
+<sup>2</sup> Wiederholungen sind gebührenpflichtig. \*
 
-Das Nichtbestehen der Anwaltsprüfung in einem anderen Kanton wird
-angerechnet.
-3
+###### Art. 13a \* Verlust 1. Verzicht
 
-Art. 12
+<sup>1</sup> Die Inhaberin oder der Inhaber des Anwaltspatentes kann gegenüber der Anwaltskommission schriftlich erklären, auf das Anwaltspatent zu verzichten.
 
-5. Anwaltspatent, Veröffentlichung
+<sup>2</sup> Die Anwaltskommission verweigert die Entgegennahme des Verzichts, wenn ein befristetes oder dauerndes Berufsausübungsverbot gemäss BGFA[^6] droht.
 
-Nach bestandener Prüfung stellt die Anwaltskommission das Anwaltspatent aus.
-1
+###### Art. 13b \* 2. Entzug
 
-2
+<sup>1</sup> Die Anwaltskommission entzieht der Inhaberin oder dem Inhaber das Anwaltspatent, wenn:
 
-Die Erteilung des Anwaltspatentes ist im Amtsblatt zu veröffentlichen.
+- 1. die persönlichen Voraussetzungen gemäss Art. 8 BGFA[^7] nicht mehr erfüllt sind; oder
+- 2 gegenüber der Inhaberin oder dem Inhaber ein befristetes oder dauerndes Berufsausübungsverbot gemäss BGFA ausgesprochen worden ist.
 
-Art. 13
+###### Art. 13c \* Wiedererteilung
 
-6. Gebühren
+<sup>1</sup> Die Anwaltskommission kann das Anwaltspatent im Falle eines Verzichts wiedererteilen, wenn die persönlichen Voraussetzungen gemäss Art. 8 BGFA[^8] erfüllt sind.
 
-Für die Durchführung der Anwaltsprüfung werden Gebühren erhoben.
-Sie sind im Voraus zu entrichten.
-1
+<sup>2</sup> Sie kann die vollständige oder teilweise Wiederholung der Anwaltsprüfung verlangen, wenn Zweifel über die fachlichen Fähigkeiten für das Anwaltspatent bestehen.
 
-4
+###### Art. 13d \* Verfahren bei Tod oder Handlungsunfähigkeit
 
-267.1
-2
+<sup>1</sup> Anwältinnen und Anwälte haben für den Fall ihres Todes oder ihrer dauernden Handlungsunfähigkeit vorbereitende Handlungen zu treffen, damit laufende Aufträge in diesen Fällen fortgeführt werden können.
 
-Die Wiederholung der Prüfung ist gebührenpflichtig.
+<sup>2</sup> Wurden keine vorbereitenden Handlungen getroffen und kann die Geschäftstätigkeit nicht mittels Substitution weitergeführt werden, beauftragt die Anwaltskommission eine Anwältin oder einen Anwalt, im Interesse der Klientschaft sowie unter Wahrung des Berufsgeheimnisses die laufenden Aufträge vorzunehmen und die Kanzlei abzuwickeln. Die Anwältin oder der Anwalt handelt in eigener Verantwortung, aber auf Rechnung und Kosten der abzuwickelnden Anwaltskanzlei.
 
-4 Anwaltsregister und öffentliche Liste
-Art. 14
+# 4 Anwaltsregister und öffentliche Liste
 
-Registerführung
+###### Art. 14 Registerführung
 
-Die Anwaltskommission führt das Anwaltsregister gemäss Art. 5 BGFA
-und die öffentliche Liste gemäss Art. 28 BGFA.
-1
+<sup>1</sup> Die Anwaltskommission führt das Anwaltsregister gemäss Art. 5 BGFA und die öffentliche Liste gemäss Art. 28 BGFA.
 
-Die erforderlichen Belege für den Nachweis der persönlichen Voraussetzungen nach Art. 8 BGFA dürfen im Zeitpunkt der Einreichung nicht
-älter als drei Monate sein.
-2
+<sup>2</sup> Die erforderlichen Belege für den Nachweis der persönlichen Voraussetzungen nach Art. 8 BGFA dürfen im Zeitpunkt der Einreichung nicht älter als drei Monate sein.
 
-Art. 15
+###### Art. 15 Veröffentlichung
 
-Veröffentlichung
+<sup>1</sup> Die Eintragung im Anwaltsregister ist gestützt auf Art. 6 BGFA[^9] im Amtsblatt zu veröffentlichen. \*
 
-Der Eintrag und die Löschung im Anwaltsregister oder in der öffentlichen Liste sind im Amtsblatt zu veröffentlichen.
-1
+###### Art. 16 Meldepflicht
 
-Art. 16
+<sup>1</sup> Kantonale und kommunale Gerichts- und Verwaltungsbehörden melden der Anwaltskommission unverzüglich Vorfälle: \*
 
-Meldepflicht
+- 1. \* die den Verdacht begründen, dass eine Anwältin oder ein Anwalt gegen Berufsregeln oder andere Bestimmungen dieses Gesetzes oder des BGFA[^10] verstossen hat; oder
+- 2. \* welche die Löschung im Anwaltsregister, in der Liste gemäss Art. 28 BGFA oder im Anwaltsverzeichnis beziehungsweise der Entzug des Anwaltspatentes nach sich ziehen können.
 
-Wird ein Verlustschein, lautend auf eine Anwältin oder einen Anwalt
-ausgestellt, hat dies das Konkurs- und Betreibungsamt der Anwaltskommission unverzüglich zu melden.
-1
+<sup>2</sup> Das Konkurs- und Betreibungsamt meldet der Anwaltskommission unverzüglich, wenn ein Verlustschein auf eine Anwältin oder einen Anwalt ausgestellt wird. \*
 
-Wird gegen eine Anwältin oder einen Anwalt eine Strafuntersuchung
-wegen eines Verbrechens oder eines vorsätzlichen Vergehens eröffnet,
-haben dies die Strafuntersuchungsbehörden der Anwaltskommission
-unverzüglich zu melden.
-2
+<sup>3</sup> Die Staatsanwaltschaft meldet der Anwaltskommission unverzüglich, wenn gegen eine Anwältin oder einen Anwalt eine Strafverfolgung wegen eines Verbrechens oder eines vorsätzlichen Vergehens eröffnet wird. Sie teilt der Anwaltskommission auch den rechtskräftigen Endentscheid dieses Strafverfahrens mit. \*
 
-3
+<sup>4</sup> Im Übrigen gilt die Meldepflicht gemäss Art. 15 BGFA. \*
 
-Im Übrigen gilt die Meldepflicht gemäss Art. 15 BGFA.
+# 5 Berufsregeln, Aufsicht und Disziplinarrecht
 
-5 Berufsregeln, Aufsicht und Disziplinarrecht
-Art. 17
+###### Art. 17 Grundsatz
 
-Grundsatz
+<sup>1</sup> Ungeachtet eines Eintrages im Anwaltsregister beziehungsweise in der öffentlichen Liste gelten für die selbstständigen und unabhängigen Anwältinnen und Anwälte die Berufsregeln nach Art. 12 und das Berufsgeheimnis nach Art. 13 BGFA; sie unterstehen der Aufsicht und dem Disziplinarrecht.
 
-Ungeachtet eines Eintrages im Anwaltsregister beziehungsweise in
-der öffentlichen Liste gelten für die selbstständigen und unabhängigen
-Anwältinnen und Anwälte die Berufsregeln nach Art. 12 und das Berufsgeheimnis nach Art. 13 BGFA; sie unterstehen der Aufsicht und dem
-Disziplinarrecht.
-1
+###### Art. 18 Aufsicht
 
-Art. 18
+<sup>1</sup> Die Anwaltskommission kann verbindliche Weisungen erteilen und Disziplinarmassnahmen verfügen.
 
-Aufsicht
+<sup>2</sup> Sie kann von Amtes wegen prüfen, ob eine Anwältin oder ein Anwalt die persönlichen Voraussetzungen gemäss Art. 8 BGFA erfüllt.
 
-Die Anwaltskommission kann verbindliche Weisungen erteilen und
-Disziplinarmassnahmen verfügen.
-1
+###### Art. 19 Disziplinarverfahren 1. Grundsätze
 
-5
+<sup>1</sup> Für das Verfahren, die Massnahmen, die Verjährung und die Löschung von Disziplinarmassnahmen gelten die Vorschriften des BGFA sowie der Gesetzgebung über die Verwaltungsrechtspflege[^11].
 
-267.1
-Sie kann von Amtes wegen prüfen, ob eine Anwältin oder ein Anwalt
-die persönlichen Voraussetzungen gemäss Art. 8 BGFA erfüllt.
-2
+<sup>2</sup> Die Anordnung eines befristeten oder dauernden Berufsausübungsverbotes gemäss Art. 17 Abs. 1 Buchstabe d und e BGFA ist im Amtsblatt zu veröffentlichen.
 
-Art. 19
+###### Art. 20 2. Einleitung
 
-Disziplinarverfahren
-1. Grundsätze
+<sup>1</sup> Die Anwaltskommission leitet das Disziplinarverfahren von Amtes wegen oder aufgrund einer Anzeige ein.
 
-Für das Verfahren, die Massnahmen, die Verjährung und die Löschung von Disziplinarmassnahmen gelten die Vorschriften des BGFA
-sowie der Gesetzgebung über die Verwaltungsrechtspflege 2).
-1
+<sup>2</sup> Sie kann von der Eröffnung eines Verfahrens absehen, sofern sie die Vorwürfe als offensichtlich unbegründet erachtet.
 
-Die Anordnung eines befristeten oder dauernden Berufsausübungsverbotes gemäss Art. 17 Abs. 1 Buchstabe d und e BGFA ist im Amtsblatt
-zu veröffentlichen.
-2
+# 6 Amtliche Kosten
 
-Art. 20
+###### Art. 21 Grundsatz
 
-2. Einleitung
+<sup>1</sup> Für sämtliche Amtshandlungen im Zusammenhang mit dem Vollzug dieses Gesetzes, insbesondere für Einspracheverfahren, werden amtliche Kosten erhoben. \*
 
-Die Anwaltskommission leitet das Disziplinarverfahren von Amtes wegen oder aufgrund einer Anzeige ein.
-1
+<sup>2</sup> Der Regierungsrat regelt die Gebühren.
 
-Sie kann von der Eröffnung eines Verfahrens absehen, sofern sie die
-Vorwürfe als offensichtlich unbegründet erachtet.
-2
+###### Art. 22 Kostentragung
 
-6 Amtliche Kosten
-Art. 21
+<sup>1</sup> Wer Anlass zu einer Amtshandlung oder einem Verfahren gibt, trägt unter Vorbehalt von Absatz 2 die Kosten.
 
-Grundsatz
+<sup>2</sup> Im Disziplinarverfahren richtet sich die Kostentragung nach Art. 426–428 der Schweizerischen Strafprozessordnung (StPO)[^12]. \*
 
-Für sämtliche Amtshandlungen im Zusammenhang mit dem Vollzug
-dieses Gesetzes, insbesondere für das Einspracheverfahren betreffend
-den Registereintrag, werden amtliche Kosten erhoben.
-1
+# 7 Rechtsschutz- und Strafbestimmungen \*
 
-2
+###### Art. 23 Einsprache
 
-Der Regierungsrat regelt die Gebühren.
+<sup>1</sup> Gegen Verfügungen kann Einsprache erhoben werden. \*
 
-Art. 22
+<sup>2</sup> Gegen Einspracheentscheide kann Beschwerde beim Verwaltungsgericht erhoben werden. Bei Beschwerden gegen Prüfungsentscheide steht dem Verwaltungsgericht keine Ermessenskontrolle zu. \*
 
-Kostentragung
+###### Art. 24 Strafbestimmungen \*
 
-Wer Anlass zu einer Amtshandlung oder einem Verfahren gibt, trägt
-unter Vorbehalt von Absatz 2 die Kosten.
-1
+<sup>1</sup> Mit Busse bis zu 20’000 Franken wird bestraft, wer: \*
 
-Im Disziplinarverfahren richtet sich die Kostentragung nach Art. 426–
-428 der Schweizerischen Strafprozessordnung (StPO)3). *
-2
+- 1. \* die Tätigkeit einer Anwältin oder eines Anwalts ausübt, ohne dazu berechtigt zu sein;
+- 2. \* unter der Berufsbezeichnung Anwältin oder Anwalt oder unter einer gleichwertigen Bezeichnung auftritt, ohne ein Anwaltspatent zu besitzen oder zur Führung dieser Berufsbezeichnung gemäss Art. 11 und 33 BGFA[^13] berechtigt zu sein;
+- 3. \* eine andere anwaltliche Berufsbezeichnung führt, ohne gemäss Art. 11, 24, 27 Abs. 2 und 33 BGFA dazu berechtigt zu sein;
+- 4. \* sich im Geschäftsverkehr fälschlicherweise als im Anwaltsregister eingetragen bezeichnet.
 
-2)
-3)
+<sup>2</sup> … \*
 
-6
+# 8 Übergangs- und Schlussbestimmungen
 
-NG 265.1
-SR 312.0
+###### Art. 25 Vollzug
 
-267.1
-7 Rechtsschutz
-Art. 23
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen sowie Vorschriften über:
 
-Einsprache
+- 1. den Inhalt und die Durchführung der Anwaltsprüfung;
+- 2. den Inhalt und die Durchführung der Eignungsprüfung nach Art. 31 BGFA sowie des Eignungsgespräches nach Art. 32 BGFA;
+- 3. die Höhe der Gebühren.
 
-Gegen die Verfügung der Anwaltskommission betreffend den Eintrag
-oder die Löschung im kantonalen Anwaltsregister kann binnen 20 Tagen nach erfolgter Zustellung bei der Anwaltskommission Einsprache
-eingereicht werden.
-1
+###### Art. 26 Übergangsbestimmungen
 
-Art. 24
+<sup>1</sup> Die vor Inkrafttreten dieses Gesetzes erteilten Anwaltspatente behalten ihre Gültigkeit.
 
-Verwaltungsgerichtsbeschwerde
+<sup>2</sup> Anwältinnen und Anwälte, die am 1. Juni 2002 über eine kantonale Berufsausübungsbewilligung verfügen und im Kanton eine Kanzlei führen, werden ohne Erhebung von Gebühren und in einem vereinfachten Verfahren in das Anwaltsregister eingetragen. Die Anwaltskommission regelt das Verfahren.
 
-Gegen den Einspracheentscheid der Anwaltskommission und jeden
-anderen, in Anwendung des BGFA oder dieses Gesetzes ergangenen
-Entscheid, kann binnen 20 Tagen nach erfolgter Zustellung Beschwerde
-beim Verwaltungsgericht eingereicht werden.
-1
+<sup>3</sup> Anwältinnen und Anwälte, die nicht im kantonalen Anwaltsregister eingetragen sind, keine Freizügigkeit geniessen und im Zeitpunkt des Inkrafttretens dieses Gesetzes eine Partei in einem gerichtlichen Verfahren vertreten, dürfen die Vertretung bis zum Entscheid oder Urteil der betreffenden Instanz weiterführen.
 
-Bei Beschwerden gegen Prüfungsentscheide steht dem Verwaltungsgericht keine Ermessenskontrolle zu.
-2
+###### Art. 27 Änderung bisherigen Rechts 1. Gerichtsgesetz
 
-8 Übergangs- und Schlussbestimmungen
-Art. 25
+<sup>1</sup> Das Gesetz vom 28. April 1968 über die Organisation und das Verfahren der Gerichte (Gerichtsgesetz)[^14] wird wie folgt geändert: …
 
-Vollzug
+###### Art. 28 2. Zivilprozessordnung
 
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen sowie Vorschriften über:
-1.
-den Inhalt und die Durchführung der Anwaltsprüfung;
-2.
-den Inhalt und die Durchführung der Eignungsprüfung nach Art.
-31 BGFA sowie des Eignungsgespräches nach Art. 32 BGFA;
-3.
-die Höhe der Gebühren.
-1
+<sup>1</sup> Das Gesetz vom 20. Oktober 1999 über den Zivilprozess (Zivilprozessordung)[^15] wird wie folgt geändert: …
 
-Art. 26
+###### Art. 29 Aufhebung bisherigen Rechts
 
-Übergangsbestimmungen
+<sup>1</sup> Die Verordnung vom 8. April 1972 über die vertragliche Vertretung der Parteien vor den Gerichten (Anwaltsverordnung)[^16] wird aufgehoben.
 
-Die vor Inkrafttreten dieses Gesetzes erteilten Anwaltspatente behalten ihre Gültigkeit.
-1
+###### Art. 30 Inkrafttreten
 
-Anwältinnen und Anwälte, die am 1. Juni 2002 über eine kantonale Berufsausübungsbewilligung verfügen und im Kanton eine Kanzlei führen,
-werden ohne Erhebung von Gebühren und in einem vereinfachten Verfahren in das Anwaltsregister eingetragen. Die Anwaltskommission regelt das Verfahren.
-2
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-7
-
-267.1
-Anwältinnen und Anwälte, die nicht im kantonalen Anwaltsregister eingetragen sind, keine Freizügigkeit geniessen und im Zeitpunkt des Inkrafttretens dieses Gesetzes eine Partei in einem gerichtlichen Verfahren vertreten, dürfen die Vertretung bis zum Entscheid oder Urteil der
-betreffenden Instanz weiterführen.
-3
-
-Art. 27
-
-Änderung bisherigen Rechts
-1. Gerichtsgesetz
-
-Das Gesetz vom 28. April 1968 über die Organisation und das Verfahren der Gerichte (Gerichtsgesetz)4) wird wie folgt geändert: …
-1
-
-Art. 28
-
-2. Zivilprozessordnung
-
-Das Gesetz vom 20. Oktober 1999 über den Zivilprozess (Zivilprozessordung)5) wird wie folgt geändert: …
-1
-
-Art. 29
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 8. April 1972 über die vertragliche Vertretung der
-Parteien vor den Gerichten (Anwaltsverordnung)6) wird aufgehoben.
-1
-
-Art. 30
-
-Inkrafttreten
-
-1
-
-Dieses Gesetz untersteht dem fakultativen Referendum.
-
-2
-
-Der Regierungsrat legt den Zeitpunkt des Inkrafttretens7) fest.
-
-NG 261.1
-NG 262.1
-6)
-A 1972, 519, 981
-7)
-Datum des Inkrafttretens: 1. Dezember 2004
-4)
-5)
-
-8
-
-267.1
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-04.02.2004
-
-01.12.2004
-
-Erlass
-
-Erstfassung
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens[^17] fest.
 
 A 2004, 245, 2035
 
-09.06.2010
+# Änderungstabelle - Nach Beschluss
 
-01.01.2011
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 04.02.2004 | 01.12.2004 | Erlass | Erstfassung | A 2004, 245, 2035 |
+| 09.06.2010 | 01.01.2011 | Erlasstitel | geändert | A 2010, 1031, 1575 |
+| 09.06.2010 | 01.01.2011 | Art. 4 Abs. 2 | aufgehoben | A 2010, 1031, 1575 |
+| 09.06.2010 | 01.01.2011 | Art. 22 Abs. 2 | geändert | A 2010, 1031, 1575 |
+| 29.03.2023 | 01.08.2023 | Art. 2 Abs. 2 | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 3 Abs. 1 | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 3 Abs. 1, 1. | aufgehoben | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 3 Abs. 1, 2. | aufgehoben | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 3 Abs. 1, 3. | aufgehoben | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 3 Abs. 1, 4. | aufgehoben | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 3 Abs. 1, 5. | aufgehoben | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 3 Abs. 1, 6. | aufgehoben | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 3 Abs. 1, 7. | aufgehoben | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 3 Abs. 1, 8. | aufgehoben | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 3 Abs. 1, 9. | aufgehoben | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 3 Abs. 2 | eingefügt | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 3 Abs. 3 | eingefügt | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Titel 2 | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 4 | Titel geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 4 Abs. 1 | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 4 Abs. 1, 1. | eingefügt | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 4 Abs. 1, 2. | eingefügt | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 4 Abs. 3 | eingefügt | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 5 | Titel geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 5 Abs. 1 | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 5 Abs. 2, 1. | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 5 Abs. 2, 2. | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 5 Abs. 2, 3. | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 5 Abs. 3 | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 5 Abs. 4 | eingefügt | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 8 Abs. 1, 1. | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 8 Abs. 1, 2. | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 8 Abs. 1, 3. | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 8 Abs. 2 | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 8 Abs. 3 | aufgehoben | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 8 Abs. 4 | aufgehoben | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 9 Abs. 1 | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 9 Abs. 2 | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 10 Abs. 1 | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 10 Abs. 2 | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 10 Abs. 3 | eingefügt | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 11 Abs. 1 | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 11 Abs. 2 | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 11 Abs. 3 | aufgehoben | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 13 Abs. 2 | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 13a | eingefügt | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 13b | eingefügt | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 13c | eingefügt | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 13d | eingefügt | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 15 Abs. 1 | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 16 Abs. 1 | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 16 Abs. 1, 1. | eingefügt | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 16 Abs. 1, 2. | eingefügt | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 16 Abs. 2 | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 16 Abs. 3 | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 16 Abs. 4 | eingefügt | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 21 Abs. 1 | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Titel 7 | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 23 Abs. 1 | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 23 Abs. 2 | eingefügt | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 24 | Titel geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 24 Abs. 1 | geändert | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 24 Abs. 1, 1. | eingefügt | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 24 Abs. 1, 2. | eingefügt | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 24 Abs. 1, 3. | eingefügt | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 24 Abs. 1, 4. | eingefügt | 2023-025 |
+| 29.03.2023 | 01.08.2023 | Art. 24 Abs. 2 | aufgehoben | 2023-025 |
 
-Erlasstitel
+# Änderungstabelle - Nach Artikel
 
-geändert
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 04.02.2004 | 01.12.2004 | Erstfassung | A 2004, 245, 2035 |
+| Erlasstitel | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1031, 1575 |
+| Art. 2 Abs. 2 | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
+| Art. 3 Abs. 1 | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
+| Art. 3 Abs. 1, 1. | 29.03.2023 | 01.08.2023 | aufgehoben | 2023-025 |
+| Art. 3 Abs. 1, 2. | 29.03.2023 | 01.08.2023 | aufgehoben | 2023-025 |
+| Art. 3 Abs. 1, 3. | 29.03.2023 | 01.08.2023 | aufgehoben | 2023-025 |
+| Art. 3 Abs. 1, 4. | 29.03.2023 | 01.08.2023 | aufgehoben | 2023-025 |
+| Art. 3 Abs. 1, 5. | 29.03.2023 | 01.08.2023 | aufgehoben | 2023-025 |
+| Art. 3 Abs. 1, 6. | 29.03.2023 | 01.08.2023 | aufgehoben | 2023-025 |
+| Art. 3 Abs. 1, 7. | 29.03.2023 | 01.08.2023 | aufgehoben | 2023-025 |
+| Art. 3 Abs. 1, 8. | 29.03.2023 | 01.08.2023 | aufgehoben | 2023-025 |
+| Art. 3 Abs. 1, 9. | 29.03.2023 | 01.08.2023 | aufgehoben | 2023-025 |
+| Art. 3 Abs. 2 | 29.03.2023 | 01.08.2023 | eingefügt | 2023-025 |
+| Art. 3 Abs. 3 | 29.03.2023 | 01.08.2023 | eingefügt | 2023-025 |
+| Titel 2 | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
+| Art. 4 | 29.03.2023 | 01.08.2023 | Titel geändert | 2023-025 |
+| Art. 4 Abs. 1 | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
+| Art. 4 Abs. 1, 1. | 29.03.2023 | 01.08.2023 | eingefügt | 2023-025 |
+| Art. 4 Abs. 1, 2. | 29.03.2023 | 01.08.2023 | eingefügt | 2023-025 |
+| Art. 4 Abs. 2 | 09.06.2010 | 01.01.2011 | aufgehoben | A 2010, 1031, 1575 |
+| Art. 4 Abs. 3 | 29.03.2023 | 01.08.2023 | eingefügt | 2023-025 |
+| Art. 5 | 29.03.2023 | 01.08.2023 | Titel geändert | 2023-025 |
+| Art. 5 Abs. 1 | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
+| Art. 5 Abs. 2, 1. | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
+| Art. 5 Abs. 2, 2. | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
+| Art. 5 Abs. 2, 3. | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
+| Art. 5 Abs. 3 | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
+| Art. 5 Abs. 4 | 29.03.2023 | 01.08.2023 | eingefügt | 2023-025 |
+| Art. 8 Abs. 1, 1. | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
+| Art. 8 Abs. 1, 2. | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
+| Art. 8 Abs. 1, 3. | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
+| Art. 8 Abs. 2 | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
+| Art. 8 Abs. 3 | 29.03.2023 | 01.08.2023 | aufgehoben | 2023-025 |
+| Art. 8 Abs. 4 | 29.03.2023 | 01.08.2023 | aufgehoben | 2023-025 |
+| Art. 9 Abs. 1 | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
+| Art. 9 Abs. 2 | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
+| Art. 10 Abs. 1 | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
+| Art. 10 Abs. 2 | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
+| Art. 10 Abs. 3 | 29.03.2023 | 01.08.2023 | eingefügt | 2023-025 |
+| Art. 11 Abs. 1 | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
+| Art. 11 Abs. 2 | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
+| Art. 11 Abs. 3 | 29.03.2023 | 01.08.2023 | aufgehoben | 2023-025 |
+| Art. 13 Abs. 2 | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
+| Art. 13a | 29.03.2023 | 01.08.2023 | eingefügt | 2023-025 |
+| Art. 13b | 29.03.2023 | 01.08.2023 | eingefügt | 2023-025 |
+| Art. 13c | 29.03.2023 | 01.08.2023 | eingefügt | 2023-025 |
+| Art. 13d | 29.03.2023 | 01.08.2023 | eingefügt | 2023-025 |
+| Art. 15 Abs. 1 | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
+| Art. 16 Abs. 1 | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
+| Art. 16 Abs. 1, 1. | 29.03.2023 | 01.08.2023 | eingefügt | 2023-025 |
+| Art. 16 Abs. 1, 2. | 29.03.2023 | 01.08.2023 | eingefügt | 2023-025 |
+| Art. 16 Abs. 2 | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
+| Art. 16 Abs. 3 | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
+| Art. 16 Abs. 4 | 29.03.2023 | 01.08.2023 | eingefügt | 2023-025 |
+| Art. 21 Abs. 1 | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
+| Art. 22 Abs. 2 | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1031, 1575 |
+| Titel 7 | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
+| Art. 23 Abs. 1 | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
+| Art. 23 Abs. 2 | 29.03.2023 | 01.08.2023 | eingefügt | 2023-025 |
+| Art. 24 | 29.03.2023 | 01.08.2023 | Titel geändert | 2023-025 |
+| Art. 24 Abs. 1 | 29.03.2023 | 01.08.2023 | geändert | 2023-025 |
+| Art. 24 Abs. 1, 1. | 29.03.2023 | 01.08.2023 | eingefügt | 2023-025 |
+| Art. 24 Abs. 1, 2. | 29.03.2023 | 01.08.2023 | eingefügt | 2023-025 |
+| Art. 24 Abs. 1, 3. | 29.03.2023 | 01.08.2023 | eingefügt | 2023-025 |
+| Art. 24 Abs. 1, 4. | 29.03.2023 | 01.08.2023 | eingefügt | 2023-025 |
+| Art. 24 Abs. 2 | 29.03.2023 | 01.08.2023 | aufgehoben | 2023-025 |
 
-A 2010, 1031, 1575
-
-09.06.2010
-
-01.01.2011
-
-Art. 4 Abs. 2
-
-aufgehoben
-
-A 2010, 1031, 1575
-
-09.06.2010
-
-01.01.2011
-
-Art. 22 Abs. 2
-
-geändert
-
-A 2010, 1031, 1575
-
-9
-
-267.1
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-04.02.2004
-
-01.12.2004
-
-Erstfassung
-
-A 2004, 245, 2035
-
-Erlasstitel
-
-09.06.2010
-
-01.01.2011
-
-geändert
-
-A 2010, 1031, 1575
-
-Art. 4 Abs. 2
-
-09.06.2010
-
-01.01.2011
-
-aufgehoben
-
-A 2010, 1031, 1575
-
-Art. 22 Abs. 2
-
-09.06.2010
-
-01.01.2011
-
-geändert
-
-A 2010, 1031, 1575
-
-10
+[^1]: SR 935.61
+[^2]: SR 935.61
+[^3]: NG 261.1
+[^4]: NG 261.1
+[^5]: SR 935.61
+[^6]: SR 935.61
+[^7]: SR 935.61
+[^8]: SR 935.61
+[^9]: SR 935.61
+[^10]: SR 935.61
+[^11]: NG 265.1
+[^12]: SR 312.0
+[^13]: SR 935.61
+[^14]: NG 261.1
+[^15]: NG 262.1
+[^16]: A 1972, 519, 981
+[^17]: Datum des Inkrafttretens: 1. Dezember 2004
