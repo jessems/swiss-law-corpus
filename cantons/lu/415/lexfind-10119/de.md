@@ -1,27 +1,29 @@
 ---
 jurisdiction: "LU"
 number: "415"
-title: "Verordnung über die kommunalen Musikschulen"
+title: "Verordnung über die kommunalen Musikschulen und die ausserschulische musikalische Talentförderung"
 lang: "de"
-version: "2020-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/415/versions/3610/show_as_json"
+version: "2023-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/415/versions/4100/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10119"
 format: "lexwork"
 ---
 
 415
 
-Verordnung<br>über die kommunalen Musikschulen
+Verordnung<br>über die kommunalen Musikschulen und die ausserschulische musikalische Talentförderung \*
 
-vom 27.04.2010 (Stand 01.08.2020)
+vom 27.04.2010 (Stand 01.08.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 56 Absatz 5 des Gesetzes über die Volksschulbildung vom 22. März 1999[^1],
+gestützt auf die §§ 56 Absatz 5 und 58 Absatz 3 des Gesetzes über die Volksschulbildung vom 22. März 1999[^1],
 
-auf Antrag des Bildungs- und Kulturdepartementes,
+auf Antrag des Bildungs- und Kulturdepartementes, \*
 
 beschliesst:
+
+# 1 Kommunale Musikschulen \*
 
 ###### § 1 Kommunale Organisation
 
@@ -63,13 +65,38 @@ beschliesst:
 - b. Mitwirkung bei der Erarbeitung des Weiterbildungsangebotes für Musikschullehrpersonen,
 - c. Unterstützung der Dienststelle Volksschulbildung bei der Anerkennung der Musikschulen.
 
+# 2 Ausserschulische musikalische Talentförderung \*
+
+###### § 6a \* Förderung musikalischer Talente
+
+<sup>1</sup> Der Kanton fördert im Rahmen der verfügbaren Mittel Kinder und Jugendliche mit überdurchschnittlichem musikalischem Fähigkeits- und Leistungspotenzial mittels Förderbeiträgen und durch die Unterstützung von entsprechenden Angeboten.
+
+<sup>2</sup> Förderbeiträge können an Kinder und Jugendliche ausgerichtet werden, die
+
+- a. aufgrund ihrer musikalischen Begabung als Talent eingestuft werden,
+- b. mindestens 4 und höchstens 25 Jahre alt sind und
+- c. deren Wohnsitz oder, bei schweizerischen Staatsangehörigen im Ausland, der Sitz des Leistungserbringers im Kanton Luzern liegt.
+
+<sup>3</sup> Die Höhe der Beiträge pro Förderstufe richtet sich nach Artikel 11 Absatz 1 der Verordnung des EDI über das Förderungskonzept zum Programm «Junge Talente Musik» vom 15. Juni 2022[^3].
+
+<sup>4</sup> Die Dienststelle Volkschulbildung entscheidet gestützt auf die Empfehlung von Fachexpertinnen und -experten über die Einstufung als musikalisches Talent und die Ausrichtung von Förderbeiträgen. Sie hat weiter folgende Aufgaben:
+
+- a. Erlass einer Weisung über das Verfahren für die Vergabe von Förderbeiträgen und die Unterstützung von Angeboten von Leistungserbringern,
+- b. Bestimmung der Anforderungen an Fachexpertinnen und -experten,
+- c. Durchführung des Verfahrens für die Vergabe von Förderbeiträgen,
+- d. Entscheid über die Unterstützung von Angeboten von Leistungserbringern und Abschluss der Leistungsvereinbarungen,
+- e. Übernahme der Aufgaben der Koordinationsstelle gemäss Artikel 13 der Verordnung des EDI über das Förderungskonzept zum Programm «Junge Talente Musik»[^4],
+- f. Erlass weiterer notwendiger Anordnungen und Weisungen.
+
+<sup>5</sup> Die Dienststelle Volksschulbildung kann die Durchführung des Verfahrens gemäss Absatz 4c ganz oder teilweise Dritten übertragen.
+
 ###### § 7 Übergangsbestimmung
 
-<sup>1</sup> Die Gemeinden haben die kantonalen Vorgaben innert zwei Jahren seit Inkrafttreten dieser Verordnung zu erfüllen.
+<sup>1</sup> … \*
 
 ###### § 8 Inkrafttreten
 
-<sup>1</sup> Die Verordnung tritt am 1. August 2010 in Kraft. Sie ist zu veröffentlichen.
+<sup>1</sup> … \*
 
 G 2010 67
 
@@ -78,8 +105,15 @@ G 2010 67
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 27.04.2010 | 01.08.2010 | Erstfassung | G 2010 67 |
+| Erlasstitel | 06.06.2023 | 01.08.2023 | geändert | G 2023-055 |
+| Ingress | 06.06.2023 | 01.08.2023 | geändert | G 2023-055 |
+| Titel 1 | 06.06.2023 | 01.08.2023 | eingefügt | G 2023-055 |
 | § 5 Abs. 1 | 17.09.2019 | 01.01.2020 | geändert | G 2019-041 |
 | § 5 Abs. 1<sup>bis</sup> | 10.03.2020 | 01.08.2020 | eingefügt | G 2020-017 |
+| Titel 2 | 06.06.2023 | 01.08.2023 | eingefügt | G 2023-055 |
+| § 6a | 06.06.2023 | 01.08.2023 | eingefügt | G 2023-055 |
+| § 7 Abs. 1 | 06.06.2023 | 01.08.2023 | aufgehoben | G 2023-055 |
+| § 8 Abs. 1 | 06.06.2023 | 01.08.2023 | aufgehoben | G 2023-055 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -88,6 +122,15 @@ G 2010 67
 | 27.04.2010 | 01.08.2010 | Erlass | Erstfassung | G 2010 67 |
 | 17.09.2019 | 01.01.2020 | § 5 Abs. 1 | geändert | G 2019-041 |
 | 10.03.2020 | 01.08.2020 | § 5 Abs. 1<sup>bis</sup> | eingefügt | G 2020-017 |
+| 06.06.2023 | 01.08.2023 | Erlasstitel | geändert | G 2023-055 |
+| 06.06.2023 | 01.08.2023 | Ingress | geändert | G 2023-055 |
+| 06.06.2023 | 01.08.2023 | Titel 1 | eingefügt | G 2023-055 |
+| 06.06.2023 | 01.08.2023 | Titel 2 | eingefügt | G 2023-055 |
+| 06.06.2023 | 01.08.2023 | § 6a | eingefügt | G 2023-055 |
+| 06.06.2023 | 01.08.2023 | § 7 Abs. 1 | aufgehoben | G 2023-055 |
+| 06.06.2023 | 01.08.2023 | § 8 Abs. 1 | aufgehoben | G 2023-055 |
 
 [^1]: SRL Nr. 400a
 [^2]: SRL Nr. 75
+[^3]: SR 442.133
+[^4]: SR 442.133
