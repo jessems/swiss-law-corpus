@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.135"
 title: "Aufnahmereglement für die Fachmittelschule"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/77174/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231358/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15472"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 414.135
 Aufnahmereglement für die
 Fachmittelschule
-Vom 7. September 2012 (Stand 1. August 2015)
+Vom 7. September 2012 (Stand 1. August 2023)
 
 Das Departement für Bildung und Kultur
 gestützt auf § 9 Absatz 3 des Mittelschulgesetzes vom 29. Juni 2005 1) und
@@ -127,14 +127,7 @@ Das Amt übt die Aufsicht über das Aufnahmeverfahren aus.
 2
 Für die Durchführung der Aufnahmeprüfung sind folgende Teams zu bilden:
 a)
-ein
-Team
-für
-die
-Leitung
-der
-Aufnahmeprüfung
-(Organisationsteam);
+ein Team für die Leitung der Aufnahmeprüfung (Organisationsteam);
 b)
 ein Team pro Prüfungsfach für die Erstellung der Prüfungsarbeiten
 (Erstellungsteams);
@@ -176,19 +169,17 @@ Die Korrekturteams unterstehen der Leitung des Erstellungsteams des jeweiligen F
 § 16
 Übertritt aus dem kantonalen Gymnasium*
 1
-Wer bei der Anmeldung im ersten Semesterzeugnis des Gymnasiums einer
-solothurnischen Mittelschule definitiv promoviert ist, wird ohne weiteres
-Verfahren in die Fachmittelschule aufgenommen.*
+Wer bei der Anmeldung im ersten Semesterzeugnis des Gymnasiums einer solothurnischen Mittelschule definitiv promoviert ist, wird ohne weiteres Verfahren in die Fachmittelschule aufgenommen.*
 2
-Wer bei der Anmeldung im ersten Semesterzeugnis des Gymnasiums einer
-solothurnischen Mittelschule provisorisch promoviert ist, absolviert die
+Wer bei der Anmeldung im ersten Semesterzeugnis des Gymnasiums einer solothurnischen Mittelschule provisorisch promoviert ist, absolviert die
 Aufnahmeprüfung.*
 3
 
 414.135
 § 17
 
-Übertritt aus anderen schweizerischen Schulen oder ausländischen Schulen*
+Übertritt aus anderen schweizerischen Schulen oder ausländischen
+Schulen*
 1
 Aus einer anderen schweizerischen Schule wird ohne weiteres Verfahren
 aufgenommen, wer die Aufnahmebedingungen für die Fachmittelschule
@@ -212,6 +203,16 @@ Aufnahme während des Schuljahres
 Während des Schuljahres werden Schüler und Schülerinnen nur aufgenommen, wenn besondere Gründe vorliegen.
 2
 Die Abteilungsleitung legt die individuellen Bedingungen fest und entscheidet über die Aufnahme.
+§ 19bis* Wechsel des Berufsfeldes
+1
+Die Abteilungsleitung kann auf Ende des dritten Semesters auf schriftliches Gesuch hin einen Wechsel des Berufsfeldes bewilligen, sofern in den
+entsprechenden Kursen freie Plätze vorhanden sind.
+2
+Sie bewilligt einen späteren Wechsel des Berufsfeldes nur in Ausnahmefällen.
+3
+Die Gesuchstellenden verpflichten sich, die für die weitere Ausbildung
+vorausgesetzten, fehlenden Kompetenzen in jedem Fall zu kompensieren
+beziehungsweise zu erwerben.
 § 20
 Form der ausserordentlichen Aufnahme
 1
@@ -253,12 +254,15 @@ Element
 
 31.03.2015
 31.03.2015
+28.06.2023
 
 01.08.2015
 01.08.2015
+01.08.2023
 
 § 17 Abs. 1
 § 17 Abs. 2
+§ 19bis
 
 Änderung
 Sachüberschrift
@@ -269,6 +273,7 @@ Sachüberschrift
 geändert
 geändert
 geändert
+eingefügt
 
 GS Fundstelle
 GS 2015, 15
@@ -277,6 +282,7 @@ GS 2015, 15
 GS 2015, 15
 GS 2015, 15
 GS 2015, 15
+GS 2023, 28
 
 5
 
@@ -305,12 +311,15 @@ Inkrafttreten
 
 § 17 Abs. 1
 § 17 Abs. 2
+§ 19bis
 
 31.03.2015
 31.03.2015
+28.06.2023
 
 01.08.2015
 01.08.2015
+01.08.2023
 
 6
 
@@ -323,6 +332,7 @@ Sachüberschrift
 geändert
 geändert
 geändert
+eingefügt
 
 GS Fundstelle
 GS 2015, 15
@@ -331,3 +341,4 @@ GS 2015, 15
 GS 2015, 15
 GS 2015, 15
 GS 2015, 15
+GS 2023, 28
