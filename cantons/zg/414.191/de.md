@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.191"
 title: "Reglement über die Abschlussprüfungen an der Fachmittelschule"
 lang: "de"
-version: "2020-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.191/versions/2123/show_as_json"
+version: "2023-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.191/versions/2462/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20660"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Abschlussprüfungen an der Fachmittelschule
 
-Vom 18. Juli 2008 (Stand 1. August 2020)
+Vom 18. Juli 2008 (Stand 1. August 2023)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 
@@ -66,7 +66,7 @@ beschliesst:
 
 <sup>2</sup> Die Prüfungskonferenz stellt die Ergebnisse fest und prüft diese auf Korrektheit.
 
-<sup>3</sup> Bei einem knappen Verfehlen der Bestehensnormen kann die Prüfungskonferenz entscheiden, ob im Rahmen des pädagogischen Ermessens maximal zwei Fachnoten angehoben werden, bei denen vorgängig leistungsbasiert ein Potential zur Anhebung deklariert wurde, um so der Schülerin bzw. dem Schüler das Bestehen des Abschlusses zu ermöglichen. Der Entscheid zum Bestehen des Abschlusses durch Anhebung von einer oder zwei Fachnoten setzt eine Stimmenmehrheit der Prüfungskonferenz voraus. \*
+<sup>3</sup> … \*
 
 ###### § 5 Fachlehrpersonen und Expertinnen bzw. Experten
 
@@ -90,22 +90,22 @@ beschliesst:
 
 ###### § 7 Massgebende Fächer
 
-<sup>1</sup> Der Abschluss mit Fachmittelschulausweis umfasst mindestens 11 Noten, nämlich in
+<sup>1</sup> Der Abschluss mit Fachmittelschulausweis umfasst mindestens 11 Noten, nämlich in: \*
 
-- a) Deutsch/Philosophie
+- a) \* Deutsch
 - b) zwei Fremdsprachen aus Englisch, Französisch, Italienisch
 - c) Mathematik
-- d) Integrierte Naturwissenschaften
-- e) Volkswirtschaft / Betriebswirtschaft / Recht
-- f) Geschichte / Staatslehre
+- d) \* Biologie
+- e) \* Geisteswissenschaften (Geschichte/Geografie)
+- f) \* Wirtschaft und Gesellschaft (Wirtschaft und Recht/Staat und Gesellschaft)
 - g) Sport
-- h) zwei berufsfeldbezogenen Fächern gemäss gewähltem Berufsfeld
+- h) \* mindestens zwei berufsfeldbezogenen Fächern gemäss gewähltem Berufsfeld
 - i) einer selbstständigen Arbeit
 
 <sup>2</sup> Die berufsfeldbezogenen Fächer sind:
 
-- a) im Berufsfeld Gesundheit: berufsfeldbezogene Naturwissenschaften und Sozialwissenschaften
-- b) im Berufsfeld Pädagogik und Soziales: Musische Aktivitäten und Sozialwissenschaften
+- a) \* im Berufsfeld Gesundheit: Gesundheitslehre, Naturwissenschaften (Chemie/Physik) und Sozialwissenschaften (Psychologie/Philosophie)
+- b) \* im Berufsfeld Pädagogik und Soziale Arbeit: Sozialwissenschaften (Psychologie/Philosophie) und Kontraste (Bildnerisches Gestalten/Musik/Kunstgeschichte)
 
 ###### § 8 Selbstständige Arbeit
 
@@ -122,13 +122,15 @@ beschliesst:
 - a) Deutsch
 - b) Französisch oder Italienisch oder Englisch
 - c) Mathematik
-- d) \* Drei Fächer aus den vier Lernbereichen
+- c1) \* Biologie
+- d) \* Zwei Fächer aus den Lernbereichen
   -  Sprachen
   -  Naturwissenschaften
-  -  Sozialwissenschaften
-  -  Musische Aktivitäten und Sport.
+  -  Geistes- und Sozialwissenschaften
+  -  Musische Fächer
+  -  Sport
 
-<sup>2</sup> Mindestens eines und höchstens zwei der Fächer gemäss Bst. d müssen berufsfeldbezogene Fächer sein.
+<sup>2</sup> Mindestens eines der Fächer gemäss Bst. d muss ein berufsfeldbezogenes Fach sein. \*
 
 <sup>3</sup> Die Schulleitung legt fest, welche der Lernbereiche und Fächer geprüft werden.
 
@@ -173,12 +175,12 @@ beschliesst:
 <sup>1</sup> Prüfungsfreie Fächer: \*
 
 - a) \* Die Fachnote dieser Fächer entspricht dem arithmetischen Mittel der Einzelwertungen des letzten Jahres, in welchem das jeweilige Fach unterrichtet wurde, gerundet auf ganze und halbe Noten.
-- b) \* Im Fach Sozialwissenschaften entspricht die Fachnote dem arithmetischen Mittel der je auf eine Dezimalstelle gerundeten Jahresnoten der beiden Fächer Psychologie und Gesellschaftskunde, gerundet auf ganze und halbe Noten.
+- b) \* In den integrierten Fächern (Geisteswissenschaften, Sozialwissenschaften, Wirtschaft und Gesellschaft) entspricht die Fachnote dem arithmetischen Mittel der je auf eine Dezimalstelle gerundeten Jahresnoten der beiden beteiligten Fächer, gerundet auf ganze und halbe Noten.
 
 <sup>2</sup> Prüfungsfächer:
 
 - a) \* Die Erfahrungsnote entspricht dem arithmetischen Mittel der Einzelwertungen des letzten Jahres, in welchem das jeweilige Fach unterrichtet wurde, gerundet auf die Dezimalstelle.
-- b) \* Im Fach Sozialwissenschaften entspricht die Erfahrungsnote dem arithmetischen Mittel der je auf eine Dezimalstelle gerundeten Jahresnoten der beiden Fächer Psychologie und Gesellschaftskunde, gerundet auf die Dezimalstelle.
+- b) \* In den integrierten Fächern (Geisteswissenschaften, Sozialwissenschaften, Wirtschaft und Gesellschaft) entspricht die Erfahrungsnote dem arithmetischen Mittel der je auf eine Dezimalstelle gerundeten Jahresnoten der beiden beteiligten Fächer, gerundet auf die Dezimalstelle.
 - c) \* Die schriftlichen und mündlichen Prüfungen werden mit Zehntelsnoten bewertet.
 - d) \* Die Prüfungsnote in den schriftlich und mündlich bzw. praktisch geprüften Fächern entspricht dem arithmetischen Mittel der Noten der schriftlichen und mündlichen Prüfung, gerundet auf die Dezimalstelle.
 - e) \* Die Fachnote entspricht dem arithmetischen Mittel aus der Erfahrungs- und der Prüfungsnote und wird auf ganze oder halbe Noten gerundet.
@@ -213,6 +215,7 @@ beschliesst:
 - a) die Bezeichnung Kanton Zug und den Namen der Schule,
 - b) Name, Vorname, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit) sowie Geburtsdatum der Absolventin bzw. des Absolventen,
 - c) den Vermerk «gesamtschweizerisch anerkannter Fachmittelschulausweis»,
+- c1) \* die Bezeichnung des Berufsfeldes beziehungsweise der Berufsfelder,
 - d) die Bestätigung und Bewertung der Fächer der Allgemeinbildung,
 - e) die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer,
 - f) das Thema und die Bewertung der selbstständigen Arbeit.
@@ -229,7 +232,7 @@ beschliesst:
 
 <sup>2</sup> Es sind die Fachkenntnisse und die Selbstständigkeit im Denken zu prüfen.
 
-<sup>3</sup> Inhalte und Anforderungen in den einzelnen Prüfungsfächern entsprechen den Richtlinien über die zusätzlichen Leistungen für die Fachmaturität im Berufsfeld Pädagogik im Anhang des Reglements über die Anerkennung der Abschlüsse von Fachmittelschulen vom 25. Oktober 2018 und den Lehrplänen der Fachmittelschulrektorenkonferenz der Zentralschweiz vom 8. Mai 2008. \*
+<sup>3</sup> Inhalte und Anforderungen in den einzelnen Prüfungsfächern entsprechen den Richtlinien über die zusätzlichen Leistungen für die Fachmaturität im Berufsfeld Pädagogik im Anhang des Reglements über die Anerkennung der Abschlüsse von Fachmittelschulen vom 25. Oktober 2018 und den Lehrplänen der Fachmittelschule Zug. \*
 
 <sup>4</sup> Es können auch einzelne Inhalte aus dem 2. und 3. Jahr der Fachmittelschule geprüft werden. \*
 
@@ -316,6 +319,7 @@ beschliesst:
 - a) die Bezeichnung Kanton Zug und den Namen der Schule,
 - b) Name, Vorname, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit) sowie Geburtsdatum der Absolventin bzw. des Absolventen,
 - c) den Vermerk «gesamtschweizerisch anerkanntes Fachmaturitätszeugnis»
+- c1) \* die Bezeichnung des Berufsfeldes beziehungsweise der Berufsfelder,
 - d) die Bestätigung und Bewertung der Fächer der Allgemeinbildung,
 - e) die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer,
 - f) die Bestätigung von Thema und Bewertung der selbstständigen Arbeit,
@@ -339,7 +343,9 @@ beschliesst:
 
 <sup>2</sup> Die Ziele des Praktikums sind in den Rahmenvorgaben zur Fachmaturität Berufsfeld Soziale Arbeit definiert.
 
-<sup>3</sup> Das Praktikum dauert zwölf Monate (inklusive Ferien), wovon mindestens sechs Monate in einem Betrieb mit sozialem Schwerpunkt absolviert werden müssen.
+<sup>3</sup> Das Praktikum dauert 24 Wochen. \*
+
+<sup>4</sup> Für die Vorbereitung, Begleitung und Auswertung des Praktikums sowie das Verfassen der Fachmaturitätsarbeit stehen zusätzlich acht Wochen zur Verfügung. \*
 
 ###### § 31 \* Zweck und Inhalt Fachmaturitätsarbeit
 
@@ -351,7 +357,7 @@ beschliesst:
 
 <sup>1</sup> Die Qualifikation der Praktikumsleistungen im sozialen Betrieb erfolgt durch die Praktikumsleitung in Form eines Beurteilungsgesprächs und anhand des Qualifikationsbogens.
 
-<sup>2</sup> Das im nichtsozialen Bereich absolvierte Praktikum muss vom Praktikumsbetrieb schriftlich bestätigt werden.
+<sup>2</sup> … \*
 
 ###### § 33 \* Bewertung Fachmaturitätsarbeit
 
@@ -372,7 +378,7 @@ beschliesst:
 <sup>1</sup> Die Fachmaturität wird erteilt, wenn gleichzeitig
 
 - a) das Praktikum im sozialen Bereich mit dem Prädikat «erfüllt» abgeschlossen wurde,
-- b) im Falle einer zweiten Praktikumsstelle im nichtsozialen Bereich die schriftliche Bestätigung des Praktikumsbetriebs vorliegt,
+- b) \* …
 - c) die Fachmaturitätsarbeit mindestens mit der Gesamtnote von 4.0 bewertet wird.
 
 ###### § 35 \* Wiederholung des Praktikums
@@ -408,6 +414,7 @@ beschliesst:
 - a) die Bezeichnung Kanton Zug und den Namen der Schule;
 - b) Name, Vorname, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit) sowie Geburtsdatum der Absolventin bzw. des Absolventen;
 - c) den Vermerk «gesamtschweizerisch anerkanntes Fachmaturitätszeugnis»;
+- c1) \* die Bezeichnung des Berufsfeldes beziehungsweise der Berufsfelder,
 - d) die Bestätigung und Bewertung der Allgemeinbildung aus dem Fachmittelschulausweis;
 - e) die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer aus dem Fachmittelschulausweis;
 - f) die Bestätigung von Thema und Bewertung der selbstständigen Arbeit;
@@ -431,7 +438,9 @@ beschliesst:
 
 <sup>2</sup> Die Rahmenvorgaben zur Fachmaturität Berufsfeld Gesundheit geben die Ziele des Praktikums vor.
 
-<sup>3</sup> Das Praktikum dauert 26 Wochen (bei einem Anstellungsgrad von 100 %, inklusive Ferien).
+<sup>3</sup> Das Praktikum dauert 24 Wochen. \*
+
+<sup>4</sup> Für die Vorbereitung, Begleitung und Auswertung des Praktikums sowie das Verfassen der Fachmaturitätsarbeit stehen zusätzlich acht Wochen zur Verfügung. \*
 
 ###### § 41 \* Zweck und Inhalt Fachmaturitätsarbeit
 
@@ -497,18 +506,23 @@ beschliesst:
 - a) die Bezeichnung Kanton Zug und den Namen der Schule;
 - b) Name, Vorname, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit) sowie Geburtsdatum der Absolventin bzw. des Absolventen;
 - c) den Vermerk «gesamtschweizerisch anerkanntes Fachmaturitätszeugnis»;
+- c1) \* die Bezeichnung des Berufsfeldes beziehungsweise der Berufsfelder;
 - d) die Bestätigung und Bewertung der Allgemeinbildung aus dem Fachmittelschulausweis;
 - e) die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer aus dem Fachmittelschulausweis;
 - f) die Bestätigung von Thema und Bewertung der selbstständigen Arbeit;
 - g) die Bestätigung und Bewertung des Fachmaturitätspraktikums;
-- h) den Titel und die Bewertung der Fachmaturitätsarbeit sowie
+- h) \* den Titel und die Bewertung der Fachmaturitätsarbeit; sowie
 - i) den Ort und das Datum.
 
 # 7. Schlussbestimmungen \*
 
+###### § 48a \* Rechtsmittel
+
+<sup>1</sup> Der Rechtsschutz gegen Entscheide gestützt auf dieses Reglement richtet sich nach den Bestimmungen der Rechtspflege des Schulgesetzes vom 27. September 1990[^2].
+
 ###### § 49 \* Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Reglement über die Abschlussprüfungen an der Fachmittelschule vom 1. Oktober 2007[^2] wird aufgehoben.
+<sup>1</sup> Das Reglement über die Abschlussprüfungen an der Fachmittelschule vom 1. Oktober 2007[^3] wird aufgehoben.
 
 ###### § 50 \* Inkrafttreten
 
@@ -607,6 +621,36 @@ GS 29, 887
 | 20.07.2020 | 01.08.2020 | § 38 Abs. 1 | geändert | GS 2020/044 |
 | 20.07.2020 | 01.08.2020 | § 46 Abs. 3 | geändert | GS 2020/044 |
 | 20.07.2020 | 01.08.2020 | § 48 Abs. 1 | geändert | GS 2020/044 |
+| 07.11.2022 | 01.08.2023 | § 4 Abs. 3 | aufgehoben | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 7 Abs. 1 | geändert | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 7 Abs. 1, a) | geändert | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 7 Abs. 1, d) | geändert | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 7 Abs. 1, e) | geändert | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 7 Abs. 1, f) | geändert | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 7 Abs. 1, h) | geändert | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 7 Abs. 2, a) | geändert | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 7 Abs. 2, b) | geändert | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 9 Abs. 1, c1) | eingefügt | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 9 Abs. 1, d) | geändert | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 9 Abs. 1, d), 3. | geändert | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 9 Abs. 1, d), 4. | geändert | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 9 Abs. 1, d), 5. | eingefügt | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 9 Abs. 2 | geändert | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 15 Abs. 1, b) | geändert | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 15 Abs. 2, b) | geändert | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 18 Abs. 2, c1) | eingefügt | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 20 Abs. 3 | geändert | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 28 Abs. 2, c1) | eingefügt | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 30 Abs. 3 | geändert | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 30 Abs. 4 | eingefügt | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 32 Abs. 2 | aufgehoben | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 34 Abs. 1, b) | aufgehoben | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 38 Abs. 2, c1) | eingefügt | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 40 Abs. 3 | geändert | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 40 Abs. 4 | eingefügt | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 48 Abs. 2, c1) | eingefügt | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 48 Abs. 2, h) | geändert | GS 2023/044 |
+| 07.11.2022 | 01.08.2023 | § 48a | eingefügt | GS 2023/044 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -623,10 +667,25 @@ GS 29, 887
 | § 3 Abs. 1 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/038 |
 | § 3 Abs. 1 | 29.01.2019 | 16.02.2019 | geändert | GS 2019/013 |
 | § 4 Abs. 3 | 29.01.2019 | 16.02.2019 | eingefügt | GS 2019/013 |
+| § 4 Abs. 3 | 07.11.2022 | 01.08.2023 | aufgehoben | GS 2023/044 |
 | § 5 Abs. 2 | 27.06.2012 | 01.08.2012 | geändert | GS 31, 565 |
 | § 6 Abs. 2 | 20.07.2020 | 01.08.2020 | geändert | GS 2020/044 |
+| § 7 Abs. 1 | 07.11.2022 | 01.08.2023 | geändert | GS 2023/044 |
+| § 7 Abs. 1, a) | 07.11.2022 | 01.08.2023 | geändert | GS 2023/044 |
+| § 7 Abs. 1, d) | 07.11.2022 | 01.08.2023 | geändert | GS 2023/044 |
+| § 7 Abs. 1, e) | 07.11.2022 | 01.08.2023 | geändert | GS 2023/044 |
+| § 7 Abs. 1, f) | 07.11.2022 | 01.08.2023 | geändert | GS 2023/044 |
+| § 7 Abs. 1, h) | 07.11.2022 | 01.08.2023 | geändert | GS 2023/044 |
+| § 7 Abs. 2, a) | 07.11.2022 | 01.08.2023 | geändert | GS 2023/044 |
+| § 7 Abs. 2, b) | 07.11.2022 | 01.08.2023 | geändert | GS 2023/044 |
 | § 8 Abs. 2 | 27.06.2012 | 01.08.2012 | geändert | GS 31, 565 |
+| § 9 Abs. 1, c1) | 07.11.2022 | 01.08.2023 | eingefügt | GS 2023/044 |
 | § 9 Abs. 1, d) | 27.06.2012 | 01.08.2012 | geändert | GS 31, 565 |
+| § 9 Abs. 1, d) | 07.11.2022 | 01.08.2023 | geändert | GS 2023/044 |
+| § 9 Abs. 1, d), 3. | 07.11.2022 | 01.08.2023 | geändert | GS 2023/044 |
+| § 9 Abs. 1, d), 4. | 07.11.2022 | 01.08.2023 | geändert | GS 2023/044 |
+| § 9 Abs. 1, d), 5. | 07.11.2022 | 01.08.2023 | eingefügt | GS 2023/044 |
+| § 9 Abs. 2 | 07.11.2022 | 01.08.2023 | geändert | GS 2023/044 |
 | § 10 Abs. 1 | 27.06.2012 | 01.08.2012 | geändert | GS 31, 565 |
 | § 14 Abs. 1 | 20.07.2020 | 01.08.2020 | geändert | GS 2020/044 |
 | § 15 Abs. 1 | 27.06.2012 | 01.08.2012 | geändert | GS 31, 565 |
@@ -634,9 +693,11 @@ GS 29, 887
 | § 15 Abs. 1, a) | 20.07.2020 | 01.08.2020 | geändert | GS 2020/044 |
 | § 15 Abs. 1, b) | 27.06.2012 | 01.08.2012 | eingefügt | GS 31, 565 |
 | § 15 Abs. 1, b) | 20.07.2020 | 01.08.2020 | geändert | GS 2020/044 |
+| § 15 Abs. 1, b) | 07.11.2022 | 01.08.2023 | geändert | GS 2023/044 |
 | § 15 Abs. 2, a) | 20.07.2020 | 01.08.2020 | geändert | GS 2020/044 |
 | § 15 Abs. 2, b) | 27.06.2012 | 01.08.2012 | geändert | GS 31, 565 |
 | § 15 Abs. 2, b) | 20.07.2020 | 01.08.2020 | geändert | GS 2020/044 |
+| § 15 Abs. 2, b) | 07.11.2022 | 01.08.2023 | geändert | GS 2023/044 |
 | § 15 Abs. 2, c) | 27.06.2012 | 01.08.2012 | geändert | GS 31, 565 |
 | § 15 Abs. 2, c) | 20.07.2020 | 01.08.2020 | geändert | GS 2020/044 |
 | § 15 Abs. 2, d) | 27.06.2012 | 01.08.2012 | geändert | GS 31, 565 |
@@ -646,7 +707,9 @@ GS 29, 887
 | § 15 Abs. 2, f) | 27.06.2012 | 01.08.2012 | eingefügt | GS 31, 565 |
 | § 15 Abs. 3 | 20.07.2020 | 01.08.2020 | geändert | GS 2020/044 |
 | § 18 Abs. 1 | 20.07.2020 | 01.08.2020 | geändert | GS 2020/044 |
+| § 18 Abs. 2, c1) | 07.11.2022 | 01.08.2023 | eingefügt | GS 2023/044 |
 | § 20 Abs. 3 | 20.07.2020 | 01.08.2020 | geändert | GS 2020/044 |
+| § 20 Abs. 3 | 07.11.2022 | 01.08.2023 | geändert | GS 2023/044 |
 | § 20 Abs. 4 | 20.07.2020 | 01.08.2020 | geändert | GS 2020/044 |
 | § 22 Abs. 7 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/038 |
 | § 23 Abs. 1, c) | 31.08.2013 | 01.08.2013 | geändert | GS 2013/054 |
@@ -657,16 +720,21 @@ GS 29, 887
 | § 27 Abs. 2 | 27.06.2012 | 01.08.2012 | geändert | GS 31, 565 |
 | § 27 Abs. 3 | 31.08.2013 | 01.08.2013 | aufgehoben | GS 2013/054 |
 | § 28 Abs. 1 | 20.07.2020 | 01.08.2020 | geändert | GS 2020/044 |
+| § 28 Abs. 2, c1) | 07.11.2022 | 01.08.2023 | eingefügt | GS 2023/044 |
 | Titel 5. | 17.09.2010 | 01.10.2010 | geändert | GS 30, 605 |
 | § 29 | 17.09.2010 | 01.10.2010 | totalrevidiert | GS 30, 605 |
 | § 29 Abs. 1, b) | 21.06.2016 | 02.07.2016 | geändert | GS 2016/023 |
 | § 30 | 17.09.2010 | 01.10.2010 | totalrevidiert | GS 30, 605 |
+| § 30 Abs. 3 | 07.11.2022 | 01.08.2023 | geändert | GS 2023/044 |
+| § 30 Abs. 4 | 07.11.2022 | 01.08.2023 | eingefügt | GS 2023/044 |
 | § 31 | 17.09.2010 | 01.10.2010 | totalrevidiert | GS 30, 605 |
 | § 32 | 17.09.2010 | 01.10.2010 | eingefügt | GS 30, 605 |
+| § 32 Abs. 2 | 07.11.2022 | 01.08.2023 | aufgehoben | GS 2023/044 |
 | § 33 | 17.09.2010 | 01.10.2010 | eingefügt | GS 30, 605 |
 | § 33 Abs. 1 | 27.06.2012 | 01.08.2012 | geändert | GS 31, 565 |
 | § 33 Abs. 5 | 27.06.2012 | 01.08.2012 | geändert | GS 31, 565 |
 | § 34 | 17.09.2010 | 01.10.2010 | eingefügt | GS 30, 605 |
+| § 34 Abs. 1, b) | 07.11.2022 | 01.08.2023 | aufgehoben | GS 2023/044 |
 | § 35 | 17.09.2010 | 01.10.2010 | eingefügt | GS 30, 605 |
 | § 35 Abs. 1 | 20.07.2020 | 01.08.2020 | geändert | GS 2020/044 |
 | § 36 | 17.09.2010 | 01.10.2010 | eingefügt | GS 30, 605 |
@@ -677,6 +745,7 @@ GS 29, 887
 | § 37 Abs. 3 | 27.06.2012 | 01.08.2012 | eingefügt | GS 31, 565 |
 | § 38 | 17.09.2010 | 01.10.2010 | eingefügt | GS 30, 605 |
 | § 38 Abs. 1 | 20.07.2020 | 01.08.2020 | geändert | GS 2020/044 |
+| § 38 Abs. 2, c1) | 07.11.2022 | 01.08.2023 | eingefügt | GS 2023/044 |
 | Titel 6. | 17.09.2010 | 01.10.2010 | eingefügt | GS 30, 605 |
 | Titel 6. | 27.06.2012 | 01.08.2012 | geändert | GS 31, 565 |
 | § 39 | 17.09.2010 | 01.10.2010 | eingefügt | GS 30, 605 |
@@ -685,6 +754,8 @@ GS 29, 887
 | § 39 Abs. 3 | 27.06.2012 | 01.08.2012 | geändert | GS 31, 565 |
 | § 40 | 17.09.2010 | 01.10.2010 | eingefügt | GS 30, 605 |
 | § 40 | 27.06.2012 | 01.08.2012 | totalrevidiert | GS 31, 565 |
+| § 40 Abs. 3 | 07.11.2022 | 01.08.2023 | geändert | GS 2023/044 |
+| § 40 Abs. 4 | 07.11.2022 | 01.08.2023 | eingefügt | GS 2023/044 |
 | § 41 | 17.09.2010 | 01.10.2010 | eingefügt | GS 30, 605 |
 | § 41 | 27.06.2012 | 01.08.2012 | totalrevidiert | GS 31, 565 |
 | § 42 | 27.06.2012 | 01.08.2012 | eingefügt | GS 31, 565 |
@@ -696,9 +767,13 @@ GS 29, 887
 | § 47 | 27.06.2012 | 01.08.2012 | eingefügt | GS 31, 565 |
 | § 48 | 27.06.2012 | 01.08.2012 | eingefügt | GS 31, 565 |
 | § 48 Abs. 1 | 20.07.2020 | 01.08.2020 | geändert | GS 2020/044 |
+| § 48 Abs. 2, c1) | 07.11.2022 | 01.08.2023 | eingefügt | GS 2023/044 |
+| § 48 Abs. 2, h) | 07.11.2022 | 01.08.2023 | geändert | GS 2023/044 |
 | Titel 7. | 17.09.2010 | 01.10.2010 | eingefügt | GS 30, 605 |
+| § 48a | 07.11.2022 | 01.08.2023 | eingefügt | GS 2023/044 |
 | § 49 | 27.06.2012 | 01.08.2012 | eingefügt | GS 31, 565 |
 | § 50 | 27.06.2012 | 01.08.2012 | eingefügt | GS 31, 565 |
 
 [^1]: BGS 414.11
-[^2]: GS 29, 357
+[^2]: BGS 412.11
+[^3]: GS 29, 357
