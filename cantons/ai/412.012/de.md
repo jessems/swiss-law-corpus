@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "412.012"
 title: "Landesschulkommissionsbeschluss zur Gymnasialverordnung"
 lang: "de"
-version: "2019-12-19"
-source: "https://ai.clex.ch/api/de/texts_of_law/412.012/versions/2125/show_as_json"
+version: "2023-08-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/412.012/versions/2230/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1475"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Landesschulkommissionsbeschluss zur Gymnasialverordnung
 
-vom 29.11.2006 (Stand 19.12.2019)
+vom 29.11.2006 (Stand 01.08.2023)
 
 Die Landesschulkommission des Kantons Appenzell I. Rh.,
 
@@ -302,7 +302,7 @@ der eigenen Nettolohnkosten während der Freistellung für das Bildungssemester.
 
 <sup>2</sup> Die Lehrperson ist befugt, in begründeten Fällen aufgrund der Gesamtbeurteilung die aus den Einzelnoten des Semesters sich ergebende Gesamtnote über das übliche Mass hinaus auf- bzw. abzurunden, höchstens aber so, dass die Semesternote nicht mehr als einen halben Punkt von der Note mit üblicher Rundung abweicht.
 
-<sup>3</sup> Wird ein Schüler bei einer Prüfung oder einer anderen notenrelevanten Arbeit der Unehrlichkeit überführt, so ist die Fachlehrperson befugt, für diese Arbeit die Note 1 zu verrechnen oder dann im Semesterzeugnis eine Note zu setzen, die gegenüber dem Durchschnitt (ohne Verrechnung einer Note für die unehrliche Arbeit) bis zu einem Punkt tiefer liegt. - Allfällige Disziplinarmassnahmen bleiben vorbehalten.
+<sup>3</sup> Wird ein Schüler bei einer Prüfung oder einer anderen notenrelevanten Arbeit der Unehrlichkeit überführt, so setzt die Fachlehrperson die Note für die entsprechende Arbeit um bis zu zwei Notenpunkte tiefer als die tatsächlich erbrachte Leistung. Die Fachlehrperson setzt im Zeugnis einen Betragenseintrag und informiert unmittelbar die Klassenlehrperson. Die Klassenlehrperson informiert die Eltern und die Schulleitung. Allfällige Disziplinarmassnahmen bleiben vorbehalten. \*
 
 ###### Art. 33a \*
 
@@ -536,8 +536,8 @@ der eigenen Nettolohnkosten während der Freistellung für das Bildungssemester.
 
 <sup>2</sup> Die Maturitätsnoten werden gesetzt: \*
 
-- a) \* in den Fächern, in denen eine Maturitätsprüfung stattfindet, je zur Hälfte aufgrund der Leistungen im letzten Ausbildungsjahr (Semesternoten in Zehnteln) und der Leistung an der Maturitätsprüfung;
-- b) \* in den übrigen Fächern aufgrund der Leistungen im letzten Ausbildungsjahr (Semesternoten in Zehnteln), in dem das Fach unterrichtet wurde;
+- a) \* in den Fächern, in denen eine Maturitätsprüfung stattfindet, je zur Hälfte aufgrund der Leistungen im letzten Ausbildungsjahr in Form einer Jahresnote in Zehnteln und der Leistung an der Maturitätsprüfung;
+- b) \* in den übrigen Fächern aufgrund der Leistungen im letzten Ausbildungsjahr, in dem das Fach unterrichtet wurde, in Form einer Jahresnote;
 - c) in der Maturaarbeit aufgrund des Arbeitsprozesses, der schriftlichen Arbeit und der mündlichen Präsentation.
 
 ###### Art. 58 \*
@@ -600,6 +600,10 @@ der eigenen Nettolohnkosten während der Freistellung für das Bildungssemester.
 <sup>1</sup> Die Änderung des Landesschulkommissionsbeschlusses vom 19. Dezember 2019 zur Revision des Landesschulkommissionsbeschlusses vom 29. November 2006 gilt für Schüler, die im Schuljahr 2020/21 oder später die vierte Gymnasialklasse besuchen.
 
 <sup>2</sup> Für die übrigen Schüler gilt das bisherige Recht.
+
+###### Art. 64<sup>quater</sup> \*
+
+<sup>1</sup> Auf Maturitätsnoten, die vor dem Inkrafttreten des Landeschulkommissionsbeschlusses vom 15. Juni 2023 zur Revision des Landesschulkommissionsbeschlusses zur Gymnasialverordnung vom 29. November 2006 gesetzt wurden, wird das neue Recht nicht angewendet.
 
 ###### Art. 65 \*
 
@@ -670,6 +674,10 @@ cGS -
 | 19.12.2019 | 19.12.2019 | Art. 57 Abs. 2, a) | geändert | 2019-57 |
 | 19.12.2019 | 19.12.2019 | Art. 57 Abs. 2, b) | geändert | 2019-57 |
 | 19.12.2019 | 19.12.2019 | Art. 64<sup>ter</sup> | eingefügt | 2019-57 |
+| 15.06.2023 | 01.08.2023 | Art. 33 Abs. 3 | geändert | 2023-10 |
+| 15.06.2023 | 01.08.2023 | Art. 57 Abs. 2, a) | geändert | 2023-10 |
+| 15.06.2023 | 01.08.2023 | Art. 57 Abs. 2, b) | geändert | 2023-10 |
+| 15.06.2023 | 01.08.2023 | Art. 64<sup>quater</sup> | eingefügt | 2023-10 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -701,6 +709,7 @@ cGS -
 | Art. 29 | 31.08.2016 | 01.08.2016 | geändert | - |
 | Art. 29 | 18.01.2017 | 01.02.2017 | geändert | - |
 | Art. 29a | 22.06.2011 | 22.06.2011 | eingefügt | - |
+| Art. 33 Abs. 3 | 15.06.2023 | 01.08.2023 | geändert | 2023-10 |
 | Art. 33a | 28.10.2009 | 01.02.2010 | eingefügt | - |
 | Art. 33a | 30.03.2010 | 30.03.2010 | geändert | - |
 | Art. 33a Abs. 3 | 31.08.2016 | 01.08.2016 | geändert | - |
@@ -724,7 +733,9 @@ cGS -
 | Art. 54 Abs. 3 | 27.08.2008 | 01.08.2008 | geändert | - |
 | Art. 57 Abs. 2 | 27.08.2008 | 01.08.2008 | geändert | - |
 | Art. 57 Abs. 2, a) | 19.12.2019 | 19.12.2019 | geändert | 2019-57 |
+| Art. 57 Abs. 2, a) | 15.06.2023 | 01.08.2023 | geändert | 2023-10 |
 | Art. 57 Abs. 2, b) | 19.12.2019 | 19.12.2019 | geändert | 2019-57 |
+| Art. 57 Abs. 2, b) | 15.06.2023 | 01.08.2023 | geändert | 2023-10 |
 | Art. 58 | 27.08.2008 | 01.08.2008 | geändert | - |
 | Art. 59 | 27.08.2008 | 01.08.2008 | geändert | - |
 | Art. 60 Abs. 2 | 27.08.2008 | 01.08.2008 | geändert | - |
@@ -733,4 +744,5 @@ cGS -
 | Art. 64<sup>bis</sup> | 27.08.2008 | 01.08.2008 | eingefügt | - |
 | Art. 64<sup>bis</sup> | 31.08.2016 | 01.08.2016 | aufgehoben | - |
 | Art. 64<sup>ter</sup> | 19.12.2019 | 19.12.2019 | eingefügt | 2019-57 |
+| Art. 64<sup>quater</sup> | 15.06.2023 | 01.08.2023 | eingefügt | 2023-10 |
 | Art. 65 | 22.08.2007 | 22.08.2007 | geändert | - |
