@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "311.010"
 title: "Verordnung über die Ordnungsbussen"
 lang: "de"
-version: "2022-06-20"
-source: "https://www.lexfind.ch/tolv/227166/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/243959/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1501"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Verordnung über die Ordnungsbussen
 (VOB)
-vom 20. Juni 2022 (Stand 20. Juni 2022)
+vom 20. Juni 2022 (Stand 1. August 2023)
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 gestützt auf Art. 2 des Ordnungsbussengesetzes vom 18. März 2016 (OBG)
 sowie Art. 4 Abs. 2 des Übertretungsstrafgesetzes vom 30. April 2006
@@ -56,9 +56,8 @@ Die Bezirke können Ordnungsbussen im ruhenden Verkehr nach Anhang 1
 Ziffer 2 der Ordnungsbussenverordnung vom 16. Januar 2019 (OBV) erheben. Sie können hierfür Hilfskräfte anstellen oder Dritte beauftragen.
 2
 
-* vgl. Änderungstabelle am Schluss des Erlasses
-
 1
+* vgl. Änderungstabelle am Schluss des Erlasses
 
 311.010
 
@@ -132,6 +131,26 @@ Erstfassung
 
 2022-28
 
+19.06.2023
+
+01.08.2023
+
+Anhang 1
+
+Inhalt geändert
+
+2023-8
+
+19.06.2023
+
+01.08.2023
+
+Anhang 2
+
+Inhalt geändert
+
+2023-8
+
 3
 
 311.010
@@ -159,6 +178,26 @@ Erstfassung
 
 2022-28
 
+Anhang 1
+
+19.06.2023
+
+01.08.2023
+
+Inhalt geändert
+
+2023-8
+
+Anhang 2
+
+19.06.2023
+
+01.08.2023
+
+Inhalt geändert
+
+2023-8
+
 4
 
 Kanton Appenzell Innerrhoden
@@ -166,7 +205,7 @@ Kanton Appenzell Innerrhoden
 311.010
 
 Anhang 1: Ordnungsbussen
-(Stand 20. Juni 2022)
+(Stand 1. August 2023)
 Nr.
 
 Busse in Fr.
@@ -290,7 +329,42 @@ Verordnung zum Jagdgesetz (JaV, GS 922.010)
 4.1.
 
 Verbotener Betrieb eines unbemannten Luftfahrzeugs wie einer Drohne
-(Art. 37 Abs. 2a i.V.m. Art. 57 JaV)
+(Art. 37 Abs. 2a i.V.m. Art. 51 JaV)
+
+150.--
+
+4.2.
+
+Irrtümlicher Abschuss eines säugenden Tiers (Art. 51 JaV)
+
+200.--
+
+4.3.
+
+Irrtümlicher Abschuss eines zu jungen Tiers (Art. 51 JaV)
+
+150.--
+
+4.4.
+
+Irrtümlicher Abschuss eines Tiers, das aufgrund des Geschlechts nicht
+hätte gejagt werden dürfen (Art. 51 JaV)
+
+120.--
+
+4.5.
+
+Irrtümlicher Abschuss eines Rehbocks oder einer Rehgeiss statt eines
+Rehkitzes (Art. 51 JaV)
+
+100.--
+
+4.6.
+
+Irrtümlicher Abschuss eines Kronenhirschs mit Stangenlänge bis 60cm
+(Art. 51 JaV)
+
+300.--
 
 5.
 
@@ -319,6 +393,20 @@ i.V.m. Art. 18 HuG)
 
 100.--
 
+2
+
+100.--
+
+50.--
+
+Kanton Appenzell Innerrhoden
+
+311.010
+
+Nr.
+
+Busse in Fr.
+
 7.
 
 Gastgewerbegesetz (GaG, GS 935.300)
@@ -334,63 +422,77 @@ Lokals durch den Gast (Art. 54 Abs. 2 GaG)
 Widersetzen gegen Beherbergungskontrolle oder falsche Angaben durch
 den Gast (Art. 54 Abs. 2 GaG)
 
-2
-
-100.--
-
-150.--
-
-50.--
-
 80.-100.--
 
-Pilzkontrollstelle
-Bundesgesetz über den Wald vom 4. Oktober
-1991 (WaG, SR 921)
+3
+
+Bundesgesetz über den Natur- und Heimatschutz
+vom 1. Juli 1966 (NHG, SR 451)
+Verordnung über den Natur- und Heimatschutz vom
+13. März 1989 (VNH, GS 450.010)
+Bundesgesetz über den Wald vom 4. Oktober 1991
+(WaG, SR 921)
 Einführungsgesetz zum Bundesgesetz über den
-Wald vom 26. April 1998 (EG WaG, GS 921.000)
-
-X
-X
-X
-X
-
-Wildhüterin oder Wildhüter,
-freiwillige Jagdaufseherinnen und -aufseher
-X
-X
-
+Wald vom 26. April 1998 (EG WaG, GS 921.00)
+Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom 20. Juni 1986
+(JSG, SR 922.0)
 Verordnung zum Jagdgesetz vom 13. Juni 1989
 (JaV, GS 922.010)
-
+Bundesgesetz über die Fischerei vom 21. Juni
+1991 (BGF, SR 923.0)
 Fischereiverordnung vom 28. Oktober 1996
 (FischV, GS 923.010)
 
-X
-
-Bundesgesetz über die Fischerei vom 21. Juni
-1991 (BGF, SR 923.0)
+Kanton Appenzell Innerrhoden
 
 Freiwillige Fischereiaufseherinnen und -aufseher
-Bundesgesetz über die Jagd und den Schutz
-wildlebender Säugetiere und Vögel vom
-20. Juni 1986 (JSG, SR 922.0)
 
-Verordnung über den Natur- und Heimatschutz
-vom 13. März 1989 (VNH, GS 450.010)
+Leiterin oder Leiter
+Fachstelle Natur- und
+Landschaftsschutz
 
-Kantonales Forstpersonal,
-Revierförsterinnen und
--förster
-Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966 (NHG, SR 451)
+Pilzkontrollstelle
 
-Kanton Appenzell Innerrhoden
+X
 
 311.010
 
 Anhang 2: Weitere Organe
 
-(Stand 20. Juni 2022)
+(Stand 1. August 2023)
+
+Kantonales Forstpersonal,
+Revierförsterinnen und
+-förster
+X
+X
+X
+X
+
+Jagd- und Fischereiverwalterin oder Jagd- und
+Fischereiverwalter
+X
+X
+X
+X
+X
+X
+
+Wildhüterin oder Wildhüter
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
 
 X
 
