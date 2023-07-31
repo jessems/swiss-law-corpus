@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.162"
 title: "Personalreglement des Kantonsspitals Winterthur"
 lang: "de"
-version: "2022-08-01"
-source: "https://zh.odat.ch/cc/813.162-118.html"
+version: "2023-08-01"
+source: "https://zh.odat.ch/cc/813.162-122.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23780"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,11 +12,11 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Personalreglement des Kantonsspitals Winterthur (PR-KSW)
 
-(vom 14. Juni 2010)<sup>1</sup>
+(vom 14. Juni 2010)[^1]
 
 Der Spitalrat des Kantonsspitals Winterthur,
 
-gestützt auf § 10 Abs. 3 Ziff. 7 des Gesetzes über das Kantonsspital Winterthur (KSWG) vom 19. September 2005<sup>6</sup>,
+gestützt auf § 10 Abs. 3 Ziff. 7 des Gesetzes über das Kantonsspital Winterthur (KSWG) vom 19. September 2005[^2],
 
 beschliesst:
 
@@ -28,17 +28,15 @@ beschliesst:
 
 <sup>2</sup> Soweit dieses Reglement keine abweichenden Regelungen trifft, gelten die Bestimmungen des Personalrechts für das Staatspersonal.
 
-<sup>3</sup> Vorbehalten bleiben abweichende Bestimmungen von Gesamtarbeitsverträgen gemäss § 6 des Personalgesetzes vom 27. September 1998 (PG)<sup>4</sup>.
+<sup>3</sup> Vorbehalten bleiben abweichende Bestimmungen von Gesamtarbeitsverträgen gemäss § 6 des Personalgesetzes vom 27. September 1998 (PG)[^3].
 
-<sup>4</sup> Am Kantonsspital Winterthur tätige Personen, die in keinem Anstellungsverhältnis zum Kantonsspital Winterthur stehen, sind auf die Dienstvorschriften und die betrieblichen Weisungen zu verpflichten. Dazu schliesst die Spitaldirektion mit diesen Personen persönlich oder mit deren Arbeitgebern entsprechende Vereinbarungen ab.<sup>12</sup>
+<sup>4</sup> Am Kantonsspital Winterthur tätige Personen, die in keinem Anstellungsverhältnis zum Kantonsspital Winterthur stehen, sind auf die Dienstvorschriften und die betrieblichen Weisungen zu verpflichten. Dazu schliesst die Spitaldirektion mit diesen Personen persönlich oder mit deren Arbeitgebern entsprechende Vereinbarungen ab.[^4]
 
-###### § 1a Personalpolitik
+###### § 1a[^5] Personalpolitik
 
-<sup>11</sup> Der Spitalrat bestimmt die Personalpolitik im Rahmen der Eigentümerstrategie sowie der gesetzlichen Vorgaben.
+Der Spitalrat bestimmt die Personalpolitik im Rahmen der Eigentümerstrategie sowie der gesetzlichen Vorgaben.
 
-###### § 2 Zuständigkeiten – a. Spitalrat
-
-<sup>12</sup>
+###### § 2[^4] Zuständigkeiten – a. Spitalrat
 
 <sup>1</sup> Der Spitalrat ist zuständig für:
 
@@ -53,14 +51,14 @@ beschliesst:
 
 <sup>2</sup> Er ist zuständig zur Festlegung:
 
+- a. [^6] des Umfangs von zusätzlichen Mitteln für die Lohnentwicklung gemäss § 9 a,
 - b. der Entschädigung von Nacht- und Wochenendarbeit sowie von Pikett- und Präsenzdienst gemäss § 12,
 - c. des Prämienanteils des Personals an einer allfälligen Krankentaggeldversicherung gemäss § 14,
 - d. der Beiträge an die Verpflegung und die Abonnemente des öffentlichen Verkehrs für Mitarbeitende, die an mehreren Standorten tätig sind,
-- f. von Sozialplänen gemäss § 27 PG <sup>4</sup>.
+- e. [^7]
+- f. von Sozialplänen gemäss § 27 PG[^3].
 
-###### § 3 b. Spitaldirektion
-
-<sup>12</sup>
+###### § 3[^4] b. Spitaldirektion
 
 <sup>1</sup> Die Spitaldirektion ist Anstellungsbehörde des Kantonsspitals Winterthur und für alle Personalangelegenheiten zuständig, die nicht in der Kompetenz des Spitalrates liegen oder durch die Kompetenzordnung gemäss § 2 Abs. 1 lit. a einem anderen Organ zugewiesen wurden.
 
@@ -72,7 +70,7 @@ beschliesst:
 
 <sup>1</sup> Der Spitalrat kann
 
-- a. <sup>12</sup> Aufgaben gemäss Personalreglement an Spitalratsmitglieder oder Ausschüsse des Spitalrates delegieren,
+- a. [^4] Aufgaben gemäss Personalreglement an Spitalratsmitglieder oder Ausschüsse des Spitalrates delegieren,
 - b. einzelne Geschäfte aus seinem Zuständigkeitsbereich an ihm nachgeordnete Stellen oder einzelne Personen delegieren.
 
 <sup>2</sup> Die Spitaldirektion kann Teilaufgaben gemäss Personalreglement an einzelne Spitaldirektionsmitglieder sowie an ihr nachgeordnete Stellen oder einzelne Personen delegieren.
@@ -83,22 +81,20 @@ beschliesst:
 
 ###### § 5 Begründung
 
-<sup>1</sup> Öffentlich-rechtliche Arbeitsverhältnisse mit dem Personal des Kantonsspitals Winterthur werden in der Regel durch Verfügung begründet.<sup>12</sup>
+<sup>1</sup> Öffentlich-rechtliche Arbeitsverhältnisse mit dem Personal des Kantonsspitals Winterthur werden in der Regel durch Verfügung begründet.[^4]
 
 <sup>2</sup> Sie können nach Massgabe der für das Staatspersonal anwendbaren Bestimmungen auch durch öffentlich-rechtlichen Vertrag begründet werden. Der Vertrag kann hinsichtlich des Lohnes, der Arbeitszeit, der Ferien sowie der Beendigung des Arbeitsverhältnisses vom Personalrecht für das Staatspersonal des Kantons Zürich abweichen.
 
-<sup>3</sup> Das Arbeitsverhältnis ist privatrechtlich, wenn es gemäss § 12 Abs. 1 KSWG<sup>6</sup> durch einen privatrechtlichen Vertrag begründet wird.
+<sup>3</sup> Das Arbeitsverhältnis ist privatrechtlich, wenn es gemäss § 12 Abs. 1 KSWG[^2] durch einen privatrechtlichen Vertrag begründet wird.
 
-###### § 6 Dauer
-
-<sup>12</sup>
+###### § 6[^4] Dauer
 
 <sup>1</sup> Das Arbeitsverhältnis wird in der Regel unbefristet mit der Möglichkeit der Kündigung begründet.
 
-<sup>2</sup> Befristete Arbeitsverhältnisse sind zulässig
+<sup>2</sup> Befristete Arbeitsverhältnisse sind zulässig:
 
 - a. im Rahmen von § 13 Abs. 2 PG,
-- b. für Stellen, die der Aus-, Fort- und Weiterbildung sowie der Forschung dienen, wie namentlich Assistenzarzt- und Oberarztstellen,
+- b. [^8] für Stellen, die der Aus-, Fort- und Weiterbildung sowie der Forschung dienen, insbesondere Assistenzarzt- und Oberarztstellen,
 - c. bei Anstellungen, bei denen der Lohn durch Drittmittel finanziert wird,
 - d. bei Anstellungen zur Nachwuchsförderung oder zur Bearbeitung von befristeten Projekten oder anderen besonderen Aufgaben, die eine Anstellung auf Zeit erfordern.
 
@@ -112,9 +108,7 @@ beschliesst:
 
 <sup>7</sup> Ist eine Mitarbeiterin am Ende eines befristeten Anstellungsverhältnisses schwanger oder im Mutterschaftsurlaub, verlängert sich das Anstellungsverhältnis bis zum Ende des Mutterschaftsurlaubs.
 
-###### § 7 Sachlich zureichende Kündigungsgründe – a. allgemein
-
-<sup>12</sup>
+###### § 7[^4] Sachlich zureichende Kündigungsgründe – a. allgemein
 
 <sup>1</sup> Sachlich zureichende Gründe für die Auflösung des Arbeitsverhältnisses gemäss § 18 Abs. 2 PG sind insbesondere:
 
@@ -123,9 +117,7 @@ beschliesst:
 
 <sup>2</sup> Die ordentlichen Kündigungsfristen sind einzuhalten.
 
-###### § 7a b. ärztliches Kader
-
-<sup>11</sup>
+###### § 7a[^5] b. ärztliches Kader
 
 <sup>1</sup> Für das ärztliche Kader sind erhebliche Mängel insbesondere in den folgenden Bereichen sachlich zureichende Gründe für die Auflösung des Anstellungsverhältnisses:
 
@@ -135,9 +127,7 @@ beschliesst:
 
 <sup>2</sup> Bei erheblichen Mängeln wird in der Regel keine Bewährungsfrist gewährt.
 
-###### § 8 Anstellung nach der ordentlichen Pensionierung
-
-<sup>12</sup>
+###### § 8[^4] Anstellung nach der ordentlichen Pensionierung
 
 <sup>1</sup> In besonderen Fällen, insbesondere bei Personalgruppen mit Fachkräftemangel, ist eine befristete Verlängerung des Anstellungsverhältnisses oder eine befristete Wiederanstellung nach Vollendung des 65. Altersjahres sowie eine Verlängerung dieser Befristung bis zum 70. Altersjahr über ein Jahr hinaus möglich.
 
@@ -147,23 +137,21 @@ beschliesst:
 
 # C. Rechte und Pflichten des Personals
 
-###### § 9 Lohn – a. Festsetzung
-
-<sup>12</sup>
+###### § 9[^4] Lohn – a. Festsetzung
 
 <sup>1</sup> Die Einreihung der Stellen des Kantonsspitals Winterthur richtet sich nach den Grundsätzen und dem Lohnsystem des kantonalen Personalrechts. Die Lohnfestsetzung im Einzelfall erfolgt durch die Anstellungsbehörde.
 
-<sup>2</sup> Die Vergütung des ärztlichen Kaders richtet sich nach den Vorgaben gemäss § 14 KSWG<sup>6</sup>.
+<sup>2</sup> Die Vergütung des ärztlichen Kaders richtet sich nach den Vorgaben gemäss § 14 KSWG[^2].
 
 ###### § 9a b. Entwicklung
 
-<sup>11</sup>
+<sup>1</sup> Der Spitalrat entscheidet auf Antrag der Spitaldirektion über die jährliche Lohnentwicklung und den Teuerungsausgleich.[^6]
 
-<sup>3</sup> Die Lohnentwicklung orientiert sich am Arbeitsmarkt im Gesundheitswesen und berücksichtigt die finanzielle Situation des Kantonsspitals Winterthur.
+<sup>2</sup> Er kann für einzelne Personalgruppen unterschiedliche Lohnentwicklungen vorsehen.[^6]
 
-###### § 10 c. variabler Vergütungsbestandteil
+<sup>3</sup> Die Lohnentwicklung orientiert sich am Arbeitsmarkt im Gesundheitswesen und berücksichtigt die finanzielle Situation des Kantonsspitals Winterthur.[^5]
 
-<sup>12</sup>
+###### § 10[^4] c. variabler Vergütungsbestandteil
 
 <sup>1</sup> Die Vergütung der Mitglieder der Spitaldirektion und des mit öffentlich-rechtlichem Vertrag angestellten Personals kann einen variablen Bestandteil enthalten.
 
@@ -173,9 +161,7 @@ beschliesst:
 
 <sup>4</sup> Der variable Vergütungsbestandteil wird jährlich in Abhängigkeit der Erreichung der Jahresziele festgelegt.
 
-###### § 11 d. ärztliches Kader
-
-<sup>12</sup>
+###### § 11[^4] d. ärztliches Kader
 
 <sup>1</sup> Die Vergütung des ärztlichen Kaders besteht aus einem Grundlohn und kann ergänzend eine Markt- und Funktionszulage sowie einen variablen Bestandteil enthalten. Sie wird nicht nach dem Lohnsystem des Kantons Zürich festgelegt.
 
@@ -187,21 +173,15 @@ beschliesst:
 
 <sup>5</sup> Der Spitalrat erlässt ein Vergütungsreglement.
 
-###### § 12 Nacht- und Wochenendarbeit, Pikett- und Präsenzdienst
+###### § 12[^4] Nacht- und Wochenendarbeit, Pikett- und Präsenzdienst
 
-<sup>12</sup>
-
-<sup>1</sup> Der Spitalrat regelt die Entschädigung für Nacht- und Wochenendarbeit gemäss § 132 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999 (VVO)<sup>5</sup> sowie für Pikett- und Präsenzdienst gemäss § 133 VVO.
+<sup>1</sup> Der Spitalrat regelt die Entschädigung für Nacht- und Wochenendarbeit gemäss § 132 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999 (VVO)[^9] sowie für Pikett- und Präsenzdienst gemäss § 133 VVO.
 
 <sup>2</sup> Die Entschädigung entspricht mindestens dem kantonalen Ansatz.
 
-###### § 13
+###### § 13[^10]
 
-<sup>13</sup>
-
-###### § 14 Versicherungen
-
-<sup>12</sup>
+###### § 14[^4] Versicherungen
 
 <sup>1</sup> Das Kantonsspital Winterthur kann für das Personal eine die gesetzlichen Lohnfortzahlungspflichten ersetzende Krankentaggeldversicherung abschliessen.
 
@@ -213,23 +193,19 @@ beschliesst:
 
 <sup>1</sup> Die Angestellten tragen zu einer partnerschaftlichen, auf ethischen Grundsätzen beruhenden und leistungsorientierten Arbeitskultur bei. Sie sind zur interdisziplinären Zusammenarbeit und zur fächer- und berufsgruppenübergreifenden Teamarbeit verpflichtet. Sie richten sich an den Zielen und Interessen des Kantonsspitals Winterthur aus.
 
-<sup>2</sup> Alle Formen sexueller oder anderer Belästigungen, Mobbing sowie Diskriminierung wegen Geschlecht, Religion, Ethnie, Nationalität, sexueller Orientierung, Behinderungen, Alter, Beruf und Stellung oder anderer rechtlich geschützter persönlicher Eigenschaften sind untersagt.<sup>12</sup>
+<sup>2</sup> Alle Formen sexueller oder anderer Belästigungen, Mobbing sowie Diskriminierung wegen Geschlecht, Religion, Ethnie, Nationalität, sexueller Orientierung, Behinderungen, Alter, Beruf und Stellung oder anderer rechtlich geschützter persönlicher Eigenschaften sind untersagt.[^4]
 
 <sup>3</sup> Die Spitaldirektion erlässt bei Widerhandlungen Sanktionen, die bis hin zur Kündigung führen können. Die strafrechtliche Verfolgung bleibt vorbehalten.
 
-# D. Nebenbeschäftigungen und öffentliche Ämter <sup>12</sup>
+# D. Nebenbeschäftigungen und öffentliche Ämter[^4]
 
-###### § 16 Begriffe
-
-<sup>12</sup>
+###### § 16[^4] Begriffe
 
 <sup>1</sup> Als Nebenbeschäftigung gilt jede Ausübung einer selbstständigen oder unselbstständigen Tätigkeit neben der Anstellung am Kantonsspital Winterthur, insbesondere Beratungstätigkeiten, Lehrverpflichtungen oder die Wahrnehmung von Organfunktionen bei Dritten.
 
 <sup>2</sup> Als öffentliches Amt gilt die Mitgliedschaft in einem Parlament oder einer Exekutive, die Tätigkeit an einem Gericht oder in einer Kommission der Eidgenossenschaft, eines Kantons, einer Gemeinde, einer Kirchgemeinde oder einer anderen Körperschaft des öffentlichen Rechts.
 
-###### § 17 Nebenbeschäftigungen – a. Zulässigkeit
-
-<sup>12</sup>
+###### § 17[^4] Nebenbeschäftigungen – a. Zulässigkeit
 
 <sup>1</sup> Nebenbeschäftigungen sind nur zulässig, wenn
 
@@ -242,21 +218,21 @@ beschliesst:
 
 <sup>2</sup> Die Spitaldirektion kann in begründeten Fällen Ausnahmen bewilligen.
 
-###### § 18 b. Bewilligung
+###### § 18[^4] b. Bewilligung
 
-<sup>12</sup> Für Nebenbeschäftigungen ist eine Bewilligung der Spitaldirektion erforderlich, wenn Arbeitszeit, Infrastruktur oder Personal des Kantonsspitals Winterthur beansprucht oder eine Organfunktion bei Dritten übernommen wird.
+Für Nebenbeschäftigungen ist eine Bewilligung der Spitaldirektion erforderlich, wenn Arbeitszeit, Infrastruktur oder Personal des Kantonsspitals Winterthur beansprucht oder eine Organfunktion bei Dritten übernommen wird.
 
-###### § 19 c. Information und Entscheid
+###### § 19[^4] c. Information und Entscheid
 
-<sup>12</sup> Vor der Übernahme einer Nebenbeschäftigung informiert die oder der Angestellte die Spitaldirektion. Diese entscheidet in Absprache mit der vorgesetzten Stelle der oder des Angestellten, ob eine Bewilligung eingeholt werden muss. Sie kann auch nachträglich und von sich aus das Einholen einer Bewilligung verlangen.
+Vor der Übernahme einer Nebenbeschäftigung informiert die oder der Angestellte die Spitaldirektion. Diese entscheidet in Absprache mit der vorgesetzten Stelle der oder des Angestellten, ob eine Bewilligung eingeholt werden muss. Sie kann auch nachträglich und von sich aus das Einholen einer Bewilligung verlangen.
 
-###### § 19a Öffentliche Ämter
+###### § 19a[^5] Öffentliche Ämter
 
-<sup>11</sup> Die Ausübung öffentlicher Ämter richtet sich nach dem Personalgesetz.
+Die Ausübung öffentlicher Ämter richtet sich nach dem Personalgesetz.
 
-###### § 19b Ausführungsbestimmungen
+###### § 19b[^5] Ausführungsbestimmungen
 
-<sup>11</sup> Die Spitaldirektion erlässt Ausführungsbestimmungen über die Nebenbeschäftigungen und die Tätigkeit im Rahmen öffentlicher Ämter. Sie regelt dabei insbesondere das Verfahren, die Auflagen, die Abgeltungen und die Abgaben.
+Die Spitaldirektion erlässt Ausführungsbestimmungen über die Nebenbeschäftigungen und die Tätigkeit im Rahmen öffentlicher Ämter. Sie regelt dabei insbesondere das Verfahren, die Auflagen, die Abgeltungen und die Abgaben.
 
 # E. Erfindungen und urheberrechtlich geschützte Werke
 
@@ -274,11 +250,9 @@ Das Kantonsspital Winterthur unterstützt die Entwicklung und Verwertung von Erf
 
 <sup>1</sup> Die Verwertungsrechte an einem urheberrechtlich geschützten Werk, das in Ausübung der dienstlichen Tätigkeit geschaffen wurde, stehen dem Kantonsspital Winterthur zu, soweit keine anders lautenden Vereinbarungen getroffen wurden.
 
-<sup>2</sup> Die Spitaldirektion kann den Angestellten die Verwertung überlassen. Angestellte, denen die Verwertung eines urheberrechtlich geschützten Werkes von erheblicher wirtschaftlicher oder technischer Bedeutung nicht überlassen wird, haben Anspruch auf eine angemessene Vergütung. Das Obligationenrecht<sup>7</sup> gilt sinngemäss.
+<sup>2</sup> Die Spitaldirektion kann den Angestellten die Verwertung überlassen. Angestellte, denen die Verwertung eines urheberrechtlich geschützten Werkes von erheblicher wirtschaftlicher oder technischer Bedeutung nicht überlassen wird, haben Anspruch auf eine angemessene Vergütung. Das Obligationenrecht[^11] gilt sinngemäss.
 
-###### § 22a Weitere Arbeitsergebnisse
-
-<sup>11</sup>
+###### § 22a[^5] Weitere Arbeitsergebnisse
 
 <sup>1</sup> Vorbehältlich §§ 21 und 22 stehen sämtliche in Ausübung der dienstlichen Tätigkeit geschaffenen Ergebnisse, insbesondere Protokolle, Skizzen, Laborbücher und Produkte, im Eigentum des Kantonsspitals Winterthur.
 
@@ -292,63 +266,7 @@ Die Spitaldirektion passt Bewilligungen, Auflagen und andere im Zeitpunkt des In
 
 ###### § 24 Inkrafttreten
 
-Dieses Personalreglement tritt am ersten Tag des zweiten Monats nach seiner Genehmigung durch den Regierungsrat<sup>2</sup>
-
-in Kraft<sup>3</sup>.
-
-<sup>1</sup> OS 65, 502 ; Begründung siehe
-
-ABl 2010, 1629.
-
-<sup>2</sup> Vom Regierungsrat genehmigt am 14. Juli 2010.
-
-<sup>3</sup> Inkrafttreten: 1. September 2010.
-
-<sup>4</sup> LS 177.10.
-
-<sup>5</sup> LS 177.111.
-
-<sup>6</sup> LS 813.16.
-
-<sup>7</sup> SR 220.
-
-<sup>8</sup> Eingefügt durch B vom 20. Dezember 2012 (
-
-OS 68, 227;
-
-ABl 2013-03-08 ). In Kraft seit 1. September 2010.
-
-<sup>9</sup> Fassung gemäss B vom 20. Dezember 2012 (
-
-OS 68, 227;
-
-ABl 2013-03-08 ). In Kraft seit 1. September 2010.
-
-<sup>10</sup> Heute: BVK Personalvorsorge des Kantons Zürich.
-
-<sup>11</sup> Eingefügt durch B vom 14. März 2022 (
-
-OS 77, 350;
-
-ABl 2022-04-08 ). In Kraft seit 1. August 2022 (
-
-ABl 2022-07-22).
-
-<sup>12</sup> Fassung gemäss B vom 14. März 2022 (
-
-OS 77, 350;
-
-ABl 2022-04-08 ). In Kraft seit 1. August 2022 (
-
-ABl 2022-07-22).
-
-<sup>13</sup> Aufgehoben durch B vom 14. März 2022 (
-
-OS 77, 350;
-
-ABl 2022-04-08 ). In Kraft seit 1. August 2022 (
-
-ABl 2022-07-22).
+Dieses Personalreglement tritt am ersten Tag des zweiten Monats nach seiner Genehmigung durch den Regierungsrat[^12] in Kraft[^13].
 
 # und Abweichungen zu kantonalen Bestimmungen Sonntags-, Schicht- und Pikettdienst (§ 12) Assistenz-/Oberärztinnen und Assistenz-/Oberärzte
 
@@ -379,4 +297,19 @@ ABl 2022-07-22).
 
 *\ Die zusätzliche Anrechnung tionszeit von mehr*
 
-[^1]:
+[^1]: OS 65, 502; Begründung siehe ABl 2010, 1629.
+[^2]: LS 813.16.
+[^3]: LS 177.10.
+[^4]: Fassung gemäss B vom 14. März 2022 (OS 77, 350; ABl 2022-04-08). In Kraft seit 1. August 2022 (ABl 2022-07-22).
+[^5]: Eingefügt durch B vom 14. März 2022 (OS 77, 350; ABl 2022-04-08). In Kraft seit 1. August 2022 (ABl 2022-07-22).
+[^6]: Eingefügt durch B vom 14. März 2022 (OS 77, 350; ABl 2022-04-08). In Kraft seit 1. August 2023 (OS 78, 286).
+[^7]: Aufgehoben durch Urteil des Verwaltungsgerichts vom 2. März 2023 (AN. 2022.00005). Anrechnung der Pikettdienstzeit als Arbeitszeit erfolgt auch bei einer vorgegebenen Interventionszeit von mehr als 30 Minuten.
+[^8]: Fassung gemäss B vom 14. März 2022 (OS 77, 350; ABl 2022-04-08). In Kraft seit 1. August 2023 (OS 78, 286).
+[^9]: LS 177.111.
+[^10]: Aufgehoben durch B vom 14. März 2022 (OS 77, 350; ABl 2022-04-08). In Kraft seit 1. August 2022 (ABl 2022-07-22).
+[^11]: SR 220.
+[^12]: Vom Regierungsrat genehmigt am 14. Juli 2010.
+[^13]: Inkrafttreten: 1. September 2010.
+[^14]: Eingefügt durch B vom 20. Dezember 2012 (OS 68, 227; ABl 2013-03-08). In Kraft seit 1. September 2010.
+[^15]: Fassung gemäss B vom 20. Dezember 2012 (OS 68, 227; ABl 2013-03-08). In Kraft seit 1. September 2010.
+[^16]: Heute: BVK Personalvorsorge des Kantons Zürich.
