@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.152"
 title: "Verordnung über die Promotion und die Maturität an den Mittelschulen"
 lang: "de"
-version: "2022-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.152/versions/3211/show_as_json"
+version: "2023-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.152/versions/3723/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1036"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Promotion und die Maturität an den Mittelschulen
 
 (Maturitätsverordnung)
 
-Vom 23.06.1999 (Stand 01.08.2022)
+Vom 23.06.1999 (Stand 01.08.2023)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -117,7 +117,7 @@ beschliesst:
 
 <sup>1</sup> Zeugnisse werden an den Promotionsterminen und am Ende des 4. beziehungsweise des 5. Schuljahrs (Lehrgang für Leistungssportlerinnen und -sportler) ausgestellt. \*
 
-<sup>2</sup> Das Zeugnis enthält die Noten sämtlicher Fächer, an den Promotionsterminen den Promotionsentscheid und in den Fällen von § 6 Abs. 2 eine zusätzliche Begründung.
+<sup>2</sup> Das Zeugnis enthält die Noten sämtlicher Fächer, an den Promotionsterminen den Promotionsentscheid und gegebenenfalls einen Hinweis auf § 6 Abs. 2. \*
 
 ###### § 10 Zwischenbeurteilung
 
@@ -466,6 +466,7 @@ Pfirter
 | 04.05.2022 | 01.08.2022 | § 31 Abs. 8 | aufgehoben | 2022/12-05 |
 | 04.05.2022 | 01.08.2022 | § 31 Abs. 9 | aufgehoben | 2022/12-05 |
 | 04.05.2022 | 01.08.2022 | § 31 Abs. 10 | eingefügt | 2022/12-05 |
+| 17.05.2023 | 01.08.2023 | § 9 Abs. 2 | geändert | 2023/05-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -497,6 +498,7 @@ Pfirter
 | § 6 Abs. 2 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 152 |
 | § 9 Abs. 1 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 152 |
 | § 9 Abs. 1 | 04.05.2022 | 01.08.2022 | geändert | 2022/12-05 |
+| § 9 Abs. 2 | 17.05.2023 | 01.08.2023 | geändert | 2023/05-04 |
 | § 10 Abs. 1 | 13.02.2008 | 01.08.2008 | geändert | 2008 S. 101 |
 | § 10 Abs. 3 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 152 |
 | § 11 | 19.05.2010 | 01.08.2010 | totalrevidiert | 2010 S. 152 |
