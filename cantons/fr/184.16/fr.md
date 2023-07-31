@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "184.16"
 title: "Verordnung über das kantonale Bezugssystem von Daten von Personen, von Organisationen und von Verzeichnissen (Pilotprojekt)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/184.16/versions/7111/show_as_json"
+version: "2023-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/184.16/versions/7797/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33327"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la mise en œuvre du Référentiel cantonal de données de personnes, organisations et nomenclatures (projet pilote)
 
-du 24.06.2019 (version entrée en vigueur le 01.01.2022)
+du 24.06.2019 (version entrée en vigueur le 01.08.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -374,7 +374,7 @@ Arrête:
 
 ###### Art. A5-1 En général
 
-<sup>1</sup> La protection des données du Référentiel cantonal est harmonisée avec les mesures visant à assurer la sécurité de l'information en général ainsi qu'avec les mesures prises à titre de sécurité informatique. Les mesures de sécurité informatique concrètes sont proposées et mises en œuvre par le SITel en fonction des risques et des technologies existantes.
+<sup>1</sup> La protection des données du Référentiel cantonal est harmonisée avec les mesures visant à assurer la sécurité de l'information en général. Les mesures prises à titre de sécurité des moyens informatiques sont proposées et mises en œuvre par le SITel en fonction des risques et des technologies existantes.
 
 ###### Art. A5-2 Journalisation et traçabilité des opérations de traitement
 
@@ -407,6 +407,7 @@ Arrête:
 | 31.01.2022 | Art. A5-3 | titre modifié | 01.01.2022 | 2022_010 |
 | 31.01.2022 | Art. A5-3 al. 1 | modifié | 01.01.2022 | 2022_010 |
 | 31.01.2022 | Art. A5-3 al. 2 | modifié | 01.01.2022 | 2022_010 |
+| 06.07.2023 | Art. A5-1 al. 1 | modifié | 01.08.2023 | 2023_062 |
 
 # Tableau des modifications – Par article
 
@@ -420,6 +421,7 @@ Arrête:
 | Art. 12 al. 2 | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. A2-5 al. 1, f) | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. A3-1 al. 3 | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
+| Art. A5-1 al. 1 | modifié | 06.07.2023 | 01.08.2023 | 2023_062 |
 | Art. A5-3 | titre modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. A5-3 al. 1 | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. A5-3 al. 2 | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
