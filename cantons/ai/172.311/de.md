@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.311"
 title: "Standeskommissionsbeschluss zur Personalverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227135/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231258/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1188"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss zur
 Personalverordnung *
 (StKB PeV)
-vom 13. April 1999 (Stand 1. Januar 2023)
+vom 13. April 1999 (Stand 1. August 2023)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 3 Abs. 3 der Personalverordnung (PeV) vom 30. November
 1998, *
@@ -40,9 +40,9 @@ Die Departementsvorsteher stellen in ihrem Bereich Mitarbeitende bis zur
 Funktionsstufe 5 sowie Aushilfskräfte und Praktikanten an.
 1
 
-Der Landesfähnrich stellt die Kursleitenden von Integrationskursen an, der
-Vorsteher des Erziehungsdepartements die für das Departement tätigen
-pädagogischen oder therapeutischen Fachpersonen ohne festes Pensum.
+Der Landesfähnrich stellt die Lehrpersonen der Fachstelle Integration an,
+der Vorsteher des Erziehungsdepartements die für das Departement tätigen
+pädagogischen oder therapeutischen Fachpersonen ohne festes Pensum. *
 2
 
 Für die Festlegung der Löhne ist die Stellungnahme des Personalamts einzuholen. Bei Differenzen zwischen Departementsvorsteher und Personalamt
@@ -1584,6 +1584,62 @@ Art. 68 *
 Art. 68a *
 Art. 69 *
 
+IXa. Besondere Regelungen für Lehrpersonen Integration *
+Art. 69a * Anstellung
+Die Bestimmungen dieses Standeskommissionsbeschlusses über Ferien,
+Arbeitszeit, Überstunden und Zeitguthaben sind auf Lehrpersonen der Fachstelle Integration nicht anwendbar, ausgenommen die Bestimmungen über
+die Arbeitsverhinderung.
+1
+
+28
+
+Kanton Appenzell Innerrhoden
+
+172.311
+
+Lehrpersonen der Fachstelle Integration werden befristet für ein Semester
+angestellt. Ein Semester dauert vom 1. Februar bis zum 31. Juli oder vom 1.
+August bis zum 31. Januar.
+2
+
+Die Unterrichtswochen und die Lektionenzahl werden für jede Anstellung
+neu vereinbart.
+3
+
+Art. 69b * Lohnhöhe
+Die Lehrpersonen erhalten Lohn nach Massgabe der Lektionenzahl, die sie
+unterrichten. 30 Wochenlektionen entsprechen einem vollen Pensum.
+1
+
+Der Wochenlohn entspricht dem Jahresgehalt einschliesslich 13. Monatsgehalt geteilt durch 47; hat die Lehrperson das 50. Altersjahr vor Beginn des
+Semesters vollendet, wird durch 46 geteilt.
+2
+
+3
+
+Der Lektionenlohn entspricht dem Wochenlohn geteilt durch 30.
+
+Art. 69c * Abgegoltene Leistungen und Ansprüche
+1
+
+Mit dem Lohn für eine Lektion sind abgegolten:
+
+a)
+b)
+
+c)
+
+die Unterrichtszeit von 45 Minuten;
+die unterrichtsfreie Arbeitszeit, umfassend die Planung, Vor- und
+Nachbereitung und Auswertung des Unterrichts, administrative und
+organisatorische Arbeiten, Teamarbeit und Weiterbildung gemäss
+dem Stellenbeschrieb;
+Feiertags- und Ferienentschädigungen.
+
+Fällt eine Lektion aus Gründen, die in der Person der Lehrperson liegen,
+ohne ihr Verschulden aus, oder hatte die Lehrperson Mutterschafts-, Vaterschafts- oder Betreuungsurlaub, wird ihr der Lohn für eine nachgeholte Lektion zusätzlich bezahlt.
+2
+
 X. Schlussbestimmungen *
 Art. 70 *
 
@@ -1595,14 +1651,14 @@ das Dienstreglement der Kantonspolizei gehen diesem Beschluss vor.
 
 2
 
-28
-
 …*
 
-Kanton Appenzell Innerrhoden
-3
+29
 
 172.311
+3
+
+Kanton Appenzell Innerrhoden
 
 …*
 
@@ -1641,7 +1697,7 @@ Dieser Beschluss tritt nach Annahme durch die Standeskommission in
 Kraft.
 1
 
-29
+30
 
 172.311
 
@@ -1968,11 +2024,12 @@ eingefügt
 
 -
 
-30
+31
 
 172.311
 
 Kanton Appenzell Innerrhoden
+
 Beschluss
 
 Inkrafttreten
@@ -2323,12 +2380,11 @@ geändert
 
 -
 
-31
+32
 
 172.311
 
 Kanton Appenzell Innerrhoden
-
 Beschluss
 
 Inkrafttreten
@@ -2679,11 +2735,12 @@ eingefügt
 
 -
 
-32
+33
 
 172.311
 
 Kanton Appenzell Innerrhoden
+
 Beschluss
 
 Inkrafttreten
@@ -3034,12 +3091,11 @@ geändert
 
 -
 
-33
+34
 
 172.311
 
 Kanton Appenzell Innerrhoden
-
 Beschluss
 
 Inkrafttreten
@@ -3390,11 +3446,12 @@ geändert
 
 2020-56
 
-34
+35
 
 172.311
 
 Kanton Appenzell Innerrhoden
+
 Beschluss
 
 Inkrafttreten
@@ -3745,12 +3802,11 @@ eingefügt
 
 2020-56
 
-35
+36
 
 172.311
 
 Kanton Appenzell Innerrhoden
-
 Beschluss
 
 Inkrafttreten
@@ -4101,11 +4157,12 @@ aufgehoben
 
 2022-9
 
-36
+37
 
 172.311
 
 Kanton Appenzell Innerrhoden
+
 Beschluss
 
 Inkrafttreten
@@ -4456,12 +4513,11 @@ eingefügt
 
 2022-9
 
-37
+38
 
 172.311
 
 Kanton Appenzell Innerrhoden
-
 Beschluss
 
 Inkrafttreten
@@ -4562,7 +4618,57 @@ Inhalt geändert
 
 2023-1
 
-38
+11.04.2023
+
+01.08.2023
+
+Art. 1a Abs. 2
+
+geändert
+
+2023-5
+
+11.04.2023
+
+01.08.2023
+
+Titel IXa.
+
+eingefügt
+
+2023-5
+
+11.04.2023
+
+01.08.2023
+
+Art. 69a
+
+eingefügt
+
+2023-5
+
+11.04.2023
+
+01.08.2023
+
+Art. 69b
+
+eingefügt
+
+2023-5
+
+11.04.2023
+
+01.08.2023
+
+Art. 69c
+
+eingefügt
+
+2023-5
+
+39
 
 172.311
 
@@ -4658,6 +4764,16 @@ Art. 1a
 eingefügt
 
 2022-9
+
+Art. 1a Abs. 2
+
+11.04.2023
+
+01.08.2023
+
+geändert
+
+2023-5
 
 Art. 2
 
@@ -4879,22 +4995,11 @@ eingefügt
 
 -
 
-Art. 5a Abs. 3
-
-03.12.2019
-
-01.01.2020
-
-eingefügt
-
-2019-47
-
-39
+40
 
 172.311
 
 Kanton Appenzell Innerrhoden
-
 Element
 
 Beschluss
@@ -4904,6 +5009,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 5a Abs. 3
+
+03.12.2019
+
+01.01.2020
+
+eingefügt
+
+2019-47
 
 Art. 5a Abs. 3
 
@@ -5235,21 +5350,12 @@ geändert
 
 2020-56
 
-Art. 23 Abs. 2
-
-03.11.2020
-
-01.01.2021
-
-geändert
-
-2020-56
-
-40
+41
 
 172.311
 
 Kanton Appenzell Innerrhoden
+
 Element
 
 Beschluss
@@ -5259,6 +5365,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 23 Abs. 2
+
+03.11.2020
+
+01.01.2021
+
+geändert
+
+2020-56
 
 Art. 23 Abs. 3
 
@@ -5590,22 +5706,11 @@ geändert
 
 2020-56
 
-Art. 29 Abs. 2, a)
-
-03.11.2020
-
-01.01.2021
-
-aufgehoben
-
-2020-56
-
-41
+42
 
 172.311
 
 Kanton Appenzell Innerrhoden
-
 Element
 
 Beschluss
@@ -5615,6 +5720,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 29 Abs. 2, a)
+
+03.11.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-56
 
 Art. 29 Abs. 2, b)
 
@@ -5946,21 +6061,12 @@ geändert
 
 -
 
-Art. 40 Abs. 3
-
-03.11.2020
-
-01.01.2021
-
-geändert
-
-2020-56
-
-42
+43
 
 172.311
 
 Kanton Appenzell Innerrhoden
+
 Element
 
 Beschluss
@@ -5970,6 +6076,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 40 Abs. 3
+
+03.11.2020
+
+01.01.2021
+
+geändert
+
+2020-56
 
 Art. 41
 
@@ -6301,22 +6417,11 @@ geändert
 
 2022-9
 
-Art. 47 Abs. 3
-
-15.02.2022
-
-01.04.2022
-
-geändert
-
-2022-9
-
-43
+44
 
 172.311
 
 Kanton Appenzell Innerrhoden
-
 Element
 
 Beschluss
@@ -6326,6 +6431,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 47 Abs. 3
+
+15.02.2022
+
+01.04.2022
+
+geändert
+
+2022-9
 
 Art. 48
 
@@ -6657,21 +6772,12 @@ eingefügt
 
 -
 
-Art. 54b Abs. 1
-
-06.12.2022
-
-01.01.2023
-
-geändert
-
-2022-46
-
-44
+45
 
 172.311
 
 Kanton Appenzell Innerrhoden
+
 Element
 
 Beschluss
@@ -6681,6 +6787,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 54b Abs. 1
+
+06.12.2022
+
+01.01.2023
+
+geändert
+
+2022-46
 
 Art. 54b Abs. 2
 
@@ -7012,22 +7128,11 @@ eingefügt
 
 -
 
-Art. 62b
-
-06.12.2016
-
-01.01.2017
-
-eingefügt
-
--
-
-45
+46
 
 172.311
 
 Kanton Appenzell Innerrhoden
-
 Element
 
 Beschluss
@@ -7037,6 +7142,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 62b
+
+06.12.2016
+
+01.01.2017
+
+eingefügt
+
+-
 
 Titel IX.
 
@@ -7288,6 +7403,46 @@ aufgehoben
 
 -
 
+Titel IXa.
+
+11.04.2023
+
+01.08.2023
+
+eingefügt
+
+2023-5
+
+Art. 69a
+
+11.04.2023
+
+01.08.2023
+
+eingefügt
+
+2023-5
+
+Art. 69b
+
+11.04.2023
+
+01.08.2023
+
+eingefügt
+
+2023-5
+
+Art. 69c
+
+11.04.2023
+
+01.08.2023
+
+eingefügt
+
+2023-5
+
 Titel X.
 
 06.12.2016
@@ -7327,6 +7482,22 @@ Art. 70
 geändert
 
 -
+
+47
+
+172.311
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
 
 Art. 70 Abs. 2
 
@@ -7377,21 +7548,6 @@ Art. 72
 aufgehoben
 
 -
-
-46
-
-172.311
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 73
 
@@ -7483,7 +7639,7 @@ Inhalt geändert
 
 2023-1
 
-47
+48
 
 172.311-A2
 
