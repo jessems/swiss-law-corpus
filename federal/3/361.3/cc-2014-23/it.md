@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/23"
 title: "Ordinanza del 6 dicembre 2013 sul trattamento dei dati segnaletici di natura biometrica"
 lang: "it"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2014-23-20230123-it-xml-3.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20230801/it/xml/fedlex-data-admin-ch-eli-cc-2014-23-20230801-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sul trattamento dei dati segnaletici <br>di natura biometrica
 
-del 6 dicembre 2013 (Stato 23 gennaio 2023)
+del 6 dicembre 2013 (Stato 1° agosto 2023)
 
 Il Consiglio federale svizzero,
 
@@ -214,9 +214,9 @@ Al momento della comunicazione del risultato del confronto ai sensi dell’artic
 
 # Sezione 5: Cancellazione dei dati
 
-###### Art. 17[^20] Cancellazione di dati segnaletici esteri di natura biometrica
+###### Art. 17[^20] Cancellazione di dati segnaletici esteri di natura biometrica nell’ambito della cooperazione internazionale
 
-I dati segnaletici esteri di natura biometrica sono cancellati 30 anni dopo la registrazione in IPAS, se non sono già stati cancellati in virtù degli articoli 16–19 della legge del 20 giugno 2003[^21] sui profili del DNA.
+Quando fedpol riceve i dati segnaletici di natura biometrica di una persona nell’ambito della cooperazione internazionale, li cancella su richiesta dell’autorità estera. In assenza di una tale comunicazione, cancella i dati 30 anni dopo la loro registrazione in IPAS.
 
 ###### Art. 18 Dettagli sulla cancellazione
 
@@ -224,7 +224,7 @@ I dati segnaletici esteri di natura biometrica sono cancellati 30 anni dopo la r
 
 <sup>2</sup> Se, al momento della cancellazione dei dati segnaletici di natura biometrica di una determinata persona in IPAS, si constata che, sulla base delle informazioni ivi registrate, i dati hanno fornito un riscontro positivo con una traccia, la cancellazione dei dati è comunicata al Cantone che possiede tale traccia.
 
-###### Art. 19 a 21[^22]
+###### Art. 19 a 21[^21]
 
 ###### Art. 22 Comunicazione sui dati da cancellare
 
@@ -242,13 +242,26 @@ Le seguenti autorità comunicano al servizio competente per la gestione di AFIS 
 
 ###### Art. 23 Trattamento delle comunicazioni di cancellazione
 
-Il servizio competente per la gestione di AFIS cancella, sulla base della comunicazione di cui all’articolo 22, i dati in IPAS conformemente all’articolo 9 dell’ordinanza IPAS del 15 ottobre 2008[^23]. Al contempo fa cancellare i dati segnaletici di natura biometrica in AFIS.
+<sup>1</sup> Il servizio competente per la gestione di AFIS cancella, sulla base della comunicazione di cui all’articolo 22, i dati in IPAS conformemente all’articolo 9 dell’ordinanza IPAS del 15 ottobre 2008[^22]. Al contempo fa cancellare i dati segnaletici di natura biometrica in AFIS.
+
+<sup>2</sup> In assenza di una tale comunicazione, fedpol cancella i dati segnaletici di natura biometrica 30 anni dopo il rilevamento segnaletico della persona interessata.[^23]
+
+###### Art. 23a[^24] Messa a disposizione di dati di AFIS per scopi di ricerca
+
+<sup>1</sup> Su richiesta dell’istituzione responsabile dell’esecuzione del progetto di ricerca, fedpol può mettere a disposizione, sotto forma anonimizzata e per scopi di ricerca, dati tratti da AFIS.
+
+<sup>2</sup>
+
+Con l’istituzione responsabile concorda per iscritto:
+
+- a. i dettagli relativi al trattamento dei dati quali la loro registrazione o cancellazione alla fine del progetto di ricerca;
+- b. i diritti di accesso per chi collabora al progetto di ricerca.
 
 # Sezione 6: Disposizioni finali
 
 ###### Art. 24 Abrogazione di un altro atto normativo
 
-L’ordinanza del 21 novembre 2001[^24] sul trattamento dei dati segnaletici di natura biometrica è abrogata.
+L’ordinanza del 21 novembre 2001[^25] sul trattamento dei dati segnaletici di natura biometrica è abrogata.
 
 ###### Art. 25 Modifica di altri atti normativi
 
@@ -272,7 +285,7 @@ Allegato
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-…[^25]
+…[^26]
 
 [^1]: RS 311.0
 [^2]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 650).
@@ -293,9 +306,10 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^17]: Nuovo testo giusta l’all. n. 20 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
 [^18]: RS 120.73
 [^19]: Nuovo testo giusta il n. I 2 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS, in vigore dal 6 mag. 2019 (RU 2019 1257).
-[^20]: Nuovo testo giusta l’all. 10 n. II 15 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
-[^21]: RS 363
-[^22]: Abrogati dall’all. 10 n. II 15 dell’O del 19 ott. 2022 sul casellario giudiziale, con effetto dal 23 gen. 2023 (RU 2022 698).
-[^23]: RS 361.2
-[^24]: [RU 2002 171; 2004 2577, 4813 all. n. 11; 2006 957, 1945 all. 3 n. 7; 2008 4943 n. I 13]
-[^25]: Le mod. possono essere consultate alla RU 2014 163.
+[^20]: Nuovo testo giusta l’all. n. 2 dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 325).
+[^21]: Abrogati dall’all. 10 n. II 15 dell’O del 19 ott. 2022 sul casellario giudiziale, con effetto dal 23 gen. 2023 (RU 2022 698).
+[^22]: RS 361.2
+[^23]: Introdotto dall’all. n. 2 dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 325).
+[^24]: Introdotto dall’all. n. 2 dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 325).
+[^25]: [RU 2002 171; 2004 2577, 4813 all. n. 11; 2006 957, 1945 all. 3 n. 7; 2008 4943 n. I 13]
+[^26]: Le mod. possono essere consultate alla RU 2014 163.

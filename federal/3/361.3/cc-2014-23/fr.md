@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/23"
 title: "Ordonnance du 6 décembre 2013 sur le traitement des données signalétiques biométriques"
 lang: "fr"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-2014-23-20230123-fr-xml-3.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20230801/fr/xml/fedlex-data-admin-ch-eli-cc-2014-23-20230801-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur le traitement des données signalétiques biométriques
 
-du 6 décembre 2013 (État le 23 janvier 2023)
+du 6 décembre 2013 (État le 1<sup>er</sup> août 2023)
 
 Le Conseil fédéral suisse,
 
@@ -214,9 +214,9 @@ Lors de la communication du résultat de la comparaison au sens de l’art. 3, l
 
 # Section 5 Effacement des données
 
-###### Art. 17[^20] Effacement des données signalétiques étrangères
+###### Art. 17[^20] Effacement des données signalétiques biométriques étrangères dans le cadre de la coopération internationale
 
-Les données signalétiques étrangères sont effacées 30 ans après leur saisie dans IPAS, à moins qu’elles n’aient déjà été effacées en application des art. 16 à 19 de la loi du 20 juin 2003 sur les profils d’ADN[^21].
+Si fedpol, dans le cadre de la coopération internationale, reçoit des données signalétiques biométriques d’une personne, il les efface sur demande de l’autorité étrangère. En l’absence d’une telle communication, il efface les données 30 ans après la saisie dans IPAS.
 
 ###### Art. 18 Détails de l’effacement
 
@@ -224,7 +224,7 @@ Les données signalétiques étrangères sont effacées 30 ans après leur saisi
 
 <sup>2</sup> Si l’on constate, au moment de l’effacement des données signalétiques biométriques d’une personne déterminée dans IPAS, sur la base des informations qui y sont enregistrées, que ces données ont permis d’établir une concordance avec une trace, l’effacement des données est communiqué au canton possédant cette trace.
 
-###### Art. 19 à 21[^22]
+###### Art. 19 à 21[^21]
 
 ###### Art. 22 Communication des données à effacer
 
@@ -242,13 +242,26 @@ Les autorités suivantes avertissent le service chargé de la gestion d’AFIS l
 
 ###### Art. 23 Traitement des communications d’effacement
 
-Le service chargé de la gestion d’AFIS efface conformément à la communication prévue à l’art. 22 les données dans le système IPAS en vertu de l’art. 9 de l’ordonnance IPAS du 15 octobre 2008[^23]. Parallèlement, il fait effacer les données signalétiques biométriques dans AFIS.
+<sup>1</sup> Le service chargé de la gestion d’AFIS efface conformément à la communication prévue à l’art. 22 les données dans le système IPAS en vertu de l’art. 9 de l’ordonnance IPAS du 15 octobre 2008[^22]. Parallèlement, il fait effacer les données signalétiques biométriques dans AFIS.
+
+<sup>2</sup> En l’absence d’une telle communication, fedpol efface les données signalétiques biométriques d’une personne 30 ans après la saisie des données signalétiques de la personne concernée.[^23]
+
+###### Art. 23a[^24] Mise à disposition de données d’AFIS à des fins de recherche
+
+<sup>1</sup> Sur demande de l’institution chargée de mener le projet de recherche, fedpol peut mettre à disposition, à des fins de recherche et sous forme anonyme, des données d’AFIS.
+
+<sup>2</sup>
+
+Il convient par écrit avec l’institution compétente:
+
+- a. des modalités relatives au traitement des données, comme leur enregistrement ou leur effacement à la fin du projet de recherche;
+- b. des droits d’accès des collaborateurs du projet de recherche.
 
 # Section 6 Dispositions finales
 
 ###### Art. 24 Abrogation d’un autre acte
 
-L’ordonnance du 21 novembre 2001 sur le traitement des données signalétiques biométriques[^24] est abrogée.
+L’ordonnance du 21 novembre 2001 sur le traitement des données signalétiques biométriques[^25] est abrogée.
 
 ###### Art. 25 Modification d’autres actes
 
@@ -272,7 +285,7 @@ Annexe
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^25]
+…[^26]
 
 [^1]: RS 311.0
 [^2]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 650).
@@ -293,9 +306,10 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^17]: Nouvelle teneur selon l’annexe ch. 20 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
 [^18]: RS 120.73
 [^19]: Nouvelle teneur selon le ch. I 2 de l’O du 3 avr. 2019 sur la livraison de données biométriques et sur les accès dans le domaine migratoire au N-SIS, en vigueur depuis le 6 mai 2019 (RO 2019 1257).
-[^20]: Nouvelle teneur selon l’annexe 10 ch. II 15 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
-[^21]: RS 363
-[^22]: Abrogés par l’annexe 10 ch. II 15 de l’O du 19 oct. 2022 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 698).
-[^23]: RS 361.2
-[^24]: [RO 2002 171, 2004 2577 4813 annexe ch. 11, 2006 957 1945 annexe 3 ch. 7, 2008 4943 I 13]
-[^25]: Les mod. peuvent être consultées au RO 2014 163.
+[^20]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 325).
+[^21]: Abrogés par l’annexe 10 ch. II 15 de l’O du 19 oct. 2022 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 698).
+[^22]: RS 361.2
+[^23]: Introduit par l’annexe ch. 2 de l’O du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 325).
+[^24]: Introduit par l’annexe ch. 2 de l’O du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 325).
+[^25]: [RO 2002 171, 2004 2577 4813 annexe ch. 11, 2006 957 1945 annexe 3 ch. 7, 2008 4943 I 13]
+[^26]: Les mod. peuvent être consultées au RO 2014 163.
