@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI E/22/7"
 title: "Verordnung über die Wildruhezonen"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/209000/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/243528/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6726"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 VI E/22/7
 Verordnung über die Wildruhezonen
 (Wildruhezonenverordnung, WrZV)
-Vom 25. Oktober 2016 (Stand 1. Oktober 2021)
+Vom 25. Oktober 2016 (Stand 1. August 2023)
 
 Der Regierungsrat,
-gestützt auf Artikel 4ter Absatz 1 der eidgenössischen Jagdverordnung1), Artikel 7 Absatz 4 des Kantonalen Jagdgesetzes 2) und Artikel 32 Absatz 1 der
+gestützt auf Artikel 4ter Absatz 1 der eidgenössischen Jagdverordnung1), Artikel 7 Absatz 4 des Kantonalen Jagdgesetzes2) und Artikel 32 Absatz 1 der
 Jagdverordnung3),
 erlässt:
 
@@ -82,7 +82,7 @@ Für die Wildruhezonen gelten folgende Ruhezeiten:
 
 Wildruhezonen
 1–9
-10–17
+10–17, 33 *
 18–27
 28, 29
 30–32
@@ -127,9 +127,9 @@ b.
 Jagdverbot inklusive Pass- und Fallenjagd;
 c.
 Verbot des Betretens mit Hängegleitern, Fallschirmen oder ähnlichen Fluggeräten;
-d.
+d. *
 Verbot des Startens, Landens und Überfliegens mit unbemannten
-Fluggeräten bis 30 Kilogramm;
+Fluggeräten bis 30 Kilogramm, vorbehalten sind polizeiliche Einsätze sowie Einsätze zu Rettungszwecken;
 e.
 Verbot von Anlässen und Veranstaltungen;
 f.
@@ -195,10 +195,10 @@ Art. 11
 Rechtsschutz
 
 Der Rechtsschutz gegen Entscheide nach Artikel 8 richtet sich nach dem
-Verwaltungsrechtspflegegesetz 1).
+Verwaltungsrechtspflegegesetz4).
 1
 
-1)
+4)
 
 GS III G/1
 
@@ -210,10 +210,10 @@ Art. 12
 Strafbestimmungen
 
 Zuwiderhandlungen werden gestützt auf die kantonale und eidgenössische
-Jagdgesetzgebung sowie die Kantonale Ordnungsbussenverordnung1) geahndet.
+Jagdgesetzgebung sowie die Kantonale Ordnungsbussenverordnung5) geahndet.
 1
 
-1)
+5)
 
 4
 
@@ -262,6 +262,36 @@ Inhalt geändert
 
 SBE 2021 12
 
+06.07.2023
+
+01.08.2023
+
+Art. 4 Abs. 1, Tabelle, "10–17, 33"
+
+umbenannt
+
+SBE 2023 30
+
+06.07.2023
+
+01.08.2023
+
+Art. 6 Abs. 1, d.
+
+geändert
+
+SBE 2023 30
+
+06.07.2023
+
+01.08.2023
+
+Anhang 1
+
+Inhalt geändert
+
+SBE 2023 30
+
 5
 
 VI E/22/7
@@ -287,6 +317,16 @@ eingefügt
 
 SBE 2021 12
 
+Art. 4 Abs. 1, Tabelle, "10–17, 33"
+
+06.07.2023
+
+01.08.2023
+
+umbenannt
+
+SBE 2023 30
+
 Art. 5 Abs. 5
 
 27.04.2021
@@ -297,6 +337,16 @@ eingefügt
 
 SBE 2021 12
 
+Art. 6 Abs. 1, d.
+
+06.07.2023
+
+01.08.2023
+
+geändert
+
+SBE 2023 30
+
 Anhang 1
 
 27.04.2021
@@ -306,6 +356,16 @@ Anhang 1
 Inhalt geändert
 
 SBE 2021 12
+
+Anhang 1
+
+06.07.2023
+
+01.08.2023
+
+Inhalt geändert
+
+SBE 2023 30
 
 6
 
@@ -426,18 +486,6 @@ Loipen und eingezeichneten Wegen oder
 Routen, Leinenpflicht
 
 11 - Bulsterenwald
-
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
-
-Ruhezeit:
-
-21.12. - 30.04.
-
-Schutzbestimmung: Betreten oder befahren nur auf Pisten,
-Loipen und eingezeichneten Wegen oder
-Routen, Leinenpflicht
-
-12 - Gulderstock Saumen
 
 Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
 
