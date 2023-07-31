@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.133"
 title: "Promotionsordnung für das Kurzzeitgymnasium der Kantonsschule Menzingen"
 lang: "de"
-version: "2020-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.133/versions/2118/show_as_json"
+version: "2023-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.133/versions/2461/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21585"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Promotionsordnung für das Kurzzeitgymnasium der Kantonsschule Menzingen
 
 (PO KZG KSM)
 
-Vom 26. März 2015 (Stand 1. August 2020)
+Vom 26. März 2015 (Stand 1. August 2023)
 
 Die Schulkommission der kantonalen Mittelschulen des Kantons Zug,
 
@@ -31,7 +31,7 @@ beschliesst:
 
 ###### § 2 Information
 
-<sup>1</sup> Die Schule informiert die Schülerinnen und Schüler über den Leistungsstand gemäss Zeugnis, Zwischenbericht und Lernbericht.
+<sup>1</sup> Die Schule informiert die Schülerinnen und Schüler über den Leistungsstand gemäss Zeugnis, Zwischenzeugnis und gegebenenfalls Zwischenbericht. \*
 
 <sup>2</sup> Die Schule regelt die Information der Erziehungsberechtigten minderjähriger Schülerinnen und Schüler.
 
@@ -41,12 +41,12 @@ beschliesst:
 
 ###### § 3 Beurteilungszeitpunkt
 
-<sup>1</sup> Die promotionswirksame Beurteilung der Schülerinnen und Schüler mittels Zeugnisses erfolgt jeweils am Ende des Schuljahrs. \*
+<sup>1</sup> Die promotionswirksame Beurteilung der Schülerinnen und Schüler erfolgt jeweils am Ende des Schuljahrs. \*
 
 - a) \* …
 - b) \* …
 
-<sup>2</sup> Das erste Semester der ersten Klasse wird mit einem nicht promotionswirksamen Orientierungszeugnis abgeschlossen. \*
+<sup>2</sup> … \*
 
 ###### § 4 Inhalt
 
@@ -55,11 +55,11 @@ beschliesst:
 - a) den Promotionsentscheid;
 - b) Angaben über die Leistungen in den einzelnen Fächern;
 - c) die Bestätigung über den Besuch des Unterrichts in weiteren Fächern;
-- d) den Vermerk über unentschuldigte Absenzen im abgelaufenen Semester respektive Schuljahr;
+- d) \* den Vermerk über unentschuldigte Absenzen im abgelaufenen Schuljahr;
 - e) den Vermerk über einen Ein- oder Austritt während des Schuljahrs;
 - f) Beschlüsse und allfällige Bemerkungen der Promotionskonferenz.
 
-<sup>1a</sup> Im Orientierungszeugnis des ersten Semesters der ersten Klasse wird auf den Vermerk Promotionsentscheid gemäss Abs. 1 Bst. a verzichtet. \*
+<sup>1a</sup> … \*
 
 <sup>2</sup> Auf Bemerkungen zur Persönlichkeit oder zur Arbeitshaltung ist im Zeugnis zu verzichten.
 
@@ -72,25 +72,25 @@ beschliesst:
 - e) 2 = schwach
 - f) 1 = sehr schwach
 
-## 2.2. Zwischenbericht und Lernbericht
+## 2.2. Zwischenzeugnis und Zwischenbericht \*
 
 ###### § 5 Grundsatz
 
-<sup>1</sup> Die Beurteilung der Schülerinnen und Schüler mittels Zwischenbericht beziehungsweise Lernbericht ist nicht promotionswirksam.
+<sup>1</sup> Die Beurteilung der Schülerinnen und Schüler mittels Zwischenzeugnis und Zwischenbericht ist nicht promotionswirksam. \*
 
 ###### § 6 Zwischenbericht
 
-<sup>1</sup> In der Klassenstufe mit Semesterpromotion wird Mitte des Semesters der Leistungsstand der Schülerinnen und Schüler erhoben.
+<sup>1</sup> In der Mitte des Semesters kann der Leistungsstand der Schülerinnen und Schüler erhoben werden. \*
 
-<sup>2</sup> Die Schulleitung legt zu Beginn des Schuljahrs die Termine der Zwischenberichte fest.
+<sup>2</sup> Die Schulleitung legt die Termine der Zwischenberichte fest. \*
 
-###### § 7 Lernbericht
+###### § 7 Zwischenzeugnis \*
 
-<sup>1</sup> In den Klassenstufen mit Jahrespromotion nimmt die Lernberichtskonferenz die Beurteilung der Schülerinnen und Schüler sowie der Klasse vor.
+<sup>1</sup> Die Klassenkonferenz nimmt die Beurteilung der Schülerinnen und Schüler sowie der Klasse vor. \*
 
-<sup>2</sup> Über die Zusammensetzung und Organisation der Lernberichtskonferenz entscheidet die Schulleitung.
+<sup>2</sup> Über die Zusammensetzung und Organisation der Klassenkonferenz entscheidet die Schulleitung. \*
 
-<sup>3</sup> Die Beurteilung aller Schülerinnen und Schüler mittels Lernbericht erfolgt am Ende des 1. Semesters.
+<sup>3</sup> Die Beurteilung aller Schülerinnen und Schüler mittels Zwischenzeugnis erfolgt am Ende des 1. Semesters jedes Schuljahrs. \*
 
 # 3. Promotion
 
@@ -156,25 +156,25 @@ beschliesst:
 
 ###### § 14 Wegweisung von der Schule
 
-<sup>1</sup> Die Schülerinnen und Schüler der 1. Klasse werden von der Schule weggewiesen, wenn sie am Ende des 2. Semesters die Promotionsbedingungen nicht erfüllen.
+<sup>1</sup> Die Schülerinnen und Schüler der 1. Klasse werden von der Schule weggewiesen, wenn sie am Ende des Schuljahrs die Promotionsbedingungen nicht erfüllen. \*
 
 <sup>2</sup> Die Schülerinnen und Schüler werden von der Schule weggewiesen, wenn sie zum zweiten Mal zurückversetzt werden müssten. Dies gilt auch bei freiwilliger Repetition.
 
 <sup>3</sup> Muss eine Schülerin oder ein Schüler die Schule verlassen oder entscheidet sie oder er sich, die Schule zu verlassen, kann das zuständige Schulleitungsmitglied ein Hospitium gewähren. Das Hospitium dauert maximal ein Semester.
 
-# 4. Übergangs- und Schlussbestimmungen
+# 4. … \*
 
 ###### § 15 Übergangsbestimmung
 
-<sup>1</sup> Die Promotionsordnung gilt erstmals für Schülerinnen und Schüler, die im Schuljahr 2015/16 die 1. und 2. Klasse des Kurzzeitgymnasiums besuchen. Für die 3. und 4. Klasse des Kurzzeitgymnasiums gilt weiterhin die Promotionsordnung für die Kantonsschule Menzingen vom 26. Juni 2002[^2].
+<sup>1</sup> … \*
 
-<sup>2</sup> Wechselt eine Schülerin oder ein Schüler aufgrund einer Repetition oder eines Austauschjahres in eine Klasse, für die bereits diese Promotionsordnung gilt, so werden die neuen Bestimmungen angewendet. Ergeben sich daraus im Einzelfall Unklarheiten, so sind diese von der zuständigen Rektorin oder dem zuständigen Rektor zusammen mit der Leiterin oder dem Leiter des Amts für Mittelschulen und Pädagogische Hochschule zu lösen.
+<sup>2</sup> … \*
 
-<sup>3</sup> Negative Promotionsentscheide, Rückversetzungen und freiwillige Repetitionen bleiben nach dem Inkrafttreten der vorliegenden Promotionsordnung oder nach einem Wechsel zur vorliegenden Promotionsordnung bestehen.
+<sup>3</sup> … \*
 
 ###### § 16 Schlussbestimmung
 
-<sup>1</sup> Die Promotionsordnung für die Kantonsschule Menzingen vom 26. Juni 2002[^3] wird per 1. August 2017 aufgehoben.
+<sup>1</sup> … \*
 
 GS 2015/027
 
@@ -190,20 +190,56 @@ GS 2015/027
 | 26.03.2018 | 01.08.2018 | § 4 Abs. 1a | eingefügt | GS 2018/016 |
 | 23.10.2019 | 01.08.2020 | § 10 Abs. 1, a) | geändert | GS 2020/038 |
 | 23.10.2019 | 01.08.2020 | § 10 Abs. 1, b) | geändert | GS 2020/038 |
+| 22.05.2023 | 01.08.2023 | § 2 Abs. 1 | geändert | GS 2023/039 |
+| 22.05.2023 | 01.08.2023 | § 3 Abs. 1 | geändert | GS 2023/039 |
+| 22.05.2023 | 01.08.2023 | § 3 Abs. 2 | aufgehoben | GS 2023/039 |
+| 22.05.2023 | 01.08.2023 | § 4 Abs. 1, d) | geändert | GS 2023/039 |
+| 22.05.2023 | 01.08.2023 | § 4 Abs. 1a | aufgehoben | GS 2023/039 |
+| 22.05.2023 | 01.08.2023 | Titel 2.2. | geändert | GS 2023/039 |
+| 22.05.2023 | 01.08.2023 | § 5 Abs. 1 | geändert | GS 2023/039 |
+| 22.05.2023 | 01.08.2023 | § 6 Abs. 1 | geändert | GS 2023/039 |
+| 22.05.2023 | 01.08.2023 | § 6 Abs. 2 | geändert | GS 2023/039 |
+| 22.05.2023 | 01.08.2023 | § 7 | Titel geändert | GS 2023/039 |
+| 22.05.2023 | 01.08.2023 | § 7 Abs. 1 | geändert | GS 2023/039 |
+| 22.05.2023 | 01.08.2023 | § 7 Abs. 2 | geändert | GS 2023/039 |
+| 22.05.2023 | 01.08.2023 | § 7 Abs. 3 | geändert | GS 2023/039 |
+| 22.05.2023 | 01.08.2023 | § 14 Abs. 1 | geändert | GS 2023/039 |
+| 22.05.2023 | 01.08.2023 | Titel 4. | aufgehoben | GS 2023/039 |
+| 22.05.2023 | 01.08.2023 | § 15 Abs. 1 | aufgehoben | GS 2023/039 |
+| 22.05.2023 | 01.08.2023 | § 15 Abs. 2 | aufgehoben | GS 2023/039 |
+| 22.05.2023 | 01.08.2023 | § 15 Abs. 3 | aufgehoben | GS 2023/039 |
+| 22.05.2023 | 01.08.2023 | § 16 Abs. 1 | aufgehoben | GS 2023/039 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.03.2015 | 01.08.2015 | Erstfassung | GS 2015/027 |
+| § 2 Abs. 1 | 22.05.2023 | 01.08.2023 | geändert | GS 2023/039 |
 | § 3 Abs. 1 | 26.03.2018 | 01.08.2018 | geändert | GS 2018/016 |
+| § 3 Abs. 1 | 22.05.2023 | 01.08.2023 | geändert | GS 2023/039 |
 | § 3 Abs. 1, a) | 26.03.2018 | 01.08.2018 | aufgehoben | GS 2018/016 |
 | § 3 Abs. 1, b) | 26.03.2018 | 01.08.2018 | aufgehoben | GS 2018/016 |
 | § 3 Abs. 2 | 26.03.2018 | 01.08.2018 | eingefügt | GS 2018/016 |
+| § 3 Abs. 2 | 22.05.2023 | 01.08.2023 | aufgehoben | GS 2023/039 |
+| § 4 Abs. 1, d) | 22.05.2023 | 01.08.2023 | geändert | GS 2023/039 |
 | § 4 Abs. 1a | 26.03.2018 | 01.08.2018 | eingefügt | GS 2018/016 |
+| § 4 Abs. 1a | 22.05.2023 | 01.08.2023 | aufgehoben | GS 2023/039 |
+| Titel 2.2. | 22.05.2023 | 01.08.2023 | geändert | GS 2023/039 |
+| § 5 Abs. 1 | 22.05.2023 | 01.08.2023 | geändert | GS 2023/039 |
+| § 6 Abs. 1 | 22.05.2023 | 01.08.2023 | geändert | GS 2023/039 |
+| § 6 Abs. 2 | 22.05.2023 | 01.08.2023 | geändert | GS 2023/039 |
+| § 7 | 22.05.2023 | 01.08.2023 | Titel geändert | GS 2023/039 |
+| § 7 Abs. 1 | 22.05.2023 | 01.08.2023 | geändert | GS 2023/039 |
+| § 7 Abs. 2 | 22.05.2023 | 01.08.2023 | geändert | GS 2023/039 |
+| § 7 Abs. 3 | 22.05.2023 | 01.08.2023 | geändert | GS 2023/039 |
 | § 10 Abs. 1, a) | 23.10.2019 | 01.08.2020 | geändert | GS 2020/038 |
 | § 10 Abs. 1, b) | 23.10.2019 | 01.08.2020 | geändert | GS 2020/038 |
+| § 14 Abs. 1 | 22.05.2023 | 01.08.2023 | geändert | GS 2023/039 |
+| Titel 4. | 22.05.2023 | 01.08.2023 | aufgehoben | GS 2023/039 |
+| § 15 Abs. 1 | 22.05.2023 | 01.08.2023 | aufgehoben | GS 2023/039 |
+| § 15 Abs. 2 | 22.05.2023 | 01.08.2023 | aufgehoben | GS 2023/039 |
+| § 15 Abs. 3 | 22.05.2023 | 01.08.2023 | aufgehoben | GS 2023/039 |
+| § 16 Abs. 1 | 22.05.2023 | 01.08.2023 | aufgehoben | GS 2023/039 |
 
 [^1]: BGS 414.11
-[^2]: BGS 414.131
-[^3]: BGS 414.131
