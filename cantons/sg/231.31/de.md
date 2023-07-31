@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "231.31"
 title: "Ergänzende Verordnung über das Arbeitsverhältnis der Lehrpersonen an Berufs- und Weiterbildungszentren"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/185272/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231342/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15968"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Ergänzende Verordnung über das Arbeitsverhältnis der
 Lehrpersonen an Berufs- und Weiterbildungszentren
-vom 24. März 2015 (Stand 1. August 2016)
+vom 24. März 2015 (Stand 1. August 2023)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -31,7 +31,7 @@ Geltungsbereich
 
 Dieser Erlass gilt an kantonalen Berufs- und Weiterbildungszentren (nachfolgend BWZ) für das Arbeitsverhältnis von:
 a) Lehrpersonen der Grundbildung;
-b) Lehrpersonen der erweiterten Grundbildung im Bereich Gesundheit;
+b)* …
 c) Rektorinnen und Rektoren;
 d) Lehrpersonen mit Personalführungsaufgaben.
 1
@@ -62,17 +62,23 @@ Art. 2
 Zuständigkeit
 
 Die Zuständigkeit für Begründung und Beendigung sowie Gestaltung des
-Arbeitsverhältnisses richtet sich nach Art. 18 Abs. 3 des Einführungsgesetzes zur
-Bundesgesetzgebung über die Berufsbildung vom 23. September 20074 und nach
-dem Schulreglement des BWZ.
+Arbeitsverhältnisses richtet sich nach Art. 18 Abs. 2 Bst. g des Einführungsgesetzes
+zur Bundesgesetzgebung über die Berufsbildung vom 23. September 20074 und
+nach dem Schulreglement des BWZ.*
 1
+
+Das Amt für Berufsbildung regelt die Einzelheiten der Anforderungen an die
+fachliche und pädagogische Ausbildung der Lehrpersonen in der Grundbildung.*
+2
 
 Art. 3
 
 Unbefristetes oder befristetes Arbeitsverhältnis
 
-Einen unbefristeten Arbeitsvertrag erhält, wer die Aus- und Weiterbildung für
-eine Laufbahn nach dem Anhang zu diesem Erlass nachweist und wem für voraussichtlich zwei Jahre ein bestimmter Beschäftigungsgrad zugesichert werden kann.
+Einen unbefristeten Arbeitsvertrag erhält, wer den Abschluss der Ausbildung für
+eine der Laufbahnen A bis E nach dem Anhang zu diesem Erlass nachweist und
+wem für voraussichtlich zwei Jahre ein bestimmter Beschäftigungsgrad zugesichert
+werden kann.*
 1
 
 2
@@ -88,6 +94,13 @@ Der Lohn richtet sich nach der jeweiligen Laufbahn nach dem Anhang zu diesem
 Erlass.
 1
 
+Eine Einstufung in eine der Laufbahnen C bis E ist auch ohne Nachweis der gemäss Anhang zu diesem Erlass geforderten berufspädagogischen Ausbildung oder
+Zusatzqualifikation möglich. Die betreffenden Lehrpersonen sind verpflichtet, die
+geforderte berufspädagogische Ausbildung oder Zusatzqualifikation innerhalb von
+zwei Jahren seit Aufnahme der Lehrtätigkeit zu beginnen und innerhalb von fünf
+Jahren abzuschliessen.*
+2
+
 Art. 5
 
 b) Laufbahnjahre
@@ -98,6 +111,13 @@ b) Berufstätigkeit mit Bezug zum Berufsauftrag nach Erlangung eines Universitä
 wenigstens 50 Prozent.
 1
 
+4
+
+2
+
+sGS 231.1.
+
+231.31
 Zur Hälfte als Laufbahnjahr nach dem Anhang zu diesem Erlass werden angerechnet:
 a) Unterricht an einer öffentlichen oder öffentlich anerkannten Schule nach abgeschlossener Ausbildung von weniger als 400 Lektionen je Jahr;
 b) Berufstätigkeit ohne Bezug zum Berufsauftrag zu wenigstens 50 Prozent;
@@ -109,15 +129,8 @@ Berücksichtigt wird nur eine Tätigkeit je Kalenderjahr. Halbe Laufbahnjahre we
 
 4
 
-4
-
-2
-
 In besonderen Fällen können weitere Tätigkeiten angerechnet werden.
 
-sGS 231.1.
-
-231.31
 Art. 6
 
 c) Beförderung
@@ -133,7 +146,7 @@ Amt für Berufsbildung regelt das Verfahren.
 
 3
 
-Vorbehalten bleibt Art. 71 der Personalverordnung vom 13. Dezember 20115.
+…*
 
 Art. 7
 
@@ -159,13 +172,20 @@ Art. 9
 
 Ferien
 
-Die Ferientage sind während der unterrichtsfreien Zeit 6 zu beziehen. Die Lehrperson kann in diesem Rahmen die Ferientage grundsätzlich frei bestimmen.
+Die Ferientage sind während der unterrichtsfreien Zeit 5 zu beziehen. Die Lehrperson kann in diesem Rahmen die Ferientage grundsätzlich frei bestimmen.
 1
 
 Vorbehalten bleibt die Festlegung von Arbeitstagen durch die Schulleitung in
 Randwochen der unterrichtsfreien Zeit. Die Schulleitung kündigt diese Arbeitstage rechtzeitig an.
 2
 
+5
+
+Art. 14 der Berufsbildungsverordnung, sGS 231.11.
+
+3
+
+231.31
 Art. 10
 
 Beschäftigungsgrad und Lehrauftrag
@@ -180,19 +200,10 @@ a) Zusammensetzung
 
 Der Lehrauftrag setzt sich zusammen aus:
 a) dem Kernauftrag Unterricht;
-1
-
-5
-6
-
-sGS 143.11.
-Art. 14 der Berufsbildungsverordnung, sGS 231.11.
-
-3
-
-231.31
 b) dem erweiterten Auftrag;
 c) den besonderen Aufträgen.
+1
+
 2
 
 Das Bildungsdepartement regelt die Einzelheiten.
@@ -242,6 +253,9 @@ Jahresdurchschnitt den vertraglich vereinbarten Beschäftigungsgrad um höchsten
 Art. 12 Abs. 2 dieses Erlasses.
 1
 
+4
+
+231.31
 Planbare Abweichungen vom Beschäftigungsgrad werden auf den Lehrauftrag
 des Folgejahres übertragen.
 2
@@ -251,9 +265,6 @@ Abs. 1 dieser Bestimmung weitergehende Über- oder Unterschreitung des Beschäft
 abzubauen.
 3
 
-4
-
-231.31
 Art. 16
 
 f) Nicht planbare zusätzliche Lektionen
@@ -262,7 +273,7 @@ Die Lehrperson kann im Auftrag der zuständigen Stelle des BWZ zusätzliche
 Lektionen erteilen, die nicht planbar sind.
 1
 
-Nicht planbare zusätzliche Lektionen werden grundsätzlich ausbezahlt. Die Entschädigung ergibt sich aus dem Betrag des Jahreslohns einschliesslich 13. Monatslohn, jedoch ohne Sozialzulagen7, geteilt durch die zur Auszahlung bewilligten
+Nicht planbare zusätzliche Lektionen werden grundsätzlich ausbezahlt. Die Entschädigung ergibt sich aus dem Betrag des Jahreslohns einschliesslich 13. Monatslohn, jedoch ohne Sozialzulagen6, geteilt durch die zur Auszahlung bewilligten
 Stellenprozente.
 2
 
@@ -302,23 +313,21 @@ Ende des Schuljahres nach erfülltem 64. oder 63. Altersjahr:
 2. in den Ruhestand übertritt.
 1
 
+6
+
+Art. 57 der Personalverordnung, sGS 143.11.
+
+5
+
+231.31
 Bei einem geringeren Beschäftigungsgrad wird die Altersentlastung anteilmässig
 gewährt.
 2
 
 Rektorinnen und Rektoren beziehen keine Altersentlastung nach Abs. 1 dieser
-Bestimmung. Für sie gilt hingegen Art. 61 der Personalverordnung vom 13. Dezember 20118.*
+Bestimmung. Für sie gilt hingegen Art. 61 der Personalverordnung vom 13. Dezember 20117.*
 3
 
-7
-8
-
-Art. 57 der Personalverordnung, sGS 143.11.
-sGS 143.11.
-
-5
-
-231.31
 Art. 19
 
 Amtspool
@@ -353,6 +362,20 @@ a) Fr. 35'753.– oder
 b) Fr. 30'389.–.
 4
 
+Beschlüsse der Regierung zur Änderung der Löhne nach Art. 37 des Personalgesetzes vom 25. Januar 20118 werden auf die Funktionszulage angewendet. Dies gilt
+ab 1. August 2023 auch für die für das Jahr 2023 beschlossene Änderung der
+Löhne.*
+5
+
+7
+8
+
+6
+
+sGS 143.11.
+sGS 143.1.
+
+231.31
 Art. 21
 
 b) Lehrpersonen mit Personalführungsaufgaben in der Grund- und
@@ -371,9 +394,6 @@ fest. Die Funktionszulage entspricht höchstens dem Wert dreier Jahreswochenlekt
 die Einstufung beim Grundlohn.*
 2
 
-6
-
-231.31
 Art. 21a*
 
 2. Ausnahme bei fehlender pädagogischer Ausbildung
@@ -386,8 +406,15 @@ Erlass erhält.
 
 Die für die Anstellung zuständige Stelle des BWZ legt die Funktionszulage der
 Lehrpersonen ohne pädagogische Ausbildung mit Personalführungsaufgaben in
-der Weiterbildung fest. Die Funktionszulage beträgt höchstens 19'165 Franken.
+der Weiterbildung fest. Die Funktionszulage entspricht höchstens dem Wert
+dreier Jahreswochenlektionen gemäss höchster Einstufung in der Laufbahn A
+nach dem Anhang zu diesem Erlass.*
 2
+
+Beschlüsse der Regierung zur Änderung der Löhne nach Art. 37 des Personalgesetzes vom 25. Januar 201110 werden auf die Funktionszulage angewendet. Dies gilt
+ab 1. August 2023 auch für die für das Jahr 2023 beschlossene Änderung der
+Löhne.*
+3
 
 Art. 22*
 
@@ -401,12 +428,21 @@ Die Rektorin oder der Rektor erteilt im Rahmen der Führungsaufgabe Unterricht
 im Umfang von wenigstens drei Wochenlektionen.
 1
 
+9
+10
+
+sGS 143.1.
+sGS 143.1.
+
+7
+
+231.31
 Die Lehrperson mit Personalführungsaufgaben in der Grund- und Weiterbildung erteilt im Rahmen der Führungsaufgabe Unterricht im Umfang von wenigstens fünf Wochenlektionen.*
 2
 
 Die Lehrperson mit Personalführungsaufgaben in der Weiterbildung, deren
 Grundlohn nach Art. 21a Abs. 1 dieses Erlasses nach Art. 36 des Personalgesetzes
-vom 25. Januar 201110 festgelegt wird, erteilt Unterricht im Umfang von wenigstens fünf Prozent des Beschäftigungsgrads.*
+vom 25. Januar 201111 festgelegt wird, erteilt Unterricht im Umfang von wenigstens fünf Prozent des Beschäftigungsgrads.*
 2bis
 
 Die für die Anstellung zuständige Stelle setzt die Unterrichtsverpflichtung im
@@ -431,15 +467,6 @@ Ausbildungskosten
 Die Lehrperson trägt die Kosten zur Erfüllung der Arbeitsverhältnisvoraussetzungen nach Art. 3 Abs. 1 in Verbindung mit dem Anhang dieses Erlasses.
 1
 
-9
-10
-
-sGS 143.1.
-sGS 143.1.
-
-7
-
-231.31
 Das Amt für Berufsbildung kann ausnahmsweise eine Kostenbeteiligung bewilligen.
 2
 
@@ -463,9 +490,16 @@ Intensivweiterbildung
 Die zuständige Stelle des BWZ kann:
 a) einer Lehrperson der Laufbahn A, B oder E nach dem Anhang zu diesem Erlass nach wenigstens zehnjährigem Unterricht an einem BWZ im Kanton
 St.Gallen und bis fünf Jahre vor dem voraussichtlichen Übertritt in den Ruhestand entlöhnte Intensivweiterbildung von insgesamt höchstens sechs Monaten gestatten. Sie kann Auflagen machen;
-b) eine Intensivweiterbildung anordnen.
 1
 
+11
+
+8
+
+sGS 143.1.
+
+231.31
+b) eine Intensivweiterbildung anordnen.
 Die Lehrperson bezahlt die Kosten einer nicht angeordneten Intensivweiterbildung.
 2
 
@@ -479,11 +513,11 @@ Das Amt für Berufsbildung regelt die Einzelheiten.
 VI. Schlussbestimmungen
 Art. 28
 
-11
+12
 
 Art. 29
 
-12
+13
 
 Art. 30*
 
@@ -494,22 +528,16 @@ Art. 30*
 Der Besitzstand in Bezug auf den Lohn wird für folgende Personen, die bei
 Vollzugsbeginn dieses Nachtrags im Amt sind, gewahrt:
 a) Rektorinnen und Rektoren;
+b) Lehrpersonen mit Personalführungsaufgaben in der Weiterbildung, deren
+Grundlohn nach Art. 21a Abs. 1 dieses Erlasses nach Art. 36 des Personalgesetzes vom 25. Januar 201114 festgelegt wird.
 1
 
-11
 12
-
-8
+13
+14
 
 Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
 Der Vollzugsbeginn wird nicht aufgeführt.
-
-231.31
-b) Lehrpersonen mit Personalführungsaufgaben in der Weiterbildung, deren
-Grundlohn nach Art. 21a Abs. 1 dieses Erlasses nach Art. 36 des Personalgesetzes vom 25. Januar 201113 festgelegt wird.
-
-13
-
 sGS 143.1.
 
 9
@@ -519,6 +547,12 @@ sGS 143.1.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 1, Abs. 1, b)
+Art. 2, Abs. 1
+Art. 2, Abs. 2
+Art. 3, Abs. 1
+Art. 4, Abs. 2
+Art. 6, Abs. 3
 Art. 14, Abs. 1
 Art. 16a
 Art. 18, Abs. 3
@@ -526,23 +560,34 @@ Art. 20, Abs. 1, a)
 Art. 20, Abs. 2
 Art. 20, Abs. 3
 Art. 20, Abs. 4
+Art. 20, Abs. 5
 Art. 21
 Art. 21, Abs. 1
 Art. 21, Abs. 1, a)
 Art. 21, Abs. 2
 Art. 21a
+Art. 21a, Abs. 2
+Art. 21a, Abs. 3
 Art. 22
 Art. 23, Abs. 2
 Art. 23, Abs. 2bis
 Art. 30
+Anhang 1
 
 Änderungstyp
 Grunderlass
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
 geändert
 eingefügt
 eingefügt
 geändert
 aufgehoben
+eingefügt
 eingefügt
 eingefügt
 Artikeltitel geändert
@@ -550,13 +595,22 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
 aufgehoben
 geändert
 eingefügt
 eingefügt
+Inhalt geändert
 
 nGS-Fundstelle
 2016-059
+2023-036
+2023-036
+2023-036
+2023-036
+2023-036
+2023-036
 2016-060
 2016-060
 2016-060
@@ -564,10 +618,17 @@ nGS-Fundstelle
 2016-060
 2016-060
 2016-060
+2023-036
 2016-060
 
 Erlassdatum
 24.03.2015
+16.05.2023
+16.05.2023
+16.05.2023
+16.05.2023
+16.05.2023
+16.05.2023
 03.05.2016
 03.05.2016
 03.05.2016
@@ -575,10 +636,17 @@ Erlassdatum
 03.05.2016
 03.05.2016
 03.05.2016
+16.05.2023
 03.05.2016
 
 Vollzugsbeginn
 01.08.2016
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 01.08.2016
 01.08.2016
 01.08.2016
@@ -586,34 +654,44 @@ Vollzugsbeginn
 01.08.2016
 01.08.2016
 01.08.2016
+01.08.2023
 01.08.2016
 
 2016-060
 2016-060
 2016-060
 2016-060
+2023-036
+2023-036
 2016-060
 2016-060
 2016-060
 2016-060
+2023-036
 
 03.05.2016
 03.05.2016
 03.05.2016
 03.05.2016
+16.05.2023
+16.05.2023
 03.05.2016
 03.05.2016
 03.05.2016
 03.05.2016
+16.05.2023
 
 01.08.2016
 01.08.2016
 01.08.2016
 01.08.2016
+01.08.2023
+01.08.2023
 01.08.2016
 01.08.2016
 01.08.2016
 01.08.2016
+01.08.2023
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -624,12 +702,10 @@ Erlassdatum
 03.05.2016
 03.05.2016
 03.05.2016
-03.05.2016
-03.05.2016
+
+10
 
 Vollzugsbeginn
-01.08.2016
-01.08.2016
 01.08.2016
 01.08.2016
 01.08.2016
@@ -646,37 +722,6 @@ Art. 18, Abs. 3
 Art. 20, Abs. 1, a)
 Art. 20, Abs. 2
 Art. 20, Abs. 3
-Art. 20, Abs. 4
-Art. 21
-
-03.05.2016
-03.05.2016
-03.05.2016
-03.05.2016
-03.05.2016
-03.05.2016
-03.05.2016
-03.05.2016
-
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-
-Art. 21, Abs. 1
-Art. 21, Abs. 1, a)
-Art. 21, Abs. 2
-Art. 21a
-Art. 22
-Art. 23, Abs. 2
-Art. 23, Abs. 2bis
-Art. 30
-
-10
 
 Änderungstyp
 Grunderlass
@@ -685,16 +730,6 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
-eingefügt
-eingefügt
-Artikeltitel geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-eingefügt
 eingefügt
 
 nGS-Fundstelle
@@ -705,45 +740,131 @@ nGS-Fundstelle
 2016-060
 2016-060
 2016-060
-2016-060
-2016-060
-2016-060
-2016-060
-2016-060
-2016-060
-2016-060
-2016-060
-2016-060
-2016-060
 
 231.31
+Erlassdatum Vollzugsbeginn Bestimmung
+03.05.2016
+01.08.2016
+Art. 20, Abs. 4
+03.05.2016
+01.08.2016
+Art. 21
+03.05.2016
+03.05.2016
+03.05.2016
+03.05.2016
+03.05.2016
+03.05.2016
+03.05.2016
+03.05.2016
+16.05.2023
+16.05.2023
+16.05.2023
+16.05.2023
+16.05.2023
+16.05.2023
+16.05.2023
+16.05.2023
+16.05.2023
+16.05.2023
+
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+
+Art. 21, Abs. 1
+Art. 21, Abs. 1, a)
+Art. 21, Abs. 2
+Art. 21a
+Art. 22
+Art. 23, Abs. 2
+Art. 23, Abs. 2bis
+Art. 30
+Art. 1, Abs. 1, b)
+Art. 2, Abs. 1
+Art. 2, Abs. 2
+Art. 3, Abs. 1
+Art. 4, Abs. 2
+Art. 6, Abs. 3
+Art. 20, Abs. 5
+Art. 21a, Abs. 2
+Art. 21a, Abs. 3
+Anhang 1
+
+Änderungstyp
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+eingefügt
+Inhalt geändert
+
+nGS-Fundstelle
+2016-060
+2016-060
+2016-060
+2016-060
+2016-060
+2016-060
+2016-060
+2016-060
+2016-060
+2016-060
+2023-036
+2023-036
+2023-036
+2023-036
+2023-036
+2023-036
+2023-036
+2023-036
+2023-036
+2023-036
 
 11
 
 231.31
-Anhang
-Besoldung nach Art. 4 der Ergänzenden Verordnung über das Arbeitsverhältnis der
+Anhang1
+Lohn nach Art. 4 der Ergänzenden Verordnung über das Arbeitsverhältnis der
 Lehrpersonen an Berufs- und Weiterbildungszentren (EVA-BS)
 Fett hervorgehobene Stufen kennzeichnen einen Klassenwechsel, der bei einer Beförderung nach Art. 6 EVA-BS erfolgt.
 Laufbahn A Klassen A22 – A29
 Lehrpersonen
 −	mit fachlichem Abschluss auf der Stufe Universität, Fachhochschule oder höhere
-Berufsbildung inklusive Praktikum sowie mit pädagogischem Abschluss auf der
-Stufe Universität oder Fachhochschule inklusive berufspädagogischer Bildung;
-− in beliebigen Fächern ausser Sport unterrichtend.
+Berufsbildung sowie mit pädagogischem Abschluss im Umfang von wenigstens
+1΄800 Lernstunden auf Hochschulstufe inklusive berufspädagogischer Bildung;
+− in beliebigen Fächern ausser in Brückenangeboten oder in Sport unterrichtend.
 Das Vollpensum beträgt 25 Lektionen.
-Die Einreihung erfolgt als Lehrerin / Lehrer an einer Berufsschule nach Anhang 1
-zur Personalverordnung vom 13. Dezember 20111.
-
-1
-
 Laufbahnjahre
-
-Klasse / Stufe
-
-Laufbahnjahre
-
-Klasse / Stufe
 
 1.
 2.
@@ -759,6 +880,10 @@ Klasse / Stufe
 12.
 13.
 
+1
+
+Klasse / Stufe
+
 22 / 1
 22 / 2
 22 / 3
@@ -773,6 +898,8 @@ Klasse / Stufe
 27 / 6
 27 / 7
 
+Laufbahnjahre
+
 14.
 15.
 16.
@@ -786,6 +913,10 @@ Klasse / Stufe
 24.
 25.
 
+Geändert durch II. Nachtrag vom 16. Mai 2023, nGS 2023-036.
+
+Klasse / Stufe
+
 27 / 8
 28 / 8
 28 / 8
@@ -798,27 +929,14 @@ Klasse / Stufe
 28 / 8
 28 / 8
 29 / 8
-
-sGS 143.11.
 
 231.31
 Laufbahn B Klassen A22 – A29
 Lehrpersonen
-− mit Abschluss für Turnen und Sport sowie Lehramt für die Sekundarstufe II;
-− in Sport unterrichtend.
+−	mit einem Universitäts- oder Fachhochschulabschluss für Sport sowie Lehrbefähigung für die Sekundarstufe II;
+− in Sport unterrichtend ausser in Brückenangeboten.
 Das Vollpensum beträgt 27 Lektionen.
-Die Einreihung erfolgt als Lehrerin / Lehrer an einer Berufsschule nach Anhang 1
-zur Personalverordnung vom 13. Dezember 20112.
-
-2
-
 Laufbahnjahre
-
-Klasse / Stufe
-
-Laufbahnjahre
-
-Klasse / Stufe
 
 1.
 2.
@@ -833,6 +951,8 @@ Klasse / Stufe
 11.
 12.
 13.
+
+Klasse / Stufe
 
 22 / 1
 22 / 2
@@ -848,6 +968,8 @@ Klasse / Stufe
 27 / 6
 27 / 7
 
+Laufbahnjahre
+
 14.
 15.
 16.
@@ -860,6 +982,8 @@ Klasse / Stufe
 23.
 24.
 25.
+
+Klasse / Stufe
 
 27 / 8
 28 / 8
@@ -874,27 +998,15 @@ Klasse / Stufe
 28 / 8
 29 / 8
 
-sGS 143.11.
-
 231.31
 Laufbahn C Klassen A22 – A27
 Lehrpersonen
-− mit einem Universitäts- oder Fachhochschulabschluss;
-− in beliebigen Fächern unterrichtend.
+−	mit einem Universitäts- oder Fachhochschulabschluss inklusive berufspädagogischer Bildung im Umfang von wenigstens 300 Lernstunden;
+−	in beliebigen Fächern oder am Gestalterischen Vorkurs für Jugendliche oder in
+der Vorlehre unterrichtend.
 Das rechnerische Vollpensum beträgt 28 Lektionen. Die Lehrperson unterrichtet in
 der Regel höchstens 15 Lektionen.
-Die Einreihung erfolgt als Lehrerin/Lehrer an einer Berufsschule nach Anhang 1 zur
-Personalverordnung vom 13. Dezember 20113.
-
-3
-
 Laufbahnjahre
-
-Klasse / Stufe
-
-Laufbahnjahre
-
-Klasse / Stufe
 
 1.
 2.
@@ -909,6 +1021,8 @@ Klasse / Stufe
 11.
 12.
 13.
+
+Klasse / Stufe
 
 22 / 1
 22 / 2
@@ -924,6 +1038,8 @@ Klasse / Stufe
 25 / 6
 25 / 7
 
+Laufbahnjahre
+
 14.
 15.
 16.
@@ -936,6 +1052,8 @@ Klasse / Stufe
 23.
 24.
 25.
+
+Klasse / Stufe
 
 25 / 8
 26 / 8
@@ -950,27 +1068,16 @@ Klasse / Stufe
 26 / 8
 27 / 8
 
-sGS 143.11.
-
 231.31
 Laufbahn D Klassen A20 – A24
 Lehrpersonen
-− mit höherem Berufsabschluss ohne Universitäts- oder Fachhochschulabschluss;
-− in beliebigen Fächern unterrichtend.
+−	mit höherem Berufsabschluss ohne Universitäts- oder Fachhochschulabschluss
+inklusive berufspädagogischer Bildung im Umfang von wenigstens 300 Lernstunden;
+−	in beliebigen Fächern oder am Gestalterischen Vorkurs für Jugendliche oder in
+der Vorlehre mit Schwerpunktthema unterrichtend.
 Das rechnerische Vollpensum beträgt 28 Lektionen. Die Lehrperson unterrichtet in
 der Regel höchstens 15 Lektionen.
-Die Einreihung erfolgt als Lehrerin / Lehrer an einer Berufsschule nach Anhang 1
-zur Personalverordnung vom 13. Dezember 20114.
-
-4
-
 Laufbahnjahre
-
-Klasse / Stufe
-
-Laufbahnjahre
-
-Klasse / Stufe
 
 1.
 2.
@@ -985,6 +1092,8 @@ Klasse / Stufe
 11.
 12.
 13.
+
+Klasse / Stufe
 
 20 / 1
 20 / 2
@@ -1000,6 +1109,8 @@ Klasse / Stufe
 22 / 7
 22/7
 
+Laufbahnjahre
+
 14.
 15.
 16.
@@ -1012,6 +1123,8 @@ Klasse / Stufe
 23.
 24.
 25.
+
+Klasse / Stufe
 
 22 / 8
 23 / 8
@@ -1026,23 +1139,15 @@ Klasse / Stufe
 23 / 8
 24 / 8
 
-sGS 143.11.
-
 231.31
 Laufbahn E Klassen A22 – A27
 Lehrpersonen
-− welche die Wahlvoraussetzungen für die Sekundarstufe I erfüllen;
+−	mit Lehrbefähigung für die Sekundarstufe I oder für die Primarstufe mit einer
+anerkannten Zusatzqualifikation für allgemeinbildenden Unterricht und Berufswahl;
+−	mit einem Universitäts- oder Fachhochschulabschluss für Sport sowie Lehrbefähigung für die Sekundarstufe II;
 − an Brückenangeboten unterrichtend.
 Das Vollpensum beträgt 27 Lektionen.
-Die Einreihung erfolgt als Lehrerin / Lehrer an einer Berufsschule nach Anhang 1
-zur Personalverordnung vom 13. Dezember 20115.
 Laufbahnjahre
-
-Klasse / Stufe
-
-Laufbahnjahre
-
-Klasse / Stufe
 
 1.
 2.
@@ -1058,6 +1163,8 @@ Klasse / Stufe
 12.
 13.
 
+Klasse / Stufe
+
 22 / 1
 22 / 2
 22 / 3
@@ -1072,6 +1179,8 @@ Klasse / Stufe
 25 / 6
 25 / 7
 
+Laufbahnjahre
+
 14.
 15.
 16.
@@ -1084,6 +1193,8 @@ Klasse / Stufe
 23.
 24.
 25.
+
+Klasse / Stufe
 
 25 / 8
 26 / 8
@@ -1099,16 +1210,12 @@ Klasse / Stufe
 27 / 8
 
 Laufbahn F Klasse A20
-Lehrpersonen, welche die Voraussetzungen der Laufbahnen A bis E nicht erfüllen.
+Lehrpersonen, welche für keine der Laufbahnen A bis E die fachliche Qualifika­tion
+erfüllen.
 Das rechnerische Vollpensum beträgt 28 Lektionen. Die Lehrperson unterrichtet in
-der Regel höchstens 15 Lektionen.
-Die Einreihung erfolgt als Lehrerin / Lehrer an einer Berufsschule nach Anhang 1
-zur Personalverordnung vom 13. Dezember 20116. Es sind höchstens drei Beförderungen nach Art. 6 Abs. 1 EVA-BS möglich.
-Bei Erlangung der Voraussetzungen für eine der Laufbahnen A bis E: Beförderung in
-die Klasse und Stufe mit der nächsthöheren Besoldung der entsprechenden Laufbahn (ausgehend von der aktuellen Besoldung).
-
-5
-6
-
-sGS 143.11.
-sGS 143.11.
+der Regel höchstens vier Lektionen. Eine Anstellung über vier Lektionen ist nur in
+begründeten Ausnahmefällen oder im Sinn einer Stellvertretung möglich.
+Es sind höchstens drei Beförderungen nach Art. 6 Abs. 1 EVA-BS möglich.
+Eine Anstellung ist nur unter der Auflage möglich, dass eine fachlich adäquate Ausbildung bereits begonnen wurde oder innerhalb von zwei Jahren abgeschlossen
+wird. Bei Erlangung der Voraussetzungen für eine der Laufbahnen A bis E: Beförderung in die Klasse und Stufe mit der nächsthöheren Besoldung der entsprechenden
+Laufbahn (ausgehend von der aktuellen Besoldung).
