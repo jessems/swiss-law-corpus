@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "132.100"
 title: "Gesetz über Wahlen und Abstimmungen"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/132.100/versions/5111/show_as_json"
+version: "2023-08-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/132.100/versions/6765/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3739"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über Wahlen und Abstimmungen[^1]
 
 (Wahlgesetz)
 
-Vom 21. April 1994 (Stand 1. Januar 2021)
+Vom 21. April 1994 (Stand 1. August 2023)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -287,7 +287,7 @@ beschliesst:[^3]
 
 <sup>1</sup> Der Grosse Rat wird auf eine Amtsdauer von vier Jahren gewählt.
 
-<sup>2</sup> Die Legislaturperiode des Grossen Rates beginnt jeweils in der ersten Hälfte Februar mit der konstituierenden Sitzung des neu gewählten Rates.
+<sup>2</sup> Die Amtsperiode des Grossen Rates beginnt jeweils am 1. Februar nach den Neuwahlen. \*
 
 ###### § 34 \* Regierungsrat und Regierungspräsidium
 
@@ -552,7 +552,7 @@ beschliesst:[^3]
 
 ###### § 66 \* Amtliche Wahlzettel
 
-<sup>1</sup> Der amtliche Wahlzettel enthält
+<sup>1</sup> Der amtliche Wahlzettel enthält:
 
 - a) die bereinigten Wahlvorschläge in der Reihenfolge der ihnen zugewiesenen Ordnungsnummern und mit ihren Bezeichnungen;
 - b) leere Linien in der Zahl der zu wählenden Kandidatinnen und Kandidaten;
@@ -818,6 +818,7 @@ KB 16.11.1994
 | 13.04.2016 | 01.07.2017 | § 51 | aufgehoben | KB 02.06.2018 |
 | 13.04.2016 | 01.07.2017 | § 52 Abs. 1 | geändert | KB 02.06.2018 |
 | 18.09.2019 | 01.01.2021 | § 12b | eingefügt | KB 19.10.2019 |
+| 08.02.2023 | 01.08.2023 | § 33 Abs. 2 | geändert | KB 11.02.2023 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -850,6 +851,7 @@ KB 16.11.1994
 | § 31 Abs. 1, lit. c) | 03.06.2015 | 30.12.2015 | geändert | KB 06.06.2015 |
 | § 31 Abs. 1, lit. d) | 15.11.2006 | 13.07.2006 | aufgehoben | - |
 | § 32 Abs. 3 | 21.09.2011 | 06.11.2011 | geändert | - |
+| § 33 Abs. 2 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
 | § 34 | 27.06.2007 | 13.09.2007 | totalrevidiert | - |
 | § 35 Abs. 1 | 27.06.2007 | 13.09.2007 | geändert | - |
 | § 35 Abs. 2 | 21.09.2011 | 06.11.2011 | aufgehoben | - |
