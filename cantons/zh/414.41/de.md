@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.41"
 title: "Gesetz über die Pädagogische Hochschule"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185626/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231402/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22350"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Volksschule und der Berufsfachschulen. Sie beteiligt sich an der Weiterbildung f
 didaktische sowie Beratungs- und Beurteilungskompetenzen. Sie fördert interdisziplinäres Wissen, kritische Urteilskraft, das Arbeiten im
 Team und die Entwicklung der Persönlichkeit.
 
-1. 4. 20 - 108
+1. 10. 23 - 122
 
 1
 
@@ -73,22 +73,25 @@ Anrechnung von Studienleistungen.
 entscheidet der Regierungsrat.
 
 2. Teil: Ausbildung
-A. Zulassung
+A. Zulassung und Eignung20
 Fachliche
-§ 6.13 1 Zum Studium für Lehrkräfte der Kindergartenstufe wird
-Voraussetzungen zugelassen, wer eine der folgenden Voraussetzungen erfüllt:
-a. Für die
-a. eidgenössisch anerkannte gymnasiale Maturität oder Nachweis einer
-Kindergartenals gleichwertig anerkannten Vorbildung,
-stufe
+Voraussetzungen
+a. für die Stufen
+der obligatorischen Schule
+(Schuljahre 1
+bis 11)
 
-b. anerkannter Abschluss einer Fachmittelschule oder Nachweis einer
-als gleichwertig anerkannten Vorbildung,
-c. anerkannter Abschluss einer dreijährigen Handelsmittelschule,
-d. eidgenössisch anerkannte Berufsmaturität oder Abschluss einer
-mindestens dreijährigen anerkannten Berufsausbildung mit mehrjähriger Berufserfahrung.
-2 Bei Abschlüssen gemäss Abs. 1 lit. c und d ist eine Ergänzungsprüfung abzulegen. Diese dient dem Nachweis der Gleichwertigkeit
-mit dem Fachmittelschulabschluss. Geprüft werden fachliche Kompetenzen. Festgestellte Mängel müssen vor Studienbeginn behoben werden.
+§ 6.20 1 Zum Studium für Lehrkräfte der Stufen der obligatorischen
+Schule wird zugelassen, wer Inhaberin oder Inhaber ist:
+a. einer eidgenössisch anerkannten gymnasialen Maturität,
+b. einer Berufsmaturität mit bestandener Ergänzungsprüfung zu den
+universitären Hochschulen,
+c. einer Fachmaturität mit bestandener Ergänzungsprüfung zu den universitären Hochschulen,
+d. eines Hochschuldiploms,
+e. eines Abschlusses einer dreijährigen anerkannten Schule der Sekundarstufe II und eines Äquivalenznachweises zur Ergänzungsprüfung
+zu den universitären Hochschulen oder
+f. eines eidgenössischen Fähigkeitszeugnisses mit mehrjähriger Berufserfahrung und eines Äquivalenznachweises zur Ergänzungsprüfung
+zu den universitären Hochschulen.
 
 2
 
@@ -96,20 +99,21 @@ Gesetz über die Pädagogische Hochschule (PHG)
 
 414.41
 
-§ 7.13 1 Zum Studium für Lehrkräfte der Primarstufe oder der Kin- b. Für die
-dergarten-Unterstufe wird zugelassen, wer eine der folgenden Voraus- Primarstufe
-und die
-setzungen erfüllt:
-Kindergartena. eidgenössisch anerkannte gymnasiale Maturität oder Nachweis einer Unterstufe
-als gleichwertig anerkannten Vorbildung,
-b. anerkannte Fachmaturität Pädagogik oder Nachweis einer als gleichwertig anerkannten Vorbildung,
-c. anerkannte Fachmaturität für ein anderes Berufsfeld als Pädagogik
-oder eidgenössisch anerkannte Berufsmaturität, wenn vor Studienbeginn eine Ergänzungsprüfung erfolgreich abgelegt wurde,
-d. erfolgreicher Abschluss eines Aufnahmeverfahrens, bei dem anerkannte Ausbildungsabschlüsse der Sekundarstufe II angemessen zu
-berücksichtigen sind.
-2 Ergänzungsprüfung und Aufnahmeverfahren gemäss Abs. 1 lit. c
-und d dienen dem Nachweis der Gleichwertigkeit mit der Fachmaturität Pädagogik. Geprüft werden fachliche Kompetenzen.
-3 Der Kanton kann Kurse zur Vorbereitung auf die Ergänzungsprüfung und das Aufnahmeverfahren anbieten.
+2 Der Äquivalenznachweis gemäss Abs. 1 lit. e und f wird im Rahmen einer Prüfung erbracht. Geprüft werden fachliche Kompetenzen.
+Der Kanton kann Kurse zur Vorbereitung auf die Prüfung für den Äquivalenznachweis anbieten.
+3 Wer zum Studium für Lehrkräfte der Sekundarstufe I an der Pädagogischen Hochschule gemäss Abs. 1 zugelassen ist, ist zum Besuch der
+entsprechenden fachwissenschaftlichen Ausbildung an der Universität
+berechtigt.
+
+§ 7.20 1 Zum Studium für Lehrkräfte der Kindergarten- und der b. für die
+Primarstufe wird zudem zugelassen, wer Inhaberin oder Inhaber ist: Kindergartenund die Primara. einer anerkannten Fachmaturität für das Berufsfeld Pädagogik,
+stufe (Schulb. eines Abschlusses einer dreijährigen anerkannten Schule der Sekun- jahre 1 bis 8)
+darstufe II und eines Äquivalenznachweises zur Fachmaturität für
+das Berufsfeld Pädagogik oder
+c. eines eidgenössischen Fähigkeitszeugnisses mit mehrjähriger Berufserfahrung und eines Äquivalenznachweises zur Fachmaturität für
+das Berufsfeld Pädagogik.
+2 Der Äquivalenznachweis gemäss Abs. 1 lit. b und c wird im Rahmen einer Prüfung erbracht. Geprüft werden fachliche Kompetenzen.
+Der Kanton kann Kurse zur Vorbereitung auf die Prüfung für den Äquivalenznachweis anbieten.
 § 7 a.12 1 Zum Studium für Lehrkräfte der Sekundarstufe I wird c. Für die
 Sekundarstufe I
 zugelassen, wer eine der folgenden Voraussetzungen erfüllt:
@@ -124,20 +128,23 @@ fachliche Kompetenzen.
 4 Die Zulassung zur Pädagogischen Hochschule berechtigt zum
 Besuch der entsprechenden fachwissenschaftlichen Ausbildung an der
 Universität.
-§ 7 b.17 Voraussetzungen für die Zulassung zu den Studiengängen Studiengänge
-für Querfür Quereinsteigende sind:
-einsteigende
-a. vollendetes 30. Altersjahr,
-b. Bachelorabschluss auf Hochschulstufe oder gleichwertige Ausbildung oder für die Kindergartenstufe Zulassungsausweis gemäss § 6,
-c. Berufserfahrung,
-d. erfolgreich abgeschlossenes Aufnahmeverfahren.
-1. 4. 20 - 108
+
+1. 10. 23 - 122
 
 3
 
 414.41
 
 Gesetz über die Pädagogische Hochschule (PHG)
+
+Studium für
+Quereinsteigende
+
+§ 7 b.20 Voraussetzungen für die Zulassung zum Studium für Quereinsteigende sind:
+a. vollendetes 30. Altersjahr,
+b. Bachelorabschluss auf Hochschulstufe oder gleichwertige Ausbildung,
+c. mehrjährige Berufserfahrung,
+d. erfolgreich abgeschlossenes Aufnahmeverfahren.
 
 Lehrkräftemangel
 
@@ -148,13 +155,14 @@ Zulassung zu den Studiengängen für Quereinsteigende festlegen.
 Persönliche
 Voraussetzungen
 
-§ 8. 1 Die Zulassung zum Studium setzt einen guten Leumund
-und Vertrauenswürdigkeit sowie persönliche und gesundheitliche Eignung zum Lehrberuf voraus.
-2 Fehlen diese Voraussetzungen, kann die Schulleitung die Zulassung zum Studium mit Auflagen verbinden oder ganz verweigern,
-Studierende einer besonderen Aufsicht unterstellen oder sie vorübergehend oder definitiv vom Studium ausschliessen.10
+§ 8.20 1 Der Lehrberuf setzt einen guten Leumund und Vertrauenswürdigkeit sowie persönliche und gesundheitliche Eignung voraus.
+2 Fehlen diese Voraussetzungen,
+a. kann die Zulassung zum Studium mit Auflagen verbunden oder verweigert werden,
+b. können Studierende einer besonderen Aufsicht unterstellt werden,
+c. können Studierende vorübergehend oder endgültig vom Studium
+ausgeschlossen werden.
 3 Strafverfahren gegen Studierende infolge eines Verbrechens oder
-Vergehens sowie Verurteilungen zu Freiheitsstrafen sind der für das
-Bildungswesen zuständigen Direktion zu melden.
+Vergehens, Verurteilungen zu Freiheitsstrafen oder eine negative Beurteilung der Eignung zum Lehrberuf sind der für das Bildungswesen zuständigen Direktion zu melden.
 
 B. Allgemeines
 Gliederung
@@ -170,29 +178,23 @@ ab. Das Diplomstudium vermittelt vertiefte Kenntnisse und Fähigkeiten.17
 nach dem Basisstudium in der Regel mit einer Lehrtätigkeit an der
 Volksschule in Teilzeit verbunden.17
 
-Besonderheiten
-für die
-Sekundarstufe I
-
-§ 9 a.16 1 Die Ausbildung für Lehrkräfte der Sekundarstufe I gliedert sich in ein Bachelor- und ein Masterstudium. Sie wird in der Regel
-als integrierter Studiengang geführt.
-2 Ein konsekutiver Masterstudiengang wird angeboten für Inhaberinnen und Inhaber
-a. eines Bachelorabschlusses für die Primarstufe,
-b. eines schweizerisch anerkannten Lehrdiploms für die Primarstufe,
-c. eines Bachelorabschlusses auf Hochschulstufe in Unterrichtsfächern
-der Volksschule.
-
-Sekundarstufe II
-
-§ 9 b.16 Die Ausbildung der Lehrkräfte für die Sekundarstufe II
-richtet sich nach § 20.
-
 4
 
 Gesetz über die Pädagogische Hochschule (PHG)
 
 414.41
 
+§ 9 a.16 1 Die Ausbildung für Lehrkräfte der Sekundarstufe I glie- Besonderheiten
+dert sich in ein Bachelor- und ein Masterstudium. Sie wird in der Regel für die
+Sekundarstufe I
+als integrierter Studiengang geführt.
+2 Ein konsekutiver Masterstudiengang wird angeboten für Inhaberinnen und Inhaber
+a. eines Bachelorabschlusses für die Primarstufe,
+b. eines schweizerisch anerkannten Lehrdiploms für die Primarstufe,
+c. eines Bachelorabschlusses auf Hochschulstufe in Unterrichtsfächern
+der Volksschule.
+§ 9 b.16 Die Ausbildung der Lehrkräfte für die Sekundarstufe II Sekundarstufe II
+richtet sich nach § 20.
 § 10. 1 Die schulpraktische Ausbildung für die Lehrkräfte der Praktika
 Volksschule erfolgt an den Schulen der Gemeinden, diejenige für die
 Lehrkräfte der Sekundarstufe II an Mittel- und Berufsfachschulen.14
@@ -217,16 +219,8 @@ berufsspezifische Aus- und Weiterbildung in Kombination mit Berufserfahrung als 
 Tätigkeit notwendigen Voraussetzungen erfüllt. Die Zulassung kann
 befristet und provisorisch erteilt sowie mit Auflagen und Bedingungen
 verbunden werden.15
-§ 13.11
-§ 14. Die Pädagogische Hochschule sorgt für die Berufseinfüh- Berufseinführung
-rung. Sie umfasst obligatorische und fakultative Teile.
 
-C. Ausbildungsgänge
-§ 15.10 Das Diplomstudium umfasst die Bildungsinhalte, welche Lehrkräfte für
-für die Lehrtätigkeit an der Kindergartenstufe erforderlich sind. Der die KinderBildungsrat legt die Studienfächer gemäss dem Lehrplan der Volks- gartenstufe
-schule fest.
-
-1. 4. 20 - 108
+1. 10. 23 - 122
 
 5
 
@@ -234,28 +228,38 @@ schule fest.
 
 Gesetz über die Pädagogische Hochschule (PHG)
 
+§ 13.11
+Berufseinführung
+
+§ 14. Die Pädagogische Hochschule sorgt für die Berufseinführung. Sie umfasst obligatorische und fakultative Teile.
+
+C. Ausbildungsgänge
 Lehrkräfte
-für die
-Kindergartenund die Unterstufe der
+a. für die Kindergarten- und
+die Unterstufe
+der Primarstufe
+(Schuljahre 1
+bis 5)
+
+§ 15.20 1 Das Diplomstudium umfasst die Bildungsinhalte, die für
+die Lehrtätigkeit an der Kindergarten- und der Unterstufe der Primarstufe erforderlich sind.
+2 Der Bildungsrat legt auf der Grundlage des Lehrplans der Volksschule die für eine breite Lehrbefähigung erforderlichen obligatorischen
+und wählbaren Studienfächer fest.
+§ 15 a.21
+
+b. für die
 Primarstufe
+(Schuljahre 3
+bis 8)
 
-§ 15 a.12 1 Das Diplomstudium umfasst die Bildungsinhalte, die
-für die Lehrtätigkeit an der Kindergartenstufe und an der Unterstufe
-der Primarstufe erforderlich sind.
-2 Der Bildungsrat legt die Studienfächer gemäss dem Lehrplan der
-Volksschule fest.
+§ 16.20 1 Das Diplomstudium umfasst die Bildungsinhalte, die für
+die Lehrtätigkeit an der Primarstufe erforderlich sind.
+2 Der Bildungsrat legt auf der Grundlage des Lehrplans der Volksschule die für eine breite Lehrbefähigung erforderlichen obligatorischen
+und wählbaren Studienfächer fest.
 
-Lehrkräfte
-für die
-Primarstufe
-
-§ 16.10 1 Das Diplomstudium umfasst die Bildungsinhalte, welche
-für die Lehrtätigkeit an der Primarstufe erforderlich sind. Der Bildungsrat legt die Unterrichtsfächer gemäss dem Lehrplan der Volksschule fest. Er bezeichnet die für eine breite Lehrbefähigung notwendigen obligatorischen und frei wählbaren Fächer.
-2 . . .18
-
-Lehrkräfte
-für die
-Sekundarstufe I
+c. für die Sekundarstufe I
+(Schuljahre 9
+bis 11)20
 
 § 17. 1 Die fachwissenschaftliche Ausbildung findet in der Regel
 an der Universität statt.10
@@ -268,36 +272,29 @@ a. für den integrierten Studiengang: vier Unterrichtsfächer,
 b. für den konsekutiven Masterstudiengang: zwei oder drei Studienfächer.
 § 18.18
 
-Lehrkräfte für
-Sonderklassen
+d. für Sonderklassen20
 
 § 19. 1 Die Ausbildung der Lehrkräfte für Sonderklassen erfolgt
 an einer Heilpädagogischen Hochschule.
 2 Der Kanton kann mit anderen Kantonen oder Schulträgern Vereinbarungen über die gemeinsame Führung einer Heilpädagogischen
 Hochschule abschliessen.
 
-Lehrkräfte
-für die
-Sekundarstufe II
-
-§ 20.19 Die Ausbildung der Lehrkräfte der Berufsfachschulen richtet sich nach § 3, diejenige der Lehrpersonen der Maturitätsschulen nach
-§ 2 a des Universitätsgesetzes vom 15. März 19987.
-
-3. Teil: Weiterbildung
-Weiterbildung
-
-§ 21. 1 Die Pädagogische Hochschule bietet allein oder mit andern Hochschulen Nachdiplomstudien und Kurse an zum Erwerb der
-Lehrbefähigung in zusätzlichen Unterrichtsfächern sowie zur Weiterbildung der Lehrkräfte. Das Weiterbildungsangebot berücksichtigt die
-Berufserfahrung.
 6
 
 Gesetz über die Pädagogische Hochschule (PHG)
 
 414.41
 
+§ 20.19 Die Ausbildung der Lehrkräfte der Berufsfachschulen rich- e. für die Sekuntet sich nach § 3, diejenige der Lehrpersonen der Maturitätsschulen nach darstufe II20
+§ 2 a des Universitätsgesetzes vom 15. März 19987.
+
+3. Teil: Weiterbildung
+§ 21. 1 Die Pädagogische Hochschule bietet allein oder mit an- Weiterbildung
+dern Hochschulen Nachdiplomstudien und Kurse an zum Erwerb der
+Lehrbefähigung in zusätzlichen Unterrichtsfächern sowie zur Weiterbildung der Lehrkräfte. Das Weiterbildungsangebot berücksichtigt die
+Berufserfahrung.
 2 Der Bildungsrat regelt die obligatorische Weiterbildung. Sie kann
 berufsbegleitend oder berufsunterbrechend ausgestaltet werden.
-
 § 22. Die Pädagogische Hochschule kann Vorbereitungskurse für Vorbereitungsdie Wiederaufnahme der Lehrtätigkeit oder für die berufsbezogene kurse
 Umschulung führen.
 § 23. 1 Der Staat kann zur Weiterbildung der Lehrkräfte Sub- Finanzielle
@@ -311,6 +308,18 @@ vollen Höhe gewährt werden.
 eine Übergangsordnung6.
 § 25. Das Lehrerbildungsgesetz vom 24. September 1978 wird auf- Aufhebung bisherigen Rechts
 gehoben.
+
+1. 10. 23 - 122
+
+7
+
+414.41
+
+Gesetz über die Pädagogische Hochschule (PHG)
+
+Übergangsbestimmung zur Änderung vom 28. November 2022
+(OS 78, 260)
+Studierende, die den Ausbildungsgang Kindergartenstufe vor Inkrafttreten dieser Änderung begonnen haben, schliessen diesen nach bisherigem Recht ab.
 
 1
 
@@ -331,19 +340,7 @@ Kraft seit 1. Juli 2003 (OS 58, 153).
 11 Aufgehoben durch G über die Administrativmassnahmen bei Lehrpersonen
 an der Volksschule und an den Mittel- und Berufsfachschulen vom 16. Mai
 2011 (OS 66, 586; ABl 2010, 2980). In Kraft seit 1. Januar 2012.
-2
-
-1. 4. 20 - 108
-
-7
-
-414.41
-
-12
-
-Gesetz über die Pädagogische Hochschule (PHG)
-
-Eingefügt durch G vom 4. November 2013 (OS 69, 288; ABl 2013-03-08). In
+12 Eingefügt durch G vom 4. November 2013 (OS 69, 288; ABl 2013-03-08). In
 Kraft seit 1. Januar 2015.
 13 Fassung gemäss G vom 4. November 2013 (OS 69, 288; ABl 2013-03-08). In
 Kraft seit 1. Januar 2015.
@@ -354,11 +351,26 @@ an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In Kraft
 seit 1. August 2015.
 16 Eingefügt durch G vom 24. August 2015 (OS 71, 20; ABl 2015-01-30). In Kraft
 seit 1. März 2016.
-17 Fassung gemäss G vom 24. August 2015 (OS 71, 20; ABl 2015-01-30). In Kraft
+2
+
+8
+
+Gesetz über die Pädagogische Hochschule (PHG)
+
+414.41
+
+17
+
+Fassung gemäss G vom 24. August 2015 (OS 71, 20; ABl 2015-01-30). In Kraft
 seit 1. März 2016.
 18 Aufgehoben durch G vom 24. August 2015 (OS 71, 20; ABl 2015-01-30). In
 Kraft seit 1. März 2016.
 19 Fassung gemäss Universitätsgesetz vom 2. September 2019 (OS 75, 122; ABl
 2018-06-15). In Kraft seit 1. April 2020.
+20 Fassung gemäss G vom 28. November 2022 (OS 78, 260; ABl 2022-03-04). In
+Kraft seit 1. August 2023.
+21 Aufgehoben durch G vom 28. November 2022 (OS 78, 260; ABl 2022-03-04). In
+Kraft seit 1. August 2023.
+1. 10. 23 - 122
 
-8
+9
