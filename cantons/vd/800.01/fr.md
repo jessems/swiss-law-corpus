@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "800.01"
 title: "LOI sur la santé publique"
 lang: "fr"
-version: "2019-09-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/7581255f-a9af-41c0-bfc1-8f12e84a116b/html"
+version: "2023-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4221435d-06de-4911-b96e-121f6d239578/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20836"
 format: "portal-html"
 ---
@@ -887,14 +887,33 @@ décrète
 
 <sup>2</sup> Les articles 82 et 150 sont réservés.
 
-###### Art. 70b Aide à l'identification[^128]
+###### Art. 70b Traitement des données[^128]
 
-<sup>1</sup> Afin de garantir la fiabilité et la sécurité des données traitées en la forme électronique, en assurant notamment l'identification univoque d'un patient, son numéro d'assuré au sens de l'article 50c de la loi fédérale du 20 décembre 1946 sur l'assurance vieillesse et survivants[^129] peut être utilisé à des fins d'aide à l'identification par les personnes et entités suivantes :
+<sup>1</sup> Les autorités cantonales compétentes d'une part, et, d'autre part, les personnes et entités de droit public ou privé mentionnées ci-après sont habilitées à traiter et à communiquer des données personnelles, y compris des données sensibles, dans la mesure nécessaire à l'accomplissement de leurs tâches légales:
 
-- 1. les professionnels de la santé, ainsi que les établissements, institutions et organisations régis par la présente loi,
-- 2. les personnes et entités chargées par le département compétent de développer des projets et d'effectuer des recherches ou d'établir des statistiques dans le domaine de la santé publique.
+- 1. les professionnels de la santé, ainsi que les établissements, institutions et organisations régis par la présente loi;
+- 2. les personnes et entités chargées par le département compétent de développer des projets et d'effectuer des recherches ou d'établir des statistiques dans le domaine de la santé publique;
+- 3. les entités chargées par le département notamment de la gestion des factures des prestataires de soins.
 
-###### Art. 71 Interruption non punissable de la grossesse[^130]
+###### Art. 70c Utilisation systématique du numéro AVS[^129]
+
+<sup>1</sup> Les personnes et entités désignées à l'article 70b peuvent, dans la mesure nécessaire à l'exercice de leurs tâches légales, utiliser systématiquement le numéro AVS au sens de l'article 50c de la loi fédérale du 20 décembre 1946 sur l'assurance vieillesse et survivants.
+
+###### Art. 70d Accès au Registre cantonal des personnes[^130]
+
+<sup>1</sup> Les entités mentionnées à l'article 70b, alinéa 1, chiffre 3, ont accès au Registre cantonal des personnes (RCPers) s'agissant des données au sens de l'article 6 alinéa 1 de la loi d'application de la loi fédérale du 23 juin 2006 sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes.
+
+###### Art. 70e Modalités d'accès au RCPers[^131]
+
+<sup>1</sup> L'accès aux données du RCPers se fait par procédure d'appel.
+
+<sup>2</sup> Seuls les personnes ou les collaborateurs dont l'exécution des tâches légales l'exigent ont accès au RCPers.
+
+###### Art. 70f Sensibilisation[^132]
+
+<sup>1</sup> Les entités qui ont accès au RCPers sensibilisent les utilisateurs des données aux normes en matière de protection et de sécurité des données, notamment quant à l'interdiction de communiquer des données du RCPers à des tiers.
+
+###### Art. 71 Interruption non punissable de la grossesse[^133]
 
 <sup>1</sup> L'interruption de grossesse est régie par les dispositions du Code pénal suisse[^19] .
 
@@ -902,23 +921,23 @@ décrète
 
 <sup>3</sup> …
 
-###### Art. 72 Procréation humaine assistée[^131]
+###### Art. 72 Procréation humaine assistée[^134]
 
-<sup>1</sup> La pratique de la procréation médicalement assistée, régie par la législation fédérale[^132] , est soumise à autorisation du département, sur préavis du médecin cantonal.
+<sup>1</sup> La pratique de la procréation médicalement assistée, régie par la législation fédérale[^135] , est soumise à autorisation du département, sur préavis du médecin cantonal.
 
 <sup>2</sup> La surveillance relève de la compétence du médecin cantonal, conformément aux dispositions de la loi fédérale.
 
 <sup>3</sup> …
 
-###### Art. 72a Transports médicalement nécessaires[^133]
+###### Art. 72a Transports médicalement nécessaires[^136]
 
-<sup>1</sup> Le Conseil d'Etat peut désigner les entreprises admises à effectuer les transports médicalement nécessaires au sens de la LAMal[^134] .
+<sup>1</sup> Le Conseil d'Etat peut désigner les entreprises admises à effectuer les transports médicalement nécessaires au sens de la LAMal[^137] .
 
-###### Art. 73 Pompes funèbres et opérations mortuaires[^135]
+###### Art. 73 Pompes funèbres et opérations mortuaires[^138]
 
-<sup>1</sup> L'inhumation, l'incinération et le transport de cadavres humains, ainsi que les interventions pratiquées sur eux font l'objet de règlements spéciaux[^136] .
+<sup>1</sup> L'inhumation, l'incinération et le transport de cadavres humains, ainsi que les interventions pratiquées sur eux font l'objet de règlements spéciaux[^139] .
 
-###### Art. 73a Entreprises de pompes funèbres[^137]
+###### Art. 73a Entreprises de pompes funèbres[^140]
 
 <sup>1</sup> L'exploitation d'une entreprise de pompes funèbres est soumise à l'autorisation du département.
 
@@ -934,7 +953,7 @@ décrète
 
 <sup>4</sup> L'autorisation peut être retirée lorsque les conditions de son octroi ne sont pas ou plus remplies. Le département décide après avoir pris l'avis du service en charge de la santé publique. L'intéressé doit pouvoir se déterminer. Le retrait à titre de sanction administrative (art. 191) est réservé.
 
-###### Art. 73b Règles et usages professionnels[^138]
+###### Art. 73b Règles et usages professionnels[^141]
 
 <sup>1</sup> Le Conseil d'Etat soumet les entreprises de pompes funèbres à des règles et usages professionnels.
 
@@ -946,15 +965,15 @@ décrète
 
 ## Section I Dispositions générales
 
-###### Art. 74 Champ d'application[^139]
+###### Art. 74 Champ d'application[^142]
 
-<sup>1</sup> Le Conseil d'Etat énumère les professions de la santé qui sont soumises au chapitre VII de la présente loi. Il en fixe les conditions et en réglemente l'exercice[^140] . Il prend préalablement l'avis des associations professionnelles concernées.
+<sup>1</sup> Le Conseil d'Etat énumère les professions de la santé qui sont soumises au chapitre VII de la présente loi. Il en fixe les conditions et en réglemente l'exercice[^143] . Il prend préalablement l'avis des associations professionnelles concernées.
 
 <sup>2</sup> Il peut soumettre l'exercice de ces professions à l'acquisition d'une expérience pratique.
 
 <sup>3</sup> …
 
-###### Art. 75 Autorisation de pratiquer à titre indépendant[^141]
+###### Art. 75 Autorisation de pratiquer à titre indépendant[^144]
 
 <sup>1</sup> L'exercice d'une profession de la santé à titre indépendant est soumis à autorisation du département qui fixe la procédure.
 
@@ -984,17 +1003,17 @@ décrète
 
 <sup>9</sup> On entend par exercice à titre indépendant une activité non salariée, rémunérée par des honoraires.
 
-###### Art. 75a Autorisation de pratiquer pour les titulaires d'un diplôme ou d'un titre postgrade délivré par un Etat tiers[^142]
+###### Art. 75a Autorisation de pratiquer pour les titulaires d'un diplôme ou d'un titre postgrade délivré par un Etat tiers[^145]
 
 <sup>1</sup> Lorsque l'offre de soins médicaux est insuffisante selon les critères fixés par le département, ce dernier peut délivrer une autorisation de pratiquer à titre dépendant ou indépendant aux titulaires d'un diplôme ou d'un titre postgrade délivré par un Etat avec lequel la Suisse n'a pas conclu de traité sur la reconnaissance réciproque des diplômes. Le professionnel doit être titulaire d'un diplôme ou d'un titre postgrade équivalent à un diplôme ou à un titre postgrade fédéral et disposer de connaissances suffisantes du français.
 
 <sup>2</sup> Pour le surplus, le requérant doit remplir les conditions prévues par l'article 75.
 
-###### Art. 76 Pratique à titre dépendant[^143]
+###### Art. 76 Pratique à titre dépendant[^146]
 
 <sup>1</sup> L'exercice de la profession de médecin et de médecin-dentiste à titre dépendant est soumis à autorisation du département. Les règles et conditions régissant la pratique à titre indépendant s'appliquent par analogie. Lorsque le médecin est titulaire du seul diplôme fédéral ou d'un titre jugé équivalent, il ne peut exercer que sous la surveillance directe d'un médecin autorisé à pratiquer dans la même discipline.
 
-<sup>2</sup> Les médecins titulaires du seul diplôme fédéral ou d'un titre équivalent sont dispensés de l'autorisation lorsqu'ils suivent une formation postgrade au sens de l'article 25 de la loi sur les professions médicales[^144]. Ils doivent pratiquer sous la surveillance directe d'un médecin au bénéfice d'une autorisation de pratique dans la même discipline.
+<sup>2</sup> Les médecins titulaires du seul diplôme fédéral ou d'un titre équivalent sont dispensés de l'autorisation lorsqu'ils suivent une formation postgrade au sens de l'article 25 de la loi sur les professions médicales[^147]. Ils doivent pratiquer sous la surveillance directe d'un médecin au bénéfice d'une autorisation de pratique dans la même discipline.
 
 <sup>3</sup> L'exercice à titre dépendant des autres professions de la santé citées dans la présente loi ne nécessite pas d'autorisation. Il requiert toutefois la possession d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à un accord intercantonal. Les articles 119 alinéa 6, 122b alinéa 2 et 122e alinéa 7 sont réservés.
 
@@ -1006,25 +1025,25 @@ décrète
 
 <sup>6</sup> Les articles 86 et 93 sont réservés.
 
-###### Art. 76a Limitation de la pratique à titre dépendant[^145]
+###### Art. 76a Limitation de la pratique à titre dépendant[^148]
 
 <sup>1</sup> Sur préavis de l'association professionnelle cantonale, le département peut décider, pour une durée maximale de trois ans renouvelable, de limiter par spécialité et/ou par région le nombre des médecins autorisés à pratiquer à titre dépendant au sens de l'article 76, alinéa 1.
 
-###### Art. 77 Appellation[^146]
+###### Art. 77 Appellation[^149]
 
 <sup>1</sup> …
 
 <sup>2</sup> L'usage de titres ou de termes susceptibles de créer une confusion dans l'esprit du public est interdit.
 
-###### Art. 78 …[^147]
+###### Art. 78 …[^150]
 
-###### Art. 78a Formation continue[^148]
+###### Art. 78a Formation continue[^151]
 
 <sup>1</sup> Les professionnels de la santé doivent suivre une formation continue afin de mettre à jour les connaissances et les compétences nécessaires au bon exercice de leur profession.
 
 <sup>2</sup> Le Conseil d'Etat définit le minimum exigé en la matière, notamment s'agissant des connaissances du système de santé vaudois. Il peut confier l'organisation de la formation aux associations et organisations professionnelles.
 
-###### Art. 79 Retrait de l'autorisation de pratiquer[^149]
+###### Art. 79 Retrait de l'autorisation de pratiquer[^152]
 
 <sup>1</sup> L'autorisation de pratiquer peut être retirée pour une durée déterminée ou indéterminée, ou encore assortie de conditions, si une ou plusieurs des conditions requises pour son octroi ne sont pas ou plus réunies.
 
@@ -1034,7 +1053,7 @@ décrète
 
 <sup>4</sup> Les articles 184 et suivants sont réservés.
 
-###### Art. 80 Secret professionnel[^150]
+###### Art. 80 Secret professionnel[^153]
 
 <sup>1</sup> Toute personne qui pratique une profession de la santé, ainsi que ses auxiliaires, est astreinte au secret professionnel.
 
@@ -1044,7 +1063,7 @@ décrète
 
 <sup>4</sup> Les avis et déclarations aux autorités sanitaires ordonnés par les lois et les règlements sont réservés.
 
-###### Art. 80a Déclaration[^151]
+###### Art. 80a Déclaration[^154]
 
 <sup>1</sup> La personne astreinte au secret professionnel doit annoncer au médecin cantonal les faits susceptibles de constituer un cas de maltraitance ou de soins dangereux émanant d'autres professionnels de la santé.
 
@@ -1054,13 +1073,13 @@ décrète
 
 <sup>4</sup> D'autres droits et obligations d'informer prévus dans la législation spéciale, en particulier en matière de protection de l'adulte et de l'enfant, sont réservés.
 
-###### Art. 81 Compérage et dépendance[^152]
+###### Art. 81 Compérage et dépendance[^155]
 
 <sup>1</sup> Il est interdit à quiconque exerce une profession de la santé au sens de la présente loi de conclure une association ou de contracter une obligation incompatible avec les exigences de sa profession, notamment susceptible de faire prévaloir des considérations économiques sur l'intérêt de la santé du patient ou de porter atteinte à sa liberté de choix.
 
 <sup>2</sup> …
 
-###### Art. 82 Publicité[^153]
+###### Art. 82 Publicité[^156]
 
 <sup>1</sup> Les professionnels de la santé doivent s'abstenir de toute publicité qui n'est pas objective et ne répond pas à l'intérêt général. Cette publicité ne doit en outre ni importuner ni induire en erreur.
 
@@ -1076,19 +1095,19 @@ décrète
 
 <sup>6</sup> Toute forme de publicité est interdite aux personnes qui ne sont pas titulaires d'une autorisation de pratiquer à titre dépendant ou indépendant.
 
-###### Art. 83 Titre de spécialiste[^154]
+###### Art. 83 Titre de spécialiste[^157]
 
 <sup>1</sup> L'utilisation des titres de spécialistes est réglée par le droit fédéral. Seules les personnes exerçant une profession médicale et possédant un titre postgrade fédéral ou jugé équivalent sont autorisées à s'intituler spécialistes.
 
 <sup>2</sup> Les personnes ayant obtenu l'autorisation cantonale de faire état d'une spécialisation restent au bénéfice de ce droit.
 
-###### Art. 84 Changement de nom, de domicile, d'activité[^155]
+###### Art. 84 Changement de nom, de domicile, d'activité[^158]
 
 <sup>1</sup> Quiconque exerce une profession de la santé doit informer, dans un délai de quinze jours, le département de tout changement de nom, de domicile ou d'activité professionnels.
 
 <sup>2</sup> A défaut et si le service doit procéder à des investigations, il peut facturer des frais jusqu'à cinq cents francs. Les articles 184 et suivants sont réservés.
 
-###### Art. 85 Remplacement[^156]
+###### Art. 85 Remplacement[^159]
 
 <sup>1</sup> Les personnes autorisées à exercer une profession de la santé et désirant se faire remplacer doivent obtenir l'autorisation du département ou du département en charge des affaires vétérinaires. Le remplaçant doit avoir l'autorisation de pratiquer la même profession. Le département compétent peut prévoir des exceptions.
 
@@ -1096,7 +1115,7 @@ décrète
 
 <sup>3</sup> En cas de décès, de maladie grave ou de force majeure, le département peut autoriser l'assistant d'une personne autorisée à exercer une profession médicale, à diriger le cabinet ou l'officine de cette personne pour une durée déterminée qui, en règle générale, ne dépassera pas une année.
 
-###### Art. 86 Responsabilité de l'employeur[^157]
+###### Art. 86 Responsabilité de l'employeur[^160]
 
 <sup>1</sup> L'employeur de personnes exerçant une ou plusieurs professions relevant de la présente loi tient à la disposition du département une liste de ces personnes.
 
@@ -1120,13 +1139,13 @@ décrète
 
 <sup>5</sup> Le département peut effectuer des contrôles.
 
-###### Art. 87 Dossier du patient[^158]
+###### Art. 87 Dossier du patient[^161]
 
 <sup>1</sup> Les professionnels de la santé tiennent pour chaque patient un dossier résumant leurs observations, les prestations fournies ou prescrites et, excepté pour les pharmaciens, l'évolution du cas.
 
 <sup>2</sup> Font exception les professions de droguiste, d'ambulancier et d'opticien (lorsqu'il dirige un commerce d'optique ne pratiquant ni les examens de la vue, ni les adaptations des lentilles de contact).
 
-<sup>3</sup> Le dossier est conservé au cabinet du praticien, dans l'officine du pharmacien, dans l'établissement sanitaire ou l'organisation de soins. Il doit être accessible au remplaçant au sens de l'article 85, au successeur désigné par le patient ainsi qu'aux personnes chargées d'évaluer les soins requis dans les établissements médico-sociaux pour répondre aux exigences de la législation fédérale sur l'assurance maladie[^134] .
+<sup>3</sup> Le dossier est conservé au cabinet du praticien, dans l'officine du pharmacien, dans l'établissement sanitaire ou l'organisation de soins. Il doit être accessible au remplaçant au sens de l'article 85, au successeur désigné par le patient ainsi qu'aux personnes chargées d'évaluer les soins requis dans les établissements médico-sociaux pour répondre aux exigences de la législation fédérale sur l'assurance maladie[^137] .
 
 <sup>4</sup> Les articles 24 et 151 sont réservés.
 
@@ -1136,7 +1155,7 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat détermine quelles sont les professions pour lesquelles les installations doivent faire l'objet d'une autorisation d'exploiter.
 
-###### Art. 89 Attributions du département[^159]
+###### Art. 89 Attributions du département[^162]
 
 <sup>1</sup> Le département est habilité à effectuer ou à faire effectuer les inspections des cabinets, instituts, installations et locaux afin de veiller au respect des dispositions de la présente loi et de ses règlements d'application.
 
@@ -1144,13 +1163,13 @@ décrète
 
 ## Section II Professions médicales
 
-###### Art. 90 Définition[^160]
+###### Art. 90 Définition[^163]
 
 <sup>1</sup> Les professions médicales au sens de la présente loi sont celles de médecin, médecin-dentiste, médecin-vétérinaire, pharmacien et chiropraticien.
 
-###### Art. 91 …[^161]
+###### Art. 91 …[^164]
 
-###### Art. 91a Devoir de participer aux dispositifs de garde et d'urgence[^162]
+###### Art. 91a Devoir de participer aux dispositifs de garde et d'urgence[^165]
 
 <sup>1</sup> Les membres des professions médicales doivent participer aux dispositifs de garde et d'urgence établis dans le canton.
 
@@ -1178,7 +1197,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>7</sup> Si aucune convention n'est signée ou si une association professionnelle ne met pas en place des mesures suffisantes, le département peut prendre directement les mesures d'organisation et veiller à leur exécution.
 
-###### Art. 91b Garde médicale des hôpitaux et cliniques[^163]
+###### Art. 91b Garde médicale des hôpitaux et cliniques[^166]
 
 <sup>1</sup> L'organisation du dispositif de garde des hôpitaux et cliniques défini à l'article 91a, alinéa 2, fait l'objet d'une convention particulière entre le département et l'association professionnelle cantonale des médecins. Cette dernière règle les modalités d'application avec les associations représentatives des hôpitaux et des cliniques.
 
@@ -1186,13 +1205,13 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>3</sup> Pour le surplus, les dispositions de l'article 91a, alinéas 3, 5 et 6 s'appliquent.
 
-###### Art. 92 …[^164]
+###### Art. 92 …[^167]
 
-###### Art. 93 Assistants[^165]
+###### Art. 93 Assistants[^168]
 
 <sup>1</sup> L'assistant exerce à titre dépendant sous la responsabilité et la surveillance directe d'un médecin, d'un médecin-dentiste, d'un médecin-vétérinaire d'un pharmacien ou d'un chiropraticien autorisé à pratiquer.
 
-<sup>1bis</sup> Lorsqu'une liste d'établissements ou de cabinets de formation reconnus par l'institut fédéral désigné par la loi fédérale sur les professions médicales[^144] existe dans une discipline médicale donnée, seuls les établissements et cabinets figurant sur cette liste sont habilités à superviser un assistant au sens de la présente disposition.
+<sup>1bis</sup> Lorsqu'une liste d'établissements ou de cabinets de formation reconnus par l'institut fédéral désigné par la loi fédérale sur les professions médicales[^147] existe dans une discipline médicale donnée, seuls les établissements et cabinets figurant sur cette liste sont habilités à superviser un assistant au sens de la présente disposition.
 
 <sup>2</sup> …
 
@@ -1214,7 +1233,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>8</sup> Les responsables des services médicaux des établissements sanitaires peuvent s'adjoindre plusieurs assistants. Le département ou le département en charge des affaires vétérinaires peut limiter ce nombre en fonction de l'organisation du service médical de l'établissement.
 
-###### Art. 94 Médecins[^166] – a) Compétences
+###### Art. 94 Médecins[^169] – a) Compétences
 
 <sup>1</sup> Le médecin a seul qualité:
 
@@ -1223,17 +1242,17 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>2</sup> Sont réservées les attributions que la loi confère aux autres professions visées par la présente loi.
 
-###### Art. 95 b) Cabinets secondaires[^167]
+###### Art. 95 b) Cabinets secondaires[^170]
 
 <sup>1</sup> Le médecin qui exploite plusieurs cabinets pratique personnellement dans chacun d'eux. Ils ne seront ainsi ouverts qu'alternativement. Le médecin informe le département de l'existence de ces cabinets.
 
-###### Art. 96 Cabinets de groupe[^168]
+###### Art. 96 Cabinets de groupe[^171]
 
 <sup>1</sup> Les cabinets de groupe réunissent des médecins autorisés à pratiquer à titre indépendant. Ils sont assimilés aux cabinets individuels.
 
 <sup>2</sup> Le département émet des directives d'application en collaboration avec les associations professionnelles concernées.
 
-###### Art. 97 Institution de soins ambulatoires[^169]
+###### Art. 97 Institution de soins ambulatoires[^172]
 
 <sup>1</sup> Les institutions de soins ambulatoires sont des institutions où sont dispensés des soins médicaux par des médecins exerçant à titre dépendant.
 
@@ -1249,7 +1268,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>1</sup> Le médecin déclare sans délai au médecin cantonal :
 
-- a. tous les cas de maladies soumis à déclaration obligatoire en vertu de la législation fédérale[^170] ;
+- a. tous les cas de maladies soumis à déclaration obligatoire en vertu de la législation fédérale[^173] ;
 - b. les cas d'intoxications alimentaires ;
 - c. les atteintes à la santé causées par des radiations ionisantes.
 
@@ -1267,7 +1286,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>1</sup> Le médecin-dentiste a seul qualité:
 
-- a. pour donner les soins et effectuer les interventions que nécessitent les affections odonto-stomatologiques, dans les limites fixées par le règlement des examens fédéraux[^171] , ainsi que pour prescrire les mesures propres à la conservation de la santé bucco-dentaire;
+- a. pour donner les soins et effectuer les interventions que nécessitent les affections odonto-stomatologiques, dans les limites fixées par le règlement des examens fédéraux[^174] , ainsi que pour prescrire les mesures propres à la conservation de la santé bucco-dentaire;
 - b. pour délivrer, en matière d'odonto-stomatologie, des déclarations et des certificats médicaux ou médico-légaux.
 
 <sup>2</sup> Sont réservées les attributions que la loi confère aux médecins et aux autres professions visées par la présente loi. Les articles 13 et 19 à 25 sont applicables par analogie.
@@ -1276,21 +1295,21 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>1</sup> Dans l'exercice de la médecine dentaire, l'anesthésie générale ne peut être pratiquée que sous le contrôle et la responsabilité d'un médecin.
 
-###### Art. 102 Prescription et utilisation de médicaments[^172]
+###### Art. 102 Prescription et utilisation de médicaments[^175]
 
 <sup>1</sup> Dans les limites de la médecine dentaire, le médecin-dentiste est habilité à prescrire et à utiliser des médicaments.
 
-###### Art. 103 Cabinets secondaires[^173]
+###### Art. 103 Cabinets secondaires[^176]
 
 <sup>1</sup> Le médecin-dentiste qui exploite plusieurs cabinets pratique personnellement dans chacun d'eux. Ils ne seront ainsi ouverts qu'alternativement. Le médecin-dentiste informe le département de l'existence de ces cabinets.
 
-###### Art. 104 Cabinets de groupe[^174]
+###### Art. 104 Cabinets de groupe[^177]
 
 <sup>1</sup> Les cabinets de groupe réunissent des médecins-dentistes autorisés à pratiquer à titre indépendant. Ils sont assimilés aux cabinets individuels.
 
 <sup>2</sup> Le département émet des directives d'application en collaboration avec les associations professionnelles concernées.
 
-###### Art. 105 Institutions de soins dentaires ambulatoires[^175]
+###### Art. 105 Institutions de soins dentaires ambulatoires[^178]
 
 <sup>1</sup> Les institutions de soins dentaires ambulatoires sont des institutions où sont dispensés des soins médico-dentaires par des médecins-dentistes exerçant à titre dépendant.
 
@@ -1310,25 +1329,25 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 - b. pour prescrire les médicaments vétérinaires et établir les ordonnances à cet usage;
 - c. pour délivrer des déclarations et des certificats vétérinaires.
 
-###### Art. 107[^176] – b) Cabinets secondaires
+###### Art. 107[^179] – b) Cabinets secondaires
 
 <sup>1</sup> Le médecin-vétérinaire qui exploite plusieurs cabinets pratique personnellement dans chacun d'eux. Ils ne seront ainsi ouverts qu'alternativement. Le médecin-vétérinaire informe le département en charge des affaires vétérinaires de l'existence de ces cabinets.
 
-###### Art. 108 c) Cabinets vétérinaires[^177]
+###### Art. 108 c) Cabinets vétérinaires[^180]
 
 <sup>1</sup> Les médecins-vétérinaires autorisés à pratiquer à titre indépendant dans le canton exercent leur activité en cabinet individuel ou en cabinet de groupe.
 
-###### Art. 109 d) Cliniques vétérinaires[^178]
+###### Art. 109 d) Cliniques vétérinaires[^181]
 
 <sup>1</sup> Par clinique vétérinaire, on entend une institution dans laquelle des animaux malades, accidentés ou opérés sont gardés en traitement et en pension, et qui fonctionne 24 heures sur 24, tous les jours de l'année, sous la surveillance permanente du personnel soignant.
 
 <sup>2</sup> Les cliniques vétérinaires sont soumises par analogie aux dispositions des articles 145 à 151.
 
-###### Art. 109a e) Permanences vétérinaires[^179]
+###### Art. 109a e) Permanences vétérinaires[^182]
 
 <sup>1</sup> Par permanence vétérinaire, on entend une institution dans laquelle des animaux malades ou accidentés sont accueillis 24 heures sur 24, tous les jours de l'année, pour des soins ambulatoires.
 
-###### Art. 110 Pharmaciens[^180] – a) Compétences
+###### Art. 110 Pharmaciens[^183] – a) Compétences
 
 <sup>1</sup> Le pharmacien a seul qualité pour effectuer les opérations suivantes et cela exclusivement dans une pharmacie :
 
@@ -1340,11 +1359,11 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>2</sup> Sont réservés les articles 140 et 176 à 179.
 
-<sup>3</sup> Le pharmacien peut exécuter les analyses médicales autorisées en pharmacie par la législation fédérale sur l'assurance maladie[^134] .
+<sup>3</sup> Le pharmacien peut exécuter les analyses médicales autorisées en pharmacie par la législation fédérale sur l'assurance maladie[^137] .
 
 <sup>4</sup> Le département peut confier au pharmacien des tâches de santé publique.
 
-###### Art. 111 b) Incompatibilité et collaboration[^181]
+###### Art. 111 b) Incompatibilité et collaboration[^184]
 
 <sup>1</sup> Sauf les cas prévus aux articles 176 et 177, l'exercice simultané de la pharmacie et d'une autre profession médicale est interdit, sous réserve de l'alinéa 3.
 
@@ -1352,11 +1371,11 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>3</sup> Avec l'accord des associations professionnelles cantonales de médecins et de pharmaciens, le département peut autoriser les médecins et les pharmaciens d'une même région à exercer des compétences supplémentaires dans les limites du droit fédéral.
 
-###### Art. 112 c) Abus de produits thérapeutiques[^182]
+###### Art. 112 c) Abus de produits thérapeutiques[^185]
 
 <sup>1</sup> Le pharmacien avise immédiatement le médecin cantonal ou le pharmacien cantonal s'il soupçonne un usage abusif de produits thérapeutiques pouvant faire suspecter une dépendance.
 
-###### Art. 113 Pharmacien adjoint[^183]
+###### Art. 113 Pharmacien adjoint[^186]
 
 <sup>1</sup> Le pharmacien responsable peut s'adjoindre un ou plusieurs pharmaciens adjoints.
 
@@ -1364,13 +1383,13 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>3</sup> Le pharmacien adjoint est autorisé conformément à l'article 76 alinéa 4 de la présente loi.
 
-###### Art. 114 …[^184]
+###### Art. 114 …[^187]
 
-###### Art. 115 Définition de la pharmacie[^185]
+###### Art. 115 Définition de la pharmacie[^188]
 
 <sup>1</sup> On entend par pharmacie tout local ou installation dirigé par un pharmacien autorisé à pratiquer et servant à la préparation et au commerce des produits thérapeutiques aux fins d'assurer l'approvisionnement direct du public, des médecins ou des établissements sanitaires.
 
-###### Art. 116 Autorisation d'exploiter[^186]
+###### Art. 116 Autorisation d'exploiter[^189]
 
 <sup>1</sup> L'installation et l'exploitation des pharmacies sont subordonnées à l'autorisation du département.
 
@@ -1382,19 +1401,19 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>5</sup> Un pharmacien ne peut diriger qu'une pharmacie. Avec l'accord du département, il peut toutefois remplacer provisoirement un pharmacien, contrôler une pharmacie d'établissement au sens de l'article 117 de la présente loi ou assurer une assistance pharmaceutique au sens de l'article 117a de la présente loi.
 
-###### Art. 116b Vente par correspondance[^187]
+###### Art. 116b Vente par correspondance[^190]
 
 <sup>1</sup> La vente par correspondance de médicaments est régie par la législation fédérale et soumise à autorisation du département.
 
 <sup>2</sup> Le Conseil d'Etat réglemente la procédure d'autorisation.
 
-###### Art. 117 Pharmacie d'établissement[^188]
+###### Art. 117 Pharmacie d'établissement[^191]
 
 <sup>1</sup> Le département peut autoriser les établissements sanitaires, les institutions socio-éducatives et les établissements de détention à tenir une pharmacie non accessible au public pour les traitements effectués dans ces établissements. Cette pharmacie est placée sous le contrôle du pharmacien.
 
 <sup>2</sup> L'article 169 est réservé.
 
-###### Art. 117a Assistance pharmaceutique[^189]
+###### Art. 117a Assistance pharmaceutique[^192]
 
 <sup>1</sup> Les établissements médico-sociaux ainsi que les institutions socio-éducatives dans lesquelles des produits thérapeutiques sont dispensés peuvent être astreints par le département à se doter d'une assistance pharmaceutique afin de garantir l'usage rationnel, correct et économique des médicaments prescrits à leurs résidents.
 
@@ -1404,7 +1423,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>1</sup> Le Conseil d'Etat réglemente l'installation, la tenue, l'inspection des pharmacies, l'exécution et la répétition des ordonnances, la préparation et la vente des médicaments, ainsi que les modalités du remplacement au sens de l'article 85.
 
-###### Art. 119 Chiropraticiens[^190] – a) Compétences
+###### Art. 119 Chiropraticiens[^193] – a) Compétences
 
 <sup>1</sup> Le chiropraticien a seul qualité :
 
@@ -1413,7 +1432,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>2</sup> Sont réservées les attributions que la loi confère aux médecins et autres professions visées par la présente loi.
 
-<sup>3</sup> Le chiropraticien est habilité, dans les limites de ses compétences, à effectuer, à déléguer et à prescrire des examens d'imagerie diagnostique, des analyses de laboratoire et d'autres examens paracliniques ainsi qu'à prescrire des médicaments dans les limites fixées par la législation fédérale sur l'assurance maladie[^134].
+<sup>3</sup> Le chiropraticien est habilité, dans les limites de ses compétences, à effectuer, à déléguer et à prescrire des examens d'imagerie diagnostique, des analyses de laboratoire et d'autres examens paracliniques ainsi qu'à prescrire des médicaments dans les limites fixées par la législation fédérale sur l'assurance maladie[^137].
 
 <sup>3bis</sup> Il est habilité à utiliser les médicaments soumis à ordonnance médicale nécessaire à l'exercice de sa profession. Le département fixe la liste de ces médicaments.
 
@@ -1423,21 +1442,21 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>6</sup> Le chiropraticien pratique à titre dépendant ou indépendant. S'il s'agit d'un chiropraticien titulaire du seul diplôme fédéral ou d'un titre jugé équivalent par le droit fédéral, il exerce sous la supervision d'un chiropraticien autorisé à pratiquer dans le canton de Vaud.
 
-###### Art. 120[^191] – b) Autorisation de pratiquer
+###### Art. 120[^194] – b) Autorisation de pratiquer
 
 <sup>1</sup> L'autorisation de pratiquer est délivrée aux personnes titulaires d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à un accord intercantonal. Les chiropraticiens titulaires d'une autorisation délivrée sur la base de l'examen intercantonal restent au bénéfice de cette autorisation.
 
 <sup>2</sup> …
 
-###### Art. 121 …[^192]
+###### Art. 121 …[^195]
 
-###### Art. 122 d) Cabinets secondaires[^193]
+###### Art. 122 d) Cabinets secondaires[^196]
 
 <sup>1</sup> Le chiropraticien qui exploite plusieurs cabinets pratique personnellement dans chacun d'eux. Ils ne seront ainsi ouverts qu'alternativement. Le chiropraticien informe le département de l'existence de ces cabinets.
 
 ## Section III Autres professions de la santé
 
-###### Art. 122a Psychologues psychothérapeutes[^194] – a) Rôle et compétence
+###### Art. 122a Psychologues psychothérapeutes[^197] – a) Rôle et compétence
 
 <sup>1</sup> Le psychologue psychothérapeute administre des traitements dont l'efficacité est reconnue. Il n'est pas habilité à prescrire ou à administrer des médicaments.
 
@@ -1447,29 +1466,29 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>4</sup> Le psychologue psychothérapeute pratique à titre dépendant ou indépendant.
 
-###### Art. 122b[^195] – b) Autorisation de pratiquer
+###### Art. 122b[^198] – b) Autorisation de pratiquer
 
 <sup>1</sup> L'autorisation de pratiquer est délivrée aux personnes titulaires d'un titre de base en psychologie ainsi que d'un titre postgrade en psychothérapie admis en Suisse conformément à un accord international ou au droit fédéral.
 
 <sup>2</sup> Le psychologue psychothérapeute qui effectue une formation postgrade pratique sous la supervision directe d'un psychiatre ou d'un psychologue psychothérapeute autorisé à pratiquer. Le département peut émettre des directives concernant la pratique de la psychothérapie déléguée, en particulier quant au nombre autorisé d'assistants en formation.
 
-<sup>3</sup> Le psychologue psychothérapeute titulaire d'une autorisation de pratiquer délivrée avant l'entrée en vigueur de la loi fédérale sur les psychologues[^196] reste au bénéfice de cette autorisation.
+<sup>3</sup> Le psychologue psychothérapeute titulaire d'une autorisation de pratiquer délivrée avant l'entrée en vigueur de la loi fédérale sur les psychologues[^199] reste au bénéfice de cette autorisation.
 
-###### Art. 122c Logopédistes-orthophonistes[^197] – a) Rôle et compétence
+###### Art. 122c Logopédistes-orthophonistes[^200] – a) Rôle et compétence
 
 <sup>1</sup> Le logopédiste-orthophoniste administre des traitements aux personnes souffrant de troubles de la communication (langage oral et écrit, voix). Il exerce également des activités de conseil et de prévention dans les mêmes domaines.
 
 <sup>2</sup> Le logopédiste-orthophoniste exerce à titre dépendant ou indépendant.
 
-<sup>3</sup> La législation sur la pédagogie spécialisée[^198] est réservée.
+<sup>3</sup> La législation sur la pédagogie spécialisée[^201] est réservée.
 
-###### Art. 122d[^199] – b) Autorisation de pratiquer
+###### Art. 122d[^202] – b) Autorisation de pratiquer
 
 <sup>1</sup> L'autorisation de pratiquer est délivrée aux personnes titulaires d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à un accord intercantonal.
 
 <sup>2</sup> Le Conseil d'Etat peut fixer des conditions supplémentaires.
 
-###### Art. 122e Ostéopathes[^200]
+###### Art. 122e Ostéopathes[^203]
 
 <sup>1</sup> L'ostéopathe est habilité à prendre des mesures prophylactiques, et à traiter des troubles fonctionnels qui proviennent de modifications réversibles des structures de l'organisme, ceci selon les règles établies par l'ostéopathie.
 
@@ -1487,9 +1506,9 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>8</sup> L'ostéopathe titulaire d'une autorisation délivrée sur la base d'un certificat de capacité reconnu par le département reste au bénéfice de cette autorisation.
 
-###### Art. 122f …[^201]
+###### Art. 122f …[^204]
 
-###### Art. 122g Stagiaire[^202]
+###### Art. 122g Stagiaire[^205]
 
 <sup>1</sup> L'ostéopathe peut s'adjoindre un stagiaire en formation au maximum.
 
@@ -1497,7 +1516,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>3</sup> Le stage est limité dans le temps aux besoins de la préparation à l'examen.
 
-###### Art. 122h Sages-femmes[^203]
+###### Art. 122h Sages-femmes[^206]
 
 <sup>1</sup> L'activité de la sage-femme consiste à :
 
@@ -1511,7 +1530,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>3</sup> La sage-femme peut délivrer des certificats d'incapacité dans le cadre de situations de grossesse ou d'allaitement.
 
-###### Art. 122i Thérapeutes de la psychomotricité[^204] – a) Rôle et compétences
+###### Art. 122i Thérapeutes de la psychomotricité[^207] – a) Rôle et compétences
 
 <sup>1</sup> Le thérapeute de la psychomotricité examine, évalue et traite des patients souffrant de troubles psychomoteurs ou moteurs, liés à des troubles émotionnels cognitifs ou de la perception pour les prévenir ou en atténuer les répercussions.
 
@@ -1521,15 +1540,15 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>4</sup> Le thérapeute de la psychomotricité pratique à titre dépendant ou indépendant.
 
-<sup>5</sup> La législation sur la pédagogie spécialisée[^198] est réservée.
+<sup>5</sup> La législation sur la pédagogie spécialisée[^201] est réservée.
 
-###### Art. 122j[^205] – b) Autorisation de pratiquer
+###### Art. 122j[^208] – b) Autorisation de pratiquer
 
 <sup>1</sup> L'autorisation de pratiquer est délivrée au thérapeute de la psychomotricité porteur d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à un accord intercantonal.
 
 <sup>2</sup> Le Conseil d'Etat peut fixer des conditions supplémentaires.
 
-###### Art. 123 Ergothérapeutes[^206]
+###### Art. 123 Ergothérapeutes[^209]
 
 <sup>1</sup> Sur prescription du médecin, l'ergothérapeute collabore au traitement des malades et handicapés physiques ou psychiques qui éprouvent des difficultés à réaliser ou à organiser leurs activités quotidiennes. Le traitement vise à améliorer ou à maintenir les fonctions motrices, sensorielles, cognitives ou psychiques permettant ainsi la restauration de l'autonomie dans l'accomplissement des activités du patient.
 
@@ -1541,7 +1560,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>5</sup> L'ergothérapeute est porteur d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à un accord intercantonal.
 
-###### Art. 123a Hygiénistes dentaires[^207] – a) Rôle et compétences
+###### Art. 123a Hygiénistes dentaires[^210] – a) Rôle et compétences
 
 <sup>1</sup> L'hygiéniste dentaire administre les traitements d'hygiène bucco-dentaire.
 
@@ -1567,9 +1586,9 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>9</sup> L'hygiéniste est détenteur d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à un accord intercantonal.
 
-###### Art. 123b …[^208]
+###### Art. 123b …[^211]
 
-###### Art. 124 Infirmiers[^209]
+###### Art. 124 Infirmiers[^212]
 
 <sup>1</sup> L'infirmier est détenteur d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à un accord intercantonal. Cette personne est compétente pour donner professionnellement les soins ci-après :
 
@@ -1587,16 +1606,16 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>4</sup> L'infirmier pratique à titre dépendant ou indépendant.
 
-<sup>5</sup> Pour être admis à pratiquer à la charge de l'assurance obligatoire des soins et bénéficier du versement par l'Etat des montants destinés à couvrir la part résiduelle du coût des soins en application de la législation fédérale sur l'assurance-maladie[^134], l'infirmier doit remplir les conditions suivantes :
+<sup>5</sup> Pour être admis à pratiquer à la charge de l'assurance obligatoire des soins et bénéficier du versement par l'Etat des montants destinés à couvrir la part résiduelle du coût des soins en application de la législation fédérale sur l'assurance-maladie[^137], l'infirmier doit remplir les conditions suivantes :
 
 - a. être titulaire d'une autorisation de pratiquer à titre indépendant délivrée par le département ;
 - b. établir des modalités de collaboration avec les centres médico-sociaux rattachés à l'Association vaudoise d'aide et de soins à domicile et, à la demande du département, si les circonstances l'exigent, avec d'autres prestataires de soins ;
-- c. adhérer aux réseaux de soins conformément à l'article 3 de la loi vaudoise sur les réseaux[^210] ;
-- d. fournir au département toutes les informations utiles à la vérification du caractère approprié et économique des prestations délivrées, conformément à l'article 32 de la loi fédérale sur l'assurance-maladie[^134] , ainsi que la qualité des prestations délivrées sous un angle de santé publique. Le Conseil d'Etat fixe les principes applicables à la vérification de ces informations. Il peut notamment limiter le nombre d'heures donnant droit au financement de l'Etat.
+- c. adhérer aux réseaux de soins conformément à l'article 3 de la loi vaudoise sur les réseaux[^213] ;
+- d. fournir au département toutes les informations utiles à la vérification du caractère approprié et économique des prestations délivrées, conformément à l'article 32 de la loi fédérale sur l'assurance-maladie[^137] , ainsi que la qualité des prestations délivrées sous un angle de santé publique. Le Conseil d'Etat fixe les principes applicables à la vérification de ces informations. Il peut notamment limiter le nombre d'heures donnant droit au financement de l'Etat.
 
 <sup>6</sup> Le département est chargé de la mise en œuvre du versement par l'Etat des montants destinés à couvrir la part résiduelle du coût des soins au sens de l'alinéa 5. Il peut confier cette tâche à des instances privées.
 
-###### Art. 124a Assistante en soins et en santé communautaire[^211]
+###### Art. 124a Assistante en soins et en santé communautaire[^214]
 
 <sup>1</sup> L'assistante en soins et en santé communautaire accompagne et supplée des personnes dans les activités de la vie quotidienne.
 
@@ -1606,7 +1625,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>4</sup> Elle pratique exclusivement à titre dépendant.
 
-###### Art. 124b Infirmiers praticiens spécialisés[^212]
+###### Art. 124b Infirmiers praticiens spécialisés[^215]
 
 <sup>1</sup> L'infirmier praticien spécialisé est une personne dont la formation, de niveau master, lui permet d'assumer, dans son champ de compétences et de manière autonome, les responsabilités médicales suivantes :
 
@@ -1626,7 +1645,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>3</sup> L'infirmière assistante pratique exclusivement à titre dépendant.
 
-###### Art. 125a Masseurs médicaux[^213]
+###### Art. 125a Masseurs médicaux[^216]
 
 <sup>1</sup> Le masseur médical est spécialisé dans le domaine des traitements de médecine physique propres à exercer la mobilisation tissulaire manuelle et instrumentale à l'aide d'appareils, et par là-même, à participer au processus thérapeutique scientifiquement fondé qui influence de manière locale, réflexe ou générale, les différents tissus, organes et systèmes du corps humain.
 
@@ -1636,7 +1655,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>4</sup> Le massage sportif, de bien-être, de confort ou à but esthétique pratiqué sur une personne présumée en bonne santé ne relève pas de la présente loi.
 
-###### Art. 126 Podologues[^214]
+###### Art. 126 Podologues[^217]
 
 <sup>1</sup> Le podologue assure, dans son champ de compétences, les soins préventifs, thérapeutiques et palliatifs des pieds, de sa propre initiative ou sur délégation médicale.
 
@@ -1648,7 +1667,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>5</sup> Le podologue pratique à titre dépendant ou indépendant.
 
-###### Art. 127 Physiothérapeutes[^215]
+###### Art. 127 Physiothérapeutes[^218]
 
 <sup>1</sup> Le physiothérapeute administre, sur prescription du médecin, du médecin-dentiste ou du chiropraticien des thérapies manuelles et des traitements mettant en oeuvre des agents physiques tels que mouvements, chaleur, électricité notamment. Il détermine de lui-même le traitement qu'il juge le mieux adapté au patient lorsque le médecin, le médecin-dentiste ou le chiropraticien ne l'a pas précisé.
 
@@ -1658,9 +1677,9 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>4</sup> Le physiothérapeute est détenteur d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à un accord intercantonal.
 
-###### Art. 128 …[^216]
+###### Art. 128 …[^219]
 
-###### Art. 129 Ambulanciers[^217]
+###### Art. 129 Ambulanciers[^220]
 
 <sup>1</sup> L'activité de l'ambulancier consiste à :
 
@@ -1677,9 +1696,9 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>5</sup> L'ambulancier n'est pas astreint à la tenue d'un dossier du patient. Il établit toutefois un rapport d'intervention. L'article 87 alinéa 5 de la présente loi s'applique par analogie.
 
-<sup>6</sup> Le Conseil d'Etat[^218] règle les modalités d'interventions et de transports.
+<sup>6</sup> Le Conseil d'Etat[^221] règle les modalités d'interventions et de transports.
 
-###### Art. 129a Techniciens ambulanciers[^219]
+###### Art. 129a Techniciens ambulanciers[^222]
 
 <sup>1</sup> L'activité du technicien ambulancier consiste à :
 
@@ -1692,13 +1711,13 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>4</sup> Le Conseil d'Etat règle les modalités d'intervention et de transport des patients.
 
-###### Art. 130 …[^220]
+###### Art. 130 …[^223]
 
-###### Art. 130a …[^221]
+###### Art. 130a …[^224]
 
-###### Art. 130b …[^222]
+###### Art. 130b …[^225]
 
-###### Art. 130c Diététiciens[^223]
+###### Art. 130c Diététiciens[^226]
 
 <sup>1</sup> L'activité du diététicien consiste à:
 
@@ -1708,7 +1727,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>2</sup> Le diététicien pratique à titre dépendant ou indépendant.
 
-###### Art. 131 Techniciens en radiologie médicale[^224]
+###### Art. 131 Techniciens en radiologie médicale[^227]
 
 <sup>1</sup> L'activité que le technicien en radiologie déploie sous le contrôle du médecin consiste à:
 
@@ -1723,7 +1742,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>5</sup> Le technicien en radiologie pratique exclusivement à titre dépendant.
 
-###### Art. 132 Techniciens en salle d'opération[^225]
+###### Art. 132 Techniciens en salle d'opération[^228]
 
 <sup>1</sup> L'activité que le technicien en salle d'opération déploie sous le contrôle du médecin ou de l'infirmière consiste à:
 
@@ -1732,7 +1751,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>2</sup> Le technicien en salle d'opération pratique exclusivement à titre dépendant.
 
-###### Art. 133 Technicienne en analyses biomédicales diplômée[^226]
+###### Art. 133 Technicienne en analyses biomédicales diplômée[^229]
 
 <sup>1</sup> La technicienne en analyses biomédicales diplômée est titulaire du diplôme fédéral de la profession ou d'un titre jugé équivalent par l'autorité fédérale compétente.
 
@@ -1740,7 +1759,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>3</sup> La technicienne en analyses biomédicales pratique exclusivement à titre dépendant.
 
-###### Art. 134 Opticiens[^227] – a) Rôle et compétences
+###### Art. 134 Opticiens[^230] – a) Rôle et compétences
 
 <sup>1</sup> Il existe deux catégories d'opticiens :
 
@@ -1755,7 +1774,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>4</sup> Seuls l'opticien, l'opticien diplômé et l'optométriste sont habilités à préparer les verres et les lentilles de contact destinés à une correction optique prédéterminée par un opticien diplômé, un optométriste ou un ophtalmologue.
 
-###### Art. 135 b) Commerces d'optique[^228]
+###### Art. 135 b) Commerces d'optique[^231]
 
 <sup>1</sup> Le commerce d'optique doit être placé sous la responsabilité d'un opticien diplômé ou d'un opticien. Le responsable doit être présent durant 80 % des heures d'ouverture. Il ne peut diriger qu'un seul commerce.
 
@@ -1766,7 +1785,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>3</sup> Le Conseil d'Etat peut réserver certaines activités particulières, notamment l'adaptation des verres de contact, aux opticiens diplômés ayant acquis une formation spécialisée dans ce domaine.
 
-###### Art. 136 c) Obligations professionnelles[^229]
+###### Art. 136 c) Obligations professionnelles[^232]
 
 <sup>1</sup> L'opticien diplômé est tenu d'adresser son client à un médecin lorsque l'examen de la vue permet de déceler un élément pathologique ou en fait craindre l'existence.
 
@@ -1782,7 +1801,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>4</sup> L'article 197 est réservé.
 
-###### Art. 138 e) Remplacement[^230]
+###### Art. 138 e) Remplacement[^233]
 
 <sup>1</sup> Un opticien peut remplacer un opticien diplômé à la tête d'un commerce d'optique de type A.
 
@@ -1790,15 +1809,15 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>3</sup> Le remplacement ne durera pas plus de quatre semaines. Une éventuelle prolongation pourra être accordée par le département sur la base d'une demande motivée.
 
-###### Art. 138a Orthoptiste[^231]
+###### Art. 138a Orthoptiste[^234]
 
 <sup>1</sup> L'orthoptiste définit et applique les mesures thérapeutiques destinées à corriger les déviations strabiques, les troubles oculomoteurs et les troubles sensoriels visuels.
 
 <sup>2</sup> Il pratique à titre dépendant sous la direction du médecin ophtalmologue.
 
-###### Art. 139 …[^232]
+###### Art. 139 …[^235]
 
-###### Art. 140 Droguistes[^233] – a) Définition et compétences
+###### Art. 140 Droguistes[^236] – a) Définition et compétences
 
 <sup>1</sup> Il existe deux catégories de droguistes :
 
@@ -1809,11 +1828,11 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>3</sup> En dehors de son activité concernant les produits techniques ou relevant notamment de la législation sur les produits chimiques, le droguiste est autorisé à vendre des médicaments conformément aux dispositions de la législation fédérale sur les produits thérapeutiques.
 
-###### Art. 141[^234]
+###### Art. 141[^237]
 
 <sup>1</sup> Seul le droguiste titulaire du diplôme fédéral peut être autorisé à diriger une droguerie.
 
-###### Art. 142[^235] – b) Conditions d'exploitation
+###### Art. 142[^238] – b) Conditions d'exploitation
 
 <sup>1</sup> La droguerie est exploitée sous la direction d'un droguiste diplômé, dit droguiste responsable, qui exerce personnellement et effectivement une surveillance sur l'activité qui y est déployée.
 
@@ -1827,23 +1846,23 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>6</sup> …
 
-###### Art. 143 …[^236]
+###### Art. 143 …[^239]
 
 # Chapitre VIIbis Organisations de soins
 
 ## Section I Dispositions générales
 
-###### Art. 143a Définition[^237]
+###### Art. 143a Définition[^240]
 
 <sup>1</sup> Les organisations de soins sont des organisations qui emploient des personnes exerçant des professions soignantes au sens de l'article 74 et qui dispensent des soins à des patients non hébergés dans un établissement sanitaire.
 
-###### Art. 143b Autorisation d'exploiter[^238]
+###### Art. 143b Autorisation d'exploiter[^241]
 
 <sup>1</sup> L'exploitation d'une organisation de soins, quelle que soit son importance, est soumise à l'autorisation préalable du département.
 
 <sup>2</sup> Le contrôle et la surveillance des organisations de soins sont régis par la présente loi et ses règlements d'application, la législation sur la planification et le financement des établissements sanitaires d'intérêt public[^51], ainsi que les dispositions légales liées à la part du coût des soins financée par l'Etat.
 
-###### Art. 143c Conditions d'exploitation[^239]
+###### Art. 143c Conditions d'exploitation[^242]
 
 <sup>1</sup> Les organisations de soins respectent les conditions d'exploitation posées par la présente loi.
 
@@ -1851,17 +1870,17 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>3</sup> La publicité des organisations de soins est régie par les articles 82 et 150 de la présente loi par analogie.
 
-###### Art. 143d Sanctions[^240]
+###### Art. 143d Sanctions[^243]
 
 <sup>1</sup> Lorsque les conditions fixées ne sont pas observées, le département peut, en tout temps, restreindre le champ d'activité de l'organisation de soins ou en ordonner la fermeture temporaire ou définitive.
 
-###### Art. 143e Dossier du patient[^241]
+###### Art. 143e Dossier du patient[^244]
 
 <sup>1</sup> Les organisations de soins doivent tenir un dossier pour chaque patient. L'article 87 est applicable par analogie.
 
 ## Section II Organisations de soins à domicile
 
-###### Art. 143f Définition[^242]
+###### Art. 143f Définition[^245]
 
 <sup>1</sup> L'organisation de soins à domicile fournit ambulatoirement ou au domicile du patient les soins et les prestations destinées à:
 
@@ -1870,7 +1889,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>2</sup> Ces soins et ces prestations comprennent notamment les soins de base, les soins infirmiers, la physiothérapie, l'ergothérapie, ainsi que des activités de conseil et de prévention.
 
-<sup>3</sup> Une organisation de soins à domicile peut également fournir des "soins aigus et de transition" au sens de la législation fédérale sur l'assurance-maladie[^134] si elle dispose d'un mandat du département et si les conditions cumulatives suivantes sont remplies :
+<sup>3</sup> Une organisation de soins à domicile peut également fournir des "soins aigus et de transition" au sens de la législation fédérale sur l'assurance-maladie[^137] si elle dispose d'un mandat du département et si les conditions cumulatives suivantes sont remplies :
 
 - a. les problèmes de santé aigus du patient sont connus et stabilisés. Des prestations diagnostiques et thérapeutiques dans un hôpital de soins aigus ne sont plus nécessaires ;
 - b. le patient a besoin provisoirement d'un encadrement professionnel qualifié, en particulier par du personnel soignant ;
@@ -1878,7 +1897,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 - d. l'objectif de la prise en charge est que le patient puisse de nouveau exploiter dans son environnement habituel les aptitudes disponibles avant le séjour hospitalier ;
 - e. un plan de soins avec les mesures en vue d'atteindre les objectifs conformes à la lettre d. est établi.
 
-###### Art. 143g Conditions d'exploitation[^243]
+###### Art. 143g Conditions d'exploitation[^246]
 
 <sup>1</sup> L'organisation de soins à domicile doit disposer:
 
@@ -1904,7 +1923,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 ## Section III Organisations d'ergothérapie
 
-###### Art. 143h Conditions d'exploitation[^244]
+###### Art. 143h Conditions d'exploitation[^247]
 
 <sup>1</sup> L'organisation d'ergothérapie doit être dirigée par un ergothérapeute au bénéfice d'une autorisation de pratiquer à titre dépendant ou indépendant.
 
@@ -1914,9 +1933,9 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 - b. d'un système d'information permettant de fournir au département les renseignements statistiques nécessaires;
 - c. d'un système d'évaluation et d'amélioration de la qualité agréé par le département.
 
-## Section IV Organisations de physiothérapie[^245]
+## Section IV Organisations de physiothérapie[^248]
 
-###### Art. 143i Conditions d'exploitation[^246]
+###### Art. 143i Conditions d'exploitation[^249]
 
 <sup>1</sup> L'organisation de physiothérapie est dirigée par un physiothérapeute au bénéfice d'une autorisation de pratiquer à titre dépendant ou indépendant.
 
@@ -1926,9 +1945,9 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 - b. d'un système d'information permettant de fournir au département les renseignements statistiques nécessaires ;
 - c. d'un système d'évaluation et d'amélioration de la qualité agréé par le département.
 
-## Section V Organisations de diététique[^247]
+## Section V Organisations de diététique[^250]
 
-###### Art. 143j Conditions d'exploitation[^248]
+###### Art. 143j Conditions d'exploitation[^251]
 
 <sup>1</sup> L'organisation de diététique est dirigée par un diététicien au bénéfice d'une autorisation de pratiquer à titre dépendant ou indépendant.
 
@@ -1940,7 +1959,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 # Chapitre VIII Etablissements sanitaires
 
-###### Art. 144 Définition[^249]
+###### Art. 144 Définition[^252]
 
 <sup>1</sup> Sont considérées comme établissements sanitaires les installations servant à l'hébergement des personnes en vue de la conservation, de l'amélioration ou du rétablissement de leur santé, ainsi que les institutions dans lesquelles des soins sont dispensés à des personnes non hospitalisées, dans la mesure où le caractère thérapeutique des prestations fournies l'emporte sur tout autre aspect.
 
@@ -1952,9 +1971,9 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 ###### Art. 145 Autorisation de construire et de transformer
 
-<sup>1</sup> La construction, la reconstruction, la transformation ou l'agrandissement d'un établissement sanitaire doit faire l'objet d'une autorisation préalable du département; un règlement du Conseil d'Etat fixe les conditions[^250]. Demeure réservée la législation sur les constructions et l'aménagement du territoire .
+<sup>1</sup> La construction, la reconstruction, la transformation ou l'agrandissement d'un établissement sanitaire doit faire l'objet d'une autorisation préalable du département; un règlement du Conseil d'Etat fixe les conditions[^253]. Demeure réservée la législation sur les constructions et l'aménagement du territoire .
 
-###### Art. 146 Autorisation d'exploiter[^251]
+###### Art. 146 Autorisation d'exploiter[^254]
 
 <sup>1</sup> L'exploitation d'un établissement sanitaire est soumise à l'autorisation préalable du département.
 
@@ -1962,7 +1981,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>3</sup> Lorsque le requérant n'entend pas diriger lui-même l'établissement, il désigne un responsable de l'exploitation. Il en va de même lorsque le requérant est une personne morale.
 
-###### Art. 147 Conditions[^252]
+###### Art. 147 Conditions[^255]
 
 <sup>1</sup> Pour obtenir une autorisation d'exploiter, le requérant doit démontrer que :
 
@@ -1978,9 +1997,9 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>2</sup> Le requérant qui répond aux conditions susmentionnées reçoit une autorisation d'exploiter un établissement sanitaire de la part du département.
 
-<sup>3</sup> Le Conseil d'Etat[^250] règle les conditions d'octroi et d'exercice de l'autorisation.
+<sup>3</sup> Le Conseil d'Etat[^253] règle les conditions d'octroi et d'exercice de l'autorisation.
 
-###### Art. 148 Responsable de l'exploitation[^253]
+###### Art. 148 Responsable de l'exploitation[^256]
 
 <sup>1</sup> Le responsable de l'exploitation doit :
 
@@ -1997,19 +2016,19 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>4</sup> Le responsable d'exploitation qui répond aux conditions précitées reçoit une autorisation de diriger un établissement sanitaire.
 
-<sup>5</sup> Le Conseil d'Etat[^250] règle les conditions d'octroi et d'exercice de l'autorisation.
+<sup>5</sup> Le Conseil d'Etat[^253] règle les conditions d'octroi et d'exercice de l'autorisation.
 
 <sup>6</sup> L'autorisation peut être refusée si le requérant a été frappé d'interdiction de pratiquer pour manquements à ses devoirs professionnels.
 
-###### Art. 149[^254]
+###### Art. 149[^257]
 
 <sup>1</sup> Le responsable de l'exploitation dirige, personnellement et en fait, l'établissement sanitaire. Il met en place des conditions cadres permettant d'assurer la qualité et la sécurité des soins. Il veille au respect des exigences légales.
 
 <sup>2</sup> En collaboration avec le médecin responsable, il est tenu d'annoncer au médecin cantonal tout décès ou événement grave intervenu dans le cadre de l'établissement et susceptible d'engager sa responsabilité ou celle d'une personne exerçant ou ayant exercé une profession de la présente loi.
 
-<sup>3</sup> Le Conseil d'Etat[^250] précise les conditions d'application de cette disposition.
+<sup>3</sup> Le Conseil d'Etat[^253] précise les conditions d'application de cette disposition.
 
-###### Art. 149a Responsabilité médicale[^255]
+###### Art. 149a Responsabilité médicale[^258]
 
 <sup>1</sup> La responsabilité médicale de l'établissement sanitaire est assumée par un médecin autorisé à pratiquer dans le canton de Vaud et choisi parmi les médecins ayant une activité régulière dans l'établissement.
 
@@ -2025,7 +2044,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>7</sup> Le règlement précise les exigences en matière de formation et les conditions d'exercice de la fonction.
 
-###### Art. 149b Responsabilité infirmière[^256]
+###### Art. 149b Responsabilité infirmière[^259]
 
 <sup>1</sup> Les soins infirmiers délivrés dans les établissements sanitaires sont placés sous la responsabilité d'une infirmière responsable qui organise le service infirmier et veille à ce que l'activité infirmière soit conforme à la législation et aux bonnes pratiques. Elle garantit la qualité, la coordination et le développement des soins dispensés dans l'établissement.
 
@@ -2035,11 +2054,11 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>4</sup> Le règlement précise les exigences en matière de formation et les conditions d'exercice de la fonction.
 
-###### Art. 150 Publicité[^257]
+###### Art. 150 Publicité[^260]
 
-<sup>1</sup> Le Conseil d'Etat[^250] réglemente la publicité directe ou indirecte des établissements sanitaires dans le sens prévu à l'article 82, alinéas 1 et 2.
+<sup>1</sup> Le Conseil d'Etat[^253] réglemente la publicité directe ou indirecte des établissements sanitaires dans le sens prévu à l'article 82, alinéas 1 et 2.
 
-###### Art. 151 Surveillance et inspection[^258]
+###### Art. 151 Surveillance et inspection[^261]
 
 <sup>1</sup> Le département est habilité à procéder, avec ou sans préavis, à l'inspection des établissements, notamment pour contrôler la qualité et la sécurité des prestations fournies aux patients et aux résidents.
 
@@ -2047,7 +2066,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>3</sup> Elles peuvent entendre le personnel ainsi que les patients ou résidents. Elles ont accès aux dossiers de ces derniers sous réserve de leur consentement lorsqu'ils ont leur capacité de discernement.
 
-###### Art. 151a Retrait de l'autorisation[^259]
+###### Art. 151a Retrait de l'autorisation[^262]
 
 <sup>1</sup> L'autorisation d'exploiter ou de diriger peut être retirée, en partie ou en totalité, pour une durée déterminée ou indéterminée, ou encore assortie de conditions, si une ou plusieurs conditions requises pour son octroi ne sont pas ou plus remplies.
 
@@ -2055,15 +2074,15 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>3</sup> Les articles 184 et suivants sont réservés.
 
-###### Art. 151b …[^260]
+###### Art. 151b …[^263]
 
-###### Art. 151c[^261]
+###### Art. 151c[^264]
 
 <sup>1</sup> Le Conseil d'Etat réglemente la procédure des mesures prévues aux articles 151, 151a et 151b.
 
 ## Section II Etablissements apparentés de droit privé
 
-###### Art. 152 Définition[^262]
+###### Art. 152 Définition[^265]
 
 <sup>1</sup> Sont considérées comme apparentées aux établissements sanitaires les institutions dans lesquelles des prestations à caractère médical sans effet thérapeutique direct ou des prescriptions d'hygiène préventive sont dispensées ou sont effectuées notamment les laboratoires d'analyses médicales humaines et vétérinaires ainsi que les instituts de radiologie.
 
@@ -2073,11 +2092,11 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>3</sup> Le Conseil d'Etat établit la liste des établissements apparentés.
 
-###### Art. 153[^263]
+###### Art. 153[^266]
 
-<sup>1</sup> La création, l'exploitation, l'agrandissement et la transformation d'un établissement apparenté sont soumis à l'autorisation du département. Le règlement[^264] fixe les conditions qui régissent la création et l'exploitation de l'établissement apparenté.
+<sup>1</sup> La création, l'exploitation, l'agrandissement et la transformation d'un établissement apparenté sont soumis à l'autorisation du département. Le règlement[^267] fixe les conditions qui régissent la création et l'exploitation de l'établissement apparenté.
 
-###### Art. 153a[^265]
+###### Art. 153a[^268]
 
 <sup>1</sup> Sont considérés comme laboratoires indépendants d'analyses pour la médecine humaine les laboratoires mandatés par d'autres fournisseurs de prestations et qui font d'autres analyses que celles effectuées dans le cadre des soins de base au sens de la législation fédérale sur l'assurance-maladie.
 
@@ -2087,19 +2106,19 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>4</sup> Le directeur peut diriger plus d'un laboratoire, mais au maximum trois. Dans ce cas, il désigne un remplaçant dans chaque laboratoire.
 
-###### Art. 154 Sanctions[^266]
+###### Art. 154 Sanctions[^269]
 
 <sup>1</sup> Les articles 151, 151a et 151b sont applicables par analogie.
 
-## Section III Etablissements et instituts sanitaires cantonaux et établissements sanitaires autonomes de droit public[^267]
+## Section III Etablissements et instituts sanitaires cantonaux et établissements sanitaires autonomes de droit public[^270]
 
-###### Art. 155 Etablissements et instituts sanitaires cantonaux[^268]
+###### Art. 155 Etablissements et instituts sanitaires cantonaux[^271]
 
 <sup>1</sup> Les établissements et instituts sanitaires cantonaux sont des établissements sanitaires, au sens des articles 144 et 152, ainsi que des instituts scientifiques créés et exploités par l'Etat. Ils sont placés sous l'autorité du département.
 
 <sup>2</sup> …
 
-###### Art. 155a Etablissements sanitaires autonomes de droit public[^269]
+###### Art. 155a Etablissements sanitaires autonomes de droit public[^272]
 
 <sup>1</sup> Les dispositions relatives aux établissements sanitaires de droit privé s'appliquent par analogie aux établissements sanitaires autonomes de droit public. Les lois spéciales qui régissent le statut de ces derniers sont réservées.
 
@@ -2111,39 +2130,39 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>1</sup> Le Conseil d'Etat peut conclure avec des institutions publiques ou privées des conventions portant sur l'enseignement, la recherche, les soins ou d'autres prestations.
 
-###### Art. 158 …[^270]
+###### Art. 158 …[^273]
 
-###### Art. 159 …[^271]
+###### Art. 159 …[^274]
 
-# Chapitre IX ...[^272]
+# Chapitre IX ...[^275]
 
-###### Art. 160 …[^273]
+###### Art. 160 …[^276]
 
-###### Art. 161 …[^274]
+###### Art. 161 …[^277]
 
-###### Art. 162 …[^275]
+###### Art. 162 …[^278]
 
-###### Art. 163 …[^276]
+###### Art. 163 …[^279]
 
-###### Art. 164 …[^277]
+###### Art. 164 …[^280]
 
-###### Art. 165 …[^278]
+###### Art. 165 …[^281]
 
-# Chapitre X Produits thérapeutiques[^279]
+# Chapitre X Produits thérapeutiques[^282]
 
-###### Art. 166 …[^280]
+###### Art. 166 …[^283]
 
-###### Art. 166a Produits thérapeutiques[^281]
+###### Art. 166a Produits thérapeutiques[^284]
 
-<sup>1</sup> La législation fédérale[^282] sur les produits thérapeutiques est applicable.
+<sup>1</sup> La législation fédérale[^285] sur les produits thérapeutiques est applicable.
 
-###### Art. 167 …[^283]
+###### Art. 167 …[^286]
 
-###### Art. 168 …[^284]
+###### Art. 168 …[^287]
 
-###### Art. 169 Autorisation de fabrication[^285]
+###### Art. 169 Autorisation de fabrication[^288]
 
-<sup>1</sup> La fabrication de médicaments dans une pharmacie pour sa propre clientèle dans les limites fixées par la législation fédérale[^282] est soumise à autorisation du département.
+<sup>1</sup> La fabrication de médicaments dans une pharmacie pour sa propre clientèle dans les limites fixées par la législation fédérale[^285] est soumise à autorisation du département.
 
 <sup>2</sup> …
 
@@ -2153,25 +2172,25 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>5</sup> Le Conseil d'Etat fixe les conditions d'octroi et la procédure d'autorisation.
 
-###### Art. 169a Sang et produits sanguins[^286]
+###### Art. 169a Sang et produits sanguins[^289]
 
 <sup>1</sup> Le stockage de sang et des produits sanguins est soumis à autorisation du département.
 
 <sup>2</sup> Le Conseil d'Etat fixe les conditions d'octroi et la procédure d'autorisation.
 
-###### Art. 169b Surveillance et inspections[^287]
+###### Art. 169b Surveillance et inspections[^290]
 
 <sup>1</sup> Le service en charge de la santé publique est chargé de la surveillance et des inspections.
 
-###### Art. 169c Commerce de moyens et appareils thérapeutiques[^288]
+###### Art. 169c Commerce de moyens et appareils thérapeutiques[^291]
 
 <sup>1</sup> Le commerce de moyens et appareils thérapeutiques et diagnostic peut être soumis à autorisation du département.
 
 <sup>2</sup> Le Conseil d'Etat fixe les conditions d'octroi et la procédure d'autorisation.
 
-###### Art. 170 …[^289]
+###### Art. 170 …[^292]
 
-###### Art. 171 Autorisation de mise sur le marché[^290]
+###### Art. 171 Autorisation de mise sur le marché[^293]
 
 <sup>1</sup> Les médicaments fabriqués dans une pharmacie ou une droguerie pour leur propre clientèle dans les limites fixées par la législation fédérale et cantonale conformément à l'article 169, alinéa 1 doivent obtenir une autorisation de mise sur le marché du département.
 
@@ -2181,23 +2200,23 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>4</sup> Le Conseil d'Etat fixe les conditions d'octroi et la procédure d'autorisation de mise sur le marché.
 
-###### Art. 172 …[^291]
+###### Art. 172 …[^294]
 
-###### Art. 173 …[^292]
+###### Art. 173 …[^295]
 
-###### Art. 174 …[^293]
+###### Art. 174 …[^296]
 
-###### Art. 175 Mise dans le commerce[^294]
+###### Art. 175 Mise dans le commerce[^297]
 
 <sup>1</sup> …
 
 <sup>2</sup> Lorsqu'un motif de santé publique le justifie, le département peut limiter ou interdire la mise dans le commerce de médicaments ou d'associations de médicaments, ainsi que leur prescription.
 
-###### Art. 176[^295]
+###### Art. 176[^298]
 
-<sup>1</sup> Le Conseil d'Etat réglemente[^296] la remise des médicaments vétérinaires par les médecins-vétérinaires.
+<sup>1</sup> Le Conseil d'Etat réglemente[^299] la remise des médicaments vétérinaires par les médecins-vétérinaires.
 
-###### Art. 177[^297]
+###### Art. 177[^300]
 
 <sup>1</sup> Lorsque les circonstances locales rendent l'approvisionnement en médicaments particulièrement difficile, le département peut accorder, à titre temporaire, à un médecin l'autorisation de dispenser des médicaments.
 
@@ -2211,13 +2230,13 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>1</sup> Lorsque cette mesure s'impose dans l'intérêt général de la santé publique, notamment en cas d'épidémie ou d'épizootie, ou de danger d'épidémie ou d'épizootie, le département peut, sur décision du Conseil d'Etat et après avoir requis le préavis du Conseil de santé, se procurer directement auprès des fabricants, des grossistes ou des pharmaciens, et distribuer en vue de leur application les vaccins, sérums et médicaments. Le département, sur préavis du Conseil de santé, décide dans chaque cas particulier des modalités d'exécution.
 
-###### Art. 179 Revente[^298]
+###### Art. 179 Revente[^301]
 
-<sup>1</sup> Il est interdit aux fabricants ou grossistes, aux pharmaciens et aux droguistes de fournir à un revendeur les médicaments ou appareils thérapeutiques que ce dernier n'a pas le droit de revendre aux termes de la présente loi ou de la législation fédérale sur les produits thérapeutiques[^282] .
+<sup>1</sup> Il est interdit aux fabricants ou grossistes, aux pharmaciens et aux droguistes de fournir à un revendeur les médicaments ou appareils thérapeutiques que ce dernier n'a pas le droit de revendre aux termes de la présente loi ou de la législation fédérale sur les produits thérapeutiques[^285] .
 
 # Chapitre XI Mesures préparatoires et mesures sanitaires d'urgence
 
-###### Art. 180 Principes généraux[^299]
+###### Art. 180 Principes généraux[^302]
 
 <sup>1</sup> Le Conseil d'Etat prend les mesures préparatoires nécessaires pour faire face à des événements exceptionnels exigeant notamment l'engagement de moyens extraordinaires sur le plan sanitaire.
 
@@ -2225,9 +2244,9 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>3</sup> Tout organisateur de manifestation importante comportant des risques sanitaires doit mettre en place, à ses frais, une infrastructure adéquate et prendre les mesures nécessaires à la sécurité sanitaire de l'événement. Ces mesures doivent être validées par le service en charge de la santé publique qui en fixe les conditions.
 
-###### Art. 181 …[^300]
+###### Art. 181 …[^303]
 
-###### Art. 182 Application[^301]
+###### Art. 182 Application[^304]
 
 <sup>1</sup> Pour l'application du service sanitaire arrêté dans le cadre du concept protection de la population, le Conseil d'Etat peut notamment :
 
@@ -2235,7 +2254,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 - b. suspendre le libre choix du médecin et de l'établissement sanitaire ;
 - c. contraindre les établissements sanitaires de droit public et de droit privé à mettre en place un dispositif propre à accueillir et à traiter les patients qui leur sont confiés par des organes de conduite.
 
-###### Art. 183 Urgences préhospitalières[^302]
+###### Art. 183 Urgences préhospitalières[^305]
 
 <sup>1</sup> On entend par urgences préhospitalières les urgences somatiques, psychiatriques et sociales.
 
@@ -2243,29 +2262,29 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>3</sup> Il met en place un dispositif cantonal dont les modalités de fonctionnement sont fixées dans un règlement. L'Etat participe à son financement.
 
-###### Art. 183a …[^303]
+###### Art. 183a …[^306]
 
 # Chapitre XII Dispositions pénales et mesures d'exécution
 
-###### Art. 184 Infractions[^304]
+###### Art. 184 Infractions[^307]
 
 <sup>1</sup> Quiconque enfreint la présente loi ou une de ses dispositions d'exécution est passible d'une amende de Fr. 500.- à Fr. 200'000.-.
 
-###### Art. 185 Usage indu d'un titre[^305]
+###### Art. 185 Usage indu d'un titre[^308]
 
 <sup>1</sup> Est passible d'une amende de Fr. 500.- à Fr. 100'000.- quiconque se donne indûment pour titulaire de l'une des professions relevant de la présente loi ou porte à cet égard un titre de nature à induire le public en erreur.
 
-###### Art. 186 Exercice illégal d'une profession de la santé[^306]
+###### Art. 186 Exercice illégal d'une profession de la santé[^309]
 
 <sup>1</sup> Est passible d'une amende de Fr. 500.- à Fr. 200'000.- quiconque, sans droit, fait acte de médecin, de médecin-vétérinaire, de médecin-dentiste, de pharmacien ou exerce l'une des autres professions relevant de la présente loi.
 
 <sup>2</sup> Lorsque le prévenu aura agi en cédant à un mobile honorable et que son acte n'aura produit aucun résultat dommageable, il pourra être exempté de toute peine.
 
-###### Art. 187 Complicité, tentative et instigation[^307]
+###### Art. 187 Complicité, tentative et instigation[^310]
 
 <sup>1</sup> La complicité, la tentative et l'instigation d'une infraction à la présente loi ou à l'une de ses dispositions d'exécution sont punissables.
 
-###### Art. 188 Mesures spéciales[^308]
+###### Art. 188 Mesures spéciales[^311]
 
 <sup>1</sup> Indépendamment des peines prévues aux articles qui précèdent, l'autorité saisie d'une infraction peut ordonner toute mesure propre à faire cesser l'état de fait contraire au droit ; elle peut notamment ordonner le séquestre, la confiscation ou même la destruction des choses qui font l'objet de l'infraction ou qui ont servi à la commettre. Elle peut ordonner la publication du prononcé ou du jugement aux frais de la personne condamnée.
 
@@ -2277,9 +2296,9 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 ###### Art. 190 Procédure
 
-<sup>1</sup> La poursuite et la répression des contraventions à la présente loi, ainsi qu'aux arrêtés et règlements d'application, ont lieu conformément à la loi sur les contraventions[^309] .
+<sup>1</sup> La poursuite et la répression des contraventions à la présente loi, ainsi qu'aux arrêtés et règlements d'application, ont lieu conformément à la loi sur les contraventions[^312] .
 
-###### Art. 191 Sanctions administratives[^310]
+###### Art. 191 Sanctions administratives[^313]
 
 <sup>1</sup> Lorsqu'une personne n'observe pas la présente loi ou ses dispositions d'application, lorsqu'elle a fait l'objet d'une condamnation pour un crime ou un délit, lorsqu'elle est convaincue d'immoralité ou de procédés frauduleux ou lorsqu'elle fait preuve dans l'exercice de sa profession de négligence, de résistance aux ordres de l'autorité ou d'incapacité, le département peut lui infliger les sanctions administratives suivantes :
 
@@ -2302,7 +2321,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>5</sup> Le département en charge des affaires vétérinaires est compétent lorsque les mesures ont trait à l'exercice de la médecine vétérinaire conformément à l'article 5a de la présente loi.
 
-###### Art. 191a Mesures provisionnelles[^311]
+###### Art. 191a Mesures provisionnelles[^314]
 
 <sup>1</sup> En cas d'urgence, le département peut en tout temps prendre les mesures propres à prévenir ou faire cesser un état de fait contraire à la présente loi ou menaçant la sécurité des patients ou le respect de leurs droits fondamentaux. Il peut notamment suspendre ou retirer provisoirement à son titulaire une autorisation de pratiquer, de diriger ou d'exploiter ou la qualité de responsable.
 
@@ -2316,11 +2335,11 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>6</sup> Le département en charge des affaires vétérinaires est compétent lorsque les mesures ont trait à l'exercice de la médecine vétérinaire conformément à l'article 5a de la présente loi.
 
-###### Art. 191b[^312]
+###### Art. 191b[^315]
 
 <sup>1</sup> Le Conseil d'Etat réglemente la procédure des mesures prévues aux articles 191 et 191a.
 
-###### Art. 192 Procédure[^313]
+###### Art. 192 Procédure[^316]
 
 <sup>1</sup> La poursuite conduisant au prononcé d'une sanction administrative se prescrit par 2 ans à compter de la date à laquelle le département a eu connaissance des faits incriminés.
 
@@ -2330,11 +2349,11 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>4</sup> Si le fait incriminé constitue un acte réprimé par le droit pénal le délai de prescription plus long prévu par le droit pénal s'applique.
 
-###### Art. 192a Expropriation[^314]
+###### Art. 192a Expropriation[^317]
 
 <sup>1</sup> Les droits nécessaires à la construction et à l'exploitation rationnelle d'un établissement sanitaire d'intérêt public peuvent être acquis par voie d'expropriation.
 
-###### Art. 193 …[^315]
+###### Art. 193 …[^318]
 
 # Chapitre XIII Dispositions transitoires et finales
 
@@ -2344,7 +2363,7 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>2</sup> Elles n'en sont pas moins tenues de se conformer aux autres exigences de la présente loi ainsi qu'à ses dispositions d'application. Exceptionnellement, le département peut accorder un délai à qui en établit la nécessité.
 
-###### Art. 194a Emoluments[^316]
+###### Art. 194a Emoluments[^319]
 
 <sup>1</sup> Le service, de même que le département, peuvent percevoir des émoluments, de CHF 100.- à CHF 10'000.- pour toute opération ou décision prise en application de la présente loi.
 
@@ -2358,11 +2377,11 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>6</sup> Le service peut les mettre à la charge d'un tiers si les circonstances le justifient, notamment lorsque celui-ci a rendu nécessaire l'intervention de l'autorité ou a adopté un comportement téméraire ou abusif.
 
-###### Art. 195 …[^317]
+###### Art. 195 …[^320]
 
-###### Art. 196 …[^318]
+###### Art. 196 …[^321]
 
-###### Art. 197[^319]
+###### Art. 197[^322]
 
 <sup>1</sup> Les opticiens exerçant leur profession conformément au droit applicable avant l'entrée en vigueur de la présente loi peuvent assumer ou continuer d'assumer la responsabilité d'un commerce d'optique sans être au bénéfice de la formation prévue par l'article 135.
 
@@ -2386,11 +2405,11 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 
 <sup>1</sup> Pour autant qu'ils n'entrent pas en conflit avec la présente loi, les arrêtés ou règlements édictés par le Conseil d'Etat en application des lois du 4 septembre 1928 et du 9 décembre 1952 sur l'organisation sanitaire demeureront en vigueur jusqu'à leur remplacement par de nouvelles dispositions.
 
-###### Art. 199a Dispositions transitoires de la loi du 3 juin 2014[^320]
+###### Art. 199a Dispositions transitoires de la loi du 3 juin 2014[^323]
 
 <sup>1</sup> Dans un délai de trois mois dès l'entrée en vigueur de la loi du 3 juin 2014, le département informe les institutions de soins ambulatoires et les institutions de soins dentaires ambulatoires qui sont assimilées à des établissements sanitaires en application des articles 97, alinéa 4 et 105, alinéa 4. Ces institutions ont un délai d'un an dès la communication du département pour satisfaire aux conditions d'obtention de l'autorisation d'exploiter.
 
-###### Art. 199b Disposition transitoire de la loi du 14 novembre 2017[^321]
+###### Art. 199b Disposition transitoire de la loi du 14 novembre 2017[^324]
 
 <sup>1</sup> Les pharmaciens assistants agréés par le département selon l'article 93 alinéa 3 dans sa version au 1<sup>er</sup>janvier 2015, restent au bénéfice de cet agrément et peuvent exercer sous la supervision d'un pharmacien autorisé à pratiquer.
 
@@ -2527,214 +2546,218 @@ Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offre
 [^125]: Historique: Modif. 30 du 29.05.2012 (Abrogation Art. 69; entrée en vigueur au 01.01.2013)
 [^126]: Historique: Modif. 30 du 29.05.2012 (Abrogation Art. 70; entrée en vigueur au 01.01.2013)
 [^127]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 70a; entrée en vigueur au 01.06.2009)
-[^128]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 70b; entrée en vigueur au 01.02.2018) / Modif. 36 du 25.04.2023 (Modification tArt; entrée en vigueur au 01.08.2023; Modification Al. 1; entrée en vigueur au 01.08.2023; Modification Al. 1, 1-2; entrée en vigueur au 01.08.2023; Introduction Al. 1, 3; entrée en vigueur au 01.08.2023; Introduction Art. 70c; entrée en vigueur au 01.08.2023; Introduction Art. 70d; entrée en vigueur au 01.08.2023; Introduction Art. 70e; entrée en vigueur au 01.08.2023; Introduction Art. 70f; entrée en vigueur au 01.08.2023)
-[^129]: Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
-[^130]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1-2; entrée en vigueur au 01.06.2009; Abrogation Al. 3; entrée en vigueur au 01.06.2009)
-[^131]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1-2; entrée en vigueur au 01.06.2009; Abrogation Al. 3; entrée en vigueur au 01.06.2009)
-[^132]: Loi fédérale du 18.12.1998 sur la procréation médicalement assistée (RS 810.11)
-[^133]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 72a; entrée en vigueur au 01.02.2018)
-[^134]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-[^135]: Historique: Modif. 2 du 25.11.1987 (Modification Art. 73; entrée en vigueur au 01.01.1988)
-[^136]: Règlement du 12.09.2012 sur les décès, les sépultures et les pompes funèbres ( BLV 818.41.1)
-[^137]: Historique: Modif. 2 du 25.11.1987 (Introduction Art. 73a; entrée en vigueur au 01.01.1988) / Modif. 26 du 17.03.2009 (Modification Al. 2 a-b; entrée en vigueur au 01.06.2009; Introduction Al. 2 e; entrée en vigueur au 01.06.2009)
-[^138]: Historique: Modif. 2 du 25.11.1987 (Introduction Art. 73b; entrée en vigueur au 01.01.1988) / Modif. 26 du 17.03.2009 (Abrogation Al. 2-3; entrée en vigueur au 01.06.2009)
-[^139]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 1 a-c; entrée en vigueur au 01.01.1988) / Modif. 4 du 21.05.1991 (Modification Al. 1 d; entrée en vigueur au 26.07.1991) / Modif. 10 du 17.12.1997 (Modification Al. 1 c; entrée en vigueur au 01.01.1998) / Modif. 13 du 19.03.2002 (Modification Art. 74; entrée en vigueur au 01.09.2002) / Modif. 26 du 17.03.2009 (Modification Al. 1-2; entrée en vigueur au 01.06.2009; Abrogation Al. 3; entrée en vigueur au 01.06.2009)
-[^140]: Règlement du 26.01.2011 sur l'exercice des professions de la santé ( BLV 811.01.1)
-[^141]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 3,4; entrée en vigueur au 01.01.2003; Abrogation Al. 2; entrée en vigueur au 01.01.2003; Introduction Al. 5; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1,3-5; entrée en vigueur au 01.06.2009; Introduction Al. 6-9; entrée en vigueur au 01.06.2009) / Modif. 31 du 03.06.2014 (Modification Al. 2,7; entrée en vigueur au 01.01.2015) / Modif. 33 du 14.11.2017 (Introduction Al. 3bis, 3 ter; entrée en vigueur au 01.02.2018; Modification Al. 4,5,7; entrée en vigueur au 01.02.2018; Abrogation Al. 8; entrée en vigueur au 01.02.2018)
-[^142]: Historique: Modif. 31 du 03.06.2014 (Introduction Art. 75a; entrée en vigueur au 01.01.2015)
-[^143]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 3; entrée en vigueur au 01.01.1988) / Modif. 10 du 17.12.1997 (Modification Al. 3; entrée en vigueur au 01.01.1998) / Modif. 13 du 19.03.2002 (Modification Art. 76; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1-3; entrée en vigueur au 01.06.2009; Introduction Al. 4-5; entrée en vigueur au 01.06.2009) / Modif. 31 du 03.06.2014 (Modification Al. 1-5; entrée en vigueur au 01.01.2015; Introduction Al. 6; entrée en vigueur au 01.01.2015) / Modif. 33 du 14.11.2017 (Modification Al. 1,3; entrée en vigueur au 01.02.2018; Introduction Al. 4bis; entrée en vigueur au 01.02.2018)
-[^144]: Loi fédérale du 23.06.2006 sur les professions médicales universitaires (RS 811.11)
-[^145]: Historique: Modif. 31 du 03.06.2014 (Introduction Art. 76a; entrée en vigueur au 01.07.2015)
-[^146]: Historique: Modif. 26 du 17.03.2009 (Abrogation Al. 1; entrée en vigueur au 01.06.2009)
-[^147]: Historique: Modif. 2 du 25.11.1987 (Abrogation Al. 1 e; entrée en vigueur au 01.01.1988) / Modif. 26 du 17.03.2009 (Abrogation Art. 78; entrée en vigueur au 01.06.2009)
-[^148]: Historique: Modif. 31 du 03.06.2014 (Introduction Art. 78a; entrée en vigueur au 01.01.2015)
-[^149]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 79; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 3; entrée en vigueur au 01.02.2018)
-[^150]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 80; entrée en vigueur au 01.01.2003)
-[^151]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 80a; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1,3-4; entrée en vigueur au 01.06.2009) / Modif. 27 du 19.05.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011) / Modif. 33 du 14.11.2017 (Modification Al. 4; entrée en vigueur au 01.02.2018)
-[^152]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 1; entrée en vigueur au 01.01.1988) / Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009; Abrogation Al. 2; entrée en vigueur au 01.06.2009)
-[^153]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1,2,4,6; entrée en vigueur au 01.06.2009; Abrogation Al. 3,5; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 2; entrée en vigueur au 01.02.2018; Introduction Al. 2bis; entrée en vigueur au 01.02.2018)
-[^154]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009; Introduction Al. 2; entrée en vigueur au 01.06.2009)
-[^155]: Historique: Modif. 33 du 14.11.2017 (Modification Al. 1; entrée en vigueur au 01.02.2018; Introduction Al. 2; entrée en vigueur au 01.02.2018)
-[^156]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009; Abrogation Al. 2; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 1,3; entrée en vigueur au 01.02.2018)
-[^157]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 86; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Modification Al. 1-5; entrée en vigueur au 01.02.2018; Introduction Al. 4bis, 4ter; entrée en vigueur au 01.02.2018)
-[^158]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 87; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1-5; entrée en vigueur au 01.06.2009)
-[^159]: Historique: Modif. 26 du 17.03.2009 (Introduction Al. 2; entrée en vigueur au 01.06.2009)
-[^160]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 90; entrée en vigueur au 01.01.2003)
-[^161]: Historique: Modif. 7 du 20.05.1996 (Modification Al. 2; entrée en vigueur au 23.07.1996; Introduction Al. 1 c; entrée en vigueur au 23.07.1996) / Modif. 26 du 17.03.2009 (Abrogation Art. 91; entrée en vigueur au 01.06.2009)
-[^162]: Historique: Modif. 7 du 20.05.1996 (Introduction Art. 91a; entrée en vigueur au 23.07.1996) / Modif. 13 du 19.03.2002 (Modification Art. 91a; entrée en vigueur au 01.01.2003) / Modif. 31 du 03.06.2014 (Modification Al. t,1; entrée en vigueur au 01.01.2015; Introduction Al. 2-7; entrée en vigueur au 01.01.2015) / Modif. 33 du 14.11.2017 (Modification Al. 4; entrée en vigueur au 01.02.2018)
-[^163]: Historique: Modif. 31 du 03.06.2014 (Introduction Art. 91b; entrée en vigueur au 01.01.2015)
-[^164]: Historique: Modif. 8 du 24.09.1996 (Abrogation Art. 92; entrée en vigueur au 03.12.1996)
-[^165]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 4; entrée en vigueur au 01.01.1988) / Modif. 4 du 21.05.1991 (Abrogation Al. 8; entrée en vigueur au 26.07.1991) / Modif. 13 du 19.03.2002 (Modification Art. 93; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1-7; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Introduction Al. 1bis, 2bis, 3bis, 3ter; entrée en vigueur au 01.02.2018; Abrogation Al. 2,3,5,6; entrée en vigueur au 01.02.2018; Modification Al. 4,8; entrée en vigueur au 01.02.2018)
-[^166]: Historique: Modif. 9 du 20.05.1997 (Modification Al. 1 a; entrée en vigueur au 22.07.1997)
-[^167]: Historique: Modif. 2 du 25.11.1987 (Modification Art. 95; entrée en vigueur au 01.01.1988)
-[^168]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 96; entrée en vigueur au 01.06.2009)
-[^169]: Historique: Modif. 26 du 17.03.2009 (Modification Al. t,1,2; entrée en vigueur au 01.06.2009; Introduction Al. 3-5; entrée en vigueur au 01.06.2009) / Modif. 31 du 03.06.2014 (Modification Al. 4; entrée en vigueur au 01.01.2015)
-[^170]: Loi fédérale du 28.09.2012 sur la lutte contre les maladies transmissibles de l'homme, RS 818.101
-[^171]: Voir ordonnance du 19.11.1980 concernant les examens de médecin-dentiste (RS 811.112.3)
-[^172]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 102; entrée en vigueur au 01.06.2009)
-[^173]: Historique: Modif. 2 du 25.11.1987 (Modification Art. 103; entrée en vigueur au 01.01.1988)
-[^174]: Historique: Modif. 26 du 17.03.2009 (Modification Al. t,1; entrée en vigueur au 01.06.2009; Introduction Al. 2; entrée en vigueur au 01.06.2009)
-[^175]: Historique: Modif. 26 du 17.03.2009 (Modification Al. t,1,2; entrée en vigueur au 01.06.2009; Introduction Al. 3-4; entrée en vigueur au 01.06.2009) / Modif. 31 du 03.06.2014 (Modification Al. 4; entrée en vigueur au 01.01.2015)
-[^176]: Historique: Modif. 2 du 25.11.1987 (Modification Art. 107; entrée en vigueur au 01.01.1988) / Modif. 33 du 14.11.2017 (Modification Al. 1; entrée en vigueur au 01.02.2018)
-[^177]: Historique: Modif. 4 du 21.05.1991 (Modification Art. 108; entrée en vigueur au 26.07.1991)
-[^178]: Historique: Modif. 4 du 21.05.1991 (Modification Art. 109; entrée en vigueur au 26.07.1991)
-[^179]: Historique: Modif. 4 du 21.05.1991 (Introduction Art. 109a; entrée en vigueur au 26.07.1991)
-[^180]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1 a,b,e,3; entrée en vigueur au 01.06.2009; Abrogation Al. 1 c,d; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Introduction Al. 4; entrée en vigueur au 01.02.2018)
-[^181]: Historique: Modif. 31 du 03.06.2014 (Modification Al. t,1; entrée en vigueur au 01.01.2015; Introduction Al. 2,3; entrée en vigueur au 01.01.2015)
-[^182]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 112; entrée en vigueur au 01.06.2009)
-[^183]: Historique: Modif. 33 du 14.11.2017 (Modification Al. t,1; entrée en vigueur au 01.02.2018; Introduction Al. 2,3; entrée en vigueur au 01.02.2018)
-[^184]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 114; entrée en vigueur au 01.01.2003)
-[^185]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009)
-[^186]: Historique: Modif. 26 du 17.03.2009 (Modification Al. t,2; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 5; entrée en vigueur au 01.02.2018)
-[^187]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 116b; entrée en vigueur au 01.06.2009)
-[^188]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 117; entrée en vigueur au 01.06.2009)
-[^189]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 117a; entrée en vigueur au 01.02.2018)
-[^190]: Historique: Modif. 8 du 24.09.1996 (Modification Al. 4; entrée en vigueur au 03.12.1996) / Modif. 13 du 19.03.2002 (Modification Art. 119; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 3; entrée en vigueur au 01.06.2009; Introduction Al. 3bis; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Abrogation Al. 5; entrée en vigueur au 01.02.2018; Modification Al. 6; entrée en vigueur au 01.02.2018)
-[^191]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 120; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. t,1; entrée en vigueur au 01.06.2009; Abrogation Al. 2; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 1; entrée en vigueur au 01.02.2018)
-[^192]: Historique: Modif. 13 du 19.03.2002 (Abrogation Art. 121; entrée en vigueur au 01.01.2003)
-[^193]: Historique: Modif. 2 du 25.11.1987 (Modification Art. 122; entrée en vigueur au 01.01.1988)
-[^194]: Historique: Modif. 2 du 25.11.1987 (Introduction Art. 122a; entrée en vigueur au 01.01.1988) / Modif. 8 du 24.09.1996 (Modification Al. 3; entrée en vigueur au 03.12.1996) / Modif. 33 du 14.11.2017 (Modification Al. t,1,24; entrée en vigueur au 01.02.2018; Abrogation Al. 3; entrée en vigueur au 01.02.2018)
-[^195]: Historique: Modif. 2 du 25.11.1987 (Introduction Art. 122b; entrée en vigueur au 01.01.1988) / Modif. 33 du 14.11.2017 (Modification Al. t,1,2,3; entrée en vigueur au 01.02.2018)
-[^196]: Loi fédérale du 18.03.2011 sur les professions relevant du domaine de la psychologie (RS 935.81)
-[^197]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 122c; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Introduction Al. 3; entrée en vigueur au 01.02.2018)
-[^198]: Loi du 01.09.2015 sur la pédagogie spécialisée (BLV 417.31)
-[^199]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 122d; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Modification Al. 1; entrée en vigueur au 01.02.2018)
-[^200]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 122e; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Modification Al. 5; entrée en vigueur au 01.02.2018; Introduction Al. 7,8; entrée en vigueur au 01.02.2018)
-[^201]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 122f; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Abrogation Al. 3; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Abrogation Art. 122f; entrée en vigueur au 01.02.2018)
-[^202]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 122g; entrée en vigueur au 01.01.2003)
-[^203]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 122h; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Introduction Al. 3; entrée en vigueur au 01.02.2018)
-[^204]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 122i; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Modification Al. 1; entrée en vigueur au 01.02.2018; Introduction Al. 5; entrée en vigueur au 01.02.2018)
-[^205]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 122j; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Modification Al. t,1,2; entrée en vigueur au 01.02.2018)
-[^206]: Historique: Modif. 10 du 17.12.1997 (Introduction Al. 3; entrée en vigueur au 01.01.1998) / Modif. 13 du 19.03.2002 (Modification Art. 123; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 5; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 5; entrée en vigueur au 01.02.2018)
-[^207]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 123a; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Introduction Al. 6bis; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 2,3,5,6,6bis; entrée en vigueur au 01.02.2018; Introduction Al. 9; entrée en vigueur au 01.02.2018)
-[^208]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 123b; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009; Abrogation Al. 2; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Abrogation Art. 123b; entrée en vigueur au 01.02.2018)
-[^209]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 124; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Modification Al. t,1,2,4; entrée en vigueur au 01.02.2018; Introduction Al. 5,6; entrée en vigueur au 01.02.2018)
-[^210]: Loi du 30.01.2007 sur les réseaux de soins (BLV 810.02)
-[^211]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 124a; entrée en vigueur au 01.06.2009)
-[^212]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 124b; entrée en vigueur au 01.02.2018)
-[^213]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 125a; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 2; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 1-3; entrée en vigueur au 01.02.2018; Introduction Al. 4; entrée en vigueur au 01.02.2018)
-[^214]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 126; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Modification Al. 1,4; entrée en vigueur au 01.02.2018)
-[^215]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 127; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Introduction Al. 4; entrée en vigueur au 01.02.2018)
-[^216]: Historique: Modif. 2 du 25.11.1987 (Abrogation Art. 128; entrée en vigueur au 01.01.1988)
-[^217]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 129; entrée en vigueur au 01.09.2002) / Modif. 26 du 17.03.2009 (Modification Al. 1-3; entrée en vigueur au 01.06.2009; Introduction Al. 5-6; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 1,2,3,5; entrée en vigueur au 01.02.2018)
-[^218]: Règlement du 26.01.2011 sur les urgences préhospitalières et le transport des patients ( BLV 810.81.1)
-[^219]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 129a; entrée en vigueur au 01.02.2018)
-[^220]: Historique: Modif. 8 du 24.09.1996 (Abrogation Art. 130; entrée en vigueur au 03.12.1996)
-[^221]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 130a; entrée en vigueur au 01.01.1998) / Modif. 13 du 19.03.2002 (Abrogation Art. 130a; entrée en vigueur au 01.01.2003)
-[^222]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 130b; entrée en vigueur au 01.01.1998) / Modif. 13 du 19.03.2002 (Abrogation Art. 130b; entrée en vigueur au 01.01.2003)
-[^223]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 130c; entrée en vigueur au 01.01.1998)
-[^224]: Historique: Modif. 4 du 21.05.1991 (Modification Art. 131; entrée en vigueur au 26.07.1991)
-[^225]: Historique: Modif. 4 du 21.05.1991 (Modification Art. 132; entrée en vigueur au 26.07.1991)
-[^226]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 133; entrée en vigueur au 01.06.2009)
-[^227]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 134; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 4; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 1,2,4; entrée en vigueur au 01.02.2018; Abrogation Al. 3; entrée en vigueur au 01.02.2018; Introduction Al. 3bis; entrée en vigueur au 01.02.2018)
-[^228]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 1,2; entrée en vigueur au 01.01.2003)
-[^229]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 136; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Abrogation Al. 2; entrée en vigueur au 01.06.2009)
-[^230]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 138; entrée en vigueur au 01.01.2003)
-[^231]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 138a; entrée en vigueur au 01.06.2009)
-[^232]: Historique: Modif. 4 du 21.05.1991 (Abrogation Art. 139; entrée en vigueur au 26.07.1991)
-[^233]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1,3; entrée en vigueur au 01.06.2009)
-[^234]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 141; entrée en vigueur au 01.06.2009)
-[^235]: Historique: Modif. 33 du 14.11.2017 (Modification Al. 1-3; entrée en vigueur au 01.02.2018; Abrogation Al. 6; entrée en vigueur au 01.02.2018)
-[^236]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 143; entrée en vigueur au 01.06.2009)
-[^237]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143a; entrée en vigueur au 01.01.1998)
-[^238]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143b; entrée en vigueur au 01.01.1998) / Modif. 33 du 14.11.2017 (Introduction Al. 2; entrée en vigueur au 01.02.2018)
-[^239]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143c; entrée en vigueur au 01.01.1998) / Modif. 33 du 14.11.2017 (Modification Al. 1; entrée en vigueur au 01.02.2018; Introduction Al. 3; entrée en vigueur au 01.02.2018)
-[^240]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143d; entrée en vigueur au 01.01.1998)
-[^241]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143e; entrée en vigueur au 01.01.1998)
-[^242]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143f; entrée en vigueur au 01.01.1998) / Modif. 28 du 17.05.2011 (Introduction Al. 3; entrée en vigueur au 01.10.2011)
-[^243]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143g; entrée en vigueur au 01.01.1998) / Modif. 28 du 17.05.2011 (Introduction Al. 2; entrée en vigueur au 01.10.2011)
-[^244]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143h; entrée en vigueur au 01.01.1998) / Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009)
-[^245]: Historique: Modif. 33 du 14.11.2017 (Introduction ; entrée en vigueur au 01.02.2018)
-[^246]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 143i; entrée en vigueur au 01.02.2018)
-[^247]: Historique: Modif. 33 du 14.11.2017 (Introduction ; entrée en vigueur au 01.02.2018)
-[^248]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 143j; entrée en vigueur au 01.02.2018)
-[^249]: Historique: Modif. 2 du 25.11.1987 (Modification Art. 144; entrée en vigueur au 01.01.1988) / Modif. 5 du 11.12.1991 (Abrogation Al. 2; entrée en vigueur au 01.01.1992) / Modif. 26 du 17.03.2009 (Introduction Al. 3; entrée en vigueur au 01.06.2009)
-[^250]: Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés de droit privé dans le Canton de Vaud ( BLV 810.03.1)
-[^251]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1,3; entrée en vigueur au 01.06.2009)
-[^252]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 1 d; entrée en vigueur au 01.01.2003; Introduction Al. 3; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. t,1; entrée en vigueur au 01.06.2009; Introduction Al. 2-3; entrée en vigueur au 01.06.2009) / Modif. 31 du 03.06.2014 (Introduction Al. 1 bbis; entrée en vigueur au 01.01.2015) / Modif. 33 du 14.11.2017 (Modification Al. 1; entrée en vigueur au 01.02.2018)
-[^253]: Historique: Modif. 13 du 19.03.2002 (Introduction Al. 3,4; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1-2,4; entrée en vigueur au 01.06.2009; Abrogation Al. 3; entrée en vigueur au 01.06.2009; Introduction Al. 5-6; entrée en vigueur au 01.06.2009)
-[^254]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009; Introduction Al. 2-3; entrée en vigueur au 01.06.2009)
-[^255]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 149a; entrée en vigueur au 01.01.2003)
-[^256]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 149b; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1-3; entrée en vigueur au 01.06.2009; Introduction Al. 4; entrée en vigueur au 01.06.2009)
-[^257]: Historique: Modif. 4 du 21.05.1991 (Modification Art. 150; entrée en vigueur au 26.07.1991) / Modif. 26 du 17.03.2009 (Modification Art. 150; entrée en vigueur au 01.06.2009)
-[^258]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 151; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Art. 151; entrée en vigueur au 01.06.2009)
-[^259]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 151a; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Art. 151a; entrée en vigueur au 01.06.2009)
-[^260]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 151b; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Abrogation Art. 151b; entrée en vigueur au 01.06.2009)
-[^261]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 151c; entrée en vigueur au 01.01.2003)
-[^262]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 1,3; entrée en vigueur au 01.01.1988) / Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009; Abrogation Al. 2; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Introduction Al. 2bis; entrée en vigueur au 01.02.2018)
-[^263]: Historique: Modif. 2 du 25.11.1987 (Modification Art. 153; entrée en vigueur au 01.01.1988)
-[^264]: Voir règlement du 05.03.1986 sur les laboratoires d'analyses pour la médecine humaine (BLV 812.05.1)
-[^265]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 153a; entrée en vigueur au 01.01.2003)
-[^266]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 154; entrée en vigueur au 01.01.2003)
-[^267]: Historique: Modif. 33 du 14.11.2017 (Modification ; entrée en vigueur au 01.02.2018)
-[^268]: Historique: Modif. 6 du 16.11.1993 (Abrogation Al. 2; entrée en vigueur au 01.01.1995) / Modif. 33 du 14.11.2017 (Modification Al. t; entrée en vigueur au 01.02.2018)
-[^269]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 155a; entrée en vigueur au 01.02.2018)
-[^270]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 2; entrée en vigueur au 01.01.1988) / Modif. 4 du 21.05.1991 (Modification Al. 1; entrée en vigueur au 26.07.1991) / Modif. 6 du 16.11.1993 (Abrogation Art. 158; entrée en vigueur au 01.01.1995)
-[^271]: Historique: Modif. 6 du 16.11.1993 (Abrogation Art. 159; entrée en vigueur au 01.01.1995)
-[^272]: Historique: Modif. 26 du 17.03.2009 (Abrogation ; entrée en vigueur au 01.06.2009)
-[^273]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 160; entrée en vigueur au 01.06.2009)
-[^274]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 161; entrée en vigueur au 01.06.2009)
-[^275]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 162; entrée en vigueur au 01.06.2009)
-[^276]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 163; entrée en vigueur au 01.06.2009)
-[^277]: Historique: Modif. 24 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 26 du 17.03.2009 (Abrogation Art. 164; entrée en vigueur au 01.06.2009)
-[^278]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 165; entrée en vigueur au 01.06.2009)
-[^279]: Historique: Modif. 26 du 17.03.2009 (Modification ; entrée en vigueur au 01.06.2009)
-[^280]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 166; entrée en vigueur au 01.06.2009)
-[^281]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 166a; entrée en vigueur au 01.06.2009)
-[^282]: Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
-[^283]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 167; entrée en vigueur au 01.06.2009)
-[^284]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 168; entrée en vigueur au 01.06.2009)
-[^285]: Historique: Modif. 26 du 17.03.2009 (Modification Al. t,1; entrée en vigueur au 01.06.2009; Abrogation Al. 2; entrée en vigueur au 01.06.2009; Introduction Al. 3-5; entrée en vigueur au 01.06.2009)
-[^286]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 169a; entrée en vigueur au 01.06.2009)
-[^287]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 169b; entrée en vigueur au 01.06.2009)
-[^288]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 169c; entrée en vigueur au 01.06.2009)
-[^289]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 170; entrée en vigueur au 01.06.2009)
-[^290]: Historique: Modif. 4 du 21.05.1991 (Abrogation Al. 3; entrée en vigueur au 26.07.1991) / Modif. 26 du 17.03.2009 (Modification Al. t,1; entrée en vigueur au 01.06.2009; Abrogation Al. 2; entrée en vigueur au 01.06.2009; Introduction Al. 4; entrée en vigueur au 01.06.2009)
-[^291]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 172; entrée en vigueur au 01.06.2009)
-[^292]: Historique: Modif. 13 du 19.03.2002 (Abrogation Art. 173; entrée en vigueur au 01.01.2003)
-[^293]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 174; entrée en vigueur au 01.06.2009)
-[^294]: Historique: Modif. 9 du 20.05.1997 (Modification Art. 175; entrée en vigueur au 22.07.1997) / Modif. 24 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009) / Modif. 26 du 17.03.2009 (Modification Al. t,2; entrée en vigueur au 01.06.2009; Abrogation Al. 1; entrée en vigueur au 01.06.2009)
-[^295]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 176; entrée en vigueur au 01.06.2009)
-[^296]: Règlement du 12.05.2010 sur la remise des médicaments vétérinaires ( BLV 812.07.1)
-[^297]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009; Introduction Al. 3-4; entrée en vigueur au 01.06.2009)
-[^298]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 179; entrée en vigueur au 01.06.2009)
-[^299]: Historique: Modif. 16 du 23.11.2004 (Modification Al. 2; entrée en vigueur au 01.02.2005) / Modif. 26 du 17.03.2009 (Introduction Al. 3; entrée en vigueur au 01.06.2009)
-[^300]: Historique: Modif. 16 du 23.11.2004 (Abrogation Art. 181; entrée en vigueur au 01.02.2005)
-[^301]: Historique: Modif. 16 du 23.11.2004 (Modification Al. 1 a; entrée en vigueur au 01.02.2005) / Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009)
-[^302]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 183; entrée en vigueur au 01.09.2002) / Modif. 33 du 14.11.2017 (Modification Al. t,1,2; entrée en vigueur au 01.02.2018; Introduction Al. 3; entrée en vigueur au 01.02.2018)
-[^303]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 183a; entrée en vigueur au 01.01.2003) / Modif. 31 du 03.06.2014 (Abrogation Art. 183a; entrée en vigueur au 01.01.2015)
-[^304]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 1 a; entrée en vigueur au 01.01.1988) / Modif. 4 du 21.05.1991 (Modification Al. 1 a; entrée en vigueur au 26.07.1991) / Modif. 13 du 19.03.2002 (Modification Al. 1 a,c; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Art. 184; entrée en vigueur au 01.06.2009)
-[^305]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 185; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. t; entrée en vigueur au 01.06.2009)
-[^306]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 1; entrée en vigueur au 01.01.2003) / Modif. 20 du 04.07.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
-[^307]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 187; entrée en vigueur au 01.06.2009)
-[^308]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009)
-[^309]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^310]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 1,3; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. t,1-3; entrée en vigueur au 01.06.2009; Introduction Al. 4; entrée en vigueur au 01.06.2009) / Modif. 31 du 03.06.2014 (Modification Al. 4; entrée en vigueur au 01.01.2015) / Modif. 33 du 14.11.2017 (Modification Al. 1,3; entrée en vigueur au 01.02.2018; Introduction Al. 1bis, 3bis, 5; entrée en vigueur au 01.02.2018)
-[^311]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 191a; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Introduction Al. 4-6; entrée en vigueur au 01.02.2018)
-[^312]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 191b; entrée en vigueur au 01.06.2009)
-[^313]: Historique: Modif. 26 du 17.03.2009 (Modification Al. t,1,2; entrée en vigueur au 01.06.2009; Introduction Al. 3-4; entrée en vigueur au 01.06.2009)
-[^314]: Historique: Modif. 4 du 21.05.1991 (Introduction Art. 192a; entrée en vigueur au 26.07.1991)
-[^315]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 1,5; entrée en vigueur au 01.01.1988) / Modif. 3 du 27.02.1991 (Abrogation Al. 1-4; entrée en vigueur au 01.07.1991) / Modif. 13 du 19.03.2002 (Abrogation Art. 193; entrée en vigueur au 01.01.2003)
-[^316]: Historique: Modif. 34 du 11.12.2018 (Introduction Art. 194a; entrée en vigueur au 01.01.2019)
-[^317]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 195; entrée en vigueur au 01.06.2009)
-[^318]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 196; entrée en vigueur au 01.06.2009)
-[^319]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 3; entrée en vigueur au 01.01.2003)
-[^320]: Historique: Modif. 31 du 03.06.2014 (Introduction Art. 199a; entrée en vigueur au 01.01.2015)
-[^321]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 199b; entrée en vigueur au 01.02.2018)
-[^322]: Voir loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
-[^323]: Loi du 01.07.1966 sur les épizooties (RS 916.40), ordonnance du 27.06.1995 sur les épizooties (RS 916.401), loi du 25.05.1970 d'application de la législation fédérale sur les épizooties (BLV 916.41) et règlement du 15.06.1970 d'exécution de la législation fédérale sur les épizooties (BLV 916.41.1)
-[^324]: RA 1928 78
-[^325]: Voir notamment art. 90, 91 et 93 de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11) et art. 25 ss du règlement d'application du 19.09.1986 sur l'aménagement du territoire et les constructions (BLV 700.11.1)
-[^326]: Loi fédérale du 16.12.2005 sur la protection des animaux (RS 455), ordonnance du 23.04.2008 sur la protection des animaux (RS 455.1) et règlement du 02.06.1982 sur la protection des animaux ( BLV 922.05.1)
-[^327]: Voir art. 103 ss de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11) et le règlement d'application du 19.09.1986 (BLV 700.11.1)
-[^328]: Pas encore adopté par le Conseil d'Etat
-[^329]: Voir art. 360 et ss modification du 19.12.2008, en vigueur au 01.01.2013 - RO 2011, 725
-[^330]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
-[^331]: Voir loi du 25.05.1970 d'application de la législation fédérale sur les épizooties (BLV 916.41) et règlement du 15.06.1970 d'exécution de la législation fédérale sur les épizooties (BLV 916.41.1)
-[^332]: Voir loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (RS 817.0) et ordonnance du 23.11.2005 sur les denrées alimentaires et les objets usuels (RS 817.02) ainsi que loi du 12.12.1994 relative à l'exécution de la loi précitée (BLV 817.01), Ordonnance du DFE du 23.11.2005 concernant l’hygiène lors de l’abattage d’animaux (RS 817.190.1) et règlement du 12.07.1995 sur les abattoirs et les contrôles en relation avec l'abattage (BLV 814.05.1)
-[^333]: Voir l'ensemble de la section BLV 419.900
-[^334]: Règlement du 06.09.2006 sur l'interdiction de fumer dans les locaux de l'administration cantonale (RSV 172.35). Abrogé par arrêté épurant la législation vaudoise
-[^335]: RA 1952 815
-[^336]: Loi du 04.05.2004 sur la protection des mineurs (BLV 850.41)
-[^337]: Voir convention intercantonale du 04.03.1996 concernant la formation aux professions de la santé (professions médicales exceptées) et son financement (BLV 413.91)
-[^338]: Service de prévoyance et d'aide sociales
+[^128]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 70b; entrée en vigueur au 01.02.2018) / Modif. 36 du 25.04.2023 (Modification tArt; entrée en vigueur au 01.08.2023; Modification Al. 1; entrée en vigueur au 01.08.2023; Modification Al. 1, 1-2; entrée en vigueur au 01.08.2023; Introduction Al. 1, 3; entrée en vigueur au 01.08.2023)
+[^129]: Historique: Modif. 36 du 25.04.2023 (Introduction Art. 70c; entrée en vigueur au 01.08.2023)
+[^130]: Historique: Modif. 36 du 25.04.2023 (Introduction Art. 70d; entrée en vigueur au 01.08.2023)
+[^131]: Historique: Modif. 36 du 25.04.2023 (Introduction Art. 70e; entrée en vigueur au 01.08.2023)
+[^132]: Historique: Modif. 36 du 25.04.2023 (Introduction tArt; entrée en vigueur au 01.08.2023; Introduction Al. 1; entrée en vigueur au 01.08.2023; Introduction Art. 70f; entrée en vigueur au 01.08.2023)
+[^133]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1-2; entrée en vigueur au 01.06.2009; Abrogation Al. 3; entrée en vigueur au 01.06.2009)
+[^134]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1-2; entrée en vigueur au 01.06.2009; Abrogation Al. 3; entrée en vigueur au 01.06.2009)
+[^135]: Loi fédérale du 18.12.1998 sur la procréation médicalement assistée (RS 810.11)
+[^136]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 72a; entrée en vigueur au 01.02.2018)
+[^137]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[^138]: Historique: Modif. 2 du 25.11.1987 (Modification Art. 73; entrée en vigueur au 01.01.1988)
+[^139]: Règlement du 12.09.2012 sur les décès, les sépultures et les pompes funèbres ( BLV 818.41.1)
+[^140]: Historique: Modif. 2 du 25.11.1987 (Introduction Art. 73a; entrée en vigueur au 01.01.1988) / Modif. 26 du 17.03.2009 (Modification Al. 2 a-b; entrée en vigueur au 01.06.2009; Introduction Al. 2 e; entrée en vigueur au 01.06.2009)
+[^141]: Historique: Modif. 2 du 25.11.1987 (Introduction Art. 73b; entrée en vigueur au 01.01.1988) / Modif. 26 du 17.03.2009 (Abrogation Al. 2-3; entrée en vigueur au 01.06.2009)
+[^142]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 1 a-c; entrée en vigueur au 01.01.1988) / Modif. 4 du 21.05.1991 (Modification Al. 1 d; entrée en vigueur au 26.07.1991) / Modif. 10 du 17.12.1997 (Modification Al. 1 c; entrée en vigueur au 01.01.1998) / Modif. 13 du 19.03.2002 (Modification Art. 74; entrée en vigueur au 01.09.2002) / Modif. 26 du 17.03.2009 (Modification Al. 1-2; entrée en vigueur au 01.06.2009; Abrogation Al. 3; entrée en vigueur au 01.06.2009)
+[^143]: Règlement du 26.01.2011 sur l'exercice des professions de la santé ( BLV 811.01.1)
+[^144]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 3,4; entrée en vigueur au 01.01.2003; Abrogation Al. 2; entrée en vigueur au 01.01.2003; Introduction Al. 5; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1,3-5; entrée en vigueur au 01.06.2009; Introduction Al. 6-9; entrée en vigueur au 01.06.2009) / Modif. 31 du 03.06.2014 (Modification Al. 2,7; entrée en vigueur au 01.01.2015) / Modif. 33 du 14.11.2017 (Introduction Al. 3bis, 3 ter; entrée en vigueur au 01.02.2018; Modification Al. 4,5,7; entrée en vigueur au 01.02.2018; Abrogation Al. 8; entrée en vigueur au 01.02.2018)
+[^145]: Historique: Modif. 31 du 03.06.2014 (Introduction Art. 75a; entrée en vigueur au 01.01.2015)
+[^146]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 3; entrée en vigueur au 01.01.1988) / Modif. 10 du 17.12.1997 (Modification Al. 3; entrée en vigueur au 01.01.1998) / Modif. 13 du 19.03.2002 (Modification Art. 76; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1-3; entrée en vigueur au 01.06.2009; Introduction Al. 4-5; entrée en vigueur au 01.06.2009) / Modif. 31 du 03.06.2014 (Modification Al. 1-5; entrée en vigueur au 01.01.2015; Introduction Al. 6; entrée en vigueur au 01.01.2015) / Modif. 33 du 14.11.2017 (Modification Al. 1,3; entrée en vigueur au 01.02.2018; Introduction Al. 4bis; entrée en vigueur au 01.02.2018)
+[^147]: Loi fédérale du 23.06.2006 sur les professions médicales universitaires (RS 811.11)
+[^148]: Historique: Modif. 31 du 03.06.2014 (Introduction Art. 76a; entrée en vigueur au 01.07.2015)
+[^149]: Historique: Modif. 26 du 17.03.2009 (Abrogation Al. 1; entrée en vigueur au 01.06.2009)
+[^150]: Historique: Modif. 2 du 25.11.1987 (Abrogation Al. 1 e; entrée en vigueur au 01.01.1988) / Modif. 26 du 17.03.2009 (Abrogation Art. 78; entrée en vigueur au 01.06.2009)
+[^151]: Historique: Modif. 31 du 03.06.2014 (Introduction Art. 78a; entrée en vigueur au 01.01.2015)
+[^152]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 79; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 3; entrée en vigueur au 01.02.2018)
+[^153]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 80; entrée en vigueur au 01.01.2003)
+[^154]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 80a; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1,3-4; entrée en vigueur au 01.06.2009) / Modif. 27 du 19.05.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011) / Modif. 33 du 14.11.2017 (Modification Al. 4; entrée en vigueur au 01.02.2018)
+[^155]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 1; entrée en vigueur au 01.01.1988) / Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009; Abrogation Al. 2; entrée en vigueur au 01.06.2009)
+[^156]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1,2,4,6; entrée en vigueur au 01.06.2009; Abrogation Al. 3,5; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 2; entrée en vigueur au 01.02.2018; Introduction Al. 2bis; entrée en vigueur au 01.02.2018)
+[^157]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009; Introduction Al. 2; entrée en vigueur au 01.06.2009)
+[^158]: Historique: Modif. 33 du 14.11.2017 (Modification Al. 1; entrée en vigueur au 01.02.2018; Introduction Al. 2; entrée en vigueur au 01.02.2018)
+[^159]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009; Abrogation Al. 2; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 1,3; entrée en vigueur au 01.02.2018)
+[^160]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 86; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Modification Al. 1-5; entrée en vigueur au 01.02.2018; Introduction Al. 4bis, 4ter; entrée en vigueur au 01.02.2018)
+[^161]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 87; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1-5; entrée en vigueur au 01.06.2009)
+[^162]: Historique: Modif. 26 du 17.03.2009 (Introduction Al. 2; entrée en vigueur au 01.06.2009)
+[^163]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 90; entrée en vigueur au 01.01.2003)
+[^164]: Historique: Modif. 7 du 20.05.1996 (Modification Al. 2; entrée en vigueur au 23.07.1996; Introduction Al. 1 c; entrée en vigueur au 23.07.1996) / Modif. 26 du 17.03.2009 (Abrogation Art. 91; entrée en vigueur au 01.06.2009)
+[^165]: Historique: Modif. 7 du 20.05.1996 (Introduction Art. 91a; entrée en vigueur au 23.07.1996) / Modif. 13 du 19.03.2002 (Modification Art. 91a; entrée en vigueur au 01.01.2003) / Modif. 31 du 03.06.2014 (Modification Al. t,1; entrée en vigueur au 01.01.2015; Introduction Al. 2-7; entrée en vigueur au 01.01.2015) / Modif. 33 du 14.11.2017 (Modification Al. 4; entrée en vigueur au 01.02.2018)
+[^166]: Historique: Modif. 31 du 03.06.2014 (Introduction Art. 91b; entrée en vigueur au 01.01.2015)
+[^167]: Historique: Modif. 8 du 24.09.1996 (Abrogation Art. 92; entrée en vigueur au 03.12.1996)
+[^168]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 4; entrée en vigueur au 01.01.1988) / Modif. 4 du 21.05.1991 (Abrogation Al. 8; entrée en vigueur au 26.07.1991) / Modif. 13 du 19.03.2002 (Modification Art. 93; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1-7; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Introduction Al. 1bis, 2bis, 3bis, 3ter; entrée en vigueur au 01.02.2018; Abrogation Al. 2,3,5,6; entrée en vigueur au 01.02.2018; Modification Al. 4,8; entrée en vigueur au 01.02.2018)
+[^169]: Historique: Modif. 9 du 20.05.1997 (Modification Al. 1 a; entrée en vigueur au 22.07.1997)
+[^170]: Historique: Modif. 2 du 25.11.1987 (Modification Art. 95; entrée en vigueur au 01.01.1988)
+[^171]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 96; entrée en vigueur au 01.06.2009)
+[^172]: Historique: Modif. 26 du 17.03.2009 (Modification Al. t,1,2; entrée en vigueur au 01.06.2009; Introduction Al. 3-5; entrée en vigueur au 01.06.2009) / Modif. 31 du 03.06.2014 (Modification Al. 4; entrée en vigueur au 01.01.2015)
+[^173]: Loi fédérale du 28.09.2012 sur la lutte contre les maladies transmissibles de l'homme, RS 818.101
+[^174]: Voir ordonnance du 19.11.1980 concernant les examens de médecin-dentiste (RS 811.112.3)
+[^175]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 102; entrée en vigueur au 01.06.2009)
+[^176]: Historique: Modif. 2 du 25.11.1987 (Modification Art. 103; entrée en vigueur au 01.01.1988)
+[^177]: Historique: Modif. 26 du 17.03.2009 (Modification Al. t,1; entrée en vigueur au 01.06.2009; Introduction Al. 2; entrée en vigueur au 01.06.2009)
+[^178]: Historique: Modif. 26 du 17.03.2009 (Modification Al. t,1,2; entrée en vigueur au 01.06.2009; Introduction Al. 3-4; entrée en vigueur au 01.06.2009) / Modif. 31 du 03.06.2014 (Modification Al. 4; entrée en vigueur au 01.01.2015)
+[^179]: Historique: Modif. 2 du 25.11.1987 (Modification Art. 107; entrée en vigueur au 01.01.1988) / Modif. 33 du 14.11.2017 (Modification Al. 1; entrée en vigueur au 01.02.2018)
+[^180]: Historique: Modif. 4 du 21.05.1991 (Modification Art. 108; entrée en vigueur au 26.07.1991)
+[^181]: Historique: Modif. 4 du 21.05.1991 (Modification Art. 109; entrée en vigueur au 26.07.1991)
+[^182]: Historique: Modif. 4 du 21.05.1991 (Introduction Art. 109a; entrée en vigueur au 26.07.1991)
+[^183]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1 a,b,e,3; entrée en vigueur au 01.06.2009; Abrogation Al. 1 c,d; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Introduction Al. 4; entrée en vigueur au 01.02.2018)
+[^184]: Historique: Modif. 31 du 03.06.2014 (Modification Al. t,1; entrée en vigueur au 01.01.2015; Introduction Al. 2,3; entrée en vigueur au 01.01.2015)
+[^185]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 112; entrée en vigueur au 01.06.2009)
+[^186]: Historique: Modif. 33 du 14.11.2017 (Modification Al. t,1; entrée en vigueur au 01.02.2018; Introduction Al. 2,3; entrée en vigueur au 01.02.2018)
+[^187]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 114; entrée en vigueur au 01.01.2003)
+[^188]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009)
+[^189]: Historique: Modif. 26 du 17.03.2009 (Modification Al. t,2; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 5; entrée en vigueur au 01.02.2018)
+[^190]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 116b; entrée en vigueur au 01.06.2009)
+[^191]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 117; entrée en vigueur au 01.06.2009)
+[^192]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 117a; entrée en vigueur au 01.02.2018)
+[^193]: Historique: Modif. 8 du 24.09.1996 (Modification Al. 4; entrée en vigueur au 03.12.1996) / Modif. 13 du 19.03.2002 (Modification Art. 119; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 3; entrée en vigueur au 01.06.2009; Introduction Al. 3bis; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Abrogation Al. 5; entrée en vigueur au 01.02.2018; Modification Al. 6; entrée en vigueur au 01.02.2018)
+[^194]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 120; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. t,1; entrée en vigueur au 01.06.2009; Abrogation Al. 2; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 1; entrée en vigueur au 01.02.2018)
+[^195]: Historique: Modif. 13 du 19.03.2002 (Abrogation Art. 121; entrée en vigueur au 01.01.2003)
+[^196]: Historique: Modif. 2 du 25.11.1987 (Modification Art. 122; entrée en vigueur au 01.01.1988)
+[^197]: Historique: Modif. 2 du 25.11.1987 (Introduction Art. 122a; entrée en vigueur au 01.01.1988) / Modif. 8 du 24.09.1996 (Modification Al. 3; entrée en vigueur au 03.12.1996) / Modif. 33 du 14.11.2017 (Modification Al. t,1,24; entrée en vigueur au 01.02.2018; Abrogation Al. 3; entrée en vigueur au 01.02.2018)
+[^198]: Historique: Modif. 2 du 25.11.1987 (Introduction Art. 122b; entrée en vigueur au 01.01.1988) / Modif. 33 du 14.11.2017 (Modification Al. t,1,2,3; entrée en vigueur au 01.02.2018)
+[^199]: Loi fédérale du 18.03.2011 sur les professions relevant du domaine de la psychologie (RS 935.81)
+[^200]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 122c; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Introduction Al. 3; entrée en vigueur au 01.02.2018)
+[^201]: Loi du 01.09.2015 sur la pédagogie spécialisée (BLV 417.31)
+[^202]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 122d; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Modification Al. 1; entrée en vigueur au 01.02.2018)
+[^203]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 122e; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Modification Al. 5; entrée en vigueur au 01.02.2018; Introduction Al. 7,8; entrée en vigueur au 01.02.2018)
+[^204]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 122f; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Abrogation Al. 3; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Abrogation Art. 122f; entrée en vigueur au 01.02.2018)
+[^205]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 122g; entrée en vigueur au 01.01.2003)
+[^206]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 122h; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Introduction Al. 3; entrée en vigueur au 01.02.2018)
+[^207]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 122i; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Modification Al. 1; entrée en vigueur au 01.02.2018; Introduction Al. 5; entrée en vigueur au 01.02.2018)
+[^208]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 122j; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Modification Al. t,1,2; entrée en vigueur au 01.02.2018)
+[^209]: Historique: Modif. 10 du 17.12.1997 (Introduction Al. 3; entrée en vigueur au 01.01.1998) / Modif. 13 du 19.03.2002 (Modification Art. 123; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 5; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 5; entrée en vigueur au 01.02.2018)
+[^210]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 123a; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Introduction Al. 6bis; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 2,3,5,6,6bis; entrée en vigueur au 01.02.2018; Introduction Al. 9; entrée en vigueur au 01.02.2018)
+[^211]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 123b; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009; Abrogation Al. 2; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Abrogation Art. 123b; entrée en vigueur au 01.02.2018)
+[^212]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 124; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Modification Al. t,1,2,4; entrée en vigueur au 01.02.2018; Introduction Al. 5,6; entrée en vigueur au 01.02.2018)
+[^213]: Loi du 30.01.2007 sur les réseaux de soins (BLV 810.02)
+[^214]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 124a; entrée en vigueur au 01.06.2009)
+[^215]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 124b; entrée en vigueur au 01.02.2018)
+[^216]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 125a; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 2; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 1-3; entrée en vigueur au 01.02.2018; Introduction Al. 4; entrée en vigueur au 01.02.2018)
+[^217]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 126; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Modification Al. 1,4; entrée en vigueur au 01.02.2018)
+[^218]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 127; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Introduction Al. 4; entrée en vigueur au 01.02.2018)
+[^219]: Historique: Modif. 2 du 25.11.1987 (Abrogation Art. 128; entrée en vigueur au 01.01.1988)
+[^220]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 129; entrée en vigueur au 01.09.2002) / Modif. 26 du 17.03.2009 (Modification Al. 1-3; entrée en vigueur au 01.06.2009; Introduction Al. 5-6; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 1,2,3,5; entrée en vigueur au 01.02.2018)
+[^221]: Règlement du 26.01.2011 sur les urgences préhospitalières et le transport des patients ( BLV 810.81.1)
+[^222]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 129a; entrée en vigueur au 01.02.2018)
+[^223]: Historique: Modif. 8 du 24.09.1996 (Abrogation Art. 130; entrée en vigueur au 03.12.1996)
+[^224]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 130a; entrée en vigueur au 01.01.1998) / Modif. 13 du 19.03.2002 (Abrogation Art. 130a; entrée en vigueur au 01.01.2003)
+[^225]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 130b; entrée en vigueur au 01.01.1998) / Modif. 13 du 19.03.2002 (Abrogation Art. 130b; entrée en vigueur au 01.01.2003)
+[^226]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 130c; entrée en vigueur au 01.01.1998)
+[^227]: Historique: Modif. 4 du 21.05.1991 (Modification Art. 131; entrée en vigueur au 26.07.1991)
+[^228]: Historique: Modif. 4 du 21.05.1991 (Modification Art. 132; entrée en vigueur au 26.07.1991)
+[^229]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 133; entrée en vigueur au 01.06.2009)
+[^230]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 134; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 4; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 1,2,4; entrée en vigueur au 01.02.2018; Abrogation Al. 3; entrée en vigueur au 01.02.2018; Introduction Al. 3bis; entrée en vigueur au 01.02.2018)
+[^231]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 1,2; entrée en vigueur au 01.01.2003)
+[^232]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 136; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Abrogation Al. 2; entrée en vigueur au 01.06.2009)
+[^233]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 138; entrée en vigueur au 01.01.2003)
+[^234]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 138a; entrée en vigueur au 01.06.2009)
+[^235]: Historique: Modif. 4 du 21.05.1991 (Abrogation Art. 139; entrée en vigueur au 26.07.1991)
+[^236]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1,3; entrée en vigueur au 01.06.2009)
+[^237]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 141; entrée en vigueur au 01.06.2009)
+[^238]: Historique: Modif. 33 du 14.11.2017 (Modification Al. 1-3; entrée en vigueur au 01.02.2018; Abrogation Al. 6; entrée en vigueur au 01.02.2018)
+[^239]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 143; entrée en vigueur au 01.06.2009)
+[^240]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143a; entrée en vigueur au 01.01.1998)
+[^241]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143b; entrée en vigueur au 01.01.1998) / Modif. 33 du 14.11.2017 (Introduction Al. 2; entrée en vigueur au 01.02.2018)
+[^242]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143c; entrée en vigueur au 01.01.1998) / Modif. 33 du 14.11.2017 (Modification Al. 1; entrée en vigueur au 01.02.2018; Introduction Al. 3; entrée en vigueur au 01.02.2018)
+[^243]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143d; entrée en vigueur au 01.01.1998)
+[^244]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143e; entrée en vigueur au 01.01.1998)
+[^245]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143f; entrée en vigueur au 01.01.1998) / Modif. 28 du 17.05.2011 (Introduction Al. 3; entrée en vigueur au 01.10.2011)
+[^246]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143g; entrée en vigueur au 01.01.1998) / Modif. 28 du 17.05.2011 (Introduction Al. 2; entrée en vigueur au 01.10.2011)
+[^247]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143h; entrée en vigueur au 01.01.1998) / Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009)
+[^248]: Historique: Modif. 33 du 14.11.2017 (Introduction ; entrée en vigueur au 01.02.2018)
+[^249]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 143i; entrée en vigueur au 01.02.2018)
+[^250]: Historique: Modif. 33 du 14.11.2017 (Introduction ; entrée en vigueur au 01.02.2018)
+[^251]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 143j; entrée en vigueur au 01.02.2018)
+[^252]: Historique: Modif. 2 du 25.11.1987 (Modification Art. 144; entrée en vigueur au 01.01.1988) / Modif. 5 du 11.12.1991 (Abrogation Al. 2; entrée en vigueur au 01.01.1992) / Modif. 26 du 17.03.2009 (Introduction Al. 3; entrée en vigueur au 01.06.2009)
+[^253]: Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés de droit privé dans le Canton de Vaud ( BLV 810.03.1)
+[^254]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1,3; entrée en vigueur au 01.06.2009)
+[^255]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 1 d; entrée en vigueur au 01.01.2003; Introduction Al. 3; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. t,1; entrée en vigueur au 01.06.2009; Introduction Al. 2-3; entrée en vigueur au 01.06.2009) / Modif. 31 du 03.06.2014 (Introduction Al. 1 bbis; entrée en vigueur au 01.01.2015) / Modif. 33 du 14.11.2017 (Modification Al. 1; entrée en vigueur au 01.02.2018)
+[^256]: Historique: Modif. 13 du 19.03.2002 (Introduction Al. 3,4; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1-2,4; entrée en vigueur au 01.06.2009; Abrogation Al. 3; entrée en vigueur au 01.06.2009; Introduction Al. 5-6; entrée en vigueur au 01.06.2009)
+[^257]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009; Introduction Al. 2-3; entrée en vigueur au 01.06.2009)
+[^258]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 149a; entrée en vigueur au 01.01.2003)
+[^259]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 149b; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1-3; entrée en vigueur au 01.06.2009; Introduction Al. 4; entrée en vigueur au 01.06.2009)
+[^260]: Historique: Modif. 4 du 21.05.1991 (Modification Art. 150; entrée en vigueur au 26.07.1991) / Modif. 26 du 17.03.2009 (Modification Art. 150; entrée en vigueur au 01.06.2009)
+[^261]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 151; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Art. 151; entrée en vigueur au 01.06.2009)
+[^262]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 151a; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Art. 151a; entrée en vigueur au 01.06.2009)
+[^263]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 151b; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Abrogation Art. 151b; entrée en vigueur au 01.06.2009)
+[^264]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 151c; entrée en vigueur au 01.01.2003)
+[^265]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 1,3; entrée en vigueur au 01.01.1988) / Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009; Abrogation Al. 2; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Introduction Al. 2bis; entrée en vigueur au 01.02.2018)
+[^266]: Historique: Modif. 2 du 25.11.1987 (Modification Art. 153; entrée en vigueur au 01.01.1988)
+[^267]: Voir règlement du 05.03.1986 sur les laboratoires d'analyses pour la médecine humaine (BLV 812.05.1)
+[^268]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 153a; entrée en vigueur au 01.01.2003)
+[^269]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 154; entrée en vigueur au 01.01.2003)
+[^270]: Historique: Modif. 33 du 14.11.2017 (Modification ; entrée en vigueur au 01.02.2018)
+[^271]: Historique: Modif. 6 du 16.11.1993 (Abrogation Al. 2; entrée en vigueur au 01.01.1995) / Modif. 33 du 14.11.2017 (Modification Al. t; entrée en vigueur au 01.02.2018)
+[^272]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 155a; entrée en vigueur au 01.02.2018)
+[^273]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 2; entrée en vigueur au 01.01.1988) / Modif. 4 du 21.05.1991 (Modification Al. 1; entrée en vigueur au 26.07.1991) / Modif. 6 du 16.11.1993 (Abrogation Art. 158; entrée en vigueur au 01.01.1995)
+[^274]: Historique: Modif. 6 du 16.11.1993 (Abrogation Art. 159; entrée en vigueur au 01.01.1995)
+[^275]: Historique: Modif. 26 du 17.03.2009 (Abrogation ; entrée en vigueur au 01.06.2009)
+[^276]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 160; entrée en vigueur au 01.06.2009)
+[^277]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 161; entrée en vigueur au 01.06.2009)
+[^278]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 162; entrée en vigueur au 01.06.2009)
+[^279]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 163; entrée en vigueur au 01.06.2009)
+[^280]: Historique: Modif. 24 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 26 du 17.03.2009 (Abrogation Art. 164; entrée en vigueur au 01.06.2009)
+[^281]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 165; entrée en vigueur au 01.06.2009)
+[^282]: Historique: Modif. 26 du 17.03.2009 (Modification ; entrée en vigueur au 01.06.2009)
+[^283]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 166; entrée en vigueur au 01.06.2009)
+[^284]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 166a; entrée en vigueur au 01.06.2009)
+[^285]: Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
+[^286]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 167; entrée en vigueur au 01.06.2009)
+[^287]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 168; entrée en vigueur au 01.06.2009)
+[^288]: Historique: Modif. 26 du 17.03.2009 (Modification Al. t,1; entrée en vigueur au 01.06.2009; Abrogation Al. 2; entrée en vigueur au 01.06.2009; Introduction Al. 3-5; entrée en vigueur au 01.06.2009)
+[^289]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 169a; entrée en vigueur au 01.06.2009)
+[^290]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 169b; entrée en vigueur au 01.06.2009)
+[^291]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 169c; entrée en vigueur au 01.06.2009)
+[^292]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 170; entrée en vigueur au 01.06.2009)
+[^293]: Historique: Modif. 4 du 21.05.1991 (Abrogation Al. 3; entrée en vigueur au 26.07.1991) / Modif. 26 du 17.03.2009 (Modification Al. t,1; entrée en vigueur au 01.06.2009; Abrogation Al. 2; entrée en vigueur au 01.06.2009; Introduction Al. 4; entrée en vigueur au 01.06.2009)
+[^294]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 172; entrée en vigueur au 01.06.2009)
+[^295]: Historique: Modif. 13 du 19.03.2002 (Abrogation Art. 173; entrée en vigueur au 01.01.2003)
+[^296]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 174; entrée en vigueur au 01.06.2009)
+[^297]: Historique: Modif. 9 du 20.05.1997 (Modification Art. 175; entrée en vigueur au 22.07.1997) / Modif. 24 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009) / Modif. 26 du 17.03.2009 (Modification Al. t,2; entrée en vigueur au 01.06.2009; Abrogation Al. 1; entrée en vigueur au 01.06.2009)
+[^298]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 176; entrée en vigueur au 01.06.2009)
+[^299]: Règlement du 12.05.2010 sur la remise des médicaments vétérinaires ( BLV 812.07.1)
+[^300]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009; Introduction Al. 3-4; entrée en vigueur au 01.06.2009)
+[^301]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 179; entrée en vigueur au 01.06.2009)
+[^302]: Historique: Modif. 16 du 23.11.2004 (Modification Al. 2; entrée en vigueur au 01.02.2005) / Modif. 26 du 17.03.2009 (Introduction Al. 3; entrée en vigueur au 01.06.2009)
+[^303]: Historique: Modif. 16 du 23.11.2004 (Abrogation Art. 181; entrée en vigueur au 01.02.2005)
+[^304]: Historique: Modif. 16 du 23.11.2004 (Modification Al. 1 a; entrée en vigueur au 01.02.2005) / Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009)
+[^305]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 183; entrée en vigueur au 01.09.2002) / Modif. 33 du 14.11.2017 (Modification Al. t,1,2; entrée en vigueur au 01.02.2018; Introduction Al. 3; entrée en vigueur au 01.02.2018)
+[^306]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 183a; entrée en vigueur au 01.01.2003) / Modif. 31 du 03.06.2014 (Abrogation Art. 183a; entrée en vigueur au 01.01.2015)
+[^307]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 1 a; entrée en vigueur au 01.01.1988) / Modif. 4 du 21.05.1991 (Modification Al. 1 a; entrée en vigueur au 26.07.1991) / Modif. 13 du 19.03.2002 (Modification Al. 1 a,c; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Art. 184; entrée en vigueur au 01.06.2009)
+[^308]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 185; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. t; entrée en vigueur au 01.06.2009)
+[^309]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 1; entrée en vigueur au 01.01.2003) / Modif. 20 du 04.07.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
+[^310]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 187; entrée en vigueur au 01.06.2009)
+[^311]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009)
+[^312]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^313]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 1,3; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. t,1-3; entrée en vigueur au 01.06.2009; Introduction Al. 4; entrée en vigueur au 01.06.2009) / Modif. 31 du 03.06.2014 (Modification Al. 4; entrée en vigueur au 01.01.2015) / Modif. 33 du 14.11.2017 (Modification Al. 1,3; entrée en vigueur au 01.02.2018; Introduction Al. 1bis, 3bis, 5; entrée en vigueur au 01.02.2018)
+[^314]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 191a; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Introduction Al. 4-6; entrée en vigueur au 01.02.2018)
+[^315]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 191b; entrée en vigueur au 01.06.2009)
+[^316]: Historique: Modif. 26 du 17.03.2009 (Modification Al. t,1,2; entrée en vigueur au 01.06.2009; Introduction Al. 3-4; entrée en vigueur au 01.06.2009)
+[^317]: Historique: Modif. 4 du 21.05.1991 (Introduction Art. 192a; entrée en vigueur au 26.07.1991)
+[^318]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 1,5; entrée en vigueur au 01.01.1988) / Modif. 3 du 27.02.1991 (Abrogation Al. 1-4; entrée en vigueur au 01.07.1991) / Modif. 13 du 19.03.2002 (Abrogation Art. 193; entrée en vigueur au 01.01.2003)
+[^319]: Historique: Modif. 34 du 11.12.2018 (Introduction Art. 194a; entrée en vigueur au 01.01.2019)
+[^320]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 195; entrée en vigueur au 01.06.2009)
+[^321]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 196; entrée en vigueur au 01.06.2009)
+[^322]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 3; entrée en vigueur au 01.01.2003)
+[^323]: Historique: Modif. 31 du 03.06.2014 (Introduction Art. 199a; entrée en vigueur au 01.01.2015)
+[^324]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 199b; entrée en vigueur au 01.02.2018)
+[^325]: Voir loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
+[^326]: Loi du 01.07.1966 sur les épizooties (RS 916.40), ordonnance du 27.06.1995 sur les épizooties (RS 916.401), loi du 25.05.1970 d'application de la législation fédérale sur les épizooties (BLV 916.41) et règlement du 15.06.1970 d'exécution de la législation fédérale sur les épizooties (BLV 916.41.1)
+[^327]: RA 1928 78
+[^328]: Voir notamment art. 90, 91 et 93 de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11) et art. 25 ss du règlement d'application du 19.09.1986 sur l'aménagement du territoire et les constructions (BLV 700.11.1)
+[^329]: Loi fédérale du 16.12.2005 sur la protection des animaux (RS 455), ordonnance du 23.04.2008 sur la protection des animaux (RS 455.1) et règlement du 02.06.1982 sur la protection des animaux ( BLV 922.05.1)
+[^330]: Voir art. 103 ss de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11) et le règlement d'application du 19.09.1986 (BLV 700.11.1)
+[^331]: Pas encore adopté par le Conseil d'Etat
+[^332]: Voir art. 360 et ss modification du 19.12.2008, en vigueur au 01.01.2013 - RO 2011, 725
+[^333]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
+[^334]: Voir loi du 25.05.1970 d'application de la législation fédérale sur les épizooties (BLV 916.41) et règlement du 15.06.1970 d'exécution de la législation fédérale sur les épizooties (BLV 916.41.1)
+[^335]: Voir loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (RS 817.0) et ordonnance du 23.11.2005 sur les denrées alimentaires et les objets usuels (RS 817.02) ainsi que loi du 12.12.1994 relative à l'exécution de la loi précitée (BLV 817.01), Ordonnance du DFE du 23.11.2005 concernant l’hygiène lors de l’abattage d’animaux (RS 817.190.1) et règlement du 12.07.1995 sur les abattoirs et les contrôles en relation avec l'abattage (BLV 814.05.1)
+[^336]: Voir l'ensemble de la section BLV 419.900
+[^337]: Règlement du 06.09.2006 sur l'interdiction de fumer dans les locaux de l'administration cantonale (RSV 172.35). Abrogé par arrêté épurant la législation vaudoise
+[^338]: RA 1952 815
+[^339]: Loi du 04.05.2004 sur la protection des mineurs (BLV 850.41)
+[^340]: Voir convention intercantonale du 04.03.1996 concernant la formation aux professions de la santé (professions médicales exceptées) et son financement (BLV 413.91)
+[^341]: Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
+[^342]: Service de prévoyance et d'aide sociales
