@@ -4,8 +4,8 @@ sr: "311.039.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/680"
 title: "Ordinanza del 23 ottobre 2013 sulle misure di prevenzione dei reati in materia di tratta di esseri umani (Ordinanza contro la tratta di esseri umani)"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/680/20140101/it/xml/fedlex-data-admin-ch-eli-cc-2013-680-20140101-it-xml-2.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/680/20230801/it/xml/fedlex-data-admin-ch-eli-cc-2013-680-20230801-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulle misure di prevenzione dei reati<br>in materia di tratta di es
 
 (Ordinanza contro la tratta di esseri umani)
 
-del 23 ottobre 2013 (Stato 1° gennaio 2014)
+del 23 ottobre 2013 (Stato 1° agosto 2023)
 
 Il Consiglio federale svizzero,
 
@@ -31,8 +31,8 @@ La presente ordinanza disciplina:
 
 - a. l’attuazione da parte della Confederazione di misure di prevenzione ai sensi degli articoli 5 e 6 della Convenzione del 16 maggio 2005 sulla lotta contro la tratta di esseri umani;
 - b. la concessione di aiuti finanziari federali per misure ai sensi della lettera a attuate da terzi;
-- c. la partecipazione della Confederazione a organizzazioni che attuano misure ai sensi della lettera a, nonché la concessione di aiuti finanziari federali a simili organizzazioni;
-- d. i compiti del Servizio di coordinazione contro la tratta di esseri umani e il traffico di migranti (SCOTT) nel settore della tratta di esseri umani e i compiti dell’Ufficio centrale di SCOTT nel quadro dell’attuazione della presente ordinanza.
+- c.[^3] *...*
+- d.[^4] gli altri compiti dell’Ufficio federale di polizia (fedpol) nell’ambito della lotta contro la tratta di esseri umani e il traffico di migranti.
 
 # Sezione 2: Misure di prevenzione
 
@@ -63,17 +63,27 @@ La Confederazione può attuare le misure seguenti:
 
 <sup>3</sup> La Confederazione collabora con i Cantoni e altri importanti attori pubblici o privati. Consulta preventivamente i Cantoni se i loro interessi sono toccati.
 
-###### Art. 4 Misure di terzi
+###### Art. 4[^5] Misure di terzi
 
-<sup>1</sup> La Confederazione può concedere aiuti finanziari a organizzazioni di diritto pubblico o privato con sede in Svizzera per l’attuazione in Svizzera di misure di cui all’articolo 2.
-
-<sup>2</sup> La Confederazione può partecipare a simili organizzazioni che attuano in Svizzera misure di cui all’articolo 2 e sostenerle con aiuti finanziari.
+La Confederazione può sostenere con aiuti finanziari organizzazioni di diritto pubblico e privato con sede in Svizzera per l’attuazione in Svizzera di misure di cui all’articolo 2.
 
 # Sezione 3: Aiuti finanziari
 
-###### Art. 5 Principio
+###### Art. 5[^6] Principi
 
-La Confederazione può concedere aiuti finanziari nei limiti dei crediti stanziati annualmente.
+<sup>1</sup> La Confederazione può concedere aiuti finanziari nei limiti dei crediti stanziati annualmente.
+
+<sup>2</sup> Non sussiste alcun diritto a prestazioni finanziarie.
+
+<sup>3</sup>
+
+Se gli aiuti finanziari richiesti superano i mezzi disponibili, fedpol istituisce un ordine di priorità per la valutazione delle domande conformemente all’articolo 13 capoverso 2 della legge del 5 ottobre 1990[^7] sui sussidi (LSu). In tale contesto sono considerate in primo luogo le misure di prevenzione che:
+
+- a. tengono conto degli obiettivi prioritari stabiliti annualmente;
+- b. soddisfano al meglio i requisiti in termini di qualità;
+- c. garantiscono un impiego appropriato delle risorse.
+
+<sup>4</sup> Il Dipartimento federale di giustizia e polizia stabilisce gli obiettivi prioritari di cui al capoverso 3 lettera a.
 
 ###### Art. 6 Importo massimo
 
@@ -81,7 +91,7 @@ La Confederazione può concedere aiuti finanziari nei limiti dei crediti stanzia
 
 <sup>2</sup> Sono computabili le spese direttamente connesse alla preparazione e all’attuazione della misura.
 
-<sup>3</sup> Gli aiuti finanziari per il sostegno a organizzazioni di cui all’articolo 4 capoverso 2 ammontano al massimo al 25 per cento dei mezzi di cui esse dispongono annualmente.
+<sup>3</sup> Gli aiuti finanziari per il sostegno di misure ricorrenti ammontano al massimo al 25 per cento dei costi di tali misure.[^8]
 
 ###### Art. 7 Calcolo
 
@@ -102,17 +112,17 @@ Gli aiuti finanziari a sostegno di organizzazioni sono calcolati in funzione:
 
 ###### Art. 8 Versamento
 
-L’Ufficio federale di polizia può versare gli aiuti finanziari scaglionandoli in funzione del grado di attuazione della misura.
+Fedpol[^9] può versare gli aiuti finanziari scaglionandoli in funzione del grado di attuazione della misura.
 
 # Sezione 4: Procedura
 
 ###### Art. 9 Base legale e forma giuridica
 
-<sup>1</sup> La procedura per la concessione di aiuti finanziari è retta dalle disposizioni della legge del 5 ottobre 1990[^3] sui sussidi (LSu).
+<sup>1</sup> La procedura per la concessione di aiuti finanziari è retta dalle disposizioni della LSu[^10].[^11]
 
 <sup>2</sup>
 
-L’Ufficio federale di polizia concede gli aiuti finanziari sulla base di:
+Fedpol concede gli aiuti finanziari sulla base di:
 
 - a. una decisione formale ai sensi dell’articolo 16 capoverso 1 LSu per l’attuazione di progetti;
 - b. un contratto ai sensi dell’articolo 16 capoverso 2 LSu per le attività regolari, i programmi e le campagne nonché per il sostegno a organizzazioni di cui all’articolo 4 capoverso 2.
@@ -130,68 +140,69 @@ Il contratto definisce segnatamente:
 
 ###### Art. 10 Richieste
 
-<sup>1</sup> Le richieste di aiuti finanziari vanno presentate all’Ufficio federale di polizia.
+<sup>1</sup> Le richieste di aiuti finanziari per misure la cui attuazione è prevista per l’anno civile successivo devono essere presentate a fedpol entro il 31 luglio. Una richiesta di aiuti finanziari per un progetto i cui costi complessivi non superano i 10 000 franchi può essere presentata in qualsiasi momento.[^12]
 
-<sup>2</sup> L’Ufficio federale di polizia emana direttive concernenti la procedura di richiesta. In esse stabilisce segnatamente i documenti da allegare alle richieste.
+<sup>2</sup> Fedpol emana direttive concernenti la procedura di richiesta. In esse stabilisce segnatamente i documenti da allegare alle richieste.
 
 ###### Art. 11 Esame delle richieste e decisione
 
-<sup>1</sup> L’Ufficio federale di polizia esamina le richieste e decide sulla concessione degli aiuti finanziari.
+<sup>1</sup> Fedpol di polizia esamina le richieste e decide sulla concessione degli aiuti finanziari.
 
-<sup>2</sup> Se ritiene una richiesta incompleta, l’Ufficio federale di polizia dà al richiedente la possibilità di completarla.
+<sup>2</sup> Se ritiene una richiesta incompleta, Fedpol dà al richiedente la possibilità di completarla.
 
 <sup>3</sup> Il rifiuto di una richiesta avviene per scritto e va motivato.
 
 ###### Art. 12 Condizioni e oneri
 
-L’Ufficio federale di polizia può vincolare la concessione di aiuti finanziari a condizioni e oneri.
+Fedpol può vincolare la concessione di aiuti finanziari a condizioni e oneri.
 
-# Sezione 5: Servizio di coordinazione contro la tratta di esseri umani e<br>il traffico di migranti
+# Sezione 5: ...
 
-###### Art. 13
-
-<sup>1</sup>
-
-Lo SCOTT di cui all’articolo 10 capoverso 2 dell’ordinanza del 17 novembre 1999[^4] sull’organizzazione del Dipartimento federale di giustizia e polizia adempie, con il sostegno dell’Ufficio centrale, i seguenti compiti al fine di prevenire e combattere la tratta di esseri umani:
-
-- a. analizza costantemente la situazione concernente la tratta di esseri umani;
-- b. redige e coordina rapporti sulla situazione e sulla valutazione della minaccia, pareri e basi di pianificazione;
-- c. elabora strategie e piani su scala nazionale per prevenire e combattere la tratta di esseri umani e le sue conseguenze e prepara le basi necessarie per il processo decisionale politico;
-- d. adempie, nel suo ambito di competenza, gli obblighi internazionali della Svizzera;
-- e. coordina le misure strategiche e operative delle autorità e dei servizi competenti della Confederazione e dei Cantoni;
-- f. elabora e coordina, nel suo ambito di competenza, le informazioni provenienti dalla Svizzera e dall’estero;
-- g. istituisce un centro di contatto e di mediazione per richieste e informazioni provenienti dalla Svizzera e dall’estero;
-- h. propone ed elabora offerte mirate di formazione e di informazione.
-
-<sup>2</sup>
-
-Al fine di attuare la presente ordinanza, l’Ufficio centrale di SCOTT adempie i seguenti compiti:
-
-- a. elabora e accompagna le misure della Confederazione di cui all’articolo 3;
-- b. fornisce sostegno alle attività volte a controllare se gli aiuti finanziari concessi sono impiegati conformemente alle disposizioni in materia;
-- c. esprime un parere sulle richieste di aiuto finanziario di cui all’articolo 10.
+###### Art. 13[^13]
 
 # Sezione 6: Obbligo di informazione e di rendiconto, valutazione
 
 ###### Art. 14 Obbligo di informazione e di rendiconto
 
-<sup>1</sup> I beneficiari di contributi secondo la presente ordinanza sono tenuti, in qualsiasi momento, a fornire all’Ufficio federale di polizia informazioni sull’impiego degli aiuti finanziari e, su richiesta, a permettergli di consultare i documenti pertinenti.
+<sup>1</sup> I beneficiari di contributi secondo la presente ordinanza sono tenuti, in qualsiasi momento, a fornire a Fedpol informazioni sull’impiego degli aiuti finanziari e, su richiesta, a permettergli di consultare i documenti pertinenti.
 
-<sup>2</sup> Le organizzazioni di diritto privato o pubblico di cui all’articolo 3 capoverso 2 sono tenute a rendere conto periodicamente all’Ufficio federale di polizia della loro gestione e della loro contabilità.
+<sup>2</sup> Le organizzazioni di diritto privato o pubblico di cui all’articolo 3 capoverso 2 sono tenute a rendere conto periodicamente a Fedpol della loro gestione e della loro contabilità.
 
 ###### Art. 15 Valutazione
 
-<sup>1</sup> L’Ufficio federale di polizia valuta periodicamente l’appropriatezza e l’efficacia delle misure e degli aiuti finanziari della Confederazione.
+<sup>1</sup> Fedpol valuta periodicamente l’appropriatezza e l’efficacia delle misure e degli aiuti finanziari della Confederazione.
 
-<sup>2</sup> L’Ufficio federale di polizia riferisce periodicamente al Dipartimento federale di giustizia e polizia i risultati della valutazione.
+<sup>2</sup> Fedpol riferisce periodicamente al Dipartimento federale di giustizia e polizia i risultati della valutazione.
 
-<sup>3</sup> L’Ufficio federale di polizia può affidare la valutazione a specialisti esterni.
+<sup>3</sup> Fedpol può affidare la valutazione a specialisti esterni.
+
+# Sezione 6a:[^14] Altri compiti di fedpol
+
+###### Art. 15a
+
+<sup>1</sup>
+
+Fedpol adempie i seguenti compiti al fine di prevenire e combattere la tratta di esseri umani:
+
+- a. elabora strategie e piani su scala nazionale nei settori della prevenzione, del perseguimento penale, della protezione delle vittime e della collaborazione, segnatamente sotto forma di piani nazionali che sono sottoposti per approvazione al Consiglio federale;
+- b. coordina le misure strategiche e operative dei servizi competenti della Confederazione e dei Cantoni;
+- c. gestisce un centro di contatto e di mediazione per richieste e informazioni provenienti dalla Svizzera e dall’estero;
+- d. propone ed elabora offerte specialistiche di formazione e di informazione;
+- e. analizza costantemente la situazione concernente la tratta di esseri umani e redige periodicamente rapporti sulla situazione;
+- f. elabora e coordina le informazioni provenienti dalla Svizzera e dall’estero;
+- g. adempie gli obblighi internazionali della Svizzera;
+- h. anonimizza le decisioni comunicategli conformemente all’articolo 1 numero 3 dell’ordinanza del 10 novembre 2004[^15] concernente la comunicazione di decisioni penali cantonali, dopo aver valutato se si debba interporre ricorso contro di esse secondo l’articolo 381 capoverso 4 lettera a del Codice di procedura penale[^16];
+- i. analizza le decisioni anonimizzate di cui alla lettera h.
+
+<sup>2</sup> Al fine di attuare i compiti di cui al capoverso 1 lettere a e b, fedpol si avvale di un gruppo strategico di esperti. Tale gruppo è composto da rappresentanti dei servizi competenti della Confederazione, dei Cantoni, delle Città e della società civile.
+
+<sup>3</sup> Fedpol emana un regolamento interno per il gruppo di esperti.
 
 # Sezione 7: Disposizioni finali
 
 ###### Art. 16 Modifica di altri atti normativi
 
-…[^5]
+...[^17]
 
 ###### Art. 17 Entrata in vigore
 
@@ -199,6 +210,18 @@ La presente ordinanza entra in vigore il 1° gennaio 2014.
 
 [^1]: RS 311.0
 [^2]: RS 0.311.543
-[^3]: RS 616.1
-[^4]: RS 172.213.1
-[^5]: La mod. può essere consultata alla RU 2013 3625.
+[^3]: Abrogata dal n. I dell’O del 9 giu. 2023, con effetto dal 1° ago. 2023 (RU 2023 319).
+[^4]: Nuovo testo giusta il n. I dell’O del 9 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 319).
+[^5]: Nuovo testo giusta il n. I dell’O del 9 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 319),
+[^6]: Nuovo testo giusta il n. I dell’O del 9 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 319).
+[^7]: RS 616.1
+[^8]: Nuovo testo giusta il n. I dell’O del 9 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 319).
+[^9]: Nuova espr. giusta il n. I dell’O del 9 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 319). Di detta mod. é tenuto conto in tutto il presente testo.
+[^10]: RS 616.1
+[^11]: Nuovo testo giusta il n. I dell’O del 9 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 319).
+[^12]: Nuovo testo giusta il n. I dell’O del 9 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 319).
+[^13]: Abrogato dal n. I dell’O del 9 giu. 2023, con effetto dal 1° ago. 2023 (RU 2023 319).
+[^14]: Introdotta dal n. I dell’O del 9 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 319).
+[^15]: RS 312.3
+[^16]: RS 312.0
+[^17]: La mod. può essere consultata alla RU 2013 3625.
