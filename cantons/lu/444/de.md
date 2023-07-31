@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "444"
 title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2022-09-01"
-source: "https://www.lexfind.ch/tolv/221240/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/237051/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10089"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 444
 Reglement
 über die Berufsmaturität
-vom 2. Juli 2013 (Stand 1. September 2022)
+vom 2. Juli 2013 (Stand 1. August 2023)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 20051,
@@ -27,10 +27,12 @@ Berufsmaturitätsangebote bereiten auf die Berufsmaturität vor. Mit der Berufsm
 erhalten die Lernenden eine erweiterte Allgemeinbildung, die ihre berufliche Grundbildung ergänzt und die Voraussetzungen für ein Studium an einer Fachhochschule schafft.
 1
 
+2
+
 Die Berufsmaturitätsangebote und die Berufsmaturitätsprüfung richten sich nach den
 eidgenössischen Vorgaben zur Berufsmaturität, soweit diese im Folgenden nicht ergänzt
 werden.
-2
+3
 
 Es werden folgende Ausrichtungen angeboten:
 a.
@@ -46,8 +48,6 @@ Gesundheit und Soziales.
 4
 Im Übrigen legt das Bildungs- und Kulturdepartement die kantonalen Angebote im
 Rahmen der eidgenössischen Vorgaben fest. Diese bedürfen der Genehmigung des Regierungsrates.
-3
-
 1
 
 *
@@ -68,16 +68,17 @@ Die Berufsmaturität kann schulisch organisiert, lehrbegleitend oder nach Abschl
 beruflichen Grundbildung erworben werden.
 1
 
-Schulisch organisierte Berufsmaturitätsangebote vermitteln die erweiterte Allgemeinbildung und die berufliche Grundbildung.
 2
+
+Schulisch organisierte Berufsmaturitätsangebote vermitteln die erweiterte Allgemeinbildung und die berufliche Grundbildung.
+3
 
 Lehrbegleitende Berufsmaturitätsangebote vermitteln die erweiterte Allgemeinbildung
 in der Regel zeitlich parallel, aber organisatorisch getrennt von der beruflichen Grundbildung. Beim lehrbegleitenden Angebot mit vorgezogenem Berufsmaturitätsunterricht
 werden einzelne Fächer der erweiterten Allgemeinbildung schon während der 3. Sekundarklasse besucht. *
-3
+4
 
 Berufsmaturitätsangebote nach Abschluss der beruflichen Grundbildung vermitteln Inhaberinnen und Inhabern eines eidgenössischen Fähigkeitszeugnisses die erweiterte Allgemeinbildung. Sie sind als Voll- oder Teilzeitangebote ausgestaltet.
-4
 
 § 3
 
@@ -85,11 +86,12 @@ Zuständige Dienststellen *
 Die Dienststelle Berufs- und Weiterbildung organisiert und koordiniert die pädagogischen und fachlichen Belange der kantonalen Angebote. *
 1
 
-Sie trifft alle diesbezüglichen Entscheide im Bereich der Berufsmaturität, die nicht einer anderen Behörde oder Stelle zugeordnet sind. Sie kann ihre Befugnisse delegieren. *
 2
 
-In personellen und betrieblichen Belangen ist die Dienststelle Berufs- und Weiterbildung zuständig für sämtliche Angebote mit Ausnahme der Wirtschaftsmittelschule Willisau. Für diese ist die Dienststelle Gymnasialbildung zuständig. *
+Sie trifft alle diesbezüglichen Entscheide im Bereich der Berufsmaturität, die nicht einer anderen Behörde oder Stelle zugeordnet sind. Sie kann ihre Befugnisse delegieren. *
 3
+
+In personellen und betrieblichen Belangen ist die Dienststelle Berufs- und Weiterbildung zuständig für sämtliche Angebote mit Ausnahme der Wirtschaftsmittelschule Willisau. Für diese ist die Dienststelle Gymnasialbildung zuständig. *
 
 § 4*
 
@@ -105,8 +107,9 @@ Notenkonferenz
 Die Notenkonferenz setzt sich aus den Fachlehrpersonen einer Klasse eines Berufsmaturitätsangebotes zusammen. Die Schulleitung bestimmt die Leitung der Notenkonferenz.
 1
 
-Sie legt am Ende jedes Semesters die Fachnoten fest und entscheidet über die Promotion. Die Leitung der Notenkonferenz hat den Stichentscheid.
 2
+
+Sie legt am Ende jedes Semesters die Fachnoten fest und entscheidet über die Promotion. Die Leitung der Notenkonferenz hat den Stichentscheid.
 
 Nr. 444
 
@@ -119,11 +122,12 @@ Jedes Berufsmaturitätsangebot wird nach den Vorgaben der Dienststelle Berufs- u
 Weiterbildung durch eine Schulleitung geführt. Die Schulleitung ist für sämtliche Entscheide über ihr Angebot zuständig, soweit diese nicht einer anderen Behörde oder Stelle zugeordnet sind. *
 1
 
+2
+
 Die Schulleitung entscheidet insbesondere über die Aufnahme in ihr Angebot und über
 dessen Abschluss. Die Voraussetzungen für die Aufnahme und die Dispensation von der
 Aufnahmeprüfung sowie für die Durchführung der Abschlussprüfungen richten sich
 nach den Vorgaben der Dienststelle Berufs- und Weiterbildung. *
-2
 
 § 8
 
@@ -131,9 +135,10 @@ Examinierende
 Die Fachlehrpersonen der jeweiligen Berufsmaturitätsangebote nehmen als Examinierende die Aufnahme- und die Berufsmaturitätsprüfungen ab. *
 1
 
+2
+
 Die Maturitätsprüfungsnoten setzen sie in Absprache mit den Expertinnen und Experten fest und bestätigen die Richtigkeit der gegebenen Noten durch ihre Unterschrift auf
 dem Notenblatt. Bei Uneinigkeit entscheidet die Expertin oder der Experte. *
-2
 
 § 9
 
@@ -142,13 +147,14 @@ Die Expertinnen und Experten sind von der Dienststelle Berufs- und Weiterbildung
 gewählte externe Fachleute.
 1
 
+2
+
 Sie begutachten die schriftlichen und überwachen den ordnungsgemässen Verlauf der
 mündlichen und der praktischen Berufsmaturitätsprüfungen. *
-2
+3
 
 Sie setzen in Absprache mit den Examinierenden die Maturitätsprüfungsnoten fest und
 bestätigen die Richtigkeit der gegebenen Noten durch ihre Unterschrift auf dem Notenblatt. Bei Uneinigkeit entscheidet die Expertin oder der Experte.
-3
 
 § 10
 
@@ -182,20 +188,20 @@ Nr. 444
 § 11
 
 Verhaltensbeurteilung
-Das Arbeitsverhalten und das Verhalten in der Gemeinschaft werden mit folgenden
-ganzen Noten beurteilt:
+Das Arbeitsverhalten und das Verhalten in der Gemeinschaft werden je mit den Prädikaten «übertroffen», «erreicht», «teilweise erreicht» und «nicht erreicht» beurteilt. Im
+Arbeitsverhalten werden die Kompetenzen «eigenverantwortlich arbeiten», «eigene Fähigkeiten einschätzen» und «Methoden und Arbeitswerkzeuge effektiv einsetzen» beurteilt. Im Verhalten in der Gemeinschaft werden die Kompetenzen «aktiv mit anderen zusammenarbeiten», «konstruktiv mit Kritik umgehen» und «respektvoll mit anderen umgehen» beurteilt. *
 1
 
 Note
 
 Bedeutung
 
-I
-gut
-II
-mangelhaft
-III
-ungenügend
+I*
+…
+II *
+…
+III *
+…
 2
 Nicht beurteilt werden das Arbeitsverhalten und das Verhalten in der Gemeinschaft bei
 Lernenden in Berufsmaturitätsangeboten, welche nach Abschluss der beruflichen
@@ -209,57 +215,59 @@ Die Aufnahme in ein schulisch organisiertes oder in ein lehrbegleitendes Angebot
 ein bestandenes Aufnahmeverfahren voraus.
 1
 
-Voraussetzung für die Aufnahme ist, unter Vorbehalt der Absätze 2 bis–4bis, *
-das Erfüllen der Richtwerte für den Übertritt in ein Kurzzeitgymnasium im ersten
-Semester der 3. Klasse einer öffentlichen Sekundarschule im laufenden oder im
-vorangegangenen Schuljahr,
-b.
-das Erzielen mindestens je der Note 4,5 in den Fächern Deutsch, Französisch,
-Englisch und Mathematik im ersten Semester der 3. Klasse eines Langzeitgymnasiums oder der 1. Klasse eines Kurzzeitgymnasiums im laufenden oder im vorangegangenen Schuljahr oder
-c.
-das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik.
-2
-Der Prüfungsstoff der Aufnahmeprüfung richtet sich nach dem Lehrplan der Sekundarschule (5. Semester).
 1bis
 
-a.
-
-In schulisch organisierte Angebote wird nur aufgenommen, wer zu Beginn des ersten
-Schuljahres das 18. Altersjahr noch nicht vollendet hat. Die Schulleitung kann Ausnahmen bewilligen. *
-2bis
-
-Berufsmaturitätsangebote mit der Ausrichtung Gestaltung und Kunst setzen zudem
-eine bestandene gestalterische Eignungsprüfung voraus. Die ersten zwei Semester nach
-Aufnahme in ein schulisch organisiertes Angebot gelten als Probezeit. Lernende werden
-definitiv aufgenommen, wenn am Ende des zweiten Semesters die Voraussetzungen von
-§ 17 erfüllt sind. *
-3
+Voraussetzung für die Aufnahme ist, unter Vorbehalt der Absätze 2bis–4bis, *
+a. * im getrennt geführten Sekundarschulmodell das Erzielen von mindestens drei
+Zeugnisnoten von mindestens 4,5 und maximal einer Zeugnisnote von mindestens
+4 in allen Niveaufächern im Niveau A und im Fach Natur und Technik die Zeugnisnote von mindestens 4,5 im Anforderungsniveau A/B, und zwar im ersten Semester der 3. Klasse einer öffentlichen Sekundarschule im laufenden oder im vorangegangenen Schuljahr,
+b. * im kooperativen und im integriert geführten Sekundarschulmodell das Erzielen einer Zeugnisnote von mindestens 4,5 in mindestens drei Niveaufächern des Niveaus A, einer Zeugnisnote von mindesten 4,5 in einem Niveaufach im Niveau B
+und im Fach Natur und Technik die Zeugnisnote von mindestens 4,5 im Anforderungsniveau A/B, und zwar im ersten Semester der 3. Klasse einer öffentlichen
+Sekundarschule im laufenden oder im vorangegangenen Schuljahr,
+bbis. * das Erzielen mindestens je der Zeugnisnote 4,5 in den Fächern Deutsch, Französisch, Englisch und Mathematik im ersten Semester der 3. Klasse eines Langzeitgymnasiums oder der 1. Klasse eines Kurzzeitgymnasiums im laufenden oder im
+vorangegangenen Schuljahr oder
+c.
+das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik.
 
 Nr. 444
 
 5
+
+2
+
+Der Prüfungsstoff der Aufnahmeprüfung richtet sich nach dem Lehrplan der Sekundarschule (5. Semester).
+2bis
+
+In schulisch organisierte Angebote wird nur aufgenommen, wer zu Beginn des ersten
+Schuljahres das 18. Altersjahr noch nicht vollendet hat. Die Schulleitung kann Ausnahmen bewilligen. *
+3
+
+Berufsmaturitätsangebote mit der Ausrichtung Gestaltung und Kunst setzen zudem eine bestandene gestalterische Eignungsprüfung voraus. Die ersten zwei Semester nach
+Aufnahme in ein schulisch organisiertes Angebot gelten als Probezeit. Lernende werden
+definitiv aufgenommen, wenn am Ende des zweiten Semesters die Voraussetzungen von
+§ 17 erfüllt sind. *
+4
 
 Für die Aufnahme in die Gesundheitsmittelschule ist ein Orientierungsjahr an einer
 Fachmittelschule oder eine gleichwertige Vorbildung zu absolvieren. Lernende von
 Fachmittelschulen müssen am Ende des Orientierungsjahres in der Regel definitiv promoviert sein. Über Ausnahmen entscheidet die Schulleitung. Sie kann die probeweise
 Aufnahme verfügen. Zusätzlich ist der Nachweis über einen Praktikumsplatz für das
 dritte Ausbildungsjahr erforderlich. *
-4
+4bis
 
 Die Aufnahme in die Informatikmittelschule setzt ein bestandenes Aufnahmeverfahren sowie den Nachweis über praktische Erfahrung in einem Informatikbetrieb oder über
 eine gleichwertige Vorbildung voraus. Das erste Semester nach der Aufnahme gilt als
 Probezeit. Lernende werden definitiv aufgenommen, wenn am Ende des ersten Semesters die Voraussetzungen von § 17a erfüllt sind. *
-4bis
+5
 
 Die ausserordentliche Aufnahme ist probeweise möglich. Die Schulleitung entscheidet
 über ausserordentliche Aufnahmen. Sie entscheidet auch über die erste Promotion nach
 einer probeweisen Aufnahme. Im Übrigen gelten die Voraussetzungen und das Verfahren für die ordentliche Aufnahme sinngemäss.
-5
+6
 
 Die Aufnahme in das lehrbegleitende Angebot mit vorgezogenem Berufsmaturitätsunterricht setzt das Erfüllen der Richtwerte für den Übertritt in ein Kurzzeitgymnasium im
 ersten Semester der 2. Klasse einer öffentlichen Sekundarschule im laufenden Schuljahr
 voraus. *
-6
 
 § 13
 
@@ -268,32 +276,34 @@ Die Aufnahme in ein Angebot nach Abschluss der beruflichen Grundbildung setzt ei
 bestandenes Aufnahmeverfahren voraus. *
 1
 
+1bis
+
 Voraussetzung für die Aufnahme ist, unter Vorbehalt der Absätze 2 und 3, *
 das Erlangen eines eidgenössischen Fähigkeitszeugnisses (EFZ) im letzten Kalenderjahr vor dem Eintritt mit einer Gesamtnote von mindestens 5,0,
 b.
 sofern im Zeitpunkt des Aufnahmeentscheids das EFZ noch nicht vorliegt, das Erzielen einer Zulassungsnote von 5,0, die sich analog zum Qualifikationsverfahren
 aus den Noten der beruflichen Grundbildung bis zum Ende des ersten Semesters
 des letzten Schuljahres errechnet, oder
+a.
+
+6
+
+Nr. 444
+
 c.
+
 das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik.
 2
 Für die Aufnahme in ein Angebot mit der Ausrichtung Wirtschaft und Dienstleistungen
 legt die Dienststelle Berufs- und Weiterbildung die Voraussetzungen für die prüfungsfreie Aufnahme fest. Ist eine Aufnahmeprüfung zu absolvieren, setzt sich diese aus
 den Fächern Deutsch, Französisch, Englisch, Mathematik, Finanz- und Rechnungswesen sowie Wirtschaft und Recht zusammen. *
-1bis
-
-a.
+3
 
 Die Aufnahme in ein Angebot mit der Ausrichtung Gestaltung und Kunst setzt zudem
 eine bestandene gestalterische Eignungsprüfung voraus. *
-3
-
-Die ausserordentliche Aufnahme ist probeweise möglich. Im Übrigen gelten die Voraussetzungen und das Verfahren für die ordentliche Aufnahme sinngemäss.
 4
 
-6
-
-Nr. 444
+Die ausserordentliche Aufnahme ist probeweise möglich. Im Übrigen gelten die Voraussetzungen und das Verfahren für die ordentliche Aufnahme sinngemäss.
 
 § 13a *
 
@@ -316,10 +326,10 @@ Am Ende jedes Semesters wird ein Zeugnis ausgestellt, in dem die Beurteilung der
 Leistung für jedes unterrichtete Fach eingetragen ist.
 1
 
-Die Fachnoten, die sich aus dem Mittelwert mehrerer bewerteter Leistungen ergeben,
-werden auf halbe oder ganze Noten gerundet.
 2
 
+Die Fachnoten, die sich aus dem Mittelwert mehrerer bewerteter Leistungen ergeben,
+werden auf halbe oder ganze Noten gerundet.
 3
 
 Der Durchschnitt aller Fachnoten wird auf eine Dezimalstelle gerundet.
@@ -334,37 +344,35 @@ b.
 die Differenz der ungenügenden Noten in den Promotionsfächern zur Note 4 gesamthaft den Wert 2 nicht übersteigt und
 c.
 nicht mehr als zwei Noten in den Promotionsfächern ungenügend sind.
-1bis
-Die Promotionsfächer richten sich nach Artikel 17 Absatz 3 der Verordnung über die
-eidgenössische Berufsmaturität (BMV) vom 24. Juni 20092. In schulisch organisierten
-Angeboten kann die Dienststelle Berufs- und Weiterbildung auf Antrag der Schulleitung
-weitere Fächer als Promotionsfächer bestimmen. *
 1
-
-2
-
-…*
-
-Wer ein schulisch organisiertes Angebot besucht und die Voraussetzungen für die definitive Promotion nicht erfüllt, kann einmal provisorisch promoviert werden. Wer danach
-die Voraussetzungen für die definitive Promotion nicht erfüllt, kann einmal ein Unterrichtsjahr wiederholen oder wird vom Berufsmaturitätsangebot ausgeschlossen. Über
-den Umfang der Wiederholung entscheidet die Schulleitung. *
-3
-
-Wer ein lehrbegleitendes Angebot besucht und die Voraussetzungen für die definitive
-Promotion nicht erfüllt, kann einmal provisorisch promoviert werden. Wer danach die
-Voraussetzungen für die definitive Promotion nicht erfüllt, wird vom Berufsmaturitätsangebot ausgeschlossen. *
-3bis
-
-2
-
-SR 412.103.1
 
 Nr. 444
 
 7
 
-Wer in allen übrigen Fällen die definitive Promotion nicht erfüllt, wird vom Berufsmaturitätsangebot ausgeschlossen.
+1bis
+
+Die Promotionsfächer richten sich nach Artikel 17 Absatz 3 der Verordnung über die
+eidgenössische Berufsmaturität (BMV) vom 24. Juni 20092. In schulisch organisierten
+Angeboten kann die Dienststelle Berufs- und Weiterbildung auf Antrag der Schulleitung
+weitere Fächer als Promotionsfächer bestimmen. *
+2
+
+…*
+
+3
+
+Wer ein schulisch organisiertes Angebot besucht und die Voraussetzungen für die definitive Promotion nicht erfüllt, kann einmal provisorisch promoviert werden. Wer danach
+die Voraussetzungen für die definitive Promotion nicht erfüllt, kann einmal ein Unterrichtsjahr wiederholen oder wird vom Berufsmaturitätsangebot ausgeschlossen. Über
+den Umfang der Wiederholung entscheidet die Schulleitung. *
+3bis
+
+Wer ein lehrbegleitendes Angebot besucht und die Voraussetzungen für die definitive
+Promotion nicht erfüllt, kann einmal provisorisch promoviert werden. Wer danach die
+Voraussetzungen für die definitive Promotion nicht erfüllt, wird vom Berufsmaturitätsangebot ausgeschlossen. *
 4
+
+Wer in allen übrigen Fällen die definitive Promotion nicht erfüllt, wird vom Berufsmaturitätsangebot ausgeschlossen.
 
 § 16
 
@@ -389,7 +397,17 @@ Fachnoten im Fachbereich Gestaltung mindestens 4 beträgt. *
 
 2
 
+2
+3
+
 Im Übrigen gilt § 15.
+
+SR 412.103.1
+SR 412.103.1
+
+8
+
+Nr. 444
 
 § 17a *
 
@@ -410,21 +428,14 @@ Zur Berufsmaturitätsprüfung wird zugelassen, wer ein Berufsmaturitätsangebot 
 Kanton Luzern besucht.
 1
 
-Im Weiteren muss die Kandidatin oder der Kandidat über einen anerkannten Berufsabschluss verfügen oder spätestens im Jahr der Berufsmaturitätsabschlussprüfung
-zum Qualifikationsverfahren zugelassen sein. *
 2
 
+Im Weiteren muss die Kandidatin oder der Kandidat über einen anerkannten Berufsabschluss verfügen oder spätestens im Jahr der Berufsmaturitätsabschlussprüfung
+zum Qualifikationsverfahren zugelassen sein. *
 3
-
-SR 412.103.1
-
-8
-
-Nr. 444
 
 Die Prüfung wird in der Regel am Ort jenes Berufsmaturitätsangebotes abgelegt, an
 dem der Unterricht zuletzt besucht wurde. *
-3
 
 § 18a *
 
@@ -435,9 +446,10 @@ beizubringen. Die Schulleitung kann bei begründeter Absenz besondere Nachprüfu
 anordnen.
 1
 
+2
+
 Bleibt jemand unentschuldigt einer Prüfung fern, gilt diese als abgelegt und wird mit
 der Note 1 bewertet.
-2
 
 § 19
 
@@ -447,10 +459,15 @@ Fachnote erreicht wurde. Die Wiederholung findet in der Regel frühestens nach e
 Jahr statt.
 1
 
+2
+
 In schulisch organisierten Angeboten entscheidet die Schulleitung nach den Vorgaben
 der Dienststelle Berufs- und Weiterbildung über den Zeitpunkt der Wiederholung. Diese
 Vorgaben können vorsehen, dass das Praktikum nicht vor der Wiederholung der schulischen Abschlussprüfungen absolviert werden kann und dass in bestimmten Fällen sämtliche Fächer beziehungsweise Module wiederholt werden müssen. *
-2
+
+Nr. 444
+
+9
 
 § 20
 
@@ -464,25 +481,22 @@ Schulleitung als nicht bestanden erklärt werden.
 
 …*
 
-In besonders schweren Fällen kann die Schulleitung den Ausschluss für die gesamte
-Prüfung verfügen.
 3
 
+In besonders schweren Fällen kann die Schulleitung den Ausschluss für die gesamte
+Prüfung verfügen.
 4
 
 …*
 
+5
+
 Liegt der begründete Verdacht eines Prüfungsbetruges vor, stellt die Schulleitung dem
 Kandidaten oder der Kandidatin im betreffenden Fach neue Prüfungsaufgaben.
-5
 
 § 21 *
 
 …
-
-Nr. 444
-
-9
 
 5 Schlussbestimmungen
 § 22
@@ -491,10 +505,10 @@ Rechtsmittel
 Gegen Entscheide über die Ergebnisse der Berufsmaturitätsprüfung kann innert 20 Tagen bei der Schulleitung Einsprache erhoben werden.
 1
 
-Gegen alle übrigen Entscheide nach diesem Reglement und gegen Einspracheentscheide kann gemäss § 51 des Gesetzes über die Berufsbildung und die Weiterbildung vom
-12. September 20054 schriftlich und begründet Beschwerde geführt werden.
 2
 
+Gegen alle übrigen Entscheide nach diesem Reglement und gegen Einspracheentscheide kann gemäss § 51 des Gesetzes über die Berufsbildung und die Weiterbildung vom
+12. September 20054 schriftlich und begründet Beschwerde geführt werden.
 3
 
 Die Beschwerdefrist beträgt 20 Tage.
@@ -510,9 +524,19 @@ Für Lernende der Informatikmittelschule, welche die Ausbildung vor dem 1. Augus
 
 Aufhebung eines Erlasses
 
-Das Reglement über die Berufsmaturität im Kanton Luzern vom 13. Juni 2006 5 wird
+Das Reglement über die Berufsmaturität im Kanton Luzern vom 13. Juni 20065 wird
 aufgehoben.
 1
+
+4
+5
+
+SRL Nr. 430
+G 2006 143 (SRL Nr. 444)
+
+10
+
+Nr. 444
 
 § 24
 
@@ -521,17 +545,14 @@ aufgehoben.
 Folgende Erlasse werden gemäss Anhang6 geändert:
 a.
 Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den
-Fachmittelschulen des Kantons Luzern vom 14. Dezember 2004 7,
+Fachmittelschulen des Kantons Luzern vom 14. Dezember 20047,
 b.
-Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung vom
-6. Juni 20068.
+Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung vom 6. Juni 20068.
 1
 
 § 25
 1
 
-4
-5
 6
 
 7
@@ -540,8 +561,6 @@ Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung vom
 Inkrafttreten
 Das Reglement tritt am 1. August 2013 in Kraft. Es ist zu veröffentlichen.
 
-SRL Nr. 430
-G 2006 143 (SRL Nr. 444)
 Die Erlassänderungen, die der Regierungsrat am 2. Juli 2013 zusammen mit dem Reglement über
 die Berufsmaturität beschlossen hat, bilden gemäss § 24 einen Bestandteil dieses Reglements. Sie
 wurden in einem Anhang wiedergegeben, der am 13. Juli 2013 in der Gesetzessammlung veröffentlicht wurde (G 2013 303). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs
@@ -549,9 +568,9 @@ mit den Erlassänderungen verzichtet.
 SRL Nr. 438
 SRL Nr. 432
 
-10
-
 Nr. 444
+
+11
 
 Änderungstabelle - nach Paragraf
 Element
@@ -569,8 +588,15 @@ Erlass
 § 8 Abs. 1
 § 8 Abs. 2
 § 9 Abs. 2
+§ 11 Abs. 1
+§ 11 Abs. 1, Tabelle, "I"
+§ 11 Abs. 1, Tabelle, "II"
+§ 11 Abs. 1, Tabelle, "III"
 § 11 Abs. 2
 § 12 Abs. 1bis
+§ 12 Abs. 1bis, a.
+§ 12 Abs. 1bis, b.
+§ 12 Abs. 1bis, bbis.
 § 12 Abs. 2bis
 § 12 Abs. 3
 § 12 Abs. 3
@@ -621,8 +647,15 @@ Beschlussdatum
 12.11.2019
 12.11.2019
 12.11.2019
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
 14.02.2017
 12.11.2019
+13.06.2023
+13.06.2023
+13.06.2023
 12.11.2019
 10.11.2015
 14.02.2017
@@ -673,8 +706,15 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 01.08.2017
 01.01.2020
+01.08.2023
+01.08.2023
+01.08.2023
 01.01.2020
 01.01.2016
 01.08.2017
@@ -725,7 +765,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
+eingefügt
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -777,8 +824,15 @@ G 2017-041
 G 2019-050
 G 2019-050
 G 2019-050
+G 2023-058
+G 2023-058
+G 2023-058
+G 2023-058
 G 2017-041
 G 2019-050
+G 2023-059
+G 2023-059
+G 2023-059
 G 2019-050
 G 2015 315
 G 2017-041
@@ -814,9 +868,9 @@ G 2017-041
 G 2017-041
 G 2019-050
 
-Nr. 444
+12
 
-11
+Nr. 444
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -870,6 +924,13 @@ Beschlussdatum
 05.07.2022
 05.07.2022
 05.07.2022
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
 
 Inkrafttreten
 01.08.2013
@@ -922,6 +983,13 @@ Inkrafttreten
 01.09.2022
 01.09.2022
 01.09.2022
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 
 Element
 Erlass
@@ -974,6 +1042,13 @@ Erlass
 § 13 Abs. 1bis
 § 13 Abs. 2
 § 13 Abs. 3
+§ 11 Abs. 1
+§ 11 Abs. 1, Tabelle, "I"
+§ 11 Abs. 1, Tabelle, "II"
+§ 11 Abs. 1, Tabelle, "III"
+§ 12 Abs. 1bis, a.
+§ 12 Abs. 1bis, b.
+§ 12 Abs. 1bis, bbis.
 
 Änderung
 Erstfassung
@@ -1026,6 +1101,13 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
 
 Fundstelle G
 G 2013 296
@@ -1078,3 +1160,10 @@ G 2022-038
 G 2022-038
 G 2022-038
 G 2022-038
+G 2023-058
+G 2023-058
+G 2023-058
+G 2023-058
+G 2023-059
+G 2023-059
+G 2023-059
