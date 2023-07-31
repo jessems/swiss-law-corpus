@@ -3,14 +3,13 @@ jurisdiction: "TI"
 number: "406.150"
 title: "Regolamento sull'onere d'insegnamento dei docenti"
 lang: "it"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219755/it"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231376/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19753"
 format: "pdf"
 ---
 
 406.150
-
 Regolamento
 sull'onere d'insegnamento dei docenti
 (del 23 maggio 2018)
@@ -65,6 +64,7 @@ scolastica;
 b) sono tenuti a partecipare alle riunioni di istituto ed a quelle organizzate dalla direzione di istituto;
 c) sono tenuti a partecipare ai colloqui inerenti alla loro valutazione.
 3I docenti titolari inoltre, sempre al di fuori di questo onere:
+
 1
 2
 
@@ -188,6 +188,7 @@ sede*
 consulenza per l’alimentazione
 coordinamento stages
 direttore/trice
+docente Centro federale d’asilo
 docente di classe
 docente di laboratorio di didattica
 disciplinare SUPSI/DFA
@@ -204,9 +205,6 @@ lavoro di maturità
 membro CDD eletto dai docenti
 monte ore*
 ora di classe
-preparazione corsi*
-responsabile audiovisivi
-3
 
 Scuole
 comunali
@@ -258,15 +256,15 @@ RL
 RL
 
 RL
+40
 25
 24
 
 RL
+40
 32
 
 RL
-24
-24
 
 RL
 
@@ -294,19 +292,26 @@ RL
 RL
 25
 RL
-25
 
 RL
 25
 RL
+
+25
+
 25
 
 25
 
 RL
+
+40
 
 32
 
+24
+24
+
 25
 
 24
@@ -340,11 +345,6 @@ RL
 24
 24
 24
-24
-
-25
-
-25
 
 25
 
@@ -358,12 +358,16 @@ RL
 25
 25
 
-25
+Art. modificato dal R 19.10.2022; in vigore dal 1.8.2023 - BU 2022, 244; precedenti modifiche: BU 2019,
+93; BU 2020, 28.
 
-Art. modificato dal R 5.2.2020; in vigore dal 1.8.2020 - BU 2020, 28; precedente modifica: BU 2019, 93.
+3
+
 3
 
 406.150
+preparazione corsi*
+responsabile audiovisivi
 responsabile di area/formazione/sezione
 responsabile informatica
 responsabile laboratorio materie
@@ -372,6 +376,12 @@ responsabile materiale sportivo
 tutore talenti sportivi
 vicedirettore/trice
 
+24
+
+25
+
+25
+
 25
 25
 
@@ -398,6 +408,8 @@ vicedirettore/trice
 
 25
 25
+25
+
 25
 
 25
