@@ -1,186 +1,138 @@
 ---
 jurisdiction: "GR"
 number: "919.300"
-title: "Reglement über die Kosten für Unterkunft und Verpflegung sowie über die Kursgelder am Plantahof"
+title: "Reglement über die Kosten für Unterkunft und Verpflegung sowie über die Kursgebühren am Plantahof"
 lang: "rm"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/40063/rm"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/263464/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7779"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-919.300
+Reglament davart ils custs d'alloschi e d'alimentaziun sco er davart las taxas da curs al Plantahof \*
 
-Reglament davart ils custs d'alloschi e d'alimentaziun sco
-er davart las taxas da curs al Plantahof *
-dals 29-06-2010 (versiun dals 01-03-2018)
+dals 29-06-2010 (versiun dals 01-08-2023)
 
-sa basond sin l'art. 9 da l'ordinaziun davart l'agricultura dal chantun Grischun1)
+sa basond sin l'art. 9 da l'ordinaziun davart l'agricultura dal chantun Grischun[^1]
+
 relaschada da la regenza ils 29 da zercladur 2010
-Art. 1
 
-Alloschi ed alimentaziun
-1. sectur da furmaziun
-1
-Il sectur da furmaziun cumpiglia scolaziuns structuradas che vegnan purschidas dal
-Plantahof e che las emprendistas ed ils emprendists frequentan da princip en blocs
-emnils en l'internat. *
-2
-Decisivas èn las tariffas da la AVS per retratgas en natiralias respectivamain per
-l'alimentaziun e per l'alloschi gratuits 2).
-3
-La pauschala emnila per emprendistas e per emprendists en l'internat vegn
-calculada sin fundament da 7 pernottaziuns, 5 ensolvers, 5 gentars e 4 tschainas.
-4
-En connex cun la pauschala emnila per emprendistas e per emprendists en
-l'externat vegnan resguardads 5 gentars. En l'externat s'augmenta la tariffa decisiva
-da la AVS per 50 pertschient, uschia che la marenda da pausa vegn er indemnisada.
-5
-En cas motivads po il Plantahof reducir las tariffas tenor ils alineas 3 e 4 fin a 30
-pertschient per la scola media professiunala da scienza natirala. *
-Art. 2
-2. sectur da seminaris
-1
-Il sectur da seminaris cumpiglia dietas da furmaziun supplementara u autras
-occurrenzas da furmaziun che vegnan ubain purschidas directamain dal Plantahof
-ubain per las qualas il Plantahof metta mo a disposiziun l'infrastructura. *
-2
-Per il sectur da seminaris vegnan fixads pretschs da martgà individuals en il singul
-cas. Ils pretschs fixads na dastgan betg sutpassar las tariffas tenor l'artitgel 1.
+###### Art. 1 Alloschi ed alimentaziun 1. sectur da furmaziun
 
-1)
-2)
+<sup>1</sup> Il sectur da furmaziun cumpiglia las scolaziuns da la furmaziun fundamentala e da la furmaziun professiunala superiura che vegnan purschids dal Plantahof e che vegnan frequentads da las emprendistas e dals emprendists durant singuls dis u en blocs emnils en l'internat. \*
 
-DG 910.050
-Las tariffas èn publitgadas en l'internet sut: www.plantahof.ch/Dokumentation
+<sup>2</sup> Decisivas èn las tariffas da la AVS per retratgas en natiralias. \*
 
-* tabellas da las modificaziuns a la fin dal relasch
+<sup>3</sup> La pauschala emnila per emprendistas ed emprendists en l'internat vegn calculada sin basa da set pernottaziuns, da tschintg ensolvers, da tschintg gentars e da quatter tschainas. \*
 
-1
+<sup>4</sup> La pauschala emnila per emprendistas ed emprendists en l'externat vegn calculada sin basa da tschintg gentars. \*
 
-919.300
-Art. 3
-Singuls gentars
-1
-Per singuls gentars valan ils suandants pretschs:
-a)
-emprendistas ed emprendists en il sectur da furmaziun: tariffa da la AVS
-b)
-autras persunas en il sectur da furmaziun: tariffa dubla da la AVS
-c)
-persunas en il sectur da seminaris (inclusiv marenda da pausa): 2,5 giadas la
-tariffa da la AVS
-Art. 4
+<sup>5</sup> … \*
 
-Curs
-1. taxas
-1
-La taxa per in curs importa 60 francs per in di e 40 francs per in mez di.
-2
-Per emprendistas e per emprendists en la furmaziun da basa na vegn betg incassada
-ina taxa da curs. Exceptada è la furmaziun da cumpensaziun, per la quala vegn
-incassada ina taxa da curs da 40 francs per in di.
-3
-En cas motivads poi vegnir divergià da questas tariffas e po vegnir fixà in pretsch
-pauschal.
-Art. 5
-2. material d'instrucziun ed excursiuns
-1
-Ils custs per meds d'instrucziun e per ulteriuras materialias d'instrucziun sco er per
-excursiuns van sin donn e cust da las emprendistas e dals emprendists.
-Art. 6
-Taglia sin la plivalur
-1
-En tut las tariffas ed en tut las taxas è cumpigliada la taglia sin la plivalur.
-Art. 7
-Entrada en vigur, aboliziun dal dretg vertent
-1
-Quest reglament entra en vigur il 1. d'avust 2010.
-2
-Per quest termin vegn abolì il reglament davart ils custs d'alloschi e d'alimentaziun
-sco er davart las taxas da curs al center da furmaziun e cussegliaziun agricula
-Plantahof dals 18 da favrer 20031).
+###### Art. 2 2. sectur da curs e da seminaris \*
 
-1)
+<sup>1</sup> Il sectur da curs e da seminaris cumpiglia purschidas da furmaziun supplementara u autras occurrenzas da furmaziun che vegnan offridas dal Plantahof sez ubain per las qualas el metta mo a disposiziun l'infrastructura. \*
 
-2
+<sup>2</sup> Per il sectur da curs e da seminaris vegnan fixads pretschs da martgà. Ils pretschs fixads na dastgan betg sutpassar las tariffas tenor l'artitgel 1. \*
 
-CUL 2003, FUC 2003_1106
+<sup>3</sup> Ad emprendistas ed emprendists che han ina plazza da scolaziun u d'emprendissadi betg agricula en ils conturns da Landquart, dat il Plantahof dunsena ed alloschi sco locatarias e locataris da lunga durada (almain 10 mais), sch'i èn avant maun chombras libras. \*
 
-919.300
+###### Art. 3 Singuls gentars e marenda da pausa \*
+
+<sup>1</sup> Per singuls gentars valan ils suandants pretschs:
+
+- a) \* per emprendistas ed emprendists da la furmaziun fundamentala: tariffa da la AVS;
+- b) \* per emprendistas ed emprendists da la furmaziun fundamentala d'autras instituziuns da furmaziun: 1,5 giadas la tariffa da la AVS;
+- c) \* per emprendistas ed emprendists da la furmaziun fundamentala cumplementara a la professiun e da la furmaziun professiunala superiura sco er per participantas e participants dal curs davart ils pajaments directs e da curs dal program da furmaziun supplementara: tariffa dubla da la AVS;
+- d) \* per giasts externs en il sectur da seminaris: pretschs da martgà, dentant almain la tariffa dubla da la AVS.
+
+<sup>2</sup> In'eventuala marenda da pausa vegn messa a quint supplementarmain al gentar. \*
+
+###### Art. 4 Taxas da curs \*
+
+<sup>1</sup> La taxa da curs per in curs che vegn purschì dal Plantahof tenor il program da furmaziun supplementara importa 60 francs per di e 40 francs per in mez di. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> En cas motivads, particularmain en cas da gronds custs per referentas e referents u en cas d'ina limitaziun dal dumber da participantas e participants, poi vegnir divergià da questas tariffas e po vegnir fixada ina taxa da curs pli auta. \*
+
+###### Art. 5 Meds d'instrucziun ed excursiuns \*
+
+<sup>1</sup> Ils custs per meds d'instrucziun e per ulteriuras materialias d'instrucziun sco er per excursiuns van sin donn e cust da las emprendistas e dals emprendists. \*
+
+###### Art. 6 Taglia sin la plivalur
+
+<sup>1</sup> En tut las tariffas ed en tut las taxas è cumpigliada la taglia sin la plivalur.
+
+###### Art. 7 Entrada en vigur, aboliziun dal dretg vertent
+
+<sup>1</sup> Quest reglament entra en vigur il 1. d'avust 2010.
+
+<sup>2</sup> Per quest termin vegn abolì il reglament davart ils custs d'alloschi e d'alimentaziun sco er davart las taxas da curs al center da furmaziun e cussegliaziun agricula Plantahof dals 18 da favrer 2003[^2].
 
 Tabella da las modificaziuns - tenor conclus
-Conclus
-29-06-2010
-27-02-2018
-27-02-2018
-27-02-2018
-27-02-2018
 
-Entrada en vigur
-01-08-2010
-01-03-2018
-01-03-2018
-01-03-2018
-01-03-2018
-
-Element
-relasch
-titel dal relasch
-Art. 1 al. 1
-Art. 1 al. 5
-Art. 2 al. 1
-
-Modificaziun
-emprima versiun
-midada
-midada
-midada
-midada
-
-Publicaziun en la CUL
-2018-004
-2018-004
-2018-004
-2018-004
-
-3
-
-919.300
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 29-06-2010 | 01-08-2010 | relasch | emprima versiun | - |
+| 27-02-2018 | 01-03-2018 | titel dal relasch | midada | 2018-004 |
+| 27-02-2018 | 01-03-2018 | Art. 1 al. 1 | midada | 2018-004 |
+| 27-02-2018 | 01-03-2018 | Art. 1 al. 5 | midada | 2018-004 |
+| 27-02-2018 | 01-03-2018 | Art. 2 al. 1 | midada | 2018-004 |
+| 25-04-2023 | 01-08-2023 | titel dal relasch | midada | 2023-012 |
+| 25-04-2023 | 01-08-2023 | Art. 1 al. 1 | midada | 2023-012 |
+| 25-04-2023 | 01-08-2023 | Art. 1 al. 2 | midada | 2023-012 |
+| 25-04-2023 | 01-08-2023 | Art. 1 al. 3 | midada | 2023-012 |
+| 25-04-2023 | 01-08-2023 | Art. 1 al. 4 | midada | 2023-012 |
+| 25-04-2023 | 01-08-2023 | Art. 1 al. 5 | aboliziun | 2023-012 |
+| 25-04-2023 | 01-08-2023 | Art. 2 | midada dal titel | 2023-012 |
+| 25-04-2023 | 01-08-2023 | Art. 2 al. 1 | midada | 2023-012 |
+| 25-04-2023 | 01-08-2023 | Art. 2 al. 2 | midada | 2023-012 |
+| 25-04-2023 | 01-08-2023 | Art. 2 al. 3 | integraziun | 2023-012 |
+| 25-04-2023 | 01-08-2023 | Art. 3 | midada dal titel | 2023-012 |
+| 25-04-2023 | 01-08-2023 | Art. 3 al. 1, a) | midada | 2023-012 |
+| 25-04-2023 | 01-08-2023 | Art. 3 al. 1, b) | midada | 2023-012 |
+| 25-04-2023 | 01-08-2023 | Art. 3 al. 1, c) | midada | 2023-012 |
+| 25-04-2023 | 01-08-2023 | Art. 3 al. 1, d) | integraziun | 2023-012 |
+| 25-04-2023 | 01-08-2023 | Art. 3 al. 2 | integraziun | 2023-012 |
+| 25-04-2023 | 01-08-2023 | Art. 4 | midada dal titel | 2023-012 |
+| 25-04-2023 | 01-08-2023 | Art. 4 al. 1 | midada | 2023-012 |
+| 25-04-2023 | 01-08-2023 | Art. 4 al. 2 | aboliziun | 2023-012 |
+| 25-04-2023 | 01-08-2023 | Art. 4 al. 3 | midada | 2023-012 |
+| 25-04-2023 | 01-08-2023 | Art. 5 | midada dal titel | 2023-012 |
+| 25-04-2023 | 01-08-2023 | Art. 5 al. 1 | midada | 2023-012 |
 
 Tabella da las modificaziuns - tenor element
-Element
-relasch
-titel dal relasch
-Art. 1 al. 1
-Art. 1 al. 5
-Art. 2 al. 1
 
-4
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 29-06-2010 | 01-08-2010 | emprima versiun | - |
+| titel dal relasch | 27-02-2018 | 01-03-2018 | midada | 2018-004 |
+| titel dal relasch | 25-04-2023 | 01-08-2023 | midada | 2023-012 |
+| Art. 1 al. 1 | 27-02-2018 | 01-03-2018 | midada | 2018-004 |
+| Art. 1 al. 1 | 25-04-2023 | 01-08-2023 | midada | 2023-012 |
+| Art. 1 al. 2 | 25-04-2023 | 01-08-2023 | midada | 2023-012 |
+| Art. 1 al. 3 | 25-04-2023 | 01-08-2023 | midada | 2023-012 |
+| Art. 1 al. 4 | 25-04-2023 | 01-08-2023 | midada | 2023-012 |
+| Art. 1 al. 5 | 27-02-2018 | 01-03-2018 | midada | 2018-004 |
+| Art. 1 al. 5 | 25-04-2023 | 01-08-2023 | aboliziun | 2023-012 |
+| Art. 2 | 25-04-2023 | 01-08-2023 | midada dal titel | 2023-012 |
+| Art. 2 al. 1 | 27-02-2018 | 01-03-2018 | midada | 2018-004 |
+| Art. 2 al. 1 | 25-04-2023 | 01-08-2023 | midada | 2023-012 |
+| Art. 2 al. 2 | 25-04-2023 | 01-08-2023 | midada | 2023-012 |
+| Art. 2 al. 3 | 25-04-2023 | 01-08-2023 | integraziun | 2023-012 |
+| Art. 3 | 25-04-2023 | 01-08-2023 | midada dal titel | 2023-012 |
+| Art. 3 al. 1, a) | 25-04-2023 | 01-08-2023 | midada | 2023-012 |
+| Art. 3 al. 1, b) | 25-04-2023 | 01-08-2023 | midada | 2023-012 |
+| Art. 3 al. 1, c) | 25-04-2023 | 01-08-2023 | midada | 2023-012 |
+| Art. 3 al. 1, d) | 25-04-2023 | 01-08-2023 | integraziun | 2023-012 |
+| Art. 3 al. 2 | 25-04-2023 | 01-08-2023 | integraziun | 2023-012 |
+| Art. 4 | 25-04-2023 | 01-08-2023 | midada dal titel | 2023-012 |
+| Art. 4 al. 1 | 25-04-2023 | 01-08-2023 | midada | 2023-012 |
+| Art. 4 al. 2 | 25-04-2023 | 01-08-2023 | aboliziun | 2023-012 |
+| Art. 4 al. 3 | 25-04-2023 | 01-08-2023 | midada | 2023-012 |
+| Art. 5 | 25-04-2023 | 01-08-2023 | midada dal titel | 2023-012 |
+| Art. 5 al. 1 | 25-04-2023 | 01-08-2023 | midada | 2023-012 |
 
-Conclus
-29-06-2010
-27-02-2018
-27-02-2018
-27-02-2018
-27-02-2018
-
-Entrada en vigur
-01-08-2010
-01-03-2018
-01-03-2018
-01-03-2018
-01-03-2018
-
-Modificaziun
-emprima versiun
-midada
-midada
-midada
-midada
-
-Publicaziun en la CUL
-2018-004
-2018-004
-2018-004
-2018-004
+[^1]: DG 910.050
+[^2]: CUL 2003, FUC 2003_1106
