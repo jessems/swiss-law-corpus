@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "471.211"
 title: "Verordnung über Ausbildungsbeiträge"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219297/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231245/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1301"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über Ausbildungsbeiträge (Stipendienverordnung, StipV)
-Vom 2. Mai 2007 (Stand 1. Juli 2022)
+Vom 2. Mai 2007 (Stand 1. August 2023)
 
 Der Regierungsrat des Kanton Aargau,
 gestützt auf die §§ 4 Abs. 2, 6 Abs. 3, 7 Abs. 3, 11 Abs. 5, 12 Abs. 2, 15 Abs. 4, 17
@@ -206,12 +206,12 @@ im Total der Einkünfte nicht enthaltene Unterhaltsbeiträge und Renten für die
 gesuchstellende Person und ihre Geschwister,
 b)
 Ergänzungsleistungen zur AHV und IV,
+bbis) * Prämienverbilligung Krankenkasse,
 c)
 im Total der Einkünfte enthaltene Unterhaltskosten selbstbewohnter Liegenschaften,
 d)
 maximal Fr. 30'000.– der Einkünfte des Stiefelternteils,
-e)
-Fr. 3'000.– pro Elternteil und Fr. 1'500.– pro Kind,
+e) * Fr. 4'500.– pro Elternteil und Fr. 2'250.– pro Kind,
 f)
 Beiträge im Haupterwerb Selbstständiger an die Säule 3a gemäss Steuerveranlagung, wenn beim Geschäftseinkommen keine Beiträge an die 2. Säule berücksichtigt sind,
 g)
@@ -224,8 +224,7 @@ Vermögen
 hinzugerechnet. *
 § 23
 Anerkannte Lebenshaltungskosten
-1
-Die anerkannten Lebenshaltungskosten setzen sich zusammen aus *
+1 Die anerkannten Lebenshaltungskosten setzen sich zusammen aus *
 a) * dem um 30 % erweiterten Total aus Grundbedarf für den Lebensunterhalt und
 Wohnkosten gemäss Anhang,
 b) * den Gemeinde-, Kantons- und Bundessteuern,
@@ -274,9 +273,10 @@ a)
 ein allfälliger Elternbeitrag gemäss § 24 Abs. 2,
 b)
 tatsächlich erzielte und zumutbarerweise erzielbare Einkünfte der gesuchstellenden Person und ihrer Partnerin oder ihres Partners,
-bbis) * Im Vollzeitstudium an Hochschulen bei der gesuchstellenden Person pauschal
-Fr. 3'000.– zuzüglich des Fr. 8'000.– übersteigenden Anteils eigener Einkünfte,
+bbis) * im Vollzeitstudium an Hochschulen bei der gesuchstellenden Person pauschal
+Fr. 3'000.– zuzüglich des Fr. 9'000.– übersteigenden Anteils eigener Einkünfte,
 c) * weitere Einkünfte wie Erwerbsersatz, Unterhaltsbeiträge, Renten und Ergänzungsleistungen, wenn ein eigener Haushalt anerkannt wird,
+cbis) * Prämienverbilligung Krankenkasse, wenn der gesuchstellenden Person ein eigener Anspruch zugestanden und ein eigener Haushalt anerkannt wird,
 d)
 Leistungen und Zuwendungen Dritter, namentlich von Privatpersonen, Gemeinden und Stiftungen.
 2 Haben sich die finanziellen Verhältnisse von Eltern, die ihrem gesuchstellenden
@@ -469,8 +469,8 @@ DR. GRÜNENFELDER
 12
 
 471.211
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 30.05.2012
 30.05.2012
 02.04.2014
@@ -803,7 +803,7 @@ AGS Fundstelle
 13
 
 471.211
-Beschluss
+Beschlussdatum
 02.04.2014
 02.04.2014
 02.04.2014
@@ -827,6 +827,10 @@ Beschluss
 09.05.2018
 09.05.2018
 09.05.2018
+18.05.2022
+18.05.2022
+18.05.2022
+18.05.2022
 18.05.2022
 
 14
@@ -855,6 +859,10 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2018
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 01.07.2022
 
 Element
@@ -881,6 +889,10 @@ Anhang 1
 § 37 Abs. 4
 § 43 Abs. 1
 § 43 Abs. 3
+§ 21 Abs. 2, lit. bbis)
+§ 21 Abs. 2, lit. e)
+§ 27 Abs. 1, lit. bbis)
+§ 27 Abs. 1, lit. cbis)
 § 37 Abs. 1
 
 Änderung
@@ -904,6 +916,10 @@ geändert
 geändert
 aufgehoben
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
@@ -933,6 +949,10 @@ AGS Fundstelle
 2018/4-20
 2018/4-20
 2018/4-20
+2022/12-10
+2022/12-10
+2022/12-10
+2022/12-10
 2022/12-08
 
 471.211
@@ -979,6 +999,8 @@ Element
 § 21 Abs. 1, lit. f)
 § 21 Abs. 1, lit. g)
 § 21 Abs. 2
+§ 21 Abs. 2, lit. bbis)
+§ 21 Abs. 2, lit. e)
 § 22 Abs. 1
 § 23 Abs. 1
 § 23 Abs. 1, lit. a)
@@ -989,7 +1011,9 @@ Element
 § 23 Abs. 1bis
 § 27 Abs. 1
 § 27 Abs. 1, lit. bbis)
+§ 27 Abs. 1, lit. bbis)
 § 27 Abs. 1, lit. c)
+§ 27 Abs. 1, lit. cbis)
 § 27 Abs. 2
 § 30 Abs. 1
 § 30 Abs. 1, lit. a)
@@ -998,12 +1022,8 @@ Element
 § 30 Abs. 1, lit. f)
 § 30 Abs. 3
 § 30 Abs. 3, lit. a)
-§ 30 Abs. 3, lit. d)
-§ 32 Abs. 1
-§ 32 Abs. 1, lit. b)
-§ 32 Abs. 1, lit. c)
 
-Beschluss
+Beschlussdatum
 09.05.2018
 30.05.2012
 30.05.2012
@@ -1045,6 +1065,8 @@ Beschluss
 02.04.2014
 02.04.2014
 02.04.2014
+18.05.2022
+18.05.2022
 02.04.2014
 02.04.2014
 02.04.2014
@@ -1055,12 +1077,10 @@ Beschluss
 02.04.2014
 02.04.2014
 02.04.2014
+18.05.2022
 02.04.2014
+18.05.2022
 09.05.2018
-02.04.2014
-02.04.2014
-02.04.2014
-02.04.2014
 02.04.2014
 02.04.2014
 02.04.2014
@@ -1111,6 +1131,8 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.08.2023
+01.08.2023
 01.08.2014
 01.08.2014
 01.08.2014
@@ -1121,12 +1143,10 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.08.2023
 01.08.2014
+01.08.2023
 01.08.2018
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
@@ -1177,6 +1197,8 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1189,6 +1211,8 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1196,10 +1220,6 @@ geändert
 eingefügt
 geändert
 geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
 
 AGS Fundstelle
 2018/4-20
@@ -1243,6 +1263,8 @@ AGS Fundstelle
 2014/3-16
 2014/3-16
 2014/3-16
+2022/12-10
+2022/12-10
 2014/3-16
 2014/3-16
 2014/3-16
@@ -1253,12 +1275,10 @@ AGS Fundstelle
 2014/3-16
 2014/3-16
 2014/3-16
+2022/12-10
 2014/3-16
+2022/12-10
 2018/4-20
-2014/3-16
-2014/3-16
-2014/3-16
-2014/3-16
 2014/3-16
 2014/3-16
 2014/3-16
@@ -1271,6 +1291,10 @@ AGS Fundstelle
 
 471.211
 Element
+§ 30 Abs. 3, lit. d)
+§ 32 Abs. 1
+§ 32 Abs. 1, lit. b)
+§ 32 Abs. 1, lit. c)
 § 32 Abs. 1, lit. d)
 § 32 Abs. 1, lit. e)
 § 34
@@ -1298,7 +1322,11 @@ Anhang 1
 
 16
 
-Beschluss
+Beschlussdatum
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
 02.04.2014
 02.04.2014
 09.05.2018
@@ -1327,6 +1355,10 @@ Beschluss
 Inkrafttreten
 01.08.2014
 01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
 01.08.2018
 01.08.2014
 01.08.2014
@@ -1351,6 +1383,10 @@ Inkrafttreten
 01.08.2014
 
 Änderung
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
 geändert
 eingefügt
 aufgehoben
@@ -1377,6 +1413,10 @@ eingefügt
 Inhalt geändert
 
 AGS Fundstelle
+2014/3-16
+2014/3-16
+2014/3-16
+2014/3-16
 2014/3-16
 2014/3-16
 2018/4-20
