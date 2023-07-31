@@ -3,1119 +3,551 @@ jurisdiction: "OW"
 number: "132.11"
 title: "Geschäftsordnung des Kantonsrats"
 lang: "de"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/227659/de"
+version: "2023-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/132.11/versions/1811/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13462"
-format: "pdf"
+format: "lexwork"
 ---
 
 132.11
-Geschäftsordnung
-des Kantonsrats
+
+Geschäftsordnung<br>des Kantonsrats
+
 (GO KR)
-vom 21. April 2005 (Stand 1. März 2023)
+
+vom 21.04.2005 (Stand 01.08.2023)
+
 Der Kantonsrat des Kantons Obwalden,
-gestützt auf Artikel 65 des Kantonsratsgesetzes vom 21. April 20051),
+
+gestützt auf Artikel 65 des Kantonsratsgesetzes vom 21. April 2005[^1],
+
 beschliesst:
-1. Allgemeine Bestimmungen
-Art. 1
-1
 
-Erste Sitzung des Amtsjahres
+# 1. Allgemeine Bestimmungen
 
-Die erste Sitzung eines Amtsjahres wird von der Ratsleitung einberufen.
+###### Art. 1 Erste Sitzung des Amtsjahres
 
-Sie wird von der abtretenden Ratspräsidentin oder dem abtretenden
-Ratspräsidenten, oder wenn diese nicht mehr dem Rat angehören, vom
-ratsältesten anwesenden Mitglied eröffnet.
-2
+<sup>1</sup> Die erste Sitzung eines Amtsjahres wird von der Ratsleitung einberufen.
 
-Die Konstituierung an der ersten Sitzung des Amtsjahres wird sachgemäss wie die Konstituierung zu Beginn der Amtsdauer durchgeführt.
-3
+<sup>2</sup> Sie wird von der abtretenden Ratspräsidentin oder dem abtretenden Ratspräsidenten, oder wenn diese nicht mehr dem Rat angehören, vom ratsältesten anwesenden Mitglied eröffnet.
 
-Art. 2
+<sup>3</sup> Die Konstituierung an der ersten Sitzung des Amtsjahres wird sachgemäss wie die Konstituierung zu Beginn der Amtsdauer durchgeführt.
 
-Vereidigung
+###### Art. 2 Vereidigung
 
-Der oder die Vorsitzende nimmt der zu Beginn der Amtsdauer neu
-gewählten Ratspräsidentin oder dem neu gewählten Ratspräsidenten den
-Eid oder das Gelübde ab.
-1
+<sup>1</sup> Der oder die Vorsitzende nimmt der zu Beginn der Amtsdauer neu gewählten Ratspräsidentin oder dem neu gewählten Ratspräsidenten den Eid oder das Gelübde ab.
 
-Die Ratspräsidentin oder der Ratspräsident vereidigt die Ratsmitglieder
-sowie die Mitglieder des Regierungsrats.
-2
+<sup>2</sup> Die Ratspräsidentin oder der Ratspräsident vereidigt die Ratsmitglieder sowie die Mitglieder des Regierungsrats.
 
-Art. 3
+###### Art. 3 Verhinderung an der Sitzungsteilnahme
 
-Verhinderung an der Sitzungsteilnahme
+<sup>1</sup> Wer an der Teilnahme verhindert ist, hat dies bis zur Sitzung der Ratspräsidentin oder dem Ratspräsidenten oder der Staatskanzlei mitzuteilen.
 
-Wer an der Teilnahme verhindert ist, hat dies bis zur Sitzung der Ratspräsidentin oder dem Ratspräsidenten oder der Staatskanzlei mitzuteilen.
-1
+###### Art. 4 Ausstandsregeln
 
-1)
+<sup>1</sup> Bei Vorliegen eines Ausstandsgrundes hat das betroffene Mitglied des Kantonsrats oder Regierungsrats den Sitzungssaal vor der Beratung und Beschlussfassung zu verlassen.
 
-GDB 132.1
+<sup>2</sup> Ausgenommen von der Ausstandsregel sind Wahlgeschäfte, sofern nur eine einzige Kandidatur vorliegt und diese nicht angefochten wird.
 
-OGS 2005, 28
+<sup>3</sup> Im Zweifelsfall entscheidet der Kantonsrat über die Ausstandspflicht.
 
-132.11
-Art. 4
+###### Art. 5 Öffentlichkeit a. Publikum
 
-Ausstandsregeln
+<sup>1</sup> Dem Publikum wird im Ratssaal ein besonderer Platz zugewiesen.
 
-Bei Vorliegen eines Ausstandsgrundes hat das betroffene Mitglied des
-Kantonsrats oder Regierungsrats den Sitzungssaal vor der Beratung und
-Beschlussfassung zu verlassen.
-1
+<sup>2</sup> Die Ratspräsidentin oder der Ratspräsident mahnt das Publikum nötigenfalls zur Ruhe und sorgt für Disziplin. Wer die Verhandlungen andauernd stört, wird weggewiesen.
 
-Ausgenommen von der Ausstandsregel sind Wahlgeschäfte, sofern nur
-eine einzige Kandidatur vorliegt und diese nicht angefochten wird.
-2
+<sup>3</sup> Bei beharrlicher oder organisierter Störung wird die Sitzung unterbrochen und die Publikumsplätze werden geräumt.
 
-3
+###### Art. 6 b. Medien
 
-Im Zweifelsfall entscheidet der Kantonsrat über die Ausstandspflicht.
+<sup>1</sup> Die bei der Staatskanzlei akkreditierten Medienschaffenden erhalten soweit möglich einen Platz zugewiesen.
 
-Art. 5
-1
+<sup>2</sup> Die Tätigkeit der Medien darf den Ratsbetrieb nicht stören.
 
-Öffentlichkeit
-a. Publikum
+<sup>3</sup> Bild- und Tonaufnahmen oder -übertragungen von den Verhandlungen bedürfen der Einwilligung der Ratspräsidentin oder des Ratspräsidenten.
 
-Dem Publikum wird im Ratssaal ein besonderer Platz zugewiesen.
+###### Art. 7 c. Information über Kommissionssitzungen
 
-Die Ratspräsidentin oder der Ratspräsident mahnt das Publikum nötigenfalls zur Ruhe und sorgt für Disziplin. Wer die Verhandlungen andauernd stört, wird weggewiesen.
-2
+<sup>1</sup> Die Präsidentin oder der Präsident der Kommission oder ein beauftragtes Kommissionsmitglied können die Öffentlichkeit schriftlich oder mündlich über die Ergebnisse der Kommissionsberatungen unterrichten.
 
-Bei beharrlicher oder organisierter Störung wird die Sitzung unterbrochen und die Publikumsplätze werden geräumt.
-3
+<sup>2</sup> Die Information erfolgt nach Abschluss der Beratungen, wenn die Kommission nicht anders beschliesst.
 
-Art. 6
+<sup>3</sup> Die Bekanntgabe kann auch die Kommissionsbeschlüsse, die wesentlichen Anträge sowie die in den Beratungen vertretenen hauptsächlichen Ansichten umfassen. Die Stellungnahme und Stimmabgabe einzelner Kommissionsmitglieder bleiben vertraulich.
 
-b. Medien
+<sup>4</sup> Die Kommissionsmitglieder und die übrigen Teilnehmerinnen oder Teilnehmer der Kommissionssitzungen greifen dieser Information nicht vor.
 
-Die bei der Staatskanzlei akkreditierten Medienschaffenden erhalten soweit möglich einen Platz zugewiesen.
-1
+###### Art. 8 Sitzungseinladung
 
-2
+<sup>1</sup> Mindestens zehn Tage vor der Sitzung werden Ort und Zeit sowie Verhandlungsgegenstände im Amtsblatt veröffentlicht und die Einladung den Ratsmitgliedern zusammen mit den Verhandlungsunterlagen zugestellt. \*
 
-Die Tätigkeit der Medien darf den Ratsbetrieb nicht stören.
+<sup>2</sup> Unterlagen, die sich für eine Zustellung nicht eignen, werden während zwei Wochen vor der Sitzung zur Einsichtnahme beim Ratssekretariat aufgelegt.
 
-Bild- und Tonaufnahmen oder -übertragungen von den Verhandlungen
-bedürfen der Einwilligung der Ratspräsidentin oder des Ratspräsidenten.
-3
+<sup>3</sup> In dringenden Ausnahmefällen können die Einladung und Zustellung von Unterlagen kurzfristig und ohne Veröffentlichung im Amtsblatt erfolgen.
 
-Art. 7
+###### Art. 9 Sitzordnung
 
-c. Information über Kommissionssitzungen
+<sup>1</sup> Die Sitzordnung wird auf Vorschlag des Ratssekretariats von der Ratspräsidentin oder vom Ratspräsidenten festgelegt.
 
-Die Präsidentin oder der Präsident der Kommission oder ein beauftragtes Kommissionsmitglied können die Öffentlichkeit schriftlich oder mündlich über die Ergebnisse der Kommissionsberatungen unterrichten.
-1
+<sup>2</sup> Die Sitzzuweisung erfolgt nach Gemeinden, und innerhalb der Gemeinden nach Amtsalter und Fraktionszugehörigkeit.
 
-Die Information erfolgt nach Abschluss der Beratungen, wenn die Kommission nicht anders beschliesst.
-2
+###### Art. 10 Würdiges Verhalten
 
-Die Bekanntgabe kann auch die Kommissionsbeschlüsse, die wesentlichen Anträge sowie die in den Beratungen vertretenen hauptsächlichen
-Ansichten umfassen. Die Stellungnahme und Stimmabgabe einzelner
-Kommissionsmitglieder bleiben vertraulich.
-3
+<sup>1</sup> Die Mitglieder des Kantonsrats und des Regierungsrats sollen sich bei den Verhandlungen der Würde des Rats entsprechend verhalten und dies auch durch angemessene Kleidung zum Ausdruck bringen.
 
-2
+###### Art. 11 Beschlussunfähigkeit
 
-132.11
-Die Kommissionsmitglieder und die übrigen Teilnehmerinnen oder Teilnehmer der Kommissionssitzungen greifen dieser Information nicht vor.
-4
+<sup>1</sup> Wird von den Stimmenzählenden Beschlussunfähigkeit mangels genügend anwesender Ratsmitglieder festgestellt, so vertagt sich der Kantonsrat.
 
-Art. 8
+# 2. Organisation
 
-Sitzungseinladung
+###### Art. 12 Zusammensetzung der Ratsleitung
 
-Mindestens zehn Tage vor der Sitzung werden Ort und Zeit sowie Verhandlungsgegenstände im Amtsblatt veröffentlicht und die Einladung an
-die Ratsmitglieder zusammen mit den Verhandlungsunterlagen versandt.
-1
+<sup>1</sup> Bei der Bestellung der Ratsleitung gilt, unter angemessener Berücksichtigung von kleinen Fraktionen, sachgemäss der Verteilschlüssel für die Zuteilung der Kommissionssitze.
 
-Unterlagen, die sich für eine Zustellung nicht eignen, werden während
-zwei Wochen vor der Sitzung zur Einsichtnahme beim Ratssekretariat
-aufgelegt.
-2
+<sup>2</sup> Bei der erstmaligen Wahl einer oder eines Stimmenzählenden in die Ratsleitung findet das geheime Verfahren statt.
 
-In dringenden Ausnahmefällen können die Einladung und Zustellung von
-Unterlagen kurzfristig und ohne Veröffentlichung im Amtsblatt erfolgen.
-3
+<sup>3</sup> Die Ratssekretärin oder der Ratssekretär nimmt mit beratender Stimme an den Sitzungen der Ratsleitung teil.
 
-Art. 9
+###### Art. 13 Kommissionszusammensetzung und Stellvertretung
 
-Sitzordnung
+<sup>1</sup> Die Kommissionsgrösse beträgt in der Regel zwischen 7 bis 13 Mitgliedern, je nach der Bedeutung und dem Umfang des Beratungsgegenstands.
 
-Die Sitzordnung wird auf Vorschlag des Ratssekretariats von der Ratspräsidentin oder vom Ratspräsidenten festgelegt.
-1
+<sup>2</sup> Jede Fraktion ist gemäss dem Verteilschlüssel nach Fraktionsstärke in der Kommission vertreten. Die Geschlechter und die Gemeinden bzw. Regionen sollen nach Möglichkeit angemessen vertreten sein.
 
-Die Sitzzuweisung erfolgt nach Gemeinden, und innerhalb der Gemeinden nach Amtsalter und Fraktionszugehörigkeit.
-2
+<sup>3</sup> Bei ständigen Kommissionen erfolgt die Nomination als verbindlicher Wahlvorschlag der Fraktionen, bei nichtständigen Kommissionen als unverbindlicher Wahlvorschlag. Die nichtständigen Kommissionen werden jeweils zu Beginn des Amtsjahres erneuert.
 
-Art. 10
+<sup>4</sup> Wenn ein Kommissionsmitglied über längere Zeit nicht an den Verhandlungen einer ständigen Kommission teilnehmen kann, reicht es seinen Rücktritt ein.
 
-Würdiges Verhalten
+<sup>5</sup> Eine Stellvertretung in nichtständigen Kommissionen ist nur ausnahmsweise bei Vorliegen eines ausserordentlichen Verhinderungsgrundes möglich, wenn die Fraktion sonst nicht vertreten wäre. Die Stellvertretung wird durch das Fraktionspräsidium an das Kommissionspräsidium gemeldet.
 
-Die Mitglieder des Kantonsrats und des Regierungsrats sollen sich bei
-den Verhandlungen der Würde des Rats entsprechend verhalten und dies
-auch durch angemessene Kleidung zum Ausdruck bringen.
-1
+###### Art. 14 Redaktionskommission
 
-Art. 11
+<sup>1</sup> Die Redaktionskommission überprüft die Vorlagen in der Regel nach der ersten Lesung oder bei einmaliger Lesung, bevor sie dem Kantonsrat unterbreitet werden.
 
-Beschlussunfähigkeit
+<sup>2</sup> Sie kann der vorberatenden Kommission oder dem Kantonsrat bei Widersprüchen und bei Unklarheiten materielle Änderungen beantragen.
 
-Wird von den Stimmenzählenden Beschlussunfähigkeit mangels genügend anwesender Ratsmitglieder festgestellt, so vertagt sich der Kantonsrat.
-1
+<sup>3</sup> Sie kann beiziehen:
 
-2. Organisation
-Art. 12
+- a. das Präsidium der vorberatenden Kommission;
+- b. Personen aus dem zuständigen Departement und der Staatskanzlei;
+- c. aussenstehende Sprachsachverständige.
 
-Zusammensetzung der Ratsleitung
+###### Art. 15 Kantonsratsvorlagen
 
-Bei der Bestellung der Ratsleitung gilt, unter angemessener Berücksichtigung von kleinen Fraktionen, sachgemäss der Verteilschlüssel für die
-Zuteilung der Kommissionssitze.
-1
+<sup>1</sup> Vorlagen, die nicht vom Regierungsrat ausgehen, sind durch eine Kommission oder durch die Ratsleitung vorzubereiten.
 
-3
+###### Art. 16 Absprache über Zuständigkeiten
 
-132.11
-Bei der erstmaligen Wahl einer oder eines Stimmenzählenden in die
-Ratsleitung findet das geheime Verfahren statt.
-2
+<sup>1</sup> Zur Klärung der Zuständigkeiten zwischen Kommissionen sprechen sich die Präsidien ab.
 
-Die Ratssekretärin oder der Ratssekretär nimmt mit beratender Stimme
-an den Sitzungen der Ratsleitung teil.
-3
+<sup>2</sup> Bei Zuständigkeitskonflikten entscheidet die Ratsleitung.
 
-Art. 13
+# 3. Ratsdienste und Protokollführung
 
-Kommissionszusammensetzung und Stellvertretung
+###### Art. 17 Verhandlungsbericht
 
-Die Kommissionsgrösse beträgt in der Regel zwischen 7 bis 13 Mitgliedern, je nach der Bedeutung und dem Umfang des Beratungsgegenstands.
-1
+<sup>1</sup> Die Staatskanzlei veröffentlicht im Amtsblatt einen Kurzbericht über die Verhandlungen des Kantonsrats.
 
-Jede Fraktion ist gemäss dem Verteilschlüssel nach Fraktionsstärke in
-der Kommission vertreten. Die Geschlechter und die Gemeinden bzw.
-Regionen sollen nach Möglichkeit angemessen vertreten sein.
-2
+###### Art. 18 Kantonsratsprotokoll a. Inhalt
 
-Bei ständigen Kommissionen erfolgt die Nomination als verbindlicher
-Wahlvorschlag der Fraktionen, bei nichtständigen Kommissionen als unverbindlicher Wahlvorschlag. Die nichtständigen Kommissionen werden
-jeweils zu Beginn des Amtsjahres erneuert.
-3
+<sup>1</sup> Das Kantonsratsprotokoll enthält:
 
-Wenn ein Kommissionsmitglied über längere Zeit nicht an den Verhandlungen einer ständigen Kommission teilnehmen kann, reicht es seinen
-Rücktritt ein.
-4
+- a. die Namen der an- und abwesenden Ratsmitglieder,
+- b. die Bezeichnung der Beratungsgegenstände und -unterlagen,
+- c. die nach einer elektronischen Aufzeichnung verfassten Voten und die Anträge der Sprechenden,
+- d. \* die Ergebnisse der Abstimmungen und gefassten Entscheide des Rats, mit Angabe der Namen und des einzelnen Stimmverhaltens bei elektronischen Abstimmungen und bei Abstimmungen unter Namensaufruf.
 
-Eine Stellvertretung in nichtständigen Kommissionen ist nur ausnahmsweise bei Vorliegen eines ausserordentlichen Verhinderungsgrundes
-möglich, wenn die Fraktion sonst nicht vertreten wäre. Die Stellvertretung
-wird durch das Fraktionspräsidium an das Kommissionspräsidium gemeldet.
-5
+###### Art. 19 b. Aufzeichnung
 
-Art. 14
+<sup>1</sup> Die Verhandlungen des Kantonsrats werden elektronisch aufgezeichnet.
 
-Redaktionskommission
+<sup>2</sup> Die elektronische Aufzeichnung dient der Protokollierung. Sie wird zu archivischen Zwecken aufbewahrt und unterliegt nicht dem Gesetz über das Öffentlichkeitsprinzip. Die Ratsleitung kann in begründeten Fällen eine Abklärung oder Einsichtnahme gestatten. \*
 
-Die Redaktionskommission überprüft die Vorlagen in der Regel nach der
-ersten Lesung oder bei einmaliger Lesung, bevor sie dem Kantonsrat unterbreitet werden.
-1
+<sup>3</sup> Die Aufzeichnungen über Beratungen unter Ausschluss der Öffentlichkeit gemäss Art. 12 des Kantonsratsgesetzes sind nach der Protokollierung zu löschen.
 
-Sie kann der vorberatenden Kommission oder dem Kantonsrat bei Widersprüchen und bei Unklarheiten materielle Änderungen beantragen.
-2
+###### Art. 20 c. Auflage und Einsprache
 
-Sie kann beiziehen:
-a.
-das Präsidium der vorberatenden Kommission;
-b.
-Personen aus dem zuständigen Departement und der Staatskanzlei;
-c.
-aussenstehende Sprachsachverständige.
-3
+<sup>1</sup> Der Entwurf des Kantonsratsprotokolls wird in der Regel bis eine Woche vor der nächsten Sitzung im Extranet des Kantonsrats veröffentlicht und bei der Staatskanzlei zur Einsichtnahme durch die Ratsmitglieder aufgelegt.
 
-4
+<sup>2</sup> Die Mitglieder des Kantons- und des Regierungsrats sowie der Obergerichtspräsident oder die Obergerichtspräsidentin können bis zur übernächsten Kantonsratssitzung schriftlich Einsprache erheben.
 
-132.11
-Art. 15
+###### Art. 21 d. Genehmigung und Veröffentlichung
 
-Kantonsratsvorlagen
+<sup>1</sup> Die Ratsleitung entscheidet über Einsprachen und genehmigt das Kantonsratsprotokoll.
 
-Vorlagen, die nicht vom Regierungsrat ausgehen, sind durch eine Kommission oder durch die Ratsleitung vorzubereiten.
-1
+<sup>2</sup> Das genehmigte Kantonsratsprotokoll wird im Internet veröffentlicht und schriftlich bei der Staatskanzlei archiviert.
 
-Art. 16
+<sup>3</sup> Das Protokoll über die Beratungsgegenstände, welche unter Ausschluss der Öffentlichkeit behandelt worden sind, wird nicht veröffentlicht und gesondert archiviert.
 
-Absprache über Zuständigkeiten
+<sup>4</sup> Die Staatskanzlei erstellt auf Verlangen Auszüge aus dem Kantonsratsprotokoll. Wenn ein begründetes Interesse glaubhaft gemacht wird, kann die Staatskanzlei bereits Auszüge aus dem Protokollentwurf zur Verfügung stellen.
 
-Zur Klärung der Zuständigkeiten zwischen Kommissionen sprechen sich
-die Präsidien ab.
-1
+###### Art. 22 Kommissionsprotokolle a. Im Allgemeinen
 
-2
+<sup>1</sup> Über jede Kommissionssitzung wird ein Beschlussprotokoll geführt.
 
-Bei Zuständigkeitskonflikten entscheidet die Ratsleitung.
+<sup>2</sup> Das Kommissionsprotokoll enthält in der Regel die Namen der Antragstellenden, die Anträge und die Gründe, die zur Annahme oder Ablehnung geführt haben. Ein Mitglied kann verlangen, dass eine Minderheitsmeinung oder eine persönliche Erklärung zu Protokoll genommen wird.
 
-3. Ratsdienste und Protokollführung
-Art. 17
+<sup>3</sup> Die Kommission kann, insbesondere bei referendumspflichtigen Vorlagen, die Führung eines ausführlicheren Protokolls beschliessen.
 
-Verhandlungsbericht
+<sup>4</sup> Die Protokollführerin oder der Protokollführer legt den Protokollentwurf der Kommissionspräsidentin oder dem Kommissionspräsidenten innert einer Woche vor. Das Protokoll wird so rasch wie möglich zugestellt.
 
-Die Staatskanzlei veröffentlicht im Amtsblatt einen Kurzbericht über die
-Verhandlungen des Kantonsrats.
-1
+<sup>5</sup> Einwendungen von Kommissionsmitgliedern zum Protokoll sind bis zur nächsten Kommissionssitzung bzw. bis zur Kantonsratssitzung möglich. Ohne Einwendungen gilt das Protokoll als genehmigt.
 
-Art. 18
+###### Art. 23 b. Einsichtgabe
 
-Kantonsratsprotokoll
-a. Inhalt
+<sup>1</sup> Die Kommissionsprotokolle sind vertraulich. Sie werden, sofern die Kommission nicht anders beschliesst, zugestellt: \*
 
-Das Kantonsratsprotokoll enthält:
-a.
-die Namen der an- und abwesenden Ratsmitglieder,
-b.
-die Bezeichnung der Beratungsgegenstände und -unterlagen,
-c.
-die nach einer elektronischen Aufzeichnung verfassten Voten und
-die Anträge der Sprechenden,
-d.
-die Ergebnisse der Abstimmungen und gefassten Entscheide des
-Rats, mit Angabe der Namen bei Abstimmungen unter Namensaufruf.
-1
+- a. den Mitgliedern der vorberatenden Kommission;
+- b. dem zuständigen Departement;
+- c. den Fraktionspräsidien auf Verlangen;
+- d. der Staatskanzlei zuhanden der Gesetzesmaterialien und der Kantonsratsakten.
 
-Art. 19
-1
+<sup>2</sup> Nach Abschluss der Beratungen des Kantonsrats bzw. nach Abschluss der Kommissionsarbeit kann Dritten nach Massgabe des Gesetzes über das Öffentlichkeitsprinzip Einsicht in die amtlichen Dokumente der Kommissionen gewährt werden. Für die Rechtsanwendung können die Protokolle der vorberatenden Kommission zu einem Erlass veröffentlicht werden. \*
 
-b. Aufzeichnung
+<sup>3</sup> … \*
 
-Die Verhandlungen des Kantonsrats werden elektronisch aufgezeichnet.
+# 4. Verhandlungsordnung
 
-Die elektronische Aufzeichnung dient der Protokollierung. Sie wird zu archivischen Zwecken aufbewahrt und unterliegt nicht dem Gesetz über das
-Öffentlichkeitsprinzip. Die Ratsleitung kann in begründeten Fällen eine
-Abklärung oder Einsichtnahme gestatten. *
-2
+## 4.1. Kantonsratssitzungen
 
-Die Aufzeichnungen über Beratungen unter Ausschluss der Öffentlichkeit gemäss Art. 12 des Kantonsratsgesetzes sind nach der Protokollierung zu löschen.
-3
+###### Art. 24 Ort und Zeit, Präsenzkontrolle
 
-5
+<sup>1</sup> Der Kantonsrat versammelt sich ordentlicherweise im Rathaus in Sarnen. Die Ratsleitung kann ausnahmsweise einen andern Sitzungsort bestimmen.
 
-132.11
-Art. 20
+<sup>2</sup> Die Sitzungen beginnen in der Regel um 09.00 Uhr. Die Ratsleitung legt die Sitzungsgestaltung und die Sitzungsdauer, das Präsidium den Sitzungsablauf fest.
 
-c. Auflage und Einsprache
+<sup>3</sup> Der Landweibel führt die Präsenzkontrolle.
 
-Der Entwurf des Kantonsratsprotokolls wird in der Regel bis eine Woche
-vor der nächsten Sitzung im Extranet des Kantonsrats veröffentlicht und
-bei der Staatskanzlei zur Einsichtnahme durch die Ratsmitglieder aufgelegt.
-1
+###### Art. 25 Eröffnung und Geschäftsliste
 
-Die Mitglieder des Kantons- und des Regierungsrats sowie der Obergerichtspräsident oder die Obergerichtspräsidentin können bis zur übernächsten Kantonsratssitzung schriftlich Einsprache erheben.
-2
+<sup>1</sup> Die Ratspräsidentin oder der Ratspräsident eröffnet die Sitzung.
 
-Art. 21
+<sup>2</sup> Der Kantonsrat beschliesst über die Geschäftsliste. Er kann diese ändern, mit Ausnahme dringlicher parlamentarischer Vorstösse gemäss Art. 56 Abs. 2 des Kantonsratsgesetzes aber nicht ergänzen.
 
-d. Genehmigung und Veröffentlichung
+<sup>3</sup> Die Geschäfte werden einzeln beraten. Geschäfte und Vorstösse, welche den gleichen Gegenstand betreffen, können miteinander beraten werden.
 
-Die Ratsleitung entscheidet über Einsprachen und genehmigt das
-Kantonsratsprotokoll.
-1
+<sup>4</sup> Ausser den in der Geschäftsliste aufgeführten Geschäften sind nur Mitteilungen des Ratspräsidiums und ausnahmsweise, wenn das Ratspräsidium es gestattet, Erklärungen des Regierungsrats und der Fraktionen sowie persönliche Erklärungen gemäss Art. 5 Bst. e des Kantonsratsgesetzes gestattet.
 
-Das genehmigte Kantonsratsprotokoll wird im Internet veröffentlicht und
-schriftlich bei der Staatskanzlei archiviert.
-2
+###### Art. 25a \* Parlamentarische Vorstösse
 
-Das Protokoll über die Beratungsgegenstände, welche unter Ausschluss
-der Öffentlichkeit behandelt worden sind, wird nicht veröffentlicht und gesondert archiviert.
-3
+<sup>1</sup> Parlamentarische Vorstösse sind dem Ratspräsidium in der Regel während der Ratssitzung schriftlich und unterzeichnet einzureichen.
 
-Die Staatskanzlei erstellt auf Verlangen Auszüge aus dem Kantonsratsprotokoll. Wenn ein begründetes Interesse glaubhaft gemacht wird,
-kann die Staatskanzlei bereits Auszüge aus dem Protokollentwurf zur
-Verfügung stellen.
-4
+<sup>2</sup> Das Ratspräsidium gibt die neu eingereichten Vorstösse bekannt und leitet diese an den Regierungsrat zur Beantwortung weiter.
 
-Art. 22
-1
+<sup>3</sup> Eingereichte parlamentarische Vorstösse können nicht zurückgezogen werden.
 
-Kommissionsprotokolle
-a. Im Allgemeinen
+<sup>4</sup> Motionen und Postulate werden bei der Beratung vom erstunterzeichneten Ratsmitglied begründet. Die schriftliche Beantwortung kann vom zuständigen Mitglied des Regierungsrats erläutert werden.
 
-Über jede Kommissionssitzung wird ein Beschlussprotokoll geführt.
+###### Art. 26 Wortbegehren
 
-Das Kommissionsprotokoll enthält in der Regel die Namen der Antragstellenden, die Anträge und die Gründe, die zur Annahme oder Ablehnung geführt haben. Ein Mitglied kann verlangen, dass eine Minderheitsmeinung oder eine persönliche Erklärung zu Protokoll genommen wird.
-2
+<sup>1</sup> Wer zu einem in Beratung stehenden Geschäft sprechen will, hat sich bei der Ratspräsidentin oder dem Ratspräsidenten zu melden.
 
-Die Kommission kann, insbesondere bei referendumspflichtigen Vorlagen, die Führung eines ausführlicheren Protokolls beschliessen.
-3
+<sup>2</sup> Die Ratspräsidentin oder der Ratspräsident erteilt das Wort in der Reihenfolge der Anmeldungen; die Berichterstatterin oder der Berichterstatter der Kommission sowie das zuständige Regierungsmitglied hat den Vorrang; bei gleichzeitiger Anmeldung hat jenes Ratsmitglied den Vorzug, das zur Sache noch nicht gesprochen hat.
 
-Die Protokollführerin oder der Protokollführer legt den Protokollentwurf
-der Kommissionspräsidentin oder dem Kommissionspräsidenten innert einer Woche vor. Das Protokoll wird so rasch wie möglich zugestellt.
-4
+<sup>3</sup> Die Anredeformel lautet: "Herr Präsident, meine Damen und Herren" bzw. "Frau Präsidentin, meine Damen und Herren".
 
-Einwendungen von Kommissionsmitgliedern zum Protokoll sind bis zur
-nächsten Kommissionssitzung bzw. bis zur Kantonsratssitzung möglich.
-Ohne Einwendungen gilt das Protokoll als genehmigt.
-5
+<sup>4</sup> Das Wort ist ausserhalb der Reihenfolge zu erteilen, wenn auf eine persönliche Bemerkung geantwortet, ein Irrtum über Tatsachen berichtigt oder ein Ordnungsantrag gestellt werden will.
 
-6
+<sup>5</sup> Will ausnahmsweise die Ratspräsidentin oder der Ratspräsident in die Beratung sachlich eingreifen, so hat sie oder er den Vorsitz an das Vizepräsidium abzutreten und die gleichen Förmlichkeiten zu beachten wie ein Mitglied.
 
-132.11
-Art. 23
+###### Art. 27 Ordnungsruf
 
-b. Einsichtgabe
+<sup>1</sup> Wer sich vom Gegenstand der Beratung entfernt oder den parlamentarischen Anstand verletzt, wird von der Ratspräsidentin oder vom Ratspräsidenten zur Ordnung gerufen.
 
-Die Kommissionsprotokolle sind vertraulich. Sie werden, sofern die
-Kommission nicht anders beschliesst, zugestellt: *
-a.
-den Mitgliedern der vorberatenden Kommission;
-b.
-dem zuständigen Departement;
-c.
-den Fraktionspräsidien auf Verlangen;
-d.
-der Staatskanzlei zuhanden der Gesetzesmaterialien und der
-Kantonsratsakten.
-1
+<sup>2</sup> Die Ratspräsidentin oder der Ratspräsident entzieht einem Ratsmitglied das Wort, wenn dieses die parlamentarische Ordnung fortgesetzt beeinträchtigt.
 
-Nach Abschluss der Beratungen des Kantonsrats bzw. nach Abschluss
-der Kommissionsarbeit kann Dritten nach Massgabe des Gesetzes über
-das Öffentlichkeitsprinzip Einsicht in die amtlichen Dokumente der Kommissionen gewährt werden. Für die Rechtsanwendung können die Protokolle der vorberatenden Kommission zu einem Erlass veröffentlicht werden. *
-2
+<sup>3</sup> Erhebt die Rednerin oder der Redner Einsprache gegen den Wortentzug, so entscheidet der Kantonsrat ohne weitere Beratung.
 
-3
+###### Art. 28 Antragsrecht
 
-…*
+<sup>1</sup> Jedes Ratsmitglied[^2] hat das Recht, zu einer Sachvorlage insbesondere Nichteintretens-, Rückweisungs-, Alternativ-, Ordnungs-, Streichungs- oder Rückkommensanträge zu stellen.
 
-4. Verhandlungsordnung
-4.1. Kantonsratssitzungen
-Art. 24
+<sup>2</sup> Anträge auf Änderung des Wortlauts von Vorlagen oder Anmerkungen sind der Ratspräsidentin oder dem Ratspräsidenten in der Regel schriftlich einzureichen.
 
-Ort und Zeit, Präsenzkontrolle
+<sup>3</sup> Über Anträge auf Behandlung von Verfassungs- und Gesetzesartikeln, die erst in zweiter Lesung eingebracht werden, darf erst abgestimmt werden, wenn die zuständige Kommission und der Regierungsrat dazu Stellung genommen haben.
 
-Der Kantonsrat versammelt sich ordentlicherweise im Rathaus in Sarnen. Die Ratsleitung kann ausnahmsweise einen andern Sitzungsort bestimmen.
-1
+<sup>4</sup> Anträge gemäss Absatz 3 müssen spätestens zehn Tage vor der Kantonsratssitzung dem Ratssekretariat schriftlich vorliegen. Ist die rechtzeitige Einreichung strittig, so entscheidet die Ratsleitung über die Zulassung des Antrags. \*
 
-Die Sitzungen beginnen in der Regel um 09.00 Uhr. Die Ratsleitung legt
-die Sitzungsgestaltung und die Sitzungsdauer, das Präsidium den Sitzungsablauf fest.
-2
+###### Art. 29 Ordnungsanträge
 
-3
+<sup>1</sup> Anträge, die das Verfahren betreffen, sind Ordnungsanträge.
 
-Der Landweibel führt die Präsenzkontrolle.
+<sup>2</sup> Ist ein Ordnungsantrag gestellt, so wird die Beratung über den Behandlungsgegenstand unterbrochen. Sie wird erst nach Diskussion und Beschlussfassung über den Ordnungsantrag wieder aufgenommen.
 
-Art. 25
-1
+###### Art. 30 Eintreten
 
-Eröffnung und Geschäftsliste
+<sup>1</sup> Der Kantonsrat berät zunächst darüber, ob er auf eine Vorlage eintreten will.
 
-Die Ratspräsidentin oder der Ratspräsident eröffnet die Sitzung.
+<sup>2</sup> Es können nur Anträge auf Eintreten oder Nichteintreten gestellt werden.
 
-Der Kantonsrat beschliesst über die Geschäftsliste. Er kann diese ändern, mit Ausnahme dringlicher parlamentarischer Vorstösse gemäss
-Art. 56 Abs. 2 des Kantonsratsgesetzes aber nicht ergänzen.
-2
+<sup>3</sup> Wird kein anderer Antrag gestellt, so ist Eintreten beschlossen.
 
-7
+<sup>4</sup> Tritt der Kantonsrat auf ein Geschäft nicht ein, so gilt das Geschäft als erledigt und wird von der Geschäftsliste gestrichen.
 
-132.11
-Die Geschäfte werden einzeln beraten. Geschäfte und Vorstösse, welche den gleichen Gegenstand betreffen, können miteinander beraten werden.
-3
+<sup>5</sup> Eintreten ist obligatorisch bei Wahlen, Volksbegehren, Voranschlägen, Nachtragskrediten, Geschäftsberichten und Rechnungen. \*
 
-Ausser den in der Geschäftsliste aufgeführten Geschäften sind nur Mitteilungen des Ratspräsidiums und ausnahmsweise, wenn das Ratspräsidium es gestattet, Erklärungen des Regierungsrats und der Fraktionen
-sowie persönliche Erklärungen gemäss Art. 5 Bst. e des Kantonsratsgesetzes gestattet.
-4
+<sup>6</sup> In der Eintretensdebatte kann jedes Ratsmitglied mit Ausnahme der Berichterstatterin oder des Berichterstatters der Kommission nur einmal das Wort ergreifen. \*
 
-Art. 25a *
+###### Art. 31 Einzelberatung
 
-Parlamentarische Vorstösse
+<sup>1</sup> Ist Eintreten beschlossen, so erfolgt die abschnittsweise oder gesamthafte Einzelberatung der Vorlage. Beratungsgrundlage bildet die Fassung gemäss den Anträgen der vorberatenden Kommission.
 
-Parlamentarische Vorstösse sind dem Ratspräsidium in der Regel während der Ratssitzung schriftlich und unterzeichnet einzureichen.
-1
+<sup>2</sup> Es können bei Vorlagen Anträge auf Änderungen oder Ergänzungen, bei Berichten einzelne Anmerkungen beschlossen werden.
 
-Das Ratspräsidium gibt die neu eingereichten Vorstösse bekannt und
-leitet diese an den Regierungsrat zur Beantwortung weiter.
-2
+###### Art. 32 Rückweisung
 
-Eingereichte parlamentarische Vorstösse können nicht zurückgezogen
-werden.
-3
+<sup>1</sup> Nach dem Eintretensbeschluss oder während der Einzelberatung kann der Kantonsrat die ganze Vorlage oder einzelne Artikel sowie Teile einer Vorlage oder eines Berichts an die Kommission oder den Regierungsrat zurückweisen.
 
-Motionen und Postulate werden bei der Beratung vom erstunterzeichneten Ratsmitglied begründet. Die schriftliche Beantwortung kann vom zuständigen Mitglied des Regierungsrats erläutert werden.
-4
+<sup>2</sup> Bei Anträgen auf Rückweisung einer Vorlage oder eines Berichts ist anzugeben, in welchem Sinne die Überarbeitung oder Neuprüfung geschehen soll.
 
-Art. 26
+###### Art. 33 Rückkommen
 
-Wortbegehren
+<sup>1</sup> Nach Schluss der Einzelberatung kann jedes Ratsmitglied beantragen, auf bestimmte Artikel oder Teile einer Vorlage oder eines Berichts zurückzukommen.
 
-Wer zu einem in Beratung stehenden Geschäft sprechen will, hat sich
-bei der Ratspräsidentin oder dem Ratspräsidenten zu melden.
-1
+<sup>2</sup> Der Rückkommensantrag oder ein Gegenantrag ist kurz zu begründen. Der Kantonsrat entscheidet ohne weitere Diskussion.
 
-Die Ratspräsidentin oder der Ratspräsident erteilt das Wort in der Reihenfolge der Anmeldungen; die Berichterstatterin oder der Berichterstatter
-der Kommission sowie das zuständige Regierungsmitglied hat den Vorrang; bei gleichzeitiger Anmeldung hat jenes Ratsmitglied den Vorzug,
-das zur Sache noch nicht gesprochen hat.
-2
+<sup>3</sup> Wird der Antrag angenommen, so findet nachher eine Einzelberatung über den betreffenden Gegenstand statt.
 
-Die Anredeformel lautet: "Herr Präsident, meine Damen und Herren"
-bzw. "Frau Präsidentin, meine Damen und Herren".
-3
+###### Art. 34 Schluss der Beratung
 
-Das Wort ist ausserhalb der Reihenfolge zu erteilen, wenn auf eine persönliche Bemerkung geantwortet, ein Irrtum über Tatsachen berichtigt
-oder ein Ordnungsantrag gestellt werden will.
-4
+<sup>1</sup> Wird Schluss der Beratungen beantragt, bevor alle angemeldeten Rednerinnen und Redner gesprochen haben, so ist über diesen Antrag ohne weitere Diskussion abzustimmen. Erhält er die Mehrheit, haben noch die Antragstellenden in der Reihenfolge ihrer gestellten Anträge sowie die Berichterstatterin oder der Berichterstatter der Kommission das Wort.
 
-Will ausnahmsweise die Ratspräsidentin oder der Ratspräsident in die
-Beratung sachlich eingreifen, so hat sie oder er den Vorsitz an das Vizepräsidium abzutreten und die gleichen Förmlichkeiten zu beachten wie ein
-Mitglied.
-5
+<sup>2</sup> Wird das Wort nicht mehr verlangt, so schliesst die Ratspräsidentin oder der Ratspräsident die Beratung.
 
-8
+## 4.2. Kommissionssitzungen
 
-132.11
-Art. 27
+###### Art. 35 Einberufung
 
-Ordnungsruf
+<sup>1</sup> Die Ratsleitung bestellt im Rahmen der Geschäftsplanung frühzeitig die vorberatenden Kommissionen. Bei Geschäften von untergeordneter Bedeutung kann sie auf die Einsetzung einer Kommission verzichten.
 
-Wer sich vom Gegenstand der Beratung entfernt oder den parlamentarischen Anstand verletzt, wird von der Ratspräsidentin oder vom Ratspräsidenten zur Ordnung gerufen.
-1
+<sup>2</sup> Die Präsidentin oder der Präsident der Kommission setzt in Absprache mit dem zuständigen Departement Ort und Zeit der Kommissionssitzung fest.
 
-Die Ratspräsidentin oder der Ratspräsident entzieht einem Ratsmitglied
-das Wort, wenn dieses die parlamentarische Ordnung fortgesetzt beeinträchtigt.
-2
+<sup>3</sup> In der Regel stellt die Staatskanzlei im Auftrag der Präsidentin oder des Präsidenten der Kommission die Einladung zu.
 
-Erhebt die Rednerin oder der Redner Einsprache gegen den Wortentzug, so entscheidet der Kantonsrat ohne weitere Beratung.
-3
+###### Art. 36 Ausstand
 
-Art. 28
+<sup>1</sup> Die Ausstandsbestimmungen für den Kantonsrat gelten auch für die Kommissionen.
 
-Antragsrecht
+<sup>2</sup> In streitigen Fällen entscheidet die Kommission.
 
-Jedes Ratsmitglied2) hat das Recht, zu einer Sachvorlage insbesondere
-Nichteintretens-, Rückweisungs-, Alternativ-, Ordnungs-, Streichungsoder Rückkommensanträge zu stellen.
-1
+###### Art. 37 Beratungen
 
-Anträge auf Änderung des Wortlauts von Vorlagen oder Anmerkungen
-sind der Ratspräsidentin oder dem Ratspräsidenten in der Regel schriftlich einzureichen.
-2
+<sup>1</sup> Die Kommissionen bestimmen ihre Verhandlungsordnung selber. Verzichtet die Kommission auf eine eigene Ordnung, so gelten sachgemäss die Bestimmungen des Kantonsrats.
 
-Über Anträge auf Behandlung von Verfassungs- und Gesetzesartikeln,
-die erst in zweiter Lesung eingebracht werden, darf erst abgestimmt werden, wenn die zuständige Kommission und der Regierungsrat dazu Stellung genommen haben.
-3
+###### Art. 38 Abstimmungen
 
-Anträge gemäss Absatz 3 müssen spätestens zehn Tage vor der
-Kantonsratssitzung dem Ratssekretariat schriftlich vorliegen. Ist die rechtzeitige Einreichung strittig, so entscheidet die Ratsleitung über die Zulassung des Antrags. *
-4
+<sup>1</sup> Um beschlussfähig zu sein, ist die Anwesenheit der Mehrheit der Kommissionsmitglieder erforderlich.
 
-Art. 29
-1
+<sup>2</sup> Die Präsidentin oder der Präsident der Kommission stimmt mit und gibt bei Stimmengleichheit den Stichentscheid.
 
-Ordnungsanträge
+<sup>3</sup> Die Kommission kann auf Antrag ihrer Präsidentin oder ihres Präsidenten ausnahmsweise einen Zirkulationsbeschluss fällen. Der Antrag ist den Kommissionsmitgliedern zur Stellungnahme innert angemessener Frist zu unterbreiten. Er gilt als angenommen, wenn kein Mitglied Einwendungen erhebt.
 
-Anträge, die das Verfahren betreffen, sind Ordnungsanträge.
+###### Art. 39 Berichterstattung
 
-Ist ein Ordnungsantrag gestellt, so wird die Beratung über den Behandlungsgegenstand unterbrochen. Sie wird erst nach Diskussion und Beschlussfassung über den Ordnungsantrag wieder aufgenommen.
-2
+<sup>1</sup> Die Präsidentin oder der Präsident der Kommission erstattet im Ratsplenum Bericht über die Beratungen, die Anträge und die Minderheitsanträge. Die Kommission kann ein anderes Kommissionsmitglied mit der Berichterstattung beauftragen.
 
-2)
+<sup>2</sup> Die Kommission kann die mündliche Berichterstattung durch einen schriftlichen Bericht ergänzen. Änderungs- und Ergänzungsanträge an den Kantonsrat sind schriftlich zu stellen.
 
-Die Mitglieder des Regierungsrates nehmen an den Verhandlungen des Kantonsrates mit beratender Stimme und Antragsrecht teil (Art. 67 Abs. 3 Kantonsverfassung;
-GDB 101.0)
-9
+<sup>3</sup> Die schriftlichen Berichte und Anträge sind in der Regel zehn Tage vor der Sitzung über die Staatskanzlei den Ratsmitgliedern zuzustellen.
 
-132.11
-Art. 30
+# 5. Abstimmungen
 
-Eintreten
+###### Art. 40 Abstimmungsfrage
 
-Der Kantonsrat berät zunächst darüber, ob er auf eine Vorlage eintreten
-will.
-1
+<sup>1</sup> Vor der Abstimmung bezeichnet die Ratspräsidentin oder der Ratspräsident die Anträge und macht Vorschläge zum Abstimmungsverfahren.
 
-2
+<sup>2</sup> Allfällige Einwendungen gegen diese Vorschläge entscheidet der Kantonsrat vor Beginn der Abstimmung.
 
-Es können nur Anträge auf Eintreten oder Nichteintreten gestellt werden.
+###### Art. 41 Reihenfolge
 
-3
+<sup>1</sup> Die Ratspräsidentin oder der Ratspräsident stellt zunächst fest, welche Anträge als Hauptanträge und welche als Abänderungs- bzw. Unterabänderungsanträge gelten.
 
-Wird kein anderer Antrag gestellt, so ist Eintreten beschlossen.
+<sup>2</sup> Unterabänderungsanträge kommen vor den Abänderungsanträgen, diese vor den Hauptanträgen zur Abstimmung. Näherliegende Zahlen werden einander zuerst gegenübergestellt. Über den Antrag der Kommission wird im Rahmen dieser Regeln am Schluss abgestimmt. In Ausnahmefällen können unbereinigte Hauptanträge in Grundsatzabstimmungen gegenübergestellt werden.
 
-Tritt der Kantonsrat auf ein Geschäft nicht ein, so gilt das Geschäft als
-erledigt und wird von der Geschäftsliste gestrichen.
-4
+<sup>3</sup> Sind mehr als zwei Hauptanträge gestellt worden, so werden zuerst in eventueller Abstimmung hintereinander die Anträge einzelner Ratsmitglieder, der Antrag des Regierungsrats und die Anträge der Kommissionsminderheit einander gegenübergestellt. Das Ergebnis aus der letzten Abstimmung wird dem Antrag der Kommissionsmehrheit gegenübergestellt.
 
-Eintreten ist obligatorisch bei Wahlen, Volksbegehren, Voranschlägen,
-Nachtragskrediten, Geschäftsberichten und Rechnungen. *
-5
+###### Art. 42 Getrennte Abstimmung
 
-In der Eintretensdebatte kann jedes Ratsmitglied mit Ausnahme der Berichterstatterin oder des Berichterstatters der Kommission nur einmal das
-Wort ergreifen. *
-6
+<sup>1</sup> Über teilbare Abstimmungsfragen wird auf Antrag getrennt abgestimmt.
 
-Art. 31
+###### Art. 43 Schlussabstimmung
 
-Einzelberatung
+<sup>1</sup> Besteht eine Vorlage aus mehreren Artikeln oder Teilen, so findet am Ende der Beratungen eine Schlussabstimmung statt.
 
-Ist Eintreten beschlossen, so erfolgt die abschnittsweise oder gesamthafte Einzelberatung der Vorlage. Beratungsgrundlage bildet die Fassung
-gemäss den Anträgen der vorberatenden Kommission.
-1
+<sup>2</sup> Bei zweimaliger Beratung findet die Schlussabstimmung erst nach der zweiten Beratung statt.
 
-Es können bei Vorlagen Anträge auf Änderungen oder Ergänzungen, bei
-Berichten einzelne Anmerkungen beschlossen werden.
-2
+###### Art. 44 Stimmabgabe
 
-Art. 32
+<sup>1</sup> Die Stimmabgabe erfolgt in der Regel elektronisch. Ist das elektronische Abstimmungssystem nicht verfügbar, erfolgt die Stimmabgabe durch Handaufheben. \*
 
-Rückweisung
+<sup>1a</sup> Der Rat kann mit einfachem Mehr die Stimmabgabe durch Handaufheben oder geheime schriftliche Abstimmung beschliessen. \*
 
-Nach dem Eintretensbeschluss oder während der Einzelberatung kann
-der Kantonsrat die ganze Vorlage oder einzelne Artikel sowie Teile einer
-Vorlage oder eines Berichts an die Kommission oder den Regierungsrat
-zurückweisen.
-1
+<sup>2</sup> Ist das Ergebnis bei der Stimmabgabe durch Handaufheben offenkundig, so kann auf die Ermittlung der Stimmenzahlen verzichtet werden, wenn nicht ein Ratsmitglied die Zählung verlangt. \*
 
-Bei Anträgen auf Rückweisung einer Vorlage oder eines Berichts ist anzugeben, in welchem Sinne die Überarbeitung oder Neuprüfung geschehen soll.
-2
+<sup>2a</sup> Bei der Zählung der Stimmen werden das Mehr, das Gegenmehr und auch die Enthaltungen bekannt gegeben. Bei Schlussabstimmungen findet immer eine Zählung statt. \*
 
-Art. 33
+<sup>3</sup> Über unbestrittene Anträge wird nicht abgestimmt.
 
-Rückkommen
+<sup>4</sup> Ein Drittel der anwesenden Ratsmitglieder kann verlangen, dass eine Abstimmung unter Namensaufruf durchgeführt wird. \*
 
-Nach Schluss der Einzelberatung kann jedes Ratsmitglied beantragen,
-auf bestimmte Artikel oder Teile einer Vorlage oder eines Berichts zurückzukommen.
-1
+###### Art. 45 Ergebnis
 
-Der Rückkommensantrag oder ein Gegenantrag ist kurz zu begründen.
-Der Kantonsrat entscheidet ohne weitere Diskussion.
-2
+<sup>1</sup> Für einen gültigen Beschluss ist, wo ein Gesetz oder diese Geschäftsordnung nicht ausdrücklich eine andere Mehrheit vorsehen, die Mehrheit der Stimmenden erforderlich.
 
-10
+<sup>2</sup> Die Ratspräsidentin oder der Ratspräsident stimmt bei offenen Abstimmungen nicht mit. Bei Stimmengleichheit nach zweimaliger Abstimmung fällt der Ratspräsidentin oder dem Ratspräsidenten der Stichentscheid zu. Dieser kann begründet werden.
 
-132.11
-Wird der Antrag angenommen, so findet nachher eine Einzelberatung
-über den betreffenden Gegenstand statt.
-3
+<sup>3</sup> Die Ratspräsidentin oder der Ratspräsident stimmt bei geheimen Abstimmungen mit. Bei Stimmengleichheit gilt der Antrag als abgelehnt.
 
-Art. 34
+# 6. Wahlen
 
-Schluss der Beratung
+## 6.1. Allgemeine Bestimmungen
 
-Wird Schluss der Beratungen beantragt, bevor alle angemeldeten Rednerinnen und Redner gesprochen haben, so ist über diesen Antrag ohne
-weitere Diskussion abzustimmen. Erhält er die Mehrheit, haben noch die
-Antragstellenden in der Reihenfolge ihrer gestellten Anträge sowie die Berichterstatterin oder der Berichterstatter der Kommission das Wort.
-1
+###### Art. 46 Wahlart
 
-Wird das Wort nicht mehr verlangt, so schliesst die Ratspräsidentin oder
-der Ratspräsident die Beratung.
-2
+<sup>1</sup> Die Wahlen werden offen durchgeführt, sofern nicht die geltende Gesetzgebung oder ein Drittel der anwesenden Ratsmitglieder geheime Wahl verlangen.
 
-4.2. Kommissionssitzungen
-Art. 35
+###### Art. 47 Wahlvorschläge
 
-Einberufung
+<sup>1</sup> Die Fraktionen unterbreiten dem Kantonsrat Wahlvorschläge. Diese werden in der Regel bis zum Sitzungsbeginn schriftlich ausgeteilt.
 
-Die Ratsleitung bestellt im Rahmen der Geschäftsplanung frühzeitig die
-vorberatenden Kommissionen. Bei Geschäften von untergeordneter Bedeutung kann sie auf die Einsetzung einer Kommission verzichten.
-1
+<sup>2</sup> Bei Wahlen, bei denen von den Bewerbenden die Erfüllung besonderer Wählbarkeitsvoraussetzungen verlangt wird, führt die zuständige Behörde das Vorverfahren durch und stellt dem Kantonsrat Antrag.
 
-Die Präsidentin oder der Präsident der Kommission setzt in Absprache
-mit dem zuständigen Departement Ort und Zeit der Kommissionssitzung
-fest.
-2
+<sup>3</sup> Das Vorschlagsrecht bleibt jedem Ratsmitglied bis zum Beginn der Wahl gewahrt.
 
-In der Regel stellt die Staatskanzlei im Auftrag der Präsidentin oder des
-Präsidenten der Kommission die Einladung zu.
-3
+###### Art. 48 Bekanntgabe des Ergebnisses
 
-Art. 36
+<sup>1</sup> Die Ratspräsidentin oder der Ratspräsident eröffnet dem Kantonsrat das Ergebnis der Wahl.
 
-Ausstand
+<sup>2</sup> Formfehler sind sofort nach Bekanntgabe des Ergebnisses geltend zu machen. Der Kantonsrat entscheidet über angefochtene Wahlen.
 
-Die Ausstandsbestimmungen für den Kantonsrat gelten auch für die
-Kommissionen.
-1
+## 6.2. Offene Wahlen
 
-2
+###### Art. 49 Erforderliche Mehrheit
 
-In streitigen Fällen entscheidet die Kommission.
+<sup>1</sup> Gewählt ist, wer die absolute Mehrheit der gültigen Stimmen auf sich vereinigt.
 
-Art. 37
+###### Art. 50 Einzelwahl
 
-Beratungen
+<sup>1</sup> Die Wahlvorschläge werden von der Ratspräsidentin oder vom Ratspräsidenten in der Reihenfolge, wie sie eingegangen sind, einzeln in die Wahl gebracht.
 
-Die Kommissionen bestimmen ihre Verhandlungsordnung selber. Verzichtet die Kommission auf eine eigene Ordnung, so gelten sachgemäss
-die Bestimmungen des Kantonsrats.
-1
+<sup>2</sup> Wird nur eine Bewerberin oder ein Bewerber vorgeschlagen und kein Antrag auf Nichtwahl gestellt, so erfolgt ohne Abstimmung die Gewählterklärung.
 
-11
+<sup>3</sup> Stehen sich in einer Wahl drei oder mehr Vorgeschlagene gegenüber, so fällt bei jedem Wahlgang, solange keine Bewerberin oder kein Bewerber das absolute Mehr erreicht, jene Person aus der Wahl, die am wenigsten Stimmen auf sich vereinigt. Bei Gleichheit der Stimmen entscheidet das Los darüber, wer aus der Wahl fällt.
 
-132.11
-Art. 38
+<sup>4</sup> Erreicht keine Bewerberin oder kein Bewerber das absolute Mehr, so ist die Wahl nicht zustande gekommen. \*
 
-Abstimmungen
+###### Art. 51 Gesamthafte Wahlen
 
-Um beschlussfähig zu sein, ist die Anwesenheit der Mehrheit der Kommissionsmitglieder erforderlich.
-1
+<sup>1</sup> Behörden und Kommissionen werden gesamthaft gewählt, wenn die Gesamtzahl der Vorgeschlagenen die Zahl der zu besetzenden Mandate nicht überschreitet und sofern der Rat nicht Einzelwahl beschliesst.
 
-Die Präsidentin oder der Präsident der Kommission stimmt mit und gibt
-bei Stimmengleichheit den Stichentscheid.
-2
+## 6.3. Geheime Wahlen
 
-Die Kommission kann auf Antrag ihrer Präsidentin oder ihres Präsidenten ausnahmsweise einen Zirkulationsbeschluss fällen. Der Antrag ist den
-Kommissionsmitgliedern zur Stellungnahme innert angemessener Frist zu
-unterbreiten. Er gilt als angenommen, wenn kein Mitglied Einwendungen
-erhebt.
-3
+###### Art. 52 Wahlzettel
 
-Art. 39
+<sup>1</sup> Das Ratssekretariat bereitet die Wahlzettel vor.
 
-Berichterstattung
+<sup>2</sup> Die Stimmenzählenden übergeben den an ihrem Platz anwesenden Mitgliedern den Wahlzettel. Die Ratspräsidentin oder der Ratspräsident stimmt bei geheimen Wahlen mit.
 
-Die Präsidentin oder der Präsident der Kommission erstattet im Ratsplenum Bericht über die Beratungen, die Anträge und die Minderheitsanträge. Die Kommission kann ein anderes Kommissionsmitglied mit der Berichterstattung beauftragen.
-1
+<sup>3</sup> Wahlzettel sind ungültig, wenn sie:
 
-Die Kommission kann die mündliche Berichterstattung durch einen
-schriftlichen Bericht ergänzen. Änderungs- und Ergänzungsanträge an
-den Kantonsrat sind schriftlich zu stellen.
-2
+- a. unleserlich oder missverständlich sind;
+- b. bei Einzelwahlen eine nicht wählbare bzw. nicht vorgeschlagene Person nennen.
 
-Die schriftlichen Berichte und Anträge sind in der Regel zehn Tage vor
-der Sitzung über die Staatskanzlei den Ratsmitgliedern zuzustellen.
-3
+<sup>4</sup> Bei gesamthaften Wahlen werden die nicht wählbaren bzw. nicht vorgeschlagenen Personen auf dem Wahlzettel gestrichen.
 
-5. Abstimmungen
-Art. 40
+<sup>5</sup> Über die Gültigkeit eines Wahlzettels entscheidet das Wahlbüro.
 
-Abstimmungsfrage
+<sup>6</sup> Die eingesammelten Wahlzettel sind bis zur Genehmigung des Protokolls aufzubewahren und nachher zu vernichten.
 
-Vor der Abstimmung bezeichnet die Ratspräsidentin oder der Ratspräsident die Anträge und macht Vorschläge zum Abstimmungsverfahren.
-1
+###### Art. 53 Einzelwahlen
 
-Allfällige Einwendungen gegen diese Vorschläge entscheidet der
-Kantonsrat vor Beginn der Abstimmung.
-2
+<sup>1</sup> Gewählt ist, wer die absolute Mehrheit der gültigen Stimmen auf sich vereinigt.
 
-Art. 41
+<sup>2</sup> Für die Berechnung des absoluten Mehrs werden bei Einzelwahlen die leeren Wahlzettel, nicht aber die ungültigen Wahlzettel, mitgerechnet.
 
-Reihenfolge
+<sup>3</sup> Hat im ersten Wahlgang niemand das absolute Mehr erreicht, so finden weitere Wahlgänge statt. \*
 
-Die Ratspräsidentin oder der Ratspräsident stellt zunächst fest, welche
-Anträge als Hauptanträge und welche als Abänderungs- bzw. Unterabänderungsanträge gelten.
-1
+<sup>4</sup> Stehen für ein Mandat drei oder mehr Bewerberinnen oder Bewerber in der Wahl, so fällt bei jedem Wahlgang, solange niemand das absolute Mehr erreicht, jene Bewerberin oder jener Bewerber aus der Wahl, die oder der am wenigsten Stimmen auf sich vereinigt. Bei Gleichheit der Stimmen entscheidet das Los darüber, wer aus der Wahl fällt. \*
 
-12
+<sup>5</sup> Erreicht keine Bewerberin oder kein Bewerber das absolute Mehr, so ist die Wahl nicht zustande gekommen.
 
-132.11
-Unterabänderungsanträge kommen vor den Abänderungsanträgen, diese vor den Hauptanträgen zur Abstimmung. Näherliegende Zahlen werden einander zuerst gegenübergestellt. Über den Antrag der Kommission
-wird im Rahmen dieser Regeln am Schluss abgestimmt. In Ausnahmefällen können unbereinigte Hauptanträge in Grundsatzabstimmungen gegenübergestellt werden.
-2
+###### Art. 54 Gesamthafte Wahlen
 
-Sind mehr als zwei Hauptanträge gestellt worden, so werden zuerst in
-eventueller Abstimmung hintereinander die Anträge einzelner Ratsmitglieder, der Antrag des Regierungsrats und die Anträge der Kommissionsminderheit einander gegenübergestellt. Das Ergebnis aus der letzten Abstimmung wird dem Antrag der Kommissionsmehrheit gegenübergestellt.
-3
+<sup>1</sup> Die Erneuerungswahlen von Behörden und Kommissionen werden gesamthaft (als Listenwahlen) durchgeführt, wenn der Rat nicht anders beschliesst.
 
-Art. 42
-1
+<sup>2</sup> Es finden höchstens zwei Wahlgänge statt. Für das Zustandekommen einer Wahl ist im ersten Wahlgang das absolute Mehr, im zweiten Wahlgang das relative Mehr erforderlich.
 
-Getrennte Abstimmung
+<sup>3</sup> Das absolute Mehr wird nach der Zahl der Wahlzettel ermittelt, welche wenigstens einen gültigen Namen enthalten.
 
-Über teilbare Abstimmungsfragen wird auf Antrag getrennt abgestimmt.
+<sup>4</sup> Erreichen mehr Personen, als zu wählen sind, das absolute Mehr, so fallen die Bewerberinnen oder Bewerber mit der geringsten Stimmenzahl aus der Wahl. Bei Stimmengleichheit zieht die Ratspräsidentin oder der Ratspräsident das Los.
 
-Art. 43
+# 7. Schlussbestimmungen
 
-Schlussabstimmung
+###### Art. 55 Inkrafttreten
 
-Besteht eine Vorlage aus mehreren Artikeln oder Teilen, so findet am
-Ende der Beratungen eine Schlussabstimmung statt.
-1
+<sup>1</sup> Diese Geschäftsordnung tritt zusammen mit dem Kantonsratsgesetz vom 21. April 2005 in Kraft.[^3]
 
-Bei zweimaliger Beratung findet die Schlussabstimmung erst nach der
-zweiten Beratung statt.
-2
+**Informationen zum Erlass**
 
-Art. 44
-
-Stimmabgabe
-
-Die Stimmabgabe erfolgt durch Handaufheben. Der Rat kann geheime
-schriftliche Abstimmung beschliessen.
-1
-
-Ist das Ergebnis offenkundig, so kann auf die Ermittlung der Stimmenzahlen verzichtet werden, wenn nicht ein Ratsmitglied die Zählung oder
-die Feststellung des Gegenmehrs verlangt. Bei Schlussabstimmungen findet immer eine Zählung statt; dabei werden auch die Enthaltungen bekannt gegeben.
-2
-
-3
-
-Über unbestrittene Anträge wird nicht abgestimmt.
-
-Ein Drittel der anwesenden Ratsmitglieder kann verlangen, dass sowohl
-die Stimmen als auch die Enthaltungen bekannt gegeben werden oder
-dass eine Abstimmung unter Namensaufruf durchgeführt wird.
-4
-
-13
-
-132.11
-Art. 45
-
-Ergebnis
-
-Für einen gültigen Beschluss ist, wo ein Gesetz oder diese Geschäftsordnung nicht ausdrücklich eine andere Mehrheit vorsehen, die Mehrheit
-der Stimmenden erforderlich.
-1
-
-Die Ratspräsidentin oder der Ratspräsident stimmt bei offenen Abstimmungen nicht mit. Bei Stimmengleichheit nach zweimaliger Abstimmung
-fällt der Ratspräsidentin oder dem Ratspräsidenten der Stichentscheid zu.
-Dieser kann begründet werden.
-2
-
-Die Ratspräsidentin oder der Ratspräsident stimmt bei geheimen Abstimmungen mit. Bei Stimmengleichheit gilt der Antrag als abgelehnt.
-3
-
-6. Wahlen
-6.1. Allgemeine Bestimmungen
-Art. 46
-
-Wahlart
-
-Die Wahlen werden offen durchgeführt, sofern nicht die geltende Gesetzgebung oder ein Drittel der anwesenden Ratsmitglieder geheime
-Wahl verlangen.
-1
-
-Art. 47
-
-Wahlvorschläge
-
-Die Fraktionen unterbreiten dem Kantonsrat Wahlvorschläge. Diese werden in der Regel bis zum Sitzungsbeginn schriftlich ausgeteilt.
-1
-
-Bei Wahlen, bei denen von den Bewerbenden die Erfüllung besonderer
-Wählbarkeitsvoraussetzungen verlangt wird, führt die zuständige Behörde
-das Vorverfahren durch und stellt dem Kantonsrat Antrag.
-2
-
-Das Vorschlagsrecht bleibt jedem Ratsmitglied bis zum Beginn der Wahl
-gewahrt.
-3
-
-Art. 48
-
-Bekanntgabe des Ergebnisses
-
-Die Ratspräsidentin oder der Ratspräsident eröffnet dem Kantonsrat das
-Ergebnis der Wahl.
-1
-
-Formfehler sind sofort nach Bekanntgabe des Ergebnisses geltend zu
-machen. Der Kantonsrat entscheidet über angefochtene Wahlen.
-2
-
-14
-
-132.11
-6.2. Offene Wahlen
-Art. 49
-
-Erforderliche Mehrheit
-
-Gewählt ist, wer die absolute Mehrheit der gültigen Stimmen auf sich
-vereinigt.
-1
-
-Art. 50
-
-Einzelwahl
-
-Die Wahlvorschläge werden von der Ratspräsidentin oder vom Ratspräsidenten in der Reihenfolge, wie sie eingegangen sind, einzeln in die
-Wahl gebracht.
-1
-
-Wird nur eine Bewerberin oder ein Bewerber vorgeschlagen und kein
-Antrag auf Nichtwahl gestellt, so erfolgt ohne Abstimmung die Gewählterklärung.
-2
-
-Stehen sich in einer Wahl drei oder mehr Vorgeschlagene gegenüber,
-so fällt bei jedem Wahlgang, solange keine Bewerberin oder kein Bewerber das absolute Mehr erreicht, jene Person aus der Wahl, die am wenigsten Stimmen auf sich vereinigt. Bei Gleichheit der Stimmen entscheidet das Los darüber, wer aus der Wahl fällt.
-3
-
-Erreicht keine Bewerberin oder kein Bewerber das absolute Mehr, so ist
-die Wahl nicht zustande gekommen. *
-4
-
-Art. 51
-
-Gesamthafte Wahlen
-
-Behörden und Kommissionen werden gesamthaft gewählt, wenn die Gesamtzahl der Vorgeschlagenen die Zahl der zu besetzenden Mandate
-nicht überschreitet und sofern der Rat nicht Einzelwahl beschliesst.
-1
-
-6.3. Geheime Wahlen
-Art. 52
-1
-
-Wahlzettel
-
-Das Ratssekretariat bereitet die Wahlzettel vor.
-
-Die Stimmenzählenden übergeben den an ihrem Platz anwesenden Mitgliedern den Wahlzettel. Die Ratspräsidentin oder der Ratspräsident
-stimmt bei geheimen Wahlen mit.
-2
-
-Wahlzettel sind ungültig, wenn sie:
-a.
-unleserlich oder missverständlich sind;
-3
-
-15
-
-132.11
-b.
-
-bei Einzelwahlen eine nicht wählbare bzw. nicht vorgeschlagene
-Person nennen.
-
-Bei gesamthaften Wahlen werden die nicht wählbaren bzw. nicht vorgeschlagenen Personen auf dem Wahlzettel gestrichen.
-4
-
-5
-
-Über die Gültigkeit eines Wahlzettels entscheidet das Wahlbüro.
-
-Die eingesammelten Wahlzettel sind bis zur Genehmigung des Protokolls aufzubewahren und nachher zu vernichten.
-6
-
-Art. 53
-
-Einzelwahlen
-
-Gewählt ist, wer die absolute Mehrheit der gültigen Stimmen auf sich
-vereinigt.
-1
-
-Für die Berechnung des absoluten Mehrs werden bei Einzelwahlen die
-leeren Wahlzettel, nicht aber die ungültigen Wahlzettel, mitgerechnet.
-2
-
-Hat im ersten Wahlgang niemand das absolute Mehr erreicht, so finden
-weitere Wahlgänge statt. *
-3
-
-Stehen für ein Mandat drei oder mehr Bewerberinnen oder Bewerber in
-der Wahl, so fällt bei jedem Wahlgang, solange niemand das absolute
-Mehr erreicht, jene Bewerberin oder jener Bewerber aus der Wahl, die
-oder der am wenigsten Stimmen auf sich vereinigt. Bei Gleichheit der
-Stimmen entscheidet das Los darüber, wer aus der Wahl fällt. *
-4
-
-Erreicht keine Bewerberin oder kein Bewerber das absolute Mehr, so ist
-die Wahl nicht zustande gekommen.
-5
-
-Art. 54
-
-Gesamthafte Wahlen
-
-Die Erneuerungswahlen von Behörden und Kommissionen werden gesamthaft (als Listenwahlen) durchgeführt, wenn der Rat nicht anders beschliesst.
-1
-
-Es finden höchstens zwei Wahlgänge statt. Für das Zustandekommen
-einer Wahl ist im ersten Wahlgang das absolute Mehr, im zweiten Wahlgang das relative Mehr erforderlich.
-2
-
-Das absolute Mehr wird nach der Zahl der Wahlzettel ermittelt, welche
-wenigstens einen gültigen Namen enthalten.
-3
-
-Erreichen mehr Personen, als zu wählen sind, das absolute Mehr, so fallen die Bewerberinnen oder Bewerber mit der geringsten Stimmenzahl
-aus der Wahl. Bei Stimmengleichheit zieht die Ratspräsidentin oder der
-Ratspräsident das Los.
-4
-
-16
-
-132.11
-7. Schlussbestimmungen
-Art. 55
-
-Inkrafttreten
-
-Diese Geschäftsordnung tritt zusammen mit dem Kantonsratsgesetz
-vom 21. April 2005 in Kraft.3)
-1
-
-Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2005, 28
+
 geändert durch
-- Nachtrag zum Gesetz über den Kantonsrat (Kantonsratsgesetz) vom 15.
-März 2012, in Kraft seit 1. Juli 2012 (OGS 2012, 15 und 27),
-- Gesetz über das Öffentlichkeitsprinzip vom 1. Dezember 2022 (OGS
-2022, 29), Botschaft und Vorlage des Regierungsrats vom 13. Juni 2022,
-Kantonsratssitzungen vom 27. Oktober und 1. Dezember 2022
-(22.22.01), in Kraft seit 1. März 2023 (OGS 2023, 1)
 
-3)
-
-Vom Regierungsrat auf 30. Juni 2006 in Kraft gesetzt
-17
-
-132.11
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-21.04.2005
-15.03.2012
-15.03.2012
-15.03.2012
-15.03.2012
-15.03.2012
-15.03.2012
-15.03.2012
-01.12.2022
-01.12.2022
-01.12.2022
-01.12.2022
-
-30.06.2006
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-
-Erlass
-Art. 25a
-Art. 28 Abs. 4
-Art. 30 Abs. 5
-Art. 30 Abs. 6
-Art. 50 Abs. 4
-Art. 53 Abs. 3
-Art. 53 Abs. 4
-Art. 19 Abs. 2
-Art. 23 Abs. 1
-Art. 23 Abs. 2
-Art. 23 Abs. 3
-
-Erstfassung
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
+- Nachtrag zum Gesetz über den Kantonsrat (Kantonsratsgesetz) vom 15. März 2012, in Kraft seit 1. Juli 2012 (OGS 2012, 15 und 27),
+- Gesetz über das Öffentlichkeitsprinzip vom 1. Dezember 2022 (OGS 2022, 29), Botschaft und Vorlage des Regierungsrats vom 13. Juni 2022, Kantonsratssitzungen vom 27. Oktober und 1. Dezember 2022 (22.22.01), in Kraft seit 1. März 2023 (OGS 2023, 1),
+- Nachtrag vom 30. Juni 2023, in Kraft seit 1. August 2023 (OGS 2023, 20)
 
 OGS 2005, 28
-OGS 2012, 15
-OGS 2012, 15
-OGS 2012, 15
-OGS 2012, 15
-OGS 2012, 15
-OGS 2012, 15
-OGS 2012, 15
-OGS 2022, 29
-OGS 2022, 29
-OGS 2022, 29
-OGS 2022, 29
 
-18
+# Änderungstabelle - Nach Beschluss
 
-132.11
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 21.04.2005 | 30.06.2006 | Erlass | Erstfassung | OGS 2005, 28 |
+| 15.03.2012 | 01.07.2012 | Art. 25a | eingefügt | OGS 2012, 15 |
+| 15.03.2012 | 01.07.2012 | Art. 28 Abs. 4 | eingefügt | OGS 2012, 15 |
+| 15.03.2012 | 01.07.2012 | Art. 30 Abs. 5 | geändert | OGS 2012, 15 |
+| 15.03.2012 | 01.07.2012 | Art. 30 Abs. 6 | eingefügt | OGS 2012, 15 |
+| 15.03.2012 | 01.07.2012 | Art. 50 Abs. 4 | eingefügt | OGS 2012, 15 |
+| 15.03.2012 | 01.07.2012 | Art. 53 Abs. 3 | geändert | OGS 2012, 15 |
+| 15.03.2012 | 01.07.2012 | Art. 53 Abs. 4 | geändert | OGS 2012, 15 |
+| 01.12.2022 | 01.03.2023 | Art. 19 Abs. 2 | geändert | OGS 2022, 29 |
+| 01.12.2022 | 01.03.2023 | Art. 23 Abs. 1 | geändert | OGS 2022, 29 |
+| 01.12.2022 | 01.03.2023 | Art. 23 Abs. 2 | geändert | OGS 2022, 29 |
+| 01.12.2022 | 01.03.2023 | Art. 23 Abs. 3 | aufgehoben | OGS 2022, 29 |
+| 30.06.2023 | 01.08.2023 | Art. 8 Abs. 1 | geändert | OGS 2023, 20 |
+| 30.06.2023 | 01.08.2023 | Art. 18 Abs. 1, d. | geändert | OGS 2023, 20 |
+| 30.06.2023 | 01.08.2023 | Art. 44 Abs. 1 | geändert | OGS 2023, 20 |
+| 30.06.2023 | 01.08.2023 | Art. 44 Abs. 1a | eingefügt | OGS 2023, 20 |
+| 30.06.2023 | 01.08.2023 | Art. 44 Abs. 2 | geändert | OGS 2023, 20 |
+| 30.06.2023 | 01.08.2023 | Art. 44 Abs. 2a | eingefügt | OGS 2023, 20 |
+| 30.06.2023 | 01.08.2023 | Art. 44 Abs. 4 | geändert | OGS 2023, 20 |
 
-Änderungstabelle - Nach Artikel
-Element
+# Änderungstabelle - Nach Artikel
 
-Beschluss
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.04.2005 | 30.06.2006 | Erstfassung | OGS 2005, 28 |
+| Art. 8 Abs. 1 | 30.06.2023 | 01.08.2023 | geändert | OGS 2023, 20 |
+| Art. 18 Abs. 1, d. | 30.06.2023 | 01.08.2023 | geändert | OGS 2023, 20 |
+| Art. 19 Abs. 2 | 01.12.2022 | 01.03.2023 | geändert | OGS 2022, 29 |
+| Art. 23 Abs. 1 | 01.12.2022 | 01.03.2023 | geändert | OGS 2022, 29 |
+| Art. 23 Abs. 2 | 01.12.2022 | 01.03.2023 | geändert | OGS 2022, 29 |
+| Art. 23 Abs. 3 | 01.12.2022 | 01.03.2023 | aufgehoben | OGS 2022, 29 |
+| Art. 25a | 15.03.2012 | 01.07.2012 | eingefügt | OGS 2012, 15 |
+| Art. 28 Abs. 4 | 15.03.2012 | 01.07.2012 | eingefügt | OGS 2012, 15 |
+| Art. 30 Abs. 5 | 15.03.2012 | 01.07.2012 | geändert | OGS 2012, 15 |
+| Art. 30 Abs. 6 | 15.03.2012 | 01.07.2012 | eingefügt | OGS 2012, 15 |
+| Art. 44 Abs. 1 | 30.06.2023 | 01.08.2023 | geändert | OGS 2023, 20 |
+| Art. 44 Abs. 1a | 30.06.2023 | 01.08.2023 | eingefügt | OGS 2023, 20 |
+| Art. 44 Abs. 2 | 30.06.2023 | 01.08.2023 | geändert | OGS 2023, 20 |
+| Art. 44 Abs. 2a | 30.06.2023 | 01.08.2023 | eingefügt | OGS 2023, 20 |
+| Art. 44 Abs. 4 | 30.06.2023 | 01.08.2023 | geändert | OGS 2023, 20 |
+| Art. 50 Abs. 4 | 15.03.2012 | 01.07.2012 | eingefügt | OGS 2012, 15 |
+| Art. 53 Abs. 3 | 15.03.2012 | 01.07.2012 | geändert | OGS 2012, 15 |
+| Art. 53 Abs. 4 | 15.03.2012 | 01.07.2012 | geändert | OGS 2012, 15 |
 
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-Art. 19 Abs. 2
-Art. 23 Abs. 1
-Art. 23 Abs. 2
-Art. 23 Abs. 3
-Art. 25a
-Art. 28 Abs. 4
-Art. 30 Abs. 5
-Art. 30 Abs. 6
-Art. 50 Abs. 4
-Art. 53 Abs. 3
-Art. 53 Abs. 4
-
-21.04.2005
-01.12.2022
-01.12.2022
-01.12.2022
-01.12.2022
-15.03.2012
-15.03.2012
-15.03.2012
-15.03.2012
-15.03.2012
-15.03.2012
-15.03.2012
-
-30.06.2006
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-
-Erstfassung
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-
-OGS 2005, 28
-OGS 2022, 29
-OGS 2022, 29
-OGS 2022, 29
-OGS 2022, 29
-OGS 2012, 15
-OGS 2012, 15
-OGS 2012, 15
-OGS 2012, 15
-OGS 2012, 15
-OGS 2012, 15
-OGS 2012, 15
-
-19
+[^1]: GDB 132.1
+[^2]: Die Mitglieder des Regierungsrates nehmen an den Verhandlungen des Kantonsrates mit beratender Stimme und Antragsrecht teil (Art. 67 Abs. 3 Kantonsverfassung; GDB 101.0)
+[^3]: Vom Regierungsrat auf 30. Juni 2006 in Kraft gesetzt
