@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.12/versions/7689/show_as_json"
+version: "2023-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.12/versions/7820/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance fixant les attributions des Directions du Conseil d'Etat et de la Cha
 
 (OADir)
 
-du 12.03.2002 (version entrée en vigueur le 01.01.2023)
+du 12.03.2002 (version entrée en vigueur le 01.08.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -80,10 +80,11 @@ et les autres tâches placées dans sa compétence.
 - l) l'application et l'exécution des sanctions pénales;
 - l<sup>bis</sup>) la probation;
 - m) le barreau et le notariat;
-- n) la surveillance des institutions de prévoyance professionnelle et des fondations,
+- n) la surveillance des institutions de prévoyance professionnelle et des fondations;
 - o) l'intégration des migrants et des migrantes et la prévention du racisme;
-- p) la coopération au développement,
-- q) la promotion, le développement et l'encouragement du sport et de l'activité physique ainsi que les mesures favorisant la pratique du sport de haut niveau,
+- p) la coopération au développement;
+- q) la promotion, le développement et l'encouragement du sport et de l'activité physique ainsi que les mesures favorisant la pratique du sport de haut niveau;
+- r) la sécurité de l'information;
 
 et les autres tâches placées dans sa compétence.
 
@@ -310,6 +311,7 @@ et les autres tâches placées dans sa compétence.
 | 31.01.2022 | Art. 8 | titre modifié | 01.02.2022 | 2022_009 |
 | 31.01.2022 | Art. 8 al. 1 | modifié | 01.02.2022 | 2022_009 |
 | 20.12.2022 | Art. 8 al. 1, h) | modifié | 01.01.2023 | 2022_147 |
+| 06.07.2023 | Art. 3 al. 1, r) | introduit | 01.08.2023 | 2023_062 |
 
 # Tableau des modifications – Par article
 
@@ -341,6 +343,7 @@ et les autres tâches placées dans sa compétence.
 | Art. 3 | titre modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 3 al. 1 | modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 3 al. 1, q) | introduit | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 3 al. 1, r) | introduit | 06.07.2023 | 01.08.2023 | 2023_062 |
 | Art. 4 | modifié | 10.12.2007 | 01.01.2008 | 2007_126 |
 | Art. 4 | modifié | 15.09.2009 | 01.01.2010 | 2009_102 |
 | Art. 4 al. 1, r) | introduit | 02.04.2019 | 01.04.2019 | 2019_023 |
