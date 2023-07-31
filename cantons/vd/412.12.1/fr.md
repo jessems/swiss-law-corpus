@@ -3,507 +3,253 @@ jurisdiction: "VD"
 number: "412.12.1"
 title: "RÈGLEMENT de l'École de maturité"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/231006/fr"
+version: "2023-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/412.12.1?id=706ca56f-62bf-467e-a4ca-42462d295cac"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34004"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.08.2022 jusqu'au 31.07.2023 (Actuelle)
-Document généré le : 04.07.2023
-
 RÈGLEMENT
+
 de l'École de maturité
+
 (REM)
 
-412.12.1
-
 du 6 juillet 2022
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu la loi sur l'enseignement secondaire supérieur du 17 septembre 1985 [A]
-vu l'ordonnance sur la reconnaissance des certificats de maturité gymnasiale du 15 février
-1995 [B]
-vu le règlement de la CDIP sur la reconnaissance des certificats de maturité gymnasiale du 16
-janvier 1995 [C]
-vu le règlement des gymnases du 6 juillet 2022 [D]
+
+vu la loi sur l'enseignement secondaire supérieur du 17 septembre 1985[^1]
+
+vu l'ordonnance sur la reconnaissance des certificats de maturité gymnasiale du 15 février 1995[^2]
+
+vu le règlement de la CDIP sur la reconnaissance des certificats de maturité gymnasiale du 16 janvier 1995[^3]
+
+vu le règlement des gymnases du 6 juillet 2022[^4]
+
 vu le préavis du Département de la formation, de la jeunesse et de la culture
+
 arrête
-[A] Loi du 17.09.1985 sur l'enseignement secondaire supérieur (BLV 412.11)
-[B] Ordonnance du 15.02.1995 sur la reconnaissance des certificats de maturité gymnasiale, RS
 
-413.11
-[C] Règlement de la CDIP du 16.01.1995 sur la reconnaissance des certificats de maturité
+# Chapitre I Dispositions générales et définitions
 
-gymnasiale
-[D] Règlement du 06.07.2022 des gymnases (BLV 412.11.1)
+###### Art. 1 Champ d'application
 
-Chapitre I
-Art. 1
+<sup>1</sup> Le présent règlement régit la formation en École de maturité.
 
-Dispositions générales et définitions
-Champ d'application
+<sup>2</sup> Les dispositions communes aux filières gymnasiales sont prévues dans le règlement des gymnases[^4].
 
-1 Le présent règlement régit la formation en École de maturité.
-2 Les dispositions communes aux filières gymnasiales sont prévues dans le règlement des
+<sup>3</sup> La désignation des fonctions et des titres s'applique indifféremment aux femmes et aux hommes.
 
-gymnases[D].
+###### Art. 2 Écoles de maturité
 
-3 La désignation des fonctions et des titres s'applique indifféremment aux femmes et aux hommes.
+<sup>1</sup> Les Écoles de maturité sont des écoles à plein temps du degré Secondaire II qui délivrent le certificat de maturité gymnasiale et le baccalauréat au terme du cursus d'études.
 
-[D] Règlement du 06.07.2022 des gymnases (BLV 412.11.1)
+<sup>2</sup> Le Département en charge de la formation[^5] (ci-après : le Département) propose également une formation en École de maturité à temps partiel destinée aux adultes. Elle fait l'objet d'un règlement spécifique[^6].
 
-1
+<sup>3</sup> Le Département peut autoriser l'ouverture de filières d'École de maturité portant la mention bilingue dans une langue d'immersion nationale ou en anglais.
 
-Art. 2
+# Chapitre II Formation menant au certificat de maturité gymnasiale
 
-Écoles de maturité
+###### Art. 3 Durée de la formation
 
-1 Les Écoles de maturité sont des écoles à plein temps du degré Secondaire II qui délivrent le certificat
+<sup>1</sup> La formation menant au certificat de maturité gymnasiale dure trois ans.
 
-de maturité gymnasiale et le baccalauréat au terme du cursus d'études.
+###### Art. 4 Admission
 
-2 Le Département en charge de la formation[E] (ci-après : le Département) propose également une
+<sup>1</sup> L'élève porteur d'un certificat de fin d'études de la voie prégymnasiale est admis de droit à l'École de maturité.
 
-formation en École de maturité à temps partiel destinée aux adultes. Elle fait l'objet d'un règlement
-spécifique[F].
-3 Le Département peut autoriser l'ouverture de filières d'École de maturité portant la mention bilingue
+<sup>2</sup> Le Département fixe les conditions d'admission des filières d'École de maturité portant la mention bilingue.
 
-dans une langue d'immersion nationale ou en anglais.
-[E]
+###### Art. 5 Passage à l'issue de la 1<sup>​re</sup> année de l'École de culture générale à l'École de maturité
 
-Voir l'organigramme de l'Etat de Vaud
-[F] Règlement du 06.07.2022 relatif aux formations gymnasiales pour adultes
+<sup>1</sup> Les gymnases organisent durant le deuxième semestre de 1<sup>re</sup> année des cours préparatoires et des examens en français et en mathématiques en vue du passage de l'École de culture générale en 1<sup>re</sup> année de l'École de maturité.
 
-Chapitre II
-Art. 3
+<sup>2</sup> Est admis aux cours préparatoires l'élève qui remplit les conditions suivantes :
 
-(BLV 417.42.1)
+- a. ne pas répéter son année ni avoir suivi, même partiellement, la 1<sup>re</sup> année de l'École de maturité ;
+- b. avoir un bulletin semestriel suffisant ;
+- c. avoir obtenu un total de 15 points au premier semestre dans les disciplines suivantes : français, mathématiques et une des deux autres langues.
 
-Formation menant au certificat de maturité gymnasiale
+<sup>3</sup> L'élève qui a suivi les cours préparatoires est admis en 1<sup>re</sup> année de l'École de maturité s'il remplit les conditions suivantes :
 
-Durée de la formation
+- a. avoir obtenu un bulletin annuel suffisant ;
+- b. avoir obtenu un total de 15 points à la fin de l'année dans les disciplines suivantes : français, mathématiques et une des deux autres langues ;
+- c. avoir obtenu un résultat suffisant dans chacun des examens de français et de mathématiques.
 
-1 La formation menant au certificat de maturité gymnasiale dure trois ans.
+###### Art. 6 Passage à l'issue de la 1<sup>re</sup> année de l'École de commerce à l'École de maturité
 
-Art. 4
+<sup>1</sup> Les gymnases organisent durant le deuxième semestre de 1<sup>re</sup> année des cours préparatoires et des examens en français et en mathématiques, en vue du passage de l'École de commerce en 1<sup>re</sup>année de l'École de maturité.
 
-Admission
+<sup>2</sup> Est admis aux cours préparatoires l'élève qui remplit les conditions suivantes :
 
-1 L'élève porteur d'un certificat de fin d'études de la voie prégymnasiale est admis de droit à l'École de
+- a. ne pas répéter son année ni avoir suivi, même partiellement, la 1<sup>re</sup> année de l'École de maturité ;
+- b. avoir un bulletin du premier semestre suffisant ;
+- c. avoir obtenu un total de 15 points au premier semestre dans les disciplines suivantes : français, mathématiques et une des deux autres langues.
 
-maturité.
+<sup>3</sup> L'élève qui a suivi les cours préparatoires est admis en 1<sup>re</sup> année de l'École de maturité s'il remplit les conditions suivantes :
 
-2 Le Département fixe les conditions d'admission des filières d'École de maturité portant la mention
+- a. avoir obtenu un bulletin du deuxième semestre suffisant ;
+- b. avoir obtenu un total de 15 points au deuxième semestre dans les disciplines suivantes : français, mathématiques et une des deux autres langues ;
+- c. avoir obtenu un résultat suffisant dans chacun des examens de français et de mathématiques.
 
-bilingue.
+###### Art. 7 Passage à l'issue de la 3<sup>e</sup> année de l'École de culture générale à l'École de maturité
 
-Art. 5
+<sup>1</sup> Sous réserve des articles 14 et 15 du présent règlement, l'élève qui obtient le certificat de culture générale est admissible en 2<sup>e</sup> année de l'École de maturité s'il réussit des examens spécifiques selon des modalités définies par le Département.
 
-Passage à l'issue de la 1re année de l'École de culture générale à l'École de
-maturité
+<sup>2</sup> L'élève qui a changé d'École est responsable du rattrapage des disciplines nouvelles.
 
-1 Les gymnases organisent durant le deuxième semestre de 1re année des cours préparatoires et des
+<sup>3</sup> L'élève qui échoue à ces examens ne peut s'y présenter une seconde fois.
 
-examens en français et en mathématiques en vue du passage de l'École de culture générale en 1re
-année de l'École de maturité.
-2 Est admis aux cours préparatoires l'élève qui remplit les conditions suivantes :
+###### Art. 8 Disciplines de maturité
 
-a.
+<sup>1</sup> L'enseignement en École de maturité est composé des disciplines suivantes :
 
-ne pas répéter son année ni avoir suivi, même partiellement, la 1re année de l'École de maturité ;
+- a. les disciplines fondamentales ;
+- b. les disciplines obligatoires ;
+- c. l'option spécifique ;
+- d. l'option complémentaire ;
+- e. le travail de maturité.​​​​​​​​​​​​​​​​​​​​
 
-b.
+<sup>2</sup> Pour le début de sa 1<sup>re</sup> année de formation, l'élève doit choisir l'une des options spécifiques suivantes :
 
-avoir un bulletin semestriel suffisant ;
+- a. arts visuels ;
+- b. biologie et chimie ;
+- c. économie et droit ;
+- d. espagnol ;
+- e. grec ;
+- f. italien ;
+- g. latin ;
+- h. musique ;
+- i. philosophie et psychologie ;
+- j. physique et applications des mathématiques.​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​
 
-c.
+<sup>3</sup> Le Département détermine les options complémentaires offertes.
 
-avoir obtenu un total de 15 points au premier semestre dans les disciplines suivantes : français,
-mathématiques et une des deux autres langues.
+<sup>4</sup> L'élève qui choisit une option spécifique qu'il n'a pas suivie dans la voie prégymnasiale est responsable du rattrapage nécessaire de la matière. Le directeur peut prévoir des mesures particulières.
 
-3 L'élève qui a suivi les cours préparatoires est admis en 1re année de l'École de maturité s'il remplit les
+<sup>5</sup> Pour le début de sa 3<sup>e</sup> année de formation, l'élève choisit l'une des options complémentaires proposées.
 
-conditions suivantes :
-a.
+<sup>6</sup> Le Département peut fixer des conditions pour le choix de certaines options spécifiques et complémentaires.
 
-avoir obtenu un bulletin annuel suffisant ;
+###### Art. 9 Travail de maturité
 
-2
+<sup>1</sup> Les élèves effectuent un travail de maturité, seuls ou en équipe, entre la 2<sup>e</sup>et la 3<sup>e</sup> année, selon le calendrier fixé par le directeur et les modalités fixées par le Département.
 
-b.
+<sup>2</sup> Le travail de maturité est évalué par un jury interne qui peut, le cas échéant, s'adjoindre un expert externe.
 
-avoir obtenu un total de 15 points à la fin de l'année dans les disciplines suivantes : français,
-mathématiques et une des deux autres langues ;
+<sup>3</sup> Le travail de maturité est évalué sur la base de la mise en oeuvre du projet, du document écrit déposé et de la présentation orale.
 
-c.
+<sup>4</sup> Le travail de maturité donne lieu à une note de maturité en 3<sup>e</sup> année.
 
-avoir obtenu un résultat suffisant dans chacun des examens de français et de mathématiques.
+<sup>5</sup> Le titre du travail de maturité est mentionné sur le certificat de maturité gymnasiale.
 
-Art. 6
+<sup>6</sup> L'élève qui répète la 3<sup>e</sup> année choisit, pour le début de l'année scolaire, soit de conserver sa note, soit d'effectuer un nouveau travail de maturité. Dans ce dernier cas, la note attribuée au premier travail n'est pas conservée.
 
-Passage à l'issue de la 1re année de l'École de commerce à l'École de maturité
+<sup>7</sup> Les experts internes à l'établissement et les experts externes, collaborateurs de l'État ou non, reçoivent une indemnité fixée par le Département avec l'accord du Département en charge des finances.
 
-1 Les gymnases organisent durant le deuxième semestre de 1re année des cours préparatoires et des
+###### Art. 10 Semestres et bulletins
 
-examens en français et en mathématiques, en vue du passage de l'École de commerce en 1re année de
-l'École de maturité.
-2 Est admis aux cours préparatoires l'élève qui remplit les conditions suivantes :
+<sup>1</sup> L'année scolaire est divisée en deux semestres.
 
-a.
+<sup>2</sup> Des bulletins intermédiaires sont établis à la fin du premier semestre et, pour les élèves de 1<sup>re</sup> et 2<sup>e</sup> année, au milieu du premier semestre.
 
-ne pas répéter son année ni avoir suivi, même partiellement, la 1re année de l'École de maturité ;
+<sup>3</sup> Les bulletins intermédiaires et le bulletin annuel sont transmis aux représentants légaux de l'élève mineur ou à l'élève majeur.
 
-b.
+<sup>4</sup> Les notes des bulletins intermédiaires et annuels sont les moyennes des notes obtenues depuis le début de l'année. Elles sont exprimées en notes entières et notes au demi-point.
 
-avoir un bulletin du premier semestre suffisant ;
+###### Art. 11 Nombre de notes[^7]
 
-c.
+<sup>1</sup> Le nombre minimum de notes pour établir la note annuelle d'une discipline correspond, en principe, au nombre de périodes d'enseignement hebdomadaires dans la discipline considérée, plus 1.
 
-avoir obtenu un total de 15 points au premier semestre dans les disciplines suivantes : français,
-mathématiques et une des deux autres langues.
+<sup>2</sup> Dans les disciplines incluant des travaux pratiques, une note de travaux pratiques au moins doit être attribuée.
 
-3 L'élève qui a suivi les cours préparatoires est admis en 1re année de l'École de maturité s'il remplit les
+###### Art. 12 Notes des domaines et options pluridisciplinaires
 
-conditions suivantes :
-a.
+<sup>1</sup> Plusieurs disciplines peuvent être groupées en domaines ou en options pluridisciplinaires.
 
-avoir obtenu un bulletin du deuxième semestre suffisant ;
+<sup>2</sup> Les moyennes de ces disciplines sont calculées sans arrondis.
 
-b.
+<sup>3</sup> Les moyennes calculées pour les notes des bulletins intermédiaires et les notes annuelles tiennent compte du poids respectif dans la grille horaire des dotations des disciplines composant les domaines ou les options pluridisciplinaires.
 
-avoir obtenu un total de 15 points au deuxième semestre dans les disciplines suivantes : français,
-mathématiques et une des deux autres langues ;
+###### Art. 13 Promotion annuelle
 
-c.
+<sup>1</sup> Pour être promu, l'élève doit obtenir un bulletin annuel suffisant.
 
-avoir obtenu un résultat suffisant dans chacun des examens de français et de mathématiques.
+<sup>2</sup> Pour qu'un bulletin soit suffisant, l'élève doit remplir les conditions suivantes :
 
-Art. 7
+- a. obtenir un total des notes égal à au moins autant de fois 4 points qu'il y a de notes ;
+- b. obtenir au moins 16 points dans un groupe constitué du français, de la moyenne des moyennes des notes de la deuxième langue nationale et de la troisième langue, arrondie à la note ou à la note au demi-point, des mathématiques et de l'option spécifique ;
+- c. ne pas avoir plus de quatre notes inférieures à 4.
 
-Passage à l'issue de la 3e année de l'École de culture générale à l'École de maturité
+<sup>3</sup> La Conférence des maîtres apprécie les cas limites ou les circonstances particulières, sur préavis du Conseil de l'élève.
 
-1 Sous réserve des articles 14 et 15 du présent règlement, l'élève qui obtient le certificat de culture
+###### Art. 14 Redoublement volontaire
 
-générale est admissible en 2e année de l'École de maturité s'il réussit des examens spécifiques selon
-des modalités définies par le Département.
-2 L'élève qui a changé d'École est responsable du rattrapage des disciplines nouvelles.
-3 L'élève qui échoue à ces examens ne peut s'y présenter une seconde fois.
+<sup>1</sup> L'élève promu ne peut pas répéter son année, sauf dans des situations particulières définies par le Département.
 
-Art. 8
+###### Art. 15 Redoublement
 
-Disciplines de maturité
+<sup>1</sup> Un élève peut redoubler une seule fois au cours de la formation menant au certificat de maturité gymnasiale.
 
-1 L'enseignement en École de maturité est composé des disciplines suivantes :
+<sup>2</sup> Toutefois, l'élève qui a déjà redoublé peut effectuer la 3<sup>e</sup> année une seconde fois.
 
-a.
+###### Art. 16 Conditions lors du redoublement
 
-les disciplines fondamentales ;
+<sup>1</sup> L'élève qui répète la 1<sup>re</sup> ou la 2<sup>e</sup> année doit obtenir un bulletin suffisant au premier semestre, faute de quoi la formation est réputée échouée définitivement.
 
-b.
+<sup>2</sup> Les notes du bulletin du premier semestre doivent dans ce cas être établies sur deux notes au moins par discipline.
 
-les disciplines obligatoires ;
+<sup>3</sup> La Conférence des maîtres apprécie les cas limites ou les circonstances particulières, sur préavis du Conseil de l'élève.
 
-c.
+###### Art. 17 Examens de certificat
 
-l'option spécifique ;
+<sup>1</sup> Les disciplines suivantes font l'objet d'un examen écrit et oral :
 
-d.
+- le français ;
+- l'allemand ou l'italien ;
+- l'anglais ou le latin ou le grec ;
+- les mathématiques ;
+- l'option spécifique.
 
-l'option complémentaire ;
+<sup>2</sup> L'option complémentaire fait l'objet d'un examen oral.
 
-e.
+<sup>3</sup> Les épreuves écrites et orales d'examen portent sur le programme des deux dernières années, sous réserve de dispositions particulières fixées par le Département.
 
-le travail de maturité.
+###### Art. 18 Notes de maturité
 
-3
+<sup>1</sup> Les notes de maturité sont calculées sur la base de la note annuelle obtenue lors de la dernière année durant laquelle la discipline a été enseignée, selon les principes suivants :
 
-2 Pour le début de sa 1re année de formation, l'élève doit choisir l'une des options spécifiques
+- a. pour les disciplines ou les domaines d'études qui ne font pas l'objet d'un examen, la note de maturité est la note annuelle ;
+- b. pour les disciplines ou les domaines d'études qui font l'objet d'un examen, la note annuelle et la note d'examen ont le même poids dans le calcul de la note de maturité ;
+- c. les notes d'examen et la note de maturité sont exprimées en notes entières et en notes au demi-point.
 
-suivantes :
-a.
+###### Art. 19 Critères de réussite
 
-arts visuels ;
+<sup>1</sup> Pour obtenir le certificat de maturité gymnasiale et le baccalauréat, l'élève doit remplir les conditions suivantes :
 
-b.
+- a. obtenir un total des notes de maturité, diminué de la somme des écarts à 4 des notes insuffisantes, au moins égal à autant de fois 4 points qu'il y a de notes ;
+- b. ne pas avoir plus de quatre notes de maturité inférieures à 4 ;
+- c. obtenir un total des notes aux épreuves d'examen au moins égal à autant de fois 3,5 points qu'il y a d'examens écrits et oraux.
 
-biologie et chimie ;
+<sup>2</sup> Dans les cas limites ou au vu de circonstances particulières, la Conférence des maîtres peut néanmoins, sur préavis du Conseil de l'élève, attribuer le titre à un élève en échec. Dans ce cas, le directeur modifie la ou les notes en conséquence dans le cadre fixé par le Département.
 
-c.
+###### Art. 20 Session de rattrapage
 
-économie et droit ;
+<sup>1</sup> L'élève dont l'échec n'est dû qu'à l'examen peut se présenter à une session de rattrapage dont les modalités sont fixées par le Département. Dans ce cas, seules les disciplines dont la note de maturité est insuffisante font l'objet d'un examen. Les résultats des disciplines réussies restent acquis.
 
-d.
+<sup>2</sup> L'article 19 alinéa 2 est applicable.
 
-espagnol ;
+# Chapitre III Dispositions finales
 
-e.
+###### Art. 21 Entrée en vigueur
 
-grec ;
+<sup>1</sup> Le Département en charge de la formation est chargé de l'exécution du présent règlement qui entre en vigueur le 1<sup>er</sup>août 2022.
 
-f.
-
-italien ;
-
-g.
-
-latin ;
-
-h.
-
-musique ;
-
-i.
-
-philosophie et psychologie ;
-
-j.
-
-physique et applications des mathématiques.
-
-3 Le Département détermine les options complémentaires offertes.
-4 L'élève qui choisit une option spécifique qu'il n'a pas suivie dans la voie prégymnasiale est
-
-responsable du rattrapage nécessaire de la matière. Le directeur peut prévoir des mesures
-particulières.
-
-5 Pour le début de sa 3e année de formation, l'élève choisit l'une des options complémentaires
-
-proposées.
-
-6 Le Département peut fixer des conditions pour le choix de certaines options spécifiques et
-
-complémentaires.
-
-Art. 9
-
-Travail de maturité
-
-1 Les élèves effectuent un travail de maturité, seuls ou en équipe, entre la 2e et la 3e année, selon le
-
-calendrier fixé par le directeur et les modalités fixées par le Département.
-
-2 Le travail de maturité est évalué par un jury interne qui peut, le cas échéant, s'adjoindre un expert
-
-externe.
-
-3 Le travail de maturité est évalué sur la base de la mise en oeuvre du projet, du document écrit déposé
-
-et de la présentation orale.
-
-4 Le travail de maturité donne lieu à une note de maturité en 3e année.
-5 Le titre du travail de maturité est mentionné sur le certificat de maturité gymnasiale.
-6 L'élève qui répète la 3e année choisit, pour le début de l'année scolaire, soit de conserver sa note, soit
-
-d'effectuer un nouveau travail de maturité. Dans ce dernier cas, la note attribuée au premier travail n'est
-pas conservée.
-
-4
-
-7 Les experts internes à l'établissement et les experts externes, collaborateurs de l'État ou non,
-
-reçoivent une indemnité fixée par le Département avec l'accord du Département en charge des
-finances.
-
-Art. 10
-
-Semestres et bulletins
-
-1 L'année scolaire est divisée en deux semestres.
-2 Des bulletins intermédiaires sont établis à la fin du premier semestre et, pour les élèves de 1re et 2e
-
-année, au milieu du premier semestre.
-
-3 Les bulletins intermédiaires et le bulletin annuel sont transmis aux représentants légaux de l'élève
-
-mineur ou à l'élève majeur.
-
-4 Les notes des bulletins intermédiaires et annuels sont les moyennes des notes obtenues depuis le
-
-début de l'année. Elles sont exprimées en notes entières et notes au demi-point.
-
-Art. 11
-
-Nombre de notes
-
-1 Le nombre minimum de notes pour établir la note annuelle d'une discipline correspond au nombre de
-
-périodes d'enseignement hebdomadaires dans la discipline considérée, plus 1.
-
-2 Dans les disciplines incluant des travaux pratiques, une note de travaux pratiques au moins doit être
-
-attribuée.
-
-Art. 12
-
-Notes des domaines et options pluridisciplinaires
-
-1 Plusieurs disciplines peuvent être groupées en domaines ou en options pluridisciplinaires.
-2 Les moyennes de ces disciplines sont calculées sans arrondis.
-3 Les moyennes calculées pour les notes des bulletins intermédiaires et les notes annuelles tiennent
-
-compte du poids respectif dans la grille horaire des dotations des disciplines composant les domaines
-ou les options pluridisciplinaires.
-
-Art. 13
-
-Promotion annuelle
-
-1 Pour être promu, l'élève doit obtenir un bulletin annuel suffisant.
-2 Pour qu'un bulletin soit suffisant, l'élève doit remplir les conditions suivantes :
-
-a.
-
-obtenir un total des notes égal à au moins autant de fois 4 points qu'il y a de notes ;
-
-b.
-
-obtenir au moins 16 points dans un groupe constitué du français, de la moyenne des moyennes des
-notes de la deuxième langue nationale et de la troisième langue, arrondie à la note ou à la note au
-demi-point, des mathématiques et de l'option spécifique ;
-
-c.
-
-ne pas avoir plus de quatre notes inférieures à 4.
-
-3 La Conférence des maîtres apprécie les cas limites ou les circonstances particulières, sur préavis du
-
-Conseil de l'élève.
-
-5
-
-Art. 14
-
-Redoublement volontaire
-
-1 L'élève promu ne peut pas répéter son année, sauf dans des situations particulières définies par le
-
-Département.
-
-Art. 15
-
-Redoublement
-
-1 Un élève peut redoubler une seule fois au cours de la formation menant au certificat de maturité
-
-gymnasiale.
-
-2 Toutefois, l'élève qui a déjà redoublé peut effectuer la 3e année une seconde fois.
-
-Art. 16
-
-Conditions lors du redoublement
-
-1 L'élève qui répète la 1re ou la 2e année doit obtenir un bulletin suffisant au premier semestre, faute de
-
-quoi la formation est réputée échouée définitivement.
-
-2 Les notes du bulletin du premier semestre doivent dans ce cas être établies sur deux notes au moins
-
-par discipline.
-
-3 La Conférence des maîtres apprécie les cas limites ou les circonstances particulières, sur préavis du
-
-Conseil de l'élève.
-
-Art. 17
-
-Examens de certificat
-
-1 Les disciplines suivantes font l'objet d'un examen écrit et oral :
-
--
-
-le français ;
-
--
-
-l'allemand ou l'italien ;
-
--
-
-l'anglais ou le latin ou le grec ;
-
--
-
-les mathématiques ;
-
--
-
-l'option spécifique.
-
-2 L'option complémentaire fait l'objet d'un examen oral.
-3 Les épreuves écrites et orales d'examen portent sur le programme des deux dernières années, sous
-
-réserve de dispositions particulières fixées par le Département.
-
-Art. 18
-
-Notes de maturité
-
-1 Les notes de maturité sont calculées sur la base de la note annuelle obtenue lors de la dernière année
-
-durant laquelle la discipline a été enseignée, selon les principes suivants :
-a.
-
-pour les disciplines ou les domaines d'études qui ne font pas l'objet d'un examen, la note de maturité
-est la note annuelle ;
-
-b.
-
-pour les disciplines ou les domaines d'études qui font l'objet d'un examen, la note annuelle et la note
-d'examen ont le même poids dans le calcul de la note de maturité ;
-
-6
-
-c.
-
-les notes d'examen et la note de maturité sont exprimées en notes entières et en notes au demipoint.
-
-Art. 19
-
-Critères de réussite
-
-1 Pour obtenir le certificat de maturité gymnasiale et le baccalauréat, l'élève doit remplir les conditions
-
-suivantes :
-a.
-
-obtenir un total des notes de maturité, diminué de la somme des écarts à 4 des notes insuffisantes,
-au moins égal à autant de fois 4 points qu'il y a de notes ;
-
-b.
-
-ne pas avoir plus de quatre notes de maturité inférieures à 4 ;
-
-c.
-
-obtenir un total des notes aux épreuves d'examen au moins égal à autant de fois 3,5 points qu'il y a
-d'examens écrits et oraux.
-
-2 Dans les cas limites ou au vu de circonstances particulières, la Conférence des maîtres peut
-
-néanmoins, sur préavis du Conseil de l'élève, attribuer le titre à un élève en échec. Dans ce cas, le
-directeur modifie la ou les notes en conséquence dans le cadre fixé par le Département.
-
-Art. 20
-
-Session de rattrapage
-
-1 L'élève dont l'échec n'est dû qu'à l'examen peut se présenter à une session de rattrapage dont les
-
-modalités sont fixées par le Département. Dans ce cas, seules les disciplines dont la note de maturité
-est insuffisante font l'objet d'un examen. Les résultats des disciplines réussies restent acquis.
-2 L'article 19 alinéa 2 est applicable.
-
-Chapitre III
-Art. 21
-
-Dispositions finales
-
-Entrée en vigueur
-
-1 Le Département en charge de la formation est chargé de l'exécution du présent règlement qui entre en
-
-vigueur le 1er août 2022.
-
-7
+[^1]: Loi du 17.09.1985 sur l'enseignement secondaire supérieur (BLV 412.11)
+[^2]: Ordonnance du 15.02.1995 sur la reconnaissance des certificats de maturité gymnasiale, RS 413.11
+[^3]: Règlement de la CDIP du 16.01.1995 sur la reconnaissance des certificats de maturité gymnasiale
+[^4]: Règlement du 06.07.2022 des gymnases (BLV 412.11.1)
+[^5]: Voir l'organigramme de l'Etat de Vaud
+[^6]: Règlement du 06.07.2022 relatif aux formations gymnasiales pour adultes (BLV 417.42.1)
+[^7]: Historique: Modif. 1 du 28.06.2023 (Modification Al. 1; entrée en vigueur au 01.08.2023)
