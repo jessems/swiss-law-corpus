@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "162.7"
 title: "Loi sur la magistrature de l'ordre judiciaire et la surveillance des autorités judiciaires"
 lang: "fr"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/215594/fr"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/232261/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12061"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la magistrature de l'ordre judiciaire et la surveillance
 des autorités judiciaires (LMSA)
 
 Etat au
-1er mai 2022
+1er août 2023
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 46, 59, 83 et 84 de la Constitution de la République et Canton de
@@ -66,7 +66,7 @@ du 30 octobre 2012.
 FO 2010 No 5
 1) RSN 101
 2) Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
-et L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1 er janvier 2017
+et L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1er janvier 2017
 3) Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
 
 1
@@ -145,7 +145,7 @@ cantonales;
 2
 
 Teneur selon L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1er janvier 2016
-Introduit par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
+Introduit par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1er octobre 2015
 RS 831.10
 Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
 
@@ -452,7 +452,7 @@ Ce montant est réexaminé périodiquement.
 
 9)
 
-Teneur selon L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
+Teneur selon L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1er octobre 2015
 
 5
 
@@ -865,8 +865,12 @@ de l'ordre judiciaire.
 Période de
 fonction
 
-Art. 5215) 1Les membres du Conseil sont désignés pour la durée de la
-législature.
+Art. 52
+
+1
+
+Les membres du Conseil sont désignés pour la durée de la législature.
+
 2
 
 Le mandat est reconductible une seule fois.
@@ -937,19 +941,20 @@ et obtenir des autorités judiciaires tous les renseignements et toute la
 documentation nécessaires à l'accomplissement de sa mission.
 Autres moyens
 
-Art. 59 1Le Conseil peut prendre toutes les autres mesures indispensables à
+Art. 5915) 1Le Conseil peut prendre toutes les autres mesures indispensables à
 l'accomplissement de sa mission.
 
 15)
 
-Teneur selon L du 22 janvier 2019 (FO 2019 N° 6) avec effet au 1er juin 2019
+Teneur selon L du 22 janvier 2019 (FO 2019 N° 6) avec effet au 1 er juin 2019 et L du 7
+décembre 2021 (RSN 601.3; FO 2022 N° 37) avec effet au 1 er août 2023
 
 11
 
 162.7
 2
 
-Il peut requérir le concours du contrôle cantonal des finances (CCF) ou d'un
+Il peut requérir le concours du contrôle cantonal des finances (CCFI) ou d'un
 organisme externe à l'Etat.
 
 Section 2: Surveillance disciplinaire des membres de la magistrature de
