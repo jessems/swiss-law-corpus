@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "412.11"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2019-08-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/412.11/versions/1714/show_as_json"
+version: "2023-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/412.11/versions/1790/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13373"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Volksschulverordnung
 
 (VSchV)
 
-vom 16.03.2006 (Stand 01.08.2019)
+vom 16.03.2006 (Stand 01.08.2023)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -116,7 +116,7 @@ beschliesst:
 
 ###### Art. 12 Kindergarteneintritt
 
-<sup>1</sup> Kinder, die bis zum 31. Juli das fünfte Altersjahr vollenden, treten auf Beginn des nächsten Schuljahres in das obligatorische Kindergartenjahr ein. \*
+<sup>1</sup> Kinder, die bis Ende Februar das fünfte Altersjahr vollenden, treten auf Beginn des nächsten Schuljahres in das obligatorische Kindergartenjahr ein.[^2] \*
 
 <sup>2</sup> Die Einwohnergemeinde meldet den Schulleitungen die Kinder, die bis zum massgebenden Stichtag das fünfte Altersjahr vollendet haben.
 
@@ -134,7 +134,7 @@ beschliesst:
 
 ###### Art. 13 Übertritt in die Primarschule
 
-<sup>1</sup> Kinder, welche bis zum 31. Juli[^2] das sechste Altersjahr erreicht haben, treten auf Beginn des nächsten Schuljahres in die Primarschule ein.
+<sup>1</sup> Kinder, die bis Ende Februar das sechste Altersjahr vollenden, treten auf Beginn des nächsten Schuljahres in die Primarschule ein.[^3] \*
 
 <sup>2</sup> Die Schulleitung kann auf Antrag der Erziehungsberechtigten jüngere Kinder in die Primarschule aufnehmen, sofern sie schulfähig sind.
 
@@ -164,7 +164,7 @@ beschliesst:
 
 ###### Art. 17 Schulergänzende Tagesstrukturen
 
-<sup>1</sup> Für die Führung von schulergänzenden Tagesstrukturen gemäss Art. 12 Abs. 2 des Bildungsgesetzes[^3] werden an die Einwohnergemeinden oder an private Institutionen bis 31. Juli 2014 Beiträge geleistet. \*
+<sup>1</sup> Für die Führung von schulergänzenden Tagesstrukturen gemäss Art. 12 Abs. 2 des Bildungsgesetzes[^4] werden an die Einwohnergemeinden oder an private Institutionen bis 31. Juli 2014 Beiträge geleistet. \*
 
 <sup>2</sup> Die Höhe der Beiträge richtet sich nach der Anzahl der Betreuungseinheiten. Eine Betreuungseinheit entspricht der Betreuung eines Kindes während einer Stunde.
 
@@ -188,19 +188,28 @@ beschliesst:
 
 <sup>2</sup> … \*
 
+###### Art. 18a \* Übergangsbestimmung zum Nachtrag vom 26. Januar 2023
+
+<sup>1</sup> Für die Umsetzung der nachfolgenden Artikel gelten folgende Übergangsregelungen:
+
+- a. Art. 12 Einführung des Stichtags Ende April auf das Schuljahr 2024/2025 und des neuen Stichtags Ende Februar auf das Schuljahr 2025/2026;
+- b. Art. 13 Einführung des Stichtags Ende April auf das Schuljahr 2025/2026 und des neuen Stichtags Ende Februar auf das Schuljahr 2026/2027;
+
+<sup>2</sup> Für Kinder, die im Zeitpunkt der Änderung eines Stichtags bereits in den freiwilligen Kindergarten eingetreten sind, finden die neuen Stichtage keine Anwendung.
+
 ###### Art. 19 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a. ...[^4]
-- b. die Richtlinien des Erziehungsdepartements betreffend die Festsetzung von Blockzeiten im Kindergarten und in der Primarschule vom 19. Januar 1994[^5];
-- c. ...[^6]
+- a. ...[^5]
+- b. die Richtlinien des Erziehungsdepartements betreffend die Festsetzung von Blockzeiten im Kindergarten und in der Primarschule vom 19. Januar 1994[^6];
+- c. ...[^7]
 
-<sup>2</sup> ...[^7]
+<sup>2</sup> ...[^8]
 
 ###### Art. 20 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^8]
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^9]
 
 **Informationen zum Erlass**
 
@@ -214,7 +223,8 @@ geändert durch
 - das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. III. 17., OGS 2010, 41),
 - Nachtrag vom 30. Mai 2012, in Kraft rückwirkend seit 1. Januar 2012 (OGS 2012, 38),
 - Nachtrag vom 14. April 2016, Botschaft und Vorlage des Regierungsrats vom 1. März 2016, Kantonsratsprotokoll vom 14. April 2016 (23.16.01), in Kraft seit 1. August 2016 (OGS 2016, 25),
-- Nachtrag vom 29. Juni 2018 (OGS 2018, 23), Botschaft und Vorlage des Regierungsrats vom 27. März 2018, Kantonsratsprotokoll vom 25. Mai und 29. Juni 2018 ((23.18.03), in Kraft seit 1. August 2019 (OGS 2018, 29), samt Berichtigung durch die Redaktionskommission vom 10. Juni 2020 (OGS 2020, 25)
+- Nachtrag vom 29. Juni 2018 (OGS 2018, 23), Botschaft und Vorlage des Regierungsrats vom 27. März 2018, Kantonsratsprotokoll vom 25. Mai und 29. Juni 2018 ((23.18.03), in Kraft seit 1. August 2019 (OGS 2018, 29), samt Berichtigung durch die Redaktionskommission vom 10. Juni 2020 (OGS 2020, 25),
+- Nachtrag vom 26. Januar 2023, Botschaft und Vorlage des Regierungsrats vom 8. November 2022, Kantonsratsprotokoll vom 26. Januar 2023 (23.22.02), in Kraft seit 1. August 2023 (OGS 2023, 3)
 
 OGS 2006, 95
 
@@ -229,6 +239,9 @@ OGS 2006, 95
 | 30.05.2012 | 01.01.2012 | Art. 18 Abs. 2 | aufgehoben | OGS 2012, 38 |
 | 14.04.2016 | 01.08.2016 | Art. 12a | eingefügt | OGS 2016, 25 |
 | 29.06.2018 | 01.08.2019 | Art. 12 Abs. 1 | geändert | OGS 2018, 23 |
+| 26.01.2023 | 01.08.2023 | Art. 12 Abs. 1 | geändert | OGS 2023, 3 |
+| 26.01.2023 | 01.08.2023 | Art. 13 Abs. 1 | geändert | OGS 2023, 3 |
+| 26.01.2023 | 01.08.2023 | Art. 18a | eingefügt | OGS 2023, 3 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -238,15 +251,19 @@ OGS 2006, 95
 | Art. 11 Abs. 2 | 25.11.2008 | 01.01.2009 | geändert | OGS 2008, 98 |
 | Art. 11 Abs. 2 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
 | Art. 12 Abs. 1 | 29.06.2018 | 01.08.2019 | geändert | OGS 2018, 23 |
+| Art. 12 Abs. 1 | 26.01.2023 | 01.08.2023 | geändert | OGS 2023, 3 |
 | Art. 12a | 14.04.2016 | 01.08.2016 | eingefügt | OGS 2016, 25 |
+| Art. 13 Abs. 1 | 26.01.2023 | 01.08.2023 | geändert | OGS 2023, 3 |
 | Art. 17 Abs. 1 | 30.05.2012 | 01.01.2012 | geändert | OGS 2012, 38 |
 | Art. 18 Abs. 2 | 30.05.2012 | 01.01.2012 | aufgehoben | OGS 2012, 38 |
+| Art. 18a | 26.01.2023 | 01.08.2023 | eingefügt | OGS 2023, 3 |
 
 [^1]: GDB 410.1
-[^2]: Berichtigung gemäss Beschluss der Redaktionskommission vom 10. Juni 2020 (OGS 2020, 25)
-[^3]: GDB 410.1
-[^4]: Die Änderung bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 2006, 95 konsultiert werden
-[^5]: Unveröffentlicht
-[^6]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 2006, 95 konsultiert werden
+[^2]: Zur gestaffelten Einführung des Stichtags siehe Übergangsbestimmung von Art. 18a
+[^3]: Zur gestaffelten Einführung des Stichtags siehe Übergangsbestimmung von Art. 18a
+[^4]: GDB 410.1
+[^5]: Die Änderung bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 2006, 95 konsultiert werden
+[^6]: Unveröffentlicht
 [^7]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 2006, 95 konsultiert werden
-[^8]: Vom Regierungsrat auf 1. August 2006 in Kraft gesetzt (OGS 2006, 46)
+[^8]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 2006, 95 konsultiert werden
+[^9]: Vom Regierungsrat auf 1. August 2006 in Kraft gesetzt (OGS 2006, 46)
