@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.31"
 title: "Reglement der Konferenz der Generalsekretäre"
 lang: "fr"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.31/versions/4999/show_as_json"
+version: "2023-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.31/versions/7794/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4574"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement de la Conférence des secrétaires généraux
 
-du 11.12.1990 (version entrée en vigueur le 01.01.2003)
+du 11.12.1990 (version entrée en vigueur le 01.08.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -29,6 +29,7 @@ Arrête:
 
 - a) les structures et les procédures administratives;
 - b) le personnel, la gestion financière, l'informatique et l'équipement;
+- b1) la sécurité de l'information;
 - c) l'information et les publications;
 - d) les dossiers qui intéressent l'ensemble des Directions.
 
@@ -64,10 +65,12 @@ BL/AGS 1990 f 588 / d 598
 |---|---|---|---|---|
 | 11.12.1990 | Acte | acte de base | 01.01.1991 | BL/AGS 1990 f 588 / d 598 |
 | 14.11.2002 | Art. 3 | modifié | 01.01.2003 | 2002_120 |
+| 06.07.2023 | Art. 1 al. 2, b1) | introduit | 01.08.2023 | 2023_062 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 11.12.1990 | 01.01.1991 | BL/AGS 1990 f 588 / d 598 |
+| Art. 1 al. 2, b1) | introduit | 06.07.2023 | 01.08.2023 | 2023_062 |
 | Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
