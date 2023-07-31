@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213971/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/237050/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10095"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 432
 Verordnung
 zum Gesetz über die Berufsbildung
 und die Weiterbildung
-vom 6. Juni 2006 (Stand 1. Januar 2022)
+vom 6. Juni 2006 (Stand 1. August 2023)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 20051,
@@ -80,7 +80,7 @@ Absprachen für den bedarfsgerechten Zugang der Bevölkerung zu den Bildungseinr
 § 4
 
 Zulassung zur Berufslehre
-Zur Berufslehre wird zugelassen, wer die allgemeine Schulpflicht erfüllt hat, mindestens 15 Jahre alt ist und die Anforderungen an den gewählten Beruf erfüllt. Über Ausnahmen entscheidet die Dienststelle Berufs- und Weiterbildung 5.
+Zur Berufslehre wird zugelassen, wer die allgemeine Schulpflicht erfüllt hat, mindestens 15 Jahre alt ist und die Anforderungen an den gewählten Beruf erfüllt. Über Ausnahmen entscheidet die Dienststelle Berufs- und Weiterbildung5.
 1
 
 § 5
@@ -389,7 +389,7 @@ die Zusammenarbeit mit allen wichtigen Partnern.
 
 …
 
-2.5 Schulische Bildungsangebot *
+2.5 Schulische Bildungsangebote *
 2.5.1 Berufsfachschulen
 § 22
 
@@ -405,11 +405,10 @@ und Schüpfheim.
 § 22a *
 
 Leistungs- und Verhaltensbeurteilung
-
-1
-
 Die Leistungen der Lernenden werden beurteilt und am Ende jedes Semesters in einem
 Zeugnis festgehalten. Das Zeugnis enthält ausserdem die Beurteilung des Arbeitsverhaltens und des Verhaltens in der Gemeinschaft, die Zahl der Absenzen sowie allfällige Bemerkungen der Klassenlehrperson.
+1
+
 2
 
 Leistungsbeurteilungen sind in den folgenden ganzen und in den dazwischenliegenden
@@ -419,33 +418,37 @@ Note
 Bedeutung
 
 6
-sehr gut
 5
-gut
 4
-genügend
 3
-ungenügend
 2
-schwach
 1
+
+sehr gut
+gut
+genügend
+ungenügend
+schwach
 sehr schwach
-3
-Das Arbeitsverhalten und das Verhalten in der Gemeinschaft werden mit folgenden
-ganzen Noten beurteilt:
 
 Nr. 432
-Note
 
 9
+
+3
+
+Das Arbeitsverhalten und das Verhalten in der Gemeinschaft werden je mit den Prädikaten «übertroffen», «erreicht», «teilweise erreicht» und «nicht erreicht» beurteilt. Im
+Arbeitsverhalten werden die Kompetenzen «eigenverantwortlich arbeiten», «eigene Fähigkeiten einschätzen» und «Methoden und Arbeitswerkzeuge effektiv einsetzen» beurteilt. Im Verhalten in der Gemeinschaft werden die Kompetenzen «aktiv mit anderen zusammenarbeiten», «konstruktiv mit Kritik umgehen» und «respektvoll mit anderen umgehen» beurteilt. *
+Note
+
 Bedeutung
 
-I
-gut
-II
-mangelhaft
-III
-ungenügend
+I*
+…
+II *
+…
+III *
+…
 4
 Das Zeugnis wird gestützt auf die Noten und die Rückmeldungen der Fachlehrpersonen durch die Klassenlehrperson ausgestellt.
 5
@@ -477,6 +480,14 @@ Der Kanton Luzern führt Berufsmaturitätsangebote in Luzern, Emmen, Sursee, Wil
 
 Für die Schulen mit Berufsmaturitätsangebot gilt das Reglement über die Berufsmaturität vom 2. Juli 20136.
 
+6
+
+SRL Nr. 444 (G 2013 296)
+
+10
+
+Nr. 432
+
 § 26a *
 
 Wirtschaftsmittelschulen
@@ -489,20 +500,12 @@ bewilligen.
 
 Die Ausbildung an Wirtschaftsmittelschulen dauert vier Jahre. Während des vierten
 Ausbildungsjahres wird als Voraussetzung für die Zulassung zum Qualifikationsverfahren ein zwölfmonatiges Praktikum absolviert.
-6
-
-SRL Nr. 444 (G 2013 296)
-
-10
-
-Nr. 432
 
 § 26b * Gesundheitsmittelschule
 1
 
 Die Ausbildung an der Gesundheitsmittelschule führt zum eidgenössischen Fähigkeitszeugnis Fachfrau Gesundheit / Fachmann Gesundheit mit integrierter Berufsmaturität.
-Die Dienststelle Berufs- und Weiterbildung kann in Ausnahmefällen den Abschluss
-ohne Berufsmaturität bewilligen.
+Die Dienststelle Berufs- und Weiterbildung kann in Ausnahmefällen den Abschluss ohne Berufsmaturität bewilligen.
 2
 
 Die Ausbildung an der Gesundheitsmittelschule dauert drei Jahre. Während des dritten
@@ -535,20 +538,16 @@ Ausbildungsjahres wird als Voraussetzung für die Zulassung zum Qualifikationsve
 An Wirtschaftsmittelschulen, an der Gesundheitsmittelschule, an der Informatikmittelschule sowie in der Fachklasse Grafik richten sich die Lehrpläne und Wochenstundentafeln nach den Vorgaben des Bundes. Über zusätzliche Fächerangebote entscheidet auf
 Antrag der Schule die Dienststelle Berufs- und Weiterbildung. *
 
+Nr. 432
+
+11
+
 § 27 *
 
 Fachmittelschulen
 Für die Fachmittelschulen gilt das Reglement über die Aufnahme, die Promotion und
 die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern vom 14. Dezember 20047.
 1
-
-7
-
-SRL Nr. 438
-
-Nr. 432
-
-11
 
 § 28 *
 
@@ -584,6 +583,14 @@ Das Bildungs- und Kulturdepartement legt auf Antrag der Dienststelle Berufs- und
 Weiterbildung die Schulorte für die einzelnen Berufe fest. Vorbehalten bleiben ausserkantonale Schulorte, die durch interkantonale Absprache festgelegt werden.
 1
 
+7
+
+SRL Nr. 438
+
+12
+
+Nr. 432
+
 2
 
 Lernende mit Lehrvertrag haben den Unterricht an jener Berufsfachschule zu besuchen, welcher der Beruf zugewiesen ist. Über Ausnahmen entscheidet im Einzelfall die
@@ -591,10 +598,6 @@ Dienststelle Berufs- und Weiterbildung nach Rücksprache mit den betroffenen Sch
 3
 
 Lernende der Wirtschaftsmittelschulen und der Fachmittelschulen können von der zuständigen Dienststelle einem Schulstandort mit einem entsprechenden Schulangebot zugeteilt werden. *
-
-12
-
-Nr. 432
 
 § 31
 
@@ -637,6 +640,10 @@ Lehrmittel, wie Bücher und Kopien, und persönliches Schulmaterial, soweit daf�
 Bildungs- und Kulturdepartement legt einen Höchstbetrag fest.
 1
 
+Nr. 432
+
+13
+
 2
 
 In der höheren Berufsbildung und in der Weiterbildung tragen die Lernenden die
@@ -651,10 +658,6 @@ Die Lernenden haben die von den Lehrpersonen angeordneten Prüfungen zu absolvie
 2
 
 Gegen Lernende, die gegen Prüfungsregeln oder Anordnungen von Prüfenden verstossen, können Disziplinarmassnahmen verfügt werden.
-
-Nr. 432
-
-13
 
 § 35
 
@@ -702,6 +705,10 @@ Im Rahmen der kantonalen Vorgaben liegt die Organisation der Förderangebote bei
 einzelnen Schule. Die Angebote werden kantonal koordiniert. *
 1
 
+14
+
+Nr. 432
+
 2
 
 Stütz- und Freikurse sind nach Möglichkeit so anzusetzen, dass sie die Arbeitszeit im
@@ -717,14 +724,6 @@ Lernende mit besonderen Begabungen
 Die Schule sorgt dafür, dass Lernende mit besonderen schulischen Fähigkeiten oder
 besonders hoher Leistungsbereitschaft entsprechend gefördert werden.
 1
-
-8
-
-SRL Nr. 544
-
-14
-
-Nr. 432
 
 2
 
@@ -772,15 +771,18 @@ Die Dienststelle Berufs- und Weiterbildung sorgt in Absprache mit den Berufsbild
 
 Die Begleitung umfasst alle Lernorte und auch das Umfeld der Lernenden, soweit es
 mit der Ausbildung zusammenhängt.
+8
+
+SRL Nr. 544
+
+Nr. 432
+
+15
 
 2.8 … *
 § 42 *
 
 …
-
-Nr. 432
-
-15
 
 2.9 Disziplinarordnung
 § 43
@@ -831,6 +833,10 @@ Lehrpersonen sind befugt, Lernenden Verweise zu erteilen und sie von Unterrichts
 
 Der Schulleitung stehen alle Disziplinarkompetenzen zu.
 
+16
+
+Nr. 432
+
 3 Ausbildung der Berufsbildnerinnen und
 Berufsbildner
 § 46
@@ -839,10 +845,6 @@ Kurse für Berufsbildnerinnen und Berufsbildner
 Die Dienststelle Berufs- und Weiterbildung sorgt für ein ausreichendes Angebot an
 Kursen für Berufsbildnerinnen und Berufsbildner.
 1
-
-16
-
-Nr. 432
 
 2
 
@@ -899,6 +901,10 @@ der Dienststelle Berufs- und Weiterbildung oder von Dritten durchgeführt werden
 
 Angebote Dritter können vom Kanton unterstützt werden.
 
+Nr. 432
+
+17
+
 § 51
 
 Kursgebühren
@@ -909,10 +915,6 @@ zu bezahlen.
 2
 
 Die Kursgebühren werden von der durchführenden Institution je nach Dauer und Umfang des Angebots festgelegt, wobei unter Berücksichtigung der Bundes- und Kantonsbeiträge weitgehende Kostendeckung zu erreichen ist.
-
-Nr. 432
-
-17
 
 4 Höhere Berufsbildung
 4.1 Höhere Fachschulen
@@ -950,6 +952,10 @@ Fachprüfungen bereitstellen.
 Der Kanton fördert die Vorbereitungsangebote durch Information, Koordination und
 Beiträge im Rahmen der verfügbaren Mittel.
 
+18
+
+Nr. 432
+
 5 Weiterbildung
 5.1 Berufsorientierte Weiterbildung
 § 55
@@ -957,11 +963,6 @@ Beiträge im Rahmen der verfügbaren Mittel.
 
 Der Kanton fördert die berufsorientierte Weiterbildung durch Information und Beiträge
 im Rahmen der verfügbaren Mittel. Er kann gegen Entschädigung Räume und Einrichtungen zur Verfügung stellen.
-
-18
-
-Nr. 432
-
 2
 
 Die kantonalen Schulen können berufsorientierte Weiterbildung anbieten. Deren
@@ -987,6 +988,10 @@ Er arbeitet mit den Anbieterinnen und Anbietern und deren Dachorganisationen zus
 
 Er kann sich an Weiterbildungsprojekten beteiligen.
 
+Nr. 432
+
+19
+
 6 Qualifikationsverfahren
 6.1 Organisation und Aufgaben
 § 57
@@ -1009,10 +1014,6 @@ f. * Vorbereitung der Geschäfte der kantonalen Prüfungskommission.
 Der Regierungsrat kann die Führung des Kompetenzzentrums privaten Organisationen
 übertragen.
 1
-
-Nr. 432
-
-19
 
 3
 
@@ -1044,7 +1045,13 @@ d.
 erstattet dem Bildungs- und Kulturdepartement jährlich Bericht über Ablauf und
 Ergebnis der Qualifikationsverfahren,
 e. * genehmigt jährlich das Prüfungsprogramm.
+
+20
+
+Nr. 432
+
 3
+
 Die kantonale Prüfungskommission wählt aus ihrer Mitte einen Vizepräsidenten oder
 eine Vizepräsidentin. Sie gibt sich eine Geschäftsordnung, die der Genehmigung des
 Bildungs- und Kulturdepartementes bedarf. *
@@ -1073,18 +1080,11 @@ Die Dienststelle Berufs- und Weiterbildung *
 a. * erlässt Anordnungen und Weisungen für das Qualifikationsverfahren in Allgemeinbildung in der beruflichen Grundbildung,
 b. * entscheidet über die Zulassung zum Qualifikationsverfahren,
 c. * vertritt den Kanton im Zusammenhang mit Qualifikationsverfahren unter Einbezug der Prüfungsleitung gegenüber dem Bund und den anderen Kantonen,
-1
-
-20
-
-Nr. 432
-
-d. *
-
-ist zuständig für weitere Entscheide im Zusammenhang mit Qualifikationsverfahren, soweit sie nicht anderen Organen übertragen sind.
+d. * ist zuständig für weitere Entscheide im Zusammenhang mit Qualifikationsverfahren, soweit sie nicht anderen Organen übertragen sind.
 2
 Der Leiter oder die Leiterin der Dienststelle Berufs- und Weiterbildung unterzeichnet
 mit dem Präsidenten oder der Präsidentin der kantonalen Prüfungskommission die Fähigkeitszeugnisse und Berufsatteste. *
+1
 
 § 61
 
@@ -1100,6 +1100,10 @@ Verfügung zu stellen.
 Die Qualifikationsverfahren an Schulen mit Berufsmaturitätsangebot und an Fachmittelschulen sowie an höheren Fachschulen richten sich nach den entsprechenden eidgenössischen und kantonalen Bestimmungen. Die Bestimmungen der §§ 57–69 kommen
 sinngemäss zur Anwendung, soweit sie dem übergeordneten Recht nicht widersprechen.
 1
+
+Nr. 432
+
+21
 
 6.2 Rechte und Pflichten der Lernenden
 § 63
@@ -1121,10 +1125,6 @@ bei Betrug im Rahmen von Qualifikationsverfahren, insbesondere bei Gebrauch uner
 Erarbeitung von schriftlichen Arbeiten und bei der Erstellung von Plagiaten, können die
 Qualifikationsverfahren ganz oder teilweise für nicht bestanden erklärt werden.
 1
-
-Nr. 432
-
-21
 
 § 65
 
@@ -1153,6 +1153,10 @@ Die Dienststelle Berufs- und Weiterbildung nimmt in dem für die Qualifikationsv
 
 Die Bestimmungen der §§ 57–65 gelten sinngemäss.
 
+22
+
+Nr. 432
+
 6.4 Anrechnung von Lernleistungen und Nachholbildung
 § 68
 
@@ -1172,10 +1176,6 @@ dokumentiert sind (Selbstevaluation) und
 b. * diese Kompetenzen durch die zuständige Validierungsbehörde institutionell überprüft und anerkannt worden sind (Fremdevaluation).
 3
 Das Validierungsverfahren ist unentgeltlich. *
-
-22
-
-Nr. 432
 
 § 69
 
@@ -1208,6 +1208,11 @@ Sie unterstützt die Lehrpersonen der Sekundarstufe I und II in der Berufs- und 
 
 Sie hilft Jugendlichen und Erwachsenen bei der Zusammenstellung von Lernleistungen
 und Kompetenznachweisen.
+
+Nr. 432
+
+23
+
 4
 
 Sie arbeitet mit den Betrieben, den Organisationen der Arbeitswelt und mit den Bildungsinstitutionen aller Stufen zusammen.
@@ -1227,10 +1232,6 @@ Fachpersonen
 Die Fachpersonen für Information und Beratung arbeiten mit den Bildungspartnern und
 den kantonalen Stellen zusammen.
 1
-
-Nr. 432
-
-23
 
 2
 
@@ -1266,6 +1267,14 @@ Anerkennung
 Abschlüsse privater Anbieterinnen können anerkannt werden, wenn diese die gesetzlichen Vorgaben und die erforderlichen Qualitätsstandards erfüllen.
 1
 
+9
+
+SRL Nr. 38
+
+24
+
+Nr. 432
+
 2
 
 Anbieterinnen anerkannter Abschlüsse unterliegen der Aufsicht der zuständigen
@@ -1283,14 +1292,6 @@ um eine Bildungsbewilligung nachzusuchen.
 
 Die Erteilung, die Verweigerung und der Entzug der Bildungsbewilligung richten sich
 sinngemäss nach den §§ 7 und 8 Absatz 1.
-
-9
-
-SRL Nr. 38
-
-24
-
-Nr. 432
 
 § 75
 
@@ -1334,6 +1335,11 @@ oder Dritte mit der Aufsicht über private Anbieterinnen beauftragen. Die privat
 Die Dienststelle Berufs- und Weiterbildung oder die mit der Aufsicht beauftragten
 Dritten erstatten dem Bildungs- und Kulturdepartement Bericht und stellen Antrag für
 zu ergreifende Massnahmen.
+
+Nr. 432
+
+25
+
 3
 
 Das Bildungs- und Kulturdepartement ordnet nach vorgängiger Anhörung der privaten
@@ -1344,10 +1350,6 @@ zu führen.
 
 Private Anbieterinnen, bei welchen Mängeln festgestellt wurden, haben die Kosten des
 Aufsichtsverfahrens und notwendiger Massnahmen zu tragen.
-
-Nr. 432
-
-25
 
 9 Finanzierung
 9.1 Bildungsangebote
@@ -1388,6 +1390,10 @@ der mit dem Träger abgeschlossenen Leistungsvereinbarung. Die vom Kanton ausger
 der Kosten sind vom privaten Träger zu übernehmen.
 1
 
+26
+
+Nr. 432
+
 § 81
 
 Betriebsbeiträge an überbetriebliche Kurse
@@ -1404,10 +1410,6 @@ Die Pauschalen orientieren sich am effektiven Aufwand und können je nach Beruf 
 Das Bildungs- und Kulturdepartement kann aus wichtigen Gründen befristet höhere
 Pauschalen bewilligen, namentlich wenn wegen Investitionen höhere Betriebskosten
 entstehen.
-
-26
-
-Nr. 432
 
 § 82
 
@@ -1444,6 +1446,14 @@ Gesetzes höchstens 50 Prozent der Kosten. Für Angebote zum Erwerb und zum Erha
 von Grundkompetenzen Erwachsener gemäss dem Bundesgesetz über die Weiterbildung
 vom 20. Juni 201410 können höhere Beiträge gewährt werden. *
 
+10
+
+SR 419.1
+
+Nr. 432
+
+27
+
 § 84 *
 
 Qualifikationsverfahren
@@ -1464,13 +1474,6 @@ und -experten wird vom Regierungsrat festgelegt. *
 4
 
 Kandidatinnen und Kandidaten ohne Lehrvertrag werden das erforderliche Material sowie allfällige zusätzliche Kosten ganz oder teilweise in Rechnung gestellt. Die Bezahlung der Kosten ist Voraussetzung für die Zulassung zum Qualifikationsverfahren.
-10
-
-SR 419.1
-
-Nr. 432
-
-27
 
 § 85
 
@@ -1503,6 +1506,14 @@ gelten bis Ende 2007 die bisherigen kantonalen Finanzierungsregelungen.
 Die vom Kanton zu erhebenden Schulgelder und Gebühren richten sich nach der
 Schulgeldverordnung des Kantons Luzern11.
 
+11
+
+SRL Nr. 544
+
+28
+
+Nr. 432
+
 10 Schlussbestimmungen
 § 87a *
 
@@ -1519,34 +1530,25 @@ b.
 Reglement über das Absenzen- und Disziplinarwesen in den Berufsschulen vom
 2. September 198313,
 c.
-Reglement über die Angebote des 10. Schuljahres vom 12. Februar 1998 14,
-1
-
-11
-12
-13
-14
-
-SRL Nr. 544
-G 1982 125 (SRL Nr. 425)
-G 1983 175 (SRL Nr. 443)
-G 1998 62 (SRL Nr. 411)
-
-28
-
-Nr. 432
-Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 199415.
-
+Reglement über die Angebote des 10. Schuljahres vom 12. Februar 199814,
 d.
+Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 199415.
+1
 
 § 89
 1
 
+12
+13
+14
 15
 
 Inkrafttreten
 Die Verordnung tritt am 1. August 2006 in Kraft. Sie ist zu veröffentlichen.
 
+G 1982 125 (SRL Nr. 425)
+G 1983 175 (SRL Nr. 443)
+G 1998 62 (SRL Nr. 411)
 G 1994 69 (SRL Nr. 450)
 
 Nr. 432
@@ -1578,6 +1580,11 @@ Titel 2.4.1
 Titel 2.5
 § 22 Abs. 2
 § 22a
+§ 22a Abs. 3
+§ 22a Abs. 3, Tabelle, "I"
+§ 22a Abs. 3, Tabelle, "II"
+§ 22a Abs. 3, Tabelle,
+"III"
 Titel 2.5.2
 § 25
 § 26
@@ -1610,11 +1617,6 @@ Titel 2.8
 § 57 Abs. 3
 § 57 Abs. 3
 § 57 Abs. 4
-§ 58
-§ 58 Abs. 1
-§ 58 Abs. 2
-§ 58 Abs. 2, a.
-§ 58 Abs. 2, e.
 
 Beschlussdatum
 06.06.2006
@@ -1640,6 +1642,98 @@ Beschlussdatum
 19.06.2009
 19.06.2009
 06.05.2008
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
+
+Inkrafttreten
+01.08.2006
+20.01.2008
+01.08.2009
+01.08.2010
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2013
+01.08.2009
+01.08.2014
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+15.05.2008
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+
+Änderung
+Erstfassung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+
+Fundstelle G
+G 2006 116
+G 2008 10
+G 2009 189
+G 2012 272
+G 2009 189
+G 2009 189
+G 2009 189
+G 2009 189
+G 2009 189
+G 2009 189
+G 2009 189
+G 2009 189
+G 2009 189
+G 2013 295
+G 2009 189
+G 2013 305
+G 2009 189
+G 2009 189
+G 2009 189
+G 2009 189
+G 2009 189
+G 2009 189
+G 2008 175
+G 2023-058
+G 2023-058
+G 2023-058
+G 2023-058
+
 13.11.2012
 13.11.2012
 02.07.2013
@@ -1672,36 +1766,7 @@ Beschlussdatum
 19.06.2009
 23.05.2017
 23.05.2017
-23.05.2017
-23.05.2017
-23.05.2017
-19.06.2009
-19.06.2009
 
-Inkrafttreten
-01.08.2006
-20.01.2008
-01.08.2009
-01.08.2010
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2013
-01.08.2009
-01.08.2014
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-15.05.2008
 01.08.2010
 01.08.2010
 01.08.2013
@@ -1734,36 +1799,7 @@ Inkrafttreten
 01.08.2009
 01.08.2017
 01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2009
-01.08.2009
 
-Änderung
-Erstfassung
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
 geändert
 geändert
 geändert
@@ -1792,40 +1828,11 @@ geändert
 aufgehoben
 geändert
 geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
 geändert
 geändert
 geändert
 eingefügt
 
-Fundstelle G
-G 2006 116
-G 2008 10
-G 2009 189
-G 2012 272
-G 2009 189
-G 2009 189
-G 2009 189
-G 2009 189
-G 2009 189
-G 2009 189
-G 2009 189
-G 2009 189
-G 2009 189
-G 2013 295
-G 2009 189
-G 2013 305
-G 2009 189
-G 2009 189
-G 2009 189
-G 2009 189
-G 2009 189
-G 2009 189
-G 2008 175
 G 2012 272
 G 2012 272
 G 2013 296
@@ -1858,14 +1865,14 @@ G 2017-058
 G 2009 189
 G 2017-058
 G 2017-058
-G 2017-058
-G 2017-058
-G 2017-058
-G 2009 189
-G 2009 189
 
 30
 Element
+§ 58
+§ 58 Abs. 1
+§ 58 Abs. 2
+§ 58 Abs. 2, a.
+§ 58 Abs. 2, e.
 § 58 Abs. 3
 § 59
 § 59 Abs. 1
@@ -1911,6 +1918,11 @@ Titel 7.2
 Nr. 432
 Beschlussdatum
 23.05.2017
+23.05.2017
+23.05.2017
+19.06.2009
+19.06.2009
+23.05.2017
 19.06.2009
 23.05.2017
 19.06.2009
@@ -1954,6 +1966,11 @@ Beschlussdatum
 
 Inkrafttreten
 01.08.2017
+01.08.2017
+01.08.2017
+01.08.2009
+01.08.2009
+01.08.2017
 01.08.2009
 01.08.2017
 01.08.2009
@@ -1996,6 +2013,11 @@ Inkrafttreten
 01.08.2021
 
 Änderung
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -2039,6 +2061,11 @@ eingefügt
 aufgehoben
 
 Fundstelle G
+G 2017-058
+G 2017-058
+G 2017-058
+G 2009 189
+G 2009 189
 G 2017-058
 G 2009 189
 G 2017-058
@@ -2439,6 +2466,10 @@ Beschlussdatum
 23.08.2021
 09.11.2021
 09.11.2021
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
 
 Nr. 432
 Inkrafttreten
@@ -2483,6 +2514,10 @@ Inkrafttreten
 01.09.2021
 01.01.2022
 01.01.2022
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 
 Element
 § 26
@@ -2526,6 +2561,11 @@ Element
 § 72 Abs. 2
 § 73 Abs. 1
 § 73 Abs. 2
+§ 22a Abs. 3
+§ 22a Abs. 3, Tabelle, "I"
+§ 22a Abs. 3, Tabelle, "II"
+§ 22a Abs. 3, Tabelle,
+"III"
 
 Änderung
 geändert
@@ -2568,6 +2608,10 @@ geändert
 aufgehoben
 geändert
 geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
 aufgehoben
 
 Fundstelle G
@@ -2612,3 +2656,7 @@ G 2021-036
 G 2021-055
 G 2021-073
 G 2021-073
+G 2023-058
+G 2023-058
+G 2023-058
+G 2023-058
