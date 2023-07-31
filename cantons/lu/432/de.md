@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2022-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/432/versions/3845/show_as_json"
+version: "2023-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/432/versions/4130/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10095"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über die Berufsbildung und die Weiterbildung
 
-vom 06.06.2006 (Stand 01.01.2022)
+vom 06.06.2006 (Stand 01.08.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -202,7 +202,7 @@ beschliesst:
 
 ###### § 21 \* …
 
-## 2.5 Schulische Bildungsangebot \*
+## 2.5 Schulische Bildungsangebote \*
 
 ### 2.5.1 Berufsfachschulen
 
@@ -227,13 +227,13 @@ beschliesst:
 | 2 | schwach |
 | 1 | sehr schwach |
 
-<sup>3</sup> Das Arbeitsverhalten und das Verhalten in der Gemeinschaft werden mit folgenden ganzen Noten beurteilt:
+<sup>3</sup> Das Arbeitsverhalten und das Verhalten in der Gemeinschaft werden je mit den Prädikaten «übertroffen», «erreicht», «teilweise erreicht» und «nicht erreicht» beurteilt. Im Arbeitsverhalten werden die Kompetenzen «eigenverantwortlich arbeiten», «eigene Fähigkeiten einschätzen» und «Methoden und Arbeitswerkzeuge effektiv einsetzen» beurteilt. Im Verhalten in der Gemeinschaft werden die Kompetenzen «aktiv mit anderen zusammenarbeiten», «konstruktiv mit Kritik umgehen» und «respektvoll mit anderen umgehen» beurteilt. \*
 
 | Note | Bedeutung |
 |---|---|
-| I | gut |
-| II | mangelhaft |
-| III | ungenügend |
+| I \* | … |
+| II \* | … |
+| III \* | … |
 
 <sup>4</sup> Das Zeugnis wird gestützt auf die Noten und die Rückmeldungen der Fachlehrpersonen durch die Klassenlehrperson ausgestellt.
 
@@ -847,6 +847,10 @@ G 2006 116
 | Titel 2.5 | 19.06.2009 | 01.08.2009 | eingefügt | G 2009 189 |
 | § 22 Abs. 2 | 19.06.2009 | 01.08.2009 | aufgehoben | G 2009 189 |
 | § 22a | 06.05.2008 | 15.05.2008 | eingefügt | G 2008 175 |
+| § 22a Abs. 3 | 13.06.2023 | 01.08.2023 | geändert | G 2023-058 |
+| § 22a Abs. 3, Tabelle, "I" | 13.06.2023 | 01.08.2023 | aufgehoben | G 2023-058 |
+| § 22a Abs. 3, Tabelle, "II" | 13.06.2023 | 01.08.2023 | aufgehoben | G 2023-058 |
+| § 22a Abs. 3, Tabelle, "III" | 13.06.2023 | 01.08.2023 | aufgehoben | G 2023-058 |
 | Titel 2.5.2 | 13.11.2012 | 01.08.2010 | geändert | G 2012 272 |
 | § 25 | 13.11.2012 | 01.08.2010 | geändert | G 2012 272 |
 | § 26 | 02.07.2013 | 01.08.2013 | geändert | G 2013 296 |
@@ -1031,6 +1035,10 @@ G 2006 116
 | 23.08.2021 | 01.09.2021 | § 72 Abs. 2 | geändert | G 2021-055 |
 | 09.11.2021 | 01.01.2022 | § 73 Abs. 1 | geändert | G 2021-073 |
 | 09.11.2021 | 01.01.2022 | § 73 Abs. 2 | aufgehoben | G 2021-073 |
+| 13.06.2023 | 01.08.2023 | § 22a Abs. 3 | geändert | G 2023-058 |
+| 13.06.2023 | 01.08.2023 | § 22a Abs. 3, Tabelle, "I" | aufgehoben | G 2023-058 |
+| 13.06.2023 | 01.08.2023 | § 22a Abs. 3, Tabelle, "II" | aufgehoben | G 2023-058 |
+| 13.06.2023 | 01.08.2023 | § 22a Abs. 3, Tabelle, "III" | aufgehoben | G 2023-058 |
 
 [^1]: SRL Nr. 430
 [^2]: SR 412.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
