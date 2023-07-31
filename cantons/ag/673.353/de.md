@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "673.353"
 title: "Reglement über die Einschätzung und Schadenerledigung bei Gebäuden"
 lang: "de"
-version: "2020-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.353/versions/2802/show_as_json"
+version: "2023-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.353/versions/3329/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32077"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Einschätzung und Schadenerledigung bei Gebäuden
 
 (Schätzungsreglement)
 
-Vom 07.12.2007 (Stand 01.01.2020)
+Vom 07.12.2007 (Stand 01.08.2023)
 
 Der Verwaltungsrat der Aargauischen Gebäudeversicherungsanstalt,
 
@@ -27,19 +27,19 @@ beschliesst:
 
 ###### § 1
 
-<sup>1</sup> Die Geschäftsleitung setzt für die Einschätzung und Schadenerledigung bei Gebäuden Schätzungsexpertinnen und -experten beziehungsweise Schadenexpertinnen und -experten ein. \*
+<sup>1</sup> Die Geschäftsleitung kann für die Einschätzung und Schadenerledigung bei Gebäuden Schätzungsexpertinnen und -experten beziehungsweise Schadenexpertinnen und -experten einsetzen. \*
 
 <sup>2</sup> Sie sorgt dabei für eine zweckmässige Arbeitsaufteilung.
 
 <sup>2<sup>bis</sup></sup> Die Schätzungsexpertinnen und -experten beziehungsweise die Schadenexpertinnen und -experten werden nach Bedarf örtlich auf Regionen zugeteilt. \*
 
-<sup>3</sup> Die Geschäftsleitung kann vorübergehend Hilfskräfte für Schätzungsarbeiten einstellen, sofern der Arbeitsanfall dies erfordert. \*
+<sup>3</sup> Die Geschäftsleitung kann vorübergehend Hilfskräfte für Schätzungsarbeiten und Schadenserledigungen einstellen, sofern der Arbeitsanfall dies erfordert. \*
 
 ###### § 2
 
 <sup>1</sup> Die Schätzungsexpertinnen und -experten beziehungsweise Schadenexpertinnen und -experten führen Einschätzungen, Schadenerledigungen und Schätzungsrevisionen durch und nehmen Aufgaben im Zusammenhang mit der Elementarschadenprävention wahr. \*
 
-<sup>2</sup> Zur Ermittlung von speziellen Versicherungswerten können die Schätzungsexpertinnen und -experten beziehungsweise Schadenexpertinnen und -experten in Absprache mit der Chefschätzerin beziehungsweise dem Chefschätzer externe Beratende beiziehen. \*
+<sup>2</sup> … \*
 
 ###### § 3
 
@@ -53,7 +53,7 @@ beschliesst:
 
 ###### § 4
 
-<sup>1</sup> Die Schätzung erfolgt auf Grund einer eingehenden Besichtigung des Gebäudes nach den in diesem Reglement enthaltenen Bewertungsnormen.
+<sup>1</sup> Die Gebäudeversicherung kann für die Gebäudeschätzung auf die Begehung des Gebäudes verzichten. \*
 
 # 2. Einschätzung der Gebäude
 
@@ -76,7 +76,7 @@ beschliesst:
 
 ###### § 7
 
-<sup>1</sup> Sollen Bestandteile der Liegenschaft, auf der das Gebäude steht, gestützt auf § 33 Abs. 2 lit. a GebVG freiwillig mitversichert werden (Umgebungsversicherung), sind sie im Schätzungsprotokoll mit Wertangabe aufzuführen.
+<sup>1</sup> Sollen Bestandteile der Liegenschaft, auf der das Gebäude steht, gestützt auf § 33 Abs. 2 lit. a GebVG freiwillig mitversichert werden (Umgebungsversicherung), sind sie mit Wertangabe der Gebäudeversicherung mitzuteilen. \*
 
 <sup>2</sup> Zusätzliche Aufräumungskosten können, soweit sie in der Grunddeckung nicht enthalten sind, freiwillig versichert werden (Aufräumungskostenversicherung). \*
 
@@ -124,7 +124,7 @@ beschliesst:
 
 <sup>2</sup> Sachen, die bisher als Fahrhabe oder nicht versichert waren und nach der Richtlinie Vollzug Abgrenzung nun unter die Gebäudeversicherung fallen, sind bei der Nachschätzung des Gebäudes zu berücksichtigen.
 
-<sup>3</sup> Die Gebäudeeigentümerin beziehungsweise der Gebäudeeigentümer ist anlässlich der Schätzung auf die Änderungen aufmerksam zu machen.
+<sup>3</sup> … \*
 
 ###### § 12
 
@@ -136,7 +136,7 @@ beschliesst:
 
 ###### § 13
 
-<sup>1</sup> Die Abschätzung der Brand- und Elementarschäden erfolgt auf Grund einer eingehenden Besichtigung des beschädigten Gebäudes.
+<sup>1</sup> Die Gebäudeversicherung kann auf die Besichtigung des beschädigten Gebäudes verzichten. \*
 
 <sup>2</sup> Den Versicherten ist der Zeitpunkt der Abschätzung rechtzeitig bekannt zu geben. Sie sind berechtigt, hiezu auf eigene Kosten eine Sachverständige beziehungsweise einen Sachverständigen beizuziehen. Das Resultat der Schätzung wird in einem Abschätzungsformular festgehalten.
 
@@ -215,6 +215,13 @@ Rickenbach
 | 30.08.2019 | 01.01.2020 | § 9 Abs. 2 | geändert | 2019/7-05 |
 | 30.08.2019 | 01.01.2020 | Titel 5. | geändert | 2019/7-05 |
 | 30.08.2019 | 01.01.2020 | § 19 | eingefügt | 2019/7-05 |
+| 27.06.2023 | 01.08.2023 | § 1 Abs. 1 | geändert | 2023/06-02 |
+| 27.06.2023 | 01.08.2023 | § 1 Abs. 3 | geändert | 2023/06-02 |
+| 27.06.2023 | 01.08.2023 | § 2 Abs. 2 | aufgehoben | 2023/06-02 |
+| 27.06.2023 | 01.08.2023 | § 4 Abs. 1 | geändert | 2023/06-02 |
+| 27.06.2023 | 01.08.2023 | § 7 Abs. 1 | geändert | 2023/06-02 |
+| 27.06.2023 | 01.08.2023 | § 11 Abs. 3 | aufgehoben | 2023/06-02 |
+| 27.06.2023 | 01.08.2023 | § 13 Abs. 1 | geändert | 2023/06-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -222,16 +229,23 @@ Rickenbach
 |---|---|---|---|---|
 | Erlass | 07.12.2007 | 01.01.2008 | Erstfassung | 2008 S. 4 |
 | § 1 Abs. 1 | 20.03.2015 | 01.01.2015 | geändert | 2015/3-09 |
+| § 1 Abs. 1 | 27.06.2023 | 01.08.2023 | geändert | 2023/06-02 |
 | § 1 Abs. 2<sup>bis</sup> | 20.03.2015 | 01.01.2015 | eingefügt | 2015/3-09 |
 | § 1 Abs. 3 | 20.03.2015 | 01.01.2015 | geändert | 2015/3-09 |
+| § 1 Abs. 3 | 27.06.2023 | 01.08.2023 | geändert | 2023/06-02 |
 | § 2 Abs. 1 | 20.03.2015 | 01.01.2015 | geändert | 2015/3-09 |
 | § 2 Abs. 2 | 20.03.2015 | 01.01.2015 | geändert | 2015/3-09 |
+| § 2 Abs. 2 | 27.06.2023 | 01.08.2023 | aufgehoben | 2023/06-02 |
 | § 3 Abs. 3 | 20.03.2015 | 01.01.2015 | geändert | 2015/3-09 |
+| § 4 Abs. 1 | 27.06.2023 | 01.08.2023 | geändert | 2023/06-02 |
+| § 7 Abs. 1 | 27.06.2023 | 01.08.2023 | geändert | 2023/06-02 |
 | § 7 Abs. 2 | 18.03.2019 | 01.01.2020 | geändert | 2019/7-02 |
 | § 7 Abs. 3 | 18.03.2019 | 01.01.2020 | eingefügt | 2019/7-02 |
 | § 7 Abs. 4 | 18.03.2019 | 01.01.2020 | eingefügt | 2019/7-02 |
 | § 8 Abs. 1 | 30.08.2019 | 01.01.2020 | geändert | 2019/7-05 |
 | § 9 Abs. 2 | 30.08.2019 | 01.01.2020 | geändert | 2019/7-05 |
+| § 11 Abs. 3 | 27.06.2023 | 01.08.2023 | aufgehoben | 2023/06-02 |
+| § 13 Abs. 1 | 27.06.2023 | 01.08.2023 | geändert | 2023/06-02 |
 | § 13 Abs. 3 | 20.03.2015 | 01.01.2015 | geändert | 2015/3-09 |
 | Titel 5. | 30.08.2019 | 01.01.2020 | geändert | 2019/7-05 |
 | § 19 | 30.08.2019 | 01.01.2020 | eingefügt | 2019/7-05 |
