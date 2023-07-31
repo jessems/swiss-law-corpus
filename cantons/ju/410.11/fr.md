@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.11"
 title: "Loi sur l’école obligatoire"
 lang: "fr"
-version: "2022-11-15"
-source: "https://www.lexfind.ch/tolv/222741/fr"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231460/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8887"
 format: "pdf"
 ---
@@ -84,10 +84,9 @@ jeunes à besoins
 éducatifs
 particuliers
 
-Art. 449) 1 L’école pourvoit à l’intégration dans une classe ordinaire, dans
-une classe de soutien ou dans une autre structure, des enfants et des
-jeunes à besoins éducatifs particuliers ou qui sont en situation de
-handicap.
+Art. 449) 1 L’école pourvoit à l’intégration dans une classe ordinaire ou
+dans une autre structure des enfants et des jeunes à besoins éducatifs
+particuliers ou qui sont en situation de handicap.64)
 L’intégration se fait en fonction de la nature des besoins éducatifs
 particuliers ou du handicap et dans tous les cas où elle est bénéfique à
 l’enfant. Elle doit répondre aux besoins de ce dernier par les mesures
@@ -354,28 +353,67 @@ cadre de l'école ordinaire s'avèrent insuffisantes, des mesures
 renforcées sont allouées en fonction des besoins individuels qui sont
 déterminés selon une procédure d'évaluation standardisée sur le plan
 intercantonal.
-3 Les mesures de pédagogie spécialisée comprennent notamment :
+3 Les mesures de pédagogie spécialisée comprennent64) :
 
-a) l'éducation précoce spécialisée;
-b) le conseil et le soutien, l’enseignement d’appui, le soutien
-pédagogique spécialisé ambulatoire et les classes particulières;
-c) les mesures d'enseignement spécialisé en institution de pédagogie
+a)
+l'éducation précoce spécialisée;
+b)64) le conseil et le soutien, le soutien pédagogique spécialisé
+ambulatoire, les classes de transition ainsi que les structures et
+dispositifs particuliers, tels que la session d'enrichissement, la
+structure de soutien, la structure ressources et le dispositif
+d'orientation;
+c)
+les mesures d'enseignement spécialisé en institution de pédagogie
 spécialisée (scolarisation et éducation spécialisées, accueil en
 structures de jour ou à caractère résidentiel);
-d) la logopédie et la psychomotricité, à titre de mesures pédagothérapeutiques;
-e) la musicothérapie.
-4
+d)
+la logopédie et la psychomotricité, à titre de mesures pédagothérapeutiques;
+64)
+e)
+l'art-thérapie, pour autant que celle-ci fasse partie du catalogue des
+prestations de l'institution de pédagogie spécialisée;
+65)
+f)
+toute autre mesure mise en place par le Gouvernement, par voie
+d'ordonnance, pour répondre à des besoins spécifiques.
 
-Les enseignants chargés des mesures de pédagogie spécialisée
-reçoivent une formation spécifique.
-Destinataires
-
-Art. 2949) 1 Peuvent bénéficier de mesures de pédagogie spécialisée les
-enfants dès leur naissance jusqu'à l'âge de vingt ans révolus qui ont leur
-résidence habituelle dans le Canton.
 7
 
 410.11
+
+4 Les mesures de pédagogie spécialisée sont subsidiaires aux mesures
+
+de l'assurance-invalidité.64)
+Limitations
+
+Art. 28a65) Le Gouvernement définit les conditions d'accréditation des
+prestataires externes, les principes auxquels doivent répondre leurs
+prestations et les tarifs applicables. Il peut également limiter le volume de
+prestations et le secteur géographique d'activité de ces prestataires.
+
+Types de
+mesures
+
+Art. 28b65) 1 Les mesures de pédagogie spécialisée comprennent les
+mesures ordinaires et les mesures renforcées.
+2 Les mesures renforcées se caractérisent par certains ou par l'ensemble
+
+des critères suivants :
+a) une longue durée;
+b) une intensité soutenue;
+c) un niveau élevé de spécialisation des intervenants;
+d) des conséquences marquantes sur la vie quotidienne, sur
+l'environnement social ou sur le parcours de vie de l'enfant ou du
+jeune.
+3
+
+Le Gouvernement définit, par voie d'ordonnance, les mesures
+ordinaires et les mesures renforcées.
+Destinataires
+
+Art. 2949) 1 Peuvent bénéficier de mesures de pédagogie spécialisée les
+enfants et les jeunes, dès leur naissance jusqu'à l'âge de vingt ans
+révolus, qui ont leur résidence habituelle dans le Canton.64)
 2 Avant le début de la scolarité, des mesures sont octroyées s'il est établi
 
 que le développement de l'enfant est limité ou compromis, ou si l'enfant
@@ -387,14 +425,18 @@ que l'enfant est limité dans ses possibilités de développement et de
 formation au point de ne pas pouvoir suivre l'enseignement de l'école
 ordinaire sans soutien spécifique ou lorsqu'un besoin éducatif particulier
 est indiqué/nécessaire.
-4
 
-Après la scolarité obligatoire, seules peuvent être garanties les
-prestations de base pour les enfants de cette catégorie, au sens de
-l'accord intercantonal sur la collaboration dans le domaine de la
-pédagogie spécialisée47). Le Gouvernement arrête et précise, par voie
-d'ordonnance, ces prestations; il peut prévoir des prestations
-supplémentaires.
+8
+
+410.11
+
+4 Après la scolarité obligatoire, seules sont garantis l'aide et les moyens
+
+nécessaires pour permettre aux enfants et aux jeunes ayant des besoins
+particuliers liés à un handicap d'étudier, de se former et de se présenter
+aux procédures de qualifications ou d'examens de maturité, dans des
+conditions optimales. Le Gouvernement arrête et précise, par voie
+d'ordonnance, ces prestations.64)
 Gratuité
 
 Art. 29a50) 1 Les mesures de pédagogie spécialisée sont gratuites pour
@@ -411,90 +453,307 @@ l'établissement scolaire et le lieu de thérapie.
 Pour les repas et la prise en charge en structures de jour ou à
 caractère résidentiel, il peut être exigé une participation financière de la
 part des parents.
-Classes de
-transition à
-l'école primaire
+Fixation du lieu
+de fréquentation
+de l'école
 
-Art. 30 1 Les élèves présentant un retard dans leur développement et
-pour lesquels il paraît indiqué de ne pas différer l’entrée en troisième
-année peuvent être accueillis dans une classe de transition. Ils y
-accompliront le programme de la troisième année en deux ans.41)
-2 La fréquentation d’une classe de transition ne compte que pour une
-
-seule année scolaire.
-Appui
-
-Art. 31 1 L’enseignement d’appui aide l’élève qui connaît des difficultés
-passagères à suivre le programme scolaire.
-
-8
-
-410.11
-2 II est dispensé à des petits groupes ou individuellement.
-3 II peut être inséré dans I’horaire régulier des classes.
+Art. 29b65) En dérogation aux articles 9 et 10, alinéa 1, les élèves admis
+dans une structure de soutien ou une structure ressources fréquentent
+l'école du cercle scolaire qui accueille ces structures.
 
 Soutien
 pédagogique
 ambulatoire
+a) ordinaire
 
-Art. 32 1 Le soutien pédagogique spécialisé ambulatoire est destiné à
-l’élève qui présente des difficultés scolaires globales.49)
-2 Il est dispensé individuellement ou à des petits groupes.
-3 …51)
+Art. 3064) 1 Le soutien pédagogique spécialisée ambulatoire ordinaire est
+destiné à l'élève qui rencontre des difficultés scolaires importantes.
+2 Il est dispensé par petits groupes ou, exceptionnellement, de manière
 
-Classes de
-soutien
+individuelle sur le temps consacré à l'enseignement.
+3
 
-Art. 33 La classe de soutien reçoit l’élève qui ne peut pas suivre
-I’enseignement d’une classe primaire ou secondaire. Elle en favorise la
-réintégration dans une classe ordinaire dans les délais les plus brefs.
+Le Service de l'enseignement attribue annuellement aux cercles
+scolaires, individuellement ou par groupes de cercles, des crédits-cadres
+destinés à financer le soutien pédagogique spécialisé ambulatoire
+ordinaire.
+4
 
-Enfants malades
-
-Art. 34 Les enfants hospitalisés ou en convalescence à domicile pour
-une longue période reçoivent un enseignement adapté aux
-circonstances.
-
-Décision d'octroi
-des mesures de
-pédagogie
-compensatoire
-
-Art. 3549) 1 Le Service de l’enseignement décide de l’octroi des mesures
-de pédagogie spécialisée. II tient compte de l’avis des enseignants
-concernés, des parents, du psychologue scolaire et du conseiller
-pédagogique; il peut requérir d’autres avis. II peut déléguer sa
-compétence au directeur en ce qui concerne l’enseignement d’appui.
-Les enseignants concernés collaborent à l’accomplissement des
-mesures de pédagogie spécialisée.
-2
-
-3 Aucune mesure de pédagogie spécialisée ne peut être dispensée sans
-
-l’accord des parents, sauf si leur refus est préjudiciable aux intérêts
-manifestes de I'enfant.
-Application
-
-Art. 36 1 Le Gouvernement règle, par voie d'ordonnance, le domaine de
-la pédagogie spécialisée. Il précise les modalités de la formation des
-enseignants et de la mise en œuvre des mesures de pédagogie
-spécialisée.49)
-2 II définit les caractéristiques des classes particulières et les obligations
-
-des communes en la matière.49)
+Le Gouvernement règle, par voie d'ordonnance, les modalités
+d'attribution des crédits-cadres.
 
 9
 
 410.11
 
-3 II arrête les modalités et le financement des interventions spécialisées
+b) renforcé
 
-(art. 32, al. 3).
+Art. 30a65) 1 Le soutien pédagogique spécialisé ambulatoire renforcé est
+une mesure individuelle destinée à l'élève qui présente des troubles
+neurodéveloppementaux ou qui rencontre des difficultés scolaires
+particulières nécessitant un soutien pédagogique spécifique.
+2 Il n'est pas compté dans les crédits-cadres.
+
+Classe de
+transition
+
+Art. 3164) 1 La classe de transition accueille les élèves présentant un
+retard dans leur développement et pour lesquels il paraît indiqué de ne
+pas différer l'entrée en troisième année, afin qu'ils puissent y accomplir le
+programme de troisième année sur deux ans.
+2 La fréquentation de la classe de transition ne
+
+compte que pour une
+
+année scolaire.
+3 Les élèves qui, pour des raisons majeures, ne peuvent se rendre dans
+
+une classe de transition reçoivent l'enseignement dans une classe
+ordinaire; dans ce cas, le programme de la troisième année est réparti
+sur deux ans.
+4 L'élève qui atteint les attentes fondamentales de la troisième année au
+
+terme de la première année de la classe de transition réintègre une
+classe de quatrième année ordinaire lors de la prochaine rentrée
+scolaire.
+Session
+d'enrichissement
+
+Art. 3264) La session d'enrichissement accueille les élèves reconnus à
+haut potentiel intellectuel et qui rencontrent des difficultés au cours de
+leur parcours scolaire, afin de leur permettre de mener des activités
+prenant en compte leur spécificité et leurs besoins.
+
+Structure de
+soutien
+
+Art. 3364) 1 Par structure de soutien, on entend une organisation
+appropriée de l'enseignement destinée à accueillir les élèves, de la
+quatrième à la onzième année, qui sont manifestement dans l'incapacité
+de satisfaire aux attentes fondamentales du plan d'études romand.
+2 Les élèves qui fréquentent la structure de soutien restent attachés à
+
+leur classe d'appartenance.
+
+10
+
+410.11
+
+Structure
+ressources
+
+Art. 33a65) 1 Par structure ressources, on entend une organisation
+appropriée de l'enseignement destinée à accueillir les élèves, de la
+quatrième à la onzième année, qui ont manifestement la capacité de
+satisfaire aux attentes fondamentales du plan d'études romand mais qui
+présentent des besoins spécifiques durables, notamment en raison de
+troubles neurodéveloppementaux tels que dysphasie, troubles du spectre
+autistique ou de l'attention, attestés par un médecin spécialisé.
+2 Les élèves qui fréquentent la structure ressources restent rattachés à
+
+leur classe d'appartenance.
+Dispositif
+d'orientation
+
+Art. 3464) 1 Le dispositif d'orientation est destiné aux élèves qui
+présentent de grandes difficultés de comportement. Il offre une aide
+personnalisée aux élèves et des ressources pour gérer la situation à la
+classe.
+2 Il se compose des deux niveaux suivants :
+
+a) la mise en œuvre de mesures pédagogiques destinées à soutenir les
+élèves en difficulté d'apprentissage;
+b) le placement dans une structure adaptée aux besoins des élèves.
+Compétences
+décisionnelles
+a) Service de
+l'enseignement
+
+Art. 3549)64) 1 Le Service de l’enseignement a notamment les attributions
+suivantes :
+a) décider du placement d'un élève dans une classe de transition;
+b) autoriser un élève à fréquenter une session d'enrichissement;
+c) octroyer les mesures pédago-thérapeutiques ordinaires;
+d) octroyer toute mesure de pédagogie spécialisée dont l'octroi n'est pas
+dévolu à une autre autorité;
+e) veiller à la mise en œuvre des mesures renforcées de pédagogie
+spécialisée, à l'exception des mesures pédago-thérapeutiques
+renforcées.
+2
+
+Avant de décider du placement des élèves dans une classe de
+transition ou de les autoriser à fréquenter une session d'enrichissement,
+le Service de l'enseignement recueille, si nécessaire, le préavis du
+Centre d'orientation scolaire et professionnelle et de psychologie scolaire
+(ci-après : "le Centre").
+b) Commission
+d'évaluation des
+mesures de
+pédagogie
+spécialisée
+
+Art. 35a65) 1 Il est institué une commission d'évaluation des mesures de
+pédagogie spécialisée (ci-après :"la commission d'évaluation").
+
+11
+
+410.11
+2 La commission d'évaluation a notamment les attributions suivantes :
+
+a) traiter les demandes de mesures renforcées de pédagogie
+spécialisée;
+b) octroyer les mesures renforcées de pédagogie spécialisée.
+3 La commission est composée des six membres et suppléants suivants,
+
+nommés par le Gouvernement, à l'exception des enseignants spécialisés
+de référence :
+a) un représentant du Service de l'enseignement et un suppléant;
+b) un psychologue scolaire du Centre et un suppléant;
+c) un médecin pédopsychiatre et un suppléant;
+d) un logopédiste et un suppléant;
+e) un psychomotricien et un suppléant;
+f) l'enseignant spécialisé de référence du cercle scolaire concerné ou,
+s'il est empêché, d'un enseignant spécialisé de référence d'un autre
+cercle scolaire.
 4
 
-II précise, en cas de besoin, la collaboration entre les autorités
-scolaires chargées des mesures de pédagogie spécialisée et le Centre
-médico-psychologique.49)
+Pour statuer valablement, elle doit être composée au moins des
+membres suivants ou de leurs suppléants :
+a) le représentant du Service de l'enseignement;
+b) le psychologue scolaire du Centre;
+c) l'enseignant spécialisé de référence;
+d) respectivement le logopédiste ou le psychomotricien s'il s'agit de
+traiter des dossiers concernant des mesures pédago-thérapeutiques.
+5
+
+En cas de besoin, le département peut désigner un membre
+extraordinaire.
+6
+
+Le Gouvernement règle, par voie d'ordonnance, l'organisation et le
+fonctionnement de la commission d'évaluation. Il peut en particulier
+prévoir que l'instruction des demandes est confiée à l'un des membres
+de ladite commission.
+c) Enseignant
+spécialisé de
+référence
+
+Art. 35b65) Chaque cercle scolaire dispose d'un enseignant spécialisé
+de référence qui a les tâches suivantes :
+a) organiser et mettre en œuvre le premier niveau du dispositif
+d'orientation;
+b) organiser et coordonner les mesures renforcées de pédagogie
+spécialisée relevant de son secteur;
+c) instruire les dossiers nécessitant une procédure d'évaluation
+standardisée, à l'exception de ceux concernant des mesures pédagothérapeutiques;
+d) toute autre tâche attribuée par voie d'ordonnance.
+12
+
+410.11
+
+d) Enseignant
+spécialisé
+ambulatoire
+
+Art. 35c65) Chaque cercle scolaire dispose d'un enseignant spécialisé
+ambulatoire qui a les tâches suivantes :
+a) gérer les crédits-cadres relatifs au soutien pédagogique spécialisé
+ambulatoire ordinaire du cercle scolaire;
+b) organiser et coordonner les mesures ordinaires de pédagogie
+spécialisée dans le cercle scolaire en concertation avec la direction.
+
+Collaboration
+
+Art. 35d65) 1 Les enseignants concernés par un élève au bénéfice d'une
+mesure de pédagogie spécialisée collaborent à la mise en œuvre de
+celle-ci dans le cadre de leur enseignement.
+2 Aucune mesure de pédagogie spécialisée ne peut être dispensée sans
+
+l'accord du représentant légal, sauf si son refus est préjudiciable aux
+intérêts manifestes de l'enfant.
+Le représentant légal du bénéficiaire veille à la mise en œuvre des
+mesures de pédagogie spécialisée.
+3
+
+Traitement des
+données
+
+Art. 35e65) 1 Le Service de l'enseignement, les enseignants, les
+intervenants scolaires et la commission d'évaluation peuvent traiter des
+données personnelles, y compris sensibles, concernant les enfants et les
+jeunes au bénéfice de mesures de pédagogie spécialisée ou dont le
+dossier est en cours de traitement.
+2 Les données ne sont traitées, en particulier s'agissant de la collecte,
+
+que dans la mesure nécessaire aux décisions d'octroi des mesures de
+pédagogie spécialisée, à leur mise en œuvre et à leur suivi.
+Echange de
+données
+
+1 Lorsqu'une mesure est octroyée, le Service de
+Art. 35f65)
+l'enseignement et la commission d'évaluation peuvent échanger des
+données personnelles, y compris sensibles, concernant l'enfant ou le
+jeune avec les prestataires intervenant auprès de lui, notamment les
+directions d’écoles et d’institutions de pédagogie spécialisée ainsi que le
+corps enseignant ordinaire et spécialisé. Seules les données nécessaires
+à la mise en œuvre de la mesure et qui répondent à l’intérêt de l'enfant
+ou du jeune peuvent être échangées.
+2
+
+L'échange des données prévu à l'alinéa 1 peut avoir lieu par
+communication en ligne.
+
+13
+
+410.11
+
+3 Les dispositions de la législation sur la protection des données et celles
+
+de la législation sur la protection de l'enfant sont réservées.
+Exécution
+
+Art. 3664) 1 Le Gouvernement règle, par voie d'ordonnance, le domaine
+de la pédagogie spécialisée. Il précise notamment la mise en œuvre des
+différentes mesures.
+2 Il définit les caractéristiques des classes et des structures particulières,
+
+telles que la structure de soutien, la structure ressources et le dispositif
+d'orientation, et les obligations des communes en la matière.
+3 Il
+
+arrête les modalités et le financement des mesures de pédagogie
+spécialisée (art. 28, al. 3).
+4 Il précise notamment
+
+le niveau de formation des enseignants. A cet
+égard, il peut se référer aux exigences posées par la Conférence suisse
+des directeurs cantonaux de l'instruction publique.
+Directives
+
+Art. 36a65) Le Département édicte les directives nécessaires à
+l'application et à l'organisation de la pédagogie spécialisée.
+CHAPITRE VBIS : Mesures d'aides régulières65)
+
+Appui
+
+Art. 36b65) 1 L'enseignement d'appui aide l'élève qui connaît des
+difficultés passagères à suivre le programme scolaire.
+2 Il est dispensé à des petits groupes ou, exceptionnellement, de manière
+
+individuelle.
+3 Il est inséré dans l'horaire régulier des classes.
+
+Enfants malades
+
+Art. 36c65) Les enfants hospitalisés ou en convalescence à domicile
+pour une longue période reçoivent un enseignement adapté aux
+circonstances.
+
+14
+
+410.11
+
 CHAPITRE VI : Institutions spécialisées
 Principe
 
@@ -502,7 +761,7 @@ Art. 37 1 Les enfants et les jeunes qui, en raison de besoins éducatifs
 particuliers ou de leur handicap, ne sont pas en mesure de bénéficier de
 la scolarité obligatoire dans les institutions décrites aux articles 11 à 36
 reçoivent, dans des institutions d’éducation spécialisée, publiques ou
-privées, les soins, l’éducation et la formation adaptés à leurs besoins. 49)
+privées, les soins, l’éducation et la formation adaptés à leurs besoins.49)
 2 L’Etat et les communes favorisent l’activité des institutions d’éducation
 
 spécialisée de statut privé. Au besoin, ils créent ou reprennent de telles
@@ -534,14 +793,16 @@ au sens de l’article 152, chiffres 2 et 3, sont financés au moyen d’une
 enveloppe fixée périodiquement par le Gouvernement. 28)
 2
 
-10
-
-410.11
-
 Aucune allocation au-delà de l’enveloppe n’est due aux institutions
 d’éducation spécialisée, sous réserve d’une prise en charge des
-dépenses d’investissement au sens de l’article 152, chiffre 1.29)
+dépenses d’investissement au sens de l’article 152, chiffre 1. Le
+Gouvernement précise, par voie d'ordonnance, les dépenses admises à
+subvention et le taux applicable.29)64)
 3
+
+15
+
+410.11
 
 CHAPITRE VII : Continuité pédagogique
 Principe
@@ -586,21 +847,20 @@ Art. 44 Les communes sont autorisées à exproprier les biens-fonds et
 les droits nécessaires en vue de la construction et de l’exploitation
 rationnelle des locaux et installations scolaires.
 
-11
-
-410.11
-
 Participation et
 tâches de l'Etat
 
 Art. 45 1 L’emplacement, les plans et les devis de construction ou de
 transformation des locaux et installations scolaires sont soumis à
 l’approbation préalable du Département.
+16
+
+410.11
 L’Etat participe par des subventions aux frais de construction, de
 transformation et d’équipement initial. Il participe également aux
 dépenses complémentaires d'équipement et de renouvellement
 concernant les ordinateurs et les tablettes mis à la disposition des élèves
-et des enseignants dans le cadre de l'enseignement en classe.62)
+et des enseignants dans le cadre de l'enseignement en classe. 62)
 2
 
 3 Le Parlement fixe par décret les principes et les procédures d’octroi de
@@ -635,32 +895,36 @@ classes et les degrés.
 3 En concertation avec les communes et les autorités scolaires locales
 
 concernées, il peut autoriser la mise en place d'une organisation de
-l'école obligatoire selon le principe de la journée à horaire continu. 43)
+l'école obligatoire selon le principe de la journée à horaire continu.43)
 4 Conformément aux dispositions fixées dans la loi sur l'action sociale 45),
 
 une participation financière des parents est requise pour les frais de
 repas et de garde.43)
-12
+
+17
 
 410.11
 
 CHAPITRE Ill : Effectif, ouverture et fermeture des classes
 Renvoi
 
-Art. 49 1 Le Gouvernement édicte des dispositions sur l’effectif,
-l’ouverture et la fermeture des écoles et des classes.
+Art. 49 1 Le Gouvernement édicte des dispositions sur l'effectif,
+l'ouverture et la fermeture des écoles, des classes, y compris des
+classes de transition, ainsi que des structures et dispositifs particuliers de
+pédagogie spécialisée.64)
 
 Ouverture et
 fermeture
 
 2 Le Département peut inviter une commune, lorsque les circonstances
 
-l’exigent, à ouvrir ou fermer une classe. II ordonne de telles mesures si la
-commune ne donne pas suite à cette invitation.
-Le nombre des classes d’une école ne peut être modifié qu’avec
-I’autorisation du Département.
-3
+l'exigent, à ouvrir ou fermer une classe, une structure ou un dispositif
+particuliers. Il ordonne de telles mesures si la commune ne donne pas
+suite à cette invitation.64)
+3 Le nombre des classes, des structures ou des dispositifs particuliers
 
+d'une école ne peuvent être modifiés qu'avec l'autorisation du
+Département.64)
 Une école ne peut être supprimée qu’avec le consentement de la
 commune.
 4
@@ -683,6 +947,7 @@ obligatoires.
 
 Il édicte des
 d'enseignement.
+Modifications
 
 directives
 
@@ -694,13 +959,15 @@ des
 
 moyens
 
-Modifications
-
 Art. 51 Pour la mise à jour des programmes, l’élaboration ou le choix de
 moyens d’enseignement, le Département crée des commissions formées
 d’enseignants du niveau concerné ainsi que d’enseignants d’autres
 niveaux susceptibles d’être touchés par d’éventuelles modifications. Des
 experts peuvent être associés aux travaux de la commission.
+
+18
+
+410.11
 
 Contenus
 généraux
@@ -708,10 +975,6 @@ généraux
 Art. 5241) 1 Les domaines généraux de formation ainsi que les
 disciplines enseignées sont définies aux articles 3 et 4 de l'accord
 intercantonal sur l'harmonisation de la scolarité obligatoire2).
-
-13
-
-410.11
 2 Les objectifs et les programmes d'enseignement sont définis dans le
 
 plan d'études romand.
@@ -765,14 +1028,13 @@ Art. 56 1 L’éducation physique et l’éducation artistique contribuent à
 I’épanouissement équilibré de la personnalité de l’enfant en en
 développant les possibilités motrices, sensorielles, la créativité et
 l’habileté manuelle.
+
+19
+
+410.11
 2 L’éducation physique et l’éducation artistique font partie intégrante du
 
 programme de chaque classe.
-
-14
-
-410.11
-
 3 Le Service de l'enseignement peut aménager le programme scolaire
 
 des élèves qui ont atteint un haut niveau d’excellence dans ces
@@ -827,8 +1089,7 @@ promotion de la santé.60)
 médecin et l'infirmière scolaires, avec la clinique dentaire scolaire
 ambulante ainsi qu’avec d’autres personnes ou organisations
 spécialisées.32)
-
-15
+20
 
 410.11
 
@@ -887,7 +1148,7 @@ Art. 65 Dans le but de favoriser l’insertion de l’école dans le milieu loca
 et de contribuer à l’éducation générale des élèves, les établissements
 scolaires et les classes participent à des activités de caractère social.
 
-16
+21
 
 410.11
 
@@ -938,7 +1199,7 @@ affectant la carrière scolaire de leur enfant.
 directeurs et les enseignants sur les résultats scolaires de leur enfant
 ainsi que sur la marche de l’école.
 
-17
+22
 
 410.11
 3 Ils sont invités, une fois par année au moins, à une réunion de classe.
@@ -995,7 +1256,7 @@ Art. 74 1 L’élève a droit au respect de sa personnalité.
 
 honneur sont prohibées.
 
-18
+23
 
 410.11
 3 II bénéficie de la liberté d’opinion, d’expression et de pensée. II en fait
@@ -1042,7 +1303,7 @@ Art. 78 1 Les élèves sont assurés contre les accidents scolaires par les
 soins des communes.
 2 Le Gouvernement arrête les conditions minimales.
 
-19
+24
 
 410.11
 
@@ -1090,13 +1351,12 @@ Art. 81 1 Le travail scolaire, les aptitudes, l’âge de l’élève et l’avi
 parents déterminent le passage d’une classe à une autre, de l’école
 primaire à l’école secondaire, du niveau d’un cours à un autre niveau.
 2 …22)
-3 Le placement dans une classe de soutien est déterminé conformément
+3 …66)
 
-à l’article 35.
-
-20
+25
 
 410.11
+
 4 Le Gouvernement désigne l'instance compétente et fixe les conditions
 
 et les procédures de promotion et d’orientation des élèves.23)
@@ -1107,8 +1367,9 @@ Art. 82 1 L’élève qui, de propos délibéré, viole une disposition légale,
 se conforme pas aux instructions des enseignants ou des autorités
 scolaires, ou perturbe l’enseignement, est passible de sanctions
 disciplinaires.
-2 Les sanctions disciplinaires doivent avoir un caractère éducatif; elles
+2 Les sanctions disciplinaires doivent
 
+avoir un caractère éducatif; elles
 respectent la dignité et l’intégrité physique de l’enfant.
 Sanctions
 
@@ -1143,8 +1404,7 @@ communiquées aux parents par écrit.32)
 TITRE CINQUIEME : Autorisation d'enseigner37)
 CHAPITRE PREMIER : …55)
 Art. 84 à 8938)
-
-21
+26
 
 410.11
 
@@ -1194,7 +1454,7 @@ résultent d'un motif mentionné à l'alinéa 1.54)
 suisse des directeurs cantonaux de l'Instruction publique, conformément
 aux principes définis par cette dernière.
 
-22
+27
 
 410.11
 
@@ -1225,7 +1485,7 @@ I’instruction scolaire. Dans cette tâche, elles peuvent collaborer
 notamment en concluant une entente intercommunale ou en constituant
 un syndicat de communes.
 
-23
+28
 
 410.11
 
@@ -1250,9 +1510,7 @@ b) Délimitation
 Art. 108 1 Les communes délimitent les cercles scolaires. Toutefois, si
 l’intérêt de l’école l’exige, le Département peut délimiter lui-même les
 cercles scolaires après avoir entendu les communes intéressées.
-2 Les classes de soutien créées en vertu de l’article 33 sont rattachées,
-
-selon le degré de scolarité, à un cercle scolaire primaire ou secondaire.
+2 …66)
 3 …42)
 
 c) Tâches du
@@ -1279,7 +1537,7 @@ la gestion de l’école relève :
 a) de l’assemblée communale ou du conseil général;
 b) du conseil communal;
 
-24
+29
 
 410.11
 c) de la commission d’école composée de cinq à quinze membres
@@ -1330,7 +1588,7 @@ Art. 115 Pour tous les cas où la présente loi n’en dispose pas
 autrement, les dispositions de la législation sur les communes
 s’appliquent.
 
-25
+30
 
 410.11
 
@@ -1391,7 +1649,7 @@ consultative.
 
 Le Gouvernement arrête les règles et modalités de désignation des
 représentants des enseignants et des représentants des parents.
-26
+31
 
 410.11
 3 Les représentants des enseignants et ceux des parents ne participent
@@ -1429,7 +1687,7 @@ hiérarchique des enseignants au sens de la législation sur le personnel
 de l'Etat.54)
 2 II surveille l’activité pédagogique des remplaçants et des enseignants
 
-qui sont engagés de manière temporaire pour une année au maximum. 54)
+qui sont engagés de manière temporaire pour une année au maximum.54)
 3 II représente l’école à l’extérieur et auprès des autorités.
 
 Renvoi
@@ -1438,7 +1696,7 @@ Art. 123 Le Gouvernement précise les droits et les devoirs des
 directeurs. II en règle en particulier la rétribution, la diminution du temps
 d’enseignement et l’appui administratif.
 
-27
+32
 
 410.11
 
@@ -1493,7 +1751,7 @@ notamment par une organisation décentralisée des prestations.
 Le Gouvernement détermine, par voie d'ordonnance, quelles
 prestations sont facturées à des tiers et le tarif de celles-ci.59)
 
-28
+33
 
 410.11
 
@@ -1553,7 +1811,7 @@ Tâches
 Art. 133 En matière d’orientation scolaire et professionnelle, le Centre
 assume en particulier les tâches suivantes :
 
-29
+34
 
 410.11
 1. Orientation
@@ -1616,7 +1874,7 @@ santé scolaire61) et le service dentaire scolaire. Ces deux services veillent
 à la santé des élèves. Ils sont chargés notamment de l’information et de
 la prophylaxie.
 
-30
+35
 
 410.11
 
@@ -1663,7 +1921,7 @@ d’organisation, de fréquentation et de fonctionnement des devoirs
 surveillés; il définit les exigences de qualification requises des personnes
 chargées de ce service ainsi que leur rétribution.
 
-31
+36
 
 410.11
 
@@ -1714,7 +1972,7 @@ c) pourvoir les services de l'Etat des applications nécessaires pour la
 gestion administrative de l'école et de la formation et pour
 l'établissement de statistiques.
 
-32
+37
 
 410.11
 
@@ -1769,7 +2027,7 @@ pédagogique des enseignants, ainsi que la surveillance, la fonction de
 conseil et I’assistance administrative des directeurs et des autorités
 scolaires locales.
 
-33
+38
 
 410.11
 II assure l’information du corps enseignant, des autorités scolaires
@@ -1829,7 +2087,7 @@ il conseille les directeurs et les autorités scolaires locales pour tout
 ce qui a trait à l'activité pédagogique des enseignants;
 il accomplit les tâches particulières que peuvent lui attribuer le
 Département ou le Service de l'enseignement;
-34
+39
 
 410.11
 f)33) il donne les dérogations aux règles ordinaires d'évaluation des
@@ -1882,11 +2140,11 @@ au sens de l’article 8, alinéa 2;
 c)
 les indemnités de déplacement versées aux enseignants
 conformé ment à l’article 91, alinéa 2;
-31)
+31)64)
 d)
-les frais découlant des traitements pédago-thérapeutiques;
+les frais découlant des prestations de pédagogie spécialisée;
 
-35
+40
 
 410.11
 e)33)49) les frais de location de locaux, d'acquisition de matériel pour
@@ -1942,7 +2200,7 @@ Art. 156 1 Les dénonciations contre la commission d’école, le directeur,
 l’enseignant et le conseiller pédagogique sont adressées au Service de
 l’enseignement, qui instruit le dossier.23)
 
-36
+41
 
 410.11
 
@@ -1989,7 +2247,7 @@ comme il suit :
 Article premier, ch. 4.1 et 4.1.1
 …14)
 
-37
+42
 
 410.11
 
@@ -2053,7 +2311,7 @@ abrogé
 Art. 13
 …16)
 
-38
+43
 
 410.11
 Art. 16
@@ -2088,7 +2346,7 @@ Art. 81
 Art. 83, al. 1
 ...16)
 
-39
+44
 
 410.11
 Art. 83, al.3
@@ -2132,7 +2390,7 @@ I’école primaire;
 9. le décret du 6 décembre 1978 concernant l’inspection de l’éducation
 physique.
 
-40
+45
 
 410.11
 
@@ -2184,7 +2442,7 @@ la fin du 8e degré.
 
 hoc.
 
-41
+46
 
 410.11
 
@@ -2245,7 +2503,7 @@ structure scolaire, les maîtres au bénéfice d’une nomination définitive au
 sens de la législation antérieure sont assurés de la classe de traitement
 correspondant à leur situation antérieure.
 
-42
+47
 
 410.11
 
@@ -2311,7 +2569,7 @@ Art. 176 Durant la période transitoire et en dérogation à l’article 49, le
 Département arrête annuellement un plan des ouverture et des
 fermetures de classes dans les écoles primaires et secondaires.
 
-43
+48
 
 410.11
 
@@ -2358,7 +2616,7 @@ Référendum
 
 Art. 179 1 La présente loi est soumise au référendum facultatif.
 
-44
+49
 
 410.11
 
@@ -2404,11 +2662,11 @@ janvier 2005 (RSJU 651)
 18) RSJU 410.72
 19) RSJU 412.11
 20) Introduit par la section 3 de la loi du 14 décembre 1994 modifiant la répartition des
-tâches et des charges entre I’Etat et les communes, en vigueur depuis le 1 er janvier
+tâches et des charges entre I’Etat et les communes, en vigueur depuis le 1er janvier
 1995
 2)
 
-45
+50
 
 410.11
 
@@ -2418,7 +2676,7 @@ Art. 7 : 1er août 1993
 Art. 40 : 1er janvier 1992
 Art. 46, al. 2 : 1er août 1992
 22) Abrogé par le ch. l de la loi du 16 mai 2001, en vigueur depuis le 1 er août 2001
-23) Nouvelle teneur selon le ch. l de la loi du 16 mai 2001, en vigueur depuis le 1er août
+23) Nouvelle teneur selon le ch. l de la loi du 16 mai 2001, en vigueur depuis le 1 er août
 2001
 24) Nouvelle teneur selon l'art. 7 de la loi du 6 décembre 2000 sur la Haute Ecole
 pédagogique, en vigueur depuis le 1er mars 2001 (RSJU 410.210.1)
@@ -2448,7 +2706,7 @@ de l'Etat, en vigueur depuis le 1er janvier 2011 (RSJU 173.11)
 en vigueur depuis le 1er janvier 2011 (RSJU 173.11)
 39) Nouvelle teneur du titre selon le ch. I de la loi du 1 er février 2012, en vigueur depuis
 le 1er août 2012
-40) Nouvelle teneur du préambule selon le ch. I de la loi du 1er février 2012, en vigueur
+40) Nouvelle teneur du préambule selon le ch. I de la loi du 1 er février 2012, en vigueur
 depuis le 1er août 2012
 41) Nouvelle teneur selon le ch. I de la loi du 1 er février 2012, en vigueur depuis le 1er
 août 2012
@@ -2464,10 +2722,10 @@ protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
 depuis le 1er août 2013
 49) Nouvelle teneur selon le ch. I de la loi du 27 février 2013, en vigueur depuis le 1 er
 août 2013
-50) Introduit par le ch. I de la loi du 27 février 2013, en vigueur depuis le 1 er août 2013
-51) Abrogé par le ch. I de la loi du 27 février 2013, en vigueur depuis le 1er août 2013
+50) Introduit par le ch. I de la loi du 27 février 2013, en vigueur depuis le 1er août 2013
+51) Abrogé par le ch. I de la loi du 27 février 2013, en vigueur depuis le 1 er août 2013
 
-46
+51
 
 410.11
 
@@ -2499,9 +2757,9 @@ depuis le 1er janvier 2021
 15 novembre 2022
 63) Introduite par le ch. I de la loi du 31 août 2022, en vigueur depuis le 15 novembre
 2022
+64) Nouvelle teneur selon le ch. I de la loi du 25 janvier 2023, en vigueur depuis le
+1er août 2023
+65) Introduit(e) par le ch. I de la loi du 25 janvier 2023, en vigueur depuis le 1er août 2023
+66) Abrogé par le ch. I de la loi du 25 janvier 2023, en vigueur depuis le 1er août 2023
 
-47
-
-410.11
-
-48
+52
