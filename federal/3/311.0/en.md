@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
 title: "Swiss Criminal Code of 21 December 1937"
 short: "SCC"
 lang: "en"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20230701/en/xml/fedlex-data-admin-ch-eli-cc-54-757_781_799-20230701-en-xml-8.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20230801/en/xml/fedlex-data-admin-ch-eli-cc-54-757_781_799-20230801-en-xml-11.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 Swiss Criminal Code
 
-of 21 December 1937 (Status as of 1 July 2023)
+of 21 December 1937 (Status as of 1 August 2023)
 
 The Federal Assembly the Swiss Confederation,
 
@@ -3175,7 +3175,7 @@ If the offender maliciously causes serious loss, damage or injury, the penalty i
 
 If the offender carries on a commercial operation to produce or treat animal feed that is harmful to animals, the penalty is a custodial sentence of from one month to three years or a monetary penalty of not less than 30 daily penalty units. In such cases, public notice shall be given of the conviction.[^294]
 
-<sup>2.</sup> If the offence is committed through negligence, a fine shall be imposed.[^295]
+<sup>2.</sup> If the offence is committed through negligence, a monetary penalty shall be imposed.[^295]
 
 <sup>3.</sup> The products shall be forfeited. They may be rendered harmless or destroyed.
 
@@ -4914,79 +4914,79 @@ The following authorities may use and process data in terms of paragraph 1:
 The data may be used:
 
 - a. until the expiry of the deadlines for the deletion of DNA profiles specified in Articles 16–19 des DNA Profiling Act of 20 June 2003[^520]; or
-- b. in the case of a conviction for a contravention: for up to five years following payment of a fine or execution of a related alternative custodial sentence.[^521]
+- b.[^521] in the case of a conviction for a contravention: for up to five years from the date of the judgment, provided the judgment is final.[^522]
 
-<sup>5</sup> The Federal Council shall regulate the details, and in particular the retention period for data that is recorded outside criminal proceedings, the deletion procedure and cooperation with the cantons. It shall regulate the transmission of criminal records data by the competent federal authorities and the cantons.[^522]
+<sup>5</sup> The Federal Council shall regulate the details, and in particular the retention period for data that is recorded outside criminal proceedings, the deletion procedure and cooperation with the cantons. It shall regulate the transmission of criminal records data by the competent federal authorities and the cantons.[^523]
 
-<sup>6</sup> SEM or the Federal Office of Police (fedpol) may transmit the data in an automated procedure to the national section of the Schengen Information System (SIS) for the purpose of issuing alerts.[^523]
+<sup>6</sup> SEM or the Federal Office of Police (fedpol) may transmit the data in an automated procedure to the national section of the Schengen Information System (SIS) for the purpose of issuing alerts.[^524]
 
 ### 4. ...
 
-###### Art. 355[^524]
+###### Art. 355[^525]
 
 ### 5. Cooperation with Europol
 
-#### a. Exchange of data[^525]
+#### a. Exchange of data[^526]
 
-###### Art. 355a[^526]
+###### Art. 355a[^527]
 
-<sup>1</sup> fedpol and the Federal Intelligence Service (FIS) may pass on personal data, including sensitive personal data and personality profiles to the European Police Office (Europol).[^527]
+<sup>1</sup> fedpol and the Federal Intelligence Service (FIS) may pass on personal data, including sensitive personal data and personality profiles to the European Police Office (Europol).[^528]
 
-<sup>2</sup> The passing on of such data is subject in particular to the requirements of Articles 3 and 10–13 of the Agreement of 24 September 2004[^528] between the Swiss Confederation and the European Police Office.
+<sup>2</sup> The passing on of such data is subject in particular to the requirements of Articles 3 and 10–13 of the Agreement of 24 September 2004[^529] between the Swiss Confederation and the European Police Office.
 
 <sup>3</sup> At the same time as passing on data, the Federal Office of Police shall notify Europol of the purpose for which the data is provided as well as of any restrictions with regard to its processing to which it is itself subject in accordance with federal or cantonal legislation.
 
-<sup>4</sup> The exchange of personal data with Europol is regarded as equivalent to an exchange with a competent authority of a Schengen State (Art. 349*b*).[^529]
+<sup>4</sup> The exchange of personal data with Europol is regarded as equivalent to an exchange with a competent authority of a Schengen State (Art. 349*b*).[^530]
 
-#### b. Extension of mandate[^530]
+#### b. Extension of mandate[^531]
 
-###### Art. 355b[^531]
+###### Art. 355b[^532]
 
-The Federal Council is authorised to agree with Europol amendments to the scope of its mandate in accordance with Article 3 paragraph 3 of the Agreement of 24 September 2004[^532] between the Swiss Confederation and the European Police Office.
+The Federal Council is authorised to agree with Europol amendments to the scope of its mandate in accordance with Article 3 paragraph 3 of the Agreement of 24 September 2004[^533] between the Swiss Confederation and the European Police Office.
 
 ### 5<sup>bis</sup>. Cooperation under the Schengen Association Agreement. Jurisdiction
 
-###### Art. 355c[^533]
+###### Art. 355c[^534]
 
-The federal and cantonal police authorities shall implement the provisions of the Schengen Association Agreement[^534] in accordance with domestic law.
+The federal and cantonal police authorities shall implement the provisions of the Schengen Association Agreement[^535] in accordance with domestic law.
 
 ### 5<sup>ter</sup>. ...
 
-###### Art. 355d[^535]
+###### Art. 355d[^536]
 
 ### 5<sup>quater</sup>. SIRENE Office
 
-###### Art. 355e[^536]
+###### Art. 355e[^537]
 
-<sup>1</sup> fedpol manages the central office for the exchange of supplementary information with the Schengen states (SIRENE Office).[^537]
+<sup>1</sup> fedpol manages the central office for the exchange of supplementary information with the Schengen states (SIRENE Office).[^538]
 
 <sup>2</sup> Das SIRENE Office is the contact, coordination and consultation point for the exchange of information in connection with the alerts in the SIS. It reviews the formal admissibility of Swiss and foreign alerts in the SIS.
 
-###### Art. 355f–355g[^538]
+###### Art. 355f–355g[^539]
 
-###### Art. 356–361[^539]
+###### Art. 356–361[^540]
 
 ### 6. Notification in relation to pornography
 
-###### Art. 362[^540]
+###### Art. 362[^541]
 
 If an investigating authority establishes that pornographic articles (Art. 197 para. 4) have been produced in or imported from a foreign state, it shall immediately notify the Federal Central Office for Combating Pornography.
 
 ## Title Five: ...
 
-###### Art. 363[^541]
+###### Art. 363[^542]
 
-###### Art. 364[^542]
+###### Art. 364[^543]
 
 ## Title Six …
 
-###### Art. 365–369[^543]
+###### Art. 365–369[^544]
 
-###### Art. 369a[^544]
+###### Art. 369a[^545]
 
-###### Art. 370 and 371[^545]
+###### Art. 370 and 371[^546]
 
-###### Art. 371a[^546]
+###### Art. 371a[^547]
 
 ## Title Seven: Execution of Sentences and Measures, Probation Assistance, Institutions and Facilities
 
@@ -4998,7 +4998,7 @@ If an investigating authority establishes that pornographic articles (Art. 197 p
 
 <sup>2</sup> Decisions in criminal cases made by police authorities and other competent authorities and the decisions of prosecution services are deemed equivalent to court judgments.
 
-<sup>3</sup> The cantons shall guarantee the uniform execution of criminal sanctions.[^547]
+<sup>3</sup> The cantons shall guarantee the uniform execution of criminal sanctions.[^548]
 
 ### 2. Monetary penalties, fines, costs and forfeitures
 
@@ -5014,11 +5014,11 @@ Legally binding decisions issued on the basis of federal or cantonal criminal la
 
 <sup>1</sup> The cantons are entitled to the monetary penalties and fines imposed and the property and assets forfeited in accordance with this Code.
 
-<sup>2</sup> The Confederation is entitled to the proceeds of the cases judged by the Criminal or Appeals Chamber of the Federal Criminal Court.[^548]
+<sup>2</sup> The Confederation is entitled to the proceeds of the cases judged by the Criminal or Appeals Chamber of the Federal Criminal Court.[^549]
 
 <sup>3</sup> The use of proceeds for the benefit of persons harmed in accordance with Article 73 is reserved.
 
-<sup>4</sup> The provisions of the Federal Act of 19 March 2004[^549] on the Division of Forfeited Assets are reserved.[^550]
+<sup>4</sup> The provisions of the Federal Act of 19 March 2004[^550] on the Division of Forfeited Assets are reserved.[^551]
 
 ### 3. Community service
 
@@ -5089,19 +5089,19 @@ The offender shall contribute in an appropriate manner to the costs:
 
 - a. by performing work while serving a sentence or undergoing a measure;
 - b. in accordance with his income or assets if he refuses to perform work assigned to him even though the work satisfies the requirements of Articles 81 or 90 paragraph 3; or
-- c.[^551] by deduction of part of the income due to him as payment for an activity while in semi-detention, while subject to electronic monitoring, while on day release employment or while in external accommodation combined with day release employment.
+- c.[^552] by deduction of part of the income due to him as payment for an activity while in semi-detention, while subject to electronic monitoring, while on day release employment or while in external accommodation combined with day release employment.
 
 <sup>3</sup> The cantons shall issue detailed regulations on offenders' contributions to costs.
 
-## Title 7a:[^552] Liability in Cases of Discharge from Lifelong Incarceration
+## Title 7a:[^553] Liability in Cases of Discharge from Lifelong Incarceration
 
 ###### Art. 380a
 
 <sup>1</sup> If a person subject to lifelong incarceration is released on parole or discharged from incarceration and commits a felony mentioned in Article 64 paragraph 1<sup>bis</sup>, the responsible body politic shall be liable for the resultant injury and loss.
 
-<sup>2</sup> In relation to rights of recourse against the offender and the time limits for filing claims for damages or satisfaction, the provisions of the CO[^553] on unlawful acts apply.
+<sup>2</sup> In relation to rights of recourse against the offender and the time limits for filing claims for damages or satisfaction, the provisions of the CO[^554] on unlawful acts apply.
 
-<sup>3</sup> In relation to rights of recourse against the members of the authority issuing the order, cantonal law or the Government Liability Act of 14 March 1958[^554] applies.
+<sup>3</sup> In relation to rights of recourse against the members of the authority issuing the order, cantonal law or the Government Liability Act of 14 March 1958[^555] applies.
 
 ## Title Eight: Pardons, Amnesties, Re-opening of Cases
 
@@ -5113,14 +5113,14 @@ The offender shall contribute in an appropriate manner to the costs:
 
 The right to grant a pardon in relation to convictions based on this Code or any other federal act is exercised:
 
-- a.[^555] by the Federal Assembly in cases in which the Criminal or Appeals Chamber of the Federal Criminal Court or an administrative authority of the Confederation has passed judgment;
+- a.[^556] by the Federal Assembly in cases in which the Criminal or Appeals Chamber of the Federal Criminal Court or an administrative authority of the Confederation has passed judgment;
 - b. by the pardons authority of the Canton in cases in which a cantonal authority has passed judgment.
 
 #### Pardon petition
 
 ###### Art. 382
 
-<sup>1</sup> The petition for a pardon may be filed by the offender, his legal representative or, with consent of the offender, by his defence agent, spouse or registered partner.[^556]
+<sup>1</sup> The petition for a pardon may be filed by the offender, his legal representative or, with consent of the offender, by his defence agent, spouse or registered partner.[^557]
 
 <sup>2</sup> In the case of political felonies and misdemeanours and in the case offences connected with political felonies or misdemeanours, the Federal Council or the cantonal government is also entitled to initiate the pardon procedure.
 
@@ -5152,7 +5152,7 @@ In the case of convictions based on this Code or any other federal act, where im
 
 ### 1. Preventive measures
 
-###### Art. 386[^557]
+###### Art. 386[^558]
 
 <sup>1</sup> The Confederation may employ investigative, educational and further measures aimed at preventing specific offences and crime in general.
 
@@ -5176,11 +5176,11 @@ The Federal Council has the power person, after consulting the cantons, to enact
 - d. the execution of sentences and measures in cases under Article 80 involving women;
 - e. the wages paid to prison inmates in accordance with Article 83.
 
-<sup>1bis</sup> The Federal Council enacts the required provisions on the establishment of the Federal Commission for the Assessment of the Treatability of Offenders subject to Lifelong Incarceration (Art. 64*c* para. 1) relating to the appointment of members of the Commission and their remuneration, procedures and the organisation of the Commission.[^558]
+<sup>1bis</sup> The Federal Council enacts the required provisions on the establishment of the Federal Commission for the Assessment of the Treatability of Offenders subject to Lifelong Incarceration (Art. 64*c* para. 1) relating to the appointment of members of the Commission and their remuneration, procedures and the organisation of the Commission.[^559]
 
 <sup>2</sup> The Federal Council may at the request of the responsible cantonal authority issue special provisions on the separation of the institutions of the Canton of the Ticino.
 
-<sup>3</sup> …[^559]
+<sup>3</sup> …[^560]
 
 <sup>4</sup>
 
@@ -5233,42 +5233,42 @@ The cantons shall notify the Confederation of the required transitional provisio
 
 This Code comes into force on 1 January 1942.
 
-# Final Provisions of the Amendment of 18 March 1971[^560]
+# Final Provisions of the Amendment of 18 March 1971[^561]
 
-# Final Provisions of the Amendment of 13 December 2002[^561]
+# Final Provisions of the Amendment of 13 December 2002[^562]
 
 1. Execution of sentences
 
 <sup>1</sup> Article 46 applies to the revocation of the suspended execution of a sentence ordered under the previous law. The court may impose a monetary penalty (Art. 34–36) or community service (Art. 37–39) instead of a custodial sentence.
 
-<sup>2</sup> The secondary penalties imposed under the previous law of disqualification from holding public office (prev. Art. 51[^562]), revocation of parental authority and placing under guardianship (prev. Art. 53[^563]), expulsion due to conviction for an offence (prev. Art.. 55[^564]), prohibition from entering premises licensed to sell alcohol (prev. Art.. 56[^565]) are repealed when the new law comes into force.
+<sup>2</sup> The secondary penalties imposed under the previous law of disqualification from holding public office (prev. Art. 51[^563]), revocation of parental authority and placing under guardianship (prev. Art. 53[^564]), expulsion due to conviction for an offence (prev. Art.. 55[^565]), prohibition from entering premises licensed to sell alcohol (prev. Art.. 56[^566]) are repealed when the new law comes into force.
 
 <sup>3</sup> The provisions of the new law on the execution of custodial sentences (Art. 74–85, 91 and 92) and on probation assistance, conduct orders and the voluntary social supervision (Art. 93–96) also apply to offenders who were convicted under the previous law.
 
-2.[^566] Imposition and execution of measures
+2.[^567] Imposition and execution of measures
 
 <sup>1</sup> The provisions of the new law on measures (Art. 56–65) and on the execution of measures (Art. 90) also apply to offenders who committed an offence or were convicted before the new law comes into force. However the following also applies:
 
 - a. The retrospective ordering of indefinite incarceration in accordance with Article 65 paragraph 2 is permitted only if indefinite incarceration would have been possible on the basis of Article 42 or 43 number 1 paragraph 2 of the previous law.
-- b. The detention of young adults in a vocational training institution (Art. 100<sup>bis</sup> in its version of 18 March 1971[^567]) and any measure for young adults (Art. 61) may not be for a period in excess of four years.
+- b. The detention of young adults in a vocational training institution (Art. 100<sup>bis</sup> in its version of 18 March 1971[^568]) and any measure for young adults (Art. 61) may not be for a period in excess of four years.
 
 <sup>2</sup> Until twelve months at the latest after the new law comes into force, the court shall assess whether persons indefinitely incarcerated under Articles 42 or 43 number 1 paragraph 2 of the previous law fulfil the requirements for imposing a therapeutic measure (Art. 59–61 or 63). If they do, the court shall impose the relevant; if not, indefinite incarceration is continued in accordance with the new law.
 
-3.[^568] …
+3.[^569] …
 
 4. Institutions for the execution of measures
 
 The cantons shall establish institutions for the implementation of measures under Articles 59 paragraph 3 and 64 paragraph 3 within ten years at the latest of these amendments coming into force.
 
-# Transitional Provision to the Amendment of 26 September 2014[^569]
+# Transitional Provision to the Amendment of 26 September 2014[^570]
 
 The right to information under Article 92*a* also applies to the execution of sentences and measures that was ordered under the previous law.
 
-# Transitional Provision to the Amendment of 12 December 2014[^570]
+# Transitional Provision to the Amendment of 12 December 2014[^571]
 
 Article 305<sup>bis</sup> does not apply to aggravated tax misdemeanours as defined in Article 305<sup>bis</sup> number 1<sup>bis</sup> that were committed before the amendment of 12 December 2014 comes into force.
 
-# Transitional Provision to the Amendment of 19 June 2015[^571]
+# Transitional Provision to the Amendment of 19 June 2015[^572]
 
 If the offender was sentenced under the previous law to a monetary penalty of more than 180 daily penalty units within the five years prior to the offence the sentence may only be suspended (Art. 42 para. 1) where the circumstances are especially favourable.
 
@@ -5792,54 +5792,55 @@ If the offender was sentenced under the previous law to a monetary penalty of mo
 [^518]: SR 142.20
 [^519]: SR 631.0
 [^520]: SR 363
-[^521]: Amended by Annex 2 No 1 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 23. Jan. 2023 (AS 2021 365; 2022 638; BBl 2020 3465).
+[^521]: Amended by Annex No 1 of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
 [^522]: Amended by Annex 2 No 1 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 23. Jan. 2023 (AS 2021 365; 2022 638; BBl 2020 3465).
-[^523]: Inserted by Annex 2 No 1 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 23. Jan. 2023 (AS 2021 365; 2022 638; BBl 2020 3465).
-[^524]: Repealed by Annex 1 No 5 of the FA of 13 June 2008 on the Federal Police Information System, with effect from 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
-[^525]: Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^526]: Inserted by Art. 2 of the FedD of 7 Oct. 2005 on the Approval and Implementation of the Agreement between Switzerland and Europol, in force since 1 April 2006 (AS 2006 1017 1018; BBl 2005 983).
-[^527]: Amended by Annex 1 No 4 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365; 2022 638; BBl 2020 3465).
-[^528]: SR 0.360.268.2
-[^529]: Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941).
-[^530]: Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^531]: Inserted by Art. 2 of the FedD of 7 Oct. 2005 on the Approval and Implementation of the Agreement between Switzerland and Europol, in force since 1 April 2006 (AS 2006 1017 1018; BBl 2005 983).
-[^532]: SR 0.360.268.2
-[^533]: Inserted by Art. 3 No 4 of the FedD of 17 Dec. 2004 on the Adoption and Implementation of the Bilateral Agreements between Switzerland and the EU on the Association to Schengen and Dublin, in force since 1 June 2008 (AS 2008 447 2179; BBl 2004 5965).
-[^534]: Agreement of 26 Oct. 2004 between the Swiss Confederation, the European Union and the European Community on the Association of that State with the Implementation, Application and Development of the Schengen Acquis (SR 0.362.31); Agreement of 28 April 2005 between the Swiss Confederation and the Kingdom of Denmark on the Establishment of Rights and Obligations between these two States with a view to Cooperation on Schengen (SR 0.362.33); Agreement of 17 Dec. 2004 between the Swiss Confederation, the Republic of Iceland and the Kingdom of Norway on the implementation, application and development of the Schengen Acquis and on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in Switzerland, Iceland or Norway (SR 0.362.32).
-[^535]: Inserted by Art. 3 No 4 of the FedD of 17 Dec. 2004 on the Adoption and Implementation of the Bilateral Agreements between Switzerland and the EU on the Association to Schengen and Dublin (AS 2008 447 2179; BBl 2004 5965). Repealed by Annex 2 No II of the FA of 13 June 2008 on the Federal Police Information System, with effect from 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
-[^536]: Inserted by Art. 3 No 4 of the FedD of 17 Dec. 2004 on the Adoption and Implementation of the Bilateral Agreements between Switzerland and the EU on the Association to Schengen and Dublin, in force since 1 June 2008 (AS 2008 447 2179; BBl 2004 5965).
-[^537]: Amended by Annex 1 No 4 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365, 2022 638; BBl 2020 3465).
-[^538]: Inserted by No 4 of the FA of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters (AS 2010 3387; BBl 2009 6749). Repealed by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, with effect from 1 March 2019 (AS 2019 625; BBl 2017 6941).
-[^539]: Repealed by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, with effect from 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^540]: Amended by Annex No 1 of the FedD of 27 Sept. 2013 (Lanzarote Convention), in force since 1 July 2014 (AS 2014 1159; BBl 2012 7571).
-[^541]: Repealed by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, with effect from 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085). Revised by the Federal Assembly Drafting Committee on 20 Feb. 2013 (AS 2013 845).
-[^542]: Repealed by Annex No 1 of the FA of 15 Dec. 2017 (Child Protection), with effect from 1 Jan. 2019 (AS 2018 2947; BBl 2015 3431).
-[^543]: Repealed by Annex 1 No 3 of the Criminal Records Register Act of 17 June 2016, with effect from 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
-[^544]: Inserted by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders (AS 2014 2055; BBl 2012 8819). Repealed by Annex 1 No 3 of the Criminal Records Register Act of 17 June 2016, with effect from 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
-[^545]: Repealed by Annex 1 No 3 of the Criminal Records Register Act of 17 June 2016, with effect from 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
-[^546]: Inserted by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders (AS 2014 2055; BBl 2012 8819). Repealed by Annex 1 No 3 of the Criminal Records Register Act of 17 June 2016, with effect from 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
-[^547]: Inserted by No II 2 of the FA of 6 Oct. 2006 on the New System of Financial Equalisation and the Division of Tasks between the Confederation and the Cantons (NFA), in force since 1 Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-[^548]: Amended by No II 2 of the FA of 17 March 2017 (Creation of an Appeals Chamber in the Federal Criminal Court), in force since 1 Jan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
-[^549]: SR 312.4
-[^550]: Inserted by Annex No 1 of the FA of 19 March 2004 on the Division of Forfeited Assets, in force since 1 Aug. 2004 (AS 2004 3503; BBl 2002 441).
-[^551]: Amended by No I 1 of the FA of 19 June 2015 (Amendments to the Law of Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^552]: Inserted by No I of the FA of 21 Dec. 2007 (Indefinite Incarceration of Extremely Dangerous Offenders), in force since 1 Aug. 2008 (AS 2008 2961 2964; BBl 2006 889).
-[^553]: SR 220
-[^554]: SR 170.32
-[^555]: Amended by No II 2 of the FA of 17 March 2017 (Creation of an Appeals Chamber in the Federal Criminal Court), in force since 1 Jan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
-[^556]: Amended by Annex No 18 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^557]: In force since 1 Jan. 2006 in accordance with the Ordinance of 2 Dec. 2005 (AS 2005 5723)
-[^558]: Inserted by No I of the FA of 21 Dec. 2007 (Indefinite Incarceration of Extremely Dangerous Offenders), in force since 1 Aug. 2008 (AS 2008 2961 2964; BBl 2006 889).
-[^559]: Repealed by Annex 1 No 3 of the Criminal Records Register Act of 17 June 2016, with effect from 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
-[^560]: FA of 18 March 1971, in force since 1 July 1971 (AS 1971 777 807; BBl 1965 I 561) and for Art. 49 No 4 para. 2, 82–99, 370, 372, 373, 379 No 1 para. 2, 385 and 391 in force since 1 Jan. 1974 (AS 1973 1840). Repealed by No IV of the FA of 13 Dec. 2002, with effect from 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
-[^561]: AS 2006 3459 3535; BBl 1999 1979
-[^562]: AS 1971 777
-[^563]: BS 3 203
-[^564]: AS 1951 1
-[^565]: BS 3 203
-[^566]: Amended by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the Register of Convictions), in force since 1 Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
-[^567]: AS 1971 777
-[^568]: Repealed by Annex 1 No 3 of the Criminal Records Register Act of 17 June 2016, with effect from 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
-[^569]: AS 2015 1623; BBl 2014 889 913
-[^570]: AS 2015 1389; BBl 2014 605
-[^571]: AS 2016 1249; BBl 2012 4721
+[^523]: Amended by Annex 2 No 1 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 23. Jan. 2023 (AS 2021 365; 2022 638; BBl 2020 3465).
+[^524]: Inserted by Annex 2 No 1 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 23. Jan. 2023 (AS 2021 365; 2022 638; BBl 2020 3465).
+[^525]: Repealed by Annex 1 No 5 of the FA of 13 June 2008 on the Federal Police Information System, with effect from 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
+[^526]: Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^527]: Inserted by Art. 2 of the FedD of 7 Oct. 2005 on the Approval and Implementation of the Agreement between Switzerland and Europol, in force since 1 April 2006 (AS 2006 1017 1018; BBl 2005 983).
+[^528]: Amended by Annex 1 No 4 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365; 2022 638; BBl 2020 3465).
+[^529]: SR 0.360.268.2
+[^530]: Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941).
+[^531]: Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^532]: Inserted by Art. 2 of the FedD of 7 Oct. 2005 on the Approval and Implementation of the Agreement between Switzerland and Europol, in force since 1 April 2006 (AS 2006 1017 1018; BBl 2005 983).
+[^533]: SR 0.360.268.2
+[^534]: Inserted by Art. 3 No 4 of the FedD of 17 Dec. 2004 on the Adoption and Implementation of the Bilateral Agreements between Switzerland and the EU on the Association to Schengen and Dublin, in force since 1 June 2008 (AS 2008 447 2179; BBl 2004 5965).
+[^535]: Agreement of 26 Oct. 2004 between the Swiss Confederation, the European Union and the European Community on the Association of that State with the Implementation, Application and Development of the Schengen Acquis (SR 0.362.31); Agreement of 28 April 2005 between the Swiss Confederation and the Kingdom of Denmark on the Establishment of Rights and Obligations between these two States with a view to Cooperation on Schengen (SR 0.362.33); Agreement of 17 Dec. 2004 between the Swiss Confederation, the Republic of Iceland and the Kingdom of Norway on the implementation, application and development of the Schengen Acquis and on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in Switzerland, Iceland or Norway (SR 0.362.32).
+[^536]: Inserted by Art. 3 No 4 of the FedD of 17 Dec. 2004 on the Adoption and Implementation of the Bilateral Agreements between Switzerland and the EU on the Association to Schengen and Dublin (AS 2008 447 2179; BBl 2004 5965). Repealed by Annex 2 No II of the FA of 13 June 2008 on the Federal Police Information System, with effect from 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
+[^537]: Inserted by Art. 3 No 4 of the FedD of 17 Dec. 2004 on the Adoption and Implementation of the Bilateral Agreements between Switzerland and the EU on the Association to Schengen and Dublin, in force since 1 June 2008 (AS 2008 447 2179; BBl 2004 5965).
+[^538]: Amended by Annex 1 No 4 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365, 2022 638; BBl 2020 3465).
+[^539]: Inserted by No 4 of the FA of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters (AS 2010 3387; BBl 2009 6749). Repealed by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, with effect from 1 March 2019 (AS 2019 625; BBl 2017 6941).
+[^540]: Repealed by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, with effect from 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^541]: Amended by Annex No 1 of the FedD of 27 Sept. 2013 (Lanzarote Convention), in force since 1 July 2014 (AS 2014 1159; BBl 2012 7571).
+[^542]: Repealed by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, with effect from 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085). Revised by the Federal Assembly Drafting Committee on 20 Feb. 2013 (AS 2013 845).
+[^543]: Repealed by Annex No 1 of the FA of 15 Dec. 2017 (Child Protection), with effect from 1 Jan. 2019 (AS 2018 2947; BBl 2015 3431).
+[^544]: Repealed by Annex 1 No 3 of the Criminal Records Register Act of 17 June 2016, with effect from 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^545]: Inserted by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders (AS 2014 2055; BBl 2012 8819). Repealed by Annex 1 No 3 of the Criminal Records Register Act of 17 June 2016, with effect from 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^546]: Repealed by Annex 1 No 3 of the Criminal Records Register Act of 17 June 2016, with effect from 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^547]: Inserted by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders (AS 2014 2055; BBl 2012 8819). Repealed by Annex 1 No 3 of the Criminal Records Register Act of 17 June 2016, with effect from 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^548]: Inserted by No II 2 of the FA of 6 Oct. 2006 on the New System of Financial Equalisation and the Division of Tasks between the Confederation and the Cantons (NFA), in force since 1 Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+[^549]: Amended by No II 2 of the FA of 17 March 2017 (Creation of an Appeals Chamber in the Federal Criminal Court), in force since 1 Jan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
+[^550]: SR 312.4
+[^551]: Inserted by Annex No 1 of the FA of 19 March 2004 on the Division of Forfeited Assets, in force since 1 Aug. 2004 (AS 2004 3503; BBl 2002 441).
+[^552]: Amended by No I 1 of the FA of 19 June 2015 (Amendments to the Law of Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^553]: Inserted by No I of the FA of 21 Dec. 2007 (Indefinite Incarceration of Extremely Dangerous Offenders), in force since 1 Aug. 2008 (AS 2008 2961 2964; BBl 2006 889).
+[^554]: SR 220
+[^555]: SR 170.32
+[^556]: Amended by No II 2 of the FA of 17 March 2017 (Creation of an Appeals Chamber in the Federal Criminal Court), in force since 1 Jan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
+[^557]: Amended by Annex No 18 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^558]: In force since 1 Jan. 2006 in accordance with the Ordinance of 2 Dec. 2005 (AS 2005 5723)
+[^559]: Inserted by No I of the FA of 21 Dec. 2007 (Indefinite Incarceration of Extremely Dangerous Offenders), in force since 1 Aug. 2008 (AS 2008 2961 2964; BBl 2006 889).
+[^560]: Repealed by Annex 1 No 3 of the Criminal Records Register Act of 17 June 2016, with effect from 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^561]: FA of 18 March 1971, in force since 1 July 1971 (AS 1971 777 807; BBl 1965 I 561) and for Art. 49 No 4 para. 2, 82–99, 370, 372, 373, 379 No 1 para. 2, 385 and 391 in force since 1 Jan. 1974 (AS 1973 1840). Repealed by No IV of the FA of 13 Dec. 2002, with effect from 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+[^562]: AS 2006 3459 3535; BBl 1999 1979
+[^563]: AS 1971 777
+[^564]: BS 3 203
+[^565]: AS 1951 1
+[^566]: BS 3 203
+[^567]: Amended by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the Register of Convictions), in force since 1 Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
+[^568]: AS 1971 777
+[^569]: Repealed by Annex 1 No 3 of the Criminal Records Register Act of 17 June 2016, with effect from 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^570]: AS 2015 1623; BBl 2014 889 913
+[^571]: AS 2015 1389; BBl 2014 605
+[^572]: AS 2016 1249; BBl 2012 4721

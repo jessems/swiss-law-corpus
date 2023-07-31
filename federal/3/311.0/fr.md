@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 lang: "fr"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-54-757_781_799-20230701-fr-xml-13.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20230801/fr/xml/fedlex-data-admin-ch-eli-cc-54-757_781_799-20230801-fr-xml-14.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Code pénal suisse
 
-du 21 décembre 1937 (État le 1<sup>er</sup> juillet 2023)
+du 21 décembre 1937 (État le 1<sup>er</sup> août 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -4884,81 +4884,81 @@ Les autorités suivantes peuvent comparer et traiter des données saisies en ver
 Elles peuvent être utilisées:
 
 - a. jusqu’à l’expiration du délai fixé pour l’effacement des profils d’ADN par les art. 16 à 19 de la loi du 20 juin 2003 sur les profils d’ADN[^558], ou
-- b. en cas de condamnation pour contravention, pendant les 5 ans suivant le paiement d’une amende ou l’exécution d’une peine privative de liberté de substitution.[^559]
+- b.[^559] en cas de condamnation pour contravention, pour une durée de 5 ans à partir de la date du jugement, pour autant qu’il soit entré en force.[^560]
 
-<sup>5</sup> Le Conseil fédéral fixe les modalités, notamment la durée de conservation des données enregistrées en dehors d’une procédure pénale, la procédure à suivre pour effacer les données et la collaboration avec les cantons. Il règle la transmission des données signalétiques par les autorités fédérales compétentes et les cantons.[^560]
+<sup>5</sup> Le Conseil fédéral fixe les modalités, notamment la durée de conservation des données enregistrées en dehors d’une procédure pénale, la procédure à suivre pour effacer les données et la collaboration avec les cantons. Il règle la transmission des données signalétiques par les autorités fédérales compétentes et les cantons.[^561]
 
-<sup>6</sup> Le SEM ou l’Office fédéral de la police (fedpol) peut transmettre de manière automatisée les données à la partie nationale du Système d’information Schengen (N-SIS) et au Système d’information Schengen (SIS) aux fins de signalements dans le SIS.[^561]
+<sup>6</sup> Le SEM ou l’Office fédéral de la police (fedpol) peut transmettre de manière automatisée les données à la partie nationale du Système d’information Schengen (N-SIS) et au Système d’information Schengen (SIS) aux fins de signalements dans le SIS.[^562]
 
 ### 4. …
 
-###### Art. 355[^562]
+###### Art. 355[^563]
 
 ### 5. Collaboration avec Europol
 
-#### a. Échange de données[^563]
+#### a. Échange de données[^564]
 
-###### Art. 355a[^564]
+###### Art. 355a[^565]
 
-<sup>1</sup> Fedpol et le Service de renseignement de la Confédération (SRC) peuvent transmettre des données personnelles à l’Office européen de police (Europol), y compris des données sensibles et des profils de la personnalité.[^565]
+<sup>1</sup> Fedpol et le Service de renseignement de la Confédération (SRC) peuvent transmettre des données personnelles à l’Office européen de police (Europol), y compris des données sensibles et des profils de la personnalité.[^566]
 
-<sup>2</sup> La transmission de ces données est soumise notamment aux conditions prévues aux art. 3 et 10 à 13 de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^566].
+<sup>2</sup> La transmission de ces données est soumise notamment aux conditions prévues aux art. 3 et 10 à 13 de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^567].
 
 <sup>3</sup> Lorsqu’il transmet des données à Europol, l’Office fédéral de la police lui notifie leur finalité ainsi que toute restriction de traitement à laquelle il est lui-même soumis par le droit fédéral ou le droit cantonal.
 
-<sup>4</sup> Les échanges de données personnelles avec Europol sont assimilés à un échange avec une autorité compétente d’un État Schengen (art. 349*b*).[^567]
+<sup>4</sup> Les échanges de données personnelles avec Europol sont assimilés à un échange avec une autorité compétente d’un État Schengen (art. 349*b*).[^568]
 
-#### b. Extension du mandat[^568]
+#### b. Extension du mandat[^569]
 
-###### Art. 355b[^569]
+###### Art. 355b[^570]
 
-Le Conseil fédéral est autorisé à convenir avec Europol d’une modification du champ d’application du mandat, dans le cadre de l’art. 3, par. 3, de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^570].
+Le Conseil fédéral est autorisé à convenir avec Europol d’une modification du champ d’application du mandat, dans le cadre de l’art. 3, par. 3, de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^571].
 
 ### 5<sup>bis</sup>. Coopération dans le cadre des accords d’association à Schengen
 
 #### Droit applicable.
 
-###### Art. 355c[^571]
+###### Art. 355c[^572]
 
-Les organes de police fédéraux et cantonaux appliquent les dispositions des accords d’association à Schengen[^572] en conformité avec la législation nationale.
+Les organes de police fédéraux et cantonaux appliquent les dispositions des accords d’association à Schengen[^573] en conformité avec la législation nationale.
 
 ### 5<sup>ter</sup> …
 
-###### Art. 355d[^573]
+###### Art. 355d[^574]
 
 ### 5<sup>quater</sup>. Bureau SIRENE
 
-###### Art. 355e[^574]
+###### Art. 355e[^575]
 
-<sup>1</sup> Fedpol gère le service centralisé responsable de l’échange d’informations supplémentaires avec les États Schengen (bureau SIRENE).[^575]
+<sup>1</sup> Fedpol gère le service centralisé responsable de l’échange d’informations supplémentaires avec les États Schengen (bureau SIRENE).[^576]
 
 <sup>2</sup> Le bureau SIRENE est l’autorité de contact, de coordination et de consultation pour l’échange d’informations en relation avec les signalements figurant dans le SIS. Il contrôle l’admissibilité formelle des signalements nationaux et étrangers dans le SIS.
 
-###### Art. 355fet 355g[^576]
+###### Art. 355fet 355g[^577]
 
-###### Art. 356 à 361[^577]
+###### Art. 356 à 361[^578]
 
 ### 6. Avis concernant la pornographie
 
-###### Art. 362[^578]
+###### Art. 362[^579]
 
 Lorsqu’une autorité d’instruction constate que des objets pornographiques (art. 197, al. 4) ont été fabriqués sur le territoire d’un État étranger ou qu’ils ont été importés, elle en informe immédiatement le service central institué par la Confédération en vue de la répression de la pornographie.
 
 ## Titre 5 …
 
-###### Art. 363[^579]
+###### Art. 363[^580]
 
-###### Art. 364[^580]
+###### Art. 364[^581]
 
 ## Titre 6 …
 
-###### Art. 365 à 369[^581]
+###### Art. 365 à 369[^582]
 
-###### Art. 369a[^582]
+###### Art. 369a[^583]
 
-###### Art. 370 et 371[^583]
+###### Art. 370 et 371[^584]
 
-###### Art. 371a[^584]
+###### Art. 371a[^585]
 
 ## Titre 7 Exécution des peines et des mesures, assistance de probation, établissements
 
@@ -4970,7 +4970,7 @@ Lorsqu’une autorité d’instruction constate que des objets pornographiques (
 
 <sup>2</sup> Sont assimilées aux jugements les décisions rendues en matière pénale par l’autorité de police ou par toute autre autorité compétente, ainsi que les ordonnances des autorités de mise en accusation.
 
-<sup>3</sup> Les cantons garantissent l’exécution uniforme des sanctions.[^585]
+<sup>3</sup> Les cantons garantissent l’exécution uniforme des sanctions.[^586]
 
 ### 2. Peines pécuniaires, amendes, frais et confiscations
 
@@ -4986,11 +4986,11 @@ Une fois passée en force, toute décision rendue en vertu des législations pé
 
 <sup>1</sup> Le produit des peines pécuniaires, des amendes et des confiscations prononcées en vertu du présent code appartient aux cantons.
 
-<sup>2</sup> Dans les causes jugées par la Cour des affaires pénales ou par la Cour d’appel du Tribunal pénal fédéral, ce produit appartient à la Confédération.[^586]
+<sup>2</sup> Dans les causes jugées par la Cour des affaires pénales ou par la Cour d’appel du Tribunal pénal fédéral, ce produit appartient à la Confédération.[^587]
 
 <sup>3</sup> L’allocation octroyée au lésé en vertu de l’art. 73 est réservée.
 
-<sup>4</sup> Les dispositions de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^587] sont réservées.[^588]
+<sup>4</sup> Les dispositions de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^588] sont réservées.[^589]
 
 ### 3. Travail d’intérêt général
 
@@ -5061,19 +5061,19 @@ Le condamné est astreint à participer aux frais de l’exécution dans une mes
 
 - a. par compensation de ceux-ci avec les prestations de travail dans l’établissement d’exécution des peines et des mesures;
 - b. proportionnellement à son revenu et à sa fortune, s’il refuse d’exécuter le travail qui lui est attribué, bien qu’il satisfasse aux exigences des art. 81 ou 90, al. 3;
-- c.[^589] par imputation d’une partie du gain qu’il réalise par une activité dans le cadre de la semi-détention, de l’exécution sous la forme de la surveillance électronique, du travail externe ou du travail et logement externes.
+- c.[^590] par imputation d’une partie du gain qu’il réalise par une activité dans le cadre de la semi-détention, de l’exécution sous la forme de la surveillance électronique, du travail externe ou du travail et logement externes.
 
 <sup>3</sup> Les cantons édictent des dispositions afin de préciser les modalités de la participation du condamné aux frais.
 
-## Titre 7a[^590] Responsabilité en cas de levée de l’internement à vie
+## Titre 7a[^591] Responsabilité en cas de levée de l’internement à vie
 
 ###### Art. 380a
 
 <sup>1</sup> Lorsqu’une autorité décide de lever l’internement à vie ordonné contre une personne ou de mettre en liberté conditionnelle une personne internée à vie et que cette personne commet à nouveau l’un des crimes visés à l’art. 64, al. 1<sup>bis</sup>, la collectivité publique dont relève l’autorité répond du dommage qui en résulte.
 
-<sup>2</sup> Les dispositions du code des obligations[^591] sur les actes illicites s’appliquent au recours contre l’auteur du crime ainsi qu’à la prescription de l’action en dommages-intérêts ou en réparation du tort moral.
+<sup>2</sup> Les dispositions du code des obligations[^592] sur les actes illicites s’appliquent au recours contre l’auteur du crime ainsi qu’à la prescription de l’action en dommages-intérêts ou en réparation du tort moral.
 
-<sup>3</sup> L’action récursoire contre les membres de l’autorité est régie par le droit cantonal ou par la loi du 14 mars 1958 sur la responsabilité[^592].
+<sup>3</sup> L’action récursoire contre les membres de l’autorité est régie par le droit cantonal ou par la loi du 14 mars 1958 sur la responsabilité[^593].
 
 ## Titre 8 Grâce, amnistie, révision
 
@@ -5085,14 +5085,14 @@ Le condamné est astreint à participer aux frais de l’exécution dans une mes
 
 Pour les jugements rendus en vertu du présent code ou d’une autre loi fédérale, le droit de grâce sera exercé:
 
-- a.[^593] par l’Assemblée fédérale, dans les causes jugées par la Cour des affaires pénales ou la Cour d’appel du Tribunal pénal fédéral ou par une autorité administrative fédérale;
+- a.[^594] par l’Assemblée fédérale, dans les causes jugées par la Cour des affaires pénales ou la Cour d’appel du Tribunal pénal fédéral ou par une autorité administrative fédérale;
 - b. par l’autorité compétente du canton, dans les causes jugées par les autorités cantonales.
 
 #### Recours en grâce
 
 ###### Art. 382
 
-<sup>1</sup> Le recours en grâce peut être formé par le condamné, par son représentant légal et, avec le consentement du condamné, par son défenseur, par son conjoint ou par son partenaire enregistré.[^594]
+<sup>1</sup> Le recours en grâce peut être formé par le condamné, par son représentant légal et, avec le consentement du condamné, par son défenseur, par son conjoint ou par son partenaire enregistré.[^595]
 
 <sup>2</sup> En matière de crimes ou délits politiques et d’infractions connexes avec un crime ou un délit politiques, le Conseil fédéral ou le gouvernement cantonal peut, en outre, ouvrir d’office une procédure en grâce.
 
@@ -5124,7 +5124,7 @@ Les cantons sont tenus de prévoir un recours en révision en faveur du condamn�
 
 ### 1. Mesures préventives
 
-###### Art. 386[^595]
+###### Art. 386[^596]
 
 <sup>1</sup> La Confédération peut prendre des mesures d’information et d’éducation ou d’autres mesures visant à éviter les infractions et à prévenir la délinquance.
 
@@ -5148,11 +5148,11 @@ Après consultation des cantons, le Conseil fédéral peut édicter des disposit
 - d. l’exécution, dans les conditions visées à l’art. 80, des peines et des mesures prononcées à l’encontre de femmes;
 - e. la rémunération du travail du détenu visée à l’art. 83.
 
-<sup>1bis</sup> Le Conseil fédéral édicte les dispositions relatives à la commission chargée de juger les possibilités de traiter les personnes internées à vie (art. 64*c*, al. 1), notamment la nomination des membres et leur rémunération, ainsi que la procédure et l’organisation.[^596]
+<sup>1bis</sup> Le Conseil fédéral édicte les dispositions relatives à la commission chargée de juger les possibilités de traiter les personnes internées à vie (art. 64*c*, al. 1), notamment la nomination des membres et leur rémunération, ainsi que la procédure et l’organisation.[^597]
 
 <sup>2</sup> Le Conseil fédéral peut édicter des dispositions spéciales sur la séparation des établissements du canton du Tessin sur proposition de l’autorité cantonale compétente.
 
-<sup>3</sup> …[^597]
+<sup>3</sup> …[^598]
 
 <sup>4</sup>
 
@@ -5205,42 +5205,42 @@ Les cantons communiquent à la Confédération les lois d’application du prés
 
 Le présent code entre en vigueur le 1<sup>er</sup> janvier 1942.
 
-# Dispositions finales de la modification du 18 mars 1971[^598]
+# Dispositions finales de la modification du 18 mars 1971[^599]
 
-# Dispositions finales de la modification du 13 décembre 2002[^599]
+# Dispositions finales de la modification du 13 décembre 2002[^600]
 
 1. Exécution des peines
 
 <sup>1</sup> L’art. 46 est applicable à la révocation du sursis accordé par un jugement prononcé en vertu de l’ancien droit. Le juge peut ordonner, en lieu et place de la peine privative de liberté, une peine pécuniaire (art. 34 à 36) ou un travail d’intérêt général (art. 37 à 39).
 
-<sup>2</sup> Les peines accessoires que sont l’incapacité d’exercer une charge ou une fonction (art. 51 ancien[^600]), la déchéance de la puissance paternelle ou de la tutelle (art. 53 ancien[^601]), l’expulsion en vertu d’un jugement pénal (art. 55 ancien[^602]), l’interdiction des débits de boisson (art. 56 ancien[^603]) sont supprimées par le fait de l’entrée en vigueur du nouveau droit si elles ont été prononcées en vertu de l’ancien droit.
+<sup>2</sup> Les peines accessoires que sont l’incapacité d’exercer une charge ou une fonction (art. 51 ancien[^601]), la déchéance de la puissance paternelle ou de la tutelle (art. 53 ancien[^602]), l’expulsion en vertu d’un jugement pénal (art. 55 ancien[^603]), l’interdiction des débits de boisson (art. 56 ancien[^604]) sont supprimées par le fait de l’entrée en vigueur du nouveau droit si elles ont été prononcées en vertu de l’ancien droit.
 
 <sup>3</sup> Les dispositions du nouveau droit relatives à l’exécution des peines privatives de liberté (art. 74 à 85, 91 et 92), à l’assistance de probation, aux règles de conduite et à l’assistance sociale facultative (art. 93 à 96) s’appliquent aussi aux auteurs condamnés en vertu de l’ancien droit.
 
-2.[^604] Prononcé et exécution des mesures
+2.[^605] Prononcé et exécution des mesures
 
 <sup>1</sup> Les dispositions du nouveau droit relatives aux mesures (art. 56 à 65) et à leur exécution (art. 90) s’appliquent aussi aux auteurs d’actes commis ou jugés avant leur entrée en vigueur. Cependant:
 
 - a. le prononcé ultérieur de l’internement au sens de l’art. 65, al. 2, n’est admissible que si l’internement aurait également été possible sur la base de l’art. 42 ou 43, ch. 1, al. 2, de l’ancien droit;
-- b. le placement des jeunes adultes en maison d’éducation au travail (art. 100<sup>bis</sup> dans sa version du 18 mars 1971[^605]) et les mesures applicables aux jeunes adultes (art. 61) ne doivent pas durer plus de quatre ans.
+- b. le placement des jeunes adultes en maison d’éducation au travail (art. 100<sup>bis</sup> dans sa version du 18 mars 1971[^606]) et les mesures applicables aux jeunes adultes (art. 61) ne doivent pas durer plus de quatre ans.
 
 <sup>2</sup> Dans un délai de douze mois à compter de l’entrée en vigueur du nouveau droit, le juge examine si les personnes qui sont internées selon les art. 42 ou 43, ch. 1, al. 2, de l’ancien droit remplissent les conditions d’une mesure thérapeutique (art. 59 à 61 ou 63). Dans l’affirmative, le juge ordonne cette mesure; dans le cas contraire, l’internement se poursuit conformément au nouveau droit.
 
-3.[^606] …
+3.[^607] …
 
 4. Établissements d’exécution des mesures
 
 Les cantons doivent créer des établissements pour l’exécution des mesures visées aux art. 59, al. 3, et 64, al. 3, dans les dix ans qui suivent l’entrée en vigueur des présentes modifications.
 
-# Disposition transitoire de la modification du 26 septembre 2014[^607]
+# Disposition transitoire de la modification du 26 septembre 2014[^608]
 
 Le droit à l’information prévu à l’art. 92*a* s’applique aussi à l’exécution ordonnée en vertu de l’ancien droit.
 
-# Disposition transitoire de la modification du 12 décembre 2014[^608]
+# Disposition transitoire de la modification du 12 décembre 2014[^609]
 
 L’art. 305<sup>bis</sup> ne s’applique pas aux délits fiscaux qualifiés visés à l’art. 305<sup>bis</sup>, ch. 1bis, qui ont été commis avant l’entrée en vigueur de la modification du 12 décembre 2014.
 
-# Disposition transitoire de la modification du 19 juin 2015[^609]
+# Disposition transitoire de la modification du 19 juin 2015[^610]
 
 Il ne peut y avoir de sursis à l’exécution d’une peine (art. 42, al. 1) qu’en cas de circonstances particulièrement favorables si, durant les cinq ans qui précèdent l’infraction, l’auteur a été condamné à une peine pécuniaire de plus de 180 jours-amende en vertu de l’ancien droit.
 
@@ -5804,54 +5804,55 @@ Il ne peut y avoir de sursis à l’exécution d’une peine (art. 42, al. 1) qu
 [^556]: RS 142.20
 [^557]: RS 631.0
 [^558]: RS 363
-[^559]: Nouvelle teneur selon l’annexe 2 ch. 1 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 23 janv. 2023 (RO 2021 365; 2022 638; FF 2020 3361).
+[^559]: Nouvelle teneur selon l’annexe 1 ch. 1 de la LF du 17 déc. 2021, en vigueur depuis le 1er août 2023 (RO 2023 309; FF 2021 44).
 [^560]: Nouvelle teneur selon l’annexe 2 ch. 1 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 23 janv. 2023 (RO 2021 365; 2022 638; FF 2020 3361).
-[^561]: Introduit par l’annexe 2 ch. 1 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 23 janv. 2023 (RO 2021 365; 2022 638; FF 2020 3361).
-[^562]: Abrogé par l’annexe 1 ch. 5 de la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
-[^563]: Nouvelle teneur selon l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^564]: Introduit par l’art. 2 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de l’Ac. entre la Suisse et l’Office européen de police, en vigueur depuis le 1er avr. 2006 (RO 2006 1017; FF 2005 895).
-[^565]: Nouvelle teneur selon l’annexe 1 ch. 4 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 22 nov. 2022 (RO 2021 365; 2022 638; FF 2020 3361).
-[^566]: RS 0.362.2
-[^567]: Introduit par le ch. II 2 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, en vigueur depuis le 1er mars 2019 (RO 2019 625; FF 2017 6565).
-[^568]: Nouvelle teneur selon l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^569]: Introduit par l’art. 2 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de l’Ac. entre la Suisse et l’Office européen de police, en vigueur depuis le 1er avr. 2006 (RO 2006 1017; FF 2005 895).
-[^570]: RS 0.362.2
-[^571]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 (Ac. bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin), en vigueur depuis le 1er juin 2008 (RO 2008 447; FF 2004 5593).
-[^572]: Ac. du 26 oct. 2004 entre la Suisse, l’UE et la CE sur l’association de la Suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.31); Ac. du 28 avr. 2005 entre la Suisse et le Danemark portant sur la création de droits et d’obligations entre ces États dans le domaine de la coopération Schengen (RS 0.362.33); Ac. du 17 déc. 2004 entre la Suisse, l’Islande et la Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège (RS 0.362.32); Prot. du 28 fév. 2008 entre la Suisse, l’UE, la CE et le Liechtenstein sur l’adhésion du Liechtenstein à l’Ac. entre la Suisse, l’UE et la CE sur l’association de la Suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.311).
-[^573]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre des Ac. bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin (RO 2008 447; FF 2004 5593). Abrogé par l’annexe 2 ch. II de la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
-[^574]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre des Ac. bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur depuis le 1er juin 2008 (RO 2008 447; FF 2004 5593).
-[^575]: Nouvelle teneur selon l’annexe 1 ch. 4 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 22 nov. 2022 (RO 2021 365; 2022 638; FF 2020 3361).
-[^576]: Introduits par le ch. 4 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel traitées dans le cadre de la coopération policière et judiciaire en matière pénale (RO 2010 3387, 3418; FF 2009 6091). Abrogés par le ch. II 2 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, avec effet au 1er mars 2019 (RO 2019 625; FF 2017 6565).
-[^577]: Abrogés par l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^578]: Nouvelle teneur selon l’annexe ch. I de l’AF du 27 sept. 2013 (Conv. de Lanzarote), en vigueur depuis le 1er juil. 2014 (RO 2014 1159; FF 2012 7051).
-[^579]: Abrogé par l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; BBl 2006 1057). Rectifié par la CdR de l’Ass. féd. le 20 fév. 2013 (RO 2013 845).
-[^580]: Abrogé par l’annexe ch. 1 de la LF du 15 déc. 2017 (Protection de l’enfant), avec effet au 1er janv. 2019 (RO 2018 2947; FF 2015 3111).
-[^581]: Abrogés par l’annexe 1 ch. 3 de la L du 17 juin 2016 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 600; FF 2014 5525).
-[^582]: Introduit par le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique (RO 2014 2055;FF 2012 8151). Abrogé par l’annexe 1 ch. 3 de la L du 17 juin 2016 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 600; FF 2014 5525).
-[^583]: Abrogés par l’annexe 1 ch. 3 de la L du 17 juin 2016 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 600; FF 2014 5525).
-[^584]: Introduit par le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique (RO 2014 2055;FF 2012 8151). Abrogé par l’annexe 1 ch. 3 de la L du 17 juin 2016 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 600; FF 2014 5525).
-[^585]: Introduit par le ch. II 2 de la LF du 6 oct. 2006 (réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^586]: Nouvelle teneur selon le ch. II 2 de la L du 17 mars 2017 (Création d’une cour d’appel au TPF), en vigueur depuis le 1er janv. 2019 (RO 2017 5769; FF 2013 6375; 2016 5983).
-[^587]: RS 312.4
-[^588]: Introduit par l’annexe ch. 1 de la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RO 2004 3503; FF 2002 423).
-[^589]: Nouvelle teneur selon le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
-[^590]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869).
-[^591]: RS 220
-[^592]: RS 170.32
-[^593]: Nouvelle teneur selon le ch. II 2 de la L du 17 mars 2017 (Création d’une cour d’appel au TPF), en vigueur depuis le 1er janv. 2019 (RO 2017 5769; FF 2013 6375; 2016 5983).
-[^594]: Nouvelle teneur selon l’annexe ch. 18 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^595]: En vigueur depuis le 1er janv. 2006 selon l’O du 2 déc. 2005 (RO 2005 5723).
-[^596]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869).
-[^597]: Abrogé par l’annexe 1 ch. 3 de la L du 17 juin 2016 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 600; FF 2014 5525).
-[^598]: LF du 18 mars 1971, en vigueur depuis le 1er juil. 1971 (RO 1971 777; FF 1965 I 569) et, pour les art. 49 ch. 4 al. 2, 82 à 99, 370, 372, 373, 379 ch. 1 al. 2, 385 et 391, depuis le 1er janv. 1974 (RO 1973 1840). Abrogées par le ch. IV de la LF du 13 déc. 2002, avec effet au 1er janv. 2007 (RO 2006 3459, 3535; FF 1999 1787).
-[^599]: RO 2006 3459; FF 1999 1787
-[^600]: RO 1971 777
-[^601]: RS 3 193
-[^602]: RO 1951 1
-[^603]: RS 3 193
-[^604]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
-[^605]: RO 1971 777
-[^606]: Abrogé par l’annexe 1 ch. 3 de la L du 17 juin 2016 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 600; FF 2014 5525).
-[^607]: RO 2015 1623; FF 2014 863, 885
-[^608]: RO 2015 1389; FF 2014 585
-[^609]: RO 2016 1249; FF 2012 4385
+[^561]: Nouvelle teneur selon l’annexe 2 ch. 1 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 23 janv. 2023 (RO 2021 365; 2022 638; FF 2020 3361).
+[^562]: Introduit par l’annexe 2 ch. 1 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 23 janv. 2023 (RO 2021 365; 2022 638; FF 2020 3361).
+[^563]: Abrogé par l’annexe 1 ch. 5 de la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
+[^564]: Nouvelle teneur selon l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^565]: Introduit par l’art. 2 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de l’Ac. entre la Suisse et l’Office européen de police, en vigueur depuis le 1er avr. 2006 (RO 2006 1017; FF 2005 895).
+[^566]: Nouvelle teneur selon l’annexe 1 ch. 4 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 22 nov. 2022 (RO 2021 365; 2022 638; FF 2020 3361).
+[^567]: RS 0.362.2
+[^568]: Introduit par le ch. II 2 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, en vigueur depuis le 1er mars 2019 (RO 2019 625; FF 2017 6565).
+[^569]: Nouvelle teneur selon l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^570]: Introduit par l’art. 2 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de l’Ac. entre la Suisse et l’Office européen de police, en vigueur depuis le 1er avr. 2006 (RO 2006 1017; FF 2005 895).
+[^571]: RS 0.362.2
+[^572]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 (Ac. bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin), en vigueur depuis le 1er juin 2008 (RO 2008 447; FF 2004 5593).
+[^573]: Ac. du 26 oct. 2004 entre la Suisse, l’UE et la CE sur l’association de la Suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.31); Ac. du 28 avr. 2005 entre la Suisse et le Danemark portant sur la création de droits et d’obligations entre ces États dans le domaine de la coopération Schengen (RS 0.362.33); Ac. du 17 déc. 2004 entre la Suisse, l’Islande et la Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège (RS 0.362.32); Prot. du 28 fév. 2008 entre la Suisse, l’UE, la CE et le Liechtenstein sur l’adhésion du Liechtenstein à l’Ac. entre la Suisse, l’UE et la CE sur l’association de la Suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.311).
+[^574]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre des Ac. bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin (RO 2008 447; FF 2004 5593). Abrogé par l’annexe 2 ch. II de la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
+[^575]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre des Ac. bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur depuis le 1er juin 2008 (RO 2008 447; FF 2004 5593).
+[^576]: Nouvelle teneur selon l’annexe 1 ch. 4 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 22 nov. 2022 (RO 2021 365; 2022 638; FF 2020 3361).
+[^577]: Introduits par le ch. 4 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel traitées dans le cadre de la coopération policière et judiciaire en matière pénale (RO 2010 3387, 3418; FF 2009 6091). Abrogés par le ch. II 2 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, avec effet au 1er mars 2019 (RO 2019 625; FF 2017 6565).
+[^578]: Abrogés par l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^579]: Nouvelle teneur selon l’annexe ch. I de l’AF du 27 sept. 2013 (Conv. de Lanzarote), en vigueur depuis le 1er juil. 2014 (RO 2014 1159; FF 2012 7051).
+[^580]: Abrogé par l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; BBl 2006 1057). Rectifié par la CdR de l’Ass. féd. le 20 fév. 2013 (RO 2013 845).
+[^581]: Abrogé par l’annexe ch. 1 de la LF du 15 déc. 2017 (Protection de l’enfant), avec effet au 1er janv. 2019 (RO 2018 2947; FF 2015 3111).
+[^582]: Abrogés par l’annexe 1 ch. 3 de la L du 17 juin 2016 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 600; FF 2014 5525).
+[^583]: Introduit par le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique (RO 2014 2055;FF 2012 8151). Abrogé par l’annexe 1 ch. 3 de la L du 17 juin 2016 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 600; FF 2014 5525).
+[^584]: Abrogés par l’annexe 1 ch. 3 de la L du 17 juin 2016 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 600; FF 2014 5525).
+[^585]: Introduit par le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique (RO 2014 2055;FF 2012 8151). Abrogé par l’annexe 1 ch. 3 de la L du 17 juin 2016 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 600; FF 2014 5525).
+[^586]: Introduit par le ch. II 2 de la LF du 6 oct. 2006 (réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^587]: Nouvelle teneur selon le ch. II 2 de la L du 17 mars 2017 (Création d’une cour d’appel au TPF), en vigueur depuis le 1er janv. 2019 (RO 2017 5769; FF 2013 6375; 2016 5983).
+[^588]: RS 312.4
+[^589]: Introduit par l’annexe ch. 1 de la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RO 2004 3503; FF 2002 423).
+[^590]: Nouvelle teneur selon le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
+[^591]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869).
+[^592]: RS 220
+[^593]: RS 170.32
+[^594]: Nouvelle teneur selon le ch. II 2 de la L du 17 mars 2017 (Création d’une cour d’appel au TPF), en vigueur depuis le 1er janv. 2019 (RO 2017 5769; FF 2013 6375; 2016 5983).
+[^595]: Nouvelle teneur selon l’annexe ch. 18 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^596]: En vigueur depuis le 1er janv. 2006 selon l’O du 2 déc. 2005 (RO 2005 5723).
+[^597]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869).
+[^598]: Abrogé par l’annexe 1 ch. 3 de la L du 17 juin 2016 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 600; FF 2014 5525).
+[^599]: LF du 18 mars 1971, en vigueur depuis le 1er juil. 1971 (RO 1971 777; FF 1965 I 569) et, pour les art. 49 ch. 4 al. 2, 82 à 99, 370, 372, 373, 379 ch. 1 al. 2, 385 et 391, depuis le 1er janv. 1974 (RO 1973 1840). Abrogées par le ch. IV de la LF du 13 déc. 2002, avec effet au 1er janv. 2007 (RO 2006 3459, 3535; FF 1999 1787).
+[^600]: RO 2006 3459; FF 1999 1787
+[^601]: RO 1971 777
+[^602]: RS 3 193
+[^603]: RO 1951 1
+[^604]: RS 3 193
+[^605]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
+[^606]: RO 1971 777
+[^607]: Abrogé par l’annexe 1 ch. 3 de la L du 17 juin 2016 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 600; FF 2014 5525).
+[^608]: RO 2015 1623; FF 2014 863, 885
+[^609]: RO 2015 1389; FF 2014 585
+[^610]: RO 2016 1249; FF 2012 4385
