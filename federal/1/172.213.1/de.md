@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/57"
 title: "Organisationsverordnung vom 17. November 1999 für das Eidgenössische Justiz- und Polizeidepartement (OV-EJPD)"
 short: "OV-EJPD"
 lang: "de"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2000-57-20230123-de-xml-5.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20230801/de/xml/fedlex-data-admin-ch-eli-cc-2000-57-20230801-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Organisationsverordnung<br>für das Eidgenössische Justiz- und Polizeideparteme
 
 (OV-EJPD)
 
-vom 17. November 1999 (Stand am 23. Januar 2023)
+vom 17. November 1999 (Stand am 1. August 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -223,65 +223,65 @@ Fedpol führt:
 - h.[^47] die gemeinsame Koordinationsstelle von Bund und Kantonen zur Bekämpfung der Internetkriminalität, zum Erkennen von strafbaren Missbräuchen des Internets sowie zur Koordination der Ermittlungsverfahren und zur Durchführung von Analysen der Internetkriminalität (KOBIK);
 - i.[^48] die Zeugenschutzstelle des Bundes.
 
-<sup>2</sup> Es leitet die Koordinationsstelle gegen Menschenhandel und Menschenschmuggel (KSMM) unter Beizug aller interessierten Stellen von Bund und Kantonen und führt zu diesem Zweck eine Geschäftsstelle. Die KSMM und ihre Geschäftsstelle nehmen die Aufgaben nach Artikel 13 der Verordnung vom 23. Oktober 2013[^49] gegen Menschenhandel wahr und treffen Vorkehren zur Verhütung und Bekämpfung des Menschenschmuggels.[^50]
+<sup>2</sup> Es ist das Kompetenzzentrum nach Artikel 29 Absatz 2 des Übereinkommens vom 16. Mai 2005[^49] zur Bekämpfung des Menschenhandels; es nimmt die Aufgaben nach Artikel 15*a* der Verordnung vom 23. Oktober 2013[^50] gegen Menschenhandel wahr und trifft Massnahmen zur Verhütung und Bekämpfung des Menschenschmuggels.[^51]
 
 <sup>3</sup> Es ist unter Vorbehalt abweichender Spezialbestimmungen die Fachstelle des Bundes für das Ausweiswesen und führt die Koordinationsstelle im Bereich der Identitäts- und Legitimationsausweise.
 
-<sup>4</sup> Es nimmt ausländerrechtliche Aufgaben mit Bezug zur inneren Sicherheit wahr.[^51]
+<sup>4</sup> Es nimmt ausländerrechtliche Aufgaben mit Bezug zur inneren Sicherheit wahr.[^52]
 
-<sup>5</sup> Es erstellt das Anforderungsprofil für die Sicherheitsbeauftragten für den Luftverkehr, leitet ihre Ausbildung und ist für ihren Einsatz verantwortlich. Es erstellt Risiko- und Bedrohungsanalysen im Zusammenhang mit ihrem Einsatz.[^52]
+<sup>5</sup> Es erstellt das Anforderungsprofil für die Sicherheitsbeauftragten für den Luftverkehr, leitet ihre Ausbildung und ist für ihren Einsatz verantwortlich. Es erstellt Risiko- und Bedrohungsanalysen im Zusammenhang mit ihrem Einsatz.[^53]
 
-<sup>6</sup> …[^53]
+<sup>6</sup> …[^54]
 
 <sup>7</sup> Es sorgt für die ständige Einsatzbereitschaft des Sonderstabes Geiselnahme und Erpressung und führt den Kernstab im Einsatzfall.
 
-<sup>8</sup> Es betreibt die Informationssysteme im Bereich der Polizei und der Strafverfolgung.[^54]
+<sup>8</sup> Es betreibt die Informationssysteme im Bereich der Polizei und der Strafverfolgung.[^55]
 
-<sup>9</sup> Es kann den kantonalen Behörden besondere technische Geräte sowie besondere Informatikprogramme für die Überwachung des Fernmeldeverkehrs zur Verfügung stellen (Art. 269<sup>bis</sup>–269<sup>quater</sup> der Strafprozessordnung[^55]; Art. 35 Abs. 3 und Art. 36 Abs. 2 des Bundesgesetzes vom 18. März 2016<sup>[^56]</sup> betreffend die Überwachung des Post- und Fernmeldeverkehrs [BÜPF]).[^57]
+<sup>9</sup> Es kann den kantonalen Behörden besondere technische Geräte sowie besondere Informatikprogramme für die Überwachung des Fernmeldeverkehrs zur Verfügung stellen (Art. 269<sup>bis</sup>–269<sup>quater</sup> der Strafprozessordnung[^56]; Art. 35 Abs. 3 und Art. 36 Abs. 2 des Bundesgesetzes vom 18. März 2016<sup>[^57]</sup> betreffend die Überwachung des Post- und Fernmeldeverkehrs [BÜPF]).[^58]
 
 <sup>10</sup> Es bearbeitet Fragen und Auskunftsgesuche in Polizeisachen, führt den internationalen polizeilichen Amtsverkehr und besorgt die polizeiliche Zusammenarbeit mit internationalen Gerichten.
 
-<sup>11</sup> Es leitet administrativ die gemeinsamen Zentren für Polizei- und Zollzusammenarbeit in Genf und Chiasso.[^58]
+<sup>11</sup> Es leitet administrativ die gemeinsamen Zentren für Polizei- und Zollzusammenarbeit in Genf und Chiasso.[^59]
 
-<sup>12</sup> Es ist, im Einvernehmen mit dem EDA, für die Entsendung, den Einsatz und die Führung von Polizeiverbindungsleuten zuständig. Die Weisungsbefugnis der Missionschefin oder des Missionschefs bleibt vorbehalten.[^59]
+<sup>12</sup> Es ist, im Einvernehmen mit dem EDA, für die Entsendung, den Einsatz und die Führung von Polizeiverbindungsleuten zuständig. Die Weisungsbefugnis der Missionschefin oder des Missionschefs bleibt vorbehalten.[^60]
 
-<sup>13</sup> …[^60]
+<sup>13</sup> …[^61]
 
-<sup>14</sup> Es übt die Aufsicht aus über die forensischen DNA-Analyselabors sowie über Laboratorien, die DNA-Profile im zivilen und administrativen Bereich erstellen.[^61]
+<sup>14</sup> Es übt die Aufsicht aus über die forensischen DNA-Analyselabors sowie über Laboratorien, die DNA-Profile im zivilen und administrativen Bereich erstellen.[^62]
 
-<sup>15</sup> Es leitet und koordiniert im Einvernehmen mit dem EDA und den kantonalen Behörden Einsätze des schweizerischen Disaster-Victim-Identification-Teams (DVI) im Ausland.[^62]
+<sup>15</sup> Es leitet und koordiniert im Einvernehmen mit dem EDA und den kantonalen Behörden Einsätze des schweizerischen Disaster-Victim-Identification-Teams (DVI) im Ausland.[^63]
 
-<sup>16</sup> Es erfüllt die Aufgaben nach dem Vorläuferstoffgesetz vom 25. September 2020[^63], soweit dieses nicht eine andere Stelle als zuständig bezeichnet.[^64]
+<sup>16</sup> Es erfüllt die Aufgaben nach dem Vorläuferstoffgesetz vom 25. September 2020[^64], soweit dieses nicht eine andere Stelle als zuständig bezeichnet.[^65]
 
-<sup>17</sup> Es unterstützt das Departement bei der Leitung des NATA, leitet das vorberatende Gremium und stellt dessen Einsatzbereitschaft sicher.[^65]
+<sup>17</sup> Es unterstützt das Departement bei der Leitung des NATA, leitet das vorberatende Gremium und stellt dessen Einsatzbereitschaft sicher.[^66]
 
 ###### Art. 11 Besondere Zuständigkeiten
 
-<sup>1</sup> Fedpol ist zuständig für die Verhängung von Einreiseverboten gegenüber Ausländerinnen und Ausländern, welche die innere oder äussere Sicherheit der Schweiz gefährden; es hört den Nachrichtendienst des Bundes (NDB) vorgängig an. Politisch bedeutsame Fälle sowie Anträge auf Ausweisung aus der Schweiz nach Artikel 121 Absatz 2 der Bundesverfassung[^66] legt es nach Rücksprache mit dem EDA und dem NDB dem Departement vor; dieses kann sie dem Bundesrat zum Entscheid unterbreiten.[^67]
+<sup>1</sup> Fedpol ist zuständig für die Verhängung von Einreiseverboten gegenüber Ausländerinnen und Ausländern, welche die innere oder äussere Sicherheit der Schweiz gefährden; es hört den Nachrichtendienst des Bundes (NDB) vorgängig an. Politisch bedeutsame Fälle sowie Anträge auf Ausweisung aus der Schweiz nach Artikel 121 Absatz 2 der Bundesverfassung[^67] legt es nach Rücksprache mit dem EDA und dem NDB dem Departement vor; dieses kann sie dem Bundesrat zum Entscheid unterbreiten.[^68]
 
-<sup>2</sup> …[^68]
+<sup>2</sup> …[^69]
 
-<sup>3</sup> Es ist die verfügende Behörde für im Ausland beantragte Ausweise gemäss Ausweisgesetz vom 22. Juni 2001[^69].
+<sup>3</sup> Es ist die verfügende Behörde für im Ausland beantragte Ausweise gemäss Ausweisgesetz vom 22. Juni 2001[^70].
 
-<sup>4</sup> Es trifft in Zusammenarbeit mit den Kantonen Massnahmen zur Verhinderung von Gewalt anlässlich von Sportveranstaltungen.[^70]
+<sup>4</sup> Es trifft in Zusammenarbeit mit den Kantonen Massnahmen zur Verhinderung von Gewalt anlässlich von Sportveranstaltungen.[^71]
 
-<sup>5</sup> Es ist zuständig für die Beschlagnahme und Einziehung von Propagandamaterial mit zu Gewalt aufrufendem Inhalt; es hört den NDB vorgängig an.[^71]
+<sup>5</sup> Es ist zuständig für die Beschlagnahme und Einziehung von Propagandamaterial mit zu Gewalt aufrufendem Inhalt; es hört den NDB vorgängig an.[^72]
 
-###### Art. 11a[^72] Vereinbarungen mit den Kantonen im polizeilichen Bereich
+###### Art. 11a[^73] Vereinbarungen mit den Kantonen im polizeilichen Bereich
 
 <sup>1</sup> Der Bund kann mit den Kantonen im Rahmen von Organisationen für die Beratung und Ausbildung im polizeilichen Bereich zusammenarbeiten und gemeinsame Einrichtungen betreiben. Er kann die Kantone operativ unterstützen.
 
 <sup>2</sup> Der Bundesrat vereinbart mit den Kantonen die Einzelheiten der Zusammenarbeit nach Absatz 1, insbesondere zur Aufgabenwahrnehmung, Organisation und Finanzierung.
 
-<sup>3</sup> Fedpol kann zur Erfüllung seiner gesetzlichen Aufgaben mit den kantonalen Strafverfolgungsbehörden Vereinbarungen operativer, technischer und administrativer Natur selbstständig abschliessen.[^73]
+<sup>3</sup> Fedpol kann zur Erfüllung seiner gesetzlichen Aufgaben mit den kantonalen Strafverfolgungsbehörden Vereinbarungen operativer, technischer und administrativer Natur selbstständig abschliessen.[^74]
 
-## 5. Abschnitt:[^74] Staatssekretariat für Migration[^75]
+## 5. Abschnitt:[^75] Staatssekretariat für Migration[^76]
 
 ###### Art. 12 Ziele und Funktionen
 
 <sup>1</sup>
 
-Das Staatsekretariat für Migration (SEM) ist die Fachbehörde des Bundes für die Belange der Ein- und Auswanderung, des Ausländerrechts, des Asyl- und Flüchtlingsrechts sowie des Schweizer Bürgerrechts. Es verfolgt insbesondere folgende Ziele:[^76]
+Das Staatsekretariat für Migration (SEM) ist die Fachbehörde des Bundes für die Belange der Ein- und Auswanderung, des Ausländerrechts, des Asyl- und Flüchtlingsrechts sowie des Schweizer Bürgerrechts. Es verfolgt insbesondere folgende Ziele:[^77]
 
 - a.
   Gewährleistung einer kohärenten Ausländerpolitik; dazu gehören namentlich:
@@ -292,7 +292,7 @@ Das Staatsekretariat für Migration (SEM) ist die Fachbehörde des Bundes für d
 
 <sup>2</sup>
 
-Zur Verfolgung der Ziele nach Absatz 1 im Ausländerbereich und im Bereich des Schweizer Bürgerrechts nimmt das SEM[^77] folgende Funktionen wahr:
+Zur Verfolgung der Ziele nach Absatz 1 im Ausländerbereich und im Bereich des Schweizer Bürgerrechts nimmt das SEM[^78] folgende Funktionen wahr:
 
 - a. In Zusammenarbeit mit dem EDA und weiteren interessierten Bundesstellen erarbeitet es die Grundlagen der schweizerischen Visumspolitik und entwickelt Strategien zur Missbrauchsbekämpfung im Bereich des Ausländerrechts unter Berücksichtigung der internationalen Lage und setzt diese um.
 - b. In Zusammenarbeit mit dem WBF beurteilt es das gesamtwirtschaftliche Interesse im Bereich der Ausländerpolitik.
@@ -317,43 +317,43 @@ Zur Verfolgung der Ziele nach Absatz 1 im Asyl- und Flüchtlingsbereich nimmt da
 
 <sup>1</sup> Das SEM instruiert Beschwerden an den Bundesrat wegen Verletzung von völkerrechtlichen Verträgen, die sich auf Freizügigkeit und Niederlassung beziehen.
 
-<sup>2</sup> Es bereitet in Absprache mit dem EDA Staatsverträge über die Rückübernahme, den Transit und die Ausrichtung von Beiträgen nach Artikel 114 des Asylgesetzes vom 26. Juni 1998[^78] sowie über Migrationspartnerschaften vor und vollzieht sie.[^79]
+<sup>2</sup> Es bereitet in Absprache mit dem EDA Staatsverträge über die Rückübernahme, den Transit und die Ausrichtung von Beiträgen nach Artikel 114 des Asylgesetzes vom 26. Juni 1998[^79] sowie über Migrationspartnerschaften vor und vollzieht sie.[^80]
 
 <sup>3</sup> Es stellt Ausweisschriften für Flüchtlinge, Schriften- und Staatenlose aus.
 
-<sup>4</sup> Es unterhält einen Informations- und Beratungsdienst für die Vermittlung von Stagiaires.[^80]
+<sup>4</sup> Es unterhält einen Informations- und Beratungsdienst für die Vermittlung von Stagiaires.[^81]
 
 ###### Art. 14 Besondere Zuständigkeiten
 
 <sup>1</sup> Das SEM ist zur selbstständigen Erledigung aller Geschäfte über das Schweizer Bürgerrecht ermächtigt.
 
-<sup>2</sup> Es ist in den Bereichen des Ausländer- und Bürgerrechts berechtigt, gegen letztinstanzliche kantonale Entscheide beim Bundesgericht Beschwerde zu führen.[^81]
+<sup>2</sup> Es ist in den Bereichen des Ausländer- und Bürgerrechts berechtigt, gegen letztinstanzliche kantonale Entscheide beim Bundesgericht Beschwerde zu führen.[^82]
 
 <sup>3</sup> Es ist zuständig für die Anerkennung von Staatenlosen.
 
 ## 6. Abschnitt: …
 
-###### Art. 15–16[^82]
+###### Art. 15–16[^83]
 
 ## 7. Abschnitt: …
 
-###### Art. 17–18[^83]
+###### Art. 17–18[^84]
 
 ## 8. Abschnitt: …
 
-###### Art. 19–21[^84]
+###### Art. 19–21[^85]
 
 ## 9. Abschnitt: …
 
-###### Art. 22–24[^85]
+###### Art. 22–24[^86]
 
 # 3. Kapitel: Verwaltungseinheiten der dezentralen Bundesverwaltung
 
-## 1. Abschnitt:[^86] Dienst für die Überwachung des Post- und Fernmeldeverkehrs
+## 1. Abschnitt:[^87] Dienst für die Überwachung des Post- und Fernmeldeverkehrs
 
-###### Art. 25[^87]
+###### Art. 25[^88]
 
-Der mit der Überwachung des Post- und Fernmeldeverkehrs betraute Dienst im Sinne von Artikel 3 des Bundesgesetzes vom 18. März 2016[^88] betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) ist administrativ dem Generalsekretariat zugeordnet.
+Der mit der Überwachung des Post- und Fernmeldeverkehrs betraute Dienst im Sinne von Artikel 3 des Bundesgesetzes vom 18. März 2016[^89] betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) ist administrativ dem Generalsekretariat zugeordnet.
 
 ###### Art. 26 und 27
 
@@ -365,49 +365,49 @@ Aufgehoben
 
 <sup>1</sup> Das Schweizerische Institut für Rechtsvergleichung (SIR) erschliesst als Dokumentations- und Forschungsstätte für Rechtsvergleichung und für ausländisches und internationales Recht den Behörden und Privaten den Zugang zu Informationen über ausländisches Recht und begutachtet Rechtsfragen in seinem Aufgabenbereich.
 
-<sup>2</sup> Seine Stellung, seine Aufgaben und seine Organisation richten sich nach dem Bundesgesetz vom 6. Oktober 1978[^89] über das Schweizerische Institut für Rechtsvergleichung.
+<sup>2</sup> Seine Stellung, seine Aufgaben und seine Organisation richten sich nach dem Bundesgesetz vom 6. Oktober 1978[^90] über das Schweizerische Institut für Rechtsvergleichung.
 
 ## 3. Abschnitt: Eidgenössisches Institut für Geistiges Eigentum
 
 ###### Art. 29
 
-<sup>1</sup> Das Eidgenössische Institut für Geistiges Eigentum (IGE) ist nach dem Bundesgesetz vom 24. März 1995[^90] über Statut und Aufgaben des IGE die Fachbehörde des Bundes für Immaterialgüterrechtsfragen. Es erfüllt seine Aufgaben nach den massgebenden Gesetzen und internationalen Abkommen[^91].
+<sup>1</sup> Das Eidgenössische Institut für Geistiges Eigentum (IGE) ist nach dem Bundesgesetz vom 24. März 1995[^91] über Statut und Aufgaben des IGE die Fachbehörde des Bundes für Immaterialgüterrechtsfragen. Es erfüllt seine Aufgaben nach den massgebenden Gesetzen und internationalen Abkommen[^92].
 
 <sup>2</sup> Das IGE erfüllt seine gemeinwirtschaftlichen Aufgaben und die weiteren ihm vom Bundesrat zugewiesenen Aufgaben unter der Aufsicht des Departements.
 
-<sup>3</sup> Das IGE ist in seinem Zuständigkeitsbereich zur Beschwerde an das Bundesgericht berechtigt.[^92]
+<sup>3</sup> Das IGE ist in seinem Zuständigkeitsbereich zur Beschwerde an das Bundesgericht berechtigt.[^93]
 
-## 4. Abschnitt:[^93] Eidgenössische Revisionsaufsichtsbehörde
+## 4. Abschnitt:[^94] Eidgenössische Revisionsaufsichtsbehörde
 
 ###### Art. 29a
 
 <sup>1</sup> Die Eidgenössische Revisionsaufsichtsbehörde ist die Fachbehörde des Bundes für die Zulassung von natürlichen Personen und Revisionsunternehmen zur Erbringung von gesetzlich vorgeschriebenen Revisionsdienstleistungen, die Beaufsichtigung der Revisionsstellen von Publikumsgesellschaften und die Gewährung von Amts- und Rechtshilfe im Bereich der Revisionsaufsicht.
 
-<sup>2</sup> Ihre Stellung, ihre Aufgaben und Zuständigkeiten sowie ihre Organisation richten sich nach dem Revisionsaufsichtsgesetz vom 16. Dezember 2005[^94], der Revisionsaufsichtsverordnung vom 22. August 2007[^95] und nach den massgeblichen internationalen Abkommen.
+<sup>2</sup> Ihre Stellung, ihre Aufgaben und Zuständigkeiten sowie ihre Organisation richten sich nach dem Revisionsaufsichtsgesetz vom 16. Dezember 2005[^95], der Revisionsaufsichtsverordnung vom 22. August 2007[^96] und nach den massgeblichen internationalen Abkommen.
 
-## 5. Abschnitt:[^96] Eidgenössische Spielbankenkommission
+## 5. Abschnitt:[^97] Eidgenössische Spielbankenkommission
 
 ###### Art. 29b
 
-<sup>1</sup> Organisation und Aufgaben der Eidgenössischen Spielbankenkommission richten sich nach den Artikeln 46–53 des Spielbankengesetzes vom 18. Dezember 1998[^97].
+<sup>1</sup> Organisation und Aufgaben der Eidgenössischen Spielbankenkommission richten sich nach den Artikeln 46–53 des Spielbankengesetzes vom 18. Dezember 1998[^98].
 
 <sup>2</sup> Die Kommission und ihr Sekretariat sind dem Generalsekretariat administrativ zugeordnet.
 
-## 6. Abschnitt:[^98] Eidgenössische Schiedskommission für die Verwertung<br>von Urheberrechten und verwandten Schutzrechten
+## 6. Abschnitt:[^99] Eidgenössische Schiedskommission für die Verwertung<br>von Urheberrechten und verwandten Schutzrechten
 
 ###### Art. 29c
 
-<sup>1</sup> Organisation und Aufgaben der Eidgenössischen Schiedskommission für die Verwertung von Urheberrechten und verwandten Schutzrechten richten sich nach den Artikeln 55–60 des Urheberrechtsgesetzes vom 9. Oktober 1992[^99].
+<sup>1</sup> Organisation und Aufgaben der Eidgenössischen Schiedskommission für die Verwertung von Urheberrechten und verwandten Schutzrechten richten sich nach den Artikeln 55–60 des Urheberrechtsgesetzes vom 9. Oktober 1992[^100].
 
 <sup>2</sup> Die Kommission und ihr Sekretariat sind dem Generalsekretariat administrativ zugeordnet.
 
-## 7. Abschnitt:[^100] Eidgenössisches Institut für Metrologie
+## 7. Abschnitt:[^101] Eidgenössisches Institut für Metrologie
 
 ###### Art. 29d
 
 <sup>1</sup> Das Eidgenössische Institut für Metrologie (METAS) ist die Fachbehörde des Bundes für das Messwesen.
 
-<sup>2</sup> Seine Organisation und seine Aufgaben richten sich nach dem Messgesetz vom 17. Juni 2011[^101] und dem Bundesgesetz vom 17. Juni 2011[^102] über das Eidgenössische Institut für Metrologie.
+<sup>2</sup> Seine Organisation und seine Aufgaben richten sich nach dem Messgesetz vom 17. Juni 2011[^102] und dem Bundesgesetz vom 17. Juni 2011[^103] über das Eidgenössische Institut für Metrologie.
 
 <sup>3</sup> Das METAS ist in seinem Zuständigkeitsbereich zur Beschwerde an das Bundesgericht berechtigt.
 
@@ -431,13 +431,13 @@ I
 
 Der nachfolgende Erlass wird aufgehoben:
 
-Verordnung vom 7. September 1977[^103] über die Vertretung des Bundesrates vor der Europäischen Menschenrechtskommission und dem Europäischen Gerichtshof für Menschenrechte
+Verordnung vom 7. September 1977[^104] über die Vertretung des Bundesrates vor der Europäischen Menschenrechtskommission und dem Europäischen Gerichtshof für Menschenrechte
 
 II
 
 Die nachfolgenden Erlasse werden wie folgt geändert:
 
-…[^104]
+…[^105]
 
 [^1]: SR 172.010
 [^2]: SR 172.010.1
@@ -487,59 +487,60 @@ Die nachfolgenden Erlasse werden wie folgt geändert:
 [^46]: Ursprünglich Bst. f.
 [^47]: Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 4787).
 [^48]: Eingefügt durch Ziff. I der V vom 17. Okt. 2007 (AS 2007 4787). Fassung gemäss Anhang Ziff. 4 der V vom 7. Nov. 2012 über den ausserprozessualen Zeugenschutz, in Kraft seit 1. Jan. 2013 (AS 2012 6731).
-[^49]: SR 311.039.3
-[^50]: Fassung gemäss Art. 16 der V vom 23. Okt. 2013 gegen Menschenhandel, in Kraft seit 1. Jan. 2014 (AS 2013 3625).
-[^51]: Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 4787).
+[^49]: SR 0.311.543
+[^50]: SR 311.039.3
+[^51]: Fassung gemäss Ziff. II der V vom 9. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 319).
 [^52]: Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 4787).
-[^53]: Aufgehoben durch Ziff. I der V vom 12. Dez. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 6305).
-[^54]: Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6305).
-[^55]: SR 312.0
-[^56]: SR 780.1
-[^57]: Fassung gemäss Ziff. II der V vom 27. Febr. 2019, mit Wirkung seit 1. Dez 2019 (AS 2019 981).
-[^58]: Eingefügt durch Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 4787).
+[^53]: Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 4787).
+[^54]: Aufgehoben durch Ziff. I der V vom 12. Dez. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 6305).
+[^55]: Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6305).
+[^56]: SR 312.0
+[^57]: SR 780.1
+[^58]: Fassung gemäss Ziff. II der V vom 27. Febr. 2019, mit Wirkung seit 1. Dez 2019 (AS 2019 981).
 [^59]: Eingefügt durch Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 4787).
-[^60]: Eingefügt durch Ziff. I der V vom 17. Okt. 2007 (AS 2007 4787). Aufgehoben durch Ziff. I der V vom 12. Dez. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 6305).
-[^61]: Eingefügt durch Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 4787).
+[^60]: Eingefügt durch Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 4787).
+[^61]: Eingefügt durch Ziff. I der V vom 17. Okt. 2007 (AS 2007 4787). Aufgehoben durch Ziff. I der V vom 12. Dez. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 6305).
 [^62]: Eingefügt durch Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 4787).
-[^63]: SR 941.42
-[^64]: Eingefügt durch Anhang 2 Ziff. 3 der Vorläuferstoffverordnung vom 25. Mai 2022, in Kraft seit 1. Jan. 2023 (AS 2022 353, dort Abs. 16).
-[^65]: Eingefügt durch Anhang der NATA-Verordnung vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 765).
-[^66]: SR 101
-[^67]: Fassung gemäss Anhang 4 Ziff. II 9 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
-[^68]: Aufgehoben durch Ziff. I der V vom 2. März 2018, mit Wirkung seit 15. April 2018 (AS 2018 1241).
-[^69]: SR 143.1
-[^70]: Eingefügt durch Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 4787).
-[^71]: Eingefügt durch Ziff. I der V vom 17. Okt. 2007 (AS 2007 4787). Fassung gemäss Anhang 4 Ziff. II 9 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
-[^72]: Eingefügt durch Ziff. I der V vom 2. März 2018, in Kraft seit 15. April 2018 (AS 2018 1241).
-[^73]: Eingefügt durch Ziff. I 6 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^74]: Fassung gemäss Ziff. I der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4813).
-[^75]: Fassung gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4451).
+[^63]: Eingefügt durch Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 4787).
+[^64]: SR 941.42
+[^65]: Eingefügt durch Anhang 2 Ziff. 3 der Vorläuferstoffverordnung vom 25. Mai 2022, in Kraft seit 1. Jan. 2023 (AS 2022 353, dort Abs. 16).
+[^66]: Eingefügt durch Anhang der NATA-Verordnung vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 765).
+[^67]: SR 101
+[^68]: Fassung gemäss Anhang 4 Ziff. II 9 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
+[^69]: Aufgehoben durch Ziff. I der V vom 2. März 2018, mit Wirkung seit 15. April 2018 (AS 2018 1241).
+[^70]: SR 143.1
+[^71]: Eingefügt durch Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 4787).
+[^72]: Eingefügt durch Ziff. I der V vom 17. Okt. 2007 (AS 2007 4787). Fassung gemäss Anhang 4 Ziff. II 9 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
+[^73]: Eingefügt durch Ziff. I der V vom 2. März 2018, in Kraft seit 15. April 2018 (AS 2018 1241).
+[^74]: Eingefügt durch Ziff. I 6 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^75]: Fassung gemäss Ziff. I der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4813).
 [^76]: Fassung gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4451).
-[^77]: Ausdruck gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4451). Die Anpassung wurde im ganzen Text vorgenommen.
-[^78]: SR 142.31
-[^79]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Nov. 2020 (AS 2020 4003).
-[^80]: Fassung gemäss Art. 76 Ziff. 2 der Auslandschweizerverordnung vom 7. Okt. 2015, in Kraft seit 1. Nov. 2015 (AS 2015 3879).
-[^81]: Fassung gemäss Ziff. II 10 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^82]: Aufgehoben durch Ziff. II 2 der V vom 25. Juni 2003, mit Wirkung seit 1. Juli 2003 (AS 2003 2122).
-[^83]: Aufgehoben durch Ziff. I der V vom 28. Juni 2000, mit Wirkung seit 1. Juli 2000 (AS 2000 1849).
-[^84]: Aufgehoben durch Anhang Ziff. 3 der V vom 21. Nov. 2012 über das Eidgenössische Institut für Metrologie, mit Wirkung seit 1. Jan. 2013 (AS 2012 6887).
-[^85]: Aufgehoben durch Ziff. I der V vom 3. Nov. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 4813).
-[^86]: Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5051).
-[^87]: Fassung gemäss Art. 73 Ziff. 1 der V vom 15. Nov. 2017 über die Überwachung des Post- und Fernmeldeverkehrs, in Kraft seit 1. März 2018 (AS 2018 147).
-[^88]: SR 780.1
-[^89]: [AS 1979 56; 1997 896; 2006 2197 Anhang Ziff. 40. AS 2019 3199 Art. 23 Abs. 1]. Siehe heute: das BG vom 28. September 2018 (SR 425.1).
-[^90]: SR 172.010.31
-[^91]: SR 231.1–232.23, 0.231.0–0.232.163.
-[^92]: Eingefügt durch Ziff. II 10 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^93]: Eingefügt durch Anhang Ziff. II 2 der Revisionsaufsichtsverordnung vom 22. Aug. 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3989).
-[^94]: SR 221.302
-[^95]: SR 221.302.3
-[^96]: Eingefügt durch Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5051).
-[^97]: [AS 2000 677; 2006 2197 Anhang Ziff. 133, 5599 Ziff. I 15. AS 2018 5103 Anhang Ziff. I 2] je nachdem mit Zusatz: Siehe heute: das BG über Geldspiele vom 29. September 2017 (SR 935.51).
-[^98]: Eingefügt durch Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5051).
-[^99]: SR 231.1
-[^100]: Eingefügt durch Anhang Ziff. 3 der V vom 21. Nov. 2012 über das Eidgenössische Institut für Metrologie, in Kraft seit 1. Jan. 2013 (AS 2012 6887).
-[^101]: SR 941.20
-[^102]: SR 941.27
-[^103]: [AS 1977 1549]
-[^104]: Die Änd. können unter AS 2000 291 konsultiert werden.
+[^77]: Fassung gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4451).
+[^78]: Ausdruck gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4451). Die Anpassung wurde im ganzen Text vorgenommen.
+[^79]: SR 142.31
+[^80]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Nov. 2020 (AS 2020 4003).
+[^81]: Fassung gemäss Art. 76 Ziff. 2 der Auslandschweizerverordnung vom 7. Okt. 2015, in Kraft seit 1. Nov. 2015 (AS 2015 3879).
+[^82]: Fassung gemäss Ziff. II 10 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^83]: Aufgehoben durch Ziff. II 2 der V vom 25. Juni 2003, mit Wirkung seit 1. Juli 2003 (AS 2003 2122).
+[^84]: Aufgehoben durch Ziff. I der V vom 28. Juni 2000, mit Wirkung seit 1. Juli 2000 (AS 2000 1849).
+[^85]: Aufgehoben durch Anhang Ziff. 3 der V vom 21. Nov. 2012 über das Eidgenössische Institut für Metrologie, mit Wirkung seit 1. Jan. 2013 (AS 2012 6887).
+[^86]: Aufgehoben durch Ziff. I der V vom 3. Nov. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 4813).
+[^87]: Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5051).
+[^88]: Fassung gemäss Art. 73 Ziff. 1 der V vom 15. Nov. 2017 über die Überwachung des Post- und Fernmeldeverkehrs, in Kraft seit 1. März 2018 (AS 2018 147).
+[^89]: SR 780.1
+[^90]: [AS 1979 56; 1997 896; 2006 2197 Anhang Ziff. 40. AS 2019 3199 Art. 23 Abs. 1]. Siehe heute: das BG vom 28. September 2018 (SR 425.1).
+[^91]: SR 172.010.31
+[^92]: SR 231.1–232.23, 0.231.0–0.232.163.
+[^93]: Eingefügt durch Ziff. II 10 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^94]: Eingefügt durch Anhang Ziff. II 2 der Revisionsaufsichtsverordnung vom 22. Aug. 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3989).
+[^95]: SR 221.302
+[^96]: SR 221.302.3
+[^97]: Eingefügt durch Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5051).
+[^98]: [AS 2000 677; 2006 2197 Anhang Ziff. 133, 5599 Ziff. I 15. AS 2018 5103 Anhang Ziff. I 2] je nachdem mit Zusatz: Siehe heute: das BG über Geldspiele vom 29. September 2017 (SR 935.51).
+[^99]: Eingefügt durch Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5051).
+[^100]: SR 231.1
+[^101]: Eingefügt durch Anhang Ziff. 3 der V vom 21. Nov. 2012 über das Eidgenössische Institut für Metrologie, in Kraft seit 1. Jan. 2013 (AS 2012 6887).
+[^102]: SR 941.20
+[^103]: SR 941.27
+[^104]: [AS 1977 1549]
+[^105]: Die Änd. können unter AS 2000 291 konsultiert werden.
