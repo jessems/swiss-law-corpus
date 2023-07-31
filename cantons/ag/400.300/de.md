@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "400.300"
 title: "Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219910/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231242/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/779"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Regionales Schulabkommen über die gegenseitige
 Aufnahme von Auszubildenden und Ausrichtung von
 Beiträgen (RSA 2009)
-Vom 23. November 2007 (Stand 1. August 2022)
+Vom 23. November 2007 (Stand 1. August 2023)
 
 Zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn, Wallis und Zürich, nachfolgend Abkommenskantone genannt,
 wird folgendes Abkommen getroffen:
@@ -144,7 +144,8 @@ die Wahl des/r Vorsitzenden der Kommission zum Vollzug des Abkommens,
 f)
 die Zustimmung zur Revision des Abkommens zu erteilen.
 3 Entscheide im Sinne von Absatz 2 erfordern die Zustimmung der Mehrheit der Mitglieder der Konferenz der Abkommenskantone.
-4 Sie bestimmt die Geschäftsstelle und wählt die begleitende Kommission zum Vollzug des Abkommens.
+4
+Sie bestimmt die Geschäftsstelle und wählt die begleitende Kommission zum Vollzug des Abkommens.
 
 4
 
@@ -218,11 +219,15 @@ Bedarf kann die Liste der beitragsberechtigten Schulen auch nach einem Jahr revi
 werden, erstmals frühestens per 1. August 2010.
 3 Die im Anhang I zu diesem Abkommen festgelegten Kantonsbeiträge werden alle
 zwei Jahre, erstmals auf den 1. August 2011 überprüft und durch Beschluss der Konferenz der Abkommenskantone angepasst. Massgebend sind die Berechnungsgrundsätze nach Artikel 7.
+
+6
+
+400.300
 Art. 21 Übergangsbestimmungen
 1 Der zahlungspflichtige Wohnsitzkanton leistet die Kantonsbeiträge für seine Auszubildenden, die einen Ausbildungsgang gemäss RSA 2000 in einem Abkommenskanton belegen bis zum Abschluss der ordentlichen Ausbildung. In gleicher Weise bleibt
 der Anspruch auf Gleichstellung erhalten.
 
-6
+7
 
 400.300
 Aarau, 23. November 2007
@@ -253,7 +258,8 @@ SCHÜPBACH-GUGGENBÜHL
 Vom Grossen Rat des Kantons BaselStadt genehmigt am 10. Dezember 2008.
 Bern, 17. Dezember 2008
 Regierungsrat Bern
-7
+
+8
 
 400.300
 
@@ -284,7 +290,7 @@ Staatsschreiber
 ENG
 Sitten, 18. Februar 2009
 
-8
+9
 
 400.300
 Staatsrat Wallis
@@ -293,7 +299,7 @@ CINA
 Staatskanzler
 VON ROTEN
 
-9
+10
 
 400.300
 Änderungstabelle - Nach Beschluss
@@ -320,6 +326,8 @@ Anhang I
 09.06.2021
 09.06.2021
 08.06.2022
+31.05.2023
+31.05.2023
 
 01.08.2015
 01.08.2016
@@ -332,6 +340,8 @@ Anhang I
 01.08.2021
 01.08.2021
 01.08.2022
+01.08.2023
+01.08.2023
 
 Anhang II
 Anhang II
@@ -344,12 +354,14 @@ Anhang II
 Anhang I
 Anhang II
 Anhang II
-
-10
+Anhang I
+Anhang II
 
 Änderung
 Inhalt geändert
 Name und Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -376,6 +388,10 @@ AGS Fundstelle
 2021/07-14
 2021/07-14
 2022/12-11
+2023/05-10
+2023/05-10
+
+11
 
 400.300
 Änderungstabelle - Nach Paragraph
@@ -391,6 +407,8 @@ Inkrafttreten
 Anhang I
 Anhang I
 Anhang I
+Anhang I
+Anhang II
 Anhang II
 Anhang II
 Anhang II
@@ -404,6 +422,7 @@ Anhang II
 14.06.2017
 12.06.2019
 09.06.2021
+31.05.2023
 04.06.2014
 10.06.2015
 15.06.2016
@@ -413,10 +432,12 @@ Anhang II
 10.06.2020
 09.06.2021
 08.06.2022
+31.05.2023
 
 01.08.2017
 01.08.2019
 01.08.2021
+01.08.2023
 01.08.2014
 01.08.2015
 01.08.2016
@@ -426,9 +447,14 @@ Anhang II
 01.08.2020
 01.08.2021
 01.08.2022
+01.08.2023
+
+12
 
 Änderung
 Name und Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -447,6 +473,7 @@ AGS Fundstelle
 2017/6-01
 2019/4-01
 2021/07-14
+2023/05-10
 2014/3-21
 2015/3-21
 2016/5-03
@@ -456,17 +483,13 @@ AGS Fundstelle
 2020/9-13
 2021/07-14
 2022/12-11
-
-11
-
-400.300
+2023/05-10
 
 Anhang I zum RSA 2009
 (vgl. Art. 7 RSA 2009, Festsetzung der Kantonsbeiträge)
 
-Kantonsbeiträge, gültig vom 1. August 2021 bis am 31. Juli 2023
-
-(gemäss Beschluss der Konferenz der Abkommenskantone vom 18. Dezember 2019)
+Kantonsbeiträge, gültig vom 1. August 2023 bis am 31. Juli 2025
+(gemäss Beschluss der Konferenz der Abkommenskantone vom 20. Dezember 2021)
 Beitragsstufe
 
 Schulstufen, Schultypen und Ausbildungsgänge
@@ -485,15 +508,17 @@ Primarstufe (inkl. Basisstufe)
 
 7.2.2
 
+7.3
+
 Kantonsbeiträge
 pro Schuljahr /
 pro Semester
 CHF1)
-10'600 / 5’300
+11‘400 / 5‘700
 
 Regelklassen
 
-13'700 / 6’850
+14‘600 / 7‘300
 
 Angebote für besondere Klassen
 (Zuschlag 50% zum Regeltarif) 2)
@@ -501,7 +526,7 @@ Angebote für besonders Begabte
 (Zuschlag 10% zum Regeltarif) 3)
 Sekundarstufe I
 
-20'600 / 10’300
+21‘900 / 10’950
 
 Regelklassen
 (Real-, Sekundar- und spezielle Sekundarklassen)
@@ -511,35 +536,35 @@ Fremdsprachliches Schuljahr
 (Unterricht letztes obligatorisches Schuljahr)
 Nachholbildung (Link zum Beruf)
 
-17'900 / 8'950
+18‘100 / 9‘050
 
-15'100 / 7’550
+16‘000 / 8‘000
 
-26'900 / 13’450
-17'900 / 8'950
-17'900 / 8'950
+27‘100 / 13’550
+18‘100 / 9‘050
+18‘100 / 9‘050
 
 Angebote für besonders Begabte
 (Zuschlag 10% zum Regeltarif) 3)
-Gymnasialer Unterricht (GU) innerhalb der Schulpflicht (9. Schuljahr)
-7.3
-
-19'700 / 9’850
-17'900 / 8'950
-
+Gymnasialer Unterricht (GU) innerhalb der Schulpflicht
+(9. Schuljahr/11. Schuljahr nach HarmoS)
 Sekundarstufe II
 (allgemein bildende Schulen)
 Allg. Vorkurse, Berufsvorbereitend. SJ, Integrationsangebote. (IBK/ IIK)
 
-17'900 / 8'950
+19'900 / 9’950
+
+18‘100 / 9‘050
 
 Maturitätsschulen
 
-20'300 / 10’150
+20'500 / 10’250
 
 Maturitätsschulen für Erwachsene, Vollzeit (VZ)
 
-20'300 / 10’150
+20'500 / 10’250
+
+18‘100 / 9050
 
 Maturitätsschulen für Erwachsene Teilzeit (TZ) pro JWL/SWL 4)
 
@@ -559,12 +584,12 @@ Angebote für besonders Begabte
 - Fachmittel-/ Fachmaturitätsschulen (FMS)
 Tertiäre vom Bund nicht anerkannte Bildungsgänge
 
-18'100 / 9’050
+18'000 / 9’000
 600 / 300
 700 / 350
 
-22'300 / 11’150
-19'900 / 9’950
+22'500 / 11’250
+19'800 / 9’900
 
 Allgemein bildende Angebote, Vollzeit (VZ)
 Allgemein bildende Angebote. Teilzeit (TZ)
@@ -581,19 +606,18 @@ Zuschlag 10%; entspricht 20% (= 1/5) des Zuschlags für besondere Klassen
 Pro Jahreswochenlektion bzw. Semesterwochenlektion (JWL/SWL); Basis 28 JWL
 Beitrag RSA gem. Tarifposition 7.3 (Vorbereitung auf Hochschulstudiengänge)
 
---700 / 350 5)
+--700 / 350 5
 ---
 
 Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA) 2009
 
 Anhang II zum RSA 2009
-• Codeliste zur Bestimmung der Zahlungsbereitschaft im RSA 2009
-• Listen der beitragsberechtigten Schulen der Kantone Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Jura, Luzern, Solothurn, Wallis und Zürich
+ Codeliste zur Bestimmung der Zahlungsbereitschaft im RSA 2009
+ Listen der beitragsberechtigten Schulen der Kantone Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Jura, Luzern, Solothurn, Wallis und Zürich
 
 __________________________________________________
-Listen gültig vom 1.8.2022 bis 31.7.2023
+Listen gültig vom 1.8.2023 bis 31.7.2024
 Verzeichnis Einschränkungen / Code-Liste
-
 Schulangebote der Kantone
 Aargau
 Basel-Landschaft
@@ -625,9 +649,7 @@ BE ...
 Übernahme des Kantonsbeitrags mit Einschränkungen
 (siehe nachfolgende Code-Liste)
 
-Stand: 1.8.2022
-
-Beschluss der Konferenz der Abkommenskantone vom 12.4.2022
+Beschluss der Konferenz der Abkommenskantone vom 30.3.2023
 
 2
 Nordwestschweizerische Erziehungsdirektorenkonferenz NW EDK
@@ -661,6 +683,7 @@ AG
 AG 1
 AG 2
 AG 3
+
 AG 4
 AG 5
 AG 6
@@ -694,6 +717,7 @@ BL 3
 BL 4
 BL 5
 BL 6
+BL 7
 
 Sondervereinbarung
 Gilt nur für die Gemeinden Allschwil und Schönenbuch
@@ -701,15 +725,14 @@ Gilt nur für die Gemeinde Eptingen
 Gilt nur für die Gemeinde Bretzwil
 Gilt nur für die Gemeinde Burg i.L.
 Gilt nur für die Gemeinden Buus, Maisprach, Wintersingen
+Gilt nur für den Weiler Im Ländli (Gemeinde Arisdorf)
 
 BS
 BS 1
 
 Sondervereinbarung
 
-Stand: 1.8.2021
-
-Beschluss der Konferenz der Abkommenskantone vom 12.4.2022
+Beschluss der Konferenz der Abkommenskantone vom 30.3.2023
 
 3
 
@@ -731,15 +754,15 @@ BE 5b
 BE 6
 
 BE 7
+
 BE 8
 
 BE 9
+
 BE 10
 FR
 FR 1
 FR 2
-
-Stand: 1.8.2021
 
 Erläuterungen des zahlungspflichtigen Wohnsitzkantons zur Zahlungsbereitschaft im RSA 2009 der NW EDK
 Gilt nur für die Gemeinde Guggisberg
@@ -755,24 +778,26 @@ Gilt nur für die Gemeinde Münchenwiler
 Gilt nur für die Gemeinde Wileroltigen
 Gilt nur für die Gemeinden Ferenbalm, Gurbrü, Laupen, Wileroltigen
 Gilt nur für die Gemeinden Laupen und Münchenwiler
-Gilt nur für die Gemeinden Arch, Leuzigen und Rüti bei Büren (unter der Voraussetzung, dass seit dem 7. Schuljahr die Sekundarschule P in Solothurn
-oder Grenchen besucht wurde) sowie für Schülerinnen und Schüler aus der Gemeinde Schelten
-Gilt nur für die Gemeinden Arch, Leuzigen und Rüti bei Büren (unter der Voraussetzung, dass seit dem 7. Schuljahr die Sekundarschule P in Solothurn
-oder Grenchen und das 9. Schuljahr an der Kantonsschule Solothurn besucht
-wurde) sowie für Schülerinnen und Schüler aus der Gemeinde Schelten
+Gilt nur für die Gemeinden Arch, Leuzigen und Rüti bei Büren (unter der Voraussetzung, dass seit dem 7. Schuljahr / 9. Schuljahr (Zählung nach Harmos) die Sekundarschule P in Solothurn oder Grenchen besucht wurde) sowie
+für Schülerinnen und Schüler aus der Gemeinde Schelten
+Gilt nur für die Gemeinden Arch, Leuzigen und Rüti bei Büren (unter der Voraussetzung, dass seit dem 7. Schuljahr / 9. Schuljahr (Zählung nach Harmos) die Sekundarschule P in Solothurn oder Grenchen und das 9. Schuljahr /
+11. Schuljahr (Zählung nach Harmos) an der Kantonsschule Solothurn besucht wurde) sowie für Schülerinnen und Schüler aus der Gemeinde Schelten
 Gilt nur für die Gemeinden Arch, Leuzigen, Rüti bei Büren (bei entsprechender
-Qualifikation durch den Kanton Bern nur noch Eintritt in die 7. Klasse der Sekundarschule P in Solothurn oder Grenchen möglich, jedoch nicht in die 8.
-Klasse)
+Qualifikation durch den Kanton Bern nur noch Eintritt in die 7. Klasse / 9.
+Klasse (Zählung nach Harmos) der Sekundarschule P in Solothurn oder
+Grenchen möglich, jedoch nicht in die 8. Klasse / 10. Klasse (Zählung nach
+Harmos))
 Vereinbarung 1983 zwischen den Kantonen Bern und Jura betreffend Schulgelder für den grenzüberschreitenden Schulbesuch im Rahmen der obligatorischen Schulpflicht
 Zusammenarbeitsvereinbarung vom 8.5.2001 und 8.8.2001 zwischen den Kantonen Bern und Jura mit dem Ziel, jungen Artistinnen und Artisten sowie jungen
-Sportlerinnen und Sportlern zu ermöglichen, Schulausbildung und Künstleroder Sportlerkarrieren zu vereinbaren.
+Sportlerinnen und Sportlern zu ermöglichen, Schulausbildung und Künstler- oder Sportlerkarrieren zu vereinbaren.
 Vereinbarung vom 30.6.2015 / 1.7.2015 / 6.7.2015 zwischen den Kantonen
 Bern, Jura und Neuenburg über die Beiträge an die Unterrichtskosten (BEJUNE-Vereinbarung)
 Gilt nur für die Gemeinde Schelten
+
 (Code wird zur Zeit nicht benutzt)
 OS-Kreis Kerzers: Gilt nur für die Gemeinden Kerzers, Fräschels, Ried-beiKerzers (inkl. Agriswil)
 
-Beschluss der Konferenz der Abkommenskantone vom 12.4.2022
+Beschluss der Konferenz der Abkommenskantone vom 30.3.2023
 
 4
 
@@ -781,6 +806,7 @@ JU
 JU 1
 
 JU 2
+
 JU 3
 
 JU 4
@@ -798,9 +824,10 @@ Besuch des fremdsprachigen zehnten Schuljahres durch Schülerinnen und
 Schüler aus den Vereinbarungskantonen
 Vereinbarung 1983 zwischen den Kantonen Bern und Jura betreffend Schulgelder für den grenzüberschreitenden Schulbesuch im Rahmen der obligatorischen Schulpflicht
 Zusammenarbeitsvereinbarung vom 8.5.2001 und 8.8.2001 zwischen den Kantonen Bern und Jura mit dem Ziel, jungen Artistinnen und Artisten sowie jungen
-Sportlerinnen und Sportlern zu ermöglichen, Schulausbildung und Künstleroder Sportlerkarriere zu vereinbaren
+Sportlerinnen und Sportlern zu ermöglichen, Schulausbildung und Künstler- oder Sportlerkarriere zu vereinbaren
 Vereinbarung vom 30.6.2015 / 1.7.2015 / 6.7.2015 zwischen den Kantonen
 Bern, Jura und Neuenburg über die Beiträge an die Unterrichtskosten (BEJUNE-Vereinbarung)
+
 Zahlungsbereitschaft für Lernende mit Bezirksschulabschluss
 nur für Bachelorstudiengang in Osteopathie
 
@@ -842,23 +869,25 @@ ZH
 ZH 1
 ZH 2
 
-Stand: 1.8.2021
-
 Vorgängige Kostengutsprache des zuständigen Amtes erforderlich
 Zahlungsbereitschaft beschränkt sich auf Schülerinnen und Schüler, welche ihren Wohnsitz oder Arbeitsort im Standortkanton haben und setzt im Einzelfall
 eine Kostengutsprache des zuständigen Amtes voraus.
 
-Beschluss der Konferenz der Abkommenskantone vom 12.4.2022
+Beschluss der Konferenz der Abkommenskantone vom 30.3.2023
 
-Beschluss der Abkommenskantone vom 12.4.2022
+Beschluss der Konferenz der Abkommenskantone vom 30.3.2023
 
 Anhang II zum RSA 2009
-
 Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009)
 zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Jura, Luzern, Solothurn, Wallis und Zürich
 
-Kanton Aargau: Liste der beitragsberechtigten Schulen zum RSA 2009, gültig vom 1.8.2022 bis zum 31.7.2023
+Kanton Aargau: Liste der beitragsberechtigten Schulen zum RSA 2009, gültig vom 1.8.2023 bis zum 31.7.2024
 Aufnehmender Kanton
+
+Deklaration Zahlungsbereitschaft der Abkommenskantone gem.
+Codeliste NW EDK zur Bestimmung der Zahlungspflicht
+
+AARGAU
 
 Angebote des Kantons Aargau
 Beitragsstufe
@@ -867,20 +896,18 @@ RSA 2009
 
 Schultypen/Schulen/Schulstufen
 
-01
-
-Kindergarten Abtwil/Freiamt
-
-AARGAU
-
-Deklaration Zahlungsbereitschaft der Abkommenskantone gem.
-Codeliste NW EDK zur Bestimmung der Zahlungspflicht
-
 Schuljahre
 
 Kantonsbeitrag pro
-Schuljahr
-per 1.8.22
+Schuljahr per
+1.8.23
+
+Kantonsbeitrag pro
+Semester
+per 1.8.23
+
+Im RSA
+seit
 
 BL
 
@@ -900,66 +927,112 @@ VS
 
 ZH
 
+7.1 + 7.2
+7.1
+
+Volksschule
+Kindergarten
+
+01
+02
+
+Kindergarten Abtwil/Freiamt
+Kindergarten Olsberg
+
+2
 2
 
-10'600
+11’400
+11'400
 
-5'300
+5’700
+5'700
 
 1.8.02
+1.8.23
 
----
+--BL 7
 
----
+-----
 
----
+-----
 
---
+----
 
----
+-----
 
 X
-
 ---
 
----
+-----
 
----
+-----
+
+-----
+
+7.2.1
+
+Primarstufe
+
+A
+
+Regelklassen
+
+01
+02
+
+Primarschule Abtwil/Freiamt
+Primarschule Olsberg
 
 6
+6
 
-13'700
+14‘600
+14'600
 
-6'850
+7‘300
+7'300
 
 1.8.02
+1.8.23
 
----
+--BL 7
 
----
+-----
 
----
+-----
 
---
+----
 
----
+-----
 
 X
-
 ---
 
----
+-----
 
----
+-----
 
-Realschule (7. bis 9. Klassen)
+-----
+
+7.2.2
+
+Sekundarstufe I
+
+A
+
+01
+
+Realschule
+7. bis 9. Schuljahr / 9. bis 11. Schuljahr
+(Zählung nach HarmoS)
 Kreisschule Unteres Fricktal KUF, Rheinfelden
 
 3
 
-17'900
+18’100’
 
-8'950
+9’050’
 
 Bisher
 
@@ -987,9 +1060,9 @@ Kreisschule aargauSüd, Menziken
 
 3
 
-17'900
+18’100’
 
-8'950
+9’050’
 
 Bisher
 
@@ -1017,9 +1090,9 @@ Realschule Sins
 
 3
 
-17'900
+18’100’
 
-8'950
+9’050’
 
 1.8.02
 
@@ -1042,11 +1115,10 @@ X
 ---
 
 B
-01
-02
-03
 
-Sekundarschule (7. bis 9. Klassen)
+Sekundarschule
+7. bis 9. Schuljahr / 9. bis 11. Schuljahr
+(Zählung nach HarmoS)
 Kreisschule Unteres Fricktal KUF, Rheinfelden
 Kreisschule aargauSüd, Menziken
 Sekundarschule Sins
@@ -1055,13 +1127,13 @@ Sekundarschule Sins
 3
 3
 
-17'900
-17'900
-17'900
+18’100
+18’100
+18’100
 
-8'950
-8'950
-8'950
+9’050
+9’050
+9’050
 
 Bisher
 Bisher
@@ -1086,46 +1158,29 @@ BL 6
 
 -------
 
-7.1 + 7.2
-7.1
-
-Volksschule
-Kindergarten
-
-7.2.1
-
-Primarstufe
-
 01
-
-Primarschule Abtwil/Freiamt
-
-A
-
-7.2.2
-A
-01
-
-Regelklassen
-
-KantonsIm RSA
-beitrag pro seit
-Semester
-per 1.8.22
-
-Sekundarstufe I
+02
+03
 
 1
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. AG, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. AG, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
+
+Deklaration Zahlungsbereitschaft der Abkommenskantone gem.
+Codeliste NW EDK zur Bestimmung der Zahlungspflicht
+
+AARGAU
 
 Angebote des Kantons Aargau
 Beitragsstufe
 Art. 7
 RSA 2009
 C
+
+Schultypen/Schulen/Schulstufen
+
 01
 02
 03
@@ -1133,13 +1188,27 @@ C
 05
 06
 07
-08
 
-Schultypen/Schulen/Schulstufen
+Bezirksschule
+7. bis 9. / 9. bis 11. Schuljahr (Zählweise
+nach HarmoS)
+Kreisschule Unteres Fricktal KUF, Rheinfelden
+Kreisschule aargauSüd, Menziken
+Bezirksschule Aarau
+Bezirksschule Kölliken
+Bezirksschule Oftringen
+Bezirksschule Sins
+Bezirksschule Zofingen
 
 D
 
 Fremdsprachliches Schuljahr
+
+01
+
+Repetition letztes obligatorisches Schuljahr in
+einer anderen Landessprache an einer
+öffentlichen Volksschule
 
 E
 
@@ -1147,41 +1216,21 @@ Angebote für besonders Begabte
 
 01
 
-01
-
-Bezirksschule (7. bis 9. Klassen)
-Kreisschule Unteres Fricktal KUF, Rheinfelden
-Kreisschule aargauSüd, Menziken
-Bezirksschule Aarau
-Bezirksschule Fahrwangen 1
-Bezirksschule Kölliken
-Bezirksschule Oftringen
-Bezirksschule Sins
-Bezirksschule Zofingen
-
-Repetition letztes obligatorisches Schuljahr in
-einer anderen Landessprache an einer
-öffentlichen Volksschule
 Kreisschule Aarau-Buchs (KSAB) /
 Sportklasse, Swiss Olympic Partner School
 
-AARGAU
-
-Beschluss 12.4.2022
-
-Deklaration Zahlungsbereitschaft der Abkommenskantone gem.
-Codeliste NW EDK zur Bestimmung der Zahlungspflicht
+Beschluss vom 30.3.2023
 
 Schuljahre
 
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
 KantonsIm RSA
 beitrag pro seit
 Semester
-per 1.8.22
+per 1.8.23
 
 BL
 
@@ -1208,27 +1257,23 @@ ZH
 3
 3
 3
-3
 
-17'900
-17'900
-17'900
-17'900
-17'900
-17'900
-17'900
-17'900
+18’100’
+18’100’
+18’100’
+18’100’
+18’100’
+18’100’
+18’100’
 
-8'950
-8'950
-8'950
-8'950
-8'950
-8'950
-8'950
-8'950
+9’050’
+9’050’
+9’050’
+9’050’
+9’050’
+9’050’
+9’050’
 
-Bisher
 Bisher
 Bisher
 Bisher
@@ -1238,36 +1283,35 @@ Bisher
 Bisher
 
 BL 6
+-------------
+
 ---------------
 
------------------
+---------------
 
------------------
+---------------
 
------------------
-
------------------
+---------------
 
 ----X
 X
 X
 X
 X
-X
 
 ----SO 10
---SO 9
+SO 9
 ----SO 9
 
------------------
+---------------
 
------------------
+---------------
 
 1
 
-17'900
+18’100’
 
-8'950
+9’050’
 
 1.8.98
 
@@ -1291,9 +1335,9 @@ X
 
 3
 
-19'700
+19‘900
 
-9‘850
+9‘950
 
 1.8.05
 
@@ -1315,13 +1359,16 @@ NW 1
 
 ZH 1
 
-1 Angebot wird ab SJ 23/24 gelöscht
-
 2
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. AG, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. AG, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
+
+Deklaration Zahlungsbereitschaft der Abkommenskantone gem.
+Codeliste NW EDK zur Bestimmung der Zahlungspflicht
+
+AARGAU
 
 Angebote des Kantons Aargau
 Beitragsstufe
@@ -1330,76 +1377,31 @@ RSA 2009
 
 Schultypen/Schulen/Schulstufen
 
-A
-
-Maturitätsschulen (10. bis 13. Schuljahr)
-
-AARGAU
-Schuljahre
-
-Kantonsbeitrag pro
-Schuljahr
-per 1.8.22
-
-Beschluss 12.4.2022
-
-Deklaration Zahlungsbereitschaft der Abkommenskantone gem.
-Codeliste NW EDK zur Bestimmung der Zahlungspflicht
-
-KantonsIm RSA
-beitrag pro seit
-Semester
-per 1.8.22
-
-BL
-
-BS
-
-BE
-
-FR
-
-JU
-
-LU
-
-SO
-
-VS
-
-ZH
-
----
-
-NW 1
-
-ZH 2
-
 7.3
 
 Sekundarstufe II
 
+A
+
+Maturitätsschulen
+
+Schuljahre
+
+Kantonsbeitrag pro
+Schuljahr
+per 1.8.23
+
 01
 
+10. bis 13. Schuljahr / 12. bis 15. Schuljahr
+(Zählweise nach HarmoS)
 Alte Kantonsschule Aarau
 
 4
 
-20'300
+20‘500
 
-10'150
-
-Bisher
-
----
-
----
-
----
-
----
-
----
+10‘250
 
 02
 
@@ -1407,21 +1409,7 @@ Neue Kantonsschule Aarau
 
 4
 
-20'300
-
-10'150
-
-Bisher
-
----
-
----
-
----
-
----
-
----
+20‘500‘
 
 03
 04
@@ -1438,31 +1426,6 @@ Kantonsschule Zofingen
 4
 4
 
-20'300
-20'300
-20'300
-20'300
-
-10'150
-10'150
-10'150
-10'150
-
-Bisher
-Bisher
-Bisher
-Bisher
-
----------
-
----------
-
----------
-
----------
-
----------
-
 07
 
 Neue Kantonsschule Aarau für Schwerhörige
@@ -1471,9 +1434,90 @@ Schwerhörige in Unterentfelden)
 
 4
 
-20'300
+B
 
-10'150
+Maturitätsschulen für Erwachsene
+
+01
+
+Maturitätsschule für Erwachsene Aarau AME
+Total 7 Semester
+Grundkurs: 3‘500 (10 SWL à 350)
+1. bis 6. Sem : je 4’725 (13.5 SWL à 350)
+
+3.5
+
+Beschluss vom 30.3.2023
+
+KantonsIm RSA
+beitrag pro seit
+Semester
+per 1.8.23
+
+BL
+
+BS
+
+BE
+
+FR
+
+JU
+
+Bisher
+
+---
+
+---
+
+---
+
+---
+
+---
+
+10‘250‘
+
+Bisher
+
+---
+
+---
+
+---
+
+---
+
+---
+
+20‘500‘
+20‘500‘
+20‘500‘
+20‘500‘
+
+10‘250‘
+10‘250‘
+10‘250‘
+10‘250‘
+
+Bisher
+Bisher
+Bisher
+Bisher
+
+---------
+
+---------
+
+---------
+
+---------
+
+---------
+
+20‘500‘
+
+10‘250‘
 
 1.8.04
 
@@ -1484,6 +1528,31 @@ NW 1
 NW 1
 
 NW 1
+
+Grundkurs
+3‘500
+1.-6.Sem
+4‘725
+
+Bisher
+
+X
+
+X
+
+NW 1
+
+---
+
+LU
+
+SO
+
+VS
+
+ZH
+
+---
 
 ---
 
@@ -1497,37 +1566,13 @@ X
 X
 NW 1
 
-B
-
-Maturitätsschulen für Erwachsene
-
-Grundkurs
-3'500
-1.-6.Sem
-4'725
-
-Bisher
-
-X
-
-X
-
 NW 1
-
----
 
 ---
 
 NW 1
 
-01
-
-Maturitätsschule für Erwachsene Aarau AME
-Total 7 Semester
-Grundkurs: 3'500 (10 SWL à 350)
-1. bis 6. Sem: je 4'725 (13.5 SWL à 350)
-
-3.5
+ZH 2
 
 X
 
@@ -1537,9 +1582,14 @@ X
 
 -----------
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. AG, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. AG, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
+
+Deklaration Zahlungsbereitschaft der Abkommenskantone gem.
+Codeliste NW EDK zur Bestimmung der Zahlungspflicht
+
+AARGAU
 
 Angebote des Kantons Aargau
 Beitragsstufe
@@ -1550,41 +1600,22 @@ Schultypen/Schulen/Schulstufen
 
 C
 
-Fachmittelschulen (10. bis 12. Schuljahr)
+Fachmittelschulen
 
-01a
+Beschluss vom 30.3.2023
 
-FMS Aarau mit folgenden Berufsfeldern
-- Pädagogik
-- Gesundheit/Naturwissenschaften
-- Soziale Arbeit
-- Kommunikation und Information
-
-mit Fachmittelschulausweis oder Fachmaturität
-
-AARGAU
 Schuljahre
 
 Kantonsbeitrag pro
-Schuljahr
-per 1.8.22
+Schuljahr per
+1.8.23
 
-3
-
-18'100
-
-Deklaration Zahlungsbereitschaft der Abkommenskantone gem.
-Codeliste NW EDK zur Bestimmung der Zahlungspflicht
-
-KantonsIm RSA
-beitrag pro seit
+Kantonsbeitrag pro
 Semester
-per 1.8.22
-9'050
+per 1.8.23
 
-- Gestaltung und Kunst
-Fachmaturität
-- Fachmaturität Pädagogik (Modul)
+Im RSA
+seit
 
 BL
 
@@ -1598,7 +1629,14 @@ JU
 
 LU
 
-------NW 1 2
+3
+
+18'000
+
+9'000
+
+Bisher
+------NW 11
 
 ---------
 
@@ -1625,8 +1663,6 @@ NW 1
 
 ---
 
-Bisher
-
 SO
 
 VS
@@ -1648,6 +1684,21 @@ NW 1
 ---
 
 ---
+
+10. bis 12. Schuljahr / 12. bis 14. Schuljahr
+(Zählweise nach HarmoS)
+mit Fachmittelschulausweis oder Fachmaturität
+
+01a
+
+FMS Aarau mit folgenden Berufsfeldern
+- Pädagogik
+- Gesundheit/Naturwissenschaften
+- Soziale Arbeit
+- Kommunikation und Information
+- Gestaltung und Kunst
+Fachmaturität
+- Fachmaturität Pädagogik (Modul)
 
 1
 
@@ -1671,9 +1722,6 @@ NW 1 SO 13
 
 ---
 
-- Fachmaturität
-Gesundheit/Naturwissenschaften (Arbeit)
-
 1
 
 2‘100
@@ -1696,16 +1744,13 @@ NW 1 SO 13
 
 ---
 
-- Fachmaturität Kommunikation und
-Information (Arbeit)
-
 1
 
 2‘100
 
 1.8.09
 
-NW 12
+NW 11
 
 ---
 
@@ -1722,8 +1767,6 @@ NW 1
 
 ---
 
-- Fachmaturität Soziale Arbeit (Arbeit)
-
 1
 
 2‘100
@@ -1745,8 +1788,6 @@ NW 1 SO 13
 ---
 
 ---
-
-- Fachmaturität Gestaltung und Kunst (Arbeit)
 
 1
 
@@ -1764,19 +1805,16 @@ NW 1 SO 13
 
 ---
 
----
+NW 1 SO 13
+NW 1
 
 ---
 
-FMS Aarau für Schwerhörige mit folgenden
-Berufsfeldern:
+---
 
 3
 
-18'100
-
-NW 1 SO 13
-NW 1
+18'000
 
 NW 1
 NW 1
@@ -1815,17 +1853,26 @@ NW 1
 
 (11.5 JWL à 600, Gesamtkosten mit einer Rechnung)
 
+- Fachmaturität
+Gesundheit/Naturwissenschaften (Arbeit)
 (3.5 JWL à 600, Gesamtkosten mit einer Rechnung)
 
+- Fachmaturität Kommunikation und
+Information (Arbeit)
 (3.5 JWL à 600, Gesamtkosten mit einer Rechnung)
+
+- Fachmaturität Soziale Arbeit (Arbeit)
 (3.5 JWL à 600, Gesamtkosten mit einer Rechnung)
+
+- Fachmaturität Gestaltung und Kunst (Arbeit)
 (3.5 JWL à 600, Gesamtkosten mit einer Rechnung)
 
 01b
 
-Beschluss 12.4.2022
+FMS Aarau für Schwerhörige mit folgenden
+Berufsfeldern:
 
-9'050
+9'000
 
 1.8.12
 
@@ -1838,6 +1885,8 @@ Schweiz. Schule für Schwerhörige in Unterentfelden)
 - Kommunikation und Information
 - Gestaltung und Kunst
 
+1
+
 1.8.22
 
 X
@@ -1846,13 +1895,18 @@ X
 X
 X
 
-2 per 1.8.2024 Änderung von NW 1 auf --- (Stopp-Code)
+per 1.8.2024 Änderung von NW 1 auf --- (Stopp-Code)
 
 4
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. AG, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. AG, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
+
+Deklaration Zahlungsbereitschaft der Abkommenskantone gem.
+Codeliste NW EDK zur Bestimmung der Zahlungspflicht
+
+AARGAU
 
 Angebote des Kantons Aargau
 Beitragsstufe
@@ -1861,24 +1915,25 @@ RSA 2009
 
 Schultypen/Schulen/Schulstufen
 
+Fachmaturität für Schwerhörige
+- Fachmaturität Pädagogik (Modul)
+
 Schuljahre
 
 Kantonsbeitrag pro
-Schuljahr
-per 1.8.21
+Schuljahr per
+1.8.23
 
 1
 
-- Fachmaturität
-Gesundheit/Naturwissenschaften (Arbeit)
+Beschluss vom 30.3.2023
 
-Deklaration Zahlungsbereitschaft der Abkommenskantone gem.
-Codeliste NW EDK zur Bestimmung der Zahlungspflicht
-
-KantonsIm RSA
-beitrag pro seit
+Kantonsbeitrag pro
 Semester
-per 1.8.21
+per 1.8.23
+
+Im RSA
+seit
 
 BL
 
@@ -1944,16 +1999,13 @@ X
 
 NW 1
 
-- Fachmaturität Kommunikation und
-Information (Arbeit)
-
 1
 
 2‘100
 
 1.8.17
 
-NW 1 3 NW 1
+NW 12 NW 1
 
 ---
 
@@ -1969,8 +2021,6 @@ X
 
 NW 1
 
-- Fachmaturität Soziale Arbeit (Arbeit)
-
 1
 
 2‘100
@@ -1994,8 +2044,6 @@ X
 ---
 
 NW 1
-
-- Fachmaturität Gestaltung und Kunst (Arbeit)
 
 1
 
@@ -2020,18 +2068,12 @@ X
 ---
 
 NW 1
-
-FMS Wettingen mit folgenden Berufsfeldern
-- Pädagogik
-- Gesundheit/Naturwissenschaften
-- Soziale Arbeit
-- Kommunikation und Information
 
 3
 
-18'100
+18'000
 
-------NW 13
+------NW 12
 
 ---------
 
@@ -2063,32 +2105,36 @@ FMS Wettingen mit folgenden Berufsfeldern
 
 ---
 
-Fachmaturität für Schwerhörige
-- Fachmaturität Pädagogik (Modul)
-
 (11.5 JWL à 600, Gesamtkosten mit einer Rechnung)
 
+- Fachmaturität
+Gesundheit/Naturwissenschaften (Arbeit)
 (3.5 JWL à 600, Gesamtkosten mit einer Rechnung)
 
+- Fachmaturität Kommunikation und
+Information (Arbeit)
 (3.5 JWL à 600, Gesamtkosten mit einer Rechnung)
+
+- Fachmaturität Soziale Arbeit (Arbeit)
+(3.5 JWL à 600, Gesamtkosten mit einer Rechnung)
+
+- Fachmaturität Gestaltung und Kunst (Arbeit)
 (3.5 JWL à 600, Gesamtkosten mit einer Rechnung)
 
 02
 
-AARGAU
-
-Beschluss 12.4.2022
-
-(3.5 JWL à 600, Gesamtkosten mit einer Rechnung)
-
+FMS Wettingen mit folgenden Berufsfeldern
+- Pädagogik
+- Gesundheit/Naturwissenschaften
+- Soziale Arbeit
+- Kommunikation und Information
 - Gestaltung und Kunst
 Fachmaturität
 - Fachmaturität Pädagogik (Modul)
 
-9'050
+9'000
 
 Bisher
-
 SO 13
 SO 13
 SO 13
@@ -2121,9 +2167,6 @@ SO 13
 
 ---
 
-- Fachmaturität
-Gesundheit/Naturwissenschaften (Arbeit)
-
 1
 
 2‘100
@@ -2147,9 +2190,6 @@ SO 13
 ---
 
 ---
-
-- Fachmaturität Kommunikation und
-Information (Arbeit)
 
 1
 
@@ -2175,8 +2215,6 @@ NW 1
 ---
 
 ---
-
-- Fachmaturität Soziale Arbeit (Arbeit)
 
 1
 
@@ -2202,36 +2240,61 @@ SO13
 
 ---
 
+1
+
+2‘100
+
+1.8.11
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+SO 13
+NW 1
+
+---
+
+---
+
 (11.5 JWL à 600, Gesamtkosten mit einer Rechnung)
 
+- Fachmaturität
+Gesundheit/Naturwissenschaften (Arbeit)
 (3.5 JWL à 600, Gesamtkosten mit einer Rechnung)
 
+- Fachmaturität Kommunikation und
+Information (Arbeit)
 (3.5 JWL à 600, Gesamtkosten mit einer Rechnung)
+
+- Fachmaturität Soziale Arbeit (Arbeit)
 (3.5 JWL à 600, Gesamtkosten mit einer Rechnung)
-
-3 per 1.8.2024 Änderung von NW 1 auf --- (Stopp-Code)
-
-5
-
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. AG, gültig vom 1.8.2022 – 31.7.2023 -
-
-Aufnehmender Kanton
-
-Angebote des Kantons Aargau
-Beitragsstufe
-Art. 7
-RSA 2009
-
-Schultypen/Schulen/Schulstufen
 
 - Fachmaturität Gestaltung und Kunst (Arbeit)
 (3.5 JWL à 600, Gesamtkosten mit einer Rechnung)
 
-AARGAU
-Schuljahre
-1
+2
+
+per 1.8.2024 Änderung von NW 1 auf --- (Stopp-Code)
+
+5
+
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. AG, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
+
+Deklaration Zahlungsbereitschaft der Abkommenskantone gem.
+Codeliste NW EDK zur Bestimmung der Zahlungspflicht
+
+AARGAU
 
 Angebote des Kantons Aargau
 Beitragsstufe
@@ -2241,46 +2304,6 @@ RSA 2009
 
 Schultypen/Schulen/Schulstufen
 
-BL
-
-BS
-
-BE
-
-FR
-
-JU
-
-LU
-
-SO
-
-VS
-
-ZH
-
----
-
----
-
----
-
----
-
----
-
----
-
-SO 13
-NW 1
-
----
-
----
-
-Deklaration Zahlungsbereitschaft der Abkommenskantone gem.
-Codeliste NW EDK zur Bestimmung der Zahlungspflicht
-
 FMS Wohlen mit folgenden Berufsfeldern
 - Pädagogik
 - Gesundheit/Naturwissenschaften
@@ -2288,161 +2311,20 @@ FMS Wohlen mit folgenden Berufsfeldern
 Fachmaturität
 - Fachmaturität Pädagogik (Modul)
 
+Schul- Kantonsjahre
+beitrag pro
+Schuljahr
+per 1.8.23
 3
+18'000
 
-1
-
-6'900
-
-1.8.16
-
----
-
----
-
----
-
----
-
----
-
----
-
-SO 13
-
----
-
----
-
-- Fachmaturität
-Gesundheit/Naturwissenschaften (Arbeit)
-
-1
-
-2‘100
-
-1.8.16
-
----
-
----
-
----
-
----
-
----
-
----
-
-SO 13
-
----
-
----
-
-- Fachmaturität Soziale Arbeit (Arbeit)
-(3.5 JWL à 600, Gesamtkosten mit einer Rechnung)
-
-1
-
-2‘100
-
-1.8.16
-
----
-
----
-
----
-
----
-
----
-
----
-
-SO 13
-
----
-
----
-
-1
-
-7'700
-
-1.8.03
-
-NW 1
-
-X
-
----
-
----
-
----
-
-NW 1
-
-X
-
----
-
----
-
-(3.5 JWL à 600, Gesamtkosten mit einer Rechnung)
-
-01
+Beschluss vom 30.3.2023
 
 KantonsIm RSA
 beitrag pro seit
 Semester
-per 1.8.21
-1.8.11
-
-AARGAU
-
-Vorbereitung auf
-Hochschulstudiengänge
-
-Maturitätsschule für Erwachsene Aarau AME
-Vorkurs Pädagogik I; Vorbereitung auf die
-Aufnahmeprüfung für die Studiengänge
-Kindergarten-/Unterstufe und Primarstufe der
-FHNW; Pädagogik
-TZ 11 JWL à 700
-Gesamtabgeltung für die ganze
-Ausbildungsdauer (7 Monate) erfolgt mit
-Stichtag 15.11.
-
-Schuljahre
-
-Deklaration Zahlungsbereitschaft der Abkommenskantone gem.
-Codeliste NW EDK zur Bestimmung der Zahlungspflicht
-
-Kantonsbeitrag pro
-Schuljahr
-per 1.8.22
-18'100
-
-(11.5 JWL à 600, Gesamtkosten mit einer Rechnung)
-
-D
-
-Kantonsbeitrag pro
-Schuljahr
-per 1.8.21
-2‘100
-
-Beschluss 12.4.2022
-
-KantonsIm RSA
-beitrag pro seit
-Semester
-per 1.8.22
-9'050
+per 1.8.23
+9'000
 1.8.14
 
 BL
@@ -2483,20 +2365,151 @@ SO 13
 
 -------
 
-6
+1
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. AG, gültig vom 1.8.2022 – 31.7.2023 -
+6'900
 
-Aufnehmender Kanton
+1.8.16
 
-Angebote des Kantons Aargau
-Beitragsstufe
-Art. 7
-RSA 2009
-02
+---
 
-Schultypen/Schulen/Schulstufen
+---
 
+---
+
+---
+
+---
+
+---
+
+SO 13
+
+---
+
+---
+
+1
+
+2‘100
+
+1.8.16
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+SO 13
+
+---
+
+---
+
+1
+
+2‘100
+
+1.8.16
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+SO 13
+
+---
+
+---
+
+3
+
+18'000
+
+-------
+
+-------
+
+-------
+
+-------
+
+-------
+
+NW 1 SO 13
+NW 1 SO 13
+NW 1 SO 13
+
+-------
+
+-------
+
+1.8.03
+
+NW 1
+
+X
+
+---
+
+---
+
+---
+
+NW 1
+
+X
+
+---
+
+---
+
+(11.5 JWL à 600, Gesamtkosten mit einer Rechnung)
+
+- Fachmaturität
+Gesundheit/Naturwissenschaften (Arbeit)
+(3.5 JWL à 600, Gesamtkosten mit einer Rechnung)
+
+04
+
+- Fachmaturität Soziale Arbeit (Arbeit)
+(3.5 JWL à 600, Gesamtkosten mit einer Rechnung)
+FMS Zofingen mit folgenden Berufsfeldern
+- Pädagogik
+- Gesundheit/Naturwissenschaften
+- Soziale Arbeit
+
+D
+
+Vorbereitung auf
+Hochschulstudiengänge
+
+01
+
+Maturitätsschule für Erwachsene Aarau AME
+Vorkurs Pädagogik I; Vorbereitung auf die
+Aufnahmeprüfung für die Studiengänge
+Kindergarten-/Unterstufe und Primarstufe der
+FHNW; Pädagogik
+TZ 11 JWL à 700
+Gesamtabgeltung für die ganze
+Ausbildungsdauer (7 Monate) erfolgt mit
+Stichtag 15.11.
 Maturitätsschule für Erwachsene Aarau AME
 Passerelle Berufsmaturität Universität;
 TZ 13.5 JWL à 700
@@ -2504,20 +2517,78 @@ Maturitätsschule für Erwachsene Aarau AME
 Passerelle Fachmaturität Universität;
 TZ 13.5 JWL à 700
 
-AARGAU
-Schuljahre
-1
+02
 
-Kantonsbeitrag pro
-Schuljahr
-per 1.8.22
-9‘450
+9'000
+
+1.8.23
 
 1
 
+7'700
+
+1
+
 9‘450
+
+4‘725
+
+1.8.07
+
+NW 1
+
+NW 1
+
+NW 1
+
+---
+
+---
+
+NW 1
+
+NW 1
+
+---
+
+---
+
+1
+
+9‘450
+
+4‘725
+
+1.8.17
+
+---
+
+NW 1
+
+NW 1
+
+---
+
+---
+
+NW 1
+
+NW 1
+
+---
+
+---
+
+6
+
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. AG, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
+
+Deklaration Zahlungsbereitschaft der Abkommenskantone gem.
+Codeliste NW EDK zur Bestimmung der Zahlungspflicht
+
+AARGAU
 
 Angebote des Kantons Aargau
 Beitragsstufe
@@ -2525,15 +2596,29 @@ Art. 7
 RSA 2009
 03
 
+Schultypen/Schulen/Schulstufen
+
 E
 
+Angebote für besonders Begabte
+
 01
+
+Alte Kantonsschule Aarau, SportklassenAngebot (Verlängerung um 1 Jahr gegenüber
+Normal-Klassen)
+(22‘500 x 4 SJ = 90‘000 : 5 SJ = 18‘000)
+Neue Kantonsschule Aarau
+Immersion mit Doppelabschluss
+Schweizerische Matur und International
+Baccalaureate (IB) Diploma; Vollzeit
+Kantonsschule Wettingen
+Immersion mit Doppelabschluss
+Schweizerische Matur und International
+Baccalaureate (IB) Diploma; Vollzeit
 
 02
 
 03
-
-Schultypen/Schulen/Schulstufen
 
 Schule für Gestaltung Aargau;
 Propädeutikum Gestaltung im Rahmen der
@@ -2545,103 +2630,19 @@ Hinweis: Das Propädeutikum Gestaltung gilt
 nur für die Fachmaturität, nicht als Zubringer
 für die Fachhochschule.
 
-Angebote für besonders Begabte
-
-Alte Kantonsschule Aarau, SportklassenAngebot (Verlängerung um 1 Jahr gegenüber
-Normal-Klassen)
-(22‘300 x 4 SJ = 89‘200 : 5 SJ = 17‘840)
-Neue Kantonsschule Aarau
-Immersion mit Doppelabschluss
-Schweizerische Matur und International
-Baccalaureate (IB) Diploma; Vollzeit
-Kantonsschule Wettingen
-
-Deklaration Zahlungsbereitschaft der Abkommenskantone gem.
-Codeliste NW EDK zur Bestimmung der Zahlungspflicht
-
-KantonsIm RSA
-beitrag pro seit
-Semester
-per 1.8.22
-4‘725
-1.8.07
-4‘725
-
-AARGAU
-Schuljahre
-
-Beschluss 12.4.2022
-
-1.8.17
-
-BL
-
-BS
-
-BE
-
-FR
-
-JU
-
-LU
-
-SO
-
-VS
-
-ZH
-
-NW 1
-
-NW 1
-
-NW 1
-
----
-
----
-
-NW 1
-
-NW 1
-
----
-
----
-
----
-
-NW 1
-
-NW 1
-
----
-
----
-
-NW 1
-
-NW 1
-
----
-
----
-
-Deklaration Zahlungsbereitschaft der Abkommenskantone gem.
-Codeliste NW EDK zur Bestimmung der Zahlungspflicht
-
-1
-
-Kantonsbeitrag pro
+Schul- Kantonsjahre
+beitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
+1
 19‘250
 
+Beschluss vom 30.3.2023
+
 KantonsIm RSA
 beitrag pro seit
 Semester
-per 1.8.22
+per 1.8.23
 9‘625
 Bisher
 
@@ -2683,9 +2684,9 @@ NW 1
 
 5
 
-17‘840
+18‘000
 
-8‘920
+9‘000
 
 1.8.05
 
@@ -2709,9 +2710,9 @@ ZH 1
 
 4
 
-22'300
+22'500
 
-11'150
+11'250
 
 1.8.16
 
@@ -2735,9 +2736,9 @@ NW 1
 
 4
 
-22'300
+22'500
 
-11'150
+11'250
 
 1.8.16
 
@@ -2759,67 +2760,21 @@ NW 1
 
 ---
 
+i
+
+i
+
+In den RSA-Listen werden Schuljahre sowohl nach Zählweise HarmoS als auch nach Zählweise ohne Kindergarten gerechnet aufgeführt. Die Zählweise, die im Standortkanton gilt, ist fett markiert.
+
 7
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. AG, gültig vom 1.8.2022 – 31.7.2023 -
-
-Aufnehmender Kanton
-
-Angebote des Kantons Aargau
-Beitragsstufe
-Art. 7
-RSA 2009
-
-Schultypen/Schulen/Schulstufen
-
-Immersion mit Doppelabschluss
-Schweizerische Matur und International
-Baccalaureate (IB) Diploma; Vollzeit
-
-AARGAU
-Schuljahre
-
-Kantonsbeitrag pro
-Schuljahr
-per 1.8.22
-
-Beschluss 12.4.2022
-
-Deklaration Zahlungsbereitschaft der Abkommenskantone gem.
-Codeliste NW EDK zur Bestimmung der Zahlungspflicht
-
-KantonsIm RSA
-beitrag pro seit
-Semester
-per 1.8.22
-
-BL
-
-BS
-
-BE
-
-FR
-
-JU
-
-LU
-
-SO
-
-VS
-
-8
-
-ZH
-
-Beschluss der Abkommenskantone vom 12.4.2022
+Beschluss der Konferenz der Abkommenskantone vom 30.3.2023
 
 Anhang II zum RSA 2009
 Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009)
 zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Jura, Luzern, Solothurn, Wallis und Zürich
 
-Kanton Bern: Liste der beitragsberechtigten Schulen zum RSA 2009, gültig vom 1.8.2022 bis am 31.7.2023
+Kanton Bern: Liste der beitragsberechtigten Schulen zum RSA 2009, gültig vom 1.8.2023 bis am 31.7.2024
 Aufnehmender Kanton
 
 Deklaration Zahlungsbereitschaft der Abkommenskantone
@@ -2873,18 +2828,15 @@ Commune de Court
 Gemeinde Roggwil
 Gemeinde Schangnau
 
-Schuljahre
-
-Kantonsbeitrag pro
+Schul- Kantonsjahre
+beitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
-Kantonsbeitrag pro
+KantonsIm RSA
+beitrag pro seit
 Semester
-per 1.8.22
-
-Im RSA
-seit
+per 1.8.23
 
 AG
 
@@ -2908,13 +2860,13 @@ ZH
 2
 2
 
-10'600
-10'600
-10'600
+11’400
+11’400
+11’400
 
-5'300
-5'300
-5'300
+5'700
+5'700
+5'700
 
 1.8.11
 1.8.15
@@ -2945,13 +2897,13 @@ NW 1
 6
 6
 
-13'700
-13'700
-13'700
+14‘600
+14‘600
+14‘600
 
-6850
-6850
-6850
+7‘300
+7‘300
+7‘300
 
 1.8.11
 1.8.89
@@ -2982,13 +2934,13 @@ NW 1
 6
 6
 
-20'600
-20'600
-20'600
+21‘900
+21‘900
+21‘900
 
-10'300
-10'300
-10'300
+10‘950
+10‘950
+10‘950
 
 1.8.11
 1.8.96
@@ -3017,7 +2969,7 @@ NW 1
 
 1
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
@@ -3027,7 +2979,7 @@ gem. Codeliste NW EDK zur Bestimmung der Zahlungspflicht
 BERN
 
 Angebote des Kantons Bern
-BeitragsSchultypen/Schulen/Schulstufen
+Beitrags- Schultypen/Schulen/Schulstufen
 stufe
 Art. 7
 RSA 2009
@@ -3052,8 +3004,7 @@ Fremdsprachliches Schuljahr
 Repetition letztes obligatorisches Schuljahr
 in einer anderen Landessprache an einer öffentlichen Volksschule
 Alle bernischen öffentlichen Schulen im 9.
-Schuljahr (Volksschulen und erstes Jahr des
-gymnasialen Bildungsgangs (GYM 1: 9. Schuljahr an Gymnasien)
+Schuljahr / 11. Schuljahr (Zählung nach HarmoS) (Volksschulen und erstes Jahr des gymnasialen Bildungsgangs
 
 01
 02
@@ -3065,20 +3016,17 @@ B
 C
 01
 
-Beschluss 12.4.2022
-
-Schuljahre
-
-Kantonsbeitrag pro
+Schul- Kantonsjahre
+beitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
-Kantonsbeitrag pro
+Beschluss vom 30.3.2023
+
+KantonsIm RSA
+beitrag pro seit
 Semester
-per 1.8.22
-
-Im RSA
-seit
+per 1.8.23
 
 AG
 
@@ -3102,13 +3050,13 @@ ZH
 3
 3
 
-17'900
-17'900
-17'900
+18’100
+18’100
+18’100
 
-8'950
-8'950
-8'950
+9’050
+9’050
+9’050
 
 1.8.11
 1.8.98
@@ -3139,13 +3087,13 @@ NW 1
 3
 3
 
-26'900
-26'900
-26'900
+27‘100
+27‘100
+27‘100
 
-13'450
-13'450
-13'450
+13'550
+13'550
+13'550
 
 1.8.11
 1.8.96
@@ -3174,9 +3122,9 @@ NW 1
 
 1
 
-17'900
+18’100’
 
-8'950
+9’050’
 
 1.8.98
 
@@ -3200,7 +3148,7 @@ X
 
 2
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
@@ -3210,7 +3158,7 @@ gem. Codeliste NW EDK zur Bestimmung der Zahlungspflicht
 BERN
 
 Angebote des Kantons Bern
-BeitragsSchultypen/Schulen/Schulstufen
+Beitrags- Schultypen/Schulen/Schulstufen
 stufe
 Art. 7
 RSA 2009
@@ -3223,20 +3171,17 @@ D
 
 03
 
-Beschluss 12.4.2022
-
-Schuljahre
-
-Kantonsbeitrag pro
+Schul- Kantonsjahre
+beitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
-Kantonsbeitrag pro
+Beschluss vom 30.3.2023
+
+KantonsIm RSA
+beitrag pro seit
 Semester
-per 1.8.22
-
-Im RSA
-seit
+per 1.8.23
 
 AG
 
@@ -3256,11 +3201,38 @@ VS
 
 ZH
 
+Sekundarstufe I
+Angebote für besonders Begabte (öffentlich)
+Gymnasium Hofwil, Münchenbuchsee
+Erstes Jahr des gymnasialen Bildungsgangs
+GYM 1; 9. Schuljahr / 11. Schuljahr (Zählung
+nach HarmoS)
+Erstes Jahr des fünfjährigen speziellen Klassenzugs zur Förderung besonderer Begabungen in den Bereichen Sport, Musik, Gestaltung
+und Kunst. Swiss Olympic Partner School
+Gymnasium Neufeld, Bern
+Erstes Jahr des gymnasialen Bildungsgangs
+GYM 1; 9. Schuljahr / 11. Schuljahr (Zählung
+nach HarmoS)
+Das Gymnasium Neufeld führt zwei spezielle
+Fördermodelle (Sportklasse und Regelklasse)
+für junge Leistungssportlerinnen und Leistungssportler. Sportklasse: erstes Jahr des fünfjährigen Klassenzugs mit Halbtagesstruktur.
+Swiss Olympic Partner School
+Hochbegabtenförderung Sport: Gymnasien
+Neufeld (Bern), Burgdorf, Interlaken (inkl. Filialklasse Gstaad), Thun und Oberaargau
+Erstes Jahr des gymnasialen Bildungsgangs
+GYM 1; 9. Schuljahr / 11. Schuljahr (Zählung
+nach HarmoS)
+Hochbegabte Jugendliche werden im Bereich
+Sport und Musik gefördert. Sie besuchen den
+Unterricht in den normalen Klassen mit spezieller Förderung durch besondere Massnahmen.
+(Dispensationen und begleitende Betreuung,
+Verlängerung des Bildungsgangs möglich).
+
 1
 
-19'700
+19‘900‘
 
-9'850
+9‘950‘
 
 1.8.09
 
@@ -3274,9 +3246,7 @@ NW 1
 
 JU 3
 
-NW 1
-
-NW 1
+NW 1 NW 1
 
 NW 1
 
@@ -3284,9 +3254,9 @@ NW 1
 
 1
 
-19'700
+19‘900‘
 
-9'850
+9‘950‘
 
 1.8.12
 
@@ -3300,9 +3270,7 @@ NW 1
 
 JU 3
 
-NW 1
-
-NW 1
+NW 1 NW 1
 
 ---
 
@@ -3310,9 +3278,9 @@ NW 1
 
 1
 
-19'700
+19'900
 
-9'850
+9'950
 
 1.8.07
 
@@ -3330,37 +3298,13 @@ NW 1
 
 NW 1
 
-NW 1
-
 ---
 
-Sekundarstufe I
-Angebote für besonders Begabte (öffentlich)
-Gymnasium Hofwil, Münchenbuchsee
-Erstes Jahr des gymnasialen Bildungsgangs
-(GYM 1; 9. Schuljahr)
-Erstes Jahr des fünfjährigen speziellen Klassenzugs zur Förderung besonderer Begabungen in den Bereichen Sport, Musik, Gestaltung
-und Kunst. Swiss Olympic Partner School
-Gymnasium Neufeld, Bern
-Erstes Jahr des gymnasialen Bildungsgangs
-(GYM 1; 9. Schuljahr)
-Das Gymnasium Neufeld führt zwei spezielle
-Fördermodelle (Sportklasse und Regelklasse)
-für junge Leistungssportlerinnen und Leistungssportler. Sportklasse: erstes Jahr des fünfjährigen Klassenzugs mit Halbtagesstruktur.
-Swiss Olympic Partner School
-Hochbegabtenförderung Sport: Gymnasien
-Neufeld (Bern), Burgdorf, Interlaken (inkl. Filialklasse Gstaad), Thun und Oberaargau
-Erstes Jahr des gymnasialen Bildungsgangs
-(GYM 1; 9. Schuljahr)
-Hochbegabte Jugendliche werden im Bereich
-Sport und Musik gefördert. Sie besuchen den
-Unterricht in den normalen Klassen mit spezieller Förderung durch besondere Massnahmen.
-(Dispensationen und begleitende Betreuung,
-Verlängerung des Bildungsgangs möglich).
+NW 1
 
 3
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
@@ -3383,20 +3327,17 @@ D
 
 06
 
-Beschluss 12.4.2022
-
-Schuljahre
-
-Kantonsbeitrag pro
+Schul- Kantonsjahre
+beitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
-Kantonsbeitrag pro
+Beschluss vom 30.3.2023
+
+KantonsIm RSA
+beitrag pro seit
 Semester
-per 1.8.22
-
-Im RSA
-seit
+per 1.8.23
 
 AG
 
@@ -3416,11 +3357,32 @@ VS
 
 ZH
 
+Sekundarstufe I
+Angebote für besonders Begabte (öffentlich)
+Stadt Thun, Kunst- und Sportklassen (K+S),
+Oberstufenschule Progymatte, Besuch 7. bis
+9. Schuljahr / 11. Schuljahr (Zählung nach HarmoS)
+An der K+S werden anerkannte Talente in den
+Bereichen Gestalten, Musik, Tanz und Sport
+gefördert. Sie besuchen den Unterricht gem. ihrer Stufeneinteilung entweder als Real-, Sekundar-, Spezielle Sekundarschülerin oder schüler oder in einer Klasse für besondere Förderung. Swiss Olympic Partner School.
+Schule Liebefeld Steinhölzli, Liebefeld
+7. bis 9. Schuljahr / 9. bis 11. Schuljahr (Zählung nach HarmoS)
+Fussball- und Volleyballschule (Real-, Sekundarschule, spezielle Sekundarklasse)
+Schulkreis Länggasse-Felsenau, Bern
+Öffentliche Volksschulen Stadt Bern
+Besuch einer öffentlichen Sportklasse 7. bis 9.
+Schuljahr / 9. bis 11. Schuljahr (Zählung nach
+HarmoS), Real- und Sekundarniveau, kombiniert mit Fussball, Eishockey, Schwimmen, Synchronschwimmen und Eiskunstlauf in Zusammenarbeit mit BSC Young Boys, SCB Future,
+Schwimmklub Bern, Synchro-Bern und SCB
+Eislauf-Sektion. Dank reduzierter Lektionenzahl
+und den integrierten Morgentrainings lassen
+sich Leistungssport und Schule optimal verbinden. Swiss Olympic Partner School.
+
 3
 
-19'700
+19‘900‘
 
-9'850
+9‘950‘
 
 1.8.12
 
@@ -3444,9 +3406,9 @@ ZH 1
 
 3
 
-19'700
+19‘900‘
 
-9'850
+9‘950‘
 
 1.8.09
 
@@ -3470,9 +3432,9 @@ NW 1
 
 3
 
-19'700
+19‘900‘
 
-9'850
+9‘950‘
 
 1.8.04
 
@@ -3494,28 +3456,9 @@ NW 1
 
 ZH 1
 
-Sekundarstufe I
-Angebote für besonders Begabte (öffentlich)
-Stadt Thun, Kunst- und Sportklassen (K+S),
-Oberstufenschule Progymatte, Besuch 7. bis
-9. Schuljahr.
-An der K+S werden anerkannte Talente in den
-Bereichen Gestalten, Musik, Tanz und Sport
-gefördert. Sie besuchen den Unterricht gem. ihrer Stufeneinteilung entweder als Real-, Sekundar-, Spezielle Sekundarschülerin oder schüler oder in einer Klasse für besondere Förderung. Swiss Olympic Partner School.
-Schule Liebefeld Steinhölzli, Liebefeld
-Fussball- und Volleyballschule (Real-, Sekundarschule, spezielle Sekundarklasse)
-Schulkreis Länggasse-Felsenau, Bern
-Öffentliche Volksschulen Stadt Bern
-Besuch einer öffentlichen Sportklasse 7. bis 9.
-Schuljahr (Real- und Sekundarniveau) kombiniert mit Fussball, Eishockey, Schwimmen, Synchronschwimmen und Eiskunstlauf in Zusammenarbeit mit BSC Young Boys, SCB Future,
-Schwimmklub Bern, Synchro-Bern und SCB
-Eislauf-Sektion. Dank reduzierter Lektionenzahl
-und den integrierten Morgentrainings lassen
-sich Leistungssport und Schule optimal verbinden. Swiss Olympic Partner School.
-
 4
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
@@ -3525,7 +3468,7 @@ gem. Codeliste NW EDK zur Bestimmung der Zahlungspflicht
 BERN
 
 Angebote des Kantons Bern
-BeitragsSchultypen/Schulen/Schulstufen
+Beitrags- Schultypen/Schulen/Schulstufen
 stufe
 Art. 7
 RSA 2009
@@ -3534,26 +3477,17 @@ RSA 2009
 D
 07 a
 
-07 b
-
-Schuljahre
-
-Beschluss 12.4.2022
-
-Kantonsbeitrag pro
+Schul- Kantonsjahre
+beitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
-Kantonsbeitrag pro
+Beschluss vom 30.3.2023
+
+KantonsIm RSA
+beitrag pro seit
 Semester
-per 1.8.22
-
-19'700
-
-9'850
-
-Im RSA
-seit
+per 1.8.23
 
 AG
 
@@ -3591,7 +3525,107 @@ NW 1
 
 ZH 1
 
+Sekundarstufe I
+Angebote für besonders Begabte (öffentlich)
+Sport-Kultur-Studium (SKS) Biel
+Öffentliche Volksschulen der Stadt Biel sowie
+kantonale Gymnasien:
+- Oberstufenzentrum Rittermatte Biel
+- Oberstufenzentrum Mett-Bözingen Biel
+- Collège des Platanes Bienne
+- Erstes Jahr des gymnasialen Bildungsgangs
+(GYM 1; 9. Schuljahr / 11. Schuljahr (Zählung nach HarmoS): Gymnasium BielSeeland Swiss Olympic Partner School)
+- Erstes Jahr des gymnasialen Bildungsgangs
+(GYM 1; zweisprachig, 9. Schuljahr / 11.
+Schuljahr (Zählung nach HarmoS): Gymnase
+de Bienne et du Jura bernois, Swiss Olympic
+Partner School)
+Anerkannte Talente werden in den Bereichen
+Sport, Musik und Tanz gefördert. Die Ausbildungsgänge sind individuell angepasst und die
+Jugendlichen werden speziell unterstützt (Betreuung, ergänzender Unterricht, Karriereplanung, Dispensationen). Enge Zusammenarbeit
+mit verschiedenen nationalen Verbänden sowie
+Clubs mit speziellen Förderangeboten.
+
+19‘900‘
+
+3
+3
+3
+1
+
+9‘950‘
+
+1.8.04
+1.8.14
+1.8.04
+1.8.04
+
+5
+
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2023 – 31.7.2024 -
+
+Aufnehmender Kanton
+
+BERN
+
+Angebote des Kantons Bern
+Beitrags- Schultypen/Schulen/Schulstufen
+stufe
+Art. 7
+RSA 2009
+Football Academy für Mädchen SFV
+07 b
+(Schweiz. Fussballverband in Biel)
+Im Rahmen Sport-Kultur-Studium (SKS) Biel
+7. – 9. Schuljahr / 9. – 11. Schuljahr (Zählung
+nach HarmoS)
+Öffentliche Volksschulen der Stadt Biel sowie
+kantonale Gymnasien:
+- Oberstufenzentrum Rittermatte Biel
+- Oberstufenzentrum Mett-Bözingen Biel
+- Collège des Platanes Bienne
+- Erstes Jahr des gymnasialen Bildungsgangs
+(GYM 1; 9. Schuljahr / 11. Schuljahr (Zählung nach HarmoS): Gymnasium Biel-Seeland)
+- Erstes Jahr des gymnasialen Bildungsgangs
+(GYM 1; zweisprachig; 9. Schuljahr / 11.
+Schuljahr (Zählung nach HarmoS): Gymnase
+de Bienne et du Jura bernois)
+
+Deklaration Zahlungsbereitschaft der Abkommenskantone
+gem. Codeliste NW EDK zur Bestimmung der Zahlungspflicht
+
+Schul- KantonsKantons- Im RSA
+AG
+jahre beitrag pro beitrag pro
+seit
+Schuljahr Semester
+per 1.8.23 per 1.8.23
+19'900
+9'950
 NW 1
+
+3
+3
+3
+1
+
+Beschluss vom 30.3.2023
+
+BL
+
+BS
+
+FR
+
+JU
+
+LU
+
+SO
+
+VS
+
+ZH
 
 NW 1
 
@@ -3609,64 +3643,14 @@ NW 1
 
 ZH 1
 
-Sekundarstufe I
-Angebote für besonders Begabte (öffentlich)
-Sport-Kultur-Studium (SKS) Biel
-Öffentliche Volksschulen der Stadt Biel sowie kantonale Gymnasien:
-- Oberstufenzentrum Rittermatte Biel
-- Oberstufenzentrum Mett-Bözingen Biel
-- Collège des Platanes Bienne
-- Erstes Jahr des gymnasialen Bildungsgangs
-(GYM 1; 9. Schuljahr: Gymnasium BielSeeland - Swiss Olympic Partner School)
-- Erstes Jahr des gymnasialen Bildungsgangs
-(GYM 1; zweisprachig, 9. Schuljahr: Gymnase
-français de Bienne, Swiss Olympic Partner
-School)
-Anerkannte Talente werden in den Bereichen
-Sport, Musik und Tanz gefördert. Die Ausbildungsgänge sind individuell angepasst und die Jugendlichen werden speziell unterstützt (Betreuung, ergänzender Unterricht, Karriereplanung, Dispensationen). Enge Zusammenarbeit mit verschiedenen
-nationalen Verbänden sowie Clubs mit speziellen
-Förderangeboten.
-Football Academy für Mädchen SFV
-(Schweiz. Fussballverband in Biel)
-Im Rahmen Sport-Kultur-Studium (SKS) Biel
-7. – 9. Schuljahr
-Öffentliche Volksschulen der Stadt Biel sowie kantonales Gymnaien:
-- Oberstufenzentrum Rittermatte Biel
-- Oberstufenzentrum Mett-Bözingen Biel
-- Collège des Platanes Bienne
-- Erstes Jahr des gymnasialen Bildungsgangs
-(GYM 1; 9. Schuljahr: Gymnasium BielSeeland)
-- Erstes Jahr des gymnasialen Bildungsgangs
-(GYM 1; zweisprachig; 9. Schuljahr: Gymnase
-français de Bienne)
-
-3
-3
-3
-1
-
 1.8.04
 1.8.14
 1.8.04
 1.8.04
 
-19'700
+6
 
-3
-3
-3
-1
-
-9'850
-
-1.8.04
-1.8.14
-1.8.04
-1.8.04
-
-5
-
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
@@ -3676,7 +3660,7 @@ gem. Codeliste NW EDK zur Bestimmung der Zahlungspflicht
 BERN
 
 Angebote des Kantons Bern
-BeitragsSchultypen/Schulen/Schulstufen
+Beitrags- Schultypen/Schulen/Schulstufen
 stufe
 Art. 7
 RSA 2009
@@ -3687,24 +3671,13 @@ D
 
 07 d
 
-Schuljahre
+Beschluss vom 30.3.2023
 
-Beschluss 12.4.2022
-
-Kantonsbeitrag pro
-Schuljahr
-per 1.8.22
-
-Kantonsbeitrag pro
-Semester
-per 1.8.22
-
-19'700
-
-9'850
-
-Im RSA
+Schul- KantonsKantons- Im RSA
+jahre beitrag pro beitrag pro
 seit
+Schuljahr Semester
+per 1.8.23 per 1.8.23
 
 AG
 
@@ -3763,38 +3736,41 @@ ZH 1
 Sekundarstufe I
 Angebote für besonders Begabte (öffentlich)
 Sport-Culture- Etudes, Bienne
-Etablissements publics de l’école obligatoire de la
+Établissements publics de l’école obligatoire de la
 ville de Bienne et gymnases cantonaux:
 - Oberstufenzentrum Rittermatte Biel
 - Oberstufenzentrum Mett-Bözingen Biel
 - Collège des Platanes Bienne
 - Première année de formation gymnasiale
-(11e année / GYM 1) au Gymnasium BielSeeland, Bienne, Swiss Olympic Partner
+(9e / 11e année (HarmoS)/ GYM 1) au Gymnasium
+Biel-Seeland Swiss Olympic Partner
 School.
 - Première année de formation gymnasiale
-(11e année / GYM1 ; formation bilingue) au
-Gymnase français de Bienne, Swiss Olympic
-Partner School.
-Encouragement des talents reconnus en sport,
-musique et danse. Formations adaptées individuellement et soutien spécifique (encadrement,
-enseignement complémentaire, planification de
-carrière, dispenses). Collaboration étroite avec diverses associations nationales et clubs possédant
-des offres spéciales d’encouragement.
+(9e / 11e année (HarmoS) / GYM1 ; formation bilingue) au
+Gymnase de Bienne et du Jura bernois, Swiss
+Olympic Partner School.
+Encouragement des talents reconnus en sport, musique et danse. Formations adaptées individuellement et soutien spécifique (encadrement, enseignement complémentaire, planification de carrière, dispenses). Collaboration étroite avec diverses associations nationales et clubs possédant des offres
+spéciales d’encouragement.
+
 Football Academy pour filles ASF
 (Association Suisse de Football) à Bienne
 Dans le cadre Sport-Culture-Études, Bienne
-7e à 9e année (9H à 11H)
-Etablissements publics de l’école obligatoire de la
-ville de Bienne et gymnase cantonaux:
+7e à 9e année/ 9H à 11H (HarmoS)
+Établissements publics de l’école obligatoire de la
+ville de Bienne et gymnase cantonal :
 - Oberstufenzentrum Rittermatte Biel
 - Oberstufenzentrum Mett-Bözingen Biel
 - Collège des Platanes Bienne
-- Première année de formation gymnasiale / 11e
-année, section préparant aux écoles de maturité
-du Gymnasium Biel-Seeland, Bienne.
+- Première année de formation gymnasiale / 9e /
+11e année (HarmoS), section préparant aux
+écoles de maturité du Gymnasium Biel-Seeland,
 - Première année de formation gymnasiale /
-11e année / GYM1 ; formation bilingue au
-Gymnase français de Bienne
+9e / 11e année (HarmoS) / GYM1; formation bilingue au Gymnase de Bienne et du Jura
+bernois
+
+19'900
+
+9'950
 
 3
 3
@@ -3806,23 +3782,23 @@ Gymnase français de Bienne
 1.8.04
 1.8.04
 
-19'700
+19‘900’
 
 3
 3
 3
 1
 
-9'850
+9‘950’
 
 1.8.04
 1.8.14
 1.8.04
 1.8.04
 
-6
+7
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
@@ -3832,7 +3808,7 @@ gem. Codeliste NW EDK zur Bestimmung der Zahlungspflicht
 BERN
 
 Angebote des Kantons Bern
-BeitragsSchultypen/Schulen/Schulstufen
+Beitrags- Schultypen/Schulen/Schulstufen
 stufe
 Art. 7
 RSA 2009
@@ -3843,20 +3819,17 @@ D
 
 09
 
-Beschluss 12.4.2022
-
-Schuljahre
-
-Kantonsbeitrag pro
+Schul- Kantonsjahre
+beitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
-Kantonsbeitrag pro
+Beschluss vom 30.3.2023
+
+KantonsIm RSA
+beitrag pro seit
 Semester
-per 1.8.22
-
-Im RSA
-seit
+per 1.8.23
 
 AG
 
@@ -3876,11 +3849,34 @@ VS
 
 ZH
 
+Sekundarstufe I
+Angebote für besonders Begabte (öffentlich)
+Talentförderprogramm Oberaargau-Emmental,
+7. bis 9. Schuljahr / 9. bis 11. Schuljahr (Zählung nach HarmoS)
+Das Talentförderprogramm Oberaargau-Emmental besteht aus den vier Schulen Kreuzfeld Langenthal, Volksschule Burgdorf, Volksschule Huttwil und Volksschule Langnau, welche durch eine
+Zusammenarbeitsvereinbarung verbunden sind.
+Mit diesem Programm haben sich vier bestehende Förderprogramme zur Zusammenarbeit
+verpflichtet um besser auf die Bedürfnisse der Talente einzugehen und sie optimal zu fördern.
+Förderung anerkannter Talente aus den Bereichen Musik, Sport, Gestaltung und Tanz. Die Jugendlichen besuchen die Regelklassen an der
+Schule Kreuzfeld Langenthal, der Volksschule
+Burgdorf, der Volksschule Huttwil oder der Volksschule Langnau unter Berücksichtigung ihrer besonderen Bedürfnisse sowie schulischen Unterstützungs- und Förderungsmassnahmen.
+Feusi Sportschule (Privatschule) Bern
+7. bis 9. Schuljahr / 9. bis 11. Schuljahr (Zählung nach HarmoS) / Erstes Jahr des gymnasialen Bildungsgangs (GYM 1; 9. Schuljahr / 11.
+Schuljahr (Zählung nach HarmoS)
+In der Privatschule Feusi werden Schülerinnen
+und Schüler, die aktiven Leistungssport betreiben
+sowie musisch und gestalterisch hochbegabte Jugendliche gefördert. Der Unterricht findet nach Niveau und nach einem speziellen Stundenplan
+statt. Dank reduzierter Lektionenzahl und dem
+ans Training angepassten Stundenplan lassen
+sich Leistungssport und Schule verbinden. Die
+Ausbildung dauert 1 bis 3 Jahre.
+Swiss Olympic Partner School
+
 3
 
-19'700
+19‘900‘
 
-9'850
+9‘950‘
 
 1.8.14
 
@@ -3904,9 +3900,9 @@ NW 1
 
 1-3
 
-16‘730
+17‘300
 
-8‘365
+8‘650
 
 1.8.09
 
@@ -3928,31 +3924,9 @@ NW1
 
 ZH 1
 
-Sekundarstufe I
-Angebote für besonders Begabte (öffentlich)
-Talentförderprogramm Oberaargau-Emmental,
-7. bis 9. Schuljahr
-Das Talentförderprogramm Oberaargau-Emmental besteht aus den vier Schulen Kreuzfeld Langenthal, Volksschule Burgdorf, Volksschule Huttwil und Volksschule Langnau, welche durch eine
-Zusammenarbeitsvereinbarung verbunden sind.
-Mit diesem Programm haben sich vier bestehende
-Förderprogramme zur Zusammenarbeit verpflichtet um besser auf die Bedürfnisse der Talente einzugehen und sie optimal zu fördern.
-Förderung anerkannter Talente aus den Bereichen Musik, Sport, Gestaltung und Tanz. Die Jugendlichen besuchen die Regelklassen an der
-Schule Kreuzfeld Langenthal, der Volksschule
-Burgdorf, der Volksschule Huttwil oderder Volksschule Langnau unter Berücksichtigung ihrer besonderen Bedürfnisse sowie schulischen Unterstützungs- und Förderungsmassnahmen.
-Feusi Sportschule (Privatschule) Bern
-7. bis 9. Schuljahr / Erstes Jahr des gymnasialen
-Bildungsgangs (GYM 1; 9. Schuljahr)
-In der Privatschule Feusi werden Schülerinnen
-und Schüler, die aktiven Leistungssport betreiben
-sowie musisch und gestalterisch hochbegabte Jugendliche gefördert. Der Unterricht findet nach Niveau und nach einem speziellen Stundenplan
-statt. Dank reduzierter Lektionenzahl und dem ans
-Training angepassten Stundenplan lassen sich
-Leistungssport und Schule verbinden. Die Ausbildung dauert 1 bis 3 Jahre.
-Swiss Olympic Partner School
+8
 
-7
-
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
@@ -3962,7 +3936,7 @@ gem. Codeliste NW EDK zur Bestimmung der Zahlungspflicht
 BERN
 
 Angebote des Kantons Bern
-BeitragsSchultypen/Schulen/Schulstufen
+Beitrags- Schultypen/Schulen/Schulstufen
 stufe
 Art. 7
 RSA 2009
@@ -3971,20 +3945,17 @@ RSA 2009
 D
 10
 
-Beschluss 12.4.2022
-
-Schuljahre
-
-Kantonsbeitrag pro
+Schul- Kantonsjahre
+beitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
-Kantonsbeitrag pro
+Beschluss vom 30.3.2023
+
+KantonsIm RSA
+beitrag pro seit
 Semester
-per 1.8.22
-
-Im RSA
-seit
+per 1.8.23
 
 AG
 
@@ -4003,14 +3974,6 @@ SO
 VS
 
 ZH
-
-1-3
-
-19'700
-
-9'850
-
-1.8.15
 
 NW 1
 
@@ -4033,16 +3996,23 @@ NW 1
 Sekundarstufe I
 Angebote für besonders Begabte (öffentlich)
 Talentförderung Sport: Schulen Ostermundigen (Dennigkofen und Mösli) /
-7. bis 9. Schuljahr
+7. bis 9. Schuljahr / 9. bis 11. Schuljahr (Zählung nach HarmoS)
 Die beiden Schulen in Ostermundigen bieten
-Schülerinnen und Schülern (Realschule, Sekundarschule, spezielle Sekundarschule) in enger
-Zusammenarbeit mit der Michael Kratochvil
+Schülerinnen und Schülern (Realschule, Sekundarschule, spezielle Sekundarschule) in enger Zusammenarbeit mit der Michael Kratochvil
 Tennis Academy (MKTA), aber auch anderen
 Sportinstitutionen individuell angepasste Möglichkeiten, um Sport und Schule abzustimmen.
 
-8
+1-3
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2022 – 31.7.2023 -
+19‘900‘
+
+9‘950‘
+
+1.8.15
+
+9
+
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
@@ -4071,20 +4041,17 @@ E
 09
 10
 
-Beschluss 12.4.2022
-
-Schuljahre
-
-Kantonsbeitrag pro
+Schul- Kantonsjahre
+beitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
-Kantonsbeitrag pro
+Beschluss vom 30.3.2023
+
+KantonsIm RSA
+beitrag pro seit
 Semester
-per 1.8.22
-
-Im RSA
-seit
+per 1.8.23
 
 AG
 
@@ -4104,20 +4071,48 @@ VS
 
 ZH
 
+Sekundarstufe I
+Gymnasialer Unterricht
+Erstes Jahr des gymnasialen Bildungsgangs
+GYM 1; 9. Schuljahr / 11. Schuljahr (Zählung
+nach HarmoS)
+Bern-Köniz-Münchenbuchsee
+Gymnasium Kirchenfeld, Bern
+Gymnasium Neufeld, Bern
+Gymnasium Hofwil, Münchenbuchsee
+Gymnasium Lerbermatt, Köniz
+Biel-Seeland
+Gymnasium Biel-Seeland
+Burgdorf-Langenthal
+Gymnasium Burgdorf
+Gymnasium Oberaargau
+Thun-Interlaken
+Gymnasium Thun
+Gymnasium Interlaken (inkl. Filialklasse Gstaad)
+Biel-Seeland / Bienne-Jura bernois
+Gymnasium Biel-Seeland / Gymnase de Bienne
+et du Jura bernois
+Erstes Jahr des gymnasialen Bildungsgangs. Zweisprachige Maturität (Deutsch/Französisch): Die zweisprachigen Klassen setzen
+sich je zu ca. der Hälfte aus deutschsprachigen
+und französischsprachigen Schülerinnen und
+Schüler zusammen. Der Unterricht findet zur
+Hälfte in deutscher und zur Hälfte in französischer Sprache statt. Die zwei Schulen koordinieren den Unterricht und beschliessen die Zuteilung der Klassen je nach Schwerpunktfach
+und Schulprofil
+
 1
 1
 1
 1
 
-17'900
-17'900
-17'900
-17'900
+18’100
+18’100
+18’100
+18’100
 
-8'950
-8'950
-8'950
-8'950
+9’050
+9’050
+9’050
+9’050
 
 1.8.89
 1.8.89
@@ -4150,9 +4145,9 @@ NW1
 
 1
 
-17'900
+18’100
 
-8'950
+9’050
 
 1.8.99
 
@@ -4177,11 +4172,11 @@ NW1
 1
 1
 
-17'900
-17'900
+18’100
+18’100
 
-8'950
-8'950
+9’050
+9’050
 
 1.8.99
 1.8.89
@@ -4208,11 +4203,11 @@ NW1
 1
 1
 
-17'900
-17'900
+18’100
+18’100
 
-8'950
-8'950
+9’050
+9’050
 
 1.8.99
 1.8.99
@@ -4238,9 +4233,9 @@ NW1
 
 1
 
-17'900
+18’100
 
-8'950
+9’050
 
 1.8.19
 
@@ -4262,36 +4257,9 @@ NW1
 
 ---
 
-Sekundarstufe I
-Gymnasialer Unterricht
-Erstes Jahr des gymnasialen Bildungsgangs
-(GYM 1; 9. Schuljahr)
-Bern-Köniz-Hofwil
-Gymnasium Kirchenfeld, Bern
-Gymnasium Neufeld, Bern
-Gymnasium Hofwil, Münchenbuchsee
-Gymnasium Lerbermatt, Köniz
-Biel-Seeland
-Gymnasium Biel-Seeland
-Burgdorf-Langenthal
-Gymnasium Burgdorf
-Gymnasium Oberaargau
-Thun-Interlaken
-Gymnasium Thun
-Gymnasium Interlaken (inkl. Filialklasse Gstaad)
-Biel-Seeland / Bienne-Jura Bernois
-Gymnasium Biel-Seeland / Gymnase français
-de Bienne
-Erstes Jahr des gymnasialen Bildungsgangs. Zweisprachige Maturität (Deutsch/Französisch): Die zweisprachigen Klassen setzen
-sich je zu ca. der Hälfte aus deutschsprachigen
-und französischsprachigen Schülerinnen und
-Schüler zusammen. Der Unterricht findet zur
-Hälfte in deutscher und zur Hälfte in französischer Sprache statt. Die zwei Schulen koordinieren den Unterricht und beschliessen die Zuteilung der Klassen je nach Schwerpunktfach
-und Schulprofil
+10
 
-9
-
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
@@ -4326,18 +4294,18 @@ Maturitätsschulen
 09
 
 Kantonale Gymnasien
-Bern-Köniz-Hofwil
+Bern-Köniz-Münchenbuchsee
 Gymnasium Kirchenfeld, Bern
 Gymnasium Neufeld, Bern
 Gymnasium Hofwil, Münchenbuchsee
 Gymnasium Lerbermatt, Köniz
 Biel-Seeland
 Gymnasium Biel-Seeland
-Bienne-Jura Bernois
-Gymnase français de Bienne
-Biel-Seeland / Bienne-Jura Bernois
-Gymnasium Biel-Seeland / Gymnase français
-de Bienne
+Bienne-Jura bernois
+Gymnase de Bienne et du Jura bernois
+Biel-Seeland / Bienne-Jura bernois
+Gymnasium Biel-Seeland / Gymnase de
+Bienne et du Jura bernois
 Zweisprachige Maturität (Deutsch/Französisch):
 Die zweisprachigen Klassen setzen sich je zu
 ca. der Hälfte aus deutschsprachigen und französischsprachigen Schülerinnen und Schüler
@@ -4349,20 +4317,17 @@ Burgdorf-Langenthal
 Gymnasium Burgdorf
 Gymnasium Oberaargau
 
-Beschluss 12.4.2022
-
-Schuljahre
-
-Kantonsbeitrag pro
+Schul- Kantonsjahre
+beitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
-Kantonsbeitrag pro
+Beschluss vom 30.3.2023
+
+KantonsIm RSA
+beitrag pro seit
 Semester
-per 1.8.22
-
-Im RSA
-seit
+per 1.8.23
 
 AG
 
@@ -4387,15 +4352,15 @@ ZH
 3
 3
 
-20'300
-20'300
-20'300
-20'300
+20‘500
+20‘500
+20‘500
+20‘500
 
-10'150
-10'150
-10'150
-10'150
+10'250
+10'250
+10'250
+10'250
 
 1.8.89
 1.8.99
@@ -4431,35 +4396,9 @@ NW1
 
 3
 
-20'300
+20‘500
 
-10'150
-
-1.8.99
-
----
-
----
-
----
-
-FR 2
-
-JU 4
-
-NW1
-
----
-
----
-
----
-
-3
-
-20'300
-
-10'150
+10'250
 
 1.8.99
 
@@ -4483,9 +4422,35 @@ NW1
 
 3
 
-20'300
+20‘500
 
-10'150
+10'250
+
+1.8.99
+
+---
+
+---
+
+---
+
+FR 2
+
+JU 4
+
+NW1
+
+---
+
+---
+
+---
+
+3
+
+20‘500
+
+10'250
 
 1.8.09
 
@@ -4510,11 +4475,11 @@ NW 1
 3
 3
 
-20'300
-20'300
+20‘500
+20‘500
 
-10'150
-10'150
+10'250
+10'250
 
 1.8.99
 1.8.89
@@ -4539,9 +4504,9 @@ NW 1
 
 -----
 
-10
+11
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
@@ -4584,33 +4549,32 @@ Maturitätsschule für Erwachsene (TZ)
 Berner Maturitätsschule für Erwachsene
 Bern (BME)
 Maturität für Erwachsene, Dauer: 3.5 Jahre.
-1. Sem.: 1'050 (Basis: 3 WL x 350/SWL))
-2. Sem.: 2'100 (Basis: 6 WL x 350/SWL)
-3. Sem.: 3'500 (Basis: 10 WL x 350/SWL)
-4. bis 7. Sem.: je 5'250 (Basis: 15 WL x
+1. Sem.: 1'750 (Basis: 5 WL x 350/SWL)
+2. Sem.: 3'500 (Basis: 10 WL x 350/SWL)
+3. Sem.: 4'025 (Basis: 11.5 WL x 350/SWL)
+4. bis 7. Sem.: je 5'425 (Basis: 15.5 WL x
 350/SWL))
-Gesamtabgeltung für die ganze Ausbildungsdauer (7 Semester): 27'650
+Gesamtabgeltung für die ganze Ausbildungsdauer (7 Semester): 30‘975
 
-Schuljahre
-
-Kantonsbeitrag pro
+Schul- Kantonsjahre
+beitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
 3
 3
 
-20'300
-20'300
+20‘500
+20‘500
 
 3,5
 
-Beschluss 12.4.2022
+Beschluss vom 30.3.2023
 
 KantonsIm RSA
 beitrag pro seit
 Semester
-per 1.8. 22
+per 1.8. 23
 
 AG
 
@@ -4630,8 +4594,8 @@ VS
 
 ZH
 
-10'150
-10'150
+10'250
+10'250
 
 1.8.99
 1.8.99
@@ -4657,14 +4621,14 @@ NW 1
 -----
 
 1. Sem.:
-1’050
+1’750
 2. Sem.
-2’100
+3‘500
 3. Sem.
-3’500
+4‘025
 4. bis 7.
 Sem.
-5’250
+5’425
 
 1.8.94
 
@@ -4686,11 +4650,11 @@ X
 
 ZH 2
 
-9'050
-9‘050
-9‘050
-9‘050
-9‘050
+9‘000
+9‘000
+9‘000
+9‘000
+9‘000
 
 1.8.91
 1.8.91
@@ -4732,7 +4696,7 @@ Bern (Neufeld, Lerbermatt)
 Biel
 Oberaargau
 Thun
-Moutier
+Bienne et du Jura bernois
 
 3
 3
@@ -4740,15 +4704,15 @@ Moutier
 3
 3
 
-18‘100
-18‘100
-18‘100
-18‘100
-18‘100
+18‘000
+18‘000
+18‘000
+18‘000
+18‘000
 
-11
+12
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
@@ -4771,20 +4735,17 @@ B2
 
 02 b
 
-Beschluss 12.4.2022
-
-Schuljahre
-
-Kantonsbeitrag pro
+Schul- Kantonsjahre
+beitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
-Kantonsbeitrag pro
+Beschluss vom 30.3.2023
+
+KantonsIm RSA
+beitrag pro seit
 Semester
-per 1.8.22
-
-Im RSA
-seit
+per 1.8.23
 
 AG
 
@@ -4803,6 +4764,23 @@ SO
 VS
 
 ZH
+
+Fachmittelschulen
+mit Fachmittelschulausweis oder Fachmaturität
+Fachmaturitätsbildungsgänge
+Kantonale Fachmittelschulen, Fachmaturität
+Fachmaturität Berufsfeld Gesundheit Weg 1; integriert in einen Studiengang an der Höheren
+Fachschule Medi oder am Bildungszentrum
+Pflege (3.5 JWL x 600, Gesamtkosten mit einer
+Rechnungsstellung)
+Kantonale Fachmittelschulen, Fachmaturität
+Fachmaturität Berufsfeld Pädagogik
+(28 JWL x 600 = 16‘800 : 2 = 8'400. Es wird nur
+ein Semester mittels Gesamtrechnung verrechnet)
+École de culture générale, maturité spécialisée
+Maturité spécialisée orientation pédagogie
+(28 leçons hebdomadaires sur une base annuelle x 600 = 16‘800 : 2 = 8'400. La facture
+globale ne porte que sur un seul semestre)
 
 1
 
@@ -4882,26 +4860,9 @@ JU 4
 
 ---
 
-Fachmittelschulen
-mit Fachmittelschulausweis oder Fachmaturität
-Fachmaturitätsbildungsgänge
-Kantonale Fachmittelschulen, Fachmaturität
-Fachmaturität Berufsfeld Gesundheit Weg 1; integriert in einen Studiengang an der Höheren
-Fachschule Medi oder am Bildungszentrum
-Pflege (3.5 JWL x 600, Gesamtkosten mit einer
-Rechnungsstellung)
-Kantonale Fachmittelschulen, Fachmaturität
-Fachmaturität Berufsfeld Pädagogik
-(28 JWL x 600 = 16‘800 : 2 = 8'400. Es wird nur
-ein Semester mittels Gesamtrechnung verrechnet)
-Ecole de culture générale, maturité spécialisée
-Maturité spécialisée orientation pédagogie
-(28 leçons hebdomadaire sur une base annuelle x 600 = 16‘800 : 2 = 8'400. La facture
-globale ne porte que sur un seul semestre)
+13
 
-12
-
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
@@ -4931,7 +4892,7 @@ Zugang mit Berufsmaturität
 (14 x 700 JWL = 9‘800)
 Zugang mit Fachmaturität
 (14 x 700 JWL = 9‘800)
-Gymnase français de Bienne
+Gymnase de Bienne et du Jura bernois
 (französischsprachig)
 Zugang mit Berufsmaturität
 (14 x 700 JWL = 9‘800)
@@ -4954,20 +4915,25 @@ Berechnung Tarif: 8 JWL à 700 = 5‘600/SJ
 02 b
 03
 
-Beschluss 12.4.2022
-
-Schuljahre
-
-Kantonsbeitrag pro
+Schul- Kantonsjahre
+beitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
-Kantonsbeitrag pro
+1
+
+9’800
+
+Beschluss vom 30.3.2023
+
+KantonsIm RSA
+beitrag pro seit
 Semester
-per 1.8.22
+per 1.8.23
 
-Im RSA
-seit
+4’900
+
+1.8.05
 
 AG
 
@@ -4982,14 +4948,6 @@ JU
 LU
 
 SO
-
-1
-
-9’800
-
-4’900
-
-1.8.05
 
 NW 1
 
@@ -5113,11 +5071,11 @@ JU 4
 
 ---
 
-13
+14
 
 ---
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
@@ -5143,20 +5101,17 @@ Schule für Gestaltung Bern – Biel (SfG BB)
 
 04
 
-Beschluss 12.4.2022
-
-Schuljahre
-
-Kantonsbeitrag pro
+Schul- Kantonsjahre
+beitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
-Kantonsbeitrag pro
+Beschluss vom 30.3.2023
+
+KantonsIm RSA
+beitrag pro seit
 Semester
-per 1.8.22
-
-Im RSA
-seit
+per 1.8.23
 
 AG
 
@@ -5178,9 +5133,9 @@ ZH
 
 1
 
-20'300
+20'500
 
-10'150
+10'250
 
 1.8.89
 
@@ -5204,9 +5159,9 @@ NW 1
 
 1
 
-20'300
+20'500
 
-10'150
+10'250
 
 1.8.13
 
@@ -5233,10 +5188,10 @@ Deutsch/Französisch
 
 05
 
-Ecole d’Arts Visuels Berne et Bienne
+École d’Arts Visuels Berne et Bienne
 Année propédeutique en arts visuels
-L’Ecole d’Arts Visuels Berne et Bienne et
-l'Ecole de culture générale de Delémont proposent dans l’Arc jurassien une formation (uniquement en français) d’une année destinée à préparer les étudiants aux concours d’admission
+L’École d’Arts Visuels Berne et Bienne et
+l'École de culture générale de Delémont proposent dans l’Arc jurassien une formation (uniquement en français) d’une année destinée à préparer les étudiants aux concours d’admission
 des filières des hautes écoles spécialisées
 (HES) en arts visuels et design.
 Cette année passerelle entre le secondaire 2 et
@@ -5246,9 +5201,9 @@ générale ou leur Maturité gymnasiale. Les
 cours ont lieu quatre jours à Bienne et un jour à
 Delémont.
 
-14
+15
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
@@ -5285,15 +5240,15 @@ Bereichen Sport, Musik, Gestaltung und Kunst
 in Teilzeitausbildung. Zuordnung zur Sekundarstufe II ab dem zweiten bis zum fünften Jahr
 des gymnasialen Bildungsgangs (GYM 2 bis
 GYM 5). Swiss Olympic Partner School,
-22‘300 x 3 SJ = 66‘900 : 4 SJ = 16‘700/SJ =
-8‘350/Sem.
+22‘500 x 3 SJ = 67‘500 : 4 SJ = 16‘900/SJ =
+8‘450/Sem.
 Gymnasium Neufeld, Bern
 Das Gymnasium führt zwei spezielle Fördermodelle (Sportklasse und Regelklasse) für junge
 Leistungssportlerinnen und Leistungssportler.
 Sportklasse: Fünfjähriger Klassenzug mit Halbtagesstruktur. Zuordnung zur Sekundarstufe II
 ab dem zweiten bis zum fünften Jahr des gymnasialen Bildungsgangs (GYM2 bis GYM 5).
-Swiss Olympic Partner School, 22‘300 x 3 SJ =
-66‘900 : 4 SJ = 16‘700/SJ = 8‘350/Sem.
+Swiss Olympic Partner School, 22‘500 x 3 SJ =
+67‘500 : 4 SJ = 16‘900/SJ = 8‘450/Sem.
 
 D
 D1
@@ -5301,20 +5256,17 @@ D1
 
 02
 
-Beschluss 12.4.2022
-
-Schuljahre
-
-Kantonsbeitrag pro
+Schul- Kantonsjahre
+beitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
-Kantonsbeitrag pro
+Beschluss vom 30.3.2023
+
+KantonsIm RSA
+beitrag pro seit
 Semester
-per 1.8.22
-
-Im RSA
-seit
+per 1.8.23
 
 AG
 
@@ -5362,9 +5314,9 @@ NW 1
 
 4
 
-16‘700
+16‘900
 
-8‘350
+8‘450
 
 1.8.99
 
@@ -5388,9 +5340,9 @@ NW 1
 
 4
 
-16‘700
+16‘900
 
-8‘350
+8‘450
 
 1.8.12
 
@@ -5412,9 +5364,9 @@ NW 1
 
 ---
 
-15
+16
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
@@ -5438,50 +5390,63 @@ D1
 Angebote für besonders Begabte (öffentlich)
 Hochbegabtenförderung Sport an den Gymnasien Neufeld (Bern), Burgdorf, Interlaken
 (inkl. Filialklasse Gstaad), Thun und Oberaargau
-Hochbegabte Jugendliche werden im Bereich
-Sport gefördert. Sie besuchen den Unterricht in
-den normalen Klassen mit spezieller Förderung
-durch besondere Massnahmen (Dispensationen mit begleitender Betreuung, Verlängerung
-des Bildungsgangs möglich).
-Sport-Kultur-Studium (SKS) Biel
-- Gymnasium Biel-Seeland (Swiss Olympic
-Partner School)
-- Gymnase français de Bienne (Swiss Olympic
-Partner School)
-- Fachmittelschule Biel
-Hochbegabte Jugendliche werden in den Bereichen Sport, Musik und Tanz gefördert. Die Ausbildungsgänge sind individuell angepasst und
-die Jugendlichen werden speziell unterstützt
-(Betreuung, ergänzender Unterricht, Karriereplanung, Dispensationen, Aufteilung von Schuljahren möglich). Enge Zusammenarbeit mit verschiedenen nationalen Verbänden sowie Clubs
-mit speziellen Förderangeboten.
-Football Academy für Mädchen SFV
-(Schweiz. Fussballverband) in Biel/Magglingen
-im Rahmen Sport-Kultur-Studium (SKS) Biel
-(Nur für Einzelfälle: In der Regel treten die
-Spielerinnen mit dem Abschluss der Volksschulbildung aus der Football Academy aus.)
-- Gymnasium Biel-Seeland
-- Gymnase français de Bienne
-- Fachmittelschule Biel
 
 03
 
-04 a
-
-04 b
-
-Beschluss 12.4.2022
+Beschluss vom 30.3.2023
 
 Schuljahre
 
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
-Kantonsbeitrag pro
+KantonsIm RSA
+beitrag pro seit
 Semester
-per 1.8.22
+per 1.8.23
 
-Im RSA
-seit
+3
+
+22'500
+
+11'250
+
+3 SJ
+Gym.
+
+Gym.
+22'500
+
+Gym.
+11'250
+
+3 SJ
+FMS
+
+FMS
+19'800
+
+FMS
+9'900
+
+3 SJ
+Gym.
+
+Gym.
+22'500
+
+Gym.
+11'250
+
+3 SJ
+FMS
+
+FMS
+19'800
+
+FMS
+9'900
 
 AG
 
@@ -5500,12 +5465,6 @@ SO
 VS
 
 ZH
-
-3
-
-22'300
-
-11'150
 
 1.8.07
 
@@ -5547,22 +5506,23 @@ NW 1
 
 ZH 1
 
-3 SJ
-Gym.
-3 SJ
-FMS
+NW 1
 
-Gym.
-22'300
-FMS
-19'900
+NW 1
 
-Gym.
-11'150
-FMS
-9'950
+NW 1
 
-1.8.04
+NW 1
+
+JU 3
+
+NW 1
+
+NW 1
+
+NW 1
+
+ZH 1
 
 NW 1
 
@@ -5582,24 +5542,59 @@ NW 1
 
 ---
 
-3 SJ
-Gym.
-3 SJ
-FMS
+NW 1
 
-Gym.
-22'300
-FMS
-19'900
+NW 1
 
-Gym.
-11'150
-FMS
-9'950
+NW 1
 
-16
+NW 1
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2022 – 31.7.2023 -
+JU 3
+
+NW 1
+
+NW 1
+
+NW 1
+
+---
+
+Hochbegabte Jugendliche werden im Bereich Sport
+gefördert. Sie besuchen den Unterricht in den normalen Klassen mit spezieller Förderung durch besondere Massnahmen (Dispensationen mit begleitender
+Betreuung, Verlängerung des Bildungsgangs möglich).
+
+04 a
+
+Sport-Kultur-Studium (SKS) Biel
+- Gymnasium Biel-Seeland (Swiss Olympic
+Partner School)
+- Gymnase de Bienne et du Jura bernois
+(Swiss Olympic Partner School)
+- Fachmittelschule Biel
+- ECG de Bienne et du Jura bernois
+Hochbegabte Jugendliche werden in den Bereichen
+Sport, Musik und Tanz gefördert. Die Ausbildungsgänge sind individuell angepasst und die Jugendlichen werden speziell unterstützt (Betreuung, ergänzender Unterricht, Karriereplanung, Dispensationen,
+Aufteilung von Schuljahren möglich). Enge Zusammenarbeit mit verschiedenen nationalen Verbänden
+sowie Clubs mit speziellen Förderangeboten.
+
+04 b
+
+Football Academy für Mädchen SFV
+(Schweiz. Fussballverband) in Biel/Magglingen
+im Rahmen Sport-Kultur-Studium (SKS) Biel
+(Nur für Einzelfälle: In der Regel treten die
+Spielerinnen mit dem Abschluss der Volksschulbildung aus der Football Academy aus.)
+- Gymnasium Biel-Seeland
+- Gymnase de Bienne et du Jura bernois
+- Fachmittelschule Biel
+- ECG de Bienne et du Jura bernois
+
+1.8.04
+
+17
+
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
@@ -5630,14 +5625,13 @@ SJ
 Gym.
 - Gymnasium Biel-Seeland (Swiss Olympic
 Partner School)
-- Gymnase français, Bienne (Swiss Olympic
-Partner School)
-
-04 c
-
-04 d
-
+- Gymnase de Bienne et du Jura bernois (Swiss
+Olympic Partner School)
+- Fachmittelschule Biel
+- ECG de Bienne et du Jura bernois
+3 SJ
 Encouragement des talents reconnus dans les
+ECG
 domaines du sport, de la musique et de la
 danse. Formations adaptées individuellement et
 soutien spécifique (encadrement, enseignement complémentaire, planification de carrière,
@@ -5646,22 +5640,31 @@ possible). Collaboration étroite avec diverses
 associations nationales et clubs possédant des
 offres spéciales d’encouragement.
 Football Academy pour filles ASF
-3 bis 4
-(Association Suisse de Football à Bienne/MacoSJ
+3 bis
+(Association Suisse de Football à Bienne/Maco- 4 SJ
 lin dans le cadre Sport-Culture-Etudes, Bienne) Gym.
 
-Beschluss 12.4.2022
+04 c
+
+04 d
+
+(Seulement pour cas individuels: Généralement
+les joueuses quittent l’Academy après l'école
+obligatoire.)
+
+3 SJ
+ECG
 
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
-Kantonsbeitrag pro
+Beschluss vom 30.3.2023
+
+KantonsIm RSA
+beitrag pro seit
 Semester
-per 1.8.22
-
-Im RSA
-seit
+per 1.8.23
 
 AG
 
@@ -5682,10 +5685,10 @@ VS
 ZH
 
 Gym.
-22'300
+22'500
 
 Gym.
-11'150
+11'250
 
 1.8.04
 
@@ -5707,11 +5710,37 @@ NW 1
 
 ZH 1
 
-Gym.
-22'300
+FMS
+19’800
+
+FMS
+9’900
+
+1.8.23
+
+NW 1
+
+NW1
+
+NW 1
+
+NW 1
+
+JU 3
+
+NW 1
+
+NW 1
+
+NW 1
+
+---
 
 Gym.
-11'150
+22'500
+
+Gym.
+11'250
 
 1.8.04
 
@@ -5731,18 +5760,41 @@ NW 1
 
 NW 1
 
----
+FMS
+19’800
 
-(Seulement pour cas individuels: Généralement
-les joueuses quittent l’Academy après l'école
-obligatoire.)
+FMS
+9’900
+
+1.8.23
+
+NW 1
+
+NW 1
+
+NW 1
+
+NW 1
+
+JU 3
+
+NW 1
+
+NW 1
+
+NW 1
+
 Établissements de formation participant:
 - Gymnasium Biel-Seeland
-- Gymnase français, Bienne
+- Gymnase de Bienne et du Jura bernois
+- Fachmittelschule Biel
+- ECG de Bienne et du Jura bernois
 
-17
+18
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2022 – 31.7.2023 -
+---
+
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BE, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
@@ -5753,9 +5805,27 @@ BERN
 
 Angebote des Kantons Bern
 BeitragsSchultypen/Schulen/Schulstufen
-stufe
+Schulstufe
+jahre
 Art. 7
 RSA 2009
+Fachmittelschule am Gymnasium Neufeld,
+05
+3
+Bern
+Hochbegabte Jugendliche werden im Bereich
+Sport gefördert. Sie besuchen den Unterricht in
+den normalen Klassen mit spezieller Förderung
+durch besondere Massnahmen (Dispensationen mit begleitender Betreuung, Verlängerung
+des Bildungsgangs möglich).
+Fachmittelschule am Gymnasium Oberaar06
+3
+gau, Langenthal
+Hochbegabte Jugendliche werden im Bereich
+Sport gefördert. Sie besuchen den Unterricht in
+den normalen Klassen mit spezieller Förderung
+durch besondere Massnahmen (Dispensationen mit begleitender Betreuung, Verlängerung
+des Bildungsgangs möglich).
 
 7.3
 
@@ -5774,20 +5844,21 @@ Jahre. (Swiss Olympic Partner School)
 
 05
 
-Beschluss 12.4.2022
-
-Schuljahre
+4
 
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
+19’800
 
-Kantonsbeitrag pro
+Beschluss vom 30.3.2023
+
+KantonsIm RSA
+beitrag pro seit
 Semester
-per 1.8.22
-
-Im RSA
-seit
+per 1.8.23
+9’900
+1.8.23
 
 AG
 
@@ -5797,7 +5868,11 @@ BS
 
 FR
 
-JU
+NW 1
+
+NW 1
+
+NW 1
 
 LU
 
@@ -5807,19 +5882,19 @@ VS
 
 ZH
 
-4
+NW1
 
-16‘730
-
-8‘365
-
-1.8.09
+---
 
 NW 1
 
 NW 1
 
 ---
+
+---
+
+NW 1
 
 NW 1
 
@@ -5833,15 +5908,53 @@ NW1
 
 ---
 
-18
+19’800
 
-Beschluss der Abkommenskantone vom 12.4.2022
+9’900
+
+1.8.23
+
+NW 1
+
+NW 1
+
+NW 1
+
+---
+
+17‘300
+
+8‘650
+
+1.8.09
+
+NW 1
+
+NW 1
+
+---
+
+NW 1
+
+JU
+
+---
+
+i
+
+In den RSA-Listen werden Schuljahre sowohl nach Zählweise HarmoS als auch nach Zählweise ohne Kindergarten/Eingangsstufe gerechnet aufgeführt. Die Zählweise, die im Standortkanton gilt, ist fett markiert.
+Dans les listes RSA, les années scolaires sont indiquées aussi bien selon le mode de comptage HarmoS que selon le mode de comptage sans école enfantine/niveau initial. Le mode de comptage en vigueur dans le
+canton d’implantation est indiqué en gras.
+
+19
+
+Beschluss der Konferenz der Abkommenskantone vom 30.3.2023
 
 Anhang II zum RSA 2009
 Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009)
 zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Jura, Luzern, Solothurn, Wallis und Zürich
 
-Kanton Basel-Landschaft: Liste der beitragsberechtigten Schulen zum RSA 2009, gültig vom 1.8.2022 bis am 31.7.2023
+Kanton Basel-Landschaft: Liste der beitragsberechtigten Schulen zum RSA 2009, gültig vom 1.8.2023 bis am 31.7.2024
 Aufnehmender Kanton
 
 BASEL-LANDSCHAFT
@@ -5872,7 +5985,8 @@ Primarstufe
 
 Angebote für besondere Klassen
 Gemeinde Gelterkinden: Schulen bis zum
-6. Schuljahr (Sonderklassen)
+6. Schuljahr / 8. Schuljahr (Zählung nach
+HarmoS) (Sonderklassen)
 Primarschule Reigoldswil
 
 7.2.2
@@ -5884,11 +5998,14 @@ A
 Real- und Sekundarklassen,
 Spezielle Sekundarklassen
 Sekundarschule Gelterkinden: Schulen ab
-dem 7. Schuljahr
+dem 7. Schuljahr / 9. Schuljahr (Zählung nach
+HarmoS)
 Sekundarschule Sekundarschulkreis Birseck,
-Niveau P (7 - 9. Schuljahr)
+Niveau P (7 - 9. Schuljahr / 9. – 11. Schuljahr
+(Zählung nach HarmoS)
 Sekundarschule Reigoldswil
-(7 - 9. Schuljahr, Niveau A, E, P)
+(7 - 9. Schuljahr / 9. – 11. Schuljahr (Zählung
+nach HarmoS, Niveau A, E, P)
 Fremdsprachliches Schuljahr
 Fremdsprachliches 10. Schuljahr (Repetition
 letztes obligatorisches Schuljahr in einer
@@ -5900,31 +6017,21 @@ Sekundarschule Muttenz, Sportklasse
 01
 
 01
+
 02
+
 03
+
 B
 01
 
 C
 01
 
-Schuljahre
-
-Kantonsbeitrag pro
+Schul- Kantonsjahre
+beitrag pro
 Schuljahr
-per 1.8.22
-
-2
-
-10'600
-
-5'300
-
-1-6
-
-20'600
-
-1-6
+per 1.8.23
 
 Deklaration Zahlungsbereitschaft der Abkommenskantone gem.
 Codeliste NW EDK zur Bestimmung der Zahlungspflicht
@@ -5932,7 +6039,7 @@ Codeliste NW EDK zur Bestimmung der Zahlungspflicht
 KantonsIm RSA
 beitrag pro seit
 Semester
-per 1.8.22
+per 1.8.23
 
 AG
 
@@ -5951,6 +6058,12 @@ SO
 VS
 
 ZH
+
+2
+
+11‘400
+
+5'700
 
 1.8.12
 
@@ -5972,7 +6085,11 @@ SO 14
 
 ---
 
-10'300
+1-6
+
+21‘900
+
+10‘950
 
 bisher
 
@@ -5994,9 +6111,11 @@ SO 6
 
 ---
 
-13'700
+1-6
 
-6'850
+14‘600
+
+7‘300
 
 1.8.12
 
@@ -6020,9 +6139,9 @@ SO 14
 
 1-3
 
-17'900
+18‘100‘
 
-8950
+9‘050
 
 bisher
 
@@ -6046,9 +6165,9 @@ SO 6
 
 3
 
-17'900
+18‘100
 
-8950
+9‘050
 
 1.8.16
 
@@ -6072,9 +6191,9 @@ SO 12
 
 3
 
-17'900
+18‘100‘
 
-8950
+9‘050
 
 1.8.12
 
@@ -6098,9 +6217,9 @@ SO 14
 
 1
 
-17'900
+18‘100‘
 
-8950
+9‘050
 
 1.8.98
 
@@ -6124,9 +6243,9 @@ JU 01
 
 3
 
-19'700
+19‘900‘
 
-9'850
+9‘950
 
 1.8.98
 
@@ -6147,10 +6266,9 @@ NW 1
 ---
 
 ZH 1
-
 1
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BL, gültig vom 1.8.2021 – 31.7.2022 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BL, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
@@ -6176,7 +6294,8 @@ Kantonale Quarten (9. Schuljahr)
 Regionales Gymnasium LaufenthalThierstein
 Niveau P
 Niveau P, gymnasialer zweisprachiger
-Ausbildungsgang BL-JU (9. Schuljahr)
+Ausbildungsgang BL-JU (9. Schuljahr / 11.
+Schuljahr (Zählung nach HarmoS)
 
 BS
 
@@ -6216,9 +6335,9 @@ SO 12
 
 -----
 
-8‘950
-8‘950
-8‘950
+9‘050
+9‘050
+9‘050
 
 1,8.21
 1.8.21
@@ -6246,7 +6365,7 @@ NW 1
 
 -------
 
-4‘475
+4‘525
 
 1.8.21
 
@@ -6278,8 +6397,8 @@ Kantonale Gymnasien (Regeldauer BL ausserhalb Schulpflicht: 4 Jahre
 Gymnasium Liestal
 Maturprofile: A, B, G, I, L, M, S, W, Z
 4
-20'300
-10'150
+20‘500
+10‘250
 
 bisher
 
@@ -6303,9 +6422,9 @@ Bilinguale Matur
 
 4
 
-20'300
+20‘500‘
 
-10'150
+10‘250‘
 
 bisher
 
@@ -6337,9 +6456,9 @@ Maturprofile: A, B, I, L, M, R, S, W, Z
 
 4
 
-20'300
+20‘300
 
-10'150
+10‘150
 
 bisher
 
@@ -6384,28 +6503,28 @@ z.B. allgemeine Vorlehren)
 
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
 3
 1
 
-17'900
-17'900
+18‘100‘
+18‘100‘
 
-8950
-8950
+9‘050
+9‘050
 
 1-2
 1
 1
 
-17‘900
-17‘900
-17‘900
+18‘100
+18‘100
+18‘100
 
 1
 
-8‘950
+9‘050
 
 Deklaration Zahlungsbereitschaft der Abkommenskantone gem.
 Codeliste NW EDK zur Bestimmung der Zahlungspflicht
@@ -6416,16 +6535,16 @@ AG
 
 Schuljahre
 
-Beschluss 12.4.2022
+Beschluss vom 30.3.2023
 
 KantonsIm
 beitrag pro RSA
 Semester seit
-per 1.8.2
+per 1.8.24
 
 2
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BL, gültig vom 1.8.2021 – 31.7.2022 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BL, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
@@ -6439,7 +6558,7 @@ RSA
 
 Schultypen/Schulen/Schulstufen
 
-Beschluss 12.4.2022
+Beschluss vom 30.3.2023
 
 Deklaration Zahlungsbereitschaft der Abkommenskantone gem.
 Codeliste NW EDK zur Bestimmung der Zahlungspflicht
@@ -6448,11 +6567,11 @@ Schuljahre
 
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
 Kantonsbeitrag pro
 Semester
-per 1.8.22
+per 1.8.24
 
 Im
 RSA
@@ -6483,9 +6602,9 @@ Maturprofile: A, B, I, L, M, S, W, Z
 
 4
 
-20'300
+20‘500‘
 
-10'150
+10‘250‘
 
 bisher
 
@@ -6515,9 +6634,9 @@ Maturprofile: A, B, I, L, M, S, W, Z
 
 4
 
-20'300
+20‘500‘
 
-10'150
+10‘250‘
 
 bisher
 
@@ -6543,11 +6662,11 @@ SO 4
 4
 1
 
-20'300
-20'300
+20‘500‘
+20‘500‘
 
-10'150
-10'150
+10‘250‘
+10‘250‘
 
 bisher
 1.8.12
@@ -6576,9 +6695,9 @@ SO 12
 
 2
 
-20'300
+20'500
 
-10'150
+10'250
 
 bisher
 
@@ -6602,9 +6721,9 @@ NW 1
 
 3
 
-18‘100
+18‘000
 
-9‘050
+9‘000
 
 1.8.99
 
@@ -6661,6 +6780,7 @@ NW 1
 
 05
 06
+
 07
 B2
 01
@@ -6668,8 +6788,10 @@ B2
 Gymnasium Laufenthal-Thierstein
 Maturprofile: A, B, I, L, S, W, Z
 Gymnasialer zweisprachiger Ausbildungsgang
-BL-JU (10. Schuljahr)
-BVS 2 (10. und 11. Schuljahr)
+BL-JU (10. Schuljahr / 12. Schuljahr (Zählung
+nach HarmoS)
+BVS 2 (10. und 11. Schuljahr / 12. und 13.
+Schuljahr (Zählung nach HarmoS)
 Fachmittelschulen
 Am Gymnasium Liestal, Münchenstein,
 Muttenz, Oberwil (Fachmittelschulausweis),
@@ -6737,7 +6859,7 @@ Rechnung)
 
 3
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BL, gültig vom 1.8.2021 – 31.7.2022 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BL, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
@@ -6758,15 +6880,15 @@ Schuljahre
 
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
 1
 
 Kantonsbeitrag pro
 Semester
-per 1.8.22
+per 1.8.24
 
-Beschluss 12.4.2022
+Beschluss vom 30.3.2023
 
 Deklaration Zahlungsbereitschaft der Abkommenskantone gem.
 Codeliste NW EDK zur Bestimmung der Zahlungspflicht
@@ -6862,9 +6984,9 @@ SO 5
 
 5
 
-17‘840
+18‘000
 
-8‘920
+9‘000
 
 1.8.05
 
@@ -6888,9 +7010,9 @@ ZH 1
 
 4
 
-14‘925
+14‘850
 
-7‘462.50
+7‘425
 
 1.8.05
 
@@ -6931,18 +7053,25 @@ Gymnasium Laufenthal-Thierstein
 Angebote für Besonders Begabte
 Gymnasium Liestal
 Sportklasse Matura
-5 Jahre: (22‘300 x 4 SJ = 89‘200 : 5 SJ =17‘840)
+5 Jahre: (22‘500 x 4 SJ = 90‘000 : 5 SJ =18‘000)
 Sportfachmittelschule
-(19'900 x 3 SJ = 59‘700 : 4 SJ = 14‘925)
+(19'800 x 3 SJ = 59‘400 : 4 SJ = 14‘850)
+
+i
+
+i
+
+In den RSA-Listen werden Schuljahre sowohl nach Zählweise HarmoS als auch nach Zählweise ohne Kindergarten gerechnet aufgeführt. Die Zählweise, die im Standortkanton gilt, ist fett markiert.
 
 4
 
-Beschluss der Abkommenskantone vom 12.4.2022
+Beschluss der Konferenz der Abkommenskantone vom 30.3.2023
+
 Anhang II zum RSA 2009
 Regionales Schulabkommen Nordwestschweiz über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009)
 zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Jura, Luzern, Solothurn, Wallis und Zürich
 
-Kanton Basel-Stadt: Liste der beitragsberechtigten Schulen zum RSA 2009, gültig vom 1.8.2022 bis 31.7.2023
+Kanton Basel-Stadt: Liste der beitragsberechtigten Schulen zum RSA 2009, gültig vom 1.8.2023 bis 31.7.2024
 Aufnehmender Kanton
 
 BASEL-STADT
@@ -6966,44 +7095,21 @@ Angebote für besonders Begabte
 
 01
 
-Sekundarschule (7.–9. Schuljahr)
-- Sportklasse (Niveau A, E, P; Standort
-Bäumlihof), Swiss Olympic Partner School
+Sekundarschule
+7.- 9. Schuljahr / 9. – 11. Schuljahr,
 
-B
-
-Fremdsprachliches Schuljahr
-12. Partnersprachliches Schuljahr ZPS
-(Repetition letztes obligatorisches
-Schuljahr in einer anderen Landessprache
-an einer öffentlichen Volksschule)
-
-01
-
-C
-01
-
-Nachholbildung
-Allgemeine Gewerbeschule Basel
-- Link zum Beruf (Nachholen
-Schulabschluss Sek. I mit staatlich
-anerkanntem Zertifikat; Niveau A oder E)
+Schul- Kantonsjahre
+beitrag pro
+Schuljahr
+per 1.8.23
 
 Deklaration Zahlungsbereitschaft der Abkommenskantone gem.
 Codeliste NW EDK zur Bestimmung der Zahlungspflicht
 
-Schuljahre
-
-Kantonsbeitrag pro
-Schuljahr
-per 1.8.22
-
-Kantonsbeitrag pro
+KantonsIm RSA
+beitrag pro seit
 Semester
-per 1.8.22
-
-Im RSA
-seit
+per 1.8.23
 
 AG
 
@@ -7025,9 +7131,9 @@ ZH
 
 3
 
-19'700
+19'900
 
-9‘850
+9‘950
 
 1.8.15
 
@@ -7051,9 +7157,9 @@ ZH 1
 
 1
 
-17'900
+18‘100
 
-8'950
+9‘050
 
 1.8.98
 
@@ -7077,9 +7183,9 @@ X
 
 1
 
-17'900
+18‘100
 
-8'950
+9‘050
 
 1.8.05
 
@@ -7101,13 +7207,35 @@ NW 1
 
 ---
 
+Zählweise nach HarmoS
+
+- Sportklasse (Niveau A, E, P; Standort
+Bäumlihof), Swiss Olympic Partner School
+
+B
+01
+
+C
+01
+
+Fremdsprachliches Schuljahr
+12. Partnersprachliches Schuljahr ZPS
+(Repetition letztes obligatorisches
+Schuljahr in einer anderen Landessprache
+an einer öffentlichen Volksschule)
+Nachholbildung
+Allgemeine Gewerbeschule Basel
+- Link zum Beruf (Nachholen
+Schulabschluss Sek. I mit staatlich
+anerkanntem Zertifikat; Niveau A oder E)
+
 1
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BS, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BS, gültig vom 1.8.2023 – 31.7.2024-
 
 Aufnehmender Kanton
 Angebote des Kantons Basel-Stadt
-BeitragsSchultypen/Schulen/Schulstufen
+Beitrags- Schultypen/Schulen/Schulstufen
 stufe
 Art. 7
 RSA 2009
@@ -7122,69 +7250,36 @@ Berufsvorbereitende Schuljahre,
 Integrationsangebote
 Zentrum für Brückenangebote
 Integratives Profil (früher IBK)
-- Intensiv-Integrationskurs, IIK (teilschulisches Angebot, ¼ des VZ-Tarifes)
+
+01
+02
+03
+04
+05
+
+- Intensiv-Integrationskurs, IIK (teilschulisches
+Angebot, ¼ des VZ-Tarifes)
 Schulisches Profil
 Kombiniertes Profil (inkl. Vorlehren;
 teilschulisches Angebot, ½ des VZ-Tarifes)
 Kombiniertes Profil Prima (mit intensiver
 heilpädagogischer Begleitung)
-Allgemeine Gewerbeschule Basel
-Vorkurse Chemie & Technologie, Elektro &
-Automation, Ernährung, Holz, Medizin,
-Metall Bau, Metall Mechanik
-(vollschulisches Angebot)
-
-01
-02
-03
-04
-05
-
-06
-
-B
-01
-02
-03
-04
-05
-06
-
-C
-01
-
-Maturitätsschulen
-Gymnasien, 10.-13. Schuljahr
-Wirtschaftsgymnasium
-Gymnasium Kirschgarten
-Gymnasium am Münsterplatz
-Gymnasium Leonhard
-Gymnasium Bäumlihof
-Gymnasium Bäumlihof, Sportklasse, Swiss
-Olympic Partner School
-Maturitätsschulen für Erwachsene
-Maturitätskurs für Berufstätige (MfB)
-am Gymnasium Kirschgarten (Ø 15 JWL)
 
 BASEL-STADT
+Schul- Kantonsjahre
+beitrag pro
+Schuljahr
+per 1.8.23
 
-Beschluss 12.4.2022
+Beschluss vom 30.3.2023
 
 Deklaration Zahlungsbereitschaft der Abkommenskantone gem.
 Codeliste NW EDK zur Bestimmung der Zahlungspflicht
 
-Schuljahre
-
-Kantonsbeitrag pro
-Schuljahr
-per 1.8.22
-
-Kantonsbeitrag pro
+KantonsIm RSA
+beitrag pro seit
 Semester
-per 1.8.22
-
-Im RSA
-seit
+per 1.8.23
 
 AG
 
@@ -7207,11 +7302,11 @@ ZH
 1-2
 1
 
-17'900
-4‘480
+18‘100
+4‘525
 
-8'950
-2‘240
+9‘050
+2‘260
 
 1.8.90
 1.8.92
@@ -7241,11 +7336,11 @@ SO 5
 1
 1
 
-17‘900
-8‘950
+18‘100
+9‘050
 
-8‘950
-4‘475
+9‘050
+4‘525
 
 1.8.21
 1.8.21
@@ -7272,9 +7367,9 @@ NW 1
 
 1
 
-17‘900
+18‘100
 
-8‘950
+9‘050
 
 1.8.21
 
@@ -7298,15 +7393,15 @@ SO 5
 
 1
 
-17‘900
+18‘100
 
-8‘950
+9‘050
 
 1.8.21
 
 ---
 
-NW 1
+BL 1
 
 ---
 
@@ -7329,19 +7424,19 @@ NW 1
 4
 4
 
-20'300
-20'300
-20'300
-20'300
-20'300
-22'300
+20'500
+20'500
+20'500
+20'500
+20'500
+22'500
 
-10'150
-10'150
-10'150
-10'150
-10'150
-11‘150
+10'250
+10'250
+10'250
+10'250
+10'250
+11‘250
 
 1.4.75
 1.4.75
@@ -7414,13 +7509,47 @@ X
 
 ZH 2
 
+Allgemeine Gewerbeschule Basel
+06
+
+Vorkurse Chemie & Technologie, Elektro &
+Automation, Ernährung, Holz, Medizin, Metall
+Bau, Metall Mechanik (vollschulisches Angebot)
+
+B
+
+Maturitätsschulen
+Gymnasien
+10. - 13. Schuljahr / 12. – 15. Schuljahr
+(Zählweise nach HarmoS)
+Wirtschaftsgymnasium
+Gymnasium Kirschgarten
+Gymnasium am Münsterplatz
+Gymnasium Leonhard
+Gymnasium Bäumlihof
+Gymnasium Bäumlihof, Sportklasse, Swiss
+Olympic Partner School
+
+01
+02
+03
+04
+05
+06
+C
+01
+
+Maturitätsschulen für Erwachsene
+Maturitätskurs für Berufstätige (MfB)
+am Gymnasium Kirschgarten (Ø 15 JWL)
+
 2
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BS, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BS, gültig vom 1.8.2023 – 31.7.2024-
 
 Aufnehmender Kanton
 Angebote des Kantons Basel-Stadt
-BeitragsSchultypen/Schulen/Schulstufen
+Beitrags- Schultypen/Schulen/Schulstufen
 stufe
 Art. 7
 RSA 2009
@@ -7436,36 +7565,22 @@ Fachmaturitätsschule Basel-Stadt (Fachmittelschulausweis), Fachrichtungen:
 - Gestaltung/Kunst
 
 BASEL-STADT
+Schul- Kantonsjahre
+beitrag pro
+Schuljahr
+per 1.8.23
+3
+
+18‘000
 
 Deklaration Zahlungsbereitschaft der Abkommenskantone gem.
 Codeliste NW EDK zur Bestimmung der Zahlungspflicht
 
-Schuljahre
-
-Kantonsbeitrag pro
-Schuljahr
-per 1.8.22
-
-Kantonsbeitrag pro
+KantonsIm RSA
+beitrag pro seit
 Semester
-per 1.8.22
-
-Im RSA
-seit
-
-3
-
-18‘100
-
-9‘050
-
-1.8.99
-
-- Musik/Theater
-- Kommunikation/Information
-02
-
-Beschluss 12.4.2022
+per 1.8.23
+9‘000
 
 AG
 
@@ -7551,6 +7666,14 @@ NW 1
 ---
 
 ---
+
+1.8.99
+
+- Musik/Theater
+- Kommunikation/Information
+02
+
+Beschluss vom 30.3.2023
 
 Fachmaturitätsmodule (Zusatzleistungen)
 Fachmaturitätsarbeit an Stammschule
@@ -7743,13 +7866,14 @@ SO 5
 -- Fachmaturitätsarbeit an Stammschule
 (3,5 WL x 600)
 
-1 AG und BL: Alle Schülerinnen und Schüler, die bis und mit Schuljahr 2021/22 in die FMS Basel eingetreten sind, dürfen auch die Fachmaturität an der FMS Basel absolvieren.
+1
 
+AG und BL: Alle Schülerinnen und Schüler, die bis und mit Schuljahr 2021/22 in die FMS Basel eingetreten sind, dürfen auch die Fachmaturität an der FMS Basel absolvieren.
 Die Kantone AG und BL übernimmen den Kantonsbeitrag für das Fachmaturitätsmodul (inkl. Repetierende).
 
 3
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BS, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BS, gültig vom 1.8.2023 – 31.7.2024-
 
 Aufnehmender Kanton
 Angebote des Kantons Basel-Stadt
@@ -7765,7 +7889,7 @@ BASEL-STADT
 Schul- Kantonsjahre
 beitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
 Vorbereitungen auf
 Hochschulstudiengänge
@@ -7779,20 +7903,18 @@ Universität am Gymnasium Kirschgarten
 Deklaration Zahlungsbereitschaft der Abkommenskantone gem.
 Codeliste NW EDK zur Bestimmung der Zahlungspflicht
 
-Kantonsbeitrag pro
+KantonsIm RSA
+beitrag pro seit
 Semester
-per 1.8.22
-
-Im RSA
-seit
-
-AG
-
-BL
+per 1.8.23
 
 4’100
 
 1.8.05
+
+AG
+
+BL
 
 NW 1
 
@@ -7856,9 +7978,9 @@ NW 1
 
 1
 
-20'300
+20'500
 
-10'150
+10'250
 
 1.8.80
 
@@ -7882,9 +8004,9 @@ NW 1
 
 1
 
-20'300
+20'500
 
-10'150
+10'250
 
 1.8.07
 
@@ -7952,7 +8074,7 @@ NW 1
 
 X
 
----
+NW 1
 
 ---
 
@@ -7962,7 +8084,7 @@ X
 
 01b
 
-Beschluss 12.4.2022
+Beschluss vom 30.3.2023
 
 (16 WL)
 
@@ -7985,13 +8107,17 @@ PreCollege Klassik, Jazz und Alte Musik
 Musikhochschule)
 (8 WL x 700)
 
-2 CHF 11'200 (16 WL x CHF 700) abzüglich CHF 3'000 Kursgeld
-3 BL: Zahlungsbereitschaft nur für Zubringer für die FH
-4 SO: Zahlungsbereitschaft nur für Zubringer für die FH
+2
+
+CHF 11'200 (16 WL x CHF 700) abzüglich CHF 3'000 Kursgeld
+BL: Zahlungsbereitschaft nur für Zubringer für die FH
+4
+SO: Zahlungsbereitschaft nur für Zubringer für die FH
+3
 
 4
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BS, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. BS, gültig vom 1.8.2023 – 31.7.2024-
 
 Aufnehmender Kanton
 Angebote des Kantons Basel-Stadt
@@ -8006,19 +8132,17 @@ BASEL-STADT
 Schul- Kantonsjahre
 beitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
-Beschluss 12.4.2022
+Beschluss vom 30.3.2023
 
 Deklaration Zahlungsbereitschaft der Abkommenskantone gem.
 Codeliste NW EDK zur Bestimmung der Zahlungspflicht
 
-Kantonsbeitrag pro
+KantonsIm RSA
+beitrag pro seit
 Semester
-per 1.8.22
-
-Im RSA
-seit
+per 1.8.23
 
 AG
 
@@ -8037,10 +8161,6 @@ SO
 VS
 
 ZH
-
-790
-
-1.8.09
 
 ---
 
@@ -8068,42 +8188,34 @@ Berufsfachschule Basel
 
 Frühe sprachliche Förderung Schwerpunkt Deutsch (Weiterbildung für
 Betreuungspersonen in Tagesheimen und
-Spielgruppen) (total 180 L, Ø 2,25WL x
-700); total 4 Sem., 1. Sem. = Einführungssemester
+Spielgruppen), total 4 Sem., 1. Sem. =
+Einführungssemester
+(Total 180 L, Ø 2,25WL x 700)
 
 2
 
 1'580
 
+790
+
+1.8.09
+
+i
+
+i
+
+In den RSA-Listen werden Schuljahre sowohl nach Zählweise HarmoS als auch nach Zählweise ohne Kindergarten gerechnet aufgeführt. Die Zäh lweise, die im Standortkanton gilt, ist fett markiert.
+
 5
 
-Beschluss der Abkommenskantone vom 12.4.2022
+Beschluss der Konferenz der Abkommenskantone vom 30.3.2023
+iAnhang II zum RSA 2009
 
-Anhang II zum RSA 2009
 Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009)
 zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Jura, Luzern, Solothurn, Wallis und Zürich
 
-Kanton Freiburg: Liste der beitragsberechtigten Schulen zum RSA 2009, gültig vom 1.8.2022 bis 31.7.2023
+Kanton Freiburg: Liste der beitragsberechtigten Schulen zum RSA 2009, gültig vom 1.8.2023 bis 31.7.2024
 Aufnehmender Kanton
-
-FREIBURG
-
-Angebote des Kantons Freiburg
-Beitragsstufe
-Art. 7
-RSA 2009
-
-Schultypen/Schulen/Schulstufen
-
-7.1 + 7.2
-7.1
-
-Volksschule
-Kindergarten
-
-01
-02
-03
 
 Deklaration Zahlungsbereitschaft der Abkommenskantone
 gem. Codeliste NW EDK zur Bestimmung der Zahlungspflicht
@@ -8118,15 +8230,33 @@ SO
 VS
 ZH
 
-Schuljahre
+FREIBURG
 
-Kantonsbeitrag pro
+Angebote des Kantons Freiburg
+Beitragsstufe
+Art. 7
+RSA 2009
+
+Schultypen/Schulen/Schulstufen
+
+Schul- Kantonsjahre
+beitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
-Kantonsbeitrag pro
+Kantonsbeitrag pro seit
 Semester
-per 1.8.22
+per 1.8.23
+
+7.1 + 7.2
+7.1
+
+Volksschule
+Kindergarten
+
+01
+02
+03
 
 Jaun
 Ueberstorf
@@ -8136,13 +8266,13 @@ Region Murten: Kindergarten Jeuss
 2
 2
 
-10'600
-10'600
-10'600
+11’400
+11’400
+11’400
 
-5'300
-5'300
-5'300
+5’700
+5’700
+5’700
 
 1.8.90
 1.8.89
@@ -8163,11 +8293,11 @@ Region Murten 1)
 2
 2
 
-10'600
-10'600
+11’400
+11’400
 
-5'300
-5'300
+5’700
+5’700
 
 1.8.75
 1.8.75
@@ -8198,13 +8328,13 @@ Region Murten 1)
 6
 6
 
-13'700
-13'700
-13'700
+14‘600
+14‘600
+14‘600
 
-6'850
-6'850
-6'850
+7‘300
+7‘300
+7‘300
 
 1.8.12
 1.8.75
@@ -8225,11 +8355,11 @@ Ueberstorf
 6
 6
 
-13'700
-13'700
+14‘600
+14‘600
 
-6'850
-6'850
+7‘300
+7‘300
 
 1.8.75
 1.8.15
@@ -8254,11 +8384,11 @@ Kerzers-Fräschels
 6
 6
 
-20'600
-20'600
+21‘900
+21‘900
 
-10'300
-10'300
+10‘950
+10‘950
 
 1.8.12
 1.8.75
@@ -8277,9 +8407,9 @@ Region Murten 1)
 
 6
 
-20'600
+21‘900
 
-10'300
+10‘950
 
 1.8.75
 
@@ -8288,8 +8418,6 @@ Region Murten 1)
 ---
 
 -------
-
-seit
 
 BE 2a
 NW 1
@@ -8387,22 +8515,21 @@ NW 1
 BE 4b/
 
 NW 1
-
-04
-
 Plaffeien
 6
-20'600
+21‘900
 Ueberstorf
 6
-20'600
+21‘900
 1)
 KG und PS Region Murten: gilt nur für die deutschsprachige Abteilung
 
+04
+
 05
 
-10'300
-10'300
+10‘950
+10‘950
 
 1.8.75
 1.8.15
@@ -8413,14 +8540,27 @@ KG und PS Region Murten: gilt nur für die deutschsprachige Abteilung
 
 1
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. FR, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. FR, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
+
+Deklaration Zahlungsbereitschaft der Abkommenskantone
+gem. Codeliste NW EDK zur Bestimmung der Zahlungspflicht
+Im RSA
+JU
+AG
+BL
+BS
+BE
+LU
+SO
+VS
+ZH
 
 FREIBURG
 
 Angebote des Kantons Freiburg
-BeitragsSchultypen/Schulen/Schulstufen
+Beitrags- Schultypen/Schulen/Schulstufen
 stufe
 Art. 7
 RSA 2009
@@ -8444,36 +8584,22 @@ OS Plaffeien
 03
 04
 
-Beschluss 12.4.2022
-
-Deklaration Zahlungsbereitschaft der Abkommenskantone
-gem. Codeliste NW EDK zur Bestimmung der Zahlungspflicht
-Im RSA
-JU
-AG
-BL
-BS
-BE
-LU
-SO
-VS
-ZH
-
-Schuljahre
-
-Kantonsbeitrag pro
+Schul- Kantonsjahre
+beitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
-Kantonsbeitrag pro
+Beschluss vom 30.3.2023
+
+Kantonsbeitrag pro seit
 Semester
-per 1.8.22
+per 1.8.23
 
 3
 
-17'900
+18’100
 
-8'950
+9’050
 
 1.8.21
 
@@ -8499,13 +8625,13 @@ NW 1
 3
 3
 
-17'900
-17'900
-17'900
+18’100
+18’100
+18’100
 
-8'950
-8'950
-8'950
+9’050
+9’050
+9’050
 
 1.8.75
 1.8.75
@@ -8532,8 +8658,6 @@ NW 1
 
 -------
 
-seit
-
 3)
 
 05
@@ -8555,6 +8679,7 @@ C
 
 Angebote für besondere Klassen
 
+01
 02
 03
 04
@@ -8566,17 +8691,11 @@ OS Kerzers
 OSRM Murten 2)
 OS Plaffeien
 
-05
-
-OS Wünnewil
-
-01
-
 3
 
-17'900
+18’100
 
-8'950
+9’050
 
 1.8.05
 
@@ -8600,9 +8719,9 @@ NW 1
 
 1
 
-17'900
+18’100
 
-8'950
+9’050
 
 1.8.99
 
@@ -8626,9 +8745,9 @@ X
 
 3
 
-26'900
+27’100
 
-13'450
+13’550
 
 1.8.21
 
@@ -8654,13 +8773,13 @@ NW 1
 3
 3
 
-26'900
-26'900
-26'900
+27’100
+27’100
+27’100
 
-13'450
-13'450
-13'450
+13'550
+13'550
+13'550
 
 1.8.75
 1.8.75
@@ -8687,11 +8806,29 @@ NW 1
 
 -------
 
+---
+
+---
+
+---
+
+---
+
+---
+
+3)
+
+05
+2)
+3)
+
+OS Wünnewil
+
 3
 
-26'900
+27’100
 
-13'450
+13'550
 
 1.8.15
 
@@ -8703,21 +8840,6 @@ NW 1
 
 NW 1
 
----
-
----
-
----
-
----
-
----
-
-3)
-
-2)
-3)
-
 OSRM (Orientierungsschule Region Murten): gilt nur für die deutschsprachige Abteilung
 Die Schüler der Sekundarstufe I aus der Gemeinde Guggisberg können mit dem Code BE 1 wie bisher die OS Plaffeien ohne Kostengutsprache besuchen.
 Die Schüler der Sekundarstufe I aus den Gemeinden Rüschegg und Schwarzenburg benötigen für den Besuch der OS Plaffeien gem. Code NW EDK 1
@@ -8725,14 +8847,27 @@ wie bisher eine Kostengutsprache des AKVB.
 
 2
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. FR, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. FR, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
+
+Deklaration Zahlungsbereitschaft der Abkommenskantone
+gem. Codeliste NW EDK zur Bestimmung der Zahlungspflicht
+Im RSA
+JU
+AG
+BL
+BS
+BE
+LU
+SO
+VS
+ZH
 
 FREIBURG
 
 Angebote des Kantons Freiburg
-BeitragsSchultypen/Schulen/Schulstufen
+Beitrags- Schultypen/Schulen/Schulstufen
 stufe
 Art. 7
 RSA 2009
@@ -8792,44 +8927,31 @@ Rechnung)
 03
 04
 
-Beschluss 12.4.2022
-
-Deklaration Zahlungsbereitschaft der Abkommenskantone
-gem. Codeliste NW EDK zur Bestimmung der Zahlungspflicht
-Im RSA
-JU
-AG
-BL
-BS
-BE
-LU
-SO
-VS
-ZH
+Beschluss vom 30.3.2023
 
 Schuljahre
 
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
-Kantonsbeitrag pro
+Kantonsbeitrag pro seit
 Semester
-per 1.8.22
+per 1.8.23
 
 3
 
-19‘700
+19‘900
 
-9‘850
+9‘950
 
 1.8.10
 
 1
 
-17’900
+18’100
 
-8'950
+9’050
 
 1.8.99
 
@@ -8839,13 +8961,13 @@ per 1.8.22
 4
 4
 
-20‘300
-20‘300
-20‘300
+20‘500
+20‘500
+20‘500
 
-10‘150
-10‘150
-10‘150
+10‘250
+10‘250
+10‘250
 
 1.8.75
 1.8.75
@@ -8857,9 +8979,9 @@ per 1.8.22
 
 3
 
-18'100
+18'000
 
-9‘050
+9‘000
 
 1.8.75
 
@@ -8883,13 +9005,13 @@ per 1.8.22
 
 2‘100
 
-seit
+NW 1 NW 1 NW 1 NW 1
 
-NW 1 NW 1 NW 1
-
-NW 1
+NW 1 NW 1
 
 ---
+
+NW 1 NW 1
 
 ---
 
@@ -8996,21 +9118,30 @@ BE 3
 ---
 
 ---
-
-NW 1 NW 1
-
-NW 1 NW 1
 
 3
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. FR, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. FR, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
+
+Deklaration Zahlungsbereitschaft der Abkommenskantone
+gem. Codeliste NW EDK zur Bestimmung der Zahlungspflicht
+Im RSA
+JU
+AG
+BL
+BS
+BE
+LU
+SO
+VS
+ZH
 
 FREIBURG
 
 Angebote des Kantons Freiburg
-BeitragsSchultypen/Schulen/Schulstufen
+Beitrags- Schultypen/Schulen/Schulstufen
 stufe
 Art. 7
 RSA 2009
@@ -9052,56 +9183,41 @@ Angebot sowohl in französischer als auch in
 deutscher Sprache
 (23 JWL x 700 = 16‘100 /SJ)
 
-Beschluss 12.4.2022
+4)
 
-Deklaration Zahlungsbereitschaft der Abkommenskantone
-gem. Codeliste NW EDK zur Bestimmung der Zahlungspflicht
-Im RSA
-JU
-AG
-BL
-BS
-BE
-LU
-SO
-VS
-ZH
+Beschluss vom 30.3.2023
 
 Schuljahre
 
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
-Kantonsbeitrag pro
+Kantonsbeitrag pro seit
 Semester
-per 1.8.22
+per 1.8.23
 
 4
 
-22‘300
+22‘500
 
-11‘150
+11‘250
 
 1.8.10
 
-NW 1 NW 1 NW 1
-
-NW 1
+NW 1 NW 1 NW 1 NW 1
 
 ---
 
 3
 
-19‘900
+19‘800
 
-9‘950
+9‘900
 
 1.8.10
 
-NW 1 NW 1 NW 1
-
-NW 1
+NW 1 NW 1 NW 1 NW 1
 
 ---
 
@@ -9122,8 +9238,6 @@ NW 1
 ---
 
 ---
-
-seit
 
 X
 
@@ -9171,23 +9285,23 @@ NW 1
 
 4)
 
-4) nur für französische Klassen
+nur für französische Klassen
 
 4
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. FR, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. FR, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
 FREIBURG
 
 Angebote des Kantons Freiburg
-BeitragsSchultypen/Schulen/Schulstufen
+Beitrags- Schultypen/Schulen/Schulstufen
 stufe
 Art. 7
 RSA 2009
-02
 Zusatzmodule Gesundheit (in deutscher
+02
 Sprache)
 Für Inhaber/innen einer eidgenössischen
 Maturität oder einer nicht-bereichsspezifischen
@@ -9216,35 +9330,11 @@ Musik jazz TZ, 4.3 Lektionen pro Woche
 04
 05
 
+i
+
 Schuljahre
 
-1
-
-Kantonsbeitrag pro
-Schuljahr
-per 1.8.22
-10‘800
-
-Kantonsbeitrag pro
-Semester
-per 1.8.22
-5‘400
-
-4
-4
-1
-
-700/JWL
-700/JWL
-700/JWL
-
-4
-4
-
-700/JWL
-700/JWL
-
-Beschluss 12.4.2022
+Beschluss vom 30.3.2023
 
 Deklaration Zahlungsbereitschaft der Abkommenskantone
 gem. Codeliste NW EDK zur Bestimmung der Zahlungspflicht
@@ -9258,9 +9348,40 @@ LU
 SO
 VS
 ZH
-seit
 
+1
+
+Kantonsbeitrag pro
+Schuljahr
+per 1.8.23
+10‘800
+
+Kantonsbeitrag pro seit
+Semester
+per 1.8.23
+5‘400
 1.8.14
+
+4
+4
+1
+
+700/JWL
+700/JWL
+700/JWL
+
+350/SWL
+350/SWL
+350/SWL
+
+4
+4
+
+700/JWL
+700/JWL
+
+350/SWL
+350/SWL
 
 NW 1
 
@@ -9280,10 +9401,6 @@ LU 2
 
 ---
 
-350/SWL
-350/SWL
-350/SWL
-
 1.8.09
 1.8.09
 1.8.09
@@ -9312,9 +9429,6 @@ NW 1
 
 -------
 
-350/SWL
-350/SWL
-
 1.8.09
 1.8.09
 
@@ -9338,23 +9452,27 @@ NW 1
 -----
 
 -----
+
+In den RSA-Listen werden Schuljahre sowohl nach Zählweise HarmoS als auch nach der Zählweise ohne Kindergarten gerechnet aufgeführt. Die Zählweise, die im Standortkanton gilt, ist fett markiert.
+
+Dans les listes RSA, les années scolaires sont indiquées aussi bien selon le mode de comptage HarmoS que selon le mode comptage sans école enfantine. Le mode de comptage en vigueur dans le canton d’implantation
+est indiqué en gras.
 
 5
 
-Beschluss der Abkommenskantone vom 12.4.2022
+Beschluss der Konferenz der Abkommenskantone vom 30.3.2023
 
 Anhang II zum RSA 2009
 Regionales Schulabkommen für die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009)
 zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Jura, Luzern, Solothurn, Wallis und Zürich
 
-Kanton Jura: Liste der beitragsberechtigten Schulen zum RSA 2009, gültig vom 1.8.2022 bis am 31.7.2023
+Kanton Jura: Liste der beitragsberechtigten Schulen zum RSA 2009, gültig vom 1.8.2023 bis am 31.7.2024
 Aufnehmender Kanton
 Angebote des Kantons Jura
-Beitragsstufe
+BeitragsSchultypen/Schulen/Schulstufen
+stufe
 Art. 7
 RSA 2009
-
-Schultypen/Schulen/Schulstufen
 
 7.1+7.2
 
@@ -9420,12 +9538,12 @@ Schuljahre
 
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
 KantonsIm RSA
 beitrag pro seit
 Semester
-per 1.8.22
+per 1.8.23
 
 AG
 
@@ -9447,9 +9565,9 @@ ZH
 
 2
 
-10‘600
+11‘400
 
-5‘300
+5‘700
 
 1.8.10
 
@@ -9476,15 +9594,15 @@ BE 7
 1
 6
 
-13‘700
-20‘600
-20‘600
-13‘700
+14‘600
+21‘900
+21‘900
+14‘600
 
-6‘850
-10‘300
-10‘300
-6‘850
+7‘300
+10‘950
+10‘950
+7‘300
 
 1.8.10
 1.8.10
@@ -9523,27 +9641,27 @@ BE 7
 3
 3
 
-17'900
-17'900
-17'900
-17'900
-17'900
-17'900
-17'900
-17'900
-17'900
-26‘900
+18‘100
+18‘100
+18‘100
+18‘100
+18‘100
+18‘100
+18‘100
+18‘100
+18‘100
+27‘100
 
-8'950
-8'950
-8'950
-8'950
-8'950
-8'950
-8'950
-8'950
-8'950
-13‘450
+9‘050
+9‘050
+9‘050
+9‘050
+9‘050
+9‘050
+9‘050
+9‘050
+9‘050
+13‘550
 
 1.8.10
 1.8.10
@@ -9635,21 +9753,21 @@ gem. Codeliste NW EDK zur Bestimmung der Zahlungspflicht
 JURA
 Schuljahre
 
-1
+Beschluss vom 30.3.2023
 
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
-17'900
+per 1.8.23
+18‘100
 
-Beschluss 12.4.2022
+Kantonsbeitrag pro
+Semester
+per 1.8.23
+9‘050
 
-KantonsIm
-beitrag pro RSA
-Semester seit
-per 1.8.22
-8'950
-1.8.10
+Im
+RSA
+seit
 
 AG
 
@@ -9669,7 +9787,7 @@ VS
 
 ZH
 
-NW 1
+1.8.10 NW 1
 
 BL 1
 
@@ -9690,13 +9808,11 @@ X
 Durée
 variable
 
-17'900
+18‘100
 
-8'950
+9‘050
 
 1.8.10
-
----
 
 ---
 
@@ -9719,22 +9835,20 @@ BE 7
 1-3
 1-3
 
-19‘700
-19‘700
-19‘700
-19‘700
+19‘900
+19‘900
+19‘900
+19‘900
 
-9'850
-9'850
-9'850
-9'850
+9'950
+9'950
+9'950
+9'950
 
 1.8.10
+--1.8.10
+--1.8.10 NW 1
 1.8.10
-1.8.10
-1.8.10
-
-----NW 1
 ---
 
 NW 1
@@ -9768,9 +9882,9 @@ NW 1
 
 1
 
-17'900
+18‘100
 
-8'950
+9‘050
 
 1.8.10
 
@@ -9795,11 +9909,11 @@ NW 1
 3
 2
 
-20’300
-20’300
+20’500
+20’500
 
-10’150
-10’150
+10’250
+10’250
 
 1.8.10
 1.8.12
@@ -9828,9 +9942,9 @@ X
 
 3
 
-18'100
+18'000
 
-9’050
+9’000
 
 1.8.10
 
@@ -9852,12 +9966,18 @@ NW 1
 
 ---
 
+1
+
+---
+
 Cycle de transition
 23
 
 Option Orientation, Delémont
 
-Gymnase, degré 12 à 14
+Gymnase
+degré 10 à 12 / 12 à 14 (comptage
+HarmoS)
 24
 25
 
@@ -9866,20 +9986,26 @@ Division lycéenne du CEJEF, Porrentruy:
 3e et 4e années de la filière gymnasiale bilingue BL-JU, degrés 13 et 14
 
 Ecole de culture générale
-degré 12 à 14
+degré 10 à 12 / 12 à 14 (comptage
+HarmoS)
 26
 
 Division Santé-social-Arts du CEJEF, Delémont
 
+i
+
+Dans les listes RSA, les années scolaires sont indiquées aussi bien selon le mode de comptage HarmoS que selon le mode compta ge sans école enfantine. Le mode de comptage en vigueur dans le canton d’implantation
+est indiqué en gras.
+
 2
 
-Beschluss der Abkommenskantone vom 12.4.2022
+Beschluss der Konferenz der Abkommenskantone vom 30.3.2023
 
 Anhang II zum RSA 2009
 Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009)
 zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Jura, Luzern, Solothurn, Wallis und Zürich
 
-Kanton Luzern: Liste der beitragsberechtigten Schulen zum RSA 2009, gültig vom 1.8.2022 bis 31.7.2023
+Kanton Luzern: Liste der beitragsberechtigten Schulen zum RSA 2009, gültig vom 1.8.2023 bis 31.7.2024
 Aufnehmender Kanton
 
 LUZERN
@@ -9937,17 +10063,17 @@ B
 
 Angebote für Besonders Begabte
 Gemeinde Kriens
-- Sportklassen (7. - 9. Schuljahr, Sekundarschule
+- Sportklassen (7. - 9. Schuljahr / 9. – 11. Schuljahr
 
 Schuljahre
 
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
 Kantonsbeitrag pro
 Semester
-per 1.8.22
+per 1.8.23
 
 Im RSA
 seit
@@ -9973,11 +10099,11 @@ ZH
 2
 2
 
-10‘600
-10‘600
+11‘400
+11‘400
 
-5‘300
-5‘300
+5‘700
+5‘700
 
 1.8.02
 1.8.02
@@ -10005,13 +10131,13 @@ AG 8
 6
 6
 
-13‘700
-13‘700
-13‘700
+14‘600
+14'600
+14'600'
 
-6‘850
-6‘850
-6‘850
+7‘300
+7'300
+7'300
 
 1.8.07
 1.8.02
@@ -10041,13 +10167,13 @@ NW 1
 3
 3
 
-17'900
-17'900
-17'900
+18‘100
+18‘100
+18‘100
 
-8'950
-8'950
-8'950
+9‘050
+9‘050
+9‘050
 
 1.8.09
 1.8.05
@@ -10076,9 +10202,9 @@ AG 7
 
 1-3
 
-19‘700
+19‘900
 
-9'850
+9'950
 
 1.8.06
 
@@ -10100,11 +10226,12 @@ NW 1
 
 ZH 1
 
-Niveau A/B/C)
+Zählweise nach HarmoS), Sekundarschule Niveau
+A/B/C)
 
 1
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. LU, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. LU, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
@@ -10119,24 +10246,26 @@ Art. 7
 RSA 2009
 
 02
+
 03
 
 SEKplus Region Entlebuch
 7. – 9. Schuljahr
+(9. – 11. Schuljahr, Zählweise nach HarmoS)
 Kantonsschule Schüpfheim
 Gymnasium Plus
 
-Beschluss 12.4.2022
+Beschluss vom 30.3.2023
 
 Schuljahre
 
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
 Kantonsbeitrag pro
 Semester
-per 1.8.22
+per 1.8.23
 
 Im RSA
 seit
@@ -10161,9 +10290,9 @@ ZH
 
 1–3
 
-19'700
+19‘900
 
-9'850
+9'950
 
 1.8.12
 
@@ -10187,9 +10316,9 @@ NW 1
 
 1
 
-19'700
+19‘900
 
-9'850
+9'950
 
 1.8.02
 
@@ -10213,9 +10342,9 @@ NW 1
 
 1
 
-19'700
+19‘900
 
-9'850
+9'950
 
 1.8.04
 
@@ -10239,9 +10368,9 @@ NW 1
 
 3
 
-19'700
+19‘900
 
-9'850
+9'950
 
 1.8.09
 
@@ -10265,9 +10394,9 @@ NW 1
 
 1
 
-17'900
+18‘100
 
-8'950
+9‘050
 
 1.8.98
 
@@ -10323,27 +10452,27 @@ NW 1
 
 -----
 
--------
+-----
 
--------
+-----
 
 NW 1
 NW 1
-NW 1
 
--------
+-----
 
--------
+-----
 
--------
+-----
 
--------
+-----
 
--------
+-----
 
 separat geführter 5-jähriger Maturitätslehrgang für
 sportliche und musisch Begabte (Eintritt ab 8. oder 9.
 Schuljahr) 9. Schuljahr
+(11. Schuljahr, Zählweise nach HarmoS)
 
 04
 
@@ -10352,6 +10481,7 @@ Sport- und Musikklasse
 separat geführter 5-jähriger Maturitätslehrgang für
 Sport- und Musikbegabte (Eintritt ab 8. od. 9. Schuljahr)
 9. Schuljahr
+(11. Schuljahr, Zählweise nach HarmoS)
 
 05
 
@@ -10360,36 +10490,37 @@ Kantonsschule Beromünster
 hochbegabter Gymnasiastinnen und Gymnasiasten in
 Ergänzung zum ordentlichen Unterricht (UG 4 Semester, Maturitätslehrgang 8 Semester)
 7. – 9. Schuljahr
+(9. - 11. Schuljahr, Zählweise nach HarmoS)
 
 C
 01
 
-D
-
 Fremdsprachliches Schuljahr
 Alle Luzerner Gemeinden
-(Repetition letztes obligatorisches Schuljahr
-in einer anderen Landessprache an einer öffentlichen Volksschule oder Kantonsschule
-[Gymnasium])
-Gymnasialer Unterricht
-(innerhalb der Schulpflicht, 7. – 9. Schuljahr)
+(Repetition letztes obligatorisches Schuljahr in einer anderen Landessprache an einer öffentlichen Volksschule
+oder Kantonsschule [Gymnasium])
 
-Langzeitgymnasien
+D
+
+Gymnasialer Unterricht
+(innerhalb der Schulpflicht, 7. – 9. Schuljahr
+(9. - 11. Schuljahr, Zählweise nach HarmoS)
 
 01
 02
 
+Langzeitgymnasien
 Kantonsschule Beromünster
 Kantonsschule Seetal, Baldegg
 
 3
 3
 
-17'900
-17'900
+18‘100
+18‘100
 
-8'950
-8'950
+9‘050
+9‘050
 
 1.8.93
 1.8.01
@@ -10403,11 +10534,11 @@ Kantonsschule Alpenquai, Luzern
 3
 1
 
-17'900
-17'900
+18‘100
+18‘100
 
-8'950
-8'950
+9‘050
+9‘050
 
 1.8.93
 1.8.07
@@ -10420,35 +10551,29 @@ AG 8
 
 3
 3
-3
 
-17'900
-17'900
-17'900
+18‘100
+18‘100
 
-8'950
-8'950
-8'950
+9‘050
+9‘050
 
 1.8.93
 1.8.93
-1.8.96
 
--------
+-----
 
 Zweisprachige Maturität (Englisch), ab 3. Klasse
 
 05
 06
-07
 
 Kantonsschule Reussbühl, Luzern
 Kantonsschule Sursee
-Kantonsschule Willisau
 
 2
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. LU, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. LU, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
@@ -10462,17 +10587,22 @@ Beitragsstufe
 Art. 7
 RSA 2009
 
-Beschluss 12.4.2022
+07
+
+Kantonsschule Willisau
+Kurzzeitgymnasien
+
+Beschluss vom 30.3.2023
 
 Schuljahre
 
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
 Kantonsbeitrag pro
 Semester
-per 1.8.22
+per 1.8.23
 
 Im RSA
 seit
@@ -10495,6 +10625,32 @@ VS
 
 ZH
 
+3
+
+18‘100
+
+9‘050
+
+1.8.96
+
+---
+
+---
+
+---
+
+NW 1
+
+---
+
+---
+
+---
+
+---
+
+---
+
 -----
 
 -----
@@ -10531,22 +10687,22 @@ NW 1
 
 ---------
 
-Kurzzeitgymnasien (Eintritt ab 8. od. 9. Schuljahr)
+Eintritt ab 8. od. 9. Schuljahr (10. od. 11. Schuljahr. Zählweise nach HarmoS)
 
 08
 09
 
 Gymnasium St. Klemens, Ebikon (9. Schuljahr)
-Kantonsschule Seetal, Baldegg (9. Schuljahr)
+Kantonsschule Seetal, Baldegg (9.Schuljahr)
 
 1
 1
 
-17'900
-17'900
+18‘100
+18‘100
 
-8'950
-8'950
+9‘050
+9‘050
 
 1.8.99
 1.8.99
@@ -10559,22 +10715,22 @@ Kantonsschule Seetal, Baldegg (9. Schuljahr)
 Kantonsschule Musegg, Luzern (9. Schuljahr)
 Kantonsschule Schüpfheim (9. Schuljahr)
 Kantonsschule Sursee (9. Schuljahr)
-Kantonsschule Reussbühl Luzern,(9. Schul-
+Kantonsschule Reussbühl Luzern, (9. Schul-
 
 1
 1
 1
 1
 
-17'900
-17'900
-17'900
-17'900
+18‘100
+18‘100
+18‘100
+18‘100
 
-8'950
-8'950
-8'950
-8'950
+9‘050
+9‘050
+9‘050
+9‘050
 
 1.8.99
 1.8.01
@@ -10587,9 +10743,9 @@ AG 8
 
 1
 
-17'900
+18‘100
 
-8'950
+9‘050
 
 1.8.02
 
@@ -10653,14 +10809,12 @@ Kantonsschule Willisau (9. Schuljahr)
 7.3
 
 Sekundarstufe II
-Allgemein bildende Schulen
 
 A
-01
-B
 
 Maturitätsschulen
-Langzeitgymnasien (10. – 12. Schuljahr)
+Langzeitgymnasien
+10. – 12. Schuljahr ( 12. – 14. Schuljahr. Zählweise nach HarmoS)
 
 01
 02
@@ -10671,11 +10825,11 @@ Kantonsschule Seetal, Baldegg
 3
 3
 
-20'300
-20'300
+20'500
+20'500
 
-10'150
-10'150
+10'250
+10'250
 
 1.8.93
 1.8.01
@@ -10686,9 +10840,9 @@ Kantonsschule Alpenquai, Luzern
 
 3
 
-20'300
+20'500
 
-10'150
+10'250
 
 1.8.93
 
@@ -10701,9 +10855,9 @@ AG 8
 
 Kantonsschule Alpenquai, Luzern
 
-20'300
+20'500
 
-10'150
+10'250
 
 1.8.07
 
@@ -10725,13 +10879,13 @@ Kantonsschule Alpenquai, Luzern
 
 NW 1
 
-20'300
-20'300
-20'300
+20'500
+20'500
+20'500
 
-10'150
-10'150
-10'150
+10'250
+10'250
+10'250
 
 1.8.02
 1.8.93
@@ -10774,7 +10928,7 @@ Kantonsschule Willisau
 
 3
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. LU, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. LU, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
@@ -10790,15 +10944,15 @@ RSA 2009
 
 Schuljahre
 
-Beschluss 12.4.2022
-
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
+
+Beschluss vom 30.3.2023
 
 Kantonsbeitrag pro
 Semester
-per 1.8.22
+per 1.8.23
 
 Im RSA
 seit
@@ -10858,8 +11012,9 @@ NW 1
 
 -----------
 
-Kurzzeitgymnasien (Eintritt ab 8. oder ab 9. Schuljahr:
-10. – 12./13. Schuljahr)
+Kurzzeitgymnasien
+Eintritt ab 8. oder ab 9. Schuljahr:
+10. – 12./13. Schuljahr i (12. – 14./15. Schuljahr.Zählweise nach HarmoS)
 
 08
 09
@@ -10870,11 +11025,11 @@ Kantonsschule Seetal, Baldegg
 3-4
 3-4
 
-20'300
-20'300
+20'500
+20'500
 
-10'150
-10'150
+10'250
+10'250
 
 1.8.99
 1.8.99
@@ -10895,7 +11050,7 @@ Kantonsschule Willisau
 Maturitätsschule für Erwachsene (TZ)
 Maturitätsschule für Erwachsene, Reussbühl
 Luzern, (TZ 13 JWL à 700 = 9'100)
-Fachmittelschulen (mit Fachausweis oder Maturi-
+Fachmittelschulen
 
 3-4
 3-4
@@ -10903,17 +11058,17 @@ Fachmittelschulen (mit Fachausweis oder Maturi-
 3-4
 3-4
 
-20'300
-20'300
-20'300
-20'300
-20'300
+20'500
+20'500
+20'500
+20'500
+20'500
 
-10'150
-10'150
-10'150
-10'150
-10'150
+10'250
+10'250
+10'250
+10'250
+10'250
 
 1.8.99
 1.8.01
@@ -10955,11 +11110,11 @@ ZH 2
 3
 0.5
 
-18'100
-18'100
+18'000
+18'000
 
-9'050
-9'050
+9'000
+9'000
 7‘200
 
 1.8.93
@@ -10986,9 +11141,9 @@ ZH 2
 3
 0.5
 
-18'100
+18'000
 
-9'050
+9'000
 7‘200
 
 1.8.96
@@ -11014,9 +11169,9 @@ ZH 2
 3
 0.5
 
-18'100
+18'000
 
-9'050
+9'000
 7‘200
 
 1.8.05
@@ -11044,10 +11199,10 @@ AG 3/8
 3
 1
 
-18'100
+18'000
 14‘400
 
-9'050
+9'000
 7‘200
 
 1.8.05
@@ -11074,7 +11229,7 @@ NW 1
 
 D
 
-tät)
+(mit Fachausweis oder Maturität)
 
 01
 
@@ -11104,7 +11259,7 @@ Fachmaturität Musik
 
 4
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. LU, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. LU, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
@@ -11125,17 +11280,17 @@ Vorbereitungen auf Hochschulstudiengänge
 Maturitätsschule für Erwachsene Reussbühl, Luzern
 Passerelle Berufsmatura - universitäre Hochschule, Vorbereitungslehrgang
 
-Beschluss 12.4.2022
+Beschluss vom 30.3.2023
 
 Schuljahre
 
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
 Kantonsbeitrag pro
 Semester
-per 1.8.22
+per 1.8.23
 
 Im RSA
 seit
@@ -11181,6 +11336,32 @@ NW 1
 NW 1
 
 NW 1
+
+---
+
+1
+
+9'800
+
+4'900
+
+1.8.2023
+
+NW 1
+
+---
+
+---
+
+NW 1
+
+---
+
+---
+
+---
+
+---
 
 ---
 
@@ -11348,7 +11529,12 @@ NW 1
 
 02
 
+Passerelle Fachmatura - universitäre Hochschule, Vorbereitungslehrgang
+(TZ 14 JWL à Fr. 700 = 9'800)
+
 03
+
+04
 
 Pädagogische Hochschule Luzern
 Vorbereitungskurs auf die Aufnahmeprüfung
@@ -11365,22 +11551,22 @@ auf das Studium Sekundarstufe I)
 Jahreskurs Vollzeit: 2 Sem. à 7'700
 Semesterkurs Vollzeit: 1 Sem. à 15‘400
 
-04
+05
 
 Hochschule Luzern, Design & Kunst
 Vorkurs für gestalterische Berufe
 (Vorbereitung auf Hochschulstudiengänge)
 (Vollzeitausbildung, 23 JWL à 700 = 16‘100)
 
-05
+06
 
 Vorkurs für gestalterische Berufe
 (Vorbereitung auf Hochschulstudiengänge)
 (Teilzeitausbildung, 14 JWL à 700 = 9‘800)
 
-06
+07
 
-Hochschule Luzern, Musik
+Hochschule Luzern, Musik - Pre-College
 Vorstudium (Vorbereitung auf Hochschulstudiengänge)
 (VZ 16 JWL à 700 = 11'200)
 Vorkurs (Vorbereitung auf Hochschulstudiengänge)
@@ -11388,7 +11574,7 @@ Vorkurs (Vorbereitung auf Hochschulstudiengänge)
 
 5
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. LU, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. LU, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
@@ -11409,17 +11595,17 @@ Angebote für Besonders Begabte
 Kantonsschule Schüpfheim
 Gymnasium Plus
 
-Beschluss 12.4.2022
+Beschluss vom 30.3.2023
 
 Schuljahre
 
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
 Kantonsbeitrag pro
 Semester
-per 1.8.22
+per 1.8.23
 
 Im RSA
 seit
@@ -11444,9 +11630,9 @@ ZH
 
 4-5
 
-17‘840
+18‘000
 
-8‘920
+9‘000
 
 1.8.02
 
@@ -11470,9 +11656,9 @@ NW 1
 
 4-5
 
-17‘840
+18‘000
 
-8‘920
+9‘000
 
 1.8.04
 
@@ -11496,9 +11682,9 @@ NW 1
 
 3
 
-22‘300
+22‘500
 
-11‘150
+11‘250
 
 1.8.09
 
@@ -11585,7 +11771,7 @@ X
 ---
 
 separat geführter 5-jähriger Maturitätslehrgang für sportlich und musisch Begabte (Eintritt ab 8. od. 9. Schuljahr)
-(Tarif 22‘300.- x 4 SJ = 89‘200.- : 5 SJ = 17‘840.-)
+(Tarif 22‘500.- x 4 SJ = 90‘000.- : 5 SJ = 18‘000.-)
 
 02
 
@@ -11593,7 +11779,7 @@ Kantonsschule Luzern
 Sport- und Musikklasse
 separat geführter 5-jähriger Maturitätslehrgang für
 Sport- und Musikbegabte (Eintritt ab 8. od. 9. Schuljahr)
-(Tarif 22‘300.- x 4 SJ = 89‘200.- : 5 SJ = 17‘840.-)
+(Tarif 22‘500.- x 4 SJ = 90‘000.- : 5 SJ = 18‘000.-)
 
 03
 
@@ -11635,15 +11821,19 @@ Fotografie
 
 (TZ 7 JWL à 700 =4'900)
 
+i
+
+In den RSA-Listen werden Schuljahre sowohl nach Zählweise HarmoS als auch nach Zählweise ohne Kindergarten gerechnet aufgeführt. Die Zäh lweise, die im Standortkanton gilt, ist fett markiert.
+
 6
 
-Beschluss der Abkommenskantone vom 12.4.2022
+Beschluss der Konferenz der Abkommenskantone vom 30.3.2023
 
 Anhang II zum RSA 2009
 Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009) zwischen
 den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Jura, Luzern, Solothurn, Wallis und Zürich
 
-Kanton Solothurn: Liste der beitragsberechtigten Schulen zum RSA 2009, gültig vom 1.8.2022 bis am 31.7.2023
+Kanton Solothurn: Liste der beitragsberechtigten Schulen zum RSA 2009, gültig vom 1.8.2023 bis am 31.7.2024
 Aufnehmender Kanton
 
 SOLOTHURN
@@ -11683,17 +11873,15 @@ Primarschulen
 Schul- Kantonsjahre
 beitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
 Deklaration Zahlungsbereitschaft der Abkommenskantone
 gem. Codeliste NW EDK zur Bestimmung der Zahlungspflicht
 
-Kantonsbeitrag pro
+KantonsIm RSA
+beitrag pro seit
 Semester
-per 1.8.22
-
-Im RSA
-seit
+per 1.8.23
 
 AG
 
@@ -11723,17 +11911,25 @@ ZH
 
 ---
 
+---
+
+---
+
+-----
+
+-----
+
 2
 2
 2
 
-10’600
-10’600
-10’600
+11’400
+11’400
+11’400
 
-5’300
-5’300
-5’300
+5’700
+5’700
+5’700
 
 bisher
 1.8.08
@@ -11756,9 +11952,9 @@ BE10
 
 6
 
-13‘700
+14‘600
 
-6‘850
+7‘300
 
 bisher
 
@@ -11775,217 +11971,123 @@ NW 1
 -----
 
 02
-
-Volksschule Hauenstein und Trimbach
-
 03
 04
 
+Volksschule Hauenstein und Trimbach
 Primarschule Metzerlen-Mariastein
 Primarschule Mümliswil-Ramiswil
 
-B
-
-Angebote für besondere Klassen
-
-01
-
-02
-
-03
-04
-
-(Spezialangebote Verhalten)
-Spezialangebote Verhalten (vormals RKK)
-Dornach
-(3. - 6. Schuljahr)
-Spezialangebote Verhalten (vormals RKK)
-Grenchen
-(3. - 6. Schuljahr)
-Spezialangebote Verhalten (vormals RKK) Olten
-(3. - 6. Schuljahr)
-Spezialangebote Verhalten (vormals RKK)
-Solothurn
-(3. - 6. Schuljahr)
-
+6
+6
 6
 
-13‘700
+14‘600
+14‘600
+14‘600
 
-6‘850
+7‘300
+7‘300
+7‘300
 
 bisher
-
----
-
-NW 1
-
----
-
-NW 1
-
----
-
----
-
----
-
----
-
------
-
------
-
-6
-6
-
-13‘700
-13‘700
-
-6‘850
-6‘850
-
 1.8.08
 1.8.17
 
------
+-------
 
+NW 1
 BL 5
 ---
 
------
+-------
 
+NW 1
 NW 1
 BE10
 
------
+-------
 
------
+-------
 
 -------
 
 1
 
-20'600
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. SO, gültig vom 1.8.2023 – 31.7.2024 -
 
-10'300
-
-1.8.16
-
----
-
----
-
----
-
-NW 1
-
----
-
----
-
----
-
----
-
----
-
-1
-
-20'600
-
-10'300
-
-1.8.16
-
----
-
----
-
----
-
-NW 1
-
----
-
----
-
----
-
----
-
----
-
-1
-
-20'600
-
-10'300
-
-1.8.16
-
----
-
----
-
----
-
-NW 1
-
----
-
----
-
----
-
----
-
----
-
-1
-
-20'600
-
-10'300
-
-1.8.16
-
----
-
----
-
----
-
-NW 1
-
----
-
----
-
----
-
----
-
----
-
-1
-
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. SO, gültig vom 1.8.2022 – 31.7.2023 -
+Aufnehmender Kanton
 
 SOLOTHURN
+
+Angebote des Kantons Solothurn
+Beitrags- Schultypen/Schulen/Schulstufen
+stufe
+Art. 7
+RSA 2009
+
+7.2.2
+
+Sekundarstufe I
+
+A
+
+Real- und Sekundarklassen, Spezielle
+Sekundarklassen
+
+01
+
+02
+03
+04
+
+Oberstufenzentrum Leimental:
+Volksschuloberstufe 7. - 9. Schuljahr / 9. – 11.
+Schuljahr (Zählung nach HarmoS)
+Sekundarschule B
+Sekundarschule E
+Kreisschule Thal (Sek B + E)
+
+C
+
+Fremdsprachliches Schuljahr
+
+01
+
+„Fremdsprachliches 12. Schuljahr“
+(Zählung nach HarmoS)
+(Repetition letztes obligatorisches Schuljahr in
+einer anderen Landessprache an einer
+öffentlichen Volksschule)
+
+D
+
+Angebote für Besonders Begabte
+
+01
+
+Kantonsschule Solothurn – Gymnasium,
+9. Schuljahr / 11. Schuljahr (Zählung nach
+HarmoS)
+Sonderklasse Sport und Kultur
+Stadtschulen Solothurn
+Talentförderklasse Sek I
+
+02
+
+Schul- Kantonsjahre
+beitrag pro
+Schuljahr
+per 1.8.23
+
+Beschluss vom 30.3.2023
 
 Deklaration Zahlungsbereitschaft der Abkommenskantone
 gem. Codeliste NW EDK zur Bestimmung der Zahlungspflicht
 
-Schuljahre
-
-Kantonsbeitrag pro
-Schuljahr
-per 1.8.22
-
 Kantonsbeitrag pro
 Semester
-per 1.8.22
+per 1.8.23
 
 Im RSA
 seit
@@ -12010,14 +12112,17 @@ ZH
 
 3
 
-17’900
+18’100
 
-8'950
+9’050’
 
 1.8.95
 
 ---
 
+NW 1/
+BL 5
+
 ---
 
 ---
@@ -12036,13 +12141,13 @@ ZH
 3
 3
 
-17'900
-17'900
-17'900
+18’100’
+18’100’
+18’100’
 
-8'950
-8'950
-8'950
+9’050’
+9’050’
+9’050’
 
 bisher
 bisher
@@ -12050,8 +12155,6 @@ bisher
 
 -------
 
-NW 1/
-BL 5
 NW 1
 NW 1
 ---
@@ -12074,113 +12177,9 @@ BE10
 
 1
 
-26'900
+18’100’
 
-13'450
-
-1.8.16
-
----
-
----
-
----
-
-NW 1
-
----
-
----
-
----
-
----
-
----
-
-1
-
-26'900
-
-13'450
-
-1.8.16
-
----
-
----
-
----
-
-NW 1
-
----
-
----
-
----
-
----
-
----
-
-1
-
-26'900
-
-13'450
-
-1.8.16
-
----
-
----
-
----
-
-NW 1
-
----
-
----
-
----
-
----
-
----
-
-1
-
-26'900
-
-13'450
-
-1.8.16
-
----
-
----
-
----
-
-NW 1
-
----
-
----
-
----
-
----
-
----
-
-1
-
-17'900
-
-8'950
+9’050’
 
 1.8.00
 
@@ -12204,9 +12203,9 @@ NW 1
 
 1
 
-19‘700
+19‘900
 
-9‘850
+9‘950
 
 1.8.06
 
@@ -12230,15 +12229,13 @@ ZH 1
 
 3
 
-19‘700
+19‘900
 
-9‘850
+9‘950
 
 1.8.13
 
-NW 1
-
-NW 1
+NW 1 NW 1
 
 ---
 
@@ -12253,101 +12250,55 @@ NW 1
 ---
 
 ---
+
+2
+
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. SO, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
+
+SOLOTHURN
+
 Angebote des Kantons Solothurn
 Beitrags- Schultypen/Schulen/Schulstufen
 stufe
 Art. 7
 RSA 2009
 
-7.2.2
-
-Sekundarstufe I
-
-A
-
-Real- und Sekundarklassen, Spezielle
-Sekundarklassen
+E
 
 01
 02
 03
 04
 
-Oberstufenzentrum Leimental:
-Volksschuloberstufe 7. - 9. Schuljahr
-Sekundarschule B
-Sekundarschule E
-Kreisschule Thal (Sek B + E)
+05
 
-B
+06
 
-Angebote für besondere Klassen
-
-01
-02
-03
-04
-
-(Spezialangebote Verhalten)
-Spezialangebote Verhalten (vormals RKK)
-Dornach (7. + 8. Schuljahr)
-Spezialangebote Verhalten (vormals RKK)
-Grenchen (7. + 8. Schuljahr)
-Spezialangebote Verhalten (vormals RKK)
-Olten (7. + 8. Schuljahr)
-Spezialangebote Verhalten (vormals RKK)
-Solothurn (7. + 8. Schuljahr)
-
-C
-
-Fremdsprachliches Schuljahr
-
-01
-
-„Fremdsprachliches 10. Schuljahr“
-(Repetition letztes obligatorisches Schuljahr in
-einer anderen Landessprache an einer
-öffentlichen Volksschule)
-
-D
-
-Angebote für Besonders Begabte
-
-01
-
-Kantonsschule Solothurn - Gymnasium,
-9. Schuljahr
-Sonderklasse Sport und Kultur
-Stadtschulen Solothurn
-Talentförderklasse Sek I
-
-02
-
-Beschluss 12.4.2022
+Kantonsbeitrag pro
+Schuljahr
+per 1.8.23
 
 2
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. SO, gültig vom 1.8.2022 – 31.7.2023 -
+18’100
 
-SOLOTHURN
+9’050’
+
+2
+
+18’100’
+
+2
 
 Deklaration Zahlungsbereitschaft der Abkommenskantone
 gem. Codeliste NW EDK zur Bestimmung der Zahlungspflicht
 
-Schuljahre
-
-Kantonsbeitrag pro
-Schuljahr
-per 1.8.22
-
-Kantonsbeitrag pro
+KantonsIm RSA
+beitrag pro seit
 Semester
-per 1.8.22
-
-Im RSA
-seit
+per 1.8.23
 
 AG
 
@@ -12367,51 +12318,103 @@ VS
 
 ZH
 
-2
-2
-2
-2
-
-17’900
-17'900
-17'900
-17'900
-
-8'950
-8'950
-8'950
-8'950
-
 bisher
-bisher
-bisher
-1.8.17
 
----------
+---
 
----------
+---
 
----------
+---
 
 BE 6
---BE 6
+
+---
+
+---
+
+---
+
+---
+
+---
+
+9’050’
+
+bisher
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+18’100’
+
+9’050’
+
+bisher
+
+---
+
+---
+
+---
+
+BE 6
+
+---
+
+---
+
+---
+
+---
+
+---
+
+2
+
+18’100’
+
+9’050’
+
+1.8.17
+
+---
+
+---
+
+---
+
 BE10
 
----------
+---
 
----------
+---
 
----------
+---
 
----------
+---
 
----------
+---
 
 1
 
-17'900
+18’100
 
-8'950
+9’050
 
 bisher
 
@@ -12435,9 +12438,9 @@ bisher
 
 1
 
-17'900
+18’100
 
-8'950
+9’050
 
 bisher
 
@@ -12461,9 +12464,9 @@ BE 5a
 
 3
 
-20'300
+20'500
 
-10'150
+10'250
 
 bisher
 
@@ -12487,9 +12490,9 @@ bisher
 
 3
 
-20'300
+20'500
 
-10'150
+10'250
 
 bisher
 
@@ -12511,37 +12514,32 @@ BE 5b
 
 ---
 
-Aufnehmender Kanton
-Angebote des Kantons Solothurn
-Beitrags- Schultypen/Schulen/Schulstufen
-stufe
-Art. 7
-RSA 2009
-
-E
-
-01
-02
-03
-04
-05
-
-06
-
 Gymnasialer Unterricht innerhalb der
 Schulpflicht
 Sekundarschule P
-Grenchen, 7. + 8. Schuljahr
-Kantonsschule Olten, 7. + 8. Schuljahr
-Kantonsschule Solothurn, 7. + 8. Schuljahr
-Kreisschule Thal (Sek P), 7. + 8. Schuljahr
+Grenchen
+7. + 8. Schuljahr / 9. + 10. Schuljahr (Zählweise
+nach HarmoS)
+Kantonsschule Olten
+7. + 8. Schuljahr / 9. + 10. Schuljahr (Zählweise
+nach HarmoS)
+Kantonsschule Solothurn
+7. + 8. Schuljahr / 9. + 10. Schuljahr (Zählweise
+nach HarmoS)
+Kreisschule Thal (Sek P)
+7. + 8. Schuljahr / 9. + 10. Schuljahr (Zählweise
+nach HarmoS)
 Maturitätsschule (MAR)
-Kantonsschule Olten, 9. Schuljahr
-Schwerpunktfächer: Sprachen, Mathematik /
-natur-wiss., Wirtschaft und Recht, musisch
-Kantonsschule Solothurn, 9. Schuljahr
-Schwerpunktfächer: Sprachen, Mathematik /
-natur-wiss., Wirtschaft und Recht, musisch
+Kantonsschule Olten
+9. Schuljahr / 11. Schuljahr (Zählweise nach
+HarmoS), Schwerpunktfächer: Sprachen,
+Mathematik / natur-wiss., Wirtschaft und Recht,
+musisch
+Kantonsschule Solothurn
+9. Schuljahr / 11. Schuljahr (Zählweise nach
+HarmoS), Schwerpunktfächer: Sprachen,
+Mathematik / natur-wiss., Wirtschaft und Recht,
+musisch
 
 7.3
 
@@ -12562,11 +12560,13 @@ natur-wiss., Wirtschaft und Recht, musisch
 
 02
 
-Beschluss 12.4.2022
+Schuljahre
+
+Beschluss vom 30.3.2023
 
 3
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. SO, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. SO, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
@@ -12594,81 +12594,39 @@ Berufsfelder Gesundheit, Soziales, Pädagogik
 Kantonsschule Solothurn
 Berufsfelder Gesundheit, Soziales, Pädagogik
 Fachmaturität Gesundheit (Arbeit)
-(3.5 JWL x 600, Gesamtkosten mit einer
-Rechnung)
-Fachmaturität Soziales (Arbeit)
-(3.5 JWL x 600, Gesamtkosten mit einer
-Rechnung)
-Fachmaturität Pädagogik (Modul)
-(11.5 JWL x 600, Gesamtkosten mit einer
-Rechnung)
 
 02
 03
-
-04
-
-05
-
-C
-
-Angebote für Besonders Begabte
-
-01
-
-Kantonsschule Solothurn - Gymnasium
-Sonderklasse Sport und Kultur
-(22‘300.- x 3 SJ = 66‘900 : 4 SJ = 16‘700)
-
-D
-
-Vorbereitung auf
-Hochschulstudiengänge
-
-01
-
-Kantonsschule Olten
-Vorkurs I; Vorbereitung auf die Aufnahmeprüfung für die Studiengänge Vorschul-/Unterstufe
-und Primarstufe der FHNW; Pädagogik (17 JWL
-x 700). Gesamtabgeltung für die ganze Ausbildungsdauer erfolgt mit Stichtag 15.11.
-Kantonsschule Solothurn
-Passerelle Berufs- und Fachmaturität –
-universitäre Hochschulen
-Vorbereitungskurs mit Ergänzungsprüfung
-Total 532 Lekt. / TZ 14 JWL à 700.- = 9’800.- Zugang mit Berufsmaturität
-- Zugang mit Fachmaturität
-
-02
 
 Schuljahre
 
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
 3
 
-18'100
+18'000
 
-9'050
+9'000
 
 3
 
-18'100
+18'000
 
-9'050
+9'000
 
 1
 
-Beschluss 12.4.2022
+Beschluss vom 30.3.2023
 
 Deklaration Zahlungsbereitschaft der Abkommenskantone
 gem. Codeliste NW EDK zur Bestimmung der Zahlungspflicht
 
-KantonsIm RSA
+Kantons- Im RSA
 beitrag pro seit
 Semester
-per 1.8.22
+per 1.8.23
 
 AG
 
@@ -12800,7 +12758,7 @@ ZH
 
 4
 
-16‘700
+16‘900
 
 1.8.06
 
@@ -12856,40 +12814,87 @@ X
 NW 1
 NW 1
 
-NW 1
-NW 1
-
-NW 1
-NW 1
+-----
 
 -----
 
-NW 1
-NW 1
+(3.5 JWL x 600, Gesamtkosten mit einer Rechnung)
 
+04
+
+Fachmaturität Soziales (Arbeit)
+(3.5 JWL x 600, Gesamtkosten mit einer Rechnung)
+
+05
+
+Fachmaturität Pädagogik (Modul)
+(11.5 JWL x 600, Gesamtkosten mit einer Rechnung)
+
+C
+
+Angebote für Besonders Begabte
+
+01
+
+Kantonsschule Solothurn - Gymnasium
+Sonderklasse Sport und Kultur
+
+8‘450
+
+(22‘500.- x 3 SJ = 67’500.-: 4 SJ = 16‘900)
+
+D
+
+Vorbereitung auf
+Hochschulstudiengänge
+
+01
+
+Kantonsschule Olten
+Vorkurs I; Vorbereitung auf die Aufnahmeprüfung für
+die Studiengänge Vorschul-/Unterstufe und
+Primarstufe der FHNW; Pädagogik (17 JWL x 700).
+Gesamtabgeltung für die ganze Ausbildungsdauer
+erfolgt mit Stichtag 15.11.
+
+02
+
+Kantonsschule Solothurn
+Passerelle Berufs- und Fachmaturität –
+universitäre Hochschulen
+Vorbereitungskurs mit Ergänzungsprüfung
+Total 532 Lekt. / TZ 14 JWL à 700.- = 9’800.- Zugang mit Berufsmaturität
+- Zugang mit Fachmaturität
+
+4‘900
+4‘900
+
+-----
+
+NW 1 NW 1
+NW 1 NW 1
+
+-----
+
+NW 1 NW 1
 NW 1
 ---
 
------
+i
 
------
+i
 
-8‘350
-
-4‘900
-4‘900
-
------
+In den RSA-Listen werden Schuljahre sowohl nach Zählweise HarmoS als auch nach Zählweise ohne Kindergarten gerechnet aufgeführt. Die Zäh lweise, die im Standortkanton gilt, ist fett markiert.
 
 4
 
-Beschluss der Abkommenskantone vom 12.4.2022
+Beschluss der Konferenz der Abkommenskantone vom 30.3.2023
 
 Anhang II zum RSA 2009
 Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009)
 zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Jura, Luzern, Solothurn, Wallis und Zürich
 
-Kanton Wallis: Liste der beitragsberechtigten Schulen zum RSA 2009, gültig vom 1.8.2022 bis am 31.7.2023
+Kanton Wallis: Liste der beitragsberechtigten Schulen zum RSA 2009, gültig vom 1.8.2023 bis am 31.7.2024
 WALLIS
 
 Deklaration Zahlungsbereitschaft der Abkommenskantone
@@ -12899,11 +12904,11 @@ Schuljahre
 
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
 Kantonsbeitrag pro
 Semester
-per 1.8.22
+per 1.8.23
 
 Im RSA
 seit
@@ -12928,9 +12933,9 @@ ZH
 
 1
 
-17‘900
+18‘100
 
-8‘950
+9‘050
 
 1.8.09
 
@@ -12954,29 +12959,9 @@ X
 
 3
 
-19‘700
+19‘900
 
-9‘850
-
-1.8.09
-
-NW 1 NW 1 NW 1 NW 1
-
----
-
----
-
----
-
-NW 1
-
-ZH 1
-
-3
-
-19‘700
-
-9‘850
+9‘950
 
 1.8.09
 
@@ -12994,9 +12979,9 @@ ZH 1
 
 3
 
-19‘700
+19‘900
 
-9‘850
+9‘950
 
 1.8.09
 
@@ -13014,9 +12999,29 @@ ZH 1
 
 3
 
-19‘700
+19‘900
 
-9‘850
+9‘950
+
+1.8.09
+
+NW 1 NW 1 NW 1 NW 1
+
+---
+
+---
+
+---
+
+NW 1
+
+ZH 1
+
+3
+
+19‘900
+
+9‘950
 
 1.8.09
 
@@ -13072,7 +13077,7 @@ B
 
 1
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. VS, gültig vom 1.8.2021 – 31.7.2022 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. VS, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
@@ -13098,16 +13103,20 @@ Gymnasialer Unterricht innerhalb der
 Schulpflicht
 Kollegium Spiritus Sanctus Brig
 Gymnasialer Unterricht innerhalb der
-Schulpflicht (9. Schuljahr) mit Internat
+Schulpflicht (9. Schuljahr / 11. Schuljahr
+(Zählung nach HarmoS) mit Internat
 Lycée-Collège des Creusets Sion
 Gymnasialer Unterricht innerhalb der
-Schulpflicht (9. Schuljahr)
+Schulpflicht (9. Schuljahr / 11. Schuljahr
+(Zählung nach HarmoS)
 Lycée-Collège de la Planta Sion
 Gymnasialer Unterricht innerhalb der
-Schulpflicht (9. Schuljahr)
+Schulpflicht (9. Schuljahr / 11. Schuljahr
+(Zählung nach HarmoS)
 Lycée-Collège de l’Abbaye St-Maurice
 Gymnasialer Unterricht innerhalb der
-Schulpflicht (9. Schuljahr) mit Internat
+Schulpflicht (9. Schuljahr / 11. Schuljahr
+(Zählung nach HarmoS) mit Internat
 
 01
 
@@ -13117,18 +13126,18 @@ Schulpflicht (9. Schuljahr) mit Internat
 
 04
 
-Beschluss 12.4.2022
+Beschluss vom 30.3.2023
 
 Schuljahre
 
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
 KantonsIm RSA
 beitrag pro seit
 Semester
-per 1.8.22
+per 1.8.23
 
 AG
 
@@ -13150,35 +13159,9 @@ ZH
 
 1
 
-17'900
+18‘100‘
 
-8'950
-
-1.8.09
-
----
-
----
-
----
-
----
-
----
-
----
-
-NW 1
-
----
-
----
-
-1
-
-17'900
-
-8'950
+9‘050‘
 
 1.8.09
 
@@ -13202,9 +13185,9 @@ NW 1
 
 1
 
-17'900
+18‘100
 
-8'950
+9‘050
 
 1.8.09
 
@@ -13228,9 +13211,36 @@ NW 1
 
 1
 
-17'900
+18‘100
+‘
 
-8'950
+9‘050‘
+
+1.8.09
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+NW 1
+
+---
+
+---
+
+1
+
+18‘100
+
+9‘050
 
 1.8.09
 
@@ -13254,7 +13264,7 @@ NW 1
 
 2
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. VS, gültig vom 1.8.2021 – 31.7.2022 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. VS, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 
@@ -13287,18 +13297,18 @@ Schule für Berufsvorbereitung Sitten
 
 02
 
-Beschluss 12.4.2022
+Beschluss vom 30.3.2023
 
 Schuljahre
 
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
 KantonsIm RSA
 beitrag pro seit
 Semester
-per 1.8.22
+per 1.8.23
 
 AG
 
@@ -13320,35 +13330,9 @@ ZH
 
 1
 
-17'900
+18‘100
 
-8'950
-
-1.8.09
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
-1
-
-17'900
-
-8'950
+9‘050
 
 1.8.09
 
@@ -13372,9 +13356,35 @@ ZH
 
 1
 
-17'900
+18‘100
 
-8'950
+9‘050
+
+1.8.09
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+1
+
+18‘100
+
+9‘050
 
 1.8.09
 
@@ -13403,19 +13413,20 @@ Schule für Berufsvorbereitung
 
 B
 
-01
-
 Maturitätsschulen
 (VS: 5 Jahre für Schüler die nach der
 obligat. Schule in die Sekundarstufe II
 übertreten)
+
+01
+
 Kollegium Spiritus Sanctus Brig (Internat)
 
 4
 
-20'300
+20'500
 
-10'150
+10'250
 
 1.8.09
 
@@ -13443,9 +13454,9 @@ Lycée-Collège des Creusets Sion
 
 4
 
-20'300
+20'500
 
-10'150
+10'250
 
 1.8.09
 
@@ -13473,9 +13484,9 @@ Lycée-Collège de la Planta Sion
 
 4
 
-20'300
+20'500
 
-10'150
+10'250
 
 1.8.09
 
@@ -13503,9 +13514,9 @@ Lycée-Collège de l’Abbaye St-Maurice
 
 4
 
-20'300
+20'500
 
-10'150
+10'250
 
 1.8.09
 
@@ -13529,22 +13540,18 @@ NW 1
 
 3
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. VS, gültig vom 1.8.2021 – 31.7.2022 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. VS, gültig vom 1.8.2023 – 31.7.2024 -
+
+Aufnehmender Kanton
 
 WALLIS
 
 Deklaration Zahlungsbereitschaft der Abkommenskantone
 gem. Codeliste NW EDK zur Bestimmung der Zahlungspflicht
 
-Schuljahre
-
-Kantonsbeitrag pro
-Schuljahr
-per 1.8.22
-
-Kantonsbeitrag pro
-Semester
-per 1.8.22
+KantonsKantonsbeitrag pro beitrag pro
+Schuljahr Semester
+per 1.8.23 per 1.8.23
 
 Im RSA
 seit
@@ -13567,11 +13574,46 @@ SO
 
 ZH
 
+Angebote des Kantons Wallis
+Beitragsstufe
+Art. 7
+RSA 2009
+
+Schultypen/Schulen/Schulstufen
+
+C
+
+Fachmittel- und
+Fachmaturitätsschulen
+Oberwalliser Mittelschule St. Ursula Brig
+Fachmittelschule Internat
+Fachmittelschule Siders
+Sprachen: Bilingue-Klassen
+Fachmittelschule Sitten
+
+01
+02
+03
+04
+05
+06
+
+07
+
+08
+09
+
+10
+
+Schuljahre
+
+Beschluss vom 30.3.2023
+
 3
 
-18'100
+18'000
 
-9'050
+9'000
 
 1.8.09
 
@@ -13595,9 +13637,9 @@ ZH
 
 3
 
-18'100
+18'000
 
-9'050
+9'000
 
 1.8.09
 
@@ -13621,9 +13663,9 @@ NW 1
 
 3
 
-18'100
+18'000
 
-9'050
+9'000
 
 1.8.09
 
@@ -13651,9 +13693,9 @@ Fachmittelschule Martinach
 
 3
 
-18'100
+18'000
 
-9'050
+9'000
 
 1.8.09
 
@@ -13677,9 +13719,9 @@ Fachmittelschule Martinach
 
 3
 
-18'100
+18'000
 
-9'050
+9'000
 
 1.8.09
 
@@ -13709,9 +13751,9 @@ Fachmaturität Pädagogik (33 JWL)
 
 2
 
-18'100
+18'000
 
-9'050
+9'000
 
 1.8.12
 
@@ -13735,9 +13777,9 @@ Fachmaturität Pädagogik (33 JWL)
 
 1
 
-18'100
+18'000
 
-9'050
+9'000
 
 1.8.11
 
@@ -13770,35 +13812,9 @@ Fachmaturität Gesundheit
 
 1
 
-18'100
+18'000
 
-9'050
-
-1.8.11
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
-1
-
-16‘200
-
-8‘100
+9'000
 
 1.8.11
 
@@ -13846,43 +13862,35 @@ Fachmaturität Gesundheit
 
 ---
 
-Aufnehmender Kanton
-Angebote des Kantons Wallis
-Beitragsstufe
-Art. 7
-RSA 2009
+1
 
-Schultypen/Schulen/Schulstufen
+16‘200
 
-C
+8‘100
 
-Fachmittel- und
-Fachmaturitätsschulen
-Oberwalliser Mittelschule St. Ursula Brig
-Fachmittelschule Internat
-Fachmittelschule Siders
-Sprachen: Bilingue-Klassen
-Fachmittelschule Sitten
+1.8.11
 
-01
-02
-03
-04
-05
-06
+---
 
-07
+---
 
-08
-09
+---
 
-10
+---
 
-Beschluss 12.4.2022
+---
+
+---
+
+---
+
+---
+
+---
 
 4
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. VS, gültig vom 1.8.2021 – 31.7.2022 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. VS, gültig vom 1.8.2023 – 31.7.2024 -
 
 WALLIS
 
@@ -13893,11 +13901,11 @@ Schuljahre
 
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
 Kantonsbeitrag pro
 Semester
-per 1.8.22
+per 1.8.23
 
 Im RSA
 seit
@@ -14024,9 +14032,9 @@ NW 1
 
 5
 
-17‘840
+18‘000
 
-8’920
+9‘000
 
 1.8.09
 
@@ -14052,22 +14060,21 @@ Fachmaturität Gesundheit
 
 12
 
-Beschluss 12.4.2022
+Beschluss vom 30.3.2023
 
 (27 JWL x 600)
-
-Fachmaturität Theater
-(29 JWL x 600)
 
 13
-
-Fachmaturitätsschule St. Joseph Monthey
-Fachmaturität Gesundheit
-(27 JWL x 600)
 
 D
 D1
 01
+
+Fachmaturität Theater
+(29 JWL x 600)
+Fachmaturitätsschule St. Joseph Monthey
+Fachmaturität Gesundheit
+(27 JWL x 600)
 
 Angebote für besonders Begabte
 Gymnasien
@@ -14080,17 +14087,17 @@ Es wird nur der Besuch der Gymnasialen
 Matura im RSA 2009 geregelt:
 Gymnasiale Matura
 Sprachen: deutsch und französisch
-Umrechnung Tarif Gymnasien: Regeldauer 4 Jahre (22‘300.- x 4 SJ = 89‘200
+Umrechnung Tarif Gymnasien: Regeldauer 4 Jahre (22‘500 x 4 SJ = 90'000
 
 NW 1 NW 1 NW 1 NW 1 NW 1 NW 1 NW 1 NW 1
 
 ---
 
-: 5 SJ = 17‘840)
+: 5 SJ = 18'000)
 
 5
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. VS, gültig vom 1.8.2021 – 31.7.2022 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. VS, gültig vom 1.8.2023 – 31.7.2024 -
 
 WALLIS
 
@@ -14101,20 +14108,20 @@ Schuljahre
 
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
 Kantonsbeitrag pro
 Semester
-per 1.8.22
+per 1.8.23
 
 Im RSA
 seit
 
 5*
 
-17‘840
+18‘000
 
-8’920
+9‘000
 
 1
 1
@@ -14145,7 +14152,7 @@ Künstler“
 Es wird nur der Besuch der Gymnasialen
 Matura im RSA 2009 geregelt:
 Gymnasiale Matura
-Umrechnung Tarif Gymnasien: Regeldauer 4 Jahre (22'300 x 4 SJ : 5 SJ = 17’840)
+Umrechnung Tarif Gymnasien: Regeldauer 4 Jahre (22'500 x 4 SJ : 5 SJ = 18’000)
 Vorbereitung auf
 Hochschulstudiengänge
 Kollegium Spiritus Sanctus Brig
@@ -14166,7 +14173,7 @@ E
 
 02
 
-Beschluss 12.4.2022
+Beschluss vom 30.3.2023
 
 AG
 
@@ -14246,16 +14253,21 @@ NW 1
 -----
 
 * Die vier ersten Jahre der Ausbildung werden in der Handelsmittelschule Martinach und das letzte Jahr am Kollegium Spiritus Sanctus Brig besucht.
+i
+
+In den RSA-Listen werden Schuljahre sowohl nach Zählweise HarmoS als auch nach Zählweise ohne Kindergarten gerechnet aufgeführt. Die Zählweise, die im Standortkanton gilt, ist fett markiert.
+Dans les listes RSA, les années scolaires sont indiquées aussi bien selon le mode de comptage HarmoS que selon le mode compta ge sans école enfantine. Le mode de comptage en vigueur dans le canton d’implantation
+est indiqué en gras.
 
 6
 
-Beschluss der Abkommenskantone vom 12.4.2022
+Beschluss der Konferenz der Abkommenskantone vom 30.3.2023
 
 Anhang II zum RSA 2009
 Regionales Schulabkommen für die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009)
 zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Jura, Luzern, Solothurn, Wallis und Zürich
 
-Kanton Zürich: Liste der beitragsberechtigten Schulen zum RSA 2009, gültig vom 1.8.2022 bis am 31.7.2023
+Kanton Zürich: Liste der beitragsberechtigten Schulen zum RSA 2009, gültig vom 1.8.2023 bis am 31.7.2024
 Aufnehmender Kanton
 Angebote des Kantons Zürich
 Beitragsstufe
@@ -14314,15 +14326,14 @@ Deklaration Zahlungsbereitschaft der Abkommenskantone
 gem. Codeliste NW EDK zur Bestimmung der Zahlungspflicht
 
 ZÜRICH
-Schuljahre
-
-Kantonsbeitrag pro
+Schul- Kantonsjahre
+beitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
 Kantonsbeitrag pro
 Semester
-per 1.8.22
+per 1.8.23
 
 Im RSA
 seit
@@ -14348,11 +14359,11 @@ VS
 2
 2
 
-10‘600
-10‘600
+11‘400
+11‘400
 
-5‘300
-5‘300
+5‘700
+5‘700
 
 1.8.00
 1.8.00
@@ -14380,20 +14391,20 @@ AG 12
 6
 6
 
-13‘700
-13‘700
-20'600
+14‘600
+14‘600
+21‘900
 
-6‘850
-6‘850
-10'300
+7‘300
+7‘300
+10‘950
 
 1.8.00
 1.8.00
 1.8.00
 
 AG 12
------
+--AG 12
 
 -----
 
@@ -14428,56 +14439,77 @@ AG 12
 ---
 
 3
+
+18‘100
+
+9‘050
+
+1.8.00
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
 3
 3
 3
 1
 
-17'900
-17'900
-17'900
-26'900
-17'900
+18‘100
+18‘100
+27‘100
+18‘100
 
-8'950
-8'950
-8'950
-13‘450
-8'950
+9‘050
+9‘050
+13‘550
+9‘050
 
 1.8.00
 1.8.00
-1.8.00
 
-AG 5
+AG 5 /
+12
 AG 12
 --AG 5
 ---
 
-------X
+----X
 ---
 
------------
-
------------
-
---------X
-
------------
-
------------
+---------
 
 ------X
+
+------X
+
+---------
+
+---------
+
+----X
 ---
 
------------
+---------
 
 1.8.00
 
 in einer anderen Landessprache an einer öffentlichen Volksschule)
 1
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. ZH, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. ZH, gültig vom 1.8.2023 – 31.7.2024 -
 
 ZÜRICH
 
@@ -14488,11 +14520,11 @@ Schuljahre
 
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
 Kantonsbeitrag pro
 Semester
-per 1.8.22
+per 1.8.23
 
 Im RSA
 seit
@@ -14517,9 +14549,9 @@ VS
 
 3
 
-19‘700
+19‘900
 
-9‘850
+9‘950
 
 1.8.07
 
@@ -14543,9 +14575,9 @@ NW 1
 
 3
 
-19’700
+19’900
 
-9’850
+9’950
 
 1.8.07
 
@@ -14569,9 +14601,9 @@ NW 1
 
 3
 
-19’700
+19’900
 
-9’850
+9’950
 
 1.8.20
 
@@ -14608,57 +14640,70 @@ Angebote für besonders Begabte
 01
 
 Kunst- und Sportschule Zürich Oberland
-7. bis 9. Schuljahr Sekundarschule mit jahrgang- und niveaudurchmischten Klassen
+7. bis 9. Schuljahr / 9. bis 11. Schuljahr
+(Zählung nach HarmoS), Sekundarschule mit
+jahrgang- und niveaudurchmischten Klassen
 Kunst- und Sportschule Zürich, (K&S Zürich)
-7. bis 9. Schuljahr, Sekundarschule mit jahrgangs- und niveaudurchmischten Klassen **
-Sporttalentklasse Wädenswil, Sekundarschule 7. bis 9. Schuljahr, mit jahrgangs- und
-niveaudurchmischter Klasse
+7. bis 9. Schuljahr / 9. bis 11. Schuljahr
+(Zählung nach HarmoS), Sekundarschule mit
+jahrgangs- und niveaudurchmischten Klassen
+Sporttalentklasse Wädenswil, Sekundarschule 7. bis 9. Schuljahr / 9. bis 11. Schuljahr (Zählung nach HarmoS), mit jahrgangsund niveaudurchmischter Klasse
 
 02
 
 03
 
-Beschluss 12.4.2022
-
-** Für den ergänzenden Besuch des Grundstudiums Bühnentanz Propädeutikum der Tanzakademie / Zürcher Hochschule für Künste fallen
-zusätzliche Kosten ausserhalb des Abkommens RSA 2009 an.
+Beschluss vom 30.3.2023
 
 2
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. ZH, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. ZH, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 Angebote des Kantons Zürich
+
+Deklaration Zahlungsbereitschaft der Abkommenskantone
+gem. Codeliste NW EDK zur Bestimmung der Zahlungspflicht
+
+ZÜRICH
+
 Beitragsstufe
 Art. 7
 RSA 2009
 
 Schultypen/Schulen/Schulstufen
 
+Schul- Kantonsjahre
+beitrag pro
+Schuljahr
+per 1.8.23
+
 E
+
 E1
 
 Gymnasialer Unterricht innerhalb der
-Schulpflicht (7. bis 9. Schuljahr)
+Schulpflicht (7. bis 9. Schuljahr / 9. bis
+11. Schuljahr (Zählung nach HarmoS)
 Kantonale Gymnasien
 
 01
 
-Beschluss 12.4.2022
+KS Rämibühl Zürich Literargymnasium
 
-Deklaration Zahlungsbereitschaft der Abkommenskantone
-gem. Codeliste NW EDK zur Bestimmung der Zahlungspflicht
+3
 
-ZÜRICH
-Schuljahre
+02
 
-Kantonsbeitrag pro
-Schuljahr
-per 1.8.22
+KS Rämibühl Zürich Realgymnasium
+
+03
+
+Beschluss vom 30.3.2023
 
 Kantonsbeitrag pro
 Semester
-per 1.8.22
+per 1.8.23
 
 Im RSA
 seit
@@ -14681,13 +14726,9 @@ SO
 
 VS
 
-KS Rämibühl Zürich Literargymnasium
+18‘100
 
-3
-
-17'900
-
-8'950
+9‘050
 
 1.8.00
 
@@ -14707,15 +14748,11 @@ NW 1
 
 ---
 
-02
-
-KS Rämibühl Zürich Realgymnasium
-
 3
 
-17'900
+18‘100
 
-8'950
+9‘050
 
 1.8.00
 
@@ -14734,16 +14771,14 @@ NW 1
 ---
 
 ---
-
-03
 
 KS Hohe Promenade Zürich
 
 3
 
-17'900
+18‘100
 
-8'950
+9‘050
 
 1.8.00
 
@@ -14769,9 +14804,9 @@ KS Freudenberg Zürich
 
 3
 
-17'900
+18‘100
 
-8'950
+9‘050
 
 1.8.00
 
@@ -14797,9 +14832,9 @@ KS Wiedikon Zürich
 
 3
 
-17'900
+18‘100
 
-8'950
+9‘050
 
 1.8.00
 
@@ -14825,9 +14860,9 @@ KS Zürich Nord
 
 3
 
-17'900
+18‘100
 
-8'950
+9‘050
 
 1.8.00
 
@@ -14853,9 +14888,9 @@ KS Rychenberg Winterthur
 
 3
 
-17'900
+18‘100
 
-8'950
+9‘050
 
 1.8.00
 
@@ -14881,9 +14916,9 @@ KS Zürcher Oberland Wetzikon
 
 3
 
-17'900
+18‘100
 
-8'950
+9‘050
 
 1.8.00
 
@@ -14909,9 +14944,9 @@ KS Uster
 
 3
 
-17'900
+18‘100
 
-8'950
+9‘050
 
 1.8.00
 
@@ -14937,9 +14972,9 @@ KS Zürcher Unterland Bülach
 
 3
 
-17'900
+18‘100
 
-8'950
+9‘050
 
 1.8.00
 
@@ -14965,9 +15000,9 @@ KS Limmattal Urdorf
 
 3
 
-17'900
+18‘100
 
-8'950
+9‘050
 
 1.8.00
 
@@ -14991,9 +15026,9 @@ KS Limmattal Urdorf
 
 3
 
-17'900
+18‘100
 
-8'950
+9‘050
 
 1.8.07
 
@@ -15021,9 +15056,9 @@ KS Uetikon am See
 
 3
 
-17'900
+18‘100
 
-8'950
+9‘050
 
 1.8.19
 
@@ -15049,9 +15084,9 @@ KS Zimmerberg Wädenswil
 
 3
 
-17'900
+18‘100
 
-8'950
+9‘050
 
 1.8.20
 
@@ -15102,7 +15137,7 @@ AG 5/
 
 3
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. ZH, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. ZH, gültig vom 1.8.2023 – 31.7.2024 -
 
 ZÜRICH
 
@@ -15113,11 +15148,11 @@ Schuljahre
 
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
 Kantonsbeitrag pro
 Semester
-per 1.8.22
+per 1.8.23
 
 Im RSA
 seit
@@ -15125,9 +15160,9 @@ seit
 3 resp.
 4*
 
-20'300
+20'500
 
-10'150
+10'250
 
 1.8.00
 
@@ -15181,40 +15216,38 @@ Deutsch - Englisch
 KS Stadelhofen Zürich
 . Einsprachige Ausbildungsgänge
 
+Beschluss vom 30.3.2023
+
+3 resp.
+4*
+
+3 resp.
+4*
+
+3 resp.
+4*
+
+3 resp.
+4*
+
+20'500
+
+20'500
+
+20'500
+
+20'500
+
 . Zweisprachige Ausbildungsgänge
 Deutsch - Englisch
-4 Jahre bei Eintritt nach dem 9. Schuljahr
-* AG 12* = einlaufend ab Schuljahr 2020/21
 
-Beschluss 12.4.2022
+10'250
 
-3 resp.
-4*
+10'250
 
-3 resp.
-4*
+10'250
 
-3 resp.
-4*
-
-3 resp.
-4*
-
-20'300
-
-20'300
-
-20'300
-
-20'300
-
-10'150
-
-10'150
-
-10'150
-
-10'150
+10'250
 
 AG
 
@@ -15427,9 +15460,11 @@ AG
 
 1.8.00
 
+4 Jahre bei Eintritt nach dem 9. Schuljahr / 11. Schuljahr (Zählung nach HarmoS)
+* AG 12* = einlaufend ab Schuljahr 2020/21
 4
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. ZH, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. ZH, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 Angebote des Kantons Zürich
@@ -15478,22 +15513,16 @@ Deutsch - Englisch +Deutsch - Französisch
 KS im Lee Winterthur
 . Einsprachige Ausbildungsgänge
 
-. Zweisprachige Ausbildungsgänge
-Deutsch - Englisch
-4 Jahre bei Eintritt nach dem 9. Schuljahr
-* AG 12* = einlaufend ab Schuljahr 2020/21
-
 Deklaration Zahlungsbereitschaft der Abkommenskantone
 gem. Codeliste NW EDK zur Bestimmung der Zahlungspflicht
 
 ZÜRICH
-Schuljahre
-
-Kantonsbeitrag pro
+Schul- Kantonsjahre
+beitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 3 resp.
-20'300
+20'500
 4*
 
 3 resp.
@@ -15513,36 +15542,39 @@ per 1.8.22
 3 resp.
 4*
 
-20'300
-
-20'300
-
-20'300
-
-20'300
-
-20'300
-
-20'300
-
-Beschluss 12.4.2022
-
 Kantonsbeitrag pro
 Semester
-per 1.8.22
-10'150
+per 1.8.23
+10'250
 
-10'150
+20'500
 
-10'150
+20'500
 
-10'150
+20'500
 
-10'150
+20'500
 
-10'150
+20'500
 
-10'150
+20'500
+
+. Zweisprachige Ausbildungsgänge
+Deutsch - Englisch
+
+Beschluss vom 30.3.2023
+
+10'250
+
+10'250
+
+10'250
+
+10'250
+
+10'250
+
+10'250
 
 Im RSA
 seit
@@ -15819,9 +15851,11 @@ AG
 
 1.8.00
 
+4 Jahre bei Eintritt nach dem 9. Schuljahr / 11. Schuljahr (Zählung nach HarmoS)
+* AG 12* = einlaufend ab Schuljahr 2020/21
 5
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. ZH, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. ZH, gültig vom 1.8.2023 – 31.7.2024 -
 
 Aufnehmender Kanton
 Angebote des Kantons Zürich
@@ -15845,10 +15879,28 @@ KS Zürcher Oberland Wetzikon
 
 KS Uster
 
-16
+Deklaration Zahlungsbereitschaft der Abkommenskantone
+gem. Codeliste NW EDK zur Bestimmung der Zahlungspflicht
 
-KS Zürich Unterland Bülach
-. Einsprachige Ausbildungsgänge
+ZÜRICH
+Schuljahre
+
+Kantonsbeitrag pro
+Schuljahr
+per 1.8.23
+3 resp.
+20'500
+4*
+
+3 resp.
+4*
+3 resp.
+4*
+
+Kantonsbeitrag pro
+Semester
+per 1.8.23
+10'250
 
 17
 
@@ -15856,6 +15908,8 @@ KS Zürich Unterland Bülach
 
 19
 
+KS Zürich Unterland Bülach
+. Einsprachige Ausbildungsgänge
 . Zweisprachige Ausbildungsgänge
 Deutsch - Englisch
 KS Limmattal Urdorf
@@ -15879,70 +15933,42 @@ KS Uetikon am See
 
 KS Zimmerberg Wädenswil
 
-Deklaration Zahlungsbereitschaft der Abkommenskantone
-gem. Codeliste NW EDK zur Bestimmung der Zahlungspflicht
-
-ZÜRICH
-Schuljahre
-
-Kantonsbeitrag pro
-Schuljahr
-per 1.8.22
-3 resp.
-20'300
-4*
-
-3 resp.
-4*
-3 resp.
-4*
-3 resp.
-4*
-
-3 resp.
-4*
-
-3 resp.
-4*
-
-3 resp.
-4*
-3 resp.
-4*
-3 resp.
-4*
-3 resp.
-4*
-
-Kantonsbeitrag pro
-Semester
-per 1.8.22
-10'150
-
 Im RSA
 seit
 
-10'150
+10'250
 
 1.8.00
 
-20'300
+20'500
 
-10'150
-
-1.8.00
-
-20'300
-
-10'150
+10'250
 
 1.8.00
+1.8.23
 
-20'300
+3 resp.
+4*
 
-10'150
+3 resp.
+4*
 
-10'150
+3 resp.
+4*
+
+20'500
+
+20'500
+
+20'500
+
+10'250
+
+10'250
+
+10'250
+
+10'250
 
 AG
 
@@ -15970,6 +15996,8 @@ AG
 5/9/12*
 AG
 5/9/12*
+AG
+5/9/12
 
 ---
 
@@ -16024,6 +16052,22 @@ AG
 ---
 
 ---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+----
 
 ---
 
@@ -16145,15 +16189,6 @@ AG
 ---
 
 ---
-
-AG
-5/9/12*
-AG
-5/9/12*
-AG
-5/9/12*
-AG
-5/9/12*
 
 ---
 
@@ -16221,45 +16256,65 @@ AG
 
 1.8.00
 
-20'300
+20'500
 
-20'300
+. Zweisprachige Ausbildungsgänge
+Deutsch - Englisch
+16
 
-Beschluss 12.4.2022
+Beschluss vom 30.3.2023
 
 1.8.00
 
 1.8.00
 
-20'300
+1.8.00
 
-10'150
+3 resp.
+4*
+
+20'500
 
 1.8.01
 
-20'300
+3 resp.
+4*
+3 resp.
+4*
+3 resp.
+4*
 
-10'150
+20'500
+
+10'250
 
 1.8.20
 
-20'300
+20'500
 
-10'150
+10'250
 
 1.8.19
 
-20'300
+20'500
 
-10'150
+10'250
 
 1.8.20
 
-* AG 12* = einlaufend ab Schuljahr 2020/21
+AG
+5/9/12*
+AG
+5/9/12*
+AG
+5/9/12*
+AG
+5/9/12*
 
+* AG 12* = einlaufend ab Schuljahr 2020/21
 6
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. ZH, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. ZH, gültig vom 1.8.2023 – 31.7.2024 -
 
 ZÜRICH
 
@@ -16270,11 +16325,11 @@ Schuljahre
 
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
 Kantonsbeitrag pro
 Semester
-per 1.8.22
+per 1.8.23
 
 Im RSA
 seit
@@ -16299,9 +16354,9 @@ VS
 
 3
 
-20'300
+20'500
 
-10'150
+10'250
 
 1.8.00
 
@@ -16325,9 +16380,9 @@ NW 1
 
 3
 
-20'300
+20'500
 
-10'150
+10'250
 
 1.8.20
 
@@ -16351,9 +16406,9 @@ NW 1
 
 3.5
 
-20'300
+20'500
 
-10'150
+10'250
 
 1.8.00
 
@@ -16383,26 +16438,26 @@ RSA 2009
 A2
 01
 
+02
+
 Schultypen/Schulen/Schulstufen
 
 Maturitätsschulen für Erwachsene
 Kantonale Maturitätsschule für Erwachsene
 Zürich (KME)
 . Einsprachige Ausbildungsgänge
-
 . Zweisprachige Ausbildungsgänge
 Deutsch - Englisch
-02
 Kantonale Maturitätsschule für Erwachsene
 Zürich (KME)
-4 Jahre bei Eintritt nach dem 9. Schuljahr
-* AG 12* = einlaufend ab Schuljahr 2020/21
 
-Beschluss 12.4.2022
+Beschluss vom 30.3.2023
+
+4 Jahre bei Eintritt nach dem 9. Schuljahr / 11. Schuljahr (Zählung nach HarmoS)
 
 7
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. ZH, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. ZH, gültig vom 1.8.2023 – 31.7.2024 -
 
 ZÜRICH
 
@@ -16413,11 +16468,11 @@ Schuljahre
 
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
 Kantonsbeitrag pro
 Semester
-per 1.8.22
+per 1.8.23
 
 Im RSA
 seit
@@ -16440,33 +16495,8 @@ SO
 
 VS
 
-Aufnehmender Kanton
-Angebote des Kantons Zürich
-Beitrags- Schultypen/Schulen/Schulstufen
-stufe
-Art. 7
-RSA 2009
-
-Beschluss 12.4.2022
-
-B
-
-Fachmittelschulen
-
-01
-
-mit Fachmittelschulausweis 1. bis 3. SJ
-FMS, KS Rychenberg Winterthur
-- Profil Kommunikation und Information
-
-3
-
-18'100
-
-9'050
-
-1.8.07
-
+AG
+5/9/12*
 AG
 5/9/12*
 
@@ -16486,87 +16516,22 @@ AG
 
 ---
 
-- Profil Musik
-- Profil Theater
-- Profil Pädagogik
+---
 
-3
-3
-3
+---
 
-18'100
-18'100
-18'100
+---
 
-9'050
-9'050
-9'050
+---
 
-1.8.07
-1.8.07
-1.8.07
+---
 
-NW 1
-NW 1
+---
 
--------
+---
 
--------
+---
 
--------
-
--------
-
--------
-
--------
-
--------
-
--------
-
-FMS, KS Zürich Nord
-- Profil Gesundheit und Naturwissenschaften
-
-3
-
-18'100
-
-9'050
-
-1.8.07
-
-- Profil Kommunikation und Information
-
-3
-
-18'100
-
-9'050
-
-1.8.07
-
-- Profil Pädagogik
-
-3
-
-18'100
-
-9'050
-
-1.8.07
-
-1
-
-3‘300
-
-1
-1
-
-02
-
-AG
-5/9/12*
 AG
 5/9/12*
 AG
@@ -16625,50 +16590,6 @@ NW 1
 1.8.07
 
 AG 5/9
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
-3‘300
-
-1.8.07
-
-NW 1
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
-3‘300
-
-1.8.07
-
-NW 1
 
 ---
 
@@ -16706,6 +16627,80 @@ AG 5/9
 
 ---
 
+Aufnehmender Kanton
+Angebote des Kantons Zürich
+Beitrags- Schultypen/Schulen/Schulstufen
+stufe
+Art. 7
+RSA 2009
+
+B
+
+Fachmittelschulen
+
+01
+
+mit Fachmittelschulausweis 1. bis 3. SJ
+FMS, KS Rychenberg Winterthur
+- Profil Kommunikation und Information
+
+3
+
+18'000
+
+9'000
+
+1.8.07
+
+- Profil Pädagogik
+
+3
+
+18'000
+
+9'000
+
+1.8.07
+
+FMS, KS Zürich Nord
+- Profil Gesundheit und Naturwissenschaften
+
+3
+
+18'000
+
+9'000
+
+1.8.07
+
+- Profil Kommunikation und Information
+
+3
+
+18'000
+
+9'000
+
+1.8.07
+
+- Profil Pädagogik
+
+3
+
+18'000
+
+9'000
+
+1.8.07
+
+1
+
+3‘300
+
+02
+
+Beschluss vom 30.3.2023
+
 Fachmittelschulen
 03
 
@@ -16714,17 +16709,11 @@ FMS, KS Rychenberg Winterthur
 - Profil Kommunikation und Information
 (5,5 JWL x 600, Gesamtkosten mit Rechnung)
 
-- Profil Musik
-(5,5 JWL x 600, Gesamtkosten mit Rechnung)
-
-- Profil Theater
-(5,5 JWL x 600, Gesamtkosten mit Rechnung)
-
 - Profil Pädagogik
 
 0.5
 
-9'050
+9'000
 
 ½-jähriger Lehrgang Fachmaturität Pädagogik
 
@@ -16812,11 +16801,11 @@ Pädagogik
 
 0.5
 
-9'050
+9'000
 
 8
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. ZH, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. ZH, gültig vom 1.8.2023 – 31.7.2024 -
 
 ZÜRICH
 
@@ -16827,11 +16816,11 @@ Schuljahre
 
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
 Kantonsbeitrag pro
 Semester
-per 1.8.22
+per 1.8.23
 
 Im RSA
 seit
@@ -16862,9 +16851,7 @@ VS
 
 1.8.06
 
-NW 1
-
-NW 1
+NW 1 NW 1
 
 ---
 
@@ -16982,11 +16969,10 @@ NW 1
 
 Aufnehmender Kanton
 Angebote des Kantons Zürich
-Beitragsstufe
+BeitragsSchultypen/Schulen/Schulstufen
+stufe
 Art. 7
 RSA 2009
-
-Schultypen/Schulen/Schulstufen
 
 C
 
@@ -17009,12 +16995,12 @@ Niveau gymnasiale Maturität, Vollzeit)
 
 03
 
-Beschluss 12.4.2022
+Beschluss vom 30.3.2023
 
 Voraussetzung:
-•
+
 Berufsmaturität
-•
+
 Fachmaturität Pädagogik oder anderes Profil
 (21 WL x 700)
 
@@ -17023,9 +17009,9 @@ Fachmaturität Pädagogik oder anderes Profil
 PH-Primar Vorkurs 2 (Aufnahmeprüfung auf
 Niveau Fachmaturität Pädagogik, Vollzeit)
 Voraussetzung:
-•
+
 Berufslehre
-•
+
 FMS
 (21 WL x 700)
 
@@ -17038,15 +17024,15 @@ Teilzeit)
 0.5
 
 Voraussetzung:
-•
+
 Berufsmaturität
-•
+
 Fachmaturität (nicht Profil Pädagogik)
 (24.8 WL x 700)
 
 9
 
-- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. ZH, gültig vom 1.8.2022 – 31.7.2023 -
+- Anhang II zum RSA 2009, Liste der beitragsberechtigten Schulen Kt. ZH, gültig vom 1.8.2023 – 31.7.2024 -
 
 ZÜRICH
 
@@ -17057,11 +17043,11 @@ Schuljahre
 
 Kantonsbeitrag pro
 Schuljahr
-per 1.8.22
+per 1.8.23
 
 Kantonsbeitrag pro
 Semester
-per 1.8.22
+per 1.8.23
 
 Im RSA
 seit
@@ -17086,9 +17072,9 @@ VS
 
 5
 
-17‘840
+18‘000
 
-8‘920
+9‘000
 
 1.8.00
 
@@ -17112,11 +17098,10 @@ NW1
 
 Aufnehmender Kanton
 Angebote des Kantons Zürich
-Beitragsstufe
+BeitragsSchultypen/Schulen/Schulstufen
+stufe
 Art. 7
 RSA 2009
-
-Schultypen/Schulen/Schulstufen
 
 D
 
@@ -17126,8 +17111,14 @@ Angebote für besonders Begabte
 
 Kunst- und Sportgymnasium am Mathematisch- Naturwissenschaftlichen Gymnasium
 Kantonsschule Rämibühl
-(22‘300 x 4 SJ = 89‘200 : 5 SJ = 17‘840)
+(22‘500 x 4 SJ = 90’000 : 5 SJ = 18’000)
 
-Beschluss 12.4.2022
+Beschluss vom 30.3.2023
+
+i
+
+i
+
+In den RSA-Listen werden Schuljahre sowohl nach Zählweise HarmoS als auch nach Zählweise ohne Kindergarten gerechnet aufgeführt. Die Zählweise, die im Standortkanton gilt, ist fett markiert.
 
 10
