@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.161"
 title: "Verordnung über die Bearbeitung von Personendaten des Staatspersonals"
 lang: "de"
-version: "2014-06-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/126.161/versions/4297/show_as_json"
+version: "2023-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/126.161/versions/5367/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15227"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Bearbeitung von Personendaten des Staatspersonals\*
 
-Vom 20.11.1990 (Stand 01.06.2014)
+Vom 20.11.1990 (Stand 01.08.2023)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -29,7 +29,7 @@ beschliesst:
 
 ###### § 3 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung gilt für das voll- und teilzeitlich beschäftigte Personal der kantonalen Verwaltung, der Gerichte, der kantonalen Schulen, der kantonalen Anstalten, des kantonalen Polizeikorps und der Solothurner Spitäler AG.\*
+<sup>1</sup> Diese Verordnung gilt für das voll- und teilzeitlich beschäftigte Personal der kantonalen Verwaltung, der Gerichte, der kantonalen Schulen, der kantonalen Anstalten, des kantonalen Polizeikorps, der Solothurner Spitäler AG und der Lehrpersonen der Volksschule.\*
 
 <sup>2</sup> …\*
 
@@ -120,6 +120,7 @@ GS 91, 831
 | 04.03.2014 | 01.06.2014 | § 13 Abs. 2 | geändert | GS 2014, 5 |
 | 04.03.2014 | 01.06.2014 | § 13 Abs. 3 | aufgehoben | GS 2014, 5 |
 | 04.03.2014 | 01.06.2014 | § 14 | aufgehoben | GS 2014, 5 |
+| 05.09.2022 | 01.08.2023 | § 3 Abs. 1 | geändert | GS 2022, 33 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -133,6 +134,7 @@ GS 91, 831
 | § 2 | 04.03.2014 | 01.06.2014 | aufgehoben | GS 2014, 5 |
 | § 3 Abs. 1 | 29.08.1994 | 01.01.1995 | geändert | - |
 | § 3 Abs. 1 | 04.03.2014 | 01.06.2014 | geändert | GS 2014, 5 |
+| § 3 Abs. 1 | 05.09.2022 | 01.08.2023 | geändert | GS 2022, 33 |
 | § 3 Abs. 2 | 04.03.2014 | 01.06.2014 | aufgehoben | GS 2014, 5 |
 | § 4 | 29.08.1994 | 01.01.1995 | totalrevidiert | - |
 | § 4 | 04.03.2014 | 01.06.2014 | Sachüberschrift geändert | GS 2014, 5 |
