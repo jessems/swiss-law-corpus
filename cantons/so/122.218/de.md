@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2022-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/5155/show_as_json"
+version: "2023-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/5366/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen
 
-Vom 25.05.2004 (Stand 01.01.2022)
+Vom 25.05.2004 (Stand 01.08.2023)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -222,27 +222,22 @@ beschliesst:
 - a)\* …
 - a<sup>bis</sup>)\* vom Departementssekretär oder von der Departementssekretärin:
   -  Bewilligung des Besuchs von allgemein bildenden Schulen auf der Sekundarstufe II und von tertiären Bildungsgängen ausserhalb des Kantons.
-- b)\* vom Vorsteher oder von der Vorsteherin des Volksschulamtes:
-  -  Befreiung von der Schulpflicht (§ 20 VSG);
-  -  Bewilligung zur beschleunigten Absolvierung der Schulpflicht (§ 19 Abs. 4<sup>bis</sup> VSG);
-  -  …
-  -  …
-  -  Bewilligung des Schulbesuchs in einer anderen Gemeinde (§ 20<sup>ter</sup> Abs. 2 VSG);
-  -  Beurlaubungen von Lehrpersonen an der Volksschule (§ 63 VSG);
-  -  …
-  -  Einsetzung von Arbeitsgruppen im Aufgabenbereich des Volksschulamtes;
-  -  Beschwerdeentscheide, die das Departement ihm oder ihr zur Erledigung zuweist;
-  -  Genehmigungen von öffentlich-rechtlichen Verträgen über die Bildung von Schulkreisen und von öffentlich-rechtlichen Verträgen zur Führung einzelner Schularten, Schulstufen oder Fächern ohne Schulkreisbildung (§§ 41 Abs. 3 und 44 Abs. 2 VSG);
-  -  Genehmigungen von Schulordnungen;
-  -  …
-  -  Einsatz von Stellvertretungen für Kursleiter oder Kursleiterinnen und Teilnehmer oder Teilnehmerinnen von Weiterbildungen;
-  -  Entlastung und Beurlaubung von Kursleitern oder Kursleiterinnen;
-  -  Ausnahmen von der Gestaltung der Blockzeiten (§ 10<sup>bis</sup> Abs. 3 VSG);
-  -  Sonderschulmassnahmen (§ 37<sup>ter</sup> Abs. 2 VSG);
-  -  pädagogisch-therapeutische Massnahmen (§ 37<sup>octies</sup> Abs. 2 VSG);
-  -  Erteilung, Wiedererteilung, Aberkennung und Entzug der Unterrichtsberechtigung (§ 50<sup>bis</sup> Abs. 1 VSG).
+- b)\* …
 - c)\* …
 - d)\* …
+- e)\* Vom Vorsteher oder von der Vorsteherin des Volksschulamtes:
+  -  Genehmigung der öffentlich-rechtlichen Verträge über die Bildung von Schulkreisen und der öffentlich-rechtlichen Verträge zur Führung einzelner Schulstufen und Fächer ohne Schulkreisbildung (§§ 13 Abs. 4 und 15 Abs. 2 Volksschulgesetz [VSG] vom 26. Januar 2022[^10]) sowie Genehmigung der kommunalen Schulordnungen (§ 74 Abs. 2 Bst. e VSG);
+  -  Aufnahme in das kantonale Spezialangebot Verhalten (§ 31 Abs. 4 VSG);
+  -  Einzelbeschulungen zu Hause nach einem Spitalaufenthalt (§ 33 Abs. 3 VSG);
+  -  Anordnung von Sonderschulmassnahmen (§ 35 Abs. 2 VSG);
+  -  Bewilligung zur beschleunigten Absolvierung der Schulpflicht (§ 45 Abs. 4 VSG);
+  -  Befreiung von der Schulpflicht (§ 46 Abs. 1 VSG);
+  -  Bewilligung des Schulbesuchs ausserhalb des Schulorts (§ 48 Abs. 2 VSG);
+  -  Erteilung und Entzug der Berufsausübungsbewilligungen für pädagogische und pädagogisch-therapeutische Tätigkeiten (§§ 68 und 69 VSG);
+  -  Erteilung und Entzug der Bewilligungen für Privatschulen und Privatunterricht (§§ 99, 100, 104 und 105 VSG);
+  -  Ausstellung von Gleichwertigkeitsanerkennungen (§ 33 Volksschulverordnung [VSV] vom 5. September 2022[^11]);
+  -  Beschwerdeentscheide, die das Departement dem Volksschulamt zur Erledigung zuweist;
+  -  Beurlaubung von Lehrpersonen (§ 344 Gesamtarbeitsvertrag [GAV] vom 25. Oktober 2004[^12]).
 
 ### 2.2.4. Geschäftskreis des Finanzdepartementes
 
@@ -262,7 +257,7 @@ beschliesst:
 - e)\* vom Chef oder von der Chefin des Amtes für Finanzen
   -  Verfügungen zur Rückforderung der unentgeltlichen Rechtspflege.
 - f)\* vom Amtsschreiberei-Inspektor oder der Amtsschreiberei-Inspektorin
-  -  die Verzichtserklärung, gegen die Erteilung von Bewilligungen der kantonalen Bewilligungsbehörde gemäss Artikel 83 Absatz 3 Bundesgesetz über das bäuerliche Bodenrecht[^10] beim Verwaltungsgericht Beschwerde zu erheben.
+  -  die Verzichtserklärung, gegen die Erteilung von Bewilligungen der kantonalen Bewilligungsbehörde gemäss Artikel 83 Absatz 3 Bundesgesetz über das bäuerliche Bodenrecht[^13] beim Verwaltungsgericht Beschwerde zu erheben.
 - g)\* vom Chef oder von der Chefin oder vom Leiter oder von der Leiterin der Abteilung Rechtsdienst/Versicherungen des Personalamts
   -  Verfügungen im Zusammenhang mit Anstellungsverhältnissen.
 
@@ -325,7 +320,7 @@ beschliesst:
 
 ###### § 8
 
-<sup>1</sup> Diese Verordnung tritt am 1. August 2004 in Kraft und ersetzt die Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen vom 18. Dezember 1995[^11]. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
+<sup>1</sup> Diese Verordnung tritt am 1. August 2004 in Kraft und ersetzt die Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen vom 18. Dezember 1995[^14]. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
 
 Die Einspruchsfrist ist am 12. August 2004 unbenutzt abgelaufen.
 
@@ -605,6 +600,8 @@ GS 99, 156
 | 25.10.2021 | 01.01.2022 | § 4 Abs. 1, i), 4. | geändert | GS 2021, 47 |
 | 25.10.2021 | 01.01.2022 | § 4 Abs. 1, i), 5. | eingefügt | GS 2021, 47 |
 | 25.10.2021 | 01.01.2022 | § 4 Abs. 1, i), 6. | eingefügt | GS 2021, 47 |
+| 05.09.2022 | 01.08.2023 | § 5 Abs. 1, b) | aufgehoben | GS 2022, 33 |
+| 05.09.2022 | 01.08.2023 | § 5 Abs. 1, e) | eingefügt | GS 2022, 33 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -815,6 +812,7 @@ GS 99, 156
 | § 5 Abs. 1, a<sup>bis</sup>) | 18.12.2012 | 01.04.2013 | eingefügt | GS 2012, 87 |
 | § 5 Abs. 1, b) | 06.06.2006 | 01.08.2006 | geändert | - |
 | § 5 Abs. 1, b) | 18.12.2012 | 01.04.2013 | geändert | GS 2012, 87 |
+| § 5 Abs. 1, b) | 05.09.2022 | 01.08.2023 | aufgehoben | GS 2022, 33 |
 | § 5 Abs. 1, b), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 5 Abs. 1, b), 1<sup>bis</sup> | 20.09.2016 | 01.01.2017 | eingefügt | GS 2016, 30 |
 | § 5 Abs. 1, b), 2. | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
@@ -840,6 +838,7 @@ GS 99, 156
 | § 5 Abs. 1, c) | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
 | § 5 Abs. 1, d) | 01.04.2008 | 01.08.2008 | geändert | - |
 | § 5 Abs. 1, d) | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
+| § 5 Abs. 1, e) | 05.09.2022 | 01.08.2023 | eingefügt | GS 2022, 33 |
 | § 6 Abs. 1, a), 3. | 01.04.2008 | 01.08.2008 | geändert | - |
 | § 6 Abs. 1, b) | 01.04.2008 | 01.08.2008 | aufgehoben | - |
 | § 6 Abs. 1, c) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
@@ -888,5 +887,8 @@ GS 99, 156
 [^7]: BGS 331.11.
 [^8]: BGS 511.11.
 [^9]: BGS 331.11.
-[^10]: SR 211.412.11.
-[^11]: GS 93, 734 (BGS 122.218).
+[^10]: BGS 413.111.
+[^11]: BGS 413.121.1.
+[^12]: BGS 126.3.
+[^13]: SR 211.412.11.
+[^14]: GS 93, 734 (BGS 122.218).
