@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "647.12"
 title: "Verordnung für die Schulleitung und die Schulsekretariate"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/227322/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231285/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1966"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 für die Schulleitung und die Schulsekretariate *
-Vom 13. Mai 2003 (Stand 1. August 2022)
+Vom 13. Mai 2003 (Stand 1. August 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -641,32 +641,48 @@ Die Bildungs-, Kultur- und Sportdirektion nimmt die Einreihung in das Lohnband u
 1
 Den Schulen der Sekundarstufe I stehen für Schulsekretariatsaufgaben folgende Stellenprozente zur Verfügung: *
 a. * Birsfelden und Reigoldswil
-je 50 %;
+je 60 %;
 b. * Aesch, Frenkendorf und Waldenburgertal
-je 70 %;
+je 80 %;
 *
 c.
-Gelterkinden, Laufen-Zwingen, Oberwil, Pratteln, Reinach
-und Therwil
-je 90 %;
+Gelterkinden, Oberwil, Pratteln, Reinach und Therwil
+je 110 %;
+d. * Allschwil, Binningen, Laufen-Zwingen und Muttenz
+je 120 %;
+e. * Arlesheim-Münchenstein
+130 %;
+f. * Sissach
+140 %;
 *
-d.
-Allschwil, Arlesheim-Münchenstein, Binningen und Muttenz
-je 100 %;
-e. * Sissach
-110 %;
-f. * Liestal
-120 %.
+g.
+Liestal
+160 %.
 2
 …*
 3
 …*
 4
 …*
+5
+Die anrechenbare Arbeitszeit wird alle 4 Jahre zeitgleich mit der Überprüfung
+der Leitungszeit der Schulleitungen vom Amt für Volksschulen überprüft und
+bei Bedarf angepasst. *
+6
+Die Aufgaben der Schulsekretariate werden alle 4 Jahre zeitgleich mit der
+Überprüfung der Aufgaben der Schulleitungen vom Amt für Volksschulen überprüft. *
 § 32e * Befristete Umwandlung
 1
 Bei speziellem Bedarf kann an den Volksschulen auf Antrag der Schulleitung
 beim Schulrat die Schulleitungszeit in Sekretariatszeit und umgekehrt umgewandelt werden. Der Umrechnungsfaktor erschliesst sich aus der Lohnbanddifferenz zwischen Schulleitung und Sekretariat. Die Umwandlung ist immer befristet und bedarf einer schriftlichen Anzeige mit Begründung an die Personalabteilung der BKSD. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+13
+
+647.12
 
 8 Schlussbestimmungen *
 § 33
@@ -678,21 +694,13 @@ Verordnung vom 17. Juli 2001 4) über die zeitliche und finanzielle Abgeltung de
 b.
 Regierungsratsverordnung vom 2. Dezember 19805) über die Pflichten
 und Rechte der Schulleiter an den Volksschulen.
-4) GS 34.232
-5) GS 27.615
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-13
-
-647.12
-
 § 34
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2003 in Kraft.
+
+4) GS 34.232
+5) GS 27.615
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2591,6 +2599,96 @@ geändert
 
 GS 2022.015
 
+17.01.2023
+
+01.08.2023
+
+§ 32d Abs. 1, lit. a.
+
+geändert
+
+GS 2023.006
+
+17.01.2023
+
+01.08.2023
+
+§ 32d Abs. 1, lit. b.
+
+geändert
+
+GS 2023.006
+
+17.01.2023
+
+01.08.2023
+
+§ 32d Abs. 1, lit. c.
+
+geändert
+
+GS 2023.006
+
+17.01.2023
+
+01.08.2023
+
+§ 32d Abs. 1, lit. d.
+
+geändert
+
+GS 2023.006
+
+17.01.2023
+
+01.08.2023
+
+§ 32d Abs. 1, lit. e.
+
+geändert
+
+GS 2023.006
+
+17.01.2023
+
+01.08.2023
+
+§ 32d Abs. 1, lit. f.
+
+geändert
+
+GS 2023.006
+
+17.01.2023
+
+01.08.2023
+
+§ 32d Abs. 1, lit. g.
+
+eingefügt
+
+GS 2023.006
+
+17.01.2023
+
+01.08.2023
+
+§ 32d Abs. 5
+
+eingefügt
+
+GS 2023.006
+
+17.01.2023
+
+01.08.2023
+
+§ 32d Abs. 6
+
+eingefügt
+
+GS 2023.006
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
@@ -4308,6 +4406,16 @@ geändert
 
 GS 2022.015
 
+§ 32d Abs. 1, lit. a.
+
+17.01.2023
+
+01.08.2023
+
+geändert
+
+GS 2023.006
+
 § 32d Abs. 1, lit. b.
 
 04.04.2017
@@ -4327,6 +4435,16 @@ GS 2017.025
 geändert
 
 GS 2022.015
+
+§ 32d Abs. 1, lit. b.
+
+17.01.2023
+
+01.08.2023
+
+geändert
+
+GS 2023.006
 
 § 32d Abs. 1, lit. c.
 
@@ -4348,6 +4466,16 @@ geändert
 
 GS 2022.015
 
+§ 32d Abs. 1, lit. c.
+
+17.01.2023
+
+01.08.2023
+
+geändert
+
+GS 2023.006
+
 § 32d Abs. 1, lit. d.
 
 04.04.2017
@@ -4367,6 +4495,16 @@ GS 2017.025
 geändert
 
 GS 2022.015
+
+§ 32d Abs. 1, lit. d.
+
+17.01.2023
+
+01.08.2023
+
+geändert
+
+GS 2023.006
 
 § 32d Abs. 1, lit. e.
 
@@ -4388,6 +4526,16 @@ geändert
 
 GS 2022.015
 
+§ 32d Abs. 1, lit. e.
+
+17.01.2023
+
+01.08.2023
+
+geändert
+
+GS 2023.006
+
 § 32d Abs. 1, lit. f.
 
 04.04.2017
@@ -4407,6 +4555,26 @@ GS 2017.025
 geändert
 
 GS 2022.015
+
+§ 32d Abs. 1, lit. f.
+
+17.01.2023
+
+01.08.2023
+
+geändert
+
+GS 2023.006
+
+§ 32d Abs. 1, lit. g.
+
+17.01.2023
+
+01.08.2023
+
+eingefügt
+
+GS 2023.006
 
 § 32d Abs. 2
 
@@ -4437,6 +4605,26 @@ GS 2017.025
 aufgehoben
 
 GS 2017.025
+
+§ 32d Abs. 5
+
+17.01.2023
+
+01.08.2023
+
+eingefügt
+
+GS 2023.006
+
+§ 32d Abs. 6
+
+17.01.2023
+
+01.08.2023
+
+eingefügt
+
+GS 2023.006
 
 § 32e
 
