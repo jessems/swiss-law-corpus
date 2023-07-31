@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "184.16"
 title: "Verordnung über das kantonale Bezugssystem von Daten von Personen, von Organisationen und von Verzeichnissen (Pilotprojekt)"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220571/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231291/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33327"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über das kantonale Bezugssystem von Daten
 von Personen, von Organisationen und von Verzeichnissen
 (Pilotprojekt)
-vom 24.06.2019 (Fassung in Kraft getreten am 01.01.2022)
+vom 24.06.2019 (Fassung in Kraft getreten am 01.08.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 2. November 2016 über den E-GovernmentSchalter des Staates (E-GovSchG), umgewandelt in das E-GovernmentGesetz vom 18. Dezember 2020 (E-GovG), insbesondere auf die Artikel 17–
@@ -630,8 +630,9 @@ ANHANG 5 – Sicherheit, Datenschutz und Aufsicht (Art. 10)
 
 Art. A5-1 Allgemeine Bestimmungen
 1
-Der Schutz der Daten des kantonalen Bezugssystems wird mit den Massnahmen, die darauf abzielen, die Sicherheit der Information allgemein sicherzustellen, und Massnahmen, die innerhalb der Informatiksicherheit getroffen
-werden, harmonisiert. Die konkreten Informatiksicherheitsmassnahmen werden vom ITA, entsprechend den existierenden Risiken und Technologien, beantragt und umgesetzt.
+Der Schutz der Daten des kantonalen Bezugssystems wird mit den Massnahmen für die Sicherstellung der allgemeinen Informationssicherheit harmonisiert. Die Massnahmen für die Sicherheit der Informatikmittel werden vom
+ITA, entsprechend den existierenden Risiken und Technologien, beantragt
+und umgesetzt.
 Art. A5-2 Protokollierung und Nachprüfbarkeit der Verarbeitungsvorgänge
 1
 Die Verarbeitungsvorgänge der Daten des kantonalen Bezugssystems sind
@@ -666,6 +667,7 @@ Beschluss
 31.01.2022
 31.01.2022
 31.01.2022
+06.07.2023
 
 Berührtes Element
 Erlass
@@ -679,6 +681,7 @@ Art. A3-1 Abs. 3
 Art. A5-3
 Art. A5-3 Abs. 1
 Art. A5-3 Abs. 2
+Art. A5-1 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -692,6 +695,7 @@ geändert
 Titel geändert
 geändert
 geändert
+geändert
 
 Inkrafttreten
 01.08.2019
@@ -705,6 +709,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.08.2023
 
 Quelle (ASF seit 2002)
 2019_053
@@ -718,6 +723,7 @@ Quelle (ASF seit 2002)
 2022_010
 2022_010
 2022_010
+2023_062
 
 Inkrafttreten
 01.08.2019
@@ -728,6 +734,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.08.2023
 01.01.2022
 01.01.2022
 01.01.2022
@@ -741,6 +748,7 @@ Quelle (ASF seit 2002)
 2022_010
 2022_010
 2022_010
+2023_062
 2022_010
 2022_010
 2022_010
@@ -755,12 +763,14 @@ Art. 10 Abs. 3
 Art. 12 Abs. 2
 Art. A2-5 Abs. 1, f)
 Art. A3-1 Abs. 3
+Art. A5-1 Abs. 1
 Art. A5-3
 Art. A5-3 Abs. 1
 Art. A5-3 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
 geändert
 geändert
 geändert
@@ -781,6 +791,7 @@ Beschluss
 31.01.2022
 31.01.2022
 31.01.2022
+06.07.2023
 31.01.2022
 31.01.2022
 31.01.2022

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "184.16"
 title: "Verordnung über das kantonale Bezugssystem von Daten von Personen, von Organisationen und von Verzeichnissen (Pilotprojekt)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220571/fr"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231291/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33327"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance concernant la mise en œuvre du Référentiel
 cantonal de données de personnes, organisations et
 nomenclatures (projet pilote)
-du 24.06.2019 (version entrée en vigueur le 01.01.2022)
+du 24.06.2019 (version entrée en vigueur le 01.08.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 2 novembre 2016 sur le guichet de cyberadministration (LGCyb)
@@ -631,8 +631,9 @@ ANNEXE 5 – Sécurité, protection des données et surveillance
 Art. A5-1 En général
 1
 La protection des données du Référentiel cantonal est harmonisée avec les
-mesures visant à assurer la sécurité de l'information en général ainsi qu'avec
-les mesures prises à titre de sécurité informatique. Les mesures de sécurité informatique concrètes sont proposées et mises en œuvre par le SITel en fonction des risques et des technologies existantes.
+mesures visant à assurer la sécurité de l'information en général. Les mesures
+prises à titre de sécurité des moyens informatiques sont proposées et mises en
+œuvre par le SITel en fonction des risques et des technologies existantes.
 Art. A5-2 Journalisation et traçabilité des opérations de traitement
 1
 Les opérations de traitement sur les données du Référentiel cantonal font
@@ -679,6 +680,7 @@ Elément touché
 31.01.2022
 31.01.2022
 31.01.2022
+06.07.2023
 
 Acte
 Préambule
@@ -691,6 +693,7 @@ Art. A3-1 al. 3
 Art. A5-3
 Art. A5-3 al. 1
 Art. A5-3 al. 2
+Art. A5-1 al. 1
 
 Type de
 modification
@@ -705,6 +708,7 @@ modifié
 titre modifié
 modifié
 modifié
+modifié
 
 Entrée en
 vigueur
@@ -719,6 +723,7 @@ vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.08.2023
 
 Source (ROF depuis 2002)
 
@@ -732,6 +737,7 @@ vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.08.2023
 01.01.2022
 01.01.2022
 01.01.2022
@@ -749,6 +755,7 @@ Source (ROF depuis 2002)
 2022_010
 2022_010
 2022_010
+2023_062
 
 Tableau des modifications – Par article
 Elément touché
@@ -760,6 +767,7 @@ Art. 10 al. 3
 Art. 12 al. 2
 Art. A2-5 al. 1, f)
 Art. A3-1 al. 3
+Art. A5-1 al. 1
 Art. A5-3
 Art. A5-3 al. 1
 Art. A5-3 al. 2
@@ -767,6 +775,7 @@ Art. A5-3 al. 2
 Type de
 modification
 acte de base
+modifié
 modifié
 modifié
 modifié
@@ -787,6 +796,7 @@ Adoption
 31.01.2022
 31.01.2022
 31.01.2022
+06.07.2023
 31.01.2022
 31.01.2022
 31.01.2022
@@ -801,6 +811,7 @@ Adoption
 2022_010
 2022_010
 2022_010
+2023_062
 2022_010
 2022_010
 2022_010
