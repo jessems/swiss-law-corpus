@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.211"
 title: "Reglement über die Leistungsbeurteilung an der Volksschule des Kantons Basel-Landschaft"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/222466/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/252973/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34003"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Reglement über die Leistungsbeurteilung an der
 Volksschule des Kantons Basel-Landschaft
-Vom 26. März 2022 (Stand 1. August 2022)
+Vom 26. März 2022 (Stand 1. August 2023)
 Die Bildungs-, Kultur- und Sportdirektion,
 gestützt auf § 17 der Verordnung über die schulische Laufbahn (Laufbahnverordnung) vom 11. Juni 20131),
 beschliesst auf Antrag des Amts für Volksschulen:
@@ -27,11 +27,13 @@ Kantons Basel-Landschaft.
 § 2
 Grundsätze
 1
-Die Leistungsbeurteilung der Schülerinnen und Schüler ist Teil des Berufsauftrags der Lehrerinnen und Lehrer.
+Die formative und summative Leistungsbeurteilung der Schülerinnen und
+Schüler ist Teil des Berufsauftrags der Lehrerinnen und Lehrer. *
 2
 Die Lehrerinnen und Lehrer haben ihre Bewertungen zu verantworten und
-müssen sie belegen können. Im Rekursfall hat die Schülerin oder der Schüler
-die entsprechenden Originale beizubringen, sofern sie sich nicht bei der Lehrperson befinden.
+müssen sie belegen können. Im Fall einer Beschwerde hat die Schülerin oder
+der Schüler die entsprechenden Originale beizubringen, sofern sie sich nicht
+bei der Lehrperson befinden. *
 3
 Die Lehrerinnen und Lehrer haben bei Leistungserhebungen eine repräsentative Auswahl des behandelten Stoffes zu berücksichtigen und deren Schwierigkeitsgrad gemäss den vorbereitenden Übungen im Unterricht entsprechend zu
 gestalten.
@@ -41,13 +43,15 @@ Lernziele, Leistungsanforderungen und die damit verbundenen Aspekte der
 Beurteilung und nehmen ihre Verantwortung für die Förderung und Bewertung
 der Schülerinnen und Schüler wahr.
 5
-Sie geben die Rahmenbedingungen für die Bewertung der Leistungserhebungen rechtzeitig bekannt.
-§ 3
-Bewertung
-1
-Bewertet werden überprüfbare Leistungen, insbesondere Wissen, Fähigkeiten und Fertigkeiten.
-2
-Einsatz und Arbeitshaltung werden nicht bewertet.
+Sie geben den Schülerinnen und Schülern die Rahmenbedingungen für die
+Beurteilung der Leistungserhebungen zu Beginn der Beurteilungsperiode bekannt. *
+6
+Die Beurteilung muss transparent sein. *
+7
+Bei Beurteilung mit Prädikaten werden die Schülerinnen und Schüler über die
+folgenden Rahmenbedingungen informiert: *
+a.
+Kriterien, die der Beurteilung zu Grunde liegen («worauf kommt es an»);
 1) SGS 640.21
 
 * Änderungstabellen am Schluss des Erlasses
@@ -58,12 +62,30 @@ GS 2022.072
 
 640.211
 
-Der Durchschnitt aller Noten von Leistungserhebungen wird für die Zeugnisnote auf die nächste halbe Note gerundet; ergibt sich eine Viertelsnote, so ist
-die Zeugnisnote aufzurunden.
-4
-Bei der Bewertung mit Prädikaten wird im Zeugnis der aktuelle Kompetenz stand am Ende der Beurteilungsperiode abgebildet.
+b.
+Bereiche, die für das Zeugnisprädikat berücksichtigt werden.
+8
+Bei Beurteilung mit Noten werden die Schülerinnen und Schüler über folgende Rahmenbedingungen informiert: *
+a.
+Kriterien, die der Beurteilung zu Grunde liegen («worauf kommt es an»);
+b.
+Gewichtung der einzelnen Noten in jedem Fach;
+c.
+Bereiche, die für die Zeugnisnote mitberücksichtigt werden;
+d.
+das Verfahren zur Errechnung der Zeugnisnote.
+§ 3
+Bewertung
+1
+Bewertet werden überprüfbare Leistungen, insbesondere Wissen, Fähigkeiten und Fertigkeiten.
+2
+Einsatz und Arbeitshaltung werden bei der Leistungsbeurteilung nicht bewertet, sie fliessen in die Gesamtbeurteilung ein. *
+2bis
+Disziplinarnoten sind nicht zulässig. *
 3
-
+…*
+4
+…*
 § 4
 Leistungserhebung
 1
@@ -72,8 +94,17 @@ a.
 schriftliche Arbeiten;
 b.
 praktische und gestalterische Arbeiten;
-c.
-mündliche Prüfungen und Leistungen sowie Referate.
+c. * mündliche Prüfungen und Leistungen sowie Referate;
+d. * mündliche und praktische Beiträge.
+1bis
+Die verschiedenen Arten von Leistungserhebungen sind gleichwertig und
+grundsätzlich in allen Fächern zulässig. *
+1ter
+Die Bewertung einer repräsentativen Anzahl von mündlichen Leistungen ist
+in den Sprachen obligatorisch, für die anderen Fächer freiwillig. Die Dauer des
+Beobachtungszeitraums, die Bewertungskriterien und Form und Zeitpunkt der
+Rückmeldung und Bewertung sind den Schülerinnen und Schülern zu Beginn
+der Beurteilungsperiode bekanntzugeben. *
 2
 Es bestehen folgende Durchführungsformen von Leistungserhebungen:
 a.
@@ -89,29 +120,6 @@ Die Schulen definieren im Rahmen ihres pädagogischen Konzepts ihres
 Schulprogramms folgende Eckpfeiler für Leistungserhebungen:
 a.
 Prüfungsinhalte und Anforderungsniveau;
-b.
-Ausgestaltungsform der analogen Leistungserhebungen;
-c.
-Ausgestaltungsform der digitalen Leistungserhebungen;
-d.
-IT-Infrastruktur für die jeweiligen Prüfungsformen;
-e.
-alternative Leistungserhebung bei Störung der IT-Infrastruktur;
-f.
-Form der eidesstattlichen Erklärung für analoge und digitale Leistungserhebungen.
-§ 5
-Gewichtung der Leistungserhebungen
-1
-Die Leistungserhebungen gemäss § 4 werden bewertet und können unterschiedlich gewichtet werden.
-2
-Vor Ansetzung der Leistungserhebung sind die Lernziele und die Gewichtung
-der Bewertung bekannt zu geben.
-§ 6
-
-Rahmenbedingungen der Leistungserhebungen und der Bewertung
-1
-Bei Jahrespromotionen in der Primarschule sowie in der 1. und 2. Klasse der
-Sekundarschule entspricht die Mindestanzahl an ganzzählenden Einzelbewertungen in einem Fach der Anzahl Wochenlektionen plus 2. Ausnahmen beschliesst die Schulleitung.
 2) SGS 162
 
 * Änderungstabellen am Schluss des Erlasses
@@ -122,19 +130,61 @@ GS 2022.072
 
 640.211
 
-Im Zeugnis des 1. Semesters der 3. Klasse der Sekundarschule entspricht
-die Mindestanzahl an ganzzählenden Einzelbewertungen in Fächern mit 2 Wochenlektionen der Anzahl 2. In den anderen Fächern ist die Mindestanzahl an
-ganzzählenden Einzelbewertungen 3. Ausnahmen beschliesst die Schulleitung.
-3
-Im Zeugnis des 2. Semesters der 3. Klasse der Sekundarschule wird Abs. 1
-angewendet, wobei die Leistungsbewertungen der beiden Semester möglichst
-in gleichen Teilen in die Zeugnisnote einfliessen sollen.
-4
-Die Bewertung von mündlichen Leistungen ist in den Sprachen obligatorisch,
-für die anderen Fächer freiwillig. Die Dauer des Beobachtungszeitraums, die
-Bewertungskriterien und Form und Zeitpunkt der Rückmeldung und Bewertung
-sind den Schülerinnen und Schülern zu Beginn der Beurteilungsperiode bekanntzugeben.
+b.
+c.
+d.
+e.
+f.
+
+Ausgestaltungsform der analogen Leistungserhebungen;
+Ausgestaltungsform der digitalen Leistungserhebungen;
+IT-Infrastruktur für die jeweiligen Prüfungsformen;
+alternative Leistungserhebung bei Störung der IT-Infrastruktur;
+Form der eidesstattlichen Erklärung für analoge und digitale Leistungserhebungen.
+
+§ 5
+Gewichtung der Leistungserhebungen
+1
+Die Leistungserhebungen gemäss § 4 werden bewertet und können unterschiedlich gewichtet werden.
 2
+Vor Ansetzung der Leistungserhebung sind die Lernziele und die Gewichtung
+der Bewertung bekannt zu geben.
+§ 6
+Anzahl Leistungserhebungen *
+1
+Den Jahrespromotionen in der Primarschule entspricht die Mindestanzahl an
+ganzzählenden Leistungserhebungen der Anzahl Wochenlektionen. Ausnahmen beschliesst die Schulleitung. *
+1bis
+Bei den Jahrespromotionen in der 1. und 2. Klasse der Sekundarschule entspricht die Mindestanzahl an ganzzählenden Leistungserhebungen in einem
+Fach der Anzahl Wochenlektionen plus 2. Ausnahmen beschliesst die Schulleitung. *
+2
+Im Zeugnis des 1. Semesters der 3. Klasse der Sekundarschule entspricht
+die Mindestanzahl an ganzzählenden Leistungserhebungen in Fächern mit
+2 Wochenlektionen der Anzahl 2. In den anderen Fächern ist die Mindestanzahl an ganzzählenden Leistungserhebungen 3. Ausnahmen beschliesst die
+Schulleitung. *
+3
+Im Zeugnis des 2. Semesters der 3. Klasse der Sekundarschule wird Abs. 1bis
+angewendet, wobei die Leistungsbeurteilungen der beiden Semester möglichst
+in gleichen Teilen in die Zeugnisnote einfliessen sollen. *
+4
+…*
+§ 6a *
+
+Verfahren zur Bestimmung der Zeugnisprädikate und zur Errechnung der Zeugnisnoten
+1
+Zeugnisprädikate geben den Kompetenzstand der Schülerinnen und Schüler
+am Ende der Beurteilungsperiode zusammenfassend wieder.
+2
+Der Durchschnitt aller Noten von Leistungserhebungen wird für die Zeugnisnote auf die nächste halbe Note gerundet; ergibt sich eine Viertelnote, so ist
+die Zeugnisnote aufzurunden.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2022.072
+
+640.211
+
+4
 
 § 7
 Notenschluss
@@ -146,36 +196,26 @@ maximal 1 Woche abweichend zur Regelung, beschliesst die Schulleitung.
 Der Notenschluss für das 1. Semester der 3. Klasse der Sekundarschule wird
 durch die Schulleitung einheitlich festgelegt und frühestens auf Freitag vor den
 Weihnachtsferien angesetzt.
-§ 8
-Unredliches Verhalten anlässlich einer Leistungserhebung
-1
-Unredliches Verhalten in einer Prüfung kann mit einem Abzug in der Bewertung oder mit dem Einziehen und der Wiederholung der Prüfung geahndet werden. Die Lehrperson entscheidet über die Höhe des Abzugs je nach Schwere
-des Falls.
+§ 8*
+
+…
+
 § 9
 Zeugnisabgabe
 1
-Die Zeugnisse werden in der Regel 1 Woche nach Notenschluss, jedoch spätestens am Ende der zweitletzten Woche vor Ende der Beurteilungsperiode,
-abgegeben. Im 2. Semester der 3. Klasse der Sekundarschule wird lediglich
-eine Kopie ausgehändigt. Ausnahmen beschliesst die Schulleitung.
+Die Zeugnisse werden in der Regel 1 Woche nach Notenschluss, jedoch spätestens am Ende der zweitletzten Woche vor Ende der Beurteilungsperiode
+(Semester oder Schuljahr), abgegeben. Im 2. Semester der 3. Klasse der Sekundarschule wird lediglich eine Kopie ausgehändigt. Ausnahmen beschliesst
+die Schulleitung. *
 2
 Das Zeugnis bzw. die Kopie des Zeugnisses ist innert Wochenfrist unterzeichnet zurückzugeben. Ausnahmen beschliesst die Klassenlehrperson.
 3
 Wird das Zeugnis nicht innert Frist oder ohne Unterschrift der Erziehungsberechtigten zurückgegeben, nimmt die Klassenlehrperson Kontakt mit den Erziehungsberechtigten auf.
 4
 Wird die Unterschrift verweigert, wird der Vermerk «Kenntnisnahme verweigert» im Zeugnis vermerkt.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2022.072
-
-4
-
-640.211
-
+5
 Das Originalzeugnis am Ende des 2. Semesters der 3. Klasse der Sekundarschule wird unmittelbar vor den Sommerferien abgegeben, sofern die Schülerin
 oder der Schüler allen Verpflichtungen gegenüber der Schule nachgekommen
 ist.
-5
-
 § 10
 Übergangsbestimmungen
 1
@@ -212,6 +252,236 @@ Erstfassung
 
 GS 2022.072
 
+22.08.2023
+
+01.08.2023
+
+§ 2 Abs. 1
+
+geändert
+
+GS 2023.063
+
+22.08.2023
+
+01.08.2023
+
+§ 2 Abs. 2
+
+geändert
+
+GS 2023.063
+
+22.08.2023
+
+01.08.2023
+
+§ 2 Abs. 5
+
+geändert
+
+GS 2023.063
+
+22.08.2023
+
+01.08.2023
+
+§ 2 Abs. 6
+
+eingefügt
+
+GS 2023.063
+
+22.08.2023
+
+01.08.2023
+
+§ 2 Abs. 7
+
+eingefügt
+
+GS 2023.063
+
+22.08.2023
+
+01.08.2023
+
+§ 2 Abs. 8
+
+eingefügt
+
+GS 2023.063
+
+22.08.2023
+
+01.08.2023
+
+§ 3 Abs. 2
+
+geändert
+
+GS 2023.063
+
+22.08.2023
+
+01.08.2023
+
+§ 3 Abs. 2bis
+
+eingefügt
+
+GS 2023.063
+
+22.08.2023
+
+01.08.2023
+
+§ 3 Abs. 3
+
+aufgehoben
+
+GS 2023.063
+
+22.08.2023
+
+01.08.2023
+
+§ 3 Abs. 4
+
+aufgehoben
+
+GS 2023.063
+
+22.08.2023
+
+01.08.2023
+
+§ 4 Abs. 1, Bst. c.
+
+geändert
+
+GS 2023.063
+
+22.08.2023
+
+01.08.2023
+
+§ 4 Abs. 1, Bst. d.
+
+eingefügt
+
+GS 2023.063
+
+22.08.2023
+
+01.08.2023
+
+§ 4 Abs. 1bis
+
+eingefügt
+
+GS 2023.063
+
+22.08.2023
+
+01.08.2023
+
+§ 4 Abs. 1ter
+
+eingefügt
+
+GS 2023.063
+
+22.08.2023
+
+01.08.2023
+
+§6
+
+Titel geändert
+
+GS 2023.063
+
+22.08.2023
+
+01.08.2023
+
+§ 6 Abs. 1
+
+geändert
+
+GS 2023.063
+
+22.08.2023
+
+01.08.2023
+
+§ 6 Abs. 1bis
+
+eingefügt
+
+GS 2023.063
+
+22.08.2023
+
+01.08.2023
+
+§ 6 Abs. 2
+
+geändert
+
+GS 2023.063
+
+22.08.2023
+
+01.08.2023
+
+§ 6 Abs. 3
+
+geändert
+
+GS 2023.063
+
+22.08.2023
+
+01.08.2023
+
+§ 6 Abs. 4
+
+aufgehoben
+
+GS 2023.063
+
+22.08.2023
+
+01.08.2023
+
+§ 6a
+
+eingefügt
+
+GS 2023.063
+
+22.08.2023
+
+01.08.2023
+
+§8
+
+aufgehoben
+
+GS 2023.063
+
+22.08.2023
+
+01.08.2023
+
+§ 9 Abs. 1
+
+geändert
+
+GS 2023.063
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2022.072
@@ -220,7 +490,7 @@ GS 2022.072
 
 6
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
 Beschlussdatum
@@ -240,6 +510,236 @@ Erlass
 Erstfassung
 
 GS 2022.072
+
+§ 2 Abs. 1
+
+22.08.2023
+
+01.08.2023
+
+geändert
+
+GS 2023.063
+
+§ 2 Abs. 2
+
+22.08.2023
+
+01.08.2023
+
+geändert
+
+GS 2023.063
+
+§ 2 Abs. 5
+
+22.08.2023
+
+01.08.2023
+
+geändert
+
+GS 2023.063
+
+§ 2 Abs. 6
+
+22.08.2023
+
+01.08.2023
+
+eingefügt
+
+GS 2023.063
+
+§ 2 Abs. 7
+
+22.08.2023
+
+01.08.2023
+
+eingefügt
+
+GS 2023.063
+
+§ 2 Abs. 8
+
+22.08.2023
+
+01.08.2023
+
+eingefügt
+
+GS 2023.063
+
+§ 3 Abs. 2
+
+22.08.2023
+
+01.08.2023
+
+geändert
+
+GS 2023.063
+
+§ 3 Abs. 2bis
+
+22.08.2023
+
+01.08.2023
+
+eingefügt
+
+GS 2023.063
+
+§ 3 Abs. 3
+
+22.08.2023
+
+01.08.2023
+
+aufgehoben
+
+GS 2023.063
+
+§ 3 Abs. 4
+
+22.08.2023
+
+01.08.2023
+
+aufgehoben
+
+GS 2023.063
+
+§ 4 Abs. 1, Bst. c.
+
+22.08.2023
+
+01.08.2023
+
+geändert
+
+GS 2023.063
+
+§ 4 Abs. 1, Bst. d.
+
+22.08.2023
+
+01.08.2023
+
+eingefügt
+
+GS 2023.063
+
+§ 4 Abs. 1bis
+
+22.08.2023
+
+01.08.2023
+
+eingefügt
+
+GS 2023.063
+
+§ 4 Abs. 1ter
+
+22.08.2023
+
+01.08.2023
+
+eingefügt
+
+GS 2023.063
+
+§6
+
+22.08.2023
+
+01.08.2023
+
+Titel geändert
+
+GS 2023.063
+
+§ 6 Abs. 1
+
+22.08.2023
+
+01.08.2023
+
+geändert
+
+GS 2023.063
+
+§ 6 Abs. 1bis
+
+22.08.2023
+
+01.08.2023
+
+eingefügt
+
+GS 2023.063
+
+§ 6 Abs. 2
+
+22.08.2023
+
+01.08.2023
+
+geändert
+
+GS 2023.063
+
+§ 6 Abs. 3
+
+22.08.2023
+
+01.08.2023
+
+geändert
+
+GS 2023.063
+
+§ 6 Abs. 4
+
+22.08.2023
+
+01.08.2023
+
+aufgehoben
+
+GS 2023.063
+
+§ 6a
+
+22.08.2023
+
+01.08.2023
+
+eingefügt
+
+GS 2023.063
+
+§8
+
+22.08.2023
+
+01.08.2023
+
+aufgehoben
+
+GS 2023.063
+
+§ 9 Abs. 1
+
+22.08.2023
+
+01.08.2023
+
+geändert
+
+GS 2023.063
 
 * Änderungstabellen am Schluss des Erlasses
 
