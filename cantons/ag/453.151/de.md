@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "453.151"
 title: "Verordnung über die Promotion, die Maturitätsprüfung und die Erlangung der Maturität an der Aargauischen Maturitätsschule für Erwachsene"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219908/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/243932/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/227"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 über die Promotion, die Maturitätsprüfung und die
 Erlangung der Maturität an der Aargauischen
 Maturitätsschule für Erwachsene (VPAME)
-Vom 7. Januar 1998 (Stand 1. August 2022)
+Vom 7. Januar 1998 (Stand 1. August 2023)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 38 und 39 Abs. 2 des Dekrets über die Mittelschulen (Mittel schuldekret) vom 20. Oktober 2009 1), *
@@ -42,7 +42,6 @@ Note ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen 
 SAR 423.120
 
 * Änderungstabellen am Schluss des Erlasses
-1998 S. 53
 
 1
 
@@ -114,7 +113,7 @@ Zeugnisse werden am Ende des Grundkurses sowie am Ende des ersten, zweiten
 und dritten Jahres des Aufbaukurses ausgestellt.
 2
 Das Zeugnis enthält die Noten sämtlicher Fächer, an den Promotionsterminen den
-Promotionsentscheid und in den Fällen von § 4 Abs. 1 bis eine zusätzliche Begründung.
+Promotionsentscheid und gegebenenfalls einen Hinweis auf § 4 Abs. 1bis. *
 § 5b * Zwischenbeurteilung
 1
 Am Ende jedes ungeraden Semesters des Aufbaukurses erfolgt eine Zwischenbeurteilung, die der Standortbestimmung der Studierenden dient.
@@ -135,12 +134,13 @@ die Noten der jeweiligen Beurteilung mitgeteilt.
 § 8*
 Organisation
 1
-Die Organisation der Maturitätsprüfungen richtet sich nach den einschlägigen Bestimmungen der Verordnung über die Promotion und die Maturität an den Mittelschulen (Maturitätsverordnung) vom 23. Juni 1999 1).
+Die Organisation der Maturitätsprüfungen richtet sich nach den einschlägigen Bestimmungen der Verordnung über die Promotion und die Maturität an den Mittelschulen (Maturitätsverordnung) vom 23. Juni 1999 2).
 § 9
 Zeitpunkt
 1
 Die Maturitätsprüfung findet am Ende des dritten Jahres des Aufbaukurses statt.
-1)
+
+2)
 
 SAR 423.152
 
@@ -278,11 +278,11 @@ Inkraftsetzung, Aufhebung bisherigen Rechts
 1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt mit der Publikation in Kraft.
 2
-Die Verordnung über die Promotion und die Maturitätsprüfung an der Aargauischen Maturitätsschule für Erwachsene vom 9. September 1991 1) ist aufgehoben.
+Die Verordnung über die Promotion und die Maturitätsprüfung an der Aargauischen Maturitätsschule für Erwachsene vom 9. September 1991 3) ist aufgehoben.
 § 24
 1
 …*
-1)
+3)
 
 6
 
@@ -318,6 +318,7 @@ Veröffentlichung: 16. Februar 1998
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+07.01.1998
 02.05.2007
 02.05.2007
 02.05.2007
@@ -367,7 +368,6 @@ Beschluss
 15.05.2019
 15.05.2019
 15.05.2019
-04.05.2022
 04.05.2022
 04.05.2022
 04.05.2022
@@ -383,6 +383,7 @@ Beschluss
 8
 
 Inkrafttreten
+16.02.1998
 01.08.2007
 01.08.2007
 01.08.2007
@@ -443,9 +444,9 @@ Inkrafttreten
 01.08.2022
 01.08.2022
 01.08.2022
-01.08.2022
 
 Element
+Erlass
 §8
 § 10 Abs. 4
 § 12 Abs. 1
@@ -506,9 +507,9 @@ Titel 1.2.
 § 4 Abs. 1, lit. b)
 § 4 Abs. 1bis
 § 4 Abs. 2
-§ 5 Abs. 4
 
 Änderung
+Erstfassung
 totalrevidiert
 eingefügt
 geändert
@@ -569,9 +570,9 @@ eingefügt
 geändert
 eingefügt
 geändert
-aufgehoben
 
 AGS Fundstelle
+1998 S. 53
 2007 S. 73
 2007 S. 73
 2007 S. 73
@@ -632,7 +633,6 @@ AGS Fundstelle
 2022/12-06
 2022/12-06
 2022/12-06
-2022/12-06
 
 453.151
 Beschluss
@@ -641,6 +641,8 @@ Beschluss
 04.05.2022
 04.05.2022
 04.05.2022
+04.05.2022
+17.05.2023
 
 Inkrafttreten
 01.08.2022
@@ -648,18 +650,24 @@ Inkrafttreten
 01.08.2022
 01.08.2022
 01.08.2022
+01.08.2022
+01.08.2023
 
 Element
+§ 5 Abs. 4
 § 5a
 § 5b
 §6
 § 10 Abs. 4
 § 11 Abs. 2
+§ 5a Abs. 2
 
 Änderung
+aufgehoben
 eingefügt
 eingefügt
 aufgehoben
+geändert
 geändert
 geändert
 
@@ -669,6 +677,8 @@ AGS Fundstelle
 2022/12-06
 2022/12-06
 2022/12-06
+2022/12-06
+2023/05-04
 
 9
 
@@ -676,6 +686,7 @@ AGS Fundstelle
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 Ingress
 Titel 1.
 Titel 1.
@@ -699,6 +710,7 @@ Titel 1.2.
 § 5 Abs. 3
 § 5 Abs. 4
 § 5a
+§ 5a Abs. 2
 § 5b
 §6
 §6
@@ -735,12 +747,11 @@ Titel 1.2.
 § 22 Abs. 2, lit. f)
 § 22 Abs. 2, lit. g)
 § 22 Abs. 2, lit. i)
-§ 24 Abs. 1
-§ 24 Abs. 2
 
 10
 
 Beschluss
+07.01.1998
 19.05.2010
 19.05.2010
 04.05.2022
@@ -764,6 +775,7 @@ Beschluss
 15.05.2019
 04.05.2022
 04.05.2022
+17.05.2023
 04.05.2022
 21.05.2008
 04.05.2022
@@ -800,10 +812,9 @@ Beschluss
 14.05.2008
 14.05.2008
 02.05.2007
-14.05.2008
-14.05.2008
 
 Inkrafttreten
+16.02.1998
 01.08.2010
 01.08.2010
 01.08.2022
@@ -827,6 +838,7 @@ Inkrafttreten
 01.02.2020
 01.08.2022
 01.08.2022
+01.08.2023
 01.08.2022
 01.01.2009
 01.08.2022
@@ -863,10 +875,9 @@ Inkrafttreten
 01.08.2008
 01.08.2008
 01.08.2007
-01.08.2008
-01.08.2008
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -890,6 +901,7 @@ geändert
 geändert
 aufgehoben
 eingefügt
+geändert
 eingefügt
 totalrevidiert
 aufgehoben
@@ -926,10 +938,9 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
 
 AGS Fundstelle
+1998 S. 53
 2010 S. 194
 2010 S. 194
 2022/12-06
@@ -953,6 +964,7 @@ AGS Fundstelle
 2019/3-16
 2022/12-06
 2022/12-06
+2023/05-04
 2022/12-06
 2008 S. 464
 2022/12-06
@@ -989,11 +1001,11 @@ AGS Fundstelle
 2008 S. 167
 2008 S. 167
 2007 S. 74
-2008 S. 167
-2008 S. 167
 
 453.151
 Element
+§ 24 Abs. 1
+§ 24 Abs. 2
 § 24 Abs. 3
 § 24 Abs. 3
 § 24 Abs. 4
@@ -1002,6 +1014,8 @@ Element
 
 Beschluss
 14.05.2008
+14.05.2008
+14.05.2008
 15.05.2019
 19.05.2010
 15.05.2019
@@ -1009,12 +1023,16 @@ Beschluss
 
 Inkrafttreten
 01.08.2008
+01.08.2008
+01.08.2008
 01.02.2020
 01.08.2010
 01.02.2020
 01.02.2020
 
 Änderung
+aufgehoben
+aufgehoben
 eingefügt
 aufgehoben
 eingefügt
@@ -1022,6 +1040,8 @@ aufgehoben
 eingefügt
 
 AGS Fundstelle
+2008 S. 167
+2008 S. 167
 2008 S. 167
 2019/3-16
 2010 S. 194
