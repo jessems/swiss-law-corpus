@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111.1"
 title: "Direktionsverordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219837/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/236301/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21090"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ format: "pdf"
 Direktionsverordnung
 über die Berufsbildung, die Weiterbildung und die Berufsberatung
 (BerDV)
-vom 06.04.2006 (Stand 01.08.2022)
+vom 06.04.2006 (Stand 01.08.2023)
 
 Die Erziehungsdirektion des Kantons Bern,
 gestützt auf Artikel 141 der Verordnung vom 9. November 2005 über die
-Berufsbildung, die Weiterbildung und die Berufsberatung (BerV 1)),
+Berufsbildung, die Weiterbildung und die Berufsberatung (BerV1)),
 beschliesst:
 
 1 Allgemeines
@@ -69,8 +69,7 @@ c
 höchstens 25 Jahre alt ist,
 über keinen Abschluss der Sekundarstufe II verfügt,
 über genügende schulische Grundkompetenzen für die Berufsvorbereitung verfügt,
-d * über einen Sprachstand A1 gemäss dem Gemeinsamen Europäischen
-Referenzrahmen für Sprachen (GER) mündlich und schriftlich verfügt und
+d* …
 e * eine hohe Motivation für den Unterrichtsbesuch aufweist.
 f* …
 2
@@ -286,6 +285,7 @@ Art. 8 *
 …
 
 2.3 Berufsfachschulen
+2.3.1a Allgemeines *
 Art. 9
 Aufgaben der Schulleitung
 1
@@ -301,7 +301,7 @@ e
 sorgt für eine geeignete interne und externe Kommunikation,
 f
 sorgt für die Schul- und Qualitätsentwicklung nach den kantonalen Vorgaben,
-g * stellt die Mitarbeitenden und die Lehrkräfte an,
+g * stellt die Mitarbeiterinnen und Mitarbeiter sowie die Lehrkräfte an,
 h
 ist verantwortlich für die Personalplanung, den Personaleinsatz und die
 Personalentwicklung,
@@ -309,8 +309,8 @@ i
 berät und führt die Lehrkräfte in fachlicher und pädagogischer Hinsicht,
 k
 schliesst bei Vollzeitausbildungen die Ausbildungsverträge mit den Auszubildenden ab,
-l
-rekrutiert Praktikumsbetriebe und überwacht ihre Ausbildungstätigkeit,
+l * rekrutiert Praktikumsbetriebe und überwacht ihre Ausbildungstätigkeit,
+vorbehalten bleibt die Zuständigkeit gemäss Artikel 21g,
 m erlässt Stellenbeschreibungen,
 n
 ist verantwortlich für die Unterrichtsorganisation und den Stundenplan,
@@ -319,18 +319,18 @@ ist verantwortlich für die Überprüfung der Voraussetzungen für die Zulassung
 p* …
 q
 ist zuständig für die Ferienordnung,
-r
-regelt die Benutzung der Schulanlagen und sorgt in Zusammenarbeit mit
-den zuständigen kantonalen Stellen für deren Unterhalt,
 
 7
 
 435.111.1
 
-s
-t
+r
 
+regelt die Benutzung der Schulanlagen und sorgt in Zusammenarbeit mit
+den zuständigen kantonalen Stellen für deren Unterhalt,
+s
 ist zuständiges Organ für die Erhebung von Gebühren,
+t
 ist zuständiges Organ für Aufnahme- und Promotionsentscheide sowie für
 Semester- und Abschlusszeugnisse,
 t1 * bewilligt Massnahmen zum Ausgleich von Benachteiligungen von Lernenden mit Behinderungen,
@@ -370,16 +370,16 @@ Art. 10a * Ausfall von Lektionen
 1
 Die Schulleitung kann Lektionen ausfallen lassen, um in besonderen Fällen
 schulorganisatorisch sinnvolle Lösungen zu treffen. Der Bildungserfolg darf dadurch nicht gefährdet werden.
-Art. 11
-Schuljahresbeginn
-1
-An Berufsfachschulen beginnt das Schuljahr administrativ in der Regel am 1.
-August.
 
 435.111.1
 
 8
 
+Art. 11
+Schuljahresbeginn
+1
+An Berufsfachschulen beginnt das Schuljahr administrativ in der Regel am 1.
+August.
 2
 
 Die Schulleitung kann für Lehrgänge der höheren Berufsbildung den Schuljahresbeginn auf einen anderen Zeitpunkt festsetzen.
@@ -423,6 +423,11 @@ Umteilung von Lernenden
 1
 Sind zur Optimierung von Klassenbeständen Umteilungen von Lernenden
 notwendig, werden Lernende aus anderen Kantonen gleich behandelt wie solche aus dem Kanton Bern.
+
+9
+
+435.111.1
+
 2
 
 Liegen für einen Schulort mehr Gesuche vor als Plätze verfügbar sind, so
@@ -431,11 +436,6 @@ wird die Erreichbarkeit der Schulen von den Wohnorten der Lernenden als Entschei
 
 Die Reisezeiten des öffentlichen Verkehrs vom Wohnort zum Schulort dienen
 als Entscheidungsgrundlage.
-
-9
-
-435.111.1
-
 Art. 15
 Ausserkantonaler Schulbesuch
 1
@@ -472,13 +472,6 @@ Die Berufsfachschule bedient den Lehrbetrieb mit einer Kopie des Schulzeugnisses
 Informationen der Berufsfachschulen an den Lehrbetrieb gemäss Artikel 19
 des Gesetzes vom 14. Juni 2005 über die Berufsbildung, die Weiterbildung und
 die Berufsberatung (BerG1)) sind zu dokumentieren.
-Art. 19
-
-Informationsaustausch zwischen Berufsfachschulen und Volksschulen
-1
-Die Berufsfachschulen pflegen den regelmässigen Informationsaustausch mit
-den Lehrkräften der Sekundarstufe I. *
-
 1)
 
 BSG 435.11
@@ -487,6 +480,12 @@ BSG 435.11
 
 10
 
+Art. 19
+
+Informationsaustausch zwischen Berufsfachschulen und Volksschulen
+1
+Die Berufsfachschulen pflegen den regelmässigen Informationsaustausch mit
+den Lehrkräften der Sekundarstufe I. *
 Art. 20
 Voraussetzungen für den Berufsfachschulbesuch
 1
@@ -522,11 +521,6 @@ entscheidet über Ausnahmen. *
 Lernende, die einen Stützkurs besuchen, können in der Regel keine Freikurse
 belegen. Die Schulleitung entscheidet mit Verfügung über Ausnahmen. *
 
-2.3.1 Kurse für Erweiterte Allgemeinbildung (EA-Kurse) *
-Art. 21a * Angebot
-1
-Die Berufsfachschulen können während der Grundbildung EA-Kurse anbieten. In der Grundbildung zum EFZ Kaufleute (E-Profil) gibt es keine EAKurse. *
-
 2)
 
 SR 412.101
@@ -535,6 +529,11 @@ SR 412.101
 
 435.111.1
 
+2.3.1 … *
+2.3.2 Kurse für Erweiterte Allgemeinbildung (EA-Kurse) *
+Art. 21a * Angebot
+1
+Die Berufsfachschulen können während der Grundbildung EA-Kurse anbieten. In der Grundbildung zum EFZ Kaufleute (E-Profil) gibt es keine EAKurse. *
 2
 
 In den Fächern erste und zweite Landessprache, Englisch und Mathematik
@@ -568,21 +567,21 @@ Für die Promotion ins nächste Semester muss der auf eine Dezimalstelle gerunde
 a
 
 Aus dem EA-Kurs ausgeschlossen wird, wer
-
 am Ende des ersten Semesters die Promotionsbedingungen nicht erfüllt
 oder
+
+435.111.1
+
+12
+
 b
+
 nach dem ersten Semester die Promotionsbedingungen mehr als einmal
 nicht erfüllt.
 3
 Wenn in einem Fach der EA-Kurs nicht besucht wird, weil im Pflichtunterricht
 der Grundbildung der Unterrichtsstoff des EA-Kurses bereits vermittelt wird,
 wird für dieses Fach die Note des Pflichtunterrichts in das EA-Zeugnis übernommen.
-
-435.111.1
-
-12
-
 4
 
 Für Lernende, die nicht länger als zehn Jahre in der Schweiz leben und den
@@ -600,6 +599,36 @@ eines Fachs. *
 3
 
 Ein Verzicht auf die Note in der zweiten Landessprache nach Artikel 21d Absatz 4 wird auf dem EA-Zertifikat vermerkt. *
+
+2.3.3 Bildung in beruflicher Praxis an Handelsmittelschulen (HMS) mit
+Berufsmaturität (BM) *
+Art. 21f * Fachkonferenz
+1
+Die Schulleitungen der kantonalen HMS mit BM bilden die Fachkonferenz der
+Wirtschaftsmittelschulen.
+2
+
+Die Fachkonferenz der Wirtschaftsmittelschulen legt die strategischen Rahmenbedingungen für die Langzeitpraktika an HMS fest.
+3
+
+Sie stellt die Leiterin oder den Leiter der Geschäftsstelle Langzeitpraktika an
+HMS mit BM (Geschäftsstelle WMS-Praktika) an.
+Art. 21g * Geschäftsstelle
+1
+Die Geschäftsstelle WMS-Praktika
+a
+
+sorgt für ein genügendes Angebot an Praktikumsplätzen für die kantonalen HMS mit BM und
+
+13
+
+435.111.1
+
+c
+
+schliesst mit den Praktikumsbetrieben Rahmenverträge ab (Art. 15 der
+Verordnung des Bundesrates vom 19. November 2003 über die Berufsbildung (Berufsbildungsverordnung, BBV)1)), in welchen sich die Praktikumsbetriebe insbesondere zur vorschriftsgemässen Vermittlung von Bildung
+in beruflicher Praxis, zur Qualitätssicherung und zu allfälligen Lohnzahlungen verpflichten.
 
 2.4 Handelsmittelschulen (HMS) ohne Berufsmaturität (BM) *
 2.4.1 Aufnahmeverfahren
@@ -628,9 +657,13 @@ Schülerin oder den Schüler zur Aufnahmeprüfung an eine HMS anmelden. *
 
 Schülerinnen und Schüler mit ausserkantonalem Wohnsitz werden prüfungsfrei aufgenommen, wenn sie den gymnasialen Unterricht besucht haben.
 
-13
+1)
+
+SR 412.101
 
 435.111.1
+
+14
 
 Art. 22a *
 
@@ -693,9 +726,9 @@ Erste Landessprache *
 
 -
 
-435.111.1
+15
 
-14
+435.111.1
 
 Fach
 
@@ -762,9 +795,9 @@ Ausgenommen von der Aufnahmeprüfung wird im französischsprachigen
 Kantonsteil, wer eine "section préparant aux écoles de maturité (section p)" besucht und aufgrund des Beurteilungsberichts am Ende des ersten Semesters
 des dritten Schuljahrs der Sekundarstufe I die Promotionsbedingungen erfüllt. *
 
-15
-
 435.111.1
+
+16
 
 Art. 28
 Ausserordentliche Aufnahmen
@@ -779,18 +812,16 @@ Die Aufnahme erfolgt provisorisch für ein Semester.
 Art. 29 *
 Promotionsfächer
 1
-Der eidgenössische Bildungsplan für die schulisch organisierte Grundbildung
-des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) und der
-kantonale Lehrplan legen die Promotionsfächer fest. Die Schulen können im
-Schullehrplan ein oder zwei zusätzliche Promotionsfächer bestimmen. *
+Der Bildungsplan der Schweizerischen Konferenz der kaufmännischen Ausbildungs- und Prüfungsbranchen (skkab) vom 24. Juni 2021 zur Verordnung
+des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) vom 16.
+August 2021 über die berufliche Grundbildung für Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ)1) beschreibt die von den Lernenden zu
+erwerbenden Handlungskompetenzen. *
 2
 
-Für die Promotion zählen im ersten Ausbildungsjahr zehn, im zweiten neun
-und im dritten acht Fächer.
+Für die Promotion zählen die fünf Handlungskompetenzbereiche (HKB) gemäss eidgenössischen Bildungsplan. *
 3
 
-Im Fach Sport und in den Freifächern werden Zeugnisnoten erteilt, die jedoch
-für die Promotion nicht zählen.
+Im Bereich Sport und in den fakultativen Bereichen werden Zeugnisnoten erteilt, die jedoch für die Promotion nicht zählen. *
 Art. 30
 Definitive Aufnahme
 1
@@ -808,14 +839,17 @@ Promotion
 Für die Promotion ins nächste Semester müssen folgende Bedingungen erfüllt sein: *
 a * der auf eine Dezimalstelle gerundete Durchschnitt aller für die Promotion
 zählenden Noten beträgt mindestens 4,0,
-b * es sind höchstens zwei Fachnoten ungenügend und
-c
-die Differenz der ungenügenden Fachnoten zur Note 4,0 übersteigt gesamthaft den Wert von 2,0 nicht.
+1)
+
+https://www.becc.admin.ch/becc/public/bvz/beruf/show/68800
+
+17
 
 435.111.1
 
-16
-
+b * es ist höchstens eine Note ungenügend, und
+c * die Differenz der ungenügenden Note zur Note 4,0 übersteigt den Wert
+von 1,0 nicht.
 Art. 33
 
 Provisorische Promotion bzw. Nichtpromotion, Repetition und
@@ -855,15 +889,15 @@ c
 die Eignungsprüfung bestanden hat.
 2
 Wer die Voraussetzungen gemäss Absatz 1 nicht erfüllt, absolviert eine Aufnahme- und eine Eignungsprüfung.
+
+435.111.1
+
+18
+
 3
 
 Für Lernende aus Privatschulen gilt das Empfehlungsverfahren gemäss Absatz 1 Buchstabe b, falls sie zum Zeitpunkt der Anmeldung mindestens während den drei vorangehenden Semestern die betreffende Privatschule besucht
 haben.
-
-17
-
-435.111.1
-
 Art. 33l * Altersgrenzen
 1
 An eine IMS wird nur zugelassen, wer bis zum 30. April des Jahres, in dem er
@@ -927,16 +961,16 @@ Die Aufnahmeprüfung ist bestanden, wenn der Durchschnitt aller Prüfungsnoten m
 
 Die Notengewichtung richtet sich nach den Bestimmungen für die Aufnahme
 in die BM-Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft. *
+
+19
+
+435.111.1
+
 Art. 33o * Prüfungsstoff
 1
 Der Prüfungsstoff für die Aufnahme- und die Eignungsprüfung richtet sich
 nach dem Sekundarschulniveau des Lehrplans für die Sekundarstufe I. Er wird
 zu Beginn des Schuljahres im Amtlichen Schulblatt bekannt gegeben. *
-
-435.111.1
-
-18
-
 Art. 33p * Aufnahme
 1
 Die Schulleitung entscheidet mit Verfügung über die Aufnahme und eröffnet
@@ -985,18 +1019,19 @@ i * Technik und Umwelt.
 2
 Die Promotion ins nächste Semester setzt voraus, dass
 a
-b
-c
 
 der Durchschnitt aller für die Promotion zählenden Noten mindestens 4,0
 beträgt, wobei das Fach Informatik für den Durchschnitt doppelt zählt,
+
+435.111.1
+b
+c
+
+20
+
 höchstens zwei Fachnoten ungenügend sind und
 die Differenz der ungenügenden Fachnoten zur Note 4,0 gesamthaft den
 Wert von 2,0 nicht übersteigt.
-
-19
-
-435.111.1
 
 Art. 33s *
 
@@ -1039,12 +1074,11 @@ Art. 35
 Prüfungsfreie Aufnahme in eine BM 1 *
 1
 Prüfungsfrei in eine BM 1 aufgenommen wird, wer *
-a * im deutschsprachigen Kantonsteil definitiv in einen gymnasialen oder
-einen FMS-Bildungsgang aufgenommen worden ist,
+a * definitiv in einen gymnasialen oder einen FMS-Bildungsgang aufgenommen worden ist,
+
+21
 
 435.111.1
-
-20
 
 b * im deutschsprachigen Kantonsteil am Ende des ersten Semesters des
 dritten Schuljahrs der Sekundarstufe I bezüglich der fachlichen sowie der
@@ -1053,10 +1087,9 @@ Französisch, Mathematik und Natur-Mensch-Gesellschaft im Hinblick auf
 den Unterricht an einer BMS als geeignet beurteilt wird, wobei sich die
 Beurteilung sinngemäss nach den Bestimmungen für die Empfehlungen
 für den Besuch des gymnasialen Bildungsgangs richtet,
-b1 * definitiv in den Bildungsgang Deutsch-Französisch der Gymnasien der
-Regionen Biel-Seeland und Bienne-Jura bernois aufgenommen worden
-ist,
-c * im französischsprachigen Kantonsteil eine «section préparant aux écoles
+b1 * …
+c * im französischsprachigen Kantonsteil am Ende des ersten Semesters des
+dritten Schuljahrs der Sekundarstufe I eine «section préparant aux écoles
 de maturité (section p)» besucht.
 2
 Im deutschsprachigen Kantonsteil beurteilt die zuständige Behörde der Volksschule die Eignung im Hinblick auf den Unterricht an einer BM 1 und entscheidet mit Verfügung über die Aufnahme. *
@@ -1085,9 +1118,9 @@ Wenn die Zahl der prüfungsfrei aufzunehmenden Schülerinnen und Schüler
 die zur Verfügung stehenden Plätze übersteigt, wird eine Aufnahmeprüfung für
 alle durchgeführt. Ausgenommen davon ist, wer das erste Jahr des gymnasialen Bildungsgangs besucht und ein genügendes Zeugnis vorweist. *
 
-21
-
 435.111.1
+
+22
 
 Art. 35b *
 
@@ -1134,9 +1167,9 @@ nicht vor dem 1. Mai desjenigen Jahres vollendet haben, in dem sie in das erste 
 
 In begründeten Fällen kann die Schulleitung Ausnahmen bewilligen.
 
-435.111.1
+23
 
-22
+435.111.1
 
 Art. 36
 Prüfungsfreie Aufnahme aus Privatschulen
@@ -1187,9 +1220,9 @@ Schulblatt publiziert.
 Die Schulen stellen die Gleichwertigkeit ihrer Prüfungen in Form und Inhalt
 untereinander sicher. *
 
-23
-
 435.111.1
+
+24
 
 Art. 39 *
 3. Prüfungsart
@@ -1250,14 +1283,8 @@ Englisch
 
 Mathematik
 
-Zeichnen /
-Gestalten *
-
-Technik,
-Architektur,
-Life Sciences
-
-1
+Technik, Architek- 1
+tur, Life Sciences
 
 1
 
@@ -1265,10 +1292,18 @@ Life Sciences
 
 3
 
-…
+Natur, Landschaft 1
+und Lebensmittel
 
-Natur, Landschaft und
-Lebensmittel
+1
+
+1
+
+2
+
+Wirtschaft und
+Dienstleistungen
+Typ Wirtschaft
 
 1
 
@@ -1278,11 +1313,10 @@ Lebensmittel
 
 2
 
-…
-
-Wirtschaft und 1
-Dienstleistungen Typ
-Wirtschaft
+Wirtschaft und
+1
+Dienstleistungen
+Typ Dienstleistungen
 
 1
 
@@ -1290,12 +1324,12 @@ Wirtschaft
 
 2
 
-…
+25
 
 435.111.1
+
 BM-Ausrichtung
 
-24
 1. Landessprache
 
 2. Landessprache
@@ -1304,23 +1338,8 @@ Englisch
 
 Mathematik
 
-Zeichnen /
-Gestalten *
-
-Wirtschaft und 1
-Dienstleistungen Typ
-Dienstleistungen
-
-1
-
-1
-
-2
-
-…
-
-Gestaltung
-und Kunst
+Gestaltung und
+Kunst
 
 1
 
@@ -1330,10 +1349,8 @@ und Kunst
 
 2
 
-…
-
-Gesundheit
-und Soziales
+Gesundheit und
+Soziales
 
 1
 
@@ -1342,8 +1359,6 @@ und Soziales
 1
 
 2
-
-…
 
 Art. 42 *
 6. Bestehensnorm
@@ -1366,7 +1381,7 @@ Bei Kandidatinnen und Kandidaten aus anderen Ausbildungsgängen der Sekundarstuf
 Kandidatinnen und Kandidaten mit ausserkantonalem Wohnsitz, die in ihrem
 Wohnsitzkanton die Zulassungsbedingungen für einen Eintritt in eine BM erfüllen, werden ohne Prüfung aufgenommen. *
 Art. 45
-Aufnahmeentscheid
+Aufnahme *
 1
 Die Schulleitung entscheidet mit Verfügung über die Aufnahme und eröffnet
 den Entscheid mit dem Notenausweis. *
@@ -1375,10 +1390,19 @@ den Entscheid mit dem Notenausweis. *
 Der Aufnahmeentscheid aufgrund einer Prüfung oder des Empfehlungsverfahrens berechtigt zum Unterrichtsbeginn für den Eintritt *
 a * in eine HMS mit BM im direkt folgenden Schuljahr und
 b * in eine BM 1 in den folgenden zwei Jahren.
+3
+Die Aufnahme in eine HMS mit BM erfolgt provisorisch für ein Semester. *
+4
 
-25
+Definitiv in eine HMS mit BM wird aufgenommen, wer am Ende des Probesemesters die Promotionsbedingungen gemäss Artikel 50a erfüllt. *
 
 435.111.1
+
+26
+
+5
+
+Wer an einer HMS mit BM am Ende des Probesemesters die Promotionsbedingungen nicht erfüllt, wird ausgeschlossen. Die Schulleitung kann das Provisorium in begründeten Fällen um ein Semester verlängern. *
 
 2.6.2 Aufnahme in die Berufsmaturitätsschule für gelernte Berufsleute
 (BM 2) *
@@ -1419,16 +1443,14 @@ BM-Ausrichtung
 
 Englisch
 
-Mathematik Wirtschaft Zeichnen /
-und Gesell- Gestalten *
-schaft
+Mathematik
+
+Wirtschaft
+und Gesellschaft
 
 Technik,
-Architektur,
-Life
-Sciences
-
 1
+Architektur, Life Sciences
 
 1
 
@@ -1438,10 +1460,7 @@ Sciences
 
 –
 
-…
-
-Natur, Land- 1
-schaft und
+Natur, Landschaft und
 Lebensmittel
 
 1
@@ -1452,30 +1471,24 @@ Lebensmittel
 
 –
 
-…
+1
 
-435.111.1
-
-26
-
+27
 BM-Ausrichtung
 
-1. Landessprache
-
+435.111.1
 2. Landessprache
 
 Englisch
 
-Mathematik Wirtschaft Zeichnen /
-und Gesell- Gestalten *
-schaft
+Mathematik
 
 Wirtschaft
-und Dienstleistungen
-Typ
-Wirtschaft
+und Gesellschaft
 
-1
+Wirtschaft und 1
+Dienstleistungen Typ
+Wirtschaft
 
 1
 
@@ -1485,13 +1498,9 @@ Wirtschaft
 
 2
 
-…
-
-Wirtschaft
-und Dienstleistungen
-Typ Dienstleistungen
-
-1
+Wirtschaft und 1
+Dienstleistungen Typ
+Dienstleistungen
 
 1
 
@@ -1500,8 +1509,6 @@ Typ Dienstleistungen
 2
 
 –
-
-…
 
 Gestaltung
 und Kunst
@@ -1516,8 +1523,6 @@ und Kunst
 
 –
 
-…
-
 Gesundheit
 und Soziales
 
@@ -1531,9 +1536,9 @@ und Soziales
 
 –
 
-…
-
 3
+
+1. Landessprache
 
 Für die Aufnahmeprüfung gilt Artikel 42. *
 
@@ -1568,20 +1573,20 @@ zweite Landessprache
 
 45 Minuten
 
-27
-
-435.111.1
-
-Fach
-
-Prüfungsdauer Ausrichtung übrige Ausrichtungen *
-Wirtschaft und Dienstleistungen, Typ Wirtschaft *
-
 Englisch
 
 60 Minuten
 
 45 Minuten
+
+435.111.1
+
+28
+
+Fach
+
+Prüfungsdauer Ausrichtung übrige Ausrichtungen *
+Wirtschaft und Dienstleistungen, Typ Wirtschaft *
 
 Mathematik
 
@@ -1624,32 +1629,52 @@ Angebot finden, werden in ein reguläres Angebot der entsprechenden Ausrichtung 
 
 2.6.3 Promotion
 Art. 50 *
-1. BM 1 inkl. HMS
+1. BM 1 *
 1
 Für die Promotion an der BM 1 gelten die Bestimmungen von Artikel 17 Absatz 4 und 5 Buchstabe a der Verordnung des Bundesrates vom 24. Juni 2009
 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung,
 BMV)1). *
+
 1)
 
 SR 412.103.1
 
-435.111.1
+29
 
-28
+435.111.1
 
 2
 
-Die Promotionsfächer sind im Rahmenlehrplan des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) vom 18. Dezember 2012 für die
-Berufsmaturität (RLP-BM)2) festgelegt. *
+Die Promotionsfächer sind im Rahmenlehrplan des SBFI vom 18. Dezember
+2012 für die Berufsmaturität (RLP-BM)2) festgelegt. *
+3–4
+
+…*
+
+Art. 50a * 2. HMS mit BM
+1
+Die Promotion an HMS mit BM richtet sich nach Artikel 17 BMV. Für die Promotion zählen zusätzlich die Fächer «Handlungskompetenzbereich E (HKBE)» und «Berufskenntnisse» (Summe der in einem Semester erzielten Beurteilungen in den HKB B-D). Im Fach Sport und in den Freifächern werden Zeugnisnoten erteilt, die jedoch für die Promotion nicht zählen.
+2
+
+Wer die Promotionsbedingungen nicht erfüllt, wird provisorisch promoviert.
+Dies ist letztmals am Ende des fünften Semesters möglich.
 3
 
-Die zusätzlichen Promotionsfächer für die HMS mit BM sind im kantonalen
-Lehrplan HMS festgelegt.
+Wer zum zweiten Mal die Promotionsbedingungen nicht erfüllt, wird nicht promoviert und muss die letzten zwei Semester repetieren. Eine Verlängerung des
+Provisoriums gemäss Artikel 45 Absatz 5 wird nicht mitberücksichtigt.
 4
 
-Im Fach Sport und in den Freifächern werden an der HMS mit BM Zeugnisnoten erteilt, die jedoch für die Promotion nicht zählen.
+Während der Ausbildungszeit kann nur einmal repetiert werden.
+
+5
+
+Wer die Promotionsbedingungen ein weiteres Mal nicht erfüllt, wird vom Unterricht ausgeschlossen.
+6
+
+Die Schulleitung kann in begründeten Fällen Ausnahmen von Absatz 3 bis 5
+beschliessen.
 Art. 51 *
-2. BM 2
+3. BM 2 *
 1
 Die Präsenz im BM-Unterricht muss in jedem Semester je Fach mindestens
 80 Prozent betragen. Das Nichterfüllen dieser Bedingung ist gleichbedeutend
@@ -1664,7 +1689,16 @@ a * an der BM 2 bis zum Notenschluss in jedem Fach mindestens 80 Prozent
 des Unterrichts besucht und
 b
 eine bewertbare interdisziplinäre Projektarbeit (IDPA) fristgerecht abgeliefert hat.
+2)
+
+https://www.sbfi.admin.ch/sbfi/de/home/bildung/maturitaet/berufsmaturitaet.html
+
+435.111.1
+
+30
+
 2
+
 Die Schulleitung entscheidet mit Verfügung. Sie kann aus wichtigen Gründen
 Ausnahmen gewähren. *
 Art. 52a * Massnahmen zum Ausgleich von Benachteiligungen
@@ -1677,15 +1711,6 @@ Art. 53 *
 Prüfungsfächer und – dauer, Öffentlichkeit
 1
 Die Bestimmungen über die Prüfungsfächer und die Prüfungsdauer der einzelnen Berufsmaturitätsrichtungen sowie über die mehrsprachige Berufsmaturität finden sich im RLP-BM. *
-2)
-
-https://www.sbfi.admin.ch/sbfi/de/home/themen/bildungsraum-schweiz/maturitaet/
-berufsmaturitaet.html
-
-29
-
-435.111.1
-
 2
 
 Die Prüfungen sind nicht öffentlich. Für die IDPA kann die Schulleitung eine
@@ -1717,6 +1742,10 @@ Art. 58 *
 
 …
 
+31
+
+435.111.1
+
 Art. 59
 Aufbewahrungsfristen *
 1
@@ -1735,10 +1764,6 @@ Berufsfachschulen die Richtigkeit des neu ausgestellten Dokuments. *
 Art. 60 *
 
 …
-
-435.111.1
-
-30
 
 Art. 61
 
@@ -1773,6 +1798,10 @@ Art. 64
 Die Berufsfachschulen stellen Aufgaben für die Aufnahmeprüfungen den vorbereitenden Schulen nach der Prüfung zur Verfügung und orientieren diese
 nach dem ersten Semester über die Leistungen der aus ihren Klassen übergetretenen Schülerinnen und Schüler. *
 
+435.111.1
+
+32
+
 2.8 Qualifikationsverfahren und Ausweise
 2.8.1 Qualifikationsverfahren
 Art. 65
@@ -1785,13 +1814,7 @@ führt das Sekretariat der Kantonalen Prüfungskommission,
 b * organisiert und koordiniert die Qualifikationsverfahren in Zusammenarbeit
 mit der Chefexpertin oder dem Chefexperten der Prüfungsgruppen und
 den betroffenen Berufsfachschulen,
-
-31
-
-435.111.1
-
 c
-
 stellt den Ausbildungsbetrieben sowie den Kandidatinnen und Kandidaten
 ohne Lehrvertrag das Prüfungsaufgebot zu oder überwacht die Aufgebote
 der Chefexpertin oder des Chefexperten und erstellt das Kandidatenverzeichnis und
@@ -1817,6 +1840,11 @@ Art. 67
 Expertin, Experte
 1
 Der Einsatz der Expertin oder des Experten richtet sich nach den Anweisungen der Chefexpertin oder des Chefexperten und der Prüfungsleitung.
+
+33
+
+435.111.1
+
 2
 
 Die Expertin oder der Experte hält ihre bzw. seine Feststellungen betreffend
@@ -1835,17 +1863,12 @@ Art. 69
 Schriftliche Prüfung
 1
 Die schriftliche Prüfung ist von zwei Expertinnen oder Experten zu bewerten.
-
-435.111.1
-
-32
-
 Art. 70 *
 
 Qualifikationsverfahren in der Allgemeinbildung
 1. Allgemeines
 1
-Das Qualifikationsverfahren in der Allgemeinbildung richtet sich nach der Verordnung des SBFI vom 27. April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung 1) und nach den folgenden Bestimmungen. *
+Das Qualifikationsverfahren in der Allgemeinbildung richtet sich nach der Verordnung des SBFI vom 27. April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung1) und nach den folgenden Bestimmungen. *
 2
 
 Die unterrichtenden Lehrkräfte sind verantwortlich für die Vorbereitung, die
@@ -1856,11 +1879,19 @@ Die Erfahrungsnote berechnet sich aus dem auf eine ganze oder halbe Zahl
 gerundeten Durchschnitt aller Semesternoten in den Lernbereichen «Gesellschaft» und «Sprache und Kommunikation».
 2
 
-Im Semester, in dem die Vertiefungsarbeit durchgeführt wird, gibt es keine
-Semesternoten.
+Wird die Allgemeinbildung über die gesamte Dauer der beruflichen Grundbildung unterrichtet, wird im Semester, in dem die Vertiefungsarbeit durchgeführt
+wird, keine Semesternote ausgewiesen. *
 Art. 70b
 
+1)
+
 …
+
+SR 412.101.241
+
+435.111.1
+
+34
 
 Art. 70c * 4. Schlussprüfung
 1
@@ -1886,14 +1917,7 @@ Eine allfällige Lehrzeit im gleichen Berufsfeld wird als Berufspraxis angemesse
 In begründeten Fällen wird Teilzeitarbeit zu einem höheren als dem tatsächlich geleisteten Beschäftigungsgrad als Berufspraxis angerechnet.
 4
 
-1)
-
 …*
-SR 412.101.241
-
-33
-
-435.111.1
 
 Art. 72 *
 Allgemeine Zulassungsvoraussetzungen
@@ -1910,6 +1934,10 @@ und Höhere Berufsbildung des Mittelschul- und Berufsbildungsamts sind beizuzieh
 2
 
 Es gelten die Qualitätsvorgaben des Bundes oder die interkantonal vereinbarten Vorgaben.
+
+35
+
+435.111.1
 
 3 Weiterbildung
 Art. 74
@@ -1937,10 +1965,6 @@ Art. 75 *
 
 …
 
-435.111.1
-
-34
-
 Art. 76
 
 Zielgruppenspezifische Angebote gemäss Artikel 104 Absatz 1
@@ -1948,9 +1972,7 @@ Buchstaben a, b und c BerV *
 1
 Mit einem Beitrag von höchstens 80 Prozent an die Gesamtkosten, jedoch mit
 höchstens 200 Franken je Kursstunde à 60 Minuten, werden folgende Zielgruppen unterstützt: *
-a
-
-Bildungsbenachteiligte, wie Personen mit erschwertem Zugang zur Bildung oder mit Lücken in den Basisqualifikationen,
+a * Bildungsbenachteiligte, wie Personen mit erschwertem Zugang zur Bildung oder mit Lücken in den Grundkompetenzen,
 b * Personen ohne Erstabschluss auf Sekundarstufe II zur Vorbereitung eines
 solchen,
 c
@@ -1961,11 +1983,16 @@ wirtschaftlich benachteiligte Personen.
 Mit einem Beitrag von höchstens 60 Prozent an die Gesamtkosten, jedoch mit
 höchstens 190 Franken je Kursstunde à 60 Minuten, werden folgende Zielgruppen unterstützt: *
 a
+b
 
 Personen mit einer Beeinträchtigung durch Behinderung, Krankheit oder
 Abhängigkeiten,
-b
 Wiedereinsteigerinnen und Wiedereinsteiger,
+
+435.111.1
+
+36
+
 c
 Umsteigerinnen und Umsteiger,
 d * Personen, die von tief greifenden wirtschaftlichen und technologischen
@@ -1987,18 +2014,12 @@ Themenspezifische Angebote gemäss Artikel 104 Absatz 1 Buchstabe d BerV
 Veranstaltungen, die sich auf die nachfolgenden Sachgebiete und Inhalte beziehen, sind beitragsberechtigt:
 a
 b
-c
 
 Alters-, Generationen-, Jugend- und Familienfragen,
 Grundwissen in Alltagsgestaltung (Haushaltführung, Konsum, Gesundheit),
+c
 Vereinbarkeit der Lebens- und Arbeitswelten (work-life-balance),
-
-35
-
-435.111.1
-
 d
-
 gesellschaftlicher Wandel und seine Auswirkungen (Technologie,
 Wirtschaft, Migration, Werte und Normen),
 e * Angebote, die zum interkulturellen Austausch und zur kulturellen Identität
@@ -2012,17 +2033,21 @@ h
 politische Bildung und Partizipation,
 i
 Weiterbildung für freiwillige bzw. ehrenamtliche Tätigkeiten und
-k
-Grundlagen (basic skills) gemäss geltendem Volksschullehrplan in den
-Bereichen Mathematik, Informatik und Sprachen, inkl. Mundartkurse für
-Französischsprachige.
+k * Inhalte gemäss geltendem Volksschullehrplan in den Bereichen Mathematik, Informatik und Sprachen inkl. Mundartkurse für Französischsprachige.
 2
 Es werden höchstens 40 Prozent an die Kosten oder folgende Pauschalbeiträge je Kursstunde zu 60 Minuten geleistet: *
 a * 60 Franken bei einer Kursleiterin oder einem Kursleiter und mindestens
 acht Teilnehmerinnen und Teilnehmern,
 b * 105 Franken bei zwei Kursleiterinnen und Kursleitern und mindestens 16
 Teilnehmerinnen und Teilnehmern,
-c * 150 Franken bei drei Kursleiterinnen und Kursleitern und mindestens 24
+
+37
+
+435.111.1
+
+c*
+
+150 Franken bei drei Kursleiterinnen und Kursleitern und mindestens 24
 Teilnehmerinnen und Teilnehmern.
 3
 Die Abteilung Weiterbildung und Höhere Berufsbildung des Mittelschul- und
@@ -2057,17 +2082,6 @@ Themenspezifische Angebote
 
 3 × 80% der KG
 
-435.111.1
-
-36
-
-Anzahl Kursteilnehmende
-
-Zielgruppenspezifische
-Angebote
-
-Themenspezifische Angebote
-
 8
 
 –
@@ -2095,11 +2109,15 @@ Art. 79
 1. Beiträge an Beratung von Fachgruppen und Organisationen
 1
 An Institutionen und Fachgruppen aus Organisationen, die in der Weiterbildung tätig sind, können auf Gesuch hin für den Beizug von qualifizierten externen Beratungspersonen für die Qualitätsentwicklung Beiträge gesprochen werden.
+
+435.111.1
 2
 
-a
+38
 
 Es sind folgende Bedingungen einzuhalten:
+
+a
 
 Die Beratungsperson erhält ihren Auftrag von der zu beratenden Gruppierung. Letztere handelt mit der Beratungsperson Ziele, Inhalte, Vorgehensweise, Termine und Beratungshonorar aus.
 b
@@ -2116,34 +2134,37 @@ Beratung, nicht aber über den Beratungsprozess informiert.
 Der Beitrag beträgt 80 Prozent der Honorarkosten der Beratung bis zu einem
 Maximalbeitrag von 150 Franken pro Beratungsstunde sowie die Fahrspesen
 bis zur Höhe der öffentlichen Verkehrsmittel 2. Klasse.
-
-37
-
-435.111.1
-
 Art. 80
 2. Beiträge an die Publikation eines regionalen Kursprogramms
 1
 An Institutionen, die ein regionales Kursprogramm herausgeben, können
 Druckkostenbeiträge gesprochen werden, wenn folgende Bedingungen eingehalten sind:
 a
+b
+
+c
+d
+e
+f*
 
 Auf der Titelseite ist ersichtlich, dass es sich um ein regionales Kursprogramm verschiedener Anbieter handelt (Erscheinungsbild).
-b
 Alle gemeinnützigen Anbieter einer Region einschliesslich der Berufsfachschulen erhalten die Möglichkeit und werden aufgefordert, ihre Angebote
 für Erwachsene einzubringen oder zumindest ihre Adressen und Schwerpunkte auszuschreiben. Diese Möglichkeit muss nachgewiesen werden.
 Kommerzielle Anbieter können ihre Angebote in den Regionalprogrammen auch ausschreiben.
-c
 Von den ausgeschriebenen Kursen werden in der Regel weniger als 60
 Prozent durch die gleiche Trägerschaft angeboten.
-d
 Die Publikation enthält in der Regel über 50 Kursangebote und ein nach
 Themen gegliedertes Inhaltsverzeichnis mit den entsprechenden Seitenzahlen.
-e
 Die Kursausschreibungen innerhalb der Publikation sind gleich strukturiert
 und nach Themenbereichen aufgelistet. Innerhalb dieser sind sie chronologisch aufgeführt.
-f* …
+…
+
+39
+
+435.111.1
+
 2
+
 Es werden höchstens 70 Prozent an die Druckkosten bis höchstens 170 Franken pro Seite ausgerichtet. Inserateseiten werden nicht berücksichtigt. Flugblätter werden in Seiten aufgeteilt. Das anrechenbare Mindestmass pro Seite
 beträgt 10,5×21 cm (entspricht Format A 6/5). *
 3
@@ -2158,11 +2179,6 @@ wie Bildungsberatung, Entwicklungsarbeiten sowie Sensibilisierungskampagnen. *
 2
 
 Die Beiträge werden situationsbezogen gemäss Artikel 131 Absatz 1 Buchstabe d BerV bewilligt.
-
-435.111.1
-
-38
-
 Art. 81a * Priorisierung
 1
 Reichen die vorhandenen Kredite nicht für alle Beitragsgesuche aus, so erfolgt eine Priorisierung nach den Kriterien
@@ -2189,26 +2205,26 @@ Erweitertes Angebot
 Zum erweiterten Angebot der Berufs-, Studien-, und Laufbahnberatung gemäss Artikel 112 BerV gehören insbesondere
 a
 
-b
-c
-d
-
 die persönliche Beratung von Erwachsenen mit folgenden Ausnahmen:
 1. Kurzgespräche in den Infotheken,
 2. die Beratung vor und während einer Erstausbildung auf Sekundarstufe II,
 3. * die Beratung während einer tertiären Vollzeiterstausbildung bis zum
 vollendeten 26. Altersjahr,
 4. die Beratung von Personen in wirtschaftlich schwierigen Verhältnissen,
+
+435.111.1
+b
+c
+d
+
+40
+
 erweiterte Leistungen für Jugendliche und Erwachsene wie Lernberatung,
 Coaching, Potenzialanalysen, Assessments, wobei die Leistungen des
 Case Management Berufsbildung ausgenommen sind,
 die Beratung von Kundengruppen, die durch die regionalen Arbeitsvermittlungen (RAV) oder durch andere Institutionen zugewiesen werden, mit
 denen entsprechende vertragliche Abmachungen vorliegen,
 weitere Dienstleistungen im Auftrag Dritter.
-
-39
-
-435.111.1
 
 5 Übertragung an private Anbieter
 5.1 Ausschreibungsverfahren
@@ -2241,6 +2257,15 @@ Rechnungsmodell der öffentlichen Haushalte (HRM).
 Es gilt das Bruttoprinzip. Alle Aufwände sind in einem Aufwandkonto und alle
 Erträge in einem Ertragskonto zu verbuchen. Aufwand- und Ertragsminderungen sind möglich, wenn die Korrekturen im selben Jahr erfolgen und denselben
 Gegenstand betreffen.
+
+1)
+
+BSG 731.2
+
+41
+
+435.111.1
+
 Art. 86
 Mietverträge
 1
@@ -2253,20 +2278,12 @@ d
 e
 f
 
-1)
-
 Mietvertragsentwurf,
 Bedarfsnachweis und Belegung,
 Baujahr des Gebäudes,
 Situationsplan,
 Grundrisse sowie
 m2-Zahlen und Angabe der lichten Höhe je Raum.
-
-BSG 731.2
-
-435.111.1
-
-40
 
 Art. 87
 Spesen der Lehrkräfte
@@ -2306,6 +2323,10 @@ Art. 90 *
 
 …
 
+435.111.1
+
+42
+
 6.4 Entschädigungen
 Art. 91
 
@@ -2321,10 +2342,6 @@ Franken für die genutzten privaten Informatikmittel pro elektronisch durchgefü
 2
 
 Verpflegungsspesen sind in der Entschädigung gemäss Absatz 1 inbegriffen.
-
-41
-
-435.111.1
 
 3
 
@@ -2362,6 +2379,11 @@ der zweiten Landessprache sechs Franken pro Kandidatin oder Kandidat.
 2
 
 Pro Prüfungshalbtag wird dabei mindestens die Entschädigung für 18 Prüfungen und pro Schule mindestens die Entschädigung für 24 Prüfungen ausgerichtet.
+
+43
+
+435.111.1
+
 Art. 93
 3. BM-Prüfungen
 1
@@ -2369,11 +2391,6 @@ Die Entschädigung der BM-Expertinnen und -Experten beträgt bei schriftlichen P
 Franken zuzüglich eines Sockelbeitrags von zwei Franken. Die massgebende
 Prüfungsdauer richtet sich nach dem RLP-BM. Pro Schule wird mindestens die
 Entschädigung für acht Prüfungen ausgerichtet. *
-
-435.111.1
-
-42
-
 2
 
 Die Entschädigung der Expertinnen und Experten beträgt für alle mündlich
@@ -2404,21 +2421,20 @@ Art. 94
 1
 Die Mitarbeit der Lehrkräfte als Examinatorinnen und Examinatoren oder als
 Expertinnen und Experten an schulinternen Aufnahme- und Abschlussprüfungen ist Teil des Lehrerauftrags.
-2
-
-Erfolgt ein Einsatz ausserhalb der ordentlichen Jahresarbeitszeit, wird die zusätzliche Arbeitszeit in der Individuellen Pensenbuchhaltung gemäss den Bestimmungen der Lehreranstellungsgesetzgebung berücksichtigt, sofern eine
-solche geführt wird.
-
 1)
 2)
 
 Absätze 4 - 6 entsprechen den bisherigen Absätzen 3 - 5
 Absätze 4 - 6 entsprechen den bisherigen Absätzen 3 - 5
 
-43
-
 435.111.1
 
+44
+
+2
+
+Erfolgt ein Einsatz ausserhalb der ordentlichen Jahresarbeitszeit, wird die zusätzliche Arbeitszeit in der Individuellen Pensenbuchhaltung gemäss den Bestimmungen der Lehreranstellungsgesetzgebung berücksichtigt, sofern eine
+solche geführt wird.
 Art. 95
 5. Übrige Entschädigungen
 1
@@ -2463,9 +2479,9 @@ Die Aufnahmebestimmungen in die Berufsmaturitätsschulen gemäss Artikel
 Die übrigen Bestimmungen der Direktionsverordnung treten auf den 1. Juni
 2006 in Kraft.
 
-435.111.1
+45
 
-44
+435.111.1
 
 T1 Übergangsbestimmungen der Änderung vom 27.05.2011 *
 Art. T1-1 *
@@ -2509,12 +2525,11 @@ a
 mit bis zu 65 Franken bei einem Kursleitenden und mindestens acht
 Teilnehmenden,
 
-45
-
 435.111.1
 b
 c
 
+46
 mit bis zu 115 Franken bei zwei Kursleitenden und mindestens 16
 Teilnehmenden,
 mit bis zu 165 Franken bei drei Kursleitenden und mindestens 24
@@ -2556,9 +2571,9 @@ Die definitiven Beiträge an die Weiterbildungsangebote des Kursjahres 2020
 gemäss Artikel 76 berechnen sich aufgrund der jeweils geltenden Prozentsätze
 an die Gesamtkosten. Die Höchstbeträge je Kursstunde finden keine Anwendung.
 
-435.111.1
+47
 
-46
+435.111.1
 
 2
 
@@ -2614,9 +2629,9 @@ des geltenden Prozentsatzes an die Kosten. Die Pauschalbeiträge je Kursstunde f
 Das zugesicherte Kostendach für einen im Zeitpunkt der Inkraftsetzung dieser
 Änderung gewährten Beitrag bleibt unverändert bestehen.
 
-47
-
 435.111.1
+
+48
 
 T7 Übergangsbestimmungen der Änderung vom 25.02.2022 *
 Art. T7-1 * Beiträge an zielgruppen- und themenspezifische Weiterbildungsangebote im Kursjahr 2022
@@ -2643,13 +2658,32 @@ Die Änderung von Artikel 4e ist ab dem Schuljahr 2022/2023 anwendbar.
 Der Titel des Unterabschnitts 2.1.3 sowie die Artikel 6 und 6a sind bis am 31.
 Juli 2022 anwendbar.
 
+T8 Übergangsbestimmung der Änderung vom 15.06.2023 *
+Art. T8-1 *
+1
+Die Änderung von Artikel 2a gilt erstmals im Hinblick auf das Schuljahr
+2024/2025.
+2
+
+Die Änderungen von Artikel 35 und 45 gelten erstmals im Hinblick auf das
+Schuljahr 2023/2024.
+3
+
+Für Lernende, die ihre Ausbildung vor dem 1. August 2023 an einer HMS aufgenommen haben, gilt das bisherige Recht.
+4
+
+Die Wiederholung des Qualifikationsverfahrens mit Abschlussprüfung für
+Kauffrau oder Kaufmann EFZ findet für Lernende an einer HMS ohne BM letztmals 2027 bzw. für Lernende an einer HMS mit BM letztmals 2028 nach bisherigem Recht statt.
+
+49
 Bern, 6. April 2006
 
+435.111.1
 Der Erziehungsdirektor: Annoni
 
 435.111.1
 
-48
+50
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -2872,7 +2906,7 @@ BAG-Fundstelle
 11-87
 11-87
 
-49
+51
 Beschluss
 27.05.2011
 27.05.2011
@@ -3157,7 +3191,7 @@ Beschluss
 12.12.2014
 12.12.2014
 
-50
+52
 Inkrafttreten
 01.08.2013
 01.08.2013
@@ -3346,7 +3380,7 @@ BAG-Fundstelle
 15-8
 15-8
 
-51
+53
 Beschluss
 12.12.2014
 12.12.2014
@@ -3585,7 +3619,7 @@ BAG-Fundstelle
 
 435.111.1
 
-52
+54
 
 Beschluss
 12.12.2014
@@ -3822,7 +3856,7 @@ geändert
 16-066
 16-066
 
-53
+55
 Beschluss
 20.10.2016
 20.10.2016
@@ -4107,7 +4141,7 @@ Beschluss
 30.06.2017
 30.06.2017
 
-54
+56
 Inkrafttreten
 01.08.2017
 01.08.2017
@@ -4296,7 +4330,7 @@ BAG-Fundstelle
 17-034
 17-034
 
-55
+57
 
 435.111.1
 
@@ -4506,7 +4540,7 @@ aufgehoben
 
 435.111.1
 
-56
+58
 
 Beschluss
 06.02.2018
@@ -4709,7 +4743,7 @@ geändert
 18-014
 19-007
 
-57
+59
 Beschluss
 25.01.2019
 25.01.2019
@@ -4994,7 +5028,7 @@ Beschluss
 30.03.2021
 30.03.2021
 
-58
+60
 Inkrafttreten
 01.03.2019
 01.03.2019
@@ -5183,7 +5217,7 @@ BAG-Fundstelle
 21-032
 21-032
 
-59
+61
 Beschluss
 30.03.2021
 30.03.2021
@@ -5218,6 +5252,18 @@ Beschluss
 22.06.2022
 22.06.2022
 22.06.2022
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
 
 435.111.1
 Inkrafttreten
@@ -5254,6 +5300,18 @@ Inkrafttreten
 01.08.2022
 01.08.2022
 01.08.2022
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 
 Element
 Art. 93 Abs. 5
@@ -5289,6 +5347,18 @@ Art. 35b Abs. 1, 2
 Art. 35b Abs. 2
 Art. 59a
 Art. 59a Abs. 1
+Art. 2a Abs. 1, d
+Titel 2.3.1a
+Art. 9 Abs. 1, g
+Art. 9 Abs. 1, l
+Titel 2.3.1
+Titel 2.3.2
+Titel 2.3.3
+Art. 21f
+Art. 21g
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 29 Abs. 3
 
 Änderung
 geändert
@@ -5323,6 +5393,18 @@ eingefügt
 eingefügt
 geändert
 Titel geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
@@ -5359,10 +5441,139 @@ BAG-Fundstelle
 22-061
 22-061
 22-061
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
 
 435.111.1
+Beschluss
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
 
-60
+62
+Inkrafttreten
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+
+Element
+Art. 32 Abs. 1, b
+Art. 32 Abs. 1, c
+Art. 35 Abs. 1, a
+Art. 35 Abs. 1, b1
+Art. 35 Abs. 1, c
+Art. 45
+Art. 45 Abs. 3
+Art. 45 Abs. 4
+Art. 45 Abs. 5
+Art. 50
+Art. 50 Abs. 1
+Art. 50 Abs. 2
+Art. 50 Abs. 3
+Art. 50 Abs. 4
+Art. 50a
+Art. 51
+Art. 70a Abs. 2
+Art. 76 Abs. 1, a
+Art. 77 Abs. 1, k
+Titel T8
+Art. T8-1
+
+Änderung
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+23-034
+
+63
+
+435.111.1
 
 Änderungstabelle - nach Artikel
 Element
@@ -5379,6 +5590,7 @@ Art. 2 Abs. 1, a1
 Art. 2 Abs. 1, a1
 Art. 2 Abs. 1, a2
 Art. 2a
+Art. 2a Abs. 1, d
 Art. 2a Abs. 1, d
 Art. 2a Abs. 1, d
 Art. 2a Abs. 1, e
@@ -5407,7 +5619,6 @@ Art. 3 Abs. 1, e
 Art. 3 Abs. 1, e
 Art. 3 Abs. 1, f
 Art. 3 Abs. 1, f
-Art. 3 Abs. 2
 
 Beschluss
 06.04.2006
@@ -5425,6 +5636,7 @@ Beschluss
 20.10.2016
 30.06.2017
 25.01.2019
+15.06.2023
 25.01.2019
 25.01.2019
 30.06.2017
@@ -5451,7 +5663,6 @@ Beschluss
 25.01.2019
 20.10.2016
 25.01.2019
-01.05.2015
 
 Inkrafttreten
 01.01.2006
@@ -5469,6 +5680,7 @@ Inkrafttreten
 01.11.2016
 01.08.2017
 01.03.2019
+01.08.2023
 01.03.2019
 01.03.2019
 01.08.2017
@@ -5495,7 +5707,6 @@ Inkrafttreten
 01.03.2019
 01.11.2016
 01.03.2019
-01.07.2015
 
 Änderung
 Erstfassung
@@ -5513,6 +5724,7 @@ eingefügt
 eingefügt
 geändert
 geändert
+aufgehoben
 geändert
 aufgehoben
 geändert
@@ -5539,7 +5751,6 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
 
 BAG-Fundstelle
 06-45
@@ -5557,6 +5768,7 @@ BAG-Fundstelle
 16-066
 17-034
 19-007
+23-034
 19-007
 19-007
 17-034
@@ -5583,10 +5795,10 @@ BAG-Fundstelle
 19-007
 16-066
 19-007
-15-39
 
-61
+435.111.1
 Element
+Art. 3 Abs. 2
 Art. 3 Abs. 2
 Art. 3 Abs. 3
 Art. 3 Abs. 3
@@ -5631,10 +5843,10 @@ Art. 4d
 Art. 4d Abs. 2
 Art. 4d Abs. 2
 Art. 4d Abs. 2, a
-Art. 4d Abs. 2, b
 
-435.111.1
+64
 Beschluss
+01.05.2015
 20.10.2016
 01.05.2015
 20.10.2016
@@ -5677,11 +5889,11 @@ Beschluss
 12.12.2014
 12.12.2014
 25.01.2019
-30.11.2021
 30.11.2021
 30.11.2021
 
 Inkrafttreten
+01.07.2015
 01.11.2016
 01.07.2015
 01.11.2016
@@ -5724,11 +5936,11 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.03.2019
-01.01.2022
 01.01.2022
 01.01.2022
 
 Änderung
+geändert
 aufgehoben
 geändert
 geändert
@@ -5773,9 +5985,9 @@ eingefügt
 geändert
 geändert
 aufgehoben
-aufgehoben
 
 BAG-Fundstelle
+15-39
 16-066
 15-39
 16-066
@@ -5818,12 +6030,12 @@ BAG-Fundstelle
 15-8
 15-8
 19-007
-22-030
 22-030
 22-030
 
-435.111.1
+65
 Element
+Art. 4d Abs. 2, b
 Art. 4d Abs. 2, c
 Art. 4d Abs. 2, c
 Art. 4d Abs. 2, d
@@ -5858,209 +6070,212 @@ Art. 6a
 Art. 6a Abs. 2
 Art. 7 Abs. 1
 Art. 8
+Titel 2.3.1a
 Art. 9 Abs. 1, b
 Art. 9 Abs. 1, b
 Art. 9 Abs. 1, g
+Art. 9 Abs. 1, g
+Art. 9 Abs. 1, l
 Art. 9 Abs. 1, p
 Art. 9 Abs. 1, p
 Art. 9 Abs. 1, t1
 Art. 9 Abs. 4
+
+435.111.1
+Beschluss
+30.11.2021
+20.10.2016
+30.11.2021
+30.11.2021
+30.06.2017
+30.11.2021
+25.01.2019
+30.03.2021
+30.11.2021
+12.12.2014
+30.11.2021
+30.11.2021
+12.12.2014
+30.11.2021
+20.10.2016
+12.12.2014
+30.11.2021
+12.12.2014
+30.11.2021
+20.10.2016
+20.10.2016
+30.06.2017
+01.05.2015
+30.06.2017
+25.01.2019
+30.03.2021
+27.05.2011
+01.05.2015
+12.12.2014
+30.11.2021
+12.12.2014
+30.11.2021
+20.10.2016
+30.03.2021
+27.05.2011
+15.06.2023
+27.05.2011
+30.03.2021
+27.05.2011
+15.06.2023
+15.06.2023
+27.05.2011
+30.06.2017
+30.06.2017
+27.05.2011
+
+Inkrafttreten
+01.01.2022
+01.11.2016
+01.01.2022
+01.01.2022
+01.08.2017
+01.01.2022
+01.03.2019
+01.05.2021
+01.01.2022
+01.01.2015
+01.01.2022
+01.01.2022
+01.01.2015
+01.01.2022
+01.11.2016
+01.01.2015
+01.01.2022
+01.01.2015
+01.01.2022
+01.11.2016
+01.11.2016
+01.08.2017
+01.07.2015
+01.08.2017
+01.03.2019
+01.05.2021
+01.08.2011
+01.07.2015
+01.01.2015
+01.01.2022
+01.01.2015
+01.01.2022
+01.11.2016
+01.05.2021
+01.08.2011
+01.08.2023
+01.08.2011
+01.05.2021
+01.08.2011
+01.08.2023
+01.08.2023
+01.08.2011
+01.08.2017
+01.08.2017
+01.08.2011
+
+Änderung
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+
+BAG-Fundstelle
+22-030
+16-066
+22-030
+22-030
+17-034
+22-030
+19-007
+21-032
+22-030
+15-8
+22-030
+22-030
+15-8
+22-030
+16-066
+15-8
+22-030
+15-8
+22-030
+16-066
+16-066
+17-034
+15-39
+17-034
+19-007
+21-032
+11-87
+15-39
+15-8
+22-030
+15-8
+22-030
+16-066
+21-032
+11-87
+23-034
+11-87
+21-032
+11-87
+23-034
+23-034
+11-87
+17-034
+17-034
+11-87
+
+435.111.1
+Element
 Art. 9 Abs. 4
 Art. 9 Abs. 5
 Art. 10 Abs. 2
 Art. 10a
-
-62
-Beschluss
-20.10.2016
-30.11.2021
-30.11.2021
-30.06.2017
-30.11.2021
-25.01.2019
-30.03.2021
-30.11.2021
-12.12.2014
-30.11.2021
-30.11.2021
-12.12.2014
-30.11.2021
-20.10.2016
-12.12.2014
-30.11.2021
-12.12.2014
-30.11.2021
-20.10.2016
-20.10.2016
-30.06.2017
-01.05.2015
-30.06.2017
-25.01.2019
-30.03.2021
-27.05.2011
-01.05.2015
-12.12.2014
-30.11.2021
-12.12.2014
-30.11.2021
-20.10.2016
-30.03.2021
-27.05.2011
-27.05.2011
-30.03.2021
-27.05.2011
-27.05.2011
-30.06.2017
-30.06.2017
-27.05.2011
-12.12.2014
-12.12.2014
-30.03.2021
-27.05.2008
-
-Inkrafttreten
-01.11.2016
-01.01.2022
-01.01.2022
-01.08.2017
-01.01.2022
-01.03.2019
-01.05.2021
-01.01.2022
-01.01.2015
-01.01.2022
-01.01.2022
-01.01.2015
-01.01.2022
-01.11.2016
-01.01.2015
-01.01.2022
-01.01.2015
-01.01.2022
-01.11.2016
-01.11.2016
-01.08.2017
-01.07.2015
-01.08.2017
-01.03.2019
-01.05.2021
-01.08.2011
-01.07.2015
-01.01.2015
-01.01.2022
-01.01.2015
-01.01.2022
-01.11.2016
-01.05.2021
-01.08.2011
-01.08.2011
-01.05.2021
-01.08.2011
-01.08.2011
-01.08.2017
-01.08.2017
-01.08.2011
-01.01.2015
-01.01.2015
-01.05.2021
-01.08.2008
-
-Änderung
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-geändert
-aufgehoben
-eingefügt
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-
-BAG-Fundstelle
-16-066
-22-030
-22-030
-17-034
-22-030
-19-007
-21-032
-22-030
-15-8
-22-030
-22-030
-15-8
-22-030
-16-066
-15-8
-22-030
-15-8
-22-030
-16-066
-16-066
-17-034
-15-39
-17-034
-19-007
-21-032
-11-87
-15-39
-15-8
-22-030
-15-8
-22-030
-16-066
-21-032
-11-87
-11-87
-21-032
-11-87
-11-87
-17-034
-17-034
-11-87
-15-8
-15-8
-21-032
-08-65
-
-63
-Element
 Art. 11 Abs. 3
 Art. 11 Abs. 3
 Art. 13 Abs. 2
@@ -6084,6 +6299,8 @@ Art. 21 Abs. 2
 Art. 21 Abs. 3
 Art. 21 Abs. 4
 Titel 2.3.1
+Titel 2.3.1
+Titel 2.3.2
 Art. 21a
 Art. 21a Abs. 1
 Art. 21a Abs. 1
@@ -6097,18 +6314,16 @@ Art. 21e
 Art. 21e Abs. 1
 Art. 21e Abs. 2
 Art. 21e Abs. 3
-Titel 2.4
-Art. 22
-Art. 22 Abs. 1
-Art. 22 Abs. 1
-Art. 22 Abs. 1, a
-Art. 22 Abs. 1, b
-Art. 22 Abs. 1, b
-Art. 22 Abs. 2
-Art. 22 Abs. 3
+Titel 2.3.3
+Art. 21f
+Art. 21g
 
-435.111.1
+66
 Beschluss
+12.12.2014
+12.12.2014
+30.03.2021
+27.05.2008
 30.06.2017
 30.03.2021
 27.05.2011
@@ -6132,6 +6347,8 @@ Beschluss
 30.03.2021
 30.06.2017
 12.12.2014
+15.06.2023
+15.06.2023
 12.12.2014
 30.06.2017
 06.02.2018
@@ -6145,17 +6362,15 @@ Beschluss
 30.06.2017
 30.06.2017
 30.06.2017
-12.12.2014
-12.12.2014
-30.06.2017
-22.06.2022
-30.06.2017
-30.06.2017
-22.06.2022
-30.06.2017
-27.05.2008
+15.06.2023
+15.06.2023
+15.06.2023
 
 Inkrafttreten
+01.01.2015
+01.01.2015
+01.05.2021
+01.08.2008
 01.08.2017
 01.05.2021
 01.08.2011
@@ -6179,6 +6394,8 @@ Inkrafttreten
 01.05.2021
 01.08.2017
 01.01.2015
+01.08.2023
+01.08.2023
 01.01.2015
 01.08.2017
 01.02.2018
@@ -6192,17 +6409,15 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
-01.01.2015
-01.01.2015
-01.08.2017
-01.08.2022
-01.08.2017
-01.08.2017
-01.08.2022
-01.08.2017
-01.08.2008
+01.08.2023
+01.08.2023
+01.08.2023
 
 Änderung
+geändert
+eingefügt
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -6226,30 +6441,30 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
+aufgehoben
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
+15-8
+15-8
+21-032
+08-65
 17-034
 21-032
 11-87
@@ -6273,6 +6488,8 @@ BAG-Fundstelle
 21-032
 17-034
 15-8
+23-034
+23-034
 15-8
 17-034
 18-014
@@ -6286,18 +6503,21 @@ BAG-Fundstelle
 17-034
 17-034
 17-034
-15-8
-15-8
-17-034
-22-061
-17-034
-17-034
-22-061
-17-034
-08-65
+23-034
+23-034
+23-034
 
-435.111.1
+67
 Element
+Titel 2.4
+Art. 22
+Art. 22 Abs. 1
+Art. 22 Abs. 1
+Art. 22 Abs. 1, a
+Art. 22 Abs. 1, b
+Art. 22 Abs. 1, b
+Art. 22 Abs. 2
+Art. 22 Abs. 3
 Art. 22 Abs. 3
 Art. 22 Abs. 4
 Art. 22a
@@ -6334,18 +6554,18 @@ Art. 27 Abs. 3
 Art. 28 Abs. 1
 Art. 28 Abs. 1
 Art. 29
-Art. 29 Abs. 1
-Art. 32 Abs. 1
-Art. 32 Abs. 1, a
-Art. 32 Abs. 1, b
-Art. 33 Abs. 2
-Titel 2.4.3
-Art. 33a
-Art. 33b
-Art. 33c
 
-64
+435.111.1
 Beschluss
+12.12.2014
+12.12.2014
+30.06.2017
+22.06.2022
+30.06.2017
+30.06.2017
+22.06.2022
+30.06.2017
+27.05.2008
 30.06.2017
 30.06.2017
 12.12.2014
@@ -6361,6 +6581,15 @@ Beschluss
 06.02.2018
 
 Inkrafttreten
+01.01.2015
+01.01.2015
+01.08.2017
+01.08.2022
+01.08.2017
+01.08.2017
+01.08.2022
+01.08.2017
+01.08.2008
 01.08.2017
 01.08.2017
 01.01.2015
@@ -6377,6 +6606,15 @@ Inkrafttreten
 
 Änderung
 geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -6391,6 +6629,15 @@ geändert
 eingefügt
 
 BAG-Fundstelle
+15-8
+15-8
+17-034
+22-061
+17-034
+17-034
+22-061
+17-034
+08-65
 17-034
 17-034
 15-8
@@ -6437,15 +6684,6 @@ eingefügt
 18.06.2013
 30.06.2017
 27.05.2011
-12.12.2014
-27.05.2011
-18.06.2013
-27.05.2011
-27.05.2011
-18.06.2013
-18.06.2013
-18.06.2013
-18.06.2013
 
 01.02.2018
 01.03.2019
@@ -6463,15 +6701,6 @@ eingefügt
 01.08.2013
 01.08.2017
 01.08.2011
-01.01.2015
-01.08.2011
-01.08.2013
-01.08.2011
-01.08.2011
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
 
 eingefügt
 geändert
@@ -6489,15 +6718,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 
 18-014
 19-007
@@ -6515,18 +6735,23 @@ aufgehoben
 13-57
 17-034
 11-87
-15-8
-11-87
-13-57
-11-87
-11-87
-13-57
-13-57
-13-57
-13-57
 
-65
+435.111.1
 Element
+Art. 29 Abs. 1
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 29 Abs. 3
+Art. 32 Abs. 1
+Art. 32 Abs. 1, a
+Art. 32 Abs. 1, b
+Art. 32 Abs. 1, b
+Art. 32 Abs. 1, c
+Art. 33 Abs. 2
+Titel 2.4.3
+Art. 33a
+Art. 33b
+Art. 33c
 Art. 33d
 Art. 33e
 Art. 33f
@@ -6558,23 +6783,23 @@ Art. 33r
 Art. 33r Abs. 1, e
 Art. 33r Abs. 1, i
 Art. 33s
-Art. 33t
-Titel 2.5
-Art. 34
-Art. 34 Abs. 2
-Art. 34 Abs. 3
-Titel 2.6.1
-Art. 35
-Art. 35 Abs. 1
-Art. 35 Abs. 1
-Art. 35 Abs. 1
-Art. 35 Abs. 1, a
-Art. 35 Abs. 1, a
-Art. 35 Abs. 1, a
-Art. 35 Abs. 1, b
 
-435.111.1
+68
 Beschluss
+12.12.2014
+15.06.2023
+15.06.2023
+15.06.2023
+27.05.2011
+18.06.2013
+27.05.2011
+15.06.2023
+15.06.2023
+27.05.2011
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
 18.06.2013
 18.06.2013
 18.06.2013
@@ -6606,22 +6831,22 @@ Beschluss
 12.12.2014
 12.12.2014
 18.06.2013
-18.06.2013
-30.06.2017
-30.06.2017
-27.05.2011
-15.01.2008
-12.12.2014
-25.01.2019
-12.12.2014
-30.06.2017
-25.01.2019
-18.06.2013
-30.06.2017
-25.01.2019
-27.05.2008
 
 Inkrafttreten
+01.01.2015
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2011
+01.08.2013
+01.08.2011
+01.08.2023
+01.08.2023
+01.08.2011
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
@@ -6653,28 +6878,28 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.08.2013
-01.08.2013
-01.08.2017
-01.08.2017
-01.08.2011
-01.03.2008
-01.01.2015
-01.03.2019
-01.01.2015
-01.08.2017
-01.03.2019
-01.08.2013
-01.08.2017
-01.03.2019
-01.08.2008
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
 eingefügt
 geändert
@@ -6700,22 +6925,22 @@ eingefügt
 geändert
 geändert
 eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
+15-8
+23-034
+23-034
+23-034
+11-87
+13-57
+11-87
+23-034
+23-034
+11-87
+13-57
+13-57
+13-57
+13-57
 13-57
 13-57
 13-57
@@ -6747,27 +6972,30 @@ BAG-Fundstelle
 15-8
 15-8
 13-57
-13-57
-17-034
-17-034
-11-87
-08-13
-15-8
-19-007
-15-8
-17-034
-19-007
-13-57
-17-034
-19-007
-08-65
 
-435.111.1
+69
 Element
+Art. 33t
+Titel 2.5
+Art. 34
+Art. 34 Abs. 2
+Art. 34 Abs. 3
+Titel 2.6.1
+Art. 35
+Art. 35 Abs. 1
+Art. 35 Abs. 1
+Art. 35 Abs. 1
+Art. 35 Abs. 1, a
+Art. 35 Abs. 1, a
+Art. 35 Abs. 1, a
+Art. 35 Abs. 1, a
+Art. 35 Abs. 1, b
 Art. 35 Abs. 1, b
 Art. 35 Abs. 1, b
 Art. 35 Abs. 1, b1
 Art. 35 Abs. 1, b1
+Art. 35 Abs. 1, b1
+Art. 35 Abs. 1, c
 Art. 35 Abs. 1, c
 Art. 35 Abs. 2
 Art. 35 Abs. 2
@@ -6792,28 +7020,31 @@ Art. 37 Abs. 1
 Art. 37 Abs. 1, d
 Art. 37 Abs. 2
 Art. 37 Abs. 2a
-Art. 37 Abs. 3
-Art. 37 Abs. 3
-Art. 38 Abs. 1
-Art. 38 Abs. 3
-Art. 39
-Art. 39 Abs. 1
-Art. 40
-Art. 40 Abs. 1
-Art. 40 Abs. 1,
-Tabelle, "Erste
-Landessprache"
-Art. 40 Abs. 1,
-Tabelle, "Prüfungsdauer
-schriftlich"
 
-66
+435.111.1
 Beschluss
+18.06.2013
 30.06.2017
-22.06.2022
+30.06.2017
+27.05.2011
+15.01.2008
+12.12.2014
+25.01.2019
+12.12.2014
 30.06.2017
 25.01.2019
+18.06.2013
+30.06.2017
+25.01.2019
+15.06.2023
 27.05.2008
+30.06.2017
+22.06.2022
+30.06.2017
+25.01.2019
+15.06.2023
+27.05.2008
+15.06.2023
 12.12.2014
 30.06.2017
 12.12.2014
@@ -6837,22 +7068,30 @@ Beschluss
 12.12.2014
 12.12.2014
 30.06.2017
-12.12.2014
-30.06.2017
-30.06.2017
-12.12.2014
-12.12.2014
-06.02.2018
-12.12.2014
-06.02.2018
-06.02.2018
 
 Inkrafttreten
+01.08.2013
 01.08.2017
-01.08.2022
+01.08.2017
+01.08.2011
+01.03.2008
+01.01.2015
+01.03.2019
+01.01.2015
 01.08.2017
 01.03.2019
+01.08.2013
+01.08.2017
+01.03.2019
+01.08.2023
 01.08.2008
+01.08.2017
+01.08.2022
+01.08.2017
+01.03.2019
+01.08.2023
+01.08.2008
+01.08.2023
 01.01.2015
 01.08.2017
 01.01.2015
@@ -6876,20 +7115,28 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.08.2017
-01.01.2015
-01.08.2017
-01.08.2017
-01.01.2015
-01.01.2015
-01.02.2018
-01.01.2015
-01.02.2018
-01.02.2018
 
 Änderung
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -6915,22 +7162,30 @@ geändert
 geändert
 aufgehoben
 eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-umbenannt
 
 BAG-Fundstelle
+13-57
 17-034
-22-061
+17-034
+11-87
+08-13
+15-8
+19-007
+15-8
 17-034
 19-007
+13-57
+17-034
+19-007
+23-034
 08-65
+17-034
+22-061
+17-034
+19-007
+23-034
+08-65
+23-034
 15-8
 17-034
 15-8
@@ -6954,26 +7209,23 @@ BAG-Fundstelle
 15-8
 15-8
 17-034
-15-8
-17-034
-17-034
-15-8
-15-8
-18-014
-15-8
-18-014
-18-014
 
-06.02.2018
-
-01.02.2018
-
-umbenannt
-
-18-014
-
-67
+435.111.1
 Element
+Art. 37 Abs. 3
+Art. 37 Abs. 3
+Art. 38 Abs. 1
+Art. 38 Abs. 3
+Art. 39
+Art. 39 Abs. 1
+Art. 40
+Art. 40 Abs. 1
+Art. 40 Abs. 1,
+Tabelle, "Erste
+Landessprache"
+Art. 40 Abs. 1,
+Tabelle, "Prüfungsdauer
+schriftlich"
 Art. 40 Abs. 1,
 Tabelle, "Prüfungsdauer
 mündlich"
@@ -6991,41 +7243,78 @@ Art. 42 Abs. 2
 Art. 43
 Art. 44 Abs. 1
 Art. 44 Abs. 2
+Art. 45
 Art. 45 Abs. 1
 Art. 45 Abs. 2
 Art. 45 Abs. 2
 Art. 45 Abs. 2, a
 Art. 45 Abs. 2, b
+Art. 45 Abs. 3
+Art. 45 Abs. 4
+Art. 45 Abs. 5
 Titel 2.6.2
 Titel 2.6.2
 Art. 46
-Art. 46 Abs. 1
-Art. 46 Abs. 1
-Art. 46 Abs. 2
-Art. 46 Abs. 4
-Art. 47
-Art. 47 Abs. 1
-Art. 47 Abs. 2
-Art. 47 Abs. 2,
-Tabelle, "Zeichnen / Gestalten"
-Art. 47 Abs. 3
-Art. 47 Abs. 3
-Art. 47 Abs. 4
-Art. 47 Abs. 5
-Art. 47a
-Art. 47a Abs. 1
 
-435.111.1
+70
 Beschluss
+12.12.2014
+30.06.2017
+30.06.2017
+12.12.2014
+12.12.2014
+06.02.2018
+12.12.2014
+06.02.2018
 06.02.2018
 
 Inkrafttreten
+01.01.2015
+01.08.2017
+01.08.2017
+01.01.2015
+01.01.2015
+01.02.2018
+01.01.2015
+01.02.2018
 01.02.2018
 
 Änderung
+geändert
+geändert
+geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+umbenannt
 
 BAG-Fundstelle
+15-8
+17-034
+17-034
+15-8
+15-8
+18-014
+15-8
+18-014
+18-014
+
+06.02.2018
+
+01.02.2018
+
+umbenannt
+
+18-014
+
+06.02.2018
+
+01.02.2018
+
+eingefügt
+
 18-014
 
 06.02.2018
@@ -7065,14 +7354,121 @@ aufgehoben
 12.12.2014
 30.06.2017
 12.12.2014
+15.06.2023
 30.06.2017
 01.05.2015
 25.01.2019
 25.01.2019
 25.01.2019
+15.06.2023
+15.06.2023
+15.06.2023
 12.12.2014
 30.06.2017
 12.12.2014
+
+01.01.2015
+01.08.2017
+01.01.2015
+01.08.2017
+01.01.2015
+01.08.2023
+01.08.2017
+01.07.2015
+01.03.2019
+01.03.2019
+01.03.2019
+01.08.2023
+01.08.2023
+01.08.2023
+01.01.2015
+01.08.2017
+01.01.2015
+
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+
+15-8
+17-034
+15-8
+17-034
+15-8
+23-034
+17-034
+15-39
+19-007
+19-007
+19-007
+23-034
+23-034
+23-034
+15-8
+17-034
+15-8
+
+71
+Element
+Art. 46 Abs. 1
+Art. 46 Abs. 1
+Art. 46 Abs. 2
+Art. 46 Abs. 4
+Art. 47
+Art. 47 Abs. 1
+Art. 47 Abs. 2
+Art. 47 Abs. 2,
+Tabelle, "Zeichnen / Gestalten"
+Art. 47 Abs. 3
+Art. 47 Abs. 3
+Art. 47 Abs. 4
+Art. 47 Abs. 5
+Art. 47a
+Art. 47a Abs. 1
+Art. 47a Abs. 1,
+Tabelle, "Prüfungsdauer Ausrichtung
+Wirtschaft und
+Dienstleistungen,
+Typ Wirtschaft"
+Art. 47a Abs. 1,
+Tabelle, "übrige
+Ausrichtungen"
+Art. 47a Abs. 2
+Art. 48 Abs. 2
+Art. 49 Abs. 1
+Art. 49 Abs. 2
+Art. 49a
+Art. 50
+Art. 50
+Art. 50 Abs. 1
+Art. 50 Abs. 1
+Art. 50 Abs. 2
+Art. 50 Abs. 2
+Art. 50 Abs. 3
+Art. 50 Abs. 4
+Art. 50a
+Art. 51
+Art. 51
+Art. 51 Abs. 1
+Art. 52 Abs. 1, a
+Art. 52 Abs. 1, a
+Art. 52 Abs. 2
+
+435.111.1
+Beschluss
 30.06.2017
 06.02.2018
 30.06.2017
@@ -7082,19 +7478,7 @@ aufgehoben
 12.12.2014
 30.06.2017
 
-01.01.2015
-01.08.2017
-01.01.2015
-01.08.2017
-01.01.2015
-01.08.2017
-01.07.2015
-01.03.2019
-01.03.2019
-01.03.2019
-01.01.2015
-01.08.2017
-01.01.2015
+Inkrafttreten
 01.08.2017
 01.02.2018
 01.08.2017
@@ -7104,19 +7488,7 @@ aufgehoben
 01.01.2015
 01.08.2017
 
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
+Änderung
 geändert
 geändert
 geändert
@@ -7126,19 +7498,7 @@ aufgehoben
 geändert
 aufgehoben
 
-15-8
-17-034
-15-8
-17-034
-15-8
-17-034
-15-39
-19-007
-19-007
-19-007
-15-8
-17-034
-15-8
+BAG-Fundstelle
 17-034
 18-014
 17-034
@@ -7154,6 +7514,7 @@ aufgehoben
 06.02.2018
 12.12.2014
 30.06.2017
+30.06.2017
 
 01.04.2007
 01.08.2017
@@ -7161,6 +7522,7 @@ aufgehoben
 01.02.2018
 01.01.2015
 01.08.2017
+01.08.2017
 
 eingefügt
 geändert
@@ -7168,6 +7530,7 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+umbenannt
 
 07-38
 17-034
@@ -7175,30 +7538,102 @@ geändert
 18-014
 15-8
 17-034
+17-034
+
+30.06.2017
+
+01.08.2017
+
+umbenannt
+
+17-034
+
+30.06.2017
+06.03.2007
+12.12.2014
+12.12.2014
+30.06.2017
+12.12.2014
+15.06.2023
+06.02.2018
+15.06.2023
+30.06.2017
+15.06.2023
+15.06.2023
+15.06.2023
+15.06.2023
+12.12.2014
+15.06.2023
+30.06.2017
+18.06.2013
+12.12.2014
+30.06.2017
+
+01.08.2017
+01.04.2007
+01.01.2015
+01.01.2015
+01.08.2017
+01.01.2015
+01.08.2023
+01.02.2018
+01.08.2023
+01.08.2017
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.01.2015
+01.08.2023
+01.08.2017
+01.08.2013
+01.01.2015
+01.08.2017
+
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+
+17-034
+07-38
+15-8
+15-8
+17-034
+15-8
+23-034
+18-014
+23-034
+17-034
+23-034
+23-034
+23-034
+23-034
+15-8
+23-034
+17-034
+13-57
+15-8
+17-034
 
 435.111.1
 Element
-Art. 47a Abs. 1,
-Tabelle, "Prüfungsdauer Ausrichtung
-Wirtschaft und
-Dienstleistungen,
-Typ Wirtschaft"
-Art. 47a Abs. 1,
-Tabelle, "übrige
-Ausrichtungen"
-Art. 47a Abs. 2
-Art. 48 Abs. 2
-Art. 49 Abs. 1
-Art. 49 Abs. 2
-Art. 49a
-Art. 50
-Art. 50 Abs. 1
-Art. 50 Abs. 2
-Art. 51
-Art. 51 Abs. 1
-Art. 52 Abs. 1, a
-Art. 52 Abs. 1, a
-Art. 52 Abs. 2
 Art. 52a
 Art. 53
 Art. 53 Abs. 1
@@ -7222,178 +7657,6 @@ Art. 59 Abs. 2, a
 Art. 59 Abs. 2, a
 Art. 59 Abs. 2, b
 Art. 59 Abs. 2, b
-
-68
-Beschluss
-30.06.2017
-
-Inkrafttreten
-01.08.2017
-
-Änderung
-umbenannt
-
-BAG-Fundstelle
-17-034
-
-30.06.2017
-
-01.08.2017
-
-umbenannt
-
-17-034
-
-30.06.2017
-06.03.2007
-12.12.2014
-12.12.2014
-30.06.2017
-12.12.2014
-06.02.2018
-30.06.2017
-12.12.2014
-30.06.2017
-18.06.2013
-12.12.2014
-30.06.2017
-30.06.2017
-12.12.2014
-30.06.2017
-25.01.2019
-06.02.2018
-12.12.2014
-30.06.2017
-12.12.2014
-12.12.2014
-12.12.2014
-25.01.2019
-12.12.2014
-30.06.2017
-30.06.2017
-06.02.2018
-25.01.2019
-30.06.2017
-06.02.2018
-25.01.2019
-06.02.2018
-25.01.2019
-06.02.2018
-25.01.2019
-
-01.08.2017
-01.04.2007
-01.01.2015
-01.01.2015
-01.08.2017
-01.01.2015
-01.02.2018
-01.08.2017
-01.01.2015
-01.08.2017
-01.08.2013
-01.01.2015
-01.08.2017
-01.08.2017
-01.01.2015
-01.08.2017
-01.03.2019
-01.02.2018
-01.01.2015
-01.08.2017
-01.01.2015
-01.01.2015
-01.01.2015
-01.03.2019
-01.01.2015
-01.08.2017
-01.08.2017
-01.02.2018
-01.03.2019
-01.08.2017
-01.02.2018
-01.03.2019
-01.02.2018
-01.03.2019
-01.02.2018
-01.03.2019
-
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-
-17-034
-07-38
-15-8
-15-8
-17-034
-15-8
-18-014
-17-034
-15-8
-17-034
-13-57
-15-8
-17-034
-17-034
-15-8
-17-034
-19-007
-18-014
-15-8
-17-034
-15-8
-15-8
-15-8
-19-007
-15-8
-17-034
-17-034
-18-014
-19-007
-17-034
-18-014
-19-007
-18-014
-19-007
-18-014
-19-007
-
-69
-Element
 Art. 59 Abs. 2, c
 Art. 59 Abs. 2, c
 Art. 59a
@@ -7416,10 +7679,203 @@ Art. 66 Abs. 1, d
 Art. 66 Abs. 1, d
 Art. 66 Abs. 1, g
 Art. 66 Abs. 1, h
+
+72
+Beschluss
+30.06.2017
+12.12.2014
+30.06.2017
+25.01.2019
+06.02.2018
+12.12.2014
+30.06.2017
+12.12.2014
+12.12.2014
+12.12.2014
+25.01.2019
+12.12.2014
+30.06.2017
+30.06.2017
+06.02.2018
+25.01.2019
+30.06.2017
+06.02.2018
+25.01.2019
+06.02.2018
+25.01.2019
+06.02.2018
+25.01.2019
+06.02.2018
+25.01.2019
+30.06.2017
+22.06.2022
+30.03.2021
+22.06.2022
+12.12.2014
+12.12.2014
+30.06.2017
+30.06.2017
+12.12.2014
+30.06.2017
+12.12.2014
+06.02.2018
+30.03.2021
+12.12.2014
+27.05.2011
+12.12.2014
+27.05.2011
+12.12.2014
+27.05.2011
+27.05.2011
+
+Inkrafttreten
+01.08.2017
+01.01.2015
+01.08.2017
+01.03.2019
+01.02.2018
+01.01.2015
+01.08.2017
+01.01.2015
+01.01.2015
+01.01.2015
+01.03.2019
+01.01.2015
+01.08.2017
+01.08.2017
+01.02.2018
+01.03.2019
+01.08.2017
+01.02.2018
+01.03.2019
+01.02.2018
+01.03.2019
+01.02.2018
+01.03.2019
+01.02.2018
+01.03.2019
+01.08.2017
+01.08.2022
+01.05.2021
+01.08.2022
+01.01.2015
+01.01.2015
+01.08.2017
+01.08.2017
+01.01.2015
+01.08.2017
+01.01.2015
+01.02.2018
+01.05.2021
+01.01.2015
+01.08.2011
+01.01.2015
+01.08.2011
+01.01.2015
+01.08.2011
+01.08.2011
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+17-034
+15-8
+17-034
+19-007
+18-014
+15-8
+17-034
+15-8
+15-8
+15-8
+19-007
+15-8
+17-034
+17-034
+18-014
+19-007
+17-034
+18-014
+19-007
+18-014
+19-007
+18-014
+19-007
+18-014
+19-007
+17-034
+22-061
+21-032
+22-061
+15-8
+15-8
+17-034
+17-034
+15-8
+17-034
+15-8
+18-014
+21-032
+15-8
+11-87
+15-8
+11-87
+15-8
+11-87
+11-87
+
+73
+Element
 Art. 67 Abs. 3
 Art. 70
 Art. 70 Abs. 1
 Art. 70a
+Art. 70a Abs. 2
 Art. 70b Abs. 1
 Art. 70c
 Art. 70d
@@ -7439,35 +7895,35 @@ Art. 73 Abs. 1
 Art. 74
 Art. 74 Abs. 1, b
 Art. 74 Abs. 1, d
+Art. 74 Abs. 1, e
+Art. 74 Abs. 2
+Art. 74 Abs. 2
+Art. 74 Abs. 3
+Art. 75
+Art. 76
+Art. 76 Abs. 1
+Art. 76 Abs. 1, a
+Art. 76 Abs. 1, b
+Art. 76 Abs. 2
+Art. 76 Abs. 2, d
+Art. 76 Abs. 2, e
+Art. 76 Abs. 3
+Art. 76 Abs. 3
+Art. 76 Abs. 4
+Art. 77 Abs. 1, e
+Art. 77 Abs. 1, k
+Art. 77 Abs. 2
+Art. 77 Abs. 2, a
+Art. 77 Abs. 2, b
+Art. 77 Abs. 2, c
 
 435.111.1
 Beschluss
-06.02.2018
-25.01.2019
-30.06.2017
-22.06.2022
-30.03.2021
-22.06.2022
-12.12.2014
-12.12.2014
-30.06.2017
-30.06.2017
-12.12.2014
-30.06.2017
-12.12.2014
-06.02.2018
-30.03.2021
-12.12.2014
-27.05.2011
-12.12.2014
-27.05.2011
-12.12.2014
-27.05.2011
-27.05.2011
 27.05.2011
 27.05.2011
 12.12.2014
 27.05.2011
+15.06.2023
 27.05.2011
 27.05.2011
 27.05.2011
@@ -7487,34 +7943,34 @@ Beschluss
 18.06.2013
 30.03.2021
 30.03.2021
+30.03.2021
+25.01.2019
+30.03.2021
+18.06.2013
+15.01.2008
+30.06.2017
+18.06.2013
+15.06.2023
+30.06.2017
+18.06.2013
+30.03.2021
+30.03.2021
+25.01.2019
+30.03.2021
+18.06.2013
+30.03.2021
+15.06.2023
+18.06.2013
+30.03.2021
+30.03.2021
+30.03.2021
 
 Inkrafttreten
-01.02.2018
-01.03.2019
-01.08.2017
-01.08.2022
-01.05.2021
-01.08.2022
-01.01.2015
-01.01.2015
-01.08.2017
-01.08.2017
-01.01.2015
-01.08.2017
-01.01.2015
-01.02.2018
-01.05.2021
-01.01.2015
-01.08.2011
-01.01.2015
-01.08.2011
-01.01.2015
-01.08.2011
-01.08.2011
 01.08.2011
 01.08.2011
 01.01.2015
 01.08.2011
+01.08.2023
 01.08.2011
 01.08.2011
 01.08.2011
@@ -7534,30 +7990,30 @@ Inkrafttreten
 01.01.2014
 01.05.2021
 01.05.2021
+01.05.2021
+01.03.2019
+01.05.2021
+01.01.2014
+01.03.2008
+01.08.2017
+01.01.2014
+01.08.2023
+01.08.2017
+01.01.2014
+01.05.2021
+01.05.2021
+01.03.2019
+01.05.2021
+01.01.2014
+01.05.2021
+01.08.2023
+01.01.2014
+01.05.2021
+01.05.2021
+01.05.2021
 
 Änderung
-eingefügt
-aufgehoben
-eingefügt
-Titel geändert
 geändert
-geändert
-aufgehoben
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
 geändert
 geändert
 geändert
@@ -7579,36 +8035,36 @@ geändert
 geändert
 geändert
 Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 
 BAG-Fundstelle
-18-014
-19-007
-17-034
-22-061
-21-032
-22-061
-15-8
-15-8
-17-034
-17-034
-15-8
-17-034
-15-8
-18-014
-21-032
-15-8
-11-87
-15-8
-11-87
-15-8
-11-87
-11-87
 11-87
 11-87
 15-8
 11-87
+23-034
 11-87
 11-87
 11-87
@@ -7628,28 +8084,30 @@ BAG-Fundstelle
 13-57
 21-032
 21-032
+21-032
+19-007
+21-032
+13-57
+08-13
+17-034
+13-57
+23-034
+17-034
+13-57
+21-032
+21-032
+19-007
+21-032
+13-57
+21-032
+23-034
+13-57
+21-032
+21-032
+21-032
 
 435.111.1
 Element
-Art. 74 Abs. 1, e
-Art. 74 Abs. 2
-Art. 74 Abs. 2
-Art. 74 Abs. 3
-Art. 75
-Art. 76
-Art. 76 Abs. 1
-Art. 76 Abs. 1, b
-Art. 76 Abs. 2
-Art. 76 Abs. 2, d
-Art. 76 Abs. 2, e
-Art. 76 Abs. 3
-Art. 76 Abs. 3
-Art. 76 Abs. 4
-Art. 77 Abs. 1, e
-Art. 77 Abs. 2
-Art. 77 Abs. 2, a
-Art. 77 Abs. 2, b
-Art. 77 Abs. 2, c
 Art. 77 Abs. 3
 Art. 77 Abs. 3
 Art. 78 Abs. 2
@@ -7676,198 +8134,6 @@ Titel 6.3
 Art. 90
 Art. 90
 Art. 91 Abs. 1
-
-70
-Beschluss
-30.03.2021
-25.01.2019
-30.03.2021
-18.06.2013
-15.01.2008
-30.06.2017
-18.06.2013
-30.06.2017
-18.06.2013
-30.03.2021
-30.03.2021
-25.01.2019
-30.03.2021
-18.06.2013
-30.03.2021
-18.06.2013
-30.03.2021
-30.03.2021
-30.03.2021
-25.01.2019
-30.03.2021
-27.05.2011
-25.01.2019
-30.03.2021
-27.05.2011
-27.05.2011
-18.06.2013
-18.06.2013
-18.06.2013
-27.05.2011
-18.06.2013
-18.06.2013
-12.12.2014
-
-Inkrafttreten
-01.05.2021
-01.03.2019
-01.05.2021
-01.01.2014
-01.03.2008
-01.08.2017
-01.01.2014
-01.08.2017
-01.01.2014
-01.05.2021
-01.05.2021
-01.03.2019
-01.05.2021
-01.01.2014
-01.05.2021
-01.01.2014
-01.05.2021
-01.05.2021
-01.05.2021
-01.03.2019
-01.05.2021
-01.08.2011
-01.03.2019
-01.05.2021
-01.08.2011
-01.08.2011
-01.01.2014
-01.01.2014
-01.01.2014
-01.08.2011
-01.08.2013
-01.08.2013
-01.01.2015
-
-Änderung
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-
-BAG-Fundstelle
-21-032
-19-007
-21-032
-13-57
-08-13
-17-034
-13-57
-17-034
-13-57
-21-032
-21-032
-19-007
-21-032
-13-57
-21-032
-13-57
-21-032
-21-032
-21-032
-19-007
-21-032
-11-87
-19-007
-21-032
-11-87
-11-87
-13-57
-13-57
-13-57
-11-87
-13-57
-13-57
-15-8
-
-27.05.2011
-30.03.2021
-27.05.2011
-27.05.2011
-27.05.2011
-27.05.2011
-12.12.2014
-06.02.2018
-12.12.2014
-06.02.2018
-04.12.2019
-
-01.08.2011
-01.05.2021
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.01.2015
-01.02.2018
-01.01.2015
-01.02.2018
-01.01.2020
-
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-
-11-87
-21-032
-11-87
-11-87
-11-87
-11-87
-15-8
-18-014
-15-8
-18-014
-19-085
-
-71
-Element
 Art. 91 Abs. 1a
 Art. 92 Abs. 1
 Art. 92 Abs. 2
@@ -7887,27 +8153,83 @@ Art. 95 Abs. 2
 Titel T1
 Art. T1-1
 Titel T2
-Art. T2-1
-Titel T3
-Art. T3-1
-Titel T4
-Art. T4-1
-Titel T5
-Art. T5-1
-Art. T5-2
-Titel T6
-Art. T6-1
-Titel T7
-Art. T7-1
-Titel T6a
-Art. T6a-1
-Anhang 1
-Anhang 2
-Anhang 2
-Anhang 3
 
-435.111.1
+74
 Beschluss
+25.01.2019
+30.03.2021
+27.05.2011
+25.01.2019
+30.03.2021
+27.05.2011
+27.05.2011
+18.06.2013
+18.06.2013
+18.06.2013
+27.05.2011
+18.06.2013
+18.06.2013
+12.12.2014
+
+Inkrafttreten
+01.03.2019
+01.05.2021
+01.08.2011
+01.03.2019
+01.05.2021
+01.08.2011
+01.08.2011
+01.01.2014
+01.01.2014
+01.01.2014
+01.08.2011
+01.08.2013
+01.08.2013
+01.01.2015
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+
+BAG-Fundstelle
+19-007
+21-032
+11-87
+19-007
+21-032
+11-87
+11-87
+13-57
+13-57
+13-57
+11-87
+13-57
+13-57
+15-8
+
+27.05.2011
+30.03.2021
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+12.12.2014
+06.02.2018
+12.12.2014
+06.02.2018
+04.12.2019
 25.01.2019
 04.12.2019
 01.05.2015
@@ -7927,26 +8249,18 @@ Beschluss
 27.05.2011
 27.05.2011
 18.06.2013
-18.06.2013
-12.12.2014
-12.12.2014
-01.05.2015
-01.05.2015
-19.05.2020
-19.05.2020
-19.05.2020
-30.03.2021
-30.03.2021
-25.02.2022
-25.02.2022
-30.11.2021
-30.11.2021
-27.05.2011
-12.12.2014
-30.06.2017
-01.05.2015
 
-Inkrafttreten
+01.08.2011
+01.05.2021
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2015
+01.02.2018
+01.01.2015
+01.02.2018
+01.01.2020
 01.03.2019
 01.01.2020
 01.07.2015
@@ -7966,26 +8280,18 @@ Inkrafttreten
 01.08.2011
 01.08.2011
 01.08.2013
-01.08.2013
-01.01.2015
-01.01.2015
-01.07.2015
-01.07.2015
-20.05.2020
-20.05.2020
-20.05.2020
-01.05.2021
-01.05.2021
-01.04.2022
-01.04.2022
-01.01.2022
-01.01.2022
-01.08.2011
-01.01.2015
-01.08.2017
-01.07.2015
 
-Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
 eingefügt
 geändert
 geändert
@@ -8003,6 +8309,109 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+
+11-87
+21-032
+11-87
+11-87
+11-87
+11-87
+15-8
+18-014
+15-8
+18-014
+19-085
+19-007
+19-085
+15-39
+15-39
+15-39
+19-007
+15-8
+15-47
+15-47
+13-57
+15-47
+17-034
+21-032
+20-070
+20-070
+19-007
+11-87
+11-87
+13-57
+
+75
+Element
+Art. T2-1
+Titel T3
+Art. T3-1
+Titel T4
+Art. T4-1
+Titel T5
+Art. T5-1
+Art. T5-2
+Titel T6
+Art. T6-1
+Titel T7
+Art. T7-1
+Titel T6a
+Art. T6a-1
+Titel T8
+Art. T8-1
+Anhang 1
+Anhang 2
+Anhang 2
+Anhang 3
+
+435.111.1
+Beschluss
+18.06.2013
+12.12.2014
+12.12.2014
+01.05.2015
+01.05.2015
+19.05.2020
+19.05.2020
+19.05.2020
+30.03.2021
+30.03.2021
+25.02.2022
+25.02.2022
+30.11.2021
+30.11.2021
+15.06.2023
+15.06.2023
+27.05.2011
+12.12.2014
+30.06.2017
+01.05.2015
+
+Inkrafttreten
+01.08.2013
+01.01.2015
+01.01.2015
+01.07.2015
+01.07.2015
+20.05.2020
+20.05.2020
+20.05.2020
+01.05.2021
+01.05.2021
+01.04.2022
+01.04.2022
+01.01.2022
+01.01.2022
+01.08.2023
+01.08.2023
+01.08.2011
+01.01.2015
+01.08.2017
+01.07.2015
+
+Änderung
 eingefügt
 eingefügt
 eingefügt
@@ -8025,25 +8434,6 @@ Inhalt geändert
 eingefügt
 
 BAG-Fundstelle
-19-007
-19-085
-15-39
-15-39
-15-39
-19-007
-15-8
-15-47
-15-47
-13-57
-15-47
-17-034
-21-032
-20-070
-20-070
-19-007
-11-87
-11-87
-13-57
 13-57
 15-8
 15-8
@@ -8058,6 +8448,8 @@ BAG-Fundstelle
 22-021
 22-030
 22-030
+23-034
+23-034
 11-87
 15-8
 17-034
