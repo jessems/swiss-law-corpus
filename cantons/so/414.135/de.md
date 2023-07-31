@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.135"
 title: "Aufnahmereglement für die Fachmittelschule"
 lang: "de"
-version: "2015-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.135/versions/4384/show_as_json"
+version: "2023-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.135/versions/5374/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15472"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Aufnahmereglement für die Fachmittelschule
 
-Vom 07.09.2012 (Stand 01.08.2015)
+Vom 07.09.2012 (Stand 01.08.2023)
 
 Das Departement für Bildung und Kultur
 
@@ -151,6 +151,14 @@ beschliesst:
 
 <sup>2</sup> Die Abteilungsleitung legt die individuellen Bedingungen fest und entscheidet über die Aufnahme.
 
+###### § 19<sup>bis</sup>\* Wechsel des Berufsfeldes
+
+<sup>1</sup> Die Abteilungsleitung kann auf Ende des dritten Semesters auf schriftliches Gesuch hin einen Wechsel des Berufsfeldes bewilligen, sofern in den entsprechenden Kursen freie Plätze vorhanden sind.
+
+<sup>2</sup> Sie bewilligt einen späteren Wechsel des Berufsfeldes nur in Ausnahmefällen.
+
+<sup>3</sup> Die Gesuchstellenden verpflichten sich, die für die weitere Ausbildung vorausgesetzten, fehlenden Kompetenzen in jedem Fall zu kompensieren beziehungsweise zu erwerben.
+
 ###### § 20 Form der ausserordentlichen Aufnahme
 
 <sup>1</sup> Jede ausserordentliche Aufnahme erfolgt definitiv.
@@ -178,6 +186,7 @@ GS 2012, 64
 | 31.03.2015 | 01.08.2015 | § 17 | Sachüberschrift geändert | GS 2015, 15 |
 | 31.03.2015 | 01.08.2015 | § 17 Abs. 1 | geändert | GS 2015, 15 |
 | 31.03.2015 | 01.08.2015 | § 17 Abs. 2 | geändert | GS 2015, 15 |
+| 28.06.2023 | 01.08.2023 | § 19<sup>bis</sup> | eingefügt | GS 2023, 28 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -190,6 +199,7 @@ GS 2012, 64
 | § 17 | 31.03.2015 | 01.08.2015 | Sachüberschrift geändert | GS 2015, 15 |
 | § 17 Abs. 1 | 31.03.2015 | 01.08.2015 | geändert | GS 2015, 15 |
 | § 17 Abs. 2 | 31.03.2015 | 01.08.2015 | geändert | GS 2015, 15 |
+| § 19<sup>bis</sup> | 28.06.2023 | 01.08.2023 | eingefügt | GS 2023, 28 |
 
 [^1]: BGS 414.11.
 [^2]: BGS 414.132.
