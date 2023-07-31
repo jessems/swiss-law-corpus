@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.342"
 title: "Verordnung über die Informatikmittelschule"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/193698/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/250367/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1494"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Informatikmittelschule (V IMS)
-Vom 19. Mai 2010 (Stand 1. August 2019)
+Vom 19. Mai 2010 (Stand 1. August 2023)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 24 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW)
@@ -27,7 +27,8 @@ beschliesst:
 Geltungsbereich
 1
 Diese Verordnung regelt die Beurteilungen, die Promotionsentscheide, das Qualifikationsverfahren zur Erlangung des eidgenössischen Fähigkeitszeugnisses (EFZ) Informatikerin beziehungsweise Informatiker (Fachrichtung Applikationsentwicklung)
-sowie die Berufsmaturität kaufmännischer Richtung an Informatikmittelschulen. *
+sowie die Berufsmaturität Ausrichtung Wirtschaft und Dienstleistungen, Typ
+Wirtschaft, an Informatikmittelschulen. *
 § 2
 Beurteilung
 1
@@ -47,7 +48,6 @@ SAR 423.120
 SR 412.103.1
 
 * Änderungstabellen am Schluss des Erlasses
-2010 S. 181
 
 1
 
@@ -81,8 +81,8 @@ a) * die Grundlagenfächer Deutsch, Französisch beziehungsweise Italienisch, En
 b) * die Schwerpunktfächer Finanz- und Rechnungswesen sowie Wirtschaft und
 Recht,
 c) * das Ergänzungsfach Technik und Umwelt,
-d) * das Fach Informatik, bestehend aus dem für das eidgenössische Fähigkeitszeugnis erforderliche Fach (EFZ-Fach) Informatikkompetenzen (Fachrichtung
-Applikationsentwicklung) und dem Lernatelier Informatik,
+d) * das für das eidgenössische Fähigkeitszeugnis erforderliche Fach (EFZ-Fach)
+Informatikkompetenzen (Fachrichtung Applikationsentwicklung),
 e) * das Fach Sport.
 2
 Promotionswirksam in der 2. Klasse sind: *
@@ -90,8 +90,7 @@ a) * die Grundlagenfächer Deutsch, Französisch beziehungsweise Italienisch, En
 b) * die Schwerpunktfächer Finanz- und Rechnungswesen sowie Wirtschaft und
 Recht,
 c) * das Ergänzungsfach Geschichte und Politik,
-d) * das Fach Informatik, bestehend aus dem EFZ-Fach Informatikkompetenzen
-(Fachrichtung Applikationsentwicklung) und dem Lernatelier Informatik,
+d) * das EFZ-Fach Informatikkompetenzen (Fachrichtung Applikationsentwicklung),
 e) * das Fach Sport.
 
 2
@@ -105,13 +104,11 @@ die Grundlagenfächer Deutsch, Französisch beziehungsweise Italienisch, Englisc
 b)
 die Schwerpunktfächer Finanz- und Rechnungswesen sowie Wirtschaft und
 Recht,
-c) * das Fach Informatik, bestehend aus dem EFZ-Fach Informatikkompetenzen
-(Fachrichtung Applikationsentwicklung) und dem Lernatelier Informatik,
+c) * das EFZ-Fach Informatikkompetenzen (Fachrichtung Applikationsentwicklung),
 d) * das Fach Sport,
 e) * das Ergänzungsfach Geschichte und Politik.
 4
-Die Note im Fach Informatik wird zu 3/4 aus der Note des EFZ-Fachs Informatikkompetenzen (Fachrichtung Applikationsentwicklung) und zu 1/4 aus der Note des
-Lernateliers Informatik gebildet. *
+…*
 § 4a * Anrechnung bereits erbrachter Lernleistungen
 1
 Die Schulleitung entscheidet über Dispensationen vom Unterricht. Sofern sich die
@@ -123,12 +120,12 @@ Definitive Aufnahme, Beförderung
 Schülerinnen und Schüler werden nach der allfälligen Probezeit, die bis zum Ende
 des 1. Semesters dauert, definitiv aufgenommen beziehungsweise am Ende des Semesters definitiv befördert, wenn kumulativ die Promotionsvoraussetzungen gemäss
 Art. 17 BMV erfüllt sind sowie in den Promotionsfächern gemäss § 4 *
-a) * der Durchschnitt der Fachnoten mindestens 4,0 beträgt, wobei die Note im
-Fach Informatik doppelt zählt,
+a) * der Durchschnitt der Fachnoten mindestens 4,0 beträgt,
 b)
 höchstens drei Fachnoten ungenügend sind,
 c) * die Differenz der ungenügenden Fachnoten zur Note 4,0 gesamthaft den Wert
-2,5 nicht übersteigt, wobei die Note im Fach Informatik doppelt zählt.
+2,5 nicht übersteigt.
+d) * die Note im EFZ-Fach Informatikkompetenzen (Fachrichtung Applikationsentwicklung) mindestens genügend ist.
 2
 …*
 § 6
@@ -143,14 +140,17 @@ Entlassung
 1
 Wer am Ende der Probezeit die Voraussetzungen gemäss § 5 nicht erfüllt, wird aus
 der Schule entlassen. *
+2
+Wer nach erfolgter Nichtbeförderung die Voraussetzungen gemäss § 5 ein weiteres
+Mal nicht erfüllt, wird aus der Schule entlassen. Vorbehalten bleibt Absatz 3. *
 
 3
 
 423.342
-2
+3
 
-Wer nach erfolgter Nichtbeförderung die Voraussetzungen gemäss § 5 ein weiteres
-Mal nicht erfüllt, wird aus der Schule entlassen. *
+Wer das letzte Schuljahr gemäss den §§ 11a Abs. 2 oder 25 Abs. 2 lit. b wiederholt
+und die Voraussetzungen gemäss § 5 am Ende des 1. Semesters des zu wiederholenden Schuljahrs ein weiteres Mal nicht erfüllt, wird nicht aus der Schule entlassen. *
 § 8*
 
 …
@@ -169,14 +169,14 @@ Qualifikationsverfahren
 1
 Das Qualifikationsverfahren zur Erlangung des EFZ Informatikerin beziehungsweise Informatiker (Fachrichtung Applikationsentwicklung) richtet sich nach den
 massgebenden Bestimmungen des Bundes und der Verordnung über die Berufs- und
-Weiterbildung (VBW) vom 7. November 2007 1). *
+Weiterbildung (VBW) vom 7. November 2007 4). *
 2
-Das BKS entscheidet auf Antrag der Schulleitung über das Bestehen des schuli schen Teils des Qualifikationsverfahrens. *
+Das BKS entscheidet auf Antrag der Schulleitung über das Bestehen des schulischen Teils des Qualifikationsverfahrens. *
 
 3.bis Betrieblicher Praxisaufenthalt (Langzeitpraktikum) *
 § 11a * Nichteintritt in das Langzeitpraktikum
 1
-Wer den schulischen Teil des Qualifikationsverfahrens für den Erwerb des EFZ In formatikerin beziehungsweise Informatiker (Fachrichtung Applikationsentwicklung)
+Wer den schulischen Teil des Qualifikationsverfahrens für den Erwerb des EFZ Informatikerin beziehungsweise Informatiker (Fachrichtung Applikationsentwicklung)
 nicht besteht, kann nicht in das Langzeitpraktikum eintreten, auch wenn selbst mit
 einer hypothetischen Note 6,0 in der IDPA die Bedingungen für das Bestehen des
 Berufsmaturitätsabschlusses erfüllt sind.
@@ -189,13 +189,19 @@ Erst danach darf ein Eintritt in das Langzeitpraktikum erfolgen.
 Wer nach Wiederholung des letzten Schuljahrs die Bedingungen gemäss Absatz 2
 ein weiteres Mal nicht erfüllt, wird aus der Schule entlassen.
 
-1)
+4)
 
 4
 
 SAR 422.211
 
 423.342
+§ 11b * Absolvierung des Langzeitpraktikums
+1
+Das Langzeitpraktikum wird in der Regel unmittelbar nach dem schulischen Teil
+des Lehrgangs absolviert. In begründeten Fällen kann die Schulleitung einen Beginn
+des Langzeitpraktikums bis maximal zwei Jahre nach dem Abschluss des schulischen Teils gestatten.
+
 4. Berufsmaturität
 4.1. Abschlussprüfung *
 § 12
@@ -233,15 +239,14 @@ mit der Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft, massgebend.
 Die Grundlagenfächer Französisch beziehungsweise Italienisch und Englisch werden schriftlich geprüft. *
 3
 Die mündlichen Abschlussprüfungen in den Grundlagenfächern Deutsch, Französisch beziehungsweise Italienisch und Englisch dauern je Fach 15 Minuten. *
+5
+
+423.342
 § 15a * Anrechnung bereits erbrachter Lernleistungen
 1
 Wer in einem Fach die erforderlichen Kenntnisse und Fähigkeiten nachweist, kann
 auf Gesuch hin durch das BKS von der Abschlussprüfung dispensiert werden. Im
 Berufsmaturitätszeugnis wird der Vermerk "erfüllt" eingetragen.
-
-5
-
-423.342
 § 16
 Fremdsprachen
 1
@@ -263,8 +268,9 @@ darauf aufmerksam zu machen. *
 Die Abschlussprüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich bei der für ungültig erklärten Prüfung um den ersten Versuch gehandelt
 hat. *
 3
-Das letzte Schuljahr muss wiederholt werden. Erst danach darf ein Eintritt in den
-betrieblichen Praxisaufenthalt (Langzeitpraktikum) erfolgen. Es zählen die Zeugnisnoten des Wiederholungsjahrs für die Abschlussprüfung. *
+Das letzte Schuljahr muss wiederholt werden. Erst danach darf ein Eintritt in das
+Langzeitpraktikum erfolgen. Es zählen die Zeugnisnoten des Wiederholungsjahrs als
+Erfahrungsnoten des 3. Schuljahrs für den Berufsmaturitätsabschluss. *
 § 19 *
 
 …
@@ -281,8 +287,11 @@ betrieblichen Praxisaufenthalt (Langzeitpraktikum) erfolgen. Es zählen die Zeug
 § 22
 Notengebung und Antrag
 1
-Die Notenkonferenz der jeweiligen Schule setzt die Fachnoten fest und die Schulleitung stellt dem BKS Antrag auf Bestehen beziehungsweise Nichtbestehen des
-Berufsmaturitätsabschlusses. *
+Die Notenkonferenz der jeweiligen Schule setzt die Fachnoten fest und die Schulleitung erarbeitet die Grundlagen für die Entscheide betreffend Berufsmaturitätsabschluss zuhanden des BKS. *
+
+6
+
+423.342
 § 23 *
 
 …
@@ -291,9 +300,6 @@ Berufsmaturitätsabschlusses. *
 Entscheid Berufsmaturitätsabschluss
 1
 Das BKS entscheidet über das Bestehen des Berufsmaturitätsabschlusses. *
-6
-
-423.342
 § 25
 Wiederholung bei Nichtbestehen *
 1
@@ -305,10 +311,9 @@ b) * vor einem zweiten Versuch das letzte Schuljahr wiederholen. Die Abschlusspr
 3
 …*
 4
-Wer weder den schulischen Teil des Qualifikationsverfahrens für den Erwerb
-des EFZ Informatikerin beziehungsweise Informatiker (Fachrichtung Applikationsentwicklung) noch die Bedingungen für das Bestehen des Berufsmaturitätsabschlusses erfüllt, muss das letzte Schuljahr vor einem zweiten Versuch wiederholen. *
+…*
 5
-Wer nach Wiederholung des letzten Schuljahrs und absolviertem Langzeitpraktikum die Bestehensbedingungen nicht erfüllt, wird aus der Schule entlassen. *
+…*
 § 26
 Erlangung der Berufsmaturität
 1
@@ -320,7 +325,6 @@ Das eidgenössische Berufsmaturitätszeugnis erhält, wer den Berufsmaturitätsa
 
 5. Übergangs- und Schlussbestimmungen
 § 28
-Übergangsbestimmung zur Änderung vom 20. Mai 2015 *
 1
 …*
 2
@@ -332,17 +336,25 @@ Das eidgenössische Berufsmaturitätszeugnis erhält, wer den Berufsmaturitätsa
 5
 …*
 6
-Für Schülerinnen und Schüler, die den Lehrgang vor dem Schuljahr 2017/18 begonnen haben, gelten die Bestimmungen des bisherigen Rechts. *
+…*
+
+Übergangsbestimmung zur Änderung vom 20. Mai 2015 *
+
 § 28a * Übergangsbestimmung zur Änderung vom 29. August 2018
 1
 Für Schülerinnen und Schüler, die den Lehrgang vor dem Schuljahr 2019/20 begonnen haben, gelten die Bestimmungen des bisherigen Rechts.
 2
 Im Falle der Repetition gelten für Schülerinnen und Schüler, die den Lehrgang im
 Schuljahr 2018/19 begonnen haben, die Bestimmungen des neuen Rechts.
-
 7
 
 423.342
+§ 28b * Übergangsbestimmung zur Änderung vom 17. Mai 2023
+1
+Für Schülerinnen und Schüler, die den Lehrgang vor dem Schuljahr 2023/24 begonnen haben, gelten die Bestimmungen des bisherigen Rechts.
+2
+Im Falle der Repetition gelten für Schülerinnen und Schüler, die den Lehrgang im
+Schuljahr 2022/23 begonnen haben, die Bestimmungen des neuen Rechts.
 § 29
 Publikation und Inkrafttreten
 1
@@ -362,8 +374,8 @@ DR. GRÜNENFELDER
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+19.05.2010
 25.09.2013
-20.05.2015
 20.05.2015
 20.05.2015
 20.05.2015
@@ -425,8 +437,8 @@ Beschluss
 20.05.2015
 
 Inkrafttreten
+01.08.2010
 01.01.2014
-01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
@@ -488,6 +500,7 @@ Inkrafttreten
 01.08.2015
 
 Element
+Erlass
 § 2a
 Ingress
 § 1 Abs. 1
@@ -548,9 +561,9 @@ Titel 4.2.
 § 25 Abs. 2
 § 25 Abs. 2, lit. a)
 § 25 Abs. 2, lit. b)
-§ 25 Abs. 3
 
 Änderung
+Erstfassung
 eingefügt
 geändert
 geändert
@@ -611,11 +624,10 @@ aufgehoben
 geändert
 eingefügt
 eingefügt
-geändert
 
 AGS Fundstelle
+2010 S. 181
 2013/7-16
-2015/3-16
 2015/3-16
 2015/3-16
 2015/3-16
@@ -687,6 +699,7 @@ Beschluss
 20.05.2015
 20.05.2015
 20.05.2015
+20.05.2015
 03.05.2017
 03.05.2017
 03.05.2017
@@ -718,6 +731,23 @@ Beschluss
 15.05.2019
 15.05.2019
 15.05.2019
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
 
 10
 
@@ -729,6 +759,7 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2015
 01.08.2017
 01.08.2017
 01.08.2017
@@ -760,8 +791,26 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.08.2019
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 
 Element
+§ 25 Abs. 3
 § 25 Abs. 4
 § 26 Abs. 1
 § 27
@@ -800,8 +849,26 @@ Titel 3.bis
 § 28 Abs. 4
 § 28 Abs. 5
 § 28 Abs. 6
+§ 1 Abs. 1
+§ 4 Abs. 1, lit. d)
+§ 4 Abs. 2, lit. d)
+§ 4 Abs. 3, lit. c)
+§ 4 Abs. 4
+§ 5 Abs. 1, lit. a)
+§ 5 Abs. 1, lit. c)
+§ 5 Abs. 1, lit. d)
+§ 7 Abs. 2
+§ 7 Abs. 3
+§ 11b
+§ 18 Abs. 3
+§ 22 Abs. 1
+§ 25 Abs. 4
+§ 25 Abs. 5
+§ 28 Abs. 6
+§ 28b
 
 Änderung
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -840,6 +907,23 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
 
 AGS Fundstelle
 2015/3-16
@@ -849,6 +933,7 @@ AGS Fundstelle
 2015/3-16
 2015/3-16
 2015/3-16
+2015/3-16
 2017/5-20
 2017/5-20
 2017/5-20
@@ -880,12 +965,31 @@ AGS Fundstelle
 2019/3-14
 2019/3-14
 2019/3-14
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
 
 423.342
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 Ingress
+§ 1 Abs. 1
 § 1 Abs. 1
 § 1 Abs. 1
 § 2a
@@ -899,6 +1003,7 @@ Titel 2.
 § 4 Abs. 1, lit. c)
 § 4 Abs. 1, lit. d)
 § 4 Abs. 1, lit. d)
+§ 4 Abs. 1, lit. d)
 § 4 Abs. 1, lit. e)
 § 4 Abs. 2
 § 4 Abs. 2, lit. a)
@@ -906,21 +1011,29 @@ Titel 2.
 § 4 Abs. 2, lit. c)
 § 4 Abs. 2, lit. d)
 § 4 Abs. 2, lit. d)
+§ 4 Abs. 2, lit. d)
 § 4 Abs. 2, lit. e)
 § 4 Abs. 3
 § 4 Abs. 3, lit. c)
+§ 4 Abs. 3, lit. c)
 § 4 Abs. 3, lit. d)
 § 4 Abs. 3, lit. e)
+§ 4 Abs. 4
 § 4 Abs. 4
 § 4a
 § 5 Abs. 1
 § 5 Abs. 1
 § 5 Abs. 1, lit. a)
+§ 5 Abs. 1, lit. a)
 § 5 Abs. 1, lit. c)
+§ 5 Abs. 1, lit. c)
+§ 5 Abs. 1, lit. d)
 § 5 Abs. 2
 § 6 Abs. 1
 § 7 Abs. 1
 § 7 Abs. 2
+§ 7 Abs. 2
+§ 7 Abs. 3
 §8
 §9
 § 10
@@ -930,10 +1043,268 @@ Titel 3.
 § 11 Abs. 2
 Titel 3.bis
 § 11a
+§ 11b
 Titel 4.1.
 § 12 Abs. 1
 § 12 Abs. 2
 § 12a
+
+Beschluss
+19.05.2010
+20.05.2015
+20.05.2015
+15.05.2019
+17.05.2023
+25.09.2013
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+29.08.2018
+20.05.2015
+29.08.2018
+17.05.2023
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+29.08.2018
+17.05.2023
+20.05.2015
+20.05.2015
+29.08.2018
+17.05.2023
+29.08.2018
+29.08.2018
+29.08.2018
+17.05.2023
+20.05.2015
+20.05.2015
+29.08.2018
+29.08.2018
+17.05.2023
+29.08.2018
+17.05.2023
+17.05.2023
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+17.05.2023
+17.05.2023
+20.05.2015
+20.05.2015
+20.05.2015
+15.05.2019
+20.05.2015
+15.05.2019
+20.05.2015
+15.05.2019
+15.05.2019
+17.05.2023
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+
+Inkrafttreten
+01.08.2010
+01.08.2015
+01.08.2015
+01.08.2019
+01.08.2023
+01.01.2014
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2019
+01.08.2015
+01.08.2019
+01.08.2023
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2019
+01.08.2023
+01.08.2015
+01.08.2015
+01.08.2019
+01.08.2023
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2023
+01.08.2015
+01.08.2015
+01.08.2019
+01.08.2019
+01.08.2023
+01.08.2019
+01.08.2023
+01.08.2023
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2023
+01.08.2023
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2019
+01.08.2015
+01.08.2019
+01.08.2015
+01.08.2019
+01.08.2019
+01.08.2023
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+
+AGS Fundstelle
+2010 S. 181
+2015/3-16
+2015/3-16
+2019/3-14
+2023/05-05
+2013/7-16
+2015/3-16
+2015/3-16
+2015/3-16
+2015/3-16
+2015/3-16
+2015/3-16
+2015/3-16
+2019/3-04
+2015/3-16
+2019/3-04
+2023/05-05
+2015/3-16
+2015/3-16
+2015/3-16
+2015/3-16
+2015/3-16
+2015/3-16
+2019/3-04
+2023/05-05
+2015/3-16
+2015/3-16
+2019/3-04
+2023/05-05
+2019/3-04
+2019/3-04
+2019/3-04
+2023/05-05
+2015/3-16
+2015/3-16
+2019/3-04
+2019/3-04
+2023/05-05
+2019/3-04
+2023/05-05
+2023/05-05
+2015/3-16
+2015/3-16
+2015/3-16
+2015/3-16
+2023/05-05
+2023/05-05
+2015/3-16
+2015/3-16
+2015/3-16
+2019/3-14
+2015/3-16
+2019/3-14
+2015/3-16
+2019/3-14
+2019/3-14
+2023/05-05
+2015/3-16
+2015/3-16
+2015/3-16
+2015/3-16
+
+11
+
+423.342
+Element
 § 12b
 § 13
 § 14
@@ -946,263 +1317,6 @@ Titel 4.1.
 § 16 Abs. 1
 § 16 Abs. 1
 § 16 Abs. 2
-
-Beschluss
-20.05.2015
-20.05.2015
-15.05.2019
-25.09.2013
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-29.08.2018
-20.05.2015
-29.08.2018
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-29.08.2018
-20.05.2015
-20.05.2015
-29.08.2018
-29.08.2018
-29.08.2018
-29.08.2018
-20.05.2015
-20.05.2015
-29.08.2018
-29.08.2018
-29.08.2018
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-15.05.2019
-20.05.2015
-15.05.2019
-20.05.2015
-15.05.2019
-15.05.2019
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-03.05.2017
-03.05.2017
-
-Inkrafttreten
-01.08.2015
-01.08.2015
-01.08.2019
-01.01.2014
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2019
-01.08.2015
-01.08.2019
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2019
-01.08.2015
-01.08.2015
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2015
-01.08.2015
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2019
-01.08.2015
-01.08.2019
-01.08.2015
-01.08.2019
-01.08.2019
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2017
-01.08.2017
-
-Änderung
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-Titel geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-
-AGS Fundstelle
-2015/3-16
-2015/3-16
-2019/3-14
-2013/7-16
-2015/3-16
-2015/3-16
-2015/3-16
-2015/3-16
-2015/3-16
-2015/3-16
-2015/3-16
-2019/3-04
-2015/3-16
-2019/3-04
-2015/3-16
-2015/3-16
-2015/3-16
-2015/3-16
-2015/3-16
-2015/3-16
-2019/3-04
-2015/3-16
-2015/3-16
-2019/3-04
-2019/3-04
-2019/3-04
-2019/3-04
-2015/3-16
-2015/3-16
-2019/3-04
-2019/3-04
-2019/3-04
-2015/3-16
-2015/3-16
-2015/3-16
-2015/3-16
-2015/3-16
-2015/3-16
-2015/3-16
-2019/3-14
-2015/3-16
-2019/3-14
-2015/3-16
-2019/3-14
-2019/3-14
-2015/3-16
-2015/3-16
-2015/3-16
-2015/3-16
-2015/3-16
-2015/3-16
-2015/3-16
-2015/3-16
-2015/3-16
-2015/3-16
-2015/3-16
-2015/3-16
-2015/3-16
-2015/3-16
-2017/5-20
-2017/5-20
-
-11
-
-423.342
-Element
 § 17
 § 18 Abs. 1
 § 18 Abs. 1
@@ -1210,10 +1324,12 @@ Element
 § 18 Abs. 2
 § 18 Abs. 3
 § 18 Abs. 3
+§ 18 Abs. 3
 § 19
 Titel 4.2.
 § 20
 § 21
+§ 22 Abs. 1
 § 22 Abs. 1
 § 23
 § 24 Abs. 1
@@ -1226,6 +1342,8 @@ Titel 4.2.
 § 25 Abs. 3
 § 25 Abs. 4
 § 25 Abs. 4
+§ 25 Abs. 4
+§ 25 Abs. 5
 § 25 Abs. 5
 § 26 Abs. 1
 § 26 Abs. 1
@@ -1240,23 +1358,39 @@ Titel 4.2.
 § 28 Abs. 5
 § 28 Abs. 5
 § 28 Abs. 6
+§ 28 Abs. 6
 § 28a
+§ 28b
 
 12
 
 Beschluss
 20.05.2015
 20.05.2015
-09.05.2018
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+03.05.2017
+03.05.2017
+20.05.2015
 20.05.2015
 09.05.2018
 20.05.2015
 09.05.2018
 20.05.2015
+09.05.2018
+17.05.2023
 20.05.2015
 20.05.2015
 20.05.2015
 20.05.2015
+20.05.2015
+17.05.2023
 20.05.2015
 20.05.2015
 20.05.2015
@@ -1268,7 +1402,9 @@ Beschluss
 15.05.2019
 20.05.2015
 15.05.2019
+17.05.2023
 15.05.2019
+17.05.2023
 20.05.2015
 15.05.2019
 20.05.2015
@@ -1282,21 +1418,37 @@ Beschluss
 03.05.2017
 15.05.2019
 15.05.2019
+17.05.2023
 29.08.2018
+17.05.2023
 
 Inkrafttreten
 01.08.2015
 01.08.2015
-01.08.2018
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2017
+01.08.2017
+01.08.2015
 01.08.2015
 01.08.2018
 01.08.2015
 01.08.2018
 01.08.2015
+01.08.2018
+01.08.2023
 01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2015
+01.08.2023
 01.08.2015
 01.08.2015
 01.08.2015
@@ -1308,7 +1460,9 @@ Inkrafttreten
 01.08.2019
 01.08.2015
 01.08.2019
+01.08.2023
 01.08.2019
+01.08.2023
 01.08.2015
 01.08.2019
 01.08.2015
@@ -1322,9 +1476,23 @@ Inkrafttreten
 01.08.2017
 01.08.2019
 01.08.2019
+01.08.2023
 01.08.2019
+01.08.2023
 
 Änderung
+eingefügt
+aufgehoben
+aufgehoben
+Titel geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -1332,10 +1500,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
 aufgehoben
+geändert
 geändert
 aufgehoben
 geändert
@@ -1348,12 +1518,16 @@ geändert
 aufgehoben
 eingefügt
 geändert
+aufgehoben
 eingefügt
+aufgehoben
 geändert
 geändert
 aufgehoben
 Titel geändert
 aufgehoben
+aufgehoben
+eingefügt
 aufgehoben
 eingefügt
 aufgehoben
@@ -1367,16 +1541,30 @@ eingefügt
 AGS Fundstelle
 2015/3-16
 2015/3-16
-2018/4-18
+2015/3-16
+2015/3-16
+2015/3-16
+2015/3-16
+2015/3-16
+2015/3-16
+2015/3-16
+2015/3-16
+2017/5-20
+2017/5-20
+2015/3-16
 2015/3-16
 2018/4-18
 2015/3-16
 2018/4-18
 2015/3-16
+2018/4-18
+2023/05-05
 2015/3-16
 2015/3-16
 2015/3-16
 2015/3-16
+2015/3-16
+2023/05-05
 2015/3-16
 2015/3-16
 2015/3-16
@@ -1388,7 +1576,9 @@ AGS Fundstelle
 2019/3-14
 2015/3-16
 2019/3-14
+2023/05-05
 2019/3-14
+2023/05-05
 2015/3-16
 2019/3-14
 2015/3-16
@@ -1402,4 +1592,6 @@ AGS Fundstelle
 2017/5-20
 2019/3-14
 2019/3-14
+2023/05-05
 2019/3-04
+2023/05-05
