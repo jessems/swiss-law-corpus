@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.112"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/199255/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/232331/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15276"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Organisation des
 Regierungsrates und der Verwaltung
 (RVOV)
-Vom 11. April 2000 (Stand 1. Januar 2021)
+Vom 11. April 2000 (Stand 1. August 2023)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf das Gesetz über die Organisation des Regierungsrates und der
@@ -129,8 +129,10 @@ Amtes.
 
 2
 
-122.112
 3. Amteiverwaltung
+
+122.112
+
 § 14* Amtschreibereien und Amtschreiberei-Filialen
 1
 Der Kanton führt die Amtschreibereien Region Solothurn, Thal-Gäu, Olten-Gösgen und Dorneck-Thierstein.
@@ -353,6 +355,12 @@ Anhang 1
 
 Anhang 1
 
+04.07.2023
+
+01.08.2023
+
+Anhang 1
+
 Änderung
 geändert
 aufgehoben
@@ -384,6 +392,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 GS Fundstelle
 GS 2011,12
@@ -397,6 +406,7 @@ GS 2017, 58
 GS 2020, 32
 GS 2020, 44
 GS 2020, 82
+GS 2023, 31
 
 5
 
@@ -519,6 +529,12 @@ Anhang 1
 
 01.01.2021
 
+Anhang 1
+
+04.07.2023
+
+01.08.2023
+
 6
 
 Änderung
@@ -552,6 +568,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 GS Fundstelle
 GS 2015, 31
@@ -565,6 +582,7 @@ GS 2017, 58
 GS 2020, 32
 GS 2020, 44
 GS 2020, 82
+GS 2023, 31
 
 122.112
 Anhang zur RVOV
@@ -574,7 +592,7 @@ DEPARTEMENT
 
 Aufgaben
 
-STAATSKANZLEI (STK)
+S TAATS KANZLEI (S TK)
 
 - Planung und Controlling, Koordination und Dokumentation auf
 Regierungs- und Kantonsratsebene
@@ -630,7 +648,7 @@ DEPARTEMENT
 
 Aufgaben
 
-BAU- UND JUSTIZDEPARTEMENT (BJD)
+BAU- UND JUS TIZDEPARTEMENT (BJD)
 
 - Raumplanung
 - Natur-, Heimat- und Landschaftsschutz
@@ -796,7 +814,7 @@ DEPARTEMENT
 
 Aufgaben
 
-VOLKSWIRTSCHAFTSDEPARTEMENT (VWD)
+VOLKS WIRTS CHAFTS DEPARTEMENT (VWD)
 
 - Interkantonale und grenzüberschreitendende Zusammenarbeit
 - Europafachstelle
@@ -805,25 +823,27 @@ VOLKSWIRTSCHAFTSDEPARTEMENT (VWD)
 - Ausländische Arbeitnehmer
 - Arbeitnehmerschutz
 - Wirtschaftsförderung
-- Energiefachstelle
+- Energie und Klima1)
 - Landwirtschaft
 - Veterinärwesen
 - Bäuerliches Bildungszentrum Wallierhof
 - Schutz und Nutzung Wald und Staatsforstbetriebe
 - Verteidigung
-- Bevölkerungsschutz1)
+- Bevölkerungsschutz2)
 - Sozialversicherungen (AHV/IV/EL/EO/FAK/IPV)
 - Gebäudeversicherung, Feuerwehr, Brandschutz
-- Aufsicht über berufliche Vorsorge und Stiftungen2)
+- Aufsicht über berufliche Vorsorge und Stiftungen3)
 - Gemeinden (inkl. Zivilstand und Bürgerrecht, Finanzausgleich)
-- Kontrollen im Bereich Primärproduktion und Schlachtung3)
-- Schiesswesen4)
+- Kontrollen im Bereich Primärproduktion und Schlachtung4)
+- Schiesswesen5)
 
 1)
 2)
 3)
 4)
+5)
 
+VWD Lemma 7 Fassung vom 4. Juli 2023.
 VWD Lemma 13 Fassung vom 28. September 2010.
 VWD Lemma 16 angefügt am 21. Oktober 2003.
 VWD Lemma 18 angefügt am 6. Juni 2017.
