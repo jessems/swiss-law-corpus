@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.155"
 title: "Verordnung über die Handelsmittelschule"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/193696/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/250351/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1490"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Handelsmittelschule (V HMS)
-Vom 19. Mai 2010 (Stand 1. August 2019)
+Vom 19. Mai 2010 (Stand 1. August 2023)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 24 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW)
@@ -26,8 +26,8 @@ beschliesst:
 Geltungsbereich
 1
 Diese Verordnung regelt die Beurteilungen, die Promotionsentscheide, das Qualifikationsverfahren zur Erlangung des eidgenössischen Fähigkeitszeugnisses (EFZ)
-Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) sowie die
-Berufsmaturität kaufmännischer Richtung an Handelsmittelschulen. *
+Kauffrau beziehungsweise Kaufmann sowie die Berufsmaturität mit Ausrichtung
+Wirtschaft und Dienstleistungen, Typ Wirtschaft, an Handelsmittelschulen. *
 § 2
 Beurteilung
 1
@@ -38,6 +38,7 @@ Das Ergebnis der Beurteilung wird in jedem Fach mit einer ganzen oder halben
 Note ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
 3
 Die Fachlehrpersonen nehmen die Beurteilungen vor.
+
 1)
 2)
 3)
@@ -47,7 +48,6 @@ SAR 423.120
 SR 412.103.1
 
 * Änderungstabellen am Schluss des Erlasses
-2010 S. 156
 
 1
 
@@ -81,23 +81,25 @@ a) * die Grundlagenfächer Deutsch, Französisch beziehungsweise Italienisch, En
 b) * die Schwerpunktfächer Finanz und Rechnungswesen sowie Wirtschaft und
 Recht;
 c) * die Ergänzungsfächer Geschichte und Politik sowie Technik und Umwelt;
-d) * das für das eidgenössische Fähigkeitszeugnis erforderliche Fach (EFZ-Fach)
-Information, Kommunikation, Administration (IKA);
+d) * das auf den Handlungskompetenzbereichen b.–e. (b. Interagieren in einem
+vernetzten Arbeitsumfeld, c. Koordinieren von unternehmerischen Arbeitsprozessen, d. Gestalten von Kunden- oder Lieferantenbeziehungen, e. Einsetzen
+von Technologien der digitalen Arbeitswelt) beruhende Fach Technologie und
+Kommunikation;
 e) * das Fach Sport.
 2
 Promotionswirksam in der 2. Klasse sind: *
 a) * die Grundlagenfächer Deutsch, Französisch beziehungsweise Italienisch, Englisch und Mathematik;
 b) * die Schwerpunktfächer Wirtschaft und Recht sowie Finanz- und Rechnungswesen;
 c) * das Ergänzungsfach Geschichte und Politik;
-d) * die EFZ-Fächer Information, Kommunikation, Administration (IKA), Projekte
-Vertiefen und Vernetzen sowie Integrierte Praxisteile (IPT);
-e) * ein zusätzliches, allgemeinbildendes Fach der schulisch organisierten Grundbildung gemäss Bildungsplan (SOG+-Fach) und das Fach Sport. Wenn mehr
-als ein SOG+-Fach belegt wird, zählt dasjenige mit der besseren Note.
+
 2
 
 423.155
+d) * die auf den Handlungskompetenzbereichen b.–e. beruhenden Fächer Projektmanagement und Kommunikation, Projekte und Prozesse sowie Technologie
+und Kommunikation;
+e) * ein zusätzliches, allgemeinbildendes Fach der schulisch organisierten Grundbildung (Fach SOG Flexibel) und das Fach Sport. Wenn mehr als ein Fach
+SOG Flexibel belegt wird, zählt dasjenige mit der besseren Note.
 3
-
 Promotionswirksam im 1. Semester der 3. Klasse sind: *
 a)
 die Grundlagenfächer Deutsch, Französisch beziehungsweise Italienisch, Englisch und Mathematik;
@@ -105,11 +107,9 @@ b)
 die Schwerpunktfächer Wirtschaft und Recht sowie Finanz- und Rechnungswesen;
 c)
 das Ergänzungsfach Geschichte und Politik;
-d)
-das EFZ-Fach Information, Kommunikation, Administration (IKA);
-e)
-ein SOG+-Fach und das Fach Sport. Wenn mehr als ein SOG+-Fach belegt
-wird, zählt dasjenige mit der besseren Note.
+d) * das auf den Handlungskompetenzbereichen b.–e. beruhende Fach Technologie
+und Kommunikation;
+e) * ein Fach SOG Flexibel und das Fach Sport. Wenn mehr als ein Fach SOG Flexibel belegt wird, zählt dasjenige mit der besseren Note.
 § 4a * Anrechnung bereits erbrachter Lernleistungen
 1
 Die Schulleitung entscheidet über Dispensationen vom Unterricht. Sofern sich die
@@ -137,6 +137,10 @@ Wer die Voraussetzungen gemäss § 5 am Ende eines Semesters nicht erfüllt, wir
 provisorisch befördert. Nach einer provisorischen Beförderung müssen die Voraussetzungen gemäss § 5 am Ende des nachfolgenden Semesters erfüllt werden, andernfalls müssen die letzten beiden absolvierten Semester repetiert werden. *
 2
 Eine freiwillige Repetition gilt als Nichtbeförderung.
+
+3
+
+423.155
 § 7
 Entlassung
 1
@@ -144,14 +148,14 @@ Wer am Ende der Probezeit die Voraussetzungen gemäss § 5 nicht erfüllt, wird 
 der Schule entlassen. *
 2
 Wer nach erfolgter Nichtbeförderung die Voraussetzungen gemäss § 5 ein weiteres
-Mal nicht erfüllt, wird aus der Schule entlassen. *
+Mal nicht erfüllt, wird aus der Schule entlassen. Vorbehalten bleibt Absatz 3. *
+3
+Wer das letzte Schuljahr gemäss § 26 Abs. 2 lit. b wiederholt und die Voraussetzungen gemäss § 5 am Ende des 1. Semesters des zu wiederholenden Schuljahrs ein
+weiteres Mal nicht erfüllt, wird nicht aus der Schule entlassen. *
 § 8*
 
 …
 
-3
-
-423.155
 § 9*
 
 …
@@ -164,46 +168,35 @@ Mal nicht erfüllt, wird aus der Schule entlassen. *
 
 …
 
-3. EFZ Kauffrau beziehungsweise Kaufmann erweiterte
-Grundbildung (E-Profil) *
+3. EFZ Kauffrau beziehungsweise Kaufmann *
 § 12
 Qualifikationsverfahren
 1
-Das Qualifikationsverfahren zur Erlangung des eidgenössischen Fähigkeitszeugnisses Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) richtet
-sich nach den massgebenden Bestimmungen des Bundes und der Verordnung über
-die Berufs- und Weiterbildung (VBW) vom 7. November 2007 1).
+Das Qualifikationsverfahren zur Erlangung des eidgenössischen Fähigkeitszeugnisses Kauffrau beziehungsweise Kaufmann richtet sich nach den massgebenden Bestimmungen des Bundes und der Verordnung über die Berufs- und Weiterbildung
+(VBW) vom 7. November 2007 4). *
 2
-Das BKS entscheidet auf Antrag der Schulleitung über das Bestehen des schuli schen Teils des Qualifikationsverfahrens. *
+…*
+3
+Das Qualifikationsverfahren für die Erlangung des EFZ Kauffrau beziehungsweise
+Kaufmann findet am Ende des betrieblichen Praxisaufenthalts (Langzeitpraktikum)
+statt. *
 
-3.bis Betrieblicher Praxisaufenthalt (Langzeitpraktikum) und
-Ersatzprüfung *
-§ 12a * Nichteintritt in das Langzeitpraktikum
-1
-Wer selbst mit einer hypothetischen Note 6,0 in der interdisziplinären Projektarbeit
-(IDPA) weder den schulischen Teil des Qualifikationsverfahrens für den Erwerb
-des EFZ Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil)
-noch die Bedingungen für das Bestehen des Berufsmaturitätsabschlusses erfüllt,
-muss das letzte Schuljahr vor einem zweiten Versuch wiederholen. Erst danach darf
-ein Eintritt in das Langzeitpraktikum erfolgen.
-2
-Wer nach Wiederholung des letzten Schuljahrs die Bedingungen gemäss Absatz 1
-ein weiteres Mal nicht erfüllt, wird aus der Schule entlassen.
-§ 12b * Ersatzprüfung
-1
-Wer selbst mit einer hypothetischen Note 6,0 in der IDPA die schulischen Bedingungen für den Erwerb des EFZ Kauffrau beziehungsweise Kaufmann erweiterte
-Grundbildung (E-Profil) nicht erfüllt, jedoch diejenigen für das Bestehen des
-Berufsmaturitätsabschlusses, kann eine Ersatzprüfung für alle ungenügenden Fächer
-des E-Profils absolvieren. Die Ersatzprüfung kann im Anschluss an die Prüfungsperiode oder im Rahmen der nächsten ordentlichen Prüfungsperiode abgelegt werden.
-1)
+3.bis Betrieblicher Praxisaufenthalt (Langzeitpraktikum) *
+§ 12a * …
+§ 12b * …
+
+4)
 
 4
 
 SAR 422.211
 
 423.155
-2
-
-Es zählen lediglich die Noten der Ersatzprüfung ohne Berücksichtigung der Vorschlagsnoten.
+§ 12c * Absolvierung des Langzeitpraktikums
+1
+Das Langzeitpraktikum wird in der Regel unmittelbar nach dem schulischen Teil
+des Lehrgangs absolviert. In begründeten Fällen kann die Schulleitung einen Beginn
+des Langzeitpraktikums bis maximal zwei Jahre nach dem Abschluss des schulischen Teils gestatten.
 
 4. Berufsmaturität
 4.1. Abschlussprüfung *
@@ -213,7 +206,8 @@ Prüfungstermin, Zulassung
 Die Abschlussprüfung findet am Ende der schulischen Ausbildung statt. *
 2
 Die Zulassung zur Abschlussprüfung setzt den Besuch des letzten Schuljahrs in der
-Regel an derjenigen Lehranstalt voraus, an welcher die Prüfung abgelegt wird. *
+Regel an derjenigen Handelsmittelschule voraus, an welcher die Prüfung abgelegt
+wird. *
 § 13a * Prüfungsorganisation
 1
 Für die Organisation und Durchführung der Abschlussprüfung ist die von der jeweiligen Schule beauftragte Prüfungsleitung zuständig.
@@ -240,12 +234,13 @@ Staatssekretariats für Bildung, Forschung und Innovation (SBFI) im Zusammenhang
 mit der Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft, massgebend. *
 2
 Die Grundlagenfächer Französisch beziehungsweise Italienisch und Englisch werden schriftlich geprüft. *
-3
-Die mündlichen Abschlussprüfungen in den Grundlagenfächern Deutsch, Französisch beziehungsweise Italienisch und Englisch dauern je Fach 15 Minuten. *
 
 5
 
 423.155
+3
+
+Die mündlichen Abschlussprüfungen in den Grundlagenfächern Deutsch, Französisch beziehungsweise Italienisch und Englisch dauern je Fach 15 Minuten. *
 § 16a * Anrechnung bereits erbrachter Lernleistungen
 1
 Wer in einem Fach die erforderlichen Kenntnisse und Fähigkeiten nachweist, kann
@@ -272,8 +267,9 @@ darauf aufmerksam zu machen. *
 Die Abschlussprüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich bei der für ungültig erklärten Prüfung um den ersten Versuch gehandelt
 hat. *
 3
-Das letzte Schuljahr muss wiederholt werden. Erst danach darf ein Eintritt in den
-betrieblichen Praxisaufenthalt (Langzeitpraktikum) erfolgen. Es zählen die Zeugnisnoten des Wiederholungsjahrs für die Abschlussprüfung. *
+Das letzte Schuljahr muss wiederholt werden. Erst danach darf ein Eintritt in das
+Langzeitpraktikum erfolgen. Es zählen die Zeugnisnoten des Wiederholungsjahrs als
+Erfahrungsnoten des 3. Schuljahrs für den Berufsmaturitätsabschluss. *
 § 20 *
 
 …
@@ -287,15 +283,13 @@ betrieblichen Praxisaufenthalt (Langzeitpraktikum) erfolgen. Es zählen die Zeug
 
 …
 
-§ 23
-Notengebung und Antrag
-1
-Die Notenkonferenz der jeweiligen Schule setzt die Fachnoten fest und die Schulleitung stellt dem BKS Antrag auf Bestehen beziehungsweise Nichtbestehen des
-Berufsmaturitätsabschlusses. *
-
 6
 
 423.155
+§ 23
+Notengebung und Antrag
+1
+Die Notenkonferenz der jeweiligen Schule setzt die Fachnoten fest und die Schulleitung erarbeitet die Grundlagen für die Entscheide betreffend Berufsmaturitätsabschluss zuhanden des BKS. *
 § 24 *
 
 …
@@ -313,21 +307,13 @@ Wer den Berufsmaturitätsabschluss nicht bestanden hat, kann wahlweise *
 a) * die Abschlussprüfung in denjenigen Fächern wiederholen, in denen eine ungenügende Note erzielt wurde,
 b) * vor einem zweiten Versuch das letzte Schuljahr wiederholen. Die Abschlussprüfung ist in diesem Fall in allen Fächern zu wiederholen.
 3
-Wer weder den schulischen Teil des Qualifikationsverfahrens für den Erwerb
-des EFZ Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil)
-noch die Bedingungen für das Bestehen des Berufsmaturitätsabschlusses erfüllt,
-muss das letzte Schuljahr vor einem zweiten Versuch wiederholen. *
+…*
 4
-Wer nach Wiederholung des letzten Schuljahrs und absolviertem Langzeitpraktikum die Bestehensbedingungen nicht erfüllt, wird aus der Schule entlassen. *
-§ 27
-Ersatzprüfung
-1
-Wer die Bedingungen für das Bestehen des Berufsmaturitätsabschlusses erfüllt,
-nicht aber die schulischen Bedingungen für den Erwerb des EFZ Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil), kann eine Ersatzprüfung
-für alle ungenügenden Fächer des E-Profils absolvieren. Die Ersatzprüfung kann im
-Anschluss an die Prüfungsperiode oder im Rahmen der nächsten ordentlichen Prüfungsperiode abgelegt werden. *
-2
-Es zählen lediglich die Noten der Ersatzprüfung ohne Berücksichtigung der Vorschlagsnoten.
+…*
+§ 27 *
+
+…
+
 § 28
 Erlangung des Berufsmaturitätszeugnisses
 1
@@ -337,12 +323,8 @@ Grundbildung (E-Profil) besitzt. *
 
 …
 
-7
-
-423.155
 5. Übergangs- und Schlussbestimmungen
 § 30
-Übergangsbestimmung
 1
 …*
 2
@@ -355,8 +337,28 @@ Grundbildung (E-Profil) besitzt. *
 …*
 6
 …*
+
+Übergangsbestimmung
+
 7
-Für Schülerinnen und Schüler, die den Lehrgang vor dem Schuljahr 2017/18 begonnen haben, gelten die Bestimmungen des bisherigen Rechts. *
+
+423.155
+7
+
+…*
+Für Schülerinnen und Schüler, die den Lehrgang vor dem Schuljahr 2023/24 begonnen haben, gelten die Bestimmungen des bisherigen Rechts, längstens jedoch bis
+zum 31. Dezember 2028. *
+9
+Im Falle der Repetition eines Schuljahrs gelten für Schülerinnen und Schüler, die
+den Lehrgang im Schuljahr 2022/23 begonnen haben, die Bestimmungen des neuen
+Rechts. *
+10
+Für Schülerinnen und Schüler, die den Lehrgang vor dem Schuljahr 2023/24 begonnen haben und das Qualifikationsverfahren für die Erlangung des EFZ Kauffrau
+beziehungsweise Kaufmann wiederholen, gelten bis längstens zum 31. Dezember
+2028 die Bestimmungen des bisherigen Rechts. Auf ihren schriftlichen Antrag hin
+werden sie nach neuem Recht beurteilt. *
+8
+
 § 31
 Publikation und Inkrafttreten
 1
@@ -376,6 +378,7 @@ DR. GRÜNENFELDER
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+19.05.2010
 11.05.2011
 11.05.2011
 11.05.2011
@@ -436,9 +439,9 @@ Beschluss
 20.05.2015
 20.05.2015
 20.05.2015
-20.05.2015
 
 Inkrafttreten
+01.08.2010
 01.08.2011
 01.08.2011
 01.08.2011
@@ -499,9 +502,9 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
-01.08.2015
 
 Element
+Erlass
 § 11
 § 30 Abs. 1
 § 30 Abs. 2
@@ -562,9 +565,9 @@ Titel 4.2.
 § 24
 § 25
 § 25 Abs. 1
-§ 26
 
 Änderung
+Erstfassung
 aufgehoben
 geändert
 geändert
@@ -625,9 +628,9 @@ geändert
 aufgehoben
 Titel geändert
 geändert
-Titel geändert
 
 AGS Fundstelle
+2010 S. 156
 2011/3-32
 2011/3-32
 2011/3-32
@@ -635,7 +638,6 @@ AGS Fundstelle
 2011/6-18
 2011/6-18
 2013/7-16
-2015/3-15
 2015/3-15
 2015/3-15
 2015/3-15
@@ -706,6 +708,7 @@ Beschluss
 20.05.2015
 20.05.2015
 20.05.2015
+20.05.2015
 03.05.2017
 03.05.2017
 03.05.2017
@@ -725,6 +728,32 @@ Beschluss
 15.05.2019
 15.05.2019
 15.05.2019
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
 
 10
 
@@ -741,6 +770,7 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2015
 01.08.2017
 01.08.2017
 01.08.2017
@@ -760,8 +790,35 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.08.2019
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 
 Element
+§ 26
 § 26 Abs. 1
 § 26 Abs. 2
 § 26 Abs. 2, lit. a)
@@ -793,8 +850,35 @@ Titel 3.bis
 § 30 Abs. 5
 § 30 Abs. 6
 § 30 Abs. 7
+§ 1 Abs. 1
+§ 4 Abs. 1, lit. d)
+§ 4 Abs. 2, lit. d)
+§ 4 Abs. 2, lit. e)
+§ 4 Abs. 3, lit. d)
+§ 4 Abs. 3, lit. e)
+§ 7 Abs. 2
+§ 7 Abs. 3
+Titel 3.
+§ 12 Abs. 1
+§ 12 Abs. 2
+§ 12 Abs. 3
+Titel 3.bis
+§ 12a
+§ 12b
+§ 12c
+§ 13 Abs. 2
+§ 19 Abs. 3
+§ 23 Abs. 1
+§ 26 Abs. 3
+§ 26 Abs. 4
+§ 27
+§ 30 Abs. 7
+§ 30 Abs. 8
+§ 30 Abs. 9
+§ 30 Abs. 10
 
 Änderung
+Titel geändert
 aufgehoben
 geändert
 eingefügt
@@ -825,6 +909,32 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
 eingefügt
 
 AGS Fundstelle
@@ -840,6 +950,7 @@ AGS Fundstelle
 2015/3-15
 2015/3-15
 2015/3-15
+2015/3-15
 2017/5-20
 2017/5-20
 2017/5-20
@@ -859,12 +970,40 @@ AGS Fundstelle
 2019/3-14
 2019/3-14
 2019/3-14
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
 
 423.155
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 Ingress
+§ 1 Abs. 1
 § 1 Abs. 1
 § 1 Abs. 1
 § 2a
@@ -876,37 +1015,310 @@ Titel 2.
 § 4 Abs. 1, lit. b)
 § 4 Abs. 1, lit. c)
 § 4 Abs. 1, lit. d)
+§ 4 Abs. 1, lit. d)
 § 4 Abs. 1, lit. e)
 § 4 Abs. 2
 § 4 Abs. 2, lit. a)
 § 4 Abs. 2, lit. b)
 § 4 Abs. 2, lit. c)
 § 4 Abs. 2, lit. d)
+§ 4 Abs. 2, lit. d)
+§ 4 Abs. 2, lit. e)
 § 4 Abs. 2, lit. e)
 § 4 Abs. 3
+§ 4 Abs. 3, lit. d)
+§ 4 Abs. 3, lit. e)
 § 4a
 § 5 Abs. 1
 § 5 Abs. 2
 § 6 Abs. 1
 § 7 Abs. 1
 § 7 Abs. 2
+§ 7 Abs. 2
+§ 7 Abs. 3
 §8
 §9
 § 10
 § 11
 Titel 3.
+Titel 3.
+§ 12 Abs. 1
 § 12 Abs. 2
+§ 12 Abs. 2
+§ 12 Abs. 3
+Titel 3.bis
 Titel 3.bis
 § 12a
+§ 12a
 § 12b
+§ 12b
+§ 12c
 Titel 4.1.
 § 13 Abs. 1
+§ 13 Abs. 2
 § 13 Abs. 2
 § 13a
 § 13b
 § 14
 § 15
 § 16 Abs. 1
+
+Beschluss
+19.05.2010
+20.05.2015
+20.05.2015
+15.05.2019
+17.05.2023
+25.09.2013
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+17.05.2023
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+17.05.2023
+20.05.2015
+17.05.2023
+20.05.2015
+17.05.2023
+17.05.2023
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+17.05.2023
+17.05.2023
+20.05.2015
+20.05.2015
+20.05.2015
+11.05.2011
+15.05.2019
+17.05.2023
+17.05.2023
+20.05.2015
+17.05.2023
+17.05.2023
+15.05.2019
+17.05.2023
+15.05.2019
+17.05.2023
+15.05.2019
+17.05.2023
+17.05.2023
+20.05.2015
+20.05.2015
+20.05.2015
+17.05.2023
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+
+Inkrafttreten
+01.08.2010
+01.08.2015
+01.08.2015
+01.08.2019
+01.08.2023
+01.01.2014
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2023
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2023
+01.08.2015
+01.08.2023
+01.08.2015
+01.08.2023
+01.08.2023
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2023
+01.08.2023
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2011
+01.08.2019
+01.08.2023
+01.08.2023
+01.08.2015
+01.08.2023
+01.08.2023
+01.08.2019
+01.08.2023
+01.08.2019
+01.08.2023
+01.08.2019
+01.08.2023
+01.08.2023
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2023
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+
+AGS Fundstelle
+2010 S. 156
+2015/3-15
+2015/3-15
+2019/3-14
+2023/05-05
+2013/7-16
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2023/05-05
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2023/05-05
+2015/3-15
+2023/05-05
+2015/3-15
+2023/05-05
+2023/05-05
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2023/05-05
+2023/05-05
+2015/3-15
+2015/3-15
+2015/3-15
+2011/3-32
+2019/3-14
+2023/05-05
+2023/05-05
+2015/3-15
+2023/05-05
+2023/05-05
+2019/3-14
+2023/05-05
+2019/3-14
+2023/05-05
+2019/3-14
+2023/05-05
+2023/05-05
+2015/3-15
+2015/3-15
+2015/3-15
+2023/05-05
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+
+11
+
+423.155
+Element
 § 16 Abs. 1bis
 § 16 Abs. 2
 § 16 Abs. 3
@@ -921,267 +1333,12 @@ Titel 4.1.
 § 19 Abs. 2
 § 19 Abs. 3
 § 19 Abs. 3
+§ 19 Abs. 3
 § 20
 Titel 4.2.
 § 21
 § 22
-
-Beschluss
-20.05.2015
-20.05.2015
-15.05.2019
-25.09.2013
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-11.05.2011
-15.05.2019
-20.05.2015
-15.05.2019
-15.05.2019
-15.05.2019
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-03.05.2017
-03.05.2017
-20.05.2015
-20.05.2015
-09.05.2018
-20.05.2015
-09.05.2018
-20.05.2015
-09.05.2018
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-
-Inkrafttreten
-01.08.2015
-01.08.2015
-01.08.2019
-01.01.2014
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2011
-01.08.2019
-01.08.2015
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2017
-01.08.2017
-01.08.2015
-01.08.2015
-01.08.2018
-01.08.2015
-01.08.2018
-01.08.2015
-01.08.2018
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-
-Änderung
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-
-AGS Fundstelle
-2015/3-15
-2015/3-15
-2019/3-14
-2013/7-16
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2011/3-32
-2019/3-14
-2015/3-15
-2019/3-14
-2019/3-14
-2019/3-14
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-2017/5-20
-2017/5-20
-2015/3-15
-2015/3-15
-2018/4-18
-2015/3-15
-2018/4-18
-2015/3-15
-2018/4-18
-2015/3-15
-2015/3-15
-2015/3-15
-2015/3-15
-
-11
-
-423.155
-Element
+§ 23 Abs. 1
 § 23 Abs. 1
 § 24
 § 25
@@ -1193,7 +1350,10 @@ Element
 § 26 Abs. 2, lit. b)
 § 26 Abs. 3
 § 26 Abs. 3
+§ 26 Abs. 3
 § 26 Abs. 4
+§ 26 Abs. 4
+§ 27
 § 27 Abs. 1
 § 27 Abs. 1
 § 28 Abs. 1
@@ -1213,6 +1373,10 @@ Element
 § 30 Abs. 6
 § 30 Abs. 6
 § 30 Abs. 7
+§ 30 Abs. 7
+§ 30 Abs. 8
+§ 30 Abs. 9
+§ 30 Abs. 10
 
 12
 
@@ -1222,13 +1386,36 @@ Beschluss
 20.05.2015
 20.05.2015
 20.05.2015
+03.05.2017
+03.05.2017
+20.05.2015
+20.05.2015
+09.05.2018
+20.05.2015
+09.05.2018
+20.05.2015
+09.05.2018
+17.05.2023
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+17.05.2023
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
 20.05.2015
 20.05.2015
 20.05.2015
 20.05.2015
 20.05.2015
 15.05.2019
+17.05.2023
 15.05.2019
+17.05.2023
+17.05.2023
 20.05.2015
 15.05.2019
 15.05.2019
@@ -1248,6 +1435,10 @@ Beschluss
 03.05.2017
 15.05.2019
 15.05.2019
+17.05.2023
+17.05.2023
+17.05.2023
+17.05.2023
 
 Inkrafttreten
 01.08.2015
@@ -1255,13 +1446,36 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2017
+01.08.2017
+01.08.2015
+01.08.2015
+01.08.2018
+01.08.2015
+01.08.2018
+01.08.2015
+01.08.2018
+01.08.2023
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2023
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
 01.08.2019
+01.08.2023
 01.08.2019
+01.08.2023
+01.08.2023
 01.08.2015
 01.08.2019
 01.08.2019
@@ -1281,8 +1495,32 @@ Inkrafttreten
 01.08.2017
 01.08.2019
 01.08.2019
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
 geändert
 aufgehoben
 Titel geändert
@@ -1294,25 +1532,32 @@ eingefügt
 eingefügt
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
 aufgehoben
 eingefügt
 aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
 eingefügt
 aufgehoben
 eingefügt
 aufgehoben
 eingefügt
 aufgehoben
+eingefügt
+eingefügt
 eingefügt
 
 AGS Fundstelle
@@ -1321,13 +1566,36 @@ AGS Fundstelle
 2015/3-15
 2015/3-15
 2015/3-15
+2017/5-20
+2017/5-20
+2015/3-15
+2015/3-15
+2018/4-18
+2015/3-15
+2018/4-18
+2015/3-15
+2018/4-18
+2023/05-05
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2023/05-05
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
 2015/3-15
 2015/3-15
 2015/3-15
 2015/3-15
 2015/3-15
 2019/3-14
+2023/05-05
 2019/3-14
+2023/05-05
+2023/05-05
 2015/3-15
 2019/3-14
 2019/3-14
@@ -1347,3 +1615,7 @@ AGS Fundstelle
 2017/5-20
 2019/3-14
 2019/3-14
+2023/05-05
+2023/05-05
+2023/05-05
+2023/05-05
