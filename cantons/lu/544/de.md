@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 lang: "de"
-version: "2022-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/544/versions/3947/show_as_json"
+version: "2023-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/544/versions/4117/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9855"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Schul- und Studiengelder sowie die Gebühren an kantonal
 
 (Schulgeldverordnung)
 
-vom 03.03.2015 (Stand 01.08.2022)
+vom 03.03.2015 (Stand 01.08.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -239,8 +239,8 @@ beschliesst:
   -  andere Prüfungen
 - b. Pädagogische Hochschule Luzern:
   -  Aufnahmeprüfung
-  -  Bachelor-Abschlussprüfung
-  -  Master-Abschlussprüfung, Prüfung Erweiterungsdiplom oder Lehrdiplom Sekundarstufe II
+  -  Bachelor-Abschlussprüfung, Master-Abschlussprüfung Sekundarstufe I
+  -  übrige Master-Abschlussprüfungen, Prüfung Erweiterungsdiplom, Diplomprüfung Sekundarstufe II - gymnasiale Bildung
 - c. Gymnasien und Maturitätsschule für Erwachsene:
   -  Maturitätsprüfung
   -  Diplomprüfung
@@ -248,7 +248,7 @@ beschliesst:
   -  Ergänzungsprüfung Passerellen-Lehrgang
 - c.<sup>bis</sup> \* Fachmittelschulen:
   -  Fachmittelschulabschlussprüfung
-- d. Berufsfachschulen: Nachholbildung, Modulprüfung ohne Unterrichtsbesuch
+- d. \* …
 - e. alle übrigen Diplomprüfungen
 
 <sup>2</sup> Im Fall eines Rückzugs der Anmeldung nach Ablauf der Anmeldefrist wird die Gebühr nicht zurückbezahlt.
@@ -403,7 +403,10 @@ G 2015 94
 | § 7 Abs. 1, b., 2. | 07.04.2020 | 01.08.2021 | eingefügt | G 2020-030 |
 | § 8 Abs. 2 | 25.08.2020 | 01.09.2020 | eingefügt | G 2020-069 |
 | § 10 Abs. 1, a., 3.<sup>bis</sup> | 07.04.2020 | 01.08.2020 | eingefügt | G 2020-030 |
+| § 10 Abs. 1, b., 2. | 16.05.2023 | 01.08.2023 | geändert | G 2023-050 |
+| § 10 Abs. 1, b., 3. | 16.05.2023 | 01.08.2023 | geändert | G 2023-050 |
 | § 10 Abs. 1, c.<sup>bis</sup> | 13.03.2018 | 01.08.2018 | eingefügt | G 2018-021 |
+| § 10 Abs. 1, d. | 16.05.2023 | 01.08.2023 | aufgehoben | G 2023-050 |
 | § 11 Abs. 1, b. | 13.03.2018 | 01.08.2018 | geändert | G 2018-021 |
 | § 14 Abs. 1 | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
 | § 14a | 16.06.2017 | 01.08.2017 | eingefügt | G 2017-067 |
@@ -505,6 +508,9 @@ G 2015 94
 | 18.05.2021 | 01.08.2021 | § 22a | aufgehoben | G 2021-036 |
 | 29.03.2022 | 01.08.2022 | § 2 Abs. 3, a. | geändert | G 2022-019 |
 | 29.03.2022 | 01.08.2022 | § 2 Abs. 3, c.<sup>bis</sup> | geändert | G 2022-019 |
+| 16.05.2023 | 01.08.2023 | § 10 Abs. 1, b., 2. | geändert | G 2023-050 |
+| 16.05.2023 | 01.08.2023 | § 10 Abs. 1, b., 3. | geändert | G 2023-050 |
+| 16.05.2023 | 01.08.2023 | § 10 Abs. 1, d. | aufgehoben | G 2023-050 |
 
 [^1]: SRL Nr. 680
 [^2]: SRL Nr. 400a
