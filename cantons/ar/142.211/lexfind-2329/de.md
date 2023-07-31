@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.211"
 title: "Besoldungsverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227191/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231263/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2329"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Besoldungsverordnung
 (BVO)
-vom 30. Oktober 2006 (Stand 1. Januar 2023)
+vom 30. Oktober 2006 (Stand 1. August 2023)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 74 der Verfassung des Kantons Appenzell A.Rh. vom 30.
@@ -493,8 +493,9 @@ Der Regierungsrat erlässt Weisungen über weitere Kriterien für die individuel
 besonderen Aufgaben.
 5
 
-Für kantonale Lehrende an Volksschulabteilungen kantonaler Schulen gemäss Schulgesetz1) richtet sich die Besoldung nach der Verordnung über die
-Anstellung der Lehrenden an den Volksschulen2).
+Die Besoldung von Lehrpersonen an Volksschulabteilungen kantonaler
+Schulen richtet sich nach der Besoldungsverordnung für die Lehrpersonen
+der Volksschule1). *
 6
 
 Art. 19
@@ -519,8 +520,6 @@ IV. Kantonspolizei
 Art. 20
 1
 
-2)
-
 Lohnbestimmung für Polizeiangehörige
 
 Die Polizeiangehörigen werden in folgende Gehaltsklassen eingeteilt:
@@ -543,8 +542,7 @@ Klasse 5
 Klasse 6
 Klasse 7
 
-bGS 411.0
-bGS 413.12
+BLV (bGS...)
 
 9
 
@@ -943,14 +941,22 @@ Anhang 1
 
 Anhang 3
 
+27.03.2023
+
+01.08.2023
+
+Art. 18 Abs. 6
+
 Änderung
 Name und Inhalt geändert
 Name und Inhalt geändert
+geändert
 
 142.211
 Lf. Nr. / Abl.
 1427 / 01.04.2021
 1427 / 01.04.2021
+26 / 30.06.2023
 
 13
 
@@ -1005,10 +1011,10 @@ Art. 16
 Art. 17
 Art. 18 Abs. 2
 Art. 18 Abs. 3
+Art. 18 Abs. 6
 Art. 20 Abs. 1, abis)
 Art. 20 Abs. 1, e)
 Titel 3.
-Art. 21
 
 14
 
@@ -1058,8 +1064,8 @@ Beschluss
 26.09.2016
 24.03.2014
 24.03.2014
+27.03.2023
 29.03.2021
-26.09.2016
 26.09.2016
 26.09.2016
 
@@ -1109,8 +1115,8 @@ Inkrafttreten
 01.01.2017
 01.01.2015
 01.01.2015
+01.08.2023
 01.07.2021
-01.01.2017
 01.01.2017
 01.01.2017
 
@@ -1160,9 +1166,9 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
 eingefügt
 geändert
-aufgehoben
 aufgehoben
 
 Lf. Nr. / Abl.
@@ -1211,20 +1217,23 @@ Lf. Nr. / Abl.
 1319 / 2016, S. 1318
 1272 / 2014, S. 367
 1272 / 2014, S. 367
+26 / 30.06.2023
 1427 / 01.04.2021
-1319 / 2016, S. 1318
 1319 / 2016, S. 1318
 1319 / 2016, S. 1318
 
 Ausserrhodische Gesetzessammlung
 
 Element
+Art. 21
 Anhang 1
 
 Beschluss
+26.09.2016
 29.03.2021
 
 Inkrafttreten
+01.01.2017
 01.01.2023
 
 Anhang 3
@@ -1234,11 +1243,13 @@ Anhang 3
 01.01.2023
 
 Änderung
+aufgehoben
 Name und Inhalt geändert
 Name und Inhalt geändert
 
 142.211
 Lf. Nr. / Abl.
+1319 / 2016, S. 1318
 1427 / 01.04.2021
 1427 / 01.04.2021
 
