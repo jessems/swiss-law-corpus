@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "413.05.1"
 title: "RÈGLEMENT de l'École de culture générale"
 lang: "fr"
-version: "2022-08-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2122964/html"
+version: "2023-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d131435f-9b7e-4553-a582-ebbd583f91a6/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34006"
 format: "portal-html"
 ---
@@ -120,7 +120,7 @@ arrête
 
 ###### Art. 9 Nombre de notes[^6]
 
-<sup>1</sup> Le nombre minimum de notes pour établir la note annuelle d'une discipline correspond au nombre de périodes d'enseignement hebdomadaires dans la discipline considérée, plus 1.
+<sup>1</sup> Le nombre minimum de notes pour établir la note annuelle d'une discipline correspond, en principe, au nombre de périodes d'enseignement hebdomadaires dans la discipline considérée, plus 1.
 
 <sup>2</sup> Dans les disciplines incluant des travaux pratiques, une note de travaux pratiques au moins doit être attribuée.
 
