@@ -4,8 +4,8 @@ sr: "363.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/605"
 title: "Ordonnance du DFJP du 8 octobre 2014 sur les exigences de prestations et de qualité requises pour les laboratoires forensiques d'analyse d'ADN (Ordonnance du DFJP sur les laboratoires d'analyse d'ADN)"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/605/20150101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-605-20150101-fr-xml-2.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/605/20230801/fr/xml/fedlex-data-admin-ch-eli-cc-2014-605-20230801-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFJP <br>sur les exigences de prestations et de qualité requises 
 
 (Ordonnance du DFJP sur les laboratoires d’analyse d’ADN)
 
-du 8 octobre 2014 (Etat le 1<sup>er</sup> janvier 2015)
+du 8 octobre 2014 (État le 1<sup>er</sup> août 2023)
 
 Le Département fédéral de justice et police (DFJP),
 
@@ -29,13 +29,17 @@ arrête:
 
 <sup>1</sup> Tout laboratoire doit être accrédité conformément à la norme ISO/IEC 17025, 2005[^2].
 
-<sup>2</sup> Il doit être accrédité pour l’ensemble des prestations visées aux art. 2 à 8.
+<sup>2</sup> Il doit être accrédité pour l’ensemble des prestations visées aux art. 2 à 8 à l’exception de l’al. 2<sup>bis</sup>.[^3]
 
-<sup>3</sup> Sauf disposition contraire de la présente ordonnance, l’analyse est effectuée conformément aux Recommandations du 1<sup>er</sup> juin 2012 de la Société suisse de médecine légale pour l’analyse ADN des traces biologiques[^3].
+<sup>2bis</sup> Il doit être accrédité pour l’analyse de l’ADN mitochondrial (art. 7, let. d) uniquement s’il souhaite proposer cette prestation.[^4]
+
+<sup>2ter</sup> S’il propose des phénotypages au sens de l’art. 2*b* de la loi du 20 juin 2003 sur les profils d’ADN[^5], il doit indiquer la procédure d’analyse correspondante dans le champ d’application de l’accréditation selon la norme SN EN ISO/IEC 17025:2018[^6], mais pas l’interprétation du résultat de l’analyse.[^7]
+
+<sup>3</sup> Sauf disposition contraire de la présente ordonnance, l’analyse est effectuée conformément aux Recommandations du 1<sup>er</sup> juin 2012 de la Société suisse de médecine légale pour l’analyse ADN des traces biologiques[^8].
 
 <sup>4</sup> Les étapes internes du processus du laboratoire sont conçues pour un traitement précis et correct.
 
-<sup>5</sup> Les marqueurs ADN (loci) à analyser sont réglés en annexe.
+<sup>5</sup> Les marqueurs ADN (loci) devant être analysés pour l’établissement d’un profil d’ADN standard de personne sont réglés à l’annexe 1, ceux devant être analysés pour l’établissement d’un profil d’ADN du chromosome Y sont réglés à l’annexe 2.[^9]
 
 ###### Art. 2 Prestations de base
 
@@ -79,7 +83,7 @@ Les mandats doivent être traités dans les délais suivants:
 
 <sup>2</sup>
 
-Une analyse comprend:
+Le traitement d’un échantillon de personnes comprend:[^10]
 
 - a. deux extractions d’ADN indépendantes l’une de l’autre;
 - b. un établissement du profil d’ADN pour chaque extraction;
@@ -91,7 +95,7 @@ Une analyse comprend:
 
 <sup>2</sup>
 
-Une analyse comprend:
+Le traitement d’un échantillon de traces comprend:[^11]
 
 - a. deux extractions d’ADN indépendantes l’une de l’autre, selon la quantité de trace et sa qualité;
 - b. un établissement du profil d’ADN pour chaque extraction, ou deux établissements du profil d’ADN indépendants l’un de l’autre en présence d’une seule extraction;
@@ -128,19 +132,44 @@ Si, lors de l’analyse d’ADN, une différence rare due à l’utilisation de 
 
 ###### Art. 7 Analyse de marqueurs ADN supplémentaires
 
-L’analyse de marqueurs ADN supplémentaires, qui ne figurent pas en annexe, dans le but d’augmenter le pouvoir d’identification, de s’assurer de l’interprétation de profils de mélange complexes ou de procéder à des comparaisons avec des profils provenant de l’étranger doit être effectué deux fois. Il comprend notamment:
+L’analyse de marqueurs ADN supplémentaires, qui ne figurent pas à l’annexe 1, dans le but d’augmenter le pouvoir d’identification, de s’assurer de l’interprétation de profils de mélange complexes ou de procéder à des comparaisons avec des profils provenant de l’étranger doit être effectuée deux fois. Elle comprend notamment:[^12]
 
 - a. d’autres marqueurs ADN autosomaux reconnus au niveau international;
 - b. les marqueurs ADN sur le chromosome Y;
-- c. les marqueurs ADN sur le chromosome X.
+- c. les marqueurs ADN sur le chromosome X;
+- d.[^13] le séquençage de l’ADN mitochondrial.
 
 ###### Art. 8 Confirmations de profils
 
 En cas de concordance dans le système d’information, le laboratoire vérifie les profils sur demande du Service de coordination et communique les résultats. Cette tâche est comprise dans le prix de l’établissement du profil.
 
-###### Art. 9 Conservation et destruction des données d’analyse de laboratoire relatives à des profils
+###### Art. 8a[^14] Règle particulière pour la comparaison de profils d’ADN du chromosome Y
 
-Tout laboratoire conserve pendant 30 ans les données des profils de personnes et de traces nécessaires pour retracer le processus d’analyse, vérifier un profil déterminé et effectuer une comparaison locale conformément à l’art. 6*a* de l’ordonnance du 3 décembre 2004 sur les profils d’ADN et détruit ensuite ces données.
+Les profils d’ADN du chromosome Y établis à partir de traces peuvent être saisis dans le système d’information pour autant que les loci visés à l’annexe 2 aient été analysés.
+
+###### Art. 8b[^15] Règle particulière pour la recherche en parentèle
+
+Une recherche en parentèle en vertu de l’art. 2*a*de la loi du 20 juin 2003 sur les profils d’ADN[^16] consiste à rechercher des profils d’ADN qui peuvent présenter un lien de parenté avec le père, la mère, les enfants ou les frères et sœurs.
+
+###### Art. 8c[^17] Règles particulières pour le phénotypage
+
+<sup>1</sup> Lors de l’analyse des caractéristiques visées à l’art. 2*b*, al. 2, de la loi du 20 juin 2003 sur les profils d’ADN[^18], il est possible de renoncer à une analyse de confirmation. Le laboratoire consulte la police à ce sujet.
+
+<sup>2</sup>
+
+Le rapport du laboratoire remis à l’autorité requérante doit contenir les indications suivantes:
+
+- a. le type de matériel d’analyse;
+- b. la méthode utilisée;
+- c. l’appareil d’analyse utilisé;
+- d. le logiciel d’analyse;
+- e. le modèle de prédiction.
+
+<sup>3</sup> Pour le reste, les recommandations du 25 mai 2023 de la Société suisse de médecine légale pour le phénotypage[^19] s’appliquent.
+
+###### Art. 9[^20] Conservation et destruction des données d’analyse de laboratoire
+
+Tout laboratoire conserve les données nécessaires pour retracer le processus d’analyse pendant 30 ans puis les détruit. En lien avec l’établissement de profils de personnes et de traces, ces données sont en outre nécessaires pour vérifier un profil déterminé ou effectuer une comparaison locale conformément à l’art. 6*a,* al. 1 à 3, de l’ordonnance du 3 décembre 2004 sur les profils d’ADN.
 
 ###### Art. 10 Obligation de communication
 
@@ -156,21 +185,27 @@ Tout laboratoire est disponible, pour les autorités requérantes, du lundi au v
 
 ###### Art. 12 Transmission d’un mandat
 
-<sup>1</sup> Avec l’accord écrit du mandant, le laboratoire peut transmettre un mandat ou un mandat partiel à un autre laboratoire reconnu selon l’art. 8, al. 1, de la loi du 20 juin 2003 sur les profils d’ADN[^4].
+<sup>1</sup> Avec l’accord écrit du mandant, le laboratoire peut transmettre un mandat ou un mandat partiel à un autre laboratoire reconnu selon l’art. 8, al. 1, de la loi du 20 juin 2003 sur les profils d’ADN[^21].
 
 <sup>2</sup> Si aucun des laboratoires reconnus ne dispose des connaissances nécessaires pour accomplir une analyse spécifique, le mandat peut, avec l’accord écrit du mandant, être transmis à un laboratoire suisse qui n’est pas reconnu ou à un laboratoire étranger. Cette transmission est consignée dans le rapport présentant les résultats de l’analyse.
 
+<sup>3</sup> En cas de transmission conformément à l’al. 2, le laboratoire transmettant le mandat doit pseudonymiser celui-ci et pouvoir apporter la preuve que le laboratoire exécutant le mandat dispose d’un système de gestion de la qualité remplissant les exigences de la norme ISO/IEC 17025:2017[^22], Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais. Il doit veiller à ce que le mandat soit exécuté conformément à l’état de la science et de la technique.[^23]
+
 ###### Art. 13 Contrôle de la qualité
 
-<sup>1</sup> Tout contrôle de la qualité doit être effectué conformément aux Recommandations du 1<sup>er</sup> juin 2012 de la Société suisse de médecine légale pour l’analyse ADN des traces biologiques[^5].
+<sup>1</sup> Tout contrôle de la qualité doit être effectué conformément aux Recommandations du 7 juin 2019 de la Société suisse de médecine légale pour l’assurance de la qualité interne pour l’analyse ADN de traces biologiques[^24].[^25]
 
 <sup>2</sup> Les résultats du contrôle de la qualité doivent être documentés.
 
 <sup>3</sup> Les laboratoires reconnus tant pour le domaine pénal que pour les domaines civil et administratif doivent, en un an, participer à quatre contrôles de qualité externes dans le domaine forensique et à un contrôle de qualité externe dans le domaine de la filiation, une question de filiation devant être résolue dans l’un des quatre contrôles de qualité externes du domaine forensique. Si les quatre contrôles de qualité externes du domaine forensique ne contiennent pas de question sur la filiation, le laboratoire doit participer à un deuxième contrôle de qualité externe supplémentaire dans le domaine de la filiation dans ce même intervalle.
 
-<sup>4</sup> L’Office fédéral de la police (fedpol) ne reconnaît la participation à un contrôle de qualité externe précis que si celui-ci a inclus le contrôle de tous les marqueurs visés à l’annexe et qu’il a été réussi.
+<sup>4</sup> L’Office fédéral de la police (fedpol) ne reconnaît la participation à un contrôle de qualité externe précis dans le domaine pénal que si celui-ci a inclus le contrôle de tous les loci visés à l’annexe 1. Deux de ces contrôles de qualité externes annuels doivent en outre inclure tous les loci visés à l’annexe 2. Les contrôles doivent être réussis.[^26]
 
-<sup>5</sup> Si le contrôle de qualité externe a échoué, le laboratoire en informe spontanément fedpol dans le rapport trimestriel.
+<sup>4bis</sup> Un laboratoire qui propose des phénotypages doit vérifier, dans les cinq ans, le traitement de toutes les procédures d’analyse visant le phénotypage mentionnées dans le champ d’application de l’accréditation en participant à des contrôles de qualité externes. Il doit participer à au moins un contrôle de qualité externe par an, qui couvre au moins une des caractéristiques du phénotypage.[^27]
+
+<sup>5</sup> Le laboratoire communique immédiatement le résultat du contrôle de qualité externe à fedpol.[^28]
+
+<sup>6</sup> Si le contrôle de qualité externe a échoué, le laboratoire est tenu de fournir un rapport à fedpol dans un délai approprié. Ce rapport doit analyser les défauts et indiquer les mesures à prendre pour y remédier, ainsi que les délais prévus pour chacune d’entre elles.[^29]
 
 ###### Art. 14 Langues de travail
 
@@ -182,7 +217,7 @@ Les langues de travail sont l’allemand, le français et l’italien. Les terme
 
 <sup>1</sup> Tout laboratoire remet à fedpol les photocopies des diplômes de son personnel de laboratoire.
 
-<sup>2</sup> Il veille à ce que tous ses collaborateurs disposent des connaissances spécifiques nécessaires à l’accomplissement de leur tâche. A ce titre, fedpol peut consulter à tout moment le plan de formation continue et de perfectionnement.
+<sup>2</sup> Il veille à ce que tous ses collaborateurs disposent des connaissances spécifiques nécessaires à l’accomplissement de leur tâche. À ce titre, fedpol peut consulter à tout moment le plan de formation continue et de perfectionnement.
 
 ###### Art. 16 Conflit d’intérêts
 
@@ -194,7 +229,7 @@ Tout laboratoire doit immédiatement informer l’autorité requérante s’il e
 
 <sup>2</sup> Chaque analyse effectuée est facturée, indépendamment de son résultat. Les prestations fournies doivent figurer clairement sur la facture.
 
-<sup>3</sup> Le Service de coordination facture au laboratoire les frais des étapes de travail effectuées conformément à l’art. 9*a*, al. 5, de l’ordonnance du 3 décembre 2004 sur les profils d’ADN. Le laboratoire peut ensuite refacturer ces frais à l’autorité requérante.
+<sup>3</sup> Le Service de coordination facture à l’autorité requérante ou au laboratoire mandaté par celle-ci les frais des étapes de travail effectuées conformément à l’art. 9*c* de l’ordonnance du 2 décembre 2004 sur les profils d’ADN. Le laboratoire peut ensuite refacturer ces frais à l’autorité requérante.[^30]
 
 ###### Art. 18 Mesures en vue de garantir la protection des données et la sécurité des données
 
@@ -224,10 +259,10 @@ Le laboratoire remet spontanément à fedpol les documents suivants:
 
 - a. la confirmation de la prolongation de l’accréditation remise par le Service d’accréditation suisse, accompagnée de son champ d’application;
 - b. les modifications de l’inscription au registre du commerce ou tout changement d’autorité;
-- c. la confirmation de sa participation aux contrôles de qualité externes, conformément à l’art. 13, al. 3;
+- c.[^31] la confirmation de sa participation aux contrôles de qualité externes, conformément à l’art. 13, al. 3 et 4<sup>bis</sup>;
 - d. l’information concernant les mutations du personnel impliqué dans le processus de traitement;
-- e. un rapport trimestriel sur le nombre d’échantillons traités et sur les irrégularités notifiées, conformément à l’art. 18, al. 4;
-- f. un rapport de gestion annuel ou un rapport annuel.
+- e.[^32] …
+- f.[^33] un rapport de gestion annuel ou un rapport annuel; le laboratoire y indique notamment le nombre d’échantillons traités et les irrégularités visées à l’art. 18, al. 4.
 
 ###### Art. 21 Administration des résultats des analyses
 
@@ -243,17 +278,17 @@ Le laboratoire administre les résultats, les croquis, les produits dérivés et
 
 ###### Art. 23 Abrogation d’un autre acte
 
-L’ordonnance du DFJP du 29 juin 2005 sur les laboratoires d’analyse d’ADN[^6] est abrogée.
+L’ordonnance du DFJP du 29 juin 2005 sur les laboratoires d’analyse d’ADN[^34] est abrogée.
 
 ###### Art. 24 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2015.
 
-Annexe
+Annexe 1
 
 (art. 1, al. 5)
 
-# Liste des loci devant être analysés
+# Liste des loci devant être analysés pour le profil d’ADN standard
 
 D3S1358
 
@@ -289,9 +324,83 @@ SE33
 
 Amélogénine
 
+Annexe 2
+
+(art. 1, al. 5)
+
+# Liste des loci devant être analysés pour le profil d’ADN-Y
+
+DYS19
+
+DYS385a/b
+
+DYS389 I
+
+DYS389 II
+
+DYS390
+
+DYS391
+
+DYS392
+
+DYS393
+
+DYS437
+
+DYS438
+
+DYS439
+
+DYS448
+
+DYS456
+
+DYS458
+
+DYS635
+
+Y-GATA-H4
+
+DYS481
+
+DYS533
+
+DYS570
+
+DYS576
+
 [^1]: RS 363.1
 [^2]: Disponible contre paiement auprès de l’Organisation internationale de normalisation, Secrétariat central de l’ISO, ch. de la Voie-Creuse 1, CP 56, 1211 Genève 20, ou: www.iso.org > Store > Catalogue de normes
-[^3]: www.sgrm.ch > Génétique forensique > Description de la section > Documents
-[^4]: RS 363
-[^5]: www.sgrm.ch > Génétique forensique > Description de la section > Documents
-[^6]: [RO 2005 3341]
+[^3]: Nouvelle teneur selon le ch. I de l’O du DFJP du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 326).
+[^4]: Introduit par le ch. I de l’O du DFJP du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 326).
+[^5]: RS 363
+[^6]: Cette norme peut être consultée gratuitement à l’un des quatre sites de l’Association suisse de normalisation (SNV). Elle peut être obtenue contre paiement auprès de la SNV, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^7]: Introduit par le ch. I de l’O du DFJP du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 326).
+[^8]: www.sgrm.ch > Génétique forensique > Description de la section > Documents
+[^9]: Nouvelle teneur selon le ch. I de l’O du DFJP du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 326).
+[^10]: Nouvelle teneur selon le ch. I de l’O du DFJP du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 326).
+[^11]: Nouvelle teneur selon le ch. I de l’O du DFJP du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 326).
+[^12]: Nouvelle teneur selon le ch. I de l’O du DFJP du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 326).
+[^13]: Introduite par le ch. I de l’O du DFJP du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 326).
+[^14]: Introduit par le ch. I de l’O du DFJP du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 326).
+[^15]: Introduit par le ch. I de l’O du DFJP du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 326).
+[^16]: RS 363
+[^17]: Introduit par le ch. I de l’O du DFJP du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 326).
+[^18]: RS 363
+[^19]: sgrm.ch > Génétique forensique > Description de la section > Documents
+[^20]: Nouvelle teneur selon le ch. I de l’O du DFJP du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 326).
+[^21]: RS 363
+[^22]: Cette norme correspond à la norme SN EN ISO/IEC 17025:2018. Les deux normes peuvent être consultées gratuitement auprès de l’un des quatre sites de l’Association suisse de normalisation (SNV). Elles peuvent être obtenues contre paiement auprès de la SNV, Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^23]: Introduit par le ch. I de l’O du DFJP du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 326).
+[^24]: sgrm.ch > Génétique forensique > Description de la section > Documents
+[^25]: Nouvelle teneur selon le ch. I de l’O du DFJP du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 326).
+[^26]: Nouvelle teneur selon le ch. I de l’O du DFJP du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 326).
+[^27]: Introduit par le ch. I de l’O du DFJP du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 326).
+[^28]: Nouvelle teneur selon le ch. I de l’O du DFJP du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 326).
+[^29]: Introduit par le ch. I de l’O du DFJP du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 326).
+[^30]: Nouvelle teneur selon le ch. I de l’O du DFJP du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 326).
+[^31]: Nouvelle teneur selon le ch. I de l’O du DFJP du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 326).
+[^32]: Abrogée par le ch. I de l’O du DFJP du 16 juin 2023, avec effet au 1er août 2023 (RO 2023 326).
+[^33]: Nouvelle teneur selon le ch. I de l’O du DFJP du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 326).
+[^34]: [RO 2005 3341]
