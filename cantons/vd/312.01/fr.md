@@ -3,840 +3,420 @@ jurisdiction: "VD"
 number: "312.01"
 title: "LOI d'introduction du Code de procédure pénale suisse"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224531/fr"
+version: "2023-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/312.01?id=2d30c3c5-8940-44d6-b00e-f0b57ff7f499"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21370"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.01.2023 (Actuelle)
-Document généré le : 01.01.2023
-
 LOI
+
 d'introduction du Code de procédure pénale suisse
+
 (LVCPP)
 
-312.01
-
 du 19 mai 2009
+
 LE GRAND CONSEIL DU CANTON DE VAUD
-vu l'article 445 du Code de procédure pénale suisse (Code de procédure pénale, CPP)
-du 5 octobre 2007 [A]
+
+vu l'article 445 du Code de procédure pénale suisse (Code de procédure pénale, CPP) du 5 octobre 2007[^1]
+
 vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
-[A] Pas encore en vigueur
 
-Chapitre I
+# Chapitre I Dispositions générales
 
-Dispositions générales
+###### Art. 1
 
-Art. 1
-1 La présente loi désigne les autorités pénales cantonales chargées de la poursuite et du jugement des
+<sup>1</sup> La présente loi désigne les autorités pénales cantonales chargées de la poursuite et du jugement des infractions prévues par le droit fédéral et cantonal.
 
-infractions prévues par le droit fédéral et cantonal.
+<sup>2</sup> Elle fixe la composition, l'organisation et les compétences desdites autorités.
 
-2 Elle fixe la composition, l'organisation et les compétences desdites autorités.
-3 La présente loi contient les dispositions cantonales d'application du Code de procédure pénale suisse
+<sup>3</sup> La présente loi contient les dispositions cantonales d'application du Code de procédure pénale suisse (ci-après : CPP)[^1] .
 
-(ci-après : CPP) [A] .
+<sup>4</sup> Les lois spéciales sont réservées.
 
-4 Les lois spéciales sont réservées.
+###### Art. 2 Terminologie
 
-[A] Pas encore en vigueur
+<sup>1</sup> La désignation des fonctions et des titres contenus dans la présente loi s'applique indifféremment aux femmes et aux hommes.
 
-Art. 2
+# Chapitre II Autorités pénales compétentes
 
-Terminologie
+###### Art. 3 Autorités de poursuite pénale
 
-1 La désignation des fonctions et des titres contenus dans la présente loi s'applique indifféremment
+<sup>1</sup> Les autorités de poursuite pénale sont :
 
-aux femmes et aux hommes.
+- a. la police judiciaire ;
+- b. le Ministère public.
 
-Chapitre II
-Art. 3
+<sup>2</sup> Sont compétents pour poursuivre et juger les contraventions de droit fédéral et cantonal le Ministère public, le préfet, l'autorité municipale, ainsi que toute autre autorité administrative désignée par les lois spéciales.
 
-Autorités pénales compétentes
+###### Art. 4 Autorités de jugement
 
-Autorités de poursuite pénale
+<sup>1</sup> Sont autorités de première instance :
 
-1 Les autorités de poursuite pénale sont :
+- a. le tribunal d'arrondissement ;
+- b. le Tribunal des mesures de contrainte.
 
-a.
+<sup>2</sup> Le Tribunal cantonal est l'autorité d'appel et de recours.
 
-la police judiciaire ;
+###### Art. 4a Récusation[^2]
 
-1
+<sup>1</sup> Le magistrat ou collaborateur récusé, en vacances ou empêché d'exercer ses fonctions, est remplacé par un magistrat ou collaborateur du même tribunal, à moins que le Tribunal cantonal ne lui désigne un remplaçant ad hoc.
 
-b.
+<sup>2</sup> Lorsque la demande de récusation de l'ensemble de la cour d'appel ou de la chambre des recours pénale est admise, ou que, du fait de la récusation de plusieurs de ses membres, elle ne peut plus être constituée, le Tribunal cantonal désigne une cour ad hoc en son sein.
 
-le Ministère public.
+<sup>3</sup> Lorsqu'une telle cour ne peut pas être constituée, le Tribunal neutre instruit et juge la cause.
 
-2 Sont compétents pour poursuivre et juger les contraventions de droit fédéral et cantonal le Ministère
+<sup>4</sup> Lorsque la demande de récusation d'un tribunal d'arrondissement est admise, ou que, du fait de la récusation de plusieurs de ses membres, il ne peut plus être constitué, le tribunal cantonal délègue la cause à un autre tribunal d'arrondissement.
 
-public, le préfet, l'autorité municipale, ainsi que toute autre autorité administrative désignée par les lois
-spéciales.
+# Chapitre III Autorités de poursuite pénale
 
-Art. 4
+###### Art. 5 La police[^3]
 
-Autorités de jugement
+<sup>1</sup> La police judiciaire est organisée par une loi spéciale[^4] . Ses attributions sont fixées par cette loi, par le Code de procédure pénale suisse[^1] et par les instructions générales que le département en charge de la sécurité[^5] lui donne après avoir consulté le procureur général.
 
-1 Sont autorités de première instance :
+<sup>2</sup> Sont compétents pour ordonner une recherche en cas d'urgence ou une recherche de personnes condamnées, au sens des articles 35 et 36 de la loi fédérale du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication (LSCPT) :
 
-a.
+- a. le commandant de la police cantonale ou son remplaçant ;
+- b. le commandant de la gendarmerie ou son remplaçant ;
+- c. le chef de la police de sûreté, son remplaçant ou les commissaires ;
+- d. le commandant de la police municipale de Lausanne, son remplaçant ou le chef de la section de police judiciaire municipale ;
+- e. les autres officiers de police lorsqu'ils fonctionnent comme officier de service de la police cantonale ou de la police municipale de Lausanne.
+- f. le chef du Service pénitentiaire ou le chef de l'Office d'exécution des peines, ou les suppléants, pour la recherche de personnes condamnées (art. 36 LSCPT).
 
-le tribunal d'arrondissement ;
+###### Art. 6 Ministère public
 
-b.
+<sup>1</sup> L'organisation et les compétences du Ministère public sont régies par le Code de procédure pénale suisse[^1] et la loi sur le Ministère public[^6] .
 
-le Tribunal des mesures de contrainte.
+# Chapitre IV Autorités judiciaires de première instance
 
-2 Le Tribunal cantonal est l'autorité d'appel et de recours.
+## Section I Tribunal d'arrondissement
 
-Art. 4a
+###### Art. 7 Tribunal de police – a) Composition
 
-Récusation 2
+<sup>1</sup> Le tribunal de police est formé du président du tribunal d'arrondissement siégeant comme juge unique.
 
-1 Le magistrat ou collaborateur récusé, en vacances ou empêché d'exercer ses fonctions, est remplacé
+###### Art. 8 b) Compétences
 
-par un magistrat ou collaborateur du même tribunal, à moins que le Tribunal cantonal ne lui désigne un
-remplaçant ad hoc.
-2 Lorsque la demande de récusation de l'ensemble de la cour d'appel ou de la chambre des recours
+<sup>1</sup> Le tribunal de police connaît :
 
-pénale est admise, ou que, du fait de la récusation de plusieurs de ses membres, elle ne peut plus être
-constituée, le Tribunal cantonal désigne une cour ad hoc en son sein.
-3 Lorsqu'une telle cour ne peut pas être constituée, le Tribunal neutre instruit et juge la cause.
-4 Lorsque la demande de récusation d'un tribunal d'arrondissement est admise, ou que, du fait de la
+- a. des contraventions de droit fédéral ou cantonal qui ne relèvent pas des autorités administratives ;
+- b. des crimes et délits pouvant relever du juge unique selon l'article 19, alinéa 2, lettre b) CPP[^1] pour autant que, au vu de la réquisition du Ministère public ou de l'appréciation de la direction de la procédure, la peine encourue ne soit pas supérieure à douze mois ;
+- c. des oppositions aux ordonnances pénales, aux ordonnances préfectorales et aux ordonnances municipales, aux conditions de l'article 356 CPP.
 
-récusation de plusieurs de ses membres, il ne peut plus être constitué, le tribunal cantonal délègue la
-cause à un autre tribunal d'arrondissement.
+###### Art. 9 Tribunal correctionnel
 
-Chapitre III
-Art. 5
+<sup>1</sup> Le tribunal correctionnel est formé du président et de deux juges du tribunal d'arrondissement.
 
-Autorités de poursuite pénale
+<sup>2</sup> Le tribunal correctionnel connaît des infractions pour lesquelles, au vu de la réquisition du Ministère public ou de l'appréciation de la direction de la procédure, la peine encourue est supérieure à douze mois et inférieure ou égale à six ans.
 
-La police 3
+<sup>3</sup> Les juges sont désignés par le président.
 
-1 La police judiciaire est organisée par une loi spéciale [B] . Ses attributions sont fixées par cette loi, par
+###### Art. 10 Tribunal criminel
 
-le Code de procédure pénale suisse [A] et par les instructions générales que le département en charge
-de la sécurité [C] lui donne après avoir consulté le procureur général.
-2 Sont compétents pour ordonner une surveillance en dehors d'une procédure pénale (recherche de
+<sup>1</sup> Le tribunal criminel est formé du président et de quatre juges.
 
-nécessité), au sens de l'article 3 de la loi fédérale du 6 octobre 2000 sur la surveillance de la
-correspondance par poste et télécommunication (LSCPT) [D] :
+<sup>2</sup> Le tribunal criminel connaît des infractions pour lesquelles, au vu de la réquisition du Ministère public ou de l'appréciation de la direction de la procédure, la peine encourue est supérieure à six ans.
 
-2
-3
+###### Art. 11 Désignation des juges
 
-a.
+<sup>1</sup> Le Tribunal cantonal fixe par règlement le mode de désignation des juges du tribunal correctionnel et du tribunal criminel.
 
-le commandant de la police cantonale ou son remplaçant ;
+## Section II Tribunal des mesures de contrainte
 
-b.
+###### Art. 12 Tribunal des mesures de contrainte[^7]
 
-le commandant de la gendarmerie ou son remplaçant ;
+<sup>1</sup> Le Tribunal des mesures de contrainte ordonne la détention provisoire et la détention pour des motifs de sûreté ; il ordonne les autres mesures de contrainte prévues par le Code de procédure pénale suisse[^1] .
 
-c.
+<sup>2</sup> Il est formé d'un président siégeant comme juge unique.
 
-le chef de la police de sûreté, son remplaçant ou les commissaires ;
+<sup>3</sup> Le Tribunal des mesures de contrainte peut déléguer l'exécution et la surveillance des mesures de substitution à la détention provisoire ou à la détention pour des motifs de sûreté à un service de l'Etat, aux communes ou à un organisme privé. Le même droit appartient aux tribunaux compétents de première et de seconde instance.
 
-Modifié par la loi du 09.11.2010 entrée en vigueur le 01.01.2011
-Modifié par la loi du 11.09.2012 entrée en vigueur le 01.01.2013
+<sup>4</sup> Le Tribunal des mesures de contrainte et son activité sont organisés par un règlement adopté par le Tribunal cantonal. Le Tribunal des mesures de contrainte peut être associé à l'élaboration de ce règlement. Il est consulté avant l'adoption ou la modification de celui-ci.
 
-2
+<sup>5</sup> Le Tribunal des mesures de contrainte est compétent pour autoriser une surveillance en dehors d'une procédure pénale (recherche en cas d'urgence et recherche de personnes condamnées), au sens des articles 35 à 37 de la loi fédérale du 18 mars 2016 sur la surveillance de la correspondances par poste et télécommunication (LSCPT).
 
-d.
+# Chapitre V Autorités judiciaires de seconde instance
 
-le commandant de la police municipale de Lausanne, son remplaçant ou le chef de la section de
-police judiciaire municipale ;
+###### Art. 13 Tribunal cantonal[^8] – a) Chambre des recours pénale
 
-e.
+<sup>1</sup> L'autorité de recours est la Chambre des recours pénale du Tribunal cantonal.
 
-les autres officiers de police lorsqu'ils fonctionnent comme officier de service de la police cantonale
-ou de la police municipale de Lausanne.
-[A] Pas encore en vigueur
-[B] Loi du 03.12.1940 sur la police judiciaire (BLV 133.15)
-[C]
+<sup>2</sup> Un juge de la Chambre des recours pénale est compétent pour statuer sur les recours en tant que juge unique dans les cas prévus à l'article 395 CPP.
 
-Voir l'organigramme de l'Etat de Vaud
-[D] Loi fédérale du 06.10.2000 sur la surveillance de la correspondance par poste et
+<sup>3</sup> La Chambre des recours pénale du Tribunal cantonal est compétente pour statuer sur les recours en matière de surveillance en dehors d'une procédure pénale (recherche en cas d'urgence et recherche de personnes condamnées), au sens des articles 35 à 37 de la loi fédérale du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunicatoin (LSCPT).
 
-télécommunication (RS 780.1)
+###### Art. 14 b) Cours d'appel pénale
 
-Art. 6
+<sup>1</sup> La Cour d'appel pénale du Tribunal cantonal statue sur les appels formés contre les jugements pénaux rendus par les tribunaux de première instance.
 
-Ministère public
+<sup>2</sup> La Cour d'appel pénale du Tribunal cantonal statue sur les demandes de révision.
 
-1 L'organisation et les compétences du Ministère public sont régies par le Code de procédure pénale
+<sup>3</sup> Un membre de la Cour d'appel pénale statue comme juge unique sur les appels concernant des contraventions.
 
-suisse [A] et la loi sur le Ministère public [E] .
-[A] Pas encore en vigueur
+# Chapitre VI Autorités de recouvrement
 
-[E] Loi du 19.05.2009 sur le Ministère public ( BLV 173.21)
+###### Art. 15 Compétence
 
-Chapitre IV
+<sup>1</sup> Le département en charge du recouvrement des créances judiciaires[^5] est l'autorité compétente pour recouvrer les frais de procédure pénale, amendes, peines pécuniaires et autres prestations financières dues à l'Etat en vertu d'un jugement pénal.
 
-Autorités judiciaires de première instance
+<sup>2</sup> La compétence des communes en matière de sentences municipales est réservée.
 
-Section I
+###### Art. 15a Procédure[^9]
 
-Tribunal d'arrondissement
+<sup>1</sup> Le département en charge du recouvrement des créances judiciaires détermine, par voie de décision, si et dans quelle mesure la situation financière de la personne condamnée à supporter les frais de procédure lui permet de rembourser l'indemnité versée à son défenseur d'office, conformément à l'article 135 CPP.
 
-Art. 7
+<sup>2</sup> Si le département décide que tel est le cas, il peut, dans la même décision, prononcer la mainlevée de l'opposition formée à une éventuelle poursuite engagée en recouvrement de l'ensemble des frais de procédure et d'honoraires mis à la charge de la personne visée dans un même jugement.
 
-Tribunal de police
+<sup>3</sup> Les décisions rendues conformément aux alinéas 1 et 2 peuvent faire l'objet d'un recours au Tribunal cantonal. La loi sur la procédure administrative est applicable.
 
-a) Composition
+###### Art. 15b Devoir de collaboration[^10]
 
-1 Le tribunal de police est formé du président du tribunal d'arrondissement siégeant comme juge
+<sup>1</sup> La personne condamnée à supporter les frais de procédure est tenue de collaborer à l'établissement de sa situation financière par le département.
 
-unique.
+<sup>2</sup> Si, en raison du défaut de collaboration de cette personne, le département ne peut établir sa situation financière, celle-ci est présumée lui permettre de rembourser les avances fournies par l'Etat au titre de l'assistance judiciaire.
 
-Art. 8
+# Chapitre VII Dispositions complémentaires de procédure
 
-b) Compétences
+###### Art. 16 Langue de la procédure
 
-1 Le tribunal de police connaît :
+<sup>1</sup> La langue de la procédure est le français.
 
-a.
+###### Art. 17 Immunité pénale (art. 7 CPP)
 
-des contraventions de droit fédéral ou cantonal qui ne relèvent pas des autorités administratives ;
+<sup>1</sup> Les conseillers d'Etat et les députés du Grand Conseil ne peuvent être traduits devant les tribunaux à raison des déclarations qu'ils font ou des opinions qu'ils manifestent devant le Grand Conseil, son Bureau ou l'une de ses commissions.
 
-b.
+<sup>2</sup> Le conseiller d'Etat ou le député concerné peut renoncer en tout temps à son immunité.
 
-des crimes et délits pouvant relever du juge unique selon l'article 19, alinéa 2, lettre b) CPP [A] pour
-autant que, au vu de la réquisition du Ministère public ou de l'appréciation de la direction de la
-procédure, la peine encourue ne soit pas supérieure à douze mois ;
+<sup>3</sup> A la demande du procureur général, l'immunité des membres du Conseil d'Etat ou des députés du Grand Conseil peut aussi être levée par une décision du Grand Conseil, sur préavis du Bureau. Celui-ci entend au préalable les personnes visées par la demande de levée d'immunité.
 
-c.
+<sup>4</sup> La décision intervient par un vote sans discussion, au scrutin secret.
 
-des oppositions aux ordonnances pénales, aux ordonnances préfectorales et aux ordonnances
-municipales, aux conditions de l'article 356 CPP.
-[A] Pas encore en vigueur
+###### Art. 18 Crimes ou délits commis par un membre des autorités exécutives ou judiciaires (art. 7 CPP)[^11]
 
-Art. 9
+<sup>1</sup> L'ouverture d'une poursuite pénale pour des crimes ou des délits commis dans l'exercice direct des fonctions, est subordonnée à l'autorisation du Bureau du Grand Conseil pour un membre du Conseil d'Etat, et à celle du Conseil de la magistrature pour un juge cantonal, le Procureur général ou un Procureur général adjoint.
 
-Tribunal correctionnel
+<sup>2</sup> Le bureau, respectivement le Conseil de la magistrature, décide souverainement de l'ouverture de la poursuite pénale au vu du dossier, des mémoires de chaque partie et d'un préavis du Procureur général ou du procureur extraordinaire.
 
-1 Le tribunal correctionnel est formé du président et de deux juges du tribunal d'arrondissement.
+<sup>3</sup> Le Collège des procureurs est compétent pour autoriser l'ouverture d'une poursuite pénale à l'encontre des autres magistrats du Ministère public, pour des crimes ou délits commis dans l'exercice direct de leurs fonctions.
 
-3
+<sup>4</sup> En cas de poursuite pénale ouverte à l'encontre du Procureur général ou d'un Procureur général adjoint pour une infraction qu'il est soupçonné d'avoir commise dans l'exercice de ses fonctions, le Bureau du Grand Conseil nomme un procureur extraordinaire. Pour les autres magistrats du Ministère public, le procureur extraordinaire est nommé par le Collège des procureurs.
 
-2 Le tribunal correctionnel connaît des infractions pour lesquelles, au vu de la réquisition du Ministère
+<sup>5</sup> Le Ministère public peut prendre les mesures conservatoires nécessaires sans attendre la décision du Bureau du Grand Conseil , du Conseil de la magistrature ou du Collège des procureurs.
 
-public ou de l'appréciation de la direction de la procédure, la peine encourue est supérieure à douze
-mois et inférieure ou égale à six ans.
-3 Les juges sont désignés par le président.
+###### Art. 19 Droits et devoirs de communication (art. 75, al. 4 CPP)[^12]
 
-Art. 10
+<sup>1</sup> Les autorités pénales ne peuvent communiquer à d'autres autorités fédérales ou cantonales, à l'exclusion des autorités de poursuite pénale, des informations sur les procédures pénales qu'elles conduisent que si l'intérêt public à ce que ces informations soient communiquées l'emporte sur l'intérêt des parties à voir leurs droits de la personnalité respectés.
 
-Tribunal criminel
+<sup>2</sup> Le Ministère public avise le président du Conseil de la magistrature et le président du Tribunal cantonal, respectivement le Procureur général, de toute enquête pénale dirigée contre un magistrat ou un collaborateur de l'ordre judiciaire, respectivement du Ministère public.
 
-1 Le tribunal criminel est formé du président et de quatre juges.
-2 Le tribunal criminel connaît des infractions pour lesquelles, au vu de la réquisition du Ministère public
+<sup>3</sup> Les parties sont informées de la communication, sauf si un intérêt public prépondérant exige que celle-ci demeure secrète.
 
-ou de l'appréciation de la direction de la procédure, la peine encourue est supérieure à six ans.
+###### Art. 20 Publication officielle (art. 88 CPP)
 
-Art. 11
+<sup>1</sup> La notification par publication officielle a lieu dans la Feuille des avis officiels du Canton de Vaud.
 
-Désignation des juges
+###### Art. 21 Représentation devant une autorité administrative (art. 127, al. 5 CPP)
 
-1 Le Tribunal cantonal fixe par règlement le mode de désignation des juges du tribunal correctionnel et
+<sup>1</sup> Les prévenus peuvent se faire représenter devant les autorités administratives compétentes en matière de contraventions par un mandataire qui n'est pas inscrit au registre cantonal des avocats ni au tableau public des avocats des Etats membres de l'Union européenne.
 
-du tribunal criminel.
+###### Art. 22 Conseil juridique
 
-Section II
-Art. 12
+<sup>1</sup> La direction de la procédure désigne les défenseurs d'office à tour de rôle parmi les avocats inscrits au Registre cantonal des avocats.
 
-Tribunal des mesures de contrainte
-Tribunal des mesures de contrainte 3
+<sup>2</sup> Tous les avocats inscrits à ce Registre sont tenus d'accepter leur désignation.
 
-1 Le Tribunal des mesures de contrainte ordonne la détention provisoire et la détention pour des motifs
+<sup>3</sup> L'avocat ayant plus de vingt-cinq ans de pratique est, sur demande adressée au Tribunal cantonal, dispensé des causes d'office.
 
-de sûreté ; il ordonne les autres mesures de contrainte prévues par le Code de procédure pénale suisse
-[A] .
-2 Il est formé d'un président siégeant comme juge unique.
-3 Le Tribunal des mesures de contrainte peut déléguer l'exécution et la surveillance des mesures de
+<sup>4</sup> Les alinéas 2 et 3 sont également applicables à la désignation des conseils juridiques d'office.
 
-substitution à la détention provisoire ou à la détention pour des motifs de sûreté à un service de l'Etat,
-aux communes ou à un organisme privé. Le même droit appartient aux tribunaux compétents de
-première et de seconde instance.
-4 Le Tribunal des mesures de contrainte et son activité sont organisés par un règlement adopté par le
+###### Art. 23 Permanence des avocats
 
-Tribunal cantonal. Le Tribunal des mesures de contrainte peut être associé à l'élaboration de ce
-règlement. Il est consulté avant l'adoption ou la modification de celui-ci.
+<sup>1</sup> L'Ordre des avocats vaudois (OAV) organise un service de permanence permettant à la police et à la direction de la procédure de disposer de suffisamment d'avocats pour garantir la bonne marche de la procédure.
 
-5 Le Tribunal des mesures de contrainte est compétent pour autoriser une surveillance en dehors d'une
+<sup>2</sup> Ce service de permanence doit permettre :
 
-procédure pénale (recherche de nécessité), au sens de l'article 3 de la loi fédérale du 6 octobre 2000 sur
-la surveillance de la correspondance par poste et télécommunication (LSCPT) [D] .
-[A] Pas encore en vigueur
-[D] Loi fédérale du 06.10.2000 sur la surveillance de la correspondance par poste et
+- a. aux prévenus qui le souhaitent d'être assistés rapidement d'un défenseur à tout stade de la procédure ;
+- b. à la direction de la procédure de désigner un défenseur d'office capable d'intervenir rapidement, lorsque l'une des conditions posées par l'article 132 CPP[^1] est remplie.
 
-télécommunication (RS 780.1)
+<sup>3</sup> Tout avocat inscrit au registre cantonal des avocats peut participer au service de permanence et, en cas de nécessité, y être astreint par l'OAV.
 
-3
+<sup>4</sup> Le Tribunal cantonal veille à ce que le service de permanence soit suffisant pour remplir les missions mentionnées à l'alinéa 2.
 
-Modifié par la loi du 11.09.2012 entrée en vigueur le 01.01.2013
+<sup>5</sup> L'OAV remet chaque année un rapport au Tribunal cantonal concernant l'organisation et l'activité du service de permanence.
 
-4
+<sup>6</sup> L'Etat octroie une subvention à l'OAV pour l'organisation du service de permanence.
 
-Chapitre V
-Art. 13
+###### Art. 24 Auditions des témoins par les membres des corps de police (art. 142 CPP)
 
-Autorités judiciaires de seconde instance
+<sup>1</sup> Tout policier habilité à cet effet selon la loi sur la police cantonale[^13] peut, dans un cas d'espèce, être chargé par le Ministère public de procéder à des auditions de témoins.
 
-Tribunal cantonal 3
+###### Art. 25 Experts (art. 183, al. 2 CPP)
 
-a) Chambre des recours pénale
+<sup>1</sup> Le procureur général et le Tribunal cantonal établissent en commun une liste d'experts auxquels les autorités pénales peuvent faire appel.
 
-1 L'autorité de recours est la Chambre des recours pénale du Tribunal cantonal.
-2 Un juge de la Chambre des recours pénale est compétent pour statuer sur les recours en tant que juge
+<sup>2</sup> Peuvent seuls être appelés à faire des expertises médico-légales :
 
-unique dans les cas prévus à l'article 395 CPP.
+- a. les professeurs des facultés de médecine et des sciences des universités suisses ;
+- b. les collaborateurs principaux de chacun des professeurs des facultés de médecine et des sciences de l'Université de Lausanne ;
+- c. le chef de l'Institut de police scientifique de l'Université de Lausanne ou son principal collaborateur ;
+- d. les chefs des laboratoires cantonaux de contrôle des denrées alimentaires ou le chimiste cantonal adjoint ;
+- e. le chef de l'Institut universitaire de microbiologie ou ses collaborateurs principaux ;
+- f. les chimistes porteurs d'un diplôme universitaire, ainsi que les titulaires d'un diplôme universitaire de police scientifique ;
+- g. les médecins, les vétérinaires, les dentistes et les pharmaciens titulaires du diplôme fédéral ou autorisés à pratiquer leur art dans un canton suisse à titre indépendant ;
+- h. toute autre personne jugée apte et autorisée par le département en charge de la santé[^5] .
 
-3 La Chambre des recours pénale du Tribunal cantonal est compétente pour statuer sur les recours en
+<sup>3</sup> Peuvent seuls être appelés à faire des autopsies médico-légales :
 
-matière de surveillance en dehors d'une procédure pénale (recherche de nécessité), au sens de
-l'article 3 de la loi fédérale du 6 octobre 2000 sur la surveillance de la correspondance par poste et
-télécommunication (LSCPT) [D] .
-[D] Loi fédérale du 06.10.2000 sur la surveillance de la correspondance par poste et
+- a. le chef de l'Institut de médecine légale, son suppléant ou, sous leur responsabilité, un médecin membre de cet Institut ;
+- b. le chef de l'Institut d'anatomie pathologique, son suppléant ou, sous leur responsabilité, un autre médecin membre de cet Institut ;
+- c. le chef de la division autonome de neuropathologie du CHUV, ou son suppléant ;
+- d. les médecins agréés, en raison de leurs connaissances spéciales, par le département en charge de la santé, selon la liste dressée par celui-ci sur préavis du Conseil de santé.
 
-télécommunication (RS 780.1)
+<sup>4</sup> Dans les cas d'urgence, la direction de la procédure peut faire appel à d'autres spécialistes.
 
-Art. 14
+<sup>5</sup> Si elle estime que l'autopsie doit avoir lieu hors du canton, il peut désigner deux experts choisis parmi les médecins spécialisés du lieu où cette opération doit être pratiquée.
 
-b) Cours d'appel pénale
+<sup>6</sup> Peuvent seuls procéder à des autopsies sur des cadavres d'animaux les vétérinaires spécialisés dont la listes est dressée par le département en charge des affaires vétérinaires.
 
-1 La Cour d'appel pénale du Tribunal cantonal statue sur les appels formés contre les jugements
+###### Art. 26 Participation du public aux recherches – Récompenses (art. 211, al. 2 CPP)
 
-pénaux rendus par les tribunaux de première instance.
+<sup>1</sup> Lorsque le public est appelé à participer aux recherches, le procureur général, au stade de la procédure préliminaire, et la direction de la procédure, au stade des débats, peuvent accorder une récompense à toute personne ayant apporté une contribution déterminante aux recherches.
 
-2 La Cour d'appel pénale du Tribunal cantonal statue sur les demandes de révision.
-3 Un membre de la Cour d'appel pénale statue comme juge unique sur les appels concernant des
+###### Art. 27 Arrestation provisoire
 
-contraventions.
+<sup>1</sup> La personne qui a fait l'objet d'une arrestation provisoire peut être retenue dans les cellules des locaux de gendarmerie ou de police durant 48 heures au maximum.
 
-Chapitre VI
-Art. 15
+<sup>2</sup> S'il requiert la mise en détention provisoire auprès du Tribunal des mesures de contrainte, le procureur rend une ordonnance en vue du transfert du prévenu dans un établissement de détention avant jugement.
 
-Autorités de recouvrement
+###### Art. 28 Auditions du prévenu par les collaborateurs des autorités (art. 311 CPP)
 
-Compétence
+<sup>1</sup> Le procureur général peut autoriser des collaborateurs du Ministère public à procéder à des actes d'instructions selon la loi sur le Ministère public[^6] .
 
-1 Le département en charge du recouvrement des créances judiciaires [F] est l'autorité compétente pour
+###### Art. 29 Approbation des ordonnances de classement et opposition
 
-recouvrer les frais de procédure pénale, amendes, peines pécuniaires et autres prestations financières
-dues à l'Etat en vertu d'un jugement pénal.
-2 La compétence des communes en matière de sentences municipales est réservée.
+<sup>1</sup> Le procureur général approuve les ordonnances de non-entrée en matière, de suspension et de classement rendues par les premiers procureurs, les procureurs d'arrondissement et les autorités compétentes en matière de contraventions.
 
-[F] Voir l'organigramme de l'Etat de Vaud
+<sup>2</sup> Il peut également former opposition contre les ordonnances pénales rendues par les premiers procureurs, les procureurs d'arrondissement et par les autorités compétentes en matière de contraventions.
 
-Art. 15a
+<sup>3</sup> Il exerce le droit de recours prévu à l'article 381, alinéa 3 CPP[^1] .
 
-Procédure 5
+<sup>4</sup> Il peut renoncer à ces compétences ou les déléguer à un magistrat du ministère public central.
 
-1 Le département en charge du recouvrement des créances judiciaires détermine, par voie de décision,
+# Chapitre VIII Procédure applicable à la répression des infractions de droit cantonal
 
-si et dans quelle mesure la situation financière de la personne condamnée à supporter les frais de
-procédure lui permet de rembourser l'indemnité versée à son défenseur d'office, conformément à
-l'article 135 CPP.
+###### Art. 30 Infractions de droit cantonal[^14]
 
-3
-5
+<sup>1</sup> La procédure pénale régissant la poursuite et le jugement des infractions de droit fédéral s'applique par analogie aux infractions de droit cantonal.
 
-Modifié par la loi du 11.09.2012 entrée en vigueur le 01.01.2013
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+# Chapitre IX Décisions judiciaires ultérieures
 
-5
+###### Art. 31 Compétence
 
-2 Si le département décide que tel est le cas, il peut, dans la même décision, prononcer la mainlevée de
+<sup>1</sup> Les compétences et l'organisation du Juge d'application des peines sont régies par la loi sur l'exécution des condamnations pénales[^15] .
 
-l'opposition formée à une éventuelle poursuite engagée en recouvrement de l'ensemble des frais de
-procédure et d'honoraires mis à la charge de la personne visée dans un même jugement.
+# Chapitre X Frais et indemnités spéciales[^16]
 
-3 Les décisions rendues conformément aux alinéas 1 et 2 peuvent faire l'objet d'un recours au Tribunal
+###### Art. 32 Tarif du Tribunal cantonal[^17]
 
-cantonal. La loi sur la procédure administrative est applicable.
+<sup>1</sup> Les frais de procédure font l'objet d'un tarif arrêté par le Tribunal cantonal.
 
-Art. 15b
+<sup>2</sup> Le Tribunal cantonal arrête le tarif relatif aux indemnités pour les dépenses occasionnées par la défense pénale au sens des articles 429 et suivants CPP.
 
-Devoir de collaboration 5
+###### Art. 33 Tarif du Conseil d'Etat
 
-1 La personne condamnée à supporter les frais de procédure est tenue de collaborer à l'établissement
+<sup>1</sup> Le Conseil d'Etat arrête le tarif des frais de procédure pour les ordonnances rendues par le Ministère public et les autorités administratives compétentes en matière de contraventions.
 
-de sa situation financière par le département.
+<sup>2</sup> Le Conseil d'Etat fixe l'émolument relatif à la photocopie d'un dossier pénal.
 
-2 Si, en raison du défaut de collaboration de cette personne, le département ne peut établir sa situation
+# Chapitre XI De la grâce[^18]
 
-financière, celle-ci est présumée lui permettre de rembourser les avances fournies par l'Etat au titre de
-l'assistance judiciaire.
+###### Art. 34 Demande de grâce[^19]
 
-Chapitre VII
-Art. 16
+<sup>1</sup> Les peines prononcées par les autorités vaudoises peuvent faire l'objet d'une demande de grâce, à l'exception des sentences municipales.
 
-Dispositions complémentaires de procédure
+###### Art. 35 Dépôt et instruction[^20]
 
-Langue de la procédure
+<sup>1</sup> La demande de grâce est adressée au département en charge des grâces (ci-après : le département), accompagnée du jugement et, le cas échéant, d'autres pièces nécessaires.
 
-1 La langue de la procédure est le français.
+<sup>2</sup> Le département est chargé de l'instruction. D'office ou sur requête, il peut ordonner la suspension de l'exécution de la peine.
 
-Art. 17
+<sup>3</sup> Le département peut déléguer les tâches qui lui sont confiées par la présente loi à l'un de ses services.
 
-Immunité pénale (art. 7 CPP)
+###### Art. 36 Défenseur d'office[^21]
 
-1 Les conseillers d'Etat et les députés du Grand Conseil ne peuvent être traduits devant les tribunaux à
+<sup>1</sup> Sur demande du requérant, le département peut lui désigner un défenseur d'office, s'il est indigent et si les circonstances de la cause l'exigent.
 
-raison des déclarations qu'ils font ou des opinions qu'ils manifestent devant le Grand Conseil, son
-Bureau ou l'une de ses commissions.
-2 Le conseiller d'Etat ou le député concerné peut renoncer en tout temps à son immunité.
+<sup>2</sup> La rémunération du défenseur d'office est fixée par le département. L'article 135 CPP[^22] est applicable par analogie.
 
-3 A la demande du procureur général, l'immunité des membres du Conseil d'Etat ou des députés du
+###### Art. 37 Recevabilité[^23]
 
-Grand Conseil peut aussi être levée par une décision du Grand Conseil, sur préavis du Bureau. Celui-ci
-entend au préalable les personnes visées par la demande de levée d'immunité.
-4 La décision intervient par un vote sans discussion, au scrutin secret.
+<sup>1</sup> Le département statue sur la recevabilité de la demande.
 
-Art. 18
+###### Art. 38 Instruction[^24]
 
-Crimes ou délits commis par un membre des autorités exécutives ou judiciaires
-(art. 7 CPP) 6
+<sup>1</sup> Si la demande est recevable, le département se fait remettre le dossier de la cause et requiert le préavis:
 
-1 L'ouverture d'une poursuite pénale pour des crimes ou des délits commis dans l'exercice direct des
+- a. de l'autorité qui a prononcé la peine ;
+- b. du Ministère public ;
+- c. de la direction de l'établissement où le condamné subit sa peine.
 
-fonctions, est subordonnée à l'autorisation du Bureau du Grand Conseil pour un membre du Conseil
-d'Etat, et à celle du Conseil de la magistrature pour un juge cantonal, le Procureur général ou un
-Procureur général adjoint.
+<sup>2</sup> Il peut en outre prendre tous les autres renseignements qu'il estime utiles auprès d'autres autorités cantonales ou communales, ainsi qu'auprès de tiers. Les autorités sollicitées sont tenues de collaborer avec le département.
 
-2 Le bureau, respectivement le Conseil de la magistrature, décide souverainement de l'ouverture de la
+<sup>3</sup> Le département transmet ensuite la cause au Conseil d'Etat.
 
-poursuite pénale au vu du dossier, des mémoires de chaque partie et d'un préavis du Procureur général
-ou du procureur extraordinaire.
+###### Art. 39 Préavis au Grand Conseil[^25]
 
-5
-6
+<sup>1</sup> Le Conseil d'Etat soumet le dossier de la demande de grâce avec son préavis au Grand Conseil.
 
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
+<sup>2</sup> La procédure à suivre devant le Grand Conseil est réglée par la loi sur le Grand Conseil[^26] .
 
-6
+###### Art. 40 Réserve des droits de la partie civile et des mesures accessoires[^27]
 
-3 Le Collège des procureurs est compétent pour autoriser l'ouverture d'une poursuite pénale à
+<sup>1</sup> La grâce ne porte aucun préjudice aux droits de la partie civile.
 
-l'encontre des autres magistrats du Ministère public, pour des crimes ou délits commis dans l'exercice
-direct de leurs fonctions.
-4 En cas de poursuite pénale ouverte à l'encontre du Procureur général ou d'un Procureur général
+<sup>2</sup> Elle n'a pas d'effet sur les restitutions, confiscations et autres mesures accessoires ordonnées par le tribunal de première instance ou le Ministère public, ni sur la condamnation aux frais du procès.
 
-adjoint pour une infraction qu'il est soupçonné d'avoir commise dans l'exercice de ses fonctions, le
-Bureau du Grand Conseil nomme un procureur extraordinaire. Pour les autres magistrats du Ministère
-public, le procureur extraordinaire est nommé par le Collège des procureurs.
-5 Le Ministère public peut prendre les mesures conservatoires nécessaires sans attendre la décision du
+# Chapitre XII Dispositions finales[^28]
 
-Bureau du Grand Conseil , du Conseil de la magistrature ou du Collège des procureurs.
+###### Art. 41 Abrogation[^29]
 
-Art. 19
+<sup>1</sup> Le code de procédure pénale du 12 septembre 1967 est abrogé.
 
-Droits et devoirs de communication (art. 75, al. 4 CPP) 6
+###### Art. 42 Exécution[^30]
 
-1 Les autorités pénales ne peuvent communiquer à d'autres autorités fédérales ou cantonales, à
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-l'exclusion des autorités de poursuite pénale, des informations sur les procédures pénales qu'elles
-conduisent que si l'intérêt public à ce que ces informations soient communiquées l'emporte sur l'intérêt
-des parties à voir leurs droits de la personnalité respectés.
-2 Le Ministère public avise le président du Conseil de la magistrature et le président du Tribunal
-
-cantonal, respectivement le Procureur général, de toute enquête pénale dirigée contre un magistrat ou
-un collaborateur de l'ordre judiciaire, respectivement du Ministère public.
-3 Les parties sont informées de la communication, sauf si un intérêt public prépondérant exige que
-
-celle-ci demeure secrète.
-
-Art. 20
-
-Publication officielle (art. 88 CPP)
-
-1 La notification par publication officielle a lieu dans la Feuille des avis officiels du Canton de Vaud.
-
-Art. 21
-
-Représentation devant une autorité administrative (art. 127, al. 5 CPP)
-
-1 Les prévenus peuvent se faire représenter devant les autorités administratives compétentes en
-
-matière de contraventions par un mandataire qui n'est pas inscrit au registre cantonal des avocats ni
-au tableau public des avocats des Etats membres de l'Union européenne.
-
-Art. 22
-
-Conseil juridique
-
-1 La direction de la procédure désigne les défenseurs d'office à tour de rôle parmi les avocats inscrits
-
-au Registre cantonal des avocats.
-
-2 Tous les avocats inscrits à ce Registre sont tenus d'accepter leur désignation.
-3 L'avocat ayant plus de vingt-cinq ans de pratique est, sur demande adressée au Tribunal cantonal,
-
-dispensé des causes d'office.
-
-4 Les alinéas 2 et 3 sont également applicables à la désignation des conseils juridiques d'office.
-
-6
-
-Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
-
-7
-
-Art. 23
-
-Permanence des avocats
-
-1 L'Ordre des avocats vaudois (OAV) organise un service de permanence permettant à la police et à la
-
-direction de la procédure de disposer de suffisamment d'avocats pour garantir la bonne marche de la
-procédure.
-2 Ce service de permanence doit permettre :
-
-a.
-
-aux prévenus qui le souhaitent d'être assistés rapidement d'un défenseur à tout stade de la
-procédure ;
-
-b.
-
-à la direction de la procédure de désigner un défenseur d'office capable d'intervenir rapidement,
-lorsque l'une des conditions posées par l'article 132 CPP [A] est remplie.
-
-3 Tout avocat inscrit au registre cantonal des avocats peut participer au service de permanence et, en
-
-cas de nécessité, y être astreint par l'OAV.
-
-4 Le Tribunal cantonal veille à ce que le service de permanence soit suffisant pour remplir les missions
-
-mentionnées à l'alinéa 2.
-
-5 L'OAV remet chaque année un rapport au Tribunal cantonal concernant l'organisation et l'activité du
-
-service de permanence.
-
-6 L'Etat octroie une subvention à l'OAV pour l'organisation du service de permanence.
-
-[A] Pas encore en vigueur
-
-Art. 24
-
-Auditions des témoins par les membres des corps de police (art. 142 CPP)
-
-1 Tout policier habilité à cet effet selon la loi sur la police cantonale [G] peut, dans un cas d'espèce, être
-
-chargé par le Ministère public de procéder à des auditions de témoins.
-[G] Loi du 17.11.1975 sur la police cantonale (BLV 133.11)
-
-Art. 25
-
-Experts (art. 183, al. 2 CPP)
-
-1 Le procureur général et le Tribunal cantonal établissent en commun une liste d'experts auxquels les
-
-autorités pénales peuvent faire appel.
-
-2 Peuvent seuls être appelés à faire des expertises médico-légales :
-
-a.
-
-les professeurs des facultés de médecine et des sciences des universités suisses ;
-
-b.
-
-les collaborateurs principaux de chacun des professeurs des facultés de médecine et des sciences
-de l'Université de Lausanne ;
-
-c.
-
-le chef de l'Institut de police scientifique de l'Université de Lausanne ou son principal collaborateur ;
-
-d.
-
-les chefs des laboratoires cantonaux de contrôle des denrées alimentaires ou le chimiste cantonal
-adjoint ;
-
-e.
-
-le chef de l'Institut universitaire de microbiologie ou ses collaborateurs principaux ;
-
-8
-
-f.
-
-les chimistes porteurs d'un diplôme universitaire, ainsi que les titulaires d'un diplôme universitaire de
-police scientifique ;
-
-g.
-
-les médecins, les vétérinaires, les dentistes et les pharmaciens titulaires du diplôme fédéral ou
-autorisés à pratiquer leur art dans un canton suisse à titre indépendant ;
-
-h.
-
-toute autre personne jugée apte et autorisée par le département en charge de la santé [H] .
-
-3 Peuvent seuls être appelés à faire des autopsies médico-légales :
-
-a.
-
-le chef de l'Institut de médecine légale, son suppléant ou, sous leur responsabilité, un médecin
-membre de cet Institut ;
-
-b.
-
-le chef de l'Institut d'anatomie pathologique, son suppléant ou, sous leur responsabilité, un autre
-médecin membre de cet Institut ;
-
-c.
-
-le chef de la division autonome de neuropathologie du CHUV, ou son suppléant ;
-
-d.
-
-les médecins agréés, en raison de leurs connaissances spéciales, par le département en charge de la
-santé, selon la liste dressée par celui-ci sur préavis du Conseil de santé.
-
-4 Dans les cas d'urgence, la direction de la procédure peut faire appel à d'autres spécialistes.
-5 Si elle estime que l'autopsie doit avoir lieu hors du canton, il peut désigner deux experts choisis parmi
-
-les médecins spécialisés du lieu où cette opération doit être pratiquée.
-
-6 Peuvent seuls procéder à des autopsies sur des cadavres d'animaux les vétérinaires spécialisés dont
-
-la listes est dressée par le département en charge des affaires vétérinaires.
-[H]
-
-Voir l'organigramme de l'Etat de Vaud
-
-Art. 26
-
-Participation du public aux recherches – Récompenses (art. 211, al. 2 CPP)
-
-1 Lorsque le public est appelé à participer aux recherches, le procureur général, au stade de la
-
-procédure préliminaire, et la direction de la procédure, au stade des débats, peuvent accorder une
-récompense à toute personne ayant apporté une contribution déterminante aux recherches.
-
-Art. 27
-
-Arrestation provisoire
-
-1 La personne qui a fait l'objet d'une arrestation provisoire peut être retenue dans les cellules des
-
-locaux de gendarmerie ou de police durant 48 heures au maximum.
-
-2 S'il requiert la mise en détention provisoire auprès du Tribunal des mesures de contrainte, le procureur
-
-rend une ordonnance en vue du transfert du prévenu dans un établissement de détention avant
-jugement.
-
-Art. 28
-
-Auditions du prévenu par les collaborateurs des autorités (art. 311 CPP)
-
-1 Le procureur général peut autoriser des collaborateurs du Ministère public à procéder à des actes
-
-d'instructions selon la loi sur le Ministère public [E] .
-
-[E] Loi du 19.05.2009 sur le Ministère public ( BLV 173.21)
-
-9
-
-Art. 29
-
-Approbation des ordonnances de classement et opposition
-
-1 Le procureur général approuve les ordonnances de non-entrée en matière, de suspension et de
-
-classement rendues par les premiers procureurs, les procureurs d'arrondissement et les autorités
-compétentes en matière de contraventions.
-2 Il peut également former opposition contre les ordonnances pénales rendues par les premiers
-
-procureurs, les procureurs d'arrondissement et par les autorités compétentes en matière de
-contraventions.
-3 Il exerce le droit de recours prévu à l'article 381, alinéa 3 CPP [A] .
-
-4 Il peut renoncer à ces compétences ou les déléguer à un magistrat du ministère public central.
-
-[A] Pas encore en vigueur
-
-Chapitre VIII
-Art. 30
-
-Procédure applicable à la répression des infractions de
-droit cantonal
-
-Infractions de droit cantonal 1
-
-1 La procédure pénale régissant la poursuite et le jugement des infractions de droit fédéral s'applique
-
-par analogie aux infractions de droit cantonal.
-
-Chapitre IX
-Art. 31
-
-Décisions judiciaires ultérieures
-
-Compétence
-
-1 Les compétences et l'organisation du Juge d'application des peines sont régies par la loi sur
-
-l'exécution des condamnations pénales [I] .
-
-[I] Loi du 04.07.2006 sur l'exécution des condamnations pénales (BLV 340.01)
-
-Chapitre X
-Art. 32
-
-Frais et indemnités spéciales 4
-
-Tarif du Tribunal cantonal 4
-
-1 Les frais de procédure font l'objet d'un tarif arrêté par le Tribunal cantonal.
-2 Le Tribunal cantonal arrête le tarif relatif aux indemnités pour les dépenses occasionnées par la
-
-défense pénale au sens des articles 429 et suivants CPP.
-
-Art. 33
-
-Tarif du Conseil d'Etat
-
-1 Le Conseil d'Etat arrête le tarif des frais de procédure pour les ordonnances rendues par le Ministère
-
-public et les autorités administratives compétentes en matière de contraventions.
-
-1
-4
-
-Modifié par la loi du 02.02.2010 entrée en vigueur le 01.01.2011
-Modifié par la loi du 17.01.2017 entrée en vigueur le 01.05.2017
-
-10
-
-2 Le Conseil d'Etat fixe l'émolument relatif à la photocopie d'un dossier pénal.
-
-Chapitre XI
-Art. 34
-
-De la grâce 1
-
-Demande de grâce 1
-
-1 Les peines prononcées par les autorités vaudoises peuvent faire l'objet d'une demande de grâce, à
-
-l'exception des sentences municipales.
-
-Art. 35
-
-Dépôt et instruction 1
-
-1 La demande de grâce est adressée au département en charge des grâces (ci-après : le département),
-
-accompagnée du jugement et, le cas échéant, d'autres pièces nécessaires.
-
-2 Le département est chargé de l'instruction. D'office ou sur requête, il peut ordonner la suspension de
-
-l'exécution de la peine.
-
-3 Le département peut déléguer les tâches qui lui sont confiées par la présente loi à l'un de ses
-
-services.
-
-Art. 36
-
-Défenseur d'office 1
-
-1 Sur demande du requérant, le département peut lui désigner un défenseur d'office, s'il est indigent et
-
-si les circonstances de la cause l'exigent.
-
-2 La rémunération du défenseur d'office est fixée par le département. L'article 135 CPP [J] est applicable
-
-par analogie.
-
-[J] Code de procédure pénale du 12.09.1967 (BLV 312.01)
-
-Art. 37
-
-Recevabilité 1
-
-1 Le département statue sur la recevabilité de la demande.
-
-Art. 38
-
-Instruction 1
-
-1 Si la demande est recevable, le département se fait remettre le dossier de la cause et requiert le
-
-préavis:
-a.
-
-de l'autorité qui a prononcé la peine ;
-
-b.
-
-du Ministère public ;
-
-c.
-
-de la direction de l'établissement où le condamné subit sa peine.
-
-2 Il peut en outre prendre tous les autres renseignements qu'il estime utiles auprès d'autres autorités
-
-cantonales ou communales, ainsi qu'auprès de tiers. Les autorités sollicitées sont tenues de collaborer
-avec le département.
-3 Le département transmet ensuite la cause au Conseil d'Etat.
-
-1
-
-Modifié par la loi du 02.02.2010 entrée en vigueur le 01.01.2011
-
-11
-
-Art. 39
-
-Préavis au Grand Conseil 1
-
-1 Le Conseil d'Etat soumet le dossier de la demande de grâce avec son préavis au Grand Conseil.
-2 La procédure à suivre devant le Grand Conseil est réglée par la loi sur le Grand Conseil [K] .
-
-[K] Loi du 08.05.2007 sur le Grand Conseil ( BLV 171.01)
-
-Art. 40
-
-Réserve des droits de la partie civile et des mesures accessoires 1
-
-1 La grâce ne porte aucun préjudice aux droits de la partie civile.
-2 Elle n'a pas d'effet sur les restitutions, confiscations et autres mesures accessoires ordonnées par le
-
-tribunal de première instance ou le Ministère public, ni sur la condamnation aux frais du procès.
-
-Chapitre XII
-Art. 41
-
-Dispositions finales 1
-
-Abrogation 1
-
-1 Le code de procédure pénale du 12 septembre 1967 est abrogé.
-
-Art. 42
-
-Exécution 1
-
-1 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à
-
-l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
-en vigueur.
-
-1
-
-Modifié par la loi du 02.02.2010 entrée en vigueur le 01.01.2011
-
-12
+[^1]: Pas encore en vigueur
+[^2]: Historique: Modif. 2 du 09.11.2010 (Introduction Art. 4a; entrée en vigueur au 01.01.2011)
+[^3]: Historique: Modif. 3 du 11.09.2012 (Introduction Al. 2; entrée en vigueur au 01.01.2013) / Modif. 7 du 02.05.2023 (Modification Al. 2; entrée en vigueur au 01.08.2023; Introduction Al. 2, f; entrée en vigueur au 01.08.2023)
+[^4]: Loi du 03.12.1940 sur la police judiciaire (BLV 133.15)
+[^5]: Voir l'organigramme de l'Etat de Vaud
+[^6]: Loi du 19.05.2009 sur le Ministère public ( BLV 173.21)
+[^7]: Historique: Modif. 3 du 11.09.2012 (Introduction Al. 5; entrée en vigueur au 01.01.2013) / Modif. 7 du 02.05.2023 (Modification Al. 5; entrée en vigueur au 01.08.2023)
+[^8]: Historique: Modif. 3 du 11.09.2012 (Introduction Al. 3; entrée en vigueur au 01.01.2013) / Modif. 7 du 02.05.2023 (Modification Al. 3; entrée en vigueur au 01.08.2023)
+[^9]: Historique: Modif. 5 du 11.12.2018 (Introduction tArt; entrée en vigueur au 01.03.2019; Introduction Al. 1-3; entrée en vigueur au 01.03.2019; Introduction Art. 15a; entrée en vigueur au 01.03.2019)
+[^10]: Historique: Modif. 5 du 11.12.2018 (Introduction Art. 15b; entrée en vigueur au 01.03.2019)
+[^11]: Historique: Modif. 6 du 24.05.2022 (Modification Al. 1-5; entrée en vigueur au 01.01.2023)
+[^12]: Historique: Modif. 6 du 24.05.2022 (Modification Al. 2; entrée en vigueur au 01.01.2023)
+[^13]: Loi du 17.11.1975 sur la police cantonale (BLV 133.11)
+[^14]: Historique: Modif. 1 du 02.02.2010 (Modification Art. 30; entrée en vigueur au 01.01.2011)
+[^15]: Loi du 04.07.2006 sur l'exécution des condamnations pénales (BLV 340.01)
+[^16]: Historique: Modif. 4 du 17.01.2017 (Modification ; entrée en vigueur au 01.05.2017)
+[^17]: Historique: Modif. 4 du 17.01.2017 (Introduction Al. 2; entrée en vigueur au 01.05.2017)
+[^18]: Historique: Modif. 1 du 02.02.2010 (Introduction ; entrée en vigueur au 01.01.2011)
+[^19]: Historique: Modif. 1 du 02.02.2010 (Introduction Art. 34; entrée en vigueur au 01.01.2011)
+[^20]: Historique: Modif. 1 du 02.02.2010 (Introduction Art. 35; entrée en vigueur au 01.01.2011)
+[^21]: Historique: Modif. 1 du 02.02.2010 (Introduction Art. 36; entrée en vigueur au 01.01.2011)
+[^22]: Code de procédure pénale du 12.09.1967 (BLV 312.01)
+[^23]: Historique: Modif. 1 du 02.02.2010 (Introduction Art. 37; entrée en vigueur au 01.01.2011)
+[^24]: Historique: Modif. 1 du 02.02.2010 (Introduction Art. 38; entrée en vigueur au 01.01.2011)
+[^25]: Historique: Modif. 1 du 02.02.2010 (Introduction Art. 39; entrée en vigueur au 01.01.2011)
+[^26]: Loi du 08.05.2007 sur le Grand Conseil ( BLV 171.01)
+[^27]: Historique: Modif. 1 du 02.02.2010 (Introduction Art. 40; entrée en vigueur au 01.01.2011)
+[^28]: Historique: Modif. 1 du 02.02.2010 (Modification ; entrée en vigueur au 01.01.2011)
+[^29]: Historique: Modif. 1 du 02.02.2010 (Modification Art. 41; entrée en vigueur au 01.01.2011)
+[^30]: Historique: Modif. 1 du 02.02.2010 (Modification Art. 42; entrée en vigueur au 01.01.2011)
+[^31]: Loi fédérale du 06.10.2000 sur la surveillance de la correspondance par poste et télécommunication (RS 780.1)
