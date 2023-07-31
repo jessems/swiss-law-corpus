@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "410.401"
 title: "Verordnung über die Arbeitsverhältnisse der Lehrpersonen an den öffentlichen Schulen"
 lang: "de"
-version: "2023-02-01"
-source: "https://www.lexfind.ch/tolv/224551/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231544/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14000"
 format: "pdf"
 ---
@@ -252,7 +252,7 @@ d) Lebenserfahrung ab dem 24. Altersjahr: angemessene Anrechnung zu höchstens e
 
 Schaffhauser Rechtsbuch 1997
 
-1/2021
+1/2024
 
 5
 
@@ -272,19 +272,13 @@ Schaffhausen angerechnet werden.
 § 17
 Besoldungsansätze
 
-Lehrpersonen, die über das für den Unterricht an der entsprechenden Schulstufe verlangte Lehrdiplom verfügen, wird 100% des Ansatzes gemäss dem jeweiligen Lohnband ausgerichtet.
-2
-Lehrpersonen, die über das Lehrdiplom einer unteren Schulstufe
-bzw. nicht über das für die entsprechenden Unterrichtsfächer notwendige Fachlehrdiplom verfügen, wird 95 % des Ansatzes gemäss
-dem jeweiligen Lohnband ausgerichtet.
-3 Lehrpersonen ohne Lehrdiplom, die über einen entsprechenden
-Fachabschluss verfügen, wird 90 % des Ansatzes gemäss dem jeweiligen Lohnband ausgerichtet. Ausgenommen sind Lehrpersonen
-an der Kantonsschule ohne Diplom für das Höhere Lehramt; für
-diese gilt Abs. 2 entsprechend. 5)
+Die Besoldungsansätze der Lehrpersonen sind funktionsbezogen
+und werden im Anhang geregelt. 11)
+2 … 12)
+3 … 12)
 4
-Lehrpersonen, die weder über ein Lehrdiplom noch über einen entsprechenden Fachabschluss verfügen, wird 80 % des Ansatzes gemäss dem jeweiligen Lohnband ausgerichtet.
-5
-Über spezielle Fälle entscheidet die Dienststelle Primar- und Sekundarstufe I 3) resp. an Schulen mit kantonaler Trägerschaft die
+… 12)
+5 Über spezielle Fälle entscheidet die Dienststelle Primar- und Sekundarstufe I 3) resp. an Schulen mit kantonaler Trägerschaft die
 Schul- bzw. die Geschäftsleitung.
 1
 
@@ -300,13 +294,32 @@ und Unfall im
 befristeten
 Arbeitsverhältnis
 
-6
-
 § 42 Abs. 4 der Personalverordnung gilt nur für Lehrpersonen, deren
 Arbeitsverhältnis für weniger als ein Jahr befristet ist. Für die übrigen
 befristet angestellten Lehrpersonen gelten die Bestimmungen der
 Personalverordnung über die Lohnzahlung bei Krankheit oder Unfall
 im unbefristeten Arbeitsverhältnis entsprechend.
+§ 20
+
+Lohnzahlung
+während Militärund anderen
+Dienstpflichten
+
+Die während der Erfüllung der Dienstpflichten gemäss § 45 der Personalverordnung ausgerichtete Erwerbsausfallentschädigung fällt
+bis zur Höhe der Lohnzahlung an den Kanton resp. die Gemeinde
+im Verhältnis ihrer Anteile an der Lehrerpersonenbesoldung.
+
+Nebenbeschäftigungen
+
+Die Bewilligung zur Ausübung einer Nebenbeschäftigung gemäss
+§ 28 der Personalverordnung wird auf schriftliches Gesuch hin vom
+Erziehungsdepartement im Einvernehmen mit der Schulbehörde
+
+§ 21
+
+6
+
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -314,20 +327,10 @@ Lehrerverordnung
 
 410.401
 
-§ 20
-Die während der Erfüllung der Dienstpflichten gemäss § 45 der Per- Lohnzahlung
-Militärsonalverordnung ausgerichtete Erwerbsausfallentschädigung fällt während
-und anderen
-bis zur Höhe der Lohnzahlung an den Kanton resp. die Gemeinde Dienstpflichten
-im Verhältnis ihrer Anteile an der Lehrerpersonenbesoldung.
-§ 21
-Die Bewilligung zur Ausübung einer Nebenbeschäftigung gemäss Nebenbe§ 28 der Personalverordnung wird auf schriftliches Gesuch hin vom schäftigungen
-Erziehungsdepartement im Einvernehmen mit der Schulbehörde
 bzw. Schulleitung resp. an Schulen mit kantonaler Trägerschaft von
 der jeweiligen Schul- bzw. der Geschäftsleitung erteilt. 4)
-2 Die ausfallende Unterrichtszeit ist nachzuholen. Ist dies nicht möglich, wird eine Stellvertretung eingesetzt. Die Besoldung der stelleninhabenden Lehrperson wird im Verhältnis zur ausfallenden Arbeitszeit gekürzt.
-1
-
+2
+Die ausfallende Unterrichtszeit ist nachzuholen. Ist dies nicht möglich, wird eine Stellvertretung eingesetzt. Die Besoldung der stelleninhabenden Lehrperson wird im Verhältnis zur ausfallenden Arbeitszeit gekürzt.
 § 22
 Vor der geplanten Übernahme eines öffentlichen Amtes sind das Annahme eines
 Erziehungsdepartement und die Schulbehörde bzw. Schulleitung öffentlichen
@@ -349,20 +352,20 @@ Lehrpersonen ab vollendetem 57. Altersjahr wird die Altersentlas- Altersentlastu
 tung gemäss § 47 des Schuldekretes vom nächsten Schulsemester
 an gewährt.
 2 Bei mehr als drei Vierteln eines vollen Pensums wird die volle Entlastung gewährt, bei der Hälfte bis zu drei Vierteln eines vollen Pensums die halbe Entlastung.
+3 Der Anspruch auf Altersentlastung entfällt, wenn Überstunden erteilt werden. Ausnahmen können vom Erziehungsdepartement in
+Absprache mit der Schulbehörde bzw. Schulleitung resp. an Schulen
+mit kantonaler Trägerschaft von der jeweiligen Schul- bzw. der Geschäftsleitung bewilligt werden. 4)
 1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2018
+1/2024
 
 7
 
 410.401
 
 Lehrerverordnung
-3 Der Anspruch auf Altersentlastung entfällt, wenn Überstunden erteilt werden. Ausnahmen können vom Erziehungsdepartement in
-Absprache mit der Schulbehörde bzw. Schulleitung resp. an Schulen
-mit kantonaler Trägerschaft von der jeweiligen Schul- bzw. der Geschäftsleitung bewilligt werden. 4)
 
 4.
 
@@ -375,22 +378,23 @@ Ferien und Urlaub
 § 24
 Unterrichtszeiten
 
-Die im Rahmen des Stundenplans festgesetzten Unterrichtszeiten
+1 Die im Rahmen des Stundenplans festgesetzten Unterrichtszeiten
 sind einzuhalten.
 2
 Lehrpersonen, die mehr als drei Viertel eines Vollpensums unterrichten, haben sich für die Stundenplanung an allen Schultagen für
 den Schulunterricht und nach Notwendigkeit für Schulveranstaltungen zur Verfügung zu halten. Für Lehrpersonen, die weniger als drei
 Viertel eines Vollpensums unterrichten, gilt dies anteilsmässig.
-3 Ausserordentlicher vorzeitiger oder späterer Schulschluss ist den
+3
+Ausserordentlicher vorzeitiger oder späterer Schulschluss ist den
 Erziehungsberechtigten der Schülerinnen und Schüler des Kindergartens sowie der Primar- und Orientierungsschule wenn immer
 möglich frühzeitig mitzuteilen.
 
+§ 25
 Überstunden
 
 Unterrichtslektionen werden als Überstunden entschädigt, wenn
 die maximale wöchentliche Unterrichtsverpflichtung gemäss § 44 oder § 44a des Schuldekretes überschritten wird.
-2
-Überstunden dürfen nur mit Bewilligung des Erziehungsdepartements in Absprache mit der Schulbehörde bzw. Schulleitung resp.
+2 Überstunden dürfen nur mit Bewilligung des Erziehungsdepartements in Absprache mit der Schulbehörde bzw. Schulleitung resp.
 an Schulen mit kantonaler Trägerschaft nur mit Bewilligung der jeweiligen Schul- bzw. der Geschäftsleitung erteilt werden. 4)
 3 Von einer Lehrperson dürfen in der Regel an der eigenen und an
 anderen Schulen insgesamt nicht mehr als drei Überstunden pro
@@ -401,25 +405,23 @@ effektiv erteilten Überstunden.
 und an Schulen mit kantonaler Trägerschaft pro Schuljahr durch das
 Rektorat festzustellen. Die entsprechende Entschädigung wird am
 Ende des Semesters bzw. des Schuljahres abgerechnet.
-
 1
 
-§ 25
+§ 26
+Feiertage
 
 8
 
-1
+1 Feiertage, die in die Schulferien fallen, können nicht nachbezogen
+werden.
+2
+Vor Feiertagen richtet sich der Schulschluss nach dem Stundenplan.
 
 Schaffhauser Rechtsbuch 1997
 
 Lehrerverordnung
 
 410.401
-
-§ 26
-1 Feiertage, die in die Schulferien fallen, können nicht nachbezogen Feiertage
-werden.
-2 Vor Feiertagen richtet sich der Schulschluss nach dem Stundenplan.
 
 § 27 5)
 Die Lehrpersonen können ihre Ferien ausschliesslich während der Ferien
@@ -440,54 +442,50 @@ chen freien Tagen ist ausgeschlossen.
 § 30
 Urlaub
 … 8)
-2
 Für die Bewilligung von unbezahltem Urlaub, von teilweise bezahltem Urlaub unter Verrechnung der Stellvertretungskosten sowie von
 bezahltem Urlaub für Weiterbildung oder sonstige im Interesse der
 Schule liegende Tätigkeiten ist für Lehrpersonen an den Kindergärten sowie den Primar- und Orientierungsschulen das Erziehungsdepartement auf Antrag der zuständigen Schulbehörde bzw. Schulleitung resp. für Lehrpersonen an Schulen mit kantonaler Trägerschaft
 im Rahmen des für die Weiterbildung bewilligten Budgets die jeweilige Schul- bzw. die Geschäftsleitung zuständig. 4)
-3
-Die Einzelheiten regelt das Erziehungsdepartement durch Reglement.
+3 Die Einzelheiten regelt das Erziehungsdepartement durch Reglement.
 1
+2
 
 § 31
 Fallen die einen Kurzurlaub auslösenden Ereignisse gemäss § 40 Kurzurlaub
 der Personalverordnung in die Schulferien, auf unterrichtsfreie Tage
 oder in die Zeit von Krankheit, Unfall oder Urlaub, besteht kein Anspruch auf Kompensation.
-
+2 Erfolgt der Umzug gemäss § 40 Abs. 1 lit. f der Personalverordnung
+an einem Samstag, so kann dieser Tag in der folgenden Woche
+nachbezogen werden.
 1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2023
+1/2024
 
 9
 
 410.401
 
 Lehrerverordnung
-Erfolgt der Umzug gemäss § 40 Abs. 1 lit. f der Personalverordnung
-an einem Samstag, so kann dieser Tag in der folgenden Woche
-nachbezogen werden.
 
-2
-
-§ 31a 6)
 Vaterschaftsurlaub
 
 Die Lehrperson, welche im Zeitpunkt der Geburt eines Kindes dessen rechtlicher Vater ist oder dies innerhalb der folgenden sechs Monate wird, hat Anspruch auf einen bezahlten Vaterschaftsurlaub.
 2 Der Vaterschaftsurlaub entspricht dem doppelten wöchentlichen
 Pensum der Lehrperson zum Zeitpunkt der Geburt.
-3
-Der Vaterschaftsurlaub muss innert sechs Monaten nach der Geburt des Kindes bezogen werden. Er kann wochen- oder tageweise
+3 Der Vaterschaftsurlaub muss innert sechs Monaten nach der Geburt des Kindes bezogen werden. Er kann wochen- oder tageweise
 bezogen werden. Ein nicht bezogener Vaterschaftsurlaub verfällt
 entschädigungslos.
-4
-Nach Möglichkeit ist der Vaterschaftsurlaub bis zum Austritt des
+4 Nach Möglichkeit ist der Vaterschaftsurlaub bis zum Austritt des
 Arbeitsverhältnisses zu beziehen. Es erfolgt keine Verlängerung des
 Arbeitsverhältnisses um nicht bezogene Vaterschaftsurlaubstage
 und es werden auch keine Urlaubstage ausbezahlt.
-5 Taggeldleistungen der EO fallen dem Arbeitgeber zu.
+5
+Taggeldleistungen der EO fallen dem Arbeitgeber zu.
 6 Die Einzelheiten regelt das Erziehungsdepartement in einem Reglement.
+
+§ 31a 6)
 1
 
 § 31b 7)
@@ -503,16 +501,17 @@ Kindes
 1 Hat die Lehrperson Anspruch auf eine Betreuungsentschädigung
 nach den Art. 16i-16m EOG, weil ihr Kind wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigt ist, so hat sie Anspruch auf
 einen bezahlten Betreuungsurlaub von höchstens 14 Wochen.
-2 Der Betreuungsurlaub entspricht höchstens dem vierzehnfachen
+2
+Der Betreuungsurlaub entspricht höchstens dem vierzehnfachen
 wöchentlichen Pensum der Lehrperson zum Zeitpunkt des Beginns
 der Rahmenfrist.
 3 Der Betreuungsurlaub ist innerhalb einer Rahmenfrist von 18 Monaten zu beziehen. Die Rahmenfrist beginnt mit dem Tag, für den
 das erste Taggeld bezogen wird.
-4 Sind beide Eltern Lehrpersonen, so hat jeder Elternteil Anspruch
+4
+Sind beide Eltern Lehrpersonen, so hat jeder Elternteil Anspruch
 auf einen Betreuungsurlaub von höchstens dem siebenfachen wöchentlichen Pensum der einzelnen Lehrperson. Sie können eine abweichende Aufteilung des Urlaubs wählen.
 5 Der Urlaub kann am Stück oder tageweise bezogen werden.
-6
-Der Arbeitgeber ist über die Modalitäten des Urlaubsbezuges sowie
+6 Der Arbeitgeber ist über die Modalitäten des Urlaubsbezuges sowie
 über Änderungen unverzüglich zu informieren.
 7 Taggeldleistungen der EO fallen dem Arbeitgeber zu.
 
@@ -561,7 +560,7 @@ dauern, werden die Lehrpersonen ordnungsgemäss eingestuft. 9)
 
 Schaffhauser Rechtsbuch 1997
 
-1/2023
+1/2024
 
 11
 
@@ -659,7 +658,7 @@ Die Weiterbildung gemäss Art. 66 des Schulgesetzes ist den Lehrpersonen nach M�
 
 Schaffhauser Rechtsbuch 1997
 
-1/2023
+1/2024
 
 13
 
@@ -750,9 +749,121 @@ dem 31. Dezember 2020 geboren werden.
 1. Februar 2023 (Amtsblatt 2022, S. 2009).
 10) Eingefügt durch RRB vom 8. November 2022, in Kraft getreten am
 1. Februar 2023 (Amtsblatt 2022, S. 2009).
+11) Fassung gemäss RRB vom 9. Mai 2023, in Kraft getreten am 1. August 2023 (Amtsblatt 2023, S. 835).
+12) Aufgehoben durch RRB vom 9. Mai 2023, in Kraft getreten am 1. August 2023 (Amtsblatt 2023, S. 835).
+13) Eingefügt durch RRB vom 9. Mai 2023, in Kraft getreten am 1. August
+2023 (Amtsblatt 2023, S. 835).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2023
+1/2024
 
 15
+
+410.401
+
+Lehrerverordnung
+Anhang 13)
+
+Besoldungsansätze der Lehrpersonen:
+Besoldungsansätze Primar- und Sekundarstufe I
+Es wird dabei zwischen folgenden Schulstufen unterschieden: Kindergarten, 1. bis 3. Primar-schule, 4. bis 6. Primarschule und Sekundarstufe I
+
+16
+
+Ansatz
+
+Lehrpersonen
+
+schulische Heilpädagoginnen und
+Heilpädagogen
+
+pädagogisch-therapeutische Fachpersonen
+
+100 %
+
+EDK-anerkanntes
+Lehrdiplom der
+entsprechenden
+oder höheren
+Schulstufe
+
+EDK-anerkannter
+Hochschulabschluss
+in Sonderpädagogik
+mit Vertiefungsrichtung Schulische Heilpädagogik
+
+EDK-anerkannter
+Hochschulabschluss
+in Logopädie oder
+Psychomotorik
+
+95 %
+
+EDK-anerkanntes
+Lehrdiplom einer
+unteren Schulstufe
+
+EDK-anerkanntes
+Lehrdiplom der entsprechenden oder
+höheren Schulstufe
+
+----
+
+90 %
+
+In der Schweiz
+anerkannter
+höchstmöglicher
+Fachabschluss
+im Unterrichtsfach
+
+EDK-anerkanntes
+Lehrdiplom einer unteren Schulstufe
+
+----
+
+80 %
+
+Kein EDKanerkanntes
+Lehrdiplom und
+kein in der
+Schweiz anerkannter höchstmöglicher Fachabschluss im Unterrichtsfach
+
+Kein EDKanerkanntes Lehrdiplom und kein EDKanerkannter Hochschulabschluss in
+Sonderpädagogik mit
+Vertiefungsrichtung
+Schulische Heilpädagogik
+
+Kein EDKanerkannter Hochschulabschluss in Logopädie oder Psychomotorik
+
+Schaffhauser Rechtsbuch 1997
+
+Lehrerverordnung
+
+410.401
+
+Besoldungsansätze Kantonsschule Schaffhausen
+Ansatz
+
+Lehrpersonen
+
+100 %
+
+EDK-anerkanntes Lehrdiplom für Maturitätsschulen
+
+95 %
+
+In der Schweiz anerkannter höchstmöglicher Fachabschluss
+im Unterrichtsfach
+
+80 %
+
+Kein EDK-anerkanntes Lehrdiplom für Maturitätsschulen und
+kein in der Schweiz anerkannter höchstmöglicher Fachabschluss im Unterrichtsfach
+
+Schaffhauser Rechtsbuch 1997
+
+1/2024
+
+17
