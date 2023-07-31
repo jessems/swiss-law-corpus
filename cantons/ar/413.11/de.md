@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "413.11"
 title: "Verordnung über die Mittel- und Hochschulen"
 lang: "de"
-version: "2015-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/413.11/versions/993/show_as_json"
+version: "2023-08-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/413.11/versions/1502/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2161"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Mittel- und Hochschulen
 
 (MHV)
 
-vom 09.12.2014 (Stand 01.01.2015)
+vom 09.12.2014 (Stand 01.08.2023)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -43,24 +43,7 @@ verordnet
 
 <sup>1</sup> Das zuständige Amt vollzieht die Gesetzgebung über die Mittel- und Hochschulen, soweit keine andere Zuständigkeit festgelegt ist. Es stellt insbesondere das Reporting und Controlling sicher, legt die Rahmenbedingungen für die Sicherung und Entwicklung der Schulqualität der kantonalen Mittelschule fest und erhebt den Bedarf an Leistungen und Angeboten.
 
-###### Art. 4 Aufgaben und Zusammensetzung der Mittelschulkommission
-
-<sup>1</sup> Es wird eine Mittelschulkommission eingesetzt. Diese steht unter dem Vorsitz der Vorsteherin oder des Vorstehers des zuständigen Departements und umfasst mindestens vier weitere Mitglieder. Die Wahl erfolgt durch den Regierungsrat. Er achtet auf eine ausgewogene Vertretung der Anspruchsgruppen.
-
-<sup>2</sup> Die Mittelschulkommission berät das zuständige Departement und das zuständige Amt in Fragen der Mittelschulen im Allgemeinen und der kantonalen Mittelschule im Besonderen. Ihr obliegen insbesondere:
-
-- a) Stellungnahme in strategischen Fragen, insbesondere zu den Angeboten, Massnahmen und Projekten im Mittelschulbereich;
-- b) Kenntnisnahme der Berichte der kantonalen Mittelschule sowie der privaten Bildungsinstitutionen, mit welchen eine Leistungsvereinbarung abgeschlossen wurde.
-
-<sup>3</sup> Die Mitglieder haben in Absprache mit der Schulleitung jederzeit das Recht, den Unterricht an der kantonalen Mittelschule zu besuchen.
-
-###### Art. 5 Sitzungen der Mittelschulkommission
-
-<sup>1</sup> Je eine Vertretung des zuständigen Amtes, der Schulleitung der kantonalen Mittelschule und der Lehrenden nehmen an den Sitzungen mit beratender Stimme teil.
-
-<sup>2</sup> Sowohl die Mitglieder als auch die Vertretungen mit beratender Stimme können Anträge stellen.
-
-<sup>3</sup> Das zuständige Amt stellt die Geschäftsführung und die Protokollierung der Sitzungen sicher.
+###### Art. 4–5 \* …
 
 # (3) 3. Abschnitt: Private Bildungseinrichtungen
 
@@ -444,12 +427,16 @@ Lf. Nr. / Abl. 1277 / 2014, S. 1356
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 09.12.2014 | 01.01.2015 | Erlass | Erstfassung | 1277 / 2014, S. 1356 |
+| 27.06.2023 | 01.08.2023 | Art. 4 | aufgehoben | 26 / 30.06.2023 |
+| 27.06.2023 | 01.08.2023 | Art. 5 | aufgehoben | 26 / 30.06.2023 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 09.12.2014 | 01.01.2015 | Erstfassung | 1277 / 2014, S. 1356 |
+| Art. 4 | 27.06.2023 | 01.08.2023 | aufgehoben | 26 / 30.06.2023 |
+| Art. 5 | 27.06.2023 | 01.08.2023 | aufgehoben | 26 / 30.06.2023 |
 
 [^1]: KV (bGS 111.1)
 [^2]: MHG (bGS 413.1)
