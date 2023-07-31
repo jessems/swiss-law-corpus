@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.101"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://zh.odat.ch/cc/412.101-111.html"
+version: "2023-08-01"
+source: "https://zh.odat.ch/cc/412.101-121.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23319"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -81,7 +81,7 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 <sup>2</sup> Die Schülerinnen und Schüler können in höchstens drei Fächern in den Anforderungsstufen I, II und III unterrichtet werden. Die Anforderungsstufe I ist die kognitiv anspruchsvollste.
 
-<sup>3</sup> Anforderungsstufen sind in den Fächern Mathematik, Deutsch, Französisch oder Englisch möglich. Sie werden abteilungsübergreifend geführt.[^3]
+<sup>3</sup> Anforderungsstufen sind in den Fächern Mathematik, Deutsch, Französisch oder Englisch möglich. Sie werden in der Regel abteilungsübergreifend geführt.[^8]
 
 <sup>4</sup> Die Schulpflege legt in der Gemeinde einheitlich die Anzahl Abteilungen fest und regelt, ob und in welchen Fächern Anforderungsstufen geführt werden.
 
@@ -112,7 +112,7 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 <sup>1</sup> Wo es die örtlichen Verhältnisse erfordern, können die Gemeinden die Zuteilung von Schülerinnen und Schülern in einer anderen gut erreichbaren Gemeinde beschliessen.
 
-<sup>2</sup> Das Volksschulamt kann aus wichtigen Gründen die Zuteilung anordnen.[^8]
+<sup>2</sup> Das Volksschulamt kann aus wichtigen Gründen die Zuteilung anordnen.[^9]
 
 ###### § 10 Individuelle Zuteilung ausserhalb des Schulortes (§ 26 Abs. 3 VSG)
 
@@ -128,7 +128,7 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 <sup>4</sup> Auf Gesuch der Eltern kann eine Gemeinde eine Schülerin oder einen Schüler auch aus anderen Gründen aufnehmen. Das Schulgeld geht zulasten der Eltern.
 
-###### § 11[^8] Schulgeld, Verpflegungsbeitrag (§ 11 VSG)
+###### § 11[^9] Schulgeld, Verpflegungsbeitrag (§ 11 VSG)
 
 <sup>1</sup> Das Volksschulamt erlässt Empfehlungen über die Höhe des Schulgeldes, soweit das Gesetz ein solches vorsieht.
 
@@ -148,7 +148,7 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 <sup>1</sup> In den Kursen in heimatlicher Sprache und Kultur erweitern fremdsprachige Schülerinnen und Schüler die Kenntnisse in ihrer Erstsprache und über die Kultur ihres Herkunftslandes.
 
-<sup>2</sup> Träger der Kurse sind die Botschaften oder Konsulate der Herkunftsländer. Das Volksschulamt kann auch Kurse anderer Trägerschaften anerkennen.[^8]
+<sup>2</sup> Träger der Kurse sind die Botschaften oder Konsulate der Herkunftsländer. Das Volksschulamt kann auch Kurse anderer Trägerschaften anerkennen.[^9]
 
 <sup>3</sup> Kurse werden anerkannt, wenn sie dem vom Bildungsrat erlassenen Rahmenlehrplan entsprechen, politisch und konfessionell neutral und nicht gewinnorientiert sind. Die Kurse umfassen höchstens vier, auf der Kindergartenstufe und in der 1. Klasse der Primarstufe höchstens zwei Lektionen pro Woche.
 
@@ -162,15 +162,15 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 - a. stellen wenn möglich geeignete Räumlichkeiten unentgeltlich zur Verfügung,
 - b. dispensieren die Schülerinnen und Schüler während höchstens zwei Lektionen pro Woche vom ordentlichen Unterricht, falls die Kurse während der Unterrichtszeit stattfinden,
-- c. [^8] melden dem Volksschulamt Missstände bei der Durchführung der Kurse.
+- c. [^9] melden dem Volksschulamt Missstände bei der Durchführung der Kurse.
 
 <sup>3</sup> Die Kursnoten werden ins Zeugnis eingetragen.
 
-<sup>4</sup> Das Volksschulamt regelt das Anmeldeverfahren. Im Übrigen sind Organisation und Durchführung der Kurse Sache der Trägerschaft, insbesondere die Finanzierung sowie die Auswahl, Anstellung und Beaufsichtigung der Lehrpersonen.[^8]
+<sup>4</sup> Das Volksschulamt regelt das Anmeldeverfahren. Im Übrigen sind Organisation und Durchführung der Kurse Sache der Trägerschaft, insbesondere die Finanzierung sowie die Auswahl, Anstellung und Beaufsichtigung der Lehrpersonen.[^9]
 
 ### E. Unterstützende Dienste
 
-###### § 15[^9] Schulpsychologische Dienste (§ 19 VSG)
+###### § 15[^10] Schulpsychologische Dienste (§ 19 VSG)
 
 <sup>1</sup> Ein schulpsychologischer Dienst umfasst in der Regel mindestens drei Vollzeitstellen.
 
@@ -178,7 +178,7 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 <sup>3</sup> Die Gemeinden können den schulpsychologischen Diensten weitere Aufgaben übertragen.
 
-###### § 16[^9] Schulärztlicher Dienst (§ 20 VSG)
+###### § 16[^10] Schulärztlicher Dienst (§ 20 VSG)
 
 <sup>1</sup> Der schulärztliche Dienst des Kantons Zürich berät und unterstützt die Gemeinden und die Schulärztinnen und Schulärzte. Er erlässt nach Anhören der betroffenen Organisationen verbindliche Richtlinien.
 
@@ -188,13 +188,13 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 <sup>4</sup> Die Schulärztin oder der Schularzt untersucht auf Gesuch der Schule bei konkretem Verdacht auf Kindesmisshandlung Schülerinnen oder Schüler. Die Zustimmung der Eltern ist nicht nötig.
 
-###### § 17[^9] Schulärztliche Untersuchungen – a. Grundsatz
+###### § 17[^10] Schulärztliche Untersuchungen – a. Grundsatz
 
 <sup>1</sup> Die Schülerinnen und Schüler werden auf der Kindergartenstufe, in der 5. Klasse der Primarstufe und auf der Sekundarstufe schulärztlich untersucht. Auf der Kindergartenstufe erfolgen die Untersuchungen in der Regel durch Privatärztinnen und Privatärzte.
 
 <sup>2</sup> Die Gemeinden stellen die Durchführung der schulärztlichen Untersuchungen sicher.
 
-###### § 17a[^10] b. Inhalt
+###### § 17a[^11] b. Inhalt
 
 <sup>1</sup> Bei den schulärztlichen Untersuchungen werden erhoben:
 
@@ -216,15 +216,15 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 <sup>4</sup> Die Schulärztinnen und Schulärzte sowie die Privatärztinnen und Privatärzte sind für die sichere Aufbewahrung der Untersuchungskarten zuständig.
 
-###### § 17c[^10] d. Kosten
+###### § 17c[^11] d. Kosten
 
-<sup>1</sup> Auf der Kindergartenstufe erfolgt die Abrechnung gemäss der Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung[^11].
+<sup>1</sup> Auf der Kindergartenstufe erfolgt die Abrechnung gemäss der Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung[^12].
 
 <sup>2</sup> Die Gemeinden tragen die Kosten für die Untersuchungen der Schulärztinnen und Schulärzte auf der Primarstufe und auf der Sekundarstufe.
 
 <sup>3</sup> Lassen die Eltern die Untersuchung auf der Primar- oder Sekundarstufe bei einer Privatärztin oder einem Privatarzt durchführen, tragen sie die Kosten.
 
-###### § 18[^9] Impfen
+###### § 18[^10] Impfen
 
 <sup>1</sup> Die Schulärztinnen und Schulärzte beraten die Schülerinnen und Schüler und ihre Eltern in Impffragen.
 
@@ -234,7 +234,7 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 - a. Basisimpfungen gemäss dem Nationalen Impfplan des Bundesamtes für Gesundheit und der Eidgenössischen Kommission für Impffragen,
 - b. FSME-Impfung (Frühsommer-Meningoenzephalitis, Zeckenenzephalitis),
-- c. Impfungen gemäss § 6 der Vollzugsverordnung zur eidgenössischen Epidemiengesetzgebung vom 19. März 1975[^12].
+- c. Impfungen gemäss § 6 der Vollzugsverordnung zur eidgenössischen Epidemiengesetzgebung vom 19. März 1975[^13].
 
 <sup>4</sup> Die Kosten für die Impfungen gemäss Abs. 3 werden über den Kanton mit den Krankenkassen abgerechnet.
 
@@ -264,7 +264,7 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 ### B. Organisation
 
-###### § 21[^13] Klassengrösse (§ 26 Abs. 1 VSG)
+###### § 21[^14] Klassengrösse (§ 26 Abs. 1 VSG)
 
 <sup>1</sup> In der Regel dürfen folgende Klassengrössen nicht überschritten werden:
 
@@ -279,7 +279,7 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 <sup>2</sup> Auf der Sekundarstufe verringert sich die Schülerzahl bei mehrklassigen Klassen um zwei. Bei kombinierten Klassen gilt der tiefste Wert.
 
-###### § 22[^13] Überschreitung der Klassengrösse
+###### § 22[^14] Überschreitung der Klassengrösse
 
 <sup>1</sup> Werden die Schülerzahlen gemäss § 21 voraussichtlich während längerer Zeit um mehr als drei Schülerinnen und Schüler überschritten, richtet die Schulpflege im Rahmen des Stellenplans zusätzliche Lektionen für Halbklassenunterricht oder Teamteaching ein oder teilt die Klasse.
 
@@ -297,29 +297,29 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 <sup>2</sup> Wird der Schulbetrieb bei Kurs- und Projektwochen oder aus anderem Anlass durch Personen ohne Lehrerausbildung unterstützt, liegt die Verantwortung bei der Klassenlehrperson und bei klassenübergreifendem Einsatz bei der Schulleitung.
 
-###### § 25[^13] Zusammensetzung der Klassen
+###### § 25[^14] Zusammensetzung der Klassen
 
 <sup>1</sup> Bei der Zuteilung der Schülerinnen und Schüler zu den Schulen und Klassen ist auf die Länge und Gefährlichkeit des Schulwegs und auf eine ausgewogene Zusammensetzung zu achten. Berücksichtigt werden insbesondere die Leistungsfähigkeit und die soziale und sprachliche Herkunft der Schülerinnen und Schüler sowie die Verteilung der Geschlechter.
 
 <sup>2</sup> Schülerinnen und Schüler sind grundsätzlich in der zugeteilten Klasse zu unterrichten. Aus pädagogischen Gründen können in einzelnen Unterrichtsteilen nach Geschlechtern getrennte oder nach Interessen der Schülerinnen und Schüler zusammengesetzte Lerngruppen gebildet werden.
 
-###### § 26[^13] Stundenplan (§ 27 Abs. 2 VSG)
+###### § 26[^14] Stundenplan (§ 27 Abs. 2 VSG)
 
 <sup>1</sup> Der Unterricht und die Schulfächer sind für die Schülerinnen und Schüler ausgewogen auf die Schultage zu verteilen.
 
 <sup>2</sup> Der Stundenplan gilt in der Regel für ein Schuljahr und nennt Ort und Zeit von Unterricht und Betreuung. Halbe Lektionen sind nicht zulässig.
 
-<sup>3</sup> Die Blockzeiten dauern grundsätzlich von 8 bis 12 Uhr. Sofern es die Organisation einer Schule erfordert, kann die Schulpflege die Blockzeiten um höchstens 20 Minuten pro Vormittag verkürzen. Grössere Abweichungen für besondere Schulanlässe bleiben vorbehalten.[^14]
+<sup>3</sup> Die Blockzeiten dauern grundsätzlich von 8 bis 12 Uhr. Sofern es die Organisation einer Schule erfordert, kann die Schulpflege die Blockzeiten um höchstens 20 Minuten pro Vormittag verkürzen. Grössere Abweichungen für besondere Schulanlässe bleiben vorbehalten.[^15]
 
 <sup>4</sup> Kann eine Lehrperson den Unterricht nicht erteilen, ist eine Stellvertretung zu organisieren oder eine anderweitige Betreuung zu gewährleisten.
 
-###### § 27[^15]
+###### § 27[^16]
 
 ###### § 28 Absenzen (§ 28 VSG)
 
 <sup>1</sup> Bleibt eine Schülerin oder ein Schüler wegen Krankheit oder aus anderen unvorhersehbaren Gründen dem Unterricht ganz oder teilweise fern, benachrichtigen die Eltern unverzüglich die Schule.
 
-<sup>2</sup> Bei vorhersehbaren Absenzen ersuchen die Eltern rechtzeitig um Dispensation. Dauert die Absenz mehr als zwölf Schulwochen, ist die Schülerin oder der Schüler von der Schule abzumelden.[^16]
+<sup>2</sup> Bei vorhersehbaren Absenzen ersuchen die Eltern rechtzeitig um Dispensation. Dauert die Absenz mehr als zwölf Schulwochen, ist die Schülerin oder der Schüler von der Schule abzumelden.[^17]
 
 ###### § 29 Dispensation (§ 28 VSG) – a. für einen bestimmten Zeitraum
 
@@ -334,9 +334,9 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 - e. aussergewöhnlicher Förderbedarf von besonderen künstlerischen und sportlichen Begabungen,
 - f. Schnupperlehren und ähnliche Anlässe für die Berufsvorbereitung.
 
-<sup>3</sup> ...[^17]
+<sup>3</sup> ...[^18]
 
-###### § 29a[^18] b. für bestimmte Fächer
+###### § 29a[^19] b. für bestimmte Fächer
 
 <sup>1</sup> Die Gemeinden können Schülerinnen und Schüler ausnahmsweise vorübergehend oder dauernd von bestimmten Fächern oder Teilen davon dispensieren.
 
@@ -344,7 +344,7 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 <sup>3</sup> Eine Dispensation setzt eine Gesamtbeurteilung im Sinne von § 33 Abs. 2 und 3 voraus.
 
-###### § 30[^13] Jokertage
+###### § 30[^14] Jokertage
 
 <sup>1</sup> Die Schülerinnen und Schüler können dem Unterricht während zweier Tage pro Schuljahr ohne Vorliegen von Dispensationsgründen fernbleiben (Jokertage).
 
@@ -371,9 +371,9 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 <sup>3</sup> In die Schulferien fallende Feiertage werden nicht kompensiert.
 
-### C. Tagesstrukturen[^19]
+### C. Tagesstrukturen[^20]
 
-###### § 32a[^19] Angebot (§ 30 a VSG)
+###### § 32a[^20] Angebot (§ 30 a VSG)
 
 <sup>1</sup> Die Gemeinden stellen in der Zeit zwischen 7.30 Uhr und 18 Uhr Tagesstrukturen zur Verfügung, die dem tatsächlichen Bedarf entsprechen.
 
@@ -383,24 +383,24 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 <sup>4</sup> Die Elternbeiträge für alle Leistungen im Zusammenhang mit Tagesstrukturen dürfen höchstens kostendeckend sein.
 
-###### § 32b[^19] Betreuungsschlüssel (§ 30 e VSG) – a. Anwendbarkeit
+###### § 32b[^20] Betreuungsschlüssel (§ 30 e VSG) – a. Anwendbarkeit
 
 <sup>1</sup> Der Betreuungsschlüssel gemäss § 30 e VSG gilt für Tagesstrukturen auf der Kindergarten- und Primarstufe, welche die Zeit nach den Blockzeiten abdecken.
 
 <sup>2</sup> Für private Tagesstrukturen und von Gemeinden geführte Tagesstrukturen, die nicht Teil einer Tagesschule sind, gilt der Betreuungsschlüssel gemäss § 30 e VSG nur, wenn eine Betreuung im Umfang von § 30 c Abs. 2 und 3 VSG angeboten wird. Für die Berechnung des Umfangs werden nur die Angebote nach den Blockzeiten berücksichtigt.
 
-###### § 32c[^19] b. besondere Betreuungsansprüche
+###### § 32c[^20] b. besondere Betreuungsansprüche
 
 Als Kinder mit besonderen Betreuungsansprüchen gemäss § 30 e Abs. 1 VSG gelten insbesondere Kinder der Kindergartenstufe.
 
-###### § 32d[^19] c. grössere Gruppen
+###### § 32d[^20] c. grössere Gruppen
 
 Wird von den Gruppengrössen abgewichen,
 
 - a. ist zu gewährleisten, dass die Schülerinnen und Schüler ihrem Entwicklungsstand entsprechend betreut werden und sich jederzeit an ihnen vertraute Betreuungspersonen wenden können,
 - b. ist den Bedürfnissen der betreuten Kinder nach Zugehörigkeit, Orientierung und Ruhe sowie ihren unterschiedlichen Interessen mit besonderen Massnahmen Rechnung zu tragen.
 
-###### § 32e[^19] d. Tagesschulen
+###### § 32e[^20] d. Tagesschulen
 
 <sup>1</sup> Tagesschulen können bei den folgenden Angeboten von den Vorgaben gemäss § 30 e Abs. 2 VSG abweichen:
 
@@ -410,7 +410,7 @@ Wird von den Gruppengrössen abgewichen,
 
 <sup>2</sup> Sie können unabhängig vom Angebot die alleinige Betreuung einer Klasse einer Lehrperson übertragen, die diese Klasse regelmässig unterrichtet.
 
-###### § 32f[^19] Berufsausbildung (§ 30 e Abs. 2 VSG)
+###### § 32f[^20] Berufsausbildung (§ 30 e Abs. 2 VSG)
 
 <sup>1</sup> Als ausgebildete Betreuungspersonen gelten Personen mit einem der folgenden inländischen Ausbildungsabschlüsse:
 
@@ -431,7 +431,7 @@ Wird von den Gruppengrössen abgewichen,
 
 <sup>4</sup> Ausländische Ausbildungen müssen von der zuständigen eidgenössischen oder kantonalen Stelle als gleichwertig anerkannt sein. Die in Deutschland abgeschlossene Ausbildung als staatlich anerkannte Erzieherin bzw. staatlich anerkannter Erzieher gilt als gleichwertig.
 
-###### § 32g[^19] Bewilligungspflichtige Kinderhorte (§§ 30 c und 30 d VSG) – a. Bewilligung
+###### § 32g[^20] Bewilligungspflichtige Kinderhorte (§§ 30 c und 30 d VSG) – a. Bewilligung
 
 <sup>1</sup> Die Trägerschaft reicht mit dem Bewilligungsgesuch ein:
 
@@ -454,7 +454,7 @@ Wird von den Gruppengrössen abgewichen,
 
 <sup>5</sup> Sind die Bewilligungsvoraussetzungen nicht mehr erfüllt, wird die Bewilligung in der Regel auf Ende des Schuljahres entzogen. In dringenden Fällen ist ein sofortiger Entzug möglich.
 
-###### § 32h[^19] b. pädagogisches Konzept
+###### § 32h[^20] b. pädagogisches Konzept
 
 Die Trägerschaft erlässt ein pädagogisches Konzept. Dieses enthält insbesondere
 
@@ -464,7 +464,7 @@ Die Trägerschaft erlässt ein pädagogisches Konzept. Dieses enthält insbesond
 - d. die Zusammenarbeit mit den Eltern und der Schule,
 - e. allfällige Massnahmen gemäss § 32 d.
 
-###### § 32i[^19] c. Organisation
+###### § 32i[^20] c. Organisation
 
 Die Unterlagen zur Organisation enthalten insbesondere
 
@@ -476,7 +476,7 @@ Angaben
 - d. zu den Aufnahme- und Abmeldemodalitäten,
 - e. zur Höhe der Elternbeiträge.
 
-###### § 32j[^19] d. Personal
+###### § 32j[^20] d. Personal
 
 <sup>1</sup> Die Trägerschaft belegt, dass
 
@@ -486,7 +486,7 @@ Angaben
 
 <sup>2</sup> Die Leitung des Kinderhortes verfügt über eine Ausbildung gemäss § 32 f und über die erforderlichen Fähigkeiten in der Personalführung.
 
-###### § 32k[^19] e. Örtlichkeiten und Ausstattung
+###### § 32k[^20] e. Örtlichkeiten und Ausstattung
 
 <sup>1</sup> Der Kinderhort verfügt in der Regel über mindestens zwei flexibel nutzbare, gut überschaubare Aufenthaltsräume mit ausreichend Tageslicht. Zusätzlich stehen die erforderlichen Nebenräume zur Verfügung.
 
@@ -496,7 +496,7 @@ Angaben
 
 <sup>4</sup> In unmittelbarer Nähe sind angemessene Spielmöglichkeiten im Freien und Sportmöglichkeiten vorhanden.
 
-###### § 32l[^19] f. Sicherheit
+###### § 32l[^20] f. Sicherheit
 
 <sup>1</sup> Die Trägerschaft erlässt ein Sicherheitskonzept. Dieses enthält insbesondere
 
@@ -506,7 +506,7 @@ Angaben
 
 <sup>2</sup> Sie belegt darin die Abnahme durch die Bau- und Feuerpolizei und die Anmeldung beim Lebensmittelinspektorat.
 
-###### § 32m[^19] g. Finanzen und Versicherung
+###### § 32m[^20] g. Finanzen und Versicherung
 
 <sup>1</sup> Die Trägerschaft reicht mit dem erstmaligen Bewilligungsgesuch einen Finanzplan für die ersten drei Betriebsjahre des Kinderhortes ein.
 
@@ -514,7 +514,7 @@ Angaben
 
 <sup>3</sup> Für den Betrieb des Kinderhortes besteht eine angemessene Versicherung.
 
-### D.[^14] Beurteilung und Promotion
+### D.[^15] Beurteilung und Promotion
 
 ###### § 33 Schullaufbahnentscheide (§ 32 VSG)
 
@@ -600,30 +600,30 @@ Ist aufgrund der Leistung und des Entwicklungsstandes einer Schülerin oder eine
 
 ###### § 44 Schulpflege (§ 42 VSG)
 
-<sup>1</sup> . . .[^20]
+<sup>1</sup> . . .[^21]
 
 <sup>2</sup> Die Schulpflege kann die Vorbereitung ihrer Geschäfte einer Schulleitung oder mehreren Schulleitungen gemeinsam, der Schulverwaltung, der Leitung Bildung oder einer anderen von ihr angestellten Person übertragen.[^4]
 
-###### § 45[^20]
+###### § 45[^21]
 
 ###### § 46 Schulkonferenz (§ 45 VSG)
 
-<sup>1</sup> Der Schulkonferenz gehören die Schulleitung und alle Lehrpersonen mit einem Beschäftigungsgrad von wenigstens 35% an der entsprechenden Schule an.[^21]
+<sup>1</sup> Der Schulkonferenz gehören die Schulleitung und alle Lehrpersonen mit einem Beschäftigungsgrad von wenigstens 35% an der entsprechenden Schule an.[^22]
 
 <sup>2</sup> Die Schulpflege regelt die Teilnahme und das Stimmrecht weiterer Mitarbeiterinnen und Mitarbeiter an den Sitzungen der Schulkonferenz.
 
-## 4. Abschnitt: Qualitätssicherung[^13]
+## 4. Abschnitt: Qualitätssicherung[^14]
 
-###### § 47[^13] Instrumente
+###### § 47[^14] Instrumente
 
 Die Qualitätssicherung erfolgt über
 
-- a. die Erhebung von Bildungsdaten an der Volksschule gemäss § 6 des Bildungsgesetzes[^22] vom 1. Juli 2002,
+- a. die Erhebung von Bildungsdaten an der Volksschule gemäss § 6 des Bildungsgesetzes[^23] vom 1. Juli 2002,
 - b. die schulinterne Qualitätssicherung,
 - c. die externe Beurteilung durch die Fachstelle für Schulbeurteilung,
-- d. die Mitarbeiterbeurteilungen gemäss der Lehrerpersonalgesetzgebung[^23][^24].
+- d. die Mitarbeiterbeurteilungen gemäss der Lehrerpersonalgesetzgebung[^24][^25].
 
-###### § 48[^13] Schulinterne Qualitätssicherung
+###### § 48[^14] Schulinterne Qualitätssicherung
 
 <sup>1</sup> Zu Beginn oder vor Ende eines Schuljahres überprüft die Schule, ob die vorgängige Jahresplanung eingehalten worden ist.
 
@@ -633,7 +633,7 @@ Die Qualitätssicherung erfolgt über
 
 <sup>4</sup> Der Bildungsrat regelt die Einzelheiten.
 
-###### § 49[^13] Externe Beurteilung (§ 48 VSG) – a. Inhalt und Verfahren
+###### § 49[^14] Externe Beurteilung (§ 48 VSG) – a. Inhalt und Verfahren
 
 <sup>1</sup> Die Schule erstellt als Grundlage für die externe Schulbeurteilung einen Bericht. Dieser umfasst Informationen und Dokumente zur Situation, zur Organisation, zu den pädagogischen Schwerpunkten sowie zur Planung und enthält eine Selbstbeurteilung der Schule.
 
@@ -648,27 +648,27 @@ Die Qualitätssicherung erfolgt über
 
 <sup>4</sup> Der Bildungsrat regelt das Weitere zum Inhalt und das Verfahren der externen Beurteilung.
 
-###### § 50[^13] b. Beurteilungsteam
+###### § 50[^14] b. Beurteilungsteam
 
 <sup>1</sup> Die Schulen werden von zwei oder drei Mitgliedern der Fachstelle für Schulbeurteilung beurteilt.
 
 <sup>2</sup> Die Beurteilungsteams werden so zusammengesetzt, dass die für die Beurteilung notwendigen Qualifikationen wie Erfahrung im Schulbereich, theoretisch-wissenschaftliche Kenntnisse und Evaluationserfahrung angemessen vertreten sind.
 
-###### § 51[^25] c. Berichterstattung
+###### § 51[^26] c. Berichterstattung
 
 <sup>1</sup> Die Fachstelle erstellt einen Bericht über die Ergebnisse der Schulbeurteilung. Dieser wird der Schule und der Schulpflege zugestellt.
 
 <sup>2</sup> Die Schule und die Schulpflege können zum Beurteilungsbericht zuhanden der Fachstelle schriftlich Stellung nehmen. Die Stellungnahmen sind Bestandteil des Beurteilungsberichts.
 
-###### § 52[^13] d. Wesentliche Qualitätsmängel
+###### § 52[^14] d. Wesentliche Qualitätsmängel
 
 Stellt die Fachstelle wesentliche Qualitätsmängel fest, informiert die Schulpflege die Fachstelle innert vier Monaten nach Erhalt des Beurteilungsberichts über die ergriffenen Massnahmen.
 
-###### § 53[^13] e. Zusammenarbeit mit der Fachstelle
+###### § 53[^14] e. Zusammenarbeit mit der Fachstelle
 
 <sup>1</sup> Lehrpersonen, Schulleitung und Schulpflege arbeiten mit der Fachstelle für Schulbeurteilung zusammen. Sie halten sich insbesondere für Gespräche zur Verfügung und gewähren dem Beurteilungsteam die für die Beurteilung erforderliche Akteneinsicht.
 
-<sup>2</sup> Die Schulleitung organisiert den für die Beurteilung erforderlichen Einbezug der Eltern, Schülerinnen und Schülern und weiterer Personen. Sie wird dabei von der Fachstelle unterstützt.[^25]
+<sup>2</sup> Die Schulleitung organisiert den für die Beurteilung erforderlichen Einbezug der Eltern, Schülerinnen und Schülern und weiterer Personen. Sie wird dabei von der Fachstelle unterstützt.[^26]
 
 ## 5. Abschnitt: Stellung der Schülerinnen und Schüler sowie der Eltern
 
@@ -773,25 +773,25 @@ Stehen mitwirkungspflichtige Beschlüsse oder wichtige Informationen an oder kö
 
 <sup>2</sup> Die Verantwortung für die Schülerinnen und Schüler auf dem Schulweg liegt bei den Eltern.
 
-# 3. Teil: Privatschulen und Privatunterricht[^13]
+# 3. Teil: Privatschulen und Privatunterricht[^14]
 
-###### § 67[^13] Privatschulen (§ 68 VSG) – a. Gleichwertigkeit
+###### § 67[^14] Privatschulen (§ 68 VSG) – a. Gleichwertigkeit
 
 <sup>1</sup> Die Privatschulen gewährleisten, dass die Schülerinnen und Schüler in ihrer Leistung, Persönlichkeitsbildung sowie körperlichen und seelischen Entwicklung in einer Weise gefördert werden, die mit der Volksschulbildung vergleichbar ist.
 
 <sup>2</sup> Privatschulen orientieren sich an den Grundsätzen gemäss § 2 VSG und am Lehrplan. Sie können im Rahmen von § 68 Abs. 3 VSG Schwerpunkte setzen, insbesondere inhaltlicher, pädagogischer, weltanschaulicher, religiöser oder konfessioneller Art.
 
-###### § 68[^13] b. Bewilligungspflicht
+###### § 68[^14] b. Bewilligungspflicht
 
 <sup>1</sup> Der Bewilligungspflicht unterliegen alle Formen der privaten Schulung, die nicht als Privatunterricht gelten.
 
-<sup>2</sup> Das Volksschulamt erteilt die Bewilligung, wenn[^8]
+<sup>2</sup> Das Volksschulamt erteilt die Bewilligung, wenn[^9]
 
 - a. die Privatschule die Grundsätze gemäss § 68 VSG einhält,
 - b. die Lehrpersonen für ihre Tätigkeit genügend ausgebildet sind,
 - c. für die Erteilung des Unterrichtes geeignete Räumlichkeiten samt Nebeneinrichtungen zur Verfügung stehen.
 
-###### § 69[^13] c. Auflagen, Befristung, Entzug
+###### § 69[^14] c. Auflagen, Befristung, Entzug
 
 <sup>1</sup> Mit der Bewilligung können Auflagen verbunden werden, insbesondere in Bezug auf die Lektionentafel, die Lehrpersonen und die Räumlichkeiten.
 
@@ -799,7 +799,7 @@ Stehen mitwirkungspflichtige Beschlüsse oder wichtige Informationen an oder kö
 
 <sup>3</sup> Sind die Bewilligungsvoraussetzungen nicht mehr gegeben, kann die Bewilligung auf Ende eines Schuljahres, in wichtigen Fällen jederzeit, entzogen werden.
 
-###### § 70[^8] d. Offenlegungspflicht
+###### § 70[^9] d. Offenlegungspflicht
 
 <sup>1</sup> Die Privatschulen geben dem Volksschulamt bekannt:
 
@@ -811,11 +811,11 @@ Stehen mitwirkungspflichtige Beschlüsse oder wichtige Informationen an oder kö
 
 <sup>3</sup> Das Volksschulamt führt über die Angaben gemäss Abs. 1 lit. c ein öffentliches Register. Es kann überdies die Schule verpflichten, diese Angaben in geeigneter Weise zu veröffentlichen, insbesondere in Werbe- und Informationsbroschüren zu erwähnen.
 
-###### § 71[^13] e. Meldepflicht
+###### § 71[^14] e. Meldepflicht
 
 Nimmt eine Privatschule Schülerinnen und Schüler auf oder entlässt sie solche, melden die zuständigen Organe der Trägerschaft der Schule dies der Schulpflege des Wohnorts der betreffenden Schülerinnen und Schüler.
 
-###### § 72[^8] f. Aufsicht (§ 70 VSG)
+###### § 72[^9] f. Aufsicht (§ 70 VSG)
 
 <sup>1</sup> Die Aufsicht durch das Volksschulamt erfolgt mittels Berichterstattung oder mittels Schulbesuchen. Die Schulen sind verpflichtet, dem Volksschulamt Einsicht in die Unterlagen zu gewähren.
 
@@ -825,17 +825,17 @@ Nimmt eine Privatschule Schülerinnen und Schüler auf oder entlässt sie solche
 
 ###### § 73 Privatunterricht (§ 69 VSG) – a. Im Allgemeinen
 
-<sup>1</sup> Die Eltern reichen dem Volksschulamt und der Schulpflege des Schulortes gemäss § 8 vor der Aufnahme des Unterrichts ein Unterrichtsprogramm ein. Dieses enthält insbesondere Angaben über die Schulungsräume, den Unterrichtsinhalt und dessen Verteilung auf den Stundenplan. Das Volksschulamt kann Auflagen machen oder Weisungen erteilen.[^8]
+<sup>1</sup> Die Eltern reichen dem Volksschulamt und der Schulpflege des Schulortes gemäss § 8 vor der Aufnahme des Unterrichts ein Unterrichtsprogramm ein. Dieses enthält insbesondere Angaben über die Schulungsräume, den Unterrichtsinhalt und dessen Verteilung auf den Stundenplan. Das Volksschulamt kann Auflagen machen oder Weisungen erteilen.[^9]
 
 <sup>2</sup> Bei gleichzeitiger Unterrichtung von höchstens drei Schülerinnen oder Schülern müssen mindestens die Hälfte, bei vier und fünf Schülerinnen und Schülern mindestens zwei Drittel der im kantonalen Lehrplan vorgesehenen Lektionen erteilt werden.
 
 <sup>3</sup> Eine Schülerin oder ein Schüler darf während der Schulpflicht insgesamt nicht mehr als ein Jahr von Personen ohne abgeschlossene Lehrerausbildung unterrichtet werden.
 
-###### § 74[^13] b. Aufsicht
+###### § 74[^14] b. Aufsicht
 
 <sup>1</sup> Die Bildungsdirektion regelt die Aufsicht.
 
-<sup>2</sup> Bestehen Anzeichen dafür, dass im Privatunterricht die Lernziele nicht erreicht werden oder andere Missstände vorliegen, kann das Volksschulamt Auflagen machen oder die Erteilung des Privatunterrichtes untersagen.[^8]
+<sup>2</sup> Bestehen Anzeichen dafür, dass im Privatunterricht die Lernziele nicht erreicht werden oder andere Missstände vorliegen, kann das Volksschulamt Auflagen machen oder die Erteilung des Privatunterrichtes untersagen.[^9]
 
 # 4. Teil: Aufsicht, Rechtsschutz und Strafbestimmungen
 
@@ -851,7 +851,7 @@ Nimmt eine Privatschule Schülerinnen und Schüler auf oder entlässt sie solche
 
 ###### § 76[^6] Aufhebung bisherigen Rechts
 
-Die Verordnung über die Volksschule und die Vorschulstufe vom 31. März 1900[^26] wird auf den 17. August 2008 aufgehoben.
+Die Verordnung über die Volksschule und die Vorschulstufe vom 31. März 1900[^27] wird auf den 17. August 2008 aufgehoben.
 
 ###### § 77 Inkrafttreten
 
@@ -884,24 +884,25 @@ Die Gemeinden setzen §§ 32 b–32 f für die von ihnen geführten Kinderhorte 
 [^5]: Eingefügt durch RRB vom 5. Oktober 2011 (OS 66, 895; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
 [^6]: Inkrafttreten: 18. August 2008.
 [^7]: Fassung gemäss RRB vom 22. November 2017 (OS 73, 72; ABl 2017-12-01). In Kraft seit 1. August 2018.
-[^8]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 209; ABl 2012, 1053). In Kraft seit 1. August 2012.
-[^9]: Fassung gemäss RRB vom 4. März 2015 (OS 70, 117; ABl 2015-03-13). In Kraft seit 1. Juni 2015.
-[^10]: Eingefügt durch RRB vom 4. März 2015 (OS 70, 117; ABl 2015-03-13). In Kraft seit 1. Juni 2015.
-[^11]: SR 832.112.31.
-[^12]: LS 818.11.
-[^13]: Inkrafttreten: 20. August 2007.
-[^14]: Fassung gemäss RRB vom 12. Juni 2019 (OS 74, 343; ABl 2019-06-21). In Kraft seit 1. August 2019.
-[^15]: Aufgehoben durch RRB vom 12. Juni 2019 (OS 74, 343; ABl 2019-06-21). In Kraft seit 1. August 2019.
-[^16]: Fassung gemäss RRB vom 2. Dezember 2015 (OS 71, 90; ABl 2015-12-11). In Kraft seit 1. August 2016.
-[^17]: Aufgehoben durch RRB vom 2. Dezember 2015 (OS 71, 90; ABl 2015-12-11). In Kraft seit 1. August 2016.
-[^18]: Eingefügt durch RRB vom 2. Dezember 2015 (OS 71, 90; ABl 2015-12-11). In Kraft seit 1. August 2016.
-[^19]: Eingefügt durch RRB vom 12. Juni 2019 (OS 74, 343; ABl 2019-06-21). In Kraft seit 1. August 2019.
-[^20]: Aufgehoben durch RRB vom 21. Oktober 2020 (OS 75, 568; ABl 2020-10-30). In Kraft seit 1. Januar 2021.
-[^21]: Fassung gemäss RRB vom 18. März 2015 (OS 71, 77; ABl 2015-03-27). In Kraft seit 1. August 2017.
-[^22]: LS 410.1.
-[^23]: LS 412.31. Heute: Lehrpersonalgesetz.
-[^24]: LS 412.311. Heute: Lehrpersonalverordnung.
-[^25]: Fassung gemäss RRB vom 28. März 2012 (OS 67, 189; ABl 2012, 718). In Kraft seit 1. August 2012.
-[^26]: LS 412.111.
-[^27]: SR 210.
-[^28]: Eingefügt durch RRB vom 3. Dezember 2008 (OS 63, 629; ABl 2008, 2292). In Kraft seit 1. Januar 2009.
+[^8]: Fassung gemäss RRB vom 5. Oktober 2022 (OS 77, 557; ABl 2022-10-14). In Kraft seit 1. August 2023.
+[^9]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 209; ABl 2012, 1053). In Kraft seit 1. August 2012.
+[^10]: Fassung gemäss RRB vom 4. März 2015 (OS 70, 117; ABl 2015-03-13). In Kraft seit 1. Juni 2015.
+[^11]: Eingefügt durch RRB vom 4. März 2015 (OS 70, 117; ABl 2015-03-13). In Kraft seit 1. Juni 2015.
+[^12]: SR 832.112.31.
+[^13]: LS 818.11.
+[^14]: Inkrafttreten: 20. August 2007.
+[^15]: Fassung gemäss RRB vom 12. Juni 2019 (OS 74, 343; ABl 2019-06-21). In Kraft seit 1. August 2019.
+[^16]: Aufgehoben durch RRB vom 12. Juni 2019 (OS 74, 343; ABl 2019-06-21). In Kraft seit 1. August 2019.
+[^17]: Fassung gemäss RRB vom 2. Dezember 2015 (OS 71, 90; ABl 2015-12-11). In Kraft seit 1. August 2016.
+[^18]: Aufgehoben durch RRB vom 2. Dezember 2015 (OS 71, 90; ABl 2015-12-11). In Kraft seit 1. August 2016.
+[^19]: Eingefügt durch RRB vom 2. Dezember 2015 (OS 71, 90; ABl 2015-12-11). In Kraft seit 1. August 2016.
+[^20]: Eingefügt durch RRB vom 12. Juni 2019 (OS 74, 343; ABl 2019-06-21). In Kraft seit 1. August 2019.
+[^21]: Aufgehoben durch RRB vom 21. Oktober 2020 (OS 75, 568; ABl 2020-10-30). In Kraft seit 1. Januar 2021.
+[^22]: Fassung gemäss RRB vom 18. März 2015 (OS 71, 77; ABl 2015-03-27). In Kraft seit 1. August 2017.
+[^23]: LS 410.1.
+[^24]: LS 412.31. Heute: Lehrpersonalgesetz.
+[^25]: LS 412.311. Heute: Lehrpersonalverordnung.
+[^26]: Fassung gemäss RRB vom 28. März 2012 (OS 67, 189; ABl 2012, 718). In Kraft seit 1. August 2012.
+[^27]: LS 412.111.
+[^28]: SR 210.
+[^29]: Eingefügt durch RRB vom 3. Dezember 2008 (OS 63, 629; ABl 2008, 2292). In Kraft seit 1. Januar 2009.
