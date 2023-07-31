@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/646"
 title: "Ordonnance du 29 septembre 2017 sur l'échange international automatique des déclarations pays par pays des groupes d'entreprises multinationales (OEDPP)"
 short: "OEDPP"
 lang: "fr"
-version: "2020-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/646/20201201/fr/xml/fedlex-data-admin-ch-eli-cc-2017-646-20201201-fr-xml-2.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/646/20230801/fr/xml/fedlex-data-admin-ch-eli-cc-2017-646-20230801-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’échange international automatique des déclarations pays 
 
 (OEDPP)
 
-du 29 septembre 2017 (Etat le 1<sup>er</sup> décembre 2020)
+du 29 septembre 2017 (État le 1<sup>er</sup> août 2023)
 
 Le Conseil fédéral suisse,
 
@@ -59,7 +59,7 @@ La déclaration pays par pays contient, par État et territoire (juridiction fis
 
 ###### Art. 2[^2] Possibilités de choix (art. 3, al. 2, LEDPP)
 
-Si les instructions du 23 décembre 2019 de l’Organisation de coopération et de développement économiques (OCDE)[^3] donnent des possibilités de choix quant à la déclaration pays par pays, toute entité déclarante peut exploiter ces possibilités.
+Si les instructions du 7 octobre 2022 de l’Organisation de coopération et de développement économiques (OCDE)[^3] donnent des possibilités de choix quant à la déclaration pays par pays, toute entité déclarante peut exploiter ces possibilités.
 
 ###### Art. 3 Seuil au-dessus duquel une déclaration pays par pays doit être établie (art. 6 LEDPP)
 
@@ -136,6 +136,6 @@ Tableau 3
 | Veuillez ajouter dans cette rubrique les informations ou explications succinctes complémentaires qui vous semblent nécessaires ou qui faciliteraient la compréhension des informations obligatoires fournies dans la déclaration pays par pays. *[**Please include any further brief information or explanation you consider necessary or that would facilitate the understanding of the compulsory information provided in the Country-by-Country Report.]* |
 
 [^1]: RS 654.1
-[^2]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020, en vigueur depuis le 1er déc. 2020 (RO 2020 4809).
-[^3]: Les instructions de l’OCDE peuvent être consultées gratuitement sur le site Internet de l’AFC à l’adresse www.estv.admin.ch > Droit fiscal international > Informations spécialisées > Country-by-Country-Reporting CbCR > Publications > Documents de l’OCDE.
+[^2]: Nouvelle teneur selon le ch. I de l’O du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 350).
+[^3]: Les instructions de l’OCDE peuvent être consultées gratuitement sur le site Internet de l’AFC à l’adresse www.estv.admin.ch > Droit fiscal international > Country-by-Country-Reporting CbCR > Publications sur CbCR > OCDE > Instructions de l’OCDE relatives à la mise en œuvre de la déclaration pays par pays (texte original en français et anglais).
 [^4]: Veuillez préciser la nature des autres activités de l’entité constitutive dans les informations complémentaires du tableau 3.
