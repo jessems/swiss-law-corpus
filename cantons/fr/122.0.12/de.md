@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.12/versions/7689/show_as_json"
+version: "2023-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.12/versions/7820/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und 
 
 (ZDirV)
 
-vom 12.03.2002 (Fassung in Kraft getreten am 01.01.2023)
+vom 12.03.2002 (Fassung in Kraft getreten am 01.08.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -82,8 +82,9 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 - m) die Advokatur und das Notariat;
 - n) die Aufsicht über die Einrichtungen der beruflichen Vorsorge und die Stiftungen;
 - o) die Integration der Migrantinnen und Migranten und die Rassismusprävention;
-- p) die Entwicklungszusammenarbeit,
-- q) die Förderung und die Entwicklung des Sports, der Bewegung sowie die Massnahmen zur Förderung der Ausübung des Leistungssports,
+- p) die Entwicklungszusammenarbeit;
+- q) die Förderung und die Entwicklung des Sports, der Bewegung sowie die Massnahmen zur Förderung der Ausübung des Leistungssports;
+- r) die Informationssicherheit;
 
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 
@@ -310,6 +311,7 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 | 31.01.2022 | Art. 8 | Titel geändert | 01.02.2022 | 2022_009 |
 | 31.01.2022 | Art. 8 Abs. 1 | geändert | 01.02.2022 | 2022_009 |
 | 20.12.2022 | Art. 8 Abs. 1, h) | geändert | 01.01.2023 | 2022_147 |
+| 06.07.2023 | Art. 3 Abs. 1, r) | eingefügt | 01.08.2023 | 2023_062 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -341,6 +343,7 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 | Art. 3 | Titel geändert | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 3 Abs. 1 | geändert | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 3 Abs. 1, q) | eingefügt | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 3 Abs. 1, r) | eingefügt | 06.07.2023 | 01.08.2023 | 2023_062 |
 | Art. 4 | geändert | 10.12.2007 | 01.01.2008 | 2007_126 |
 | Art. 4 | geändert | 15.09.2009 | 01.01.2010 | 2009_102 |
 | Art. 4 Abs. 1, r) | eingefügt | 02.04.2019 | 01.04.2019 | 2019_023 |
