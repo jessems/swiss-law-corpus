@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "211.51"
 title: "Stipendienverordnung"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207814/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/238240/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14748"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 211.51
 
 Stipendienverordnung
-vom 13. Mai 2003 (Stand 1. August 2021)
+vom 13. Mai 2003 (Stand 1. August 2023)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -274,8 +274,8 @@ Art. 19
 
 b) Grundbetrag
 
-Der Grundbetrag beträgt für eine Person:.
-a) im Haushalt der Eltern: Fr. 8‘400.--;
+Der Grundbetrag beträgt für eine Person:*
+a)* im Haushalt der Eltern: Fr. 9'000.–;
 b)* im eigenen Haushalt: Fr. 20'000.–;
 c) im ehelichen Haushalt: Fr. 29‘000.--.
 1
@@ -303,7 +303,7 @@ wenn sie gerichtlich verfügt oder genehmigt sind.
 
 Art. 20a*
 
-2. schulisch organisierte berufliche Grundbildung privater Anbieter 13
+2. schulisch organisierte berufliche Grundbildung privater Anbieter13
 
 Der gesuchstellenden Person, die eine schulisch organisierte berufliche Grundbildung mit Beginn im Schuljahr 2020/2021 bei einem privaten Anbieter absolviert,
 wird je Ausbildungsjahr ein Zuschlag von Fr. 2'000.– angerechnet.
@@ -433,7 +433,7 @@ c) Abzüge
 Vom Reineinkommen der Eltern werden abgezogen:
 a) Fr. 6800.– für jedes unter ihrer elterlichen Sorge oder Obhut stehende Kind
 bis zum Abschluss der obligatorischen Schulzeit;
-b) je Fr. 6800.– bei getrennt lebenden Eltern.
+b)* je Fr. 8'000.– bei getrennt lebenden Eltern.
 1
 
 Art. 28
@@ -694,6 +694,14 @@ nGS 28–54 (sGS 211.53).
 11
 
 211.51
+Art. 46*
+
+Übergangsbestimmung des VII. Nachtrags vom 9. Mai 2023
+
+Bei Vollzugsbeginn dieses Nachtrags hängige Gesuche für Ausbildungsperioden
+nach dem 1. August 2023 werden nach neuem Recht beurteilt.
+1
+
 Übergangsbestimmung des II. Nachtrags vom 27. Mai 201418
 Für zusätzliche Lebenshaltungskosten kann bei der Bemessung der Stipendien in
 aussergewöhnlichen Fällen ein Zuschlag von höchstens 10 Prozent des Grundbetrages nach Art. 19 angerechnet werden, wenn bereits vor dem 1. August 2014 für
@@ -728,6 +736,8 @@ Art. 15, Abs. 1
 Art. 16, Abs. 1
 Art. 16, Abs. 1, a)
 Art. 16, Abs. 1, b)
+Art. 19, Abs. 1
+Art. 19, Abs. 1, a)
 Art. 19, Abs. 1, b)
 Art. 20a
 Art. 21
@@ -737,6 +747,7 @@ Art. 24, Abs. 3
 Art. 25, Abs. 1bis
 Art. 26, Abs. 2
 Art. 27
+Art. 27, Abs. 1, b)
 Art. 28a
 Art. 29, Abs. 2
 Art. 30, Abs. 1, a)
@@ -747,9 +758,6 @@ Art. 30a
 Art. 31, Abs. 1bis
 Art. 31, Abs. 1bis
 Art. 31, Abs. 2
-Art. 32a
-Art. 40
-Art. 44
 
 Änderungstyp
 Grunderlass
@@ -771,6 +779,8 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -779,6 +789,7 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -789,9 +800,6 @@ eingefügt
 eingefügt
 aufgehoben
 geändert
-eingefügt
-geändert
-eingefügt
 
 nGS-Fundstelle
 38–41
@@ -812,6 +820,8 @@ nGS-Fundstelle
 2019-039
 2019-039
 2019-039
+2023-035
+2023-035
 2019-039
 2020-059
 2014-047
@@ -821,6 +831,7 @@ nGS-Fundstelle
 2015-053
 2015-053
 42–63
+2023-035
 2021-048
 2021-048
 2015-053
@@ -831,9 +842,6 @@ nGS-Fundstelle
 2014-047
 2019-039
 2021-048
-2021-048
-42–101
-2015-053
 
 Erlassdatum
 13.05.2003
@@ -854,6 +862,8 @@ Erlassdatum
 04.06.2019
 04.06.2019
 04.06.2019
+09.05.2023
+09.05.2023
 04.06.2019
 30.06.2020
 27.05.2014
@@ -863,6 +873,7 @@ Erlassdatum
 28.04.2015
 28.04.2015
 09.01.2007
+09.05.2023
 01.06.2021
 01.06.2021
 28.04.2015
@@ -873,9 +884,6 @@ Erlassdatum
 27.05.2014
 04.06.2019
 01.06.2021
-01.06.2021
-30.10.2007
-28.04.2015
 
 Vollzugsbeginn
 01.08.2003
@@ -896,6 +904,8 @@ Vollzugsbeginn
 01.08.2019
 01.08.2019
 01.08.2019
+01.08.2023
+01.08.2023
 01.08.2019
 01.08.2020
 01.08.2014
@@ -905,6 +915,7 @@ Vollzugsbeginn
 01.08.2015
 01.08.2015
 keine Angabe
+01.08.2023
 01.08.2021
 01.08.2021
 01.08.2015
@@ -915,27 +926,122 @@ keine Angabe
 01.08.2014
 01.08.2019
 01.08.2021
-01.08.2021
-keine Angabe
-01.08.2015
 
 13
 
 211.51
 Bestimmung
+Art. 32a
+Art. 40
+Art. 44
 Art. 45
+Art. 46
+Anhang 1
 Anhang 1
 
-Änderungstyp nGS-Fundstelle
+Änderungstyp
 eingefügt
-2019-039
-Inhalt geändert 2014-047
+geändert
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
 
-Erlassdatum Vollzugsbeginn
+nGS-Fundstelle
+2021-048
+42–101
+2015-053
+2019-039
+2023-035
+2014-047
+2023-035
+
+Erlassdatum
+01.06.2021
+30.10.2007
+28.04.2015
 04.06.2019
-01.08.2019
+09.05.2023
 27.05.2014
+09.05.2023
+
+Vollzugsbeginn
+01.08.2021
+keine Angabe
+01.08.2015
+01.08.2019
+01.08.2023
 01.08.2014
+01.08.2023
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+Inhalt geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+
+nGS-Fundstelle
+38–41
+42–63
+42–101
+48–47
+2014-047
+2014-047
+2014-047
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2019-039
+2019-039
+2019-039
+2019-039
+2019-039
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -971,11 +1077,6 @@ Erlassdatum
 04.06.2019
 04.06.2019
 04.06.2019
-04.06.2019
-30.06.2020
-01.06.2021
-01.06.2021
-01.06.2021
 
 14
 
@@ -1012,11 +1113,6 @@ keine Angabe
 01.08.2019
 01.08.2019
 01.08.2019
-01.08.2019
-01.08.2020
-01.08.2021
-01.08.2021
-01.08.2021
 
 Bestimmung
 Erlass
@@ -1051,125 +1147,92 @@ Art. 16, Abs. 1, a)
 Art. 16, Abs. 1, b)
 Art. 19, Abs. 1, b)
 Art. 31, Abs. 1bis
+
+211.51
+Erlassdatum
+04.06.2019
+30.06.2020
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+09.05.2023
+
+Vollzugsbeginn
+01.08.2019
+01.08.2020
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+
+Bestimmung
 Art. 45
 Art. 20a
 Art. 5, Abs. 2
 Art. 6, Abs. 1
 Art. 6, Abs. 2
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-Inhalt geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-
-nGS-Fundstelle
-38–41
-42–63
-42–101
-48–47
-2014-047
-2014-047
-2014-047
-2015-053
-2015-053
-2015-053
-2015-053
-2015-053
-2015-053
-2015-053
-2015-053
-2015-053
-2015-053
-2015-053
-2015-053
-2015-053
-2015-053
-2015-053
-2015-053
-2015-053
-2015-053
-2015-053
-2015-053
-2019-039
-2019-039
-2019-039
-2019-039
-2019-039
-2019-039
-2020-059
-2021-048
-2021-048
-2021-048
-
-211.51
-Erlassdatum
-01.06.2021
-01.06.2021
-01.06.2021
-01.06.2021
-01.06.2021
-
-Vollzugsbeginn
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-
-Bestimmung
 Art. 28a
 Art. 29, Abs. 2
 Art. 30a
 Art. 31, Abs. 2
 Art. 32a
+Art. 19, Abs. 1
+Art. 19, Abs. 1, a)
+Art. 27, Abs. 1, b)
+Art. 46
+Anhang 1
 
 Änderungstyp
 eingefügt
+eingefügt
 geändert
+geändert
+aufgehoben
 eingefügt
 geändert
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+Inhalt geändert
 
 nGS-Fundstelle
+2019-039
+2020-059
 2021-048
 2021-048
 2021-048
 2021-048
 2021-048
+2021-048
+2021-048
+2021-048
+2023-035
+2023-035
+2023-035
+2023-035
+2023-035
 
 15
 
@@ -1179,253 +1242,238 @@ Elternbeitrag nach Art. 25 der Stipendienverordnung
 Reineinkommen
 Fr.
 
+50'500.–
+51'000.–
+51'500.–
+52'000.–
+52'500.–
+53'000.–
+53'500.–
+54'000.–
+54'500.–
+55'000.–
+55'500.–
+56'000.–
+56'500.–
+57'000.–
+57'500.–
+58'000.–
+58'500.–
+59'000.–
+59'500.–
+60'000.–
+60'500.–
+61'000.–
+61'500.–
+62'000.–
+62'500.–
+63'000.–
+63'500.–
+64'000.–
+64'500.–
+65'000.–
+65'500.–
+66'000.–
+66'500.–
+67'000.–
+67'500.–
+68'000.–
+68'500.–
+69'000.–
+1
+
 Elternbeitrag
 Fr.
+
+150.–
+300.–
+450.–
+600.–
+750.–
+900.–
+1'050.–
+1'200.–
+1'350.–
+1'500.–
+1'650.–
+1'800.–
+1'950.–
+2'100.–
+2'250.–
+2'400.–
+2'550.–
+2'700.–
+2'850.–
+3'000.–
+3'150.–
+3'300.–
+3'450.–
+3'600.–
+3'750.–
+3'900.–
+4'050.–
+4'200.–
+4'350.–
+4'500.–
+4'800.–
+5'100.–
+5'400.–
+5'700.–
+6'000.–
+6'300.–
+6'600.–
+6'900.–
 
 Reineinkommen
 Fr.
 
+75'500.–
+76'000.–
+76'500.–
+77'000.–
+77'500.–
+78'000.–
+78'500.–
+79'000.–
+79'500.–
+80'000.–
+80'500.–
+81'000.–
+81'500.–
+82'000.–
+82'500.–
+83'000.–
+83'500.–
+84'000.–
+84'500.–
+85'000.–
+85'500.–
+86'000.–
+86'500.–
+87'000.–
+87'500.–
+88'000.–
+88'500.–
+89'000.–
+89'500.–
+90'000.–
+90'500.–
+91'000.–
+91'500.–
+92'000.–
+92'500.–
+93'000.–
+93'500.–
+94'000.–
+
+Geändert durch VII. Nachtrag vom 9. Mai 2023, nGS 2023-035.
+
 Elternbeitrag
 Fr.
 
-47 000.–
-47 500.–
-48 000.–
-48 500.–
-49 000.–
-49 500.–
-50 000.–
-50 500.–
-51 000.–
-51 500.–
-52 000.–
-52 500.–
-53 000.–
-53 500.–
-54 000.–
-54 500.–
-55 000.–
-55 500.–
-56 000.–
-56 500.–
-57 000.–
-57 500.–
-58 000.–
-58 500.–
-59 000.–
-59 500.–
-60 000.–
-60 500.–
-61 000.–
-61 500.–
-62 000.–
-62 500.–
-63 000.–
-63 500.–
-64 000.–
-64 500.–
-65 000.–
-
-  150.–
-  300.–
-  450.–
-  600.–
-  750.–
-  900.–
-1 050.–
-1 200.–
-1 350.–
-1 500.–
-1 650.–
-1 800.–
-1 950.–
-2 100.–
-2 250.–
-2 400.–
-2 550.–
-2 700.–
-2 850.–
-3 000.–
-3 150.–
-3 300.–
-3 450.–
-3 600.–
-3 750.–
-3 900.–
-4 050.–
-4 200.–
-4 350.–
-4 500.–
-4 800.–
-5 100.–
-5 400.–
-5 700.–
-6 000.–
-6 300.–
-6 600.–
-
-65 500.–
-66 000.–
-66 500.–
-67 000.–
-67 500.–
-68 000.–
-68 500.–
-69 000.–
-69 500.–
-70 000.–
-70 500.–
-71 000.–
-71 500.–
-72 000.–
-72 500.–
-73 000.–
-73 500.–
-74 000.–
-74 500.–
-75 000.–
-75 500.–
-76 000.–
-76 500.–
-77 000.–
-77 500.–
-78 000.–
-78 500.–
-79 000.–
-79 500.–
-80 000.–
-80 500.–
-81 000.–
-81 500.–
-82 000.–
-82 500.–
-83 000.–
-83 500.–
-
-6 900.–
-7 200.–
-7 500.–
-7 800.–
-8 100.–
-8 400.–
-8 700.–
-9 000.–
-9 300.–
-9 600.–
-9 900.–
-10 200.–
-10 500.–
-10 800.–
-11 100.–
-11 400.–
-11 700.–
-12 000.–
-12 300.–
-12 600.–
-12 900.–
-13 200.–
-13 500.–
-13 800.–
-14 100.–
-14 400.–
-14 700.–
-15 000.–
-15 300.–
-15 600.–
-15 900.–
-16 200.–
-16 500.–
-16 800.–
-17 100.–
-17 400.–
-17 700.–
-
-1
-
-Geändert durch II. Nachtrag vom 27. Mai 2014.
+10'800.–
+11'100.–
+11'400.–
+11'700.–
+12'000.–
+12'300.–
+12'600.–
+12'900.–
+13'200.–
+13'500.–
+13'800.–
+14'100.–
+14'400.–
+14'700.–
+15'000.–
+15'300.–
+15'600.–
+15'900.–
+16'200.–
+16'500.–
+16'800.–
+17'100.–
+17'400.–
+17'700.–
+18'000.–
+18'300.–
+18'600.–
+18'900.–
+19'200.–
+19'500.–
+19'800.–
+20'100.–
+20'400.–
+20'700.–
+21'000.–
+21'300.–
+21'600.–
+21'900.–
 
 211.51
 Reineinkommen
 Fr.
 
+69'500.–
+70'000.–
+70'500.–
+71'000.–
+71'500.–
+72'000.–
+72'500.–
+73'000.–
+73'500.–
+74'000.–
+74'500.–
+75'000.–
+
 Elternbeitrag
 Fr.
+
+7'200.–
+7'500.–
+7'800.–
+8'100.–
+8'400.–
+8'700.–
+9'000.–
+9'300.–
+9'600.–
+9'900.–
+10'200.–
+10'500.–
 
 Reineinkommen
 Fr.
 
+94'500.–
+95'000.–
+95'500.–
+96'000.–
+96'500.–
+97'000.–
+97'500.–
+98'000.–
+98'500.–
+99'000.–
+99'500.–
+100'000.–
+
 Elternbeitrag
 Fr.
 
-84 000.–
-84 500.–
-85 000.–
-85 500.–
-86 000.–
-86 500.–
-87 000.–
-87 500.–
-88 000.–
-88 500.–
-89 000.–
-89 500.–
-90 000.–
-90 500.–
-91 000.–
-91 500.–
-92 000.–
+22'200.–
+22'500.–
+22'800.–
+23'100.–
+23'400.–
+23'700.–
+24'000.–
+24'300.–
+24'600.–
+24'900.–
+25'200.–
+25'500.–
 
-18 000.–
-18 300.–
-18 600.–
-18 900.–
-19 200.–
-19 500.–
-19 800.–
-20 100.–
-20 400.–
-20 700.–
-21 000.–
-21 300.–
-21 600.–
-21 900.–
-22 200.–
-22 500.–
-22 800.–
-
-92 500.–
-93 000.–
-93 500.–
-94 000.–
-94 500.–
-95 000.–
-95 500.–
-96 000.–
-96 500.–
-97 000.–
-97 500.–
-98 000.–
-98 500.–
-99 000.–
-99 500.–
-100 000.–
-
-23 100.–
-23 400.–
-23 700.–
-24 000.–
-24 300.–
-24 600.–
-24 900.–
-25 200.–
-25 500.–
-25 800.–
-26 100.–
-26 400.–
-26 700.–
-27 000.–
-27 300.–
-27 600.–
-
-Bei einem Reineinkommen von über Fr. 100 000.– erhöht sich der Elternbeitrag je
+Bei einem Reineinkommen von über Fr. 100'000.– erhöht sich der Elternbeitrag je
 zusätzlich Fr. 500.– Reineinkommen um Fr. 300.–.
