@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "418.110.0"
 title: "Arrêté relatif aux montants déterminants pour l'octroi d'aides à la formation"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213410/fr"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/232280/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10595"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ relatif aux montants déterminants pour l'octroi d'aides à la
 formation (ALAF)
 
 Etat au
-1er janvier 2022
+1er août 2023
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur les aides à la formation, du 19 février 20131);
@@ -79,23 +79,23 @@ FO 2013 No 27
 
 418.110.0
 Logement
-Art. 47) Les frais de logement nécessaire sont pris en compte à concurrence
-nécessaire (art. 40 d'un maximum de 6.000 francs annuel, charges comprises.
+Art. 47) Les frais de logement nécessaires sont pris en compte à concurrence
+nécessaire (art. 40 d’un maximum de 7’200 francs annuel, charges comprises.
 RLAF)
 Frais de repas
 (art. 42 RLAF)
 
-Art. 5 La participation aux frais de repas de midi s'élève à 10 francs par jour, à
-concurrence d'un maximum de:
-– 180 jours par an, pour les étudiants en formation en école;
-– 220 jours par an, pour les personnes suivant une formation en emploi
-(apprentis).
+Art. 58) La participation aux frais de repas de midi s’élève à 12 francs par jour,
+à concurrence d’un maximum de:
+- 180 jours par an, pour les étudiant-e-s en formation en école;
+- 220 jours par an, pour les personnes suivant une formation en emploi
+(apprenti-e-s).
 
-Maximum des frais Art. 68) Le forfait annuel maximal pouvant être retenu par l'office chargé des
+Maximum des frais Art. 69) Le forfait annuel maximal pouvant être retenu par l'office chargé des
 de formation (art. bourses d’études au titre des frais de formation est de 4’000 francs.
 44, al. 2 RLAF)
 
-Art. 79) 1Le présent arrêté entre en vigueur en même temps que le règlement
+Art. 710) 1Le présent arrêté entre en vigueur en même temps que le règlement
 d’application de la loi sur les aides à la formation et du décret sur le fonds pour
 l'encouragement des études et de la formation professionnelle. Il est publié dans
 la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
@@ -104,15 +104,15 @@ application.
 2
 
 7)
-8)
-9)
 
-2
-
-Teneur selon A du 2 juillet 2014 (FO 2014 N° 27) avec effet au 1 er juillet 2014
-Teneur selon A du 6 décembre 2021 (FO 2021 N° 49) avec effet au 1 er janvier 2022
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+Teneur selon A du 2 juillet 2014 (FO 2014 N° 27) avec effet au 1 er juillet 2014 et A du 21 juin
+2023 (FO 2023 N° 25) avec effet au 1er août 2023
+8) Teneur selon A du 21 juin 2023 (FO 2023 N° 25) avec effet au 1er août 2023
+9) Teneur selon A du 6 décembre 2021 (FO 2021 N° 49) avec effet au 1 er janvier 2022
+10) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
 départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
 immédiat.
+
+2
