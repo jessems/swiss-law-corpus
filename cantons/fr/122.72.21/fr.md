@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Verordnung über die Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.21/versions/7781/show_as_json"
+version: "2023-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.21/versions/7805/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative à la classification des fonctions du personnel de l'Etat
 
-du 29.11.2022 (version entrée en vigueur le 01.01.2023)
+du 29.11.2022 (version entrée en vigueur le 01.08.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -401,6 +401,7 @@ Arrête:
 | 2 30 290 | Chef/fe de brigade adjoint/e | 21 |  |
 | 2 30 410 | Chef/fe de brigade | 23–24 |  |
 | 2 30 430 | Officier/ière spécialisé/e | 24–26 |  |
+| 2 30 460 | Sous-chef/fe de commissariat | 24–25 |  |
 | 2 30 470 | Chef/fe de commissariat | 26–28 |  |
 | 2 30 490 | Chef/fe de corps adjoint/e | 29 |  |
 | 2 30 510 | Chef/fe de corps | 30–32 |  |
@@ -976,11 +977,15 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 29.11.2022 | Acte | acte de base | 01.01.2023 | 2022_122 |
+| 06.07.2023 | Art. A2-10 al. 1, Tableau, "2 30 460" | introduit | 01.08.2023 | 2023_066 |
+| 06.07.2023 | Art. A2-10 al. 1, Tableau, "2 30 470" / "Fonctions" | modifié | 01.08.2023 | 2023_066 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 29.11.2022 | 01.01.2023 | 2022_122 |
+| Art. A2-10 al. 1, Tableau, "2 30 460" | introduit | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. A2-10 al. 1, Tableau, "2 30 470" / "Fonctions" | modifié | 06.07.2023 | 01.08.2023 | 2023_066 |
 
 [^1]: Voir le règlement de la HES-SO//FR sur l'accès à la fonction de professeur‑e HES ordinaire pour le corps professoral de la Haute Ecole spécialisée de Suisse occidentale//Fribourg (HES-SO//FR).
