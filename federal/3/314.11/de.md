@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)"
 short: "OBV"
 lang: "de"
-version: "2023-04-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20230403/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20230403-de-xml-2.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20230801/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20230801-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordnungsbussenverordnung
 
 (OBV)
 
-vom 16. Januar 2019 (Stand am 3. April 2023)
+vom 16. Januar 2019 (Stand am 1. August 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -582,8 +582,8 @@ Anhang 2
 | 5001. Nichtmitführen der Waffentragbewilligung (Art. 34 Abs. 1 Bst. h WG) | [tab]20 |
 | 5002. Transportieren von Feuerwaffen, ohne Waffe und Munition zu trennen (Art. 34 Abs. 1 Bst. n WG) | [tab]300 |
 | VI. Nationalstrassenabgabegesetz vom 19. März 2010[^21] (NSAG) |  |
-| 6001. Benutzung einer abgabepflichtigen Nationalstrasse ohne die für die Abgabeperiode erforderliche Vignette (Art. 14 Abs. 1 i. V. m. Art. 7 und 8 NSAG) | [tab]200 |
-| 6002. Benutzung einer abgabepflichtigen Nationalstrasse mit einer für die Abgabeperiode erforderlichen Vignette, die nicht oder nicht an der vorgeschriebenen Stelle direkt am Fahrzeug aufgeklebt oder beschädigt ist (Art. 14 Abs. 1 i. V. m. Art. 7 und 8 NSAG) | [tab]200 |
+| 6001. Benützung einer Nationalstrasse erster oder zweiter Klasse ohne die für die Abgabeperiode erforderliche Vignette (Art. 14 Abs. 1 i. V. m. Art. 6*a*–7*a* und 8 NSAG). | 200 |
+| 6002. Benützung einer Nationalstrasse erster oder zweiten Klasse mit einer für die Abgabeperiode erforderlichen Klebevignette, die nicht oder nicht an der vorgeschriebenen Stelle direkt am Fahrzeug aufgeklebt ist oder die beschädigt ist (Art. 14 Abs. 1 i. V. m. Art. 6*a*, 7 und 8 NSAG). | 200 |
 | VII. Bundesgesetz vom 3. Oktober 1975[^22] über die Binnenschifffahrt (BSG) |  |
 | **1.****Administrative Bestimmungen** | [tab] |
 | 7100. Nichtmitführen der erforderlichen Ausweise oder Urkunden (Art. 45 und 46 BSG, Art. 8 BSV[^23], Art. 1.06 BSO[^24]) |  |

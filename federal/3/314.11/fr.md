@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordonnance du 16 janvier 2019 sur les amendes d'ordre (OAO)"
 short: "OAO"
 lang: "fr"
-version: "2023-04-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20230403/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20230403-fr-xml-2.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20230801/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20230801-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les amendes d’ordre
 
 (OAO)
 
-du 16 janvier 2019 (État le 3 avril 2023)
+du 16 janvier 2019 (État le 1<sup>er</sup> août 2023)
 
 Le Conseil fédéral suisse,
 
@@ -575,9 +575,9 @@ Annexe 2
 | **V.****Loi fédérale du 20 juin 1997 sur les armes (LArm)**[^20] |  |
 | 5001. Omettre de conserver sur soi le permis de port d’armes (art. 34, al. 1, let. h, LArm) | 20 |
 | 5002. Transporter une arme à feu sans avoir séparé l’arme des munitions (art. 34, al. 1, let. n, LArm) | 300 |
-| **VI.****Loi fédérale du 19 mars 2010 sur la vignette autoroutière (LVA)**[^21] |  |
-| 6001. Emprunter une route nationale soumise à redevance sans avoir acheté la vignette nécessaire pour la période de taxation (art. 14, al. 1, en rel. avec les art. 7 et 8 LVA) | 200 |
-| 6002. Emprunter une route nationale soumise à redevance sans avoir collé la vignette nécessaire pour la période de taxation directement sur le véhicule ou à l’emplacement prescrit ou en ayant collé une vignette endommagée (art. 14, al. 1, en rel. avec les art. 7 et 8 LVA) | 200 |
+| **VI.****Loi****fédérale****du 19 mars 2010 sur la vignette autoroutière (LVA)**[^21] |  |
+| 6001. Emprunter une route nationale I ou II sans avoir acheté la vignette nécessaire pour la période de taxation (art. 14, al. 1, en rel. avec les art. 6*a* à 7*a* et 8 LVA) | 200 |
+| 6002. Emprunter une route nationale I ou II sans avoir collé la vignette nécessaire pour la période de taxation directement sur le véhicule ou à l’emplacement prescrit ou en ayant collé une vignette endommagée (art. 14, al. 1, en rel. avec les art. 6*a*, 7 et 8 LVA) | 200 |
 | **VII.****Loi fédérale du 3 octobre 1975 sur la navigation intérieure (LNI)**[^22] |  |
 | **1.****Dispositions administratives** | [tab] |
 | 7100. Ne pas être muni des documents exigés (art. 45 et 46 LNI, art. 8 ONI[^23], art. 1.06 RNC[^24]) |  |
