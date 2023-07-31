@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "453.163"
 title: "Verordnung über den Vorkurs Pädagogik"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219912/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231243/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/785"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über den Vorkurs Pädagogik (V Vorkurs Pädagogik)
-Vom 21. Mai 2003 (Stand 1. August 2022)
+Vom 21. Mai 2003 (Stand 1. August 2023)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 33a Abs. 3 des Schulgesetzes vom 17. März 1981 1) sowie die §§ 34
@@ -182,6 +182,8 @@ Beschluss
 05.05.2021
 04.05.2022
 04.05.2022
+17.05.2023
+17.05.2023
 
 4
 
@@ -224,6 +226,8 @@ Inkrafttreten
 01.08.2021
 01.08.2022
 01.08.2022
+01.08.2023
+01.08.2023
 
 Element
 §1
@@ -264,6 +268,8 @@ Anhang 2
 Anhang 3
 § 5 Abs. 1bis
 § 5 Abs. 3
+Anhang 2
+Anhang 3
 
 Änderung
 totalrevidiert
@@ -304,6 +310,8 @@ geändert
 eingefügt
 eingefügt
 geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2006 S. 53
@@ -344,6 +352,8 @@ AGS Fundstelle
 2021/07-08
 2022/12-06
 2022/12-06
+2023/05-06
+2023/05-06
 
 453.163
 
@@ -386,6 +396,8 @@ Ingress
 § 6 Abs. 1
 Anhang 1
 Anhang 2
+Anhang 2
+Anhang 3
 Anhang 3
 
 Beschluss
@@ -426,7 +438,9 @@ Beschluss
 15.05.2019
 15.05.2019
 15.05.2019
+17.05.2023
 05.05.2021
+17.05.2023
 
 Inkrafttreten
 01.08.2010
@@ -466,7 +480,9 @@ Inkrafttreten
 01.02.2020
 01.08.2019
 01.08.2019
+01.08.2023
 01.08.2021
+01.08.2023
 
 Änderung
 geändert
@@ -506,7 +522,9 @@ totalrevidiert
 geändert
 aufgehoben
 eingefügt
+Inhalt geändert
 eingefügt
+Inhalt geändert
 
 AGS Fundstelle
 2010 S. 193
@@ -546,12 +564,14 @@ AGS Fundstelle
 2019/3-16
 2019/3-14
 2019/3-14
+2023/05-06
 2021/07-08
+2023/05-06
 
 5
 
 453.163
-Anhang 2 * (Stand 1. August 2019)
+Anhang 2 1 (Stand 1. August 2023)
 
 Stundentafel Vorkurs Pädagogik
 
@@ -572,30 +592,36 @@ Bildnerisches Gestalten
 Musik
 Sport
 Total Wochenlektionen
-1)
-
-2)
-
-*
 
 Anzahl
 Wochenlektionen 1)
-3
-2
-2/3 2)
+3 2)
+2 2)
+2/3 3)
+1 2)
+1
+1 2)
+1
+1 2)
+1 2)
 1
 1
-1
-1
-1
-1
-1
-1
-15/16 2)
+15/16 3)
 
-Die Anzahl Wochenlektionen bezieht sich auf die Dauer des Lehrgangs
-von 27 Wochen.
+1)
+
+Die Anzahl Wochenlektionen bezieht sich auf die Dauer des Lehrgangs von 27 Wochen.
+
+2)
+
+Studierende mit einer abgeschlossenen Berufs- oder Fachmaturität können auf Gesuch hin
+von der Schulleitung vom Unterricht teilweise oder vollständig dispensiert werden.
+
+3)
+
 Im 3. Quartal des Lehrgangs, während 7 Wochen.
+
+1
 
 Anhang 2 zur Verordnung über den Vorkurs Pädagogik (V Vorkurs Pädagogik) vom
 21. Mai 2003 (SAR 453.163)
@@ -603,7 +629,7 @@ Anhang 2 zur Verordnung über den Vorkurs Pädagogik (V Vorkurs Pädagogik) vom
 1
 
 453.163
-Anhang 3 * (Stand 1. August 2021)
+Anhang 3 1 (Stand 1. August 2023)
 
 Stundentafel Vorkurs Pädagogik kompakt
 
@@ -611,8 +637,8 @@ Fach
 Deutsch
 Mathematik
 Geistes- und Sozialwissenschaften
-Geschichte
 Geografie
+Geschichte
 Naturwissenschaften
 Biologie
 Chemie
@@ -625,23 +651,28 @@ Total Wochenlektionen
 
 Anzahl
 Wochenlektionen 1)
-6
-4
+6 2)
+4 2)
 2
+2 2)
+2 2)
 2
-2
-2
-2
-1
+2 2)
+1 2)
 1
 1
 23
 
-1) Die Anzahl Wochenlektionen bezieht sich auf die Dauer des Lehrgangs
+1)
 
-von 12 Wochen.
+Die Anzahl Wochenlektionen bezieht sich auf die Dauer des Lehrgangs von 12 Wochen.
 
-*
+2)
+
+Studierende können auf Gesuch hin von der Schulleitung vom Unterricht teilweise oder
+vollständig dispensiert werden.
+
+1
 
 Anhang 3 zur Verordnung über den Vorkurs Pädagogik (V Vorkurs Pädagogik) vom 21. Mai
 2003 (SAR 453.163)
