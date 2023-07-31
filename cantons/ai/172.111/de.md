@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.111"
 title: "Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen"
 lang: "de"
-version: "2023-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.111/versions/2179/show_as_json"
+version: "2023-08-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.111/versions/2231/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1250"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen
 
 (StKB Dep)
 
-vom 03.04.2001 (Stand 01.01.2023)
+vom 03.04.2001 (Stand 01.08.2023)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 
@@ -45,7 +45,7 @@ beschliesst:
 - b) Amt für Raumentwicklung
 - c) Landesbauamt
 - d) Amt für Umwelt
-- e) Jagd- und Fischereiverwaltung
+- e) \* ...
 - f) \* Amt für Hochbau und Energie
 
 <sup>2</sup> Kommissionen: \*
@@ -71,7 +71,7 @@ beschliesst:
 
 - a) Departementssekretariat
 - b) \* Volksschulamt
-- c) Amt für Pädagogisch-therapeutische Dienste
+- c) \* ...
 - d) Amt für Mittel- und Hochschulen
 - e) Amt für Berufsbildung und Berufsberatung
 - f) Kulturamt
@@ -86,14 +86,14 @@ beschliesst:
 - c) Kommission für Erwachsenenbildung
 - d) Sportkommission
 - e) Maturitätskommission
-- f) Stiftungsrat "Innerrhoder Kunststiftung"
+- f) \* ...
 - g) Kinder- und Jugendkommission
 - h) Fachkommission Denkmalpflege
 
 <sup>3</sup> Weitere Aufgaben:
 
-- a) Freizeitgestaltung
-- b) Erwachsenenbildung
+- a) \* Innerrhoder Kunststiftung
+- b) \* Stiftung Pro Innerrhoden
 
 <sup>4</sup> Administrativ zugewiesen:
 
@@ -176,7 +176,7 @@ beschliesst:
 - g) Zivilstandsamt
 - h) \* ...
 - i) \* …
-- j) Gerichtskanzlei
+- j) \* ...
 - k) \* …
 - l) Staatsanwaltschaft
 
@@ -264,7 +264,7 @@ beschliesst:
 - d) Kommunikationsstelle
 - e) Landesarchiv
 - f) Kantonsbibliothek
-- g) \* Beauftragte oder Beauftragter digitale Verwaltung
+- g) \* Fachbereich digitale Verwaltung
 
 <sup>2</sup> Kommissionen:
 
@@ -274,7 +274,7 @@ beschliesst:
 
 <sup>3</sup> Weitere Aufgaben: \*
 
-- a) Stiftung Pro Innerrhoden
+- a) \* ...
 - b) Stiftung Landammann Dr. Albert Broger
 
 ###### Art. 10 \*
@@ -366,6 +366,14 @@ cGS -
 | 28.09.2021 | 01.01.2022 | Art. 9 Abs. 3 | eingefügt | 2021-29 |
 | 06.12.2022 | 01.01.2023 | Art. 6 Abs. 1, d) | geändert | 2022-42 |
 | 06.12.2022 | 01.01.2023 | Art. 6 Abs. 1, e) | geändert | 2022-42 |
+| 04.07.2023 | 01.08.2023 | Art. 2 Abs. 1, e) | geändert | 2023-13 |
+| 04.07.2023 | 01.08.2023 | Art. 3 Abs. 1, c) | geändert | 2023-13 |
+| 04.07.2023 | 01.08.2023 | Art. 3 Abs. 2, f) | geändert | 2023-13 |
+| 04.07.2023 | 01.08.2023 | Art. 3 Abs. 3, a) | geändert | 2023-13 |
+| 04.07.2023 | 01.08.2023 | Art. 3 Abs. 3, b) | geändert | 2023-13 |
+| 04.07.2023 | 01.08.2023 | Art. 6 Abs. 1, j) | geändert | 2023-13 |
+| 04.07.2023 | 01.08.2023 | Art. 9 Abs. 1, g) | geändert | 2023-13 |
+| 04.07.2023 | 01.08.2023 | Art. 9 Abs. 3, a) | geändert | 2023-13 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -380,6 +388,7 @@ cGS -
 | Art. 1a | 05.12.2017 | 01.01.2018 | aufgehoben | - |
 | Art. 2 Abs. 1 | 24.06.2003 | 24.06.2003 | geändert | - |
 | Art. 2 Abs. 1 | 03.05.2011 | 03.05.2011 | geändert | - |
+| Art. 2 Abs. 1, e) | 04.07.2023 | 01.08.2023 | geändert | 2023-13 |
 | Art. 2 Abs. 1, f) | 20.12.2016 | 01.01.2017 | geändert | - |
 | Art. 2 Abs. 2 | 03.05.2011 | 03.05.2011 | geändert | - |
 | Art. 2 Abs. 2 | 29.01.2013 | 25.03.2013 | geändert | - |
@@ -391,7 +400,11 @@ cGS -
 | Art. 3 | 03.05.2011 | 03.05.2011 | geändert | - |
 | Art. 3 Abs. 1 | 18.08.2014 | 18.08.2014 | geändert | - |
 | Art. 3 Abs. 1, b) | 23.06.2020 | 01.07.2020 | geändert | 2020-17 |
+| Art. 3 Abs. 1, c) | 04.07.2023 | 01.08.2023 | geändert | 2023-13 |
 | Art. 3 Abs. 2 | 05.12.2017 | 01.01.2018 | geändert | - |
+| Art. 3 Abs. 2, f) | 04.07.2023 | 01.08.2023 | geändert | 2023-13 |
+| Art. 3 Abs. 3, a) | 04.07.2023 | 01.08.2023 | geändert | 2023-13 |
+| Art. 3 Abs. 3, b) | 04.07.2023 | 01.08.2023 | geändert | 2023-13 |
 | Art. 3 Abs. 4, a) | 23.06.2020 | 01.07.2020 | aufgehoben | 2020-17 |
 | Art. 4 | 03.05.2011 | 03.05.2011 | geändert | - |
 | Art. 4 Abs. 1, c) | 28.09.2021 | 01.01.2022 | geändert | 2021-29 |
@@ -425,6 +438,7 @@ cGS -
 | Art. 6 Abs. 1, h) | 28.09.2021 | 01.01.2022 | geändert | 2021-29 |
 | Art. 6 Abs. 1, i) | 18.08.2014 | 18.08.2014 | geändert | - |
 | Art. 6 Abs. 1, i) | 23.06.2020 | 01.07.2020 | aufgehoben | 2020-17 |
+| Art. 6 Abs. 1, j) | 04.07.2023 | 01.08.2023 | geändert | 2023-13 |
 | Art. 6 Abs. 1, k) | 23.06.2020 | 01.07.2020 | aufgehoben | 2020-17 |
 | Art. 6 Abs. 2 | 29.01.2013 | 25.03.2013 | geändert | - |
 | Art. 6 Abs. 4 | 29.01.2013 | 25.03.2013 | eingefügt | - |
@@ -444,11 +458,13 @@ cGS -
 | Art. 9 Abs. 1 | 18.08.2014 | 18.08.2014 | geändert | - |
 | Art. 9 Abs. 1, c) | 23.06.2020 | 01.07.2020 | geändert | 2020-17 |
 | Art. 9 Abs. 1, g) | 28.09.2021 | 01.01.2022 | eingefügt | 2021-29 |
+| Art. 9 Abs. 1, g) | 04.07.2023 | 01.08.2023 | geändert | 2023-13 |
 | Art. 9 Abs. 2, b) | 28.09.2021 | 01.01.2022 | geändert | 2021-29 |
 | Art. 9 Abs. 2, c) | 05.12.2017 | 01.01.2018 | eingefügt | - |
 | Art. 9 Abs. 2, c) | 23.06.2020 | 01.07.2020 | geändert | 2020-17 |
 | Art. 9 Abs. 2, c) | 28.09.2021 | 01.01.2022 | geändert | 2021-29 |
 | Art. 9 Abs. 3 | 28.09.2021 | 01.01.2022 | eingefügt | 2021-29 |
+| Art. 9 Abs. 3, a) | 04.07.2023 | 01.08.2023 | geändert | 2023-13 |
 | Art. 10 | 01.07.2003 | 01.07.2003 | geändert | - |
 
 [^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
