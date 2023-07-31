@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "413.1"
 title: "Gesetz über die Mittel- und Hochschulen"
 lang: "de"
-version: "2015-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/413.1/versions/878/show_as_json"
+version: "2023-08-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/413.1/versions/1494/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2688"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Mittel- und Hochschulen
 
 (MHG)
 
-vom 24.03.2014 (Stand 01.01.2015)
+vom 24.03.2014 (Stand 01.08.2023)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -58,11 +58,11 @@ beschliesst:
 
 ###### Art. 4 Bildungsgänge
 
-<sup>1</sup> Die gymnasialen Bildungsgänge beginnen in der Regel nach dem vollendeten 8. Schuljahr, dauern vier Jahre, schliessen mit der gymnasialen Maturität ab und bereiten insbesondere auf ein Studium an einer universitären Hochschule vor.
+<sup>1</sup> Die gymnasialen Bildungsgänge beginnen in der Regel nach dem vollendeten 10. Schuljahr, dauern vier Jahre, schliessen mit der gymnasialen Maturität ab und bereiten insbesondere auf ein Studium an einer universitären Hochschule vor. \*
 
-<sup>2</sup> Fachmittelschulbildungsgänge beginnen in der Regel nach dem vollendeten 9. Schuljahr, dauern drei Jahre, schliessen mit dem Fachmittelschulausweis ab und bereiten auf Ausbildungen an Fachhochschulen und höheren Fachschulen vor. Anschliessend kann in einem vierten Ausbildungsjahr fakultativ die Fachmaturität erworben werden.
+<sup>2</sup> Fachmittelschulbildungsgänge beginnen in der Regel nach dem vollendeten 11. Schuljahr, dauern drei Jahre, schliessen mit dem Fachmittelschulausweis ab und bereiten auf Ausbildungen an Fachhochschulen und höheren Fachschulen vor. Anschliessend kann in einem vierten Ausbildungsjahr fakultativ die Fachmaturität erworben werden. \*
 
-<sup>3</sup> Werden an der kantonalen Mittelschule Brückenangebote oder Ausbildungen der beruflichen Grundbildung geführt, so beginnen diese in der Regel nach dem vollendeten 9. Schuljahr.
+<sup>3</sup> Werden an der kantonalen Mittelschule Brückenangebote oder Ausbildungen der beruflichen Grundbildung geführt, so beginnen diese in der Regel nach dem vollendeten 11. Schuljahr. \*
 
 # (2.) 2. Abschnitt: Ausserkantonale und private Bildungseinrichtungen
 
@@ -362,12 +362,18 @@ Lf. Nr. / Abl. 1271 / 2014, S. 351
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 24.03.2014 | 01.01.2015 | Erlass | Erstfassung | 1271 / 2014, S. 351 |
+| 27.03.2023 | 01.08.2023 | Art. 4 Abs. 1 | geändert | 26 / 30.06.2023 |
+| 27.03.2023 | 01.08.2023 | Art. 4 Abs. 2 | geändert | 26 / 30.06.2023 |
+| 27.03.2023 | 01.08.2023 | Art. 4 Abs. 3 | geändert | 26 / 30.06.2023 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 24.03.2014 | 01.01.2015 | Erstfassung | 1271 / 2014, S. 351 |
+| Art. 4 Abs. 1 | 27.03.2023 | 01.08.2023 | geändert | 26 / 30.06.2023 |
+| Art. 4 Abs. 2 | 27.03.2023 | 01.08.2023 | geändert | 26 / 30.06.2023 |
+| Art. 4 Abs. 3 | 27.03.2023 | 01.08.2023 | geändert | 26 / 30.06.2023 |
 
 [^1]: bGS 111.1
 [^2]: Insbesondere Bundesgesetz über die Berufsbildung SR 412.10
