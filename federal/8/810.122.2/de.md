@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/134"
 title: "Verordnung vom 14. Februar 2007 über die Erstellung von DNA-Profilen im Zivil- und im Verwaltungsbereich (VDZV)"
 short: "VDZV"
 lang: "de"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/134/20221201/de/xml/fedlex-data-admin-ch-eli-cc-2007-134-20221201-de-xml-3.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/134/20230801/de/xml/fedlex-data-admin-ch-eli-cc-2007-134-20230801-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Erstellung von DNA-Profilen <br>im Zivil- und im Verwalt
 
 (VDZV)
 
-vom 14. Februar 2007 (Stand am 1. Dezember 2022)
+vom 14. Februar 2007 (Stand am 1. August 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -59,7 +59,7 @@ Ein Laboratorium, das DNA-Profile zur Klärung der Abstammung oder zur Identifiz
 - a. es von der Schweizerischen Akkreditierungsstelle (SAS) gemäss der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^8] auf dem Gebiet der DNA-Profile zur Klärung der Abstammung oder zur Identifizierung für einen der Geltungsbereiche nach Artikel 5 akkreditiert ist; und
 - b. die verantwortliche Fachbereichsleiterin oder der verantwortliche Fachbereichsleiter über die nach Artikel 6 erforderliche Ausbildung verfügt und die Aufsicht am Sitz des Laboratoriums tatsächlich und verantwortlich ausübt.
 
-<sup>2</sup> Die für die Akkreditierung nach Absatz 1 Buchstabe a massgebende Norm ist in Anhang 1 festgelegt. Das EJPD führt den Anhang entsprechend der internationalen und der technischen Entwicklung nach.[^9]
+<sup>2</sup> Die für die Akkreditierung nach Absatz 1 Buchstabe a massgebende Norm ist in Anhang 1 festgelegt.[^9]
 
 <sup>3</sup> Die Anerkennung wird entsprechend dem Geltungsbereich der Akkreditierung erteilt.
 
@@ -293,13 +293,19 @@ Das EJPD[^27] entzieht einem Laboratorium die Anerkennung, wenn dieses:
 
 <sup>4</sup> Im Übrigen gilt die Allgemeine Gebührenverordnung vom 8. September 2004[^30].
 
+# 4a. Kapitel:[^31] Nachführung der Anhänge
+
+###### Art. 20a
+
+Das EJPD kann die Anhänge 1–3 entsprechend der internationalen oder technischen Entwicklung nachführen.
+
 # 5. Kapitel: Schlussbestimmungen
 
-###### Art. 21[^31]
+###### Art. 21[^32]
 
 ###### Art. 22 Änderung bisherigen Rechts
 
-…[^32]
+…[^33]
 
 ###### Art. 23 Inkrafttreten
 
@@ -311,7 +317,7 @@ Anhang 1
 
 # Massgebende Norm für die Akkreditierung von Laboratorien nach Artikel 4 Absatz 1 Buchstabe a
 
-SN EN ISO/IEC 17025:2018, Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien[^33]
+SN EN ISO/IEC 17025:2018, Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien[^34]
 
 Anhang 2
 
@@ -319,9 +325,8 @@ Anhang 2
 
 # Massgebende Normen für das Qualitätsmanagementsystem bei der Erteilung eines Unterauftrags an ein nicht anerkanntes Laboratorium im Inland oder an ein Laboratorium im Ausland
 
-- 1. ISO/IEC 17025:2017, Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien[^34]
-- 2. ISO 15189:2012, Medizinische Laboratorien – Anforderungen an die Qualität und Kompetenz[^35]
-- [tab]
+- 1. ISO/IEC 17025:2017, Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien[^35]
+- 2. ISO 15189:2022, Medizinische Laboratorien – Anforderungen an die Qualität und Kompetenz[^36]
 
 Anhang 3
 
@@ -387,7 +392,7 @@ Das Laboratorium identifiziert, analysiert und bewertet mögliche Risiken im Umg
 [^6]: Fassung gemäss Ziff. I der V vom 23. Sept. 2022, in Kraft seit 1. Dez. 2022 (AS 2022 586).
 [^7]: SR 363
 [^8]: SR 946.512
-[^9]: Fassung gemäss Ziff. I der V vom 23. Sept. 2022, in Kraft seit 1. Dez. 2022 (AS 2022 586).
+[^9]: Fassung gemäss Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 328).
 [^10]: Ausdruck gemäss Ziff. I der V vom 23. Sept. 2022, in Kraft seit 1. Dez. 2022 (AS 2022 586). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^11]: Fassung gemäss Ziff. I der V vom 23. Sept. 2022, in Kraft seit 1. Dez. 2022 (AS 2022 586).
 [^12]: Fassung gemäss Ziff. I der V vom 23. Sept. 2022, in Kraft seit 1. Dez. 2022 (AS 2022 586).
@@ -409,8 +414,9 @@ Das Laboratorium identifiziert, analysiert und bewertet mögliche Risiken im Umg
 [^28]: Fassung gemäss Ziff. I der V vom 23. Sept. 2022, in Kraft seit 1. Dez. 2022 (AS 2022 586).
 [^29]: SR 946.513.7
 [^30]: SR 172.041.1
-[^31]: Aufgehoben durch Ziff. I der V vom 23. Sept. 2022, mit Wirkung seit 1. Dez. 2022 (AS 2022 586).
-[^32]: Die Änderung kann unter AS 2007 669 konsultiert werden.
-[^33]: Der Text dieser Norm kann kostenlos an einem der vier Standorte der Schweizerischen Normen-Vereinigung (SNV) eingesehen werden. Er kann gegen Bezahlung bezogen werden bei der SNV, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^34]: Diese Norm entspricht der Norm SN EN ISO/IEC 17025:2018. Beide Normen können kostenlos an einem der vier Standorte der Schweizerischen Normen-Vereinigung (SNV) eingesehen werden. Sie können gegen Bezahlung bezogen werden bei der SNV, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^35]: Diese Norm entspricht der Norm SN EN ISO 15189:2013. Beide Normen können kostenlos an einem der vier Standorte der Schweizerischen Normen-Vereinigung (SNV) eingesehen werden. Sie können gegen Bezahlung bezogen werden bei der SNV, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^31]: Eingefügt durch Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 328).
+[^32]: Aufgehoben durch Ziff. I der V vom 23. Sept. 2022, mit Wirkung seit 1. Dez. 2022 (AS 2022 586).
+[^33]: Die Änderung kann unter AS 2007 669 konsultiert werden.
+[^34]: Der Text dieser Norm kann kostenlos an einem der vier Standorte der Schweizerischen Normen-Vereinigung (SNV) eingesehen werden. Er kann gegen Bezahlung bezogen werden bei der SNV, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^35]: Diese Norm entspricht der Norm SN EN ISO/IEC 17025:2018. Beide Normen können kostenlos an einem der vier Standorte der Schweizerischen Normen-Vereinigung (SNV) eingesehen werden. Sie können gegen Bezahlung bezogen werden bei der SNV, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^36]: Diese Norm entspricht der Norm SN EN ISO 15189:2022. Beide Normen können kostenlos an einem der vier Standorte der Schweizerischen Normen-Vereinigung (SNV) eingesehen werden. Sie können gegen Bezahlung bezogen werden bei der SNV, Sulzerallee 70, 8404 Winterthur; www.snv.ch.

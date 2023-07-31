@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/134"
 title: "Ordonnance du 14 février 2007 sur l'établissement de profils d'ADN en matière civile et administrative (OACA)"
 short: "OACA"
 lang: "fr"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/134/20221201/fr/xml/fedlex-data-admin-ch-eli-cc-2007-134-20221201-fr-xml-3.xml"
+version: "2023-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/134/20230801/fr/xml/fedlex-data-admin-ch-eli-cc-2007-134-20230801-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur l’établissement de profils d’ADN en matière civile et a
 
 (OACA)
 
-du 14 février 2007 (État le 1<sup>er</sup> décembre 2022)
+du 14 février 2007 (État le 1<sup>er</sup> août 2023)
 
 Le Conseil fédéral suisse,
 
@@ -59,7 +59,7 @@ Les laboratoires qui veulent établir des profils d’ADN visant à déterminer 
 - a. s’ils sont accrédités par le Service d’accréditation suisse (SAS) dans le domaine des profils d’ADN visant à déterminer la filiation ou l’identité d’une personne et dans l’un des champs d’application prévus par l’art. 5, conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^9];
 - b. si le responsable du domaine possède le titre exigé par l’art. 6 et s’il exerce la gestion effective et la surveillance de son domaine au siège du laboratoire.
 
-<sup>2</sup> La norme applicable à l’accréditation prévue à l’al. 1, let. a, est réglée dans l’annexe 1. Le DFJP met à jour l’annexe afin de l’adapter aux évolutions internationales et aux progrès techniques.[^10]
+<sup>2</sup> La norme applicable à l’accréditation prévue à l’al. 1, let. a, est réglée dans l’annexe 1.[^10]
 
 <sup>3</sup> La reconnaissance est octroyée pour le champ d’application correspondant à celui de l’accréditation.
 
@@ -293,13 +293,19 @@ Le DFJP[^28] retire la reconnaissance si le laboratoire:
 
 <sup>4</sup> Pour le reste, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^31] sont applicables.
 
+# Chapitre 4a[^32] Adaptation des annexes
+
+###### Art. 20a
+
+Le DFJP peut adapter les annexes 1 à 3 en fonction des développements internationaux ou techniques.
+
 # Chapitre 5 Dispositions finales
 
-###### Art. 21[^32]
+###### Art. 21[^33]
 
 ###### Art. 22 Modification du droit en vigueur
 
-…[^33]
+…[^34]
 
 ###### Art. 23 Entrée en vigueur
 
@@ -311,7 +317,7 @@ Annexe 1
 
 # Norme applicable à l’accréditation des laboratoires selon l’art. 4, al. 1, let. a
 
-SN EN ISO/IEC 17025:2018, Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais[^34]
+SN EN ISO/IEC 17025:2018, Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais[^35]
 
 Annexe 2
 
@@ -319,8 +325,8 @@ Annexe 2
 
 # Normes applicables au système de gestion de la qualité lors de l’octroi d’un mandat en sous-traitance à un laboratoire non reconnu en Suisse ou à un laboratoire à l’étranger
 
-- 1. ISO/IEC 17025:2017, Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais[^35]
-- 2. ISO 15189:2012, Laboratoires de biologie médicale – Exigences concernant la qualité et la compétence[^36]
+- 1. ISO/IEC 17025:2017, Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais[^36]
+- 2. ISO 15189:2022, Laboratoires médicaux – Exigences concernant la qualité et la compétence[^37]
 
 Annexe 3
 
@@ -387,7 +393,7 @@ Le laboratoire identifie, analyse et évalue les risques découlant d’opérati
 [^7]: RS 363
 [^8]: Nouvelle expression selon le ch. I de l’O du 23 sept. 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 586). Il a été tenu compte de cette mod. dans tout le texte.
 [^9]: RS 946.512
-[^10]: Nouvelle teneur selon le ch. I de l’O du 23 sept. 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 586).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 328).
 [^11]: Nouvelle expression selon le ch. I de l’O du 23 sept. 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 586). Il a été tenu compte de cette mod. dans tout le texte.
 [^12]: Nouvelle teneur selon le ch. I de l’O du 23 sept. 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 586).
 [^13]: Nouvelle teneur selon le ch. I de l’O du 23 sept. 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 586).
@@ -409,8 +415,9 @@ Le laboratoire identifie, analyse et évalue les risques découlant d’opérati
 [^29]: Nouvelle teneur selon le ch. I de l’O du 23 sept. 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 586).
 [^30]: RS 946.513.7
 [^31]: RS 172.041.1
-[^32]: Abrogé par le ch. I de l’O du 23 sept. 2022, avec effet au 1er déc. 2022 (RO 2022 586).
-[^33]: La mod. peut être consultée au RO 2007 669.
-[^34]: Cette norme peut être consultée gratuitement à l’un des quatre sites de l’Association suisse de normalisation (SNV) mentionnés à l’adresse www.snv.ch. Elle peut aussi être obtenue auprès de la SNV, Sulzerallee 70, 8404 Winterthour.
-[^35]: Cette norme correspond à la norme SN EN ISO/IEC 17025:2018. Les deux normes peuvent être consultées gratuitement à l’un des quatre sites de l’Association suisse de normalisation (SNV) mentionnés à l’adresse www.snv.ch. Elles peuvent être obtenues contre paiement auprès de la SNV, Sulzerallee 70, 8404 Winterthour.
-[^36]: Cette norme correspond à la norme SN EN ISO 15189:2013. Les deux normes peuvent être consultées gratuitement à l’un des quatre sites de l’Association suisse de normalisation (SNV) mentionnés à l’adresse www.snv.ch. Elles peuvent être obtenues contre paiement auprès de la SNV, Sulzerallee 70, 8404 Winterthour.
+[^32]: Introduit par le ch. I de l’O du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 328).
+[^33]: Abrogé par le ch. I de l’O du 23 sept. 2022, avec effet au 1er déc. 2022 (RO 2022 586).
+[^34]: La mod. peut être consultée au RO 2007 669.
+[^35]: Cette norme peut être consultée gratuitement à l’un des quatre sites de l’Association suisse de normalisation (SNV) mentionnés à l’adresse www.snv.ch. Elle peut aussi être obtenue auprès de la SNV, Sulzerallee 70, 8404 Winterthour.
+[^36]: Cette norme correspond à la norme SN EN ISO/IEC 17025:2018. Les deux normes peuvent être consultées gratuitement à l’un des quatre sites de l’Association suisse de normalisation (SNV) mentionnés à l’adresse www.snv.ch. Elles peuvent être obtenues contre paiement auprès de la SNV, Sulzerallee 70, 8404 Winterthour.
+[^37]: Cette norme correspond à la norme SN EN ISO 15189:2022. Ces deux normes peuvent être consultées gratuitement auprès de l’un des quatre sites de l’Association suisse de normalisation (SNV). Elles peuvent être obtenues contre paiement auprès de la SNV, Sulzerallee 70, 8404 Winterthour; www.snv.ch.
