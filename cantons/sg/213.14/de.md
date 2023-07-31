@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.14"
 title: "Verordnung zum Personalrecht der Volksschul-Lehrpersonen"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.14/versions/2108/show_as_json"
+version: "2023-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.14/versions/3487/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14315"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Personalrecht der Volksschul-Lehrpersonen
 
 (VPVL)
 
-vom 23.12.2014 (Stand 01.08.2016)
+vom 23.12.2014 (Stand 01.08.2023)
 
 Die Regierung des Kantons St.Gallen
 
@@ -189,9 +189,9 @@ als Verordnung:[^3]
 
 ###### Art. 21 Besonderer Lohn[^18] a) Fehlendes Lehrdiplom oder fehlende gleichwertige Qualifikation
 
-<sup>1</sup> Wer ohne anerkanntes Lehrdiplom oder diesem gleichwertige Qualifikation unterrichtet, erhält 75 Prozent des Lohns der Lohnklasse 1 für den erteilten Unterricht.
+<sup>1</sup> Wer ohne anerkanntes Lehrdiplom oder diesem gleichwertige Qualifikation unterrichtet, erhält 85 Prozent des Lohns der Lohnklasse 1 für den erteilten Unterricht.\*
 
-<sup>2</sup> Das Bildungsdepartement kann in besonderen Fällen den Lohn bis zur Lohnklasse 13 für den erteilten Unterricht, je zu 75 Prozent des Lohns, bewilligen.
+<sup>2</sup> Der Schulträger kann den Lohn bis zur Lohnklasse 13 für den erteilten Unterricht, je zu 85 Prozent des Lohns, erhöhen.\*
 
 ###### Art. 22 b) nicht spezifisches Lehrdiplom oder nicht spezifische gleichwertige Qualifikation
 
@@ -211,7 +211,7 @@ als Verordnung:[^3]
   -  auf der Oberstufe oder in der Kleinklasse unterrichtet wird und das Lehrdiplom als Bachelor-Abschluss anerkannt ist;
 - b) den Lohn der Oberstufen-Lehrperson, wenn auf der Oberstufe oder in der Kleinklasse unterrichtet wird und das Lehrdiplom als Master-Abschluss anerkannt ist.
 
-<sup>2</sup> Wer Fachunterricht ohne anerkanntes Lehrdiplom oder diesem gleichwertige Qualifikation für das Fach erteilt, erhält 75 Prozent des Lohns der Lohnklasse 1 nach Abs. 1 dieser Bestimmung. Das Bildungsdepartement kann in besonderen Fällen den Lohn bis zur Lohnklasse 13 nach Abs. 1 dieser Bestimmung, je zu 75 Prozent des Lohns, bewilligen.
+<sup>2</sup> …\*
 
 ###### Art. 24 d) verschiedene Funktionen
 
@@ -272,6 +272,9 @@ nGS 2015-058
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2015-058 | 23.12.2014 | 01.08.2015 |
+| Art. 21, Abs. 1 | geändert | 2023-019 | 14.03.2023 | 01.08.2023 |
+| Art. 21, Abs. 2 | geändert | 2023-019 | 14.03.2023 | 01.08.2023 |
+| Art. 23, Abs. 2 | aufgehoben | 2023-019 | 14.03.2023 | 01.08.2023 |
 | Art. 26a | eingefügt | 2016-057 | 02.02.2016 | 01.08.2016 |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -280,6 +283,9 @@ nGS 2015-058
 |---|---|---|---|---|
 | 23.12.2014 | 01.08.2015 | Erlass | Grunderlass | 2015-058 |
 | 02.02.2016 | 01.08.2016 | Art. 26a | eingefügt | 2016-057 |
+| 14.03.2023 | 01.08.2023 | Art. 21, Abs. 1 | geändert | 2023-019 |
+| 14.03.2023 | 01.08.2023 | Art. 21, Abs. 2 | geändert | 2023-019 |
+| 14.03.2023 | 01.08.2023 | Art. 23, Abs. 2 | aufgehoben | 2023-019 |
 
 [^1]: sGS 213.1.
 [^2]: sGS 213.51; abgekürzt LLG.
