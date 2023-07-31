@@ -1,672 +1,425 @@
 ---
 jurisdiction: "UR"
 number: "10.2401"
-title: "VERORDNUNG über die Kantonale Mittelschule Uri"
+title: "Verordnung über die Kantonale Mittelschule Uri"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/89432/de"
+version: "2023-08-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/10.2401/versions/968/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18057"
-format: "pdf"
+format: "lexwork"
 ---
 
 10.2401
-VERORDNUNG
-über die Kantonale Mittelschule Uri
+
+Verordnung<br>über die Kantonale Mittelschule Uri
+
 (Mittelschulverordnung)
-(vom 5. April 20001; Stand am 1. August 2008)
+
+Vom 05.04.2000 (Stand 01.08.2023)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 5 Absatz 4 und Artikel 72 des Schulgesetzes2 und
-Artikel 90 Absatz 2 der Kantonsverfassung3,
+
+gestützt auf Artikel 5 Absatz 2 und Artikel 68 des Gesetzes vom 25. September 2022 über Schule und Bildung (Bildungsgesetz, RB 10.1111) und Artikel 90 Absatz 2 der Verfassung des Kantons Uri (RB 1.1101), \*
+
 beschliesst:
-1. Kapitel:
 
-ALLGEMEINE BESTIMMUNGEN
+# 1 Allgemeine Bestimmungen
 
-Artikel 1
+###### Artikel 1 \* Gegenstand und Zweck
 
-Gegenstand und Zweck
+<sup>1</sup> Diese Verordnung vollzieht und ergänzt das Bildungsgesetz im Bereich der Mittelschule.
 
-Diese Verordnung vollzieht und ergänzt das Schulgesetz im Bereich der
-Mittelschule.
-Artikel 2
+###### Artikel 2 Anwendbares Recht
 
-Anwendbares Recht
+<sup>1</sup> Soweit dieser Verordnung keine Bestimmung entnommen werden kann, ist die Bildungsgesetzgebung sinngemäss anwendbar. \*
 
-1 Soweit dieser Verordnung keine Bestimmung entnommen werden kann,
+<sup>2</sup> Vorbehalten bleiben besondere Vorschriften des eidgenössischen und kantonalen Rechts.
 
-ist die Schulgesetzgebung sinngemäss anwendbar.
+###### Artikel 3 Bildungsziel
 
-2 Vorbehalten bleiben besondere Vorschriften des eidgenössischen und
+<sup>1</sup> Die Mittelschule vermittelt den Schülerinnen und Schülern grundlegende Kenntnisse und fördert ihre geistige Offenheit und die Fähigkeit zum selbstständigen Urteilen. Sie strebt eine breit gefächerte und ausgewogene Bildung an.
 
-kantonalen Rechts.
-Artikel 3
+<sup>2</sup> Sie bereitet die Schülerinnen und Schüler auf die Hochschule und andere weiterführende Schulen sowie auf anspruchsvolle Aufgaben in der Gesellschaft vor.
 
-Bildungsziel
+<sup>3</sup> Die Schule fördert die Intelligenz, die Willenskraft und die Sensibilität in ethischen, sozialen und musischen Belangen sowie die physischen Fähigkeiten ihrer Schülerinnen und Schüler.
 
-1 Die Mittelschule vermittelt den Schülerinnen und Schülern grundlegende
+<sup>4</sup> Sie ist der christlich-abendländischen Kultur und den demokratischen Grundsätzen verpflichtet.
 
-Kenntnisse und fördert ihre geistige Offenheit und die Fähigkeit zum selbstständigen Urteilen. Sie strebt eine breit gefächerte und ausgewogene
-Bildung an.
-2 Sie bereitet die Schülerinnen und Schüler auf die Hochschule und andere
+<sup>5</sup> In diesem Rahmen gibt sich die Schule ein organisatorisches und pädagogisches Leitbild.
 
-weiterführende Schulen sowie auf anspruchsvolle Aufgaben in der Gesellschaft vor.
-AB vom 14. April 2000
-RB 10.1111
-3
-RB 1.1101
-1
-2
+###### Artikel 4 Trägerschaft und Rechtsform
 
-1
+<sup>1</sup> Der Kanton führt eine Mittelschule unter dem Namen «Kantonale Mittelschule Uri, Kollegium Karl Borromäus».
 
-10.2401
-3 Die Schule fördert die Intelligenz, die Willenskraft und die Sensibilität in
+<sup>2</sup> Die Mittelschule Uri ist eine öffentlich-rechtliche Anstalt des Kantons ohne eigene Rechtspersönlichkeit.
 
-ethischen, sozialen und musischen Belangen sowie die physischen Fähigkeiten ihrer Schülerinnen und Schüler.
-4 Sie ist der christlich-abendländischen Kultur und den demokratischen
+# 2 Schulsystem
 
-Grundsätzen verpflichtet.
+## 2.1 Aufbau der Schule
 
-5 In diesem Rahmen gibt sich die Schule ein organisatorisches und pädago-
+###### Artikel 5 Schulangebote
 
-gisches Leitbild.
-Artikel 4
+<sup>1</sup> Die Mittelschule Uri:
 
-Trägerschaft und Rechtsform
+- a) führt ein Gymnasium (gymnasiale Maturitätsschule)
+- b) führt eine Weiterbildungsschule (WS)
+- c) unterstützt Schülerinnen und Schüler mit ausserordentlichen Begabungen
+- d) stellt besondere Schuldienste zur Verfügung
 
-1 Der Kanton führt eine Mittelschule unter dem Namen «Kantonale Mittel-
+<sup>1.1</sup> Übergangsbestimmung: Der Regierungsrat bezeichnet die Klassen des Lehrerinnen- und Lehrerseminars, für die weiterhin die vom Regierungsrat bestimmten Vorschriften der Verordnung über das Mittelschulwesen vom 13. November 1985 (RB 10.2401) gelten.
 
-schule Uri, Kollegium Karl Borromäus».
+<sup>2</sup> Die Schule kann weitere Schulangebote führen.
 
-2 Die Mittelschule Uri ist eine öffentlich-rechtliche Anstalt des Kantons ohne
+<sup>3</sup> Die Errichtung neuer und die Aufhebung bestehender Schulangebote bedürfen der Zustimmung des Landrates. Der Regierungsrat erlässt die näheren Bestimmungen.
 
-eigene Rechtspersönlichkeit.
-2. Kapitel:
+## 2.2 Einzelne Schulangebote
 
-SCHULSYSTEM
+###### Artikel 6 \* Gymnasium
 
-1. Abschnitt:
+<sup>1</sup> Das Gymnasium schliesst in der Regel an das Ende der Primarstufe an und dauert sechs Schuljahre. Für Schülerinnen und Schüler mit ausreichenden Fähigkeiten ist die Durchlässigkeit zwischen Oberstufe und Gymnasium im 1. und 2. Jahr der Sekundarstufe I gewährleistet.
 
-Aufbau der Schule
+###### Artikel 7 Weiterbildungsschule (WS)
 
-Artikel 5
+<sup>1</sup> Die Weiterbildungsschule schliesst an das 3. Jahr der Sekundarstufe I an. Sie dient der vertieften Allgemeinbildung und bereitet auf Berufsbildungen vor, die eine besondere Vorbildung erfordern. \*
 
-Schulangebote
+<sup>2</sup> Der Erziehungsrat ordnet das Nähere in einem Reglement, namentlich die Eintrittsvoraussetzungen und die Anforderungen für das Abschlusszeugnis.
 
-1 Die Mittelschule Uri:
+###### Artikel 8 Begabtenförderung
 
-a) führt ein Gymnasium (gymnasiale Maturitätsschule);
-b) führt eine Weiterbildungsschule (WS);
-c) unterstützt Schülerinnen und Schüler mit ausserordentlichen Begabungen;
-d) stellt besondere Schuldienste zur Verfügung.
-Übergangsbestimmung
-Der Regierungsrat bezeichnet die Klassen des Lehrerinnen- und Lehrerseminars, für
-die weiterhin die vom Regierungsrat bestimmten Vorschriften der Verordnung über
-das Mittelschulwesen vom 13. November 19854 gelten.
-2 Die Schule kann weitere Schulangebote führen.
-3 Die Errichtung neuer und die Aufhebung bestehender Schulangebote
+<sup>1</sup> Die Förderung von Schülerinnen und Schülern mit ausserordentlichen Begabungen richtet sich sinngemäss nach Artikel 12 Absatz 1 der Schulverordnung (RB 10.1115). Ergänzend dazu besteht die Möglichkeit, die Maturitätsprüfung in einzelnen oder allen Fächern vorzeitig abzulegen.
 
-bedürfen der Zustimmung des Landrates. Der Regierungsrat erlässt die
-näheren Bestimmungen.
+<sup>2</sup> Der Mittelschulrat bewilligt entsprechende Gesuche um Begabtenförderung auf Antrag der Schülerin oder des Schülers und der Lehrperson. Anträge Unmündiger bedürfen der Zustimmung der Eltern.
 
-4
+<sup>3</sup> Der Mittelschulrat zieht bei seinem Entscheid Sachverständige bei.
 
-RB 10.2401
+###### Artikel 9 Schuldienste
 
-2
+<sup>1</sup> Die Schule richtet eine Berufs- und Laufbahnberatung ein oder beteiligt sich an bestehenden Diensten.
 
-10.2401
-2. Abschnitt:
+<sup>2</sup> Bei genügendem Bedarf können weitere zweckdienliche Schuldienste bereitgestellt werden.
 
-Einzelne Schulangebote
+<sup>3</sup> Die Bereitstellung der Schuldienste erfolgt, soweit als möglich, in Zusammenarbeit mit anderen Kantonen oder privaten und öffentlichen Einrichtungen. Der Regierungsrat schliesst die entsprechenden Vereinbarungen ab.
 
-Artikel 6
+# 3 Organisation der Schule
 
-Gymnasium
+## 3.1 Zulassung und Schulgeld
 
-Das Gymnasium schliesst in der Regel an die 6. Klasse der Primarstufe an
-und dauert sechs Schuljahre. Für Schülerinnen und Schüler mit ausreichenden Fähigkeiten ist die Durchlässigkeit zwischen Oberstufe und
-Gymnasium im 7. und 8. Schuljahr gewährleistet.
-Artikel 7
+###### Artikel 10 Zulassung
 
-Weiterbildungsschule (WS)
+<sup>1</sup> Die Mittelschule steht in erster Linie Bewerberinnen und Bewerbern mit Wohnsitz im Kanton Uri offen. Anspruch auf Zulassung hat, wer die Aufnahmebedingungen erfüllt.
 
-1 Die Weiterbildungsschule schliesst an das 9. Schuljahr an. Sie dient der
+<sup>2</sup> Der Kanton ermöglicht allen fähigen Schülerinnen und Schülern mit Wohnsitz im Kanton Uri, die Mittelschule zu besuchen.
 
-vertieften Allgemeinbildung und bereitet auf Berufsbildungen vor, die eine
-besondere Vorbildung erfordern.
+<sup>3</sup> Bewerberinnen und Bewerber aus anderen Kantonen können aufgenommen werden, sofern genügend Studienplätze vorhanden sind und die sinnvolle Auslastung der Schule und ihrer Abteilungen dies zulässt. Der Regierungsrat schliesst die entsprechenden Vereinbarungen ab.
 
-2 Der Erziehungsrat ordnet das Nähere in einem Reglement, namentlich die
+###### Artikel 11 Schulgeld
 
-Eintrittsvoraussetzungen und die Anforderungen für das Abschlusszeugnis.
-Artikel 8
+<sup>1</sup> Die Schülerinnen und Schüler entrichten ein angemessenes Schulgeld für den Besuch des Unterrichts und die Benützung der allgemeinen, dem Unterricht dienenden Einrichtungen. Hinzu kommen die Kosten für die Lehrmittel.
 
-Begabtenförderung
+<sup>2</sup> Für die ersten drei Gymnasialklassen übernimmt die Wohnsitzgemeinde das Schulgeld sowie die Kosten für die obligatorischen Lehrmittel.
 
-1 Die Förderung von Schülerinnen und Schülern mit ausserordentlichen
+<sup>3</sup> Der Regierungsrat setzt das Schulgeld fest. Er unterscheidet dabei ausserkantonale und im Kanton Uri wohnhafte Schülerinnen und Schüler.
 
-Begabungen richtet sich sinngemäss nach Artikel 12 Absatz 1 der Schulverordnung5. Ergänzend dazu besteht die Möglichkeit, die Maturitätsprüfung in
-einzelnen oder allen Fächern vorzeitig abzulegen.
-2 Der Mittelschulrat bewilligt entsprechende Gesuche um Begabtenförde-
+<sup>4</sup> Für die Inanspruchnahme besonderer Einrichtungen und Dienstleistungen kann die Schulleitung Abgaben verlangen. Dabei sind die Gebührenverordnung (RB 3.2512) und das Gebührenreglement (RB 3.2521) sinngemäss anwendbar.
 
-rung auf Antrag der Schülerin oder des Schülers und der Lehrperson.
-Anträge Unmündiger bedürfen der Zustimmung der Eltern.
-3 Der Mittelschulrat zieht bei seinem Entscheid Sachverständige bei.
+## 3.2 Schuldauer
 
-Artikel 9
+###### Artikel 12 Schuljahr
 
-Schuldienste
+<sup>1</sup> Der Mittelschulrat bestimmt die Dauer des Schuljahres und der Ferien. Er beachtet dabei den erziehungsrätlichen Rahmenplan.
 
-1 Die Schule richtet eine Berufs- und Laufbahnberatung ein oder beteiligt
+<sup>2</sup> Das Schuljahr dauert mindestens 38 Schulwochen.
 
-sich an bestehenden Diensten.
+###### Artikel 13 Unterrichtszeit
 
-2 Bei genügendem Bedarf können weitere zweckdienliche Schuldienste
+<sup>1</sup> Die Unterrichtszeit gemäss Stundentafel ist in der Regel gleichmässig auf die Schulwochen zu verteilen.
 
-bereitgestellt werden.
+<sup>2</sup> Jede Schülerin und jeder Schüler hat Anspruch auf zwei schulfreie Halbtage oder einen ganzen schulfreien Werktag pro Woche.
 
-3 Die Bereitstellung der Schuldienste erfolgt, soweit als möglich, in
+###### Artikel 14 Absenzen
 
-Zusammenarbeit mit anderen Kantonen oder privaten und öffentlichen
-Einrichtungen. Der Regierungsrat schliesst die entsprechenden Vereinbarungen ab.
+<sup>1</sup> Als Absenz gilt die nicht voraussehbare beziehungsweise nicht bewilligte Abwesenheit von der Schule.
 
-5
+<sup>2</sup> Die Schulleitung erlässt dazu Richtlinien.
 
-RB 10.1115
+###### Artikel 15 Beurlaubung
 
-3
+<sup>1</sup> Als Beurlaubung gilt die bewilligte Abwesenheit vom Unterricht.
 
-10.2401
-3. Kapitel:
+<sup>2</sup> Die Schulleitung erlässt dazu Richtlinien.
 
-ORGANISATION DER SCHULE
+<sup>3</sup> Die Schulleitung kann mit Zustimmung des Mittelschulrates ein Selbstdispensationssystem für Schülerinnen und Schüler einführen.
 
-1. Abschnitt:
+## 3.3 Schulbetrieb
 
-Zulassung und Schulgeld
+###### Artikel 16 Lehrplan, Stundentafel und Stundenplan
 
-Artikel 10
+<sup>1</sup> Der Erziehungsrat erlässt den Lehrplan und die Stundentafel für die 1. und 2. Klasse des Gymnasiums (Untergymnasium).
 
-Zulassung
+<sup>2</sup> Der Mittelschulrat erlässt die übrigen Lehrpläne und Stundentafeln. Er berücksichtigt für das 3. Jahr der Sekundarstufe I die Interessen der Volksschule. \*
 
-1 Die Mittelschule steht in erster Linie Bewerberinnen und Bewerbern mit
+<sup>3</sup> Die Schulleitung erstellt unter Mitsprache der Lehrerschaft die Stundenpläne und teilt den Lehrpersonen die Pensen zu.
 
-Wohnsitz im Kanton Uri offen. Anspruch auf Zulassung hat, wer die Aufnahmebedingungen erfüllt.
-2 Der Kanton ermöglicht allen fähigen Schülerinnen und Schülern mit Wohn-
+###### Artikel 17 Übertritt und Promotion
 
-sitz im Kanton Uri, die Mittelschule zu besuchen.
+<sup>1</sup> Der Erziehungsrat erlässt ein Reglement zum Übertritt der Schülerinnen und Schüler in die ersten drei Gymnasialklassen (RB 10.1711) und zur Promotion bis zum Eintritt in die 3. Klasse (RB 10.2418).
 
-3 Bewerberinnen und Bewerber aus anderen Kantonen können aufge-
+<sup>2</sup> Der Mittelschulrat erlässt entsprechende Vorschriften für die Schülerinnen und Schüler der übrigen Klassen.
 
-nommen werden, sofern genügend Studienplätze vorhanden sind und die
-sinnvolle Auslastung der Schule und ihrer Abteilungen dies zulässt. Der
-Regierungsrat schliesst die entsprechenden Vereinbarungen ab.
-Artikel 11
+###### Artikel 18 Lehrmittel
 
-Schulgeld
+<sup>1</sup> Der Erziehungsrat bestimmt die obligatorischen Lehrmittel für die ersten zwei Gymnasialklassen.
 
-1 Die Schülerinnen und Schüler entrichten ein angemessenes Schulgeld für
+<sup>2</sup> In den übrigen Klassen sind die Lehrpersonen in der Wahl der Lehrmittel frei, sofern die Schulleitung nicht etwas anderes vorschreibt.
 
-den Besuch des Unterrichts und die Benützung der allgemeinen, dem
-Unterricht dienenden Einrichtungen. Hinzu kommen die Kosten für die Lehrmittel.
-2 Für die ersten drei Gymnasialklassen übernimmt die Wohnsitzgemeinde
+<sup>3</sup> Die Schulleitung sorgt dafür, dass bei der Wahl der Lehrmittel ein angemessener Kostenrahmen beachtet wird.
 
-das Schulgeld sowie die Kosten für die obligatorischen Lehrmittel.
+## 3.4 Klassengrösse
 
-3 Der Regierungsrat setzt das Schulgeld fest. Er unterscheidet dabei
+###### Artikel 19 Schülerzahl
 
-ausserkantonale und im Kanton Uri wohnhafte Schülerinnen und Schüler.
-4 Für die Inanspruchnahme besonderer Einrichtungen und Dienstleistungen
+<sup>1</sup> Eine Abteilung darf auf die Dauer die Schülerzahl von 24 nicht über- und von 12 nicht unterschreiten. Für die Schülerzahlen von Fachabteilungen und von Wahlfachveranstaltungen erlässt der Mittelschulrat Richtlinien.
 
-kann die Schulleitung Abgaben verlangen. Dabei sind die Gebührenverordnung6 und das Gebührenreglement7 sinngemäss anwendbar.
-2. Abschnitt:
+<sup>2</sup> Über zeitweilige Abweichungen von der Schülerzahl nach Absatz 1 entscheidet der Mittelschulrat.
 
-Schuldauer
+## 3.5 Eltern, Schülerinnen und Schüler
 
-Artikel 12
+###### Artikel 20 \* Rechte, Pflichten und Disziplinarmassnahmen
 
-Schuljahr
+<sup>1</sup> Die Rechte und Pflichten der Eltern sowie der Schülerinnen und Schüler und die Disziplinarmassnahmen richten sich nach dem Bildungsgesetz und sinngemäss nach der Schulverordnung (RB 10.1115).
 
-1 Der Mittelschulrat bestimmt die Dauer des Schuljahres und der Ferien. Er
+###### Artikel 21 Zuständigkeit zur Anordnung von Disziplinarmassnahmen
 
-beachtet dabei den erziehungsrätlichen Rahmenplan.
-2 Das Schuljahr dauert mindestens 38 Schulwochen.
+<sup>1</sup> Die Schulleitung ist für folgende Disziplinarmassnahmen zuständig:
 
-6
-7
+- a) Verweis
+- b) disziplinarische Bemerkung im Zeugnis
+- c) zeitweisen Ausschluss aus der Schule, der länger als drei Schulhalbtage dauern soll
+- d) dauernden Ausschluss aus der Schule
 
-RB 3.2512
-RB 3.2521
+<sup>2</sup> Die Disziplinarmassnahmen nach Absatz 1 ergehen in Verfügungsform.
 
-4
+<sup>3</sup> Die Lehrperson trifft die übrigen Disziplinarmassnahmen. Sie begründet sie gegenüber den Betroffenen. Ihre Anordnungen sind endgültig.
 
-10.2401
-Artikel 13
+## 3.6 Lehrpersonen
 
-Unterrichtszeit
+###### Artikel 22 Anstellung und Mindestanforderungen
 
-1 Die Unterrichtszeit gemäss Stundentafel ist in der Regel gleichmässig auf
+<sup>1</sup> Der Mittelschulrat stellt die Lehrpersonen an.
 
-die Schulwochen zu verteilen.
+<sup>2</sup> Angestellt werden kann, wer über eine qualifizierte fachliche und pädagogische Ausbildung verfügt. Im Übrigen gelten die Mindestanforderungen gemäss Artikel 7 MAR (SR 413.11).
 
-2 Jede Schülerin und jeder Schüler hat Anspruch auf zwei schulfreie Halb-
+###### Artikel 23 \* Anstellungsverhältnis
 
-tage oder einen ganzen schulfreien Werktag pro Woche.
-Artikel 14
+<sup>1</sup> Das Anstellungsverhältnis der Lehrpersonen richtet sich nach der Personalverordnung (RB 2.4211).
 
-Absenzen
+# 4 Schulinstanzen
 
-1 Als Absenz gilt die nicht voraussehbare beziehungsweise nicht bewilligte
+## 4.1 Organe der Schule
 
-Abwesenheit von der Schule.
+###### Artikel 24 Organe
 
-2 Die Schulleitung erlässt dazu Richtlinien.
+<sup>1</sup> Organe der Schule sind:
 
-Artikel 15
+- a) der Mittelschulrat
+- b) die Prüfungskommissionen
+- c) die Schulleitung
+- d) die Konferenz der Lehrpersonen
+- e) die Verwaltung
 
-Beurlaubung
+### 4.1.1 Mittelschulrat
 
-1 Als Beurlaubung gilt die bewilligte Abwesenheit vom Unterricht.
-2 Die Schulleitung erlässt dazu Richtlinien.
-3 Die Schulleitung kann mit Zustimmung des Mittelschulrates ein Selbstdis-
+###### Artikel 25 Zusammensetzung und Wahl
 
-pensationssystem für Schülerinnen und Schüler einführen.
-3. Abschnitt:
+<sup>1</sup> Der Mittelschulrat besteht aus sieben Mitgliedern.
 
-Schulbetrieb
+<sup>2</sup> Die Bildungsdirektorin oder der Bildungsdirektor übernimmt von Amtes wegen das Präsidium. Die übrigen Mitglieder werden vom Regierungsrat auf die ordentliche Amtsdauer für kantonale Behörden gewählt. \*
 
-Artikel 16
+<sup>3</sup> Die Schulleitung besorgt das Sekretariat des Mittelschulrates.
 
-Lehrplan, Stundentafel und Stundenplan
+<sup>4</sup> Eine Vertretung der Schulleitung und eine von der Konferenz der Lehrpersonen delegierte Lehrperson nehmen mit beratender Stimme an den Sitzungen des Mittelschulrates teil. Bei Bedarf hat die Schulverwaltung mit beratender Stimme Einsitz.
 
-1 Der Erziehungsrat erlässt den Lehrplan und die Stundentafel für die 1. und
+###### Artikel 26 Allgemeine Aufgaben
 
-2. Klasse des Gymnasiums (Untergymnasium).
+<sup>1</sup> Der Mittelschulrat sorgt für eine erfolgreiche und zeitgemässe Führung und Entwicklung der Mittelschule.
 
-2 Der Mittelschulrat erlässt die übrigen Lehrpläne und Stundentafeln. Er
+<sup>2</sup> Er beaufsichtigt die übrigen Schulorgane.
 
-berücksichtigt für das 9. Schuljahr die Interessen der Volksschule.
+<sup>3</sup> Darüber hinaus hat er:
 
-3 Die Schulleitung erstellt unter Mitsprache der Lehrerschaft die Stunden-
+- a) in schulischen Belangen zu entscheiden, soweit der Entscheid nicht ausdrücklich einer andern Behörde zugewiesen ist
+- b) allgemeine Weisungen gegenüber der Schule zu erlassen
+- c) Rahmenbedingungen für die Qualitätssicherung und ‑förderung der Schule festzulegen
+- d) alle weiteren Aufgaben zu erfüllen, die ihm diese Verordnung überträgt
 
-pläne und teilt den Lehrpersonen die Pensen zu.
-Artikel 17
+###### Artikel 27 Besondere Aufgaben: in schulpolitischer Hinsicht
 
-Übertritt und Promotion
+<sup>1</sup> Der Mittelschulrat hat:
 
-1 Der Erziehungsrat erlässt ein Reglement zum Übertritt der Schülerinnen
+- a) das Leitbild für die Schule zu erlassen
+- b) die Prüfungsreglemente zu erlassen
+- c) die Richtlinien für die Fort- und Weiterbildung der Lehrpersonen festzulegen
+- d) die Schulversuche zu bewilligen
 
-und Schüler in die ersten drei Gymnasialklassen8 und zur Promotion bis
-zum Eintritt in die 3. Klasse9.
+###### Artikel 28 Besondere Aufgaben: in personeller Hinsicht
 
-2 Der Mittelschulrat erlässt entsprechende Vorschriften für die Schülerinnen
+<sup>1</sup> Der Mittelschulrat hat:
 
-und Schüler der übrigen Klassen.
-8
-9
+- a) dem Regierungsrat den Anstellungsantrag für das Rektorat zu stellen
+- b) die Vertretung der Schule in innerkantonale und interkantonale Kommissionen zu wählen
+- c) \* auf Antrag der Schulleitung, mit Ausnahme der Mitarbeitenden des Hauswartsdienstes, die Mitarbeitenden von Verwaltung und Sekretariat anzustellen
+- d) die Zuweisung der Sonderaufgaben zu genehmigen
 
-RB 10.1711
-RB 10.2418
+###### Artikel 29 Besondere Aufgaben: in schulbetrieblicher Hinsicht
 
-5
+<sup>1</sup> Der Mittelschulrat hat:
 
-10.2401
-Artikel 18
+- a) die Dauer der Lektionen zu bestimmen
+- b) den Grundsatzentscheid über die Einrichtung der Schuldienste zu treffen
+- c) die Absenzen- und Beurlaubungsordnung zu genehmigen
+- d) die Pflichtenhefte für die Schulleitung und für die Sonderaufgaben zu erlassen
+- e) die Pflichtenhefte für Verwaltung, Lehrpersonen, Spezialbeauftragte und das übrige Personal zu genehmigen
 
-Lehrmittel
+###### Artikel 30 Besondere Aufgaben: in administrativer Hinsicht
 
-1 Der Erziehungsrat bestimmt die obligatorischen Lehrmittel für die ersten
+<sup>1</sup> Der Mittelschulrat verabschiedet zuhanden der zuständigen kantonalen Instanzen Budget, Rechnung und allfällige Spezialkreditbegehren.
 
-zwei Gymnasialklassen.
+<sup>2</sup> Er beantragt zuhanden der kantonalen Instanzen bauliche Projekte.
 
-2 In den übrigen Klassen sind die Lehrpersonen in der Wahl der Lehrmittel
+<sup>3</sup> Er genehmigt den Rechenschaftsbericht des Rektorats.
 
-frei, sofern die Schulleitung nicht etwas anderes vorschreibt.
+###### Artikel 31 Delegation von Aufgaben und Befugnissen
 
-3 Die Schulleitung sorgt dafür, dass bei der Wahl der Lehrmittel ein ange-
+<sup>1</sup> Der Mittelschulrat kann Aufgaben und Befugnisse nach dieser Verordnung einem andern Organ der Schule allgemein oder im Einzelfall delegieren.
 
-messener Kostenrahmen beachtet wird.
-4. Abschnitt:
+### 4.1.2 Prüfungskommissionen
 
-Klassengrösse
+###### Artikel 32 Wahl und Aufgabe
 
-Artikel 19
+<sup>1</sup> Der Mittelschulrat wählt die Prüfungskommissionen.
 
-Schülerzahl
+<sup>2</sup> Die Prüfungskommissionen nehmen die Prüfungen an der Mittelschule nach Massgabe der eidgenössischen und kantonalen Vorschriften ab.
 
-1 Eine Abteilung darf auf die Dauer die Schülerzahl von 24 nicht über- und
+<sup>3</sup> Die Entschädigung der Mitglieder der Prüfungskommissionen erfolgt gemäss Nebenamtsverordnung (RB 2.2251). \*
 
-von 12 nicht unterschreiten. Für die Schülerzahlen von Fachabteilungen und
-von Wahlfachveranstaltungen erlässt der Mittelschulrat Richtlinien.
-2 Über zeitweilige Abweichungen von der Schülerzahl nach Absatz 1
+### 4.1.3 Schulleitung
 
-entscheidet der Mittelschulrat.
-5. Abschnitt:
+###### Artikel 33 Rektorat und übrige Schulleitung
 
-Eltern, Schülerinnen und Schüler
+<sup>1</sup> Der Regierungsrat stellt auf Antrag des Mittelschulrats die Rektorin oder den Rektor (Rektorat) an. Der Mittelschulrat stellt die übrige Schulleitung an.
 
-Artikel 20
+<sup>2</sup> Das Arbeitsverhältnis des Rektorats richtet sich nach jenem der kantonalen Angestellten. Das Rektorat trägt die Gesamtverantwortung für die Führung der Mittelschule. Es ist dem Mittelschulrat für seine Geschäftsführung verantwortlich. \*
 
-Rechte, Pflichten und Disziplinarmassnahmen
+<sup>3</sup> Es hat insbesondere:
 
-Die Rechte und Pflichten der Eltern sowie der Schülerinnen und Schüler
-und die Disziplinarmassnahmen richten sich sinngemäss nach der Schulgesetzgebung.
-Artikel 21
+- a) die Verantwortung für die gesamte Personalführung zu tragen
+- b) die Verwaltung und die Hauswartdienste zu leiten
+- c) Aushilfen und Stellvertretungen anzustellen
+- d) die Sonderaufgaben den einzelnen Lehrpersonen zuzuweisen
+- e) die dem Schulbetrieb dienenden Einrichtungen zu verwalten
 
-Zuständigkeit zur Anordnung von Disziplinarmassnahmen
+<sup>4</sup> Die übrige Schulleitung unterstützt das Rektorat bei der Erfüllung seiner Aufgaben.
 
-1 Die Schulleitung ist für folgende Disziplinarmassnahmen zuständig:
+### 4.1.4 Konferenz der Lehrpersonen
 
-a) Verweis;
-b) disziplinarische Bemerkung im Zeugnis;
-c) zeitweisen Ausschluss aus der Schule, der länger als drei Schulhalbtage
-dauern soll;
-d) dauernden Ausschluss aus der Schule.
-2 Die Disziplinarmassnahmen nach Absatz 1 ergehen in Verfügungsform.
-3 Die Lehrperson trifft die übrigen Disziplinarmassnahmen. Sie begründet
+###### Artikel 34 Aufgaben
 
-sie gegenüber den Betroffenen. Ihre Anordnungen sind endgültig.
+<sup>1</sup> Die Konferenz der Lehrpersonen ist mitverantwortlich für die Gestaltung des Schulbetriebes und die Weiterentwicklung der Schule. Sie erfüllt diese Aufgabe, indem sie insbesondere:
 
-6
+- a) Vernehmlassungen und Meinungsäusserungen zu allen wichtigen Schulfragen abgibt
+- b) bei der Besetzung der Schulleitung angehört wird
 
-10.2401
-6. Abschnitt:
+### 4.1.5 Verwaltung, Sekretariat und Hauswartdienste
 
-Lehrpersonen
+###### Artikel 35 Pflichtenhefte
 
-Artikel 22
+<sup>1</sup> Das Rektorat legt die Pflichtenhefte für Verwaltung, Sekretariat und Hauswartdienste fest.
 
-Anstellung und Mindestanforderungen
+<sup>2</sup> Das Pflichtenheft der Hauswartdienste ist mit dem für den Hochbau zuständigen Amt[^1] abzustimmen.
 
-1 Der Mittelschulrat stellt die Lehrpersonen an.
-2 Angestellt werden kann, wer über eine qualifizierte fachliche und pädago-
+## 4.2 Kantonale Instanzen
 
-gische Ausbildung verfügt. Im Übrigen gelten die Mindestanforderungen
-gemäss Artikel 7 MAR10.
-Artikel 2311
+###### Artikel 36 Regierungsrat
 
-Anstellungsverhältnis
+<sup>1</sup> Der Regierungsrat übt die oberste Aufsicht über das Mittelschulwesen aus. Er erfüllt diese Aufgabe durch die zuständige Direktion[^2].
 
-Das Anstellungsverhältnis der Lehrpersonen richtet sich nach der Personalverordnung12.
-4. Kapitel:
+<sup>2</sup> Er ist zudem zuständig:
 
-SCHULINSTANZEN
+- a) das Personal der Mittelschule anzustellen, soweit die Anstellung nicht einem Organ der Schule übertragen ist
+- b) den Voranschlag und die Rechnung dem Landrat zur Genehmigung zu unterbreiten
 
-1. Abschnitt:
+###### Artikel 37 Erziehungsrat
 
-Organe der Schule
+<sup>1</sup> Der Erziehungsrat entscheidet schulpolitische Angelegenheiten für das 1. und 2. Gymnasialjahr. Dabei berücksichtigt er die Interessen der Volks- und der Mittelschule.
 
-Artikel 24
+<sup>2</sup> Er erlässt die notwendigen Ausführungsbestimmungen, um die Koordination der Schulsysteme zu gewährleisten.
 
-Organe
+# 5 Rechtsschutz
 
-Organe der Schule sind:
-a) der Mittelschulrat;
-b) die Prüfungskommissionen;
-c) die Schulleitung;
-d) die Konferenz der Lehrpersonen;
-e) die Verwaltung.
-1. Unterabschnitt:
-Artikel 25
+###### Artikel 38 \* Rechtsschutz
 
-Mittelschulrat
+<sup>1</sup> Verfügungen der Mittelschule können mit Verwaltungsbeschwerde beim Mittelschulrat angefochten werden.
 
-Zusammensetzung und Wahl
+<sup>2</sup> Beschwerdeentscheide des Mittelschulrats können mit Verwaltungsgerichtsbeschwerde beim Obergericht angefochten werden.
 
-1 Der Mittelschulrat besteht aus sieben Mitgliedern.
-2 Die Erziehungsdirektorin oder der Erziehungsdirektor übernimmt von
+<sup>3</sup> Erstinstanzliche Verfügungen des Mittelschulrats können mit Verwaltungsbeschwerde beim Regierungsrat angefochten werden.
 
-Amtes wegen das Präsidium. Die übrigen Mitglieder werden vom Regierungsrat auf die ordentliche Amtsdauer für kantonale Behörden gewählt.
-3 Die Schulleitung besorgt das Sekretariat des Mittelschulrates.
+###### Artikel 39 Kompetenzkonflikte
 
-SR 413.11
-Fassung gemäss LRB vom 5. November 2007, in Kraft gesetzt auf den 1. August 2008
-(AB vom 16. November 2007).
-12
-RB 2.4211
-10
-11
+<sup>1</sup> Kompetenzkonflikte zwischen Schulorganen entscheidet der Mittelschulrat oder, wenn dieser betroffen ist, der Regierungsrat.
 
-7
+# 6 Übergangs- und Schlussbestimmungen
 
-10.2401
-4 Eine Vertretung der Schulleitung und eine von der Konferenz der Lehrper-
+###### Artikel 40 Aufhebung bisherigen Rechts
 
-sonen delegierte Lehrperson nehmen mit beratender Stimme an den
-Sitzungen des Mittelschulrates teil. Bei Bedarf hat die Schulverwaltung mit
-beratender Stimme Einsitz.
-Artikel 26
+<sup>1</sup> Die Verordnung über das Mittelschulwesen vom 13. November 1985 wird aufgehoben.
 
-Allgemeine Aufgaben
+###### Artikel 41 Inkrafttreten
 
-1 Der Mittelschulrat sorgt für eine erfolgreiche und zeitgemässe Führung
+<sup>1</sup> Diese Verordnung untersteht dem fakultativen Referendum.
 
-und Entwicklung der Mittelschule.
+<sup>2</sup> Der Regierungsrat bestimmt, wann sie in Kraft tritt[^3]. Er kann sie schrittweise in Kraft setzen.
 
-2 Er beaufsichtigt die übrigen Schulorgane.
-3 Darüber hinaus hat er:
+AB 14.04.2000
 
-a) in schulischen Belangen zu entscheiden, soweit der Entscheid nicht
-ausdrücklich einer andern Behörde zugewiesen ist;
-b) allgemeine Weisungen gegenüber der Schule zu erlassen;
-c) Rahmenbedingungen für die Qualitätssicherung und -förderung der
-Schule festzulegen;
-d) alle weiteren Aufgaben zu erfüllen, die ihm diese Verordnung überträgt.
-Artikel 27
+# Änderungstabelle - Nach Beschluss
 
-Besondere Aufgaben
-a) in schulpolitischer Hinsicht
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 05.04.2000 | 01.01.2001 | Erlass | Erstfassung | AB 14.04.2000 |
+| 05.11.2007 | 01.08.2008 | Artikel 23 | totalrevidiert | AB 16.11.2007 |
+| 05.11.2007 | 01.01.2008 | Artikel 33 Abs. 2 | geändert | AB 16.11.2007 |
+| 21.06.2023 | 01.08.2023 | Ingress | geändert | AB 30.06.2023 |
+| 21.06.2023 | 01.08.2023 | Artikel 1 | totalrevidiert | AB 30.06.2023 |
+| 21.06.2023 | 01.08.2023 | Artikel 2 Abs. 1 | geändert | AB 30.06.2023 |
+| 21.06.2023 | 01.08.2023 | Artikel 6 | totalrevidiert | AB 30.06.2023 |
+| 21.06.2023 | 01.08.2023 | Artikel 7 Abs. 1 | geändert | AB 30.06.2023 |
+| 21.06.2023 | 01.08.2023 | Artikel 16 Abs. 2 | geändert | AB 30.06.2023 |
+| 21.06.2023 | 01.08.2023 | Artikel 20 | totalrevidiert | AB 30.06.2023 |
+| 21.06.2023 | 01.08.2023 | Artikel 25 Abs. 2 | geändert | AB 30.06.2023 |
+| 21.06.2023 | 01.08.2023 | Artikel 28 Abs. 1, c) | geändert | AB 30.06.2023 |
+| 21.06.2023 | 01.08.2023 | Artikel 32 Abs. 3 | eingefügt | AB 30.06.2023 |
+| 21.06.2023 | 01.08.2023 | Artikel 38 | totalrevidiert | AB 30.06.2023 |
 
-Der Mittelschulrat hat:
-a) das Leitbild für die Schule zu erlassen;
-b) die Prüfungsreglemente zu erlassen;
-c) die Richtlinien für die Fort- und Weiterbildung der Lehrpersonen festzulegen;
-d) die Schulversuche zu bewilligen.
-Artikel 28
+# Änderungstabelle - Nach Artikel
 
-b) in personeller Hinsicht
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 05.04.2000 | 01.01.2001 | Erstfassung | AB 14.04.2000 |
+| Ingress | 21.06.2023 | 01.08.2023 | geändert | AB 30.06.2023 |
+| Artikel 1 | 21.06.2023 | 01.08.2023 | totalrevidiert | AB 30.06.2023 |
+| Artikel 2 Abs. 1 | 21.06.2023 | 01.08.2023 | geändert | AB 30.06.2023 |
+| Artikel 6 | 21.06.2023 | 01.08.2023 | totalrevidiert | AB 30.06.2023 |
+| Artikel 7 Abs. 1 | 21.06.2023 | 01.08.2023 | geändert | AB 30.06.2023 |
+| Artikel 16 Abs. 2 | 21.06.2023 | 01.08.2023 | geändert | AB 30.06.2023 |
+| Artikel 20 | 21.06.2023 | 01.08.2023 | totalrevidiert | AB 30.06.2023 |
+| Artikel 23 | 05.11.2007 | 01.08.2008 | totalrevidiert | AB 16.11.2007 |
+| Artikel 25 Abs. 2 | 21.06.2023 | 01.08.2023 | geändert | AB 30.06.2023 |
+| Artikel 28 Abs. 1, c) | 21.06.2023 | 01.08.2023 | geändert | AB 30.06.2023 |
+| Artikel 32 Abs. 3 | 21.06.2023 | 01.08.2023 | eingefügt | AB 30.06.2023 |
+| Artikel 33 Abs. 2 | 05.11.2007 | 01.01.2008 | geändert | AB 16.11.2007 |
+| Artikel 38 | 21.06.2023 | 01.08.2023 | totalrevidiert | AB 30.06.2023 |
 
-Der Mittelschulrat hat:
-a) dem Regierungsrat den Anstellungsantrag für das Rektorat zu stellen;
-b) die Vertretung der Schule in innerkantonale und interkantonale
-Kommissionen zu wählen;
-c) …13;
-d) die Zuweisung der Sonderaufgaben zu genehmigen.
-
-Aufgehoben durch LRB vom 5. November 2007, in Kraft gesetzt auf den 1. August 2008
-(AB vom 16. November 2007).
-13
-
-8
-
-10.2401
-Artikel 29
-
-c) in schulbetrieblicher Hinsicht
-
-Der Mittelschulrat hat:
-a) die Dauer der Lektionen zu bestimmen;
-b) den Grundsatzentscheid über die Einrichtung der Schuldienste zu
-treffen;
-c) die Absenzen- und Beurlaubungsordnung zu genehmigen;
-d) die Pflichtenhefte für die Schulleitung und für die Sonderaufgaben zu
-erlassen;
-e) die Pflichtenhefte für Verwaltung, Lehrpersonen, Spezialbeauftragte und
-das übrige Personal zu genehmigen.
-Artikel 30
-
-d) in administrativer Hinsicht
-
-1 Der Mittelschulrat verabschiedet zuhanden der zuständigen kantonalen
-
-Instanzen Budget, Rechnung und allfällige Spezialkreditbegehren.
-
-2 Er beantragt zuhanden der kantonalen Instanzen bauliche Projekte.
-3 Er genehmigt den Rechenschaftsbericht des Rektorats.
-
-Artikel 31
-
-Delegation von Aufgaben und Befugnissen
-
-Der Mittelschulrat kann Aufgaben und Befugnisse nach dieser Verordnung
-einem andern Organ der Schule allgemein oder im Einzelfall delegieren.
-2. Unterabschnitt:
-Artikel 32
-
-Prüfungskommissionen
-
-Wahl und Aufgabe
-
-1 Der Mittelschulrat wählt die Prüfungskommissionen.
-2 Die Prüfungskommissionen nehmen die Prüfungen an der Mittelschule
-
-nach Massgabe der eidgenössischen und kantonalen Vorschriften ab.
-3. Unterabschnitt:
-Artikel 33
-
-Schulleitung
-
-Rektorat und übrige Schulleitung
-
-1 Der Regierungsrat stellt auf Antrag des Mittelschulrats die Rektorin oder
-
-den Rektor (Rektorat) an. Der Mittelschulrat stellt die übrige Schulleitung an.
-2 Das Arbeitsverhältnis des Rektorats richtet sich nach jenem der kanto-
-
-nalen Angestellten. Das Rektorat trägt die Gesamtverantwortung für die
-
-9
-
-10.2401
-Führung der Mittelschule. Es ist dem Mittelschulrat für seine Geschäftsführung verantwortlich.14
-3 Es hat insbesondere:
-
-a) die Verantwortung für die gesamte Personalführung zu tragen;
-b) die Verwaltung und die Hauswartdienste zu leiten;
-c) Aushilfen und Stellvertretungen anzustellen;
-d) die Sonderaufgaben den einzelnen Lehrpersonen zuzuweisen;
-e) die dem Schulbetrieb dienenden Einrichtungen zu verwalten.
-4 Die übrige Schulleitung unterstützt das Rektorat bei der Erfüllung seiner
-
-Aufgaben.
-
-4. Unterabschnitt:
-Artikel 34
-
-Konferenz der Lehrpersonen
-
-Aufgaben
-
-Die Konferenz der Lehrpersonen ist mitverantwortlich für die Gestaltung des
-Schulbetriebes und die Weiterentwicklung der Schule. Sie erfüllt diese
-Aufgabe, indem sie insbesondere:
-a) Vernehmlassungen und Meinungsäusserungen zu allen wichtigen Schulfragen abgibt;
-b) bei der Besetzung der Schulleitung angehört wird.
-5. Unterabschnitt:
-
-Artikel 35
-
-Verwaltung, Sekretariat und Hauswart dienste
-
-Pflichtenhefte
-
-1 Das Rektorat legt die Pflichtenhefte für Verwaltung, Sekretariat und Haus-
-
-wartdienste fest.
-
-2 Das Pflichtenheft der Hauswartdienste ist mit dem für den Hochbau
-
-zuständigen Amt15 abzustimmen.
-
-Fassung gemäss LRB vom 5. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 16. November 2007).
-15
-Amt für Hochbau; siehe Organisationsreglement (RB 2.3322).
-14
-
-10
-
-10.2401
-2. Abschnitt:
-
-Kantonale Instanzen
-
-Artikel 36
-
-Regierungsrat
-
-1 Der Regierungsrat übt die oberste Aufsicht über das Mittelschulwesen
-
-aus. Er erfüllt diese Aufgabe durch die zuständige Direktion 16.
-2 Er ist zudem zuständig:
-
-a) das Personal der Mittelschule anzustellen, soweit die Anstellung nicht
-einem Organ der Schule übertragen ist;
-b) den Voranschlag und die Rechnung dem Landrat zur Genehmigung zu
-unterbreiten.
-Artikel 37
-
-Erziehungsrat
-
-1 Der Erziehungsrat entscheidet schulpolitische Angelegenheiten für das 1.
-
-und 2. Gymnasialjahr. Dabei berücksichtigt er die Interessen der Volks- und
-der Mittelschule.
-2 Er erlässt die notwendigen Ausführungsbestimmungen, um die Koordina-
-
-tion der Schulsysteme zu gewährleisten.
-5. Kapitel:
-
-RECHTSSCHUTZ
-
-Artikel 38
-
-Rechtsschutz
-
-Der Rechtsschutz richtet sich sinngemäss nach den Bestimmungen des
-Schulgesetzes und der Schulverordnung17.
-Artikel 39
-
-Kompetenzkonflikte
-
-Kompetenzkonflikte zwischen Schulorganen entscheidet der Mittelschulrat
-oder, wenn dieser betroffen ist, der Regierungsrat.
-6. Kapitel:
-
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-
-Artikel 40
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung über das Mittelschulwesen vom 13. November 198518 wird
-aufgehoben.
-
-Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
-RB 10.1115
-18
-RB 10.2401
-16
-17
-
-11
-
-10.2401
-Artikel 41
-
-Inkrafttreten
-
-1 Diese Verordnung untersteht dem fakultativen Referendum.
-2 Der Regierungsrat bestimmt, wann sie in Kraft tritt19. Er kann sie schritt-
-
-weise in Kraft setzen.
-
-Im Namen des Landrates
-Der Präsident: Josef Gisler-Gamma
-Der Kanzleidirektor: Dr. Peter Huber
-
-Vom Regierungsrat in Kraft gesetzt auf den auf den 1. Januar 2001 (AB vom 24. November 2000).
-19
-
-12
+[^1]: Amt für Hochbau; siehe Organisationsreglement (RB 2.3322).
+[^2]: Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+[^3]: Vom Regierungsrat in Kraft gesetzt auf den auf den 1. Januar 2001 (AB vom 24. November 2000).
