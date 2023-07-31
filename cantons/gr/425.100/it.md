@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.100"
 title: "Verordnung über die Organisation der Mittelschulen mit kantonaler Trägerschaft"
 lang: "it"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219897/it"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231300/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8889"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza concernente l'organizzazione delle scuole medie
 superiori con ente responsabile cantonale (Ordinanza
 sull'organizzazione delle scuole medie superiori, OOSMS)
-del 22 febbraio 2022 (stato 1 agosto 2022)
+del 22 febbraio 2022 (stato 1 agosto 2023)
 
 emanata dal Governo il 22 febbraio 2022
 visto l'art. 20 cpv. 1 della legge sulle scuole medie superiori1)
@@ -73,8 +73,9 @@ Art. 4
 Membri della direzione scolastica, volume d'impiego, rilevamento
 dell'orario di lavoro
 1
-Il rettore è presidente della direzione scolastica conformemente all'articolo 63 capoverso 1 della legge sul personale1). Gli altri membri della direzione scolastica sono
-il supplente del rettore (corettore) e di norma almeno un'altra persona (prorettore).
+Il rettore è presidente della direzione scolastica. Gli altri membri della direzione
+scolastica sono il supplente del rettore (corettore) e di norma almeno un'altra persona
+(prorettore). *
 2
 Il volume d'impiego per la direzione scolastica nonché la composizione della direzione scolastica per ciascuna scuola media superiore con ente responsabile cantonale
 sono disciplinati nell'allegato 1.
@@ -98,20 +99,17 @@ Obbligo di insegnare per i membri della direzione scolastica
 1
 Nella media di quattro anni scolastici, il rettore tiene due lezioni settimanali su
 base annua per anno scolastico.
-1)
 
 2
-
-CSC 170.400
 
 425.100
-2
-
 Nella media di quattro anni scolastici, il corettore tiene quattro lezioni settimanali
 su base annua per anno scolastico.
 3
 Nella media di quattro anni scolastici, il prorettore tiene sei lezioni settimanali su
 base annua per anno scolastico.
+2
+
 Art. 7
 
 Riduzione a tempo determinato dell'obbligo di insegnare per i membri della direzione scolastica
@@ -165,11 +163,14 @@ almeno un membro della direzione scolastica. Il rettore decide in merito a eccez
 Art. 12
 Impiego con contratto variabile
 1
-A seconda delle esigenze d'esercizio, gli insegnanti vengono assunti a tempo determinato o indeterminato con un contratto variabile.
+A seconda delle esigenze d'esercizio, gli insegnanti vengono assunti a tempo determinato o indeterminato con un contratto variabile. Il periodo di prova dura sei
+mesi. *
 2
 I contratti variabili per un «impiego a tempo determinato» iniziano il 1° agosto e
-terminano il 31 luglio. Il termine di disdetta ammonta a un mese nel primo anno
-d'impiego, a quattro mesi nel secondo e nel terzo anno d'impiego.
+terminano il 31 luglio. Essi possono essere disdetti con effetto al 31 gennaio o al
+31 luglio. Il termine di disdetta ammonta a: *
+a) * durante il periodo di prova: un mese;
+b) * dopo il periodo di prova: quattro mesi.
 3
 Un impiego con un contratto variabile senza scadenza viene definito «impiego a
 tempo indeterminato». I contratti variabili per un impiego a tempo indeterminato iniziano di norma il 1° agosto e possono essere disdetti con effetto al 31 gennaio o al
@@ -182,24 +183,25 @@ prolunga automaticamente di un ulteriore anno scolastico.
 2
 Dopo una durata di impiego complessiva di tre anni con un rapporto di lavoro a
 tempo determinato, in caso di continuazione esso deve essere trasferito in un impie go a tempo indeterminato, qualora la formazione specialistica e professionale necessaria per insegnare presso una scuola media superiore sia stata conclusa con successo.
-3
-Qualora non sia possibile un trasferimento in un impiego a tempo indeterminato secondo le disposizioni di cui al capoverso 2, il rapporto contrattuale deve essere sciolto oppure all'Ufficio deve essere presentata una richiesta scritta motivata di proroga
-di un anno dell'impiego a tempo determinato. L'Ufficio può autorizzare al massimo
-due proroghe di un anno.
 
 4
 
 425.100
+Qualora non sia possibile un trasferimento in un impiego a tempo indeterminato secondo le disposizioni di cui al capoverso 2, il rapporto contrattuale deve essere sciolto oppure all'Ufficio deve essere presentata una richiesta scritta motivata di proroga
+di un anno dell'impiego a tempo determinato. L'Ufficio può autorizzare al massimo
+due proroghe di un anno.
+3
+
 3.3. VOLUME DI LAVORO ANNUO E PROGETTI DI
 PERFEZIONAMENTO PROFESSIONALE
 Art. 14
 Volume di lavoro annuo
 1
 Il volume di lavoro annuo per insegnanti impiegati al 100 per cento ammonta a
-2016 ore di lavoro. Esso viene calcolato sulla base del saldo del volume di lavoro
+1981,50 ore di lavoro. Esso viene calcolato sulla base del saldo del volume di lavoro
 dell'anno scolastico precedente, del volume di lavoro standard nonché dei compiti
 supplementari e comprende 26 lezioni da 40 minuti durante 38 settimane di lezioni
-in caso di volume di lavoro del 100 per cento.
+in caso di volume di lavoro del 100 per cento. *
 2
 Nel volume di lavoro annuo pari al 100 per cento sono inclusi compiti supplementari per incarichi specifici in relazione alla scuola in misura di 60 ore indicative per
 insegnanti specialisti II, per insegnanti di scuola media superiore I nella classe di
@@ -221,6 +223,10 @@ Art. 16
 Approvazione del volume di lavoro annuo
 1
 La rappresentazione sinottica del volume di lavoro annuo di tutti gli insegnanti viene approvata dal Dipartimento.
+
+5
+
+425.100
 Art. 17
 Supplemento standard e adeguamento del volume di lavoro
 1
@@ -231,12 +237,7 @@ attività manuali/tessili ed economia/lavoro/economia domestica quale materia
 fondamentale, ora di classe, materie facoltative (senza latino I e II, ma inclusi
 i corsi per la promozione dei talenti), direzione delle formazioni musicali
 coro, banda dei cadetti, orchestra;
-
-5
-
-425.100
 b)
-
 supplemento standard di due lezioni settimanali su base annua: Deutsch/tudestg/tedesco, romancio e italiano quale prima lingua, matematica e inglese;
 c)
 supplemento standard di una lezione settimanale su base annua: tutte le altre
@@ -269,8 +270,12 @@ Insegnante specialista II (insegnante di 18
 attività manuali/tessili, informazione/comunicazione/amministrazione ed economia/lavoro/economia domestica)
 Insegnante di scuola media superiore I
 
+6
+
 20
 
+425.100
+Classe di funzione
 Insegnante di scuola media superiore II
 
 21
@@ -281,11 +286,7 @@ Cambio della classe di stipendio
 Per la durata dell'introduzione gli insegnanti devono essere attribuiti alla classe di
 stipendio inferiore alla rispettiva classe di funzione (classe d'avvio); lo stipendio
 all'interno della classe di funzione viene stabilito dall'Ufficio in accordo con l'Ufficio del personale su richiesta del rettore.
-6
-
-425.100
 2
-
 Gli insegnanti privi di un diploma di insegnante conforme al livello devono essere
 attribuiti alla classe immediatamente inferiore alla classe di funzione.
 3
@@ -317,6 +318,9 @@ scuola media di commercio/di informatica, per lavoro
 Assistenza in caso di periodo di pratica 0,200
 di lunga durata presso la scuola media di
 commercio/di informatica, per praticante
+7
+
+425.100
 Art. 23
 Congedo per anzianità di servizio
 1
@@ -324,10 +328,6 @@ Nel primo anno in cui viene concesso, il congedo per anzianità di servizio vien
 considerato nel volume d'insegnamento. In relazione alla fruizione di un congedo di
 perfezionamento, il congedo per anzianità di servizio può essere combinato con il
 congedo di perfezionamento:
-
-7
-
-425.100
 Volume di lavoro annuo: 26 lezioni
 settimanali su base annua
 10 giorni di congedo per anzianità di
@@ -341,35 +341,44 @@ servizio incluso supplemento standard
 2,250
 
 Art. 24
-Sgravio per anzianità
+Adeguamento individuale delle vacanze *
 1
-Agli insegnanti che prima del 1° agosto hanno compiuto 58 anni nonché agli insegnanti che prima del 1° agosto hanno compiuto 61 anni viene concesso lo sgravio
-per anzianità seguente sotto forma di adeguamento del volume di lavoro:
+Per il diritto a vacanze che supera le quattro settimane, agli insegnanti viene con cesso il seguente adeguamento del volume di lavoro sotto forma di adeguamento individuale delle vacanze, incluso il supplemento standard: *
 Volume di lavoro annuo: 26 lezioni
 settimanali su base annua
-Sgravio per anzianità a partire dai
-58 anni compiuti
+Fino all'anno civile compreso nel quale
+il collaboratore compie 57 anni *
 
-1,500
+0,520 *
 
-Sgravio per anzianità a partire dai
-61 anni compiuti
+Fino all'anno civile compreso nel quale
+il collaboratore compie 60 anni *
 
-3,500
+1,560 *
 
+Fino all'anno civile compreso nel quale
+il collaboratore va in pensione *
+
+3,640
+
+L'adeguamento individuale delle vacanze immediatamente successivo viene concesso nell'anno scolastico che inizia nell'anno civile in cui viene raggiunta l'età determinante. *
 2
-
-Lo sgravio per anzianità viene calcolato in proporzione diretta del volume di lavoro
-annuo dell'insegnante.
+L'adeguamento individuale delle vacanze viene calcolato in proporzione diretta del
+volume di lavoro annuo dell'insegnante. *
 3
 Il saldo del volume di lavoro relativo all'anno precedente e l'adeguamento del volume di lavoro per il congedo per anzianità di servizio non vengono considerati nel
-calcolo dello sgravio per anzianità.
+calcolo dell'adeguamento individuale delle vacanze. *
+1bis
+
 Art. 25
 Adeguamenti individuali del volume di lavoro
 1
 Per via di esigenze relative all'attività scolastica, il rettore può chiedere all'Ufficio
 ulteriori adeguamenti del volume di lavoro.
 
+8
+
+425.100
 4. Conferenze ed eventi dell'intera scuola
 Art. 26
 
@@ -382,14 +391,8 @@ plenum è obbligatoria.
 2
 Il rettore invita tutti gli insegnanti almeno dieci giorni prima dello svolgimento del
 plenum, indicando l'ordine del giorno. Deve essere svolto almeno un plenum per semestre.
-
-8
-
-425.100
 3
-
 Il rettore deve convocare il plenum se almeno un terzo degli insegnanti lo richiede.
-
 Art. 27
 2. Competenze
 1
@@ -424,10 +427,14 @@ Nel corso di un anno scolastico, la scuola media superiore ha a disposizione al
 massimo due giornate d'insegnamento da destinare a eventi dell'intera scuola. Fanno
 eccezione al massimo due settimane a tema, escursioni scientifiche sul campo ed
 eventi di classe.
-2
+
+9
+
+425.100
 Qualora l'intervento in settimane di progetto, giornate a tema o a blocco si scosti in
 positivo o in negativo del 15 per cento rispetto al volume di lavoro proporzionale annuo, il rettore stabilisce in un regolamento la compensazione delle lezioni singole
 supplementari prestate.
+2
 
 5. Disposizioni finali
 Art. 30
@@ -437,47 +444,294 @@ Il Dipartimento emana un regolamento quadro relativo all'esecuzione della presen
 ordinanza.
 2
 L'esecuzione compete all'Ufficio.
-9
+
+10
 
 425.100
 
 Tabella modifiche - Secondo decisione
 Decisione
 22.02.2022
-
-10
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
 
 Entrata in vigore
 01.08.2022
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+
+30.05.2023
+
+01.08.2023
+
+30.05.2023
+
+01.08.2023
+
+30.05.2023
+
+01.08.2023
+
+30.05.2023
+
+01.08.2023
+
+30.05.2023
+30.05.2023
+30.05.2023
+
+01.08.2023
+01.08.2023
+01.08.2023
 
 Elemento
 atto normativo
+Art. 4 cpv. 1
+Art. 12 cpv. 1
+Art. 12 cpv. 2
+Art. 12 cpv. 2, a)
+Art. 12 cpv. 2, b)
+Art. 14 cpv. 1
+Art. 24
+Art. 24 cpv. 1
+Art. 24 cpv. 1, tabella,
+"Fino all'anno civile
+compreso nel quale il
+collaboratore compie
+57 anni"
+Art. 24 cpv. 1, tabella,
+"Fino all'anno civile
+compreso nel quale il
+collaboratore compie
+57 anni" / "Volume di
+lavoro annuo: 26 lezioni
+settimanali su base annua"
+Art. 24 cpv. 1, tabella,
+"Fino all'anno civile
+compreso nel quale il
+collaboratore compie
+60 anni"
+Art. 24 cpv. 1, tabella,
+"Fino all'anno civile
+compreso nel quale il
+collaboratore compie
+60 anni" / "Volume di
+lavoro annuo: 26 lezioni
+settimanali su base annua"
+Art. 24 cpv. 1, tabella,
+"Fino all'anno civile
+compreso nel quale il
+collaboratore va in pensione"
+Art. 24 cpv. 1bis
+Art. 24 cpv. 2
+Art. 24 cpv. 3
 
 Cambiamento
 prima versione
+modifica
+modifica
+modifica
+introduzione
+introduzione
+modifica
+modifica titolo
+modifica
+rinominato
 
 Rimando AGS
 2022-011
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
+
+modifica
+
+2023-017
+
+rinominato
+
+2023-017
+
+modifica
+
+2023-017
+
+introduzione
+
+2023-017
+
+introduzione
+modifica
+modifica
+
+2023-017
+2023-017
+2023-017
+
+11
 
 425.100
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 4 cpv. 1
+Art. 12 cpv. 1
+Art. 12 cpv. 2
+Art. 12 cpv. 2, a)
+Art. 12 cpv. 2, b)
+Art. 14 cpv. 1
+Art. 24
+Art. 24 cpv. 1
+Art. 24 cpv. 1, tabella,
+"Fino all'anno civile
+compreso nel quale il
+collaboratore compie
+57 anni"
+Art. 24 cpv. 1, tabella,
+"Fino all'anno civile
+compreso nel quale il
+collaboratore compie
+57 anni" / "Volume di
+lavoro annuo: 26 lezioni
+settimanali su base annua"
+Art. 24 cpv. 1, tabella,
+"Fino all'anno civile
+compreso nel quale il
+collaboratore compie
+60 anni"
+Art. 24 cpv. 1, tabella,
+"Fino all'anno civile
+compreso nel quale il
+collaboratore compie
+60 anni" / "Volume di
+lavoro annuo: 26 lezioni
+settimanali su base annua"
+Art. 24 cpv. 1, tabella,
+"Fino all'anno civile
+compreso nel quale il
+collaboratore va in pensione"
+Art. 24 cpv. 1bis
+Art. 24 cpv. 2
+Art. 24 cpv. 3
+
+12
 
 Decisione
 22.02.2022
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
 
 Entrata in vigore
 01.08.2022
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
 
 Cambiamento
 prima versione
+modifica
+modifica
+modifica
+introduzione
+introduzione
+modifica
+modifica titolo
+modifica
+rinominato
 
 Rimando AGS
 2022-011
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
+2023-017
 
-11
+30.05.2023
+
+01.08.2023
+
+modifica
+
+2023-017
+
+30.05.2023
+
+01.08.2023
+
+rinominato
+
+2023-017
+
+30.05.2023
+
+01.08.2023
+
+modifica
+
+2023-017
+
+30.05.2023
+
+01.08.2023
+
+introduzione
+
+2023-017
+
+30.05.2023
+30.05.2023
+30.05.2023
+
+01.08.2023
+01.08.2023
+01.08.2023
+
+introduzione
+modifica
+modifica
+
+2023-017
+2023-017
+2023-017
 
 425.100-A1
 
