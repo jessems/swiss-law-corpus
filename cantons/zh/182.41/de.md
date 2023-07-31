@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.41"
 title: "Anstellungsordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/229753/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231410/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23961"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Handicap wahr,
 – schaffen die notwendigen Instrumente zur Verwirklichung der Personalpolitik.
 Die staatskirchenrechtlichen und innerkirchlichen Organe entscheiden und handeln einvernehmlich.
 
-1. 4. 23 - 120
+1. 7. 23 - 121
 
 1
 
@@ -66,8 +66,10 @@ sinngemäss die Bestimmungen des Obligationenrechts4.
 Berufsbezogene
 Bestimmungen
 
-§ 3. Der Synodalrat kann für einzelne Personalgruppen insbesondere hinsichtlich Anstellung oder Wahl, Aufsicht, Lohn, Arbeitszeit,
-Ferien sowie Beendigung des Arbeitsverhältnisses abweichende Bestimmungen erlassen.
+§ 3.14 1 Der Synodalrat kann für einzelne Personalgruppen berufsbezogene Bestimmungen erlassen.
+2 In den berufsbezogenen Bestimmungen dürfen unter Berücksichtigung von Abs. 3 für folgende Personalgruppen abweichende Regelungen
+getroffen werden: Priester und Diakone, Pastoralassistentinnen und Pastoralassistenten, Religionspädagoginnen und Religionspädagogen (Jugendseelsorgerinnen und Jugendseelsorger), Katechetinnen und Katecheten, Kirchenmusikerinnen und Kirchenmusiker.
+3 Die abweichenden Regelungen beschränken sich auf folgende Sachgebiete: Anstellung oder Wahl, Aufsicht, Lohn, Arbeitszeit.
 
 Anstellungsinstanz
 
@@ -84,7 +86,6 @@ Aufsicht
 § 5. 1 Alle Angestellten unterstehen der administrativen und fachlichen Aufsicht der anstellenden Instanz, soweit die berufsbezogenen
 Bestimmungen nicht Abweichendes enthalten.
 2 Im Rahmen ihrer fachlichen Zuständigkeit arbeiten die Angestellten in den ihnen zugewiesenen Arbeitsbereichen eigenverantwortlich und selbstständig.
-
 2
 
 Anstellungsordnung der Römisch-katholischen Körperschaft
@@ -121,19 +122,16 @@ Anstellung verweigern oder ein bestehendes Arbeitsverhältnis auflösen.
 2 Bei einer Verurteilung zu einem Verbrechen oder Vergehen gegen
 die sexuelle Integrität von Kindern, Jugendlichen oder abhängigen Personen darf die Anstellung nicht erfolgen. Bestehende Arbeitsverhältnisse müssen beendet werden.
 3 Für die Auflösung bestehender Arbeitsverhältnisse bei einer Verurteilung wegen eines Verbrechens oder Vergehens gelten §§ 14 ff. sinngemäss.
-
-1. 4. 23 - 120
+§ 9. Übt eine Angestellte bzw. ein Angestellter mehr als eine Mehrere
+Funktion aus, so ist für jede Funktion eine separate Anstellungsverfü- Funktionen
+gung zu erlassen.
+1. 7. 23 - 121
 
 3
 
 182.41
-Mehrere
-Funktionen
 
 Anstellungsordnung der Römisch-katholischen Körperschaft
-
-§ 9. Übt eine Angestellte bzw. ein Angestellter mehr als eine
-Funktion aus, so ist für jede Funktion eine separate Anstellungsverfügung zu erlassen.
 
 2.2 Dauer
 Im Allgemeinen
@@ -176,6 +174,9 @@ a.
 b.
 c.
 d.
+e.
+f.
+
 4
 
 § 14. 1 Das Arbeitsverhältnis endet durch:13
@@ -183,13 +184,13 @@ Kündigung,
 fristlose Auflösung aus wichtigen Gründen gemäss § 18,
 Beendigung im gegenseitigen Einvernehmen gemäss § 19,
 Beendigung infolge Invalidität gemäss § 20,
+vorzeitiger Altersrücktritt gemäss § 20 a,
+Erreichen der Altersgrenze gemäss § 20 b Abs. 1 und 3,
 
 Anstellungsordnung der Römisch-katholischen Körperschaft
 
 182.41
 
-e. vorzeitiger Altersrücktritt gemäss § 20 a,
-f. Erreichen der Altersgrenze gemäss § 20 b Abs. 1 und 3,
 g. Verzicht auf Wiederwahl oder Nichtwiederwahl bei Ablauf der Amtsdauer gemäss § 20 c,
 h. Ablauf einer befristeten Anstellung gemäss § 21,
 i. Tod.
@@ -221,7 +222,7 @@ zur Unzeit
 richten sich nach den Bestimmungen des Obligationenrechts4.
 2 Eine fortgesetzte Kündigungsfrist verlängert sich bis zum nächstfolgenden Monatsende.
 
-1. 4. 23 - 120
+1. 7. 23 - 121
 
 5
 
@@ -331,7 +332,7 @@ Minimums bis zum ersten Maximum und 12 Leistungsstufen von je
 3. Dem Minimum der Besoldungsklassen sind zwei Anlaufstufen von
 je 1,75% des Minimums vorangestellt.
 
-1. 4. 23 - 120
+1. 7. 23 - 121
 
 7
 
@@ -441,7 +442,7 @@ die ihnen übertragenen Aufgaben persönlich, sorgfältig, gewissenhaft
 und wirtschaftlich auszuführen und die Interessen der Arbeitgeberin
 bzw. des Arbeitgebers in guten Treuen zu wahren.
 
-1. 4. 23 - 120
+1. 7. 23 - 121
 
 9
 
@@ -533,7 +534,7 @@ das 60. Altersjahr vollenden:
 3 Er regelt die Kürzung des Ferienanspruches bei Abwesenheiten
 infolge Krankheit, Unfall, Urlaub, Militär- und Zivilschutzdienst oder
 aus anderen Gründen.
-1. 4. 23 - 120
+1. 7. 23 - 121
 
 11
 
@@ -621,7 +622,7 @@ die Auflösung des Arbeitsverhältnisses wegen Invalidität noch ungewiss, kann 
 längstens zwei Jahren bewilligen.
 2 Beim Entscheid ist den Umständen des einzelnen Falles, wie Versicherungsleistungen und Anzahl der Dienstjahre, angemessen Rechnung zu tragen. Taggelder der obligatorischen Unfallversicherung werden angerechnet.
 
-1. 4. 23 - 120
+1. 7. 23 - 121
 
 13
 
@@ -712,7 +713,7 @@ lichkeit dann ein, wenn die entsprechende gesetzliche Grundlage in ordnung
 KirchKraft tritt.
 gemeinden
 
-1. 4. 23 - 120
+1. 7. 23 - 121
 
 15
 
@@ -762,6 +763,8 @@ Kraft seit 1. März 2021.
 seit 1. April 2023.
 13 Fassung gemäss B vom 1. Dezember 2022 (OS 78, 126; ABl 2022-12-16). In
 Kraft seit 1. April 2023.
+14 Fassung gemäss B vom 1. Dezember 2022 (OS 78, 128 ABl 2022-12-16). In
+Kraft seit 1. August 2023.
 2
 
 16
@@ -982,6 +985,6 @@ Minimum (AS 1)
 
 213 877
 
-1. 4. 23 - 120
+1. 7. 23 - 121
 
 17
