@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "412.11"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/227682/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/231333/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13373"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 412.11
 Volksschulverordnung
 (VSchV)
-vom 16. März 2006 (Stand 1. August 2019)
+vom 16. März 2006 (Stand 1. August 2023)
 Der Kantonsrat des Kantons Obwalden,
 gestützt auf Artikel 75 und 120 des Bildungsgesetzes vom 16. März
 20061),
@@ -204,9 +204,9 @@ Art. 12
 
 Kindergarteneintritt
 
-Kinder, die bis zum 31. Juli das fünfte Altersjahr vollenden, treten auf
+Kinder, die bis Ende Februar das fünfte Altersjahr vollenden, treten auf
 Beginn des nächsten Schuljahres in das obligatorische Kindergartenjahr
-ein. *
+ein.2) *
 1
 
 Die Einwohnergemeinde meldet den Schulleitungen die Kinder, die bis
@@ -233,15 +233,20 @@ Die Führung der Basisstufe ist auf die Aussenschulen beschränkt.
 Der Regierungsrat kann weitere Einzelheiten, insbesondere zur Organisation, zu den Lehrplänen und zur Ausbildung der Lehrpersonen, in Ausführungsbestimmungen regeln.
 3
 
+2)
+
 4
+
+Zur gestaffelten Einführung des Stichtags siehe Übergangsbestimmung von Art.
+18a
 
 412.11
 Art. 13
 
 Übertritt in die Primarschule
 
-Kinder, welche bis zum 31. Juli 2) das sechste Altersjahr erreicht haben,
-treten auf Beginn des nächsten Schuljahres in die Primarschule ein.
+Kinder, die bis Ende Februar das sechste Altersjahr vollenden, treten auf
+Beginn des nächsten Schuljahres in die Primarschule ein.3) *
 1
 
 Die Schulleitung kann auf Antrag der Erziehungsberechtigten jüngere
@@ -293,10 +298,10 @@ Schülern verschiedener Anforderungsstufen. Die Niveaugruppen werden
 auf einer grundlegenden und einer erweiterten Anforderungsstufe unterrichtet.
 1
 
-2)
+3)
 
-Berichtigung gemäss Beschluss der Redaktionskommission vom 10. Juni 2020
-(OGS 2020, 25)
+Zur gestaffelten Einführung des Stichtags siehe Übergangsbestimmung von Art.
+18a
 5
 
 412.11
@@ -310,7 +315,7 @@ Art. 17
 Schulergänzende Tagesstrukturen
 
 Für die Führung von schulergänzenden Tagesstrukturen gemäss Art. 12
-Abs. 2 des Bildungsgesetzes3) werden an die Einwohnergemeinden oder
+Abs. 2 des Bildungsgesetzes4) werden an die Einwohnergemeinden oder
 an private Institutionen bis 31. Juli 2014 Beiträge geleistet. *
 1
 
@@ -351,7 +356,7 @@ Art. 14 bis 16 Einführung bis zu Beginn des Schuljahres 2009/10.
 
 2
 
-3)
+4)
 
 6
 
@@ -360,39 +365,58 @@ Art. 14 bis 16 Einführung bis zu Beginn des Schuljahres 2009/10.
 GDB 410.1
 
 412.11
+Art. 18a *
+
+Übergangsbestimmung zum Nachtrag vom 26. Januar 2023
+
+Für die Umsetzung der nachfolgenden Artikel gelten folgende Übergangsregelungen:
+a.
+Art. 12 Einführung des Stichtags Ende April auf das Schuljahr
+2024/2025 und des neuen Stichtags Ende Februar auf das Schuljahr
+2025/2026;
+b.
+Art. 13 Einführung des Stichtags Ende April auf das Schuljahr
+2025/2026 und des neuen Stichtags Ende Februar auf das Schuljahr
+2026/2027;
+1
+
+Für Kinder, die im Zeitpunkt der Änderung eines Stichtags bereits in den
+freiwilligen Kindergarten eingetreten sind, finden die neuen Stichtage keine Anwendung.
+2
+
 Art. 19
 
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 a.
-...4)
+...5)
 b.
 die Richtlinien des Erziehungsdepartements betreffend die Festsetzung von Blockzeiten im Kindergarten und in der Primarschule vom
-19. Januar 19945);
+19. Januar 19946);
 c.
-...6)
+...7)
 1
 
 2
 
-...7)
+...8)
 
 Art. 20
 1
 
-4)
-
 5)
-6)
 
+6)
 7)
 
 8)
 
+9)
+
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt. 8)
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt. 9)
 
 Die Änderung bisherigen Rechts sind im entsprechenden Erlass nachgeführt und
 können unter OGS 2006, 95 konsultiert werden
@@ -422,7 +446,9 @@ Kraft seit 1. August 2016 (OGS 2016, 25),
 des Regierungsrats vom 27. März 2018, Kantonsratsprotokoll vom 25.
 Mai und 29. Juni 2018 ((23.18.03), in Kraft seit 1. August 2019 (OGS
 2018, 29), samt Berichtigung durch die Redaktionskommission vom 10.
-Juni 2020 (OGS 2020, 25)
+Juni 2020 (OGS 2020, 25),
+- Nachtrag vom 26. Januar 2023, Botschaft und Vorlage des Regierungsrats vom 8. November 2022, Kantonsratsprotokoll vom 26. Januar 2023
+(23.22.02), in Kraft seit 1. August 2023 (OGS 2023, 3)
 
 8
 
@@ -446,6 +472,9 @@ Fundstelle
 30.05.2012
 14.04.2016
 29.06.2018
+26.01.2023
+26.01.2023
+26.01.2023
 
 01.08.2006
 01.01.2009
@@ -454,6 +483,9 @@ Fundstelle
 01.01.2012
 01.08.2016
 01.08.2019
+01.08.2023
+01.08.2023
+01.08.2023
 
 Erlass
 Art. 11 Abs. 2
@@ -462,6 +494,9 @@ Art. 17 Abs. 1
 Art. 18 Abs. 2
 Art. 12a
 Art. 12 Abs. 1
+Art. 12 Abs. 1
+Art. 13 Abs. 1
+Art. 18a
 
 Erstfassung
 geändert
@@ -470,6 +505,9 @@ geändert
 aufgehoben
 eingefügt
 geändert
+geändert
+geändert
+eingefügt
 
 OGS 2006, 95
 OGS 2008, 98
@@ -478,6 +516,9 @@ OGS 2012, 38
 OGS 2012, 38
 OGS 2016, 25
 OGS 2018, 23
+OGS 2023, 3
+OGS 2023, 3
+OGS 2023, 3
 
 9
 
@@ -498,40 +539,55 @@ Erlass
 Art. 11 Abs. 2
 Art. 11 Abs. 2
 Art. 12 Abs. 1
+Art. 12 Abs. 1
 Art. 12a
+Art. 13 Abs. 1
 Art. 17 Abs. 1
 Art. 18 Abs. 2
+Art. 18a
 
 16.03.2006
 25.11.2008
 21.05.2010
 29.06.2018
+26.01.2023
 14.04.2016
+26.01.2023
 30.05.2012
 30.05.2012
+26.01.2023
 
 01.08.2006
 01.01.2009
 01.01.2011
 01.08.2019
+01.08.2023
 01.08.2016
+01.08.2023
 01.01.2012
 01.01.2012
+01.08.2023
 
 Erstfassung
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
+geändert
 aufgehoben
+eingefügt
 
 OGS 2006, 95
 OGS 2008, 98
 OGS 2010, 33
 OGS 2018, 23
+OGS 2023, 3
 OGS 2016, 25
+OGS 2023, 3
 OGS 2012, 38
 OGS 2012, 38
+OGS 2023, 3
 
 10
