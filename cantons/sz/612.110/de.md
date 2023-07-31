@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "612.110"
 title: "Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/230396/de"
+version: "2023-08-01"
+source: "https://www.lexfind.ch/tolv/245256/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17196"
 format: "pdf-layout"
 ---
@@ -49,11 +49,11 @@ Das Arbeitsverhältnis wird durch schriftlichen Vertrag begründet.
 
 <sup>1</sup> Anstellungsbehörde ist:
 
-- a) der Bezirksrat bzw. der Gemeinderat, wenn der Bezirk bzw. die Gemeinde Schulträger ist. Der Bezirks- bzw. Gemeinderat kann die Anstellungskompetenz ganz oder teilweise dem Schulrat oder der Schulleitung übertragen.
+- a) der Schulrat. Er kann die Anstellungskompetenz ganz oder teilweise der hauptverantwortlichen Schulleitung übertragen.
 - b) das zuständige Amt für die Lehrpersonen und das Therapiepersonal der Heilpädagogischen Zentren. Das Amt kann die Anstellungskompetenz ganz oder teilweise der Schulleitung übertragen.
 - c) das in den Statuten als zuständig erklärte Organ, wenn ein Zweckverband Schulträger ist.
 
-<sup>2</sup> Ist der Schulrat nicht zugleich Anstellungsbehörde, ist er bei Anstellung einer Lehrperson vorgängig anzuhören.
+<sup>2</sup> Haben der Schulrat oder das zuständige Amt die Anstellungskompetenz übertragen, bleibt die Kompetenz zur Beendigung des Arbeitsverhältnisses trotzdem bei ihnen.
 
 ###### § 6 Anforderungen
 
@@ -61,7 +61,9 @@ Das Arbeitsverhältnis wird durch schriftlichen Vertrag begründet.
 
 <sup>2</sup> Ausnahmsweise können Lehrpersonen ohne anerkannten Ausbildungsabschluss angestellt werden. Der Erziehungsrat regelt die Einzelheiten.
 
-###### § 7 Dauer – a) unbefristet
+###### § 7 Dauer
+
+unbefristet
 
 Das Arbeitsverhältnis der Lehrpersonen mit anerkanntem Ausbildungsabschluss oder definitiver Lehrbewilligung des Erziehungsrates ist in der Regel unbefristet.
 
@@ -301,21 +303,15 @@ Der Regierungsrat regelt den Umfang der persönlichen Arbeitsleistung der Lehrpe
 
 <sup>1</sup> Der Jahreslohn der vollbeschäftigten Lehrpersonen beträgt:
 
-Minimum Maximum Primarstufe
-
-| (Kindergarten und Primarschule): | 75 739 116 637 |
-|---|---|
-| Sonderpädagogik, Sonderschulung: | 82 466 126 997 |
-| Therapie: | 82 466 126 997 |
-
-Sekundarstufe I:
-
-Die Schulträger reihen die Lehrkräfte in eine dieser Lohn- 85 829 132 176 klassen ein.
-
-Massgebend für die Einreihung sind die vom Regierungsrat 87 510 134 766 nach der Art und Dauer der Ausbildung sowie der Funktion
-
-| festzulegenden Richtpositionen. | 89 192 | 137 356 |
+|  | Minimum | Maximum |
 |---|---|---|
+| Primarstufe (Kindergarten und Primarschule): | 75 739 | 116 637 |
+| Sonderpädagogik, Sonderschulung: | 82 466 | 126 997 |
+| Therapie: | 82 466 | 126 997 |
+| Sekundarstufe I: Die Schulträger reihen die Lehrkräfte in eine dieser | 85 829 | 132 176 |
+| Lohnklassen ein. |  |  |
+| Massgebend für die Einreihung sind die vom Regierungsrat nach der Art und Dauer der Ausbildung | 87 510 | 134 766 |
+| sowie der Funktion festzulegenden Richtpositionen. | 89 192 | 137 356 |
 
 <sup>2</sup> Der Regierungsrat regelt die Besoldung der Stellvertretungen und der Lehrpersonen, die Schulleitungsaufgaben übernehmen, sowie die Zulagen auf der Sekundarstufe I und für den Unterricht an mehrklassigen Abteilungen.
 
@@ -363,7 +359,7 @@ Das Jahresgehalt wird in zwölf Teilbeträgen ausbezahlt. Vor jedem Monatsende w
 
 ###### § 42[^22] Treueprämie
 
-<sup>1</sup> Wenn eine Lehrperson ihr fünftes Anstellungsjahr beim gleichen Schulträger erfüllt, wird ihr eine Treueprämie von 2 % des Jahreslohnes nach § 35 ausgerichtet. Nach je fünf weiteren erfüllten Anstellungsjahren wird ihr eine jeweils um 1 % höhere Treueprämie ausgerichtet.
+<sup>1</sup> Wenn eine Lehrperson ihr fünftes Anstellungsjahr beim gleichen Schulträger erfüllt, wird ihr eine Treueprämie von 2% des Jahreslohnes nach § 35 ausgerichtet. Nach je fünf weiteren erfüllten Anstellungsjahren wird ihr eine jeweils um 1% höhere Treueprämie ausgerichtet.
 
 <sup>2</sup> Endet das Arbeitsverhältnis einer anspruchsberechtigten Lehrperson zufolge Pensionierung, Arbeitsunfähigkeit oder Aufhebung der Stelle, so wird ihr die nächstfällige Treueprämie anteilmässig ausgerichtet.
 
@@ -495,11 +491,13 @@ Abs. 4 und 5 werden aufgehoben.
 
 <sup>2</sup> Die Besoldung während des Urlaubs geht zu Lasten des Auftraggebers.
 
-§§ 52 bis 54 werden aufgehoben.
+§§ 52–54 werden aufgehoben.
 
 § 56 Abs. 2
 
-<sup>2</sup> Er stellt die Lehrer und das übrige Personal der Schule an, soweit die Anstellungskompetenz nicht dem Schulrat oder der Schulleitung übertragen worden ist. § 59 Abs. 2
+<sup>2</sup> Er stellt die Lehrer und das übrige Personal der Schule an, soweit die Anstellungskompetenz nicht dem Schulrat oder der Schulleitung übertragen worden ist.
+
+§ 59 Abs. 2
 
 <sup>2</sup> Er weist nach Anhören der Lehrerschaft den Lehrern ihre Klassen oder Abteilungen zu. Ihm obliegen ferner alle weiteren Aufgaben, die nicht einem andern Organ des Schulträgers zugewiesen sind.
 
@@ -525,10 +523,10 @@ Abs. 4 und 5 werden aufgehoben.
 
 Dieses Gesetz tritt am 1. Januar 2003[^32] in Kraft.
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 20-306 mit Änderungen vom 19. Mai 2004 (PensionskassenV, GS 20-567), vom 24. Juni 2004 (GS 20-575), vom 19. Oktober 2005 (V über die Volksschule, GS 21-38b), vom 28. März 2012 (GS 23-29), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Mai 2014 (Pensionskassengesetz, GS 24-7b), vom 25. Oktober 2017 (GOG, GS 25-10l), vom 28. April 2021 (GS 26-47) und vom 25. Mai 2022 (PG, 26-79c).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 20-306 mit Änderungen vom 19. Mai 2004 (PensionskassenV, GS 20-567), vom 24. Juni 2004 (GS 20-575), vom 19. Oktober 2005 (V über die Volksschule, GS 21-38b), vom 28. März 2012 (GS 23-29), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Mai 2014 (Pensionskassengesetz, GS 24-7b), vom 25. Oktober 2017 (GOG, GS 25-10l), vom 28. April 2021 (GS 26-47), vom 25. Mai 2022 (PG, 26-79c) und vom 23. November 2022 (VSG, GS 26-92a).
 [^2]: Abs. 2 in der Fassung vom 25. Mai 2022.
 [^3]: SRSZ 145.110.
-[^4]: Abs. 1 Bst. b in der Fassung vom 28. März 2012; Abs. 2 neu eingefügt am 25. Oktober 2017.
+[^4]: Abs. 1 Bst. b in der Fassung vom 28. März 2012; Abs. 1 Bst a und Abs. 2 in der Fassung vom 23. November 2022.
 [^5]: Abs. 3 Bst. c in der Fassung vom und Abs. 4 neu eingefügt am 25. Mai 2022.
 [^6]: Abs. 3 in der Fassung vom 25. Mai 2022.
 [^7]: Abs. 1 Bst. d in der Fassung vom und Bst. e neu eingefügt am 25. Mai 2022.
@@ -556,4 +554,4 @@ Dieses Gesetz tritt am 1. Januar 2003[^32] in Kraft.
 [^29]: SRSZ 611.210.
 [^30]: SRSZ 152.100.
 [^31]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
-[^32]: Abl 2002 2118; Änderungen vom 19. Mai 2004 und vom 24. Juni 2004 am 1. Januar 2005 (Abl 2004 1418, 1530), vom 19. Oktober 2005 am 1. August 2006 (Abl 2006 1058), vom 28. März 2012 am 1. August 2013 (Abl 2012 1538), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 1906), vom 25. Oktober 2017 am 1. Juli 2018 (Abl 2018 498), vom 28. April 2021 am 1. Januar 2022 (Abl 2021 2420) und vom 25. Mai 2022 am 1. Januar 2023 (Abl 2022 3081) in Kraft getreten.
+[^32]: Abl 2002 2118; Änderungen vom 19. Mai 2004 und vom 24. Juni 2004 am 1. Januar 2005 (Abl 2004 1418, 1530), vom 19. Oktober 2005 am 1. August 2006 (Abl 2006 1058), vom 28. März 2012 am 1. August 2013 (Abl 2012 1538), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 1906), vom 25. Oktober 2017 am 1. Juli 2018 (Abl 2018 498), vom 28. April 2021 am 1. Januar 2022 (Abl 2021 2420), vom 25. Mai 2022 am 1. Januar 2023 (Abl 2022 3081) und vom 23. November 2022 am 1. August 2023 (Abl 2023 659) in Kraft getreten.
