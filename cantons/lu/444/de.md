@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "444"
 title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2022-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/444/versions/3955/show_as_json"
+version: "2023-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/444/versions/4111/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10089"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Berufsmaturität
 
-vom 02.07.2013 (Stand 01.09.2022)
+vom 02.07.2013 (Stand 01.08.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -104,13 +104,13 @@ beschliesst:
 
 ###### § 11 Verhaltensbeurteilung
 
-<sup>1</sup> Das Arbeitsverhalten und das Verhalten in der Gemeinschaft werden mit folgenden ganzen Noten beurteilt:
+<sup>1</sup> Das Arbeitsverhalten und das Verhalten in der Gemeinschaft werden je mit den Prädikaten «übertroffen», «erreicht», «teilweise erreicht» und «nicht erreicht» beurteilt. Im Arbeitsverhalten werden die Kompetenzen «eigenverantwortlich arbeiten», «eigene Fähigkeiten einschätzen» und «Methoden und Arbeitswerkzeuge effektiv einsetzen» beurteilt. Im Verhalten in der Gemeinschaft werden die Kompetenzen «aktiv mit anderen zusammenarbeiten», «konstruktiv mit Kritik umgehen» und «respektvoll mit anderen umgehen» beurteilt. \*
 
 | Note | Bedeutung |
 |---|---|
-| I | gut |
-| II | mangelhaft |
-| III | ungenügend |
+| I \* | … |
+| II \* | … |
+| III \* | … |
 
 <sup>2</sup> Nicht beurteilt werden das Arbeitsverhalten und das Verhalten in der Gemeinschaft bei Lernenden in Berufsmaturitätsangeboten, welche nach Abschluss der beruflichen Grundbildung absolviert werden. \*
 
@@ -122,8 +122,9 @@ beschliesst:
 
 <sup>1<sup>bis</sup></sup> Voraussetzung für die Aufnahme ist, unter Vorbehalt der Absätze 2<sup>bis</sup>–4<sup>bis</sup>, \*
 
-- a. das Erfüllen der Richtwerte für den Übertritt in ein Kurzzeitgymnasium im ersten Semester der 3. Klasse einer öffentlichen Sekundarschule im laufenden oder im vorangegangenen Schuljahr,
-- b. das Erzielen mindestens je der Note 4,5 in den Fächern Deutsch, Französisch, Englisch und Mathematik im ersten Semester der 3. Klasse eines Langzeitgymnasiums oder der 1. Klasse eines Kurzzeitgymnasiums im laufenden oder im vorangegangenen Schuljahr oder
+- a. \* im getrennt geführten Sekundarschulmodell das Erzielen von mindestens drei Zeugnisnoten von mindestens 4,5 und maximal einer Zeugnisnote von mindestens 4 in allen Niveaufächern im Niveau A und im Fach Natur und Technik die Zeugnisnote von mindestens 4,5 im Anforderungsniveau A/B, und zwar im ersten Semester der 3. Klasse einer öffentlichen Sekundarschule im laufenden oder im vorangegangenen Schuljahr,
+- b. \* im kooperativen und im integriert geführten Sekundarschulmodell das Erzielen einer Zeugnisnote von mindestens 4,5 in mindestens drei Niveaufächern des Niveaus A, einer Zeugnisnote von mindesten 4,5 in einem Niveaufach im Niveau B und im Fach Natur und Technik die Zeugnisnote von mindestens 4,5 im Anforderungsniveau A/B, und zwar im ersten Semester der 3. Klasse einer öffentlichen Sekundarschule im laufenden oder im vorangegangenen Schuljahr,
+- b<sup>bis</sup>. \* das Erzielen mindestens je der Zeugnisnote 4,5 in den Fächern Deutsch, Französisch, Englisch und Mathematik im ersten Semester der 3. Klasse eines Langzeitgymnasiums oder der 1. Klasse eines Kurzzeitgymnasiums im laufenden oder im vorangegangenen Schuljahr oder
 - c. das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik.
 
 <sup>2</sup> Der Prüfungsstoff der Aufnahmeprüfung richtet sich nach dem Lehrplan der Sekundarschule (5. Semester).
@@ -300,8 +301,15 @@ G 2013 296
 | § 8 Abs. 1 | 12.11.2019 | 01.01.2020 | geändert | G 2019-050 |
 | § 8 Abs. 2 | 12.11.2019 | 01.01.2020 | geändert | G 2019-050 |
 | § 9 Abs. 2 | 12.11.2019 | 01.01.2020 | geändert | G 2019-050 |
+| § 11 Abs. 1 | 13.06.2023 | 01.08.2023 | geändert | G 2023-058 |
+| § 11 Abs. 1, Tabelle, "I" | 13.06.2023 | 01.08.2023 | aufgehoben | G 2023-058 |
+| § 11 Abs. 1, Tabelle, "II" | 13.06.2023 | 01.08.2023 | aufgehoben | G 2023-058 |
+| § 11 Abs. 1, Tabelle, "III" | 13.06.2023 | 01.08.2023 | aufgehoben | G 2023-058 |
 | § 11 Abs. 2 | 14.02.2017 | 01.08.2017 | eingefügt | G 2017-041 |
 | § 12 Abs. 1<sup>bis</sup> | 12.11.2019 | 01.01.2020 | eingefügt | G 2019-050 |
+| § 12 Abs. 1<sup>bis</sup>, a. | 13.06.2023 | 01.08.2023 | geändert | G 2023-059 |
+| § 12 Abs. 1<sup>bis</sup>, b. | 13.06.2023 | 01.08.2023 | geändert | G 2023-059 |
+| § 12 Abs. 1<sup>bis</sup>, b<sup>bis</sup>. | 13.06.2023 | 01.08.2023 | eingefügt | G 2023-059 |
 | § 12 Abs. 2<sup>bis</sup> | 12.11.2019 | 01.01.2020 | eingefügt | G 2019-050 |
 | § 12 Abs. 3 | 10.11.2015 | 01.01.2016 | geändert | G 2015 315 |
 | § 12 Abs. 3 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
@@ -391,6 +399,13 @@ G 2013 296
 | 05.07.2022 | 01.09.2022 | § 13 Abs. 1<sup>bis</sup> | eingefügt | G 2022-038 |
 | 05.07.2022 | 01.09.2022 | § 13 Abs. 2 | geändert | G 2022-038 |
 | 05.07.2022 | 01.09.2022 | § 13 Abs. 3 | geändert | G 2022-038 |
+| 13.06.2023 | 01.08.2023 | § 11 Abs. 1 | geändert | G 2023-058 |
+| 13.06.2023 | 01.08.2023 | § 11 Abs. 1, Tabelle, "I" | aufgehoben | G 2023-058 |
+| 13.06.2023 | 01.08.2023 | § 11 Abs. 1, Tabelle, "II" | aufgehoben | G 2023-058 |
+| 13.06.2023 | 01.08.2023 | § 11 Abs. 1, Tabelle, "III" | aufgehoben | G 2023-058 |
+| 13.06.2023 | 01.08.2023 | § 12 Abs. 1<sup>bis</sup>, a. | geändert | G 2023-059 |
+| 13.06.2023 | 01.08.2023 | § 12 Abs. 1<sup>bis</sup>, b. | geändert | G 2023-059 |
+| 13.06.2023 | 01.08.2023 | § 12 Abs. 1<sup>bis</sup>, b<sup>bis</sup>. | eingefügt | G 2023-059 |
 
 [^1]: SRL Nr. 430
 [^2]: SR 412.103.1
