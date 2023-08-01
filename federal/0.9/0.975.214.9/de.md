@@ -4,8 +4,8 @@ sr: "0.975.214.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/493"
 title: "Abkommen vom 1. April 2006 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Saudi-Arabien über die Förderung und den gegenseitigen Schutz von Investitionen"
 lang: "de"
-version: "2008-08-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/493/20080809/de/xml/fedlex-data-admin-ch-eli-cc-2008-493-20080809-de-xml-2.xml"
+version: "2023-08-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/493/20230802/de/xml/fedlex-data-admin-ch-eli-cc-2008-493-20230802-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,17 +13,17 @@ format: "akn"
 
 AS **2008** 3711; BBl **2006**8455
 
-Übersetzung*[^1]*
+Übersetzung
 
 Abkommen<br>zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Saudi-Arabien über die Förderung und den gegenseitigen Schutz von Investitionen
 
 Abgeschlossen am 1. April 2006
 
-Von der Bundesversammlung genehmigt am 12. Juni 2007[^2]
+Von der Bundesversammlung genehmigt am 12. Juni 2007[^1]
 
 In Kraft getreten durch Notenaustausch am 9. August 2008
 
-(Stand am 9. August 2008)
+(Stand am 2. August 2023)
 
 Präambel
 
@@ -132,7 +132,7 @@ Hat eine Vertragspartei in Bezug auf eine Investition eines ihrer Investoren auf
 
 <sup>(1)</sup> Investitionsstreitigkeiten zwischen einer Vertragspartei und einem Investor der anderen Vertragspartei sollen nach Möglichkeit einvernehmlich beigelegt werden.
 
-<sup>(2)</sup> Kann die Streitigkeit auf die in Absatz 1 dieses Artikels vorgesehene Weise innerhalb von sechs Monaten, nachdem das Begehren auf Beilegung gestellt wurde, nicht beigelegt werden, so wird sie auf Begehren des Investors dem zuständigen Gericht der Vertragspartei, auf deren Hoheitsgebiet die Investition getätigt wurde, oder der Schiedsgerichtsbarkeit gemäss dem Übereinkommen zur Beilegung von Investitionsstreitigkeiten zwischen Staaten und Angehörigen anderer Staaten, das am 18. März 1965[^3] in Washington zur Unterzeichnung aufgelegt wurde, unterbreitet.
+<sup>(2)</sup> Kann die Streitigkeit auf die in Absatz 1 dieses Artikels vorgesehene Weise innerhalb von sechs Monaten, nachdem das Begehren auf Beilegung gestellt wurde, nicht beigelegt werden, so wird sie auf Begehren des Investors dem zuständigen Gericht der Vertragspartei, auf deren Hoheitsgebiet die Investition getätigt wurde, oder der Schiedsgerichtsbarkeit gemäss dem Übereinkommen zur Beilegung von Investitionsstreitigkeiten zwischen Staaten und Angehörigen anderer Staaten, das am 18. März 1965[^2] in Washington zur Unterzeichnung aufgelegt wurde, unterbreitet.
 
 <sup>(3)</sup> Ist die Streitigkeit dem zuständigen Gericht der Vertragspartei gemäss Absatz 2 dieses Artikels unterbreitet worden, so kann der Investor dieselbe Streitigkeit gemäss demselben Absatz nicht mehr internationaler Schiedsgerichtsbarkeit unterbreiten. Das Urteil des Gerichts ist bindend und unterliegt den anwendbaren Verfahren für den Vollzug von Urteilen gemäss dem Landesrecht der betreffenden Vertragspartei.
 
@@ -156,7 +156,7 @@ Hat eine Vertragspartei in Bezug auf eine Investition eines ihrer Investoren auf
 
 <sup>(1)</sup> Dieses Abkommen tritt 30 Tage, nachdem beide Vertragsparteien sich schriftlich auf diplomatischem Wege mitgeteilt haben, dass ihre rechtlichen Erfordernisse für das Inkrafttreten erfüllt sind, in Kraft.
 
-<sup>(2)</sup> Es bleibt in Kraft für eine Anfangsdauer von zehn Jahren. Wird das Abkommen nicht durch eine schriftliche Mitteilung mit einer Frist von zwölf Monaten vor Ablauf dieses Zeitraums gekündigt, so verlängert es sich unverändert um jeweils fünf Jahre.
+<sup>(2)</sup> Dieses Abkommen gilt bis zum 8. August 2025 oder bis zum Inkrafttreten eines neuen Abkommens über die Förderung und den gegenseitigen Schutz von Investitionen zwischen den Vertragsparteien, je nachdem, welcher Zeitpunkt früher ist.[^3]
 
 <sup>(3)</sup> Auf Investitionen, die vor dem Zeitpunkt der Beendigung dieses Abkommens getätigt wurden, werden die in den Artikeln 1–11 enthaltenen Bestimmungen während weiteren 15 Jahren ab dem Zeitpunkt der Beendigung dieses Abkommens angewandt.
 
@@ -165,6 +165,6 @@ Geschehen zu Riad am 1. April 2006, entsprechend dem 3. Rabi’I 1427 H, im Dopp
 | Für den <br>Schweizerischen Bundesrat: Joseph Deiss | Für die<br>Regierung des Königreichs Saudi-Arabien: Amr A. Al-Dabbagh |
 |---|---|
 
-[^1]: Übersetzung des französischen Originaltextes.
-[^2]: AS 2008 3709
-[^3]: SR 0.975.2
+[^1]: AS 2008 3709
+[^2]: SR 0.975.2
+[^3]: Fassung gemäss Art. 1 des Prot. vom 2. Aug. 2023, in Kraft seit 2. Aug. 2023 (AS 2023 448).

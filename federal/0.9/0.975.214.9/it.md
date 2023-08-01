@@ -4,8 +4,8 @@ sr: "0.975.214.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/493"
 title: "Accordo del 1° aprile 2006 tra la Confederazione Svizzera e il Regno dell'Arabia Saudita concernente la promozione e la protezione reciproca degli investimenti"
 lang: "it"
-version: "2008-08-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/493/20080809/it/xml/fedlex-data-admin-ch-eli-cc-2008-493-20080809-it-xml-2.xml"
+version: "2023-08-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/493/20230802/it/xml/fedlex-data-admin-ch-eli-cc-2008-493-20230802-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,17 +13,17 @@ format: "akn"
 
 RU **2008** 3711; FF **2006** 7767
 
-Traduzione*[^1]*
+Traduzione
 
 Accordo*<br>*tra la Confederazione Svizzera e il Regno dell’Arabia Saudita concernente la promozione e la protezione reciproca degli investimenti
 
 Concluso il 1° aprile 2006
 
-Approvato dall’Assemblea federale il 12 giugno 2007[^2]
+Approvato dall’Assemblea federale il 12 giugno 2007[^1]
 
 Entrato in vigore mediante scambio di note il 9 agosto 2008
 
-(Stato 9 agosto 2008)
+(Stato 2 agosto 2023)
 
 Preambolo
 
@@ -132,7 +132,7 @@ Se una Parte contraente ha accordato una garanzia finanziaria qualsiasi contro i
 
 <sup>(1)</sup> Nella misura del possibile, le controversie relative agli investimenti tra una Parte contraente e un investitore dell’altra Parte contraente sono composte in via amichevole.
 
-<sup>(2)</sup> Se la controversia non può essere composta in conformità del paragrafo (1) del presente articolo entro sei mesi dalla data di presentazione della domanda di composizione, la controversia è sottoposta, su richiesta dell’investitore, alla giurisdizione competente della Parte contraente nel cui territorio è stato effettuato l’investimento o all’arbitrato secondo la Convenzione per la composizione delle controversie relative agli investimenti tra Stati e cittadini di altri Stati, aperta alla firma a Washington il 18 marzo 1965[^3].
+<sup>(2)</sup> Se la controversia non può essere composta in conformità del paragrafo (1) del presente articolo entro sei mesi dalla data di presentazione della domanda di composizione, la controversia è sottoposta, su richiesta dell’investitore, alla giurisdizione competente della Parte contraente nel cui territorio è stato effettuato l’investimento o all’arbitrato secondo la Convenzione per la composizione delle controversie relative agli investimenti tra Stati e cittadini di altri Stati, aperta alla firma a Washington il 18 marzo 1965[^2].
 
 <sup>(3)</sup> Se la controversia è stata sottoposta alla giurisdizione competente della Parte contraente in conformità del paragrafo (2) del presente articolo, l’investitore non può più sottoporla all’arbitrato internazionale di cui allo stesso paragrafo. La sentenza della giurisdizione menzionata è vincolante ed è eseguita conformemente alle procedure applicabili in materia secondo la legislazione nazionale della Parte contraente interessata.
 
@@ -156,7 +156,7 @@ Se una Parte contraente ha accordato una garanzia finanziaria qualsiasi contro i
 
 <sup>(1)</sup> Il presente Accordo entra in vigore 30 giorni dopo la data in cui le Parti contraenti si sono notificate reciprocamente, per via diplomatica, l’adempimento delle formalità legali richieste per la sua entrata in vigore.
 
-<sup>(2)</sup> Esso ha effetto per un periodo iniziale di dieci anni. Se non è denunciato per scritto con un preavviso di dodici mesi prima dello scadere di tale periodo, è considerato tacitamente rinnovato di volta in volta per una durata di cinque anni, alle stesse condizioni.
+<sup>(2)</sup> Il presente Accordo rimane in vigore fino all’8 agosto 2025 o fino all’entrata in vigore di un nuovo accordo concernente la promozione e la protezione reciproca degli investimenti fra le Parti contraenti, a seconda dell’evento che si verifica per primo.[^3]
 
 <sup>(3)</sup> Per quanto concerne gli investimenti effettuati prima della data di scadenza del presente Accordo, le disposizioni degli articoli 1 a 11 rimangono applicabili per un periodo di 15 anni dalla data di scadenza.
 
@@ -165,6 +165,6 @@ Fatto a Riad, il 1<sup>°</sup> aprile 2006, corrispondente al 3 Rabi’I 1427 H
 | Per il<br>Consiglio federale svizzero: Joseph Deiss | Per il Governo<br>del Regno dell’Arabia Saudita: Amr A. Al-Dabbagh |
 |---|---|
 
-[^1]: Dal testo originale francese.
-[^2]: RU 2008 3709
-[^3]: RS 0.975.2
+[^1]: RU 2008 3709
+[^2]: RS 0.975.2
+[^3]: Nuovo testo giusta l’art. 1 del prot. del 2 ago. 2023, in vigore dal 2 ago. 2023 (RU 2023 448).
