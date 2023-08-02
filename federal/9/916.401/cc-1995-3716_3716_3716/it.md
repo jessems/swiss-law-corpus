@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716"
 title: "Ordinanza del 27 giugno 1995 sulle epizoozie (OFE)"
 short: "OFE"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1995-3716_3716_3716-20230101-it-xml-9.xml"
+version: "2023-08-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716/20230803/it/xml/fedlex-data-admin-ch-eli-cc-1995-3716_3716_3716-20230803-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle epizoozie
 
 (OFE)
 
-del 27 giugno 1995 (Stato 1° gennaio 2023)
+del 27 giugno 1995 (Stato 3 agosto 2023)
 
 Il Consiglio federale svizzero,
 
@@ -3016,9 +3016,9 @@ Vi è sospetto di PRRS quando:
 - c. i decessi delle scrofe madri aumentano;
 - d. la capacità d’ingrasso scende di oltre il 20 per cento;
 - e. l’analisi sierologica su un animale è risultata positiva; oppure
-- f.[^532] per unʼinseminazione artificiale o un trasferimento embrionale sono stati utilizzati sperma, ovuli o embrioni importati.
+- f.[^532] per unʼinseminazione artificiale o un trasferimento embrionale sono stati utilizzati seme, ovuli o embrioni importati.
 
-<sup>2</sup> Non vi è sospetto ai sensi del capoverso 1 lettera f se per unʼinseminazione artificiale o un trasferimento embrionale sono stati utilizzati sperma, ovuli o embrioni congelati importati provenienti da un’azienda che è risultata negativa al test del virus di PRRS non prima di 90 giorni dopo il prelievo.[^533]
+<sup>2</sup> Non vi è sospetto ai sensi del capoverso 1 lettera f se per unʼinseminazione artificiale o un trasferimento embrionale sono stati utilizzati seme, ovuli o embrioni congelati importati provenienti da un’azienda che è risultata negativa al test del virus di PRRS non prima di 90 giorni dopo il prelievo.[^533]
 
 ###### Art. 185 Provvedimenti in caso di sospetto
 
@@ -3033,7 +3033,7 @@ Ordina inoltre i seguenti provvedimenti:
 - c. l’analisi sierologica di un campione rappresentativo di animali di tutte le unità produttive quando nell’effettivo non è emerso alcun problema;
 - d. la messa in evidenza del virus quando il campione rappresentativo (lett. b e c) si compone di animali morti;
 - e. l’eliminazione del seme dei verri risultati positivi all’analisi sierologica;
-- f.[^534] lʼanalisi sierologica e la messa in evidenza del virus in un campione rappresentativo di scrofe madri sottoposte a inseminazione artificiale o a trasferimento embrionale per i quali sono stati utilizzati sperma, ovuli o embrioni importati.
+- f.[^534] lʼanalisi sierologica e la messa in evidenza del virus in un campione rappresentativo di scrofe madri sottoposte a inseminazione artificiale o a trasferimento embrionale per i quali sono stati utilizzati seme, ovuli o embrioni importati.
 
 <sup>3</sup> La definizione del campione rappresentativo (cpv. 2 lett. b, c e f) avviene in base ai dati dell’effettivo e dopo aver consultato l’USAV.[^535]
 
@@ -5406,9 +5406,9 @@ I camelidi del vecchio e del nuovo mondo nati prima del 1° novembre 2022 non de
 [^529]: Introdotta dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5217).
 [^530]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
 [^531]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2243).
-[^532]: Introdotta dal n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2243).
-[^533]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2243).
-[^534]: Introdotta dal n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2243).
+[^532]: Introdotta dal n. I dell’O del 20 giu. 2014 (RU 2014 2243). Correzione del 3 ago. 2023 (RU 2023 442).
+[^533]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014,(RU 2014 2243). ). Correzione del 3 ago. 2023 (RU 2023 442).
+[^534]: Introdotta dal n. I dell’O del 20 giu. 2014 (RU 2014 2243). ). Correzione del 3 ago. 2023 (RU 2023 442).
 [^535]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2243).
 [^536]: Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2243).
 [^537]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2243).
