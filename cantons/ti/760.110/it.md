@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "760.110"
 title: "Regolamento della legge cantonale di applicazione della legislazione federale sulla circolazione stradale e la tassa sul traffico pesante"
 lang: "it"
-version: "2022-05-06"
-source: "https://www.lexfind.ch/tolv/215555/it"
+version: "2023-08-04"
+source: "https://www.lexfind.ch/tolv/231482/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21314"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Regolamento
 della legge cantonale di applicazione della legislazione federale sulla
 circolazione stradale e la tassa sul traffico pesante
 (RLACS)1
-(del 2 marzo 1999)
+del 2 marzo 1999 (stato 4 agosto 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamata la legge cantonale di applicazione alla legislazione federale sulla circolazione stradale
@@ -174,8 +174,8 @@ h) a vigilare sulle modalità d’insegnamento delle norme della circolazione.
 Polizia cantonale
 Art. 517
 La polizia cantonale è competente in particolare:
-a) ad effettuare i controlli della circolazione previsti dall’Ordinanza sul controllo della circolazione
-stradale (OCCS) e dall’Ordinanza dell’Ufficio federale delle strade concernente l’Ordinanza sul
+a) ad effettuare i controlli della circolazione previsti dall’ordinanza sul controllo della circolazione
+stradale (OCCS) e dall’ordinanza dell’Ufficio federale delle strade concernente l’ordinanza sul
 controllo della circolazione stradale (OOCCS - USTRA);
 b) a sequestrare sul posto le licenze di condurre o di circolazione con relative targhe, rispettivamente
 a far sottoscrivere il divieto di circolazione su territorio svizzero alle persone in possesso della
@@ -236,7 +236,7 @@ secondo l’art. 70 cpv. 1 OAC;
 q) a gestire i controlli della velocità mediante installazioni di controllo fisse e semistazionarie;20
 r) a pronunciarsi sulla chiusura delle strade interessate in caso di manifestazioni ricreative e ad
 autorizzarne la chiusura o a delegarla all’autorità comunale. La domanda dev’essere inoltrata
-alla Polizia cantonale stradale, entro il termine di 2 mesi dalla data prescelta;21
+alla polizia cantonale stradale, entro il termine di 2 mesi dalla data prescelta;21
 s) ad adottare, in virtù di leggi e decreti federali o cantonali, tutte le misure di esecuzione che non
 sono espressamente attribuite ad altre autorità;22
 t) a pronunciarsi sull’utilizzo delle strade interessate in caso di manifestazioni ricreative che non
@@ -246,9 +246,9 @@ reparto gendarmeria stradale - entro il termine di 2 mesi dalla data prescelta.2
 Corpi di polizia comunale strutturati24
 1I corpi di polizia comunale strutturati svolgono le seguenti funzioni:25
 Art. 6
-a) effettuazione dei controlli della circolazione previsti dall’Ordinanza sul controllo della
-circolazione stradale (OCCS) e dall’Ordinanza dell’Ufficio federale delle strade concernente
-l’Ordinanza sul controllo della circolazione stradale (OOCCS - USTRA);26
+a) effettuazione dei controlli della circolazione previsti dall’ordinanza sul controllo della
+circolazione stradale (OCCS) e dall’ordinanza dell’Ufficio federale delle strade concernente
+l’ordinanza sul controllo della circolazione stradale (OOCCS - USTRA);26
 b) constatazione delle infrazioni alle norme della circolazione e perseguimento secondo la
 procedura disciplinare, rispettivamente denuncia alla Sezione della circolazione, Ufficio
 giuridico, se la procedura disciplinare non è applicabile o se il contravventore non ha effettuato
@@ -256,9 +256,8 @@ il pagamento nei termini di legge, come pure l’incasso dei relativi depositi c
 dall’art. 17 LACS;
 c) effettuazione dell’esame preliminare dell’alito per l’accertamento dello stato di ebrietà
 rispettivamente constatazione e perseguimento dell’infrazione di guida in stato di ebrietà
-semplice sino allo 0.79‰;27
+semplice sino allo 0.39 mg/l;27
 d) salvaguardia delle tracce in caso di incidenti della circolazione;
-e) constatazione di incidenti della circolazione per i quali non si procede all’accertamento dei fatti;
 Lett. modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407; precedente modifica: BU 2013,
 276.
 21 Lett. reintrodotta dal R 8.5.2019; in vigore dal 10.5.2019 - BU 2019, 147; precedente modifica: BU 2013,
@@ -268,25 +267,29 @@ Lett. modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407; preceden
 24 Nota marginale modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
 25 Frase modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
 26 Lett. modificata dal R 21.10.2008; in vigore dal 24.10.2008 - BU 2008, 595.
-27 Lett. modificata dal R 14.2.2006; in vigore dal 17.2.2006 - BU 2006, 68.
+27 Lett. modificata dal R 2.8.2023; in vigore dal 4.8.2023 - BU 2023, 272; precedente modifica: BU 2006,
+68.
 20
 
 4
 
 760.110
+e)
 f)
 g)
 
+constatazione di incidenti della circolazione per i quali non si procede all’accertamento dei fatti;
 accertamento dei fatti in caso di incidente con soli danni materiali;
 effettuazione di controlli della velocità ed accertamento delle infrazioni mediante installazioni di
 controllo mobili, sequestro delle licenze di condurre ed intimazione del divieto di circolare su
 territorio svizzero. I controlli di velocità nella «zona con limite di velocità massimo di 30 km/h»
-e nella «zona d’incontro» sono di loro esclusiva competenza;28
+e nella «zona d’incontro» sono di loro competenza laddove presente un corpo di polizia
+comunale strutturato;28
 h) sequestro degli apparecchi e dispositivi che ostacolano, perturbano o rendono inefficaci i
 controlli ufficiali della circolazione stradale e loro messa a disposizione della Sezione della
 circolazione, Ufficio giuridico;
 i)
-rilascio di un preavviso, o di una decisione su delega della Polizia cantonale, relativi alla
+rilascio di un preavviso, o di una decisione su delega della polizia cantonale, relativi alla
 chiusura delle strade per manifestazioni ricreative locali, sul territorio di loro competenza;29
 l)
 effettuazione del collaudo dei ciclomotori;30
@@ -299,8 +302,7 @@ difettosità minori, non sono stati presentati;
 o) rilascio di un preavviso o di una decisione relativi all’utilizzo delle strade (su delega della polizia
 cantonale) per manifestazioni ricreative locali che non richiedono la chiusura delle strade
 (segnatamente in caso di cortei o raduni), sul territorio di loro competenza.32
-33
-2…
+2…33
 Collaborazione tra organi di polizia
 Art. 6a34 1La polizia cantonale garantisce il supporto e la consulenza ai corpi di polizia comunale
 strutturati nell’ambito dei controlli di velocità, della durata del lavoro e del riposo dei conducenti
@@ -323,9 +325,8 @@ notificare, per il tramite di persone adeguatamente formate, le denunce per infr
 caso di veicoli in stazionamento alla Sezione della circolazione, Ufficio giuridico.
 4Lo svolgimento dei compiti menzionati ai cpv. 2 e 3 deve essere autorizzato dalla polizia cantonale
 che ne fissa le condizioni.
-Organi dell’amministrazione delle dogane
-Lett. modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407; precedente modifica: BU 2013,
-276.
+Lett. modificata dal R 2.8.2023; in vigore dal 4.8.2023 - BU 2023, 272; precedenti modifiche: BU 2013,
+276; BU 2015, 407.
 29 Lett. reintrodotta dal R 8.5.2019; in vigore dal 10.5.2019 - BU 2019, 147; precedente modifica: BU 2013,
 276.
 30 Lett. modificata dal R 14.2.2006; in vigore dal 17.2.2006 - BU 2006, 68.
@@ -344,6 +345,8 @@ BU 2003, 361.
 5
 
 760.110
+
+Organi dell’amministrazione delle dogane
 1Gli organi doganali sono competenti ad effettuare i controlli previsti dall’art. 4 OCCS.38
 Art. 8
 2Essi esercitano inoltre le funzioni loro espressamente delegate dal Dipartimento delle istituzioni, in
@@ -362,7 +365,6 @@ circolazione, Ufficio giuridico;
 e) ogni altra funzione, nei limiti della legge, se richiesta dalle circostanze.
 3La delega a svolgere i compiti previsti dal cpv. 2 deve essere richiesta dalla Direzione delle dogane
 al Dipartimento delle istituzioni, il quale ne fissa le condizioni.
-
 Incasso delle multe disciplinari e rimborsi
 Art. 939
 Il Dipartimento delle istituzioni può autorizzare i corpi di polizia comunale strutturati a
@@ -392,7 +394,6 @@ Art. 14
 2Le targhe posteriori degli autoveicoli, rimorchi, veicoli da lavoro, veicoli speciali, le targhe
 professionali e provvisorie sono disponibili su richiesta sia nel formato lungo (lunghezza 50 cm altezza 11 cm) sia nel formato alto (lunghezza 30 cm - altezza 16 cm).43
 3…44
-Assegnazione targhe tramite asta o a prezzo fisso
 Cpv. modificato dal R 21.10.2008; in vigore dal 24.10.2008 - BU 2008, 595.
 Art. modificato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
 40 Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
@@ -406,6 +407,7 @@ Art. modificato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
 6
 
 760.110
+Assegnazione targhe tramite asta o a prezzo fisso
 Art. 1545 1Determinati numeri di targa possono essere messi all’asta ed assegnati al miglior
 offerente, rispettivamente essere venduti a prezzo fisso.
 2I numeri di targa a una, due e tre cifre così acquistati possono essere ceduti unicamente al coniuge,
@@ -745,7 +747,7 @@ delle prove previste dalla legge sulla procedura amministrativa del 24 settembre
 Indennità
 Art. 53
 Le indennità ai periti, se non stabilite nella risoluzione di nomina, sono fissate
-conformemente alla Legge sulla tariffa giudiziaria.
+conformemente alla legge sulla tariffa giudiziaria.
 Spese
 1I costi per l’allestimento del certificato medico d’idoneità a condurre o della perizia sono
 Art. 54
@@ -764,8 +766,8 @@ federale sulla circolazione stradale del 26 novembre 1985 ed il decreto esecutiv
 formato delle targhe del 22 novembre 1994.
 Entrata in vigore
 Art. 57
-Il presente regolamento è pubblicato nel Bollettino Ufficiale delle leggi e degli atti
-esecutivi del Cantone Ticino ed entra immediatamente in vigore.74
+Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
+del Cantone Ticino ed entra immediatamente in vigore.74
 Pubblicato nel BU 1999, 76.
 
 Art. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 119.
