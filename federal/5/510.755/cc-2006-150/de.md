@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/150"
 title: "Verordnung vom 1. März 2006 über die militärische Schifffahrt (VMSch)"
 short: "VMSch"
 lang: "de"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/150/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2006-150-20220601-de-xml-2.xml"
+version: "2023-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/150/20230804/de/xml/fedlex-data-admin-ch-eli-cc-2006-150-20230804-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die militärische Schifffahrt
 
 (VMSch)
 
-vom 1. März 2006 (Stand am 1. Juni 2022)
+vom 1. März 2006 (Stand am 4. August 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -143,25 +143,25 @@ In Militärschiffen dürfen keine Zivilpersonen mitgeführt werden. Ausgenommen 
 
 <sup>1</sup> Angehörige der Armee sowie Teilnehmer und Teilnehmerinnen von Pontonierkursen, die zum Führen von Militärschiffen vorgesehen sind, werden in militärischen Schulen und Kursen beziehungsweise in Kursen der vordienstlichen militärischen Tätigkeit zum militärischen Schiffsführer oder zur militärischen Schiffsführerin ausgebildet.[^20]
 
-<sup>2</sup> Der Fahrunterricht wird von Fachpersonal erteilt. Er kann teilweise kollektiv erfolgen.
+<sup>2</sup> Der Fahrunterricht wird von Fachpersonal erteilt. Er kann teilweise kollektiv erfolgen.[^21]
 
 ###### Art. 11 Prüfung
 
-<sup>1</sup> Die militärischen Führerprüfungen werden von militärischen Prüfungsexperten und Prüfungsexpertinnen abgenommen.[^21]
+<sup>1</sup> Die militärischen Führerprüfungen werden von militärischen Prüfungsexperten und Prüfungsexpertinnen abgenommen.[^22]
 
 <sup>2</sup> Für die Prüfungen gilt die zivile Prüfungsordnung. Besondere technische Belange der Militärschiffe werden in die Prüfung einbezogen.
 
-###### Art. 12[^22] Ausweis
+###### Art. 12[^23] Ausweis
 
 <sup>1</sup> Wer im Militärdienst oder während der ausserdienstlichen militärischen Tätigkeit Militärschiffe führt, benötigt einen militärischen Schiffsführerausweis.
 
-<sup>2</sup> Angehörige der Armee sowie Absolventen und Absolventinnen von Pontonierkursen erhalten den militärischen Schiffsführerausweis, wenn sie die Prüfung bestanden haben und die körperlichen, geistigen und militärischen Voraussetzungen zum sicheren Führen eines Schiffes erfüllen.[^23]
+<sup>2</sup> Angehörige der Armee sowie Absolventen und Absolventinnen von Pontonierkursen erhalten den militärischen Schiffsführerausweis, wenn sie die Prüfung bestanden haben und die körperlichen, geistigen und militärischen Voraussetzungen zum sicheren Führen eines Schiffes erfüllen.[^24]
 
-<sup>3</sup> Keinen militärischen Schiffsführerausweis benötigen das militärische Personal sowie Fachlehrer und Fachlehrerinnen, wenn sie im Militärdienst, während ihrer beruflichen Tätigkeit oder der ausserdienstlichen militärischen Tätigkeit Militärschiffe mit einem eidgenössischen Schiffsführerausweis der entsprechenden Kategorie führen.[^24]
+<sup>3</sup> Keinen militärischen Schiffsführerausweis benötigen das militärische Personal sowie Fachlehrer und Fachlehrerinnen, wenn sie im Militärdienst, während ihrer beruflichen Tätigkeit oder der ausserdienstlichen militärischen Tätigkeit Militärschiffe mit einem eidgenössischen Schiffsführerausweis der entsprechenden Kategorie führen.[^25]
 
 <sup>4</sup> Personen, denen der zivile Schiffsführerausweis entzogen wurde, dürfen im Militärdienst oder während der ausserdienstlichen militärischen Tätigkeit keine Schiffe führen.
 
-<sup>5</sup> Angehörige der Polizei, der Feuerwehr und der Sanität benötigen keinen militärischen Schiffsführerausweis, wenn sie während ihrer beruflichen Tätigkeit Militärschiffe mit einem kantonalen Schiffsführerausweis der entsprechenden Kategorie führen. Die Fahrberechtigung zum Führen von Militärschiffen wird ihnen nach Abschluss der ergänzenden Ausbildung durch das Kommando des Lehrverbandes Genie/Rettung/ABC für eine Dauer von maximal fünf Jahren erteilt.[^25]
+<sup>5</sup> Angehörige der Polizei, der Feuerwehr und der Sanität benötigen keinen militärischen Schiffsführerausweis, wenn sie während ihrer beruflichen Tätigkeit Militärschiffe mit einem kantonalen Schiffsführerausweis der entsprechenden Kategorie führen. Die Fahrberechtigung zum Führen von Militärschiffen wird ihnen nach Abschluss der ergänzenden Ausbildung durch das Kommando des Lehrverbandes Genie/Rettung/ABC für eine Dauer von maximal fünf Jahren erteilt.[^26]
 
 ###### Art. 13 Kategorien
 
@@ -174,9 +174,9 @@ Der militärische Schiffsführerausweis wird für folgende Kategorien ausgestell
 - c. Kategorie III: Schiffe über 15 m Länge mit eingebauten Motoren;
 - d. Kategorie IV: Geniefähren;
 - e. Kategorie V: Schiffe besonderer Bauart;
-- f.[^26] …
+- f.[^27] …
 
-<sup>1bis</sup> Das Führen von Schiffen unter Radarnavigation setzt ein amtliches Radarpatent voraus. Dieses wird als zusätzliche Ausweiskategorie VI ausgestellt.[^27]
+<sup>1bis</sup> Das Führen von Schiffen unter Radarnavigation setzt ein amtliches Radarpatent voraus. Dieses wird als zusätzliche Ausweiskategorie VI ausgestellt.[^28]
 
 <sup>2</sup> Das SVSAA kann die Kategorien unterteilen und die Fahrberechtigung auf bestimmte Schiffstypen erweitern oder einschränken.
 
@@ -189,15 +189,15 @@ Der militärische Schiffsführerausweis wird für folgende Kategorien ausgestell
 Es entzieht dem oder der Angehörigen der Armee den militärischen Schiffsführerausweis, wenn:
 
 - a. ein Entzugsgrund nach den Artikeln 19–21 BSG vorliegt;
-- b.[^28] ihm oder ihr die militärische Fahrberechtigung nach Artikel 38 der Verord-nung vom 11. Februar 2004[^29] über den militärischen Strassenverkehr (VMSV) entzogen wurde;
+- b.[^29] ihm oder ihr die militärische Fahrberechtigung nach Artikel 38 der Verord-nung vom 11. Februar 2004[^30] über den militärischen Strassenverkehr (VMSV) entzogen wurde;
 - c. er oder sie den Anforderungen als militärischer Schiffsführer oder militärische Schiffsführerin nicht mehr genügt;
 - d. er oder sie die militärischen Vorschriften bezüglich Alkohol- oder Betäubungsmittelkonsum missachtet;
 - e. er oder sie die Anforderungen und Voraussetzungen zur Erteilung des zivilen oder des militärischen Schiffsführerausweises nicht mehr erfüllt;
-- f. er oder sie den medizinischen Anforderungen nicht mehr genügt.[^30]
+- f. er oder sie den medizinischen Anforderungen nicht mehr genügt.[^31]
 
-<sup>3</sup> Der militärische Schiffsführerausweis wird für alle Kategorien entzogen. Gegen den Entzug des militärischen Schiffsführerausweises kann Dienstbeschwerde geführt werden.[^31]
+<sup>3</sup> Der militärische Schiffsführerausweis wird für alle Kategorien entzogen. Gegen den Entzug des militärischen Schiffsführerausweises kann Dienstbeschwerde geführt werden.[^32]
 
-###### Art. 14a[^32] Fahrfähigkeit des Schiffsführers oder der Schiffsführerin
+###### Art. 14a[^33] Fahrfähigkeit des Schiffsführers oder der Schiffsführerin
 
 <sup>1</sup> Wer ein Militärschiff führt, ist dafür verantwortlich, dass er oder sie fahrfähig ist. Er oder sie muss der vorgesetzten Person die Umstände melden, die ihm oder ihr das Führen erschweren oder verunmöglichen. Die Fahrunfähigkeit gilt in jedem Fall als erwiesen, wenn er oder sie gegen die Vorgaben in Artikel 14*b*verstösst.
 
@@ -205,7 +205,7 @@ Es entzieht dem oder der Angehörigen der Armee den militärischen Schiffsführe
 
 <sup>3</sup> Militärisches Personal sowie Fachlehrer und Fachlehrerinnen, die in ihrer beruflichen Tätigkeit Militärschiffe führen, unterstehen bezüglich Fahrfähigkeit den Vorschriften über die zivile Schifffahrt. Artikel 14*b* ist nicht anwendbar.
 
-###### Art. 14b[^33] Alkohol- und Betäubungsmittelkonsum
+###### Art. 14b[^34] Alkohol- und Betäubungsmittelkonsum
 
 <sup>1</sup> Wer weiss oder nach den Umständen wissen kann, dass er oder sie im Militärdienst oder während der vor- oder ausserdienstlichen militärischen Tätigkeit ein Militärschiff führen muss, darf ab sechs Stunden vor Antritt der Fahrt keinen Alkohol trinken.
 
@@ -215,19 +215,19 @@ Es entzieht dem oder der Angehörigen der Armee den militärischen Schiffsführe
 
 <sup>4</sup> Bei Konsum von Medikamenten und anderen Stoffen, welche die Fahrfähigkeit beeinträchtigen können, muss der Schiffsführer oder die Schiffsführerin dies dem Truppenarzt oder der Truppenärztin unverzüglich melden und den Vorgesetzten oder die Vorgesetzte über eine Einschränkung der Fahrfähigkeit informieren. In diesem Fall darf er oder sie als Schiffsführer oder Schiffsführerin nicht eingesetzt werden.
 
-###### Art. 14c[^34] Verfahren
+###### Art. 14c[^35] Verfahren
 
 <sup>1</sup> Für die Feststellung der Missachtung des Alkoholverbotes gelten für die zuständigen militärischen Behörden die Vorgaben gemäss den Vorschriften über die zivile Schifffahrt.
 
-<sup>2</sup> Wird die Atemalkoholprobe mit einem Testgerät nach Artikel 40*c* der Binnenschifffahrtsverordnung vom 8. November 1978[^35] durchgeführt, so gilt die Missachtung des Alkoholverbotes als festgestellt, wenn der tiefere Wert der beiden Atemalkoholmessungen einer Atemalkoholkonzentration von 0,05 oder mehr, aber weniger als 0,40 mg/l entspricht und der Schiffsführer oder die Schiffsführerin diesen Wert unterschriftlich anerkennt.
+<sup>2</sup> Wird die Atemalkoholprobe mit einem Testgerät nach Artikel 40*c* der Binnenschifffahrtsverordnung vom 8. November 1978[^36] durchgeführt, so gilt die Missachtung des Alkoholverbotes als festgestellt, wenn der tiefere Wert der beiden Atemalkoholmessungen einer Atemalkoholkonzentration von 0,05 oder mehr, aber weniger als 0,40 mg/l entspricht und der Schiffsführer oder die Schiffsführerin diesen Wert unterschriftlich anerkennt.
 
 ###### Art. 15 Kantonale Ausweise
 
 <sup>1</sup> Auf Gesuch hin stellt der Wohnsitzkanton dem Inhaber oder der Inhaberin eines militärischen Schiffsführerausweises den entsprechenden kantonalen Ausweis aus, sofern alle Voraussetzungen erfüllt sind.
 
-<sup>2</sup> Für die vor- und ausserdienstliche militärische Tätigkeit kann der Inhaber oder die Inhaberin eines kantonalen Schiffsführerausweises der Kategorie A das Gesuch um Erteilung eines entsprechenden militärischen Schiffsführerausweises an das Kommando des Lehrverbandes Genie/Rettung/ABC stellen. Dieses kann eine ergänzende Ausbildung anordnen.[^36]
+<sup>2</sup> Für die vor- und ausserdienstliche militärische Tätigkeit kann der Inhaber oder die Inhaberin eines kantonalen Schiffsführerausweises der Kategorie A das Gesuch um Erteilung eines entsprechenden militärischen Schiffsführerausweises an das Kommando des Lehrverbandes Genie/Rettung/ABC stellen. Dieses kann eine ergänzende Ausbildung anordnen.[^37]
 
-###### Art. 16[^37] Prüfungsexperten und Prüfungsexpertinnen
+###### Art. 16[^38] Prüfungsexperten und Prüfungsexpertinnen
 
 <sup>1</sup> Voraussetzung für die Erteilung des militärischen Prüfungsexpertenausweises ist der Besitz eines eidgenössischen Schiffsführerausweises.
 
@@ -241,15 +241,15 @@ Es entzieht dem oder der Angehörigen der Armee den militärischen Schiffsführe
 
 <sup>2</sup> Dauernde Ausnahmen von zivilen Fahrverboten und Verkehrseinschränkungen werden mit dem Zusatzsignal «Militärische Schifffahrt gestattet» gemäss Anhang 1 signalisiert.
 
-<sup>3</sup> Wenn es die militärischen Bedürfnisse erfordern, kann der verantwortliche Truppenkommandant oder die verantwortliche Truppenkommandantin bei Übungen vorübergehende Ausnahmen von zivilen Vorschriften über die Lichterführung, die Höchstgeschwindigkeit und das Befahren der Uferzonen anordnen. Er oder sie holt vorgängig das Einverständnis der zuständigen Behörden ein.[^38]
+<sup>3</sup> Wenn es die militärischen Bedürfnisse erfordern, kann der verantwortliche Truppenkommandant oder die verantwortliche Truppenkommandantin bei Übungen vorübergehende Ausnahmen von zivilen Vorschriften über die Lichterführung, die Höchstgeschwindigkeit und das Befahren der Uferzonen anordnen. Er oder sie holt vorgängig das Einverständnis der zuständigen Behörden ein.[^39]
 
-###### Art. 17a[^39] Beförderung gefährlicher Güter
+###### Art. 17a[^40] Beförderung gefährlicher Güter
 
 <sup>1</sup> Die Beförderung gefährlicher Güter richtet sich nach Anhang 2.
 
 <sup>2</sup> Das VBS kann Anhang 2 mit Zustimmung des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation ändern.
 
-###### Art. 18[^40] Sicherheitsmassnahmen
+###### Art. 18[^41] Sicherheitsmassnahmen
 
 Könnten bei militärischen Übungen auf dem Wasser oder in der Uferzone Unbeteiligte gefährdet werden, so informiert der verantwortliche Truppenkommandant oder die verantwortliche Truppenkommandantin die zuständige Behörde. Er oder sie erlässt die notwendigen Auflagen und Sicherheitsmassnahmen, insbesondere sperrt er oder sie den Gefahrenbereich und warnt die Unbeteiligten.
 
@@ -273,11 +273,11 @@ Soweit gegen kantonale Verfügungen über Verkehrsmassnahmen, welche militärisc
 
 <sup>1</sup> Die Armee kann anerkannte Pontonier-, Wasserfahr- und nautische Vereine mit militärischem Material unterstützen, soweit dieses der vor- und ausserdienstlichen militärischen Tätigkeit dient.
 
-<sup>2</sup> Die Abgabe des Materials erfolgt gemäss der Verordnung vom 21. August 2013[^41] über die Unterstützung ziviler oder ausserdienstlicher Tätigkeiten mit militärischen Mitteln (VUM). Militärschiffe bleiben militärisch immatrikuliert.[^42]
+<sup>2</sup> Die Abgabe des Materials erfolgt gemäss der Verordnung vom 21. August 2013[^42] über die Unterstützung ziviler oder ausserdienstlicher Tätigkeiten mit militärischen Mitteln (VUM). Militärschiffe bleiben militärisch immatrikuliert.[^43]
 
-<sup>3</sup> Die Benutzer und Benutzerinnen haften gemäss Artikel 12 VUM für Schäden und müssen für die ausserdienstliche Verwendung des Materials eine Haftpflichtversicherung abschliessen.[^43]
+<sup>3</sup> Die Benutzer und Benutzerinnen haften gemäss Artikel 12 VUM für Schäden und müssen für die ausserdienstliche Verwendung des Materials eine Haftpflichtversicherung abschliessen.[^44]
 
-<sup>4</sup> …[^44]
+<sup>4</sup> …[^45]
 
 <sup>5</sup> Für Wettkämpfe und Vorführungen, die den Charakter einer nautischen Veranstaltung haben, ist eine Bewilligung der zuständigen zivilen Behörde einzuholen.
 
@@ -297,15 +297,15 @@ Soweit gegen kantonale Verfügungen über Verkehrsmassnahmen, welche militärisc
 
 <sup>2</sup> Übernahme, Einsatz, Rückgabe und Entschädigung richten sich nach der Requisitionsverfügung.
 
-<sup>3</sup> Die LBA erteilt die Bewilligung zur Requisition.[^45]
+<sup>3</sup> Die LBA erteilt die Bewilligung zur Requisition.[^46]
 
 # 7. Abschnitt: Unfälle und Schadenfälle
 
-###### Art. 25[^46]
+###### Art. 25[^47]
 
 <sup>1</sup> Der verantwortliche Truppenkommandant oder die verantwortliche Truppenkommandantin sorgt für die Meldung von Schiffsunfällen und Schadenfällen.
 
-<sup>2</sup> Das Schadenzentrum VBS ist zuständig für die Schadenregulierung und den erstinstanzlichen Entscheid über Rückgriff und Schadensbeteiligungen. Im Übrigen gelten die Artikel 80, 81, 83, 85 und 87 VMSV[^47] sinngemäss.
+<sup>2</sup> Das Schadenzentrum VBS ist zuständig für die Schadenregulierung und den erstinstanzlichen Entscheid über Rückgriff und Schadensbeteiligungen. Im Übrigen gelten die Artikel 80, 81, 83, 85 und 87 VMSV[^48] sinngemäss.
 
 # 8. Abschnitt: Straf- und Schlussbestimmungen
 
@@ -315,15 +315,15 @@ Es gelten die Strafbestimmungen des BSG oder des Militärstrafrechts. In leichte
 
 ###### Art. 27 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 29. November 1995[^48] über den militärischen Schiffsverkehr wird aufgehoben.
+Die Verordnung vom 29. November 1995[^49] über den militärischen Schiffsverkehr wird aufgehoben.
 
 ###### Art. 28 Übergangsbestimmungen
 
 <sup>1</sup> Militärschlauchboote, die vor dem 1. Januar 2001 beschafft wurden, müssen nicht immatrikuliert sein.
 
-<sup>2</sup> Militärschiffe mit Aussenbordmotor, Fähren, selbstfahrende Brückenteile und ähnliche Schwimmobjekte, die vor dem 1. Januar 2004 beschafft wurden, müssen nicht mit den Sichtzeichen nach der Binnenschifffahrtsverordnung vom 8. November 1978[^49] ausgerüstet sein. Die Sicherheit und Sichtbarkeit wird mit den militärischen Ersatzlichtern sichergestellt.
+<sup>2</sup> Militärschiffe mit Aussenbordmotor, Fähren, selbstfahrende Brückenteile und ähnliche Schwimmobjekte, die vor dem 1. Januar 2004 beschafft wurden, müssen nicht mit den Sichtzeichen nach der Binnenschifffahrtsverordnung vom 8. November 1978[^50] ausgerüstet sein. Die Sicherheit und Sichtbarkeit wird mit den militärischen Ersatzlichtern sichergestellt.
 
-###### Art. 28a[^50] Übergangsbestimmungen zur Änderung vom 13. Januar 2016
+###### Art. 28a[^51] Übergangsbestimmungen zur Änderung vom 13. Januar 2016
 
 <sup>1</sup> Den Schiffsführerinnen und Schiffsführern, die seit dem 1. Januar 1995 eine Radarausbildung erfolgreich abgeschlossen haben, stellt das SVSAA auf Gesuch hin ein amtliches Radarpatent aus.
 
@@ -355,7 +355,7 @@ Anhang 2
 
 - 111 Die Beförderung gefährlicher Güter auf schweizerischen Gewässern einschliesslich der Grenzgewässer ist generell verboten. Ausnahmen sind in diesem Anhang festgehalten.
 - 112 Der Schiffsführer oder die Schiffsführerin ist für die Einhaltung dieser Bestimmungen verantwortlich.
-- 113 Die Klassifizierung und die Beförderung gefährlicher Güter richten sich grundsätzlich nach der Verordnung vom 31. Oktober 2012[^51] über die Beförderung gefährlicher Güter mit Eisenbahnen und Seilbahnen (RSD).
+- 113 Die Klassifizierung und die Beförderung gefährlicher Güter richten sich grundsätzlich nach der Verordnung vom 31. Oktober 2012[^52] über die Beförderung gefährlicher Güter mit Eisenbahnen und Seilbahnen (RSD).
 - 114 Das SVSAA kann mit Zustimmung des BAV zusätzliche Ausnahmen bewilligen, namentlich von den Vorschriften über die Art der Beförderung des Gutes, die zu verwendenden Schiffe sowie die Kennzeichnung der Versandstücke, Container, Schiffe und Aggregate.
 
 ### 120 Freistellungen in Zusammenhang mit der Art der Beförderungsdurchführung
@@ -392,7 +392,7 @@ Anhang 2
 
 ### Teil 2 Klassifizierung
 
-- 210 Die Klassifizierung gefährlicher Güter (z. B. Zuordnung der UN-Nr., der Klassifizierungscodes und der allfälligen Verpackungsgruppen) richtet sich nach dem RID[^52].
+- 210 Die Klassifizierung gefährlicher Güter (z. B. Zuordnung der UN-Nr., der Klassifizierungscodes und der allfälligen Verpackungsgruppen) richtet sich nach dem RID[^53].
 
 ### Teil 3 Verzeichnis der gefährlichen Güter und Sondervorschriften
 
@@ -418,7 +418,7 @@ Anhang 2
 
 ## Teil 6 Bau- und Prüfvorschriften für Verpackungen und Tanks
 
-- 610 Die Bau- und Prüfvorschriften der RSD und des RID für Verpackungen, Grosspackmittel (IBC), Grossverpackungen und Tanks gelten sinngemäss. Die Armasuisse ist ermächtigt, Verpackungen zu prüfen. Sie kann mit Zustimmung einer nach Artikel 15 der Gefahrgutumschliessungsverordnung vom 31. Oktober 2012[^53] bezeichneten Konformitätsbewertungsstelle Ausnahmen von der RSD und vom RID bewilligen.
+- 610 Die Bau- und Prüfvorschriften der RSD und des RID für Verpackungen, Grosspackmittel (IBC), Grossverpackungen und Tanks gelten sinngemäss. Die Armasuisse ist ermächtigt, Verpackungen zu prüfen. Sie kann mit Zustimmung einer nach Artikel 15 der Gefahrgutumschliessungsverordnung vom 31. Oktober 2012[^54] bezeichneten Konformitätsbewertungsstelle Ausnahmen von der RSD und vom RID bewilligen.
 
 ## Teil 7 Vorschriften für die Beförderung, die Be- und Entladung und die Handhabung
 
@@ -451,7 +451,7 @@ Anhang 2
 
 ### 860 Beschränkungen für Strassenfahrzeuge mit gefährlichen Gütern auf militärischen Übergängen (Brücken und Fähren)
 
-- 861 Strassenfahrzeuge, die mit gefährlichen Gütern beladen sind und die der Verordnung vom 11. Februar 2004[^54] über den militärischen Strassenverkehr entsprechen, dürfen auf Brücken der Armee verkehren oder auf Fähren und Schiffen der Armee befördert werden.
+- 861 Strassenfahrzeuge, die mit gefährlichen Gütern beladen sind und die der Verordnung vom 11. Februar 2004[^55] über den militärischen Strassenverkehr entsprechen, dürfen auf Brücken der Armee verkehren oder auf Fähren und Schiffen der Armee befördert werden.
 
 ## 870 Versorgung von Maschinen und Geräten bei Tätigkeiten am und über dem Wasser
 
@@ -477,37 +477,38 @@ Anhang 2
 [^18]: SR 513.74
 [^19]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
 [^20]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 304).
-[^21]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
+[^21]: Die Berichtigung vom 4. Aug. 2023 betrifft nur den französischen Text (AS 2023 444).
 [^22]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
-[^23]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 304).
+[^23]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
 [^24]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 304).
 [^25]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 304).
-[^26]: Aufgehoben durch Ziff. I der V vom 13. Jan. 2016, mit Wirkung seit 15. Febr. 2016 (AS 2016 393).
-[^27]: Eingefügt durch Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
-[^28]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 304).
-[^29]: SR 510.710
-[^30]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
+[^26]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 304).
+[^27]: Aufgehoben durch Ziff. I der V vom 13. Jan. 2016, mit Wirkung seit 15. Febr. 2016 (AS 2016 393).
+[^28]: Eingefügt durch Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
+[^29]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 304).
+[^30]: SR 510.710
 [^31]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
-[^32]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 304).
+[^32]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
 [^33]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 304).
 [^34]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 304).
-[^35]: SR 747.201.1
-[^36]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 304).
-[^37]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
-[^38]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 304).
-[^39]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 304).
-[^40]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 304).
-[^41]: SR 513.74
-[^42]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 304).
+[^35]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 304).
+[^36]: SR 747.201.1
+[^37]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 304).
+[^38]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
+[^39]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 304).
+[^40]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 304).
+[^41]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 304).
+[^42]: SR 513.74
 [^43]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 304).
-[^44]: Aufgehoben durch Ziff. I der V vom 4. Mai 2022, mit Wirkung seit 1. Juni 2022 (AS 2022 304).
-[^45]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 304).
+[^44]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 304).
+[^45]: Aufgehoben durch Ziff. I der V vom 4. Mai 2022, mit Wirkung seit 1. Juni 2022 (AS 2022 304).
 [^46]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 304).
-[^47]: SR 510.710
-[^48]: [AS 1996 233]
-[^49]: SR 747.201.1
-[^50]: Eingefügt durch Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
-[^51]: SR 742.412
-[^52]: Der Text des RID (Anhang C zum Übereinkommen vom 9. Mai 1980 über den internationalen Eisenbahnverkehr; COTIF; SR 0.742.403.12) wird in der AS nicht veröffentlicht. Der Text kann auf der Internetseite der Zwischenstaatlichen Organisation für den internationalen Eisenbahnverkehr (OTIF) unter www.otif.org > Gefährliche Güter abgerufen werden.
-[^53]: SR 930.111.4
-[^54]: SR 510.710
+[^47]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 304).
+[^48]: SR 510.710
+[^49]: [AS 1996 233]
+[^50]: SR 747.201.1
+[^51]: Eingefügt durch Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
+[^52]: SR 742.412
+[^53]: Der Text des RID (Anhang C zum Übereinkommen vom 9. Mai 1980 über den internationalen Eisenbahnverkehr; COTIF; SR 0.742.403.12) wird in der AS nicht veröffentlicht. Der Text kann auf der Internetseite der Zwischenstaatlichen Organisation für den internationalen Eisenbahnverkehr (OTIF) unter www.otif.org > Gefährliche Güter abgerufen werden.
+[^54]: SR 930.111.4
+[^55]: SR 510.710
