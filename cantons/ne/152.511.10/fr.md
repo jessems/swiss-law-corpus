@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.10"
 title: "Règlement concernant les traitements de la fonction publique"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/226015/fr"
+version: "2023-08-14"
+source: "https://www.lexfind.ch/tolv/232295/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10761"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 concernant les traitements de la fonction publique (RTFP)
 
 Etat au
-1er août 2022
+14 août 2023
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -345,7 +345,7 @@ CHF
 93'304.90
 
 Introduit par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 er janvier 2013
-Abrogé par A du 25 avril 2017 (FO 2017 N° 17) avec effet au 1er septembre 2018
+Abrogé par A du 25 avril 2017 (FO 2017 N° 17) avec effet au 1 er septembre 2018
 Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 
 3
@@ -867,7 +867,8 @@ dans les échelons sont celles en vigueur pour le personnel enseignant des
 d’enseignement
 public
 cantonaux,
-communaux et
+communaux
+et
 intercommunaux.
 Changement de
 Art. 2726) 1Lorsqu’un membre du personnel enseignant change de fonction
@@ -1153,8 +1154,8 @@ Service de piquet
 Art. 40a32) Le service de piquet est traité dans un arrêté séparé.
 
 CHAPITRE 5A33)
-Dispositions concernant les directions d’école et certaines
-fonctions particulières
+Dispositions concernant les directions et certaines fonctions et cas
+particuliers
 Classification des
 membres de
 direction
@@ -1200,8 +1201,9 @@ Classe S
 Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 Introduit par A du 28 juin 2010 (FO 2010 N° 27) avec effet rétroactif au 1er janvier 2010
 33) Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013 et modifié
-par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
-34) Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1er janvier 2013 et modifié
+par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017 et par A du 30 août
+2023 (FO 2023 N° 35) avec effet au 14 août 2023
+34) Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013 et modifié
 par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017 et A du 1er juin 2022
 (FO 2022 N° 22) avec effet au 1er août 2022
 35) Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013 et modifié
@@ -1224,12 +1226,32 @@ leur fonction, ne figurent pas dans le présent règlement.
 
 En outre, il règle distinctement les obligations horaires liées à la fonction de
 chef-fe de laboratoire, de chef-fe de bureau de construction et de chef-fe
-d'atelier, des maîtres de théorie, titulaires d'un laboratoire d'informatique, ainsi
-que celles des maîtres de pratique.
+d'atelier, ainsi que des titulaires d'un laboratoire d'informatique.
+Périodes
+d’enseignement
+dans une autre
+fonction
+
+Art. 40e37) 1Le personnel enseignant de théorie des filières menant au CFC, de
+pratique, de culture générale, de théorie de l’enseignement commercial et de
+bureautique, porteur des titres nécessaires, peut être chargé de dispenser
+jusqu'à 10 périodes hebdomadaires dans les classes de formation continue pour
+adultes (y compris les formations modulaires) menant à l’obtention d’une
+attestation de formation professionnelle (AFP) ou d’un certificat fédéral de
+capacité (CFC).
+2
+
+Le personnel enseignant de pratique en formation professionnelle initiale peut
+être chargé de dispenser jusqu'à 10 périodes hebdomadaires de théorie dans
+les filières menant à une AFP ou à un CFC.
+Ces périodes sont rapportées à l'indice 28 pour la théorie et à l’indice 35 pour
+la pratique.
+3
+
 Cas particulier de
 collocation
 
-Art. 40e37) 1Lorsqu'un membre du personnel enseignant, titulaire des titres
+Art. 40f38) 1Lorsqu'un membre du personnel enseignant, titulaire des titres
 d'enseignement requis dans les différentes disciplines concernées, dispense
 des disciplines générales et qu'il est chargé, jusqu'à concurrence d'un cinquième
 de poste, de leçons de discipline/s spéciale/s, il est rétribué, pour la totalité de
@@ -1244,18 +1266,30 @@ Conservatoire de
 musique
 neuchâtelois
 
-Art. 40f38) Les classes de traitement des membres de direction, des déléguée-s et des chargé-e-s de mission du Conservatoire de musique neuchâtelois
+Art. 40g39) Les classes de traitement des membres de direction, des déléguée-s et des chargé-e-s de mission du Conservatoire de musique neuchâtelois
 sont les suivantes:
 -
+
+36)
 
 directeur ou directrice: classe S;
 directeur ou directrice adjoint-e: classe P;
 délégué-e: classe G;
 chargé-e de mission: classe G.
 
-CHAPITRE 639)
+Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013 et modifié
+par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017 et par A du 30 août
+2023 (FO 2023 N° 35) avec effet au 14 août 2023
+37) Teneur selon A du 30 août 2023 (FO 2023 N° 35) avec effet au 14 août 2023
+38) Teneur selon A du 30 août 2023 (FO 2023 N° 35) avec effet au 14 août 2023
+39) Introduit par A du 30 août 2023 (FO 2023 N° 35) avec effet au 14 août 2023
+
+14
+
+152.511.10
+CHAPITRE 640)
 Dispositions transitoires
-Art. 4140) 1Lors du passage dans la nouvelle échelle, les postes des
+Art. 4141) 1Lors du passage dans la nouvelle échelle, les postes des
 fonctionnaires demeurent dans la même classe de traitement.
 2
 
@@ -1267,21 +1301,8 @@ classes de traitement et les nouvelles.
 Les fonctionnaires et membres du personnel enseignant dont la décision
 d’engagement mentionne un traitement forfaitaire voient leur traitement
 inchangé.
-Art. 41a41) 1Le traitement de base à 100%, sans allocations, sans rétribution
+Art. 41a42) 1Le traitement de base à 100%, sans allocations, sans rétribution
 complémentaire et sans réduction pour absence de titre sera pris comme
-36)
-
-Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013 et modifié
-par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
-37) Introduit par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
-38) Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er juin 2019
-39) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
-40) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
-41) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
-
-14
-
-152.511.10
 référence dans la nouvelle grille et ajusté à l’échelon correspondant à un
 traitement égal ou directement supérieur.
 1bis
@@ -1356,6 +1377,16 @@ de 5’718.05 à 5’818 francs
 
 01
 
+40)
+
+Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
+Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
+42) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
+41)
+
+15
+
+152.511.10
 de 5’818.05 à 5’919 francs
 
 02
@@ -1389,16 +1420,13 @@ certains échelons entreront en vigueur ultérieurement. Il s’agit des échelo
 E et F et de l’échelon 25 des classes G, H et I.
 6
 
-15
-
-152.511.10
 Titulaires d’un
 Master en
 éducation
 physique et
 sportive
 
-Art. 41b42) 1Dès la rentrée scolaire 2017-2018, pour l’enseignement de
+Art. 41b43) 1Dès la rentrée scolaire 2017-2018, pour l’enseignement de
 l’éducation physique et sportive, les enseignant-e-s titulaires d’un Master
 universitaire reconnu pour l’enseignement en éducation physique et sportive
 passent dans la classe de traitement K ou M conformément aux tableaux
@@ -1420,33 +1448,42 @@ requis, le nombre d’échelons est attribué conformément au barème de l’ar
 26a, alinéa 1.
 4
 
-CHAPITRE 6A43)
+CHAPITRE 6A44)
 Dispositions finales
 Abrogation
 
-Art. 4244) Sont abrogés:
+Art. 4245) Sont abrogés:
 a) le règlement d'application pour le personnel des établissements
 d'enseignement public, de la loi concernant le statut général du personnel
-relevant du budget de l'Etat, du 14 juillet 198245);
-b) l’arrêté fixant la classification de fonction des maîtres d’éducation physique
-et sportive (EPS) en possession d’un titre universitaire ou HES, du 23 juin
-200446).
+relevant du budget de l'Etat, du 14 juillet 198246);
 
-42)
+43)
 
 Introduit par A du 11 août 2017 (FO 2017 N° 33) avec effet à la rentrée scolaire 2017-2018
 Introduit par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
-44) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
-45) RLN VIII 373
-46) FO 2004 N° 49
-43)
+45) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
+46) RLN VIII 373
+44)
 
 16
+
+152.511.10
+b) l’arrêté fixant la classification de fonction des maîtres d’éducation physique
+et sportive (EPS) en possession d’un titre universitaire ou HES, du 23 juin
+200447).
+
+47)
+
+FO 2004 N° 49
+
+17
 
 152.511.10
 Annexe
 (ad art. 24)
 Classes de traitement et indices horaires du personnel enseignant
+
+18
 
 Scolarité obligatoire
 
@@ -1461,16 +1498,14 @@ Formation professionnelle
 
 Tableau 7
 
-17
-
 152.511.10
 
 Scolarité obligatoire
 
 Années de scolarité
 
-BESI : Brevet pour l'Enseignement littéraire ou Scientifique / CAS : Certificat d’études avancées / ECTS : European Credit Transfer and accumulation System / ens. : enseignement / EPH : Education Physique et
-sportive / FCES : Formation Complémentaire en Enseignement Spécialisé / HEP : Haute Ecole Pédagogique / HES : Haute Ecole Spécialisée
+BESI : Brevet pour l'Enseignement littéraire ou Scientifique / CAS : Certificat d’études avancées / ECTS : European Credit Transfer and accumulation System / ens. : enseignement / EPH : Education
+Physique et sportive / FCES : Formation Complémentaire en Enseignement Spécialisé / HEP : Haute Ecole Pédagogique / HES : Haute Ecole Spécialisée
 
 1
 et
@@ -1698,11 +1733,11 @@ Classe D
 
 *
 
-*uniquement pour les années 3 et 4 de la scolarité obligatoire / **ou brevet ou diplôme en enseignement spécialisé / ***Les enseignant-e-s de discipline générale titulaires d’un Master ou d’un Bachelor qui enseignent
-dans une discipline dans laquelle ils ou elles ont les titres légaux sont classifié-e-s en classe D (29) sous réserve des enseignant-e-s de discipline générale engagé-e-s en 7e ou en 8e année avant la rentrée d’août 2015
-qui sont classifié-e-s selon les modalités définies par le DFDS
+*uniquement pour les années 3 et 4 de la scolarité obligatoire / **ou brevet ou diplôme en enseignement spécialisé / ***Les enseignant-e-s de discipline générale titulaires d’un Master ou d’un Bachelor qui
+enseignent dans une discipline dans laquelle ils ou elles ont les titres légaux sont classifié-e-s en classe D (29) sous réserve des enseignant-e-s de discipline générale engagé-e-s en 7e ou en 8e année
+avant la rentrée d’août 2015 qui sont classifié-e-s selon les modalités définies par le DFDS
 
-18
+19
 
 Année de scolarité
 
@@ -1825,8 +1860,9 @@ Classe D
 
 Années de scolarité
 
-*ou brevet ou diplôme en enseignement spécialisé / **Les enseignant-e-s de discipline générale titulaires d’un Master ou d’un Bachelor qui enseignent dans une discipline dans laquelle ils ou elles ont les titres légaux
-sont classifié-e-s en classe D (29) sous réserve des enseignant-e-s de discipline générale engagé-e-s en 7e ou en 8e année avant la rentrée d’août 2015 qui sont classifié-e-s selon les modalités définies par le DFDS
+*ou brevet ou diplôme en enseignement spécialisé / **Les enseignant-e-s de discipline générale titulaires d’un Master ou d’un Bachelor qui enseignent dans une discipline dans laquelle ils ou elles ont les
+titres légaux sont classifié-e-s en classe D (29) sous réserve des enseignant-e-s de discipline générale engagé-e-s en 7e ou en 8e année avant la rentrée d’août 2015 qui sont classifié-e-s selon les modalités
+définies par le DFDS
 
 3
 Enseignant-e
@@ -1862,7 +1898,9 @@ l'ens. des
 langues
 modernes*
 
-spécialiste
+9
+à
+11
 
 Classe K
 (28)
@@ -1917,9 +1955,7 @@ Classe E**
 
 généraliste
 
-9
-à
-11
+spécialiste
 
 Diplôme d'ens.
 HEP pour les
@@ -1940,17 +1976,16 @@ Classe E
 Classe E
 (28)
 
-*en lien avec la/les discipline/s enseignée/s / **en 11e année, les enseignant-e-s généralistes restent classifié-e-s en D (28) durant l'année scolaire 2016-2017. En 9e, 10e et à partir de la rentrée d'août 2017, en 11e, les
-enseignant-e-s généralistes passent en G (28), dans la/les discipline-s dans laquelle/lesquelles ils ou elles ont obtenu la formation complémentaire des enseignant-e-s généralistes pouvant enseigner les disciplines de
-niveau 2 dans le degré secondaire 1 ou dans toutes les disciplines s’ils ou elles ont obtenu l’ensemble des unités de formation exigées / ***ou brevet ou diplôme en enseignement spécialisé.
-
-19
+*en lien avec la/les discipline/s enseignée/s / **en 11e année, les enseignant-e-s généralistes restent classifié-e-s en D (28) durant l'année scolaire 2016-2017. En 9e, 10e et à partir de la rentrée d'août 2017,
+en 11e, les enseignant-e-s généralistes passent en G (28), dans la/les discipline-s dans laquelle/lesquelles ils ou elles ont obtenu la formation complémentaire des enseignant-e-s généralistes pouvant
+enseigner les disciplines de niveau 2 dans le degré secondaire 1 ou dans toutes les disciplines s’ils ou elles ont obtenu l’ensemble des unités de formation exigées / ***ou brevet ou diplôme en enseignement
+spécialisé.
 
 Années de scolarité
 
 152.511.10
 
-447)
+448)
 
 Master
 universitaire ou
@@ -2034,14 +2069,8 @@ Classe E
 Classe B
 (30)
 
-*en lien avec la/les discipline/s enseignée/s. **Sous réserve des titulaires d’un Master universitaire en éducation physique et sportive ou d’un titre jugé équivalent qui sont classifié-e-s en classe K, indice 30, selon
-les modalités définies à l’article 41b
-
-47)
-
-Teneur selon A du 11 août 2017 (FO 2017 N° 33) avec effet à la rentrée scolaire 2017-2018
-
-152.511.10
+*en lien avec la/les discipline/s enseignée/s. **Sous réserve des titulaires d’un Master universitaire en éducation physique et sportive ou d’un titre jugé équivalent qui sont classifié-e-s en classe K, indice
+30, selon les modalités définies à l’article 41b
 
 Master
 en ens.
@@ -2063,14 +2092,6 @@ pédagogique aux
 malentendant-e-s
 
 5
-
-Enseignant-e
-Enseignement
-spécialisé
-hors classes
-spéciales des
-centres
-scolaires
 
 Bachelor
 en ens.
@@ -2135,6 +2156,14 @@ l’école
 enfantine
 reconnu
 
+Enseignant-e
+Enseignement
+spécialisé
+hors classes
+spéciales des
+centres
+scolaires
+
 Formation
 compl.
 reconnue
@@ -2165,14 +2194,18 @@ Classe E
 (29)
 
 *ou brevet ou diplôme en enseignement spécialisé / **en lien avec la/les discipline/s enseignée/s.
+48)
+
+Teneur selon A du 11 août 2017 (FO 2017 N° 33) avec effet à la rentrée scolaire 2017-2018
 
 21
 
 152.511.10
 
-Lycées et fonctions couvrant l'ensemble du post-obligatoire48)
-Bureautique – ICA : information-communication et administration / CEP : Certificat d'Education Physique / corres. : correspondance / ECTS : European Credit Transfer and Accumulation System / EFSM : Ecole Fédéral
-de Sport de Macolin / ens. : enseignement / HEP : Haute Ecole Pédagogique / HES : Haute Ecole Spécialisée / mat. : maturité / péd. : pédagogique / prof. : professionnel / uni. : universitaire
+Lycées et fonctions couvrant l'ensemble du post-obligatoire49)
+Bureautique – ICA : information-communication et administration / CEP : Certificat d'Education Physique / corres. : correspondance / ECTS : European Credit Transfer and Accumulation System / EFSM
+: Ecole Fédéral de Sport de Macolin / ens. : enseignement / HEP : Haute Ecole Pédagogique / HES : Haute Ecole Spécialisée / mat. : maturité / péd. : pédagogique / prof. : professionnel / uni. :
+universitaire
 
 Master*
 ou licence*
@@ -2238,8 +2271,8 @@ C: Classe M
 (27)
 
 6
-
-Enseignant-e
+Enseig
+nant-e
 
 Lycées
 
@@ -2391,19 +2424,20 @@ Classe D
 Classe H
 (28)
 
-* en lien avec la/les branche/s enseignée/s / ** L’indice 23 s’applique aux enseignants-e-s nouvellement engagé-e-s dont la rémunération est fixée à l’échelon 00 et 01 en 2017 et 2018, à l’échelon 02 ou inférieur en 2019, à l’échelon 03 ou inférieur
-en 2020, et ainsi de suite. ***Sous réserve des titulaires d’un Master universitaire en éducation physique et sportive ou d’un titre jugé équivalent qui sont classifié-e-s en classe M, indice 30, selon les modalités définies à l’article 41b.
+* en lien avec la/les branche/s enseignée/s / ** L’indice 23 s’applique aux enseignants-e-s nouvellement engagé-e-s dont la rémunération est fixée à l’échelon 00 et 01 en 2017 et 2018, à l’échelon 02 ou inférieur en 2019, à l’échelon
+03 ou inférieur en 2020, et ainsi de suite. ***Sous réserve des titulaires d’un Master universitaire en éducation physique et sportive ou d’un titre jugé équivalent qui sont classifié-e-s en classe M, indice 30, selon les modalités définies
+à l’article 41b.
 
-48)
+49)
 
 Teneur selon A du 11 août 2017 (FO 2017 N° 33) avec effet à la rentrée scolaire 2017-2018
 
 152.511.10
 
-Formation professionnelle49)
-Cant. : cantonal / Constr : construction / Dipl. : diplôme / ECTS : European Credit Transfer and accumulation System / EFSM : Ecole Fédérale de Sport de Macolin / ens. : enseignement / équi. : équivalent / ES : Ecole Supérieure / ESCEA :
-Ecole Supérieure de Cadres pour l'Economie et l'Administration / ESES : Educateur-trice Social-e ES / ET : Ecole Technique / ETS : Ecole Technique Supérieure / HEP : Haute Ecole Pédagogique / HES : Haute Ecole Spécialisée / IFFP :
-Institut Fédéral de Formation Professionnelle / ing. : ingénieur-e / insti. : instituteur/-trice / péd. : pédagogique / prof. : professionnelle / sec. : secondaire / techn. : technicien-ne / uni. : universitaire
+Formation professionnelle50)
+Cant. : cantonal / Constr : construction / Dipl. : diplôme / ECTS : European Credit Transfer and accumulation System / EFSM : Ecole Fédérale de Sport de Macolin / ens. : enseignement / équi. : équivalent / ES : Ecole Supérieure
+/ ESCEA : Ecole Supérieure de Cadres pour l'Economie et l'Administration / ESES : Educateur-trice Social-e ES / ET : Ecole Technique / ETS : Ecole Technique Supérieure / HEP : Haute Ecole Pédagogique / HES : Haute Ecole
+Spécialisée / IFFP : Institut Fédéral de Formation Professionnelle / ing. : ingénieur-e / insti. : instituteur/-trice / péd. : pédagogique / prof. : professionnelle / sec. : secondaire / techn. : technicien-ne / uni. : universitaire
 
 Master*
 ou licence*
@@ -2690,10 +2724,11 @@ Classe H
 Classe H
 (35)
 
-* en lien avec la/les branche/s enseignée/s / ** les anciens diplômes ET sont maintenant devenus des diplômes ES / *** attention: la pratique telle que définie ici ne correspond pas aux branches de pratique de l'enseignement obligatoire et des lycées/
-**** L’indice 23 s’applique aux enseignant-e-s nouvellement engagé-e-s dont la rémunération est fixée à l’échelon 00 et 01 en 2017 et 2018, à l’échelon 02 ou inférieur en 2019, à l’échelon 03 ou inférieur en 2020, et ainsi de suite.
+* en lien avec la/les branche/s enseignée/s / ** les anciens diplômes ET sont maintenant devenus des diplômes ES / *** attention: la pratique telle que définie ici ne correspond pas aux branches de pratique de l'enseignement obligatoire
+et des lycées/ **** L’indice 23 s’applique aux enseignant-e-s nouvellement engagé-e-s dont la rémunération est fixée à l’échelon 00 et 01 en 2017 et 2018, à l’échelon 02 ou inférieur en 2019, à l’échelon 03 ou inférieur en 2020, et ainsi
+de suite.
 
-49)
+50)
 
 Teneur selon A du 22 juin 2022 (RSN 152.513.42; FO 2022 N° 25) avec effet au 1 er juillet 2022
 
@@ -2707,7 +2742,7 @@ Non professionnel
 
 Enseignement
 
-Conservatoire de musique neuchâtelois50)
+Conservatoire de musique neuchâtelois51)
 
 8
 
@@ -2723,7 +2758,7 @@ Chargé-e de cours enseignant-e
 
 Stagiaire
 
-50)
+51)
 
 Master en pédagogie
 instrumentale
