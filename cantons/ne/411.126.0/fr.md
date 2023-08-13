@@ -1,1024 +1,268 @@
 ---
 jurisdiction: "NE"
 number: "411.126.0"
-title: "Règlement intercantonal des options BEJUNE du certificat de culture générale"
+title: "Règlement intercantonal des domaines professionnels BEJUNE du certificat d’école de culture générale"
 lang: "fr"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/224881/fr"
+version: "2023-08-14"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/411.126.0.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12051"
-format: "pdf"
+format: "portal-html"
 ---
 
-411.126.0
-15
-mars
-2007
-
-Règlement intercantonal
-des options BEJUNE du certificat de culture générale
-
-vu le règlement de la conférence suisse des directeurs cantonaux de l'instruction
-publique concernant la reconnaissance des certificats délivrés par les écoles de
-culture générale, du 12 juin 2003;
-vu les directives de la conférence suisse des directeurs cantonaux de
-l'instruction publique pour l'application du règlement concernant la
-reconnaissance des certificats délivrés par les écoles de culture générale, du 22
-janvier 2004;
-vu le plan d'études cadre de la conférence suisse des directeurs cantonaux de
-l'instruction publique pour les écoles de culture générale, du 9 septembre 2004;
-vu l'ordonnance bernoise réglant l'admission et la promotion dans les écoles de
-maturité spécialisée, du 23 juin 2004;
-vu l'ordonnance bernoise sur les écoles cantonales de maturité spécialisée, du
-5 avril 2005;
-vu le règlement jurassien concernant l'organisation des études, l'évaluation et la
-promotion des élèves à l'Ecole de culture générale de Delémont, du 31 octobre
-2006;
-vu l'ordonnance jurassienne concernant la délivrance du certificat de l'Ecole de
-culture générale de Delémont, du 31 octobre 2006;
-vu le règlement neuchâtelois des études, admission, promotion, examens,
-option santé, option socio-pédagogique de l'Ecole du secteur tertiaire du Centre
-interrégional de formation des Montagnes neuchâteloises, du 16 janvier 20061);
-vu le règlement neuchâtelois de la filière du certificat de culture générale de
-l'Ecole supérieure Numa-Droz du Lycée Jean-Piaget, du 16 janvier 20062);
-les cantons de Berne, Jura et Neuchâtel décident de collaborer à la mise sur
-pied d'options communes du certificat de culture générale.
-
-Préambule
-
-Article premier 1Le plan d'études cadre de la conférence suisse des
-directeurs cantonaux de l'instruction publique pour les écoles de culture
-générale prévoit sept options possibles pour le certificat: santé, social,
-éducation, communication/information, arts, musique et théâtre.
-2
-
-Dans l'espace BEJUNE, les options suivantes sont offertes:
-
-– Ecole de maturité spécialisée de Moutier: santé, travail social;
-– Ecole cantonale de Culture générale de Delémont: santé, socio-éducative,
-arts visuels, musique-théâtre et sport3);
-– Ecole supérieure Numa-Droz de Neuchâtel, Lycée Jean-Piaget: santé, sociopédagogique;
-FO 2007 No 79
-1) RSN 414.110.16
-2) RSN 411.122.10
-3) La demande de reconnaissance de l'option sport est à l'étude à la CDIP. L'importance
-régionale de cette option est liée au développement de la haute école fédérale de sport de
-Macolin, antenne de la Haute école spécialisée bernoise
-
-1
-
-411.126.0
-– Ecole du secteur tertiaire, Centre interrégional
-neuchâteloises: santé, socio-pédagogique.
-
-des
-
-Montagnes
-
-3
-
-Le présent texte réglemente l'espace de formation BEJUNE pour les options
-arts visuels, musique et sport du certificat de culture générale (ci-après options
-BEJUNE). Les élèves des cantons de Berne et de Neuchâtel ont la possibilité
-de suivre les cours non spécifiques dans une école du canton de domicile de
-leurs parents ou de leurs représentants légaux (ci-après: canton de domicile) et
-les cours spécifiques de l'option BEJUNE à l'Ecole cantonale de Culture
-générale de Delémont (ci-après: les cours spécifiques).
-4
-
-Les titres de certificat de culture générale de ces options sont des titres
-BEJUNE délivrés conjointement par une école du canton de domicile et par
-l'Ecole cantonale de Culture générale de Delémont.
-5
-
-Les cantons de Berne et de Neuchâtel se réservent le droit de pouvoir exiger
-d'un élève qu'il suive l'intégralité de sa formation (cours spécifiques et non
-spécifiques) à l'Ecole cantonale de Culture générale de Delémont. Dans ce cas,
-l'élève est soumis aux règlements de cette école. Le titre de certificat de culture
-générale est alors délivré par l'Ecole cantonale de Culture générale de
-Delémont.
-But
-
-Art. 2 Le présent règlement formalise la collaboration entre les trois cantons et
-fixe les conditions d'admission et les règles générales d'organisation des options
-BEJUNE du certificat de culture générale.
-
-TITRE PREMIER
-Conditions d'admission et régulation
-Admission
-
-Art. 3 Sont admis dans une option BEJUNE les élèves qui:
-– sont domiciliés dans les cantons de Berne ou de Neuchâtel
-– et ont été admis dans une des écoles de culture générale de leur canton de
-domicile
-– et ont réussi la procédure de sélection dans l'option BEJUNE souhaitée.
-
-Procédures de
-sélection
-
-Art. 4 1La procédure de sélection dans les options BEJUNE est organisée par
-l'Ecole cantonale de Culture générale de Delémont.
-2
-
-Le jury de la procédure de sélection comprend des enseignants et des experts
-des domaines professionnels des options concernées. Il est composé par l'Ecole
-cantonale de Culture générale de Delémont en accord avec les services
-concernés des trois cantons partenaires.
-3
-
-La procédure de sélection comprend une présentation d'un dossier personnel,
-un test d'aptitude et un entretien de motivation. Le test et l'entretien sont
-organisés sur une demi-journée à Delémont.
-4
-
-Le calendrier de la procédure de sélection est précisé par l'Ecole cantonale de
-Culture générale de Delémont. Le test d'aptitude et l'entretien de motivation ont
-lieu en avril. La décision d'admission dans les options BEJUNE est prise avant
-la fin du mois de mai.
-Décision
-d'admission
-
-2
-
-Art. 5 La décision finale d'admission dans les options BEJUNE est de la
-compétence de l'école du canton de domicile.
-
-411.126.0
-Régulation
-
-Art. 6 La procédure de sélection soumet à régulation les options BEJUNE.
-Selon les résultats de la procédure de sélection, l'Ecole cantonale de Culture
-générale de Delémont décide du nombre de classes ouvertes des options
-BEJUNE en accord avec les services concernés des trois cantons partenaire.
-
-TITRE II
-Taxes, domicile et écolage
-Taxe
-
-Art. 7 Les élèves des options BEJUNE doivent s'acquitter d'une taxe de cours
-pour les options BEJUNE. Le montant de cette taxe est fixé et perçu par l'Ecole
-cantonale de Culture générale de Delémont. Elle s'ajoute à la taxe de cours
-perçue par l'école du canton de domicile.
-
-Domicile et
-écolage
-
-Art. 8 1Pour les étudiants domiciliés dans les cantons de Berne ou de
-Neuchâtel, l'écolage dû pour les options BEJUNE est pris en charge par le
-canton de domicile. Le montant est fixé par l'avenant à la convention BEJUNE
-relative à la mobilité des élèves des écoles de formation générale du niveau
-secondaire 2 dans l'espace défini par les trois cantons de Berne du Jura et de
-Neuchâtel, du 24 septembre 20014).
-2
+27 juin 2023
 
-Le critère déterminant est le domicile juridique en matière de bourses5).
+Règlement intercantonal des domaines professionnels BEJUNE du certificat d’école de culture générale[^1]
 
-TITRE III
-Règles générales d'organisation
-Principes
+[^2]
 
-Art. 9 1Les élèves des options BEJUNE suivent les cours non spécifiques dans
-une école du canton de domicile et les cours spécifiques de l'option BEJUNE à
-l'Ecole cantonale de Culture générale de Delémont.
-2
+État en août 2023
 
-Les cours spécifiques de l'option BEJUNE sont dispensés sur une journée, le
-mercredi, pour les élèves bernois et neuchâtelois, à l'exception des journées ou
-semaines intensives.
+vu le règlement de la conférence suisse des directeurs cantonaux de l’instruction publique concernant la reconnaissance des certificats délivrés par les écoles de culture générale, du 25 octobre 2018 ;
 
-4)
-5)
+vu le plan d'études cadre de la conférence suisse des directeurs cantonaux de l’instruction publique pour les écoles de culture générale, du 25 octobre 2018 ;
 
-RSN 411.020
-a.
-Le domicile juridique en matière de bourses est le domicile de droit civil des parents du
-(de la) requérant(e) au début de sa formation ou le siège des autorités tutélaires
-compétentes en dernier lieu.
-b.
-Pour les citoyens et les citoyennes suisses dont les parents ne sont pas domiciliés en
-Suisse, ou qui sont domiciliés à l'étranger sans leurs parents, le domicile juridique en
-matière de bourses est le canton d'origine.
-Dans le cas où il y a plusieurs origines, la plus récente est prise en compte.
-c.
-Pour les réfugiés et les apatrides reconnus par la Suisse, qui ont atteint l'âge de la
-majorité, et dont les parents résident à l'étranger, le domicile juridique en matière de
-bourses est le canton d'assignation. La lettre e est réservée.
-d.
-Pour les étrangers et étrangères majeurs orphelins de père et mère ou dont les parents
-résident à l'étranger, le domicile juridique en matière de bourses est le canton de domicile
-civil. La lettre e est réservée.
-e.
-Pour les personnes majeures qui, à l'issue d'une première formation, ont élu résidence
-pendant au moins deux ans d'affilée dans un canton et y ont exercé une activité lucrative
-garantissant leur indépendance financière, c'est ce canton qui constitue le domicile
-juridique en matière de bourses.
-La gestion d'un ménage familial et le service militaire sont également considérés comme
-des activités lucratives.
-f.
-Une fois acquis, le domicile juridique en matière de bourses reste valable aussi
-longtemps que l'acquisition d'un nouveau domicile n'est pas justifiée.
+vu la convention entre Berne, Jura et Neuchâtel sur les contributions aux frais d'enseignement, du 6 juillet 2015 ;
 
-3
+vu l’ordonnance bernoise sur les écoles moyennes, du 7 novembre 2007 ;
 
-411.126.0
-Charge horaire
+vu l’ordonnance bernoise de Direction sur les écoles moyennes, du 16 juin 2017 ;
 
-Art. 10 1Dans les écoles du canton de domicile, les élèves des options
-BEJUNE sont intégrés dans des classes du tronc commun, de l'option sociopédagogique ou de travail social, selon le degré.
-2
+vu le règlement jurassien concernant l’organisation de la filière menant au certificat d’école de culture générale et à la maturité spécialisée, du 20 juin 2023 ;
 
-Les cours spécifiques de l'option sont dispensés à raison de 6 périodes
-hebdomadaires en première année et 8 périodes hebdomadaires en deuxième
-et troisième années.
-3
+vu l’ordonnance jurassienne concernant la délivrance du certificat d’école de culture générale et du certificat de maturité spécialisée, du 20 juin 2023 ;
 
-En compensation des heures de cours suivies à l'Ecole cantonale de Culture
-générale de Delémont, l'élève est dispensé d'un certain nombre d'heures
-d'enseignement dans l'école du canton de domicile. Les grilles ci-dessous
-identifient ces dispenses, par école, par degré et par option.
-Ecole de maturité spécialisée de Moutier
-Degré 1
-Arts visuels
+vu le règlement neuchâtelois concernant la filière menant au certificat d’école de culture générale et à la maturité spécialisée, du 13 janvier 2023,
 
-Musique
+les cantons de Berne, Jura et Neuchâtel (BEJUNE) décident de poursuivre la collaboration afin d’offrir des domaines professionnels communs du certificat d’école de culture générale.
 
-Sport
+###### Article premier Préambule
 
-Arts visuels
+<sup>1</sup> Le plan d’études cadre pour les écoles de culture générale de la conférence suisse des directeurs cantonaux de l’instruction publique prévoit sept domaines professionnels possibles pour la formation qui conduit au certificat d’école de culture générale : santé, travail social, pédagogie, communication et information, arts et design, musique, musique et théâtre.
 
-2
+<sup>2</sup> Dans l’espace BEJUNE, les écoles offrent les domaines professionnels suivants :
 
-2
+  i École de culture générale de Bienne et du Jura bernois (ci-après : ECG de Bienne et du Jura bernois) : santé, travail social, pédagogie ;
 
-Théâtre
+  ii École cantonale de Culture générale de Delémont (ci-après : ECG de Delémont) : santé, travail social, pédagogie, arts et design, musique et théâtre, musique ;
 
-1
+  iii Lycée Jean-Piaget (ci-après : LJP) : santé, travail social, pédagogie.
 
-1
+<sup>3</sup> Le présent règlement institue l’espace de formation BEJUNE pour les domaines professionnels arts et design, musique et théâtre et musique du certificat d’école de culture générale (ci-après : domaines professionnels BEJUNE).
 
-1
+###### Art. 2 Buts
 
-Sport
+Le présent règlement formalise la collaboration entre les trois cantons et fixe les conditions d’admission et les règles générales d’organisation des domaines professionnels BEJUNE du certificat de culture générale.
 
-1
+###### Art. 3 Organisation
 
-1
+<sup>1</sup> Pour les domaines professionnels arts et design ainsi que musique, les élèves du canton de Neuchâtel suivent les cours non spécifiques au LJP et les cours spécifiques à l’ECG de Delémont.
 
-3
+<sup>2</sup> Pour le domaine professionnel musique et théâtre, les élèves du canton de Neuchâtel suivent intégralement les cours à l’ECG de Delémont et sont immatriculé-e-s dans cette école.
 
-Total
+<sup>3</sup> Pour tous les domaines professionnels BEJUNE, les élèves du canton de Berne suivent intégralement les cours à l’ECG de Delémont et sont immatriculé-e-s dans cette école.
 
-4
+# Section I : Conditions d’admission et régulation
 
-4
+###### Art. 4 Admission
 
-4
+Sont admis-es dans un domaine professionnel BEJUNE les élèves qui répondent aux conditions cumulatives suivantes :
 
-Arts visuels
+- sont domicilié-e-s, au sens de la Convention entre Berne, Jura et Neuchâtel sur les contributions aux frais d'enseignement (Convention BEJUNE), dans les cantons de Berne ou de Neuchâtel (ci‑après : le canton de domicile) ;
+- répondent aux conditions d’admissions régulières et à d’éventuelles régulations de leur canton de domicile ;
+- ont réussi la procédure de sélection dans le domaine professionnel BEJUNE souhaité.
 
-Musique
+###### Art. 5 Procédure de sélection
 
-Sport
+<sup>1</sup> La procédure de sélection dans les domaines professionnels BEJUNE est organisée par l’ECG de Delémont.
 
-Disciplines
-professionnelles
+<sup>2</sup> Le jury de la procédure de sélection comprend des enseignant-e-s et des expert-e-s des domaines professionnels concernés. Il est composé par l’ECG de Delémont en accord avec les services concernés des trois cantons partenaires et peut comprendre également, à leur demande, des représentant-e-s bernois-e-s ou neuchâtelois-e-s.
 
-4
+<sup>3</sup> La procédure de sélection comprend la présentation d’un dossier personnel, un test d’aptitude et un entretien de motivation.
 
-4
+<sup>4</sup> Le calendrier de la procédure de sélection est précisé par l’ECG de Delémont. Le test d’aptitude et l’entretien de motivation ont lieu en principe en avril. La décision d’admission dans les domaines professionnels BEJUNE est prise avant la fin du mois de mai.
 
-4
+<sup>5</sup> Dans des cas exceptionnels, une procédure de sélection supplémentaire ou de régulation peut être organisée en fonction des places disponibles ou des réglementations cantonales.
 
-Economie
+###### Art. 6 Décision d’admission
 
-2
+La décision finale d’admission dans les domaines professionnels BEJUNE est de la compétence de l’école où l’élève est immatriculé-e, sur la base des résultats de la procédure de sélection (article 5) et conformément aux conditions d’admission (article 4).
 
-2
+###### Art. 7 Capacité d’accueil
 
-2
+Selon les résultats de la procédure de sélection, l’ECG de Delémont décide du nombre de classes ouvertes des domaines professionnels BEJUNE en accord avec les services concernés des trois cantons partenaires.
 
-Arts visuels
+###### Art. 8 Régulation
 
-2
+<sup>1</sup> Chaque canton peut décider de limiter la prise en charge de l’écolage conformément à la Convention BEJUNE d’élèves ressortissant-e-s de son canton à des domaines professionnels BEJUNE.
 
-2
+<sup>2</sup> En particulier, pour le domaine professionnel musique et théâtre, la limite est la suivante : l’ECG de Delémont sélectionne les deux meilleur-e-s candidat-e-s neuchâtelois-e-s et les deux meilleur-e-s candidat-e-s bernois-e-s et seul-e-s ces candidat-e-s peuvent bénéficier d’une prise en charge de l’écolage par leur canton de domicile en vertu de la Convention BEJUNE.
 
-Chant
+# Section II : Taxes et écolage
 
-1
+###### Art. 9 Taxes
 
-1
+Les élèves concerné-e-s doivent s’acquitter d’une taxe de cours pour les domaines professionnels BEJUNE. Le montant de cette taxe est fixé et perçu par l’ECG de Delémont. Elle s’ajoute à la taxe forfaitaire perçue par l’école du canton de domicile lorsque l’élève y est immatriculé-e.
 
-Degré 2
+###### Art. 10 Écolage
 
-Sport
-Total
+L’écolage dû pour les domaines BEJUNE est pris en charge par le canton de domicile conformément à la Convention BEJUNE et à son annexe.
 
-3
-9
+# Section III : Règles générales d’organisation
 
-9
+###### Art. 11 Principes pour les élèves non-immatriculé-e-s à l’ECG de Delémont
 
-9
+<sup>1</sup> Les cours spécifiques des domaines professionnels BEJUNE sont dispensés sur une journée, en principe le mercredi, à l’exception des journées ou semaines intensives, et ce d’entente entre les écoles.
 
-Arts visuels
+<sup>2</sup> Dans les écoles du canton de domicile, les élèves des domaines BEJUNE sont intégré-e-s dans des classes du tronc commun pour les deux premières années, et dans des classes du domaine travail social en troisième année.
 
-Musique
+<sup>3</sup> Les cours spécifiques du domaine professionnel sont dispensés, selon les années, à raison de 6 à 9 périodes hebdomadaires.
 
-Sport
+<sup>4</sup> En compensation des heures de cours suivies à l’ECG de Delémont, l’élève ne suit pas un certain nombre d’heures d’enseignement dans l’école du canton de domicile. Les grilles ci‑dessous identifient les cours substitués, par degré et par domaine.
 
-Disciplines
-professionnelles
+<sup>5</sup> L’école du canton de domicile libère l’élève de tout engagement pendant les journées ou semaines intensives.
 
-4
+<sup>6</sup> En complément de l’alinéa 1, les élèves suivent chaque année cinq journées de formation intensive, en principe pendant les vacances scolaires selon un calendrier fixé annuellement d'entente entre les écoles.
 
-4
+**Lycée Jean-Piaget**
 
-4
+> Degré 1
 
-Musique
+|  | **Domaine Arts et design** | **Domaine Musique** |
+|---|---|---|
+| Dessin | 2 | 2 |
+| Histoire de l’art | 1 | 1 |
+| Éducation musicale | 1 | 1 |
+| Expression | 2 | 2 |
+| Total | 6 | 6 |
 
-2
+> Degré 2
 
-2
+|  | **Domaine Arts et design** | **Domaine Musique** |
+|---|---|---|
+| Créativité | 2 | 2 |
+| Histoire de l'art | 1 | 1 |
+| Éducation musicale | 1 | 1 |
+| Expression | 2 | 2 |
+| *Total* | *6* | *6* |
 
-Sport
+> Degré 3
 
-1
+|  | **Domaine Arts et design** | **Domaine** **Musique** |
+|---|---|---|
+| Créativité | 2 | 2 |
+| Dessin | 2 | 2 |
+| Éducation musicale | 2 | 2 |
+| Expression | 2 | 2 |
+| *Total* | *8* | *8* |
 
-1
+###### Art. 12 Principes pour les élèves immatriculé-e-s à l’ECG de Delémont
 
-3
+Les élèves suivent l’entier des cours (spécifiques et non spécifiques) au sein de l’ECG de Delémont.
 
-Total
+###### Art. 13 Stages
 
-7
+<sup>1</sup> La gestion et le suivi des stages professionnels sont de la compétence de l’école dans laquelle l’élève est immatriculé-e.
 
-7
+<sup>2</sup> L’école où l’élève est immatriculé-e a la possibilité de valider les journées ou semaines intensives comme partie du stage professionnel.
 
-7
+# Section IV : Fréquentation des cours et dispenses
 
-Degré 3
+###### Art. 14 Contrôle des absences
 
-4
+<sup>1</sup> Le règlement de l’école dans laquelle l’élève est immatriculé-e s’applique pour le contrôle de la fréquentation des cours.
 
-411.126.0
-Ecole supérieure Numa-Droz de Neuchâtel, Lycée Jean-Piaget
-Degré 1
-Arts visuels
+<sup>2</sup> L’ECG de Delémont transmet en principe à la fin de chaque journée, au LJP, les listes des absences aux cours pour les élèves concerné-e-s.
 
-Musique
+###### Art. 15 Dispenses pour sportifs-ves ou artistes de haut niveau
 
-Sport
+Les élèves bénéficiant du statut Sport-Art-Études dans leur canton de domicile peuvent faire une demande d'allègement ou de dispense de cours non-spécifiques auprès de la direction de l’école où elles ou ils sont immatriculé-e-s. Il n’y a pas de dispense octroyée pour les cours spécifiques du domaine professionnel.
 
-Dessin
+# Section V : Contrôle des connaissances
 
-2
+###### Art. 16 Principes
 
-2
+<sup>1</sup> L’école dans laquelle l’élève est immatriculé-e est responsable du contrôle des connaissances des cours non spécifiques.
 
-2
+<sup>2</sup> L’ECG de Delémont est responsable du contrôle des connaissances des cours spécifiques du domaine professionnel.
 
-Education
-musicale
+<sup>3</sup> L’ECG de Delémont transmet deux fois par semestre au LJP les résultats de l’évaluation des cours spécifiques.
 
-1
+<sup>4</sup> Les établissements scolaires se coordonnent pour fixer des échéances communes.
 
-1
+###### Art. 17 Contrôle des absences
 
-Expression
+<sup>1</sup> Le nombre de notes transmises par l’ECG de Delémont pour évaluer les cours des domaines BEJUNE est de 2 en première année puis de 3 en deuxième et troisième années.
 
-2
+<sup>2</sup> Les notes du domaine remplacent un certain nombre de notes correspondant aux cours substitués dans l’article 11. Les tableaux suivants indiquent par degré et par domaine, quelles notes sont fournies au LJP par l’ECG de Delémont.
 
-2
+**Lycée Jean-Piaget**
 
-Sport
-Total
+*Degré 1*
 
-2
-2
+| **Note** | **Domaine Arts et design** | **Domaine Musique** |
+|---|---|---|
+| Dessin | 1 note |  |
+| Ateliers d’arts visuels | 1 note |  |
+| Instrument musical |  | 1 note |
+| Disciplines musicales |  | 1 note |
+| *Total* | *2* | *2* |
 
-5
+> Degrés 2 et 3
 
-5
+| **Note** | **Domaine Arts et design** | **Domaine Musique** |
+|---|---|---|
+| Dessin | 1 note |  |
+| Ateliers d’arts visuels | 1 note |  |
+| Histoire de l’art | 1 note |  |
+| Instrument musical |  | 1 note |
+| Disciplines musicales |  | 1 note |
+| Solfège et harmonie |  | 1 note |
+| *Total* | *3* | *3* |
 
-6
+###### Art. 18 Travail personnel
 
-Arts visuels
+L’élève accomplit son travail personnel selon le calendrier et les modalités de l’école dans laquelle elle ou il est immatriculé-e.
 
-Musique
+# Section VI : Conditions de promotion et de certification
 
-Sport
+###### Art. 19 Principes
 
-Créativité
+Les conditions de promotion et de certification applicables aux élèves des domaines professionnels BEJUNE sont celles du règlement de l’école dans laquelle elles ou ils sont immatriculé-e-s.
 
-2
+###### Art. 20 Changement de domaine
 
-2
+<sup>1</sup> Il est possible d’abandonner un domaine professionnel BEJUNE et de rejoindre le cursus scolaire dans l’école du canton de domicile.
 
-2
+<sup>2</sup> L’école du canton de domicile décide dans quelle année et à quelles conditions l’élève peut poursuivre sa formation.
 
-Dessin
+###### Art. 21 Examens finaux
 
-1
+<sup>1</sup> L’élève passe, en fin de troisième année, un examen final de dessin pour le domaine arts et design et un examen final instrument principal pour le domaine musique à l’ECG de Delémont. Cet examen remplace l’examen final « créativité » dans l’école où l’élève est immatriculé-e.
 
-1
+<sup>2</sup> Les examens finaux pour les élèves du domaine professionnel musique et théâtre sont définis dans le règlement de l’ECG Delémont.
 
-Histoire de l'art
+<sup>3</sup> Les titres de certificat d’école de culture générale des domaines professionnels arts et design et musique sont délivrés aux élèves neuchâtelois conjointement par le LJP et l’ECG de Delémont. Les titres pour le domaine professionnel musique et théâtre sont délivrés par l’ECG de Delémont.
 
-1
+# Section VII : Dispositions finales
 
-1
+###### Art. 22 Voies de recours
 
-Musique
+Les décisions rendues en application du présent règlement peuvent faire l’objet d’un recours selon la réglementation du canton qui les a formulées.
 
-2
+###### Art. 23 Abrogation
 
-2
+Le règlement intercantonal des options BEJUNE du certificat de culture générale, du 15 mars 2007[^3] est abrogé.
 
-2
+###### Art. 24 Disposition transitoire
 
-Expression
+Les élèves qui ont commencé leur formation avant août 2023 sont soumis-e-s au présent règlement en cas de redoublement, de reprise de formation après une interruption, ou d’échec à l’examen final. Les modalités particulières sont décidées au cas par cas par la direction de l’école dans laquelle elles ou ils sont immatriculé-e-s.
 
-2
+###### Art. 25 Entrée en vigueur
 
-2
+Le présent règlement entre en vigueur à la rentrée scolaire 2023-2024.
 
-2
+Règlement ratifié par arrêté du Conseil d’état du 13 septembre 2023.
 
-Degrés 2 et 3
-
-Sport
-Total
-
-2
-8
-
-8
-
-8
-
-Ecole du secteur tertiaire, Centre interrégional des Montagnes neuchâteloises
-Degré 1
-Arts visuels
-
-Musique
-
-Sport
-
-Dessin
-
-1
-
-1
-
-1
-
-Education
-musicale
-
-1
-
-1
-
-1
-
-Sport
-
-2
-
-2
-
-2
-
-Total
-
-4
-
-4
-
-4
-
-Arts visuels
-
-Musique
-
-Sport
-
-Activités
-créatrices
-
-2
-
-2
-
-2
-
-Dessin
-
-1
-
-1
-
-1
-
-Histoire de l'art
-
-2
-
-2
-
-2
-
-Education
-musicale
-
-1
-
-1
-
-1
-
-Total
-
-6
-
-6
-
-6
-
-Degré 2
-
-5
-
-411.126.0
-Degré 3
-
-Journées et
-semaines
-intensives
-
-Arts visuels
-
-Musique
-
-Sport
-
-Activités
-créatrices
-
-2
-
-2
-
-2
-
-Dessin
-
-1
-
-1
-
-1
-
-Education
-musicale
-
-2
-
-2
-
-2
-
-Sport
-
-2
-
-2
-
-2
-
-Total
-
-7
-
-7
-
-7
-
-Art. 11 1Pour toutes les options BEJUNE, les élèves suivent cinq journées de
-formation intensive en deuxième et troisième années. Ces journées sont
-organisées en principe le vendredi et le samedi précédant les vacances
-d'automne jurassiennes et du lundi au mercredi de la première semaine de ces
-mêmes vacances.
-2
-
-Pour l'option arts visuels, les élèves suivent deux semaines intensives
-supplémentaires en début de troisième année. En principe, la dernière semaine
-des vacances d'été et la première semaine de cours y sont consacrées.
-3
-
-L'école du canton de domicile libère l'élève de tout engagement pendant les
-journées ou semaines intensives.
-Stages
-
-Art. 12 1L'organisation des stages professionnels reste de la compétence de
-l'école du canton de domicile.
-2
-
-L'école du canton de domicile a la possibilité de valider les journées ou
-semaines intensives, comme partie du stage professionnel.
-
-TITRE IV
-Fréquentation des cours et dispenses
-Contrôle des
-absences
-
-Art. 13 1Le règlement de l'école du canton de domicile s'applique pour le
-contrôle de la fréquentation des cours de l'ensemble de la formation.
-2
-
-L'école cantonale de Culture générale de Delémont transmet régulièrement aux
-écoles des cantons de domicile les listes des absences des cours des options.
-Dispenses pour
-sportifs ou artistes
-de haut niveau
-
-Art. 14 Aucune dispense particulière n'est accordée pour les sportifs ou
-artistes de haut niveau fréquentant les options BEJUNE. En particulier, ces
-élèves ne peuvent pas prétendre au statut Sport-Art-Etudes du canton de
-domicile.
-
-TITRE V
-Contrôle des connaissances
-Principe général
-
-Art. 15 1L'école du canton de domicile est responsable du contrôle des
-connaissances des cours non spécifiques.
-2
-
-L'Ecole cantonale de Culture générale de Delémont est responsable du
-contrôle des connaissances des cours spécifiques.
-
-6
-
-411.126.0
-3
-
-L'Ecole cantonale de Culture générale de Delémont transmet deux fois par
-semestre à l'école du canton de domicile les résultats de l'évaluation des cours
-spécifiques.
-Nombre de notes
-et d'appréciation
-
-Art. 16 1Le nombre de notes transmises par l'Ecole cantonale de Culture
-générale de Delémont pour évaluer les cours de l'option est de 2 en première et
-deuxième années et de 3 en troisième année.
-2
-
-Les notes de l'option remplacent un certain nombre de notes ou d'appréciations
-correspondant aux dispenses accordées par l'école du canton de domicile et
-définies dans l'article 10. Les tableaux suivants indiquent par école, par degré
-et par option, quelles évaluations sont remplacées.
-Ecole de maturité spécialisée de Moutier
-Degré 1
-
-Arts
-
-Arts visuels
-
-Musique
-
-2 notes
-
-2 notes
-
-Sport
-Total
-
-Sport
-
-2 notes
-2
-
-2
-
-2
-
-Arts visuels
-
-Musique
-
-Sport
-
-Disciplines
-professionnelles
-
-1 note
-
-1 note
-
-1 note
-
-Arts
-
-1 note
-
-1 note
-
-Degré 2
-
-Sport
-Total
-
-1 note
-2
-
-2
-
-2
-
-Arts visuels
-
-Musique
-
-Sport
-
-Disciplines
-professionnelles
-
-2 notes
-
-2 notes
-
-2 notes
-
-Arts
-
-1 note
-
-1 note
-
-Degré 3
-
-Sport
-Total
-
-1 note
-3
-
-3
-
-3
-
-7
-
-411.126.0
-Ecole supérieure Numa-Droz de Neuchâtel, Lycée Jean-Piaget
-Degré 1
-Arts visuels
-
-Musique
-
-Dessin et
-éducation musicale
-
-1 note
-
-1 note
-
-Expression
-
-1 app.
-
-1 app.
-
-Sport
-Total
-
-Sport
-
-1 app.
-1 app.
-
-2
-
-2
-
-2
-
-Arts visuels
-
-Musique
-
-Sport
-
-Créativité
-
-1 note
-
-1 note
-
-1 note
-
-Dessin, histoire de
-l'art et musique
-
-1 note
-
-1 note
-
-Expression
-
-1 app.
-
-1 app.
-
-Degrés 2 et 3
-
-Sport
-Total
-
-1 app.
-1 app.
-
-3
-
-3
-
-3
-
-Ecole du secteur tertiaire, Centre interrégional des Montagnes neuchâteloises
-Degré 1
-Arts visuels
-
-Musique
-
-Sport
-
-Dessin et
-éducation musicale
-
-1 note
-
-1 note
-
-1 note
-
-Sport
-
-1 app.
-
-1 app.
-
-1 app.
-
-Total
-
-2
-
-2
-
-2
-
-Arts visuels
-
-Musique
-
-Sport
-
-Activités créatrices
-
-1 note
-
-1 note
-
-1 note
-
-Dessin, histoire de
-l'art, éducation
-musicale
-
-1 note
-
-1 note
-
-1 note
-
-2
-
-2
-
-2
-
-Degré 2
-
-Total
-
-8
-
-411.126.0
-Degré 3
-Arts visuels
-
-Musique
-
-Sport
-
-Activités créatrices
-
-1 note
-
-1 note
-
-1 note
-
-Dessin et
-éducation musicale
-
-1 note
-
-1 note
-
-1 note
-
-Sport
-
-1 app.
-
-1 app.
-
-1 app.
-
-Total
-
-3
-
-3
-
-3
-
-Travail personnel
-
-Art. 17 L'élève accomplit son travail personnel du certificat dans l'école du
-canton de domicile, selon le calendrier et les modalités de celle-ci.
-
-Examen final
-
-Art. 18 1Pour les cours spécifiques, l'élève passe un examen final en fin de
-troisième année à l'Ecole cantonale de Culture générale de Delémont.
-2
-
-En compensation, l'élève est dispensé d'un examen final dans l'école du canton
-de domicile. Selon l'école du canton de domicile, la discipline suivante est
-concernée:
-a) Ecole de maturité spécialisée de Moutier: disciplines professionnelles;
-b) Ecole supérieure Numa-Droz de Neuchâtel, Lycée Jean-Piaget: activités
-créatrices;
-c) Ecole du secteur tertiaire, Centre
-neuchâteloises: activités créatrices.
-
-interrégional
-
-des
-
-Montagnes
-
-TITRE VI
-Conditions de promotion et de certification
-Principe général
-
-Art. 19 Les conditions de promotion et de certification applicables aux élèves
-des options BEJUNE sont celles du règlement de leur école du canton de
-domicile.
-
-Changement
-d'option
-
-Art. 20 1Un élève promu en fin de première année ou un élève non promu en
-fin de deuxième année a la possibilité d'abandonner l'option BEJUNE et de
-commencer ou recommencer la deuxième année dans l'école du canton de
-domicile en option santé ou socio-pédagogique.
-2
-
-Aucun changement d'option n'est possible en début de troisième année pour
-un élève promu de deuxième année ou pour un élève ayant échoué en fin de
-troisième année.
-
-TITRE VII
-Dispositions finales
-Voies de recours
-
-Art. 21 Les décisions rendues en application du présent règlement peuvent
-faire l'objet d'un recours selon la réglementation du canton de l'école du canton
-de domicile de l'élève.
-
-Entrée en vigueur
-
-9
-
-411.126.0
-Art. 22 Le présent règlement entre en vigueur lors de la rentrée scolaire 20072008.
-
-Règlement ratifié par arrêté du Conseil d'Etat du 17 octobre 2007.
-
-10
+[^1]: Règlement intercantonal ratifié par A du Conseil d’état de la République et Canton de Neuchâtel en date du 13 septembre 2023 (FO 2023 N° 37)
+[^2]:
+[^3]: FO 2007 N° 79
