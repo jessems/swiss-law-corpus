@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513"
 title: "Règlement général d'application de la loi sur le statut de la fonction publique dans l'enseignement"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/221262/fr"
+version: "2023-08-14"
+source: "https://www.lexfind.ch/tolv/232260/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10326"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'application de la loi sur le statut de la fonction publique
 dans l'enseignement (RSten)
 
 Etat au
-1er août 2022
+14 août 2023
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique (LSt), du 28 juin 19951);
@@ -378,7 +378,7 @@ j) la gestion administrative;
 16)
 17)
 
-Introduit par A du 20 juin 2018 (FO 2018 N° 25) avec effet au 1 er octobre 2018
+Introduit par A du 20 juin 2018 (FO 2018 N° 25) avec effet au 1er octobre 2018
 Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014 et A du 26 juin
 2017 (FO 2017 N° 26) avec effet dès la rentrée scolaire 2017-2018 pour le personnel
 enseignant des lycées et dès le 1er janvier 2018 pour le personnel enseignant des
@@ -669,8 +669,8 @@ Taux d’activité
 
 2
 
-Les maîtres de pratique en formation professionnelle bénéficient des décharges
-pour raison d’âge suivantes :
+Les personnel enseignant de pratique en formation professionnelle bénéficie
+des décharges à l’indice 50 pour raison d’âge suivantes:
 Taux d’activité
 Âge
 
@@ -739,8 +739,9 @@ temps d'enseignement et en fixe les modalités.
 
 30)
 
-Teneur selon A du 20 février 2017 (FO 2017 N° 8) avec effet au 1 er août 2017 et A du 16
-janvier 2019 (FO 2019 N° 3) avec effet au 1er juillet 2019
+Teneur selon A du 20 février 2017 (FO 2017 N° 8) avec effet au 1 er août 2017, A du 16 janvier
+2019 (FO 2019 N° 3) avec effet au 1er juillet 2019 et A du 30 août 2023 (FO 2023 N° 35) avec
+effet au 14 août 2023
 31) Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011, A du 20 février
 2017 (FO 2017 N° 8) avec effet au 1er août 2017 et A du 20 juin 2017 (FO 2017 N° 26) avec
 effet au 14 août 2017
@@ -1160,11 +1161,11 @@ Abrogé par A du 20 février 2017 (FO 2017 N° 8) avec effet au 1 er août 2017
 Teneur selon A du 24 mars 2021 (FO 2021 N° 12) avec effet au 16 août 2021
 43) Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013 et A du
 27 juin 2022 (FO 2022 N° 26) avec effet au 1er août 2022
-44) Introduit par A du 27 juin 2022 (FO 2022 N° 26) avec effet au 1er août 2022
+44) Introduit par A du 27 juin 2022 (FO 2022 N° 26) avec effet au 1 er août 2022
 45) RSN 152.511
 46) Introduit par A du 27 juin 2022 (FO 2022 N° 26) avec effet au 1 er août 2022
 47) Introduit par A du 27 juin 2022 (FO 2022 N° 26) avec effet au 1 er août 2022
-48) Introduit par A du 27 juin 2022 (FO 2022 N° 26) avec effet au 1er août 2022
+48) Introduit par A du 27 juin 2022 (FO 2022 N° 26) avec effet au 1 er août 2022
 42)
 
 14
@@ -1239,7 +1240,7 @@ maternité
 
 Teneur selon A du 24 mars 2021 (FO 2021 N° 12) avec effet au 16 août 2021
 Introduit par A du 24 mars 2021 (FO 2021 N° 12) avec effet au 16 août 2021
-51) Teneur selon A du 8 janvier 2019 (FO 2019 N° 2) avec effet au 1er janvier 2019, A du 10 avril
+51) Teneur selon A du 8 janvier 2019 (FO 2019 N° 2) avec effet au 1 er janvier 2019, A du 10 avril
 2019 (FO 2019 N° 15) avec effet au 1er mai 2019 et A du 15 décembre 2021 (FO 2021 N° 50)
 avec effet au 1er janvier 2022
 52) Teneur selon A du 8 janvier 2019 (FO 2019 N° 2) avec effet au 1 er janvier 2019
@@ -1415,7 +1416,7 @@ retraite anticipée peuvent la prendre partiellement.
 
 58)
 
-Introduit par A du 15 décembre 2021 (FO 2021 N° 50) avec effet au 1 er janvier 2022
+Introduit par A du 15 décembre 2021 (FO 2021 N° 50) avec effet au 1er janvier 2022
 Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
 60) Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
 59)
