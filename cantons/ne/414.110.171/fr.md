@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.171"
 title: "Règlement portant sur le cours préparatoire et l’examen complémentaire permettant aux titulaires d’un certificat fédéral de maturité professionnelle ou d’un certificat de maturité spécialisée reconnu au niveau suisse d’être admis aux hautes écoles universitaires"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208791/fr"
+version: "2023-08-14"
+source: "https://www.lexfind.ch/tolv/232274/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12534"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ maturité spécialisée reconnu au niveau suisse d’être
 admis aux hautes écoles universitaires
 
 État en
-25 mai 2021
+août 2023
 
 La conseillère d'État, cheffe du Département de l'éducation et de la famille,
 vu l’ordonnance relative à l’examen complémentaire permettant aux titulaires
@@ -486,28 +486,29 @@ examens doivent être répétés.
 
 Certificat
 
-Art. 278) 1Le ou la directeur-trice reçoit, contrôle et prend acte des résultats. Il
-ou elle entérine la réussite ou l'échec de tous les élèves.
+Art. 278) 1Le Conseil du lycée prend acte des résultats et entérine la réussite
+ou l'échec de tous les élèves.
 2
 
 Le certificat porte les indications suivantes :
 
-a) la dénomination du canton soit : « Département de la formation, de la
-digitalisation et des sports » ;
-b) la dénomination de l'école soit : « Lycée Jean-Piaget » ;
+a) l’inscription « Confédération suisse » et la dénomination du canton soit :
+« Département de la formation, de la digitalisation et des sports » ;
 c) les données personnelles de la personne certifiée, soit ses nom(s),
-prénom(s), date de naissance et lieu d'origine ;
-d) la mention indiquant que l'examen complémentaire a été « organisé
-conformément à l'ordonnance du 2 février 2011 du Conseil fédéral et au
-règlement du 17 mars 2011 de la CDIP sur l'examen complémentaire
-permettant aux titulaires d'un certificat fédéral de maturité professionnelle ou
-d'un certificat de maturité spécialisée reconnu au niveau suisse d'être admis
-aux hautes écoles universitaires » ;
-e) la précision : « a suivi le cours préparatoire dispensé par le Lycée JeanPiaget et a réussi l'examen complémentaire de la passerelle de la maturité
-professionnelle ou spécialisée aux hautes écoles universitaires » ;
-f) les cinq notes finales obtenues dans les disciplines mentionnées à l'article18 ;
-g) le lieu et la date ;
-h) la signature du ou de la chef-re du département et celle du ou de la directeurtrice du Lycée Jean-Piaget.
+prénom(s), date de naissance, lieu d'origine et la mention « titulaire d’une
+maturité professionnelle ou spécialisée (avec indication de l’orientation ou du
+domaine), délivré le … » ;
+d) la mention « Certificat de l’examen complémentaire passerelle conformément
+à l'ordonnance du 2 février 2011 du Conseil fédéral et au règlement du 17
+mars 2011 de la CDIP sur l'examen complémentaire permettant aux titulaires
+d'un certificat fédéral de maturité professionnelle ou d'un certificat de maturité
+spécialisée reconnu au niveau suisse d'être admis-es aux hautes écoles
+universitaires » ;
+e) la précision : « a suivi le cours préparatoire dispensé par le Lycée JeanPiaget du … au … et a réussi l'examen complémentaire de la passerelle de
+la maturité professionnelle ou spécialisée aux hautes écoles universitaires » ;
+h) la signature de la ou du chef-fe du département et celle de la directrice ou du
+directeur du Lycée Jean-Piaget ;
+i) le système des notes et les critères de réussite.
 
 CHAPITRE 8
 Dispositions finales
@@ -518,28 +519,25 @@ faire l'objet d'un recours dans les 30 jours auprès du Département de la
 formation, de la digitalisation et des sports, Château, 2001 Neuchâtel,
 conformément à la loi sur la procédure et la juridiction administratives (LPJA),
 du 27 juin 19799).
-8)
 
+Entrée en vigueur
+
+Art. 29
+
+8)
 9)
 
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
-26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
-avec effet immédiat.
+1
+
+Le présent règlement entre en vigueur le 31 janvier 2019.
+
+Teneur selon A du 25 avril 2023 (FO 2023 N° 22) avec effet à la rentrée scolaire 2023-2024
 RSN 152.130
 
 7
 
 414.110.171
-Entrée en vigueur
-
-Art. 29
 2
-
-1
-
-Le présent règlement entre en vigueur le 31 janvier 2019.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
