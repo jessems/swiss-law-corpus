@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Ordonnance du 22 juin 2005 instituant des mesures à l'encontre de la République démocratique du Congo"
 lang: "fr"
-version: "2023-07-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20230711/fr/xml/fedlex-data-admin-ch-eli-cc-2005-442-20230711-fr-xml-2.xml"
+version: "2023-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20230815/fr/xml/fedlex-data-admin-ch-eli-cc-2005-442-20230815-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre de la République<br>démocratique du Congo
 
-du 22 juin 2005 (État le 11 juillet 2023)
+du 22 juin 2005 (État le 15 août 2023)
 
 Le Conseil fédéral suisse,
 
@@ -167,4 +167,4 @@ Annexe 2
 [^18]: Introduit par le ch. I 6 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 [^19]: La liste peut être consultée sur Internet, à l’adresse suivante: www.un.org/fr/sc/ > Organes subsidiaires > Sanctions > Comité du Conseil concernant la République démocratique du Congo > Matériaux relatifs à la liste de sanctions.
 [^20]: La banque de données SESAM est librement accessible sur Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
-[^21]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/370 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^21]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/450 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
