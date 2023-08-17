@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.111"
 title: "Verordnung ILFD über die Planung der Jagd für die Saison 2023"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/230768/de"
+version: "2023-08-18"
+source: "https://www.lexfind.ch/tolv/232218/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6648"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 922.111
 Verordnung ILFD über die Planung der Jagd für die Saison
 2023 (PlanV 2023)
-vom 27.06.2023 (Fassung in Kraft getreten am 01.07.2023)
+vom 27.06.2023 (Fassung in Kraft getreten am 18.08.2023)
 
 Die Direktion der Institutionen und der Land- und Forstwirtschaft
 gestützt auf das Bundesgesetz vom 20. Juni 1986 über die Jagd und den
@@ -356,6 +356,10 @@ PATENT G
 h) für die Jagd auf den Kormoran:
 PATENT H
 
+Genehmigung
+Art. 4 Abs. 1, 8 Abs. 1 und 10 dieser Verordnung wurden am 18.08.2023
+vom Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt (ASF INFO 2023-36).
+
 8
 
 922.111
@@ -372,7 +376,7 @@ Erlass
 Grunderlass
 
 Inkrafttreten Quelle (ASF seit 2002)
-01.07.2023
+18.08.2023
 2023_052
 
 Änderungstabelle – Nach Artikel
@@ -388,5 +392,5 @@ Beschluss
 9
 
 Inkrafttreten Quelle (ASF seit 2002)
-01.07.2023
+18.08.2023
 2023_052

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.111"
 title: "Verordnung ILFD über die Planung der Jagd für die Saison 2023"
 lang: "fr"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/230768/fr"
+version: "2023-08-18"
+source: "https://www.lexfind.ch/tolv/232218/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6648"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 922.111
 Ordonnance DIAF concernant la planification de la chasse
 pour la saison 2023 (OPlan 2023)
-du 27.06.2023 (version entrée en vigueur le 01.07.2023)
+du 27.06.2023 (version entrée en vigueur le 18.08.2023)
 
 La Direction des institutions, de l'agriculture et des forêts
 Vu la loi fédérale du 20 juin 1986 sur la chasse et la protection des mammi fères et oiseaux sauvages (Loi sur la chasse, LChP) ainsi que son ordonnance
@@ -363,6 +363,17 @@ pour la chasse du cormoran:
 PERMIS G
 PERMIS H
 
+Planification de la chasse pour la saison 2023 – O
+
+922.111
+
+Approbation
+Les art. 4 al. 1, 8 al. 1 et 10 de la présente ordonnance ont été approuvés par
+le Département fédéral de l'environnement, des transports, de l'énergie et de
+la communication (DETEC), le 18 août 2023 (ROF INFO 2023-36)
+
+8
+
 922.111
 
 Planification de la chasse pour la saison 2023 – O
@@ -381,13 +392,13 @@ acte de base
 
 Entrée en
 vigueur
-01.07.2023
+18.08.2023
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-01.07.2023
+18.08.2023
 
 Source (ROF depuis 2002)
 
@@ -404,6 +415,6 @@ acte de base
 Adoption
 27.06.2023
 
-8
+9
 
 2023_052
