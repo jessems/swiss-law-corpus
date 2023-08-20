@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.21"
 title: "Règlement de l’enseignement primaire"
 lang: "fr"
-version: "2021-06-30"
-source: "https://www.lexfind.ch/tolv/218280/fr"
+version: "2023-08-21"
+source: "https://www.lexfind.ch/tolv/235874/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31366"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 30 juin 2021
+Dernières modifications au 21 août 2023
 
 Règlement de l’enseignement
 primaire
@@ -44,7 +44,7 @@ le sensibilise à la tolérance et au respect d'autrui. Elle encourage une ouver
 3 L’école primaire complète l’action éducative des parents.
 Art. 2(21) Connaissances et compétences, objectifs du plan d’études romand
 1 Le plan d'études romand et ses spécificités cantonales constituent un projet global de formation de l’élève qui
-comprend les domaines disciplinaires, la formation générale et les capacités transversales. (32)
+comprend les domaines disciplinaires, la formation générale et les capacités transversales.(32)
 2 La direction générale de l'enseignement obligatoire veille à ce que les connaissances et compétences à
 acquérir et à développer qui sont enseignées durant le degré primaire soient conformes au plan d’études
 romand et à ses spécificités cantonales.(32)
@@ -75,7 +75,7 @@ rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 
 légal.
 Art. 2C(32) Attestations et duplicatas
-1 Le département de l’instruction publique, de la formation et de la jeunesse(40) (ci-après : département) est
+1 Le département de l’instruction publique, de la formation et de la jeunesse (40) (ci-après : département) est
 autorisé à percevoir un émolument de 30 francs pour toute demande de duplicatas relatifs aux documents
 suivants :
 a) un titre (certificat, diplôme ou attestation) délivré;
@@ -203,14 +203,14 @@ scolaire.(32)
 à l’article 2, alinéa 1, du présent règlement. Demeurent réservées les exigences particulières des écoles privées
 à vocation internationale qui dispensent un ou plusieurs programmes nationaux ou internationaux compatibles
 avec un enseignement de base au sens de l’article 62 de la Constitution fédérale, du 18 avril 1999.(34)
-4 Ses attributions sont précisées dans un cahier des charges. (34)
+4 Ses attributions sont précisées dans un cahier des charges.(34)
 Art. 11(21) Attributions du corps enseignant
 1 Sous la responsabilité du directeur d'établissement scolaire, les membres du corps enseignant participent au
 fonctionnement de leur école.(32)
 Source SILGENEVE PUBLIC, 3
 
 rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
-2 Les attributions des membres du corps enseignant sont précisées dans des cahiers des charges spécifiques.(32)
+2 Les attributions des membres du corps enseignant sont précisées dans des cahiers des charges spécifiques. (32)
 
 Attributions de l’enseignant titulaire de classe
 titulaire de classe est responsable du projet global de formation de l'élève. Il assume des
@@ -245,7 +245,7 @@ besoins, l'enseignement des domaines disciplinaires du plan d’études romand e
 Il est chargé de l'instruction des élèves qui lui sont confiés et de la part éducative qui s'y rapporte. Son
 enseignement s'adresse à des groupes d'élèves restreints, d'âges et de niveaux différents. Il accomplit cette
 tâche en collaboration avec les titulaires, les divers intervenants de l'école, l'autorité scolaire et les parents et
-contribue à la liaison entre la classe d'accueil et la classe régulière. (32)
+contribue à la liaison entre la classe d'accueil et la classe régulière.(32)
 3 L'enseignant
 
 Art. 11A(32) Attributions du maître adjoint
@@ -280,7 +280,7 @@ Source SILGENEVE PUBLIC, 4
 rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 1 Sous la responsabilité de l’Université de Genève, les étudiants sont formés par des études théoriques et
 
-pratiques selon les articles 129, alinéa 3, et 132 de la loi sur l’instruction publique, du 17 septembre 2015. (31)
+pratiques selon les articles 129, alinéa 3, et 132 de la loi sur l’instruction publique, du 17 septembre 2015.(31)
 2 La Conférence suisse des directeurs cantonaux de l’instruction publique est l’autorité habilitée à reconnaître
 l’équivalence d’une autre formation professionnelle.
 Art. 12B(35) Critères d’admission à la formation initiale
@@ -375,7 +375,7 @@ Art. 20(32) Présence obligatoire à l’école
 La présence à l'école est obligatoire.
 Art. 20A(18) Eloignement momentané
 1 La direction de l'établissement scolaire peut éloigner un élève de l'établissement, momentanément et avec
-effet immédiat, pour une durée qui ne peut dépasser 2 semaines scolaires d'affilée.(32)
+effet immédiat, pour une durée qui ne peut dépasser 2 semaines scolaires d'affilée. (32)
 2 L’éloignement momentané est une mesure de protection urgente de l'élève ou d'autres élèves, ou de la
 communauté scolaire, indépendante de toute infraction à la discipline.
 3 Il est assorti en principe :
@@ -405,7 +405,6 @@ la direction de l'établissement concerné inscrit l'élève dans l'année immé
 suivre.
 Demande d'admission dans une année de scolarité supérieure à celle de la classe d'âge de
 l'élève
-
 Source SILGENEVE PUBLIC, 6
 
 rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
@@ -478,7 +477,7 @@ déroulement de la scolarité de l’élève et/ou le bon fonctionnement de l'é
 6 Pour les élèves qui fréquentent un dispositif spécifique, des exceptions au lieu de scolarisation peuvent être
 prévues par la direction générale de l’enseignement obligatoire lorsque l'élève est inscrit en enseignement
 régulier et par la direction générale de l'office médico-pédagogique lorsque l'élève est inscrit en enseignement
-spécialisé. Ces décisions ne sont pas sujettes à recours.(44)
+spécialisé. Ces décisions ne sont pas sujettes à recours. (44)
 7 Enfin, la direction de l’établissement peut, à titre exceptionnel, accorder des dérogations, notamment en cas
 de changement de domicile, de manière à permettre à l'élève de terminer l'année scolaire dans la classe où il
 l'a commencée.
@@ -583,7 +582,7 @@ Fournitures scolaires et moyens d’enseignement
 
 Art. 35
 Matériel scolaire
-1 Le matériel scolaire et les moyens d’enseignement sont remis gratuitement dans les classes primaires.(21)
+1 Le matériel scolaire et les moyens d’enseignement sont remis gratuitement dans les classes primaires. (21)
 2 Toutefois, les parents sont tenus :
 a) d’exiger de leurs enfants le respect du matériel reçu;
 b) de fournir à leurs enfants les effets personnels nécessaires à l'enseignement, tels que les chaussures et
@@ -745,7 +744,7 @@ auprès de l'élève, établit un bilan certificatif indiquant si l'élève :(32
 a) a atteint avec aisance les connaissances et compétences requises;
 b) a atteint les connaissances et compétences requises;
 c) a presque atteint les connaissances et compétences requises;
-d) n'a pas atteint les connaissances et compétences requises. (21)
+d) n'a pas atteint les connaissances et compétences requises.(21)
 6 Le bilan certificatif indique également les résultats aux épreuves cantonales. (21)
 Art. 42(27)
 
@@ -755,7 +754,7 @@ Evaluation certificative
 des travaux exécutés en classe, des interrogations écrites ou orales, des travaux personnels ou de la
 contribution effective de l'élève à des travaux de groupe.
 2 Dans l’évaluation du travail, il peut être tenu compte de la situation particulière de l’élève, telle que la santé,
-la langue maternelle ou un contexte exceptionnel, sous la responsabilité du directeur d’établissement scolaire. (32)
+la langue maternelle ou un contexte exceptionnel, sous la responsabilité du directeur d’établissement scolaire.(32)
 3 L'évaluation concerne les disciplines suivantes :
 a) français I (compréhension de l'écrit, production de l'écrit, compréhension de l'oral, production de l'oral);
 b) français II (grammaire, conjugaison, vocabulaire, orthographe);
@@ -790,9 +789,8 @@ travail sans réponse.
 9 Pour les notes attribuées aux travaux des élèves, une précision supérieure à la fraction ½ n'est pas autorisée.
 10 La note des évaluations trimestrielles du travail de l'élève résulte de la moyenne arrondie au dixième de ses
 résultats aux travaux.
-11 En 6e et 8e année primaire, les résultats aux épreuves cantonales sont intégrés à la note du 3e trimestre.
+11 En 6e et 8e année primaire, les résultats aux épreuves cantonales sont intégrés à la note du 3 e trimestre.
 Bilan certificatif annuel
-
 Source SILGENEVE PUBLIC, 12
 
 rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
@@ -880,10 +878,10 @@ Art. 50(21) De la 3e à la 4e année primaire et de la 4e à la 5e année primai
 1 A la fin de la 3e année primaire, les élèves qui ont une appréciation de progression « peu satisfaisante » en
 français et/ou en mathématiques sont admis dans l'année suivante avec des mesures d'accompagnement. Sur
 la base du bilan pédagogique de l'enseignant, de la consultation des parents et d'une évaluation pédagogique
-complémentaire, une décision de redoublement peut être prononcée par le directeur d’établissement scolaire. (32)
+complémentaire, une décision de redoublement peut être prononcée par le directeur d’établissement scolaire.(32)
 2 A la fin du cycle élémentaire, les élèves ayant atteint le niveau des connaissances et des compétences requis
 en français et en mathématiques sont promus en 5e année primaire.
-3 Lorsque l'élève a presque atteint ce niveau dans l'une de ces disciplines, il est promu par tolérance en 5e
+3 Lorsque l'élève a presque atteint ce niveau dans l'une de ces disciplines, il est promu par tolérance en 5 e
 année primaire. Cette promotion est obligatoirement assortie de mesures d'accompagnement. Ces mesures
 sont prises par le directeur d'établissement scolaire, en accord avec les enseignants intervenant auprès de
 l'élève, après consultation des parents. Mention est faite dans le bulletin scolaire de la promotion par tolérance
@@ -894,7 +892,7 @@ de l'élève et des parents, de son redoublement en 4e année primaire selon l'a
 dérogation en 5e année primaire. Cette admission est obligatoirement assortie de mesures d'accompagnement,
 prises selon les modalités précisées à l'alinéa 3. Mention est faite dans le bulletin scolaire de la décision de
 redoublement ou de la décision d’admission par dérogation avec mesures d'accompagnement. (32)
-Art. 51(21) D’une année scolaire à l'autre, de la 5 e à la 8e année primaire
+Art. 51(21) D’une année scolaire à l'autre, de la 5e à la 8e année primaire
 1 A la fin de la 5e, de la 6e et de la 7e année primaire, les élèves ayant obtenu au moins 4,0 de moyenne annuelle
 dans les disciplines évaluées certificativement sont promus à l’année suivante.
 2 Lorsque l'élève n'a pas obtenu 4,0, mais au moins 3,0 de moyenne annuelle dans une ou plusieurs des
@@ -920,7 +918,7 @@ b) le résultat aux épreuves cantonales pour les élèves de 4e année, 6e ann�
 c) le bilan pédagogique de l'enseignant titulaire de classe, incluant le dossier d'évaluation, et assorti de son
 préavis ainsi que celui de l'équipe enseignante;
 d) l'issue de la consultation des parents;
-e) si nécessaire, une évaluation pédagogique complémentaire de l'élève concerné.(32)
+e) si nécessaire, une évaluation pédagogique complémentaire de l'élève concerné. (32)
 3 Le redoublement d'un élève à la fin du degré primaire est exclu si celui-ci satisfait aux conditions de promotion
 ou de promotion par tolérance, conformément à l'article 51, alinéas 1 et 2, du présent règlement, ou s'il répond
 aux conditions d'admission au cycle d'orientation, conformément au règlement du cycle d'orientation, du 9 juin
@@ -931,12 +929,12 @@ rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 4 Le
 
 programme et les conditions d'apprentissage pendant le redoublement sont définis en référence aux
-objectifs et en fonction des besoins de l'élève et de son développement. (27)
+objectifs et en fonction des besoins de l'élève et de son développement.(27)
 Art. 53(10) Passage au cycle d'orientation
 1 L'élève qui a obtenu une note au moins égale à 3,0 de moyenne annuelle dans les disciplines français I
 (production orale et écrite, lecture et compréhension orale), français II (grammaire, vocabulaire, conjugaison,
 orthographe) et mathématiques passe au cycle d'orientation. Il est admis dans l'un des 3 regroupements dont
-il remplit les conditions définies par le règlement du cycle d'orientation, du 9 juin 2010. (21)
+il remplit les conditions définies par le règlement du cycle d'orientation, du 9 juin 2010.(21)
 2 Lorsque l'élève n'a pas obtenu la note 3,0 de moyenne annuelle dans l'une de ces disciplines, le directeur
 d'établissement scolaire décide, après consultation des enseignants et des parents, d'un redoublement ou non
 de la 8e année primaire. Si la décision ne donne pas lieu à un redoublement, l'orientation de l'élève est faite de
@@ -956,7 +954,7 @@ obligatoire.
 autre école ou de l'entrée en apprentissage.(32)
 Art. 56(10) Calendrier scolaire et fête des promotions(21)
 1 Le calendrier scolaire est fixé par le département. La fête des promotions a lieu dans la semaine qui précède
-les vacances scolaires d'été, au plus tôt le jeudi, sous réserve de l’article 61, lettre i.(43)
+les vacances scolaires d'été, au plus tôt le jeudi, sous réserve de l’article 61, lettre h. (45)
 2 La présence des enseignants et des élèves aux manifestations organisées par l’autorité communale à
 l’occasion de cette fête est obligatoire.
 
@@ -1045,36 +1043,33 @@ Concierges
 e) elles nomment les concierges d’écoles, les rétribuent et fixent leurs devoirs dans un cahier des charges;
 Prophylaxie et hygiène
 f) en cas de maladie épidémique, elles prennent les mesures de prophylaxie et de désinfection qui leur sont
-demandées par le médecin directeur du service de santé de l'enfance et de la jeunesse (25);
-Excursions scolaires
-g) elles allouent une subvention pour les excursions, camps et promenades scolaires. Dans un souci
-d’harmonisation, ces subventions sont proposées par la direction générale de l'enseignement obligatoire(30)
-d’entente avec l’Association des communes genevoises;
+demandées par le médecin directeur du service de santé de l'enfance et de la jeunesse(25);
 Restaurants scolaires
-h) elles peuvent exploiter, sous leur responsabilité, des restaurants scolaires;
+g) elles peuvent exploiter, sous leur responsabilité, des restaurants scolaires; (45)
 Fête des promotions
-i) elles organisent la fête des promotions en collaboration avec les directeurs d'établissement scolaire, les
+h) elles organisent la fête des promotions en collaboration avec les directeurs d'établissement scolaire, les
 membres du corps enseignant et les parents, conformément à l'article 66, alinéas 1 et 2, de la loi sur
 l'instruction publique, du 17 septembre 2015, et aux dispositions établies par la direction générale de
 l'enseignement obligatoire.
 La Ville de Genève organise la fête des promotions des classes du cycle élémentaire le mercredi qui
-précède les vacances scolaires.(32)
+précède les vacances scolaires.(45)
 
 Chapitre X
 
 (18)
 
 Dispositions finales et transitoires
-Source SILGENEVE PUBLIC, 16
 
-rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 Art. 62(43) Directives internes(18)
 1 La direction générale de l'enseignement obligatoire (30) complète et précise le présent règlement par des
 directives internes établies et mises à jour en liaison avec les associations représentatives du personnel, les
+Source SILGENEVE PUBLIC, 16
+
+rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 associations de parents et l'Association des communes genevoises. Ces associations sont consultées sur les
 questions générales les concernant directement.(18)
 2 Au niveau de l'établissement scolaire, le directeur établit et précise les délégations de responsabilité ainsi que
-les directives complémentaires nécessaires en liaison avec le corps enseignant ou ses représentants.(32)
+les directives complémentaires nécessaires en liaison avec le corps enseignant ou ses représentants. (32)
 Art. 63(43) Clause abrogatoire
 Sont abrogés :
 a) le règlement de l’enseignement primaire, du 12 juin 1974;
@@ -1092,22 +1087,25 @@ Intitulé
 
 C 1 10.21 R de l'enseignement primaire
 Modifications :
-1. n. : chap. VI A (49A-49F)
+1. n. : chap. VIA, 49A, 49B, 49C, 49D, 49E,
+49F
 2. n.t. : 51/2
 3. n. : 9/4;
 n.t. : 4, 8B/1, 9/1, 9/3e, 12/3, 14/1, 47/1,
 49F/1 phr. 1;
-a. : 8A, 8B/6, 12A-12B, 14/5
+a. : 8A, 8B/6, 12A, 12B, 14/5
 4. n. : 14A
 5. n.t. : 38
 6. n.t. : 45
 7. n. : 40A, 43A;
-n.t. : 2, 10/1, 33/1, 39-40, 42-43, 45
+n.t. : 2, 10/1, 33/1, 39, 40, 42, 43, 45
 8. n.t. : 13, 16/1; a. : 17
-9. n. : 1/3, 2A, (d. : 37/3-5 >> 37/5-7) 37/34, 41A;
+9. n. : 1/3, 2A, (d. : 37/3-5 >> 37/5-7) 37/3,
+37/4, 41A;
 n.t. : 1/2, 2, 3, 37/2, 39, 40, 40A, 41/1,
-42-43, 43A;
-a. : chap. VI A, 49A-49F
+42, 43, 43A;
+a. : chap. VIA, 49A, 49B, 49C, 49D, 49E,
+49F
 10. n.t. : 1/2, 2, 2A/2, 3, 37/2, 37/3, 37/5
 (sous-note), 37/6, refonte des articles 39
 à 74
@@ -1124,6 +1122,8 @@ a. : 27/4 phr. 2, 62
 14. n.t. : 20, 27/4
 15. n.t. : rectification selon 7C/1, B 2 05
 (32/2, 63/1)
+16. n.t. : rectification selon 7C/1, B 2 05
+(11/3, 71/2)
 
 Date
 d'adoption
@@ -1136,10 +1136,12 @@ vigueur
 15.07.1993
 
 06.09.1995
+
+14.09.1995
+
 26.01.1996
 30.10.1996
 
-14.09.1995
 23.03.1996
 07.11.1996
 
@@ -1177,11 +1179,12 @@ vigueur
 11.09.2008
 11.11.2008
 
+18.05.2010
+
+18.05.2010
 Source SILGENEVE PUBLIC, 17
 
 rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
-16. n.t. : rectification selon 7C/1, B 2 05
-(11/3, 71/2)
 17. n.t. : 53/1, 54
 18. n. : 20A, 38A, 38B, 38C, (d. : chap. VII-IX
 >> chap. VIII-X) chap. VII, 59A, 59B;
@@ -1239,10 +1242,8 @@ l’enseignement obligatoire » : 2/2, 2/3,
 8C, 12C/2, 16/2, 21A/3, 25/2, 30/2b,
 37/5, 37/7, 59A/1, 72/g, 72/i, 73/1;
 n.t. : 8, 9 (note), 9/3, 11/3, 11/4, 11/5,
-
-18.05.2010
-
-18.05.2010
+18/2, 27/2, 42/6e;
+a. : 74
 
 09.06.2010
 23.06.2010
@@ -1295,8 +1296,6 @@ n.t. : 8, 9 (note), 9/3, 11/3, 11/4, 11/5,
 Source SILGENEVE PUBLIC, 18
 
 rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
-18/2, 27/2, 42/6e;
-a. : 74
 31. n.t. : cons., 1/1, 8B/1, 12A/1, 12C/1, 72/i
 phr. 1
 32. n. : 2B, 2C, 8B/6, 11A, 23/3, 27A, 27B,
@@ -1334,6 +1333,7 @@ n.t. : 23A (note)
 n.t. : section 7 du chap. V, 56/1, 60;
 a. : 66, 68, 69, 70, 71 (d. : 72-75 >> 6164)
 44. n. : 23B; n.t. : 24/6, 26; a. : 21/3
+45. n.t. : 56/1; a. : 61/g (d. : 61/h-i >> 61/g-h)
 
 20.01.2016
 
@@ -1372,7 +1372,9 @@ a. : 66, 68, 69, 70, 71 (d. : 72-75 >> 6164)
 16.06.2021
 
 23.06.2021
+03.05.2023
 
 30.06.2021
+21.08.2023
 
 Source SILGENEVE PUBLIC, 19
