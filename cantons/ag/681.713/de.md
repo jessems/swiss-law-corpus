@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "681.713"
 title: "Reglement über die Vergütung der Geschäftsleitung der Aargauischen Kantonalbank"
 lang: "de"
-version: "2018-11-15"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/681.713/versions/2689/show_as_json"
+version: "2023-08-23"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/681.713/versions/3360/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1780"
 format: "lexwork"
 ---
@@ -13,17 +13,19 @@ format: "lexwork"
 
 Reglement<br>über die Vergütung der Geschäftsleitung der Aargauischen Kantonalbank
 
-Vom 19.11.2015 (Stand 15.11.2018)
+Vom 19.11.2015 (Stand 23.08.2023)
 
 Der Bankrat der Aargauischen Kantonalbank,
 
-gestützt auf die §§ 11 und 14 des Gesetzes über die Aargauische Kantonalbank (AKBG) vom 27. März 2007[^1], § 10 des Reglements über die Corporate Governance vom 3. April 2008 und § 2 lit. c und d des Personalreglements vom 3. April 2008[^2]
+gestützt auf die §§ 11 und 14 des Gesetzes über die Aargauische Kantonalbank (AKBG) vom 27. März 2007[^1], § 10 des Reglements über die Corporate Governance vom 3. April 2008 (Stand 23. August 2023) und § 2 lit. c und d des Personalreglements vom 3. April 2008[^2], \*
 
 erlässt folgendes Reglement:
 
 ###### § 1 Grundsätze und Nebenleistungen
 
-<sup>1</sup> Als Bruttolohn gelten allfällige von der Bank zu bewertende nicht geldmässige Leistungen und das (feste und variable) Salär ohne die Arbeitgeber-Vorsorgebeiträge.
+<sup>1</sup> Als Bruttolohn der Mitglieder der Geschäftsleitung gelten das feste und allfällige variable Salär ohne die Arbeitgeber-Vorsorgebeiträge sowie allfällige von der Bank zu bewertende nicht geldmässige Leistungen. Dieser übersteigt insgesamt nicht das Doppelte des jeweiligen Bruttolohns eines Mitglieds des Regierungsrats. \*
+
+<sup>1<sup>bis</sup></sup> Grundlage für die Berechnung und Auszahlung eines variablen Salärs bilden die generellen Kriterien gemäss Bonusreglement für die Gesamtbank sowie der Erfüllungsgrad der Ziele der Gesamtbank und Geschäftsleitungsbereiche. Ein Rechtsanspruch auf ein variables Salär besteht nicht. \*
 
 <sup>2</sup> Die Mitglieder der Geschäftsleitung erhalten keine Abgangs- oder andere Entschädigung, keine Vergütung im Voraus, keine Prämie für Käufe und Verkäufe von anderen Gesellschaften und keinen zusätzlichen Berater- oder Arbeitsvertrag von einer anderen Gesellschaft der Gruppe.
 
@@ -37,28 +39,28 @@ erlässt folgendes Reglement:
 
 <sup>1</sup> Der Bankrat beschliesst auf Antrag seines Personal- und Vergütungsausschusses die nachfolgenden Punkte:
 
-- a) das feste Salär der oder des Vorsitzenden und der übrigen Mitglieder der Geschäftsleitung; er überprüft dieses periodisch;
+- a) \* das feste Salär der Mitglieder der Geschäftsleitung; er überprüft dieses periodisch;
 - b) den Anteil der Geschäftsleitung an der gemäss Bonusreglement ermittelten jährlichen Bonusgesamtsumme für die Gesamtbank;
-- c) die Festlegung und Beurteilung der individuellen jährlichen quantitativen und qualitativen Ziele der Mitglieder der Geschäftsleitung;
+- c) \* die Festlegung und Beurteilung der jährlichen quantitativen und qualitativen Ziele der Gesamtbank und Geschäftsleitungsbereiche;
 - d) das allfällige variable Salär der Mitglieder der Geschäftsleitung.
 
 <sup>2</sup> Der Bankrat legt dem Regierungsrat die Gesamtvergütung der Geschäftsleitung sowie die Vergütung der oder des Vorsitzenden der Geschäftsleitung zur Genehmigung vor.
 
 ###### § 3 Die oder der Vorsitzende der Geschäftsleitung
 
-<sup>1</sup> Der Bruttolohn der oder des Vorsitzenden der Geschäftsleitung besteht aus einem festen Salär sowie allenfalls aus einem variablen Salär und übersteigt insgesamt nicht das Doppelte des Bruttolohns eines Mitglieds des Regierungsrats. \*
+<sup>1</sup> … \*
 
 <sup>2</sup> Die oder der Vorsitzende der Geschäftsleitung beantragt dem Personal- und Vergütungsausschuss des Bankrats das feste und das variable Salär der übrigen Mitglieder der Geschäftsleitung.
 
 ###### § 4 Die übrigen Mitglieder der Geschäftsleitung
 
-<sup>1</sup> Das feste Salär der übrigen Mitglieder der Geschäftsleitung beträgt je nach Funktion zwischen der Hälfte und drei Vierteln des maximal zulässigen Bruttolohns des Vorsitzenden der Geschäftsleitung. \*
+<sup>1</sup> Das feste Salär der übrigen Mitglieder der Geschäftsleitung beträgt höchstens drei Viertel des maximal zulässigen Bruttolohns des Vorsitzenden der Geschäftsleitung. \*
 
-<sup>2</sup> Den übrigen Mitgliedern der Geschäftsleitung kann ein variables Salär von bis zu einem Drittel des Bruttolohns des Vorsitzenden der Geschäftsleitung ausgerichtet werden. Deren Bruttolohn übersteigt insgesamt nicht das Doppelte des Bruttolohns eines Mitglieds des Regierungsrats. \*
+<sup>2</sup> Den übrigen Mitgliedern der Geschäftsleitung kann ein variables Salär von bis zur Hälfte des Bruttolohns des Vorsitzenden der Geschäftsleitung ausgerichtet werden. \*
 
-<sup>3</sup> Die vorgegebenen individuellen quantitativen und qualitativen Ziele können bei der Bemessung der Höhe des variablen Salärs je nach Funktion der übrigen Mitglieder der Geschäftsleitung unterschiedlich gewichtet werden. \*
+<sup>3</sup> … \*
 
-<sup>4</sup> Grundlage für die Berechnung und Auszahlung des variablen Salärs bilden die generellen Kriterien gemäss Bonusreglement für die Gesamtbank sowie der Erfüllungsgrad der individuellen Ziele. Ein Rechtsanspruch auf ein variables Salär besteht nicht.
+<sup>4</sup> … \*
 
 ###### § 5 Berufliche Vorsorge
 
@@ -66,7 +68,7 @@ erlässt folgendes Reglement:
 
 ###### § 6 Übergangsbestimmungen
 
-<sup>1</sup> Für Mitglieder der Geschäftsleitung, welche sich im Zeitpunkt des Inkrafttretens im gekündigten Arbeitsverhältnis befinden, gelangen die Änderungen vom 19. Juli 2018 nicht mehr zur Anwendung. Deren Bruttolohn übersteigt in keinem Fall das Doppelte des Bruttolohns eines Mitglieds des Regierungsrats. \*
+<sup>1</sup> … \*
 
 <sup>2</sup> … \*
 
@@ -101,17 +103,39 @@ Thomas Eichler
 | 19.07.2018 | 12.06.2018 | § 6 Abs. 2 | aufgehoben | 2018/6-03 |
 | 15.11.2018 | 15.11.2018 | § 4 Abs. 2 | geändert | 2019/1-02 |
 | 15.11.2018 | 15.11.2018 | § 4 Abs. 3 | geändert | 2019/1-02 |
+| 23.08.2023 | 23.08.2023 | Ingress | geändert | 2023/10-07 |
+| 23.08.2023 | 23.08.2023 | § 1 Abs. 1 | geändert | 2023/10-07 |
+| 23.08.2023 | 23.08.2023 | § 1 Abs. 1<sup>bis</sup> | eingefügt | 2023/10-07 |
+| 23.08.2023 | 23.08.2023 | § 2 Abs. 1, lit. a) | geändert | 2023/10-07 |
+| 23.08.2023 | 23.08.2023 | § 2 Abs. 1, lit. c) | geändert | 2023/10-07 |
+| 23.08.2023 | 23.08.2023 | § 3 Abs. 1 | aufgehoben | 2023/10-07 |
+| 23.08.2023 | 23.08.2023 | § 4 Abs. 1 | geändert | 2023/10-07 |
+| 23.08.2023 | 23.08.2023 | § 4 Abs. 2 | geändert | 2023/10-07 |
+| 23.08.2023 | 23.08.2023 | § 4 Abs. 3 | aufgehoben | 2023/10-07 |
+| 23.08.2023 | 23.08.2023 | § 4 Abs. 4 | aufgehoben | 2023/10-07 |
+| 23.08.2023 | 23.08.2023 | § 6 Abs. 1 | aufgehoben | 2023/10-07 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.11.2015 | 01.01.2016 | Erstfassung | 2017/1-02 |
+| Ingress | 23.08.2023 | 23.08.2023 | geändert | 2023/10-07 |
+| § 1 Abs. 1 | 23.08.2023 | 23.08.2023 | geändert | 2023/10-07 |
+| § 1 Abs. 1<sup>bis</sup> | 23.08.2023 | 23.08.2023 | eingefügt | 2023/10-07 |
+| § 2 Abs. 1, lit. a) | 23.08.2023 | 23.08.2023 | geändert | 2023/10-07 |
+| § 2 Abs. 1, lit. c) | 23.08.2023 | 23.08.2023 | geändert | 2023/10-07 |
 | § 3 Abs. 1 | 19.07.2018 | 12.06.2018 | geändert | 2018/6-03 |
+| § 3 Abs. 1 | 23.08.2023 | 23.08.2023 | aufgehoben | 2023/10-07 |
 | § 4 Abs. 1 | 19.07.2018 | 12.06.2018 | geändert | 2018/6-03 |
+| § 4 Abs. 1 | 23.08.2023 | 23.08.2023 | geändert | 2023/10-07 |
 | § 4 Abs. 2 | 15.11.2018 | 15.11.2018 | geändert | 2019/1-02 |
+| § 4 Abs. 2 | 23.08.2023 | 23.08.2023 | geändert | 2023/10-07 |
 | § 4 Abs. 3 | 15.11.2018 | 15.11.2018 | geändert | 2019/1-02 |
+| § 4 Abs. 3 | 23.08.2023 | 23.08.2023 | aufgehoben | 2023/10-07 |
+| § 4 Abs. 4 | 23.08.2023 | 23.08.2023 | aufgehoben | 2023/10-07 |
 | § 6 Abs. 1 | 19.07.2018 | 12.06.2018 | geändert | 2018/6-03 |
+| § 6 Abs. 1 | 23.08.2023 | 23.08.2023 | aufgehoben | 2023/10-07 |
 | § 6 Abs. 2 | 19.07.2018 | 12.06.2018 | aufgehoben | 2018/6-03 |
 
 [^1]: SAR 681.100
