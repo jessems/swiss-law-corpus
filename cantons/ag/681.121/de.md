@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "681.121"
 title: "Geschäfts- und Organisationsreglement der Aargauischen Kantonalbank"
 lang: "de"
-version: "2020-04-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/681.121/versions/3093/show_as_json"
+version: "2023-08-23"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/681.121/versions/3359/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/96"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Geschäfts- und Organisationsreglement der Aargauischen Kantonalbank
 
-Vom 03.04.2008 (Stand 01.04.2020)
+Vom 03.04.2008 (Stand 23.08.2023)
 
 Der Bankrat der Aargauischen Kantonalbank,
 
@@ -114,7 +114,9 @@ erlässt das folgende Geschäfts- und Organisationsreglement:
 
 <sup>2</sup> Der Bankrat bestimmt in separaten Reglementen die Verfahren der Ausschüsse und sorgt für eine angemessene Berichterstattung an seine Mitglieder.
 
-<sup>3</sup> Die Gesamtverantwortung für die an Ausschüsse oder einzelne Mitglieder übertragenen Aufgaben verbleibt mit Ausnahme der Entscheidbefugnisse der Präsidentin oder des Präsidenten des Bankrats bei Dringlichkeit beim Bankrat.
+<sup>2<sup>bis</sup></sup> Der Bankrat kann für dringliche Spezialfälle aus seiner Mitte einen ad hoc Ausschuss mit Entscheidkompetenzen einsetzen. \*
+
+<sup>3</sup> Die Gesamtverantwortung für die an Ausschüsse oder einzelne Mitglieder übertragenen Aufgaben verbleibt mit Ausnahme der Entscheidbefugnisse der Präsidentin oder des Präsidenten des Bankrats oder eines ad hoc-Ausschusses mit Entscheidkompetenz bei Dringlichkeit beim Bankrat. \*
 
 ###### § 10 Sitzungen und Beschlussfassung des Bankrats
 
@@ -165,6 +167,8 @@ erlässt das folgende Geschäfts- und Organisationsreglement:
 <sup>1</sup> Die Mitglieder der Geschäftsleitung sind im Rahmen der vom Bankrat festgelegten Kompetenzordnung und Strategie für die Führung ihres Geschäftsbereichs verantwortlich. Die Sitze sind ihnen fachbereichsspezifisch unterstellt.
 
 <sup>2</sup> Die Geschäftsleitung bestimmt auf Antrag des jeweiligen Mitglieds dessen Stellvertretung.
+
+<sup>3</sup> Der Bankrat kann für dringliche Spezialfälle einen ad hoc Ausschuss der Geschäftsleitung einsetzen. \*
 
 ###### § 15 Sitzungen und Beschlussfähigkeit der Geschäftsleitung
 
@@ -241,6 +245,9 @@ Aargauische Kantonalbank
 | 23.03.2020 | 01.04.2020 | § 10 Abs. 4 | geändert | 2020/3-01 |
 | 23.03.2020 | 01.04.2020 | § 12 Abs. 2, lit. h) | geändert | 2020/3-01 |
 | 23.03.2020 | 01.04.2020 | § 19 Abs. 4 | geändert | 2020/3-01 |
+| 23.08.2023 | 23.08.2023 | § 9 Abs. 2<sup>bis</sup> | eingefügt | 2023/10-06 |
+| 23.08.2023 | 23.08.2023 | § 9 Abs. 3 | geändert | 2023/10-06 |
+| 23.08.2023 | 23.08.2023 | § 14 Abs. 3 | eingefügt | 2023/10-06 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -260,6 +267,8 @@ Aargauische Kantonalbank
 | § 8 Abs. 3 | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
 | § 9 Abs. 1 | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
 | § 9 Abs. 1<sup>bis</sup> | 19.11.2015 | 13.01.2016 | eingefügt | 2016/1-05 |
+| § 9 Abs. 2<sup>bis</sup> | 23.08.2023 | 23.08.2023 | eingefügt | 2023/10-06 |
+| § 9 Abs. 3 | 23.08.2023 | 23.08.2023 | geändert | 2023/10-06 |
 | § 10 Abs. 1 | 23.03.2020 | 01.04.2020 | geändert | 2020/3-01 |
 | § 10 Abs. 2 | 23.03.2020 | 01.04.2020 | geändert | 2020/3-01 |
 | § 10 Abs. 4 | 23.03.2020 | 01.04.2020 | geändert | 2020/3-01 |
@@ -267,6 +276,7 @@ Aargauische Kantonalbank
 | § 12 Abs. 2, lit. d) | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
 | § 12 Abs. 2, lit. h) | 23.03.2020 | 01.04.2020 | geändert | 2020/3-01 |
 | § 12 Abs. 2, lit. m) | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
+| § 14 Abs. 3 | 23.08.2023 | 23.08.2023 | eingefügt | 2023/10-06 |
 | § 19 Abs. 4 | 23.03.2020 | 01.04.2020 | geändert | 2020/3-01 |
 | § 20 Abs. 1 | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
 
