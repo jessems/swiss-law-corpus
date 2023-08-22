@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.04"
 title: "Règlement du conseil du développement durable"
 lang: "fr"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/218783/fr"
+version: "2023-08-23"
+source: "https://www.lexfind.ch/tolv/231651/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31209"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 1 70.04: Règlement du conseil du développement durable (RCDD)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er août 2018
+Dernières modifications au 23 août 2023
 
 Règlement du conseil du
 développement durable
@@ -45,7 +45,7 @@ respectivement aux articles 4 et 5 de la loi sur l’action publique en vue d’
 c) il participe à l'évaluation de la mise en œuvre du plan d'actions;
 d) il peut faire toute proposition qu'il jugerait utile en la matière à l'intention du Conseil d'Etat;
 e) il participe à l’attribution annuelle de la bourse, du prix et de la distinction du développement durable. Les
-modalités d'attribution des prix ainsi que l'organisation du concours sont fixées par le Conseil d'Etat. (1)
+modalités d'attribution des prix ainsi que l'organisation du concours sont fixées par le Conseil d'Etat.(1)
 4 En matière environnementale, le conseil a les compétences suivantes :
 a) assister le Conseil d’Etat dans l’élaboration du concept cantonal de la protection de l’environnement et,
 cas échéant, des plans de mesures associés;
@@ -54,33 +54,33 @@ environnementale qui lui sont soumises par le Conseil d’Etat.
 5 La protection de l’environnement concerne notamment le sol, l’eau, l’air, le climat, l’énergie, la biodiversité et
 la diversité des paysages, les dangers naturels et les accidents majeurs, le bruit, les déchets et les sites
 contaminés, les substances et organismes dangereux, ainsi que les radiations ionisantes et non ionisantes.
-Art. 2
+Art. 2(3)
 Composition
-1 Le conseil est composé de 12 membres désignés par le Conseil d'Etat en raison de leur représentativité, leur
-compétence et leur engagement en matière de développement durable et d'environnement.
-2 Le conseil est composé comme suit :
+1 Le conseil est composé de 12 à 15 membres désignés par le Conseil d'Etat en raison de leur représentativité,
+de leur compétence et de leur engagement en matière de développement durable et d'environnement.
+2 Le conseil est notamment composé comme suit :
 Communes
-a) 3 représentants des communes;
+a) 3 représentantes ou représentants des communes;
 Domaine de l'environnement
-b) 3 représentants en matière de protection de l'environnement;
+b) 3 représentantes ou représentants en matière de protection de l'environnement;
 Domaine économique
-c) 2 représentants des milieux patronaux;
-d) 1 représentant en matière d'agriculture;
+c) 2 représentantes ou représentants des milieux patronaux;
+d) 1 représentante ou représentant en matière d'agriculture;
 Domaine social
 Source SILGENEVE PUBLIC, 1
 
 rsGE K 1 70.04: Règlement du conseil du développement durable (RCDD)
-e) 1 représentant en matière de lutte contre l'exclusion;
-f) 1 représentant des milieux syndicaux;
-g) 1 représentant des milieux des locataires.
-3 Il est présidé par un de ses membres, désigné par le Conseil d'Etat.
-4 Un vice-président, choisi parmi ses membres, est désigné par le Conseil d'Etat.
-5 Les conseillers d'Etat chargés du développement durable et de l'environnement et les services compétents
-peuvent assister aux séances du conseil.
-Art. 3
+e) 1 représentante ou représentant en matière de lutte contre l'exclusion;
+f) 1 représentante ou représentant des milieux syndicaux;
+g) 1 représentante ou représentant des milieux des locataires.
+3 Il est présidé par un de ses membres, désigné par le Conseil d’Etat.
+4 Une vice-présidente ou un vice-président, choisi parmi ses membres, est désigné par le Conseil d'Etat.
+5 Les conseillères ou conseillers d'Etat chargés du développement durable et de l'environnement et les services
+compétents peuvent assister aux séances du conseil.
+Art. 3(3)
 Fonctionnement
-1 Le conseil se réunit au moins 4 fois par an, sur convocation de son président.
-2 Le service cantonal du développement durable assure le secrétariat du conseil.
+1 Le conseil se réunit au moins quatre fois par an, sur convocation de sa présidente ou de son président.
+2 La direction de la durabilité et du climat assure le secrétariat du conseil.
 Art. 4
 Clause abrogatoire
 Le règlement du conseil du développement durable, du 25 mars 1998, est abrogé.
@@ -97,6 +97,7 @@ durable
 Modifications :
 1. n.t. : 2°cons., 1/3
 2. n.t. : 1/1
+3. n.t. : 2, 3
 
 Date
 d'adoption
@@ -110,8 +111,10 @@ vigueur
 
 21.12.2016
 25.07.2018
+16.08.2023
 
 28.12.2016
 01.08.2018
+23.08.2023
 
 Source SILGENEVE PUBLIC, 2
