@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "820.305"
 title: "Arrêté permettant l’octroi d’une aide au loyer"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213422/fr"
+version: "2023-08-23"
+source: "https://www.lexfind.ch/tolv/232285/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33818"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ décembre
 Arrêté
 permettant l’octroi d’une aide au loyer
 
+État au
+23 août 2023
+
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur les prestations complémentaires de l’AVS et de l’AI (LPC), du 6
 octobre 20061) ;
@@ -25,8 +28,8 @@ complémentaires à l'AVS et à l'AI (LCPC), du 6 novembre 20072) ;
 vu la loi sur l’aide au logement (LAL2), du 30 janvier 20083) ;
 vu le règlement d’exécution de la loi sur l’aide au logement (RAL2), du
 22 décembre 20084) ;
-vu le règlement sur la planification et la reconnaissance des appartements avec
-encadrement (REPRA), du 16 septembre 20155) ;
+vu le règlement sur la planification et la reconnaissance des appartements
+LASDom (REPRA), du 23 août 20235) ;
 sur la proposition du conseiller d'État, chef du Département des finances et de
 la santé,
 arrête :
@@ -60,13 +63,12 @@ La différence doit être de 10% pour justifier l’aide.
 2
 
 Montant des loyers
-
 FO 2021 No 49
 1) RS 831.30
 2) RSN 820.30
 3) RSN 841.00
 4) RSN 841.010
-5) RSN 820.223
+5) Teneur selon L du 23 août 2023 (RSN 820.223 ; FO 2023 No 34) avec effet immédiat
 
 1
 
