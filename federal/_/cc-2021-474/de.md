@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/474"
 title: "Verordnung des BLV vom 6. August 2021 über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen"
 lang: "de"
-version: "2023-07-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/474/20230721/de/xml/fedlex-data-admin-ch-eli-cc-2021-474-20230721-de-xml-2.xml"
+version: "2023-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/474/20230825/de/xml/fedlex-data-admin-ch-eli-cc-2021-474-20230825-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV<br>über Massnahmen gegen die Verschleppung <br>der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen
 
-vom 6. August 2021 (Stand am 21. Juli 2023)
+vom 6. August 2021 (Stand am 25. August 2023)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -89,7 +89,7 @@ Diese Verordnung tritt am 10. August 2021 in Kraft.
 
 Anhang
 
-(Art. 3 und 5)
+(Art. 3)
 
 # Betroffene Mitgliedstaaten und Gebiete
 
@@ -99,7 +99,7 @@ Die Mitgliedstaaten der EU und die dort geltenden Sperrzonen und infizierten Zon
 
 | EU-Grunderlass | Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse <br>mit Publikationsdaten |
 |---|---|
-| Durchführungsverordnung (EU) 2023/594 | Durchführungsverordnung (EU) 2023/594 der Kommission vom 16. März 2023 mit besonderen Seuchenbekämpfungsmassnahmen in Bezug auf die Afrikanische Schweinepest und zur Aufhebung der Durchführungsverordnung (EU) 2021/605, ABl. L 79 vom 17.3.2023, S. 65; zuletzt geändert durch Durchführungsverordnung (EU) 2023/1407, ABl. L 170 vom 5.7.2023, S. 3 |
+| Durchführungsverordnung (EU) 2023/594 | Durchführungsverordnung (EU) 2023/594 der Kommission vom 16. März 2023 mit besonderen Seuchenbekämpfungsmassnahmen in Bezug auf die Afrikanische Schweinepest und zur Aufhebung der Durchführungsverordnung (EU) 2021/605, ABl. L 79 vom 17.3.2023, S. 65; zuletzt geändert durch Durchführungsverordnung (EU) 2023/1590, ABl. L 195 vom 3.8.2023, S. 4 |
 
 ### 1.1 Sperrzonen nach Anhang I der Durchführungsverordnung (EU) 2023/594
 
@@ -165,6 +165,8 @@ Bulgarien
 
 Deutschland
 
+Estland
+
 Griechenland
 
 Italien
@@ -186,15 +188,19 @@ In Anhang II der Durchführungsverordnung (EU) 2023/594 werden bestimmte Gebiete
 
 ### Mitgliedstaaten mit infizierten Zonen
 
-In folgendem Mitgliedstaat der EU bestehen infizierte Zonen:
+In folgenden Mitgliedstaaten der EU bestehen infizierte Zonen:
 
 Italien
+
+Kroatien
 
 ### Mitgliedstaaten mit Sperrzonen
 
-In folgendem Mitgliedstaat der EU bestehen Sperrzonen:
+In folgenden Mitgliedstaaten der EU bestehen Sperrzonen:
 
-Italien
+Griechenland
+
+Kroatien
 
 ## 2 Infizierte Zonen und Sperrzonen nach der Delegierten Verordnung (EU) 2020/687
 
@@ -204,17 +210,13 @@ Es gibt keine Mitgliedstaaten der EU mit infizierten Zonen nach der Delegierten 
 
 ### 2.2 Sperrzonen
 
-Die Mitgliedstaaten der EU mit Sperrzonen nach der Delegierten Verordnung (EU) 2020/687, die ausserhalb der unter Ziffer 1 genannten Gebiete liegen, sind im folgenden Durchführungsbeschluss festgelegt:
-
-| EU-Grunderlass | Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse <br>mit Publikationsdaten |
-|---|---|
-| Durchführungsbeschluss (EU) 2023/1422 | Durchführungsbeschluss (EU) 2023/1422 der Kommission vom 3. Juli 2023 betreffend bestimmte vorläufige Sofortmassnahmen in Bezug auf die Afrikanische Schweinepest in Kroatien; Fassung gemäss ABl. L 174 vom 7.7.2023, S. 12 |
+Es gibt keine Mitgliedstaaten der EU mit Sperrzonen nach der Delegierten Verordnung (EU) 2020/687, die ausserhalb der unter Ziffer 1 genannten Gebiete liegen.
 
 [^1]: SR 916.40
 [^2]: SR 916.443.11
 [^3]: SR 817.190
-[^4]: Fassung gemäss Ziff. I der V des BLV vom 19. Juli 2023, in Kraft seit 21. Juli 2023 (AS 2023 400).
-[^5]: Durchführungsverordnung (EU) 2023/594 der Kommission vom 16. März 2023 mit besonderen Seuchenbekämpfungsmassnahmen in Bezug auf die Afrikanische Schweinepest und zur Aufhebung der Durchführungsverordnung (EU) 2021/605, ABl. L 79 vom 17.3.2023, S. 65; zuletzt geändert durch Durchführungsverordnung (EU) 2023/1407, ABl. L 170 vom 5.7.2023, S. 3.
+[^4]: Fassung gemäss Ziff. I der V des BLV vom 23. Aug. 2023, in Kraft seit 25. Aug. 2023 (AS 2023 467).
+[^5]: Durchführungsverordnung (EU) 2023/594 der Kommission vom 16. März 2023 mit besonderen Seuchenbekämpfungsmassnahmen in Bezug auf die Afrikanische Schweinepest und zur Aufhebung der Durchführungsverordnung (EU) 2021/605, ABl. L 79 vom 17.3.2023, S. 65; zuletzt geändert durch Durchführungsverordnung (EU) 2023/1590, ABl. L 195 vom 3.8.2023, S. 4.
 [^6]: Delegierte Verordnung (EU) 2020/687 der Kommission vom 17. Dezember 2019 zur Ergänzung der Verordnung (EU) 2016/429 des Europäischen Parlaments und des Rates hinsichtlich Vorschriften für die Prävention und Bekämpfung bestimmter gelisteter Seuchen, ABl. L 174 vom 3.6.2020, S. 64; geändert durch Delegierte Verordnung (EU) 2021/1140, ABl. L 247 vom 13.7.2021, S. 50.
 [^7]: Fassung gemäss Ziff. I der V des BLV vom 1. Mai 2023, in Kraft seit 3. Mai 2023 (AS 2023 212).
 [^8]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. a.
