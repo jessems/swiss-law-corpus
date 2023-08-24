@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "600.110"
 title: "Regolamento sulla gestione finanziaria dello Stato"
 lang: "it"
-version: "2023-03-31"
-source: "https://www.lexfind.ch/tolv/229733/it"
+version: "2023-08-25"
+source: "https://www.lexfind.ch/tolv/231668/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22044"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 sulla gestione finanziaria dello Stato
 (RGF)1
-del 21 dicembre 2004 (stato 31 marzo 2023)
+del 21 dicembre 2004 (stato 25 agosto 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge sulla gestione e sul controllo finanziario dello Stato del 20 gennaio 1986 (LGF),
@@ -78,17 +78,17 @@ armonizzazione contabile intercantonale.
 al momento della scadenza del periodo contabile di preventivo.
 3I tassi di ammortamento ordinari per le differenti categorie di cespiti sono i seguenti:
 a) Terreni non edificati: 0%
-b) Strade e altre sottostrutture: 10%
-c) Fabbricati e altre costruzioni: 10%7
-d) Demanio forestale: 10%8
+b) Strade e altre sottostrutture: 9%7
+c) Fabbricati e altre costruzioni: 10%8
+d) Demanio forestale: 10%9
 e) Mobilio, macchine, veicoli, attrezzature: 50%
 f) Altri immobili e mobili (inv. immateriali): 50%
-g) Contributi per investimenti: 20%9
+g) Contributi per investimenti: 20%10
 4Eventuali ammortamenti straordinari sono stabiliti con il preventivo.
 
 Beni patrimoniali
 1Sono considerati, in particolare, beni patrimoniali:
-Art. 510
+Art. 511
 a) le disponibilità di cassa, di conti bancari e postali e i piazzamenti a breve termine (a 90 giorni);
 b) i crediti per imposte, per forniture e prestazioni verso terzi, i conti correnti con terzi e gli anticipi;
 c) i prestiti a breve termine, gli investimenti a reddito e i depositi a termine (da 90 giorni a un anno);
@@ -104,7 +104,7 @@ h) gli anticipi a finanziamenti speciali.
 gestiti localmente il cui valore non ha una rilevanza economica.
 3Il trasferimento dei beni patrimoniali a quelli amministrativi necessita di una base legale.
 Rettifiche di valore dei beni patrimoniali
-Art. 611
+Art. 612
 Le rettifiche di valore dei beni patrimoniali sono di principio determinate secondo il valore
 venale.
 Valutazione delle partecipazioni e dei mutui
@@ -118,19 +118,19 @@ b) al valore nominale per il capitale di dotazione dell’Azienda elettrica tici
 officine idroelettriche;
 c) all’1 per cento del valore nominale per le quote di partecipazione a fondazioni;
 d) al 10 per cento del valore nominale per le altre partecipazioni;
-e) a fr. 1 cadauno per i buoni di godimento senza valore nominale.12
+e) a fr. 1 cadauno per i buoni di godimento senza valore nominale.13
 2Nuove partecipazioni amministrative di importo superiore a fr. 1’000’000.– possono essere
 ammortizzate linearmente su un periodo massimo di 10 anni, considerati l’oggetto del finanziamento
-e i tassi previsti all’art. 4 cpv. 4.13
-
+e i tassi previsti all’art. 4 cpv. 4.14
 Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-Lett. modificata dal R 29.3.2023; in vigore dal 31.3.2023 - BU 2023, 127.
+Lett. modificata dal R 23.8.2023; in vigore dal 25.8.2023 - BU 2023, 279.
 8 Lett. modificata dal R 29.3.2023; in vigore dal 31.3.2023 - BU 2023, 127.
 9 Lett. modificata dal R 29.3.2023; in vigore dal 31.3.2023 - BU 2023, 127.
-10 Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
+10 Lett. modificata dal R 29.3.2023; in vigore dal 31.3.2023 - BU 2023, 127.
 11 Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-12 Cpv. modificato dal R 6.2.2019; in vigore dal 8.2.2019 - BU 2019, 44.
-13 Cpv. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
+12 Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
+13 Cpv. modificato dal R 6.2.2019; in vigore dal 8.2.2019 - BU 2019, 44.
+14 Cpv. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
 6
 7
 
@@ -138,10 +138,10 @@ Lett. modificata dal R 29.3.2023; in vigore dal 31.3.2023 - BU 2023, 127.
 
 600.110
 3Le partecipazioni di natura patrimoniale sono registrate a bilancio di regola al valore venale e i
-prestiti di natura amministrativa e patrimoniale al valore nominale.14
+prestiti di natura amministrativa e patrimoniale al valore nominale.15
 
 Valutazione degli strumenti finanziari
-Art. 7a15 1Gli strumenti finanziari sono inizialmente iscritti nei beni patrimoniali al valore di
+Art. 7a16 1Gli strumenti finanziari sono inizialmente iscritti nei beni patrimoniali al valore di
 acquisizione. Le valutazioni successive si effettuano al valore venale coerentemente con quanto
 definito dalla relativa raccomandazione contenuta nelle direttive di armonizzazione contabile
 intercantonale.
@@ -160,7 +160,7 @@ bilancio al valore venale alla data di chiusura; la variazione del valore riscon
 valutazione precedente non è registrata nel conto economico, ma modifica direttamente il capitale
 proprio.
 Capitale proprio e conto di compensazione
-Art. 7b16 1Gli ammortamenti dell’eccedenza passiva sono stabiliti a preventivo.
+Art. 7b17 1Gli ammortamenti dell’eccedenza passiva sono stabiliti a preventivo.
 2Gli ammortamenti del disavanzo del conto di compensazione sono stabiliti a preventivo e vanno in
 deduzione del limite massimo di disavanzo ammissibile.
 Conto degli investimenti
@@ -172,13 +172,13 @@ amministrativo;
 b) le prestazioni proprie per la creazione o il miglioramento dei beni di cui alla lettera a);
 c) i sussidi a terzi per l’acquisto, la creazione o il miglioramento dei beni del loro patrimonio
 amministrativo;
-d) i prestiti e le partecipazioni di natura amministrativa;17
+d) i prestiti e le partecipazioni di natura amministrativa;18
 e) i trasferimenti dei beni patrimoniali a quelli amministrativi.
 3Le spese d’investimento, ad eccezione dei prestiti e delle partecipazioni di natura amministrativa,
-che non superano l’importo di fr. 200’000.– sono contabilizzate nel conto economico.18
+che non superano l’importo di fr. 200’000.– sono contabilizzate nel conto economico.19
 4La Sezione delle finanze è competente per determinare la natura di investimento di una spesa.
 Allegato
-Art. 8a19 L’allegato deve contenere in particolare le seguenti informazioni:
+Art. 8a20 L’allegato deve contenere in particolare le seguenti informazioni:
 a) lo stato del capitale proprio, il quale indica le cause della variazione del capitale proprio;
 b) l’elenco degli accantonamenti per tipologia, importo ed eventuale variazione rispetto all’anno
 precedente;
@@ -191,12 +191,12 @@ copertura dei deficit. Devono inoltre essere rilevate eventuali altre situazioni
 carattere condizionale non incluse negli accantonamenti;
 Cpv. introdotto dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
 Art. introdotto dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-16 Art. introdotto dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-17 Lett. modificata dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-18 Cpv. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-19 Art. introdotto dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-14
+17 Art. introdotto dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
+18 Lett. modificata dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
+19 Cpv. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
+20 Art. introdotto dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
 15
+16
 
 3
 
@@ -225,7 +225,7 @@ d) la definizione dei criteri di calcolo e di riparto dei costi dei servizi cent
 amministrative.
 3Riservato il cpv. 2, l’unità amministrativa richiedente è responsabile per:
 a) la messa a disposizione delle informazioni e delle risorse umane e finanziarie necessarie alla
-realizzazione di progetti specifici e della successiva gestione operativa;20
+realizzazione di progetti specifici e della successiva gestione operativa;21
 b) la definizione dei prodotti o servizi e la scelta dei settori ai quali applicare la contabilità analitica
 e di conseguenza sottoporre ai rilevamenti operativi.
 4L’implementazione della contabilità analitica si basa sul modello di riferimento e le raccomandazioni
@@ -236,7 +236,7 @@ rilevanza operativa.
 6Il costo completo è formato dai costi diretti, imputati direttamente ai prodotti o alle prestazioni e dai
 costi indiretti, ripartiti secondo chiavi di riparto, specifiche ad ogni unità amministrativa.
 Controlling finanziario
-Art. 1021 1L’attività di controlling consiste nel sostegno sistematico all’amministrazione cantonale
+Art. 1022 1L’attività di controlling consiste nel sostegno sistematico all’amministrazione cantonale
 per il raggiungimento degli obiettivi finanziari fissati nel preventivo e nel piano finanziario. Il sostegno
 è fornito attraverso la reportistica regolare e lo sviluppo di un sistema di gestione e trasmissione
 dell’informazione.
@@ -248,7 +248,7 @@ della Divisione interessata.
 5Le unità amministrative hanno la possibilità di richiedere le analisi e le elaborazioni che le
 concernono direttamente e, previo preavviso del Consiglio di Stato, quelle relative ad altri settori.
 Contabilizzazioni interne
-Art. 10a22 1Gli addebiti e gli accrediti interni sono di principio utilizzati per l’imputazione dei costi dei
+Art. 10a23 1Gli addebiti e gli accrediti interni sono di principio utilizzati per l’imputazione dei costi dei
 servizi centrali, tenuto conto di una soglia di materialità superiore a fr. 1’000’000.–.
 2Eventuali ulteriori imputazioni interne possono essere effettuate a livello di contabilità analitica.
 III. Gestione dei crediti
@@ -262,17 +262,17 @@ d) per i crediti quadro: l’istanza competente per la suddivisione in singoli c
 
 Lett. modificata dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
 Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-22 Art. introdotto dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-20
+23 Art. introdotto dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
 21
+22
 
 4
 
 600.110
-2Il progetto di decreto legislativo deve indicare la ripartizione del credito tra i servizi responsabili.23
+2Il progetto di decreto legislativo deve indicare la ripartizione del credito tra i servizi responsabili.24
 
 Messaggio per i crediti di competenza del Gran Consiglio
-Art. 1224 Il messaggio che accompagna la richiesta di un credito d’impegno, quadro o d’opera,
+Art. 1225 Il messaggio che accompagna la richiesta di un credito d’impegno, quadro o d’opera,
 deve contenere le seguenti indicazioni:
 a) necessità e scopi della richiesta;
 b) descrizione del progetto;
@@ -296,10 +296,10 @@ l’importo di fr. 200'000.-- per oggetto.
 2La motivazione del messaggio per la richiesta di crediti d’opera deve indicare, in aggiunta a quanto
 stabilito dall’articolo 12 e in modo separato, i costi del terreno, i costi della costruzione ivi compresa
 la progettazione, e i costi dell’arredamento e attrezzature.
-3…25
+3…26
 
 Credito aggiuntivo
-Art. 1426 1Il credito aggiuntivo è richiesto al più tardi nel momento in cui le fatturazioni o gli importi
+Art. 1427 1Il credito aggiuntivo è richiesto al più tardi nel momento in cui le fatturazioni o gli importi
 deliberati superano del 10 per cento e di fr. 100’000.– l’importo del credito originario.
 2Il servizio competente per l’esecuzione della spesa è responsabile della tempestiva richiesta del
 credito suppletorio.
@@ -323,28 +323,28 @@ Art. 16
 la base legale che lo autorizza.
 2I trasferimenti di crediti all’interno di un medesimo centro di costo e quelli da un centro di costo
 all’altro sono autorizzati dalla Sezione delle finanze unicamente per voci di spesa dello stesso
-gruppo contabile (gruppo del piano contabile a due cifre).27
+gruppo contabile (gruppo del piano contabile a due cifre).28
 IV. Piano finanziario e preventivo
 
 Cpv. introdotto dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
 Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-25 Cpv. abrogato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-26 Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-27 Cpv. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-23
+26 Cpv. abrogato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
+27 Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
+28 Cpv. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
 24
+25
 
 5
 
 600.110
 Piano finanziario
-Art. 1728 1Il piano finanziario comprende la proiezione dei dati riferiti al conto economico e al conto
+Art. 1729 1Il piano finanziario comprende la proiezione dei dati riferiti al conto economico e al conto
 degli investimenti.
 2…
 3Il piano finanziario degli investimenti è suddiviso in settori.
 4I dati di piano finanziario devono essere congruenti con quelli del progetto di preventivo.
 Progetto di preventivo
-Art. 1829 1Le richieste di credito da inserire nel progetto di preventivo sono motivate in forma
+Art. 1830 1Le richieste di credito da inserire nel progetto di preventivo sono motivate in forma
 scritta; in particolare sono evidenziate le variazioni significative per rapporto al preventivo e al
 consuntivo precedenti.
 2Per le voci di spesa e le entrate più importanti devono essere indicati i criteri e le ipotesi che
@@ -353,7 +353,7 @@ giustificano l’importo inserito a preventivo.
 dovuti unicamente al rincaro secondo l’art. 25 cpv. 3 LGF sono evidenziati e giustificati
 separatamente.
 Preventivo
-Art. 18a30 1Le eccezioni previste dall’art. 31 cpv. 4 LGF sono le seguenti:
+Art. 18a31 1Le eccezioni previste dall’art. 31 cpv. 4 LGF sono le seguenti:
 a) spese strettamente vincolate
 1. si tratta di spese per le quali non sussiste alcun margine di apprezzamento per il Consiglio di
 Stato in quanto la legge fissa esplicitamente i parametri di calcolo che le determinano;
@@ -395,9 +395,9 @@ Il controllo della gestione finanziaria è costituito dal controllo interno e da
 
 Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
 Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-30 Art. introdotto dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-28
+31 Art. introdotto dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
 29
+30
 
 6
 
@@ -412,7 +412,7 @@ amministrativi.
 3Il controllo interno presuppone il monitoraggio della realizzazione degli obiettivi e un approccio
 orientato ai rischi dei relativi processi.
 Revisione interna
-Art. 2131 1Il controllo interno dei processi amministrativi e finanziari è verificato, di regola a
+Art. 2132 1Il controllo interno dei processi amministrativi e finanziari è verificato, di regola a
 posteriori, dalla revisione interna.
 2…
 3La revisione interna è l’attività di verifica indipendente e obiettiva per valutare e migliorare la
@@ -433,7 +433,7 @@ controllo interno.
 processi finanziari dei singoli servizi.
 3Il Controllo cantonale delle finanze è responsabile dell’attività di revisione interna.
 Processi
-Art. 22a32 L’implementazione o la modifica di processi amministrativi, finanziari e informatici tiene
+Art. 22a33 L’implementazione o la modifica di processi amministrativi, finanziari e informatici tiene
 conto delle normative legali, nonché delle esigenze in materia di controllo interno e di revisione
 interna.
 Sezione 2
@@ -458,8 +458,8 @@ b) dell’applicazione dei principi della parsimonia, dell’economicità, della
 compensazione dei vantaggi e segnatamente:
 1. per le entrate:
 
-31
 32
+33
 
 Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
 Art. introdotto dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
@@ -490,11 +490,11 @@ Art. 26
 Il controllo contabile consiste nella verifica:
 a) dell’esattezza dell’indicazione della voce contabile alla quale l’entrata rispettivamente l’uscita è
 attribuibile; dell’assenza di doppio pagamento e della presa in considerazione degli acconti;
-b) per le uscite: dell’effettiva disponibilità del credito a preventivo o a piano finanziario;33
+b) per le uscite: dell’effettiva disponibilità del credito a preventivo o a piano finanziario;34
 c) per le entrate: se l’incasso corrisponde ai termini e alle condizioni stabilite nella pretesa.
 VI. Competenze particolari
 Responsabilità fatturazione e incassi
-Art. 2734 1I Dipartimenti e i servizi loro subordinati sono responsabili della fatturazione e
+Art. 2735 1I Dipartimenti e i servizi loro subordinati sono responsabili della fatturazione e
 dell’incasso:
 a) degli importi risultanti dalle decisioni di loro competenza o dalle decisioni da loro proposte in
 prima istanza;
@@ -505,7 +505,7 @@ loro applicate.
 3La Sezione delle finanze è competente per emanare direttive ai servizi dello Stato per quanto
 attiene le modalità di fatturazione, incasso e restituzioni.
 Incasso elettronico
-Art. 27a35 1Per incasso elettronico si intende la ricezione di somme provenienti da pagamenti
+Art. 27a36 1Per incasso elettronico si intende la ricezione di somme provenienti da pagamenti
 eseguiti con mezzi elettronici attraverso Internet.
 2L’incasso elettronico è effettuato tramite l’apposita piattaforma gestita dalla Sezione delle finanze.
 3La piattaforma raccoglie dagli utenti nome, cognome, ragione sociale, indirizzo, numero di telefono,
@@ -529,9 +529,9 @@ c) dispongono l’esecuzione tempestiva del pagamento tramite la Sezione delle f
 Responsabilità degli inventari
 Lett. modificata dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
 Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-35 Art. introdotto dal R 29.9.2016; in vigore dal 4.10.2016 - BU 2016, 414.
-33
+36 Art. introdotto dal R 29.9.2016; in vigore dal 4.10.2016 - BU 2016, 414.
 34
+35
 
 8
 
@@ -546,16 +546,16 @@ telecomunicazione per i quali la responsabilità non è delegata ad altri serviz
 d) l’Ufficio automezzi e macchine dello Stato per gli autoveicoli, ad eccezione di quelli del Corpo
 di Polizia;
 e) il Corpo di Polizia per il materiale ed i veicoli ad esso affidati;
-f) …;36
+f) …;37
 g) tutti gli altri servizi che non dipendono dai servizi centrali per gli acquisti di beni mobili.
 2Gli istituti, le aziende e gli altri servizi sono responsabili dei beni in loro possesso.
 3Ogni servizio competente è tenuto a definire delle specifiche direttive sulla tenuta degli inventari
 che dovranno essere approvate dalla Sezione delle finanze.
 4La Sezione delle finanze è competente per definire la soglia di materialità per l’attivazione a bilancio
-degli inventari gestiti localmente ai sensi dell’art. 5 cpv. 2.37
+degli inventari gestiti localmente ai sensi dell’art. 5 cpv. 2.38
 
-Conservazione dei documenti contabili38
-Art. 3039 1Le unità amministrative, previa riproduzione da parte della Sezione delle finanze,
+Conservazione dei documenti contabili39
+Art. 3040 1Le unità amministrative, previa riproduzione da parte della Sezione delle finanze,
 devono conservare i documenti contabili in modo sistematico e sicuro per almeno 3 anni. Tali
 documenti devono essere originali qualora l’originalità esplichi effetti giuridici a seguito di norme
 legislative o esecutive.
@@ -577,7 +577,7 @@ sproporzionate al loro valore economico, storico o culturale sono rifiutate.
 2Le proposte dei terzi devono essere verificate dall’istanza competente a preavvisare l’acquisto a
 titolo oneroso dell’oggetto della liberalità.
 Abbandono amministrativo dei crediti
-Art. 3240 1L’abbandono amministrativo di un credito, e la conseguente contabilizzazione
+Art. 3241 1L’abbandono amministrativo di un credito, e la conseguente contabilizzazione
 dell’importo a perdita, è di regola attestato dall’esito di una procedura esecutiva.
 2La Sezione delle finanze è competente per decidere l’abbandono amministrativo dei crediti sino ad
 un importo massimo di fr. 4’000.– per singolo caso.
@@ -593,17 +593,17 @@ qualora il debitore sia nuovamente reperibile o solvibile.
 
 Lett. abrogata dal R 28.2.2018; in vigore dal 2.3.2018 - BU 2018, 85.
 Cpv. introdotto dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-38 Nota marginale modificata dal R 29.9.2016; in vigore dal 4.10.2016 - BU 2016, 414.
-39 Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
+39 Nota marginale modificata dal R 29.9.2016; in vigore dal 4.10.2016 - BU 2016, 414.
 40 Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-36
+41 Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
 37
+38
 
 9
 
 600.110
 Condono dei crediti
-Art. 32a41 1Al debitore caduto nel bisogno, per il quale il pagamento di quanto dovuto sarebbe
+Art. 32a42 1Al debitore caduto nel bisogno, per il quale il pagamento di quanto dovuto sarebbe
 oltremodo gravoso e al quale è stato concesso un condono per imposte da parte della Divisione
 delle contribuzioni, per il tramite dell’Ufficio esazione e condoni, può essere condonato il proprio
 debito nella medesima proporzione.
@@ -630,20 +630,20 @@ in modo ingiustificato.
 VII. Disposizioni abrogative e finali
 Art. 33
 
-…42
+…43
 
 Abrogazioni
 1È abrogato il regolamento di applicazione della legge sulla gestione finanziaria dello
 Art. 34
 Stato del 26 giugno 1990.
 2Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra
-immediatamente in vigore.43
+immediatamente in vigore.44
 Pubblicato nel BU 2005, 1.
 
 Art. introdotto dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
 Art. abrogato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-43 Entrata in vigore: 4 gennaio 2005 - BU 2005, 1.
-41
+44 Entrata in vigore: 4 gennaio 2005 - BU 2005, 1.
 42
+43
 
 10
