@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2023-07-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20230729/fr/xml/fedlex-data-admin-ch-eli-cc-2015-845-20230729-fr-xml-2.xml"
+version: "2023-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20230826/fr/xml/fedlex-data-admin-ch-eli-cc-2015-845-20230826-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>réglant les échanges d’importation, de transit et d’e
 
 (OITE-PT-DFI)
 
-du 18 novembre 2015 (État le 29 juillet 2023)
+du 18 novembre 2015 (État le 26 août 2023)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -137,7 +137,7 @@ Annexe 1
 | 52. … |  |
 | 53. Règlement (CE) n<sup>o</sup> 1252/2008 | Règlement n<sup>o</sup> 1252/2008 de la Commission du 12 décembre 2008 dérogeant au règlement (CE) n<sup>o</sup> 1251/2008 et suspendant les importations dans la Communauté de lots de certains animaux d’aquaculture en provenance de Malaisie, version du JO L 337 du 16.12.2008, p. 76 |
 | 54. … |  |
-| 55. Règlement (CE) n<sup>o</sup> 1069/2009 | Règlement (CE) n<sup>o</sup> 1069/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles sanitaires applicables <br>aux sous-produits animaux et produits dérivés non destinés à la consommation humaine et abrogeant le règlement (CE) n<sup>o</sup> 1774/2002 (règlement relatif aux sous-produits animaux) JO L 300 <br>du 14.11.2009, p. 1; modifié en dernier lieu par le règlement (UE) 2019/1009, JO L 170 du 25.6.2019, p. 1 |
+| 55. Règlement (CE) n<sup>o</sup> 1069/2009 | Règlement (CE) n<sup>o</sup> 1069/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles sanitaires applicables aux sous-produits animaux et produits dérivés non destinés à la consommation humaine et abrogeant le règlement (CE) n<sup>o</sup> 1774/2002 (règlement relatif aux sous-produits animaux) JO L 300 du 14.11.2009, p. 1; modifié en dernier lieu par le règlement délégué (UE) 2023/1605, JO L 198 du 8.8.2023, p. 1 |
 | 56. à 60. … |  |
 | 61. Décision 2010/381/UE | Décision 2010/381/UE de la Commission du 8 juillet 2010 relative à des mesures d’urgence applicables aux lots de produits de l’aquaculture importés d’Inde et destinés à la consommation humaine, JO L 174 du 9.7.2010, p. 51; modifiée en dernier lieu par la décision d’exécution (UE) 2016/1774, JO L 271 du 6.10.2016, p. 7 |
 | 62. et 63. … |  |
@@ -163,7 +163,7 @@ Annexe 1
 | 100. Règlement <br>d’exécution (UE) 2020/2236 | Règlement d’exécution (UE) 2020/2236 de la Commission du 16 décembre 2020 portant modalités d’application des règlements (UE) 2016/429 et (UE) 2017/625 du Parlement européen et du Conseil en ce qui concerne les modèles de certificat zoosanitaire pour l’entrée dans l’Union et les mouvements au sein de l’Union d’envois d’animaux aquatiques et de certains produits d’origine animale issus d’animaux aquatiques, ainsi qu’en ce qui concerne la certification officielle relative à ces certificats, et abrogeant le règlement (CE) n<sup>o</sup> 1251/2008, JO L 442 du 30.12.2020, p. 410; modifié en dernier lieu par le règlement d’exécution (UE) 2023/516, JO L 71 du 9.3.2023, p. 27 |
 | 101. … |  |
 | 102. Règlement <br>d’exécution (UE) 2021/403 | Règlement d’exécution (UE) 2021/403 de la Commission du 24 mars 2021 portant modalités d’application des règlements (UE) 2016/429 et (UE) 2017/625 du Parlement européen et du Conseil en ce qui concerne les modèles de certificat zoosanitaire et les modèles de certificat zoosanitaire/officiel pour l’entrée dans l’Union et les mouvements entre les États membres d’envois de certaines catégories d’animaux terrestres et de leurs produits germinaux, ainsi qu’en ce qui concerne la certification officielle relative à ces certificats, et abrogeant la décision 2010/470/UE, JO L 113 du 31.3.2021, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2023/308, JO L 40 du 10.2.2023, p. 1 |
-| 103. Règlement d’exécution (UE) 2021/404 | Règlement d’exécution (UE) 2021/404 de la Commission du 24 mars 2021 établissant les listes des pays tiers, territoires et zones de pays tiers et territoires en provenance desquels l’entrée dans l’Union d’animaux, de produits germinaux et de produits d’origine animale est autorisée conformément au règlement (UE) 2016/429 du Parlement européen et du Conseil, JO L 114 du 31.3.2021, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2023/1466, JO L 180 du 17.7.2023, p. 28 |
+| 103. Règlement d’exécution (UE) 2021/404 | Règlement d’exécution (UE) 2021/404 de la Commission du 24 mars 2021 établissant les listes des pays tiers, territoires et zones de pays tiers et territoires en provenance desquels l’entrée dans l’Union d’animaux, de produits germinaux et de produits d’origine animale est autorisée conformément au règlement (UE) 2016/429 du Parlement européen et du Conseil, JO L 114 du 31.3.2021, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2023/1644, JO L 206 du 21.8.2023, p. 64 |
 | 104. Règlement <br>d’exécution (UE) 2021/405 | Règlement d’exécution (UE) 2021/405 de la Commission du 24 mars 2021 établissant les listes des pays tiers ou régions de pays tiers en provenance desquels l’entrée dans l’Union de certains animaux et biens destinés à la consommation humaine est autorisée conformément au règlement (UE) 2017/625 du Parlement européen et du Conseil, JO L 114 du 31.3.2021, p. 118; modifié en dernier lieu par le règlement d’exécution (UE) 2023/514, JO L 71 du 9.3.2023, p. 11 |
 | 105. … |  |
 | 106. Règlement<br>d’exécution<br>(UE) 2021/1938 | Règlement d’exécution (UE) 2021/1938 de la Commission du 9 novembre 2021 établissant le modèle de document d’identification relatif aux mouvements non commerciaux d’oiseaux de compagnie depuis un territoire ou un pays tiers à destination d’un État membre et abrogeant la décision 2007/25/CE, version du JO L 396 du 10.11.2021, p. 47 |

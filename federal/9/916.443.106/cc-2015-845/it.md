@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2023-07-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20230729/it/xml/fedlex-data-admin-ch-eli-cc-2015-845-20230729-it-xml-2.xml"
+version: "2023-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20230826/it/xml/fedlex-data-admin-ch-eli-cc-2015-845-20230826-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>concernente l’importazione, il transito e l’esportazion
 
 (OITE-PT-DFI)
 
-del 18 novembre 2015 (Stato 29 luglio 2023)
+del 18 novembre 2015 (Stato 26 agosto 2023)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -137,7 +137,7 @@ Allegato 1
 | [tab]52. ... |  |
 | 53. Regolamento (CE) n. 1252/2008 | Regolamento (CE) n. 1252/2008 della Commissione, del 12 dicembre 2008, che deroga al regolamento (CE) n. 1251/2008 e sospende le importazioni dalla Malaysia nella Comunità delle partite di alcuni animali d’acquacoltura, versione della GU L 337 del 16.12.2008, pag. 76. |
 | [tab]54. ... |  |
-| 55. Regolamento (CE) n. 1069/2009 | Regolamento (CE) n. 1069/2009 del Parlamento europeo e del <br>Consiglio, del 21 ottobre 2009, recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti derivati non destinati al consumo umano e che abroga il regolamento (CE) n. 1774/2002 (regolamento sui sottoprodotti di origine animale), GU L 300 del 14.11.2009, pag. 1; modificato da ultimo dal regolamento (UE) 2019/1009, GU L 170 del 25.6.2019, pag. 1. |
+| 55. Regolamento (CE) n. 1069/2009 | Regolamento (CE) n. 1069/2009 del Parlamento europeo e del Consiglio, del 21 ottobre 2009, recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti derivati non destinati al consumo umano e che abroga il regolamento (CE) n. 1774/2002 (regolamento sui sottoprodotti di origine animale), GU L 300 del 14.11.2009, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2023/1605, GU L 198 dell’8.8.2023, pag. 1. |
 | [tab]56. a 60. ... |  |
 | 61. Decisione 2010/381/UE | Decisione 2010/381/UE della Commissione, dell’8 luglio 2010, relativa a misure urgenti da applicare alle partite di prodotti dell’acquicoltura importati dall’India e destinati al consumo umano, GU L 174 del 9.7.2010, pag. 51; modificata da ultimo dalla decisione di esecuzione (UE) 2016/1774, GU L 271 del 6.10.2016, pag. 7. |
 | [tab]62. e 63. ... |  |
@@ -163,7 +163,7 @@ Allegato 1
 | 100. Regolamento di esecuzione <br>(UE) 2020/2236 | Regolamento di esecuzione (UE) 2020/2236 della Commissione, del 16 dicembre 2020, recante modalità di applicazione dei regolamenti (UE) 2016/429 e (UE) 2017/625 del Parlamento europeo e del Consiglio per quanto riguarda i modelli di certificati sanitari per l’ingresso nell’Unione e i movimenti all’interno dell’Unione di partite di animali acquatici e di determinati prodotti di origine animale ottenuti da animali acquatici nonché la certificazione ufficiale relativa a tali certificati e che abroga il regolamento (CE) n. 1251/2008, GU L 442 del 30.12.2020, pag. 410; modificato da ultimo dal regolamento di esecuzione (UE) 2023/516, GU L 71 del 9.3.2023, pag. 27. |
 | [tab]101. ... |  |
 | 102. Regolamento di esecuzione (UE) 2021/403 | Regolamento di esecuzione (UE) 2021/403 della Commissione, del 24 marzo 2021, recante modalità di applicazione dei regolamenti (UE) 2016/429 e (UE) 2017/625 del Parlamento europeo e del Consiglio per quanto riguarda i modelli di certificati sanitari e i modelli di certificati sanitari/ufficiali per l’ingresso nell’Unione e i movimenti tra Stati membri di partite di determinate categorie di animali terrestri e del relativo materiale germinale nonché la certificazione ufficiale relativa a tali certificati e che abroga la decisione 2010/470/UE, GU L 113 del 31.3.2021, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2023/308, GU L 40 del 10.2.2023, pag. 1. |
-| 103. Regolamento di esecuzione (UE) 2021/404 | Regolamento di esecuzione (UE) 2021/404 della Commissione, del 24 marzo 2021, che stabilisce gli elenchi di paesi terzi, territori o loro zone da cui è autorizzato l’ingresso nell’Unione di animali, materiale germinale e prodotti di origine animale conformemente al regolamento (UE) 2016/429 del Parlamento europeo e del Consiglio, GU L 114 del 31.3.2021, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2023/1466, GU L 180 del 17.7.2023, pag. 28. |
+| 103. Regolamento di esecuzione (UE) 2021/404 | Regolamento di esecuzione (UE) 2021/404 della Commissione, del 24 marzo 2021, che stabilisce gli elenchi di paesi terzi, territori o loro zone da cui è autorizzato l’ingresso nell’Unione di animali, materiale germinale e prodotti di origine animale conformemente al regolamento (UE) 2016/429 del Parlamento europeo e del Consiglio, GU L 114 del 31.3.2021, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2023/1644, GU L 206 del 21.8.2023, pag. 64. |
 | 104. Regolamento di esecuzione (UE) 2021/405 | Regolamento di esecuzione (UE) 2021/405 della Commissione, del 24 marzo 2021, che istituisce gli elenchi dei paesi terzi o loro regioni da cui è autorizzato l’ingresso nell’Unione di determinati animali e merci destinati al consumo umano in conformità al regolamento (UE) 2017/625 del Parlamento europeo e del Consiglio, GU L 114 del 31.3.2021, pag. 118; modificato da ultimo dal regolamento di esecuzione (UE) 2023/514, GU L 71 del 9.3.2023, pag. 11. |
 | [tab]105. ... |  |
 | 106. Regolamento di<br>esecuzione (UE)<br>2021/1938 | Decisione di esecuzione (UE) 2021/1938 della Commissione del 9 novembre 2021 che stabilisce il modello di documento di identificazione per i movimenti a carattere non commerciale di uccelli da compagnia verso uno Stato membro da un territorio o un paese terzo e che abroga la decisione 2007/25/CE, versione della GU L 396 del 10.11.2021, pag. 47. |
