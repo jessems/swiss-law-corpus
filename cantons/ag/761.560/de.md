@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "761.560"
 title: "Dekret über den Schutz des Klingnauer Stausees und seiner Umgebung"
 lang: "de"
-version: "1989-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/761.560/versions/833/show_as_json"
+version: "2023-08-28"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/761.560/versions/3331/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/756"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dekret<br>über den Schutz des Klingnauer Stausees und seiner Umgebung
 
-Vom 17.05.1988 (Stand 01.07.1989)
+Vom 17.05.1988 (Stand 28.08.2023)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -46,6 +46,8 @@ beschliesst:
 <sup>1</sup> Soweit in den folgenden Vorschriften nichts anderes bestimmt wird, sind in allen Zonen Bauten und Anlagen, einschliesslich Terrainveränderungen wie Ablagerungen und Auffüllungen, das Aufstellen von Wohnwagen, Zelten, Mobilheimen und dergleichen sowie organisierte Anlässe, die den Gemeingebrauch übersteigen, untersagt.
 
 <sup>2</sup> Bestehende Bauten und Anlagen, die den Vorschriften dieses Dekretes widersprechen, dürfen nur unterhalten und zeitgemäss erneuert werden.
+
+<sup>3</sup> Im Interesse des Zwecks gemäss § 1 können Bauten und Anlagen, wie zum Beispiel für ökologischen Ausgleich, Erholungslenkung und Renaturierung, bewilligt werden. \*
 
 ###### § 5 Wasservogelschutz
 
@@ -131,19 +133,23 @@ Bd. 13 S. 33
 
 # Anhänge
 
-- [Anhang 1: Schutzplan](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/310)
+- [Anhang 1: Schutzplan](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/37013)
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 17.05.1988 | 01.07.1989 | Erlass | Erstfassung | Bd. 13 S. 33 |
+| 13.06.2023 | 28.08.2023 | § 4 Abs. 3 | eingefügt | 2023/07-02 |
+| 13.06.2023 | 28.08.2023 | Anhang 1 | Inhalt geändert | 2023/07-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 17.05.1988 | 01.07.1989 | Erstfassung | Bd. 13 S. 33 |
+| § 4 Abs. 3 | 13.06.2023 | 28.08.2023 | eingefügt | 2023/07-02 |
+| Anhang 1 | 13.06.2023 | 28.08.2023 | Inhalt geändert | 2023/07-02 |
 
 [^1]: SR 700
 [^2]: SR 451
