@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.140"
 title: "Grossratsbeschluss über den kantonalen Richtplan"
 lang: "de"
-version: "2023-06-30"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.140/versions/3312/show_as_json"
+version: "2023-08-28"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.140/versions/3335/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1544"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Grossratsbeschluss über den kantonalen Richtplan
 
-Vom 20.09.2011 (Stand 30.06.2023)
+Vom 20.09.2011 (Stand 28.08.2023)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -64,7 +64,7 @@ Veröffentlichung: 16. Dezember 2011
 # Anhänge
 
 - [Anhang 01: Richtplan-Änderungen](#)
-- [Anhang 1: Anpassungen des kantonalen Richtplans](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/36657)
+- [Anhang 1: Anpassungen des kantonalen Richtplans](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/37015)
 
 # Änderungstabelle - Nach Beschluss
 
@@ -119,6 +119,7 @@ Veröffentlichung: 16. Dezember 2011
 | 08.11.2022 | 31.12.2022 | Anhang 1 | Inhalt geändert | 2022/18-15 |
 | 06.12.2022 | 27.02.2023 | Anhang 1 | Inhalt geändert | 2023/03-03 |
 | 25.04.2023 | 30.06.2023 | Anhang 1 | Inhalt geändert | 2023/05-02 |
+| 27.06.2023 | 28.08.2023 | Anhang 1 | Inhalt geändert | 2023/07-05 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -173,5 +174,6 @@ Veröffentlichung: 16. Dezember 2011
 | Anhang 1 | 08.11.2022 | 31.12.2022 | Inhalt geändert | 2022/18-15 |
 | Anhang 1 | 06.12.2022 | 27.02.2023 | Inhalt geändert | 2023/03-03 |
 | Anhang 1 | 25.04.2023 | 30.06.2023 | Inhalt geändert | 2023/05-02 |
+| Anhang 1 | 27.06.2023 | 28.08.2023 | Inhalt geändert | 2023/07-05 |
 
 [^1]: SAR 713.100
