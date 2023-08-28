@@ -4,8 +4,8 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Seearbeitsübereinkommen, 2006 vom 23. Februar 2006 (mit Regeln und Code sowie Anhängen)"
 lang: "de"
-version: "2020-12-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20201226/de/xml/fedlex-data-admin-ch-eli-cc-2013-530-20201226-de-xml.xml"
+version: "2023-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20230829/de/xml/fedlex-data-admin-ch-eli-cc-2013-530-20230829-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 21. Februar 2011
 
 Für die Schweiz in Kraft getreten am 20. August 2013
 
-(Stand am 26. Dezember 2020)
+(Stand am 29. August 2023)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation (IAO)
 
@@ -374,7 +374,7 @@ Soweit sich ein Seearbeitszeugnis auf Angelegenheiten bezieht, die durch eine Ä
 
 Der französische und englische Wortlaut dieses Übereinkommens sind in gleicher Weise verbindlich.
 
-# Erläuternde Anmerkungen zu den Regeln und dem Code<br>des Seearbeitsübereinkommen
+# Erläuternde Anmerkungen zu den Regeln und dem Code <br>des Seearbeitsübereinkommen
 
 1. Diese erläuternden Anmerkungen, die nicht Bestandteil des Seearbeitsübereinkommens sind, sollen als allgemeine Anleitung zu dem Übereinkommen dienen.
 
@@ -388,7 +388,7 @@ Der französische und englische Wortlaut dieses Übereinkommens sind in gleicher
 
 - *Titel 1:* *Mindestanforderungen für die Arbeit von Seeleuten auf Schiffen*
 - *Titel 2:* *Beschäftigungsbedingungen*
-- *Titel 3:* *Unterkünfte, Freizeiteinrichtungen, Verpflegung einschliesslich**<br>* *Bedienung*
+- *Titel 3:* *Unterkünfte, Freizeiteinrichtungen, Verpflegung einschliesslich* *<br>* *Bedienung*
 - *Titel 4:* *Gesundheitsschutz, medizinische Betreuung, soziale Betreuung und Gewährleistung der sozialen Sicherheit*
 - *Titel 5:* *Erfüllung und Durchsetzung*
 
@@ -2926,7 +2926,7 @@ Die ärztlichen Zeugnisse werden vom zuständigen Offizier streng vertraulich ge
 
 Bei Zweifel an der Tauglichkeit des Betreffenden für eine bestimmte Aufgabe/für bestimmte Aufgaben konsultiert der zuständige Offizier den Hausarzt des Betreffenden oder einen anderen qualifizierten Arzt und verzeichnet eine Zusammenfassung dessen Schlussfolgerungen sowie dessen Namen, dessen Telefonnummer und das Datum der Konsultation.
 
-Geltungsbereich am 23. April 2020
+Geltungsbereich am 29. August 2023
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -2943,11 +2943,11 @@ Geltungsbereich am 23. April 2020
 | Belize | 8. Juli | 2014 | 8. Juli | 2015 |
 | Benin | 13. Juni | 2011 | 20. August | 2013 |
 | Bosnien und Herzegowina | 18. Januar | 2010 | 20. August | 2013 |
+| Brasilien | 7. Mai | 2020 | 7. Mai | 2021 |
 | Bulgarien | 12. Januar | 2010 | 20. August | 2013 |
 | Chile | 22. Februar | 2018 | 22. Februar | 2019 |
 | China | 12. November | 2015 | 12. November | 2016 |
 | Hongkong | 6. August | 2018 | 20. Dezember | 2018 |
-| Cook-Inseln | 18. Dezember | 2019 | 18. Dezember | 2020 |
 | Dänemark | 23. Juni | 2011 | 20. August | 2013 |
 | Färöer | 9. Juli | 2013 | 9. Juli | 2014 |
 | Deutschland | 16. August | 2013 | 16. August | 2014 |
@@ -2964,6 +2964,7 @@ Geltungsbereich am 23. April 2020
 | Honduras | 6. Juni | 2016 | 6. Juni | 2017 |
 | Indien | 9. Oktober | 2015 | 9. Oktober | 2016 |
 | Indonesien | 12. Juni | 2017 | 12. Juni | 2018 |
+| Irak | 22. März | 2023 | 22. März | 2024 |
 | Iran | 11. Juni | 2014 | 11. Juni | 2015 |
 | Irland | 21. Juli | 2014 | 21. Juli | 2015 |
 | Island | 4. April | 2019 | 4. April | 2020 |
@@ -2983,6 +2984,7 @@ Geltungsbereich am 23. April 2020
 | Liberia | 7. Juni | 2006 | 20. August | 2013 |
 | Litauen | 20. August | 2013 | 20. August | 2014 |
 | Luxemburg | 20. September | 2011 | 20. August | 2013 |
+| Madagaskar | 15. Juni | 2023 | 15. Juni | 2024 |
 | Malaysia | 20. August | 2013 | 20. August | 2014 |
 | Malediven | 7. Oktober | 2014 | 7. Oktober | 2015 |
 | Malta | 22. Januar | 2013 | 22. Januar | 2014 |
@@ -2991,13 +2993,16 @@ Geltungsbereich am 23. April 2020
 | Mauritius | 30. Mai | 2014 | 30. Mai | 2015 |
 | Mongolei | 1. September | 2015 | 1. September | 2016 |
 | Montenegro | 3. Februar | 2015 | 3. Februar | 2016 |
+| Mosambik | 25. Mai | 2021 B | 25. Mai | 2022 |
 | Myanmar | 25. Mai | 2016 | 25. Mai | 2017 |
 | Neuseeland <sup>a</sup> | 9. März | 2016 | 9. März | 2017 |
+| Cook-Inseln | 18. Dezember | 2019 | 18. Dezember | 2020 |
 | Nicaragua | 20. Dezember | 2013 | 20. Dezember | 2014 |
 | Niederlande | 13. Dezember | 2011 | 20. August | 2013 |
 | Curaçao | 14. April | 2015 | 14. April | 2015 |
 | Nigeria | 18. Juni | 2013 | 18. Juni | 2014 |
 | Norwegen | 10. Februar | 2009 | 20. August | 2013 |
+| Oman | 29. März | 2022 | 29. März | 2023 |
 | Palau | 29. Mai | 2012 | 20. August | 2013 |
 | Panama | 6. Februar | 2009 | 20. August | 2013 |
 | Philippinen | 20. August | 2012 | 20. August | 2013 |
@@ -3006,11 +3011,13 @@ Geltungsbereich am 23. April 2020
 | Rumänien | 24. November | 2015 | 24. November | 2016 |
 | Russland | 20. August | 2012 | 20. August | 2013 |
 | Samoa | 21. November | 2013 | 21. November | 2014 |
+| San Marino | 30. März | 2022 | 30. März | 2023 |
 | Schweden | 12. Juni | 2012 | 20. August | 2013 |
 | Schweiz | 21. Februar | 2011 | 20. August | 2013 |
 | Senegal | 19. September | 2019 | 19. September | 2020 |
 | Serbien | 15. März | 2013 | 15. März | 2014 |
 | Seychellen | 7. Januar | 2014 | 7. Januar | 2015 |
+| Sierra Leone | 29. März | 2022 | 29. März | 2023 |
 | Singapur | 15. Juni | 2011 | 20. August | 2013 |
 | Slowakei | 17. Mai | 2018 | 17. Mai | 2019 |
 | Slowenien | 15. April | 2016 | 15. April | 2017 |
@@ -3020,6 +3027,7 @@ Geltungsbereich am 23. April 2020
 | St. Vincent und die Grenadinen | 9. November | 2010 | 20. August | 2013 |
 | Südafrika | 20. Juni | 2013 | 20. Juni | 2014 |
 | Sudan | 4. Oktober | 2019 | 4. Oktober | 2020 |
+| Syrien | 6. April | 2023 | 6. April | 2024 |
 | Tansania | 3. April | 2019 | 3. April | 2020 |
 | Thailand | 7. Juni | 2016 | 7. Juni | 2017 |
 | Togo | 14. März | 2012 | 20. August | 2013 |
