@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.15"
 title: "Règlement sur les émoluments et frais des services de police"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218505/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231788/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31613"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE F 1 05.15: Règlement sur les émoluments et frais des services de police (
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 29 août 2023
 
 Règlement sur les émoluments et
 frais des services de police
@@ -34,25 +34,32 @@ Généralités
 
 Art. 1
 Principes
-1 En conformité avec les articles 1 à 6 du règlement sur les émoluments de l'administration cantonale, du 15
+1
+En conformité avec les articles 1 à 6 du règlement sur les émoluments de l'administration cantonale, du 15
 septembre 1975, la police, soit pour elle la direction des finances, peut percevoir pour l'exercice de ses activités
 le remboursement des frais et les émoluments prévus dans le présent règlement, sous réserve des dispositions
 spéciales découlant notamment de l'application du droit fédéral ou concordataire.
-2 Les frais et émoluments liés aux interventions et prestations des services de police peuvent être mis à la
+2
+Les frais et émoluments liés aux interventions et prestations des services de police peuvent être mis à la
 charge des personnes qui les ont provoquées ou sollicitées.
-3 Lorsque les frais et émoluments liés aux interventions et prestations des services de police ne peuvent être
+3
+Lorsque les frais et émoluments liés aux interventions et prestations des services de police ne peuvent être
 encaissés auprès de la personne morale qui les a provoquées, ils sont facturés aux représentants de celle-ci.
 Art. 2
 Intervention d'une entreprise tierce
-1 En cas d'intervention ou de prestations, sur ordre de la police, d'une entreprise tierce, celle-ci adresse
+1
+En cas d'intervention ou de prestations, sur ordre de la police, d'une entreprise tierce, celle-ci adresse
 directement sa facture aux personnes qui les ont provoquées ou qui en bénéficient, ou aux représentants de
 celles-ci selon l'article 1, alinéa 3.
-2 Les frais d'enlèvement de véhicules ordonnés par la police et exécutés par des dépanneurs privés sont
+2
+Les frais d'enlèvement de véhicules ordonnés par la police et exécutés par des dépanneurs privés sont
 facturés conformément au tarif annexé au présent règlement.
 Art. 3
 Frais au profit d'un tiers
-1 Les frais réglés par la police au profit d'un tiers sont facturés à celui-ci, sauf circonstances particulières.
-2 Les frais réglés par la police à raison de dégâts causés de manière fautive par un tiers sont facturés à celuici, sauf circonstances particulières.
+1
+Les frais réglés par la police au profit d'un tiers sont facturés à celui-ci, sauf circonstances particulières.
+2
+Les frais réglés par la police à raison de dégâts causés de manière fautive par un tiers sont facturés à celuici, sauf circonstances particulières.
 Art. 4
 Dommages causés à la police ou au personnel de la police
 Les frais résultant de dégâts causés fautivement aux installations et équipements de la police ou à des biens
@@ -61,20 +68,19 @@ représentants de celles-ci, selon l'article 1, alinéa 3, en sus des émolument
 suivants.
 Art. 5
 Heures et fractions d'heure
-1 Lorsqu'un tarif horaire est prévu pour une intervention ou une prestation, toute fraction de la première heure
+1
+Lorsqu'un tarif horaire est prévu pour une intervention ou une prestation, toute fraction de la première heure
 est comptée pour une heure entière.
-2 Au-delà d'une heure, les fractions d'heures inférieures à la demi-heure ne sont pas comptées. Elles le sont
+2
+Au-delà d'une heure, les fractions d'heures inférieures à la demi-heure ne sont pas comptées. Elles le sont
 pour une heure entière dès qu'elles atteignent la demi-heure.
-Art. 5A(1)
-
-Polices municipales
-
-Source SILGENEVE PUBLIC, 1
-
-rsGE F 1 05.15: Règlement sur les émoluments et frais des services de police (REmPol)
+Art. 5A(1) Polices municipales
 Pour toutes les activités de leur compétence en lien avec l'exercice par délégation de l'Etat de pouvoirs d'autorité
 en matière de prescriptions cantonales de police et de prescriptions fédérales, les polices municipales
 appliquent les tarifs prévus aux articles 7 à 13 et 19.
+Source SILGENEVE PUBLIC, 1
+
+rsGE F 1 05.15: Règlement sur les émoluments et frais des services de police (REmPol)
 
 Chapitre II
 
@@ -90,22 +96,25 @@ Les prestations de police judiciaire ne donnent pas lieu à perception d'un émo
 spécialisées mentionnées à l'article 7, selon les tarifs indiqués.
 Art. 7
 Prestations spéciales
-1 La détermination du taux d'alcoolémie dans le cadre d'infractions à la
+1
+La détermination du taux d'alcoolémie dans le cadre d'infractions à la
 circulation routière et lacustre ou fluviale est facturée selon le tarif
 suivant, sans cumul possible :
 a) par éthylomètre :
 200 fr.
 b) par éthylotest :
 100 fr.(1)
-2 Les prestations de police technique et scientifique sont
+2
+Les prestations de police technique et scientifique sont
 facturées selon le tarif suivant :
 a) examen, expertise, croquis, etc., par heure ou
-150 fr.
 fraction d'heure :
+150 fr.
 b) plan annexé à un rapport d'accident de la
 circulation :
 150 fr.
-3 En matière d'investigations informatiques, les prestations sont
+3
+En matière d'investigations informatiques, les prestations sont
 facturées selon le tarif suivant :
 a) supports numériques :
 1° traitement de niveau 1 (triage des supports numériques avant
@@ -148,10 +157,11 @@ dédié et analyse de données, y compris manipulations
 logicielles sur les systèmes d’exploitation) :
 – par appareil :
 1 000 fr.
+c) maliciels / réseaux-serveurs / cyber-attaques :
+
 Source SILGENEVE PUBLIC, 2
 
 rsGE F 1 05.15: Règlement sur les émoluments et frais des services de police (REmPol)
-c) maliciels / réseaux-serveurs / cyber-attaques :
 1° traitement de niveau 1 (analyse du comportement du maliciel,
 lorsque celui-ci a déjà été isolé par un tiers, y compris
 notamment l'analyse de logs de connexion) :
@@ -181,13 +191,13 @@ supports ou enregistreurs vidéo, expertises, etc.) :
 1 500 fr.
 e) Internet (identification IP, OSINT, etc.) :
 1° enquêtes de niveau 1 (identification d’adresses IP,
-200 fr.
 analyses d’en-têtes techniques, etc.) :
+200 fr.
 2° enquêtes de niveau 2 (OSINT : recherche et
 traitement d'informations disponibles en open
 source, élaboration et déploiement de pièges,
-800 fr.
 etc.) :
+800 fr.
 f) investigations complexes :
 Les analyses complexes, exceptionnelles ou nécessitant
 l'acquisition de matériel spécifique ou l'intervention de tiers
@@ -200,18 +210,19 @@ conduire à la destruction des données et/ou de la machine, sont
 facturées au prix coûtant. Dans ces cas, l'aval préalable de la
 direction de la procédure est requis, sur la base du coût effectif
 estimé.(1)
-4 Les prestations de police technique et scientifique
+4
+Les prestations de police technique et scientifique
 subaquatique et les autres travaux d'expert ou de brigade
 spécialisée sont facturées selon le tarif suivant :
 a) moyens électroniques (robot à faisceaux multiples
 ou autre), par heure ou fraction d'heure :
 200 fr.
 b) plongeur engagé pour des investigations
-250 fr.
 subaquatiques, par heure ou fraction d'heure :
+250 fr.
 c) examen, expertise, croquis, etc., par heure ou
-150 fr.
 fraction d'heure :
+150 fr.
 
 Section 2
 
@@ -222,10 +233,11 @@ Tarif de base
 Le tarif de base applicable aux interventions et prestations des services de la police est le suivant :
 A) par événement, sauf circonstances justifiant l'application de la
 lettre B :
+a) trouble à l'ordre public :
+300 fr.
 Source SILGENEVE PUBLIC, 3
 
 rsGE F 1 05.15: Règlement sur les émoluments et frais des services de police (REmPol)
-a)
 b)
 c)
 d)
@@ -233,7 +245,6 @@ e)
 
 B)
 
-trouble à l'ordre public :
 trouble à la tranquillité publique :
 mise en cellule en vue de dégrisement :
 enlèvement de véhicule gênant :
@@ -272,7 +283,6 @@ transport et de manutention en sus) :
 300 fr.
 300 fr.
 300 fr.
-300 fr.
 150 fr.
 300 fr. à
 1 500 fr.
@@ -300,11 +310,11 @@ Les frais liés aux levées de corps, inhumations et exhumations sont facturés 
 a) levée de corps :
 500 fr.
 b) constat de mise en bière avec apposition de
-200 fr.
 scellés :
-c) laissez-passer pour transport d'un cadavre à
 200 fr.
+c) laissez-passer pour transport d'un cadavre à
 l'étranger :
+200 fr.
 d) laissez-passer pour transport d'un cadavre en
 Suisse :
 150 fr.
@@ -317,8 +327,8 @@ e) exhumation de cadavre en vue de transfert :
 3° en sus, si laissez-passer :
 50 fr.
 f) apposition de scellés sur les urnes destinées à être
-100 fr.
 transportées à l'étranger, avec procès-verbal :
+100 fr.
 g) autres constats, laissez-passer ou prestations :
 200 fr.
 Art. 10
@@ -331,7 +341,6 @@ Documents
 Source SILGENEVE PUBLIC, 4
 
 rsGE F 1 05.15: Règlement sur les émoluments et frais des services de police (REmPol)
-
 Art. 11
 Rapports et autres documents
 Le tarif suivant s'applique à la remise de rapports et autres documents de police :
@@ -352,16 +361,18 @@ photographique gravé sur CD-ROM, par CD-ROM :
 
 Art. 13
 Duplicatas et copies
-1 Le tarif suivant s'applique à la remise de copies de documents :
+1
+Le tarif suivant s'applique à la remise de copies de documents :
 a) émolument de base :
 10 fr.
 b) photocopie noir-blanc, dès la onzième :
 1 fr.
 c) photocopie couleur, dès la troisième :
 5 fr.
-2 Le tarif suivant s'applique à la remise de documents
-10 fr.
+2
+Le tarif suivant s'applique à la remise de documents
 scannés par messagerie électronique, par document :
+10 fr.
 
 Chapitre IV
 
@@ -369,10 +380,12 @@ Réductions et exonérations
 
 Art. 14
 Défaut de ressources suffisantes
-1 Exceptionnellement, d'office ou sur requête de la personne qui démontre qu'elle est dépourvue de ressources
+1
+Exceptionnellement, d'office ou sur requête de la personne qui démontre qu'elle est dépourvue de ressources
 suffisantes et pour autant que la faute de celle-ci soit de peu d'importance, les frais et émoluments en principe
 dus peuvent être remis, partiellement ou totalement.
-2 La requête doit être déposée dans les 30 jours dès notification de la facture relative aux frais et émoluments.
+2
+La requête doit être déposée dans les 30 jours dès notification de la facture relative aux frais et émoluments.
 Art. 15
 Recherche et sauvetage de personnes
 A moins d'un grave non-respect des prescriptions de sécurité ou des règles élémentaires de prudence, les frais
@@ -386,8 +399,8 @@ Les frais et émoluments liés à une manifestation d'utilité publique ou de bi
 partiellement ou totalement.
 Art. 17(3) Compétence
 La police, soit pour elle la direction des finances, statue sur les cas de réductions et exonérations prévus aux
-articles 14, 15 et 15A, le secrétariat général du département de la sécurité, de la population et de la santé(7) sur
-ceux prévus à l'article 16.
+articles 14, 15 et 15A, le secrétariat général du département des institutions et du numérique(8) sur ceux prévus
+à l'article 16.
 
 Chapitre V
 
@@ -403,22 +416,22 @@ automobiles, du 19 juin 1995, et l'ordonnance
 fédérale sur la durée du travail et du repos des
 conducteurs professionnels de véhicules légers
 affectés au transport de personnes et de voitures de
-25 fr.
 tourisme lourdes, du 6 mai 1981 :
+25 fr.
 1° dispense de l’obligation de tenir le livret de
-50 fr.
 travail :
+50 fr.
+2° renouvellement du livret de travail :
+25 fr.
 Source SILGENEVE PUBLIC, 5
 
 rsGE F 1 05.15: Règlement sur les émoluments et frais des services de police (REmPol)
-
 b)
 c)
 d)
 e)
 f)
 
-2° renouvellement du livret de travail :
 établissement d'un certificat de bonne vie et mœurs
 ou d'une attestation spéciale :
 délivrance d'une autorisation de voyage à l'étranger
@@ -431,7 +444,6 @@ occupant (hélicoptère, parachute, montgolfière, tout
 autre type d’aéronef) :
 1° vol :
 
-50 fr.
 40 fr.
 40 fr.
 30 fr.
@@ -452,7 +464,7 @@ délivrance d'une autorisation de vol d'aéronef sans
 occupant :
 1° 1er vol :
 
-25 fr.
+50 fr.
 
 2°
 
@@ -523,16 +535,15 @@ Art. 21
 Clause abrogatoire
 Sont abrogés :
 a) le règlement sur les émoluments et frais des services de police, du 15 décembre 1982;
+b) le règlement concernant l’interdiction d’établir des copies autres que celles qui sont destinées au service,
+du 5 novembre 1997.
 Source SILGENEVE PUBLIC, 6
 
 rsGE F 1 05.15: Règlement sur les émoluments et frais des services de police (REmPol)
-b) le règlement concernant l’interdiction d’établir des copies autres que celles qui sont destinées au service,
-du 5 novembre 1997.
 Art. 22
 Entrée en vigueur
 Le présent règlement entre en vigueur le 1er janvier 2017.
 
-ANNEXE (art. 2, al. 2)
 RSG
 
 Intitulé
@@ -550,6 +561,7 @@ n.t. : 11/a, 17, 18/f
 5. n.t. : rectification selon 7C/1, B 2 05 (17)
 6. n.t. : annexe
 7. n.t. : rectification selon 7C/1, B 2 05 (17)
+8. n.t. : rectification selon 7C/1, B 2 05 (17)
 
 Date
 d'adoption
@@ -575,10 +587,12 @@ vigueur
 14.05.2019
 15.01.2020
 31.08.2021
+29.08.2023
 
 04.09.2018
 14.05.2019
 22.01.2020
 31.08.2021
+29.08.2023
 
 Source SILGENEVE PUBLIC, 7
