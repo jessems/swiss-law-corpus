@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 50.02"
 title: "Règlement d'application de la loi fédérale sur la protection des animaux"
 lang: "fr"
-version: "2023-02-28"
-source: "https://www.lexfind.ch/tolv/226395/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231847/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31474"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE M 3 50.02: Règlement d'application de la loi fédérale sur la protection 
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 28 février 2023
+Dernières modifications au 29 août 2023
 
 Règlement d'application de la loi
 fédérale sur la protection des
@@ -52,10 +52,10 @@ Dispositions générales
 
 Art. 1
 Autorités compétentes
-Le département de la sécurité, de la population et de la santé(9) et le département du territoire(6) sont compétents
-pour l'application de la loi fédérale, de l'ordonnance fédérale et des autres ordonnances du Département fédéral
-de l’intérieur(2) et de l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (5) relatives à la protection
-des animaux, et du présent règlement.
+Le département de la santé et des mobilités(11) et le département du territoire(6) sont compétents pour l'application
+de la loi fédérale, de l'ordonnance fédérale et des autres ordonnances du Département fédéral de l’intérieur (2)
+et de l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (5) relatives à la protection des animaux,
+et du présent règlement.
 Art. 2
 Autorités d'exécution
 Les autorités d'exécution compétentes au sein des autorités compétentes sont les suivantes :
@@ -308,6 +308,7 @@ Modifications :
 8. n.t. : rectification selon 7C/1, B 2 05 (1)
 9. n.t. : rectification selon 7C/1, B 2 05 (1)
 10. n.t. : rectification selon 7C/1, B 2 05 (12)
+11. n.t. : rectification selon 7C/1, B 2 05 (1)
 
 Date
 d'adoption
@@ -342,9 +343,11 @@ vigueur
 14.05.2019
 31.08.2021
 28.02.2023
+29.08.2023
 
 14.05.2019
 31.08.2021
 28.02.2023
+29.08.2023
 
 Source SILGENEVE PUBLIC, 5
