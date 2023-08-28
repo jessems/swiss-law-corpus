@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 45.03"
 title: "Règlement relatif à l'examen pour moniteur canin agréé"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218932/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231846/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31725"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE M 3 45.03: Règlement relatif à l'examen pour moniteur canin agréé (REMC
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 29 août 2023
 
 Règlement relatif à l'examen pour
 moniteur canin agréé
@@ -35,10 +35,10 @@ théoriques et pratiques nécessaires pour enseigner la cynologie aux conducteur
 police et des entreprises de sécurité et pour encadrer les unités cynophiles.
 Art. 2
 Commission d'examen
-1 La commission d'examen (ci-après : la commission), nommée par le département de la sécurité, de la
-population et de la santé(5) (ci-après : département), est composée de 4 membres et 2 suppléants de la brigade
-des chiens, d'un membre et un suppléant du service des armes, explosifs et autorisations (ci-après : service),
-du vétérinaire cantonal et son suppléant.
+1 La commission d'examen (ci-après : la commission), nommée par le département des institutions et du
+numérique(6) (ci-après : département), est composée de 4 membres et 2 suppléants de la brigade des chiens,
+d'un membre et un suppléant du service des armes, explosifs et autorisations (ci-après : service), du vétérinaire
+cantonal et son suppléant.
 2 Elle désigne son président, organise son fonctionnement et se réunit en fonction des besoins.
 3 Elle prépare les directives et les documents d'examens, organise les épreuves et évalue les résultats, qui sont
 rendus le même jour aux candidats.
@@ -119,6 +119,7 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 4. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 5. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+6. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 
 Date
 d'adoption
@@ -135,11 +136,13 @@ vigueur
 04.09.2018
 14.05.2019
 31.08.2021
+29.08.2023
 
 03.09.2012
 15.05.2014
 04.09.2018
 14.05.2019
 31.08.2021
+29.08.2023
 
 Source SILGENEVE PUBLIC, 2
