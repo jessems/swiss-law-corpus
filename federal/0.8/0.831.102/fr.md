@@ -4,8 +4,8 @@ sr: "0.831.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626"
 title: "Convention n<sup>o</sup> 102 du 28 juin 1952 concernant la norme minimum de la sécurité sociale (avec annexe)"
 lang: "fr"
-version: "2019-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626/20190424/fr/xml/fedlex-data-admin-ch-eli-cc-1978-1626_1626_1626-20190424-fr-xml-2.xml"
+version: "2023-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626/20230829/fr/xml/fedlex-data-admin-ch-eli-cc-1978-1626_1626_1626-20230829-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention n<sup>o</sup> 102<br>concernant la norme minimum de la sécurité soc
 
 Adoptée à Genève le 28 juin 1952<br>Approuvée par l’Assemblée fédérale le 23 juin 1977[^1]<br>Instrument de ratification déposé par la Suisse le 18 octobre 1977<br>Entrée en vigueur pour la Suisse le 18 octobre 1978
 
-(Etat le 24 avril 2019)
+(État le 29 août 2023)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
@@ -618,7 +618,7 @@ Tableau (annexe à la Partie XI)
 
 Paiements périodiques aux bénéficiaires‑types
 
-| Partie | Eventualité | Bénéficiaire-type | Pourcentage |
+| Partie | Éventualité | Bénéficiaire-type | Pourcentage |
 |---|---|---|---|
 | III | Maladie | Homme ayant une épouse et 2 enfants | 45 |
 | IV | Chômage | Homme ayant une épouse et 2 enfants | 45 |
@@ -631,7 +631,7 @@ Paiements périodiques aux bénéficiaires‑types
 | IX | Invalidité | Homme ayant une épouse et 2 enfants | 40 |
 | X | Survivants | Veuve ayant 2 enfants | 40 |
 
-# Partie XII Egalité de traitement des résidants non nationaux
+# Partie XII Égalité de traitement des résidants non nationaux
 
 ###### Art. 68
 
@@ -864,9 +864,9 @@ Branche 4. Construction:
 
 40. Construction
 
-Branche 5. Electricité, gaz, eau et services sanitaires:
+Branche 5. Électricité, gaz, eau et services sanitaires:
 
-51. Electricité, gaz et vapeur
+51. Électricité, gaz et vapeur
 
 52. Services des eaux et services sanitaires
 
@@ -902,29 +902,33 @@ Branche 9. Activités mal désignées:
 
 90. Activités mal désignées
 
-Champ d’application le 24 avril 2019
+Champ d’application le 29 août 2023
 
-| Etats parties | Ratification Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 18 janvier | 2006 | 18 janvier | 2007 |
 | Allemagne | 21 février | 1958 | 21 février | 1959 |
 | Autriche | 4 novembre | 1969 | 4 novembre | 1970 |
 | Barbade | 11 juillet | 1972 | 11 juillet | 1973 |
 | Belgique | 26 novembre | 1959 | 26 novembre | 1960 |
+| Bénin | 14 juin | 2019 | 14 juin | 2020 |
 | Bolivie* | 31 janvier | 1977 | 31 janvier | 1978 |
 | Bosnie et Herzégovine | 2 juin | 1993 S | 2 juin | 1993 |
 | Brésil | 15 juin | 2009 | 15 juin | 2010 |
 | Bulgarie | 14 juillet | 2008 | 14 juillet | 2009 |
 | Chypre | 3 septembre | 1991 | 3 septembre | 1992 |
+| Comores | 28 juillet | 2022 | 28 juillet | 2023 |
 | Congo (Kinshasa) | 3 avril | 1987 | 3 avril | 1988 |
 | Costa Rica | 16 mars | 1972 | 16 mars | 1973 |
+| Côte d’Ivoire | 26 avril | 2023 | 26 avril | 2024 |
 | Croatie | 8 octobre | 1991 S | 8 octobre | 1991 |
 | Danemark | 15 août | 1955 | 15 août | 1956 |
-| Equateur | 25 octobre | 1974 | 25 octobre | 1975 |
+| Équateur | 25 octobre | 1974 | 25 octobre | 1975 |
 | Espagne | 29 juin | 1988 | 29 juin | 1989 |
 | France | 14 juin | 1974 | 14 juin | 1975 |
 | Grèce | 16 juin | 1955 | 16 juin | 1956 |
 | Honduras | 1<sup>er</sup> novembre | 2012 | 1<sup>er</sup> novembre | 2013 |
+| Iraq | 22 mars | 2023 | 22 mars | 2024 |
 | Irlande | 17 juin | 1968 | 17 juin | 1969 |
 | Islande | 20 février | 1961 | 20 février | 1962 |
 | Israël | 16 décembre | 1955 | 16 décembre | 1956 |
@@ -934,24 +938,27 @@ Champ d’application le 24 avril 2019
 | Libye | 19 juin | 1975 | 19 juin | 1976 |
 | Luxembourg | 31 août | 1964 | 31 août | 1965 |
 | Macédoine du Nord | 17 novembre | 1991 S | 17 novembre | 1991 |
+| Maroc | 14 juin | 2019 | 14 juin | 2020 |
 | Mauritanie | 15 juillet | 1968 | 15 juillet | 1969 |
 | Mexique | 12 octobre | 1961 | 12 octobre | 1962 |
 | Monténégro | 3 juin | 2006 S | 3 juin | 2006 |
 | Niger | 9 août | 1966 | 9 août | 1967 |
 | Norvège | 30 septembre | 1954 | 30 septembre | 1955 |
+| Paraguay | 25 octobre | 2021 | 25 octobre | 2022 |
 | Pays-Bas | 11 octobre | 1962 | 11 octobre | 1963 |
 | Pérou | 23 août | 1961 | 23 août | 1962 |
 | Pologne | 3 décembre | 2003 | 3 décembre | 2004 |
 | Portugal | 17 mars | 1994 | 17 mars | 1995 |
 | République dominicaine | 11 juillet | 2016 | 11 juillet | 2017 |
 | République tchèque | 1<sup>er</sup> janvier | 1993 S | 1<sup>er</sup> janvier | 1993 |
-| Royaume-Uni | 27 avril | 1954 | 27 avril | 1955 |
-| [tab] Ile de Man | 22 septembre | 1960 | 22 septembre | 1960 |
 | Roumanie | 15 octobre | 2009 | 15 octobre | 2010 |
+| Royaume-Uni | 27 avril | 1954 | 27 avril | 1955 |
+| [tab] Île de Man | 22 septembre | 1960 | 22 septembre | 1960 |
 | Russie | 26 février | 2019 | 26 février | 2020 |
 | Saint-Vincent-et-les Grenadines | 25 novembre | 2015 | 25 novembre | 2016 |
 | Sénégal | 22 octobre | 1962 | 22 octobre | 1963 |
 | Serbie | 24 novembre | 2000 S | 20 décembre | 1955 |
+| Sierra Leone | 29 mars | 2022 | 29 mars | 2023 |
 | Slovaquie | 1<sup>er</sup> janvier | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Slovénie | 29 mai | 1992 S | 29 mai | 1992 |
 | Suède | 12 août | 1953 | 27 avril | 1955 |
@@ -962,7 +969,7 @@ Champ d’application le 24 avril 2019
 | Ukraine | 6 juin | 2016 | 6 juin | 2017 |
 | Uruguay | 14 octobre | 2010 | 14 octobre | 2011 |
 | Venezuela | 5 novembre | 1982 | 5 novembre | 1983 |
-| * Réserves et déclarationsLes réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du Travail: www.ilo.org/ > Normes du travail > NORMLEX > Intruments > Conventions et Recommandations à jour ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarationsLes réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du Travail: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Réserves et déclarations
 
