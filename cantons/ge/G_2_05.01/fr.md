@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "G 2 05.01"
 title: "Règlement d’exécution de la loi d’application des dispositions fédérales en matière de protection civile"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218567/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231697/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31021"
 format: "pdf"
 ---
 
-rsGE G 2 05.01: Règlement d’exécution de la loi d’application des dispositions fédérales ...
+rsGE G 2 05.01: Règlement d’exécution de la loi d’application des dispositions fédérales en matière ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 29 août 2023
 
 Règlement d’exécution de la loi
 d’application des dispositions
@@ -38,9 +38,9 @@ Autorités
 
 Art. 1
 Département compétent
-L'application de la législation sur la protection civile est du ressort du département de la sécurité, de la
-population et de la santé(8) (ci-après : département) chargé de l’office cantonal de la protection de la population
-et des affaires militaires(4) (ci-après : l’office cantonal(4)) qui exerce les compétences en la matière.
+L'application de la législation sur la protection civile est du ressort du département des institutions et du
+numérique(9) (ci-après : département) chargé de l’office cantonal de la protection de la population et des affaires
+militaires(4) (ci-après : l’office cantonal(4)) qui exerce les compétences en la matière.
 Art. 2
 Prescriptions en matière de protection civile
 L’office cantonal(4) édicte, après approbation du chef du département, des prescriptions d’ordre technique,
@@ -70,13 +70,15 @@ département.
 a) planification de l’organisation régionale ou communale;
 b) constitution de l’organisation régionale ou communale de protection civile;
 c) réalisation, équipement et entretien des abris publics;
+d) surveillance des mesures incombant aux propriétaires d’immeubles;
 Source SILGENEVE PUBLIC, 1
 
-rsGE G 2 05.01: Règlement d’exécution de la loi d’application des dispositions fédérales ...
-d) surveillance des mesures incombant aux propriétaires d’immeubles;
+rsGE G 2 05.01: Règlement d’exécution de la loi d’application des dispositions fédérales en matière ...
 e) création d’un office régional ou communal de protection civile.
-3 Les groupements de communes sont constitués conformément aux articles 51 et suivants de la loi sur
+groupements de communes sont constitués conformément aux articles 51 et suivants de la loi sur
 l'administration des communes, du 13 avril 1984.
+3 Les
+
 Art. 5
 Délégation
 Le département peut déléguer certaines tâches de protection civile aux communes, dans le cadre du droit
@@ -139,7 +141,7 @@ c) gestion administrative des ouvrages de protection;
 d) secrétariat de l’organisation régionale ou communale de protection civile.
 Source SILGENEVE PUBLIC, 2
 
-rsGE G 2 05.01: Règlement d’exécution de la loi d’application des dispositions fédérales ...
+rsGE G 2 05.01: Règlement d’exécution de la loi d’application des dispositions fédérales en matière ...
 3 Son cahier des charges est annexé à la « Planification générale de la protection civile » de l’organisation de
 
 protection civile.
@@ -206,14 +208,14 @@ cantonal(4), 2 représentants des organisations régionales et communales de pro
 l'Association genevoise des organisations de protection civile, et 2 représentants des communes genevoises,
 désignés par l'Association des communes genevoises. Il peut s’adjoindre, en cas de besoin, le concours
 d’experts.
-2 Il est présidé par l’un des représentants de l’office cantonal(4).
+2 Il est présidé par l’un des représentants de l’office cantonal (4).
 3 L’office cantonal(4) assure le secrétariat.
 Art. 20
 
 Rôle
 Source SILGENEVE PUBLIC, 3
 
-rsGE G 2 05.01: Règlement d’exécution de la loi d’application des dispositions fédérales ...
+rsGE G 2 05.01: Règlement d’exécution de la loi d’application des dispositions fédérales en matière ...
 1 Le groupe technique formule à l’intention du département des propositions en matière de matériel cantonal
 
 standardisé.
@@ -280,7 +282,7 @@ Contrôle
 locaux concernés.
 Source SILGENEVE PUBLIC, 4
 
-rsGE G 2 05.01: Règlement d’exécution de la loi d’application des dispositions fédérales ...
+rsGE G 2 05.01: Règlement d’exécution de la loi d’application des dispositions fédérales en matière ...
 2 Tout premier contrôle est gratuit. Un émolument de 150 francs à 300 francs sera perçu pour tout contrôle
 
 supplémentaire effectué par l’office cantonal(4) et rendu nécessaire par suite d’une carence du propriétaire.
@@ -362,7 +364,7 @@ vigueur
 
 Source SILGENEVE PUBLIC, 5
 
-rsGE G 2 05.01: Règlement d’exécution de la loi d’application des dispositions fédérales ...
+rsGE G 2 05.01: Règlement d’exécution de la loi d’application des dispositions fédérales en matière ...
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
 2. n.t. : rectification selon 7C/1, B 2 05 (1)
@@ -376,6 +378,7 @@ Modifications :
 6. n.t. : rectification selon 7C/1, B 2 05 (1)
 7. n.t. : rectification selon 7C/1, B 2 05 (1)
 8. n.t. : rectification selon 7C/1, B 2 05 (1)
+9. n.t. : rectification selon 7C/1, B 2 05 (1)
 
 18.05.2010
 31.08.2010
@@ -391,10 +394,12 @@ Modifications :
 04.09.2018
 14.05.2019
 31.08.2021
+29.08.2023
 
 15.05.2014
 04.09.2018
 14.05.2019
 31.08.2021
+29.08.2023
 
 Source SILGENEVE PUBLIC, 6
