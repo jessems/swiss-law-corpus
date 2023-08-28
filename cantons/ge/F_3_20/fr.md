@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 3 20"
 title: "Loi sur les procédés de réclame"
 lang: "fr"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/230978/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231719/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31230"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE F 3 20: Loi sur les procédés de réclame (LPR)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er juillet 2023
+Dernières modifications au 29 août 2023
 
 Loi sur les procédés de réclame
 (LPR)
@@ -76,11 +76,10 @@ rsGE F 3 20: Loi sur les procédés de réclame (LPR)
 2 Sont réservées les dispositions de la loi fédérale sur la circulation routière, du 19 décembre 1958, et ses
 
 ordonnances d’application.
-3 La commune peut solliciter un préavis du département de la sécurité, de la population et de la santé (17) pour
-tout procédé de réclame susceptible de créer une gêne pour la circulation ou une confusion avec la
-signalisation.
-4 Dans tous les cas, la commune notifie sa décision au département de la sécurité, de la population et de la
-santé(17), qui a qualité pour recourir.
+3 La commune peut solliciter un préavis du département des institutions et du numérique(19) pour tout procédé
+de réclame susceptible de créer une gêne pour la circulation ou une confusion avec la signalisation.
+4 Dans tous les cas, la commune notifie sa décision au département des institutions et du numérique (19), qui a
+qualité pour recourir.
 Art. 7
 Protection du patrimoine et des sites
 1 L’office du patrimoine et des sites doit être consulté préalablement par l’autorité de décision pour les procédés
@@ -462,6 +461,8 @@ n.t. : 23/2, 32, 34/1, 35, 36
 17. n.t. : rectification selon 7C/1, B 2 05 (6/3,
 6/4)
 18. n. : 9/3; n.t. : 3/2 phr. 1
+19. n.t. : rectification selon 7C/1, B 2 05 (6/3,
+6/4)
 
 Date
 d'adoption
@@ -526,7 +527,9 @@ vigueur
 31.08.2021
 
 23.03.2023
+29.08.2023
 
 01.07.2023
+29.08.2023
 
 Source SILGENEVE PUBLIC, 7
