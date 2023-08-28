@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 50.15"
 title: "Règlement sur le service de probation et d'insertion"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/220677/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231780/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31593"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 4 50.15: Règlement sur le service de probation et d'insertion (RSPI)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 29 août 2023
 
 Règlement sur le service de
 probation et d'insertion
@@ -95,14 +95,13 @@ Société genevoise de probation
 2 La société est une association de droit privé qui apporte son aide aux personnes prévenues d'une infraction
 pénale et aux personnes ayant fait l'objet d'une condamnation pénale afin de favoriser l'intégration sociale ou
 une adaptation à la vie en société. Les statuts de la société sont approuvés par le Conseil d'Etat. Le conseiller
-d'Etat chargé du département de la sécurité, de la population et de la santé (11), ou son délégué, fait partie de
-droit du comité, avec voix délibérative.
+d'Etat chargé du département des institutions et du numérique(12), ou son délégué, fait partie de droit du comité,
+avec voix délibérative.
 Fondation des Ateliers Feux-Verts
 3 La fondation est une fondation de droit privé qui a pour but de gérer des ateliers favorisant des mesures
 éducatives ainsi que la réinsertion sociale. La modification des buts de la fondation doit être approuvée par le
 Conseil d'Etat.
-4 La société et la fondation sont placées sous la surveillance du département de la sécurité, de la population et
-de la santé(11).
+4 La société et la fondation sont placées sous la surveillance du département des institutions et du numérique (12).
 Art. 7(8)
 Rapports
 1 A la demande du juge ou de l'autorité d'exécution, dans le cadre de l’examen de la libération conditionnelle,
@@ -139,13 +138,11 @@ avec l’intéressé.
 Art. 10
 Aides accordées et contrôle
 1 Le service tient à la disposition des autorités compétentes le détail des aides financières accordées.
+2 Le contrôle financier et administratif est exercé dans le cadre défini notamment par la loi sur la gestion
+administrative et financière de l'Etat, du 4 octobre 2013, et la loi sur la surveillance de l'Etat, du 13 mars 2014.(6)
 Source SILGENEVE PUBLIC, 2
 
 rsGE E 4 50.15: Règlement sur le service de probation et d'insertion (RSPI)
-2 Le contrôle financier et administratif est exercé dans le cadre défini notamment par
-
-la loi sur la gestion
-administrative et financière de l'Etat, du 4 octobre 2013, et la loi sur la surveillance de l'Etat, du 13 mars 2014.(6)
 
 Chapitre IV
 
@@ -195,6 +192,8 @@ n.t. : 2°cons., 3°cons., 4°cons., 1, 2, 3/1,
 6/4)
 11. n.t. : rectification selon 7C/1, B 2 05 (6/2,
 6/4)
+12. n.t. : rectification selon 7C/1, B 2 05 (6/2,
+6/4)
 
 Date
 d'adoption
@@ -241,5 +240,9 @@ vigueur
 31.08.2021
 
 31.08.2021
+
+29.08.2023
+
+29.08.2023
 
 Source SILGENEVE PUBLIC, 3
