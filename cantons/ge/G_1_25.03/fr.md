@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 1 25.03"
 title: "Règlement sur le corps de musique officiel de l'Etat de Genève"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218564/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231800/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31443"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE G 1 25.03: Règlement sur le corps de musique officiel de l'Etat de Genève
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 29 août 2023
 
 Règlement sur le corps de
 musique officiel de l'Etat de
@@ -36,8 +36,7 @@ Dispositions générales
 Art. 1
 Désignation, rattachement, but et composition
 1 Le corps de musique de Landwehr est la musique officielle de l’Etat de Genève (ci-après : corps de musique).
-Il est placé sous l’autorité du département de la sécurité, de la population et de la santé (3) (ci-après :
-département).
+Il est placé sous l’autorité du département des institutions et du numérique (4) (ci-après : département).
 2 Son but est de prendre part aux services officiels mentionnés à l’article 2, alinéa 1, et de participer au
 rayonnement de la République et canton de Genève en Suisse et à l'étranger par des prestations musicales
 d'excellence et de prestige.
@@ -74,12 +73,13 @@ département.
 Chapitre III
 
 Organisation
-Source SILGENEVE PUBLIC, 1
 
-rsGE G 1 25.03: Règlement sur le corps de musique officiel de l'Etat de Genève (RCMO)
 Art. 4
 Comité de direction
 1 L'encadrement du corps de musique est assuré par un comité de direction composé de :
+Source SILGENEVE PUBLIC, 1
+
+rsGE G 1 25.03: Règlement sur le corps de musique officiel de l'Etat de Genève (RCMO)
 a) 1 directeur administratif;
 b) 1 directeur artistique;
 c) 1 moniteur tambours;
@@ -139,13 +139,12 @@ Répétitions
 et manifestations du corps de musique.
 2 Le nombre et le programme des répétitions sont fixés par le directeur artistique.
 Art. 10
-
 Uniformes et équipement
+1 Les membres du corps de musique sont habillés et équipés aux frais de l’Etat.
+2 L'habillement et l'équipement comprend un uniforme historique et une tenue de gala.
 Source SILGENEVE PUBLIC, 2
 
 rsGE G 1 25.03: Règlement sur le corps de musique officiel de l'Etat de Genève (RCMO)
-1 Les membres du corps de musique sont habillés et équipés aux frais de l’Etat.
-2 L'habillement et l'équipement comprend un uniforme historique et une tenue de gala.
 3 Sauf indication contraire du département, les membres du corps de musique portent l'uniforme historique pour
 
 les services officiels mentionnés à l'article 2, à l'exception des concerts pour lesquels ils portent la tenue de
@@ -210,6 +209,7 @@ Le règlement fixant le statut des corps de musique d'Elite et de Landwehr, du 1
 Art. 19
 Entrée en vigueur
 Le présent règlement entre en vigueur le 1er janvier 2015.
+
 Source SILGENEVE PUBLIC, 3
 
 rsGE G 1 25.03: Règlement sur le corps de musique officiel de l'Etat de Genève (RCMO)
@@ -225,6 +225,7 @@ Modifications :
 2/1g)
 2. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 3. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+4. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 
 Date
 d'adoption
@@ -242,8 +243,10 @@ vigueur
 
 14.05.2019
 31.08.2021
+29.08.2023
 
 14.05.2019
 31.08.2021
+29.08.2023
 
 Source SILGENEVE PUBLIC, 4
