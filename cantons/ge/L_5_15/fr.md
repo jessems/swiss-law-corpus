@@ -3,110 +3,41 @@ jurisdiction: "GE"
 number: "L 5 15"
 title: "Loi sur les obligations des entrepreneurs de chantiers en cas d’accidents"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218897/fr"
+version: "2023-08-29"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_l5_15.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31528"
-format: "pdf"
+format: "portal-html"
 ---
 
-rsGE L 5 15: Loi sur les obligations des entrepreneurs de chantiers en cas d’accidents(1) ...
+**Dernières modifications au 29 août 2023**
 
-Source SILGENEVE PUBLIC
-
-Dernières modifications au 31 août 2021
-
-Loi sur les obligations des
-entrepreneurs de chantiers en
-cas d’accidents
-(LOECA)
-
-L 5 15
-
-(1)
+Loi sur les obligations des entrepreneurs de chantiers en cas d’accidents[^1]<br>(LOECA)
 
 du 26 juin 1878
+
 (Entrée en vigueur : 5 juillet 1878)
 
 Le GRAND CONSEIL de la République et canton de Genève
+
 décrète ce qui suit :
-Article unique
-Tout entrepreneur est tenu d’avertir immédiatement l’autorité locale compétente de chaque accident survenu
-dans son chantier; cette autorité doit procéder sans délai à une enquête d’office sur les causes et les
-circonstances de l’accident et en informer tout de suite le département de la sécurité, de la population et de la
-santé(9).
 
-RSG
-L 5 15
+###### Article unique
 
-Intitulé
+Tout entrepreneur est tenu d’avertir immédiatement l’autorité locale compétente de chaque accident survenu dans son chantier; cette autorité doit procéder sans délai à une enquête d’office sur les causes et les circonstances de l’accident et en informer tout de suite le département des institutions et du numérique[^2].
 
-L sur les obligations des
-entrepreneurs de chantiers en
-cas d’accidents
-Modifications :
-1. n.t. : intitulé de la loi
-Création du rs/GE
-2. n.t. : dénomination du département
-(article unique)
-3. n.t. : rectification selon 7C/1, B 2 05
-(article unique)
-4. n.t. : rectification selon 7C/1, B 2 05
-(article unique)
-5. n.t. : rectification selon 7C/1, B 2 05
-(article unique)
-6. n.t. : rectification selon 7C/1, B 2 05
-(article unique)
-7. n.t. : rectification selon 7C/1, B 2 05
-(article unique)
-8. n.t. : rectification selon 7C/1, B 2 05
-(article unique)
-9. n.t. : rectification selon 7C/1, B 2 05
-(article unique)
+# Tableau des modifications
 
-Date
-d'adoption
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| L 5 15 L sur les obligations des entrepreneurs de chantiers en cas d’accidents | 26.06.1878 | 05.07.1878 |
 
-Entrée en
-vigueur
-
-26.06.1878
-
-05.07.1878
-
-15.11.1958
-
-01.04.1959
-
-28.04.1994
-
-25.06.1994
-
-28.02.2006
-
-28.02.2006
-
-18.05.2010
-
-18.05.2010
-
-03.09.2012
-
-03.09.2012
-
-15.05.2014
-
-15.05.2014
-
-04.09.2018
-
-04.09.2018
-
-14.05.2019
-
-14.05.2019
-
-31.08.2021
-
-31.08.2021
-
-Source SILGENEVE PUBLIC, 1
+[^1]: *n.t.* : intitulé de la loi Création du rs/GE (adopté 15.11.1958, en vigueur 01.04.1959)
+[^2]: *n.t.* : rectification selon 7C/1, B 2 05 (article unique) (adopté 29.08.2023, en vigueur 29.08.2023)
+[^3]: *n.t.* : dénomination du département (article unique) (adopté 28.04.1994, en vigueur 25.06.1994)
+[^4]: *n.t.* : rectification selon 7C/1, B 2 05 (article unique) (adopté 28.02.2006, en vigueur 28.02.2006)
+[^5]: *n.t.* : rectification selon 7C/1, B 2 05 (article unique) (adopté 18.05.2010, en vigueur 18.05.2010)
+[^6]: *n.t.* : rectification selon 7C/1, B 2 05 (article unique) (adopté 03.09.2012, en vigueur 03.09.2012)
+[^7]: *n.t.* : rectification selon 7C/1, B 2 05 (article unique) (adopté 15.05.2014, en vigueur 15.05.2014)
+[^8]: *n.t.* : rectification selon 7C/1, B 2 05 (article unique) (adopté 04.09.2018, en vigueur 04.09.2018)
+[^9]: *n.t.* : rectification selon 7C/1, B 2 05 (article unique) (adopté 14.05.2019, en vigueur 14.05.2019)
+[^10]: *n.t.* : rectification selon 7C/1, B 2 05 (article unique) (adopté 31.08.2021, en vigueur 31.08.2021)
