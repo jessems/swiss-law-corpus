@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.08"
 title: "Règlement relatif aux établissements ouverts ou fermés d’exécution des peines et des sanctions disciplinaires"
 lang: "fr"
-version: "2022-03-30"
-source: "https://www.lexfind.ch/tolv/220707/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231710/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31138"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE F 1 50.08: Règlement relatif aux établissements ouverts ou fermés d’ex
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 30 mars 2022
+Dernières modifications au 29 août 2023
 
 Règlement relatif aux
 établissements ouverts ou
@@ -287,8 +287,8 @@ Assistance spirituelle et sociale
 Art. 26
 Assistance spirituelle
 1 Toute personne détenue peut, sur demande, s'entretenir avec un ministre de sa religion ou de sa pensée
-philosophique, librement et sans témoin. L'interlocuteur retenu doit être agréé par le chef du département de la
-sécurité, de la population et de la santé(13) (ci-après : département).
+philosophique, librement et sans témoin. L'interlocuteur retenu doit être agréé par le chef du département des
+institutions et du numérique(15) (ci-après : département).
 2 Dans la mesure du possible, elle est autorisée à assister aux offices religieux de sa confession, selon l'horaire
 fixé par le directeur de l'établissement.
 Art. 27
@@ -334,7 +334,7 @@ a) transmises à l'autorité pénale compétente à sa demande;
 b) exploitées par la direction de l'établissement, lorsqu'une mise en danger de la sécurité ou de l'ordre est à
 craindre, conformément à l'article 84, alinéa 2, du code pénal suisse.(14)
 3 En cas d'abus ou si les conversations téléphoniques vont à l'encontre du but de l'exécution de la sanction
-pénale, l'usage du téléphone peut être restreint par la direction de l'établissement. (14)
+pénale, l'usage du téléphone peut être restreint par la direction de l'établissement.(14)
 4 Dans les cas prévus par l'alinéa 2, lettre b, et par l'alinéa 3, l'autorité dont dépend la personne détenue est
 informée.(14)
 Art. 33
@@ -400,7 +400,7 @@ Activités professionnelles, culturelles ou sportives
 Art. 41
 Activités diverses – plan d'exécution de la sanction pénale
 1 Le directeur de l'établissement peut organiser des activités professionnelles, culturelles ou sportives avec
-l'accord du directeur général de l'office cantonal de la détention.(4)
+l'accord du directeur général de l'office cantonal de la détention. (4)
 2 Les personnes détenues ont la faculté de participer, à l'extérieur, à des activités semblables, dans un cadre
 adapté et reconnu par l'établissement. Celles-ci peuvent faire l'objet, en tout temps, d'un contrôle par le directeur
 de l'établissement ou le personnel.
@@ -661,6 +661,8 @@ a. : 2/2d, 4, 6, 16/3, 44/a phr. 2, 53
 (26/1)
 14. n. : (d. : 32/2 >> 32/3) 32/2, 32/4;
 n.t. : 32/3
+15. n.t. : rectification selon 7C/1, B 2 05
+(26/1)
 
 25.06.2014
 
@@ -691,5 +693,9 @@ n.t. : 32/3
 23.03.2022
 
 30.03.2022
+
+29.08.2023
+
+29.08.2023
 
 Source SILGENEVE PUBLIC, 10
