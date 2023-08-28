@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 03"
 title: "Loi sur la commission de surveillance des professions de la santé et des droits des patients"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/220681/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231836/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31732"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 3 03: Loi sur la commission de surveillance des professions de la santé 
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 29 août 2023
 
 Loi sur la commission de
 surveillance des professions de
@@ -42,8 +42,8 @@ par la loi sur la santé, du 7 avril 2006;
 b) au respect du droit des patients.(6)
 Art. 2
 Rattachement
-1 La commission de surveillance est rattachée administrativement au département de la sécurité, de la
-population et de la santé(13) (ci-après : département).
+1 La commission de surveillance est rattachée administrativement au département de la santé et des mobilités (14)
+(ci-après : département).
 2 Elle exerce en toute indépendance les compétences consultatives et décisionnaires que la présente loi lui
 confère.
 
@@ -388,6 +388,7 @@ n.t. : 10/2, 16, 32;
 a. : 7/1b (d. : 7/1c >> 7/1b)
 12. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 13. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+14. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 
 21.09.2018
 
@@ -395,8 +396,10 @@ a. : 7/1b (d. : 7/1c >> 7/1b)
 
 14.05.2019
 31.08.2021
+29.08.2023
 
 14.05.2019
 31.08.2021
+29.08.2023
 
 Source SILGENEVE PUBLIC, 6
