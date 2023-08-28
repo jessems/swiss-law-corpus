@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 30.01"
 title: "Règlement d’application de la loi sur l’énergie"
 lang: "fr"
-version: "2023-03-15"
-source: "https://www.lexfind.ch/tolv/227064/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/247610/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31667"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 2 30.01: Règlement d’application de la loi sur l’énergie (REn)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 15 mars 2023
+Dernières modifications au 29 août 2023
 
 Règlement d’application de la loi
 sur l’énergie
@@ -1155,8 +1155,8 @@ l'article 20 de la loi.
 Art. 19
 Autorités compétentes en matière d’aides financières de l’Etat(2)
 1 Le département est compétent pour accorder une subvention ou un prêt. (2)
-2 Le département des finances et des ressources humaines (31) est compétent pour accorder un dégrèvement
-fiscal.
+2 Le département des finances, des ressources humaines et des affaires extérieures (39) est compétent pour
+accorder un dégrèvement fiscal.
 3 La réduction ou la suppression des taxes et redevances pour l’utilisation du domaine public ou d’autres
 débours pour frais administratifs est accordée par le département compétent pour leur perception.
 Art. 20
@@ -1241,7 +1241,6 @@ fondations de droit public, notamment les Services industriels de Genève, les �
 ainsi qu’avec les entreprises du secteur privé, le département organise périodiquement des cours de formation
 ou de perfectionnement ouverts à toute personne intéressée par les techniques de production, de distribution
 et de gestion de l’énergie.
-Art. 26A(19)
 
 Chapitre V
 
@@ -1269,12 +1268,11 @@ Art. 29A(10) Base du tarif
 puissance représentative de la requête selon le tarif prévu à l'article 29B du présent règlement. (30)
 2 Pour les prestations de peu d'importance ou lorsque l'unité prévue à l'article 29B ne peut être déterminée,
 l'émolument est fixe.(30)
+3 Le département peut facturer les prestations qu’il effectue telles les expertises. Dans tous les cas, les frais
+liés à la production de pièces, documents ou rapports exigés par les lois ou les règlements sont à la charge du
 Source SILGENEVE PUBLIC, 20
 
 rsGE L 2 30.01: Règlement d’application de la loi sur l’énergie (REn)
-3 Le département peut facturer les prestations qu’il effectue telles les expertises. Dans tous les cas, les frais
-
-liés à la production de pièces, documents ou rapports exigés par les lois ou les règlements sont à la charge du
 requérant. En cas d’enquête publique, les frais de publication sont facturés directement au requérant par
 l’administration de la Feuille d’avis officielle.(30)
 4 Pour tout autre cas, les dispositions du règlement sur les émoluments de l’administration cantonale sont
@@ -1288,15 +1286,15 @@ permanente maximale de
 chauffage
 b) Installation de production
 d’électricité à partir
-d’énergie fossile
 10 fr./ kVA
+d’énergie fossile
 c) Chauffage d’endroit ouvert
 200 fr.
 d) Climatisation
 10 fr. /kW frigorifique
 e) Concept énergétique, y
-0,20 fr. / m² de surface de
 compris contrôle après
+0,20 fr. / m² de surface de
 réalisation
 référence énergétique
 f) Installation de production
@@ -1319,22 +1317,22 @@ concurrence de sa valeur
 résiduelle (amortissement sur
 5 ans)
 b) Expertise et autres
-prestations équivalentes
 100 fr. / heure(25)
+prestations équivalentes
 c) Prestations de peu
 Renvoi d'un dossier
 d’importance
 incomplet ou
 manifestement mal
-présenté
 100 fr.
+présenté
 Octroi d'une
 prolongation de
-délai
 100 fr.
+délai
 Notification d'une
-100 fr.(30)
 décision d'exécution
+100 fr.(30)
 Art. 30(29) Dispositions transitoires(33)
 Modifications du 22 juillet 2015
 1 Les nouvelles conditions prévues à l'article 12O, alinéas 3, 9, lettre b, et 15, s'appliquent également aux grands
@@ -1345,12 +1343,11 @@ réduction des émissions de CO2, du 23 décembre 2011, et qui en ont apporté l
 Modifications du 9 octobre 2019
 2 Les articles 12B, 12C et 12P dans leur teneur au 12 juin 2019 s'appliquent aux demandes d'autorisation de
 construire déposées à partir du 1er janvier 2020.(33)
+3 L'alinéa 2 a un effet rétroactif au 12 juin 2019.(33)
+Modifications du 13 avril 2022
 Source SILGENEVE PUBLIC, 21
 
 rsGE L 2 30.01: Règlement d’application de la loi sur l’énergie (REn)
-3 L'alinéa 2 a un effet rétroactif au 12 juin 2019.(33)
-
-Modifications du 13 avril 2022
 4 Les dispositions de la modification du 13 avril 2022 s'appliquent aux requêtes en autorisation de construire et
 
 en autorisation énergétique déposées à partir du 1 er septembre 2022.(35)
@@ -1467,13 +1464,13 @@ si
 
 N.B. : Les valeurs limites à respecter pour les diamètres situés entre deux intervalles correspondent à la
 moyenne des valeurs limites à respecter pour les intervalles inférieur et supérieur.
-Source SILGENEVE PUBLIC, 22
-
-rsGE L 2 30.01: Règlement d’application de la loi sur l’énergie (REn)
 4.
 
 Isolation des conduites enterrées
 
+Source SILGENEVE PUBLIC, 22
+
+rsGE L 2 30.01: Règlement d’application de la loi sur l’énergie (REn)
 Les valeurs limites de transmission thermique (Uc) pour les conduites enterrées, au sens de l'article 12E, alinéa
 5, en fonction du diamètre nominal (DN) sont les suivantes :
 a) pour les conduites rigides [W/mK] :
@@ -1662,11 +1659,11 @@ Intitulé
 L 2 30.01 R d’application de la loi sur
 l’énergie
 Modifications :
-1. n. : 13A-13C; n.t. : 13
+1. n. : 13A, 13B, 13C; n.t. : 13
 2. n. : (d. : 16/1a-c >> 16/1b-d) 16/1a, 16A,
 20/2;
 n.t. : 16/2, 19/1, 21
-3. n. : 14A, chap. V (27-28), chap. VI, 29;
+3. n. : 14A, chap. V, 27, 28, chap. VI, 29;
 n.t. : 10/1, 10/3, 14, 23/3
 4. n.t. : dénomination du département
 (19/2)
@@ -1675,10 +1672,13 @@ n.t. : 10/1, 10/3, 14, 23/3
 7. n.t. : 2/1
 8. n.t. : 16A, 20/2
 9. n.t. : 14A/3, 29 phr. 1
-10. n. : 13D-13H, 14B-14F, section 4 du
-chap. IV, sous-sections 1-3, 14G, 28A28B, 29A-29B;
+10. n. : 13D, 13E, 13F, 13G, 13H, 14B, 14C,
+14D, 14E, 14F, section 4 du chap. IV,
+sous-section 1, sous-section 2,
+sous-section 3, 14G, 28A, 28B, 29A,
+29B;
 n.t. : 1, 10/3 phr. 2, 11 phr. 1, 12/1,
-sections 1-3 du chap. IV, 13, 13A-13C,
+section 1 du chap. IV, section 2 du
 
 Date
 d'adoption
@@ -1721,7 +1721,8 @@ vigueur
 Source SILGENEVE PUBLIC, 23
 
 rsGE L 2 30.01: Règlement d’application de la loi sur l’énergie (REn)
-14, 14A, chap. V, 27-28, 29;
+chap. IV, section 3 du chap. IV, 13, 13A,
+13B, 13C, 14, 14A, chap. V, 27, 28, 29;
 a. : 8
 11. n.t. : rectification selon 7C/1, B 2 05 (1)
 12. n. : 13A/1d, 13A/1e; n.t. : 13A/1 phr. 1
@@ -1777,9 +1778,6 @@ a. : 29A/3 (d. : 29A/4-5 >> 29A/3-4)
 13L/2, 13L/4, 19/2)
 32. n.t. : 12B, 12C, 12P
 33. n. : 30/2, 30/3; n.t. : 30 (note)
-34. a. : 12P/2 (Arrêt de la chambre
-constitutionnelle de la Cour de justice
-ACST/16/2020)
 
 28.02.2006
 23.07.2008
@@ -1845,15 +1843,16 @@ ACST/16/2020)
 
 05.06.2019
 09.10.2019
-19.06.2020
 
 12.06.2019
 16.10.2019
-19.06.2020
 
 Source SILGENEVE PUBLIC, 24
 
 rsGE L 2 30.01: Règlement d’application de la loi sur l’énergie (REn)
+34. a. : 12P/2 (Arrêt de la chambre
+constitutionnelle de la Cour de justice
+ACST/16/2020)
 35. n. : section 3A du chap. IV, 13M, 13N,
 13O, 14H, 29B/1°f, 30/4, 30/5, 30/6;
 n.t. : 1°cons., 1/1, 12A, 12B/3 (sousnote), 12B/5 phr. 1, 12C/3, 12K/1, 12Q
@@ -1870,6 +1869,12 @@ n.t. : 12D/4, 12Q/1
 constitutionnelle de la Cour de justice
 ACST/22/2022)
 38. n. : 14A/1
+39. n.t. : rectification selon 7C/1, B 2 05
+(19/2)
+
+19.06.2020
+
+19.06.2020
 
 13.04.2022
 
@@ -1884,7 +1889,9 @@ ACST/22/2022)
 09.12.2022
 
 08.03.2023
+29.08.2023
 
 15.03.2023
+29.08.2023
 
 Source SILGENEVE PUBLIC, 25
