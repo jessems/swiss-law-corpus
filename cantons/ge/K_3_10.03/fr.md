@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 10.03"
 title: "Règlement sur les activités pouvant mettre en danger la santé"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218815/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231838/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31764"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 3 10.03: Règlement sur les activités pouvant mettre en danger la santé
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 29 août 2023
 
 Règlement sur les activités
 pouvant mettre en danger la
@@ -33,8 +33,8 @@ articles de farces et attrapes, du 23 novembre 2005 (ci-après : l'ordonnance f�
 arrête :
 Art. 1
 Autorité compétente
-L'autorité compétente pour l'exécution du présent règlement est le département de la sécurité, de la population
-et de la santé(6), soit pour lui la direction générale de la santé.
+L'autorité compétente pour l'exécution du présent règlement est le département de la santé et des mobilités(7),
+soit pour lui la direction générale de la santé.
 Art. 2
 Assujettissement
 1 Sont soumises au présent règlement les activités suivantes :
@@ -98,6 +98,7 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (1)
 5. n.t. : rectification selon 7C/1, B 2 05 (1)
 6. n.t. : rectification selon 7C/1, B 2 05 (1)
+7. n.t. : rectification selon 7C/1, B 2 05 (1)
 
 Date
 d'adoption
@@ -115,6 +116,7 @@ vigueur
 04.09.2018
 14.05.2019
 31.08.2021
+29.08.2023
 
 18.05.2010
 01.01.2011
@@ -122,5 +124,6 @@ vigueur
 04.09.2018
 14.05.2019
 31.08.2021
+29.08.2023
 
 Source SILGENEVE PUBLIC, 2
