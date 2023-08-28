@@ -4,28 +4,22 @@ sr: "0.831.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626"
 title: "Convenzione n. 102 del 28 giugno 1952 concernente le norme minime della sicurezza sociale (con All.)"
 lang: "it"
-version: "2019-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626/20190424/it/xml/fedlex-data-admin-ch-eli-cc-1978-1626_1626_1626-20190424-it-xml-2.xml"
+version: "2023-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626/20230829/it/xml/fedlex-data-admin-ch-eli-cc-1978-1626_1626_1626-20230829-it-xml-2.xml"
 format: "akn"
 ---
 
 0.831.102
 
-RU **1978** 1626; FF **1976** III 1313
+<sup></sup>RU **1978** 1626; FF **1976** III 1313
 
 Traduzione
 
 Convenzione n. 102<br>concernente le norme minime della sicurezza sociale
 
-Conchiusa a Ginevra il 28 giugno 1952
+Conchiusa a Ginevra il 28 giugno 1952<br>Approvata dall’Assemblea federale il 23 giugno 1977[^1]<br>Ratificata dalla Svizzera con strumento depositato il 18 ottobre 1977<br>Entrata in vigore per la Svizzera il 18 ottobre 1978
 
-Approvata dall’Assemblea federale il 23 giugno 1977[^1]
-
-Ratificata dalla Svizzera con strumento depositato il 18 ottobre 1977
-
-Entrata in vigore per la Svizzera il 18 ottobre 1978
-
-(Stato 24 aprile 2019)
+(Stato 29 agosto 2023)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 
@@ -910,7 +904,7 @@ Ramo 9. Attività non descritta adeguatamente:
 
 90. Attività non descritta adeguatamente
 
-Campo d’applicazione il 24 aprile 2019
+Campo d’applicazione il 29 agosto 2023
 
 | Stati partecipanti | Ratifica Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -918,6 +912,7 @@ Campo d’applicazione il 24 aprile 2019
 | Austria | 4 novembre | 1969 | 4 novembre | 1970 |
 | Barbados | 11 luglio | 1972 | 11 luglio | 1973 |
 | Belgio | 26 novembre | 1959 | 26 novembre | 1960 |
+| Benin | 14 giugno | 2019 | 14 giugno | 2020 |
 | Bolivia<sup>*</sup> | 31 gennaio | 1977 | 31 gennaio | 1978 |
 | Bosnia e Erzegovina | 2 giugno | 1993 S | 2 giugno | 1993 |
 | Brasile | 15 giugno | 2009 | 15 giugno | 2010 |
@@ -925,7 +920,9 @@ Campo d’applicazione il 24 aprile 2019
 | Ceca, Repubblica | 1° gennaio | 1993 S | 1° gennaio | 1993 |
 | Ciad | 4 giugno | 2015 | 4 giugno | 2016 |
 | Cipro | 3 settembre | 1991 | 3 settembre | 1992 |
+| Comore | 28 luglio | 2022 | 28 luglio | 2023 |
 | Congo (Kinshasa) | 3 aprile | 1987 | 3 aprile | 1988 |
+| Costa d’Avorio | 26 aprile | 2023 | 26 aprile | 2024 |
 | Costa Rica | 16 marzo | 1972 | 16 marzo | 1973 |
 | Croazia | 8 ottobre | 1991 S | 8 ottobre | 1991 |
 | Danimarca | 15 agosto | 1955 | 15 agosto | 1956 |
@@ -937,6 +934,7 @@ Campo d’applicazione il 24 aprile 2019
 | Giordania | 12 febbraio | 2014 | 12 febbraio | 2015 |
 | Grecia | 16 giugno | 1955 | 16 giugno | 1956 |
 | Honduras | 1° novembre | 2012 | 1° novembre | 2013 |
+| Iraq | 22 marzo | 2023 | 22 marzo | 2024 |
 | Irlanda | 17 giugno | 1968 | 17 giugno | 1969 |
 | Islanda | 20 febbraio | 1961 | 20 febbraio | 1962 |
 | Israele | 16 dicembre | 1955 | 16 dicembre | 1956 |
@@ -944,12 +942,14 @@ Campo d’applicazione il 24 aprile 2019
 | Libia | 19 giugno | 1975 | 19 giugno | 1976 |
 | Lussemburgo | 31 agosto | 1964 | 31 agosto | 1965 |
 | Macedonia del Nord | 17 novembre | 1991 S | 17 novembre | 1991 |
+| Marocco | 14 giugno | 2019 | 14 giugno | 2020 |
 | Mauritania | 15 luglio | 1968 | 15 luglio | 1969 |
 | Messico | 12 ottobre | 1961 | 12 ottobre | 1962 |
 | Montenegro | 3 giugno | 2006 S | 3 giugno | 2006 |
 | Niger | 9 agosto | 1966 | 9 agosto | 1967 |
 | Norvegia | 30 settembre | 1954 | 30 settembre | 1955 |
 | Paesi Bassi | 11 ottobre | 1962 | 11 ottobre | 1963 |
+| Paraguay | 25 ottobre | 2021 | 25 ottobre | 2022 |
 | Perù | 23 agosto | 1961 | 23 agosto | 1962 |
 | Polonia | 3 dicembre | 2003 | 3 dicembre | 2004 |
 | Portogallo | 17 marzo | 1994 | 17 marzo | 1995 |
@@ -960,6 +960,7 @@ Campo d’applicazione il 24 aprile 2019
 | Saint Vincent e Grenadine | 25 novembre | 2015 | 25 novembre | 2016 |
 | Senegal | 22 ottobre | 1962 | 22 ottobre | 1963 |
 | Serbia | 24 novembre | 2000 S | 20 dicembre | 1955 |
+| Sierra Leone | 29 marzo | 2022 | 29 marzo | 2023 |
 | Slovacchia | 1° gennaio | 1993 S | 1° gennaio | 1993 |
 | Slovenia | 29 maggio | 1992 S | 29 maggio | 1992 |
 | Spagna | 29 giugno | 1988 | 29 giugno | 1989 |
@@ -970,7 +971,7 @@ Campo d’applicazione il 24 aprile 2019
 | Ucraina | 6 giugno | 2016 | 6 giugno | 2017 |
 | Uruguay | 14 ottobre | 2010 | 14 ottobre | 2011 |
 | Venezuela | 5 novembre | 1982 | 5 novembre | 1983 |
-| * Riserve e dichiarazioni.<br>Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. I testi francesi e inglesi si possono consultare sul Sito Internet dell’Organizzazione internazionale del lavoro: www.ilo.org od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.<br>Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’ Organizzazione Internazionale del Lavoro: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Riserve e dichiarazioni
 
