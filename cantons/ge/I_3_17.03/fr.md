@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 17.03"
 title: "Règlement sur le Fonds de répartition des bénéfices de la Loterie romande"
 lang: "fr"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/229822/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231820/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33398"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 3 17.03: Règlement sur le Fonds de répartition des bénéfices de la Lo
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er avril 2023
+Dernières modifications au 29 août 2023
 
 Règlement sur le Fonds de
 répartition des bénéfices de la
@@ -74,7 +74,7 @@ Source SILGENEVE PUBLIC, 1
 
 rsGE I 3 17.03: Règlement sur le Fonds de répartition des bénéfices de la Loterie romande (RFRBLoRo)
 Les liquidités du fonds sont déposées selon des modalités définies par convention liant le fonds et le
-département des finances et des ressources humaines.
+département des finances, des ressources humaines et des affaires extérieures (2).
 Art. 6
 Normes comptables et système de contrôle interne
 1 Le fonds applique les normes Swiss GAAP RPC.
@@ -214,9 +214,12 @@ I 3 17.03 R sur le Fonds de répartition des 03.03.2021
 bénéfices de la Loterie romande
 Modifications :
 1. n.t. : 9, 11/1, 11/3, 13, 14/2, 16; a. : 12/3 01.03.2023
+2. n.t. : rectification selon 7C/1, B 2 05 (5)
+29.08.2023
 
 10.03.2021
 
 01.04.2023
+29.08.2023
 
 Source SILGENEVE PUBLIC, 4
