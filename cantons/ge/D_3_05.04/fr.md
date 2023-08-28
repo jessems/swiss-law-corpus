@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.04"
 title: "Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques"
 lang: "fr"
-version: "2023-02-18"
-source: "https://www.lexfind.ch/tolv/225807/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231753/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31586"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi g�
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 18 février 2023
+Dernières modifications au 29 août 2023
 
 Règlement d’application de
 diverses dispositions de la loi
@@ -28,7 +28,7 @@ du 30 décembre 1958
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi générale sur les contributions publiques, du 9 novembre 1887 (ci-après : la loi);
-vu l'article 3, alinéa 2, de la loi de procédure fiscale, du 4 octobre 2001, (258)
+vu l'article 3, alinéa 2, de la loi de procédure fiscale, du 4 octobre 2001,(258)
 arrête :
 
 1re partie
@@ -212,51 +212,35 @@ rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi g�
 80%
 
 Art. 11B(93) Supplément à la part privilégiée
-1 Le taux de la part privilégiée de la commune de domicile, déterminé selon sa capacité financière (art. 11A du
+1
+Le taux de la part privilégiée de la commune de domicile, déterminé selon sa capacité financière (art. 11A du
 présent règlement), est augmenté de 5% si ses contribuables ont eu à verser à d’autres communes, où ils
 réalisent un revenu ou ont de la fortune, des impôts qui au total excèdent ceux qu’elle-même a perçus à ce titre
 d’un montant supérieur à 10% du total des impôts personnes physiques qu’elle a encaissé au cours du dernier
 exercice connu, et pour autant que le taux de ses centimes additionnels ait été supérieur au taux moyen pondéré
 des centimes de toutes les communes.
-2 Le taux de la part privilégiée est augmenté de 10% si cet excédent a été supérieur à 25% dudit total.
+2
+Le taux de la part privilégiée est augmenté de 10% si cet excédent a été supérieur à 25% dudit total.
 Art. 11C(256) Taux de la part privilégiée
 La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre,
 est la suivante pour l'année 2023 :
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-15.
-16.
-17.
-
-Aire-la-Ville
-Anières
-Avully
-Avusy
-Bardonnex
-Bellevue
-Bernex
-Carouge
-Cartigny
-Céligny
-Chancy
-Chêne-Bougeries
-Chêne-Bourg
-Choulex
-Collex-Bossy
-Collonge-Bellerive
-Cologny
+1. Aire-la-Ville
+2. Anières
+3. Avully
+4. Avusy
+5. Bardonnex
+6. Bellevue
+7. Bernex
+8. Carouge
+9. Cartigny
+10. Céligny
+11. Chancy
+12. Chêne-Bougeries
+13. Chêne-Bourg
+14. Choulex
+15. Collex-Bossy
+16. Collonge-Bellerive
+17. Cologny
 
 80%
 20%
@@ -332,19 +316,12 @@ Thônex
 Source SILGENEVE PUBLIC, 2
 
 rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
-18.
-19.
-20.
-21.
-22.
-23.
-
-Confignon
-Corsier
-Dardagny
-Genève
-Genthod
-Grand-Saconnex
+18. Confignon
+19. Corsier
+20. Dardagny
+21. Genève
+22. Genthod
+23. Grand-Saconnex
 
 77%
 26%
@@ -383,22 +360,27 @@ Chapitre II
 Taxe professionnelle communale
 
 Art. 12A(251) Société de base
-1 Les sociétés de base comprennent les sociétés de capitaux, les sociétés coopératives et les fondations dont
+1
+Les sociétés de base comprennent les sociétés de capitaux, les sociétés coopératives et les fondations dont
 l'activité commerciale est essentiellement orientée vers l'étranger et qui n'exercent en Suisse qu'une activité
 subsidiaire.
-2 Les sociétés de base comprennent également les sociétés de capitaux, les sociétés coopératives et les
+2
+Les sociétés de base comprennent également les sociétés de capitaux, les sociétés coopératives et les
 fondations dont le but statutaire principal consiste à gérer durablement des participations, lorsque :
 a) ces entités n'ont pas d'activité commerciale en Suisse; et que
 b) ces participations ou leurs rendements représentent au moins les deux tiers du total des actifs et des
 recettes.
-3 Pour les sociétés de base visées à l'alinéa 1, le chiffre des affaires correspond aux frais généraux visés à
+3
+Pour les sociétés de base visées à l'alinéa 1, le chiffre des affaires correspond aux frais généraux visés à
 l'alinéa 5, pour la part correspondant à l'activité de la société réalisée à l'étranger et aux rendements, bénéfices
 en capital et bénéfices de réévaluation sur participations. Le chiffre des affaires réalisé en Suisse, hors
 rendements, bénéfices en capital et bénéfices de réévaluation sur participations, est imposable conformément
 au groupe correspondant à sa nature.
-4 Pour les sociétés de base visées à l'alinéa 2, le chiffre des affaires est constitué exclusivement des frais
+4
+Pour les sociétés de base visées à l'alinéa 2, le chiffre des affaires est constitué exclusivement des frais
 généraux visés à l'alinéa 5.
-5 Les frais généraux retenus sont composés de toutes les charges afférentes au for fiscal genevois ressortant
+5
+Les frais généraux retenus sont composés de toutes les charges afférentes au for fiscal genevois ressortant
 du compte de résultat et de l’annexe, établis conformément aux articles 959b et 959c du code des obligations,
 à l'exclusion :
 a) du prix de revient de la marchandise vendue;
@@ -414,7 +396,8 @@ j) des pertes sur débiteurs;
 k) des redevances et des royalties;
 l) des frais de constitution de la société (y compris les amortissements).
 Art. 12B(251) Coefficients applicables au chiffre des affaires
-1 Les coefficients sur le chiffre des affaires sont les suivants :
+1
+Les coefficients sur le chiffre des affaires sont les suivants :
 N°
 
 Groupes professionnels
@@ -454,6 +437,10 @@ rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi g�
 
 Appareils et fournitures médicales
 Architectes et géomètres
+
+1,2(244)
+2,8(251)
+
 (235)
 
 Journalistes et écrivains
@@ -531,8 +518,6 @@ vente)
 45. Produits pétroliers et autres énergies :
 importateurs, grossistes et réseaux de distribution
 
-1,2(244)
-2,8(251)
 0,1(251)
 1,3
 2,6
@@ -579,23 +564,6 @@ rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi g�
 Comptables et fiduciaires
 Commissaires-priseurs
 
-0,9(244)
-3,7(251)
-
-Coutelleries, articles de ménage
-
-0,2(240)
-
-Artisanat : bois, poterie, céramique, etc.
-
-0,4(251)
-
-Travaux de secrétariat, traductions et bureaux
-d'adresses
-(108)
-
-1,4(251)
-
 54.
 55.
 56.
@@ -607,21 +575,40 @@ d'adresses
 62.
 63.
 
-Matières premières : commerce de gros
+(108)
 
-0,1(240)
+0,9(244)
+3,7(251)
 
 (108)
 
-(235)
+Coutelleries, articles de ménage
+
+0,2(240)
 
 (235)
+
+Artisanat : bois, poterie, céramique, etc.
+
+0,4(251)
+
+(235)
+
+Travaux de secrétariat, traductions et bureaux
+d'adresses
+Matières premières : commerce de gros
+
+1,4(251)
+0,1(240)
 
 (124)
 (114)
 (221)
 
 Droits d’auteur
+
+0,7(251)
+
 (108)
 
 Ecoles privées
@@ -682,7 +669,6 @@ et géologues
 92.
 93. Location de matériels divers
 
-0,7(251)
 0,8(251)
 1,0(240)
 0,6
@@ -896,16 +882,21 @@ déclarants en douane
 168.
 169. Vitrerie, stores et encadrements
 0,5(257)
-2 Sur la part du chiffre des affaires constituée par des commissions, le coefficient est uniformément de 4,5‰
-sous réserve d’un taux différent fixé pour un groupe professionnel particulier. (108)
-3 Le coefficient applicable aux gains réalisés par un contribuable sur des opérations immobilières est de
+2
+Sur la part du chiffre des affaires constituée par des commissions, le coefficient est uniformément de 4,5‰
+sous réserve d’un taux différent fixé pour un groupe professionnel particulier.(108)
+3
+Le coefficient applicable aux gains réalisés par un contribuable sur des opérations immobilières est de
 5,5‰.(108)
-4 Sauf disposition contraire, le coefficient applicable est le même pour tous les stades d’activité d’un même
+4
+Sauf disposition contraire, le coefficient applicable est le même pour tous les stades d’activité d’un même
 groupe professionnel. Lorsqu’une fabrique vend au détail une partie de sa production, cette part est taxée au
 taux des ventes au détail si un tel taux est prévu.(108)
-5 Par ventes en gros, il faut entendre les ventes de marchandises à une entreprise en vue de leur transformation
+5
+Par ventes en gros, il faut entendre les ventes de marchandises à une entreprise en vue de leur transformation
 ou de leur revente.(108)
-6 Les intérêts des placements effectués par les entreprises qui n’ont pas une vocation financière sont imposés
+6
+Les intérêts des placements effectués par les entreprises qui n’ont pas une vocation financière sont imposés
 selon le coefficient applicable aux « intérêts actifs ».(164)
 Art. 12C(251) Intensité de rendement
 Lors de la détermination de l’intensité de rendement au sens de l’article 307B, alinéa 4, de la loi, les principes
@@ -939,7 +930,8 @@ a) le conseiller administratif chargé des finances de la Ville de Genève qui l
 représenter par une personne de son choix;(213)
 b) le chef du service de la taxe professionnelle communale de la Ville de Genève qui en est le secrétaire;
 c) l’adjoint à la direction du service de la taxe professionnelle communale de la Ville de Genève;
-d) un membre représentant le département des finances et des ressources humaines (245);
+d) un membre représentant le département des finances, des ressources humaines et des affaires
+extérieures(259);
 e) un membre délégué par l’Association des communes genevoises;
 f) 3 représentants des milieux économiques.
 Art. 13A Rémunération des membres(242)
@@ -978,40 +970,52 @@ ou étrangères, domiciliées à Genève, qui ont pour but l’assistance des in
 personnelle conformément à l’article 377, lettre d, de la loi.
 Art. 27
 Chômeurs
-1 Les contribuables qui ont chômé plus de 6 mois dans une année et qui n’ont pas d’autres ressources que leur
+1
+Les contribuables qui ont chômé plus de 6 mois dans une année et qui n’ont pas d’autres ressources que leur
 salaire et les allocations diverses de chômage ou de crise peuvent demander l’exonération de la taxe
 personnelle pour ladite année.
-2 Les demandes, accompagnées de pièces justificatives, doivent être adressées au département des finances
-et des ressources humaines(245) dans les 30 jours qui suivent la fin de la période de 6 mois de chômage.
-3 La présente disposition ne dispense pas les contribuables, au bénéfice d’un permis de séjour, qui sont en
-cours de période de chômage inférieure à six mois, de l’obligation de payer la taxe personnelle lors du
+2
+Les demandes, accompagnées de pièces justificatives, doivent être adressées au département des finances,
+des ressources humaines et des affaires extérieures(259) dans les 30 jours qui suivent la fin de la période de
+6 mois de chômage.
+3
+La présente disposition ne dispense pas les contribuables, au bénéfice d’un permis de séjour, qui sont en
+cours de période de chômage inférieure à 6 mois, de l’obligation de payer la taxe personnelle lors du
 renouvellement du permis.
-4 Dans ce cas, si la période de chômage se prolonge au-delà de 6 mois, il en est tenu compte lors du
-renouvellement du permis l’année suivante; les dispenses de paiement sont accordées par le département des
-finances et des ressources humaines(245).
+
 Source SILGENEVE PUBLIC, 8
 
 rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
+4
+
+Dans ce cas, si la période de chômage se prolonge au-delà de 6 mois, il en est tenu compte lors du
+renouvellement du permis l’année suivante; les dispenses de paiement sont accordées par le département des
+finances, des ressources humaines et des affaires extérieures(259).
 
 Chapitre II
 
 Impôt sur les chiens
 
 Art. 28(228) Perception de l'impôt et des taxes
-1 L'administration fiscale cantonale procède à la perception de l'impôt sur les chiens et des taxes mentionnées
+1
+L'administration fiscale cantonale procède à la perception de l'impôt sur les chiens et des taxes mentionnées
 à l'alinéa 3 du présent article par voie de bordereau.
-2 La délivrance de la marque de contrôle, aux conditions énoncées par l'article 16, alinéa 4, de la loi sur les
+2
+La délivrance de la marque de contrôle, aux conditions énoncées par l'article 16, alinéa 4, de la loi sur les
 chiens, du 18 mars 2011, est indépendante du paiement de l'impôt par le contribuable.
-3 Les détenteurs de chiens exonérés du paiement de l'impôt selon l'article 394 de la loi, qui demeurent toutefois
+3
+Les détenteurs de chiens exonérés du paiement de l'impôt selon l'article 394 de la loi, qui demeurent toutefois
 soumis au paiement des taxes destinées à lutter contre les épizooties et à la couverture des dommages
 provoqués par les chiens errants, acquittent un émolument de perception de 5 francs.
 Art. 29(228) Commune déterminante pour la perception des centimes additionnels
 Est déterminante pour la perception des centimes additionnels communaux la commune de domicile du
 détenteur au moment de la taxation.
 Art. 29A(228) Calcul de l’impôt et remboursement du trop perçu
-1 Si la date du début de la détention du chien coïncide avec le premier jour d'un trimestre, l’impôt est dû dès ce
+1
+Si la date du début de la détention du chien coïncide avec le premier jour d'un trimestre, l’impôt est dû dès ce
 trimestre; sinon, il est dû dès le trimestre suivant.
-2 Le remboursement de l'impôt perçu en trop en cas de fin de détention ou de départ du détenteur hors du
+2
+Le remboursement de l'impôt perçu en trop en cas de fin de détention ou de départ du détenteur hors du
 canton est effectué sur demande et présentation des justificatifs requis.
 
 Chapitre IIA
@@ -1031,64 +1035,77 @@ Chapitre III
 Impôt sur les véhicules à moteur et sur leurs remorques
 
 Art. 30(193) Délégation de compétence
-Le département des infrastructures(245), soit pour lui l’office cantonal des véhicules (247), est compétent pour
-calculer, notifier et percevoir l’impôt sur les véhicules à moteur et sur leurs remorques.
+Le département de la santé et des mobilités(259), soit pour lui l’office cantonal des véhicules(247), est compétent
+pour calculer, notifier et percevoir l’impôt sur les véhicules à moteur et sur leurs remorques.
 Art. 31(193) Coefficient de conversion
-1 Lorsque la puissance effective du véhicule n’est pas connue, le coefficient de conversion suivant est
+1
+Lorsque la puissance effective du véhicule n’est pas connue, le coefficient de conversion suivant est
 applicable :
 a) pour les voitures de tourisme (art. 415 de la loi) : 0,045 kW/cm3;
 b) pour les motocycles, tricycles et quadricycles (art. 418 de la loi) : 0,055 kW/cm3.
-2 Ce coefficient est multiplié par la cylindrée exprimée en cm 3 et permet ainsi d’obtenir les kW fiscalement
+2
+Ce coefficient est multiplié par la cylindrée exprimée en cm3 et permet ainsi d’obtenir les kW fiscalement
 imposables.
 Art. 32(193) Exonération
-1 Les véhicules spécialement aménagés et utilisés exclusivement pour le transport d’une personne gravement
+1
+Les véhicules spécialement aménagés et utilisés exclusivement pour le transport d’une personne gravement
 infirme sont exonérés de l’impôt sur les véhicules à moteur lorsque leur détenteur est régulièrement assisté par
 une institution d’aide aux infirmes et que son revenu imposable ne dépasse pas le seuil fixé par le département
-des infrastructures(245).
-2 Les véhicules spécialement aménagés pour le transport professionnel de personnes en situation de handicap
+de la santé et des mobilités(259).
+2
+Les véhicules spécialement aménagés pour le transport professionnel de personnes en situation de handicap
 utilisés pour exercer les activités régies par la loi sur les taxis et les voitures de transport avec chauffeur, du
 28 janvier 2022, sont exonérés de l’impôt sur les véhicules à moteur pour une durée limitée. La durée
-d'exonération doit permettre de compenser le montant afférent à l'adaptation du véhicule. (255)
-3 Le détenteur, titulaire d’une carte de forain délivrée dans le canton, bénéficie de 50% d’exonération sur les
+d'exonération doit permettre de compenser le montant afférent à l'adaptation du véhicule.(255)
+3
+Le détenteur, titulaire d’une carte de forain délivrée dans le canton, bénéficie de 50% d’exonération sur les
 véhicules destinés au transport de choses (au sens des art. 416 et 422, al. 1, de la loi), s’ils sont utilisés
 exclusivement pour l’activité foraine.(255)
-4 Dans le but d’inciter à l’acquisition de véhicules de faible consommation ou peu polluants, le Conseil d’Etat
+4
+Dans le but d’inciter à l’acquisition de véhicules de faible consommation ou peu polluants, le Conseil d’Etat
 détermine chaque année, par voie d’arrêté, les modèles mis au bénéfice d’une exonération s’appliquant depuis
-la date de première mise en circulation du véhicule jusqu’à la fin de l’année en cours ainsi que les deux années
-suivantes. Le département des infrastructures (245) est chargé d’établir un récapitulatif annuel des actions
-engagées et de l’intégrer au rapport annuel de gestion de l’Etat de Genève.(255)
-5 Sont réputés de faible consommation les véhicules dont le quotient consommation/poids est inférieur à la
-valeur fixée par arrêté du Conseil d’Etat.(255)
+la date de première mise en circulation du véhicule jusqu’à la fin de l’année en cours ainsi que les 2 années
 Source SILGENEVE PUBLIC, 9
 
 rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
-6 Sont réputés peu polluants les véhicules qui respectent la norme ou le label fixé par arrêté du Conseil d’Etat. (255)
-7 Pour les modèles qui devraient être ajoutés à la liste du Conseil d’Etat, la demande d’exonération doit être
-
-formulée par l’importateur, en fournissant les données nécessaires. (255)
-8 Sous l’égide du département des infrastructures (245), il est institué un groupe de travail chargé d’étudier la
-préparation de l’arrêté annuel du Conseil d’Etat. Il est composé comme suit :
+suivantes. Le département de la santé et des mobilités(259) est chargé d’établir un récapitulatif annuel des actions
+engagées et de l’intégrer au rapport annuel de gestion de l’Etat de Genève.(255)
+5
+Sont réputés de faible consommation les véhicules dont le quotient consommation/poids est inférieur à la
+valeur fixée par arrêté du Conseil d’Etat.(255)
+6
+Sont réputés peu polluants les véhicules qui respectent la norme ou le label fixé par arrêté du Conseil d’Etat.(255)
+7
+Pour les modèles qui devraient être ajoutés à la liste du Conseil d’Etat, la demande d’exonération doit être
+formulée par l’importateur, en fournissant les données nécessaires.(255)
+8
+Sous l’égide du département de la santé et des mobilités(259), il est institué un groupe de travail chargé d’étudier
+la préparation de l’arrêté annuel du Conseil d’Etat. Il est composé comme suit :
 a) 1 représentant de l’office cantonal des véhicules(247);
 b) 1 représentant de l’office cantonal de l’énergie(233);
-c) 1 représentant du service de l’air, du bruit et des rayonnements non ionisants. (255)
+c) 1 représentant du service de l’air, du bruit et des rayonnements non ionisants.(255)
 Art. 33(193) Frais de rappel
 Le supplément pour frais de rappel d’impôt s’élève à 10 francs par bordereau.
 [Art. 34, 35](193)
 Art. 36(2) Ambulances
-1 Les ambulances sont des voitures automobiles spécialement aménagées et utilisées exclusivement pour le
+1
+Les ambulances sont des voitures automobiles spécialement aménagées et utilisées exclusivement pour le
 transport de personnes malades ou blessées, étendues sur un lit portatif.
-2 Pour bénéficier du tarif prévu à l’article 421 de la loi, les détenteurs d’ambulances doivent fournir chaque
+2
+Pour bénéficier du tarif prévu à l’article 421 de la loi, les détenteurs d’ambulances doivent fournir chaque
 année à l’office cantonal des véhicules(247) une attestation signée du médecin cantonal, établissant qu’après
 examen, le véhicule a été reconnu en bon état d’entretien intérieur et qu’il présente les qualités d’hygiène et de
 confort que l’on peut exiger d’une ambulance.
 Art. 37(193) Plaques professionnelles(218)
-1 Les détenteurs de plaques professionnelles paient un impôt annuel de :
+1
+Les détenteurs de plaques professionnelles paient un impôt annuel de :
 a) 100 francs pour les motocycles, y compris les motocycles légers;
 b) 50 francs pour les motocycles légers seulement;
 c) 100 francs pour les tracteurs agricoles et les véhicules agricoles;
 d) 430 francs pour les autres véhicules à moteur;
 e) 130 francs pour les remorques et semi-remorques.
-2 Les articles 413, 423, 424, 425, 429, 430 et 430A de la loi sont applicables aux impôts prévus par le présent
+2
+Les articles 413, 423, 424, 425, 429, 430 et 430A de la loi sont applicables aux impôts prévus par le présent
 article.(218)
 Art. 38(46)
 Art. 39(2) Barème applicable
@@ -1102,29 +1119,39 @@ Chapitre IIIA
 Impôt sur les bateaux
 
 Art. 40(218) Délégation de compétence
-Le département des infrastructures(245), soit pour lui l’office cantonal des véhicules (247), est compétent pour
-calculer, notifier et percevoir l’impôt sur les bateaux.
+Le département de la santé et des mobilités(259), soit pour lui l’office cantonal des véhicules(247), est compétent
+pour calculer, notifier et percevoir l’impôt sur les bateaux.
 Art. 41(218)
 Art. 42(90) Calcul de l’impôt
-1 La puissance déterminante du moteur est la puissance en kilowatts (kW) fixée par le constructeur ou un
+1
+La puissance déterminante du moteur est la puissance en kilowatts (kW) fixée par le constructeur ou un
 service de contrôle. La puissance fiscale est calculée selon la formule suivante : 1 kW = 1,36 CV. Lorsque la
 puissance en kW n’est pas connue, la puissance déterminante est la puissance en chevaux fixée par le
 constructeur ou un service de contrôle.(136)
-2 L’imposition d’un bateau à moteur qui peut être muni de plusieurs moteurs de puissances différentes est
+2
+L’imposition d’un bateau à moteur qui peut être muni de plusieurs moteurs de puissances différentes est
 calculée sur la base du moteur qui a le plus de puissance.
-3 L’imposition d’un bateau à moteur équipé de plusieurs moteurs fonctionnant simultanément est calculée en
+3
+L’imposition d’un bateau à moteur équipé de plusieurs moteurs fonctionnant simultanément est calculée en
 additionnant la puissance de chaque moteur.
-4 La surface vélique déterminante est calculée conformément à l’annexe 12 de l’ordonnance fédérale sur la
-navigation dans les eaux suisses, du 8 novembre 1978.(218)
-5 Le poids déterminant est celui du bateau entièrement équipé et prêt à naviguer, muni des accessoires usuels.
-6 Lorsqu’un bateau peut être imposé selon plusieurs barèmes différents, le barème applicable est celui qui,
-dans le cas particulier, permet la perception de l’impôt annuel le plus élevé.
+
 Source SILGENEVE PUBLIC, 10
 
 rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
+4
+
+La surface vélique déterminante est calculée conformément à l’annexe 12 de l’ordonnance fédérale sur la
+navigation dans les eaux suisses, du 8 novembre 1978.(218)
+5
+Le poids déterminant est celui du bateau entièrement équipé et prêt à naviguer, muni des accessoires usuels.
+6
+Lorsqu’un bateau peut être imposé selon plusieurs barèmes différents, le barème applicable est celui qui,
+dans le cas particulier, permet la perception de l’impôt annuel le plus élevé.
 Art. 43(193) Non-paiement de l’impôt
-1 Le supplément pour frais de rappel d’impôt s’élève à 10 francs par bordereau.
-2 Le signe distinctif du bateau est annulé en cas de non-paiement de l’impôt.
+1
+Le supplément pour frais de rappel d’impôt s’élève à 10 francs par bordereau.
+2
+Le signe distinctif du bateau est annulé en cas de non-paiement de l’impôt.
 Art. 44(218)
 Art. 45(218) Modification du bateau
 Tout changement apporté à un bateau de nature à entraîner une modification de l’impôt doit être signalé, sans
@@ -1134,7 +1161,7 @@ Chapitre IV
 
 (125)
 
-[Art. 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57] (125)
+[Art. 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57](125)
 
 Chapitre V
 
@@ -1183,14 +1210,14 @@ mars 1955;
 empruntent la voie publique et relatif à la perception d’une taxe annuelle, du 24 avril 1953;
 19° arrêté relatif à la taxe des taxis, du 12 mai 1953;
 20° arrêté relatif à l’impôt sur les véhicules à moteur, du 23 octobre 1935;
+Source SILGENEVE PUBLIC, 11
+
+rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
 21° arrêté concernant les voitures de location, les plaques professionnelles et les plaques d’essai (art. 2 et
 3), du 18 avril 1950;
 22° arrêté fixant la taxe annuelle pour les voitures d’instructeur, du 21 avril 1950;
 23° règlement du 6 octobre 1958, exemptant les véhicules spéciaux d’infirmes de la taxe sur les véhicules à
 moteur;
-Source SILGENEVE PUBLIC, 11
-
-rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
 24° arrêté relatif à la perception d’un émolument administratif pour la délivrance de duplicata de reçus de
 taxe sur les chiens, du 22 août 1945;
 25° règlement du 15 février 1957, relatif à l’émolument et aux frais de publication concernant le remplacement
@@ -1243,10 +1270,6 @@ a. : 18/1 in fine, 21 in fine, 23/1 phr. 2,
 26. n. : chap. I de la deuxième partie,
 chap. II de la deuxième partie (12A-12C);
 n.t. : 13, 15/1
-27. n.t. : 24
-28. a. : 24
-29. n.t. : 5
-30. n.t. : 2/2
 
 Date
 d'adoption
@@ -1322,18 +1345,13 @@ vigueur
 01.01.1970
 01.01.1970
 
-16.01.1970
-23.06.1970
-09.10.1970
-17.11.1970
-
-01.01.1970
-04.07.1970
-01.01.1971
-01.01.1971
 Source SILGENEVE PUBLIC, 12
 
 rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
+27. n.t. : 24
+28. a. : 24
+29. n.t. : 5
+30. n.t. : 2/2
 31. n.t. : 12/2
 32. n.t. : 55
 33. n. : 2/5
@@ -1384,17 +1402,20 @@ a. : 13A
 66. n.t. : 2/2
 67. n.t. : 5A
 68. n. : 25C; n.t. : 25/2, 25A
-69. n. : 5B;
-n.t. : chap. II de la première partie,
-5A (note);
-a. : chap. IIA de la première partie
-70. n. : 25A/2-4; a. : 25C
 
+16.01.1970
+23.06.1970
+09.10.1970
+17.11.1970
 23.02.1971
 01.06.1971
 18.08.1971
 16.11.1971
 
+01.01.1970
+04.07.1970
+01.01.1971
+01.01.1971
 01.01.1971
 21.06.1971
 26.08.1971
@@ -1470,20 +1491,19 @@ a. : chap. IIA de la première partie
 25.10.1978
 22.11.1978
 07.02.1979
-23.05.1979
 
 01.01.1979
 01.01.1979
 01.01.1979
 01.01.1979
-01.01.1979
-
-04.07.1979
-
-12.07.1979
 Source SILGENEVE PUBLIC, 13
 
 rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
+69. n. : 5B;
+n.t. : chap. II de la première partie,
+5A (note);
+a. : chap. IIA de la première partie
+70. n. : 25A/2-4; a. : 25C
 71. a. : chap. V de la première partie, 11
 72. n.t. : 11B-11C
 73. n.t. : 5A
@@ -1534,11 +1554,12 @@ a. : 12A/1 (n° : 33, 35-36, 47-49, 54, 60,
 63c, 74-75, 77, 97, 106, 118, 141, 161,
 166), 12A/6-12, 12B-12C
 109. a. : 11
-110. n. : 5C
-111. n.t. : 5A
-112. n. : 9E; n.t. : 9D
-113. n.t. : 2/2
 
+23.05.1979
+
+01.01.1979
+
+04.07.1979
 08.08.1979
 05.09.1979
 21.11.1979
@@ -1560,6 +1581,7 @@ a. : 12A/1 (n° : 33, 35-36, 47-49, 54, 60,
 08.06.1983
 17.08.1983
 
+12.07.1979
 18.08.1979
 01.01.1980
 01.01.1980
@@ -1626,19 +1648,15 @@ a. : 12A/1 (n° : 33, 35-36, 47-49, 54, 60,
 01.01.1986
 
 21.05.1986
-09.07.1986
-06.10.1986
-05.11.1986
-05.11.1986
 
 01.01.1986
-17.07.1986
-01.01.1987
-13.11.1986
-01.01.1987
 Source SILGENEVE PUBLIC, 14
 
 rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
+110. n. : 5C
+111. n.t. : 5A
+112. n. : 9E; n.t. : 9D
+113. n.t. : 2/2
 114. n. : 12A/1 (n° : 49, 97);
 n.t. : 12A/1 (n° : 44, 63, 89-91, 93-94,
 96, 98-100, 103-104, 109, 112-113,
@@ -1688,12 +1706,17 @@ n.t. : 12A/1 (n° : 3-9, 12-14, 22-25, 27,
 a. : 12A/1 (n° : 19, 21)
 143. n.t. : 11C, 12
 144. n.t. : 11
-145. n.t. : 2/2
-146. n.t. : 5A
-147. n.t. : 12A/1 (n° : 89-100, 102-104, 110111, 114-115, 117, 119-120, 122-127,
 
+09.07.1986
+06.10.1986
+05.11.1986
+05.11.1986
 08.12.1986
 
+17.07.1986
+01.01.1987
+13.11.1986
+01.01.1987
 01.01.1987
 
 14.01.1987
@@ -1766,19 +1789,15 @@ a. : 12A/1 (n° : 19, 21)
 
 05.09.1990
 31.10.1990
-31.10.1990
-21.11.1990
-03.12.1990
 
 01.01.1991
 01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
-
 Source SILGENEVE PUBLIC, 15
 
 rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
+145. n.t. : 2/2
+146. n.t. : 5A
+147. n.t. : 12A/1 (n° : 89-100, 102-104, 110111, 114-115, 117, 119-120, 122-127,
 129-131, 134, 138-140, 146-147, 151,
 153, 163, 165, 168)
 148. n. : 41/4; n.t. : 36A
@@ -1827,10 +1846,14 @@ a. : chap. V de la première partie, 11
 177. n.t. : 12A/1 (n° : 11d, 15b)
 178. n.t. : 11C, 12
 179. n.t. : 5A
-180. n.t. : 12A/1 (n° : 86-87, 100, 103-105,
-107-110, 112, 130, 143-148, 150,
-155-156, 159-160, 162, 164, 169)
-181. n.t. : 11C, 12
+
+31.10.1990
+21.11.1990
+03.12.1990
+
+01.01.1991
+01.01.1991
+01.01.1991
 
 10.12.1990
 16.09.1991
@@ -1911,19 +1934,17 @@ a. : chap. V de la première partie, 11
 14.02.1996
 30.10.1996
 18.12.1996
-18.12.1996
 
 01.01.1996
 01.01.1997
 01.01.1997
-01.01.1997
-
-22.10.1997
-
-01.01.1998
 Source SILGENEVE PUBLIC, 16
 
 rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
+180. n.t. : 12A/1 (n° : 86-87, 100, 103-105,
+107-110, 112, 130, 143-148, 150,
+155-156, 159-160, 162, 164, 169)
+181. n.t. : 11C, 12
 182. n.t. : 5A
 183. n.t. : 12A/1 (n° : 3-9, 11-15, 23-25, 2730, 37-38, 40, 44, 49, 51-52, 58-59, 6264, 66-67, 70-71, 76-79, 85)
 184. n.t. : 11C, 12
@@ -1971,15 +1992,16 @@ a. : 12A/1 (n° : 27b)
 209. n.t. : 11C, 12
 210. n.t. : 12A/1 (n° : 28, 93, 94, 96, 98,
 101, 102, 111, 113, 115, 117, 119, 120,
-123, 124, 125, 126, 127, 131a, 135,
-143, 153, 154)
-211. n. : 27A, 28A, (d. : 29A >> 29B) 29A;
-n.t. : 28, 29
-212. n.t. : 11C, 12
 
+18.12.1996
+
+01.01.1997
+
+22.10.1997
 12.11.1997
 08.12.1997
 
+01.01.1998
 01.01.1998
 01.01.1998
 
@@ -2063,16 +2085,14 @@ n.t. : 28, 29
 01.01.2007
 01.01.2007
 
-05.09.2007
-
-01.01.2008
-
-21.11.2007
-
-01.01.2008
 Source SILGENEVE PUBLIC, 17
 
 rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
+123, 124, 125, 126, 127, 131a, 135,
+143, 153, 154)
+211. n. : 27A, 28A, (d. : 29A >> 29B) 29A;
+n.t. : 28, 29
+212. n.t. : 11C, 12
 213. n. : 13 (note);
 n.t. : 12A/1 (n° : 3, 5, 7, 8, 9, 11b, 12a,
 14, 15, 16, 31a, 31b, 34, 42, 44, 47,
@@ -2126,14 +2146,15 @@ a. : 12A/1 (n° : 123, 126, 136c)
 (30, 32/1, 32/3, 32/7, 40)
 230. n.t. : Remplacement de « service de
 protection de l’air » par « service de
-l’air, du bruit et des rayonnements non
-ionisants » : 32/7c
-231. n.t. : 11C, 12
-232. n.t. : 12A/1 (n° : 53, 55, 87, 89, 90, 94,
-98, 102, 105, 108, 122, 136a, 136b,
 
+05.09.2007
+
+01.01.2008
+
+21.11.2007
 17.12.2007
 
+01.01.2008
 01.01.2008
 
 11.11.2008
@@ -2190,15 +2211,14 @@ ionisants » : 32/7c
 
 14.11.2012
 
-28.11.2012
-19.12.2012
-
-01.01.2013
-01.01.2013
-
 Source SILGENEVE PUBLIC, 18
 
 rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
+l’air, du bruit et des rayonnements non
+ionisants » : 32/7c
+231. n.t. : 11C, 12
+232. n.t. : 12A/1 (n° : 53, 55, 87, 89, 90, 94,
+98, 102, 105, 108, 122, 136a, 136b,
 138, 145, 147, 148, 162, 163, 165);
 a. : 12A/1 (n° : 119)
 233. n.t. : rectification selon 7C/1, B 2 05
@@ -2252,9 +2272,12 @@ a. : 12B/1 (n° : 120)
 254. n.t. : 11C, 12
 255. n. : (d. : 32/2-7 >> 32/3-8) 32/2
 256. n.t. : 11C, 12
-257. n.t. : 12B/1 (n° : 86, 93, 96, 100, 111,
-113, 134, 135, 140, 151, 155, 156, 157,
-159, 169)
+
+28.11.2012
+19.12.2012
+
+01.01.2013
+01.01.2013
 
 04.03.2013
 
@@ -2325,22 +2348,33 @@ a. : 12B/1 (n° : 120)
 10.11.2021
 19.10.2022
 16.11.2022
-21.12.2022
 
 01.01.2022
 01.11.2022
 01.01.2023
-01.01.2023
-
 Source SILGENEVE PUBLIC, 19
 
 rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
+257. n.t. : 12B/1 (n° : 86, 93, 96, 100, 111,
+113, 134, 135, 140, 151, 155, 156, 157,
+159, 169)
 258. n.t. : cons.;
 a. : 1re partie, chap. IV de la 1re partie,
 10
+259. n.t. : rectification selon 7C/1, B 2 05
+(13/d, 27/2, 27/4, 30, 32/1, 32/4, 32/8
+phr. 1, 40)
+
+21.12.2022
+
+01.01.2023
 
 15.02.2023
 
 18.02.2023
+
+29.08.2023
+
+29.08.2023
 
 Source SILGENEVE PUBLIC, 20
