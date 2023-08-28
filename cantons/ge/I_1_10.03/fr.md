@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "I 1 10.03"
 title: "Règlement d'application des dispositions fédérales sur l'indication des prix"
 lang: "fr"
-version: "2019-02-18"
-source: "https://www.lexfind.ch/tolv/218605/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231810/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31990"
 format: "pdf"
 ---
 
-rsGE I 1 10.03: Règlement d’application des dispositions fédérales sur l'indication ...
+rsGE I 1 10.03: Règlement d’application des dispositions fédérales sur l'indication des prix ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 18 février 2019
+Dernières modifications au 29 août 2023
 
 Règlement d’application des
 dispositions fédérales sur
@@ -39,8 +39,9 @@ Le présent règlement désigne les autorités cantonales chargées de mettre en
 sur l’indication des prix.
 Art. 2
 Autorités compétentes
-1 Le département de la sécurité, de l'emploi et de la santé(3) est chargé de l’application des dispositions légales
-mentionnées en préambule; ses compétences sont exercées conformément aux alinéas 2 et 3.
+1 Le département chargé de la régulation du commerce (4) ainsi que le département chargé de la sécurité (4)
+mettent en œuvre les dispositions légales mentionnées en préambule; leurs compétences sont exercées
+conformément aux alinéas 2 et 3.
 2 Le service de police du commerce et de lutte contre le travail au noir (1) assure la mise en œuvre des articles
 16 à 20 de la loi fédérale contre la concurrence déloyale, du 19 décembre 1986, et de l’ordonnance fédérale
 sur l’indication des prix, du 11 décembre 1978; il procède aux contrôles et enquêtes préliminaires.
@@ -85,3 +86,12 @@ vigueur
 04.09.2018
 18.02.2019
 Source SILGENEVE PUBLIC, 1
+
+rsGE I 1 10.03: Règlement d’application des dispositions fédérales sur l'indication des prix ...
+4. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+
+29.08.2023
+
+29.08.2023
+
+Source SILGENEVE PUBLIC, 2
