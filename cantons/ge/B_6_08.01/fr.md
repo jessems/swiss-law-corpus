@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "B 6 08.01"
 title: "Règlement d'application de la loi sur le renforcement de la péréquation financière intercommunale et le développement de l'intercommunalité"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/218263/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231743/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31832"
 format: "pdf"
 ---
 
-rsGE B 6 08.01: Règlement d'application de la loi sur le renforcement de la péréquation ...
+rsGE B 6 08.01: Règlement d'application de la loi sur le renforcement de la péréquation financière ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 14 mai 2019
+Dernières modifications au 29 août 2023
 
 Règlement d'application de la loi
 sur le renforcement de la
@@ -50,8 +50,8 @@ communes prévues par la loi, à l’exception des subventions du ressort du Fon
 par l’article 27 de la loi.
 Art. 2
 Autorité compétente
-L’autorité d’exécution au sens de l’article 23 de la loi est le département des finances et des ressources
-humaines(4).
+L’autorité d’exécution au sens de l’article 23 de la loi est le département des finances, des ressources humaines
+et des affaires extérieures(7).
 
 Chapitre II
 
@@ -60,21 +60,24 @@ de capacité financière
 
 Art. 3
 Principe
-1 La prise en charge des intérêts des dettes des communes prévue par les articles 14 et suivants de la loi porte,
+1
+La prise en charge des intérêts des dettes des communes prévue par les articles 14 et suivants de la loi porte,
 aux conditions et à raison du taux définis aux articles 4 à 6 ci-après :
 a) sur le 90% des intérêts comptabilisés au titre de l’ensemble des dettes à court, moyen et long termes, et
 b) à concurrence de la valeur historique du patrimoine administratif, sous déduction des amortissements
 cumulés.
-2 Le taux de prise en charge est fonction d’une part de l’indice de capacité financière (ICF) de chaque commune
+2
+Le taux de prise en charge est fonction d’une part de l’indice de capacité financière (ICF) de chaque commune
 et d’autre part de l’écart entre le taux de centime additionnel de la commune et le taux de 48 centimes (taux
 neutre).
-3 Est déterminant l’indice général de capacité financière tel que déterminé par le département des finances et
-des ressources humaines(4), en vertu du règlement concernant le calcul de la capacité financière des communes,
-du 3 avril 1974, pour la deuxième année précédant l’année pour laquelle la prise en charge des intérêts est
-calculée.
+3
+Est déterminant l’indice général de capacité financière tel que déterminé par le département des finances, des
+ressources humaines et des affaires extérieures(7), en vertu du règlement concernant le calcul de la capacité
+financière des communes, du 3 avril 1974, pour la deuxième année précédant l’année pour laquelle la prise en
+charge des intérêts est calculée.
 Source SILGENEVE PUBLIC, 1
 
-rsGE B 6 08.01: Règlement d'application de la loi sur le renforcement de la péréquation ...
+rsGE B 6 08.01: Règlement d'application de la loi sur le renforcement de la péréquation financière ...
 Art. 4
 Communes non éligibles à la prise en charge des intérêts
 N’ont pas droit à la prise en charge des intérêts de leurs dettes les communes :
@@ -82,9 +85,11 @@ a) dont l’indice de capacité financière est supérieur à 80;
 b) dont le taux de centime additionnel est inférieur à 38.
 Art. 5
 Indice de capacité financière donnant droit à la prise en charge maximale
-1 Les communes présentant un indice de capacité financière inférieur à 45 ont droit à la prise en charge
+1
+Les communes présentant un indice de capacité financière inférieur à 45 ont droit à la prise en charge
 maximale des intérêts de leurs dettes.
-2 Est réservée la réduction du taux de prise en charge à raison du taux de centime additionnel, selon l’article 6,
+2
+Est réservée la réduction du taux de prise en charge à raison du taux de centime additionnel, selon l’article 6,
 lettre b, ci-après.
 Art. 6
 Taux de prise en charge
@@ -108,51 +113,57 @@ Art. 8
 
 Informations à fournir par le département de l'instruction publique, de la formation et de la
 jeunesse(4)
-1 Le département de l’instruction publique, de la formation et de la jeunesse (4) fournit au département des
-finances et des ressources humaines (4), avant le 28 février de chaque année et pour chaque commune, la liste
-en sa possession des places d’accueil dans les structures d’accueil de la petite enfance, au 31 décembre de
-l’année précédente.
-2 Sur requête du département des finances et des ressources humaines (4), le département de l’instruction
-publique, de la formation et de la jeunesse(4) fournit tout renseignement additionnel en sa possession quant aux
-modalités d’exploitation des places de crèche répertoriées, respectivement effectue les vérifications utiles
-auprès des structures d’accueil et des structures de coordination.
+1
+Le département de l’instruction publique, de la formation et de la jeunesse(4) fournit au département des
+finances, des ressources humaines et des affaires extérieures(7), avant le 28 février de chaque année et pour
+chaque commune, la liste en sa possession des places d’accueil dans les structures d’accueil de la petite
+enfance, au 31 décembre de l’année précédente.
+2
+Sur requête du département des finances, des ressources humaines et des affaires extérieures(7), le
+département de l’instruction publique, de la formation et de la jeunesse(4) fournit tout renseignement additionnel
+en sa possession quant aux modalités d’exploitation des places de crèche répertoriées, respectivement effectue
+les vérifications utiles auprès des structures d’accueil et des structures de coordination.
 Art. 9
 Informations à fournir par les communes
-Sur la base de la liste dressée par le département de l’instruction publique, de la formation et de la jeunesse (4),
-communiquée par le département des finances et des ressources humaines (4), les communes indiquent à ce
-dernier, au plus tard au 30 avril de chaque année :
+Sur la base de la liste dressée par le département de l’instruction publique, de la formation et de la jeunesse(4),
+communiquée par le département des finances, des ressources humaines et des affaires extérieures(7), les
+communes indiquent à ce dernier, au plus tard au 30 avril de chaque année :
 a) le nombre de places d’accueil pour la petite enfance, au sens de l’article 18, alinéa 1, de la loi, effectivement
 exploitées au 31 décembre de l’année précédente;
 b) les financements privés à déduire au sens de l’article 18, alinéa 2, de la loi.
 Art. 10
-Informations à fournir par le département de la cohésion sociale(5)
-Le service chargé des affaires communales(6) communique au département des finances et des ressources
-humaines(4), au plus tard au 20 juin de chaque année et pour chaque commune, le montant du patrimoine
-administratif, des dettes et des intérêts comptabilisés au 31 décembre de l’année précédente, ainsi que les
-revenus de la taxe professionnelle communale (sans les dégrèvements) durant la même année.
+Informations à fournir par le département des institutions et du numérique(7)
+Le service chargé des affaires communales(6) communique au département des finances, des ressources
+humaines et des affaires extérieures(7), au plus tard au 20 juin de chaque année et pour chaque commune, le
+montant du patrimoine administratif, des dettes et des intérêts comptabilisés au 31 décembre de l’année
+précédente, ainsi que les revenus de la taxe professionnelle communale (sans les dégrèvements) durant la
+même année.
 Art. 11
 Notification aux communes des montants des contributions et allocations
-1 Au plus tard le 30 juin de chaque année, le département des finances et des ressources humaines (4) notifie à
-chaque commune les montants des contributions et allocations calculées en vertu de la loi et du présent
-règlement.
-2 Le département des finances et des ressources humaines (4) joint à sa notification un tableau récapitulatif des
-contributions et allocations concernant toutes les communes. Ce tableau mentionne également les données
-utilisées aux fins du calcul des contributions et allocations.
+1
+Au plus tard le 30 juin de chaque année, le département des finances, des ressources humaines et des affaires
+extérieures(7) notifie à chaque commune les montants des contributions et allocations calculées en vertu de la
+loi et du présent règlement.
+2
+Le département des finances, des ressources humaines et des affaires extérieures(7) joint à sa notification un
+tableau récapitulatif des contributions et allocations concernant toutes les communes. Ce tableau mentionne
+également les données utilisées aux fins du calcul des contributions et allocations.
 Art. 12
 
 Communication au Fonds intercommunal
 Source SILGENEVE PUBLIC, 2
 
-rsGE B 6 08.01: Règlement d'application de la loi sur le renforcement de la péréquation ...
-Simultanément à la notification aux communes selon l’article 11 ci-dessus, le département des finances et des
-ressources humaines(4) communique au Fonds intercommunal le montant total des contributions des communes
-pour le financement de la prise en charge des intérêts selon le chapitre III du titre II de la loi.
+rsGE B 6 08.01: Règlement d'application de la loi sur le renforcement de la péréquation financière ...
+Simultanément à la notification aux communes selon l’article 11 ci-dessus, le département des finances, des
+ressources humaines et des affaires extérieures(7) communique au Fonds intercommunal le montant total des
+contributions des communes pour le financement de la prise en charge des intérêts selon le chapitre III du titre
+II de la loi.
 Art. 13
 Versement des allocations aux communes et contributions au Fonds intercommunal
-Le département des finances et des ressources humaines(4) verse mensuellement les allocations prévues par
-la loi, autant en faveur des communes que du Fonds intercommunal, dans le cadre du versement des acomptes
-des centimes additionnels selon l’article 300 de la loi générale sur les contributions publiques, du 9 novembre
-1887.
+Le département des finances, des ressources humaines et des affaires extérieures(7) verse mensuellement les
+allocations prévues par la loi, autant en faveur des communes que du Fonds intercommunal, dans le cadre du
+versement des acomptes des centimes additionnels selon l’article 300 de la loi générale sur les contributions
+publiques, du 9 novembre 1887.
 
 Chapitre IV
 
@@ -168,10 +179,12 @@ Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 Art. 16
 Dispositions transitoires
-1 Les dates et délais prévus au chapitre III du présent règlement ne sont pas applicables en 2009. Le
+1
+Les dates et délais prévus au chapitre III du présent règlement ne sont pas applicables en 2009. Le
 département des finances fixe lui-même les délais aux autorités concernées pour la communication des
 informations nécessaires au calcul des contributions et allocations pour 2010.
-2 En 2009, le département des finances est habilité à communiquer aux communes et au Fonds intercommunal
+2
+En 2009, le département des finances est habilité à communiquer aux communes et au Fonds intercommunal
 les estimations des contributions et allocations sur la base des données d’ores et déjà en sa disposition, avant
 la notification formelle au sens de l’article 11 ci-dessus, à titre de renseignement en vue de l’élaboration des
 budgets municipaux.
@@ -216,14 +229,13 @@ par les points ( 48 : 100% ) et ( 38 : 0% ). Si Cent est inférieur ou égal à 
 0%.
 Source SILGENEVE PUBLIC, 3
 
-rsGE B 6 08.01: Règlement d'application de la loi sur le renforcement de la péréquation ...
+rsGE B 6 08.01: Règlement d'application de la loi sur le renforcement de la péréquation financière ...
 Tpc :
 
 taux de prise en charge en N selon l'ICF et le Cent, calculé en multipliant Tpc.icf par Tpc.cent.
 Ce taux ne peut pas être inférieur à 0% et supérieur à 100%.
 
 b) la notion de « % Int. pris en charge » s’entend du pourcentage des « Int » pris en charge, arrêté à 90%.
-
 RSG
 
 Intitulé
@@ -235,7 +247,7 @@ développement de
 l'intercommunalité
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05
-(8 (note), 8/1, 8/2, 9, 10 (note))
+(8 (note), 8/1, 8/2, 9 phr. 1, 10 (note))
 2. n.t. : rectification selon 7C/1, B 2 05
 (10 (note))
 3. n.t. : rectification selon 7C/1, B 2 05
@@ -246,6 +258,9 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05
 (10 (note))
 6. n.t. : rectification selon 7C/1, B 2 05 (10)
+7. n.t. : rectification selon 7C/1, B 2 05
+(2, 3/3, 8/1, 8/2, 9 phr. 1, 10 (note), 10,
+11/1, 11/2, 12, 13)
 
 Date
 d'adoption
@@ -278,7 +293,9 @@ vigueur
 18.02.2019
 
 14.05.2019
+29.08.2023
 
 14.05.2019
+29.08.2023
 
 Source SILGENEVE PUBLIC, 4
