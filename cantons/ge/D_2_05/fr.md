@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 2 05"
 title: "Loi sur la Banque cantonale de Genève"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/218371/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/239394/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31695"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 2 05: Loi sur la Banque cantonale de Genève (LBCGe)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 4 septembre 2018
+Dernières modifications au 29 août 2023
 
 Loi sur la Banque cantonale de
 Genève
@@ -62,7 +62,7 @@ conformément à la loi fédérale sur l’Autorité fédérale de surveillance 
 4 Le conseil d'administration assisté, le cas échéant, de la direction générale informe régulièrement le Conseil
 d'Etat de la marche des affaires de la banque. Le Conseil d'Etat peut demander toute information et tout rapport
 sur les affaires de celle-ci, y compris les rapports de l'organe de révision externe et de l'organe de l'audit interne,
-à l'exclusion de tout élément qui relève du secret bancaire. (3)
+à l'exclusion de tout élément qui relève du secret bancaire.(3)
 Art. 6(6)
 Autres dispositions applicables
 Outre la présente loi et ses dispositions d'exécution, la banque est régie par les dispositions applicables de la
@@ -118,7 +118,7 @@ c) elle détermine l’emploi du bénéfice résultant du bilan et fixe, en part
 d) elle donne décharge au conseil d’administration;
 e) elle nomme l’organe de révision;
 f) elle approuve la charte éthique de la banque, qui est soumise à la ratification du Grand Conseil; (2)
-g) elle délivre un préavis sur la fusion, la scission, la transformation et la dissolution de la banque.(6)
+g) elle délivre un préavis sur la fusion, la scission, la transformation et la dissolution de la banque. (6)
 Art. 12(3) Compétences du conseil d’administration
 1 Le conseil d'administration détermine la politique générale de la banque et la nature de ses activités en
 fonction des objectifs définis par la loi, tout en veillant à la réalisation de son but, tel qu'il est défini à l'article 2.
@@ -174,7 +174,7 @@ c) disposer des compétences susceptibles de contribuer effectivement au bon fon
 d) n'être l'objet d'aucune inscription au casier judiciaire relative à une condamnation à une peine privative de
 liberté ou à une peine pécuniaire de plus de 180 jours-amende.(6)
 9 Les candidats fournissent tout document utile au Conseil d'Etat, respectivement au conseil d'administration,
-afin de permettre la vérification des conditions de nomination ou d'élection.(6)
+afin de permettre la vérification des conditions de nomination ou d'élection. (6)
 Art. 13(6) Nomination des administrateurs désignés par les collectivités publiques
 1 La nomination des membres du conseil d’administration délégués par les collectivités publiques fait l'objet d'un
 arrêté du Conseil d'Etat. Cette nomination doit intervenir avant le 31 mars précédant l'assemblée générale, qui
@@ -328,20 +328,20 @@ b) les avoirs de libre passage d'un adhérent et les dépôts des institutions d
 Source SILGENEVE PUBLIC, 5
 
 rsGE D 2 05: Loi sur la Banque cantonale de Genève (LBCGe)
-2 La banque communique trimestriellement au département des finances et des ressources humaines (7) le total
+2 La banque communique trimestriellement au département des finances, des ressources humaines et des
 
-des engagements du canton pris en vertu de l'alinéa 1.
+affaires extérieures(8) le total des engagements du canton pris en vertu de l'alinéa 1.
 Art. 26(4) Adaptation des statuts de la banque
 Vu les modifications apportées à la présente loi et l’augmentation du capital social de la banque, les statuts de
 celle-ci sont adaptés en fonction des dispositions légales faisant l’objet du présent projet de loi.
+Art. 27(6)
+
 Assujettissement à l’impôt selon l’article 18
 Modifications du 29 janvier 2016
 1 Sous réserve de l'alinéa 3 du présent article, l'exonération fiscale prévue à l'article 18, alinéa 2, est
 graduellement supprimée au cours des 5 années civiles qui suivent l'entrée en vigueur des modifications du 29
 janvier 2016.
 2 Les pourcentages d'exonération s'établissent comme suit :
-Art. 27(6)
-
 Année civile
 
 Pourcentage
@@ -374,10 +374,11 @@ Genève
 Modifications :
 1. n. : 11/2g, 12/8; n.t. : 5
 2. n. : 5/4, 10/f, (d. : 12/2-8 >> 12/3-9) 12/2,
-14/5-6, 14A, 16A, 16B,
+14/5, 14/6, 14A, 16A, 16B,
 (d. : chap. VI >> chap. VII) chap. VI;
 n.t. : 11/2a, 11/2f, 12/1, 12/3b, 12/4,
-12/9, 14/2, 16, 19-25
+12/9, 14/2, 16, 19, 23;
+a. : 20, 24, 25
 3. n. : 12A;
 n.t. : 5/4, 10, 12, 14A, 15, 16, 16A, 16B;
 a. : 14
@@ -388,6 +389,8 @@ n.t. : 2/2, 5/1, 5/2, 6, 7, 11/2g, 12/5,
 12A/3, 12A/8, 13, 16, 18/2, 18/3;
 a. : chap. VI, 19
 7. n.t. : rectification selon 7C/1, B 2 05
+(25/2)
+8. n.t. : rectification selon 7C/1, B 2 05
 (25/2)
 
 Date
@@ -421,5 +424,9 @@ vigueur
 04.09.2018
 
 04.09.2018
+
+29.08.2023
+
+29.08.2023
 
 Source SILGENEVE PUBLIC, 6
