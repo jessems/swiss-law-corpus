@@ -3,24 +3,26 @@ jurisdiction: "GE"
 number: "H 1 05.08"
 title: "Règlement sur les émoluments de l’office cantonal des véhicules"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/218575/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/239404/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31534"
 format: "pdf"
 ---
 
-rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) ...
+rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) (REmOCV)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2019
+Dernières modifications au 29 août 2023
 
 Règlement sur les émoluments
 de l’office cantonal des
-véhicules(34)
+véhicules
 (REmOCV)
 
 H 1 05.08
+
+(34)
 
 du 15 décembre 1982
 (Entrée en vigueur : 1er janvier 1983)
@@ -37,17 +39,18 @@ Principes
 
 Art. 1(1)
 Disposition générale
-Le département des infrastructures(33) (ci-après : département), soit pour lui l’office cantonal des véhicules (34),
-perçoit, à raison des prestations offertes au public et de ses décisions, en sus des frais, des émoluments
-conformément aux principes énoncés par les articles 1 à 6 du règlement sur les émoluments de l’administration
-cantonale, du 15 septembre 1975, et au tarif ci-dessous.
+Le département de la santé et des mobilités(36) (ci-après : département), soit pour lui l’office cantonal des
+véhicules(34), perçoit, à raison des prestations offertes au public et de ses décisions, en sus des frais, des
+émoluments conformément aux principes énoncés par les articles 1 à 6 du règlement sur les émoluments de
+l’administration cantonale, du 15 septembre 1975, et au tarif ci-dessous.
 
-Titre II(1)
+Titre II
 
-Automobiles
+(1)
 
 Chapitre I
 
+Automobiles
 Conducteurs
 
 Art. 2(17) Permis d’élève conducteur et permis de conduire
@@ -78,7 +81,7 @@ d'échec ainsi que la délivrance de l'attestation,
 valable 12 mois dès son paiement
 Source SILGENEVE PUBLIC, 1
 
-rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) ...
+rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) (REmOCV)
 c) forfait de délivrance de permis, comprenant la
 délivrance du permis d'élève conducteur et des
 attestations de cours, l'éventuelle prolongation du
@@ -120,8 +123,8 @@ suivant :
 120 francs
 14° pour la catégorie F
 120 francs
-e) forfait pour la délivrance du permis de la
-catégorie G ou M, par catégorie
+e) forfait pour la délivrance du permis de la catégorie
+G ou M, par catégorie
 100 francs
 Ce forfait inclut les frais de dossier pour
 l'enregistrement de la demande, l'examen
@@ -143,67 +146,59 @@ b) duplicata d'un permis de conduire
 45 francs(35)
 c) délivrance d'un permis de conduire international
 30 francs(35)
-d) établissement d’un permis de conduire en
-échange d’un permis d’un autre canton ou d’un
-office fédéral
+d) établissement d’un permis de conduire en échange d’un
+permis d’un autre canton ou d’un office fédéral
 100 francs
-e) délivrance d’un permis de conduire suisse au vu
+e) délivrance d’un permis de conduire suisse au vu d’un permis
 150 francs(20)
-d’un permis de conduire étranger
+de conduire étranger
 pour la catégorie C, C1, D ou D1
 200 francs
-f) adjonction, sans examen, de catégorie(s) supplémentaire(s) sur
-un permis de conduire suisse :
-1° au vu d'un permis délivré par un office
+f) adjonction, sans examen, de catégorie(s) supplémentaire(s) sur un permis de
+conduire suisse :
+1° au vu d'un permis délivré par un office fédéral
 45 francs(35)
-fédéral
 2° au vu d’un permis étranger
 80 francs
-g) établissement, sans examen, d'un permis de
+g) établissement, sans examen, d'un permis de conduire
 45 francs(35)
-conduire
+(17)
+h)
+i) délivrance ou renouvellement d’une autorisation, valable 6 ans
+50 francs
+au maximum, de former des élèves conducteurs de camions
 Source SILGENEVE PUBLIC, 2
 
-rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) ...
-h) (17)
-i) délivrance ou renouvellement d’une autorisation,
-valable 6 ans au maximum, de former des élèves
-50 francs
-conducteurs de camions
-j) établissement d’un permis de conduire pour
-trolleybus
-avec examen
+rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) (REmOCV)
+j) établissement d’un permis de conduire pour trolleybus
 200 francs(14)
+avec examen
 (19)
 k)
-l) autorisation de subir un examen dans un autre
+l) autorisation de subir un examen dans un autre canton
 30 francs
-canton
-m) les candidats au bénéfice d’une autorisation de leur canton de
-domicile de subir l’examen dans le canton de Genève doivent
-s’acquitter de l’émolument suivant :
+m) les candidats au bénéfice d’une autorisation de leur canton de domicile de subir
+l’examen dans le canton de Genève doivent s’acquitter de l’émolument suivant :
 1° examen théorique, y compris 2 répétitions
 30 francs
 2° examen pratique :
-2.1° pour les véhicules des catégories A et
-A1, par catégorie et examen
+2.1° pour les véhicules des catégories A et A1, par
+catégorie et examen
 120 francs(17)
-2.2° pour les véhicules des catégories B,
-B1, BE, DE, D1E et F, par catégorie et
+2.2° pour les véhicules des catégories B, B1, BE, DE,
 150 francs(23)
-examen
-2.3° pour les véhicules des catégories C,
-CE, C1, C1E et D1, par catégorie et
+D1E et F, par catégorie et examen
+2.3° pour les véhicules des catégories C, CE, C1,
 200 francs(23)
-examen
-2.4° pour les véhicules de la catégorie D,
+C1E et D1, par catégorie et examen
+2.4° pour les véhicules de la catégorie D, par
+catégorie et examen
 250 francs(17)
-par catégorie et examen
-n) lors d'un nouvel examen de conduite par suite de mesure
-administrative, de suppression ou adjonction de restrictions ou
-conditions spéciales sur un permis de conduire, les émoluments
-prévus à l'article 2 sont perçus.(17)
-o) (17)
+n) lors d'un nouvel examen de conduite par suite de mesure administrative, de
+suppression ou adjonction de restrictions ou conditions spéciales sur un permis
+de conduire, les émoluments prévus à l'article 2 sont perçus.(17)
+(17)
+o)
 p) attestation de titularité de permis de conduire
 30 francs(23)
 q) course de contrôle
@@ -245,23 +240,25 @@ y compris la vignette
 8 francs(20)
 35 francs(12)
 35 francs
-Source SILGENEVE PUBLIC, 3
 
-rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) ...
 Art. 7(1)
 Permis de circulation et certificat international
 1 Emoluments pour permis de circulation et certificat international :
 a) forfait comprenant la délivrance du permis de
 circulation, les changements d’adresse, d’état civil
-70 francs(35)
 et d’assurance-responsabilité civile
+70 francs(35)
 b) délivrance d’un permis de circulation à court terme
 ou d’un certificat international
 40 francs
 c) prolongation d’un permis ou d’un certificat
-international
 30 francs(8)
+international
+Source SILGENEVE PUBLIC, 3
+
+rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) (REmOCV)
 2 Dès qu’une des mentions portées sur un permis de circulation ne correspond plus à la réalité, celui-ci doit être
+
 échangé.
 Art. 8(15) Autorisation de circuler
 1 Emoluments pour autorisation de circuler :
@@ -298,8 +295,8 @@ de la catégorie pour motocycles
 f) remorques pour motocycles
 50 francs
 g) tracteurs et autres véhicules agricoles, chariots à
-50 francs(31)
 moteur et de travail
+50 francs(31)
 h) cyclomoteurs
 30 francs (25)
 2 Contrôle technique partiel d’un véhicule automobile ou d’une remorque :
@@ -313,11 +310,11 @@ d) remorques lourdes
 75 francs
 e) motocycles, motocycles légers, remorques pour
 motocycles, cyclomoteurs et véhicules à 3 roues
-30 francs
 de la catégorie pour motocycles
+30 francs
 f) tracteurs et autres véhicules agricoles, chariots à
-moteur et de travail
 30 francs(31)
+moteur et de travail
 3 Contrôle technique ou contrôle périodique de véhicules immatriculés au nom des Transports publics genevois
 (TPG) et effectués dans leurs locaux :
 a) véhicules lourds
@@ -329,13 +326,7 @@ c) contrôle partiel véhicules lourds
 d) contrôle partiel véhicules légers
 35 francs(20)
 Art. 10(25) Expertise spéciale et contrôle technique sur demande
-
-Source SILGENEVE PUBLIC, 4
-
-rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) ...
-1 Contrôle
-
-précédant l’immatriculation d’un véhicule muni d’un certificat de conformité de l’UE ou dont le
+1 Contrôle précédant l’immatriculation d’un véhicule muni d’un certificat de conformité de l’UE ou dont le
 détenteur bénéficie de privilèges et d’immunités diplomatiques :
 a) véhicules légers
 150 francs
@@ -349,6 +340,9 @@ a) véhicules automobiles légers :
 150 francs(31)
 3° neufs, homologués, sans variante
 70 francs(31)
+Source SILGENEVE PUBLIC, 4
+
+rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) (REmOCV)
 b) véhicules automobiles lourds et semi-remorques
 lourdes :
 1° non homologués
@@ -391,8 +385,8 @@ i) contrôle du bruit des véhicules homologués
 100 francs(31)
 3 Ces émoluments sont perçus en sus des émoluments d’immatriculation.
 4 Les expertises techniques sur mandat spécial,
-200 francs(31)
 judiciaire ou non, sont facturées au tarif par heure de
+200 francs(31)
 Art. 11(35) Instruction pour délivrance de plaques professionnelles
 Emolument d’instruction d’une demande principale ou
 supplémentaire de délivrance d’un permis de
@@ -415,11 +409,7 @@ immunités diplomatiques ou consulaires (confection spéciale),
 selon tarif fixé d’entente avec le Département fédéral des
 affaires étrangères
 Echange de plaques avec attribution du même numéro
-Source SILGENEVE PUBLIC, 5
-
-rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) ...
 2 Ces émoluments sont perçus lors de la délivrance ou l’échange d’un jeu de plaques de contrôle. Toutefois,
-
 lorsqu’en cas d’échange, un détenteur entend recevoir des plaques portant le même numéro que celles qu’il
 restitue, les émoluments suivants sont perçus :
 a) jeu complet pour véhicules automobiles
@@ -432,7 +422,11 @@ véhicules
 30 francs
 à 3 roues de cette catégorie et véhicules agricoles
 Vente aux enchères de plaques
+Source SILGENEVE PUBLIC, 5
+
+rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) (REmOCV)
 3 Les plaques de contrôle à numéros à 1 chiffre pour les motocycles, à 4 chiffres pour les voitures ainsi que
+
 celles comportant des numéros particuliers à 5 ou 6 chiffres (par exemple tous les chiffres identiques ou un
 numéro se terminant par 4 zéros pour un 5 chiffres ou 5 zéros pour un 6 chiffres) sont vendues aux enchères.(31)
 4 Le détenteur pourra demander la délivrance de plaques de contrôle à 5 chiffres ou à 6 chiffres avec
@@ -445,11 +439,11 @@ Plaques correspondant à un permis à court terme ou à un permis collectif de d
 1 Emoluments d’usage des plaques de contrôle avec permis à court terme :
 a) véhicules automobiles (toutes catégories) et
 remorques,
-30 francs
 par jour
+30 francs
 b) motocycles (toutes catégories) et remorques, par
-15 francs(8)
 jour
+15 francs(8)
 2 Les émoluments de contrôle technique et de délivrance des permis à court terme sont perçus en sus.
 3 Emoluments d’usage des plaques de contrôle utilisées avec un permis de circulation collectif d’une durée
 limitée, en général à 14 jours, lors du Salon international de l’automobile :
@@ -489,20 +483,15 @@ en dehors des locaux de l’office cantonal des
 véhicules(34), par déplacement
 b) contrôle périodique de véhicules agricoles et de
 véhicules de chantier, par déplacement et par
-15 francs
 véhicule
-Source SILGENEVE PUBLIC, 6
-
-rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) ...
+15 francs
 c) contrôle des installations techniques et des
 locaux d'une entreprise en relation avec
 l'attribution, la titularité ou le maintien de plaques
 professionnelles
-d) inspection ou enquête locale complémentaire
-
 240 francs
+d) inspection ou enquête locale complémentaire
 140 francs
-
 Art. 18(8) Confirmation de validité de signature
 Confirmation de la validité d’une signature apposée
 sur un rapport d’expertise (formule 13.20A) et destinée
@@ -510,13 +499,16 @@ sur un rapport d’expertise (formule 13.20A) et destinée
 mise en circulation d’un véhicule
 
 20 francs
+Source SILGENEVE PUBLIC, 6
+
+rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) (REmOCV)
 
 Art. 19(31) Pesée
 Pesée effectuée au moyen de la bascule
 
-35 francs
-
 Chapitre III
+
+35 francs
 
 Exonérations
 
@@ -562,8 +554,8 @@ Chapitre V
 
 120 à 300 francs
 80 à 300 francs
-80 à
-200 francs(17)
+
+80 à 200 francs(17)
 100 à 300 francs
 30 francs
 
@@ -578,38 +570,35 @@ Véhicules mis en fourrière ou séquestrés, frais de garde
 220 à
 300 francs(31)
 b) mise en fourrière, saisie ou séquestre d’un
-50 à 70 francs(31)
 cyclomoteur ou cycle
+50 à 70 francs(31)
 c) mise en fourrière d’un cyclomoteur non
 100 à
 conforme
 135 francs(31)
 d) frais de garde, par jour, dès le 4e jour à
 compter de la date de mise en fourrière :
-Source SILGENEVE PUBLIC, 7
-
-rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) ...
 1° véhicules lourds
-
-70 à
-100 francs(35)
-35 à 50 francs(35)
-15 à 20 francs
-5 à 10 francs(31)
-
+70 à 100 francs(35)
 2° véhicules légers
+35 à 50 francs(35)
 3° motocycles
+15 à 20 francs
 4° cyclomoteurs et cycles
+5 à 10 francs(31)
 e) abandon d'un véhicule en mains de
 l'autorité, outre les frais effectifs payés au
-déconstructeur
 75 francs(25)
+déconstructeur
 f) démontage, vérifications, abandon d’un
-50 à
 cyclomoteur non conforme, en fonction du
 temps consacré
-200 francs(31)
+50 à 200 francs(31)
+Source SILGENEVE PUBLIC, 7
+
+rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) (REmOCV)
 2 L’Etat ne répond des dommages survenus à des véhicules stationnés dans les locaux de la fourrière que dans
+
 les limites de la loi sur la responsabilité de l’Etat et des communes, du 24 février 1989. (3)
 3 Frais de garde pour véhicules en fourrière suite à décision judiciaire, par trimestre ou fraction de trimestre :
 1° véhicules lourds
@@ -622,18 +611,19 @@ les limites de la loi sur la responsabilité de l’Etat et des communes, du 24 
 250 à
 300 francs(35)
 4° cyclomoteurs et cycles
-50 à
-100 francs(31)
+50 à 100 francs(31)
 4 Les émoluments de la lettre d sont applicables dès le lendemain de la décision de levée du séquestre ou de
 la saisie par l’autorité judiciaire compétente.(9)
 
-Titre III(1)
+Titre III
 
 Navigation
 
 Chapitre I
 
 Conducteurs
+
+(1)
 
 Art. 25(2) Permis de conduire
 a) forfait pour l'obtention d'un permis de conduire,
@@ -653,16 +643,13 @@ pratique, l'émolument suivant :
 6° pour les bateaux de la catégorie E
 c) les prestations citées sous lettres a et b ne sont
 accordées que si l’examen théorique est passé
-dans le délai de 12 mois à compter du
-paiement de l’émolument et si l’examen
-pratique est passé dans le délai prescrit par
-l’ordonnance fédérale sur la navigation dans
-les eaux suisses, du 8 novembre 1978;(7)
+dans le délai de 12 mois à compter du paiement
+de l’émolument et si l’examen pratique est
+passé dans le délai prescrit par l’ordonnance
+fédérale sur la navigation dans les eaux
+suisses, du 8 novembre 1978;(7)
 d) examen théorique, dès la 4e inscription, par
 examen
-Art. 26(12) Cas spéciaux
-Emoluments par cas spéciaux :
-a) duplicata d’un permis de conduire
 
 145 francs(25)
 
@@ -675,45 +662,50 @@ a) duplicata d’un permis de conduire
 
 20 francs(20)
 
+Art. 26(12) Cas spéciaux
+Emoluments par cas spéciaux :
+a) duplicata d’un permis de conduire
 40 francs
-Source SILGENEVE PUBLIC, 8
-
-rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) ...
 b) délivrance ou renouvellement d’un certificat
 40 francs
 international de capacité
 c) établissement d’un permis de conduire en
 échange d’un permis d’un autre canton ou d’un
-90 francs
 office fédéral
+90 francs
 d) délivrance d'un permis de conduire suisse au vu
 d'un permis de conduire étranger
 110 francs(25)
 e) autorisation de subir un examen dans un autre
-canton
 30 francs
+canton
 f) les candidats au bénéfice d’une autorisation de leur canton de
 domicile de subir l’examen dans le canton de Genève doivent
 s’acquitter de l’émolument suivant :
+Source SILGENEVE PUBLIC, 8
+
+rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) (REmOCV)
 1° examen théorique, y compris 2 répétitions
-50 francs(25)
 2° examen pratique :
-2.1° pour les bateaux des catégories A, D
-150 francs(20)
-et D1, par catégorie et par examen
-2.2° pour les bateaux des catégories B, C
-et E, par catégorie et par examen
-200 francs(20)
+2.1° pour les bateaux des catégories A, D et
+D1, par catégorie et par examen
+2.2° pour les bateaux des catégories B, C et
+E, par catégorie et par examen
 
 Chapitre II
+
+50 francs(25)
+
+150 francs(20)
+200 francs(20)
 
 Bateaux
 
 Art. 27(8) Permis de navigation et autres autorisations
 a) forfait comprenant la délivrance d’un permis de
 navigation, les changements d’adresse, d’état civil
-et d’assurance-responsabilité civile
 95 francs(20)
+et d’assurance-responsabilité civile
 b) remise en vigueur, sans modification, d'un permis
 de navigation annulé
 30 francs(25)
@@ -726,14 +718,18 @@ e) autres autorisations
 40 francs
 Art. 28(8) Contrôles et expertises
 a) mesure du bruit, de la pollution, de la stabilité,
-essais divers, selon le temps consacré, par heure 130 francs(31)
+essais divers, selon le temps consacré, par heure
 b) expertise complète d’un bateau sur réquisition
 comprenant : recherches, établissement d’un
 rapport, de plans, de documentation,
 photographie, selon le temps consacré et les
-50 à
 fournitures utilisées
+
+130 francs(31)
+
+50 à
 1 000 francs
+
 Art. 29(31) Inspection officielle, contrôle périodique ou sur demande
 a) bateaux à rames et bateaux se déplaçant par un
 autre système de transmission de la force
@@ -745,8 +741,8 @@ b) bateaux à moteur jusqu’à 6 kW
 c) voiliers jusqu’à 15 m de surface vélique
 40 francs
 d) autres bateaux, à l’exception de ceux mentionnés
-100 francs
 sous lettre e
+100 francs
 e) bateaux servant au transport professionnel de
 personnes ou de marchandises, bateaux et
 130 francs
@@ -756,31 +752,33 @@ Art. 31(8) Plaques
 a) remise ou échange de plaques de contrôle
 autocollantes :
 1° la paire
-
-45 francs
-Source SILGENEVE PUBLIC, 9
-
-rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) ...
 2° la pièce
-40 francs
 b) émolument d’usage des plaques de contrôle
 professionnelles
-150 francs
 c) supplément pour l'attribution d'un numéro de
 signe distinctif choisi par le détenteur, pour autant
 que le numéro ne soit pas déjà attribué
-300 francs(17)
 
 Chapitre III
+
+45 francs
+40 francs
+150 francs
+
+300 francs(17)
 
 Autorisations et divers
 
 Art. 32(8) Autorisations, enquêtes et homologations
 a) enquête en vue de l’attribution de plaques
 professionnelles, de l’obtention d’un jeu
+
+80 francs(12)
+Source SILGENEVE PUBLIC, 9
+
+rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) (REmOCV)
 supplémentaire ou suite à un changement de
 situation du détenteur
-80 francs(12)
 b) autorisation pour transports spéciaux
 50 francs
 c) autorisation pour transport de personnes sur des
@@ -819,8 +817,6 @@ b) autres mesures
 
 Chapitre VI
 
-100 à
-300 francs
 120 à
 300 francs
 80 à
@@ -845,16 +841,16 @@ c) planches à voile, y compris frais de garde
 a) bateaux d’une longueur inférieure à 8 m
 b) bateaux d’une longueur supérieure à 8 m
 
+Titre IV
+
+100 à
+300 francs
+
 65 francs
 95 francs
 65 francs(12)
 2 francs
 6 francs
-Source SILGENEVE PUBLIC, 10
-
-rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) ...
-
-Titre IV
 
 Dispositions communes
 
@@ -870,6 +866,9 @@ b) duplicata d’une convocation
 
 40 francs(17)
 15 francs
+Source SILGENEVE PUBLIC, 10
+
+rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) (REmOCV)
 
 Art. 40(8) Examen hors du canton
 Délivrance de l’autorisation de passer un examen
@@ -923,11 +922,7 @@ Incapacité de conduire pour atteintes à la santé
 En règle générale, aucun émolument n’est perçu lorsque, sans faute de sa part, un conducteur fait l’objet d’un
 retrait de permis ou d’une mesure analogue par suite de maladie, de blessures ou d’invalidité.
 Art. 48
-
 Remise partielle ou totale
-Source SILGENEVE PUBLIC, 11
-
-rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) ...
 Sur requête de la personne dépourvue de ressources suffisantes, les émoluments prévus en cas de mesures
 administratives peuvent être remis partiellement ou totalement.
 Art. 49
@@ -936,7 +931,13 @@ Les frais entraînés par une décision ou une mesure administrative sont à la 
 Art. 50
 Frais de transport
 Les frais de transport entraînés par la mise en fourrière ou un séquestre sont à la charge de l’administré.
-Art. 51(8) Ordre de saisie et notification par la police
+Art. 51(8)
+
+Ordre de saisie et notification par la police
+
+Source SILGENEVE PUBLIC, 11
+
+rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) (REmOCV)
 a) ordre de saisir un permis de conduire, un permis de
 circulation ou de navigation, des plaques et
 demande de notifications par la police
@@ -968,8 +969,8 @@ d) attestations, déclarations, engagements écrits ou
 30 francs(35)
 autorisations non énumérés ci-dessus
 e) recherches, interventions et prestations non
-énumérées ci-dessus, par heure
 100 francs(31)
+énumérées ci-dessus, par heure
 f) authentification d’un document
 30 francs
 g) abonnement forfaitaire pour la fourniture de renseignements,
@@ -984,8 +985,8 @@ personne et par heure
 i) travaux de traitement informatique, par heure
 375 francs
 j) travaux de recherche ou de rédaction juridique,
-par heure
 150 francs(9)
+par heure
 Art. 53(1) Vente d’imprimés, de publications officielles et de fournitures
 Le département est autorisé à vendre, aux prix fixés par l’autorité compétente ou l’éditeur, divers imprimés,
 publications officielles ou fournitures.
@@ -1000,9 +1001,6 @@ dettes et la faillite, du 11 avril 1889.
 Art. 53B(29) Réclamation – Recours
 1 A l'exclusion des décisions fondées sur l'article 48 qui sont définitives et celles qui sont fondées sur les articles
 22, 23, 34 et 35 qui doivent faire l'objet d'un recours auprès du Tribunal administratif de première instance dans
-Source SILGENEVE PUBLIC, 12
-
-rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) ...
 le délai imparti dans la décision, les décisions prises en application du présent règlement peuvent faire l'objet
 d'une réclamation écrite auprès du service notificateur dans les 30 jours.
 2 Les décisions sur réclamation peuvent faire l'objet d'un recours auprès du Tribunal administratif de première
@@ -1010,6 +1008,10 @@ instance dans les 30 jours à compter de la notification de la décision attaqu�
 Art. 53C(25) Prescription
 La perception et le remboursement d'émolument se prescrivent dans un délai de 5 ans, non compris l'année
 courante.
+
+Source SILGENEVE PUBLIC, 12
+
+rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) (REmOCV)
 
 Titre V
 
@@ -1043,33 +1045,38 @@ Intitulé
 H 1 05.08 R sur les émoluments de l’office
 cantonal des véhicules
 Modifications et commentaire :
-a. ad : 22-23, 34-35 (entrée en vigueur différée)
+a. ad : 22, 23, 34, 35 (entrée en vigueur
+différée)
 1. n. : 52/h, 54/2;
-n.t. : intitulé du règlement, 1, titre II, 2-3, 5, 7,
-10/h, 22/d, titre III, 44, 46, 51, 53;
+n.t. : intitulé du règlement, 1, titre II, 2, 3,
+5, 7, 10/h, 22/d, titre III, 44, 46, 51, 53;
 a. : 6;
 n.t. : 7/1, 9/g
 2. n. : 7/1c, (d. : 52/h >> 52/i) 52h;
-n.t. : 3/d, 11, 25-29, 31, 32/b, 34/b, 46, 51,
-52/g, 54/2;
+n.t. : 3/d, 11, 25, 26, 27, 28, 29, 31, 32/b,
+34/b, 46, 51, 52/g, 54/2;
 a. : 20, 30;
 n. : 53A
 3. n.t. : 24/2
 4. n. : 6
-5. n. : 3/n-o, 46A, 52/j-k;
+5. n. : 3/n, 3/o, 46A, 52/j, 52/k;
 n.t. : 3/e, 3/m, 9, 15, 23/a, 35, 39, 51/c;
 a. : 32/a, 32/c
 6. n. : 3/p;
-n.t. : 2/a, 2/b 3°-4°, 2/b 6°, 3/k, 3/l 2°-3°, 3/m,
-12/1a-b, 12/2a-c, 13/1a-b, 13/3a-b, 14/1, 21,
-26/e, 27/b, 27/e, 40, 51/c
-7. n. : 2/b in fine, 3/q, (d. : 25/c >> 25/d) 25c;
+n.t. : 2/a, 2/b 3°, 2/b 4°, 2/b 6°, 3/k, 3/l 2°,
+3/l 3°, 3/m, 12/1a, 12/1b, 12/2a, 12/2b,
+12/2c, 13/1a, 13/1b, 13/3a, 13/3b, 14/1,
+21, 26/e, 27/b, 27/e, 40, 51/c
+7. n. : 2/b in fine, 3/q, (d. : 25/c >> 25/d)
+25c;
 n.t. : 21 phr. 2, 31/a 2°, 42/1;
 a. : 25/a phr. 2
-8. n. : 24/3-4;
-n.t. : 2/a-c, 3, 5, 7/1, 8/1, 9, 10/1, 11-12, 13/1,
-13/3, 14/1, 15-19, 22-23, 24/1,
-25/a-b, 26-29, 31-32, 34-36, 39-42, 44,
+8. n. : 24/3, 24/4;
+n.t. : 2/a, 2/b, 2/c, 3, 5, 7/1, 8/1, 9, 10/1,
+11, 12, 13/1, 13/3, 14/1, 15, 16, 17, 18,
+19, 22, 23, 24/1, 25/a, 25/b, 26, 27, 28,
+29, 31, 32, 34, 35, 36, 39, 40, 41, 42, 44,
+51, 52, 54;
 
 Date
 d'adoption
@@ -1082,9 +1089,11 @@ vigueur
 01.01.1983
 
 15.12.1982
-16.03.1987
 
 01.03.1983
+
+16.03.1987
+
 01.04.1987
 
 22.03.1989
@@ -1115,72 +1124,72 @@ vigueur
 
 Source SILGENEVE PUBLIC, 13
 
-rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) ...
-51-52, 54;
+rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) (REmOCV)
 a. : 45/2;
 n.t. : 6
-9. n. : 52/j; n.t. : 5/b, 11, 17/c-d, 23, 24/4
+9. n. : 52/j; n.t. : 5/b, 11, 17/c, 17/d, 23, 24/4
 10. n.t. : dénomination du département (1)
 11. n. : 53B
 12. n. : 5/f, (d. : 10/1-4 >> 10/2-5) 10/1, 24/1f,
 36/1c;
-n.t. : 2, 3/m, 6/c, 9/2c, 10/2, 15, 17, 25/b, 25/d,
-26, 27/a, 28/a, 29, 32/a, 42/2, 44, 51/c, 53A/1;
+n.t. : 2, 3/m, 6/c, 9/2c, 10/2, 15, 17, 25/b,
+25/d, 26, 27/a, 28/a, 29, 32/a, 42/2, 44,
+51/c, 53A/1;
 a. : 46/1
-13. n. : 12/3-5
+13. n. : 12/3, 12/4, 12/5
 14. n.t. : 3/j, 46/2
 15. n.t. : 3/a, 3/k, 3/m 2.1°, 8, 29/b, 42/1b;
 a. : 2/b 11°, 21, 29/f
 16. n.t. : 24/1e, 28/a, 29
 17. n. : 31/c;
-n.t. : 2, 3/a-c, 3/f 1°, 3/g, 3/m 2°, 3/n, 22/a,
-22/f, 39/a, 42/1b, 52/c;
+n.t. : 2, 3/a, 3/b, 3/c, 3/f 1°, 3/g, 3/m 2°,
+3/n, 22/a, 22/f, 39/a, 42/1b, 52/c;
 a. : 3/h, 3/o
-18. n.t. : 2d 8°, 2f, 3e, 3m 2.2°-2.3°, 9/1c-d, 9/2d,
-10/2a 1°-2°, 10/2b 1°, 10/2c 1°, 10/2d 1°,
-10/2e 1°, 10/2f 1°-2°, 10/2g 1°, 10/2h, 10/5, 16
+18. n.t. : 2/d 8°, 2/f, 3/e, 3/m 2.2°, 3/m 2.3°,
+9/1c, 9/1d, 9/2d, 10/2a 1°, 10/2a 2°,
+10/2b 1°, 10/2c 1°, 10/2d 1°, 10/2e 1°,
+10/2f 1°, 10/2f 2°, 10/2g 1°, 10/2h, 10/5,
+16
 19. a. : 3/k
 20. n. : 9/3;
-n.t. : 2/a, 2/e, 3/e, 6/b, 12/3, 25/a, 25/b, 25/d,
-26/f 2°, 27/a, 52/a, 53B;
+n.t. : 2/a, 2/e, 3/e, 6/b, 12/3, 25/a, 25/b,
+25/d, 26/f 2°, 27/a, 52/a, 53B;
 a. : 26/g, 38
 21. n.t. : rectification selon 7C/1, B 2 05 (1)
-22. n.t. : rectification selon 7C/1, B 2 05 (intitulé
-du règlement, 1, 17/a, 42/2, 44/1, 54/2)
-23. n.t. : 2/b, 2/d 6°, 2/d 8°, 2/d 11°, 3/m 2.2, 3/m
-2.3, 3/p, 10/1a;
+22. n.t. : rectification selon 7C/1, B 2 05
+(intitulé du règlement, 1, 17/a, 42/2, 44/1,
+54/2)
+23. n.t. : 2/b, 2/d 6°, 2/d 8°, 2/d 11°, 3/m 2.2,
+3/m 2.3, 3/p, 10/1a;
 a. : 5/a, 5/b, 5/c
 24. n.t. : rectification selon 7C/1, B 2 05 (1)
 25. n. : 53C;
 n.t. : 5, 9/1, 9/2, 10, 15/b, 16, 17, 24/1a,
-24/1b, 24/1c, 24/1d, 24/1e, 24/3, 25/a, 26/d,
-26/f 1°, 27/b, 52/g
-26. n.t. : rectification selon 7C/1, B 2 05 (53B/1,
-53B/2)
+24/1b, 24/1c, 24/1d, 24/1e, 24/3, 25/a,
+26/d, 26/f 1°, 27/b, 52/g
+26. n.t. : rectification selon 7C/1, B 2 05
+(53B/1, 53B/2)
 27. n.t. : rectification selon 7C/1, B 2 05 (1)
-28. n.t. : rectification selon 7C/1, B 2 05 (intitulé
-du règlement, 1, 17/a, 42/2, 44/1, 54/2)
+28. n.t. : rectification selon 7C/1, B 2 05
+(intitulé du règlement, 1, 17/a, 42/2, 44/1,
+54/2)
 29. n. : 3°cons.; n.t. : 53B
-30. n.t. : rectification selon 7C/1, B 2 05 (intitulé
-du règlement, 1, 17/a, 42/2, 44/1, 54/2)
+30. n.t. : rectification selon 7C/1, B 2 05
+(intitulé du règlement, 1, 17/a, 42/2, 44/1,
+54/2)
 31. n. : 10/2a 3°;
-n.t. : 9/1c, 9/1d, 9/1g, 9/2f, 10/2a 2°, 10/2i,
-10/4, 12/3, 16, 19, 24/1a, 24/1b, 24/1c, 24/1d,
-24/1f, 24/3, 28/a, 29, 42/2, 52/e, 53A/1
+n.t. : 9/1c, 9/1d, 9/1g, 9/2f, 10/2a 2°,
+10/2i, 10/4, 12/3, 16, 19, 24/1a, 24/1b,
+24/1c, 24/1d, 24/1f, 24/3, 28/a, 29, 42/2,
+52/e, 53A/1
 32. n.t. : rectification selon 7C/1, B 2 05 (33)
-33. n.t. : rectification selon 7C/1, B 2 05 (1)
-34. n.t. : rectification selon 7C/1, B 2 05 (intitulé
-du règlement, 1, 17/a, 42/2, 44/1, 54/2)
-35. n.t. : 2/c, 3/b, 3/c, 3/f 1°, 3/g, 5/b, 5/c, 7/1a,
-9/1d, 11, 24/1d 1°, 24/1d 2°, 24/3 1°, 24/3 2°,
-24/3 3°, 52/d
 
-01.01.1993
 11.08.1993
 22.12.1993
 12.12.1994
 03.09.1997
 
+01.01.1993
 19.08.1993
 01.01.1994
 22.12.1994
@@ -1247,10 +1256,23 @@ du règlement, 1, 17/a, 42/2, 44/1, 54/2)
 01.07.2015
 
 15.04.2017
+
+15.04.2017
+Source SILGENEVE PUBLIC, 14
+
+rsGE H 1 05.08: Règlement sur les émoluments de l’office cantonal des véhicules(34) (REmOCV)
+33. n.t. : rectification selon 7C/1, B 2 05 (1)
+34. n.t. : rectification selon 7C/1, B 2 05
+(intitulé du règlement, 1, 17/a, 42/2, 44/1,
+54/2)
+35. n.t. : 2/c, 3/b, 3/c, 3/f 1°, 3/g, 5/b, 5/c,
+7/1a, 9/1d, 11, 24/1d 1°, 24/1d 2°, 24/3
+1°, 24/3 2°, 24/3 3°, 52/d
+36. n.t. : rectification selon 7C/1, B 2 05 (1)
+
 04.09.2018
 15.11.2018
 
-15.04.2017
 04.09.2018
 15.11.2018
 
@@ -1258,4 +1280,8 @@ du règlement, 1, 17/a, 42/2, 44/1, 54/2)
 
 01.01.2019
 
-Source SILGENEVE PUBLIC, 14
+29.08.2023
+
+29.08.2023
+
+Source SILGENEVE PUBLIC, 15
