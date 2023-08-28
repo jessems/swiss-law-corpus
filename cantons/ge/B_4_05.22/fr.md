@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.22"
 title: "Règlement de l’office du personnel"
 lang: "fr"
-version: "2019-02-18"
-source: "https://www.lexfind.ch/tolv/218216/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231733/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31517"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 4 05.22: Règlement de l’office du personnel (ROPE)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 18 février 2019
+Dernières modifications au 29 août 2023
 
 Règlement de l’office du
 personnel
@@ -27,12 +27,14 @@ du 14 mars 1952
 Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 Art. 1
-L’office du personnel est placé sous l’autorité du chef du département des finances et des ressources
-humaines(12).
+L’office du personnel est placé sous l’autorité du chef du département des finances, des ressources humaines
+et des affaires extérieures(13).
 Art. 2
-1 Il est un organe d’étude, de contrôle et d’exécution au service du Conseil d’Etat, de coordination et de liaison
+1
+Il est un organe d’étude, de contrôle et d’exécution au service du Conseil d’Etat, de coordination et de liaison
 entre les départements.
-2 Sa principale tâche est d’unifier, dans la mesure du possible, les méthodes administratives relatives à
+2
+Sa principale tâche est d’unifier, dans la mesure du possible, les méthodes administratives relatives à
 l’engagement, à la nomination, à la promotion et au transfert du personnel.
 Art. 3
 Il est chargé notamment :
@@ -41,7 +43,7 @@ le personnel de l’Etat et aux conditions d’engagement, à l’exception des 
 et des préparateurs et assistants du département de l’instruction publique, de la formation et de la
 jeunesse(12);
 b) de vérifier tous les mandats se rapportant aux dépenses pour le personnel (personnel dépendant du
-département de l’instruction publique, de la formation et de la jeunesse (12) excepté);
+département de l’instruction publique, de la formation et de la jeunesse(12) excepté);
 c) d’établir les décomptes pour la caisse cantonale genevoise de compensation en matière d’assurancevieillesse et survivants, d’allocations familiales et d’allocations pour perte de salaire et de gain;
 d) d’effectuer le paiement des pensions accordées par l’Etat et des allocations de vie chère dues aux
 pensionnés;
@@ -68,32 +70,36 @@ Source SILGENEVE PUBLIC, 1
 
 rsGE B 4 05.22: Règlement de l’office du personnel (ROPE)
 l) de contrôler les limites d’âge des fonctionnaires de l’administration cantonale, de signaler au chef du
-département des finances et des ressources humaines (12) ceux qui atteignent 65 ans et, si le Conseil d’Etat
-en décide ainsi, de notifier à l’intéressé la cessation de son activité;(a)
+département des finances, des ressources humaines et des affaires extérieures(13) ceux qui atteignent
+65 ans et, si le Conseil d’Etat en décide ainsi, de notifier à l’intéressé la cessation de son activité;(a)
 m) de signaler au Conseil d’Etat chaque cas de fonctionnaire ayant atteint 3 mois de maladie.(a)
 Art. 4
-1 Sous réserve des décisions incombant au Conseil d’Etat, les conditions concernant l’engagement, la
+1
+Sous réserve des décisions incombant au Conseil d’Etat, les conditions concernant l’engagement, la
 nomination, la rétribution, le déclassement, le transfert du personnel régulier ou temporaire, comme aussi d’une
 manière générale l’application des statuts régissant le personnel, sont du ressort de l’office du personnel,
 agissant d’entente avec les départements.
-2 Les chefs de service sont tenus de soumettre toute demande d’engagement ou de transfert de personnel au
+2
+Les chefs de service sont tenus de soumettre toute demande d’engagement ou de transfert de personnel au
 chef du département dont ils relèvent.
 Art. 5
 L’office du personnel doit rechercher les moyens propres à assurer un meilleur recrutement du personnel et
 une meilleure utilisation des effectifs. A cet effet, il doit soumettre toutes propositions utiles au Conseil d’Etat,
 en vue de limiter l’effectif du personnel.
 Art. 6
-1 Les lettres f, g et j de l’article 3 et les articles 4 et 5 du présent règlement ne s’appliquent pas :
+1
+Les lettres f, g et j de l’article 3 et les articles 4 et 5 du présent règlement ne s’appliquent pas :
 a) au corps enseignant du département de l’instruction publique, de la formation et de la jeunesse(12);
 b) aux préparateurs des laboratoires du département de l’instruction publique, de la formation et de la
 jeunesse(12);
-c) aux assistants du département de l’instruction publique, de la formation et de la jeunesse (12);
-d) au personnel du corps de police et aux membres du personnel pénitentiaire; (10)
-e) au personnel ouvrier du département du territoire(12) et du département des infrastructures(12);
-f) aux aides-concierges engagés temporairement par le département des infrastructures (12);
+c) aux assistants du département de l’instruction publique, de la formation et de la jeunesse(12);
+d) au personnel du corps de police et aux membres du personnel pénitentiaire;(10)
+e) au personnel ouvrier du département du territoire(12) et du département de la santé et des mobilités(13);
+f) aux aides-concierges engagés temporairement par le département du territoire(13);
 g) (5)
 h) aux chômeurs engagés temporairement par l’office cantonal de l’emploi(6).
-2 Pour les fonctionnaires et employés désignés dans le présent article, l’office du personnel n’agit que comme
+2
+Pour les fonctionnaires et employés désignés dans le présent article, l’office du personnel n’agit que comme
 organe consultatif et que sur demande des départements intéressés.
 Art. 7
 Toute mutation ou tout changement survenant dans la situation du personnel dont le traitement est mandaté
@@ -169,6 +175,8 @@ rsGE B 4 05.22: Règlement de l’office du personnel (ROPE)
 11. n.t. : rectification selon 7C/1, B 2 05 (3/k)
 12. n.t. : rectification selon 7C/1, B 2 05 (1,
 3/a, 3/b, 3/l, 6/1a, 6/1b, 6/1c, 6/1e, 6/1f)
+13. n.t. : rectification selon 7C/1, B 2 05 (1,
+3/l, 6/1e, 6/1f)
 
 18.05.2010
 
@@ -189,5 +197,9 @@ rsGE B 4 05.22: Règlement de l’office du personnel (ROPE)
 01.03.2017
 14.05.2018
 18.02.2019
+
+29.08.2023
+
+29.08.2023
 
 Source SILGENEVE PUBLIC, 3
