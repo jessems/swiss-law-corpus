@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05"
 title: "Loi sur la police"
 lang: "fr"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/230980/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231694/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31017"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE F 1 05: Loi sur la police (LPol)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er juillet 2023
+Dernières modifications au 29 août 2023
 
 Loi sur la police
 (LPol)
@@ -60,8 +60,8 @@ Subordination, organisation générale, équipement
 
 Art. 2
 Subordination de la police
-1 La police est placée sous l’autorité du Conseil d’Etat, soit pour lui le chef du département de la sécurité, de la
-population et de la santé(6) (ci-après : département).
+1 La police est placée sous l’autorité du Conseil d’Etat, soit pour lui le chef du département des institutions et
+du numérique(9) (ci-après : département).
 2 Elle est soumise à la surveillance et aux instructions du Ministère public dans l’exercice des activités de police
 judiciaire, au sens de l’article 15 du code de procédure pénale suisse, du 5 octobre 2007 (ci-après : code de
 procédure pénale; CPP).
@@ -578,11 +578,11 @@ b) la gravité de l’infraction considérée le justifie;
 c) d’autres mesures de recherche d’information n’ont pas abouti, n’auraient aucune chance d’aboutir ou
 seraient excessivement difficiles.
 2 Seul un policier peut procéder à des actes d’enquête sous couverture. (2)
-3 La police dote l’agent infiltré d’une identité d’emprunt.(2)
+3 La police dote l’agent infiltré d’une identité d’emprunt. (2)
 4 La mise en œuvre d’actes d’enquête sous couverture est soumise à l’autorisation du Tribunal des mesures de
 contrainte auquel le Ministère public transmet, dans les 24 heures, la décision ordonnant l’enquête sous
-couverture et un exposé des motifs accompagné des pièces nécessaires à l’autorisation. (2)
-5 Les articles 151 et 288 à 298 du code de procédure pénale s’appliquent par analogie.(2)
+couverture et un exposé des motifs accompagné des pièces nécessaires à l’autorisation.(2)
+5 Les articles 151 et 288 à 298 du code de procédure pénale s’appliquent par analogie. (2)
 
 Section 10
 
@@ -654,13 +654,13 @@ les articles 47 et 52 de la loi sur la police, du 26 octobre 1957, sont maintenu
 a) indemnité pour risques inhérents à la fonction;
 b) assurance-maladie.
 Modifications du 25 mai 2018
-2 La prise en charge de l’assurance-maladie, au sens de l’alinéa 1, lettre b, est remplacée, dès le 1 er janvier
+2 La prise en charge de l’assurance-maladie, au sens de l’alinéa 1, lettre b, est remplacée, dès le 1er janvier
 2019, par le paiement d’une indemnité forfaitaire mensuelle de 583,30 francs, pour les collaborateurs qui
 remplissent l’une des conditions suivantes :
 a) policiers au bénéfice d’une lettre d’engagement au 1er janvier 2018;
-b) assistants de sécurité publique de niveau 4 au bénéfice d’une lettre d’engagement au 1er janvier 2018;
+b) assistants de sécurité publique de niveau 4 au bénéfice d’une lettre d’engagement au 1 er janvier 2018;
 c) policiers ayant terminé au plus tard le 31 décembre 2018 l’école de police commencée en 2017;
-d) officiers supérieurs et policiers brevetés mis au bénéfice d’une lettre d’engagement entre le 1 er janvier 2018
+d) officiers supérieurs et policiers brevetés mis au bénéfice d’une lettre d’engagement entre le 1er janvier 2018
 et l’entrée en vigueur du présent alinéa.(3)
 3 L’indemnité prévue à l’alinéa 2 est réduite en cas de travail à temps partiel, proportionnellement au taux
 d’activité.(3)
@@ -669,7 +669,7 @@ sécurité publique de niveau 4 ne bénéficient d’aucun droit à la prise en 
 versement d’une indemnité.(3)
 Modifications du 3 novembre 2022
 5 Les modifications emportant une réorganisation de la police, soit les articles 4, 6, 7, 10, 19, alinéas 1 et 2,
-ainsi que la suppression des articles 13 à 15, sont mises en œuvre avec effet au 1er juin 2023 au plus tard.(7)
+ainsi que la suppression des articles 13 à 15, sont mises en œuvre avec effet au 1 er juin 2023 au plus tard.(7)
 6 La modification liée au retour de la formation dans le canton de Genève, soit l’article 31, alinéa 1, doit être
 effective au 1er janvier 2025 au plus tard.(7)
 
@@ -700,6 +700,7 @@ n.t. : 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 19/1,
 38/2;
 a. : 13, 14, 15, 22
 8. n.t. : 49/3
+9. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 
 Date
 d'adoption
@@ -733,7 +734,9 @@ vigueur
 24.12.2022
 
 23.03.2023
+29.08.2023
 
 01.07.2023
+29.08.2023
 
 Source SILGENEVE PUBLIC, 10
