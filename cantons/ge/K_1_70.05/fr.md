@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.05"
 title: "Règlement sur les évaluations environnementales"
 lang: "fr"
-version: "2022-11-09"
-source: "https://www.lexfind.ch/tolv/222708/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231832/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31618"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 1 70.05: Règlement sur les évaluations environnementales (REE)
 
 Source SILGENEVE PUBLIC
 
-Refonte
+Dernières modifications au 29 août 2023
 
 Règlement sur les évaluations
 environnementales
@@ -377,12 +377,8 @@ et procédures décisives
 * Lorsque le projet concerne un type d'installation marqué d'un astérisque, l'Office fédéral de l'environnement
 doit être consulté dans le cadre de la procédure décisive (art. 12, al. 3, OEIE).
 Glossaire :
-DT :
-DI :
-
-Département du territoire
-Département des infrastructures
-
+DT : Département du territoire
+DSM : Département de la santé et des mobilités(1)
 1
 
 TRANSPORTS
@@ -405,8 +401,8 @@ Routes nationales, 3e étape
 Fédérale
 
 Contact avec l’autorité
-fédérale : DI, office cantonal
-du génie civil
+fédérale : DSM(1), office
+cantonal du génie civil
 
 11.2
 
@@ -547,7 +543,7 @@ Nouvelles lignes de chemin de fer
 Fédérale
 
 Contact avec l’autorité
-fédérale : DI,
+fédérale : DSM(1),
 office cantonal des transports
 (1re et 2e étapes)
 
@@ -568,7 +564,7 @@ annexe
 Fédérale
 
 Contact avec l’autorité
-fédérale : DI,
+fédérale : DSM(1),
 office cantonal des transports
 
 12.3
@@ -1234,7 +1230,7 @@ Fédérale
 
 Contact avec l’autorité
 fédérale :
-DI, office cantonal des
+DSM(1), office cantonal des
 transports
 
 60.2
@@ -1717,11 +1713,6 @@ Autorité compétente
 80.1
 
 Améliorations foncières intégrales:
-Approbation (loi sur les
-Conseil d’Etat
-améliorations
-foncières
-LAmF)
 a. améliorations foncières
 intégrales de plus de 400 ha
 b. améliorations foncières
@@ -1733,6 +1724,10 @@ terrain supérieures à 5 ha
 c. projets généraux de desserte
 agricole concernant une
 zone supérieure à 400 ha
+
+Approbation (loi sur les
+Conseil d’Etat
+améliorations foncières LAmF)
 
 80.2
 
@@ -1902,7 +1897,9 @@ Intitulé
 
 K 1 70.05 R sur les évaluations
 environnementales
-Modification : néant
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05
+(annexe)
 
 Autorisation de construire
 
@@ -1926,5 +1923,9 @@ vigueur
 02.11.2022
 
 09.11.2022
+
+29.08.2023
+
+29.08.2023
 
 Source SILGENEVE PUBLIC, 17
