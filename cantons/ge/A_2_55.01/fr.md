@@ -3,151 +3,83 @@ jurisdiction: "GE"
 number: "A 2 55.01"
 title: "Règlement d’application de la loi sur l’intégration des étrangers"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/218175/fr"
+version: "2023-08-29"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_a2_55p01.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31321"
-format: "pdf"
+format: "portal-html"
 ---
 
-rsGE A 2 55.01: Règlement d’application de la loi sur l’intégration des étrangers (RIEtr)
+**Dernières modifications au 29 août 2023**
 
-Source SILGENEVE PUBLIC
-
-Dernières modifications au 4 septembre 2018
-
-Règlement d’application de la loi
-sur l’intégration des étrangers
-(RIEtr)
-
-A 2 55.01
+Règlement d’application de la loi sur l’intégration des étrangers<br>(RIEtr)
 
 du 12 septembre 2001
+
 (Entrée en vigueur : 15 septembre 2001)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
+
 vu la loi sur l’intégration des étrangers, du 28 juin 2001,
+
 arrête :
 
-Bureau de l’intégration des étrangers
+# Chapitre I Bureau de l’intégration et de la citoyenneté[^1]
 
-Chapitre I
+###### Art. 1 Rattachement
 
-(2)
+Le bureau de l’intégration et de la citoyenneté[^1] (ci-après : bureau) est rattaché administrativement au département de la cohésion sociale[^2] (ci‑après : département). Il collabore étroitement avec les services de la division de l’intérieur.
 
-Art. 1
-Rattachement
-Le bureau de l’intégration des étrangers (2) (ci-après : bureau) est rattaché administrativement au département
-de la cohésion sociale(7) (ci-après : département). Il collabore étroitement avec les services de la division de
-l’intérieur.
-Art. 2
-Direction
-Le bureau est dirigé par un délégué à l’intégration (ci-après : délégué) nommé par le Conseil d’Etat sur
-proposition du chef du département.
-Art. 3
-Missions
-En étroite collaboration avec les organismes publics et privés concernés par l’intégration, le bureau accomplit
-les missions figurant aux articles 4 et 5 de la loi sur l’intégration des étrangers, du 28 juin 2001 (ci-après : la
-loi).
+###### Art. 2 Direction
 
-Délégué à l’intégration
+Le bureau est dirigé par un délégué à l’intégration (ci-après : délégué) nommé par le Conseil d’Etat sur proposition du chef du département.
 
-Chapitre II
+###### Art. 3 Missions
 
-Art. 4
-Compétences
-1 Dans le cadre des compétences qui lui sont attribuées par la loi, le délégué veille à ce que l’activité du bureau
-qu’il dirige soit toujours perçue comme un lieu d’accueil, d’écoute et d’aide, tant par ceux qui s’adressent à lui,
-qu’ils soient suisses ou étrangers, que par les administrations ou les organismes avec lesquels il entretient des
-contacts.
-2 Le délégué doit être particulièrement attentif aux compétences de ses collaborateurs dans les domaines de
-l’interculturalité, des connaissances linguistiques et de l’accueil.
-3 Dans la mesure du possible, il informe régulièrement, par des moyens appropriés, la population, les
-associations concernées, ainsi que les administrations cantonales et communales sur les activités menées
-dans le domaine de l’intégration des étrangers.
+En étroite collaboration avec les organismes publics et privés concernés par l’intégration, le bureau accomplit les missions figurant aux articles 4 et 5 de la loi sur l’intégration des étrangers, du 28 juin 2001 (ci-après : la loi).
 
-Groupe interdépartemental de l’intégration
+# Chapitre II Délégué à l’intégration
 
-Chapitre III
+###### Art. 4 Compétences
 
-Art. 5
-Compétences
-1 Sous la présidence du délégué, le groupe interdépartemental de l’intégration (ci-après : groupe) est chargé
-d’aider à la mise en oeuvre administrative de la politique d’intégration.
-2 Il peut associer à ses travaux, le cas échéant, des services et des établissements publics concernés par
-l’intégration ainsi que des experts extérieurs à l’administration.
+<sup>1</sup> Dans le cadre des compétences qui lui sont attribuées par la loi, le délégué veille à ce que l’activité du bureau qu’il dirige soit toujours perçue comme un lieu d’accueil, d’écoute et d’aide, tant par ceux qui s’adressent à lui, qu’ils soient suisses ou étrangers, que par les administrations ou les organismes avec lesquels il entretient des contacts.
 
-Chapitre IV
+<sup>2</sup> Le délégué doit être particulièrement attentif aux compétences de ses collaborateurs dans les domaines de l’interculturalité, des connaissances linguistiques et de l’accueil.
 
-(6)
+<sup>3</sup> Dans la mesure du possible, il informe régulièrement, par des moyens appropriés, la population, les associations concernées, ainsi que les administrations cantonales et communales sur les activités menées dans le domaine de l’intégration des étrangers.
 
-Art. 6(6)
+# Chapitre III Groupe interdépartemental de l’intégration
 
-Médiation relative aux pratiques administratives
+###### Art. 5 Compétences
 
-Responsable
-Source SILGENEVE PUBLIC, 1
+<sup>1</sup> Sous la présidence du délégué, le groupe interdépartemental de l’intégration (ci-après : groupe) est chargé d’aider à la mise en oeuvre administrative de la politique d’intégration.
 
-rsGE A 2 55.01: Règlement d’application de la loi sur l’intégration des étrangers (RIEtr)
-1 Le responsable, nommé par le Conseil d’Etat pour la durée d’une législature, est une personnalité qui, dans
+<sup>2</sup> Il peut associer à ses travaux, le cas échéant, des services et des établissements publics concernés par l’intégration ainsi que des experts extérieurs à l’administration.
 
-la mesure du possible, doit avoir une bonne connaissance préalable des administrations publiques.
-2 Il peut avoir recours, au besoin, à l’assistance du bureau, notamment dans le domaine du secrétariat.
+# Chapitre IV[^3] Médiation relative aux pratiques administratives
 
-Chapitre V
+###### Art. 6[^3] Responsable
 
-(6)
+<sup>1</sup> Le responsable, nommé par le Conseil d’Etat pour la durée d’une législature, est une personnalité qui, dans la mesure du possible, doit avoir une bonne connaissance préalable des administrations publiques.
 
-Dispositions finales et transitoires
+<sup>2</sup> Il peut avoir recours, au besoin, à l’assistance du bureau, notamment dans le domaine du secrétariat.
 
-Art. 7(6)
-Entrée en vigueur
+# Chapitre V[^3] Dispositions finales et transitoires
+
+###### Art. 7[^3] Entrée en vigueur
+
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle.
 
-RSG
+# Tableau des modifications
 
-Intitulé
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| A 2 55.01 R d'application de la loi sur l'intégration des étrangers | 12.09.2001 | 15.09.2001 |
 
-A 2 55.01 R d'application de la loi sur
-l'intégration des étrangers
-Modifications :
-1. n.t. : rectification selon 7C/1, B 2 05 (1)
-2. n.t. : rectification selon 7C/1, B 2 05
-(chap. I, 1)
-3. n.t. : rectification selon 7C/1, B 2 05 (1)
-4. n.t. : rectification selon 7C/1, B 2 05 (1)
-5. n.t. : rectification selon 7C/1, B 2 05 (1)
-6. a. : chap. IV (d. : chap. V-VI >>
-chap. IV-V), 6 (d. : 7-8 >> 6-7)
-7. n.t. : rectification selon 7C/1, B 2 05 (1)
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-12.09.2001
-
-15.09.2001
-
-30.05.2006
-11.11.2008
-
-30.05.2006
-11.11.2008
-
-18.05.2010
-03.09.2012
-15.05.2014
-16.12.2015
-
-18.05.2010
-03.09.2012
-15.05.2014
-19.12.2015
-
-04.09.2018
-
-04.09.2018
-
-Source SILGENEVE PUBLIC, 2
+[^1]: *n.t.* : rectification selon 7C/1, B 2 05 (chap. I, 1) (adopté 29.08.2023, en vigueur 29.08.2023)
+[^2]: *n.t.* : rectification selon 7C/1, B 2 05 (1) (adopté 04.09.2018, en vigueur 04.09.2018)
+[^3]: *a.* : chap. IV (*d.* : chap. V-VI >> chap. IV‑V), 6 (*d.* : 7-8 >> 6-7) (adopté 16.12.2015, en vigueur 19.12.2015)
+[^4]: *n.t.* : rectification selon 7C/1, B 2 05 (1) (adopté 30.05.2006, en vigueur 30.05.2006)
+[^5]: *n.t.* : rectification selon 7C/1, B 2 05 (chap. I, 1) (adopté 11.11.2008, en vigueur 11.11.2008)
+[^6]: *n.t.* : rectification selon 7C/1, B 2 05 (1) (adopté 18.05.2010, en vigueur 18.05.2010)
+[^7]: *n.t.* : rectification selon 7C/1, B 2 05 (1) (adopté 03.09.2012, en vigueur 03.09.2012)
+[^8]: *n.t.* : rectification selon 7C/1, B 2 05 (1) (adopté 15.05.2014, en vigueur 15.05.2014)
