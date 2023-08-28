@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2023-07-08"
-source: "https://www.lexfind.ch/tolv/231049/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231696/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31020"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 8 juillet 2023
+Dernières modifications au 29 août 2023
 
 Loi sur les constructions et les
 installations diverses
@@ -137,12 +137,12 @@ toutefois, les départements consultés se déterminent, en règle générale, s
 réserve.(57)
 10 Les demandes de pièces complémentaires ou de projet modifié sont formulées dans les 5 jours dès réception
 du dossier par les entités consultées. Le requérant dispose d'un délai de 10 jours pour y répondre. Passé ce
-délai et à défaut de justes motifs, le département renvoie la requête au requérant, le cas échéant, la refuse.(57)
+délai et à défaut de justes motifs, le département renvoie la requête au requérant, le cas échéant, la refuse. (57)
 Source SILGENEVE PUBLIC, 2
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
 Procédure par annonce de travaux
-11 Lorsque des travaux décrits à l’alinéa 7(72) ne nécessitent pas le préavis d’autres départements ou organismes
+11 Lorsque des travaux décrits à l’alinéa 7 (72) ne nécessitent pas le préavis d’autres départements ou organismes
 
 intéressés, le département peut se borner à en publier l’annonce dans la Feuille d’avis officielle et ce dans un
 délai de 15 jours. L’annonce vaut autorisation de construire. Si aucun recours contre cette annonce n’a été
@@ -188,7 +188,7 @@ autorisations d’abattage d’arbres délivrées(71) en relation avec une autor
 Prolongation
 7 Lorsque la demande en est présentée un mois au moins avant l’échéance du délai fixé à l’alinéa précédent,
 le département peut prolonger d’une année la validité de l’autorisation de construire; dans ce cas, la
-présentation des pièces prévues à l’article 2, alinéa 2, n’est pas exigible.(7)
+présentation des pièces prévues à l’article 2, alinéa 2, n’est pas exigible. (7)
 8 Sous réserve de circonstances exceptionnelles, l'autorisation ne peut être prolongée que deux fois. (42)
 9 La décision accordant une prolongation est publiée dans la Feuille d'avis officielle. (42)
 Art. 5
@@ -241,7 +241,7 @@ c) la confection, le dépôt ou la vente de matières inflammables, explosives o
 cause,
 ne peuvent être occupées ou utilisées à un titre quelconque avant le dépôt au département d'un dossier de
 plans conformes à l'exécution et d'une attestation de conformité établie par un mandataire professionnellement
-qualifié, cas échéant le requérant, dans les cas prévus par les articles 2, alinéa 3, 2e phrase, et 6.
+qualifié, cas échéant le requérant, dans les cas prévus par les articles 2, alinéa 3, 2 e phrase, et 6.
 2 L'attestation certifie que les constructions ou installations sont conformes à l'autorisation de construire, aux
 conditions de celle-ci, ainsi qu'aux lois et règlements applicables au moment d'entrée en force de l'autorisation
 de construire.
@@ -539,7 +539,7 @@ ne peut dépasser nulle part 30 m (H ≤ 30).(41)
 7 Les dispositions relatives à la protection du patrimoine, notamment les articles 89 et suivants de la présente
 loi, restent applicables, de même que celles des articles 10 et 11, des plans localisés de quartier au sens de la
 loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et
-de la loi générale sur les zones de développement, du 29 juin 1957. (41)
+de la loi générale sur les zones de développement, du 29 juin 1957.(41)
 Source SILGENEVE PUBLIC, 8
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
@@ -631,7 +631,7 @@ ne peut dépasser nulle part 27 m (H ≤ 27).(41)
 7 Les dispositions relatives à la protection du patrimoine, notamment les articles 89 et suivants de la présente
 loi, restent applicables, de même que celles des articles 10 et 11, des plans localisés de quartier au sens de la
 loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et
-de la loi générale sur les zones de développement, du 29 juin 1957. (41)
+de la loi générale sur les zones de développement, du 29 juin 1957.(41)
 (H ≤
 
 Section 2
@@ -668,7 +668,7 @@ la hauteur du gabarit diminuée de 6 m
 5
 3 Sous réserve des dispositions des articles 28, 42 et 43, la distance entre une construction et une limite de
 propriété ne peut en aucun cas être inférieure à 6 m (D ≥ 6).(41)
-4 Les alinéas 4 et 5 de l’article 21 sont applicables pour le surplus. (41)
+4 Les alinéas 4 et 5 de l’article 21 sont applicables pour le surplus.(41)
 
 Chapitre IV
 
@@ -725,7 +725,7 @@ maximum de 10 ans.
 4 Lorsque d'anciennes constructions sont rebâties dans des bourgs et villages déjà formés, le département
 peut, après consultation de la commission d'architecture, déroger aux dispositions du présent article, pourvu
 qu'il n'en résulte pas d'inconvénient quant à la salubrité des habitations et à l'aspect des localités. L'article 4,
-alinéa 1, de la loi sur les commissions d'urbanisme et d'architecture, du 24 février 1961, est réservé.(36)
+alinéa 1, de la loi sur les commissions d'urbanisme et d'architecture, du 24 février 1961, est réservé. (36)
 Art. 34
 Distances aux limites de propriétés
 1 Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction
@@ -755,7 +755,7 @@ prolongements en galerie, qui doivent s’inscrire dans un gabarit limité par :
 a) une ligne horizontale de base partant du sommet du gabarit défini aux articles 19, 23, 27 et 32 et son
 prolongement en saillie de 1,50 m au maximum;(7)
 b) une ligne oblique nette formant un angle de 35° avec la ligne de base;
-c) une ligne horizontale de faîtage (brute) située à 4,80 m au maximum de la ligne de base. (7)
+c) une ligne horizontale de faîtage (brute) située à 4,80 m au maximum de la ligne de base.(7)
 Art. 37
 Constructions d’angle
 1 Sous réserve des dispositions de l’article 10, les constructions d’angle ne peuvent avoir un gabarit différent
@@ -878,7 +878,7 @@ au moins au-dessus du niveau général du sol adjacent. Dans ce cas, le vide par
 adjacent peuvent cependant être accordées pour des constructions situées à une certaine distance de la voie
 publique.(3)
 4 En cas de réalisation simultanée d’un ensemble, le vide d’étage du rez-de-chaussée peut être inférieur à
-2,60 m, s’il ne comporte aucun local destiné au travail ou à l’habitation. (3)
+2,60 m, s’il ne comporte aucun local destiné au travail ou à l’habitation.(3)
 5 Toutefois, lorsqu’il en résulte un avantage prépondérant pour la construction et que le caractère architectural
 d’une rue n’en est pas affecté, notamment par une rupture de l’harmonie d’une série de bâtiments contigus, le
 département peut réduire le vide d’étage jusqu’à 2,40 m aux fins de construction de logements. Cette disposition
@@ -947,11 +947,11 @@ interdire lorsque par leur échelle, leur importance ou leur esthétique, elles 
 du site.
 Art. 59
 Rapport des surfaces
-1 La surface de la construction, exprimée en m 2 de plancher, ne doit pas excéder 25% de la surface de la
+1 La surface de la construction, exprimée en m2 de plancher, ne doit pas excéder 25% de la surface de la
 parcelle. Cette surface peut être portée à 27,5% lorsque la construction est conforme à un standard de haute
 performance énergétique, respectivement à 30% lorsque la construction est conforme à un standard de très
 haute performance énergétique, reconnue comme telle par le service compétent. Ces pourcentages sont
-également applicables aux constructions rénovées ou agrandies qui respectent l’un de ces standards.(74)
+également applicables aux constructions rénovées ou agrandies qui respectent l’un de ces standards. (74)
 2 Par surface de plancher prise en considération dans le calcul du rapport des surfaces, il faut entendre la
 surface brute de plancher de la totalité de la construction hors sol. (3)
 3 Lorsque les circonstances le justifient et que cette mesure est compatible avec le caractère, l’harmonie et
@@ -988,9 +988,9 @@ construire déposées avant le 1er janvier 2023 un préavis communal favorable e
 4ter Les pourcentages visés à l’alinéa 4 sont également applicables aux constructions rénovées qui respectent
 l’un des standards énergétiques. Si le projet de construction est instruit sous la forme de demande préalable,
 l’autorisation fait expressément mention de la possibilité d’augmenter le taux d’utilisation du sol lorsque la
-construction est de haut ou de très haut standard énergétique. (74)
+construction est de haut ou de très haut standard énergétique.(74)
 5 L’application de l’alinéa 4 est subordonnée aux mêmes conditions que celles prescrites ou découlant des
-articles 3A à 3C de la loi générale sur les zones de développement, du 29 juin 1957, applicables par analogie. (74)
+articles 3A à 3C de la loi générale sur les zones de développement, du 29 juin 1957, applicables par analogie.(74)
 6 Lorsque plusieurs constructions sont érigées sur la même parcelle ou lorsqu’une construction comprend
 plusieurs corps de bâtiments de gabarits différents, la surface de la parcelle doit être au moins égale à la somme
 des surfaces exigibles pour chacune de ces constructions ou pour chacun de ces corps de bâtiments.
@@ -1141,7 +1141,7 @@ Dispositions intérieures des constructions
 Art. 75
 Nombre de logements
 1 Chaque construction ne peut pas comporter en principe plus de 4 logements.(15)
-2 Toutefois, lorsqu’une construction autorisée avant le 1er mai 1940 est transformée, le département peut, après
+2 Toutefois, lorsqu’une construction autorisée avant le 1 er mai 1940 est transformée, le département peut, après
 consultation de la commission d’architecture, autoriser la création d’un plus grand nombre d’appartements si :
 a) cette transformation n’entraîne pas une augmentation du volume extérieur de la construction;
 b) la conservation de cette construction présente un intérêt esthétique ou historique suffisant;
@@ -1162,7 +1162,7 @@ Vides d’étages
 1 Les vides d’étages (soit hauteur entre planchers et plafonds) ne doivent pas, en règle générale, être inférieurs
 à 2,40 m.
 2 Pour les pièces dont le plafond suit la pente de la toiture, la surface habitable est comptée en plein lorsque le
-vide d’étage est égal ou supérieur à 2,40 m et pour moitié lorsqu’il est situé entre 1,80 m et 2,40 m.(3)
+vide d’étage est égal ou supérieur à 2,40 m et pour moitié lorsqu’il est situé entre 1,80 m et 2,40 m. (3)
 Art. 78
 Aménagements intérieurs
 Les dispositions des articles 50 à 57 sont applicables.
@@ -1213,8 +1213,8 @@ fédérale sur l’aménagement du territoire, du 4 juin 1987, sont soumises à 
 à la 5e zone de la présente loi.
 2 En cas d’application des articles 34 à 38 et 40 de l’ordonnance fédérale sur l’aménagement du territoire, du
 28 juin 2000, le département ne peut délivrer une autorisation qu’avec l’accord, exprimé sous forme d’un
-préavis, de l’office cantonal de l’agriculture et de la nature(71); de même, sur préavis dudit office(71), la caducité
-d’une autorisation, au sens de l’article 40, alinéa 5, de cette ordonnance, pourra être constatée.(32)
+préavis, de l’office cantonal de l’agriculture et de la nature (71); de même, sur préavis dudit office(71), la caducité
+d’une autorisation, au sens de l’article 40, alinéa 5, de cette ordonnance, pourra être constatée. (32)
 
 Chapitre IX
 
@@ -1280,7 +1280,7 @@ du XXe siècle
 
 Art. 89
 Principes et buts
-1 L’unité architecturale et urbanistique des ensembles du XIX e siècle et du début du XXe siècle situés en dehors
+1 L’unité architecturale et urbanistique des ensembles du XIX e siècle et du début du XX e siècle situés en dehors
 des périmètres de protection :
 a) de la Vieille-Ville et du secteur sud des anciennes fortifications;
 b) du vieux Carouge,
@@ -1426,7 +1426,7 @@ c) d'améliorer l'aménagement de cours et de jardins,
 le département peut, sur préavis de la commission des monuments, de la nature et des sites, subordonner la
 délivrance d'une autorisation de construire ou de transformer à certaines mesures, telles que le remaniement
 parcellaire ou la cession fiduciaire des droits à l'Etat, ainsi que la démolition partielle ou totale de bâtiments,
-l'exécution de terrassements ou la suppression de murs de clôture, de dépôts ou de parcs à voitures. (45)
+l'exécution de terrassements ou la suppression de murs de clôture, de dépôts ou de parcs à voitures.(45)
 2 L’aménagement de parcs à voitures en plein air ne peut être autorisé qu’à bien plaire et à la condition qu’ils
 ne nuisent pas à l’esthétique et à la salubrité.
 3 Des constructions basses peuvent être autorisées, dans les cours, lors d’une réalisation d’ensemble,
@@ -1442,7 +1442,7 @@ Villages protégés
 Art. 105 Limites de zone
 Sous réserve des dispositions de l’article 15 de la loi d’application de la loi fédérale sur l’aménagement du
 territoire, du 4 juin 1987, les limites exactes de zone des villages protégés sont déterminées par des plans de
-détail adoptés par le Conseil d’Etat sur préavis du département (46), de la commune intéressée, de la commission
+détail adoptés par le Conseil d’Etat sur préavis du département(46), de la commune intéressée, de la commission
 d’urbanisme et de la commission des monuments, de la nature et des sites.
 Art. 106(67) Dispositions spéciales
 1 Dans les villages protégés, le département, sur préavis de la commune et de la commission des monuments,
@@ -1483,7 +1483,7 @@ Art. 108A(1) Edification et exploitation de garages collectifs
 1 L’édification et l’exploitation de garages collectifs, en élévation ou en excavation, sont autorisées si une telle
 réalisation est conforme aux exigences de la stratégie multimodale à long terme, prévue dans la loi sur la
 mobilité, du 23 septembre 2016, et s’il n’en résulte pas d’inconvénients graves pour l’environnement, le
-voisinage ou la circulation. Elles doivent en outre ne pas nuire au bon fonctionnement des transports publics. (64)
+voisinage ou la circulation. Elles doivent en outre ne pas nuire au bon fonctionnement des transports publics.(64)
 2 Le département peut demander au requérant de produire un rapport d’impact établissant que le projet répond
 aux exigences précitées.
 3 L’édification d’un garage collectif en excavation peut être imposée par le département à l’occasion de la
@@ -1501,7 +1501,7 @@ c) bâtiments comprenant des logements.(70)
 3 Le règlement d’application détermine les mesures à prendre dans les différentes catégories ci-dessus. Lors
 de son élaboration, le département consulte le département chargé de la politique du handicap et les milieux
 intéressés, notamment les associations actives depuis plus de 3 ans dans la défense des intérêts des
-personnes en situation de handicap et des personnes âgées. (70)
+personnes en situation de handicap et des personnes âgées.(70)
 4 Les nouveaux logements doivent être adaptables aux personnes en situation de handicap et doivent permettre
 leur utilisation par tous les visiteurs, cas échéant avec l'aide de tiers. (70)
 5 En outre, le département peut ordonner l’adaptation de bâtiments ou d’installations existants, plus
@@ -1606,8 +1606,8 @@ utilisée de telle sorte que :
 a) sa présence, son exploitation ou son utilisation ne puisse, à l’égard des usagers, du voisinage ou du public :
 1° ni porter atteinte aux conditions exigibles de sécurité et de salubrité,
 2° ni être la cause d’inconvénients graves,
-3° ni offrir des dangers particuliers (notamment incendie, émanations nocives ou explosions) par le fait
-que la surface de la parcelle sur laquelle elle est établie est insuffisante pour constituer une zone de
+3° ni offrir des dangers particuliers (notamment incendie, émanations nocives ou explosions) par le fait que
+la surface de la parcelle sur laquelle elle est établie est insuffisante pour constituer une zone de
 protection;
 b) elle ne crée pas, par sa nature, sa situation ou le trafic que provoque sa destination ou son exploitation,
 un danger ou une gêne pour la circulation.(21)
@@ -1616,7 +1616,7 @@ Les propriétaires sont responsables, dans l’application de la présente loi e
 sécurité et de la salubrité des constructions et installations.
 Art. 123 Eau de puits
 L’eau de puits ne peut être utilisée pour la consommation que si elle est reconnue potable par le département
-de la sécurité, de la population et de la santé(76).
+de la santé et des mobilités(79).
 Art. 124 Contrôle
 Le département compétent contrôle la propreté des réservoirs d’eau, la qualité de l’eau des puits et des
 fontaines alimentées par des sources.
@@ -1692,13 +1692,15 @@ entreprises d’office par le département.
 Il en informe les intéressés dans les délais les plus courts.
 3 Dans les autres cas, si le délai d’exécution est expiré sans résultat, il n’est procédé d’office aux mesures
 ordonnées qu’à l’échéance d’un nouveau délai d’au moins 5 jours, imparti par lettre recommandée.
-Art. 134 Réfection des travaux
-Les travaux qui ne sont pas exécutés conformément aux mesures prescrites doivent être refaits sur demande
-du département et sont, au besoin, exécutés d’office.
+Art. 134
+
+Réfection des travaux
+
 Source SILGENEVE PUBLIC, 25
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
-
+Les travaux qui ne sont pas exécutés conformément aux mesures prescrites doivent être refaits sur demande
+du département et sont, au besoin, exécutés d’office.
 Art. 135 Responsabilité civile et pénale
 L’exécution des ordonnances ou des travaux ne dégage en rien la responsabilité de l’intéressé pour les
 dommages causés à des tiers, avant, pendant ou après l’exécution des travaux, ni ne le libère des
@@ -1758,14 +1760,11 @@ de la présente loi.
 2 Lorsque plusieurs personnes sont propriétaires d’un immeuble, elles sont solidairement obligées envers l’Etat
 au paiement de ces frais.
 3 La créance de l’Etat est productive d’intérêts au taux de 5% l’an dès la notification du bordereau.
-Art. 141
-
-Poursuites
 Source SILGENEVE PUBLIC, 26
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
+Art. 141 Poursuites
 1 Conformément aux dispositions générales de la loi sur la procédure administrative, du 12 septembre 1985,
-
 les décisions définitives infligeant une amende ou imposant le paiement d’une redevance, ainsi que les
 bordereaux définitifs relatifs aux émoluments administratifs et aux frais des travaux d’office sont assimilés à des
 jugements exécutoires au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11
@@ -1829,14 +1828,13 @@ l’environnement ou à la protection des monuments, de la nature ou des sites o
 4 La qualité pour recourir contre une autorisation de construire ou de transformer consacrant une inégalité qui
 affecte un nombre important de personnes handicapées appartient, en outre, aux associations d'importance
 nationale d'aide aux personnes handicapées qui existent depuis 10 ans au moins, selon la liste établie par le
-Conseil fédéral en annexe de l’ordonnance fédérale sur l’élimination des inégalités frappant les personnes
-handicapées, du 19 novembre 2003.(49)
 Source SILGENEVE PUBLIC, 27
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
+Conseil fédéral en annexe de l’ordonnance fédérale sur l’élimination des inégalités frappant les personnes
+handicapées, du 19 novembre 2003.(49)
 Composition du Tribunal administratif de première instance(48)
 5 En cas de recours formé contre les décisions rendues en vertu de la présente loi et de la loi sur les démolitions,
-
 transformations et rénovations de maisons d’habitation, du 25 janvier 1996, le Tribunal administratif de première
 instance(48) siège dans la composition prévue à l’article 45, alinéa 3, de cette dernière loi. (49)
 Art. 146 Moyens
@@ -1891,11 +1889,12 @@ loi.
 Art. 153 Restrictions du droit de propriété
 1 Les restrictions du droit de propriété résultant de l’application de la présente loi peuvent faire l’objet d’une
 mention au registre foncier.
-2 Lorsqu’une autorisation de construire implique, pour assurer le respect de conditions dont elle est assortie en
-vertu de la présente loi ou de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin
 Source SILGENEVE PUBLIC, 28
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
+2 Lorsqu’une autorisation de construire implique, pour assurer le respect de conditions dont elle est assortie en
+
+vertu de la présente loi ou de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin
 1987, une interdiction relative d’aliéner un immeuble dont il est fait mention au registre foncier, le conservateur
 écarte la réquisition translative de propriété qui n’a pas reçu l’agrément préalable du département.
 Art. 154 Emoluments
@@ -1918,8 +1917,7 @@ son entrée en vigueur.(70)
 4 (75)
 
 Modification du 1er octobre 2020
-5 L’article 59, alinéas 3bis, 4 et 5, dans leur teneur du 1er octobre 2020 s’applique aux demandes d’autorisation
-
+5 L’article 59, alinéas 3bis, 4 et 5, dans leur teneur du 1 er octobre 2020 s’applique aux demandes d’autorisation
 déposées après leur entrée en vigueur.(74)
 
 RSG
@@ -1952,7 +1950,6 @@ n.t. : 113/3, 119
 11. n.t. : 118/1, 119B/4, 119B/7
 12. n.t. : dénomination du département (2/1,
 4/6, 11/4 phr. 1, 105, 123)
-13. n.t. : chap. VII du titre II, 80
 
 Date
 d'adoption
@@ -1995,13 +1992,10 @@ vigueur
 26.06.1993
 26.03.1994
 25.06.1994
-
-21.10.1994
-
-17.12.1994
 Source SILGENEVE PUBLIC, 29
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
+13. n.t. : chap. VII du titre II, 80
 14. n. : section 2B du chap. IX du titre II
 (93A-93B)
 15. n.t. : 59/4b, 75/1, 75/3
@@ -2056,11 +2050,11 @@ n.t. : 7, 137/1, 137/5
 48. n.t. : rectification selon 7C/1, B 2 05
 (section 1 du chap. III du titre VI, 144/2,
 section 2 du chap. III du titre VI, 145/1,
-145/4, 147/1, 147/2, section 3 du chap. III
-du titre VI, 149/1, 149/2)
 
 21.10.1994
+21.10.1994
 
+17.12.1994
 01.04.1995
 
 17.11.1994
@@ -2152,6 +2146,8 @@ du titre VI, 149/1, 149/2)
 Source SILGENEVE PUBLIC, 30
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
+145/4, 147/1, 147/2, section 3 du chap. III
+du titre VI, 149/1, 149/2)
 49. n. : (d. : 109/3-5 >> 109/5-6) 109/3,
 (d. : 145/4 >> 145/5) 145/4, 156;
 n.t. : 109 (note), 109/1, 109/2, 109/5,
@@ -2208,7 +2204,6 @@ ACST/11/2021)
 76. n.t. : rectification selon 7C/1, B 2 05
 (123)
 77. n. : 106/5; n.t. : 106/4
-78. n. : 2/5
 
 28.01.2011
 
@@ -2297,12 +2292,19 @@ ACST/11/2021)
 31.08.2021
 
 25.11.2022
-12.05.2023
 
 28.01.2023
-08.07.2023
 Source SILGENEVE PUBLIC, 31
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
+78. n. : 2/5
+79. n.t. : rectification selon 7C/1, B 2 05
+(123)
+
+12.05.2023
+29.08.2023
+
+08.07.2023
+29.08.2023
 
 Source SILGENEVE PUBLIC, 32
