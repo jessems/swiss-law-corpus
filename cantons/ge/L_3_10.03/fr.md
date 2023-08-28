@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "L 3 10.03"
 title: "Règlement d’application de la loi sur les gravières et exploitations assimilées"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218876/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231705/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31094"
 format: "pdf"
 ---
 
-rsGE L 3 10.03: Règlement d’application de la loi sur les gravières et exploitations ...
+rsGE L 3 10.03: Règlement d’application de la loi sur les gravières et exploitations assimilées ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 29 août 2023
 
 Règlement d’application de la loi
 sur les gravières et exploitations
@@ -65,7 +65,7 @@ Révision
 La révision du plan directeur tient compte de l’évolution des données de base citées à l’article 3.
 Art. 5
 Consultation et acquisition
-Le plan directeur des gravières peut être consulté et acquis auprès du département (7).
+Le plan directeur des gravières peut être consulté et acquis auprès du département(7).
 
 Section 2
 
@@ -82,7 +82,7 @@ Art. 7
 Périmètre du plan
 Source SILGENEVE PUBLIC, 1
 
-rsGE L 3 10.03: Règlement d’application de la loi sur les gravières et exploitations ...
+rsGE L 3 10.03: Règlement d’application de la loi sur les gravières et exploitations assimilées ...
 Le périmètre du plan d’extraction est déterminé en fonction :
 a) des limites du plan directeur;
 b) des distances fixées par rapport aux limites de propriété, aux habitations, aux routes et chemins, aux
@@ -146,7 +146,7 @@ Art. 15
 Impact sur l’environnement
 Source SILGENEVE PUBLIC, 2
 
-rsGE L 3 10.03: Règlement d’application de la loi sur les gravières et exploitations ...
+rsGE L 3 10.03: Règlement d’application de la loi sur les gravières et exploitations assimilées ...
 La notice ou le rapport d’impact doivent contenir toutes les données nécessaires pour permettre d’évaluer
 l’impact de l’exploitation sur l’environnement. Le document précise les mesures de minimisation et de
 compensation de ces impacts.
@@ -195,7 +195,7 @@ h) les noms et adresses de l’exploitant responsable de l’exploitation; (7)
 i) des indications propres à attester que l’exploitant possède les connaissances techniques nécessaires à la
 direction de l’exploitation et au respect des prescriptions techniques; (7)
 j) les noms et adresses des mandataires (ingénieur géomètre, hydrogéologue, pédologue, spécialistes de
-l’environnement) qui assureront le contrôle de l’exploitation; (7)
+l’environnement) qui assureront le contrôle de l’exploitation;(7)
 k) en cas d’application de l’article 4, alinéa 4, de la loi, les accords écrits des propriétaires touchés, des
 occupants des maisons d’habitation concernées et de la commune du lieu de situation. (7)
 Art. 17
@@ -216,7 +216,7 @@ Art. 20
 Publication
 Source SILGENEVE PUBLIC, 3
 
-rsGE L 3 10.03: Règlement d’application de la loi sur les gravières et exploitations ...
+rsGE L 3 10.03: Règlement d’application de la loi sur les gravières et exploitations assimilées ...
 La requête est publiée une fois dans la Feuille d’avis officielle.
 Art. 21
 Préavis communal
@@ -241,12 +241,12 @@ Art. 23
 Consultation du dossier
 1 Pendant un délai de 30 jours à compter de la publication dans la Feuille d’avis officielle, les tiers intéressés
 peuvent consulter le dossier au département(7) et lui adresser par écrit leurs observations.
-2 A la demande du requérant, le département(7) peut lui communiquer les observations éventuelles formulées
+2 A la demande du requérant, le département (7) peut lui communiquer les observations éventuelles formulées
 par des tiers.
 Art. 24
 Décision
 1 L’autorisation d’exploiter est publiée dans la Feuille d’avis officielle.
-2 Si l’autorisation est refusée, le département(12) notifie au requérant une décision motivée.
+2 Si l’autorisation est refusée, le département (12) notifie au requérant une décision motivée.
 3 Les personnes qui ont fait des observations sont informées, par simple avis, de la décision prise.
 
 Section 2
@@ -260,8 +260,8 @@ la remise en état. Un portail d’accès muni d’un écriteau mentionnant le n
 mis en place et verrouillé en dehors des heures de travail.
 Art. 26
 Explosifs
-L’usage d’explosifs est subordonné dans chaque cas à l’obtention d’une autorisation du département de la
-sécurité, de la population et de la santé(13).
+L’usage d’explosifs est subordonné dans chaque cas à l’obtention d’une autorisation du département des
+institutions et du numérique(14).
 Art. 27
 Eaux usées
 L’eau de lavage et l’eau ayant servi au nettoiement des roues des véhicules de l’exploitation ne doivent pas
@@ -281,7 +281,7 @@ inférieure à 4 m.
 de l’habitation principale. Sont réservées les dispositions dérogatoires fixées par l’article 4, alinéa 4, de la loi.
 Source SILGENEVE PUBLIC, 4
 
-rsGE L 3 10.03: Règlement d’application de la loi sur les gravières et exploitations ...
+rsGE L 3 10.03: Règlement d’application de la loi sur les gravières et exploitations assimilées ...
 En cas de dérogation, la distance minimale est fixée en tenant compte des valeurs limites d’immission prescrites
 dans l’ordonnance fédérale sur la protection contre le bruit, du 15 décembre 1986.
 7 La distance minimale par rapport à la forêt ne peut être inférieure à 30 m.
@@ -343,7 +343,7 @@ a) l'exploitation de la gravière, soit notamment la profondeur et les limites d
 et les exigences qualitatives concernant les matériaux de remblayage;
 Source SILGENEVE PUBLIC, 5
 
-rsGE L 3 10.03: Règlement d’application de la loi sur les gravières et exploitations ...
+rsGE L 3 10.03: Règlement d’application de la loi sur les gravières et exploitations assimilées ...
 b) le stockage provisoire et le traitement des matériaux minéraux de provenance extérieure à la gravière.
 2 Ce règlement est affiché de manière accessible au personnel et aux entreprises de transport de matériaux
 
@@ -352,7 +352,7 @@ Art. 36
 Débouchés sur la voie publique
 1 Les débouchés de la gravière doivent être situés et aménagés de telle sorte que la sécurité de la circulation
 sur la voie publique soit garantie.
-2 Pour assurer la sécurité de la circulation sur la voie publique, le département (12) peut en tout temps ordonner
+2 Pour assurer la sécurité de la circulation sur la voie publique, le département(12) peut en tout temps ordonner
 les mesures qui s’imposent.
 Art. 37
 Cheminements
@@ -406,7 +406,7 @@ fin de travaux, établi conformément aux directives, précisant notamment la ph
 le contexte agricole d'origine.(7)
 Source SILGENEVE PUBLIC, 6
 
-rsGE L 3 10.03: Règlement d’application de la loi sur les gravières et exploitations ...
+rsGE L 3 10.03: Règlement d’application de la loi sur les gravières et exploitations assimilées ...
 5 A l'issue de la phase de remise en culture et après exécution des mesures complémentaires préconisées,
 
 l'exploitant doit fournir au département des attestations de bienfacture des propriétaires, des exploitants
@@ -465,7 +465,7 @@ a) volume global d’exploitation inférieur ou égal à 100 000 m3 : 500 francs
 b) volume global d’exploitation supérieur à 100 000 m3 : 0,005 franc par m3.
 3 Le département(7) notifie un bordereau pour la perception des émoluments administratifs.
 Art. 46(7) Frais de prospection et de surveillance
-Le département perçoit 0,50 franc par m3 de matériaux minéraux remblayés durant l'année écoulée, selon le
+Le département perçoit 0,50 franc par m 3 de matériaux minéraux remblayés durant l'année écoulée, selon le
 décompte remis par l'exploitant. Cette redevance est versée sur un compte « gravière » du département, qui
 finance partiellement les frais de prospection et de surveillance. Le département en rétrocède 60% à la
 commune sur le territoire de laquelle se trouve la gravière, conformément à l'article 39, alinéa 2, de la loi.
@@ -474,7 +474,7 @@ Art. 47
 Clause abrogatoire
 Source SILGENEVE PUBLIC, 7
 
-rsGE L 3 10.03: Règlement d’application de la loi sur les gravières et exploitations ...
+rsGE L 3 10.03: Règlement d’application de la loi sur les gravières et exploitations assimilées ...
 Le règlement concernant les gravières et exploitations assimilées, du 7 septembre 1977, est abrogé.
 
 RSG
@@ -512,6 +512,7 @@ Remplacement de « service » par
 12. n.t. : rectification selon 7C/1, B 2 05
 (24/2, 26, 36/2, 37)
 13. n.t. : rectification selon 7C/1, B 2 05 (26)
+14. n.t. : rectification selon 7C/1, B 2 05 (26)
 
 Date
 d'adoption
@@ -562,7 +563,9 @@ vigueur
 14.05.2019
 
 31.08.2021
+29.08.2023
 
 31.08.2021
+29.08.2023
 
 Source SILGENEVE PUBLIC, 8
