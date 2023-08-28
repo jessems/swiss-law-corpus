@@ -4,14 +4,14 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Convenzione sul lavoro marittimo, 2006 del 23 febbraio 2006 (con norme, codice e allegati)"
 lang: "it"
-version: "2020-12-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20201226/it/xml/fedlex-data-admin-ch-eli-cc-2013-530-20201226-it-xml.xml"
+version: "2023-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20230829/it/xml/fedlex-data-admin-ch-eli-cc-2013-530-20230829-it-xml-3.xml"
 format: "akn"
 ---
 
 0.822.81
 
-<sup></sup>RU **2013**2511; FF **2009**7831
+RU **2013**2511; FF **2009**7831
 
 Traduzione
 
@@ -19,7 +19,7 @@ Convenzione sul lavoro marittimo, 2006
 
 Conclusa a Ginevra il 23 febbraio 2006<br>Approvata dall’Assemblea federale il 1° ottobre 2010[^1]<br>Documento di ratifica svizzero depositato il 21 febbraio 2011<br>Entrata in vigore per la Svizzera il 20 agosto 2013
 
-(Stato 26 dicembre 2020)
+(Stato 29 agosto 2023)
 
 La Conferenza Generale dell’Organizzazione Internazionale del Lavoro (OIL),
 
@@ -380,10 +380,10 @@ Le versioni francese e inglese del testo della presente Convenzione fanno ugualm
 
 5. Le disposizioni dei Regolamenti e del Codice sono raggruppate sotto i cinque Titoli seguenti:
 
-- Titolo 1: Prescrizioni minime per il lavoro dei marittimi a bordo di una nave
+- Titolo 1: Prescrizioni minime per il lavoro dei marittimi a bordo di una<br> nave
 - Titolo 2: Condizioni di impiego
 - Titolo 3: Alloggi, strutture ricreative, vitto e servizio di catering
-- Titolo 4: Tutela della salute, assistenza medica, assistenza sociale e protezione della sicurezza sociale
+- Titolo 4: Tutela della salute, assistenza medica, assistenza sociale e<br> protezione della sicurezza sociale
 - Titolo 5: Adempimento e applicazione delle disposizioni.
 
 6. Ogni titolo contiene gruppi di disposizioni relative ad un diritto o un principio (o una misura di attuazione per il Titolo 5), con una numerazione corrispondente. Di conseguenza, il primo gruppo del Titolo 1 include il Regolamento 1.1 , la Norma A1.1 e la Linea guida B1.1 (concernenti l’età minima).
@@ -2922,9 +2922,9 @@ I certificati medici sono conservati in maniera strettamente confidenziale dall�
 
 In ogni caso di possibile dubbio sulla possibilità che il marittimo sia adatto dal punto di vista medico ad una mansione o a più mansioni in particolare, l’ufficiale competente consulta il medico curante del marittimo o qualsiasi altro esperto qualificato e registra un riassunto delle conclusioni dello specialista, così come il nome ed il numero di telefono dello specialista e la data della consultazione.
 
-Campo d’applicazione il 23 aprile 2020
+Campo d’applicazione il 29 agosto 2023
 
-| Stati partecipanti | Ratifica |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 28 ottobre | 2016 | 28 ottobre | 2017 |
 | Algeria | 22 luglio | 2016 | 22 luglio | 2017 |
@@ -2938,6 +2938,7 @@ Campo d’applicazione il 23 aprile 2020
 | Belize | 8 luglio | 2014 | 8 luglio | 2015 |
 | Benin | 13 giugno | 2011 | 20 agosto | 2013 |
 | Bosnia ed Erzegovina | 18 gennaio | 2010 | 20 agosto | 2013 |
+| Brasile | 7 maggio | 2020 | 7 maggio | 2021 |
 | Bulgaria | 12 gennaio | 2010 | 20 agosto | 2013 |
 | Canada | 15 giugno | 2010 | 20 agosto | 2013 |
 | Capo Verde | 6 ottobre | 2015 | 6 ottobre | 2016 |
@@ -2946,7 +2947,6 @@ Campo d’applicazione il 23 aprile 2020
 | Hong Kong | 6 agosto | 2018 | 20 dicembre | 2018 |
 | Cipro | 20 luglio | 2012 | 20 agosto | 2013 |
 | Congo (Brazzaville) | 26 marzo | 2014 | 26 marzo | 2015 |
-| Cook, Isole | 18 dicembre | 2019 | 18 dicembre | 2020 |
 | Corea del Sud | 9 gennaio | 2014 | 9 gennaio | 2015 |
 | Croazia | 12 febbraio | 2010 | 20 agosto | 2013 |
 | Danimarca | 23 giugno | 2011 | 20 agosto | 2013 |
@@ -2971,6 +2971,7 @@ Campo d’applicazione il 23 aprile 2020
 | India | 9 ottobre | 2015 | 9 ottobre | 2016 |
 | Indonesia | 12 giugno | 2017 | 12 giugno | 2018 |
 | Iran | 11 giugno | 2014 | 11 giugno | 2015 |
+| Iraq | 22 marzo | 2023 | 22 marzo | 2024 |
 | Irlanda | 21 luglio | 2014 | 21 luglio | 2015 |
 | Islanda | 4 aprile | 2019 | 4 aprile | 2020 |
 | Italia | 19 novembre | 2013 | 19 novembre | 2014 |
@@ -2981,6 +2982,7 @@ Campo d’applicazione il 23 aprile 2020
 | Liberia | 7 giugno | 2006 | 20 agosto | 2013 |
 | Lituania | 20 agosto | 2013 | 20 agosto | 2014 |
 | Lussemburgo | 20 settembre | 2011 | 20 agosto | 2013 |
+| Madagascar | 15 giugno | 2023 | 15 giugno | 2024 |
 | Malaysia | 20 agosto | 2013 | 20 agosto | 2014 |
 | Maldive | 7 ottobre | 2014 | 7 ottobre | 2015 |
 | Malta | 22 gennaio | 2013 | 22 gennaio | 2014 |
@@ -2989,11 +2991,14 @@ Campo d’applicazione il 23 aprile 2020
 | Maurizio | 30 maggio | 2014 | 30 maggio | 2015 |
 | Mongolia | 1° settembre | 2015 | 1° settembre | 2016 |
 | Montenegro | 3 febbraio | 2015 | 3 febbraio | 2016 |
+| Mozambico | 25 maggio | 2021 A | 25 maggio | 2022 |
 | Myanmar | 25 maggio | 2016 | 25 maggio | 2017 |
 | Nicaragua | 20 dicembre | 2013 | 20 dicembre | 2014 |
 | Nigeria | 18 giugno | 2013 | 18 giugno | 2014 |
 | Norvegia | 10 febbraio | 2009 | 20 agosto | 2013 |
 | Nuova Zelanda <sup>a</sup> | 9 marzo | 2016 | 9 marzo | 2017 |
+| Cook, Isole | 18 dicembre | 2019 | 18 dicembre | 2020 |
+| Oman | 29 marzo | 2022 | 29 marzo | 2023 |
 | Paesi Bassi | 13 dicembre | 2011 | 20 agosto | 2013 |
 | Curaçao | 14 aprile | 2015 | 14 aprile | 2015 |
 | Palau | 29 maggio | 2012 | 20 agosto | 2013 |
@@ -3010,10 +3015,13 @@ Campo d’applicazione il 23 aprile 2020
 | Saint Kitts e Nevis | 21 febbraio | 2012 | 20 agosto | 2013 |
 | Saint Vincent e Grenadine | 9 novembre | 2010 | 20 agosto | 2013 |
 | Samoa | 21 novembre | 2013 | 21 novembre | 2014 |
+| San Marino | 30 marzo | 2022 | 30 marzo | 2023 |
 | Seicelle | 7 gennaio | 2014 | 7 gennaio | 2015 |
 | Senegal | 19 settembre | 2019 | 19 settembre | 2020 |
 | Serbia | 15 marzo | 2013 | 15 marzo | 2014 |
+| Sierra Leone | 29 marzo | 2022 | 29 marzo | 2023 |
 | Singapore | 15 giugno | 2011 | 20 agosto | 2013 |
+| Siria | 6 aprile | 2023 | 6 aprile | 2024 |
 | Slovacchia | 17 maggio | 2018 | 17 maggio | 2019 |
 | Slovenia | 15 aprile | 2016 | 15 aprile | 2017 |
 | Spagna | 4 febbraio | 2010 | 20 agosto | 2013 |

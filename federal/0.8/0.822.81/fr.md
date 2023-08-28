@@ -4,8 +4,8 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Convention du travail maritime, 2006 du 23 février 2006 (avec règles, code et annexes)"
 lang: "fr"
-version: "2020-12-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20201226/fr/xml/fedlex-data-admin-ch-eli-cc-2013-530-20201226-fr-xml.xml"
+version: "2023-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20230829/fr/xml/fedlex-data-admin-ch-eli-cc-2013-530-20230829-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 21 février 2011
 
 Entrée en vigueur pour la Suisse le 20 août 2013
 
-(État le 26 décembre 2020)
+(État le 29 août 2023)
 
 La Conférence générale de l’Organisation internationale du Travail (OIT),
 
@@ -3159,7 +3159,7 @@ L’officier compétent conserve les certificats médicaux à titre strictement 
 
 En cas de doute quant à l’aptitude du marin à exercer une fonction ou des fonctions particulières, l’officier compétent consulte le médecin traitant du marin ou tout autre praticien qualifié et consigne un résumé de ses conclusions, ainsi que son nom, son numéro de téléphone et la date de la consultation.
 
-Champ d’application le 23 avril 2020
+Champ d’application le 29 août 2023
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -3177,6 +3177,7 @@ Champ d’application le 23 avril 2020
 | Belize | 8 juillet | 2014 | 8 juillet | 2015 |
 | Bénin | 13 juin | 2011 | 20 août | 2013 |
 | Bosnie et Herzégovine | 18 janvier | 2010 | 20 août | 2013 |
+| Brésil | 7 mai | 2020 | 7 mai | 2021 |
 | Bulgarie | 12 janvier | 2010 | 20 août | 2013 |
 | Canada | 15 juin | 2010 | 20 août | 2013 |
 | Cap-Vert | 6 octobre | 2015 | 6 octobre | 2016 |
@@ -3207,6 +3208,7 @@ Champ d’application le 23 avril 2020
 | Inde | 9 octobre | 2015 | 9 octobre | 2016 |
 | Indonésie | 12 juin | 2017 | 12 juin | 2018 |
 | Iran | 11 juin | 2014 | 11 juin | 2015 |
+| Iraq | 22 mars | 2023 | 22 mars | 2024 |
 | Irlande | 21 juillet | 2014 | 21 juillet | 2015 |
 | Islande | 4 avril | 2019 | 4 avril | 2020 |
 | Italie | 19 novembre | 2013 | 19 novembre | 2014 |
@@ -3220,6 +3222,7 @@ Champ d’application le 23 avril 2020
 | Libéria | 7 juin | 2006 | 20 août | 2013 |
 | Lituanie | 20 août | 2013 | 20 août | 2014 |
 | Luxembourg | 20 septembre | 2011 | 20 août | 2013 |
+| Madagascar | 15 juin | 2023 | 15 juin | 2024 |
 | Malaisie | 20 août | 2013 | 20 août | 2014 |
 | Maldives | 7 octobre | 2014 | 7 octobre | 2015 |
 | Malte | 22 janvier | 2013 | 22 janvier | 2014 |
@@ -3227,12 +3230,14 @@ Champ d’application le 23 avril 2020
 | Maurice | 30 mai | 2014 | 30 mai | 2015 |
 | Mongolie | 1<sup>er</sup> septembre | 2015 | 1<sup>er</sup> septembre | 2016 |
 | Monténégro | 3 février | 2015 | 3 février | 2016 |
+| Mozambique | 25 mai | 2021 A | 25 mai | 2022 |
 | Myanmar | 25 mai | 2016 | 25 mai | 2017 |
 | Nicaragua | 20 décembre | 2013 | 20 décembre | 2014 |
 | Nigéria | 18 juin | 2013 | 18 juin | 2014 |
 | Norvège | 10 février | 2009 | 20 août | 2013 |
 | Nouvelle-Zélande <sup>a</sup> | 9 mars | 2016 | 9 mars | 2017 |
 | Îles Cook | 18 décembre | 2019 | 18 décembre | 2020 |
+| Oman | 29 mars | 2022 | 29 mars | 2023 |
 | Palaos | 29 mai | 2012 | 20 août | 2013 |
 | Panama | 6 février | 2009 | 20 août | 2013 |
 | Pays-Bas | 13 décembre | 2011 | 20 août | 2013 |
@@ -3248,11 +3253,13 @@ Champ d’application le 23 avril 2020
 | Île de Man | 7 août | 2013 | 7 août | 2014 |
 | Russie | 20 août | 2012 | 20 août | 2013 |
 | Saint-Kitts-et-Nevis | 21 février | 2012 | 20 août | 2013 |
+| Saint-Marin | 30 mars | 2022 | 30 mars | 2023 |
 | Saint-Vincent-et-les Grenadines | 9 novembre | 2010 | 20 août | 2013 |
 | Samoa | 21 novembre | 2013 | 21 novembre | 2014 |
 | Sénégal | 19 septembre | 2019 | 19 septembre | 2020 |
 | Serbie | 15 mars | 2013 | 15 mars | 2014 |
 | Seychelles | 7 janvier | 2014 | 7 janvier | 2015 |
+| Sierra Leone | 29 mars | 2022 | 29 mars | 2023 |
 | Singapour | 15 juin | 2011 | 20 août | 2013 |
 | Slovaquie | 17 mai | 2018 | 17 mai | 2019 |
 | Slovénie | 15 avril | 2016 | 15 avril | 2017 |
@@ -3260,6 +3267,7 @@ Champ d’application le 23 avril 2020
 | Sri Lanka | 12 janvier | 2017 | 12 janvier | 2018 |
 | Suisse | 21 février | 2011 | 20 août | 2013 |
 | Suède | 12 juin | 2012 | 20 août | 2013 |
+| Syrie | 6 avril | 2023 | 6 avril | 2024 |
 | Tanzanie | 3 avril | 2019 | 3 avril | 2020 |
 | Thaïlande | 7 juin | 2016 | 7 juin | 2017 |
 | Togo | 14 mars | 2012 | 20 août | 2013 |
