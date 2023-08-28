@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 60.01"
 title: "Règlement d’application de la loi sur le tourisme"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224670/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231811/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31620"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2023
+Dernières modifications au 29 août 2023
 
 Règlement d’application de la loi
 sur le tourisme
@@ -40,8 +40,8 @@ Autorité d'application
 département).
 Autorité de perception
 2 L'autorité compétente pour percevoir la taxe de séjour et la taxe de promotion du tourisme est le département
-des finances et des ressources humaines (21), soit pour lui l'administration fiscale cantonale (art. 8 et 25 (21) de la
-loi).
+des finances, des ressources humaines et des affaires extérieures (32), soit pour lui l'administration fiscale
+cantonale (art. 8 et 25(21) de la loi).
 Art. 2(11)
 
 Titre II
@@ -154,7 +154,7 @@ Source SILGENEVE PUBLIC, 2
 rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 2 La taxe de promotion du tourisme fait l'objet de taxations différenciées selon le secteur géographique, à
 
-l'exception des activités économiques visées par l'article 26, alinéa 3 du présent règlement.(11)
+l'exception des activités économiques visées par l'article 26, alinéa 3 du présent règlement. (11)
 3 Le périmètre du secteur A figure sur les plans annexés au présent règlement et qui en font partie intégrante. (1)
 4 Le secteur B comprend le reste du canton de Genève (y compris Céligny).
 5 Lorsque la limite du secteur A se recoupe avec une voie publique, les deux côtés de celle-ci sont inclus dans
@@ -238,10 +238,11 @@ etc.)
 750 fr.
 20° Chocolateries et confiseries
 750 fr.
+21° Coutelleries, ménage, arts de la table, broderies
+750 fr.
 Source SILGENEVE PUBLIC, 3
 
 rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
-21°
 22°
 23°
 24°
@@ -251,8 +252,6 @@ rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 28°
 29°
 
-Coutelleries, ménage, arts de la table, broderies
-750 fr.
 Pharmacies-parfumeries
 750 fr.
 Supermarchés et hypermarchés
@@ -268,8 +267,8 @@ Appareils audiovisuels et photographie
 Horlogerie, bijouterie et orfèvrerie, de luxe
 3 000 fr.
 Habillement, chaussures et maroquinerie, de luxe
-3 000 fr.
 (grandes marques)
+3 000 fr.
 3 Les activités économiques suivantes sont taxées quelle que soit leur localisation géographique : (11)
 30° Eventaires et forains
 100 fr.
@@ -280,19 +279,19 @@ Habillement, chaussures et maroquinerie, de luxe
 33° Taxis (indépendants)
 200 fr.
 34° Location de véhicules (avec ou sans
+200 fr.
 chauffeur)
-200 fr.
 35° Louages de bateaux, d'embarcations de loisir
-200 fr.
 et de cycles
+200 fr.
 36° Musées privés
 200 fr.
 37° Galeries de tableaux, antiquaires et objets
 d'art
 400 fr.
 38° Organisation de spectacles, manifestations et
-400 fr.(30)
 concerts
+400 fr.(30)
 39° Stations-service (sans magasins)
 400 fr.
 40° Campings et auberges de jeunesse
@@ -300,8 +299,8 @@ concerts
 41° Taxis (garages, sociétés)
 500 fr.
 42° Agences de voyage (tourisme réceptif
-600 fr.
 uniquement)
+600 fr.
 43° Cinémas (complexes multi-salles)
 750 fr.
 44° Stations-service (avec magasins)
@@ -313,8 +312,8 @@ uniquement)
 47° Enseignement supérieur et écoles privées
 pratiquant l’internat, les cours de vacances
 ou l’enseignement dans le domaine du
-1 000 fr.
 tourisme
+1 000 fr.
 48° Cabarets et dancings
 1 500 fr.
 49° Tour-opérateurs et organisation d'excursions
@@ -324,13 +323,13 @@ tourisme
 51° Cliniques privées
 2 000 fr.
 52° Sociétés de location de véhicules et
-2 000 fr.
 autocaristes
+2 000 fr.
 53° Exploitation de parkings
 2 000 fr.
 54° Exploitation d'un centre d'expositions et/ou
-2 000 fr.(30)
 de congrès
+2 000 fr.(30)
 55° Transport aérien et compagnies aériennes
 2 000 fr.(30)
 56° Banques
@@ -363,7 +362,9 @@ a) Zone A
 750 fr.
 b) Zone B
 400 fr.
-Art. 27(11) Coefficients de pondération
+Art. 27(11)
+
+Coefficients de pondération
 Taille de l’entreprise ou de la succursale
 Le montant de la taxe de base est multiplié par les coefficients suivants, en fonction de l'effectif du personnel
 de l'entreprise ou de la succursale concernée :
@@ -407,7 +408,7 @@ Art. 28
 Effectif du personnel
 1 L’effectif du personnel comprend les chefs d’entreprises et les membres de leur famille qui y exercent une
 activité, l’ensemble du personnel salarié à plein temps, à temps partiel et temporaire, à l’exclusion des apprentis
-sous contrat et du personnel affecté exclusivement à des tâches de production industrielle ou artisanale.(4)
+sous contrat et du personnel affecté exclusivement à des tâches de production industrielle ou artisanale. (4)
 2 Les temps de travail du personnel à temps partiel et temporaire sont cumulés afin d’être exprimés en postes
 de travail à temps complet.
 Art. 29
@@ -428,7 +429,7 @@ rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 
 des motifs et production des pièces justificatives utiles, que lui ou son entreprise n’entretiennent aucune relation
 commerciale, directe ou indirecte, avec des personnes résidant hors du canton de Genève. (19)
-4 L’autorité de perception rend une décision après avoir recueilli le préavis du département.(19)
+4 L’autorité de perception rend une décision après avoir recueilli le préavis du département. (19)
 Irrecevabilité
 5 Les réclamations non motivées ou non accompagnées de pièces justificatives sont déclarées irrecevables. (11)
 Frais administratifs
@@ -514,13 +515,16 @@ Dispositions finales et transitoires
 Art. 37
 Entrée en vigueur
 Le présent règlement entre en vigueur le 1er janvier 1994.
-Art. 38(16) Dispositions transitoires
+Art. 38(16)
+
+Dispositions transitoires
 Modifications du 6 juin 1994
 1 Les nouveaux taux prévus à l’article 14 du présent règlement s’appliquent aux factures émises depuis l’entrée
 en vigueur de la modification.
 Modifications du 24 juillet 2013
 2 Le premier mandat des membres de la commission consultative du tourisme commence le 1 er janvier 2013 et
 dure jusqu’au 31 mai de l’année suivant le renouvellement du Grand Conseil et du Conseil d’Etat.
+Annexes
 
 RSG
 
@@ -551,9 +555,6 @@ n.t. : 1, 6, 9, 10, titre IV, 12 (note), 12/1,
 chap. II du titre V, 32/1, 33/1, 33/3, 34,
 36/1;
 a. : 2, chap. II du titre IV, chap. III du titre
-IV, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22,
-23, 24/2, 24/3 (d. : 24/4 >> 24/2), 25, 36A
-12. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 
 Date
 d'adoption
@@ -595,12 +596,12 @@ vigueur
 01.01.2007
 01.01.2007
 
-18.05.2010
-
-18.05.2010
 Source SILGENEVE PUBLIC, 7
 
 rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
+IV, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22,
+23, 24/2, 24/3 (d. : 24/4 >> 24/2), 25, 36A
+12. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 13. n.t. : rectification selon 7C/1, B 2 05
 (6 (note), 6/1)
 14. n.t. : 10/1
@@ -632,9 +633,12 @@ a. : 9
 27/e, 27/f, 27A/4
 31. n.t. : 27/a, 27/b, 27/c, 27/d, 27/e, 27/f,
 27A/4
+32. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 
+18.05.2010
 31.08.2010
 
+18.05.2010
 31.08.2010
 
 27.07.2011
@@ -688,5 +692,9 @@ a. : 9
 02.11.2022
 
 01.01.2023
+
+29.08.2023
+
+29.08.2023
 
 Source SILGENEVE PUBLIC, 8
