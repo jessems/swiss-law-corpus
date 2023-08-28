@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "B 5 15.04"
 title: "Règlement instituant une commission de réexamen en matière d'évaluation des fonctions"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/218245/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/232831/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31461"
 format: "pdf"
 ---
 
-rsGE B 5 15.04: Règlement instituant une commission de réexamen en matière d’évaluation ...
+rsGE B 5 15.04: Règlement instituant une commission de réexamen en matière d’évaluation des ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 4 septembre 2018
+Dernières modifications au 29 août 2023
 
 Règlement instituant une
 commission de réexamen en
@@ -53,7 +53,8 @@ humaines ou les hauts fonctionnaires en activité ou à la retraite.(3)
 3 Elle siège à 3 membres.(3)
 4 Le collège des secrétaires généraux nomme, parmi les membres désignés, le président et le vice-président
 de la commission pour une durée de 2 ans, le vice-président devenant président à son tour.(3)
-5 Le département des finances et des ressources humaines (8) assure le secrétariat de la commission.(3)
+5 Le département des finances, des ressources humaines et des affaires extérieures (9) assure le secrétariat de
+la commission.(3)
 6 Le président convoque la commission en fonction des dossiers à traiter et prend toutes les dispositions
 nécessaires au bon fonctionnement de celle-ci.(3)
 Art. 3(6)
@@ -74,13 +75,13 @@ Opposants
 Peuvent faire opposition les membres du personnel de l'Etat et des établissements publics médicaux intéressés
 à titre individuel ou collectif pour la fonction qui les concerne ainsi que le département, l'établissement concerné
 ou le Grand Conseil, ce dernier étant représenté par son bureau.
+Source SILGENEVE PUBLIC, 1
+
+rsGE B 5 15.04: Règlement instituant une commission de réexamen en matière d’évaluation des ...
 
 Chapitre IV
 
 Procédure
-Source SILGENEVE PUBLIC, 1
-
-rsGE B 5 15.04: Règlement instituant une commission de réexamen en matière d’évaluation ...
 
 Art. 6
 Délai
@@ -103,7 +104,7 @@ Etablissement des faits
 3 La commission doit entendre également le département ou l’établissement concerné et le service d’évaluation
 des fonctions.(2)
 4 La commission peut procéder à l’audition de toute autre personne susceptible de lui fournir des informations
-complémentaires, en particulier, un membre de la direction générale de l’office du personnel de l’Etat. (2)
+complémentaires, en particulier, un membre de la direction générale de l’office du personnel de l’Etat.(2)
 Art. 10
 Consultation
 Chaque partie peut consulter le dossier soumis à la commission.
@@ -142,7 +143,7 @@ Art. 17
 Clause abrogatoire
 Source SILGENEVE PUBLIC, 2
 
-rsGE B 5 15.04: Règlement instituant une commission de réexamen en matière d’évaluation ...
+rsGE B 5 15.04: Règlement instituant une commission de réexamen en matière d’évaluation des ...
 Le règlement instituant une commission de recours en matière d’évaluation des fonctions, du 27 juin 1979, est
 abrogé.
 
@@ -155,17 +156,18 @@ réexamen en matière
 d’évaluation des fonctions
 Modifications :
 1. n. : (d. : 2/3 >> 2/4) 2/3;
-n.t. : 1, 2/1-2, 5, 9/1, 9/3, 11, 16;
+n.t. : 1, 2/1, 2/2, 5, 9/1, 9/3, 11, 16;
 a. : 12
 2. n. : 2/5, 7/1 phr. 2, 9/4, 10A;
-n.t. : 2/2-4, 9/2-3, 11/3-4
-3. n. : (d. : 2/3-5 >> 2/4-6) 2/3; n.t. : 2/2,
-10A
+n.t. : 2/2, 2/3, 2/4, 9/2, 9/3, 11/3, 11/4
+3. n. : (d. : 2/3-5 >> 2/4-6) 2/3;
+n.t. : 2/2, 10A
 4. n.t. : 1/2, 5
 5. n.t. : 1/2
 6. n.t. : 3
 7. n.t. : 2/1
 8. n.t. : rectification selon 7C/1, B 2 05 (2/5)
+9. n.t. : rectification selon 7C/1, B 2 05 (2/5)
 
 Date
 d'adoption
@@ -194,11 +196,13 @@ vigueur
 06.04.2011
 16.12.2015
 04.09.2018
+29.08.2023
 
 09.11.2002
 12.05.2005
 14.04.2011
 19.12.2015
 04.09.2018
+29.08.2023
 
 Source SILGENEVE PUBLIC, 3
