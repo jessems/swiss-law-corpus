@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 15.01"
 title: "Règlement d'application de la loi sur la biodiversité"
 lang: "fr"
-version: "2020-10-17"
-source: "https://www.lexfind.ch/tolv/218946/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231848/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31929"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE M 5 15.01: Règlement d'application de la loi sur la biodiversité (RBio)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 17 octobre 2020
+Dernières modifications au 29 août 2023
 
 Règlement d'application de la loi
 sur la biodiversité
@@ -64,23 +64,21 @@ Nature en ville
 Art. 4
 Programme d'actions relatif à la nature en ville
 1 Sur la base de la stratégie cantonale de la biodiversité, du plan d’actions sectoriel visé à l’article 14 de la loi
-ainsi que de l'inventaire visé à l'article 16 de la loi, l’office cantonal(5) établit un programme d'actions et d'incitation
+ainsi que de l'inventaire visé à l'article 16 de la loi, l’office cantonal (5) établit un programme d'actions et d'incitation
 relatif à la nature en ville.
 2 Le programme d'actions, visant à organiser et mettre en œuvre des mesures en faveur de la nature en milieu
 urbain, est élaboré en coordination avec la commission.
 3 Les mesures en faveur de la biodiversité doivent répondre aux objectifs du programme d'actions.
 4 Au besoin, l’office cantonal(5) édicte des directives d'application.
 Art. 5
-
 Définition
-
+1 La nature en ville vise à favoriser la biodiversité dans l'espace urbain pour maintenir et développer les milieux
+favorables à la faune et la flore indigènes. Son développement nécessite une démarche participative et itérative.
 Source SILGENEVE PUBLIC, 1
 
 rsGE M 5 15.01: Règlement d'application de la loi sur la biodiversité (RBio)
-1 La nature en ville vise à favoriser la biodiversité dans l'espace urbain pour maintenir et développer les milieux
-
-favorables à la faune et la flore indigènes. Son développement nécessite une démarche participative et itérative.
 2 Sont considérés comme des mesures favorables à la biodiversité en ville :
+
 a) les toitures végétalisées;
 b) les haies vives et cordons boisés;
 c) les haies indigènes taillées;
@@ -141,11 +139,11 @@ structures du groupement local de coopération transfrontalière du Grand Genèv
 au conseiller d'Etat représentant le département chargé de la nature et du paysage.
 5 Peuvent être parties à ces contrats :
 a) la République et canton de Genève;
+b) les communes;
+c) les associations;
 Source SILGENEVE PUBLIC, 2
 
 rsGE M 5 15.01: Règlement d'application de la loi sur la biodiversité (RBio)
-b) les communes;
-c) les associations;
 d) les établissements de droit public;
 e) les particuliers.
 6 Les contrats « corridors biologiques » contiennent notamment :
@@ -176,7 +174,7 @@ Groupe de coordination
 biodiversité, à identifier les moyens nécessaires et à coordonner les actions à mener en vue de favoriser la
 diffusion d'informations et la sensibilisation du public en la matière.
 2 Font notamment partie de ce groupe de travail, outre l’office cantonal (11), des représentants :
-a) du département de l'instruction publique, de la formation et de la jeunesse(4);
+a) du département de l'instruction publique, de la formation et de la jeunesse (4);
 b) des communes;
 c) des associations de protection de la nature;
 d) des milieux agricoles;
@@ -210,12 +208,12 @@ Art. 18
 Critères
 L’office cantonal(5) définit, en collaboration avec la commission, les critères d'octroi des financements et élabore,
 au besoin, des directives en la matière, qui sont rendues publiques.
+Art. 19
+
+Réserve
 Source SILGENEVE PUBLIC, 3
 
 rsGE M 5 15.01: Règlement d'application de la loi sur la biodiversité (RBio)
-
-Art. 19
-Réserve
 La loi et le présent règlement ne confèrent aucun droit à l'obtention d'un financement ou d'une quelconque autre
 prestation de l'Etat.
 
@@ -232,7 +230,8 @@ règlement d'application de la loi sur le financement de la solidarité internat
 dispositions du chapitre III du règlement d'application de la loi sur le financement de la solidarité internationale,
 du 19 juin 2002.
 4 Au besoin, l’office cantonal peut fournir son expertise au service de la solidarité internationale du département
-des finances et des ressources humaines dans l'évaluation des demandes instruites par ce dernier. (7)
+des finances, des ressources humaines et des affaires extérieures (8) dans l'évaluation des demandes instruites
+par ce dernier.(7)
 
 Chapitre VII
 
@@ -261,6 +260,8 @@ phr. 1, 7/1, 9/2, 10/1, 11/1, 12/1, 14/1,
 14/2 phr. 1, 16/1, 16/3, 18, 20/1, 20/4)
 6. a. : 17/2 (d. : 17/3 >> 17/2)
 7. n.t. : 20/4
+8. n.t. : rectification selon 7C/1, B 2 05
+(20/4)
 
 Date
 d'adoption
@@ -290,8 +291,10 @@ vigueur
 
 22.01.2020
 14.10.2020
+29.08.2023
 
 29.01.2020
 17.10.2020
+29.08.2023
 
 Source SILGENEVE PUBLIC, 4
