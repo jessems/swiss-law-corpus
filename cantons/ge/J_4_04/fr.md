@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04"
 title: "Loi sur l’insertion et l'aide sociale individuelle"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/220663/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231825/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31759"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 4 04: Loi sur l’insertion et l'aide sociale individuelle(6) (LIASI)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications 4 septembre 2018
+Dernières modifications au 29 août 2023
 
 Loi sur l’insertion et l'aide sociale
 individuelle
@@ -148,12 +148,13 @@ habilité à saisir les tribunaux.(3)
 Source SILGENEVE PUBLIC, 2
 
 rsGE J 4 04: Loi sur l’insertion et l'aide sociale individuelle(6) (LIASI)
-4 Le département des finances et des ressources humaines (15) est autorisé à communiquer au personnel de
+4 Le
 
-l'Hospice général chargé de l'application de la présente disposition les renseignements nécessaires pour
-évaluer les ressources des personnes visées par l'alinéa 2, soit en particulier leur revenu net retenu pour
-déterminer le taux d’imposition, ainsi que leur fortune nette avant déductions sociales, selon la législation
-genevoise sur l’imposition des personnes physiques.(3)
+département des finances, des ressources humaines et des affaires extérieures (16) est autorisé à
+communiquer au personnel de l'Hospice général chargé de l'application de la présente disposition les
+renseignements nécessaires pour évaluer les ressources des personnes visées par l'alinéa 2, soit en particulier
+leur revenu net retenu pour déterminer le taux d’imposition, ainsi que leur fortune nette avant déductions
+sociales, selon la législation genevoise sur l’imposition des personnes physiques.(3)
 
 Section 2
 
@@ -614,8 +615,9 @@ l'octroi du stage d'évaluation à l'emploi est prise dans un délai de 4 semain
 Source SILGENEVE PUBLIC, 9
 
 rsGE J 4 04: Loi sur l’insertion et l'aide sociale individuelle(6) (LIASI)
-5 Pour toute personne déjà bénéficiaire de prestations d'aide financière, le stage d'évaluation à l’emploi est
+5 Pour toute personne déjà bénéficiaire de prestations d'aide financière, le stage d'évaluation à l’emploi
 
+est
 systématiquement prescrit :
 a) avant l'octroi de toute mesure d'insertion professionnelle;
 b) à la signature d'un contrat d'aide sociale individuel, au sens de l'article 15, lettre c, de la présente loi, dont
@@ -793,7 +795,7 @@ significatives de la présente loi.(6)
 3 Quatre ans après l’entrée en vigueur des modifications de la présente loi concernant l’insertion
 professionnelle, une instance extérieure évalue l’impact des mesures d’insertion sur le retour à l’emploi des
 personnes concernées, notamment en fonction de leur profil, ainsi que sur leurs conditions de vie. (6)
-4 Le Conseil d'Etat présente au Grand Conseil un rapport communiquant les résultats des évaluations. (6)
+4 Le Conseil d'Etat présente au Grand Conseil un rapport communiquant les résultats des évaluations.(6)
 Art. 57
 Dispositions d'application
 Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la présente loi.
@@ -855,13 +857,13 @@ des articles 8 et 25 de l'ancienne loi sont remboursables en cas de décès du b
 de l'immeuble.(6)
 Hypothèques légales
 11 Les hypothèques légales constituées en application des articles 8 et 25 de l'ancienne loi sont maintenues et
-garantissent la créance de l'Hospice général pour les prestations accordées sur la base de ladite loi. (6)
+garantissent la créance de l'Hospice général pour les prestations accordées sur la base de ladite loi.(6)
 Principe et calcul des prestations d’aide financière
 12 Dans le règlement d’application, le Conseil d’Etat aligne les montants maximaux prévus sur ceux figurant, au
 moment de l’adoption de la présente loi, dans l’ancienne loi, ou son règlement d’application, pour :
 a) le loyer et les charges ou, si le demandeur est propriétaire de sa demeure permanente, les intérêts
 hypothécaires;
-b) la franchise mensuelle déduite sur le revenu d’une activité lucrative. (6)
+b) la franchise mensuelle déduite sur le revenu d’une activité lucrative.(6)
 Modifications du 17 décembre 2015
 Application progressive de la prime cantonale de référence
 13 L’application de la prime cantonale de référence intervient de manière progressive :
@@ -883,7 +885,7 @@ du 17 décembre 2015 et qui perdraient leur droit à ces prestations en raison d
 cantonale de référence, les besoins de base au sens de l’article 21, alinéa 2, continuent à être calculés selon
 l’ancien droit, soit avec la prise en compte de la prime d’assurance-maladie obligatoire des soins, à concurrence
 de la prime moyenne cantonale fixée par le Département fédéral de l’intérieur, et cela aussi longtemps qu’elles
-remplissent les autres conditions pour être bénéficiaires de prestations d’aide sociale. (12)
+remplissent les autres conditions pour être bénéficiaires de prestations d’aide sociale.(12)
 
 RSG
 J 4 04
@@ -920,6 +922,8 @@ a. : 19
 22/3a
 15. n.t. : rectification selon 7C/1, B 2 05 (3/1,
 10/4)
+16. n.t. : rectification selon 7C/1, B 2 05
+(10/4)
 
 Date
 d'adoption
@@ -970,5 +974,9 @@ vigueur
 04.09.2018
 
 04.09.2018
+
+29.08.2023
+
+29.08.2023
 
 Source SILGENEVE PUBLIC, 14
