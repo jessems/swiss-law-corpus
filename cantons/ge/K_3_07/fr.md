@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 07"
 title: "Loi sur le réseau communautaire d'informatique médicale (e-Toile)"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218813/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231837/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31813"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 3 07: Loi sur le réseau communautaire d'informatique médicale (e-Toile)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 29 août 2023
 
 Loi sur le réseau communautaire
 d'informatique médicale (e-Toile)
@@ -147,7 +147,7 @@ Organisation du réseau
 Art. 9
 Caractéristiques du réseau
 1 Le réseau permet d’accéder par voie électronique sécurisée aux documents médicaux produits ou partagés
-par les différents prestataires de soins ayant adhéré au réseau. (4)
+par les différents prestataires de soins ayant adhéré au réseau.(4)
 2 Sont prohibées la constitution d’un dossier centralisé de patient, agrégeant les dossiers de plusieurs
 prestataires de soins, et sa communication à un autre système informatique.
 Art. 10
@@ -169,7 +169,7 @@ réseau.
 5 Il peut modifier ou révoquer en tout temps ses choix.
 Art. 11
 Registre
-1 La communauté tient un registre de tous les prestataires de soins attachés au réseau. (4)
+1 La communauté tient un registre de tous les prestataires de soins attachés au réseau.(4)
 2 Ce registre est public et peut être consulté gratuitement.
 3 La communauté tient un registre confidentiel de tous les patients ayant adhéré au réseau. (4)
 Art. 12
@@ -327,9 +327,9 @@ Phase pilote et évaluation
 1 Le réseau communautaire d’informatique médicale fait l’objet d’une phase pilote, conforme à l’article 42a de
 la loi fédérale sur l’assurance-maladie, du 18 mars 1994, et à l’article 16 de l’ordonnance fédérale sur la carte
 d’assuré pour l’assurance obligatoire des soins, du 14 février 2007.
-2 La phase pilote fait l’objet d’un contrat conclu entre le département de la sécurité, de la population et de la
-santé(6) et des partenaires privés. Participent à l’essai pilote des prestataires de soins et des patients volontaires,
-ainsi que les Hôpitaux universitaires de Genève.
+2 La phase pilote fait l’objet d’un contrat conclu entre le département de la santé et des mobilités (7) et des
+partenaires privés. Participent à l’essai pilote des prestataires de soins et des patients volontaires, ainsi que les
+Hôpitaux universitaires de Genève.
 Source SILGENEVE PUBLIC, 5
 
 rsGE K 3 07: Loi sur le réseau communautaire d'informatique médicale (e-Toile) (LRCIM)
@@ -348,7 +348,7 @@ intermédiaire.
 territoire cantonal, parallèlement à la distribution de la carte permettant l'accès au réseau, d’autre part de
 documenter l’intérêt et les besoins des partenaires, en vue de l’exploitation durable du réseau.
 3 La direction générale de la santé est chargée de promouvoir le réseau pour le compte du département de la
-sécurité, de la population et de la santé(6).
+santé et des mobilités(7).
 4 A l’issue de la phase intermédiaire, une évaluation externe indépendante est effectuée et un rapport remis au
 Grand Conseil au plus tard dans un délai de 6 mois après la remise de l'évaluation.
 Art. 27
@@ -380,6 +380,8 @@ a. : 11/4, 18/2, 20
 5. n.t. : rectification selon 7C/1, B 2 05
 (26/2, 26A/3)
 6. n.t. : rectification selon 7C/1, B 2 05
+(26/2, 26A/3)
+7. n.t. : rectification selon 7C/1, B 2 05
 (26/2, 26A/3)
 
 Date
@@ -413,5 +415,9 @@ vigueur
 31.08.2021
 
 31.08.2021
+
+29.08.2023
+
+29.08.2023
 
 Source SILGENEVE PUBLIC, 6
