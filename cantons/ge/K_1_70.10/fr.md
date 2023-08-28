@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.10"
 title: "Règlement sur la protection contre le bruit et les vibrations"
 lang: "fr"
-version: "2022-11-15"
-source: "https://www.lexfind.ch/tolv/222744/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231834/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31308"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 1 70.10: Règlement sur la protection contre le bruit et les vibrations (
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 15 novembre 2022
+Dernières modifications au 29 août 2023
 
 Règlement sur la protection
 contre le bruit et les vibrations
@@ -126,7 +126,7 @@ d) l'office des autorisations de construire;(18)
 e) l’office du patrimoine et des sites(18);
 f) la direction générale des transports;(18)
 g) les Transports publics genevois;(18)
-h) la police routière;(21)
+h) la police cantonale(28);
 i) la Ville de Genève.(18)
 4 La commission est présidée par un représentant du service spécialisé. Selon les projets, un représentant de
 la direction générale de la santé ainsi qu'un ou plusieurs représentants de la commune concernée sont associés
@@ -156,9 +156,9 @@ a) le service spécialisé;
 b) l'office des autorisations de construire;
 c) le service de la consommation et des affaires vétérinaires;
 d) le service de la police du feu;(24)
-e) la police de proximité;(21)
+e) la police cantonale(28);
 f) le service de l'inspection du travail;(24)
-g) le service de police du commerce et de lutte contre le travail au noir;(24)
+g) le service de police du commerce et de lutte contre le travail au noir; (24)
 h) la Ville de Genève, avec les services de la police municipale et de l'espace public; (24)
 i) l'Association des communes genevoises.(24)
 4 La commission est présidée par un représentant du service spécialisé. Pour le surplus, la commission
@@ -166,9 +166,9 @@ s’organise librement.(12)
 Art. 8
 Information au public
 1 Le service de l'information et de la communication élabore et exécute un plan de communication relatif aux
-mesures de réduction des nuisances sonores, à leur exécution et au bilan de leur mise en œuvre. (3)
+mesures de réduction des nuisances sonores, à leur exécution et au bilan de leur mise en œuvre.(3)
 2 Le service spécialisé est chargé de la publication et de la mise à jour des cadastres des immissions sonores
-qui relèvent de sa compétence, notamment par le biais du système d'information du territoire à Genève (27).
+qui relèvent de sa compétence, notamment par le biais du système d'information du territoire à Genève(27).
 
 Chapitre III
 
@@ -225,7 +225,7 @@ de nuisances sonores et de vibrations produites par le trafic routier. La direct
 consultée à chaque fois que cela est nécessaire.
 2 La direction générale du génie civil assure la coordination de l'assainissement des routes cantonales et
 communales ainsi que la gestion des subventions fédérales. Elle élabore les plans pluriannuels
-d'assainissement et les communique à la Confédération selon le calendrier fixé par l'OPB.(12)
+d'assainissement et les communique à la Confédération selon le calendrier fixé par l'OPB. (12)
 3 L'élaboration et la réalisation des projets d'assainissement incombent au détenteur de l'installation routière.
 4 Le service spécialisé contrôle, sur mandat de la direction générale du génie civil, l'efficacité des mesures après
 exécution de l'assainissement du bruit routier.(12)
@@ -268,8 +268,8 @@ Source SILGENEVE PUBLIC, 4
 rsGE K 1 70.10: Règlement sur la protection contre le bruit et les vibrations (RPBV)
 3 Les contrôles d'exposition du public aux nuisances sonores, au sens de l'ordonnance son et laser, dans les
 
-établissements publics définis à l'article 3, alinéa 2, sont effectués par la police routière, qui fait procéder aux
-expertises nécessaires. Ces expertises peuvent être confiées au service spécialisé.(21)
+établissements publics définis à l'article 3, alinéa 2, sont effectués par la police cantonale(28), qui fait procéder
+aux expertises nécessaires. Ces expertises peuvent être confiées au service spécialisé. (21)
 
 Chapitre V
 
@@ -295,9 +295,9 @@ Art. 17
 
 Protection du public contre le bruit lors de manifestations sportives ou de loisirs en plein
 air(12)
-1 Le département de la sécurité et de l’économie (17) est l'autorité compétente pour l'exécution de l'ordonnance
+1 Le département de la sécurité et de l’économie(17) est l'autorité compétente pour l'exécution de l'ordonnance
 son et laser, lors de manifestations sportives et de loisirs en plein air.
-2 En cas de nécessité, il requiert le préavis du service spécialisé (12).
+2 En cas de nécessité, il requiert le préavis du service spécialisé(12).
 3 Les contrôles d'exposition du public aux nuisances sonores, lors de manifestations en plein air, sont effectués
 par les services de gendarmerie(22). Ceux-ci peuvent faire appel au service spécialisé(12) afin que celui-ci procède
 à des contrôles ou des expertises.
@@ -333,7 +333,7 @@ Art. 21(12) Voies de recours
 services du département chargé de l'environnement.
 2 L'article 132 de la loi sur l'organisation judiciaire, du 26 septembre 2010, et la loi sur la procédure
 administrative, du 12 septembre 1985, sont applicables aux recours contre les décisions prises par les services
-du département de l’aménagement, du logement et de l’énergie(17) et par la direction générale du génie civil du
+du département de l’aménagement, du logement et de l’énergie (17) et par la direction générale du génie civil du
 département de l'environnement, des transports et de l’agriculture (17). Le recours préalable auprès du Tribunal
 administratif de première instance demeure réservé, lorsque celui-ci est prévu par une loi cantonale.
 Source SILGENEVE PUBLIC, 5
@@ -482,6 +482,8 @@ n.t. : 7/3 phr. 1, 7/3d, 7/3f
 25. n.t. : 16/3
 26. n.t. : 5
 27. n.t. : rectification selon 7C/1, B 2 05 (8/2)
+28. n.t. : rectification selon 7C/1, B 2 05
+(6/3h, 7/3e, 15A/3)
 
 04.12.2013
 
@@ -516,9 +518,11 @@ n.t. : 7/3 phr. 1, 7/3d, 7/3f
 17.03.2021
 15.12.2021
 15.11.2022
+29.08.2023
 
 20.03.2021
 22.12.2021
 15.11.2022
+29.08.2023
 
 Source SILGENEVE PUBLIC, 7
