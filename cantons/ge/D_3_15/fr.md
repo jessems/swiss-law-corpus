@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 15"
 title: "Loi sur l’imposition des personnes morales"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224706/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231757/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31293"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 3 15: Loi sur l’imposition des personnes morales (LIPM)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2023
+Dernières modifications au 29 août 2023
 
 Loi sur l’imposition des
 personnes morales
@@ -38,17 +38,21 @@ Désignation des personnes morales
 
 Art. 1
 Objet de l’impôt et désignation des personnes morales
-1 Le canton perçoit, conformément à la présente loi, un impôt sur le bénéfice et un impôt sur le capital des
+1
+Le canton perçoit, conformément à la présente loi, un impôt sur le bénéfice et un impôt sur le capital des
 personnes morales.
-2 Les personnes morales soumises à l’impôt sont :
+2
+Les personnes morales soumises à l’impôt sont :
 a) les sociétés de capitaux (sociétés anonymes, sociétés en commandite par actions, sociétés à
 responsabilité limitée) et les sociétés coopératives;
 b) les associations, les fondations et les autres personnes morales.
-3 Les placements collectifs qui possèdent des immeubles en propriété directe au sens de l’article 58 de la loi
+3
+Les placements collectifs qui possèdent des immeubles en propriété directe au sens de l’article 58 de la loi
 fédérale sur les placements collectifs de capitaux, du 23 juin 2006, sont assimilés aux autres personnes
 morales. Les sociétés d’investissement à capital fixe au sens de l’article 110 de la loi fédérale sur les placements
-collectifs de capitaux, du 23 juin 2006, sont imposées comme des sociétés de capitaux. (12)
-4 Les personnes morales étrangères ainsi que les sociétés commerciales et communautés de personnes
+collectifs de capitaux, du 23 juin 2006, sont imposées comme des sociétés de capitaux.(12)
+4
+Les personnes morales étrangères ainsi que les sociétés commerciales et communautés de personnes
 étrangères sont assimilées aux personnes morales suisses dont elles se rapprochent le plus par leur forme
 juridique ou leur structure effective.
 
@@ -61,14 +65,16 @@ Les personnes morales sont assujetties à l’impôt à raison de leur rattachem
 siège ou leur administration effective dans le canton.
 Art. 3
 Rattachement économique
-1 Les personnes morales qui n’ont ni leur siège ni leur administration effective dans le canton sont assujetties
+1
+Les personnes morales qui n’ont ni leur siège ni leur administration effective dans le canton sont assujetties
 à l’impôt à raison de leur rattachement économique, lorsque :(16)
 a) elles sont associées à une entreprise établie dans le canton;
 b) elles exploitent un établissement stable dans le canton;
 c) elles sont propriétaires d’un immeuble sis dans le canton ou qu’elles ont sur un tel immeuble des droits de
 jouissance réels ou des droits personnels assimilables économiquement à des droits de jouissance réels;
 d) elles font le commerce d’immeubles sis dans le canton.(16)
-2 Les personnes morales qui ont leur siège ou leur administration effective à l’étranger sont assujetties à l’impôt,
+2
+Les personnes morales qui ont leur siège ou leur administration effective à l’étranger sont assujetties à l’impôt,
 lorsque :
 a) elles sont titulaires ou usufruitières de créances garanties par un gage immobilier ou un nantissement de
 titres hypothécaires grevant un immeuble sis dans le canton;
@@ -77,34 +83,43 @@ canton.(16)
 Source SILGENEVE PUBLIC, 1
 
 rsGE D 3 15: Loi sur l’imposition des personnes morales (LIPM)
-3 On entend par établissement stable toute installation fixe dans laquelle s’exerce tout ou partie de l’activité de
+3
 
+On entend par établissement stable toute installation fixe dans laquelle s’exerce tout ou partie de l’activité de
 l’entreprise. Sont notamment considérés comme établissements stables les sièges de direction, succursales,
 usines, ateliers, comptoirs de vente, représentations permanentes, mines et autres lieux d’exploitation de
 ressources naturelles, ainsi que les chantiers de construction ou de montage d’une durée d’au moins 12 mois.
 Art. 4
 Etendue de l’assujettissement
-1 L’assujettissement fondé sur un rattachement personnel est illimité; il ne s’étend toutefois pas aux entreprises,
+1
+L’assujettissement fondé sur un rattachement personnel est illimité; il ne s’étend toutefois pas aux entreprises,
 aux établissements stables et aux immeubles situés hors du canton.
-2 L’assujettissement fondé sur un rattachement économique est limité à la partie du bénéfice et du capital qui
+2
+L’assujettissement fondé sur un rattachement économique est limité à la partie du bénéfice et du capital qui
 est imposable dans le canton selon l’article 3.
-3 L’étendue de l’assujettissement pour une entreprise, un établissement stable ou un immeuble est définie, dans
+3
+L’étendue de l’assujettissement pour une entreprise, un établissement stable ou un immeuble est définie, dans
 les relations intercantonales et internationales, conformément aux règles de droit fédéral concernant
 l’interdiction de la double imposition intercantonale.
-4 Si une personne morale ayant son siège ou son administration effective dans le canton compense les pertes
+4
+Si une personne morale ayant son siège ou son administration effective dans le canton compense les pertes
 subies à l’étranger par un établissement stable avec des revenus attribués au canton dans la répartition
 internationale et que cet établissement stable enregistre des bénéfices au cours des 7 années qui suivent, les
 pertes précédemment déduites sont réintégrées dans le bénéfice de la personne morale dans le canton à
 concurrence du montant des bénéfices compensés auprès de l’établissement stable.
-5 Les contribuables qui ont leur siège et leur administration effective à l’étranger doivent l’impôt sur le bénéfice
+5
+Les contribuables qui ont leur siège et leur administration effective à l’étranger doivent l’impôt sur le bénéfice
 réalisé dans le canton et sur le capital qui y est investi.(12)
-6 Les dispositions prévues dans les conventions visant à éviter la double imposition sont réservées.
+6
+Les dispositions prévues dans les conventions visant à éviter la double imposition sont réservées.
 Art. 5
 Calcul de l’impôt en cas d’assujettissement partiel
-1 Les personnes morales qui ne sont assujetties à l’impôt dans le canton que sur une partie de leur bénéfice et
+1
+Les personnes morales qui ne sont assujetties à l’impôt dans le canton que sur une partie de leur bénéfice et
 de leur capital doivent l’impôt sur les éléments imposables dans le canton au taux qui leur serait appliqué sur
 la totalité de leur bénéfice et de leur capital.
-2 Les contribuables qui ont leur siège ou leur administration effective à l’étranger et qui sont imposables en
+2
+Les contribuables qui ont leur siège ou leur administration effective à l’étranger et qui sont imposables en
 raison d’une entreprise, d’un établissement stable ou d’un immeuble sis dans le canton doivent l’impôt au moins
 au taux correspondant au bénéfice réalisé dans le canton et au capital qui y est investi.
 
@@ -114,21 +129,27 @@ Début et fin d’assujettissement
 
 Art. 6
 Règles générales
-1 L’assujettissement débute le jour de la fondation de la personne morale, de l’installation de son siège ou de
+1
+L’assujettissement débute le jour de la fondation de la personne morale, de l’installation de son siège ou de
 son administration effective dans le canton ou encore le jour où elle y acquiert un élément imposable.
-2 L’assujettissement prend fin le jour de la clôture de la liquidation de la personne morale, le jour du déplacement
+2
+L’assujettissement prend fin le jour de la clôture de la liquidation de la personne morale, le jour du déplacement
 de son siège ou de son administration effective hors du canton, ou encore le jour où disparaît l’élément
 imposable dans le canton.
-3 En cas de transfert des actifs et passifs d’une personne morale à une autre, les impôts dus par la personne
+3
+En cas de transfert des actifs et passifs d’une personne morale à une autre, les impôts dus par la personne
 morale reprise doivent être acquittés par la personne morale reprenante.(12)
 Art. 7(12) Modification de l’assujettissement
-1 En cas de transfert du siège ou de l’administration effective d’un canton à un autre au cours d’une période
+1
+En cas de transfert du siège ou de l’administration effective d’un canton à un autre au cours d’une période
 fiscale, la personne morale est assujettie à l’impôt dans ces cantons pour la période fiscale entière. L’autorité
 de taxation est celle du canton du siège ou de l’administration effective à la fin de la période fiscale.
-2 L’assujettissement à raison du rattachement économique, fondé sur l’article 3, alinéa 1, dans un autre canton
+2
+L’assujettissement à raison du rattachement économique, fondé sur l’article 3, alinéa 1, dans un autre canton
 que celui du siège ou de l’administration effective, s’étend à la période fiscale entière, même s’il est créé, modifié
 ou supprimé au cours de celle-ci.
-3 Le bénéfice et le capital sont répartis entre les cantons concernés conformément aux règles du droit fédéral
+3
+Le bénéfice et le capital sont répartis entre les cantons concernés conformément aux règles du droit fédéral
 relatives à l’interdiction de la double imposition intercantonale, applicables par analogie.
 
 Section 4
@@ -137,26 +158,30 @@ Responsabilité solidaire
 
 Art. 8
 Responsabilité solidaire
-1 Lorsque prend fin l’assujettissement d’une personne morale, les personnes chargées de son administration
+1
+Lorsque prend fin l’assujettissement d’une personne morale, les personnes chargées de son administration
 ou de sa liquidation répondent solidairement des impôts qu’elle doit jusqu’à concurrence du produit net de la
 liquidation ou, si la personne morale transfère son siège ou le lieu de son administration effective à l’étranger,
 jusqu’à concurrence de la fortune nette de la personne morale; elles sont libérées de toute responsabilité si
-elles prouvent qu’elles ont pris toutes les précautions commandées par les circonstances. (12)
+elles prouvent qu’elles ont pris toutes les précautions commandées par les circonstances.(12)
 
 Source SILGENEVE PUBLIC, 2
 
 rsGE D 3 15: Loi sur l’imposition des personnes morales (LIPM)
-2 Sont solidairement responsables des impôts dus par une personne morale assujettie à l’impôt en raison d’un
+2
 
+Sont solidairement responsables des impôts dus par une personne morale assujettie à l’impôt en raison d’un
 rattachement économique, jusqu’à concurrence du produit net réalisé, les personnes chargées :
 a) de la liquidation d’une entreprise ou d’un établissement stable dans le canton;
 b) de l’aliénation ou de la réalisation d’un immeuble sis dans le canton ou de créances garanties par un tel
 immeuble.
-3 Lorsqu’une personne morale qui n’a ni son siège ni son administration effective en Suisse sert d’intermédiaire
+3
+Lorsqu’une personne morale qui n’a ni son siège ni son administration effective en Suisse sert d’intermédiaire
 dans une opération portant sur un immeuble sis dans le canton, les acheteurs et vendeurs de l’immeuble sont
 solidairement responsables, jusqu’à concurrence de 3,5% du prix d’achat, des impôts dus par cette personne
 morale en raison de son activité d’intermédiaire.
-4 Les associés, commanditaires, participants de sociétés commerciales et les membres d’autres communautés
+4
+Les associés, commanditaires, participants de sociétés commerciales et les membres d’autres communautés
 de personnes de droit étranger sans personnalité juridique répondent solidairement des impôts dus par ces
 sociétés et communautés.
 
@@ -166,7 +191,8 @@ Exonérations
 
 Art. 9
 Exonérations
-1 Sont exonérés de l’impôt :
+1
+Sont exonérés de l’impôt :
 a) la Confédération et ses établissements dans les limites fixées par la législation fédérale;
 b) le canton et ses établissements dans les limites fixées par la législation cantonale;
 c) les communes genevoises pour les biens et établissements qui en dépendent et qui sont affectés à des
@@ -199,13 +225,15 @@ service d’importance nationale; les gains qui sont issus d’une activité sou
 disponibles librement sont également exonérés de l’impôt; les exploitations annexes et les biens fonciers
 qui n’ont pas de relation nécessaire avec l’activité soumise à concession sont cependant exclus de cette
 exonération.(12)
-2 Les personnes morales mentionnées à l’alinéa 1, lettres d à g et i, sont toutefois soumises dans tous les cas
+2
+Les personnes morales mentionnées à l’alinéa 1, lettres d à g et i, sont toutefois soumises dans tous les cas
 à l’impôt sur les gains immobiliers. Les dispositions relatives aux biens acquis en remploi, aux amortissements,
-aux provisions et à la déduction des pertes s’appliquent par analogie. (12)
-3 Le département des finances et des ressources humaines (13) statue sur l’exonération des personnes morales
-visées à l’alinéa 1, lettres d à i. Les décisions fondées sur le présent alinéa peuvent être contestées
-immédiatement. Les titres IV à VI de la 2e partie de la loi de procédure fiscale, du 4 octobre 2001, s’appliquent
-par analogie.(12)
+aux provisions et à la déduction des pertes s’appliquent par analogie.(12)
+3
+Le département des finances, des ressources humaines et des affaires extérieures(19) statue sur l’exonération
+des personnes morales visées à l’alinéa 1, lettres d à i. Les décisions fondées sur le présent alinéa peuvent
+être contestées immédiatement. Les titres IV à VI de la 2e partie de la loi de procédure fiscale, du 4 octobre
+2001, s’appliquent par analogie.(12)
 
 Section 6
 Art. 10
@@ -216,14 +244,17 @@ Allégements fiscaux
 Source SILGENEVE PUBLIC, 3
 
 rsGE D 3 15: Loi sur l’imposition des personnes morales (LIPM)
-1 Le Conseil d’Etat peut, après consultation des communes concernées, accorder des allégements fiscaux à
+1
 
+Le Conseil d’Etat peut, après consultation des communes concernées, accorder des allégements fiscaux à
 des personnes morales nouvellement créées ou en cours de restructuration, afin de faciliter leur installation et
 leur développement, si elles sont dans l’intérêt de l’économie du canton; ces allégements ne peuvent aller audelà de 10 ans.
-2 Revêtant un caractère politique prépondérant au sens de l’article 86, alinéa 3, de la loi du 17 juin 2005 sur le
-Tribunal fédéral, les décisions du Conseil d’Etat fondées sur l’alinéa 1 ne sont pas sujettes à recours cantonal. (8)
-3 Le Conseil d’Etat informe les communes concernées des allégements fiscaux accordés et présente un rapport
-annuel au Grand Conseil, dans le cadre du compte rendu, sur sa politique en matière d’allégements fiscaux. (3)
+2
+Revêtant un caractère politique prépondérant au sens de l’article 86, alinéa 3, de la loi du 17 juin 2005 sur le
+Tribunal fédéral, les décisions du Conseil d’Etat fondées sur l’alinéa 1 ne sont pas sujettes à recours cantonal.(8)
+3
+Le Conseil d’Etat informe les communes concernées des allégements fiscaux accordés et présente un rapport
+annuel au Grand Conseil, dans le cadre du compte rendu, sur sa politique en matière d’allégements fiscaux.(3)
 
 Chapitre II
 
@@ -238,7 +269,8 @@ Principe
 L’impôt sur le bénéfice a pour objet le bénéfice net.
 Art. 12
 Détermination du bénéfice net
-1 Sont considérés comme bénéfice net imposable :(12)
+1
+Sont considérés comme bénéfice net imposable :(12)
 a) le bénéfice net tel qu’il résulte du compte de profits et pertes;
 b) les sommes affectées à des fonds de réserves;
 c) (12)
@@ -257,19 +289,23 @@ proviennent de réserves constituées par des bénéfices qui n’ont pas été 
 j) les produits qui n’ont pas été comptabilisés dans le compte de résultat, y compris les bénéfices en capital,
 les bénéfices de réévaluation ou de liquidation ainsi que les montants des réserves et provisions
 transférées à l’étranger qui avaient été constituées en franchises d’impôt.
-2 Le bénéfice net imposable des personnes morales qui n’établissent pas de compte de résultats se détermine
+2
+Le bénéfice net imposable des personnes morales qui n’établissent pas de compte de résultats se détermine
 d’après l’alinéa 1 qui est applicable par analogie.(12)
-3 Les prestations que des entreprises d’économie mixte remplissant une tâche d’intérêt public fournissent, de
+3
+Les prestations que des entreprises d’économie mixte remplissant une tâche d’intérêt public fournissent, de
 manière prépondérante, à des entreprises qui leur sont proches sont évaluées au prix actuel du marché, à leur
 coût actuel de production majoré d’une marge appropriée ou à leur prix de vente final actuel diminué d’une
-marge de bénéfice; le résultat de chaque entreprise est ajusté en conséquence. (12)
+marge de bénéfice; le résultat de chaque entreprise est ajusté en conséquence.(12)
 Art. 12A(14) Brevets et droits comparables : définitions
-1 Sont réputés brevets :
+1
+Sont réputés brevets :
 a) les brevets au sens de la Convention sur le brevet européen, du 5 octobre 1973, dans sa version révisée
 du 29 novembre 2000 désignant la Suisse;
 b) les brevets au sens de la loi fédérale sur les brevets d’invention, du 25 juin 1954;
 c) les brevets étrangers correspondant aux brevets visés à la lettre a ou b.
-2 Sont réputés droits comparables :
+2
+Sont réputés droits comparables :
 a) les certificats complémentaires de protection au sens de la loi fédérale sur les brevets d’invention, du 25
 juin 1954, ainsi que la prolongation de leur durée;
 b) les topographies protégées en vertu de la loi fédérale sur la protection des topographies de produits semiconducteurs, du 9 octobre 1992;
@@ -284,20 +320,25 @@ Source SILGENEVE PUBLIC, 4
 
 rsGE D 3 15: Loi sur l’imposition des personnes morales (LIPM)
 Art. 12B(14) Brevets et droits comparables : imposition
-1 Si le contribuable en fait la demande, le bénéfice net provenant de brevets et de droits comparables est pris
+1
+Si le contribuable en fait la demande, le bénéfice net provenant de brevets et de droits comparables est pris
 en compte dans le calcul du bénéfice net imposable en proportion des dépenses de recherche et de
 développement éligibles par rapport aux dépenses totales de recherche et de développement par brevet ou
 droit comparable (quotient Nexus) avec une réduction de 10%.
-2 Le bénéfice net provenant de brevets et de droits comparables qui sont inclus dans les produits est déterminé
+2
+Le bénéfice net provenant de brevets et de droits comparables qui sont inclus dans les produits est déterminé
 en soustrayant du bénéfice net de chacun de ces produits 6% des coûts attribués à ces produits ainsi que la
 rémunération de la marque.
-3 Lorsque le bénéfice net provenant de brevets et de droits comparables est imposé pour la première fois de
+3
+Lorsque le bénéfice net provenant de brevets et de droits comparables est imposé pour la première fois de
 façon réduite, les dépenses de recherche et de développement qui ont déjà été prises en compte lors de
 périodes fiscales antérieures, ainsi qu’une éventuelle déduction au sens de l’article 13A, sont ajoutées au
 bénéfice net imposable. Une réserve latente imposée doit être constituée dans la mesure du montant ajouté.
-4 Le Conseil d’Etat édicte les dispositions complémentaires nécessaires.
+4
+Le Conseil d’Etat édicte les dispositions complémentaires nécessaires.
 Art. 13(18) Charges justifiées par l’usage commercial
-1 Les charges justifiées par l’usage commercial comprennent notamment :
+1
+Les charges justifiées par l’usage commercial comprennent notamment :
 a) les impôts fédéraux, cantonaux et communaux;
 b) les versements à des institutions de prévoyance en faveur du personnel de l’entreprise, à condition que
 toute utilisation contraire à leur but soit exclue;
@@ -311,40 +352,49 @@ les assurés;
 e) les frais de formation et de formation continue à des fins professionnelles du personnel de l’entreprise,
 frais de reconversion compris;
 f) les sanctions visant à réduire le bénéfice, dans la mesure où elles n’ont pas de caractère pénal.
-2 Ne font notamment pas partie des charges justifiées par l’usage commercial :
+2
+Ne font notamment pas partie des charges justifiées par l’usage commercial :
 a) les versements de commissions occultes au sens du droit pénal suisse;
 b) les dépenses qui permettent la commission d’infractions ou qui constituent la contrepartie à la commission
 d’infractions;
 c) les amendes;
 d) les sanctions financières administratives, dans la mesure où elles ont un caractère pénal.
-3 Si des sanctions au sens de l’alinéa 2, lettres c et d, ont été prononcées par une autorité pénale ou
+3
+Si des sanctions au sens de l’alinéa 2, lettres c et d, ont été prononcées par une autorité pénale ou
 administrative étrangère, elles sont déductibles si :
 a) la sanction est contraire à l’ordre public suisse; ou si
 b) le contribuable peut démontrer de manière crédible qu’il a entrepris tout ce qui est raisonnablement exigible
 pour se comporter conformément au droit.
 Art. 13A(14) Déduction supplémentaire des dépenses de recherche et de développement
-1 Sur demande, le département chargé des finances autorise la déduction des dépenses de recherche et de
+1
+Sur demande, le département chargé des finances autorise la déduction des dépenses de recherche et de
 développement que le contribuable a engagées en Suisse, directement ou par l’intermédiaire de tiers, à raison
 d’un montant dépassant de 50% les dépenses de recherche et de développement justifiées par l’usage
 commercial.
-2 Sont réputées recherche et développement la recherche scientifique et l’innovation fondée sur la science au
+2
+Sont réputées recherche et développement la recherche scientifique et l’innovation fondée sur la science au
 sens de l’article 2 de la loi fédérale sur l’encouragement de la recherche et de l’innovation, du 14 décembre
 2012.
-3 Une déduction augmentée est admissible pour :
+3
+Une déduction augmentée est admissible pour :
 a) les dépenses de personnel directement imputables à la recherche et au développement, plus un
 supplément équivalant à 35% de ces dépenses, mais jusqu’à concurrence des dépenses totales du
 contribuable;
 b) 80% des dépenses pour les travaux de recherche et de développement facturés par des tiers.
-4 Si le mandant des travaux de recherche et de développement est habilité à effectuer la déduction, le
+4
+Si le mandant des travaux de recherche et de développement est habilité à effectuer la déduction, le
 mandataire n’a droit à aucune déduction à ce titre.
 Art. 13B(14) Limites de la réduction fiscale
-1 La réduction fiscale totale fondée sur les articles 12B, alinéas 1 et 2, et 13A ne doit pas dépasser 9% du
+1
+La réduction fiscale totale fondée sur les articles 12B, alinéas 1 et 2, et 13A ne doit pas dépasser 9% du
 bénéfice imposable avant compensation des pertes, à l’exclusion du rendement net des participations au sens
 de l’article 21, alinéas 1, 2 et 5, et avant déduction des réductions effectuées.
 Source SILGENEVE PUBLIC, 5
 
 rsGE D 3 15: Loi sur l’imposition des personnes morales (LIPM)
-2 Ni les diverses réductions ni la réduction fiscale totale ne doivent entraîner de reports de pertes.
+2
+
+Ni les diverses réductions ni la réduction fiscale totale ne doivent entraîner de reports de pertes.
 
 Art. 14(12) Eléments sans influence sur le résultat
 Ne constituent pas un bénéfice imposable :
@@ -355,7 +405,8 @@ c) le transfert du siège, de l’administration, d’une entreprise ou d’un �
 canton, à condition qu’il n’y ait ni aliénation ni réévaluation comptable.
 Art. 15(12)
 Art. 16(12) Restructurations
-1 Les réserves latentes d’une personne morale ne sont pas imposées lors de restructurations, notamment lors
+1
+Les réserves latentes d’une personne morale ne sont pas imposées lors de restructurations, notamment lors
 d’une fusion, d’une scission ou d’une transformation, pour autant que la personne morale reste assujettie à
 l’impôt en Suisse et que les éléments commerciaux soient repris à leur dernière valeur déterminante pour l’impôt
 sur le bénéfice :
@@ -369,19 +420,22 @@ d) en cas de transfert à une société fille suisse d’exploitations ou de par
 d’éléments qui font partie des biens immobilisés de l’exploitation; on entend par société fille une société
 de capitaux ou une société coopérative dont la société de capitaux ou la société coopérative qui la transfère
 possède au moins 20% du capital-actions ou du capital social.
-2 En cas de transfert à une société fille au sens de l’alinéa 1, lettre d, les réserves latentes transférées sont
+2
+En cas de transfert à une société fille au sens de l’alinéa 1, lettre d, les réserves latentes transférées sont
 imposées ultérieurement conformément à la procédure prévue aux articles 59 à 61 de la loi de procédure fiscale,
 du 4 octobre 2001, dans la mesure où durant les 5 ans qui suivent la restructuration, les valeurs transférées ou
 les droits de participation ou les droits de sociétariat à la société fille sont aliénés; dans ce cas, la société fille
 peut faire valoir les réserves latentes correspondantes imposées comme bénéfice.
-3 Des participations directes ou indirectes de 20% au moins du capital-actions ou du capital social d’une autre
+3
+Des participations directes ou indirectes de 20% au moins du capital-actions ou du capital social d’une autre
 société de capitaux ou d’une société coopérative, mais aussi des exploitations ou des parties distinctes
 d’exploitation ainsi que des éléments qui font partie des biens immobilisés de l’exploitation, peuvent être
 transférées, à leur dernière valeur déterminante pour l’impôt sur le bénéfice, entre des sociétés de capitaux ou
 des sociétés coopératives suisses qui, à la lumière des circonstances et du cas d’espèce et grâce à la détention
 de la majorité des voix ou d’une autre manière, sont réunies sous la direction unique d’une société de capitaux
 ou d’une société coopérative. Le transfert à une société fille suisse au sens de l’alinéa 1, lettre d, est réservé.(14)
-4 Si, dans les 5 ans qui suivent un transfert selon l’alinéa 3, les éléments de patrimoine transférés sont aliénés
+4
+Si, dans les 5 ans qui suivent un transfert selon l’alinéa 3, les éléments de patrimoine transférés sont aliénés
 ou si la direction unique est abandonnée durant cette période, les réserves latentes transférées sont imposées
 ultérieurement conformément à la procédure prévue aux articles 59 à 61 de la loi de procédure fiscale, du 4
 octobre 2001. La personne morale bénéficiaire peut dans ce cas faire valoir les réserves latentes
@@ -389,67 +443,87 @@ correspondantes imposées comme bénéfice. Les sociétés de capitaux et les so
 réunies sous direction unique au moment de la violation du délai de blocage répondent solidairement du rappel
 d’impôt.
 Art. 16A(12) Amortissements
-1 Les amortissements des actifs justifiés par l’usage commercial sont autorisés, à condition que ceux-ci soient
+1
+Les amortissements des actifs justifiés par l’usage commercial sont autorisés, à condition que ceux-ci soient
 comptabilisés ou, à défaut d’une comptabilité tenue selon l’usage commercial, qu’ils apparaissent dans un plan
 spécial d’amortissements.
-2 En général, les amortissements sont calculés sur la base de la valeur effective des différents éléments de
+2
+En général, les amortissements sont calculés sur la base de la valeur effective des différents éléments de
 fortune ou doivent être répartis en fonction de la durée probable d’utilisation de chacun de ces éléments.
-3 Les amortissements opérés sur des actifs qui ont été réévalués afin de compenser des pertes ne sont admis
+3
+Les amortissements opérés sur des actifs qui ont été réévalués afin de compenser des pertes ne sont admis
 que si les réévaluations étaient autorisées par le droit commercial et que les pertes pouvaient être déduites
 conformément à l’article 19, alinéa 1, au moment de l’amortissement.
 Art. 16B(12) Provisions
-1 Des provisions peuvent être constituées à la charge du compte de résultats pour :
+1
+Des provisions peuvent être constituées à la charge du compte de résultats pour :
 a) les engagements de l’exercice dont le montant est encore indéterminé;
 b) les risques de pertes sur des actifs circulants, notamment sur les marchandises et les débiteurs;
 Source SILGENEVE PUBLIC, 6
 
 rsGE D 3 15: Loi sur l’imposition des personnes morales (LIPM)
+
+2
+
 c) les autres risques de pertes imminentes durant l’exercice.
-2 Les provisions qui ne se justifient plus sont ajoutées au bénéfice imposable.
+Les provisions qui ne se justifient plus sont ajoutées au bénéfice imposable.
 
 Art. 16C(14) Déclaration des réserves latentes au début de l’assujettissement
-1 Si le contribuable déclare des réserves latentes, au début de l’assujettissement, y compris la plus-value qu’il
+1
+Si le contribuable déclare des réserves latentes, au début de l’assujettissement, y compris la plus-value qu’il
 a créée lui-même, ces réserves ne sont pas soumises à l’impôt sur le bénéfice. Ne peuvent pas être déclarées
 les réserves latentes d’une société de capitaux ou d’une société coopérative provenant de la possession de
 10% au moins du capital-actions ou du capital social d’une autre société, ou d’une participation de 10% au
 moins au bénéfice et aux réserves d’une autre société.
-2 Sont considérés comme le début de l’assujettissement le transfert de valeurs patrimoniales, d’exploitations,
+2
+Sont considérés comme le début de l’assujettissement le transfert de valeurs patrimoniales, d’exploitations,
 de parties distinctes d’exploitation ou de fonctions de l’étranger à une entreprise ou un établissement stable
 situé en Suisse, la fin d’une exonération prévue à l’article 9, alinéa 1, ainsi que le transfert en Suisse du siège
 ou du lieu de l’administration effective.
-3 Les réserves latentes déclarées doivent être amorties annuellement au taux appliqué sur le plan fiscal à
+3
+Les réserves latentes déclarées doivent être amorties annuellement au taux appliqué sur le plan fiscal à
 l’amortissement des valeurs patrimoniales concernées.
-4 La plus-value créée par le contribuable lui-même qui est déclarée doit être amortie dans un délai de 10 ans.
+4
+La plus-value créée par le contribuable lui-même qui est déclarée doit être amortie dans un délai de 10 ans.
 Art. 16D(14) Imposition des réserves latentes à la fin de l’assujettissement
-1 Lorsque l’assujettissement prend fin, les réserves latentes qui n’ont pas été imposées et qui existent alors, y
+1
+Lorsque l’assujettissement prend fin, les réserves latentes qui n’ont pas été imposées et qui existent alors, y
 compris la plus-value créée par le contribuable lui-même, sont imposées.
-2 Sont considérés comme fin de l’assujettissement le transfert de valeurs patrimoniales, d’exploitations, de
+2
+Sont considérés comme fin de l’assujettissement le transfert de valeurs patrimoniales, d’exploitations, de
 parties distinctes d’exploitation ou de fonctions de Suisse à une entreprise ou un établissement stable situé à
 l’étranger, le passage à une exonération visée à l’article 9, alinéa 1, ainsi que le transfert à l’étranger du siège
 ou du lieu de l’administration effective.
 Art. 17(9) Remploi
-1 Lorsque des biens immobilisés nécessaires à l’exploitation sont remplacés, les réserves latentes de ces biens
+1
+Lorsque des biens immobilisés nécessaires à l’exploitation sont remplacés, les réserves latentes de ces biens
 peuvent être reportées, dans un délai raisonnable, sur les biens immobilisés acquis en remploi, si ces biens
 sont également nécessaires à l’exploitation et se trouvent en Suisse. L’imposition en cas de remplacement
 d’immeubles par des biens mobiliers est réservée.
-2 En cas de remplacement de participations, les réserves latentes peuvent être reportées sur une nouvelle
+2
+En cas de remplacement de participations, les réserves latentes peuvent être reportées sur une nouvelle
 participation si la participation aliénée était égale à 10% au moins du capital-actions ou du capital social ou à
 10% au moins du bénéfice et des réserves de l’autre société et si la société de capitaux ou la société coopérative
 a détenu cette participation pendant un an au moins.
-3 Lorsque le remploi n’intervient pas pendant le même exercice, une provision correspondant aux réserves
+3
+Lorsque le remploi n’intervient pas pendant le même exercice, une provision correspondant aux réserves
 latentes peut être constituée. Cette provision doit être dissoute et utilisée pour l’amortissement de l’élément
-acquis en remploi ou portée au crédit du compte de résultats, dans un délai raisonnable. (12)
-4 Seuls les biens immobilisés qui servent directement à l’exploitation sont considérés comme nécessaires à
+acquis en remploi ou portée au crédit du compte de résultats, dans un délai raisonnable.(12)
+4
+Seuls les biens immobilisés qui servent directement à l’exploitation sont considérés comme nécessaires à
 celle-ci; n’en font pas partie, notamment, les biens qui ne sont utiles à l’entreprise que par leur valeur de
 placement ou leur rendement.(12)
 Art. 18
-Règles particulières pour les associations, fondations et placements collectifs (12)
-1 Les cotisations versées aux associations par leurs membres et les apports à la fortune des fondations ne font
+Règles particulières pour les associations, fondations et placements collectifs(12)
+1
+Les cotisations versées aux associations par leurs membres et les apports à la fortune des fondations ne font
 pas partie du bénéfice imposable.
-2 Les dépenses liées à l’acquisition des recettes imposables des associations peuvent être entièrement
+2
+Les dépenses liées à l’acquisition des recettes imposables des associations peuvent être entièrement
 déduites de ces recettes; les autres dépenses ne peuvent l’être que dans la mesure où elles excèdent les
 cotisations des membres.
-3 Les placements collectifs qui possèdent des immeubles en propriété directe sont soumis à l’impôt sur le
+3
+Les placements collectifs qui possèdent des immeubles en propriété directe sont soumis à l’impôt sur le
 bénéfice pour le rendement de ces immeubles ainsi que pour le bénéfice en capital provenant de leur
 réalisation.(12)
 Art. 18A(17) Personnes morales poursuivant des buts idéaux
@@ -457,17 +531,20 @@ Sont exonérés de l’impôt les bénéfices des personnes morales qui poursuiv
 qu’ils n’excèdent pas 20 000 francs et qu’ils soient affectés exclusivement et irrévocablement à ces buts.
 Art. 19
 Déduction des pertes
-1 Les pertes des 7 exercices précédant la période fiscale peuvent être déduites du bénéfice net de cette période,
+1
+Les pertes des 7 exercices précédant la période fiscale peuvent être déduites du bénéfice net de cette période,
 à condition qu’elles n’aient pas pu être prises en considération lors du calcul du bénéfice net imposable de ces
 années.
 Source SILGENEVE PUBLIC, 7
 
 rsGE D 3 15: Loi sur l’imposition des personnes morales (LIPM)
-2 Les pertes des exercices antérieurs qui n’ont pas encore pu être déduites du bénéfice peuvent également être
+2
 
+Les pertes des exercices antérieurs qui n’ont pas encore pu être déduites du bénéfice peuvent également être
 défalquées des prestations qui sont destinées à équilibrer un bilan déficitaire dans le cadre d’un assainissement,
 à condition que celles-ci ne constituent pas des apports selon l’article 14, lettre a.
-3 Les alinéas 1 et 2 sont aussi applicables en cas de transfert du siège ou de l’administration effective à l’intérieur
+3
+Les alinéas 1 et 2 sont aussi applicables en cas de transfert du siège ou de l’administration effective à l’intérieur
 de la Suisse.(12)
 
 Section 2
@@ -475,30 +552,37 @@ Section 2
 Calcul de l’impôt
 
 Art. 20(14) Sociétés de capitaux et coopératives
-1 Le taux de l’impôt sur le bénéfice net est fixé à 3,33%.
-2 Ce taux peut être majoré dans des cas particuliers en lien avec les relations internationales.
+1
+Le taux de l’impôt sur le bénéfice net est fixé à 3,33%.
+2
+Ce taux peut être majoré dans des cas particuliers en lien avec les relations internationales.
 Art. 21
 Réduction pour participations ayant une influence déterminante
-1 Lorsqu’une société de capitaux ou une société coopérative possède 10% au moins du capital-actions ou du
+1
+Lorsqu’une société de capitaux ou une société coopérative possède 10% au moins du capital-actions ou du
 capital social d’une autre société ou participe pour 10% au moins au bénéfice et aux réserves d’une autre
 société ou possède une participation représentant une valeur vénale d’au moins un million de francs, l’impôt
 sur le bénéfice est réduit proportionnellement au rapport entre le rendement net des participations et le bénéfice
 net total.(9)
-2 Le rendement net des participations correspond au revenu de ces participations, diminué des frais de
+2
+Le rendement net des participations correspond au revenu de ces participations, diminué des frais de
 financement y relatifs et d'une contribution de 5% destinée à la couverture des frais d'administration, sous
 réserve de la preuve de frais d'administration effectifs inférieurs ou supérieurs à ce taux. Sont réputés frais de
 financement les intérêts passifs ainsi que les autres frais qui sont économiquement assimilables à des intérêts
 passifs. Font également partie du revenu des participations les bénéfices en capital provenant de participations
-ainsi que le produit de la vente de droits de souscription y relatifs. L’article 45A est réservé. (5)
-3 Ne font pas partie du rendement des participations :
+ainsi que le produit de la vente de droits de souscription y relatifs. L’article 45A est réservé.(5)
+3
+Ne font pas partie du rendement des participations :
 a) (5)
 b) les recettes qui représentent des charges justifiées par l’usage commercial pour la société de capitaux ou
 la société coopérative qui les verse;
-c) les bénéfices de réévaluation provenant de participations. (5)
-4 Le rendement d’une participation n’entre dans le calcul de la réduction que dans la mesure où cette
+c) les bénéfices de réévaluation provenant de participations.(5)
+4
+Le rendement d’une participation n’entre dans le calcul de la réduction que dans la mesure où cette
 participation ne fait pas l’objet d’un amortissement qui est lié à la distribution du bénéfice et porté en diminution
 du bénéfice net imposable.
-5 Les bénéfices en capital n’entrent dans le calcul de la réduction que :
+5
+Les bénéfices en capital n’entrent dans le calcul de la réduction que :
 a) dans la mesure où le produit de l’aliénation est supérieur au coût d’investissement;
 b) si la participation aliénée était égale à 10% au moins du capital-actions ou du capital social d’une autre
 société ou si elle avait un droit fondé sur 10% au moins du bénéfice et des réserves d’une autre société et
@@ -506,10 +590,12 @@ que la société de capitaux ou la société coopérative l’a détenue pendant
 tombe au-dessous de 10% à la suite d’une aliénation partielle, la réduction ne peut être accordée sur
 chaque bénéfice d’aliénation ultérieur que si la valeur vénale des droits de participation à la fin de l’année
 fiscale précédant l’aliénation s’élevait à un million de francs au moins.(9)
-6 Les corrections de valeur et les amortissements effectués sur le coût d’investissement des participations qui
+6
+Les corrections de valeur et les amortissements effectués sur le coût d’investissement des participations qui
 remplissent les conditions prévues à l'alinéa 5, lettre b, sont ajoutés au bénéfice imposable dans la mesure où
 ils ne sont plus justifiés.(9)
-7 En ce qui concerne les sociétés mères de banques d’importance systémique au sens de l’article 7, alinéa 1,
+7
+En ce qui concerne les sociétés mères de banques d’importance systémique au sens de l’article 7, alinéa 1,
 de la loi fédérale sur les banques et les caisses d’épargne, du 8 novembre 1934, ne sont pas pris en compte
 pour le calcul du rendement net, au sens de l’alinéa 2, les frais de financement relatifs aux emprunts suivants
 et la créance inscrite au bilan à la suite du transfert au sein du groupe des fonds provenant des emprunts
@@ -546,26 +632,32 @@ Principe
 L’impôt sur le capital a pour objet le capital propre.
 Art. 28
 Sociétés de capitaux et coopératives
-1 Le capital propre imposable des sociétés de capitaux et des sociétés coopératives comprend le capital-actions
+1
+Le capital propre imposable des sociétés de capitaux et des sociétés coopératives comprend le capital-actions
 et le capital-participation ou le capital social libéré, les réserves issues d’apports de capital au sens de
 l’article 22, alinéas 3 à 7, de la loi sur l’imposition des personnes physiques, du 27 septembre 2009, portées au
 bilan commercial, les réserves ouvertes et les réserves latentes constituées au moyen de bénéfices imposés.(14)
-2 Est imposable au moins le capital-actions et le capital-participation.
+2
+Est imposable au moins le capital-actions et le capital-participation.
 Art. 29(14)
 Art. 30(1) Capital propre dissimulé
 Le capital propre imposable de sociétés de capitaux et des sociétés coopératives est augmenté de la part de
 leurs fonds étrangers qui est économiquement assimilable au capital propre.
 Art. 31
 Sociétés de capitaux et coopératives en liquidation
-1 Le capital propre imposable des sociétés de capitaux et des sociétés coopératives qui sont en liquidation à la
+1
+Le capital propre imposable des sociétés de capitaux et des sociétés coopératives qui sont en liquidation à la
 fin d’une période fiscale correspond à leur fortune nette.
-2 La fortune nette est déterminée conformément aux dispositions applicables aux personnes physiques.
+2
+La fortune nette est déterminée conformément aux dispositions applicables aux personnes physiques.
 Art. 32
 Associations, fondations, placements collectifs de capitaux(12) et autres personnes morales
-1 Le capital propre imposable des associations, fondations, placements collectifs de capitaux(12) et autres
+1
+Le capital propre imposable des associations, fondations, placements collectifs de capitaux(12) et autres
 personnes morales correspond à leur fortune nette, déterminée conformément aux dispositions applicables aux
 personnes physiques.
-2 La fortune nette des placements collectifs de capitaux(12) correspond à la valeur nette de leurs immeubles en
+2
+La fortune nette des placements collectifs de capitaux(12) correspond à la valeur nette de leurs immeubles en
 propriété directe.
 
 Section 2
@@ -581,7 +673,7 @@ du groupe.
 Art. 35(14)
 Art. 36
 Associations, fondations, placements collectifs de capitaux(12) et autres personnes morales
-Le capital propre des associations, fondations, placements collectifs de capitaux (12) et autres personnes morales
+Le capital propre des associations, fondations, placements collectifs de capitaux(12) et autres personnes morales
 est divisé en tranches taxées selon le tableau suivant :
 Tranches
 
@@ -680,15 +772,20 @@ Imposition dans le temps
 
 Art. 37
 Période fiscale
-1 Les impôts sur le bénéfice et sur le capital sont fixés et prélevés pour chaque période fiscale.
-2 La période fiscale correspond à l’exercice commercial.
-3 Chaque année civile, excepté l’année de fondation, les comptes doivent être clos et un bilan et un compte de
+1
+Les impôts sur le bénéfice et sur le capital sont fixés et prélevés pour chaque période fiscale.
+2
+La période fiscale correspond à l’exercice commercial.
+3
+Chaque année civile, excepté l’année de fondation, les comptes doivent être clos et un bilan et un compte de
 résultats établis. Les comptes doivent être également clos en cas de transfert à l’étranger du siège, de
 l’administration, d’une entreprise ou d’un établissement stable, ainsi qu’à la fin de la liquidation.(12)
 Art. 38
 Bénéfice net déterminant
-1 L’impôt sur le bénéfice est calculé sur la base du bénéfice net réalisé pendant la période fiscale.
-2 Lorsque l’exercice comprend plus ou moins de 12 mois, le taux de l’impôt est fixé sur la base d’un bénéfice
+1
+L’impôt sur le bénéfice est calculé sur la base du bénéfice net réalisé pendant la période fiscale.
+2
+Lorsque l’exercice comprend plus ou moins de 12 mois, le taux de l’impôt est fixé sur la base d’un bénéfice
 net calculé sur 12 mois.
 Art. 39
 Capital propre déterminant
@@ -703,38 +800,45 @@ Dispositions finales et transitoires
 
 Art. 41
 Modification de l’imposition dans le temps
-1 Pour la première période fiscale suivant l’entrée en vigueur de la présente loi, l’impôt sur le bénéfice net des
+1
+Pour la première période fiscale suivant l’entrée en vigueur de la présente loi, l’impôt sur le bénéfice net des
 personnes morales fait l’objet de 2 taxations provisoires conformes, l’une aux anciennes dispositions, l’autre
 aux nouvelles. L’impôt calculé selon le nouveau droit est dû s’il est plus élevé que celui calculé selon l’ancien
 droit; si tel n’est pas le cas, c’est l’impôt calculé selon l’ancien droit qui doit être acquitté.
-2 Si l’exercice commercial chevauche les années civiles précédant et suivant l’entrée en vigueur de la présente
+2
+Si l’exercice commercial chevauche les années civiles précédant et suivant l’entrée en vigueur de la présente
 loi, la part de l’impôt calculé d’après l’ancien droit, correspondant à la durée de l’exercice écoulé l’année
 précédant l’entrée en vigueur de la présente loi, est imputée sur l’impôt calculé d’après le nouveau droit; la
 différence n’est pas restituée.
 Art. 42
 Liquidation de sociétés immobilières
-1 L’impôt sur le bénéfice en capital réalisé lors du transfert d’un immeuble à l’actionnaire par une société
+1
+L’impôt sur le bénéfice en capital réalisé lors du transfert d’un immeuble à l’actionnaire par une société
 immobilière fondée avant le 1er janvier 1995 est réduit de 75% si la société est dissoute.
-2 L’impôt dû par l’actionnaire sur l’excédent de liquidation constitué par la réserve sur l’immeuble et les réserves
+2
+L’impôt dû par l’actionnaire sur l’excédent de liquidation constitué par la réserve sur l’immeuble et les réserves
 ouvertes comptabilisées au 31 décembre 1999 est réduit dans la même proportion. L’impôt dû par l’actionnaire
 sur l’excédent de liquidation constitué par les bénéfices d’exploitation non distribués des exercices 2000 à 2003
 n’est pas réduit.(4)
-3 La liquidation et le dépôt de la réquisition de radiation de la société immobilière doivent intervenir au plus tard
+3
+La liquidation et le dépôt de la réquisition de radiation de la société immobilière doivent intervenir au plus tard
 le 31 décembre 2003.(4)
-4 La valeur de transfert de l'immeuble est déclarée par la société sur la formule établie par le département. Le
+4
+La valeur de transfert de l'immeuble est déclarée par la société sur la formule établie par le département. Le
 département peut, dans les 60 jours, déterminer une autre valeur.(6)
 Source SILGENEVE PUBLIC, 10
 
 rsGE D 3 15: Loi sur l’imposition des personnes morales (LIPM)
-5 Lorsque l’actionnaire acquiert d’une société immobilière d’actionnaires-locataires, en propriété par étage et
+5
 
+Lorsque l’actionnaire acquiert d’une société immobilière d’actionnaires-locataires, en propriété par étage et
 contre cession de ses droits de participation, la part de l’immeuble dont l’usage est lié aux droits cédés, l’impôt
 sur le bénéfice en capital réalisé par la société est réduit de 75% si la société a été fondée avant le 1 er janvier
 1995. En outre, le transfert de l’immeuble à l’actionnaire doit être inscrit au Registre foncier au plus tard le 31
 décembre 2003. A ces conditions, l’impôt dû par l’actionnaire sur l’excédent de liquidation constitué par la
 réserve sur l’immeuble et les réserves ouvertes comptabilisées au 31 décembre 1999 est réduit dans la même
 proportion. L’impôt dû par l’actionnaire sur l’excédent de liquidation constitué par les bénéfices d’exploitation
-non distribués des exercices 2000 à 2003 n’est pas réduit. (4)
+non distribués des exercices 2000 à 2003 n’est pas réduit.(4)
 Art. 43
 Sociétés auxiliaires et de participations financières
 Les sociétés taxées avant le 1er janvier 1995 conformément à l’article 65 (ancienne teneur) de la loi générale
@@ -748,26 +852,31 @@ articles 51 et 52 de la loi fédérale encourageant la construction et l’acces
 4 octobre 1974, sont imposées selon les taux d’impôt applicables aux associations, fondations, fonds de
 placement et autres personnes morales.
 Art. 45(1) Clauses de réciprocité
-1 L’article 7 n’est applicable que dans le cas où le canton de destination ou de provenance applique des normes
+1
+L’article 7 n’est applicable que dans le cas où le canton de destination ou de provenance applique des normes
 analogues.
-2 Jusqu’au 31 décembre 2000, le transfert de siège dans un autre canton (art. 15), de même que les
+2
+Jusqu’au 31 décembre 2000, le transfert de siège dans un autre canton (art. 15), de même que les
 transformations, concentrations et scissions (art. 16) et le remploi (art. 17) impliquant la réalisation et le transfert
 de réserves latentes dans un autre canton restent soumis aux impôts genevois, à moins que le canton de
 destination ne prévoie une exonération réciproque.
 Art. 45A(5) Disposition transitoire relative à l’extension de la réduction pour participations aux
 bénéfices en capital – harmonisation avec la LIFD
-1 Les bénéfices en capital provenant de participations ainsi que le produit de la vente de droits de souscription
+1
+Les bénéfices en capital provenant de participations ainsi que le produit de la vente de droits de souscription
 y relatifs n’entrent pas dans le calcul du rendement net au sens de l’article 21, alinéa 2, si la société de capitaux
-ou la société coopérative détenait les participations concernées avant le 1 er janvier 1997 et réalise ces bénéfices
+ou la société coopérative détenait les participations concernées avant le 1er janvier 1997 et réalise ces bénéfices
 avant le 1er janvier 2007.
-2 Pour les participations détenues avant le 1 er janvier 1997, les valeurs déterminantes pour l’impôt sur le
+2
+Pour les participations détenues avant le 1er janvier 1997, les valeurs déterminantes pour l’impôt sur le
 bénéfice, au début de l’exercice commercial qui a été clos pendant l’année civile 1997 sont considérées comme
 coût d’investissement (article 21, alinéa 5, lettre a, et alinéa 6).
-3 Si une société de capitaux ou une société coopérative transfère une participation qu’elle détenait avant le 1 er
+3
+Si une société de capitaux ou une société coopérative transfère une participation qu’elle détenait avant le 1er
 janvier 1997 à une société du même groupe sise à l’étranger et que cette participation est égale à 20% au
 moins du capital-actions ou du capital social d’une autre société, la différence entre la valeur déterminante pour
 l’impôt sur le bénéfice et la valeur vénale de cette participation est ajoutée au bénéfice net imposable. Dans ce
-cas, les participations en cause sont considérées comme ayant été acquises avant le 1 er janvier 1997.
+cas, les participations en cause sont considérées comme ayant été acquises avant le 1er janvier 1997.
 Simultanément, la société de capitaux ou la société coopérative peut constituer une réserve non imposée égale
 à cette différence. Cette réserve sera dissoute et imposée si la participation est vendue à un tiers étranger au
 groupe ou si la société dont les droits de participation ont été transférés aliène une part importante de ses actifs
@@ -776,13 +885,16 @@ d’impôt une liste des participations qui font l’objet d’une réserve non 
 réserve non imposée est dissoute sans incidence fiscale le 31 décembre 2006.
 Art. 45B(14) Disposition transitoire relative à l’entrée en vigueur de la loi fédérale relative à la réforme
 fiscale et au financement de l’AVS, du 28 septembre 2018
-1 Si des personnes morales ont été imposées sur la base des articles 22 et 23 de l’ancien droit, les réserves
+1
+Si des personnes morales ont été imposées sur la base des articles 22 et 23 de l’ancien droit, les réserves
 latentes existant à la fin de cette imposition, y compris la plus-value créée par le contribuable lui-même, doivent,
 lors de leur réalisation, être imposées séparément dans les 5 ans qui suivent, dans la mesure où elles n’ont
 pas été imposables jusqu’alors, au taux de 2,76%.
-2 Le montant des réserves latentes que le contribuable fait valoir, y compris la plus-value qu’il a créée lui-même,
+2
+Le montant des réserves latentes que le contribuable fait valoir, y compris la plus-value qu’il a créée lui-même,
 est fixé par une décision du département chargé des finances.
-3 Les amortissements de réserves latentes, y compris la plus-value créée par le contribuable lui-même, qui ont
+3
+Les amortissements de réserves latentes, y compris la plus-value créée par le contribuable lui-même, qui ont
 été déclarés à la fin de l’imposition fondée sur les articles 22 et 23 de l’ancien droit sont pris en compte dans le
 calcul de la limitation de la réduction fiscale visée à l’article 13B.
 Source SILGENEVE PUBLIC, 11
@@ -832,6 +944,7 @@ a. : 22, 23, 24, 29, 35, 38/3
 16. n. : 3/1d; n.t. : 3/1 phr. 1, 3/2b, 13/1f
 17. n. : 18A
 18. n.t. : 13
+19. n.t. : rectification selon 7C/1, B 2 05 (9/3)
 
 Date
 d'adoption
@@ -881,10 +994,12 @@ vigueur
 30.10.2020
 30.10.2020
 23.09.2022
+29.08.2023
 
 01.01.2021
 19.12.2020
 01.01.2021
 01.01.2023
+29.08.2023
 
 Source SILGENEVE PUBLIC, 12
