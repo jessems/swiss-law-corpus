@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "K 1 70.06"
 title: "Règlement d’application des dispositions fédérales relatives à la protection contre les accidents majeurs et les organismes dangereux pour l’environnement"
 lang: "fr"
-version: "2019-09-03"
-source: "https://www.lexfind.ch/tolv/218785/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231833/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31378"
 format: "pdf"
 ---
 
-rsGE K 1 70.06: Règlement d’application des dispositions fédérales relatives à la ...
+rsGE K 1 70.06: Règlement d’application des dispositions fédérales relatives à la protection contre ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 3 septembre 2019
+Dernières modifications au 29 août 2023
 
 Règlement d’application des
 dispositions fédérales relatives à
@@ -35,9 +35,9 @@ vu l’ordonnance fédérale sur l’utilisation d’organismes dans l’environ
 vu l’ordonnance fédérale sur les installations de transport par conduites, du 2 février 2000 (ci-après : OITC);
 vu l'ordonnance fédérale sur les conseillers à la sécurité pour le transport de marchandises dangereuses par
 route, par rail ou par voie navigable, du 15 juin 2001 (ci-après : OCS);(13)
-vu la convention de la CEE/ONU du 17 mars 1992 sur les effets transfrontières des accidents;(13)
+vu la convention de la CEE/ONU du 17 mars 1992 sur les effets transfrontières des accidents; (13)
 vu la loi d’application de la loi fédérale sur la protection de l’environnement, du 2 octobre 1997; (13)
-vu la loi sur les constructions et les installations diverses, du 14 avril 1988,(13)
+vu la loi sur les constructions et les installations diverses, du 14 avril 1988, (13)
 arrête :
 
 Chapitre I
@@ -74,7 +74,7 @@ Structure de coordination
 1 Il est institué une commission interdépartementale sur les risques majeurs (ci-après : la commission).
 Source SILGENEVE PUBLIC, 1
 
-rsGE K 1 70.06: Règlement d’application des dispositions fédérales relatives à la ...
+rsGE K 1 70.06: Règlement d’application des dispositions fédérales relatives à la protection contre ...
 2 La commission est chargée :
 
 a) de coordonner l’exécution cantonale de la protection contre les accidents majeurs et les organismes
@@ -148,18 +148,18 @@ i) de coordonner le prononcé de décisions, dans les cas où plusieurs autorit�
 mesure du possible, une décision unique sera rendue;
 Source SILGENEVE PUBLIC, 2
 
-rsGE K 1 70.06: Règlement d’application des dispositions fédérales relatives à la ...
+rsGE K 1 70.06: Règlement d’application des dispositions fédérales relatives à la protection contre ...
 j) de se prononcer, dans le cadre des études d’impact sur l’environnement (EIE), sur les aspects liés à la
 protection contre les accidents majeurs;
 k) de recevoir ou requérir les rapports sur les accidents majeurs survenus dans des entreprises et d’informer
 les autorités concernées (art. 11, al. 3 et 4, OPAM);
 l) de fournir périodiquement à l’Office fédéral de l’environnement(19) les informations exigées par les articles
 16 et 17, OPAM;
-m) de renseigner, sur demande, l’office de l’urbanisme(11) dans le cadre de la coordination prévue par l’article
+m) de renseigner, sur demande, l’office de l’urbanisme (11) dans le cadre de la coordination prévue par l’article
 8 de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, en ce qui concerne l’implantation de
 nouvelles installations soumises à l’OPAM dans des zones à forte densité de population (zones
 d’habitation, centres commerciaux, stades de sport, etc.), ainsi que l’utilisation des zones à bâtir dans le
-voisinage d’installations existantes soumises à l’OPAM; (3)
+voisinage d’installations existantes soumises à l’OPAM;(3)
 n) de fournir les renseignements aux services concernés, à la Confédération et à la population, dans les
 limites prescrites par l'OPAM et la loi sur l'information du public, l'accès aux documents et la protection des
 données personnelles, du 5 octobre 2001.(13)
@@ -201,9 +201,9 @@ Voies de communication
 Art. 12
 Autorités compétentes
 1 Le service est compétent pour l'application de l'OPAM aux voies de communication. (10)
-2 Sont réservées les compétences du département des infrastructures (17), s’agissant des mesures ordonnées
-dans le cadre de ses attributions, soit notamment les mesures de limitation de la circulation, les autorisations
-spéciales pour certains véhicules et les expertises des véhicules et des bateaux.
+2 Sont réservées les compétences du département de la santé et des mobilités (20), s’agissant des mesures
+ordonnées dans le cadre de ses attributions, soit notamment les mesures de limitation de la circulation, les
+autorisations spéciales pour certains véhicules et les expertises des véhicules et des bateaux.
 Art. 13
 Attributions
 Le service est chargé :(10)
@@ -215,7 +215,7 @@ graves dommages à la population et à l’environnement au sens de l’article 
 
 Source SILGENEVE PUBLIC, 3
 
-rsGE K 1 70.06: Règlement d’application des dispositions fédérales relatives à la ...
+rsGE K 1 70.06: Règlement d’application des dispositions fédérales relatives à la protection contre ...
 c) d’appliquer les dispositions de l’article 10, alinéa 1, LPE aux voies de communications qui, en cas
 d’événements extraordinaires, pourraient causer de graves dommages à la population ou à
 l’environnement (art. 1, al. 5, OPAM);
@@ -238,7 +238,7 @@ k) de recevoir ou requérir les rapports sur les accidents majeurs survenus sur 
 et d’informer les autorités concernées (art. 11, al. 3 et 4, OPAM);
 l) de se prononcer, dans le cadre des études d’impact sur l’environnement (EIE), sur les aspects liés à la
 protection contre les accidents majeurs;(10)
-m) de fournir périodiquement à l’Office fédéral de l’environnement(19) les informations exigées par les articles
+m) de fournir périodiquement à l’Office fédéral de l’environnement (19) les informations exigées par les articles
 16 et 17, OPAM.(10)
 
 Section 4
@@ -284,13 +284,13 @@ h) de fournir sur demande à la population les renseignements demandés, dans le
 alinéa 5, OUC.
 
 Section 2
-Art. 17(16)
 
 Dissémination dans l’environnement
-Autorité compétente
+
+Art. 17(16) Autorité compétente
 Source SILGENEVE PUBLIC, 4
 
-rsGE K 1 70.06: Règlement d’application des dispositions fédérales relatives à la ...
+rsGE K 1 70.06: Règlement d’application des dispositions fédérales relatives à la protection contre ...
 L’office cantonal de l’agriculture et de la nature(18) est l’autorité cantonale compétente pour l’exécution de l’ODE.
 Art. 18
 Attributions
@@ -305,7 +305,7 @@ prescriptions (art. 28 et 29, ODE);
 d) sur demande, de fournir à la population les renseignements disponibles (art. 34, ODE);
 e) il est également compétent pour lutter contre les organismes nuisibles pour l’environnement et d’en
 informer l’Office fédéral de l’environnement (art. 32, al. 1 et 2, ODE).(3)
-2 L’office cantonal de l’agriculture et de la nature(18) fournit son préavis aux autorités fédérales compétentes :(16)
+2 L’office cantonal de l’agriculture et de la nature (18) fournit son préavis aux autorités fédérales compétentes :(16)
 a) lors des demandes d’autorisation de dissémination expérimentales (art. 14 et 18, al. 4, lettre c, ODE);
 b) lors de l’octroi des autorisations de dissémination expérimentales (art. 19, al. 1, ODE).
 
@@ -362,20 +362,15 @@ conformes.
 3 Les prestations énumérées à l'article 20D qui dépassent une heure donnent lieu à la perception d'un
 émolument selon le tarif horaire.
 Art. 20A(13) Tarif horaire
-Les tarifs horaires sont les suivants :
 Source SILGENEVE PUBLIC, 5
 
-rsGE K 1 70.06: Règlement d’application des dispositions fédérales relatives à la ...
-a)
-b)
-c)
-d)
-
-intervention du directeur du service
-intervention d'un adjoint scientifique ou
+rsGE K 1 70.06: Règlement d’application des dispositions fédérales relatives à la protection contre ...
+Les tarifs horaires sont les suivants :
+a) intervention du directeur du service
+b) intervention d'un adjoint scientifique ou
 d'un chef de secteur
-intervention d'un inspecteur
-intervention d'un secrétaire ou d'un
+c) intervention d'un inspecteur
+d) intervention d'un secrétaire ou d'un
 technicien
 
 135 fr.
@@ -388,17 +383,17 @@ Art. 20B(13) Décisions
 a) pour l'examen d'un rapport succinct en
 matière de protection contre les
 accidents majeurs, selon la complexité
-de 600 à 1 500 fr.
 du dossier
+de 600 à 1 500 fr.
 b) pour l'examen d'une étude de risques
 en matière de protection contre les
 accidents majeurs, selon la complexité
-de 1 000 à 3 000 fr.
 du dossier
+de 1 000 à 3 000 fr.
 c) pour l'examen d'un rapport en cas
 d'accident majeur, selon la complexité
-de 600 à 1 500 fr.
 du dossier
+de 600 à 1 500 fr.
 2 Un émolument complémentaire de 200 à 500 francs peut être perçu lorsque l'instruction d'un dossier entraîne
 des frais particuliers, tels que visites supplémentaires et examens complémentaires.
 Art. 20C(13) Reproduction de documents
@@ -443,7 +438,6 @@ fédérales relatives à la
 protection contre les accidents
 majeurs et les organismes
 dangereux pour l'environnement
-Modifications :
 
 25.12.2001
 
@@ -453,7 +447,8 @@ Intitulé
 
 Source SILGENEVE PUBLIC, 6
 
-rsGE K 1 70.06: Règlement d’application des dispositions fédérales relatives à la ...
+rsGE K 1 70.06: Règlement d’application des dispositions fédérales relatives à la protection contre ...
+Modifications :
 1. n.t. : 11/1a
 2. n.t. : rectification selon 7C/1, B 2 05 (2,
 12)
@@ -493,6 +488,8 @@ n.t. : 4/1c, 9/b, 11, 20
 (4/1b, 17, 18/1 phr. 1, 18/2 phr. 1)
 19. n.t. : rectification selon 7C/1, B 2 05 (8/l,
 13/m)
+20. n.t. : rectification selon 7C/1, B 2 05
+(12/2)
 
 23.02.2005
 28.02.2006
@@ -555,5 +552,9 @@ n.t. : 4/1c, 9/b, 11, 20
 03.09.2019
 
 03.09.2019
+
+29.08.2023
+
+29.08.2023
 
 Source SILGENEVE PUBLIC, 7
