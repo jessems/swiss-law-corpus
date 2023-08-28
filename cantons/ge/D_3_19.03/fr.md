@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 19.03"
 title: "Règlement fixant les émoluments de l'administration fiscale cantonale"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224690/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231762/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31863"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 3 19.03: Règlement fixant les émoluments de l'administration fiscale ca
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2023
+Dernières modifications au 29 août 2023
 
 Règlement fixant les émoluments
 de l'administration fiscale
@@ -34,9 +34,12 @@ Tarif
 
 Art. 1
 Objet
-1 Le département des finances et des ressources humaines, soit pour lui l'administration fiscale cantonale,
-perçoit les émoluments, les frais et le prix des documents selon le tarif prévu à l'article 2.
-2 Sont réservés les émoluments fixés par des dispositions réglementaires particulières.
+1
+Le département des finances, des ressources humaines et des affaires extérieures(4), soit pour lui
+l'administration fiscale cantonale, perçoit les émoluments, les frais et le prix des documents selon le tarif prévu
+à l'article 2.
+2
+Sont réservés les émoluments fixés par des dispositions réglementaires particulières.
 Art. 2
 a)
 
@@ -133,6 +136,7 @@ Modifications :
 1. n.t. : 2/a
 2. n.t. : 2/c
 3. n. : 2/i
+4. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 
 Date
 d'adoption
@@ -147,9 +151,11 @@ vigueur
 28.10.2020
 13.10.2021
 17.08.2022
+29.08.2023
 
 01.01.2021
 01.01.2022
 01.01.2023
+29.08.2023
 
 Source SILGENEVE PUBLIC, 2
