@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "K 4 25.02"
 title: "Règlement d’exécution de la loi fédérale sur les produits chimiques"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218819/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231707/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31100"
 format: "pdf"
 ---
 
-rsGE K 4 25.02: Règlement d’exécution de la loi fédérale sur les produits chimiques ...
+rsGE K 4 25.02: Règlement d’exécution de la loi fédérale sur les produits chimiques (RaLChim)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 29 août 2023
 
 Règlement d’exécution de la loi
 fédérale sur les produits
@@ -40,9 +40,9 @@ Autorités d'exécution et procédure
 
 Art. 1
 Autorités compétentes
-1 Le département de la sécurité, de la population et de la santé (12), soit pour lui le pharmacien cantonal, est
-l'autorité compétente pour l'exécution de la loi fédérale et des ordonnances fédérales dans le canton de Genève.
-Les alinéas 2, 3 et 4 du présent article sont réservés.
+1 Le département de la santé et des mobilités (13), soit pour lui le pharmacien cantonal, est l'autorité compétente
+pour l'exécution de la loi fédérale et des ordonnances fédérales dans le canton de Genève. Les alinéas 2, 3 et
+4 du présent article sont réservés.
 2 L’office cantonal de l’agriculture et de la nature (10) du département du territoire(9) est l'autorité compétente pour
 le contrôle des dispositions relatives à l'application des produits phytosanitaires en agriculture et horticulture
 productrice. En cas d'infraction à ces dispositions, il dénonce les faits au pharmacien cantonal afin que ce
@@ -71,7 +71,7 @@ Prélèvement d'échantillon
 1 A titre d'expertise, les autorités peuvent prélever des échantillons ainsi que prévu à l'article 42 de la loi fédérale.
 Source SILGENEVE PUBLIC, 1
 
-rsGE K 4 25.02: Règlement d’exécution de la loi fédérale sur les produits chimiques ...
+rsGE K 4 25.02: Règlement d’exécution de la loi fédérale sur les produits chimiques (RaLChim)
 2 Elles peuvent les faire analyser, notamment par le service de la consommation et des affaires vétérinaires ou
 
 le service de l'air, du bruit et des rayonnements non ionisants. Ces services sont consultés au préalable sur le
@@ -82,7 +82,7 @@ Art. 5
 Décisions et voie de recours
 Les décisions prises par les autorités cantonales d'exécution selon l'article 42 de la loi fédérale peuvent faire
 l'objet d'un recours auprès de la chambre administrative de la Cour de justice (4). Le recours est régi par l’article
-132 de la loi sur l'organisation judiciaire, du 26 septembre 2010(4), et par la loi sur la procédure administrative,
+132 de la loi sur l'organisation judiciaire, du 26 septembre 2010 (4), et par la loi sur la procédure administrative,
 du 12 septembre 1985.
 Art. 6
 Tribunal pénal(4)
@@ -127,6 +127,7 @@ Modifications :
 1/4)
 12. n.t. : rectification selon 7C/1, B 2 05 (1/1,
 1/4)
+13. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 
 Date
 d'adoption
@@ -177,5 +178,9 @@ vigueur
 31.08.2021
 
 31.08.2021
+
+29.08.2023
+
+29.08.2023
 
 Source SILGENEVE PUBLIC, 2
