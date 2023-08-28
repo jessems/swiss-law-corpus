@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 10.04"
 title: "Règlement d’exécution du code pénal suisse en matière d'interruption de grossesse non punissable"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/220673/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231778/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31252"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 4 10.04: Règlement d’exécution du code pénal suisse en matière d'in
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 29 août 2023
 
 Règlement d’exécution du code
 pénal suisse en matière
@@ -35,8 +35,8 @@ Le présent règlement a pour objet l'exécution des dispositions du code pénal
 grossesse non punissable.
 Art. 2
 Autorité compétente
-1 Le département de la sécurité, de la population et de la santé (7), soit pour lui la direction générale de la santé,
-est l'autorité compétente visée par les articles 119 et 120 du code pénal suisse.
+1 Le département de la santé et des mobilités (8), soit pour lui la direction générale de la santé, est l'autorité
+compétente visée par les articles 119 et 120 du code pénal suisse.
 2 Celle-ci tient un fichier anonymisé des interruptions de grossesses, conformément aux exigences de l'article
 119, alinéa 5, du code pénal suisse.
 Art. 3
@@ -105,6 +105,7 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 6. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 7. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+8. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 
 Date
 d'adoption
@@ -123,6 +124,7 @@ vigueur
 04.09.2018
 14.05.2019
 31.08.2021
+29.08.2023
 
 28.02.2006
 01.09.2006
@@ -131,5 +133,6 @@ vigueur
 04.09.2018
 14.05.2019
 31.08.2021
+29.08.2023
 
 Source SILGENEVE PUBLIC, 2
