@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 10"
 title: "Loi sur la profession d’avocat"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218493/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231783/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31362"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 29 août 2023
 
 Loi sur la profession d’avocat
 (LPAv)
@@ -68,6 +68,7 @@ de fin d’apprentissage de clerc ou du brevet professionnel de clerc.
 2 L’autorisation de pratiquer est délivrée par la commission du barreau sur proposition de l’avocat employeur.
 La commission du barreau tient un tableau des clercs autorisés, qui mentionne pour chacun d’eux le nom de
 son employeur.
+
 Source SILGENEVE PUBLIC, 1
 
 rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
@@ -76,7 +77,7 @@ Incompatibilités
 L’exercice de la profession d’avocat est incompatible avec :
 a) la fonction de magistrat du pouvoir judiciaire, à l’exception de celle de juge prud’homme, de juge
 conciliateur et de juge conciliateur-assesseur du Tribunal des prud’hommes, de juge à la Cour d’appel du
-pouvoir judiciaire, de juge assesseur et de juge suppléant; (14)
+pouvoir judiciaire, de juge assesseur et de juge suppléant;(14)
 b) les fonctions de notaire et d’huissier judiciaire;
 c) toute activité professionnelle contraire à la dignité du barreau.
 Art. 8(6)
@@ -107,7 +108,7 @@ Suppléance
 1 En cas d’empêchement majeur, d’absence prolongée, de maladie grave ou de décès, ainsi qu’en cas
 d’interdiction, temporaire ou définitive, de pratiquer, la sauvegarde des intérêts des clients doit être confiée à
 un autre avocat inscrit au registre cantonal, qui est désigné par l’avocat intéressé avec l’accord du président de
-la commission du barreau ou, à défaut, par ledit président, après consultation de cet avocat ou de sa famille. (2)
+la commission du barreau ou, à défaut, par ledit président, après consultation de cet avocat ou de sa famille.(2)
 2 Sous réserve des mesures conservatoires nécessaires, le suppléant doit obtenir l’accord des clients.
 3 L’avocat suppléant est indemnisé par l’avocat suppléé ou ses ayants droit, ou encore par les clients, à
 condition que ces derniers en soient avisés sans délai.
@@ -116,7 +117,7 @@ Association
 1 L’avocat inscrit au registre ne peut s’associer ou avoir des locaux communs qu’avec des personnes exerçant
 la même activité professionnelle; cette restriction n’a pas d’effet sur les rapports entre l’avocat et ses auxiliaires.
 2 L’exercice de la profession d’avocat sous la forme d’une société de capitaux est soumis à l’agrément de la
-commission du barreau, qui s’assure du respect des exigences du droit fédéral. (2)
+commission du barreau, qui s’assure du respect des exigences du droit fédéral.(2)
 3 L’association ne doit pas avoir pour effet de restreindre l’indépendance de l’avocat ni sa liberté de refuser un
 mandat.
 4 Les associés ne peuvent défendre simultanément en justice des parties ayant des intérêts opposés.
@@ -226,14 +227,14 @@ requise, à la commission du barreau.
 2 L’article 21, alinéa 2, est applicable par analogie.
 Art. 23
 Avocats étrangers non membres de l’UE ou de l’AELE
-1 Le département de la sécurité, de la population et de la santé (18) (ci-après : département) peut autoriser un
-avocat d'un Etat non membre de l'Union européenne ou de l'Association européenne de libre échange à assister
-une partie devant les tribunaux du canton.(4) L’autorisation est spéciale pour chaque cas particulier. Elle est
-donnée sur présentation d’une attestation délivrée par l’autorité compétente du pays dans lequel cet avocat
-exerce régulièrement sa profession, certifiant qu’il est autorisé à l’exercer devant les juridictions de même nature
-que celle devant laquelle il désire intervenir et qu’il présente des garanties d’honorabilité. L’intéressé peut, le
-cas échéant, être appelé à justifier de sa connaissance de la langue française. La preuve de la réciprocité peut
-être requise.
+1 Le département des institutions et du numérique(19) (ci-après : département) peut autoriser un avocat d'un Etat
+non membre de l'Union européenne ou de l'Association européenne de libre échange à assister une partie
+devant les tribunaux du canton.(4) L’autorisation est spéciale pour chaque cas particulier. Elle est donnée sur
+présentation d’une attestation délivrée par l’autorité compétente du pays dans lequel cet avocat exerce
+régulièrement sa profession, certifiant qu’il est autorisé à l’exercer devant les juridictions de même nature que
+celle devant laquelle il désire intervenir et qu’il présente des garanties d’honorabilité. L’intéressé peut, le cas
+échéant, être appelé à justifier de sa connaissance de la langue française. La preuve de la réciprocité peut être
+requise.
 2 L’avocat autorisé ne peut se présenter en justice ou ne peut rendre visite à son client, s’il est détenu, qu’aux
 côtés d’un avocat inscrit à un registre cantonal. Il peut intervenir en cours de procédure et plaider, sans pouvoir
 représenter la partie qu’il est appelé à assister.
@@ -320,7 +321,6 @@ Art. 30(2) Formation approfondie
 1 La formation approfondie comporte un enseignement dans les domaines procéduraux et de la pratique du
 droit, dispensés par des membres du corps professoral de la faculté de droit de l'Université de Genève ou des
 enseignants titulaires du brevet d'avocat chargés d'enseignement ou de cours de cette faculté.
-
 Source SILGENEVE PUBLIC, 5
 
 rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
@@ -334,8 +334,8 @@ Art. 30A(2) Ecole d'avocature
 1 La formation approfondie et l'examen y relatif sont organisés par une Ecole d'avocature, rattachée à la faculté
 de droit de l'Université de Genève.
 2 Le conseil de l'Ecole d'avocature est composé de représentants de la faculté de droit, du département de
-l'instruction publique, de la formation et de la jeunesse(16), du département de la sécurité, de la population et de
-la santé(18), du pouvoir judiciaire, ainsi que d'avocats inscrits au registre cantonal.
+l'instruction publique, de la formation et de la jeunesse (16), du département des institutions et du numérique(19),
+du pouvoir judiciaire, ainsi que d'avocats inscrits au registre cantonal.
 3 La taxe d'inscription à l'Ecole d'avocature, dont le montant ne peut être supérieur à 3 500 francs par semestre
 et par étudiant, est fixée par le Conseil d'Etat, sur proposition de l'Ecole.
 4 L’Ecole d’avocature peut accorder un prêt ou une exonération de taxe, totale ou partielle, aux étudiants en
@@ -364,7 +364,7 @@ civile professionnelle, dans le cadre des mandats d’office, est couverte par u
 chef de l’étude ou par une assurance collective contractée par l’Etat.
 Art. 33(2) Intervention en justice
 L’avocat stagiaire ne peut faire des actes de procédure et d’instruction, se présenter ou plaider au civil, au pénal
-et en matière administrative qu’au nom et sous la responsabilité de l’avocat chez lequel il accomplit son stage. (8)
+et en matière administrative qu’au nom et sous la responsabilité de l’avocat chez lequel il accomplit son stage.(8)
 Art. 33A(2) Examen final
 1 Pour être admis à l'examen final, le candidat doit :
 a) avoir obtenu une licence en droit ou un master en droit délivré par une université suisse ou un diplôme
@@ -378,7 +378,6 @@ de la commission doivent être titulaires du brevet d'avocat.
 pratiques des avocats stagiaires.
 4 Le candidat à l'examen final peut se représenter deux fois en cas d'échec.
 5 La taxe d'inscription à l'examen final s'élève à 500 francs par tentative.
-
 Source SILGENEVE PUBLIC, 6
 
 rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
@@ -456,7 +455,7 @@ surveillance de la commission du barreau.
 2 La compétence de la commission du barreau s’étend également aux avocats d’un autre barreau autorisés à
 assister ou représenter une partie devant les tribunaux genevois, pour l’activité qu’ils exercent sur le territoire
 du canton, ainsi qu’aux avocats stagiaires inscrits au registre.
-3 La commission dénonce d’office les contraventions prévues à l’article 51.(1)
+3 La commission dénonce d’office les contraventions prévues à l’article 51. (1)
 Art. 43
 Manquements aux devoirs professionnels
 1 La commission du barreau statue sur tout manquement aux devoirs professionnels. Si un tel manquement est
@@ -563,10 +562,10 @@ b) soit de s’inscrire à la formation approfondie organisée par l’Ecole d�
 conserver les notes obtenues aux épreuves intermédiaires prévues par le règlement d’application de la
 présente loi, dans sa teneur au 1er janvier 2009. Le choix de conserver les notes est effectué de manière
 irrévocable et définitive au moment de l’inscription à l’Ecole d’avocature. Ces notes seront prises en compte
-selon les termes et modalités fixés par le règlement d’application de la présente loi.(2)
+selon les termes et modalités fixés par le règlement d’application de la présente loi. (2)
 7 En tous les cas, les avocats stagiaires ayant prêté serment avant le 1 er janvier 2011 effectuent un stage d’une
 durée de 24 mois et peuvent se voir confier des nominations d’office. (2)
-8 Les avocats stagiaires s’étant déjà présentés, avant le 1 er janvier 2011, à une tentative ou plus de l’examen
+8 Les avocats stagiaires s’étant déjà présentés, avant le 1er janvier 2011, à une tentative ou plus de l’examen
 final de brevet d’avocat terminent leur parcours sous le régime du règlement d’application de la présente loi,
 dans sa teneur au 1er janvier 2009.(2)
 9 L’examen final du brevet d’avocat mentionné à l’alinéa 6, lettre a, et à l’alinéa 8 ci-dessus est organisé par la
@@ -1003,6 +1002,8 @@ n.t. : 41A
 (23/1, 30A/2)
 18. n.t. : rectification selon 7C/1, B 2 05
 (23/1, 30A/2)
+19. n.t. : rectification selon 7C/1, B 2 05
+(23/1, 30A/2)
 
 Date
 d'adoption
@@ -1066,5 +1067,9 @@ vigueur
 31.08.2021
 
 31.08.2021
+
+29.08.2023
+
+29.08.2023
 
 Source SILGENEVE PUBLIC, 14
