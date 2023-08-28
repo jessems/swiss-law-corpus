@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.07"
 title: "Règlement général sur le personnel de la police"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218503/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231786/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32000"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE F 1 05.07: Règlement général sur le personnel de la police (RGPPol)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 29 août 2023
 
 Règlement général sur le
 personnel de la police
@@ -130,8 +130,8 @@ Indemnité pour responsabilités spéciales
 1 Les policiers et assistants de sécurité publique, hors cadres supérieurs, chargés de responsabilités
 particulières de par leur spécialisation peuvent être mis au bénéfice d'une indemnité.
 2 La liste des responsabilités particulières qui donnent lieu à l'indemnité est approuvée par l'office du personnel
-de l'Etat, sur proposition du département de la sécurité, de la population et de la santé(6) (ci-après : département).
-Elle est revue une fois par année civile.
+de l'Etat, sur proposition du département des institutions et du numérique(7) (ci-après : département). Elle est
+revue une fois par année civile.
 3 Le montant de l'indemnité, versée mensuellement, est fixé à 300 francs, au prorata du taux d'activité.
 4 Le versement de l'indemnité cesse après 60 jours d'absence consécutifs.
 Art. 9
@@ -272,7 +272,6 @@ de la police est possible, en fonction des compétences et des connaissances mé
 concernés du personnel et des besoins des services.
 2 Le commandant détermine les critères d'admission dans les différents services et certaines unités
 spécialisées.
-
 Source SILGENEVE PUBLIC, 4
 
 rsGE F 1 05.07: Règlement général sur le personnel de la police (RGPPol)
@@ -395,10 +394,10 @@ l’autorité compétente peut aussi, en lieu et place de la suspension de toute
 prononcer la promotion sous condition.(2)
 5 La promotion sous condition est effective dès la date indiquée par l’autorité compétente. Elle cesse de
 déployer des effets dès connaissance, par l’autorité l’ayant prononcée, des éléments qui auraient dû l’amener
-à y renoncer. Le membre du personnel concerné en est immédiatement informé et une décision est rendue.(2)
+à y renoncer. Le membre du personnel concerné en est immédiatement informé et une décision est rendue. (2)
 6 Une commission de sélection, composée des chefs de service et dirigée par le directeur des ressources
 humaines de la police, détermine les personnes qui intègrent l'effectif prévisionnel de relève en fonction des
-résultats de l’évaluation des compétences spécifique mentionnée à l’alinéa 2. (2)
+résultats de l’évaluation des compétences spécifique mentionnée à l’alinéa 2.(2)
 7 Les policiers sélectionnés sont intégrés à l’effectif prévisionnel de relève pour une durée maximale de 3 ans
 et sont habilités à postuler à des postes relevant du niveau de compétences correspondant, qui font l’objet
 d’une mise au concours.(2)
@@ -480,7 +479,6 @@ Période probatoire
 1 A l’issue de la formation initiale, les assistants de sécurité publique sont engagés à titre d’épreuve par le
 Conseil d'Etat, pour 2 ans. Durant cette période, ils sont soumis à des évaluations.
 2 Au terme de la période probatoire, celle-ci peut-être prolongée d'au maximum 1 an.
-
 Source SILGENEVE PUBLIC, 7
 
 rsGE F 1 05.07: Règlement général sur le personnel de la police (RGPPol)
@@ -568,6 +566,7 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (8/2)
 5. n. : 3A; n.t. : 2, 3/1, 4, 6, 7/2
 6. n.t. : rectification selon 7C/1, B 2 05 (8/2)
+7. n.t. : rectification selon 7C/1, B 2 05 (8/2)
 
 16.03.2016
 
@@ -582,11 +581,13 @@ Modifications :
 14.05.2019
 17.07.2019
 31.08.2021
+29.08.2023
 
 23.05.2018
 04.09.2018
 14.05.2019
 24.07.2019
 31.08.2021
+29.08.2023
 
 Source SILGENEVE PUBLIC, 9
