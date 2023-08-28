@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "F 1 05.24"
 title: "Règlement relatif aux soins médicaux des fonctionnaires de police et de la prison"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218508/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231689/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30955"
 format: "pdf"
 ---
 
-rsGE F 1 05.24: Règlement relatif aux soins médicaux des fonctionnaires de police ...
+rsGE F 1 05.24: Règlement relatif aux soins médicaux des fonctionnaires de police et de la prison ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 29 août 2023
 
 Règlement relatif aux soins
 médicaux des fonctionnaires de
@@ -61,12 +61,12 @@ professionnelle peut être légitimement reconnu.
 fédérale sur l’assurance-accidents (LAA) suite à la survenue d’un accident professionnel ou d’une maladie
 professionnelle reconnue au sens de la LAA.
 3 Un mois avant la cessation de l’activité, le médecin traitant du fonctionnaire concerné remet au médecinconseil la liste des affections pouvant entrer dans la définition de l’alinéa 1, à charge pour ce dernier de rédiger
-à l’attention du département de la sécurité, de la population et de la santé (7) un certificat médical indiquant de
-manière précise les affections médicales pour lesquelles l’Etat continuera de prendre en charge la franchise et
-la participation légale aux frais médicaux et pharmaceutiques.
+à l’attention du département des institutions et du numérique(8) un certificat médical indiquant de manière précise
+les affections médicales pour lesquelles l’Etat continuera de prendre en charge la franchise et la participation
+légale aux frais médicaux et pharmaceutiques.
 Source SILGENEVE PUBLIC, 1
 
-rsGE F 1 05.24: Règlement relatif aux soins médicaux des fonctionnaires de police ...
+rsGE F 1 05.24: Règlement relatif aux soins médicaux des fonctionnaires de police et de la prison ...
 Art. 5
 Accidents
 Les accidents professionnels et non professionnels sont pris en charge par le service des assurances de l’Etat,
@@ -94,6 +94,7 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (4/3)
 6. n.t. : rectification selon 7C/1, B 2 05 (4/3)
 7. n.t. : rectification selon 7C/1, B 2 05 (4/3)
+8. n.t. : rectification selon 7C/1, B 2 05 (4/3)
 
 Date
 d'adoption
@@ -112,6 +113,7 @@ vigueur
 04.09.2018
 14.05.2019
 31.08.2021
+29.08.2023
 
 28.02.2006
 18.05.2010
@@ -120,5 +122,6 @@ vigueur
 04.09.2018
 14.05.2019
 31.08.2021
+29.08.2023
 
 Source SILGENEVE PUBLIC, 2
