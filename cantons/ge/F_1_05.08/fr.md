@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.08"
 title: "Règlement sur l'organe de médiation de la police"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218504/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231787/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32001"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE F 1 05.08: Règlement sur l'organe de médiation de la police (RMédPol)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 29 août 2023
 
 Règlement sur l'organe de
 médiation de la police
@@ -46,8 +46,7 @@ Indépendance
 1 L’indépendance de l’organe de médiation est garantie.
 2 L’organe de médiation ne reçoit ni ordres ni injonctions relatifs aux affaires dont il est saisi ou pourrait être
 saisi.
-3 L’organe de médiation est administrativement rattaché au département de la sécurité, de la population et de
-la santé(5) (ci-après : département).
+3 L’organe de médiation est administrativement rattaché au département des institutions et du numérique (6) (ciaprès : département).
 Art. 4
 Nomination du médiateur principal et de ses adjoints
 1 Le médiateur principal est nommé par le Conseil d’Etat, sur proposition du chef du département, pour une
@@ -129,7 +128,6 @@ copie.
 réglementations en vigueur ou aux règles de bonne conduite qui serait parvenue à sa connaissance. L'identité
 des personnes concernées ne figure pas dans les renseignements transmis, ni d'aucune manière des éléments
 qui permettraient de les identifier.
-
 Source SILGENEVE PUBLIC, 2
 
 rsGE F 1 05.08: Règlement sur l'organe de médiation de la police (RMédPol)
@@ -171,7 +169,7 @@ par la médiation;(2)
 e) le commandant, pour des situations parvenues à sa connaissance et susceptibles de se résoudre par la
 médiation;(2)
 f) les magistrats communaux chargés de la police municipale pour des situations concernant leur commune
-parvenues à leur connaissance et susceptibles de se résoudre par la médiation; (2)
+parvenues à leur connaissance et susceptibles de se résoudre par la médiation;(2)
 g) le Ministère public, pour des situations parvenues à sa connaissance et susceptibles de se résoudre par
 la médiation au sens de l'article 34A de la loi d'application du code pénal suisse et d'autres lois fédérales
 en matière pénale, du 27 août 2009;(2)
@@ -232,6 +230,7 @@ n.t. : 1, 2/1, 5, 11 (note), 13/1a, 13/3
 3. n.t. : rectification selon 7C/1, B 2 05 (3/3)
 4. n.t. : rectification selon 7C/1, B 2 05 (3/3)
 5. n.t. : rectification selon 7C/1, B 2 05 (3/3)
+6. n.t. : rectification selon 7C/1, B 2 05 (3/3)
 
 Date
 d'adoption
@@ -252,9 +251,11 @@ vigueur
 04.09.2018
 14.05.2019
 31.08.2021
+29.08.2023
 
 04.09.2018
 14.05.2019
 31.08.2021
+29.08.2023
 
 Source SILGENEVE PUBLIC, 4
