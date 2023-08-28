@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08.01"
 title: "Règlement d'application de la loi sur l'imposition des personnes physiques"
 lang: "fr"
-version: "2022-10-26"
-source: "https://www.lexfind.ch/tolv/222572/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231755/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31843"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personne
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 26 octobre 2022
+Dernières modifications au 29 août 2023
 
 Règlement d'application de la loi
 sur l'imposition des personnes
@@ -39,11 +39,13 @@ Imposition d'après la dépense (art. 14 LIPP)
 Art. 1(9)
 Art. 2
 Déductions dans le cadre du calcul de l'impôt visé à l’article 14, alinéa 6, LIPP(10)
-1 Le calcul de l’impôt visé à l’article 14, alinéa 6, LIPP permet de déduire :(10)
+1
+Le calcul de l’impôt visé à l’article 14, alinéa 6, LIPP permet de déduire :(10)
 a) les frais d’entretien des immeubles, conformément à l’article 34, lettre d, LIPP;
 b) les frais usuels d’administration des capitaux mobiliers (art. 34, lettre c, LIPP), pour autant que leur
 rendement soit imposé.
-2 D’autres déductions, notamment les intérêts passifs, les rentes et les charges durables, ne sont pas
+2
+D’autres déductions, notamment les intérêts passifs, les rentes et les charges durables, ne sont pas
 autorisées.
 Art. 3(10) Exclusion des déductions sociales
 Les déductions sociales visées aux articles 39 et 40 LIPP ne sont pas autorisées dans le cadre de l'imposition
@@ -52,9 +54,11 @@ Art. 4(10) Calcul du taux
 En dérogation à l’article 6, alinéa 1, LIPP, le revenu et la fortune du contribuable qui n’entrent pas dans le champ
 d’application de l’article 14, alinéa 6, LIPP ne sont pas pris en compte pour la fixation du taux.
 Art. 5(10) Imposition d'après l'article 14, alinéa 7, LIPP
-1 Dans le cadre de l’imposition d’après la dépense au sens de l’article 14, alinéa 7, LIPP (imposition modifiée
+1
+Dans le cadre de l’imposition d’après la dépense au sens de l’article 14, alinéa 7, LIPP (imposition modifiée
 d’après la dépense), seuls les frais visés à l’article 2, alinéa 1, du présent règlement sont déductibles.
-2 Le taux d’imposition applicable aux revenus au sens de l’article 14, alinéa 7, LIPP est fixé sur la base du
+2
+Le taux d’imposition applicable aux revenus au sens de l’article 14, alinéa 7, LIPP est fixé sur la base du
 revenu mondial conformément à l’article 6, alinéa 1, LIPP.
 Art. 6(10) Résultats de la taxation
 L'autorité de taxation notifie toujours le résultat de la taxation le plus élevé calculé conformément à l'article 14,
@@ -76,7 +80,8 @@ Source SILGENEVE PUBLIC, 1
 rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes physiques (RIPP)
 Art. 7
 Prélèvements de marchandises
-1 Les prélèvements de marchandises opérés par le contribuable dans sa propre exploitation doivent être
+1
+Les prélèvements de marchandises opérés par le contribuable dans sa propre exploitation doivent être
 comptés au montant qu’il aurait dû payer en dehors de son entreprise. Dans les branches suivantes, ils doivent
 être estimés en règle générale comme suit :
 a) boulangers et pâtissiers
@@ -321,10 +326,12 @@ en nature et les parts privées aux frais généraux doivent être estimés sép
 conformément aux articles 8, 9 et 10.
 2° Le prélèvement de tabacs n’est pas compris dans les taux; pour chaque fumeur, 1 500 à 2 200 francs
 par an sont généralement ajoutés.
-2 Pour l’application des taux mentionnés à l’alinéa 1, l’âge des enfants au début de chaque exercice est
+2
+Pour l’application des taux mentionnés à l’alinéa 1, l’âge des enfants au début de chaque exercice est
 déterminant. S’il y a plus de 3 enfants, il convient de déduire du total des taux pour enfants : 10% pour 4 enfants,
 20% pour 5 enfants, 30% pour 6 enfants ou plus.
-3 Pour les commerces non énumérés et dans lesquels des prélèvements en nature sont effectués, ces
+3
+Pour les commerces non énumérés et dans lesquels des prélèvements en nature sont effectués, ces
 prélèvements doivent être évalués selon les particularités de chaque cas.
 Art. 8
 Valeur locative du logement
@@ -393,7 +400,8 @@ Sous-section 2 Prélèvements en nature et parts privées aux frais généraux d
 d’entreprises agricoles et forestières
 Art. 12
 Prélèvements en nature
-1 Les montants indiqués ci-dessous représentent la valeur des denrées alimentaires de l’exploitant, de sa famille
+1
+Les montants indiqués ci-dessous représentent la valeur des denrées alimentaires de l’exploitant, de sa famille
 et des employés provenant de l’exploitation (auto-approvisionnement). Pour les employés de l’exploitation, leurs
 parts sont déduites au titre de salaire en nature, conformément à l’article 17.
 Adultes
@@ -445,9 +453,9 @@ jusqu’à 13 ans jusqu’à 18 ans
 
 180 fr.
 
-2 Pour
+2
 
-l’application des taux mentionnés à l’alinéa 1, l’âge des enfants au début de chaque exercice est
+Pour l’application des taux mentionnés à l’alinéa 1, l’âge des enfants au début de chaque exercice est
 déterminant. S’il y a plus de 3 enfants, il convient de déduire du total des taux pour enfants : 10% pour 4 enfants,
 20% pour 5 enfants, 30% pour 6 enfants ou plus.
 Art. 13
@@ -491,9 +499,14 @@ Part privée aux salaires du personnel de l’exploitation
 La part privée aux salaires du personnel de l’exploitation est déterminée conformément à l’article 10.
 Art. 16
 Salaires en nature (pension et logement) pour employés agricoles
-1 Les salaires en nature des employés agricoles sont estimés de la manière suivante :
+1
+Les salaires en nature des employés agricoles sont estimés de la manière suivante :
 a) pension
 Adultes
+
+Jour
+Mois
+An
 
 Déjeuner
 
@@ -502,10 +515,6 @@ Dîner
 Souper
 
 Pension complète
-
-Jour
-Mois
-An
 
 3,50 fr.
 105 fr.
@@ -523,39 +532,41 @@ An
 645 fr.
 7 740 fr.
 
-Adultes
-
 Logement
 
 Pension et logement
 
+b) logement
+Adultes
+
 Jour
-Mois
 
 11,50 fr.
-345 fr.
-
-b) logement
 
 33 fr.
-990 fr.
 Source SILGENEVE PUBLIC, 4
 
 rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes physiques (RIPP)
+Mois
 An
 
+345 fr.
 4 140 fr.
 
+990 fr.
 11 880 fr.
 
-2 Pour les enfants, ces montants sont pris en compte à raison de 25% jusqu’à 6 ans, 50% de 6 à 13 ans et 75%
+2
 
+Pour les enfants, ces montants sont pris en compte à raison de 25% jusqu’à 6 ans, 50% de 6 à 13 ans et 75%
 de 13 à 18 ans. Pour les familles comptant plus de 4 enfants, l’article 12, alinéa 2, est applicable.
-3 Lorsque l’employeur fournit également des vêtements, du linge de corps et des chaussures et qu’il se charge
+3
+Lorsque l’employeur fournit également des vêtements, du linge de corps et des chaussures et qu’il se charge
 du blanchissage et de l’entretien, il convient d’ajouter 80 francs par mois, respectivement 960 francs par an.
 Art. 17
 Déduction du salaire en nature chez l’employeur
-1 La déduction du salaire payé en nature par l'employeur se détermine de la manière suivante (prix de revient) :
+1
+La déduction du salaire payé en nature par l'employeur se détermine de la manière suivante (prix de revient) :
 En règle générale
 
 par jour
@@ -574,15 +585,16 @@ est ajoutée au revenu de l’exploitant
 570 fr.
 6 840 fr.
 
-2 Le
+2
 
-montant déboursé en faveur du bénéficiaire pour la remise de vêtements, du linge de corps et des
+Le montant déboursé en faveur du bénéficiaire pour la remise de vêtements, du linge de corps et des
 chaussures est déductible lorsqu’il est pris en considération dans le certificat de salaire.
 
 Sous-section 3 Estimation de la pension et du logement des salariés
 Art. 18
 Pension et logement des salariés
-1 La pension et le logement sont estimés en principe au montant que l'employé aurait dû payer ailleurs dans les
+1
+La pension et le logement sont estimés en principe au montant que l'employé aurait dû payer ailleurs dans les
 mêmes circonstances (valeur marchande), conformément aux tableaux ci-après, par personne :
 
 Déjeuner
@@ -667,9 +679,11 @@ fr.
 45
 540
 5
-150 1 800
+150
+1 800
 4
-120 1 440
+120
+1 440
 
 plus de 13 ans
 jusqu’à 18 ans
@@ -719,10 +733,12 @@ fr.
 
 180
 
-2 Lorsque l’employeur fournit également des vêtements, du linge de corps et des chaussures et qu’il se charge
+2
 
+Lorsque l’employeur fournit également des vêtements, du linge de corps et des chaussures et qu’il se charge
 du blanchissage et de l'entretien, il convient d’ajouter 80 francs par mois, respectivement 960 francs par an.
-3 Lorsque l’employeur ne met pas seulement une chambre à disposition, mais un appartement, est ajouté au
+3
+Lorsque l’employeur ne met pas seulement une chambre à disposition, mais un appartement, est ajouté au
 revenu imposable, en lieu et place des forfaits susmentionnés, le montant du loyer correspondant au prix local,
 respectivement le montant dont le loyer a été réduit par rapport aux loyers demandés usuellement dans la
 Source SILGENEVE PUBLIC, 5
@@ -735,20 +751,25 @@ b) 60 francs par mois/720 francs par an pour le chauffage et l’éclairage;
 c) 10 francs par mois/120 francs par an pour le nettoyage des habits et de l’appartement.
 Pour les enfants, sont pris en considération la moitié des taux déterminés pour les adultes, sans tenir compte
 de leur âge.
-4 Le taux relatif au logement (chambre) tient compte d’une éventuelle occupation cumulative de la chambre.
-5 Pour les directeurs et gérants d’hôtel ou de restaurant ainsi que leurs proches, les taux prévus pour les
+4
+Le taux relatif au logement (chambre) tient compte d’une éventuelle occupation cumulative de la chambre.
+5
+Pour les directeurs et gérants d’hôtel ou de restaurant ainsi que leurs proches, les taux prévus pour les
 restaurateurs et hôteliers à l’article 7, alinéa 1, lettre e, sont applicables.
-6 Pour la fixation des taux susmentionnés, l’âge des enfants au début de chaque année de calcul est
+6
+Pour la fixation des taux susmentionnés, l’âge des enfants au début de chaque année de calcul est
 déterminant. S’il y a plus de 3 enfants, il convient de déduire du total des taux pour enfants : 10% pour 4 enfants,
 20% pour 5 enfants, 30% pour 6 enfants ou plus.
 
 Sous-section 4 Dispositions générales
 Art. 19
 Montants forfaitaires
-1 Les montants forfaitaires indiqués dans la présente section sont des taux moyens, dont l’administration fiscale
+1
+Les montants forfaitaires indiqués dans la présente section sont des taux moyens, dont l’administration fiscale
 peut s’écarter dans des cas réellement spéciaux.
 Indexation
-2 Ces montants sont indexés dans la même mesure que les montants prévus par les notices de l’administration
+2
+Ces montants sont indexés dans la même mesure que les montants prévus par les notices de l’administration
 fédérale des contributions relatives à l’estimation des revenus en nature.
 
 Section 2
@@ -758,12 +779,14 @@ Détermination du revenu net
 Sous-section 1 Déduction des frais relatifs aux immeubles privés (art. 34, lettre d, LIPP)
 Art. 20
 Déduction forfaitaire
-1 Au lieu du montant effectif des frais et primes ainsi que des investissements destinés à économiser l’énergie
+1
+Au lieu du montant effectif des frais et primes ainsi que des investissements destinés à économiser l’énergie
 et à ménager l’environnement, qui sont assimilés aux frais d’entretien, le contribuable peut, pour son propre
 logement, faire valoir une déduction forfaitaire.
-2 Cette déduction forfaitaire, calculée sur la valeur locative selon l’article 24, alinéa 2, LIPP, est la suivante :
+2
+Cette déduction forfaitaire, calculée sur la valeur locative selon l’article 24, alinéa 2, LIPP, est la suivante :
 a) 10%, si l’âge du bâtiment au début de la période fiscale est inférieur ou égal à 10 ans;
-b) 20%, si l’âge du bâtiment au début de la période fiscale est supérieur à 10 ans. (1)
+b) 20%, si l’âge du bâtiment au début de la période fiscale est supérieur à 10 ans.(1)
 Art. 21
 Liberté de choisir du contribuable
 Le contribuable peut choisir entre la déduction des frais effectifs et la déduction forfaitaire lors de chaque période
@@ -772,32 +795,41 @@ fiscale et pour chaque immeuble qu’il occupe à titre privé.
 Sous-section 2 Déduction des dons (art. 37 LIPP)
 Art. 22
 Justification des dons
-1 Le contribuable qui prétend à la déduction de dons au sens de l’article 37 LIPP doit joindre à sa déclaration
+1
+Le contribuable qui prétend à la déduction de dons au sens de l’article 37 LIPP doit joindre à sa déclaration
 d’impôts une liste des dons effectués au cours de la période fiscale avec l’indication de leur nature, de leur
 montant ou de leur valeur et de l’identité de l’institution bénéficiaire.
-2 Le contribuable doit en outre joindre une quittance des dons dont le montant ou la valeur sont égaux ou
+2
+Le contribuable doit en outre joindre une quittance des dons dont le montant ou la valeur sont égaux ou
 supérieurs à 300 francs.
-3 La quittance des dons en espèces est libellée comme suit :
+3
+La quittance des dons en espèces est libellée comme suit :
 « L’institution ... certifie que M., Mme ... lui a versé la somme de ... francs, à titre de versement bénévole.
 Ce don est acquis à l’institution à titre définitif et ne sera en aucun cas restitué au donateur sous quelque
 forme que ce soit; en particulier, celui-ci ne reçoit aucune contre-prestation de la part de l’institution. »
-4 La quittance des dons sous forme d’autres valeurs patrimoniales est libellée comme suit :
+4
+La quittance des dons sous forme d’autres valeurs patrimoniales est libellée comme suit :
 « L’institution ... certifie que M., Mme ... lui a fait don de ... (préciser la nature), d’une valeur estimée par
 l’institution à ... francs. Ce don est acquis à l’institution à titre définitif et ne sera en aucun cas restitué au
 donateur sous quelque forme que ce soit; en particulier, celui-ci ne reçoit aucune contre-prestation de la
 part de l’institution. »
-5 La preuve des dons dont le montant ou la valeur sont inférieurs à 300 francs, ainsi que celle de l’exonération
+5
+La preuve des dons dont le montant ou la valeur sont inférieurs à 300 francs, ainsi que celle de l’exonération
 de l’institution bénéficiaire en raison de ses buts de service public ou d’utilité publique, peuvent être exigées du
 contribuable.
-6 S’agissant des dons sous forme d’autres valeurs patrimoniales, l’administration peut demander au
-contribuable de démontrer la valeur de la libéralité à la déduction de laquelle il prétend (valeur vénale).
+
 Source SILGENEVE PUBLIC, 6
 
 rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes physiques (RIPP)
-7 La cotisation statutaire n’est pas un don.
-8 Des formulaires de quittances de dons peuvent être obtenus auprès du département des finances et des
+6
 
-ressources humaines(13).
+S’agissant des dons sous forme d’autres valeurs patrimoniales, l’administration peut demander au
+contribuable de démontrer la valeur de la libéralité à la déduction de laquelle il prétend (valeur vénale).
+7
+La cotisation statutaire n’est pas un don.
+8
+Des formulaires de quittances de dons peuvent être obtenus auprès du département des finances, des
+ressources humaines et des affaires extérieures(20).
 Art. 23(17) Contribution religieuse volontaire
 La contribution religieuse volontaire versée en vertu de l'article 5 de la loi sur la laïcité de l'Etat, du 26 avril 2018,
 est déductible lorsque les conditions prévues à l'article 37, alinéa 1, première phrase, de la loi sur l'imposition
@@ -810,10 +842,12 @@ Déduction pour charges de famille
 
 Art. 24
 Détermination des charges de famille
-1 Le revenu au sens de l’article 39, alinéa 2, lettres b et c, LIPP s’entend de l’ensemble des revenus bruts,
+1
+Le revenu au sens de l’article 39, alinéa 2, lettres b et c, LIPP s’entend de l’ensemble des revenus bruts,
 prestations et avantages, qu’ils soient uniques ou périodiques, en espèces ou en nature, exonérés ou non, et
 quelle qu’en soit l’origine, dont bénéficie la personne considérée.
-2 Il comprend notamment le revenu découlant d’une activité lucrative, les prestations d’assurances sociales, les
+2
+Il comprend notamment le revenu découlant d’une activité lucrative, les prestations d’assurances sociales, les
 allocations d’études, les subsides, les prestations d’assistance, ainsi que le rendement de la fortune mobilière
 et immobilière.
 
@@ -823,19 +857,22 @@ Impôt sur la fortune
 
 Art. 25
 
-Taux de capitalisation servant à l'estimation des immeubles locatifs (art. 50, lettre a, LIPP) (2)
+Taux de capitalisation servant à l'estimation des immeubles locatifs (art. 50, lettre a, LIPP)(2)
 Principes(2)
-1 Les taux de capitalisation servant à calculer la valeur fiscale des immeubles locatifs, conformément à l’article
-50, lettre a, LIPP, sont fixés sur la base des transactions constatées sur le marché immobilier entre le 1 er janvier
+1
+Les taux de capitalisation servant à calculer la valeur fiscale des immeubles locatifs, conformément à l’article
+50, lettre a, LIPP, sont fixés sur la base des transactions constatées sur le marché immobilier entre le 1er janvier
 de l’année précédant l’année fiscale et le 30 juin de l’année fiscale. Une période d'observation plus longue peut
 être prise en considération notamment lorsque le nombre de transactions constatées durant la période est très
 faible ou que certaines d'entre elles présentent un caractère exceptionnel.(4)
-2 Demeure réservée la catégorie des immeubles HBM, HLM, HCM et HM, soumis au régime institué par la loi
+2
+Demeure réservée la catégorie des immeubles HBM, HLM, HCM et HM, soumis au régime institué par la loi
 générale sur le logement et la protection des locataires, du 4 décembre 1977, pour lesquels le taux de
 capitalisation est fondé sur le taux de rendement moyen admis, durant l’année fiscale, par l’office cantonal du
 logement et de la planification foncière.(6)
 Année fiscale 2022
-3 Pour l'année fiscale 2022, les taux de capitalisation des immeubles locatifs sont les suivants :
+3
+Pour l'année fiscale 2022, les taux de capitalisation des immeubles locatifs sont les suivants :
 a) 3,35% pour les immeubles de logements;
 b) 5,35% pour les immeubles HBM, HLM, HCM et HM;
 c) 3,36% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du
@@ -844,11 +881,12 @@ d) 3,60% pour les immeubles commerciaux et autres immeubles locatifs situés dan
 sol 2;
 e) 5,16% pour les immeubles commerciaux et autres immeubles locatifs situés dans les autres zones.(19)
 Commission d'experts
-4 La commission d'experts visée à l'article 50, lettre a, LIPP est composée de 8 membres désignés par le
+4
+La commission d'experts visée à l'article 50, lettre a, LIPP est composée de 8 membres désignés par le
 Conseil d'Etat. Elle comprend :
 a) 4 représentants de l'administration fiscale;
 b) 4 personnes spécialement qualifiées en matière de propriétés immobilières et désignées par le
-département des finances et des ressources humaines (13).
+département des finances, des ressources humaines et des affaires extérieures(20).
 
 Chapitre IV
 
@@ -863,11 +901,11 @@ b) le règlement d’application de la loi sur l’imposition des personnes phys
 Assujettissement à l’impôt, du 7 novembre 2001;
 c) le règlement d’application de la loi sur l’imposition des personnes physiques – Impôt sur le revenu (revenu
 imposable), du 14 novembre 2001;
-d) le règlement d’application de la loi sur l’imposition des personnes physiques – Impôt sur la fortune, du 19
-décembre 2001;
 Source SILGENEVE PUBLIC, 7
 
 rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes physiques (RIPP)
+d) le règlement d’application de la loi sur l’imposition des personnes physiques – Impôt sur la fortune, du 19
+décembre 2001;
 e) le règlement d’application de la loi sur l’imposition des personnes physiques – Détermination du revenu
 net – Calcul de l’impôt et rabais d’impôt – Compensation des effets de la progression à froid, du
 19 décembre 2001;
@@ -881,7 +919,7 @@ Art. 28 (9)
 
 Dispositions transitoires
 Modifications du 16 décembre 2015
-Pour les personnes physiques qui sont imposées d'après la dépense le 1 er janvier 2016, le chapitre I du présent
+Pour les personnes physiques qui sont imposées d'après la dépense le 1er janvier 2016, le chapitre I du présent
 règlement, dans sa teneur au 31 décembre 2015, est applicable jusqu'à l'année fiscale 2020.
 
 RSG
@@ -918,6 +956,8 @@ a. : 2°cons.
 17. n. : 26/g; n.t. : 23
 18. n.t. : 25/3
 19. n.t. : 25/3
+20. n.t. : rectification selon 7C/1, B 2 05
+(22/8, 25/4b)
 
 Date
 d'adoption
@@ -967,6 +1007,7 @@ vigueur
 09.12.2020
 20.10.2021
 19.10.2022
+29.08.2023
 
 07.11.2018
 13.11.2019
@@ -974,5 +1015,6 @@ vigueur
 01.01.2021
 27.10.2021
 26.10.2022
+29.08.2023
 
 Source SILGENEVE PUBLIC, 8
