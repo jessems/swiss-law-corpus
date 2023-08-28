@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 lang: "fr"
-version: "2022-11-01"
-source: "https://www.lexfind.ch/tolv/222665/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231692/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30988"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er novembre 2022
+Dernières modifications au 29 août 2023
 
 Loi générale sur les contributions
 publiques
@@ -89,7 +89,7 @@ Chapitre II
 
 (188)
 
-[Art. 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75] (188)
+[Art. 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75](188)
 
 Chapitre III
 
@@ -97,45 +97,55 @@ Impôt immobilier complémentaire
 
 Art. 76
 Généralités
-1 Il est perçu un impôt annuel de 1‰ sur la valeur de tous les immeubles situés dans le canton, à l'exception :
+1
+Il est perçu un impôt annuel de 1‰ sur la valeur de tous les immeubles situés dans le canton, à l'exception :
 a) des immeubles propriété du canton, des communes et de leurs établissements; toutefois, les communes
 et les fondations de droit public doivent l'impôt sur les immeubles locatifs ou loués qu'elles possèdent;
 b) des immeubles des personnes morales exonérées selon l'article 9, alinéa 1, lettres f et g, de la loi sur
 l'imposition des personnes morales, du 23 septembre 1994, qui sont directement affectés à leur but de
 service public, d'utilité publique ou cultuel.(224)
-2 Cet impôt est perçu sur la valeur des immeubles, telle qu'elle résulte des estimations faites conformément à
+2
+Cet impôt est perçu sur la valeur des immeubles, telle qu'elle résulte des estimations faites conformément à
 l'article 50 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, sans la diminution fixée à
 la lettre e de cet article et sans défalcation d'aucune dette.(231)
-3 L’impôt est réduit à ½‰ pour les propriétés exclusivement agricoles appartenant à un propriétaire dont la
+3
+L’impôt est réduit à ½‰ pour les propriétés exclusivement agricoles appartenant à un propriétaire dont la
 fortune immobilière ne dépasse pas 25 000 francs.
-4 Il est également réduit à ½‰ pour les terrains improductifs dont le maintien constitue un élément de prospérité
+4
+Il est également réduit à ½‰ pour les terrains improductifs dont le maintien constitue un élément de prospérité
 pour le canton ou peut être considéré d’intérêt général.
 Débiteur de l’impôt
-5 L'impôt est dû par la personne inscrite comme propriétaire ou usufruitier à l’office du registre foncier (251) à la
+5
+L'impôt est dû par la personne inscrite comme propriétaire ou usufruitier à l’office du registre foncier (251) à la
 date du 31 décembre de la période fiscale. Sont réservés les cas prévus par l'article 656, alinéa 2, du code civil
 suisse.(225)
 Valeur déterminante
-6 L’impôt est calculé au 31 décembre de la période fiscale sur la valeur des immeubles à cette date. (203)
-7 Pour les immeubles locatifs, en l’absence d’un état locatif annuel produit au 31 décembre de la période fiscale,
+6
+L’impôt est calculé au 31 décembre de la période fiscale sur la valeur des immeubles à cette date.(203)
+7
+Pour les immeubles locatifs, en l’absence d’un état locatif annuel produit au 31 décembre de la période fiscale,
 le dernier état locatif annuel connu sera retenu.(203)
 Art. 77
 Immeubles appartenant à des personnes morales
-1 Pour les immeubles appartenant à des personnes morales ayant leur siège dans le canton ou hors du canton,
+1
+Pour les immeubles appartenant à des personnes morales ayant leur siège dans le canton ou hors du canton,
 à l’exception des terrains complètement improductifs et des immeubles qui servent directement à l’industrie, au
 commerce ou à l’exploitation de la personne morale qui les possède, le taux de l’impôt complémentaire est
 porté à :
 a) 1½‰ pour les personnes morales qui ne poursuivent pas un but lucratif;
 b) 2‰ pour les sociétés exclusivement immobilières;
 c) 2‰ pour les personnes morales qui poursuivent un but lucratif.
-2 Si une partie seulement d’un immeuble est utilisée par la personne morale pour son exploitation, le taux de
+2
+Si une partie seulement d’un immeuble est utilisée par la personne morale pour son exploitation, le taux de
 1‰ est appliqué sur une somme égale à la capitalisation au taux de 5% du loyer des locaux utilisés par le
 propriétaire, évalué par comparaison avec des locaux analogues; le taux de 1½‰ ou de 2‰ est appliqué au
 surplus de la valeur de l’immeuble.
 Source SILGENEVE PUBLIC, 2
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-3 Pour les immeubles situés dans le canton appartenant à des contribuables domiciliés ou établis dans un autre
+3
 
+Pour les immeubles situés dans le canton appartenant à des contribuables domiciliés ou établis dans un autre
 canton, cet impôt n’est perçu que dans la mesure où il n’en résulte pas une double imposition contraire au droit
 fédéral.
 Art. 78(232) Exonération
@@ -155,78 +165,97 @@ Titre II
 Impôt sur les bénéfices et gains immobiliers
 
 Art. 80(187) Objet
-1 L’impôt sur les bénéfices et gains immobiliers a pour objet le bénéfice net provenant de l’aliénation
+1
+L’impôt sur les bénéfices et gains immobiliers a pour objet le bénéfice net provenant de l’aliénation
 d’immeubles ou de parts d’immeubles sis dans le canton, ainsi que certains gains que ces immeubles procurent
 sans aliénation.
-2 Sont assimilées à des immeubles les actions ou parts de sociétés immobilières au sens de l’article 30, alinéa
+2
+Sont assimilées à des immeubles les actions ou parts de sociétés immobilières au sens de l’article 30, alinéa
 3, de la loi sur l’imposition des personnes morales, du 23 septembre 1994.
-3 L’impôt est dû par l’aliénateur ou le bénéficiaire du gain même s’il est domicilié hors du canton. Les époux
+3
+L’impôt est dû par l’aliénateur ou le bénéficiaire du gain même s’il est domicilié hors du canton. Les époux
 vivant en ménage commun sont considérés comme contribuables distincts. Le conjoint aliénateur ou
 bénéficiaire du gain est seul responsable du paiement de l’impôt dû.
-4 Est considéré comme aliénation tout acte qui confère à un acquéreur la propriété ou la réelle disposition
+4
+Est considéré comme aliénation tout acte qui confère à un acquéreur la propriété ou la réelle disposition
 économique d’un immeuble, soit notamment la vente, l’échange, le partage, l’expropriation et l’apport dans une
 société.
-5 Le transfert d’un immeuble ou part d’immeuble de la fortune privée dans la fortune commerciale ou de la
+5
+Le transfert d’un immeuble ou part d’immeuble de la fortune privée dans la fortune commerciale ou de la
 fortune commerciale dans la fortune privée est assimilé à une aliénation.
 Art. 80A(231) Partenaires enregistrés
 Dans le présent titre, les partenaires enregistrés ont le même statut que des époux. Ce principe vaut également
 pour la liquidation des biens découlant de la suspension de la vie commune ou de la dissolution du partenariat.
 Art. 81(187) Exemption
 Imposition prorogée
-1 L’imposition est prorogée en cas d’aliénation en raison :
+1
+L’imposition est prorogée en cas d’aliénation en raison :
 a) d’actes juridiques entre époux;
 b) d’avancement d’hoirie ou de donation;
 c) d’échange;
 d) de remembrement effectué en vue d’un remaniement parcellaire, de l’établissement d’un plan de quartier,
 de rectification de limites ou d’arrondissement d’une aire agricole.
-2 Lors d’un partage ou d’un échange, l’impôt est perçu immédiatement sur la soulte reçue pour la part qui
+2
+Lors d’un partage ou d’un échange, l’impôt est perçu immédiatement sur la soulte reçue pour la part qui
 représente une plus-value de l’immeuble aliéné.
 Exonérations
-3 L’impôt n’est pas perçu :
+3
+L’impôt n’est pas perçu :
 a) en cas de vente forcée, lorsque les créanciers saisissants, gagistes ou admis définitivement à l’état de
 collocation ne sont pas entièrement désintéressés;
 b) en cas de revente d’un immeuble que le créancier ou la caution d’une créance hypothécaire avait dû
 acquérir dans une vente forcée pour se couvrir de sa créance si elle n’est pas entièrement éteinte par le
 prix de vente;
 c) en cas de succession ou de partage successoral.
-4 L’alinéa 3, lettre a, de la présente disposition ne s’applique pas lors de l’aliénation d’un immeuble intervenant
-dans le cadre d’une poursuite en réalisation de gage intentée contre une personne morale. (199)
+4
+L’alinéa 3, lettre a, de la présente disposition ne s’applique pas lors de l’aliénation d’un immeuble intervenant
+dans le cadre d’une poursuite en réalisation de gage intentée contre une personne morale.(199)
 Art. 82(187) Calcul du bénéfice
-1 Le bénéfice ou gain imposable est constitué par la différence entre la valeur d’aliénation et la valeur
+1
+Le bénéfice ou gain imposable est constitué par la différence entre la valeur d’aliénation et la valeur
 d’acquisition.
 Valeur d’acquisition
 Source SILGENEVE PUBLIC, 3
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-2 La valeur d’acquisition est égale au prix payé pour l’acquisition du bien, augmentée des impenses, ou, à défaut
+2
 
+La valeur d’acquisition est égale au prix payé pour l’acquisition du bien, augmentée des impenses, ou, à défaut
 de prix, à sa valeur vénale.
-3 Lors de l’aliénation d’un immeuble acquis par un transfert justifiant la prorogation de l’imposition, le prix
+3
+Lors de l’aliénation d’un immeuble acquis par un transfert justifiant la prorogation de l’imposition, le prix
 d’acquisition est celui de la dernière aliénation soumise à l’impôt qui est aussi déterminante pour fixer la durée
 de possession.
-4 Lorsque le bien a été acquis par dévolution pour cause de mort ou à la suite d’une déclaration d’absence, la
-valeur d’acquisition est égale à la valeur fixée par le département des finances et des ressources humaines (249)
-(ci-après : département) pour la perception des droits de succession ou d’enregistrement, augmentée du
-montant desdits droits.
-5 Lorsque l'acquisition est intervenue plus de 10 ans avant l'aliénation, le contribuable peut demander que soit
+4
+Lorsque le bien a été acquis par dévolution pour cause de mort ou à la suite d’une déclaration d’absence, la
+valeur d’acquisition est égale à la valeur fixée par le département des finances, des ressources humaines et
+des affaires extérieures(257) (ci-après : département) pour la perception des droits de succession ou
+d’enregistrement, augmentée du montant desdits droits.
+5
+Lorsque l'acquisition est intervenue plus de 10 ans avant l'aliénation, le contribuable peut demander que soit
 considérée comme valeur d'acquisition la valeur fiscale 5 ans avant l'aliénation s'il s'agit d'un immeuble locatif
 au sens de l'article 50, lettre a, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, et la
-valeur fiscale 10 ans avant l'aliénation majorée de 30% s'il s'agit d'un autre immeuble. (231)
+valeur fiscale 10 ans avant l'aliénation majorée de 30% s'il s'agit d'un autre immeuble.(231)
 Valeur d’aliénation
-6 La valeur d’aliénation est égale au prix de vente diminué des impenses que l’aliénateur a supportées à cette
+6
+La valeur d’aliénation est égale au prix de vente diminué des impenses que l’aliénateur a supportées à cette
 occasion.
-7 Le prix de vente comprend l’ensemble des prestations de tout genre auxquelles l’acquéreur s’oblige à l’égard
+7
+Le prix de vente comprend l’ensemble des prestations de tout genre auxquelles l’acquéreur s’oblige à l’égard
 de l’aliénateur.
 Impenses
-8 Sont considérés comme impenses les frais liés à l’acquisition ou à l’aliénation de l’immeuble et les dépenses
+8
+Sont considérés comme impenses les frais liés à l’acquisition ou à l’aliénation de l’immeuble et les dépenses
 qui en ont augmenté la valeur.
 Immeuble figurant dans les comptes
-9 Lorsque l’immeuble appartient à une personne morale ou à une personne physique astreinte à tenir des livres
+9
+Lorsque l’immeuble appartient à une personne morale ou à une personne physique astreinte à tenir des livres
 dans les comptes de laquelle il figure, le bénéfice ou gain imposable correspond à la différence entre la valeur
 d’aliénation et le montant pour lequel l’immeuble figure dans les comptes. Les alinéas 2 à 5 et 8 de la présente
 disposition ne s’appliquent pas.(199)
 Art. 83(187) Autres gains
-1 Sont également soumises à l’impôt les prestations de tout genre que reçoit, avant ou après l’aliénation, le
+1
+Sont également soumises à l’impôt les prestations de tout genre que reçoit, avant ou après l’aliénation, le
 propriétaire d’un bien ou actif immobilier ou le titulaire d’un droit immobilier réel ou personnel, soit notamment :
 a) le produit de la cession du droit d’acquérir un immeuble, de droit d’emption et de préemption et la
 substitution dans le bénéfice d’une promesse de vente;
@@ -236,11 +265,13 @@ droit public, atteignent de façon essentielle et durable l’exploitation ou la
 c) les dédits et peines conventionnels résultant de l’inexécution d’un contrat relatif à l’immeuble;
 d) les indemnités de tout genre, quelle que soit leur appellation, liées à l’aliénation du bien ou actif immobilier
 ou à une des transactions prévues à cet article.
-2 Lorsqu’une de ces prestations est liée à l’aliénation d’un immeuble, elle fait partie de la valeur d’aliénation
+2
+Lorsqu’une de ces prestations est liée à l’aliénation d’un immeuble, elle fait partie de la valeur d’aliénation
 selon l’article 82; dans les autres cas, elle est soumise à l’impôt au moment où elle est acquise, sous déduction
 éventuelle des seuls frais s’y rapportant directement.
 Art. 84(187) Taux de l’impôt
-1 L’impôt est perçu de l’aliénateur ou du bénéficiaire du gain sur le montant global du bénéfice ou du gain nets
+1
+L’impôt est perçu de l’aliénateur ou du bénéficiaire du gain sur le montant global du bénéfice ou du gain nets
 aux taux suivants :
 a) 50% lorsqu’il a été propriétaire des biens ou actifs immobiliers, ou titulaire des droits immobiliers (réels ou
 personnels) pendant moins de 2 ans;
@@ -250,12 +281,14 @@ d) 20% lorsqu’il l’a été pendant 6 ans au moins, mais moins de 8 ans;
 e) 15% lorsqu’il l’a été pendant 8 ans au moins, mais moins de 10 ans;
 f) 10% lorsqu’il l’a été pendant 10 ans au moins, mais moins de 25 ans;
 g) 0% lorsqu’il l’a été pendant 25 ans et plus.
-2 Lorsque, postérieurement à l’acquisition d’un immeuble, des travaux lui ont apporté une plus-value d’une
+2
+Lorsque, postérieurement à l’acquisition d’un immeuble, des travaux lui ont apporté une plus-value d’une
 certaine importance, le gain est déterminé et imposé séparément pour les divers éléments selon la durée de
 propriété de chacun d’eux; si la répartition du bénéfice entre les divers éléments ne peut être déterminée, elle
 est fixée par estimation.
 Art. 85(187) Remploi
-1 L’impôt est remboursé en cas de remploi du bénéfice résultant de l’aliénation :
+1
+L’impôt est remboursé en cas de remploi du bénéfice résultant de l’aliénation :
 Source SILGENEVE PUBLIC, 4
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
@@ -264,52 +297,66 @@ b) d’une propriété exclusivement agricole exploitée par le propriétaire qu
 en ligne directe de sa famille;
 c) de tout autre immeuble cédé à l’Etat, à une commune genevoise ou à une corporation de droit public
 genevois pour cause d’utilité publique ou d’intérêt général.
-2 Il y a remploi au sens de l’alinéa précédent lorsque l’aliénateur utilise le produit de l’aliénation pour acquérir,
+2
+Il y a remploi au sens de l’alinéa précédent lorsque l’aliénateur utilise le produit de l’aliénation pour acquérir,
 construire ou transformer un immeuble de même nature, pourvu qu’il ne s’écoule pas plus de 5 ans entre les
 deux opérations.
-3 N’est remboursé que l’impôt relatif au bénéfice qui a été effectivement investi, en plus du montant de la valeur
+3
+N’est remboursé que l’impôt relatif au bénéfice qui a été effectivement investi, en plus du montant de la valeur
 d’acquisition du bien aliéné.
-4 L’impôt remboursé est exigible lors de l’aliénation de l’immeuble de remplacement; les aliénations dont
+4
+L’impôt remboursé est exigible lors de l’aliénation de l’immeuble de remplacement; les aliénations dont
 l’imposition est prorogée n’entrent pas en ligne de compte, mais l’acquéreur reprend l’obligation de l’aliénateur
 dans les cas de l’article 81, alinéa 1, lettres a et b.
-5 La prescription et la péremption ne commencent à courir qu’au moment de l’aliénation donnant lieu à la
+5
+La prescription et la péremption ne commencent à courir qu’au moment de l’aliénation donnant lieu à la
 perception de l’impôt.
 Art. 86(187) Déclaration
 Toute aliénation ou prestation doit être déclarée au département par l’aliénateur ou le bénéficiaire du gain, dans
 un délai de 30 jours à compter de la date de l’opération, sur la formule établie par le département, en y joignant
 les pièces justificatives.
 Art. 86A(187) Consignation et sûretés
-1 Lors de la passation d’un acte translatif de la propriété d’un immeuble ou de tout autre droit immobilier réel ou
+1
+Lors de la passation d’un acte translatif de la propriété d’un immeuble ou de tout autre droit immobilier réel ou
 personnel, l’aliénateur est tenu de consigner entre les mains du notaire qui instrumente ou du préposé à l’office
-cantonal des poursuites(251) ou du préposé à l’office cantonal des faillites (251) la partie du bénéfice résultant de
+cantonal des poursuites(251) ou du préposé à l’office cantonal des faillites(251) la partie du bénéfice résultant de
 l’opération correspondant en pour-cent au taux de l’impôt mentionné à l’article 84 de la présente loi, ou des
 sûretés équivalentes.(225)
-2 Sauf accord du département, le notaire doit refuser d’instrumenter tant que la consignation n’a pas été
+2
+Sauf accord du département, le notaire doit refuser d’instrumenter tant que la consignation n’a pas été
 effectuée. Les fonds destinés à la part de l’impôt sont consignés chez le notaire, sans intérêts.
-3 En cas de doute sur la somme à consigner, le département fixe cette somme dans les huit jours à compter de
+3
+En cas de doute sur la somme à consigner, le département fixe cette somme dans les huit jours à compter de
 la réception de la requête de l’aliénateur.
-4 Lorsque le bénéfice résultant de l’opération est soumis à un impôt annuel entier sur le revenu des personnes
+4
+Lorsque le bénéfice résultant de l’opération est soumis à un impôt annuel entier sur le revenu des personnes
 physiques ou le bénéfice des personnes morales, la somme à consigner correspond au montant du bénéfice
 résultant de l’opération multiplié par le taux maximum de l’impôt sur le revenu ou le bénéfice, compte tenu des
 centimes additionnels cantonaux et communaux. L’aliénateur peut être dispensé de la consignation moyennant
-remise d’une garantie bancaire dont les termes et conditions sont fixés par le département. (225)
+remise d’une garantie bancaire dont les termes et conditions sont fixés par le département.(225)
 Art. 86B(187) Provision
-1 Le bénéfice réalisé par le promoteur d’une opération immobilière soumise à la loi générale sur le logement et
+1
+Le bénéfice réalisé par le promoteur d’une opération immobilière soumise à la loi générale sur le logement et
 la protection des locataires, du 4 décembre 1977, peut être affecté à la constitution d’une provision.
-2 Cette provision doit être utilisée dans un délai de cinq ans pour une nouvelle opération de construction, de
+2
+Cette provision doit être utilisée dans un délai de cinq ans pour une nouvelle opération de construction, de
 transformation et de rénovation d’un immeuble soumise à la loi générale sur le logement et la protection des
 locataires.
-3 Le montant du bénéfice réinvesti ne peut dépasser :
+3
+Le montant du bénéfice réinvesti ne peut dépasser :
 a) la différence entre le prix du nouvel immeuble construit et le prix de revient de l’immeuble aliéné;
 b) le coût de la transformation;
 c) le coût de la rénovation.
-4 Si la provision n’est pas utilisée ou n’est que partiellement utilisée dans un délai de cinq ans, elle doit être
+4
+Si la provision n’est pas utilisée ou n’est que partiellement utilisée dans un délai de cinq ans, elle doit être
 dissoute et portée au crédit du compte de résultat.
 Art. 87(221) Perception
 Il n'est pas perçu de centimes additionnels.
 [Art. 88, 89, 90, 91](207)
 
 Titre III
+
+(248)
 
 Droits de succession et d’enregistrement
 
@@ -320,9 +367,6 @@ Droits de succession et d’enregistrement
 Section 1
 
 Fixation des droits
-
-(248)
-
 Source SILGENEVE PUBLIC, 5
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
@@ -418,11 +462,13 @@ Réserve d’usufruit
 La réserve de l’usufruit faite au profit du vendeur ou du donateur ne donne lieu à aucune diminution de droits
 sur la transmission.
 Art. 100 Expertise
-1 Si le capital, la valeur ou le prix énoncé dans un acte soumis au droit proportionnel ou dans une déclaration
+1
+Si le capital, la valeur ou le prix énoncé dans un acte soumis au droit proportionnel ou dans une déclaration
 de succession paraît inférieur au prix réel ou à la valeur vénale, le directeur de l’enregistrement fait nommer un
 ou trois experts, sur requête adressée en forme de lettre officielle au président du Tribunal de première instance
 et cela dans un délai d’un an à partir du jour de l’enregistrement de l’acte ou de la déclaration de succession.
-2 Le président du tribunal convoque les parties sans frais, par simple lettre missive, aux fins de nomination des
+2
+Le président du tribunal convoque les parties sans frais, par simple lettre missive, aux fins de nomination des
 experts. Ceux-ci ne procèdent que parties entendues ou dûment appelées. Si le contribuable conteste le résultat
 de cette expertise, l’affaire est portée devant le tribunal. Dans tous les cas, les dépens et les frais d’expertise
 sont à la charge du contribuable si l’expertise donne un résultat d’un quart supérieur au prix indiqué dans l’acte
@@ -433,35 +479,44 @@ Art. 101 Objet de l’impôt
 Toute transmission de biens résultant d’un décès, à quelque titre qu’elle ait lieu, donne ouverture à un droit de
 mutation, d’après les règles qui suivent.
 Art. 102 Successions ouvertes dans le canton
-1 Le droit est dû, pour les successions ouvertes dans le canton, sur tous les biens qui en dépendent, quelle que
+1
+Le droit est dû, pour les successions ouvertes dans le canton, sur tous les biens qui en dépendent, quelle que
 soit leur nature et dans quelque lieu qu’ils soient situés, à l’exception des immeubles situés dans un autre
 canton.
-2 Pour les immeubles situés à l’étranger, les droits ne sont perçus que sous déduction de ceux qui ont été payés
+2
+Pour les immeubles situés à l’étranger, les droits ne sont perçus que sous déduction de ceux qui ont été payés
 dans le pays où ils sont situés.
 Art. 103 Successions ouvertes hors du canton
 Pour les successions ouvertes hors du canton, le droit est dû sur les immeubles situés dans le canton, ainsi
 que sur les meubles meublants, collections et objets d’art de toute nature qui se trouvent dans le canton, pour
 autant qu’il n’en résulte pas une double imposition contraire au droit fédéral.
 Art. 104 Assurances et rentes viagères
-1 Les bénéficiaires à titre gratuit de sommes, rentes ou émoluments dus par l’assureur en raison du décès de
+1
+Les bénéficiaires à titre gratuit de sommes, rentes ou émoluments dus par l’assureur en raison du décès de
 l’assuré, sont soumis aux droits de mutation conformément à l’article 107, sous réserve des droits de
 communauté, s’il en existe une.
-2 Lorsqu’un contrat de rente viagère a été conclu sur plusieurs têtes, lors du décès de l’un des rentiers, le ou
+2
+Lorsqu’un contrat de rente viagère a été conclu sur plusieurs têtes, lors du décès de l’un des rentiers, le ou
 les survivants paient les droits de succession sur un capital correspondant à la rente dont ils deviennent
 bénéficiaires ou à la fraction de rente dont leur part se trouve accrue.
-3 Ce capital est calculé d’après l’âge du ou des rentiers au moment de l’ouverture de leur droit.
+3
+Ce capital est calculé d’après l’âge du ou des rentiers au moment de l’ouverture de leur droit.
 Art. 105 Distraction des dettes
-1 On distrait de toute succession ouverte dans le canton les dettes non prescrites dont elle est grevée et dont il
+1
+On distrait de toute succession ouverte dans le canton les dettes non prescrites dont elle est grevée et dont il
 est justifié par la production d’actes réguliers, de jugements, de reconnaissances, de factures, de quittances ou
 de déclarations écrites des créanciers.
-2 Toute déclaration ayant indûment entraîné la déduction d’une dette est passible d’une amende égale au
+2
+Toute déclaration ayant indûment entraîné la déduction d’une dette est passible d’une amende égale au
 double du droit exigible. Le créancier qui a faussement déclaré l’existence d’une dette est passible d’une
 amende égale.
-3 Lorsqu’il existe hors du canton un actif non imposable dans le canton, la distraction des dettes n’est admise
+3
+Lorsqu’il existe hors du canton un actif non imposable dans le canton, la distraction des dettes n’est admise
 que dans les cas et dans la mesure où elle est imposée par les principes du droit fédéral en matière de double
 imposition.
 Exemption des rentes
-4 Les rentes, pensions et indemnités payables à des veuves ou à d’autres membres de la famille de
+4
+Les rentes, pensions et indemnités payables à des veuves ou à d’autres membres de la famille de
 fonctionnaires, employés ou ouvriers et qui deviennent exigibles par suite du décès de celui qui était titulaire
 d’une fonction ou d’un emploi, ne sont soumises à aucun droit de succession.
 Source SILGENEVE PUBLIC, 7
@@ -473,7 +528,8 @@ par la personne décédée, lorsque ces donations peuvent être considérées co
 ont été faites manifestement pour éluder le paiement des droits de succession et n’ont pas supporté des droits
 de mutation.
 Art. 107 Tarif des droits de succession
-1 Le tarif des droits pour les transmissions par décès est fixé comme suit :
+1
+Le tarif des droits pour les transmissions par décès est fixé comme suit :
 Ligne directe et époux avec enfants
 a) entre parents en ligne directe au premier degré, entre époux lorsqu’il existe à l’ouverture de la succession
 des enfants ou descendants provenant de leur mariage :
@@ -506,8 +562,7 @@ des enfants ou descendants provenant de leur mariage :
 500 001 fr. à
 1 000 000 fr.
 à
-6,00% de
-1 000 001 fr. et au-dessus
+6,00% de 1 000 001 fr. et au-dessus
 Pour les héritiers en ligne directe descendante et ascendante au deuxième degré, les droits sont majorés de
 20%.
 Pour les héritiers en ligne directe au-delà du deuxième degré, les droits sont majorés de 30%;
@@ -573,31 +628,40 @@ e) dans tous les autres cas :
 100 000 fr.
 à 24,00% de
 100 001 fr. et au-dessus
-2 Pour les successibles des première, troisième et quatrième catégories (lettres a, c et d), les alliés sont
+2
+Pour les successibles des première, troisième et quatrième catégories (lettres a, c et d), les alliés sont
 assimilés aux parents du sang, mais le droit est doublé.
-3 Le droit est perçu sur les parts nettes ou legs.
-4 Les parts nettes ou legs supérieurs à 2 000 francs bénéficient du taux des catégories inférieures pour la part
+3
+Le droit est perçu sur les parts nettes ou legs.
+4
+Les parts nettes ou legs supérieurs à 2 000 francs bénéficient du taux des catégories inférieures pour la part
 afférente à ces dernières.
-5 Ainsi qu’il est dit à l’article 110, les legs et les parts héréditaires d’une valeur n’excédant pas 500 francs sont
+5
+Ainsi qu’il est dit à l’article 110, les legs et les parts héréditaires d’une valeur n’excédant pas 500 francs sont
 exempts de tous droits.
 Source SILGENEVE PUBLIC, 8
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-6 Il n’est perçu, au profit exclusif de l’Etat, aucun centime additionnel sur les droits de succession en ligne
+6
 
+Il n’est perçu, au profit exclusif de l’Etat, aucun centime additionnel sur les droits de succession en ligne
 directe.
 Art. 108 Biens grevés d’usufruit
-1 Lorsque la transmission a pour objet des biens grevés d’usufruit, l’usufruitier paie :
+1
+Lorsque la transmission a pour objet des biens grevés d’usufruit, l’usufruitier paie :
 s’il est âgé de 50 ans ou au-dessous, sur ½ de leur valeur,
 s’il est âgé de 50 à 60 ans ou au-dessous, sur ⅓ de leur valeur,
 s’il est âgé de 60 à 70 ans ou au-dessous, sur ¼ de leur valeur,
 s’il est âgé de plus de 70 ans ou au-dessous, sur ⅛ de leur valeur.
-2 Le nu-propriétaire paie, dans le premier cas, sur la moitié; dans le second cas, sur les deux tiers; dans le
+2
+Le nu-propriétaire paie, dans le premier cas, sur la moitié; dans le second cas, sur les deux tiers; dans le
 troisième cas, sur les trois quarts et, dans le quatrième cas, sur les sept huitièmes de la valeur de ces biens.
 Art. 109 Biens grevés de substitution
-1 En cas de substitution, l’héritier grevé de la substitution et l’appelé ont chacun à supporter les droits de
+1
+En cas de substitution, l’héritier grevé de la substitution et l’appelé ont chacun à supporter les droits de
 succession calculés d’après leur degré de parenté avec le défunt.
-2 Les droits sont perçus, pour le grevé, au moment du décès du testateur, sur l’ensemble des biens, sans tenir
+2
+Les droits sont perçus, pour le grevé, au moment du décès du testateur, sur l’ensemble des biens, sans tenir
 compte de la substitution. Ils sont perçus, pour l’appelé, au moment où s’ouvre la substitution, sur tous les biens
 qui lui adviennent et au taux alors en vigueur.
 Art. 110 Exemptions des droits de succession
@@ -607,13 +671,16 @@ b) le legs d’une pension alimentaire n’excédant pas 300 francs par année;
 c) les legs et parts héréditaires d’une valeur n’excédant pas 500 francs;
 d) le legs fait par un maître à son domestique, à concurrence de 1 000 francs.
 Art. 110A(19) Exonération de certaines successions d’étrangers
-1 Les successions des étrangers à la Suisse, qui n’y sont pas nés, n’y exercent pas et n’y ont jamais exercé
-d’activité lucrative, ouvertes dans le canton dès le 1 er janvier 1937, sont exonérées de tous droits de mutation
+1
+Les successions des étrangers à la Suisse, qui n’y sont pas nés, n’y exercent pas et n’y ont jamais exercé
+d’activité lucrative, ouvertes dans le canton dès le 1er janvier 1937, sont exonérées de tous droits de mutation
 pour les successibles de la première et de la seconde catégorie (héritiers en ligne directe et époux sans
 enfants).
-2 L’exonération n’est accordée que pour autant que le conjoint réalise lui-même les conditions prévues par
+2
+L’exonération n’est accordée que pour autant que le conjoint réalise lui-même les conditions prévues par
 l’alinéa précédent.
-3 L’exonération ne s’applique pas aux immeubles sis dans le canton.
+3
+L’exonération ne s’applique pas aux immeubles sis dans le canton.
 Art. 111(244)
 
 § 3 Donations entre vifs
@@ -622,16 +689,20 @@ Les dispositions des articles 97, 100, 101, 102, 104, 106, 107, 108 et 110 conce
 biens résultant d’un décès sont applicables aux cas où la mutation s’effectue par une donation entre vifs, sauf
 les modifications mentionnées dans les articles suivants.
 Art. 113
-1 Les droits sont perçus sur la valeur des choses données à chaque donataire, sans aucune diminution pour
+1
+Les droits sont perçus sur la valeur des choses données à chaque donataire, sans aucune diminution pour
 les charges imposées au donataire.
 Donations successives
-2 Dans le cas où un même donateur fait plusieurs donations successives à la même personne, le droit sur les
+2
+Dans le cas où un même donateur fait plusieurs donations successives à la même personne, le droit sur les
 donations postérieures est calculé en tenant compte du montant des donations antérieures.
 Donataire héritier du donateur
-3 De même, lorsque le donataire devient plus tard héritier ou légataire du donateur, il est tenu compte des
+3
+De même, lorsque le donataire devient plus tard héritier ou légataire du donateur, il est tenu compte des
 donations antérieures pour le calcul des droits sur la part héréditaire ou le legs mais, dans ce cas, sous
 déduction des charges qui peuvent avoir été antérieurement imposées au donataire.
-4 Toutefois, dans les cas prévus par les deux alinéas précédents, il n’est pas tenu compte des donations
+4
+Toutefois, dans les cas prévus par les deux alinéas précédents, il n’est pas tenu compte des donations
 antérieures pour le calcul des droits, quand il s’est écoulé un délai de plus de 10 ans depuis la dernière donation.
 Art. 114 Donation par contrat de mariage
 Dans toute donation faite par contrat de mariage aux futurs époux ou à l’un d’eux, il n’est dû que le demi-droit.
@@ -651,16 +722,20 @@ descendants.
 § 4 Ventes
 1. Vente de biens immeubles
 Art. 117(61) En général
-1 Les adjudications, ventes, apports et tous autres actes civils et judiciaires translatifs, à titre onéreux, de la
+1
+Les adjudications, ventes, apports et tous autres actes civils et judiciaires translatifs, à titre onéreux, de la
 propriété ou de l’usufruit de biens immeubles situés dans le canton, sont soumis au droit de 3%, sauf les
 exceptions mentionnées dans les articles suivants.
 Affectation partielle
-2 Le tiers du droit est affecté au fonds d’équipement communal. Ce dernier en est crédité à la fin de chaque
+2
+Le tiers du droit est affecté au fonds d’équipement communal. Ce dernier en est crédité à la fin de chaque
 trimestre civil.
 Art. 118 Créanciers hypothécaires
-1 Le droit sur les apports ou abandons d’immeubles faits par un débiteur à ses créanciers hypothécaires, pour
+1
+Le droit sur les apports ou abandons d’immeubles faits par un débiteur à ses créanciers hypothécaires, pour
 constituer une société, n’est exigible qu’à l’expiration de la cinquième année.
-2 En cas d’aliénation avant l’expiration de ce délai, le droit est perçu sur la valeur de l’aliénation; si cette
+2
+En cas d’aliénation avant l’expiration de ce délai, le droit est perçu sur la valeur de l’aliénation; si cette
 aliénation n’est que partielle, le droit est perçu sur la différence à l’expiration de la cinquième année.
 Art. 119 Cessions d’immeubles à une veuve en paiement de ses reprises
 L’acte par lequel, après le décès d’un mari, des immeubles dépendant de sa succession sont cédés à la veuve,
@@ -670,10 +745,12 @@ Art. 120 Folle-enchère
 Les adjudications résultant de folle-enchère ou de surenchère de biens immeubles sont assujetties au droit de
 2%; mais seulement sur ce qui excède le prix de la précédente adjudication, si le droit en a été acquitté.
 Art. 121(57) Promesses de vente, pactes d’emption
-1 Les actes portant promesse de vente ou d’achat ainsi que les pactes d’emption sont soumis au droit de 1‰,
+1
+Les actes portant promesse de vente ou d’achat ainsi que les pactes d’emption sont soumis au droit de 1‰,
 calculé sur la valeur vénale de l’immeuble, sans aucune déduction pour les dettes et les charges qui peuvent
 le grever.
-2 Les acomptes payés sur le prix de vente et les sommes versées comme dédit ne sont soumis à aucun droit
+2
+Les acomptes payés sur le prix de vente et les sommes versées comme dédit ne sont soumis à aucun droit
 de quittance.
 Art. 122(244)
 Art. 123(54)
@@ -690,24 +767,30 @@ Source SILGENEVE PUBLIC, 10
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 Art. 128 Exemption de centimes additionnels
-1 Il ne peut être perçu au profit de l’Etat ou des communes aucun centime additionnel sur les droits de vente
+1
+Il ne peut être perçu au profit de l’Etat ou des communes aucun centime additionnel sur les droits de vente
 immobilière.
-2 Toutefois, ces centimes sont perçus lorsqu’il s’agit d’actes portant promesse de vente ou d’achat, ou de pactes
+2
+Toutefois, ces centimes sont perçus lorsqu’il s’agit d’actes portant promesse de vente ou d’achat, ou de pactes
 d’emption.(57)
 Ventes et échanges de terrains destinés à favoriser la concentration des exploitations agricoles
 Art. 129 Ventes
-1 Les ventes de terrains bâtis destinés à l’agriculture sont soumises à un droit de 1% du prix des parcelles
+1
+Les ventes de terrains bâtis destinés à l’agriculture sont soumises à un droit de 1% du prix des parcelles
 vendues lorsqu’il s’agit de parcelles contiguës à d’autres terrains agricoles appartenant à l’acquéreur et si le
 prix de chaque parcelle vendue n’excède pas 6 000 francs, bâtiments compris.
-2 Les ventes de terrains non bâtis destinés à l’agriculture sont soumises à un droit de 1% du prix des parcelles
+2
+Les ventes de terrains non bâtis destinés à l’agriculture sont soumises à un droit de 1% du prix des parcelles
 vendues lorsqu’il s’agit de parcelles contiguës à d’autres terrains agricoles appartenant à l’acquéreur et si le
 prix de chaque parcelle vendue n’excède pas 5 000 francs.
 Art. 130 Echanges
-1 Les échanges de terrains bâtis destinés à l’agriculture sont soumis à un droit de 1‰ de la valeur totale des
+1
+Les échanges de terrains bâtis destinés à l’agriculture sont soumis à un droit de 1‰ de la valeur totale des
 parcelles échangées et à un droit de 1% sur la soulte lorsqu’il s’agit de parcelles contiguës à d’autres terrains
 agricoles appartenant à l’acquéreur et si la valeur de chaque parcelle échangée n’excède pas 6 000 francs,
 bâtiments compris.
-2 Les échanges de terrains non bâtis destinés à l’agriculture sont soumis à un droit de 1‰ de la valeur totale
+2
+Les échanges de terrains non bâtis destinés à l’agriculture sont soumis à un droit de 1‰ de la valeur totale
 des parcelles échangées et à un droit de 1% sur la soulte lorsqu’il s’agit de parcelles contiguës à d’autres
 terrains agricoles appartenant à l’acquéreur et si la valeur de chaque parcelle échangée n’excède pas
 5 000 francs.
@@ -719,18 +802,23 @@ Les terrains séparés par un chemin ou une route sont considérés comme contig
 sont séparés par un cours d’eau, à condition qu’ils ne soient pas distants l’un de l’autre de plus de 10 m dans
 leur partie la plus rapprochée.
 Art. 133 Gratuité
-1 L’acte et toutes les opérations connexes (notamment transfert et constitution de droit réels, réquisition) ainsi
-que les plans, notamment ceux de division et de réunion, sont faits gratuitement par l’office du registre foncier (251).
+1
+L’acte et toutes les opérations connexes (notamment transfert et constitution de droit réels, réquisition) ainsi
+que les plans, notamment ceux de division et de réunion, sont faits gratuitement par l’office du registre foncier(251).
 Toutefois, si les parties se font délivrer des copies ou des extraits, elles doivent les payer conformément au
 tarif.
-2 Les intéressés peuvent aussi, à leurs frais, s’adresser à des notaires ou à des géomètres de leur choix.
-3 L’acte n’est pas publié.
+2
+Les intéressés peuvent aussi, à leurs frais, s’adresser à des notaires ou à des géomètres de leur choix.
+3
+L’acte n’est pas publié.
 Art. 134 Fraude fiscale
-1 Quiconque, dans les ventes et échanges de terrains destinés à favoriser la concentration des exploitations
+1
+Quiconque, dans les ventes et échanges de terrains destinés à favoriser la concentration des exploitations
 agricoles, a dissimulé le prix des parcelles vendues ou la valeur des parcelles échangées, ou qui a divisé une
 parcelle pour en vendre successivement les différents lots au bénéfice des dispositions précitées, est passible
 d’une amende égale au double des droits éludés; dans tous les cas, l’amende s’élève au minimum à 20 francs.
-2 Il doit, en outre, payer le double des droits dont le fisc a été frustré.
+2
+Il doit, en outre, payer le double des droits dont le fisc a été frustré.
 2. Ventes de biens meubles
 Art. 135 Ventes
 Il est perçu un droit de 1% sur les adjudications, ventes, apports et tous autres actes civils et judiciaires,
@@ -759,10 +847,12 @@ de ses créanciers.
 
 § 5 Partages
 Art. 141 Partage entre cohéritiers et époux communs en biens
-1 L’acte de partage des biens transmis par décès entre héritiers, en pleine propriété ou en nue-propriété, ainsi
+1
+L’acte de partage des biens transmis par décès entre héritiers, en pleine propriété ou en nue-propriété, ainsi
 qu’entre époux communs en biens, est soumis à un droit de 1‰ de la valeur des biens compris au partage, et
 au minimum de 10 francs.
-2 Lorsque l’un des copartageants est désintéressé de ses droits au moyen d’une rente viagère, le droit de
+2
+Lorsque l’un des copartageants est désintéressé de ses droits au moyen d’une rente viagère, le droit de
 constitution de rente est dû sur le capital abandonné en contrepartie de la rente, sans préjudice au droit de
 donation, si cet abandon constitue une donation indirecte.
 Art. 142 Autres cas
@@ -772,13 +862,17 @@ partage, et au minimum un droit de 10 francs.
 
 § 6 Echanges
 Art. 143 En général
-1 Les échanges de biens immeubles situés dans le canton sont soumis au droit de 1% sur la valeur de chacun
+1
+Les échanges de biens immeubles situés dans le canton sont soumis au droit de 1% sur la valeur de chacun
 des immeubles échangés.
-2 S’il y a soulte ou retour en faveur d’une des parties, il est payé en sus 1% sur la plus-value.
+2
+S’il y a soulte ou retour en faveur d’une des parties, il est payé en sus 1% sur la plus-value.
 Echanges des biens ruraux
-3 Les échanges de biens ruraux sont soumis au droit de 2‰ sur la valeur de chacun des biens échangés; les
+3
+Les échanges de biens ruraux sont soumis au droit de 2‰ sur la valeur de chacun des biens échangés; les
 soultes sont soumises au droit de 1½%.
-4 Il n’est pas dérogé aux dispositions de la loi sur les améliorations foncières, du 20 mars 1948.
+4
+Il n’est pas dérogé aux dispositions de la loi sur les améliorations foncières, du 20 mars 1948.
 Art. 144(54)
 Art. 145 Immeubles hors du canton, valeurs mobilières
 Si l’objet donné en contre-échange d’un immeuble situé dans le canton est un immeuble situé hors du canton
@@ -805,10 +899,12 @@ Si la durée des baux est illimitée, le droit est perçu sur 10 annuités.
 
 § 8 Obligations
 Art. 152 En général
-1 Tout acte emportant obligation de payer une somme, reconnaissance de devoir ou promesse de payer est
+1
+Tout acte emportant obligation de payer une somme, reconnaissance de devoir ou promesse de payer est
 soumis au droit de ¾%.
 Obligations avec affectation hypothécaire
-2 Lorsque l’acte renferme la constitution d’une hypothèque ou requiert la création d’une cédule hypothécaire ou
+2
+Lorsque l’acte renferme la constitution d’une hypothèque ou requiert la création d’une cédule hypothécaire ou
 d’une lettre de rente, même au nom du propriétaire de l’immeuble, il est soumis au droit de 85 centimes pour
 100 francs.
 Art. 153 Titre nouvel
@@ -839,15 +935,17 @@ cet immeuble était hypothéqué;
 b) de celui qui, étant tenu avec d’autres et pour d’autres au paiement de la dette, avait intérêt de l’acquitter;
 c) de l’héritier bénéficiaire qui a payé de ses deniers les dettes de la succession.
 Art. 158 Transfert de valeurs mobilières
-1 Les actes faits dans le canton, portant cession ou transfert de fonds publics, actions, obligations et autres
+1
+Les actes faits dans le canton, portant cession ou transfert de fonds publics, actions, obligations et autres
 valeurs industrielles ou commerciales, sont soumis au droit de 1‰ de la somme formant le prix desdits
 transferts.
 Transports de créances sur immeubles hors du canton
 Source SILGENEVE PUBLIC, 13
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-2 Les transports de créances exclusivement hypothéquées sur des immeubles situés hors du canton ne sont
+2
 
+Les transports de créances exclusivement hypothéquées sur des immeubles situés hors du canton ne sont
 soumis qu’au même droit de 1‰.
 
 § 10 Constitutions de rentes
@@ -895,16 +993,21 @@ délégué. Si l’acte contient une reconnaissance de devoir, il est perçu le 
 1 franc pour la délégation.
 
 § 14 Nantissements et constitutions d’hypothèques
-Art. 170 Principe
-1 Tout acte de constitution de nantissement est soumis au droit fixe de 1 franc.
+Art. 170
+
+Principe
 Source SILGENEVE PUBLIC, 14
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-Gage immobilier
-2 Les actes en vertu desquels il est constitué un gage immobilier emportant une nouvelle inscription au registre
+1
 
+Tout acte de constitution de nantissement est soumis au droit fixe de 1 franc.
+Gage immobilier
+2
+Les actes en vertu desquels il est constitué un gage immobilier emportant une nouvelle inscription au registre
 foncier sont soumis au droit de 1‰ de la somme à inscrire.
-3 Si la créance en garantie de laquelle ce gage est constitué ne résulte pas d’un titre déjà enregistré, le droit
+3
+Si la créance en garantie de laquelle ce gage est constitué ne résulte pas d’un titre déjà enregistré, le droit
 prévu par la présente loi, pour cette créance, est exigible en sus des droits ci-dessus.
 Art. 171 Gage mobilier
 Les actes de prêt sur dépôt ou consignation de marchandises, les nantissements d’effets publics et valeurs
@@ -919,7 +1022,8 @@ Pour les décharges pures et simples et les récépissés de pièces, il n’est
 
 § 16 Actes et contrats divers
 Art. 174 Droit fixe de 10 francs
-1 Sont soumis au droit fixe de 10 francs :
+1
+Sont soumis au droit fixe de 10 francs :
 a) les testaments;
 b) les pactes successoraux et pactes de renonciation, sans préjudice aux droits proportionnels de donation
 ou autres auxquels peuvent donner lieu les stipulations qui y sont contenues;
@@ -928,7 +1032,8 @@ préjudice au droit proportionnel auquel peuvent donner lieu les stipulations qu
 reconnaissance y énoncée, de la part de l’époux, d’avoir reçu la dot n’est soumise à aucun droit;
 d) les pactes de réméré.(57)
 Droit fixe de 5 francs
-2 Sont soumis au droit fixe de 5 francs :
+2
+Sont soumis au droit fixe de 5 francs :
 a) les actes de constitution et de dissolution de sociétés, d’associations et de fondations et ceux par lesquels
 elles modifient leurs statuts;
 b) les actes de réquisition de mutation au registre foncier;
@@ -1092,7 +1197,7 @@ o) les procès-verbaux de non-conciliation délivrés par les juges;
 p) les reconnaissances et les quittances délivrées par la caisse des consignations;
 q) les cautionnements pour mise en liberté provisoire de prévenus;
 r) les procès-verbaux d'apposition d'affiches mentionnés à l'article 218, alinéa 2, de la loi d'application du
-code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012; (241)
+code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012;(241)
 s) les certificats délivrés par les greffiers constatant le dépôt au greffe d’actes, extraits d’actes ou autres
 pièces dans les cas prévus par la loi;
 t) les pièces officielles concernant la poursuite pour dettes et la faillite;
@@ -1148,10 +1253,12 @@ Lorsque, dans un acte quelconque, il existe plusieurs dispositions indépendante
 nécessaire les unes des autres, chacune d’elles, selon son espèce, est soumise au droit fixé par la présente
 loi.
 Art. 208 Confirmation d’acte
-1 Tout acte qui ne contient que l’exécution, le complément ou la consommation d’actes antérieurement
+1
+Tout acte qui ne contient que l’exécution, le complément ou la consommation d’actes antérieurement
 enregistrés ne supporte qu’un droit fixe de 1 franc.
 Actes refaits
-2 Il en est de même des actes refaits pour cause de nullité ou pour d’autres motifs, sans aucun changement qui
+2
+Il en est de même des actes refaits pour cause de nullité ou pour d’autres motifs, sans aucun changement qui
 ajouterait aux convention ou à la valeur des objets.
 Art. 209 Personnes ayant un intérêt distinct
 Le droit fixe est dû autant de fois qu’il y a de personnes ayant un intérêt distinct qui paraissent dans un acte.
@@ -1168,106 +1275,142 @@ Paiement des droits
 
 Sous-section 1 Paiement des droits de succession
 Art. 212 Inventaire
-1 A l’ouverture de toute succession, l’officier d’état civil en avise le département et le juge de paix.
-2 Le département fait procéder, par un juge de paix ou par un notaire commis par ce dernier, dans les huit jours
+1
+A l’ouverture de toute succession, l’officier d’état civil en avise le département et le juge de paix.
+2
+Le département fait procéder, par un juge de paix ou par un notaire commis par ce dernier, dans les huit jours
 du décès, à l’inventaire de la succession. Si un inventaire est requis par les héritiers ou s’il est exigé par la loi
 civile, l’inventaire est valable pour le département, à la condition que ce département soit appelé à son ouverture
 et à toutes vacations ultérieures.
-3 Le juge de paix ou le notaire procèdent conformément aux articles 106 à 109 de la loi d'application du code
+3
+Le juge de paix ou le notaire procèdent conformément aux articles 106 à 109 de la loi d'application du code
 civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012, et consignent toutes observations
-faites par le représentant du département. L'Etat peut toujours faire compléter l'inventaire. (241)
-4 La signature de l’inventaire officiel par les héritiers ne comporte pas pour eux l’acceptation de la succession.
-5 L’inventaire doit être clos dans le mois du décès; ce délai peut être prolongé par le juge de paix.
-6 Les dispositions ci-dessus sont applicables aux successions de personnes ayant leur domicile à Genève qui
+faites par le représentant du département. L'Etat peut toujours faire compléter l'inventaire.(241)
+4
+La signature de l’inventaire officiel par les héritiers ne comporte pas pour eux l’acceptation de la succession.
+5
+L’inventaire doit être clos dans le mois du décès; ce délai peut être prolongé par le juge de paix.
+6
+Les dispositions ci-dessus sont applicables aux successions de personnes ayant leur domicile à Genève qui
 décèdent à l’étranger.
-7 Au cas où le défunt est notoirement sans fortune, le département peut renoncer à l’inventaire; dans ce cas, il
+7
+Au cas où le défunt est notoirement sans fortune, le département peut renoncer à l’inventaire; dans ce cas, il
 en avise le juge de paix.
-8 Le Conseil d’Etat édicte par un règlement toute mesure d’exécution.
+8
+Le Conseil d’Etat édicte par un règlement toute mesure d’exécution.
 Source SILGENEVE PUBLIC, 19
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 
 Art. 213 Formules de déclarations
-1 Les déclarations de succession sont remises au directeur de l’enregistrement. Elles sont faites sur des
+1
+Les déclarations de succession sont remises au directeur de l’enregistrement. Elles sont faites sur des
 formules fournies au déclarant et doivent comprendre l’énumération et l’estimation des valeurs mobilières et
 immobilières de la succession au jour du décès.
-2 Les pièces justificatives des dettes portées dans la déclaration doivent lui être adjointes.
+2
+Les pièces justificatives des dettes portées dans la déclaration doivent lui être adjointes.
 Justifications
-3 Le directeur de l’enregistrement peut, en outre, demander que les pièces justificatives qu’il estime utiles lui
+3
+Le directeur de l’enregistrement peut, en outre, demander que les pièces justificatives qu’il estime utiles lui
 soient communiquées.
-4 Les déclarations doivent être signées par les héritiers ou par leur mandataire. Le département peut exiger des
+4
+Les déclarations doivent être signées par les héritiers ou par leur mandataire. Le département peut exiger des
 signataires de la déclaration qu’ils en confirment l’exactitude sous la foi du serment ou par promesse solennelle.
 Art. 214 Délai pour la remise des déclarations
-1 Le délai pour la remise des déclarations est de trois mois, à dater du décès, lorsque la personne dont on
+1
+Le délai pour la remise des déclarations est de trois mois, à dater du décès, lorsque la personne dont on
 recueille la succession est décédée dans le canton et de six mois si elle est décédée hors du canton.
-2 L’accomplissement de cette formalité, ainsi que le paiement des droits prévus à l’article suivant, n’emporte
+2
+L’accomplissement de cette formalité, ainsi que le paiement des droits prévus à l’article suivant, n’emporte
 pas renonciation au droit d’accepter la succession sous bénéfice d’inventaire ou de la répudier.
-3 L’administration de l’enregistrement établit un bordereau des droits de succession à payer.
+3
+L’administration de l’enregistrement établit un bordereau des droits de succession à payer.
 Art. 215 Délai de paiement
 Le délai pour effectuer le paiement des droits est d’un mois en sus des délais fixés par l’article précédent pour
 la remise des déclarations.
 Art. 216 Déclaration d’absence
-1 Les héritiers présomptifs d’une personne déclarée absente doivent déposer la déclaration de ses biens dans
+1
+Les héritiers présomptifs d’une personne déclarée absente doivent déposer la déclaration de ses biens dans
 les trois mois à partir du jour où le jugement qui a déclaré l’absence est passé en force de chose jugée.
-2 Le délai pour le paiement des droits est d’un mois en sus.
+2
+Le délai pour le paiement des droits est d’un mois en sus.
 Art. 217 Obligation de déposer la déclaration
-1 Lors même qu’il résulte de l’état d’une succession qu’elle n’est passible d’aucun droit, la déclaration ne doit
+1
+Lors même qu’il résulte de l’état d’une succession qu’elle n’est passible d’aucun droit, la déclaration ne doit
 pas moins en être faite dans les délais prescrits par l’article 214, sous peine d’une amende de 5 francs.
-2 Les liquidateurs de successions liquidées d’office et les curateurs chargés d’administrer des successions sont
+2
+Les liquidateurs de successions liquidées d’office et les curateurs chargés d’administrer des successions sont
 tenus de déposer les déclarations, même s’il n’y a aucun excédent d’actif.
-3 Dans le cas de liquidation officielle d’une succession (art. 593 et suivants du code civil), les ayants droit qui
+3
+Dans le cas de liquidation officielle d’une succession (art. 593 et suivants du code civil), les ayants droit qui
 entrent en possession de l’actif sont, avec le liquidateur, solidairement débiteurs des droits, à concurrence
 toutefois du montant dont ils entrent en possession, évalué en application des dispositions de la présente loi,
 sans déduction des droits dont ils peuvent être grevés à quelque titre que ce soit.
-4 Dans le cas de liquidation d’une succession insolvable (art. 597 du code civil) par l’office cantonal des
+4
+Dans le cas de liquidation d’une succession insolvable (art. 597 du code civil) par l’office cantonal des
 faillites(251), les ayants droit qui entrent en possession de l’actif sont solidairement débiteurs des droits, à
 concurrence toutefois du solde actif de la liquidation, seul taxable (art. 573, al. 2, du code civil).
-5 Le préposé à l’office cantonal des faillites (251) est tenu de communiquer immédiatement à l’administration de
+5
+Le préposé à l’office cantonal des faillites(251) est tenu de communiquer immédiatement à l’administration de
 l’enregistrement le montant du solde actif revenant aux ayants droit.(248)
 Art. 218 Poursuites
-1 En cas de contravention aux trois articles précédents, le directeur de l’enregistrement fait poursuivre les
+1
+En cas de contravention aux trois articles précédents, le directeur de l’enregistrement fait poursuivre les
 contrevenants d’après les moyens autorisés pour la rentrée des contributions publiques.
-2 Les poursuites en matière de droits de succession sont faites à la requête du chef du département, comme
+2
+Les poursuites en matière de droits de succession sont faites à la requête du chef du département, comme
 représentant de l’Etat, sous la signature du directeur de l’enregistrement ou de son remplaçant autorisé, et
 conformément à la loi fédérale sur la poursuite pour dettes et la faillite.
-3 La sommation de payer adressée au débiteur des droits pour le département est assimilée à un jugement
+3
+La sommation de payer adressée au débiteur des droits pour le département est assimilée à un jugement
 exécutoire conformément à l’article 80 de cette loi.
 Intérêts
-4 Les intérêts de retard, au taux de 5%, sont calculés sur le montant resté impayé et courent dès l’expiration du
+4
+Les intérêts de retard, au taux de 5%, sont calculés sur le montant resté impayé et courent dès l’expiration du
 délai fixé par la loi pour le paiement des droits.
 Art. 219 Taxation d’office
-1 L’administration de l’enregistrement peut procéder à la taxation d’office de la succession si l’ayant droit ou son
+1
+L’administration de l’enregistrement peut procéder à la taxation d’office de la succession si l’ayant droit ou son
 mandataire, après avoir reçu la demande par avis recommandé, ne remet pas sa déclaration dans le délai
 imparti.(248)
 Source SILGENEVE PUBLIC, 20
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 2 (226)
-3 L’administration de l’enregistrement procède à la taxation d’office d’après les renseignements et indications
+3
 
+L’administration de l’enregistrement procède à la taxation d’office d’après les renseignements et indications
 dont elle dispose.(248)
 Art. 220 Mesures conservatoires
-1 Dans toute succession dont les héritiers sont domiciliés à l'étranger, le directeur de l'enregistrement peut, en
+1
+Dans toute succession dont les héritiers sont domiciliés à l'étranger, le directeur de l'enregistrement peut, en
 tout temps, recourir aux mesures prévues par les articles 58 à 73 de la loi d’application du code civil suisse et
 autres lois fédérales en matière civile, du 28 novembre 2010, ainsi que par la loi fédérale sur la poursuite pour
 dettes et la faillite, du 11 avril 1889.(235)
-2 Il peut agir de même, malgré le domicile des héritiers dans le canton, lorsqu’il y a lieu de craindre le nonpaiement des droits, ainsi que dans les cas prévus par l’article précédent.
-3 Il peut arrêter en mains de toutes personnes et de tous établissements les fonds et valeurs appartenant ou
+2
+Il peut agir de même, malgré le domicile des héritiers dans le canton, lorsqu’il y a lieu de craindre le nonpaiement des droits, ainsi que dans les cas prévus par l’article précédent.
+3
+Il peut arrêter en mains de toutes personnes et de tous établissements les fonds et valeurs appartenant ou
 ayant appartenu au défunt. Tout paiement fait au mépris de ces retenues n’est pas opposable à l’administration
 de l’enregistrement et engage la responsabilité de ceux qui l’ont fait.
 Art. 221 Personnes devant acquitter les droits
-1 Les héritiers légaux et institués, les usufruitiers, les légataires, les bénéficiaires d’assurances, de rentes et de
+1
+Les héritiers légaux et institués, les usufruitiers, les légataires, les bénéficiaires d’assurances, de rentes et de
 libéralités, les tuteurs d’enfants et les curateurs, sont tenus d’acquitter les droits de succession, intérêts,
 amendes, frais et émoluments.(241)
-2 Les exécuteurs testamentaires, administrateurs d’office, liquidateurs officiels sont tenus d’acquitter sur les
+2
+Les exécuteurs testamentaires, administrateurs d’office, liquidateurs officiels sont tenus d’acquitter sur les
 biens de la succession les droits de succession, intérêts, amendes, frais et émoluments.
 Solidarité
-3 Dans tous les cas, les héritiers légaux et institués sont tenus solidairement du paiement des droits, intérêts,
+3
+Dans tous les cas, les héritiers légaux et institués sont tenus solidairement du paiement des droits, intérêts,
 frais et émoluments, dus sur les parts héréditaires, legs, rentes et autres libéralités leur revenant.
 Art. 222 Legs particuliers
-1 Les héritiers doivent acquitter les droits dus pour les legs particuliers, sauf leur recours contre les légataires,
+1
+Les héritiers doivent acquitter les droits dus pour les legs particuliers, sauf leur recours contre les légataires,
 dans le cas où le testateur n’a pas mis ses droits à la charge de la succession.
-2 Les légataires particuliers en restent néanmoins directement responsables envers le fisc, à moins que, par le
+2
+Les légataires particuliers en restent néanmoins directement responsables envers le fisc, à moins que, par le
 fait de l’insolvabilité des héritiers, ils n’aient pu être mis en possession de leur legs.
 Art. 223 Usufruit
 Dans le cas où tout ou partie d’une succession est grevée d’usufruit, l’avance des droits est faite par la masse
@@ -1284,10 +1427,12 @@ Lorsque le résultat de l’expertise prévue par l’article 100 donne une vale
 a été déclarée, le jugement qui homologue le rapport des experts peut prononcer une amende dont le maximum
 ne dépasse pas le droit à percevoir sur le supplément de l’estimation.
 Art. 227 Responsabilité
-1 Les héritiers, usufruitiers, légataires, bénéficiaires d’assurances, de rentes et de libéralités, les tuteurs
+1
+Les héritiers, usufruitiers, légataires, bénéficiaires d’assurances, de rentes et de libéralités, les tuteurs
 d’enfants et curateurs, administrateurs d’office et liquidateurs officiels par le fait desquels les contraventions ont
 eu lieu, en sont personnellement responsables.(241)
-2 Ils ne peuvent, en aucun cas, exercer de recours pour les peines qu’ils ont encourues en vertu des articles
+2
+Ils ne peuvent, en aucun cas, exercer de recours pour les peines qu’ils ont encourues en vertu des articles
 précédents.
 Art. 228 Prolongation des délais
 Dans les cas extraordinaires, le département est autorisé à prolonger les délais fixés pour la remise des
@@ -1306,10 +1451,12 @@ b) par les notaires, pour les actes passés devant eux;
 c) par les huissiers, pour les actes de leur ministère;
 d) par les parties, pour les actes sous signatures privées et pour ceux passés en pays étrangers.
 Art. 230 Débiteurs selon la nature des actes
-1 Les droits de tous les actes emportant obligation, libération et transmission de propriété ou d’usufruit sont à la
+1
+Les droits de tous les actes emportant obligation, libération et transmission de propriété ou d’usufruit sont à la
 charge des débiteurs et des nouveaux possesseurs. Le droit, pour les autres actes, est supporté par les parties
 auxquelles ils profitent.
-2 Le tout à moins de stipulations contraires.
+2
+Le tout à moins de stipulations contraires.
 
 Sous-section 3 Délais pour l’enregistrement des actes
 Art. 231 Délais pour :
@@ -1328,8 +1475,10 @@ Art. 232 Testaments
 Les testaments déposés en mains du juge de paix, des notaires ou reçus par eux ne sont enregistrés qu’après
 le décès des testateurs.
 Art. 233 Computation des délais
-1 Dans tous les délais fixés par le présente loi, le jour de la date de l’acte n’est point compté.
-2 Si le dernier jour du délai est un dimanche ou un jour de fête légale, il n’est également pas compté.
+1
+Dans tous les délais fixés par le présente loi, le jour de la date de l’acte n’est point compté.
+2
+Si le dernier jour du délai est un dimanche ou un jour de fête légale, il n’est également pas compté.
 Art. 234 Vacations
 Les délais courent à partir de chaque vacation pour les inventaires, les ventes de meubles et les procèsverbaux.
 
@@ -1343,15 +1492,19 @@ montant du droit.
 Art. 237 Nullité d’acte d’huissiers
 Les exploits et les procès-verbaux d’huissiers qui n’ont pas été enregistrés dans les délais peuvent être déclarés
 nuls et les contrevenants responsables de cette nullité envers les parties.
-Art. 238 Cas particuliers
-1 Sont exemptés néanmoins des dispositions des articles 229 et 231, les jugements soumis à l’enregistrement
-sur minute, lorsque les partie n’ont pas remis aux greffiers, dans les délais prescrits, le montant des droits.
+Art. 238
+
+Cas particuliers
+
 Source SILGENEVE PUBLIC, 22
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-2 Dans
+1
 
-ce cas, le recouvrement est poursuivi, par le directeur de l’enregistrement, contre les parties qui
+Sont exemptés néanmoins des dispositions des articles 229 et 231, les jugements soumis à l’enregistrement
+sur minute, lorsque les partie n’ont pas remis aux greffiers, dans les délais prescrits, le montant des droits.
+2
+Dans ce cas, le recouvrement est poursuivi, par le directeur de l’enregistrement, contre les parties qui
 supportent en outre une amende égale au demi-droit.
 Art. 239 Communication à l’enregistrement
 A cet effet, les greffiers doivent fournir au directeur de l’enregistrement, dans la huitaine qui suit l’expiration du
@@ -1363,13 +1516,16 @@ parties
 § 1 Dispositions relatives aux notaires, greffiers, huissiers, préposés aux offices cantonaux
 des poursuites et des faillites(251)
 Art. 240 Obligations en matière d’enregistrement
-1 Les notaires, greffiers, huissiers, préposés aux offices cantonaux des poursuites et des faillites (251) ne peuvent
+1
+Les notaires, greffiers, huissiers, préposés aux offices cantonaux des poursuites et des faillites(251) ne peuvent
 délivrer en brevet, copie, extrait ou expédition aucun acte ou jugement soumis à l’enregistrement, ni en faire
 aucun autre en conséquence, sans qu’ils aient été préalablement enregistrés.
-2 Il en est de même des actes sous signature privée qu’ils ne peuvent ni annexer, ni recevoir en dépôt dans
+2
+Il en est de même des actes sous signature privée qu’ils ne peuvent ni annexer, ni recevoir en dépôt dans
 leurs minutes, ni mentionner dans les actes de leur ministère, s’ils n’ont été soumis à l’enregistrement, à moins
 qu’ils ne soient spécialement exemptés de cette formalité.
-3 Le tout sous peine d’une amende qui peut s’élever à 40 francs, sans préjudice des droits dont l’acte est
+3
+Le tout sous peine d’une amende qui peut s’élever à 40 francs, sans préjudice des droits dont l’acte est
 passible.
 Art. 241 Actes mentionnés dans jugement
 Les actes ou conventions sous seing privé et les actes passés à l’étranger ne peuvent, sous les mêmes peines
@@ -1383,7 +1539,7 @@ peut en énoncer la date avec mention que ledit acte est présenté à l’enreg
 qui contient cette mention. Toutefois, l’enregistrement du second acte ne peut être requis avant celui du premier,
 sous les peines de droit.
 Art. 244 Délai exceptionnel
-Les notaires, greffiers, huissiers, préposés aux offices cantonaux des poursuites et des faillites (251) peuvent
+Les notaires, greffiers, huissiers, préposés aux offices cantonaux des poursuites et des faillites(251) peuvent
 néanmoins annexer à leurs minutes et mentionner dans les actes de leur ministère les ordonnances rendues
 sur requête et les actes notariés ou sous seing privé dont le délai d’enregistrement n’est pas encore expiré, à
 charge par eux de les faire enregistrer, s’ils n’ont déjà été soumis à cette formalité en même temps que leur
@@ -1399,19 +1555,23 @@ Elle est faite aussi sur les secondes et les subséquentes expéditions, délivr
 jugements non soumis à l’enregistrement sur les minutes.
 Art. 247 Contraventions
 Chaque contravention à l’un des deux articles précédents est soumise à une amende de 10 francs.
-Art. 248 Condamnation rendue sur acte enregistré
-Lorsqu’une condamnation est rendue sur un acte enregistré, le jugement doit énoncer la date de
-l’enregistrement.
+Art. 248
+
+Condamnation rendue sur acte enregistré
 Source SILGENEVE PUBLIC, 23
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+Lorsqu’une condamnation est rendue sur un acte enregistré, le jugement doit énoncer la date de
+l’enregistrement.
 Art. 249 Répertoires
-1 Les notaires, greffiers et huissiers doivent tenir des répertoires à colonnes, sur lesquels ils sont tenus d’inscrire
+1
+Les notaires, greffiers et huissiers doivent tenir des répertoires à colonnes, sur lesquels ils sont tenus d’inscrire
 chaque jour, sans blanc ni interligne et par numéro d’ordre :
 a) les notaires, les actes qu’ils reçoivent;
 b) les greffiers, les actes et jugements sujets à l’enregistrement sur minute;
 c) les huissiers, les exploits et les autres actes de leur ministère.
-2 Le tout à peine d’une amende de 10 francs pour chaque omission.
+2
+Le tout à peine d’une amende de 10 francs pour chaque omission.
 Art. 250 Contenu
 Ces répertoires sont cotés et paraphés par le président du Tribunal de première instance et chaque article doit
 contenir :
@@ -1427,21 +1587,25 @@ Art. 252 Retard
 Tout retard donne lieu à une amende de 10 francs, laquelle est triplée s’il se prolonge au-delà du mois dans
 lequel le visa devait avoir lieu.
 Art. 253 Obligation de communiquer
-1 Afin d’assurer la perception des droits, les notaires, les greffiers, les préposés aux offices cantonaux des
-poursuites et des faillites(251) et le directeur de l'office du registre foncier (249) ne peuvent refuser de communiquer
+1
+Afin d’assurer la perception des droits, les notaires, les greffiers, les préposés aux offices cantonaux des
+poursuites et des faillites(251) et le directeur de l'office du registre foncier(249) ne peuvent refuser de communiquer
 au directeur de l’enregistrement leurs répertoires et minutes, toutefois sans déplacement et en présence des
 dépositaires.
 Dispositions à cause de mort
-2 Sont exceptés de cette communication, les testaments et autres actes de dispositions de biens pour cause de
+2
+Sont exceptés de cette communication, les testaments et autres actes de dispositions de biens pour cause de
 mort, du vivant des testateurs.
 Art. 254 Déclaration préalable des ventes aux enchères
 L’officier judiciaire chargé de la vente aux enchères de biens meubles doit préalablement en faire la déclaration
 au bureau de l’enregistrement, sous peine de 40 francs d’amende.
 Art. 255 Responsabilité des notaires en cas de mutation immobilière
-1 Les notaires ne doivent rédiger aucun acte de mutation immobilière sans que la quittance des impôts des
+1
+Les notaires ne doivent rédiger aucun acte de mutation immobilière sans que la quittance des impôts des
 années échues et, s’il y a lieu, des droits de succession afférents à l’immeuble dont on requiert la mutation leur
 ait été présentée, à peine d’être personnellement responsables desdits droits et impôts.
-2 Cette disposition n’est pas applicable aux impôts et droits de succession antérieurs au 1 er janvier 1885.
+2
+Cette disposition n’est pas applicable aux impôts et droits de succession antérieurs au 1er janvier 1885.
 
 § 2 Dispositions relatives aux officiers de l’état civil
 Art. 256 Communication obligatoire des décès
@@ -1451,16 +1615,17 @@ commune. En cas de retard ou d’omission, ils encourent une amende de 10 francs
 
 § 3 Dispositions relatives au receveur
 Art. 257 Mention de l’enregistrement
-1 La quittance du receveur est inscrite sur l’acte enregistré; elle exprime la date du paiement, le registre, le folio
+1
+La quittance du receveur est inscrite sur l’acte enregistré; elle exprime la date du paiement, le registre, le folio
 ou le numéro attribué à l’acte; elle énonce le droit particulier perçu pour chaque disposition lorsque l’acte en
 renferme plusieurs.
-2 Elle mentionne en outre les renvois, interlignes et ratures, ou exprime qu’il n’en existe point.
-Art. 258
-
-Restrictions dans la délivrance d’extraits
+2
+Elle mentionne en outre les renvois, interlignes et ratures, ou exprime qu’il n’en existe point.
 Source SILGENEVE PUBLIC, 24
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+
+Art. 258 Restrictions dans la délivrance d’extraits
 Le receveur de l’enregistrement ne peut délivrer des extraits de ses registres à d’autres qu’aux parties
 contractantes ou à leurs ayants cause, à moins qu’il n’y soit autorisé par une ordonnance du président du
 Tribunal de première instance ou des présidents des autres tribunaux pour les causes portées devant eux.
@@ -1470,20 +1635,25 @@ Art. 259(218) Infraction en matière de vente aux enchères
 Celui qui, sans le ministère d'un officier judiciaire, fait une vente de meubles aux enchères, dans le cas où cette
 vente est prescrite par la loi, sera puni de l'amende.
 Art. 260 Amende en cas de fraude
-1 Toute contre-lettre dont l’objet est d’augmenter le prix stipulé dans un acte public ou sous seing privé supporte
+1
+Toute contre-lettre dont l’objet est d’augmenter le prix stipulé dans un acte public ou sous seing privé supporte
 une amende du triple droit sur la différence du prix.
-2 La même amende est exigible sur la différence du prix lorsqu’il est établi que le prix porté en un acte translatif
+2
+La même amende est exigible sur la différence du prix lorsqu’il est établi que le prix porté en un acte translatif
 de propriété immobilière est simulé.
 
 Sous-section 6 Prescriptions
 Art. 261 Deux ans
-1 Après 2 années, à compter du jour de l’enregistrement de l’acte ou de celui du dépôt de la déclaration de
+1
+Après 2 années, à compter du jour de l’enregistrement de l’acte ou de celui du dépôt de la déclaration de
 succession, il y a prescription pour la demande des droits s’il s’agit d’un droit non perçu sur une disposition
 particulière dans un acte ou d’un supplément de perception insuffisamment faite, ou d’une fausse évaluation
 dans une déclaration de succession.
-2 L’action de l’ayant droit en restitution des droits de succession et d’enregistrement perçus se prescrit par deux
+2
+L’action de l’ayant droit en restitution des droits de succession et d’enregistrement perçus se prescrit par deux
 années dès le jour du dépôt de la déclaration de succession ou de l’enregistrement.
-3 L’ayant droit doit justifier qu’au moment du paiement des droits, il était en état d’erreur essentielle telle qu’elle
+3
+L’ayant droit doit justifier qu’au moment du paiement des droits, il était en état d’erreur essentielle telle qu’elle
 est définie aux articles 23 et suivants du code des obligations.
 Art. 262 Cinq ans
 La même prescription a lieu :
@@ -1498,37 +1668,44 @@ Section 3
 Poursuites et instances
 
 Art. 263 Contestations sur la quotité du droit
-1 En cas de contestation sur la quotité du droit, le redevable peut retirer, après enregistrement, l’acte qui donne
+1
+En cas de contestation sur la quotité du droit, le redevable peut retirer, après enregistrement, l’acte qui donne
 lieu à la contestation, pourvu :
 a) qu’il se conforme, s’il y lieu, aux prescriptions de l’article 98;
 b) qu’il paie ce qu’il reconnaît devoir;
 c) que, pour le surplus, il fournisse une caution agréée par le département.
-2 Aucun droit d’enregistrement n’est perçu sur ce cautionnement. (248)
-3 Les mesures prévues aux articles 218, 219 et 220 de la présente loi sont applicables par analogie au
+2
+Aucun droit d’enregistrement n’est perçu sur ce cautionnement.(248)
+3
+Les mesures prévues aux articles 218, 219 et 220 de la présente loi sont applicables par analogie au
 recouvrement du droit d’enregistrement.(248)
 Art. 264 Réclamations
-1 Tout débiteur des droits de succession ou d’enregistrement qui a des réclamations à faire à leur sujet doit
+1
+Tout débiteur des droits de succession ou d’enregistrement qui a des réclamations à faire à leur sujet doit
 s’adresser au département dans le délai de 30 jours :
 a) dès la remise du bordereau pour les droits de succession;
 b) dès l’enregistrement de l’acte ou dès la notification du bordereau pour les droits d’enregistrement dans les
 cas où l’administration est appelée à en établir.
-2 La réclamation est adressée au département par écrit, sur papier libre, avec indication des motifs et, s’il y a
+2
+La réclamation est adressée au département par écrit, sur papier libre, avec indication des motifs et, s’il y a
 lieu, dépôt des pièces justificatives.
-Art. 265 Recours
-Le débiteur des droits de succession et d’enregistrement peut recourir au Tribunal administratif de première
-instance(239) contre la décision du département dans le délai de 30 jours dès la notification qui lui en est faite par
-lettre ordinaire.
+Art. 265
+
+Recours
 Source SILGENEVE PUBLIC, 25
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+Le débiteur des droits de succession et d’enregistrement peut recourir au Tribunal administratif de première
+instance(239) contre la décision du département dans le délai de 30 jours dès la notification qui lui en est faite par
+lettre ordinaire.
 
 Section 4
 
 Avances et recouvrement des frais de justice et des amendes
 
 Art. 266 Avance des frais
-Le département de la sécurité, de la population et de la santé(255) fait l’avance des frais de justice en matière
-criminelle, correctionnelle et de police.
+Le département des institutions et du numérique(257) fait l’avance des frais de justice en matière criminelle,
+correctionnelle et de police.
 Art. 267 Recouvrement
 Il est chargé du recouvrement de ces mêmes frais, ainsi que de celui des confiscations et des amendes
 prononcées par les tribunaux du canton.
@@ -1540,7 +1717,7 @@ Chapitre II
 
 (248)
 
-[Art. 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286] (248)
+[Art. 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286](248)
 
 Chapitre III
 
@@ -1560,13 +1737,16 @@ Titre IV
 Centimes additionnels cantonaux
 
 Art. 289(223) Fixation(253)
-1 La loi sur les centimes additionnels cantonaux, du 13 septembre 2019, décrète s’il y a lieu de percevoir des
+1
+La loi sur les centimes additionnels cantonaux, du 13 septembre 2019, décrète s’il y a lieu de percevoir des
 centimes additionnels au profit de l’Etat; elle détermine sur quels impôts et sur quelles taxes ils doivent être
 perçus et en fixe la quotité.(253)
-2 Il n'est pas perçu de centimes additionnels cantonaux sur l'impôt sur le capital des nouvelles entreprises
+2
+Il n'est pas perçu de centimes additionnels cantonaux sur l'impôt sur le capital des nouvelles entreprises
 organisées sous forme de sociétés de capitaux, au sens de l'article 1, alinéa 2, lettre a, de la loi sur l’imposition
 des personnes morales, du 23 septembre 1994; la durée de l'allégement est de 3 ans.
-3 Le Conseil d'Etat fixe les modalités d'application des dispositions de l'alinéa 2.
+3
+Le Conseil d'Etat fixe les modalités d'application des dispositions de l'alinéa 2.
 
 2e partie
 
@@ -1587,20 +1767,22 @@ capital des personnes morales;
 2° aux taxes cantonales mentionnées à l’article 293, lettre C;
 Taxe professionnelle communale
 b) une taxe professionnelle communale.(90)
-Art. 292
-
-Durée
 Source SILGENEVE PUBLIC, 26
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-1 Ces impôts sont perçus en vertu de délibérations des conseils municipaux, qui sont soumises au référendum
 
+Art. 292 Durée
+1
+Ces impôts sont perçus en vertu de délibérations des conseils municipaux, qui sont soumises au référendum
 municipal à l’approbation du Conseil d’Etat.
-2 L’imposition de centimes additionnels sur les impôts cantonaux et leur taux peuvent être votés pour une durée
+2
+L’imposition de centimes additionnels sur les impôts cantonaux et leur taux peuvent être votés pour une durée
 indéterminée dans les communes de Genève, Carouge, Lancy, Chêne-Bougeries, Vernier et Chêne-Bourg.
-3 Dans les autres communes, l’imposition de centimes additionnels doit être décidée et le taux en être fixé
+3
+Dans les autres communes, l’imposition de centimes additionnels doit être décidée et le taux en être fixé
 chaque année, lors de l’établissement du budget communal et suivant les besoins de la commune.
-4 L’imposition d’une taxe professionnelle communale est, pour toutes les communes qui en décident
+4
+L’imposition d’une taxe professionnelle communale est, pour toutes les communes qui en décident
 l’introduction, votée pour une durée indéterminée.(90)
 
 Titre II
@@ -1636,44 +1818,55 @@ qu’elles exploitent dans la commune,
 3° des personnes morales qui ont leur siège hors de la commune, sur la valeur et le revenu des immeubles
 qu’elles possèdent dans la commune;
 Chiens
-C) sur l’impôt sur les chiens pour les personnes domiciliées ou séjournant plus de 3 mois dans la commune. (159)
+C) sur l’impôt sur les chiens pour les personnes domiciliées ou séjournant plus de 3 mois dans la commune.(159)
 Art. 294 Uniformité d’application des centimes additionnels
-1 Les communes qui appliquent des centimes additionnels sur les impôts cantonaux sur le revenu et la fortune
+1
+Les communes qui appliquent des centimes additionnels sur les impôts cantonaux sur le revenu et la fortune
 des personnes physiques doivent les appliquer à tous les contribuables soumis à ces impôts d’une manière et
 à un taux uniformes.
-2 Elles ne peuvent pas appliquer des centimes additionnels seulement à l’impôt sur le revenu ou seulement à
+2
+Elles ne peuvent pas appliquer des centimes additionnels seulement à l’impôt sur le revenu ou seulement à
 l’impôt sur la fortune, et le taux qu’elles fixent doit être le même pour les deux genres d’impôts.
 Art. 295(101) Fonds de péréquation intercommunale
-1 Il est constitué un fonds de péréquation financière intercommunale géré par le département.
-2 Ce fonds est alimenté par la perception de centimes additionnels sur 20% de l’impôt cantonal sur le bénéfice
+1
+Il est constitué un fonds de péréquation financière intercommunale géré par le département.
+2
+Ce fonds est alimenté par la perception de centimes additionnels sur 20% de l’impôt cantonal sur le bénéfice
 et le capital des personnes morales.(252)
-3 Le Conseil d’Etat fixe chaque année le nombre de centimes à percevoir. Ce dernier correspond à la moyenne
+3
+Le Conseil d’Etat fixe chaque année le nombre de centimes à percevoir. Ce dernier correspond à la moyenne
 pondérée, arrondie au demi-centime inférieur, de l’ensemble des centimes additionnels personnes morales
 perçus par les communes l’année précédente.
-4 Le Conseil d’Etat répartit chaque année la recette du fonds entre les communes, compte tenu des charges
+4
+Le Conseil d’Etat répartit chaque année la recette du fonds entre les communes, compte tenu des charges
 qu’elles doivent assumer et de leur capacité financière.
-Art. 295A(101) Répartition intercommunale
 Source SILGENEVE PUBLIC, 27
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-1 Lorsqu’un contribuable possède des immeubles ou exploite un commerce, une industrie ou une entreprise,
 
+Art. 295A(101) Répartition intercommunale
+1
+Lorsqu’un contribuable possède des immeubles ou exploite un commerce, une industrie ou une entreprise,
 ou a son domicile professionnel dans une autre commune que celle où il est domicilié, les impôts cantonaux
 servant de base à l’application des centimes additionnels communaux sont fractionnés de la manière indiquée
 à l’alinéa 2.
-2 Une part (part privilégiée) égale à 20% au moins et à 80% au plus de chacun des impôts cantonaux sur le
+2
+Une part (part privilégiée) égale à 20% au moins et à 80% au plus de chacun des impôts cantonaux sur le
 revenu et la fortune sert de base d’application à la commune de domicile. Le solde restant après déduction de
 cette part sert de base d’application aux communes intéressées, y compris celle du domicile,
 proportionnellement au revenu et à la fortune afférents à chaque commune par rapport au revenu total et à la
 fortune totale.
-3 Le Conseil d’Etat fixe chaque année par voie réglementaire la part privilégiée de la commune de domicile
+3
+Le Conseil d’Etat fixe chaque année par voie réglementaire la part privilégiée de la commune de domicile
 entre 20% au moins si la commune est de capacité financière forte et 80% au plus si elle est de capacité
 financière faible. Il tient aussi compte de l’importance respective des impôts versés par les contribuables de la
 commune de domicile aux autres communes intéressées, de ceux qu’elle a reçus à ce titre et du taux de ses
 centimes additionnels. La part privilégiée ne peut être abaissée de plus de cinq points d’une année à l’autre.(133)
-4 La part privilégiée d’une commune fusionnée est fixée, pour la première année, à un taux équivalent au taux
+4
+La part privilégiée d’une commune fusionnée est fixée, pour la première année, à un taux équivalent au taux
 le plus élevé des communes ayant fusionné.(246)
-5 Pour les personnes morales qui ont des succursales, des agences, des entreprises ou des immeubles dans
+5
+Pour les personnes morales qui ont des succursales, des agences, des entreprises ou des immeubles dans
 d’autres communes que celle où est fixé leur siège principal, le solde de chacun des impôts cantonaux sur le
 bénéfice et le capital, restant après déduction de la part affectée à la péréquation financière intercommunale,
 sert de base d’application aux communes intéressées, proportionnellement au bénéfice réalisé et au capital
@@ -1685,7 +1878,8 @@ commune du domicile est répartie entre cette commune et celle où le contribuab
 proportionnellement au temps pendant lequel il a habité dans chacune d’elles, la commune du domicile ayant
 seule droit à l’attribution de la part privilégiée prévue à l’article 295A.
 Art. 297 Déclarations des contribuables
-1 Pour permettre d’effectuer le fractionnement de l’impôt cantonal entre les communes intéressées, les
+1
+Pour permettre d’effectuer le fractionnement de l’impôt cantonal entre les communes intéressées, les
 contribuables qui sont imposables dans plusieurs communes doivent, dans leur déclaration pour l’impôt,
 déclarer d’une manière distincte :
 a) la situation, la valeur et le revenu de chacun de leurs immeubles;
@@ -1693,28 +1887,35 @@ b) pour chaque commune dans laquelle ils exploitent un commerce, une industrie o
 exercent une profession, la partie de leur fortune qui y est engagée et le revenu qu’ils en retirent;
 c) la durée du séjour qu’ils ont fait pendant l’année précédente dans une autre commune que celle de leur
 domicile.
-2 Il peut intervenir entre les communes intéressées et les contribuables des accords pour fixer le fractionnement
+2
+Il peut intervenir entre les communes intéressées et les contribuables des accords pour fixer le fractionnement
 de l’impôt cantonal.
 Art. 298 Fixation du taux des centimes additionnels
 Le taux des centimes additionnels imposés par les communes est fixé par elles, sous réserve de l’approbation
 du Conseil d’Etat.
 Art. 299 Répartition par le canton
-1 La répartition entre les communes intéressées des impôts cantonaux sur lesquels les centimes additionnels
+1
+La répartition entre les communes intéressées des impôts cantonaux sur lesquels les centimes additionnels
 communaux sont applicables est faite par le département.
-2 Cette répartition doit être soumise à chaque commune intéressée et au contribuable.
-3 En cas de désaccord entre les communes intéressées ou avec le contribuable, le différend est tranché par le
+2
+Cette répartition doit être soumise à chaque commune intéressée et au contribuable.
+3
+En cas de désaccord entre les communes intéressées ou avec le contribuable, le différend est tranché par le
 chef du département, sauf recours au Conseil d’Etat.(88)
 Art. 300 Perception par le canton
-1 La perception des centimes additionnels communaux est faite par le département, en même temps que celle
+1
+La perception des centimes additionnels communaux est faite par le département, en même temps que celle
 des impôts cantonaux auxquels ils sont afférents.
-2 Le département doit verser mensuellement à chaque commune le montant des centimes additionnels lui
+2
+Le département doit verser mensuellement à chaque commune le montant des centimes additionnels lui
 revenant.
-Art. 300A(168) Informations
-Le département transmet chaque année aux communes des informations nécessaires à l’élaboration de leur
-budget prévisionnel, notamment la production de l’impôt par tranches de revenus.
+
 Source SILGENEVE PUBLIC, 28
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+Art. 300A(168) Informations
+Le département transmet chaque année aux communes des informations nécessaires à l’élaboration de leur
+budget prévisionnel, notamment la production de l’impôt par tranches de revenus.
 
 Titre III
 
@@ -1723,7 +1924,8 @@ Titre III
 Taxe professionnelle communale
 
 Art. 301(150) Assujettissement
-1 Les communes peuvent prélever une taxe annuelle, dénommée taxe professionnelle communale, auprès de
+1
+Les communes peuvent prélever une taxe annuelle, dénommée taxe professionnelle communale, auprès de
 toutes les personnes physiques ou morales dès qu’elles remplissent les conditions d’assujettissement cidessous :
 a) les personnes physiques qui exercent dans le canton une activité lucrative indépendante ou y exploitent
 une entreprise commerciale;
@@ -1738,7 +1940,8 @@ e) les contribuables énumérés aux lettres b, c et d, qui, n’ayant dans le c
 stable, y exercent pour leur compte une activité lucrative, notamment par l’intermédiaire de bureaux de
 domiciliation, de commandes, de publicité, de renseignements, d’agents non indépendants ou de chantiers
 de courte durée.
-2 Ne sont pas assujettis à la taxe professionnelle communale :
+2
+Ne sont pas assujettis à la taxe professionnelle communale :
 a) les personnes physiques qui exercent une activité dépendante, pour cette part d’activité;
 b) les personnes morales exonérées des impôts cantonaux en application de l’article 75, sauf pour la part
 éventuelle de leur activité ayant un caractère commercial;
@@ -1751,38 +1954,42 @@ La taxe professionnelle communale de chaque contribuable est établie sur la bas
 aux chiffres annuels de ses affaires, aux loyers annuels de tous les immeubles, locaux et terrains qu’il occupe
 professionnellement et à l’effectif annuel des personnes travaillant dans son entreprise.
 Art. 303(150) Répartition des éléments de taxation
-1 La taxe d’un contribuable qui exerce son activité sur le territoire de plusieurs communes est calculée pour
+1
+La taxe d’un contribuable qui exerce son activité sur le territoire de plusieurs communes est calculée pour
 chaque commune sur les éléments de taxation afférents à chacune d’elles.
-2 S’il y a contestation quant à l’attribution des éléments de taxation, les autorités de taxation peuvent porter la
+2
+S’il y a contestation quant à l’attribution des éléments de taxation, les autorités de taxation peuvent porter la
 contestation devant le département. Le contribuable ou l'autorité de taxation peuvent recourir au Tribunal
 administratif de première instance contre la décision du département, dans les 30 jours dès sa notification
-conformément aux articles 44 à 52 de la loi de procédure fiscale, du 4 octobre 2001. (245)
+conformément aux articles 44 à 52 de la loi de procédure fiscale, du 4 octobre 2001.(245)
 Art. 303A(150) Double imposition
 Lorsqu’un contribuable assujetti à la taxe professionnelle communale dans une commune genevoise exerce
 également son activité dans d’autres cantons ou à l’étranger, par l’intermédiaire d’un siège, d’un établissement
 stable ou d’une autre forme de base d’activité, telle que décrite à l’article 301, alinéa 1, lettre e, les éléments de
 taxation directement afférents à cette activité hors du canton ne sont pas pris en considération.
 Art. 304(150) Chiffre des affaires
-1 Le chiffre des affaires du contribuable est la somme des prestations brutes qu’il a obtenues pour son propre
+1
+Le chiffre des affaires du contribuable est la somme des prestations brutes qu’il a obtenues pour son propre
 compte et en son nom, en contrepartie de livraisons ou de mise à disposition de marchandises et de biens,
 ainsi que de services rendus.
-2 Sont notamment compris dans le chiffre des affaires :
+2
+Sont notamment compris dans le chiffre des affaires :
 a) les prestations obtenues par le contribuable pour des travaux remis en sous-traitance. Est réservée la
 facturation directe par le sous-traitant aux clients;
 b) la part de son chiffre d’affaires que le contribuable réalise dans un consortium ou une association
 temporaire;
+Source SILGENEVE PUBLIC, 29
+
+rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 c) le fermage que le contribuable reçoit lorsqu’une activité exercée dans des locaux lui appartenant est
 affermée;
 d) lors de la cessation de l’activité du contribuable, les montants bruts provenant de la liquidation de ses
 stocks.
-Source SILGENEVE PUBLIC, 29
-
-rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-3 Ne sont pas compris dans le chiffre des affaires pour autant qu’ils ressortent clairement de la comptabilité :
-
+3
+Ne sont pas compris dans le chiffre des affaires pour autant qu’ils ressortent clairement de la comptabilité :
 a) les rabais et escomptes accordés aux clients;
 b) les impôts à la consommation, tels que la TVA, les taxes à l’importation sur les carburants et les
-combustibles, ainsi que les impôts spéciaux sur les boissons et sur le tabac; (238)
+combustibles, ainsi que les impôts spéciaux sur les boissons et sur le tabac;(238)
 c) les droits de douane;
 d) les émoluments administratifs, pour autant qu’ils constituent des frais directs d’exploitation;
 e) les bénéfices en capital, sauf s’ils constituent le produit d’une activité lucrative, même accessoire;
@@ -1791,70 +1998,93 @@ g) les commissions rétrocédées à des tiers, pour autant que le contribuable 
 h) la valeur des produits consommés par le contribuable et ses employés;
 i) les indemnités d’assurances, sauf celles qui sont acquises en relation avec l’activité lucrative;
 j) le produit de la location non meublée de biens immobiliers.
-4 Le chiffre des affaires des sociétés de base est constitué :
+4
+Le chiffre des affaires des sociétés de base est constitué :
 a) du chiffre des affaires réalisé en Suisse; et
 b) des frais généraux attribuables aux activités à l’étranger majorés de 5%.(252)
-5 Le Conseil d’Etat définit par voie réglementaire la notion de société de base et les frais généraux admis au
+5
+Le Conseil d’Etat définit par voie réglementaire la notion de société de base et les frais généraux admis au
 sens de la présente disposition.(252)
 Art. 305(150) Loyer
-1 Le loyer des locaux occupés professionnellement par le contribuable ne comprend pas les charges de service,
+1
+Le loyer des locaux occupés professionnellement par le contribuable ne comprend pas les charges de service,
 ni le coût des meubles et des installations mobilières spéciales et accessoires.
-2 Lorsque le contribuable est propriétaire de l’immeuble, son loyer présumé correspond à 5% de la valeur fiscale
+2
+Lorsque le contribuable est propriétaire de l’immeuble, son loyer présumé correspond à 5% de la valeur fiscale
 de cet immeuble.
-3 Lorsque le contribuable est au bénéfice d’un droit de superficie, son loyer taxable correspond à la rente due
+3
+Lorsque le contribuable est au bénéfice d’un droit de superficie, son loyer taxable correspond à la rente due
 pour ce droit.
-4 Lorsqu’une partie des locaux occupés par le contribuable est utilisée pour le logement de son personnel, il
+4
+Lorsqu’une partie des locaux occupés par le contribuable est utilisée pour le logement de son personnel, il
 n’est pas tenu compte pour le calcul de la taxe du loyer afférent à ces locaux.
 Art. 306(150) Effectif du personnel
-1 L’effectif du personnel comprend les chefs d’entreprises et les membres de leur famille qui y exercent une
+1
+L’effectif du personnel comprend les chefs d’entreprises et les membres de leur famille qui y exercent une
 activité, l’ensemble du personnel salarié à plein temps, à temps partiel et temporaire, à l’exclusion des apprentis
 sous contrat.
-2 Les contribuables exerçant une activité indépendante, même s’ils travaillent seuls, sont assimilés à des chefs
+2
+Les contribuables exerçant une activité indépendante, même s’ils travaillent seuls, sont assimilés à des chefs
 d’entreprises.
-3 La part de taxe relative au personnel à temps partiel ou temporaire est calculée proportionnellement. Les
+3
+La part de taxe relative au personnel à temps partiel ou temporaire est calculée proportionnellement. Les
 administrateurs qui n’exercent pas une activité continue dans l’entreprise ne sont pas comptés dans l’effectif
 du personnel de celle-ci.
 Art. 307(150) Groupes professionnels
-1 Les contribuables sont classés par l’autorité de taxation dans le groupe professionnel correspondant à leur
+1
+Les contribuables sont classés par l’autorité de taxation dans le groupe professionnel correspondant à leur
 activité principale ou auquel elle peut être rattachée par analogie.
-2 Les coefficients prévus pour les groupes professionnels correspondant aux éventuelles activités accessoires
+2
+Les coefficients prévus pour les groupes professionnels correspondant aux éventuelles activités accessoires
 des contribuables sont applicables au chiffre des affaires provenant de chacune de ces activités distinctes.
-3 La création, la modification et la suppression des groupes professionnels sont de la compétence du Conseil
+3
+La création, la modification et la suppression des groupes professionnels sont de la compétence du Conseil
 d’Etat, par voie de règlement.
 Art. 307A(150) Coefficients
-1 Les coefficients applicables au chiffre des affaires ne peuvent dépasser :
+1
+Les coefficients applicables au chiffre des affaires ne peuvent dépasser :
 a) 1,7‰ sur le chiffre des affaires du commerce de gros ou des entreprises de fabrication;
 b) 3‰ sur le chiffre des affaires du commerce de détail;
 c) 6‰ sur les commissions, les rémunérations de service et les honoraires.
-2 Le coefficient de taxation du loyer est de 5‰.(160)
-3 Le coefficient de taxation de l’effectif du personnel correspond à 10 francs par personne.
+2
+Le coefficient de taxation du loyer est de 5‰.(160)
+3
+Le coefficient de taxation de l’effectif du personnel correspond à 10 francs par personne.
 Art. 307B(150) Calcul des coefficients sur le chiffre des affaires
 Principes
-1 Les coefficients applicables aux chiffres des affaires des différents groupes professionnels sont fixés sur la
-base de l’intensité de rendement moyen des activités prises en considération.
-2 Ces coefficients sont vérifiés régulièrement, d’office ou à la demande des contribuables, au moins tous les 5
-ans.
 Source SILGENEVE PUBLIC, 30
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-3 Un nouveau coefficient ne peut être affecté à un groupe professionnel que dans la mesure où l’on constate
+1
 
+Les coefficients applicables aux chiffres des affaires des différents groupes professionnels sont fixés sur la
+base de l’intensité de rendement moyen des activités prises en considération.
+2
+Ces coefficients sont vérifiés régulièrement, d’office ou à la demande des contribuables, au moins tous les 5
+ans.
+3
+Un nouveau coefficient ne peut être affecté à un groupe professionnel que dans la mesure où l’on constate
 pour l’ensemble de ce groupe une modification sensible et durable des éléments déterminants pour la fixation
 du coefficient antérieur.
 Intensité de rendement
-4 L’intensité de rendement moyen d’un groupe professionnel est déterminée par le rapport entre sa possibilité
+4
+L’intensité de rendement moyen d’un groupe professionnel est déterminée par le rapport entre sa possibilité
 de gain et son chiffre des affaires moyen. La possibilité de gain est la moyenne pondérée des résultats nets
 d’exploitation des contribuables du groupe professionnel considéré.
-5 Le résultat net d’exploitation de chaque contribuable tient compte des charges ordinaires d’exploitation,
+5
+Le résultat net d’exploitation de chaque contribuable tient compte des charges ordinaires d’exploitation,
 notamment des factures des sous-traitants. Ne sont pas pris en considération les charges et les produits
 extraordinaires ainsi que ceux qui sont étrangers à l’activité du groupe professionnel du contribuable.
-6 Les calculs sont effectués sur la base des deux exercices comptables précédant l’année de vérification.
+6
+Les calculs sont effectués sur la base des deux exercices comptables précédant l’année de vérification.
 Echelonnement des coefficients
-7 Le coefficient le plus élevé, soit 6‰, est attribué au groupe professionnel ayant l’intensité de rendement la
+7
+Le coefficient le plus élevé, soit 6‰, est attribué au groupe professionnel ayant l’intensité de rendement la
 plus forte. Les autres coefficients sont échelonnés proportionnellement, en tenant compte des maxima fixés par
 l’article 307A, alinéa 1.
 Règlement
-8 Les modalités d’application des principes énoncés aux alinéas 1 à 7 et les coefficients applicables aux chiffres
+8
+Les modalités d’application des principes énoncés aux alinéas 1 à 7 et les coefficients applicables aux chiffres
 des affaires des groupes professionnels sont fixés par le Conseil d’Etat, par voie de règlement. Il nomme à cette
 fin une commission permanente.
 Art. 308(150) Arrondi
@@ -1864,52 +2094,65 @@ Art. 308A(150) Déduction
 Après fixation du montant annuel arrondi, il est procédé sur chaque taxe à une déduction de 170 francs ou
 jusqu’à concurrence du montant annuel arrondi, s’il est inférieur à 170 francs.
 Art. 308B(150) Taxe minimum
-1 Lorsque le montant fixé en application des articles 308 et 308A est inférieur à 30 francs, une taxe annuelle
+1
+Lorsque le montant fixé en application des articles 308 et 308A est inférieur à 30 francs, une taxe annuelle
 minimum allant jusqu’à ce montant peut être perçue.
-2 Le montant de la taxe minimum doit être le même pour tous les contribuables de la commune. Il doit être
+2
+Le montant de la taxe minimum doit être le même pour tous les contribuables de la commune. Il doit être
 soumis à l’approbation du Conseil d’Etat.
 Art. 308C(150) Dégrèvement linéaire
 Sous réserve de l’approbation du Conseil d’Etat, les communes peuvent prévoir des dégrèvements annuels
 dont le taux doit être identique pour tous les contribuables de la commune.
 Art. 309(150) Rôle des contribuables
-1 Le rôle des contribuables est établi et mis à jour par l’autorité communale de taxation.
-2 Tous les contribuables assujettis à la taxe professionnelle communale sont tenus de s’annoncer
+1
+Le rôle des contribuables est établi et mis à jour par l’autorité communale de taxation.
+2
+Tous les contribuables assujettis à la taxe professionnelle communale sont tenus de s’annoncer
 spontanément auprès de cette autorité.
 Art. 310(150) Taxation
 Principes
-1 Les principes de taxation sont les suivants :
+1
+Les principes de taxation sont les suivants :
 a) les périodes de taxation et de calcul sont de 2 ans chacune. La période de calcul précède la période de
 taxation. La période de taxation comprend une année de révision et une année de reconduction;
 b) la taxe est établie en année de révision, sur la moyenne annuelle des éléments ressortant de la période
 de calcul. Elle est reconduite l’année suivante pour le même montant.
 Déclaration
-2 Les bordereaux sont établis sur la base des déclarations des contribuables. Ceux-ci sont tenus de joindre à
+2
+Les bordereaux sont établis sur la base des déclarations des contribuables. Ceux-ci sont tenus de joindre à
 leur déclaration les documents nécessaires à la taxation et, notamment, leurs bilans, leurs comptes
 d’exploitation et leurs comptes de pertes et profits.
 Bordereaux
-3 Les bordereaux sont traités de la manière suivante :
-a) leur notification est annuelle. Ils doivent être acquittés dans le délai prévu à l'article 24 de la loi relative à
-la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin
-2008;(225)
 Source SILGENEVE PUBLIC, 31
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+3
+
+Les bordereaux sont traités de la manière suivante :
+a) leur notification est annuelle. Ils doivent être acquittés dans le délai prévu à l'article 24 de la loi relative à
+la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin
+2008;(225)
 b) lorsqu’un contribuable possède dans une commune plusieurs établissements ou locaux distincts, il reçoit
 un bordereau unique établi sur les éléments afférents à l’ensemble de ses activités dans cette commune.
+
 Art. 310A(150) Cas particuliers
 Début d’assujettissement
-1 Lorsque la période de calcul ne comprend pas encore deux années complètes d’assujettissement au sens de
+1
+Lorsque la période de calcul ne comprend pas encore deux années complètes d’assujettissement au sens de
 l’article 301, alinéa 1, la taxe professionnelle communale est établie sur la base du premier exercice comptable.
 Si cet exercice est de moins de 12 mois, la taxe ne peut être reconduite l’année suivante.
 Taxe provisoire
-2 L’autorité de taxation peut établir une taxe provisoire pour l’année lorsque les éléments nécessaires au calcul
+2
+L’autorité de taxation peut établir une taxe provisoire pour l’année lorsque les éléments nécessaires au calcul
 de la taxe définitive font encore défaut et qu’une taxe d’office n’est pas justifiée. Cette taxe ne devient définitive
 que dans l’année qui suit la mise à disposition de ces éléments de calcul.
 Changement total d’activité
-3 En cas de changement total du type d’activité, la taxe professionnelle communale est établie comme en début
+3
+En cas de changement total du type d’activité, la taxe professionnelle communale est établie comme en début
 d’assujettissement.
 Cessation d’activité
-4 En cas de cessation d’activité, la taxation est la suivante :
+4
+En cas de cessation d’activité, la taxation est la suivante :
 a) les contribuables qui mettent fin à leur activité lucrative principale sont taxés normalement, sur les bases
 définies à l’article 310, alinéa 1, mais en proportion du temps pendant lequel ils l’ont exercée;
 b) cependant, les effets de la lettre a sont annulés pour les contribuables visés à l’article 301, alinéa 1, lettre
@@ -1925,69 +2168,91 @@ morales, du 23 septembre 1994, et selon les mêmes modalités.(231) Revêtant un
 au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, ces décisions ne sont pas
 sujettes à recours.
 Art. 310D(150) Renseignements
-1 A la demande de l’autorité communale de taxation, le département fournit les renseignements nécessaires à
+1
+A la demande de l’autorité communale de taxation, le département fournit les renseignements nécessaires à
 la détermination de la taxe professionnelle communale.
-2 Conformément à l’article 14 de la loi de procédure fiscale, du 4 octobre 2001, les autres administrations
+2
+Conformément à l’article 14 de la loi de procédure fiscale, du 4 octobre 2001, les autres administrations
 publiques sont également tenues de fournir des informations.(210)
-3 Les renseignements visés aux alinéas 1 et 2 sont soumis au secret le plus absolu, tel que prévu à l’article 313,
+3
+Les renseignements visés aux alinéas 1 et 2 sont soumis au secret le plus absolu, tel que prévu à l’article 313,
 alinéa 1.
 Art. 311(150) Autorité de taxation
-1 L’autorité de taxation est constituée par le maire ou un conseiller administratif.
-2 Cette autorité peut déléguer sa fonction à un adjoint du maire ou à un service municipal placé sous sa
+1
+L’autorité de taxation est constituée par le maire ou un conseiller administratif.
+2
+Cette autorité peut déléguer sa fonction à un adjoint du maire ou à un service municipal placé sous sa
 responsabilité.
-3 Cependant, elle ne peut déléguer sa compétence d’accorder des remises de taxe professionnelle communale
+3
+Cependant, elle ne peut déléguer sa compétence d’accorder des remises de taxe professionnelle communale
 au sens de l’article 317 ainsi que des allégements fiscaux au sens de l’article 310C.
 Art. 312(245)
 Art. 313(150) Secret fiscal et devoirs de fonction
-1 Les membres de l’autorité de taxation prêtent, devant le conseil administratif, le maire ou un de ses adjoints,
+1
+Les membres de l’autorité de taxation prêtent, devant le conseil administratif, le maire ou un de ses adjoints,
 le serment de remplir leurs fonctions avec zèle et impartialité et de garder le secret le plus absolu sur toutes les
 déclarations, documents, opérations et communications dont ils ont eu connaissance.
-2 Toutefois, l’autorité communale de taxation est autorisée à communiquer les renseignements nécessaires à
-l’application de la loi sur le tourisme, du 24 juin 1993, respectivement et exclusivement au personnel de l’autorité
-de perception des taxes de séjour et de tourisme.(181)
-Art. 314(150) Réclamation
 Source SILGENEVE PUBLIC, 32
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-1 Tout contribuable peut présenter une réclamation au sujet de sa taxation.
-2 Les réclamations doivent être motivées et adressées par écrit à l’autorité de taxation, dans un délai de 30
+2
 
-jours à compter de la réception des bordereaux de taxe professionnelle communale, sous peine de forclusion. (245)
-3 L’autorité de taxation se prononce sur la réclamation. Ses décisions sont immédiatement transmises au
-département lorsque celui-ci est chargé du recouvrement de la taxe professionnelle communale. (245)
+Toutefois, l’autorité communale de taxation est autorisée à communiquer les renseignements nécessaires à
+l’application de la loi sur le tourisme, du 24 juin 1993, respectivement et exclusivement au personnel de l’autorité
+de perception des taxes de séjour et de tourisme.(181)
+Art. 314(150) Réclamation
+1
+Tout contribuable peut présenter une réclamation au sujet de sa taxation.
+2
+Les réclamations doivent être motivées et adressées par écrit à l’autorité de taxation, dans un délai de 30
+jours à compter de la réception des bordereaux de taxe professionnelle communale, sous peine de forclusion.(245)
+3
+L’autorité de taxation se prononce sur la réclamation. Ses décisions sont immédiatement transmises au
+département lorsque celui-ci est chargé du recouvrement de la taxe professionnelle communale.(245)
 Art. 315(226) Recours au Tribunal administratif de première instance(236)
-1 Le contribuable peut recourir au Tribunal administratif de première instance contre la décision sur réclamation
+1
+Le contribuable peut recourir au Tribunal administratif de première instance contre la décision sur réclamation
 de l'autorité de taxation, dans les 30 jours dès sa notification conformément aux articles 44 à 52 de la loi de
 procédure fiscale, du 4 octobre 2001.(245)
-2 Sur leur demande, le Tribunal administratif de première instance (236) doit entendre le contribuable ou son
+2
+Sur leur demande, le Tribunal administratif de première instance(236) doit entendre le contribuable ou son
 mandataire et les représentants de l’autorité de taxation de la commune intéressée.
-3 Au cas où des renseignements ayant servi de base à la taxation d’autres contribuables sont fournis au Tribunal
+3
+Au cas où des renseignements ayant servi de base à la taxation d’autres contribuables sont fournis au Tribunal
 administratif de première instance(236), ils ne peuvent être communiqués au contribuable recourant.
 Art. 316(226) Recours à la chambre administrative de la Cour de justice(236)
 En cas de recours du contribuable ou de l’autorité de taxation à la chambre administrative de la Cour de
 justice(236) contre la décision du Tribunal administratif de première instance(236), les dispositions des articles 53 et
 54 de la loi de procédure fiscale, du 4 octobre 2001, s’appliquent par analogie.
 Art. 317(150) Remises
-1 L’autorité communale de taxation peut accorder des remises partielles ou totales de taxe aux contribuables
+1
+L’autorité communale de taxation peut accorder des remises partielles ou totales de taxe aux contribuables
 qui se trouvent, par suite de circonstances indépendantes de leur volonté, dans une situation telle que le
 paiement intégral de la somme due aurait pour eux des conséquences particulièrement dures ou qui ont eu
 recours à des mesures d’assainissement dans l’année de notification du bordereau.
-2 Les demandes de remise doivent être formulées dans un délai de 6 mois, dès la notification du bordereau ou
+2
+Les demandes de remise doivent être formulées dans un délai de 6 mois, dès la notification du bordereau ou
 dès la prise des mesures d’assainissement.
-3 En cas de réclamation ou de recours, le contribuable peut encore formuler cette demande dans les 30 jours
+3
+En cas de réclamation ou de recours, le contribuable peut encore formuler cette demande dans les 30 jours
 de la date où le bordereau litigieux est devenu définitif.
-4 Les décisions de l'autorité de taxation statuant sur une demande de remise ouvrent les mêmes voies de droit
+4
+Les décisions de l'autorité de taxation statuant sur une demande de remise ouvrent les mêmes voies de droit
 que des décisions de taxation.(225)
 Art. 318(150) Autorisation de perception et de recouvrement
-1 Le Conseil d’Etat peut autoriser toute commune qui le demande à procéder elle-même et sans limitation de
+1
+Le Conseil d’Etat peut autoriser toute commune qui le demande à procéder elle-même et sans limitation de
 durée aux formalités de perception et de recouvrement de la taxe professionnelle communale. Ces communes
 agissent alors au nom de l’Etat, sous la signature de l’administration communale.
-2 Les communes au bénéfice de l’autorisation du Conseil d’Etat ne peuvent y renoncer dans un délai de 5 ans,
+2
+Les communes au bénéfice de l’autorisation du Conseil d’Etat ne peuvent y renoncer dans un délai de 5 ans,
 dès son entrée en vigueur. Par la suite, elles doivent respecter un préavis de 12 mois.
 Art. 318A(150) Recouvrement par le canton
-1 Lorsque le département procède au recouvrement de la taxe professionnelle communale, les communes
+1
+Lorsque le département procède au recouvrement de la taxe professionnelle communale, les communes
 concernées lui fournissent à cet effet leur rôle définitif et les montants des bordereaux à percevoir.
-2 En fin d’année, le département remet à ces communes le détail du compte de chaque contribuable.
+2
+En fin d’année, le département remet à ces communes le détail du compte de chaque contribuable.
 Art. 318B(245) Frais
 Les frais occasionnés par la tenue du rôle des contribuables, leur taxation et la perception de la taxe
 professionnelle communale sont à la charge des communes.
@@ -1996,6 +2261,10 @@ L'article 370 de la présente loi ainsi que les dispositions pertinentes de la l
 garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008, et de la loi de
 procédure fiscale, du 4 octobre 2001, sont applicables directement ou par analogie à la taxe professionnelle
 communale.
+
+Source SILGENEVE PUBLIC, 33
+
+rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 
 3e partie
 Titre I
@@ -2007,9 +2276,6 @@ Perception des impôts
 (210)
 
 [Art. 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329,
-Source SILGENEVE PUBLIC, 33
-
-rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 330, 331](210)
 
 Titre II
@@ -2037,7 +2303,7 @@ Titre V
 
 (210)
 
-[Art. 351, 352, 353, 354, 355, 356, 357, 358, 359] (210)
+[Art. 351, 352, 353, 354, 355, 356, 357, 358, 359](210)
 
 Titre VI
 
@@ -2045,17 +2311,20 @@ Perception
 
 (225)
 
-[Art. 360, 361, 362, 363, 363A, 364, 365, 366, 367, 367A] (225)
+[Art. 360, 361, 362, 363, 363A, 364, 365, 366, 367, 367A](225)
 [Art. 368, 369](210)
 Art. 370 Répartition aux communes et frais à leur charge
-1 Les impôts, taxes et centimes additionnels perçus par l’Etat pour le compte des communes sont répartis entre
+1
+Les impôts, taxes et centimes additionnels perçus par l’Etat pour le compte des communes sont répartis entre
 celles-ci et l’Etat par le département conformément à la loi.
-2 Les communes participent aux frais de perception jusqu’à concurrence de 3% du montant perçu chaque
+2
+Les communes participent aux frais de perception jusqu’à concurrence de 3% du montant perçu chaque
 année.(108)
-3 En dérogation à l'alinéa 2, les communes participent aux frais de perception, pour la période du 1 er janvier
+3
+En dérogation à l'alinéa 2, les communes participent aux frais de perception, pour la période du 1er janvier
 2008 au 31 décembre 2009, à concurrence de 4,5% du montant perçu chaque année. Durant la même période,
 le tiers des revenus découlant de cette participation des communes est versé par l'Etat au fonds d'équipement
-communal; ce dernier en est crédité une fois l'an, au bouclement annuel des comptes de l'Etat. (221)
+communal; ce dernier en est crédité une fois l'an, au bouclement annuel des comptes de l'Etat.(221)
 [Art. 371, 371A, 371B](225)
 
 Titre VII
@@ -2063,12 +2332,14 @@ Titre VII
 Recouvrement d’avances
 
 Art. 372 Recouvrement d’avances
-1 Le recouvrement des frais faits par l’Etat, pour travaux exécutés d’office pour le compte de particuliers, en
+1
+Le recouvrement des frais faits par l’Etat, pour travaux exécutés d’office pour le compte de particuliers, en
 vertu des lois en vigueur, est poursuivi contre la partie d’après le mode fixé par le recouvrement des
 contributions directes.
-2 Les frais faits d'office par les communes pour l'entretien ou la correction des chemins privés sont privilégiés
+2
+Les frais faits d'office par les communes pour l'entretien ou la correction des chemins privés sont privilégiés
 sur l'immeuble et recouvrés conformément à l'article 36 de la loi relative à la perception et aux garanties des
-impôts des personnes physiques et des personnes morales, du 26 juin 2008. (225)
+impôts des personnes physiques et des personnes morales, du 26 juin 2008.(225)
 
 Titre VIII
 
@@ -2076,15 +2347,15 @@ Dispositions abrogatoires
 
 Art. 373 Clause abrogatoire
 Sont abrogés :
+Source SILGENEVE PUBLIC, 34
+
+rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 a) la loi du 23 septembre 1885, modifiant l’article 199 de la loi générale du 18 juin 1870, sur les contributions
 publiques ainsi que les articles 15 et 16 de la loi du 9 juillet 1857, sur la Bourse de Genève;
 b) la loi du 29 décembre 1855, autorisant le Conseil d’Etat à exempter des droits de mutation les acquisitions
 d’immeubles faites, par les communes ou par les fondations autorisées, dans un but d’utilité publique;
 c) le titre I (Droits d’enregistrement, de transcription et de timbre) de la loi générale sur les contributions
 publiques, du 9 novembre 1887, collationnée suivant arrêté législatif du 13 mai 1908, à l’exception des
-Source SILGENEVE PUBLIC, 34
-
-rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 articles 215 à 228 et de la loi du 17 juin 1941, lesquels sont maintenus sous réserve de la loi fédérale sur
 les droits de timbre, du 4 octobre 1917;
 d) la loi du 15 juin 1891, modifiant la loi générale du 9 novembre 1887 sur les contributions publiques;
@@ -2123,9 +2394,11 @@ Titre I
 Taxe personnelle
 
 Art. 374(134) Principe
-1 Les Genevois domiciliés dans le canton, les Confédérés et les étrangers au bénéfice d’une attestation ou d’un
+1
+Les Genevois domiciliés dans le canton, les Confédérés et les étrangers au bénéfice d’une attestation ou d’un
 permis de séjour ou d’établissement sont soumis au paiement d’une taxe dite personnelle.
-2 Une seule taxe est perçue par couple marié ou lié par un partenariat enregistré vivant en ménage commun. (231)
+2
+Une seule taxe est perçue par couple marié ou lié par un partenariat enregistré vivant en ménage commun.(231)
 Art. 375(162) Quotité
 Cette taxe, perçue annuellement, est de 25 francs.
 Art. 376 Destination
@@ -2141,13 +2414,13 @@ revenu ne dépasse pas 5 000 francs;(231)
 d) les personnes qui sont de manière régulière au bénéfice des prestations financières prévues par la loi sur
 l’insertion et l'aide sociale individuelle, du 22 mars 2007(239);
 e) (103)
+Source SILGENEVE PUBLIC, 35
+
+rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 f) les personnes âgées de plus de 60 ans et les invalides, qui sont à la charge de leurs parents;
 h) les catégories de chômeurs désignées par le Conseil d’Etat.
 Art. 378(213) Recouvrement
 La taxe est recouvrée par l'administration fiscale.
-Source SILGENEVE PUBLIC, 35
-
-rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 
 Titre II
 
@@ -2171,48 +2444,61 @@ Art. 391(237) Autorité de taxation et de perception
 L'autorité compétente pour procéder à la taxation et à la perception de l'impôt sur les chiens est le
 département(251), soit pour lui l'administration fiscale cantonale.
 Art. 392(237) Principes
-1 Le détenteur de chien (ci-après : détenteur) au sens de la loi sur les chiens, du 18 mars 2011, domicilié dans
+1
+Le détenteur de chien (ci-après : détenteur) au sens de la loi sur les chiens, du 18 mars 2011, domicilié dans
 le canton, est soumis à un impôt annuel.
-2 L'impôt est dû à compter du trimestre dans lequel le chien atteint l'âge de 6 mois et pour autant que la détention
+2
+L'impôt est dû à compter du trimestre dans lequel le chien atteint l'âge de 6 mois et pour autant que la détention
 ait duré au moins un trimestre durant l'année.
-3 Lorsque la détention du chien prend fin en cours d'exercice, il est accordé un remboursement correspondant
+3
+Lorsque la détention du chien prend fin en cours d'exercice, il est accordé un remboursement correspondant
 aux trimestres restant à courir, tout trimestre entamé restant dû.
-4 Les centimes additionnels communaux, ainsi que les taxes destinées à lutter contre les épizooties, au sens
+4
+Les centimes additionnels communaux, ainsi que les taxes destinées à lutter contre les épizooties, au sens
 de la loi sur le fonds cantonal des épizooties, du 18 juin 1938, et à la couverture des dommages provoqués par
 les chiens errants, au sens de la loi sur les chiens, du 18 mars 2011, sont prélevés en même temps que l'impôt
 cantonal.
-5 Il ne peut être perçu sur cet impôt aucun centime additionnel au profit de l'Etat.
-6 L'impôt sur les chiens ne peut faire l'objet d'aucune remise.
+5
+Il ne peut être perçu sur cet impôt aucun centime additionnel au profit de l'Etat.
+6
+L'impôt sur les chiens ne peut faire l'objet d'aucune remise.
 Art. 393(237) Montant de l'impôt
 L'impôt sur les chiens s'élève à :
 a) 50 francs pour le premier chien;
 b) 70 francs pour le deuxième chien;
 c) 100 francs pour le troisième chien et les suivants.
 Art. 394(237) Exonérations
-1 Sont exonérés de l'impôt :
+1
+Sont exonérés de l'impôt :
 a) les détenteurs de chiens d'assistance aux handicapés;
 b) les personnes morales, reconnues d'utilité publique, actives dans la protection des animaux et ayant pour
 but l'accueil de chiens momentanément sans détenteur en vue de leur placement;
 c) les détenteurs de chiens utilitaires affectés à des tâches militaires, de police, de douanes, de garde des
 frontières, de garde de l'environnement et de sauvetage.
-2 Sont réservés les privilèges fiscaux accordés en vertu de l'article 2, alinéa 2, de la loi fédérale sur les
+2
+Sont réservés les privilèges fiscaux accordés en vertu de l'article 2, alinéa 2, de la loi fédérale sur les
 privilèges, les immunités et les facilités, ainsi que sur les aides financières accordés par la Suisse en tant qu’Etat
 hôte, du 22 juin 2007.
-3 Pour bénéficier de l'exonération, le détenteur doit présenter les documents justifiant l'exonération au service
+3
+Pour bénéficier de l'exonération, le détenteur doit présenter les documents justifiant l'exonération au service
 de la consommation et des affaires vétérinaires.
 Art. 395(237) Collaboration entre autorités
-1 Le département chargé du service de la consommation et des affaires vétérinaires transmet au département (251)
+1
+Le département chargé du service de la consommation et des affaires vétérinaires transmet au département(251)
 les données nécessaires à la taxation et à la perception de l'impôt.
-2 Ces données, de nature fiscale, sont consignées dans un fichier constitué sur la base de la banque de données
+2
+Ces données, de nature fiscale, sont consignées dans un fichier constitué sur la base de la banque de données
 visée à l'article 34 de la loi sur les chiens, du 18 mars 2011.
-3 Les départements concernés se communiquent toute information nécessaire à la mise à jour du fichier
+Source SILGENEVE PUBLIC, 36
+
+rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+3
+
+Les départements concernés se communiquent toute information nécessaire à la mise à jour du fichier
 mentionné à l'alinéa 2 et au prélèvement correct de l'impôt.
 Art. 396(237) Autres dispositions applicables
 Les articles 11, 17 à 22, 24, 39 à 57, 59 à 61, 69, 75, 77 et 78 de la loi de procédure fiscale, du 4 octobre 2001,
 et les articles 21 à 30, 32 et 33, 36, 38 et 39, 42 et 43 de la loi relative à la perception et aux garanties des
-Source SILGENEVE PUBLIC, 36
-
-rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 impôts des personnes physiques et des personnes morales, du 26 juin 2008, sont applicables directement ou
 par analogie à l'impôt sur les chiens, sauf dérogations prévues par le présent titre.
 [Art. 397, 398, 399](237)
@@ -2233,8 +2519,8 @@ L’impôt est dû par le détenteur du cyclomoteur.
 Art. 403 Exclusion des centimes additionnels
 Il n’est perçu aucun centime additionnel sur l’impôt prévu par le présent titre.
 Art. 404(166) Perception
-L’impôt est perçu par le département des infrastructures (249) à l’occasion de la délivrance du signe distinctif. Il
-peut déléguer cette compétence.
+L’impôt est perçu par le département de la santé et des mobilités(257) à l’occasion de la délivrance du signe
+distinctif. Il peut déléguer cette compétence.
 Art. 405(166) Montant
 Le montant de l’impôt est de 10 francs.
 Art. 406(166) Dégrèvement
@@ -2257,24 +2543,23 @@ Art. 410(60)
 
 Titre VI
 
-Impôts sur les véhicules à moteur et sur leurs remorques
+(60)
 
 Chapitre I
 
+Impôts sur les véhicules à moteur et sur leurs remorques
 Principe
-
-(60)
 
 Art. 411(228) Assiette
 Il est perçu un impôt annuel sur les véhicules à moteur et sur leurs remorques qui sont immatriculés ou auraient
 dû être immatriculés dans le canton de Genève.
+Source SILGENEVE PUBLIC, 37
+
+rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 Art. 412(166)
 Art. 413 Débiteur
 L’impôt est dû par le détenteur du véhicule à moteur ou de la remorque.
 Art. 414(209) Perception
-Source SILGENEVE PUBLIC, 37
-
-rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 Le Conseil d’Etat désigne le service chargé de la perception de l’impôt.
 
 Chapitre II
@@ -2282,27 +2567,31 @@ Chapitre II
 Tarif
 
 Art. 415(209) Voitures de tourisme
-1 Les véhicules automobiles destinés au transport de personnes et comportant 9 places au plus (y compris celle
+1
+Les véhicules automobiles destinés au transport de personnes et comportant 9 places au plus (y compris celle
 du conducteur) sont taxés d'après la puissance effective de leur moteur calculée en kilowatts (kW) et d'après
 leurs émissions de CO2 exprimées en grammes par kilomètre (g/km).(230)
-2 Le barème est le suivant :
+2
+Le barème est le suivant :
 a) jusqu’à 31 kW
 165 fr.
 b) en sus, par tranche ou fraction de tranche de
 5 kW, jusqu’à 76 kW
 5 fr.
 c) en sus, par tranche ou fraction de tranche de
-20 fr.
 5 kW, jusqu’à 106 kW
+20 fr.
 d) en sus, par tranche ou fraction de tranche de
 5 kW, jusqu’à 141 kW
 30 fr.
 e) en sus, par tranche ou fraction de tranche de 5 kW
 40 fr.
-3 Pour les voitures de tourisme dont la puissance en kW n’est pas répertoriée, le Conseil d’Etat établit un
+3
+Pour les voitures de tourisme dont la puissance en kW n’est pas répertoriée, le Conseil d’Etat établit un
 coefficient de conversion entre la cylindrée et la puissance, charge au détenteur du véhicule d’amener la preuve
 de la puissance inférieure de son véhicule, cas échéant.
-4 Au montant calculé selon le barème susmentionné s'applique – pour les voitures dont la date de première
+4
+Au montant calculé selon le barème susmentionné s'applique – pour les voitures dont la date de première
 mise en circulation est postérieure à l'entrée en vigueur du présent alinéa – un coefficient multiplicateur selon
 le barème suivant :
 émissions de CO2
@@ -2324,12 +2613,14 @@ c)
 malus de 50%
 Le bonus décrit sous la lettre a n'est pas accordé aux voitures diesel non équipées d'un filtre à particules ou ne
 répondant pas aux normes EURO 05 et suivantes.(230)
-5 Pour les voitures de tourisme dont les émissions de CO ne sont pas répertoriées, le système de coefficient
-2
+5
+Pour les voitures de tourisme dont les émissions de CO2 ne sont pas répertoriées, le système de coefficient
 multiplicateur de l'alinéa 4 ne s'applique pas.(230)
 Art. 416 Camions, voitures de livraison, chariots à moteur
-1 Les véhicules automobiles destinés au transport de choses sont taxés d’après leur poids total. (209)
-2 Le barème est le suivant :
+1
+Les véhicules automobiles destinés au transport de choses sont taxés d’après leur poids total.(209)
+2
+Le barème est le suivant :
 a) jusqu'à 600 kg
 180 fr.
 b) de 601 à 1 500 kg
@@ -2346,42 +2637,49 @@ de 3 001 à 3 500 kg
 g) de 3 501 à 4 000 kg
 631 fr.
 h) en sus, par tranche ou fraction de tranche de
-63 fr.(222)
 500 kg
-3 Toutefois, l'impôt ne peut pas excéder 1 780 francs.(222)
+63 fr.(222)
+3
+(222)
+Toutefois, l'impôt ne peut pas excéder 1 780 francs.
 Art. 417(95) Autocars
 Les véhicules automobiles destinés au transport des personnes et comportant 10 places et plus (y compris
 celle du conducteur) sont frappés d’un impôt de 28 francs par place (non compris celle du conducteur).
-Art. 418(209) Motocyclettes, tricycles, quadricycles
-1 Les motocycles, tricycles et quadricycles sont taxés d’après la puissance effective de leur moteur calculée en
-kW.
-2 Le barème est le suivant :
-a) jusqu’à 2 kW
-25 fr.
 Source SILGENEVE PUBLIC, 38
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-b)
-
-en sus, par tranche ou fraction de tranche de
-4 fr.
+Art. 418(209) Motocyclettes, tricycles, quadricycles
+1
+Les motocycles, tricycles et quadricycles sont taxés d’après la puissance effective de leur moteur calculée en
+kW.
+2
+Le barème est le suivant :
+a) jusqu’à 2 kW
+25 fr.
+b) en sus, par tranche ou fraction de tranche de
 1 kW, jusqu’à 20 kW
+4 fr.
 c) en sus, par tranche ou fraction de tranche de
 4 fr.
 5 kW
-3 Pour les motocycles, tricycles et quadricycles dont la puissance en kW n’est pas répertoriée, le Conseil d’Etat
+3
+Pour les motocycles, tricycles et quadricycles dont la puissance en kW n’est pas répertoriée, le Conseil d’Etat
 établit un coefficient de conversion entre la cylindrée et la puissance, charge au détenteur du véhicule d’amener
 la preuve de la puissance inférieure de son véhicule, cas échéant.
 Art. 419(209) Tracteurs
-1 L’impôt sur les tracteurs et les véhicules automobiles agricoles ainsi que les monoaxes est de 96 francs.
-2 L’impôt sur les tracteurs industriels et les tracteurs à sellette est de :
+1
+L’impôt sur les tracteurs et les véhicules automobiles agricoles ainsi que les monoaxes est de 96 francs.
+2
+L’impôt sur les tracteurs industriels et les tracteurs à sellette est de :
 a) pour un poids total jusqu’à 3 500 kg
 300 fr.
 b) pour un poids total supérieur à 3 500 kg
 750 fr.
 Art. 420 Chariots et machines de travail
-1 Les chariots et machines de travail sont taxés d’après leur poids total.(209)
-2 Le barème est le suivant :
+1
+Les chariots et machines de travail sont taxés d’après leur poids total.(209)
+2
+Le barème est le suivant :
 a) jusqu’à 3 500 kg
 77 fr.
 b) plus de 3 500 kg
@@ -2389,44 +2687,57 @@ b) plus de 3 500 kg
 Art. 421(247) Ambulances
 L'impôt sur les ambulances est de 128 francs.
 Art. 422(95) Remorques
-1 Les remorques et semi-remorques destinées au transport de choses sont taxées d’après leur poids total, à
+1
+Les remorques et semi-remorques destinées au transport de choses sont taxées d’après leur poids total, à
 raison de 35 francs par tranche ou fraction de tranche de 500 kg.(209)
-2 Les remorques et semi-remorques de travail et les remorques agricoles sont taxées d’après leur poids total à
+2
+Les remorques et semi-remorques de travail et les remorques agricoles sont taxées d’après leur poids total à
 raison de 10 francs par tranche ou fraction de tranche de 500 kg.(209)
-3 L’impôt frappant une remorque ne peut excéder 640 francs; l’impôt frappant une semi-remorque ne peut
+3
+L’impôt frappant une remorque ne peut excéder 640 francs; l’impôt frappant une semi-remorque ne peut
 excéder 960 francs.(209)
-4 Les remorques et semi-remorques destinées au transport des personnes sont frappées d’un impôt de
+4
+Les remorques et semi-remorques destinées au transport des personnes sont frappées d’un impôt de
 20 francs par place.
-5 Les caravanes et semi-remorques caravanes sont frappées d’un impôt de 40 francs si leur poids total n’excède
+5
+Les caravanes et semi-remorques caravanes sont frappées d’un impôt de 40 francs si leur poids total n’excède
 pas 600 kg et de 71 francs si ce poids excède 600 kg.(209)
-6 Les remorques attelées à un motocycle sont frappées d’un impôt de 15 francs.(209)
+6
+Les remorques attelées à un motocycle sont frappées d’un impôt de 15 francs.(209)
 
 Chapitre III
 
 Dispositions communes
 
 Art. 423(209) Paiement de l’impôt
-1 L’impôt est payable en une fois par période annuelle, avant le 1 er janvier.
-2 Si les plaques de contrôle ou le permis de circulation sont délivrés en cours d’année, l’impôt est dû dès le jour
+1
+L’impôt est payable en une fois par période annuelle, avant le 1er janvier.
+2
+Si les plaques de contrôle ou le permis de circulation sont délivrés en cours d’année, l’impôt est dû dès le jour
 de la délivrance et calculé jusqu’au 31 décembre.
 Art. 424 Dégrèvement
-Dès que les plaques de contrôle sont déposées en mains de l’office cantonal des véhicules (250), l’impôt cesse
+Dès que les plaques de contrôle sont déposées en mains de l’office cantonal des véhicules(250), l’impôt cesse
 d’être dû et le montant correspondant à la période non courue est restitué au détenteur.
 Art. 425 Divisibilité
-1 L'impôt est divisible à raison de 1/365 par jour. (228) Toutefois, en cas de dégrèvement par suite de dépôt des
+1
+L'impôt est divisible à raison de 1/365 par jour.(228) Toutefois, en cas de dégrèvement par suite de dépôt des
 plaques de contrôle, l’impôt effectivement perçu ne peut être inférieur au montant afférent à 30 jours. De même,
 il n’est pas accordé de dégrèvement d’un montant inférieur à celui de l’impôt dû pour 30 jours.
 2 (228)
-3 L’article 105, alinéa 2, de la loi fédérale sur la circulation routière, du 19 décembre 1958, est réservé.
+3
 
-Art. 426(209) Exonération
-1 Sont exonérés de l’impôt les véhicules immatriculés au nom de la Confédération et de l’Etat.
-2 Le Conseil d’Etat a la faculté d’exonérer de tout ou en partie de l’impôt :
-a) les véhicules spécialement aménagés de personnes infirmes dépourvues de ressources financières
-suffisantes;
+L’article 105, alinéa 2, de la loi fédérale sur la circulation routière, du 19 décembre 1958, est réservé.
 Source SILGENEVE PUBLIC, 39
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+
+Art. 426(209) Exonération
+1
+Sont exonérés de l’impôt les véhicules immatriculés au nom de la Confédération et de l’Etat.
+2
+Le Conseil d’Etat a la faculté d’exonérer de tout ou en partie de l’impôt :
+a) les véhicules spécialement aménagés de personnes infirmes dépourvues de ressources financières
+suffisantes;
 b) les véhicules des forains;
 c) les véhicules de faible consommation ou peu polluants, pour une durée maximum de 3 ans depuis leur
 première immatriculation;
@@ -2440,22 +2751,29 @@ Art. 428 Permis à court terme
 Pour les véhicules au bénéfice d’un permis de circulation à court terme, l’impôt est remplacé par un émolument
 journalier fixé par le Conseil d’Etat.
 Art. 429(209) Non-paiement de l’impôt
-1 Lorsqu’à l’échéance, l’impôt n’est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel,
+1
+Lorsqu’à l’échéance, l’impôt n’est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel,
 fixé par le Conseil d’Etat, peut être exigé. De plus, un intérêt annuel de 5% est dû dès l’échéance du rappel.
-2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, l’office cantonal des véhicules (250) prononce le retrait
+2
+Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, l’office cantonal des véhicules(250) prononce le retrait
 des plaques et, au besoin, les fait saisir par la police, sans préjudice des sanctions pénales prévues par la loi.
-3 Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens
+3
+Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens
 de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 Art. 430(209) Réclamation – Recours
-1 Le contribuable peut adresser au service notificateur une réclamation écrite contre la décision de taxation,
+1
+Le contribuable peut adresser au service notificateur une réclamation écrite contre la décision de taxation,
 dans les 30 jours qui suivent sa notification.
-2 Le contribuable peut s’opposer à la décision sur réclamation du service notificateur en s’adressant, dans les
+2
+Le contribuable peut s’opposer à la décision sur réclamation du service notificateur en s’adressant, dans les
 30 jours à compter de la notification de la décision attaquée, au Tribunal administratif de première instance(236).
 Art. 430A(209) Prescription
 La perception et le remboursement d’impôt se prescrivent dans un délai de 5 ans, non compris l’année courante.
 Art. 431 Dispositions d’exécution
-1 Le Conseil d’Etat édicte les prescriptions nécessaires à l’exécution du présent titre.
-2 Il fixe notamment l’impôt perçu en cas de délivrance d’un permis de circulation collectif.
+1
+Le Conseil d’Etat édicte les prescriptions nécessaires à l’exécution du présent titre.
+2
+Il fixe notamment l’impôt perçu en cas de délivrance d’un permis de circulation collectif.
 
 Titre VII
 
@@ -2475,19 +2793,23 @@ canton de Genève.
 Art. 433(115) Débiteur
 L’impôt est dû par le détenteur du bateau.
 Art. 433A(115) Paiement de l’impôt
-1 L’impôt est payable en une fois par période annuelle, avant le 31 mars. (228)
-2 Si le permis de navigation est délivré en cours d’année fiscale, l’impôt est dû dès le premier jour du mois où
+1
+L’impôt est payable en une fois par période annuelle, avant le 31 mars.(228)
+2
+Si le permis de navigation est délivré en cours d’année fiscale, l’impôt est dû dès le premier jour du mois où
 l’immatriculation a lieu et est calculé jusqu’au 31 mars de l’année suivante.(228)
-3 Lorsque le permis de navigation est remis à l’autorité émettrice, l’impôt cesse d’être dû et le montant
+3
+Lorsque le permis de navigation est remis à l’autorité émettrice, l’impôt cesse d’être dû et le montant
 correspondant à la période non courue est restitué au détenteur. Le montant remboursé est calculé dès le
-premier jour du mois où la restitution du permis est intervenue. Cependant, l’impôt perçu ne peut être inférieur
-au montant dû pour 30 jours. Les montants inférieurs à 10 francs ne sont pas remboursés.(228)
-4 Reste réservé l’article 61, alinéas 2 et 3, de la loi fédérale sur la navigation intérieure, du 3 octobre 1975.
-Art. 433B(209) Perception
-Le Conseil d’Etat désigne le service chargé de la perception de l’impôt.
 Source SILGENEVE PUBLIC, 40
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+premier jour du mois où la restitution du permis est intervenue. Cependant, l’impôt perçu ne peut être inférieur
+au montant dû pour 30 jours. Les montants inférieurs à 10 francs ne sont pas remboursés.(228)
+4
+Reste réservé l’article 61, alinéas 2 et 3, de la loi fédérale sur la navigation intérieure, du 3 octobre 1975.
+Art. 433B(209) Perception
+Le Conseil d’Etat désigne le service chargé de la perception de l’impôt.
 
 Chapitre II
 
@@ -2531,28 +2853,38 @@ f) plaque professionnelle
 150 fr.
 
 Art. 435(115) Exemption, réduction de l’impôt
-1 Sont exemptés de l’impôt les bateaux dont le détenteur est une autorité fédérale, cantonale ou communale,
+1
+Sont exemptés de l’impôt les bateaux dont le détenteur est une autorité fédérale, cantonale ou communale,
 ainsi que ceux des sociétés de sauvetage reconnues.
-2 Les bateaux de location et ceux servant au transport professionnel de personnes bénéficient d’une réduction
+2
+Les bateaux de location et ceux servant au transport professionnel de personnes bénéficient d’une réduction
 de 50%.
 Art. 436(209) Non-paiement de l’impôt
-1 Lorsqu’à l’échéance, l’impôt n’est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel,
+1
+Lorsqu’à l’échéance, l’impôt n’est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel,
 fixé par le Conseil d’Etat, peut être exigé. De plus, un intérêt annuel de 5% est dû dès l’échéance du rappel.
-2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, l’office cantonal des véhicules (250) prononce le retrait
+2
+Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, l’office cantonal des véhicules(250) prononce le retrait
 du permis de navigation et, au besoin, le fait saisir par la police, sans préjudice des sanctions pénales prévues
 par la loi.
-3 Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens
+3
+Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens
 de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 Art. 437(228)
 Art. 437A(209) Réclamation – Recours
-1 Le contribuable peut adresser au service notificateur une réclamation écrite contre la décision de taxation,
+1
+Le contribuable peut adresser au service notificateur une réclamation écrite contre la décision de taxation,
 dans les 30 jours qui suivent sa notification.
-2 Le contribuable peut s’opposer à la décision sur réclamation du service notificateur en s’adressant, dans les
-30 jours à compter de la notification de la décision attaquée, au Tribunal administratif de première instance (236).
+2
+Le contribuable peut s’opposer à la décision sur réclamation du service notificateur en s’adressant, dans les
+30 jours à compter de la notification de la décision attaquée, au Tribunal administratif de première instance(236).
 Art. 437B(209) Prescription
 La perception et le remboursement d’impôt se prescrivent dans un délai de 5 ans, non compris l’année courante.
 Art. 437C(209) Dispositions d’exécution
 Le Conseil d’Etat édicte les prescriptions nécessaires à l’exécution du présent titre.
+Source SILGENEVE PUBLIC, 41
+
+rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 
 Titre VIII
 
@@ -2564,9 +2896,6 @@ Titre IX
 
 (238)
 
-Source SILGENEVE PUBLIC, 41
-
-rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 [Art. 443, 444, 445](238)
 [Art. 446, 447](208)
 Art. 448(238)
@@ -2582,10 +2911,12 @@ Titre X
 Taxes sur les compagnies d’assurance contre l’incendie
 
 Art. 455(167) Principe
-1 Les compagnies d’assurance privées contre l’incendie qui opèrent dans le canton sont soumises, à titre de
+1
+Les compagnies d’assurance privées contre l’incendie qui opèrent dans le canton sont soumises, à titre de
 contribution aux frais nécessités par le service de prévention et de lutte contre les incendies, à une taxe annuelle
 minimale de 5 centimes pour 1 000 francs de la somme assurée par elles l’année précédente.
-2 Un taux supérieur de cette taxe annuelle peut être fixé conventionnellement.
+2
+Un taux supérieur de cette taxe annuelle peut être fixé conventionnellement.
 Art. 456(167) Obligation des compagnies d’assurance
 Les compagnies d’assurance doivent indiquer chaque année, avant la fin avril, au département(251), le montant
 de la somme assurée l’année précédente.
@@ -2604,11 +2935,14 @@ Titre XI
 Dispositions communes
 
 Art. 458(171) Adaptation au coût de la vie
-1 Le Conseil d’Etat peut, par règlement, adapter périodiquement au coût de la vie les montants des contributions
+1
+Le Conseil d’Etat peut, par règlement, adapter périodiquement au coût de la vie les montants des contributions
 nominales prévues dans la quatrième partie de la présente loi, ou de certaines d’entre elles.
-2 Le règlement doit être arrêté au plus tard le 31 octobre de l’année précédant celle pour laquelle la contribution
+2
+Le règlement doit être arrêté au plus tard le 31 octobre de l’année précédant celle pour laquelle la contribution
 est due.
-3 L’adaptation ne peut dépasser en quotité le rapport entre le dernier indice genevois des prix à la consommation
+3
+L’adaptation ne peut dépasser en quotité le rapport entre le dernier indice genevois des prix à la consommation
 et celui du mois de janvier 1991, ou du mois de l’entrée en vigueur de la dernière augmentation légale ultérieure
 du montant de la contribution en cause.
 
@@ -2619,23 +2953,28 @@ du montant de la contribution en cause.
 Dispositions finales et transitoires
 
 Art. 459(234) Dispositions transitoires
-1 Les membres des commissions de réclamation instituées par l’article 312 nommés au moment de l’entrée en
-vigueur de la présente modification restent en fonction jusqu’au 31 mai 2011. Le mandat suivant court du 1 er
-juin 2011 au 31 mai 2014. Dès 2014, la durée du mandat et le moment du renouvellement correspondent à ce
-qui est prévu par l’article 2, alinéa 2, de la loi sur les commissions officielles, du 18 septembre 2009.
-Modification du 15 octobre 2015
-2 Les commissions de réclamation en matière de taxe professionnelle communale sont dissoutes de plein droit
-dès l'entrée en vigueur de la loi 11458. Les réclamations pendantes devant ces commissions et formées avant
 Source SILGENEVE PUBLIC, 42
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+1
+
+Les membres des commissions de réclamation instituées par l’article 312 nommés au moment de l’entrée en
+vigueur de la présente modification restent en fonction jusqu’au 31 mai 2011. Le mandat suivant court du 1er
+juin 2011 au 31 mai 2014. Dès 2014, la durée du mandat et le moment du renouvellement correspondent à ce
+qui est prévu par l’article 2, alinéa 2, de la loi sur les commissions officielles, du 18 septembre 2009.
+Modification du 15 octobre 2015
+2
+Les commissions de réclamation en matière de taxe professionnelle communale sont dissoutes de plein droit
+dès l'entrée en vigueur de la loi 11458. Les réclamations pendantes devant ces commissions et formées avant
 son entrée en vigueur sont transmises d'office aux autorités de taxation en matière de taxe professionnelle
 communale.(245)
 
 Extrait des dispositions transitoires de la modification du 16 octobre 1986
 Art. 4 Dispositions transitoires
-1 (sans objet à ce jour)
-2 Les prestations périodiques provenant de la prévoyance professionnelle, reçues jusqu’au 31 décembre 2001,
+1
+(sans objet à ce jour)
+2
+Les prestations périodiques provenant de la prévoyance professionnelle, reçues jusqu’au 31 décembre 2001,
 ne sont imposables qu’à concurrence de :
 a) 75% si le contribuable a versé entièrement les cotisations sur lesquelles se fonde sa prétention;
 b) 90% si le contribuable n’a versé qu’en partie, mais au moins 20% des cotisations sur lesquelles se fonde
@@ -2679,12 +3018,6 @@ pas aux mêmes articles de l’annexe
 générale sur les contributions publiques
 avec les autres lois d’impôts et de taxes
 7. n.t. : 266-268
-8. n.t. : 54 phr. 3, 58/2, 58/4, titre I-VI de la
-troisième partie (319-371)
-(articles de l’annexe 1958 correspondant
-à ceux du ROLG 1928)
-9. n.t. : 292/2
-10. n.t. : titre IX de la quatrième partie (443454)
 
 Date
 d'adoption
@@ -2719,19 +3052,17 @@ vigueur
 28.11.1928
 
 17.11.1928
-01.12.1928
 
 01.01.1929
-12.01.1929
-
-22.03.1930
-28.06.1930
-
-19.05.1930
-15.09.1930
 Source SILGENEVE PUBLIC, 43
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+8. n.t. : 54 phr. 3, 58/2, 58/4, titre I-VI de la
+troisième partie (319-371)
+(articles de l’annexe 1958 correspondant
+à ceux du ROLG 1928)
+9. n.t. : 292/2
+10. n.t. : titre IX de la quatrième partie (443454)
 (articles de l’annexe 1958 correspondant
 à ceux du ROLG 1930)
 11. n.t. : 77/b; a. : 80-91
@@ -2783,14 +3114,16 @@ celui du ROLG 1946)
 n.t. : 21/8°, 31, 33/2, 377
 (l’article 377 de l’annexe 1958
 correspond à celui du ROLG 1948)
-31. n.t. : 421, 423
-(articles de l’annexe 1958 correspondant
-à ceux du ROLG 1948)
-32. n.t. : 112, 214, 217-219, 221, 224, 227,
-261, 263-265, 285
-33. n. : 21/11°-13°, 32bis, 66bis;
-n.t. : 11, 21/8°, 31-32, 33, 50
-34. n.t. : 33
+
+01.12.1928
+
+12.01.1929
+
+22.03.1930
+28.06.1930
+
+19.05.1930
+15.09.1930
 
 29.12.1932
 29.12.1932
@@ -2858,24 +3191,17 @@ n.t. : 11, 21/8°, 31-32, 33, 50
 17.12.1947
 01.01.1948
 
-06.11.1948
-
-14.12.1948
-
-10.06.1950
-
-01.08.1950
-
-18.10.1952
-
-01.01.1953
-
-31.10.1953
-
-01.01.1954
 Source SILGENEVE PUBLIC, 44
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+31. n.t. : 421, 423
+(articles de l’annexe 1958 correspondant
+à ceux du ROLG 1948)
+32. n.t. : 112, 214, 217-219, 221, 224, 227,
+261, 263-265, 285
+33. n. : 21/11°-13°, 32bis, 66bis;
+n.t. : 11, 21/8°, 31-32, 33, 50
+34. n.t. : 33
 35. n. : 390; n.t. : 387
 (articles de l’annexe 1958 correspondant
 à ceux du ROLG 1953)
@@ -2926,17 +3252,23 @@ partie, section 9 du chap. II du titre VI de
 la quatrième partie;
 n.t. : 7, 56, 75/1b, 111/1g-h, 129-131,
 133-134, 143/4, 289, 302bis, 309/1,
-355/2, quatrième partie, titre V de la
-quatrième partie, chap. III du titre V de la
-quatrième partie, chap. IV du titre VI de
-la quatrième partie, 430
-52. n. : 74/2, 75/1f;
-a. : 75/1c in fine, 75/1e in fine
-53. n. : 406/a 3°; n.t. : 400/2, 406/a 1°-2°
-54. n.t. : 117; a. : 121-123, 144
 
+06.11.1948
+
+14.12.1948
+
+10.06.1950
+
+01.08.1950
+
+18.10.1952
+
+01.01.1953
+
+31.10.1953
 28.12.1953
 
+01.01.1954
 06.02.1954
 
 13.12.1954
@@ -2989,18 +3321,17 @@ a. : 75/1c in fine, 75/1e in fine
 01.01.1959
 01.04.1959
 
-06.03.1959
-
-01.01.1959
-
-19.12.1959
-19.12.1959
-
-30.12.1959
-01.01.1960
 Source SILGENEVE PUBLIC, 45
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+355/2, quatrième partie, titre V de la
+quatrième partie, chap. III du titre V de la
+quatrième partie, chap. IV du titre VI de
+la quatrième partie, 430
+52. n. : 74/2, 75/1f;
+a. : 75/1c in fine, 75/1e in fine
+53. n. : 406/a 3°; n.t. : 400/2, 406/a 1°-2°
+54. n.t. : 117; a. : 121-123, 144
 55. n.t. : 295/3
 56. n.t. : 443/2
 57. n. : 128/2; n.t. : 121-122, 174/1d
@@ -3050,21 +3381,21 @@ quatrième partie (442I-442J), chap. V du
 titre VIII de la quatrième partie, 442K,
 chap. VI du titre VIII de la quatrième
 partie, 442L;
-n.t. : titre VIII de la quatrième partie,
-438-440, 441-442
-81. n.t. : 457
-82. n. : 350/3
-83. n. : titre IIA de la première partie (88-90,
-90A, 91, 91A);
-n.t. : 21/g
-84. n.t. : 391/1
 
+06.03.1959
+
+01.01.1959
+
+19.12.1959
+19.12.1959
 19.02.1960
 25.03.1960
 29.04.1960
 26.11.1960
 26.11.1960
 
+30.12.1959
+01.01.1960
 01.01.1960
 06.05.1960
 12.06.1960
@@ -3128,20 +3459,17 @@ n.t. : 21/g
 06.11.1965
 01.01.1967
 
-10.09.1966
-07.10.1966
-12.11.1966
-
-01.01.1967
-19.11.1966
-01.01.1967
-
-02.12.1966
-
-14.01.1967
 Source SILGENEVE PUBLIC, 46
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+n.t. : titre VIII de la quatrième partie,
+438-440, 441-442
+81. n.t. : 457
+82. n. : 350/3
+83. n. : titre IIA de la première partie (88-90,
+90A, 91, 91A);
+n.t. : 21/g
+84. n.t. : 391/1
 85. n.t. : 2/2, 4A/2
 86. n.t. : 11/1, 21/p, 21A/b, 31/1, 32, 32A/1,
 32B/1, 51, 65, 73/1, 73/4, 377/e
@@ -3191,17 +3519,20 @@ d.t. : 293/B phr.1, 295/2
 n.t. : 17/1, 21/f, 32B/2b, 48/a-b, 48/d-e,
 section 1 du chap. II du titre I de la
 première partie, 60, 64, 66/a, 66/f, 6768, 73, 80/2, 88/1, 415/3;
-a. : 19 (d. : 18A >> 19), 74;
-n. : 48A/c 1°;
-n.t. : 20, 48/c
-103. n.t. : 21/q, 21A/b; a. : 377/e
-104. n. : 360/3; n.t. : 84/a, 86/1; a. : 81/3
-105. n.t. : 75/1e-f
-106. n.t. : 326/1, 331, 332
 
+10.09.1966
+07.10.1966
+12.11.1966
+
+01.01.1967
+19.11.1966
+01.01.1967
+
+02.12.1966
 16.12.1966
 16.03.1967
 
+14.01.1967
 01.01.1967
 01.01.1967
 
@@ -3259,19 +3590,16 @@ n.t. : 20, 48/c
 
 01.01.1975
 
-01.01.1976
-21.02.1975
-21.02.1975
-08.10.1976
-29.09.1977
-
-01.01.1975
-01.03.1975
-20.11.1976
-19.11.1977
 Source SILGENEVE PUBLIC, 47
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+a. : 19 (d. : 18A >> 19), 74;
+n. : 48A/c 1°;
+n.t. : 20, 48/c
+103. n.t. : 21/q, 21A/b; a. : 377/e
+104. n. : 360/3; n.t. : 84/a, 86/1; a. : 81/3
+105. n.t. : 75/1e-f
+106. n.t. : 326/1, 331, 332
 107. n.t. : 87/1, 91A
 108. n. : 362/4;
 n.t. : 321 (note), 321/2-3, 331/1, 337,
@@ -3321,16 +3649,19 @@ n.t. : 347/2 premier paragraphe, 347/3
 141. d.t. : 21/h 2° (pour l’année 1986)
 142. d.t. : 21/h 2° devenu sans objet
 143. n.t. : 21/h 2°
-144. n. : 31A
-145. n.t. : 64/1-2
-146. n.t. : 21/q
-147. n. : (d. : 31A >> 31B) 31A; n.t. : 32A/2
-148. n. : 21/u
-149. n.t. : 21A/a, 347/2 premier paragraphe
 
+01.01.1976
+21.02.1975
+21.02.1975
+08.10.1976
+29.09.1977
 10.11.1978
 10.11.1978
 
+01.01.1975
+01.03.1975
+20.11.1976
+19.11.1977
 01.07.1978
 01.01.1979
 
@@ -3404,12 +3735,6 @@ n.t. : 347/2 premier paragraphe, 347/3
 11.11.1983
 —
 11.11.1983
-01.12.1983
-01.12.1983
-12.04.1984
-09.11.1984
-14.03.1985
-21.06.1985
 
 01.01.1982
 10.07.1982
@@ -3425,15 +3750,15 @@ n.t. : 347/2 premier paragraphe, 347/3
 01.01.1986
 01.01.1987
 01.01.1987
-01.01.1984
-01.01.1984
-01.01.1985
-01.01.1985
-01.01.1986
-01.09.1985
 Source SILGENEVE PUBLIC, 48
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+144. n. : 31A
+145. n.t. : 64/1-2
+146. n.t. : 21/q
+147. n. : (d. : 31A >> 31B) 31A; n.t. : 32A/2
+148. n. : 21/u
+149. n.t. : 21A/a, 347/2 premier paragraphe
 150. n. : 308A;
 n. : 303A, 307A-307B, 308B-308C,
 310A-310D, 318A-318C, 347/2f;
@@ -3483,16 +3808,21 @@ n.t. : 347/2 premier paragraphe
 a. : 401, 412
 167. n.t. : 455-456
 168. n. : 300A; n.t. : 14A, 65A
-169. n. : 17/7; n.t. : 17/3, 17/6, 89/5; a. :
-89/3
-170. n.t. : 4, 4A
-171. n. : titre XI de la quatrième partie, 458
-172. n.t. : 347/2 phr. 3
-173. n.t. : 21/e
-174. n.t. : 16/2e, 21/f, 31A/1
 
+01.12.1983
+01.12.1983
+12.04.1984
+09.11.1984
+14.03.1985
+21.06.1985
 21.06.1985
 
+01.01.1984
+01.01.1984
+01.01.1985
+01.01.1985
+01.01.1986
+01.09.1985
 01.01.1985
 01.01.1986
 
@@ -3548,26 +3878,19 @@ a. : 401, 412
 
 25.01.1990
 13.09.1990
-09.11.1990
 
 01.08.1990
 01.01.1991
-01.01.1991
-
-28.11.1991
-19.12.1991
-18.09.1992
-02.10.1992
-15.10.1992
-
-01.01.1992
-01.01.1992
-01.01.1993
-01.01.1993
-01.01.1993
 Source SILGENEVE PUBLIC, 49
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+169. n. : 17/7; n.t. : 17/3, 17/6, 89/5; a. :
+89/3
+170. n.t. : 4, 4A
+171. n. : titre XI de la quatrième partie, 458
+172. n.t. : 347/2 phr. 3
+173. n.t. : 21/e
+174. n.t. : 16/2e, 21/f, 31A/1
 175. n.t. : 353/1
 176. n. : 33A
 177. n. : 10B
@@ -3618,19 +3941,26 @@ n.t. : 371A/1b, 371A/2
 n.t. : 316, 359/1-2;
 a. : 449
 202. n.t. : 347/2
-203. n. : 76/5-7;
-a. : 10/1, 10A, 10B, 12, 17, 21/k-m,
-30A, 45/1-2, 45/4-5
-204. a. : 2, 3, 3A, 4, 4A-4B, 5-9, 11, 13-14,
-14A, 15
-205. a. : 34-42, 43/1-2, 44-51A, 53-56, 58
-206. a. : 16, 18-20, 21A, 24-29,
 
+09.11.1990
+
+01.01.1991
+
+28.11.1991
+19.12.1991
+18.09.1992
+02.10.1992
+15.10.1992
 15.10.1992
 18.12.1992
 14.01.1993
 11.03.1993
 
+01.01.1992
+01.01.1992
+01.01.1993
+01.01.1993
+01.01.1993
 01.01.1994
 01.01.1993
 13.03.1993
@@ -3705,23 +4035,18 @@ a. : 10/1, 10A, 10B, 12, 17, 21/k-m,
 01.01.2000
 
 18.05.2000
-31.08.2000
 
-01.01.2001
-01.01.2001
-
-22.09.2000
-
-01.01.2001
-
-22.09.2000
-22.09.2000
-
-01.01.2001
 01.01.2001
 Source SILGENEVE PUBLIC, 50
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+203. n. : 76/5-7;
+a. : 10/1, 10A, 10B, 12, 17, 21/k-m,
+30A, 45/1-2, 45/4-5
+204. a. : 2, 3, 3A, 4, 4A-4B, 5-9, 11, 13-14,
+14A, 15
+205. a. : 34-42, 43/1-2, 44-51A, 53-56, 58
+206. a. : 16, 18-20, 21A, 24-29,
 207. a. : 21, 22-23, 30, 30B, 31-31C, 3232C, 33-33C, 43/3, 52, 57, 59, 88-91A
 208. n. : 444/4-5;
 n.t. : 444/1, 445, 448/1;
@@ -3772,16 +4097,21 @@ a. : 219/2
 a. : 425/2, 437
 229. n.t. : 293/B phr. 1, 295/2
 230. n. : 415/4, 415/5; n.t. : 415/1
-231. n. : 80A;
-n.t. : 76/2, 82/5, 310C phr. 1, 374/2,
-377/c
-232. n.t. : 78
-233. n.t. : rectification selon 7C/1, B 2 05
-(266, 395/4, 404, 444/3, 448/1, 448/2,
-450/1, 452)
+
+31.08.2000
+
+01.01.2001
 
 22.09.2000
 
+01.01.2001
+
+22.09.2000
+22.09.2000
+22.09.2000
+
+01.01.2001
+01.01.2001
 01.01.2001
 
 26.11.2000
@@ -3846,21 +4176,19 @@ n.t. : 76/2, 82/5, 310C phr. 1, 374/2,
 
 27.09.2009
 27.09.2009
-27.09.2009
 
 01.01.2009
 01.01.2010
-01.01.2010
-
-07.03.2010
-18.05.2010
-
-05.08.2010
-18.05.2010
-
 Source SILGENEVE PUBLIC, 51
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+231. n. : 80A;
+n.t. : 76/2, 82/5, 310C phr. 1, 374/2,
+377/c
+232. n.t. : 78
+233. n.t. : rectification selon 7C/1, B 2 05
+(266, 395/4, 404, 444/3, 448/1, 448/2,
+450/1, 452)
 234. n. : 5e partie, 459;
 n.t. : 312/6
 235. n.t. : 175/b, 198/r, 212/3, 220/1, 276/h;
@@ -3912,9 +4240,16 @@ section 2 du chap. I du titre III de la
 n.t. : 293/B phr. 1, 295/2
 253. n.t. : 289 (note), 289/1
 254. n.t. : 457
-255. n.t. : rectification selon 7C/1, B 2 05
-(266)
-256. n. : 426/2d
+
+27.09.2009
+
+01.01.2010
+
+07.03.2010
+18.05.2010
+
+05.08.2010
+18.05.2010
 
 02.07.2010
 
@@ -3988,14 +4323,26 @@ n.t. : 293/B phr. 1, 295/2
 
 13.09.2019
 30.10.2020
-31.08.2021
 
 09.11.2019
 01.01.2021
+Source SILGENEVE PUBLIC, 52
+
+rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+255. n.t. : rectification selon 7C/1, B 2 05
+(266)
+256. n. : 426/2d
+257. n.t. : rectification selon 7C/1, B 2 05
+(82/4, 266, 404)
+
+31.08.2021
+
 31.08.2021
 
 28.01.2022
+29.08.2023
 
 01.11.2022
+29.08.2023
 
-Source SILGENEVE PUBLIC, 52
+Source SILGENEVE PUBLIC, 53
