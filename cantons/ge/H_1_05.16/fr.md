@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05.16"
 title: "Règlement sur les patrouilleurs et patrouilleuses scolaires adultes"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218577/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231804/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31352"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE H 1 05.16: Règlement sur les patrouilleurs et patrouilleuses scolaires adu
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 29 août 2023
 
 Règlement sur les patrouilleurs
 et patrouilleuses scolaires
@@ -48,8 +48,7 @@ le trafic routier et en les habituant à mettre en pratique les règles de la ci
 Art. 3
 Engagement et supervision
 1 Les patrouilleuses sont engagées par les communes et sont aux frais de celles-ci.
-2 Leur engagement doit être préalablement agréé par le département de la sécurité, de la population et de la
-santé(10) (ci-après : département).
+2 Leur engagement doit être préalablement agréé par le département des institutions et du numérique (11) (ciaprès : département).
 3 A titre exceptionnel et sur présentation de justificatifs, les communes qui rencontrent des difficultés
 momentanées en matière de recrutement ou de gestion des patrouilleuses peuvent demander au département
 l'autorisation de mandater, à leurs frais, une entreprise de sécurité. L'autorisation est délivrée pour une durée
@@ -132,6 +131,7 @@ Modifications :
 8. n.t. : rectification selon 7C/1, B 2 05 (3/2)
 9. n.t. : rectification selon 7C/1, B 2 05 (3/2)
 10. n.t. : rectification selon 7C/1, B 2 05 (3/2)
+11. n.t. : rectification selon 7C/1, B 2 05 (3/2)
 
 Date
 d'adoption
@@ -153,6 +153,7 @@ vigueur
 04.09.2018
 14.05.2019
 31.08.2021
+29.08.2023
 
 01.01.1994
 28.02.2006
@@ -164,5 +165,6 @@ vigueur
 04.09.2018
 14.05.2019
 31.08.2021
+29.08.2023
 
 Source SILGENEVE PUBLIC, 2
