@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 10.01"
 title: "Règlement d'application de la loi fédérale sur les étrangers"
 lang: "fr"
-version: "2022-04-13"
-source: "https://www.lexfind.ch/tolv/218533/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231791/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31816"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE F 2 10.01: Règlement d'application de la loi fédérale sur les étrangers
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 13 avril 2022
+Dernières modifications au 29 août 2023
 
 Règlement d'application de la loi
 fédérale sur les étrangers
@@ -45,11 +45,11 @@ d’autre part, sur la libre circulation des personnes, du 21 juin 1999, ou
 b) de l'accord amendant la convention du 4 janvier 1960 instituant l’Association européenne de libre-échange,
 du 21 juin 2001.
 Art. 2(5)
-Département compétent
-1 Le département de la sécurité, de l'emploi et de la santé (8) (ci-après : département) est chargé de l'application
-du présent règlement.
-2 Il peut déléguer tout ou partie de ses attributions aux offices qui lui sont subordonnés, soit en particulier l'office
-cantonal de la population et des migrations et l'office cantonal de l'inspection et des relations du travail.
+Départements compétents(10)
+1 Le département chargé de la population, du droit de cité et de la migration (10) ainsi que le département chargé
+de la régulation du marché du travail(10) mettent en œuvre le présent règlement.
+2 Ils peuvent déléguer tout ou partie de leurs attributions aux offices qui leur sont subordonnés, soit en particulier
+l'office cantonal de la population et des migrations et l'office cantonal de l'inspection et des relations du travail.
 
 Chapitre II
 
@@ -57,9 +57,9 @@ Admission en vue de l'exercice d'une activité lucrative
 
 Art. 3
 Conseil de surveillance du marché de l'emploi
-1 Le département prend l'avis du conseil de surveillance du marché de l'emploi, institué par la loi sur le service
-de l'emploi et la location de services, du 18 septembre 1992, pour toutes les questions relatives à l'application
-du présent règlement.(5)
+1 Les départements mentionnés à l’article 2, alinéa 1, (10) prennent l'avis du conseil de surveillance du marché de
+l'emploi, institué par la loi sur le service de l'emploi et la location de services, du 18 septembre 1992, pour toutes
+les questions relatives à l'application du présent règlement.(5)
 2 Le conseil de surveillance du marché de l'emploi peut nommer des groupes de travail chargés de traiter des
 problèmes de main-d'œuvre étrangère dans des secteurs particuliers de l'économie.
 Art. 4
@@ -92,7 +92,7 @@ Décision préalable en matière de marché du travail
 1 Toute demande d'autorisation doit parvenir à l'office cantonal de la population et des migrations au moyen du
 formulaire officiel.(5)
 2 L'office cantonal de la population et des migrations détermine si les demandes d'autorisation peuvent être
-admises sans imputation sur les nombres maximums cantonaux.(5)
+admises sans imputation sur les nombres maximums cantonaux. (5)
 3 Dans les cas prévus par la loi fédérale et l'ordonnance fédérale, l'office cantonal de la population et des
 migrations requiert la décision préalable de l'office cantonal de l'inspection et des relations du travail. (5)
 4 L'office cantonal de l'inspection et des relations du travail rend la décision préalable en matière de marché du
@@ -137,10 +137,10 @@ de la demande.
 Art. 10
 Logement
 1 Lorsque l'existence d'un logement approprié est une condition à l'admission des ressortissants étrangers,
-l'office cantonal de la population et des migrations peut demander au département chargé du logement(8) de
+l'office cantonal de la population et des migrations peut demander au département chargé du logement (8) de
 vérifier si les logements respectent toutes les exigences légales et réglementaires en matière de salubrité et de
 sécurité.(5)
-2 Pour ce faire, le département chargé du logement (8) ainsi que l'office cantonal de la population et des migrations
+2 Pour ce faire, le département chargé du logement(8) ainsi que l'office cantonal de la population et des migrations
 ont accès en tout temps auxdits logements.(5)
 
 Source SILGENEVE PUBLIC, 2
@@ -286,6 +286,8 @@ n.t. : 12/3a, 12/3c, 12/3d, 12/3e, 12/3f,
 8. n.t. : rectification selon 7C/1, B 2 05 (2/1,
 10/1, 10/2)
 9. n.t. : 12/3b
+10. n.t. : rectification selon 7C/1, B 2 05
+(2 (note) 2/1, 3/1)
 
 Date
 d'adoption
@@ -322,7 +324,13 @@ vigueur
 03.09.2019
 
 06.04.2022
+29.08.2023
 
 13.04.2022
+29.08.2023
 
 Source SILGENEVE PUBLIC, 4
+
+rsGE F 2 10.01: Règlement d'application de la loi fédérale sur les étrangers (RaLEtr)
+
+Source SILGENEVE PUBLIC, 5
