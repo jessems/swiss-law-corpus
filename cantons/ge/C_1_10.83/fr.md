@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.83"
 title: "Règlement relatif à l’enseignement privé"
 lang: "fr"
-version: "2023-05-17"
-source: "https://www.lexfind.ch/tolv/230286/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231744/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31429"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.83: Règlement relatif à l’enseignement privé (REPriv)
 
 Source SILGENEVE PUBLIC
 
-Refonte
+Dernières modifications au 29 août 2023
 
 Règlement relatif à
 l’enseignement privé
@@ -55,7 +55,7 @@ citoyenneté;
 c) les institutions privées de formation continue des adultes, sous la responsabilité de l'office pour l'orientation,
 la formation professionnelle et continue;
 d) les établissements privés de degré tertiaire relevant des hautes écoles (tertiaire A), sous la responsabilité
-de l'unité des Hautes écoles,
+de l'unité des hautes écoles(1),
 ne font pas partie du champ d'application du présent règlement, mais font l'objet d'une réglementation
 particulière.
 Art. 2
@@ -568,7 +568,7 @@ formation antérieur.
 21 décembre 2011, demeurent réservés.
 Art. 40
 Admission au degré secondaire II
-Les élèves ayant terminé en enseignement à domicile leur 11e année d'enseignement obligatoire sont admis
+Les élèves ayant terminé en enseignement à domicile leur 11 e année d'enseignement obligatoire sont admis
 au sein du degré secondaire II sous réserve de la réussite des tests ou concours d'admission décrits dans le
 règlement relatif à l'admission dans l'enseignement secondaire II, du 14 avril 2021.
 
@@ -622,7 +622,7 @@ RSG
 Intitulé
 
 C 1 10.83 R relatif à l’enseignement privé
-Modification : néant
+Modification :
 
 Date
 d'adoption
@@ -637,5 +637,11 @@ vigueur
 Source SILGENEVE PUBLIC, 9
 
 rsGE C 1 10.83: Règlement relatif à l’enseignement privé (REPriv)
+1. n.t. : rectification selon 7C/1, B 2 05
+(1/4d)
+
+29.08.2023
+
+29.08.2023
 
 Source SILGENEVE PUBLIC, 10
