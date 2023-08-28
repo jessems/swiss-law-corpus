@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 45.01"
 title: "Règlement d'application de la loi sur les chiens"
 lang: "fr"
-version: "2019-02-18"
-source: "https://www.lexfind.ch/tolv/218931/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231677/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30879"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE M 3 45.01: Règlement d'application de la loi sur les chiens (RChiens)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 18 février 2019
+Dernières modifications au 29 août 2023
 
 Règlement d'application de la loi
 sur les chiens
@@ -45,7 +45,7 @@ Commission consultative en matière de gestion des chiens
 la commission), est composée de 10 membres et comprend :
 a) 1 représentant du service;
 b) 1 représentant de l’office cantonal de l'agriculture et de la nature(7);
-c) 1 représentant de la police de proximité;
+c) 1 représentant de la police cantonale(8);
 d) 1 représentant des agents de la police municipale;
 e) 1 représentant de l'Association des communes genevoises;
 f) 1 représentant de la Ville de Genève;
@@ -72,11 +72,11 @@ Autorisation d'élevage professionnel
 1 La demande d'octroi d'une autorisation d'élevage professionnel doit être formulée par écrit et être adressée
 au service.
 2 Cette autorisation est accordée aux conditions suivantes :
+a) l'éleveur professionnel doit bénéficier de connaissances spécifiques et approfondies sur l'élevage de
+chiens;
 Source SILGENEVE PUBLIC, 1
 
 rsGE M 3 45.01: Règlement d'application de la loi sur les chiens (RChiens)
-a) l'éleveur professionnel doit bénéficier de connaissances spécifiques et approfondies sur l'élevage de
-chiens;
 b) l'élevage doit être affilié et agréé par une société cynologique suisse;
 c) les lignées ne doivent pas avoir été considérées par le service comme présentant un fort potentiel
 d'agression envers les humains et les animaux;
@@ -136,16 +136,15 @@ doit certifier que le chien est assuré pour toute la durée de la validité de 
 détenteurs ayant fourni tous les documents nécessaires à la délivrance de la marque de contrôle et une liste
 des détenteurs n'ayant pas fourni la totalité des documents, en précisant lesquels sont manquants.
 Art. 10
-
 Conditions de l'autorisation pour promeneurs de chiens
+1 La demande d'octroi d'une autorisation pour promeneurs de chiens doit être formulée par écrit, dûment
+motivée et adressée au service.
 Source SILGENEVE PUBLIC, 2
 
 rsGE M 3 45.01: Règlement d'application de la loi sur les chiens (RChiens)
-1 La
+2 L'autorisation
 
-demande d'octroi d'une autorisation pour promeneurs de chiens doit être formulée par écrit, dûment
-motivée et adressée au service.
-2 L'autorisation délivrée par le service est personnelle, intransmissible et est octroyée si les conditions
+délivrée par le service est personnelle, intransmissible et est octroyée si les conditions
 cumulatives suivantes sont réalisées :
 a) disposer de connaissances suffisantes en matière de besoins comportementaux des chiens;
 b) être majeur et n'avoir fait l'objet d'aucune sanction ou mesure administrative relative aux animaux sur le
@@ -189,7 +188,7 @@ que les secteurs mis à ban;
 l) sur les berges et dans l'eau, pendant les mois d'octobre à mars, pour ne pas déranger les oiseaux d'eau,
 dans le périmètre de la réserve d'oiseaux d'eau et de migrateurs d'importance internationale, comprenant
 la rade et le cours du Rhône, ainsi que dans les vallons de la Laire et de l'Allondon, conformément à la
-signalisation mise en place par l’office cantonal de l'agriculture et de la nature(7). Dans la mesure où les
+signalisation mise en place par l’office cantonal de l'agriculture et de la nature (7). Dans la mesure où les
 objectifs de protection ne sont pas remis en cause, l’office cantonal de l'agriculture et de la nature (7) peut
 lever ces restrictions en tout ou partie;(3)
 m) dans toutes les cultures.
@@ -208,6 +207,7 @@ b) dans les promenades et quais promenades, jardins et parcs publics, ainsi que 
 analogues, accessibles au public;
 c) à l'Aéroport international de Genève;
 d) sur les chemins autorisés dans le site protégé du Moulin-de-Vert;
+
 Source SILGENEVE PUBLIC, 3
 
 rsGE M 3 45.01: Règlement d'application de la loi sur les chiens (RChiens)
@@ -240,7 +240,7 @@ chiens listés à l'article 17 ainsi que de tous les chiens nouvellement listés
 Art. 17
 Chiens listés
 1 Le service tient le registre des chiens visés à l'article 23, alinéa 1, de la loi, qui est accessible aux agents de
-la force publique, aux agents de la police municipale ainsi qu'aux gardes de l’environnement. (6)
+la force publique, aux agents de la police municipale ainsi qu'aux gardes de l’environnement.(6)
 2 En font partie les chiens suivants :
 a) Am'staff;
 b) Boerbull;
@@ -389,6 +389,8 @@ Modifications :
 6. n.t. : 2/1, 17/1, 24/1
 7. n.t. : rectification selon 7C/1, B 2 05 (1/2,
 2/1b, 13/1l, 13/4, 14/e, 14/f, 15/2)
+8. n.t. : rectification selon 7C/1, B 2 05
+(2/1c)
 
 Date
 d'adoption
@@ -417,5 +419,9 @@ vigueur
 14.05.2018
 29.08.2018
 18.02.2019
+
+29.08.2023
+
+29.08.2023
 
 Source SILGENEVE PUBLIC, 6
