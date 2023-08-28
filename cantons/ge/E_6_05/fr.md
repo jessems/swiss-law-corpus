@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 05"
 title: "Loi sur le notariat"
 lang: "fr"
-version: "2022-11-01"
-source: "https://www.lexfind.ch/tolv/222670/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/239399/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31674"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 6 05: Loi sur le notariat (LNot)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er novembre 2022
+Dernières modifications au 29 août 2023
 
 Loi sur le notariat
 (LNot)
@@ -57,8 +57,7 @@ d’avocat, d’huissière ou d’huissier judiciaire, de magistrate ou de magis
 judiciaire et de fonctionnaire public salarié, à l’exception de l’exercice de l’enseignement juridique. (22) Pendant
 tout le temps qu'un notaire revêt une de ces fonctions, il est privé de l'exercice du notariat jusqu'au moment où
 il cesse d'exercer la fonction déclarée incompatible, et la garde de ses minutes est provisoirement confiée à un
-autre notaire désigné par le département de la sécurité, de la population et de la santé (21) (ci-après :
-département).(10)
+autre notaire désigné par le département des institutions et du numérique(23) (ci-après : département).(10)
 2 Il est interdit aux notaires :
 a) d’exercer soit par eux-mêmes, soit par personnes interposées, aucun commerce ou industrie et aucun
 emploi salarié (sauf le cas de collaborateurs d’autres notaires), à l’exception de l’enseignement juridique;
@@ -69,13 +68,13 @@ intermédiaire ou qu’ils sont chargés de constater par acte public ou privé.
 sauf lorsqu’il s’agit d’une entité de droit public ou poursuivant un intérêt public, ou lorsqu’il assume la gestion
 de son patrimoine privé.
 Art. 5
-
 Association
+Le notaire ne peut s’associer qu’avec un ou plusieurs autres notaires et ne peut avoir des locaux communs
+avec une personne exerçant une autre profession.
 Source SILGENEVE PUBLIC, 1
 
 rsGE E 6 05: Loi sur le notariat (LNot)
-Le notaire ne peut s’associer qu’avec un ou plusieurs autres notaires et ne peut avoir des locaux communs
-avec une personne exerçant une autre profession.
+
 Art. 6
 Sollicitation de clientèle et publicité
 Le notaire doit s’abstenir de toute sollicitation de clientèle et de toute démarche publicitaire, quelle qu’en soit la
@@ -136,15 +135,14 @@ nationalité et domicile des parties et, s’il y a lieu, des témoins, la raiso
 et en outre, pour les actes enregistrés par le registre foncier, la date de naissance et la filiation paternelle et
 maternelle ainsi que d’autres indications éventuelles exigées par le droit fédéral.
 Art. 13
-
 Rédaction des actes
+1 L’acte reçu en minute doit être rédigé en langue française; il peut être accompagné d’une traduction approuvée
+par tous les participants ou certifiée par un traducteur agréé par eux.
 Source SILGENEVE PUBLIC, 2
 
 rsGE E 6 05: Loi sur le notariat (LNot)
-1 L’acte reçu en minute doit être rédigé en langue française; il peut être accompagné d’une traduction approuvée
-
-par tous les participants ou certifiée par un traducteur agréé par eux.
 2 L’acte délivré en brevet doit être rédigé dans une des langues nationales de la Suisse, sous réserve des
+
 procurations, qui peuvent être rédigées dans une langue que le notaire maîtrise; il peut être accompagné d’une
 traduction mise en regard du texte original, approuvée par tous les participants ou certifiée par le traducteur. Le
 traducteur peut être un des témoins intervenant à l’acte.
@@ -206,13 +204,14 @@ Minutes et brevets
 Les notaires sont tenus de garder minute des actes qu’ils reçoivent; toutefois, ils peuvent délivrer en brevet
 certains actes unilatéraux comme les procurations, notoriétés, certificats de vie et ceux qui sont destinés à être
 conservés au registre foncier.
+Art. 24
+
+Droit de délivrer des expéditions
 Source SILGENEVE PUBLIC, 3
 
 rsGE E 6 05: Loi sur le notariat (LNot)
-
-Art. 24
-Droit de délivrer des expéditions
 1 Le droit de délivrer des expéditions, des extraits ou copies appartient au notaire possesseur de la minute,
+
 sous réserve de l’article 2, alinéa 2; toutefois, tout notaire peut délivrer copie d’un acte qui lui a été déposé en
 minute.
 2 Les expéditions peuvent être écrites ou reproduites par tout autre procédé.
@@ -270,13 +269,12 @@ ni annexer ni recevoir en dépôt dans leurs minutes, ni mentionner dans les act
 été soumis à l’enregistrement avant ou en même temps que lesdits actes, à moins qu’ils ne soient spécialement
 exemptés de cette formalité.
 Art. 35
-
 Cession des droits
+Les droits du fisc, du registre du commerce et du registre foncier sont cédés de plein droit aux notaires qui ont
+acquitté, pour les besoins d’un acte de leur ministère, les impôts, taxes et émoluments exigés par l’Etat.
 Source SILGENEVE PUBLIC, 4
 
 rsGE E 6 05: Loi sur le notariat (LNot)
-Les droits du fisc, du registre du commerce et du registre foncier sont cédés de plein droit aux notaires qui ont
-acquitté, pour les besoins d’un acte de leur ministère, les impôts, taxes et émoluments exigés par l’Etat.
 
 Chapitre V
 
@@ -335,13 +333,14 @@ Emolument d’examen
 Un émolument, dont le montant est fixé par le règlement d’application, doit être versé par le candidat
 préalablement à l’examen.
 Art. 44(10) Choix des notaires
-Source SILGENEVE PUBLIC, 5
-
-rsGE E 6 05: Loi sur le notariat (LNot)
 Le département choisit, parmi les candidats remplissant les conditions requises, ceux qui lui paraissent les plus
 aptes à revêtir les fonctions de notaire.
 Art. 45
+
 Sûretés
+Source SILGENEVE PUBLIC, 5
+
+rsGE E 6 05: Loi sur le notariat (LNot)
 Le notaire doit fournir des sûretés dont le montant et les modalités, pouvant consister notamment en une
 assurance-responsabilité civile, un dépôt d’espèces ou un cautionnement, sont fixés par le règlement
 d’application; ces sûretés sont destinées à couvrir sa responsabilité résultant de son activité ministérielle et
@@ -362,7 +361,7 @@ Art. 47
 Port du titre
 1 Le titre de notaire ne peut être porté que par les notaires en fonction, nommés en cette qualité par le
 département.(10)
-2 Celui qui aura contrevenu aux prescriptions protégeant le port du titre de notaire sera puni de l'amende. (7)
+2 Celui qui aura contrevenu aux prescriptions protégeant le port du titre de notaire sera puni de l'amende.(7)
 Art. 48(10) Privation de fonctions
 1 Le département peut priver un notaire de ses fonctions lorsqu'il constate, sur préavis de la commission de
 surveillance, que l'intéressé :
@@ -400,14 +399,13 @@ pouvant consister, selon la gravité de l’infraction, dans l’avertissement, 
 plus ou la destitution. L’amende jusqu’à 20 000 francs peut aussi être prononcée; elle peut être cumulée avec
 une autre sanction.
 2 C’est sans préjudice des sanctions encourues en cas d’infractions pénales ou fiscales. (7)
-Source SILGENEVE PUBLIC, 6
-
-rsGE E 6 05: Loi sur le notariat (LNot)
 3 Les sanctions disciplinaires peuvent être encourues en raison d’un comportement extérieur à l’exercice de la
-
 profession, dans la mesure où il affecte l’honorabilité ou la dignité de l’intéressé.
 4 Le dispositif de toute sanction disciplinaire entrée en force peut faire l’objet d’une publication dans la Feuille
 d’avis officielle; dans tous les cas, la destitution est publiée. (10)
+Source SILGENEVE PUBLIC, 6
+
+rsGE E 6 05: Loi sur le notariat (LNot)
 Art. 51(10) Autorités de surveillance
 1 Les peines disciplinaires sont prononcées par le département sur le préavis qui lui en est donné par une
 commission de surveillance de 7 membres.
@@ -458,9 +456,6 @@ Art. 61
 Fausses déclarations
 Tout notaire convaincu d’avoir sciemment participé à une fausse déclaration, soit dans un acte authentique,
 soit dans un acte sous seing privé, soit dans une déclaration faite à l’intention d’une autorité administrative,
-Source SILGENEVE PUBLIC, 7
-
-rsGE E 6 05: Loi sur le notariat (LNot)
 notamment en matière de succession, pour frustrer le fisc de tout ou partie des droits légitimement dus, est
 solidairement responsable des droits frustrés et des amendes encourues, sans préjudice, le cas échéant, des
 peines disciplinaires et des poursuites en cas de crime ou de délit.
@@ -468,6 +463,9 @@ peines disciplinaires et des poursuites en cas de crime ou de délit.
 Chapitre VIII
 
 Dispositions d’exécution et entrée en vigueur
+Source SILGENEVE PUBLIC, 7
+
+rsGE E 6 05: Loi sur le notariat (LNot)
 
 Art. 62
 Règlement d’exécution
@@ -489,11 +487,12 @@ Modifications :
 1. n.t. : dénomination du département
 (49/1)
 2. n.t. : 40 phr. 2
-3. n. : 2/3-4, 49/5; n.t. : 49/1-2, 49/4, 52,
-57/1
+3. n. : 2/3, 2/4, 49/5;
+n.t. : 49/1, 49/2, 49/4, 52, 57/1
 4. n.t. : 12
 5. a. : 48/2, 60
-6. n.t. : rectification selon 7C/1, B 2 05 (49)
+6. n.t. : rectification selon 7C/1, B 2 05
+(49/1)
 7. n. : 47/2; n.t. : 50/2, 55
 8. n.t. : 9/1
 9. n.t. : rectification selon 7C/1, B 2 05
@@ -513,6 +512,7 @@ n.t. : 4/1 phr. 2, 29, 39, 42, 44, 47/1, 48,
 20. n.t. : rectification selon 7C/1, B 2 05 (4/1)
 21. n.t. : rectification selon 7C/1, B 2 05 (4/1)
 22. n.t. : 4/1 phr. 1
+23. n.t. : rectification selon 7C/1, B 2 05 (4/1)
 
 Date
 d'adoption
@@ -537,13 +537,15 @@ vigueur
 28.06.1996
 11.06.1999
 28.02.2006
-17.11.2006
-24.01.2008
-18.05.2010
 
 01.01.1997
 01.01.2000
 28.02.2006
+
+17.11.2006
+24.01.2008
+18.05.2010
+
 27.01.2007
 01.07.2008
 18.05.2010
@@ -564,6 +566,7 @@ vigueur
 14.05.2019
 31.08.2021
 19.05.2022
+29.08.2023
 
 31.08.2010
 01.01.2011
@@ -577,5 +580,6 @@ vigueur
 14.05.2019
 31.08.2021
 01.11.2022
+29.08.2023
 
 Source SILGENEVE PUBLIC, 8
