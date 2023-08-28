@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 11"
 title: "Loi relative à la préparation de l'estimation des immeubles"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/218388/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231756/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31698"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 3 11: Loi relative à la préparation de l'estimation des immeubles (LPEI
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2019
+Dernières modifications au 29 août 2023
 
 Loi relative à la préparation de
 l'estimation des immeubles
@@ -33,25 +33,32 @@ Dispositions générales
 
 Art. 1
 But et champ d'application
-1 La présente loi a pour but de préparer l'estimation des immeubles selon les principes prévus par la loi fédérale
+1
+La présente loi a pour but de préparer l'estimation des immeubles selon les principes prévus par la loi fédérale
 sur l'harmonisation des impôts directs des cantons et des communes, du 14 décembre 1990.
-2 A cette fin, le département des finances et des ressources humaines (1) (ci-après : département) est autorisé à
-collecter auprès des propriétaires et usufruitiers d'immeubles les données nécessaires à leur estimation.
-3 La collecte de données visée à l'alinéa 2 concerne :
+2
+A cette fin, le département des finances, des ressources humaines et des affaires extérieures(3) (ci-après :
+département) est autorisé à collecter auprès des propriétaires et usufruitiers d'immeubles les données
+nécessaires à leur estimation.
+3
+La collecte de données visée à l'alinéa 2 concerne :
 a) les immeubles non locatifs – dits estimés – au sens de l'article 52, alinéa 2, de la loi sur l'imposition des
 personnes physiques, du 27 septembre 2009;
 b) les immeubles agricoles au sens de l'article 50, lettre c, de cette même loi.
-4 La présente loi ne déploie aucun effet sur les valeurs fiscales des immeubles visés à l'alinéa 3 du présent
+4
+La présente loi ne déploie aucun effet sur les valeurs fiscales des immeubles visés à l'alinéa 3 du présent
 article, qui demeurent régies par les articles 50 et suivants de la loi sur l'imposition des personnes physiques,
 du 27 septembre 2009, ainsi que par la loi sur les estimations fiscales de certains immeubles, du 22 novembre
 2018.(2)
 Art. 2
 Obligations propres aux propriétaires d'immeubles
-1 Les contribuables propriétaires et usufruitiers d'immeubles sont tenus de communiquer au département tous
+1
+Les contribuables propriétaires et usufruitiers d'immeubles sont tenus de communiquer au département tous
 les renseignements nécessaires à l’estimation de ces immeubles, remplir le questionnaire recensant leurs
 caractéristiques et leur situation, la formule pour les nouvelles constructions, ainsi que fournir un état locatif
 pour les loyers éventuellement encaissés et tous autres renseignements pertinents pour l'évaluation.
-2 Le département peut procéder ou faire procéder par des experts à une visite des immeubles moyennant la
+2
+Le département peut procéder ou faire procéder par des experts à une visite des immeubles moyennant la
 prise d'un rendez-vous préalable, afin de collecter les données manquantes ou celles que le questionnaire ne
 peut valablement appréhender pour les immeubles agricoles ou ceux présentant des caractéristiques atypiques.
 Art. 3
@@ -67,19 +74,21 @@ Art. 5
 
 Autres dispositions applicables
 Secret fiscal
-1 L'article 11 de la loi de procédure fiscale, du 4 octobre 2001, demeure applicable aux données collectées
+1
+L'article 11 de la loi de procédure fiscale, du 4 octobre 2001, demeure applicable aux données collectées
 relatives aux immeubles.
 Prescription de la poursuite administrative
-
 Source SILGENEVE PUBLIC, 1
 
 rsGE D 3 11: Loi relative à la préparation de l'estimation des immeubles (LPEI)
-2 Le droit de prononcer une amende au sens de l'article 3 se prescrit par 2 ans à compter de l'envoi de la
+2
 
+Le droit de prononcer une amende au sens de l'article 3 se prescrit par 2 ans à compter de l'envoi de la
 sommation lorsque les contribuables propriétaires et usufruitiers n'ont pas satisfait à leurs obligations visées à
 l'article 2.
 Perception des amendes
-3 Les articles 21 à 24, 26 à 30, 32 et 33, 36, 38 et 39, 42 et 43 de la loi relative à la perception et aux garanties
+3
+Les articles 21 à 24, 26 à 30, 32 et 33, 36, 38 et 39, 42 et 43 de la loi relative à la perception et aux garanties
 des impôts des personnes physiques et des personnes morales, du 26 juin 2008, sont applicables à la
 perception des amendes prévues par la présente loi.
 
@@ -101,6 +110,7 @@ l’estimation des immeubles
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 2. n.t. : 1/4
+3. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 
 Date
 d'adoption
@@ -114,8 +124,10 @@ vigueur
 
 04.09.2018
 22.11.2018
+29.08.2023
 
 04.09.2018
 01.01.2019
+29.08.2023
 
 Source SILGENEVE PUBLIC, 2
