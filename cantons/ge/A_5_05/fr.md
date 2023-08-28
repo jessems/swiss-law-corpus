@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2023-06-01"
-source: "https://www.lexfind.ch/tolv/230555/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/232847/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er juin 2023
+Dernières modifications au 29 août 2023
 
 Loi sur l’exercice des droits
 politiques
@@ -138,7 +138,7 @@ Art. 18(9) Arrondissements
 1 Le Conseil d’Etat, en accord avec l’autorité communale, fixe la subdivision des communes en arrondissements
 électoraux.
 Locaux
-2 Le service des votations et élections (34), sur proposition de l’autorité communale, désigne un local de vote dans
+2 Le service des votations et élections(34), sur proposition de l’autorité communale, désigne un local de vote dans
 chaque arrondissement électoral.
 
 Chapitre IV
@@ -196,7 +196,7 @@ rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 2 Les listes de candidats doivent porter, sous réserve de l’article 149, le nom d’un candidat au moins et être
 
 accompagnées de l’acceptation écrite de chaque candidat.(88)
-3 Le règlement fixe l’ordre des dépôts des listes. (9)
+3 Le règlement fixe l’ordre des dépôts des listes.(9)
 4 Pour les élections du Grand Conseil, du Conseil d’Etat, du pouvoir judiciaire, de la Cour des comptes, du
 Conseil des Etats et des conseils administratifs communaux, chaque candidat doit indiquer par écrit, outre son
 acceptation prévue par l’alinéa 2 du présent article :(72)
@@ -225,30 +225,30 @@ chancellerie d’Etat, où elles peuvent être consultées par toute personne ma
 disposant des droits politiques cantonaux.(55)
 7 Le candidat doit signer une déclaration autorisant la chancellerie à vérifier auprès des services de l’Etat
 concernés les renseignements qu’il a communiqués. Lorsque la chancellerie constate que des renseignements
-sont erronés, elle complète s’il y a lieu le dossier, après audition du candidat.(23)
+sont erronés, elle complète s’il y a lieu le dossier, après audition du candidat. (23)
 8 Pour toutes les élections à l’exception d’un second tour, le candidat qui ne veut pas être maintenu sur une
 liste doit en informer, par écrit, le service des votations et élections, avant midi au plus tard, 2 jours après le
 dépôt des listes de candidats. Le mandataire est aussitôt avisé et peut présenter un remplaçant éventuel, avant
-midi au plus tard, 3 jours après le dépôt des listes de candidats.(64)
+midi au plus tard, 3 jours après le dépôt des listes de candidats. (64)
 9 Pour le second tour d’une élection, les candidatures sont réputées définitives à l’échéance du délai de dépôt
 fixée à l’alinéa 1, lettre b.(64)
 Art. 25(9)
 
 Présentation des candidats
 Elections au Conseil national
-1 Le droit fédéral règle le mode d’élection au Conseil national. (53)
+1 Le droit fédéral règle le mode d’élection au Conseil national.(53)
 Elections au Conseil des Etats
 2 Les conditions pour le dépôt des listes au Conseil national s’appliquent par analogie au dépôt des listes pour
 le Conseil des Etats.(53)
 Elections cantonales et communales
 3 Les listes pour les élections cantonales, à l’exception d’un second tour, doivent être signées par 50 électeurs
-ou électrices au moins ayant le droit de vote en matière cantonale. (64)
+ou électrices au moins ayant le droit de vote en matière cantonale.(64)
 4 Les listes pour les élections communales, à l’exception d’un second tour, doivent être signées par :
 a) 10 électeurs ou électrices pour les communes jusqu’à 800 habitants;
 b) 15 électeurs ou électrices pour les communes de 801 à 3 000 habitants;
 c) 25 électeurs ou électrices pour les communes de 3 001 à 50 000 habitants;
 d) 50 électeurs ou électrices pour les communes de 50 001 habitants et plus.(64)
-5 Pour le second tour d’une élection, les listes doivent être signées par les candidats.(64)
+5 Pour le second tour d’une élection, les listes doivent être signées par les candidats. (64)
 6 Pour les élections cantonales et communales, si un bulletin contient un nombre de noms supérieur à celui des
 sièges à pourvoir, les noms en surnombre sont radiés, en partant de la fin de l’énumération. (64)
 7 Pour les deux tours des élections au système majoritaire, un candidat ne peut figurer que sur une seule liste
@@ -263,7 +263,7 @@ rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 2 Il ne peut pas retirer sa signature après le dépôt de la liste ou de la prise de position.
 3 Si un électeur a signé plusieurs listes de candidats ou plusieurs prises de position, seule la signature apposée
 
-sur la première liste déposée est valable; les autres sont nulles. (46)
+sur la première liste déposée est valable; les autres sont nulles.(46)
 Art. 27(9) Mandataire
 Les signataires de chaque liste de candidats ou chaque prise de position désignent parmi eux un mandataire
 ainsi qu’un remplaçant, seuls interlocuteurs reconnus par les autorités.
@@ -357,7 +357,7 @@ prises de position. Il n’y a pas de droit à l’affichage à un emplacement d
 6 L’autorité compétente fixe les modalités de dépôt des affiches.
 7 L’autorité compétente peut mandater un tiers pour procéder à la répartition, au collage et à l’entretien de
 l’affichage. Elle prend en charge les frais y relatifs.
-8 La commune prend en charge les frais relatifs à l'affichage des votations communales.(66)
+8 La commune prend en charge les frais relatifs à l'affichage des votations communales. (66)
 Art. 30A(52) Emplacements d’affichage en élection
 1 Les communes mettent gratuitement à la disposition de chaque parti politique, autre association ou
 groupement ayant déposé une liste de candidats, un nombre égal d’emplacements d’affichage de mêmes
@@ -374,7 +374,7 @@ listes de candidats. Il n’y a pas de droit à l’affichage à un emplacement 
 5 L’autorité compétente fixe les modalités de dépôt des affiches.
 6 L’autorité compétente peut mandater un tiers pour procéder à la répartition, au collage et à l’entretien de
 l’affichage. Elle prend en charge les frais y relatifs.
-7 La commune prend en charge les frais relatifs à l'affichage des élections communales. (66)
+7 La commune prend en charge les frais relatifs à l'affichage des élections communales.(66)
 Source SILGENEVE PUBLIC, 6
 
 rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
@@ -469,8 +469,8 @@ Art. 45
 Police du local
 1 La police du local et de ses abords appartient à la présidence qui peut requérir l’aide de la force publique.
 2 Toute manifestation est interdite à l’intérieur du local de vote, ainsi qu’à ses abords.
-3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département de la sécurité,
-de la population et de la santé(82).
+3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département des
+institutions et du numérique(89).
 [Art. 46, 47](9)
 Art. 48(9) Matériel
 Le service des votations et élections(34) fournit à tous les locaux de vote le matériel nécessaire au scrutin.
@@ -509,7 +509,7 @@ Présentation des bulletins électoraux
 aux candidats, les dénominations de listes et leur numéro d'ordre ainsi que le nom de la commune en matière
 communale.(66)
 5 Pour les élections cantonales, les indications relatives aux candidats comprennent obligatoirement le nom, le
-prénom et la commune de domicile tels que figurant dans le rôle des électeurs. (66)
+prénom et la commune de domicile tels que figurant dans le rôle des électeurs.(66)
 6 Pour les élections communales, les indications relatives aux candidats comprennent obligatoirement le nom
 et le prénom tels que figurant dans le rôle des électeurs.(66)
 7 Pour les élections cantonales et communales sans dépouillement par lecture électronique, des indications
@@ -524,9 +524,9 @@ b) par les communes pour les votations communales.
 Bulletins électoraux
 2 Les bulletins électoraux sont imprimés :
 a) par le service des votations et élections(34) pour les élections fédérales et cantonales;
-b) par les communes pour les élections communales, selon les instructions du service.(21)
+b) par les communes pour les élections communales, selon les instructions du service. (21)
 Armoiries publiques
-3 L’utilisation des armoiries publiques est interdite sauf pour le bulletin officiel. (46)
+3 L’utilisation des armoiries publiques est interdite sauf pour le bulletin officiel.(46)
 
 Section 2
 
@@ -561,7 +561,7 @@ rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 5 En matière communale, le commentaire des autorités est rédigé par l'exécutif. Il comprend une synthèse brève
 
 et neutre de chaque objet soumis à votation, défend de façon objective le point de vue du Conseil municipal et
-indique le résultat du vote en mentionnant, le cas échéant, l’avis de l’exécutif et d’importantes minorités. (48)
+indique le résultat du vote en mentionnant, le cas échéant, l’avis de l’exécutif et d’importantes minorités.(48)
 L'exécutif soumet son projet de commentaire au bureau du Conseil municipal, dont il recueille les
 observations.(85)
 6 Les électeurs inscrits sur le rôle électoral des Suisses de l’étranger reçoivent de l’Etat pour les votations
@@ -600,7 +600,7 @@ main, pour le vote à l'urne ou par correspondance,
 b) pour les élections avec bulletins des partis, associations ou groupements :
 1° d’un bulletin de parti éventuellement modifié par des inscriptions uniquement manuscrites,
 2° d’un bulletin officiel rempli à la main;(66)
-c) du bulletin officiel spécifique aux élections avec dépouillement par lecture électronique;(66)
+c) du bulletin officiel spécifique aux élections avec dépouillement par lecture électronique; (66)
 d) du bulletin électronique spécifique aux élections pour le vote électronique. (72)
 Art. 57(84) Manière d’exprimer sa volonté
 1 Lors d’une votation, les titulaires des droits politiques expriment leur volonté en cochant, sur le bulletin ou le
@@ -635,7 +635,7 @@ leurs choix en cochant les cases en regard de la personne candidate choisie ou d
 choisies.(84)
 Absence de liste
 3 Si aucune candidature n’a été déposée pour l’élection à une fonction, le Conseil d’Etat fixe une élection
-complémentaire à la majorité relative pour repourvoir les postes vacants.(66)
+complémentaire à la majorité relative pour repourvoir les postes vacants. (66)
 4 Si aucune candidature n’est déposée lors de cette élection complémentaire, le Conseil d’Etat fixe les modalités
 d’élection ou de désignation.(66)
 Vote blanc
@@ -1732,47 +1732,49 @@ Modifications :
 4. n.t. : 121/2, 126/1, 130, 139, 147/1;
 a. : 146
 5. n. : 64/h; n.t. : 64/e, 65/1
-6. n.t. : 123/1, 124/1-2
+6. n.t. : 123/1, 124/1, 124/2
 7. n.t. : 86/1d, 93/1, 94/3
 8. n.t. : dénomination du département
-(45/3, 148/2-3)
-9. n. : 31/3, 66/3-4, 73/3, 183/d 5°;
-n.t. : 1, 3, 5/1-2, 6, 8-14, 17-18, 20-21,
-22/1, 23, 24/1, 24/3-4, 25, 27-29, 30/1,
-30/3, 32-34, 40-43, 45/3, 48, 50/b, 51/35, 54/1, 55/1c, 55/2, 57, 59/2, 62, 64/f-g,
-65/2, 66/1, 71/2, 73/1, 74, 80, 81/3-4,
-82-83, 91/1, 91/3, 92/2, 100, 102, 103/1,
-103/6, 107, 111-112, 149/1b, 164, 166,
-171, 175, 180/1c, 183/a 2°, 183/c 3°;
-a. : 2, 4, 7, 16, 35, 44, 46-47, 49/2, 59/3,
-60, 61/2-3, 68-70, 71/3, 97, 157, 174,
-183/a 4°, 183/a 7°, 183/b
+(45/3, 148/2, 148/3)
+9. n. : 31/3, 66/3, 66/4, 73/3, 183/d 5°;
+n.t. : 1, 3, 5/1, 5/2, 6, 8, 9, 10, 11, 12, 13,
+14, 17, 18, 20, 21, 22/1, 23, 24/1, 24/3,
+24/4, 25, 27, 28, 29, 30/1, 30/3, 32, 33,
+34, 40, 41, 42, 43, 45/3, 48, 50/b, 51/3,
+51/4, 51/5, 54/1, 55/1c, 55/2, 57, 59/2,
+62, 64/f, 64/g, 65/2, 66/1, 71/2, 73/1, 74,
+80, 81/3, 81/4, 82, 83, 91/1, 91/3, 92/2,
+100, 102, 103/1, 103/6, 107, 111, 112,
+149/1b, 164, 166, 171, 175, 180/1c,
+183/a 2°, 183/c 3°;
+a. : 2, 4, 7, 16, 35, 44, 46, 47, 49/2, 59/3,
+60, 61/2, 61/3, 68, 69, 70, 71/3, 97, 157,
+174, 183/a 4°, 183/a 7°, 183/b
 10. n. : (d. : 24/4 >> 24/5) 24/4, 54/3
-11. n.t. : 19/1, 22, 30/1-2
+11. n.t. : 19/1, 22, 30/1, 30/2
 12. n.t. : 93/1
 13. n.t. : 54/3
 14. n. : titre V, 192; n.t. : 120/1
 15. n. : (d. : 126/2 >> 126/3) 126/2;
 n.t. : 126/1, 128, 132/2b, 147;
 a. : 192
-16. n.t. : 86/1c, 89/1 phr. 1, 91/1-2
+16. n.t. : 86/1c, 89/1 phr. 1, 91/1, 91/2
 17. n. : sous-notes du paragraphe 6 de la
 section 2 du chap. II du titre II;
-n.t. : 120-140;
-a. : 141-148
+n.t. : 120, 121, 122, 123, 124, 125, 126,
+127, 128, 129, 130, 131, 132, 133, 134,
+135, 136, 137, 138, 139, 140;
+a. : 141, 142, 143, 144, 145, 146, 147,
+148
 18. n.t. : 180
 19. n. : 29A
-20. n.t. : 52-54
-21. n.t. : 51/2, 55; a. : 51/3-5
-22. n. : 66/5, 67/3-4; n.t. : 57
-23. n. : (d. : 24/5 >> 24/8) 24/5-7;
+20. n.t. : 52, 53, 54
+21. n.t. : 51/2, 55; a. : 51/3, 51/4, 51/5
+22. n. : 66/5, 67/3, 67/4; n.t. : 57
+23. n. : (d. : 24/5 >> 24/8) 24/5, 24/6, 24/7;
 n.t. : 24/4, 54/4, 116
-24. n. : titre V, 192, n.t. : 62/1
+24. n. : titre V, 192; n.t. : 62/1
 25. n.t. : 72
-26. n. : (d. : 30/2-3 >> 30/5-6) 30/2-4;
-n.t. : 30/1
-27. n.t. : 117/1
-28. n.t. : 103/2
 
 Date
 d'adoption
@@ -1844,20 +1846,17 @@ vigueur
 
 30.08.2001
 05.10.2001
-29.11.2001
 
 01.01.2002
 01.03.2002
-01.02.2002
-
-25.01.2002
-26.04.2002
-
-23.03.2002
-22.06.2002
 Source SILGENEVE PUBLIC, 29
 
 rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
+26. n. : (d. : 30/2-3 >> 30/5-6) 30/2, 30/3,
+30/4;
+n.t. : 30/1
+27. n.t. : 117/1
+28. n.t. : 103/2
 29. n.t. : 4°cons., 119/1;
 a. : chap. IV du titre II, 178
 30. n. : (d. : 119/3 >> 119/4) 119/3
@@ -1867,9 +1866,9 @@ a. : chap. IV du titre II, 178
 a. : 187
 34. n.t. : rectification selon 7C/1, B 2 05
 (14/2, 18/2, 20, 31/2c, 32, 34 (note),
-34/1, 36, 37/1-2, 48, 51/1a, 51/2a, 66/3,
-79/1, 123/1, 123/5, 124/b, 126/1, 134/a,
-134/e)
+34/1, 36, 37/1, 37/2, 48, 51/1a, 51/2a,
+66/3, 79/1, 123/1, 123/5, 124/b, 126/1,
+134/a, 134/e)
 35. n. : (d. : 53/2-3 >> 53/4-5) 53/2, 53/3;
 n.t. : 53/1
 36. n.t. : 119/1
@@ -1878,8 +1877,8 @@ n.t. : 53/1
 titre I, 75A, 75B, 75C, 183/a 4°, 189A;
 n.t. : 39, 56/a, 57, 61, 62 (note), 62/2, 64,
 66, 67/3, 67/4, 73/1, 74, 79/1, 94/1, 94/2,
-181, 183 phr. 1, 183/d 1°, 183/d 2°, titre
-V, 192;
+181, 183 phr. 1, 183/d 1°, 183/d 2°,
+titre V, 192;
 a. : 73/3
 39. n. : 4, 86/A, 91/5; n.t. : 5; a. : 8/2
 40. n.t. : rectification selon 7C/1, B 2 05
@@ -1911,14 +1910,17 @@ a. : 11, 12/2, 13/1c, 14, 25/4 (sous-note),
 50. n.t. : 9
 51. n. : 57/3, 65A/3d
 52. n. : 30A, 30B; n.t. : 30
-53. n. : 2, 85A, 92A, 92B, 93/3, 99/4, 100A;
-n.t. : 5°cons., chap. I du titre I, 1, 3, 5,
-24/1, 24/2, 24/4 phr. 1, 24/5 phr. 1, 25/1,
-25/2, 30A/1, 53/1 phr. 1, 54/1, 54/3, 54/4,
-65A/4, 86A, 89, 92/1, 95, 96, 101, 102,
 
+29.11.2001
+
+01.02.2002
+
+25.01.2002
+26.04.2002
 20.09.2002
 
+23.03.2002
+22.06.2002
 16.11.2002
 
 14.11.2003
@@ -1984,16 +1986,18 @@ n.t. : 5°cons., chap. I du titre I, 1, 3, 5,
 11.10.2012
 13.12.2012
 25.01.2013
-21.03.2013
 
 01.01.2013
 09.02.2013
 23.03.2013
-01.06.2013
-
 Source SILGENEVE PUBLIC, 30
 
 rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
+53. n. : 2, 85A, 92A, 92B, 93/3, 99/4, 100A;
+n.t. : 5°cons., chap. I du titre I, 1, 3, 5,
+24/1, 24/2, 24/4 phr. 1, 24/5 phr. 1, 25/1,
+25/2, 30A/1, 53/1 phr. 1, 54/1, 54/3, 54/4,
+65A/4, 86A, 89, 92/1, 95, 96, 101, 102,
 103/1, 115, 120/1, 121/1, 121/2, 141,
 168, § 3 de la section 2 du chap. III du
 titre II, 171;
@@ -2048,11 +2052,10 @@ a. : 188/2 (d. : 188/3 >> 188/2)
 73. n. : 116A/3, (d. : 123/4-5 >> 123/5-6)
 123/4, 127A, 193/7, 193/8;
 n.t. : 115, paragraphe 6 de la section 2
-du chap. II du titre II, 120, 121, 122,
-123/2, 139, 140;
-a. : sous-notes du paragraphe 6 de la
-section 2 du chap. II du titre II, 130, 131,
-132, 133, 134, 135, 136, 137, 138
+
+21.03.2013
+
+01.06.2013
 
 21.03.2013
 21.03.2013
@@ -2111,13 +2114,18 @@ section 2 du chap. II du titre II, 130, 131,
 Source SILGENEVE PUBLIC, 31
 
 rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
+du chap. II du titre II, 120, 121, 122,
+123/2, 139, 140;
+a. : sous-notes du paragraphe 6 de la
+section 2 du chap. II du titre II, 130, 131,
+132, 133, 134, 135, 136, 137, 138
 74. n. : (d. : 89/2-6 >> 89/5-9) 89/2, 89/3,
 89/4;
 n.t. : 89/1
 75. n.t. : rectification selon 7C/1, B 2 05
 (45/3)
-76. n. : (d. : 57/2-3 >> 57/3-4) 57/2, (d. :
-94/2-3 >> 94/3-4) 94/2
+76. n. : (d. : 57/2-3 >> 57/3-4) 57/2,
+(d. : 94/2-3 >> 94/3-4) 94/2
 77. n.t. : rectification selon 7C/1, B 2 05
 (45/3)
 78. n. : 60D/3, 60D/4; n.t. : 60D/2
@@ -2136,6 +2144,8 @@ n.t. : 57, 58 (note), 58/1, 58/2
 193/9, 193/10;
 n.t. : 28, 29A, 83C/1
 88. n.t. : 24/2; a. : 149/2
+89. n.t. : rectification selon 7C/1, B 2 05
+(45/3)
 
 01.03.2018
 
@@ -2182,7 +2192,9 @@ n.t. : 28, 29A, 83C/1
 10.12.2022
 
 14.10.2022
+29.08.2023
 
 10.12.2022
+29.08.2023
 
 Source SILGENEVE PUBLIC, 32
