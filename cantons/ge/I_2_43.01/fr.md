@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "I 2 43.01"
 title: "Règlement d'exécution de la loi sur les prêteurs professionnels, les prêts d'argent et l'octroi de crédits"
 lang: "fr"
-version: "2021-09-21"
-source: "https://www.lexfind.ch/tolv/209092/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231815/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31304"
 format: "pdf"
 ---
 
-rsGE I 2 43.01: Règlement d'exécution de la loi sur les prêteurs professionnels, ...
+rsGE I 2 43.01: Règlement d'exécution de la loi sur les prêteurs professionnels, les prêts d'argent ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 21 septembre 2021
+Dernières modifications au 29 août 2023
 
 Règlement d'exécution de la loi
 sur les prêteurs professionnels,
@@ -36,14 +36,13 @@ arrête :
 Art. 1
 Conditions d'octroi
 1 Conformément à l'article 6, alinéa 1, de la loi cantonale, sur délégation du Conseil d'Etat, le département de
-l’économie et de l’emploi(12), soit pour lui le service de police du commerce et de lutte contre le travail au noir (9)
+l’économie et de l’emploi(12), soit pour lui le service de police du commerce et de lutte contre le travail au noir(9)
 (ci-après : service), est compétent pour recevoir et instruire les demandes d'autorisation, ainsi que pour délivrer
-et retirer les autorisations. Le département de la sécurité, de la population et de la santé (13) peut être chargé de
-recueillir des éléments d'information permettant d'apprécier si le requérant remplit les conditions d'octroi de
-l'autorisation.(5)
+et retirer les autorisations. Le département des institutions et du numérique(14) peut être chargé de recueillir des
+éléments d'information permettant d'apprécier si le requérant remplit les conditions d'octroi de l'autorisation. (5)
 2 Celui qui, sur le territoire de la Confédération, consent un crédit à la consommation en qualité de prêteur ou
 de courtier en crédit, doit en solliciter l'autorisation auprès du service, conformément aux conditions relatives à
-la domiciliation stipulées à l'article 39, alinéa 2, de la loi fédérale. (3)
+la domiciliation stipulées à l'article 39, alinéa 2, de la loi fédérale.(3)
 3 L'autorisation est accordée, si les conditions prévues aux articles 40 de la loi fédérale et 4, 5, et 6 de
 l'ordonnance fédérale sont respectées. Le requérant doit présenter un extrait du casier judiciaire central ainsi
 qu'une attestation de l'office cantonal des poursuites(11) certifiant qu'aucun acte de défaut de biens n'a été délivré
@@ -65,13 +64,12 @@ Art. 5
 Exercice et étendue de la surveillance
 1 Le service exerce la surveillance des activités des prêteurs professionnels et des courtiers en crédit,
 conformément à la loi fédérale et à son ordonnance. Dans ce but, il a libre accès aux locaux de l'entreprise
-pendant les heures normalement consacrées aux affaires. (3)
+pendant les heures normalement consacrées aux affaires.(3)
 2 Toutes les pièces se rapportant aux affaires traitées doivent lui être présentées sur simple réquisition.
+3 Sont compris sous le terme d'affaires traitées, au sens du présent article :
 Source SILGENEVE PUBLIC, 1
 
-rsGE I 2 43.01: Règlement d'exécution de la loi sur les prêteurs professionnels, ...
-3 Sont compris sous le terme d'affaires traitées, au sens du présent article :
-
+rsGE I 2 43.01: Règlement d'exécution de la loi sur les prêteurs professionnels, les prêts d'argent ...
 a) les contrats en vue desquels des pourparlers sont engagés entre une personne déterminée et l'entreprise
 soumise à la surveillance;
 b) les contrats en cours d'exécution;
@@ -95,7 +93,7 @@ Emolument de surveillance
 peut, sur demande justifiée par le service, autoriser un émolument supérieur conforme au principe juridique de
 la couverture des frais.
 2 Le service établit et notifie les bordereaux. Ces derniers sont assimilés à des jugements exécutoires au sens
-de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889. (6)
+de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.(6)
 Art. 9(6)
 Recours
 Les décisions du service sont susceptibles de recours à la chambre administrative de la Cour de justice dans
@@ -128,6 +126,7 @@ n.t. : 1/1-2, 2, 5/1, 6, 7/1, 8;
 a. : chap. I-V
 3. n.t. : 1/1, 1/2, 3/2, 5/1, 6, 7/1, 8, 9, 10
 4. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+5. n.t. : 1/1
 
 Date
 d'adoption
@@ -147,13 +146,14 @@ vigueur
 
 17.10.2007
 18.05.2010
+03.11.2010
 
 01.12.2007
 18.05.2010
+11.11.2010
 Source SILGENEVE PUBLIC, 2
 
-rsGE I 2 43.01: Règlement d'exécution de la loi sur les prêteurs professionnels, ...
-5. n.t. : 1/1
+rsGE I 2 43.01: Règlement d'exécution de la loi sur les prêteurs professionnels, les prêts d'argent ...
 6. n.t. : 8/2, 9
 7. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 8. n.t. : rectification selon 7C/1, B 2 05 (1/1)
@@ -163,8 +163,8 @@ rsGE I 2 43.01: Règlement d'exécution de la loi sur les prêteurs professionne
 1/3)
 12. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 13. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+14. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 
-03.11.2010
 06.04.2011
 03.09.2012
 15.05.2014
@@ -172,7 +172,6 @@ rsGE I 2 43.01: Règlement d'exécution de la loi sur les prêteurs professionne
 04.09.2018
 18.02.2019
 
-11.11.2010
 14.04.2011
 03.09.2012
 15.05.2014
@@ -182,8 +181,10 @@ rsGE I 2 43.01: Règlement d'exécution de la loi sur les prêteurs professionne
 
 31.08.2021
 21.09.2021
+29.08.2023
 
 31.08.2021
 21.09.2021
+29.08.2023
 
 Source SILGENEVE PUBLIC, 3
