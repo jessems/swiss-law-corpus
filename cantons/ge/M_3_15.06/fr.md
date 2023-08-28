@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 15.06"
 title: "Règlement concernant l’estivage"
 lang: "fr"
-version: "2023-02-28"
-source: "https://www.lexfind.ch/tolv/226394/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/247570/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31672"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE M 3 15.06: Règlement concernant l’estivage (REstiv)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 28 février 2023
+Dernières modifications au 29 août 2023
 
 Règlement concernant l’estivage
 (REstiv)
@@ -24,7 +24,7 @@ du 18 mars 1981(a)
 (Entrée en vigueur : 26 mars 1981)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu la loi fédérale du 1er juillet 1966 sur les épizooties et son ordonnance d'exécution, du 27 juin 1995; (5)
+vu la loi fédérale du 1er juillet 1966 sur les épizooties et son ordonnance d'exécution, du 27 juin 1995;(5)
 vu l'Accord entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits
 agricoles, du 21 juin 1999;(6)
 vu l'ordonnance concernant l'importation, le transit et l'exportation d'animaux et de produits animaux, du 18 avril
@@ -32,10 +32,12 @@ vu l'ordonnance concernant l'importation, le transit et l'exportation d'animaux 
 arrête :
 Art. 1
 Pacage franco-suisse
-1 Le pacage du bétail suisse en territoire français et du bétail français en territoire genevois est soumis aux
+1
+Le pacage du bétail suisse en territoire français et du bétail français en territoire genevois est soumis aux
 dispositions de l'Accord entre la Confédération suisse et la Communauté européenne relatif aux échanges de
 produits agricoles, du 21 juin 1999.(6)
-2 Sont admis à pacager sur territoire français les animaux des espèces chevaline, bovine, ovine et caprine
+2
+Sont admis à pacager sur territoire français les animaux des espèces chevaline, bovine, ovine et caprine
 provenant d’exploitations sises à 20 km à vol d’oiseau au plus de la frontière française, conduits au-delà de la
 frontière douanière dans une zone large de 30 km et y retournant après le pacage.
 Art. 2
@@ -56,7 +58,7 @@ Demande
 Les demandes pour l’estivage en France doivent être soumises, sur formules dûment remplies, au vétérinaire
 cantonal compétent pour le lieu de provenance des animaux, conformément à ses instructions, mais au moins
 10 jours avant la date prévue pour leur exportation. Le vétérinaire cantonal transmet les demandes, avec son
-préavis, à l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (10).
+préavis, à l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires(10).
 Art. 6
 Formules
 Les demandes peuvent être portées sur une seule formule s’il s’agit d’animaux de diverses provenances allant
@@ -88,7 +90,8 @@ Le passage à pied du bétail à travers les localités françaises ou suisses o
 Demeurent réservées les dispositions qui pourraient être prises par les autorités sanitaires françaises.
 Art. 12
 Bétail français
-1 Le bétail français n’est pas admis dans un chalet ou sur un pâturage où se trouve du bétail suisse, à moins
+1
+Le bétail français n’est pas admis dans un chalet ou sur un pâturage où se trouve du bétail suisse, à moins
 que les conditions suivantes ne soient remplies :
 a) présentation d’une attestation vétérinaire départementale certifiant que les bêtes proviennent d’une
 exploitation indemne de tuberculose et de brucellose et cela selon les mêmes critères appliqués en Suisse;
@@ -98,7 +101,8 @@ c) présentation d’un certificat vétérinaire attestant l’absence de la rhi
 vulvovaginite infectieuse (IBR-IPV) dans l’étable de provenance et d’une attestation certifiant que les
 animaux mis en estivage ont donné un résultat négatif concernant cette maladie lors de l’analyse de leur
 sang effectuée dans les 60 jours précédant leur montée au pâturage.
-2 Ces pièces justificatives doivent être déposées au service de la consommation et des affaires vétérinaires (ciaprès : service) avant l'arrivée au pâturage des animaux suisses ou français.(5)
+2
+Ces pièces justificatives doivent être déposées au service de la consommation et des affaires vétérinaires (ciaprès : service) avant l'arrivée au pâturage des animaux suisses ou français.(5)
 Art. 13
 Apparition de fièvre aphteuse
 Demeurent réservées toutes mesures qui peuvent être prises par les autorités compétentes suisses ou
@@ -111,14 +115,18 @@ de l’alpage du bétail (notamment séquestre, retour du bétail, quarantaine, 
 cas supportés par l’autorité cantonale.
 Art. 15
 Signalement des animaux
-1 La liste des animaux franchissant la frontière avec signalement de ceux-ci doit être remise aux membres
-autorisés de l’Office fédéral de la douane et de la sécurité des frontières (14).
-2 Un double de cette liste doit se trouver au chalet à la disposition du vétérinaire de contrôle.
-3 A la demande de l'autorité, les données et les documents d'accompagnement relatifs à la banque de données
+1
+La liste des animaux franchissant la frontière avec signalement de ceux-ci doit être remise aux membres
+autorisés de l’Office fédéral de la douane et de la sécurité des frontières(14).
+2
+Un double de cette liste doit se trouver au chalet à la disposition du vétérinaire de contrôle.
+3
+A la demande de l'autorité, les données et les documents d'accompagnement relatifs à la banque de données
 sur le trafic des animaux (BDTA), les certificats TRACES, ainsi que l'attestation d'analyses négatives à la
 diarrhée virale bovine (BVD) doivent être présentés.(5)
-4 Pour le pacage transfrontalier et l'estivage, tous les bovins doivent être annoncés à la BDTA et bénéficier d'un
-document d'accompagnement dûment établi, sauf dérogation du vétérinaire cantonal. (5)
+4
+Pour le pacage transfrontalier et l'estivage, tous les bovins doivent être annoncés à la BDTA et bénéficier d'un
+document d'accompagnement dûment établi, sauf dérogation du vétérinaire cantonal.(5)
 Art. 16
 Durée de l’estivage
 La saison de pacage dure en principe du 15 mai au 31 octobre. En accord avec les autorités françaises, la date
@@ -144,9 +152,11 @@ Durant l'estivage, chaque avortement doit être considéré comme contagieux et 
 vétérinaire cantonal par le personnel de l'alpage ou le propriétaire de la bête. Cette dernière doit être évacuée
 dès que possible.
 Art. 22(5) Mesures générales
-1 Dès qu'un animal redescend en plaine à la suite d'un avortement au pâturage, le propriétaire intéressé doit en
+1
+Dès qu'un animal redescend en plaine à la suite d'un avortement au pâturage, le propriétaire intéressé doit en
 informer immédiatement le vétérinaire cantonal.
-2 Le personnel du pâturage et le propriétaire de l'animal ayant avorté sont tenus d'appliquer les instructions se
+2
+Le personnel du pâturage et le propriétaire de l'animal ayant avorté sont tenus d'appliquer les instructions se
 rapportant aux animaux atteints ou suspects d'avortement épizootique édictées par le vétérinaire cantonal, soit :
 a) prélèvement et remise des cotylédons suspects (roses) par le propriétaire au laboratoire officiel;
 b) séparation efficace de l'animal et désinfection au moyen de lait de chaux dilué à 5%, préparé fraîchement
@@ -166,62 +176,80 @@ propriétaires qui n’ont pas observé les présentes prescriptions et les frai
 charge.
 Art. 25
 Ovins, montée
-1 La montée à l'alpage n'est autorisée que sur présentation d'un certificat d'absence de brucellose délivré par
+1
+La montée à l'alpage n'est autorisée que sur présentation d'un certificat d'absence de brucellose délivré par
 le vétérinaire officiel. Ce certificat est établi sur la base d'un contrôle brucellinique dont les conditions sont fixées
 par le vétérinaire cantonal.(5)
-2 Les ovins et caprins doivent être transportés en camion de l’exploitation de provenance jusqu’au lieu de
+2
+Les ovins et caprins doivent être transportés en camion de l’exploitation de provenance jusqu’au lieu de
 destination.
 Art. 26
 Gale du mouton
-1 Le certificat TRACES ne peut être obtenu que sur présentation d'un certificat vétérinaire attestant que, avant
+1
+Le certificat TRACES ne peut être obtenu que sur présentation d'un certificat vétérinaire attestant que, avant
 la montée, les moutons ont été traités contre cette maladie par un bain antiparasitaire.(5)
-2 Ce bain doit être répété au retour des animaux en plaine.
+2
+Ce bain doit être répété au retour des animaux en plaine.
 Art. 27
 Varron
-1 Le possesseur de bétail qui envoie ses animaux pacager sur ses propres pâturages ou sur ceux d’autrui, doit
+1
+Le possesseur de bétail qui envoie ses animaux pacager sur ses propres pâturages ou sur ceux d’autrui, doit
 au préalable, les débarrasser des larves d’oestre, sinon il est ordonné que le traitement des animaux soit
 effectué et surveillé aux frais du propriétaire.
-2 Le possesseur d’un pâturage ne doit l’ouvrir à son bétail ou à celui d’autrui que si les animaux ne portent pas
+2
+Le possesseur d’un pâturage ne doit l’ouvrir à son bétail ou à celui d’autrui que si les animaux ne portent pas
 de larves d’oestre que l’on ne puisse détruire.
-3 La destruction des larves d’oestre qui apparaissent durant l’estivage est obligatoire. Elle doit se faire par le
+3
+La destruction des larves d’oestre qui apparaissent durant l’estivage est obligatoire. Elle doit se faire par le
 possesseur ou le personnel du pâturage au moyen d’un produit adéquat qui doit être tenu à disposition dans
 chaque chalet.
-4 Ce produit est remis gratuitement par le service.(6)
-5 Les animaux sont contrôlés par le vétérinaire cantonal pour déceler s’il n’y a pas de tumeurs varonnées.
-6 Les constatations et les dispositions prises font l’objet d’un rapport du vétérinaire cantonal à l’intention de
-l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (10).
+4
+Ce produit est remis gratuitement par le service.(6)
+5
+Les animaux sont contrôlés par le vétérinaire cantonal pour déceler s’il n’y a pas de tumeurs varonnées.
+6
+Les constatations et les dispositions prises font l’objet d’un rapport du vétérinaire cantonal à l’intention de
+l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires(10).
 Source SILGENEVE PUBLIC, 3
 
 rsGE M 3 15.06: Règlement concernant l’estivage (REstiv)
 Art. 28(5)
 Art. 29(5) Bétail en provenance d’autres cantons
-1 L'estivage en commun avec du bétail d'un canton voisin n'est autorisé que sur présentation au vétérinaire
+1
+L'estivage en commun avec du bétail d'un canton voisin n'est autorisé que sur présentation au vétérinaire
 cantonal intéressé des pièces justificatives et sanitaires exigées par le présent règlement.
-2 A la demande de l'autorité, les documents d'accompagnement et l'attestation d'analyses négatives à la BVD
+2
+A la demande de l'autorité, les documents d'accompagnement et l'attestation d'analyses négatives à la BVD
 doivent être présentés.
 Art. 30
 Responsabilité
 Le propriétaire, le gérant ou l’amodiataire du pâturage est responsable de l’application des mesures édictées
 par l’autorité sanitaire.
 Art. 31(6) Contrôle
-1 La surveillance du bétail en estivage sur sol genevois incombe au vétérinaire cantonal qui assure en même
+1
+La surveillance du bétail en estivage sur sol genevois incombe au vétérinaire cantonal qui assure en même
 temps les tâches de vétérinaire officiel. La surveillance du bétail suisse en estivage en France est assurée par
 les services vétérinaires du Département où se trouve le bétail.
-2 Le vétérinaire cantonal peut inviter la Fédération genevoise des syndicats d'élevage bovin à se faire
+2
+Le vétérinaire cantonal peut inviter la Fédération genevoise des syndicats d'élevage bovin à se faire
 représenter.
 Art. 32(5) Transhumance
 La transhumance d'un pâturage à l'autre ne peut s'effectuer qu'avec l'autorisation du vétérinaire cantonal.
 Art. 33
 Retour en Suisse
-1 Les animaux qui rentrent en Suisse doivent être accompagnés d’une attestation délivrée par le maire faisant
+1
+Les animaux qui rentrent en Suisse doivent être accompagnés d’une attestation délivrée par le maire faisant
 connaître si le pâturage d’où les animaux proviennent, est compris ou non, dans un périmètre infecté.
-2 Les passages en douane sont admis aux jours et aux heures fixés par l’Office fédéral de la sécurité alimentaire
-et des affaires vétérinaires(10), d’entente avec l’Office fédéral de la douane et de la sécurité des frontières (14). Le
+2
+Les passages en douane sont admis aux jours et aux heures fixés par l’Office fédéral de la sécurité alimentaire
+et des affaires vétérinaires(10), d’entente avec l’Office fédéral de la douane et de la sécurité des frontières(14). Le
 vétérinaire de frontière doit être renseigné par les intéressés sur les jours et heures de passage des animaux;
 il visite ceux-ci contre remise de l’attestation prévue à l’alinéa 1.
-3 Le passavant original établi par le vétérinaire de frontière est remis dans les 24 heures à l’inspecteur du bétail
+3
+Le passavant original établi par le vétérinaire de frontière est remis dans les 24 heures à l’inspecteur du bétail
 du lieu de destination ou, le cas échéant, à l’administration de l’abattoir.
-4 En fin de pacage, les troupeaux ramenés en Suisse sont accompagnés des certificats d’estivage déchargés.
+4
+En fin de pacage, les troupeaux ramenés en Suisse sont accompagnés des certificats d’estivage déchargés.
 Ces certificats sont visés par le vétérinaire de frontière et accompagnent les animaux jusqu’à leur lieu de
 destination. Ils sont remis dans les 24 heures qui suivent le passage de la frontière, à l’inspecteur du bétail du
 lieu de destination.
@@ -232,27 +260,29 @@ d’inspection, à l’intérieur de la zone de 20 km. Durant cette période, l�
 laissez-passer pour ces animaux que s’ils vont directement à l’abattoir.
 Art. 35
 Pénalités, amende
-1 Les contrevenants aux dispositions relatives à la santé animale et à toutes les mesures prises par les autorités
-sont passibles des peines prévues par la loi fédérale sur les épizooties, du 1 er juillet 1966, et son ordonnance
+1
+Les contrevenants aux dispositions relatives à la santé animale et à toutes les mesures prises par les autorités
+sont passibles des peines prévues par la loi fédérale sur les épizooties, du 1er juillet 1966, et son ordonnance
 d'exécution, du 27 juin 1995.(5)
-2 Restent réservées les dispositions pouvant être prises par les organes de l’Office fédéral de la sécurité
+2
+Restent réservées les dispositions pouvant être prises par les organes de l’Office fédéral de la sécurité
 alimentaire et des affaires vétérinaires(10) en cas de défaut de l’autorisation d’importation, de l’attestation du
 maire ou lors de doute sur l’identification des animaux.
 Art. 36(5) Autres sanctions
-Dans tous les cas, le département de la sécurité, de la population et de la santé (13) et le département du
-territoire(11) peuvent appliquer par voie administrative d'autres sanctions (notamment réduction ou suppression
-d'indemnités et de subventions diverses).
+Dans tous les cas, le département de la santé et des mobilités(15) et le département du territoire(11) peuvent
+appliquer par voie administrative d'autres sanctions (notamment réduction ou suppression d'indemnités et de
+subventions diverses).
 Art. 37(5) Application
-1 Le département de la sécurité, de la population et de la santé (13) est chargé de l'application du présent
-règlement.
-2 Demeurent réservées les dispositions de la loi fédérale du 1er juillet 1966 sur les épizooties.
+1
+Le département de la santé et des mobilités(15) est chargé de l'application du présent règlement.
+2
+Demeurent réservées les dispositions de la loi fédérale du 1er juillet 1966 sur les épizooties.
 Art. 38
-
 Clause abrogatoire
+Le règlement concernant l’estivage, du 29 janvier 1963, est abrogé.
 Source SILGENEVE PUBLIC, 4
 
 rsGE M 3 15.06: Règlement concernant l’estivage (REstiv)
-Le règlement concernant l’estivage, du 29 janvier 1963, est abrogé.
 
 RSG
 
@@ -263,8 +293,10 @@ a. approuvé par le Département fédéral de
 l’économie publique le 02.06.1981
 Modifications :
 1. n.t. : 3°cons.
-2. n.t. : dénomination du département (3637)
-3. n.t. : dénomination du département (3637)
+2. n.t. : dénomination du département (36,
+37)
+3. n.t. : dénomination du département (36,
+37)
 4. n.t. : rectification selon 7C/1, B 2 05 (36,
 37)
 5. n. : 15/3, 15/4;
@@ -287,6 +319,8 @@ a. : 17, 18, 20, 28
 37/1)
 14. n.t. : rectification selon 7C/1, B 2 05
 (15/1, 33/2)
+15. n.t. : rectification selon 7C/1, B 2 05 (36,
+37/1)
 
 Date
 d'adoption
@@ -347,5 +381,9 @@ vigueur
 28.02.2023
 
 28.02.2023
+
+29.08.2023
+
+29.08.2023
 
 Source SILGENEVE PUBLIC, 5
