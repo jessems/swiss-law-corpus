@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "L 1 30.01"
 title: "Règlement d’application de la loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2021-07-07"
-source: "https://www.lexfind.ch/tolv/218837/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231839/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31559"
 format: "pdf"
 ---
 
-rsGE L 1 30.01: Règlement d’application de la loi d’application de la loi fédérale ...
+rsGE L 1 30.01: Règlement d’application de la loi d’application de la loi fédérale sur ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 7 juillet 2021
+Dernières modifications au 29 août 2023
 
 Règlement d’application de la loi
 d’application de la loi fédérale
@@ -62,7 +62,7 @@ Commission d’attribution du fonds de compensation
 1 La commission d’attribution du fonds de compensation (ci-après : la commission) est composée de 3
 membres, nommés par le Conseil d’Etat, et comprend :
 a) 1 représentant de l’office de l’urbanisme du département(10), qui la préside;
-b) 1 représentant du service des affaires communales du département de la cohésion sociale; (16)
+b) 1 représentant du service des affaires communales du département des institutions et du numérique (18);
 c) 1 représentant de l’Association des communes genevoises.
 2 La commission se réunit en fonction des besoins.
 3 Elle est chargée, après étude, de rendre un préavis sur l’attribution, par le département (10), des montants du
@@ -73,7 +73,7 @@ l'Association des communes genevoises.
 5 Elle tient un procès-verbal de ses séances et son secrétariat est assuré par l’office de l’urbanisme.
 Source SILGENEVE PUBLIC, 1
 
-rsGE L 1 30.01: Règlement d’application de la loi d’application de la loi fédérale ...
+rsGE L 1 30.01: Règlement d’application de la loi d’application de la loi fédérale sur ...
 
 Section 2(6)
 
@@ -81,17 +81,18 @@ Taxe sur la plus-value
 
 Art. 3(9)
 Taxation
-Le département des finances et des ressources humaines (13) est compétent pour procéder à la taxation prévue
-à l’article 30J de la loi, ainsi que pour requérir à l'office du registre foncier (13) les mentions relatives aux décisions
-de taxation entrées en force. Il fonde notamment ses décisions sur la base des indications pertinentes en
-matière de mesures d’aménagement du territoire que lui fournit régulièrement le département (10).
+Le département des finances, des ressources humaines et des affaires extérieures (18) est compétent pour
+procéder à la taxation prévue à l’article 30J de la loi, ainsi que pour requérir à l'office du registre foncier (13) les
+mentions relatives aux décisions de taxation entrées en force. Il fonde notamment ses décisions sur la base
+des indications pertinentes en matière de mesures d’aménagement du territoire que lui fournit régulièrement le
+département(10).
 Art. 3A(17) Exemption
 L'Etat, au sens de l'article 30G, alinéa 4, de la loi, est composé de la chancellerie d'Etat et des 7 départements
 à l'exclusion des organismes placés sous la surveillance desdits départements.
 Art. 4(6)
 Révision
-1 Le département des finances et des ressources humaines (13) est compétent pour procéder, le cas échéant, à
-la révision de la taxe.
+1 Le département des finances, des ressources humaines et des affaires extérieures (18) est compétent pour
+procéder, le cas échéant, à la révision de la taxe.
 2 Sont de nature à influencer sensiblement les possibilités de mise en valeur du terrain, au sens de l’article 30L
 de la loi, les éléments postérieurs à la taxation qui ont pour effet de provoquer une différence de valeur du
 terrain égale ou supérieure à 100 000 francs par rapport à la valeur de ce même terrain après déclassement
@@ -99,10 +100,10 @@ retenue par la décision initiale de taxation.
 Art. 5(9)
 Obligations de l’aliénateur
 Le propriétaire qui aliène un bien-fonds qui fait l’objet d’une décision de taxation est tenu d'en aviser
-immédiatement le département des finances et des ressources humaines (13), au plus tard lors du dépôt de l'acte
-à l'office du registre foncier(13). Il lui communique simultanément une copie certifiée conforme de cet acte. La
-notion d’aliénation au sens de l’article 30K de la loi est définie par l’article 80, alinéa 4, de la loi générale sur les
-contributions publiques, du 9 novembre 1887, applicable par analogie.
+immédiatement le département des finances, des ressources humaines et des affaires extérieures (18), au plus
+tard lors du dépôt de l'acte à l'office du registre foncier(13). Il lui communique simultanément une copie certifiée
+conforme de cet acte. La notion d’aliénation au sens de l’article 30K de la loi est définie par l’article 80, alinéa
+4, de la loi générale sur les contributions publiques, du 9 novembre 1887, applicable par analogie.
 Art. 6(6)
 Adaptation du montant de la taxe
 1 L’adaptation prévue à l’article 30I de la loi est calculée en fonction de l’évolution de l’indice suisse des prix à
@@ -114,9 +115,9 @@ qui suivent la notification du bordereau de taxation initial.
 3 L’adaptation selon les alinéas 1 et 2 porte sur le montant de la taxe révisée le cas échéant.
 Art. 7(6)
 Recouvrement
-Le département des finances et des ressources humaines (13) est compétent pour procéder au recouvrement des
-créances exigibles découlant de taxations définitives et notamment pour requérir, le cas échéant, l’inscription
-au registre foncier de l’hypothèque légale prévue à l’article 30M de la loi.
+Le département des finances, des ressources humaines et des affaires extérieures(18) est compétent pour
+procéder au recouvrement des créances exigibles découlant de taxations définitives et notamment pour
+requérir, le cas échéant, l’inscription au registre foncier de l’hypothèque légale prévue à l’article 30M de la loi.
 
 Chapitre II
 
@@ -140,10 +141,9 @@ plan des surfaces d’assolement à la mairie ou au département et adresser à 
 département son préavis sur le projet de plan. Le département examine alors si des modifications doivent être
 apportées au projet pour tenir compte du préavis de la commune et des observations recueillies.
 Décision
-
 Source SILGENEVE PUBLIC, 2
 
-rsGE L 1 30.01: Règlement d’application de la loi d’application de la loi fédérale ...
+rsGE L 1 30.01: Règlement d’application de la loi d’application de la loi fédérale sur ...
 4 Le département soumet alors le projet de plan des surfaces d’assolement et le dossier des observations au
 
 Conseil d’Etat qui adopte le plan en y apportant le cas échéant des modifications. L’adoption du plan fait l’objet
@@ -265,11 +265,13 @@ vigueur
 15.11.2018
 Source SILGENEVE PUBLIC, 3
 
-rsGE L 1 30.01: Règlement d’application de la loi d’application de la loi fédérale ...
+rsGE L 1 30.01: Règlement d’application de la loi d’application de la loi fédérale sur ...
 15. n.t. : rectification selon 7C/1, B 2 05
 (2/1b)
 16. n.t. : 2/1b
 17. n.t. : 3A
+18. n.t. : rectification selon 7C/1, B 2 05
+(2/1b, 3, 4/1, 5, 7)
 
 18.02.2019
 
@@ -277,8 +279,10 @@ rsGE L 1 30.01: Règlement d’application de la loi d’application de la loi f
 
 27.02.2019
 30.06.2021
+29.08.2023
 
 06.03.2019
 07.07.2021
+29.08.2023
 
 Source SILGENEVE PUBLIC, 4
