@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 4 05"
 title: "Loi sur la nationalité genevoise"
 lang: "fr"
-version: "2022-11-01"
-source: "https://www.lexfind.ch/tolv/225806/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/232844/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31246"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 4 05: Loi sur la nationalité genevoise (LNat)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er novembre 2022
+Dernières modifications au 29 août 2023
 
 Loi sur la nationalité genevoise
 (LNat)
@@ -458,7 +458,7 @@ commune et y a vécu pendant au moins 10 ans.
 Art. 45
 Communication
 La décision de l’octroi du droit de cité communal est communiquée par le conseil administratif ou le maire au
-service état civil, naturalisations et légalisations(17).
+service état civil et légalisations(18).
 Art. 46
 Refus
 Le conseil administratif ou le maire qui refuse le droit de cité communique sa décision à l’intéressé.
@@ -502,7 +502,7 @@ son partenaire enregistré, sous réserve de l’accord formel de celui-ci, de s
 Art. 52
 Communication et effets
 La décision de libération du droit de cité communal est communiquée par le conseil administratif ou le maire au
-service état civil, naturalisations et légalisations(17) et prend effet à cette date.
+service état civil et légalisations(18) et prend effet à cette date.
 
 Titre V
 
@@ -577,15 +577,15 @@ Source SILGENEVE PUBLIC, 8
 
 rsGE A 4 05: Loi sur la nationalité genevoise (LNat)
 2. n.t. : 22/3
-3. n.t. : 6/3-4, 9/1, 15, 16/3, 18/1, 19, 20/1,
-21, 22/1;
+3. n.t. : 6/3, 6/4, 9/1, 15, 16/3, 18/1, 19,
+20/1, 21, 22/1;
 a. : 16/4
 4. n. : (d. : 16/2-4 >> 16/3-5) 16/2;
 n.t. : 16/1, 16/3
 5. n. : 53A, chap. II du titre V >> titre VI;
 n.t. : titre V
 6. n. : (d. : 8 >> 9) 8;
-n.t. : 5-7, 11/2, 22;
+n.t. : 5, 6, 7, 11/2, 22;
 a. : 9
 7. n.t. : 5/1, 5/3, 6 (note), 6/1, 9 phr. 1, 24
 phr. 1, 40/b, 41 (note), 41/1, 51/1, 53/1
@@ -606,6 +606,8 @@ a. : 3
 15. n. : 58
 16. n.t. : 58/1
 17. n.t. : rectification selon 7C/1, B 2 05 (45,
+52)
+18. n.t. : rectification selon 7C/1, B 2 05 (45,
 52)
 
 18.12.1997
@@ -659,5 +661,9 @@ a. : 3
 12.05.2020
 26.06.2021
 01.11.2022
+
+29.08.2023
+
+29.08.2023
 
 Source SILGENEVE PUBLIC, 9
