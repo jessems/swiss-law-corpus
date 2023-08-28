@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.04"
 title: "Règlement sur la planification financière et le contrôle budgétaire"
 lang: "fr"
-version: "2023-06-28"
-source: "https://www.lexfind.ch/tolv/230703/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/246886/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31963"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budg
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 28 juin 2023
+Dernières modifications au 29 août 2023
 
 Règlement sur la planification
 financière et le contrôle
@@ -82,9 +82,9 @@ rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budg
 b) le processus d’élaboration du projet de budget.
 2 Le calendrier administratif des processus, les rôles des intervenants ainsi que les principales étapes sont
 
-précisés par voie de directives transversales édictées par le département des finances et des ressources
-humaines(6). Le cas échéant, les processus peuvent être différenciés selon qu’il s’agit de l’administration
-cantonale ou des autres entités mentionnées à l’article 3.
+précisés par voie de directives transversales édictées par le département des finances, des ressources
+humaines et des affaires extérieures(14). Le cas échéant, les processus peuvent être différenciés selon qu’il s’agit
+de l’administration cantonale ou des autres entités mentionnées à l’article 3.
 Art. 7
 Plan financier quadriennal de l’Etat
 1 Le plan financier quadriennal de l’Etat est un outil d’aide à la décision du Conseil d’Etat et du Grand Conseil
@@ -284,7 +284,8 @@ b) les autres charges, lorsqu’elles sont inférieures au seuil de matérialit�
 loi;
 c) les crédits supplémentaires portant sur des charges inférieures à 100 000 francs :
 1° qui concernent la création d'un ou de plusieurs postes de travail au sein de l'Etat, ou
-2° qui ont fait l'objet d'un désaccord du département des finances et des ressources humaines. (12)
+2° qui ont fait l'objet d'un désaccord du département des finances, des ressources humaines et des affaires
+extérieures(14).
 5 La commission des finances est compétente pour tous les autres crédits supplémentaires. (12)
 6 Les demandes de crédits supplémentaires doivent être présentées par programme et par nature à 2 positions,
 à l’exception des demandes concernant des subventions, qui sont présentées selon la liste publiée dans les
@@ -316,7 +317,7 @@ Délais et procédure
 1 Les départements et autres entités sont responsables du suivi attentif, de l’évaluation et du contrôle des crédits
 budgétaires qui leur sont alloués. Ils doivent présenter les demandes de crédits supplémentaires sitôt qu’ils ont
 connaissance d’un dépassement éventuel.
-2 La commission des finances doit être saisie des demandes au plus tard au 1 er décembre de l’exercice
+2 La commission des finances doit être saisie des demandes au plus tard au 1er décembre de l’exercice
 concerné.
 3 Si des dépenses urgentes ou imprévisibles dûment justifiées doivent être engagées après le 1 er décembre de
 l’exercice concerné, la commission des finances peut encore en être saisie jusqu’au 31 janvier de l’année
@@ -330,7 +331,7 @@ Art. 24
 Coût complet des programmes
 1 Le budget est complété par une partie analytique permettant d’établir le coût complet des programmes. Celleci n’est pas soumise au vote du Grand Conseil.
 2 Cette partie analytique contient la ventilation intégrale des programmes de la politique publique B – Etatsmajors et prestations transversales. Elle peut aussi contenir d’autres coûts indirects. Les coûts relatifs à la dette
-financière de l’Etat ne sont pas inclus dans cette partie analytique. (5)
+financière de l’Etat ne sont pas inclus dans cette partie analytique.(5)
 3 La ventilation de ces programmes se base en principe sur la consommation effective des prestations de
 moyens valorisées sur la base de coût moyen ou sur des clés de répartition dont les règles sont décrites dans
 le budget et les comptes. La définition des clés de répartition doit rester stable dans le temps.
@@ -367,8 +368,8 @@ e) les intérêts financiers;
 f) les autres charges découlant de l’application des normes comptables. (11)
 4 Les crédits supplémentaires accordés depuis le dernier budget voté, à l'exception des reports de crédits
 accordés, sont ajoutés aux crédits budgétaires de l'année pour toutes les natures du périmètre d'application,
-sauf s'ils concernent des charges extraordinaires découlant d’une crise sanitaire de nature exceptionnelle.(11)
-5 La procédure d’application des douzièmes provisoires est validée par un arrêté du Conseil d’Etat. (11)
+sauf s'ils concernent des charges extraordinaires découlant d’une crise sanitaire de nature exceptionnelle. (11)
+5 La procédure d’application des douzièmes provisoires est validée par un arrêté du Conseil d’Etat.(11)
 Art. 26
 Exécution budgétaire sous le régime des douzièmes provisoires
 1 Le Conseil d’Etat peut engager les montants relevant de l’accomplissement de son activité ordinaire en
@@ -514,13 +515,13 @@ Directions générales et offices cantonaux(7) disposant de compétences à cara
 transversal
 1 Les directions générales et les offices cantonaux (7) suivants exercent des compétences à caractère transversal
 dans le cadre de l’application de la loi ainsi que du présent règlement :
-a) la direction générale des finances de l’Etat, dépendant du département des finances et des ressources
-humaines(6);
-b) la direction générale de l’office du personnel de l’Etat, dépendant du département des finances et des
-ressources humaines(6);
-c) l’office cantonal des bâtiments(7), dépendant du département des infrastructures(6);
-d) l’office cantonal des systèmes d’information et du numérique (7), dépendant du département des
-infrastructures(6).
+a) la direction générale des finances de l’Etat, dépendant du département des finances, des ressources
+humaines et des affaires extérieures(14);
+b) la direction générale de l’office du personnel de l’Etat, dépendant du département des finances, des
+ressources humaines et des affaires extérieures (14);
+c) l’office cantonal des bâtiments(7), dépendant du département du territoire(14);
+d) l’office cantonal des systèmes d’information et du numérique(7), dépendant du département des institutions
+et du numérique(14).
 2 Les directions générales et les offices cantonaux (7) mentionnés à l’alinéa 1 doivent communiquer aux
 départements et autres entités les décisions relatives aux mécanismes financiers transversaux.
 Art. 38
@@ -572,7 +573,7 @@ g) de l’enregistrement dans ses comptes et budgets des charges et revenus lié
 2 L’office cantonal des bâtiments(7) n’est pas compétent en matière de terrains acquis et de dotations octroyées
 dans le cadre de la loi pour la construction de logements d’utilité publique, du 24 mai 2007.
 Art. 41
-Office cantonal des systèmes d’information et du numérique(7)
+Office cantonal des systèmes d’information et du numérique (7)
 1 L’office cantonal des systèmes d’information et du numérique (7) est notamment responsable :
 a) du contrôle de gestion transversal en matière de systèmes d’information;
 b) du système de contrôle interne transversal en matière de systèmes d’information;
@@ -644,8 +645,9 @@ c) de l’inventaire des terrains acquis et des dotations octroyées dans le cad
 de logements d’utilité publique, du 24 mai 2007;
 d) de l’enregistrement dans ses comptes et budgets des charges et revenus liés aux opérations mentionnées
 à la lettre b.
-Département des infrastructures(6)
-3 Le département des infrastructures (6), soit pour lui l’office cantonal du génie civil(7), est notamment responsable :
+Département de la santé et des mobilités(14)
+3 Le département de la santé et des mobilités (14), soit pour lui l’office cantonal du génie civil (7), est notamment
+responsable :
 a) de l’évaluation financière des ouvrages et infrastructures de génie civil pour les comptes et la planification
 financière. Dans ce cadre, il peut recourir à des experts externes;
 b) de la communication à la direction générale des finances de l’Etat, à l’office cantonal des bâtiments (7) et
@@ -683,12 +685,13 @@ B Etats-majors et prestations transversales
 B01 Etats-majors départementaux
 B02 Gestion transversale et départementale des ressources humaines
 B03 Gestion financière transversale et départementale et achats
-B04 Gestion du patrimoine immobilier de l’Etat et logistique
 Source SILGENEVE PUBLIC, 10
 
 rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire (RPFCB)
+B04
 B05
 
+Gestion du patrimoine immobilier de l’Etat et logistique
 Systèmes d'information et du numérique
 
 C Cohésion sociale
@@ -736,12 +739,13 @@ K02 Régulation et planification sanitaire
 K03 Sécurité sanitaire, promotion de la santé et prévention
 L Economie et emploi
 L01 Réinsertion des demandeurs d'emploi
-L02 Régulation du marché du travail et du commerce
 Source SILGENEVE PUBLIC, 11
 
 rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire (RPFCB)
+L02
 L03
 
+Régulation du marché du travail et du commerce
 Promotion économique et tourisme
 
 M Mobilité
@@ -763,8 +767,9 @@ Modifications :
 5. n.t. : 12/2, 18/1, 22/3, 22/5, 24/2, annexe
 6. n.t. : rectification selon 7C/1, B 2 05 (6/2,
 21/2b, 37/1a, 37/1b, 37/1c, 37/1d, 41
-(note), 41/1, 41/2, 43/1 (sous-note), 43/1,
-43/2, 43/3 (sous-note), 43/3)
+(note), 41/1, 41/2, 43/1 (sous-note), 43/1
+phr. 1, 43/2, 43/3 (sous-note), 43/3 phr.
+1)
 7. n.t. : rectification selon 7C/1, B 2 05
 (16/2, 24/4, 24/5, 34, 37 (note), 37/1 phr.
 1, 37/1c, 37/1d, 37/2, 40 (note), 40/1 phr.
@@ -779,6 +784,9 @@ n.t. : 25/4
 21/5;
 n.t. : 21 (note), 21/2
 13. n.t. : annexe
+14. n.t. : rectification selon 7C/1, B 2 05 (6/2,
+21/4c 2°, 37/1a, 37/1b, 37/1c, 37/1d, 43/3
+(sous-note), 43/3 phr. 1)
 
 Date
 d'adoption
@@ -823,7 +831,9 @@ vigueur
 01.01.2023
 
 21.06.2023
+29.08.2023
 
 28.06.2023
+29.08.2023
 
 Source SILGENEVE PUBLIC, 12
