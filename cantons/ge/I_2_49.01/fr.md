@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 49.01"
 title: "Règlement d'exécution de la loi sur la prostitution"
 lang: "fr"
-version: "2022-02-09"
-source: "https://www.lexfind.ch/tolv/220694/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231817/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31853"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 2 49.01: Règlement d'exécution de la loi sur la prostitution (RProst)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 9 février 2022
+Dernières modifications au 29 août 2023
 
 Règlement d'exécution de la loi
 sur la prostitution
@@ -60,9 +60,9 @@ c) recevoir les personnes responsables de salons et d'agences d'escorte et proc�
 d) recevoir les communications et informations des personnes responsables de salons et d'agences d'escorte
 ainsi que les alertes en cas de constat d'infractions.
 Art. 3
-Département des finances et des ressources humaines(11)
-Le département des finances et des ressources humaines (11), soit pour lui l'administration fiscale cantonale, est
-compétent pour :
+Département des finances, des ressources humaines et des affaires extérieures (15)
+Le département des finances, des ressources humaines et des affaires extérieures (15), soit pour lui
+l'administration fiscale cantonale, est compétent pour :
 a) recevoir de la police cantonale les annonces des personnes qui se prostituent;
 b) recevoir de la police cantonale les annonces des personnes qui cessent toute activité liée à la prostitution;
 c) recevoir de la police cantonale les annonces des personnes responsables de salons et d'agences
@@ -156,7 +156,7 @@ procède à une enquête afin de s'assurer que la personne responsable d'un salo
 locaux utilisés peuvent être affectés à une activité commerciale ou qu'une dérogation a été accordée. (9)
 4 Si la personne qui a effectué l'annonce remplit toutes les conditions personnelles et si le département du
 territoire(11) délivre le préavis prévu à l'alinéa 3, la brigade de lutte contre la traite des êtres humains et la
-prostitution illicite procède à son inscription au registre des personnes responsables d'un salon. (9)
+prostitution illicite procède à son inscription au registre des personnes responsables d'un salon.(9)
 Art. 10
 
 Communications et informations à l'autorité, aux personnes exerçant la prostitution et à
@@ -209,7 +209,7 @@ confirmant que les locaux utilisés peuvent être affectés à une activité com
 accordée.(9)
 4 Si la personne qui a effectué l'annonce remplit toutes les conditions personnelles et si le département du
 territoire(11) délivre le préavis prévu à l'alinéa 3, la brigade de lutte contre la traite des êtres humains et la
-prostitution illicite procède à son inscription au registre des personnes responsables d'une agence d'escorte.(9)
+prostitution illicite procède à son inscription au registre des personnes responsables d'une agence d'escorte. (9)
 Source SILGENEVE PUBLIC, 3
 
 rsGE I 2 49.01: Règlement d'exécution de la loi sur la prostitution (RProst)
@@ -222,7 +222,7 @@ brigade de lutte contre la traite des êtres humains et la prostitution illicite
 exerçant la prostitution par son intermédiaire et toute modification des conditions personnelles intervenue
 depuis l'annonce initiale.(8)
 2 Elle est également tenue d'alerter immédiatement et par écrit la brigade de lutte contre la traite des êtres
-humains et la prostitution illicite si elle constate des infractions dans le cadre des obligations qui lui incombent. (8)
+humains et la prostitution illicite si elle constate des infractions dans le cadre des obligations qui lui incombent.(8)
 3 Elle doit également tenir à disposition de l'autorité une copie des quittances délivrées conformément à l'article
 19, lettre a, de la loi.(5)
 4 La personne responsable d'une agence d'escorte est tenue de remettre aux personnes qui exercent la
@@ -248,7 +248,7 @@ associations dont le but est de venir en aide aux personnes qui exercent la pros
 le secrétariat général du département, la brigade de lutte contre la traite des êtres humains et la prostitution
 illicite, l’office cantonal de la population et des migrations, l’office cantonal de l’inspection et des relations du
 travail, la direction générale de la santé, la médecin cantonale ou le médecin cantonal, l’office de l’action, de
-l’insertion et de l’intégration sociales, ainsi que les associations visées à l’alinéa 1.(14)
+l’insertion et de l’intégration sociales, ainsi que les associations visées à l’alinéa 1. (14)
 3 Si nécessaire, il peut faire appel à d'autres services, voire à des personnes extérieures, pour l'étude de
 questions particulières.
 
@@ -332,6 +332,8 @@ n.t. : 9/3, 9/4, 10 (note), 12/3, 12/4,
 (9/2d, 12/2d, 15/2)
 14. n.t. : 1 (note), 1/1, 4 (note), 4/1 phr. 1,
 11/2, 15/2
+15. n.t. : rectification selon 7C/1, B 2 05
+(3 (note), 3 phr. 1)
 
 15.05.2014
 
@@ -362,5 +364,9 @@ n.t. : 9/3, 9/4, 10 (note), 12/3, 12/4,
 02.02.2022
 
 09.02.2022
+
+29.08.2023
+
+29.08.2023
 
 Source SILGENEVE PUBLIC, 5
