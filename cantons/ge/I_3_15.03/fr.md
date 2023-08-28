@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "I 3 15.03"
 title: "Règlement d’exécution de la loi fédérale sur les loteries et les paris professionnels, ainsi que sur la perception du droit des pauvres"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218643/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231818/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31294"
 format: "pdf"
 ---
 
-rsGE I 3 15.03: Règlement d’exécution de la loi fédérale sur les loteries et les ...
+rsGE I 3 15.03: Règlement d’exécution de la loi fédérale sur les loteries et les paris ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 29 août 2023
 
 Règlement d’exécution de la loi
 fédérale sur les loteries et les
@@ -71,7 +71,7 @@ Opérations pouvant être autorisées
 Peuvent seules être autorisées, à l’exclusion de toutes opérations à caractère commercial ou professionnel :
 Source SILGENEVE PUBLIC, 1
 
-rsGE I 3 15.03: Règlement d’exécution de la loi fédérale sur les loteries et les ...
+rsGE I 3 15.03: Règlement d’exécution de la loi fédérale sur les loteries et les paris ...
 a) les loteries (tombolas) organisées par des groupements régulièrement constitués, à l’occasion d’une
 réunion récréative, lorsque l’émission et le tirage des billets, ainsi que la délivrance des lots sont en
 corrélation directe avec la réunion récréative (art. 2 de la loi fédérale). Dans ces cas, la vente des billets
@@ -123,14 +123,14 @@ Art. 11(9) Tombolas
 d’annoncer préalablement au public le numéro de la série qui va être tirée.
 2 Lorsqu'il s'agit de tombolas américaines ou d'attractions nécessitant l'emploi d'enveloppes, celles-ci doivent
 être présentées au moins 15 jours à l'avance au service. Ne sont admissibles que les enveloppes vides, non
-transparentes, d'un format et d'une couleur identiques.(13)
+transparentes, d'un format et d'une couleur identiques. (13)
 3 Pour pouvoir être offerte ou vendue, chaque enveloppe doit porter le timbre officiel du service, la date de la
 manifestation et le prix.(13)
 4 L’offre ou la vente d’enveloppes ouvertes ou mal fermées est interdite.
 Art. 12(12) Emolument
 Source SILGENEVE PUBLIC, 2
 
-rsGE I 3 15.03: Règlement d’exécution de la loi fédérale sur les loteries et les ...
+rsGE I 3 15.03: Règlement d’exécution de la loi fédérale sur les loteries et les paris ...
 1 Pour une autorisation de tombola ou de loterie, il est perçu un émolument de 1% de la valeur d'émission, avec
 
 un minimum de 100 francs.
@@ -140,7 +140,7 @@ l'organisation de tombolas américaines ou d'attractions nécessitant l'emploi d
 Art. 13
 Tirage, publication
 1 Le tirage est public. Il ne peut avoir lieu qu'à une date agréée d'avance par le service et avec le concours d'un
-fonctionnaire délégué à cet effet. Ce dernier consigne dans un rapport toutes les opérations du tirage. (13)
+fonctionnaire délégué à cet effet. Ce dernier consigne dans un rapport toutes les opérations du tirage.(13)
 2 Le résultat de ce dernier doit être publié dans la Feuille d’avis officielle, dans un délai maximum de 15 jours.
 3 Cette publication doit indiquer que les lots deviennent caducs et sont utilisés au profit de l’oeuvre à laquelle
 est destinée la loterie, s’ils ne sont pas réclamés dans un délai de 6 mois.
@@ -171,7 +171,7 @@ prise en compte pour l’application de l’article 4, lettre a,
 3° le loto ne peut être exploité que dans des locaux situés dans la commune, le quartier ou l’agglomération
 où se trouve le siège de la société,
 4° seuls les lots en nature sont admis,
-5° seules peuvent être utilisées les séries de cartons fournies par le service.(13)
+5° seules peuvent être utilisées les séries de cartons fournies par le service. (13)
 6° le prix maximum des cartons est fixé à 2 francs. Toutefois 5 séries à 5 francs peuvent être autorisées
 par loto.
 2 Aucune autorisation ne peut être délivrée aux sociétés d’épargne, de contemporains, aux amicales,
@@ -207,7 +207,7 @@ a) le requérant doit être établi dans le canton et être inscrit au registre 
 d’un capital propre suffisant à assurer l’exploitation normale de l’entreprise;
 Source SILGENEVE PUBLIC, 3
 
-rsGE I 3 15.03: Règlement d’exécution de la loi fédérale sur les loteries et les ...
+rsGE I 3 15.03: Règlement d’exécution de la loi fédérale sur les loteries et les paris ...
 b) la moralité et les antécédents ainsi que les capacités commerciales du ou des requérants, soit des
 associés, des membres de l’administration et de la direction, doivent présenter des garanties suffisantes
 pour l’exploitation régulière d’un commerce de valeurs à lots;
@@ -220,8 +220,8 @@ prescriptions fédérales et cantonales sur le commerce des valeurs à lots. Ell
 retirée dès le moment où il cesse de remplir les conditions fixées à l'article 19 du présent règlement.
 Art. 21
 Surveillance des emprunts à prime(12)
-Le département des finances et des ressources humaines(19) est chargé, dans les limites fixées par la loi fédérale
-(art. 17 à 27), de la surveillance des emprunts à primes.
+Le département des finances, des ressources humaines et des affaires extérieures(22) est chargé, dans les limites
+fixées par la loi fédérale (art. 17 à 27), de la surveillance des emprunts à primes.
 
 Chapitre V
 
@@ -273,7 +273,7 @@ organisés au profit d'une œuvre de bienfaisance (art. 444, al. 5, de la loi g�
 publiques, du 9 novembre 1887).
 Source SILGENEVE PUBLIC, 4
 
-rsGE I 3 15.03: Règlement d’exécution de la loi fédérale sur les loteries et les ...
+rsGE I 3 15.03: Règlement d’exécution de la loi fédérale sur les loteries et les paris ...
 2 La requête prévue par l'article 2 du présent règlement doit toutefois être accompagnée de l'accord de l'œuvre
 
 bénéficiaire.
@@ -388,7 +388,7 @@ vigueur
 
 Source SILGENEVE PUBLIC, 5
 
-rsGE I 3 15.03: Règlement d’exécution de la loi fédérale sur les loteries et les ...
+rsGE I 3 15.03: Règlement d’exécution de la loi fédérale sur les loteries et les paris ...
 14. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 15. n.t. : rectification selon 7C/1, B 2 05 (30)
 16. n.t. : rectification selon 7C/1, B 2 05 (2/1)
@@ -398,6 +398,7 @@ rsGE I 3 15.03: Règlement d’exécution de la loi fédérale sur les loteries 
 21)
 20. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 21. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+22. n.t. : rectification selon 7C/1, B 2 05 (21)
 
 18.05.2010
 01.01.2011
@@ -415,8 +416,10 @@ rsGE I 3 15.03: Règlement d’exécution de la loi fédérale sur les loteries 
 
 14.05.2019
 31.08.2021
+29.08.2023
 
 14.05.2019
 31.08.2021
+29.08.2023
 
 Source SILGENEVE PUBLIC, 6
