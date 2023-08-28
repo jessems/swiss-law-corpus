@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "G 3 02.02"
 title: "Règlement d'application de la loi fédérale sur l'approvisionnement économique du pays"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218569/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231802/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31642"
 format: "pdf"
 ---
 
-rsGE G 3 02.02: Règlement d'application de la loi fédérale sur l'approvisionnement ...
+rsGE G 3 02.02: Règlement d'application de la loi fédérale sur l'approvisionnement économique du ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 29 août 2023
 
 Règlement d'application de la loi
 fédérale sur l'approvisionnement
@@ -47,10 +47,10 @@ Office cantonal
 Art. 2
 Organisation
 1 Il est institué un office cantonal de l'approvisionnement économique du pays (ci-après : l'office cantonal) qui
-dépend du département de la sécurité, de la population et de la santé (13).
+dépend du département des institutions et du numérique(14).
 2 L'office cantonal est dirigé par le délégué cantonal à l'approvisionnement économique du pays (ci-après :
-délégué cantonal), à défaut par son remplaçant, qui dépendent du chef du département de la sécurité, de la
-population et de la santé(13).
+délégué cantonal), à défaut par son remplaçant, qui dépendent du chef du département des institutions et du
+numérique(14).
 3 Le délégué cantonal dirige l'organisation de l'approvisionnement économique du pays, en collaboration avec
 les services de l'administration cantonale ainsi que les communes qui sont engagés dans les processus de
 réglementation et de rationnement, en particulier :
@@ -73,13 +73,12 @@ fédérales;
 e) renseigner les autorités et la population sur les mesures cantonales d'application en matière de
 réglementation et de rationnement.
 
-Source SILGENEVE PUBLIC, 1
-
-rsGE G 3 02.02: Règlement d'application de la loi fédérale sur l'approvisionnement ...
-
 Chapitre III
 
 Offices communaux d'approvisionnement économique du pays
+Source SILGENEVE PUBLIC, 1
+
+rsGE G 3 02.02: Règlement d'application de la loi fédérale sur l'approvisionnement économique du ...
 
 Art. 4
 Organisation
@@ -149,6 +148,8 @@ Modifications :
 2/2)
 13. n.t. : rectification selon 7C/1, B 2 05 (2/1,
 2/2)
+14. n.t. : rectification selon 7C/1, B 2 05 (2/1,
+2/2)
 
 Date
 d'adoption
@@ -203,5 +204,9 @@ vigueur
 31.08.2021
 
 31.08.2021
+
+29.08.2023
+
+29.08.2023
 
 Source SILGENEVE PUBLIC, 2
