@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/220709/fr"
+version: "2023-08-29"
+source: "https://www.lexfind.ch/tolv/231691/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30984"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE F 1 25: Loi sur les renseignements et les dossiers de police et la délivra
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 29 août 2023
 
 Loi sur les renseignements et les
 dossiers de police et la
@@ -55,13 +55,13 @@ Art. 1B(14)
 Art. 2
 Consultation des dossiers
 1 Les dossiers de police ne peuvent être remis en communication qu’aux policiers (30), qui doivent les consulter
-sur place, c’est-à-dire dans les locaux de la police judiciaire, au conseiller d’Etat chargé du département de la
-sécurité, de la population et de la santé(37), au secrétaire général et aux secrétaires adjoints de ce département.(14)
+sur place, c’est-à-dire dans les locaux de la police judiciaire, au conseiller d’Etat chargé du département des
+institutions et du numérique(38), au secrétaire général et aux secrétaires adjoints de ce département.(14)
 2 Ils peuvent aussi être communiqués au Ministère public, au juge du Tribunal des mineurs ainsi qu’au président
 de la chambre pénale de recours de la Cour de justice dans le cas prévu à l’article 3C.(18)
-3 Le département de la sécurité, de la population et de la santé (37), sur préavis du commandant(30) de la police,
-statue sur toute demande de consultation du dossier provenant du Département fédéral de justice et police
-ainsi que d’autorités de police ou judiciaires pénales d’autres cantons ou d’un Etat étranger.
+3 Le département des institutions et du numérique(38), sur préavis du commandant(30) de la police, statue sur toute
+demande de consultation du dossier provenant du Département fédéral de justice et police ainsi que d’autorités
+de police ou judiciaires pénales d’autres cantons ou d’un Etat étranger.
 Art. 3
 Formalités
 1 Toute demande de consultation ou de communication d’un dossier doit être faite par écrit. Quiconque reçoit
@@ -152,13 +152,13 @@ Communication à d’autres autorités
 1 Est réservé au commandant(30) de la police et au chef de la police judiciaire(30) le droit de renseigner directement
 le Département fédéral de justice et police ainsi que les autorités de police ou judiciaires pénales d’un autre
 canton ou d’un Etat étranger.
-2 Le conseiller d’Etat chargé du département de la sécurité, de la population et de la santé (37) examine toutes
-demandes de renseignements provenant d’autres autorités et y donne suite si nécessaire.
+2 Le conseiller d’Etat chargé du département des institutions et du numérique (38) examine toutes demandes de
+renseignements provenant d’autres autorités et y donne suite si nécessaire.
 3 La transmission à l’étranger de données personnelles en vue de prévenir des infractions n’est autorisée que
 si, au vu des circonstances réelles, la commission d’un crime ou d’un délit est très probable. (2)
 4 Des renseignements ne peuvent être transmis à des Etats étrangers que s’ils respectent les prescriptions
 d’Interpol en matière de protection des données, notamment quant à l’inexactitude et à l’actualité des données
-obtenues et la faculté des personnes concernées de faire détruire ou corriger les données inexactes. (2)
+obtenues et la faculté des personnes concernées de faire détruire ou corriger les données inexactes.(2)
 
 Chapitre III
 
@@ -351,6 +351,8 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 (4/1b)
 37. n.t. : rectification selon 7C/1, B 2 05 (2/1,
 2/3, 6/2)
+38. n.t. : rectification selon 7C/1, B 2 05 (2/1,
+2/3, 6/2)
 
 17.11.2006
 20.02.2007
@@ -435,5 +437,9 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 31.08.2021
 
 31.08.2021
+
+29.08.2023
+
+29.08.2023
 
 Source SILGENEVE PUBLIC, 5
