@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/172"
 title: "Ordonnance du 16 mars 2022 instituant des mesures à l’encontre du Bélarus"
 lang: "fr"
-version: "2023-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/172/20230815/fr/xml/fedlex-data-admin-ch-eli-cc-2022-172-20230815-fr-xml-2.xml"
+version: "2023-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/172/20230830/fr/xml/fedlex-data-admin-ch-eli-cc-2022-172-20230830-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance <br>instituant des mesures à l’encontre du Bélarus
 
-du 16 mars 2022 (État le 15 août 2023)
+du 16 mars 2022 (État le 30 août 2023)
 
 Le Conseil fédéral suisse,
 
@@ -110,7 +110,7 @@ Les interdictions prévues aux art. 4 à 6 ne s’appliquent pas à la vente, à
 - c. à l’exportation temporaire d’articles destinés à être utilisés par des médias d’information;
 - d. à des mises à jour logicielles;
 - e. à une utilisation en tant que dispositifs de communication grand public;
-- f. à assurer la cybersécurité et la sécurité de l’information pour les personnes physiques et morales, les entités et les organismes au Bélarus, à l’exception de son gouvernement et des entreprises que ce dernier contrôle directement ou indirectement, ou
+- f.[^4] …
 - g.
   à l’usage personnel des personnes physiques se rendant au Bélarus ou des membres de leur famille qui voyagent avec elles, pour autant que les biens concernés leur appartiennent et ne soient pas destinés à la vente et se limitent aux:
   - 1. effets personnels,
@@ -119,21 +119,32 @@ Les interdictions prévues aux art. 4 à 6 ne s’appliquent pas à la vente, à
 
 <sup>2</sup>
 
-Le SECO peut autoriser des dérogations aux interdictions prévues aux art. 4, al. 1 et 2, et 5, al. 1 et 2, pour les activités destinées aux fins civiles ou aux destinataires finaux civils suivants:
+Le SECO peut autoriser des dérogations aux interdictions prévues aux art. 4, al. 1 et 2, et 5, al. 1 et 2, pour les biens, technologies et services destinés aux fins civiles ou aux destinataires finaux civils suivants:[^5]
 
 - a. à la coopération entre la Suisse et le Bélarus dans des domaines exclusivement civils;
 - b. à la coopération intergouvernementale dans le domaine des programmes spatiaux;
 - c. à l’exploitation, à l’entretien, au retraitement du combustible et à la sûreté des capacités nucléaires, ainsi qu’à la coopération nucléaire civile, notamment dans le domaine de la recherche et du développement;
 - d. à la sécurité maritime;
-- e. à des réseaux de télécommunications civils, y compris la fourniture de services Internet;
-- f. à l’usage d’entités détenues ou contrôlées exclusivement ou conjointement par une personne morale, une entité ou un organisme établi ou constitué selon le droit suisse ou d’un partenaire, ou
-- g. aux représentations diplomatiques de la Suisse ou de ses partenaires.
+- e.[^6] à des réseaux civils de communications électroniques non accessibles au public, pour autant qu’ils n’appartiennent pas à une entité qui est contrôlée ou détenue à plus de 50 % par une entité étatique;
+- f. à l’usage d’entités détenues ou contrôlées exclusivement ou conjointement par une personne morale, une entité ou un organisme établi ou constitué selon le droit suisse ou d’un partenaire;
+- g. aux représentations diplomatiques de la Suisse ou de ses partenaires, ou
+- h.[^7] à assurer la cybersécurité et la sécurité de l’information pour les personnes physiques et morales, les entités et les organismes au Bélarus, à l’exception de son gouvernement et des entreprises que ce dernier contrôle directement ou indirectement.
 
-<sup>3</sup> Il refuse l’autorisation des dérogations visées à l’al. 2 s’il y a lieu de penser qu’une activité pourrait bénéficier à un destinataire final militaire, avoir une utilisation finale militaire, être destinée à l’aviation ou à l’industrie spatiale ou bénéficier à une personne, entreprise ou organisation visée à l’annexe 5.
+<sup>3</sup>
+
+Il refuse l’autorisation des dérogations visées à l’al. 2 s’il y a lieu de penser que les biens, technologies ou services sont destinés:
+
+- a. à un destinataire final militaire ou à une personne physique, une entreprise ou une entité visée à l’annexe 5;
+- b. à une utilisation finale militaire, ou
+- c. à l’industrie aéronautique ou spatiale.[^8]
+
+<sup>4</sup> L’al. 3, let. a et b, ne s’applique pas aux biens, technologies et services qui sont nécessaires pour prévenir ou atténuer à titre urgent un événement susceptible d’avoir des effets graves et importants sur la santé et la sécurité humaines ou sur l’environnement, ou pour réagir à des catastrophes naturelles.[^9]
+
+<sup>5</sup> L’al. 3, let. c, ne s’applique pas aux biens, technologies et services qui sont destinés à la coopération intergouvernementale dans le domaine des programmes spatiaux.[^10]
 
 ###### Art. 8 Procédure d’autorisation
 
-Sauf disposition contraire, la procédure d’autorisation prévue à l’art. 7, al. 2, est régie par les dispositions de l’OCB[^4].
+Sauf disposition contraire, la procédure d’autorisation prévue à l’art. 7, al. 2, est régie par les dispositions de l’OCB[^11].
 
 ###### Art. 9 Suspension ou révocation des autorisations
 
@@ -144,6 +155,20 @@ Les autorisations prévues à l’art. 7, al. 2, sont suspendues ou révoquées 
 <sup>1</sup> La vente, la livraison, l’exportation et le transit des biens visés à l’annexe 6 servant à la fabrication ou à la transformation de produits du tabac, à destination de personnes ou d’entités au Bélarus ou destinés à un usage au Bélarus sont interdits.
 
 <sup>2</sup> La fourniture, directe ou indirecte, d’une assistance technique, de services de courtage, de moyens financiers ou d’une aide financière, y compris les produits financiers dérivés, ainsi que de produits d’assurance et de réassurance en rapport avec les activités visées à l’al. 1 est interdite.
+
+###### Art. 10a[^12] Biens destinés à l’industrie aéronautique et spatiale
+
+<sup>1</sup> La vente, la livraison, l’exportation et le transit des biens destinés à l’industrie aéronautique et spatiale visés à l’annexe 16 à destination du Bélarus ou aux fins d’une utilisation dans ce pays sont interdits.
+
+<sup>2</sup> La fourniture, directe ou indirecte, de produits d’assurance ou de réassurance en rapport avec les biens visés à l’annexe 16 à toute personne physique ou morale ou entité au Bélarus ou aux fins d’une utilisation dans ce pays est interdite.
+
+<sup>3</sup> La révision, la réparation, l’inspection, le remplacement, la modification d’aéronefs ou de parties d’aéronefs en faveur de toute personne ou entité au Bélarus ou aux fins d’une utilisation dans ce pays sont interdits. Cette interdiction ne s’applique pas à la visite prévol.
+
+<sup>4</sup> La fourniture de services, y compris d’une assistance technique ou de services de courtage en rapport avec les biens visés à l’annexe 16 ou avec la fourniture, la fabrication, l’entretien et l’utilisation de ces biens à toute personne ou entité au Bélarus ou aux fins d’une utilisation dans ce pays, est interdite.
+
+<sup>5</sup> La fourniture d’un financement ou d’une aide financière en rapport avec la vente, la livraison, l’exportation ou le transit des biens visés à l’annexe 16 ou de services connexes à toute personne ou entité au Bélarus ou aux fins d’une utilisation dans ce pays est interdite.
+
+<sup>6</sup> Le SECO peut autoriser des dérogations aux interdictions prévues aux al. 1, 4 et 5 pour les biens des positions tarifaires 8517 71 00, 8517 79 00 et 9026 si ceux-ci sont nécessaires à des fins médicales, pharmaceutiques ou humanitaires.
 
 ###### Art. 11 Autres biens
 
@@ -252,7 +277,7 @@ L’émission d’instruments financiers dont l’échéance est supérieure à 
 
 <sup>2</sup> Le négoce d’instruments financiers dont l’échéance est supérieure à 90 jours est interdit lorsque ces instruments financiers ont été émis après le 29 juin 2021 par une banque, une entreprise ou une entité visée à l’al. 1, let. a à d.
 
-<sup>3</sup> Il est interdit de répertorier et de fournir des services sur des plates-formes de négociation pour les valeurs mobilières de toute banque, entreprise ou entité établie au Bélarus et détenue à plus de 50 % par l’État biélorusse.[^5]
+<sup>3</sup> Il est interdit de répertorier et de fournir des services sur des plates-formes de négociation pour les valeurs mobilières de toute banque, entreprise ou entité établie au Bélarus et détenue à plus de 50 % par l’État biélorusse.[^13]
 
 ###### Art. 17 Octroi de prêts
 
@@ -269,7 +294,7 @@ Le SECO peut, après avoir consulté les services compétents du DFAE et du DFF,
 
 ###### Art. 18 Acceptation de dépôts
 
-<sup>1</sup> L’acceptation de dépôts de ressortissants biélorusses ou de personnes physiques résidant au Bélarus, ou de banques, d’entreprises ou d’entités établies au Bélarus est interdite si la valeur totale des dépôts de la personne physique ou morale, de l’entreprise ou de l’entité dépasse 100 000 francs par banque ou personne autorisée au sens de l’art. 1*b* de la loi du 8 novembre 1934 sur les banques (LB)[^6].
+<sup>1</sup> L’acceptation de dépôts de ressortissants biélorusses ou de personnes physiques résidant au Bélarus, ou de banques, d’entreprises ou d’entités établies au Bélarus est interdite si la valeur totale des dépôts de la personne physique ou morale, de l’entreprise ou de l’entité dépasse 100 000 francs par banque ou personne autorisée au sens de l’art. 1*b* de la loi du 8 novembre 1934 sur les banques (LB)[^14].
 
 <sup>2</sup>
 
@@ -290,7 +315,7 @@ Le SECO peut, après avoir consulté les services compétents du DFAE et du DFF,
 
 ###### Art. 19 Déclaration obligatoire relative aux dépôts existants
 
-<sup>1</sup> Les banques ou les personnes autorisées selon l’art. 1*b* LB[^7] fournissent au SECO, au plus tard le 3 juin 2022, une liste des dépôts supérieurs à 100 000 francs détenus par des ressortissants biélorusses ou des personnes physiques résidant au Bélarus, ou par des banques, entreprises ou entités établies au Bélarus.
+<sup>1</sup> Les banques ou les personnes autorisées selon l’art. 1*b* LB[^15] fournissent au SECO, au plus tard le 3 juin 2022, une liste des dépôts supérieurs à 100 000 francs détenus par des ressortissants biélorusses ou des personnes physiques résidant au Bélarus, ou par des banques, entreprises ou entités établies au Bélarus.
 
 <sup>2</sup> Tous les 12 mois, elles fournissent des mises à jour concernant le montant de ces dépôts.
 
@@ -302,7 +327,7 @@ Le SECO peut, après avoir consulté les services compétents du DFAE et du DFF,
 
 ###### Art. 21 Vente de valeurs mobilières
 
-<sup>1</sup> Il est interdit de vendre des valeurs mobilières libellées en francs suisses ou dans la monnaie officielle d’un État membre de l’Union européenne émises après le 12 avril 2022 ou des parts de placements collectifs de capitaux offrant une exposition à ces valeurs, à tout ressortissant biélorusse, à toute personne physique résidant au Bélarus ou à toute banque, entreprise ou entité établie au Bélarus.[^8]
+<sup>1</sup> Il est interdit de vendre des valeurs mobilières libellées en francs suisses ou dans la monnaie officielle d’un État membre de l’Union européenne émises après le 12 avril 2022 ou des parts de placements collectifs de capitaux offrant une exposition à ces valeurs, à tout ressortissant biélorusse, à toute personne physique résidant au Bélarus ou à toute banque, entreprise ou entité établie au Bélarus.[^16]
 
 <sup>2</sup> Cette interdiction ne s’applique pas aux ressortissants suisses, d’un État membre de l’UE ni aux personnes titulaires d’un titre de séjour temporaire ou permanent en Suisse ou dans un État membre de l’UE.
 
@@ -312,17 +337,17 @@ Le SECO peut, après avoir consulté les services compétents du DFAE et du DFF,
 
 <sup>2</sup> Le SECO peut, après avoir consulté le DFAE et le DFF, autoriser des dérogations à l’interdiction prévue à l’al. 1 dans la mesure où cela est strictement nécessaire pour assurer la stabilité financière de la Suisse.
 
-###### Art. 23[^9] Interdiction de fournir des services spécialisés de messagerie financière
+###### Art. 23[^17] Interdiction de fournir des services spécialisés de messagerie financière
 
 La fourniture de services spécialisés de messagerie financière, utilisés pour échanger des données financières, aux banques, entreprises ou entités visées à l’annexe 15 ou à toute banque, entreprise ou entité sise au Bélarus et contrôlée à plus de 50 % par des banques, des entreprises ou des entités visées à l’annexe 15 est interdite.
 
 ###### Art. 24 Billets de banque
 
-<sup>1</sup> La vente, la livraison, le transfert et l’exportation de billets de banque libellés en francs suisses ou dans la monnaie officielle d’un État membre de l’Union européenne au Bélarus ou à toute personne physique ou morale, toute entité ou toute entreprise au Bélarus, y compris le gouvernement et la Banque nationale de la République du Bélarus, ou aux fins d’une utilisation dans ce pays sont interdits.[^10]
+<sup>1</sup> La vente, la livraison, le transfert et l’exportation de billets de banque libellés en francs suisses ou dans la monnaie officielle d’un État membre de l’Union européenne au Bélarus ou à toute personne physique ou morale, toute entité ou toute entreprise au Bélarus, y compris le gouvernement et la Banque nationale de la République du Bélarus, ou aux fins d’une utilisation dans ce pays sont interdits.[^18]
 
 <sup>2</sup>
 
-L’interdiction prévue à l’al. 1 ne s’applique pas à la vente, à la livraison, au transfert et à l’exportation de billets de banque libellés en francs suisses ou dans la monnaie officielle d’un État membre de l’Union européenne pour autant que cette vente, cette livraison, ce transfert ou cette exportation soit nécessaire:[^11]
+L’interdiction prévue à l’al. 1 ne s’applique pas à la vente, à la livraison, au transfert et à l’exportation de billets de banque libellés en francs suisses ou dans la monnaie officielle d’un État membre de l’Union européenne pour autant que cette vente, cette livraison, ce transfert ou cette exportation soit nécessaire:[^19]
 
 - a. à l’usage personnel de personnes physiques se rendant au Bélarus ou de membres de leur famille proche qui voyagent avec elles, ou
 - b. à l’exercice d’activités officielles de représentations diplomatiques ou consulaires ou d’organisations internationales au Bélarus.
@@ -384,7 +409,7 @@ L’acquittement de créances des institutions, personnes physiques, entreprises
 
 ###### Art. 30 Abrogation d’un autre acte
 
-L’ordonnance du 11 août 2021 instituant des mesures à l’encontre du Bélarus[^12] est abrogée.
+L’ordonnance du 11 août 2021 instituant des mesures à l’encontre du Bélarus[^20] est abrogée.
 
 ###### Art. 31 Dispositions transitoires
 
@@ -394,9 +419,27 @@ L’ordonnance du 11 août 2021 instituant des mesures à l’encontre du Bélar
 
 <sup>3</sup> Par dérogation aux interdictions prévues aux art. 4, al. 1 et 2, et 5, al. 1 et 2, le SECO autorise, jusqu’au 15 mai 2022, les demandes d’activités destinées à des fins civiles et à des destinataires finaux civils et fondées sur des contrats conclus avant le 17 mars 2022. Les art. 8 et 9 concernant la procédure s’appliquent par analogie.
 
+<sup>4</sup> Par dérogation aux interdictions prévues à l’art. 5, al. 1 et 2, il autorise les demandes d’activités en lien avec les biens visés à l’art. 5, al. 1, pour autant que ces activités soient nécessaires pour mettre fin, d’ici au 6 février 2024, aux contrats conclus avant le 31 août 2023 qui sont nécessaires à la fourniture de services de télécommunication civile à la population civile bélarussienne.[^21]
+
+<sup>5</sup>
+
+Par dérogation aux interdictions prévues à l’art. 5, al. 1 et 2, il autorise, jusqu’au 6 février 2024, les demandes d’activités en lien avec les biens des positions tarifaires 8536 69, 8536 90, 8541 30 et 8541 60, si les conditions suivantes sont remplies:
+
+- a. les biens sont transformés au Bélarus par une coentreprise dans laquelle une entreprise sise en Suisse ou dans un État membre de l’Espace économique européen (EEE) possédait une participation majoritaire avant le 31 août 2023;
+- b. les biens transformés au Bélarus servent à la production, en Suisse, d’autres biens destinés à être utilisés dans le secteur de la santé ou le secteur pharmaceutique, ou dans le domaine de la recherche et du développement.[^22]
+
+<sup>6</sup> L’art. 10*a* ne s’applique pas aux opérations régies par un contrat antérieur au 31 août 2023 et exécutées jusqu’au 30 septembre 2023.[^23]
+
+<sup>7</sup>
+
+Le SECO peut, aux fins de l’exécution d’un crédit-bail aérien conclu avant le 31 août 2023, autoriser des dérogations aux interdictions visées à l’art. 10*a*, al. 1, 4 et 5:
+
+- a. si cela est nécessaire pour garantir les remboursements du crédit-bail à une personne morale, une entreprise ou une entité établie ou constituée selon le droit suisse ou le droit d’un État membre de l’EEE qui n’est pas concernée par les mesures de la présente ordonnance, et
+- b. si aucune autre ressource économique n’est mise à la disposition de la partie bélarussienne, à l’exception du transfert de propriété de l’aéronef après le remboursement intégral du crédit-bail.[^24]
+
 ###### Art. 32 Publication
 
-Le texte des annexes 3, 5, 13, 14 et 15 n’est publié ni au Recueil officiel ni au Recueil systématique du droit fédéral; il peut être obtenu auprès du SECO[^13].
+Le texte des annexes 3, 5, 13, 14 et 15 n’est publié ni au Recueil officiel ni au Recueil systématique du droit fédéral; il peut être obtenu auprès du SECO[^25].
 
 ###### Art. 33 Entrée en vigueur
 
@@ -415,7 +458,7 @@ Annexe 1
 
 # Biens susceptibles d’être utilisés à des fins de répression interne
 
-- 1 Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)[^14] et dans l’annexe 3 OCB[^15].
+- 1 Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)[^26] et dans l’annexe 3 OCB[^27].
 - 2 Viseurs d’armement de toute sorte, autres que ceux visés à l’annexe 1 OMG et aux annexes 3 et 5 OCB.
 - 3
   Véhicules et composants autres que ceux spécialement conçus pour la lutte contre l’incendie, comme suit:
@@ -502,7 +545,7 @@ Annexe 3
 
 (art. 5, al. 1)
 
-# Biens destinés à un renforcement militaire et technologique ou au développement du secteur de la défense et de la sécurité<sup>[^16]</sup>
+# Biens destinés à un renforcement militaire et technologique ou au développement du secteur de la défense et de la sécurité<sup>[^28]</sup>
 
 Annexe 4
 
@@ -587,7 +630,7 @@ Annexe 5
 
 (art. 7, al. 3)
 
-# Personnes physiques, entreprises et entités auxquelles les dérogations visées à l’art. 7, al. 2, sont refusées<sup>[^17]</sup>
+# Personnes physiques, entreprises et entités auxquelles les dérogations visées à l’art. 7, al. 2, sont refusées<sup>[^29]</sup>
 
 Annexe 6
 
@@ -677,37 +720,73 @@ Annexe 13
 
 (art. 12, al. 1, let. a, et 25, al. 1)
 
-# Personnes physiques visées par les restrictions financières <br>et par l’interdiction d’entrée et de transit, et entreprises <br>et entités visées par les sanctions financières<sup>[^18]</sup>
+# Personnes physiques visées par les restrictions financières <br>et par l’interdiction d’entrée et de transit, et entreprises <br>et entités visées par les sanctions financières<sup>[^30]</sup>
 
 Annexe 14
 
 (art. 16, al. 1, let. b)
 
-# Banques et autres entreprises ou entités soumises à des restrictions sur les marchés monétaire et financier<sup>[^19]</sup>
+# Banques et autres entreprises ou entités soumises à des restrictions sur les marchés monétaire et financier<sup>[^31]</sup>
 
 Annexe 15
 
 (art. 23)
 
-# Banques et autres entreprises ou entités soumises <br>à l’interdiction de fournir de services spécialisés <br>de messagerie financière<sup>[^20]</sup>
+# Banques et autres entreprises ou entités soumises <br>à l’interdiction de fournir de services spécialisés <br>de messagerie financière<sup>[^32]</sup>
+
+Annexe 16
+
+(art. 10*a*, al. 1 à 3, et 5)
+
+# Biens destinés à l’industrie aéronautique et spatiale
+
+| Position tarifaire | Désignation |
+|---|---|
+| 88 | Navigation aérienne ou spatiale |
+| ex 2710 19 94 | Huiles hydrauliques destinées aux véhicules relevant du chapitre 88 |
+| 2710 19 99 | Autres huiles lubrifiantes et autres huiles destinées à l’aviation |
+| 4011 30 00 | Pneumatiques neufs, en caoutchouc, des types utilisés pour véhicules aériens |
+| ex 6813 20 00 | Disques et plaquettes de frein destinés aux véhicules aériens |
+| 6813 81 00 | Garnitures de freins |
+| 841111 | Turboréacteurs, d’une poussée n’excédant pas 25 kN |
+| 841112 | Turboréacteurs, d’une poussée excédant 25 kN |
+| 841121 | Turbopropulseurs, d’une puissance n’excédant pas 1100 kW |
+| 841122 | Turbopropulseurs, d’une puissance excédant 1100 kW |
+| 841191 | Pièces pour turboréacteurs ou turbopropulseurs |
+| 8517 71 00 | Antennes et réflecteurs d’antennes de tous types; parties reconnaissables comme étant utilisées conjointement avec ces articles |
+| 8517 79 00 | Autres parties liées aux antennes |
+| 9024 10 00 | Machines et appareils d’essais de dureté, de traction, de compression, d’élasticité ou d’autres propriétés mécaniques des matériaux: machines et appareils d’essais des métaux |
+| 9026 | Instruments et appareils pour la mesure ou le contrôle du débit, du niveau, de la pression ou d’autres caractéristiques variables des liquides ou des gaz (débitmètres, indicateurs de niveau, manomètres, compteurs de chaleur, par exemple), à l’exclusion des instruments et appareils des n<sup>os</sup> 9014, 9015, 9028 ou 9032 |
 
 [^1]: RS 946.231
 [^2]: RS 946.202.1
 [^3]: RS 946.202.1
-[^4]: RS 946.202.1
-[^5]: En vigueur depuis le 12 avr. 2022 (art. 33, al. 2, let. a)
-[^6]: RS 952.0
-[^7]: RS 952.0
-[^8]: Nouvelle teneur selon le ch. I de l’O du 27 avr. 2022, en vigueur depuis le 27 avr. 2022 à 18 heures (RO 2022 259).
-[^9]: En vigueur depuis le 27 mars 2022 (art. 33, al. 2, let. b)
-[^10]: Nouvelle teneur selon le ch. I de l’O du 27 avr. 2022, en vigueur depuis le 27 avr. 2022 à 18 heures (RO 2022 259).
-[^11]: Nouvelle teneur selon le ch. I de l’O du 27 avr. 2022, en vigueur depuis le 27 avr. 2022 à 18 heures (RO 2022 259).
-[^12]: [RO 2021 481, 585, 888]
-[^13]: Publication sous forme de renvoi conformément à l’art. 5, al. 1, de la loi du 18 juin 2004 sur les publications officielles (RS 170.512)
-[^14]: RS 514.511
-[^15]: RS 946.202.1
-[^16]: La présente annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse.
-[^17]: La présente annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse.
-[^18]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/449 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^19]: La présente annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse.
-[^20]: La présente annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse.
+[^4]: Abrogée par le ch. I de l’O du 30 août 2023, avec effet au 30 août 2023 à 18 heures (RO 2023 475).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 30 août 2023, en vigueur depuis le 30 août 2023 à 18 heures (RO 2023 475).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 30 août 2023, en vigueur depuis le 30 août 2023 à 18 heures (RO 2023 475).
+[^7]: Introduite par le ch. I de l’O du 30 août 2023, en vigueur depuis le 30 août 2023 à 18 heures (RO 2023 475).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 30 août 2023, en vigueur depuis le 30 août 2023 à 18 heures (RO 2023 475).
+[^9]: Introduit par le ch. I de l’O du 30 août 2023, en vigueur depuis le 30 août 2023 à 18 heures (RO 2023 475).
+[^10]: Introduit par le ch. I de l’O du 30 août 2023, en vigueur depuis le 30 août 2023 à 18 heures (RO 2023 475).
+[^11]: RS 946.202.1
+[^12]: Introduit par le ch. I de l’O du 30 août 2023, en vigueur depuis le 30 août 2023 à 18 heures (RO 2023 475).
+[^13]: En vigueur depuis le 12 avr. 2022 (art. 33, al. 2, let. a)
+[^14]: RS 952.0
+[^15]: RS 952.0
+[^16]: Nouvelle teneur selon le ch. I de l’O du 27 avr. 2022, en vigueur depuis le 27 avr. 2022 à 18 heures (RO 2022 259).
+[^17]: En vigueur depuis le 27 mars 2022 (art. 33, al. 2, let. b)
+[^18]: Nouvelle teneur selon le ch. I de l’O du 27 avr. 2022, en vigueur depuis le 27 avr. 2022 à 18 heures (RO 2022 259).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 27 avr. 2022, en vigueur depuis le 27 avr. 2022 à 18 heures (RO 2022 259).
+[^20]: [RO 2021 481, 585, 888]
+[^21]: Introduit par le ch. I de l’O du 30 août 2023, en vigueur depuis le 30 août 2023 à 18 heures (RO 2023 475).
+[^22]: Introduit par le ch. I de l’O du 30 août 2023, en vigueur depuis le 30 août 2023 à 18 heures (RO 2023 475).
+[^23]: Introduit par le ch. I de l’O du 30 août 2023, en vigueur depuis le 30 août 2023 à 18 heures (RO 2023 475).
+[^24]: Introduit par le ch. I de l’O du 30 août 2023, en vigueur depuis le 30 août 2023 à 18 heures (RO 2023 475).
+[^25]: Publication sous forme de renvoi conformément à l’art. 5, al. 1, de la loi du 18 juin 2004 sur les publications officielles (RS 170.512)
+[^26]: RS 514.511
+[^27]: RS 946.202.1
+[^28]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/475 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^29]: La présente annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse.
+[^30]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/449 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^31]: La présente annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse.
+[^32]: La présente annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse.
