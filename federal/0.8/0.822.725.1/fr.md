@@ -4,8 +4,8 @@ sr: "0.822.725.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/334_334_334"
 title: "Convention n<sup>o</sup> 151 du 27 juin 1978 concernant la protection du droit d'organisation et les procédures de détermination des conditions d'emploi dans la fonction publique"
 lang: "fr"
-version: "2016-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/334_334_334/20160329/fr/xml/fedlex-data-admin-ch-eli-cc-1982-334_334_334-20160329-fr-xml-2.xml"
+version: "2023-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/334_334_334/20230830/fr/xml/fedlex-data-admin-ch-eli-cc-1982-334_334_334-20230830-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,23 +19,23 @@ Convention n<sup>o</sup> 151<br>concernant la protection du droit<br>d’organis
 
 Conclue à Genève le 27 juin 1978*<br>*Approuvée par l’Assemblée fédérale le 16 décembre 1980[^1]*<br>*Instrument de ratification déposé par la Suisse le 3 mars 1981*<br>*Entrée en vigueur pour la Suisse le 3 mars 1982
 
-(Etat le 29 mars 2016)
+(État le 30 août 2023)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
-convoquée à Genève par le Conseil d’administration du Bureau international du Travail, et s’y étant réunie le 7 juin 1978, en sa soixante-quatrième session;
+convoquée à Genève par le Conseil d’administration du Bureau international du Travail, et s’y étant réunie le 7 juin 1978, en sa soixante-quatrième session,
 
-notant les dispositions de la convention sur la liberté syndicale et la protection du droit syndical, 1948[^2], de la convention sur le droit d’organisation et de négociation collective, 1949[^3], et de la convention et de la recommandation concernant les représentants des travailleurs, 1971;
+notant les dispositions de la convention sur la liberté syndicale et la protection du droit syndical, 1948[^2], de la convention sur le droit d’organisation et de négociation collective, 1949[^3], et de la convention et de la recommandation concernant les représentants des travailleurs, 1971,
 
-rappelant que la convention sur le droit d’organisation et de négociation collective, 1949, ne vise pas certaines catégories d’agents publics et que la convention et la recommandation concernant les représentants des travailleurs, 1971, s’appliquent aux représentants des travailleurs dans l’entreprise;
+rappelant que la convention sur le droit d’organisation et de négociation collective, 1949, ne vise pas certaines catégories d’agents publics et que la convention et la recommandation concernant les représentants des travailleurs, 1971, s’appliquent aux représentants des travailleurs dans l’entreprise,
 
-notant l’expansion considérable des activités de la fonction publique dans beaucoup de pays et le besoin de relations de travail saines entre les autorités publiques et les organisations d’agents publics;
+notant l’expansion considérable des activités de la fonction publique dans beaucoup de pays et le besoin de relations de travail saines entre les autorités publiques et les organisations d’agents publics,
 
-constatant la grande diversité des systèmes politiques, sociaux et économiques des Etats Membres ainsi que celle de leurs pratiques (par exemple en ce qui concerne les fonctions respectives des autorités centrales et locales, celles des autorités fédérales, des Etats fédérés et des provinces, et celles des entreprises qui sont propriété publique et des différents types d’organismes publics autonomes ou semi-autonomes, ou en ce qui concerne la nature des relations d’emploi);
+constatant la grande diversité des systèmes politiques, sociaux et économiques des États Membres ainsi que celle de leurs pratiques (par exemple en ce qui concerne les fonctions respectives des autorités centrales et locales, celles des autorités fédérales, des États fédérés et des provinces, et celles des entreprises qui sont propriété publique et des différents types d’organismes publics autonomes ou semi-autonomes, ou en ce qui concerne la nature des relations d’emploi),
 
-tenant compte des problèmes particuliers que posent la délimitation du champ d’application d’un instrument international et l’adoption de définitions aux fins de cet instrument, en raison des différences existant dans de nombreux pays entre l’emploi dans le secteur public et le secteur privé, ainsi que des difficultés d’interprétation qui ont surgi à propos de l’application aux fonctionnaires publics de dispositions pertinentes de la convention sur le droit d’organisation et de négociation collective, 1949, et des observations par lesquelles les organes de contrôle de l’OIT ont fait remarquer à diverses reprises que certains gouvernements ont appliqué ces dispositions d’une façon qui exclut de larges groupes d’agents publics du champ d’application de cette convention;
+tenant compte des problèmes particuliers que posent la délimitation du champ d’application d’un instrument international et l’adoption de définitions aux fins de cet instrument, en raison des différences existant dans de nombreux pays entre l’emploi dans le secteur public et le secteur privé, ainsi que des difficultés d’interprétation qui ont surgi à propos de l’application aux fonctionnaires publics de dispositions pertinentes de la convention sur le droit d’organisation et de négociation collective, 1949, et des observations par lesquelles les organes de contrôle de l’OIT ont fait remarquer à diverses reprises que certains gouvernements ont appliqué ces dispositions d’une façon qui exclut de larges groupes d’agents publics du champ d’application de cette convention,
 
-après avoir décidé d’adopter diverses propositions relatives à la liberté syndicale et aux procédures de détermination des conditions d’emploi dans la fonction publique, question qui constitue le cinquième point à l’ordre du jour de la session;
+après avoir décidé d’adopter diverses propositions relatives à la liberté syndicale et aux procédures de détermination des conditions d’emploi dans la fonction publique, question qui constitue le cinquième point à l’ordre du jour de la session,
 
 après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
 
@@ -157,9 +157,9 @@ Au cas où la Conférence adopterait une nouvelle convention portant révision t
 
 Les versions française et anglaise du texte de la présente convention font également foi.
 
-Champ d’application le 29 mars 2016
+Champ d’application le 30 août 2023
 
-| Etats parties | Ratification Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 30 juin | 1999 | 30 juin | 2000 |
 | Antigua-et-Barbuda | 16 septembre | 2002 | 16 septembre | 2003 |
@@ -173,7 +173,7 @@ Champ d’application le 29 mars 2016
 | Botswana | 22 décembre | 1997 | 22 décembre | 1998 |
 | Brésil | 15 juin | 2010 | 15 juin | 2011 |
 | Chili | 17 juillet | 2000 | 17 juillet | 2001 |
-| [tab]Chine |  |  |  |  |
+| [tab]Chine* |  |  |  |  |
 | [tab] Hong Kong <sup>a</sup> | 6 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
 | Chypre | 6 juillet | 1981 | 6 juillet | 1982 |
 | Colombie | 8 décembre | 2000 | 8 décembre | 2001 |
@@ -190,12 +190,15 @@ Champ d’application le 29 mars 2016
 | Guyana | 10 janvier | 1983 S | 10 janvier | 1983 |
 | Hongrie | 4 janvier | 1994 | 4 janvier | 1995 |
 | Italie | 28 février | 1985 | 28 février | 1986 |
+| Lesotho | 15 mars | 2023 | 15 mars | 2024 |
 | Lettonie | 27 janvier | 1992 | 27 janvier | 1993 |
 | Luxembourg | 21 mars | 2001 | 21 mars | 2002 |
-| Macédoine | 22 juillet | 2013 | 22 juillet | 2014 |
+| Macédoine du Nord | 22 juillet | 2013 | 22 juillet | 2014 |
+| Madagascar | 11 juin | 2019 | 11 juin | 2020 |
 | Mali | 12 juin | 1995 | 12 juin | 1996 |
 | Maroc | 4 juin | 2013 | 4 juin | 2014 |
 | Moldova | 4 avril | 2003 | 4 avril | 2004 |
+| Monténégro | 9 avril | 2019 | 9 avril | 2019 |
 | Norvège | 19 mars | 1980 | 19 mars | 1981 |
 | Pays-Bas | 29 novembre | 1988 | 29 novembre | 1989 |
 | Pérou | 27 octobre | 1980 | 27 octobre | 1981 |
@@ -204,7 +207,7 @@ Champ d’application le 29 mars 2016
 | [tab]Royaume-Uni |  |  |  |  |
 | [tab] Gibraltar | 11 août | 1980 | 11 août | 1980 |
 | [tab] Guernesey | 12 mai | 1981 | 12 mai | 1981 |
-| [tab] Ile de Man | 18 février | 1997 | 18 février | 1997 |
+| [tab] Île de Man | 18 février | 1997 | 18 février | 1997 |
 | [tab] Sainte-Hélène | 11 août | 1980 | 11 août | 1980 |
 | Russie | 19 septembre | 2014 | 19 septembre | 2015 |
 | Saint-Marin | 19 avril | 1988 | 19 avril | 1989 |
@@ -220,7 +223,7 @@ Champ d’application le 29 mars 2016
 | Turquie | 12 juillet | 1993 | 12 juillet | 1994 |
 | Uruguay | 19 juin | 1989 | 19 juin | 1990 |
 | Zambie | 19 août | 1980 | 19 août | 1981 |
-| <sup>a</sup>Du 3 fév. 1981 au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République <br>populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la convention <br>est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
+| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du Travail: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 3 fév. 1981 au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République <br>populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la convention <br>est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
 
 [^1]: RO 1982 326
 [^2]: RS 0.822.719.7

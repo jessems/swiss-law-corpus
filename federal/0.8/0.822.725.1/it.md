@@ -4,8 +4,8 @@ sr: "0.822.725.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/334_334_334"
 title: "Convenzione n. 151 del 27 giugno 1978 concernente la protezione del diritto d'associazione e le procedure di determinazione delle condizioni d'impiego nella funzione pubblica"
 lang: "it"
-version: "2016-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/334_334_334/20160329/it/xml/fedlex-data-admin-ch-eli-cc-1982-334_334_334-20160329-it-xml-2.xml"
+version: "2023-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/334_334_334/20230830/it/xml/fedlex-data-admin-ch-eli-cc-1982-334_334_334-20230830-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,19 @@ format: "akn"
 
 RU **1982** 334; FF **1980** II 433
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione n. 151<br>concernente la protezione del diritto d’associazione e le procedure di determinazione delle condizioni d’impiego nella funzione pubblica
 
-Conchiusa a Ginevra il 27 giugno 1978<br>Approvata dall’Assemblea federale il 16 dicembre 1980[^2]<br>Ratificata con strumenti depositati dalla Svizzera il 3 marzo 1981<br>Entrata in vigore per la Svizzera il 3 marzo 1982
+Conchiusa a Ginevra il 27 giugno 1978<br>Approvata dall’Assemblea federale il 16 dicembre 1980[^1]<br>Ratificata con strumenti depositati dalla Svizzera il 3 marzo 1981<br>Entrata in vigore per la Svizzera il 3 marzo 1982
 
-(Stato 29 marzo 2016)
+(Stato 30 agosto 2023)
 
 *La Conferenza generale dell’Organizzazione internazionale del Lavoro,*
 
 Convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del Lavoro, e riunitasi il 7 giugno 1978, nella sua sessantaquattresima sessione;
 
-Notando le disposizioni della convenzione sulla libertà sindacale e la protezione del diritto sindacale, 1948[^3], della convenzione sul diritto d’organizzazione e di negoziato collettivo, 1949[^4], e della convenzione e raccomandazione concernenti i rappresentanti dei lavoratori, 1971;
+Notando le disposizioni della convenzione sulla libertà sindacale e la protezione del diritto sindacale, 1948[^2], della convenzione sul diritto d’organizzazione e di negoziato collettivo, 1949[^3], e della convenzione e raccomandazione concernenti i rappresentanti dei lavoratori, 1971;
 
 Richiamando che la convenzione sul diritto d’organizzazione e di negoziato collettivo, 1949, non contempla talune categorie d’agenti pubblici e che la convenzione e la raccomandazione concernenti i rappresentanti dei lavoratori, 1971, s’applicano ai rappresentanti dei lavoratori nell’azienda;
 
@@ -134,7 +134,7 @@ Le ratificazioni formali della presente convenzione saranno comunicate al Dirett
 
 ###### Art. 14
 
-Il Direttore generale dell’Ufficio internazionale del Lavoro comunicherà al Segretario generale delle Nazioni Unite, ai fini della registrazione, conformemente all’articolo 102 della Carta delle Nazioni Unite[^5], informazioni complete circa tutte le ratificazioni e tutti gli atti di disdetta registrati giusta gli articoli precedenti.
+Il Direttore generale dell’Ufficio internazionale del Lavoro comunicherà al Segretario generale delle Nazioni Unite, ai fini della registrazione, conformemente all’articolo 102 della Carta delle Nazioni Unite[^4], informazioni complete circa tutte le ratificazioni e tutti gli atti di disdetta registrati giusta gli articoli precedenti.
 
 ###### Art. 15
 
@@ -155,9 +155,9 @@ Ove la Conferenza adottasse una nuova convenzione con revisione totale o parzial
 
 Le versioni francese e inglese del presente testo fanno parimente fede.
 
-Campo d’applicazione il 29 marzo 2016
+Campo d’applicazione il 30 agosto 2023
 
-| Stati partecipanti | Ratifica Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 30 giugno | 1999 | 30 giugno | 2000 |
 | Antigua e Barbuda | 16 settembre | 2002 | 16 settembre | 2003 |
@@ -172,7 +172,7 @@ Campo d’applicazione il 29 marzo 2016
 | Brasile | 15 giugno | 2010 | 15 giugno | 2011 |
 | Ciad | 7 gennaio | 1998 | 7 gennaio | 1999 |
 | Cile | 17 luglio | 2000 | 17 luglio | 2001 |
-| Cina |  |  |  |  |
+| Cina<sup>*</sup> |  |  |  |  |
 | Hong Kong <sup>a</sup> | 6 giugno | 1997 | 1° luglio | 1997 |
 | Cipro | 6 luglio | 1981 | 6 luglio | 1982 |
 | Colombia | 8 dicembre | 2000 | 8 dicembre | 2001 |
@@ -187,12 +187,15 @@ Campo d’applicazione il 29 marzo 2016
 | Guinea | 8 giugno | 1982 | 8 giugno | 1983 |
 | Guyana | 10 gennaio | 1983 S | 10 gennaio | 1983 |
 | Italia | 28 febbraio | 1985 | 28 febbraio | 1986 |
+| Lesotho | 15 marzo | 2023 | 15 marzo | 2024 |
 | Lettonia | 27 gennaio | 1992 | 27 gennaio | 1993 |
 | Lussemburgo | 21 marzo | 2001 | 21 marzo | 2002 |
-| Macedonia | 22 luglio | 2013 | 22 luglio | 2014 |
+| Macedonia del Nord | 22 luglio | 2013 | 22 luglio | 2014 |
+| Madagascar | 11 giugno | 2019 | 11 giugno | 2020 |
 | Mali | 12 giugno | 1995 | 12 giugno | 1996 |
 | Marocco | 4 giugno | 2013 | 4 giugno | 2014 |
 | Moldova | 4 aprile | 2003 | 4 aprile | 2004 |
+| Montenegro | 9 aprile | 2019 | 9 aprile | 2019 |
 | Norvegia | 19 marzo | 1980 | 19 marzo | 1981 |
 | Paesi Bassi | 29 novembre | 1988 | 29 novembre | 1989 |
 | Perù | 27 ottobre | 1980 | 27 ottobre | 1981 |
@@ -202,7 +205,7 @@ Campo d’applicazione il 29 marzo 2016
 | Gibilterra | 11 agosto | 1980 | 11 agosto | 1980 |
 | Guernesey | 12 maggio | 1981 | 12 maggio | 1981 |
 | Isola di Man | 18 febbraio | 1997 | 18 febbraio | 1997 |
-| Sant'Elena | 11 agosto | 1980 | 11 agosto | 1980 |
+| Sant’Elena | 11 agosto | 1980 | 11 agosto | 1980 |
 | Russia | 19 settembre | 2014 | 19 settembre | 2015 |
 | San Marino | 19 aprile | 1988 | 19 aprile | 1989 |
 | São Tomé e Príncipe | 4 maggio | 2005 | 4 maggio | 2006 |
@@ -218,10 +221,10 @@ Campo d’applicazione il 29 marzo 2016
 | Ungheria | 4 gennaio | 1994 | 4 gennaio | 1995 |
 | Uruguay | 19 giugno | 1989 | 19 giugno | 1990 |
 | Zambia | 19 agosto | 1980 | 19 agosto | 1981 |
+| <sup>*</sup> Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nel RU. I testi in francese e inglese possono essere consultati sul sito dell'Organizzazione Internazionale del Lavoro: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour, oppure richiesti alla Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Dal 3 feb. 1981 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una<br>dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è<br>diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.<br>In virtù della dichiarazione cinese del 6 giu. 1997 la Conv. è applicabile dal 1° lug. 1997 anche alla RAS Hong Kong. |  |  |  |  |
 
-[^1]: Dal testo originale francese.
-[^2]: RU 1982 326
-[^3]: RS 0.822.719.7
-[^4]: RS 0.822.719.9
-[^5]: RS 0.120
+[^1]: RU 1982 326
+[^2]: RS 0.822.719.7
+[^3]: RS 0.822.719.9
+[^4]: RS 0.120
