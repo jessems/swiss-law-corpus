@@ -4,8 +4,8 @@ sr: "0.822.725.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/334_334_334"
 title: "Übereinkommen Nr. 151 vom 27. Juni 1978 über den Schutz des Vereinigungsrechtes und über Verfahren zur Festsetzung der Beschäftigungsbedingungen im öffentlichen Dienst"
 lang: "de"
-version: "2016-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/334_334_334/20160329/de/xml/fedlex-data-admin-ch-eli-cc-1982-334_334_334-20160329-de-xml-2.xml"
+version: "2023-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/334_334_334/20230830/de/xml/fedlex-data-admin-ch-eli-cc-1982-334_334_334-20230830-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,25 +13,25 @@ format: "akn"
 
 AS **1982** 334; BBl **1980** II 436
 
-Übersetzung*[^1]*
+Übersetzung
 
 Übereinkommen Nr. 151<br>über den Schutz des Vereinigungsrechtes und über Verfahren zur Festsetzung der Beschäftigungsbedingungen im öffentlichen Dienst
 
 Abgeschlossen in Genf am 27. Juni 1978
 
-Von der Bundesversammlung genehmigt am 16. Dezember 1980[^2]
+Von der Bundesversammlung genehmigt am 16. Dezember 1980[^1]
 
 Schweizerische Ratifikationsurkunde hinterlegt am 3. März 1981
 
 In Kraft getreten für die Schweiz am 3. März 1982
 
-(Stand am 29. März 2016)
+(Stand am 30. August 2023)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen wurde und am 7. Juni 1978 zu ihrer vierundsechzigsten Tagung zusammengetreten ist,
 
-nimmt Bezug auf die Bestimmungen des Übereinkommens über die Vereinigungsfreiheit und den Schutz des Vereinigungsrechtes, 1948[^3], des Übereinkommens über das Vereinigungsrecht und das Recht zu Kollektivverhandlungen, 1949[^4] und des Übereinkommens und der Empfehlung über Arbeitnehmervertreter, 1971;
+nimmt Bezug auf die Bestimmungen des Übereinkommens über die Vereinigungsfreiheit und den Schutz des Vereinigungsrechtes, 1948[^2], des Übereinkommens über das Vereinigungsrecht und das Recht zu Kollektivverhandlungen, 1949[^3] und des Übereinkommens und der Empfehlung über Arbeitnehmervertreter, 1971;
 
 erinnert daran, dass das Übereinkommen über das Vereinigungsrecht und das Recht zu Kollektivverhandlungen, 1949, bestimmte Gruppen von öffentlich Bediensteten nicht einbezieht und dass das Übereinkommen und die Empfehlung über Arbeitnehmervertreter, 1971, für Arbeitnehmervertreter im Betrieb gelten;
 
@@ -140,7 +140,7 @@ Die förmlichen Ratifikationen dieses Übereinkommens sind dem Generaldirektor d
 
 ###### Art. 14
 
-Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsekretär der Vereinten Nationen zwecks Eintragung nach Artikel 102 der Charta der Vereinten Nationen[^5] vollständige Auskünfte über alle von ihm nach Massgabe der vorausgehenden Artikel eingetragenen Ratifikationen und Kündigungen.
+Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsekretär der Vereinten Nationen zwecks Eintragung nach Artikel 102 der Charta der Vereinten Nationen[^4] vollständige Auskünfte über alle von ihm nach Massgabe der vorausgehenden Artikel eingetragenen Ratifikationen und Kündigungen.
 
 ###### Art. 15
 
@@ -161,9 +161,9 @@ Nimmt die Konferenz ein neues Übereinkommen an, welches das vorliegende Überei
 
 Der französische und der englische Wortlaut dieses Übereinkommens sind in gleicher Weise massgebend.
 
-Geltungsbereich am 29. März 2016
+Geltungsbereich am 30. August 2023
 
-| Vertragsstaaten | Ratifikation Nachfolge-<br>erklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 30. Juni | 1999 | 30. Juni | 2000 |
 | Antigua und Barbuda | 16. September | 2002 | 16. September | 2003 |
@@ -177,7 +177,7 @@ Geltungsbereich am 29. März 2016
 | Botsuana | 22. Dezember | 1997 | 22. Dezember | 1998 |
 | Brasilien | 15. Juni | 2010 | 15. Juni | 2011 |
 | Chile | 17. Juli | 2000 | 17. Juli | 2001 |
-| China |  |  |  |  |
+| China* |  |  |  |  |
 | [tab]Hongkong<sup>a</sup> | 6. Juni | 1997 | 1. Juli | 1997 |
 | Dänemark | 5. Juni | 1981 | 5. Juni | 1982 |
 | El Salvador | 6. September | 2006 | 6. September | 2007 |
@@ -191,13 +191,16 @@ Geltungsbereich am 29. März 2016
 | Italien | 28. Februar | 1985 | 28. Februar | 1986 |
 | Kolumbien | 8. Dezember | 2000 | 8. Dezember | 2001 |
 | Kuba | 29. Dezember | 1980 | 29. Dezember | 1981 |
+| Lesotho | 15. März | 2023 | 15. März | 2024 |
 | Lettland | 27. Januar | 1992 | 27. Januar | 1993 |
 | Luxemburg | 21. März | 2001 | 21. März | 2002 |
+| Madagaskar | 11. Juni | 2019 | 11. Juni | 2020 |
 | Mali | 12. Juni | 1995 | 12. Juni | 1996 |
 | Marokko | 4. Juni | 2013 | 4. Juni | 2014 |
-| Mazedonien | 22. Juli | 2013 | 22. Juli | 2014 |
 | Moldau | 4. April | 2003 | 4. April | 2004 |
+| Montenegro | 9. April | 2019 | 9. April | 2019 |
 | Niederlande | 29. November | 1988 | 29. November | 1989 |
+| Nordmazedonien | 22. Juli | 2013 | 22. Juli | 2014 |
 | Norwegen | 19. März | 1980 | 19. März | 1981 |
 | Peru | 27. Oktober | 1980 | 27. Oktober | 1981 |
 | Polen | 26. Juli | 1982 | 26. Juli | 1983 |
@@ -224,10 +227,10 @@ Geltungsbereich am 29. März 2016
 | [tab]Insel Man | 18. Februar | 1997 | 18. Februar | 1997 |
 | [tab]St. Helena | 11. August | 1980 | 11. August | 1980 |
 | Zypern | 6. Juli | 1981 | 6. Juli | 1982 |
-| <sup>a</sup>Vom 3. Febr. 1981 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| <sup>a</sup> Vom 3. Febr. 1981 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
 
-[^1]: Übersetzung des französischen Originaltexts.
-[^2]: AS 1982 326
-[^3]: SR 0.822.719.7
-[^4]: SR 0.822.719.9
-[^5]: SR 0.120
+[^1]: AS 1982 326
+[^2]: SR 0.822.719.7
+[^3]: SR 0.822.719.9
+[^4]: SR 0.120
