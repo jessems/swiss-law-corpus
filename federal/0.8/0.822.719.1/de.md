@@ -4,8 +4,8 @@ sr: "0.822.719.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1950/737_761_730"
 title: "Internationales Übereinkommen Nr. 81 vom 11. Juli 1947 über die Arbeitsaufsicht in Gewerbe und Handel"
 lang: "de"
-version: "2019-04-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/737_761_730/20190416/de/xml/fedlex-data-admin-ch-eli-cc-1950-737_761_730-20190416-de-xml-2.xml"
+version: "2023-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/737_761_730/20230830/de/xml/fedlex-data-admin-ch-eli-cc-1950-737_761_730-20230830-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Internationales Übereinkommen Nr. 81 <br>über die Arbeitsaufsicht in Gewerbe u
 
 Angenommen in Genf am 11. Juli 1947 <br>Genehmigt von der Bundesversammlung am 16. Juni 1949[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 13. Juli 1949 <br>In Kraft getreten für die Schweiz am 13. Juli 1950[^2]
 
-(Stand am 16. April 2019)
+(Stand am 30. August 2023)
 
 # Teil I Die Arbeitsaufsicht im Gewerbe
 
@@ -294,7 +294,7 @@ Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig
 
 Der englische und der französische Wortlaut dieses Übereinkommens sind in gleicher Weise massgebend.
 
-Geltungsbereich am 16. April 2019
+Geltungsbereich am 30. August 2023
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -317,6 +317,7 @@ Geltungsbereich am 16. April 2019
 | Benin | 11. Juni | 2001 | 11. Juni | 2002 |
 | Bolivien | 15. November | 1973 | 15. November | 1974 |
 | Bosnien und Herzegowina | 2. Juni | 1993 N | 2. Juni | 1993 |
+| Botsuana | 22. Dezember | 2022 | 22. Dezember | 2023 |
 | Brasilien | 11. Oktober | 1989 | 11. Oktober | 1990 |
 | Bulgarien | 29. Dezember | 1949 | 29. Dezember | 1950 |
 | Burkina Faso | 21. Mai | 1974 | 21. Mai | 1975 |
@@ -367,6 +368,7 @@ Geltungsbereich am 16. April 2019
 | Jemen | 29. Juli | 1976 | 29. Juli | 1977 |
 | Jordanien | 27. März | 1969 | 27. März | 1970 |
 | Kamerun <sup>a</sup> | 3. September | 1962 | 3. September | 1963 |
+| Kanada | 17. Juni | 2019 | 17. Juni | 2020 |
 | Kap Verde | 16. Oktober | 1979 N | 16. Oktober | 1979 |
 | Kasachstan | 6. Juli | 2001 | 6. Juli | 2002 |
 | Katar | 18. August | 1976 | 18. August | 1977 |
@@ -450,6 +452,7 @@ Geltungsbereich am 16. April 2019
 | Ukraine | 10. November | 2004 | 10. November | 2005 |
 | Ungarn | 4. Januar | 1994 | 4. Januar | 1995 |
 | Uruguay | 28. Juni | 1973 | 28. Juni | 1974 |
+| Usbekistan | 19. November | 2019 | 19. November | 2020 |
 | Venezuela | 21. Juli | 1967 | 21. Juli | 1968 |
 | Vereinigte Arabische Emirate | 27. Mai | 1982 | 27. Mai | 1983 |
 | Vereinigtes Königreich <sup>a</sup> * | 28. Juni | 1949 | 28. Juni | 1950 |
@@ -458,7 +461,7 @@ Geltungsbereich am 16. April 2019
 | Zentralafrikanische Republik | 9. Juni | 1964 | 9. Juni | 1965 |
 | Zypern | 23. September | 1960 | 16. August | 1960 |
 | * Vorbehalte und Erklärungen. |  |  |  |  |
-| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation: www.ilo.org/ilolex/french/convdisp1.htm eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Dieser Staat ist an das Übereinkommen gebunden unter Ausschluss des Teils II. |  |  |  |  |
 | <sup>b</sup> Das Übereinkommen ist nicht auf die Insel Norfolk anwendbar. |  |  |  |  |
 | <sup>c</sup> Vom 22. März 1959 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |

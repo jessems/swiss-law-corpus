@@ -4,14 +4,10 @@ sr: "0.822.719.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1950/737_761_730"
 title: "Convenzione n. 81 dell'11 luglio 1947 concernente l'ispezione del lavoro nell'industria e nel commercio"
 lang: "it"
-version: "2019-04-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/737_761_730/20190416/it/xml/fedlex-data-admin-ch-eli-cc-1950-737_761_730-20190416-it-xml-2.xml"
+version: "2023-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/737_761_730/20230830/it/xml/fedlex-data-admin-ch-eli-cc-1950-737_761_730-20230830-it-xml-4.xml"
 format: "akn"
 ---
-
-0.822.719.1
-
-RU **1950** 730; BBl **1949** I 1 ediz. ted., FF **1949** I 1 ediz. franc.
 
 0.822.719.1
 
@@ -21,15 +17,9 @@ Traduzione
 
 Convenzione n. 81<br>concernente l’ispezione del lavoro nell’industria<br>e nel commercio
 
-Adottata a Ginevra l’11 luglio 1947
+Adottata a Ginevra l’11 luglio 1947<br>Approvata dall’Assemblea federale il 16 giugno 1949[^1]<br>Strumenti di ratifica depositati dalla Svizzera il 13 luglio 1949<br>Entrata in vigore per la Svizzera il 13 luglio 1950[^2]
 
-Approvata dall’Assemblea federale il 16 giugno 1949[^1]
-
-Strumenti di ratifica depositati dalla Svizzera il 13 luglio 1949
-
-Entrata in vigore per la Svizzera il 13 luglio 1950[^2]
-
-(Stato 16 aprile 2019)
+(Stato 30 agosto 2023)
 
 # Parte I Ispezione del Lavoro nell’Industria
 
@@ -324,14 +314,14 @@ I testi francese e inglese della presente convenzione fanno parimente fede.
 
 (Seguono le firme)
 
-Campo d’applicazione il 16 aprile 2019
+Campo d’applicazione il 30 agosto 2023
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 18 agosto | 2004 | 18 agosto | 2005 |
 | Algeria | 19 ottobre | 1962 S | 19 ottobre | 1962 |
 | Angola | 4 giugno | 1976 S | 4 giugno | 1976 |
-| Antigua e Barbuda<sup>a</sup> | 2 febbraio | 1983 S | 2 febbraio | 1983 |
+| Antigua e Barbuda <sup>a</sup> | 2 febbraio | 1983 S | 2 febbraio | 1983 |
 | Arabia Saudita | 15 giugno | 1978 | 15 giugno | 1979 |
 | Argentina | 17 febbraio | 1955 | 17 febbraio | 1956 |
 | Armenia | 17 dicembre | 2004 | 17 dicembre | 2005 |
@@ -348,11 +338,13 @@ Campo d’applicazione il 16 aprile 2019
 | Benin | 11 giugno | 2001 | 11 giugno | 2002 |
 | Bolivia | 15 novembre | 1973 | 15 novembre | 1974 |
 | Bosnia e Erzegovina | 2 giugno | 1993 S | 2 giugno | 1993 |
+| Botswana | 22 dicembre | 2022 | 22 dicembre | 2023 |
 | Brasile | 11 ottobre | 1989 | 11 ottobre | 1990 |
 | Bulgaria | 29 dicembre | 1949 | 29 dicembre | 1950 |
 | Burkina Faso | 21 maggio | 1974 | 21 maggio | 1975 |
 | Burundi | 30 luglio | 1971 | 30 luglio | 1972 |
-| Camerun<sup>a</sup> | 3 settembre | 1962 | 3 settembre | 1963 |
+| Camerun <sup>a</sup> | 3 settembre | 1962 | 3 settembre | 1963 |
+| Canada | 17 giugno | 2019 | 17 giugno | 2020 |
 | Capo Verde | 16 ottobre | 1979 S | 16 ottobre | 1979 |
 | Ceca, Repubblica | 16 marzo | 2011 | 16 marzo | 2012 |
 | Ciad | 30 novembre | 1965 | 30 novembre | 1966 |
@@ -383,14 +375,14 @@ Campo d’applicazione il 16 aprile 2019
 | Guadalupa | 27 aprile | 1954 A | 27 aprile | 1955 |
 | Guayana francese | 27 aprile | 1954 A | 27 aprile | 1955 |
 | Martinica | 27 aprile | 1954 A | 27 aprile | 1955 |
-| Nuova Caledonia<sup>e</sup> | 27 novembre | 1974 | 27 novembre | 1974 |
+| Nuova Caledonia <sup>e</sup> | 27 novembre | 1974 | 27 novembre | 1974 |
 | Polinesia francese | 27 novembre | 1974 | 27 novembre | 1974 |
 | Riunione | 27 aprile | 1954 A | 27 aprile | 1955 |
 | St. Pierre e Miquelon | 27 novembre | 1974 | 27 novembre | 1974 |
 | Gabon | 17 luglio | 1972 | 17 luglio | 1973 |
 | Germania | 14 giugno | 1955 | 14 giugno | 1956 |
 | Ghana | 2 luglio | 1959 | 2 luglio | 1960 |
-| Giamaica<sup>a</sup> | 26 dicembre | 1962 S | 26 dicembre | 1962 |
+| Giamaica <sup>a</sup> | 26 dicembre | 1962 S | 26 dicembre | 1962 |
 | Giappone | 20 ottobre | 1953 | 20 ottobre | 1954 |
 | Gibuti | 3 agosto | 1978 S | 3 agosto | 1978 |
 | Giordania | 27 marzo | 1969 | 27 marzo | 1970 |
@@ -440,7 +432,7 @@ Campo d’applicazione il 16 aprile 2019
 | Paesi Bassi | 15 settembre | 1951 | 15 settembre | 1952 |
 | Aruba | 15 settembre | 1951 | 15 settembre | 1952 |
 | Curaçao | 15 settembre | 1951 | 15 settembre | 1952 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 15 settembre | 1951 | 15 settembre | 1952 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 15 settembre | 1951 | 15 settembre | 1952 |
 | Sint Maarten | 15 settembre | 1951 | 15 settembre | 1952 |
 | Pakistan | 10 ottobre | 1953 | 10 ottobre | 1954 |
 | Panama | 3 giugno | 1958 | 3 giugno | 1959 |
@@ -483,15 +475,16 @@ Campo d’applicazione il 16 aprile 2019
 | Uganda <sup>a</sup> | 4 giugno | 1963 S | 4 giugno | 1963 |
 | Ungheria | 4 gennaio | 1994 | 4 gennaio | 1995 |
 | Uruguay | 28 giugno | 1973 | 28 giugno | 1974 |
+| Uzbekistan | 19 novembre | 2019 | 19 novembre | 2020 |
 | Venezuela | 21 luglio | 1967 | 21 luglio | 1968 |
 | Vietnam | 3 ottobre | 1994 | 3 ottobre | 1995 |
 | Yemen | 29 luglio | 1976 | 29 luglio | 1977 |
 | Zimbabwe | 16 settembre | 1993 | 16 settembre | 1994 |
-| * Riserve e dichiarazioni.<br>Le riserve e dichiarazioni non sono pubblicate nella RU. Possono essere consultate al sito Internet dell’Organizzazione internazionale del lavoro (OIL): www.ilo.org/ > Normes du travail > Normes du travail > NORMLEX > Intruments > Conventions et Recommandations à jour. |  |  |  |  |
+| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nel RU. I testi in francese e in inglese possono essere consultati sul sito dell'Organizzazione Internazionale del Lavoro: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour, oppure richiesti alla Direzione del Diritto Internazionale Pubblico (DDIP), Sezione Trattati Internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Questo Stato è parte alla Conv. esclusa la parte II. |  |  |  |  |
 | <sup>b</sup> La Conv. non è applicabile a Norfolk. |  |  |  |  |
 | <sup>c</sup> Dal 22 mar. 1959 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
-| <sup>d</sup>In base a una dichiarazione della Repubblica Popolare Cinese del 13 lug. 1999, la Conv. è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao. |  |  |  |  |
+| <sup>d</sup> In base a una dichiarazione della Repubblica Popolare Cinese del 13 lug. 1999, la Conv. è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao. |  |  |  |  |
 | <sup>e</sup> La Conv. è applicabile alla Nouva-Caledonia senza modifica, dal 5 apr. 2000. |  |  |  |  |
 
 [^1]: Ad eccezione della parte II la quale è stata approvata dal DF del 8 mar. 1971 (RU 1950 729, 1971 1135).

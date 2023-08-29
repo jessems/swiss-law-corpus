@@ -4,8 +4,8 @@ sr: "0.822.719.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1950/737_761_730"
 title: "Convention internationale n<sup>o</sup> 81 du 11 juillet 1947 sur l'inspection du travail dans l'industrie et le commerce"
 lang: "fr"
-version: "2019-04-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/737_761_730/20190416/fr/xml/fedlex-data-admin-ch-eli-cc-1950-737_761_730-20190416-fr-xml-2.xml"
+version: "2023-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/737_761_730/20230830/fr/xml/fedlex-data-admin-ch-eli-cc-1950-737_761_730-20230830-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention internationale n<sup>o</sup> 81<br>du 11 juillet 1947 sur l’inspect
 
 Adoptée à Genève le 11 juillet 1947<br>Approuvée par l’Assemblée fédérale le 16 juin 1949[^1]<br>Instrument de ratification déposé par la Suisse le 13 juillet 1949<br>Entrée en vigueur pour la Suisse le 13 juillet 1950[^2]
 
-(Etat le 16 avril 2019)
+(État le 30 août 2023)
 
 # Partie I Inspection du travail dans l’industrie
 
@@ -49,7 +49,7 @@ Le système d’inspection du travail sera chargé:
 
 <sup>1.</sup> Pour autant que cela sera compatible avec la pratique administrative du Membre, l’inspection du travail sera placée sous la surveillance et le contrôle d’une autorité centrale.
 
-<sup>2.</sup> S’il s’agit d’un Etat fédératif, le terme «autorité centrale» pourra désigner soit l’autorité fédérale, soit une autorité centrale d’une entité constituante fédérée.
+<sup>2.</sup> S’il s’agit d’un État fédératif, le terme «autorité centrale» pourra désigner soit l’autorité fédérale, soit une autorité centrale d’une entité constituante fédérée.
 
 ###### Art. 5
 
@@ -116,7 +116,7 @@ Les inspecteurs du travail munis de pièces justificatives de leurs fonctions se
   - iii) à exiger l’affichage des avis dont l’apposition est prévue par les dispositions légales,
   - iv) à prélever et à emporter aux fins d’analyse des échantillons des matières et substances utilisées ou manipulées, pourvu que l’employeur ou son représentant soit averti que des matières ou substances ont été prélevées et emportées à cette fin.
 
-<sup>2.</sup> A l’occasion d’une visite d’inspection, l’inspecteur devra informer de sa présence l’employeur ou son représentant, à moins qu’il n’estime qu’un tel avis risque de porter préjudice à l’efficacité du contrôle.
+<sup>2.</sup> À l’occasion d’une visite d’inspection, l’inspecteur devra informer de sa présence l’employeur ou son représentant, à moins qu’il n’estime qu’un tel avis risque de porter préjudice à l’efficacité du contrôle.
 
 ###### Art. 13
 
@@ -314,9 +314,9 @@ Les versions française et anglaise du texte de la présente convention font ég
 
 (Suivent les signatures)
 
-Champ d’application le 16 avril 2019
+Champ d’application le 30 août 2023
 
-| Etats parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 18 août | 2004 | 18 août | 2005 |
 | Algérie | 19 octobre | 1962 S | 19 octobre | 1962 |
@@ -339,11 +339,13 @@ Champ d’application le 16 avril 2019
 | Bénin | 11 juin | 2001 | 11 juin | 2002 |
 | Bolivie | 15 novembre | 1973 | 15 novembre | 1974 |
 | Bosnie et Herzégovine | 2 juin | 1993 S | 2 juin | 1993 |
+| Botswana | 22 décembre | 2022 | 22 décembre | 2023 |
 | Brésil | 11 octobre | 1989 | 11 octobre | 1990 |
 | Bulgarie | 29 décembre | 1949 | 29 décembre | 1950 |
 | Burkina Faso | 21 mai | 1974 | 21 mai | 1975 |
 | Burundi | 30 juillet | 1971 | 30 juillet | 1972 |
 | Cameroun <sup>a</sup> | 3 septembre | 1962 | 3 septembre | 1963 |
+| Canada | 17 juin | 2019 | 17 juin | 2020 |
 | Cap-Vert | 16 octobre | 1979 S | 16 octobre | 1979 |
 | Chine |  |  |  |  |
 | [tab] Hong Kong <sup>c</sup> | 6 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
@@ -360,10 +362,10 @@ Champ d’application le 16 avril 2019
 | Danemark | 6 août | 1958 | 6 août | 1959 |
 | Djibouti | 3 août | 1978 S | 3 août | 1978 |
 | Dominique | 28 février | 1983 | 28 février | 1984 |
-| Egypte | 11 octobre | 1956 | 11 octobre | 1957 |
+| Égypte | 11 octobre | 1956 | 11 octobre | 1957 |
 | El Salvador | 15 juin | 1995 | 15 juin | 1996 |
-| Emirats arabes unis | 27 mai | 1982 | 27 mai | 1983 |
-| Equateur | 26 août | 1975 | 26 août | 1976 |
+| Émirats arabes unis | 27 mai | 1982 | 27 mai | 1983 |
+| Équateur | 26 août | 1975 | 26 août | 1976 |
 | Espagne | 30 mai | 1960 | 30 mai | 1961 |
 | Estonie | 1<sup>er</sup> février | 2005 | 1<sup>er</sup> février | 2006 |
 | Eswatini | 5 juin | 1981 | 5 juin | 1982 |
@@ -388,6 +390,7 @@ Champ d’application le 16 avril 2019
 | Haïti | 31 mars | 1952 | 31 mars | 1953 |
 | Honduras | 6 mai | 1983 | 6 mai | 1984 |
 | Hongrie | 4 janvier | 1994 | 4 janvier | 1995 |
+| Îles Salomon | 6 août | 1985 S | 6 août | 1985 |
 | Inde <sup>a</sup> | 7 avril | 1949 | 7 avril | 1950 |
 | Indonésie | 29 janvier | 2004 | 29 janvier | 2005 |
 | Iraq | 13 janvier | 1951 | 13 janvier | 1952 |
@@ -427,11 +430,11 @@ Champ d’application le 16 avril 2019
 | Norvège | 5 janvier | 1949 | 7 avril | 1950 |
 | Nouvelle-Zélande <sup>a</sup> | 30 novembre | 1959 | 30 novembre | 1960 |
 | Ouganda <sup>a</sup> | 4 juin | 1963 S | 4 juin | 1963 |
+| Ouzbékistan | 19 novembre | 2019 | 19 novembre | 2020 |
 | Pakistan | 10 octobre | 1953 | 10 octobre | 1954 |
 | Panama | 3 juin | 1958 | 3 juin | 1959 |
 | Paraguay | 28 août | 1967 | 28 août | 1968 |
 | Pays-Bas | 15 septembre | 1951 | 15 septembre | 1952 |
-| [tab] Antilles néerlandaises | 15 septembre | 1951 | 15 septembre | 1952 |
 | Aruba | 15 septembre | 1951 | 15 septembre | 1952 |
 | Curaçao | 15 septembre | 1951 | 15 septembre | 1952 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 15 septembre | 1951 | 15 septembre | 1952 |
@@ -449,7 +452,6 @@ Champ d’application le 16 avril 2019
 | Russie | 2 juillet | 1998 | 2 juillet | 1999 |
 | Rwanda | 2 décembre | 1980 | 2 décembre | 1981 |
 | Saint-Vincent-et-les Grenadines | 21 octobre | 1998 S | 21 octobre | 1998 |
-| Salomon, Iles | 6 août | 1985 S | 6 août | 1985 |
 | Sao Tomé-et-Principe | 1<sup>er</sup> juin | 1982 S | 1<sup>er</sup> juin | 1982 |
 | Sénégal | 22 octobre | 1962 | 22 octobre | 1963 |
 | Serbie | 24 novembre | 2000 S | 18 août | 1956 |
@@ -465,7 +467,7 @@ Champ d’application le 16 avril 2019
 | Suriname | 15 juin | 1976 S | 15 juin | 1976 |
 | Syrie | 26 juillet | 1960 | 26 juillet | 1961 |
 | Tadjikistan | 21 octobre | 2009 | 21 octobre | 2010 |
-| Taïwan (Taipei chinois) | 13 février | 1962 | 13 février | 1963 |
+| Taipei chinois (Taïwan) <sup>a</sup> | 13 février | 1962 | 13 février | 1963 |
 | Tanzanie <sup>a</sup> | 30 janvier | 1962 S | 30 janvier | 1962 |
 | Tchad | 30 novembre | 1965 | 30 novembre | 1966 |
 | Togo | 30 mars | 2012 | 30 mars | 2013 |
@@ -478,15 +480,10 @@ Champ d’application le 16 avril 2019
 | Vietnam | 3 octobre | 1994 | 3 octobre | 1995 |
 | Yémen | 29 juillet | 1976 | 29 juillet | 1977 |
 | Zimbabwe | 16 septembre | 1993 | 16 septembre | 1994 |
-| <sup>*</sup>Réserves et déclarations. Les réserves et déclarations ne sont pas publiées au RO. Celles-ci peuvent être consultées à l’adresse du site Internet de l’Organisation internationale du travail www.ilo.org > Normes du travail > NORMLEX > Intruments > Conventions et Recommandations à jour ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup> | Cet Etat est lié à la convention à l’exclusion de la partie II. |  |  |  |
-| <sup>b</sup> | La conv. n’est pas applicable à Norfolk. |  |  |  |
-| <sup>c</sup> | Du 22 mars 1959 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1<sup>er</sup> juillet 1997, <br>Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv. est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |
-| <sup>d</sup> | En vertu d’une déclaration de la République populaire de Chine du 13 juillet 1999, la conv. est applicable à la Région administrative spéciale (RAS) de Macao à partir du <br>20 déc. 1999. |  |  |  |
-| <sup>e</sup> | La conv. est applicable sans modification à la Nouvelle-Calédonie avec effet le <br>5 avril 2000. |  |  |  |
+| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du Travail: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Cet État est lié à la convention à l’exclusion de la partie II.<sup>b</sup> La conv. n’est pas applicable à Norfolk.<sup>c</sup> Du 22 mars 1959 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, <br>Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv. est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>d</sup> En vertu d’une déclaration de la République populaire de Chine du 13 juillet 1999, la conv. est applicable à la Région administrative spéciale (RAS) de Macao à partir du <br>20 déc. 1999.<sup>e</sup> La conv. est applicable sans modification à la Nouvelle-Calédonie avec effet le <br>5 avril 2000. |  |  |  |  |
 
-[^1]: A l’exception de la partie II qui a été approuvée par l’AF du 8 mars 1971 (RO 1950 759, 1971 1135).
-[^2]: A l’exception de la partie II qui est entrée en vigueur le 1er juil. 1972.
+[^1]: À l’exception de la partie II qui a été approuvée par l’AF du 8 mars 1971 (RO 1950 759, 1971 1135).
+[^2]: À l’exception de la partie II qui est entrée en vigueur le 1er juil. 1972.
 [^3]: Cette partie a été ratifiée par le conseil fédéral le 19 mai 1971.
 [^4]: RS 0.820.1
 [^5]: RS 0.820.1
