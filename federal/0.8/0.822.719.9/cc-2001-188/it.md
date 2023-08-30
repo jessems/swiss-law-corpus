@@ -4,8 +4,8 @@ sr: "0.822.719.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/188"
 title: "Convenzione n. 98 del 1° luglio 1949 concernente l'applicazione dei principi del diritto sindacale e di negoziazione collettiva"
 lang: "it"
-version: "2019-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/188/20190415/it/xml/fedlex-data-admin-ch-eli-cc-2001-188-20190415-it-xml-2.xml"
+version: "2023-08-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/188/20230831/it/xml/fedlex-data-admin-ch-eli-cc-2001-188-20230831-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione n. 98<br>concernente l’applicazione dei principi del diritto sinda
 
 Conclusa a Ginevra il 1° luglio 1949<br>Approvata dall’Assemblea federale il 18 marzo 1999 [^1]<br>Strumenti di ratifica depositati dalla Svizzera il 17 agosto 1999<br>Entrata in vigore per la Svizzera il 17 agosto 2000
 
-(Stato 15 aprile 2019)
+(Stato 31 agosto 2023)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 
@@ -140,7 +140,7 @@ Le versioni francese e inglese del testo della presente Convenzione fanno parime
 
 (Seguono le firme)
 
-Campo d’applicazione il 15 aprile 2019
+Campo d’applicazione il 31 agosto 2023
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -183,6 +183,7 @@ Campo d’applicazione il 15 aprile 2019
 | Comore | 23 ottobre | 1978 | 23 ottobre | 1979 |
 | Congo (Brazzaville) | 26 novembre | 1999 | 26 novembre | 2000 |
 | Congo (Kinshasa) | 16 giugno | 1969 | 16 giugno | 1970 |
+| Corea del Sud | 20 aprile | 2021 A | 20 aprile | 2022 |
 | Costa Rica | 2 giugno | 1960 | 2 giugno | 1961 |
 | Côte d’Ivoire | 5 maggio | 1961 | 5 maggio | 1962 |
 | Croazia | 8 ottobre | 1991 S | 8 ottobre | 1991 |
@@ -209,7 +210,7 @@ Campo d’applicazione il 15 aprile 2019
 | Polinesia francese <sup>a</sup> | 27 novembre | 1974 | 27 novembre | 1974 |
 | Riunione <sup>a</sup> | 27 aprile | 1955 | 27 aprile | 1955 |
 | St. Pierre e Miquelon <sup>a</sup> | 27 novembre | 1974 | 27 novembre | 1974 |
-| Territori Australi e Antartici Francesi <sup>a</sup> | 13 marzo | 1990 | 13 marzo | 1990 |
+| Territori Australi e Antartici<br> Francesi <sup>a</sup> | 13 marzo | 1990 | 13 marzo | 1990 |
 | Gabon | 29 maggio | 1961 | 29 maggio | 1962 |
 | Gambia | 4 settembre | 2000 | 4 settembre | 2001 |
 | Georgia | 22 giugno | 1993 | 22 giugno | 1994 |
@@ -330,10 +331,12 @@ Campo d’applicazione il 15 aprile 2019
 | Uzbekistan | 13 luglio | 1992 | 13 luglio | 1993 |
 | Vanuatu | 28 agosto | 2006 | 28 agosto | 2007 |
 | Venezuela | 19 dicembre | 1968 | 19 dicembre | 1969 |
+| Vietnam | 5 luglio | 2019 | 5 luglio | 2020 |
 | Yemen | 14 aprile | 1969 | 14 aprile | 1970 |
 | Zambia | 2 settembre | 1996 | 2 settembre | 1997 |
 | Zimbabwe | 27 agosto | 1998 | 27 agosto | 1999 |
-| <sup>a</sup>Applicazione senza modifiche. |  |  |  |  |
+| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nel RU. I testi in francese e in inglese possono essere consultati sul sito dell'Organizzazione Internazionale del Lavoro: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour, oppure richiesti alla Direzione del Diritto Internazionale Pubblico (DDIP), Sezione Trattati Internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> Applicazione senza modifiche. |  |  |  |  |
 
 - [tab]
 

@@ -4,14 +4,14 @@ sr: "0.822.719.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/188"
 title: "Übereinkommen Nr. 98 vom 1. Juli 1949 über die Anwendung der Grundsätze des Vereinigungsrechtes und des Rechtes zu Kollektivverhandlungen"
 lang: "de"
-version: "2019-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/188/20190415/de/xml/fedlex-data-admin-ch-eli-cc-2001-188-20190415-de-xml-2.xml"
+version: "2023-08-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/188/20230831/de/xml/fedlex-data-admin-ch-eli-cc-2001-188-20230831-de-xml-2.xml"
 format: "akn"
 ---
 
 0.822.719.9
 
-AS **2001** 1360; BBl **1999** 513
+<sup></sup>AS **2001** 1360; BBl **1999** 513
 
 Übersetzung
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 17. August 1999
 
 In Kraft getreten für die Schweiz am 17. August 2000
 
-(Stand am 15. April 2019)
+(Stand am 31. August 2023)
 
 *Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,*
 
@@ -140,7 +140,7 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 15. April 2019
+Geltungsbereich am 31. August 2023
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -232,6 +232,7 @@ Geltungsbereich am 15. April 2019
 | Komoren | 23. Oktober | 1978 | 23. Oktober | 1979 |
 | Kongo (Brazzaville) | 26. November | 1999 | 26. November | 2000 |
 | Kongo (Kinshasa) | 16. Juni | 1969 | 16. Juni | 1970 |
+| Korea (Süd-) | 20. April | 2021 B | 20. April | 2022 |
 | Kroatien | 8. Oktober | 1991 N | 8. Oktober | 1991 |
 | Kuba | 29. April | 1952 | 29. April | 1953 |
 | Kuwait | 9. August | 2007 | 9. August | 2008 |
@@ -331,9 +332,10 @@ Geltungsbereich am 15. April 2019
 | Jersey <sup>a</sup> | 30. Juni | 1950 | 30. Juni | 1950 |
 | Montserrat <sup>a</sup> | 26. November | 1962 | 26. November | 1962 |
 | St. Helena <sup>a</sup> | 17. Juni | 1966 | 17. Juni | 1966 |
+| Vietnam | 5. Juli | 2019 | 5. Juli | 2020 |
 | Zentralafrikanische Republik | 9. Juni | 1964 | 9. Juni | 1965 |
 | Zypern | 24. Mai | 1966 | 24. Mai | 1967 |
-| <sup>a</sup>Anwendung ohne Abweichungen |  |  |  |  |
+| <sup>a</sup> Anwendung ohne Abweichungen |  |  |  |  |
 
 [^1]: AS 2001 1359
 [^2]: SR 0.820.1

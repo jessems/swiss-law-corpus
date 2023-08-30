@@ -4,34 +4,28 @@ sr: "0.822.719.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/188"
 title: "Convention n<sup>o</sup> 98 du 1<sup>er</sup> juillet 1949 concernant l'application des principes du droit d'organisation et de négociation collective"
 lang: "fr"
-version: "2019-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/188/20190415/fr/xml/fedlex-data-admin-ch-eli-cc-2001-188-20190415-fr-xml-2.xml"
+version: "2023-08-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/188/20230831/fr/xml/fedlex-data-admin-ch-eli-cc-2001-188-20230831-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.822.719.9
 
-RO **2001** 1360; FF **1999** 475
+<sup></sup>RO **2001** 1360; FF **1999** 475
 
 Texte original
 
 Convention n<sup>o</sup> 98<br>concernant l’application des principes<br>du droit d’organisation et de négociation collective
 
-Conclue à Genève le 1<sup>er</sup> juillet 1949
+Conclue à Genève le 1<sup>er</sup> juillet 1949<br>Approuvée par l’Assemblée fédérale le 18 mars 1999[^1]<br>Instrument de ratification déposé par la Suisse le 17 août 1999<br>Entrée en vigueur pour la Suisse le 17 août 2000
 
-Approuvée par l’Assemblée fédérale le 18 mars 1999[^1]
-
-Instrument de ratification déposé par la Suisse le 17 août 1999
-
-Entrée en vigueur pour la Suisse le 17 août 2000
-
-(Etat le 15 avril 2019)
+(État le 31 août 2023)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
-convoquée à Genève par le Conseil d’administration du Bureau international du Travail, et s’y étant réunie le 8 juin 1949, en sa trente-deuxième session;
+convoquée à Genève par le Conseil d’administration du Bureau international du Travail, et s’y étant réunie le 8 juin 1949, en sa trente-deuxième session,
 
-après avoir décidé d’adopter diverses propositions relatives à l’application des principes du droit d’organisation et de négociation collective, question qui constitue le quatrième point à l’ordre du jour de la session;
+après avoir décidé d’adopter diverses propositions relatives à l’application des principes du droit d’organisation et de négociation collective, question qui constitue le quatrième point à l’ordre du jour de la session,
 
 après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
 
@@ -127,7 +121,7 @@ Le Directeur général du Bureau international du Travail communiquera au Secré
 
 ###### Art. 14
 
-A l’expiration de chaque période de dix années à compter de l’entrée en vigueur de la présente Convention, le Conseil d’administration du Bureau international du Travail devra présenter à la Conférence générale un rapport sur l’application de la présente Convention et décidera s’il y a lieu d’inscrire à l’ordre du jour de la Conférence la question de sa révision totale ou partielle.
+À l’expiration de chaque période de dix années à compter de l’entrée en vigueur de la présente Convention, le Conseil d’administration du Bureau international du Travail devra présenter à la Conférence générale un rapport sur l’application de la présente Convention et décidera s’il y a lieu d’inscrire à l’ordre du jour de la Conférence la question de sa révision totale ou partielle.
 
 ###### Art. 15
 
@@ -146,9 +140,9 @@ Les versions française et anglaise du texte de la présente Convention font ég
 
 (Suivent les signatures)
 
-Champ d’application le 15 avril 2019
+Champ d’application le 31 août 2023
 
-| Etats parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 19 février | 1996 | 19 février | 1997 |
 | Albanie | 3 juin | 1957 | 3 juin | 1958 |
@@ -159,7 +153,7 @@ Champ d’application le 15 avril 2019
 | Argentine | 24 septembre | 1956 | 24 septembre | 1957 |
 | Arménie | 12 novembre | 2003 | 12 novembre | 2004 |
 | Australie | 28 février | 1973 | 28 février | 1974 |
-| [tab]Ile Norfolk <sup>a</sup> | 15 juin | 1973 | 15 juin | 1973 |
+| Île Norfolk <sup>a</sup> | 15 juin | 1973 | 15 juin | 1973 |
 | Autriche | 10 novembre | 1951 | 10 novembre | 1952 |
 | Azerbaïdjan | 19 mai | 1992 | 19 mai | 1993 |
 | Bahamas | 25 mai | 1976 | 25 mai | 1977 |
@@ -182,40 +176,41 @@ Champ d’application le 15 avril 2019
 | Cap-Vert | 3 avril | 1979 | 3 avril | 1980 |
 | Chili | 1<sup>er</sup> février | 1999 | 1<sup>er</sup> février | 2000 |
 | Chine |  |  |  |  |
-| [tab]Hong Kong <sup>a</sup> | 1<sup>er</sup> juillet | 1997 | 1<sup>er</sup> juillet | 1997 |
-| [tab]Macao <sup>a</sup> | 20 décembre | 1999 | 20 décembre | 1999 |
+| Hong Kong <sup>a</sup> | 1<sup>er</sup> juillet | 1997 | 1<sup>er</sup> juillet | 1997 |
+| Macao <sup>a</sup> | 20 décembre | 1999 | 20 décembre | 1999 |
 | Chypre | 24 mai | 1966 | 24 mai | 1967 |
 | Colombie | 16 novembre | 1976 | 16 novembre | 1977 |
 | Comores | 23 octobre | 1978 | 23 octobre | 1979 |
 | Congo (Brazzaville) | 26 novembre | 1999 | 26 novembre | 2000 |
 | Congo (Kinshasa) | 16 juin | 1969 | 16 juin | 1970 |
+| Corée (Sud) | 20 avril | 2021 A | 20 avril | 2022 |
 | Costa Rica | 2 juin | 1960 | 2 juin | 1961 |
 | Côte d’Ivoire | 5 mai | 1961 | 5 mai | 1962 |
 | Croatie | 8 octobre | 1991 S | 8 octobre | 1991 |
 | Cuba | 29 avril | 1952 | 29 avril | 1953 |
 | Danemark | 15 août | 1955 | 15 août | 1956 |
-| [tab]Iles Féroé <sup>a</sup> | 28 septembre | 1960 | 28 septembre | 1960 |
+| Îles Féroé <sup>a</sup> | 28 septembre | 1960 | 28 septembre | 1960 |
 | Djibouti | 3 août | 1978 | 3 août | 1979 |
 | Dominique | 28 février | 1983 | 28 février | 1984 |
-| Egypte | 3 juillet | 1954 | 3 juillet | 1955 |
+| Égypte | 3 juillet | 1954 | 3 juillet | 1955 |
 | El Salvador | 6 septembre | 2006 | 6 septembre | 2007 |
-| Equateur | 28 mai | 1959 | 28 mai | 1960 |
-| Erythrée | 22 février | 2000 | 22 février | 2001 |
+| Équateur | 28 mai | 1959 | 28 mai | 1960 |
+| Érythrée | 22 février | 2000 | 22 février | 2001 |
 | Espagne | 20 avril | 1977 | 20 avril | 1978 |
 | Estonie | 22 mars | 1994 | 22 mars | 1995 |
 | Eswatini | 26 avril | 1978 | 26 avril | 1979 |
-| Ethiopie | 4 juin | 1963 | 4 juin | 1964 |
+| Éthiopie | 4 juin | 1963 | 4 juin | 1964 |
 | Fidji | 19 avril | 1974 | 19 avril | 1975 |
 | Finlande | 22 décembre | 1951 | 22 décembre | 1952 |
 | France | 26 octobre | 1951 | 26 octobre | 1952 |
-| [tab]Guadeloupe <sup>a</sup> | 27 avril | 1955 | 27 avril | 1955 |
-| [tab]Guyana (française) <sup>a</sup> | 27 avril | 1955 | 27 avril | 1955 |
-| [tab]Martinique <sup>a</sup> | 27 avril | 1955 | 27 avril | 1955 |
-| [tab]Nouvelle-Calédonie <sup>a</sup> | 27 novembre | 1974 | 27 novembre | 1974 |
-| [tab]Polynésie française <sup>a</sup> | 27 novembre | 1974 | 27 novembre | 1974 |
-| [tab]Réunion <sup>a</sup> | 27 avril | 1955 | 27 avril | 1955 |
-| [tab]Saint-Pierre-et-Miquelon <sup>a</sup> | 27 novembre | 1974 | 27 novembre | 1974 |
-| [tab]Terres australes et antarctiques françaises <sup>a</sup> | 13 mars | 1990 | 13 mars | 1990 |
+| Guadeloupe <sup>a</sup> | 27 avril | 1955 | 27 avril | 1955 |
+| Guyana (française) <sup>a</sup> | 27 avril | 1955 | 27 avril | 1955 |
+| Martinique <sup>a</sup> | 27 avril | 1955 | 27 avril | 1955 |
+| Nouvelle-Calédonie <sup>a</sup> | 27 novembre | 1974 | 27 novembre | 1974 |
+| Polynésie française <sup>a</sup> | 27 novembre | 1974 | 27 novembre | 1974 |
+| Réunion <sup>a</sup> | 27 avril | 1955 | 27 avril | 1955 |
+| Saint-Pierre-et-Miquelon <sup>a</sup> | 27 novembre | 1974 | 27 novembre | 1974 |
+| Terres australes et antarctiques<br> françaises <sup>a</sup> | 13 mars | 1990 | 13 mars | 1990 |
 | Gabon | 29 mai | 1961 | 29 mai | 1962 |
 | Gambie | 4 septembre | 2000 | 4 septembre | 2001 |
 | Géorgie | 22 juin | 1993 | 22 juin | 1994 |
@@ -230,6 +225,7 @@ Champ d’application le 15 avril 2019
 | Haïti | 12 avril | 1957 | 12 avril | 1958 |
 | Honduras | 27 juin | 1956 | 27 juin | 1957 |
 | Hongrie | 6 juin | 1957 | 6 juin | 1958 |
+| Îles Salomon | 13 avril | 2012 | 13 avril | 2013 |
 | Indonésie | 15 juillet | 1957 | 15 juillet | 1958 |
 | Iraq | 27 novembre | 1962 | 27 novembre | 1963 |
 | Irlande | 4 juin | 1955 | 4 juin | 1956 |
@@ -289,23 +285,22 @@ Champ d’application le 15 avril 2019
 | République tchèque | 1<sup>er</sup> janvier | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie | 26 novembre | 1958 | 26 novembre | 1959 |
 | Royaume-Uni | 30 juin | 1950 | 18 juillet | 1951 |
-| [tab]Anguilla <sup>a</sup> | 4 février | 1963 | 4 février | 1963 |
-| [tab]Bermudes <sup>a</sup> | 15 janvier | 1963 | 15 janvier | 1963 |
-| [tab]Gibraltar <sup>a</sup> | 19 juin | 1958 | 19 juin | 1958 |
-| [tab]Guernesey <sup>a</sup> | 30 juin | 1950 | 30 juin | 1950 |
-| [tab]Ile de Man <sup>a</sup> | 30 juin | 1950 | 30 juin | 1950 |
-| [tab]Iles Falkland <sup>a</sup> | 18 février | 1963 | 18 février | 1963 |
-| [tab]Iles Vierges britanniques <sup>a</sup> | 12 juin | 1964 | 12 juin | 1964 |
-| [tab]Jersey <sup>a</sup> | 30 juin | 1950 | 30 juin | 1950 |
-| [tab]Montserrat <sup>a</sup> | 26 novembre | 1962 | 26 novembre | 1962 |
-| [tab]Sainte-Hélène <sup>a</sup> | 17 juin | 1966 | 17 juin | 1966 |
+| Anguilla <sup>a</sup> | 4 février | 1963 | 4 février | 1963 |
+| Bermudes <sup>a</sup> | 15 janvier | 1963 | 15 janvier | 1963 |
+| Gibraltar <sup>a</sup> | 19 juin | 1958 | 19 juin | 1958 |
+| Guernesey <sup>a</sup> | 30 juin | 1950 | 30 juin | 1950 |
+| Île de Man <sup>a</sup> | 30 juin | 1950 | 30 juin | 1950 |
+| Îles Falkland <sup>a</sup> | 18 février | 1963 | 18 février | 1963 |
+| Îles Vierges britanniques <sup>a</sup> | 12 juin | 1964 | 12 juin | 1964 |
+| Jersey <sup>a</sup> | 30 juin | 1950 | 30 juin | 1950 |
+| Montserrat <sup>a</sup> | 26 novembre | 1962 | 26 novembre | 1962 |
+| Sainte-Hélène <sup>a</sup> | 17 juin | 1966 | 17 juin | 1966 |
 | Russie | 10 août | 1956 | 10 août | 1957 |
 | Rwanda | 8 novembre | 1988 | 8 novembre | 1989 |
 | Saint-Kitts-et-Nevis | 4 septembre | 2000 | 4 septembre | 2001 |
 | Sainte-Lucie | 14 mai | 1980 | 14 mai | 1981 |
 | Saint-Marin | 19 décembre | 1986 | 19 décembre | 1987 |
 | Saint-Vincent-et-les Grenadines | 21 octobre | 1998 S | 31 mai | 1995 |
-| Salomon, Iles | 13 avril | 2012 | 13 avril | 2013 |
 | Samoa | 30 juin | 2008 | 30 juin | 2009 |
 | Sao Tomé-et-Principe | 17 juin | 1992 | 17 juin | 1993 |
 | Sénégal | 28 juillet | 1961 | 28 juillet | 1962 |
@@ -336,10 +331,11 @@ Champ d’application le 15 avril 2019
 | Uruguay | 18 mars | 1954 | 18 mars | 1955 |
 | Vanuatu | 28 août | 2006 | 28 août | 2007 |
 | Venezuela | 19 décembre | 1968 | 19 décembre | 1969 |
+| Vietnam | 5 juillet | 2019 | 5 juillet | 2020 |
 | Yémen | 14 avril | 1969 | 14 avril | 1970 |
 | Zambie | 2 septembre | 1996 | 2 septembre | 1997 |
 | Zimbabwe | 27 août | 1998 | 27 août | 1999 |
-| <sup>a</sup>Applicable sans modification. |  |  |  |  |
+| <sup>a</sup> Applicable sans modification. |  |  |  |  |
 
 [^1]: RO 2001 1359
 [^2]: RS 0.820.1
