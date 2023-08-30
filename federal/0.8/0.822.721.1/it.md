@@ -4,8 +4,8 @@ sr: "0.822.721.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1961/810_824_840"
 title: "Convenzione n. 111 del 25 giugno 1958 concernente la discriminazione nell'impiego e nella professione (con raccomandazione)"
 lang: "it"
-version: "2019-03-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/810_824_840/20190327/it/xml/fedlex-data-admin-ch-eli-cc-1961-810_824_840-20190327-it-xml-2.xml"
+version: "2023-08-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/810_824_840/20230831/it/xml/fedlex-data-admin-ch-eli-cc-1961-810_824_840-20230831-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Strumento di ratifica depositato dalla Svizzera il 13 luglio 1961
 
 Entrata in vigore per la Svizzera il 13 luglio 1962
 
-(Stato 27 marzo 2019)
+(Stato 31 agosto 2023)
 
 La Conferenza generale dell’organizzazione internazionale del lavoro,
 
@@ -205,9 +205,9 @@ La Conferenza raccomanda ai Membri di applicare le seguenti disposizioni:
 
 10. Le autorità incaricate della lotta contro la discriminazione nell’impiego e nella professione dovrebbero collaborare strettamente e continuamente con le autorità incaricate della lotta contro la discriminazione in altri settori, nell’intento di coordinare tutte le misure prese a questo scopo.
 
-Campo d’applicazione il 27 marzo 2019
+Campo d’applicazione il 31 agosto 2023
 
-| Stati partecipanti | Ratifica Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 1° ottobre | 1969 | 1° ottobre | 1970 |
 | Albania | 27 febbraio | 1997 | 27 febbraio | 1998 |
@@ -371,10 +371,12 @@ Campo d’applicazione il 27 marzo 2019
 | Sudafrica | 5 marzo | 1997 | 5 marzo | 1998 |
 | Sudan | 22 ottobre | 1970 | 22 ottobre | 1971 |
 | Sudan del Sud | 29 aprile | 2012 | 29 aprile | 2013 |
+| Suriname | 4 gennaio | 2017 | 4 gennaio | 2018 |
 | Svezia | 20 giugno | 1962 | 20 giugno | 1963 |
 | Svizzera | 13 luglio | 1961 | 13 luglio | 1962 |
 | Tagikistan | 26 novembre | 1993 S | 26 novembre | 1993 |
 | Tanzania | 26 febbraio | 2002 | 26 febbraio | 2003 |
+| Thailandia | 13 giugno | 2017 | 13 giugno | 2018 |
 | Timor Est | 10 maggio | 2016 | 10 maggio | 2017 |
 | Togo | 8 novembre | 1983 | 8 novembre | 1984 |
 | Trinidad e Tobago | 26 novembre | 1970 | 26 novembre | 1971 |
@@ -392,8 +394,9 @@ Campo d’applicazione il 27 marzo 2019
 | Yemen | 22 agosto | 1969 | 22 agosto | 1970 |
 | Zambia | 23 ottobre | 1979 | 23 ottobre | 1980 |
 | Zimbabwe | 23 giugno | 1999 | 23 giugno | 2000 |
+| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nel RU. I testi in francese e in inglese possono essere consultati sul sito dell'Organizzazione Internazionale del Lavoro: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour, oppure richiesti alla Direzione del Diritto Internazionale Pubblico (DDIP), Sezione Trattati Internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Applicabile senza modifica. |  |  |  |  |
-| <sup>b</sup>Dal 4 ott. 1999, al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 13 lug. 1999 la Conv. è applicabile dal 20 dic. 1999 anche alla RAS Macao. |  |  |  |  |
+| <sup>b</sup> Dal 4 ott. 1999, al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 13 lug. 1999 la Conv. è applicabile dal 20 dic. 1999 anche alla RAS Macao. |  |  |  |  |
 
 [^1]: RU 1961 839
 [^2]: RS 0.820.1
