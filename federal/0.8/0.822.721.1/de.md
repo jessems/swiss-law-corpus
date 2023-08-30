@@ -4,14 +4,14 @@ sr: "0.822.721.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1961/810_824_840"
 title: "Übereinkommen Nr. 111 vom 25. Juni 1958 über die Diskriminierung in Beschäftigung und Beruf (mit Empfehlung)"
 lang: "de"
-version: "2019-03-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/810_824_840/20190327/de/xml/fedlex-data-admin-ch-eli-cc-1961-810_824_840-20190327-de-xml-2.xml"
+version: "2023-08-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/810_824_840/20230831/de/xml/fedlex-data-admin-ch-eli-cc-1961-810_824_840-20230831-de-xml-2.xml"
 format: "akn"
 ---
 
 0.822.721.1
 
-AS **1961** 810; BBl **1960** I 29
+<sup></sup>AS **1961** 810; BBl **1960** I 29
 
 Übersetzung
 
@@ -19,7 +19,7 @@ AS **1961** 810; BBl **1960** I 29
 
 Angenommen in Genf am 25. Juni 1958 <br>Von der Bundesversammlung genehmigt am 15. Juni 1961[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 13. Juli 1961 <br>In Kraft getreten für die Schweiz am 13. Juli 1962
 
-(Stand am 27. März 2019)
+(Stand am 31. August 2023)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
@@ -191,7 +191,7 @@ III. Koordinierung der Massnahmen zur Bekämpfung der Diskriminierung<br>auf all
 
 10. Die für die Bekämpfung der Diskriminierung in Beschäftigung und Beruf verantwortlichen Stellen sollen ständig eng mit den Stellen zusammenarbeiten, die für die Bekämpfung der Diskriminierung auf anderen Gebieten zuständig sind, um alle zu diesem Zwecke getroffenen Massnahmen zu koordinieren.
 
-Geltungsbereich am 27. März 2019
+Geltungsbereich am 31. August 2023
 
 | Vertragsstaaten | Ratifikation Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -355,9 +355,11 @@ Geltungsbereich am 27. März 2019
 | Südafrika | 5. März | 1997 | 5. März | 1998 |
 | Sudan | 22. Oktober | 1970 | 22. Oktober | 1971 |
 | Südsudan | 29. April | 2012 | 29. April | 2013 |
+| Suriname | 4. Januar | 2017 | 4. Januar | 2018 |
 | Syrien | 10. Mai | 1960 | 10. Mai | 1961 |
 | Tadschikistan | 26. November | 1993 N | 26. November | 1993 |
 | Tansania | 26. Februar | 2002 | 26. Februar | 2003 |
+| Thailand | 13. Juni | 2017 | 13. Juni | 2018 |
 | Timor-Leste | 10. Mai | 2016 | 10. Mai | 2017 |
 | Togo | 8. November | 1983 | 8. November | 1984 |
 | Trinidad und Tobago | 26. November | 1970 | 26. November | 1971 |
