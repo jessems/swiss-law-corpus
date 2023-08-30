@@ -3,124 +3,116 @@ jurisdiction: "BS"
 number: "910.230"
 title: "Verordnung zum Stadtbelebungsfonds"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192656/de"
+version: "2023-08-31"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/910.230/versions/6018/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33130"
-format: "pdf"
+format: "lexwork"
 ---
-
-Stadtbelebungsfonds: Verordnung
 
 910.230
 
 Verordnung zum Stadtbelebungsfonds
-Vom 15. Dezember 2020 (Stand 1. Januar 2021)
+
+Vom 15. Dezember 2020 (Stand 31. August 2023)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf § 5c des Standortförderungsgesetztes vom 29. Juni 2006 1), unter Verweis auf seine Erläuterungen Nr. P201693,
+
+gestützt auf § 5c des Standortförderungsgesetztes vom 29. Juni 2006[^1], unter Verweis auf seine Erläuterungen Nr. P201693,
+
 beschliesst:
 
-1. Allgemeine Bestimmungen
-§ 1
+# 1. Allgemeine Bestimmungen
 
-Zweck und Geltungsbereich
+###### § 1 Zweck und Geltungsbereich
 
-Diese Verordnung regelt die Zuständigkeiten und das Verfahren zur Vergabe von Beiträgen aus dem
-Stadtbelebungsfonds.
-2
-Mit Beiträgen aus dem Stadtbelebungsfonds können nur Projekte und Aktionen in der Innenstadt unterstützt werden. Als Innenstadt gemäss § 5c des Standortförderungsgesetzes gilt die Kernzone, wie
-sie in der Verordnung betreffend die ausnahmsweise Zufahrt in die Innenstadt (Zufahrtsverordnung)
-vom 13. August 2013 festgelegt ist.
-1
+<sup>1</sup> Diese Verordnung regelt die Zuständigkeiten und das Verfahren zur Vergabe von Beiträgen aus dem Stadtbelebungsfonds.
 
-§ 2
-1
+<sup>2</sup> Mit Beiträgen aus dem Stadtbelebungsfonds können nur Projekte und Aktionen in der Innenstadt unterstützt werden. Als Innenstadt gilt der Perimeter gemäss Entwicklungsrichtplan des Regierungsrates vom 13. Januar 2015[^2]. \*
 
-Kein Rechtsanspruch auf Beitragsvergabe
+###### § 2 Kein Rechtsanspruch auf Beitragsvergabe
 
-Auf Beiträge aus dem Stadtbelebungsfonds besteht kein Rechtsanspruch.
+<sup>1</sup> Auf Beiträge aus dem Stadtbelebungsfonds besteht kein Rechtsanspruch.
 
-2. Verwaltung des Stadtbelebungsfonds
-§ 3
+# 2. Verwaltung des Stadtbelebungsfonds
 
-Fondsverwaltung und Fondsbuchhaltung
+###### § 3 Fondsverwaltung und Fondsbuchhaltung
 
-Die Verwaltung des Stadtbelebungsfonds untersteht dem Präsidialdepartement. Es verwaltet den
-Fonds oder kann eine Drittperson mit der Fondsverwaltung beauftragen. Es schlägt dem Regierungsrat
-die Mitglieder des Fondsrates zur Wahl vor.
-2
-Der Aufwand für die Verwaltung geht zulasten des Stadtbelebungsfonds.
-3
-Das Präsidialdepartement berichtet dem Regierungsrat jährlich über die Fondsrechnung. Der Ab schluss der Fondsbuchhaltung erfolgt gleichzeitig mit der Staatsrechnung.
-4
-Kontrollstelle ist die Finanzkontrolle Basel-Stadt.
-1
+<sup>1</sup> Die Verwaltung des Stadtbelebungsfonds untersteht dem Präsidialdepartement. Es verwaltet den Fonds oder kann eine Drittperson mit der Fondsverwaltung beauftragen. Es schlägt dem Regierungsrat die Mitglieder des Fondsrates zur Wahl vor.
 
-§ 4
+<sup>2</sup> Der Aufwand für die Verwaltung geht zulasten des Stadtbelebungsfonds.
 
-Fondsrat
+<sup>3</sup> Das Präsidialdepartement berichtet dem Regierungsrat jährlich über die Fondsrechnung. Der Abschluss der Fondsbuchhaltung erfolgt gleichzeitig mit der Staatsrechnung.
 
-Für die Beitragsvergabe wird dem Präsidialdepartement der Fondsrat beigegeben.
-Der Regierungsrat wählt maximal neun Personen in den Fondsrat, die zur Mehrheit Fachleute aus
-Gewerbe, Handel und Tourismus sind. In den Fondsrat nehmen zwei Kantonsvertreterinnen oder
-Kantonsvertreter Einsitz. Der Regierungsrat wählt eine unabhängige Fachperson aus dem Bereich
-nachhaltige Entwicklung in den Fondsrat.
-3
-Die Amtsdauer der Mitglieder des Fondsrates beträgt 4 Jahre. Eine Wiederwahl ist möglich.
-4
-Der Fondsrat trifft seine Entscheide mit einfachem Mehr. Der Fondsrat ist beschlussfähig, wenn min destens die Hälfte der Mitglieder anwesend ist.
-5
-Die Person, die den Fonds verwaltet, nimmt mit beratender Stimme an den Sitzungen des Fondsrates
-teil.
-1
-2
+<sup>4</sup> Kontrollstelle ist die Finanzkontrolle Basel-Stadt.
 
-1)
+###### § 4 Fondsrat
 
-SG 910.200
+<sup>1</sup> Für die Beitragsvergabe wird dem Präsidialdepartement der Fondsrat beigegeben.
 
-1
+<sup>2</sup> Der Regierungsrat wählt maximal neun Personen in den Fondsrat, die zur Mehrheit Fachleute aus Gewerbe, Handel und Tourismus sind. In den Fondsrat nehmen zwei Kantonsvertreterinnen oder Kantonsvertreter Einsitz. Der Regierungsrat wählt eine unabhängige Fachperson aus dem Bereich nachhaltige Entwicklung in den Fondsrat.
 
-Stadtbelebungsfonds: Verordnung
+<sup>3</sup> Die Amtsdauer der Mitglieder des Fondsrates beträgt 4 Jahre. Eine Wiederwahl ist möglich.
 
-910.230
+<sup>4</sup> Der Fondsrat trifft seine Entscheide mit einfachem Mehr. Der Fondsrat ist beschlussfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist.
 
-3. Beitragsgesuche
-§ 5
+<sup>5</sup> Die Person, die den Fonds verwaltet, nimmt mit beratender Stimme an den Sitzungen des Fondsrates teil.
 
-Form der Beitragsgesuche
+# 3. Beitragsgesuche
 
-Beitragsgesuche sind schriftlich beim Präsidialdepartement einzureichen. Das Beitragsgesuch muss
-Angaben zur Gesuchstellerin oder zum Gesuchsteller, zum Inhalt, zum Zweck und zum Budget des
-Projektes oder der Aktion sowie der gewünschten Höhe des Beitrages enthalten.
-2
-Die Gesuchstellerin oder der Gesuchsteller legt offen, wenn sie oder er für das Projekt oder die Aktion um weitere Staatsbeiträge nachsucht.
-1
+###### § 5 Form der Beitragsgesuche
 
-§ 6
+<sup>1</sup> Beitragsgesuche sind schriftlich beim Präsidialdepartement einzureichen. Das Beitragsgesuch muss Angaben zur Gesuchstellerin oder zum Gesuchsteller, zum Inhalt, zum Zweck und zum Budget des Projektes oder der Aktion sowie der gewünschten Höhe des Beitrages enthalten.
 
-Prüfung und Entscheidung über Beitragsgesuche
+<sup>2</sup> Die Gesuchstellerin oder der Gesuchsteller legt offen, wenn sie oder er für das Projekt oder die Aktion um weitere Staatsbeiträge nachsucht.
 
-Der Fondsrat prüft die Beitragsgesuche und unterbreitet dem Präsidialdepartement zu Handen des
-Regierungsrates eine Beschlussempfehlung über die Beitragsgesuche.
-2
-Der Regierungsrat entscheidet nach Empfehlung des Fondsrates abschliessend über die Beitragsgesuche.
-1
+###### § 6 Prüfung und Entscheidung über Beitragsgesuche
 
-4. Beiträge und Auszahlungsmodalitäten
-§ 7
+<sup>1</sup> Der Fondsrat prüft die Beitragsgesuche formell. Erfüllt ein Gesuch die formellen Voraussetzungen nicht, wird auf das Gesuch nicht eingetreten. \*
 
-Beitragshöhe
+<sup>1<sup>bis</sup></sup> Der Fondsrat unterbreitet dem Präsidialdepartement zu Handen des Regierungsrates eine Beschlussempfehlung über die Beitragsgesuche. \*
 
-Pro Projekt oder Aktion kann ein Beitrag von maximal Fr. 300‘000 beantragt werden. In begründeten
-Ausnahmefällen kann der Regierungsrat einen höheren Beitrag zusprechen.
-2
-Beiträge werden für ein Projekt oder eine Aktion in der Regel maximal für eine Dauer von vier
-Jahren ausgerichtet.
-3
-Beiträge, für die innert zwei Jahren seit der Beitragsvergabe nicht eine erste Zahlung erfolgte, verfal len.
-1
+<sup>2</sup> Der Regierungsrat entscheidet nach Empfehlung des Fondsrates abschliessend über die Beitragsgesuche.
 
-Schlussbestimmung
+# 4. Beiträge und Auszahlungsmodalitäten
+
+###### § 7 Beitragshöhe
+
+<sup>1</sup> Pro Projekt oder Aktion kann ein Beitrag von maximal Fr. 300‘000 beantragt werden. In begründeten Ausnahmefällen kann der Regierungsrat einen höheren Beitrag zusprechen.
+
+<sup>2</sup> Beiträge werden für ein Projekt oder eine Aktion in der Regel maximal für eine Dauer von vier Jahren ausgerichtet.
+
+<sup>3</sup> Beiträge, für die innert zwei Jahren seit der Beitragsvergabe nicht eine erste Zahlung erfolgte, verfallen.
+
+###### § 8 \* Übergangsbestimmung[^3]
+
+<sup>1</sup> Auf Beitragsgesuche, welche zum Zeitpunkt des Inkrafttretens dieser Verordnungsänderung noch nicht abschliessend beurteilt worden sind, wird das für sie günstigere Recht angewendet.
+
+*Schlussbestimmung*
+
 Diese Verordnung ist zu publizieren; sie tritt am 1. Januar 2021 in Kraft.
 
-2
+KB 19.12.2020
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 15.12.2020 | 01.01.2021 | Erlass | Erstfassung | KB 19.12.2020 |
+| 22.08.2023 | 31.08.2023 | § 1 Abs. 2 | geändert | KB 26.08.2023 |
+| 22.08.2023 | 31.08.2023 | § 6 Abs. 1 | geändert | KB 26.08.2023 |
+| 22.08.2023 | 31.08.2023 | § 6 Abs. 1<sup>bis</sup> | eingefügt | KB 26.08.2023 |
+| 22.08.2023 | 31.08.2023 | § 8 | eingefügt | KB 26.08.2023 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 15.12.2020 | 01.01.2021 | Erstfassung | KB 19.12.2020 |
+| § 1 Abs. 2 | 22.08.2023 | 31.08.2023 | geändert | KB 26.08.2023 |
+| § 6 Abs. 1 | 22.08.2023 | 31.08.2023 | geändert | KB 26.08.2023 |
+| § 6 Abs. 1<sup>bis</sup> | 22.08.2023 | 31.08.2023 | eingefügt | KB 26.08.2023 |
+| § 8 | 22.08.2023 | 31.08.2023 | eingefügt | KB 26.08.2023 |
+
+[^1]: SG 910.200
+[^2]: https://www.raumplanung-staedtebau-stadtraum.bs.ch/dam/jcr:2c80e742-2d38-464d-9857-9cffbf9bc7fd/Entwicklungsrichtplan_Innenstadt_Karte.pdf
+[^3]: Eingefügt am 22. August 2023, in Kraft seit 31. August 2023 (KB 26.08.2023); § 8 bezieht sich auf die §§ 1 Abs. 2, 6 Abs. 1 und 1<sup>bis</sup>.
