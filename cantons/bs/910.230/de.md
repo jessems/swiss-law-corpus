@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "910.230"
 title: "Verordnung zum Stadtbelebungsfonds"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/910.230/versions/5089/show_as_json"
+version: "2023-08-31"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/910.230/versions/6018/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33130"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung zum Stadtbelebungsfonds
 
-Vom 15. Dezember 2020 (Stand 1. Januar 2021)
+Vom 15. Dezember 2020 (Stand 31. August 2023)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung regelt die Zuständigkeiten und das Verfahren zur Vergabe von Beiträgen aus dem Stadtbelebungsfonds.
 
-<sup>2</sup> Mit Beiträgen aus dem Stadtbelebungsfonds können nur Projekte und Aktionen in der Innenstadt unterstützt werden. Als Innenstadt gemäss § 5c des Standortförderungsgesetzes gilt die Kernzone, wie sie in der Verordnung betreffend die ausnahmsweise Zufahrt in die Innenstadt (Zufahrtsverordnung) vom 13. August 2013 festgelegt ist.
+<sup>2</sup> Mit Beiträgen aus dem Stadtbelebungsfonds können nur Projekte und Aktionen in der Innenstadt unterstützt werden. Als Innenstadt gilt der Perimeter gemäss Entwicklungsrichtplan des Regierungsrates vom 13. Januar 2015[^2]. \*
 
 ###### § 2 Kein Rechtsanspruch auf Beitragsvergabe
 
@@ -67,7 +67,9 @@ beschliesst:
 
 ###### § 6 Prüfung und Entscheidung über Beitragsgesuche
 
-<sup>1</sup> Der Fondsrat prüft die Beitragsgesuche und unterbreitet dem Präsidialdepartement zu Handen des Regierungsrates eine Beschlussempfehlung über die Beitragsgesuche.
+<sup>1</sup> Der Fondsrat prüft die Beitragsgesuche formell. Erfüllt ein Gesuch die formellen Voraussetzungen nicht, wird auf das Gesuch nicht eingetreten. \*
+
+<sup>1<sup>bis</sup></sup> Der Fondsrat unterbreitet dem Präsidialdepartement zu Handen des Regierungsrates eine Beschlussempfehlung über die Beitragsgesuche. \*
 
 <sup>2</sup> Der Regierungsrat entscheidet nach Empfehlung des Fondsrates abschliessend über die Beitragsgesuche.
 
@@ -81,6 +83,10 @@ beschliesst:
 
 <sup>3</sup> Beiträge, für die innert zwei Jahren seit der Beitragsvergabe nicht eine erste Zahlung erfolgte, verfallen.
 
+###### § 8 \* Übergangsbestimmung[^3]
+
+<sup>1</sup> Auf Beitragsgesuche, welche zum Zeitpunkt des Inkrafttretens dieser Verordnungsänderung noch nicht abschliessend beurteilt worden sind, wird das für sie günstigere Recht angewendet.
+
 *Schlussbestimmung*
 
 Diese Verordnung ist zu publizieren; sie tritt am 1. Januar 2021 in Kraft.
@@ -92,11 +98,21 @@ KB 19.12.2020
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 15.12.2020 | 01.01.2021 | Erlass | Erstfassung | KB 19.12.2020 |
+| 22.08.2023 | 31.08.2023 | § 1 Abs. 2 | geändert | KB 26.08.2023 |
+| 22.08.2023 | 31.08.2023 | § 6 Abs. 1 | geändert | KB 26.08.2023 |
+| 22.08.2023 | 31.08.2023 | § 6 Abs. 1<sup>bis</sup> | eingefügt | KB 26.08.2023 |
+| 22.08.2023 | 31.08.2023 | § 8 | eingefügt | KB 26.08.2023 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.12.2020 | 01.01.2021 | Erstfassung | KB 19.12.2020 |
+| § 1 Abs. 2 | 22.08.2023 | 31.08.2023 | geändert | KB 26.08.2023 |
+| § 6 Abs. 1 | 22.08.2023 | 31.08.2023 | geändert | KB 26.08.2023 |
+| § 6 Abs. 1<sup>bis</sup> | 22.08.2023 | 31.08.2023 | eingefügt | KB 26.08.2023 |
+| § 8 | 22.08.2023 | 31.08.2023 | eingefügt | KB 26.08.2023 |
 
 [^1]: SG 910.200
+[^2]: https://www.raumplanung-staedtebau-stadtraum.bs.ch/dam/jcr:2c80e742-2d38-464d-9857-9cffbf9bc7fd/Entwicklungsrichtplan_Innenstadt_Karte.pdf
+[^3]: Eingefügt am 22. August 2023, in Kraft seit 31. August 2023 (KB 26.08.2023); § 8 bezieht sich auf die §§ 1 Abs. 2, 6 Abs. 1 und 1<sup>bis</sup>.
