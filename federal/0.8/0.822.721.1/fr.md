@@ -4,38 +4,34 @@ sr: "0.822.721.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1961/810_824_840"
 title: "Convention n<sup>o</sup> 111 du 25 juin 1958 concernant la discrimination en matière d'emploi et de profession (avec recommandation)"
 lang: "fr"
-version: "2019-03-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/810_824_840/20190327/fr/xml/fedlex-data-admin-ch-eli-cc-1961-810_824_840-20190327-fr-xml-2.xml"
+version: "2023-08-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/810_824_840/20230831/fr/xml/fedlex-data-admin-ch-eli-cc-1961-810_824_840-20230831-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.822.721.1
 
-[^1]ro Texte original
+<sup></sup>RO **1961** 824; FF **1960** I 29
+
+Texte original
 
 Convention n<sup>o</sup> 111<br>concernant la discrimination en matière<br>d’emploi et de profession
 
-Adoptée à Genève le 25 juin 1958
+Adoptée à Genève le 25 juin 1958<br>Approuvée par l’Assemblée fédérale le 15 juin 1961[^1]<br>Instrument de ratification déposé par la Suisse le 13 juillet 1961<br>Entrée en vigueur pour la Suisse le 13 juillet 1962
 
-Approuvée par l’Assemblée fédérale le 15 juin 1961[^2]
-
-Instrument de ratification déposé par la Suisse le 13 juillet 1961
-
-Entrée en vigueur pour la Suisse le 13 juillet 1962
-
-(Etat le 27 mars 2019)
+(État le 31 août 2023)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
-Convoquée à Genève par le Conseil d’administration du Bureau international du Travail, et s’y étant réunie le 4 juin 1958, en sa quarante-deuxième session;
+convoquée à Genève par le Conseil d’administration du Bureau international du Travail, et s’y étant réunie le 4 juin 1958, en sa quarante-deuxième session,
 
-Après avoir décidé d’adopter diverses propositions relatives à la discrimination en matière d’emploi et de profession, question qui constitue le quatrième point à l’ordre du jour de la session;
+après avoir décidé d’adopter diverses propositions relatives à la discrimination en matière d’emploi et de profession, question qui constitue le quatrième point à l’ordre du jour de la session,
 
-Après avoir décidé que ces propositions prendraient la forme d’une convention internationale;
+après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
 
-Considérant que la Déclaration de Philadelphie affirme que tous les êtres humains, quels que soient leur race, leur croyance ou leur sexe, ont le droit de poursuivre leur progrès matériel et leur développement spirituel dans la liberté et la dignité, dans la sécurité économique et avec des chances égales;
+considérant que la Déclaration de Philadelphie affirme que tous les êtres humains, quels que soient leur race, leur croyance ou leur sexe, ont le droit de poursuivre leur progrès matériel et leur développement spirituel dans la liberté et la dignité, dans la sécurité économique et avec des chances égales,
 
-Considérant en outre que la discrimination constitue une violation de droits énoncés dans la Déclaration universelle des droits de l’homme,
+considérant en outre que la discrimination constitue une violation de droits énoncés dans la Déclaration universelle des droits de l’homme,
 
 adopte, ce vingt-cinquième jour de juin mil neuf cent cinquante-huit, la convention ci-après, qui sera dénommée Convention concernant la discrimination (emploi et profession), 1958.
 
@@ -69,7 +65,7 @@ Tout Membre pour lequel la présente convention est en vigueur doit, par des mé
 
 ###### Art. 4
 
-Ne sont pas considérées comme des discriminations toutes mesures affectant une personne qui fait individuellement l’objet d’une suspicion légitime de se livrer à une activité préjudiciable à la sécurité de l’Etat ou dont il est établi qu’elle se livre en fait à cette activité, pour autant que ladite personne ait le droit de recourir à une instance compétente établie suivant la pratique nationale.
+Ne sont pas considérées comme des discriminations toutes mesures affectant une personne qui fait individuellement l’objet d’une suspicion légitime de se livrer à une activité préjudiciable à la sécurité de l’État ou dont il est établi qu’elle se livre en fait à cette activité, pour autant que ladite personne ait le droit de recourir à une instance compétente établie suivant la pratique nationale.
 
 ###### Art. 5
 
@@ -79,7 +75,7 @@ Ne sont pas considérées comme des discriminations toutes mesures affectant une
 
 ###### Art. 6
 
-Tout Membre qui ratifie la présente convention s’engage à l’appliquer aux territoires non métropolitains, conformément aux dispositions de la Constitution de l’Organisation internationale du Travail.[^3]
+Tout Membre qui ratifie la présente convention s’engage à l’appliquer aux territoires non métropolitains, conformément aux dispositions de la Constitution de l’Organisation internationale du Travail.[^2]
 
 ###### Art. 7
 
@@ -107,7 +103,7 @@ Les ratifications formelles de la présente convention seront communiquées au D
 
 ###### Art. 11
 
-Le Directeur général du Bureau international du Travail communiquera au Secrétaire général des Nations Unies, aux fins d’enregistrement, conformément à l’article 102 de la Charte des Nations Unies[^4], des renseignements complots au sujet de toutes ratifications et de tous les actes de dénonciation qu’il aura enregistrés conformément aux articles précédents.
+Le Directeur général du Bureau international du Travail communiquera au Secrétaire général des Nations Unies, aux fins d’enregistrement, conformément à l’article 102 de la Charte des Nations Unies[^3], des renseignements complots au sujet de toutes ratifications et de tous les actes de dénonciation qu’il aura enregistrés conformément aux articles précédents.
 
 ###### Art. 12
 
@@ -120,7 +116,7 @@ Chaque fois qu’il le jugera nécessaire, le Conseil d’administration du Bure
 Au cas où la Conférence adopterait une nouvelle convention portant révision totale ou partielle de la présente convention, et à moins que la nouvelle convention ne dispose autrement:
 
 - a. La ratification par un Membre de la nouvelle convention portant révision entraînerait de plein droit, nonobstant l’article 9 ci-dessus, dénonciation immédiate de la présente convention, sous réserve que la nouvelle convention portant revision soit entrée en vigueur;
-- b. A partir de la date de l’entrée en vigueur de la nouvelle convention portant révision, la présente convention cesserait d’être ouverte à la ratification des Membres.
+- b. À partir de la date de l’entrée en vigueur de la nouvelle convention portant révision, la présente convention cesserait d’être ouverte à la ratification des Membres.
 
 <sup>2.</sup> La présente convention demeurerait en tout cas en vigueur dans sa forme et teneur pour les Membres qui l’auraient ratifiée et qui ne ratifieraient pas la convention portant révision.
 
@@ -151,7 +147,7 @@ La Conférence recommande aux Membres d’appliquer les dispositions suivantes:
 - (2) Les distinctions, exclusions ou préférences fondées sur les qualifications exigées pour un emploi déterminé ne sont pas considérées comme des discriminations.
 - (3) Aux fins de la présente recommandation, les mots «emploi» et «profession» recouvrent l’accès à la formation professionnelle, l’accès à l’emploi et aux différentes professions, ainsi que les conditions d’emploi.
 
-# II. E Etablissement et application de la politique
+# II. É Établissement et application de la politique
 
 2. Tout Membre devrait formuler une politique nationale visant à empêcher la discrimination en matière d’emploi et de profession. Cette politique devrait être appliquée par voie de dispositions législatives, de conventions collectives entre organisations représentatives d’employeurs et de travailleurs ou de toute autre manière conforme aux circonstances et aux usages nationaux et devrait tenir pleinement compte des principes suivants:
 
@@ -177,7 +173,7 @@ La Conférence recommande aux Membres d’appliquer les dispositions suivantes:
   - (ii) dans les activités des services d’orientation professionnelle, de formation professionnelle et de placement soumis au contrôle d’une autorité nationale;
 - b*.*
   Pour autant que cela est possible et nécessaire, favoriser l’application de ces principes en ce qui concerne les autres emplois et les autres services d’orientation professionnelle, de formation professionnelle et de placement, notamment:
-  - (i) en encourageant l’application desdits principes par les services et organismes des administrations des Etats constituants ou des provinces d’un Etat fédératif, ainsi que des administrations locales, et par les industries et entreprises de propriété publique ou soumises au contrôle d’une <br> autorité publique;
+  - (i) en encourageant l’application desdits principes par les services et organismes des administrations des États constituants ou des provinces d’un État fédératif, ainsi que des administrations locales, et par les industries et entreprises de propriété publique ou soumises au contrôle d’une <br> autorité publique;
   - (ii) en subordonnant l’octroi de contrats entraînant des dépenses publiques à l’application desdits principes;
   - (iii) en subordonnant à l’application desdits principes l’octroi de subventions aux établissements d’enseignement professionnel et de licences aux bureaux privés de placement et d’orientation professionnelle.
 
@@ -191,7 +187,7 @@ La Conférence recommande aux Membres d’appliquer les dispositions suivantes:
 
 6. L’application de cette politique ne devrait pas avoir d’effet préjudiciable sur les mesures spéciales destinées à tenir compte des besoins particuliers de personnes à l’égard desquelles une protection ou une assistance spéciale est, d’une façon générale, reconnue nécessaire pour des raisons telles que le sexe, l’âge, l’invalidité, les charges de famille ou le niveau social ou culturel.
 
-7. Ne devraient pas être considérées comme des discriminations toutes mesures affectant une personne qui fait individuellement l’objet d’une suspicion légitime de se livrer à une activité préjudiciable à la sécurité de l’Etat ou dont il est établi qu’elle se livre en fait à cette activité, pour autant que ladite personne ait le droit de recourir à une instance compétente établie suivant la pratique nationale.
+7. Ne devraient pas être considérées comme des discriminations toutes mesures affectant une personne qui fait individuellement l’objet d’une suspicion légitime de se livrer à une activité préjudiciable à la sécurité de l’État ou dont il est établi qu’elle se livre en fait à cette activité, pour autant que ladite personne ait le droit de recourir à une instance compétente établie suivant la pratique nationale.
 
 8. En ce qui concerne les travailleurs immigrants de nationalité étrangère, ainsi que les membres de leur famille, il y aurait lieu de tenir compte des dispositions de la convention sur les travailleurs migrants (revisée), 1949, qui visent l’égalité de traitement, et de celles de la recommandation sur les travailleurs migrants (revisée), 1949, qui visent la suppression des restrictions à l’emploi.
 
@@ -201,9 +197,9 @@ La Conférence recommande aux Membres d’appliquer les dispositions suivantes:
 
 10. Les autorités chargées de lutter contre la discrimination en matière d’emploi et de profession devraient collaborer étroitement et de manière continue avec les autorités qui sont chargées de lutter contre la discrimination dans d’autres domaines, afin d’assurer la coordination de toutes les mesures prises à cet effet.
 
-Champ d’application le 27 mars 2019
+Champ d’application le 31 août 2023
 
-| Etats parties | Ratification<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 1<sup>er</sup> octobre | 1969 | 1<sup>er</sup> octobre | 1970 |
 | Afrique du Sud | 5 mars | 1997 | 5 mars | 1998 |
@@ -253,15 +249,15 @@ Champ d’application le 27 mars 2019
 | Danemark | 22 juin | 1960 | 22 juin | 1961 |
 | Djibouti | 28 février | 2005 | 28 février | 2006 |
 | Dominique | 28 février | 1983 | 28 février | 1984 |
-| Egypte | 10 mai | 1960 | 10 mai | 1961 |
+| Égypte | 10 mai | 1960 | 10 mai | 1961 |
 | El Salvador | 15 juin | 1995 | 15 juin | 1996 |
-| Emirats arabes unis | 28 juin | 2001 | 28 juin | 2002 |
-| Equateur | 10 juillet | 1962 | 10 juillet | 1963 |
-| Erythrée | 22 février | 2000 | 22 février | 2001 |
+| Émirats arabes unis | 28 juin | 2001 | 28 juin | 2002 |
+| Équateur | 10 juillet | 1962 | 10 juillet | 1963 |
+| Érythrée | 22 février | 2000 | 22 février | 2001 |
 | Espagne | 6 novembre | 1967 | 6 novembre | 1968 |
 | Estonie | 17 août | 2005 | 17 août | 2006 |
 | Eswatini | 5 juin | 1981 | 5 juin | 1982 |
-| Ethiopie | 11 juin | 1966 | 11 juin | 1967 |
+| Éthiopie | 11 juin | 1966 | 11 juin | 1967 |
 | Fidji | 17 avril | 2002 | 17 avril | 2003 |
 | Finlande | 23 avril | 1970 | 23 avril | 1971 |
 | France | 28 mai | 1981 | 28 mai | 1982 |
@@ -287,6 +283,7 @@ Champ d’application le 27 mars 2019
 | Haïti | 9 novembre | 1976 | 9 novembre | 1977 |
 | Honduras | 20 juin | 1960 | 20 juin | 1961 |
 | Hongrie | 20 juin | 1961 | 20 juin | 1962 |
+| Îles Salomon | 13 avril | 2012 | 13 avril | 2013 |
 | Inde | 3 juin | 1960 | 3 juin | 1961 |
 | Indonésie | 7 juin | 1999 | 7 juin | 2000 |
 | Iran | 30 juin | 1964 | 30 juin | 1965 |
@@ -355,7 +352,6 @@ Champ d’application le 27 mars 2019
 | Saint-Kitts-et-Nevis | 25 août | 2000 | 25 août | 2001 |
 | Saint-Marin | 19 décembre | 1986 | 19 décembre | 1987 |
 | Saint-Vincent-et-les Grenadines | 9 novembre | 2001 | 9 novembre | 2002 |
-| Salomon, Iles | 13 avril | 2012 | 13 avril | 2013 |
 | Samoa | 30 juin | 2008 | 30 juin | 2009 |
 | Sao Tomé-et-Principe | 1<sup>er</sup> juin | 1982 S | 1<sup>er</sup> juin | 1982 |
 | Sénégal | 13 novembre | 1967 | 13 novembre | 1968 |
@@ -370,10 +366,12 @@ Champ d’application le 27 mars 2019
 | Sri Lanka | 27 novembre | 1998 | 27 novembre | 1999 |
 | Suède | 20 juin | 1962 | 20 juin | 1963 |
 | Suisse | 13 juillet | 1961 | 13 juillet | 1962 |
+| Suriname | 4 janvier | 2017 | 4 janvier | 2018 |
 | Syrie | 10 mai | 1960 | 10 mai | 1961 |
 | Tadjikistan | 26 novembre | 1993 S | 26 novembre | 1993 |
 | Tanzanie | 26 février | 2002 | 26 février | 2003 |
 | Tchad | 29 mars | 1966 | 29 mars | 1967 |
+| Thaïlande | 13 juin | 2017 | 13 juin | 2018 |
 | Timor-Leste | 10 mai | 2016 | 10 mai | 2017 |
 | Togo | 8 novembre | 1983 | 8 novembre | 1984 |
 | Trinité-et-Tobago | 26 novembre | 1970 | 26 novembre | 1971 |
@@ -388,10 +386,8 @@ Champ d’application le 27 mars 2019
 | Yémen | 22 août | 1969 | 22 août | 1970 |
 | Zambie | 23 octobre | 1979 | 23 octobre | 1980 |
 | Zimbabwe | 23 juin | 1999 | 23 juin | 2000 |
-| <sup>a</sup> | Application sans modification. |  |  |  |
-| <sup>b</sup> | Du 4 oct. 1999 au 19 déc. 1999, la convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 13 juillet 1999, la convention est également applicable à la RAS Macao à partir du 20 déc. 1999. |  |  |  |
+| <sup>a</sup> Application sans modification.<sup>b</sup> Du 4 oct. 1999 au 19 déc. 1999, la convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 13 juillet 1999, la convention est également applicable à la RAS Macao à partir du 20 déc. 1999. |  |  |  |  |
 
-[^1]: RO 1961 824; FF 1960 I 29
-[^2]: RO 1961 823
-[^3]: RS 0.820.1
-[^4]: RS 0.120
+[^1]: RO 1961 823
+[^2]: RS 0.820.1
+[^3]: RS 0.120
