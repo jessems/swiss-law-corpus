@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/601"
 title: "Ordonnance du 4 septembre 2013 sur la circulation des espèces de faune et de flore protégées (OCITES)"
 short: "OCITES"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/601/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-601-20230101-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/601/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2013-601-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la circulation des espèces de faune et de flore protégées
 
 (OCITES)
 
-du 4 septembre 2013 (État le 1<sup>er</sup> janvier 2023)
+du 4 septembre 2013 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -659,7 +659,8 @@ Les autorisations de réexportation délivrées par l’OSAV sont établies:
 
 - a. par l’OSAV lui-même, ou
 - b. par une chambre de commerce reliée au système d’information, à laquelle le requérant a attribué la tâche d’établir ces autorisations, à condition que l’OSAV ait autorisé cette attribution.
-- [tab] <sup>5</sup> Les autorisations de réexportation établies par une chambre de commerce ne peuvent être imprimées qu’une seule fois à la chambre de commerce. Son représentant signe l’autorisation de réexportation.
+
+<sup>5</sup> Les autorisations de réexportation établies par une chambre de commerce ne peuvent être imprimées qu’une seule fois à la chambre de commerce. Son représentant signe l’autorisation de réexportation.
 
 ###### Art. 52 Accès au système d’information par un tiers dans le cadre du traitement de la demande des certificats de réexportation
 
@@ -675,11 +676,11 @@ Les autorisations de réexportation délivrées par l’OSAV sont établies:
 
 L’OSAV veille à ce que les dispositions relatives à la protection des données soient respectées. Il édicte un règlement interne fixant les mesures organisationnelles et techniques appropriées pour protéger les données.
 
-###### Art. 54 Droits des personnes concernées
+###### Art. 54[^57] Droits des personnes concernées
 
-<sup>1</sup> Les droits des personnes dont les données sont traitées dans le système d’information, notamment les droits d’accès, de rectification et de suppression, sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^57].
+<sup>1</sup> Les droits des personnes dont les données sont traitées dans le système d’information, notamment les droits d’accès, de rectification et de destruction, sont régis par la loi fédérale du 25 septembre 2020 sur la protection des données[^58].
 
-<sup>2</sup> Si la personne concernée veut faire valoir ses droits, elle doit produire une pièce d’identité et adresser une demande écrite à l’OSAV.
+<sup>2</sup> Si la personne concernée veut faire valoir ses droits, elle adresse une demande à l’OSAV dans la forme prévue à l’art. 16 de l’ordonnance du 31 août 2022 sur la protection des données[^59].
 
 ###### Art. 55 Rectification des données
 
@@ -687,17 +688,17 @@ La rectification des données erronées incombe à la personne qui les a saisies
 
 ###### Art. 56 Sécurité informatique
 
-Les mesures destinées à garantir la sécurité informatique sont régies par l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale[^58].
+Les mesures destinées à garantir la sécurité informatique sont régies par l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale[^60].
 
 ###### Art. 57 Archivage et suppression des données
 
-<sup>1</sup> L’archivage des données est régi par les dispositions de la loi du 26 juin 1998 sur l’archivage[^59].
+<sup>1</sup> L’archivage des données est régi par les dispositions de la loi du 26 juin 1998 sur l’archivage[^61].
 
 <sup>2</sup> Les données relatives aux autorisations délivrées et aux spécimens confisqués ne sont pas supprimées. Les données relatives aux demandes d’autorisation rejetées et aux décisions administratives sont conservées 30 ans avant d’être supprimées.
 
 # Chapitre 8 Dispositions pénales
 
-###### Art. 58[^60]
+###### Art. 58[^62]
 
 Les infractions aux art. 3, al. 1, 7*a* et 30, al. 2, sont punissables conformément à l’art. 26, al. 5, LCITES.
 
@@ -719,13 +720,13 @@ Annexe
 
 I
 
-L’ordonnance du 18 avril 2007 sur la conservation des espèces[^61] est abrogée.
+L’ordonnance du 18 avril 2007 sur la conservation des espèces[^63] est abrogée.
 
 II
 
 Les ordonnances suivantes sont modifiées comme suit:
 
-…[^62]
+…[^64]
 
 [^1]: RS 453
 [^2]: RS 922.0
@@ -783,9 +784,11 @@ Les ordonnances suivantes sont modifiées comme suit:
 [^54]: RS 916.472
 [^55]: RS 0.453
 [^56]: RS 0.453
-[^57]: RS 235.1
-[^58]: RS 172.010.58
-[^59]: RS 152.1
-[^60]: Nouvelle teneur selon le ch. I de l’O du 26 janv. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 129).
-[^61]: [RO 2007 2661, 2008 4619, 2011 553]
-[^62]: Les mod. peuvent être consultées au RO 2013 3111.
+[^57]: Nouvelle teneur selon l’annexe 2 ch. II 57 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^58]: RS 235.1
+[^59]: RS 235.11
+[^60]: RS 172.010.58
+[^61]: RS 152.1
+[^62]: Nouvelle teneur selon le ch. I de l’O du 26 janv. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 129).
+[^63]: [RO 2007 2661, 2008 4619, 2011 553]
+[^64]: Les mod. peuvent être consultées au RO 2013 3111.
