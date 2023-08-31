@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/16"
 title: "Legge federale del 30 settembre 2016 sulle professioni sanitarie (LPSan)"
 short: "LPSan"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/16/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2020-16-20220101-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/16/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2020-16-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulle professioni sanitarie
 
 (LPSan)
 
-del 30 settembre 2016 (Stato 1° gennaio 2022)
+del 30 settembre 2016 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -299,9 +299,9 @@ Devono essere registrati:
 - b. i titolari di un’autorizzazione all’esercizio della professione secondo l’articolo 11;
 - c. le persone che si sono annunciate conformemente all’articolo 15.
 
-<sup>2</sup> Il registro contiene i dati necessari al raggiungimento dello scopo di cui all’articolo 23 capoverso 2. Vi rientrano anche dati personali degni di particolare protezione ai sensi dell’articolo 3 lettera c della legge federale del 19 giugno 1992[^11] sulla protezione dei dati.
+<sup>2</sup> Il registro contiene i dati necessari al raggiungimento dello scopo di cui all’articolo 23 capoverso 2. Vi rientrano anche dati personali degni di particolare protezione ai sensi dell’articolo 5 lettera c della legge federale del 25 settembre 2020[^11] sulla protezione dei dati.[^12]
 
-<sup>3</sup> Nel registro si utilizza sistematicamente il numero AVS al fine di identificare in modo univoco le persone registrate e aggiornare i dati personali.[^12]
+<sup>3</sup> Nel registro si utilizza sistematicamente il numero AVS al fine di identificare in modo univoco le persone registrate e aggiornare i dati personali.[^13]
 
 <sup>4</sup> Il Consiglio federale emana disposizioni più dettagliate sui dati personali contenuti nel registro e sulle relative modalità di trattamento.
 
@@ -319,7 +319,7 @@ Devono essere registrati:
 
 <sup>2</sup> Su richiesta, l’UFSP comunica alle autorità cui compete un procedimento disciplinare in corso i dati relativi alle restrizioni soppresse e ai divieti temporanei di esercitare la professione ai quali è apposta la menzione «cancellato».
 
-<sup>3</sup> Il numero AVS non è accessibile al pubblico; è a disposizione unicamente del servizio incaricato di tenere il registro, nonché delle autorità cantonali competenti per il rilascio dell’autorizzazione all’esercizio della professione.[^13]
+<sup>3</sup> Il numero AVS non è accessibile al pubblico; è a disposizione unicamente del servizio incaricato di tenere il registro, nonché delle autorità cantonali competenti per il rilascio dell’autorizzazione all’esercizio della professione.[^14]
 
 <sup>4</sup> Tutti gli altri dati sono liberamente consultabili in rete.
 
@@ -347,7 +347,7 @@ Devono essere registrati:
 
 # Capitolo 7: Aiuti finanziari
 
-###### Art. 29 e 30[^14]
+###### Art. 29 e 30[^15]
 
 # Capitolo 8: Disposizioni finali
 
@@ -373,13 +373,13 @@ La modifica di altri atti normativi è disciplinata nell’allegato.
 
 <sup>4</sup> I cicli di studio di cui all’articolo 2 capoverso 2 lettera a già offerti al momento dell’entrata in vigore della presente legge devono essere accreditati entro al massimo sette anni dalla sua entrata in vigore.
 
-<sup>5</sup> Le scuole universitarie che secondo la legge dell’8 ottobre 1999[^15] sull’aiuto alle università oppure la legge del 6 ottobre 1995[^16] sulle scuole universitarie professionali erano riconosciute come aventi diritto a un sussidio possono far accreditare i propri cicli di studio entro il 31 dicembre 2022, anche qualora non soddisfino le condizioni di cui all’articolo 7 lettera a.
+<sup>5</sup> Le scuole universitarie che secondo la legge dell’8 ottobre 1999[^16] sull’aiuto alle università oppure la legge del 6 ottobre 1995[^17] sulle scuole universitarie professionali erano riconosciute come aventi diritto a un sussidio possono far accreditare i propri cicli di studio entro il 31 dicembre 2022, anche qualora non soddisfino le condizioni di cui all’articolo 7 lettera a.
 
-<sup>6</sup> ...[^17]
+<sup>6</sup> ...[^18]
 
 ###### Art. 35 Disposizioni di coordinamento
 
-Il coordinamento con la modifica del 20 marzo 2015[^18] della legge sulle professioni mediche è disciplinato nell’allegato, numero 4.
+Il coordinamento con la modifica del 20 marzo 2015[^19] della legge sulle professioni mediche è disciplinato nell’allegato, numero 4.
 
 ###### Art. 36 Referendum ed entrata in vigore
 
@@ -389,7 +389,7 @@ Il coordinamento con la modifica del 20 marzo 2015[^18] della legge sulle profes
 
 <sup>3</sup> Gli articoli 29 e 30 sono applicabili per quattro anni a contare dall’entrata in vigore della presente legge.
 
-Data dell’entrata in vigore: 1° febbraio 2020[^19]<br>Art. 29, 30 e 34 cpv 6: entrano in vigore in un secondo tempo.
+Data dell’entrata in vigore: 1° febbraio 2020[^20]<br>Art. 29, 30 e 34 cpv 6: entrano in vigore in un secondo tempo.
 
 Allegato
 
@@ -399,7 +399,7 @@ Allegato
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-....[^20]
+....[^21]
 
 [^1]: RS 101
 [^2]: FF 2015 7125
@@ -412,12 +412,13 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^9]: RS 0.632.31
 [^10]: RS 935.01
 [^11]: RS 235.1
-[^12]: Nuovo testo giusta l’all. n. 24 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
+[^12]: Nuovo testo del per. giusta l’all. 1 n. II 72 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^13]: Nuovo testo giusta l’all. n. 24 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
-[^14]: Entrano in vigore in un secondo tempo (RU 2020 57; FF 2015 7125).
-[^15]: RU 2000 948, 2003 187 all. cifra II 3, 2004 2013, 2007 5779 cifra II 5, 2008 307 3437 cifra II 18, 2011 5871, 2012 3655 cifra I 10, 2014 4103 all. cifra I 1
-[^16]: RU 1996 2588, 2002 953, 2005 4635, 2006 2197 all. n. 37, 2012 3655 cifra I 11, 2014 4103 all. cifra I 2
-[^17]: Entra in vigore in un secondo tempo (RU 2020 57; FF 2015 7125).
-[^18]: RU 2015 5081
-[^19]: DCF del 13 dic. 2019.
-[^20]: Le mod. possono essere consultate alla RU 2020 57.
+[^14]: Nuovo testo giusta l’all. n. 24 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
+[^15]: Entrano in vigore in un secondo tempo (RU 2020 57; FF 2015 7125).
+[^16]: RU 2000 948, 2003 187 all. cifra II 3, 2004 2013, 2007 5779 cifra II 5, 2008 307 3437 cifra II 18, 2011 5871, 2012 3655 cifra I 10, 2014 4103 all. cifra I 1
+[^17]: RU 1996 2588, 2002 953, 2005 4635, 2006 2197 all. n. 37, 2012 3655 cifra I 11, 2014 4103 all. cifra I 2
+[^18]: Entra in vigore in un secondo tempo (RU 2020 57; FF 2015 7125).
+[^19]: RU 2015 5081
+[^20]: DCF del 13 dic. 2019.
+[^21]: Le mod. possono essere consultate alla RU 2020 57.
