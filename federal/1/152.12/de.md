@@ -4,8 +4,8 @@ sr: "152.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/186"
 title: "Reglement vom 17. Januar 2006 über die Archivierung beim Bundesstrafgericht"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/186/20070101/de/xml/fedlex-data-admin-ch-eli-cc-2006-186-20070101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/186/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2006-186-20230901-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Reglement<br>über die Archivierung beim Bundesstrafgericht
 
-vom 17. Januar 2006 (Stand am 1. Januar 2007)
+vom 17. Januar 2006 (Stand am 1. September 2023)
 
 Das Bundesstrafgericht,
 
@@ -39,9 +39,9 @@ beschliesst:
 
 <sup>2</sup> Rechtlich, politisch, wirtschaftlich, historisch, sozial oder kulturell für die Geschichte und die Entwicklung des Bundesstrafgerichts wertvolle Akten werden archiviert.
 
-###### Art. 3 Strafakten
+###### Art. 3 Verfahrensakten[^3]
 
-<sup>1</sup> Entscheidet das Bundesstrafgericht als Beschwerdeinstanz oder erstinstanzlich, so werden die Verfahrensakten dauerhaft archiviert.
+<sup>1</sup> Sämtliche Kammern des Bundesstrafgerichts archivieren die Verfahrensakten zu ihren Entscheiden dauerhaft.[^4]
 
 <sup>2</sup> Der Präsident oder die Präsidentin des Spruchkörpers kann in einem konkreten Fall weitere Akten beilegen.
 
@@ -51,7 +51,7 @@ Akten über Telefonkontrollen und verdeckte Ermittlungen werden separat aufbewah
 
 ###### Art. 5 Personal- und Buchhaltungsakten
 
-<sup>1</sup> Die Personalakten werden nach den Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^3] über den Datenschutz archiviert.
+<sup>1</sup> Die Personalakten werden nach dem Datenschutzgesetz vom 25. September 2020[^5] archiviert.[^6]
 
 <sup>2</sup> Die Buchhaltungsakten werden unter Berücksichtigung des geltenden Bundesrechts archiviert.
 
@@ -148,9 +148,9 @@ Das Gesuch hat folgende Angaben zu enthalten:
 
 # 4. Abschnitt: Rechtsmittel, Gebühren und Inkrafttreten
 
-###### Art. 18[^4] Beschwerde
+###### Art. 18[^7] Beschwerde
 
-Die Beschwerdemöglichkeit richtet sich nach den Artikeln 82−89 des Bundesgerichtsgesetzes vom 17. Juni 2005[^5].
+Die Beschwerdemöglichkeit richtet sich nach den Artikeln 82−89 des Bundesgerichtsgesetzes vom 17. Juni 2005[^8].
 
 ###### Art. 19 Gebühren
 
@@ -158,7 +158,7 @@ Die Beschwerdemöglichkeit richtet sich nach den Artikeln 82−89 des Bundesgeri
 
 <sup>2</sup> Weitergehende Dienstleistungen und das Kopieren von Unterlagen werden nach Zeit- und Materialaufwand berechnet.
 
-<sup>3</sup> Im Übrigen gilt die Verordnung vom 24. August 1994[^6] über die Verwaltungsgebühren des Bundesgerichts sinngemäss.
+<sup>3</sup> Im Übrigen gilt die Verordnung vom 24. August 1994[^9] über die Verwaltungsgebühren des Bundesgerichts sinngemäss.
 
 ###### Art. 20 Inkrafttreten
 
@@ -166,7 +166,10 @@ Dieses Reglement tritt rückwirkend am 1. Januar 2006 in Kraft.
 
 [^1]: SR 152.1
 [^2]: SR 152.11
-[^3]: SR 235.1
-[^4]: Fassung gemäss Ziff. I der V des BstGer vom 29. Aug. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4457).
-[^5]: SR 173.110
-[^6]: SR 173.118.2
+[^3]: Fassung gemäss Ziff. I der V des BstGer vom 9. März 2023, in Kraft seit 1. Sept. 2023 (AS 2023 209).
+[^4]: Fassung gemäss Ziff. I der V des BstGer vom 9. März 2023, in Kraft seit 1. Sept. 2023 (AS 2023 209).
+[^5]: SR 235.1
+[^6]: Fassung gemäss Ziff. I der V des BstGer vom 9. März 2023, in Kraft seit 1. Sept. 2023 (AS 2023 209).
+[^7]: Fassung gemäss Ziff. I der V des BstGer vom 29. Aug. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4457).
+[^8]: SR 173.110
+[^9]: SR 173.118.2
