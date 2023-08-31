@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Legge del 21 marzo 1997 sull'organizzazione del Governo e dell'Amministrazione (LOGA)"
 short: "LOGA"
 lang: "it"
-version: "2019-12-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20191202/it/xml/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20191202-it-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20230901-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge<br>sull’organizzazione del Governo e dell’Amministrazione
 
 (LOGA)
 
-del 21 marzo 1997 (Stato 2 dicembre 2019)
+del 21 marzo 1997 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -700,40 +700,52 @@ La ragion d’essere, i compiti e la composizione delle commissioni extraparlame
 
 <sup>2</sup> L’importo degli indennizzi è di pubblico dominio.
 
-## Capitolo 4:[^66] Trattamento dei dati
+## Capitolo 4:[^66] Trattamento di dati personali e di dati concernenti persone giuridiche[^67]
 
-### Sezione 1: Documentazione della corrispondenza e degli affari[^67]
+### Sezione 1:[^68] Sistemi di gestione degli affari
 
-###### Art. 57h[^68]
+###### Art. 57h Gestione dei sistemi
+
+<sup>1</sup> Le unità dell’Amministrazione federale e i Servizi del Parlamento gestiscono sistemi elettronici di gestione degli affari per lo svolgimento dei loro processi operativi e per la gestione della corrispondenza e di altri documenti.
+
+<sup>2</sup> Se necessario nell’ambito dei processi operativi, possono concedere l’accesso ai propri sistemi di gestione degli affari ad altre autorità federali e a servizi esterni all’Amministrazione federale.
+
+###### Art. 57h<sup>bis</sup> Trattamento di dati personali e di dati concernenti persone giuridiche
 
 <sup>1</sup>
 
-Ogni organo federale conformemente alla legge federale del 19 giugno 1992[^69] sulla protezione dei dati può gestire un sistema d’informazione e di documentazione per la registrazione, la gestione, l’indicizzazione e il controllo della corrispondenza e degli affari. Questo sistema può contenere dati personali degni di particolare protezione e profili della personalità, in quanto essi siano desumibili dalla corrispondenza o risultino dalla natura dell’affare. L’organo federale interessato può memorizzare dati personali soltanto allo scopo di:
+I dati personali, compresi quelli degni di particolare protezione ai sensi della legge federale del 25 settembre 2020[^69] sulla protezione dei dati (LPD), e i dati concernenti persone giuridiche, compresi quelli degni di particolare protezione ai sensi dell’articolo 57*r* capoverso 2 della presente legge, possono essere trattati nei sistemi di gestione degli affari allo scopo di:
 
-- a. trattare i suoi affari;
-- b. organizzare lo svolgimento del lavoro;
-- c. constatare se tratta i dati riguardanti una determinata persona;
+- a. trattare affari;
+- b. organizzare i processi di lavoro;
+- c. accertare se sono trattati dati relativi a una determinata persona;
 - d. facilitare l’accesso alla documentazione.
 
-<sup>2</sup> Soltanto i collaboratori dell’organo federale interessato hanno accesso ai dati personali e soltanto in quanto tali dati siano necessari per adempiere i loro compiti.
+<sup>2</sup> L’accesso a dati personali, compresi quelli degni di particolare protezione ai sensi della LPD, e ai dati concernenti persone giuridiche, compresi quelli degni di particolare protezione ai sensi dell’articolo 57*r* capoverso 2 della presente legge, può essere concesso ad altre autorità federali e a servizi esterni all’Amministrazione federale, a condizione che esista la base legale necessaria per la comunicazione.
 
-<sup>3</sup> Il Consiglio federale emana disposizioni d’esecuzione sull’organizzazione e la gestione di questi sistemi d’informazione e di documentazione nonché sulla protezione dei dati personali ivi contenuti.
+<sup>3</sup> I sistemi di gestione degli affari possono contenere dati personali degni di particolare protezione ai sensi della LPD e dati concernenti persone giuridiche degni di particolare protezione ai sensi dell’articolo 57*r* capoverso 2 della presente legge, nella misura in cui siano desumibili dalla corrispondenza o risultino dalla natura di un affare o di un documento.
 
-### Sezione 2:[^70] Trattamento di dati personali derivanti dall’utilizzazione dell’infrastruttura elettronica
+<sup>4</sup> L’accesso a dati personali degni di particolare protezione ai sensi della LPD e ai dati concernenti persone giuridiche degni di particolare protezione ai sensi dell’articolo 57*r* capoverso 2 della presente legge può essere concesso soltanto alle persone che ne necessitano per adempiere i propri compiti.
 
-###### Art. 57i Rapporto con altre leggi federali
+###### Art. 57h <sup>t</sup><sup>er</sup>Disposizioni d’esecuzione
 
-Le disposizioni della presente sezione non si applicano nel caso in cui il trattamento dei dati personali derivanti dall’utilizzazione dell’infrastruttura elettronica sia disciplinato in un’altra legge federale.
+Il Consiglio federale emana le disposizioni d’esecuzione, in particolare sull’organizzazione e l’esercizio dei sistemi di gestione degli affari e sulla protezione dei dati personali e dei dati concernenti persone giuridiche ivi registrati.
 
-###### Art. 57j Principi
+### Sezione 2:[^70] Trattamento di dati personali e di dati concernenti persone giuridiche derivanti dall’utilizzazione dell’infrastruttura elettronica[^71]
 
-<sup>1</sup> Gli organi federali secondo la legge federale del 19 giugno 1992[^71] sulla protezione dei dati non possono registrare e analizzare dati personali derivanti dall’utilizzazione della loro infrastruttura elettronica o dell’infrastruttura elettronica gestita su loro incarico, a meno che le finalità citate negli articoli 57*l*–57*o*lo richiedano.
+###### Art. 57i[^72] Rapporto con altre leggi federali
 
-<sup>2</sup> Il trattamento dei dati secondo la presente sezione può comprendere anche dati degni di particolare protezione e profili della personalità.
+Le disposizioni della presente sezione non si applicano nel caso in cui il trattamento dei dati personali o dei dati concernenti persone giuridiche derivanti dall’utilizzazione dell’infrastruttura elettronica sia disciplinato in un’altra legge federale.
+
+###### Art. 57j[^73] Principi
+
+<sup>1</sup> Gli organi federali secondo la LPD[^74] non possono registrare e analizzare dati personali o dati concernenti persone giuridiche derivanti dall’utilizzazione della loro infrastruttura elettronica o dell’infrastruttura elettronica gestita su loro incarico, salvo che le finalità citate negli articoli 57*l*–57*o* della presente legge lo richiedano.
+
+<sup>2</sup> Il trattamento dei dati secondo la presente sezione può comprendere anche dati personali degni di particolare protezione ai sensi della LPD e dati concernenti persone giuridiche degni di particolare protezione ai sensi dell’articolo 57*r* capoverso 2 della presente legge.
 
 ###### Art. 57k Infrastruttura elettronica
 
-L’infrastruttura elettronica comprende tutti gli impianti e gli apparecchi fissi o mobili utilizzati per registrare dati personali; essa comprende in particolare:
+L’infrastruttura elettronica comprende tutti gli impianti e gli apparecchi fissi o mobili utilizzati per registrare dati personali e dati concernenti persone giuridiche; essa comprende in particolare:[^75]
 
 - a. impianti di elaborazione di dati, componenti di rete e programmi;
 - b. supporti di memoria;
@@ -743,17 +755,17 @@ L’infrastruttura elettronica comprende tutti gli impianti e gli apparecchi fis
 - f. sistemi di controllo degli accessi e dei locali;
 - g. sistemi di geolocalizzazione.
 
-###### Art. 57l Registrazione di dati personali
+###### Art. 57l Registrazione di dati personali e di dati concernenti persone giuridiche[^76]
 
-Gli organi federali possono registrare dati personali derivanti dall’utilizzazione dell’infrastruttura elettronica per le seguenti finalità:
+Gli organi federali possono registrare dati personali e dati concernenti persone giuridiche derivanti dall’utilizzazione dell’infrastruttura elettronica per le seguenti finalità:[^77]
 
 - a. tutti i dati, compresi i contenuti della posta elettronica: per garantirne la salvaguardia (copie di riserva);
 - b.
-  i dati riguardanti l’utilizzazione dell’infrastruttura elettronica:
+  dati riguardanti l’utilizzazione dell’infrastruttura elettronica:[^78]
   - 1. per mantenere la sicurezza delle informazioni e dei servizi,
   - 2. per assicurare la manutenzione tecnica dell’infrastruttura elettronica,
   - 3. per controllare il rispetto dei regolamenti di utilizzazione,
-  - 4. per risalire agli accessi a collezioni di dati,
+  - 4.[^79] per risalire agli accessi all’infrastruttura elettronica,
   - 5. per registrare i costi derivanti dall’utilizzazione dell’infrastruttura elettronica;
 - c. i dati concernenti i tempi di lavoro del personale: per la gestione del tempo di lavoro;
 - d. i dati concernenti l’ingresso o l’uscita dagli edifici e locali degli organi federali e la permanenza al loro interno: per garantire la sicurezza.
@@ -807,6 +819,53 @@ Il Consiglio federale disciplina in particolare:
 
 <sup>3</sup> Sempreché un’ordinanza dell’Assemblea federale non disponga altrimenti, le presenti disposizioni d’esecuzione si applicano ai dati concernenti membri dell’Assemblea federale o il personale dei Servizi del Parlamento.
 
+### Sezione 3:[^80] Trattamento di dati concernenti persone giuridiche
+
+###### Art. 57r Trattamento di dati concernenti persone giuridiche
+
+<sup>1</sup> Gli organi federali possono trattare dati concernenti persone giuridiche, compresi dati degni di particolare protezione, se lo esige l’adempimento di loro compiti disciplinati in una legge in senso formale.
+
+<sup>2</sup>
+
+I dati concernenti persone giuridiche degni di particolare protezione sono:
+
+- a. i dati relativi a perseguimenti e sanzioni di natura amministrativa e penale;
+- b. i dati relativi a segreti professionali, d’affari o di fabbricazione.
+
+###### Art. 57s Comunicazione di dati concernenti persone giuridiche
+
+<sup>1</sup> Gli organi federali possono comunicare dati concernenti persone giuridiche soltanto se lo prevede una base legale.
+
+<sup>2</sup> Possono comunicare dati concernenti persone giuridiche degni di particolare protezione soltanto se lo prevede una legge in senso formale.
+
+<sup>3</sup>
+
+In deroga ai capoversi 1 e 2, gli organi federali possono, in singoli casi, comunicare eccezionalmente dati concernenti persone giuridiche se:
+
+- a. la comunicazione dei dati è indispensabile affinché l’organo federale o il destinatario possa adempiere un compito definito dalla legge;
+- b. la persona giuridica interessata ha dato il suo consenso; o
+- c. il destinatario rende verosimile che la persona giuridica interessata rifiuta di dare il proprio consenso, oppure si oppone alla comunicazione, al solo scopo di impedirgli l’attuazione di pretese giuridiche o la difesa di altri interessi degni di protezione; alla persona giuridica interessata deve essere previamente concessa la possibilità di pronunciarsi, salvo che ciò sia impossibile o richieda un onere sproporzionato.
+
+<sup>4</sup>
+
+Nel quadro dell’informazione del pubblico, gli organi federali possono inoltre comunicare dati concernenti persone giuridiche d’ufficio o in virtù della legge del 17 dicembre 2004[^81] sulla trasparenza se:
+
+- a. i dati sono in rapporto con l’adempimento di compiti pubblici; e
+- b. sussiste un interesse pubblico preponderante alla pubblicazione delle informazioni.
+
+<sup>5</sup> Gli organi federali possono rendere accessibili a chiunque dati concernenti persone giuridiche mediante servizi di informazione e comunicazione automatizzati se una base legale prevede la pubblicazione di tali dati oppure se comunicano dati in virtù del capoverso 4. Se non sussiste più l’interesse pubblico a renderli accessibili a chiunque, i dati sono cancellati dal servizio di informazione e comunicazione automatizzato.
+
+<sup>6</sup>
+
+Gli organi federali rifiutano la comunicazione, la limitano o la vincolano a oneri, se lo esige:
+
+- a. un importante interesse pubblico o un interesse manifestamente degno di protezione della persona giuridica interessata; o
+- b. un obbligo legale di serbare il segreto o una disposizione speciale concernente la protezione dei dati concernenti persone giuridiche.
+
+###### Art. 57t Diritti delle persone giuridiche
+
+I diritti delle persone giuridiche interessate sono retti dal diritto procedurale applicabile.
+
 # Titolo quinto: Disposizioni diverse e finali
 
 ## Capitolo 1: Statuto giuridico
@@ -825,9 +884,9 @@ I membri del Consiglio federale e il cancelliere della Confederazione possono sc
 
 <sup>2</sup> Non possono nemmeno essere direttori, gestori o membri dell’amministrazione, dell’organo di vigilanza o dell’organo di controllo di un’organizzazione che svolge un’attività economica.
 
-<sup>3</sup> È vietato ai membri del Consiglio federale e al cancelliere della Confederazione esercitare una funzione ufficiale per uno Stato estero o accettare titoli e insegne cavalleresche da autorità estere.[^72]
+<sup>3</sup> È vietato ai membri del Consiglio federale e al cancelliere della Confederazione esercitare una funzione ufficiale per uno Stato estero o accettare titoli e insegne cavalleresche da autorità estere.[^82]
 
-###### Art. 61[^73] Incompatibilità personale
+###### Art. 61[^83] Incompatibilità personale
 
 <sup>1</sup>
 
@@ -839,11 +898,11 @@ Non possono essere simultaneamente membri del Consiglio federale:
 
 <sup>2</sup> Questa regola, applicata per analogia, vale anche tra il cancelliere della Confederazione e i membri del Consiglio federale.
 
-###### Art. 61a[^74]
+###### Art. 61a[^84]
 
-## Capitolo 2: Approvazione di atti normativi cantonali[^75]
+## Capitolo 2: Approvazione di atti normativi cantonali[^85]
 
-###### Art. 61b[^76]
+###### Art. 61b[^86]
 
 <sup>1</sup> Se una legge federale lo prevede, i Cantoni sottopongono alla Confederazione le loro leggi ed ordinanze per approvazione; l’approvazione è condizione di validità.
 
@@ -851,9 +910,9 @@ Non possono essere simultaneamente membri del Consiglio federale:
 
 <sup>3</sup> Nei casi controversi decide il Consiglio federale. Esso può approvare anche con riserva.
 
-## Capitolo 3: Informazione sui trattati intercantonali e sui trattati dei Cantoni con l’estero[^77]
+## Capitolo 3: Informazione sui trattati intercantonali e sui trattati dei Cantoni con l’estero[^87]
 
-###### Art. 61c[^78] Obbligo di informare
+###### Art. 61c[^88] Obbligo di informare
 
 <sup>1</sup> I Cantoni che concludono trattati con altri Cantoni o con l’estero (Cantoni contraenti) ne informano la Confederazione. Riguardo ai trattati con l’estero informano la Confederazione prima di concluderli. Confederazione e Cantoni cercano soluzioni definite di comune accordo.
 
@@ -864,7 +923,7 @@ Sono eccettuati i trattati che:
 - a. servono all’esecuzione di trattati già portati a conoscenza della Confederazione;
 - b. sono soprattutto diretti alle autorità o disciplinano questioni tecnico-amministrative.
 
-###### Art. 62[^79] Procedura
+###### Art. 62[^89] Procedura
 
 <sup>1</sup> La Confederazione pubblica nel Foglio federale ragguagli sui trattati portati a sua conoscenza.
 
@@ -874,7 +933,7 @@ Sono eccettuati i trattati che:
 
 <sup>4</sup> Quando non si raggiunge un’intesa, il Consiglio federale e i Cantoni terzi possono sollevare reclamo presso l’Assemblea federale entro sei mesi dalla pubblicazione di cui al capoverso 1.
 
-## Capitolo 4:[^80] Accentramento delle procedure decisionali
+## Capitolo 4:[^90] Accentramento delle procedure decisionali
 
 ###### Art. 62a Consultazione
 
@@ -902,7 +961,7 @@ Sono eccettuati i trattati che:
 
 <sup>2</sup> Se uno di questi termini non può essere rispettato, l’autorità direttiva informa il richiedente indicandogli i motivi e il termine entro il quale la decisione sarà presa.
 
-## Capitolo 5:[^81] Esenzione fiscale e protezione della proprietà della Confederazione
+## Capitolo 5:[^91] Esenzione fiscale e protezione della proprietà della Confederazione
 
 ###### Art. 62d Esenzione fiscale
 
@@ -914,21 +973,21 @@ La Confederazione nonché i suoi istituti, aziende e fondazioni dipendenti sono 
 
 <sup>2</sup> Le norme cantonali e comunali sugli obblighi di assicurazione non si applicano alla Confederazione.
 
-## Capitolo 6:[^82] Diritto di polizia
+## Capitolo 6:[^92] Diritto di polizia
 
 ###### Art. 62f
 
 Il diritto di polizia negli edifici federali è esercitato dalla Confederazione.
 
-## Capitolo 7:[^83] Disposizioni finali
+## Capitolo 7:[^93] Disposizioni finali
 
 ###### Art. 63 Abrogazione della legge sull’organizzazione dell’amministrazione
 
-La legge federale del 19 settembre 1978[^84] sull’organizzazione e la gestione del Consiglio federale e dell’Amministrazione federale è abrogata.
+La legge federale del 19 settembre 1978[^94] sull’organizzazione e la gestione del Consiglio federale e dell’Amministrazione federale è abrogata.
 
-###### Art. 64[^85]
+###### Art. 64[^95]
 
-###### Art. 65[^86]
+###### Art. 65[^96]
 
 ###### Art. 66 Referendum ed entrata in vigore
 
@@ -936,18 +995,18 @@ La legge federale del 19 settembre 1978[^84] sull’organizzazione e la gestione
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 1997[^87]
+Data dell’entrata in vigore: 1° ottobre 1997[^97]
 
 Allegato
 
 # Modifica di altre leggi federali
 
-… [^88]
+… [^98]
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta il n. I della LF del 1° ott. 2010 (Protezione dei dati derivanti dall’utilizzazione dell’infrastruttura elettronica), in vigore dal 1° apr. 2012 (RU 2012 941; FF 2009 7407).
 [^3]: FF 1996 V 1
-[^4]: Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento, in vigore dal 1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
+[^4]: Introdotto dall’all. n. II 3 della L del 13 dic. 2002 sul Parlamento, in vigore dal 1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
 [^5]: Nuovo testo giusta il n. I 2 della LF del 21 giu. 2019 sulle competenze di concludere, modificare e denunciare trattati internazionali, in vigore dal 2 dic. 2019 (RU 2019 3119; FF 2018 2929 4491).
 [^6]: Nuovo testo giusta il n. I 2 della LF del 21 giu. 2019 sulle competenze di concludere, modificare e denunciare trattati internazionali, in vigore dal 2 dic. 2019 (RU 2019 3119; FF 2018 2929 4491).
 [^7]: Introdotto dal n. I 2 della LF della LF del 21 giu. 2019 sulle competenze di concludere, modificare e denunciare trattati internazionali, in vigore dal 2 dic. 2019 (RU 2019 3119; FF 2018 2929 4491).
@@ -982,53 +1041,63 @@ Allegato
 [^36]: Introdotta dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2015 (RU 2013 4549; FF 2002 1895, 2010 6895).
 [^37]: Introdotta dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2015 (RU 2013 4549; FF 2002 1895, 2010 6895).
 [^38]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2015 (RU 2013 4549; FF 2002 1895, 2010 6895).
-[^39]: Introdotto dal n. 3 dell’all. della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000 (RU 2000 273; FF 1999 4178 4961).
+[^39]: Introdotto dall’all. n. 3 della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000 (RU 2000 273; FF 1999 4178 4961).
 [^40]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549; FF 2002 1895, 2010 6895).
 [^41]: Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1º set. 2000 (RU 2000 2095; FF 1997 III 1291, 1999 2180).
-[^42]: Introdotto dal n. 2 dell’all. alla LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
-[^43]: Abrogato dal n. 2 dell’all. alla LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
+[^42]: Introdotto dall’all. n. 2 della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
+[^43]: Abrogato dall’all. n. 2 della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
 [^44]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549; FF 2002 1895, 2010 6895).
 [^45]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549; FF 2002 1895, 2010 6895).
 [^46]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549; FF 2002 1895, 2010 6895).
 [^47]: Introdotto dal n. I 3 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore dal 1° gen. 2005 (RU 2004 1633; FF 2003 4857).
 [^48]: RS 173.32
-[^49]: Nuovo testo giusta il n. 9 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^50]: Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento (RU 2003 3543; FF 2001 3097 4867). Nuovo testo giusta il n. I 2 della LF del 21 giu. 2019 sulle competenze di concludere, modificare e denunciare trattati internazionali, in vigore dal 2 dic. 2019 (RU 2019 3119; FF 2018 2929 4491).
+[^49]: Nuovo testo giusta l’all n. 9 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^50]: Introdotto dall’all. n. II 3 della L del 13 dic. 2002 sul Parlamento (RU 2003 3543; FF 2001 3097 4867). Nuovo testo giusta il n. I 2 della LF del 21 giu. 2019 sulle competenze di concludere, modificare e denunciare trattati internazionali, in vigore dal 2 dic. 2019 (RU 2019 3119; FF 2018 2929 4491).
 [^51]: Nuovo testo giusta il n. II 5 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 [^52]: Nuovo testo giusta il n. I 1 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
 [^53]: Introdotto dal n. I 1 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
 [^54]: Introdotto dal n. I 1 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
-[^55]: Nuovo testo giusta il n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
-[^56]: Introdotto dal n. 3 dell’all. della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000 (RU 2000 273; FF 1999 4178 4961).
+[^55]: Nuovo testo giusta l’all. n. I della LF del 20 mar. 2008 (Riordinamento delle commissioni extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
+[^56]: Introdotto dall’all. n. 3 della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000 (RU 2000 273; FF 1999 4178 4961).
 [^57]: Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1º set. 2000 (RU 2000 2095; FF 1997 III 1291, 1999 2180).
-[^58]: Nuovo testo giusta il n. 3 dell’all. della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000 (RU 2000 273; FF 1999 4178 4961).
+[^58]: Nuovo testo giusta l’all. n. 3 della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000 (RU 2000 273; FF 1999 4178 4961).
 [^59]: Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1º set. 2000 (RU 2000 2095; FF 1997 III 1291, 1999 2180).
-[^60]: Nuovo testo giusta il n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
-[^61]: Introdotto dal n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
-[^62]: Abrogato dal n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni extraparlamentari), con effetto dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
-[^63]: Abrogato dal n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni extraparlamentari), con effetto dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
-[^64]: Introdotta dal n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
+[^60]: Nuovo testo giusta l’all. n. I della LF del 20 mar. 2008 (Riordinamento delle commissioni extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
+[^61]: Introdotto dall’all. n. I della LF del 20 mar. 2008 (Riordinamento delle commissioni extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
+[^62]: Abrogato dall’all. n. I della LF del 20 mar. 2008 (Riordinamento delle commissioni extraparlamentari), con effetto dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
+[^63]: Abrogato dall’all. n. I della LF del 20 mar. 2008 (Riordinamento delle commissioni extraparlamentari), con effetto dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
+[^64]: Introdotta dall’all. n. I della LF del 20 mar. 2008 (Riordinamento delle commissioni extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
 [^65]: In vigore dal 1° gen. 2010 (RU 2009 6135).
 [^66]: Originario cap. 3. Introdotto dal n. I della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891; FF 1999 7979).
-[^67]: Introdotto n. I della LF del 1° ott. 2010 (Protezione dei dati derivanti dall’utilizzazione dell’infrastruttura elettronica), in vigore dal 1° apr. 2012 (RU 2012 941; FF 2009 7407).
-[^68]: Originario art. 57a.
+[^67]: Nuovo testo giusta l’all. 1 n. II 13 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^68]: Introdotta n. I della LF del 1° ott. 2010 (Protezione dei dati derivanti dall’utilizzazione dell’infrastruttura elettronica (RU 2012 941; FF 2009 7407). Nuovo testo giusta l’all. 1 n. II 13 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^69]: RS 235.1
 [^70]: Introdotta dal n. I della LF del 1° ott. 2010 (Protezione dei dati derivanti dall’utilizzazione dell’infrastruttura elettronica), in vigore dal 1° apr. 2012 (RU 2012 941; FF 2009 7407).
-[^71]: RS 235.1
-[^72]: Introdotto dal n. I 2 della LF del 23 giu. 2000 concernente le liberalità e le onorificenze di autorità estere, in vigore dal 1° feb. 2001 (RU 2001 114; FF 1999 6784).
-[^73]: Nuovo testo giusta il n. 4 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^74]: Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento (RU 2003 3543; FF 2001 3097 4867). Abrogato dal n. 2 dell’all. alla LF del 17 giu. 2011 (Richieste di soppressione dell’immunità), con effetto dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
-[^75]: Originario avanti l’art. 62. Nuovo testo giusta il n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265; FF 2004 6299).
-[^76]: Originario art. 62, poi art 61a. Nuovo testo giusta il n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265; FF 2004 6299).
-[^77]: Introdotto dal n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265; FF 2004 6299).
-[^78]: Introdotto dal n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265; FF 2004 6299).
-[^79]: Introdotto dal n. I della LF dell’8 ott. 1990 (RU 2000 289; FF 1999 6784). Nuovo testo giusta il n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265; FF 2004 6299).
-[^80]: Originario Cap. 2bis. Introdotto dal n. I 1 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d ’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^81]: Originario Cap. 2ter. Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento, in vigore dal 1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
-[^82]: Originario Cap. 2quater. Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento, in vigore dal 1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
-[^83]: Originario Cap. 3.
-[^84]: [RU 1979 114, 1983 170 931 art. 59 n. 2, 1985 699, 1987 226 n. II 2 808, 1989 2116, 1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362 n. I, 1992 2art. 1288 all. n. 2 510, 1993 1770, 1995 978 4093all. n. 2 4362 art. 1 5050 all. n. 1, 1996 546all. n. 1 1486 1498 all. n. 1, 1997 2187 all. n. 2]
-[^85]: Abrogato dal n. I della LF del 22 mar. 2002 concernente l’adeguamento di disposizioni organizzative del diritto federale, con effetto dal 1° feb. 2003 (RU 2003 187; FF 2001 3431).
-[^86]: Abrogato dall’art. 65 n. 2 della LF del 7 ott. 2005 sulle finanze della Confederazione, con effetto dal 1° mag. 2006 (RU 2006 1275; FF 2005 5).
-[^87]: DCF del 3 set. 1997.
-[^88]: Le mod. possono essere consultate alla RU 1997 2022.
+[^71]: Nuovo testo giusta l’all. 1 n. II 13 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^72]: Nuovo testo giusta l’all. 1 n. II 13 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^73]: Nuovo testo giusta l’all. 1 n. II 13 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^74]: RS 235.1
+[^75]: Nuovo testo giusta l’all. 1 n. II 13 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^76]: Nuovo testo giusta l’all. 1 n. II 13 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^77]: Nuovo testo giusta l’all. 1 n. II 13 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^78]: Nuovo testo giusta l’all. 1 n. II 13 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^79]: Nuovo testo giusta l’all. 1 n. II 13 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^80]: Introdotta dall’all. 1 n. II 13 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^81]: RS 152.3
+[^82]: Introdotto dal n. I 2 della LF del 23 giu. 2000 concernente le liberalità e le onorificenze di autorità estere, in vigore dal 1° feb. 2001 (RU 2001 114; FF 1999 6784).
+[^83]: Nuovo testo giusta l’all. n. 4 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^84]: Introdotto dall’all. n. II 3 della L del 13 dic. 2002 sul Parlamento (RU 2003 3543; FF 2001 3097 4867). Abrogato dall’all. n. 2 della LF del 17 giu. 2011 (Richieste di soppressione dell’immunità), con effetto dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
+[^85]: Originario avanti l’art. 62. Nuovo testo giusta il n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265; FF 2004 6299).
+[^86]: Originario art. 62, poi art 61a. Nuovo testo giusta il n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265; FF 2004 6299).
+[^87]: Introdotto dal n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265; FF 2004 6299).
+[^88]: Introdotto dal n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265; FF 2004 6299).
+[^89]: Introdotto dal n. I della LF dell’8 ott. 1990 (RU 2000 289; FF 1999 6784). Nuovo testo giusta il n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265; FF 2004 6299).
+[^90]: Originario Cap. 2bis. Introdotto dal n. I 1 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d ’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^91]: Originario Cap. 2ter. Introdotto dall’all. n. II 3 della L del 13 dic. 2002 sul Parlamento, in vigore dal 1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
+[^92]: Originario Cap. 2quater. Introdotto dall’all. n. II 3 della L del 13 dic. 2002 sul Parlamento, in vigore dal 1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
+[^93]: Originario Cap. 3.
+[^94]: [RU 1979 114; 1983 170, 931 art. 59 n. 2; 1985 699; 1987 226 n. II 2, 808; 1989 2116; 1990 3 art. 1, 1530 n. II 1, 1587 art. 1; 1991 362 n. I; 1992 2art. 1,288 all. n. 2, 510; 1993 1770; 1995 978, 4093all. n. 2, 4362 art. 1, 5050 all. n. 1; 1996 546all. n. 1, 1486, 1498 all. n. 1; 1997 2187 all. n. 2]
+[^95]: Abrogato dal n. I della LF del 22 mar. 2002 concernente l’adeguamento di disposizioni organizzative del diritto federale, con effetto dal 1° feb. 2003 (RU 2003 187; FF 2001 3431).
+[^96]: Abrogato dall’art. 65 n. 2 della LF del 7 ott. 2005 sulle finanze della Confederazione, con effetto dal 1° mag. 2006 (RU 2006 1275; FF 2005 5).
+[^97]: DCF del 3 set. 1997.
+[^98]: Le mod. possono essere consultate alla RU 1997 2022.

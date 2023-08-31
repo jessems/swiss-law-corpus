@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Loi du 21 mars 1997 sur l'organisation du gouvernement et de l'administration (LOGA)"
 short: "LOGA"
 lang: "fr"
-version: "2019-12-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20191202/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20191202-fr-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20230901-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur l’organisation du gouvernement et de l’administration
 
 (LOGA)
 
-du 21 mars 1997 (Etat le 2 décembre 2019)
+du 21 mars 1997 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -700,40 +700,52 @@ La raison d’être, les tâches et la composition des commissions extraparlemen
 
 <sup>2</sup> Le montant des indemnités est rendu public.
 
-## Chapitre 4[^66] Traitement des données
+## Chapitre 4[^66] <br>Traitement de données personnelles et de données concernant des personnes morales[^67]
 
-### Section 1 Gestion de la correspondance et des dossiers[^67]
+### Section 1 Systèmes de gestion des affaires[^68]
 
-###### Art. 57h[^68]
+###### Art. 57h[^69] Gestion des systèmes
+
+<sup>1</sup> Les unités de l’administration fédérale et les Services du Parlement gèrent des systèmes électroniques permettant d’assurer le bon déroulement de leurs processus opérationnels et de gérer des documents, correspondance y comprise.
+
+<sup>2</sup> Ils peuvent donner à d’autres autorités fédérales et à des unités qui sont extérieures à l’administration fédérale un accès à leurs systèmes de gestion des affaires dans la mesure où cet accès est nécessaire au bon déroulement de leurs processus opérationnels.
+
+###### Art. 57h<sup>bis</sup>[^70] Traitement de données personnelles et de données concernant des personnes morales
 
 <sup>1</sup>
 
-Tout organe fédéral au sens de la loi fédérale du 19 juin 1992 sur la protection des données[^69] peut gérer un système d’information et de documentation à des fins d’enregistrement, de gestion, d’indexation et de contrôle de la correspondance et des dossiers. Ce système peut contenir des données sensibles et des profils de la personnalité lorsqu’ils ressortent de la correspondance ou découlent de la nature de l’affaire. Un tel organe ne peut enregistrer des données personnelles que dans le but:
+Les données personnelles, y compris les données sensibles au sens de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^71], ainsi que les données concernant des personnes morales, y compris les données sensibles au sens de l’art. 57*r*, al. 2, de la présente loi, peuvent être traitées dans les systèmes de gestion des affaires dans le but:
 
-- a. de traiter les affaires de son ressort;
+- a. de traiter des affaires;
 - b. d’organiser le déroulement du travail;
-- c. de constater s’il traite des données se rapportant à une personne déterminée;
+- c. de constater si des données se rapportant à une personne déterminée sont traitées;
 - d. de faciliter l’accès à la documentation.
 
-<sup>2</sup> Seuls les collaborateurs de l’organe concerné ont accès à des données personnelles, et uniquement dans la mesure où ces données sont nécessaires à l’accomplissement de leurs tâches.
+<sup>2</sup> L’accès à des données personnelles, y compris des données sensibles au sens de la LPD, ainsi qu’à des données concernant des personnes morales, y compris des données sensibles au sens de l’art. 57*r*, al. 2, de la présente loi, peut être accordé à d’autres autorités fédérales et à des unités qui sont extérieures à l’administration fédérale si la base légale requise pour la communication existe.
 
-<sup>3</sup> Le Conseil fédéral édicte des dispositions d’exécution sur l’organisation et l’exploitation de ces systèmes d’information et de documentation ainsi que sur la protection des données personnelles qui y sont enregistrées.
+<sup>3</sup> Les systèmes de gestion des affaires peuvent contenir des données sensibles au sens de la LPD ainsi que des données sensibles concernant des personnes morales au sens de l’art. 57*r*, al. 2, de la présente loi, dans la mesure où ces données ressortent de la correspondance ou découlent de la nature d’une affaire ou d’un document.
 
-### Section 2[^70] Traitement des données personnelles liées à l’utilisation de l’infrastructure électronique
+<sup>4</sup> L’accès à des données sensibles au sens de la LPD ainsi qu’à des données sensibles concernant des personnes morales au sens de l’art. 57*r*, al. 2, de la présente loi ne peut être accordé qu’aux personnes auxquelles cet accès est nécessaire pour l’accomplissement de leurs tâches.
 
-###### Art. 57i Rapport avec d’autres lois fédérales
+###### Art. 57h<sup>ter</sup>[^72] Dispositions d’exécution
 
-Les dispositions de la présente section ne sont pas applicables lorsqu’une autre loi fédérale règle le traitement des données personnelles liées à l’utilisation de l’infrastructure électronique.
+Le Conseil fédéral édicte les dispositions d’exécution, en particulier sur l’organisation et l’exploitation des systèmes de gestion des affaires et sur la protection des données personnelles et des données concernant des personnes morales qui y sont enregistrées.
 
-###### Art. 57j Principes
+### Section 2[^73] Traitement de données personnelles et de données concernant des personnes morales lors de l’utilisation de l’infrastructure électronique[^74]
 
-<sup>1</sup> Les organes fédéraux au sens de la loi fédérale du 19 juin 1992 sur la protection des données[^71] ne sont pas autorisés à enregistrer et analyser les données personnelles liées à l’utilisation de leur infrastructure électronique ou de l’infrastructure électronique dont ils ont délégué l’exploitation, sauf si la poursuite des buts prévus aux art. 57*l* à 57*o* l’exige.
+###### Art. 57i[^75] Relation avec d’autres lois fédérales
 
-<sup>2</sup> Le traitement de données au sens de la présente section peut également porter sur des données sensibles ou des profils de la personnalité.
+Les dispositions de la présente section ne sont pas applicables lorsqu’une autre loi fédérale règle le traitement de données liées à l’utilisation de l’infrastructure électronique, qu’il s’agisse de données personnelles ou de données concernant des personnes morales.
+
+###### Art. 57j[^76] Principes
+
+<sup>1</sup> Les organes fédéraux au sens de la LPD[^77] ne sont pas autorisés à enregistrer et exploiter les données liées à l’utilisation de leur infrastructure électronique ou de l’infrastructure électronique dont ils ont délégué l’exploitation, qu’il s’agisse de données personnelles ou de données concernant des personnes morales, sauf si la poursuite des buts prévus aux art. 57*l* à 57*o* de la présente loi l’exige.
+
+<sup>2</sup> Les traitements au sens de la présente section peuvent également porter sur des données sensibles au sens de la LPD et des données sensibles concernant des personnes morales au sens de l’art. 57*r*, al. 2, de la présente loi.
 
 ###### Art. 57k Infrastructure électronique
 
-L’infrastructure électronique comprend l’ensemble des équipements fixes ou mobiles qui peuvent enregistrer des données personnelles, en particulier:
+L’infrastructure électronique comprend l’ensemble des équipements et appareils fixes ou mobiles qui peuvent enregistrer des données personnelles ou des données concernant des personnes morales, en particulier:[^78]
 
 - a. les ordinateurs, les composants de réseau et les logiciels;
 - b. les supports de données;
@@ -743,9 +755,9 @@ L’infrastructure électronique comprend l’ensemble des équipements fixes ou
 - f. les systèmes de contrôle des installations à l’entrée et à l’intérieur de locaux;
 - g. les systèmes de géolocalisation.
 
-###### Art. 57l Enregistrement de données personnelles
+###### Art. 57l Enregistrement de données personnelles et de données concernant des personnes morales[^79]
 
-Les organes fédéraux peuvent enregistrer les données personnelles liées à l’utilisation de leur infrastructure électronique dans les buts suivants:
+Les organes fédéraux peuvent enregistrer les données personnelles et les données concernant des personnes morales liées à l’utilisation de leur infrastructure électronique dans les buts suivants:[^80]
 
 - a. toutes les données personnelles, y compris celles se rapportant au contenu de la messagerie électronique, pour garantir leur sécurité (copies de sauvegarde);
 - b.
@@ -753,7 +765,7 @@ Les organes fédéraux peuvent enregistrer les données personnelles liées à l
   - 1. pour maintenir la sécurité de l’information et des services,
   - 2. pour assurer l’entretien technique de l’infrastructure électronique,
   - 3. pour contrôler le respect des règlements d’utilisation,
-  - 4. pour retracer l’accès aux fichiers,
+  - 4.[^81] pour retracer l’accès à l’infrastructure électronique,
   - 5. pour facturer les coûts à chaque unité d’imputation;
 - c. les données concernant le temps de travail des employés, pour gérer le temps de travail du personnel;
 - d. les données concernant la présence de personnes dans les locaux de la Confédération ainsi que les entrées et les sorties, pour garantir la sécurité.
@@ -807,6 +819,53 @@ Le Conseil fédéral règle notamment:
 
 <sup>3</sup> A moins qu’une ordonnance de l’Assemblée fédérale n’en dispose autrement, les présentes dispositions d’exécution s’appliquent aux données qui concernent les membres de l’Assemblée fédérale ou le personnel des Services du Parlement.
 
+### Section 3[^82] Traitement de données concernant des personnes morales
+
+###### Art. 57r Traitement de données concernant des personnes morales
+
+<sup>1</sup> Les organes fédéraux peuvent traiter des données concernant des personnes morales, y compris des données sensibles, dans la mesure où l’accomplissement de leurs tâches l’exige et où elles sont définies dans une loi au sens formel.
+
+<sup>2</sup>
+
+Les données sensibles concernant des personnes morales sont:
+
+- a. les données relatives à des poursuites ou des sanctions administratives ou pénales;
+- b. les données relatives à des secrets professionnels, d’affaires ou de fabrication.
+
+###### Art. 57s Communication de données concernant des personnes morales
+
+<sup>1</sup> Les organes fédéraux sont en droit de communiquer des données concernant des personnes morales si une base légale le prévoit.
+
+<sup>2</sup> Ils ne sont en droit de communiquer des données sensibles concernant des personnes morales que si une loi au sens formel le prévoit.
+
+<sup>3</sup>
+
+En dérogation aux al. 1 et 2, ils peuvent, dans un cas d’espèce, communiquer des données concernant des personnes morales si l’une des conditions suivantes est remplie:
+
+- a. la communication des données est indispensable à l’accomplissement des tâches légales de l’organe fédéral ou du destinataire;
+- b. la personne morale concernée a donné son consentement;
+- c. le destinataire rend vraisemblable que la personne morale concernée ne refuse son consentement ou ne s’oppose à la communication que dans le but de l’empêcher de se prévaloir de prétentions juridiques ou de faire valoir d’autres intérêts légitimes; à moins que cela ne s’avère impossible ou ne nécessite des efforts disproportionnés, la personne morale concernée doit être auparavant invitée à se prononcer.
+
+<sup>4</sup>
+
+Ils peuvent en outre communiquer d’office des données concernant des personnes morales dans le cadre de l’information officielle du public, ou en vertu de la loi du 17 décembre 2004[^83] sur la transparence, si les conditions suivantes sont réunies:
+
+- a. les données sont en rapport avec l’accomplissement de tâches publiques;
+- b. la communication répond à un intérêt public prépondérant.
+
+<sup>5</sup> Ils peuvent rendre accessibles à tous des données concernant des personnes morales au moyen de services d’information et de communication automatisés, lorsqu’une base légale prévoit la publication de ces données ou lorsque ces organes communiquent des données sur la base de l’al. 4. Lorsqu’il n’existe plus d’intérêt public à rendre accessibles ces données, elles doivent être effacées du service d’information et de communication automatisé.
+
+<sup>6</sup>
+
+Les organes fédéraux refusent la communication, la restreignent ou l’assortissent de charges:
+
+- a. si un intérêt public important ou un intérêt légitime manifeste de la personne morale concernée l’exige, ou
+- b. si une obligation légale de garder le secret ou des prescriptions particulières de protection des données concernant des personnes morales l’exigent.
+
+###### Art. 57t Droits des personnes morales
+
+Les droits des personnes morales sont régis par les règles de procédure applicables.
+
 # Titre 5 Dispositions diverses et finales
 
 ## Chapitre 1 Statut juridique
@@ -825,9 +884,9 @@ Les membres du Conseil fédéral et le chancelier de la Confédération peuvent 
 
 <sup>2</sup> Ils ne peuvent pas non plus exercer les fonctions de directeur, de gérant ou de membre de l’administration, de l’organe de surveillance ou de l’organe de contrôle d’une organisation ayant une activité économique.
 
-<sup>3</sup> Il est interdit aux membres du Conseil fédéral, de même qu’au chancelier de la Confédération, d’exercer une fonction officielle pour un Etat étranger, ainsi que d’accepter des titres ou des décorations octroyés par des autorités étrangères.[^72]
+<sup>3</sup> Il est interdit aux membres du Conseil fédéral, de même qu’au chancelier de la Confédération, d’exercer une fonction officielle pour un Etat étranger, ainsi que d’accepter des titres ou des décorations octroyés par des autorités étrangères.[^84]
 
-###### Art. 61[^73] Incompatibilité à raison de la personne
+###### Art. 61[^85] Incompatibilité à raison de la personne
 
 <sup>1</sup>
 
@@ -839,11 +898,11 @@ Ne peuvent être simultanément membres du Conseil fédéral:
 
 <sup>2</sup> Le chancelier de la Confédération ne peut avoir un lien au sens de l’al. 1 avec l’un des membres du Conseil fédéral.
 
-###### Art. 61a[^74]
+###### Art. 61a[^86]
 
-## Chapitre 2 Approbation des actes législatifs cantonaux<sup>[^75]</sup>
+## Chapitre 2 Approbation des actes législatifs cantonaux<sup>[^87]</sup>
 
-###### Art. 61b[^76]
+###### Art. 61b[^88]
 
 <sup>1</sup> Si une loi fédérale le prévoit, les cantons soumettent leurs lois et leurs ordonnances à l’approbation de la Confédération; l’approbation est une condition de validité.
 
@@ -851,9 +910,9 @@ Ne peuvent être simultanément membres du Conseil fédéral:
 
 <sup>3</sup> En cas de litige, le Conseil fédéral tranche. Il peut aussi donner une approbation assortie d’une réserve.
 
-## Chapitre 3 Information sur les conventions passées par des cantons entre eux ou avec l’étranger[^77]
+## Chapitre 3 Information sur les conventions passées par des cantons entre eux ou avec l’étranger[^89]
 
-###### Art. 61c[^78] Devoir d’information
+###### Art. 61c[^90] Devoir d’information
 
 <sup>1</sup> Les cantons informent la Confédération des conventions qu’ils passent entre eux ou avec l’étranger. Ils informent la Confédération avant de conclure une convention avec l’étranger. La Confédération et les cantons recherchent une solution consensuelle.
 
@@ -864,7 +923,7 @@ L’obligation d’informer ne s’applique pas aux conventions:
 - a. qui ont pour objet l’exécution de conventions dont la Confédération a déjà connaissance;
 - b. qui s’adressent en priorité aux autorités ou qui règlent des questions techniques ou administratives.
 
-###### Art. 62<sup>[^79]</sup> Procédure
+###### Art. 62<sup>[^91]</sup> Procédure
 
 <sup>1</sup> La Confédération informe le public dans la Feuille fédérale sur les conventions qui ont été portées à sa connaissance.
 
@@ -874,7 +933,7 @@ L’obligation d’informer ne s’applique pas aux conventions:
 
 <sup>4</sup> Si aucun accord ne peut être trouvé, le Conseil fédéral et les cantons tiers peuvent déposer une réclamation devant l’Assemblée fédérale dans les six mois suivant la publication de l’information visée à l’al. 1.
 
-## Chapitre 4[^80] Concentration des procédures d’élaboration des décisions
+## Chapitre 4[^92] Concentration des procédures d’élaboration des décisions
 
 ###### Art. 62a Consultation
 
@@ -902,7 +961,7 @@ L’obligation d’informer ne s’applique pas aux conventions:
 
 <sup>2</sup> Si l’autorité unique ne peut respecter ce délai, elle en informe le requérant et lui en indique les raisons ainsi que le délai dans lequel la décision interviendra.
 
-## Chapitre 5[^81] Exonération fiscale et protection des biens de la Confédération
+## Chapitre 5[^93] Exonération fiscale et protection des biens de la Confédération
 
 ###### Art. 62d Exonération fiscale
 
@@ -914,21 +973,21 @@ La Confédération ainsi que ses établissements, entreprises et fondations non 
 
 <sup>2</sup> Les dispositions cantonales et communales régissant les obligations en matière d’assurance ne s’appliquent pas à la Confédération.
 
-## Chapitre 6[^82] Droit de domicile
+## Chapitre 6[^94] Droit de domicile
 
 ###### Art. 62f
 
 La Confédération exerce son droit de domicile dans les bâtiments qui lui appartiennent.
 
-## Chapitre 7[^83] Dispositions finales
+## Chapitre 7[^95] Dispositions finales
 
 ###### Art. 63 Abrogation de la loi fédérale sur l’organisation et la gestion du Conseil fédéral et de l’administration fédérale
 
-La loi fédérale du 19 septembre 1978 sur l’organisation et la gestion du Conseil fédéral et de l’administration fédérale[^84] est abrogée.
+La loi fédérale du 19 septembre 1978 sur l’organisation et la gestion du Conseil fédéral et de l’administration fédérale[^96] est abrogée.
 
-###### Art. 64[^85]
+###### Art. 64[^97]
 
-###### Art. 65[^86]
+###### Art. 65[^98]
 
 ###### Art. 66 Référendum et entrée en vigueur
 
@@ -936,18 +995,18 @@ La loi fédérale du 19 septembre 1978 sur l’organisation et la gestion du Con
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> octobre 1997[^87]
+Date de l’entrée en vigueur: 1<sup>er</sup> octobre 1997[^99]
 
 Annexe
 
 # Modification d’autres lois fédérales
 
-…[^88]
+…[^100]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010 (Protection des données lors de l’utilisation de l’infrastructure électronique), en vigueur depuis le 1er avr. 2012 (RO 2012 941; FF 2009 7693).
 [^3]: FF 1996 V 1
-[^4]: Introduit par le ch. II 3 de l’annexe à la LF du 13 déc. 2002 sur le Parlement, en vigueur depuis le 1er déc. 2003 (RO 2003 3543; FF 2001 3298 5181).
+[^4]: Introduit par l’annexe ch. II 3 de la LF du 13 déc. 2002 sur le Parlement, en vigueur depuis le 1er déc. 2003 (RO 2003 3543; FF 2001 3298 5181).
 [^5]: Nouvelle teneur selon le ch. I 2 de la LF du 21 juin 2019 sur les compétences en matière de conclusion, de modification et de dénonciation des traités internationaux, en vigueur depuis le 2 déc. 2019 (RO 2019 3119; FF 2018 3591 5405).
 [^6]: Nouvelle teneur selon le ch. I 2 de la LF du 21 juin 2019 sur les compétences en matière de conclusion, de modification et de dénonciation des traités internationaux, en vigueur depuis le 2 déc. 2019 (RO 2019 3119; FF 2018 3591 5405).
 [^7]: Introduit par le ch. I 2 de la LF du 21 juin 2019 sur les compétences en matière de conclusion, de modification et de dénonciation des traités internationaux, en vigueur depuis le 2 déc. 2019 (RO 2019 3119; FF 2018 3591 5405).
@@ -982,26 +1041,26 @@ Annexe
 [^36]: Introduite par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er janv. 2015 (RO 2013 4549; FF 2002 1979, 2010 7119).
 [^37]: Introduite par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er janv. 2015 (RO 2013 4549; FF 2002 1979, 2010 7119).
 [^38]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er janv. 2015 (RO 2013 4549; FF 2002 1979, 2010 7119).
-[^39]: Introduit par le ch. 3 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2000 (RO 2000 273; FF 1999 4471 5299).
+[^39]: Introduit par l’annexe ch. 3 de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2000 (RO 2000 273; FF 1999 4471 5299).
 [^40]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er janv. 2014 (RO 2013 4549; FF 2002 1979, 2010 7119).
 [^41]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er sept. 2000 (RO 2000 2095; FF 1997 III 1401, 1999 2324).
-[^42]: Introduit par le ch. 2 de l’annexe à la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
-[^43]: Abrogé par le ch. 2 de l’annexe à la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration fédérale), avec effet au 1er janv. 2016 (RO 2015 1583; FF 2014 741).
+[^42]: Introduit par l’annexe ch. 2 de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
+[^43]: Abrogé par l’annexe ch. 2 de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration fédérale), avec effet au 1er janv. 2016 (RO 2015 1583; FF 2014 741).
 [^44]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er janv. 2014 (RO 2013 4549; FF 2002 1979, 2010 7119).
 [^45]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er janv. 2014 (RO 2013 4549; FF 2002 1979, 2010 7119).
 [^46]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er janv. 2014 (RO 2013 4549; FF 2002 1979, 2010 7119).
 [^47]: Introduit par le ch. I 3 de la LF du 19 déc. 2003 sur le programme d’allégement budgétaire 2003, en vigueur depuis le 1er janv. 2005 (RO 2004 1633; FF 2003 5091).
 [^48]: RS 173.32
-[^49]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^50]: Introduit par le ch. II 3 de l’annexe à la LF du 13 déc. 2002 sur le Parlement (RO 2003 3543; FF 2001 3298 5181). Nouvelle teneur selon le ch. I 2 de la LF du 21 juin 2019 sur les compétences en matière de conclusion, de modification et de dénonciation des traités internationaux, en vigueur depuis le 2 déc. 2019 (RO 2019 3119; FF 2018 3591 5405).
+[^49]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^50]: Introduit par l’annexe ch. II 3 de la LF du 13 déc. 2002 sur le Parlement (RO 2003 3543; FF 2001 3298 5181). Nouvelle teneur selon le ch. I 2 de la LF du 21 juin 2019 sur les compétences en matière de conclusion, de modification et de dénonciation des traités internationaux, en vigueur depuis le 2 déc. 2019 (RO 2019 3119; FF 2018 3591 5405).
 [^51]: Nouvelle teneur selon le ch. II 5 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437; FF 2007 5789).
 [^52]: Nouvelle teneur selon le ch. I 1 de la LF du 17 mars 2017 sur le programme de stabilisation 2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
 [^53]: Introduit par le ch. I 1 de la LF du 17 mars 2017 sur le programme de stabilisation 2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
 [^54]: Introduit par le ch. I 1 de la LF du 17 mars 2017 sur le programme de stabilisation 2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
 [^55]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008 (Réorganisation des commissions extraparlementaires), en vigueur depuis le 1er janv. 2009 (RO 2008 5941; FF 2007 6273).
-[^56]: Introduit par le ch. 3 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2000 (RO 2000 273; FF 1999 4471 5299).
+[^56]: Introduit par l’annexe ch. 3 de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2000 (RO 2000 273; FF 1999 4471 5299).
 [^57]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er sept. 2000 (RO 2000 2095; FF 1997 III 1401, 1999 2324).
-[^58]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2000 (RO 2000 273; FF 1999 4471 5299).
+[^58]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2000 (RO 2000 273; FF 1999 4471 5299).
 [^59]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er sept. 2000 (RO 2000 2095; FF 1997 III 1401, 1999 2324).
 [^60]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008 (Réorganisation des commissions extraparlementaires), en vigueur depuis le 1er janv. 2009 (RO 2008 5941; FF 2007 6273).
 [^61]: Introduit par le ch. I de la LF du 20 mars 2008 (Réorganisation des commissions extraparlementaires), en vigueur depuis le 1er janv. 2009 (RO 2008 5941; FF 2007 6273).
@@ -1010,25 +1069,37 @@ Annexe
 [^64]: Introduite par le ch. I de la LF du 20 mars 2008 (Réorganisation des commissions extraparlementaires), en vigueur depuis le 1er janv. 2009 (RO 2008 5941; FF 2007 6273).
 [^65]: En vigueur depuis le 1er janv. 2010 (RO 2009 6135).
 [^66]: Anciennement chap. 3. Introduit par le ch. I de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891; FF 1999 8381).
-[^67]: Tit. introduit par le ch. I de la LF du 1er oct. 2010 (Protection des données lors de l’utilisation de l’infrastructure électronique), en vigueur depuis le 1er avr. 2012 (RO 2012 941; FF 2009 7693).
-[^68]: Anciennement art. 57a.
-[^69]: RS 235.1
-[^70]: Introduite par le ch. I de la LF du 1er oct. 2010 (Protection des données lors de l’utilisation de l’infrastructure électronique), en vigueur depuis le 1er avr. 2012 (RO 2012 941; FF 2009 7693)
+[^67]: Nouvelle teneur selon l’annexe 1 ch. II 13 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^68]: Tit. introduit par le ch. I de la LF du 1er oct. 2010 (Protection des données lors de l’utilisation de l’infrastructure électronique) (RO 2012 941; FF 2009 7693). Nouvelle teneur selon l’annexe 1 ch. II 13 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^69]: Anciennement art. 57a. Nouvelle teneur selon l’annexe 1 ch. II 13 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^70]: Introduit par l’annexe 1 ch. II 13 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
 [^71]: RS 235.1
-[^72]: Introduit par le ch. I 2 de la LF du 23 juin 2000 sur les titres et les décorations octroyés par des autorités étrangères, en vigueur depuis le 1er fév. 2001 (RO 2001 114; FF 1999 7145).
-[^73]: Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 18 juin 2004 sur le partenariat, en vigueur le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^74]: Introduit par le ch. II 3 de l’annexe à la LF du 13 déc. 2002 sur le Parlement (RO 2003 3543; FF 2001 3298 5181). Abrogé par le ch. 2 de l’annexe à la LF du 17 juin 2011 (Examen des requêtes visant à lever l’immunité), avec effet au 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
-[^75]: Anciennement avant l’art. 62. Nouvelle teneur selon le ch. I de la LF du 7 oct. 2005, en vigueur depuis le 1er juin 2006 (RO 2006 1265; FF 2004 6663).
-[^76]: Anciennement art. 62, puis art. 61a. Nouvelle teneur selon le ch. I de la LF du 7 oct. 2005, en vigueur depuis le 1er juin 2006 (RO 2006 1265; FF 2004 6663).
-[^77]: Introduit par le ch. I de la LF du 7 oct. 2005, en vigueur depuis le 1er juin 2006 (RO 2006 1265; FF 2004 6663).
-[^78]: Introduit par le ch. I de la LF du 7 oct. 2005, en vigueur depuis le 1er juin 2006 (RO 2006 1265; FF 2004 6663).
-[^79]: Introduit par le ch. I de la LF du 8 oct. 1999 (RO 2000 289; FF 1999 7145). Nouvelle teneur selon le ch. I de la LF du 7 oct. 2005, en vigueur depuis le 1er juin 2006 (RO 2006 1265; FF 2004 6663).
-[^80]: Anciennement chap. 2bis. Introduit par le ch. I 1 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^81]: Anciennement chap. 2ter. Introduit par le ch. II 3 de l’annexe à la LF du 13 déc. 2002 sur le Parlement, en vigueur depuis le 1er déc. 2003 (RO 2003 3543; FF 2001 3298 5181).
-[^82]: Anciennement chap. 2quater. Introduit par le ch. II 3 de l’annexe à la LF du 13 déc. 2002 sur le Parlement, en vigueur depuis le 1er déc. 2003 (RO 2003 3543; FF 2001 3298 5181).
-[^83]: Anciennement chap. 3.
-[^84]: [RO 1979 114, 1983 170 931 art. 59 ch. 2, 1985 699, 1987 226 ch. II 2 808, 1989 2116, 1990 3 art. 1 1530 ch. II 1 1587 art. 1, 1991 362, 1992 2 art. 1 288 annexe ch. 2 510 581 annexe ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1 5050 annexe ch. 1, 1996 546 annexe ch. 1 1486 1498 annexe ch. 1]
-[^85]: Abrogé par le ch. I de la LF du 22 mars 2002 sur l’adaptation de disp. du droit fédéral en matière d’organisation, avec effet au 1er fév. 2003 (RO 2003 187; FF 2001 3657).
-[^86]: Abrogé par l’art. 65 ch. 2 de la loi du 7 oct. 2005 sur les finances, avec effet au 1er mai 2006 (RO 2006 1275; FF 2005 5).
-[^87]: ACF du 3 sept. 1997
-[^88]: Les mod. peuvent être consultées au RO 1997 2022.
+[^72]: Introduit par l’annexe 1 ch. II 13 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^73]: Introduite par le ch. I de la LF du 1er oct. 2010 (Protection des données lors de l’utilisation de l’infrastructure électronique), en vigueur depuis le 1er avr. 2012 (RO 2012 941; FF 2009 7693)
+[^74]: Nouvelle teneur selon l’annexe 1 ch. II 13 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^75]: Nouvelle teneur selon l’annexe 1 ch. II 13 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^76]: Nouvelle teneur selon l’annexe 1 ch. II 13 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^77]: RS 235.1
+[^78]: Nouvelle teneur selon l’annexe 1 ch. II 13 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^79]: Nouvelle teneur selon l’annexe 1 ch. II 13 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^80]: Nouvelle teneur selon l’annexe 1 ch. II 13 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^81]: Nouvelle teneur selon l’annexe 1 ch. II 13 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^82]: Introduite par l’annexe 1 ch. II 13 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^83]: RS 152.3
+[^84]: Introduit par le ch. I 2 de la LF du 23 juin 2000 sur les titres et les décorations octroyés par des autorités étrangères, en vigueur depuis le 1er fév. 2001 (RO 2001 114; FF 1999 7145).
+[^85]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 18 juin 2004 sur le partenariat, en vigueur le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^86]: Introduit par l’annexe ch. II 3 de la LF du 13 déc. 2002 sur le Parlement (RO 2003 3543; FF 2001 3298 5181). Abrogé par l’annexe ch. 2 de la LF du 17 juin 2011 (Examen des requêtes visant à lever l’immunité), avec effet au 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
+[^87]: Anciennement avant l’art. 62. Nouvelle teneur selon le ch. I de la LF du 7 oct. 2005, en vigueur depuis le 1er juin 2006 (RO 2006 1265; FF 2004 6663).
+[^88]: Anciennement art. 62, puis art. 61a. Nouvelle teneur selon le ch. I de la LF du 7 oct. 2005, en vigueur depuis le 1er juin 2006 (RO 2006 1265; FF 2004 6663).
+[^89]: Introduit par le ch. I de la LF du 7 oct. 2005, en vigueur depuis le 1er juin 2006 (RO 2006 1265; FF 2004 6663).
+[^90]: Introduit par le ch. I de la LF du 7 oct. 2005, en vigueur depuis le 1er juin 2006 (RO 2006 1265; FF 2004 6663).
+[^91]: Introduit par le ch. I de la LF du 8 oct. 1999 (RO 2000 289; FF 1999 7145). Nouvelle teneur selon le ch. I de la LF du 7 oct. 2005, en vigueur depuis le 1er juin 2006 (RO 2006 1265; FF 2004 6663).
+[^92]: Anciennement chap. 2bis. Introduit par le ch. I 1 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^93]: Anciennement chap. 2ter. Introduit par l’annexe ch. II 3 de la LF du 13 déc. 2002 sur le Parlement, en vigueur depuis le 1er déc. 2003 (RO 2003 3543; FF 2001 3298 5181).
+[^94]: Anciennement chap. 2quater. Introduit par l’annexe ch. II 3 de la LF du 13 déc. 2002 sur le Parlement, en vigueur depuis le 1er déc. 2003 (RO 2003 3543; FF 2001 3298 5181).
+[^95]: Anciennement chap. 3.
+[^96]: [RO 1979 114, 1983 170 931 art. 59 ch. 2, 1985 699, 1987 226 ch. II 2 808, 1989 2116, 1990 3 art. 1 1530 ch. II 1 1587 art. 1, 1991 362, 1992 2 art. 1 288 annexe ch. 2 510 581 annexe ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1 5050 annexe ch. 1, 1996 546 annexe ch. 1 1486 1498 annexe ch. 1]
+[^97]: Abrogé par le ch. I de la LF du 22 mars 2002 sur l’adaptation de disp. du droit fédéral en matière d’organisation, avec effet au 1er fév. 2003 (RO 2003 187; FF 2001 3657).
+[^98]: Abrogé par l’art. 65 ch. 2 de la loi du 7 oct. 2005 sur les finances, avec effet au 1er mai 2006 (RO 2006 1275; FF 2005 5).
+[^99]: ACF du 3 sept. 1997
+[^100]: Les mod. peuvent être consultées au RO 1997 2022.
