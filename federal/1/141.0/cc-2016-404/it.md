@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/404"
 title: "Legge federale del 20 giugno 2014 sulla cittadinanza svizzera (Legge sulla cittadinanza, LCit)"
 short: "LCit"
 lang: "it"
-version: "2019-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/404/20190709/it/xml/fedlex-data-admin-ch-eli-cc-2016-404-20190709-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/404/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2016-404-20230901-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>sulla cittadinanza svizzera
 
 (Legge sulla cittadinanza, LCit)
 
-del 20 giugno 2014 (Stato 9 luglio 2019)
+del 20 giugno 2014 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -261,7 +261,7 @@ Il figlio di genitori stranieri può, su domanda, ottenere la naturalizzazione a
 
 - a. almeno uno dei nonni è nato in Svizzera o si può rendere verosimile che ha acquisito un diritto di dimora in Svizzera;
 - b. almeno uno dei genitori ha acquisito un permesso di domicilio, ha soggiornato in Svizzera per almeno dieci anni e ha frequentato la scuola dell’obbligo in Svizzera per almeno cinque anni;
-  - c. è nato in Svizzera;
+- c. è nato in Svizzera;
 - d. è titolare di un permesso di domicilio e ha frequentato la scuola dell’obbligo in Svizzera per almeno cinque anni.
 
 <sup>2</sup> La domanda deve essere presentata prima del compimento del venticinquesimo anno d’età.
@@ -435,9 +435,9 @@ La SEM può, con il consenso dell’autorità del Cantone d’origine, revocare 
 
 # Titolo quarto: Trattamento di dati personali e assistenza amministrativa
 
-###### Art. 44 Trattamento dei dati
+###### Art. 44[^5] Trattamento dei dati
 
-Per adempiere i suoi compiti conformemente alla presente legge, la SEM può trattare dati personali, compresi profili della personalità e dati degni di particolare protezione relativi alle opinioni religiose, alle attività politiche, alla salute, a misure di assistenza sociale e a perseguimenti e sanzioni amministrativi e penali. A tale scopo gestisce un sistema d’informazione elettronico in virtù della legge federale del 20 giugno 2003[^5] sul sistema d’informazione per il settore degli stranieri e dell’asilo.
+Per adempiere i suoi compiti conformemente alla presente legge, la SEM può trattare dati personali, compresi i dati che permettono di stabilire se sono adempiute le condizioni d’idoneità del richiedente, e dati personali degni di particolare protezione relativi alle opinioni religiose, alle attività politiche, alla salute, a misure di assistenza sociale e a perseguimenti e sanzioni amministrativi e penali. A tale scopo gestisce un sistema d’informazione elettronico in virtù della legge federale del 20 giugno 2003[^6] sul sistema d’informazione per il settore degli stranieri e dell’asilo.
 
 ###### Art. 45 Assistenza amministrativa
 
@@ -497,9 +497,9 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>5</sup> Le condizioni di cui all’articolo 20 si applicano per analogia.
 
-###### Art. 51a[^6] Disposizione transitoria della modifica del 30 settembre 2016
+###### Art. 51a[^7] Disposizione transitoria della modifica del 30 settembre 2016
 
-Gli stranieri della terza generazione che, al momento dell’entrata in vigore della modifica del 30 settembre 2016 della presente legge, hanno almeno 25 anni ma non ancora 35 anni e adempiono le condizioni di cui all’articolo 24*a* capoverso 1, possono presentare una domanda di naturalizzazione agevolata entro cinque anni dall’entrata in vigore della presente legge.[^7]
+Gli stranieri della terza generazione che, al momento dell’entrata in vigore della modifica del 30 settembre 2016 della presente legge, hanno almeno 25 anni ma non ancora 35 anni e adempiono le condizioni di cui all’articolo 24*a* capoverso 1, possono presentare una domanda di naturalizzazione agevolata entro cinque anni dall’entrata in vigore della presente legge.[^8]
 
 ## Capitolo 3: Referendum ed entrata in vigore
 
@@ -509,7 +509,7 @@ Gli stranieri della terza generazione che, al momento dell’entrata in vigore d
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2018[^8]
+Data dell’entrata in vigore: 1° gennaio 2018[^9]
 
 Allegato
 
@@ -519,21 +519,22 @@ Allegato
 
 I
 
-La legge del 29 settembre 1952[^9] sulla cittadinanza è abrogata.
+La legge del 29 settembre 1952[^10] sulla cittadinanza è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^10]
+...[^11]
 
 [^1]: RS 101
 [^2]: FF 2011 2567
 [^3]: Introdotto dal n. I della LF del 30 set. 2016 (Naturalizzazione agevolata degli stranieri della terza generazione), in vigore dal 15 feb. 2018 (RU 2018 531; FF 2015 717 1201).
 [^4]: RS 210
-[^5]: RS 142.51
-[^6]: Introdotto dal n. I della LF del 30 set. 2016 (Naturalizzazione agevolata degli stranieri della terza generazione), in vigore dal 15 feb. 2018 (RU 2018 531; FF 2015 717 1201).
-[^7]: Correzione della CdR dell’AF del 21 giu. 2019, pubblicata il 9 lug. 2019 (RU 2019 2103).
-[^8]: DCF del 17 giu. 2016.
-[^9]: [RU 1952 1115, 1972 2873 n. II 2, 1977 237 n. II 2, 1985 420, 1991 1034, 2000 1891 n. IV 1, 2003 187 all. n. II 1, 2005 5233 5685 all. n. 1, 2006 2197 all. n. 2, 2008 3437 n. II 2 5911, 2011 347 725 all. n. 1, 2012 2569 n. II 1]
-[^10]: Le mod. possono essere consultate alla RU 2016 2561.
+[^5]: Nuovo testo giusta l’all. 1 n. II 3 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^6]: RS 142.51
+[^7]: Introdotto dal n. I della LF del 30 set. 2016 (Naturalizzazione agevolata degli stranieri della terza generazione), in vigore dal 15 feb. 2018 (RU 2018 531; FF 2015 717 1201).
+[^8]: Correzione della CdR dell’AF del 21 giu. 2019, pubblicata il 9 lug. 2019 (RU 2019 2103).
+[^9]: DCF del 17 giu. 2016.
+[^10]: [RU 1952 1115; 1972 2873 n. II 2; 1977 237 n. II 2; 1985 420; 1991 1034; 2000 1891 n. IV 1; 2003 187 all. n. II 1; 2005 5233, 5685 all. n. 1; 2006 2197 all. n. 2; 2008 3437 n. II 2, 5911; 2011 347, 725 all. n. 1; 2012 2569 n. II 1]
+[^11]: Le mod. possono essere consultate alla RU 2016 2561.

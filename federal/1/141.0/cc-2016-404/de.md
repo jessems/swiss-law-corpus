@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/404"
 title: "Bundesgesetz vom 20. Juni 2014 über das Schweizer Bürgerrecht (Bürgerrechtsgesetz, BüG)"
 short: "BüG"
 lang: "de"
-version: "2019-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/404/20190709/de/xml/fedlex-data-admin-ch-eli-cc-2016-404-20190709-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/404/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2016-404-20230901-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Bundesgesetz<br>über das Schweizer Bürgerrecht
 
 (Bürgerrechtsgesetz, BüG)
 
-vom 20. Juni 2014 (Stand am 9. Juli 2019)
+vom 20. Juni 2014 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf Artikel 38 der Bundesverfassung[^1],<br>nach Einsicht in die Botschaft des Bundesrates vom 4. März 2011[^2],
+gestützt auf Artikel 38 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 4. März 2011[^2],
 
 beschliesst:
 
@@ -435,9 +435,9 @@ Das SEM kann mit Zustimmung der Behörde des Heimatkantons einer Doppelbürgerin
 
 # 4. Titel: Bearbeitung von Personendaten und Amtshilfe
 
-###### Art. 44 Datenbearbeitung
+###### Art. 44[^6] Datenbearbeitung
 
-Das SEM kann zur Erfüllung seiner Aufgaben nach diesem Gesetz Personendaten bearbeiten, einschliesslich der Persönlichkeitsprofile und der besonders schützenswerten Daten über die religiösen Ansichten, die politischen Tätigkeiten, die Gesundheit, über Massnahmen der sozialen Hilfe und über administrative oder strafrechtliche Verfolgungen und Sanktionen. Dazu betreibt es ein elektronisches Informationssystem gestützt auf das Bundesgesetz vom 20. Juni 2003[^6] über das Informationssystem für den Ausländer- und den Asylbereich.
+Das SEM kann zur Erfüllung seiner Aufgaben nach diesem Gesetz Personendaten bearbeiten, einschliesslich der Daten, welche die Beurteilung der Eignungsvoraussetzungen der Bewerberin oder des Bewerbers erlauben, und der besonders schützenswerten Daten über die religiösen Ansichten, die politischen Tätigkeiten, die Gesundheit, über Massnahmen der sozialen Hilfe und über verwaltungs- oder strafrechtliche Verfolgungen und Sanktionen. Dazu betreibt es ein elektronisches Informationssystem gestützt auf das Bundesgesetz vom 20. Juni 2003[^7] über das Informationssystem für den Ausländer- und den Asylbereich.
 
 ###### Art. 45 Amtshilfe
 
@@ -497,9 +497,9 @@ Die Aufhebung und Änderung anderer Erlasse werden im Anhang geregelt.
 
 <sup>5</sup> Die Voraussetzungen von Artikel 20 gelten sinngemäss.
 
-###### Art. 51a[^7] Übergangsbestimmung zur Änderung vom 30. September 2016
+###### Art. 51a[^8] Übergangsbestimmung zur Änderung vom 30. September 2016
 
-Personen der dritten Ausländergeneration, die bei Inkrafttreten der Änderung vom 30. September 2016 dieses Gesetzes das 26. Altersjahr erreicht und das 35. Altersjahr noch nicht vollendet haben sowie die Voraussetzungen von Artikel 24*a* Absatz 1 erfüllen, können nach dem Inkrafttreten während fünf Jahren ein Gesuch um erleichterte Einbürgerung stellen.[^8]
+Personen der dritten Ausländergeneration, die bei Inkrafttreten der Änderung vom 30. September 2016 dieses Gesetzes das 26. Altersjahr erreicht und das 35. Altersjahr noch nicht vollendet haben sowie die Voraussetzungen von Artikel 24*a* Absatz 1 erfüllen, können nach dem Inkrafttreten während fünf Jahren ein Gesuch um erleichterte Einbürgerung stellen.[^9]
 
 ## 3. Kapitel: Referendum und Inkrafttreten
 
@@ -509,7 +509,7 @@ Personen der dritten Ausländergeneration, die bei Inkrafttreten der Änderung v
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten: 1. Januar 2018[^9]
+Inkrafttreten: 1. Januar 2018[^10]
 
 Anhang
 
@@ -519,22 +519,23 @@ Anhang
 
 I
 
-Das Bürgerrechtsgesetz vom 29. September 1952[^10] wird aufgehoben.
+Das Bürgerrechtsgesetz vom 29. September 1952[^11] wird aufgehoben.
 
 II
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^11]
+…[^12]
 
 [^1]: SR 101
 [^2]: BBl 2011 2825
 [^3]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
 [^4]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016 (Erleichterte Einbürgerung von Personen der dritten Ausländergeneration), in Kraft seit 15. Febr. 2018 (AS 2018 531; BBl 2015 769 1327).
 [^5]: SR 210
-[^6]: SR 142.51
-[^7]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016 (Erleichterte Einbürgerung von Personen der dritten Ausländergeneration), in Kraft seit 15. Febr. 2018 (AS 2018 531; BBl 2015 769 1327).
-[^8]: Berichtigung der Redaktionskommission der BVers vom 21. Juni 2019, veröffentlicht am 9. Juli 2019, betrifft nur den französischen und italienischen Text (AS 2019 2103).
-[^9]: BRB vom 17. Juni 2016
-[^10]: [AS 1952 1087, 1972 2819 Ziff. II 2, 1977 237 Ziff. II 2, 1985 420, 1991 1034, 2000 1891 Ziff. IV 1, 2003 187 Anhang Ziff. II 1, 2005 5233 5685 Anhang Ziff. 1, 2006 2197 Anhang Ziff. 2, 2008 3437 Ziff. II 2 5911, 2011 347 725 Anhang Ziff. 1, 2012 2569 Ziff. II 1]
-[^11]: Die Änderungen können unter AS 2016 2561 konsultiert werden.
+[^6]: Fassung gemäss Anhang 1 Ziff. II 3 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^7]: SR 142.51
+[^8]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016 (Erleichterte Einbürgerung von Personen der dritten Ausländergeneration), in Kraft seit 15. Febr. 2018 (AS 2018 531; BBl 2015 769 1327).
+[^9]: Berichtigung der Redaktionskommission der BVers vom 21. Juni 2019, veröffentlicht am 9. Juli 2019, betrifft nur den französischen und italienischen Text (AS 2019 2103).
+[^10]: BRB vom 17. Juni 2016
+[^11]: [AS 1952 1087; 1972 2819 Ziff. II 2; 1977 237 Ziff. II 2; 1985 420; 1991 1034; 2000 1891 Ziff. IV 1; 2003 187 Anhang Ziff. II 1; 2005 5233, 5685 Anhang Ziff. 1; 2006 2197 Anhang Ziff. 2; 2008 3437 Ziff. II 2, 5911; 2011 347, 725 Anhang Ziff. 1; 2012 2569 Ziff. II 1]
+[^12]: Die Änderungen können unter AS 2016 2561 konsultiert werden.

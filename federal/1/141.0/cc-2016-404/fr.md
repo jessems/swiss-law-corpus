@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/404"
 title: "Loi du 20 juin 2014 sur la nationalité suisse (LN)"
 short: "LN"
 lang: "fr"
-version: "2019-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/404/20190709/fr/xml/fedlex-data-admin-ch-eli-cc-2016-404-20190709-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/404/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2016-404-20230901-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur la nationalité suisse
 
 (LN)
 
-du 20 juin 2014 (Etat le 9 juillet 2019)
+du 20 juin 2014 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -148,7 +148,7 @@ Une intégration réussie se manifeste en particulier par:
 
 <sup>1</sup> Le canton désigne l’autorité à laquelle la demande de naturalisation doit être adressée.
 
-<sup>2</sup> Lorsque le canton et, si le droit cantonal le prévoit, la commune peuvent rendre un préavis favorable quant à l’octroi du droit de cité, ils transmettent la demande de naturalisation au terme de l’examen cantonal au Secrétariat d’Etat aux migrations (SEM).
+<sup>2</sup> Lorsque le canton et, si le droit cantonal le prévoit, la commune peuvent rendre un préavis favorable quant à l’octroi du droit de cité, ils transmettent la demande de naturalisation au terme de l’examen cantonal au Secrétariat d’État aux migrations (SEM).
 
 <sup>3</sup> Si les conditions formelles et matérielles sont remplies, le SEM accorde l’autorisation fédérale de naturalisation et la transmet à l’autorité cantonale, qui rend la décision de naturalisation.
 
@@ -253,7 +253,7 @@ Une personne de nationalité étrangère peut également déposer une demande de
 
 <sup>2</sup> L’enfant naturalisé acquiert le droit de cité du parent suisse.
 
-###### Art. 24a[^3] Etrangers de la troisième génération
+###### Art. 24a[^3] Étrangers de la troisième génération
 
 <sup>1</sup>
 
@@ -344,7 +344,7 @@ Est pris en compte lors du calcul de la durée du séjour en Suisse tout séjour
 
 <sup>3</sup> Le Conseil fédéral règle la procédure. Il peut émettre des directives uniformes pour l’établissement des rapports d’enquête et prévoir des délais d’ordre relatifs aux enquêtes prévues à l’al. 2.
 
-###### Art. 35 Emoluments
+###### Art. 35 Émoluments
 
 <sup>1</sup> Les autorités fédérales, cantonales et communales peuvent percevoir des émoluments pour les procédures de naturalisation, de réintégration ou d’annulation de la naturalisation ou de la réintégration.
 
@@ -407,7 +407,7 @@ Les enfants mineurs sont compris dans la libération aux conditions suivantes:
 
 <sup>4</sup> Si le lieu de résidence de la personne libérée est inconnu, la libération peut être publiée dans la Feuille fédérale. Cette publication a les mêmes effets que la notification de l’acte.
 
-###### Art. 40 Emoluments
+###### Art. 40 Émoluments
 
 Les cantons peuvent percevoir un émolument couvrant les frais d’examen d’une demande de libération.
 
@@ -435,9 +435,9 @@ Le SEM peut, avec l’assentiment de l’autorité du canton d’origine, retire
 
 # Titre 4 Traitement de données personnelles et assistance administrative
 
-###### Art. 44 Traitement des données
+###### Art. 44[^5] Traitement des données
 
-Pour accomplir les tâches qui lui incombent de par la présente loi, le SEM peut traiter des données personnelles, y compris des profils de la personnalité et des données sensibles sur les opinions religieuses, les activités politiques, la santé, les mesures d’aide sociale et les poursuites ou sanctions pénales et administratives. Pour ce faire, il exploite un système d’information électronique conformément à la loi fédérale du 20 juin 2003 sur le système d’information commun aux domaines des étrangers et de l’asile[^5].
+Pour accomplir les tâches qui lui incombent de par la présente loi, le SEM peut traiter des données personnelles, y compris des données personnelles permettant d’évaluer les conditions d’aptitude du requérant ainsi que des données sensibles sur les opinions religieuses, les activités politiques, la santé, les mesures d’aide sociale et les poursuites ou sanctions pénales et administratives. Pour ce faire, il exploite un système d’information électronique conformément à la loi fédérale du 20 juin 2003 sur le système d’information commun aux domaines des étrangers et de l’asile[^6].
 
 ###### Art. 45 Assistance administrative
 
@@ -497,9 +497,9 @@ L’abrogation et la modification d’autres actes sont réglées dans l’annex
 
 <sup>5</sup> Les conditions prévues à l’art. 20 sont applicables par analogie.
 
-###### Art. 51a[^6] Disposition transitoire relative à la modification du 30 septembre 2016
+###### Art. 51a[^7] Disposition transitoire relative à la modification du 30 septembre 2016
 
-Les étrangers de la troisième génération qui, au moment de l’entrée en vigueur de la modification du 30 septembre 2016 de la présente loi, ont au moins 25 ans mais pas encore 35 ans et remplissent les conditions fixées à l’art. 24*a*, disposent de cinq ans après l’entrée en vigueur pour déposer une demande de naturalisation facilitée.[^7]
+Les étrangers de la troisième génération qui, au moment de l’entrée en vigueur de la modification du 30 septembre 2016 de la présente loi, ont au moins 25 ans mais pas encore 35 ans et remplissent les conditions fixées à l’art. 24*a*, disposent de cinq ans après l’entrée en vigueur pour déposer une demande de naturalisation facilitée.[^8]
 
 ## Chapitre 3 Référendum et entrée en vigueur
 
@@ -509,7 +509,7 @@ Les étrangers de la troisième génération qui, au moment de l’entrée en vi
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2018[^8]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2018[^9]
 
 Annexe
 
@@ -519,21 +519,22 @@ Annexe
 
 I
 
-La loi du 29 septembre 1952 sur la nationalité[^9] est abrogée.
+La loi du 29 septembre 1952 sur la nationalité[^10] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^10]
+…[^11]
 
 [^1]: RS 101
 [^2]: FF 2011 2639
 [^3]: Introduit par le ch. I de la L du 30 sept. 2016 (Naturalisation facilitée des étrangers de la troisième génération), en vigueur depuis le 15 fév. 2018 (RO 2018 531; FF 2015 739 1253).
 [^4]: RS 210
-[^5]: RS 142.51
-[^6]: Introduit par le ch. I de la L du 30 sept. 2016 (Naturalisation facilitée des étrangers de la troisième génération), en vigueur depuis le 15 fév. 2018 (RO 2018 531; FF 2015 739 1253).
-[^7]: Erratum de la CdR de l’Ass. féd. du 21 juin 2019, publié le 9 juil. 2019 (RO 2019 2103).
-[^8]: ACF du 17 juin 2016
-[^9]: [RO 1952 1115, 1972 2873 ch. II 2, 1977 237 ch. II 2, 1985 420, 1991 1034, 2000 1891 ch. IV 1, 2003 187 annexe ch. II 1, 2005 5233 5685 annexe ch. 1, 2006 2197 annexe ch. 2, 2008 3437 ch. II 2 5911, 2011 347 725 annexe ch. 1, 2012 2569 ch. II 1]
-[^10]: Les mod. peuvent être consultées au RO 2016 2561.
+[^5]: Nouvelle teneur selon l’annexe 1 ch. II 3 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^6]: RS 142.51
+[^7]: Introduit par le ch. I de la L du 30 sept. 2016 (Naturalisation facilitée des étrangers de la troisième génération), en vigueur depuis le 15 fév. 2018 (RO 2018 531; FF 2015 739 1253).
+[^8]: Erratum de la CdR de l’Ass. féd. du 21 juin 2019, publié le 9 juil. 2019 (RO 2019 2103).
+[^9]: ACF du 17 juin 2016
+[^10]: [RO 1952 1115; 1972 2873 ch. II 2; 1977 237 ch. II 2; 1985 420; 1991 1034; 2000 1891 ch. IV 1; 2003 187 annexe ch. II 1; 2005 5233, 5685 annexe ch. 1; 2006 2197 annexe ch. 2; 2008 3437 ch. II 2, 5911; 2011 347, 725 annexe ch. 1, 2012 2569 ch. II 1]
+[^11]: Les mod. peuvent être consultées au RO 2016 2561.
