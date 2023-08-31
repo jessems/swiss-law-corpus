@@ -4,8 +4,8 @@ sr: "235.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/747"
 title: "Verordnung vom 25. September 2020 über das Informationssystem Plato (Plato-Verordnung)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/747/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2020-747-20220101-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/747/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2020-747-20230901-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Verordnung<br>über das Informationssystem Plato
 
 (Plato-Verordnung)
 
-vom 25. September 2020 (Stand am 1. Januar 2022)
+vom 25. September 2020 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 29 des Bundesgesetzes vom 18. Dezember 2020[^1] über die Bearbeitung von Personendaten durch das Eidgenössischen Departement für auswärtige Angelegenheiten[^2] <br>und auf Artikel 57*h* Absatz 3 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^3],
+gestützt auf Artikel 29 des Bundesgesetzes vom 18. Dezember 2020[^1] über die Bearbeitung von Personendaten durch das Eidgenössischen Departement für auswärtige Angelegenheiten <br>und auf Artikel 57*h*<sup>ter</sup> des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^2] (RVOG),[^3]
 
 verordnet:
 
@@ -118,7 +118,7 @@ Die AMS und der Direktionsbereich HH/SKH erlassen ein Bearbeitungsreglement. Die
 
 <sup>1</sup> Die Zugriffe auf das Plato und die Bearbeitungen werden laufend protokolliert.
 
-<sup>2</sup> Die Protokolle werden ein Jahr aufbewahrt.
+<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^6]
 
 # 5. Abschnitt: Inkrafttreten
 
@@ -154,7 +154,7 @@ Anhang
 - 18. Korrespondenzsprache
 - 19. Sprachkenntnisse
 - 20. Sprachdiplome und -zertifikate
-- 21. AHV-Nummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^6] über die Alters- und Hinterlassenenversicherung
+- 21. AHV-Nummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^7] über die Alters- und Hinterlassenenversicherung
 - 22. Personalnummer
 - 23. Angaben zu Schriften (Datum und Ort des Depots)
 - 24. Beruf und Ausbildung
@@ -261,8 +261,9 @@ Anhang
 - 28. Entschädigungen und Zulagen
 
 [^1]: SR 235.2
-[^2]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Dez. 2021 angepasst.
-[^3]: SR 172.010
+[^2]: SR 172.010
+[^3]: Fassung gemäss Anhang 2 Ziff. II 34 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^4]: SR 193.9
 [^5]: SR 172.211.31
-[^6]: SR 831.10
+[^6]: Fassung gemäss Anhang 2 Ziff. II 34 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^7]: SR 831.10
