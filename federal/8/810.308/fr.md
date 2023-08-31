@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/644"
 title: "Ordonnance d'organisation du 20 septembre 2013 concernant la loi relative à la recherche sur l'être humain (Ordonnance d'organisation concernant la LRH, Org LRH)"
 short: "Org LRH"
 lang: "fr"
-version: "2022-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/644/20220526/fr/xml/fedlex-data-admin-ch-eli-cc-2013-644-20220526-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/644/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2013-644-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance d’organisation<br>concernant la loi relative à la recherche sur l�
 
 (Ordonnance d’organisation concernant la LRH, Org LRH)
 
-du 20 septembre 2013 (Etat le 26 mai 2022)
+du 20 septembre 2013 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -179,34 +179,35 @@ Avant que l’autorité d’exécution ne communique des données personnelles a
 
 Les obligations visées à l’al. 1 ne s’appliquent pas quand:
 
-- a. la personne concernée a déjà été suffisamment informée;
-- b. la communication de données est évidente du fait des circonstances dans le cas d’espèce;
+- a.[^9] la personne concernée dispose déjà des informations correspondantes;
+- b.[^10] …
 - c. il existe un risque imminent que des droits ou d’autres intérêts importants de tiers soient menacés ou que l’exécution de tâches légales soit entravée, ou quand
 - d. la personne concernée est introuvable.
 
 <sup>3</sup> Si les données doivent être publiées en application de l’art. 59, al. 3, LRH, toutes les indications qui, combinées, permettent de rétablir l’identité de la personne sans efforts disproportionnés doivent être rendues méconnaissables ou être détruites. Il s’agit notamment du nom, de l’adresse, de la date de naissance et des numéros d’identification caractéristiques.
 
-###### Art. 12 Échange de données avec des autorités et des institutions étrangères
+###### Art. 12[^11] Échange de données avec des autorités et des institutions étrangères
 
 <sup>1</sup>
 
-Sont autorisés à échanger des données confidentielles avec des autorités et des institutions étrangères ou des organisations internationales:
+Sont autorisés à échanger des données confidentielles avec des autorités et des institutions étrangères ou des organismes internationaux:
 
 - a. la commission d’éthique compétente;
 - b. l’autorité cantonale de surveillance;
 - c. l’Institut suisse des produits thérapeutiques, et
 - d. l’OFSP.
 
-<sup>2</sup> Les données personnelles qui contiennent des données confidentielles peuvent être transmises à des autorités et des institutions étrangères ainsi qu’à des organisations internationales seulement si la personnalité de la personne concernée n’est pas gravement menacée, notamment en raison de l’absence de législation assurant un niveau de protection adéquat.
+<sup>2</sup> Des données personnelles peuvent être communiquées à l’étranger, si le Conseil fédéral a constaté, conformément à l’art. 16, al. 1, de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^12], que l’État concerné ou que l’organisme international dispose d’une législation assurant un niveau de protection adéquat. En l’absence d’une évaluation du Conseil fédéral, des données personnelles peuvent être communiquées à l’étranger moyennant des garanties suffisantes, notamment contractuelles, permettant d’assurer un niveau de protection approprié.
 
 <sup>3</sup>
 
-En l’absence de législation assurant un niveau de protection adéquat, les données personnelles peuvent être transmises à l’étranger seulement lorsque:
+En dérogation à l’art. 16, al. 1 et 2, LPD, les données personnelles peuvent être transmises à l’étranger uniquement dans les cas suivants:
 
-- a. la communication est nécessaire pour protéger la vie ou l’intégrité corporelle de la personne concernée;
+- a. la communication est nécessaire pour protéger la vie ou l’intégrité corporelle de la personne concernée et il n’est pas possible d’obtenir le consentement de la personne concernée dans un délai raisonnable;
 - b. la communication est indispensable pour écarter un danger imminent pour la santé publique;
-- c. des garanties suffisantes, notamment contractuelles, permettent d’assurer un niveau de protection adéquat à l’étranger, ou que
-- d. la personne concernée a donné en l’espèce son consentement.
+- c. la personne concernée a expressément donné son consentement dans le cas d’espèce.
+
+<sup>4</sup> Lorsque des données personnelles sont communiquées à l’étranger, l’autorité d’exécution communique également à la personne concernée le nom de l’État en question et, le cas échéant les garanties prévues à l’art. 16, al. 2, LPD ou l’application d’une des exceptions prévues à l’art. 17 LPD.
 
 # Chapitre 4 Entrée en vigueur
 
@@ -222,3 +223,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2014.
 [^6]: RS 810.301
 [^7]: Nouvelle teneur selon l’annexe 2 ch. 3 de l’O du 1er juil. 2020 sur les essais cliniques de dispositifs médicaux, en vigueur depuis le 26 mai 2021 (RO 2020 3033).
 [^8]: RS 810.305
+[^9]: Nouvelle teneur selon l’annexe 2 ch. II 96 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^10]: Abrogée par l’annexe 2 ch. II 94 de l’O du 31 août 2022 sur la protection des données, avec effet au 1er sept. 2023 (RO 2022 568).
+[^11]: Nouvelle teneur selon l’annexe 2 ch. II 96 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^12]: RS 235.1
