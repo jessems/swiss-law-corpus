@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.03"
 title: "LOI sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/209754/fr"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/255090/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24295"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2021 jusqu'au 31.07.2025 (Actuelle)
-Document généré le : 16.10.2021
+Entrée en vigueur dès le 01.09.2023 jusqu'au 31.12.2028 (Actuelle)
+Document généré le : 15.08.2025
 
 LOI
 850.03
@@ -331,7 +331,7 @@ utiliser systématiquement le numéro d'assuré au sens de l'article 50e de la l
 
 Art. 12
 
-Traitement des données 2, 4
+Traitement des données 2, 4, 5
 
 1 Les autorités chargées du traitement des demandes et de l'attribution des prestations énumérées à
 
@@ -339,25 +339,51 @@ l'article 2 échangent, par l'intermédiaire de la base centralisée des donnée
 l'article 11. A cette fin, elles communiquent ces données à la base centralisée et peuvent accéder à ces
 données par le biais d'une procédure d'appel. Les autorités d'application de la loi sur la protection des
 mineurs [F] ne communiquent pas de données.
-2 Les autorités d'application de la loi sur l'action sociale vaudoise, de l'assistance judiciaire, de
+2 Les autorités mentionnées ci-après, ont accès aux données de l'article 11 qui sont nécessaires à
 
-prestations complémentaires cantonales pour familles et prestations cantonales de la rente-pont et de
-l'aide individuelle à l'hébergement des personnes handicapées ou en grandes difficultés sociales ont
-également accès aux données nécessaires pour l'accomplissement de leurs tâches.
+l'accomplissement de leurs tâches :
+
+2
+4
+5
+
+a.
+
+l'autorité d'application de l'action sociale vaudoise ;
+
+b.
+
+l'autorité d'application de l'assistance judiciaire ;
+
+c.
+
+l'autorité d'octroi des prestations complémentaires cantonales pour familles et prestations
+cantonales de la rente-pont ;
+
+Modifié par la loi du 08.12.2015 entrée en vigueur le 01.03.2016
+Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
+Modifié par la loi du 06.06.2023 entrée en vigueur le 01.09.2023
+
+5
+
+d.
+
+l'autorité d'octroi de l'aide individuelle à l'hébergement des personnes handicapées ou en grandes
+difficultés sociales ;
+
+e.
+
+l'entité de curateurs et tuteurs professionnels ;
+
+f.
+
+les agences d'assurances sociales.
+
 2bis Le Conseil d'Etat peut autoriser les autorités cantonales ou communales chargées d'appliquer des
 
 règlementations renvoyant à la présente loi pour définir un revenu déterminant à traiter les données
 nécessaires à l'accomplissement de leurs tâches. Il fait figurer les autorités concernées dans une liste
 annexée au règlement d'application[G] de la présente loi.
-
-2
-4
-
-Modifié par la loi du 08.12.2015 entrée en vigueur le 01.03.2016
-Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
-
-5
-
 3 L'Administration cantonale des impôts, le Service cantonal en charge des relations avec la
 
 Confédération en matière de registres des habitants et autres registres de personnes au sens de
@@ -402,6 +428,8 @@ fonction de leurs besoins.
 
 par rapport à des tiers, de manière confidentielle.
 
+6
+
 Art. 14
 
 Information et consultation des données
@@ -425,8 +453,6 @@ a.
 il précise quelles données sont saisissables par le biais de la base centralisée et quels sont, pour les
 autorités concernées, les droits d'accès aux données et de traitement de ces dernières ; il prévoit des
 règles de confidentialité ;
-
-6
 
 b.
 
@@ -475,6 +501,12 @@ que la décision d'octroi ait été rendue avant ou après l'entrée en vigueur 
 
 d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
 
+3
+
+Modifié par la loi du 14.12.2016 entrée en vigueur le 01.01.2017
+
+7
+
 Art. 18
 
 Evaluation
@@ -495,12 +527,6 @@ Entrée en vigueur
 
 l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
 en vigueur.
-
-3
-
-Modifié par la loi du 14.12.2016 entrée en vigueur le 01.01.2017
-
-7
 
 Art. 20
 
