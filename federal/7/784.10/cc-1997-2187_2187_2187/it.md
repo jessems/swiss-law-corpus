@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187"
 title: "Legge del 30 aprile 1997 sulle telecomunicazioni (LTC)"
 short: "LTC"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187/20210701/it/xml/fedlex-data-admin-ch-eli-cc-1997-2187_2187_2187-20210701-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1997-2187_2187_2187-20230901-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge<br>sulle telecomunicazioni
 
 (LTC)
 
-del 30 aprile 1997 (Stato 1° luglio 2021)
+del 30 aprile 1997 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -68,7 +68,7 @@ Nella presente legge s’intende per:[^8]
 
 ###### Art. 3a[^19] Rapporto di valutazione
 
-### <sup>1</sup>
+<sup>1</sup>
 
 Ogni tre anni il Consiglio federale riferisce all’Assemblea federale in merito:
 
@@ -77,7 +77,8 @@ Ogni tre anni il Consiglio federale riferisce all’Assemblea federale in merito
 - c. alla qualità e ai prezzi dei servizi di telecomunicazione offerti;
 - d. all’evoluzione della concorrenza in materia di reti;
 - e. ai costi e alla garanzia dell’accesso ai collegamenti d’utente, a prescindere dalla tecnologia su cui si basano.
-- [tab] <sup>2</sup> Se del caso, il Consiglio federale presenta all’Assemblea federale proposte tese a promuovere una concorrenza efficace.
+
+<sup>2</sup> Se del caso, il Consiglio federale presenta all’Assemblea federale proposte tese a promuovere una concorrenza efficace.
 
 ###### Art. 4[^20] Registrazione dei fornitori di servizi di telecomunicazione
 
@@ -235,19 +236,19 @@ Possono trasmettere informazioni in modo differenziato se necessario per:
 
 ###### Art. 13a[^44] Elaborazione dei dati
 
-<sup>1</sup> La ComCom e l’UFCOM possono elaborare dati personali, inclusi i dati su perseguimenti e sanzioni di natura amministrativa o penale e i profili della personalità, ove sia indispensabile per adempiere i compiti conferiti loro dalla legislazione sulle telecomunicazioni. A tal fine, possono avvalersi di un sistema d’informazioni.
+<sup>1</sup> La Commissione e l’Ufficio federale possono elaborare dati personali, inclusi i dati su perseguimenti e sanzioni di natura amministrativa e penale, ove sia indispensabile per adempiere i compiti conferiti loro dalla legislazione sulle telecomunicazioni.[^45] A tal fine, possono avvalersi di un sistema d’informazioni.
 
 <sup>2</sup> La ComCom e l’UFCOM prendono i provvedimenti tecnici e organizzativi necessari per garantire la protezione e la sicurezza dei dati al momento dell’elaborazione, in particolare al momento della loro trasmissione.
 
 <sup>3</sup> Il Consiglio federale può emanare disposizioni completive, in particolare sull’organizzazione e la gestione del sistema d’informazioni, sulle categorie di dati da elaborare, sull’autorizzazione d’accesso e di elaborazione, sulla durata di conservazione, nonché sull’archiviazione e la distruzione dei dati.
 
-###### Art. 13b[^45] Assistenza amministrativa
+###### Art. 13b[^46] Assistenza amministrativa
 
-<sup>1</sup> La ComCom e l’UFCOM trasmettono ad altre autorità svizzere i dati di cui queste necessitano per l’adempimento dei loro compiti legali. Fanno parte di tali dati anche i dati personali degni di particolare protezione e profili della personalità ottenuti nell’ambito di procedimenti amministrativi o penali amministrativi. I dati sono resi accessibili singolarmente, mediante liste o su supporti elettronici.
+<sup>1</sup> La ComCom e l’UFCOM trasmettono ad altre autorità svizzere i dati di cui queste necessitano per l’adempimento dei loro compiti legali. Fanno parte di tali dati anche i dati personali degni di particolare protezione raccolti nell’ambito di procedimenti amministrativi o penali amministrativi.[^47] I dati sono resi accessibili singolarmente, mediante liste o su supporti elettronici.
 
 <sup>2</sup>
 
-Salvo diversa disposizione di accordi internazionali, la ComCom e l’UFCOM possono trasmettere dati ad autorità di vigilanza estere incaricate di compiti nel settore delle telecomunicazioni, inclusi i dati personali degni di particolare protezione e profili della personalità ottenuti nell’ambito di procedimenti amministrativi o penali amministrativi, solo se queste autorità:
+Salvo diversa disposizione di accordi internazionali, la Commissione e l’Ufficio federale possono trasmettere dati ad autorità di vigilanza estere incaricate di compiti nel settore delle telecomunicazioni, inclusi i dati personali degni di particolare protezione raccolti nell’ambito di procedimenti amministrativi o penali amministrativi, soltanto se queste autorità:[^48]
 
 - a. utilizzano tali dati unicamente per esercitare la vigilanza sui fornitori di servizi di telecomunicazione e osservare il mercato;
 - b. sono vincolate al segreto d’ufficio o al segreto professionale; e
@@ -255,17 +256,17 @@ Salvo diversa disposizione di accordi internazionali, la ComCom e l’UFCOM poss
 
 <sup>3</sup> La ComCom e l’UFCOM non sono autorizzati a trasmettere dati ad autorità penali estere se l’assistenza giudiziaria in materia penale è esclusa. La ComCom o l’UFCOM decide d’intesa con l’Ufficio federale di giustizia.
 
-<sup>4</sup> Le autorità svizzere trasmettono gratuitamente alla ComCom e all’UFCOM i dati che potrebbero essere importanti per l’esecuzione della legislazione sulle telecomunicazioni, inclusi i dati personali degni di particolare protezione e i profili della personalità. I dati sono resi accessibili singolarmente, mediante liste o su supporti elettronici.
+<sup>4</sup> Le autorità svizzere trasmettono gratuitamente alla Commissione e all’Ufficio federale i dati che potrebbero essere importanti per l’esecuzione della legislazione sulle telecomunicazioni, inclusi i dati personali degni di particolare protezione.[^49] I dati sono resi accessibili singolarmente, mediante liste o su supporti elettronici.
 
-## Sezione 2: Concessione per il servizio universale[^46]
+## Sezione 2: Concessione per il servizio universale[^50]
 
-###### Art. 14[^47] Concessione
+###### Art. 14[^51] Concessione
 
 <sup>1</sup> La ComCom vigila affinché il servizio universale sia garantito a tutte le cerchie della popolazione in tutte le regioni del Paese. A tale scopo rilascia periodicamente una o più concessioni.
 
 <sup>2</sup> La concessione è vincolata all’onere di fornire integralmente o in parte le prestazioni del servizio universale (art. 16) a tutte le cerchie della popolazione della zona interessata dalla concessione.
 
-<sup>3</sup> Per il rilascio della concessione è bandita una pubblica gara. La procedura è conforme ai principi di obiettività, non discriminazione e trasparenza. Il Consiglio federale disciplina i dettagli. Non si applica il diritto in materia di appalti pubblici.[^48]
+<sup>3</sup> Per il rilascio della concessione è bandita una pubblica gara. La procedura è conforme ai principi di obiettività, non discriminazione e trasparenza. Il Consiglio federale disciplina i dettagli. Non si applica il diritto in materia di appalti pubblici.[^52]
 
 <sup>4</sup> Se è evidente a priori che la pubblica gara non può svolgersi in condizioni di concorrenza o se non pervengono candidature adeguate, la ComCom può fare capo a uno o più fornitori di servizi di telecomunicazione per garantire il servizio universale.
 
@@ -276,21 +277,21 @@ Salvo diversa disposizione di accordi internazionali, la ComCom e l’UFCOM poss
 Chiunque vuole ottenere una concessione per il servizio universale deve:
 
 - a. disporre delle necessarie capacità tecniche;
-- b.[^49] rendere verosimile di essere in grado di assicurare l’offerta di prestazioni, in particolare dal profilo finanziario, e l’esercizio per tutta la durata della concessione e indicare l’indennità finanziaria secondo l’articolo 19 che intende ottenere;
+- b.[^53] rendere verosimile di essere in grado di assicurare l’offerta di prestazioni, in particolare dal profilo finanziario, e l’esercizio per tutta la durata della concessione e indicare l’indennità finanziaria secondo l’articolo 19 che intende ottenere;
 - c. garantire di rispettare il diritto applicabile, segnatamente la presente legge, le sue disposizioni d’esecuzione nonché la concessione;
-- d.[^50] garantire di osservare le prescrizioni attinenti al diritto del lavoro e le condizioni di lavoro abituali nel settore.
+- d.[^54] garantire di osservare le prescrizioni attinenti al diritto del lavoro e le condizioni di lavoro abituali nel settore.
 
-###### Art. 16 Portata del servizio universale[^51]
+###### Art. 16 Portata del servizio universale[^55]
 
 <sup>1</sup>
 
-I concessionari del servizio universale forniscono nella loro zona di concessione, tenendo conto dello stato attuale della tecnica e della domanda, una o più delle seguenti prestazioni:[^52]
+I concessionari del servizio universale forniscono nella loro zona di concessione, tenendo conto dello stato attuale della tecnica e della domanda, una o più delle seguenti prestazioni:[^56]
 
-- a.[^53] il servizio telefonico pubblico, ossia la trasmissione della voce in tempo reale mediante telecomunicazione, compresa la trasmissione di dati a velocità compatibili con le vie di trasmissione della voce, nonché il collegamento e i servizi supplementari;
+- a.[^57] il servizio telefonico pubblico, ossia la trasmissione della voce in tempo reale mediante telecomunicazione, compresa la trasmissione di dati a velocità compatibili con le vie di trasmissione della voce, nonché il collegamento e i servizi supplementari;
 - b. l’accesso ai servizi d’emergenza;
-- c.[^54] un numero sufficiente di telefoni pubblici a pagamento;
-- d.[^55] l’accesso agli elenchi svizzeri degli abbonati al servizio telefonico pubblico; il Consiglio federale può prevedere che il concessionario del servizio universale tenga un elenco di tutti i clienti di prestazioni del servizio universale (elenco universale);
-- e. [^56] ... [^57]
+- c.[^58] un numero sufficiente di telefoni pubblici a pagamento;
+- d.[^59] l’accesso agli elenchi svizzeri degli abbonati al servizio telefonico pubblico; il Consiglio federale può prevedere che il concessionario del servizio universale tenga un elenco di tutti i clienti di prestazioni del servizio universale (elenco universale);
+- e. [^60] ... [^61]
 
 <sup>1bis</sup>
 
@@ -298,9 +299,9 @@ Le prestazioni attinenti al servizio universale devono essere proposte in modo d
 
 - a. conformare i telefoni pubblici alle esigenze dei disabili sensoriali e di quelli con mobilità ridotta;
 - b. mettere a disposizione degli audiolesi un servizio di trasmissione e di commutazione dei messaggi;
-- c. mettere a disposizione degli ipovedenti un servizio d’informazione e di trasmissione.[^58]
+- c. mettere a disposizione degli ipovedenti un servizio d’informazione e di trasmissione.[^62]
 
-<sup>2</sup> Il Consiglio federale disciplina i dettagli. Può prevedere speciali disposizioni per i collegamenti fuori delle località. Può delegare queste mansioni al Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC).[^59]
+<sup>2</sup> Il Consiglio federale disciplina i dettagli. Può prevedere speciali disposizioni per i collegamenti fuori delle località. Può delegare queste mansioni al Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC).[^63]
 
 <sup>3</sup> Il Consiglio federale adegua periodicamente le prestazioni del servizio universale alle esigenze sociali ed economiche e allo stato della tecnica.
 
@@ -310,9 +311,9 @@ Le prestazioni attinenti al servizio universale devono essere proposte in modo d
 
 <sup>2</sup> Il Consiglio federale fa in modo che le tariffe siano stabilite indipendentemente dalle distanze. Esso fissa periodicamente, per le prestazioni rilevanti del servizio universale, il limite massimo dei prezzi. Questo limite è uniformato per tutta la zona ed è fissato in base all’evoluzione del mercato.
 
-###### Art. 18[^60]
+###### Art. 18[^64]
 
-###### Art. 19[^61] Indennità finanziaria
+###### Art. 19[^65] Indennità finanziaria
 
 <sup>1</sup> Qualora prima del rilascio della concessione risulti che i costi per la fornitura del servizio universale in una determinata zona non possono essere coperti nonostante una gestione efficace, il concessionario ha diritto a un’indennità finanziaria.
 
@@ -320,19 +321,19 @@ Le prestazioni attinenti al servizio universale devono essere proposte in modo d
 
 <sup>3</sup> Il Consiglio federale disciplina i dettagli.
 
-###### Art. 19a[^62] Trasferimento e modifica della concessione
+###### Art. 19a[^66] Trasferimento e modifica della concessione
 
 <sup>1</sup> La concessione può essere trasferita integralmente o parzialmente a terzi soltanto con il consenso della ComCom.
 
 <sup>2</sup> L’articolo 24*e* si applica alla modifica della concessione.
 
-###### Art. 19b[^63] Pubblicazione da parte dell’UFCOM
+###### Art. 19b[^67] Pubblicazione da parte dell’UFCOM
 
 Per quanto non vi si oppongano interessi pubblici o privati preponderanti, l’UFCOM pubblica il nome e l’indirizzo del concessionario, l’oggetto della concessione, nonché i diritti e gli obblighi derivanti dalla concessione.
 
-## Sezione 3: Obblighi derivanti dalla fornitura di servizi specifici[^64]
+## Sezione 3: Obblighi derivanti dalla fornitura di servizi specifici[^68]
 
-###### Art. 20[^65] Servizio d’emergenza
+###### Art. 20[^69] Servizio d’emergenza
 
 <sup>1</sup> I fornitori del servizio telefonico pubblico devono offrire un servizio che permetta agli utenti di contattare la centrale d’allarme competente in situazioni di pericolo per l’integrità fisica, la vita, la salute o la proprietà (servizio d’emergenza).
 
@@ -340,7 +341,7 @@ Per quanto non vi si oppongano interessi pubblici o privati preponderanti, l’U
 
 <sup>3</sup> Il Consiglio federale può estendere l’obbligo di fornire il servizio d’emergenza ad altri servizi di telecomunicazione accessibili al pubblico e ampiamente utilizzati.
 
-###### Art. 21[^66] Raccolta e messa a disposizione dei dati elenco
+###### Art. 21[^70] Raccolta e messa a disposizione dei dati elenco
 
 <sup>1</sup>
 
@@ -360,19 +361,19 @@ I fornitori del servizio telefonico pubblico raccolgono e aggiornano i dati elen
 
 <sup>6</sup> Il Consiglio federale può estendere l’applicazione delle disposizioni del presente articolo ad altri servizi di telecomunicazione accessibili al pubblico e ampiamente utilizzati.
 
-###### Art. 21a[^67] Interoperabilità
+###### Art. 21a[^71] Interoperabilità
 
-<sup>1</sup> I fornitori del servizio telefonico pubblico garantiscono la capacità di comunicazione fra tutti gli utenti di questo servizio (interoperabilità).[^68]
+<sup>1</sup> I fornitori del servizio telefonico pubblico garantiscono la capacità di comunicazione fra tutti gli utenti di questo servizio (interoperabilità).[^72]
 
-<sup>2</sup> Il Consiglio federale può estendere l’obbligo di cui al capoverso 1 ad altri servizi di telecomunicazione accessibili al pubblico e ampiamente utilizzati.[^69] Può prescrivere interfacce per garantire un accesso alle prestazioni conforme alle norme internazionali. L’UFCOM emana le necessarie prescrizioni tecniche e amministrative.
+<sup>2</sup> Il Consiglio federale può estendere l’obbligo di cui al capoverso 1 ad altri servizi di telecomunicazione accessibili al pubblico e ampiamente utilizzati.[^73] Può prescrivere interfacce per garantire un accesso alle prestazioni conforme alle norme internazionali. L’UFCOM emana le necessarie prescrizioni tecniche e amministrative.
 
-<sup>3</sup> I fornitori tenuti a garantire l’interoperabilità devono offrire l’interconnessione anche se non detengono una posizione dominante sul mercato. Alle controversie relative alle condizioni d’interconnessione si applicano per analogia gli articoli 11*a* capoversi 1 e 3 nonché 11*b.*[^70] Il Consiglio federale può imporre altri obblighi ai fornitori tenuti a garantire l’interoperabilità.
+<sup>3</sup> I fornitori tenuti a garantire l’interoperabilità devono offrire l’interconnessione anche se non detengono una posizione dominante sul mercato. Alle controversie relative alle condizioni d’interconnessione si applicano per analogia gli articoli 11*a* capoversi 1 e 3 nonché 11*b.*[^74] Il Consiglio federale può imporre altri obblighi ai fornitori tenuti a garantire l’interoperabilità.
 
-###### Art. 21b[^71]
+###### Art. 21b[^75]
 
 # Capitolo 3: Radiocomunicazioni
 
-###### Art. 22[^72] Utilizzazione dello spettro delle radiofrequenze
+###### Art. 22[^76] Utilizzazione dello spettro delle radiofrequenze
 
 <sup>1</sup> Lo spettro delle radiofrequenze può essere utilizzato liberamente nel rispetto delle prescrizioni di utilizzazione.
 
@@ -397,7 +398,7 @@ Il Consiglio federale prevede limitazioni di cui al capoverso 2 soltanto:
 
 <sup>5</sup> Stabilisce le prescrizioni in materia di utilizzazione e le condizioni per il rilascio dei certificati di capacità.
 
-###### Art. 22a[^73] Concessioni di radiocomunicazione per la fornitura di servizi di telecomunicazione
+###### Art. 22a[^77] Concessioni di radiocomunicazione per la fornitura di servizi di telecomunicazione
 
 <sup>1</sup> La ComCom rilascia le concessioni per l’utilizzazione dello spettro delle radiofrequenze destinato alla fornitura di servizi di telecomunicazione.
 
@@ -413,16 +414,16 @@ Il Consiglio federale prevede limitazioni di cui al capoverso 2 soltanto:
 
 Chiunque vuole ottenere una concessione deve:
 
-- a.[^74] disporre delle necessarie capacità tecniche e, se prescritto per l’utilizzazione di determinate frequenze (art. 22 cpv. 2 lett. c), di un certificato di capacità corrispondente;
-- b.[^75] offrire garanzia di rispettare il diritto applicabile, segnatamente la presente legge, la LRTV[^76] e le relative disposizioni d’esecuzione nonché la concessione.
+- a.[^78] disporre delle necessarie capacità tecniche e, se prescritto per l’utilizzazione di determinate frequenze (art. 22 cpv. 2 lett. c), di un certificato di capacità corrispondente;
+- b.[^79] offrire garanzia di rispettare il diritto applicabile, segnatamente la presente legge, la LRTV[^80] e le relative disposizioni d’esecuzione nonché la concessione.
 
 <sup>2</sup> In quanto non vi si oppongano obblighi internazionali, l’autorità concedente può rifiutarsi di rilasciare una concessione a imprese organizzate secondo la legislazione di un altro Paese se non è garantita la reciprocità.
 
 <sup>3</sup> Una concessione di radiocomunicazione è rilasciata soltanto se, in base al piano nazionale di attribuzione delle frequenze, le frequenze disponibili sono sufficienti.
 
-<sup>4</sup> Il rilascio di una concessione di radiocomunicazione non deve né sopprimere né pregiudicare considerevolmente una concorrenza efficace, tranne nel caso in cui ragioni di efficienza economica giustifichino un’eccezione. L’autorità concedente consulta la ComCom nei casi in cui è necessario determinare se il rilascio di una concessione riduca notevolmente la concorrenza o impedisca una concorrenza efficace.[^77]
+<sup>4</sup> Il rilascio di una concessione di radiocomunicazione non deve né sopprimere né pregiudicare considerevolmente una concorrenza efficace, tranne nel caso in cui ragioni di efficienza economica giustifichino un’eccezione. L’autorità concedente consulta la ComCom nei casi in cui è necessario determinare se il rilascio di una concessione riduca notevolmente la concorrenza o impedisca una concorrenza efficace.[^81]
 
-###### Art. 24[^78] Procedura di rilascio della concessione
+###### Art. 24[^82] Procedura di rilascio della concessione
 
 <sup>1</sup> Il Consiglio federale disciplina la procedura per il rilascio della concessione di radiocomunicazione. La procedura è conforme ai principi di obiettività, non discriminazione e trasparenza. I dati forniti dai richiedenti sono trattati in modo confidenziale.
 
@@ -430,7 +431,7 @@ Chiunque vuole ottenere una concessione deve:
 
 <sup>3</sup>
 
-Per la procedura di prima istanza concernente la pubblica gara e per la procedura di ricorso, in particolare per valutare le richieste e per tutelare segreti d’affari, il Consiglio federale può derogare alle seguenti disposizioni della legge federale del 20 dicembre 1968[^79] sulla procedura amministrativa (PA) concernenti:
+Per la procedura di prima istanza concernente la pubblica gara e per la procedura di ricorso, in particolare per valutare le richieste e per tutelare segreti d’affari, il Consiglio federale può derogare alle seguenti disposizioni della legge federale del 20 dicembre 1968[^83] sulla procedura amministrativa (PA) concernenti:
 
 - a. l’accertamento dei fatti (art. 12 PA);
 - b. la cooperazione delle parti (art. 13 PA);
@@ -440,17 +441,17 @@ Per la procedura di prima istanza concernente la pubblica gara e per la procedur
 
 <sup>4</sup> Le decisioni incidentali pronunciate in un procedimento concernente la pubblica gara non sono impugnabili separatamente dal merito.
 
-###### Art. 24a[^80]
+###### Art. 24a[^84]
 
-###### Art. 24b[^81] Prescrizioni particolari per la concessione
+###### Art. 24b[^85] Prescrizioni particolari per la concessione
 
 Se per una determinata fattispecie soggetta all’obbligo della concessione non esistono prescrizioni, l’autorità concedente le fissa di caso in caso.
 
-###### Art. 24c[^82] Durata della concessione
+###### Art. 24c[^86] Durata della concessione
 
 La concessione è rilasciata per un periodo determinato. L’autorità concedente stabilisce la durata in funzione del genere e dell’importanza della concessione.
 
-###### Art. 24d[^83] Trasferimento della concessione e cooperazione tra concessionari
+###### Art. 24d[^87] Trasferimento della concessione e cooperazione tra concessionari
 
 <sup>1</sup> La concessione può essere trasferita integralmente o parzialmente.
 
@@ -467,15 +468,15 @@ Il trasferimento presuppone il consenso dell’autorità concedente. Il consenso
 
 <sup>5</sup> L’utilizzazione comune di elementi delle reti di radiocomunicazione da parte dei titolari di concessioni rilasciate dalla ComCom deve essere previamente notificata alla ComCom. L’utilizzazione comune delle frequenze necessita del consenso di cui al capoverso 2.
 
-###### Art. 24e[^84] Modifica e revoca della concessione
+###### Art. 24e[^88] Modifica e revoca della concessione
 
 <sup>1</sup> L’autorità concedente può modificare o revocare la concessione se le condizioni di fatto o di diritto sono mutate e se la modifica o la revoca è necessaria per salvaguardare importanti interessi pubblici.
 
 <sup>2</sup> Il concessionario è indennizzato in modo adeguato se i diritti trasferiti sono revocati o ridotti in modo sostanziale.
 
-###### Art. 24f[^85] Informazione da parte dell’UFCOM
+###### Art. 24f[^89] Informazione da parte dell’UFCOM
 
-<sup>1</sup> Per quanto non vi si oppongano interessi pubblici o privati preponderanti, l’UFCOM fornisce informazioni riguardanti il nome e l’indirizzo del concessionario, l’oggetto della concessione, i diritti e gli obblighi derivanti dalla concessione, le attribuzioni delle frequenze, nonché le stazioni emittenti.[^86]
+<sup>1</sup> Per quanto non vi si oppongano interessi pubblici o privati preponderanti, l’UFCOM fornisce informazioni riguardanti il nome e l’indirizzo del concessionario, l’oggetto della concessione, i diritti e gli obblighi derivanti dalla concessione, le attribuzioni delle frequenze, nonché le stazioni emittenti.[^90]
 
 <sup>2</sup> L’UFCOM può pubblicare tali informazioni e renderle accessibili mediante procedura di richiamo se ne sussiste un interesse pubblico.
 
@@ -483,11 +484,11 @@ Il trasferimento presuppone il consenso dell’autorità concedente. Il consenso
 
 <sup>1</sup> L’UFCOM gestisce nel rispetto degli accordi internazionali lo spettro delle frequenze nonché i diritti d’utilizzazione e le posizioni orbitali dei satelliti assegnati alla Svizzera. Adotta le misure atte a garantire un’utilizzazione efficiente ed esente da interferenza nonché ad assicurare un accesso equo a questi beni sulla base del piano nazionale d’attribuzione delle frequenze.
 
-<sup>1bis</sup> Stabilisce il piano nazionale di attribuzione delle frequenze. Tiene debitamente conto delle frequenze necessarie per i compiti dell’esercito e della protezione civile; collabora con il servizio competente dell’esercito.[^87]
+<sup>1bis</sup> Stabilisce il piano nazionale di attribuzione delle frequenze. Tiene debitamente conto delle frequenze necessarie per i compiti dell’esercito e della protezione civile; collabora con il servizio competente dell’esercito.[^91]
 
-<sup>2</sup> Il Consiglio federale approva il piano nazionale d’attribuzione delle frequenze.[^88]
+<sup>2</sup> Il Consiglio federale approva il piano nazionale d’attribuzione delle frequenze.[^92]
 
-<sup>3</sup> In caso di chiamata in servizio di truppe, il Consiglio federale può attribuire all’esercito, per la durata dell’impiego, frequenze supplementari, libere o attribuite tramite concessione.[^89]
+<sup>3</sup> In caso di chiamata in servizio di truppe, il Consiglio federale può attribuire all’esercito, per la durata dell’impiego, frequenze supplementari, libere o attribuite tramite concessione.[^93]
 
 ###### Art. 26 Controllo tecnico
 
@@ -501,13 +502,13 @@ Il trasferimento presuppone il consenso dell’autorità concedente. Il consenso
 
 <sup>5</sup> In caso di sospetto fondato di reato secondo la presente legge, le registrazioni che possono fungere da prova sono trasmesse all’autorità competente. Ogni altra registrazione deve essere immediatamente distrutta.
 
-###### Art. 27[^90] Elaborazione dei dati e assistenza amministrativa
+###### Art. 27[^94] Elaborazione dei dati e assistenza amministrativa
 
 Sono applicabili gli articoli 13*a* e 13*b*sull’elaborazione dei dati e sull’assistenza amministrativa.
 
 # Capitolo 4: Elementi di indirizzo
 
-###### Art. 28[^91] Gestione degli elementi di indirizzo
+###### Art. 28[^95] Gestione degli elementi di indirizzo
 
 <sup>1</sup> L’UFCOM gestisce gli elementi di indirizzo che devono essere gestiti a livello nazionale. Provvede affinché vi sia un numero sufficiente di elementi di indirizzo, tenendo conto dell’evoluzione tecnica e dell’armonizzazione internazionale.
 
@@ -529,7 +530,7 @@ Il Consiglio federale emana prescrizioni sulla gestione degli elementi di indiri
 - d. la loro subattribuzione;
 - e. la portabilità dei numeri.
 
-###### Art. 28a[^92] Delega a terzi della gestione di elementi di indirizzo
+###### Art. 28a[^96] Delega a terzi della gestione di elementi di indirizzo
 
 <sup>1</sup> In casi particolari l’UFCOM può delegare a terzi la gestione di determinati elementi di indirizzo.
 
@@ -539,7 +540,7 @@ Il Consiglio federale emana prescrizioni sulla gestione degli elementi di indiri
 
 <sup>4</sup> L’articolo 24 si applica per analogia alla procedura di selezione.
 
-###### Art. 28b[^93] Domini Internet
+###### Art. 28b[^97] Domini Internet
 
 La presente legge si applica ai seguenti domini Internet:
 
@@ -548,13 +549,13 @@ La presente legge si applica ai seguenti domini Internet:
 - c. i domini generici la cui gestione è di competenza di privati con domicilio o sede in Svizzera;
 - d. i domini generici che, in virtù della loro denominazione, rivestono un’importanza particolare per la Svizzera sotto il profilo politico, culturale, geografico o religioso.
 
-###### Art. 28c[^94] Gestione dei domini Internet: competenza
+###### Art. 28c[^98] Gestione dei domini Internet: competenza
 
 <sup>1</sup> L’UFCOM gestisce i domini Internet che rientrano nella competenza della Confederazione.
 
-<sup>2</sup> Può fornire prestazioni commerciali a favore di terzi a condizione che ciò sia necessario per la gestione dei nomi di dominio e che siano adempiute le condizioni di cui all’articolo 41*a* capoversi 2 e 3 della legge del 7 ottobre 2005[^95] sulle finanze della Confederazione.
+<sup>2</sup> Può fornire prestazioni commerciali a favore di terzi a condizione che ciò sia necessario per la gestione dei nomi di dominio e che siano adempiute le condizioni di cui all’articolo 41*a* capoversi 2 e 3 della legge del 7 ottobre 2005[^99] sulle finanze della Confederazione.
 
-###### Art. 28d[^96] Gestione dei domini Internet: principi
+###### Art. 28d[^100] Gestione dei domini Internet: principi
 
 La gestione dei domini Internet e dei nomi di dominio a essi subordinati si basa sui seguenti principi:
 
@@ -562,7 +563,7 @@ La gestione dei domini Internet e dei nomi di dominio a essi subordinati si basa
 - b. la gestione avviene in modo trasparente e non discriminatorio, se rientra nell’ambito di competenza degli enti di diritto pubblico;
 - c. i titolari e richiedenti di nomi di dominio sono protetti contro l’utilizzo abusivo dei loro dati personali.
 
-###### Art. 28e[^97] Gestione dei domini Internet: modalità
+###### Art. 28e[^101] Gestione dei domini Internet: modalità
 
 Il Consiglio federale disciplina le modalità di gestione dei domini Internet e dei nomi di dominio ad essi subordinati; tiene conto delle regole che si applicano a livello internazionale. Può in particolare:
 
@@ -577,44 +578,44 @@ Il Consiglio federale disciplina le modalità di gestione dei domini Internet e 
 
 Il titolare di elementi di indirizzo è tenuto a fornire all’autorità competente le informazioni necessarie per la gestione degli elementi di indirizzo attribuiti.
 
-###### Art. 30[^98] Nessun diritto all’indennizzo
+###### Art. 30[^102] Nessun diritto all’indennizzo
 
 La modifica da parte delle autorità dei piani di numerazione o delle prescrizioni sulla gestione degli elementi di indirizzo non dà diritto ad alcun indennizzo.
 
-###### Art. 30a[^99] Elaborazione dei dati e assistenza amministrativa
+###### Art. 30a[^103] Elaborazione dei dati e assistenza amministrativa
 
 Si applicano gli articoli 13*a* e 13*b* sull’elaborazione dei dati e sull’assistenza amministrativa.
 
 # Capitolo 5: Impianti di telecomunicazione
 
-###### Art. 31[^100] Importazione, offerta, messa a disposizione sul mercato e messa in servizio[^101]
+###### Art. 31[^104] Importazione, offerta, messa a disposizione sul mercato e messa in servizio[^105]
 
-<sup>1</sup> Il Consiglio federale può stabilire prescrizioni tecniche sull’importazione, sull’offerta, sulla messa a disposizione sul mercato e sulla messa in servizio d’impianti di telecomunicazione, in particolare per quanto riguarda le esigenze fondamentali di tecnica delle telecomunicazioni, nonché la valutazione della conformità, il certificato e la dichiarazione di conformità, il contrassegno, la registrazione e l’obbligo di certificazione (art. 3 della legge federale del 6 ottobre 1995[^102] sugli ostacoli tecnici al commercio).[^103]
+<sup>1</sup> Il Consiglio federale può stabilire prescrizioni tecniche sull’importazione, sull’offerta, sulla messa a disposizione sul mercato e sulla messa in servizio d’impianti di telecomunicazione, in particolare per quanto riguarda le esigenze fondamentali di tecnica delle telecomunicazioni, nonché la valutazione della conformità, il certificato e la dichiarazione di conformità, il contrassegno, la registrazione e l’obbligo di certificazione (art. 3 della legge federale del 6 ottobre 1995[^106] sugli ostacoli tecnici al commercio).[^107]
 
 <sup>2</sup>
 
-Se il Consiglio federale ha stabilito esigenze fondamentali di tecnica delle telecomunicazioni secondo il capoverso 1, l’UFCOM, di regola, le concretizza:[^104]
+Se il Consiglio federale ha stabilito esigenze fondamentali di tecnica delle telecomunicazioni secondo il capoverso 1, l’UFCOM, di regola, le concretizza:[^108]
 
 - a. definendo norme tecniche dal cui rispetto si presume che siano adempite anche le esigenze fondamentali; oppure
-- b.[^105] dichiarando vincolanti norme tecniche, atti dell’Unione europea o altri regolamenti.
+- b.[^109] dichiarando vincolanti norme tecniche, atti dell’Unione europea o altri regolamenti.
 
-<sup>3</sup> Nell’ambito dell’attuazione del capoverso 2, l’UFCOM tiene conto delle norme internazionali; le deroghe richiedono l’approvazione della Segreteria di Stato dell’economia[^106].
+<sup>3</sup> Nell’ambito dell’attuazione del capoverso 2, l’UFCOM tiene conto delle norme internazionali; le deroghe richiedono l’approvazione della Segreteria di Stato dell’economia[^110].
 
-<sup>3bis</sup> L’UFCOM può elaborare e pubblicare norme tecniche.[^107]
+<sup>3bis</sup> L’UFCOM può elaborare e pubblicare norme tecniche.[^111]
 
-<sup>4</sup> Se il Consiglio federale non ha stabilito esigenze fondamentali di tecnica delle telecomunicazioni secondo il capoverso 1 o se l’UFCOM non le ha concretizzate conformemente al capoverso 2, la persona che offre, mette a disposizione sul mercato[^108] o mette in servizio un impianto di telecomunicazione deve provvedere affinché quest’ultimo corrisponda alle regole riconosciute della tecnica delle telecomunicazioni. Regole di questo tipo sono, in primo luogo, le norme tecniche armonizzate sul piano internazionale. In mancanza di tali norme, devono essere rispettate le specifiche tecniche dell’UFCOM e, se anche queste mancano, le norme nazionali.
+<sup>4</sup> Se il Consiglio federale non ha stabilito esigenze fondamentali di tecnica delle telecomunicazioni secondo il capoverso 1 o se l’UFCOM non le ha concretizzate conformemente al capoverso 2, la persona che offre, mette a disposizione sul mercato[^112] o mette in servizio un impianto di telecomunicazione deve provvedere affinché quest’ultimo corrisponda alle regole riconosciute della tecnica delle telecomunicazioni. Regole di questo tipo sono, in primo luogo, le norme tecniche armonizzate sul piano internazionale. In mancanza di tali norme, devono essere rispettate le specifiche tecniche dell’UFCOM e, se anche queste mancano, le norme nazionali.
 
 <sup>5</sup> Per motivi di sicurezza di tecnica delle telecomunicazioni, l’UFCOM può prescrivere che gli impianti di telecomunicazione possono essere ceduti solamente a persone particolarmente qualificate. Esso può definire i dettagli di tale cessione.
 
 ###### Art. 32 Installazione ed esercizio
 
-Un impianto di telecomunicazione può essere installato ed esercitato solamente se, al momento della sua prima messa a disposizione sul mercato[^109], messa in servizio o installazione, corrispondeva alle prescrizioni vigenti e tale è stato mantenuto. Il Consiglio federale può prevedere eccezioni.[^110]
+Un impianto di telecomunicazione può essere installato ed esercitato solamente se, al momento della sua prima messa a disposizione sul mercato[^113], messa in servizio o installazione, corrispondeva alle prescrizioni vigenti e tale è stato mantenuto. Il Consiglio federale può prevedere eccezioni.[^114]
 
-###### Art. 32a[^111] Impianti di telecomunicazione destinati a garantire la sicurezza pubblica
+###### Art. 32a[^115] Impianti di telecomunicazione destinati a garantire la sicurezza pubblica
 
 Il Consiglio federale disciplina l’importazione, l’offerta, la messa a disposizione sul mercato, la messa in servizio, l’installazione e l’esercizio di impianti di telecomunicazione che le autorità devono impiegare per garantire la sicurezza pubblica.
 
-###### Art. 32b[^112] Divieto di impianti e dispositivi che provocano interferenze
+###### Art. 32b[^116] Divieto di impianti e dispositivi che provocano interferenze
 
 <sup>1</sup> Sono vietati la fabbricazione, l’importazione, l’offerta, la messa a disposizione sul mercato, il possesso, la messa in servizio, l’installazione nonché l’esercizio di impianti di telecomunicazione o di altri dispositivi destinati a interferire nel traffico delle telecomunicazioni o nella radiodiffusione oppure a impedirli.
 
@@ -622,23 +623,23 @@ Il Consiglio federale disciplina l’importazione, l’offerta, la messa a dispo
 
 ###### Art. 33 Controllo
 
-<sup>1</sup> Al fine di controllare se le prescrizioni sull’importazione, sull’offerta, sulla messa a disposizione sul mercato, sulla messa in servizio, sull’installazione e sull’esercizio di impianti di telecomunicazione sono rispettate, l’UFCOM può accedere ai locali degli impianti durante il normale orario di lavoro.[^113]
+<sup>1</sup> Al fine di controllare se le prescrizioni sull’importazione, sull’offerta, sulla messa a disposizione sul mercato, sulla messa in servizio, sull’installazione e sull’esercizio di impianti di telecomunicazione sono rispettate, l’UFCOM può accedere ai locali degli impianti durante il normale orario di lavoro.[^117]
 
 <sup>2</sup> Il Consiglio federale disciplina il diritto d’accesso agli impianti di telecomunicazione che soggiacciono alle prescrizioni militari sull’obbligo del segreto.
 
-<sup>3</sup> Se un impianto di telecomunicazione non è conforme alle prescrizioni, l’UFCOM adotta le misure necessarie. Può in particolare limitarne o proibirne l’installazione e l’esercizio nonché l’importazione, l’offerta e la messa a disposizione sul mercato, ordinare il ripristino di uno stato conforme alle prescrizioni o il ritiro oppure sequestrare l’impianto senza indennizzo.[^114]
+<sup>3</sup> Se un impianto di telecomunicazione non è conforme alle prescrizioni, l’UFCOM adotta le misure necessarie. Può in particolare limitarne o proibirne l’installazione e l’esercizio nonché l’importazione, l’offerta e la messa a disposizione sul mercato, ordinare il ripristino di uno stato conforme alle prescrizioni o il ritiro oppure sequestrare l’impianto senza indennizzo.[^118]
 
-<sup>4</sup> L’UFCOM può pubblicare le informazioni concernenti le misure di cui al capoverso 3 e renderle accessibili mediante procedura di richiamo se ne sussiste un interesse pubblico.[^115]
+<sup>4</sup> L’UFCOM può pubblicare le informazioni concernenti le misure di cui al capoverso 3 e renderle accessibili mediante procedura di richiamo se ne sussiste un interesse pubblico.[^119]
 
-<sup>5</sup> Sui perseguimenti di natura amministrativa o penale in corso può dare informazioni, pubblicarle o renderle accessibili mediante procedura di richiamo soltanto se ne sussiste un interesse pubblico o privato preponderante.[^116]
+<sup>5</sup> Sui perseguimenti di natura amministrativa o penale in corso può dare informazioni, pubblicarle o renderle accessibili mediante procedura di richiamo soltanto se ne sussiste un interesse pubblico o privato preponderante.[^120]
 
-<sup>6</sup> Può contribuire all’allestimento di banche dati internazionali finalizzate allo scambio di informazioni tra autorità di sorveglianza del mercato. È autorizzato a inserire soltanto dati che può trasmettere ad autorità estere conformemente all’articolo 13*b*.[^117]
+<sup>6</sup> Può contribuire all’allestimento di banche dati internazionali finalizzate allo scambio di informazioni tra autorità di sorveglianza del mercato. È autorizzato a inserire soltanto dati che può trasmettere ad autorità estere conformemente all’articolo 13*b*.[^121]
 
 ###### Art. 34 Interferenze
 
-<sup>1</sup> Se un impianto di telecomunicazione interferisce con il traffico delle telecomunicazioni o la radiodiffusione, l’UFCOM può obbligare l’esercente a modificarlo a proprie spese o a sospenderne l’esercizio, anche se l’impianto è conforme alle disposizioni relative all’importazione, all’offerta, alla messa a disposizione sul mercato, alla messa in servizio, all’installazione e all’esercizio.[^118]
+<sup>1</sup> Se un impianto di telecomunicazione interferisce con il traffico delle telecomunicazioni o la radiodiffusione, l’UFCOM può obbligare l’esercente a modificarlo a proprie spese o a sospenderne l’esercizio, anche se l’impianto è conforme alle disposizioni relative all’importazione, all’offerta, alla messa a disposizione sul mercato, alla messa in servizio, all’installazione e all’esercizio.[^122]
 
-<sup>1bis</sup> L’UFCOM può limitare o vietare l’offerta e la messa a disposizione sul mercato di impianti di radiocomunicazione che interferiscono o possono interferire con le utilizzazioni dello spettro delle frequenze che necessitano di una protezione particolare. Questa disposizione è applicabile anche se gli impianti sono conformi alle disposizioni relative all’offerta e alla messa a disposizione sul mercato.[^119]
+<sup>1bis</sup> L’UFCOM può limitare o vietare l’offerta e la messa a disposizione sul mercato di impianti di radiocomunicazione che interferiscono o possono interferire con le utilizzazioni dello spettro delle frequenze che necessitano di una protezione particolare. Questa disposizione è applicabile anche se gli impianti sono conformi alle disposizioni relative all’offerta e alla messa a disposizione sul mercato.[^123]
 
 <sup>1ter</sup>
 
@@ -647,29 +648,29 @@ Il Consiglio federale stabilisce le condizioni alle quali le seguenti autorità 
 - a. le autorità di polizia, di perseguimento penale e di esecuzione delle pene, per garantire la sicurezza pubblica e l’amministrazione della giustizia penale;
 - b. il Servizio delle attività informative della Confederazione, per garantire la protezione e la sicurezza dei propri collaboratori, delle proprie informazioni e dei propri impianti;
 - c. l’esercito, per garantire la difesa del Paese;
-- d. le autorità competenti, per le ricerche d’emergenza o le ricerche di persone condannate.[^120]
+- d. le autorità competenti, per le ricerche d’emergenza o le ricerche di persone condannate.[^124]
 
-<sup>1quater</sup> Se interferenze lecite ledono eccessivamente altri interessi pubblici o interessi di terzi è applicabile il capoverso 1.[^121]
+<sup>1quater</sup> Se interferenze lecite ledono eccessivamente altri interessi pubblici o interessi di terzi è applicabile il capoverso 1.[^125]
 
-<sup>2</sup> Per determinare la fonte delle interferenze con il traffico delle telecomunicazioni e con la radiodiffusione, l’UFCOM ha accesso a tutti gli impianti di telecomunicazione.[^122]
+<sup>2</sup> Per determinare la fonte delle interferenze con il traffico delle telecomunicazioni e con la radiodiffusione, l’UFCOM ha accesso a tutti gli impianti di telecomunicazione.[^126]
 
-###### Art. 34a[^123] Elaborazione dei dati e assistenza amministrativa
+###### Art. 34a[^127] Elaborazione dei dati e assistenza amministrativa
 
 Gli articoli 13*a*e 13*b* sull’elaborazione dei dati e sull’assistenza amministrativa sono applicabili agli articoli 31–34.
 
-###### Art. 35 Utilizzazione di aree d’uso comune[^124]
+###### Art. 35 Utilizzazione di aree d’uso comune[^128]
 
-<sup>1</sup> Il proprietario di un’area d’uso comune (quali strade, sentieri, piazze pubbliche, fiumi, laghi e rive) è tenuto ad autorizzare i fornitori di servizi di telecomunicazione a utilizzare tale area per la costruzione e l’esercizio di linee e di telefoni pubblici, per quanto tali installazioni non pregiudichino l’uso comune.[^125]
+<sup>1</sup> Il proprietario di un’area d’uso comune (quali strade, sentieri, piazze pubbliche, fiumi, laghi e rive) è tenuto ad autorizzare i fornitori di servizi di telecomunicazione a utilizzare tale area per la costruzione e l’esercizio di linee e di telefoni pubblici, per quanto tali installazioni non pregiudichino l’uso comune.[^129]
 
-<sup>2</sup> I fornitori di servizi di telecomunicazione prendono in considerazione la destinazione e l’utilizzazione del fondo interessato e sopportano le spese per il ripristino dello stato originario.[^126] Sono tenuti a spostare le loro linee se il proprietario del fondo intende utilizzarlo in un modo incompatibile con la presenza delle stesse.
+<sup>2</sup> I fornitori di servizi di telecomunicazione prendono in considerazione la destinazione e l’utilizzazione del fondo interessato e sopportano le spese per il ripristino dello stato originario.[^130] Sono tenuti a spostare le loro linee se il proprietario del fondo intende utilizzarlo in un modo incompatibile con la presenza delle stesse.
 
-<sup>3</sup> Il Consiglio federale disciplina i dettagli, in particolare l’obbligo di coordinazione dei fornitori, nonché le condizioni per lo spostamento delle linee e dei telefoni pubblici.[^127]
+<sup>3</sup> Il Consiglio federale disciplina i dettagli, in particolare l’obbligo di coordinazione dei fornitori, nonché le condizioni per lo spostamento delle linee e dei telefoni pubblici.[^131]
 
-<sup>4</sup> L’autorizzazione va concessa con procedura semplice e rapida. Oltre alle tasse a copertura delle spese, non è possibile chiedere un indennizzo per l’utilizzazione di un’area d’uso comune, a meno che tale uso ne sia pregiudicato.[^128]
+<sup>4</sup> L’autorizzazione va concessa con procedura semplice e rapida. Oltre alle tasse a copertura delle spese, non è possibile chiedere un indennizzo per l’utilizzazione di un’area d’uso comune, a meno che tale uso ne sia pregiudicato.[^132]
 
-###### Art. 35a[^129] Altri collegamenti
+###### Art. 35a[^133] Altri collegamenti
 
-<sup>1</sup> Nella misura in cui è ragionevolmente esigibile, oltre al collegamento scelto, il proprietario dell’immobile deve tollerare altri collegamenti fino all’abitazione o al locale commerciale se un fornitore di servizi di telecomunicazione lo richiede e se ne assume i costi.[^130]
+<sup>1</sup> Nella misura in cui è ragionevolmente esigibile, oltre al collegamento scelto, il proprietario dell’immobile deve tollerare altri collegamenti fino all’abitazione o al locale commerciale se un fornitore di servizi di telecomunicazione lo richiede e se ne assume i costi.[^134]
 
 <sup>2</sup> È fatto salvo il collegamento di immobili in esecuzione di specifici disposti cantonali.
 
@@ -680,9 +681,9 @@ Non può essere riscosso alcun compenso per l’utilizzo quando:
 - a. il locatario o l’affittuario rinuncia fin dall’inizio a utilizzare un nuovo collegamento;
 - b. il collegamento è disdetto; il fornitore di servizi di telecomunicazione o se del caso il locatore prevede un termine di disdetta confacente.
 
-<sup>4</sup> Il fornitore di servizi di telecomunicazione o il locatore può sigillare i collegamenti inutilizzati e verificare i sigilli. Non può essere fatturato alcun costo per l’apposizione dei sigilli o per la riattivazione dei collegamenti.[^131]
+<sup>4</sup> Il fornitore di servizi di telecomunicazione o il locatore può sigillare i collegamenti inutilizzati e verificare i sigilli. Non può essere fatturato alcun costo per l’apposizione dei sigilli o per la riattivazione dei collegamenti.[^135]
 
-###### Art. 35b[^132] Accesso al punto d’entrata nell’edificio e coutenza di impianti domestici
+###### Art. 35b[^136] Accesso al punto d’entrata nell’edificio e coutenza di impianti domestici
 
 <sup>1</sup> Nella misura in cui è tecnicamente possibile e in assenza di altri motivi importanti che giustifichino il rifiuto, ogni fornitore di servizi di telecomunicazione ha il diritto di accedere al punto d’entrata nell’edificio e di utilizzare in comune gli impianti domestici atti alla trasmissione d’informazioni mediante telecomunicazione.
 
@@ -696,23 +697,23 @@ Non può essere riscosso alcun compenso per l’utilizzo quando:
 
 ###### Art. 36 Diritto d’espropriazione e diritto di coutenza
 
-<sup>1</sup> Qualora l’allestimento di un impianto di telecomunicazione sia di pubblico interesse, il DATEC[^133] conferisce il diritto d’espropriazione. La procedura si svolge conformemente alla legge federale del 20 giugno 1930[^134] sull’espropriazione.
+<sup>1</sup> Qualora l’allestimento di un impianto di telecomunicazione sia di pubblico interesse, il DATEC[^137] conferisce il diritto d’espropriazione. La procedura si svolge conformemente alla legge federale del 20 giugno 1930[^138] sull’espropriazione.
 
-<sup>2</sup> Per ragioni di pubblico interesse, segnatamente per tener conto degli imperativi della pianificazione del territorio, della protezione del paesaggio, del patrimonio storico e artistico, dell’ambiente, della natura e degli animali o di difficoltà tecniche, l’UFCOM può, su richiesta, obbligare i fornitori di servizi di telecomunicazione a consentire a terzi, dietro adeguata retribuzione, la coutenza dei loro impianti di telecomunicazione e di altri impianti, come canalizzazioni di cavi e stazioni emittenti, a condizione che gli impianti dispongano di capacità sufficienti.[^135]
+<sup>2</sup> Per ragioni di pubblico interesse, segnatamente per tener conto degli imperativi della pianificazione del territorio, della protezione del paesaggio, del patrimonio storico e artistico, dell’ambiente, della natura e degli animali o di difficoltà tecniche, l’UFCOM può, su richiesta, obbligare i fornitori di servizi di telecomunicazione a consentire a terzi, dietro adeguata retribuzione, la coutenza dei loro impianti di telecomunicazione e di altri impianti, come canalizzazioni di cavi e stazioni emittenti, a condizione che gli impianti dispongano di capacità sufficienti.[^139]
 
-<sup>3</sup> Alle stesse condizioni, l’UFCOM può obbligare i fornitori di servizi di telecomunicazione a installare e a utilizzare congiuntamente impianti di telecomunicazione e altri impianti, come canalizzazioni di cavi e stazioni emittenti.[^136]
+<sup>3</sup> Alle stesse condizioni, l’UFCOM può obbligare i fornitori di servizi di telecomunicazione a installare e a utilizzare congiuntamente impianti di telecomunicazione e altri impianti, come canalizzazioni di cavi e stazioni emittenti.[^140]
 
-###### Art. 36a[^137] Protezione delle linee esistenti
+###### Art. 36a[^141] Protezione delle linee esistenti
 
 Le linee di proprietà dei fornitori di servizi di telecomunicazione che alla data dell’entrata in vigore della modifica del 22 marzo 2019 si trovano in canalizzazioni realizzate ai fini dell’urbanizzazione ai sensi del diritto in materia di pianificazione del territorio possono essere rimosse soltanto per motivi importanti. Se possibile, ai fornitori di servizi di telecomunicazione vanno proposte canalizzazioni alternative.
 
-###### Art. 37[^138] Proprietà di linee
+###### Art. 37[^142] Proprietà di linee
 
 <sup>1</sup> Le linee per la trasmissione di informazioni mediante telecomunicazione e le canalizzazioni di cavi sono di proprietà dei fornitori di servizi di telecomunicazione che le hanno installate o acquisite da terzi.
 
 <sup>2</sup> Il proprietario che sul proprio fondo danneggia la linea o la canalizzazione dei cavi di un fornitore di servizi di telecomunicazione è responsabile del danno se causato intenzionalmente o per negligenza grave.
 
-###### Art. 37a[^139] Radiocomunicazione dei radioamatori
+###### Art. 37a[^143] Radiocomunicazione dei radioamatori
 
 <sup>1</sup> Per le antenne semplici a filo o ad asta nonché per le antenne collocate su aste leggere simili a un pennone per bandiera le autorità possono prevedere una procedura di autorizzazione semplificata.
 
@@ -720,7 +721,7 @@ Le linee di proprietà dei fornitori di servizi di telecomunicazione che alla da
 
 # Capitolo 6: Tasse
 
-###### Art. 38[^140] Tassa destinata a finanziare il servizio universale
+###### Art. 38[^144] Tassa destinata a finanziare il servizio universale
 
 <sup>1</sup> L’UFCOM riscuote dai fornitori di servizi di telecomunicazione una tassa il cui provento è utilizzato esclusivamente per finanziare i costi non coperti del servizio universale secondo l’articolo 16 e i costi per la gestione del meccanismo di finanziamento.
 
@@ -730,9 +731,9 @@ Le linee di proprietà dei fornitori di servizi di telecomunicazione che alla da
 
 <sup>4</sup> Esso disciplina i dettagli della fornitura delle informazioni necessarie per la ripartizione e il controllo dei costi menzionati nel capoverso 1.
 
-###### Art. 39[^141] Tasse della concessione di radiocomunicazione
+###### Art. 39[^145] Tasse della concessione di radiocomunicazione
 
-<sup>1</sup> L’autorità concedente riscuote una tassa per le concessioni di radiocomunicazione. Non è riscossa nessuna tassa per le concessioni di radiocomunicazione destinate alla diffusione di programmi radiotelevisivi titolari di una concessione secondo la LRTV[^142].[^143]
+<sup>1</sup> L’autorità concedente riscuote una tassa per le concessioni di radiocomunicazione. Non è riscossa nessuna tassa per le concessioni di radiocomunicazione destinate alla diffusione di programmi radiotelevisivi titolari di una concessione secondo la LRTV[^146].[^147]
 
 <sup>2</sup>
 
@@ -743,9 +744,9 @@ L’importo della tassa per le concessioni di radiocomunicazione si calcola seco
 - c. la copertura territoriale; e
 - d. la durata di utilizzazione.
 
-<sup>3</sup> Se, oltre che per diffondere programmi radiotelevisivi titolari di una concessione, una frequenza può essere utilizzata anche per trasmettere altri programmi radiotelevisivi e informazioni, è riscossa una tassa di concessione proporzionale.[^144]
+<sup>3</sup> Se, oltre che per diffondere programmi radiotelevisivi titolari di una concessione, una frequenza può essere utilizzata anche per trasmettere altri programmi radiotelevisivi e informazioni, è riscossa una tassa di concessione proporzionale.[^148]
 
-<sup>3bis</sup> Per favorire l’introduzione di nuove tecnologie di diffusione conformemente all’articolo 58 LRTV o per garantire la pluralità dell’offerta nelle regioni dove la copertura terrestre senza filo è insufficiente, il Consiglio federale può ridurre l’importo della tassa di concessione per la diffusione di programmi radiofonici e televisivi.[^145]
+<sup>3bis</sup> Per favorire l’introduzione di nuove tecnologie di diffusione conformemente all’articolo 58 LRTV o per garantire la pluralità dell’offerta nelle regioni dove la copertura terrestre senza filo è insufficiente, il Consiglio federale può ridurre l’importo della tassa di concessione per la diffusione di programmi radiofonici e televisivi.[^149]
 
 <sup>4</sup> Se le concessioni di radiocomunicazione sono aggiudicate all’asta, la tassa di concessione corrisponde all’importo offerto dedotta la tassa amministrativa per la pubblica gara e il rilascio della concessione di radiocomunicazione. L’autorità concedente può stabilire un’offerta minima.
 
@@ -755,28 +756,28 @@ A condizione che non siano forniti servizi di telecomunicazione e nell’ambito 
 
 - a. le autorità nonché gli enti di diritto pubblico e gli stabilimenti della Confederazione, dei Cantoni e dei Comuni qualora utilizzino lo spettro delle frequenze solo per le mansioni che sono gli unici ad adempiere;
 - b. le imprese pubbliche di trasporto;
-- c.[^146] i beneficiari istituzionali di privilegi, immunità e facilitazioni di cui all’articolo 2 capoverso 1 lettere a, b nonché d–l della legge del 22 giugno 2007[^147] sullo Stato ospite;
-- d.[^148] le persone giuridiche di diritto privato, purché assumano compiti pubblici della Confederazione, di un Cantone o di un Comune
+- c.[^150] i beneficiari istituzionali di privilegi, immunità e facilitazioni di cui all’articolo 2 capoverso 1 lettere a, b nonché d–l della legge del 22 giugno 2007[^151] sullo Stato ospite;
+- d.[^152] le persone giuridiche di diritto privato, purché assumano compiti pubblici della Confederazione, di un Cantone o di un Comune
 
-###### Art. 39a[^149] Finanziamento di misure collaterali
+###### Art. 39a[^153] Finanziamento di misure collaterali
 
 Il Consiglio federale può assegnare una parte dei proventi delle tasse di concessione di cui all’articolo 39 per misure collaterali quali la ricerca o studi inerenti alle tecnologie di radiocomunicazione.
 
-###### Art. 40[^150] Tasse amministrative
+###### Art. 40[^154] Tasse amministrative
 
 <sup>1</sup>
 
 L’autorità competente riscuote tasse amministrative a copertura dei costi delle sue decisioni e prestazioni, in particolare per:
 
-- a.[^151] la vigilanza sui fornitori di servizi di telecomunicazione;
-- b.[^152] le decisioni in materia di accesso, messa a disposizione dei dati elenco, interoperabilità e coutenza di impianti;
+- a.[^155] la vigilanza sui fornitori di servizi di telecomunicazione;
+- b.[^156] le decisioni in materia di accesso, messa a disposizione dei dati elenco, interoperabilità e coutenza di impianti;
 - c. la composizione di controversie tra clienti e fornitori di servizi di telecomunicazione o di servizi a valore aggiunto;
-- d.[^153] il rilascio, la modifica e l’annullamento di concessioni per il servizio universale e di concessioni di radiocomunicazione, la vigilanza in materia nonché la registrazione dell’utilizzazione delle frequenze;
+- d.[^157] il rilascio, la modifica e l’annullamento di concessioni per il servizio universale e di concessioni di radiocomunicazione, la vigilanza in materia nonché la registrazione dell’utilizzazione delle frequenze;
 - e. l’amministrazione e il controllo tecnico dello spettro delle frequenze e delle posizioni orbitali dei satelliti;
 - f. l’amministrazione, l’attribuzione e la revoca di elementi d’indirizzo;
 - g. la registrazione e il controllo degli impianti di telecomunicazione.
 
-<sup>1bis</sup> Non sono riscosse tasse amministrative secondo il capoverso 1 lettere d ed e per le concessioni di radiocomunicazione rilasciate all’esercito, alla protezione civile, al Corpo delle guardie di confine, alla polizia, ai pompieri, ai servizi di protezione e di salvataggio che operano esclusivamente nell’interesse pubblico, nonché agli stati maggiori di comando civili.[^154]
+<sup>1bis</sup> Non sono riscosse tasse amministrative secondo il capoverso 1 lettere d ed e per le concessioni di radiocomunicazione rilasciate all’esercito, alla protezione civile, al Corpo delle guardie di confine, alla polizia, ai pompieri, ai servizi di protezione e di salvataggio che operano esclusivamente nell’interesse pubblico, nonché agli stati maggiori di comando civili.[^158]
 
 <sup>2</sup> Se un’attività ai sensi del capoverso 1 riguarda servizi di telecomunicazione o concessioni di radiocomunicazione che servono interamente o parzialmente alla diffusione di programmi radiotelevisivi, l’autorità può tener conto della limitata capacità finanziaria dell’emittente titolare di un diritto d’accesso che viene direttamente o indirettamente gravata dalla tassa.
 
@@ -784,7 +785,7 @@ L’autorità competente riscuote tasse amministrative a copertura dei costi del
 
 <sup>4</sup> Il DATEC può fissare limiti massimi di prezzo, segnatamente se il livello dei prezzi su un determinato mercato fa supporre che vi saranno abusi.
 
-###### Art. 41[^155] Determinazione e riscossione delle tasse
+###### Art. 41[^159] Determinazione e riscossione delle tasse
 
 Il Consiglio federale disciplina la riscossione delle tasse; fissa le modalità di finanziamento del servizio universale, nonché l’importo delle tasse per le concessioni di radiocomunicazione e delle tasse amministrative.
 
@@ -792,31 +793,31 @@ Il Consiglio federale disciplina la riscossione delle tasse; fissa le modalità 
 
 L’autorità competente per la riscossione delle tasse può esigere un’adeguata garanzia dalla persona assoggettata.
 
-# Capitolo 7: Segreto delle telecomunicazioni, protezione dei dati e protezione dei fanciulli e degli adolescenti[^156]
+# Capitolo 7: Segreto delle telecomunicazioni, protezione dei dati e protezione dei fanciulli e degli adolescenti[^160]
 
 ###### Art. 43 Obbligo del segreto
 
 Le persone che sono o erano incaricate di svolgere compiti di servizio nell’ambito delle telecomunicazioni non possono fornire a terzi indicazioni sul traffico delle telecomunicazioni di utenti e non devono offrire a nessuno l’occasione di fornire indicazioni di questo genere.
 
-###### Art. 44[^157]
+###### Art. 44[^161]
 
 ###### Art. 45 Informazioni
 
 <sup>1</sup> L’utente può richiedere al fornitore di servizi di telecomunicazione informazioni sui dati impiegati per l’allestimento della fattura, in particolare sugli elementi di indirizzo, sull’ora della comunicazione e sulla retribuzione dovuta.
 
-<sup>2</sup> Chiunque abbisogni di questi dati per l’identificazione di comunicazioni stabilite abusivamente o di pubblicità di massa effettuata in modo sleale può richiedere al fornitore del servizio di telecomunicazione di fornirgli informazioni sul nome e l’indirizzo degli utenti mediante il cui collegamento sono state stabilite le comunicazioni.[^158]
+<sup>2</sup> Chiunque abbisogni di questi dati per l’identificazione di comunicazioni stabilite abusivamente o di pubblicità di massa effettuata in modo sleale può richiedere al fornitore del servizio di telecomunicazione di fornirgli informazioni sul nome e l’indirizzo degli utenti mediante il cui collegamento sono state stabilite le comunicazioni.[^162]
 
-###### Art. 45a[^159] Protezione dei fanciulli e degli adolescenti[^160]
+###### Art. 45a[^163] Protezione dei fanciulli e degli adolescenti[^164]
 
-<sup>1</sup> Il Consiglio federale può emanare disposizioni volte a proteggere i fanciulli e gli adolescenti dai pericoli derivanti dall’utilizzazione dei servizi di telecomunicazione. Può segnatamente obbligare i fornitori di servizi d’accesso a Internet a consigliare i loro clienti sulle possibili misure in materia di protezione dei fanciulli e degli adolescenti.[^161]
+<sup>1</sup> Il Consiglio federale può emanare disposizioni volte a proteggere i fanciulli e gli adolescenti dai pericoli derivanti dall’utilizzazione dei servizi di telecomunicazione. Può segnatamente obbligare i fornitori di servizi d’accesso a Internet a consigliare i loro clienti sulle possibili misure in materia di protezione dei fanciulli e degli adolescenti.[^165]
 
 <sup>2</sup> Il Consiglio federale può determinare le misure di lotta appropriate e necessarie.
 
-###### Art. 45b[^162] Dati relativi all’ubicazione
+###### Art. 45b[^166] Dati relativi all’ubicazione
 
 I fornitori di servizi di telecomunicazione possono elaborare dati relativi all’ubicazione dei loro clienti soltanto per fornire e fatturare servizi di telecomunicazione; possono farlo anche per servizi d’altro genere se i clienti hanno dato previamente il loro consenso oppure se i dati sono previamente resi anonimi.
 
-###### Art. 45c[^163] Dati memorizzati su apparecchi di terzi
+###### Art. 45c[^167] Dati memorizzati su apparecchi di terzi
 
 L’elaborazione, attraverso la trasmissione mediante telecomunicazione, di dati memorizzati su apparecchi di terzi è autorizzata unicamente:
 
@@ -827,17 +828,17 @@ L’elaborazione, attraverso la trasmissione mediante telecomunicazione, di dati
 
 Il Consiglio federale disciplina in particolare l’identificazione del collegamento che ha stabilito la chiamata, la deviazione della stessa, l’impiego di dati relativi al traffico delle telecomunicazioni nonché la sicurezza dei servizi di telecomunicazione contro le intercettazioni e le ingerenze non autorizzate. In tale contesto, tiene conto della protezione della personalità degli utenti e degli interessi pubblici preponderanti.
 
-###### Art. 46a[^164] Protezione dei fanciulli e degli adolescenti
+###### Art. 46a[^168] Protezione dei fanciulli e degli adolescenti
 
 <sup>1</sup> Il Consiglio federale può emanare disposizioni volte a proteggere i fanciulli e gli adolescenti dai pericoli derivanti dall’utilizzazione dei servizi di telecomunicazione. Può segnatamente obbligare i fornitori di servizi d’accesso a Internet a consigliare i loro clienti sulle possibili misure in materia di protezione dei fanciulli e degli adolescenti.
 
-<sup>2</sup> Allo scopo di cancellare tempestivamente e su scala internazionale informazioni dai contenuti pornografici ai sensi dell’articolo 197 capoversi 4 e 5 del Codice penale[^165], l’UFCOM, l’Ufficio federale di polizia e i servizi cantonali competenti coordinano misure adeguate. Possono sostenere e far capo a servizi di segnalazione gestiti da terzi nonché ad autorità all’estero. Il Consiglio federale disciplina i dettagli.
+<sup>2</sup> Allo scopo di cancellare tempestivamente e su scala internazionale informazioni dai contenuti pornografici ai sensi dell’articolo 197 capoversi 4 e 5 del Codice penale[^169], l’UFCOM, l’Ufficio federale di polizia e i servizi cantonali competenti coordinano misure adeguate. Possono sostenere e far capo a servizi di segnalazione gestiti da terzi nonché ad autorità all’estero. Il Consiglio federale disciplina i dettagli.
 
 <sup>3</sup> I fornitori di servizi di telecomunicazione dissimulano le informazioni dai contenuti pornografici ai sensi dell’articolo 197 capoversi 4 e 5 del Codice penale segnalate loro dall’Ufficio federale di polizia. I fornitori di servizi di telecomunicazione segnalano all’Ufficio federale di polizia casi sospetti di informazioni dai contenuti pornografici ai sensi dell’articolo 197 capoversi 4 e 5 del Codice penale scoperti casualmente nel quadro della loro attività o segnalati loro per scritto da terzi.
 
 # Capitolo 8: Interessi nazionali importanti
 
-###### Art. 47[^166] Comunicazione a garanzia della sicurezza
+###### Art. 47[^170] Comunicazione a garanzia della sicurezza
 
 <sup>1</sup> Il Consiglio federale determina i servizi di telecomunicazione che i fornitori di servizi di telecomunicazione devono assicurare affinché l’esercito, la protezione civile, il Corpo delle guardie di confine, la polizia, i pompieri, i servizi di protezione e di salvataggio nonché gli stati maggiori di comando civili possano adempiere i propri compiti in tutte le situazioni.
 
@@ -847,15 +848,15 @@ Il Consiglio federale disciplina in particolare l’identificazione del collegam
 
 <sup>4</sup> Può obbligare il personale necessario a prestare servizio se una situazione straordinaria lo richiede.
 
-<sup>5</sup> Sono fatte salve le disposizioni della legge militare del 3 febbraio 1995[^167] riguardanti la requisizione e la facoltà del generale di disporre.
+<sup>5</sup> Sono fatte salve le disposizioni della legge militare del 3 febbraio 1995[^171] riguardanti la requisizione e la facoltà del generale di disporre.
 
 ###### Art. 48 Limitazione del traffico delle telecomunicazioni
 
-<sup>1</sup> Il Consiglio federale può ordinare la sorveglianza, la restrizione o l’interruzione del traffico delle telecomunicazioni qualora una situazione straordinaria o altri importanti interessi nazionali lo esigano. Disciplina l’indennizzo per l’attuazione di tali misure tenendo in debito conto gli interessi delle persone incaricate.[^168]
+<sup>1</sup> Il Consiglio federale può ordinare la sorveglianza, la restrizione o l’interruzione del traffico delle telecomunicazioni qualora una situazione straordinaria o altri importanti interessi nazionali lo esigano. Disciplina l’indennizzo per l’attuazione di tali misure tenendo in debito conto gli interessi delle persone incaricate.[^172]
 
 <sup>2</sup> Le misure di cui al capoverso 1 non danno diritto né al risarcimento dei danni né al rimborso di tasse.
 
-###### Art. 48a[^169] Sicurezza
+###### Art. 48a[^173] Sicurezza
 
 <sup>1</sup> I fornitori di servizi di telecomunicazione lottano contro le manipolazioni non autorizzate degli impianti di telecomunicazione commesse con trasmissioni mediante telecomunicazione. Al fine di proteggere gli impianti, sono autorizzati a deviare o a impedire le comunicazioni e a dissimulare informazioni.
 
@@ -876,37 +877,37 @@ Al fine di proteggere dai pericoli, prevenire i danni e ridurre i rischi, il Con
 
 <sup>1</sup>
 
-È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque, incaricato di compiti di servizio nell’ambito delle telecomunicazioni:[^170]
+È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque, incaricato di compiti di servizio nell’ambito delle telecomunicazioni:[^174]
 
 - a. contraffà o dissimula informazioni;
 - b. dà occasione ad altri di contraffare o dissimulare informazioni.
 
-<sup>2</sup> Chiunque, per dolo, induce una persona incaricata di compiti di servizio nell’ambito delle telecomunicazioni a contraffare o a dissimulare informazioni, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^171]
+<sup>2</sup> Chiunque, per dolo, induce una persona incaricata di compiti di servizio nell’ambito delle telecomunicazioni a contraffare o a dissimulare informazioni, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^175]
 
 ###### Art. 50 Utilizzazione non autorizzata di informazioni
 
-Chiunque riceve, mediante un impianto di telecomunicazione, informazioni non pubbliche che non gli sono destinate e le utilizza abusivamente o le comunica a terzi, è punito con una pena detentiva sino a un anno o con una pena pecuniaria.[^172]
+Chiunque riceve, mediante un impianto di telecomunicazione, informazioni non pubbliche che non gli sono destinate e le utilizza abusivamente o le comunica a terzi, è punito con una pena detentiva sino a un anno o con una pena pecuniaria.[^176]
 
-###### Art. 51[^173]
+###### Art. 51[^177]
 
 ###### Art. 52 Contravvenzioni
 
 <sup>1</sup>
 
-È punito con una multa sino a 100 000 franchi chiunque:[^174]
+È punito con una multa sino a 100 000 franchi chiunque:[^178]
 
-- a.[^175] ...
-- b.[^176]
+- a.[^179] ...
+- b.[^180]
   utilizza lo spettro delle frequenze:
   - 1. senza la necessaria concessione,
   - 2. senza previa notifica, se richiesta,
   - 3. senza essere titolare del certificato di capacità necessario, o
   - 4. violando le disposizioni d’utilizzo o la concessione;
-- c.[^177] mette in servizio elementi di indirizzo gestiti a livello nazionale senza esserne autorizzato;
-- d.[^178] importa, offre, mette a disposizione sul mercato o mette in servizio impianti di telecomunicazione non conformi alle prescrizioni;
+- c.[^181] mette in servizio elementi di indirizzo gestiti a livello nazionale senza esserne autorizzato;
+- d.[^182] importa, offre, mette a disposizione sul mercato o mette in servizio impianti di telecomunicazione non conformi alle prescrizioni;
 - e. installa o esercita impianti di telecomunicazione non conformi alle prescrizioni;
 - f. cede impianti di telecomunicazione a persone non autorizzate;
-- g.[^179] fabbrica, importa, offre, mette a disposizione sul mercato, possiede, mette in servizio, installa o esercita impianti di telecomunicazione o altri dispositivi destinati a interferire nel traffico delle telecomunicazioni o nella radiodiffusione oppure a impedirli.
+- g.[^183] fabbrica, importa, offre, mette a disposizione sul mercato, possiede, mette in servizio, installa o esercita impianti di telecomunicazione o altri dispositivi destinati a interferire nel traffico delle telecomunicazioni o nella radiodiffusione oppure a impedirli.
 
 <sup>2</sup> Se l’atto avviene per negligenza, la multa può ammontare fino a 50 000 franchi.
 
@@ -916,11 +917,11 @@ Chiunque riceve, mediante un impianto di telecomunicazione, informazioni non pub
 
 ###### Art. 54 Altre disposizioni penali
 
-Sono applicabili gli articoli 14–18 della legge federale del 22 marzo 1974[^180] sul diritto penale amministrativo<sup>©RS_313.0_b®</sup>.
+Sono applicabili gli articoli 14–18 della legge federale del 22 marzo 1974[^184] sul diritto penale amministrativo<sup>©RS_313.0_b®</sup>.
 
 ###### Art. 55 Competenza
 
-<sup>1</sup> Le infrazioni di cui agli articoli 52–54 sono perseguite e giudicate dal DATEC secondo le prescrizioni della legge federale del 22 marzo 1974[^181] sul diritto penale amministrativo<sup>©RS_313.0_b®</sup>.
+<sup>1</sup> Le infrazioni di cui agli articoli 52–54 sono perseguite e giudicate dal DATEC secondo le prescrizioni della legge federale del 22 marzo 1974[^185] sul diritto penale amministrativo<sup>©RS_313.0_b®</sup>.
 
 <sup>2</sup> Il DATEC può delegare all’UFCOM il perseguimento e il giudizio delle infrazioni come pure l’esecuzione della decisione.
 
@@ -944,19 +945,19 @@ Sono applicabili gli articoli 14–18 della legge federale del 22 marzo 1974[^18
 
 # Capitolo 11: Vigilanza e rimedi giuridici
 
-###### Art. 58[^182] Vigilanza
+###### Art. 58[^186] Vigilanza
 
 <sup>1</sup> L’UFCOM vigila affinché il diritto internazionale delle telecomunicazioni, la presente legge, le prescrizioni d’esecuzione e le concessioni siano rispettati. Può delegare singoli compiti di vigilanza a organizzazioni di diritto privato e collaborare con esse.
 
 <sup>2</sup>
 
-Se accerta una violazione del diritto, l’UFCOM può:[^183]
+Se accerta una violazione del diritto, l’UFCOM può:[^187]
 
 - a. esigere che la persona fisica o giuridica responsabile della violazione vi ponga rimedio o prenda i provvedimenti necessari per evitare ch’essa abbia a ripetersi; questa persona deve comunicare all’UFCOM le disposizioni prese;
 - b. esigere che la persona fisica o giuridica responsabile della violazione versi alla Confederazione i proventi così conseguiti;
 - c. completare la concessione con oneri;
 - d. limitare, sospendere, revocare o ritirare la concessione oppure limitare, sospendere o vietare completamente l’attività della persona fisica o giuridica responsabile della violazione;
-- e.[^184] ritirare il certificato di capacità o imporre oneri al suo titolare.
+- e.[^188] ritirare il certificato di capacità o imporre oneri al suo titolare.
 
 <sup>3</sup> L’UFCOM ritira la concessione se le condizioni essenziali per il suo rilascio non sono più adempiute.
 
@@ -966,9 +967,9 @@ Se accerta una violazione del diritto, l’UFCOM può:[^183]
 
 ###### Art. 59 Obbligo d’informazione
 
-<sup>1</sup> Le persone sottostanti alla presente legge devono fornire all’autorità competente le informazioni necessarie alla sua esecuzione e alla sua valutazione.[^185]
+<sup>1</sup> Le persone sottostanti alla presente legge devono fornire all’autorità competente le informazioni necessarie alla sua esecuzione e alla sua valutazione.[^189]
 
-<sup>2</sup> Sono tenute a presentare regolarmente all’UFCOM i dati necessari all’allestimento di una statistica ufficiale sulle telecomunicazioni.[^186]
+<sup>2</sup> Sono tenute a presentare regolarmente all’UFCOM i dati necessari all’allestimento di una statistica ufficiale sulle telecomunicazioni.[^190]
 
 <sup>2bis</sup>
 
@@ -977,13 +978,13 @@ I dati raccolti o comunicati a scopi statistici possono essere utilizzati per al
 - a. una legge federale lo permette espressamente;
 - b. la persona interessata vi acconsente per scritto;
 - c. essi servono per valutare la legislazione sulle telecomunicazioni; o
-- d. essi servono quale base per l’adozione delle necessarie decisioni regolatrici.[^187]
+- d. essi servono quale base per l’adozione delle necessarie decisioni regolatrici.[^191]
 
-<sup>2ter</sup> L’UFCOM può pubblicare le quote di mercato.[^188]
+<sup>2ter</sup> L’UFCOM può pubblicare le quote di mercato.[^192]
 
 <sup>3</sup> Il Consiglio federale disciplina i dettagli.
 
-###### Art. 60[^189] Sanzioni amministrative
+###### Art. 60[^193] Sanzioni amministrative
 
 <sup>1</sup> L’impresa che viola il diritto applicabile, la concessione o una decisione passata in giudicato può essere tenuta a pagare un importo che può raggiungere il 10 per cento della cifra d’affari media realizzata in Svizzera nel corso degli ultimi tre esercizi.
 
@@ -991,7 +992,7 @@ I dati raccolti o comunicati a scopi statistici possono essere utilizzati per al
 
 <sup>3</sup> Per valutare l’importo della sanzione, l’autorità competente tiene conto in particolare della gravità della violazione e delle condizioni finanziarie dell’impresa.
 
-###### Art. 61[^190]
+###### Art. 61[^194]
 
 # Capitolo 12: Disposizioni finali
 
@@ -1003,37 +1004,37 @@ I dati raccolti o comunicati a scopi statistici possono essere utilizzati per al
 
 <sup>2</sup> Il Consiglio federale può delegare all’UFCOM l’adozione delle necessarie prescrizioni amministrative e tecniche.
 
-###### Art. 63[^191]
+###### Art. 63[^195]
 
-###### Art. 64 Cooperazione e accordi internazionali[^192]
+###### Art. 64 Cooperazione e accordi internazionali[^196]
 
 <sup>1</sup> Il Consiglio federale può concludere accordi internazionali che rientrano nel campo d’applicazione della presente legge.
 
 <sup>2</sup> In materia di accordi internazionali dal contenuto tecnico o amministrativo, può delegare questa competenza all’UFCOM.
 
-<sup>3</sup> La ComCom assume a livello internazionale i compiti che rientrano nel suo settore di competenza e rappresenta la Svizzera in seno alle organizzazioni internazionali interessate.[^193]
+<sup>3</sup> La ComCom assume a livello internazionale i compiti che rientrano nel suo settore di competenza e rappresenta la Svizzera in seno alle organizzazioni internazionali interessate.[^197]
 
-<sup>4</sup> L’UFCOM rappresenta gli interessi della Svizzera in seno alle organizzazioni e ai forum internazionali, segnatamente nel settore della governanza di Internet.[^194]
+<sup>4</sup> L’UFCOM rappresenta gli interessi della Svizzera in seno alle organizzazioni e ai forum internazionali, segnatamente nel settore della governanza di Internet.[^198]
 
-<sup>5</sup> Per rafforzare la tutela degli interessi della Svizzera, nel suo ambito di competenza l’UFCOM può assegnare a organizzazioni che ne fanno richiesta aiuti finanziari che non sono concessi nel quadro di accordi internazionali secondo i capoversi 1 e 2.[^195]
+<sup>5</sup> Per rafforzare la tutela degli interessi della Svizzera, nel suo ambito di competenza l’UFCOM può assegnare a organizzazioni che ne fanno richiesta aiuti finanziari che non sono concessi nel quadro di accordi internazionali secondo i capoversi 1 e 2.[^199]
 
-<sup>6</sup> L’importo dell’aiuto finanziario dipende dall’importanza dell’organizzazione, del progetto o del provvedimento a tutela degli interessi della Svizzera e dalle altre possibilità di finanziamento del beneficiario. Ammonta al massimo al 66 per cento del costo totale della prestazione per cui è stanziato l’aiuto.[^196]
+<sup>6</sup> L’importo dell’aiuto finanziario dipende dall’importanza dell’organizzazione, del progetto o del provvedimento a tutela degli interessi della Svizzera e dalle altre possibilità di finanziamento del beneficiario. Ammonta al massimo al 66 per cento del costo totale della prestazione per cui è stanziato l’aiuto.[^200]
 
 ###### Art. 65 Diritto previgente: abrogazione
 
-La legge sulle telecomunicazioni del 21 giugno 1991<sup>©RU_1992_58®</sup>[^197] è abrogata.
+La legge sulle telecomunicazioni del 21 giugno 1991<sup>©RU_1992_58®</sup>[^201] è abrogata.
 
 ## Sezione 2: Disposizioni transitorie
 
-###### Art. 66 a 68[^198]
+###### Art. 66 a 68[^202]
 
-###### Art. 68a[^199] Disposizioni transitorie relative alla modifica del 24 marzo 2006
+###### Art. 68a[^203] Disposizioni transitorie relative alla modifica del 24 marzo 2006
 
 <sup>1</sup> I servizi offerti nell’ambito di una concessione di servizi di telecomunicazione al momento dell’entrata in vigore della modifica della presente legge del 24 marzo 2006 sono considerati notificati ai sensi dell’articolo 4 capoverso 1. Le concessioni di radiocomunicazione che fanno parte delle concessioni di servizi di telecomunicazione soppresse rimangono valide e assumono gli oneri e le condizioni di queste ultime.
 
 <sup>2</sup> La concessione per il servizio universale rilasciata secondo il vecchio diritto è retta da questo sino alla scadenza.
 
-###### Art. 69[^200]
+###### Art. 69[^204]
 
 ## Sezione 3: Referendum ed entrata in vigore
 
@@ -1043,15 +1044,15 @@ La legge sulle telecomunicazioni del 21 giugno 1991<sup>©RU_1992_58®</sup>[^19
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-<sup>3</sup> ... [^201]
+<sup>3</sup> ... [^205]
 
-Data dell’entrata in vigore 1° gennaio 1998:[^202] <br>Art. 56, 57, 64, 67, 68: 20 ottobre 1997
+Data dell’entrata in vigore 1° gennaio 1998:[^206] <br>Art. 56, 57, 64, 67, 68: 20 ottobre 1997
 
 Allegato
 
 # Modifica del diritto vigente
 
-... [^203]
+... [^207]
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
@@ -1097,162 +1098,166 @@ Allegato
 [^42]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
 [^43]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
 [^44]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^45]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^46]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^47]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^48]: Per. introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^49]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^45]: Nuovo testo giusta l’all. 1 n. II 68 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^46]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^47]: Nuovo testo del secondo per. giusta l’all. 1 n. II 68 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^48]: Nuovo testo giusta l’all. 1 n. II 68 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^49]: Nuovo testo giusta l’all. 1 n. II 68 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^50]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
 [^51]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^52]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^53]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^52]: Per. introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^53]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
 [^54]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^55]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^56]: Abrogata dall’all. n. 5 della L del 13 dic. 2002 sui disabili, con effetto dal 1° gen. 2004 (RU 2003 4487; FF 2001 1477).
-[^57]: Questo elenco non è più aggiornato. Vedi ora: il cpv. 3 nonché l’art. 15 dell’O del 9 mar. 2007 sui servizi di telecomunicazione (RS 784.101.1).
-[^58]: Introdotto dall’all. n. 5 della L del 13 dic. 2002 sui disabili, in vigore dal 1° gen. 2004 (RU 2003 4487; FF 2001 1477).
-[^59]: Nuovo testo del per. giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^60]: Abrogato dal n. I della LF del 24 mar. 2006, con effetto dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^61]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^62]: Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^63]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^64]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^65]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^66]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^55]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^56]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^57]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^58]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^59]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^60]: Abrogata dall’all. n. 5 della L del 13 dic. 2002 sui disabili, con effetto dal 1° gen. 2004 (RU 2003 4487; FF 2001 1477).
+[^61]: Questo elenco non è più aggiornato. Vedi ora: il cpv. 3 nonché l’art. 15 dell’O del 9 mar. 2007 sui servizi di telecomunicazione (RS 784.101.1).
+[^62]: Introdotto dall’all. n. 5 della L del 13 dic. 2002 sui disabili, in vigore dal 1° gen. 2004 (RU 2003 4487; FF 2001 1477).
+[^63]: Nuovo testo del per. giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^64]: Abrogato dal n. I della LF del 24 mar. 2006, con effetto dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^65]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^66]: Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
 [^67]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^68]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^68]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
 [^69]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^70]: Nuovo testo del per. giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^71]: Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Abrogato dal n. I della LF del 22 mar. 2019, con effetto dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^70]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^71]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
 [^72]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^73]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^74]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^75]: Nuovo testo giusta dall’all. n. II 2 della LF del 24 mar. 2006 sulla radiotelevisione, in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
-[^76]: RS 784.40
-[^77]: Nuovo testo del per. giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^73]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^74]: Nuovo testo del per. giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^75]: Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Abrogato dal n. I della LF del 22 mar. 2019, con effetto dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^76]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^77]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
 [^78]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^79]: RS 172.021
-[^80]: Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Abrogato dal n. I della LF del 22 mar. 2019, con effetto dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^81]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^82]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^83]: Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo esto giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^84]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^79]: Nuovo testo giusta dall’all. n. II 2 della LF del 24 mar. 2006 sulla radiotelevisione, in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
+[^80]: RS 784.40
+[^81]: Nuovo testo del per. giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^82]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^83]: RS 172.021
+[^84]: Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Abrogato dal n. I della LF del 22 mar. 2019, con effetto dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
 [^85]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^86]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^87]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^88]: Nuovo testo giusta dall’all. n. II 2 della LF del 24 mar. 2006 sulla radiotelevisione, in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
-[^89]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^90]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^91]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^92]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^86]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^87]: Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^88]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^89]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^90]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^91]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^92]: Nuovo testo giusta dall’all. n. II 2 della LF del 24 mar. 2006 sulla radiotelevisione, in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
 [^93]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^94]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^95]: RS 611.0
+[^94]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^95]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
 [^96]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
 [^97]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^98]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^99]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^100]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^101]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^102]: RS 946.51
-[^103]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^104]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^98]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^99]: RS 611.0
+[^100]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^101]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^102]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^103]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^104]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
 [^105]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^106]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
-[^107]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^108]: Nuova espr. giusta l’all. n. 4 della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401). Di detta mod. è tenuto conto in tutto il presente testo.
-[^109]: Nuova espr. giusta l’all. n. 4 della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401). Di detta mod. è tenuto conto in tutto il presente testo.
-[^110]: Per. introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^111]: Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^112]: Introdotto dall’all. n. 4 della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^113]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^114]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^115]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^116]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^117]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^106]: RS 946.51
+[^107]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^108]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^109]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^110]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
+[^111]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^112]: Nuova espr. giusta l’all. n. 4 della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401). Di detta mod. è tenuto conto in tutto il presente testo.
+[^113]: Nuova espr. giusta l’all. n. 4 della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401). Di detta mod. è tenuto conto in tutto il presente testo.
+[^114]: Per. introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^115]: Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^116]: Introdotto dall’all. n. 4 della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^117]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
 [^118]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^119]: Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo giusta l’all. n. 2 della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
-[^120]: Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^121]: Introdotto dall’all. n. II 13 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+[^119]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^120]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^121]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
 [^122]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^123]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^124]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^125]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^126]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^127]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^128]: Nuovo testo del per. giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^129]: Introdotto dall’all. n. II 2 della LF del 24 mar. 2006 sulla radiotelevisione, in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
-[^130]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^131]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^132]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^133]: Nuova espr. giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599). Di detta mod. è tenuto conto in tutto il presente testo.
-[^134]: RS 711
-[^135]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^136]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^137]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^138]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^139]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^140]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^141]: Nuovo testo giusta l’all. n. II 2 della LF del 24 mar. 2006 sulla radiotelevisione, in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
-[^142]: RS 784.40
-[^143]: Nuovo testo giusta l’all. n. 4 della LF del 26 set. 2014, in vigore dal 1° dic. 2017 (RU 2016 2131, 2017 5929; FF 2013 4237).
-[^144]: Nuovo testo giusta l’all. n. 4 della LF del 26 set. 2014, in vigore dal 1° dic. 2017 (RU 2016 2131, 2017 5929; FF 2013 4237).
-[^145]: Introdotto dall’all. n. 4 della LF del 26 set. 2014, in vigore dal 1° dic. 2017 (RU 2016 2131, 2017 5929; FF 2013 4237).
-[^146]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^147]: RS 192.12
-[^148]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^149]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^150]: Nuovo testo giusta l’art. 106 n. 2 della LF del 24 mar. 2006 sulla radiotelevisione, in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
-[^151]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^123]: Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo giusta l’all. n. 2 della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
+[^124]: Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^125]: Introdotto dall’all. n. II 13 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+[^126]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^127]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^128]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^129]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^130]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^131]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^132]: Nuovo testo del per. giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^133]: Introdotto dall’all. n. II 2 della LF del 24 mar. 2006 sulla radiotelevisione, in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
+[^134]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^135]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^136]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^137]: Nuova espr. giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599). Di detta mod. è tenuto conto in tutto il presente testo.
+[^138]: RS 711
+[^139]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^140]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^141]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^142]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^143]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^144]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^145]: Nuovo testo giusta l’all. n. II 2 della LF del 24 mar. 2006 sulla radiotelevisione, in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
+[^146]: RS 784.40
+[^147]: Nuovo testo giusta l’all. n. 4 della LF del 26 set. 2014, in vigore dal 1° dic. 2017 (RU 2016 2131, 2017 5929; FF 2013 4237).
+[^148]: Nuovo testo giusta l’all. n. 4 della LF del 26 set. 2014, in vigore dal 1° dic. 2017 (RU 2016 2131, 2017 5929; FF 2013 4237).
+[^149]: Introdotto dall’all. n. 4 della LF del 26 set. 2014, in vigore dal 1° dic. 2017 (RU 2016 2131, 2017 5929; FF 2013 4237).
+[^150]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^151]: RS 192.12
 [^152]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^153]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^154]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^153]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^154]: Nuovo testo giusta l’art. 106 n. 2 della LF del 24 mar. 2006 sulla radiotelevisione, in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
 [^155]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
 [^156]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^157]: Abrogato dal n. II 31 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^158]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^159]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^160]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° lug. 2021 (RU 2020 6159; FF 2017 5599).
-[^161]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° lug. 2021 (RU 2020 6159; FF 2017 5599).
-[^162]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^157]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^158]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^159]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^160]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^161]: Abrogato dal n. II 31 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^162]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
 [^163]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^164]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^165]: RS 311.0
-[^166]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^167]: RS 510.10
-[^168]: Nuovo testo del per. giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^169]: Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921 939; FF 2003 6883). Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^170]: Nuovo testo giusta l’art. 333 del Codice penale , nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-[^171]: Nuovo testo giusta l’art. 333 del Codice penale , nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-[^172]: Nuovo testo giusta l’art. 333 del Codice penale , nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-[^173]: Abrogato dall’all. n. 4 della LF del 16 giu. 2017, con effetto dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^164]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° lug. 2021 (RU 2020 6159; FF 2017 5599).
+[^165]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° lug. 2021 (RU 2020 6159; FF 2017 5599).
+[^166]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^167]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^168]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^169]: RS 311.0
+[^170]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^171]: RS 510.10
+[^172]: Nuovo testo del per. giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^173]: Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921 939; FF 2003 6883). Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
 [^174]: Nuovo testo giusta l’art. 333 del Codice penale , nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-[^175]: Abrogata dal n. I della LF del 22 mar. 2019, con effetto dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^176]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^177]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^178]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^179]: Introdotta dall’all. n. 4 della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^180]: RS 313.0
-[^181]: RS 313.0
-[^182]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^183]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^184]: Introdotta dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^185]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^186]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^187]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^188]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^189]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^190]: Abrogato dall’all. n. 86 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^191]: Abrogato dall’all. n. 86 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^192]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^193]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^194]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^195]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^196]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^197]: [RU 1992 581, 1993 901 all. n. 18]
-[^198]: Abrogati dal n. II 31 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^199]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^200]: Abrogato dal n. II 31 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^201]: Abrogato dal n. II 31 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^202]: DCF del 6 ott. 1997.
-[^203]: Le mod. possono essere consultate alla RU 1997 2187.
+[^175]: Nuovo testo giusta l’art. 333 del Codice penale , nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+[^176]: Nuovo testo giusta l’art. 333 del Codice penale , nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+[^177]: Abrogato dall’all. n. 4 della LF del 16 giu. 2017, con effetto dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^178]: Nuovo testo giusta l’art. 333 del Codice penale , nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+[^179]: Abrogata dal n. I della LF del 22 mar. 2019, con effetto dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^180]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^181]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^182]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^183]: Introdotta dall’all. n. 4 della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^184]: RS 313.0
+[^185]: RS 313.0
+[^186]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^187]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^188]: Introdotta dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^189]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^190]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^191]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^192]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^193]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^194]: Abrogato dall’all. n. 86 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^195]: Abrogato dall’all. n. 86 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^196]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^197]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^198]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^199]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^200]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^201]: [RU 1992 581, 1993 901 all. n. 18]
+[^202]: Abrogati dal n. II 31 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^203]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^204]: Abrogato dal n. II 31 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^205]: Abrogato dal n. II 31 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^206]: DCF del 6 ott. 1997.
+[^207]: Le mod. possono essere consultate alla RU 1997 2187.
