@@ -4,8 +4,8 @@ sr: "832.312.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/27"
 title: "Verordnung vom 27. September 1999 über die sichere Verwendung von Kranen (Kranverordnung)"
 lang: "de"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/27/20100701/de/xml/fedlex-data-admin-ch-eli-cc-2000-27-20100701-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/27/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2000-27-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die sichere Verwendung von Kranen
 
 (Kranverordnung)
 
-vom 27. September 1999 (Stand am 1. Juli 2010)
+vom 27. September 1999 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -45,9 +45,9 @@ Als Krane im Sinne dieser Verordnung gelten Hebegeräte, welche die folgenden Me
 
 Die Krane werden in folgende Kategorien eingeteilt:
 
-- a. Fahrzeugkrane wie Autokrane, Mobilkrane, Raupenkrane, Anhängerkrane, mit Seilwinde ausgerüstete Schienenkrane und Teleskopstapler sowie Lastwagenladekrane mit einem Lastmoment von mehr als 400 000 Nm oder einer Auslegerlänge von mehr als 22 m;
+- a.[^5] Fahrzeugkrane wie Autokrane, Mobilkrane, Raupenkrane, Anhängerkrane, Lastwagenladekrane mit einem Lastmoment von mehr als 400 000 Nm oder einer Auslegerlänge von mehr als 22 m, mit Seilwinde ausgerüstete Schienenkrane sowie mit Seilwinde ausgerüstete Teleskopstapler;
 - b. Turmdrehkrane wie Obendreher-, Untendreher- und Wippkrane;
-- c. übrige Krane wie Portalkrane, Brückenkrane, Auslegerkrane, Drehkrane, ohne Seilwinde ausgerüstete Schienenkrane und Teleskopstapler sowie Lastwagenladekrane mit einem Lastmoment von höchstens 400 000 Nm und einer Auslegerlänge von höchstens 22 m.
+- c.[^6] übrige Krane wie Portalkrane, Brückenkrane, Auslegerkrane, Drehkrane, Lastwagenladekrane mit einem Lastmoment von höchstens 400 000 Nm und einer Auslegerlänge von höchstens 22 m, ohne Seilwinde ausgerüstete Schienenkrane sowie ohne Seilwinde ausgerüstete Teleskopstapler.
 
 <sup>3</sup>
 
@@ -56,9 +56,9 @@ Nicht als Krane gelten:
 - a. Geräte zum Heben von Personen;
 - b. Baumaschinen, deren Ausrüstungen für Erdbewegungsarbeiten konzipiert sind und die mit einem Lasthaken ausgerüstet sind.
 
-###### Art. 3 Kranbuch und Konformitätserklärung[^5]
+###### Art. 3 Kranbuch und Konformitätserklärung[^7]
 
-<sup>1</sup> Zu jedem Kran gehört ein Kranbuch. Zu Kranen, die nach dem 31. Dezember 1996 in Verkehr gebracht worden sind, gehört zusätzlich die Konformitätserklärung des Herstellers nach Artikel 9 der Verordnung vom 19. Mai 2010[^6] über die Produktesicherheit. Diese Unterlagen sind so aufzubewahren, dass sie vom zuständigen Durchführungsorgan nach den Artikeln 47–51 VUV[^7] (Durchführungsorgan) auf Verlangen eingesehen werden können.[^8]
+<sup>1</sup> Zu jedem Kran gehört ein Kranbuch. Zu Kranen, die nach dem 31. Dezember 1996 in Verkehr gebracht worden sind, gehört zusätzlich die Konformitätserklärung des Herstellers nach Artikel 9 der Verordnung vom 19. Mai 2010[^8] über die Produktesicherheit. Diese Unterlagen sind so aufzubewahren, dass sie vom zuständigen Durchführungsorgan nach den Artikeln 47–51 VUV[^9] (Durchführungsorgan) auf Verlangen eingesehen werden können.[^10]
 
 <sup>2</sup>
 
@@ -70,13 +70,13 @@ Das Kranbuch muss mindestens die folgenden Angaben enthalten:
 - d. Baujahr;
 - e. die grundlegenden technischen Daten, insbesondere Masse, Gewichte, Traglasten und mögliche Rüstzustände.
 
-<sup>3</sup>
+<sup>3<sup></sup></sup>
 
-<sup></sup>Im Kranbuch sind zudem, in chronologischer Reihenfolge und mit Datum, Name und Unterschrift versehen, einzutragen:[^9]
+Im Kranbuch sind zudem, in chronologischer Reihenfolge und mit Datum, Name und Unterschrift versehen, einzutragen:[^11]
 
 - a. die Ergebnisse der Kontrollen nach Artikel 15;
 - b. die Instandhaltungs- und Änderungsarbeiten;
-- c.[^10] die Standorte und die zugehörigen Rüstzustände, ausser bei Fahrzeugkranen nach Artikel 2 Absatz 2 Buchstabe a sowie bei Lastwagenladekranen, Schienenkranen und Teleskopstaplern nach Artikel 2 Absatz 2 Buchstabe c;
+- c.[^12] die Standorte und die zugehörigen Rüstzustände, ausser bei Fahrzeugkranen nach Artikel 2 Absatz 2 Buchstabe a sowie bei Lastwagenladekranen, Schienenkranen und Teleskopstaplern nach Artikel 2 Absatz 2 Buchstabe c;
 - d. aussergewöhnliche Ereignisse, welche die Sicherheit des Kranes betreffen;
 - e. der Kraneigentümer.
 
@@ -92,7 +92,7 @@ Das Kranbuch muss mindestens die folgenden Angaben enthalten:
 
 <sup>4</sup> Ist der Aktionsbereich von Kranen durch Hindernisse eingeschränkt, sind Schutzmassnahmen zur Verhinderung von Kollisionen zu treffen.
 
-<sup>5</sup> Der Transport von Personen mit Kranen, die vom Hersteller nicht ausdrücklich dafür vorgesehen sind, ist verboten. Wo besondere Verhältnisse solche Transporte notwendig machen, muss vorher eine Ausnahmebewilligung der Schweizerischen Unfallversicherungsanstalt (SUVA) im Sinne von Artikel 69 VUV[^11] eingeholt werden.
+<sup>5</sup> Der Transport von Personen mit Kranen, die vom Hersteller nicht ausdrücklich dafür vorgesehen sind, ist verboten. Wo besondere Verhältnisse solche Transporte notwendig machen, muss vorher eine Ausnahmebewilligung der Schweizerischen Unfallversicherungsanstalt (SUVA) im Sinne von Artikel 69 VUV[^13] eingeholt werden.
 
 ###### Art. 5 Anforderungen an das Bedienungspersonal
 
@@ -102,7 +102,7 @@ Hebearbeiten mit Kranen dürfen nur von Personen durchgeführt werden, die:
 
 - a. auf Grund ihrer körperlichen und geistigen Verfassung eine sichere Bedienung des Kranes gewährleisten;
 - b. sich am Arbeitsplatz verständigen können;
-- c. zur Bedienung des benützten Kranes angeleitet sind.
+- c.[^14] für die Bedienung des benützten Kranes ausgebildet sind.
 
 <sup>2</sup>
 
@@ -110,9 +110,9 @@ Hebearbeiten mit Fahrzeug- und Turmdrehkranen dürfen nur von Personen durchgef�
 
 - a. Kranführerausweis;
 - b. Lernfahrausweis für die Auswahlzeit, wenn der oder die Lernende von einer Person, die seit mindestens drei Jahren einen Kranführerausweis besitzt, oder einem Vorgesetzten mit für diese Aufgabe geeigneter Berufserfahrung begleitet wird;
-- c. Lernfahrausweis für die Übungszeit, wenn der oder die Lernende von einer Person, die seit mindestens drei Jahren einen Kranführerausweis besitzt, oder einem Vorgesetzten mit für diese Aufgabe geeigneter Berufserfahrung beaufsichtigt wird.[^12]
+- c. Lernfahrausweis für die Übungszeit, wenn der oder die Lernende von einer Person, die seit mindestens drei Jahren einen Kranführerausweis besitzt, oder einem Vorgesetzten mit für diese Aufgabe geeigneter Berufserfahrung beaufsichtigt wird.[^15]
 
-<sup>3</sup> Kein Ausweis ist erforderlich bei Hebearbeiten, die im Rahmen von Grundkursen und Prüfungen durchgeführt werden.[^13]
+<sup>3</sup> Kein Ausweis ist erforderlich bei Hebearbeiten, die im Rahmen von Grundkursen und Prüfungen durchgeführt werden.[^16]
 
 ###### Art. 6 Hebearbeiten
 
@@ -120,7 +120,7 @@ Hebearbeiten mit Fahrzeug- und Turmdrehkranen dürfen nur von Personen durchgef�
 
 <sup>2</sup> Lastaufnahmeeinrichtungen und Anschlagmittel müssen für den jeweiligen Transport geeignet und in betriebssicherem Zustand sein.
 
-<sup>3</sup> Personen, die Lasten anschlagen, sind zu dieser Arbeit anzuleiten.
+<sup>3</sup> Personen, die Lasten anschlagen, sind für diese Arbeit auszubilden.[^17]
 
 ###### Art. 7 Kran eines Drittunternehmers
 
@@ -137,14 +137,14 @@ Kranführerausweise werden für folgende Kategorien erteilt:
 - a. Kategorie A: für Fahrzeugkrane;
 - b. Kategorie B: für Turmdrehkrane.
 
-###### Art. 9[^14] Erteilung des Lernfahrausweises
+###### Art. 9[^18] Erteilung des Lernfahrausweises
 
 <sup>1</sup>
 
 Den Lernfahrausweis erhält, wer:
 
 - a. das 17. Altersjahr vollendet hat;
-- b. auf Grund der körperlichen und geistigen Verfassung die Voraussetzungen für eine sichere Bedienung des Krans mitbringt und sich am Arbeitsplatz verständigen kann; Jugendliche unter 18 Jahren müssen eine Eintrittsuntersuchung nach Artikel 72 VUV[^15] durchführen lassen.
+- b. auf Grund der körperlichen und geistigen Verfassung die Voraussetzungen für eine sichere Bedienung des Krans mitbringt und sich am Arbeitsplatz verständigen kann; Jugendliche unter 18 Jahren müssen eine Eintrittsuntersuchung nach Artikel 72 VUV[^19] durchführen lassen.
 
 <sup>2</sup> Personen, die für eine Ausbildung als Kranführerin oder Kranführer in Betracht kommen und deren Eignung für diese Tätigkeit getestet werden soll, erhalten den Lernfahrausweis für die Auswahlzeit. Der Ausweis wird auf Gesuch hin einmalig erteilt und auf zwei Monate befristet.
 
@@ -158,7 +158,7 @@ Der Kranführerausweis der Kategorie A oder B wird an Personen erteilt, die:
 
 - a. das 18. Altersjahr vollendet haben;
 - b. auf Grund der körperlichen und geistigen Verfassung eine sichere Bedienung des Kranes gewährleisten können;
-- c.[^16] die Ausbildung zur Kranführerin oder zum Kranführer nach Artikel 12 oder eine gleichwertige Ausbildung mit Erfolg abgeschlossen haben.
+- c.[^20] die Ausbildung zur Kranführerin oder zum Kranführer nach Artikel 12 oder eine gleichwertige Ausbildung mit Erfolg abgeschlossen haben.
 
 ###### Art. 11 Zuständigkeit für die Erteilung und den Entzug der Ausweise
 
@@ -173,13 +173,13 @@ Die Ausweise werden von der SUVA entzogen, wenn:
 
 ## 2. Abschnitt: Kranführerausbildung
 
-###### Art. 12[^17] Allgemeines
+###### Art. 12[^21] Allgemeines
 
 <sup>1</sup> Die Ausbildung zur Erlangung eines Kranführerausweises umfasst einen Grundkurs und eine Prüfung.
 
 <sup>2</sup> Wer einen Kranführerausweis einer Kategorie besitzt, kann ohne neuerlichen Grundkurs zur Prüfung der anderen Kategorie antreten.
 
-###### Art. 13[^18] Grundkurse und Prüfungen
+###### Art. 13[^22] Grundkurse und Prüfungen
 
 <sup>1</sup>
 
@@ -194,7 +194,7 @@ Die Grundkurse und Prüfungen haben folgende Inhalte:
 
 <sup>2</sup> Die Prüfung kann zweimal wiederholt werden.
 
-###### Art. 14[^19] Anerkennung von Grundkursen und Prüfungen
+###### Art. 14[^23] Anerkennung von Grundkursen und Prüfungen
 
 <sup>1</sup> Ausbildungsstätten, die Gewähr bieten, dass sie die Anforderungen nach Artikel 13 dauerhaft erfüllen, können ihre Grundkurse und Prüfungen von der Schweizerischen Unfallversicherungsanstalt (SUVA) anerkennen lassen.
 
@@ -264,13 +264,13 @@ Die SUVA kann einer Kranexpertin oder einem Kranexperten die Anerkennung entzieh
 
 <sup>3</sup> Die Kranexpertinnen und -experten müssen die SUVA unverzüglich benachrichtigen, wenn eine unmittelbare und schwere Gefahr für das Leben und die Gesundheit der Arbeitnehmerinnen und Arbeitnehmer besteht und wenn die Arbeitgeberin oder der Arbeitgeber sich weigert, die notwendigen Massnahmen zu ergreifen.
 
-###### Art. 18a[^20] Richtlinien der Koordinationskommission
+###### Art. 18a[^24] Richtlinien der Koordinationskommission
 
-Die Koordinationskommission nach Artikel 85 Absatz 2 UVG erlässt Richtlinien nach Artikel 52*a* VUV[^21] zur Umsetzung dieser Verordnung.
+Die Koordinationskommission nach Artikel 85 Absatz 2 UVG erlässt Richtlinien nach Artikel 52*a* VUV[^25] zur Umsetzung dieser Verordnung.
 
 # 5. Kapitel: Rechtsschutz
 
-###### Art. 19[^22]
+###### Art. 19[^26]
 
 Verfügungen der SUVA nach den Artikeln 11, 14 und 16 unterliegen der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
@@ -280,7 +280,7 @@ Verfügungen der SUVA nach den Artikeln 11, 14 und 16 unterliegen der Beschwerde
 
 <sup>1</sup> Wer vor Inkrafttreten dieser Verordnung eine Berufspraxis als Kranführerin oder Kranführer erworben hat, kann den Lernfahrausweis erlangen, ohne vorgängig einen Grundkurs nach Artikel 13 Absatz 1 besucht zu haben. Kann eine Berufspraxis von mehr als fünf Jahren nachgewiesen werden, so wird der Lernfahrausweis mit einer Gültigkeit bis zum 31. Dezember 2004 ausgestellt. Die Kranführerprüfung kann erst nach dem Besuch des Grundkurses der entsprechenden Kategorie abgelegt werden.
 
-<sup>2</sup> Wer vor dem 1. Juli 2000 einen von einer Kantons- oder Gemeindebehörde anerkannten Kranführerausweis oder einen gleichwertigen Ausweis erlangt hat, kann bei der SUVA einen Kranführerausweis der Kategorie A oder B beantragen. Artikel 10 Buchstabe b bleibt vorbehalten.[^23]
+<sup>2</sup> Wer vor dem 1. Juli 2000 einen von einer Kantons- oder Gemeindebehörde anerkannten Kranführerausweis oder einen gleichwertigen Ausweis erlangt hat, kann bei der SUVA einen Kranführerausweis der Kategorie A oder B beantragen. Artikel 10 Buchstabe b bleibt vorbehalten.[^27]
 
 ###### Art. 21 Übergangsbestimmungen für Kranexpertinnen und -experten
 
@@ -288,17 +288,17 @@ Verfügungen der SUVA nach den Artikeln 11, 14 und 16 unterliegen der Beschwerde
 
 <sup>2</sup> Wer vor Inkrafttreten dieser Verordnung eine Berufserfahrung von mindestens zehn Jahren im Bereich des Aufstellens, der Demontage und der Instandhaltung von Fahrzeugkranen oder Turmdrehkranen, eine technische Berufsausbildung sowie Erfahrung in Elektrotechnik und in der im Kranbau üblichen Steuerungstechnik erworben hat, wird auf Gesuch hin bis zum 30. Juni 2003 ohne zusätzliche Ausbildung weiterhin als Kranexpertin oder -experte von der SUVA anerkannt.
 
-###### Art. 21a[^24] Übergangsbestimmung zur Änderung vom 5. September 2007
+###### Art. 21a[^28] Übergangsbestimmung zur Änderung vom 5. September 2007
 
 Für Raupenkrane, Anhängerkrane, mit Seilwinde ausgerüstete Schienenkrane und Teleskopstapler sowie Lastwagenladekrane mit einem Lastmoment von mehr als 400 000 Nm oder einer Auslegerlänge von mehr als 22 m gelten die Anforderungen nach Artikel 5 Absatz 2 sowie 15 Absatz 3 ab dem 1. Januar 2010.
 
 ###### Art. 22 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 22. Juni 1951[^25] über die Verhütung von Unfällen bei der Verwendung von Kranen und Hebezeugen wird aufgehoben.
+Die Verordnung vom 22. Juni 1951[^29] über die Verhütung von Unfällen bei der Verwendung von Kranen und Hebezeugen wird aufgehoben.
 
 ###### Art. 23 Änderung bisherigen Rechts
 
-…[^26]
+…[^30]
 
 ###### Art. 24 Inkrafttreten
 
@@ -307,28 +307,32 @@ Die Verordnung vom 22. Juni 1951[^25] über die Verhütung von Unfällen bei der
 <sup>2</sup> Artikel 5 Absatz 2 tritt am 1. Januar 2001 in Kraft.
 
 [^1]: SR 832.20
-[^2]: Fassung gemäss Ziff. I der V vom 5. Sept. 2007 (AS 2007 4445).
+[^2]: Fassung gemäss Ziff. I der V vom 5. Sept. 2007, in Kraft seit 1. Okt. 2007 (AS 2007 4445).
 [^3]: SR 832.30
-[^4]: Fassung gemäss Ziff. I der V vom 5. Sept. 2007 (AS 2007 4445).
-[^5]: Fassung gemäss Ziff. I der V vom 5. Sept. 2007 (AS 2007 4445).
-[^6]: SR 930.111
-[^7]: SR 832.30
-[^8]: Fassung gemäss Anhang 4 Ziff. II 11 der V vom 19. Mai 2010 über die Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2583).
-[^9]: Fassung gemäss Ziff. I der V vom 5. Sept. 2007 (AS 2007 4445).
-[^10]: Fassung gemäss Ziff. I der V vom 5. Sept. 2007 (AS 2007 4445).
-[^11]: SR 832.30
-[^12]: Fassung gemäss Ziff. I der V vom 5. Sept. 2007 (AS 2007 4445).
-[^13]: Eingefügt durch Ziff. I der V vom 5. Sept. 2007 (AS 2007 4445).
-[^14]: Fassung gemäss Ziff. I der V vom 5. Sept. 2007 (AS 2007 4445).
-[^15]: SR 832.30
-[^16]: Fassung gemäss Ziff. I der V vom 5. Sept. 2007 (AS 2007 4445).
-[^17]: Fassung gemäss Ziff. I der V vom 5. Sept. 2007 (AS 2007 4445).
-[^18]: Fassung gemäss Ziff. I der V vom 5. Sept. 2007 (AS 2007 4445).
-[^19]: Fassung gemäss Ziff. I der V vom 5. Sept. 2007 (AS 2007 4445).
-[^20]: Eingefügt durch Ziff. I der V vom 5. Sept. 2007 (AS 2007 4445).
-[^21]: SR 832.30
-[^22]: Fassung gemäss Ziff. II 98 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^23]: Fassung gemäss Ziff. I der V vom 5. Sept. 2007 (AS 2007 4445).
-[^24]: Eingefügt durch Ziff. I der V vom 5. Sept. 2007 (AS 2007 4445).
-[^25]: [AS 1951 625 1156]
-[^26]: Die Änderungen können unter AS 2000 166 konsultiert werden.
+[^4]: Fassung gemäss Ziff. I der V vom 5. Sept. 2007, in Kraft seit 1. Okt. 2007 (AS 2007 4445).
+[^5]: Fassung gemäss Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Sept. 2023 (AS 2023 343).
+[^6]: Fassung gemäss Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Sept. 2023 (AS 2023 343).
+[^7]: Fassung gemäss Ziff. I der V vom 5. Sept. 2007, in Kraft seit 1. Okt. 2007 (AS 2007 4445).
+[^8]: SR 930.111
+[^9]: SR 832.30
+[^10]: Fassung gemäss Anhang 4 Ziff. II 11 der V vom 19. Mai 2010 über die Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2583).
+[^11]: Fassung gemäss Ziff. I der V vom 5. Sept. 2007, in Kraft seit 1. Okt. 2007 (AS 2007 4445).
+[^12]: Fassung gemäss Ziff. I der V vom 5. Sept. 2007, in Kraft seit 1. Okt. 2007 (AS 2007 4445).
+[^13]: SR 832.30
+[^14]: Fassung gemäss Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Sept. 2023 (AS 2023 343).
+[^15]: Fassung gemäss Ziff. I der V vom 5. Sept. 2007, in Kraft seit 1. Okt. 2007 (AS 2007 4445).
+[^16]: Eingefügt durch Ziff. I der V vom 5. Sept. 2007, in Kraft seit 1. Okt. 2007 (AS 2007 4445).
+[^17]: Fassung gemäss Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Sept. 2023 (AS 2023 343).
+[^18]: Fassung gemäss Ziff. I der V vom 5. Sept. 2007, in Kraft seit 1. Okt. 2007 (AS 2007 4445).
+[^19]: SR 832.30
+[^20]: Fassung gemäss Ziff. I der V vom 5. Sept. 2007, in Kraft seit 1. Okt. 2007 (AS 2007 4445).
+[^21]: Fassung gemäss Ziff. I der V vom 5. Sept. 2007, in Kraft seit 1. Okt. 2007 (AS 2007 4445).
+[^22]: Fassung gemäss Ziff. I der V vom 5. Sept. 2007, in Kraft seit 1. Okt. 2007 (AS 2007 4445).
+[^23]: Fassung gemäss Ziff. I der V vom 5. Sept. 2007, in Kraft seit 1. Okt. 2007 (AS 2007 4445).
+[^24]: Eingefügt durch Ziff. I der V vom 5. Sept. 2007, in Kraft seit 1. Okt. 2007 (AS 2007 4445).
+[^25]: SR 832.30
+[^26]: Fassung gemäss Ziff. II 98 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^27]: Fassung gemäss Ziff. I der V vom 5. Sept. 2007, in Kraft seit 1. Okt. 2007 (AS 2007 4445).
+[^28]: Eingefügt durch Ziff. I der V vom 5. Sept. 2007, in Kraft seit 1. Okt. 2007 (AS 2007 4445).
+[^29]: [AS 1951 625, 1156]
+[^30]: Die Änderungen können unter AS 2000 166 konsultiert werden.
