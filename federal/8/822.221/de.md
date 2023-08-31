@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031"
 title: "Verordnung vom 19. Juni 1995 über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen (Chauffeurverordnung, ARV 1)"
 short: "ARV 1"
 lang: "de"
-version: "2022-08-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20220803/de/xml/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20220803-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20230901-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Arbeits- und Ruhezeit der berufsmässigen <br>Motorfahrz
 
 (Chauffeurverordnung, ARV 1)
 
-vom 19. Juni 1995 (Stand am 3. August 2022)
+vom 19. Juni 1995 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -524,7 +524,7 @@ Arbeitgeber sowie selbständigerwerbende Führer und Führerinnen müssen am Ges
 
 <sup>5</sup> Die Dokumente und Daten sind der Vollzugsbehörde auf Verlangen vorzuweisen oder in der von ihr verlangten Form einzusenden.[^118]
 
-<sup>6</sup> Auskünfte zu Statistik- oder Forschungszwecken richten sich nach den Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^119] über den Datenschutz und der Verordnung vom 14. Juni 1993[^120] zum Bundesgesetz über den Datenschutz sowie nach dem Bundesstatistikgesetz vom 9. Oktober 1992[^121].[^122]
+<sup>6</sup> Auskünfte zu Statistik- oder Forschungszwecken richten sich nach den Bestimmungen des Datenschutzgesetzes vom 25. September 2020[^119] und der Datenschutzverordnung vom 31. August 2022[^120] sowie nach dem Bundesstatistikgesetz vom 9. Oktober 1992[^121].[^122]
 
 # 5. Abschnitt: Sonderbestimmungen
 
@@ -762,7 +762,7 @@ Diese Verordnung tritt am 1. Oktober 1995 in Kraft.
 [^119]: SR 235.1
 [^120]: SR 235.11
 [^121]: SR 431.01
-[^122]: Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^122]: Eingefügt durch Ziff. I der V vom 29. März 2006 (AS 2006 1689). Fassung gemäss Anhang 2 Ziff. II 111 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^123]: Fassung gemäss Ziff. I der V vom 11. Febr. 2015, in Kraft seit 1. Mai 2015 (AS 2015 1089).
 [^124]: SR 741.51
 [^125]: Eingefügt durch Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 792).
