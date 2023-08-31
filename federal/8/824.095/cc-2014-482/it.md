@@ -4,8 +4,8 @@ sr: "824.095"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/482"
 title: "Ordinanza del 20 agosto 2014 sul sistema d'informazione del servizio civile"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/482/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2014-482-20220101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/482/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2014-482-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sul sistema d’informazione del servizio civile
 
-del 20 agosto 2014 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 20 agosto 2014 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -145,15 +145,15 @@ Il CIVI esercita la sorveglianza su:
 
 La sicurezza dei dati si fonda su:
 
-- a. gli articoli 8–12 dell’ordinanza del 14 giugno 1993[^13] relativa alla legge federale sulla protezione dei dati;
-- b.[^14] l’ordinanza del 27 maggio 2020[^15] sui ciber-rischi;
-- c.[^16] ...[^17]
+- a.[^13] gli articoli 1–6 dell’ordinanza del 31 agosto 2022[^14] sulla protezione dei dati;
+- b.[^15] l’ordinanza del 27 maggio 2020[^16] sui ciber-rischi;
+- c.[^17] ...[^18]
 
 <sup>2</sup> Le autorità, i privati e le istituzioni autorizzati secondo l’articolo 7 adottano i provvedimenti organizzativi e tecnici necessari secondo le disposizioni in materia di protezione dei dati affinché i loro dati personali siano protetti dalla perdita, dalla sottrazione e da trattamenti o consultazioni non autorizzati.
 
 <sup>3</sup> Il CIVI emana un regolamento per il trattamento dei dati che contempla le normative necessarie in materia di misure organizzative e di sicurezza nonché le disposizioni necessarie sul controllo del trattamento dei dati.
 
-<sup>4</sup> Esso provvede affinché sia registrato automaticamente quale utente ha effettuato l’ultima modifica dei dati e il momento in cui è avvenuta tale operazione.
+<sup>4</sup> Ogni trattamento di dati è verbalizzato in E-ZIVI. I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^19]
 
 # Sezione 4: Conservazione, archiviazione e statistica
 
@@ -167,7 +167,7 @@ Sono conservati per la durata di cinque anni i dati riguardanti:
 
 ###### Art. 13 Archiviazione
 
-<sup>1</sup> Scaduto il termine di conservazione, il CIVI trasmette all’Archivio federale, rende anonimi o distrugge tutti i dati secondo l’articolo 21 della legge federale del 19 giugno 1992[^18] sulla protezione dei dati.
+<sup>1</sup> Dopo la scadenza della durata di conservazione, l’autorità esecutiva trasmette tutti i dati all’Archivio federale, li anonimizza o li distrugge, secondo l’articolo 38 della legge federale del 25 settembre 20202[^20] sulla protezione dei dati.[^21]
 
 <sup>2</sup> I dati trasmessi all’Archivio federale sono distrutti nel sistema E-ZIVI.
 
@@ -187,7 +187,7 @@ Il CIVI comunica all’Ufficio federale di statistica i dati di cui necessita pe
 
 ###### Art. 16 Abrogazione di un altro atto normativo
 
-L’ordinanza del 30 giugno 2004[^19] sul sistema d’informazione del servizio civile è abrogata.
+L’ordinanza del 30 giugno 2004[^22] sul sistema d’informazione del servizio civile è abrogata.
 
 ###### Art. 17 Disposizione transitoria
 
@@ -199,7 +199,7 @@ L’ordinanza del 30 giugno 2004[^19] sul sistema d’informazione del servizio 
 
 ###### Art. 18 Ordinamento transitorio in caso di gravi malfunzionamenti nella fase introduttiva
 
-Se dopo l’entrata in vigore della presente ordinanza sopravvengono gravi malfunzionamenti d’ordine tecnico oppure organizzativo per cui è necessario mantenere o rimettere in funzione il sistema d’informazione ZIVI+, l’ordinanza del 30 giugno 2004[^20] sul sistema d’informazione del servizio civile resta applicabile nel tenore previgente per al massimo nove mesi dall’entrata in vigore della presente ordinanza.
+Se dopo l’entrata in vigore della presente ordinanza sopravvengono gravi malfunzionamenti d’ordine tecnico oppure organizzativo per cui è necessario mantenere o rimettere in funzione il sistema d’informazione ZIVI+, l’ordinanza del 30 giugno 2004[^23] sul sistema d’informazione del servizio civile resta applicabile nel tenore previgente per al massimo nove mesi dall’entrata in vigore della presente ordinanza.
 
 ###### Art. 19 Entrata in vigore
 
@@ -389,11 +389,14 @@ Allegato
 [^10]: Introdotta dal n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 1927).
 [^11]: Introdotta dal n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 1927).
 [^12]: Introdotta dal n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6699).
-[^13]: RS 235.11
-[^14]: Nuovo testo giusta l’all. n. 31 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^15]: RS 120.73
-[^16]: Abrogata dall’all. n. 31 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
-[^17]: Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6699).
-[^18]: RS 235.1
-[^19]: [RU 2004 3633, 2007 4525 n. II 9, 2009 1119]
-[^20]: [RU 2004 3633, 2007 4525 n. II 9, 2009 1119]
+[^13]: Nuovo testo giusta l’all. 2 n. II 115 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^14]: RS 235.11
+[^15]: Nuovo testo giusta l’all. n. 31 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^16]: RS 120.73
+[^17]: Abrogata dall’all. n. 31 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
+[^18]: Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6699).
+[^19]: Nuovo testo giusta l’all. 2 n. II 115 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^20]: RS 235.1
+[^21]: Nuovo testo giusta l’all. 2 n. II 115 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^22]: [RU 2004 3633, 2007 4525 n. II 9, 2009 1119]
+[^23]: [RU 2004 3633, 2007 4525 n. II 9, 2009 1119]

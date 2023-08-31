@@ -4,8 +4,8 @@ sr: "824.095"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/482"
 title: "Verordnung vom 20. August 2014 über das Informationssystem des Zivildienstes"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/482/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2014-482-20220101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/482/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2014-482-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über das Informationssystem des Zivildienstes
 
-vom 20. August 2014 (Stand am 1. Januar 2022)
+vom 20. August 2014 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -145,15 +145,15 @@ Das ZIVI übt die Aufsicht aus über:
 
 Die Datensicherheit richtet sich nach:
 
-- a. den Artikeln 8–12 der Verordnung vom 14. Juni 1993[^13] zum Bundesgesetz über den Datenschutz;
-- b.[^14] der Cyberrisikenverordnung vom 27. Mai 2020[^15];
-- c.[^16] …[^17]
+- a.[^13] den Artikeln 1–6 der Datenschutzverordnung vom 31. August 2022[^14];
+- b.[^15] der Cyberrisikenverordnung vom 27. Mai 2020[^16];
+- c.[^17] …[^18]
 
 <sup>2</sup> Die nach Artikel 7 berechtigten Behörden und privaten Personen und Institutionen treffen die nach den datenschutzrechtlichen Bestimmungen erforderlichen organisatorischen und technischen Massnahmen, damit ihre Personendaten vor Verlust, vor Entwendung und gegen unbefugte Bearbeitung oder Kenntnisnahme geschützt sind.
 
 <sup>3</sup> Das ZIVI erlässt ein Bearbeitungsreglement, das die erforderlichen Regelungen über organisatorische und sicherheitstechnische Massnahmen sowie die nötigen Bestimmungen über die Kontrolle der Datenbearbeitung enthält.
 
-<sup>4</sup> Es sorgt dafür, dass automatisch protokolliert wird, welche Benützerin oder welcher Benützer zu welchem Zeitpunkt den aktuellen Datenstand herbeigeführt hat.
+<sup>4</sup> Jede Bearbeitung von Daten im E-ZIVI wird protokolliert. Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^19]
 
 # 4. Abschnitt: Aufbewahrung, Archivierung und Statistik
 
@@ -167,7 +167,7 @@ Während fünf Jahren werden aufbewahrt:
 
 ###### Art. 13 Archivierung
 
-<sup>1</sup> Nach Ablauf der Aufbewahrungsdauer werden nach Artikel 21 des Bundesgesetzes vom 19. Juni 1992[^18] über den Datenschutz alle Daten vom ZIVI dem Bundesarchiv abgeliefert, anonymisiert oder vernichtet.
+<sup>1</sup> Nach Ablauf der Aufbewahrungsdauer werden nach Artikel 38 des Datenschutzgesetzes vom 25. September 2020[^20] alle Daten vom ZIVI dem Bundesarchiv abgeliefert, anonymisiert oder vernichtet.[^21]
 
 <sup>2</sup> Die dem Bundesarchiv abgelieferten Daten werden in E-ZIVI vernichtet.
 
@@ -187,7 +187,7 @@ Das ZIVI gibt dem Bundesamt für Statistik die Daten bekannt, die es zur Erfüll
 
 ###### Art. 16 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 30. Juni 2004[^19] über das Informationssystem des Zivildienstes wird aufgehoben.
+Die Verordnung vom 30. Juni 2004[^22] über das Informationssystem des Zivildienstes wird aufgehoben.
 
 ###### Art. 17 Übergangsbestimmung
 
@@ -199,7 +199,7 @@ Die Verordnung vom 30. Juni 2004[^19] über das Informationssystem des Zivildien
 
 ###### Art. 18 Übergangsordnung für Fälle schwerwiegender Störungen <br>in der Einführungsphase
 
-Falls nach Inkrafttreten dieser Verordnung das bisherige Informationssystem ZIVI+ zur Überbrückung schwerwiegender technischer oder organisatorischer Störungen weiter betrieben oder wieder in Betrieb genommen werden muss, bleibt die Verordnung vom 30. Juni 2004[^20] über das Informationssystem des Zivildienstes während längstens neun Monaten nach Inkrafttreten dieser Verordnung in ihrer bisher geltenden Fassung anwendbar.
+Falls nach Inkrafttreten dieser Verordnung das bisherige Informationssystem ZIVI+ zur Überbrückung schwerwiegender technischer oder organisatorischer Störungen weiter betrieben oder wieder in Betrieb genommen werden muss, bleibt die Verordnung vom 30. Juni 2004[^23] über das Informationssystem des Zivildienstes während längstens neun Monaten nach Inkrafttreten dieser Verordnung in ihrer bisher geltenden Fassung anwendbar.
 
 ###### Art. 19 Inkrafttreten
 
@@ -389,11 +389,14 @@ Anhang
 [^10]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1927).
 [^11]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1927).
 [^12]: Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6699).
-[^13]: SR 235.11
-[^14]: Fassung gemäss Anhang Ziff. 31 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^15]: SR 120.73
-[^16]: Aufgehoben durch Anhang Ziff. 31 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
-[^17]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6699).
-[^18]: SR 235.1
-[^19]: [AS 2004 3633; 2007 4525 Ziff. II 9; 2009 1119]
-[^20]: [AS 2004 3633; 2007 4525 Ziff. II 9; 2009 1119]
+[^13]: Fassung gemäss Anhang 2 Ziff. II 115 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^14]: SR 235.11
+[^15]: Fassung gemäss Anhang Ziff. 31 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^16]: SR 120.73
+[^17]: Aufgehoben durch Anhang Ziff. 31 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
+[^18]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6699).
+[^19]: Fassung gemäss Anhang 2 Ziff. II 115 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^20]: SR 235.1
+[^21]: Fassung gemäss Anhang 2 Ziff. II 115 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^22]: [AS 2004 3633; 2007 4525 Ziff. II 9; 2009 1119]
+[^23]: [AS 2004 3633; 2007 4525 Ziff. II 9; 2009 1119]
