@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/57_57_57"
 title: "Bundesgesetz vom 13. März 1964 über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG)"
 short: "ArG"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/57_57_57/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1966-57_57_57-20210101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/57_57_57/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1966-57_57_57-20230901-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Bundesgesetz <br>über die Arbeit in Industrie, Gewerbe und Handel
 
-(Arbeitsgesetz, ArG)**[^1]**
+(Arbeitsgesetz, ArG)[^1]
 
-vom 13. März 1964 (Stand am 1. Januar 2021)
+vom 13. März 1964 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -99,7 +99,9 @@ Die Vorschriften dieses Gesetzes über den Gesundheitsschutz (Art. 6, 35 und 36*
 
 <sup>1</sup> Die besonderen Vorschriften des Gesetzes für industrielle Betriebe sind auf den einzelnen Betrieb oder auf einzelne Betriebsteile nur anwendbar aufgrund einer Unterstellungsverfügung der kantonalen Behörde.[^21]
 
-<sup>2</sup> Als industrielle Betriebe im Sinne des Gesetzes gelten Betriebe mit fester Anlage von dauerndem Charakter für die Herstellung, Verarbeitung oder Behandlung von Gütern oder für die Erzeugung, Umwandlung oder Übertragung von Energie, sofern
+<sup>2</sup>
+
+Als industrielle Betriebe im Sinne des Gesetzes gelten Betriebe mit fester Anlage von dauerndem Charakter für die Herstellung, Verarbeitung oder Behandlung von Gütern oder für die Erzeugung, Umwandlung oder Übertragung von Energie, sofern:
 
 - a. die Arbeitsweise oder die Arbeitsorganisation durch Maschinen oder andere technische Einrichtungen oder durch serienmässige Verrichtungen bestimmt werden und für die Herstellung, Verarbeitung oder Behandlung von Gütern oder für die Erzeugung, Umwandlung oder Übertragung von Energie wenigstens sechs Arbeitnehmer beschäftigt werden, oder
 - b. die Arbeitsweise oder die Arbeitsorganisation wesentlich durch automatisierte Verfahren bestimmt werden, oder
@@ -154,7 +156,7 @@ Die wöchentliche Höchstarbeitszeit beträgt:
 - a.[^33] 45 Stunden für Arbeitnehmer in industriellen Betrieben sowie für Büropersonal, technische und andere Angestellte, mit Einschluss des Verkaufspersonals in Grossbetrieben des Detailhandels;
 - b. 50 Stunden für alle übrigen Arbeitnehmer.
 
-<sup>2</sup> ...[^34]
+<sup>2</sup> …[^34]
 
 <sup>3</sup> Für bestimmte Gruppen von Betrieben oder Arbeitnehmern kann die wöchentliche Höchstarbeitszeit durch Verordnung zeitweise um höchstens vier Stunden verlängert werden, sofern sie im Jahresdurchschnitt nicht überschritten wird.
 
@@ -182,7 +184,9 @@ Wird die Arbeit wegen Betriebsstörungen, wegen Betriebsferien, zwischen arbeits
 
 ###### Art. 12
 
-<sup>1</sup> Die wöchentliche Höchstarbeitszeit darf ausnahmsweise überschritten werden
+<sup>1</sup>
+
+Die wöchentliche Höchstarbeitszeit darf ausnahmsweise überschritten werden:
 
 - a. wegen Dringlichkeit der Arbeit oder ausserordentlichen Arbeitsandranges;
 - b. für Inventaraufnahmen, Rechnungsabschlüsse und Liquidationsarbeiten;
@@ -195,7 +199,7 @@ Die Überzeit darf für den einzelnen Arbeitnehmer zwei Stunden im Tag nicht üb
 - a. 170 Stunden für Arbeitnehmer mit einer wöchentlichen Höchstarbeitszeit von 45 Stunden;
 - b. 140 Stunden für Arbeitnehmer mit einer wöchentlichen Höchstarbeitszeit von 50 Stunden.[^37]
 
-<sup>3–4</sup> ...[^38]
+<sup>3–4</sup> …[^38]
 
 ### Lohnzuschlag für Überzeitarbeit
 
@@ -277,7 +281,7 @@ Die Ausgleichsruhezeit gemäss Absatz 2 ist nicht zu gewähren, wenn:
 - b. die Person, die Nachtarbeit leistet, nur in vier Nächten pro Woche (Vier-Tage-Woche) beschäftigt wird, oder
 - c. den Arbeitnehmern durch Gesamtarbeitsvertrag oder die analoge Anwendung öffentlich-rechtlicher Vorschriften andere gleichwertige Ausgleichsruhezeiten innerhalb eines Jahres gewährt werden.
 
-4 Ausgleichsregelungen nach Absatz 3 Buchstabe c sind dem SECO zur Beurteilung vorzulegen; dieses stellt die Gleichwertigkeit mit der gesetzlichen Ausgleichsruhezeit nach Absatz 2 fest.
+<sup>4</sup> Ausgleichsregelungen nach Absatz 3 Buchstabe c sind dem SECO zur Beurteilung vorzulegen; dieses stellt die Gleichwertigkeit mit der gesetzlichen Ausgleichsruhezeit nach Absatz 2 fest.
 
 ### Medizinische<br>Untersuchung<br>und Beratung
 
@@ -415,7 +419,9 @@ Soweit das Gesetz Ruhezeiten vorschreibt, dürfen diese nicht durch Geldleistung
 
 <sup>1quater</sup> Auf Autobahnraststätten und an Hauptverkehrswegen mit starkem Reiseverkehr dürfen in Tankstellenshops, deren Waren- und Dienstleistungsangebot in erster Linie auf die Bedürfnisse der Reisenden ausgerichtet ist, Arbeitnehmerinnen und Arbeitnehmer sonntags und in der Nacht beschäftigt werden.[^64]
 
-<sup>2</sup> Solche Sonderbestimmungen können insbesondere erlassen werden
+<sup>2</sup>
+
+Solche Sonderbestimmungen können insbesondere erlassen werden:
 
 - a. für Betriebe der Erziehung, des Unterrichts, der Fürsorge, der Krankenpflege, der ärztlichen Behandlung sowie für Apotheken;
 - b. für Betriebe der Beherbergung, der Bewirtung und der Unterhaltung sowie für Betriebe, die der Versorgung des Gastgewerbes bei besonderen Anlässen dienen;
@@ -577,7 +583,9 @@ Durch Verordnung kann die Beschäftigung anderer Gruppen von Arbeitnehmern für 
 
 ###### Art. 40
 
-<sup>1</sup> Der Bundesrat ist zuständig zum Erlasse
+<sup>1</sup>
+
+Der Bundesrat ist zuständig zum Erlasse:
 
 - a. von Verordnungsbestimmungen in den vom Gesetz ausdrücklich vorgesehenen Fällen;
 - b. von Ausführungsbestimmungen zur nähern Umschreibung einzelner Vorschriften des Gesetzes;
@@ -676,11 +684,11 @@ Die Informations- und Dokumentationssysteme können besonders schützenswerte Da
 
 ###### Art. 46[^90]
 
-Der Arbeitgeber hat die Verzeichnisse oder andere Unterlagen, aus denen die für den Vollzug dieses Gesetzes und seiner Verordnungen erforderlichen Angaben ersichtlich sind, den Vollzugs- und Aufsichtsorganen zur Verfügung zu halten. Im Übrigen gelten die Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^91] über den Datenschutz.
+Der Arbeitgeber hat die Verzeichnisse oder andere Unterlagen, aus denen die für den Vollzug dieses Gesetzes und seiner Verordnungen erforderlichen Angaben ersichtlich sind, den Vollzugs- und Aufsichtsorganen zur Verfügung zu halten. Im Übrigen gelten die Bestimmungen des Datenschutzgesetzes vom 25. September 2020[^91].[^92]
 
 ### Bekanntgabe <br>des Stunden-plans und der <br>Arbeitszeitbewilligungen
 
-###### Art. 47[^92]
+###### Art. 47[^93]
 
 <sup>1</sup>
 
@@ -693,7 +701,7 @@ Der Arbeitgeber hat den Arbeitnehmern durch Anschlag oder auf andere geeignete W
 
 ### Mitwirkungs-<br>rechte
 
-###### Art. 48[^93]
+###### Art. 48[^94]
 
 <sup>1</sup>
 
@@ -713,7 +721,7 @@ Den Arbeitnehmern oder deren Vertretung im Betrieb stehen in folgenden Angelegen
 
 <sup>2</sup> Kann in dringlichen Fällen das Gesuch für eine Arbeitszeitbewilligung nicht rechtzeitig gestellt werden, so hat der Arbeitgeber dies so rasch als möglich nachzuholen und die Verspätung zu begründen. In nicht voraussehbaren Fällen von geringfügiger Tragweite kann auf die nachträgliche Einreichung eines Gesuches verzichtet werden.
 
-<sup>3</sup> Für Arbeitszeitbewilligungen dürfen lediglich mässige Kanzleigebühren erhoben werden.[^94]
+<sup>3</sup> Für Arbeitszeitbewilligungen dürfen lediglich mässige Kanzleigebühren erhoben werden.[^95]
 
 ## 4. Verwaltungsverfügungen und Verwaltungsmassnahmen
 
@@ -731,7 +739,7 @@ Den Arbeitnehmern oder deren Vertretung im Betrieb stehen in folgenden Angelegen
 
 <sup>1</sup> Werden Vorschriften des Gesetzes oder einer Verordnung oder wird eine Verfügung nicht befolgt, so macht die kantonale Behörde, das Eidgenössische Arbeitsinspektorat oder der Arbeitsärztliche Dienst den Fehlbaren darauf aufmerksam und verlangt die Einhaltung der nicht befolgten Vorschrift oder Verfügung.
 
-<sup>2</sup> Leistet der Fehlbare dem Verlangen keine Folge, so erlässt die kantonale Behörde eine entsprechende Verfügung, verbunden mit der Strafandrohung des Artikels 292 des Strafgesetzbuches[^95].
+<sup>2</sup> Leistet der Fehlbare dem Verlangen keine Folge, so erlässt die kantonale Behörde eine entsprechende Verfügung, verbunden mit der Strafandrohung des Artikels 292 des Strafgesetzbuches[^96].
 
 <sup>3</sup> Wird durch einen Verstoss im Sinne von Absatz 1 zugleich ein Gesamtarbeitsvertrag verletzt, so kann die kantonale Behörde in geeigneter Weise auf die Massnahmen der Vertragsparteien zur Durchsetzung des Gesamtarbeitsvertrages Rücksicht nehmen.
 
@@ -761,7 +769,7 @@ Den Arbeitnehmern oder deren Vertretung im Betrieb stehen in folgenden Angelegen
 
 ## 5. Verwaltungsrechtspflege
 
-###### Art. 55[^96]
+###### Art. 55[^97]
 
 ### Beschwerde <br>gegen Verfügungen der kantonalen Behörde
 
@@ -771,11 +779,11 @@ Den Arbeitnehmern oder deren Vertretung im Betrieb stehen in folgenden Angelegen
 
 <sup>2</sup> Der Entscheid ist dem Beschwerdeführer und der Behörde, deren Verfügung angefochten wurde, schriftlich mit Angabe der Gründe und mit Rechtsmittelbelehrung zu eröffnen. Im Übrigen richtet sich das Verfahren nach kantonalem Recht.
 
-###### Art. 57[^97]
+###### Art. 57[^98]
 
 ### Beschwerderecht
 
-###### Art. 58[^98]
+###### Art. 58[^99]
 
 Zur Beschwerde gegen Verfügungen der kantonalen Behörden und der Bundesbehörden sind auch die Verbände der beteiligten Arbeitgeber und Arbeitnehmer berechtigt.
 
@@ -783,19 +791,21 @@ Zur Beschwerde gegen Verfügungen der kantonalen Behörden und der Bundesbehörd
 
 ### Strafrechtliche Verantwortlichkeit des Arbeitgebers
 
-###### Art. 59[^99]
+###### Art. 59[^100]
 
-<sup>1</sup> Der Arbeitgeber ist strafbar, wenn er den Vorschriften über
+<sup>1</sup>
+
+Der Arbeitgeber ist strafbar, wenn er den Vorschriften über:
 
 - a. den Gesundheitsschutz und die Plangenehmigung vorsätzlich oder fahrlässig zuwiderhandelt;
 - b. die Arbeits- und Ruhezeit vorsätzlich zuwiderhandelt;
 - c. den Sonderschutz der jugendlichen oder weiblichen Arbeitnehmer vorsätzlich oder fahrlässig zuwiderhandelt.
 
-<sup>2</sup> Artikel 6 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^100] ist anwendbar.
+<sup>2</sup> Artikel 6 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^101] ist anwendbar.
 
 ### Strafrechtliche Verantwortlichkeit des Arbeitnehmers
 
-###### Art. 60[^101]
+###### Art. 60[^102]
 
 <sup>1</sup> Der Arbeitnehmer ist strafbar, wenn er den Vorschriften über den Gesundheitsschutz vorsätzlich zuwiderhandelt.
 
@@ -803,31 +813,31 @@ Zur Beschwerde gegen Verfügungen der kantonalen Behörden und der Bundesbehörd
 
 ### Strafen
 
-###### Art. 61[^102]
+###### Art. 61[^103]
 
-<sup>1</sup> Der Arbeitgeber wird mit Geldstrafe bis zu 180 Tagessätzen bestraft.[^103]
+<sup>1</sup> Der Arbeitgeber wird mit Geldstrafe bis zu 180 Tagessätzen bestraft.[^104]
 
-<sup>2</sup> Der Arbeitnehmer wird mit Busse bestraft.[^104]
+<sup>2</sup> Der Arbeitnehmer wird mit Busse bestraft.[^105]
 
 ### Vorbehalt des Strafgesetzbuches und Strafverfolgung
 
 ###### Art. 62
 
-<sup>1</sup> Die besonderen Bestimmungen des Strafgesetzbuches[^105] bleiben vorbehalten.
+<sup>1</sup> Die besonderen Bestimmungen des Strafgesetzbuches[^106] bleiben vorbehalten.
 
 <sup>2</sup> Die Strafverfolgung ist Sache der Kantone.
 
-# VII. Änderung von Bundesgesetzen[^106]
+# VII. Änderung von Bundesgesetzen[^107]
 
-###### Art. 63[^107]
+###### Art. 63[^108]
 
-###### Art. 64[^108]
+###### Art. 64[^109]
 
-###### Art. 65[^109]
+###### Art. 65[^110]
 
-###### Art. 66[^110]
+###### Art. 66[^111]
 
-###### Art. 67–70[^111]
+###### Art. 67–70[^112]
 
 # VIII. Schluss- und Übergangsbestimmungen
 
@@ -835,10 +845,10 @@ Zur Beschwerde gegen Verfügungen der kantonalen Behörden und der Bundesbehörd
 
 ###### Art. 71
 
-Vorbehalten bleiben insbesondere
+Vorbehalten bleiben insbesondere:
 
 - a. die Bundesgesetzgebung über die berufliche Ausbildung, über die Verhütung von Unfällen und Berufskrankheiten sowie über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer;
-- b.[^112] Vorschriften des Bundes, der Kantone und der Gemeinden über das öffentlich-rechtliche Dienstverhältnis; von den Vorschriften über den Gesundheitsschutz und über die Arbeits- und Ruhezeit darf dabei jedoch nur zu Gunsten der Arbeitnehmer abgewichen werden;
+- b.[^113] Vorschriften des Bundes, der Kantone und der Gemeinden über das öffentlich-rechtliche Dienstverhältnis; von den Vorschriften über den Gesundheitsschutz und über die Arbeits- und Ruhezeit darf dabei jedoch nur zu Gunsten der Arbeitnehmer abgewichen werden;
 - c. Polizeivorschriften des Bundes, der Kantone und der Gemeinden, wie namentlich solche über die Bau‑, Feuer‑, Gesundheits- und Wasserpolizei sowie über die Sonntagsruhe und über die Öffnungszeiten von Betrieben, die dem Detailverkauf, der Bewirtung oder der Unterhaltung dienen.
 
 ## Aufhebung <br>eidgenössischer Vorschriften
@@ -849,17 +859,17 @@ Vorbehalten bleiben insbesondere
 
 Mit dem Inkrafttreten des Gesetzes sind folgende Bundesgesetze aufgehoben:
 
-- a. das Bundesgesetz vom 2. November 1898[^113] betreffend die Fabrikation und den Vertrieb von Zündhölzern;
-- b. das Bundesgesetz vom 18. Juni 1914[^114] betreffend die Arbeit in den Fabriken, unter Vorbehalt von Absatz 2;
-- c. das Bundesgesetz vom 31. März 1922[^115] über die Beschäftigung der jugendlichen und weiblichen Personen in den Gewerben;
-- d. das Bundesgesetz vom 26. September 1931[^116] über die wöchentliche Ruhezeit;
-- e. das Bundesgesetz vom 24. Juni 1938[^117] über das Mindestalter der Arbeitnehmer.
+- a. das Bundesgesetz vom 2. November 1898[^114] betreffend die Fabrikation und den Vertrieb von Zündhölzern;
+- b. das Bundesgesetz vom 18. Juni 1914[^115] betreffend die Arbeit in den Fabriken, unter Vorbehalt von Absatz 2;
+- c. das Bundesgesetz vom 31. März 1922[^116] über die Beschäftigung der jugendlichen und weiblichen Personen in den Gewerben;
+- d. das Bundesgesetz vom 26. September 1931[^117] über die wöchentliche Ruhezeit;
+- e. das Bundesgesetz vom 24. Juni 1938[^118] über das Mindestalter der Arbeitnehmer.
 
 <sup>2</sup>
 
-Auf industrielle Betriebe bleiben die folgenden Vorschriften des Bundesgesetzes vom 18. Juni 1914[^118] betreffend die Arbeit in den Fabriken weiterhin anwendbar:
+Auf industrielle Betriebe bleiben die folgenden Vorschriften des Bundesgesetzes vom 18. Juni 1914[^119] betreffend die Arbeit in den Fabriken weiterhin anwendbar:
 
-- a. ...[^119]
+- a. …[^120]
 - b. die Vorschriften der Artikel 30, 31 und 33–35 über das Einigungswesen.
 
 ## Aufhebung<br>kantonaler Vorschriften
@@ -873,11 +883,11 @@ Mit dem Inkrafttreten des Gesetzes sind ferner aufgehoben:
 - a. die kantonalen Vorschriften, die vom Gesetze geregelte Sachgebiete betreffen;
 - b. die kantonalen Vorschriften über die Ferien, unter Vorbehalt von Absatz 2.
 
-<sup>2</sup> Kantonale Vorschriften über die Feriendauer, die längere Ferien als Artikel 341<sup>bis</sup> Absatz 1 des Obligationenrechts[^120] vorsehen, bleiben als zivilrechtliche Bestimmungen im Rahmen von Artikel 341<sup>bis</sup> Absatz 2 des Obligationenrechts weiterhin in Kraft.
+<sup>2</sup> Kantonale Vorschriften über die Feriendauer, die längere Ferien als Artikel 341<sup>bis</sup> Absatz 1 des Obligationenrechts[^121] vorsehen, bleiben als zivilrechtliche Bestimmungen im Rahmen von Artikel 341<sup>bis</sup> Absatz 2 des Obligationenrechts weiterhin in Kraft.
 
 <sup>3</sup> Vorbehalten bleiben kantonale Vorschriften über die ärztliche Untersuchung der Jugendlichen, soweit der Bund von seiner Befugnis gemäss Artikel 29 Absatz 4 keinen Gebrauch macht.
 
-<sup>4</sup> ...[^121]
+<sup>4</sup> …[^122]
 
 ## Inkrafttreten
 
@@ -887,11 +897,11 @@ Mit dem Inkrafttreten des Gesetzes sind ferner aufgehoben:
 
 <sup>2</sup> Setzt der Bundesrat nicht alle Vorschriften des Gesetzes auf den gleichen Zeitpunkt in Kraft, so bestimmt er mit der Inkraftsetzung der einzelnen Vorschriften, ob und inwieweit die in Artikel 72 Absatz 1 genannten Bundesgesetze aufgehoben sind.
 
-Datum des Inkrafttretens: 1. Februar 1966[^122]
+Datum des Inkrafttretens: 1. Februar 1966[^123]
 
-# Schlussbestimmungen der Änderung vom 20. März 1998[^123]
+# Schlussbestimmungen der Änderung vom 20. März 1998[^124]
 
-...
+…
 
 [^1]: Fassung gemäss Ziff. I des BG vom 21. Dez. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2903; BBl 2007 4261 4269).
 [^2]: [BS 1 3; AS 1976 2001]. Den genannten Bestimmungen entsprechen heute die Art. 63, 87, 92, 95, 110, 117, 122, 177 Abs. 3, 188 Abs. 2 und 190 Abs. 1 (nach Inkrafttreten des BB vom 8. Okt. 1999 über die Reform der Justiz; BBl 1999 8633; Art. 188 Abs. 2, 189 Abs. 1, 191 Abs. 3 und 191a Abs. 2) der BV vom 18. April 1999 (SR 101).
@@ -984,35 +994,36 @@ Datum des Inkrafttretens: 1. Februar 1966[^122]
 [^89]: Fassung gemäss Ziff. VII 3 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
 [^90]: Fassung gemäss Ziff. VII 3 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
 [^91]: SR 235.1
-[^92]: Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Aug. 2000 (AS 2000 1569; BBl 1998 1394).
+[^92]: Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 77 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^93]: Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Aug. 2000 (AS 2000 1569; BBl 1998 1394).
-[^94]: Fassung gemäss Ziff. II Art. 5 des BG vom 25. Juni 1971 über die Revision des Zehnten Titels und des Zehnten Titelsbis des Obligationenrechts (Der Arbeitsvertrag), in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
-[^95]: SR 311.0
-[^96]: Aufgehoben durch Anhang Ziff. 98 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^94]: Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Aug. 2000 (AS 2000 1569; BBl 1998 1394).
+[^95]: Fassung gemäss Ziff. II Art. 5 des BG vom 25. Juni 1971 über die Revision des Zehnten Titels und des Zehnten Titelsbis des Obligationenrechts (Der Arbeitsvertrag), in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
+[^96]: SR 311.0
 [^97]: Aufgehoben durch Anhang Ziff. 98 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^98]: Fassung gemäss Anhang Ziff. 98 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^99]: Fassung gemäss Ziff. 9 des Anhangs zum Unfallversicherungsgesetz, in Kraft seit 1. Jan. 1984 (AS 1982 1676 1724 Art. 1 Abs. 1; BBl 1976 III 141).
-[^100]: SR 313.0
-[^101]: Fassung gemäss Ziff. 9 des Anhangs zum Unfallversicherungsgesetz, in Kraft seit 1. Jan. 1984 (AS 1982 1676 1724 Art. 1 Abs. 1; BBl 1976 III 141).
+[^98]: Aufgehoben durch Anhang Ziff. 98 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^99]: Fassung gemäss Anhang Ziff. 98 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^100]: Fassung gemäss Ziff. 9 des Anhangs zum Unfallversicherungsgesetz, in Kraft seit 1. Jan. 1984 (AS 1982 1676 1724 Art. 1 Abs. 1; BBl 1976 III 141).
+[^101]: SR 313.0
 [^102]: Fassung gemäss Ziff. 9 des Anhangs zum Unfallversicherungsgesetz, in Kraft seit 1. Jan. 1984 (AS 1982 1676 1724 Art. 1 Abs. 1; BBl 1976 III 141).
-[^103]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^103]: Fassung gemäss Ziff. 9 des Anhangs zum Unfallversicherungsgesetz, in Kraft seit 1. Jan. 1984 (AS 1982 1676 1724 Art. 1 Abs. 1; BBl 1976 III 141).
 [^104]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^105]: SR 311.0
-[^106]: Die ursprünglichen Änderungen können unter AS 1966 57 konsultiert werden.
-[^107]: Aufgehoben durch Ziff. II 35 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^108]: Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Aug. 2000 (AS 2000 1569; BBl 1998 1394).
-[^109]: Aufgehoben durch Ziff. II 35 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^110]: Aufgehoben durch Art. 28 Abs. 1 des Arbeitszeitgesetzes vom 8. Oktober 1971, mit Wirkung seit 18. Mai 1972 (AS 1972 604; BBl 1971 I 440).
-[^111]: Aufgehoben durch Ziff. II 35 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^112]: Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Jan. 2005 (AS 2002 2547; BBl 2001 3181 6098).
-[^113]: [BS 8 117]
-[^114]: SR 821.41
-[^115]: [BS 8 206]
-[^116]: [BS 8 125]
-[^117]: [BS 8 217 221]
-[^118]: SR 821.41
-[^119]: Aufgehoben durch Ziff. II Art. 6 Ziff. 12 des BG vom 25. Juni 1971 über die Revision des Zehnten Titels und des Zehnten Titelsbis des Obligationenrechts (Der Arbeitsvertrag), mit Wirkung seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
-[^120]: SR 220. Dem Art. 341bis Abs. 1 und 2 in der Fassung des vorliegenden BG (AS 1966 57 Art. 64) entspricht heute Art. 329a Abs. 1 in der Fassung vom 16. Dez. 1983.
-[^121]: Aufgehoben durch Ziff. II 408 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, mit Wirkung seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^122]: BRB vom 14. Jan. 1966
-[^123]: AS 2000 1569. Aufgehoben durch Ziff. II 31 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^105]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^106]: SR 311.0
+[^107]: Die ursprünglichen Änderungen können unter AS 1966 57 konsultiert werden.
+[^108]: Aufgehoben durch Ziff. II 35 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^109]: Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Aug. 2000 (AS 2000 1569; BBl 1998 1394).
+[^110]: Aufgehoben durch Ziff. II 35 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^111]: Aufgehoben durch Art. 28 Abs. 1 des Arbeitszeitgesetzes vom 8. Oktober 1971, mit Wirkung seit 18. Mai 1972 (AS 1972 604; BBl 1971 I 440).
+[^112]: Aufgehoben durch Ziff. II 35 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^113]: Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Jan. 2005 (AS 2002 2547; BBl 2001 3181 6098).
+[^114]: [BS 8 117]
+[^115]: SR 821.41
+[^116]: [BS 8 206]
+[^117]: [BS 8 125]
+[^118]: [BS 8 217 221]
+[^119]: SR 821.41
+[^120]: Aufgehoben durch Ziff. II Art. 6 Ziff. 12 des BG vom 25. Juni 1971 über die Revision des Zehnten Titels und des Zehnten Titelsbis des Obligationenrechts (Der Arbeitsvertrag), mit Wirkung seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
+[^121]: SR 220. Dem Art. 341bis Abs. 1 und 2 in der Fassung des vorliegenden BG (AS 1966 57 Art. 64) entspricht heute Art. 329a Abs. 1 in der Fassung vom 16. Dez. 1983.
+[^122]: Aufgehoben durch Ziff. II 408 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, mit Wirkung seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^123]: BRB vom 14. Jan. 1966
+[^124]: AS 2000 1569. Aufgehoben durch Ziff. II 31 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).

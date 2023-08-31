@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/57_57_57"
 title: "Legge federale del 13 marzo 1964 sul lavoro nell'industria, nell'artigianato e nel commercio (Legge sul lavoro, LL)"
 short: "LL"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/57_57_57/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1966-57_57_57-20210101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/57_57_57/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1966-57_57_57-20230901-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Legge federale <br>sul lavoro nell’industria, nell’artigianato <br>e nel commercio
 
-(Legge sul lavoro, LL**[^1]**)
+(Legge sul lavoro, LL[^1])
 
-del 13 marzo 1964 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 13 marzo 1964 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -30,11 +30,11 @@ decreta:
 
 ###### Art. 1
 
-<sup>1</sup> La legge é applicabile, fatti salvi gli articoli 2–4, a tutte le aziende pubbliche e private.[^5]
+<sup>1</sup> La legge è applicabile, fatti salvi gli articoli 2–4, a tutte le aziende pubbliche e private.[^5]
 
 <sup>2</sup> La legge intende per azienda l’ente formato da un datore di lavoro e da uno o più lavoratori, stabilmente o temporaneamente occupati, prescindendo dall’uso di impianti o di locali determinati. Se le condizioni di applicabilità sono adempiute unicamente per singole parti di un’azienda, queste soltanto sono assoggettate alla legge.
 
-<sup>3</sup> La legge é applicabile, per quanto possibile, ai lavoratori occupati in Svizzera da un’azienda stabilita all’estero.
+<sup>3</sup> La legge è applicabile, per quanto possibile, ai lavoratori occupati in Svizzera da un’azienda stabilita all’estero.
 
 ## Eccezioni circa le aziende
 
@@ -52,7 +52,7 @@ La legge non si applica, salvo l’articolo 3*a*:[^6]
 - f. alle aziende di pesca;
 - g. alle economie domestiche private.
 
-<sup>2</sup> Gli istituti di diritto pubblico che sono parificati alle amministrazioni federali, cantonali e comunali, come anche le aziende federali, cantonali e comunali cui la legge é applicabile sono determinati per ordinanza.
+<sup>2</sup> Gli istituti di diritto pubblico che sono parificati alle amministrazioni federali, cantonali e comunali, come anche le aziende federali, cantonali e comunali cui la legge è applicabile sono determinati per ordinanza.
 
 <sup>3</sup> Singole disposizioni della legge possono essere dichiarate applicabili, per ordinanza, ad aziende prevalentemente adibite alla produzione di piante, che formano apprendisti, nella misura in cui tale applicazione sia necessaria per la protezione dei medesimi.
 
@@ -87,9 +87,9 @@ Le disposizioni concernenti la protezione della salute contenute nella presente 
 
 ###### Art. 4
 
-<sup>1</sup> La legge non é applicabile alle aziende il cui titolare occupa esclusivamente il coniuge o il partner registrato, i parenti in linea retta e i loro coniugi o i loro partner registrati e i propri figliastri.[^20]
+<sup>1</sup> La legge non è applicabile alle aziende il cui titolare occupa esclusivamente il coniuge o il partner registrato, i parenti in linea retta e i loro coniugi o i loro partner registrati e i propri figliastri.[^20]
 
-<sup>2</sup> In un’azienda che, oltre alle persone indicate nel capoverso 1, ne occupa altre, la legge é applicabile solo a queste.
+<sup>2</sup> In un’azienda che, oltre alle persone indicate nel capoverso 1, ne occupa altre, la legge è applicabile solo a queste.
 
 <sup>3</sup> Singole disposizioni della legge possono, per ordinanza, essere dichiarate applicabili ai giovani familiari del titolare dell’azienda, di cui al capoverso 1, in quanto sia richiesto per proteggerne la vita e la salute o salvaguardarne la moralità.
 
@@ -151,7 +151,7 @@ Il Consiglio federale può dichiarare l’articolo 7 applicabile alle aziende no
 
 <sup>1</sup>
 
-La durata massima della settimana lavorativa é di:
+La durata massima della settimana lavorativa è di:
 
 - a.[^33] 45 ore per i lavoratori delle aziende industriali, il personale d’ufficio, gli impiegati tecnici e altri, compreso il personale di vendita delle grandi aziende del commercio al minuto;
 - b. cinquanta ore, per tutti gli altri lavoratori.
@@ -162,13 +162,13 @@ La durata massima della settimana lavorativa é di:
 
 <sup>4</sup> Per determinate categorie di aziende o di lavoratori o per determinate aziende, la Segreteria di Stato dell’economia (SECO)[^35] può permettere di prolungare di quattro ore al più la durata massima della settimana lavorativa, nella misura e per il tempo in cui il prolungamento sia giustificato da motivi impellenti.
 
-<sup>5</sup> Se, in una medesima azienda o parte di azienda, personale d’ufficio, impiegati tecnici e altri, compreso il personale di vendita delle grandi aziende del commercio al minuto, sono occupati con lavoratori, per i quali la durata massima della settimana lavorativa é maggiore, tale durata é parimente applicabile a essi.
+<sup>5</sup> Se, in una medesima azienda o parte di azienda, personale d’ufficio, impiegati tecnici e altri, compreso il personale di vendita delle grandi aziende del commercio al minuto, sono occupati con lavoratori, per i quali la durata massima della settimana lavorativa è maggiore, tale durata è parimente applicabile a essi.
 
 ### Lavoro diurno <br>e serale
 
 ###### Art. 10[^36]
 
-<sup>1</sup> Il lavoro svolto tra le 6 e le 20 é considerato lavoro diurno, quello svolto tra le 20 e le 23 lavoro serale. Il lavoro diurno e il lavoro serale non richiedono alcuna autorizzazione. Dopo aver sentito la rappresentanza dei lavoratori nell’azienda o, in sua assenza, i lavoratori interessati, il datore di lavoro può introdurre il lavoro serale.
+<sup>1</sup> Il lavoro svolto tra le 6 e le 20 è considerato lavoro diurno, quello svolto tra le 20 e le 23 lavoro serale. Il lavoro diurno e il lavoro serale non richiedono alcuna autorizzazione. Dopo aver sentito la rappresentanza dei lavoratori nell’azienda o, in sua assenza, i lavoratori interessati, il datore di lavoro può introdurre il lavoro serale.
 
 <sup>2</sup> Con il consenso della rappresentanza dei lavoratori nell’azienda o, in sua assenza, della maggioranza dei lavoratori interessati, inizio e fine del lavoro diurno e serale dell’azienda possono essere fissati diversamente tra le 5 e le 24. Anche in questo caso il lavoro diurno e serale dell’azienda deve rimanere compreso in uno spazio di 17 ore.
 
@@ -178,7 +178,7 @@ La durata massima della settimana lavorativa é di:
 
 ###### Art. 11
 
-Se il lavoro é sospeso per un tempo relativamente breve a cagione di disfunzioni d’esercizio, di vacanze aziendali, di ponti o di circostanze analoghe oppure se un congedo é concesso, su richiesta, a un lavoratore, il datore di lavoro può ordinare la compensazione entro un termine conveniente derogando alla durata massima della settimana lavorativa. La compensazione per singolo lavoratore non può superare, compreso il lavoro straordinario, due ore al giorno, salvo nei giorni liberi e nelle semigiornate libere.
+Se il lavoro è sospeso per un tempo relativamente breve a cagione di disfunzioni d’esercizio, di vacanze aziendali, di ponti o di circostanze analoghe oppure se un congedo è concesso, su richiesta, a un lavoratore, il datore di lavoro può ordinare la compensazione entro un termine conveniente derogando alla durata massima della settimana lavorativa. La compensazione per singolo lavoratore non può superare, compreso il lavoro straordinario, due ore al giorno, salvo nei giorni liberi e nelle semigiornate libere.
 
 ### Condizioni <br>e durata <br>del lavoro straordinario
 
@@ -199,15 +199,15 @@ Il lavoro straordinario per singolo lavoratore non può superare due ore al gior
 - a. le 170 ore per i lavoratori con una durata massima della settimana lavorativa di 45 ore;
 - b. le 140 ore per i lavoratori con una durata massima della settimana lavorativa di 50 ore.[^37]
 
-<sup>3</sup> e <sup>4</sup> …[^38]
+<sup>3 e <sup>4</sup></sup> ...[^38]
 
 ### Supplemento salariale <br>per il lavoro straordinario
 
 ###### Art. 13
 
-<sup>1</sup> Il datore di lavoro deve pagare, per il lavoro straordinario, un supplemento salariale del 25 per cento almeno; tuttavia, esso é pagato al personale d’ufficio, agli impiegati tecnici e altri, compreso il personale di vendita delle grandi aziende del commercio al minuto, solo per il lavoro straordinario che supera le sessanta ore per anno civile.
+<sup>1</sup> Il datore di lavoro deve pagare, per il lavoro straordinario, un supplemento salariale del 25 per cento almeno; tuttavia, esso è pagato al personale d’ufficio, agli impiegati tecnici e altri, compreso il personale di vendita delle grandi aziende del commercio al minuto, solo per il lavoro straordinario che supera le sessanta ore per anno civile.
 
-<sup>2</sup> Se il lavoro straordinario é compensato, con il consenso del lavoratore ed entro un periodo adeguato, mediante un corrispondente congedo, non é pagato alcun supplemento.
+<sup>2</sup> Se il lavoro straordinario è compensato, con il consenso del lavoratore ed entro un periodo adeguato, mediante un corrispondente congedo, non è pagato alcun supplemento.
 
 ###### Art. 14[^39]
 
@@ -225,7 +225,7 @@ Il lavoro giornaliero dev’essere interrotto con pause di almeno:
 - b. mezz’ora, se dura più di sette ore;
 - c. un’ora, se dura più di nove ore.
 
-<sup>2</sup> Le pause contano come lavoro, quando al lavoratore non é consentito di lasciare il posto di lavoro.
+<sup>2</sup> Le pause contano come lavoro, quando al lavoratore non è consentito di lasciare il posto di lavoro.
 
 ### Riposo <br>giornaliero
 
@@ -239,7 +239,7 @@ Il lavoro giornaliero dev’essere interrotto con pause di almeno:
 
 ###### Art. 16[^41]
 
-<sup>1</sup> L’occupazione fuori del lavoro aziendale diurno e serale secondo l’articolo 10 (lavoro notturno) é vietata. Rimane salvo l’articolo 17.
+L’occupazione fuori del lavoro aziendale diurno e serale secondo l’articolo 10 (lavoro notturno) è vietata. Rimane salvo l’articolo 17.
 
 ### Deroghe al <br>divieto del <br>lavoro notturno
 
@@ -247,11 +247,11 @@ Il lavoro giornaliero dev’essere interrotto con pause di almeno:
 
 <sup>1</sup> Le deroghe al divieto del lavoro notturno sono soggette ad autorizzazione.
 
-<sup>2</sup> Il lavoro notturno regolare o periodico é autorizzato se é indispensabile per motivi tecnici o economici.
+<sup>2</sup> Il lavoro notturno regolare o periodico è autorizzato se è indispensabile per motivi tecnici o economici.
 
-<sup>3</sup> Il lavoro notturno temporaneo é autorizzato se ne é provato l’urgente bisogno.
+<sup>3</sup> Il lavoro notturno temporaneo è autorizzato se ne è provato l’urgente bisogno.
 
-<sup>4</sup> Il lavoro notturno tra le 5 e le 6 e tra le 23 e le 24 é autorizzato se ne é provato l’urgente bisogno.
+<sup>4</sup> Il lavoro notturno tra le 5 e le 6 e tra le 23 e le 24 è autorizzato se ne è provato l’urgente bisogno.
 
 <sup>5</sup> La SECO autorizza il lavoro notturno regolare o periodico; l’autorità cantonale, il lavoro notturno temporaneo.
 
@@ -263,7 +263,7 @@ Il lavoro giornaliero dev’essere interrotto con pause di almeno:
 
 <sup>1</sup> In caso di lavoro notturno, la durata del lavoro giornaliero per singolo lavoratore non può superare nove ore e deve essere compresa in uno spazio di dieci ore, pause incluse.
 
-<sup>2</sup> Se il lavoratore é occupato al massimo tre notti consecutive su sette, la durata del lavoro giornaliero può ammontare a dieci ore alle condizioni stabilite nell’ordinanza; essa deve tuttavia rimanere compresa in uno spazio di dodici ore, pause incluse.
+<sup>2</sup> Se il lavoratore è occupato al massimo tre notti consecutive su sette, la durata del lavoro giornaliero può ammontare a dieci ore alle condizioni stabilite nell’ordinanza; essa deve tuttavia rimanere compresa in uno spazio di dodici ore, pause incluse.
 
 ### Supplemento <br>di tempo e <br>supplemento <br>salariale
 
@@ -278,7 +278,7 @@ Il lavoro giornaliero dev’essere interrotto con pause di almeno:
 Il tempo di riposo compensativo conformemente al capoverso 2 non deve essere accordato se:
 
 - a. la durata media delle squadre nell’azienda non supera le sette ore, comprese le pause, o
-- b. il lavoratore di notte é occupato solo quattro notti per settimana (settimana di quattro giorni), o
+- b. il lavoratore di notte è occupato solo quattro notti per settimana (settimana di quattro giorni), o
 - c. ai lavoratori sono accordati tempi di riposo compensativi equivalenti, entro un anno, per contratto collettivo di lavoro o per applicazione analogica delle disposizioni di diritto pubblico.
 
 <sup>4</sup> Le regolamentazioni relative al tempo di riposo compensativo, ai sensi del capoverso 3 lettera c, devono essere esaminate dalla SECO che si pronuncia sulla loro equivalenza con il tempo di riposo compensativo legale, ai sensi del capoverso 2.
@@ -297,13 +297,13 @@ Il tempo di riposo compensativo conformemente al capoverso 2 non deve essere acc
 
 ###### Art. 17d[^46]
 
-Nella misura del possibile, il datore di lavoro deve trasferire il lavoratore giudicato inidoneo al lavoro notturno per motivi di salute a un lavoro diurno analogo, per il quale é idoneo.
+Nella misura del possibile, il datore di lavoro deve trasferire il lavoratore giudicato inidoneo al lavoro notturno per motivi di salute a un lavoro diurno analogo, per il quale è idoneo.
 
 ### Altri provvedimenti in caso di lavoro notturno
 
 ###### Art. 17e[^47]
 
-<sup>1</sup> Se richiesto dalle circostanze, il datore di lavoro che occupa regolarmente personale durante la notte é obbligato a prevedere altri adeguati provvedimenti a tutela dei lavoratori, segnatamente per quanto concerne la sicurezza degli spostamenti per recarsi al lavoro, l’organizzazione del trasporto, le possibilità di riposarsi e di alimentarsi nonché la cura dei figli.
+<sup>1</sup> Se richiesto dalle circostanze, il datore di lavoro che occupa regolarmente personale durante la notte è obbligato a prevedere altri adeguati provvedimenti a tutela dei lavoratori, segnatamente per quanto concerne la sicurezza degli spostamenti per recarsi al lavoro, l’organizzazione del trasporto, le possibilità di riposarsi e di alimentarsi nonché la cura dei figli.
 
 <sup>2</sup> Le autorità competenti possono subordinare a oneri adeguati i permessi concernenti la durata del lavoro.
 
@@ -311,7 +311,7 @@ Nella misura del possibile, il datore di lavoro deve trasferire il lavoratore gi
 
 ###### Art. 18[^48]
 
-<sup>1</sup> Il lavoro é vietato nell’intervallo che intercorre tra le 23 del sabato e le 23 della domenica. Rimane salvo l’articolo 19.
+<sup>1</sup> Il lavoro è vietato nell’intervallo che intercorre tra le 23 del sabato e le 23 della domenica. Rimane salvo l’articolo 19.
 
 <sup>2</sup> Con il consenso della rappresentanza dei lavoratori nell’azienda o, in sua assenza, della maggioranza dei lavoratori interessati, l’intervallo di 24 ore fissato nel capoverso 1 può essere anticipato o differito di un’ora al massimo.
 
@@ -321,9 +321,9 @@ Nella misura del possibile, il datore di lavoro deve trasferire il lavoratore gi
 
 <sup>1</sup> Le deroghe al divieto del lavoro domenicale sono soggette ad autorizzazione.
 
-<sup>2</sup> Il lavoro domenicale regolare o periodico é autorizzato se é indispensabile per motivi tecnici o economici.
+<sup>2</sup> Il lavoro domenicale regolare o periodico è autorizzato se è indispensabile per motivi tecnici o economici.
 
-<sup>3</sup> Il lavoro domenicale temporaneo é autorizzato se ne é provato l’urgente bisogno. Il datore di lavoro accorda al lavoratore un supplemento salariale del 50 per cento.
+<sup>3</sup> Il lavoro domenicale temporaneo è autorizzato se ne è provato l’urgente bisogno. Il datore di lavoro accorda al lavoratore un supplemento salariale del 50 per cento.
 
 <sup>4</sup> La SECO autorizza il lavoro domenicale regolare o periodico; l’autorità cantonale, il lavoro domenicale temporaneo.
 
@@ -339,15 +339,15 @@ Nella misura del possibile, il datore di lavoro deve trasferire il lavoratore gi
 
 <sup>2</sup> Il lavoro domenicale di una durata massima di cinque ore deve essere compensato mediante tempo libero. Qualora si prolunghi oltre cinque ore, deve essere compensato con un riposo non inferiore a 24 ore consecutive durante un giorno lavorativo, seguente il riposo giornaliero, della settimana precedente o successiva.
 
-<sup>3</sup> Il datore di lavoro può occupare temporaneamente i lavoratori durante il riposo compensativo, se ciò é necessario per impedire il deperimento di beni o per prevenire o correggere disfunzioni d’esercizio; il riposo compensativo deve essere allora accordato entro la settimana successiva.
+<sup>3</sup> Il datore di lavoro può occupare temporaneamente i lavoratori durante il riposo compensativo, se ciò è necessario per impedire il deperimento di beni o per prevenire o correggere disfunzioni d’esercizio; il riposo compensativo deve essere allora accordato entro la settimana successiva.
 
 ### Giorni festivi <br>e cerimonie <br>religiose
 
 ###### Art. 20a[^52]
 
-<sup>1</sup> Il giorno della festa nazionale é parificato alla domenica. I Cantoni possono parificare alla domenica al massimo altri otto giorni festivi all’anno e ripartirli diversamente secondo le regioni.
+<sup>1</sup> Il giorno della festa nazionale è parificato alla domenica. I Cantoni possono parificare alla domenica al massimo altri otto giorni festivi all’anno e ripartirli diversamente secondo le regioni.
 
-<sup>2</sup> Il lavoratore é autorizzato a interrompere il lavoro in occasione di giorni festivi religiosi diversi da quelli riconosciuti dai Cantoni. Egli deve tuttavia informare il datore di lavoro con almeno tre giorni di anticipo. É applicabile l’articolo 11.
+<sup>2</sup> Il lavoratore è autorizzato a interrompere il lavoro in occasione di giorni festivi religiosi diversi da quelli riconosciuti dai Cantoni. Egli deve tuttavia informare il datore di lavoro con almeno tre giorni di anticipo. È applicabile l’articolo 11.
 
 <sup>3</sup> Su richiesta del lavoratore, il datore di lavoro accorda, per quanto possibile, il tempo necessario per assistere a cerimonie religiose.
 
@@ -355,11 +355,11 @@ Nella misura del possibile, il datore di lavoro deve trasferire il lavoratore gi
 
 ###### Art. 21
 
-<sup>1</sup> Se il lavoro settimanale é ripartito su più di cinque giorni, il datore di lavoro deve dare al lavoratore una semigiornata libera per settimana, tranne nelle settimane comprendenti un giorno libero.
+<sup>1</sup> Se il lavoro settimanale è ripartito su più di cinque giorni, il datore di lavoro deve dare al lavoratore una semigiornata libera per settimana, tranne nelle settimane comprendenti un giorno libero.
 
 <sup>2</sup> Il datore di lavoro, con il consenso del lavoratore, può accordare dette semigiornate in una sol volta per quattro settimane al più, purché la durata massima della settimana lavorativa rimanga osservata nella media.
 
-<sup>3</sup> L’articolo 20 capoverso 3 é applicabile per analogia.[^53]
+<sup>3</sup> L’articolo 20 capoverso 3 è applicabile per analogia.[^53]
 
 ### Divieto <br>di sostituzione del riposo
 
@@ -375,11 +375,11 @@ Qualora la legge prescriva ore di riposo, le stesse non possono essere sostituit
 
 ###### Art. 24[^57]
 
-<sup>1</sup> Il lavoro continuo é soggetto ad autorizzazione.
+<sup>1</sup> Il lavoro continuo è soggetto ad autorizzazione.
 
-<sup>2</sup> Il lavoro continuo regolare o periodico é autorizzato se é indispensabile per motivi tecnici o economici.
+<sup>2</sup> Il lavoro continuo regolare o periodico è autorizzato se è indispensabile per motivi tecnici o economici.
 
-<sup>3</sup> Il lavoro continuo temporaneo é autorizzato se ne é provato l’urgente bisogno.
+<sup>3</sup> Il lavoro continuo temporaneo è autorizzato se ne è provato l’urgente bisogno.
 
 <sup>4</sup> La SECO autorizza il lavoro continuo regolare o periodico; l’autorità cantonale, il lavoro continuo temporaneo.
 
@@ -397,7 +397,7 @@ Qualora la legge prescriva ore di riposo, le stesse non possono essere sostituit
 
 <sup>2</sup> Durante il lavoro diurno e serale a due squadre, il lavoratore deve prendere parte uniformemente a entrambi i turni, mentre nel caso di lavoro notturno deve partecipare sia al lavoro diurno che a quello notturno.
 
-<sup>3</sup> Con il consenso dei lavoratori interessati e rispettando le condizioni e gli oneri stabiliti dall’ordinanza, é possibile prolungare la durata di sei settimane oppure rinunciare del tutto all’alternanza delle squadre.
+<sup>3</sup> Con il consenso dei lavoratori interessati e rispettando le condizioni e gli oneri stabiliti dall’ordinanza, è possibile prolungare la durata di sei settimane oppure rinunciare del tutto all’alternanza delle squadre.
 
 ### Altre <br>disposizioni protettive
 
@@ -462,7 +462,7 @@ Nei permessi concernenti la durata del lavoro, l’autorità può eccezionalment
 
 ###### Art. 30
 
-<sup>1</sup> É vietato occupare giovani che non hanno ancora compiuto i 15 anni. Sono riservati i capoversi 2 e 3.
+<sup>1</sup> È vietato occupare giovani che non hanno ancora compiuto i 15 anni. Sono riservati i capoversi 2 e 3.
 
 <sup>2</sup>
 
@@ -523,7 +523,7 @@ L’ordinanza determina per quali categorie di aziende o di lavoratori e a quali
 
 ###### Art. 35b
 
-<sup>1</sup> Il datore di lavoro é obbligato a offrire, per quanto possibile, alle donne incinte occupate tra le 20 e le 6 un lavoro equivalente tra le 6 e le 20. Tale obbligo sussiste anche per il periodo che intercorre tra l’ottava e la sedicesima settimana dopo il parto.
+<sup>1</sup> Il datore di lavoro è obbligato a offrire, per quanto possibile, alle donne incinte occupate tra le 20 e le 6 un lavoro equivalente tra le 6 e le 20. Tale obbligo sussiste anche per il periodo che intercorre tra l’ottava e la sedicesima settimana dopo il parto.
 
 <sup>2</sup> Le donne occupate tra le 20 e le 6 hanno diritto all’80 per cento del salario, oltre agli eventuali supplementi per il lavoro notturno, e a un’indennità adeguata per il salario in natura venuto a mancare nei periodi fissati dal capoverso 1, qualora non possa essere loro offerto un lavoro equivalente.
 
@@ -557,7 +557,7 @@ L’ordinanza può vietare o subordinare a condizioni particolari, per motivi di
 
 <sup>3</sup> Le altre aziende non industriali possono darsi un regolamento aziendale, conformandosi al presente capo.
 
-<sup>4</sup> Il regolamento aziendale é convenuto per iscritto fra il datore di lavoro e una delegazione liberamente eletta dai lavoratori o é emanato dal datore di lavoro dopo consultazione con i lavoratori.
+<sup>4</sup> Il regolamento aziendale è convenuto per iscritto fra il datore di lavoro e una delegazione liberamente eletta dai lavoratori o è emanato dal datore di lavoro dopo consultazione con i lavoratori.
 
 ## Contenuto
 
@@ -585,7 +585,7 @@ L’ordinanza può vietare o subordinare a condizioni particolari, per motivi di
 
 <sup>1</sup>
 
-Il Consiglio federale é competente a emanare:
+Il Consiglio federale è competente a emanare:
 
 - a. disposizioni per ordinanza nei casi espressamente previsti dalla legge;
 - b. disposizioni esecutive intese a precisare singole disposizioni della legge;
@@ -684,11 +684,11 @@ I sistemi d’informazione e di documentazione possono contenere dati degni di p
 
 ###### Art. 46[^90]
 
-Il datore di lavoro deve tenere a disposizione delle autorità d’esecuzione e di vigilanza gli elenchi e gli altri atti, da cui risultano le indicazioni necessarie all’esecuzione della presente legge e delle relative ordinanze. Per il resto sono applicabili le disposizioni della legge federale del 19 giugno 1992[^91] sulla protezione dei dati.
+Il datore di lavoro deve tenere a disposizione delle autorità d’esecuzione e di vigilanza gli elenchi e gli altri atti, da cui risultano le indicazioni necessarie all’esecuzione della presente legge e delle relative ordinanze. Per il resto sono applicabili le disposizioni della legge federale del 25 settembre 2020[^91] sulla protezione dei dati.[^92]
 
 ### Affissione dell’orario <br>di lavoro e <br>dei permessi <br>concernenti <br>la sua durata
 
-###### Art. 47[^92]
+###### Art. 47[^93]
 
 <sup>1</sup>
 
@@ -701,7 +701,7 @@ Il datore di lavoro deve comunicare ai lavoratori, mediante affissione o in un a
 
 ### Informazione <br>e consultazione <br>dei lavoratori
 
-###### Art. 48[^93]
+###### Art. 48[^94]
 
 <sup>1</sup>
 
@@ -721,7 +721,7 @@ I lavoratori o la loro rappresentanza nell’azienda hanno il diritto di essere 
 
 <sup>2</sup> Se, a causa d’urgenza, la domanda per un permesso concernente la durata del lavoro non può essere presentata tempestivamente, il datore di lavoro la presenterà il più presto possibile, motivando il ritardo. Nei casi imprevedibili di minima importanza, egli può rinunciare alla presentazione tardiva della domanda.
 
-<sup>3</sup> Per il rilascio dei permessi concernenti la durata del lavoro, può essere riscossa solo una modica tassa di cancelleria.[^94]
+<sup>3</sup> Per il rilascio dei permessi concernenti la durata del lavoro, può essere riscossa solo una modica tassa di cancelleria.[^95]
 
 ## 4. Decisioni e provvedimenti amministrativi
 
@@ -739,7 +739,7 @@ I lavoratori o la loro rappresentanza nell’azienda hanno il diritto di essere 
 
 <sup>1</sup> In caso d’infrazione alla legge, a una ordinanza o a una decisione, l’autorità cantonale, l’Ispettorato federale del lavoro o il Servizio medico del lavoro rende attento il contravventore e lo richiama al rispetto della norma o della decisione violata.
 
-<sup>2</sup> Se il contravventore non ottempera al richiamo, l’autorità cantonale prende la decisione voluta, sotto comminatoria della pena prevista nell’articolo 292 del Codice penale svizzero[^95].
+<sup>2</sup> Se il contravventore non ottempera al richiamo, l’autorità cantonale prende la decisione voluta, sotto comminatoria della pena prevista nell’articolo 292 del Codice penale svizzero[^96].
 
 <sup>3</sup> Se una infrazione secondo il capoverso 1 costituisce nel contempo una violazione di un contratto collettivo di lavoro, l’autorità cantonale può considerare, in modo adeguato, i provvedimenti presi dalle parti contraenti per l’applicazione del contratto collettivo.
 
@@ -747,7 +747,7 @@ I lavoratori o la loro rappresentanza nell’azienda hanno il diritto di essere 
 
 ###### Art. 52
 
-<sup>1</sup> Se una decisione conforme all’articolo 51 capoverso 2 non é osservata, l’autorità cantonale prende i provvedimenti necessari per ristabilire l’ordine legale.
+<sup>1</sup> Se una decisione conforme all’articolo 51 capoverso 2 non è osservata, l’autorità cantonale prende i provvedimenti necessari per ristabilire l’ordine legale.
 
 <sup>2</sup> Se l’inosservanza di una decisione conforme all’articolo 51 capoverso 2 mette gravemente in pericolo la vita o la salute dei lavoratori o il vicinato dell’azienda, l’autorità cantonale può, dopo intimazione scritta, vietare l’uso di locali o d’impianti e, nei casi particolarmente gravi, chiudere l’azienda per un tempo determinato.
 
@@ -755,7 +755,7 @@ I lavoratori o la loro rappresentanza nell’azienda hanno il diritto di essere 
 
 ###### Art. 53
 
-<sup>1</sup> Se il datore di lavoro non si conforma a un permesso concernente la durata del lavoro, l’autorità di rilascio può, dopo intimazione scritta e indipendentemente dalla procedura prevista negli articoli 51 e 52, revocargli il permesso e, per quanto é giustificato dalle circostanze, rifiutargli, per un tempo determinato, il rilascio di nuovi permessi.
+<sup>1</sup> Se il datore di lavoro non si conforma a un permesso concernente la durata del lavoro, l’autorità di rilascio può, dopo intimazione scritta e indipendentemente dalla procedura prevista negli articoli 51 e 52, revocargli il permesso e, per quanto è giustificato dalle circostanze, rifiutargli, per un tempo determinato, il rilascio di nuovi permessi.
 
 <sup>2</sup> Se il datore di lavoro abusa della facoltà di ordinare, senza permesso dell’autorità, lavoro straordinario, l’autorità cantonale può togliergli tale facoltà per un tempo determinato.
 
@@ -763,13 +763,13 @@ I lavoratori o la loro rappresentanza nell’azienda hanno il diritto di essere 
 
 ###### Art. 54
 
-<sup>1</sup> L’autorità competente é tenuta a esaminare le denunce per infrazione alla legge, a un’ordinanza o a una decisione e, se la denuncia é fondata, a procedere conformemente agli articoli 51, 52 e 53.
+<sup>1</sup> L’autorità competente è tenuta a esaminare le denunce per infrazione alla legge, a un’ordinanza o a una decisione e, se la denuncia è fondata, a procedere conformemente agli articoli 51, 52 e 53.
 
 <sup>2</sup> Se l’autorità competente non interviene o prende provvedimenti insufficienti, l’autorità superiore può essere adita.
 
 ## 5. Giurisdizione amministrativa
 
-###### Art. 55[^96]
+###### Art. 55[^97]
 
 ### Ricorso contro <br>le decisioni cantonali
 
@@ -777,13 +777,13 @@ I lavoratori o la loro rappresentanza nell’azienda hanno il diritto di essere 
 
 <sup>1</sup> Le decisioni dell’autorità cantonale possono essere impugnate davanti all’autorità cantonale di ricorso, entro trenta giorni dalla loro comunicazione.
 
-<sup>2</sup> La decisione sul ricorso, con indicazione dei motivi e dei rimedi di diritto, deve essere comunicata per iscritto al ricorrente e all’autorità che ha emanato la decisione impugnata. Per il rimanente, la procedura é disciplinata dal diritto cantonale.
+<sup>2</sup> La decisione sul ricorso, con indicazione dei motivi e dei rimedi di diritto, deve essere comunicata per iscritto al ricorrente e all’autorità che ha emanato la decisione impugnata. Per il rimanente, la procedura è disciplinata dal diritto cantonale.
 
-###### Art. 57[^97]
+###### Art. 57[^98]
 
 ### Diritto di ricorso
 
-###### Art. 58[^98]
+###### Art. 58[^99]
 
 Contro le decisioni delle autorità cantonali e federali hanno inoltre diritto di ricorso le associazioni dei datori di lavoro e dei lavoratori interessati.
 
@@ -791,53 +791,53 @@ Contro le decisioni delle autorità cantonali e federali hanno inoltre diritto d
 
 ### Responsabilità penale del datore di lavoro
 
-###### Art. 59[^99]
+###### Art. 59[^100]
 
 <sup>1</sup>
 
-Il datore di lavoro é punibile se viola le prescrizioni in materia di:
+Il datore di lavoro è punibile se viola le prescrizioni in materia di:
 
 - a. protezione della salute nel lavoro e approvazione dei piani, intenzionalmente o per negligenza;
 - b. durata del lavoro e del riposo, intenzionalmente;
 - c. protezione speciale dei giovani o delle donne, intenzionalmente o per negligenza.
 
-<sup>2</sup> É applicabile l’articolo 6 della legge federale del 22 marzo 1974[^100] sul diritto penale amministrativo.
+<sup>2</sup> È applicabile l’articolo 6 della legge federale del 22 marzo 1974[^101] sul diritto penale amministrativo.
 
 ### Responsabilità penale <br>del lavoratore
 
-###### Art. 60[^101]
+###### Art. 60[^102]
 
-<sup>1</sup> Il lavoratore é punibile se viola intenzionalmente le prescrizioni sulla protezione della salute nel lavoro.
+<sup>1</sup> Il lavoratore è punibile se viola intenzionalmente le prescrizioni sulla protezione della salute nel lavoro.
 
-<sup>2</sup> Se mette seriamente in pericolo altre persone, é punibile anche la violazione per negligenza.
+<sup>2</sup> Se mette seriamente in pericolo altre persone, è punibile anche la violazione per negligenza.
 
 ### Pene
 
 ###### Art. 61
 
-<sup>1</sup> Il datore di lavoro è punito con una pena pecuniaria sino a 180 aliquote giornaliere.[^102]
+<sup>1</sup> Il datore di lavoro è punito con una pena pecuniaria sino a 180 aliquote giornaliere.[^103]
 
-<sup>2</sup> Il lavoratore è punito con la multa.[^103]
+<sup>2</sup> Il lavoratore è punito con la multa.[^104]
 
 ### Codice penale <br>e perseguimento penale
 
 ###### Art. 62
 
-<sup>1</sup> Sono riservate le disposizioni speciali del Codice penale svizzero[^104].
+<sup>1</sup> Sono riservate le disposizioni speciali del Codice penale svizzero[^105].
 
 <sup>2</sup> Il perseguimento penale spetta ai Cantoni.
 
-# VII. Modificazione di leggi federali[^105]
+# VII. Modificazione di leggi federali[^106]
 
-###### Art. 63[^106]
+###### Art. 63[^107]
 
-###### Art. 64[^107]
+###### Art. 64[^108]
 
-###### Art. 65[^108]
+###### Art. 65[^109]
 
-###### Art. 66[^109]
+###### Art. 66[^110]
 
-###### Art. 67 a 70[^110]
+###### Art. 67 a 70[^111]
 
 # VIII. Disposizioni finali e transitorie
 
@@ -848,7 +848,7 @@ Il datore di lavoro é punibile se viola le prescrizioni in materia di:
 Sono riservate in particolare:
 
 - a. la legislazione federale sulla formazione professionale, sulla prevenzione degli infortuni e delle malattie professionali e sulla durata del lavoro e del riposo dei conducenti professionali di autoveicoli;
-- b.[^111] le prescrizioni federali, cantonali e comunali sui rapporti di lavoro di diritto pubblico; le prescrizioni in materia di protezione della salute e sulla durata del lavoro e del riposo possono tuttavia essere oggetto di deroghe solo nell’interesse dei lavoratori;
+- b.[^112] le prescrizioni federali, cantonali e comunali sui rapporti di lavoro di diritto pubblico; le prescrizioni in materia di protezione della salute e sulla durata del lavoro e del riposo possono tuttavia essere oggetto di deroghe solo nell’interesse dei lavoratori;
 - c. le prescrizioni di polizia federali, cantonali e comunali, segnatamente quelle di polizia edile, del fuoco, sanitaria e delle acque, come anche quelle sul riposo domenicale e sull’orario d’apertura delle aziende di vendita al minuto, dei ristoranti e caffé e delle aziende di spettacolo.
 
 ## Abrogazione <br>di leggi federali
@@ -859,17 +859,17 @@ Sono riservate in particolare:
 
 Con l’entrata in vigore della presente legge, sono abrogate le seguenti leggi federali:
 
-- a. la legge federale del 2 novembre 1898[^112] concernente la fabbricazione e la vendita dei fiammiferi;
-- b. la legge federale del 18 giugno 1914[^113] sul lavoro nelle fabbriche, riservato il capoverso 2, qui appresso;
-- c. la legge federale del 31 marzo 1922[^114] sull’impiego degli adolescenti e delle donne nelle arti e mestieri;
-- d. la legge federale del 26 settembre 1931[^115] sul riposo settimanale;
-- e. la legge federale del 24 giugno 1938[^116] sull’età minima dei lavoratori.
+- a. la legge federale del 2 novembre 1898[^113] concernente la fabbricazione e la vendita dei fiammiferi;
+- b. la legge federale del 18 giugno 1914[^114] sul lavoro nelle fabbriche, riservato il capoverso 2, qui appresso;
+- c. la legge federale del 31 marzo 1922[^115] sull’impiego degli adolescenti e delle donne nelle arti e mestieri;
+- d. la legge federale del 26 settembre 1931[^116] sul riposo settimanale;
+- e. la legge federale del 24 giugno 1938[^117] sull’età minima dei lavoratori.
 
 <sup>2</sup>
 
-Le seguenti disposizioni della legge federale del 18 giugno 1914[^117] sul lavoro nelle fabbriche rimangono applicabili alle aziende industriali:
+Le seguenti disposizioni della legge federale del 18 giugno 1914[^118] sul lavoro nelle fabbriche rimangono applicabili alle aziende industriali:
 
-- a.[^118] …
+- a.[^119] ...
 - b. le disposizioni degli articoli 30, 31, 33, 34 e 35 in materia di conciliazione.
 
 ## Abrogazione <br>di prescrizioni cantonali
@@ -883,11 +883,11 @@ Con l’entrata in vigore della presente legge sono, inoltre, abrogate:
 - a. le prescrizioni cantonali concernenti la materia disciplinata dalla medesima;
 - b. le prescrizioni cantonali concernenti le vacanze, riservato il capoverso 2, qui appresso.
 
-<sup>2</sup> Le prescrizioni cantonali prevedenti vacanze più lunghe di quelle stabilite nell’articolo 341<sup>bis</sup> capoverso 1 del Codice delle obbligazioni[^119] rimangono in vigore come disposizioni di diritto civile nell’ambito del capoverso 2 del predetto articolo.
+<sup>2</sup> Le prescrizioni cantonali prevedenti vacanze più lunghe di quelle stabilite nell’articolo 341<sup>bis</sup> capoverso 1 del Codice delle obbligazioni[^120] rimangono in vigore come disposizioni di diritto civile nell’ambito del capoverso 2 del predetto articolo.
 
 <sup>3</sup> Sono riservate le prescrizioni cantonali sulla visita medica dei giovani, nella misura in cui la Confederazione non usa della competenza conferitale nell’articolo 29 capoverso 4.
 
-<sup>4</sup> …[^120]
+<sup>4</sup> ...[^121]
 
 ## Entrata in vigore
 
@@ -897,9 +897,9 @@ Con l’entrata in vigore della presente legge sono, inoltre, abrogate:
 
 <sup>2</sup> Il Consiglio federale, se non mette simultaneamente in vigore tutte le disposizioni della legge, determina con l’entrata in vigore delle singole disposizioni se e in quale misura sono abrogate le leggi federali indicate nell’articolo 72 capoverso 1.
 
-Data dell’entrata in vigore: 1° febbraio 1966[^121]
+Data dell’entrata in vigore: 1° febbraio 1966[^122]
 
-# Disposizione finale della modifica del 20 marzo 1998[^122]
+# Disposizione finale della modifica del 20 marzo 1998[^123]
 
 [^1]: Abbreviazione introdotta dal n. I della LF del 21 dic. 2007, in vigore dal 1° lug. 2008 (RU 2008 2903; FF 2007 3905 3913).
 [^2]: [CS 1 3; RU 1976 2001]. A queste disp. corrispondono ora gli art. 63, 87, 92, 95, 110, 117, 122, 177 cpv. 3, 188 cpv. 2 e 190 cpv. 1 (entrato in vigore che sia il relativo DF dell’8 ott. 1999 sulla riforma giudiziaria; FF 1999 7454; art. 188 cpv. 2, 189 cpv. 1, 191 cpv. 3 e 191a cpv. 2) della Cost. del 18 apr. 1999 (RS 101).
@@ -922,7 +922,7 @@ Data dell’entrata in vigore: 1° febbraio 1966[^121]
 [^19]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° gen. 2005 (RU 2002 2547; FF 2001 2837 5429).
 [^20]: Nuovo testo giusta l’all. n. 27 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 [^21]: Nuovo testo giusta il n. I 4 della LF del 21 dic. 2007 sulla soppressione e la semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008 (RU 2008 2265; FF 2007 309).
-[^22]: Nuova espressione giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000 (RU 2000 1569; FF 1998 978). Di detta mod. é tenuto conto in tutto il presente testo.
+[^22]: Nuova espressione giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000 (RU 2000 1569; FF 1998 978). Di detta mod. è tenuto conto in tutto il presente testo.
 [^23]: Nuovo testo giusta l’all. n. 9 della LF del 20 mar. 1981 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1982 1676 1724 art. 1 cpv. 1; FF 1976 III 155).
 [^24]: Nuovo testo giusta l’all. n. 9 della LF del 20 mar. 1981 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1982 1676 1724 art. 1 cpv. 1; FF 1976 III 155).
 [^25]: Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000 (RU 2000 1569; FF 1998 978).
@@ -992,34 +992,35 @@ Data dell’entrata in vigore: 1° febbraio 1966[^121]
 [^89]: Nuovo testo giusta il n. VII 3 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891; FF 1999 7979).
 [^90]: Nuovo testo giusta il n. VII 3 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891; FF 1999 7979).
 [^91]: RS 235.1
-[^92]: Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000 (RU 2000 1569; FF 1998 978).
+[^92]: Nuovo testo del per. giusta l’all. 1 n. II 77 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^93]: Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000 (RU 2000 1569; FF 1998 978).
-[^94]: Nuovo testo giusta il n. II art. 5 della LF del 25 giu. 1971 sulla revisione dei tit. X e Xbis CO (Contratto di lavoro), in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177).
-[^95]: RS 311.0
-[^96]: Abrogato dall’all. n. 98 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^94]: Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000 (RU 2000 1569; FF 1998 978).
+[^95]: Nuovo testo giusta il n. II art. 5 della LF del 25 giu. 1971 sulla revisione dei tit. X e Xbis CO (Contratto di lavoro), in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177).
+[^96]: RS 311.0
 [^97]: Abrogato dall’all. n. 98 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^98]: Nuovo testo giusta l’all. n. 98 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^99]: Nuovo testo giusta l’all. n. 9 della LF del 20 mar. 1981 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1982 1676 1724 art. 1 cpv. 1; FF 1976 III 155).
-[^100]: RS 313.0
-[^101]: Nuovo testo giusta l’all. n. 9 della LF del 20 mar. 1981 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1982 1676 1724 art. 1 cpv. 1; FF 1976 III 155).
-[^102]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+[^98]: Abrogato dall’all. n. 98 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^99]: Nuovo testo giusta l’all. n. 98 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^100]: Nuovo testo giusta l’all. n. 9 della LF del 20 mar. 1981 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1982 1676 1724 art. 1 cpv. 1; FF 1976 III 155).
+[^101]: RS 313.0
+[^102]: Nuovo testo giusta l’all. n. 9 della LF del 20 mar. 1981 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1982 1676 1724 art. 1 cpv. 1; FF 1976 III 155).
 [^103]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-[^104]: RS 311.0
-[^105]: Le mod. possono essere consultate alla RU1966 57.
-[^106]: Abrogato dal n. II 35 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^107]: Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000 (RU 2000 1569; FF 1998 978).
-[^108]: Abrogato dal n. II 35 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^109]: Abrogato dall’art. 28 cpv. 1 della L dell’8 ott. 1971 sulla durata del lavoro, con effetto dal 28 mag. 1972 (RU 1972 536; FF 1971 I 279).
-[^110]: Abrogati dal n. II 35 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^111]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° gen. 2005 (RU 2002 2547; FF 2001 2837 5429).
-[^112]: [CS 8 113]
-[^113]: RS 821.41
-[^114]: [CS 8 200]
-[^115]: [CS 8 121]
-[^116]: [CS 8 211 215]
-[^117]: RS 821.41
-[^118]: Abrogata dal n. II art. 6 n. 12 della LF del 25 giu. 1971 sulla revisione dei tit. X e Xbis CO (Contratto di lavoro), con effetto dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177).
-[^119]: RS 220. All’art. 341bis cpv. 1 e 2, nel testo della presente L (RU 1966 57 art. 64), corrisponde ora l’art, 329a cpv. 1, nel testo del 16 dic. 1983.
-[^120]: Abrogato dal n. II 408 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
-[^121]: DCF del 14 gen. 1966.
-[^122]: RU 2000 1569. Abrogate dal n. II 35 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^104]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+[^105]: RS 311.0
+[^106]: Le mod. possono essere consultate alla RU1966 57.
+[^107]: Abrogato dal n. II 35 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^108]: Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000 (RU 2000 1569; FF 1998 978).
+[^109]: Abrogato dal n. II 35 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^110]: Abrogato dall’art. 28 cpv. 1 della L dell’8 ott. 1971 sulla durata del lavoro, con effetto dal 28 mag. 1972 (RU 1972 536; FF 1971 I 279).
+[^111]: Abrogati dal n. II 35 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^112]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° gen. 2005 (RU 2002 2547; FF 2001 2837 5429).
+[^113]: [CS 8 113]
+[^114]: RS 821.41
+[^115]: [CS 8 200]
+[^116]: [CS 8 121]
+[^117]: [CS 8 211, 215]
+[^118]: RS 821.41
+[^119]: Abrogata dal n. II art. 6 n. 12 della LF del 25 giu. 1971 sulla revisione dei tit. X e Xbis CO (Contratto di lavoro), con effetto dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177).
+[^120]: RS 220. All’art. 341bis cpv. 1 e 2, nel testo della presente L (RU 1966 57 art. 64), corrisponde ora l’art, 329a cpv. 1, nel testo del 16 dic. 1983.
+[^121]: Abrogato dal n. II 408 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
+[^122]: DCF del 14 gen. 1966.
+[^123]: RU 2000 1569. Abrogate dal n. II 35 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
