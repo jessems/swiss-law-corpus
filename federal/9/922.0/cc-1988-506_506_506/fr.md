@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/506_506_506"
 title: "Loi fédérale du 20 juin 1986 sur la chasse et la protection des mammifères et oiseaux sauvages (Loi sur la chasse, LChP)"
 short: "LChP"
 lang: "fr"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20230701-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur la chasse et la protection des mammifères et oiseaux sau
 
 (Loi sur la chasse, LChP)
 
-du 20 juin 1986 (État le 1<sup>er</sup> juillet 2023)
+du 20 juin 1986 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -316,27 +316,27 @@ Le retrait de l’autorisation de chasser peut être prononcé par le juge, pour
 
 <sup>2</sup> L’Office fédéral communique aux cantons la liste des personnes auxquelles l’autorisation a été retirée pour qu’ils puissent assurer le retrait de l’autorisation sur leur territoire.
 
-<sup>3</sup> Il peut conserver ces données dans un fichier électronique. À l’échéance du retrait de l’autorisation, il efface les inscriptions électroniques et détruit les décisions cantonales correspondantes. Il peut conserver celles-ci sous une forme anonyme à des fins scientifiques ou statistiques.
+<sup>3</sup> Il peut conserver ces données personnelles. À l’échéance du retrait de l’autorisation, il les efface et détruit les décisions cantonales correspondantes.[^32] Il peut conserver celles-ci sous une forme anonyme à des fins scientifiques ou statistiques.
 
 ###### Art. 23 Dommages-intérêts
 
-Le locataire de la chasse, dans les régions où la chasse est affermée, le canton ou la commune, dans les autres régions, ont le droit d’exiger la réparation du dommage causé par un délit de chasse ou par une contravention. Pour le reste, les dispositions du code des obligations[^32] sur les actes illicites sont applicables.
+Le locataire de la chasse, dans les régions où la chasse est affermée, le canton ou la commune, dans les autres régions, ont le droit d’exiger la réparation du dommage causé par un délit de chasse ou par une contravention. Pour le reste, les dispositions du code des obligations[^33] sur les actes illicites sont applicables.
 
-# Chapitre 9 Exécution et procédure[^33]
+# Chapitre 9 Exécution et procédure[^34]
 
-###### Art. 24 Exécution par laConfédération[^34]
+###### Art. 24 Exécution par laConfédération[^35]
 
 Le Conseil fédéral édicte les dispositions d’exécution.
 
-###### Art. 25 Exécution par les cantons[^35]
+###### Art. 25 Exécution par les cantons[^36]
 
 <sup>1</sup> Les cantons exécutent la présente loi, sous la surveillance de la Confédération. Ils délivrent toutes autorisations qui ne ressortissent pas à une autorité fédérale en vertu de la loi.
 
-<sup>2</sup> Les dispositions cantonales d’exécution concernant la prolongation de la période de protection, la réduction de la liste des espèces pouvant être chassées (art. 5, al. 4), la protection des animaux contre les dérangements (art. 7, al. 4), la protection des jeunes animaux, de leurs mères et des oiseaux adultes (art. 7, al. 5), ainsi que les mesures individuelles de protection (art. 12, al. 3) ne produisent effet qu’après avoir été approuvées par la Confédération[^36].
+<sup>2</sup> Les dispositions cantonales d’exécution concernant la prolongation de la période de protection, la réduction de la liste des espèces pouvant être chassées (art. 5, al. 4), la protection des animaux contre les dérangements (art. 7, al. 4), la protection des jeunes animaux, de leurs mères et des oiseaux adultes (art. 7, al. 5), ainsi que les mesures individuelles de protection (art. 12, al. 3) ne produisent effet qu’après avoir été approuvées par la Confédération[^37].
 
 <sup>3</sup> Toutes les prescriptions légales des cantons relatives à la chasse seront communiquées à l’Office fédéral avant leur entrée en vigueur.
 
-###### Art. 25a[^37]
+###### Art. 25a[^38]
 
 ###### Art. 26 Droit de perquisition et confiscation
 
@@ -346,13 +346,13 @@ Les cantons règlent le droit de perquisitionner dans les locaux et installation
 
 ###### Art. 27 Abrogation et modification de lois fédérales
 
-### La loi fédérale du 10 juin 1925 sur la chasse et la protection des oiseaux[^38] est abrogée.
+### La loi fédérale du 10 juin 1925 sur la chasse et la protection des oiseaux[^39] est abrogée.
 
 ### et 3.
 
-…[^39]
+…[^40]
 
-###### Art. 28[^40]
+###### Art. 28[^41]
 
 ###### Art. 29 Référendum et entrée en vigueur
 
@@ -360,7 +360,7 @@ Les cantons règlent le droit de perquisitionner dans les locaux et installation
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> avril 1988[^41]
+Date de l’entrée en vigueur: 1<sup>er</sup> avril 1988[^42]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon l’annexe ch. 2 de la L du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
@@ -393,13 +393,14 @@ Date de l’entrée en vigueur: 1<sup>er</sup> avril 1988[^41]
 [^29]: RS 916.40
 [^30]: Nouvelle teneur selon l’annexe ch. II 8 de la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 (RO 2017 249; FF 2011 5181).
 [^31]: Nouvelle teneur selon le ch.VIII 1 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891; FF 1999 8381)
-[^32]: RS 220
-[^33]: Nouvelle teneur selon l’annexe ch. 10 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
+[^32]: Nouvelle teneur des phrases selon l’annexe 1 ch. II 87 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^33]: RS 220
 [^34]: Nouvelle teneur selon l’annexe ch. 10 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 [^35]: Nouvelle teneur selon l’annexe ch. 10 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
-[^36]: Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
-[^37]: Introduit par l’annexe ch. 10 de la LF du 21 mars 2003 sur le génie génétique (RO 2003 4803; FF 2000 2283). Abrogé par l’annexe ch. 128 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^38]: [RS 9 535; RO 1954 573 ch. I 7, 1959 961 art. 11 let. c, 1962 832, 1971 854, 1977 1907 art. 1, 2, 1981 497 art. 1]
-[^39]: Les mod. peuvent être consultées au RO 1988 506.
-[^40]: Abrogé par le ch. II 50 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^41]: ACF du 29 fév. 1988
+[^36]: Nouvelle teneur selon l’annexe ch. 10 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
+[^37]: Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
+[^38]: Introduit par l’annexe ch. 10 de la LF du 21 mars 2003 sur le génie génétique (RO 2003 4803; FF 2000 2283). Abrogé par l’annexe ch. 128 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^39]: [RS 9 535; RO 1954 573 ch. I 7, 1959 961 art. 11 let. c, 1962 832, 1971 854, 1977 1907 art. 1, 2, 1981 497 art. 1]
+[^40]: Les mod. peuvent être consultées au RO 1988 506.
+[^41]: Abrogé par le ch. II 50 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^42]: ACF du 29 fév. 1988
