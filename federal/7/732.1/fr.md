@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/723"
 title: "Loi du 21 mars 2003 sur l'énergie nucléaire (LENu)"
 short: "LENu"
 lang: "fr"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2004-723-20230701-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2004-723-20230901-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur l’énergie nucléaire
 
 (LENu)
 
-du 21 mars 2003 (État le 1<sup>er</sup> juillet 2023)
+du 21 mars 2003 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -335,7 +335,7 @@ L’autorisation d’exploiter indique:
 
 <sup>1</sup> Les personnes exerçant des fonctions essentielles pour la sécurité nucléaire et pour la sûreté de l’installation nucléaire doivent se soumettre périodiquement à un contrôle de fiabilité.
 
-<sup>2</sup> Ce contrôle peut donner lieu au traitement de données sensibles sur la santé et le psychisme de ces personnes ainsi que de données sur leur mode de vie importantes pour la sécurité; un fichier à ce sujet peut être constitué.
+<sup>2</sup> Ce contrôle peut donner lieu au traitement de données sur la santé et l’aptitude psychique de ces personnes ainsi que de données sur leur mode de vie importantes pour la sécurité.[^11]
 
 <sup>3</sup> Ces données personnelles peuvent être communiquées au propriétaire de l’installation nucléaire et à l’autorité de surveillance.
 
@@ -436,7 +436,7 @@ L’obligation d’évacuation est remplie lorsque:
 
 La Confédération évacue:
 
-- a. les déchets radioactifs livrés conformément à l’art. 27, al. 1, de la LRaP[^11];
+- a. les déchets radioactifs livrés conformément à l’art. 27, al. 1, de la LRaP[^12];
 - b. les autres déchets radioactifs, aux frais du fonds de gestion, si le responsable n’assume pas ses obligations en la matière.
 
 <sup>2</sup>
@@ -576,7 +576,7 @@ L’office commande les expertises nécessaires, qui portent notamment sur:
 
 <sup>2</sup> Il invite les cantons et les services spécialisés de la Confédération à se prononcer sur la demande d’autorisation générale et sur les expertises dans les trois mois. Sont réservés les autres délais prévus pour l’étude d’impact sur l’environnement. Si la situation le justifie, il peut prolonger ce délai.
 
-<sup>3</sup> L’élimination des divergences au sein de l’administration fédérale est régie par l’art. 62*b* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^12].
+<sup>3</sup> L’élimination des divergences au sein de l’administration fédérale est régie par l’art. 62*b* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^13].
 
 ###### Art. 44 Participation du canton d’implantation
 
@@ -592,7 +592,7 @@ Le département associe le canton d’implantation, ainsi que les cantons et Ét
 
 <sup>1</sup> Dans les trois mois qui suivent la date de la publication, chacun peut présenter par écrit à l’office des objections dûment motivées à l’octroi de l’autorisation générale*.* L’office peut prolonger le délai de trois mois au plus sur demande motivée. Les objections sont reçues sans frais; il n’est pas accordé de dépens.
 
-<sup>2</sup> Quiconque a qualité de partie en vertu de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)[^13] peut faire opposition devant l’office dans les trois mois qui suivent la date de la publication. Les communes font valoir leurs intérêts par voie d’opposition. Au surplus, les dispositions de la PA sont applicables.
+<sup>2</sup> Quiconque a qualité de partie en vertu de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)[^14] peut faire opposition devant l’office dans les trois mois qui suivent la date de la publication. Les communes font valoir leurs intérêts par voie d’opposition. Au surplus, les dispositions de la PA sont applicables.
 
 <sup>3</sup> Les parties domiciliées à l’étranger doivent élire en Suisse un domicile où les notifications pourront leur être adressées. À défaut, celles-ci pourront ne pas leur être adressées ou être publiées dans la Feuille fédérale.
 
@@ -600,7 +600,7 @@ Le département associe le canton d’implantation, ainsi que les cantons et Ét
 
 <sup>1</sup> L’office invite les cantons, les services spécialisés et les auteurs des expertises à faire connaître au Conseil fédéral leur avis sur les objections et les oppositions recueillies.
 
-<sup>2</sup> L’élimination des divergences au sein de l’administration fédérale est régie par l’art. 62*b* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^14].
+<sup>2</sup> L’élimination des divergences au sein de l’administration fédérale est régie par l’art. 62*b* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^15].
 
 ###### Art. 48 Décision
 
@@ -616,9 +616,9 @@ Le département associe le canton d’implantation, ainsi que les cantons et Ét
 
 ###### Art. 49 Généralités
 
-<sup>1</sup> La procédure d’octroi de l’autorisation de construire une installation nucléaire ou de l’autorisation de procéder à des études géologiques est régie par la PA[^15], pour autant que la présente loi n’en dispose pas autrement.[^16]
+<sup>1</sup> La procédure d’octroi de l’autorisation de construire une installation nucléaire ou de l’autorisation de procéder à des études géologiques est régie par la PA[^16], pour autant que la présente loi n’en dispose pas autrement.[^17]
 
-<sup>1bis</sup> Si une expropriation est nécessaire, la loi fédérale du 20 juin 1930 sur l’expropriation (LEx)[^17] s’applique au surplus.[^18]
+<sup>1bis</sup> Si une expropriation est nécessaire, la loi fédérale du 20 juin 1930 sur l’expropriation (LEx)[^18] s’applique au surplus.[^19]
 
 <sup>2</sup> L’autorisation couvre toutes les autorisations requises par le droit fédéral.
 
@@ -653,15 +653,15 @@ Le requérant dispose du droit d’expropriation pour:
 
 <sup>2</sup> La demande d’autorisation doit être publiée dans les organes officiels des cantons et des communes concernés ainsi que dans la Feuille fédérale, et mise à l’enquête pendant 30 jours.
 
-<sup>3</sup> ...[^19]
+<sup>3</sup> ...[^20]
 
-###### Art. 54[^20]
+###### Art. 54[^21]
 
 ###### Art. 55 Opposition
 
-<sup>1</sup> Quiconque a qualité de partie en vertu de la PA[^21] peut faire opposition auprès de l’office pendant le délai de mise à l’enquête.[^22] Toute personne qui n’a pas fait opposition est exclue de la suite de la procédure.
+<sup>1</sup> Quiconque a qualité de partie en vertu de la PA[^22] peut faire opposition auprès de l’office pendant le délai de mise à l’enquête.[^23] Toute personne qui n’a pas fait opposition est exclue de la suite de la procédure.
 
-<sup>2</sup> Quiconque a qualité de partie en vertu de la LEx[^23] peut faire valoir toutes les demandes visées à l’art. 33 LEx pendant le délai de mise à l’enquête.[^24]
+<sup>2</sup> Quiconque a qualité de partie en vertu de la LEx[^24] peut faire valoir toutes les demandes visées à l’art. 33 LEx pendant le délai de mise à l’enquête.[^25]
 
 <sup>3</sup> Les communes font valoir leurs droits par voie d’opposition.
 
@@ -669,17 +669,17 @@ Le requérant dispose du droit d’expropriation pour:
 
 ###### Art. 56 Élimination des divergences au sein de l’administration fédérale
 
-L’élimination des divergences au sein de l’administration fédérale est régie par l’art. 62*b* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^25].
+L’élimination des divergences au sein de l’administration fédérale est régie par l’art. 62*b* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^26].
 
 ###### Art. 57 Décision
 
 Lorsqu’il accorde l’autorisation, le département statue également sur les oppositions à l’expropriation.
 
-###### Art. 58 Procédures de conciliation et d’estimation, envoi en possession anticipé[^26]
+###### Art. 58 Procédures de conciliation et d’estimation, envoi en possession anticipé[^27]
 
-<sup>1</sup> Après clôture de la procédure d’approbation des plans, des procédures de conciliation et d’estimation sont ouvertes, au besoin, devant la commission fédérale d’estimation (commission d’estimation), conformément à la LEx[^27].[^28]
+<sup>1</sup> Après clôture de la procédure d’approbation des plans, des procédures de conciliation et d’estimation sont ouvertes, au besoin, devant la commission fédérale d’estimation (commission d’estimation), conformément à la LEx[^28].[^29]
 
-<sup>2</sup> ...[^29]
+<sup>2</sup> ...[^30]
 
 <sup>3</sup> Le président de la commission d’estimation peut autoriser l’envoi en possession anticipé lorsque la décision d’autorisation est exécutoire. L’expropriant est présumé subir un préjudice sérieux s’il ne bénéficie pas de l’entrée en possession anticipée. Au surplus, l’art. 76 LEx est applicable.
 
@@ -689,9 +689,9 @@ Lorsqu’il accorde l’autorisation, le département statue également sur les 
 
 <sup>2</sup> Le dédommagement incombe au détenteur du dépôt en profondeur.
 
-<sup>3</sup> La personne qui subit une atteinte au droit de propriété doit adresser ses prétentions en dédommagement par écrit au détenteur du dépôt dans les cinq ans qui suivent la mention définitive au registre foncier (art. 40, al. 3). Si les prétentions sont entièrement ou partiellement contestées, la procédure est régie par la LEx[^30].[^31]
+<sup>3</sup> La personne qui subit une atteinte au droit de propriété doit adresser ses prétentions en dédommagement par écrit au détenteur du dépôt dans les cinq ans qui suivent la mention définitive au registre foncier (art. 40, al. 3). Si les prétentions sont entièrement ou partiellement contestées, la procédure est régie par la LEx[^31].[^32]
 
-<sup>4</sup> ...[^32]
+<sup>4</sup> ...[^33]
 
 <sup>5</sup> Le dédommagement porte un intérêt à compter du moment où l’atteinte au droit de propriété prend effet.
 
@@ -719,7 +719,7 @@ La procédure concernant la fermeture d’un dépôt en profondeur est régie pa
 
 ###### Art. 64
 
-<sup>1</sup> La PA[^33] est applicable aux décisions fondées sur la présente loi autres que celles visées aux sections 1 à 3.
+<sup>1</sup> La PA[^34] est applicable aux décisions fondées sur la présente loi autres que celles visées aux sections 1 à 3.
 
 <sup>2</sup> L’art. 46, al. 3, s’applique aux parties domiciliées à l’étranger.
 
@@ -760,7 +760,7 @@ En cas de doute, il appartient:
 
 <sup>4</sup> L’autorisation de construire et l’autorisation d’exploiter sont transférées avec l’autorisation générale. Elles ne peuvent être transférées séparément.
 
-<sup>5</sup> Dans la procédure de transfert de l’autorisation générale, seuls sont parties le requérant et l’ancien détenteur de l’autorisation. Les dispositions de la PA[^34] sont applicables.
+<sup>5</sup> Dans la procédure de transfert de l’autorisation générale, seuls sont parties le requérant et l’ancien détenteur de l’autorisation. Les dispositions de la PA[^35] sont applicables.
 
 <sup>6</sup> Les autorisations de pratiquer la manipulation d’articles nucléaires et de déchets radioactifs sont intransmissibles.
 
@@ -779,7 +779,7 @@ L’autorité qui a accordé une autorisation la retire:
 
 <sup>4</sup> Le retrait de l’autorisation générale entraîne le retrait de l’autorisation de construire et de l’autorisation d’exploiter.
 
-<sup>5</sup> En cas de retrait de l’autorisation générale, les dispositions de la PA[^35] sont applicables.
+<sup>5</sup> En cas de retrait de l’autorisation générale, les dispositions de la PA[^36] sont applicables.
 
 ###### Art. 68 Extinction
 
@@ -809,14 +809,14 @@ L’autorisation s’éteint:
 
 Les autorités de surveillance sont:
 
-- a. s’agissant de la sécurité et de la sûreté nucléaires, l’Inspection fédérale de la sécurité nucléaire (IFSN) conformément à la loi du 22 juin 2007 sur l’Inspection fédérale de la sécurité nucléaire[^36];
-- b. d’autres organes désignés par le Conseil fédéral.[^37]
+- a. s’agissant de la sécurité et de la sûreté nucléaires, l’Inspection fédérale de la sécurité nucléaire (IFSN) conformément à la loi du 22 juin 2007 sur l’Inspection fédérale de la sécurité nucléaire[^37];
+- b. d’autres organes désignés par le Conseil fédéral.[^38]
 
 <sup>2</sup> Nul ne peut donner d’instructions techniques aux autorités de surveillance, qui sont formellement distinctes des autorités compétentes en matière d’autorisation.
 
-###### Art. 71[^38] Commission de sécurité nucléaire
+###### Art. 71[^39] Commission de sécurité nucléaire
 
-<sup>1</sup> Le Conseil fédéral institue la Commission de sécurité nucléaire (CSN), composée de cinq à neuf membres. Il fixe les exigences concernant leur indépendance.[^39]
+<sup>1</sup> Le Conseil fédéral institue la Commission de sécurité nucléaire (CSN), composée de cinq à neuf membres. Il fixe les exigences concernant leur indépendance.[^40]
 
 <sup>2</sup>
 
@@ -837,7 +837,7 @@ La CSN conseille l’IFSN, le département et le Conseil fédéral:
 
 <sup>4</sup> Au besoin, elles peuvent séquestrer des articles nucléaires et des déchets radioactifs et éliminer les sources de risques aux frais du détenteur.
 
-<sup>5</sup> Elles peuvent requérir l’appui des polices cantonales et communales et des organes d’enquête de l’Office fédéral de la douane et de la sécurité des frontières. En présence d’indices d’infraction à la présente loi, elles peuvent requérir l’appui des organes de police fédéraux concernés. Le contrôle aux frontières incombe aux organes douaniers.[^40]
+<sup>5</sup> Elles peuvent requérir l’appui des polices cantonales et communales et des organes d’enquête de l’Office fédéral de la douane et de la sécurité des frontières. En présence d’indices d’infraction à la présente loi, elles peuvent requérir l’appui des organes de police fédéraux concernés. Le contrôle aux frontières incombe aux organes douaniers.[^41]
 
 <sup>6</sup> Les autorités de surveillance tiennent une comptabilité des matières nucléaires et des déchets radioactifs présents dans les installations nucléaires suisses. La comptabilité inclut également les matières nucléaires et les déchets radioactifs qui se trouvent à l’étranger pour autant qu’ils soient en la possession d’un détenteur d’autorisation suisse. Elle renseigne de manière complète sur leur utilisation, leur traitement et leur lieu de stockage.
 
@@ -855,7 +855,7 @@ La CSN conseille l’IFSN, le département et le Conseil fédéral:
 
 <sup>3</sup> Le secret de fabrication et le secret d’entreprise sont respectés.
 
-###### Art. 74a[^41] Rapports sur le développement de la technologie nucléaire
+###### Art. 74a[^42] Rapports sur le développement de la technologie nucléaire
 
 Le Conseil fédéral fait régulièrement rapport à l’Assemblée fédérale sur le développement de la technologie nucléaire.
 
@@ -869,7 +869,7 @@ Le Conseil fédéral fait régulièrement rapport à l’Assemblée fédérale s
 
 ## Section 7 …
 
-###### Art. 76[^42]
+###### Art. 76[^43]
 
 # Chapitre 7 Garantie du financement de la désaffectation et de l’évacuation des déchets
 
@@ -928,7 +928,7 @@ L’obligation de fournir des versements complémentaires existe également:
 
 ###### Art. 82 Garantie du financement des autres opérations d’évacuation des déchets
 
-<sup>1</sup> Pour financer l’évacuation des déchets qui leur incombe avant la mise hors service des installations nucléaires, les propriétaires de ces installations constituent des provisions en application de l’art. 669 du code des obligations[^43] et en s’appuyant sur les coûts calculés par le fonds d’évacuation des déchets.
+<sup>1</sup> Pour financer l’évacuation des déchets qui leur incombe avant la mise hors service des installations nucléaires, les propriétaires de ces installations constituent des provisions en application de l’art. 669 du code des obligations[^44] et en s’appuyant sur les coûts calculés par le fonds d’évacuation des déchets.
 
 <sup>2</sup>
 
@@ -972,7 +972,7 @@ Les cantons peuvent prélever des émoluments auprès des détenteurs d’instal
 
 <sup>2</sup> Un dédommagement intégral au sens de l’al. 1 doit également être versé lorsque la construction d’une centrale nucléaire entraîne l’utilisation de droits d’eau cantonaux.
 
-<sup>3</sup> Si l’indemnité ne peut être convenue, elle est fixée par la commission d’estimation conformément à l’art. 64 LEx[^44].[^45]
+<sup>3</sup> Si l’indemnité ne peut être convenue, elle est fixée par la commission d’estimation conformément à l’art. 64 LEx[^45].[^46]
 
 ###### Art. 86 Encouragement de la recherche et de la formation de spécialistes
 
@@ -992,62 +992,62 @@ La Confédération peut verser des contributions à des organisations internatio
 
 <sup>1</sup>
 
-Est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:[^46]
+Est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:[^47]
 
 - a. fabrique ou livre des composants défectueux qui sont destinés à une centrale nucléaire et qui sont déterminants pour la sécurité nucléaire ou la sûreté;
 - b. dans une installation nucléaire, endommage, supprime, rend inutilisable, actionne en violation des prescriptions ou met hors service, omet d’installer ou ne met pas en état de fonctionner un dispositif déterminant pour la sécurité nucléaire ou pour la sûreté;
 - c. en manipulant des matières nucléaires ou des déchets radioactifs, néglige de prendre les mesures de protection qui sont déterminantes pour assurer la sécurité nucléaire ou la sûreté.
 
-<sup>2</sup> Quiconque met sciemment en danger la vie ou la santé d’un grand nombre de personnes ou des biens d’une valeur considérable appartenant à des tiers est puni d’une peine privative de liberté d’un an au moins.[^47]
+<sup>2</sup> Quiconque met sciemment en danger la vie ou la santé d’un grand nombre de personnes ou des biens d’une valeur considérable appartenant à des tiers est puni d’une peine privative de liberté d’un an au moins.[^48]
 
-<sup>3</sup> L’auteur est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire s’il agit par négligence.[^48]
+<sup>3</sup> L’auteur est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire s’il agit par négligence.[^49]
 
 ###### Art. 89 Infractions relatives à des articles nucléaires ou à des déchets radioactifs
 
 <sup>1</sup>
 
-Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:[^49]
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:[^50]
 
 - a. manipule sans autorisation des articles nucléaires ou des déchets radioactifs, ou ne respecte pas les conditions et les charges fixées dans l’autorisation;
 - b. dans une requête, donne des indications fausses ou incomplètes alors qu’elles sont essentielles pour l’octroi de l’autorisation, ou utilise une telle requête rédigée par un tiers;
-- c.[^50] ne déclare pas ou déclare de manière inexacte des articles nucléaires ou des déchets radioactifs destinés à l’importation, à l’exportation ou au transit;
+- c.[^51] ne déclare pas ou déclare de manière inexacte des articles nucléaires ou des déchets radioactifs destinés à l’importation, à l’exportation ou au transit;
 - d. personnellement ou par personne interposée, livre, transmet ou procure à titre d’intermédiaire des articles nucléaires ou des déchets radioactifs à un acquéreur final ou à un lieu de destination autre que celui qui est mentionné dans l’autorisation;
 - e. fait parvenir des articles nucléaires ou des déchets radioactifs à une personne dont il sait ou doit présumer qu’elle les transmettra, directement ou non, à un acquéreur final non autorisé à les recevoir;
 - f. participe aux opérations de paiement d’un trafic d’articles nucléaires ou de déchets radioactifs, ou sert d’intermédiaire dans le financement d’une telle affaire.
 
-<sup>2</sup> Dans les cas graves, l’auteur est puni d’une peine privative de liberté d’un à dix ans.[^51]
+<sup>2</sup> Dans les cas graves, l’auteur est puni d’une peine privative de liberté d’un à dix ans.[^52]
 
-<sup>3</sup> L’auteur est puni d’une peine pécuniaire s’il agit par négligence.[^52]
+<sup>3</sup> L’auteur est puni d’une peine pécuniaire s’il agit par négligence.[^53]
 
 ###### Art. 90 Violation des obligations imposées par l’autorisation d’une installation nucléaire
 
 <sup>1</sup>
 
-Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:[^53]
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:[^54]
 
 - a. construit ou exploite une installation nucléaire sans autorisation;
 - b. contrevient aux obligations liées à l’autorisation d’exploiter une installation nucléaire (art. 22 et 38), à la désaffectation (art. 26) ou à l’évacuation des déchets radioactifs ou à la fermeture d’un dépôt en profondeur (art. 31 et 39, al. 1 et 2);
 - c. accomplit sans autorisation des actes portant atteinte à la zone de protection d’un dépôt en profondeur;
 - d. accomplit un acte soumis au permis d’exécution sans l’avoir obtenu.
 
-<sup>2</sup> L’auteur est puni d’une peine pécuniaire s’il agit par négligence.[^54]
+<sup>2</sup> L’auteur est puni d’une peine pécuniaire s’il agit par négligence.[^55]
 
-<sup>3</sup> Quiconque, intentionnellement, accomplit sans autorisation d’autres actes soumis au régime de l’autorisation en vertu de la présente loi ou d’une ordonnance d’exécution est puni d’une peine pécuniaire.[^55]
+<sup>3</sup> Quiconque, intentionnellement, accomplit sans autorisation d’autres actes soumis au régime de l’autorisation en vertu de la présente loi ou d’une ordonnance d’exécution est puni d’une peine pécuniaire.[^56]
 
-<sup>4</sup> L’auteur est puni d’une amende de 100 000 francs au plus s’il agit par négligence.[^56]
+<sup>4</sup> L’auteur est puni d’une amende de 100 000 francs au plus s’il agit par négligence.[^57]
 
 ###### Art. 91 Violation du secret
 
 <sup>1</sup>
 
-Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:[^57]
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:[^58]
 
 - a. pour les révéler ou les rendre accessibles à des personnes non autorisées ou pour en faire usage lui-même de manière illicite, espionne des faits ou des dispositifs tenus secrets et destinés à protéger les installations nucléaires, les matières nucléaires et les déchets radioactifs contre les atteintes de tiers et contre les conséquences de la guerre;
 - b. révèle ou rend accessibles de tels faits ou de tels dispositifs à des personnes non autorisées.
 
-<sup>2</sup> L’auteur est puni d’une peine pécuniaire s’il agit par négligence.[^58]
+<sup>2</sup> L’auteur est puni d’une peine pécuniaire s’il agit par négligence.[^59]
 
-###### Art. 92[^59] Abandon de la possession
+###### Art. 92[^60] Abandon de la possession
 
 <sup>1</sup> Quiconque abandonne intentionnellement la possession de matières nucléaires ou de déchets radioactifs sans y être autorisé est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -1057,7 +1057,7 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 
 <sup>1</sup>
 
-Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement:[^60]
+Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement:[^61]
 
 - a. refuse de donner des informations, de fournir des documents, d’accorder l’accès aux locaux de l’entreprise et la consultation des pièces conformément à l’art. 73, ou qui donne de fausses indications à ce sujet;
 - b. contrevient à l’obligation de faire une déclaration, un contrôle ou une comptabilité ou d’établir un dossier imposés par la présente loi ou par une ordonnance d’exécution;
@@ -1065,11 +1065,11 @@ Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement:
 
 <sup>2</sup> La tentative et la complicité sont punissables.
 
-<sup>3</sup> L’auteur est puni d’une amende de 40 000 francs au plus s’il agit par négligence.[^61]
+<sup>3</sup> L’auteur est puni d’une amende de 40 000 francs au plus s’il agit par négligence.[^62]
 
 ###### Art. 94 Infractions commises dans les entreprises
 
-L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^62] s’applique aux infractions mentionnées dans la présente loi.
+L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^63] s’applique aux infractions mentionnées dans la présente loi.
 
 ###### Art. 95 Acte commis à l’étranger, participation à un tel acte
 
@@ -1077,27 +1077,27 @@ L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administrati
 
 <sup>2</sup> Le droit pénal suisse est applicable à quiconque participe en Suisse à un acte punissable commis à l’étranger si l’acte principal est punissable par le droit suisse, quelle que soit la législation de l’État où il a été commis.
 
-###### Art. 96[^63] Prescription des contraventions
+###### Art. 96[^64] Prescription des contraventions
 
 Les contraventions à la présente loi se prescrivent par cinq ans.
 
-###### Art. 97[^64] Confiscation d’objets
+###### Art. 97[^65] Confiscation d’objets
 
-Indépendamment du fait qu’une personne est punissable ou non, le juge prononce la confiscation des objets concernés si aucune garantie ne peut être donnée quant à leur utilisation ultérieure conforme au droit. Les objets ainsi que le produit éventuel de leur vente sont dévolus à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^65].
+Indépendamment du fait qu’une personne est punissable ou non, le juge prononce la confiscation des objets concernés si aucune garantie ne peut être donnée quant à leur utilisation ultérieure conforme au droit. Les objets ainsi que le produit éventuel de leur vente sont dévolus à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^66].
 
-###### Art. 98[^66] Confiscation de valeurs ou créances compensatrices
+###### Art. 98[^67] Confiscation de valeurs ou créances compensatrices
 
-Les valeurs confisquées et les créances compensatrices sont dévolues à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^67].
+Les valeurs confisquées et les créances compensatrices sont dévolues à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^68].
 
-###### Art. 99[^68] Rapport avec le code pénal
+###### Art. 99[^69] Rapport avec le code pénal
 
-Au surplus, la confiscation au sens des art. 97 et 98 est régie par les art. 69 à 72 du code pénal[^69].
+Au surplus, la confiscation au sens des art. 97 et 98 est régie par les art. 69 à 72 du code pénal[^70].
 
 ###### Art. 100 Juridiction, obligation de dénoncer
 
 <sup>1</sup> La poursuite et le jugement des crimes et délits au sens des art. 88 à 92 relèvent de la juridiction pénale fédérale.
 
-<sup>2</sup> Les contraventions visées à l’art. 93 sont poursuivies et jugées par l’office. La procédure est régie par la loi du 22 mars 1974 sur le droit pénal administratif[^70].
+<sup>2</sup> Les contraventions visées à l’art. 93 sont poursuivies et jugées par l’office. La procédure est régie par la loi du 22 mars 1974 sur le droit pénal administratif[^71].
 
 <sup>3</sup> Les autorités chargées d’accorder les autorisations, les autorités de surveillance, les organes de police des cantons et des communes ainsi que les organes des douanes sont tenus de dénoncer au Ministère public de la Confédération les infractions à la présente loi qu’ils découvrent ou dont ils ont connaissance dans l’exercice de leurs fonctions.
 
@@ -1109,7 +1109,7 @@ Au surplus, la confiscation au sens des art. 97 et 98 est régie par les art. 69
 
 <sup>2</sup> Il peut déléguer au département ou à des services subordonnés la compétence d’édicter des prescriptions, en tenant compte de leur portée.
 
-<sup>3</sup> L’autorité désignée par le Conseil fédéral entretient un service central chargé de rechercher, de traiter et de transmettre les données nécessaires pour exécuter la présente loi et la LRaP[^71], pour prévenir les délits et pour réprimer ceux qui ont été commis.[^72]
+<sup>3</sup> L’autorité désignée par le Conseil fédéral entretient un service central chargé de rechercher, de traiter et de transmettre les données nécessaires pour exécuter la présente loi et la LRaP[^72], pour prévenir les délits et pour réprimer ceux qui ont été commis.[^73]
 
 <sup>4</sup> Les autorités accordant les autorisations et les autorités de surveillance sont tenues au secret de fonction et prennent toutes les précautions nécessaires pour empêcher l’espionnage économique dans leur secteur.
 
@@ -1165,13 +1165,13 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 <sup>1</sup> Les installations nucléaires en service qui sont soumises à l’autorisation générale en vertu de la présente loi peuvent continuer d’être exploitées sans cette autorisation aussi longtemps qu’aucune modification exigeant la modification de l’autorisation générale prévue à l’art. 65, al. 1, n’y est apportée.
 
-<sup>1bis</sup> L’octroi d’autorisations générales pour la modification de centrales nucléaires existantes est interdit.[^73]
+<sup>1bis</sup> L’octroi d’autorisations générales pour la modification de centrales nucléaires existantes est interdit.[^74]
 
 <sup>2</sup> Les propriétaires des centrales nucléaires en service doivent prouver dans les dix ans que l’évacuation de leurs déchets radioactifs est assurée si le Conseil fédéral ne considère pas que cette preuve a déjà été apportée. Il peut prolonger le délai de cinq ans dans des cas fondés.
 
 <sup>3</sup> L’autorisation d’exploiter une centrale nucléaire existante peut être transférée à un nouvel exploitant sans autorisation générale. Les art. 13, al. 2, 31, al. 3, et 66, al. 2, sont applicables par analogie.
 
-<sup>4</sup> …[^74]
+<sup>4</sup> …[^75]
 
 ###### Art. 107 Référendum et entrée en vigueur
 
@@ -1181,7 +1181,7 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 <sup>3</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> février 2005[^75] <br>Ch. II 6 de l’annexe: 1<sup>er</sup> janvier 2005[^76]
+Date de l’entrée en vigueur: 1<sup>er</sup> février 2005[^76] <br>Ch. II 6 de l’annexe: 1<sup>er</sup> janvier 2005[^77]
 
 Annexe
 
@@ -1193,14 +1193,14 @@ I
 
 Sont abrogés:
 
-- 1. la loi du 23 décembre 1959 sur l’énergie atomique[^77];
-- 2. l’arrêté fédéral du 6 octobre 1978 concernant la loi sur l’énergie atomique[^78].
+- 1. la loi du 23 décembre 1959 sur l’énergie atomique[^78];
+- 2. l’arrêté fédéral du 6 octobre 1978 concernant la loi sur l’énergie atomique[^79].
 
 II
 
 Les actes législatifs ci-après sont modifiés comme suit:
 
-…[^79]
+…[^80]
 
 [^1]: RS 101
 [^2]: FF 2001 2529
@@ -1212,72 +1212,73 @@ Les actes législatifs ci-après sont modifiés comme suit:
 [^8]: Nouvelle teneur selon l’annexe ch. II 7 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
 [^9]: Introduit par l’annexe ch. II 7 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
 [^10]: RS 732.44
-[^11]: RS 814.50
-[^12]: RS 172.010
-[^13]: RS 172.021
-[^14]: RS 172.010
-[^15]: RS 172.021
-[^16]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^17]: RS 711
-[^18]: Introduit par l’annexe ch. 11 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^19]: Abrogé par l’annexe ch. 11 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^11]: Nouvelle teneur selon l’annexe 1 ch. II 57 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^12]: RS 814.50
+[^13]: RS 172.010
+[^14]: RS 172.021
+[^15]: RS 172.010
+[^16]: RS 172.021
+[^17]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^18]: RS 711
+[^19]: Introduit par l’annexe ch. 11 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
 [^20]: Abrogé par l’annexe ch. 11 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^21]: RS 172.021
-[^22]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^23]: RS 711
-[^24]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^25]: RS 172.010
-[^26]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^27]: RS 711
-[^28]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^29]: Abrogé par l’annexe ch. 11 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^30]: RS 711
-[^31]: Nouvelle teneur de la phrase selon l’annexe ch. 11 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^32]: Abrogé par l’annexe ch. 11 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^33]: RS 172.021
+[^21]: Abrogé par l’annexe ch. 11 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^22]: RS 172.021
+[^23]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^24]: RS 711
+[^25]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^26]: RS 172.010
+[^27]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^28]: RS 711
+[^29]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^30]: Abrogé par l’annexe ch. 11 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^31]: RS 711
+[^32]: Nouvelle teneur de la phrase selon l’annexe ch. 11 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^33]: Abrogé par l’annexe ch. 11 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
 [^34]: RS 172.021
 [^35]: RS 172.021
-[^36]: RS 732.2
-[^37]: Nouvelle teneur selon l’art. 25 ch. 2 de la L du 22 juin 2007 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2007 5635; FF 2006 8383).
-[^38]: Nouvelle teneur selon l’art. 25 ch. 2 de la L du 22 juin 2007 sur l’IFSN, en vigueur depuis le 1er janv. 2008 (RO 2007 5635; FF 2006 8383).
-[^39]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019 (Augmentation du nombre de membres de la Commission de sécurité nucléaire), en vigueur depuis le 1er janv. 2020 (RO 2019 4211).
-[^40]: Nouvelle teneur selon le ch. I 26 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^41]: Introduit par l’annexe ch. II 7 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^42]: Abrogé par l’annexe ch. 70 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2005 3875).
-[^43]: RS 220
-[^44]: RS 711
-[^45]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^46]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^36]: RS 172.021
+[^37]: RS 732.2
+[^38]: Nouvelle teneur selon l’art. 25 ch. 2 de la L du 22 juin 2007 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2007 5635; FF 2006 8383).
+[^39]: Nouvelle teneur selon l’art. 25 ch. 2 de la L du 22 juin 2007 sur l’IFSN, en vigueur depuis le 1er janv. 2008 (RO 2007 5635; FF 2006 8383).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019 (Augmentation du nombre de membres de la Commission de sécurité nucléaire), en vigueur depuis le 1er janv. 2020 (RO 2019 4211).
+[^41]: Nouvelle teneur selon le ch. I 26 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^42]: Introduit par l’annexe ch. II 7 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^43]: Abrogé par l’annexe ch. 70 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2005 3875).
+[^44]: RS 220
+[^45]: RS 711
+[^46]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
 [^47]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^48]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^49]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^50]: Nouvelle teneur selon l’annexe ch. 13 de la L du 18 mars 2005 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004517).
-[^51]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^50]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^51]: Nouvelle teneur selon l’annexe ch. 13 de la L du 18 mars 2005 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004517).
 [^52]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^53]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^54]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^55]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^56]: Introduit par le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^57]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^56]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^57]: Introduit par le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^58]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^59]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^60]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^61]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^62]: RS 313.0
-[^63]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^64]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 en tant qu’art. 36b de la L du 23 déc. 1959 sur l’énergie atomique (RO 2004 3503; FF 2002423).
-[^65]: RS 312.4
-[^66]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 en tant qu’art. 36c de la L du 23 déc. 1959 sur l’énergie atomique (RO 2004 3503; FF 2002423).
-[^67]: RS 312.4
-[^68]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^69]: RS 311.0
-[^70]: RS 313.0
-[^71]: RS 814.50
-[^72]: Nouvelle teneur selon l’annexe ch. II 10 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^73]: Introduit par l’annexe ch. II 7 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^74]: Abrogé par l’annexe ch. II 7 de la L du 30 sept. 2016 sur l’énergie, avec effet au 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^75]: O du 10 déc. 2004 (RO 2004 5391).
-[^76]: ACF du 10 nov. 2004.
-[^77]: [RO 1960 585, 1983 1886 art. 36 ch. 2, 1987 544, 1993 901 annexe ch. 9, 1994 1933 art. 48 ch. 1, 1995 4954, 2002 3673 art. 17 ch. 3, 2004 3503 annexe ch. 4].
-[^78]: [RO 1979 816, 2001 283]
-[^79]: Les mod. peuvent être consultées au RO 2004 4719.
+[^62]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^63]: RS 313.0
+[^64]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^65]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 en tant qu’art. 36b de la L du 23 déc. 1959 sur l’énergie atomique (RO 2004 3503; FF 2002423).
+[^66]: RS 312.4
+[^67]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 en tant qu’art. 36c de la L du 23 déc. 1959 sur l’énergie atomique (RO 2004 3503; FF 2002423).
+[^68]: RS 312.4
+[^69]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^70]: RS 311.0
+[^71]: RS 313.0
+[^72]: RS 814.50
+[^73]: Nouvelle teneur selon l’annexe ch. II 10 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^74]: Introduit par l’annexe ch. II 7 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^75]: Abrogé par l’annexe ch. II 7 de la L du 30 sept. 2016 sur l’énergie, avec effet au 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^76]: O du 10 déc. 2004 (RO 2004 5391).
+[^77]: ACF du 10 nov. 2004.
+[^78]: [RO 1960 585, 1983 1886 art. 36 ch. 2, 1987 544, 1993 901 annexe ch. 9, 1994 1933 art. 48 ch. 1, 1995 4954, 2002 3673 art. 17 ch. 3, 2004 3503 annexe ch. 4].
+[^79]: [RO 1979 816, 2001 283]
+[^80]: Les mod. peuvent être consultées au RO 2004 4719.
