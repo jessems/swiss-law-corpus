@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "510.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2015-03-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/510.1/versions/1624/show_as_json"
+version: "2023-09-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/510.1/versions/1829/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12898"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Polizeigesetz
 
 (PolG)
 
-vom 11.03.2010 (Stand 01.03.2015)
+vom 11.03.2010 (Stand 01.09.2023)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -437,7 +437,7 @@ beschliesst:
 
 <sup>1</sup> Die Kantonspolizei kann zur Erfüllung ihrer Aufgaben Daten bearbeiten und geeignete Datenbearbeitungssysteme aufbauen und betreiben.
 
-<sup>2</sup> Besonders schützenswerte Personendaten und Persönlichkeitsprofile kann sie bearbeiten, soweit es zur Verhinderung und Erkennung von Verbrechen und Vergehen unentbehrlich ist.
+<sup>2</sup> Besonders schützenswerte Personendaten kann sie bearbeiten, soweit es zur Verhinderung und Erkennung von Verbrechen und Vergehen unentbehrlich ist. \*
 
 <sup>3</sup> Die Kantonspolizei kann zur Erfüllung ihrer Aufgaben auch nicht verifizierte Daten und Verdachtsdaten bearbeiten.
 
@@ -471,9 +471,11 @@ beschliesst:
 
 ###### Art. 40 Vernichtung von Daten und Löschung von Aufzeichnungen
 
-<sup>1</sup> Polizeiliche Daten sind von Amtes wegen zu vernichten, wenn feststeht, dass sie nicht mehr benötigt werden.
+<sup>1</sup> Polizeiliche Daten sind grundsätzlich von Amtes wegen zu löschen, wenn feststeht, dass sie nicht mehr benötigt werden. \*
 
-<sup>2</sup> Aufzeichnungsmaterial gemäss Art. 22 und Art. 23 Abs. 1 dieses Gesetzes wird spätestens nach 100 Tagen vernichtet, vorbehalten bleibt die Weiterverwendung in einem Strafverfahren.
+<sup>2</sup> Polizeiliche Fall-, Journal- und Verwaltungsdaten sind zuvor dem Staatsarchiv anzubieten. Ausgenommen sind insbesondere Daten aus Vorermittlungen und Überwachungen. \*
+
+<sup>3</sup> Für die Einsichtnahme in die Fall- und Journaldaten gilt sinngemäss Art. 27 Abs. 3 des Gesetzes über die Gerichtsorganisation[^10]. \*
 
 # 4. Private Sicherheitsunternehmen
 
@@ -577,7 +579,7 @@ beschliesst:
 
 ###### Art. 53 Gebühren und Abgeltungen
 
-<sup>1</sup> Die Kantonspolizei erhebt Verwaltungsgebühren nach den Bestimmungen des Allgemeinen Gebührengesetzes[^10].
+<sup>1</sup> Die Kantonspolizei erhebt Verwaltungsgebühren nach den Bestimmungen des Allgemeinen Gebührengesetzes[^11].
 
 <sup>2</sup> Besondere Leistungen der Kantonspolizei sind grundsätzlich abzugelten. Kostenersatz kann insbesondere verlangt werden:
 
@@ -611,7 +613,7 @@ beschliesst:
 
 ###### Art. 57 Entschädigungen an Dritte a. aus polizeilicher Tätigkeit
 
-<sup>1</sup> Die Haftung des Kantons für Schaden, der Dritten durch rechtmässige polizeiliche Tätigkeit entsteht, richtet sich nach Art. 7 des Haftungsgesetzes[^11].
+<sup>1</sup> Die Haftung des Kantons für Schaden, der Dritten durch rechtmässige polizeiliche Tätigkeit entsteht, richtet sich nach Art. 7 des Haftungsgesetzes[^12].
 
 <sup>2</sup> Der Kanton leistet keinen Ersatz, wenn die geschädigte Person die polizeiliche Tätigkeit verursacht hat oder wenn sie ein grobes Verschulden an der Entstehung des Schadens trifft.
 
@@ -627,7 +629,7 @@ beschliesst:
 
 ###### Art. 59 Beschwerde
 
-<sup>1</sup> Soweit die Gesetzgebung nichts anderes bestimmt, richten sich Beschwerden gegen Verfügungen und Entscheide der Kantonspolizei nach dem Staatsverwaltungsgesetz[^12] und der Verordnung über das Verwaltungs- und Verwaltungsbeschwerdeverfahren[^13].
+<sup>1</sup> Soweit die Gesetzgebung nichts anderes bestimmt, richten sich Beschwerden gegen Verfügungen und Entscheide der Kantonspolizei nach dem Staatsverwaltungsgesetz[^13] und der Verordnung über das Verwaltungs- und Verwaltungsbeschwerdeverfahren[^14].
 
 <sup>2</sup> Beschwerden gegen, gestützt auf dieses Gesetz, ergangene Verfügungen betreffend Anhaltung, Personenkontrolle und Identitätsfeststellung (Art. 13), Wegweisung und Fernhaltung (Art. 18) sowie Überwachung (Art. 22) ist die aufschiebende Wirkung entzogen.
 
@@ -639,20 +641,20 @@ beschliesst:
 
 ###### Art. 61 Änderung bisherigen Rechts
 
-<sup>1</sup> ...[^14]
+<sup>1</sup> ...[^15]
 
 ###### Art. 62 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a. das Gesetz über die Kantonspolizei vom 4. Juni 1972[^15],
-- b. die Verordnung zum Gesetz über die Kantonspolizei vom 12. Januar 1973[^16],
-- c. das Dienstreglement für das Polizeikorps vom 7. März 1983[^17],
-- d. die Ausführungsbestimmungen über die Überwachung des Post- und Fernmeldeverkehrs ausserhalb von Strafverfahren vom 18. März 2008[^18].
+- a. das Gesetz über die Kantonspolizei vom 4. Juni 1972[^16],
+- b. die Verordnung zum Gesetz über die Kantonspolizei vom 12. Januar 1973[^17],
+- c. das Dienstreglement für das Polizeikorps vom 7. März 1983[^18],
+- d. die Ausführungsbestimmungen über die Überwachung des Post- und Fernmeldeverkehrs ausserhalb von Strafverfahren vom 18. März 2008[^19].
 
 ###### Art. 63 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^19] Es unterliegt dem fakultativen Referendum.
+<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^20] Es unterliegt dem fakultativen Referendum.
 
 **Informationen zum Erlass**
 
@@ -661,7 +663,8 @@ Ursprüngliche Fundstelle: OGS 2010, 14, 21 und 53
 Geändert durch:
 
 - Anhang zum Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 29 und 43),
-- das Gesetz über die Anpassungen aufgrund der Evaluation der Justizreform vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 52 und 2015, 3)
+- das Gesetz über die Anpassungen aufgrund der Evaluation der Justizreform vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 52 und 2015, 3),
+- Nachtrag zum Gesetz über den Datenschutz vom 30. Juni 2023 (OGS 2023, 21), Botschaft und Vorlage des Regierungsrats vom 27. März 2023, Kantonsratssitzungen vom 25. Mai und 30. Juni 2023 (22.23.01), in Kraft seit 1. September 2023 (OGS 2023, 26)
 
 OGS 2010, 14
 
@@ -686,6 +689,10 @@ OGS 2010, 14
 | 04.12.2014 | 01.03.2015 | Art. 23f | eingefügt | OGS 2014, 52 |
 | 04.12.2014 | 01.03.2015 | Art. 23g | eingefügt | OGS 2014, 52 |
 | 04.12.2014 | 01.03.2015 | Art. 23h | eingefügt | OGS 2014, 52 |
+| 30.06.2023 | 01.09.2023 | Art. 37 Abs. 2 | geändert | OGS 2023, 21 |
+| 30.06.2023 | 01.09.2023 | Art. 40 Abs. 1 | geändert | OGS 2023, 21 |
+| 30.06.2023 | 01.09.2023 | Art. 40 Abs. 2 | geändert | OGS 2023, 21 |
+| 30.06.2023 | 01.09.2023 | Art. 40 Abs. 3 | eingefügt | OGS 2023, 21 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -708,6 +715,10 @@ OGS 2010, 14
 | Art. 23f | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
 | Art. 23g | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
 | Art. 23h | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
+| Art. 37 Abs. 2 | 30.06.2023 | 01.09.2023 | geändert | OGS 2023, 21 |
+| Art. 40 Abs. 1 | 30.06.2023 | 01.09.2023 | geändert | OGS 2023, 21 |
+| Art. 40 Abs. 2 | 30.06.2023 | 01.09.2023 | geändert | OGS 2023, 21 |
+| Art. 40 Abs. 3 | 30.06.2023 | 01.09.2023 | eingefügt | OGS 2023, 21 |
 
 [^1]: GDB 101.0
 [^2]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf den 1. Juli 2022 (OGS 2022, 20) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen.
@@ -718,13 +729,14 @@ OGS 2010, 14
 [^7]: SR 312.0
 [^8]: ABl Europäische Gemeinschaft, 22.9.2000, S. 42
 [^9]: GDB 137.1
-[^10]: GDB 643.1
-[^11]: GDB 130.3
-[^12]: GDB 130.1
-[^13]: GDB 133.21
-[^14]: Die Änderungen sind in den entsprechenden Erlassen nachgeführt und können unter OGS 2010, 14 konsultiert werden
-[^15]: OGS 1974, 22, OGS 2001, 83, OGS 2006, 74, OGS 2007, 13
-[^16]: OGS 1974, 23, OGS 1986, 93, OGS 1989, 138, OGS 2001, 83, OGS 2007, 13
-[^17]: OGS 1983, 79, OGS 1989, 126, OGS 1997, 64, OGS 1999, 5, OGS 1999, 53, OGS 2000, 40 und 48, OGS 2005, 33, OGS 2006, 72, OGS 2007, 26
-[^18]: OGS 2008, 34
-[^19]: Vom Regierungsrat auf 1. Januar 2011 in Kraft gesetzt (OGS 2010, 53)
+[^10]: GDB 134.1
+[^11]: GDB 643.1
+[^12]: GDB 130.3
+[^13]: GDB 130.1
+[^14]: GDB 133.21
+[^15]: Die Änderungen sind in den entsprechenden Erlassen nachgeführt und können unter OGS 2010, 14 konsultiert werden
+[^16]: OGS 1974, 22, OGS 2001, 83, OGS 2006, 74, OGS 2007, 13
+[^17]: OGS 1974, 23, OGS 1986, 93, OGS 1989, 138, OGS 2001, 83, OGS 2007, 13
+[^18]: OGS 1983, 79, OGS 1989, 126, OGS 1997, 64, OGS 1999, 5, OGS 1999, 53, OGS 2000, 40 und 48, OGS 2005, 33, OGS 2006, 72, OGS 2007, 26
+[^19]: OGS 2008, 34
+[^20]: Vom Regierungsrat auf 1. Januar 2011 in Kraft gesetzt (OGS 2010, 53)
