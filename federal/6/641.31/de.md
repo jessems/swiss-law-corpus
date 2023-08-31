@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1969/645_665_663"
 title: "Bundesgesetz vom 21. März 1969 über die Tabakbesteuerung (Tabaksteuergesetz, TStG)"
 short: "TStG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20220101-de-xml-6.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20230901-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Bundesgesetz<br>über die Tabakbesteuerung
 
-(Tabaksteuergesetz, TStG)**<sup>[^1]</sup>**
+(Tabaksteuergesetz, TStG)<sup>[^1]</sup>
 
-vom 21. März 1969 (Stand am 1. Januar 2022) (Stand am 1. Januar 2022)
+vom 21. März 1969 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -30,7 +30,7 @@ beschliesst:
 
 ###### Art. 1[^6]
 
-<sup>1</sup> Der Bund erhebt eine Steuer auf Tabakfabrikaten ...[^7] sowie auf Erzeugnissen, die wie Tabak verwendet werden (Ersatzprodukte).
+<sup>1</sup> Der Bund erhebt eine Steuer auf Tabakfabrikaten …[^7] sowie auf Erzeugnissen, die wie Tabak verwendet werden (Ersatzprodukte).
 
 <sup>2</sup> Die in diesem Gesetz verwendeten Begriffe Tabakfabrikate und Ersatzprodukte werden in der Tabaksteuerverordnung vom 15. Dezember 1969[^8] näher festgelegt.
 
@@ -57,10 +57,10 @@ Soweit dieses Gesetz und die gestützt darauf erlassenen Verordnungen nicht eige
 Der Steuer unterliegen:
 
 - a. die im Inland gewerbsmässig hergestellten, verbrauchsfertigen Tabakfabrikate sowie die eingeführten Tabakfabrikate;
-- b. ...[^11]
+- b. …[^11]
 - c.[^12] Ersatzprodukte.
 
-<sup>2</sup> ...[^13]
+<sup>2</sup> …[^13]
 
 <sup>3</sup> Als verbrauchsfertig gelten Tabakfabrikate, die bis zum Verbrauch keinem weiteren gewerbsmässigen Produktionsvorgang unterliegen.
 
@@ -73,7 +73,7 @@ Der Steuer unterliegen:
 Von der Steuer sind befreit:
 
 - a.[^16] zollfreie Waren nach Artikel 8 ZG[^17];
-- b. ...[^18]
+- b. …[^18]
 - c. Tabakfabrikate, die nicht für den Verbrauch bestimmt sind;
 - d.[^19] Tabakfabrikate zur Linderung von Asthmabeschwerden, wenn sie als Heilmittel registriert sind.
 
@@ -203,7 +203,7 @@ Durch einen bei der Oberzolldirektion zu hinterlegenden Revers haben sich zu ver
 
 - a. der Hersteller von Tabakfabrikaten:
 - das von ihm eingeführte oder im Inland erworbene Rohmaterial sowie die von ihm hergestellten oder aus der inländischen Produktion erworbenen, nicht verbrauchsfertigen Tabakfabrikate im eigenen Betrieb weiterzuverarbeiten oder nur an im Register eingetragene Firmen abzugeben;
-- b. der Importeur und Händler von Rohmaterial zur gewerbsmässigen Herstellung von Tabakfabrikaten ...[^35] :
+- b. der Importeur und Händler von Rohmaterial zur gewerbsmässigen Herstellung von Tabakfabrikaten …[^35] :
 - das Rohmaterial nur an im Register eingetragene Firmen abzugeben;
 - c. der Hersteller von Tabakfabrikaten, der Importeur von Tabakfabrikaten zum Weiterverkauf sowie der Importeur und Händler von Rohmaterial:
 - die durch dieses Gesetz und die Tabaksteuerverordnung vom 15. Dezember 1969[^36] aufgestellten Handelsvorschriften zu befolgen.
@@ -242,7 +242,7 @@ Für die hiernach genannten verbrauchsfertigen Tabakfabrikate sind nur folgende 
 - b. Feinschnitt-Tabak: höchstens 250 g Inhalt;
 - c. anderer Schnitttabak als Feinschnitt: höchstens 1000 g Inhalt.
 
-<sup>3</sup> ...[^41]
+<sup>3</sup> …[^41]
 
 <sup>4</sup> Um die Durchführung dieses Gesetzes zu sichern, können in der Tabaksteuerverordnung vom 15. Dezember 1969[^42] den Herstellern und Wiederverkäufern von Tabakfabrikaten weitere Verhaltenspflichten auferlegt werden.
 
@@ -268,17 +268,19 @@ Für die hiernach genannten verbrauchsfertigen Tabakfabrikate sind nur folgende 
 
 <sup>3</sup> Die Steuer auf den eingeführten Tabakfabrikaten wird von den Zollstellen auf Grund der ihnen einzureichenden Zollanmeldungen festgesetzt. Die Form der Zollanmeldung richtet sich nach Artikel 28 ZG[^48].[^49]
 
-### 3. Fälligkeit<sup>[^50]</sup>
+<sup>4</sup> Die Festsetzung des Steuerbetrags kann als automatisierte Einzelentscheidung nach Artikel 21 des Datenschutzgesetzes vom 25. September 2020[^50] erfolgen.[^51]
+
+### 3. Fälligkeit<sup>[^52]</sup>
 
 ###### Art. 19
 
-<sup>1</sup> Die Steuer wird mit der Entstehung der Steuerschuld fällig. Für Steuerpflichtige, die eine Sicherheit nach Artikel 21 Absatz 1 oder 26*c* geleistet haben, läuft die Zahlungsfrist bis zum letzten Tag des zweiten Monats, der auf den Fälligkeitstag folgt. Das BAZG kann ausnahmsweise weitere Zahlungsfristen vorsehen.[^51]
+<sup>1</sup> Die Steuer wird mit der Entstehung der Steuerschuld fällig. Für Steuerpflichtige, die eine Sicherheit nach Artikel 21 Absatz 1 oder 26*c* geleistet haben, läuft die Zahlungsfrist bis zum letzten Tag des zweiten Monats, der auf den Fälligkeitstag folgt. Das BAZG kann ausnahmsweise weitere Zahlungsfristen vorsehen.[^53]
 
-<sup>2</sup> Für die Einfuhren im Post- und Reiseverkehr ohne schriftliche Zollanmeldung des Importeurs (Art. 18 Abs. 3) sowie in Fällen, in denen eine Sicherheit nach Artikel 21 nicht besteht, ist die Steuer nach den für die Zollabgaben geltenden Vorschriften zu entrichten.[^52]
+<sup>2</sup> Für die Einfuhren im Post- und Reiseverkehr ohne schriftliche Zollanmeldung des Importeurs (Art. 18 Abs. 3) sowie in Fällen, in denen eine Sicherheit nach Artikel 21 nicht besteht, ist die Steuer nach den für die Zollabgaben geltenden Vorschriften zu entrichten.[^54]
 
 ## II<sup>bis</sup>. Zinsen
 
-###### Art. 20[^53]
+###### Art. 20[^55]
 
 <sup>1</sup> Bei verspäteter Zahlung der Steuer ist ab ihrer Fälligkeit ein Verzugszins geschuldet.
 
@@ -292,7 +294,7 @@ Für die hiernach genannten verbrauchsfertigen Tabakfabrikate sind nur folgende 
 
 ###### Art. 21
 
-<sup>1</sup> Die im Register nach Artikel 13 eingetragenen Hersteller und Importeure von Tabakfabrikaten haben eine Sicherheit in den nach Artikel 76 ZG[^54] vorgesehenen Formen zu leisten. Die Sicherheit haftet für alle sich aus der Tabaksteuer-, Zoll- und Mehrwertsteuerpflicht des Herstellers und des Importeurs ergebenden und damit im Zusammenhang stehenden Forderungen des BAZG.[^55] Sie darf erst freigegeben werden, wenn sämtliche Verpflichtungen erfüllt sind. Die Höhe der Sicherheit wird durch die Oberzolldirektion bestimmt.
+<sup>1</sup> Die im Register nach Artikel 13 eingetragenen Hersteller und Importeure von Tabakfabrikaten haben eine Sicherheit in den nach Artikel 76 ZG[^56] vorgesehenen Formen zu leisten. Die Sicherheit haftet für alle sich aus der Tabaksteuer-, Zoll- und Mehrwertsteuerpflicht des Herstellers und des Importeurs ergebenden und damit im Zusammenhang stehenden Forderungen des BAZG.[^57] Sie darf erst freigegeben werden, wenn sämtliche Verpflichtungen erfüllt sind. Die Höhe der Sicherheit wird durch die Oberzolldirektion bestimmt.
 
 <sup>2</sup> An Tabakfabrikaten, für die die Abgabenschuld entstanden ist, besteht ein gesetzliches Pfandrecht des Bundes (Tabaksteuerpfandrecht). Die für das Zollpfandrecht geltenden Vorschriften finden entsprechend Anwendung.
 
@@ -308,7 +310,7 @@ Für die hiernach genannten verbrauchsfertigen Tabakfabrikate sind nur folgende 
 
 ###### Art. 23
 
-<sup>1</sup> Die Steuerforderung verjährt fünf Jahre nach Ablauf des Kalenderjahres, in dem sie entstanden ist.[^56]
+<sup>1</sup> Die Steuerforderung verjährt fünf Jahre nach Ablauf des Kalenderjahres, in dem sie entstanden ist.[^58]
 
 <sup>2</sup> Die Verjährung beginnt nicht und steht still, falls sie begonnen hat, während der Dauer eines Einsprache-, Beschwerde- oder Revisionsverfahrens über die Steuerpflicht oder die Steuerforderung.
 
@@ -316,11 +318,11 @@ Für die hiernach genannten verbrauchsfertigen Tabakfabrikate sind nur folgende 
 
 <sup>4</sup> Stillstand und Unterbrechung wirken gegenüber allen Zahlungspflichtigen.
 
-<sup>5</sup> Die Steuerforderung verjährt in jedem Fall 15 Jahre nach Ablauf des Kalenderjahres, in dem sie entstanden ist.[^57]
+<sup>5</sup> Die Steuerforderung verjährt in jedem Fall 15 Jahre nach Ablauf des Kalenderjahres, in dem sie entstanden ist.[^59]
 
 ## VI. Rück-<br>erstattung und Erlass
 
-### 1. Rückerstattung<sup>[^58]</sup>
+### 1. Rückerstattung<sup>[^60]</sup>
 
 ###### Art. 24
 
@@ -328,32 +330,32 @@ Für die hiernach genannten verbrauchsfertigen Tabakfabrikate sind nur folgende 
 
 Die Steuer auf im Inland hergestellten und auf eingeführten Tabakfabrikaten wird dem Steuerpflichtigen zurückerstattet:
 
-- a.[^59] für Tabakfabrikate, die unter Zollüberwachung über die vom BAZG bestimmten Zollstellen ins Zollausland ausgeführt oder in einen inländischen Zollfreiladen nach Artikel 17 Absatz 1<sup>bis</sup> ZG[^60] verbracht werden;
+- a.[^61] für Tabakfabrikate, die unter Zollüberwachung über die vom BAZG bestimmten Zollstellen ins Zollausland ausgeführt oder in einen inländischen Zollfreiladen nach Artikel 17 Absatz 1<sup>bis</sup> ZG[^62] verbracht werden;
 - b. für Tabakfabrikate, die sich noch beim Hersteller oder Importeur befinden oder die der Hersteller, der Importeur oder der Betreiber eines zugelassenen Steuerlagers vom Tabakwarenhandel zurücknimmt, sofern sie innert zwei Jahren nach der Entrichtung der Steuer dem BAZG in unveränderter Kleinhandelspackung vorgewiesen und unter deren Kontrolle unbrauchbar gemacht oder für die Wiederverwendung in der Fabrikation hergerichtet werden;
-- c. für Tabakfabrikate, die nachweislich im Betrieb des Herstellers oder des Importeurs durch höhere Gewalt oder durch Zufall vernichtet worden oder unbrauchbar geworden sind.[^61]
+- c. für Tabakfabrikate, die nachweislich im Betrieb des Herstellers oder des Importeurs durch höhere Gewalt oder durch Zufall vernichtet worden oder unbrauchbar geworden sind.[^63]
 
-<sup>2</sup> Die Frist für die Einreichung von Rückerstattungsgesuchen und das Verfahren werden durch die Tabaksteuerverordnung vom 15. Dezember 1969[^62] bestimmt.
+<sup>2</sup> Die Frist für die Einreichung von Rückerstattungsgesuchen und das Verfahren werden durch die Tabaksteuerverordnung vom 15. Dezember 1969[^64] bestimmt.
 
 <sup>3</sup> Bei Wiedereinfuhr ausgeführter Tabakfabrikate ist die zurückerstattete Steuer wieder zu entrichten.
 
 ### 2. Erlass
 
-###### Art. 25[^63]
+###### Art. 25[^65]
 
 <sup>1</sup>
 
 Die Steuer auf im Inland hergestellten und auf eingeführten Tabakfabrikaten wird dem Steuerpflichtigen erlassen:
 
 - a. für Tabakfabrikate, die nachweislich in einem zugelassenen Steuerlager durch höhere Gewalt oder durch Zufall vernichtet worden oder unbrauchbar geworden sind;
-- b. für Tabakfabrikate, für die nach Artikel 86 Absatz 1 Buchstabe a ZG[^64] Anspruch auf Erlass der Zollabgaben besteht.
+- b. für Tabakfabrikate, für die nach Artikel 86 Absatz 1 Buchstabe a ZG[^66] Anspruch auf Erlass der Zollabgaben besteht.
 
 <sup>2</sup> Der Bundesrat regelt das Verfahren.
 
-# 5. Abschnitt: Zugelassene Steuerlager[^65]
+# 5. Abschnitt: Zugelassene Steuerlager[^67]
 
 ## I. Herstellung, Bearbeitung, Bewirtschaftung
 
-###### Art. 26[^66]
+###### Art. 26[^68]
 
 <sup>1</sup> Die Hersteller und Importeure von Tabakfabrikaten, welche die erforderlichen Sicherheiten bieten, dürfen Tabakfabrikate unter Steueraussetzung in einem zugelassenen Steuerlager herstellen, bearbeiten und bewirtschaften.
 
@@ -361,7 +363,7 @@ Die Steuer auf im Inland hergestellten und auf eingeführten Tabakfabrikaten wir
 
 ## II. Bewilligung
 
-###### Art. 26a[^67]
+###### Art. 26a[^69]
 
 <sup>1</sup>
 
@@ -381,25 +383,25 @@ Die Bewilligung wird entzogen, wenn:
 
 ## III. Aufsicht
 
-###### Art. 26b[^68]
+###### Art. 26b[^70]
 
 Die zugelassenen Steuerlager unterstehen der Aufsicht durch des BAZG.
 
 ## IV. Sicherheitsleistung
 
-###### Art. 26c[^69]
+###### Art. 26c[^71]
 
 Die Betreiber von zugelassenen Steuerlagern müssen für die Steuer und die anderen Abgaben eine Sicherheit nach Artikel 21 Absatz 1 leisten.
 
 ## V. Kontrollen
 
-###### Art. 26d[^70]
+###### Art. 26d[^72]
 
 Die Betreiber von zugelassenen Steuerlagern unterliegen den Kontrollmassnahmen nach Artikel 15.
 
 ## VI. Beförderung
 
-###### Art. 26e[^71]
+###### Art. 26e[^73]
 
 <sup>1</sup> Werden eingeführte, unversteuerte Tabakfabrikate von der Grenze in ein zugelassenes Steuerlager befördert, so müssen die Importeure die sich aus diesem Gesetz ergebenden Pflichten erfüllen; sie leisten für die Steuer und die anderen Abgaben Sicherheit.
 
@@ -414,31 +416,31 @@ Die Sicherheitsleistung endet, wenn:
 
 <sup>4</sup> Der Betreiber des zugelassenen Steuerlagers muss dem BAZG jeden Versand von unversteuerten Tabakfabrikaten melden.
 
-# 6. Abschnitt: Inlandtabak[^72]
+# 6. Abschnitt: Inlandtabak[^74]
 
 ## I. Festlegung <br>der Produzentenpreise
 
-###### Art. 27[^73]
+###### Art. 27[^75]
 
 Der Bundesrat setzt nach Anhören der beteiligten Kreise die Produzentenpreise nach Sorten und Qualitäten sowie die Zuschläge für die Übernahme- und Fermentationskosten fest.
 
-## II. Übernahme durch die <br>Hersteller von Tabakfabrikaten; Finanzierungsfonds Inlandtabak und Tabakpräventions-fonds[^74]
+## II. Übernahme durch die <br>Hersteller von Tabakfabrikaten; Finanzierungsfonds Inlandtabak und Tabakpräventions-fonds[^76]
 
 ###### Art. 28
 
-<sup>1</sup> Die Tabaksteuerverordnung vom 15. Dezember 1969[^75] regelt die Vermittlung des Inlandtabaks an die Hersteller von Tabakfabrikaten.
+<sup>1</sup> Die Tabaksteuerverordnung vom 15. Dezember 1969[^77] regelt die Vermittlung des Inlandtabaks an die Hersteller von Tabakfabrikaten.
 
 <sup>2</sup>
 
 Der Bundesrat kann:
 
 - a. die Hersteller von Tabakfabrikaten zur Übernahme von Inlandtabak in einem zumutbaren Verhältnis zu dem von ihnen verarbeiteten Importtabak verpflichten. Die Übernahmepflicht ist jedoch auf den Ernteertrag einer gesamten Anbaufläche von 1000 ha beschränkt;
-- b.[^76] die Hersteller und Importeure von Zigaretten und Feinschnitttabak verpflichten, eine Abgabe von höchstens 0,13 Rappen je Zigarette oder Fr. 1,73 je Kilogramm Feinschnitttabak in den für die Mitfinanzierung des Inlandtabaks geschaffenen Finanzierungsfonds zu entrichten;
-- c.[^77] die Hersteller und Importeure von Zigaretten und Feinschnitttabak verpflichten, eine Abgabe in derselben Höhe in einen Tabakpräventionsfonds zu entrichten.[^78]
+- b.[^78] die Hersteller und Importeure von Zigaretten und Feinschnitttabak verpflichten, eine Abgabe von höchstens 0,13 Rappen je Zigarette oder Fr. 1,73 je Kilogramm Feinschnitttabak in den für die Mitfinanzierung des Inlandtabaks geschaffenen Finanzierungsfonds zu entrichten;
+- c.[^79] die Hersteller und Importeure von Zigaretten und Feinschnitttabak verpflichten, eine Abgabe in derselben Höhe in einen Tabakpräventionsfonds zu entrichten.[^80]
 
-<sup>3</sup> Der Finanzierungsfonds nach Absatz 2 Buchstabe b wird von der Einkaufsgenossenschaft verwaltet und steht unter der Aufsicht der Oberzolldirektion.[^79]
+<sup>3</sup> Der Finanzierungsfonds nach Absatz 2 Buchstabe b wird von der Einkaufsgenossenschaft verwaltet und steht unter der Aufsicht der Oberzolldirektion.[^81]
 
-<sup>4</sup> Der Tabakpräventionsfonds nach Absatz 2 Buchstabe c wird von einer Präventionsorganisation verwaltet und steht unter der Aufsicht des Bundesamtes für Gesundheit in Zusammenarbeit mit dem Bundesamt für Sport.[^80]
+<sup>4</sup> Der Tabakpräventionsfonds nach Absatz 2 Buchstabe c wird von einer Präventionsorganisation verwaltet und steht unter der Aufsicht des Bundesamtes für Gesundheit in Zusammenarbeit mit dem Bundesamt für Sport.[^82]
 
 ## III. Heranziehung der Kantone und von Organisationen
 
@@ -446,9 +448,9 @@ Der Bundesrat kann:
 
 Für die Durchführung der in diesem Abschnitt vorgesehenen Massnahmen kann der Bundesrat die Kantone und Organisationen der Wirtschaft zur Mitwirkung heranziehen. Die zur Mitwirkung herangezogenen Stellen und Personen unterstehen in Bezug auf ihre Schweigepflicht den für die Bundesbeamten geltenden Vorschriften.
 
-# 7. Abschnitt: Nachforderung von zu Unrecht zurückerstatteten <br>oder erlassenen Beträgen[^81]
+# 7. Abschnitt: Nachforderung von zu Unrecht zurückerstatteten <br>oder erlassenen Beträgen[^83]
 
-###### Art. 30[^82]
+###### Art. 30[^84]
 
 <sup>1</sup> Ist die Steuer zu Unrecht zurückerstattet oder erlassen worden, so fordert sie das BAZG nach.
 
@@ -456,7 +458,7 @@ Für die Durchführung der in diesem Abschnitt vorgesehenen Massnahmen kann der 
 
 <sup>3</sup> Die Verjährung wird durch jede Amtshandlung unterbrochen, mit der die Nachforderung geltend gemacht wird; sie steht still, solange der Steuerpflichtige in der Schweiz nicht betrieben werden kann.
 
-# 8. Abschnitt: Rechtsmittel[^83]
+# 8. Abschnitt: Rechtsmittel[^85]
 
 ## I. Einsprache
 
@@ -474,27 +476,27 @@ Für die Durchführung der in diesem Abschnitt vorgesehenen Massnahmen kann der 
 
 ## II. Beschwerde
 
-###### Art. 32[^84]
+###### Art. 32[^86]
 
-<sup>1</sup> Bei Verfügungen der Zollstellen im Rahmen des Zollveranlagungsverfahrens richtet sich der Rechtsweg nach dem ZG[^85].
+<sup>1</sup> Bei Verfügungen der Zollstellen im Rahmen des Zollveranlagungsverfahrens richtet sich der Rechtsweg nach dem ZG[^87].
 
 <sup>2</sup> Gegen andere Verfügungen der Zollstellen, die gestützt auf dieses Gesetz erlassen werden, kann innerhalb von 30 Tagen bei der Oberzolldirektion Beschwerde erhoben werden.
 
 <sup>3</sup> Gegen erstinstanzliche Verfügungen der Zollkreisdirektionen, die gestützt auf dieses Gesetz erlassen werden, kann innerhalb von 30 Tagen bei der Oberzolldirektion Beschwerde erhoben werden.
 
-###### Art. 33[^86]
+###### Art. 33[^88]
 
-# 9. Abschnitt: Strafbestimmungen[^87]
+# 9. Abschnitt: Strafbestimmungen[^89]
 
 ## I. Widerhandlungen
 
-### 1. ...
+### 1. …
 
-###### Art. 34[^88]
+###### Art. 34[^90]
 
 ### 2. Hinterziehung
 
-###### Art. 35[^89]
+###### Art. 35[^91]
 
 Mit Busse bis zu 30 000 Franken oder, sofern dies einen höheren Betrag ergibt, bis zum Fünffachen der hinterzogenen Steuer oder des unrechtmässigen Vorteils wird bestraft, wer vorsätzlich oder fahrlässig, zum eigenen oder zum Vorteil eines andern:
 
@@ -502,13 +504,13 @@ Mit Busse bis zu 30 000 Franken oder, sofern dies einen höheren Betrag ergibt, 
 - b. im Inland hergestellte Tabakfabrikate, die nicht für die Abgabe an den Verbraucher fertig verpackt sind, an nicht im Register eingetragene Personen oder Firmen abgibt oder sonstwie aus dem Herstellerbetrieb entfernt;
 - c. eine ungerechtfertigte Rückerstattung oder einen ungerechtfertigten Erlass von Steuern oder einen andern unrechtmässigen Steuervorteil erwirkt.
 
-<sup>2</sup> Artikel 14 des Bundesgesetzes vom 22. März 1974[^90] über das Verwaltungsstrafrecht (VStrR) bleibt vorbehalten.
+<sup>2</sup> Artikel 14 des Bundesgesetzes vom 22. März 1974[^92] über das Verwaltungsstrafrecht (VStrR) bleibt vorbehalten.
 
 <sup>3</sup> Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um die Hälfte erhöht. Zugleich kann auf Freiheitsstrafe von bis zu einem Jahr erkannt werden.
 
 ### 3. Steuergefährdung
 
-###### Art. 36[^91]
+###### Art. 36[^93]
 
 <sup>1</sup>
 
@@ -523,29 +525,29 @@ Mit Busse bis zu 20 000 Franken wird bestraft, wer die gesetzmässige Durchführ
 - g. Rohmaterial zu anderen Zwecken als zur Herstellung von Tabakfabrikaten ohne Bewilligung des BAZG abgibt oder verwendet;
 - h. Tabakfabrikate über dem auf der Kleinhandelspackung angegebenen Preis verkauft.
 
-<sup>2</sup> Die Artikel 14–16 VStrR[^92] bleiben vorbehalten.
+<sup>2</sup> Die Artikel 14–16 VStrR[^94] bleiben vorbehalten.
 
 <sup>3</sup> Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um die Hälfte erhöht. Zugleich kann auf Freiheitsstrafe von bis zu einem Jahr erkannt werden.
 
-<sup>3bis</sup> Kann der Steuerbetrag, dessen Zahlung gefährdet ist, nicht genau ermittelt werden, so wird er vom BAZG nach pflichtgemässen Ermessen geschätzt.[^93]
+<sup>3bis</sup> Kann der Steuerbetrag, dessen Zahlung gefährdet ist, nicht genau ermittelt werden, so wird er vom BAZG nach pflichtgemässen Ermessen geschätzt.[^95]
 
-<sup>4</sup> Bei einer Widerhandlung im Sinne von Absatz 1 Buchstabe e bleibt die Strafverfolgung nach Artikel 285 des Strafgesetzbuches[^94] vorbehalten.
+<sup>4</sup> Bei einer Widerhandlung im Sinne von Absatz 1 Buchstabe e bleibt die Strafverfolgung nach Artikel 285 des Strafgesetzbuches[^96] vorbehalten.
 
 ### 4. Steuerhehlerei
 
-###### Art. 37[^95]
+###### Art. 37[^97]
 
 Wer Tabakfabrikate, von denen er weiss oder annehmen muss, dass die auf ihnen geschuldete Steuer hinterzogen worden ist, erwirbt, sich schenken lässt, zu Pfand oder sonst wie in Gewahrsam nimmt, verheimlicht, absetzen hilft oder in Verkehr bringt, wird nach der Strafandrohung, die auf den Täter Anwendung findet, bestraft.
 
 ### 5. Versuch
 
-###### Art. 38[^96]
+###### Art. 38[^98]
 
 Der Versuch einer Steuerwiderhandlung ist strafbar.
 
 ### 5<sup>bis</sup>. Erschwerende Umstände
 
-###### Art. 38a[^97]
+###### Art. 38a[^99]
 
 Als erschwerende Umstände gelten:
 
@@ -568,31 +570,31 @@ wird mit Busse bis zu 5000 Franken bestraft.
 
 ### 6<sup>bis</sup>. Widerhandlungen in Geschäfts-<br>betrieben
 
-###### Art. 40[^98]
+###### Art. 40[^100]
 
-Fällt eine Busse von höchstens 100 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 VStrR[^99] strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann die Behörde von einer Verfolgung dieser Personen absehen und an ihrer Stelle den Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilen.
+Fällt eine Busse von höchstens 100 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 VStrR[^101] strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann die Behörde von einer Verfolgung dieser Personen absehen und an ihrer Stelle den Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilen.
 
-###### Art. 41[^100]
+###### Art. 41[^102]
 
 ### 7. Zusammentreffen mehrerer strafbarer <br>Handlungen
 
-###### Art. 42[^101]
+###### Art. 42[^103]
 
 Erfüllt eine Handlung gleichzeitig den Tatbestand einer Hinterziehung oder Gefährdung der Steuer oder eines Steuerbetrugs und einer Zollwiderhandlung, so wird die für die schwerere Widerhandlung verwirkte Strafe verhängt; diese kann angemessen erhöht werden.
 
 ## II. Anwendbares Recht
 
-###### Art. 43[^102]
+###### Art. 43[^104]
 
-<sup>1</sup> Widerhandlungen werden nach diesem Gesetz und nach dem VStrR[^103] verfolgt und beurteilt.
+<sup>1</sup> Widerhandlungen werden nach diesem Gesetz und nach dem VStrR[^105] verfolgt und beurteilt.
 
 <sup>2</sup> Verfolgende und urteilende Behörde ist das BAZG.
 
 ## II<sup>bis</sup>. Verfolgungsverjährung
 
-###### Art. 43a[^104]
+###### Art. 43a[^106]
 
-Die Verfolgungsverjährung nach Artikel 11 Absatz 2 VStrR[^105] gilt für alle Steuerwiderhandlungen.
+Die Verfolgungsverjährung nach Artikel 11 Absatz 2 VStrR[^107] gilt für alle Steuerwiderhandlungen.
 
 ## III. Massnahmen
 
@@ -604,17 +606,17 @@ Die Verfolgungsverjährung nach Artikel 11 Absatz 2 VStrR[^105] gilt für alle S
 
 ## IV. Bussenertrag
 
-###### Art. 44<sup>bis</sup>[^106]
+###### Art. 44<sup>bis</sup>[^108]
 
 Der Bussenertrag fällt in die Bundeskasse.
 
-# 10. Abschnitt: Schlussbestimmungen[^107]
+# 10. Abschnitt: Schlussbestimmungen[^109]
 
 ## I. Tarif der <br>Tabakzölle
 
-###### Art. 45[^108]
+###### Art. 45[^110]
 
-Der Tarif der Tabakzölle ist in Kapitel 24 des Generaltarifs im Anhang des Zolltarifgesetzes vom 9. Oktober 1986[^109] enthalten.
+Der Tarif der Tabakzölle ist in Kapitel 24 des Generaltarifs im Anhang des Zolltarifgesetzes vom 9. Oktober 1986[^111] enthalten.
 
 ## II. Aufhebung bisherigen Rechts
 
@@ -622,12 +624,12 @@ Der Tarif der Tabakzölle ist in Kapitel 24 des Generaltarifs im Anhang des Zoll
 
 Mit dem Inkrafttreten dieses Gesetzes sind aufgehoben:
 
-- a. der vierte Abschnitt des zweiten Teils und der Anhang «Tarif der Tabakzölle» des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946[^110];
-- b. Ziffer IV Buchstabe *b* des Bundesgesetzes vom 19. Dezember 1963[^111] betreffend Änderung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung.
+- a. der vierte Abschnitt des zweiten Teils und der Anhang «Tarif der Tabakzölle» des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946[^112];
+- b. Ziffer IV Buchstabe *b* des Bundesgesetzes vom 19. Dezember 1963[^113] betreffend Änderung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung.
 
-## III. ...
+## III. …
 
-###### Art. 47[^112]
+###### Art. 47[^114]
 
 ## IV. Inkrafttreten und Vollzug
 
@@ -635,9 +637,9 @@ Mit dem Inkrafttreten dieses Gesetzes sind aufgehoben:
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens. Er erlässt die erforderlichen Ausführungsbestimmungen.
 
-Datum des Inkrafttretens: 1. Januar 1970[^113]
+Datum des Inkrafttretens: 1. Januar 1970[^115]
 
-# Übergangsbestimmungen zur Änderung vom <br>14. November 2012[^114]
+# Übergangsbestimmungen zur Änderung vom <br>14. November 2012[^116]
 
 <sup>1</sup> Zigaretten und Feinschnitttabake, die vom 1. Dezember 2012 bis zum 31. März 2013 für das Inland versteuert werden, werden wie folgt besteuert:
 
@@ -751,68 +753,70 @@ Anhang V
 [^47]: Eingefügt durch Ziff. I 5 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2022 (AS 2021 654; BBl 2020 6985).
 [^48]: SR 631.0
 [^49]: Fassung gemäss Anhang Ziff. 8 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
-[^50]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
-[^51]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
-[^52]: Fassung gemäss Anhang Ziff. 8 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
+[^50]: SR 235.1
+[^51]: Eingefügt durch Anhang 1 Ziff. II 50 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^52]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
 [^53]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
-[^54]: SR 631.0
-[^55]: Fassung des ersten und zweiten Satzes gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
-[^56]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
-[^57]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
+[^54]: Fassung gemäss Anhang Ziff. 8 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
+[^55]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
+[^56]: SR 631.0
+[^57]: Fassung des ersten und zweiten Satzes gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
 [^58]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
-[^59]: Fassung gemäss Ziff. I 3 des BG vom 17. Dez. 2010 über den Einkauf von Waren in Zollfreiläden auf Flughäfen, in Kraft seit 1. Juni 2011 (AS 2011 1743; BBl 2010 2169).
-[^60]: SR 631.0
-[^61]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
-[^62]: Siehe heute: die Tabaksteuerverordnung vom 14. Okt. 2009 (SR 641.311).
+[^59]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
+[^60]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
+[^61]: Fassung gemäss Ziff. I 3 des BG vom 17. Dez. 2010 über den Einkauf von Waren in Zollfreiläden auf Flughäfen, in Kraft seit 1. Juni 2011 (AS 2011 1743; BBl 2010 2169).
+[^62]: SR 631.0
 [^63]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
-[^64]: SR 631.0
-[^65]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
-[^66]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
+[^64]: Siehe heute: die Tabaksteuerverordnung vom 14. Okt. 2009 (SR 641.311).
+[^65]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
+[^66]: SR 631.0
 [^67]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
-[^68]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
+[^68]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
 [^69]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
 [^70]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
 [^71]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
-[^72]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
-[^73]: Fassung gemäss Ziff. I 31 des BG vom 9. Okt. 1992 über den Abbau von Finanzhilfen und Abgeltungen, in Kraft seit 1. Jan. 1993 (AS 1993 325).
+[^72]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
+[^73]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
 [^74]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
-[^75]: Siehe heute: die Tabaksteuerverordnung vom 14. Okt. 2009 (SR 641.311).
+[^75]: Fassung gemäss Ziff. I 31 des BG vom 9. Okt. 1992 über den Abbau von Finanzhilfen und Abgeltungen, in Kraft seit 1. Jan. 1993 (AS 1993 325).
 [^76]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
-[^77]: Eingefügt durch Ziff. I des BG vom 21. März 2003 (AS 2003 2460; BBl 2002 2723). Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
-[^78]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. März 1996 (AS 1996 585; BBl 1995 I 89).
-[^79]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
-[^80]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
-[^81]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
-[^82]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
+[^77]: Siehe heute: die Tabaksteuerverordnung vom 14. Okt. 2009 (SR 641.311).
+[^78]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
+[^79]: Eingefügt durch Ziff. I des BG vom 21. März 2003 (AS 2003 2460; BBl 2002 2723). Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
+[^80]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. März 1996 (AS 1996 585; BBl 1995 I 89).
+[^81]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
+[^82]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
 [^83]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
-[^84]: Fassung gemäss Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4041; BBl 2016 5153).
-[^85]: SR 631.0
-[^86]: Aufgehoben durch Anhang Ziff. 53 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^87]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
-[^88]: Aufgehoben durch Ziff. I des BG vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
+[^84]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
+[^85]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
+[^86]: Fassung gemäss Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4041; BBl 2016 5153).
+[^87]: SR 631.0
+[^88]: Aufgehoben durch Anhang Ziff. 53 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^89]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
-[^90]: SR 313.0
+[^90]: Aufgehoben durch Ziff. I des BG vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
 [^91]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
 [^92]: SR 313.0
-[^93]: Eingefügt durch Ziff. I 5 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2022 (AS 2021 654; BBl 2020 6985).
-[^94]: SR 311.0
-[^95]: Fassung gemäss Ziff. 9 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
-[^96]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
-[^97]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
+[^93]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
+[^94]: SR 313.0
+[^95]: Eingefügt durch Ziff. I 5 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2022 (AS 2021 654; BBl 2020 6985).
+[^96]: SR 311.0
+[^97]: Fassung gemäss Ziff. 9 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
 [^98]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
-[^99]: SR 313.0
-[^100]: Aufgehoben durch Ziff. 9 des Anhangs zum VStrR, mit Wirkung seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
-[^101]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
-[^102]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
-[^103]: SR 313.0
-[^104]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
+[^99]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
+[^100]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
+[^101]: SR 313.0
+[^102]: Aufgehoben durch Ziff. 9 des Anhangs zum VStrR, mit Wirkung seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+[^103]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
+[^104]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
 [^105]: SR 313.0
-[^106]: Eingefügt durch Ziff. I der V vom 24. März 1995, in Kraft seit 1. März 1996 (AS 1996 585; BBl 1995 I 89).
-[^107]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
-[^108]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
-[^109]: SR 632.10; der Generaltarif und seine Änd. werden nach Art. 5 Abs. 1 des Publikationsge-setzes vom 18. Juni 2004 (SR 170.512) in der Amtlichen Sammlung nicht veröffentlicht. Der Text kann bei der Oberzolldirektion, 3003 Bern, eingesehen werden. Ausserdem wer-den diese Änd. in den Generaltarif aufgenommen, der im Internet unter ww.ezv.admin.ch publiziert wird.
-[^110]: SR 831.10
-[^111]: AS 1964 285
-[^112]: Aufgehoben durch Anhang Ziff. 8 des Zollgesetzes vom 18. März 2005, mit Wirkung seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
-[^113]: BRB vom 7. Aug. 1969
-[^114]: AS 2012 6085
+[^106]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
+[^107]: SR 313.0
+[^108]: Eingefügt durch Ziff. I der V vom 24. März 1995, in Kraft seit 1. März 1996 (AS 1996 585; BBl 1995 I 89).
+[^109]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
+[^110]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
+[^111]: SR 632.10; der Generaltarif und seine Änd. werden nach Art. 5 Abs. 1 des Publikationsge-setzes vom 18. Juni 2004 (SR 170.512) in der Amtlichen Sammlung nicht veröffentlicht. Der Text kann bei der Oberzolldirektion, 3003 Bern, eingesehen werden. Ausserdem wer-den diese Änd. in den Generaltarif aufgenommen, der im Internet unter ww.ezv.admin.ch publiziert wird.
+[^112]: SR 831.10
+[^113]: AS 1964 285
+[^114]: Aufgehoben durch Anhang Ziff. 8 des Zollgesetzes vom 18. März 2005, mit Wirkung seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
+[^115]: BRB vom 7. Aug. 1969
+[^116]: AS 2012 6085
