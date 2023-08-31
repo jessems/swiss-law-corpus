@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/404"
 title: "Lescha federala dals 20 da zercladur 2014 davart l'acquist e la perdita dal dretg da burgais svizzer (Lescha davart il dretg da burgais, LDB)"
 short: "LDB"
 lang: "rm"
-version: "2019-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/404/20190709/rm/xml/fedlex-data-admin-ch-eli-cc-2016-404-20190709-rm-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/404/20230901/rm/xml/fedlex-data-admin-ch-eli-cc-2016-404-20230901-rm-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart il dretg da burgais svizzer
 
 (Lescha davart il dretg da burgais, LDB)
 
-dals 20 da zercladur 2014 (versiun dals 9 da fanadur 2019)
+dals 20 da zercladur 2014 (versiun dal 1. da settember 2023)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -437,9 +437,9 @@ Cun il consentiment da l’autoritad dal chantun d’origin po il SEM retrair il
 
 # 4. titel Elavuraziun da datas persunalas ed agid uffizial
 
-###### Art. 44 Elavuraziun da datas
+###### Art. 44[^6] Elavuraziun da datas
 
-Per ademplir sias incumbensas tenor questa lescha po il SEM elavurar datas persunalas, inclusiv ils profils da persunalitad e las datas spezialmain sensiblas davart las opiniuns religiusas, davart las activitads politicas, davart la sanadad, davart mesiras da l’agid social e davart persecuziuns e sancziuns administrativas u penalas. Per quest intent maina el in sistem d’infurmaziun electronic sin basa da la Lescha federala dals 20 da zercladur 2003[^6] davart il sistem d’infurmaziun per il sectur da las persunas estras e da l’asil.
+Per ademplir sias incumbensas tenor questa lescha po il SEM elavurar datas persunalas, inclusiv las datas che permettan da giuditgar las premissas da qualificaziun dal petent sco er las datas spezialmain sensiblas davart las opiniuns religiusas, davart las activitads politicas, davart la sanadad, davart mesiras da l’agid social e davart persecuziuns e sancziuns administrativas u penalas. Per quest intent maina el in sistem d’infurmaziun electronic sin basa da la Lescha federala dals 20 da zercladur 2003[^7] davart il sistem d’infurmaziun per il sectur da las persunas estras e da l’asil.
 
 ###### Art. 45 Agid uffizial
 
@@ -499,9 +499,9 @@ L’aboliziun e la midada d’auters decrets vegnan regladas en l’agiunta.
 
 <sup>5</sup> Las premissas da l’artitgel 20 valan tenor il senn.
 
-###### Art. 51a[^7] Disposiziun transitorica da la midada dals 30 da settember 2016
+###### Art. 51a[^8] Disposiziun transitorica da la midada dals 30 da settember 2016
 
-Persunas estras da la terza generaziun, che han cuntanschì il 26. onn da vegliadetgna, ma betg anc cumplenì il 35. onn da vegliadetgna e che adempleschan las premissas da l’artitgel 24*a* alinea 1 il mument da l’entrada en vigur da la midada dals 30 da settember 2016 da questa lescha, pon far ina dumonda per ina natiralisaziun facilitada entaifer 5 onns suenter l’entrada en vigur.[^8]
+Persunas estras da la terza generaziun, che han cuntanschì il 26. onn da vegliadetgna, ma betg anc cumplenì il 35. onn da vegliadetgna e che adempleschan las premissas da l’artitgel 24*a* alinea 1 il mument da l’entrada en vigur da la midada dals 30 da settember 2016 da questa lescha, pon far ina dumonda per ina natiralisaziun facilitada entaifer 5 onns suenter l’entrada en vigur.[^9]
 
 ## 3. chapitel Referendum ed entrada en vigur
 
@@ -511,7 +511,7 @@ Persunas estras da la terza generaziun, che han cuntanschì il 26. onn da veglia
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Entrada en vigur: 1. da schaner 2018[^9]
+Entrada en vigur: 1. da schaner 2018[^10]
 
 Agiunta
 
@@ -521,22 +521,23 @@ Agiunta
 
 I
 
-La Lescha dals 29 da settember 1952[^10] davart il dretg da burgais vegn abolida.
+La Lescha dals 29 da settember 1952[^11] davart il dretg da burgais vegn abolida.
 
 II
 
 Las leschas federalas qua sutvart vegnan midadas sco suonda:
 
-...[^11]
+...[^12]
 
 [^1]: SR 101
 [^2]: BBl 2011 2825
 [^3]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; SR 171.10).
 [^4]: Integrà tras la cifra I da la LF dals 30 da sett. 2016 (natiralisaziun facilitada da persunas estras da la terza generaziun), en vigur dapi ils 15 da favr. 2018 (AS 2018 531; BBl 2015 769 1327).
 [^5]: SR 210
-[^6]: SR 142.51
-[^7]: Integrà tras la cifra I da la LF dals 30 da sett. 2016 (natiralisaziun facilitada da persunas estras da la terza generaziun), en vigur dapi ils 15 da favr. 2018 (AS 2018 531; BBl 2015 769 1327).
-[^8]: Rectificaziun da la Cumissiun da redacziun da l’AF dals 21 da zer. 2019, publitgada ils 9 da fan. 2019, concerna mo il text franzos e talian (AS 2019 2103).
-[^9]: COCF dals 17 da zer. 2016.
-[^10]: [AS 1952 1087, 1972 2819 cifra II 2, 1977 237 cifra II 2, 1985 420, 1991 1034, 2000 1891 cifra IV 1, 2003 187 agiunta cifra II 1, 2005 5233 5685 agiunta cifra 1, 2006 2197 agiunta cifra 2, 2008 3437 cifra II 2 5911, 2011 347 725 agiunta cifra 1, 2012 2569 cifra II 1]
-[^11]: Las midadas pon vegnir consultadas en la AS 2016 2561.
+[^6]: Versiun tenor la cifra II 3 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^7]: SR 142.51
+[^8]: Integrà tras la cifra I da la LF dals 30 da sett. 2016 (natiralisaziun facilitada da persunas estras da la terza generaziun), en vigur dapi ils 15 da favr. 2018 (AS 2018 531; BBl 2015 769 1327).
+[^9]: Rectificaziun da la Cumissiun da redacziun da l’AF dals 21 da zer. 2019, publitgada ils 9 da fan. 2019, concerna mo il text franzos e talian (AS 2019 2103).
+[^10]: COCF dals 17 da zer. 2016.
+[^11]: [AS 1952 1087; 1972 2819 cifra II 2; 1977 237 cifra II 2; 1985 420; 1991 1034; 2000 1891 cifra IV 1; 2003 187 agiunta cifra II 1; 2005 5233, 5685 agiunta cifra 1; 2006 2197 agiunta cifra 2; 2008 3437 cifra II 2, 5911; 2011 347, 725 agiunta cifra 1; 2012 2569 cifra II 1]
+[^12]: Las midadas pon vegnir consultadas en la AS 2016 2561.
