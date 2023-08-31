@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187"
 title: "Telecommunications Act of 30 April 1997 (TCA)"
 short: "TCA"
 lang: "en"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187/20210701/en/xml/fedlex-data-admin-ch-eli-cc-1997-2187_2187_2187-20210701-en-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187/20230901/en/xml/fedlex-data-admin-ch-eli-cc-1997-2187_2187_2187-20230901-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Telecommunications Act
 
 (TCA)
 
-of 30 April 1997 (Status as of 1 July 2021)
+of 30 April 1997 (Status as of 1 September 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -236,21 +236,21 @@ They may transmit information by different methods if this is required in order 
 
 <sup>3</sup> Only in the case of overriding public or private interest may it provide information on ongoing administrative or criminal prosecutions, publish that information or make it accessible online.
 
-###### Art. 13a[^43] Processing of data
+###### Art. 13a[^43] Data processing
 
-<sup>1</sup> ComCom and OFCOM may process personal data, including data concerning administrative or criminal prosecutions and penalties and personality profiles, provided that this is indispensable for the fulfilment of the tasks imposed on them by the telecommunications legislation. They may use an information system for this purpose.
+<sup>1</sup> The Commission and the Federal Office may process personal data, including data concerning administrative or criminal prosecutions and sanctions, provided that this is indispensable for the fulfilment of their tasks under the telecommunications legislation.[^44] They may use an information system for this purpose.
 
 <sup>2</sup> They shall take the technical and organisational measures necessary for data protection and security during processing, and in particular during transmission.
 
 <sup>3</sup> The Federal Council may issue complementary provisions, namely concerning the organisation and operation of the information system, the categories of the data to be processed, access and processing authorisations, the term of conservation as well as the archiving and destruction of data.
 
-###### Art. 13b[^44] Administrative assistance
+###### Art. 13b[^45] Administrative assistance
 
-<sup>1</sup> ComCom and OFCOM shall provide to other Swiss authorities data which these authorities need in order to fulfil their legal duties. This data also includes sensitive data and personality profiles obtained in administrative or administrative criminal procedures. The data shall be made accessible individually, in lists or on electronic media.
+<sup>1</sup> ComCom and OFCOM shall provide to other Swiss authorities data which these authorities need in order to fulfil their legal duties. This data also includes sensitive data obtained in administrative or administrative criminal proceedings.[^46] The data shall be made accessible individually, in lists or on electronic media.
 
 <sup>2</sup>
 
-Subject to international agreements to the contrary, ComCom and OFCOM may only transfer data to foreign surveillance authorities in the telecommunications sector, including sensitive personal data and personality profiles obtained in administrative or administrative criminal procedures, if these authorities:
+Subject to international agreements to the contrary, the Commission and the Federal Office may only transfer data to foreign surveillance authorities in the telecommunications sector, including sensitive personal data obtained in administrative or administrative criminal proceedings, if these authorities:[^47]
 
 - a. use such data exclusively to conduct surveillance of telecommunications service providers or for purposes of market surveillance;
 - b. are bound by official or professional secrecy; and
@@ -258,17 +258,17 @@ Subject to international agreements to the contrary, ComCom and OFCOM may only t
 
 <sup>3</sup> ComCom and OFCOM shall not forward data to foreign prosecuting authorities if legal assistance is excluded in criminal matters. ComCom or OFCOM shall decide in agreement with the Federal Office of Justice.
 
-<sup>4</sup> Swiss authorities shall forward to ComCom and OFCOM without charge such data as may be important for the enforcement of telecommunications legislation, including sensitive personal data and personality profiles. The data shall be made accessible individually, in lists or on electronic media.
+<sup>4</sup> Swiss authorities shall forward to the Commission and the Federal Office without charge such data as may be important for the enforcement of telecommunications legislation, including sensitive personal data.[^48] The data shall be made accessible individually, in lists or on electronic media.
 
-## Section 2 Universal Service Licence[^45]
+## Section 2 Universal Service Licence[^49]
 
-###### Art. 14[^46] The licence
+###### Art. 14[^50] The licence
 
 <sup>1</sup> ComCom shall ensure that the universal service is guaranteed for all sections of the population in all parts of the country. To this end, it shall periodically grant one or more universal service licences.
 
 <sup>2</sup> The licence shall be tied to the condition that all or specific services of the universal service (Art. 16) are provided to all sectors of the population within the area covered by the licence.
 
-<sup>3</sup> An invitation to tender shall be issued for the granting of the licence. The procedure shall be conducted in accordance with the principles of objectivity, non-discrimination and transparency. The Federal Council regulates the details. The law on public procurement does not apply.[^47]
+<sup>3</sup> An invitation to tender shall be issued for the granting of the licence. The procedure shall be conducted in accordance with the principles of objectivity, non-discrimination and transparency. The Federal Council regulates the details. The law on public procurement does not apply.[^51]
 
 <sup>4</sup> If it is clear in advance that the invitation to tender cannot proceed under conditions of competition, or if it does not produce any suitable candidates, ComCom may appoint one or more providers of telecommunications services to guarantee the universal service.
 
@@ -279,21 +279,21 @@ Subject to international agreements to the contrary, ComCom and OFCOM may only t
 Any person wishing to obtain a universal service licence must:
 
 - a. have the necessary technical capacities;
-- b.[^48] furnish convincing proof that the service can be offered, particularly with regard to finance, and the service operated for the entire duration of the licence, and state what financial compensation, in accordance with Article 19, will be required;
+- b.[^52] furnish convincing proof that the service can be offered, particularly with regard to finance, and the service operated for the entire duration of the licence, and state what financial compensation, in accordance with Article 19, will be required;
 - c. undertake to comply with the applicable legislation, in particular this Act and its implementing provisions, and the licence conditions;
-- d.[^49] undertake to comply with employment legislation and to guarantee the working conditions that are customary in the sector.
+- d.[^53] undertake to comply with employment legislation and to guarantee the working conditions that are customary in the sector.
 
-###### Art. 16 Scope of the universal service[^50]
+###### Art. 16 Scope of the universal service[^54]
 
 <sup>1</sup>
 
-The universal service licensee shall provide one or more of the following services to meet demand in the area covered by the licence, in accordance with the state of the art:[^51]
+The universal service licensee shall provide one or more of the following services to meet demand in the area covered by the licence, in accordance with the state of the art:[^55]
 
-- a.[^52] a public telephone service, i.e. transmission of speech in real time by means of telecommunications techniques, including transmission of data employing transfer rates compatible with the channels for transmitting speech, as well as the connection and additional services;
+- a.[^56] a public telephone service, i.e. transmission of speech in real time by means of telecommunications techniques, including transmission of data employing transfer rates compatible with the channels for transmitting speech, as well as the connection and additional services;
 - b. access to emergency call services;
 - c. public pay telephones in sufficient numbers;
-- d.[^53] access to the Swiss directories of subscribers to the public telephone service; the Federal Council may require a universal service licensee to maintain a directory of all customers of services of the universal service (general directory);
-- e.[^54] …[^55]
+- d.[^57] access to the Swiss directories of subscribers to the public telephone service; the Federal Council may require a universal service licensee to maintain a directory of all customers of services of the universal service (general directory);
+- e.[^58] …[^59]
 
 <sup>1bis</sup>
 
@@ -301,9 +301,9 @@ Services of the universal service must be ensured in such a way that persons wit
 
 - a. public call boxes meet the requirements of the sensory impaired and those with reduced mobility;
 - b. a relay service is provided for the hearing impaired;
-- c. a directory enquiry and operator service is provided for the visually impaired.[^56]
+- c. a directory enquiry and operator service is provided for the visually impaired.[^60]
 
-<sup>2</sup> The Federal Council shall fix the detailed rules for implementation. It may lay down special provisions for connections outside built-up areas. It may delegate its powers in this regard to the Federal Department of the Environment, Transport, Energy and Communications (DETEC).[^57]
+<sup>2</sup> The Federal Council shall fix the detailed rules for implementation. It may lay down special provisions for connections outside built-up areas. It may delegate its powers in this regard to the Federal Department of the Environment, Transport, Energy and Communications (DETEC).[^61]
 
 <sup>3</sup> The Federal Council shall periodically adapt the content of the universal service in accordance with the state of the art and social and economic requirements.
 
@@ -313,9 +313,9 @@ Services of the universal service must be ensured in such a way that persons wit
 
 <sup>2</sup> The Federal Council shall endeavour to ensure that charges do not depend on distance. It shall periodically fix upper limits for the prices of the services of the universal service. These upper limits shall apply uniformly over the whole area and shall be determined by the development of the market.
 
-###### Art. 18[^58]
+###### Art. 18[^62]
 
-###### Art. 19[^59] Financial compensation
+###### Art. 19[^63] Financial compensation
 
 <sup>1</sup> If it is clear before the granting of the licence that, even with efficient management, it will not be possible to cover the costs of provision of the universal service in a given area, the licensee shall be entitled to financial compensation.
 
@@ -323,19 +323,19 @@ Services of the universal service must be ensured in such a way that persons wit
 
 <sup>3</sup> The Federal Council regulates the details.
 
-###### Art. 19a[^60] Transfer and amendment of the licence
+###### Art. 19a[^64] Transfer and amendment of the licence
 
 <sup>1</sup> The licence may only be wholly or partly transferred to a third party with ComCom’s approval.
 
 <sup>2</sup> Article 24*e* applies to the amendment of the licence.
 
-###### Art. 19b[^61] Publication by OFCOM
+###### Art. 19b[^65] Publication by OFCOM
 
 Unless there is some overriding public or private interest not to do so, OFCOM shall publish the name and address of the licensee, the subject of the licence and the rights and obligations deriving from the licence.
 
-## Section 3 Obligations deriving from the Provision of Specific Services[^62]
+## Section 3 Obligations deriving from the Provision of Specific Services[^66]
 
-###### Art. 20[^63] Emergency call service
+###### Art. 20[^67] Emergency call service
 
 <sup>1</sup> The telephone service providers must offer a service that enables users to contact the appropriate emergency call centre in the event of danger to life and limb, health or property (emergency call service).
 
@@ -343,7 +343,7 @@ Unless there is some overriding public or private interest not to do so, OFCOM s
 
 <sup>3</sup> The Federal Council may extend the obligation provide the emergency service to other telecommunications services that are publicly accessible and widely used.
 
-###### Art. 21[^64] Collecting and providing directory data
+###### Art. 21[^68] Collecting and providing directory data
 
 <sup>1</sup>
 
@@ -363,19 +363,19 @@ The telephone service providers shall collect and update the directory data of t
 
 <sup>6</sup> The Federal Council may extend the application of the provisions of this Article to other telecommunications services that are publicly accessible and widely used.
 
-###### Art. 21a[^65] Interoperability
+###### Art. 21a[^69] Interoperability
 
-<sup>1</sup> Telephone service providers must ensure that all users can communicate with each other (interoperability).[^66]
+<sup>1</sup> Telephone service providers must ensure that all users can communicate with each other (interoperability).[^70]
 
-<sup>2</sup> The Federal Council may extend the obligation under paragraph 1 to other telecommunications services that are publicly accessible and widely used.[^67] It may prescribe interfaces for access to the service in accordance with international standards. OFCOM shall issue the required technical and administrative regulations.
+<sup>2</sup> The Federal Council may extend the obligation under paragraph 1 to other telecommunications services that are publicly accessible and widely used.[^71] It may prescribe interfaces for access to the service in accordance with international standards. OFCOM shall issue the required technical and administrative regulations.
 
-<sup>3</sup> Providers required to guarantee interoperability must also offer interconnection even if they are not dominant in the market. Articles 11*a* paragraphs 1 and 3 and 11*b* apply by analogy to disputes regarding the conditions for interconnection.[^68] The Federal Council may impose further obligations on providers who are obliged to provide interoperability.
+<sup>3</sup> Providers required to guarantee interoperability must also offer interconnection even if they are not dominant in the market. Articles 11*a* paragraphs 1 and 3 and 11*b* apply by analogy to disputes regarding the conditions for interconnection.[^72] The Federal Council may impose further obligations on providers who are obliged to provide interoperability.
 
-###### Art. 21b[^69]
+###### Art. 21b[^73]
 
 # Chapter 3 Radiocommunications
 
-###### Art. 22[^70] Use of the radiocommunications frequency spectrum
+###### Art. 22[^74] Use of the radiocommunications frequency spectrum
 
 <sup>1</sup> The radiocommunications frequency spectrum may be freely used subject to compliance with the regulations on use.
 
@@ -400,7 +400,7 @@ It shall impose restrictions under paragraph 2 solely:
 
 <sup>5</sup> It shall specify the regulations on use and the requirements for granting proficiency certificates.
 
-###### Art. 22a[^71] Radio communications licences for the provision of telecommunications services
+###### Art. 22a[^75] Radio communications licences for the provision of telecommunications services
 
 <sup>1</sup> ComCom shall issue the licences for using the radiocommunications frequency spectrum required to provide telecommunications services.
 
@@ -416,16 +416,16 @@ It shall impose restrictions under paragraph 2 solely:
 
 Any person wishing to obtain a radiocommunications licence must:
 
-- a.[^72] have the necessary technical capacities and, insofar as required for using the relevant frequencies (Art. 22 para. 2 let. c), hold the relevant proficiency certificate;
-- b.[^73] undertake to comply with the applicable legislation, in particular this Act, the RTVA[^74], their implementing provisions, and the licence conditions.
+- a.[^76] have the necessary technical capacities and, insofar as required for using the relevant frequencies (Art. 22 para. 2 let. c), hold the relevant proficiency certificate;
+- b.[^77] undertake to comply with the applicable legislation, in particular this Act, the RTVA[^78], their implementing provisions, and the licence conditions.
 
 <sup>2</sup> Subject to any international obligations to the contrary, the licensing authority may refuse to grant a licence to undertakings incorporated under foreign law unless reciprocal rights are granted.
 
 <sup>3</sup> A licence shall be granted only if, having regard to the national frequency allocation plan, enough frequencies are available.
 
-<sup>4</sup> The granting of a radiocommunications licence must not eliminate or constitute a serious obstacle to effective competition unless an exception can be justified on grounds of economic efficiency. Where the issue of the elimination or serious restriction of effective competition must be assessed, the licensing authority shall consult the Competition Commission.[^75]
+<sup>4</sup> The granting of a radiocommunications licence must not eliminate or constitute a serious obstacle to effective competition unless an exception can be justified on grounds of economic efficiency. Where the issue of the elimination or serious restriction of effective competition must be assessed, the licensing authority shall consult the Competition Commission.[^79]
 
-###### Art. 24[^76] Procedure for granting the licence
+###### Art. 24[^80] Procedure for granting the licence
 
 <sup>1</sup> The Federal Council shall regulate the procedure for granting radio communications licences. It shall be conducted in accordance with the principles of objectivity, non-discrimination and transparency. All information provided by applicants shall be treated as confidential.
 
@@ -433,7 +433,7 @@ Any person wishing to obtain a radiocommunications licence must:
 
 <sup>3</sup>
 
-For the first-instance procedure concerning the public tendering process and for the appeals procedure, in particular with regard to evaluation of the submissions and in order to guarantee commercial secrecy, the Federal Council may deviate from the following provisions of the Federal Act of 20 December 1968[^77] on Administrative Procedure (APA):
+For the first-instance procedure concerning the public tendering process and for the appeals procedure, in particular with regard to evaluation of the submissions and in order to guarantee commercial secrecy, the Federal Council may deviate from the following provisions of the Federal Act of 20 December 1968[^81] on Administrative Procedure (APA):
 
 - a. determination of the circumstances (Art. 12 APA);
 - b. co-operation of the parties (Art. 13 APA);
@@ -443,17 +443,17 @@ For the first-instance procedure concerning the public tendering process and for
 
 <sup>4</sup> In the procedure concerning the public tendering process, interim decisions are not in themselves contestable by means of appeal.
 
-###### Art. 24a[^78]
+###### Art. 24a[^82]
 
-###### Art. 24b[^79] Special licensing regulations
+###### Art. 24b[^83] Special licensing regulations
 
 If no licensing regulations exist for specific circumstances requiring a licence, the licensing authority shall define these on a case-by-case basis.
 
-###### Art. 24c[^80] Term of the licence
+###### Art. 24c[^84] Term of the licence
 
 The licence is granted for a specific period of time. The licensing authority shall determine the term according to the type and importance of the licence.
 
-###### Art. 24d[^81] Transfer of licences and cooperation between licensees
+###### Art. 24d[^85] Transfer of licences and cooperation between licensees
 
 <sup>1</sup> Licences are wholly or partly transferable.
 
@@ -470,15 +470,15 @@ Transfers are only permitted with prior consent of the licensing authority. Cons
 
 <sup>5</sup> Where holders of licences granted by ComCom make joint use of components of radio communications networks, they must give advance notice of this to ComCom. The joint use of frequencies requires consent under paragraph 2.
 
-###### Art. 24e[^82] Amendment and revocation of the licence
+###### Art. 24e[^86] Amendment and revocation of the licence
 
 <sup>1</sup> The licensing authority may amend or revoke the licence due to changes in actual or legal conditions if the amendment or revocation is necessary to guarantee important public interests.
 
 <sup>2</sup> The licensee shall be appropriately compensated if the transferred rights are revoked or substantially reduced.
 
-###### Art. 24f[^83] Provision of information by OFCOM
+###### Art. 24f[^87] Provision of information by OFCOM
 
-<sup>1</sup> Provided there are no overriding public or private interests, OFCOM shall provide the name and address of the licensee, and information on the subject of the licence, the rights and obligations attached to the licence, the frequency assignments and the transmitter locations.[^84]
+<sup>1</sup> Provided there are no overriding public or private interests, OFCOM shall provide the name and address of the licensee, and information on the subject of the licence, the rights and obligations attached to the licence, the frequency assignments and the transmitter locations.[^88]
 
 <sup>2</sup> It may publish this information and make it accessible online if there is a public interest.
 
@@ -486,11 +486,11 @@ Transfers are only permitted with prior consent of the licensing authority. Cons
 
 <sup>1</sup> OFCOM shall manage the frequency spectrum and the Swiss utilisation rights and orbital positions of satellites in accordance with the relevant international agreements. It shall take appropriate measures to ensure that these resources are used efficiently and without interference and to provide equitable access to them on the basis of the national frequency allocation plan.
 
-<sup>1bis</sup> It shall issue the national frequency allocation plan. In doing so, it shall take appropriate account of the frequency requirements for armed forces and civil protection operations; it shall work with the responsible armed forces office.[^85]
+<sup>1bis</sup> It shall issue the national frequency allocation plan. In doing so, it shall take appropriate account of the frequency requirements for armed forces and civil protection operations; it shall work with the responsible armed forces office.[^89]
 
-<sup>2</sup> The national frequency allocation plan is subject to approval by the Federal Council.[^86]
+<sup>2</sup> The national frequency allocation plan is subject to approval by the Federal Council.[^90]
 
-<sup>3</sup> In the event of a mobilisation of troops, the Federal Council may allocate the armed forces additional free or already licensed frequencies for the duration of operations.[^87]
+<sup>3</sup> In the event of a mobilisation of troops, the Federal Council may allocate the armed forces additional free or already licensed frequencies for the duration of operations.[^91]
 
 ###### Art. 26 Technical monitoring
 
@@ -504,13 +504,13 @@ Transfers are only permitted with prior consent of the licensing authority. Cons
 
 <sup>5</sup> If there is reason to suspect that an offence has been committed that is punishable under this Act, any recordings that may constitute evidence shall be passed to the competent authority. Any other recording must be destroyed immediately.
 
-###### Art. 27[^88] Processing of data and administrative assistance
+###### Art. 27[^92] Processing of data and administrative assistance
 
 Articles 13*a* and 13*b* concerning processing of data and administrative assistance shall apply.
 
 # Chapter 4 Addressing Resources
 
-###### Art. 28[^89] Management of addressing resources
+###### Art. 28[^93] Management of addressing resources
 
 <sup>1</sup> OFCOM shall manage the addressing resources that must be managed at national level. It shall ensure that sufficient addressing resources are available; in doing so it shall take account of technical developments and international harmonisation.
 
@@ -532,7 +532,7 @@ The Federal Council shall issue regulations on the management of addressing reso
 - d. sub-allocation;
 - e. number portability.
 
-###### Art. 28a[^90] Delegation of the management of addressing resources to third parties
+###### Art. 28a[^94] Delegation of the management of addressing resources to third parties
 
 <sup>1</sup> OFCOM may in special cases delegate the management of certain addressing resources to third parties.
 
@@ -542,7 +542,7 @@ The Federal Council shall issue regulations on the management of addressing reso
 
 <sup>4</sup> Article 24 applies by analogy to the selection process.
 
-###### Art. 28b[^91] Internet domains
+###### Art. 28b[^95] Internet domains
 
 This Act applies to the following internet domains:
 
@@ -551,13 +551,13 @@ This Act applies to the following internet domains:
 - c. generic domains, if persons resident or with registered office in Switzerland are responsible for their management;
 - d. generic domains which, because of their name, are of particular political, cultural, geographical or religious significance for Switzerland.
 
-###### Art. 28c[^92] Management of internet domains: Responsibility
+###### Art. 28c[^96] Management of internet domains: Responsibility
 
 <sup>1</sup> OFCOM shall manage internet domains if the Confederation is responsible for their management.
 
-<sup>2</sup> It may provide commercial services to third parties provided this is necessary for managing domain names and the requirements of Article 41*a* paragraphs 2 and 3 of the Financial Budget Act of 7 October 2005[^93] are met.
+<sup>2</sup> It may provide commercial services to third parties provided this is necessary for managing domain names and the requirements of Article 41*a* paragraphs 2 and 3 of the Financial Budget Act of 7 October 2005[^97] are met.
 
-###### Art. 28d[^94] Management of internet domains: Principles
+###### Art. 28d[^98] Management of internet domains: Principles
 
 The management of internet domains and their subordinate domain names is governed by the following principles:
 
@@ -565,7 +565,7 @@ The management of internet domains and their subordinate domain names is governe
 - b. The internet domains are managed in a transparent and non-discriminatory manner if they are the responsibility of public corporations.
 - c. The proprietors of and applicants for domain names are protected from the misuse of their personal data.
 
-###### Art. 28e[^95] Management of internet domains: Modalities
+###### Art. 28e[^99] Management of internet domains: Modalities
 
 The Federal Council shall regulate the modalities for managing internet domains and their subordinate domain names; in doing so, it shall take account of the rules applied internationally. It may in particular:
 
@@ -580,44 +580,44 @@ The Federal Council shall regulate the modalities for managing internet domains 
 
 Any holder of addressing resources shall be required to provide the competent authority with the information it needs to manage the addressing resources that have been assigned.
 
-###### Art. 30[^96] Exclusion of compensation
+###### Art. 30[^100] Exclusion of compensation
 
 Modification by the authorities of numbering plans or regulations for the management of addressing resources shall not constitute grounds for any claim for compensation.
 
-###### Art. 30a[^97] Data processing and administrative assistance
+###### Art. 30a[^101] Data processing and administrative assistance
 
 Articles 13*a* and 13*b* on data processing and administrative assistance apply.
 
 # Chapter 5 Telecommunications Installations
 
-###### Art. 31[^98] Import, offering, making available on the market and putting into service[^99]
+###### Art. 31[^102] Import, offering, making available on the market and putting into service[^103]
 
-<sup>1</sup> The Federal Council may adopt technical regulations on the import, offering, making available on the market and putting into service of telecommunications installations, in particular in respect of basic technical requirements with regard to telecommunications, evaluation of conformity, certification of conformity, declaration of conformity, markings, registration and the obligation to provide proof (Art. 3 of the Federal Act of 6 October 1995[^100] on Technical Barriers to Trade).[^101]
+<sup>1</sup> The Federal Council may adopt technical regulations on the import, offering, making available on the market and putting into service of telecommunications installations, in particular in respect of basic technical requirements with regard to telecommunications, evaluation of conformity, certification of conformity, declaration of conformity, markings, registration and the obligation to provide proof (Art. 3 of the Federal Act of 6 October 1995[^104] on Technical Barriers to Trade).[^105]
 
 <sup>2</sup>
 
-If the Federal Council has laid down basic technical requirements with regard to telecommunications within the meaning of paragraph 1, OFCOM shall generally, in order to concretise them:[^102]
+If the Federal Council has laid down basic technical requirements with regard to telecommunications within the meaning of paragraph 1, OFCOM shall generally, in order to concretise them:[^106]
 
 - a. designate technical standards, compliance with which shall be deemed to constitute fulfilment of the basic requirements; or
-- b.[^103] declare technical standards, European Union legal instruments or other rules binding.
+- b.[^107] declare technical standards, European Union legal instruments or other rules binding.
 
 <sup>3</sup> In implementing paragraph 2, OFCOM shall take the relevant international standards into account; any derogations shall require the consent of the State Secretariat for Economic Affairs.
 
-<sup>3bis</sup> OFCOM may draw up and publish technical standards.[^104]
+<sup>3bis</sup> OFCOM may draw up and publish technical standards.[^108]
 
-<sup>4</sup> If the Federal Council has not adopted any basic technical requirements with regard to telecommunications within the meaning of paragraph 1, or if OFCOM has not concretised them in accordance with paragraph 2, the person offering, making available on the market[^105] or putting into service a telecommunications installation must ensure that it complies with the recognised rules of telecommunications engineering. These shall be deemed to include, first and foremost, any internationally harmonised technical standards. In the absence of such standards, the technical specifications of OFCOM or, in the absence of such specifications, the national standards shall apply.
+<sup>4</sup> If the Federal Council has not adopted any basic technical requirements with regard to telecommunications within the meaning of paragraph 1, or if OFCOM has not concretised them in accordance with paragraph 2, the person offering, making available on the market[^109] or putting into service a telecommunications installation must ensure that it complies with the recognised rules of telecommunications engineering. These shall be deemed to include, first and foremost, any internationally harmonised technical standards. In the absence of such standards, the technical specifications of OFCOM or, in the absence of such specifications, the national standards shall apply.
 
 <sup>5</sup> If it is necessary for technical telecommunications security reasons, OFCOM may rule that certain telecommunications installations may be entrusted only to specially qualified persons. It may regulate the detailed rules of such entrusting.
 
 ###### Art. 32 Installation and operation
 
-A telecommunications installation may only be installed and operated if it complied with the regulations in force when it was first made available on the market, installed or put into service and if it has been kept in that state. The Federal Council may define exceptions.[^106]
+A telecommunications installation may only be installed and operated if it complied with the regulations in force when it was first made available on the market, installed or put into service and if it has been kept in that state. The Federal Council may define exceptions.[^110]
 
-###### Art. 32a[^107] Telecommunications installations to guarantee public safety
+###### Art. 32a[^111] Telecommunications installations to guarantee public safety
 
 The Federal Council shall regulate the import, offering, making available on the market, putting into service, installation and operation of telecommunications installations which must be used by authorities in the interest of public safety.
 
-###### Art. 32b[^108] Prohibition of installations and devices that cause interference
+###### Art. 32b[^112] Prohibition of installations and devices that cause interference
 
 <sup>1</sup> It is prohibited to manufacture, import, offer, make available on the market, possess, put into service, install or operate telecommunications installations and other devices that are intended to interfere with or prevent telecommunications or broadcasting.
 
@@ -625,52 +625,54 @@ The Federal Council shall regulate the import, offering, making available on the
 
 ###### Art. 33 Surveillance
 
-<sup>1</sup> In order to check compliance with the regulations on the import, offering, making available on the market, putting into service, installation and operation of telecommunications installations, OFCOM shall have access during normal working hours to the premises where such installations are located.[^109]
+<sup>1</sup> In order to check compliance with the regulations on the import, offering, making available on the market, putting into service, installation and operation of telecommunications installations, OFCOM shall have access during normal working hours to the premises where such installations are located.[^113]
 
 <sup>2</sup> The Federal Council shall regulate the right of access to telecommunications installations that are subject to military secrecy regulations.
 
-<sup>3</sup> If a telecommunications installation fails to comply with the regulations, OFCOM shall take the necessary measures. It may, in particular, restrict or prohibit the installation, operation, import, offering and making available on the market of such an installation, order it to be restored to a state that complies with the regulations or returned, or confiscate it without compensation.[^110]
+<sup>3</sup> If a telecommunications installation fails to comply with the regulations, OFCOM shall take the necessary measures. It may, in particular, restrict or prohibit the installation, operation, import, offering and making available on the market of such an installation, order it to be restored to a state that complies with the regulations or returned, or confiscate it without compensation.[^114]
 
-<sup>4</sup> OFCOM may publish the information on measures under paragraph 3 and make it accessible online if there is a public interest in doing so.[^111]
+<sup>4</sup> OFCOM may publish the information on measures under paragraph 3 and make it accessible online if there is a public interest in doing so.[^115]
 
-<sup>5</sup> It may provide, publish or make accessible online information on ongoing administrative or criminal proceedings only if there is an overriding public or private interest in doing so.[^112]
+<sup>5</sup> It may provide, publish or make accessible online information on ongoing administrative or criminal proceedings only if there is an overriding public or private interest in doing so.[^116]
 
-<sup>6</sup> It may participate in international databases for the exchange of information between market surveillance authorities. It may only record data in such databases if their transmission to foreign authorities would be permitted under Article 13*b*.[^113]
+<sup>6</sup> It may participate in international databases for the exchange of information between market surveillance authorities. It may only record data in such databases if their transmission to foreign authorities would be permitted under Article 13*b*.[^117]
 
 ###### Art. 34 Interference
 
-<sup>1</sup> If a telecommunications installation causes interference to telecommunications or broadcasting, OFCOM may require the operator to modify it at his own expense or to suspend operation of the installation, even if it complies with the regulations on the import, offering, making available on the market, putting into service, installation and operation applicable to it.[^114]
+<sup>1</sup> If a telecommunications installation causes interference to telecommunications or broadcasting, OFCOM may require the operator to modify it at his own expense or to suspend operation of the installation, even if it complies with the regulations on the import, offering, making available on the market, putting into service, installation and operation applicable to it.[^118]
 
-<sup>1bis</sup> If telecommunications installations disrupt or may disrupt the use of frequency spectrums that require increased protection, the Office may restrict or forbid the offering and making available on the market of such installations, even if they comply with the regulations concerning their offering and making available on the market.[^115]
+<sup>1bis</sup> If telecommunications installations disrupt or may disrupt the use of frequency spectrums that require increased protection, the Office may restrict or forbid the offering and making available on the market of such installations, even if they comply with the regulations concerning their offering and making available on the market.[^119]
 
 <sup>1ter</sup>
 
 The Federal Council shall regulate the conditions under which the following authorities may for the following purposes install, put into service or operate a telecommunications installation which causes interference:
 
-- a. the police and the law enforcement authorities, in order to guarantee public safety and security;
-- b. the Federal Intelligence Service, in order to guarantee the protection and security of its employees, information and installations.[^116]
+- a. the police, the prosecution authorities and the authorities responsible for the execution of sentences and measures, in order to guarantee public safety and security and the administration of criminal justice;
+- b. the Federal Intelligence Service, in order to guarantee the protection and security of its employees, information and installations.
+- c. the Armed Forces: to guarantee national defence;
+- d. the competent authorities: to carry out searches for missing persons and for convicted persons.[^120]
 
-<sup>1quater</sup> If lawful interference disproportionately disrupts other public or third-party interests, paragraph 1 applies.[^117]
+<sup>1quater</sup> If lawful interference disproportionately disrupts other public or third-party interests, paragraph 1 applies.[^121]
 
-<sup>2</sup> In order to determine the source of the interference to telecommunications or broadcasting, OFCOM shall grant access to all telecommunications installations.[^118]
+<sup>2</sup> In order to determine the source of the interference to telecommunications or broadcasting, OFCOM shall grant access to all telecommunications installations.[^122]
 
-###### Art. 34a[^119] Processing of data and administrative assistance
+###### Art. 34a[^123] Processing of data and administrative assistance
 
 Articles 13*a* and 13*b* concerning processing of data and administrative assistance shall apply to Articles 31–34.
 
 ###### Art. 35 Use of land
 
-<sup>1</sup> Owners of land in public use (such as roads, footpaths, squares, waterways, lakes and banks and shorelines) are required to allow providers of telecommunications services to use that land to install and operate lines and public pay telephones, provided those installations do not interfere with the public use of the land.[^120]
+<sup>1</sup> Owners of land in public use (such as roads, footpaths, squares, waterways, lakes and banks and shorelines) are required to allow providers of telecommunications services to use that land to install and operate lines and public pay telephones, provided those installations do not interfere with the public use of the land.[^124]
 
-<sup>2</sup> Providers of telecommunications services shall take account of the purpose and the use to which the property in question is put and shall bear the cost of restoring it to its original state.[^121] They shall be required to move their lines if the owner of the property wishes to use it for a purpose that is incompatible with their presence.
+<sup>2</sup> Providers of telecommunications services shall take account of the purpose and the use to which the property in question is put and shall bear the cost of restoring it to its original state.[^125] They shall be required to move their lines if the owner of the property wishes to use it for a purpose that is incompatible with their presence.
 
-<sup>3</sup> The Federal Council shall regulate the details, in particular the providers’ duty of co-ordination and the conditions governing the relocation of lines and public pay telephones.[^122]
+<sup>3</sup> The Federal Council shall regulate the details, in particular the providers’ duty of co-ordination and the conditions governing the relocation of lines and public pay telephones.[^126]
 
 <sup>4</sup> The authorisation procedure shall be simple and rapid. No compensation other than an administrative charge to cover costs may be levied for the use of the land, provided that it does not interfere with its public use.
 
-###### Art. 35a[^123] Other connections
+###### Art. 35a[^127] Other connections
 
-<sup>1</sup> Building owners and must tolerate, insofar as it is reasonable, additional connections to dwellings or business premises other than the connection of their choice, if a telecommunications service provider so requests and pays the costs thereof.[^124]
+<sup>1</sup> Building owners and must tolerate, insofar as it is reasonable, additional connections to dwellings or business premises other than the connection of their choice, if a telecommunications service provider so requests and pays the costs thereof.[^128]
 
 <sup>2</sup> Connection of buildings in accordance with the cantonal development stipulations is reserved.
 
@@ -679,11 +681,11 @@ Articles 13*a* and 13*b* concerning processing of data and administrative assist
 No charge for utilisation shall be levied if:
 
 - a. the tenant directly forgoes use of a new connection;
-- b. the connection contract is cancelled; the telecommunications service provider or the lessor shall allow a reasonable cancellation period.[^125]
+- b. the connection contract is cancelled; the telecommunications service provider or the lessor shall allow a reasonable cancellation period.[^129]
 
-<sup>4</sup> The telecommunications service provider or the lessor may place under seal and verify unused connections. No costs may be charged for sealing and removing seals.[^126]
+<sup>4</sup> The telecommunications service provider or the lessor may place under seal and verify unused connections. No costs may be charged for sealing and removing seals.[^130]
 
-###### Art. 35b[^127] Access to the building entry point and joint use of installations within buildings
+###### Art. 35b[^131] Access to the building entry point and joint use of installations within buildings
 
 <sup>1</sup> Every telecommunications service provider shall have a right of access to the building entry point and of joint use of the installations within the building intended for telecommunications transmission provided this is technically justifiable and there is no other good cause for refusal.
 
@@ -697,23 +699,23 @@ No charge for utilisation shall be levied if:
 
 ###### Art. 36 Right of compulsory purchase and joint use
 
-<sup>1</sup> If the establishment of a telecommunications installation is in the public interest, DETEC[^128] may grant the right of compulsory purchase. The procedure shall be conducted in accordance with the Federal Act of 20 June 1930[^129] on Compulsory Purchase.
+<sup>1</sup> If the establishment of a telecommunications installation is in the public interest, DETEC[^132] may grant the right of compulsory purchase. The procedure shall be conducted in accordance with the Federal Act of 20 June 1930[^133] on Compulsory Purchase.
 
-<sup>2</sup> OFCOM may on application, for reasons of public interest, in particular to take account of technical problems or the planning needs or protection of the countryside, national heritage, the environment, nature or animals, require providers of telecommunications services to accord to a third party, in return for appropriate compensation, the right to make joint use of its telecommunications installations and other installations, such as cable ducts and transmitter locations, if they have sufficient capacity.[^130]
+<sup>2</sup> OFCOM may on application, for reasons of public interest, in particular to take account of technical problems or the planning needs or protection of the countryside, national heritage, the environment, nature or animals, require providers of telecommunications services to accord to a third party, in return for appropriate compensation, the right to make joint use of its telecommunications installations and other installations, such as cable ducts and transmitter locations, if they have sufficient capacity.[^134]
 
-<sup>3</sup> Under the same conditions, OFCOM may require providers of telecommunications services to co-install and joint use of telecommunications installations and other installations, such as cable ducts and transmitter locations.[^131]
+<sup>3</sup> Under the same conditions, OFCOM may require providers of telecommunications services to co-install and joint use of telecommunications installations and other installations, such as cable ducts and transmitter locations.[^135]
 
-###### Art. 36a[^132] Protection of existing lines
+###### Art. 36a[^136] Protection of existing lines
 
 Lines owned by telecommunications service providers that are in existence when the Amendment of 22 March 2019 comes into force and are located in sewers which were constructed for the purpose of spatial planning development may only be removed from the sewers for good cause. Providers of telecommunications services shall, where possible, be offered alternative ducts for their lines.
 
-###### Art. 37[^133] Ownership of lines
+###### Art. 37[^137] Ownership of lines
 
 <sup>1</sup> Lines for the transmission of information by means of telecommunications techniques and cable ducts shall be the property of the providers of telecommunications services who have installed them or acquired them from third parties.
 
 <sup>2</sup> Any owner of land who wilfully or through gross negligence damages a telecommunications service provider’s line or cable duct on his property shall be liable for the damage.
 
-###### Art. 37a[^134] Amateur radio
+###### Art. 37a[^138] Amateur radio
 
 <sup>1</sup> The authorities may provide a simplified licensing procedure for simple wire and rod antennas and for antennas on light masts with a similar appearance to flagpoles.
 
@@ -721,7 +723,7 @@ Lines owned by telecommunications service providers that are in existence when t
 
 # Chapter 6 Fees
 
-###### Art. 38[^135] Fee for financing the universal service
+###### Art. 38[^139] Fee for financing the universal service
 
 <sup>1</sup> OFCOM shall collect from providers of telecommunications services a fee, the revenue from which shall be used exclusively to finance the uncovered costs of the universal service in accordance with Article 16 and the costs for the administration of the financing mechanism.
 
@@ -731,9 +733,9 @@ Lines owned by telecommunications service providers that are in existence when t
 
 <sup>4</sup> It shall regulate the detailed rules for provision of the information which is required for the apportionment and monitoring of the costs listed in paragraph 1.
 
-###### Art. 39[^136] Licence fees for radiocommunications
+###### Art. 39[^140] Licence fees for radiocommunications
 
-<sup>1</sup> The licensing authority shall charge a fee for radiocommunications licences. No fee shall be charged for radiocommunications licences intended for broadcasting licensed radio or television programme services in accordance with the RTVA[^137].[^138]
+<sup>1</sup> The licensing authority shall charge a fee for radiocommunications licences. No fee shall be charged for radiocommunications licences intended for broadcasting licensed radio or television programme services in accordance with the RTVA[^141].[^142]
 
 <sup>2</sup>
 
@@ -744,9 +746,9 @@ The amount of the fees shall be calculated on the basis of:
 - c. the territorial scope; and
 - d. the temporal scope.
 
-<sup>3</sup> If a frequency may also be used to broadcast both licensed radio or television programme services and to transmit other radio and television programme services and information, the latter is subject to a licence fee proportional to usage.[^139]
+<sup>3</sup> If a frequency may also be used to broadcast both licensed radio or television programme services and to transmit other radio and television programme services and information, the latter is subject to a licence fee proportional to usage.[^143]
 
-<sup>3bis</sup> In order to facilitate the introduction of new broadcasting technologies in terms of Article 58 RTVA, or to safeguard the diversity of programming in areas inadequately covered by wireless terrestrial services, the Federal Council may reduce the licence fee for broadcasting radio and television programme services.[^140]
+<sup>3bis</sup> In order to facilitate the introduction of new broadcasting technologies in terms of Article 58 RTVA, or to safeguard the diversity of programming in areas inadequately covered by wireless terrestrial services, the Federal Council may reduce the licence fee for broadcasting radio and television programme services.[^144]
 
 <sup>4</sup> If the radiocommunications licence is granted by auction, the licence fee shall correspond to the amount of the bid, less administrative charges for the invitation to tender and the granting of the licence. The licensing authority may fix a minimum bid.
 
@@ -756,28 +758,28 @@ The Federal Council may waive payment of the radiocommunications licence fee in 
 
 - a. authorities and public law bodies and establishments of the Confederation, cantons and communes, provided that they use the frequency spectrum exclusively for tasks for which they bear sole responsibility;
 - b. public transport undertakings;
-- c.[^141] the institutional beneficiaries of preferential rights, immunities and facilities under Article 2 paragraph 1 letters a, b and d–l of the Host State Act of 22 June 2007[^142];
-- d.[^143] legal entities under private law, provided they perform public tasks on behalf of the Confederation, cantons or communes.
+- c.[^145] the institutional beneficiaries of preferential rights, immunities and facilities under Article 2 paragraph 1 letters a, b and d–l of the Host State Act of 22 June 2007[^146];
+- d.[^147] legal entities under private law, provided they perform public tasks on behalf of the Confederation, cantons or communes.
 
-###### Art. 39a[^144] Funding of accompanying measures
+###### Art. 39a[^148] Funding of accompanying measures
 
 The Federal Council may use part of the proceeds from licence fees under Article 39 for accompanying measures such as research and surveys in connection with radio-based technologies.
 
-###### Art. 40[^145] Administrative charges
+###### Art. 40[^149] Administrative charges
 
 <sup>1</sup>
 
 The competent authority shall make an administrative charge for its decisions and services to cover its expenses, in particular in connection with:
 
-- a.[^146] the surveillance of providers of telecommunications services;
-- b.[^147] the decisions concerning access, provision of directory data, interoperability and the joint use of installations;
+- a.[^150] the surveillance of providers of telecommunications services;
+- b.[^151] the decisions concerning access, provision of directory data, interoperability and the joint use of installations;
 - c. the resolution of disputes between customers and providers of telecommunications services or value-added services;
-- d.[^148] the granting, amendment and cancellation of universal service licences and radiocommunications licences, surveillance thereof and registration for the use of frequencies;
+- d.[^152] the granting, amendment and cancellation of universal service licences and radiocommunications licences, surveillance thereof and registration for the use of frequencies;
 - e. the management and technical monitoring of the frequency spectrum and satellite orbital positions;
 - f. the management, assignment and revocation of addressing resources;
 - g. the registration and surveillance of telecommunications installations.
 
-<sup>1bis</sup> No administrative fees in terms of paragraph 1 letters d and e shall be charged for radiocommunications licences issued to the armed forces, civil defence, the Border Guard, the police, the fire brigade, emergency and rescue services operating exclusively in the public interest and civilian command staffs.[^149]
+<sup>1bis</sup> No administrative fees in terms of paragraph 1 letters d and e shall be charged for radiocommunications licences issued to the armed forces, civil defence, the Border Guard, the police, the fire brigade, emergency and rescue services operating exclusively in the public interest and civilian command staffs.[^153]
 
 <sup>2</sup> If an activity as defined in paragraph 1 concerns telecommunications services or radiocommunications licences which are used in whole or in part for the broadcasting of radio or television programme services, the authority may take account of the limited financial resources of the broadcaster who holds the right of access and who is directly or indirectly affected by the charge.
 
@@ -785,7 +787,7 @@ The competent authority shall make an administrative charge for its decisions an
 
 <sup>4</sup> DETEC may set upper price limits, in particular if the price level in a specific market implies abuse.
 
-###### Art. 41[^150] Fixing and collection of fees
+###### Art. 41[^154] Fixing and collection of fees
 
 The Federal Council shall regulate the detailed arrangements for the collection of fees and the financing of the universal service and fix the amount of the fees for radiocommunications licences and the administrative charges.
 
@@ -793,31 +795,31 @@ The Federal Council shall regulate the detailed arrangements for the collection 
 
 The authority responsible for collecting the fees may require the person responsible for paying them to provide appropriate guarantees.
 
-# Chapter 7 Telecommunications Confidentiality and Data Protection and Protection of Children and Minors[^151]
+# Chapter 7 Telecommunications Confidentiality and Data Protection and Protection of Children and Minors[^155]
 
 ###### Art. 43 Obligation of confidentiality
 
 No person who is or has been responsible for providing a telecommunications service may disclose to a third party information relating to subscribers’ communications or give anyone else an opportunity to do so.
 
-###### Art. 44[^152]
+###### Art. 44[^156]
 
 ###### Art. 45 Disclosure of information to subscribers
 
 <sup>1</sup> The customer may require the provider of telecommunications services to inform him of the data on which invoices are based, in particular the addressing resources, the times when calls were made and the payment due.
 
-<sup>2</sup> Any person requiring this data to trace nuisance calls or unfair mass advertising may require the provider of telecommunications services to inform him of the name and address of the subscribers whose lines were used to make the calls in question.[^153]
+<sup>2</sup> Any person requiring this data to trace nuisance calls or unfair mass advertising may require the provider of telecommunications services to inform him of the name and address of the subscribers whose lines were used to make the calls in question.[^157]
 
-###### Art. 45a[^154] Unfair advertising[^155]
+###### Art. 45a[^158] Unfair advertising[^159]
 
-<sup>1</sup> Providers of telecommunications services shall combat unfair advertising in accordance with Article 3 paragraph 1 letters o, u und v of the Federal Act of 19 December 1986[^156] on Unfair Competition.[^157]
+<sup>1</sup> Providers of telecommunications services shall combat unfair advertising in accordance with Article 3 paragraph 1 letters o, u und v of the Federal Act of 19 December 1986[^160] on Unfair Competition.[^161]
 
 <sup>2</sup> The Federal Council may define measures that are appropriate and necessary to combat unfair advertising.
 
-###### Art. 45b[^158] Location data
+###### Art. 45b[^162] Location data
 
 Providers of telecommunications services may process data concerning locations of customers only for the telecommunications services and charging purposes; they may only process it for other services if they have first obtained the consent of customers, or in anonymised form.
 
-###### Art. 45c[^159] Data on external equipment
+###### Art. 45c[^163] Data on external equipment
 
 Processing of data on external equipment by means of transmission using telecommunications techniques is permitted only:
 
@@ -828,17 +830,17 @@ Processing of data on external equipment by means of transmission using telecomm
 
 The Federal Council shall regulate, in particular, the identification of the caller’s line, call forwarding, the use of data relating to telecommunications traffic and the security of telecommunications services with regard to interception and interference by unauthorised persons. In so doing, it shall take account of the need to protect the privacy of telecommunications users and of overriding public interests.
 
-###### Art. 46a[^160] Protection of children and minors
+###### Art. 46a[^164] Protection of children and minors
 
 <sup>1</sup> The Federal Council may issue regulations to protect children and minors from the dangers arising from the use of telecommunications services. In particular, it may require providers of internet access to advise their customers on the options for the protection of children and minors.
 
-<sup>2</sup> In order that information with pornographic content in accordance with Article 197 paragraphs 4 and 5 of the Criminal Code[^161] may be quickly and globally deleted, OFCOM, the Federal Office of Police and the competent cantonal bodies shall coordinate suitable measures. For this purpose, reporting offices operated by third parties and foreign authorities may be consulted and supported. The Federal Council shall regulate the details.
+<sup>2</sup> In order that information with pornographic content in accordance with Article 197 paragraphs 4 and 5 of the Criminal Code[^165] may be quickly and globally deleted, OFCOM, the Federal Office of Police and the competent cantonal bodies shall coordinate suitable measures. For this purpose, reporting offices operated by third parties and foreign authorities may be consulted and supported. The Federal Council shall regulate the details.
 
 <sup>3</sup> Telecommunications service providers shall block information with pornographic content in accordance with Article 197 paragraphs 4 and 5 of the Criminal Code that is brought to their attention by the Federal Office of Police. Telecommunications service providers shall report to the Federal Office of Police suspected cases of information with pornographic content in accordance with Article 197 paragraphs 4 and 5 of the Criminal Code which they have come across by chance in the course of their activities or which have been brought to their attention in writing by third parties.
 
 # Chapter 8 Vital National Interests
 
-###### Art. 47[^162] Security communication
+###### Art. 47[^166] Security communication
 
 <sup>1</sup> The Federal Council shall determine the telecommunications services that telecommunications service providers must provide in order that the armed forces, civil defence, Border Guard, police, fire brigade, the rescue services and the civilian authorities can fulfil their duties in all circumstances.
 
@@ -848,15 +850,15 @@ The Federal Council shall regulate, in particular, the identification of the cal
 
 <sup>4</sup> It may require the necessary personnel to serve if a special situation so requires.
 
-<sup>5</sup> The provisions on requisition and the General’s powers under Armed Forces Act of 3 February 1995[^163] are reserved.
+<sup>5</sup> The provisions on requisition and the General’s powers under Armed Forces Act of 3 February 1995[^167] are reserved.
 
 ###### Art. 48 Restriction of telecommunications
 
-<sup>1</sup> The Federal Council may order the surveillance, restriction or interruption of telecommunications in extraordinary circumstances or when vital national interests require it. It shall regulate the question of any indemnity payable for carrying out these tasks, having due regard to the interests of the persons required to perform them.[^164]
+<sup>1</sup> The Federal Council may order the surveillance, restriction or interruption of telecommunications in extraordinary circumstances or when vital national interests require it. It shall regulate the question of any indemnity payable for carrying out these tasks, having due regard to the interests of the persons required to perform them.[^168]
 
 <sup>2</sup> The measures described in paragraph 1 shall not constitute grounds for any claim for damages or reimbursement of fees.
 
-###### Art. 48a[^165] Security
+###### Art. 48a[^169] Security
 
 <sup>1</sup> Telecommunications service providers shall take action against the unauthorised manipulation of telecommunications installations by telecommunications transmissions. They are entitled to reroute or block connections and to suppress information in order to protect the installations.
 
@@ -877,18 +879,18 @@ To protect against hazards, avoid damage and minimise risks, the Federal Council
 
 <sup>1</sup>
 
-Any person carrying on an activity in connection with a telecommunications service shall be liable to a custodial sentence not exceeding three years or to a monetary penaltyif he:[^166]
+Any person carrying on an activity in connection with a telecommunications service shall be liable to a custodial sentence not exceeding three years or to a monetary penaltyif he:[^170]
 
 - a. falsifies or suppresses information;
 - b. gives any third party the opportunity to do so.
 
-<sup>2</sup> Any person who deceives a person carrying on an activity in connection with a telecommunications service into falsifying or suppressing information shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^167]
+<sup>2</sup> Any person who deceives a person carrying on an activity in connection with a telecommunications service into falsifying or suppressing information shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^171]
 
 ###### Art. 50 Misuse of information
 
-Any person who by means of a telecommunications installation receives private information that is not intended for him and who uses it or communicates it to third parties without permission shall be liable to a custodial sentence not exceeding one year or to a monetary penalty.[^168]
+Any person who by means of a telecommunications installation receives private information that is not intended for him and who uses it or communicates it to third parties without permission shall be liable to a custodial sentence not exceeding one year or to a monetary penalty.[^172]
 
-###### Art. 51[^169]
+###### Art. 51[^173]
 
 ###### Art. 52 Contraventions
 
@@ -896,20 +898,20 @@ Any person who by means of a telecommunications installation receives private in
 
 Any person who:
 
-- a.[^170] ...
-- b.[^171]
+- a.[^174] ...
+- b.[^175]
   uses the frequency spectrum:
   - 1. without the required licence,
   - 2. without the required advance notice,
   - 3. without holding the required proficiency certificate, or
   - 4. in breach of the regulations on use or the licence;
-- c.[^172] puts addressing resources that are managed at national level into service without being entitled to do so;
-- d.[^173] imports, offers, makes available on the market or puts into service telecommunications installations that do not comply with the regulations in force;
+- c.[^176] puts addressing resources that are managed at national level into service without being entitled to do so;
+- d.[^177] imports, offers, makes available on the market or puts into service telecommunications installations that do not comply with the regulations in force;
 - e. installs or operates telecommunications installations that do not comply with the regulations in force;
 - f. hands over telecommunications installations to unauthorised persons;
-- g.[^174] manufactures, imports, offers, makes available on the market, possesses, puts into service, installs or operates telecommunications installations or other devices that are intended to interfere with or prevent telecommunications or broadcasting
+- g.[^178] manufactures, imports, offers, makes available on the market, possesses, puts into service, installs or operates telecommunications installations or other devices that are intended to interfere with or prevent telecommunications or broadcasting
 
-shall be liable to a fine not exceeding CHF 100,000.[^175]
+shall be liable to a fine not exceeding CHF 100,000.[^179]
 
 <sup>2</sup> If the offence is committed through negligence, the fine shall not exceed CHF 50,000.
 
@@ -919,11 +921,11 @@ Any person who, intentionally or through negligence, infringes any other provisi
 
 ###### Art. 54 Other criminal provisions
 
-Articles 14 to 18 of the Federal Act of 22 March 1974[^176] on Administrative Criminal Law apply.
+Articles 14 to 18 of the Federal Act of 22 March 1974[^180] on Administrative Criminal Law apply.
 
 ###### Art. 55 Jurisdiction
 
-<sup>1</sup> Offences within the meaning of Articles 52 to 54 shall be prosecuted and adjudicated by DETEC in accordance with the provisions of the Federal Act of 22 March 1974[^177] on Administrative Criminal Law.
+<sup>1</sup> Offences within the meaning of Articles 52 to 54 shall be prosecuted and adjudicated by DETEC in accordance with the provisions of the Federal Act of 22 March 1974[^181] on Administrative Criminal Law.
 
 <sup>2</sup> DETEC may delegate to OFCOM the tasks of prosecution and adjudication of offences, as well as the enforcement of decisions.
 
@@ -947,19 +949,19 @@ Articles 14 to 18 of the Federal Act of 22 March 1974[^176] on Administrative Cr
 
 # Chapter 11 Surveillance and Legal Remedies
 
-###### Art. 58[^178] Surveillance
+###### Art. 58[^182] Surveillance
 
 <sup>1</sup> OFCOM shall ensure that international telecommunications law, this Act, its implementing provisions, and licences are complied with. It may assign certain surveillance tasks to organisations incorporated under private law and co-operate with such organisations.
 
 <sup>2</sup>
 
-If OFCOM detects an infringement of the law, it may:[^179]
+If OFCOM detects an infringement of the law, it may:[^183]
 
 - a. call on the legal or natural person responsible for the infringement to remedy the infringement or take measures to prevent any repetition of it; the person responsible for the infringement must inform OFCOM of the measures it has taken;
 - b. require the legal or natural person responsible for the infringement to surrender to the Confederation any revenue generated during the infringement;
 - c. make the licence subject to conditions;
 - d. restrict, suspend, revoke or withdraw the licence or restrict, suspend or totally forbid the activity of the legal or natural person responsible for the infringement;
-- e.[^180] withdraw the proficiency certificate from the holder or make it subject to conditions.
+- e.[^184] withdraw the proficiency certificate from the holder or make it subject to conditions.
 
 <sup>3</sup> OFCOM shall withdraw the licence if essential conditions for granting it cease to be fulfilled.
 
@@ -969,9 +971,9 @@ If OFCOM detects an infringement of the law, it may:[^179]
 
 ###### Art. 59 Obligation to disclose information
 
-<sup>1</sup> The persons subject to this Act shall be obliged to provide the competent authority with the information required to implement and evaluate this Act.[^181]
+<sup>1</sup> The persons subject to this Act shall be obliged to provide the competent authority with the information required to implement and evaluate this Act.[^185]
 
-<sup>2</sup> They must provide OFCOM regularly with the necessary information to produce official telecommunications statistics.[^182]
+<sup>2</sup> They must provide OFCOM regularly with the necessary information to produce official telecommunications statistics.[^186]
 
 <sup>2bis</sup>
 
@@ -980,13 +982,13 @@ Data collected or submitted for statistical purposes may be used for other purpo
 - a. a federal act explicitly allows this;
 - b. the person concerned consents in writing;
 - c. this serves the evaluation of telecommunications legislation; or
-- d. this serves as a basis for necessary regulatory decisions.[^183]
+- d. this serves as a basis for necessary regulatory decisions.[^187]
 
-<sup>2ter</sup> OFCOM may publish market shares.[^184]
+<sup>2ter</sup> OFCOM may publish market shares.[^188]
 
 <sup>3</sup> The Federal Council shall regulate the details.
 
-###### Art. 60[^185] Administrative penalties
+###### Art. 60[^189] Administrative penalties
 
 <sup>1</sup> If an enterprise infringes the applicable law, the licence or a decision having force of law, it may be required to pay an amount up to 10 percent of the amount of its average turnover in Switzerland in the last three financial years.
 
@@ -994,7 +996,7 @@ Data collected or submitted for statistical purposes may be used for other purpo
 
 <sup>3</sup> When assessing the penalty, the competent authority shall take account in particular of the gravity of the infringement and the enterprise’s financial situation.
 
-###### Art. 61[^186]
+###### Art. 61[^190]
 
 # Chapter 12 Final Provisions
 
@@ -1006,37 +1008,37 @@ Data collected or submitted for statistical purposes may be used for other purpo
 
 <sup>2</sup> The Federal Council may delegate to OFCOM the duty of adopting the necessary administrative and technical regulations.
 
-###### Art. 63[^187]
+###### Art. 63[^191]
 
-###### Art. 64 International cooperation and agreements[^188]
+###### Art. 64 International cooperation and agreements[^192]
 
 <sup>1</sup> The Federal Council shall have authority to conclude international agreements on matters falling within the ambit of this Act.
 
 <sup>2</sup> It may delegate that authority to OFCOM in the case of international agreements relating to technical or administrative matters.
 
-<sup>3</sup> ComCom shall carry out the tasks within the scope of its responsibilities at an international level and shall represent Switzerland in the related international organisations.[^189]
+<sup>3</sup> ComCom shall carry out the tasks within the scope of its responsibilities at an international level and shall represent Switzerland in the related international organisations.[^193]
 
-<sup>4</sup> OFCOM shall represent Switzerland’s interests in international forums and organisations, in particular in relation to internet governance.[^190]
+<sup>4</sup> OFCOM shall represent Switzerland’s interests in international forums and organisations, in particular in relation to internet governance.[^194]
 
-<sup>5</sup> In order to strengthen the representation of Swiss interests, OFCOM may on request grant organisations in its areas of responsibility financial assistance that is not granted under international agreements in accordance with paragraphs 1 and 2.[^191]
+<sup>5</sup> In order to strengthen the representation of Swiss interests, OFCOM may on request grant organisations in its areas of responsibility financial assistance that is not granted under international agreements in accordance with paragraphs 1 and 2.[^195]
 
-<sup>6</sup> The amount of financial assistance is determined by the importance of the organisation, project or measure to the representation of Swiss interests and by the other funding options available to the recipient. The financial assistance may not exceed 66 per cent of the total cost of the service funded.[^192]
+<sup>6</sup> The amount of financial assistance is determined by the importance of the organisation, project or measure to the representation of Swiss interests and by the other funding options available to the recipient. The financial assistance may not exceed 66 per cent of the total cost of the service funded.[^196]
 
 ###### Art. 65 Repeal of existing legislation
 
-The Federal Telecommunications Act of 21 June 1991[^193] is repealed.
+The Federal Telecommunications Act of 21 June 1991[^197] is repealed.
 
 ## Section 2 Transitional Provisions
 
-###### Art. 66–68[^194]
+###### Art. 66–68[^198]
 
-###### Art. 68a[^195] Transitional provisions concerning the Amendment of <br>24 March 2006
+###### Art. 68a[^199] Transitional provisions concerning the Amendment of <br>24 March 2006
 
 <sup>1</sup> The services provided on the commencement of the Amendment of 24 March 2006 as part of a telecommunications services licence are deemed to have been notified as defined in Article 4 paragraph 1. The radiocommunications licences which are included in the rescinded telecommunications services licences remain valid and acquire the terms and conditions associated therewith.
 
 <sup>2</sup> The existing conditions for the universal service licence under the old law shall apply until the expiry of its term.
 
-###### Art. 69[^196]
+###### Art. 69[^200]
 
 ## Section 3 Referendum and Commencement
 
@@ -1046,15 +1048,15 @@ The Federal Telecommunications Act of 21 June 1991[^193] is repealed.
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-<sup>3</sup> …[^197]
+<sup>3</sup> …[^201]
 
-Commencement date:[^198]<br>Art. 56, 57, 64, 67, 68 on 20 October 1997<br>all other provisions on 1 January 1998
+Commencement date:[^202]<br>Art. 56, 57, 64, 67, 68 on 20 October 1997<br>all other provisions on 1 January 1998
 
 Annex
 
 # Amendment of existing Legislation
 
-…[^199]
+…[^203]
 
 [^1]: SR 101
 [^2]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
@@ -1099,159 +1101,163 @@ Annex
 [^41]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^42]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
 [^43]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^44]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^45]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^46]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^47]: Fourth sentence inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^48]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^44]: Amended by Annex 1 No II 68 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^45]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^46]: Second sentence amended by Annex 1 No II 68 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^47]: Amended by Annex 1 No II 68 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^48]: Amended by Annex 1 No II 68 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^49]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
 [^50]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^51]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^51]: Fourth sentence inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^52]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
 [^53]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^54]: Repealed by Annex No 5 of the FA on Equality for Disabled Persons of 13 Dec. 2002, with effect from 1 Jan. 2004 (AS 2003 4487; BBl 2001 1715).
-[^55]: The list is no longer up-to-date. See now: para. 3 and Art. 15 of the O of 9 March 2007 on Telecommunications Services (SR 784.101.1).
-[^56]: Inserted by Annex No 5 of the FA on Equality for Disabled Persons of 13 Dec. 2002, in force since 1 Jan. 2004 (AS 2003 4487; BBl 2001 1715).
-[^57]: Third sentence amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^58]: Repealed by No I of the FA of 24 March 2006, with effect from 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^59]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^60]: Inserted by No I of the FA of 24 March 2006 (AS 2007 921; BBl 2003 7951). Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^61]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^62]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^63]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^64]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^65]: Inserted by No I of the FA of 24 March 2006, in force since 1 April 2007 (AS 2007 921; BBl 2003 7951).
-[^66]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^54]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^55]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^56]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^57]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^58]: Repealed by Annex No 5 of the FA on Equality for Disabled Persons of 13 Dec. 2002, with effect from 1 Jan. 2004 (AS 2003 4487; BBl 2001 1715).
+[^59]: The list is no longer up-to-date. See now: para. 3 and Art. 15 of the O of 9 March 2007 on Telecommunications Services (SR 784.101.1).
+[^60]: Inserted by Annex No 5 of the FA on Equality for Disabled Persons of 13 Dec. 2002, in force since 1 Jan. 2004 (AS 2003 4487; BBl 2001 1715).
+[^61]: Third sentence amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^62]: Repealed by No I of the FA of 24 March 2006, with effect from 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^63]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^64]: Inserted by No I of the FA of 24 March 2006 (AS 2007 921; BBl 2003 7951). Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^65]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^66]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
 [^67]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^68]: Second sentence amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^69]: Inserted by No I of the FA of 24 March 2006 (AS 2007 921; BBl 2003 7951). Repealed by No I of the FA of 22 March 2019, with effect from 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^68]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^69]: Inserted by No I of the FA of 24 March 2006, in force since 1 April 2007 (AS 2007 921; BBl 2003 7951).
 [^70]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^71]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^72]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^73]: Amended by Annex No II 2 of the FA of 24 March 2006 on Radio and Television, in force since 1 Apr. 2007 (AS 2007 737; BBl 2003 1569).
-[^74]: SR 784.40
-[^75]: Second sentence amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^71]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^72]: Second sentence amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^73]: Inserted by No I of the FA of 24 March 2006 (AS 2007 921; BBl 2003 7951). Repealed by No I of the FA of 22 March 2019, with effect from 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^74]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^75]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^76]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^77]: SR 172.021
-[^78]: Inserted by No I of the FA of 24 March 2006 (AS 2007 921; BBl 2003 7951). Repealed by No I of the FA of 22 March 2019, with effect from 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^79]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^80]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^81]: Inserted by No I of the FA of 24 March 2006 (AS 2007 921; BBl 2003 7951). Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^82]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^77]: Amended by Annex No II 2 of the FA of 24 March 2006 on Radio and Television, in force since 1 Apr. 2007 (AS 2007 737; BBl 2003 1569).
+[^78]: SR 784.40
+[^79]: Second sentence amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^80]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^81]: SR 172.021
+[^82]: Inserted by No I of the FA of 24 March 2006 (AS 2007 921; BBl 2003 7951). Repealed by No I of the FA of 22 March 2019, with effect from 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^83]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^84]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^85]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^86]: Amended by Annex No II 2 of the FA of 24 March 2006 on Radio and Television, in force since 1 Apr. 2007 (AS 2007 737; BBl 2003 1569).
-[^87]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^88]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^89]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^90]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^84]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^85]: Inserted by No I of the FA of 24 March 2006 (AS 2007 921; BBl 2003 7951). Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^86]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^87]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^88]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^89]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^90]: Amended by Annex No II 2 of the FA of 24 March 2006 on Radio and Television, in force since 1 Apr. 2007 (AS 2007 737; BBl 2003 1569).
 [^91]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^92]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^93]: SR 611.0
+[^92]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^93]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^94]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^95]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^96]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^97]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^98]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^99]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^100]: SR 946.51
-[^101]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^102]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^96]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^97]: SR 611.0
+[^98]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^99]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^100]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^101]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^102]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
 [^103]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^104]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^105]: Term in accordance with Annex No 4 of the FA of 16 June 2017, in force since 1 Jan. 2018 (AS 2017 5607; BBl 2016 7133). This amendment has been made throughout the text.
-[^106]: Second sentence inserted by virtue of No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^107]: Inserted by No I of the FA of 24 March 2006 (AS 2007 921; BBl 2003 7951). Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^108]: Amended by Annex No 4 of the FA of 16 June 2017, in force since 1 Jan. 2018 (AS 2017 5607; BBl 2016 7133).
-[^109]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^110]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^111]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^112]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^113]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^104]: SR 946.51
+[^105]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^106]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^107]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^108]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^109]: Term in accordance with Annex No 4 of the FA of 16 June 2017, in force since 1 Jan. 2018 (AS 2017 5607; BBl 2016 7133). This amendment has been made throughout the text.
+[^110]: Second sentence inserted by virtue of No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^111]: Inserted by No I of the FA of 24 March 2006 (AS 2007 921; BBl 2003 7951). Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^112]: Amended by Annex No 4 of the FA of 16 June 2017, in force since 1 Jan. 2018 (AS 2017 5607; BBl 2016 7133).
+[^113]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^114]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^115]: Inserted by No I of the FA of 24 March 2006 (AS 2007 921; BBl 2003 7951). Amended by Annex No 2 of the FA of 12 June 2009, in force since 1 July 2010 (AS 2010 2617; BBl 2008 7275)
-[^116]: Inserted by No I of the FA of 24 March 2006 (AS 2007 921; BBl 2003 7951). Amended by Annex No II 13 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-[^117]: Inserted by Annex No II 13 des Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^115]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^116]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^117]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^118]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^119]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^120]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^121]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^122]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^123]: Inserted by Annex No II 2 of the FA of 24 March 2006 on Radio and Television, in force since 1 Apr. 2007 (AS 2007 737; BBl 2003 1569).
-[^124]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^125]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^126]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^127]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^128]: Name in accordance with No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559). This change has been made throughout the text.
-[^129]: SR 711
-[^130]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^131]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^132]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^133]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^134]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^135]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^136]: Amended by Annex No II 2 of the FA of 24 March 2006 on Radio and Television, in force since 1 Apr. 2007 (AS 2007 737; BBl 2003 1569).
-[^137]: SR 784.40
-[^138]: Amended by Annex No 4 of the FA of 26 Sept. 2014, in force since 1 Dec. 2017 (AS 2016 2131, 2017 5929; BBl 2013 4975).
-[^139]: Amended by Annex No 4 of the FA of 26 Sept. 2014, in force since 1 Dec. 2017 (AS 2016 2131, 2017 5929; BBl 2013 4975).
-[^140]: Inserted by Annex No 4 of the FA of 26 Sept. 2014, in force since 1 Dec. 2017 (AS 2016 2131, 2017 5929; BBl 2013 4975).
-[^141]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^142]: SR 192.12
-[^143]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^144]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^145]: Amended by Art. 106 para. 2 of the FA of 24 March 2006 on Radio and Television, in force since 1 Apr. 2007 (AS 2007 737; BBl 2003 1569).
-[^146]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^119]: Inserted by No I of the FA of 24 March 2006 (AS 2007 921; BBl 2003 7951). Amended by Annex No 2 of the FA of 12 June 2009, in force since 1 July 2010 (AS 2010 2617; BBl 2008 7275)
+[^120]: Inserted by No I of the FA of 24 March 2006 (AS 2007 921; BBl 2003 7951). Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^121]: Inserted by Annex No II 13 des Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^122]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^123]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^124]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^125]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^126]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^127]: Inserted by Annex No II 2 of the FA of 24 March 2006 on Radio and Television, in force since 1 Apr. 2007 (AS 2007 737; BBl 2003 1569).
+[^128]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^129]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^130]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^131]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^132]: Name in accordance with No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559). This change has been made throughout the text.
+[^133]: SR 711
+[^134]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^135]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^136]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^137]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^138]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^139]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^140]: Amended by Annex No II 2 of the FA of 24 March 2006 on Radio and Television, in force since 1 Apr. 2007 (AS 2007 737; BBl 2003 1569).
+[^141]: SR 784.40
+[^142]: Amended by Annex No 4 of the FA of 26 Sept. 2014, in force since 1 Dec. 2017 (AS 2016 2131, 2017 5929; BBl 2013 4975).
+[^143]: Amended by Annex No 4 of the FA of 26 Sept. 2014, in force since 1 Dec. 2017 (AS 2016 2131, 2017 5929; BBl 2013 4975).
+[^144]: Inserted by Annex No 4 of the FA of 26 Sept. 2014, in force since 1 Dec. 2017 (AS 2016 2131, 2017 5929; BBl 2013 4975).
+[^145]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^146]: SR 192.12
 [^147]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^148]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^149]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^148]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^149]: Amended by Art. 106 para. 2 of the FA of 24 March 2006 on Radio and Television, in force since 1 Apr. 2007 (AS 2007 737; BBl 2003 1569).
 [^150]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^151]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^152]: Repealed by No II 31 of the FA of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug. 2008, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^153]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^154]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^155]: Amended by No I of the FA of 22 March 2019, in force since 1 July 2021 (AS 2020 6159; BBl 2017 6559).
-[^156]: SR 241
-[^157]: Amended by No I of the FA of 22 March 2019, in force since 1 July 2021 (AS 2020 6159; BBl 2017 6559).
+[^152]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^153]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^154]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^155]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^156]: Repealed by No II 31 of the FA of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug. 2008, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^157]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
 [^158]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^159]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^160]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^161]: SR 311.0
-[^162]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^163]: SR 510.10
-[^164]: Second sentence amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^165]: Inserted by No I of the FA of 24 March 2006 (AS 2007 921; BBl 2003 7951). Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^166]: Amended by Art. 333 of the Criminal Code in the version contained in the Federal Act of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^167]: Amended by Art. 333 of the Criminal Code in the version contained in the Federal Act of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^168]: Amended by Art. 333 of the Criminal Code in the version contained in the Federal Act of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^169]: Repealed by Annex No 4 of the FA of 16 June 2017, with effect from 1 Jan. 2018 (AS 2017 5607; BBl 2016 7133).
-[^170]: Repealed by No I of the FA of 22 March 2019, with effect from 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^171]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^172]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^173]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^174]: Inserted by Annex No 4 of the FA of 16 June 2017, in force since 1 Jan. 2018 (AS 2017 5607; BBl 2016 7133).
-[^175]: Amended by Art. 333 of the Criminal Code in the version contained in the Federal Act of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^176]: SR 313.0
-[^177]: SR 313.0
-[^178]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^179]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^180]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^181]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^182]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^183]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^184]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^185]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^186]: Repealed by Annex No 86 of the Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^187]: Repealed by Annex No 86 of the Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^188]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^189]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^190]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^191]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^192]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^193]: [AS 1992 581, 1993 901 Annex No 18]
-[^194]: Repealed by No II 31 of the FA of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug. 2008, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^195]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
-[^196]: Repealed by No II 31 of the FA of 20 March 2008, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^197]: Repealed by No II 31 of the FA of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^198]: FCD of 6 Oct. 1997.
-[^199]: The amendments may be consulted under AS 1997 2187.
+[^159]: Amended by No I of the FA of 22 March 2019, in force since 1 July 2021 (AS 2020 6159; BBl 2017 6559).
+[^160]: SR 241
+[^161]: Amended by No I of the FA of 22 March 2019, in force since 1 July 2021 (AS 2020 6159; BBl 2017 6559).
+[^162]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^163]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^164]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^165]: SR 311.0
+[^166]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^167]: SR 510.10
+[^168]: Second sentence amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^169]: Inserted by No I of the FA of 24 March 2006 (AS 2007 921; BBl 2003 7951). Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^170]: Amended by Art. 333 of the Criminal Code in the version contained in the Federal Act of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^171]: Amended by Art. 333 of the Criminal Code in the version contained in the Federal Act of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^172]: Amended by Art. 333 of the Criminal Code in the version contained in the Federal Act of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^173]: Repealed by Annex No 4 of the FA of 16 June 2017, with effect from 1 Jan. 2018 (AS 2017 5607; BBl 2016 7133).
+[^174]: Repealed by No I of the FA of 22 March 2019, with effect from 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^175]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^176]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^177]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^178]: Inserted by Annex No 4 of the FA of 16 June 2017, in force since 1 Jan. 2018 (AS 2017 5607; BBl 2016 7133).
+[^179]: Amended by Art. 333 of the Criminal Code in the version contained in the Federal Act of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^180]: SR 313.0
+[^181]: SR 313.0
+[^182]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^183]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^184]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^185]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^186]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^187]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^188]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^189]: Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^190]: Repealed by Annex No 86 of the Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^191]: Repealed by Annex No 86 of the Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^192]: Amended by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^193]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^194]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^195]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^196]: Inserted by No I of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^197]: [AS 1992 581, 1993 901 Annex No 18]
+[^198]: Repealed by No II 31 of the FA of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug. 2008, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^199]: Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+[^200]: Repealed by No II 31 of the FA of 20 March 2008, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^201]: Repealed by No II 31 of the FA of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^202]: FCD of 6 Oct. 1997.
+[^203]: The amendments may be consulted under AS 1997 2187.
