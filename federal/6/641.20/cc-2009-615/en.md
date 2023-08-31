@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/615"
 title: "Federal Act of 12 June 2009 on Value Added Tax (Value Added Tax Act, VAT Act)"
 short: "VAT Act"
 lang: "en"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20230101/en/xml/fedlex-data-admin-ch-eli-cc-2009-615-20230101-en-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2009-615-20230901-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on Value Added Tax
 
 (Value Added Tax Act, VAT Act)
 
-of 12 June 2009 (Status as of 1 January 2023)
+of 12 June 2009 (Status as of 1 September 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -1143,13 +1143,24 @@ There is no duty of confidentiality:
 
 ###### Art. 76[^121] Processing of data
 
-<sup>1</sup> In order to fulfil its statutory duties, the FTA is permitted to process sensitive personal data and personality profiles, including data on administrative and criminal prosecutions and sanctions.
+<sup>1</sup> In order to fulfil its statutory duties, the FTA is permitted to process sensitive personal data, including data on administrative and criminal proceedings and sanctions.[^122]
 
-<sup>2</sup> It may systematically use the Old-Age and Survivors' Insurance number as defined in Article 50*c*of the Federal Act of 20 December 1946[^122] on Old-Age and Survivors' Insurance to establish tax liability.
+<sup>2</sup> …[^123]
 
-###### Art. 76a[^123] Information system
+<sup>3</sup>
 
-<sup>1</sup> The FTA shall operate an information system for processing personal data and sensitive personal data on administrative and criminal proceedings and sanctions, and personality profiles.
+In order to fulfil its duties, the FTA is also authorised to carry out profiling, including high-risk profiling as defined in the Data Protection Act of 25 September 2020[^124]:
+
+- a. for review and audit purposes;
+- b. to establish tax liability;
+- c. to levy the tax;
+- d. to prevent and prosecute breaches of VAT law;
+- e. to produce analyses and risk profiles;
+- f. to produce statistics.[^125]
+
+###### Art. 76a[^126] Information system
+
+<sup>1</sup> The FTA shall operate an information system for processing personal data, including sensitive personal data on administrative and criminal proceedings and sanctions.[^127]
 
 <sup>2</sup>
 
@@ -1177,25 +1188,27 @@ The information system may contain the following personal data, including sensit
 - d. data on tax matters;
 - e. data on contractual obligations and assignments of claims;
 - f. data on debt enforcement, bankruptcy and attachment proceedings;
-- g. personality profiles under Article 3 letter d of the Federal Act of 19 June 1992[^124] on Data Protection;
+- g.[^128] …
 - h. data on the compliance with tax obligations;
 - i. data on suspicion of offences;
 - j. data on offences, seized goods and evidence;
 - k. data on administrative and criminal proceedings and on administrative and mutual legal assistance proceedings.
 
-###### Art. 76b[^125] Disclosure of personal data
+<sup>4</sup> The Federal Data Protection and Information Commissioner shall have access to the FTA information system for the purposes of its supervisory duties.[^129]
 
-<sup>1</sup> In order to fulfil its statutory duties under Article 10 of the Federal Audit Office Act of 28 June 1967[^126], the Swiss Federal Audit Office shall have access to the FTA information system.
+###### Art. 76b[^130] Disclosure of personal data
 
-<sup>2</sup> The FTA may disclose data under Article 76*a* paragraph 3 or make it accessible online to the persons in the FOCBS entrusted with the imposition and collection of VAT or with the conduct of criminal and administrative proceedings, provided this is necessary for them to fulfil their duties.
+<sup>1</sup> In order to fulfil its statutory duties under Article 10 of the Federal Audit Office Act of 28 June 1967[^131], the Swiss Federal Audit Office shall have access to the FTA information system.
 
-###### Art. 76c[^127] Safeguarding data and documents
+<sup>2</sup> The FTA may disclose personal data from profiling, including data from high-risk profiling in terms of Article 76 paragraph 3 and data in terms of Article 76*a* paragraph 3, or make such data accessible online to the persons in the FOCBS entrusted with the imposition and collection of VAT or with the conduct of criminal and administrative proceedings, provided this is necessary for them to fulfil their duties.[^132]
+
+###### Art. 76c[^133] Safeguarding data and documents
 
 <sup>1</sup> Data and documents that are used and processed in the application of this Act must be carefully and systematically held in safekeeping and protected against any damage.
 
 <sup>2</sup> The documents stored on the basis of this provision are equivalent to the originals.
 
-###### Art. 76d[^128] Implementing provisions
+###### Art. 76d[^134] Implementing provisions
 
 The Federal Council shall issue implementing provisions on:
 
@@ -1206,7 +1219,7 @@ The Federal Council shall issue implementing provisions on:
 - e. the retention period for the data; and
 - f. the archiving and destruction of the data.
 
-### Section 3 Securing the Correct Tax Payment[^129]
+### Section 3 Securing the Correct Tax Payment[^135]
 
 ###### Art. 77 Review
 
@@ -1230,11 +1243,11 @@ Findings that concern third parties and that are made during an audit in accorda
 
 - a. the Swiss National Bank;
 - b. a central mortgage bond institution;
-- c. a bank or savings bank as defined in the Banking Act of 8 November 1934[^130];
-- d. a financial institution as defined in the Financial Institutions Act of 15 June 2018[^131];
-- e. a financial market infrastructure as defined in the Financial Market Infrastructure Act of 19 June 2015[^132].[^133]
+- c. a bank or savings bank as defined in the Banking Act of 8 November 1934[^136];
+- d. a financial institution as defined in the Financial Institutions Act of 15 June 2018[^137];
+- e. a financial market infrastructure as defined in the Financial Market Infrastructure Act of 19 June 2015[^138].[^139]
 
-<sup>7</sup> Professional secrecy in accordance with the Banking Act, the Financial Institutions Act and the Financial Market Infrastructure Act must be preserved.[^134]
+<sup>7</sup> Professional secrecy in accordance with the Banking Act, the Financial Institutions Act and the Financial Market Infrastructure Act must be preserved.[^140]
 
 ###### Art. 79 Assessment according to best judgement
 
@@ -1250,7 +1263,7 @@ If the exact establishment of individual facts important to the assessment of th
 
 ###### Art. 81 Principles
 
-<sup>1</sup> The provisions of the APA[^135] apply. Article 2 paragraph 1 APA does not apply to the VAT procedure.
+<sup>1</sup> The provisions of the APA[^141] apply. Article 2 paragraph 1 APA does not apply to the VAT procedure.
 
 <sup>2</sup> The authorities shall establish the legally relevant circumstances *ex officio*.
 
@@ -1291,7 +1304,7 @@ The FTA shall issue *ex officio* or on application of the taxable person all rul
 
 ###### Art. 85 Review, explanation and correction
 
-The review, explanation and correction of assessment notices, rulings and objection decisions of the FTA are governed by Articles 66–69 APA[^136].
+The review, explanation and correction of assessment notices, rulings and objection decisions of the FTA are governed by Articles 66–69 APA[^142].
 
 ## Chapter 6 Collection
 
@@ -1307,9 +1320,9 @@ The review, explanation and correction of assessment notices, rulings and object
 
 <sup>5</sup> If the tax amount provisionally payable that is the subject of the enforcement proceedings is the result of an assessment made by the FTA according to its best judgement, an appeal may be filed in the Federal Administrative Court against the objection decision. The appeal has no suspensive effect, unless the court so orders on justified application. The Federal Administrative Court makes the final decision.
 
-<sup>6</sup> Article 85*a* of the Federal Act of 11 April 1889[^137] on Debt Collection and Bankruptcy (DCBA) does not apply.
+<sup>6</sup> Article 85*a* of the Federal Act of 11 April 1889[^143] on Debt Collection and Bankruptcy (DCBA) does not apply.
 
-<sup>7</sup> The collection of a tax amount under paragraph 2 does not affect the final tax claim under Articles 72, 78 and 82 from being established. If the tax claim cannot be established due to a failure of the taxable person to act, in particular because he fails to correct errors under Article 72 or to request a ruling under Article 82, on the prescription of the right to establish the tax, the tax amounts established by the FTA under paragraph 2 become the tax claim.[^138]
+<sup>7</sup> The collection of a tax amount under paragraph 2 does not affect the final tax claim under Articles 72, 78 and 82 from being established. If the tax claim cannot be established due to a failure of the taxable person to act, in particular because he fails to correct errors under Article 72 or to request a ruling under Article 82, on the prescription of the right to establish the tax, the tax amounts established by the FTA under paragraph 2 become the tax claim.[^144]
 
 <sup>8</sup> Instead of a payment of the tax amount, the taxable person may provide security in accordance with to Article 93 paragraph 7.
 
@@ -1333,7 +1346,7 @@ The foregoing paragraph does not apply in the event of:
 - b. the use of the surplus as security for tax under Article 94 paragraph 1;
 - c. the use of the surplus for set-off among federal agencies.
 
-<sup>3</sup> The taxable person may reclaim taxes paid but not due if the tax claim is not yet legally binding.[^139]
+<sup>3</sup> The taxable person may reclaim taxes paid but not due if the tax claim is not yet legally binding.[^145]
 
 <sup>4</sup> If the surplus under paragraph 1 or the refund under paragraph 3 is paid out later than 60 days after receipt of the tax return or of the written claim to the entitlement by the FTA, interest shall be paid on the amount due for the period from the 61st day until payment or refund.
 
@@ -1341,13 +1354,13 @@ The foregoing paragraph does not apply in the event of:
 
 <sup>1</sup> If the claim for tax, interest, costs and fines is not satisfied, the FTA shall instigate debt collection proceedings and take whatever civil and enforcement measures that serve the purpose.
 
-<sup>2</sup> If the tax claim is not yet legally binding and if it is disputed, the FTA shall issue a ruling. Until a legally binding ruling is issued, the final ranking of creditors is suspended.[^140]
+<sup>2</sup> If the tax claim is not yet legally binding and if it is disputed, the FTA shall issue a ruling. Until a legally binding ruling is issued, the final ranking of creditors is suspended.[^146]
 
 <sup>3</sup> By filing opposition to the enforcement proceedings, the taxable person instigates the procedure for to have his opposition set aside. The FTA is responsible for setting aside the opposition.
 
-<sup>4</sup> …[^141]
+<sup>4</sup> …[^147]
 
-<sup>5</sup> The FTA must register the tax claim in the public inventories or on public notices to creditors.[^142]
+<sup>5</sup> The FTA must register the tax claim in the public inventories or on public notices to creditors.[^148]
 
 <sup>6</sup> The taxes incurred in the context of enforcement proceedings represent exploitation costs.
 
@@ -1375,7 +1388,7 @@ The foregoing paragraph does not apply in the event of:
 
 <sup>5</sup> Prescription applies in any event ten years after the end of the year in which the claim became legally binding.
 
-<sup>6</sup> If a certificate of shortfall is issued in respect of a tax claim, the prescriptive period for collection is governed by the provisions of the DCBA[^143].
+<sup>6</sup> If a certificate of shortfall is issued in respect of a tax claim, the prescriptive period for collection is governed by the provisions of the DCBA[^149].
 
 ###### Art. 92 Tax remission
 
@@ -1395,7 +1408,7 @@ The FTA may abate bindingly assessed taxes in whole or in part if the taxable pe
 
 <sup>5</sup> The tax abatement procedure is free of cost. However, costs may be imposed in full or in part on the person submitting the request if he has submitted an obviously unjustified request.
 
-<sup>6</sup> …[^144]
+<sup>6</sup> …[^150]
 
 ## Chapter 7 Security for the Tax
 
@@ -1413,7 +1426,7 @@ The FTA may require security for taxes, interest and costs, even if they are not
 
 <sup>2</sup> If the taxable person waives exemption from tax liability (Art. 11) or opts for the taxation of supplies exempt without credit (Art. 22), the FTA may demand from the person security pursuant to paragraph 7.
 
-<sup>3</sup> The ruling requiring security must cite the legal reason for the security, the amount to be secured and the office that accepts the security; it qualifies as a freezing order in terms of Article 274 DCBA[^145]. There is no right of objection against the ruling requiring security.
+<sup>3</sup> The ruling requiring security must cite the legal reason for the security, the amount to be secured and the office that accepts the security; it qualifies as a freezing order in terms of Article 274 DCBA[^151]. There is no right of objection against the ruling requiring security.
 
 <sup>4</sup> An appeal may be filed against the ruling before the Federal Administrative Court.
 
@@ -1474,7 +1487,7 @@ shall be liable to a fine not exceeding 800,000 francs.
 
 ###### Art. 97 Determination of the penalty and aggravated tax evasion
 
-<sup>1</sup> The fine is determined by applying Article 106 paragraph 3 of the Swiss Criminal Code (SCC)[^146]; Article 34 SCC may be applied by analogy. If the tax advantage obtained by the act is greater than the threatened penalty and the offence was committed wilfully, the fine may be increased to a maximum of two times the tax advantage.
+<sup>1</sup> The fine is determined by applying Article 106 paragraph 3 of the Swiss Criminal Code (SCC)[^152]; Article 34 SCC may be applied by analogy. If the tax advantage obtained by the act is greater than the threatened penalty and the offence was committed wilfully, the fine may be increased to a maximum of two times the tax advantage.
 
 <sup>2</sup>
 
@@ -1505,11 +1518,11 @@ Any person who purchases, receives as a gift, receives as a pledge or otherwise 
 
 ###### Art. 100 Violations in business operations
 
-If a fine not exceeding 100,000 francs would be applicable and if the tracing of the offenders under Article 6 ACLA[^147] would require investigations the cost of which would be disproportionate to the penalty otherwise forfeited, the authority may dispense with pursuing the offenders and instead order the business (Art. 7 ACLA) to pay the fine.
+If a fine not exceeding 100,000 francs would be applicable and if the tracing of the offenders under Article 6 ACLA[^153] would require investigations the cost of which would be disproportionate to the penalty otherwise forfeited, the authority may dispense with pursuing the offenders and instead order the business (Art. 7 ACLA) to pay the fine.
 
 ###### Art. 101 Concurrent offences
 
-<sup>1</sup> Articles 7, 9, 11 and 12 paragraphs 4 and 13 ACLA[^148] do not apply.
+<sup>1</sup> Articles 7, 9, 11 and 12 paragraphs 4 and 13 ACLA[^154] do not apply.
 
 <sup>2</sup> The imposition of a penalty under Article 98 letter a of this Act does not preclude the imposition of a penalty under Articles 96 and 97.
 
@@ -1530,19 +1543,19 @@ If the taxable person reports himself for an offence under this Act before it co
 
 <sup>2</sup> If a non-taxable person who has committed an offence under this Act or has participated in such an offence reports the offence, he will not be prosecuted.
 
-<sup>3</sup> A legal entity reports itself through its executive bodies or representatives. Joint and several liability under Article 12 paragraph 3 ACLA[^149] of the executive bodies or of the representatives does not apply and no prosecution will be brought.
+<sup>3</sup> A legal entity reports itself through its executive bodies or representatives. Joint and several liability under Article 12 paragraph 3 ACLA[^155] of the executive bodies or of the representatives does not apply and no prosecution will be brought.
 
 <sup>4</sup> A correction of the return under Article 72 paragraph 2 qualifies as self-reporting.
 
 ###### Art. 103 Prosecution
 
-<sup>1</sup> With the exception of Articles 63 paragraphs 1 and 2, 69 paragraph 2, 73 paragraph 1 last sentence and 77 paragraph 4, the ACLA[^150] governs prosecution.
+<sup>1</sup> With the exception of Articles 63 paragraphs 1 and 2, 69 paragraph 2, 73 paragraph 1 last sentence and 77 paragraph 4, the ACLA[^156] governs prosecution.
 
 <sup>2</sup> Prosecution is the responsibility of the FTA for domestic tax and acquisition tax, and of the FOCBS for import tax.
 
 <sup>3</sup> In closely related criminal cases in which both the FTA and the FOCBS have jurisdiction, the FTA may by agreement with the FOCBS decide to join the prosecutions under one of the two authorities.
 
-<sup>4</sup> Prosecution may be dispensed with if the level of culpability and the consequences of the crime are negligible (Art. 52 SCC[^151]). In these cases a non-intervention or no-proceedings ruling is issued.
+<sup>4</sup> Prosecution may be dispensed with if the level of culpability and the consequences of the crime are negligible (Art. 52 SCC[^157]). In these cases a non-intervention or no-proceedings ruling is issued.
 
 <sup>5</sup> If the competent authority must also investigate or judge other offences to which the ACLA applies, paragraph 1 applies to all offences.
 
@@ -1563,13 +1576,13 @@ If the taxable person reports himself for an offence under this Act before it co
 The right to initiate a criminal investigation prescribes as follows:
 
 - a. for infringements of procedural obligations: at the time when the tax claim relating to the offence becomes legally binding;
-- b.[^152]
+- b.[^158]
   in relation to domestic and acquisition tax:
   - 1. in the case of contraventions under Article 96 paragraphs 1–3: six months after the relevant tax claim becomes legally binding,
   - 2. for tax evasion offences under Article 96 paragraph 4: two years after the relevant tax claim becomes legally binding,
-  - 3. for offences under Article 97 paragraph 2 and under Articles 14–17 ACLA[^153]: seven years after the end of the relevant tax period;
-- c.[^154] in relation to import tax: for all misdemeanours and contraventions under Articles 96, 97 paragraph 2 and 99 and in the case of misdemeanours under Articles 14–17 ACLA: in seven years;
-- d. and e.[^155] …
+  - 3. for offences under Article 97 paragraph 2 and under Articles 14–17 ACLA[^159]: seven years after the end of the relevant tax period;
+- c.[^160] in relation to import tax: for all misdemeanours and contraventions under Articles 96, 97 paragraph 2 and 99 and in the case of misdemeanours under Articles 14–17 ACLA: in seven years;
+- d. and e.[^161] …
 
 <sup>2</sup> The prescriptive period for prosecution ceases to apply if before expiry of the prescriptive period a summary penalty order or a judgment in the first instance is issued.
 
@@ -1584,7 +1597,7 @@ The prescriptive period for the payment and refund obligation under Article 12 A
 
 ###### Art. 106 Collection of fines and costs and prescription
 
-<sup>1</sup> The fines and costs imposed in the criminal proceedings in respect of tax offences are collected in accordance with Articles 86–90. Article 36 SCC[^156] applies.
+<sup>1</sup> The fines and costs imposed in the criminal proceedings in respect of tax offences are collected in accordance with Articles 86–90. Article 36 SCC[^162] applies.
 
 <sup>2</sup> Prescription of the right to collect fines and costs are governed by Article 91.
 
@@ -1598,9 +1611,9 @@ The prescriptive period for the payment and refund obligation under Article 12 A
 
 The Federal Council:
 
-- a. regulates the relief from VAT for beneficiaries under Article 2 of the Host State Act of 22 June 2007[^157] who are exempt from liability for tax;
+- a. regulates the relief from VAT for beneficiaries under Article 2 of the Host State Act of 22 June 2007[^163] who are exempt from liability for tax;
 - b. determines the requirements that customers who have their domicile, registered office or permanent establishment abroad must satisfy in order to be eligible for a refund of tax levied on Swiss territory on supplies made to them or on their imports that are covered by reciprocal law of the land in which they have their domicile, registered office or permanent establishment; in principle the same requirements apply as exist for domestic taxable persons in respect of the input tax deduction;
-- c.[^158] regulates the VAT treatment of supplies to persons who are employees and at the same time closely related persons; in doing so, it shall take account of the treatment of such supplies in the case of direct federal taxation and may specify exceptions to Article 24 paragraph 2.
+- c.[^164] regulates the VAT treatment of supplies to persons who are employees and at the same time closely related persons; in doing so, it shall take account of the treatment of such supplies in the case of direct federal taxation and may specify exceptions to Article 24 paragraph 2.
 
 <sup>2</sup> The Federal Council may issue provisions departing from this Act concerning the taxation of turnovers on imports of gold coins and fine gold.
 
@@ -1616,7 +1629,7 @@ The FDF:
 
 ###### Art. 109 Consultative committee
 
-<sup>1</sup> The Federal Council may appoint a consultative committee comprising representatives of taxable persons, the cantons, academia, tax specialists, and consumers.[^159]
+<sup>1</sup> The Federal Council may appoint a consultative committee comprising representatives of taxable persons, the cantons, academia, tax specialists, and consumers.[^165]
 
 <sup>2</sup> The consultative committee advises on amendments to this Act and to the implementing provisions and practice rules based on it in relation to their effects on taxable persons and the economy.
 
@@ -1626,13 +1639,13 @@ The FDF:
 
 ###### Art. 110 Repeal of current law
 
-The VAT Act of 2 September 1999[^160] is repealed.
+The VAT Act of 2 September 1999[^166] is repealed.
 
 ###### Art. 111 Amendment of current law
 
 The following federal acts are amended as follows:
 
-…[^161]
+…[^167]
 
 ## Chapter 3 Transitional Provisions
 
@@ -1660,11 +1673,11 @@ The following federal acts are amended as follows:
 
 ###### Art. 115 Change of the tax rates
 
-<sup>1</sup> If the tax rates change, Articles 112 and 113 apply by analogy. The Federal Council shall update the maximum amounts laid down in Article 37 paragraph 1 as appropriate.[^162]
+<sup>1</sup> If the tax rates change, Articles 112 and 113 apply by analogy. The Federal Council shall update the maximum amounts laid down in Article 37 paragraph 1 as appropriate.[^168]
 
 <sup>2</sup> Taxable persons must be allowed sufficiently long periods for the reporting of the tax amounts at the previous rates that are geared to the nature of the supply and service agreements.
 
-###### Art. 115a[^163] Transitional provision to the Amendment of 30 September 2016
+###### Art. 115a[^169] Transitional provision to the Amendment of 30 September 2016
 
 The input tax deduction may not be retrospectively cancelled on collectors’ items such as works of art, antiques and suchlike in respect of which input tax was already deducted before the Amendment of 30 September 2016 comes into force, provided the sale is made on Swiss territory and VAT is paid on the entire selling price.
 
@@ -1672,13 +1685,13 @@ The input tax deduction may not be retrospectively cancelled on collectors’ it
 
 ###### Art. 116
 
-<sup>1</sup> This Act is subject to an optional referendum.[^164]
+<sup>1</sup> This Act is subject to an optional referendum.[^170]
 
-<sup>2</sup> Subject to paragraph 3, it shall come into force on 1 January 2010. The Federal Council shall stipulate the commencement date for Article 34 paragraph 3 and 78 paragraph 4.[^165]
+<sup>2</sup> Subject to paragraph 3, it shall come into force on 1 January 2010. The Federal Council shall stipulate the commencement date for Article 34 paragraph 3 and 78 paragraph 4.[^171]
 
 <sup>3</sup> If a referendum is requested and if the Act is approved by popular vote, the Federal Council shall determine the commencement date.
 
-# Transitional Provision to the Amendment of 19 March 2010[^166]
+# Transitional Provision to the Amendment of 19 March 2010[^172]
 
 [^1]: SR 101
 [^2]: BBl 2008 6885
@@ -1801,48 +1814,54 @@ The input tax deduction may not be retrospectively cancelled on collectors’ it
 [^119]: SR 631.0
 [^120]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
 [^121]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^122]: SR 831.10
-[^123]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^122]: Amended by Annex 1 No II 49 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^123]: Repealed by Annex No 18 of the FA of 18 Dec. 2020 (Systematic Use of the OASI Number by Authorities), with effect from 1 Jan. 2022 (AS 2021 758; BBl 2019 7359).
 [^124]: SR 235.1
-[^125]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^126]: SR 614.0
-[^127]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^128]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^129]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^130]: SR 952.0
-[^131]: SR 954.1
-[^132]: SR 958.1
-[^133]: Amended by Annex No II 8 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^134]: Inserted by Annex No II 8 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^135]: SR 172.021
-[^136]: SR 172.021
-[^137]: SR 281.1
-[^138]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^139]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^140]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^141]: Repealed by No I of the FA of 30 Sept. 2016, with effect from 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^142]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^125]: Inserted by Annex 1 No II 49 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^126]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^127]: Amended by Annex 1 No II 49 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^128]: Repealed by Annex 1 No II 49 of the Data Protection Act of 25 Sept. 2020, with effect from 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^129]: Inserted by Annex 1 No II 49 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^130]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^131]: SR 614.0
+[^132]: Amended by Annex 1 No II 49 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^133]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^134]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^135]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^136]: SR 952.0
+[^137]: SR 954.1
+[^138]: SR 958.1
+[^139]: Amended by Annex No II 8 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^140]: Inserted by Annex No II 8 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^141]: SR 172.021
+[^142]: SR 172.021
 [^143]: SR 281.1
-[^144]: Repealed by No I of the FA of 30 Sept. 2016, with effect from 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^145]: SR 281.1
-[^146]: SR 311.0
-[^147]: SR 313.0
-[^148]: SR 313.0
-[^149]: SR 313.0
-[^150]: SR 313.0
-[^151]: SR 311.0
-[^152]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^144]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^145]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^146]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^147]: Repealed by No I of the FA of 30 Sept. 2016, with effect from 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^148]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^149]: SR 281.1
+[^150]: Repealed by No I of the FA of 30 Sept. 2016, with effect from 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^151]: SR 281.1
+[^152]: SR 311.0
 [^153]: SR 313.0
-[^154]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^155]: Repealed by No I of the FA of 30 Sept. 2016, with effect from 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^156]: SR 311.0
-[^157]: SR 192.12
-[^158]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^159]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^160]: [AS 2000 1300, 1134;2001 3086;2002 1480;2004 4719 Annex No II 5; 2005 4545 Annex No 2;2006 2197 Annex No 52, 2673, 5379 Annex No II 5;2007 1411 Annex No 7, 3425 Annex No 1, 6637 Annex No II 5]
-[^161]: The amendments may be consulted under AS 2009 5203.
-[^162]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^163]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615). The correction by the Federal Assembly Drafting Committee dated 30 Aug. 2017 concerns the Italian text only (AS 2017 4857).
-[^164]: The deadline for a referendum for this Act expired on 1 Oct. 2009 (BBI 2009 4407).
-[^165]: Art. 78 para. 4 comes into force on 1 Jan. 2012 (AS 2011 4737).
-[^166]: AS 2011 1167; BBl 2008 7733. No longer relevant because of Art. 21 para. 2 No 28 let. c above, in force since 1 Jan. 2018.
+[^154]: SR 313.0
+[^155]: SR 313.0
+[^156]: SR 313.0
+[^157]: SR 311.0
+[^158]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^159]: SR 313.0
+[^160]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^161]: Repealed by No I of the FA of 30 Sept. 2016, with effect from 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^162]: SR 311.0
+[^163]: SR 192.12
+[^164]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^165]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^166]: [AS 2000 1300, 1134;2001 3086;2002 1480;2004 4719 Annex No II 5; 2005 4545 Annex No 2;2006 2197 Annex No 52, 2673, 5379 Annex No II 5;2007 1411 Annex No 7, 3425 Annex No 1, 6637 Annex No II 5]
+[^167]: The amendments may be consulted under AS 2009 5203.
+[^168]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^169]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615). The correction by the Federal Assembly Drafting Committee dated 30 Aug. 2017 concerns the Italian text only (AS 2017 4857).
+[^170]: The deadline for a referendum for this Act expired on 1 Oct. 2009 (BBI 2009 4407).
+[^171]: Art. 78 para. 4 comes into force on 1 Jan. 2012 (AS 2011 4737).
+[^172]: AS 2011 1167; BBl 2008 7733. No longer relevant because of Art. 21 para. 2 No 28 let. c above, in force since 1 Jan. 2018.

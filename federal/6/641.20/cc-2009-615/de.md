@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/615"
 title: "Bundesgesetz vom 12. Juni 2009 über die Mehrwertsteuer (Mehrwertsteuergesetz, MWSTG)"
 short: "MWSTG"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2009-615-20230101-de-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2009-615-20230901-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Mehrwertsteuer
 
 (Mehrwertsteuergesetz, MWSTG)
 
-vom 12. Juni 2009 (Stand am 1. Januar 2023)
+vom 12. Juni 2009 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -365,7 +365,7 @@ Von der Steuer ausgenommen sind:
 - 22. die Lieferung von im Inland gültigen Postwertzeichen und sonstigen amtlichen Wertzeichen höchstens zum aufgedruckten Wert;
 - 23.[^36] die Umsätze bei Geldspielen, soweit die Bruttospielerträge der Spielbankenabgabe nach Artikel 119 des Geldspielgesetzes vom 29. September 2017[^37] unterliegen oder der damit erzielte Reingewinn vollumfänglich für gemeinnützige Zwecke im Sinne von Artikel 125 des genannten Gesetzes verwendet wird;
 - 24. die Lieferung gebrauchter beweglicher Gegenstände, die ausschliesslich zur Erbringung von nach diesem Artikel von der Steuer ausgenommenen Leistungen verwendet wurden;
-- 25.[^38] ...
+- 25.[^38] …
 - 26. die Veräusserung von im eigenen Betrieb gewonnenen Erzeugnissen der Landwirtschaft, der Forstwirtschaft sowie der Gärtnerei durch Landwirte und Landwirtinnen, Forstwirte und Forstwirtinnen oder Gärtner und Gärtnerinnen sowie der Verkauf von Vieh durch Viehhändler und Viehhändlerinnen und der Verkauf von Milch durch Milchsammelstellen an milchverarbeitende Betriebe;
 - 27. Bekanntmachungsleistungen, die gemeinnützige Organisationen zugunsten Dritter oder Dritte zugunsten gemeinnütziger Organisationen erbringen;
 - 28.[^39]
@@ -911,7 +911,7 @@ Kein Verzugszins wird erhoben, wenn:
   - 1. wieder ausgeführt werden, oder
   - 2. in ein anderes Zollverfahren übergeführt werden (Art. 47 ZG);
 - c<sup>bis</sup>.[^100] bei bedingt veranlagten Gegenständen der Importeur oder die Importeurin im Zeitpunkt der Annahme der Zollanmeldung im Inland als steuerpflichtige Person eingetragen war;
-- d.[^101] ...
+- d.[^101] …
 - e. die Gegenstände periodisch zum Zollveranlagungsverfahren anzumelden sind (Art. 42 Abs. 1 Bst. c ZG) oder aufgrund eines vereinfachten Zollveranlagungsverfahrens nachträglich veranlagt werden (Art. 42 Abs. 2 ZG) und der Importeur oder die Importeurin im Zeitpunkt der Einfuhr im Inland als steuerpflichtige Person eingetragen war.
 
 ###### Art. 59 Anspruch auf Steuerrückerstattung und Verjährung
@@ -1141,13 +1141,24 @@ Keine Geheimhaltungspflicht besteht:
 
 ###### Art. 76[^121] Datenbearbeitung
 
-<sup>1</sup> Die ESTV darf zur Erfüllung ihrer gesetzlichen Aufgaben besonders schützenswerte Personendaten und Persönlichkeitsprofile bearbeiten, einschliesslich Daten über administrative und strafrechtliche Verfolgungen und Sanktionen.
+<sup>1</sup> Die ESTV darf zur Erfüllung ihrer gesetzlichen Aufgaben besonders schützenswerte Personendaten, einschliesslich Daten über verwaltungs- und strafrechtliche Verfolgungen und Sanktionen, bearbeiten.[^122]
 
-<sup>2</sup> …[^122]
+<sup>2</sup> …[^123]
 
-###### Art. 76a[^123] Informationssystem
+<sup>3</sup>
 
-<sup>1</sup> Die ESTV betreibt ein Informationssystem zur Bearbeitung von Personendaten sowie von besonders schützenswerten Daten über administrative und strafrechtliche Verfolgungen und Sanktionen und von Persönlichkeitsprofilen.
+Zur Erfüllung ihrer Aufgaben ist sie überdies zum Profiling, einschliesslich zum Profiling mit hohem Risiko, nach dem Datenschutzgesetz vom 25. September 2020[^124] befugt:
+
+- a. für die Überprüfung und Kontrolle;
+- b. für die Feststellung der Steuerpflicht;
+- c. für die Erhebung der Steuer;
+- d. für die Verhinderung und Verfolgung von Widerhandlungen;
+- e. für die Analyse und Erstellung von Risikoprofilen;
+- f. für die Erstellung von Statistiken.[^125]
+
+###### Art. 76a[^126] Informationssystem
+
+<sup>1</sup> Die ESTV betreibt ein Informationssystem zur Bearbeitung von Personendaten einschliesslich besonders schützenswerter Daten über verwaltungs- und strafrechtliche Verfolgungen und Sanktionen.[^127]
 
 <sup>2</sup>
 
@@ -1175,25 +1186,27 @@ Das Informationssystem kann folgende Personendaten, einschliesslich besonders sc
 - d. Angaben über die Steuerverhältnisse;
 - e. Angaben über die Schuldverhältnisse und Forderungszessionen;
 - f. Angaben über Betreibungs-, Konkurs- und Arrestverfahren;
-- g. Persönlichkeitsprofile nach Artikel 3 Buchstabe d des Bundesgesetzes vom 19. Juni 1992[^124] über den Datenschutz;
+- g.[^128] …
 - h. Angaben über die Befolgung von steuerrechtlichen Pflichten;
 - i. Angaben über Verdacht auf Widerhandlungen;
 - j. Angaben über Straftaten, beschlagnahmte Gegenstände und Beweismittel;
 - k. Angaben über Administrativ- und Strafverfahren sowie Amts- und Rechtshilfeverfahren.
 
-###### Art. 76b[^125] Datenbekanntgabe
+<sup>4</sup> Der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte erhält für seine Aufsichtstätigkeit Zugang zum Informationssystem der ESTV.[^129]
 
-<sup>1</sup> Die Eidgenössische Finanzkontrolle hat zur Erfüllung ihrer gesetzlichen Aufgaben nach Artikel 10 des Finanzkontrollgesetzes vom 28. Juni 1967[^126] Zugang zum Informationssystem der ESTV.
+###### Art. 76b[^130] Datenbekanntgabe
 
-<sup>2</sup> Die ESTV darf den im BAZG mit der Erhebung und dem Einzug der Mehrwertsteuer sowie mit der Durchführung von Straf- und Administrativverfahren betrauten Personen die Daten nach Artikel 76*a* Absatz 3 bekannt geben oder im Abrufverfahren zugänglich machen, sofern dies für die Erfüllung von deren Aufgaben nötig ist.
+<sup>1</sup> Die Eidgenössische Finanzkontrolle hat zur Erfüllung ihrer gesetzlichen Aufgaben nach Artikel 10 des Finanzkontrollgesetzes vom 28. Juni 1967[^131] Zugang zum Informationssystem der ESTV.
 
-###### Art. 76c[^127] Aufbewahrung der Daten und Dokumente
+<sup>2</sup> Die ESTV darf den im BAZG mit der Erhebung und dem Einzug der Mehrwertsteuer sowie mit der Durchführung von Straf- und Administrativverfahren betrauten Personen die Personendaten aus einem Profiling, einschliesslich aus einem Profiling mit hohem Risiko, nach Artikel 76 Absatz 3 und die Daten nach Artikel 76*a* Absatz 3 bekannt geben oder im Abrufverfahren zugänglich machen, sofern dies für die Erfüllung von dessen Aufgaben nötig ist.[^132]
+
+###### Art. 76c[^133] Aufbewahrung der Daten und Dokumente
 
 <sup>1</sup> Daten und Dokumente, die in Anwendung dieses Gesetzes genutzt und bearbeitet werden, sind sorgfältig und systematisch aufzubewahren und vor schädlichen Einwirkungen zu schützen.
 
 <sup>2</sup> Die gestützt auf diese Bestimmung aufbewahrten Dokumente sind den Originalen gleichgestellt.
 
-###### Art. 76d[^128] Ausführungsbestimmungen
+###### Art. 76d[^134] Ausführungsbestimmungen
 
 Der Bundesrat erlässt Ausführungsbestimmungen über:
 
@@ -1204,7 +1217,7 @@ Der Bundesrat erlässt Ausführungsbestimmungen über:
 - e. die Aufbewahrungsdauer der Daten; und
 - f. die Archivierung und Vernichtung der Daten.
 
-### 3. Abschnitt: Sicherstellung der korrekten Steuerentrichtung[^129]
+### 3. Abschnitt: Sicherstellung der korrekten Steuerentrichtung[^135]
 
 ###### Art. 77 Überprüfung
 
@@ -1228,11 +1241,11 @@ Feststellungen, die Dritte betreffen und bei einer Kontrolle nach den Absätzen 
 
 - a. der Schweizerischen Nationalbank;
 - b. einer Pfandbriefzentrale;
-- c. einer Bank oder Sparkasse im Sinne des Bankengesetzes vom 8. November 1934[^130];
-- d. bei einem Finanzinstitut im Sinne des Finanzinstitutsgesetzes vom 15. Juni 2018[^131];
-- e. bei einer Finanzmarktinfrastruktur im Sinne des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015[^132].[^133]
+- c. einer Bank oder Sparkasse im Sinne des Bankengesetzes vom 8. November 1934[^136];
+- d. bei einem Finanzinstitut im Sinne des Finanzinstitutsgesetzes vom 15. Juni 2018[^137];
+- e. bei einer Finanzmarktinfrastruktur im Sinne des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015[^138].[^139]
 
-<sup>7</sup> Die Berufsgeheimnisse nach dem Bankengesetz, nach dem Finanzinstitutsgesetz und nach dem Finanzmarktinfrastrukturgesetz sind zu wahren.[^134]
+<sup>7</sup> Die Berufsgeheimnisse nach dem Bankengesetz, nach dem Finanzinstitutsgesetz und nach dem Finanzmarktinfrastrukturgesetz sind zu wahren.[^140]
 
 ###### Art. 79 Ermessenseinschätzung
 
@@ -1248,7 +1261,7 @@ Erwachsen der steuerpflichtigen Person aus der genauen Feststellung einzelner f�
 
 ###### Art. 81 Grundsätze
 
-<sup>1</sup> Die Vorschriften des VwVG[^135] sind anwendbar. Artikel 2 Absatz 1 VwVG findet auf das Mehrwertsteuerverfahren keine Anwendung.
+<sup>1</sup> Die Vorschriften des VwVG[^141] sind anwendbar. Artikel 2 Absatz 1 VwVG findet auf das Mehrwertsteuerverfahren keine Anwendung.
 
 <sup>2</sup> Die Behörden stellen den rechtserheblichen Sachverhalt von Amtes wegen fest.
 
@@ -1289,7 +1302,7 @@ Die ESTV trifft von Amtes wegen oder auf Verlangen der steuerpflichtigen Person 
 
 ###### Art. 85 Revision, Erläuterung und Berichtigung
 
-Auf die Revision, Erläuterung und Berichtigung von Einschätzungsmitteilungen, Verfügungen und Einspracheentscheiden der ESTV sind die Artikel 66–69 VwVG[^136] anwendbar.
+Auf die Revision, Erläuterung und Berichtigung von Einschätzungsmitteilungen, Verfügungen und Einspracheentscheiden der ESTV sind die Artikel 66–69 VwVG[^142] anwendbar.
 
 ## 6. Kapitel: Bezug
 
@@ -1305,9 +1318,9 @@ Auf die Revision, Erläuterung und Berichtigung von Einschätzungsmitteilungen, 
 
 <sup>5</sup> Hat die ESTV den in Betreibung gesetzten provisorisch geschuldeten Steuerbetrag nach pflichtgemässem Ermessen bestimmt, so kann gegen den Einspracheentscheid beim Bundesverwaltungsgericht Beschwerde geführt werden. Die Beschwerde hat keine aufschiebende Wirkung, es sei denn, das Gericht ordne diese auf begründetes Ersuchen hin an. Das Bundesverwaltungsgericht entscheidet endgültig.
 
-<sup>6</sup> Artikel 85*a* des Bundesgesetzes vom 11. April 1889[^137] über Schuldbetreibung und Konkurs (SchKG) ist nicht anwendbar.
+<sup>6</sup> Artikel 85*a* des Bundesgesetzes vom 11. April 1889[^143] über Schuldbetreibung und Konkurs (SchKG) ist nicht anwendbar.
 
-<sup>7</sup> Der Einzug eines Steuerbetrags nach Absatz 2 berührt die Festsetzung nach den Artikeln 72, 78 und 82 der endgültigen Steuerforderung nicht. Unterbleibt die Festsetzung der Steuerforderung wegen Untätigkeit der steuerpflichtigen Person, insbesondere weil diese weder Mängel nach Artikel 72 korrigiert noch eine Verfügung nach Artikel 82 verlangt, so gelten mit Eintritt der Festsetzungsverjährung auch die von der ESTV nach Absatz 2 bestimmten Steuerbeträge als Steuerforderung.[^138]
+<sup>7</sup> Der Einzug eines Steuerbetrags nach Absatz 2 berührt die Festsetzung nach den Artikeln 72, 78 und 82 der endgültigen Steuerforderung nicht. Unterbleibt die Festsetzung der Steuerforderung wegen Untätigkeit der steuerpflichtigen Person, insbesondere weil diese weder Mängel nach Artikel 72 korrigiert noch eine Verfügung nach Artikel 82 verlangt, so gelten mit Eintritt der Festsetzungsverjährung auch die von der ESTV nach Absatz 2 bestimmten Steuerbeträge als Steuerforderung.[^144]
 
 <sup>8</sup> Anstelle einer Zahlung des Steuerbetrags kann die steuerpflichtige Person auch Sicherheiten gemäss Artikel 93 Absatz 7 leisten.
 
@@ -1331,7 +1344,7 @@ Vorbehalten bleiben:
 - b. die Verwendung des Überschusses zur Steuersicherung nach Artikel 94 Absatz 1;
 - c. die Verwendung des Überschusses zur Verrechnung unter Bundesstellen.
 
-<sup>3</sup> Die steuerpflichtige Person kann bezahlte, aber nicht geschuldete Steuern zurückfordern, sofern die Steuerforderung noch nicht rechtskräftig ist.[^139]
+<sup>3</sup> Die steuerpflichtige Person kann bezahlte, aber nicht geschuldete Steuern zurückfordern, sofern die Steuerforderung noch nicht rechtskräftig ist.[^145]
 
 <sup>4</sup> Erfolgt die Auszahlung des Überschusses nach Absatz 1 oder die Rückerstattung nach Absatz 3 später als 60 Tage nach Eintreffen der Steuerabrechnung beziehungsweise der schriftlichen Geltendmachung des Anspruches bei der ESTV, so wird für die Zeit vom 61. Tag bis zur Auszahlung oder Rückerstattung ein Vergütungszins ausgerichtet.
 
@@ -1339,13 +1352,13 @@ Vorbehalten bleiben:
 
 <sup>1</sup> Wird der Anspruch auf Steuern, Zinsen, Kosten und Bussen nicht befriedigt, so leitet die ESTV die Betreibung ein und trifft alle zweckdienlichen zivil- und vollstreckungsrechtlichen Vorkehrungen.
 
-<sup>2</sup> Ist die Steuerforderung noch nicht rechtskräftig und wird sie bestritten, so erlässt die ESTV eine Verfügung. Bis eine rechtskräftige Verfügung vorliegt, unterbleibt die endgültige Kollokation.[^140]
+<sup>2</sup> Ist die Steuerforderung noch nicht rechtskräftig und wird sie bestritten, so erlässt die ESTV eine Verfügung. Bis eine rechtskräftige Verfügung vorliegt, unterbleibt die endgültige Kollokation.[^146]
 
 <sup>3</sup> Wird in der Betreibung Recht vorgeschlagen, so eröffnet die steuerpflichtige Person das Verfahren um Rechtsöffnung. Für die Beseitigung des Rechtsvorschlages ist die ESTV zuständig.
 
-<sup>4</sup> ...[^141]
+<sup>4</sup> …[^147]
 
-<sup>5</sup> Die ESTV muss die Steuerforderung in die öffentlichen Inventare oder auf Rechnungsrufe eingeben.[^142]
+<sup>5</sup> Die ESTV muss die Steuerforderung in die öffentlichen Inventare oder auf Rechnungsrufe eingeben.[^148]
 
 <sup>6</sup> Die im Rahmen von Zwangsvollstreckungsverfahren anfallenden Steuern stellen Verwertungskosten dar.
 
@@ -1373,7 +1386,7 @@ Vorbehalten bleiben:
 
 <sup>5</sup> Die Verjährung tritt in jedem Fall zehn Jahre nach Ablauf des Jahres ein, in dem der Anspruch rechtskräftig geworden ist.
 
-<sup>6</sup> Wird über eine Steuerforderung ein Verlustschein ausgestellt, so richtet sich die Bezugsverjährung nach den Bestimmungen des SchKG[^143].
+<sup>6</sup> Wird über eine Steuerforderung ein Verlustschein ausgestellt, so richtet sich die Bezugsverjährung nach den Bestimmungen des SchKG[^149].
 
 ###### Art. 92 Steuererlass
 
@@ -1393,7 +1406,7 @@ Die ESTV kann rechtskräftig festgesetzte Steuern ganz oder teilweise erlassen, 
 
 <sup>5</sup> Das Steuererlassverfahren ist kostenfrei. Dem Gesuchsteller oder der Gesuchstellerin können indessen die Kosten ganz oder teilweise auferlegt werden, wenn er oder sie ein offensichtlich unbegründetes Gesuch eingereicht hat.
 
-<sup>6</sup> ...[^144]
+<sup>6</sup> …[^150]
 
 ## 7. Kapitel: Steuersicherung
 
@@ -1411,7 +1424,7 @@ Die ESTV kann Steuern, Zinsen und Kosten, auch wenn sie weder rechtskräftig fes
 
 <sup>2</sup> Verzichtet die steuerpflichtige Person auf die Befreiung von der Steuerpflicht (Art. 11) oder optiert sie für die Versteuerung von ausgenommenen Leistungen (Art. 22), so kann die ESTV von ihr die Leistung von Sicherheiten gemäss Absatz 7 verlangen.
 
-<sup>3</sup> Die Sicherstellungsverfügung hat den Rechtsgrund der Sicherstellung, den sicherzustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt, anzugeben; sie gilt als Arrestbefehl im Sinne von Artikel 274 SchKG[^145]. Die Einsprache gegen die Sicherstellungsverfügung ist ausgeschlossen.
+<sup>3</sup> Die Sicherstellungsverfügung hat den Rechtsgrund der Sicherstellung, den sicherzustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt, anzugeben; sie gilt als Arrestbefehl im Sinne von Artikel 274 SchKG[^151]. Die Einsprache gegen die Sicherstellungsverfügung ist ausgeschlossen.
 
 <sup>4</sup> Gegen die Verfügung kann beim Bundesverwaltungsgericht Beschwerde geführt werden.
 
@@ -1468,7 +1481,7 @@ Mit Busse bis zu 800 000 Franken wird bestraft, wer die Steuerforderung zulasten
 
 ###### Art. 97 Strafzumessung und qualifizierte Steuerhinterziehung
 
-1 Die Busse wird in Anwendung von Artikel 106 Absatz 3 des Strafgesetzbuches[^146] (StGB) bemessen; dabei kann Artikel 34 StGB sinngemäss herangezogen werden. Sofern der durch die Tat erzielte Steuervorteil höher ist als die Strafdrohung, kann die Busse bei vorsätzlicher Begehung bis zum Doppelten des Steuervorteils erhöht werden.
+1 Die Busse wird in Anwendung von Artikel 106 Absatz 3 des Strafgesetzbuches[^152] (StGB) bemessen; dabei kann Artikel 34 StGB sinngemäss herangezogen werden. Sofern der durch die Tat erzielte Steuervorteil höher ist als die Strafdrohung, kann die Busse bei vorsätzlicher Begehung bis zum Doppelten des Steuervorteils erhöht werden.
 
 2 Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um die Hälfte erhöht. Zugleich kann auf eine Freiheitsstrafe von bis zu zwei Jahren erkannt werden. Als erschwerende Umstände gelten:
 
@@ -1495,11 +1508,11 @@ Wer Gegenstände, von denen er weiss oder annehmen muss, dass die darauf geschul
 
 ###### Art. 100 Widerhandlung im Geschäftsbetrieb
 
-Fällt eine Busse von höchstens 100 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 VStrR[^147] strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann die Behörde von einer Verfolgung dieser Personen absehen und an ihrer Stelle den Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilen.
+Fällt eine Busse von höchstens 100 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 VStrR[^153] strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann die Behörde von einer Verfolgung dieser Personen absehen und an ihrer Stelle den Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilen.
 
 ###### Art. 101 Konkurrenz
 
-<sup>1</sup> Die Artikel 7, 9, 11 und 12 Absatz 4 und 13 VStrR[^148] sind nicht anwendbar.
+<sup>1</sup> Die Artikel 7, 9, 11 und 12 Absatz 4 und 13 VStrR[^154] sind nicht anwendbar.
 
 <sup>2</sup> Eine Bestrafung nach Artikel 98 Buchstabe a dieses Gesetzes schliesst eine Bestrafung nach den Artikeln 96 und 97 nicht aus.
 
@@ -1520,19 +1533,19 @@ Zeigt die steuerpflichtige Person eine Widerhandlung gegen dieses Gesetz an, bev
 
 <sup>2</sup> Zeigt eine nicht steuerpflichtige Person, die eine Widerhandlung gegen dieses Gesetz begangen oder an einer solchen teilgenommen hat, die Widerhandlung an, so wird von einer Strafverfolgung abgesehen.
 
-<sup>3</sup> Die Selbstanzeige einer juristischen Person erfolgt durch ihre Organe oder Vertreter und Vertreterinnen. Die Solidarhaftung gemäss Artikel 12 Absatz 3 VStrR[^149] der Organe oder der Vertreter und Vertreterinnen wird aufgehoben und von einer Strafverfolgung wird abgesehen.
+<sup>3</sup> Die Selbstanzeige einer juristischen Person erfolgt durch ihre Organe oder Vertreter und Vertreterinnen. Die Solidarhaftung gemäss Artikel 12 Absatz 3 VStrR[^155] der Organe oder der Vertreter und Vertreterinnen wird aufgehoben und von einer Strafverfolgung wird abgesehen.
 
 <sup>4</sup> Eine Korrektur der Abrechnung nach Artikel 72 Absatz 2 gilt als Selbstanzeige.
 
 ###### Art. 103 Strafverfolgung
 
-<sup>1</sup> Auf die Strafverfolgung ist mit Ausnahme der Artikel 63 Absätze 1 und 2, 69 Absatz 2, 73 Absatz 1 letzter Satz sowie 77 Absatz 4 das VStrR[^150] anwendbar.
+<sup>1</sup> Auf die Strafverfolgung ist mit Ausnahme der Artikel 63 Absätze 1 und 2, 69 Absatz 2, 73 Absatz 1 letzter Satz sowie 77 Absatz 4 das VStrR[^156] anwendbar.
 
 <sup>2</sup> Die Strafverfolgung obliegt bei der Inlandsteuer und bei der Bezugsteuer der ESTV, bei der Einfuhrsteuer dem BAZG.
 
 <sup>3</sup> In Strafsachen mit engem Sachzusammenhang, bei denen sowohl die Zuständigkeit der ESTV als auch die des BAZG gegeben ist, kann die ESTV im Einvernehmen mit dem BAZG die Vereinigung der Strafverfolgung bei einer der beiden Behörden beschliessen.
 
-<sup>4</sup> Die Strafverfolgung kann unterbleiben, wenn Schuld und Tatfolgen gering sind (Art. 52 StGB[^151]). In diesen Fällen wird eine Nichtanhandnahme- oder Einstellungsverfügung erlassen.
+<sup>4</sup> Die Strafverfolgung kann unterbleiben, wenn Schuld und Tatfolgen gering sind (Art. 52 StGB[^157]). In diesen Fällen wird eine Nichtanhandnahme- oder Einstellungsverfügung erlassen.
 
 <sup>5</sup> Hat die zuständige Behörde auch andere strafbare Handlungen, für welche das VStrR anwendbar ist, zu untersuchen oder zu beurteilen, so gilt Absatz 1 für alle strafbaren Handlungen.
 
@@ -1553,13 +1566,13 @@ Zeigt die steuerpflichtige Person eine Widerhandlung gegen dieses Gesetz an, bev
 Das Recht, eine Strafuntersuchung einzuleiten, verjährt:
 
 - a. bei Verletzung von Verfahrenspflichten: im Zeitpunkt der Rechtskraft der Steuerforderung, welche im Zusammenhang mit dieser Tat steht;
-- b.[^152]
+- b.[^158]
   im Bereich der Inland- und der Bezugsteuer:
   - 1. bei Übertretungen nach Artikel 96 Absätze 1–3: sechs Monate nach Eintritt der Rechtskraft der entsprechenden Steuerforderung,
   - 2. bei der Steuerhinterziehung nach Artikel 96 Absatz 4: zwei Jahre nach Eintritt der Rechtskraft der entsprechenden Steuerforderung,
-  - 3. bei Vergehen nach Artikel 97 Absatz 2 sowie bei Vergehen nach den Artikeln 14–17 VStrR[^153]: sieben Jahre nach Ablauf der betreffenden Steuerperiode;
-- c.[^154] im Bereich der Einfuhrsteuer: für alle Vergehen und Übertretungen nach den Artikeln 96, 97 Absatz 2 und 99 sowie bei Vergehen nach den Artikeln 14–17 VStrR: in sieben Jahren;
-- d. und e.[^155] ...
+  - 3. bei Vergehen nach Artikel 97 Absatz 2 sowie bei Vergehen nach den Artikeln 14–17 VStrR[^159]: sieben Jahre nach Ablauf der betreffenden Steuerperiode;
+- c.[^160] im Bereich der Einfuhrsteuer: für alle Vergehen und Übertretungen nach den Artikeln 96, 97 Absatz 2 und 99 sowie bei Vergehen nach den Artikeln 14–17 VStrR: in sieben Jahren;
+- d. und e.[^161] …
 
 <sup>2</sup> Die Verfolgungsverjährung tritt nicht mehr ein, wenn vor Ablauf der Verjährungsfrist eine Strafverfügung oder ein erstinstanzliches Urteil ergangen ist.
 
@@ -1574,7 +1587,7 @@ Die Verjährung für die Leistungs- und Rückleistungspflicht gemäss Artikel 12
 
 ###### Art. 106 Bezug und Verjährung der Bussen und Kosten
 
-<sup>1</sup> Die im Steuerstrafverfahren auferlegten Bussen und Kosten werden im Verfahren nach den Artikeln 86–90 bezogen. Artikel 36 StGB[^156] ist anwendbar.
+<sup>1</sup> Die im Steuerstrafverfahren auferlegten Bussen und Kosten werden im Verfahren nach den Artikeln 86–90 bezogen. Artikel 36 StGB[^162] ist anwendbar.
 
 <sup>2</sup> Die Bezugsverjährung richtet sich nach Artikel 91.
 
@@ -1588,9 +1601,9 @@ Die Verjährung für die Leistungs- und Rückleistungspflicht gemäss Artikel 12
 
 Der Bundesrat:
 
-- a. regelt die Entlastung von der Mehrwertsteuer für Begünstigte nach Artikel 2 des Gaststaatgesetzes vom 22. Juni 2007[^157], die von der Steuerpflicht befreit sind;
+- a. regelt die Entlastung von der Mehrwertsteuer für Begünstigte nach Artikel 2 des Gaststaatgesetzes vom 22. Juni 2007[^163], die von der Steuerpflicht befreit sind;
 - b. bestimmt, unter welchen Voraussetzungen den Abnehmern und Abnehmerinnen mit Wohn- oder Geschäftssitz im Ausland die Steuer auf den an sie im Inland ausgeführten Leistungen sowie auf ihren Einfuhren bei Gewährung des Gegenrechts durch das Land ihres Wohn- oder Geschäftssitzes vergütet werden kann; dabei haben grundsätzlich die gleichen Anforderungen zu gelten, wie sie bei inländischen steuerpflichtigen Personen in Bezug auf den Vorsteuerabzug bestehen;
-- c.[^158] regelt die mehrwertsteuerrechtliche Behandlung von Leistungen an Personen, die zum Personal gehören und zugleich eng verbundene Personen sind; er beachtet dabei die Behandlung dieser Leistungen bei der direkten Bundessteuer und kann Ausnahmen von Artikel 24 Absatz 2 festlegen.
+- c.[^164] regelt die mehrwertsteuerrechtliche Behandlung von Leistungen an Personen, die zum Personal gehören und zugleich eng verbundene Personen sind; er beachtet dabei die Behandlung dieser Leistungen bei der direkten Bundessteuer und kann Ausnahmen von Artikel 24 Absatz 2 festlegen.
 
 <sup>2</sup> Der Bundesrat kann von diesem Gesetz abweichende Bestimmungen über die Besteuerung der Umsätze und der Einfuhr von Münz- und Feingold erlassen.
 
@@ -1606,7 +1619,7 @@ Das EFD:
 
 ###### Art. 109 Konsultativgremium
 
-<sup>1</sup> Der Bundesrat kann ein Konsultativgremium, bestehend aus Vertretern und Vertreterinnen der steuerpflichtigen Personen, der Kantone, der Wissenschaft, der Steuerpraxis und der Konsumenten und Konsumentinnen, einsetzen.[^159]
+<sup>1</sup> Der Bundesrat kann ein Konsultativgremium, bestehend aus Vertretern und Vertreterinnen der steuerpflichtigen Personen, der Kantone, der Wissenschaft, der Steuerpraxis und der Konsumenten und Konsumentinnen, einsetzen.[^165]
 
 <sup>2</sup> Das Konsultativgremium berät Anpassungen dieses Gesetzes sowie der gestützt darauf erlassenen Ausführungsbestimmungen und Praxisfestlegungen bezüglich der Auswirkungen auf die steuerpflichtigen Personen und die Volkswirtschaft.
 
@@ -1616,13 +1629,13 @@ Das EFD:
 
 ###### Art. 110 Aufhebung bisherigen Rechts
 
-Das Mehrwertsteuergesetz vom 2. September 1999[^160] wird aufgehoben.
+Das Mehrwertsteuergesetz vom 2. September 1999[^166] wird aufgehoben.
 
 ###### Art. 111 Änderung bisherigen Rechts
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-...[^161]
+…[^167]
 
 ## 3. Kapitel: Übergangsbestimmungen
 
@@ -1650,11 +1663,11 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
 ###### Art. 115 Änderung der Steuersätze
 
-<sup>1</sup> Bei einer Änderung der Steuersätze gelten die Artikel 112 und 113 sinngemäss. Der Bundesrat passt die in Artikel 37 Absatz 1 festgelegten Höchstbeträge angemessen an.[^162]
+<sup>1</sup> Bei einer Änderung der Steuersätze gelten die Artikel 112 und 113 sinngemäss. Der Bundesrat passt die in Artikel 37 Absatz 1 festgelegten Höchstbeträge angemessen an.[^168]
 
 <sup>2</sup> Für die Abrechnung der Steuerbeträge mit den bisherigen Sätzen sind den steuerpflichtigen Personen genügend lange Fristen einzuräumen, die sich nach der Natur der Liefer- und Dienstleistungsverträge richten.
 
-###### Art. 115a[^163] Übergangsbestimmung zur Änderung vom 30. September 2016
+###### Art. 115a[^169] Übergangsbestimmung zur Änderung vom 30. September 2016
 
 Auf Sammlerstücken wie Kunstgegenständen, Antiquitäten und dergleichen, für die bei Inkrafttreten der Änderung vom 30. September 2016 bereits Vorsteuer abgezogen wurde, ist der Vorsteuerabzug nicht rückgängig zu machen, sofern der Verkauf im Inland erfolgt und auf dem gesamten Verkaufspreis die Mehrwertsteuer entrichtet wird.
 
@@ -1662,13 +1675,13 @@ Auf Sammlerstücken wie Kunstgegenständen, Antiquitäten und dergleichen, für 
 
 ###### Art. 116
 
-<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.[^164]
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.[^170]
 
-<sup>2</sup> Es tritt unter Vorbehalt von Absatz 3 am 1. Januar 2010 in Kraft. Der Bundesrat bestimmt das Inkrafttreten der Artikel 34 Absatz 3 und 78 Absatz 4.[^165]
+<sup>2</sup> Es tritt unter Vorbehalt von Absatz 3 am 1. Januar 2010 in Kraft. Der Bundesrat bestimmt das Inkrafttreten der Artikel 34 Absatz 3 und 78 Absatz 4.[^171]
 
 <sup>3</sup> Wird das Referendum ergriffen und wird das Gesetz in der Volksabstimmung angenommen, so bestimmt der Bundesrat das Inkrafttreten.
 
-# Übergangsbestimmung zur Änderung vom 19. März 2010[^166]
+# Übergangsbestimmung zur Änderung vom 19. März 2010[^172]
 
 [^1]: SR 101
 [^2]: BBl 2008 6885
@@ -1791,48 +1804,54 @@ Auf Sammlerstücken wie Kunstgegenständen, Antiquitäten und dergleichen, für 
 [^119]: SR 631.0
 [^120]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
 [^121]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^122]: Aufgehoben durch Anhang Ziff. 18 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), mit Wirkung seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
-[^123]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^122]: Fassung gemäss Anhang 1 Ziff. II 49 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^123]: Aufgehoben durch Anhang Ziff. 18 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), mit Wirkung seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
 [^124]: SR 235.1
-[^125]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^126]: SR 614.0
-[^127]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^128]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^129]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^130]: SR 952.0
-[^131]: SR 954.1
-[^132]: SR 958.1
-[^133]: Fassung gemäss Anhang Ziff. II 8 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^134]: Eingefügt durch Anhang Ziff. II 8 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^135]: SR 172.021
-[^136]: SR 172.021
-[^137]: SR 281.1
-[^138]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^139]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^140]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^141]: Aufgehoben durch Ziff. I des BG vom 30. Sept. 2016, mit Wirkung seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^142]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^125]: Eingefügt durch Anhang 1 Ziff. II 49 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^126]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^127]: Fassung gemäss Anhang 1 Ziff. II 49 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^128]: Aufgehoben durch Anhang 1 Ziff. II 49 des Datenschutzgesetzes vom 25. Sept. 2020, mit Wirkung seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^129]: Eingefügt durch Anhang 1 Ziff. II 49 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^130]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^131]: SR 614.0
+[^132]: Fassung gemäss Anhang 1 Ziff. II 49 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^133]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^134]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^135]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^136]: SR 952.0
+[^137]: SR 954.1
+[^138]: SR 958.1
+[^139]: Fassung gemäss Anhang Ziff. II 8 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^140]: Eingefügt durch Anhang Ziff. II 8 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^141]: SR 172.021
+[^142]: SR 172.021
 [^143]: SR 281.1
-[^144]: Aufgehoben durch Ziff. I des BG vom 30. Sept. 2016, mit Wirkung seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^145]: SR 281.1
-[^146]: SR 311.0
-[^147]: SR 313.0
-[^148]: SR 313.0
-[^149]: SR 313.0
-[^150]: SR 313.0
-[^151]: SR 311.0
-[^152]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^144]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^145]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^146]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^147]: Aufgehoben durch Ziff. I des BG vom 30. Sept. 2016, mit Wirkung seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^148]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^149]: SR 281.1
+[^150]: Aufgehoben durch Ziff. I des BG vom 30. Sept. 2016, mit Wirkung seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^151]: SR 281.1
+[^152]: SR 311.0
 [^153]: SR 313.0
-[^154]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^155]: Aufgehoben durch Ziff. I des BG vom 30. Sept. 2016, mit Wirkung seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^156]: SR 311.0
-[^157]: SR 192.12
-[^158]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^159]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^160]: [AS 2000 1300, 1134; 2001 3086; 2002 1480; 2004 4719 Anhang Ziff. II 5; 2005 4545 Anhang Ziff. 2; 2006 2197 Anhang Ziff. 52, 2673, 5379 Anhang Ziff. II 5; 2007 1411 Anhang Ziff. 7, 3425 Anhang Ziff. 1, 6637 Anhang Ziff. II 5]
-[^161]: Die Änderungen können unter AS 2009 5203 konsultiert werden.
-[^162]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^163]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615). Die Berichtigung der RedK der BVers vom 30. Aug. 2017 betrifft nur den italienischen Text (AS 2017 4857).
-[^164]: Die Referendumsfrist für dieses Gesetz ist am 1. Oktober 2009 unbenützt abgelaufen (BBl 2009 4407).
-[^165]: Art. 78 Abs. 4 tritt am 1. Jan. 2012 in Kraft (AS 2011 4737).
-[^166]: AS 2011 1167; BBl 2008 7733. Gegenstandslos aufgrund von Art. 21 Abs. 2 Ziff. 28 Bst. c hiervor, in Kraft seit 1. Jan. 2018.
+[^154]: SR 313.0
+[^155]: SR 313.0
+[^156]: SR 313.0
+[^157]: SR 311.0
+[^158]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^159]: SR 313.0
+[^160]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^161]: Aufgehoben durch Ziff. I des BG vom 30. Sept. 2016, mit Wirkung seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^162]: SR 311.0
+[^163]: SR 192.12
+[^164]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^165]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^166]: [AS 2000 1300, 1134; 2001 3086; 2002 1480; 2004 4719 Anhang Ziff. II 5; 2005 4545 Anhang Ziff. 2; 2006 2197 Anhang Ziff. 52, 2673, 5379 Anhang Ziff. II 5; 2007 1411 Anhang Ziff. 7, 3425 Anhang Ziff. 1, 6637 Anhang Ziff. II 5]
+[^167]: Die Änderungen können unter AS 2009 5203 konsultiert werden.
+[^168]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^169]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615). Die Berichtigung der RedK der BVers vom 30. Aug. 2017 betrifft nur den italienischen Text (AS 2017 4857).
+[^170]: Die Referendumsfrist für dieses Gesetz ist am 1. Oktober 2009 unbenützt abgelaufen (BBl 2009 4407).
+[^171]: Art. 78 Abs. 4 tritt am 1. Jan. 2012 in Kraft (AS 2011 4737).
+[^172]: AS 2011 1167; BBl 2008 7733. Gegenstandslos aufgrund von Art. 21 Abs. 2 Ziff. 28 Bst. c hiervor, in Kraft seit 1. Jan. 2018.
