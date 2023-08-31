@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "761.1"
 title: "Gesetz über die Sozialhilfe"
 lang: "de"
-version: "2019-03-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/761.1/versions/712/show_as_json"
+version: "2023-09-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/761.1/versions/1492/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12238"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Sozialhilfe
 
 (Sozialhilfegesetz, SHG)
 
-vom 22.10.2014 (Stand 01.03.2019)
+vom 22.10.2014 (Stand 01.09.2023)
 
 Der Landrat von Nidwalden,
 
@@ -36,7 +36,7 @@ beschliesst:
 <sup>1</sup> Die Sozialhilfe gliedert sich in:
 
 - 1. die generelle Sozialhilfe, welche die fördernde Sozialhilfe und die vorbeugende Sozialhilfe umfasst;
-- 2. die individuelle Sozialhilfe, welche die persönliche Sozialhilfe, die wirtschaftliche Sozialhilfe und die Sonderhilfen umfasst.
+- 2. \* die individuelle Sozialhilfe, welche die persönliche Sozialhilfe, die wirtschaftliche Sozialhilfe und die Alimentenhilfe umfasst.
 
 ###### Art. 3 Subsidiarität 1. Selbstsorge
 
@@ -75,6 +75,16 @@ beschliesst:
 <sup>1</sup> Der Kanton hat jene Aufgaben zu erfüllen, die ihm durch die Gesetzgebung ausdrücklich übertragen werden.
 
 <sup>2</sup> Der Kanton stellt die Koordination sämtlicher Bestrebungen der öffentlichen und privaten Sozialhilfe sicher.
+
+###### Art. 8a \* Innerkantonale Zuständigkeitskonflikte
+
+<sup>1</sup> Die Direktion entscheidet bei Streitigkeiten zwischen Gemeinden über die Zuständigkeit. Die erstangerufene Gemeinde hat ein Gesuch einzureichen.
+
+<sup>2</sup> Gegen den Entscheid der Direktion können die beteiligten Gemeinden binnen 20 Tagen Beschwerde beim Verwaltungsgericht erheben.
+
+<sup>3</sup> Die erstangerufene Gemeinde ist für die Sozialhilfe vorleistungspflichtig.
+
+<sup>4</sup> Der Regierungsrat erlässt die erforderlichen Bestimmungen zu innerkantonalen Zuständigkeitskonflikten in einer Verordnung.
 
 # 2 Generelle Sozialhilfe
 
@@ -225,7 +235,9 @@ beschliesst:
 
 <sup>1</sup> Die Zuständigkeit richtet sich grundsätzlich nach Art. 7.
 
-<sup>2</sup> Die Aufenthaltsgemeinde ist zur Leistung von wirtschaftlicher Sozialhilfe verpflichtet, solange der Unterstützungswohnsitz der hilfebedürftigen Person nicht feststeht oder wenn eine Person unaufschiebbarer Hilfe bedarf.
+<sup>2</sup> Die Aufenthaltsgemeinde ist zur Leistung von wirtschaftlicher Sozialhilfe verpflichtet (Vorleistungspflicht), solange der Unterstützungswohnsitz der hilfebedürftigen Person nicht feststeht oder wenn eine Person unaufschiebbarer Hilfe bedarf. \*
+
+<sup>3</sup> Bestehen zwischen Gemeinden Streitigkeiten über die Zuständigkeit zur Vorleistungspflicht, ist die erstangerufene Gemeinde gemäss Art. 8a vorleistungspflichtig. \*
 
 ###### Art. 27 Verbot der Abschiebung
 
@@ -254,27 +266,15 @@ beschliesst:
 
 ### 3.2.4 Interkantonale Verhältnisse
 
-###### Art. 30 Allgemein
+###### Art. 30 \* …
 
-<sup>1</sup> Es gelten die Bestimmungen des Zuständigkeitsgesetzes[^3].
+## 3.3 Alimentenhilfe \*
 
-<sup>2</sup> Werden Personen mit Nidwaldner Kantonsbürgerrecht und mit ausserkantonalem Unterstützungswohnsitz gestützt auf Art. 16 des Zuständigkeitsgesetzes[^4] unterstützt, ist die Heimatgemeinde kostenersatzpflichtig.
+###### Art. 31 Inkassohilfe \*
 
-<sup>3</sup> Der Regierungsrat erlässt die erforderlichen Bestimmungen in einer Verordnung.
+<sup>1</sup> Der Kanton hat unterhaltsberechtigten Personen Inkassohilfe gemäss der Verordnung über die Inkassohilfe bei familienrechtlichen Unterhaltsansprüchen (Inkassohilfeverordnung, InkHV)[^3] zu leisten. \*
 
-## 3.3 Sonderhilfen
-
-###### Art. 31 Alimenteninkasso
-
-<sup>1</sup> Der Kanton hat unterhaltsberechtigten Personen Inkassohilfe zu leisten, wenn die Unterhaltspflichtigen ihrer Pflicht nicht oder nicht rechtzeitig nachkommen:
-
-- 1. für unterhaltsberechtigte Kinder;
-- 2. für gerichtlich getrennte oder geschiedene Ehegatten;
-- 3. für unterhaltsberechtigte Ehegatten während der Dauer des Scheidungsprozesses;
-- 4. für Partnerinnen oder Partner einer eingetragenen Partnerschaft nach gerichtlicher Aufhebung des Zusammenlebens;
-- 5. für Partnerinnen oder Partner während des Verfahrens der gerichtlichen Auflösung und nach der gerichtlichen Auflösung der eingetragenen Partnerschaft.
-
-<sup>2</sup> Die Inkassohilfe setzt einen anerkannten Rechtstitel voraus.
+<sup>2</sup> Die Inkassohilfe wird auch für die vor Einreichung des Gesuchs verfallenen Unterhaltsbeiträge und Familienzulagen geleistet, sofern diese nicht verjährt sind. \*
 
 <sup>3</sup> Der Regierungsrat erlässt die erforderlichen Bestimmungen in einer Verordnung.
 
@@ -282,7 +282,7 @@ beschliesst:
 
 <sup>1</sup> Die Politische Gemeinde hat Unterhaltsbeiträge gegenüber unterhaltsberechtigten Kindern zu bevorschussen, wenn die Unterhaltsbeiträge des Vaters oder der Mutter nicht oder nicht rechtzeitig eingehen.
 
-<sup>2</sup> Die Bevorschussung setzt einen anerkannten Rechtstitel voraus.
+<sup>2</sup> Die Bevorschussung setzt einen anerkannten Unterhaltstitel voraus. Der Regierungsrat regelt die anerkannten Unterhaltstitel in einer Verordnung. \*
 
 <sup>3</sup> Bevorschusst werden die laufenden Unterhaltsbeiträge, die nach der Unterzeichnung der Inkassovollmacht mit Abtretungserklärung fällig werden.
 
@@ -294,11 +294,11 @@ beschliesst:
 
 ###### Art. 33 2. Umfang
 
-<sup>1</sup> Die Bevorschussung richtet sich nach dem im anerkannten Rechtstitel genannten und nicht geleisteten Betrag.
+<sup>1</sup> Die Bevorschussung richtet sich nach dem im anerkannten Unterhaltstitel genannten und nicht geleisteten Betrag. \*
 
 <sup>2</sup> Die Bevorschussung erfolgt nur bis zu jenem Betrag, der zur Deckung des angemessenen Lebensunterhalts des unterhaltsberechtigten Kindes erforderlich ist.
 
-<sup>3</sup> Der Regierungsrat regelt die Bemessung der Bevorschussung unter Berücksichtigung des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)[^5] in einer Verordnung; er kann Abweichungen vom ELG vorsehen.
+<sup>3</sup> Der Regierungsrat regelt die Bemessung der Bevorschussung unter Berücksichtigung des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)[^4] in einer Verordnung; er kann Abweichungen vom ELG vorsehen.
 
 ###### Art. 34 3. Verlustscheine
 
@@ -310,9 +310,9 @@ beschliesst:
 
 ###### Art. 35 Grundsatz
 
-<sup>1</sup> Die Unterstützungspflicht der Verwandten gemäss den Bestimmungen des Schweizerischen Zivilgesetzbuches (ZGB)[^6] geht der wirtschaftlichen Sozialhilfe vor.
+<sup>1</sup> Die Unterstützungspflicht der Verwandten gemäss den Bestimmungen des Schweizerischen Zivilgesetzbuches (ZGB)[^5] geht der wirtschaftlichen Sozialhilfe vor.
 
-<sup>2</sup> Die kommunale Sozialbehörde ist zuständig, den Anspruch auf Unterstützung bei den Verwandten geltend zu machen; in Streitfällen hat sie eine Klage beim zuständigen Gericht gemäss Art. 329 ZGB[^7] einzureichen.
+<sup>2</sup> Die kommunale Sozialbehörde ist zuständig, den Anspruch auf Unterstützung bei den Verwandten geltend zu machen; in Streitfällen hat sie eine Klage beim zuständigen Gericht gemäss Art. 329 ZGB[^6] einzureichen.
 
 ## 3.5 Rückerstattung
 
@@ -334,7 +334,7 @@ beschliesst:
 
 <sup>1</sup> Der Rückerstattungsanspruch steht jedem Gemeinwesen zu, das Sozialhilfe entrichtet hat; hat sich eine andere Gemeinde oder der Kanton an den Unterstützungskosten beteiligt, ist der entsprechende Anteil aus den eingenommenen Beträgen weiterzuleiten.
 
-<sup>2</sup> Die Bestimmungen des Zuständigkeitsgesetzes[^8] bleiben vorbehalten.
+<sup>2</sup> Die Bestimmungen des Zuständigkeitsgesetzes[^7] bleiben vorbehalten.
 
 ###### Art. 39 Verjährung
 
@@ -346,7 +346,7 @@ beschliesst:
 
 <sup>1</sup> Der Gemeinderat ist die Sozialbehörde der Politischen Gemeinde; vorbehalten bleibt Art. 41 Abs. 3.
 
-<sup>2</sup> Er nimmt die Aufsicht über den Vollzug der Sozialhilfegesetzgebung[^9] in der Gemeinde wahr.
+<sup>2</sup> Er nimmt die Aufsicht über den Vollzug der Sozialhilfegesetzgebung[^8] in der Gemeinde wahr.
 
 ###### Art. 41 2. kommunale Sozialkommission
 
@@ -395,7 +395,7 @@ beschliesst:
 
 ###### Art. 47 Geheimhaltungspflicht
 
-<sup>1</sup> Die im Rahmen dieses Gesetzes tätigen Personen unterstehen dem Amtsgeheimnis im Sinne von Art. 320 des Schweizerischen Strafgesetzbuches (StGB)[^10].
+<sup>1</sup> Die im Rahmen dieses Gesetzes tätigen Personen unterstehen dem Amtsgeheimnis im Sinne von Art. 320 des Schweizerischen Strafgesetzbuches (StGB)[^9].
 
 ###### Art. 48 Polizeiliche Zuführung
 
@@ -412,9 +412,9 @@ beschliesst:
 - 1. die fördernde Sozialhilfe, wenn die Hilfeleistungen kantonal oder überkantonal angeboten werden (Art. 10 Ziff. 2);
 - 2. die vorbeugende Sozialhilfe (Art. 13);
 - 3. die persönliche Sozialhilfe (Art. 15) unter Vorbehalt von Art. 16;
-- 4. das Alimenteninkasso (Art. 31).
+- 4. \* die Inkassohilfe (Art. 31).
 
-<sup>3</sup> Muss eine Gemeinde gemäss Art. 21 ZUG[^11] sofortige Hilfe für Ausländerinnen und Ausländer leisten, die sich in der Schweiz aufhalten, hier aber keinen Wohnsitz haben, entschädigt der Kanton der jeweiligen Gemeinde denjenigen uneinbringlichen Betrag, der je Ereignis 50'000 Franken übersteigt. \*
+<sup>3</sup> Muss eine Gemeinde gemäss Art. 21 ZUG[^10] sofortige Hilfe für Ausländerinnen und Ausländer leisten, die sich in der Schweiz aufhalten, hier aber keinen Wohnsitz haben, entschädigt der Kanton der jeweiligen Gemeinde denjenigen uneinbringlichen Betrag, der je Ereignis 50'000 Franken übersteigt. \*
 
 ###### Art. 50 2. Gemeinden
 
@@ -429,7 +429,7 @@ beschliesst:
 
 <sup>3</sup> Sie haben dem Kanton die Kosten für die wirtschaftliche Sozialhilfe gemäss Art. 28 Abs. 1 Ziff. 4 zu ersetzen. Für die Berechnung der Gemeindebeiträge sind die Einwohnerzahlen gemäss der kantonalen Einwohnerstatistik des vorangehenden Jahres massgebend.
 
-<sup>4</sup> Bei der Hilfe beim Alimenteninkasso gemäss Art. 31 tragen die Gemeinden die nicht einbringbaren Betreibungs- und Gerichtskosten.
+<sup>4</sup> Bei der Inkassohilfe gemäss Art. 31 tragen die Gemeinden die nicht einbringlichen Kosten Dritter im Zusammenhang mit bevorschussten Kinderalimenten. \*
 
 # 7 Rechtsschutz- und Strafbestimmungen
 
@@ -441,7 +441,7 @@ beschliesst:
 
 ###### Art. 54 Strafantrag
 
-<sup>1</sup> Das Antragsrecht im Sinne von Art. 217 StGB[^12] steht der Direktion, dem kantonalen Sozialamt und den kommunalen Sozialbehörden zu.
+<sup>1</sup> Das Antragsrecht im Sinne von Art. 217 StGB[^11] steht der Direktion, dem kantonalen Sozialamt und den kommunalen Sozialbehörden zu.
 
 ###### Art. 55 Strafbestimmungen
 
@@ -472,28 +472,28 @@ beschliesst:
 
 <sup>1</sup> Die folgenden Erlasse werden aufgehoben:
 
-- 1. Gesetz vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz)[^13];
-- 2. Vollziehungsverordnung vom 2. Juli 1997 zum Gesetz über die Sozialhilfe (Sozialhilfeverordnung 1)[^14].
+- 1. Gesetz vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz)[^12];
+- 2. Vollziehungsverordnung vom 2. Juli 1997 zum Gesetz über die Sozialhilfe (Sozialhilfeverordnung 1)[^13].
 
 ###### Art. 59 Änderung bisherigen Rechts 1. EG zum Ausländerrecht
 
-<sup>1</sup> Das Einführungsgesetz vom 25. Juni 2008 zum Bundesgesetz über die Ausländerinnen und Ausländer sowie zum Asylgesetz (EG zum Ausländerrecht)[^15] wird wie folgt geändert: …
+<sup>1</sup> Das Einführungsgesetz vom 25. Juni 2008 zum Bundesgesetz über die Ausländerinnen und Ausländer sowie zum Asylgesetz (EG zum Ausländerrecht)[^14] wird wie folgt geändert: …
 
 ###### Art. 60 2. Krankenversicherungsgesetz
 
-<sup>1</sup> Das Einführungsgesetz vom 25. Oktober 2006 zum Bundesgesetz über die Krankenversicherung (Krankenversicherungsgesetz, kKVG)[^16] wird wie folgt geändert: …
+<sup>1</sup> Das Einführungsgesetz vom 25. Oktober 2006 zum Bundesgesetz über die Krankenversicherung (Krankenversicherungsgesetz, kKVG)[^15] wird wie folgt geändert: …
 
 ###### Art. 61 3. Kantonales Spielbankengesetz
 
-<sup>1</sup> Das Einführungsgesetz vom 6. Juni 2011 zum Bundesgesetz über das Glücksspiel und über die Spielbanken (Kantonales Spielbankengesetz)[^17] wird wie folgt geändert: …
+<sup>1</sup> Das Einführungsgesetz vom 6. Juni 2011 zum Bundesgesetz über das Glücksspiel und über die Spielbanken (Kantonales Spielbankengesetz)[^16] wird wie folgt geändert: …
 
 ###### Art. 62 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Es tritt unter dem Vorbehalt des Inkrafttretens des Gesetzes vom 22. Oktober 2014 über die Angebote für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz, BetrG)[^18] in Kraft.
+<sup>2</sup> Es tritt unter dem Vorbehalt des Inkrafttretens des Gesetzes vom 22. Oktober 2014 über die Angebote für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz, BetrG)[^17] in Kraft.
 
-<sup>3</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens[^19] fest.
+<sup>3</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens[^18] fest.
 
 A 2014, 1873, A 2015, 52
 
@@ -505,32 +505,67 @@ A 2014, 1873, A 2015, 52
 | 27.05.2015 | 01.01.2016 | Art. 51 | aufgehoben | A 2015, 881, 1338 |
 | 27.05.2015 | 01.01.2016 | Art. 52 | aufgehoben | A 2015, 881, 1338 |
 | 21.11.2018 | 01.03.2019 | Art. 49 Abs. 3 | geändert | A 2018, 2013; A 2019, 339 |
+| 29.03.2023 | 01.09.2023 | Art. 2 Abs. 1, 2. | geändert | 2023-023 |
+| 29.03.2023 | 01.09.2023 | Art. 8a | eingefügt | 2023-023 |
+| 29.03.2023 | 01.09.2023 | Art. 26 Abs. 2 | geändert | 2023-023 |
+| 29.03.2023 | 01.09.2023 | Art. 26 Abs. 3 | eingefügt | 2023-023 |
+| 29.03.2023 | 01.09.2023 | Art. 30 | aufgehoben | 2023-023 |
+| 29.03.2023 | 01.09.2023 | Titel 3.3 | geändert | 2023-023 |
+| 29.03.2023 | 01.09.2023 | Art. 31 | Titel geändert | 2023-023 |
+| 29.03.2023 | 01.09.2023 | Art. 31 Abs. 1 | geändert | 2023-023 |
+| 29.03.2023 | 01.09.2023 | Art. 31 Abs. 1, 1. | aufgehoben | 2023-023 |
+| 29.03.2023 | 01.09.2023 | Art. 31 Abs. 1, 2. | aufgehoben | 2023-023 |
+| 29.03.2023 | 01.09.2023 | Art. 31 Abs. 1, 3. | aufgehoben | 2023-023 |
+| 29.03.2023 | 01.09.2023 | Art. 31 Abs. 1, 4. | aufgehoben | 2023-023 |
+| 29.03.2023 | 01.09.2023 | Art. 31 Abs. 1, 5. | aufgehoben | 2023-023 |
+| 29.03.2023 | 01.09.2023 | Art. 31 Abs. 2 | geändert | 2023-023 |
+| 29.03.2023 | 01.09.2023 | Art. 32 Abs. 2 | geändert | 2023-023 |
+| 29.03.2023 | 01.09.2023 | Art. 33 Abs. 1 | geändert | 2023-023 |
+| 29.03.2023 | 01.09.2023 | Art. 49 Abs. 2, 4. | geändert | 2023-023 |
+| 29.03.2023 | 01.09.2023 | Art. 50 Abs. 4 | geändert | 2023-023 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.10.2014 | 01.01.2015 | Erstfassung | A 2014, 1873, A 2015, 52 |
+| Art. 2 Abs. 1, 2. | 29.03.2023 | 01.09.2023 | geändert | 2023-023 |
+| Art. 8a | 29.03.2023 | 01.09.2023 | eingefügt | 2023-023 |
+| Art. 26 Abs. 2 | 29.03.2023 | 01.09.2023 | geändert | 2023-023 |
+| Art. 26 Abs. 3 | 29.03.2023 | 01.09.2023 | eingefügt | 2023-023 |
+| Art. 30 | 29.03.2023 | 01.09.2023 | aufgehoben | 2023-023 |
+| Titel 3.3 | 29.03.2023 | 01.09.2023 | geändert | 2023-023 |
+| Art. 31 | 29.03.2023 | 01.09.2023 | Titel geändert | 2023-023 |
+| Art. 31 Abs. 1 | 29.03.2023 | 01.09.2023 | geändert | 2023-023 |
+| Art. 31 Abs. 1, 1. | 29.03.2023 | 01.09.2023 | aufgehoben | 2023-023 |
+| Art. 31 Abs. 1, 2. | 29.03.2023 | 01.09.2023 | aufgehoben | 2023-023 |
+| Art. 31 Abs. 1, 3. | 29.03.2023 | 01.09.2023 | aufgehoben | 2023-023 |
+| Art. 31 Abs. 1, 4. | 29.03.2023 | 01.09.2023 | aufgehoben | 2023-023 |
+| Art. 31 Abs. 1, 5. | 29.03.2023 | 01.09.2023 | aufgehoben | 2023-023 |
+| Art. 31 Abs. 2 | 29.03.2023 | 01.09.2023 | geändert | 2023-023 |
+| Art. 32 Abs. 2 | 29.03.2023 | 01.09.2023 | geändert | 2023-023 |
+| Art. 33 Abs. 1 | 29.03.2023 | 01.09.2023 | geändert | 2023-023 |
+| Art. 49 Abs. 2, 4. | 29.03.2023 | 01.09.2023 | geändert | 2023-023 |
 | Art. 49 Abs. 3 | 21.11.2018 | 01.03.2019 | geändert | A 2018, 2013; A 2019, 339 |
+| Art. 50 Abs. 4 | 29.03.2023 | 01.09.2023 | geändert | 2023-023 |
 | Art. 51 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
 | Art. 52 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
 
 [^1]: SR 851.1
 [^2]: SR 101
-[^3]: SR 851.1
-[^4]: SR 851.1
-[^5]: SR 831.30
+[^3]: SR 211.214.32
+[^4]: SR 831.30
+[^5]: SR 210
 [^6]: SR 210
-[^7]: SR 210
-[^8]: SR 851.1
-[^9]: NG 761.1
-[^10]: SR 311.0
-[^11]: SR 851.1
-[^12]: SR 311.0
-[^13]: A 1997, 165, 626
-[^14]: A 1997, 1045, 1538
-[^15]: NG 122.2
-[^16]: NG 742.1
-[^17]: NG 933.2
-[^18]: NG 761.2
-[^19]: Datum des Inkrafttretens: 1. Januar 2015
+[^7]: SR 851.1
+[^8]: NG 761.1
+[^9]: SR 311.0
+[^10]: SR 851.1
+[^11]: SR 311.0
+[^12]: A 1997, 165, 626
+[^13]: A 1997, 1045, 1538
+[^14]: NG 122.2
+[^15]: NG 742.1
+[^16]: NG 933.2
+[^17]: NG 761.2
+[^18]: Datum des Inkrafttretens: 1. Januar 2015
