@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
 title: "Legge federale del 16 dicembre 2005 sulla protezione degli animali (LPAn)"
 short: "LPAn"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2008-414-20220101-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2008-414-20230901-it-xml-11.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla protezione degli animali
 
 (LPAn)
 
-del 16 dicembre 2005 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 16 dicembre 2005 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -73,7 +73,7 @@ Chi si occupa di animali deve:
 
 <sup>1</sup> La Confederazione può promuovere la formazione e la formazione continua delle persone che si occupano degli animali.
 
-<sup>1bis</sup> Il Consiglio federale può prevedere che determinati corsi di e di formazione continua siano subordinati al riconoscimento da parte della Confederazione o dei Cantoni.[^9]
+<sup>1bis</sup> Il Consiglio federale può prevedere che determinati corsi di formazione e di formazione continua siano subordinati al riconoscimento da parte della Confederazione o dei Cantoni.[^9]
 
 <sup>2</sup> La Confederazione provvede a informare il pubblico in materia di protezione degli animali.
 
@@ -242,7 +242,7 @@ Il sistema d’informazione comprende i seguenti dati personali:
 
 <sup>1</sup>
 
-Nell’ambito dei loro compiti legali, possono trattare dati personali, in particolare dati personali degni di particolare protezione e profili della personalità, nonché accedere a tali dati mediante procedura di richiamo:
+Nell’ambito dei loro compiti legali, possono trattare dati personali, inclusi dati personali degni di particolare protezione, nonché accedere a tali dati mediante procedura di richiamo:[^28]
 
 - a. i collaboratori dell’USAV che svolgono compiti di alta vigilanza;
 - b. i collaboratori delle autorità cantonali preposte al rilascio delle autorizzazioni, nel loro ambito di competenza;
@@ -300,9 +300,9 @@ L’autorità competente può vietare, a tempo determinato o indeterminato, la d
 
 <sup>2</sup> Il divieto pronunciato da un Cantone vale in tutta la Svizzera.
 
-<sup>3</sup> L’USAV tiene un registro dei divieti pronunciati. Il registro può essere consultato dai servizi specializzati cantonali di cui all’articolo 33 per l’adempimento dei loro compiti legali.[^28]
+<sup>3</sup> L’USAV tiene un registro dei divieti pronunciati. Il registro può essere consultato dai servizi specializzati cantonali di cui all’articolo 33 per l’adempimento dei loro compiti legali.[^29]
 
-<sup>4</sup> Il Consiglio federale può concludere trattati internazionali relativi allo scambio reciproco di informazioni sui divieti pronunciati. Può inoltre rendere applicabili in Svizzera divieti emanati all’estero.[^29]
+<sup>4</sup> Il Consiglio federale può concludere trattati internazionali relativi allo scambio reciproco di informazioni sui divieti pronunciati. Può inoltre rendere applicabili in Svizzera divieti emanati all’estero.[^30]
 
 ###### Art. 24 Intervento dell’autorità
 
@@ -310,11 +310,11 @@ L’autorità competente può vietare, a tempo determinato o indeterminato, la d
 
 <sup>2</sup> Il ricavo della realizzazione, dedotte le spese di procedura, spetta al detentore degli animali.
 
-<sup>3</sup> Se sono accertate violazioni delle prescrizioni della presente legge, le autorità competenti per l’esecuzione sporgono denuncia penale.[^30]
+<sup>3</sup> Se sono accertate violazioni delle prescrizioni della presente legge, le autorità competenti per l’esecuzione sporgono denuncia penale.[^31]
 
-<sup>4</sup> Nei casi poco gravi, le autorità competenti per l’esecuzione possono rinunciare a sporgere denuncia.[^31]
+<sup>4</sup> Nei casi poco gravi, le autorità competenti per l’esecuzione possono rinunciare a sporgere denuncia.[^32]
 
-###### Art. 25[^32] Ricorso delle autorità
+###### Art. 25[^33] Ricorso delle autorità
 
 <sup>1</sup> Le decisioni delle autorità cantonali in materia di esperimenti sugli animali possono essere impugnate dall’USAV con i rimedi giuridici previsti dal diritto cantonale e federale.
 
@@ -326,7 +326,7 @@ L’autorità competente può vietare, a tempo determinato o indeterminato, la d
 
 <sup>1</sup>
 
-È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque, intenzionalmente:[^33]
+È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque, intenzionalmente:[^34]
 
 - a. maltratta un animale, lo trascura, lo sottopone inutilmente a sforzi eccessivi o lede in altro modo la sua dignità;
 - b. uccide animali con crudeltà o per celia;
@@ -334,11 +334,11 @@ L’autorità competente può vietare, a tempo determinato o indeterminato, la d
 - d. durante lo svolgimento di esperimenti infligge dolori, sofferenze o lesioni a un animale, o lo pone in stato d’ansietà, senza che ciò sia indispensabile per conseguire lo scopo previsto;
 - e. abbandona o lascia andare un animale che teneva in casa o nell’azienda, nell’intento di disfarsene.
 
-<sup>2</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria fino a 180 aliquote giornaliere.[^34]
+<sup>2</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria fino a 180 aliquote giornaliere.[^35]
 
-###### Art. 27[^35] Infrazioni in materia di circolazione di animali e prodotti animali
+###### Art. 27[^36] Infrazioni in materia di circolazione di animali e prodotti animali
 
-<sup>1</sup> ...[^36]
+<sup>1</sup> ...[^37]
 
 <sup>2</sup> È punito con la multa fino a 20 000 franchi chiunque, intenzionalmente, viola le condizioni, le restrizioni o i divieti in materia di circolazione di animali e di prodotti animali di cui all’articolo 14. Il tentativo, la complicità e l’istigazione sono punibili. Se l’autore ha agito per negligenza, la pena è della multa.
 
@@ -346,7 +346,7 @@ L’autorità competente può vietare, a tempo determinato o indeterminato, la d
 
 <sup>1</sup>
 
-È punito con la multa sino a 20 000 franchi, sempre che non sia applicabile l’articolo 26, chiunque intenzionalmente:[^37]
+È punito con la multa sino a 20 000 franchi, sempre che non sia applicabile l’articolo 26, chiunque intenzionalmente:[^38]
 
 - a. viola le prescrizioni sulla detenzione di animali;
 - b. viola le prescrizioni sull’allevamento o la produzione di animali;
@@ -355,12 +355,12 @@ L’autorità competente può vietare, a tempo determinato o indeterminato, la d
 - e. viola le prescrizioni concernenti gli interventi su animali o gli esperimenti sugli animali;
 - f. viola le prescrizioni sulla macellazione di animali;
 - g. intraprende con gli animali altre pratiche vietate dalla legge o dall’ordinanza;
-- h.[^38] viola le prescrizioni sul commercio professionale di animali;
-- i.[^39] viola le prescrizioni sull’utilizzazione di animali vivi per la pubblicità.
+- h.[^39] viola le prescrizioni sul commercio professionale di animali;
+- i.[^40] viola le prescrizioni sull’utilizzazione di animali vivi per la pubblicità.
 
-<sup>2</sup> Il tentativo, la complicità e l’istigazione sono punibili. Se l’autore ha agito per negligenza, la pena è della multa.[^40]
+<sup>2</sup> Il tentativo, la complicità e l’istigazione sono punibili. Se l’autore ha agito per negligenza, la pena è della multa.[^41]
 
-<sup>3</sup> È punito con la multa chiunque, intenzionalmente o per negligenza, contravviene a una prescrizione d’esecuzione la cui inosservanza è stata dichiarata punibile oppure a una decisione notificatagli sotto comminatoria della pena prevista nel presente articolo.[^41]
+<sup>3</sup> È punito con la multa chiunque, intenzionalmente o per negligenza, contravviene a una prescrizione d’esecuzione la cui inosservanza è stata dichiarata punibile oppure a una decisione notificatagli sotto comminatoria della pena prevista nel presente articolo.[^42]
 
 ###### Art. 29 Prescrizione
 
@@ -368,17 +368,17 @@ L’azione penale per le contravvenzioni si prescrive in cinque anni; la pena pe
 
 ###### Art. 30 Persone giuridiche e società commerciali
 
-L’articolo 6 della legge federale del 22 marzo 1974[^42] sul diritto penale amministrativo è applicabile.
+L’articolo 6 della legge federale del 22 marzo 1974[^43] sul diritto penale amministrativo è applicabile.
 
-###### Art. 31[^43] Perseguimento penale
+###### Art. 31[^44] Perseguimento penale
 
 <sup>1</sup> Il perseguimento e il giudizio dei reati spettano ai Cantoni.
 
-<sup>2</sup> L’USAV persegue e giudica le infrazioni di cui all’articolo 27 capoverso 2 commesse all’atto dell’importazione, del transito e dell’esportazione di animali e di prodotti animali e accertate presso i posti d’ispezione frontalieri riconosciuti. Se vi è simultaneamente un’infrazione alla legge del 18 marzo 2005[^44] sulle dogane o alla legge del 12 giugno 2009[^45] sull’IVA, le infrazioni sono perseguite e giudicate dall’Ufficio federale della dogana e della sicurezza dei confini (UDSC).[^46]
+<sup>2</sup> L’USAV persegue e giudica le infrazioni di cui all’articolo 27 capoverso 2 commesse all’atto dell’importazione, del transito e dell’esportazione di animali e di prodotti animali e accertate presso i posti d’ispezione frontalieri riconosciuti. Se vi è simultaneamente un’infrazione alla legge del 18 marzo 2005[^45] sulle dogane o alla legge del 12 giugno 2009[^46] sull’IVA, le infrazioni sono perseguite e giudicate dall’Ufficio federale della dogana e della sicurezza dei confini (UDSC).[^47]
 
-<sup>3</sup> Se in caso di importazione, transito ed esportazione di animali e di prodotti animali al di fuori dei posti d’ispezione frontalieri riconosciuti vi è simultaneamente un’infrazione alla legge del 18 marzo 2005 sulle dogane o alla legge del 12 giugno 2009 sull’IVA, le infrazioni sono perseguite e giudicate dall’UDSC.[^47]
+<sup>3</sup> Se in caso di importazione, transito ed esportazione di animali e di prodotti animali al di fuori dei posti d’ispezione frontalieri riconosciuti vi è simultaneamente un’infrazione alla legge del 18 marzo 2005 sulle dogane o alla legge del 12 giugno 2009 sull’IVA, le infrazioni sono perseguite e giudicate dall’UDSC.[^48]
 
-<sup>4</sup> Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 1, 2 o 3 e un’infrazione alla legge federale del 16 marzo 2012[^48] sulla circolazione delle specie di fauna e di flora protette, alla legge del 18 marzo 2005 sulle dogane, alla legge del 12 giugno 2009 sull’IVA, alla legge del 20 giugno 2014[^49] sulle derrate alimentari, alla legge del 1° luglio 1966[^50] sulle epizoozie, alla legge del 20 giugno 1986[^51] sulla caccia o alla legge federale del 21 giugno 1991[^52] sulla pesca, perseguibile dalla stessa autorità federale, è applicata la pena comminata per l’infrazione più grave; la pena può essere adeguatamente aumentata.[^53]
+<sup>4</sup> Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 1, 2 o 3 e un’infrazione alla legge federale del 16 marzo 2012[^49] sulla circolazione delle specie di fauna e di flora protette, alla legge del 18 marzo 2005 sulle dogane, alla legge del 12 giugno 2009 sull’IVA, alla legge del 20 giugno 2014[^50] sulle derrate alimentari, alla legge del 1° luglio 1966[^51] sulle epizoozie, alla legge del 20 giugno 1986[^52] sulla caccia o alla legge federale del 21 giugno 1991[^53] sulla pesca, perseguibile dalla stessa autorità federale, è applicata la pena comminata per l’infrazione più grave; la pena può essere adeguatamente aumentata.[^54]
 
 # Capitolo 6: Disposizioni finali
 
@@ -386,23 +386,23 @@ L’articolo 6 della legge federale del 22 marzo 1974[^42] sul diritto penale am
 
 ###### Art. 32 Esecuzione da parte di Confederazione e Cantoni
 
-<sup>1</sup> Il Consiglio federale emana le prescrizioni d’esecuzione. Può autorizzare l’USAV a emanare prescrizioni esecutive di natura tecnica.[^54]
+<sup>1</sup> Il Consiglio federale emana le prescrizioni d’esecuzione. Può autorizzare l’USAV a emanare prescrizioni esecutive di natura tecnica.[^55]
 
 <sup>2</sup> L’esecuzione spetta ai Cantoni, se la presente legge non prevede altrimenti. I Cantoni possono prevedere un’esecuzione a livello regionale.
 
-<sup>2bis</sup> Il Consiglio federale può obbligare i Cantoni a informare la Confederazione sulle misure esecutive adottate e sui risultati dei controlli e degli esami effettuati.[^55]
+<sup>2bis</sup> Il Consiglio federale può obbligare i Cantoni a informare la Confederazione sulle misure esecutive adottate e sui risultati dei controlli e degli esami effettuati.[^56]
 
 <sup>3</sup> Il Consiglio federale determina in qual misura i centri di detenzione di animali devono essere controllati e secondo quali modalità dev’essere sorvegliato lo svolgimento degli esperimenti sugli animali. Il controllo delle aziende di detenzione degli animali e i relativi rilevamenti di dati devono essere coordinati con i controlli richiesti dalla legislazione sull’agricoltura, sulle epizoozie e sulle derrate alimentari.
 
-<sup>4</sup> Il Consiglio federale disciplina la formazione e la formazione continua delle persone che svolgono funzioni nell’ambito dell’esecuzione della presente legge.[^56]
+<sup>4</sup> Il Consiglio federale disciplina la formazione e la formazione continua delle persone che svolgono funzioni nell’ambito dell’esecuzione della presente legge.[^57]
 
-<sup>5</sup> L’esecuzione della procedura di autorizzazione secondo l’articolo 7 capoverso 2 e la sorveglianza dell’importazione, del transito e dell’esportazione di animali e di prodotti animali presso i posti d’ispezione frontalieri riconosciuti sono di competenza della Confederazione.[^57]
+<sup>5</sup> L’esecuzione della procedura di autorizzazione secondo l’articolo 7 capoverso 2 e la sorveglianza dell’importazione, del transito e dell’esportazione di animali e di prodotti animali presso i posti d’ispezione frontalieri riconosciuti sono di competenza della Confederazione.[^58]
 
-###### Art. 32a[^58] Cooperazione internazionale
+###### Art. 32a[^59] Cooperazione internazionale
 
 Il Consiglio federale può concludere trattati internazionali sulla formazione, lo svolgimento di controlli e lo scambio di informazioni nell’ambito della protezione degli animali.
 
-###### Art. 32b[^59] Opposizione
+###### Art. 32b[^60] Opposizione
 
 <sup>1</sup> Le decisioni dell’USAV possono essere impugnate con opposizione.
 
@@ -422,11 +422,11 @@ Ogni Cantone istituisce un servizio specializzato sotto la responsabilità del v
 
 ###### Art. 35 Commissione federale per gli esperimenti sugli animali
 
-<sup>1</sup> Il Consiglio federale istituisce una commissione per gli esperimenti sugli animali composta di specialisti. La commissione presta consulenza all’USAV ed è a disposizione dei Cantoni per questioni di principio e per casi controversi.[^60]
+<sup>1</sup> Il Consiglio federale istituisce una commissione per gli esperimenti sugli animali composta di specialisti. La commissione presta consulenza all’USAV ed è a disposizione dei Cantoni per questioni di principio e per casi controversi.[^61]
 
 <sup>2</sup> La Commissione federale per gli esperimenti sugli animali collabora con la Commissione federale d’etica per la biotecnologia nel settore non umano.
 
-###### Art. 35a[^61] Commissioni d’esame
+###### Art. 35a[^62] Commissioni d’esame
 
 <sup>1</sup> Il Consiglio federale può nominare commissioni d’esame incaricate di far sostenere gli esami alle persone che esercitano funzioni nell’ambito dell’esecuzione della presente legge.
 
@@ -436,7 +436,7 @@ Ogni Cantone istituisce un servizio specializzato sotto la responsabilità del v
 
 ###### Art. 36 Statistica degli esperimenti sugli animali
 
-L’USAV pubblica annualmente una statistica su tutti gli esperimenti sugli animali eseguiti in Svizzera.[^62] Informa il pubblico in merito alle questioni concernenti gli esperimenti sugli animali e alle modificazioni genetiche sugli animali.
+L’USAV pubblica annualmente una statistica su tutti gli esperimenti sugli animali eseguiti in Svizzera.[^63] Informa il pubblico in merito alle questioni concernenti gli esperimenti sugli animali e alle modificazioni genetiche sugli animali.
 
 ###### Art. 37 Convenzioni sugli obiettivi
 
@@ -456,7 +456,7 @@ Le autorità incaricate dell’esecuzione della presente legge hanno accesso ai 
 
 ###### Art. 40 Alta vigilanza della Confederazione
 
-L’alta vigilanza della Confederazione sull’esecuzione della presente legge da parte dei Cantoni è esercitata dal Dipartimento federale dell’interno[^63].
+L’alta vigilanza della Confederazione sull’esecuzione della presente legge da parte dei Cantoni è esercitata dal Dipartimento federale dell’interno[^64].
 
 ###### Art. 41 Emolumenti
 
@@ -482,7 +482,7 @@ I Cantoni sono autorizzati a riscuotere emolumenti per:
 
 ###### Art. 43 Diritto previgente: abrogazione
 
-La legge del 9 marzo 1978[^64] sulla protezione degli animali è abrogata.
+La legge del 9 marzo 1978[^65] sulla protezione degli animali è abrogata.
 
 ###### Art. 44 Disposizione transitoria dell’articolo 16
 
@@ -490,13 +490,13 @@ A partire dal 1° gennaio 2009 la castrazione chirurgica di porcellini è vietat
 
 ###### Art. 45 Disposizione transitoria concernente la protezione giuridica
 
-Fino all’entrata in vigore della legge del 17 giugno 2005[^65] sul Tribunale amministrativo federale, la protezione giuridica è disciplinata come segue, a complemento delle disposizioni generali della procedura federale: la Commissione di ricorso DFE giudica i ricorsi contro le decisioni dell’USAV.
+Fino all’entrata in vigore della legge del 17 giugno 2005[^66] sul Tribunale amministrativo federale, la protezione giuridica è disciplinata come segue, a complemento delle disposizioni generali della procedura federale: la Commissione di ricorso DFE giudica i ricorsi contro le decisioni dell’USAV.
 
-###### Art. 45a[^66] Disposizione di coordinamento
+###### Art. 45a[^67] Disposizione di coordinamento
 
-Indipendentemente dal fatto che entri prima in vigore la legge federale del 16 marzo 2012[^67] sulla circolazione delle specie di fauna e di flora protette (LF-CITES) o la modifica del 15 giugno 2012 della LPAn, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, gli articoli 27 capoverso 1, 31 e 32 capoverso 5 LPAn saranno modificati come segue:
+Indipendentemente dal fatto che entri prima in vigore la legge federale del 16 marzo 2012[^68] sulla circolazione delle specie di fauna e di flora protette (LF-CITES) o la modifica del 15 giugno 2012 della LPAn, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, gli articoli 27 capoverso 1, 31 e 32 capoverso 5 LPAn saranno modificati come segue:
 
-...[^68]
+...[^69]
 
 ## Sezione 3: Referendum ed entrata in vigore
 
@@ -504,11 +504,11 @@ Indipendentemente dal fatto che entri prima in vigore la legge federale del 16 m
 
 <sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
-<sup>2</sup> Questa verrà pubblica nel Foglio federale qualora l’iniziativa popolare «Per una protezione degli animali al passo con i tempi (Sì alla protezione degli animali!)» sarà stata ritirata, oppure respinta in votazione popolare[^69].
+<sup>2</sup> Questa verrà pubblica nel Foglio federale qualora l’iniziativa popolare «Per una protezione degli animali al passo con i tempi (Sì alla protezione degli animali!)» sarà stata ritirata, oppure respinta in votazione popolare[^70].
 
 <sup>3</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° settembre 2008[^70]
+Data dell’entrata in vigore: 1° settembre 2008[^71]
 
 [^1]: RS 101
 [^2]: FF 2003 580
@@ -517,66 +517,67 @@ Data dell’entrata in vigore: 1° settembre 2008[^70]
 [^5]: RS 923.0
 [^6]: RS 412.10
 [^7]: RS 916.40
-[^8]: Nuova espr. giusta il n. 20 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085). Di detta mod. é tenuto conto in tutto il presente testo.
-[^9]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^10]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^11]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^12]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^13]: Per. introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^14]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^15]: Nuovo testo del per. giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^8]: Nuova espr. giusta il n. 20 dell’all. della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085). Di detta mod. é tenuto conto in tutto il presente testo.
+[^9]: Introdotto dalla cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^10]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^11]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^12]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^13]: Per. introdotto dalla cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^14]: Introdotto dalla cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^15]: Nuovo testo del per. giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
 [^16]: RS 814.91
-[^17]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^18]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^19]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^20]: Nuovo testo giusta il n. 2 dell’all 1 alla LF del 16 mar. 2012 sulla circolazione delle specie di fauna e di flora protette, in vigore dal 1° ott. 2013 (RU 2013 3095; FF 2011 6219).
-[^21]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^22]: Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^23]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^24]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2012 6279, 2013 3707; FF 2011 6287).
+[^17]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^18]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^19]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^20]: Nuovo testo giusta l’all 1 n. 2 della LF del 16 mar. 2012 sulla circolazione delle specie di fauna e di flora protette, in vigore dal 1° ott. 2013 (RU 2013 3095; FF 2011 6219).
+[^21]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^22]: Introdotta dalla cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^23]: Introdotto dalla cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^24]: Introdotto dalla cifra I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2012 6279, 2013 3707; FF 2011 6287).
 [^25]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
-[^26]: Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^27]: Nuovo testo giusta il n. 20 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^28]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^29]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^30]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^31]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^32]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^33]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^34]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^35]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^36]: Vedi art. 45a qui appresso.
-[^37]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^38]: Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^39]: Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^40]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^41]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^42]: RS 313.0
-[^43]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). Vedi art. 45a qui appresso.
-[^44]: RS 631.0
-[^45]: RS 641.20
-[^46]: Nuovo testo giusta il n. I 11 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^47]: Nuovo testo giusta il n. I 11 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^48]: RS 453
-[^49]: RS 817.0
-[^50]: RS 916.40
-[^51]: RS 922.0
-[^52]: RS 923.0
-[^53]: Nuovo testo giusta il n. II 2 dell’all. alla L del 20 giu. 2014 sulle derrate alimentari, in vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
-[^54]: Nuovo testo del per. giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^55]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^56]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^57]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). Vedi art. 45a qui appresso.
-[^58]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^59]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^60]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^61]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^62]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^63]: Nuova espr. giusta il n. I 14 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il presente testo.
-[^64]: [RU 1981 562 1064, 1991 2345, 1995 1469 art. 59 n. 1, 2003 4181 4803 all. n. 3, 2006 2197 all. n. 45]
-[^65]: RS 173.32. La L è entrata in vigore il 1° gen. 2007.
-[^66]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^67]: FF 2012 3081
-[^68]: Le mod. possono essere consultate alla RU 2012 6279.
-[^69]: L’iniziativa popolare è stata ritirata (FF 2006 341).
-[^70]: DCF del 23 apr. 2008.
+[^26]: Introdotta dalla cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^27]: Nuovo testo giusta l’all. n. 20 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^28]: Nuovo testo giusta l’all. 1 cifra II n. 39 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^29]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^30]: Introdotto dalla cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^31]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^32]: Introdotto dalla cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^33]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^34]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^35]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^36]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^37]: Vedi art. 45a qui appresso.
+[^38]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^39]: Introdotta dalla cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^40]: Introdotta dalla cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^41]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^42]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^43]: RS 313.0
+[^44]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). Vedi art. 45a qui appresso.
+[^45]: RS 631.0
+[^46]: RS 641.20
+[^47]: Nuovo testo giusta la cifra I n. 11 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^48]: Nuovo testo giusta la cifra I n. 11 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^49]: RS 453
+[^50]: RS 817.0
+[^51]: RS 916.40
+[^52]: RS 922.0
+[^53]: RS 923.0
+[^54]: Nuovo testo giusta l’all. la cifra II n. 2 della L del 20 giu. 2014 sulle derrate alimentari, in vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
+[^55]: Nuovo testo del per. giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^56]: Introdotto dalla cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^57]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^58]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). Vedi art. 45a qui appresso.
+[^59]: Introdotto dalla cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^60]: Introdotto dalla cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^61]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^62]: Introdotto dalla cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^63]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^64]: Nuova espr. giusta la cifra I n. 14 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il presente testo.
+[^65]: [RU 1981 562 1064, 1991 2345, 1995 1469 art. 59 n. 1, 2003 4181 4803 all. n. 3, 2006 2197 all. n. 45]
+[^66]: RS 173.32. La L è entrata in vigore il 1° gen. 2007.
+[^67]: Introdotto dalla cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^68]: FF 2012 3081
+[^69]: Le mod. possono essere consultate alla RU 2012 6279.
+[^70]: L’iniziativa popolare è stata ritirata (FF 2006 341).
+[^71]: DCF del 23 apr. 2008.

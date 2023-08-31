@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
 title: "Animal Welfare Act of 16 December 2005 (AniWA)"
 short: "AniWA"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2008-414-20220101-en-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2008-414-20230901-en-xml-9.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Animal Welfare Act
 
 (AniWA)
 
-of 16 December 2005 (Status as of 1 January 2022)
+of 16 December 2005 (Status as of 1 September 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -213,18 +213,16 @@ Animal experiments which inflict pain, suffering or harm on animals, induce anxi
 
 After an animal experiment has been concluded, the Federal Food Safety and Veterinary Office (FSVO)[^25] shall publish the following information:
 
-- [tab] a. The title and field of the animal experiment;
-- [tab] b. The purpose of the experiment;
-- [tab] c. The number of animals used per species;
-- [tab] d. The degree of severity of the constraint imposed on the animals.
+- a. The title and field of the animal experiment;
+- b. The purpose of the experiment;
+- c. The number of animals used per species;
+- d. The degree of severity of the constraint imposed on the animals.
 
 <sup>2</sup> The Federal Council may provide for further information to be published as long as there are no legitimate overriding private or public interests.
 
 <sup>3</sup> It regulates the details, in particular the level of detail, of the information that the persons responsible for an animal experiment must provide. In doing so, it takes into account the legitimate overriding private or public interests.
 
-## Section 6a[^26]
-
-## Animal Experiment Information System
+## Section 6a[^26] Animal Experiment Information System
 
 ###### Art. 20b Purpose and content
 
@@ -246,12 +244,12 @@ The information system contains the following personal data:
 
 <sup>1</sup>
 
-The following individuals may, in the course of their statutory duties, process personal data, in particular personal data that requires particular protection, and personality profiles and access them using the call procedure:
+The following individuals may, in the course of their statutory duties, process personal data, including sensitive personal data, and access them online:[^28]
 
-- a. Employees of the FSVO who perform tasks relating to oversight;
-- b. Employees of the cantonal authorisation authorities within their areas of responsibility;
-- c. The members of the cantonal committees on animal experiments within their areas of responsibility;
-- d. Employees of the institutes, laboratories and experimental animal housing, breeding and trading facilities within their areas of responsibility.
+- a. employees of the FSVO who perform tasks relating to oversight;
+- b. employees of the cantonal authorisation authorities within their areas of responsibility;
+- c. members of the cantonal committees on animal experiments within their areas of responsibility;
+- d. employees of the institutes, laboratories and experimental animal housing, breeding and trading facilities within their areas of responsibility.
 
 <sup>2</sup> Employees of the cantonal authorisation authorities and members of the cantonal committees on animal experiments may, in the course of their statutory duties, inspect data relating to authorisation requests and decisions from other cantons using the call procedure.
 
@@ -304,9 +302,9 @@ The competent authorities may ban from housing, breeding, trading in or working 
 
 <sup>2</sup> If such a ban is imposed by one canton, it applies throughout Switzerland.
 
-<sup>3</sup> The FSVO shall keep a list of the bans that have been imposed. It may be consulted by the cantonal authorities in accordance with Article 33 to enable them to fulfil their statutory duties.[^28]
+<sup>3</sup> The FSVO shall keep a list of the bans that have been imposed. It may be consulted by the cantonal authorities in accordance with Article 33 to enable them to fulfil their statutory duties.[^29]
 
-<sup>4</sup> The Federal Council may conclude international treaties relating to the reciprocal exchange of information on bans that have been imposed. It may provide for bans imposed abroad to be applicable in Switzerland.[^29]
+<sup>4</sup> The Federal Council may conclude international treaties relating to the reciprocal exchange of information on bans that have been imposed. It may provide for bans imposed abroad to be applicable in Switzerland.[^30]
 
 ###### Art. 24 Regulatory intervention
 
@@ -314,11 +312,11 @@ The competent authorities may ban from housing, breeding, trading in or working 
 
 <sup>2</sup> The proceeds of the sale of the animals shall be given to the animal keeper after the costs of the procedure have been deducted.
 
-<sup>3</sup> If criminal offences under this Act come to light, the authorities responsible for enforcement must report the offence.[^30]
+<sup>3</sup> If criminal offences under this Act come to light, the authorities responsible for enforcement must report the offence.[^31]
 
-<sup>4</sup> In minor cases, the authorities responsible for enforcement may decide not to report the offence.[^31]
+<sup>4</sup> In minor cases, the authorities responsible for enforcement may decide not to report the offence.[^32]
 
-###### Art. 25[^32] Public authority appeal
+###### Art. 25[^33] Public authority appeal
 
 <sup>1</sup> The FSVO may lodge a formal appeal under cantonal and federal law against rulings issued by cantonal authorities with regard to animal experiments.
 
@@ -330,7 +328,7 @@ The competent authorities may ban from housing, breeding, trading in or working 
 
 <sup>1</sup>
 
-A custodial sentence not exceeding three years or a monetary penalty shall be imposed on any person who wilfully:[^33]
+A custodial sentence not exceeding three years or a monetary penalty shall be imposed on any person who wilfully:[^34]
 
 - a. mistreats, neglects or unnecessarily overworks an animal or abuses its dignity in any other way;
 - b. kills an animal in a manner that causes suffering;
@@ -338,11 +336,11 @@ A custodial sentence not exceeding three years or a monetary penalty shall be im
 - d. inflicts pain, suffering or harm on, or induces anxiety in an animal during the course of experiments, unless this is unavoidable for the purpose of the experiment;
 - e. releases or abandons an animal that is kept in the house or on the farm with the intention of ridding themselves of it.
 
-<sup>2</sup> If the offender has acted through negligence, he or she is liable to a monetary penalty not exceeding 180 daily penalty units.[^34]
+<sup>2</sup> If the offender has acted through negligence, he or she is liable to a monetary penalty not exceeding 180 daily penalty units.[^35]
 
-###### Art. 27[^35] Offences relating to trade with animals and animal products
+###### Art. 27[^36] Offences relating to trade with animals and animal products
 
-<sup>1</sup> ...[^36]
+<sup>1</sup> ...[^37]
 
 <sup>2</sup> Any person who, when trading in animals and animal products, wilfully disregards conditions, restrictions or bans under Article 14 shall be liable to a fine of up to CHF 20,000. Attempts, complicity and incitement are also offences. If the offender has acted through negligence, he or she is liable to a fine.
 
@@ -350,7 +348,7 @@ A custodial sentence not exceeding three years or a monetary penalty shall be im
 
 <sup>1</sup>
 
-Any person who wilfully does any of the following is liable to a fine of up to CHF 20,000 unless Article 26 is applicable:[^37]
+Any person who wilfully does any of the following is liable to a fine of up to CHF 20,000 unless Article 26 is applicable:[^38]
 
 - a. disregards the regulations on housing animals;
 - b. violates the regulations on breeding or producing animals;
@@ -359,12 +357,12 @@ Any person who wilfully does any of the following is liable to a fine of up to C
 - e. violates the regulations on interventions involving animals or animal experiments;
 - f. violates the regulations on the slaughter of animals;
 - g. performs other acts on animals that are forbidden by this Act or the Ordinance;
-- h.[^38] trades in animals in contravention of the regulations;
-- i.[^39] uses living animals for advertising in contravention of the regulations.
+- h.[^39] trades in animals in contravention of the regulations;
+- i.[^40] uses living animals for advertising in contravention of the regulations.
 
-<sup>2</sup> Attempts, complicity and incitement are also offences. If the offender has acted through negligence, he or she is liable to a fine.[^40]
+<sup>2</sup> Attempts, complicity and incitement are also offences. If the offender has acted through negligence, he or she is liable to a fine.[^41]
 
-<sup>3</sup> Any person who, wilfully or through negligence, violates an implementation provision, contravention of which has been deemed to be an offence, or a ruling of which he or she has been notified that carries the sanctions provided for in this Article is liable to a fine.[^41]
+<sup>3</sup> Any person who, wilfully or through negligence, violates an implementation provision, contravention of which has been deemed to be an offence, or a ruling of which he or she has been notified that carries the sanctions provided for in this Article is liable to a fine.[^42]
 
 ###### Art. 29 Statute of limitations
 
@@ -372,17 +370,17 @@ The statute of limitations is five years for the prosecution of contraventions a
 
 ###### Art. 30 Legal entities and partnerships
 
-Article 6 of the Federal Act of 22 March 1974[^42] on Administrative Criminal Law applies.
+Article 6 of the Federal Act of 22 March 1974[^43] on Administrative Criminal Law applies.
 
-###### Art. 31[^43] Prosecution
+###### Art. 31[^44] Prosecution
 
 <sup>1</sup> The prosecution and adjudication of offences is a matter for the cantons.
 
-<sup>2</sup> The FSVO shall investigate and judge contraventions as defined in Article 27 paragraph 2 that come to light in the context of the import, transit or export of animals and animal products at the authorised border inspection points. If, at the same time, there has been a contravention of the Customs Act of 18 March 2005[^44] or the Value Added Tax Act of 12 June 2009[^45], the Federal Office for Customs and Border Security (FOCBS) shall investigate and judge the contraventions.[^46]
+<sup>2</sup> The FSVO shall investigate and judge contraventions as defined in Article 27 paragraph 2 that come to light in the context of the import, transit or export of animals and animal products at the authorised border inspection points. If, at the same time, there has been a contravention of the Customs Act of 18 March 2005[^45] or the Value Added Tax Act of 12 June 2009[^46], the Federal Office for Customs and Border Security (FOCBS) shall investigate and judge the contraventions.[^47]
 
-<sup>3</sup> If, in the import, transit or export of animals and animal products outside of the authorised border inspection points, there is at the same time a contravention of the Customs Act of 18 March 2005 or the Value Added Tax Act of 12 June 2009, the FOCBS shall investigate and judge the contraventions.[^47]
+<sup>3</sup> If, in the import, transit or export of animals and animal products outside of the authorised border inspection points, there is at the same time a contravention of the Customs Act of 18 March 2005 or the Value Added Tax Act of 12 June 2009, the FOCBS shall investigate and judge the contraventions.[^48]
 
-<sup>4</sup> If any contravention as defined in paragraph 1, 2 or 3 simultaneously constitutes a contravention to be prosecuted by the same federal authority under the Federal Act of 16 March 2012[^48] on Trade in Protected Animal and Plant Species, the Customs Act of 18 March 2005, the Value Added Tax Act of 12 June 2009, the Foodstuffs Act of 20 June 2014[^49], the Epizootic Diseases Act of 1 July 1966[^50], the Hunting Act of 20 June 1986[^51] or the Federal Act of 21 June 1991[^52] on Fishing, then the penalty for the most serious contravention applies; it may be increased commensurately.[^53]
+<sup>4</sup> If any contravention as defined in paragraph 1, 2 or 3 simultaneously constitutes a contravention to be prosecuted by the same federal authority under the Federal Act of 16 March 2012[^49] on Trade in Protected Animal and Plant Species, the Customs Act of 18 March 2005, the Value Added Tax Act of 12 June 2009, the Foodstuffs Act of 20 June 2014[^50], the Epizootic Diseases Act of 1 July 1966[^51], the Hunting Act of 20 June 1986[^52] or the Federal Act of 21 June 1991[^53] on Fishing, then the penalty for the most serious contravention applies; it may be increased commensurately.[^54]
 
 # Chapter 6 Final Provisions
 
@@ -390,23 +388,23 @@ Article 6 of the Federal Act of 22 March 1974[^42] on Administrative Criminal La
 
 ###### Art. 32 Enforcement by the federal government and cantons
 
-<sup>1</sup> The Federal Council shall issue enforcement regulations. It may authorise the FSVO to issue implementing regulations of a technical nature.[^54]
+<sup>1</sup> The Federal Council shall issue enforcement regulations. It may authorise the FSVO to issue implementing regulations of a technical nature.[^55]
 
 <sup>2</sup> Enforcement is the responsibility of the cantons unless the law stipulates otherwise. They may regionalise enforcement.
 
-<sup>2bis</sup> The Federal Council may require the cantons to inform the federal government of enforcement measures and the outcome of inspections and investigations.[^55]
+<sup>2bis</sup> The Federal Council may require the cantons to inform the federal government of enforcement measures and the outcome of inspections and investigations.[^56]
 
 <sup>3</sup> The Federal Council shall determine the extent to which animal housing facilities must be inspected and how the conduct of animal experiments must be monitored. The inspection of animal housing units and corresponding data gathering must be coordinated with the inspections that are required under the legislation on agriculture, epizootic diseases and foodstuffs.
 
-<sup>4</sup> The Federal Council regulates the continuing education and training of persons who perform tasks connected with the enforcement of this Act.[^56]
+<sup>4</sup> The Federal Council regulates the continuing education and training of persons who perform tasks connected with the enforcement of this Act.[^57]
 
-<sup>5</sup> Implementation of the authorisation procedure under Article 7 paragraph 2 and the monitoring of the import, transit and export of animals and animal products at the authorised border inspection points are the responsibility of the federal government.[^57]
+<sup>5</sup> Implementation of the authorisation procedure under Article 7 paragraph 2 and the monitoring of the import, transit and export of animals and animal products at the authorised border inspection points are the responsibility of the federal government.[^58]
 
-###### Art. 32a[^58] International cooperation
+###### Art. 32a[^59] International cooperation
 
 The Federal Council may conclude international treaties relating to training, the performance of inspections and the exchange of information relating to animal welfare.
 
-###### Art. 32b[^59] Opposition
+###### Art. 32b[^60] Opposition
 
 <sup>1</sup> Decisions made by the FSVO may be contested by filing opposition.
 
@@ -426,11 +424,11 @@ Each canton must set up a technical office for which the cantonal veterinary off
 
 ###### Art. 35 Federal Committee on Animal Experiments
 
-<sup>1</sup> The Federal Council shall appoint a committee of experts for animal experiments. It shall advise the FSVO and make itself available to the cantons for questions of a fundamental nature and controversial cases.[^60]
+<sup>1</sup> The Federal Council shall appoint a committee of experts for animal experiments. It shall advise the FSVO and make itself available to the cantons for questions of a fundamental nature and controversial cases.[^61]
 
 <sup>2</sup> The Federal Committee on Animal Experiments shall cooperate with the Federal Ethics Committee on Non-Human Biotechnology.
 
-###### Art. 35a[^61] Examination boards
+###### Art. 35a[^62] Examination boards
 
 <sup>1</sup> The Federal Council may appoint examination boards to carry out examinations of persons who perform tasks connected with the enforcement of this Act.
 
@@ -440,7 +438,7 @@ Each canton must set up a technical office for which the cantonal veterinary off
 
 ###### Art. 36 Animal experiment statistics
 
-The FSVO shall publish annual statistics on all animal experiments conducted in Switzerland.[^62] It shall inform the public about issues concerning animal experiments and genetic modifications in animals.
+The FSVO shall publish annual statistics on all animal experiments conducted in Switzerland.[^63] It shall inform the public about issues concerning animal experiments and genetic modifications in animals.
 
 ###### Art. 37 Agreement on objectives
 
@@ -460,7 +458,7 @@ The authorities instructed to enforce this Act shall have access to premises, fa
 
 ###### Art. 40 Supervision by the federal government
 
-Enforcement of this Act by the cantons is supervised on behalf of the federal government by the Federal Department of Home Affairs.[^63]
+Enforcement of this Act by the cantons is supervised on behalf of the federal government by the Federal Department of Home Affairs.[^64]
 
 ###### Art. 41 Fees
 
@@ -482,13 +480,11 @@ The cantons are authorised to levy fees for:
 
 <sup>2</sup> The cantons shall notify the Federal Department of Home Affairs of the implementing regulations.
 
-## Section 2
-
-## Repeal of Existing Law and Transitional Provisions
+## Section 2 Repeal of Existing Law and Transitional Provisions
 
 ###### Art. 43 Repeal of existing law
 
-The Animal Welfare Act of 9 March 1978[^64] is repealed.
+The Animal Welfare Act of 9 March 1978[^65] is repealed.
 
 ###### Art. 44 Transitional provision to Article 16
 
@@ -496,13 +492,13 @@ The surgical castration of piglets without anaesthetic is forbidden as from 1 Ja
 
 ###### Art. 45 Transitional provision with regard to rights of appeal
 
-Until the commencement of the Administrative Court Act of 17 June 2005[^65], rights of appeal are regulated, in addition to the general provisions on the administration of federal justice, as follows: the Appeals Commission of the Federal Department of Economic Affairs shall assess appeals against decisions of the Federal Food Safety and Veterinary Office.
+Until the commencement of the Administrative Court Act of 17 June 2005[^66], rights of appeal are regulated, in addition to the general provisions on the administration of federal justice, as follows: the Appeals Commission of the Federal Department of Economic Affairs shall assess appeals against decisions of the Federal Food Safety and Veterinary Office.
 
-###### Art. 45a[^66] Coordination provision
+###### Art. 45a[^67] Coordination provision
 
-Irrespective of whether the Federal Act of 16 March 2012[^67] on the Trade in Protected Animal and Plant Species (FA-CITES) or the amendment of 15 June 2012 to the AniPA comes into force first, Articles 27 paragraph 1, 31 and 32 paragraph 5 AniPA shall be amended as follows on the commencement of the Act that comes into force later or if both come into force at the same time:
+Irrespective of whether the Federal Act of 16 March 2012[^68] on the Trade in Protected Animal and Plant Species (FA-CITES) or the amendment of 15 June 2012 to the AniPA comes into force first, Articles 27 paragraph 1, 31 and 32 paragraph 5 AniPA shall be amended as follows on the commencement of the Act that comes into force later or if both come into force at the same time:
 
-...*[^68]*
+...[^69]
 
 ## Section 3 Referendum and Commencement
 
@@ -510,11 +506,11 @@ Irrespective of whether the Federal Act of 16 March 2012[^67] on the Trade in Pr
 
 <sup>1</sup> This Act is subject to an optional referendum.
 
-<sup>2</sup> It will not be published in the Federal Gazette until the popular initiative «For modern animal welfare (Say yes to animal welfare!)» has been withdrawn or rejected[^69].
+<sup>2</sup> It will not be published in the Federal Gazette until the popular initiative «For modern animal welfare (Say yes to animal welfare!)» has been withdrawn or rejected[^70].
 
 <sup>3</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 September 2008[^70]
+Commencement date: 1 September 2008[^71]
 
 [^1]: SR 101
 [^2]: BBl 2003 657
@@ -543,46 +539,47 @@ Commencement date: 1 September 2008[^70]
 [^25]: The name of the administrative unit was modified by applying Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937) with effect from 1 Jan. 2014. The modification was implemented throughout the text.
 [^26]: Inserted by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
 [^27]: Amended by Annex No 20 of the FA of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017 (AS 2016 689; BBl 2013 3729).
-[^28]: Amended by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^29]: Inserted by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^30]: Amended by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^31]: Inserted by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^28]: Amended by Annex 1 No II 39 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^29]: Amended by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^30]: Inserted by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^31]: Amended by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
 [^32]: Inserted by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^33]: Amended by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^33]: Amended by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055
 [^34]: Amended by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
 [^35]: Amended by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^36]: See also Article 45a below.
-[^37]: Amended by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^38]: Inserted by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^36]: Amended by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^37]: See also Article 45a below.
+[^38]: Amended by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
 [^39]: Inserted by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^40]: Amended by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^40]: Inserted by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
 [^41]: Amended by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^42]: SR 313.0
-[^43]: Amended by No I of the FA of 15 June 2012, in force since 1 Oct. 2013 (AS 2012 6279; BBl 2011 7055). See also Article 45a below.
-[^44]: SR 631.0
-[^45]: SR 641.20
-[^46]: Amended by No I 11 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^42]: Amended by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^43]: SR 313.0
+[^44]: Amended by No I of the FA of 15 June 2012, in force since 1 Oct. 2013 (AS 2012 6279; BBl 2011 7055). See also Article 45a below.
+[^45]: SR 631.0
+[^46]: SR 641.20
 [^47]: Amended by No I 11 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
-[^48]: SR 453
-[^49]: SR 817.0
-[^50]: SR 916.40
-[^51]: SR 922.0
-[^52]: SR 923.0
-[^53]: Amended by Annex No II 2 of the Foodstuffs Act of 20 June 2014, in force since 1 May 2017 (AS 2017 249; BBl 2011 5571).
-[^54]: Second sentence amended by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^55]: Inserted by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^56]: Amended by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^57]: Amended by No I of the FA of 15 June 2012, in force since 1 Oct. 2013 (AS 2012 6279; BBl 2011 7055). See also Article 45a below.
-[^58]: Inserted by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^48]: Amended by No I 11 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^49]: SR 453
+[^50]: SR 817.0
+[^51]: SR 916.40
+[^52]: SR 922.0
+[^53]: SR 923.0
+[^54]: Amended by Annex No II 2 of the Foodstuffs Act of 20 June 2014, in force since 1 May 2017 (AS 2017 249; BBl 2011 5571).
+[^55]: Second sentence amended by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^56]: Inserted by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^57]: Amended by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^58]: Amended by No I of the FA of 15 June 2012, in force since 1 Oct. 2013 (AS 2012 6279; BBl 2011 7055). See also Article 45a below.
 [^59]: Inserted by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^60]: Amended by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055)
-[^61]: Inserted by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^62]: Amended by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^63]: Expression in accordance with No I 14 of the O of 15 June 2012 (Reorganisation of Departments), in force since 1 Jan. 2013 (AS 2012 3655). This change has been made throughout the text.
-[^64]: [AS 1981 562, 1991 2345, 1995 1469 Art. 59 No 1, 2003 4181 4803 Annex No 3, 2006 2197 Annex No 45]
-[^65]: SR 173.32 This Act entered into force on 1 Jan. 2007.
-[^66]: Inserted by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^67]: BBl 2012 3465
-[^68]: The changes may be consulted under AS 2012 6279.
-[^69]: The popular initiative was withdrawn (see BBl 2006 355).
-[^70]: FCD of 23 April 2008.
+[^60]: Inserted by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^61]: Amended by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055)
+[^62]: Inserted by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^63]: Amended by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^64]: Expression in accordance with No I 14 of the O of 15 June 2012 (Reorganisation of Departments), in force since 1 Jan. 2013 (AS 2012 3655). This change has been made throughout the text.
+[^65]: [AS 1981 562; 1991 2345; 1995 1469 Art. 59 No 1; 2003 4181, 4803 Annex No 3, 2006 2197 Annex No 45]
+[^66]: SR 173.32. This Act entered into force on 1 Jan. 2007.
+[^67]: Inserted by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^68]: BBl 2012 3465
+[^69]: The changes may be consulted under AS 2012 6279.
+[^70]: The popular initiative was withdrawn (see BBl 2006 355).
+[^71]: FCD of 23 April 2008.
