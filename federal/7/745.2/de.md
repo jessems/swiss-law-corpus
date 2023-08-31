@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/565"
 title: "Bundesgesetz vom 18. Juni 2010 über die Sicherheitsorgane der Transportunternehmen im öffentlichen Verkehr (BGST)"
 short: "BGST"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/565/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2011-565-20180101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/565/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2011-565-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Sicherheitsorgane der Transportunternehmen <br>im öff
 
 (BGST)
 
-vom 18. Juni 2010 (Stand am 1. Januar 2018)
+vom 18. Juni 2010 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -115,7 +115,7 @@ Die Sicherheitsorgane können zur Erfüllung ihrer Aufgaben folgende Daten bearb
 
 <sup>2</sup> Werden Aufgaben des Sicherheitsdienstes einer privaten Organisation nach Artikel 5 Absatz 3 übertragen, so sind die Datenbearbeitungssysteme physisch und logisch von den übrigen Datenbearbeitungssystemen der Organisation zu trennen.
 
-<sup>3</sup> Im Übrigen gelten die Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^9] über den Datenschutz, insbesondere die Artikel 16–25<sup>bis</sup> und 27.
+<sup>3</sup> Im Übrigen gelten die Bestimmungen des Datenschutzgesetzes vom 25. September 2020[^9], insbesondere die Artikel 33−42 und 49−53.[^10]
 
 ###### Art. 7 Zusammenarbeit mit den Polizeibehörden
 
@@ -123,7 +123,7 @@ Die Sicherheitsorgane können zur Erfüllung ihrer Aufgaben folgende Daten bearb
 
 <sup>2</sup> Sie können der Transportpolizei auch ohne Einverständnis der betroffenen Person Personendaten bekanntgeben, um eine schwere unmittelbare Gefahr abzuwenden.
 
-<sup>2bis</sup> Die Polizeibehörden geben der Transportpolizei Personendaten bekannt, wenn die Person zur Angabe ihrer Identität verpflichtet war.[^10]
+<sup>2bis</sup> Die Polizeibehörden geben der Transportpolizei Personendaten bekannt, wenn die Person zur Angabe ihrer Identität verpflichtet war.[^11]
 
 <sup>3</sup> Sie teilen der Transportpolizei auf Anfrage mit, ob eine bestimmte Person der Polizei zuzuführen ist.
 
@@ -145,13 +145,13 @@ Aufsichtsbehörde über die Sicherheitsorgane ist das Bundesamt für Verkehr.
 
 ###### Art. 10 Verfolgung von Amtes wegen
 
-Nach dem Strafgesetzbuch[^11] strafbare Handlungen werden von Amtes wegen verfolgt, wenn sie gegen Personen, die mit Sicherheitsaufgaben betraut sind, während deren Dienstausübung begangen werden.
+Nach dem Strafgesetzbuch[^12] strafbare Handlungen werden von Amtes wegen verfolgt, wenn sie gegen Personen, die mit Sicherheitsaufgaben betraut sind, während deren Dienstausübung begangen werden.
 
 ###### Art. 11 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Das Bundesgesetz vom 18. Februar 1878[^12] betreffend Handhabung der Bahnpolizei wird aufgehoben.
+<sup>1</sup> Das Bundesgesetz vom 18. Februar 1878[^13] betreffend Handhabung der Bahnpolizei wird aufgehoben.
 
-<sup>2</sup> …[^13]
+<sup>2</sup> …[^14]
 
 ###### Art. 12 Referendum und Inkrafttreten
 
@@ -159,7 +159,7 @@ Nach dem Strafgesetzbuch[^11] strafbare Handlungen werden von Amtes wegen verfol
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten: 1. Oktober 2011[^14]
+Inkrafttreten: 1. Oktober 2011[^15]
 
 [^1]: SR 101
 [^2]: BBl 2010 891
@@ -170,8 +170,9 @@ Inkrafttreten: 1. Oktober 2011[^14]
 [^7]: Eingefügt durch Anhang Ziff. 3 des BG vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5607; BBl 2016 7133).
 [^8]: SR 364
 [^9]: SR 235.1
-[^10]: Eingefügt durch Anhang Ziff. 5 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
-[^11]: SR 311.0
-[^12]: [BS 7 27; AS 1958 335 Art. 96 Abs. 1 Ziff. 8 und Abs. 3, 1986 1974 Art. 53 Ziff. 5, 2010 1881 Anhang 1 Ziff. II 23]
-[^13]: Die Änderungen können unter AS 2011 3961 konsultiert werden.
-[^14]: BRB vom 17. Aug. 2011
+[^10]: Fassung gemäss Anhang 1 Ziff. II 63 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^11]: Eingefügt durch Anhang Ziff. 5 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
+[^12]: SR 311.0
+[^13]: [BS 7 27; AS 1958 335 Art. 96 Abs. 1 Ziff. 8 und Abs. 3; 1986 1974 Art. 53 Ziff. 5; 2010 1881 Anhang 1 Ziff. II 23]
+[^14]: Die Änderungen können unter AS 2011 3961 konsultiert werden.
+[^15]: BRB vom 17. Aug. 2011

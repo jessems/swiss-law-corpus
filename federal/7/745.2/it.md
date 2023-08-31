@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/565"
 title: "Legge federale del 18 giugno 2010 sugli organi di sicurezza delle imprese di trasporto pubblico (LFSI)"
 short: "LFSI"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/565/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2011-565-20180101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/565/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2011-565-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sugli organi di sicurezza delle imprese <br>di trasporto pubbl
 
 (LFSI)
 
-del 18 giugno 2010 (Stato 1° gennaio 2018) (Stato 1° gennaio 2018)
+del 18 giugno 2010 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -115,7 +115,7 @@ Per adempiere i loro compiti gli organi di sicurezza possono trattare i seguenti
 
 <sup>2</sup> Se i compiti del servizio di sicurezza sono affidati a un’organizzazione privata in virtù dell’articolo 5 capoverso 3, i sistemi di trattamento dei dati devono essere separati fisicamente e logicamente dagli altri sistemi di trattamento dei dati di tale organizzazione.
 
-<sup>3</sup> Per il rimanente si applicano le disposizioni della legge federale del 19 giugno 1992[^10] sulla protezione dei dati, in particolare gli articoli 16–25<sup>bis</sup> e 27.
+<sup>3</sup> Per il rimanente si applicano le disposizioni della legge federale del 25 settembre 2020[^10] sulla protezione dei dati, in particolare gli articoli 33–42 e 49–53.[^11]
 
 ###### Art. 7 Collaborazione con le autorità di polizia
 
@@ -123,7 +123,7 @@ Per adempiere i loro compiti gli organi di sicurezza possono trattare i seguenti
 
 <sup>2</sup> Per evitare un grave pericolo immediato, le autorità di polizia possono comunicare dati personali alla polizia dei trasporti anche senza il consenso dell’interessato.
 
-<sup>2bis</sup> Le autorità di polizia comunicano dati personali alla polizia dei trasporti se la persona in questione è tenuta a rendere nota la propria identità.[^11]
+<sup>2bis</sup> Le autorità di polizia comunicano dati personali alla polizia dei trasporti se la persona in questione è tenuta a rendere nota la propria identità.[^12]
 
 <sup>3</sup> Su richiesta, le autorità di polizia comunicano alla polizia dei trasporti se una persona deve essere loro consegnata.
 
@@ -145,13 +145,13 @@ L’Ufficio federale dei trasporti è l’autorità di vigilanza sugli organi di
 
 ###### Art. 10 Perseguimento d’ufficio
 
-I reati previsti dal Codice penale[^12] sono perseguiti d’ufficio se sono commessi contro il personale in servizio incaricato di garantire la sicurezza.
+I reati previsti dal Codice penale[^13] sono perseguiti d’ufficio se sono commessi contro il personale in servizio incaricato di garantire la sicurezza.
 
 ###### Art. 11 Abrogazione e modifica del diritto vigente
 
-<sup>1</sup> La legge federale del 18 febbraio 1878[^13] sulla polizia delle strade ferrate è abrogata.
+<sup>1</sup> La legge federale del 18 febbraio 1878[^14] sulla polizia delle strade ferrate è abrogata.
 
-<sup>2</sup> …[^14]
+<sup>2</sup> …[^15]
 
 ###### Art. 12 Referendum ed entrata in vigore
 
@@ -159,7 +159,7 @@ I reati previsti dal Codice penale[^12] sono perseguiti d’ufficio se sono comm
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 2011[^15]
+Data dell’entrata in vigore: 1° ottobre 2011[^16]
 
 [^1]: RS 101
 [^2]: FF 2010 793
@@ -168,11 +168,12 @@ Data dell’entrata in vigore: 1° ottobre 2011[^15]
 [^5]: RS 745.1
 [^6]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 [^7]: RS 170.32
-[^8]: Introdotto dal n. 3 dell’all. alla LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^8]: Introdotto dall’all. n. 3 della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
 [^9]: RS 364
 [^10]: RS 235.1
-[^11]: Introdotto dal n. 5 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
-[^12]: RS 311.0
-[^13]: [CS 7 27; RU 1958 347 art. 96 cpv. 1 n. 8, cpv. 3, 1986 1974 art. 53 n. 5, 2010 1881 all. 1 n. II 23]
-[^14]: Le mod. possono essere consultate alla RU 2011 3961.
-[^15]: DCF del 17 ago. 2011.
+[^11]: Nuovo testo giusta l’all. 1 n. II 63 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^12]: Introdotto dall’all. n. 5 della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
+[^13]: RS 311.0
+[^14]: [CS 7 27; RU 1958 347 art. 96 cpv. 1 n. 8, cpv. 3, 1986 1974 art. 53 n. 5, 2010 1881 all. 1 n. II 23]
+[^15]: Le mod. possono essere consultate alla RU 2011 3961.
+[^16]: DCF del 17 ago. 2011.
