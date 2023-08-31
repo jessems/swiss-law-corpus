@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/388"
 title: "Legge federale del 5 ottobre 2007 sulla geoinformazione (Legge sulla geoinformazione, LGI)"
 short: "LGI"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/388/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2008-388-20230101-it-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/388/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2008-388-20230901-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla geoinformazione
 
 (Legge sulla geoinformazione, LGI)
 
-del 5 ottobre 2007 (Stato 1° gennaio 2023)
+del 5 ottobre 2007 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -136,9 +136,13 @@ Riguardo ai geodati di base di diritto federale, il Consiglio federale disciplin
 
 I geodati di base di diritto federale sono pubblicamente accessibili e possono essere utilizzati da chiunque, sempre che non vi si oppongano interessi pubblici o privati preponderanti.
 
-###### Art. 11 Protezione dei dati
+###### Art. 11[^3] Protezione dei dati
 
-Gli articoli 1–11, 16–25, 27, 33, 36 e 37 della legge federale del 19 giugno 1992[^3] sulla protezione dei dati sono applicabili a tutti i geodati di base di diritto federale. Sono fatte salve prescrizioni derogatorie giusta gli articoli 12 capoverso 2 lettera c, 14 capoversi 1 e 2, nonché 32 capoverso 2 lettera d della presente legge.
+<sup>1</sup> La legge federale del 25 settembre 2020[^4] sulla protezione dei dati si applica a tutti i geodati di base di diritto federale. Sono fatti salvi gli articoli 12 capoverso 2 lettera c, 14 capoversi 1 e 2 e 32 capoverso 2 lettera d della presente legge e le relative disposizioni d’esecuzione.
+
+<sup>2</sup> Il Consiglio federale può prevedere eccezioni all’obbligo di tenere un registro dell’attività di trattamento, se tale attività presenta un rischio limitato di ingerenza nei diritti fondamentali della persona interessata.
+
+<sup>3</sup> Può definire livelli di autorizzazione vincolanti per i geodati di base di diritto federale.
 
 ###### Art. 12 Utilizzazione
 
@@ -197,7 +201,7 @@ Il Consiglio federale disciplina gli emolumenti per l’accesso ai geodati di ba
 
 ###### Art. 16 Oggetto e forma
 
-<sup>1</sup> Sono oggetto del catasto le restrizioni di diritto pubblico della proprietà che, conformemente alle disposizioni del Codice civile (CC)[^4], non sono menzionate nel registro fondiario.
+<sup>1</sup> Sono oggetto del catasto le restrizioni di diritto pubblico della proprietà che, conformemente alle disposizioni del Codice civile (CC)[^5], non sono menzionate nel registro fondiario.
 
 <sup>2</sup> Il Consiglio federale stabilisce quali geodati di base di diritto federale sono oggetto del catasto.
 
@@ -213,7 +217,7 @@ Il contenuto del catasto è considerato noto.
 
 ###### Art. 18 Responsabilità
 
-La responsabilità per la tenuta del catasto è retta dall’articolo 955 CC[^5].
+La responsabilità per la tenuta del catasto è retta dall’articolo 955 CC[^6].
 
 ## Sezione 5: Prestazioni commerciali della Confederazione
 
@@ -437,19 +441,19 @@ La Confederazione e i Cantoni finanziano congiuntamente la misurazione ufficiale
 - d. provvedimenti in seguito a eventi naturali;
 - e. tenuta a giorno periodica;
 - f. adeguamenti particolari di interesse nazionale straordinario;
-- g. progetti innovativi per l’ulteriore sviluppo della misurazione ufficiale o la sperimentazione di nuove tecnologie.[^6]
+- g. progetti innovativi per l’ulteriore sviluppo della misurazione ufficiale o la sperimentazione di nuove tecnologie.[^7]
 
-<sup>1bis</sup> I contributi della Confederazione sono commisurati all’importanza delle misure e dei progetti per la copertura capillare del territorio, l’omogeneità e l’armonizzazione dei dati della misurazione ufficiale svizzera.[^7]
+<sup>1bis</sup> I contributi della Confederazione sono commisurati all’importanza delle misure e dei progetti per la copertura capillare del territorio, l’omogeneità e l’armonizzazione dei dati della misurazione ufficiale svizzera.[^8]
 
-<sup>1ter</sup> Nei casi in cui vi è un interesse nazionale straordinario all’attuazione di una misura o di un progetto, il contributo della Confederazione può coprire fino all’80 per cento dei costi complessivi. Può essere più elevato per finanziare un progetto innovativo per l’ulteriore sviluppo della misurazione ufficiale o la sperimentazione di nuove tecnologie [^8]
+<sup>1ter</sup> Nei casi in cui vi è un interesse nazionale straordinario all’attuazione di una misura o di un progetto, il contributo della Confederazione può coprire fino all’80 per cento dei costi complessivi. Può essere più elevato per finanziare un progetto innovativo per l’ulteriore sviluppo della misurazione ufficiale o la sperimentazione di nuove tecnologie [^9]
 
-<sup>1quater</sup> Il Consiglio federale emana prescrizioni concernenti il calcolo dei contributi della Confederazione.[^9]
+<sup>1quater</sup> Il Consiglio federale emana prescrizioni concernenti il calcolo dei contributi della Confederazione.[^10]
 
 <sup>2</sup> I costi per l’aggiornamento della misurazione ufficiale sono assunti dalla persona fisica o giuridica che li ha causati, sempre che quest’ultima sia identificabile.
 
-<sup>3</sup> I Cantoni assumono i costi non coperti né dai contributi della Confederazione né dagli emolumenti. Possono stabilire chi deve partecipare a tali costi residui.[^10]
+<sup>3</sup> I Cantoni assumono i costi non coperti né dai contributi della Confederazione né dagli emolumenti. Possono stabilire chi deve partecipare a tali costi residui.[^11]
 
-<sup>4</sup> La Confederazione finanzia l’esecuzione sostitutiva (art. 34 cpv. 3). Esige dal Cantone negligente i costi rimanenti dopo la deduzione dei contributi convenuti.[^11]
+<sup>4</sup> La Confederazione finanzia l’esecuzione sostitutiva (art. 34 cpv. 3). Esige dal Cantone negligente i costi rimanenti dopo la deduzione dei contributi convenuti.[^12]
 
 ###### Art. 39 Catasto delle restrizioni di diritto pubblico della proprietà
 
@@ -510,7 +514,7 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 ###### Art. 45 Coordinamento con la NPC
 
-Qualora la legge federale del 6 ottobre 2006[^12] che emana e modifica atti legislativi per la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni (NPC) entri in vigore contemporaneamente o successivamente alla presente legge, la cifra II/1 NPC (art. 39 del Tit. fin. del CC[^13]) diverrà priva d’oggetto.
+Qualora la legge federale del 6 ottobre 2006[^13] che emana e modifica atti legislativi per la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni (NPC) entri in vigore contemporaneamente o successivamente alla presente legge, la cifra II/1 NPC (art. 39 del Tit. fin. del CC[^14]) diverrà priva d’oggetto.
 
 ###### Art. 46 Disposizioni transitorie
 
@@ -533,9 +537,9 @@ I Cantoni adeguano la loro legislazione in materia di geoinformazione entro tre 
 
 <sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
-<sup>2</sup> Gli articoli 16–18, 34 capoverso 1 lettere e ed f, nonché 39 sono posti in vigore dal Consiglio federale insieme con l’ordinanza del 2 settembre 2009[^14] concernente il catasto delle restrizioni di diritto pubblico della proprietà. Il Consiglio federale determina l’entrata in vigore delle altre disposizioni.
+<sup>2</sup> Gli articoli 16–18, 34 capoverso 1 lettere e ed f, nonché 39 sono posti in vigore dal Consiglio federale insieme con l’ordinanza del 2 settembre 2009[^15] concernente il catasto delle restrizioni di diritto pubblico della proprietà. Il Consiglio federale determina l’entrata in vigore delle altre disposizioni.
 
-Data dell'entrata in vigore: 1° luglio 2008[^15]<br>Art. 16–18, 34 cpv. 1 lett. e ed f, nonché art. 39: 1° ottobre 2009[^16]
+Data dell'entrata in vigore: 1° luglio 2008[^16]<br>Art. 16–18, 34 cpv. 1 lett. e ed f, nonché art. 39: 1° ottobre 2009[^17]
 
 Allegato
 
@@ -545,27 +549,28 @@ Allegato
 
 I
 
-La legge federale del 21 giugno 1935[^17] concernente l’allestimento di nuove carte nazionali è abrogata.
+La legge federale del 21 giugno 1935[^18] concernente l’allestimento di nuove carte nazionali è abrogata.
 
 II
 
-...[^18]
+...[^19]
 
 [^1]: RS 101
 [^2]: FF 2006 7165
-[^3]: RS 235.1
-[^4]: RS 210
+[^3]: Nuovo testo giusta l’all. 1 n. II 41 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^4]: RS 235.1
 [^5]: RS 210
-[^6]: Nuovo testo giusta il n. I 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 654; FF 2020 6109).
-[^7]: Introdotto dal n. I 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 654; FF 2020 6109).
+[^6]: RS 210
+[^7]: Nuovo testo giusta il n. I 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 654; FF 2020 6109).
 [^8]: Introdotto dal n. I 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 654; FF 2020 6109).
 [^9]: Introdotto dal n. I 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 654; FF 2020 6109).
-[^10]: Nuovo testo giusta il n. I 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 654; FF 2020 6109).
+[^10]: Introdotto dal n. I 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 654; FF 2020 6109).
 [^11]: Nuovo testo giusta il n. I 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 654; FF 2020 6109).
-[^12]: RU 2007 5779. Entrata in vigore il 1° gen. 2008.
-[^13]: RS 210
-[^14]: RS 510.622.4.
-[^15]: DCF del 21 mag. 2008.
-[^16]: O del 2 set. 2009 (RU 2009 4721).
-[^17]: [CS 5 637; RU 1977 2249]
-[^18]: La mod. può essere consultata alla RU 2008 2793.
+[^12]: Nuovo testo giusta il n. I 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 654; FF 2020 6109).
+[^13]: RU 2007 5779. Entrata in vigore il 1° gen. 2008.
+[^14]: RS 210
+[^15]: RS 510.622.4.
+[^16]: DCF del 21 mag. 2008.
+[^17]: O del 2 set. 2009 (RU 2009 4721).
+[^18]: [CS 5 637; RU 1977 2249]
+[^19]: La mod. può essere consultata alla RU 2008 2793.

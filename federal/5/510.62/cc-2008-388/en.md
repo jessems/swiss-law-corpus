@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/388"
 title: "Federal Act of 5 October 2007 on Geoinformation (Geoinformation Act, GeoIA)"
 short: "GeoIA"
 lang: "en"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/388/20230101/en/xml/fedlex-data-admin-ch-eli-cc-2008-388-20230101-en-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/388/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2008-388-20230901-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act on Geoinformation
 
 (Geoinformation Act, GeoIA)
 
-of 5 October 2007 (Status as on 1 January 2023)
+of 5 October 2007 (Status as of 1 September 2023)
 
 The Federal Assembly of the Swiss Confederation, <br>based on Articles 60 paragraph 1, 63, 64, 75a and 122 paragraph 1 <br>of the Federal Constitution[^1],<br>and having considered the Federal Council Dispatch dated 6 September 2006[^2],
 
@@ -136,9 +136,13 @@ In relation to official geodata under federal legislation, the Federal Council s
 
 Official geodata under federal legislation shall be accessible to the public and may be used by anyone, unless this is contrary to overriding public or private interests.
 
-###### Art. 11 Data security
+###### Art. 11[^3] Data protection
 
-Articles 1–11, 16–25, 27, 33, 36 and 37 of the Federal Act of 19 June 1992[^3] on Data Protection apply to the use of all official geodata under federal legislation subject to any regulations to the contrary found in Article 12 paragraph 2c, Article 14 paragraphs 1, 2 and Article 32 paragraph 2d of this Act.
+<sup>1</sup> The Data Protection Act of 25 September 2020[^4] applies to the use of all official geodata under federal legislation, subject to Article 12 paragraph 2 letter c, Article 14 paragraphs 1 and 2 and Article 32 paragraph 2 letter d of this Act and the related implementing provisions.
+
+<sup>2</sup> The Federal Council may provide for exceptions to the obligation to keep a record of processing activities if there is only a limited risk of a violation of the fundamental rights of the data subject as a result of the processing activity
+
+<sup>3</sup> It may provide for mandatory access authorisation levels for official geodata under federal legislation.
 
 ###### Art. 12 Data use
 
@@ -197,7 +201,7 @@ The Federal Council regulates the fees for the access to and use of basic geodat
 
 ###### Art. 16 Subject matter and form
 
-<sup>1</sup> The Cadastre of public-law restrictions shall contain public-law restrictions on landownership rights which, in accordance with the provisions of the Civil Code[^4], are not part of the Land Register.
+<sup>1</sup> The Cadastre of public-law restrictions shall contain public-law restrictions on landownership rights which, in accordance with the provisions of the Civil Code[^5], are not part of the Land Register.
 
 <sup>2</sup> The Federal Council determines which official geodata under federal legislation are entered in the Cadastre of public-law restrictions.
 
@@ -213,7 +217,7 @@ The content of the Cadastre of public-law restrictions is considered to be publi
 
 ###### Art. 18 Liability
 
-Liability for the management of the Cadastre of public-law restrictions is governed by Article 955 of the Civil Code[^5].
+Liability for the management of the Cadastre of public-law restrictions is governed by Article 955 of the Civil Code[^6].
 
 ## Section 5 Commercial Activities of the Confederation
 
@@ -437,19 +441,19 @@ Cadastral Surveying shall be jointly financed by the Confederation and the canto
 - d. measures following natural events;
 - e. periodical updates;
 - f. special adjustments of exceptional national interest;
-- g. innovative projects to develop Cadastral Surveying and to test new technologies.[^6]
+- g. innovative projects to develop Cadastral Surveying and to test new technologies.[^7]
 
-<sup>1bis</sup> The contributions shall be calculated according to the importance of the measures and projects for the coverage, homogeneity and harmonisation of Cadastral Surveying data for Switzerland.[^7]
+<sup>1bis</sup> The contributions shall be calculated according to the importance of the measures and projects for the coverage, homogeneity and harmonisation of Cadastral Surveying data for Switzerland.[^8]
 
-<sup>1ter</sup> When there is exceptional national interest in implementing a measure or conducting a project, the contribution may cover up to 80 per cent of the overall costs. When funding an innovative project to develop Cadastral Surveying or to test new technologies, the contribution may be higher.[^8]
+<sup>1ter</sup> When there is exceptional national interest in implementing a measure or conducting a project, the contribution may cover up to 80 per cent of the overall costs. When funding an innovative project to develop Cadastral Surveying or to test new technologies, the contribution may be higher.[^9]
 
-<sup>1quater</sup> The Federal Council shall issue regulations on calculating the contributions.[^9]
+<sup>1quater</sup> The Federal Council shall issue regulations on calculating the contributions.[^10]
 
 <sup>2</sup> The costs of updating Cadastral Surveying shall be borne by the natural person or legal entity that has caused the update, provided that this person or entity can be identified.
 
-<sup>3</sup> The cantons shall bear the costs that are not covered by contributions made by the Confederation or by fees. The cantons may determine who must contribute to these remaining costs.[^10]
+<sup>3</sup> The cantons shall bear the costs that are not covered by contributions made by the Confederation or by fees. The cantons may determine who must contribute to these remaining costs.[^11]
 
-<sup>4</sup> The Confederation shall finance the work carried out by a substitute organisation (Article 34, paragraph 3). It shall reclaim the costs that remain after deduction of the agreed contributions from the defaulting canton.[^11]
+<sup>4</sup> The Confederation shall finance the work carried out by a substitute organisation (Article 34, paragraph 3). It shall reclaim the costs that remain after deduction of the agreed contributions from the defaulting canton.[^12]
 
 ###### Art. 39 Cadastre of public-law restrictions on landownership
 
@@ -510,7 +514,7 @@ The repeal and amendment of existing legislation is regulated in the Annex.
 
 ###### Art. 45 Coordination with the NFE
 
-If the Federal Act of 6 October 2006[^12] on the Creation and Amendment of Legislation on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFE) at the same time or after this Act, Number II/I of (Art. 39 Final Title Civil Code[^13]) shall cease to apply.
+If the Federal Act of 6 October 2006[^13] on the Creation and Amendment of Legislation on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFE) at the same time or after this Act, Number II/I of (Art. 39 Final Title Civil Code[^14]) shall cease to apply.
 
 ###### Art. 46 Transitional provisions
 
@@ -533,9 +537,9 @@ The cantons shall adapt their legislation on geoinformation within three years o
 
 <sup>1</sup> This Act is subject to an optional referendum.
 
-<sup>2</sup> Articles 16-18, 34 paragraph 1 letters e and f and Article 39 shall be implemented by the Federal Council on the commencement of the Ordinance of 2 September 2009 on Public-law Restrictions on landownership[^14]. The Federal Council shall determine the commencement date for the remaining provisions.
+<sup>2</sup> Articles 16-18, 34 paragraph 1 letters e and f and Article 39 shall be implemented by the Federal Council on the commencement of the Ordinance of 2 September 2009 on Public-law Restrictions on landownership[^15]. The Federal Council shall determine the commencement date for the remaining provisions.
 
-Commencement Date: 1 July 2008[^15]<br>Articles 16–18, 34 paragraph 1 letters e and f and 39: 1 October 2009[^16]
+Commencement Date: 1 July 2008[^16]<br>Articles 16–18, 34 paragraph 1 letters e and f and 39: 1 October 2009[^17]
 
 Annex
 
@@ -545,27 +549,28 @@ Annex
 
 I
 
-The Federal Act of 21 June 1935[^17] on the Creation of the National Map Series is repealed.
+The Federal Act of 21 June 1935[^18] on the Creation of the National Map Series is repealed.
 
 II
 
-…[^18]
+…[^19]
 
 [^1]: SR 101
 [^2]: BBl 2006 7817
-[^3]: SR 235.1
-[^4]: SR 210
+[^3]: Amended by Annex 1 No II 41 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^4]: SR 235.1
 [^5]: SR 210
-[^6]: Amended by No I 3 of the FA of 19 March 2021 on Administrative Facilities and Reducing the Burden on the Federal Budget, in force since 1 Jan. 2023 (AS 2021 654; BBl 2020 6985).
-[^7]: Inserted by No I 3 of the FA of 19 March 2021 on Administrative Facilities and Reducing the Burden on the Federal Budget, in force since 1 Jan. 2023 (AS 2021 654; BBl 2020 6985).
+[^6]: SR 210
+[^7]: Amended by No I 3 of the FA of 19 March 2021 on Administrative Facilities and Reducing the Burden on the Federal Budget, in force since 1 Jan. 2023 (AS 2021 654; BBl 2020 6985).
 [^8]: Inserted by No I 3 of the FA of 19 March 2021 on Administrative Facilities and Reducing the Burden on the Federal Budget, in force since 1 Jan. 2023 (AS 2021 654; BBl 2020 6985).
 [^9]: Inserted by No I 3 of the FA of 19 March 2021 on Administrative Facilities and Reducing the Burden on the Federal Budget, in force since 1 Jan. 2023 (AS 2021 654; BBl 2020 6985).
-[^10]: Amended by No I 3 of the FA of 19 March 2021 on Administrative Facilities and Reducing the Burden on the Federal Budget, in force since 1 Jan. 2023 (AS 2021 654; BBl 2020 6985).
+[^10]: Inserted by No I 3 of the FA of 19 March 2021 on Administrative Facilities and Reducing the Burden on the Federal Budget, in force since 1 Jan. 2023 (AS 2021 654; BBl 2020 6985).
 [^11]: Amended by No I 3 of the FA of 19 March 2021 on Administrative Facilities and Reducing the Burden on the Federal Budget, in force since 1 Jan. 2023 (AS 2021 654; BBl 2020 6985).
-[^12]: AS 2007 5779. The NFE bill cames into force on 1 Jan. 2008.
-[^13]: SR 210
-[^14]: SR 510.622.4
-[^15]: FCD of 21 May 2008.
-[^16]: Ordinance of 2 Sept. 2009 (AS 2009 4721).
-[^17]: [BS 5 665; AS 1977 2249 Sec. I 131]
-[^18]: The amendments may be consulted under AS 2008 2793.
+[^12]: Amended by No I 3 of the FA of 19 March 2021 on Administrative Facilities and Reducing the Burden on the Federal Budget, in force since 1 Jan. 2023 (AS 2021 654; BBl 2020 6985).
+[^13]: AS 2007 5779. The NFE bill cames into force on 1 Jan. 2008.
+[^14]: SR 210
+[^15]: SR 510.622.4
+[^16]: FCD of 21 May 2008.
+[^17]: Ordinance of 2 Sept. 2009 (AS 2009 4721).
+[^18]: [BS 5 665; AS 1977 2249 Sec. I 131]
+[^19]: The amendments may be consulted under AS 2008 2793.
