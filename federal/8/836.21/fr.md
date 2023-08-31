@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/52"
 title: "Ordonnance du 31 octobre 2007 sur les allocations familiales (OAFam)"
 short: "OAFam"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-52-20230101-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2008-52-20230901-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les allocations familiales
 
 (OAFam)
 
-du 31 octobre 2007 (État le 1<sup>er</sup> janvier 2023)
+du 31 octobre 2007 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -280,9 +280,9 @@ Les services suivants ont accès au registre des allocations familiales par une 
 
 La protection des données et la sécurité informatique sont régies par les dispositions suivantes:
 
-- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^41];
-- b.[^42] l’ordonnance du 27 mai 2020 sur les cyberrisques[^43];
-- c.[^44] …
+- a.[^41] l’ordonnance du 31 août 2022 sur la protection des données[^42];
+- b.[^43] l’ordonnance du 27 mai 2020 sur les cyberrisques[^44];
+- c.[^45] …
 
 <sup>2</sup> La Centrale de compensation, les services cités à l’art. 21*c* LAFam et les employeurs prennent les mesures organisationnelles et techniques nécessaires pour sécuriser les données.
 
@@ -304,22 +304,22 @@ La protection des données et la sécurité informatique sont régies par les di
 
 ###### Art. 20
 
-<sup>1</sup> Une statistique sur les allocations familiales est établie pour l’ensemble de la Suisse. Sont collectées des informations sur les prestations versées au sens de la LAFam aux salariés, aux indépendants et aux personnes sans activité lucrative.[^45]
+<sup>1</sup> Une statistique sur les allocations familiales est établie pour l’ensemble de la Suisse. Sont collectées des informations sur les prestations versées au sens de la LAFam aux salariés, aux indépendants et aux personnes sans activité lucrative.[^46]
 
 <sup>2</sup>
 
 La statistique contient en particulier des données concernant:
 
-- a.[^46] les caisses de compensation pour allocations familiales, les employeurs et les indépendants qui leur sont affiliés, ainsi que les revenus soumis à cotisations;
+- a.[^47] les caisses de compensation pour allocations familiales, les employeurs et les indépendants qui leur sont affiliés, ainsi que les revenus soumis à cotisations;
 - b. le financement des allocations familiales et des frais administratifs;
-- c.[^47] le montant des prestations versées;
+- c.[^48] le montant des prestations versées;
 - d. les ayants droit et les enfants.
 
 <sup>3</sup> Les cantons collectent les données auprès des caisses de compensation pour allocations familiales. L’OFAS édicte des directives sur la collecte des données et leur présentation et traitement par canton.
 
 # Section 7 Dispositions finales
 
-###### Art. 21[^48] Exécution et surveillance
+###### Art. 21[^49] Exécution et surveillance
 
 <sup>1</sup> L’OFAS est chargé de l’exécution de la présente ordonnance sous réserve des art. 15 et 23, al. 2.
 
@@ -335,13 +335,13 @@ La modification du droit en vigueur est réglée en annexe.
 
 <sup>2</sup> La caisse de compensation pour allocations familiales de la CFC rembourse à la Confédération les coûts engendrés par sa création, rémunérés d’un intérêt conforme à celui du marché, dans un délai de trois ans à partir de l’entrée en vigueur de la présente ordonnance. Elle répercute ces coûts sur les employeurs.
 
-###### Art. 23a[^49] Dispositions transitoires de la modification du 8 septembre 2010
+###### Art. 23a[^50] Dispositions transitoires de la modification du 8 septembre 2010
 
 <sup>1</sup> Le registre des allocations familiales sera mis en service au cours de l’année 2011. L’OFAS en fixe la date en accord avec la Centrale de compensation et informe les services cités à l’art. 21*c* LAFam au moins deux mois à l’avance.
 
 <sup>2</sup> Les services cités à l’art. 21*c* LAFam communiquent à la Centrale de compensation, jusqu’au 15 du mois précédant la mise en service, les données selon l’art. 18*a*, al. 1, pour toutes les allocations familiales versées à compter de la date de la mise en service.
 
-###### Art. 23b[^50] Disposition transitoire de la modification du 19 juin 2020
+###### Art. 23b[^51] Disposition transitoire de la modification du 19 juin 2020
 
 L’attribution des pays de domicile selon l’art. 8, al. 3, est effectuée pour la première fois à la date de l’entrée en vigueur de la présente modification.
 
@@ -357,7 +357,7 @@ Annexe
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-...[^51]
+...[^52]
 
 [^1]: RS 836.2
 [^2]: Nouvelle teneur selon le ch. I de l’O du 8 sept. 2010, en vigueur depuis le 15 oct. 2010 (RO 2010 4495).
@@ -399,14 +399,15 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^38]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 2779).
 [^39]: La nouvelle expression, selon l’annexe ch. II 40 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022, ne concerne que les textes allemand et italien (RO 2021 800).
 [^40]: RS 837.0
-[^41]: RS 235.11
-[^42]: Nouvelle teneur selon l’annexe ch. 18 de l’O du 25 nov. 2020 sur la coordination de la transformation numérique et la gouvernance de l’informatique dans l’administration fédérale, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
-[^43]: RS 120.73
-[^44]: Abrogée par l’annexe ch. 32 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
-[^45]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 4951).
+[^41]: Nouvelle teneur selon l’annexe 2 ch. II 121 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^42]: RS 235.11
+[^43]: Nouvelle teneur selon l’annexe ch. 18 de l’O du 25 nov. 2020 sur la coordination de la transformation numérique et la gouvernance de l’informatique dans l’administration fédérale, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
+[^44]: RS 120.73
+[^45]: Abrogée par l’annexe ch. 32 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
 [^46]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 4951).
 [^47]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 4951).
-[^48]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 2779).
-[^49]: Introduit par le ch. I de l’O du 8 sept. 2010, en vigueur depuis le 15 oct. 2010 (RO 2010 4495).
-[^50]: Introduit par le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 2779).
-[^51]: Les mod. peuvent être consultées au RO 2008 145.
+[^48]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 4951).
+[^49]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 2779).
+[^50]: Introduit par le ch. I de l’O du 8 sept. 2010, en vigueur depuis le 15 oct. 2010 (RO 2010 4495).
+[^51]: Introduit par le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 2779).
+[^52]: Les mod. peuvent être consultées au RO 2008 145.
