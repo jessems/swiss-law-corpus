@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/593"
 title: "Bundesgesetz vom 23. März 2001 über den Konsumkredit (KKG)"
 short: "KKG"
 lang: "de"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/593/20190401/de/xml/fedlex-data-admin-ch-eli-cc-2002-593-20190401-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/593/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2002-593-20230901-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über den Konsumkredit
 
 (KKG)
 
-vom 23. März 2001 (Stand am 1. April 2019)
+vom 23. März 2001 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -259,15 +259,15 @@ Die Statuten der Informationsstelle müssen vom zuständigen Departement[^19] ge
 - d. die Zusammenarbeit mit beteiligten Dritten;
 - e. die Datensicherheit.
 
-<sup>3</sup> Die Informationsstelle gilt als Bundesorgan im Sinne von Artikel 3 Buchstabe h des Bundesgesetzes vom 19. Juni 1992[^20] über den Datenschutz. Der Bundesrat erlässt die Vollzugsbestimmungen.
+<sup>3</sup> Die Informationsstelle gilt als Bundesorgan im Sinne von Artikel 5 Buchstabe i des Datenschutzgesetzes vom 25. September 2020[^20]. Der Bundesrat erlässt die Vollzugsbestimmungen.[^21]
 
-<sup>4</sup> Vorbehältlich der Zuständigkeit gemäss Bundesgesetz vom 19. Juni 1992 über den Datenschutz untersteht die Informationsstelle der Aufsicht des Departements.
+<sup>4</sup> Vorbehältlich der Zuständigkeit gemäss dem Datenschutzgesetz untersteht die Informationsstelle der Aufsicht des Departements.[^22]
 
 <sup>5</sup> Der Bundesrat kann den gewerbsmässig tätigen Kreditgeberinnen eine Frist setzen, binnen der die gemeinsame Einrichtung errichtet sein muss. Kommt die Gründung der gemeinsamen Einrichtung nicht zu Stande oder wird diese später aufgelöst, so richtet der Bundesrat die Informationsstelle ein.
 
 ###### Art. 24 Datenzugang
 
-<sup>1</sup> Zugang zu den von der Informationsstelle gesammelten Daten haben ausschliesslich die gewerbsmässig tätigen Kreditgeberinnen und die Schwarmkredit- Vermittlerinnen, soweit sie die Daten zur Erfüllung ihrer Pflichten nach diesem Gesetz benötigen.[^21]
+<sup>1</sup> Zugang zu den von der Informationsstelle gesammelten Daten haben ausschliesslich die gewerbsmässig tätigen Kreditgeberinnen und die Schwarmkredit- Vermittlerinnen, soweit sie die Daten zur Erfüllung ihrer Pflichten nach diesem Gesetz benötigen.[^23]
 
 <sup>2</sup> Im Einzelfall haben auch die von den Kantonen bezeichneten und unterstützten Institutionen der Schuldensanierung Zugang, sofern der Schuldner zustimmt.
 
@@ -278,9 +278,9 @@ Die Statuten der Informationsstelle müssen vom zuständigen Departement[^19] ge
 Die gewerbsmässig tätige Kreditgeberin oder die Schwarmkredit- Vermittlerin muss der Informationsstelle melden:
 
 - a. den von ihr gewährten beziehungsweise vermittelten Konsumkredit;
-- b. ausstehende Teilzahlungen, die mindestens 10 Prozent des Nettobetrags des Kredits beziehungsweise des Barzahlungspreises ausmachen (Art. 18 Abs. 1).[^22]
+- b. ausstehende Teilzahlungen, die mindestens 10 Prozent des Nettobetrags des Kredits beziehungsweise des Barzahlungspreises ausmachen (Art. 18 Abs. 1).[^24]
 
-<sup>2</sup> Soweit die Konsumentin oder der Konsument die Teilzahlungen nicht über die Schwarmkredit-Vermittlerin leistet, sorgt diese dafür, dass ihr die Kreditgeberinnen allfällige Zahlungsausstände melden.[^23]
+<sup>2</sup> Soweit die Konsumentin oder der Konsument die Teilzahlungen nicht über die Schwarmkredit-Vermittlerin leistet, sorgt diese dafür, dass ihr die Kreditgeberinnen allfällige Zahlungsausstände melden.[^25]
 
 <sup>3</sup> Die Informationsstelle bestimmt in ihren Statuten oder einem darauf gestützten Reglement das Nähere zu Inhalt, Form und Zeitpunkt der Meldung.
 
@@ -288,7 +288,7 @@ Die gewerbsmässig tätige Kreditgeberin oder die Schwarmkredit- Vermittlerin mu
 
 <sup>1</sup>
 
-Bei einem Leasingvertrag meldet die gewerbsmässig tätige Kreditgeberin oder die Schwarmkredit- Vermittlerin der Informationsstelle:[^24]
+Bei einem Leasingvertrag meldet die gewerbsmässig tätige Kreditgeberin oder die Schwarmkredit- Vermittlerin der Informationsstelle:[^26]
 
 - a. die Höhe der Leasingverpflichtung;
 - b. die Vertragsdauer;
@@ -302,15 +302,15 @@ Bei einem Leasingvertrag meldet die gewerbsmässig tätige Kreditgeberin oder di
 
 <sup>2</sup> Der Bundesrat wird ermächtigt, die in Absatz 1 genannte Meldelimite von 3000 Franken mittels Verordnung periodisch der Entwicklung des schweizerischen Indexes der Konsumentenpreise anzupassen.
 
-###### Art. 27a[^25] Pflicht zur Prüfung der Kreditfähigkeit
+###### Art. 27a[^27] Pflicht zur Prüfung der Kreditfähigkeit
 
 Die gewerbsmässig tätige Kreditgeberin oder die Schwarmkredit- Vermittlerin muss vor Vertragsabschluss die Kreditfähigkeit der Konsumentin oder des Konsumenten prüfen.
 
 ###### Art. 28 Prüfung der Kreditfähigkeit
 
-<sup>1</sup> …[^26]
+<sup>1</sup> …[^28]
 
-<sup>2</sup> Die Konsumentin oder der Konsument gilt dann als kreditfähig, wenn sie oder er den Konsumkredit zurückzahlen kann, ohne den nicht pfändbaren Teil des Einkommens nach Artikel 93 Absatz 1 des Bundesgesetzes vom 11. April 1889[^27] über Schuldbetreibung und Konkurs beanspruchen zu müssen.
+<sup>2</sup> Die Konsumentin oder der Konsument gilt dann als kreditfähig, wenn sie oder er den Konsumkredit zurückzahlen kann, ohne den nicht pfändbaren Teil des Einkommens nach Artikel 93 Absatz 1 des Bundesgesetzes vom 11. April 1889[^29] über Schuldbetreibung und Konkurs beanspruchen zu müssen.
 
 <sup>3</sup>
 
@@ -322,11 +322,11 @@ Der pfändbare Teil des Einkommens wird nach den Richtlinien über die Berechnun
 
 <sup>4</sup> Bei der Beurteilung der Kreditfähigkeit muss von einer Amortisation des Konsumkredits innerhalb von 36 Monaten ausgegangen werden, selbst wenn vertraglich eine längere Laufzeit vereinbart worden ist. Dies gilt auch für frühere Konsumkredite, soweit diese noch nicht zurückbezahlt worden sind.
 
-<sup>5</sup> Für koordiniert vermittelte Konsumkreditverträge wird die Kreditfähigkeit der Konsumentin oder des Konsumenten unter Einbezug aller vermittelten Kredite geprüft.[^28]
+<sup>5</sup> Für koordiniert vermittelte Konsumkreditverträge wird die Kreditfähigkeit der Konsumentin oder des Konsumenten unter Einbezug aller vermittelten Kredite geprüft.[^30]
 
 ###### Art. 29 Prüfung der Kreditfähigkeit des Leasingnehmers
 
-<sup>1</sup> Der gewerbsmässig tätige Leasinggeber muss vor Vertragsabschluss die Kreditfähigkeit des Leasingnehmers prüfen.[^29]
+<sup>1</sup> Der gewerbsmässig tätige Leasinggeber muss vor Vertragsabschluss die Kreditfähigkeit des Leasingnehmers prüfen.[^31]
 
 <sup>2</sup> Die Kreditfähigkeit ist zu bejahen, wenn der Leasingnehmer die Leasingraten ohne Beanspruchung des nicht pfändbaren Teils des Einkommens nach Artikel 28 Absätze 2 und 3 finanzieren kann oder wenn Vermögenswerte, die dem Leasingnehmer gehören, die Zahlung der Leasingraten sicherstellen.
 
@@ -338,19 +338,19 @@ Der pfändbare Teil des Einkommens wird nach den Richtlinien über die Berechnun
 
 ###### Art. 31 Bedeutung der Angaben der Konsumentin oder des Konsumenten
 
-<sup>1</sup> Die gewerbsmässig tätige Kreditgeberin oder die Schwarmkredit- Vermittlerin darf sich auf die Angaben der Konsumentin oder des Konsumenten zu den finanziellen Verhältnissen (Art. 28 Abs. 3 und 4) oder zu den wirtschaftlichen Verhältnissen (Art. 29 Abs. 2 und 30 Abs. 1) verlassen.[^30] Sie kann von der Konsumentin oder dem Konsumenten einen Auszug aus dem Betreibungsregister und einen Lohnnachweis oder, wenn keine unselbstständige Tätigkeit vorliegt, sonstige Dokumente einfordern, die über deren oder dessen Einkommen Auskunft geben.[^31]
+<sup>1</sup> Die gewerbsmässig tätige Kreditgeberin oder die Schwarmkredit- Vermittlerin darf sich auf die Angaben der Konsumentin oder des Konsumenten zu den finanziellen Verhältnissen (Art. 28 Abs. 3 und 4) oder zu den wirtschaftlichen Verhältnissen (Art. 29 Abs. 2 und 30 Abs. 1) verlassen.[^32] Sie kann von der Konsumentin oder dem Konsumenten einen Auszug aus dem Betreibungsregister und einen Lohnnachweis oder, wenn keine unselbstständige Tätigkeit vorliegt, sonstige Dokumente einfordern, die über deren oder dessen Einkommen Auskunft geben.[^33]
 
 <sup>2</sup> Vorbehalten bleiben Angaben, die offensichtlich unrichtig sind oder denjenigen der Informationsstelle widersprechen.
 
-<sup>3</sup> Zweifelt die gewerbsmässig tätige Kreditgeberin oder die Schwarmkredit-Vermittlerin an der Richtigkeit der Angaben einer Konsumentin oder eines Konsumenten, so muss sie deren Richtigkeit anhand einschlägiger amtlicher oder privater Dokumente überprüfen.[^32] Sie darf sich bei der Überprüfung nicht mit den Dokumenten nach Absatz 1 begnügen.[^33]
+<sup>3</sup> Zweifelt die gewerbsmässig tätige Kreditgeberin oder die Schwarmkredit-Vermittlerin an der Richtigkeit der Angaben einer Konsumentin oder eines Konsumenten, so muss sie deren Richtigkeit anhand einschlägiger amtlicher oder privater Dokumente überprüfen.[^34] Sie darf sich bei der Überprüfung nicht mit den Dokumenten nach Absatz 1 begnügen.[^35]
 
-###### Art. 32[^34] Sanktionen gegen Kreditgeberinnen
+###### Art. 32[^36] Sanktionen gegen Kreditgeberinnen
 
 <sup>1</sup> Verstösst die gewerbsmässig tätige Kreditgeberin in schwerwiegender Weise gegen Artikel 27*a*, 28, 29, 30 oder 31, so verliert sie die von ihr gewährte Kreditsumme samt Zinsen und Kosten. Die Konsumentin oder der Konsument kann bereits erbrachte Leistungen nach den Regeln über die ungerechtfertigte Bereicherung zurückfordern.
 
 <sup>2</sup> Verstösst die gewerbsmässig tätige Kreditgeberin gegen Artikel 25, 26 oder 27 Absatz 1 oder in geringfügiger Weise gegen Artikel 27*a*, 28, 29, 30 oder 31, so verliert sie nur die Zinsen und die Kosten.
 
-###### Art. 32a[^35] Sanktionen gegen Schwarmkredit-Vermittlerinnen
+###### Art. 32a[^37] Sanktionen gegen Schwarmkredit-Vermittlerinnen
 
 <sup>1</sup> Verstösst eine Schwarmkredit-Vermittlerin gegen Artikel 25, 26, 27 Absatz 1, 27*a*, 28, 29, 30 oder 31, so wird sie mit Busse bis zu 100 000 Franken bestraft.
 
@@ -387,7 +387,7 @@ Nicht zu berücksichtigen sind:
 Die Kosten für Versicherungen und Sicherheiten sind so weit zu berücksichtigen, als sie:
 
 - a. die gewerbsmässig tätige Kreditgeberin oder die Schwarmkredit-Vermittlerin für die Kreditgewährung zwingend vorschreibt; und
-- b. der gewerbsmässig tätigen Kreditgeberin oder der Schwarmkredit-Vermittlerin bei Tod, Invalidität, Krankheit oder Arbeitslosigkeit der Konsumentin oder des Konsumenten die Rückzahlung eines Betrags sicherstellen sollen, der gleich hoch oder geringer ist als der Gesamtbetrag des Kredits, einschliesslich Zinsen und anderer Kosten.[^36]
+- b. der gewerbsmässig tätigen Kreditgeberin oder der Schwarmkredit-Vermittlerin bei Tod, Invalidität, Krankheit oder Arbeitslosigkeit der Konsumentin oder des Konsumenten die Rückzahlung eines Betrags sicherstellen sollen, der gleich hoch oder geringer ist als der Gesamtbetrag des Kredits, einschliesslich Zinsen und anderer Kosten.[^38]
 
 # 7. Abschnitt: Kreditvermittlung
 
@@ -399,11 +399,11 @@ Die Kosten für Versicherungen und Sicherheiten sind so weit zu berücksichtigen
 
 # 8. Abschnitt: Werbung
 
-###### Art. 36 Grundsatz[^37]
+###### Art. 36 Grundsatz[^39]
 
-Die Werbung für Konsumkredite richtet sich nach dem Bundesgesetz vom 19. Dezember 1986[^38] gegen den unlauteren Wettbewerb.
+Die Werbung für Konsumkredite richtet sich nach dem Bundesgesetz vom 19. Dezember 1986[^40] gegen den unlauteren Wettbewerb.
 
-###### Art. 36a[^39] Aggressive Werbung
+###### Art. 36a[^41] Aggressive Werbung
 
 <sup>1</sup> Für Konsumkredite darf nicht in aggressiver Weise geworben werden.
 
@@ -411,7 +411,7 @@ Die Werbung für Konsumkredite richtet sich nach dem Bundesgesetz vom 19. Dezemb
 
 <sup>3</sup> Der Bundesrat regelt, welche Werbung als aggressiv gilt, wenn innert angemessener Frist keine Vereinbarung zustande gekommen ist oder wenn er diese Vereinbarung für ungenügend erachtet.
 
-###### Art. 36b[^40] Strafbestimmung
+###### Art. 36b[^42] Strafbestimmung
 
 Wer vorsätzlich gegen das Verbot der aggressiven Werbung verstösst, wird mit Busse bis zu 100 000 Franken bestraft.
 
@@ -429,7 +429,7 @@ Der Bund regelt die Konsumkreditverträge abschliessend.
 
 ###### Art. 39 Bewilligungspflicht
 
-<sup>1</sup> Die Kantone müssen die gewerbsmässige Gewährung und die Vermittlung von Konsumkrediten einer Bewilligungspflicht unterstellen.[^41]
+<sup>1</sup> Die Kantone müssen die gewerbsmässige Gewährung und die Vermittlung von Konsumkrediten einer Bewilligungspflicht unterstellen.[^43]
 
 <sup>2</sup> Zuständig für die Erteilung der Bewilligung ist der Kanton, in dem die gewerbsmässig tätige Kreditgeberin oder die Kreditvermittlerin ihren Sitz hat. Hat die gewerbsmässig tätige Kreditgeberin oder die Kreditvermittlerin ihren Sitz nicht in der Schweiz, so ist der Kanton für die Erteilung der Bewilligung zuständig, auf dessen Gebiet die gewerbsmässig tätige Kreditgeberin oder die Kreditvermittlerin hauptsächlich tätig zu werden gedenkt. Die von einem Kanton erteilte Bewilligung gilt für die ganze Schweiz.
 
@@ -437,7 +437,7 @@ Der Bund regelt die Konsumkreditverträge abschliessend.
 
 Keine Bewilligung nach Absatz 2 ist erforderlich, wenn die gewerbsmässig tätige Kreditgeberin oder die Kreditvermittlerin:
 
-- a. dem Bankengesetz vom 8. November 1934[^42] untersteht;
+- a. dem Bankengesetz vom 8. November 1934[^44] untersteht;
 - b. Konsumkredite zur Finanzierung des Erwerbs ihrer Waren oder der Beanspruchung ihrer Dienstleistungen gewährt oder vermittelt.
 
 ###### Art. 40 Bewilligungsvoraussetzungen
@@ -446,7 +446,7 @@ Keine Bewilligung nach Absatz 2 ist erforderlich, wenn die gewerbsmässig tätig
 
 Die Bewilligung ist zu erteilen, wenn der Gesuchsteller:
 
-- a.[^43] Gewähr für eine einwandfreie Geschäftstätigkeit bietet und in geordneten Vermögensverhältnissen lebt;
+- a.[^45] Gewähr für eine einwandfreie Geschäftstätigkeit bietet und in geordneten Vermögensverhältnissen lebt;
 - b. die allgemeinen kaufmännischen und fachlichen Kenntnisse und Fertigkeiten besitzt, die zur Ausübung der Tätigkeit erforderlich sind;
 - c. über eine ausreichende Berufshaftpflichtversicherung verfügt.
 
@@ -466,7 +466,7 @@ Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang 2 geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:[^44] 1. Jan. 2003 <br>Art. 39 und 40: 1. Jan. 2004
+Datum des Inkrafttretens:[^46] 1. Jan. 2003 <br>Art. 39 und 40: 1. Jan. 2004
 
 Anhang 1
 
@@ -506,13 +506,13 @@ Anhang 2
 
 I
 
-Das Bundesgesetz vom 8. Oktober 1993[^45] über den Konsumkredit wird aufgehoben.
+Das Bundesgesetz vom 8. Oktober 1993[^47] über den Konsumkredit wird aufgehoben.
 
 II
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^46]
+…[^48]
 
 [^1]: SR 101
 [^2]: BBl 1999 3155
@@ -534,29 +534,31 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^18]: Ausdruck gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
 [^19]: Zurzeit Eidgenössisches Justiz- und Polizeidepartement
 [^20]: SR 235.1
-[^21]: Fassung gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
-[^22]: Fassung gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^21]: Fassung gemäss Anhang 1 Ziff. II 19 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^22]: Fassung gemäss Anhang 1 Ziff. II 19 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^23]: Fassung gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
 [^24]: Fassung gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
-[^25]: Eingefügt durch Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
-[^26]: Aufgehoben durch Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
-[^27]: SR 281.1
-[^28]: Eingefügt durch Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
-[^29]: Fassung gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
-[^30]: Fassung gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
-[^31]: Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4111; BBl 2014 3259 3279).
+[^25]: Fassung gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^26]: Fassung gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^27]: Eingefügt durch Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^28]: Aufgehoben durch Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^29]: SR 281.1
+[^30]: Eingefügt durch Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^31]: Fassung gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
 [^32]: Fassung gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
 [^33]: Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4111; BBl 2014 3259 3279).
 [^34]: Fassung gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
-[^35]: Eingefügt durch Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^35]: Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4111; BBl 2014 3259 3279).
 [^36]: Fassung gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
-[^37]: Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4111; BBl 2014 3259 3279).
-[^38]: SR 241
+[^37]: Eingefügt durch Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^38]: Fassung gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
 [^39]: Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4111; BBl 2014 3259 3279).
-[^40]: Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4111; BBl 2014 3259 3279).
-[^41]: Fassung gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
-[^42]: SR 952.0
-[^43]: Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4111; BBl 2014 3259 3279).
-[^44]: BRB vom 6. Nov. 2002
-[^45]: [AS 1994 367]
-[^46]: Die Änderungen können unter AS 2002 3846 konsultiert werden.
+[^40]: SR 241
+[^41]: Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4111; BBl 2014 3259 3279).
+[^42]: Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4111; BBl 2014 3259 3279).
+[^43]: Fassung gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^44]: SR 952.0
+[^45]: Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4111; BBl 2014 3259 3279).
+[^46]: BRB vom 6. Nov. 2002
+[^47]: [AS 1994 367]
+[^48]: Die Änderungen können unter AS 2002 3846 konsultiert werden.

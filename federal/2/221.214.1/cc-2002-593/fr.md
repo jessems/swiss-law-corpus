@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/593"
 title: "Loi fédérale du 23 mars 2001 sur le crédit à la consommation (LCC)"
 short: "LCC"
 lang: "fr"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/593/20190401/fr/xml/fedlex-data-admin-ch-eli-cc-2002-593-20190401-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/593/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2002-593-20230901-fr-xml-5.xml"
 format: "akn"
 ---
 
 221.214.1
 
-Loi fédérale <br>sur le crédit à la consommation
+Loi fédérale <br>sur le crédit à la consommation[^1]*
 
 (LCC)
 
-du 23 mars 2001 (Etat le 1<sup>er</sup> avril 2019)
+du 23 mars 2001 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 97 et 122 de la Constitution[^1],<br>vu le message du Conseil fédéral du 14 décembre 1998[^2],
+vu les art. 97 et 122 de la Constitution[^2],<br>vu le message du Conseil fédéral du 14 décembre 1998[^3],
 
 arrête:
 
@@ -28,7 +28,7 @@ arrête:
 
 ###### Art. 1 Contrat de crédit à la consommation
 
-<sup>1</sup> Le contrat de crédit à la consommation est un contrat en vertu duquel un crédit sous la forme d’un délai de paiement, d’un prêt ou de toute autre facilité de paiement similaire est consenti ou promis à un consommateur.[^3]
+<sup>1</sup> Le contrat de crédit à la consommation est un contrat en vertu duquel un crédit sous la forme d’un délai de paiement, d’un prêt ou de toute autre facilité de paiement similaire est consenti ou promis à un consommateur.[^4]
 
 <sup>2</sup>
 
@@ -37,9 +37,9 @@ Sont aussi considérés comme des contrats de crédit à la consommation:
 - a. les contrats de leasing qui portent sur des choses mobilières servant à l’usage privé du preneur et qui prévoient une augmentation des redevances convenues en cas de résiliation anticipée du contrat;
 - b. les cartes de crédit, les cartes de client ainsi que les crédits consentis sous la forme d’une avance sur compte courant qui sont liés à une option de crédit; par option de crédit, on entend la possibilité de rembourser par paiements partiels le solde d’une carte de crédit ou d’une carte de client.
 
-<sup>3</sup> Le contrat de crédit à la consommation est conclu entre le consommateur et un prêteur au sens de l’art. 2.[^4]
+<sup>3</sup> Le contrat de crédit à la consommation est conclu entre le consommateur et un prêteur au sens de l’art. 2.[^5]
 
-###### Art. 2[^5] Prêteur
+###### Art. 2[^6] Prêteur
 
 Par prêteur, on entend toute personne physique ou morale qui:
 
@@ -54,7 +54,7 @@ Par consommateur, on entend toute personne physique qui conclut un contrat de cr
 
 <sup>1</sup> Par courtier en crédit, on entend toute personne physique ou morale qui, par métier, sert d’intermédiaire à la conclusion d’un contrat de crédit à la consommation.
 
-<sup>2</sup> Par courtier en crédit participatif, on entend toute personne physique ou morale qui, par métier, organise pour un consommateur un octroi coordonné de crédits à la consommation auquel plusieurs prêteurs n’agissant pas par métier peuvent participer.[^6]
+<sup>2</sup> Par courtier en crédit participatif, on entend toute personne physique ou morale qui, par métier, organise pour un consommateur un octroi coordonné de crédits à la consommation auquel plusieurs prêteurs n’agissant pas par métier peuvent participer.[^7]
 
 ###### Art. 5 Coût total du crédit accordé au consommateur
 
@@ -76,17 +76,17 @@ La présente loi ne s’applique pas:
 - b. aux contrats de crédit ou aux promesses de crédit couverts par le dépôt d’une garantie bancaire usuelle ou pour lesquels le consommateur a déposé suffisamment d’avoirs auprès du prêteur;
 - c. aux crédits accordés ou mis à disposition sans rémunération en intérêts ni autres charges;
 - d. aux contrats de crédit ne prévoyant pas d’intérêts à condition que le consommateur accepte de rembourser le crédit en une seule fois;
-- e.[^7] aux contrats de crédit portant sur un montant inférieur à 500 francs ou supérieur à 80 000 francs, les crédits faisant l’objet d’un courtage coordonné en faveur d’un même consommateur devant être additionnés;
-- f.[^8] aux contrats de crédit en vertu desquels le consommateur est tenu de rembourser le crédit dans un délai ne dépassant pas trois mois;
+- e.[^8] aux contrats de crédit portant sur un montant inférieur à 500 francs ou supérieur à 80 000 francs, les crédits faisant l’objet d’un courtage coordonné en faveur d’un même consommateur devant être additionnés;
+- f.[^9] aux contrats de crédit en vertu desquels le consommateur est tenu de rembourser le crédit dans un délai ne dépassant pas trois mois;
 - g. aux contrats conclus en vue de la prestation continue de services privés ou publics, en vertu desquels le consommateur a le droit de régler le coût desdits services, aussi longtemps qu’ils sont fournis, par des paiements échelonnés.
 
 <sup>2</sup> Le Conseil fédéral peut adapter aux circonstances nouvelles les montants prévus à l’al. 1, let. e.
 
-###### Art. 8[^9] Limitation
+###### Art. 8[^10] Limitation
 
-<sup>1</sup> Les contrats de leasing au sens de l’art. 1, al. 2, let. a, ne sont soumis qu’aux art. 11, 13 à 16, 17, al. 3, 18, al. 2 et 3, 19 à 24, 25, al. 1 et 3[^10], 26, 29 et 31 à 40.
+<sup>1</sup> Les contrats de leasing au sens de l’art. 1, al. 2, let. a, ne sont soumis qu’aux art. 11, 13 à 16, 17, al. 3, 18, al. 2 et 3, 19 à 24, 25, al. 1 et 3[^11], 26, 29 et 31 à 40.
 
-<sup>2</sup> Les comptes liés à une carte de crédit ou à une carte de client avec une option de crédit ainsi que les crédits consentis sous la forme d’une avance sur compte courant ne sont soumis qu’aux art. 12 à 16, 17, al. 1 et 2, 18, al. 1 et 3, 19 à 24, 25, al. 1 et 3[^11], 27, 30 à 40.
+<sup>2</sup> Les comptes liés à une carte de crédit ou à une carte de client avec une option de crédit ainsi que les crédits consentis sous la forme d’une avance sur compte courant ne sont soumis qu’aux art. 12 à 16, 17, al. 1 et 2, 18, al. 1 et 3, 19 à 24, 25, al. 1 et 3[^12], 27, 30 à 40.
 
 # Section 3 Forme et contenu du contrat
 
@@ -180,20 +180,20 @@ Le Conseil fédéral fixe le taux maximum admissible prévu à l’art. 9, al. 2
 
 ###### Art. 16 Droit de révocation
 
-<sup>1</sup> Le consommateur peut révoquer par écrit, dans un délai de quatorze jours, son offre de conclure le contrat ou son acceptation.[^12] Le droit de révocation ne s’applique pas aux cas prévus à l’art. 12, al. 4.
+<sup>1</sup> Le consommateur peut révoquer par écrit, dans un délai de quatorze jours, son offre de conclure le contrat ou son acceptation.[^13] Le droit de révocation ne s’applique pas aux cas prévus à l’art. 12, al. 4.
 
 <sup>1bis</sup>
 
 Les contrats conclus avec des prêteurs visés à l’art. 2, let. b, peuvent être révoqués:
 
 - a. auprès des différents prêteurs, ou
-- b. par un avis unique auprès du courtier en crédit participatif, avec effet pour tous les prêteurs.[^13]
+- b. par un avis unique auprès du courtier en crédit participatif, avec effet pour tous les prêteurs.[^14]
 
-<sup>2</sup> Le délai de révocation commence à courir dès que le consommateur a reçu un exemplaire du contrat visé à l’art. 9, al. 1, 11, al. 1 ou 12, al. 1. Le délai est respecté si le consommateur remet son avis de révocation au prêteur ou à la poste le dernier jour du délai.[^14]
+<sup>2</sup> Le délai de révocation commence à courir dès que le consommateur a reçu un exemplaire du contrat visé à l’art. 9, al. 1, 11, al. 1 ou 12, al. 1. Le délai est respecté si le consommateur remet son avis de révocation au prêteur ou à la poste le dernier jour du délai.[^15]
 
-<sup>2bis</sup> Dans les cas visés à l’al. 1<sup>bis</sup>, let. b, le délai de révocation commence à courir dès que le consommateur a reçu un exemplaire du dernier contrat conclu avec un prêteur.[^15]
+<sup>2bis</sup> Dans les cas visés à l’al. 1<sup>bis</sup>, let. b, le délai de révocation commence à courir dès que le consommateur a reçu un exemplaire du dernier contrat conclu avec un prêteur.[^16]
 
-<sup>3</sup> Si le prêt a été versé avant la fin du délai de révocation, l’art. 15, al. 2 et 3, est applicable. L’art. 40*f* du code des obligations[^16] s’applique aux ventes à tempérament, aux contrats de crédit portant sur le financement de services et aux contrats de leasing. En cas d’usage abusif de la chose durant le délai de révocation, le consommateur doit une indemnité adéquate calculée en fonction de la valeur perdue de la chose.[^17]
+<sup>3</sup> Si le prêt a été versé avant la fin du délai de révocation, l’art. 15, al. 2 et 3, est applicable. L’art. 40*f* du code des obligations[^17] s’applique aux ventes à tempérament, aux contrats de crédit portant sur le financement de services et aux contrats de leasing. En cas d’usage abusif de la chose durant le délai de révocation, le consommateur doit une indemnité adéquate calculée en fonction de la valeur perdue de la chose.[^18]
 
 # Section 4 Droits et obligations des parties
 
@@ -215,7 +215,7 @@ Les contrats conclus avec des prêteurs visés à l’art. 2, let. b, peuvent ê
 
 ###### Art. 19 Exceptions du consommateur
 
-Le consommateur a le droit inaliénable d’opposer à tout cessionnaire[^18] les exceptions découlant du contrat de crédit à la consommation qui lui appartiennent.
+Le consommateur a le droit inaliénable d’opposer à tout cessionnaire[^19] les exceptions découlant du contrat de crédit à la consommation qui lui appartiennent.
 
 ###### Art. 20 Paiement et garantie sous forme de lettres de change
 
@@ -247,11 +247,11 @@ L’examen de la capacité de contracter un crédit a pour but d’empêcher le 
 
 ###### Art. 23 Centre de renseignements
 
-<sup>1</sup> Les prêteurs agissant par métier[^19] créent un centre de renseignements sur le crédit à la consommation (centre de renseignements). Cette institution commune traite les données prévues aux art. 25 à 27.
+<sup>1</sup> Les prêteurs agissant par métier[^20] créent un centre de renseignements sur le crédit à la consommation (centre de renseignements). Cette institution commune traite les données prévues aux art. 25 à 27.
 
 <sup>2</sup>
 
-Les statuts du centre de renseignements sont soumis à l’approbation du département compétent[^20]. Ils prévoient des dispositions concernant:
+Les statuts du centre de renseignements sont soumis à l’approbation du département compétent[^21]. Ils prévoient des dispositions concernant:
 
 - a. la responsabilité en matière de traitement des données;
 - b. les catégories de données pouvant être collectées, leur durée de conservation, leur archivage et leur effacement;
@@ -259,15 +259,15 @@ Les statuts du centre de renseignements sont soumis à l’approbation du dépar
 - d. la collaboration avec des tiers concernés;
 - e. la sécurité des données.
 
-<sup>3</sup> Le centre de renseignements est un organe fédéral au sens de l’art. 3, let. h, de la loi fédérale du 19 juin 1992 sur la protection des données[^21]. Le Conseil fédéral édicte les dispositions d’exécution.
+<sup>3</sup> Le centre de renseignements est un organe fédéral au sens de l’art. 5, let. i, de la loi fédérale du 25 septembre 2020 sur la protection des données[^22]. Le Conseil fédéral édicte les dispositions d’exécution.[^23]
 
-<sup>4</sup> Sous réserve des compétences prévues par la loi fédérale du 19 juin 1992 sur la protection des données, le centre de renseignements est soumis à la surveillance du département compétent.
+<sup>4</sup> Sous réserve des compétences prévues par la loi fédérale sur la protection des données, le centre de renseignements est soumis à la surveillance du département compétent.[^24]
 
 <sup>5</sup> Le Conseil fédéral peut fixer un délai aux prêteur agissant par métier pour créer le centre de renseignements. Si cet organe n’est pas créé ou s’il est dissous ultérieurement, le Conseil fédéral l’institue.
 
 ###### Art. 24 Accès aux données
 
-<sup>1</sup> Seuls les prêteurs agissant par métier et les courtiers en crédit participatif ont accès aux données recueillies par le centre de renseignements; ils n’ont accès qu’aux données dont ils ont besoin pour l’exécution des obligations qui leurs incombent en vertu de la présente loi.[^22]
+<sup>1</sup> Seuls les prêteurs agissant par métier et les courtiers en crédit participatif ont accès aux données recueillies par le centre de renseignements; ils n’ont accès qu’aux données dont ils ont besoin pour l’exécution des obligations qui leurs incombent en vertu de la présente loi.[^25]
 
 <sup>2</sup> Toutefois, les institutions d’assainissement des dettes désignées et soutenues par les cantons ont également accès aux données réunies par le centre de renseignements après avoir recueilli dans chaque cas l’assentiment du débiteur.
 
@@ -278,9 +278,9 @@ Les statuts du centre de renseignements sont soumis à l’approbation du dépar
 Le prêteur agissant par métier ou le courtier en crédit participatif doit annoncer au centre de renseignements:
 
 - a. le crédit à la consommation qu’il a consenti ou dont il a fait le courtage;
-- b. les versements en suspens représentant au moins 10 % du montant net du crédit ou du paiement au comptant (art. 18, al. 1).[^23]
+- b. les versements en suspens représentant au moins 10 % du montant net du crédit ou du paiement au comptant (art. 18, al. 1).[^26]
 
-<sup>2</sup> Si le consommateur n’effectue pas les paiements échelonnés par l’intermédiaire du courtier en crédit participatif, celui-ci s’assure que les prêteurs n’agissant pas par métier lui annoncent les montants en suspens.[^24]
+<sup>2</sup> Si le consommateur n’effectue pas les paiements échelonnés par l’intermédiaire du courtier en crédit participatif, celui-ci s’assure que les prêteurs n’agissant pas par métier lui annoncent les montants en suspens.[^27]
 
 <sup>3</sup> Le centre de renseignements règle dans ses statuts ou dans un règlement prévu par ceux-ci les modalités concernant le contenu, la forme et le moment de l’annonce obligatoire.
 
@@ -288,7 +288,7 @@ Le prêteur agissant par métier ou le courtier en crédit participatif doit ann
 
 <sup>1</sup>
 
-En cas de leasing, le prêteur agissant par métier ou le courtier en crédit participatif doit annoncer au centre de renseignements:[^25]
+En cas de leasing, le prêteur agissant par métier ou le courtier en crédit participatif doit annoncer au centre de renseignements:[^28]
 
 - a. le montant total qui est dû;
 - b. la durée du contrat;
@@ -302,15 +302,15 @@ En cas de leasing, le prêteur agissant par métier ou le courtier en crédit pa
 
 <sup>2</sup> Le Conseil fédéral est autorisé à adapter périodiquement, par voie d’ordonnance, la limite de 3000 francs mentionnée à l’al. 1 à l’évolution de l’indice suisse des prix à la consommation.
 
-###### Art. 27a[^26] Obligation d’examiner la capacité de contracter un crédit
+###### Art. 27a[^29] Obligation d’examiner la capacité de contracter un crédit
 
 Le prêteur agissant par métier ou le courtier en crédit participatif doit examiner la capacité de contracter un crédit du consommateur avant la conclusion du contrat.
 
 ###### Art. 28 Examen de la capacité de contracter un crédit
 
-<sup>1</sup> …[^27]
+<sup>1</sup> …[^30]
 
-<sup>2</sup> Le consommateur est réputé avoir la capacité de contracter un crédit lorsqu’il peut rembourser ce crédit sans grever la part insaisissable de son revenu visée à l’art. 93, al. 1, de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^28].
+<sup>2</sup> Le consommateur est réputé avoir la capacité de contracter un crédit lorsqu’il peut rembourser ce crédit sans grever la part insaisissable de son revenu visée à l’art. 93, al. 1, de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^31].
 
 <sup>3</sup>
 
@@ -322,11 +322,11 @@ La part saisissable du revenu est déterminée selon les directives concernant l
 
 <sup>4</sup> La capacité de contracter un crédit à la consommation est examinée sur la base d’un amortissement du crédit en 36 mois, même si le contrat prévoit un remboursement plus échelonné. Les sommes non encore remboursées sur des crédits déjà octroyés doivent être prises en compte dans ce calcul.
 
-<sup>5</sup> En cas de courtage coordonné, l’examen de la capacité du consommateur concerné de contracter un crédit à la consommation prend en compte tous les crédits faisant l’objet du courtage.[^29]
+<sup>5</sup> En cas de courtage coordonné, l’examen de la capacité du consommateur concerné de contracter un crédit à la consommation prend en compte tous les crédits faisant l’objet du courtage.[^32]
 
 ###### Art. 29 Examen de la situation financière du preneur de leasing
 
-<sup>1</sup> Le donneur de leasing agissant par métier doit examiner la situation financière du preneur avant la conclusion du contrat.[^30]
+<sup>1</sup> Le donneur de leasing agissant par métier doit examiner la situation financière du preneur avant la conclusion du contrat.[^33]
 
 <sup>2</sup> La capacité de contracter est admise lorsque le preneur peut payer les redevances sans grever la part insaisissable de son revenu au sens de l’art. 28, al. 2 et 3, ou lorsque des valeurs patrimoniales appartenant au preneur assurent le paiement des redevances.
 
@@ -338,19 +338,19 @@ La part saisissable du revenu est déterminée selon les directives concernant l
 
 ###### Art. 31 Étendue des renseignements relatifs au consommateur
 
-<sup>1</sup> Le prêteur agissant par métier ou le courtier en crédit participatif peut s’en tenir aux informations fournies par le consommateur sur ses sources de revenus et ses obligations financières (art. 28, al. 3 et 4) ou sur sa situation économique (art. 29, al. 2, et 30, al. 1).[^31] Il peut cependant exiger du consommateur qu’il lui fournisse un extrait du registre des poursuites et une attestation de salaire ou, s’il n’exerce pas d’activité dépendante, d’autres documents attestant de ses revenus.[^32]
+<sup>1</sup> Le prêteur agissant par métier ou le courtier en crédit participatif peut s’en tenir aux informations fournies par le consommateur sur ses sources de revenus et ses obligations financières (art. 28, al. 3 et 4) ou sur sa situation économique (art. 29, al. 2, et 30, al. 1).[^34] Il peut cependant exiger du consommateur qu’il lui fournisse un extrait du registre des poursuites et une attestation de salaire ou, s’il n’exerce pas d’activité dépendante, d’autres documents attestant de ses revenus.[^35]
 
 <sup>2</sup> Font exception les informations manifestement fausses ou qui ne correspondent pas aux données fournies par le centre de renseignements.
 
-<sup>3</sup> Si le prêteur agissant par métier ou le courtier en crédit participatif doute de l’exactitude des informations fournies par le consommateur, il en vérifie la véracité au moyen de documents officiels ou privés.[^33] Il ne se contentera pas pour ce faire des documents prévus à l’al. 1.[^34]
+<sup>3</sup> Si le prêteur agissant par métier ou le courtier en crédit participatif doute de l’exactitude des informations fournies par le consommateur, il en vérifie la véracité au moyen de documents officiels ou privés.[^36] Il ne se contentera pas pour ce faire des documents prévus à l’al. 1.[^37]
 
-###### Art. 32[^35] Sanctions à l’encontre du prêteur
+###### Art. 32[^38] Sanctions à l’encontre du prêteur
 
 <sup>1</sup> Si le prêteur agissant par métier contrevient de manière grave aux art. 27*a*, 28, 29, 30 ou 31, il perd le montant du crédit qu’il a consenti, y compris les intérêts et les frais. Le consommateur peut réclamer le remboursement des montants qu’il a déjà versés, en application des règles sur l’enrichissement illégitime.
 
 <sup>2</sup> Si le prêteur agissant par métier contrevient aux art. 25, 26 ou 27, al. 1, ou contrevient de manière peu grave aux art. 27*a*, 28, 29, 30 ou 31, il ne perd que les intérêts et les frais.
 
-###### Art. 32a[^36] Sanctions en cas de courtage en crédit participatif
+###### Art. 32a[^39] Sanctions en cas de courtage en crédit participatif
 
 <sup>1</sup> Le courtier en crédit participatif qui contrevient aux art. 25, 26, 27, al. 1, 27*a*, 28, 29, 30 ou 31, est puni d’une amende de 100 000 francs au plus.
 
@@ -387,7 +387,7 @@ Ne sont pas pris en compte:
 Les frais d’assurance ou de sûretés sont pris en compte:
 
 - a. s’ils sont obligatoirement exigés par le prêteur agissant par métier ou par le courtier en crédit participatif pour l’octroi du crédit, et
-- b. s’ils ont pour objet d’assurer au prêteur agissant par métier ou au courtier en crédit participatif, en cas de décès, d’invalidité, de maladie ou de chômage du consommateur, le remboursement d’une somme égale ou inférieure au montant total du crédit, y compris les intérêts et autres frais.[^37]
+- b. s’ils ont pour objet d’assurer au prêteur agissant par métier ou au courtier en crédit participatif, en cas de décès, d’invalidité, de maladie ou de chômage du consommateur, le remboursement d’une somme égale ou inférieure au montant total du crédit, y compris les intérêts et autres frais.[^40]
 
 # Section 7 Courtage en crédit
 
@@ -399,11 +399,11 @@ Les frais d’assurance ou de sûretés sont pris en compte:
 
 # Section 8 Publicité
 
-###### Art. 36 Principe[^38]
+###### Art. 36 Principe[^41]
 
-La publicité relative à des crédits à la consommation est régie par la loi fédérale du 19 décembre 1986 contre la concurrence déloyale[^39].
+La publicité relative à des crédits à la consommation est régie par la loi fédérale du 19 décembre 1986 contre la concurrence déloyale[^42].
 
-###### Art. 36a[^40] Publicité agressive
+###### Art. 36a[^43] Publicité agressive
 
 <sup>1</sup> La publicité pour le crédit à la consommation ne doit pas être agressive.
 
@@ -411,7 +411,7 @@ La publicité relative à des crédits à la consommation est régie par la loi 
 
 <sup>3</sup> Si aucune convention n’a défini la publicité agressive dans un délai raisonnable, ou s’il estime que la définition est insuffisante, le Conseil fédéral édicte une ordonnance à cet effet.
 
-###### Art. 36b[^41] Disposition pénale
+###### Art. 36b[^44] Disposition pénale
 
 Quiconque contrevient intentionnellement à l’interdiction de la publicité agressive est puni d’une amende de 100 000 francs au plus.
 
@@ -425,11 +425,11 @@ Il ne peut être dérogé aux dispositions de la présente loi au détriment du 
 
 ###### Art. 38 Relation avec le droit cantonal
 
-La Confédération règle les contrats de crédit[^42] à la consommation de manière exhaustive.
+La Confédération règle les contrats de crédit[^45] à la consommation de manière exhaustive.
 
 ###### Art. 39 Régime de l’autorisation
 
-<sup>1</sup> Les cantons doivent soumettre à autorisation l’octroi de crédits à la consommation par métier et le courtage en crédit.[^43]
+<sup>1</sup> Les cantons doivent soumettre à autorisation l’octroi de crédits à la consommation par métier et le courtage en crédit.[^46]
 
 <sup>2</sup> Le canton dans lequel le prêteur agissant par métier ou le courtier en crédit a son siège délivre l’autorisation. Si le prêteur agissant par métier ou le courtier en crédit n’a pas son siège en Suisse, l’autorisation est délivrée par le canton dans lequel le prêteur agissant par métier ou le courtier en crédit entend exercer principalement son activité. L’autorisation accordée par un canton est valable dans toute la Suisse.
 
@@ -437,7 +437,7 @@ La Confédération règle les contrats de crédit[^42] à la consommation de man
 
 Une autorisation au sens de l’al. 2 n’est pas nécessaire lorsque le prêteur agissant par métier ou le courtier en crédit:
 
-- a. est soumis à la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^44];
+- a. est soumis à la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^47];
 - b. octroie des crédits à la consommation pour financer l’acquisition de marchandises ou de services qu’il fournit lui-même ou fait le courtage de tels crédits.
 
 ###### Art. 40 Conditions d’octroi de l’autorisation
@@ -446,7 +446,7 @@ Une autorisation au sens de l’al. 2 n’est pas nécessaire lorsque le prêteu
 
 L’autorisation est octroyée si le demandeur:
 
-- a.[^45] présente toutes les garanties d’une activité irréprochable et que sa situation économique est saine;
+- a.[^48] présente toutes les garanties d’une activité irréprochable et que sa situation économique est saine;
 - b. possède les connaissances et la technique commerciales et professionnelles nécessaires à l’exercice de l’activité;
 - c. dispose d’une assurance responsabilité civile professionnelle suffisante.
 
@@ -466,7 +466,7 @@ L’abrogation et la modification du droit en vigueur sont réglées dans l’an
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l'entrée en vigueur:[^46] 1<sup>er</sup> janv. 2003
+Date de l'entrée en vigueur:[^49] 1<sup>er</sup> janv. 2003
 
 Art. 39 et 40: 1<sup>er</sup> janv. 2004
 
@@ -499,59 +499,62 @@ Annexe 2
 
 I
 
-La loi fédérale du 8 octobre 1993 sur le crédit à la consommation[^47] est abrogée.
+La loi fédérale du 8 octobre 1993 sur le crédit à la consommation[^50] est abrogée.
 
 II
 
 Le droit en vigueur est modifié comme suit:
 
-…[^48]
+…[^51]
 
-[^1]: RS 101
-[^2]: FF 1999 2879
-[^3]: Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
-[^4]: Introduit par le ch. II 2 de l’annexe à la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
-[^5]: Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
-[^6]: Introduit par le ch. II 2 de l’annexe à la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
-[^7]: Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
-[^8]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4111; FF 2014 3141 3163).
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 101
+[^3]: FF 1999 2879
+[^4]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
+[^5]: Introduit par l’annexe ch. II 2 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
+[^6]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
+[^7]: Introduit par l’annexe ch. II 2 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
+[^8]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
 [^9]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4111; FF 2014 3141 3163).
-[^10]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1 LParl; RS 171.10).
+[^10]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4111; FF 2014 3141 3163).
 [^11]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1 LParl; RS 171.10).
-[^12]: Nouvelle teneur selon le ch. II de la LF du 19 juin 2015 (Révision du droit de révocation), en vigueur depuis le 1er janv. 2016 (RO 2015 4107; FF 2014 893 2883).
-[^13]: Introduit par le ch. II 2 de l’annexe à la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
-[^14]: Nouvelle teneur de la phrase selon le ch. II de la LF du 19 juin 2015 (Révision du droit de révocation), en vigueur depuis le 1er janv. 2016 (RO 2015 4107; FF 2014 893 2883).
-[^15]: Introduit par le ch. II 2 de l’annexe à la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
-[^16]: RS 220
-[^17]: Phrase introduite par le ch. II de la LF du 19 juin 2015 (Révision du droit de révocation), en vigueur depuis le 1er janv. 2016 (RO 2015 4107; FF 2014 893 2883).
-[^18]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33, al. 1, LREC – RS 171.11).
-[^19]: Nouvelle expression selon le ch. II 2 de l’annexe à la LF du 15 juin 2018 sur les établisse-ments financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101). Il a été tenu compte de cette mod. uniquement dans les disp. mentionnées au RO.
-[^20]: Département fédéral de justice et police
-[^21]: RS 235.1
-[^22]: Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
-[^23]: Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
-[^24]: Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
-[^25]: Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 15 juin 2018 sur les établisse-ments financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
-[^26]: Introduit par le ch. II 2 de l’annexe à la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
-[^27]: Abrogé par le ch. II 2 de l’annexe à la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
-[^28]: RS 281.1
-[^29]: Introduit par le ch. II 2 de l’annexe à la LF du 15 juin 2018 sur les établissements finan-ciers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
-[^30]: Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 15 juin 2018 sur les établisse-ments financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
-[^31]: Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 15 juin 2018 sur les établisse-ments financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
-[^32]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4111; FF 2014 3141 3163).
-[^33]: Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 15 juin 2018 sur les établisse-ments financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
-[^34]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4111; FF 2014 3141 3163).
-[^35]: Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 15 juin 2018 sur les établisse-ments financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
-[^36]: Introduit par le ch. II 2 de l’annexe à la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
-[^37]: Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 15 juin 2018 sur les établisse-ments financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
-[^38]: Introduit par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4111; FF 2014 3141 3163).
-[^39]: RS 241
-[^40]: Introduit par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4111; FF 2014 3141 3163).
+[^12]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1 LParl; RS 171.10).
+[^13]: Nouvelle teneur selon le ch. II de la LF du 19 juin 2015 (Révision du droit de révocation), en vigueur depuis le 1er janv. 2016 (RO 2015 4107; FF 2014 893 2883).
+[^14]: Introduit par l’annexe ch. II 2 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
+[^15]: Nouvelle teneur de la phrase selon le ch. II de la LF du 19 juin 2015 (Révision du droit de révocation), en vigueur depuis le 1er janv. 2016 (RO 2015 4107; FF 2014 893 2883).
+[^16]: Introduit par l’annexe ch. II 2 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
+[^17]: RS 220
+[^18]: Phrase introduite par le ch. II de la LF du 19 juin 2015 (Révision du droit de révocation), en vigueur depuis le 1er janv. 2016 (RO 2015 4107; FF 2014 893 2883).
+[^19]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33, al. 1, LREC – RS 171.11).
+[^20]: Nouvelle expression selon l’annexe ch. II 2 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101). Il a été tenu compte de cette mod. uniquement dans les disp. mentionnées au RO.
+[^21]: Département fédéral de justice et police
+[^22]: RS 235.1
+[^23]: Nouvelle teneur selon l’annexe 1 ch. II 19 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^24]: Nouvelle teneur selon l’annexe 1 ch. II 19 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^25]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
+[^26]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
+[^27]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
+[^28]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
+[^29]: Introduit par l’annexe ch. II 2 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
+[^30]: Abrogé par l’annexe ch. II 2 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
+[^31]: RS 281.1
+[^32]: Introduit par l’annexe ch. II 2 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
+[^33]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
+[^34]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
+[^35]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4111; FF 2014 3141 3163).
+[^36]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
+[^37]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4111; FF 2014 3141 3163).
+[^38]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
+[^39]: Introduit par l’annexe ch. II 2 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
+[^40]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
 [^41]: Introduit par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4111; FF 2014 3141 3163).
-[^42]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33, al. 1, LREC; RS 171.11).
-[^43]: Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 15 juin 2018 sur les établisse-ments financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
-[^44]: RS 952.0
-[^45]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4111; FF 2014 3141 3163).
-[^46]: ACF du 6 nov. 2002
-[^47]: [RO 1994 367]
-[^48]: Les mod. peuvent être consultées au RO 2002 3846.
+[^42]: RS 241
+[^43]: Introduit par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4111; FF 2014 3141 3163).
+[^44]: Introduit par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4111; FF 2014 3141 3163).
+[^45]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33, al. 1, LREC; RS 171.11).
+[^46]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er avr. 2019 (RO 2018 5247; FF 2015 8101).
+[^47]: RS 952.0
+[^48]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4111; FF 2014 3141 3163).
+[^49]: ACF du 6 nov. 2002
+[^50]: [RO 1994 367]
+[^51]: Les mod. peuvent être consultées au RO 2002 3846.

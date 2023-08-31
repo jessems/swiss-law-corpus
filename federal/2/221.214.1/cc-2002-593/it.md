@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/593"
 title: "Legge federale del 23 marzo 2001 sul credito al consumo (LCC)"
 short: "LCC"
 lang: "it"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/593/20190401/it/xml/fedlex-data-admin-ch-eli-cc-2002-593-20190401-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/593/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2002-593-20230901-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sul credito al consumo
 
 (LCC)
 
-del 23 marzo 2001 (Stato 1° aprile 2019) (Stato 1° aprile 2019)
+del 23 marzo 2001 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -259,15 +259,15 @@ Gli statuti della Centrale d’informazione devono essere approvati dal dipartim
 - d. la collaborazione con terzi coinvolti;
 - e. la sicurezza dei dati.
 
-<sup>3</sup> La Centrale d’informazione è un organo federale ai sensi dell’articolo 3 lettera h della legge federale del 19 giugno 1992[^21] sulla protezione dei dati. Il Consiglio federale emana le disposizioni d’esecuzione.
+<sup>3</sup> La Centrale d’informazione è un organo federale ai sensi dell’articolo 5 lettera i della legge federale del 25 settembre 2020[^21] sulla protezione dei dati. Il Consiglio federale emana le disposizioni d’esecuzione.[^22]
 
-<sup>4</sup> Fatte salve le competenze previste dalla legge del 19 giugno 1992 sulla protezione dei dati, la Centrale d’informazione è sottoposta alla vigilanza del dipartimento.
+<sup>4</sup> Fatte salve le competenze previste dalla legge federale sulla protezione dei dati, la Centrale d’informazione è sottoposta alla vigilanza del dipartimento.[^23]
 
 <sup>5</sup> Il Consiglio federale può impartire ai creditori professionali un termine entro il quale istituire la Centrale d’informazione. La istituisce da sé qualora i creditori professionali non l’abbiano istituita o l’abbiano sciolta.
 
 ###### Art. 24 Accesso ai dati
 
-<sup>1</sup> Ai dati raccolti dalla Centrale d’informazione hanno accesso unicamente i creditori professionali e gli intermediari di crediti partecipativi, in quanto necessitino di tali dati per l’adempimento dei compiti che la presente legge attribuisce loro.[^22]
+<sup>1</sup> Ai dati raccolti dalla Centrale d’informazione hanno accesso unicamente i creditori professionali e gli intermediari di crediti partecipativi, in quanto necessitino di tali dati per l’adempimento dei compiti che la presente legge attribuisce loro.[^24]
 
 <sup>2</sup> Con il consenso del debitore, hanno accesso ai dati nel singolo caso anche le istituzioni di risanamento dei debiti designate e sostenute dai Cantoni.
 
@@ -278,9 +278,9 @@ Gli statuti della Centrale d’informazione devono essere approvati dal dipartim
 Il creditore professionale o l’intermediario di crediti partecipativi deve notificare alla Centrale d’informazione:
 
 - a. i crediti al consumo da lui concessi o di cui ha fatto la mediazione;
-- b. i versamenti di rate scaduti che ammontano almeno al 10 per cento dell’importo netto del credito o del prezzo in contanti (art. 18 cpv. 1).[^23]
+- b. i versamenti di rate scaduti che ammontano almeno al 10 per cento dell’importo netto del credito o del prezzo in contanti (art. 18 cpv. 1).[^25]
 
-<sup>2</sup> Se il versamento delle rate non avviene tramite l’intermediario di crediti partecipativi, quest’ultimo si assicura che i creditori non professionali gli notifichino i versamenti scaduti.[^24]
+<sup>2</sup> Se il versamento delle rate non avviene tramite l’intermediario di crediti partecipativi, quest’ultimo si assicura che i creditori non professionali gli notifichino i versamenti scaduti.[^26]
 
 <sup>3</sup> La Centrale d’informazione definisce negli statuti o in un regolamento fondato sugli stessi i dettagli concernenti contenuto, forma e momento della notifica.
 
@@ -288,7 +288,7 @@ Il creditore professionale o l’intermediario di crediti partecipativi deve not
 
 <sup>1</sup>
 
-In caso di contratto di leasing, il creditore professionale o l’intermediario di crediti partecipativi deve notificare alla Centrale d’informazione:[^25]
+In caso di contratto di leasing, il creditore professionale o l’intermediario di crediti partecipativi deve notificare alla Centrale d’informazione:[^27]
 
 - a. l’ammontare totale del leasing;
 - b. la durata del contratto del leasing;
@@ -302,15 +302,15 @@ In caso di contratto di leasing, il creditore professionale o l’intermediario 
 
 <sup>2</sup> Il Consiglio federale è autorizzato ad adeguare periodicamente, mediante ordinanza, il limite di 3000 franchi menzionato nel capoverso 1 all’evoluzione dell’indice svizzero dei prezzi al consumo.
 
-###### Art. 27a[^26] Obbligo di esame della capacità creditizia
+###### Art. 27a[^28] Obbligo di esame della capacità creditizia
 
 Prima della conclusione del contratto, il creditore professionale o l’intermediario di crediti partecipativi esamina la capacità creditizia del consumatore.
 
 ###### Art. 28 Esame della capacità creditizia
 
-<sup>1</sup> ...[^27]
+<sup>1</sup> ...[^29]
 
-<sup>2</sup> Il consumatore è ritenuto capace di credito quando è in grado di rimborsare il credito al consumo senza gravare la parte impignorabile del reddito secondo l’articolo 93 capoverso 1 della legge federale dell’11 aprile 1889[^28] sulla esecuzione e sul fallimento.
+<sup>2</sup> Il consumatore è ritenuto capace di credito quando è in grado di rimborsare il credito al consumo senza gravare la parte impignorabile del reddito secondo l’articolo 93 capoverso 1 della legge federale dell’11 aprile 1889[^30] sulla esecuzione e sul fallimento.
 
 <sup>3</sup>
 
@@ -322,11 +322,11 @@ La parte pignorabile del reddito è determinata in base alle direttive sul calco
 
 <sup>4</sup> Nella valutazione della capacità creditizia occorre presupporre un ammortamento del credito al consumo entro 36 mesi, anche qualora per contratto sia stata stipulata una durata maggiore. Ciò vale anche per crediti al consumo precedenti, nella misura in cui non siano ancora stati rimborsati.
 
-<sup>5</sup> In caso di contratti di credito al consumo oggetto di una mediazione coordinata, per l’esame della capacità creditizia si tiene conto di tutti i crediti oggetto dell’intermediazione.[^29]
+<sup>5</sup> In caso di contratti di credito al consumo oggetto di una mediazione coordinata, per l’esame della capacità creditizia si tiene conto di tutti i crediti oggetto dell’intermediazione.[^31]
 
 ###### Art. 29 Esame della capacità creditizia dell’assuntore del leasing
 
-<sup>1</sup> Il fornitore del leasing che agisce professionalmente esamina la capacità creditizia dell’assuntore del leasing prima della conclusione del contratto.[^30]
+<sup>1</sup> Il fornitore del leasing che agisce professionalmente esamina la capacità creditizia dell’assuntore del leasing prima della conclusione del contratto.[^32]
 
 <sup>2</sup> La capacità creditizia è data quando l’assuntore del leasing può pagare le rate senza gravare la parte impignorabile del reddito ai sensi dell’articolo 28 capoversi 2 e 3 o quando valori patrimoniali che gli appartengono garantiscono il pagamento delle rate.
 
@@ -338,19 +338,19 @@ La parte pignorabile del reddito è determinata in base alle direttive sul calco
 
 ###### Art. 31 Rilievo delle indicazioni fornite dal consumatore
 
-<sup>1</sup> Il creditore professionale o l’intermediario di crediti partecipativi può fare affidamento sulle indicazioni fornite dal consumatore in merito alla situazione finanziaria (art. 28 cpv. 3 e 4) o alla situazione economica (art. 29 cpv. 2 e 30 cpv. 1).[^31] Può chiedere al consumatore l’estratto del registro delle esecuzioni e un’attestazione del salario o, se questi non esercita un’attività dipendente, altri documenti che ne indichino il reddito.[^32]
+<sup>1</sup> Il creditore professionale o l’intermediario di crediti partecipativi può fare affidamento sulle indicazioni fornite dal consumatore in merito alla situazione finanziaria (art. 28 cpv. 3 e 4) o alla situazione economica (art. 29 cpv. 2 e 30 cpv. 1).[^33] Può chiedere al consumatore l’estratto del registro delle esecuzioni e un’attestazione del salario o, se questi non esercita un’attività dipendente, altri documenti che ne indichino il reddito.[^34]
 
 <sup>2</sup> Sono fatte salve le indicazioni manifestamente inesatte o in contraddizione con i dati di cui dispone la Centrale d’informazione.
 
-<sup>3</sup> In caso di dubbi sull’esattezza delle indicazioni fornite dal consumatore, il creditore professionale o l’intermediario di crediti partecipativi le verifica sulla base di pertinenti documenti ufficiali o privati.[^33] Non può limitare la verifica ai documenti indicati nel capoverso 1.[^34]
+<sup>3</sup> In caso di dubbi sull’esattezza delle indicazioni fornite dal consumatore, il creditore professionale o l’intermediario di crediti partecipativi le verifica sulla base di pertinenti documenti ufficiali o privati.[^35] Non può limitare la verifica ai documenti indicati nel capoverso 1.[^36]
 
-###### Art. 32[^35] Sanzioni contro i creditori
+###### Art. 32[^37] Sanzioni contro i creditori
 
 <sup>1</sup> Il creditore professionale che viola in modo grave le disposizioni dell’articolo 27*a*, 28, 29, 30 o 31 perde l’importo del credito concesso, compresi gli interessi e le spese. Il consumatore può esigere la restituzione delle prestazioni già fornite, secondo le norme sull’indebito arricchimento.
 
 <sup>2</sup> Il creditore professionale che viola l’articolo 25, 26 o 27 capoverso 1 o, in modo lieve, l’articolo 27*a*, 28, 29, 30 o 31 perde unicamente gli interessi e le spese.
 
-###### Art. 32a[^36] Sanzioni contro gli intermediari di crediti partecipativi
+###### Art. 32a[^38] Sanzioni contro gli intermediari di crediti partecipativi
 
 <sup>1</sup> L’intermediario di crediti partecipativi che viola l’articolo 25, 26, 27 capoverso 1, 27*a*, 28, 29, 30 o 31 è punito con la multa fino a 100 000 franchi.
 
@@ -387,7 +387,7 @@ Non si considerano:
 Le spese per le assicurazioni e garanzie sono considerate nella misura in cui:
 
 - a. sono imposte obbligatoriamente dal creditore professionale o dall’intermediario di crediti partecipativi per la concessione del credito; e
-- b. assicurano al creditore professionale o all’intermediario di crediti partecipativi il rimborso, in caso di morte, invalidità, infermità o disoccupazione del consumatore, di una somma pari o inferiore all’importo totale del credito, compresi gli interessi e le altre spese.[^37]
+- b. assicurano al creditore professionale o all’intermediario di crediti partecipativi il rimborso, in caso di morte, invalidità, infermità o disoccupazione del consumatore, di una somma pari o inferiore all’importo totale del credito, compresi gli interessi e le altre spese.[^39]
 
 # Sezione 7: Mediazione di crediti
 
@@ -399,11 +399,11 @@ Le spese per le assicurazioni e garanzie sono considerate nella misura in cui:
 
 # Sezione 8: Pubblicità
 
-###### Art. 36 Principio[^38]
+###### Art. 36 Principio[^40]
 
-La pubblicità per crediti al consumo è retta dalla legge federale del 19 dicembre 1986[^39] contro la concorrenza sleale.
+La pubblicità per crediti al consumo è retta dalla legge federale del 19 dicembre 1986[^41] contro la concorrenza sleale.
 
-###### Art. 36a[^40] Pubblicità aggressiva
+###### Art. 36a[^42] Pubblicità aggressiva
 
 <sup>1</sup> La pubblicità per i crediti al consumo non deve essere aggressiva.
 
@@ -411,7 +411,7 @@ La pubblicità per crediti al consumo è retta dalla legge federale del 19 dicem
 
 <sup>3</sup> Se la convenzione non è conclusa entro congruo termine o se la reputa insufficiente, il Consiglio federale disciplina quale pubblicità è considerata aggressiva.
 
-###### Art. 36b[^41] Disposizione penale
+###### Art. 36b[^43] Disposizione penale
 
 È punito con la multa fino a 100 000 franchi chiunque intenzionalmente contravviene al divieto di pubblicità aggressiva.
 
@@ -429,7 +429,7 @@ La Confederazione disciplina esaustivamente i contratti di credito al consumo.
 
 ###### Art. 39 Obbligo di autorizzazione
 
-<sup>1</sup> I Cantoni subordinano la concessione a titolo professionale e la mediazione di crediti al consumo all’obbligo di autorizzazione.[^42]
+<sup>1</sup> I Cantoni subordinano la concessione a titolo professionale e la mediazione di crediti al consumo all’obbligo di autorizzazione.[^44]
 
 <sup>2</sup> Il Cantone nel quale ha sede il creditore professionale o l’intermediario è competente per il rilascio dell’autorizzazione. Qualora il creditore professionale o l’intermediario non abbia sede in Svizzera, l’autorizzazione è rilasciata dal Cantone sul territorio del quale il creditore professionale o l’intermediario intende esercitare principalmente la sua attività. L’autorizzazione rilasciata da un Cantone vale per tutta la Svizzera.
 
@@ -437,7 +437,7 @@ La Confederazione disciplina esaustivamente i contratti di credito al consumo.
 
 Nessuna autorizzazione secondo il capoverso 2 è necessaria qualora il creditore professionale o l’intermediario:
 
-- a. sia soggetto alla legge federale dell’8 novembre 1934[^43] sulle banche e le casse di risparmio;
+- a. sia soggetto alla legge federale dell’8 novembre 1934[^45] sulle banche e le casse di risparmio;
 - b. conceda o faccia mediazione di crediti al consumo per il finanziamento dell’acquisto dei suoi beni o della fornitura dei suoi servizi.
 
 ###### Art. 40 Condizioni di rilascio dell’autorizzazione
@@ -446,7 +446,7 @@ Nessuna autorizzazione secondo il capoverso 2 è necessaria qualora il creditore
 
 L’autorizzazione è rilasciata se il richiedente:
 
-- a.[^44] offre garanzie per un’attività ineccepibile e la sua situazione economica è sana;
+- a.[^46] offre garanzie per un’attività ineccepibile e la sua situazione economica è sana;
 - b. possiede le conoscenze e attitudini generali commerciali e tecniche necessarie all’esercizio dell’attività;
 - c. dispone di un’adeguata assicurazione di responsabilità civile professionale.
 
@@ -466,7 +466,7 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:[^45] 1° gen. 2003 <br>Art. 39 e 40: 1° gen. 2004
+Data dell’entrata in vigore:[^47] 1° gen. 2003 <br>Art. 39 e 40: 1° gen. 2004
 
 Allegato 1
 
@@ -506,58 +506,60 @@ Allegato 2
 
 I
 
-La legge federale dell’8 ottobre 1993[^46] sul credito al consumo è abrogata.
+La legge federale dell’8 ottobre 1993[^48] sul credito al consumo è abrogata.
 
 II
 
 Le leggi federali seguenti sono modificate come segue:
 
-…[^47]
+…[^49]
 
 [^1]: RS 101
 [^2]: FF 1999 2697
-[^3]: Nuovo testo giusta il n. II 2 dell’all. alla LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
-[^4]: Introdotto dal n. II 2 dell’all. alla LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
-[^5]: Nuovo testo giusta il n. II 2 dell’all. alla LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
-[^6]: Introdotto dal n. II 2 dell’all. alla LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
-[^7]: Nuovo testo giusta il n. II 2 dell’all. alla LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
+[^3]: Nuovo testo giusta l’all. n. II 2 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
+[^4]: Introdotto dall’all. n. II 2 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
+[^5]: Nuovo testo giusta l’all. n. II 2 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
+[^6]: Introdotto dall’all. n. II 2 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
+[^7]: Nuovo testo giusta l’all. n. II 2 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
 [^8]: Nuovo testo giusta il n. I della LF del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 4111; FF 2014 2855 2875).
 [^9]: Nuovo testo giusta il n. I della LF del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 4111; FF 2014 2855 2875).
 [^10]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 [^11]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 [^12]: Nuovo testo giusta il n. II della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 (RU 2015 4107; FF 2014 863 2677).
-[^13]: Introdotto dal n. II 2 dell’all. alla LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
+[^13]: Introdotto dall’all. n. II 2 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
 [^14]: Nuovo testo del per. giusta il n. II della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 (RU 2015 4107; FF 2014 863 2677).
-[^15]: Introdotto dal n. II 2 dell’all. alla LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
+[^15]: Introdotto dall’all. n. II 2 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
 [^16]: RS 220
 [^17]: Nuovo testo del per. giusta il n. II della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 (RU 2015 4107; FF 2014 863 2677).
 [^18]: Per. introdotto dal n. II della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 (RU 2015 4107; FF 2014 863 2677).
-[^19]: Nuova espr. giusta il n. II 2 dell’all. alla LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^19]: Nuova espr. giusta l’all. n. II 2 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
 [^20]: Attualmente il Dipartimento federale di giustizia e polizia.
 [^21]: RS 235.1
-[^22]: Nuovo testo giusta il n. II 2 dell’all. alla LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
-[^23]: Nuovo testo giusta il n. II 2 dell’all. alla LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
-[^24]: Nuovo testo giusta il n. II 2 dell’all. alla LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
-[^25]: Nuovo testo giusta il n. II 2 dell’all. alla LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
-[^26]: Introdotto dal n. II 2 dell’all. alla LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
-[^27]: Abrogato dal n. II 2 dell’all. alla LF del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
-[^28]: RS 281.1
-[^29]: Introdotto dal n. II 2 dell’all. alla LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
-[^30]: Nuovo testo giusta il n. II 2 dell’all. alla LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
-[^31]: Nuovo testo giusta il n. II 2 dell’all. alla LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
-[^32]: Nuovo testo giusta il n. I della LF del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 4111; FF 2014 2855 2875).
-[^33]: Nuovo testo giusta il n. II 2 dell’all. alla LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
+[^22]: Nuovo testo giusta l’all. 1 n. II 19 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^23]: Nuovo testo giusta l’all. 1 n. II 19 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^24]: Nuovo testo giusta l’all. n. II 2 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
+[^25]: Nuovo testo giusta l’all. n. II 2 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
+[^26]: Nuovo testo giusta l’all. n. II 2 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
+[^27]: Nuovo testo giusta l’all. n. II 2 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
+[^28]: Introdotto dall’all. n. II 2 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
+[^29]: Abrogato dall’all. n. II 2 della LF del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
+[^30]: RS 281.1
+[^31]: Introdotto dall’all. n. II 2 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
+[^32]: Nuovo testo giusta l’all. n. II 2 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
+[^33]: Nuovo testo giusta l’all. n. II 2 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
 [^34]: Nuovo testo giusta il n. I della LF del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 4111; FF 2014 2855 2875).
-[^35]: Nuovo testo giusta il n. II 2 dell’all. alla LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
-[^36]: Introdotto dal n. II 2 dell’all. alla LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
-[^37]: Nuovo testo giusta il n. II 2 dell’all. alla LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
-[^38]: Introdotto dal n. I della LF del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 4111; FF 2014 2855 2875).
-[^39]: RS 241
+[^35]: Nuovo testo giusta l’all. n. II 2 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
+[^36]: Nuovo testo giusta il n. I della LF del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 4111; FF 2014 2855 2875).
+[^37]: Nuovo testo giusta l’all. n. II 2 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
+[^38]: Introdotto dall’all. n. II 2 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
+[^39]: Nuovo testo giusta l’all. n. II 2 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
 [^40]: Introdotto dal n. I della LF del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 4111; FF 2014 2855 2875).
-[^41]: Introdotto dal n. I della LF del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 4111; FF 2014 2855 2875).
-[^42]: Nuovo testo giusta il n. II 2 dell’all. alla LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
-[^43]: RS 952.0
-[^44]: Nuovo testo giusta il n. I della LF del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 4111; FF 2014 2855 2875).
-[^45]: DTF del 6 nov. 2002
-[^46]: [RU 1994 367]
-[^47]: Le mod. possono essere consultate alla RU 2002 3846.
+[^41]: RS 241
+[^42]: Introdotto dal n. I della LF del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 4111; FF 2014 2855 2875).
+[^43]: Introdotto dal n. I della LF del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 4111; FF 2014 2855 2875).
+[^44]: Nuovo testo giusta l’all. n. II 2 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° apr. 2019 (RU 2018 5247; FF 2015 7293).
+[^45]: RS 952.0
+[^46]: Nuovo testo giusta il n. I della LF del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 4111; FF 2014 2855 2875).
+[^47]: DTF del 6 nov. 2002
+[^48]: [RU 1994 367]
+[^49]: Le mod. possono essere consultate alla RU 2002 3846.
