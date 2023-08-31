@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Ordonnance du 30 juin 1993 concernant l'exécution des relevés statistiques fédéraux (Ordonnance sur les relevés statistiques)"
 lang: "fr"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20230123-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20230901-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>concernant l’exécution des relevés statistiques fédéraux
 
 (Ordonnance sur les relevés statistiques)[^1]
 
-du 30 juin 1993 (État le 23 janvier 2023)
+du 30 juin 1993 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -65,13 +65,13 @@ Les services cantonaux ou communaux intéressés peuvent élargir la portée des
 
 <sup>2</sup>
 
-Les organes responsables règlent les droits et les obligations de ces organismes et de ces instituts dans des contrats particuliers. Pour ce qui est des données se référant à des personnes, ils les obligent notamment:
+Les organes responsables règlent les droits et les obligations de ces organismes et de ces instituts dans des contrats particuliers. Pour ce qui est des données personnelles et des données des personnes morales, ils les obligent notamment:[^11]
 
 - a. à n’utiliser les données qui leur sont communiquées ou qu’ils collectent dans le cadre de leur mandat que pour exécuter celui-ci;
 - b. à ne pas lier à d’autres relevés le relevé qu’ils exécutent pour le compte de l’organe responsable;
 - c. à rendre toutes les données à l’organe responsable, une fois le mandat exécuté, et à effacer celles qui sont enregistrées sur des supports électroniques.
 
-<sup>3</sup> Les organes responsables vérifient que les organismes et les instituts de sondage privés ont pris toutes les mesures d’organisation nécessaires, pour traiter les données conformément à l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^11].
+<sup>3</sup> Les organes responsables vérifient que les organismes et les instituts de sondage privés ont pris toutes les mesures techniques et organisationnelles nécessaires pour traiter les données conformément à l’ordonnance du 31 août 2022 sur la protection des données (OPDo)[^12]. L’OPDo s’applique par analogie pour les personnes morales.[^13]
 
 ###### Art. 6 Participation des personnes interrogées
 
@@ -95,9 +95,9 @@ Les organes responsables règlent les droits et les obligations de ces organisme
 
 <sup>1</sup> L’utilisation des données provenant de relevés n’est autorisée qu’à des fins statistiques. Les exceptions sont mentionnées en annexe.
 
-<sup>2</sup> Les données nécessaires à la mise à jour du Registre des entreprises et des établissements de l’OFS selon l’ordonnance du 30 juin 1993 sur le Registre des entreprises et des établissements[^12] peuvent être tirées des relevés effectués auprès d’entreprises et d’établissements à condition que ceux-ci en aient été informés au préalable.
+<sup>2</sup> Les données nécessaires à la mise à jour du Registre des entreprises et des établissements de l’OFS selon l’ordonnance du 30 juin 1993 sur le Registre des entreprises et des établissements[^14] peuvent être tirées des relevés effectués auprès d’entreprises et d’établissements à condition que ceux-ci en aient été informés au préalable.
 
-###### Art. 8a[^13] Traitement de données individuelles
+###### Art. 8a[^15] Traitement de données individuelles
 
 <sup>1</sup> L’OFS peut utiliser des caractères personnels d’identification pour compléter, contrôler et apurer les données individuelles relevées.
 
@@ -119,11 +119,11 @@ Les organes responsables peuvent mettre à la disposition de services publics ou
 
 <sup>1bis</sup>
 
-Pour la communication de données individuelles dans le cadre de l’Accord du 26 octobre 2004 entre la Confédération suisse et l’Union européenne relatif à la coopération dans le domaine statistique[^14], sont applicables:
+Pour la communication de données individuelles dans le cadre de l’Accord du 26 octobre 2004 entre la Confédération suisse et l’Union européenne relatif à la coopération dans le domaine statistique[^16], sont applicables:
 
-- a. les dispositions du règlement (CE) n<sup>o</sup>223/2009[^15];
-- b. les dispositions du règlement (CE) n<sup>o</sup> 831/2002[^16], et
-- c. la décision 2004/452/CE[^17].[^18]
+- a. les dispositions du règlement (CE) n<sup>o</sup>223/2009[^17];
+- b. les dispositions du règlement (CE) n<sup>o</sup> 831/2002[^18], et
+- c. la décision 2004/452/CE[^19].[^20]
 
 <sup>2</sup> Les organes responsables sont autorisés à communiquer des caractères du relevé sous forme de données individuelles aux services statistiques fédéraux, cantonaux ou communaux qui en ont besoin pour effectuer des travaux statistiques, à condition que la protection des données soit garantie et que les conditions en aient été fixées par contrat.
 
@@ -133,9 +133,9 @@ Pour la communication de données individuelles dans le cadre de l’Accord du 2
 
 <sup>2</sup> Les exceptions sont mentionnées en annexe.
 
-###### Art. 11 Destruction des éléments d’identification des personnes et du matériel d’enquête[^19]
+###### Art. 11 Destruction des éléments d’identification des personnes et du matériel d’enquête[^21]
 
-<sup>1</sup> Les organes responsables détruisent les éléments d’identification des personnes et les documents d’enquête dès qu’ils n’en ont plus besoin pour saisir, compléter, contrôler, apurer les données et établir des séries chronologiques longues.[^20]
+<sup>1</sup> Les organes responsables détruisent les éléments d’identification des personnes et les documents d’enquête dès qu’ils n’en ont plus besoin pour saisir, compléter, contrôler, apurer les données et établir des séries chronologiques longues.[^22]
 
 <sup>2</sup> Les exceptions sont mentionnées en annexe.
 
@@ -145,7 +145,7 @@ Pour la communication de données individuelles dans le cadre de l’Accord du 2
 
 <sup>2</sup> Les cantons et les communes prennent à leur charge le surplus de frais occasionné par les relevés supplémentaires prévus à l’art. 4. Les dérogations à cette disposition sont mentionnées en annexe.
 
-###### Art. 13[^21] Taxes postales pour les recensements fédéraux
+###### Art. 13[^23] Taxes postales pour les recensements fédéraux
 
 <sup>1</sup>
 
@@ -156,9 +156,9 @@ L’OFS prend à sa charge les taxes postales dues pour les envois effectués lo
 
 <sup>2</sup> Les cantons et les communes peuvent facturer à l’OFS les frais postaux que les recensements fédéraux leur occasionnent.
 
-# Section 2[^22] Registre d’échantillonnage
+# Section 2[^24] Registre d’échantillonnage
 
-###### Art. 13a[^23] Registre d’échantillonnage
+###### Art. 13a[^25] Registre d’échantillonnage
 
 <sup>1</sup> Pour exécuter des enquêtes par sondage, l’OFS tient un registre d’échantillonnage.
 
@@ -170,11 +170,11 @@ Le registre d’échantillonnage contient:
 - b. les données du répertoire d’adresses visé à l’art. 16, al. 3, LHR;
 - c. les données relatives aux clients du réseau téléphonique fixe de la Suisse.
 
-###### Art. 13b[^24] Règlement de traitement
+###### Art. 13b[^26] Règlement de traitement
 
 L’OFS édicte un règlement sur le traitement interne des données du registre d’échantillonnage.
 
-###### Art. 13c[^25] Transmission d’échantillons
+###### Art. 13c[^27] Transmission d’échantillons
 
 <sup>1</sup> La transmission du contenu intégral du registre d’échantillonnage à des tiers n’est pas autorisée.
 
@@ -184,7 +184,7 @@ Les données relatives aux personnes et aux ménages contenues dans le registre 
 
 - a. des relevés faisant partie du programme pluriannuel de la statistique fédérale;
 - b. des relevés ordonnés au cas par cas par le Conseil fédéral;
-- c. des projets de recherche qui sont réalisés par les unités de l’administration fédérale centrale mentionnées en annexe de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^26] et par les instituts de recherche fédéraux, et qui sont d’importance nationale au sens de l’art. 3, al. 2, let. c, LSF;
+- c. des projets de recherche qui sont réalisés par les unités de l’administration fédérale centrale mentionnées en annexe de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^28] et par les instituts de recherche fédéraux, et qui sont d’importance nationale au sens de l’art. 3, al. 2, let. c, LSF;
 - d. des projets de recherche réguliers, financés et considérés comme étant d’importance nationale au sens de l’art. 3, al. 2, let. c, LSF par le Fonds national suisse de la recherche scientifique;
 - e. des projets de recherche internationaux, cofinancés par le Fonds national suisse de la recherche scientifique.
 
@@ -195,7 +195,7 @@ Les numéros de téléphone des personnes qui ne sont pas inscrites dans un annu
 - a. faisant partie du programme pluriannuel de la statistique fédérale, ou
 - b. ordonnés au cas par cas par le Conseil fédéral.
 
-###### Art. 13d[^27] Données relatives aux clients du réseau téléphonique fixe
+###### Art. 13d[^29] Données relatives aux clients du réseau téléphonique fixe
 
 Par données relatives aux clients du réseau téléphonique fixe de la Suisse (données relatives aux clients), on entend:
 
@@ -204,7 +204,7 @@ Par données relatives aux clients du réseau téléphonique fixe de la Suisse (
 - c. le numéro d’appel;
 - d. éventuellement la langue de correspondance.
 
-###### Art. 13e[^28] Livraison des données relatives aux clients
+###### Art. 13e[^30] Livraison des données relatives aux clients
 
 <sup>1</sup> Le concessionnaire du service universel livre en l’état à l’OFS les données relatives aux clients détenues par le service de localisation pour les appels d’urgence.
 
@@ -214,7 +214,7 @@ Par données relatives aux clients du réseau téléphonique fixe de la Suisse (
 
 <sup>4</sup> Il communique les défauts constatés au fournisseur concerné. Celui-ci lui livre directement les données correctes dans un délai de cinq jours ouvrables.
 
-###### Art. 13f[^29] Délais et forme des livraisons
+###### Art. 13f[^31] Délais et forme des livraisons
 
 <sup>1</sup> Les données relatives aux clients sont livrées une fois par trimestre à l’OFS dans un délai de cinq jours ouvrables à compter du dernier samedi des mois de mars, de juin, de septembre et de décembre.
 
@@ -222,13 +222,13 @@ Par données relatives aux clients du réseau téléphonique fixe de la Suisse (
 
 <sup>3</sup> Si les formats des données livrées au concessionnaire du service universel sont modifiés, les fournisseurs en informent l’OFS sans délai.
 
-###### Art. 13g[^30] Indemnisation pour les livraisons de données
+###### Art. 13g[^32] Indemnisation pour les livraisons de données
 
 <sup>1</sup> L’OFS indemnise le concessionnaire du service universel des coûts effectifs de livraison des données, jusqu’à concurrence de 8000 francs par an.
 
 <sup>2</sup> Il indemnise le fournisseur qui lui a livré la langue de correspondance des coûts effectifs occasionnés, jusqu’à concurrence de 2000 francs par an.
 
-# Section 2a[^31] Appariements de données
+# Section 2a[^33] Appariements de données
 
 ###### Art. 13h Définition
 
@@ -268,7 +268,7 @@ Les services statistiques des cantons et des communes sont autorisés, pour exé
 
 <sup>1</sup> L’OFS effectue des appariements sur mandat de tiers à des fins ne se rapportant pas à des personnes, notamment à des fins de recherche, de planification et de statistique, dans le cadre d’un contrat de protection des données, selon ses moyens techniques, organisationnels et humains. Il appuie en particulier les projets d’appariement de la Confédération et des cantons.
 
-<sup>2</sup> L’indemnisation est régie par l’ordonnance du 25 juin 2003 sur les émoluments et indemnités perçus pour les prestations de services statistiques des unités administratives de la Confédération[^32].
+<sup>2</sup> L’indemnisation est régie par l’ordonnance du 25 juin 2003 sur les émoluments et indemnités perçus pour les prestations de services statistiques des unités administratives de la Confédération[^34].
 
 <sup>3</sup> Pour limiter les coûts et à des fins d’efficacité, l’OFS peut, pour certaines tâches, associer le mandant au processus d’appariement. Ces tâches sont clairement définies dans un contrat de protection des données.
 
@@ -278,7 +278,7 @@ Lorsque la loi prévoit que les données peuvent être communiquées à des fins
 
 ###### Art. 13m Destruction des données appariées
 
-<sup>1</sup> Les données appariées sont détruites après la fin de leur exploitation statistique si elles contiennent des données sensibles ou des profils de la personnalité.
+<sup>1</sup> Les données appariées sont détruites après la fin de leur exploitation statistique si elles contiennent des données sensibles ou si elles permettent d’établir les caractéristiques essentielles d’une personne physique ou morale.[^35]
 
 <sup>2</sup> Les autres données appariées peuvent être réutilisées pour des travaux statistiques ultérieurs.
 
@@ -286,9 +286,9 @@ Lorsque la loi prévoit que les données peuvent être communiquées à des fins
 
 Les statistiques qui donnent lieu à des appariements de données systématiques sont spécifiées en annexe.
 
-# Section 3 Dispositions finales[^33]
+# Section 3 Dispositions finales[^36]
 
-###### Art. 14[^34] Exécution
+###### Art. 14[^37] Exécution
 
 Le Département fédéral de l’intérieur règle les détails de l’appariement des données, notamment la sécurité et la protection des données, les critères que doivent remplir les services statistiques cantonaux et communaux en tant qu’organes habilités à apparier des données, l’organisation de l’appariement et le processus d’appariement, de même que les conditions et l’organisation de la participation de tiers à ce processus.
 
@@ -562,7 +562,7 @@ Annexe
 | <br>Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | caractères structurels des entreprises et des établissements (emplois, activité économique, localisation, participations financières de/à l’étranger, forme juridique, import/ export), caractères démographiques des entreprises (créations d’entreprises, taux de survie des nouvelles entreprises, population d’entreprises actives, entreprises à forte croissance, cessations d’activité, indicateurs de croissance économique) |
-| Type et méthode d’enquête: | relevé exhaustif, relevé fondé sur les registres; appariement de données provenant des sources suivantes: Registre des entreprises et des établissements (REE), Registre fédéral des bâtiments et des logements (RegBL), données administratives (caisses de compensation AVS, Administration fédérale des contributions, Office fédéral de la douane et de la sécurité des frontières[^35]) enquêtes de mise à jour du REE, relevé des structures agricoles, statistique de l’emploi statistique forestière (relevé exhaustif, SFe) |
+| Type et méthode d’enquête: | relevé exhaustif, relevé fondé sur les registres; appariement de données provenant des sources suivantes: Registre des entreprises et des établissements (REE), Registre fédéral des bâtiments et des logements (RegBL), données administratives (caisses de compensation AVS, Administration fédérale des contributions, Office fédéral de la douane et de la sécurité des frontières[^38]) enquêtes de mise à jour du REE, relevé des structures agricoles, statistique de l’emploi statistique forestière (relevé exhaustif, SFe) |
 | Milieux interrogés: | Registre des entreprises et des établissements, Registre fédéral des bâtiments et des logements, caisses de compensation AVS, Administration fédérale des contributions, Office fédéral de la douane et de la sécurité des frontières |
 | Renseignement: | Obligatoire |
 | Date de l’enquête: | – |
@@ -780,7 +780,7 @@ Annexe
 | Milieux interrogés: | maîtres d’ouvrage, architectes, services administratifs et entreprises |
 | Renseignement: | obligatoire |
 | Date de l’enquête: | – |
-| Périodicité: | trimestrielle en vertu de l’art. 10, al. 1, de l’ordonnance du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements[^36]; annuelle pour certains services d’enquête |
+| Périodicité: | trimestrielle en vertu de l’art. 10, al. 1, de l’ordonnance du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements[^39]; annuelle pour certains services d’enquête |
 | Milieux participant à l’enquête: | services cantonaux et communaux de la construction et services fédéraux, cantonaux et communaux chargés de tenir les registres (dans le cadre de la mise à jour du RegBL) |
 | Dispositions particulières: | La statistique comprend également les informations nécessaires conformément à l’art. 45, al. 2, de l’ordonnance du 28 juin 2000 sur l’aménagement du territoire (OAT; RS*700.1*). |
 
@@ -793,7 +793,7 @@ Annexe
 | Milieux interrogés: | maîtres d’ouvrage, architectes |
 | Renseignement: | obligatoire |
 | Date de l’enquête: | – |
-| Périodicité: | trimestrielle en vertu de l’art. 10, al. 1, de l’ordonnance du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements[^37] |
+| Périodicité: | trimestrielle en vertu de l’art. 10, al. 1, de l’ordonnance du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements[^40] |
 | Milieux participant à l’enquête: | services cantonaux et communaux de la construction et services fédéraux, cantonaux et communaux chargés de tenir les registres (dans le cadre de la mise à jour du RegBL) |
 | Dispositions particulières: | – |
 
@@ -1130,7 +1130,7 @@ Annexe
 | <br>Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | élèves, étudiants, classes, contrats d’apprentissage (seulement pour les professions réglementées par la LF du 13 décembre 2002 sur la formation professionnelle, LFPr; RS *412.10*), caractères socio-démographiques, caractéristiques de la formation scolaire; numéro AVS |
-| Type et méthode d’enquête: | enquête exhaustive, relevé de données administratives des cantons et des établissements de formation; appariement de données provenant des sources suivantes: statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE) et divers relevés dans le domaine de la formation (personnes en cours de formation, diplômes, fichier suisse des étudiants du SIUS, bourses et prêts) |
+| Type et méthode d’enquête: | enquête exhaustive, relevé de données administratives des cantons et des établissements de formation; appariement de données provenant des sources suivantes: statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE) et divers relevés dans le domaine de la formation (personnes en cours de formation, diplômes, banque de données suisse des étudiants du SIUS, bourses et prêts) |
 | Milieux interrogés: | cantons, établissements de formation, associations |
 | Renseignement: | obligatoire |
 | Date de l’enquête: | – |
@@ -1143,7 +1143,7 @@ Annexe
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | examens finals du degré secondaire II (maturités gymnasiales, maturités professionnelles, maturités spécialisées, examens finals dans le domaine de la formation professionnelle initiale, examens finals des écoles supérieures de commerce et des écoles de culture générale) et examens finals dans le domaine de la formation professionnelle supérieure (examens finals des écoles supérieures, examens professionnels et examens professionnels supérieurs ainsi que les examens finals similaires sans reconnaissance fédérale), caractères socio-démographiques des candidats et des diplômés, indications sur les subsides fédéraux accordés pour les cours de préparation aux examens fédéraux; numéro AVS |
-| Type et méthode d’enquête: | enquête exhaustive, relevé de données administratives des cantons, des établissements de formation et de la Confédération; appariement de données provenant des sources suivantes: statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE) et divers relevés dans le domaine de la formation (personnes en cours de formation, diplômes, fichier suisse des étudiants du SIUS) |
+| Type et méthode d’enquête: | enquête exhaustive, relevé de données administratives des cantons, des établissements de formation et de la Confédération; appariement de données provenant des sources suivantes: statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE) et divers relevés dans le domaine de la formation (personnes en cours de formation, diplômes, banque de données suisse des étudiants du SIUS) |
 | Milieux interrogés: | cantons, établissements de formation, associations, Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI) pour la Commission suisse de maturité (CSM) et la Commission fédérale de maturité professionnelle (CFMP) ainsi que pour les examens fédéraux (examens professionnels et examens professionnels supérieurs) et pour le système d’information sur les subventions versées aux personnes ayant suivi des cours préparatoires ainsi que sur les prestataires de ces derniers |
 | Renseignement: | obligatoire |
 | Date de l’enquête: | – |
@@ -1156,7 +1156,7 @@ Annexe
 | <br>Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | personnel enseignant, y compris les membres de la direction des établissements et le personnel de la pédagogie spécialisée (caractéristiques démographiques, statut, formation) et prestations d’enseignement (sans les hautes écoles); numéro AVS |
-| Type et méthode d’enquête: | enquête exhaustive, relevé de données administratives des cantons et des établissements de formation; appariement de données provenant des sources suivantes: statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE) et divers relevés dans le domaine de la formation (personnel des écoles, fichier suisse des étudiants du SIUS et fichier suisse du personnel des hautes écoles) |
+| Type et méthode d’enquête: | enquête exhaustive, relevé de données administratives des cantons et des établissements de formation; appariement de données provenant des sources suivantes: statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE) et divers relevés dans le domaine de la formation (personnel des écoles, banque de données suisse des étudiants du SIUS et banque de données suisse du personnel des hautes écoles) |
 | Milieux interrogés: | cantons, établissements de formation |
 | Renseignement: | obligatoire |
 | Date de l’enquête: | – |
@@ -1164,12 +1164,12 @@ Annexe
 | Milieux participant à l’enquête: | cantons, établissements de formation |
 | Dispositions particulières: | Les cantons sont responsables de la réalisation de l’enquête sur leur territoire. |
 
-## 72. Fichier suisse des étudiants du SIUS<br>(Système d’information universitaire suisse)
+## 72. Banque de données suisse des étudiants du SIUS<br>(Système d’information universitaire suisse)
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | études et examens (environ 20 variables) des personnes immatriculées dans une haute école suisse ou passant un examen sanctionnant les études universitaires devant un organe extra-universitaire; numéro AVS |
-| Type et méthode d’enquête: | enquête exhaustive, relevé de données administratives des cantons et des instances chargées des examens; appariement de données provenant des sources suivantes: Statistique de la population et des ménages (STATPOP) et divers relevés dans le domaine de la formation (personnes en cours de formation, diplômes, fichier suisse des étudiants du SIUS) |
+| Type et méthode d’enquête: | enquête exhaustive, relevé de données administratives des cantons et des instances chargées des examens; appariement de données provenant des sources suivantes: Statistique de la population et des ménages (STATPOP) et divers relevés dans le domaine de la formation (personnes en cours de formation, diplômes, banque de données suisse des étudiants du SIUS) |
 | Milieux interrogés: | hautes écoles suisses, organes d’examen universitaires et extra-universitaires, Office fédéral de la santé publique (OFSP) |
 | Renseignement: | obligatoire |
 | Date de l’enquête: | – |
@@ -1183,7 +1183,7 @@ Annexe
 | <br>Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | études, recherche d’un emploi à la fin des études, parcours professionnel en considérant en particulier la situation un an et cinq ans après la fin des études, formation continue et évolution de la carrière professionnelle au cours des années; numéro AVS |
-| Type et méthode d’enquête: | enquête exhaustive, panel, appariement avec des données du fichier suisse des étudiants du SIUS |
+| Type et méthode d’enquête: | enquête exhaustive, panel, appariement avec des données du banque de données suisse des étudiants du SIUS |
 | Milieux interrogés: | diplômés des hautes écoles suisses |
 | Renseignement: | facultatif |
 | Date de l’enquête: | première enquête: dans l’année suivant la fin des études; deuxième enquête: cinq ans après la fin des études |
@@ -1196,7 +1196,7 @@ Annexe
 | <br>Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | études actuelles, budget-temps, activités rémunérées, situation financière, logement, mobilité, santé, caractères socio-démographiques; numéro AVS |
-| Type et méthode d’enquête: | échantillon représentatif d’étudiants, appariement avec des données du fichier suisse des étudiants du SIUS |
+| Type et méthode d’enquête: | échantillon représentatif d’étudiants, appariement avec des données du banque de données suisse des étudiants du SIUS |
 | Milieux interrogés: | étudiants des hautes écoles |
 | Renseignement: | facultatif |
 | Date de l’enquête: | – |
@@ -1217,12 +1217,12 @@ Annexe
 | Milieux participant à l’enquête: | cantons, Conférence intercantonale des bourses d’études (CIBE), Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI) |
 | Dispositions particulières: | Les cantons sont responsables de la réalisation de l’enquête sur leur territoire. |
 
-## 76. Fichier suisse du personnel des hautes écoles suisses
+## 76. Banque de données suisse du personnel des hautes écoles suisses
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | personnes employées dans les hautes écoles suisses (caractéristiques démographiques, statut, formation) et prestations qu’elles fournissent (enseignement, recherche, etc.); numéro AVS |
-| Type et méthode d’enquête: | enquête exhaustive, relevé de données administratives des hautes écoles; appariement de données provenant des sources suivantes: Statistique de la population et des ménages (STATPOP) et divers relevés dans le domaine de la formation (personnel des écoles, fichier suisse des étudiants du SIUS et fichier suisse du personnel des hautes écoles) |
+| Type et méthode d’enquête: | enquête exhaustive, relevé de données administratives des hautes écoles; appariement de données provenant des sources suivantes: Statistique de la population et des ménages (STATPOP) et divers relevés dans le domaine de la formation (personnel des écoles, banque de données suisse des étudiants du SIUS et banque de données suisse du personnel des hautes écoles) |
 | Milieux interrogés: | hautes écoles suisses |
 | Renseignement: | obligatoire |
 | Date de l’enquête: | – |
@@ -2485,7 +2485,7 @@ Annexe
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | combinaison de données personnelles pseudonymisées dans le domaine de la formation, avec des données sur les personnes et les ménages provenant du recensement de la population fondé sur les registres ainsi que sur les registres des assurances sociales afin de mesurer les parcours dans le système éducatif et les transitions entre le système de formation et le marché du travail |
-| Type et méthode d’enquête: | analyse secondaire; appariement de données provenant des sources suivantes: personnes en cours de formation, diplômes, fichier suisse des étudiants du SIUS, bourses et prêts, personnel des écoles, fichier suisse du personnel des hautes écoles, Statistique de la population et des ménages (STATPOP), statistique du mouvement naturel de la population, enquête structurelle, registres des assurances sociales (Centrale de compensation [CdC] et Secrétariat d’État à l’économie [SECO]), statistique structurelle des entreprises (STATENT) |
+| Type et méthode d’enquête: | analyse secondaire; appariement de données provenant des sources suivantes: personnes en cours de formation, diplômes, banque de données suisse des étudiants du SIUS, bourses et prêts, personnel des écoles, banque de données suisse du personnel des hautes écoles, Statistique de la population et des ménages (STATPOP), statistique du mouvement naturel de la population, enquête structurelle, registres des assurances sociales (Centrale de compensation [CdC] et Secrétariat d’État à l’économie [SECO]), statistique structurelle des entreprises (STATENT) |
 | Milieux interrogés: | CdC, SECO |
 | Renseignement: | – |
 | Date de l’enquête: | – |
@@ -2514,7 +2514,7 @@ Annexe
 |---|---|
 | Objet de l’enquête: | données sur l’incidence et la prévalence des maladies oncologiques |
 | Type et méthode d’enquête: | enquête exhaustive sur les cas de cancers par les registres cantonaux des tumeurs et le registre du cancer de l’enfant |
-| Milieux interrogés: | personnes et institutions soumises à l’obligation de déclarer les maladies oncologiques conformément à l’art. 3 de la loi fédérale du 18 mars 2016 sur l’enregistrement des maladies oncologiques[^38] |
+| Milieux interrogés: | personnes et institutions soumises à l’obligation de déclarer les maladies oncologiques conformément à l’art. 3 de la loi fédérale du 18 mars 2016 sur l’enregistrement des maladies oncologiques[^41] |
 | Renseignement: | obligatoire |
 | Date de l’enquête: | à partir de 2020 |
 | Périodicité: | en permanence |
@@ -2684,7 +2684,7 @@ Annexe
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | formation, satisfaction avec la formation, financement de la formation, recherche d’un emploi à la fin de la formation, parcours professionnel en considérant en particulier la situation un an et cinq ans après la fin de la formation / l’obtention du diplôme, formation continue et évolution de la carrière professionnelle au cours des années, données socio-démographiques, numéro AVS |
-| Type et méthode d’enquête: | enquête exhaustive, panel, appariement avec les données des sources suivantes: Statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE) et divers relevés dans le domaine de la formation (personnes en cours de formation, diplômes, fichier suisse des étudiants du SIUS, bourses et prêts), registre des assurances sociales (Centrale de compensation [CdC]) |
+| Type et méthode d’enquête: | enquête exhaustive, panel, appariement avec les données des sources suivantes: Statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE) et divers relevés dans le domaine de la formation (personnes en cours de formation, diplômes, banque de données suisse des étudiants du SIUS, bourses et prêts), registre des assurances sociales (Centrale de compensation [CdC]) |
 | Milieux interrogés: | personnes candidates et personnes diplômées des examens fédéraux et des écoles supérieures (ES) |
 | Renseignement: | facultatif |
 | Date de l’enquête: | première enquête: une année après la fin de la formation deuxième enquête: cinq ans après la fin de la formation |
@@ -2983,11 +2983,11 @@ Entrée en vigueur Art. 15
 - 69. Personnes en cours de formation
 - 70. Examens finals
 - 71. Personnel des établissements de formation
-- 72. Fichier suisse des étudiants du SIUS (Système d’information universitaire suisse)
+- 72. Banque de données suisse des étudiants du SIUS (Système d’information universitaire suisse)
 - 73. Enquête auprès des personnes diplômées des hautes écoles
 - 74. Enquête sur la situation sociale et économique des étudiants
 - 75. Bourses et prêts d’études
-- 76. Fichier suisse du personnel des hautes écoles suisses
+- 76. Banque de données suisse du personnel des hautes écoles suisses
 - 77. Statistique des finances des hautes écoles
 - 78. Relevé sur la recherche et le développement dans l’administration fédérale
 - 79. Relevé sur la recherche et le développement dans les entreprises privées
@@ -3136,31 +3136,34 @@ Entrée en vigueur Art. 15
 [^8]: Introduit par le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 15 janv. 2014 (RO 2013 5399).
 [^9]: Introduit par le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 15 janv. 2014 (RO 2013 5399).
 [^10]: RS 0.431.026.81
-[^11]: RS 235.11
-[^12]: RS 431.903
-[^13]: Introduit par le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 15 janv. 2014 (RO 2013 5399).
-[^14]: RS 0.431.026.81
-[^15]: R (CE) no 223/2009 du Parlement européen et du Conseil du 11 mars 2009 relatif aux statistiques européennes et abrogeant le R (CE, Euratom) no 1101/2008 du Parlement européen et du Conseil relatif à la transmission à l’Office statistique des Communautés européennes d’informations statistiques couvertes par le secret, le R (CE) no 322/97 du Conseil relatif à la statistique communautaire et la D 89/382/CEE, Euratom du Conseil instituant un comité du programme statistique des Communautés européennes, JO L 87 du 31.3.2009, p. 164
-[^16]: R (CE) no 831/2002 de la Commission du 17 mai 2002 portant modalité d’application du R (CE) no 322/97 du Conseil relatif à la statistique communautaire en ce qui concerne l’accès aux données confidentielles à des fins scientifiques, JO L 133 du 18.5.2002, p. 7, modifié par les R (CE) no 1104/2006, JO L 197 du 19.7.2006, p. 3 et (CE) no 606/2008, JO L 166 du 27.6.2008, p. 16.
-[^17]: D 2004/452/CE de la Commission du 29 avr. 2004 établissant la liste des organismes dont les chercheurs peuvent être autorisés à accéder à des données confidentielles à des fins scientifiques, JO L 156 du 30.4.2004, p. 1, modifiée par la D 2008/876/CE de la Commission du 6 novembre 2008, JO L 310 du 21.11.2008, p. 28.
-[^18]: Introduit par le le ch. I de l’O du 27 juin 2007 (RO 2007 3371). Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 15 janv. 2014 (RO 2013 5399).
-[^19]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 15 janv. 2014 (RO 2013 5399).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 15 janv. 2014 (RO 2013 5399).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2002, en vigueur depuis le 1er août 2002 (RO 2002 2067).
-[^22]: Introduite par le ch. I de l’O du 16 janv. 2008, en vigueur depuis le 10 fév. 2008 (RO 2008 315).
-[^23]: Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 3875).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 3875).
+[^11]: Nouvelle teneur selon l’annexe 2 ch. II 52 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^12]: RS 235.11
+[^13]: Nouvelle teneur selon l’annexe 2 ch. II 52 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^14]: RS 431.903
+[^15]: Introduit par le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 15 janv. 2014 (RO 2013 5399).
+[^16]: RS 0.431.026.81
+[^17]: R (CE) no 223/2009 du Parlement européen et du Conseil du 11 mars 2009 relatif aux statistiques européennes et abrogeant le R (CE, Euratom) no 1101/2008 du Parlement européen et du Conseil relatif à la transmission à l’Office statistique des Communautés européennes d’informations statistiques couvertes par le secret, le R (CE) no 322/97 du Conseil relatif à la statistique communautaire et la D 89/382/CEE, Euratom du Conseil instituant un comité du programme statistique des Communautés européennes, JO L 87 du 31.3.2009, p. 164
+[^18]: R (CE) no 831/2002 de la Commission du 17 mai 2002 portant modalité d’application du R (CE) no 322/97 du Conseil relatif à la statistique communautaire en ce qui concerne l’accès aux données confidentielles à des fins scientifiques, JO L 133 du 18.5.2002, p. 7, modifié par les R (CE) no 1104/2006, JO L 197 du 19.7.2006, p. 3 et (CE) no 606/2008, JO L 166 du 27.6.2008, p. 16.
+[^19]: D 2004/452/CE de la Commission du 29 avr. 2004 établissant la liste des organismes dont les chercheurs peuvent être autorisés à accéder à des données confidentielles à des fins scientifiques, JO L 156 du 30.4.2004, p. 1, modifiée par la D 2008/876/CE de la Commission du 6 novembre 2008, JO L 310 du 21.11.2008, p. 28.
+[^20]: Introduit par le le ch. I de l’O du 27 juin 2007 (RO 2007 3371). Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 15 janv. 2014 (RO 2013 5399).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 15 janv. 2014 (RO 2013 5399).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 15 janv. 2014 (RO 2013 5399).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2002, en vigueur depuis le 1er août 2002 (RO 2002 2067).
+[^24]: Introduite par le ch. I de l’O du 16 janv. 2008, en vigueur depuis le 10 fév. 2008 (RO 2008 315).
 [^25]: Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 3875).
-[^26]: RS 172.010.1
+[^26]: Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 3875).
 [^27]: Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 3875).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 3875).
+[^28]: RS 172.010.1
 [^29]: Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 3875).
-[^30]: Introduit par le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 3875).
-[^31]: Introduite par le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 15 janv. 2014 (RO 2013 5399).
-[^32]: RS 431.09
-[^33]: Introduit par le ch. I de l’O du 16 janv. 2008, en vigueur depuis le 10 fév. 2008 (RO 2008 315).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 15 janv. 2014 (RO 2013 5399).
-[^35]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
-[^36]: RS 431.841
-[^37]: RS 431.841
-[^38]: RS 818.33
+[^30]: Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 3875).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 3875).
+[^32]: Introduit par le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 3875).
+[^33]: Introduite par le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 15 janv. 2014 (RO 2013 5399).
+[^34]: RS 431.09
+[^35]: Nouvelle teneur selon l’annexe 2 ch. II 52 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^36]: Introduit par le ch. I de l’O du 16 janv. 2008, en vigueur depuis le 10 fév. 2008 (RO 2008 315).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 15 janv. 2014 (RO 2013 5399).
+[^38]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^39]: RS 431.841
+[^40]: RS 431.841
+[^41]: RS 818.33
