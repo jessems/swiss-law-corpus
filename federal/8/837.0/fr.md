@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184"
 title: "Loi fédérale du 25 juin 1982 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Loi sur l'assurance-chômage, LACI)"
 short: "LACI"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20230101-fr-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur l’assurance-chômage obligatoire et l’indemnité en c
 
 (Loi sur l’assurance-chômage, LACI)
 
-du 25 juin 1982 (État le 1<sup>er</sup> janvier 2023)
+du 25 juin 1982 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1539,7 +1539,9 @@ Les organes chargés d’appliquer la présente loi sont habilités à utiliser 
 
 ###### Art. 96b[^394] Traitement de données personnelles
 
-Les organes chargés d’appliquer la présente loi, d’en contrôler ou surveiller l’exécution sont habilités à traiter et à faire traiter les données personnelles, y compris les données sensibles et les profils de la personnalité, qui leur sont nécessaires pour accomplir les tâches que leur assigne la présente loi, notamment pour:[^395]
+<sup>1</sup>
+
+Les organes chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’exécution sont habilités à traiter ou à faire traiter les données personnelles, y compris les données sensibles, qui leur sont nécessaires pour accomplir ces tâches que leur assigne la présente loi, notamment pour:[^395]
 
 - a. enregistrer, conseiller et placer les assurés qui demandent des prestations d’assurance;
 - b. établir le droit aux prestations, les calculer, les allouer et les coordonner avec celles d’autres assurances sociales;
@@ -1552,11 +1554,13 @@ Les organes chargés d’appliquer la présente loi, d’en contrôler ou survei
 - i. établir des statistiques;
 - j.[^396] attribuer ou vérifier le numéro AVS.
 
-###### Art. 96c[^397] Accès aux systèmes d’information gérés par l’organe de compensation [^398]
+<sup>2</sup> Pour accomplir ces tâches, ils sont en outre habilités à traiter ou à faire traiter des données personnelles, notamment des données permettant d’évaluer la situation personnelle et économique des bénéficiaires de prestations de l’assurance-chômage.[^397]
 
-<sup>1</sup> Les caisses de chômage ont accès au système d’information pour le paiement des prestations de l’assurance-chômage (art. 83, al. 1<sup>bis</sup>, let. a) afin d’effectuer le paiement, le décompte et la comptabilisation des prestations de l’assurance-chômage.[^399]
+###### Art. 96c[^398] Accès aux systèmes d’information gérés par l’organe de compensation [^399]
 
-<sup>1bis</sup> Les organes qui ont accès au système d’information du service public de l’emploi (art. 83, al. 1<sup>bis</sup>, let. b), ainsi que les organes et les personnes qui ont un accès sécurisé à la plateforme du service public de l’emploi (art. 83, al. 1<sup>bis</sup>, let. e), sont énumérés à l’art. 35, al. 3 et 3<sup>ter</sup>, LSE[^400].[^401]
+<sup>1</sup> Les caisses de chômage ont accès au système d’information pour le paiement des prestations de l’assurance-chômage (art. 83, al. 1<sup>bis</sup>, let. a) afin d’effectuer le paiement, le décompte et la comptabilisation des prestations de l’assurance-chômage.[^400]
+
+<sup>1bis</sup> Les organes qui ont accès au système d’information du service public de l’emploi (art. 83, al. 1<sup>bis</sup>, let. b), ainsi que les organes et les personnes qui ont un accès sécurisé à la plateforme du service public de l’emploi (art. 83, al. 1<sup>bis</sup>, let. e), sont énumérés à l’art. 35, al. 3 et 3<sup>ter</sup>, LSE[^401].[^402]
 
 <sup>1ter</sup>
 
@@ -1565,7 +1569,7 @@ Les organes suivants ont accès au système d’information servant à l’analy
 - a. les autorités cantonales (art. 85);
 - b. les ORP (art. 85*b*);
 - c. les services de logistique des mesures relatives au marché du travail (art. 85*c*);
-- d. les caisses de chômage (art. 77 et 78).[^402]
+- d. les caisses de chômage (art. 77 et 78).[^403]
 
 <sup>1quater</sup>
 
@@ -1573,58 +1577,58 @@ Les personnes suivantes peuvent s’enregistrer sur la plateforme d’accès aux
 
 - a. les personnes assurées, en vue de l’inscription, de la demande de prestations et de l’accomplissement des devoirs mentionnés à l’art. 17;
 - b. les demandeurs d’emploi, en vue de l’inscription et du conseil par l’ORP;
-- c. les employeurs, en vue de la demande des prestations au sens des art. 31 et 42 ainsi qu’en vue de remplir leurs obligations au sens de l’art. 88, al. 1.[^403]
+- c. les employeurs, en vue de la demande des prestations au sens des art. 31 et 42 ainsi qu’en vue de remplir leurs obligations au sens de l’art. 88, al. 1.[^404]
 
-<sup>2</sup> …[^404]
+<sup>2</sup> …[^405]
 
-<sup>2bis</sup> L’échange de données personnelles, y compris de données sensibles et de profils de la personnalité, entre les systèmes d’information de l’assurance-chômage (art. 83, al. 1<sup>bis</sup>) et ceux du service public de l’emploi (art. 35 LSE) est autorisé dans la mesure où il est nécessaire à l’exécution de la présente loi et de la LSE.[^405]
+<sup>2bis</sup> L’échange de données personnelles, y compris de données sensibles, entre les systèmes d’information de l’assurance-chômage (art. 83, al. 1<sup>bis</sup>) et ceux du service public de l’emploi (art. 35 LSE) est autorisé dans la mesure où il est nécessaire à l’exécution de la présente loi et de la LSE.[^406]
 
-<sup>2ter</sup> …[^406]
+<sup>2ter</sup> …[^407]
 
 <sup>3</sup> Le Conseil fédéral règle la responsabilité de la protection des données, les données à saisir, leur durée de conservation, l’accès aux données, l’organisation et l’exploitation des systèmes d’information, la collaboration entre les autorités désignées à l’al. 1 et la sécurité des données.
 
-###### Art. 96d[^407] Accès au registre des habitants
+###### Art. 96d[^408] Accès au registre des habitants
 
 Les organes d’exécution mentionnés à l’art. 76, al. 1, let. a et c, peuvent accéder en ligne au registre des habitants pour vérifier le domicile de la personne assurée, dans la mesure où le droit cantonal les y autorise.
 
-###### Art. 97[^408]
+###### Art. 97[^409]
 
-###### Art. 97a[^409] Communication de données
+###### Art. 97a[^410] Communication de données
 
 <sup>1</sup>
 
-Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, les organes chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’application peuvent communiquer des données, en dérogation à l’art. 33 LPGA[^410]:
+Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, les organes chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’application peuvent communiquer des données, en dérogation à l’art. 33 LPGA[^411]:
 
 - a. à d’autres organes chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’exécution, lorsqu’elles sont nécessaires à l’accomplissement des tâches que leur assigne la présente loi;
-- a<sup>bis</sup>.[^411] aux organes d’exécution des lois cantonales relatives à l’aide aux chômeurs;
+- a<sup>bis</sup>.[^412] aux organes d’exécution des lois cantonales relatives à l’aide aux chômeurs;
 - b. aux organes d’une autre assurance sociale, lorsque, en dérogation à l’art. 32, al. 2, LPGA, l’obligation de les communiquer résulte d’une loi fédérale;
-- [tab] b<sup>bis</sup>.[^412]à des organes d’une autre assurance sociale, en vue d’attribuer ou de vérifier le numéro AVS;
-- b<sup>ter</sup>.[^413] aux autorités compétentes en matière d’étrangers, conformément à l’art. 97, al. 3, de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration (LEI)[^414];
-- c. aux autorités compétentes en matière d’impôt à la source, conformément aux art. 88 et 100 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^415] et aux dispositions cantonales correspondantes;
-- c<sup>bis</sup>.[^416] aux autorités fiscales cantonales, si la loi cantonale prévoit l’envoi de l’attestation des prestations directement à ces dernières;
-- d. aux organes de la statistique fédérale, conformément à la loi du 9 octobre 1992 sur la statistique fédérale[^417];
+- [tab] b<sup>bis</sup>.[^413]à des organes d’une autre assurance sociale, en vue d’attribuer ou de vérifier le numéro AVS;
+- b<sup>ter</sup>.[^414] aux autorités compétentes en matière d’étrangers, conformément à l’art. 97, al. 3, de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration (LEI)[^415];
+- c. aux autorités compétentes en matière d’impôt à la source, conformément aux art. 88 et 100 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^416] et aux dispositions cantonales correspondantes;
+- c<sup>bis</sup>.[^417] aux autorités fiscales cantonales, si la loi cantonale prévoit l’envoi de l’attestation des prestations directement à ces dernières;
+- d. aux organes de la statistique fédérale, conformément à la loi du 9 octobre 1992 sur la statistique fédérale[^418];
 - e. aux autorités d’instruction pénale, lorsqu’il s’agit de dénoncer ou de prévenir un crime;
-- e<sup>bis</sup>.[^418] au Service de renseignement de la Confédération ou aux organes de sûreté des cantons à son intention, lorsqu’il existe une menace concrète pour la sûreté intérieure ou extérieure au sens de l’art. 19, al. 2, de la loi fédérale du 25 septembre 2015 sur le renseignement[^419];
+- e<sup>bis</sup>.[^419] au Service de renseignement de la Confédération ou aux organes de sûreté des cantons à son intention, lorsqu’il existe une menace concrète pour la sûreté intérieure ou extérieure au sens de l’art. 19, al. 2, de la loi fédérale du 25 septembre 2015 sur le renseignement[^420];
 - f.
   dans des cas d’espèce et sur demande écrite et motivée:
   - 1. aux autorités compétentes en matière d’aide sociale, lorsqu’elles leur sont nécessaires pour fixer ou modifier des prestations, en exiger la restitution ou prévenir des versements indus,
   - 2. aux tribunaux civils, lorsqu’elles leur sont nécessaires pour régler un litige relevant du droit de la famille ou des successions,
   - 3. aux tribunaux pénaux et aux organes d’instruction pénale, lorsqu’elles leur sont nécessaires pour établir les faits en cas de crime ou de délit,
-  - 4. aux offices des poursuites, conformément aux art. 91, 163 et 222 de la LP[^420],
+  - 4. aux offices des poursuites, conformément aux art. 91, 163 et 222 de la LP[^421],
   - 5. aux autorités fiscales, lorsqu’elles leur sont nécessaires pour appliquer les lois fiscales,
-  - 6.[^421] aux autorités de protection de l’enfant et de l’adulte visées à l’art. 448, al. 4, CC[^422],
-  - 7.[^423] aux autorités chargées d’appliquer la LEI et l’accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^424], y compris les annexes, les protocoles et les dispositions d’exécution suisses;
-  - 8.[^425] …[^426]
+  - 6.[^422] aux autorités de protection de l’enfant et de l’adulte visées à l’art. 448, al. 4, CC[^423],
+  - 7.[^424] aux autorités chargées d’appliquer la LEI et l’accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^425], y compris les annexes, les protocoles et les dispositions d’exécution suisses;
+  - 8.[^426] …[^427]
 
-<sup>2</sup> Les données nécessaires à la lutte contre le travail au noir peuvent être communiquées conformément aux art. 11 et 12 de la loi du 17 juin 2005 sur le travail au noir[^427].[^428]
+<sup>2</sup> Les données nécessaires à la lutte contre le travail au noir peuvent être communiquées conformément aux art. 11 et 12 de la loi du 17 juin 2005 sur le travail au noir[^428].[^429]
 
-<sup>2bis</sup> Les caisses de chômage publiques et privées peuvent communiquer aux organes visés à l’art. 7 de la loi du 8 octobre 1999 sur les travailleurs détachés[^429] les données qui leur sont nécessaires pour contrôler le respect des conditions minimales de travail et de salaire.[^430]
+<sup>2bis</sup> Les caisses de chômage publiques et privées peuvent communiquer aux organes visés à l’art. 7 de la loi du 8 octobre 1999 sur les travailleurs détachés[^430] les données qui leur sont nécessaires pour contrôler le respect des conditions minimales de travail et de salaire.[^431]
 
-<sup>3</sup> En dérogation à l’art. 33 LPGA, les données d’intérêt général qui se rapportent à l’application de la présente loi peuvent être publiées. L’anonymat des assurés doit être garanti.[^431]
+<sup>3</sup> En dérogation à l’art. 33 LPGA, les données d’intérêt général qui se rapportent à l’application de la présente loi peuvent être publiées. L’anonymat des assurés doit être garanti.[^432]
 
 <sup>4</sup>
 
-Dans les autres cas, des données peuvent être communiquées à des tiers, en dérogation à l’art. 33 LPGA:[^432]
+Dans les autres cas, des données peuvent être communiquées à des tiers, en dérogation à l’art. 33 LPGA:[^433]
 
 - a. s’agissant de données non personnelles, lorsqu’un intérêt prépondérant le justifie;
 - b. s’agissant de données personnelles, lorsque la personne concernée y a, en l’espèce, consenti par écrit ou, s’il n’est pas possible d’obtenir son consentement, lorsque les circonstances permettent de présumer qu’il en va de l’intérêt de l’assuré.
@@ -1635,35 +1639,35 @@ Dans les autres cas, des données peuvent être communiquées à des tiers, en d
 
 <sup>7</sup> Les données sont communiquées en principe par écrit et gratuitement. Le Conseil fédéral peut prévoir la perception d’émoluments pour les cas nécessitant des travaux particulièrement importants.
 
-<sup>8</sup> Les données peuvent être communiquées par voie électronique.[^433]
+<sup>8</sup> Les données peuvent être communiquées par voie électronique.[^434]
 
-###### Art. 98[^434] Obligation de communiquer les données
+###### Art. 98[^435] Obligation de communiquer les données
 
 L’organe de compensation de l’assurance-chômage met à la disposition de la CNA, contre indemnité, les données personnelles anonymisées nécessaires à l’analyse des risques d’accident des personnes au chômage.
 
-###### Art. 98a[^435] Rapports avec l’assurance militaire
+###### Art. 98a[^436] Rapports avec l’assurance militaire
 
-En cas de concours de prestations prévues par la présente loi avec des prestations prévues par la loi fédérale du 19 juin 1992 sur l’assurance militaire[^436], la priorité est en principe donnée aux prestations de l’assurance militaire.
+En cas de concours de prestations prévues par la présente loi avec des prestations prévues par la loi fédérale du 19 juin 1992 sur l’assurance militaire[^437], la priorité est en principe donnée aux prestations de l’assurance militaire.
 
-###### Art. 99[^437]
+###### Art. 99[^438]
 
-# Titre 7[^438] Particularités de la procédure et des voies de droit
+# Titre 7[^439] Particularités de la procédure et des voies de droit
 
 ###### Art. 100 Principes
 
-<sup>1</sup> Une décision est rendue dans les cas relevant des art. 36, al. 4, 45, al. 4, et 59*c*, de même que dans les cas faisant l’objet d’une demande en réparation.[^439] Pour le reste, en dérogation à l’art. 49, al. 1, LPGA[^440], la procédure simplifiée prévue à l’art. 51 LPGA est applicable, sauf si la demande a été entièrement ou partiellement rejetée.
+<sup>1</sup> Une décision est rendue dans les cas relevant des art. 36, al. 4, 45, al. 4, et 59*c*, de même que dans les cas faisant l’objet d’une demande en réparation.[^440] Pour le reste, en dérogation à l’art. 49, al. 1, LPGA[^441], la procédure simplifiée prévue à l’art. 51 LPGA est applicable, sauf si la demande a été entièrement ou partiellement rejetée.
 
-<sup>2</sup> Les cantons peuvent, en dérogation à l’art. 52, al. 1, LPGA, confier aux autorités cantonales le traitement des oppositions aux décisions rendues par les offices régionaux de placement sur la base de l’art. 85*b*.[^441]
+<sup>2</sup> Les cantons peuvent, en dérogation à l’art. 52, al. 1, LPGA, confier aux autorités cantonales le traitement des oppositions aux décisions rendues par les offices régionaux de placement sur la base de l’art. 85*b*.[^442]
 
-<sup>3</sup> Le Conseil fédéral peut régler la compétence à raison du lieu du tribunal cantonal des assurances autrement qu’à l’art. 58, al. 1 et 2, LPGA.[^442]
+<sup>3</sup> Le Conseil fédéral peut régler la compétence à raison du lieu du tribunal cantonal des assurances autrement qu’à l’art. 58, al. 1 et 2, LPGA.[^443]
 
-<sup>4</sup> Les oppositions et les recours contre les décisions prises en vertu des art. 15 et 30 n’ont pas d’effet suspensif.[^443]
+<sup>4</sup> Les oppositions et les recours contre les décisions prises en vertu des art. 15 et 30 n’ont pas d’effet suspensif.[^444]
 
-###### Art. 101[^444] Autorité particulière de recours
+###### Art. 101[^445] Autorité particulière de recours
 
-En dérogation à l’art. 58, al. 1, LPGA[^445], les décisions et les décisions sur recours du SECO ainsi que les décisions de l’organe de compensation peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral.
+En dérogation à l’art. 58, al. 1, LPGA[^446], les décisions et les décisions sur recours du SECO ainsi que les décisions de l’organe de compensation peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral.
 
-###### Art. 102[^446] Qualité pour recourir
+###### Art. 102[^447] Qualité pour recourir
 
 <sup>1</sup> Le SECO a également qualité pour recourir devant les tribunaux cantonaux des assurances contre les décisions des autorités cantonales, des offices régionaux de placement et des caisses.
 
@@ -1683,9 +1687,9 @@ celui qui, par des indications fausses ou incomplètes ou de toute autre manièr
 
 celui qui aura violé l’obligation de garder le secret,
 
-celui qui, dans l’application de la présente loi, aura abusé de sa situation d’employé d’une caisse aux fins d’en tirer un avantage pour lui-même ou le fondateur de la caisse ou encore de désavantager un tiers,[^447]
+celui qui, dans l’application de la présente loi, aura abusé de sa situation d’employé d’une caisse aux fins d’en tirer un avantage pour lui-même ou le fondateur de la caisse ou encore de désavantager un tiers,[^448]
 
-sera puni d’une peine d’emprisonnement de six mois au plus ou d’une peine pécuniaire de 180 jours-amende au plus, à moins qu’il ne s’agisse d’un crime ou d’un délit frappé d’une peine plus élevée par le code pénal[^448].[^449]
+sera puni d’une peine d’emprisonnement de six mois au plus ou d’une peine pécuniaire de 180 jours-amende au plus, à moins qu’il ne s’agisse d’un crime ou d’un délit frappé d’une peine plus élevée par le code pénal[^449].[^450]
 
 ###### Art. 106 Contraventions
 
@@ -1697,17 +1701,17 @@ celui qui se sera opposé à un contrôle ordonné par l’autorité compétente
 
 celui qui aura refusé de remplir les formules prescrites ou les aura remplies contrairement à la vérité,
 
-celui qui, en qualité d’employé d’une caisse ou d’un organe d’exécution cantonal, aura intentionnellement présenté de manière fausse ou incomplète les comptes de ladite caisse ou d’autres documents, ou[^450]
+celui qui, en qualité d’employé d’une caisse ou d’un organe d’exécution cantonal, aura intentionnellement présenté de manière fausse ou incomplète les comptes de ladite caisse ou d’autres documents, ou[^451]
 
 celui qui, en qualité de fondateur d’une caisse d’association, n’aura pas tenu de compte séparé pour les mouvements de paiements ou aura utilisé un tel compte à d’autres fins,
 
-sera puni d’une amende sauf si l’art. 105 est applicable.[^451]
+sera puni d’une amende sauf si l’art. 105 est applicable.[^452]
 
 ###### Art. 107 Délits et contraventions dans la gestion d’une entreprise
 
-Si le délit ou la contravention est commis dans la gestion d’une personne morale, d’une société de personnes ou d’une entreprise à raison sociale individuelle ou dans la gestion d’une corporation ou d’un établissement de droit public, les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^452] sont applicables.
+Si le délit ou la contravention est commis dans la gestion d’une personne morale, d’une société de personnes ou d’une entreprise à raison sociale individuelle ou dans la gestion d’une corporation ou d’un établissement de droit public, les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^453] sont applicables.
 
-###### Art. 108[^453]
+###### Art. 108[^454]
 
 # Titre 9 Dispositions finales
 
@@ -1719,19 +1723,19 @@ Si le délit ou la contravention est commis dans la gestion d’une personne mor
 
 Le Conseil fédéral édicte les dispositions d’exécution. Il entend au préalable les cantons et les organisations intéressées.
 
-###### Art. 110[^454] Surveillance
+###### Art. 110[^455] Surveillance
 
-Les autorités de surveillance (art. 76 LPGA[^455]) veillent notamment à assurer une application uniforme du droit. Elles peuvent donner des instructions aux organes d’exécution.
+Les autorités de surveillance (art. 76 LPGA[^456]) veillent notamment à assurer une application uniforme du droit. Elles peuvent donner des instructions aux organes d’exécution.
 
-###### Art. 110a et 110b[^456]
+###### Art. 110a et 110b[^457]
 
-###### Art. 111 et 112[^457]
+###### Art. 111 et 112[^458]
 
 ### Section 2 Cantons
 
 ###### Art. 113
 
-<sup>1</sup> Les cantons prennent les mesures qui leur incombent en vertu de la présente loi et des ordonnances du Conseil fédéral. Ils édictent les dispositions d’exécution et les soumettent à l’approbation de la Confédération.[^458]
+<sup>1</sup> Les cantons prennent les mesures qui leur incombent en vertu de la présente loi et des ordonnances du Conseil fédéral. Ils édictent les dispositions d’exécution et les soumettent à l’approbation de la Confédération.[^459]
 
 <sup>2</sup>
 
@@ -1739,33 +1743,33 @@ Les cantons:
 
 - a. gèrent les caisses cantonales prévues dans la présente loi;
 - b. désignent les autorités compétentes et les autorités de recours;
-- c.[^459] instituent des offices régionaux de placement selon l’art. 85*b*;
-- d.[^460] instituent des commissions tripartites selon l’art. 85*c*[^461];
-- e.[^462] règlent la procédure;
-- f.[^463] veillent à instaurer une collaboration efficace entre les offices compétents en matière d’assurance et ceux dont relève le domaine du placement;
-- g.[^464] désignent cinq jours fériés donnant droit à l’indemnité de chômage selon l’art. 19[^465].
+- c.[^460] instituent des offices régionaux de placement selon l’art. 85*b*;
+- d.[^461] instituent des commissions tripartites selon l’art. 85*c*[^462];
+- e.[^463] règlent la procédure;
+- f.[^464] veillent à instaurer une collaboration efficace entre les offices compétents en matière d’assurance et ceux dont relève le domaine du placement;
+- g.[^465] désignent cinq jours fériés donnant droit à l’indemnité de chômage selon l’art. 19[^466].
 
-<sup>3</sup> …[^466]
+<sup>3</sup> …[^467]
 
 ## Chapitre 2 Modification, abrogation et prorogation du droit en vigueur
 
 ### Section 1 Modification du droit en vigueur
 
-###### Art. 114[^467]
+###### Art. 114[^468]
 
 ###### Art. 115 Loi fédérale sur le contrat d’assurance
 
-…[^468]
+…[^469]
 
-###### Art. 116[^469]
+###### Art. 116[^470]
 
 ###### Art. 117 Code des obligations
 
-…[^470]
+…[^471]
 
-###### Art. 117a[^471] Loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité
+###### Art. 117a[^472] Loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité
 
-…[^472]
+…[^473]
 
 ### Section 2 Abrogation du droit en vigueur
 
@@ -1775,48 +1779,48 @@ Les cantons:
 
 Sont abrogés:
 
-- a. l’arrêté fédéral du 8 octobre 1976 instituant l’assurance-chômage obligatoire[^473] (régime transitoire);
-- b. la loi fédérale du 22 juin 1951 sur l’assurance-chômage[^474];
-- c. les ch. I à III et le ch. VI de l’arrêté fédéral du 20 juin 1975 instituant dans le domaine de l’assurance-chômage et du marché du travail des mesures propres à combattre le fléchissement de l’emploi et des revenus[^475];
-- d.[^476] l’arrêté fédéral du 19 mars 1993 sur les mesures en matière d’assurance-chômage[^477].
+- a. l’arrêté fédéral du 8 octobre 1976 instituant l’assurance-chômage obligatoire[^474] (régime transitoire);
+- b. la loi fédérale du 22 juin 1951 sur l’assurance-chômage[^475];
+- c. les ch. I à III et le ch. VI de l’arrêté fédéral du 20 juin 1975 instituant dans le domaine de l’assurance-chômage et du marché du travail des mesures propres à combattre le fléchissement de l’emploi et des revenus[^476];
+- d.[^477] l’arrêté fédéral du 19 mars 1993 sur les mesures en matière d’assurance-chômage[^478].
 
 <sup>2</sup> Les dispositions abrogées continuent de s’appliquer aux faits qui se sont produits avant l’entrée en vigueur de la présente loi.
 
 ### Section 3 …
 
-###### Art. 119[^478]
+###### Art. 119[^479]
 
-## Chapitre 3 Dispositions transitoires[^479]
+## Chapitre 3 Dispositions transitoires[^480]
 
-###### Art. 120 Caisses reconnues[^480]
+###### Art. 120 Caisses reconnues[^481]
 
 Parmi les caisses existantes au moment de l’entrée en vigueur de la présente loi, sont réputées agréées, sans qu’il soit nécessaire d’engager une nouvelle procédure d’agrément:
 
 - a. les caisses publiques dont le fondateur est un canton et dont le champ d’activité s’étend au canton tout entier;
 - b. les caisses d’association à l’exception des caisses d’entreprise.
 
-###### Art. 120a[^481] Participation de la Confédération de 2006 à 2008
+###### Art. 120a[^482] Participation de la Confédération de 2006 à 2008
 
 <sup>1</sup> En dérogation à l’art. 90*a*, la participation de la Confédération visée à l’art. 90, let. b, s’élève à 0,12 % de la somme des salaires soumis à cotisations pour les années 2006 à 2008.
 
 <sup>2</sup> Si l’état des dettes du fonds de compensation atteint à la fin 2006 ou à la fin 2007 le 2,5 % de la somme des salaires soumis à cotisations, la réduction de la participation de la Confédération ne sera pas poursuivie.
 
-## Chapitre 4[^482] Relation avec le droit européen
+## Chapitre 4[^483] Relation avec le droit européen
 
-###### Art. 121[^483]
+###### Art. 121[^484]
 
 <sup>1</sup>
 
 Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse ou d’un ou de plusieurs États de l’Union européenne et qui sont des ressortissants suisses ou des ressortissants de l’un des États de l’Union européenne, pour les réfugiés ou les apatrides qui résident en Suisse ou dans un État de l’Union européenne, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’annexe II, section A, de l’accord sur la libre circulation des personnes sont applicables aux prestations comprises dans le champ d’application de la présente loi:
 
-- a. le règlement (CE) n<sup>o</sup> 883/2004[^484];
-- b. le règlement (CE) n<sup>o</sup> 987/2009[^485];
-- c. le règlement (CEE) n<sup>o</sup> 1408/71[^486];
-- d. le règlement (CEE) n<sup>o</sup> 574/72[^487].
+- a. le règlement (CE) n<sup>o</sup> 883/2004[^485];
+- b. le règlement (CE) n<sup>o</sup> 987/2009[^486];
+- c. le règlement (CEE) n<sup>o</sup> 1408/71[^487];
+- d. le règlement (CEE) n<sup>o</sup> 574/72[^488].
 
 <sup>2</sup>
 
-Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse, de l’Islande, de la Norvège ou du Liechtenstein et qui sont des ressortissants suisses ou des ressortissants de l’Islande, de la Norvège ou du Liechtenstein, ou qui résident en tant que réfugiés ou apatrides en Suisse ou sur le territoire de l’Islande, de la Norvège ou du Liechtenstein, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’appendice 2 de l’annexe K de la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange[^488] (convention AELE) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
+Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse, de l’Islande, de la Norvège ou du Liechtenstein et qui sont des ressortissants suisses ou des ressortissants de l’Islande, de la Norvège ou du Liechtenstein, ou qui résident en tant que réfugiés ou apatrides en Suisse ou sur le territoire de l’Islande, de la Norvège ou du Liechtenstein, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’appendice 2 de l’annexe K de la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange[^489] (convention AELE) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
 
 - a. le règlement (CE) n<sup>o</sup> 883/2004;
 - b. le règlement (CE) n<sup>o</sup> 987/2009;
@@ -1827,25 +1831,25 @@ Pour les personnes qui sont ou qui ont été soumises à la législation sur la 
 
 <sup>4</sup> Les expressions «États membres de l’Union européenne», «États membres de la Communauté européenne», «États de l’Union européenne» et «États de la Communauté européenne» figurant dans la présente loi désignent les États auxquels s’applique l’accord sur la libre circulation des personnes.
 
-## Chapitre 5[^489] Référendum et entrée en vigueur
+## Chapitre 5[^490] Référendum et entrée en vigueur
 
-###### Art. 122[^490]
+###### Art. 122[^491]
 
 <sup>1</sup> La présente loi est soumise au référendum facultatif.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: <br>Art. 51 à 58 et 109: 1<sup>er</sup> janvier 1983[^491] <br>Toutes les autres dispositions: 1<sup>er</sup> janvier 1984[^492]
+Date de l’entrée en vigueur: <br>Art. 51 à 58 et 109: 1<sup>er</sup> janvier 1983[^492] <br>Toutes les autres dispositions: 1<sup>er</sup> janvier 1984[^493]
 
-# Dispositions transitoires de la modification du 22 mars 2002[^493]
+# Dispositions transitoires de la modification du 22 mars 2002[^494]
 
-# Disposition transitoire de la modification du 19 mars 2010[^494]
+# Disposition transitoire de la modification du 19 mars 2010[^495]
 
-# Disposition transitoire de la modification du 21 juin 2013[^495]
+# Disposition transitoire de la modification du 21 juin 2013[^496]
 
 Une cotisation de 1 % est prélevée sur les tranches de salaires supérieures au montant maximal du gain assuré, jusqu’à la fin de l’année au cours de laquelle le capital propre du fonds de compensation, sous déduction des fonds de roulement nécessaires à l’exploitation, atteint ou dépasse 0,5 milliard de francs. La compétence du Conseil fédéral de percevoir une cotisation de 1 % au plus sur ces tranches de salaires en vertu de l’art. 90*c*, al. 1, est alors supprimée.
 
-# Disposition transitoire de la modification du 19 mars 2021[^496]
+# Disposition transitoire de la modification du 19 mars 2021[^497]
 
 [^1]: [RS 1 3; RO 1976 2001]. Aux disp. mentionnées correspondent actuellement les art. 110, al. 1, let. a et c, et 114 de la Cst. du 18 avr. 1999 (RS 101).
 [^2]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2677; FF 1999 4601).
@@ -2241,105 +2245,106 @@ Une cotisation de 1 % est prélevée sur les tranches de salaires supérieures a
 [^392]: RS 831.10
 [^393]: Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 2772; FF 2000 219). Abrogé par le ch. I de l’O de l’Ass. féd. du 21 juin 2002, avec effet au 1er janv. 2003 (RO 2002 3453; FF 2002 763).
 [^394]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2772; FF 2000 219).
-[^395]: Nouvelle teneur selon l’annexe ch. 14 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
+[^395]: Nouvelle teneur selon l’annexe 1 ch. II 85 de LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
 [^396]: Introduite par l’annexe ch. 14 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
-[^397]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2772; FF 2000 219).
-[^398]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^397]: Introduit par l’annexe 1 ch. II 85 de LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^398]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2772; FF 2000 219).
 [^399]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
-[^400]: RS 823.11
-[^401]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^400]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^401]: RS 823.11
 [^402]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
 [^403]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
-[^404]: Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er juil. 2021 (RO 2021 338; FF 2019 4237).
-[^405]: Introduit par le ch. I de la LF du 19 mars 2010 (RO 2011 1167; FF 2008 7029). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
-[^406]: Introduit par le ch. I de la LF du 19 mars 2010 (RO 2011 1167; FF 2008 7029). Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er juil. 2021 (RO 2021 338; FF 2019 4237).
-[^407]: Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 2772; FF 2000 219). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
-[^408]: Abrogé par l’annexe ch. 16 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^409]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2772; FF 2000 219).
-[^410]: RS 830.1
-[^411]: Introduite par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
-[^412]: Introduite par l’annexe ch. 14 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
-[^413]: Introduite par l’annexe ch. 3 de la LF du 14 déc. 2012, en vigueur depuis le 1er janv. 2014 (RO 2013 4375; FF 2010 4035; 2011 6735).
-[^414]: RS 142.20.Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de cette mod. dans tout le texte.
-[^415]: RS 642.11
-[^416]: Introduite par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
-[^417]: RS 431.01
-[^418]: Introduite par l’annexe ch. 14 de la LF du 23 déc. 2011 (RO 2012 3745; FF 2007 4773, 2010 7147). Nouvelle teneur selon l’annexe ch. II 20 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^419]: RS 121
-[^420]: RS 281.1
-[^421]: Introduit par l’annexe ch. 30 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
-[^422]: RS 210
-[^423]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1167; FF 2008 7029).
-[^424]: RS 0.142.112.681
-[^425]: Introduit par l’annexe ch. 14 de la LF du 23 déc. 2011 (RO 2012 3745; FF 2007 4773, 2010 7147). Abrogé par l’annexe ch. II 20 de la LF du 25 sept. 2015 sur le renseignement, avec effet au 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^426]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
-[^427]: RS 822.41
-[^428]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 17 juin 2005 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 359; FF 2002 3371).
-[^429]: RS 823.20
-[^430]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1167; FF 2008 7029).
-[^431]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
+[^404]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^405]: Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^406]: Introduit par le ch. I de la LF du 19 mars 2010 (RO 2011 1167; FF 2008 7029). Nouvelle teneur selon l’annexe 2 ch. 4 de LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^407]: Introduit par le ch. I de la LF du 19 mars 2010 (RO 2011 1167; FF 2008 7029). Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^408]: Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 2772; FF 2000 219). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^409]: Abrogé par l’annexe ch. 16 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^410]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2772; FF 2000 219).
+[^411]: RS 830.1
+[^412]: Introduite par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^413]: Introduite par l’annexe ch. 14 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
+[^414]: Introduite par l’annexe ch. 3 de la LF du 14 déc. 2012, en vigueur depuis le 1er janv. 2014 (RO 2013 4375; FF 2010 4035; 2011 6735).
+[^415]: RS 142.20.Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de cette mod. dans tout le texte.
+[^416]: RS 642.11
+[^417]: Introduite par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^418]: RS 431.01
+[^419]: Introduite par l’annexe ch. 14 de la LF du 23 déc. 2011 (RO 2012 3745; FF 2007 4773, 2010 7147). Nouvelle teneur selon l’annexe ch. II 20 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^420]: RS 121
+[^421]: RS 281.1
+[^422]: Introduit par l’annexe ch. 30 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^423]: RS 210
+[^424]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1167; FF 2008 7029).
+[^425]: RS 0.142.112.681
+[^426]: Introduit par l’annexe ch. 14 de la LF du 23 déc. 2011 (RO 2012 3745; FF 2007 4773, 2010 7147). Abrogé par l’annexe ch. II 20 de la LF du 25 sept. 2015 sur le renseignement, avec effet au 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^427]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
+[^428]: RS 822.41
+[^429]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 17 juin 2005 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 359; FF 2002 3371).
+[^430]: RS 823.20
+[^431]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1167; FF 2008 7029).
 [^432]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
-[^433]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
-[^434]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 25 sept. 2015 (Assurance-accidents et prévention des accidents), en vigueur depuis le 1er janv. 2017 (RO 2016 4375; FF 2008 4877, 2014 7691).
-[^435]: Introduit par l’annexe ch. 8 de la LF du 19 juin 1992 sur l’assurance militaire, en vigueur depuis le 1er janv. 1994 (RO 1993 3043; FF 1990 III 189).
-[^436]: RS 833.1
-[^437]: Abrogé par l’annexe ch. 16 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^438]: Nouvelle teneur selon l’annexe ch. 16 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^439]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juil. 2003 (RO 2003 1728; FF 2001 2123).
-[^440]: RS 830.1
-[^441]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1167; FF 2008 7029).
-[^442]: Introduit par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3475; FF 2002 763).
-[^443]: Introduit par le ch. I de la LF du 22 mars 2002, (RO 2003 1728; FF 2001 2123). Nouvelle teneur selon le ch. II 46 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^444]: Nouvelle teneur selon l’annexe ch. 115 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-[^445]: RS 830.1
-[^446]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3475; FF 2002 763).
-[^447]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1167; FF 2008 7029).
-[^448]: RS 311.0
-[^449]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1167; FF 2008 7029).
-[^450]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juil. 2003 (RO 2003 1728; FF 2001 2123).
-[^451]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1167; FF 2008 7029).
-[^452]: RS 313.0
-[^453]: Abrogé par l’annexe ch. 16 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^454]: Nouvelle teneur selon l’annexe ch. 16 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^455]: RS 830.1
-[^456]: Introduits par le ch. I de la LF du 23 juin 1995 (RO 1996 273; FF 1994 I 340). Abrogés par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
-[^457]: Abrogés par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
-[^458]: Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
-[^459]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 273; FF 1994 I 340).
+[^433]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
+[^434]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^435]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 25 sept. 2015 (Assurance-accidents et prévention des accidents), en vigueur depuis le 1er janv. 2017 (RO 2016 4375; FF 2008 4877, 2014 7691).
+[^436]: Introduit par l’annexe ch. 8 de la LF du 19 juin 1992 sur l’assurance militaire, en vigueur depuis le 1er janv. 1994 (RO 1993 3043; FF 1990 III 189).
+[^437]: RS 833.1
+[^438]: Abrogé par l’annexe ch. 16 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^439]: Nouvelle teneur selon l’annexe ch. 16 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^440]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juil. 2003 (RO 2003 1728; FF 2001 2123).
+[^441]: RS 830.1
+[^442]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1167; FF 2008 7029).
+[^443]: Introduit par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3475; FF 2002 763).
+[^444]: Introduit par le ch. I de la LF du 22 mars 2002, (RO 2003 1728; FF 2001 2123). Nouvelle teneur selon le ch. II 46 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^445]: Nouvelle teneur selon l’annexe ch. 115 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+[^446]: RS 830.1
+[^447]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3475; FF 2002 763).
+[^448]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1167; FF 2008 7029).
+[^449]: RS 311.0
+[^450]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1167; FF 2008 7029).
+[^451]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juil. 2003 (RO 2003 1728; FF 2001 2123).
+[^452]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1167; FF 2008 7029).
+[^453]: RS 313.0
+[^454]: Abrogé par l’annexe ch. 16 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^455]: Nouvelle teneur selon l’annexe ch. 16 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^456]: RS 830.1
+[^457]: Introduits par le ch. I de la LF du 23 juin 1995 (RO 1996 273; FF 1994 I 340). Abrogés par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
+[^458]: Abrogés par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
+[^459]: Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
 [^460]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 273; FF 1994 I 340).
-[^461]: Actuellement «selon l’art. 85d».
-[^462]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 273; FF 1994 I 340).
-[^463]: Introduite par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 273; FF 1994 I 340).
+[^461]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 273; FF 1994 I 340).
+[^462]: Actuellement «selon l’art. 85d».
+[^463]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 273; FF 1994 I 340).
 [^464]: Introduite par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 273; FF 1994 I 340).
-[^465]: Cet art. est actuellement abrogé.
-[^466]: Abrogé par le ch. I de la LF du 23 juin 1995, avec effet au 1er janv. 1996 (RO 1996 273; FF 1994 I 340).
-[^467]: Abrogé par le ch. II 46 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^468]: La mod. peut être consultée au RO 1982 2184.
-[^469]: Abrogé par le ch. II 46 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^470]: La mod. peut être consultée au RO 1982 2184.
-[^471]: Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er juil. 1997 (RO 1996 273, 1997 60 ch. II 1 806; FF 1994 I 340).
-[^472]: La mod. peut être consultée au RO 1996 273.
-[^473]: [RO 1977 208, 1982 166 1894]
-[^474]: [RO 1951 1167, 1959 559, 1965 325 art. 61, 1967 25, 1968 90, 1973 1535, 1975 1078 ch. I, II, VI, 1977 208 art. 38 al. 1 let. a, 1982 1209]
-[^475]: [RO 1975 1078, 1977 208 art. 37]
-[^476]: Introduite par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 273; FF 1994 I 340).
-[^477]: [RO 1993 1066]
-[^478]: Abrogé par le ch. II 46 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^479]: Nouvelle teneur selon le ch. I 5 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427; FF 2005 693).
-[^480]: Introduit par le ch. I 5 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427; FF 2005 693).
-[^481]: Introduit par le ch. I 5 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427;FF 2005 693).
-[^482]: Introduit par le ch. I 12 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la Suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701; FF 1999 5440).
-[^483]: Nouvelle teneur selon l’annexe ch. 10 de l’AF du 17 juin 2016 (Extension de l’Ac. sur la libre circulation des personnes à la Croatie), en vigueur depuis le 1er janv. 2017 (RO 2016 5233; FF 2016 2059).
-[^484]: Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29 avr. 2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.1).
-[^485]: Règlement (CE) no 987/2009 du Parlement européen et du Conseil du 16 sept. 2009 fixant les modalités d’application du règlement (CE) no 883/2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.11).
-[^486]: Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2004 121, 2008 4219 4273, 2009 4831) et la convention AELE révisée.
-[^487]: Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2005 3909, 2008 4273, 2009 621 4845) et la convention AELE révisée.
-[^488]: RS 0.632.31
-[^489]: Anciennement chap. 4.
-[^490]: Anciennement art. 121.
-[^491]: ACF du 6 déc. 1982
-[^492]: O du 31 août 1983 (RO 1983 1204)
-[^493]: RO 2003 1728. Abrogées par le ch. II 46 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^494]: RO 2011 1167 . Abrogée par le ch. II de la LF du 21 juin 2013, avec effet au 1er janv. 2014 (RO 2013 3519; FF 2013 1715).
-[^495]: RO 2013 3519; FF 2013 1715
-[^496]: RO 2021 153; FF 2021 285. En vigueur jusqu’au 30 juin 2021
+[^465]: Introduite par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 273; FF 1994 I 340).
+[^466]: Cet art. est actuellement abrogé.
+[^467]: Abrogé par le ch. I de la LF du 23 juin 1995, avec effet au 1er janv. 1996 (RO 1996 273; FF 1994 I 340).
+[^468]: Abrogé par le ch. II 46 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^469]: La mod. peut être consultée au RO 1982 2184.
+[^470]: Abrogé par le ch. II 46 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^471]: La mod. peut être consultée au RO 1982 2184.
+[^472]: Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er juil. 1997 (RO 1996 273, 1997 60 ch. II 1 806; FF 1994 I 340).
+[^473]: La mod. peut être consultée au RO 1996 273.
+[^474]: [RO 1977 208, 1982 166 1894]
+[^475]: [RO 1951 1167, 1959 559, 1965 325 art. 61, 1967 25, 1968 90, 1973 1535, 1975 1078 ch. I, II, VI, 1977 208 art. 38 al. 1 let. a, 1982 1209]
+[^476]: [RO 1975 1078, 1977 208 art. 37]
+[^477]: Introduite par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 273; FF 1994 I 340).
+[^478]: [RO 1993 1066]
+[^479]: Abrogé par le ch. II 46 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^480]: Nouvelle teneur selon le ch. I 5 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427; FF 2005 693).
+[^481]: Introduit par le ch. I 5 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427; FF 2005 693).
+[^482]: Introduit par le ch. I 5 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427;FF 2005 693).
+[^483]: Introduit par le ch. I 12 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la Suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701; FF 1999 5440).
+[^484]: Nouvelle teneur selon l’annexe ch. 10 de l’AF du 17 juin 2016 (Extension de l’Ac. sur la libre circulation des personnes à la Croatie), en vigueur depuis le 1er janv. 2017 (RO 2016 5233; FF 2016 2059).
+[^485]: Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29 avr. 2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.1).
+[^486]: Règlement (CE) no 987/2009 du Parlement européen et du Conseil du 16 sept. 2009 fixant les modalités d’application du règlement (CE) no 883/2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.11).
+[^487]: Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2004 121, 2008 4219 4273, 2009 4831) et la convention AELE révisée.
+[^488]: Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2005 3909, 2008 4273, 2009 621 4845) et la convention AELE révisée.
+[^489]: RS 0.632.31
+[^490]: Anciennement chap. 4.
+[^491]: Anciennement art. 121.
+[^492]: ACF du 6 déc. 1982
+[^493]: O du 31 août 1983 (RO 1983 1204)
+[^494]: RO 2003 1728. Abrogées par le ch. II 46 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^495]: RO 2011 1167 . Abrogée par le ch. II de la LF du 21 juin 2013, avec effet au 1er janv. 2014 (RO 2013 3519; FF 2013 1715).
+[^496]: RO 2013 3519; FF 2013 1715
+[^497]: RO 2021 153; FF 2021 285. En vigueur jusqu’au 30 juin 2021
