@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Ordonnance du 9 mars 2007 sur les services de télécommunication (OST)"
 short: "OST"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-166-20230101-fr-xml-5.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2007-166-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les services de télécommunication
 
 (OST)
 
-du 9 mars 2007 (État le 1<sup>er</sup> janvier 2023)
+du 9 mars 2007 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -1242,15 +1242,15 @@ Lorsque cela est techniquement réalisable à des conditions raisonnables, les f
 
 <sup>4</sup> Le fournisseur d’un annuaire en ligne doit prendre les mesures techniques et organisationnelles appropriées pour empêcher que le contenu d’un enregistrement ou d’une partie de l’annuaire soit modifié ou effacé par une personne non autorisée.
 
-###### Art. 89 Législation sur la protection des données
+###### Art. 89[^131] Législation sur la protection des données
 
-Dans la mesure où la présente ordonnance ne contient pas de disposition particulière, la loi fédérale du 19 juin 1992 sur la protection des données[^131] est applicable.
+Dans la mesure où la présente ordonnance ne contient pas de disposition particulière, la loi fédérale du 25 septembre 2020 sur la protection des données[^132] est applicable.
 
-###### Art. 89a[^132] Informations relatives à la protection des enfants et des jeunes
+###### Art. 89a[^133] Informations relatives à la protection des enfants et des jeunes
 
 Les fournisseurs d’accès à Internet informent leurs clients des possibilités de protéger les enfants et les jeunes sur Internet. Ils les soutiennent individuellement dans l’utilisation des moyens de protection concrets.
 
-###### Art. 89b[^133] Pornographie interdite
+###### Art. 89b[^134] Pornographie interdite
 
 <sup>1</sup> Les fournisseurs d’accès à Internet veillent à ce qu’ils puissent recevoir les notifications de l’Office fédéral de la police selon l’art. 46*a*, al. 3, première phrase, LTC. Ils mettent immédiatement en place dans leurs systèmes les mesures nécessaires découlant de ces notifications.
 
@@ -1258,9 +1258,9 @@ Les fournisseurs d’accès à Internet informent leurs clients des possibilité
 
 # Chapitre 10 Intérêts nationaux importants
 
-## Section 1 Prestations de sécurité[^134]
+## Section 1 Prestations de sécurité[^135]
 
-###### Art. 90[^135] Prestations
+###### Art. 90[^136] Prestations
 
 <sup>1</sup>
 
@@ -1277,17 +1277,17 @@ Les fournisseurs de services de télécommunication peuvent être amenés à off
 
 <sup>5</sup> Sur demande des organismes habilités, l’OFCOM désigne les numéros pour lesquels la localisation des appels doit être garantie. Pour les numéros ainsi désignés, ces organismes ont accès au service mentionné à l’art. 29*b*.
 
-###### Art. 91[^136]
+###### Art. 91[^137]
 
 ###### Art. 92 Désignation des fournisseurs
 
-<sup>1</sup> En principe, les organismes visés à l’art. 47, al. 1, LTC commandent, sur une base contractuelle, les prestations dont ils ont besoin auprès du fournisseur de services de télécommunication de leur choix.[^137]
+<sup>1</sup> En principe, les organismes visés à l’art. 47, al. 1, LTC commandent, sur une base contractuelle, les prestations dont ils ont besoin auprès du fournisseur de services de télécommunication de leur choix.[^138]
 
-<sup>2</sup> Si, dans le cadre d’un appel d’offres public, aucune offre n’est déposée, ils peuvent demander à l’OFCOM, en lui communiquant les documents de l’appel d’offres, de contraindre un fournisseur à leur offrir les prestations dont ils ont besoin.[^138]
+<sup>2</sup> Si, dans le cadre d’un appel d’offres public, aucune offre n’est déposée, ils peuvent demander à l’OFCOM, en lui communiquant les documents de l’appel d’offres, de contraindre un fournisseur à leur offrir les prestations dont ils ont besoin.[^139]
 
 <sup>3</sup> Le Conseil fédéral peut obliger les fournisseurs de services de télécommunication dont les installations ou les services sont essentiels dans des situations extraordinaires à s’organiser en prévision de telles situations.
 
-###### Art. 93[^139] Indemnisation
+###### Art. 93[^140] Indemnisation
 
 <sup>1</sup> L’indemnisation des fournisseurs de services de télécommunication pour leurs prestations est réglée par contrat avec les organismes visés à l’art. 47, al. 1, LTC. À cet égard, il convient en principe de tenir compte des prix courants des prestations sollicitées.
 
@@ -1299,7 +1299,7 @@ Les fournisseurs de services de télécommunication peuvent être amenés à off
 
 ## Section 2 Restrictions des télécommunications
 
-###### Art. 94[^140] Mesures
+###### Art. 94[^141] Mesures
 
 <sup>1</sup> Pour autant que la technique choisie le permette, le DETEC peut ordonner, dans des situations extraordinaires, que les télécommunications civiles soient limitées aux organismes visés à l’art. 47, al. 1, LTC.
 
@@ -1307,13 +1307,13 @@ Les fournisseurs de services de télécommunication peuvent être amenés à off
 
 <sup>3</sup> Les fournisseurs de services de télécommunication peuvent limiter les télécommunications civiles en faveur des organismes visés à l’art. 47, al. 1, LTC pour 36 heures au maximum lorsqu’ils constatent une surcharge de leur réseau. Ils en informent l’OFCOM immédiatement.
 
-###### Art. 95[^141] Mesures préparatoires
+###### Art. 95[^142] Mesures préparatoires
 
 <sup>1</sup> La Commission fédérale de la télématique dans le domaine du sauvetage et de la sécurité prépare les mesures prévues à l’art. 94, al. 1 et 2, en collaboration avec les fournisseurs de services de télécommunication.
 
 <sup>2</sup> La Confédération prend en charge les frais des mesures préparatoires pour autant que les limitations prévues à l’art. 94 n’apportent pas d’avantages commerciaux aux fournisseurs.
 
-## Section 3[^142] Signalement de perturbations
+## Section 3[^143] Signalement de perturbations
 
 ###### Art. 96
 
@@ -1321,7 +1321,7 @@ Les fournisseurs de services de télécommunication peuvent être amenés à off
 
 <sup>2</sup> La Centrale nationale d’alarme informe l’OFCOM des perturbations qui lui sont signalées.
 
-## Section 4[^143] Manipulation non autorisée d’installations de télécommunication
+## Section 4[^144] Manipulation non autorisée d’installations de télécommunication
 
 ###### Art. 96a Mesures de sécurité
 
@@ -1344,7 +1344,7 @@ Les fournisseurs d’accès à Internet exploitent un service qui recueille les 
 
 L’OFCOM exécute les dispositions de la présente section en collaboration avec le Centre national pour la cybersécurité.
 
-## Section 5[^144] Sécurité des réseaux et des services des concessionnaires de radiocommunication mobile
+## Section 5[^145] Sécurité des réseaux et des services des concessionnaires de radiocommunication mobile
 
 ###### Art. 96d Application
 
@@ -1376,7 +1376,7 @@ Les art. 96*e* à 96*g* s’appliquent aux réseaux de radiocommunication mobile
 
 <sup>2</sup> Il assure la collecte et le traitement des données, ainsi que l’ensemble des travaux statistiques dans le cadre de l’al. 1.
 
-<sup>3</sup> Il collabore et coordonne ses travaux statistiques avec l’Office fédéral de la statistique en application de l’ordonnance du 30 juin 1993 concernant l’organisation de la statistique fédérale[^145].
+<sup>3</sup> Il collabore et coordonne ses travaux statistiques avec l’Office fédéral de la statistique en application de l’ordonnance du 30 juin 1993 concernant l’organisation de la statistique fédérale[^146].
 
 ###### Art. 98 Données collectées par l’OFCOM
 
@@ -1439,9 +1439,9 @@ Les personnes chargées des travaux statistiques sont tenues de garder le secret
 
 ###### Art. 104
 
-<sup>1</sup> Les fournisseurs de services de télécommunication internationaux ou les fournisseurs dont les services sont susceptibles de causer des brouillages préjudiciables ont le statut «d’exploitation reconnue» au sens de l’art. 19 de la Convention de l’Union internationale des télécommunications du 22 décembre 1992[^146] (Convention de l’UIT).
+<sup>1</sup> Les fournisseurs de services de télécommunication internationaux ou les fournisseurs dont les services sont susceptibles de causer des brouillages préjudiciables ont le statut «d’exploitation reconnue» au sens de l’art. 19 de la Convention de l’Union internationale des télécommunications du 22 décembre 1992[^147] (Convention de l’UIT).
 
-<sup>2</sup> Le Secrétaire général de l’Union internationale des télécommunications (UIT) peut reconnaître comme membres des Secteurs au sens de l’art. 19 de la Convention de l’UIT tout autre fournisseur de services de télécommunication ainsi que toute autre organisation ou institution ayant son siège ou son activité commerciale en Suisse, s’ils garantissent qu’ils satisfont aux exigences de l’UIT.[^147]
+<sup>2</sup> Le Secrétaire général de l’Union internationale des télécommunications (UIT) peut reconnaître comme membres des Secteurs au sens de l’art. 19 de la Convention de l’UIT tout autre fournisseur de services de télécommunication ainsi que toute autre organisation ou institution ayant son siège ou son activité commerciale en Suisse, s’ils garantissent qu’ils satisfont aux exigences de l’UIT.[^148]
 
 # Chapitre 13 Dispositions finales
 
@@ -1457,29 +1457,29 @@ Les personnes chargées des travaux statistiques sont tenues de garder le secret
 
 ###### Art. 106 Abrogation du droit en vigueur
 
-L’ordonnance du 31 octobre 2001 sur les services de télécommunication[^148] est abrogée.
+L’ordonnance du 31 octobre 2001 sur les services de télécommunication[^149] est abrogée.
 
-###### Art. 106a[^149] Abrogation d’un autre acte
+###### Art. 106a[^150] Abrogation d’un autre acte
 
-L’ordonnance du DETEC du 15 décembre 1997 sur les raccordements de télécommunication situés hors des zones habitées[^150] est abrogée.
+L’ordonnance du DETEC du 15 décembre 1997 sur les raccordements de télécommunication situés hors des zones habitées[^151] est abrogée.
 
 ###### Art. 107 Modification du droit en vigueur
 
-…[^151]
+…[^152]
 
 ## Section 3 Dispositions transitoires
 
-###### Art. 108[^152]
+###### Art. 108[^153]
 
-###### Art. 108a[^153] Disposition transitoire relative à la modification du 2 décembre 2016
+###### Art. 108a[^154] Disposition transitoire relative à la modification du 2 décembre 2016
 
 Jusqu’au 31 décembre 2021, le concessionnaire du service universel doit fournir à tout client qui le demande une interface analogique ou une interface RNIS (réseau numérique à intégration de services) au point de terminaison du réseau. Il ne peut pas facturer de frais pour cela.
 
-###### Art. 108b[^154] Disposition transitoire relative à la modification du 18 novembre 2020
+###### Art. 108b[^155] Disposition transitoire relative à la modification du 18 novembre 2020
 
 Les fournisseurs de services à valeur ajoutée qui n’ont ni leur siège ni un établissement en Suisse au moment de l’entrée en vigueur de la présente ordonnance doivent indiquer un siège ou un établissement en Suisse dans un délai de six mois.
 
-###### Art. 108c[^155] Dispositions transitoires sur la modification du 16 novembre 2022
+###### Art. 108c[^156] Dispositions transitoires sur la modification du 16 novembre 2022
 
 L’art. 96*a*, al. 2 et 3, doit être mis en oeuvre au plus tard le 1<sup>er</sup> janvier 2024.
 
@@ -1623,28 +1623,29 @@ L’art. 96*a*, al. 2 et 3, doit être mis en oeuvre au plus tard le 1<sup>er</s
 [^128]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^129]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^130]: Abrogés par le ch. I de l’O du 5 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 4161).
-[^131]: RS 235.1
-[^132]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^131]: Nouvelle teneur selon l’annexe 2 ch. II 87 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^132]: RS 235.1
 [^133]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^134]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^134]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^135]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^136]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6183).
-[^137]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^136]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^137]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6183).
 [^138]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^139]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^140]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^141]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^142]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 726).
-[^143]: Introduite par le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 726).
+[^142]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^143]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 726).
 [^144]: Introduite par le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 726).
-[^145]: RS 431.011
-[^146]: RS 0.784.02
-[^147]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^148]: [RO 2001 2759; 2002 158, 271; 2003 544, 4767; 2005 669, 3555; 2006 3939]
-[^149]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 13).
-[^150]: [RO 1998 483; 2006 4393; 2009 477; 2013 4077]
-[^151]: La mod. peut être consultée au RO 2007 945.
-[^152]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6183).
-[^153]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 13).
-[^154]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^155]: Introduit par le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 726).
+[^145]: Introduite par le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 726).
+[^146]: RS 431.011
+[^147]: RS 0.784.02
+[^148]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^149]: [RO 2001 2759; 2002 158, 271; 2003 544, 4767; 2005 669, 3555; 2006 3939]
+[^150]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 13).
+[^151]: [RO 1998 483; 2006 4393; 2009 477; 2013 4077]
+[^152]: La mod. peut être consultée au RO 2007 945.
+[^153]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6183).
+[^154]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 13).
+[^155]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^156]: Introduit par le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 726).
