@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 111.100"
 title: "Gemeindeordnung der Bürgergemeinde der Stadt Basel"
 lang: "de"
-version: "2019-12-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20111.100/versions/4860/show_as_json"
+version: "2023-09-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20111.100/versions/5981/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5028"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ BaB 111.100
 
 Gemeindeordnung der Bürgergemeinde der Stadt Basel[^1]
 
-Vom 22. Oktober 1985 (Stand 1. Dezember 2019)
+Vom 22. Oktober 1985 (Stand 1. September 2023)
 
 Der Weitere Bürgerrat der Stadt Basel erlässt
 
@@ -281,7 +281,7 @@ folgende Gemeindeordnung:
 
 - 1. Kommission Bürgerspital 7 Mitglieder;
 - 2. \* …
-- 3. Kommission Waisenhaus 5 Mitglieder.
+- 3. \* Kommission Waisenhaus 7 Mitglieder.
 
 ###### § 12f \* Zuständigkeiten
 
@@ -714,6 +714,7 @@ KB 23.11.1985
 | 28.03.2017 | 01.10.2017 | § 21k | aufgehoben | KB 19.08.2017 |
 | 28.03.2017 | 01.10.2017 | § 27 Abs. 1 | geändert | KB 19.08.2017 |
 | 18.06.2019 | 01.12.2019 | § 12a Abs. 2<sup>bis</sup> | eingefügt | KB 21.09.2019 |
+| 21.03.2023 | 01.09.2023 | § 12e Abs. 1, lit. 3. | geändert | KB 17.06.2023 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -776,6 +777,7 @@ KB 23.11.1985
 | § 12d | 02.11.2004 | 06.09.2005 | eingefügt | - |
 | § 12e | 02.11.2004 | 06.09.2005 | eingefügt | - |
 | § 12e Abs. 1, lit. 2. | 28.03.2017 | 01.10.2017 | aufgehoben | KB 19.08.2017 |
+| § 12e Abs. 1, lit. 3. | 21.03.2023 | 01.09.2023 | geändert | KB 17.06.2023 |
 | § 12f | 02.11.2004 | 06.09.2005 | eingefügt | - |
 | § 12g | 02.11.2004 | 06.09.2005 | eingefügt | - |
 | § 13 Abs. 3 | 05.11.1991 | 01.09.1993 | geändert | - |
