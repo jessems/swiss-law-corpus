@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/601"
 title: "Ordinanza del 4 settembre 2013 sulla circolazione delle specie di fauna e di flora protette (O-CITES)"
 short: "O-CITES"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/601/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2013-601-20230101-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/601/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2013-601-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla circolazione delle specie di fauna e di flora protette
 
 (O-CITES)
 
-del 4 settembre 2013 (Stato 1° gennaio 2023)
+del 4 settembre 2013 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -676,11 +676,11 @@ Le autorizzazioni alla riesportazioni concesse dall’USAV sono:
 
 L’USAV provvede affinché siano rispettate le disposizioni in materia di protezione dei dati. Emana un regolamento interno che definisce le misure organizzative e tecniche appropriate ai fini della protezione dei dati.
 
-###### Art. 54 Diritti delle persone interessate
+###### Art. 54[^58] Diritti delle persone interessate
 
-<sup>1</sup> I diritti delle persone i cui dati sono trattati nel sistema d’informazione, in particolare i diritti d’accesso, di rettifica e di cancellazione dei dati, sono retti dalla legge federale del 19 giugno 1992[^58] sulla protezione dei dati.
+<sup>1</sup> I diritti delle persone i cui dati sono trattati nel sistema d’informazione, in particolare i diritti d’accesso, di rettifica e di distruzione dei dati, sono retti dalla legge federale del 25 settembre 2020[^59] sulla protezione dei dati.
 
-<sup>2</sup> Se le persone interessate vogliono far valere i loro diritti, devono comprovare la loro identità e presentare una domanda scritta all’USAV.
+<sup>2</sup> Se la persona interessata intende far valere i suoi diritti, deve presentare una domanda all’USAV nella forma prevista dall’articolo 16 dell’ordinanza del 31 agosto 2022[^60] sulla protezione dei dati.
 
 ###### Art. 55 Rettifica di dati
 
@@ -688,17 +688,17 @@ La rettifica dei dati inesatti spetta a chi ha inserito i dati nel sistema d’i
 
 ###### Art. 56 Sicurezza informatica
 
-Le misure atte a garantire la sicurezza informatica sono rette dall’ordinanza del 9 dicembre 2011[^59] sull’informatica nell’Amministrazione federale.
+Le misure atte a garantire la sicurezza informatica sono rette dall’ordinanza del 9 dicembre 2011[^61] sull’informatica nell’Amministrazione federale.
 
 ###### Art. 57 Archiviazione e cancellazione dei dati
 
-<sup>1</sup> L’archiviazione dei dati avviene secondo le disposizioni della legge del 26 giugno 1998[^60] sull’archiviazione.
+<sup>1</sup> L’archiviazione dei dati avviene secondo le disposizioni della legge del 26 giugno 1998[^62] sull’archiviazione.
 
 <sup>2</sup> I dati relativi alle autorizzazioni rilasciate e agli esemplari confiscati non sono cancellati. I dati concernenti domande respinte e decisioni relative a misure amministrative sono cancellati dopo 30 anni
 
 # Capitolo 8: Disposizioni penali
 
-###### Art. 58[^61]
+###### Art. 58[^63]
 
 Infrazioni degli articoli 3 capoverso 1, 7*a* e 30 capoverso 2 sono punibili secondo l’articolo 26 capoverso 5 LF-CITES.
 
@@ -720,13 +720,13 @@ Allegato
 
 I
 
-L’ordinanza del 18 aprile 2007[^62] sulla conservazione delle specie è abrogata.
+L’ordinanza del 18 aprile 2007[^64] sulla conservazione delle specie è abrogata.
 
 II
 
 Le ordinanze qui appresso sono modificate come segue:
 
-…[^63]
+…[^65]
 
 [^1]: RS 453
 [^2]: RS 922.0
@@ -785,9 +785,11 @@ Le ordinanze qui appresso sono modificate come segue:
 [^55]: RS 916.472
 [^56]: RS 0.453
 [^57]: RS 0.453
-[^58]: RS 235.1
-[^59]: RS 172.010.58
-[^60]: RS 152.1
-[^61]: Nuovo testo giusta il n. I dell’O del 26 gen.2022, in vigore dal 1° mar. 2022 (RU 2022 129).
-[^62]: [RU 2007 2661, 2008 4619, 2011 553]
-[^63]: Le mod. possono essere consultate alla RU 2013 3111.
+[^58]: Nuovo testo giusta l’all. 2 n. II 57 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^59]: RS 235.1
+[^60]: RS 235.11
+[^61]: RS 172.010.58
+[^62]: RS 152.1
+[^63]: Nuovo testo giusta il n. I dell’O del 26 gen.2022, in vigore dal 1° mar. 2022 (RU 2022 129).
+[^64]: [RU 2007 2661, 2008 4619, 2011 553]
+[^65]: Le mod. possono essere consultate alla RU 2013 3111.
