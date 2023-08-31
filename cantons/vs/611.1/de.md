@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "611.1"
 title: "Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle"
 lang: "de"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/611.1/versions/2861/show_as_json"
+version: "2023-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/611.1/versions/3233/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19169"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Geschäftsführung und den Finanzhaushalt des Kantons und de
 
 (FHG)
 
-vom 24.06.1980 (Stand 01.01.2021)
+vom 24.06.1980 (Stand 01.09.2023)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -651,6 +651,19 @@ verordnet:
 - d) die Überprüfung von Buchhaltung und Beständen;
 - e) \* die Kontrolle über die Verwirklichung der Leistungsaufträge.
 
+###### Art. 45a \* Revision der Jahresrechnungen
+
+<sup>1</sup> Das Finanzinspektorat führt die Revision der Jahresrechnungen des Staates Wallis und des Fonds zur Finanzierung der Investitionen und der Geschäftsführung staatlicher Immobilien durch.
+
+<sup>2</sup> Die Revision der Jahresrechnungen beinhaltet die:
+
+- a) Prüfung hinsichtlich der Übereinstimmung der Jahresrechnungen mit den gesetzlichen Bestimmungen;
+- b) Planung und Durchführung der Kontrollen, um eine ausreichende Zusicherung zu erhalten, dass die Jahresabschlüsse frei von wesentlichen falschen Angaben sind.
+
+<sup>3</sup> Das Finanzinspektorat legt dem Staatsrat und den Präsidenten der Finanzkommision und der Geschäftsprüfungskommission des Grossen Rates einen ausführlichen Bericht mit den Feststellungen betreffend die Erstellung der Jahresrechnungen sowie die Durchführung und das Ergebnis der Revision vor.
+
+<sup>4</sup> Das Finanzinspektorat legt dem Grossen Rat, über die Finanzkommission, einen Kurzbericht vor, der eine Stellungnahme zu den Jahresrechnungen enthält.
+
 ###### Art. 46 Mitarbeit an Vorschriften, Begutachtung und Beratung
 
 <sup>1</sup> Dem Finanzinspektorat obliegt die Mitarbeit an Vorschriften über den Kontroll- und Revisionsdienst, das Buchhaltungswesen, den Zahlungsverkehr und die Führung von Inventaren.
@@ -998,6 +1011,7 @@ CSW RO/AGS 1980 f 9, 22 | d 11, 24
 | 13.11.2020 | 31.12.2020 | Art. 22d | eingefügt | RO/AGS 2021-022, 2021-023 |
 | 13.11.2020 | 31.12.2020 | Titel T3 | eingefügt | RO/AGS 2021-022, 2021-023 |
 | 13.11.2020 | 31.12.2020 | Art. T3-1 | eingefügt | RO/AGS 2021-022, 2021-023 |
+| 15.03.2023 | 01.09.2023 | Art. 45a | eingefügt | RO/AGS 2023-091 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1231,6 +1245,7 @@ CSW RO/AGS 1980 f 9, 22 | d 11, 24
 | Art. 44 Abs. 1 | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
 | Art. 44 Abs. 2 | 13.05.2004 | 01.12.2004 | geändert | BO/Abl. 30/2004, 49/2004 |
 | Art. 45 Abs. 1, e) | 15.12.2004 | 01.05.2005 | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| Art. 45a | 15.03.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-091 |
 | Art. 47 Abs. 2 | 13.11.2020 | 01.01.2021 | geändert | RO/AGS 2020-054 |
 | Art. 50 Abs. 1 | 13.05.2004 | 01.12.2004 | geändert | BO/Abl. 30/2004, 49/2004 |
 | Art. 51 Abs. 1 | 13.05.2004 | 01.12.2004 | geändert | BO/Abl. 30/2004, 49/2004 |
