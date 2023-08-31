@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/642"
 title: "Ordinance of 20 September 2013 on Human Research with the Exception of Clinical Trials (Human Research Ordinance, HRO)"
 short: "HRO"
 lang: "en"
-version: "2022-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20220526/en/xml/fedlex-data-admin-ch-eli-cc-2013-642-20220526-en-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2013-642-20230901-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Human Research with the Exception of Clinical Trials
 
 (Human Research Ordinance, HRO)
 
-of 20 September 2013 (Status as of 26 May 2022)
+of 20 September 2013 (Status as of 1 September 2023)
 
 The Swiss Federal Council,
 
@@ -349,7 +349,7 @@ Further use of biological material and health-related personal data is defined a
 
 <sup>1</sup> Biological material and health-related personal data are considered to be correctly coded in accordance with Article 32 paragraph 2 and Article 33 paragraph 2 HRA if, from the perspective of a person who lacks access to the key, they are to be characterised as anonymised.
 
-<sup>2</sup> The key must be stored separately from the material or data collection and in accordance with the principles of Article 5 paragraph 1, by a person to be designated in the application who is not involved in the research project.
+<sup>2</sup> The key must be stored separately from the biological material or personal data and in accordance with the principles of Article 5 paragraph 1, by a person to be designated in the application who is not involved in the research project.[^11]
 
 ###### Art. 27 Conditions for breaking the code
 
@@ -585,7 +585,7 @@ The Federal Department of Home Affairs may update the Annexes in accordance with
 
 <sup>2</sup> On request, the authority which authorised the research project before 1 January 2014 may assign the research project to Category A. In this case, the liability, coverage and notification requirements are governed by the new law.
 
-<sup>3</sup> The ethics committee shall make the decision specified in paragraph 2 according to the simplified procedure specified in Article 6 of the HRA Organisation Ordinance of 20 September 2013[^11].
+<sup>3</sup> The ethics committee shall make the decision specified in paragraph 2 according to the simplified procedure specified in Article 6 of the HRA Organisation Ordinance of 20 September 2013[^12].
 
 <sup>4</sup>
 
@@ -634,7 +634,7 @@ Annex 2
 ## 2 Additional application documents for research projects which include investigations involving radiation sources
 
 - 2.1 Details of all relevant radiological protection aspects, and in particular a calculation or estimate of the effective dose, organ doses and any tumour doses;
-- 2.2 the licences required under Article 28 of the Radiological Protection Act of 22 March 1991[^12].
+- 2.2 the licences required under Article 28 of the Radiological Protection Act of 22 March 1991[^13].
 
 ## 3 Additional application documents for research projects which include investigations involving radioactive sources and require an opinion from the FOPH in accordance with Article 19 paragraph 2
 
@@ -642,7 +642,7 @@ Annex 2
 - 3.2 for authorised radiopharmaceuticals: the prescribing information;
 - 3.3 for non-authorised radiopharmaceuticals: information on the manufacturing and quality control processes for the radiopharmaceutical, the names of the persons responsible for these processes and details of their professional qualifications;
 - 3.4 the names of the persons responsible for the use of the radiopharmaceutical in humans and details of their professional qualifications;
-- 3.5 information specified in the FOPH form for research projects involving radiopharmaceuticals or radiolabelled compounds[^13].
+- 3.5 information specified in the FOPH form for research projects involving radiopharmaceuticals or radiolabelled compounds[^14].
 
 ## 4 Application documents for research projects involving further use of biological material or health-related personal data
 
@@ -718,6 +718,7 @@ Annex 2
 [^8]: Term in accordance with Annex 11 No 5 of the Radiation Protection Ordinance of 26 Apr. 2017, in force since 1 Jan. 2018 (AS 2017 4261). This modification has been made throughout the text.
 [^9]: Amended by Annex 11 No 5 of the Radiation Protection Ordinance of 26 Apr. 2017, in force since 1 Jan. 2018 (AS 2017 4261).
 [^10]: SR 814.501
-[^11]: SR 810.308
-[^12]: SR 814.50
-[^13]: This form can be obtained [in French/German] from the Federal Office of Public Health, Radiological Protection Division, CH-3003 Bern; it can also be accessed online at: www.bag.admin.ch > Themen > Strahlung, Radioaktivität und Schall.
+[^11]: Amended by Annex 2 No II 95 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^12]: SR 810.308
+[^13]: SR 814.50
+[^14]: This form can be obtained [in French/German] from the Federal Office of Public Health, Radiological Protection Division, CH-3003 Bern; it can also be accessed online at: www.bag.admin.ch > Themen > Strahlung, Radioaktivität und Schall.

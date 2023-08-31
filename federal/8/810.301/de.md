@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/642"
 title: "Verordnung vom 20. September 2013 über die Humanforschung mit Ausnahme der klinischen Versuche (Humanforschungsverordnung, HFV)"
 short: "HFV"
 lang: "de"
-version: "2022-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20220526/de/xml/fedlex-data-admin-ch-eli-cc-2013-642-20220526-de-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2013-642-20230901-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Humanforschung mit Ausnahme <br>der klinischen Versuche
 
 (Humanforschungsverordnung, HFV)
 
-vom 20. September 2013 (Stand am 26. Mai 2022)
+vom 20. September 2013 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -345,7 +345,7 @@ Als Weiterverwendung biologischen Materials und gesundheitsbezogener Personendat
 
 <sup>1</sup> Biologisches Material und gesundheitsbezogene Personendaten gelten im Sinne der Artikel 32 Absatz 2 und 33 Absatz 2 HFG als korrekt verschlüsselt, wenn sie aus der Sicht einer Person, die keinen Zugang zum Schlüssel hat, als anonymisiert zu qualifizieren sind.
 
-<sup>2</sup> Der Schlüssel muss von einer im Gesuch zu bezeichnenden Person, die nicht am Forschungsprojekt beteiligt ist, getrennt von der Material- beziehungsweise Datensammlung und gemäss den Grundsätzen nach Artikel 5 Absatz 1 aufbewahrt werden.
+<sup>2</sup> Der Schlüssel muss von einer im Gesuch zu bezeichnenden Person, die nicht am Forschungsprojekt beteiligt ist, getrennt vom biologischen Material beziehungsweise den Personendaten und gemäss den Grundsätzen nach Artikel 5 Absatz 1 aufbewahrt werden.[^11]
 
 ###### Art. 27 Voraussetzungen für die Entschlüsselung
 
@@ -414,7 +414,7 @@ Die betroffene Person muss schriftlich oder mündlich aufgeklärt werden über:
 
 <sup>2</sup> Die Einwilligung ist schriftlich zu erteilen; die Ausnahmen richten sich sinngemäss nach Artikel 9.
 
-###### Art. 32 Information über die beabsichtigte Weiterverwendung<br>nichtgenetischer gesundheitsbezogener Personendaten<br>zu Forschungszwecken in verschlüsselter Form
+###### Art. 32 Information über die beabsichtigte Weiterverwendung <br>nichtgenetischer gesundheitsbezogener Personendaten<br>zu Forschungszwecken in verschlüsselter Form
 
 Die betroffene Person muss schriftlich oder mündlich informiert werden über:
 
@@ -581,7 +581,7 @@ Das Eidgenössische Departement des Innern kann die Anhänge entsprechend der in
 
 <sup>2</sup> Auf Gesuch hin kann die Behörde, die das Forschungsprojekt vor dem 1. Januar 2014 bewilligt hat, das Forschungsprojekt in die Kategorie A einteilen. Diesfalls richten sich die Haftungs-, Sicherstellungs- und Meldepflichten nach neuem Recht.
 
-<sup>3</sup> Die Ethikkommission trifft den Entscheid nach Absatz 2 im vereinfachten Verfahren nach Artikel 6 der Organisationsverordnung HFG vom 20. September 2013[^11].
+<sup>3</sup> Die Ethikkommission trifft den Entscheid nach Absatz 2 im vereinfachten Verfahren nach Artikel 6 der Organisationsverordnung HFG vom 20. September 2013[^12].
 
 <sup>4</sup>
 
@@ -630,7 +630,7 @@ Anhang 2
 ## 2 Zusätzliche Gesuchsunterlagen für Forschungsprojekte, welche Untersuchungen mit Strahlungsquellen umfassen
 
 - 2.1 Angaben zu wesentlichen Strahlenschutzaspekten, insbesondere eine Berechnung beziehungsweise Abschätzung der effektiven Strahlendosis, der Organdosen und allfälliger Tumordosen;
-- 2.2 die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 1991[^12].
+- 2.2 die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 1991[^13].
 
 ## 3 Zusätzliche Gesuchsunterlagen für Forschungsprojekte, welche Untersuchungen mit radioaktiven Quellen umfassen und eine Stellungnahme des BAG nach Artikel 19 Absatz 2 erfordern
 
@@ -638,7 +638,7 @@ Anhang 2
 - 3.2 bei zugelassenen Radiopharmazeutika: die Fachinformation;
 - 3.3 bei nicht zugelassenen Radiopharmazeutika: Angaben zum Herstellungsverfahren und zur Qualitätskontrolle des Radiopharmazeutikums sowie die Namen der hierfür verantwortlichen Personen sowie Angaben zu deren fachlicher Qualifikation;
 - 3.4 die Namen der für die Anwendung des Radiopharmazeutikums am Menschen verantwortlichen Personen sowie Angaben zu deren fachlicher Qualifikation;
-- 3.5 Angaben gemäss Formular des BAG für Forschungsprojekte mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen[^13].
+- 3.5 Angaben gemäss Formular des BAG für Forschungsprojekte mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen[^14].
 
 ## 4 Gesuchsunterlagen für Forschungsprojekte, bei denen biologisches Material oder gesundheitsbezogene Personendaten weiterverwendet werden
 
@@ -714,6 +714,7 @@ Anhang 2
 [^8]: Ausdruck gemäss Anhang 11 Ziff. 5 der Strahlenschutzverordnung vom 26. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4261). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^9]: Fassung gemäss Anhang 11 Ziff. 5 der Strahlenschutzverordnung vom 26. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4261).
 [^10]: SR 814.501
-[^11]: SR 810.308
-[^12]: SR 814.50
-[^13]: Dieses Formular kann beim Bundesamt für Gesundheit, Abteilung Strahlenschutz, 3003 Bern, bezogen oder unter der Internetadresse www.bag.admin.ch > Gesund leben > Umwelt & Gesundheit > Strahlung, Radioaktivität & Schall abgerufen werden.
+[^11]: Fassung gemäss Anhang 2 Ziff. II 95 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^12]: SR 810.308
+[^13]: SR 814.50
+[^14]: Dieses Formular kann beim Bundesamt für Gesundheit, Abteilung Strahlenschutz, 3003 Bern, bezogen oder unter der Internetadresse www.bag.admin.ch > Gesund leben > Umwelt & Gesundheit > Strahlung, Radioaktivität & Schall abgerufen werden.
