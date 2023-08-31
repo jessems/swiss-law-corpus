@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "113.11"
 title: "Verordnung über das Einwohnerregister"
 lang: "de"
-version: "2013-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/113.11/versions/1646/show_as_json"
+version: "2023-09-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/113.11/versions/1824/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12857"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Verordnung<br>über das Einwohnerregister
 
 (Einwohnerregisterverordnung, ERV)
 
-vom 04.12.2008 (Stand 01.01.2013)
+vom 04.12.2008 (Stand 01.09.2023)
 
 Der Kantonsrat des Kantons Obwalden,
 
 in Ausführung des Registerharmonisierungsgesetzes (RHG) vom 23. Juni 2006[^1], von Artikel 4 Absatz 1 und Artikel 12 Absatz 2 des Ausweisgesetzes (AwG) vom 22. Juni 2001[^2], Artikel 59 Absatz 4 des Bundesgesetzes über die Ausländerinnen und Ausländer (AuG) vom 16. Dezember 2005[^3] sowie von Artikel 5 Absatz 1 und Artikel 14 des kantonalen Registerharmonisierungsgesetzes (kRHG) vom 4. Dezember 2008[^4],
 
-gestützt auf Artikel 17 Absatz 2 und Artikel 44 sowie 72 Ziffer 2 und 3 der Kantonsverfassung vom 19. Mai 1968[^5],
+gestützt auf Artikel 17 Absatz 2 und Artikel 44 sowie 72 Ziffer 2 und 3 der Kantonsverfassung (KV) vom 19. Mai 1968[^5], \*
 
 beschliesst:
 
@@ -41,15 +41,19 @@ beschliesst:
 
 <sup>2</sup> Werden Daten ausschliesslich für schützenswerte ideelle Zwecke verwendet und nicht an Dritte weitergegeben, so können sie nach bestimmten Gesichtspunkten geordnet bekannt gegeben werden.
 
+<sup>2a</sup> Den Einrichtungen des öffentlichen Rechts gemäss Art. 107 KV[^6] sind die notwendigen Grundangaben zur Führung ihrer Bürgerregister bekannt zu geben. \*
+
 <sup>3</sup> Im Übrigen gilt das Datenschutzgesetz.
 
 # 2. Organisation und Aufgaben
 
-###### Art. 3 Kanton a. Regierungsrat
+###### Art. 3 Kanton a. Aufsicht \*
 
 <sup>1</sup> Der Regierungsrat ist Aufsichtsbehörde.
 
 <sup>2</sup> Er kann nach Anhören der Einwohnergemeinden in Ausführungsbestimmungen ergänzende Vorschriften über die Organisation, die Aufgaben, das Verfahren und die Gebühren erlassen.
+
+<sup>3</sup> Das Amt für Justiz ist befugt, die Personendaten, einschliesslich besonders schützenswerter Daten, die es benötigt, um die Aufsicht über die Einwohnerregister für den Regierungsrat wahrzunehmen, zu bearbeiten oder bearbeiten zu lassen. Zur Erfüllung der Aufsichtstätigkeit kann es auf die betreffenden Register, Informationssysteme und Datenbanken zugreifen. \*
 
 ###### Art. 4 b. Kantonales Erfassungszentrum für biometrische Ausweise
 
@@ -57,7 +61,7 @@ beschliesst:
 
 <sup>2</sup> Sie nimmt die Anträge der gesuchstellenden Person über Internet, telefonisch oder durch persönliche Vorsprache entgegen und betreibt das kantonale Erfassungszentrum für biometrische Ausweise.
 
-<sup>3</sup> Die Kantonspolizei ist zuständig für die Entgegennahme der Verlustmeldung von biometrischen Ausweisen und zugriffsberechtigte kantonale Stelle auf das Informationssystem nach Art. 12 des Ausweisgesetzes[^6].
+<sup>3</sup> Die Kantonspolizei ist zuständig für die Entgegennahme der Verlustmeldung von biometrischen Ausweisen und zugriffsberechtigte kantonale Stelle auf das Informationssystem nach Art. 12 des Ausweisgesetzes[^7].
 
 ###### Art. 5 Einwohnergemeinde
 
@@ -83,7 +87,7 @@ beschliesst:
 
 ###### Art. 6 Biometrische Ausweise
 
-<sup>1</sup> Biometrische Pässe, Identitätskarten und Reisedokumente für ausländische Personen werden mit den Merkmalen gemäss Ausweisgesetz[^7] bzw. Bundesgesetz über die Ausländerinnen und Ausländer[^8] vom Kanton ausgestellt.
+<sup>1</sup> Biometrische Pässe, Identitätskarten und Reisedokumente für ausländische Personen werden mit den Merkmalen gemäss Ausweisgesetz[^8] bzw. Bundesgesetz über die Ausländerinnen und Ausländer[^9] vom Kanton ausgestellt.
 
 <sup>2</sup> Der Regierungsrat kann die Ausstellung provisorischer Pässe durch Verwaltungsvereinbarung einem andern Kanton übertragen. In diesen Fällen kommt das Verfahrensrecht des beauftragten Kantons zur Anwendung.
 
@@ -105,7 +109,7 @@ beschliesst:
 
 ###### Art. 10 Ausländerausweise
 
-<sup>1</sup> Die Ausländerausweise werden von der Abteilung Migration ausgestellt, wenn das Meldeverfahren bei den Einwohnerregisterstellen abgeschlossen ist und eine Bescheinigung über die Erfüllung der Versicherungspflicht[^9] vorliegt.
+<sup>1</sup> Die Ausländerausweise werden von der Abteilung Migration ausgestellt, wenn das Meldeverfahren bei den Einwohnerregisterstellen abgeschlossen ist und eine Bescheinigung über die Erfüllung der Versicherungspflicht[^10] vorliegt.
 
 # 4. Meldeverfahren
 
@@ -141,7 +145,7 @@ beschliesst:
 
 ###### Art. 15 Meldepflicht bei Kollektivhaushalten
 
-<sup>1</sup> Leiterinnen und Leiter von Kollektivhaushalten gemäss Art. 2 Bst. a RHV[^10] haben der Einwohnergemeinde Bewohnerinnen und Bewohner sowie die vom Bund vorgeschriebenen Merkmale per Stichtag 31. Dezember unentgeltlich zu melden. Die Meldung hat bis zum 15. Januar des Folgejahres zu erfolgen.
+<sup>1</sup> Leiterinnen und Leiter von Kollektivhaushalten gemäss Art. 2 Bst. a RHV[^11] haben der Einwohnergemeinde Bewohnerinnen und Bewohner sowie die vom Bund vorgeschriebenen Merkmale per Stichtag 31. Dezember unentgeltlich zu melden. Die Meldung hat bis zum 15. Januar des Folgejahres zu erfolgen.
 
 <sup>2</sup> Die Einwohnerregisterstelle hat die Daten gemäss Vorlage des Bundes bis zum 31. Januar des Folgejahres an den Bund zu liefern.
 
@@ -222,23 +226,23 @@ beschliesst:
 
 <sup>2</sup> Die nach bisherigem Recht ausgestellten Ausweise und Bescheinigungen bleiben gültig.
 
-<sup>3</sup> Identitätskarten ohne Datenchip können gemäss Bundesbeschluss zur Weiterentwicklung des Schengen-Besitzstands vom 13. Juni 2008[^11] bis 28. Februar 2012 nach bisherigem Recht in der Wohngemeinde beantragt werden.
+<sup>3</sup> Identitätskarten ohne Datenchip können gemäss Bundesbeschluss zur Weiterentwicklung des Schengen-Besitzstands vom 13. Juni 2008[^12] bis 28. Februar 2012 nach bisherigem Recht in der Wohngemeinde beantragt werden.
 
 ###### Art. 25 Änderung bisherigen Rechts
 
-<sup>1</sup> ...[^12]
+<sup>1</sup> ...[^13]
 
 ###### Art. 26 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a. die Einwohnerkontrollverordnung vom 22. November 1996[^13];
-- b. die Ausführungsbestimmungen über das Ausstellen der Ausweise für Schweizer Staatsangehörige vom 5. November 2002[^14];
-- c. die Ausführungsbestimmungen über das Zentrale Ausländerregister vom 6. Dezember 1982[^15].
+- a. die Einwohnerkontrollverordnung vom 22. November 1996[^14];
+- b. die Ausführungsbestimmungen über das Ausstellen der Ausweise für Schweizer Staatsangehörige vom 5. November 2002[^15];
+- c. die Ausführungsbestimmungen über das Zentrale Ausländerregister vom 6. Dezember 1982[^16].
 
 ###### Art. 27 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^16]
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^17]
 
 **Informationen zum Erlass**
 
@@ -246,7 +250,8 @@ Ursprüngliche Fundstelle: OGS 2008, 110
 
 geändert durch
 
-- Anhang zum Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 29 und 43)
+- Anhang zum Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 29 und 43),
+- Nachtrag zum Gesetz über den Datenschutz vom 30. Juni 2023 (OGS 2023, 21), Botschaft und Vorlage des Regierungsrats vom 27. März 2023, Kantonsratssitzungen vom 25. Mai und 30. Juni 2023 (22.23.01), in Kraft seit 1. September 2023 (OGS 2023, 26)
 
 OGS 2008, 110
 
@@ -256,12 +261,20 @@ OGS 2008, 110
 |---|---|---|---|---|
 | 04.12.2008 | 15.01.2009 | Erlass | Erstfassung | OGS 2008, 110 |
 | 03.05.2012 | 01.01.2013 | Art. 17 Abs. 2, b. | geändert | OGS 2012, 29 |
+| 30.06.2023 | 01.09.2023 | Ingress | geändert | OGS 2023, 21 |
+| 30.06.2023 | 01.09.2023 | Art. 2 Abs. 2a | eingefügt | OGS 2023, 21 |
+| 30.06.2023 | 01.09.2023 | Art. 3 | Titel geändert | OGS 2023, 21 |
+| 30.06.2023 | 01.09.2023 | Art. 3 Abs. 3 | eingefügt | OGS 2023, 21 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.12.2008 | 15.01.2009 | Erstfassung | OGS 2008, 110 |
+| Ingress | 30.06.2023 | 01.09.2023 | geändert | OGS 2023, 21 |
+| Art. 2 Abs. 2a | 30.06.2023 | 01.09.2023 | eingefügt | OGS 2023, 21 |
+| Art. 3 | 30.06.2023 | 01.09.2023 | Titel geändert | OGS 2023, 21 |
+| Art. 3 Abs. 3 | 30.06.2023 | 01.09.2023 | eingefügt | OGS 2023, 21 |
 | Art. 17 Abs. 2, b. | 03.05.2012 | 01.01.2013 | geändert | OGS 2012, 29 |
 
 [^1]: SR 431.02
@@ -269,14 +282,15 @@ OGS 2008, 110
 [^3]: SR 142.20
 [^4]: GDB 131.4
 [^5]: GDB 101.0
-[^6]: SR 143.1
+[^6]: GDB 101.0
 [^7]: SR 143.1
-[^8]: SR 142.20
-[^9]: Art. 3 ff KVG (SR 832.10)
-[^10]: SR 431.021
-[^11]: AS 2008, 5629
-[^12]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 2008, 110 konsultiert werden
-[^13]: OGS 1997, 36
-[^14]: OGS 2002, 61
-[^15]: OGS 1983, 72
-[^16]: Vom Regierungsrat auf 15. Januar 2009 in Kraft gesetzt (OGS 2009, 2)
+[^8]: SR 143.1
+[^9]: SR 142.20
+[^10]: Art. 3 ff KVG (SR 832.10)
+[^11]: SR 431.021
+[^12]: AS 2008, 5629
+[^13]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 2008, 110 konsultiert werden
+[^14]: OGS 1997, 36
+[^15]: OGS 2002, 61
+[^16]: OGS 1983, 72
+[^17]: Vom Regierungsrat auf 15. Januar 2009 in Kraft gesetzt (OGS 2009, 2)
