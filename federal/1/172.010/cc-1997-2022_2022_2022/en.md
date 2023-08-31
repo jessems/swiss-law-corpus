@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Government and Administration Organisation Act of 21 March 1997 (GAOA)"
 short: "GAOA"
 lang: "en"
-version: "2019-12-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20191202/en/xml/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20191202-en-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20230901/en/xml/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20230901-en-xml-4.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Government and Administration Organisation Act
 
 (GAOA)
 
-of 21 March 1997 (Status as of 2 December 2019)
+of 21 March 1997 (Status as of 1 September 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -702,40 +702,52 @@ Every four years, when an extra-parliamentary commission is elected, the necessi
 
 <sup>2</sup> The amount of remuneration is made public.
 
-## Chapter 4[^66] Data Processing
+## Chapter 4[^66] Processing Personal Data and Legal Entities’ data[^67]
 
-### Section 1 Documenting Correspondence and Items of Business[^67]
+### Section 1[^68] Records and Process Management Systems
 
-###### Art. 57h[^68]
+###### Art. 57h Operating records and process management systems
+
+<sup>1</sup> The Federal Administration’s units and the Parliamentary Services shall operate electronic records and process management systems for their business processes and to manage documents, including correspondence.
+
+<sup>2</sup> Insofar as required within the business processes, they may grant federal authorities and bodies outside the Federal Administration access to their own records and process management systems.
+
+###### Art. 57h<sup>bis</sup> Processing personal data and legal entities’ data
 
 <sup>1</sup>
 
-Under the Federal Act of 19 June 1992[^69] on Data Protection, any federal authority may run an information and documentation system to register, administer, index and monitor its correspondence and business. This system may contain data and personality profiles particularly worthy of protection, depending on the correspondence and type of business. The federal authority concerned may only save personal data if they serve to:
+Personal data, including sensitive personal data in terms of the Data Protection Act of 25 September 2020[^69] (FADP), and legal entities’ data, including sensitive data in terms of Article 57*r* paragraph 2 of this Act, may be processed in records and process management systems, provided they serve:
 
-- a. process items of business;
-- b. organise operational processes;
-- c. determine whether it is processing the data of a particular person;
-- d. facilitate access to documentation.
+- a. to process items of business;
+- b. to organise operational processes;
+- c. to determine whether data on a specific person are being processed;
+- d. to facilitate access to documentation.
 
-<sup>2</sup> Only the employees of the federal body concerned have access to the personal data, and only in as far as they need it in order to carry out their tasks.
+<sup>2</sup> Other federal authorities and bodies outside the Federal Administration may be granted access to personal data, including sensitive personal data in terms of the FADP, and to legal entities’ data, including sensitive legal entities’ data in terms of Article 57*r* paragraph 2 of this Act, provided disclosure is permitted by law.
 
-<sup>3</sup> The Federal Council issues implementing provisions on the organisation and operation of this information and documentation system and on the protection of the personal data recorded in it.
+<sup>3</sup> Records and process management systems may contain sensitive personal data in terms of the FADP and sensitive legal entities’ data in terms of Article 57*r* paragraph 2 of this Act, provided the data results from the correspondence or from the nature of the business or the document.
 
-### Section 2[^70] Processing Personal Data when Using Electronic Infrastructure
+<sup>4</sup> Access to sensitive personal data in terms of the FADP and to sensitive legal entities’ data in terms of Article 57*r* paragraph 2 of this Act may only be granted to persons who require access in order to fulfil their task.
 
-###### Art. 57i Relationship to other federal law
+###### Art. 57h<sup>ter</sup> Implementing provisions
 
-The regulations in this section do not apply if another federal act regulates the processing of personal data linked to the use of electronic infrastructure.
+The Federal Council shall issue implementing provisions, in particular on the organisation and operation of the records and process management systems and on the protection of personal data and legal entities’ data.
 
-###### Art. 57j Principles
+### Section 2[^70] Processing Personal Data and Legal Entities’ Data when Using Electronic Infrastructure[^71]
 
-<sup>1</sup> Under the Federal Act of 19 June 1992[^71] on Data Protection, federal bodies may not record and evaluate personal data linked to the use of their electronic infrastructure or any electronic infrastructure operated by them unless this is necessary for any of the purposes set out in Articles 57*l–*57*o*.
+###### Art. 57i[^72] Relationship to other federal law
 
-<sup>2</sup> Data processing as described in this section may also relate to personal data and personality profiles which are particularly worthy of protection.
+The regulations in this section do not apply if another federal act regulates the processing of personal data and legal entities’ data linked to the use of electronic infrastructure.
+
+###### Art. 57j[^73] Principles
+
+<sup>1</sup> Under the FADP[^74], federal bodies may not record and evaluate personal data and legal entities’ data linked to the use of their electronic infrastructure or to any electronic infrastructure operated by them unless this is necessary for one or more of the purposes set out in Articles 57*l–*57*o* of this Act.
+
+<sup>2</sup> Data processing as described in this Section may also involve personal data in terms of the FADP and sensitive legal entities’ data in terms of Article 57*r* paragraph 2 of this Act.
 
 ###### Art. 57k Electronic infrastructure
 
-Electronic infrastructure includes all stationary or mobile installations and devices capable of recording personal data; it includes in particular:
+Electronic infrastructure includes all stationary or mobile installations and devices capable of recording personal data and legal entities’ data; it includes in particular:[^75]
 
 - a. data processing systems, network components and software;
 - b. data storage units;
@@ -745,9 +757,9 @@ Electronic infrastructure includes all stationary or mobile installations and de
 - f. access and video surveillance systems;
 - g. geopositioning systems.
 
-###### Art. 57l Recording personal data
+###### Art. 57l Recording personal data and legal entities’ data[^76]
 
-The federal bodies may record personal data associated with the use of electronic infrastructure for the following purposes:
+The federal bodies may record personal data and legal entities’ data associated with the use of electronic infrastructure for the following purposes:[^77]
 
 - a. all data, including of the content of electronic correspondence: for back-up purposes;
 - b.
@@ -756,6 +768,7 @@ The federal bodies may record personal data associated with the use of electroni
   - 2. to ensure that electronic infrastructure is maintained on a technical level,
   - 3. to verify compliance with licensing regulations,
   - 4. to trace access to data collections,
+  - 4.[^78] to trace access to the electronic infrastructure,
   - 5. to record any costs arising from the use of electronic infrastructure;
 - c. data on staff working hours: to manage working hours;
 - d. data on persons entering, leaving and remaining on federal premises: for security purposes.
@@ -809,6 +822,53 @@ The Federal Council regulates in particular:
 
 <sup>3</sup> Unless otherwise determined by an Ordinance issued by the Federal Assembly, these implementing provisions where appropriate apply to data relating to members of the Federal Assembly and the staff of the Parliamentary Services.
 
+### Section 3[^79] Processing Legal Entities’ Data
+
+###### Art. 57r Processing legal entities’ data
+
+<sup>1</sup> Federal bodies may process legal entities’ data, including sensitive data, provided this is required to fulfil their tasks as defined in a formal act of parliament.
+
+<sup>2</sup>
+
+Sensitive legal entities’ data are:
+
+- a. data relating to administrative and criminal prosecutions and sanctions;
+- b. data on professional, business and manufacturing secrets.
+
+###### Art. 57s Disclosing legal entities’ data
+
+<sup>1</sup> Federal bodies may disclose legal entities’ data if this is permitted by law.
+
+<sup>2</sup> They may only disclose sensitive legal entities’ data if a formal act of parliament so provides.
+
+<sup>3</sup>
+
+They may disclose legal entities’ data in an individual case in derogation from paragraphs 1 and 2 if any one of the following requirements is met:
+
+- a. The disclosure of data is essential for the federal body or for the recipient in order to fulfil a statutory task.
+- b. The legal entity concerned has consented to disclosure.
+- c. The recipient credibly demonstrates that the legal entity concerned refuses consent or objects to disclosure in order to prevent the recipient from enforcing legal claims or from safeguarding other legitimate interests; the legal entity concerned shall be given the opportunity to state its position in advance, unless this is impossible or requires disproportionate effort.
+
+<sup>4</sup>
+
+They may also disclose legal entities’ data when providing the public with official information or in accordance with the Freedom of Information Act of 17 December 2004[^80], provided:
+
+- a. the data are connected with the fulfilment of public tasks; and
+- b. there is an overriding public interest in disclosure.
+
+<sup>5</sup> They may make legal entities’ data generally accessible using automated information and communications services if the publication of such data is permitted by law or if they disclose the data on the basis of paragraph 4. If there is no longer a public interest in making the data generally accessible, the data concerned shall be deleted from the automated information and communications service.
+
+<sup>6</sup>
+
+The federal bodies shall refuse to permit, or shall restrict or impose conditions on disclosure if:
+
+- a. essential public interests or the clearly legitimate interests of the legal entity concerned so require; or
+- b. statutory confidentiality duties or specific regulations on the protection of legal entities’ data so require.
+
+###### Art. 57t Rights of the legal entities
+
+The applicable procedural law regulates the rights of the legal entities concerned.
+
 # Title 5 Individual and Final Provisions
 
 ## Chapter 1 Legal Status
@@ -827,9 +887,9 @@ Members of the Federal Council and the Federal Chancellor are free to choose the
 
 <sup>2</sup> They may not hold a position as director, manager or member of an administration, supervisory body or auditing body of organisations that pursue an economic activity.
 
-<sup>3</sup> The members of the Federal Council and the Federal Chancellor may not exercise an official function for a foreign state or accept a title or decoration from a foreign authority.[^72]
+<sup>3</sup> The members of the Federal Council and the Federal Chancellor may not exercise an official function for a foreign state or accept a title or decoration from a foreign authority.[^81]
 
-###### Art. 61[^73] Personal incompatibility
+###### Art. 61[^82] Personal incompatibility
 
 <sup>1</sup>
 
@@ -841,11 +901,11 @@ The following may not be members of the Federal Council at the same time:
 
 <sup>2</sup> This provision applies by analogy to the degree of relationship between the Federal Chancellor and members of the Federal Council.
 
-###### Art. 61a[^74]
+###### Art. 61a[^83]
 
-## Chapter 2 Approval of Cantonal Enactments[^75]
+## Chapter 2 Approval of Cantonal Enactments[^84]
 
-###### Art. 61b[^76]
+###### Art. 61b[^85]
 
 <sup>1</sup> Where required by a federal act, the cantons submit their acts and ordinances to the Confederation for approval; approval is a condition of validity.
 
@@ -853,9 +913,9 @@ The following may not be members of the Federal Council at the same time:
 
 <sup>3</sup> The Federal Council shall decide in disputed cases. It may also give approval with reservation.
 
-## Chapter 3 Information on Agreements between the Cantons or between a Canton and an Institution Abroad[^77]
+## Chapter 3 Information on Agreements between the Cantons or between a Canton and an Institution Abroad[^86]
 
-###### Art. 61c[^78] Duty to provide information
+###### Art. 61c[^87] Duty to provide information
 
 <sup>1</sup> The cantons shall inform the Confederation of any agreements concluded among themselves or with institutions abroad. They shall inform the Confederation of any agreements with an institution abroad before they are concluded. The Confederation and the cantons shall seek amicable solutions.
 
@@ -866,7 +926,7 @@ Agreements are exempted from the duty to provide information if they:
 - a. serve to implement agreements about which the Confederation is informed;
 - b. principally concern the authorities or regulate administrative issues.
 
-###### Art. 62<sup>[^79]</sup> Procedure
+###### Art. 62<sup>[^88]</sup> Procedure
 
 <sup>1</sup> The Confederation shall inform the public in the Official Federal Gazette about agreements that are brought to its knowledge.
 
@@ -876,7 +936,7 @@ Agreements are exempted from the duty to provide information if they:
 
 <sup>4</sup> If no solution is reached, the Federal Council and third-party cantons may raise a formal objection with the Federal Assembly within six months following publication of the information in terms of paragraph 1.
 
-## Chapter 4[^80] Concentrated Decision-Making Process
+## Chapter 4[^89] Concentrated Decision-Making Process
 
 ###### Art. 62a Hearing
 
@@ -904,7 +964,7 @@ Agreements are exempted from the duty to provide information if they:
 
 <sup>2</sup> If any of these deadlines cannot be met, the principal authority informs the applicant when the decision is likely to be made, with reasons given.
 
-## Chapter 5[^81] Tax Exemption and Protection of Federal Property
+## Chapter 5[^90] Tax Exemption and Protection of Federal Property
 
 ###### Art. 62d Tax exemption
 
@@ -916,21 +976,21 @@ The Confederation as well as its institutions, businesses and non-autonomous fou
 
 <sup>2</sup> Cantonal and communal regulations on insurance obligations do not apply to the Confederation.
 
-## Chapter 6[^82] Domiciliary Rights
+## Chapter 6[^91] Domiciliary Rights
 
 ###### Art. 62f
 
 The Confederation exercises domiciliary rights in its buildings.
 
-## Chapter 7[^83] Final Provisions
+## Chapter 7[^92] Final Provisions
 
 ###### Art. 63 Repeal of the Administration Organisation Act
 
-The Federal Act of 19 September 1978[^84] on the Organisation and Management of the Federal Council and the Federal Administration is repealed.
+The Federal Act of 19 September 1978[^93] on the Organisation and Management of the Federal Council and the Federal Administration is repealed.
 
-###### Art. 64[^85]
+###### Art. 64[^94]
 
-###### Art. 65[^86]
+###### Art. 65[^95]
 
 ###### Art. 66 Referendum and commencement
 
@@ -938,13 +998,13 @@ The Federal Act of 19 September 1978[^84] on the Organisation and Management of 
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 October 1997[^87]
+Commencement date: 1 October 1997[^96]
 
 Annex
 
 # Amendments to other Federal Acts
 
-...[^88]
+...[^97]
 
 [^1]: SR 101
 [^2]: Amended by No I of the FA of 1 Oct. 2010 (Data Protection in the Use of Electronic Infrastructure), in force since 1 April 2012 (AS 2012 941; BBl 2009 8513).
@@ -1012,25 +1072,34 @@ Annex
 [^64]: Inserted by No I of the FA of 20 March 2008 (Revision of Extra-Parliamentary Commissions), in force since 1 Jan. 2009 (AS 2008 5941; BBl 2007 6641).
 [^65]: In force since 1 Jan. 2010 (AS 2009 6135).
 [^66]: Originally Chapter 3. Inserted by No I of the FA of 24 March 2000 on the Creation and Amendment of Statutory Principles for the Processing of Personal Data, in force since 1 Sept. 2000 (AS 2000 1891; BBl 1999 9005).
-[^67]: Inserted by No I of the FA of 1 Oct. 2010 (Data Protection in the Use of Electronic Infrastructure), in force since 1 April 2012 (AS 2012 941; BBl 2009 8513).
-[^68]: Originally Art. 57a.
+[^67]: Amended by Annex 1 No II 13 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^68]: Inserted by No I of the FA of 1 Oct. 2010 (Data Protection in the Use of Electronic Infrastructure) (AS 2012 941; BBl 2009 8513). Amended by Annex 1 No II 13 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^69]: SR 235.1
 [^70]: Inserted by No I of the FA of 1 Oct. 2010 (Data Protection in the Use of Electronic Infrastructure), in force since 1 April 2012 (AS 2012 941; BBl 2009 8513).
-[^71]: SR 235.1
-[^72]: Inserted by No I 2 of the FA of 23 June 2000 on Titles and Decorations of Foreign Authorities, in force since 1 Feb. 2001 (AS 2001 114; BBl 1999 7922).
-[^73]: Amended by Annex No 4 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^74]: Inserted by Annex No II 3 of the Parliament Act of 13 Dec. 2002 (AS 2003 3543; BBl 2001 3467 5428). Repealed by Annex No 2 of the FA of 17 June 2011 (Applications to repeal immunity), with effect from 5 Dec. 2011 (AS 2011 4627; BBl 2010 7345 7385).
-[^75]: Originally before Art. 62. Amended by No I of the FA of 7 Oct. 2005, in force since 1 June 2006 (AS 2006 1265; BBl 2004 7103).
-[^76]: Originally Art. 62, thereafter Art. 61a. Amended by No I of the FA of 7 Oct. 2005, in force since 1 June 2006 (AS 2006 1265; BBl 2004 7103).
-[^77]: Inserted by No I of the FA of 7 Oct. 2005, in force since 1 June 2006 (AS 2006 1265; BBl 2004 7103).
-[^78]: Inserted by No I of the FA of 7 Oct. 2005, in force since 1 June 2006 (AS 2006 1265; BBl 2004 7103).
-[^79]: Inserted by No I of the FA of 8 Oct. 1999 (AS 2000 289; BBl 1999 7922). Amended by No I of the FA of 7 Oct. 2005, in force since 1 June 2006 (AS 2006 1265; BBl 2004 7103).
-[^80]: Originally Chapter 2bis. Inserted by No I 1 of the FA of 18 June 1999 on the Coordination and Simplification of the Decision-Making Process, in force since 1 Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^81]: Originally Chapter 2ter. Inserted by Annex No II 3 of the Parliament Act of 13 Dec. 2002, in force since 1 Dec. 2003 (AS 2003 3543; BBl 2001 3467 5428).
-[^82]: Originally Chapter 2quater. Inserted by Annex No II 3 of the Parliament Act of 13 Dec. 2002, in force since 1 Dec. 2003 (AS 2003 3543; BBl 2001 3467 5428).
-[^83]: Originally Chapter 3.
-[^84]: [AS 1979 114, 1983 170931 Art. 59 No 2, 1985 699, 1987 226 No II 2 808, 1989 2116, 1990 3 Art. 1 1530 No II 1 1587 Art. 1, 1991 362 No I, 1992 2 Art. 1 288 Annex No 2 510 581 Annex No 2, 1993 1770, 1995 978 4093 Annex No 2 4362 Art. 1 5050 Annex No 1, 1996 546 Annex No 1 1486 1498 Annex No 1]
-[^85]: Repealed by No I of the FA of 22 March 2002 on the Revision of Organisational Provisions of Federal Legislation, with effect from 1 Feb. 2003 (AS 2003 187; BBl 2001 3845).
-[^86]: Repealed by Art. 65 No 2 of the Financial Budget Act of 7 Oct. 2005, with effect from 1 May 2006 (AS 2006 1275; BBl 2005 5).
-[^87]: FCD 3 Sept. 1997.
-[^88]: The amendments may be consulted under AS 1997 2022.
+[^71]: Amended by Annex 1 No II 13 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^72]: Amended by Annex 1 No II 13 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^73]: Amended by Annex 1 No II 13 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^74]: SR 235.1
+[^75]: Amended by Annex 1 No II 13 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^76]: Amended by Annex 1 No II 13 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^77]: Amended by Annex 1 No II 13 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^78]: Amended by Annex 1 No II 13 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^79]: Inserted by Annex 1 No II 13 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^80]: SR 152.3
+[^81]: Inserted by No I 2 of the FA of 23 June 2000 on Titles and Decorations of Foreign Authorities, in force since 1 Feb. 2001 (AS 2001 114; BBl 1999 7922).
+[^82]: Amended by Annex No 4 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^83]: Inserted by Annex No II 3 of the Parliament Act of 13 Dec. 2002 (AS 2003 3543; BBl 2001 3467 5428). Repealed by Annex No 2 of the FA of 17 June 2011 (Applications to repeal immunity), with effect from 5 Dec. 2011 (AS 2011 4627; BBl 2010 7345 7385).
+[^84]: Originally before Art. 62. Amended by No I of the FA of 7 Oct. 2005, in force since 1 June 2006 (AS 2006 1265; BBl 2004 7103).
+[^85]: Originally Art. 62, thereafter Art. 61a. Amended by No I of the FA of 7 Oct. 2005, in force since 1 June 2006 (AS 2006 1265; BBl 2004 7103).
+[^86]: Inserted by No I of the FA of 7 Oct. 2005, in force since 1 June 2006 (AS 2006 1265; BBl 2004 7103).
+[^87]: Inserted by No I of the FA of 7 Oct. 2005, in force since 1 June 2006 (AS 2006 1265; BBl 2004 7103).
+[^88]: Inserted by No I of the FA of 8 Oct. 1999 (AS 2000 289; BBl 1999 7922). Amended by No I of the FA of 7 Oct. 2005, in force since 1 June 2006 (AS 2006 1265; BBl 2004 7103).
+[^89]: Originally Chapter 2bis. Inserted by No I 1 of the FA of 18 June 1999 on the Coordination and Simplification of the Decision-Making Process, in force since 1 Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^90]: Originally Chapter 2ter. Inserted by Annex No II 3 of the Parliament Act of 13 Dec. 2002, in force since 1 Dec. 2003 (AS 2003 3543; BBl 2001 3467 5428).
+[^91]: Originally Chapter 2quater. Inserted by Annex No II 3 of the Parliament Act of 13 Dec. 2002, in force since 1 Dec. 2003 (AS 2003 3543; BBl 2001 3467 5428).
+[^92]: Originally Chapter 3.
+[^93]: [AS 1979 114; 1983 170,931 Art. 59 No 2;, 1985 699; 1987 226 No II 2, 808; 1989 2116; 1990 3 Art. 1, 1530 No II 1, 1587 Art. 1; 1991 362 No I; 1992 2 Art. 1, 288 Annex No 2, 510, 581 Annex No 2; 1993 1770; 1995 978, 4093 Annex No 2, 4362 Art. 1, 5050 Annex No 1; 1996 546 Annex No 1, 1486, 1498 Annex No 1]
+[^94]: Repealed by No I of the FA of 22 March 2002 on the Revision of Organisational Provisions of Federal Legislation, with effect from 1 Feb. 2003 (AS 2003 187; BBl 2001 3845).
+[^95]: Repealed by Art. 65 No 2 of the Financial Budget Act of 7 Oct. 2005, with effect from 1 May 2006 (AS 2006 1275; BBl 2005 5).
+[^96]: FCD 3 Sept. 1997.
+[^97]: The amendments may be consulted under AS 1997 2022.
