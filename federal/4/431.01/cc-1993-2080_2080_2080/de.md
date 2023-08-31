@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080"
 title: "Bundesstatistikgesetz vom 9. Oktober 1992 (BStatG)"
 short: "BStatG"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1993-2080_2080_2080-20230701-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1993-2080_2080_2080-20230901-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesstatistikgesetz
 
 (BStatG)
 
-vom 9. Oktober 1992 (Stand am 1. Juli 2023)
+vom 9. Oktober 1992 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -95,7 +95,7 @@ Sie dient:
 
 Er kann die Anordnungsbefugnis an ein Departement, eine Gruppe oder ein Amt delegieren:
 
-- a. für Erhebungen, bei denen keine Personendaten erhoben werden;
+- a.[^10] für Erhebungen, bei denen keine Personendaten oder Daten juristischer Personen erhoben werden;
 - b. für Erhebungen ohne Auskunftspflicht über einen kleinen Kreis von Unternehmen und Betrieben des privaten und des öffentlichen Rechts;
 - c. für einmalige Erhebungen bei einem kleinen Kreis von Personen.
 
@@ -105,7 +105,7 @@ Er kann die Anordnungsbefugnis an ein Departement, eine Gruppe oder ein Amt dele
 
 Andere dem Gesetz nach Artikel 2 Absatz 2 oder 3 unterstellte Organisationen sind befugt zur selbständigen Anordnung von:
 
-- a. Erhebungen, bei denen keine Personendaten erhoben werden;
+- a.[^11] Erhebungen, bei denen keine Personendaten oder Daten juristischer Personen erhoben werden;
 - b. Erhebungen ohne Auskunftspflicht bei natürlichen und juristischen Personen des privaten und öffentlichen Rechts, mit denen die Organisation zur Erfüllung ihrer übrigen Aufgaben zusammenarbeitet;
 - c. Erhebungen mit Auskunftspflicht, wenn ein anderes Gesetz dies vorsieht.
 
@@ -113,21 +113,21 @@ Andere dem Gesetz nach Artikel 2 Absatz 2 oder 3 unterstellte Organisationen sin
 
 ###### Art. 6 Pflichten der Befragten
 
-<sup>1</sup> Direkterhebungen sind für natürliche Personen in Privathaushalten freiwillig. Vorbehalten ist die Auskunftspflicht nach Artikel 10 des Volkszählungsgesetzes vom 22. Juni 2007[^10].[^11]
+<sup>1</sup> Direkterhebungen sind für natürliche Personen in Privathaushalten freiwillig. Vorbehalten ist die Auskunftspflicht nach Artikel 10 des Volkszählungsgesetzes vom 22. Juni 2007[^12].[^13]
 
-<sup>1bis</sup> Indirekterhebungen sind für natürliche und juristische Personen sowie für Einrichtungen mit öffentlich-rechtlichen Aufgaben obligatorisch.[^12]
+<sup>1bis</sup> Indirekterhebungen sind für natürliche und juristische Personen sowie für Einrichtungen mit öffentlich-rechtlichen Aufgaben obligatorisch.[^14]
 
 <sup>2</sup> Die Erhebung erfolgt in der Form, welche den Verpflichteten möglichst geringe administrative Umtriebe auferlegt.
 
 <sup>3</sup> Wer für eine Erhebung freiwillig Auskunft gibt, muss diese wahrheitsgetreu und nach bestem Wissen erteilen. Für freiwillige Auskünfte, die für die Befragten mit aussergewöhnlich grossem Aufwand verbunden sind, kann der Bundesrat eine Entschädigung vorsehen.
 
-<sup>4</sup> Wenn es die Vollständigkeit, Repräsentativität, Vergleichbarkeit oder Aktualität einer Statistik unbedingt erfordert, kann der Bundesrat unter Vorbehalt von Absatz 1 bei der Anordnung einer Erhebung natürliche und juristische Personen des privaten und öffentlichen Rechts und deren Vertreter zur Auskunft verpflichten. Die verpflichteten Personen müssen die Auskünfte wahrheitsgetreu, fristgemäss, unentgeltlich und in der vorgeschriebenen Form erteilen.[^13]
+<sup>4</sup> Wenn es die Vollständigkeit, Repräsentativität, Vergleichbarkeit oder Aktualität einer Statistik unbedingt erfordert, kann der Bundesrat unter Vorbehalt von Absatz 1 bei der Anordnung einer Erhebung natürliche und juristische Personen des privaten und öffentlichen Rechts und deren Vertreter zur Auskunft verpflichten. Die verpflichteten Personen müssen die Auskünfte wahrheitsgetreu, fristgemäss, unentgeltlich und in der vorgeschriebenen Form erteilen.[^15]
 
 ###### Art. 7 Mitwirkung der Kantone und Gemeinden
 
 <sup>1</sup> Der Bundesrat legt bei der Anordnung einer Erhebung fest, in welchem Ausmass die Kantone und Gemeinden bei der Durchführung mitwirken.
 
-<sup>2</sup> Er kann dabei die Übernahme von Daten aus ihren Datensammlungen anordnen, sofern die Rechtsgrundlage der Datensammlung die Verwendung für statistische Zwecke nicht ausdrücklich ausschliesst. Unterliegen diese Daten einer gesetzlich verankerten Geheimhaltungspflicht, dürfen sie gemäss Artikel 19 des vorliegenden Gesetzes sowie Artikel 22[^14] des Datenschutzgesetzes vom 19. Juni 1992[^15] nicht weitergegeben werden.
+<sup>2</sup> Er kann dabei die Übernahme von Daten aus ihren Datenbanken anordnen, sofern die Rechtsgrundlage der Datenbank die Verwendung für statistische Zwecke nicht ausdrücklich ausschliesst. Unterliegen diese Daten einer gesetzlich verankerten Geheimhaltungspflicht, so dürfen sie gemäss Artikel 19 des vorliegenden Gesetzes sowie Artikel 39 des Datenschutzgesetzes vom 25. September 2020[^16] nicht weitergegeben werden.[^17]
 
 <sup>3</sup> Kantone und Gemeinden tragen je die aus ihrer Mitwirkung entstehenden Kosten. Das kantonale Recht kann die Kostenverteilung zwischen Kantonen und Gemeinden anders regeln.
 
@@ -160,17 +160,17 @@ Das Mehrjahresprogramm gibt Auskunft über:
 
 <sup>3</sup> Das Bundesamt führt in enger Zusammenarbeit mit den Kantonen ein Betriebs- und Unternehmungsregister (BUR) als Hilfsinstrument für die Durchführung von Erhebungen bei Unternehmen und Betrieben. Der Bundesrat kann vorsehen, dass bestimmte Angaben auch für personenbezogene Zwecke im öffentlichen Interesse verwendet werden.
 
-<sup>3bis</sup> Das Bundesamt führt in enger Zusammenarbeit mit den Kantonen ein eidgenössisches Gebäude- und Wohnungsregister (GWR). Zugriff auf das Register für Zwecke der Statistik, Forschung und Planung sowie zur Erfüllung gesetzlicher Aufgaben haben der Bund sowie jeder Kanton und jede Gemeinde auf diejenigen Daten, die sein beziehungsweise ihr Gebiet betreffen. Der Bundesrat regelt die Führung des Registers und erlässt nähere Bestimmungen über den Datenschutz. Soweit es sich um keine personenbezogenen Angaben handelt, kann der Bundesrat die Daten des Registers öffentlich zugänglich machen.[^16]
+<sup>3bis</sup> Das Bundesamt führt in enger Zusammenarbeit mit den Kantonen ein eidgenössisches Gebäude- und Wohnungsregister (GWR). Zugriff auf das Register für Zwecke der Statistik, Forschung und Planung sowie zur Erfüllung gesetzlicher Aufgaben haben der Bund sowie jeder Kanton und jede Gemeinde auf diejenigen Daten, die sein beziehungsweise ihr Gebiet betreffen. Der Bundesrat regelt die Führung des Registers und erlässt nähere Bestimmungen über den Datenschutz. Soweit es sich um keine personenbezogenen Angaben handelt, kann der Bundesrat die Daten des Registers öffentlich zugänglich machen.[^18]
 
-<sup>3ter</sup> Das Bundesamt führt in enger Zusammenarbeit mit den Hochschulen ein Schweizerisches Register der Studierenden als Hilfsmittel für die Erstellung von Statistiken. Die Kantone und die Hochschulen dürfen Angaben aus diesem Register für Überprüfungen verwenden, die der Wahrnehmung ihrer finanzwirtschaftlichen, verwaltungstechnischen und rechtlichen Interessen nach Massgabe der Interkantonalen Universitätsvereinbarung vom 20. Februar 1997[^17] dienen. Der Bundesrat bestimmt die für diesen Zweck bekannt zu gebenden Merkmale und die Modalitäten der Weitergabe.[^18]
+<sup>3ter</sup> Das Bundesamt führt in enger Zusammenarbeit mit den Hochschulen ein Schweizerisches Register der Studierenden als Hilfsmittel für die Erstellung von Statistiken. Die Kantone und die Hochschulen dürfen Angaben aus diesem Register für Überprüfungen verwenden, die der Wahrnehmung ihrer finanzwirtschaftlichen, verwaltungstechnischen und rechtlichen Interessen nach Massgabe der Interkantonalen Universitätsvereinbarung vom 20. Februar 1997[^19] dienen. Der Bundesrat bestimmt die für diesen Zweck bekannt zu gebenden Merkmale und die Modalitäten der Weitergabe.[^20]
 
-<sup>3quater</sup> Das Bundesamt führt ein Stichprobenregister als Hilfsinstrument für Erhebungen bei Haushalten und Personen. Die Anbieterinnen von öffentlichen Telefondiensten sind verpflichtet, die dafür notwendigen Kundendaten dem Bundesamt zu liefern, soweit diese vorhanden sind. Sie können für ihren Aufwand teilweise oder ganz entschädigt werden. Die zur Mitwirkung an Erhebungen beigezogenen Stellen dürfen die Daten nicht für eigene Zwecke gebrauchen. Die Daten des Stichprobenregisters dürfen nur für Erhebungen gemäss diesem Gesetz verwendet werden.[^19]
+<sup>3quater</sup> Das Bundesamt führt ein Stichprobenregister als Hilfsinstrument für Erhebungen bei Haushalten und Personen. Die Anbieterinnen von öffentlichen Telefondiensten sind verpflichtet, die dafür notwendigen Kundendaten dem Bundesamt zu liefern, soweit diese vorhanden sind. Sie können für ihren Aufwand teilweise oder ganz entschädigt werden. Die zur Mitwirkung an Erhebungen beigezogenen Stellen dürfen die Daten nicht für eigene Zwecke gebrauchen. Die Daten des Stichprobenregisters dürfen nur für Erhebungen gemäss diesem Gesetz verwendet werden.[^21]
 
-<sup>3quinquies</sup> Der Bundesrat regelt die Einzelheiten.[^20]
+<sup>3quinquies</sup> Der Bundesrat regelt die Einzelheiten.[^22]
 
-<sup>4</sup> Die Verwaltungseinheiten sowie, nach Massgabe ihrer Unterstellung nach Artikel 2 Absatz 3, die übrigen Organisationen liefern dem Bundesamt zur Erfüllung seiner Aufgaben die Ergebnisse und Grundlagen ihrer Statistiktätigkeit und, falls erforderlich, Daten aus ihren Datensammlungen und Erhebungen.
+<sup>4</sup> Die Verwaltungseinheiten sowie, nach Massgabe ihrer Unterstellung nach Artikel 2 Absatz 3, die übrigen Organe liefern dem Bundesamt zur Erfüllung seiner Aufgaben die Ergebnisse und Grundlagen ihrer Statistiktätigkeit und, falls erforderlich, die Daten aus ihren Datenbanken und Erhebungen.[^23]
 
-<sup>5</sup> Geheimhaltungspflichten und Sperrungen können in der Regel einer Bekanntgabe an das Bundesamt nur entgegengehalten werden, wenn ein Bundesgesetz die Weitergabe oder Verwendung der Daten für statistische Zwecke ausdrücklich ausschliesst. Das Bundesamt darf diese Daten gemäss Artikel 19 des vorliegenden Gesetzes sowie Artikel 22[^21] Datenschutzgesetzes vom 19. Juni 1992[^22] nicht weitergeben.
+<sup>5</sup> Geheimhaltungspflichten und Sperrungen können in der Regel einer Bekanntgabe an das Bundesamt nur entgegengehalten werden, wenn ein Bundesgesetz die Weitergabe oder Verwendung der Daten für statistische Zwecke ausdrücklich ausschliesst. Das Bundesamt darf diese Daten gemäss Artikel 19 des vorliegenden Gesetzes sowie Artikel 39 des Datenschutzgesetzes vom 25. September 2020[^24] nicht weitergeben.[^25]
 
 ###### Art. 11 Übrige Statistikproduzenten des Bundes
 
@@ -186,7 +186,7 @@ Das Mehrjahresprogramm gibt Auskunft über:
 
 <sup>1</sup> Bei der Ausgestaltung der Erhebungen, Gesamtdarstellungen sowie der übrigen Datenquellen der Bundesstatistik ist das Bundesamt zu konsultieren.
 
-<sup>2</sup> Das Bundesamt wirkt auf eine Koordination mit den kantonalen Statistiken hin, insbesondere um die Erhebungsprogramme aufeinander abzustimmen und Register oder andere Datensammlungen im Hinblick auf die statistische Bearbeitung zu harmonisieren.
+<sup>2</sup> Das Bundesamt wirkt auf eine Koordination mit den kantonalen Statistiken hin, insbesondere um die Erhebungsprogramme aufeinander abzustimmen und Register oder andere Datenbanken im Hinblick auf die statistische Bearbeitung zu harmonisieren.[^26]
 
 <sup>3</sup> Es arbeitet zudem mit den Kantonen, den Hochschulen und den Forschungsorganen in statistikbezogenen Forschungs- und Ausbildungsfragen zusammen.
 
@@ -200,29 +200,29 @@ Das Mehrjahresprogramm gibt Auskunft über:
 
 ###### Art. 14 Datenschutz und Amtsgeheimnis
 
-<sup>1</sup> Die zu statistischen Zwecken erhobenen oder weitergegebenen Daten dürfen nicht zu anderen Zwecken verwendet werden, ausser wenn ein Bundesgesetz eine andere Verwendung ausdrücklich anordnet oder der Betroffene einer solchen schriftlich zustimmt.
+<sup>1</sup> Die zu statistischen Zwecken erhobenen oder weitergegebenen Daten dürfen nicht zu anderen Zwecken verwendet werden, ausser wenn ein Bundesgesetz eine andere Verwendung ausdrücklich anordnet oder die betroffene natürliche oder juristische Person einer solchen schriftlich zustimmt.[^27]
 
 <sup>2</sup> Die mit statistischen Arbeiten betrauten Personen müssen alle Daten über einzelne natürliche und juristische Personen geheim halten, die sie bei ihrer Arbeit wahrgenommen haben. Diese Pflicht gilt insbesondere auch für die Personen, die in den Kantonen, Gemeinden und bei übrigen Stellen zur Mitwirkung an Erhebungen beigezogen werden oder die Daten nach Artikel 19 erhalten.
 
-###### Art. 14a[^23] Datenverknüpfungen
+###### Art. 14a[^28] Datenverknüpfungen
 
-<sup>1</sup> Zur Erfüllung seiner statistischen Aufgaben kann das Bundesamt Daten miteinander verknüpfen, wenn diese anonymisiert werden. Werden besonders schützenswerte Daten verknüpft oder ergeben sich aus der Verknüpfung Persönlichkeitsprofile, so sind die verknüpften Daten nach Abschluss der statistischen Auswertungsarbeiten zu löschen. Der Bundesrat regelt die Einzelheiten.
+<sup>1</sup> Zur Erfüllung seiner statistischen Aufgaben kann das Bundesamt Daten miteinander verknüpfen, wenn diese anonymisiert werden. Werden besonders schützenswerte Personendaten oder besonders schützenswerte Daten juristischer Personen verknüpft oder ergeben sich aus der Verknüpfung die wesentlichen Merkmale einer natürlichen oder juristischen Person, so sind die verknüpften Daten nach Abschluss der statistischen Auswertungsarbeiten zu löschen.[^29] Der Bundesrat regelt die Einzelheiten.
 
 <sup>2</sup> Statistikstellen der Kantone und Gemeinden dürfen zur Erfüllung ihrer statistischen Aufgaben Daten des Bundesamtes nur mit dessen schriftlicher Zustimmung und unter Berücksichtigung seiner Auflagen mit weiteren Daten verknüpfen.
 
 ###### Art. 15 Datensicherheit und Datenaufbewahrung
 
-<sup>1</sup> Alle Stellen, die Personendaten für die oder aus der Bundesstatistik bearbeiten, müssen diese durch die erforderlichen organisatorischen und technischen Massnahmen gegen unbefugtes Bearbeiten schützen.
+<sup>1</sup> Alle Stellen, die Personendaten oder Daten juristischer Personen für die oder aus der Bundesstatistik bearbeiten, müssen diese durch die erforderlichen organisatorischen und technischen Massnahmen gegen unbefugtes Bearbeiten schützen.[^30]
 
 <sup>2</sup> Die Erhebungsstellen dürfen die zur Vorbereitung, Durchführung und Koordination von Erhebungen erstellten Namens- und Adresslisten nur solange aufbewahren, als diese für die genannten Zwecke bearbeitet werden müssen. Vorbehalten bleiben die Bestimmungen über das Betriebs- und Unternehmensregister.
 
 <sup>3</sup> Erhebungsmaterial, das neben den erfragten Angaben Namen oder persönliche Identifikationsnummern der Betroffenen enthält, darf nur von den zuständigen Erhebungsstellen bearbeitet werden. Es ist zu vernichten, sobald die Bearbeitung abgeschlossen ist.
 
-<sup>4</sup> Daten können bei der zuständigen Statistikstelle des Bundes, beim Bundesamt oder, mit dessen schriftlicher Zustimmung und unter Berücksichtigung seiner Auflagen, bei der kantonalen Statistikstelle aufbewahrt und archiviert werden, sofern sie keine Namen oder persönlichen Identifikationsnummern der Betroffenen enthalten.[^24]
+<sup>4</sup> Daten können bei der zuständigen Statistikstelle des Bundes, beim Bundesamt oder, mit dessen schriftlicher Zustimmung und unter Berücksichtigung seiner Auflagen, bei der kantonalen Statistikstelle aufbewahrt und archiviert werden, sofern sie keine Namen oder persönlichen Identifikationsnummern der Betroffenen enthalten.[^31]
 
 ###### Art. 16 Anwendung anderer Datenschutzbestimmungen
 
-<sup>1</sup> Für den Datenschutz bei allen statistischen Arbeiten gelten neben den Bestimmungen dieses Gesetzes die Bestimmungen des Datenschutzgesetzes vom 19. Juni 1992[^25] über die Bearbeitung für Forschung, Planung und Statistik.
+<sup>1</sup> Für den Datenschutz bei allen statistischen Arbeiten gelten die Bestimmungen dieses Gesetzes. Für Personendaten gelten ausserdem die Bestimmungen des Datenschutzgesetzes vom 25. September 2020[^32] über die Bearbeitung für Forschung, Planung und Statistik.[^33]
 
 <sup>2</sup> Der Bundesrat erlässt für die Erhebung der Daten sowie für die Bearbeitung durch Bundesorgane die ergänzenden Bestimmungen über den Datenschutz und die Datensicherheit.
 
@@ -250,7 +250,7 @@ Das Mehrjahresprogramm gibt Auskunft über:
 
 <sup>2</sup>
 
-Die Statistikproduzenten des Bundes dürfen Personendaten für nicht personenbezogene Zwecke, insbesondere für Forschung, Planung und Statistik, Forschungs- und Statistikstellen des Bundes sowie Dritten bekannt geben, wenn:
+Die Statistikproduzenten des Bundes dürfen Personendaten und Daten juristischer Personen für nicht personenbezogene Zwecke, insbesondere für Forschung, Planung und Statistik, Forschungs- und Statistikstellen des Bundes sowie Dritten bekannt geben, wenn:[^34]
 
 - a. die Daten anonymisiert werden, sobald es der Zweck des Bearbeitens erlaubt;
 - b. der Empfänger die Daten nur mit Zustimmung des Statistikproduzenten weitergibt;
@@ -275,7 +275,7 @@ Der Bundesrat regelt die Gebühren für die Veröffentlichungen, Dienstleistunge
 
 Wer bei einer aufgrund dieses Gesetzes angeordneten Erhebung vorsätzlich falsche Angaben macht oder trotz Mahnung der Auskunftspflicht nicht oder nicht richtig nachkommt, wird mit Busse bestraft.
 
-###### Art. 23[^26] Verletzung von Datenschutz und Amtsgeheimnis
+###### Art. 23[^35] Verletzung von Datenschutz und Amtsgeheimnis
 
 <sup>1</sup> Wer vorsätzlich die Bestimmungen von Artikel 14 verletzt, indem er geheim zu haltende Daten weitergibt oder zu anderen als statistischen Zwecken verwendet, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
@@ -285,9 +285,9 @@ Wer bei einer aufgrund dieses Gesetzes angeordneten Erhebung vorsätzlich falsch
 
 <sup>1</sup> Die Kantone verfolgen und beurteilen Verletzungen der Auskunftspflicht, wenn kantonale Organe eine Erhebung durchführen, und Verletzungen des Statistikgeheimnisses durch kantonale Organe.
 
-<sup>2</sup> Das zuständige Departement verfolgt und beurteilt die übrigen Widerhandlungen nach den Verfahrensvorschriften des Bundesgesetzes vom 22. März 1974[^27] über das Verwaltungsstrafrechts.
+<sup>2</sup> Das zuständige Departement verfolgt und beurteilt die übrigen Widerhandlungen nach den Verfahrensvorschriften des Bundesgesetzes vom 22. März 1974[^36] über das Verwaltungsstrafrechts.
 
-<sup>3</sup> Es gelten im Übrigen die allgemeinen Bestimmungen des Strafgesetzbuches[^28] und die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974 über das Verwaltungsstrafrechts.
+<sup>3</sup> Es gelten im Übrigen die allgemeinen Bestimmungen des Strafgesetzbuches[^37] und die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974 über das Verwaltungsstrafrechts.
 
 # 7. Abschnitt: Schlussbestimmungen
 
@@ -297,7 +297,7 @@ Wer bei einer aufgrund dieses Gesetzes angeordneten Erhebung vorsätzlich falsch
 
 <sup>2</sup> Er kann in eigener Zuständigkeit Abkommen über die internationale Zusammenarbeit abschliessen.
 
-###### Art. 26[^29]
+###### Art. 26[^38]
 
 ###### Art. 27 Referendum und Inkrafttreten
 
@@ -305,39 +305,39 @@ Wer bei einer aufgrund dieses Gesetzes angeordneten Erhebung vorsätzlich falsch
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. August 1993[^30]
+Datum des Inkrafttretens: 1. August 1993[^39]
 
 Anhang
 
 # Aufhebung und Änderung von anderen Erlassen
 
-## 1. Bundesgesetz vom 23. Juli 1870[^31] betreffend die amtlichen statistischen Aufnahmen in der Schweiz
+## 1. Bundesgesetz vom 23. Juli 1870[^40] betreffend die amtlichen statistischen Aufnahmen in der Schweiz
 
 Aufgehoben
 
-## 2. Bundesbeschluss vom 17. September 1875[^32] betreffend die statistische <br>Zusammenstellung der in der Schweiz vorkommenden Geburten, Sterbefälle, Trauungen, Scheidungen und Nichtigerklärung von Ehen
+## 2. Bundesbeschluss vom 17. September 1875[^41] betreffend die statistische <br>Zusammenstellung der in der Schweiz vorkommenden Geburten, Sterbefälle, Trauungen, Scheidungen und Nichtigerklärung von Ehen
 
 Aufgehoben
 
-## 3. Bundesgesetz vom 27. Juni 1973[^33] über schulstatistische Erhebungen
+## 3. Bundesgesetz vom 27. Juni 1973[^42] über schulstatistische Erhebungen
 
 Aufgehoben
 
-## 4. Bundesbeschluss vom 30. November 1964[^34] über die periodische <br>Durchführung von Strassenverkehrszählungen
+## 4. Bundesbeschluss vom 30. November 1964[^43] über die periodische <br>Durchführung von Strassenverkehrszählungen
 
 Aufgehoben
 
-## 5. Beschluss der Bundesversammlung vom 14. Juni 1954[^35] über die periodische Durchführung von Betriebszählungen
+## 5. Beschluss der Bundesversammlung vom 14. Juni 1954[^44] über die periodische Durchführung von Betriebszählungen
 
 Aufgehoben
 
-## 6. Beschluss der Bundesversammlung vom 12. April 1933[^36] <br>über die Einführung einer eidgenössischen Fremdenverkehrsstatistik
+## 6. Beschluss der Bundesversammlung vom 12. April 1933[^45] <br>über die Einführung einer eidgenössischen Fremdenverkehrsstatistik
 
 Aufgehoben
 
 ## 7. –14.
 
-…[^37]
+…[^46]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. I 6 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
@@ -348,31 +348,40 @@ Aufgehoben
 [^7]: Fassung gemäss Anhang Ziff. 1 des Behindertengleichstellungsgesetzes vom 13. Dez. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 4487; BBl 2001 1715).
 [^8]: Eingefügt durch Anhang Ziff. II 5 des Hochschulförderungs- und -koordinationsgesetzes vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
 [^9]: Eingefügt gemäss Art. 17 Ziff. 2 des Volkszählungsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6743; BBl 2007 53).
-[^10]: SR 431.112
-[^11]: Fassung gemäss Ziff. I des BG vom 23. Dez. 2011 (Teilnahme an statistischen Erhebungen des Bundes), in Kraft seit 15. Juli 2012 (AS 2012 3131; BBl 2011 3967 4429).
-[^12]: Eingefügt durch Ziff. I des BG vom 23. Dez. 2011 (Teilnahme an statistischen Erhebungen des Bundes), in Kraft seit 15. Juli 2012 (AS 2012 3131; BBl 2011 3967 4429).
-[^13]: Eingefügt durch Ziff. I des BG vom 23. Dez. 2011 (Teilnahme an statistischen Erhebungen des Bundes), in Kraft seit 15. Juli 2012 (AS 2012 3131; BBl 2011 3967 4429).
-[^14]: Berichtigt von der Redaktionskommission der BVers (Art. 33 GVG – AS 1974 1051).
-[^15]: SR 235.1
-[^16]: Eingefügt durch Art. 10 des BG vom 26. Juni 1998 über die eidgenössische Volkszählung (AS 1999 917; BBl 1997 III 1225). Fassung gemäss Art. 24 Ziff. 1 des Zweitwohnungsgesetzes vom 20. März 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5657; BBl 2014 2287).
-[^17]: AS 1999 1503
-[^18]: Eingefügt durch Art. 25 des Universitätsförderungsgesetz vom 8. Okt. 1999, in Kraft seit 1. April 2000 gültig bis 31. Dez. 2007 (AS 2000 948; BBl 1999 297).
-[^19]: Eingefügt durch Anhang Ziff. 2 des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^20]: Eingefügt durch Anhang Ziff. 2 des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^21]: Berichtigt von der Redaktionskommission der BVers (Art. 33 GVG – AS 1974 1051).
-[^22]: SR 235.1
-[^23]: Eingefügt durch Anhang Ziff. 4 des Registerharmonisierungsgesetzes vom 23. Juni 2006, in Kraft seit 1. Nov. 2006 (AS 2006 4165; BBl 2006 427).
-[^24]: Fassung gemäss Anhang Ziff. 4 des Registerharmonisierungsgesetzes vom 23. Juni 2006, in Kraft seit 1. Nov. 2006 (AS 2006 4165; BBl 2006 427).
-[^25]: SR 235.1
-[^26]: Fassung gemäss Ziff. I 6 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
-[^27]: SR 313.0
-[^28]: SR 311.0
-[^29]: Aufgehoben durch Ziff. II 20 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^30]: BRB vom 30. Juni 1993
-[^31]: [BS 4 282]
-[^32]: [BS 4 285; AS 1985 660 Ziff. I 11]
-[^33]: [AS 1975 1029]
-[^34]: [AS 1970 1005]
-[^35]: [AS 1954 652; 1974 1857 Anhang Ziff. 26]
-[^36]: [BS 4 286; AS 1974 1857 Anhang Ziff. 27]
-[^37]: Die Änderungen können unter AS 1993 2080 konsultiert werden.
+[^10]: Fassung gemäss Anhang 1 Ziff. II 35 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^11]: Fassung gemäss Anhang 1 Ziff. II 35 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^12]: SR 431.112
+[^13]: Fassung gemäss Ziff. I des BG vom 23. Dez. 2011 (Teilnahme an statistischen Erhebungen des Bundes), in Kraft seit 15. Juli 2012 (AS 2012 3131; BBl 2011 3967 4429).
+[^14]: Eingefügt durch Ziff. I des BG vom 23. Dez. 2011 (Teilnahme an statistischen Erhebungen des Bundes), in Kraft seit 15. Juli 2012 (AS 2012 3131; BBl 2011 3967 4429).
+[^15]: Eingefügt durch Ziff. I des BG vom 23. Dez. 2011 (Teilnahme an statistischen Erhebungen des Bundes), in Kraft seit 15. Juli 2012 (AS 2012 3131; BBl 2011 3967 4429).
+[^16]: SR 235.1
+[^17]: Fassung gemäss Anhang 1 Ziff. II 35 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^18]: Eingefügt durch Art. 10 des BG vom 26. Juni 1998 über die eidgenössische Volkszählung (AS 1999 917; BBl 1997 III 1225). Fassung gemäss Art. 24 Ziff. 1 des Zweitwohnungsgesetzes vom 20. März 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5657; BBl 2014 2287).
+[^19]: AS 1999 1503
+[^20]: Eingefügt durch Art. 25 des Universitätsförderungsgesetz vom 8. Okt. 1999, in Kraft seit 1. April 2000 gültig bis 31. Dez. 2007 (AS 2000 948; BBl 1999 297).
+[^21]: Eingefügt durch Anhang Ziff. 2 des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^22]: Eingefügt durch Anhang Ziff. 2 des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^23]: Fassung gemäss Anhang 1 Ziff. II 35 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^24]: SR 235.1
+[^25]: Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 35 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^26]: Fassung gemäss Anhang 1 Ziff. II 35 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^27]: Fassung gemäss Anhang 1 Ziff. II 35 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^28]: Eingefügt durch Anhang Ziff. 4 des Registerharmonisierungsgesetzes vom 23. Juni 2006, in Kraft seit 1. Nov. 2006 (AS 2006 4165; BBl 2006 427).
+[^29]: Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 35 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^30]: Fassung gemäss Anhang 1 Ziff. II 35 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^31]: Fassung gemäss Anhang Ziff. 4 des Registerharmonisierungsgesetzes vom 23. Juni 2006, in Kraft seit 1. Nov. 2006 (AS 2006 4165; BBl 2006 427).
+[^32]: SR 235.1
+[^33]: Fassung gemäss Anhang 1 Ziff. II 35 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^34]: Fassung gemäss Anhang 1 Ziff. II 35 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^35]: Fassung gemäss Ziff. I 6 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
+[^36]: SR 313.0
+[^37]: SR 311.0
+[^38]: Aufgehoben durch Ziff. II 20 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^39]: BRB vom 30. Juni 1993
+[^40]: [BS 4 282]
+[^41]: [BS 4 285; AS 1985 660 Ziff. I 11]
+[^42]: [AS 1975 1029]
+[^43]: [AS 1970 1005]
+[^44]: [AS 1954 652; 1974 1857 Anhang Ziff. 26]
+[^45]: [BS 4 286; AS 1974 1857 Anhang Ziff. 27]
+[^46]: Die Änderungen können unter AS 1993 2080 konsultiert werden.
