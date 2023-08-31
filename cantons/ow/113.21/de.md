@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "113.21"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Ausländerinnen und Ausländer sowie zum Asylgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/113.21/versions/1595/show_as_json"
+version: "2023-09-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/113.21/versions/1825/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12827"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollziehungsverordnung<br>zum Bundesgesetz über die Ausländerinnen und Auslän
 
 (Verordnung zum Ausländerrecht)
 
-vom 30.11.2007 (Stand 01.01.2018)
+vom 30.11.2007 (Stand 01.09.2023)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -277,7 +277,7 @@ beschliesst:
 
 ###### Art. 32a \* Datenbearbeitung
 
-<sup>1</sup> Die kantonalen und kommunalen Behörden können Personendaten, einschliesslich besonders schützenswerter Daten und Persönlichkeitsprofile von Ausländerinnen und Ausländern sowie von an Verfahren nach diesem Gesetz beteiligten Dritten, bearbeiten oder bearbeiten lassen, soweit sie diese Daten zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
+<sup>1</sup> Die kantonalen und kommunalen Behörden können Personendaten, einschliesslich besonders schützenswerter Daten von Ausländerinnen und Ausländern sowie von an Verfahren nach diesem Gesetz beteiligten Dritten, bearbeiten oder bearbeiten lassen, soweit sie diese Daten zur Erfüllung ihrer gesetzlichen Aufgaben benötigen. \*
 
 # 5. Übergangs- und Schlussbestimmungen
 
@@ -324,7 +324,8 @@ geändert durch
 - die Verordnung über eine Fachstelle für Gesellschaftsfragen vom 11. März 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 17),
 - das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. III. 1., OGS 2010, 41),
 - Nachtrag vom 22. Oktober 2015, Botschaft und Antrag des Regierungsrats vom 11. August 2015, Kantonsratssitzung vom 22. Oktober 2015 (23.15.05), in Kraft seit 1. Januar 2016 (OGS 2015, 54),
-- Nachtrag zum Bürgerrechtsgesetz vom 31. Mai 2017 (OGS 2017, 32), Botschaft und Vorlage des Regierungsrats vom 10. Januar 2017, Kantonsratssitzungen vom 24. März und 31. Mai 2017 (22.17.01), Berichtigung (Referendumsfrist) vom 14. Juni 2017 (OGS 2017, 37), in Kraft seit 1. Januar 2018
+- Nachtrag zum Bürgerrechtsgesetz vom 31. Mai 2017 (OGS 2017, 32), Botschaft und Vorlage des Regierungsrats vom 10. Januar 2017, Kantonsratssitzungen vom 24. März und 31. Mai 2017 (22.17.01), Berichtigung (Referendumsfrist) vom 14. Juni 2017 (OGS 2017, 37), in Kraft seit 1. Januar 2018,
+- Nachtrag zum Gesetz über den Datenschutz vom 30. Juni 2023 (OGS 2023, 21), Botschaft und Vorlage des Regierungsrats vom 27. März 2023, Kantonsratssitzungen vom 25. Mai und 30. Juni 2023 (22.23.01), in Kraft seit 1. September 2023 (OGS 2023, 26)
 
 OGS 2007, 81
 
@@ -347,6 +348,7 @@ OGS 2007, 81
 | 22.10.2015 | 01.01.2016 | Art. 5 Abs. 4 | geändert | OGS 2015, 54 |
 | 31.05.2017 | 01.01.2018 | Art. 29 Abs. 2 | eingefügt | OGS 2017, 32 |
 | 31.05.2017 | 01.01.2018 | Art. 32a | eingefügt | OGS 2017, 32 |
+| 30.06.2023 | 01.09.2023 | Art. 32a Abs. 1 | geändert | OGS 2023, 21 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -366,6 +368,7 @@ OGS 2007, 81
 | Art. 29 Abs. 2 | 31.05.2017 | 01.01.2018 | eingefügt | OGS 2017, 32 |
 | Art. 32 Abs. 1 | 04.12.2008 | 15.01.2009 | geändert | OGS 2008, 110 |
 | Art. 32a | 31.05.2017 | 01.01.2018 | eingefügt | OGS 2017, 32 |
+| Art. 32a Abs. 1 | 30.06.2023 | 01.09.2023 | geändert | OGS 2023, 21 |
 | Art. 35 Abs. 1 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
 
 [^1]: Seit 1. Januar 2019: Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG), SR 142.20
