@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/600"
 title: "Bundesgesetz vom 16. März 2012 über den Verkehr mit Tieren und Pflanzen geschützter Arten (BGCITES)"
 short: "BGCITES"
 lang: "de"
-version: "2022-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/600/20220301/de/xml/fedlex-data-admin-ch-eli-cc-2013-600-20220301-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/600/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2013-600-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über den Verkehr mit Tieren und Pflanzen <br>geschützter Arten
 
 (BGCITES)
 
-vom 16. März 2012 (Stand am 1. März 2022)
+vom 16. März 2012 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -273,7 +273,7 @@ Das BLV und die weiteren Kontrollorgane geben einander die Daten weiter, die fü
 
 <sup>1</sup> Das BLV darf Daten, die gestützt auf dieses Gesetz bearbeitet werden, namentlich besonders schützenswerte Personendaten über administrative und strafrechtliche Sanktionen, den Behörden anderer Staaten sowie supranationalen und internationalen Organisationen nur bekannt geben, soweit dies für den Vollzug des CITES notwendig ist.
 
-<sup>2</sup> Die Daten dürfen im Abrufverfahren bekannt gegeben werden, wenn die entsprechende ausländische Gesetzgebung einen angemessenen Schutz der Persönlichkeit der betroffenen Personen gewährleistet. Der Bundesrat bestimmt die Staaten sowie die supranationalen und internationalen Organisationen, die diesen Schutz gewähren.
+<sup>2</sup> Die Daten dürfen im Abrufverfahren bekannt gegeben werden, wenn die entsprechende ausländische Gesetzgebung einen angemessenen Datenschutz nach Artikel 16 des Datenschutzgesetzes vom 25. September 2020[^18] gewährleistet.[^19] Der Bundesrat bestimmt die Staaten sowie die supranationalen und internationalen Organisationen, die diesen Schutz gewähren.
 
 # 6. Abschnitt: Rechtsmittel
 
@@ -283,9 +283,9 @@ Das BLV und die weiteren Kontrollorgane geben einander die Daten weiter, die fü
 
 <sup>2</sup> Der Einsprache kann die aufschiebende Wirkung entzogen werden.
 
-<sup>3</sup> Die Einsprachefrist beträgt 30 Tage.[^18]
+<sup>3</sup> Die Einsprachefrist beträgt 30 Tage.[^20]
 
-<sup>4</sup> Das Einspracheverfahren ist kostenlos, sofern es sich nicht um eine mutwillige Einsprache handelt.[^19]
+<sup>4</sup> Das Einspracheverfahren ist kostenlos, sofern es sich nicht um eine mutwillige Einsprache handelt.[^21]
 
 ###### Art. 25 Beschwerde
 
@@ -295,7 +295,7 @@ Das BLV und die weiteren Kontrollorgane geben einander die Daten weiter, die fü
 
 # 7. Abschnitt: Strafbestimmungen
 
-###### Art. 26[^20] Widerhandlungen
+###### Art. 26[^22] Widerhandlungen
 
 <sup>1</sup>
 
@@ -321,9 +321,9 @@ Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe, wenn die Wid
 
 ###### Art. 27 Strafverfolgung
 
-<sup>1</sup> Das BLV verfolgt und beurteilt Widerhandlungen nach Artikel 26. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^21] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^22] vor, so verfolgt und beurteilt das Bundesamt für Zoll und Grenzsicherheit die Widerhandlungen. Das Verfahren richtet sich nach dem Bundesgesetz vom 22. März 1974[^23] über das Verwaltungsstrafrecht.[^24]
+<sup>1</sup> Das BLV verfolgt und beurteilt Widerhandlungen nach Artikel 26. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^23] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^24] vor, so verfolgt und beurteilt das Bundesamt für Zoll und Grenzsicherheit die Widerhandlungen. Das Verfahren richtet sich nach dem Bundesgesetz vom 22. März 1974[^25] über das Verwaltungsstrafrecht.[^26]
 
-<sup>2</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 1 sowie eine durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Tierschutzgesetz vom 16. Dezember 2005[^25], das Zollgesetz vom 18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 20. Juni 2014[^26], das Landwirtschaftsgesetz vom 29. April 1998[^27], das Tierseuchengesetz vom 1. Juli 1966[^28], das Jagdgesetz vom 20. Juni 1986[^29] oder das Bundesgesetz vom 21. Juni 1991[^30] über die Fischerei dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.[^31]
+<sup>2</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 1 sowie eine durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Tierschutzgesetz vom 16. Dezember 2005[^27], das Zollgesetz vom 18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 20. Juni 2014[^28], das Landwirtschaftsgesetz vom 29. April 1998[^29], das Tierseuchengesetz vom 1. Juli 1966[^30], das Jagdgesetz vom 20. Juni 1986[^31] oder das Bundesgesetz vom 21. Juni 1991[^32] über die Fischerei dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.[^33]
 
 <sup>3</sup> Die Strafverfolgung von Übertretungen verjährt in fünf Jahren, die Strafe für eine Übertretung in vier Jahren.
 
@@ -343,7 +343,7 @@ Die Koordination von Bestimmungen anderer Erlasse mit diesem Gesetz ist in Anhan
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 2013[^32]
+Datum des Inkrafttretens: 1. Oktober 2013[^34]
 
 Anhang 1
 
@@ -353,15 +353,15 @@ Anhang 1
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^33]
+…[^35]
 
 Anhang 2
 
 (Art. 29)
 
-# Koordination mit dem Tierseuchengesetz vom 1. Juli 1966<sup>[^34]</sup> (TSG)
+# Koordination mit dem Tierseuchengesetz vom 1. Juli 1966<sup>[^36]</sup> (TSG)
 
-…[^35]
+…[^37]
 
 [^1]: SR 101
 [^2]: SR 0.453
@@ -380,21 +380,23 @@ Anhang 2
 [^15]: Zweiter Satz eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. März 2022 (AS 2022 128; BBl 2020 7965).
 [^16]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. März 2022 (AS 2022 128; BBl 2020 7965).
 [^17]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. März 2022 (AS 2022 128; BBl 2020 7965).
-[^18]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. März 2022 (AS 2022 128; BBl 2020 7965).
-[^19]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. März 2022 (AS 2022 128; BBl 2020 7965).
+[^18]: SR 235.1
+[^19]: Fassung gemäss Anhang 1 Ziff. II 38 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^20]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. März 2022 (AS 2022 128; BBl 2020 7965).
-[^21]: SR 631.0
-[^22]: SR 641.20
-[^23]: SR 313.0
-[^24]: Fassung gemäss Ziff. I 10 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^25]: SR 455
-[^26]: SR 817.0
-[^27]: SR 910.1
-[^28]: SR 916.40
-[^29]: SR 922.0
-[^30]: SR 923.0
-[^31]: Fassung gemäss Anhang Ziff. II 1 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
-[^32]: BRB vom 4. Sept. 2013
-[^33]: Die Änd. können unter AS 2013 3095 konsultiert werden.
-[^34]: SR 916.40
-[^35]: Die Änd. kann unter AS 2013 3095 konsultiert werden.
+[^21]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. März 2022 (AS 2022 128; BBl 2020 7965).
+[^22]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. März 2022 (AS 2022 128; BBl 2020 7965).
+[^23]: SR 631.0
+[^24]: SR 641.20
+[^25]: SR 313.0
+[^26]: Fassung gemäss Ziff. I 10 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^27]: SR 455
+[^28]: SR 817.0
+[^29]: SR 910.1
+[^30]: SR 916.40
+[^31]: SR 922.0
+[^32]: SR 923.0
+[^33]: Fassung gemäss Anhang Ziff. II 1 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
+[^34]: BRB vom 4. Sept. 2013
+[^35]: Die Änd. können unter AS 2013 3095 konsultiert werden.
+[^36]: SR 916.40
+[^37]: Die Änd. kann unter AS 2013 3095 konsultiert werden.

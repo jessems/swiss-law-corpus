@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/600"
 title: "Loi fédérale du 16 mars 2012 sur la circulation des espèces de faune et de flore protégées (Loi sur les espèces protégées, LCITES)"
 short: "LCITES"
 lang: "fr"
-version: "2022-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/600/20220301/fr/xml/fedlex-data-admin-ch-eli-cc-2013-600-20220301-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/600/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2013-600-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale*<br>*sur la circulation des espèces de faune et de flore protég
 
 (Loi sur les espèces protégées, LCITES)
 
-du 16 mars 2012 (Etat le 1<sup>er</sup> mars 2022)
+du 16 mars 2012 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -273,7 +273,7 @@ L’OSAV et les autres organes de contrôle se transmettent les données nécess
 
 <sup>1</sup> L’OSAV n’est autorisé à communiquer les données traitées en application de la présente loi, notamment les données sensibles relatives aux sanctions administratives et pénales, à des autorités étrangères et à des organisations supranationales et internationales que dans la mesure où cette communication est nécessaire à l’exécution de la CITES.
 
-<sup>2</sup> Les données peuvent être communiquées en ligne si la législation étrangère assure un niveau de protection adéquat de la personnalité des personnes concernées. Le Conseil fédéral désigne les pays et les organisations supranationales et internationales qui présentent cette garantie.
+<sup>2</sup> Les données peuvent être communiquées en ligne si la législation étrangère assure un niveau de protection adéquat au sens de l’art. 16 de la loi fédérale du 25 septembre 2020 sur la protection des données[^17].[^18] Le Conseil fédéral désigne les pays et les organisations supranationales et internationales qui présentent cette garantie.
 
 # Section 6 Voies de droit
 
@@ -283,9 +283,9 @@ L’OSAV et les autres organes de contrôle se transmettent les données nécess
 
 <sup>2</sup> L’effet suspensif de l’opposition peut être retiré.
 
-<sup>3</sup> Le délai d’opposition est de 30 jours.[^17]
+<sup>3</sup> Le délai d’opposition est de 30 jours.[^19]
 
-<sup>4</sup> La procédure d’opposition est gratuite, sauf en cas d’opposition téméraire.[^18]
+<sup>4</sup> La procédure d’opposition est gratuite, sauf en cas d’opposition téméraire.[^20]
 
 ###### Art. 25 Recours
 
@@ -295,7 +295,7 @@ L’OSAV et les autres organes de contrôle se transmettent les données nécess
 
 # Section 7 Dispositions pénales
 
-###### Art. 26[^19] Infractions
+###### Art. 26[^21] Infractions
 
 <sup>1</sup>
 
@@ -321,9 +321,9 @@ La peine est une peine privative de liberté de cinq ans au plus ou une peine p�
 
 ###### Art. 27 Poursuite pénale
 
-<sup>1</sup> L’OSAV poursuit et juge les infractions visées à l’art. 26. S’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes[^20] ou à la loi du 12 juin 2009 sur la TVA[^21], l’Office fédéral de la douane et de la sécurité des frontières poursuit et juge ces infractions. La procédure est régie par la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^22].[^23]
+<sup>1</sup> L’OSAV poursuit et juge les infractions visées à l’art. 26. S’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes[^22] ou à la loi du 12 juin 2009 sur la TVA[^23], l’Office fédéral de la douane et de la sécurité des frontières poursuit et juge ces infractions. La procédure est régie par la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^24].[^25]
 
-<sup>2</sup> Si un acte constitue à la fois une infraction visée à l’al. 1 et une infraction à la loi du 16 décembre 2005 sur la protection des animaux[^24], à la loi du 18 mars 2005 sur les douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 20 juin 2014 sur les denrées alimentaires[^25], à la loi du 29 avril 1998 sur l’agriculture[^26], à la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^27], à la loi du 20 juin 1986 sur la chasse[^28] ou à la loi fédérale du 21 juin 1991 sur la pêche[^29] et qu’elles sont poursuivies par la même autorité, la peine prévue pour l’infraction la plus grave est appliquée; cette peine peut être augmentée de manière appropriée.[^30]
+<sup>2</sup> Si un acte constitue à la fois une infraction visée à l’al. 1 et une infraction à la loi du 16 décembre 2005 sur la protection des animaux[^26], à la loi du 18 mars 2005 sur les douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 20 juin 2014 sur les denrées alimentaires[^27], à la loi du 29 avril 1998 sur l’agriculture[^28], à la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^29], à la loi du 20 juin 1986 sur la chasse[^30] ou à la loi fédérale du 21 juin 1991 sur la pêche[^31] et qu’elles sont poursuivies par la même autorité, la peine prévue pour l’infraction la plus grave est appliquée; cette peine peut être augmentée de manière appropriée.[^32]
 
 <sup>3</sup> La poursuite pénale d’une contravention se prescrit par cinq ans, la peine pour une contravention, par quatre ans.
 
@@ -343,7 +343,7 @@ La coordination de la présente loi avec d’autres actes législatifs est régl
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> octobre 2013[^31]
+Date de l’entrée en vigueur: 1<sup>er</sup> octobre 2013[^33]
 
 Annexe 1
 
@@ -353,15 +353,15 @@ Annexe 1
 
 Les lois fédérales mentionnées ci-après sont modifiées comme suit:
 
-...[^32]
+...[^34]
 
 Annexe 2
 
 (art. 29)
 
-# Coordination avec la loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE)[^33]
+# Coordination avec la loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE)[^35]
 
-...[^34]
+...[^36]
 
 [^1]: RS 101
 [^2]: RS 0.453
@@ -379,21 +379,23 @@ Annexe 2
 [^14]: Phrase introduite par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er mars 2022 (RO 2022 128; FF 2020 7703).
 [^15]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er mars 2022 (RO 2022 128; FF 2020 7703).
 [^16]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er mars 2022 (RO 2022 128; FF 2020 7703).
-[^17]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er mars 2022 (RO 2022 128; FF 2020 7703).
-[^18]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er mars 2022 (RO 2022 128; FF 2020 7703).
+[^17]: RS 235.1
+[^18]: Nouvelle teneur selon l’annexe 1 ch. II 38 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
 [^19]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er mars 2022 (RO 2022 128; FF 2020 7703).
-[^20]: RS 631.0
-[^21]: RS 641.20
-[^22]: RS 313.0
-[^23]: Nouvelle teneur selon le ch. I 10 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^24]: RS 455
-[^25]: RS 817.0
-[^26]: RS 910.1
-[^27]: RS 916.40
-[^28]: RS 922.0
-[^29]: RS 923.0
-[^30]: Nouvelle teneur selon le ch. I 1 de l’annexe à la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 (RO 2017 249; FF 2011 5181).
-[^31]: ACF du 4 sept. 2013
-[^32]: Les mod. peuvent être consultées au RO 2013 3095.
-[^33]: RS 916.40
-[^34]: La mod. peut être consultée au RO 2013 3095.
+[^20]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er mars 2022 (RO 2022 128; FF 2020 7703).
+[^21]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er mars 2022 (RO 2022 128; FF 2020 7703).
+[^22]: RS 631.0
+[^23]: RS 641.20
+[^24]: RS 313.0
+[^25]: Nouvelle teneur selon le ch. I 10 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^26]: RS 455
+[^27]: RS 817.0
+[^28]: RS 910.1
+[^29]: RS 916.40
+[^30]: RS 922.0
+[^31]: RS 923.0
+[^32]: Nouvelle teneur selon l’annexe ch. I 1 de la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 (RO 2017 249; FF 2011 5181).
+[^33]: ACF du 4 sept. 2013
+[^34]: Les mod. peuvent être consultées au RO 2013 3095.
+[^35]: RS 916.40
+[^36]: La mod. peut être consultée au RO 2013 3095.
