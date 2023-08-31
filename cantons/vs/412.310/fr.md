@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "412.310"
 title: "Verordnung betreffend die Organisation und die Direktionen der kantonalen Berufsfachschulen der Sekundarstufe II"
 lang: "fr"
-version: "2012-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/412.310/versions/1255/show_as_json"
+version: "2023-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/412.310/versions/3338/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18848"
 format: "lexwork"
 ---
 
 412.310
 
-Ordonnance<br>concernant l'organisation et les directions des écoles cantonales du secondaire du deuxième degré professionnel
+Ordonnance<br>concernant l'organisation et les directions des écoles cantonales du secondaire du deuxième degré professionnel \*
 
-du 10.01.2013 (état 01.09.2012)
+(OODESP)
+
+du 10.01.2013 (état 01.09.2023)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -49,8 +51,8 @@ ordonne:
 
 - a) le collège de direction formé des organes de direction suivants:
   -  le directeur,
-  -  les chefs de section,
-  -  le responsable administratif selon la taille et la structure de l'établissement;
+  -  les chefs de section.
+  -  …
 - b) le corps enseignant:
   -  les responsables/coordinateurs de filières, de professions, de secteurs ou de domaines,
   -  les titulaires,
@@ -94,7 +96,7 @@ ordonne:
 
 <sup>1</sup> Le chef de section est engagé par le Conseil d’Etat, sur proposition du Département et préavis du directeur.
 
-<sup>2</sup> Il consacre 80 pour cent de son temps à la section, le solde de 20 pour cent étant consacré à l’enseignement.
+<sup>2</sup> Il exerce, en principe, son activité de chef de section à plein temps. \*
 
 <sup>3</sup> Il est tenu de suivre une formation spécifique à sa fonction et reconnue par le Département.
 
@@ -107,11 +109,7 @@ ordonne:
 - c) la gestion des apprentis et des élèves;
 - d) les tâches de direction verticales et transversales qui lui sont confiées par le directeur.
 
-###### Art. 9 Le responsable administratif
-
-<sup>1</sup> La création et le statut du responsable administratif sont régis par la loi sur le personnel de l’Etat du Valais et les dispositions y afférentes. Ses tâches sont définies dans un cahier des charges.
-
-<sup>2</sup> Le directeur est compétent pour lui attribuer des tâches qui ne sont pas explicitement mentionnées dans le cahier des charges mais qui sont en lien avec le fonctionnement de l’école.
+###### Art. 9 \* …
 
 ###### Art. 10 Le collège de direction
 
@@ -200,9 +198,19 @@ RCV BO/Abl. 3/2013
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 10.01.2013 | 01.09.2012 | Acte législatif | première version | BO/Abl. 3/2013 |
+| 03.07.2024 | 01.09.2023 | Titre de l'acte législatif | modifié | RO/AGS 2024-080 |
+| 03.07.2024 | 01.09.2023 | Art. 3 al. 1, a), 2. | modifié | RO/AGS 2024-080 |
+| 03.07.2024 | 01.09.2023 | Art. 3 al. 1, a), 3. | abrogé | RO/AGS 2024-080 |
+| 03.07.2024 | 01.09.2023 | Art. 7 al. 2 | modifié | RO/AGS 2024-080 |
+| 03.07.2024 | 01.09.2023 | Art. 9 | abrogé | RO/AGS 2024-080 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 10.01.2013 | 01.09.2012 | première version | BO/Abl. 3/2013 |
+| Titre de l'acte législatif | 03.07.2024 | 01.09.2023 | modifié | RO/AGS 2024-080 |
+| Art. 3 al. 1, a), 2. | 03.07.2024 | 01.09.2023 | modifié | RO/AGS 2024-080 |
+| Art. 3 al. 1, a), 3. | 03.07.2024 | 01.09.2023 | abrogé | RO/AGS 2024-080 |
+| Art. 7 al. 2 | 03.07.2024 | 01.09.2023 | modifié | RO/AGS 2024-080 |
+| Art. 9 | 03.07.2024 | 01.09.2023 | abrogé | RO/AGS 2024-080 |
