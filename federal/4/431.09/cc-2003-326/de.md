@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/326"
 title: "Verordnung vom 25. Juni 2003 über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes"
 short: "GebVO St"
 lang: "de"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/326/20110401/de/xml/fedlex-data-admin-ch-eli-cc-2003-326-20110401-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/326/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2003-326-20230901-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Verordnung<br>über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes
 
-vom 25. Juni 2003 (Stand am 1. April 2011)
+vom 25. Juni 2003 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -31,11 +31,11 @@ Diese Verordnung regelt die Gebühren und Entschädigungen des Bundesamtes für 
 - a. Veröffentlichungen (Art. 18 BStatG);
 - b. Bekanntgabe von nicht veröffentlichten Ergebnissen (Art. 18 Abs. 1 BStatG);
 - c. Durchführung von besonderen Auswertungen (Art. 19 Abs. 1 BStatG);
-- d. Bekanntgabe von anonymisierten Personendaten sowie von anonymisierten Daten aus dem Betriebs- und Unternehmensregister und dem eidgenössischen Gebäude- und Wohnungsregister des Bundesamtes für Statistik (Art. 19 Abs. 2 BStatG);
+- d.[^3] Bekanntgabe von anonymisierten Personendaten und Daten juristischer Personen sowie von anonymisierten Daten aus dem Betriebs- und Unternehmensregister und dem eidgenössischen Gebäude- und Wohnungsregister des Bundesamtes für Statistik (Art. 19 Abs. 2 BStatG);
 - e. Forschungs‑, Analyse- und Beratungsaufgaben (Art. 19 Abs. 3 BStatG);
 - f. Bewilligungen für die Verwendung von statistischen Ergebnissen zu Erwerbszwecken (Art. 20 Abs. 2 BStatG);
-- g.[^3] Verwendung der Informations- und Kommunikationsplattform Sedex für Dienstleistungen ausserhalb der Registerharmonisierung (Art. 4 Abs. 2 BStatG);
-- h.[^4] Auskünfte zu Sammelabfragen der UID nach Artikel 11 Absatz 2 des Bundesgesetzes vom 18. Juni 2010[^5] über die Unternehmens-Identifikationsnummer.
+- g.[^4] Verwendung der Informations- und Kommunikationsplattform Sedex für Dienstleistungen ausserhalb der Registerharmonisierung (Art. 4 Abs. 2 BStatG);
+- h.[^5] Auskünfte zu Sammelabfragen der UID nach Artikel 11 Absatz 2 des Bundesgesetzes vom 18. Juni 2010[^6] über die Unternehmens-Identifikationsnummer.
 
 ###### Art. 2 Gebühren- und Entschädigungspflicht
 
@@ -53,7 +53,7 @@ Diese Verordnung regelt die Gebühren und Entschädigungen des Bundesamtes für 
 
 Die Verwaltungseinheiten können von den Gebührenpflichtigen in begründeten Fällen (z. B. Wohnsitz im Ausland, Zahlungsrückstände) die Vorauszahlung verlangen.
 
-###### Art. 5[^6] Gebührenverfügung
+###### Art. 5[^7] Gebührenverfügung
 
 Die Gebühr wird als Verfügung eröffnet.
 
@@ -153,7 +153,7 @@ Die Entschädigung kann in der Form einer einmaligen oder jährlichen Pauschale 
 
 <sup>5</sup> Wenn die Verwendungsrechte auf Institutionen oder Personen übertragen werden, die nicht gewinnorientiert sind, kann die verfügende Verwaltungseinheit auf die Entschädigung verzichten.
 
-<sup>6</sup> Das Verfahren richtet sich nach dem Bundesgesetz vom 20. Dezember 1968[^7] über das Verwaltungsverfahren.
+<sup>6</sup> Das Verfahren richtet sich nach dem Bundesgesetz vom 20. Dezember 1968[^8] über das Verwaltungsverfahren.
 
 ###### Art. 14 Verwendung zu nicht kommerziellen Zwecken
 
@@ -193,7 +193,7 @@ Mit der Gebührenbefreiung oder ‑ermässigung können die Auslagen erlassen we
 
 Die zuständige Verwaltungseinheit gibt Veröffentlichungen in Einzelexemplaren unentgeltlich ab an:
 
-- a. die Verwaltungseinheiten des Bundes nach Artikel 6 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^8];
+- a. die Verwaltungseinheiten des Bundes nach Artikel 6 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^9];
 - b. die Parlamentsdienste;
 - c. die Mitglieder der Bundesversammlung und der eidgenössischen Kommissionen;
 - d. die dem BStatG ganz oder teilweise unterstellten Statistikstellen;
@@ -204,7 +204,7 @@ Die zuständige Verwaltungseinheit gibt Veröffentlichungen in Einzelexemplaren 
 
 ###### Art. 19 Gebührenermässigung für bestimmte Bezüger
 
-- [tab] <sup>1</sup> Die zuständige Verwaltungseinheit gibt Veröffentlichungen in Einzelexemplaren mit einer Gebührenermässigung von 50 Prozent an die Schulen und Ausbildungsstätten aller Stufen ab.
+<sup>1</sup> Die zuständige Verwaltungseinheit gibt Veröffentlichungen in Einzelexemplaren mit einer Gebührenermässigung von 50 Prozent an die Schulen und Ausbildungsstätten aller Stufen ab.
 
 <sup>2</sup>
 
@@ -218,7 +218,7 @@ Sie gibt Veröffentlichungen in Einzelexemplaren mit einer Gebührenermässigung
 
 Sie erbringt Dienstleistungen nach Artikel 1 Buchstaben b–e unentgeltlich bis zu einem Zeitaufwand von zehn Stunden und mit einer Gebührenermässigung von 20 Prozent für darüber hinausgehenden Zeitaufwand für:
 
-- a. die Verwaltungseinheiten des Bundes nach Artikel 6 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^9];
+- a. die Verwaltungseinheiten des Bundes nach Artikel 6 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^10];
 - b. die Parlamentsdienste;
 - c. die Mitglieder der Bundesversammlung und der eidgenössischen Kommissionen;
 - d. die dem BStatG ganz oder teilweise unterstellten Statistikstellen;
@@ -250,7 +250,7 @@ Die Gebühren können erlassen werden, wenn:
 
 ###### Art. 23 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 30. Juni 1993[^10] über die Gebühren für statistische Dienstleistungen von Verwaltungseinheiten des Bundes wird aufgehoben.
+Die Verordnung vom 30. Juni 1993[^11] über die Gebühren für statistische Dienstleistungen von Verwaltungseinheiten des Bundes wird aufgehoben.
 
 ###### Art. 24 Inkrafttreten
 
@@ -262,7 +262,7 @@ Anhang
 
 Wo nichts anderes vermerkt ist, gelten die Gebühren pro Exemplar/Einheit.
 
-Gebühren
+## Gebühren
 
 | Position |  |  |  |  |  |
 |---|---|---|---|---|---|
@@ -288,7 +288,7 @@ Gebühren
 | 13 | 51–100 Nutzende |  |  |  | Faktor 8 der Gebühr<br>für eine Nutzung ohne <br>Ermässigung |
 | 14 | über 100 Nutzende |  |  |  | mindestens Faktor 10 und höchstens Faktor 50 der Gebühr für eine Nutzung ohne Ermässigung. |
 
-Auslagen
+## Auslagen
 
 | Position |  |  |  |
 |---|---|---|---|
@@ -310,11 +310,12 @@ Auslagen
 
 [^1]: SR 431.01
 [^2]: Fassung gemäss Anhang Ziff. 4 der V vom 26. Jan. 2011 über die Unternehmens-Identifi-kationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
-[^3]: Eingefügt durch Anhang Ziff. 6 der Registerharmonisierungsverordnung vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
-[^4]: Eingefügt durch Anhang Ziff. 4 der V vom 26. Jan. 2011 über die Unternehmens-Identi-fikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
-[^5]: SR 431.03
-[^6]: Fassung gemäss Ziff. II 29 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^7]: SR 172.021
-[^8]: SR 172.010.1
+[^3]: Fassung gemäss Anhang 2 Ziff. II 54 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^4]: Eingefügt durch Anhang Ziff. 6 der Registerharmonisierungsverordnung vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
+[^5]: Eingefügt durch Anhang Ziff. 4 der V vom 26. Jan. 2011 über die Unternehmens-Identi-fikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
+[^6]: SR 431.03
+[^7]: Fassung gemäss Ziff. II 29 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^8]: SR 172.021
 [^9]: SR 172.010.1
-[^10]: [AS 1993 2243,1995 153 Anhang 1 Ziff. 3,2000 667 1555 Art. 18]
+[^10]: SR 172.010.1
+[^11]: [AS 1993 2243,1995 153 Anhang 1 Ziff. 3,2000 667 1555 Art. 18]
