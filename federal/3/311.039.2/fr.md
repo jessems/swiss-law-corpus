@@ -4,8 +4,8 @@ sr: "311.039.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/447"
 title: "Ordonnance du 26 juin 2013 sur la Commission fédérale chargée de juger les possibilités de traiter les personnes internées à vie"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/447/20140101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-447-20140101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/447/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2013-447-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur la Commission fédérale chargée de juger les possibilités de traiter les personnes internées à vie
 
-du 26 juin 2013 (Etat le 1<sup>er</sup> janvier 2014)
+du 26 juin 2013 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -124,13 +124,13 @@ Le rapport mentionne en outre:
 
 ###### Art. 13 Protection des données
 
-<sup>1</sup> La commission est habilitée à traiter des données personnelles, y compris des données sensibles au sens de la loi fédérale du 19 juin 1992 sur la protection des données[^3], lorsque ses tâches l’exigent.
+<sup>1</sup> La commission est habilitée à traiter des données personnelles, y compris des données sensibles au sens de la loi fédérale du 25 septembre 2020 sur la protection des données[^3], lorsque ses tâches l’exigent.[^4]
 
 <sup>2</sup> Elle ne peut communiquer des données personnelles que si la personne concernée y consent expressément.
 
 <sup>3</sup> Elle conserve des copies des rapports rédigés par les comités.
 
-<sup>4</sup> A la clôture définitive de la procédure prévue à l’art. 64*c*, al. 1, du code pénal, le dossier de la procédure est rendu à l’autorité d’exécution.
+<sup>4</sup> À la clôture définitive de la procédure prévue à l’art. 64*c*, al. 1, du code pénal, le dossier de la procédure est rendu à l’autorité d’exécution.
 
 ###### Art. 14 Non-publicité et secret de fonction
 
@@ -146,7 +146,7 @@ Le rapport mentionne en outre:
 
 <sup>1</sup> Le DFJP assume les coûts de la commission.
 
-<sup>2</sup> Les membres de la commission sont indemnisés conformément à l’art. 8*n*, al. 1, let. a, OLOGA[^4].
+<sup>2</sup> Les membres de la commission sont indemnisés conformément à l’art. 8*n*, al. 1, let. a, OLOGA[^5].
 
 # Section 6 Dispositions finales
 
@@ -154,7 +154,7 @@ Le rapport mentionne en outre:
 
 Les ordonnances ci-après sont modifiées comme suit:
 
-…[^5]
+…[^6]
 
 ###### Art. 17 Entrée en vigueur
 
@@ -163,5 +163,6 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2014.
 [^1]: RS 311.0
 [^2]: RS 172.010.1
 [^3]: RS 235.1
-[^4]: RS 172.010.1
-[^5]: Les mod. peuvent être consultées au RO 2013 2109.
+[^4]: Nouvelle teneur selon l’annexe 2 ch. II 35 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^5]: RS 172.010.1
+[^6]: Les mod. peuvent être consultées au RO 2013 2109.
