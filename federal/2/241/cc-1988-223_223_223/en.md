@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
 title: "Federal Act of 19 December 1986 on Unfair Competition (Unfair Competition Act, UCA)"
 short: "UCA"
 lang: "en"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20221201/en/xml/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20221201-en-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20230901/en/xml/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20230901-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on Unfair Competition
 
 (Unfair Competition Act, UCA)
 
-of 19 December 1986 (Status as of 1 December 2022)
+of 19 December 1986 (Status as of 1 September 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -267,19 +267,19 @@ The federal authorities responsible for implementing this Act may in the context
 - c. the financial modalities of the transaction;
 - d. the closure of post office boxes.
 
-<sup>2</sup> They may disclose the data if the data recipients provide an assurance that they will grant reciprocal rights and only process data for the purpose of combating unfair business practices. Article 6 of the Federal Act of 19 June 1992[^46] on Data Protection remains reserved.
+<sup>2</sup> They may disclose the data if the data recipients provide an assurance that they will grant reciprocal rights and only process data for the purpose of combating unfair business practices. Articles 16 and 17 of the Data Protection Act of 25 September 2020[^46] otherwise apply.[^47]
 
 <sup>3</sup> If the data recipient is an international organisation or an international body, they may disclose the data without being granted reciprocal rights.
 
 # Chapter 4 Criminal Provisions
 
-###### Art. 23[^47] Unfair competition
+###### Art. 23[^48] Unfair competition
 
-<sup>1</sup> Any person who wilfully competes unfairly in terms of Articles 3, 4, 5 or 6 shall on complaint be liable to a custodial sentence not exceeding three years or a monetary penalty.[^48]
+<sup>1</sup> Any person who wilfully competes unfairly in terms of Articles 3, 4, 5 or 6 shall on complaint be liable to a custodial sentence not exceeding three years or a monetary penalty.[^49]
 
 <sup>2</sup> Any person who has the right under Articles 9 or 10 to bring civil proceedings may file a criminal complaint.
 
-<sup>3</sup> The Confederation has the rights of a private claimant in the proceedings.[^49]
+<sup>3</sup> The Confederation has the rights of a private claimant in the proceedings.[^50]
 
 ###### Art. 24 Violation of the duty to indicate prices to consumers
 
@@ -287,23 +287,23 @@ The federal authorities responsible for implementing this Act may in the context
 
 Any person who wilfully:
 
-- a.[^50] breaches the duty to indicate prices (Art. 16) or to indicate the basic price (Art. 16*a*);
+- a.[^51] breaches the duty to indicate prices (Art. 16) or to indicate the basic price (Art. 16*a*);
 - b. breaches the regulations on indicating prices in advertising (Art. 17);
 - c. indicates prices in a misleading way (Art. 18);
 - d. breaches the obligation to provide information in connection with indicating prices (Art. 19);
-- e.[^51] breaches the Federal Council implementing regulations on indicating prices or indicating the basic price (Art. 16, 16*a* and 20),
+- e.[^52] breaches the Federal Council implementing regulations on indicating prices or indicating the basic price (Art. 16, 16*a* and 20),
 
-shall be liable to a fine not exceeding 20 000 francs.[^52]
+shall be liable to a fine not exceeding 20 000 francs.[^53]
 
 <sup>2</sup> If the offender acts through negligence, the penalty is a fine.
 
-###### Art. 25[^53]
+###### Art. 25[^54]
 
 ###### Art. 26 Offences in businesses
 
-Offences in businesses, by agents and suchlike are governed by Articles 6 and 7 of the Federal Act on Administrative Criminal Law of 22 March 1974[^54].
+Offences in businesses, by agents and suchlike are governed by Articles 6 and 7 of the Federal Act on Administrative Criminal Law of 22 March 1974[^55].
 
-###### Art. 26a[^55] Revocation and blocking of domain names and telephone numbers
+###### Art. 26a[^56] Revocation and blocking of domain names and telephone numbers
 
 <sup>1</sup>
 
@@ -318,13 +318,13 @@ If domain names or telephone numbers have been used in order to commit a crimina
 
 <sup>1</sup> Prosecution is the responsibility of the cantons.
 
-<sup>2</sup> The cantonal authorities shall provide the Office of the Attorney General of Switzerland and the Federal Department of Economic Affairs, Education and Research[^56] with full details of all judgments, summary penalty orders and decisions to dismiss proceedings without delay and free of charge.[^57]
+<sup>2</sup> The cantonal authorities shall provide the Office of the Attorney General of Switzerland and the Federal Department of Economic Affairs, Education and Research[^57] with full details of all judgments, summary penalty orders and decisions to dismiss proceedings without delay and free of charge.[^58]
 
 # Chapter 5 Final Provisions
 
 ###### Art. 28 Repeal of current legislation
 
-The Federal Act of 30 September 1943[^58] on Unfair Competition is repealed.
+The Federal Act of 30 September 1943[^59] on Unfair Competition is repealed.
 
 ###### Art. 29 Referendum and commencement
 
@@ -332,16 +332,16 @@ The Federal Act of 30 September 1943[^58] on Unfair Competition is repealed.
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 March 1988[^59]
+Commencement date: 1 March 1988[^60]
 
 [^1]: SR 101
 [^2]: Amended by No I of the FA of 17 June 2011, in force since 1 April 2012 (AS 2011 4909; BBl 2009 6151).
 [^3]: BBl 1983 II 1009
 [^4]: Amended by No I of the FA of 24 March 1995, in force since 1 Nov. 1995 (AS 1995 4086; BBl 1994 III 442).
-[^5]: Amended by Annex 2 No II 2 of the FA of 23 March 2001 on Consumer Credit, in force since 1 Jan. 2003 (AS 2002 3846; BBl 1999 3155).
-[^6]: Amended by Annex 2 No II 2 of the FA of 23 March 2001 on Consumer Credit, in force since 1 Jan. 2003 (AS 2002 3846; BBl 1999 3155).
+[^5]: Amended by Annex 2 No II 2 of the FA of 23 March 2001 on Consumer Credit, in force since 1 Jan. 2003 (AS 2002 3846; BBl 1999 III 3155).
+[^6]: Amended by Annex 2 No II 2 of the FA of 23 March 2001 on Consumer Credit, in force since 1 Jan. 2003 (AS 2002 3846; BBl 1999 III 3155).
 [^7]: Amended by No II of the FA of 13 Dec. 2013 (Repeal of Provisions on Advance Payment Contracts), in force since 1 July 2014 (AS 2014 869; BBl 2013 4631 5793).
-[^8]: Inserted by Annex 2 No II 2 of the FA of 23 March 2001 on Consumer Credit, in force since 1 Jan. 2003 (AS 2002 3846; BBl 1999 3155).
+[^8]: Inserted by Annex 2 No II 2 of the FA of 23 March 2001 on Consumer Credit, in force since 1 Jan. 2003 (AS 2002 3846; BBl 1999 III 3155).
 [^9]: Inserted by Annex No 1 of the FA of 24 March 2006, in force since 1 April 2007 (AS 2007 921; BBl 2003 7951).
 [^10]: Inserted by No I of the FA of 17 June 2011, in force since 1 April 2012 (AS 2011 4909; BBl 2009 6151).
 [^11]: Inserted by No I of the FA of 17 June 2011, in force since 1 April 2012 (AS 2011 4909; BBl 2009 6151).
@@ -380,16 +380,17 @@ Commencement date: 1 March 1988[^59]
 [^44]: Amended by Annex 1 No II 7 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
 [^45]: Amended by No I of the FA of 17 June 2011, in force since 1 April 2012 (AS 2011 4909; BBl 2009 6151).
 [^46]: SR 235.1
-[^47]: Amended by Art. 2 No 1 of the FD of 7 Oct. 2005 on the Adoption and Implementation of the Council of Europe Criminal Law Convention on Corruption and its Additional Protocol, in force since 1 July 2006 (AS 2006 2371; BBl 2004 6983).
-[^48]: Amended by No II 1 of the FA of 25 Sept. 2015 (Criminal Law on Corruption), in force since 1 July 2016 (AS 2016 1287; BBl 2014 3591).
-[^49]: Inserted by No I of the FA of 17 June 2011, in force since 1 April 2012 (AS 2011 4909; BBl 2009 6151).
-[^50]: Amended by Art. 26 of the Metrology Act of 17 June 2011, in force since 1 Jan. 2013 (AS 2012 6235; BBl 2010 8013).
+[^47]: Second sentence amended by Annex 1 No II 23 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^48]: Amended by Art. 2 No 1 of the FD of 7 Oct. 2005 on the Adoption and Implementation of the Council of Europe Criminal Law Convention on Corruption and its Additional Protocol, in force since 1 July 2006 (AS 2006 2371; BBl 2004 6983).
+[^49]: Amended by No II 1 of the FA of 25 Sept. 2015 (Criminal Law on Corruption), in force since 1 July 2016 (AS 2016 1287; BBl 2014 3591).
+[^50]: Inserted by No I of the FA of 17 June 2011, in force since 1 April 2012 (AS 2011 4909; BBl 2009 6151).
 [^51]: Amended by Art. 26 of the Metrology Act of 17 June 2011, in force since 1 Jan. 2013 (AS 2012 6235; BBl 2010 8013).
-[^52]: Amended by Art. 333 of the Swiss Criminal Code in its version in the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^53]: Repealed by No I of the FA of 24 March 1995, with effect from 1 Nov. 1995 (AS 1995 4086; BBl 1994 III 442).
-[^54]: SR 313.0
-[^55]: Inserted by Annex No 2 of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^56]: Name in accordance with No I 5 of the O of 15 June 2012 (Restructuring the Departments), in force since 1 Jan. 2013 (AS 2012 3655).
-[^57]: Amended by No I of the FA of 17 June 2011, in force since 1 April 2012 (AS 2011 4909; BBl 2009 6151).
-[^58]: [BS 2 951; AS 1962 1047 Art. 2, 1978 2057]
-[^59]: FCD of 14 Dec. 1987.
+[^52]: Amended by Art. 26 of the Metrology Act of 17 June 2011, in force since 1 Jan. 2013 (AS 2012 6235; BBl 2010 8013).
+[^53]: Amended by Art. 333 of the Swiss Criminal Code in its version in the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^54]: Repealed by No I of the FA of 24 March 1995, with effect from 1 Nov. 1995 (AS 1995 4086; BBl 1994 III 442).
+[^55]: SR 313.0
+[^56]: Inserted by Annex No 2 of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^57]: Name in accordance with No I 5 of the O of 15 June 2012 (Restructuring the Departments), in force since 1 Jan. 2013 (AS 2012 3655).
+[^58]: Amended by No I of the FA of 17 June 2011, in force since 1 April 2012 (AS 2011 4909; BBl 2009 6151).
+[^59]: [BS 2 951; AS 1962 1047 Art. 2, 1978 2057]
+[^60]: FCD of 14 Dec. 1987.
