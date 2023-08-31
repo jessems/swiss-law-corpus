@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/796"
 title: "Ordinanza del 7 novembre 2018 sui giochi in denaro (OGD)"
 short: "OGD"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/796/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2018-796-20210101-it-xml-6.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/796/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2018-796-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
 935.511
 
-Ordinanza <br>sui giochi in denaro
+Ordinanza<br>sui giochi in denaro
 
 (OGD)
 
-del 7 novembre 2018 (Stato 1° gennaio 2021)
+del 7 novembre 2018 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -267,7 +267,9 @@ Il richiedente svolge in particolare in modo autonomo le attività centrali per 
 - c. la cura delle relazioni con i giocatori;
 - d. la sorveglianza dei giocatori nonché l’attuazione del piano di misure sociali e degli obblighi di diligenza per lottare contro il riciclaggio di denaro.
 
-<sup>3</sup> Il richiedente può affidare in parte ai suoi distributori di giochi i compiti di cui al capoverso 2 lettere c e d, sempre che li sorvegli lui stesso.
+<sup>3</sup> Il richiedente può affidare in parte ai suoi distributori di giochi i compiti di cui al capoverso 2 lettere c e d, sempre che li sorvegli lui s
+
+tesso.
 
 <sup>4</sup> Se non svolge lui stesso un compito, il richiedente garantisce che i terzi a cui ha affidato tale compito rispettino gli obblighi legali.
 
@@ -806,7 +808,7 @@ Possono essere trasmessi dati concernenti:
 - c. i partecipanti alle competizioni sportive e i loro assistenti;
 - d. le altre persone fisiche o giuridiche che partecipano all’organizzazione, allo svolgimento o alla sorveglianza di eventi sportivi.
 
-<sup>3</sup> L’Autorità intercantonale può trasmettere dati alle organizzazioni con sede all’estero soltanto se la legislazione dello Stato di sede dell’organizzazione garantisce una protezione dei dati adeguata ai sensi dell’articolo 6 della legge federale del 19 giugno 1992[^6] sulla protezione dei dati.
+<sup>3</sup> L’Autorità intercantonale può trasmettere dati alle organizzazioni con sede all’estero soltanto se la legislazione dello Stato di sede dell’organizzazione garantisce una protezione dei dati adeguata ai sensi dell’articolo 16 capoverso 1 della legge federale del 25 settembre 2020<sup>[^6]</sup> sulla protezione dei dati.[^7]
 
 ###### Art. 74 Trasmissione all’Autorità intercantonale di dati concernenti la manipolazione di competizioni sportive
 
@@ -816,7 +818,7 @@ In quanto sia necessario per lottare e perseguire la manipolazione di una compet
 
 <sup>1</sup>
 
-Le autorità di perseguimento penale e giudiziarie competenti per le infrazioni di cui all’articolo 25*a* della legge del 17 giugno 2011[^7] sulla promozione dello sport trasmettono all’Autorità intercantonale le informazioni seguenti:
+Le autorità di perseguimento penale e giudiziarie competenti per le infrazioni di cui all’articolo 25*a* della legge del 17 giugno 2011[^8] sulla promozione dello sport trasmettono all’Autorità intercantonale le informazioni seguenti:
 
 - a. le indicazioni concernenti l’imputato;
 - b. il motivo per cui è stata avviata l’inchiesta penale;
@@ -1007,7 +1009,7 @@ L’organizzatore di giochi in linea mette a disposizione del giocatore, in modo
 
 ###### Art. 92 Termine per il blocco
 
-I fornitori di servizi d’accesso a Internet[^8] bloccano l’accesso alle offerte di gioco comunicate dalla CFCG e dall’Autorità intercantonale al più tardi entro cinque giorni lavorativi.
+I fornitori di servizi d’accesso a Internet[^9] bloccano l’accesso alle offerte di gioco comunicate dalla CFCG e dall’Autorità intercantonale al più tardi entro cinque giorni lavorativi.
 
 ###### Art. 93 Metodo di blocco
 
@@ -1083,7 +1085,7 @@ Può in particolare trattare i seguenti dati personali, compresi i dati degni di
 
 <sup>3</sup> La CFCG garantisce che i dati conservati in forma elettronica o cartacea siano protetti adeguatamente.
 
-<sup>4</sup> Trascorso il termine di cui al capoverso 1, la CFCG garantisce la distruzione dei dati. Sono fatte salve le disposizioni della legge federale del 26 giugno 1998[^9] sull’archiviazione.
+<sup>4</sup> Trascorso il termine di cui al capoverso 1, la CFCG garantisce la distruzione dei dati. Sono fatte salve le disposizioni della legge federale del 26 giugno 1998[^10] sull’archiviazione.
 
 ###### Art. 99 Registro
 
@@ -1140,7 +1142,7 @@ La CFCG può riscuotere un supplemento degli emolumenti fino al 50 per cento per
 
 ###### Art. 108 Scadenza, interessi e prescrizione
 
-La scadenza, gli interessi e la prescrizione sono retti per analogia dall’ordinanza generale dell’8 settembre 2004[^10] sugli emolumenti.
+La scadenza, gli interessi e la prescrizione sono retti per analogia dall’ordinanza generale dell’8 settembre 2004[^11] sugli emolumenti.
 
 ## Sezione 4: Autorità intercantonale di vigilanza e d’esecuzione
 
@@ -1150,7 +1152,7 @@ Per scopi di ricerca e su domanda motivata, l’Autorità intercantonale rende a
 
 ###### Art. 110 Lotta contro la manipolazione di competizioni sportive
 
-<sup>1</sup> L’Autorità intercantonale è designata quale piattaforma nazionale secondo l’articolo 13 della Convenzione del Consiglio d’Europa del 18 settembre 2014[^11] sulla manipolazione delle competizioni sportive.
+<sup>1</sup> L’Autorità intercantonale è designata quale piattaforma nazionale secondo l’articolo 13 della Convenzione del Consiglio d’Europa del 18 settembre 2014[^12] sulla manipolazione delle competizioni sportive.
 
 <sup>2</sup> Quale piattaforma informativa riceve le informazioni sulla lotta contro la manipolazione di competizioni sportive, in particolare su scommesse atipiche o sospette, le raccoglie, le tratta e le trasmette conformemente all’articolo 73.
 
@@ -1289,7 +1291,7 @@ Per consentire la verifica del prodotto lordo dei giochi in linea, le case da gi
 
 <sup>2</sup> A partire dall’esigibilità della tassa, sugli acconti e sulle tasse riscossi in eccesso è concesso un interesse rimunerativo sulle eccedenze d’imposta da restituire.
 
-<sup>3</sup> Le aliquote degli interessi di mora e degli interessi rimunerativi sulle eccedenze d’imposta da restituire corrispondono alle aliquote stabilite dal Dipartimento federale delle finanze in virtù degli articoli 162–164 della legge federale del 14 dicembre 1990[^12] sull’imposta federale diretta.
+<sup>3</sup> Le aliquote degli interessi di mora e degli interessi rimunerativi sulle eccedenze d’imposta da restituire corrispondono alle aliquote stabilite dal Dipartimento federale delle finanze in virtù degli articoli 162–164 della legge federale del 14 dicembre 1990[^13] sull’imposta federale diretta.
 
 ###### Art. 126 Tassazione e riscossione della tassa cantonale (art. 123 cpv. 2 LGD)
 
@@ -1317,11 +1319,11 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 ###### Art. 129 Esclusioni dal gioco secondo il vecchio diritto
 
-Le persone, che, in applicazione dell’articolo 22 capoverso 1 lettere a e b e capoverso 4 della legge del 18 dicembre 1998[^13] sulle case da gioco (LCG), sono iscritte nel registro delle persone escluse dal gioco allestito dalle case da gioco ai sensi dell’articolo 22 capoverso 5 LCG, sono iscritte nel registro delle persone escluse dal gioco secondo l’articolo 82 LGD.
+Le persone, che, in applicazione dell’articolo 22 capoverso 1 lettere a e b e capoverso 4 della legge del 18 dicembre 1998[^14] sulle case da gioco (LCG), sono iscritte nel registro delle persone escluse dal gioco allestito dalle case da gioco ai sensi dell’articolo 22 capoverso 5 LCG, sono iscritte nel registro delle persone escluse dal gioco secondo l’articolo 82 LGD.
 
 ###### Art. 130 Apparecchi automatici per i giochi di destrezza qualificati secondo il vecchio diritto
 
-Gli apparecchi automatici per i giochi di destrezza qualificati in modo definitivo dalla CFCG in virtù della LCG[^14] sono considerati giochi di destrezza automatizzati ai sensi della LGD.
+Gli apparecchi automatici per i giochi di destrezza qualificati in modo definitivo dalla CFCG in virtù della LCG[^15] sono considerati giochi di destrezza automatizzati ai sensi della LGD.
 
 ###### Art. 131 Entrata in vigore
 
@@ -1330,7 +1332,7 @@ Gli apparecchi automatici per i giochi di destrezza qualificati in modo definiti
 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2019, eccettuate le seguenti disposizioni:
 
 - a. gli articoli 92–95 entrano in vigore il 1° luglio 2019;
-- b. gli articoli 41*a* e 41*c* dell’allegato 2 cifra II numero 3 entrano in vigore contemporaneamente agli articoli 11 capoverso 1, 16 capoverso 2<sup>bis</sup> lettera a<sup>bis</sup>, 20*a*, 38 capoverso 3 e 64 capoverso 1 lettera d della modifica del 28 settembre 2018[^15] della legge federale del 13 ottobre 1965[^16] sull’imposta preventiva.
+- b. gli articoli 41*a* e 41*c* dell’allegato 2 cifra II numero 3 entrano in vigore contemporaneamente agli articoli 11 capoverso 1, 16 capoverso 2<sup>bis</sup> lettera a<sup>bis</sup>, 20*a*, 38 capoverso 3 e 64 capoverso 1 lettera d della modifica del 28 settembre 2018[^16] della legge federale del 13 ottobre 1965[^17] sull’imposta preventiva.
 
 <sup>2</sup> Se i risultati della votazione del 10 giugno 2018 sono omologati soltanto dopo il 24 dicembre 2018, la presente ordinanza entra in vigore il 1° gennaio 2020, eccettuate le seguenti disposizioni: gli articoli 41*a* e 41*c* dell’allegato 2 cifra II numero 3 entrano in vigore contemporaneamente agli articoli 11 capoverso 1, 16 capoverso 2<sup>bis</sup> lettera a<sup>bis</sup>, 20*a*, 38 capoverso 3 e 64 capoverso 1 lettera d della modifica del 28 settembre 2018 della legge federale del 13 ottobre 1965 sull’imposta preventiva.
 
@@ -1359,31 +1361,32 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza del 27 maggio 1924[^17] relativa alla legge federale concernente le lotterie e le scommesse professionalmente organizzate;
-- 2. l’ordinanza del 24 settembre 2004[^18] sulle case da gioco.
+- 1. l’ordinanza del 27 maggio 1924[^18] relativa alla legge federale concernente le lotterie e le scommesse professionalmente organizzate;
+- 2. l’ordinanza del 24 settembre 2004[^19] sulle case da gioco.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^19]
+...[^20]
 
-[^1]: RS 935.51
+[^1]: RU 2018 5155 RS 935.51
 [^2]: RS 946.231
 [^3]: RS 946.231
-[^4]: www.fer.ch. Cfr. O del 21 novembre 2012 sulle norme contabili riconosciute (RS 221.432).
+[^4]: www.fer.ch. Cfr. O del 21 nov. 2012 sulle norme contabili riconosciute (RS 221.432).
 [^5]: RS 946.512
 [^6]: RS 235.1
-[^7]: RS 415.0
-[^8]: Nuova espr. giusta l’all. n. 1 dell’O del 18 novembre 2020, in vigore dal 1° gennaio 2021 (RU 2020 6183). Di detta mod. é tenuto conto in tutto il presente testo.
-[^9]: RS 152.1
-[^10]: RS 172.041.1
-[^11]: RS 0.415.4
-[^12]: RS 642.11
-[^13]: [RU 2000 677, 2006 2197 all. n. 133 5599 n. I 15. RU 2018 5103 all. n. I 2]
+[^7]: Nuovo testo giusta l’all. 2 n. II 134 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^8]: RS 415.0
+[^9]: Nuova espr. giusta l’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183). Di detta mod. é tenuto conto in tutto il presente testo.
+[^10]: RS 152.1
+[^11]: RS 172.041.1
+[^12]: RS 0.415.4
+[^13]: RS 642.11
 [^14]: [RU 2000 677, 2006 2197 all. n. 133 5599 n. I 15. RU 2018 5103 all. n. I 2]
-[^15]: FF 2018 5121
-[^16]: RS 642.21
-[^17]: [CS 10 262; RU 1948 1135 art. 1, 1997 2779 n. II 63, 2006 4705 n. II 105, 2007 4477 n. IV 79, 2011 4913 art. 4]
-[^18]: [RU 2004 4395, 2007 3989 all. n. II 9 n. IV 80, 2009 5037, 2010 5545, 2015 4019 all. n. 4, 2017 27]
-[^19]: Le mod. possono essere consultate alla RU 2018 5155.
+[^15]: [RU 2000 677, 2006 2197 all. n. 133 5599 n. I 15. RU 2018 5103 all. n. I 2]
+[^16]: FF 2018 5121
+[^17]: RS 642.21
+[^18]: [CS 10 262; RU 1948 1135 art. 1, 1997 2779 n. II 63, 2006 4705 n. II 105, 2007 4477 n. IV 79, 2011 4913 art. 4]
+[^19]: [RU 2004 4395, 2007 3989 all. n. II 9 n. IV 80, 2009 5037, 2010 5545, 2015 4019 all. n. 4, 2017 27]
+[^20]: Le mod. possono essere consultate alla RU 2018 5155.
