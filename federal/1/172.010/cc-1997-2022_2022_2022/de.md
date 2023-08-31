@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997 (RVOG)"
 short: "RVOG"
 lang: "de"
-version: "2019-12-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20191202/de/xml/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20191202-de-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20230901-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regierungs- und<br>Verwaltungsorganisationsgesetz
 
 (RVOG)
 
-vom 21. März 1997 (Stand am 2. Dezember 2019)
+vom 21. März 1997 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -700,40 +700,52 @@ Die ausserparlamentarischen Kommissionen werden gesamthaft alle vier Jahre anlä
 
 <sup>2</sup> Die Höhe der Entschädigungen ist öffentlich.
 
-## Viertes Kapitel:[^66] Datenbearbeitung
+## Viertes Kapitel:[^66] Bearbeitung von Personendaten und von Daten juristischer Personen[^67]
 
-### 1. Abschnitt: Dokumentation von Schriftverkehr und Geschäften[^67]
+### 1. Abschnitt:[^68] Geschäftsverwaltungssysteme
 
-###### Art. 57h[^68]
+###### Art. 57h Führen von Geschäftsverwaltungssystemen
+
+<sup>1</sup> Für ihre Geschäftsprozesse sowie zur Verwaltung von Dokumenten, einschliesslich der Korrespondenz, führen die Einheiten der Bundesverwaltung und die Parlamentsdienste elektronische Geschäftsverwaltungssysteme.
+
+<sup>2</sup> Soweit im Rahmen der Geschäftsprozesse erforderlich, können sie anderen Bundesbehörden sowie bundesexternen Stellen Zugriff auf ihre eigenen Geschäftsverwaltungssysteme gewähren.
+
+###### Art. 57h<sup>bis</sup> Bearbeitung von Personendaten und von Daten juristischer Personen
 
 <sup>1</sup>
 
-Zur Registrierung, Verwaltung, Indexierung und Kontrolle von Schriftverkehr und Geschäften kann jedes Bundesorgan nach dem Bundesgesetz vom 19. Juni 1992[^69] über den Datenschutz ein Informations- und Dokumentationssystem führen. Dieses System kann besonders schützenswerte Daten und Persönlichkeitsprofile enthalten, soweit sich diese aus dem Schriftverkehr oder aus der Art des Geschäftes ergeben. Das betreffende Bundesorgan kann Personendaten nur speichern, wenn sie dazu dienen:
+Personendaten, einschliesslich besonders schützenswerter Personendaten im Sinne des Datenschutzgesetzes vom 25. September 2020[^69] (DSG), sowie Daten juristischer Personen, einschliesslich besonders schützenswerter Daten im Sinne von Artikel 57*r* Absatz 2 des vorliegenden Gesetzes, dürfen in Geschäftsverwaltungssystemen bearbeitet werden, wenn sie dazu dienen:
 
-- a. seine Geschäfte zu bearbeiten;
-- b. die Arbeitsabläufe zu organisieren;
-- c. festzustellen, ob es Daten über eine bestimmte Person bearbeitet;
+- a. Geschäfte zu bearbeiten;
+- b. Arbeitsabläufe zu organisieren;
+- c. festzustellen, ob Daten über eine bestimmte Person bearbeitet werden;
 - d. den Zugang zur Dokumentation zu erleichtern.
 
-<sup>2</sup> Zu den Personendaten haben ausschliesslich Mitarbeiterinnen und Mitarbeiter des betreffenden Bundesorgans Zugang, und dies nur soweit sie sie zur Erfüllung ihrer Aufgabe brauchen.
+<sup>2</sup> Anderen Bundesbehörden und bundesexternen Stellen darf Zugriff auf Personendaten, einschliesslich besonders schützenswerter Personendaten im Sinne des DSG, sowie auf Daten juristischer Personen, einschliesslich besonders schützenswerter Daten juristischer Personen im Sinne von Artikel 57*r* Absatz 2 des vorliegenden Gesetzes, gewährt werden, wenn die für die Bekanntgabe erforderliche gesetzliche Grundlage vorhanden ist.
 
-<sup>3</sup> Der Bundesrat erlässt Ausführungsbestimmungen zu Organisation und Betrieb dieser Informations- und Dokumentationssysteme sowie zum Schutz der darin erfassten Personendaten.
+<sup>3</sup> Geschäftsverwaltungssysteme können besonders schützenswerte Personendaten im Sinne des DSG sowie besonders schützenswerte Daten juristischer Personen im Sinne von Artikel 57*r* Absatz 2 des vorliegenden Gesetzes enthalten, soweit sich diese aus dem Schriftverkehr oder aus der Art eines Geschäftes oder Dokumentes ergeben.
 
-### 2. Abschnitt:[^70] Bearbeitung von Personendaten bei der Nutzung der elektronischen Infrastruktur
+<sup>4</sup> Zugriff auf besonders schützenswerte Personendaten im Sinne des DSG sowie auf besonders schützenswerte Daten juristischer Personen im Sinne von Artikel 57*r* Absatz 2 des vorliegenden Gesetzes darf nur Personen gewährt werden, die diesen zur Erfüllung ihrer Aufgabe benötigen.
 
-###### Art. 57i Verhältnis zu anderem Bundesrecht
+###### Art. 57h<sup>ter</sup> Ausführungsbestimmungen
 
-Die Vorschriften dieses Abschnittes gelten nicht, wenn ein anderes Bundesgesetz die Bearbeitung der bei der Nutzung der elektronischen Infrastruktur anfallenden Personendaten regelt.
+Der Bundesrat erlässt die Ausführungsbestimmungen, insbesondere zur Organisation und zum Betrieb der Geschäftsverwaltungssysteme sowie zum Schutz der darin erfassten Personendaten und Daten juristischer Personen.
 
-###### Art. 57j Grundsätze
+### 2. Abschnitt:[^70] Bearbeitung von Personendaten und von Daten juristischer Personen bei der Nutzung der elektronischen Infrastruktur[^71]
 
-<sup>1</sup> Bundesorgane nach dem Bundesgesetz vom 19. Juni 1992[^71] über den Datenschutz dürfen Personendaten, die bei der Nutzung ihrer oder der in ihrem Auftrag betriebenen elektronischen Infrastruktur anfallen, nicht aufzeichnen und auswerten, ausser wenn dies zu den in den Artikeln 57*l–*57*o* aufgeführten Zwecken nötig ist.
+###### Art. 57i[^72] Verhältnis zu anderem Bundesrecht
 
-<sup>2</sup> Die Datenbearbeitung nach diesem Abschnitt kann auch besonders schützenswerte Personendaten und Persönlichkeitsprofile umfassen.
+Die Vorschriften dieses Abschnitts gelten nicht, wenn ein anderes Bundesgesetz die Bearbeitung der bei der Nutzung der elektronischen Infrastruktur anfallenden Personendaten und Daten juristischer Personen regelt.
+
+###### Art. 57j[^73] Grundsätze
+
+<sup>1</sup> Bundesorgane nach dem DSG[^74] dürfen Personendaten und Daten juristischer Personen, die bei der Nutzung ihrer oder der in ihrem Auftrag betriebenen elektronischen Infrastruktur anfallen, nicht aufzeichnen und auswerten, ausser wenn dies zu den in den Artikeln 57*l*–57*o* des vorliegenden Gesetzes aufgeführten Zwecken nötig ist.
+
+<sup>2</sup> Die Datenbearbeitung nach diesem Abschnitt kann auch besonders schützenswerte Personendaten im Sinne des DSG sowie besonders schützenswerte Daten juristischer Personen im Sinne von Artikel 57*r* Absatz 2 des vorliegenden Gesetzes umfassen.
 
 ###### Art. 57k Elektronische Infrastruktur
 
-Die elektronische Infrastruktur umfasst sämtliche stationären oder mobilen Anlagen und Geräte, die Personendaten aufzeichnen können; zu ihr gehören insbesondere:
+Die elektronische Infrastruktur umfasst sämtliche stationären oder mobilen Anlagen und Geräte, die Personendaten und Daten juristischer Personen aufzeichnen können; zu ihr gehören insbesondere:[^75]
 
 - a. Datenverarbeitungsanlagen, Netzwerkkomponenten sowie Software;
 - b. Datenspeicher;
@@ -743,9 +755,9 @@ Die elektronische Infrastruktur umfasst sämtliche stationären oder mobilen Anl
 - f. Systeme für die Zugangs- und Raumkontrolle;
 - g. Systeme der Geolokalisierung.
 
-###### Art. 57l Aufzeichnung von Personendaten
+###### Art. 57l Aufzeichnung von Personendaten und von Daten juristischer Personen[^76]
 
-Die Bundesorgane dürfen Personendaten, die bei der Nutzung der elektronischen Infrastruktur anfallen, zu folgenden Zwecken aufzeichnen:
+Die Bundesorgane dürfen Personendaten und Daten juristischer Personen, die bei der Nutzung der elektronischen Infrastruktur anfallen, zu folgenden Zwecken aufzeichnen:[^77]
 
 - a. alle Daten, einschliesslich des Inhalts elektronischer Post: zu deren Sicherung (Backups);
 - b.
@@ -753,7 +765,7 @@ Die Bundesorgane dürfen Personendaten, die bei der Nutzung der elektronischen I
   - 1. zur Aufrechterhaltung der Informations- und Dienstleistungssicherheit,
   - 2. zur technischen Wartung der elektronischen Infrastruktur,
   - 3. zur Kontrolle der Einhaltung von Nutzungsreglementen,
-  - 4. zum Nachvollzug des Zugriffs auf Datensammlungen,
+  - 4.[^78] zum Nachvollzug des Zugriffs auf die elektronische Infrastruktur,
   - 5. zur Erfassung der Kosten, die durch die Benutzung der elektronischen Infrastruktur entstehen;
 - c. die Daten über die Arbeitszeiten des Personals: zur Bewirtschaftung der Arbeitszeit;
 - d. die Daten über das Betreten oder Verlassen von Gebäuden und Räumen der Bundesorgane und über den Aufenthalt darin: zur Gewährleistung der Sicherheit.
@@ -807,6 +819,53 @@ Der Bundesrat regelt insbesondere:
 
 <sup>3</sup> Soweit Daten von Mitgliedern der Bundesversammlung oder des Personals der Parlamentsdienste betroffen sind, werden diese Ausführungsbestimmungen angewendet, sofern nicht eine Verordnung der Bundesversammlung etwas anderes bestimmt.
 
+### 3. Abschnitt:[^79] Bearbeitung von Daten juristischer Personen
+
+###### Art. 57r Bearbeitung von Daten juristischer Personen
+
+<sup>1</sup> Bundesorgane dürfen Daten juristischer Personen, einschliesslich besonders schützenswerter Daten, bearbeiten, soweit die Erfüllung ihrer in einem Gesetz im formellen Sinn umschriebenen Aufgaben dies erfordert.
+
+<sup>2</sup>
+
+Besonders schützenswerte Daten juristischer Personen sind:
+
+- a. Daten über verwaltungs- und strafrechtliche Verfolgungen und Sanktionen;
+- b. Daten über Berufs-, Geschäfts- und Fabrikationsgeheimnisse.
+
+###### Art. 57s Bekanntgabe von Daten juristischer Personen
+
+<sup>1</sup> Bundesorgane dürfen Daten juristischer Personen bekannt geben, wenn eine gesetzliche Grundlage dies vorsieht.
+
+<sup>2</sup> Sie dürfen besonders schützenswerte Daten juristischer Personen nur bekannt geben, wenn ein Gesetz im formellen Sinn dies vorsieht.
+
+<sup>3</sup>
+
+Sie dürfen Daten juristischer Personen in Abweichung von den Absätzen 1 und 2 im Einzelfall bekannt geben, wenn eine der folgenden Voraussetzungen erfüllt ist:
+
+- a. Die Bekanntgabe der Daten ist für das Bundesorgan oder für die Empfängerin oder den Empfänger zur Erfüllung einer gesetzlichen Aufgabe unentbehrlich.
+- b. Die betroffene juristische Person hat in die Bekanntgabe eingewilligt.
+- c. Die Empfängerin oder der Empfänger macht glaubhaft, dass die betroffene juristische Person die Einwilligung verweigert oder Widerspruch gegen die Bekanntgabe einlegt, um ihr oder ihm die Durchsetzung von Rechtsansprüchen oder die Wahrnehmung anderer schutzwürdiger Interessen zu verwehren; der betroffenen juristischen Person ist vorgängig Gelegenheit zur Stellungnahme zu geben, es sei denn, dies ist unmöglich oder mit unverhältnismässigem Aufwand verbunden.
+
+<sup>4</sup>
+
+Sie dürfen Daten juristischer Personen darüber hinaus im Rahmen der behördlichen Information der Öffentlichkeit von Amtes wegen oder gestützt auf das Öffentlichkeitsgesetz vom 17. Dezember 2004[^80] bekannt geben, wenn:
+
+- a. die Daten im Zusammenhang mit der Erfüllung öffentlicher Aufgaben stehen; und
+- b. an der Bekanntgabe ein überwiegendes öffentliches Interesse besteht.
+
+<sup>5</sup> Sie dürfen Daten juristischer Personen mittels automatisierter Informations- und Kommunikationsdienste allgemein zugänglich machen, wenn eine Rechtsgrundlage die Veröffentlichung dieser Daten vorsieht oder wenn sie Daten gestützt auf Absatz 4 bekannt geben. Besteht kein öffentliches Interesse mehr daran, die Daten allgemein zugänglich zu machen, so werden die betreffenden Daten aus dem automatisierten Informations- und Kommunikationsdienst gelöscht.
+
+<sup>6</sup>
+
+Die Bundesorgane lehnen die Bekanntgabe ab, schränken sie ein oder verbinden sie mit Auflagen, wenn:
+
+- a. wesentliche öffentliche Interessen oder offensichtlich schutzwürdige Interessen der betroffenen juristischen Person es verlangen; oder
+- b. gesetzliche Geheimhaltungspflichten oder besondere Vorschriften zum Schutz von Daten juristischer Personen es verlangen.
+
+###### Art. 57t Rechte der juristischen Personen
+
+Das anwendbare Verfahrensrecht regelt die Rechte der betroffenen juristischen Personen.
+
 # Fünfter Titel: Einzel- und Schlussbestimmungen
 
 ## Erstes Kapitel: Rechtsstellung
@@ -825,9 +884,9 @@ Den Mitgliedern des Bundesrates und dem Bundeskanzler oder der Bundeskanzlerin i
 
 <sup>2</sup> Sie dürfen auch nicht bei Organisationen, die einer wirtschaftlichen Tätigkeit nachgehen, die Stellung von Direktoren und Direktorinnen oder Geschäftsführern und Geschäftsführerinnen oder von Mitgliedern der Verwaltung, der Aufsichtsstelle oder der Kontrollstelle einnehmen.
 
-<sup>3</sup> Den Mitgliedern des Bundesrates sowie dem Bundeskanzler oder der Bundeskanzlerin ist die Ausübung einer amtlichen Funktion für einen ausländischen Staat sowie die Annahme von Titeln und Orden ausländischer Behörden verboten.[^72]
+<sup>3</sup> Den Mitgliedern des Bundesrates sowie dem Bundeskanzler oder der Bundeskanzlerin ist die Ausübung einer amtlichen Funktion für einen ausländischen Staat sowie die Annahme von Titeln und Orden ausländischer Behörden verboten.[^81]
 
-###### Art. 61[^73] Unvereinbarkeit in der Person
+###### Art. 61[^82] Unvereinbarkeit in der Person
 
 <sup>1</sup>
 
@@ -839,11 +898,11 @@ Nicht gleichzeitig Mitglieder des Bundesrates sein können:
 
 <sup>2</sup> Diese Bestimmung gilt zwischen dem Bundeskanzler oder der Bundeskanzlerin und den Mitgliedern des Bundesrates sinngemäss.
 
-###### Art. 61a[^74]
+###### Art. 61a[^83]
 
-## Zweites Kapitel: Genehmigung kantonaler Erlasse[^75]
+## Zweites Kapitel: Genehmigung kantonaler Erlasse[^84]
 
-###### Art. 61b[^76]
+###### Art. 61b[^85]
 
 <sup>1</sup> Soweit ein Bundesgesetz es vorsieht, unterbreiten die Kantone dem Bund ihre Gesetze und Verordnungen zur Genehmigung; die Genehmigung ist Voraussetzung der Gültigkeit.
 
@@ -851,9 +910,9 @@ Nicht gleichzeitig Mitglieder des Bundesrates sein können:
 
 <sup>3</sup> In streitigen Fällen entscheidet der Bundesrat. Er kann die Genehmigung auch mit Vorbehalt erteilen.
 
-## Drittes Kapitel: Information über Verträge der Kantone unter sich <br>oder mit dem Ausland[^77]
+## Drittes Kapitel: Information über Verträge der Kantone unter sich <br>oder mit dem Ausland[^86]
 
-###### Art. 61c[^78] Informationspflicht
+###### Art. 61c[^87] Informationspflicht
 
 <sup>1</sup> Die Kantone, die unter sich oder mit dem Ausland Verträge schliessen (Vertragskantone), informieren den Bund. Über Verträge mit dem Ausland informieren sie den Bund vor deren Abschluss. Bund und Kantone suchen einvernehmliche Lösungen.
 
@@ -864,7 +923,7 @@ Von der Informationspflicht ausgenommen sind Verträge, die:
 - a. dem Vollzug von Verträgen dienen, über die der Bund informiert wurde;
 - b. sich in erster Linie an die Behörden richten oder administrativ-technische Fragen regeln.
 
-###### Art. 62<sup>[^79]</sup> Verfahren
+###### Art. 62<sup>[^88]</sup> Verfahren
 
 <sup>1</sup> Der Bund orientiert über die Verträge, die ihm zur Kenntnis gebracht wurden, im Bundesblatt.
 
@@ -874,7 +933,7 @@ Von der Informationspflicht ausgenommen sind Verträge, die:
 
 <sup>4</sup> Wird keine Einigung erzielt, so können der Bundesrat und die Drittkantone innert sechs Monaten seit der Orientierung nach Absatz 1 bei der Bundesversammlung Einsprache erheben.
 
-## Viertes Kapitel:[^80] Konzentriertes Entscheidverfahren
+## Viertes Kapitel:[^89] Konzentriertes Entscheidverfahren
 
 ###### Art. 62a Anhörung
 
@@ -902,7 +961,7 @@ Von der Informationspflicht ausgenommen sind Verträge, die:
 
 <sup>2</sup> Sofern eine dieser Fristen nicht eingehalten werden kann, teilt die Leitbehörde dem Gesuchsteller unter Angabe der Gründe mit, wann der Entscheid getroffen werden kann.
 
-## Fünftes Kapitel:[^81] Steuerbefreiung und Schutz des Eigentums des Bundes
+## Fünftes Kapitel:[^90] Steuerbefreiung und Schutz des Eigentums des Bundes
 
 ###### Art. 62d Steuerbefreiung
 
@@ -914,21 +973,21 @@ Die Eidgenossenschaft sowie ihre Anstalten, Betriebe und unselbstständigen Stif
 
 <sup>2</sup> Vorschriften der Kantone und Gemeinden über Versicherungspflichten gelten nicht für den Bund.
 
-## Sechstes Kapitel:[^82] Hausrecht
+## Sechstes Kapitel:[^91] Hausrecht
 
 ###### Art. 62f
 
 Der Bund übt das Hausrecht in seinen Gebäuden aus.
 
-## Siebtes Kapitel:[^83] Schlussbestimmungen
+## Siebtes Kapitel:[^92] Schlussbestimmungen
 
 ###### Art. 63 Aufhebung des Verwaltungsorganisationsgesetzes
 
-Das Bundesgesetz vom 19. September 1978[^84] über die Organisation und die Geschäftsführung des Bundesrates und der Bundesverwaltung wird aufgehoben.
+Das Bundesgesetz vom 19. September 1978[^93] über die Organisation und die Geschäftsführung des Bundesrates und der Bundesverwaltung wird aufgehoben.
 
-###### Art. 64[^85]
+###### Art. 64[^94]
 
-###### Art. 65[^86]
+###### Art. 65[^95]
 
 ###### Art. 66 Referendum und Inkrafttreten
 
@@ -936,13 +995,13 @@ Das Bundesgesetz vom 19. September 1978[^84] über die Organisation und die Gesc
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 1997[^87]
+Datum des Inkrafttretens: 1. Oktober 1997[^96]
 
 Anhang
 
 # Änderung von anderen Bundesgesetzen
 
-…[^88]
+…[^97]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2010 (Datenschutz bei der Benutzung der elektronischen Infrastruktur), in Kraft seit 1. April 2012 (AS 2012 941; BBl 2009 8513).
@@ -1010,25 +1069,34 @@ Anhang
 [^64]: Eingefügt durch Ziff. I des BG vom 20. März 2008 (Neuordnung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2009 (AS 2008 5941; BBl 2007 6641).
 [^65]: In Kraft seit 1. Jan. 2010 (AS 2009 6135).
 [^66]: Ursprünglich 3. Kap. Eingefügt durch Ziff. I des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
-[^67]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2010 (Datenschutz bei der Benutzung der elektronischen Infrastruktur), in Kraft seit 1. April 2012 (AS 2012 941; BBl 2009 8513).
-[^68]: Ursprünglich Art. 57a.
+[^67]: Fassung gemäss Anhang 1 Ziff. II 13 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^68]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2010 (Datenschutz bei der Benutzung der elektronischen Infrastruktur) (AS 2012 941; BBl 2009 8513). Fassung gemäss Anhang 1 Ziff. II 13 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^69]: SR 235.1
 [^70]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2010 (Datenschutz bei der Benutzung der elektronischen Infrastruktur), in Kraft seit 1. April 2012 (AS 2012 941; BBl 2009 8513).
-[^71]: SR 235.1
-[^72]: Eingefügt durch Ziff. I 2 des BG vom 23. Juni 2000 über Titel und Orden ausländischer Behörden, in Kraft seit 1. Febr. 2001 (AS 2001 114; BBl 1999 7922).
-[^73]: Fassung gemäss Anhang Ziff. 4 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^74]: Eingefügt durch Anhang Ziff. II 3 des Parlamentsgesetzes vom 13. Dez. 2002 (AS 2003 3543; BBl 2001 3467 5428). Aufgehoben durch Anhang Ziff. 2 des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), mit Wirkung seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
-[^75]: Ursprünglich vor Art. 62. Fassung gemäss Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006 (AS 2006 1265; BBl 2004 7103).
-[^76]: Ursprünglich Art. 62, anschliessend Art. 61a. Fassung gemäss Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006 (AS 2006 1265; BBl 2004 7103).
-[^77]: Eingefügt durch Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006 (AS 2006 1265; BBl 2004 7103).
-[^78]: Eingefügt durch Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006 (AS 2006 1265; BBl 2004 7103).
-[^79]: Eingefügt durch Ziff. I des BG vom 8. Okt. 1999 (AS 2000 289; BBl 1999 7922). Fassung gemäss Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006 (AS 2006 1265; BBl 2004 7103).
-[^80]: Ursprünglich Zweites Kapitelbis. Eingefügt durch Ziff. I 1 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^81]: Ursprünglich Zweites Kapitelter. Eingefügt durch Anhang Ziff. II 3 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (AS 2003 3543; BBl 2001 3467 5428).
-[^82]: Ursprünglich Zweites Kapitelquater. Eingefügt durch Anhang Ziff. II 3 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (AS 2003 3543; BBl 2001 3467 5428).
-[^83]: Ursprünglich Drittes Kapitel.
-[^84]: [AS 1979 114, 1983 170931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808, 1989 2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288 Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4093 Anhang Ziff. 2 4362 Art. 1 5050 Anhang Ziff. 1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1]
-[^85]: Aufgehoben durch Ziff. I des BG vom 22. März 2002 über die Anpassung von Organisationsbestimmungen des Bundesrechts, mit Wirkung seit 1. Febr. 2003 (AS 2003 187; BBl 2001 3845).
-[^86]: Aufgehoben durch Art. 65 Ziff. 2 des Finanzhaushaltgesetzes vom 7. Okt. 2005, mit Wirkung seit 1. Mai 2006 (AS 2006 1275; BBl 2005 5).
-[^87]: BRB vom 3. Sept. 1997
-[^88]: Die Änderungen können unter AS 1997 2022 konsultiert werden.
+[^71]: Fassung gemäss Anhang 1 Ziff. II 13 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^72]: Fassung gemäss Anhang 1 Ziff. II 13 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^73]: Fassung gemäss Anhang 1 Ziff. II 13 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^74]: SR 235.1
+[^75]: Fassung gemäss Anhang 1 Ziff. II 13 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^76]: Fassung gemäss Anhang 1 Ziff. II 13 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^77]: Fassung gemäss Anhang 1 Ziff. II 13 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^78]: Fassung gemäss Anhang 1 Ziff. II 13 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^79]: Eingefügt durch Anhang 1 Ziff. II 13 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^80]: SR 152.3
+[^81]: Eingefügt durch Ziff. I 2 des BG vom 23. Juni 2000 über Titel und Orden ausländischer Behörden, in Kraft seit 1. Febr. 2001 (AS 2001 114; BBl 1999 7922).
+[^82]: Fassung gemäss Anhang Ziff. 4 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^83]: Eingefügt durch Anhang Ziff. II 3 des Parlamentsgesetzes vom 13. Dez. 2002 (AS 2003 3543; BBl 2001 3467 5428). Aufgehoben durch Anhang Ziff. 2 des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), mit Wirkung seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
+[^84]: Ursprünglich vor Art. 62. Fassung gemäss Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006 (AS 2006 1265; BBl 2004 7103).
+[^85]: Ursprünglich Art. 62, anschliessend Art. 61a. Fassung gemäss Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006 (AS 2006 1265; BBl 2004 7103).
+[^86]: Eingefügt durch Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006 (AS 2006 1265; BBl 2004 7103).
+[^87]: Eingefügt durch Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006 (AS 2006 1265; BBl 2004 7103).
+[^88]: Eingefügt durch Ziff. I des BG vom 8. Okt. 1999 (AS 2000 289; BBl 1999 7922). Fassung gemäss Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006 (AS 2006 1265; BBl 2004 7103).
+[^89]: Ursprünglich Zweites Kapitelbis. Eingefügt durch Ziff. I 1 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^90]: Ursprünglich Zweites Kapitelter. Eingefügt durch Anhang Ziff. II 3 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (AS 2003 3543; BBl 2001 3467 5428).
+[^91]: Ursprünglich Zweites Kapitelquater. Eingefügt durch Anhang Ziff. II 3 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (AS 2003 3543; BBl 2001 3467 5428).
+[^92]: Ursprünglich Drittes Kapitel.
+[^93]: [AS 1979 114; 1983 170,931 Art. 59 Ziff. 2; 1985 699; 1987 226 Ziff. II 2, 808; 1989 2116; 1990 3 Art. 1, 1530 Ziff. II 1, 1587 Art. 1; 1991 362 Ziff. I; 1992 2 Art. 1, 288 Anhang Ziff. 2, 510, 581 Anhang Ziff. 2; 1993 1770; 1995 978, 4093 Anhang Ziff. 2, 4362 Art. 1, 5050 Anhang Ziff. 1; 1996 546 Anhang Ziff. 1, 1486, 1498 Anhang Ziff. 1]
+[^94]: Aufgehoben durch Ziff. I des BG vom 22. März 2002 über die Anpassung von Organisationsbestimmungen des Bundesrechts, mit Wirkung seit 1. Febr. 2003 (AS 2003 187; BBl 2001 3845).
+[^95]: Aufgehoben durch Art. 65 Ziff. 2 des Finanzhaushaltgesetzes vom 7. Okt. 2005, mit Wirkung seit 1. Mai 2006 (AS 2006 1275; BBl 2005 5).
+[^96]: BRB vom 3. Sept. 1997
+[^97]: Die Änderungen können unter AS 1997 2022 konsultiert werden.
