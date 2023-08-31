@@ -4,18 +4,18 @@ sr: "455.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/563"
 title: "Ordonnance du 1er septembre 2010 sur le système informatique relatif aux expériences sur animaux (Ordonnance animex-ch)"
 lang: "fr"
-version: "2022-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/563/20220201/fr/xml/fedlex-data-admin-ch-eli-cc-2010-563-20220201-fr-xml-7.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/563/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2010-563-20230901-fr-xml-6.xml"
 format: "akn"
 ---
 
 455.61
 
-Ordonnance <br>sur le système informatique relatif aux expériences<br>sur animaux
+Ordonnance <br>sur le système informatique relatif <br>aux expériences sur animaux
 
-(Ordonnance animex-ch)**[^1]**
+(Ordonnance animex-ch)[^1]
 
-du 1<sup>er</sup> septembre 2010 (Etat le 1<sup>er</sup> février 2022)
+du 1<sup>er</sup> septembre 2010 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -130,7 +130,7 @@ Le système informatique animex-ch contient les types de données suivants:[^12]
 - a. *données fixes relatives aux personnes, aux instituts, aux laboratoires et aux animaleries:*les données indispensables pour accéder au système ou pour identifier les personnes, les instituts, les laboratoires et les animaleries;
 - b.[^13] *données collectées dans le cadre de l’exécution:* les demandes, les autorisations et autres décisions, les rapports, les notifications, les résultats des contrôles, ainsi que les éventuelles instructions administratives, les questions posées et réponses données dans le cadre des procédures d’autorisation et de surveillance des expériences sur animaux et des animaleries, les documents relatifs à la gestion des attestations de la formation de base et de la formation qualifiante et les renvois à d’autres décisions cantonales émises dans le domaine de l’expérimentation animale et des animaleries;
 - c.[^14] *données système:* données servant à la gestion et à l’adaptation du système informatique aux besoins des autorités d’exécution, à savoir les listes de références visées à l’annexe 1, ch. 4, les profils, le matériel d’information, les phrases types, les textes explicatifs et des données semblables;
-- d.[^15] *données histor**isées:* données qui permettent de suivre les modifications apportées à une demande, à une autorisation, à une décision, à un rapport, à une notification ou aux rôles d’utilisateur.
+- d.[^15] *données historisées:* données qui permettent de suivre les modifications apportées à une demande, à une autorisation, à une décision, à un rapport, à une notification ou aux rôles d’utilisateur.
 
 <sup>2</sup> Les autorités cantonales, les membres des commissions cantonales de l’expérimentation animale et l’OSAV peuvent rédiger des notes de travail relatives aux différents dossiers.
 
@@ -240,9 +240,9 @@ L’OSAV et les autorités cantonales veillent au respect des dispositions sur l
 
 ###### Art. 18 Droits des personnes concernées
 
-<sup>1</sup> Les droits des personnes dont les données sont traitées dans le système informatique animex-ch, notamment les droits d’information, de rectification ou d’effacement des données, sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^26].
+<sup>1</sup> Les droits des personnes dont les données sont traitées dans animex-ch, notamment les droits d’information, de rectification ou de destruction des données, sont régis par la loi fédérale du 25 septembre 2020 sur la protection des données[^26].[^27]
 
-<sup>2</sup> Si une personne veut faire valoir ses droits, elle doit prouver son identité et déposer une demande écrite à l’autorité d’exécution de son canton de domicile ou à l’OSAV.
+<sup>2</sup> Si une personne veut faire valoir ses droits, elle adresse une demande à l’autorité d’exécution de son canton de domicile ou à l’OSAV dans la forme prévue à l’art. 16 de l’ordonnance du 31 août 2022 sur la protection des données[^28].[^29]
 
 <sup>3</sup> L’autorité cantonale concernée et l’OSAV s’informent mutuellement des demandes reçues.
 
@@ -252,17 +252,17 @@ L’institut, le laboratoire, l’animalerie ou l’autorité qui a saisi les do
 
 ###### Art. 20 Sécurité informatique
 
-<sup>1</sup> Les mesures pour garantir la sécurité informatique sont régies par l’ordonnance du 27 mai 2020 sur les cyberrisques[^27].[^28]
+<sup>1</sup> Les mesures pour garantir la sécurité informatique sont régies par l’ordonnance du 27 mai 2020 sur les cyberrisques[^30].[^31]
 
 <sup>2</sup> L’OSAV veille à ce que les dispositions régissant la sécurité informatique soient intégrées dans les conventions d’utilisation conclues avec les cantons, les instituts, les laboratoires et les animaleries et dans les conventions passées avec des fournisseurs de prestations.
 
 <sup>3</sup> Les cantons veillent à la sécurité informatique au niveau de l’autorité cantonale et des membres de la commission cantonale de l’expérimentation animale.
 
-###### Art. 21[^29] Conservation, archivage et effacement des données
+###### Art. 21[^32] Conservation, archivage et effacement des données
 
 <sup>1</sup> Les données du système informatique animex-ch peuvent être conservées 30 ans au plus.
 
-<sup>2</sup> L’archivage est régi par les dispositions de la loi fédérale du 26 juin 1998 sur l’archivage[^30].
+<sup>2</sup> L’archivage est régi par les dispositions de la loi fédérale du 26 juin 1998 sur l’archivage[^33].
 
 <sup>3</sup> Les données anonymisées peuvent être conservées dans le système informatique au-delà du délai prévu à l’al. 1.
 
@@ -280,7 +280,7 @@ Les frais liés à des fonctionnalités spéciales du système informatique anim
 
 ###### Art. 24 Exécution
 
-Le Département fédéral de l’intérieur[^31] peut édicter des dispositions d’exécution.
+Le Département fédéral de l’intérieur[^34] peut édicter des dispositions d’exécution.
 
 ###### Art. 25 Modification du droit en vigueur
 
@@ -295,7 +295,7 @@ La modification du droit en vigueur est réglée à l’annexe 2.
 Les dispositions suivantes entrent en vigueur le 1<sup>er</sup> janvier 2012:
 
 - a. l’art. 22;
-- b. l’art. 24*b* de l’ordonnance du 30 octobre 1985 concernant les émoluments perçus par l’Office vétérinaire fédéral**[^32]** dans la version figurant à l’annexe 2, ch. 2 de la présente ordonnance.
+- b. l’art. 24*b* de l’ordonnance du 30 octobre 1985 concernant les émoluments perçus par l’Office vétérinaire fédéral**[^35]** dans la version figurant à l’annexe 2, ch. 2 de la présente ordonnance.
 
 Annexe 1
 
@@ -389,46 +389,46 @@ Si, durant une étape du traitement des données, plusieurs personnes ont un dro
 | 5.1 | Informations sur l’institut, le laboratoire ou l’animalerie (art. 10, al. 1, let. a) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 5.1.1 | Nom, adresse, identificateur fédéral de bâtiment, langue, téléphone, fax, courriel | INST, A, VC | X | R | R | R | R | R | R | R | R | R | W | R | W | R |
 | 5.2 | Informations sur les personnes (art. 10, al. 1, let. a) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 5.2.1 | Civilité, nom, prénom, date de naissance, numéro de bureau, téléphone, fax, portable, courriel, rôles du système, reconnaissances, titre, fonction, formations de base et formations qualifiantes, bâtiment | INST, A, VC | X | W | R[^33] | W | R[^34] | R[^35] | R[^36] | R[^37] | W | W | W | R[^38] | W | W |
+| 5.2.1 | Civilité, nom, prénom, date de naissance, numéro de bureau, téléphone, fax, portable, courriel, rôles du système, reconnaissances, titre, fonction, formations de base et formations qualifiantes, bâtiment | INST, A, VC | X | W | R[^36] | W | R[^37] | R[^38] | R[^39] | R[^40] | W | W | W | R[^41] | W | W |
 | 5.2.2 | Rattachement à l’institut, au laboratoire ou à l’animalerie et rôle subordonné de collaborateurs dans le propre domaine | INST, A, VC | X | W | R | W | R | R | R | R | W | W | W | R | W | W |
 | 5.3 | Données relatives aux autorisations de pratiquer des expériences sur animaux (art. 10, al. 1, let. b et 2) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 5.3.1 | Établissement de la demande d’autorisation (formulaire A et annexes) par l’institut ou le laboratoire pendant la phase de projet | INST | X | – | – | W | W | – | W | – | W[^39] | – | – | – | – | – |
-| 5.3.2 | Transmission de la demande d’autorisation à l’autorité cantonale | INST | X[^40] | – | – | W[^41] | W[^42] | – | – | – | W | – | – | – | – | – |
-| 5.3.3 | Réception de la demande d’autorisation (formulaire A et annexes) par l’autorité cantonale | VC | X | – | – | R | R | – | R | – | R | – | W[^43] | – | – | – |
+| 5.3.1 | Établissement de la demande d’autorisation (formulaire A et annexes) par l’institut ou le laboratoire pendant la phase de projet | INST | X | – | – | W | W | – | W | – | W[^42] | – | – | – | – | – |
+| 5.3.2 | Transmission de la demande d’autorisation à l’autorité cantonale | INST | X[^43] | – | – | W[^44] | W[^45] | – | – | – | W | – | – | – | – | – |
+| 5.3.3 | Réception de la demande d’autorisation (formulaire A et annexes) par l’autorité cantonale | VC | X | – | – | R | R | – | R | – | R | – | W[^46] | – | – | – |
 | 5.3.4 | Notes de travail du CO | VC | – | – | – | – | – | – | – | – | – | – | W | – | – | – |
-| 5.3.5 | Questions/instructions relatives au formulaire A posées par l’autorité cantonale ou par la commission cantonale de l’expérimentation animale (ci-après commission) | VC, COM | – | – | – | – | – | – | – | – | – | – | W | W[^44] | – | – |
+| 5.3.5 | Questions/instructions relatives au formulaire A posées par l’autorité cantonale ou par la commission cantonale de l’expérimentation animale (ci-après commission) | VC, COM | – | – | – | – | – | – | – | – | – | – | W | W[^47] | – | – |
 | 5.3.6 | Réponse aux questions / traitement des instructions relatives au formulaire A par l’institut ou le laboratoire | INST | X | – | – | W | W | – | W | – | W | – | R | R | – | – |
 | 5.3.7 | Demande adressée à la commission d’examiner la demande d’autorisation (y compris annexes) | VC | – | – | – | – | – | – | – | – | – | – | W | R | – | – |
 | 5.3.8 | Préavis de décision (y compris annexes) soumis par la commission à l’autorité cantonale | COM | – | – | – | – | – | – | – | – | – | – | R | W | – | – |
-| 5.3.9 | Établissement par l’autorité cantonale de la décision relative à l’expérience (formulaire AB et annexes) | VC | – | – | – | – | – | – | – | – | – | – | W[^45] | – | – | – |
-| 5.3.10 | Notification de la décision relative à l’expérience (formulaire AB, y compris formulaire A, annexes et préavis de la commission) | VC | X | R[^46] | – | R | R | – | R | – | R | – | W[^47] | R[^48] | R[^49] | – |
+| 5.3.9 | Établissement par l’autorité cantonale de la décision relative à l’expérience (formulaire AB et annexes) | VC | – | – | – | – | – | – | – | – | – | – | W[^48] | – | – | – |
+| 5.3.10 | Notification de la décision relative à l’expérience (formulaire AB, y compris formulaire A, annexes et préavis de la commission) | VC | X | R[^49] | – | R | R | – | R | – | R | – | W[^50] | R[^51] | R[^52] | – |
 | 5.3.11 | Notes de travail du FVO | OSAV | – | – | – | – | – |  |  |  | – | – | – | – | W | – |
 | 5.4 | Données relatives aux autorisations d’exploiter une animalerie et autorisations simplifiées de produire des animaux génétiquement modifiés avec des méthodes reconnues (art. 10, al. 1, let. b et 2) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 5.4.1 | Établissement de la demande d’autorisation (formulaire H ou G et annexes) par l’animalerie pendant la phase de projet | A | X | W | R | – | – | R[^50] | – | R[^51] | – | W | – | – | – | – |
-| 5.4.2 | Transmission de la demande d’autorisation à l’autorité cantonale | A | – | W | – | – | – | – | – | – | – | W[^52] | – | – | – | – |
-| 5.4.3 | Réception de la demande (y compris annexes) par l’autorité cantonale | A | X | R | R | – | – | R[^53] | – | R[^54] | – | R | R | R | – | – |
+| 5.4.1 | Établissement de la demande d’autorisation (formulaire H ou G et annexes) par l’animalerie pendant la phase de projet | A | X | W | R | – | – | R[^53] | – | R[^54] | – | W | – | – | – | – |
+| 5.4.2 | Transmission de la demande d’autorisation à l’autorité cantonale | A | – | W | – | – | – | – | – | – | – | W[^55] | – | – | – | – |
+| 5.4.3 | Réception de la demande (y compris annexes) par l’autorité cantonale | A | X | R | R | – | – | R[^56] | – | R[^57] | – | R | R | R | – | – |
 | 5.4.4 | Notes de travail du CO | VC | – | – | – | – | – | – | – | – | – | – | W | – | – | – |
 | 5.4.5 | Établissement du projet de décision (y compris annexes) par l’autorité cantonale à l’intention de l’animalerie | VC | – | – | – | – | – | – | – | – | – | – | W | – | – | – |
-| 5.4.6 | Notification de la décision (formulaire HB ou GB, y compris formulaire H ou G et annexes) à l’animalerie | VC | X | R | R | – | – | R | – | R | – | R | W[^55] | R[^56] | R | – |
+| 5.4.6 | Notification de la décision (formulaire HB ou GB, y compris formulaire H ou G et annexes) à l’animalerie | VC | X | R | R | – | – | R | – | R | – | R | W[^58] | R[^59] | R | – |
 | 5.4.7 | Notes de travail du FVO | OSAV | – | – | – | – | – | – | – | – | – | – | – | – | W | – |
 | 5.5 | Données relatives à la décision d’admissibilité des lignées ou souches présentant un phénotype invalidant <br>(art. 10, al. 1, let. b et 2) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 5.5.1 | Établissement d’une notification (formulaire M) des lignées et des souches présentant un phénotype invalidant (y compris annexes) par l’institut. le laboratoire ou l’animalerie pendant la phase de projet | A, INST | X | W | W | W[^57] | W[^58] | W | W[^59] | W | W[^60] | W | – | – | – | – |
-| 5.5.2 | Transmission de la notification des lignées et des souches présentant un phénotype invalidant à l’autorité cantonale | A | – | W | – | – | – | – | – | – | W[^61] | W[^62] | – | – | – | – |
-| 5.5.3 | Réception de la notification des lignées et des souches présentant un phénotype invalidant par l’autorité cantonale (y compris annexes) | A | X | R | R | R[^63] | R[^64] | R | R[^65] | R | R[^66] | R | R | – | – | – |
+| 5.5.1 | Établissement d’une notification (formulaire M) des lignées et des souches présentant un phénotype invalidant (y compris annexes) par l’institut. le laboratoire ou l’animalerie pendant la phase de projet | A, INST | X | W | W | W[^60] | W[^61] | W | W[^62] | W | W[^63] | W | – | – | – | – |
+| 5.5.2 | Transmission de la notification des lignées et des souches présentant un phénotype invalidant à l’autorité cantonale | A | – | W | – | – | – | – | – | – | W[^64] | W[^65] | – | – | – | – |
+| 5.5.3 | Réception de la notification des lignées et des souches présentant un phénotype invalidant par l’autorité cantonale (y compris annexes) | A | X | R | R | R[^66] | R[^67] | R | R[^68] | R | R[^69] | R | R | – | – | – |
 | 5.5.4 | Notes de travail du CO | VC | – | – | – | – | – | – | – | – | – | – | W | – | – | – |
 | 5.5.5 | Instructions de l’autorité cantonale ou de la commission concernant la notification | VC, COM | – | – | – | – | – | – | – | – | – | – | W | W | – | – |
-| 5.5.6 | Instructions pour le traitement par l’institut, le laboratoire ou l’animalerie | A, INST | X | W | W | W[^67] | W[^68] | W | W[^69] | W | W[^70] | W | R | R | – | – |
-| 5.5.7 | Demande adressée à la commission d’examiner la demande d’autorisation (y compris annexes) | VC | – | – | – | – | – | – | – | – | – | – | W[^71] | R | – | – |
+| 5.5.6 | Instructions pour le traitement par l’institut, le laboratoire ou l’animalerie | A, INST | X | W | W | W[^70] | W[^71] | W | W[^72] | W | W[^73] | W | R | R | – | – |
+| 5.5.7 | Demande adressée à la commission d’examiner la demande d’autorisation (y compris annexes) | VC | – | – | – | – | – | – | – | – | – | – | W[^74] | R | – | – |
 | 5.5.8 | Préavis de décision (y compris annexes) soumis par la commission à l’autorité cantonale | COM | – | – | – | – | – | – | – | – | – | – | R | W | – | – |
 | 5.5.9 | Établissement de la décision (y compris annexes) relative aux lignées et aux souches présentant un phénotype invalidant par l’autorité cantonale | VC | – | – | – | – | – | – | – | – | – | – | W | – | – | – |
-| 5.5.10 | Notification de la décision relative aux lignées et aux souches présentant un phénotype invalidant (formulaire MB, y compris notification, annexes et demande de la commission) | VC | X | R | R | R[^72] | R[^73] | R | R[^74] | R | R[^75] | R | W[^76] | R[^77] | R[^78] | – |
+| 5.5.10 | Notification de la décision relative aux lignées et aux souches présentant un phénotype invalidant (formulaire MB, y compris notification, annexes et demande de la commission) | VC | X | R | R | R[^75] | R[^76] | R | R[^77] | R | R[^78] | R | W[^79] | R[^80] | R[^81] | – |
 | 5.5.11 | Notes de travail du FVO | OSAV | – | – | – | – | – | – | – | – | – | – | – | – | W | – |
 | 5.6 | Données concernant la surveillance des expériences sur animaux et des animaleries (art. 10, al. 1, let. b et 2) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 5.6.1 | Planification de l’inspection (date, inspecteurs, établissements, etc.) | VC | – | – | – | – | – | – | – | – | – | – | W | R | – | – |
-| 5.6.2 | Rapport d’inspection avec mention des manquements constatés (y compris annexes) | VC, COM | X | R | R | R | R | R | R | R | R | R | W | W[^79] | – | – |
+| 5.6.2 | Rapport d’inspection avec mention des manquements constatés (y compris annexes) | VC, COM | X | R | R | R | R | R | R | R | R | R | W | W[^82] | – | – |
 | 5.6.3 | Décision | VC | X | R | R | R | R | R | R | R | R | R | W | R | R | – |
-| 5.6.4 | Informations sur les formations de base et les formations qualifiantes suivies (y compris annexes) | INST, A, VC, COM | X | W | W | W | W | W | W | W | W | W | W | W[^80] | W[^81] | R |
-| 5.6.5 | Examen et acceptation des pièces justificatives des formations suivies | VC | X | R | R | R | R | R | R | R | R | R | W[^82] | R | W[^83] | R |
+| 5.6.4 | Informations sur les formations de base et les formations qualifiantes suivies (y compris annexes) | INST, A, VC, COM | X | W | W | W | W | W | W | W | W | W | W | W[^83] | W[^84] | R |
+| 5.6.5 | Examen et acceptation des pièces justificatives des formations suivies | VC | X | R | R | R | R | R | R | R | R | R | W[^85] | R | W[^86] | R |
 | 5.7 | Données tirées des rapports sur les expériences sur animaux (art. 10, al. 1, let. b et 2) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 5.7.1 | Établissement d’un rapport (rapport AC et annexes) par l’institut ou le laboratoire pendant la phase de projet | INST | X | – | – | W | W | – | W | – | W | – | – | – | – | – |
 | 5.7.2 | Transmission du rapport à l’autorité cantonale | INST | – | – | – | W | – | – | – | – | W | – | – | – | – | – |
@@ -436,11 +436,11 @@ Si, durant une étape du traitement des données, plusieurs personnes ont un dro
 | 5.7.4 | Questions posées par l’autorité cantonale | VC | – | – | – | – | – | – | – | – | – | – | W | – |  | – |
 | 5.7.5 | Rectification du rapport par l’institut ou le laboratoire | INST | X | – | – | W | W | – | W | – | W | – | R | R | – | – |
 | 5.7.6 | Rectification de la statistique par le CO | VC | X | – | – | R | R | – | R | – | R | – | W | R | – | – |
-| 5.7.7 | Validation du rapport par l’autorité cantonale, après une éventuelle rectification | VC | X | – | – | R | R | – | R | – | R | – | W[^84] | R[^85] | R | – |
+| 5.7.7 | Validation du rapport par l’autorité cantonale, après une éventuelle rectification | VC | X | – | – | R | R | – | R | – | R | – | W[^87] | R[^88] | R | – |
 | 5.7.8 | Notes de travail du FVO | OSAV | – | – | – | – | – | – | – | – | – | – | – | – | W | – |
 | 5.7.9 | Questions posées par l’OSAV | OSAV | – | – | – | – | – | – | – | – | – | – | – | – | W | – |
 | 5.7.10 | Rectification de la statistique par le FVO | OSAV | X | – | – | R | R | – | R | – | R | – | R | R | W | – |
-| 5.7.11 | Validation du rapport par le FVO | OSAV | X | – | – | R | R | – | R | – | R | – | R[^86] | R[^87] | W | – |
+| 5.7.11 | Validation du rapport par le FVO | OSAV | X | – | – | R | R | – | R | – | R | – | R[^89] | R[^90] | W | – |
 | 5.8 | Données tirées des rapports sur les animaleries (art. 10, al. 1, let. b et 2) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 5.8.1 | Établissement du rapport (rapport HC et annexes) par l’animalerie pendant la phase de projet | A | X | W | R | – | – | W | – | W | – | W | – | – | – | – |
 | 5.8.2 | Transmission du rapport à l’autorité cantonale | A | – | W | – | – | – | – | – | – | – | W | – | – | – | – |
@@ -448,18 +448,18 @@ Si, durant une étape du traitement des données, plusieurs personnes ont un dro
 | 5.8.4 | Questions posées par l’autorité cantonale | VC | – | – | – | – | – | – | – | – | – | – | W | – | – | – |
 | 5.8.5 | Rectification du rapport par l’animalerie | A | X | W | R | – | – | W | – | W | – | W | R | R | – | – |
 | 5.8.6 | Rectification de la statistique par le CO | VC | X | R | R | – | – | R | – | R | – | R | W | R | – | – |
-| 5.8.7 | Validation du rapport par l’autorité cantonale, après une éventuelle rectification | VC | X | R | R | – | – | R | – | R | – | R | W[^88] | R[^89] | R | – |
+| 5.8.7 | Validation du rapport par l’autorité cantonale, après une éventuelle rectification | VC | X | R | R | – | – | R | – | R | – | R | W[^91] | R[^92] | R | – |
 | 5.8.8 | Questions posées par le FVO | OSAV | – | – | – | – | – | – | – | – | – | – | – | – | W | – |
 | 5.8.9 | Rectification de la statistique par le FVO | OSAV | X | R | R | – | – | R | – | R | – | R | R | R | W | – |
-| 5.8.10 | Validation du rapport par le FVO | OSAV | X | R | R | – | – | R | – | R | – | R | R[^90] | R[^91] | W |  |
+| 5.8.10 | Validation du rapport par le FVO | OSAV | X | R | R | – | – | R | – | R | – | R | R[^93] | R[^94] | W |  |
 | 5.9 | Fiche technique relative aux lignées génétiquement modifiées et aux souches présentant un phénotype invalidant <br>(art. 10, al. 1, let. b) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 5.9.1 | Établissement de la fiche technique | A, INST | X | W | W | W[^92] | W[^93] | W | W[^94] | W | W[^95] | W | – | – | – | – |
+| 5.9.1 | Établissement de la fiche technique | A, INST | X | W | W | W[^95] | W[^96] | W | W[^97] | W | W[^98] | W | – | – | – | – |
 | 5.9.2 | Transmission d’une copie de la fiche technique avec la demande ou la notification | A | – | W | R | R | R | R | R | R | W | W | – | – | – | – |
-| 5.9.3 | Copie de la fiche technique transmise avec la demande ou la notification | A | – | R | R | R | R | R | R | R | R | R | R[^96] | R[^97] | R[^98]s | – |
+| 5.9.3 | Copie de la fiche technique transmise avec la demande ou la notification | A | – | R | R | R | R | R | R | R | R | R | R[^99] | R[^100] | R[^101]s | – |
 | 5.10 | Divers (art. 10, al. 1, let. c et d) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 5.10.1 | Compilations de données statistiques, interrogations préparées et rapports | OSAV, SYSTÈME | – | – | – | – | – | – | – | – | – | – | R | – | W | W |
 | 5.10.2 | Données sur les heures de travail consacrées à un dossier et sur les heures à facturer | VC | – | – | – | – | – | – | – | – | – | – | W | – | – | – |
-| 5.10.3 | Informations sur les réglages du système | T, OSAV, AP | – | – | – | – | – | – | – | – | – | – | W[^99] | – | W[^100] | W |
+| 5.10.3 | Informations sur les réglages du système | T, OSAV, AP | – | – | – | – | – | – | – | – | – | – | W[^102] | – | W[^103] | W |
 | 5.10.4 | Gestion des adresses <br>(animaleries, fournisseurs, etc.) | VC, OSAV | – | – | – | – | – | – | – | – | – | – | W | – | W | R |
 | 5.10.5 | Gestion des espèces, des lignées et des souches animales | OSAV | – | – | – | – | – | – | – | – | – | – | – | – | W | R |
 | 5.10.6 | Messages du système (Audit Log) | SYSTÈME | – | – | – | – | – | – | – | – | – | – | – | – | – | R |
@@ -476,7 +476,7 @@ Annexe 2
 
 # Modification du droit en vigueur
 
-...[^101]
+…[^104]
 
 [^1]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er fév. 2022 (RO 2021 926).
 [^2]: RS 455
@@ -504,78 +504,81 @@ Annexe 2
 [^24]: Introduit par le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er fév. 2022 (RO 2021 926).
 [^25]: Erratum du 15 fév. 2011 (RO 2011 635)
 [^26]: RS 235.1
-[^27]: RS 120.73
-[^28]: Nouvelle teneur selon l’annexe ch. 28 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^29]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er fév. 2022 (RO 2021 926).
-[^30]: RS 152.1
-[^31]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^32]: RS 916.472
-[^33]: Droit de lecture des propres données, droit de modification des champs «numéro du bureau», «téléphone», «fax» et «portable», «bâtiments», «formations de base et formations qualifiantes».
-[^34]: Droit de lecture des propres données, droit de modification des champs «numéro du bureau», «téléphone», «fax» et «portable», «bâtiments», «formations de base et formations qualifiantes».
-[^35]: Droit de lecture des propres données, droit de modification des champs «numéro du bureau», «téléphone», «fax» et «portable», «bâtiments», «formations de base et formations qualifiantes».
+[^27]: Nouvelle teneur selon l’annexe 2 ch. II 58 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^28]: RS 235.11
+[^29]: Nouvelle teneur selon l’annexe 2 ch. II 58 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^30]: RS 120.73
+[^31]: Nouvelle teneur selon l’annexe ch. 28 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er fév. 2022 (RO 2021 926).
+[^33]: RS 152.1
+[^34]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^35]: RS 916.472
 [^36]: Droit de lecture des propres données, droit de modification des champs «numéro du bureau», «téléphone», «fax» et «portable», «bâtiments», «formations de base et formations qualifiantes».
 [^37]: Droit de lecture des propres données, droit de modification des champs «numéro du bureau», «téléphone», «fax» et «portable», «bâtiments», «formations de base et formations qualifiantes».
 [^38]: Droit de lecture des propres données, droit de modification des champs «numéro du bureau», «téléphone», «fax» et «portable», «bâtiments», «formations de base et formations qualifiantes».
-[^39]: Dans certains instituts ou laboratoires, l’AWO vérifie et commente obligatoirement ou facultativement les demandes d’autorisation.
-[^40]: Seulement des demandes complémentaires pour des prolongations de délai et des mouvements de personnel peuvent être introduites par l’ASI, le SDI et le RM.
-[^41]: Seulement des demandes complémentaires pour des prolongations de délai et des mouvements de personnel peuvent être introduites par l’ASI, le SDI et le RM.
-[^42]: Seulement des demandes complémentaires pour des prolongations de délai et des mouvements de personnel peuvent être introduites par l’ASI, le SDI et le RM.
-[^43]: Le canton n’a qu’un droit de modification et ne peut apporter des corrections que dans certains champs.
-[^44]: Dans certains cantons, les CM peuvent poser de leur propre chef des questions aux instituts ou aux laboratoires.
-[^45]: Le titre, le degré de gravité et les données statistiques peuvent être adaptés dans le formulaire A.
-[^46]: Droit de lecture pour les autorisations octroyées lorsque l’animalerie est indiquée dans le formulaire A.
-[^47]: Tous les cantons ont un droit de lecture.
-[^48]: Toutes les commissions cantonales de l’expérimentation animale ont un droit de lecture.
-[^49]: Conformément à l’art. 25 LPA, l’OSAV dispose du droit de recours et peut indiquer dans le système informatique s’il a déposé un recours.
-[^50]: Accès au formulaire G seulement lorsque le rôle SDF a été attribué et le nom de la personne inscrit comme SD dans le formulaire G.
-[^51]: Accès au formulaire G seulement lorsque le rôle IPF a été attribué et le nom de la personne inscrit comme IP dans le formulaire G.
-[^52]: Dans certains instituts ou laboratoires, l’AWO peut aussi transmettre la demande d’autorisation à l’autorité cantonale.
+[^39]: Droit de lecture des propres données, droit de modification des champs «numéro du bureau», «téléphone», «fax» et «portable», «bâtiments», «formations de base et formations qualifiantes».
+[^40]: Droit de lecture des propres données, droit de modification des champs «numéro du bureau», «téléphone», «fax» et «portable», «bâtiments», «formations de base et formations qualifiantes».
+[^41]: Droit de lecture des propres données, droit de modification des champs «numéro du bureau», «téléphone», «fax» et «portable», «bâtiments», «formations de base et formations qualifiantes».
+[^42]: Dans certains instituts ou laboratoires, l’AWO vérifie et commente obligatoirement ou facultativement les demandes d’autorisation.
+[^43]: Seulement des demandes complémentaires pour des prolongations de délai et des mouvements de personnel peuvent être introduites par l’ASI, le SDI et le RM.
+[^44]: Seulement des demandes complémentaires pour des prolongations de délai et des mouvements de personnel peuvent être introduites par l’ASI, le SDI et le RM.
+[^45]: Seulement des demandes complémentaires pour des prolongations de délai et des mouvements de personnel peuvent être introduites par l’ASI, le SDI et le RM.
+[^46]: Le canton n’a qu’un droit de modification et ne peut apporter des corrections que dans certains champs.
+[^47]: Dans certains cantons, les CM peuvent poser de leur propre chef des questions aux instituts ou aux laboratoires.
+[^48]: Le titre, le degré de gravité et les données statistiques peuvent être adaptés dans le formulaire A.
+[^49]: Droit de lecture pour les autorisations octroyées lorsque l’animalerie est indiquée dans le formulaire A.
+[^50]: Tous les cantons ont un droit de lecture.
+[^51]: Toutes les commissions cantonales de l’expérimentation animale ont un droit de lecture.
+[^52]: Conformément à l’art. 25 LPA, l’OSAV dispose du droit de recours et peut indiquer dans le système informatique s’il a déposé un recours.
 [^53]: Accès au formulaire G seulement lorsque le rôle SDF a été attribué et le nom de la personne inscrit comme SD dans le formulaire G.
 [^54]: Accès au formulaire G seulement lorsque le rôle IPF a été attribué et le nom de la personne inscrit comme IP dans le formulaire G.
-[^55]: Tous les cantons ont un droit de lecture.
-[^56]: Toutes les commissions cantonales de l’expérimentation animale ont un droit de lecture.
-[^57]: Droit d’écriture lorsque l’institut est indiqué dans le formulaire M. Lorsque le formulaire A est transmis en plus du formulaire M, le droit d’écriture existe seulement si le rôle est indiqué dans le formulaire A. Lorsque le formulaire A n’est pas transmis en plus du formulaire M, le droit de lecture existe seulement si l’institut est indiqué dans le formulaire D.
-[^58]: Droit d’écriture lorsque l’institut est indiqué dans le formulaire M. Lorsque le formulaire A est transmis en plus du formulaire M, le droit d’écriture existe seulement si le rôle est indiqué dans le formulaire A. Lorsque le formulaire A n’est pas transmis en plus du formulaire M, le droit de lecture existe seulement si l’institut est indiqué dans le formulaire D.
-[^59]: Droit d’écriture lorsque l’institut est indiqué dans le formulaire M. Lorsque le formulaire A est transmis en plus du formulaire M, le droit d’écriture existe seulement si le rôle est indiqué dans le formulaire A. Lorsque le formulaire A n’est pas transmis en plus du formulaire M, le droit de lecture existe seulement si l’institut est indiqué dans le formulaire D.
+[^55]: Dans certains instituts ou laboratoires, l’AWO peut aussi transmettre la demande d’autorisation à l’autorité cantonale.
+[^56]: Accès au formulaire G seulement lorsque le rôle SDF a été attribué et le nom de la personne inscrit comme SD dans le formulaire G.
+[^57]: Accès au formulaire G seulement lorsque le rôle IPF a été attribué et le nom de la personne inscrit comme IP dans le formulaire G.
+[^58]: Tous les cantons ont un droit de lecture.
+[^59]: Toutes les commissions cantonales de l’expérimentation animale ont un droit de lecture.
 [^60]: Droit d’écriture lorsque l’institut est indiqué dans le formulaire M. Lorsque le formulaire A est transmis en plus du formulaire M, le droit d’écriture existe seulement si le rôle est indiqué dans le formulaire A. Lorsque le formulaire A n’est pas transmis en plus du formulaire M, le droit de lecture existe seulement si l’institut est indiqué dans le formulaire D.
-[^61]: L’AWO d’un institut ou d’un laboratoire peut transmettre la demande d’autorisation à l’autorité cantonale lorsqu’il l’accompagne d’un formulaire A et que le HAF l’autorise.
-[^62]: Dans certaines animaleries, l’AWO peut aussi transmettre la demande d’autorisation à l’autorité cantonale.
-[^63]: Droit de lecture lorsque l’institut est indiqué dans le formulaire M. Lorsque le formulaire A est transmis en plus du formulaire M, le droit de lecture existe seulement si le rôle est indiqué dans le formulaire A. Lorsque le formulaire A n’est pas transmis en plus du formulaire M, le droit de lecture existe seulement si l’institut est indiqué dans le formulaire D.
-[^64]: Droit de lecture lorsque l’institut est indiqué dans le formulaire M. Lorsque le formulaire A est transmis en plus du formulaire M, le droit de lecture existe seulement si le rôle est indiqué dans le formulaire A. Lorsque le formulaire A n’est pas transmis en plus du formulaire M, le droit de lecture existe seulement si l’institut est indiqué dans le formulaire D.
-[^65]: Droit de lecture lorsque l’institut est indiqué dans le formulaire M. Lorsque le formulaire A est transmis en plus du formulaire M, le droit de lecture existe seulement si le rôle est indiqué dans le formulaire A. Lorsque le formulaire A n’est pas transmis en plus du formulaire M, le droit de lecture existe seulement si l’institut est indiqué dans le formulaire D.
+[^61]: Droit d’écriture lorsque l’institut est indiqué dans le formulaire M. Lorsque le formulaire A est transmis en plus du formulaire M, le droit d’écriture existe seulement si le rôle est indiqué dans le formulaire A. Lorsque le formulaire A n’est pas transmis en plus du formulaire M, le droit de lecture existe seulement si l’institut est indiqué dans le formulaire D.
+[^62]: Droit d’écriture lorsque l’institut est indiqué dans le formulaire M. Lorsque le formulaire A est transmis en plus du formulaire M, le droit d’écriture existe seulement si le rôle est indiqué dans le formulaire A. Lorsque le formulaire A n’est pas transmis en plus du formulaire M, le droit de lecture existe seulement si l’institut est indiqué dans le formulaire D.
+[^63]: Droit d’écriture lorsque l’institut est indiqué dans le formulaire M. Lorsque le formulaire A est transmis en plus du formulaire M, le droit d’écriture existe seulement si le rôle est indiqué dans le formulaire A. Lorsque le formulaire A n’est pas transmis en plus du formulaire M, le droit de lecture existe seulement si l’institut est indiqué dans le formulaire D.
+[^64]: L’AWO d’un institut ou d’un laboratoire peut transmettre la demande d’autorisation à l’autorité cantonale lorsqu’il l’accompagne d’un formulaire A et que le HAF l’autorise.
+[^65]: Dans certaines animaleries, l’AWO peut aussi transmettre la demande d’autorisation à l’autorité cantonale.
 [^66]: Droit de lecture lorsque l’institut est indiqué dans le formulaire M. Lorsque le formulaire A est transmis en plus du formulaire M, le droit de lecture existe seulement si le rôle est indiqué dans le formulaire A. Lorsque le formulaire A n’est pas transmis en plus du formulaire M, le droit de lecture existe seulement si l’institut est indiqué dans le formulaire D.
-[^67]: Droit d’écriture lorsque l’institut est indiqué dans le formulaire M. Lorsque le formulaire A est transmis en plus du formulaire M, le droit d’écriture existe seulement si le rôle est indiqué dans le formulaire A. Lorsque le formulaire A n’est pas transmis en plus du formulaire M, le droit de lecture existe seulement si l’institut est indiqué dans le formulaire D.
-[^68]: Droit d’écriture lorsque l’institut est indiqué dans le formulaire M. Lorsque le formulaire A est transmis en plus du formulaire M, le droit d’écriture existe seulement si le rôle est indiqué dans le formulaire A. Lorsque le formulaire A n’est pas transmis en plus du formulaire M, le droit de lecture existe seulement si l’institut est indiqué dans le formulaire D.
-[^69]: Droit d’écriture lorsque l’institut est indiqué dans le formulaire M. Lorsque le formulaire A est transmis en plus du formulaire M, le droit d’écriture existe seulement si le rôle est indiqué dans le formulaire A. Lorsque le formulaire A n’est pas transmis en plus du formulaire M, le droit de lecture existe seulement si l’institut est indiqué dans le formulaire D.
+[^67]: Droit de lecture lorsque l’institut est indiqué dans le formulaire M. Lorsque le formulaire A est transmis en plus du formulaire M, le droit de lecture existe seulement si le rôle est indiqué dans le formulaire A. Lorsque le formulaire A n’est pas transmis en plus du formulaire M, le droit de lecture existe seulement si l’institut est indiqué dans le formulaire D.
+[^68]: Droit de lecture lorsque l’institut est indiqué dans le formulaire M. Lorsque le formulaire A est transmis en plus du formulaire M, le droit de lecture existe seulement si le rôle est indiqué dans le formulaire A. Lorsque le formulaire A n’est pas transmis en plus du formulaire M, le droit de lecture existe seulement si l’institut est indiqué dans le formulaire D.
+[^69]: Droit de lecture lorsque l’institut est indiqué dans le formulaire M. Lorsque le formulaire A est transmis en plus du formulaire M, le droit de lecture existe seulement si le rôle est indiqué dans le formulaire A. Lorsque le formulaire A n’est pas transmis en plus du formulaire M, le droit de lecture existe seulement si l’institut est indiqué dans le formulaire D.
 [^70]: Droit d’écriture lorsque l’institut est indiqué dans le formulaire M. Lorsque le formulaire A est transmis en plus du formulaire M, le droit d’écriture existe seulement si le rôle est indiqué dans le formulaire A. Lorsque le formulaire A n’est pas transmis en plus du formulaire M, le droit de lecture existe seulement si l’institut est indiqué dans le formulaire D.
-[^71]: Lorsque le formulaire M est transmis avec le formulaire A, il est consultable aussi pour les autres cantons indiqués dans le formulaire A.
-[^72]: Droit de lecture lorsque l’institut est indiqué dans le formulaire M. Lorsque le formulaire A est transmis en plus du formulaire M, le droit de lecture existe seulement si le rôle est indiqué dans le formulaire A. Lorsque le formulaire A n’est pas transmis en plus du formulaire M, le droit de lecture existe seulement si l’institut est indiqué dans le formulaire D.
-[^73]: Droit de lecture lorsque l’institut est indiqué dans le formulaire M. Lorsque le formulaire A est transmis en plus du formulaire M, le droit de lecture existe seulement si le rôle est indiqué dans le formulaire A. Lorsque le formulaire A n’est pas transmis en plus du formulaire M, le droit de lecture existe seulement si l’institut est indiqué dans le formulaire D.
-[^74]: Droit de lecture lorsque l’institut est indiqué dans le formulaire M. Lorsque le formulaire A est transmis en plus du formulaire M, le droit de lecture existe seulement si le rôle est indiqué dans le formulaire A. Lorsque le formulaire A n’est pas transmis en plus du formulaire M, le droit de lecture existe seulement si l’institut est indiqué dans le formulaire D.
+[^71]: Droit d’écriture lorsque l’institut est indiqué dans le formulaire M. Lorsque le formulaire A est transmis en plus du formulaire M, le droit d’écriture existe seulement si le rôle est indiqué dans le formulaire A. Lorsque le formulaire A n’est pas transmis en plus du formulaire M, le droit de lecture existe seulement si l’institut est indiqué dans le formulaire D.
+[^72]: Droit d’écriture lorsque l’institut est indiqué dans le formulaire M. Lorsque le formulaire A est transmis en plus du formulaire M, le droit d’écriture existe seulement si le rôle est indiqué dans le formulaire A. Lorsque le formulaire A n’est pas transmis en plus du formulaire M, le droit de lecture existe seulement si l’institut est indiqué dans le formulaire D.
+[^73]: Droit d’écriture lorsque l’institut est indiqué dans le formulaire M. Lorsque le formulaire A est transmis en plus du formulaire M, le droit d’écriture existe seulement si le rôle est indiqué dans le formulaire A. Lorsque le formulaire A n’est pas transmis en plus du formulaire M, le droit de lecture existe seulement si l’institut est indiqué dans le formulaire D.
+[^74]: Lorsque le formulaire M est transmis avec le formulaire A, il est consultable aussi pour les autres cantons indiqués dans le formulaire A.
 [^75]: Droit de lecture lorsque l’institut est indiqué dans le formulaire M. Lorsque le formulaire A est transmis en plus du formulaire M, le droit de lecture existe seulement si le rôle est indiqué dans le formulaire A. Lorsque le formulaire A n’est pas transmis en plus du formulaire M, le droit de lecture existe seulement si l’institut est indiqué dans le formulaire D.
-[^76]: Tous les cantons ont un droit de lecture.
-[^77]: Toutes les commissions cantonales de l’expérimentation animale ont un droit de lecture.
-[^78]: Conformément à l’art. 25 LPA, l’OSAV dispose du droit de recours et peut indiquer dans le système informatique s’il a déposé un recours.
-[^79]: Dans certains cantons, les CM ont un droit d’écriture.
-[^80]: Les CM peuvent seulement saisir leurs propres formations de base et formations qualifiantes.
-[^81]: Les CA de l’OSAV peuvent seulement saisir les formations de base visées à l’art. 197 et les cours visés à l’art. 198, al. 2, OPAn.
-[^82]: Les CA cantonaux reconnaissent la formation qualifiante dans le domaine de l’expérimentation animale conformément à l’art. 199, al. 4, OPAn (RS 455.1).
-[^83]: Les CA de l’OSAV reconnaissent seulement les formations de base visées à l’art. 197 et les cours visés à l’art. 198, al. 2, OPAn.
-[^84]: Tous les cantons ont un droit de lecture.
-[^85]: Toutes les commissions cantonales de l’expérimentation animale ont un droit de lecture.
-[^86]: Tous les cantons ont un droit de lecture.
-[^87]: Toutes les commissions cantonales de l’expérimentation animale ont un droit de lecture.
-[^88]: Tous les cantons ont un droit de lecture.
-[^89]: Toutes les commissions cantonales de l’expérimentation animale ont un droit de lecture.
-[^90]: Tous les cantons ont un droit de lecture.
-[^91]: Toutes les commissions cantonales de l’expérimentation animale ont un droit de lecture.
-[^92]: Le HAF doit autoriser l’institut comme «institut participant» dans le formulaire H et autoriser l’établissement de la fiche technique.
-[^93]: Le HAF doit autoriser l’institut comme «institut participant» dans le formulaire H et autoriser l’établissement de la fiche technique.
-[^94]: Le HAF doit autoriser l’institut comme «institut participant» dans le formulaire H et autoriser l’établissement de la fiche technique.
+[^76]: Droit de lecture lorsque l’institut est indiqué dans le formulaire M. Lorsque le formulaire A est transmis en plus du formulaire M, le droit de lecture existe seulement si le rôle est indiqué dans le formulaire A. Lorsque le formulaire A n’est pas transmis en plus du formulaire M, le droit de lecture existe seulement si l’institut est indiqué dans le formulaire D.
+[^77]: Droit de lecture lorsque l’institut est indiqué dans le formulaire M. Lorsque le formulaire A est transmis en plus du formulaire M, le droit de lecture existe seulement si le rôle est indiqué dans le formulaire A. Lorsque le formulaire A n’est pas transmis en plus du formulaire M, le droit de lecture existe seulement si l’institut est indiqué dans le formulaire D.
+[^78]: Droit de lecture lorsque l’institut est indiqué dans le formulaire M. Lorsque le formulaire A est transmis en plus du formulaire M, le droit de lecture existe seulement si le rôle est indiqué dans le formulaire A. Lorsque le formulaire A n’est pas transmis en plus du formulaire M, le droit de lecture existe seulement si l’institut est indiqué dans le formulaire D.
+[^79]: Tous les cantons ont un droit de lecture.
+[^80]: Toutes les commissions cantonales de l’expérimentation animale ont un droit de lecture.
+[^81]: Conformément à l’art. 25 LPA, l’OSAV dispose du droit de recours et peut indiquer dans le système informatique s’il a déposé un recours.
+[^82]: Dans certains cantons, les CM ont un droit d’écriture.
+[^83]: Les CM peuvent seulement saisir leurs propres formations de base et formations qualifiantes.
+[^84]: Les CA de l’OSAV peuvent seulement saisir les formations de base visées à l’art. 197 et les cours visés à l’art. 198, al. 2, OPAn.
+[^85]: Les CA cantonaux reconnaissent la formation qualifiante dans le domaine de l’expérimentation animale conformément à l’art. 199, al. 4, OPAn (RS 455.1).
+[^86]: Les CA de l’OSAV reconnaissent seulement les formations de base visées à l’art. 197 et les cours visés à l’art. 198, al. 2, OPAn.
+[^87]: Tous les cantons ont un droit de lecture.
+[^88]: Toutes les commissions cantonales de l’expérimentation animale ont un droit de lecture.
+[^89]: Tous les cantons ont un droit de lecture.
+[^90]: Toutes les commissions cantonales de l’expérimentation animale ont un droit de lecture.
+[^91]: Tous les cantons ont un droit de lecture.
+[^92]: Toutes les commissions cantonales de l’expérimentation animale ont un droit de lecture.
+[^93]: Tous les cantons ont un droit de lecture.
+[^94]: Toutes les commissions cantonales de l’expérimentation animale ont un droit de lecture.
 [^95]: Le HAF doit autoriser l’institut comme «institut participant» dans le formulaire H et autoriser l’établissement de la fiche technique.
-[^96]: Les droits de lecture pour le formulaire D correspondent aux droits de lecture pour les formulaires A et M.
-[^97]: Les droits de lecture pour le formulaire D correspondent aux droits de lecture pour les formulaires A et M.
-[^98]: Les droits de lecture pour le formulaire D correspondent aux droits de lecture pour les formulaires A et M.
-[^99]: Droit de modification seulement pour les données cantonales.
-[^100]: Droit de modification seulement pour les données cantonales.
-[^101]: Les mod. peuvent être consultées au RO 2010 3953.
+[^96]: Le HAF doit autoriser l’institut comme «institut participant» dans le formulaire H et autoriser l’établissement de la fiche technique.
+[^97]: Le HAF doit autoriser l’institut comme «institut participant» dans le formulaire H et autoriser l’établissement de la fiche technique.
+[^98]: Le HAF doit autoriser l’institut comme «institut participant» dans le formulaire H et autoriser l’établissement de la fiche technique.
+[^99]: Les droits de lecture pour le formulaire D correspondent aux droits de lecture pour les formulaires A et M.
+[^100]: Les droits de lecture pour le formulaire D correspondent aux droits de lecture pour les formulaires A et M.
+[^101]: Les droits de lecture pour le formulaire D correspondent aux droits de lecture pour les formulaires A et M.
+[^102]: Droit de modification seulement pour les données cantonales.
+[^103]: Droit de modification seulement pour les données cantonales.
+[^104]: Les mod. peuvent être consultées au RO 2010 3953.
