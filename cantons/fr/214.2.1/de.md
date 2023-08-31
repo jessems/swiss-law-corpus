@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.2.1"
 title: "Ausführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht"
 lang: "de"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.2.1/versions/6011/show_as_json"
+version: "2023-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.2.1/versions/8457/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4578"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht
 
 (AGBGBB)
 
-vom 28.09.1993 (Fassung in Kraft getreten am 01.04.2019)
+vom 28.09.1993 (Fassung in Kraft getreten am 01.09.2023)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -27,7 +27,7 @@ auf Antrag dieser Behörde,
 
 beschliesst:
 
-# 1 Vorkaufsrechte (Art. 56 BGBB)
+# 1 Vorkaufsrechte (Art. 56 BGBB[^1])
 
 ###### Art. 1 Bodenverbesserungen
 
@@ -37,64 +37,71 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden haben ein Vorkaufsrecht an den ganz oder zu einem grossen Teil auf ihrem Gebiet gelegenen Alpen und Weiden, die gemäss dem landwirtschaftlichen Produktionskataster zum Berggebiet oder zur voralpinen Hügelzone gehören.
 
-<sup>2</sup> Das Vorkaufsrecht kann nicht geltend gemacht werden, wenn der Kaufvertrag mit einem im Kanton wohnhaften Selbstbewirtschafter abgeschlossen wird.
+<sup>2</sup> Das Vorkaufsrecht kann nicht geltend gemacht werden, wenn der Kaufvertrag mit einer im Kanton wohnhaften Selbstbewirtschafterin oder einem im Kanton wohnhaften Selbstbewirtschafter abgeschlossen wird.
 
 ###### Art. 3 Rangordnung
 
 <sup>1</sup> Das Vorkaufsrecht der Bodenverbesserungskörperschaften geht demjenigen der Gemeinden vor.
 
-# 2 Behörden und Befugnisse (Art. 90 BGBB)
+# 2 Behörden und Befugnisse (Art. 90 BGBB[^2])
 
 ###### Art. 4 Kantonale Behörde für Grundstückverkehr – Befugnisse
 
-<sup>1</sup> Die Kantonale Behörde für Grundstückverkehr ist die für die Anwendung des Bundesgesetzes über das bäuerliche Bodenrecht zuständige Behörde. Sie übt alle Befugnisse aus, die dieses Gesetz nicht einer anderen Behörde überträgt.
+<sup>1</sup> Die Kantonale Behörde für Grundstückverkehr ist die für die Anwendung des Bundesgesetzes über das bäuerliche Bodenrecht[^3] zuständige Behörde. Sie übt alle Befugnisse aus, die dieses Gesetz nicht einer anderen Behörde überträgt.
 
 <sup>2</sup> Sie ist insbesondere zuständig:
 
-- a) eine Bewilligung nach den Artikeln 60 (Bewilligung zur Aufteilung eines landwirtschaftlichen Gewerbes und zur Zerstückelung) und 61 BGBB (Bewilligung zum Erwerb eines landwirtschaftlichen Gewerbes oder Grundstücks) zu erteilen;
-- b) eine Bewilligung nach Artikel 76 Abs. 2 BGBB zu erteilen (Darlehen, die die Belastungsgrenze übersteigen);
-- c) die Anmerkungen nach Artikel 86 BGBB zu verlangen;
-- d) den Ertragswert zu schätzen oder die Schätzung des Ertragswerts zu genehmigen (Art. 87 BGBB).
+- a) eine Bewilligung nach den Artikeln 60 (Bewilligung zur Aufteilung eines landwirtschaftlichen Gewerbes und zur Zerstückelung) und 61 BGBB[^4] (Bewilligung zum Erwerb eines landwirtschaftlichen Gewerbes oder Grundstücks) zu erteilen;
+- b) eine Bewilligung nach Artikel 76 Abs. 2 BGBB[^5] zu erteilen (Darlehen, die die Belastungsgrenze übersteigen);
+- c) die Anmerkungen nach Artikel 86 BGBB[^6] zu verlangen;
+- d) den Ertragswert zu schätzen oder die Schätzung des Ertragswerts zu genehmigen (Art. 87 BGBB[^7]);
+- e) Feststellungsverfügungen nach Artikel 7 BGBB[^8] zu erlassen.
 
-<sup>2<sup>bis</sup></sup> Ist die Veräusserung eines öffentlichen Waldes oder die Teilung eines Waldes einer Bewilligung gemäss dem BGBB unterstellt, so holt die Kantonale Behörde für Grundstückverkehr die Stellungnahme des Amtes für Wald und Natur ein.
+<sup>2<sup>bis</sup></sup> Ist die Veräusserung eines öffentlichen Waldes oder die Teilung eines Waldes einer Bewilligung gemäss dem BGBB[^9] unterstellt, so holt die Kantonale Behörde für Grundstückverkehr die Stellungnahme des Amtes für Wald und Natur ein.
 
-<sup>3</sup> Der Präsident entscheidet in eigener Kompetenz, wenn das der Kantonalen Behörde für Grundstückverkehr unterbreitete Geschäft von geringer Bedeutung ist oder die für eine Bewilligung oder eine Genehmigung erforderlichen Bedingungen offensichtlich erfüllt sind.
+<sup>3</sup> Die Kantonale Behörde für Grundstückverkehr entscheidet in allen Angelegenheiten, die nicht in den Zuständigkeitsbereich der Präsidentin oder des Präsidenten fallen.
+
+<sup>4</sup> Die Präsidentin oder der Präsident ist zuständig, wenn die Bedingungen für eine Genehmigung offensichtlich erfüllt oder offensichtlich nicht erfüllt sind, oder wenn der zu treffende Entscheid auf einem Grundsatzentscheid der Kantonalen Behörde für Grundstückverkehr beruht.
 
 ###### Art. 5 Kantonale Behörde für Grundstückverkehr – Zusammensetzung
 
-<sup>1</sup> Die Kantonale Behörde für Grundstückverkehr setzt sich zusammen aus einem Präsidenten, vier Mitgliedern und vier Ersatzmitgliedern. Ein Mitglied und ein Ersatzmitglied vertreten die nichtlandwirtschaftlichen Kreise.
+<sup>1</sup> Die Kantonale Behörde für Grundstückverkehr setzt sich aus einer Präsidentin oder einem Präsidenten und acht Mitgliedern zusammen. Zwei Mitglieder vertreten die nichtlandwirtschaftlichen Kreise.
 
-<sup>2</sup> Sie ist der für die Landwirtschaft zuständigen Direktion[^1] (die Direktion) administrativ zugewiesen.
+<sup>2</sup> Sie ist der für die Landwirtschaft zuständigen Direktion[^10] (die Direktion) administrativ zugewiesen.
 
-<sup>3</sup> Der Präsident, die Mitglieder und die Ersatzmitglieder werden vom Staatsrat ernannt. Dieser ernennt ein Mitglied zum Vizepräsidenten.
+<sup>3</sup> Die Präsidentin oder der Präsident und die Mitglieder werden vom Grossen Rat auf Antrag des Staatsrats ernannt. Dieser ernennt ein Mitglied zur Vizepräsidentin oder zum Vizepräsidenten.
 
-<sup>4</sup> Der Staatsrat ernennt zudem einen Sekretär und zwei stellvertretende Sekretäre.
+<sup>4</sup> Der Staatsrat ernennt zudem eine Sekretärin oder einen Sekretär und eine stellvertretende Sekretärin oder einen stellvertretenden Sekretär.
+
+###### Art. 5a Kantonale Behörde für Grundstückverkehr – Zugang zu den Personendaten und deren Bearbeitung
+
+<sup>1</sup> Die Mitglieder der Kantonalen Behörde für Grundstückverkehr haben Zugang zu den Daten der gesamten Dossiers, die ihr unterbreitet werden, und können diese bearbeiten.
 
 ###### Art. 6 Kantonale Behörde für Grundstückverkehr – Verfahren
 
-<sup>1</sup> Das Verfahren richtet sich, unter Vorbehalt von Artikel 83 Abs. 1 und 2 BGBB sowie der folgenden Absätze, nach dem Gesetz über die Verwaltungsrechtspflege.
+<sup>1</sup> Das Verfahren richtet sich, unter Vorbehalt von Artikel 83 Abs. 1 und 2 BGBB[^11] sowie der folgenden Absätze, nach dem Gesetz über die Verwaltungsrechtspflege.
 
-<sup>2</sup> Der Präsident, ein Mitglied oder der Sekretär können mit der Feststellung des Sachverhalts beauftragt werden.
+<sup>2</sup> Die Kantonale Behörde für Grundstückverkehr instruiert die an sie gerichteten Gesuche selbst. Sie kann ihre Präsidentin oder ihren Präsidenten, die Sekretärin oder den Sekretär, ein anderes Mitglied und/oder eine Mitarbeiterin oder einen Mitarbeiter mit dieser Aufgabe betrauen.
 
-<sup>3</sup> Der Gesuchsteller kann verpflichtet werden, eine Anzahlung an die Instruktionskosten zu leisten.
+<sup>3</sup> Die Gesuchstellerin oder der Gesuchsteller kann verpflichtet werden, eine Anzahlung an die Instruktionskosten zu leisten.
 
 ###### Art. 7 Kantonale Behörde für Grundstückverkehr – Gebühren
 
 <sup>1</sup> Der Staatsrat setzt die von der Kantonalen Behörde für Grundstückverkehr erhobenen Gebühren fest.
 
-<sup>2</sup> Bei der Berechnung der Gebühren berücksichtigt die Kantonale Behörde für Grundstückverkehr den Erwerbspreis bzw. den Wert der landwirtschaftlichen Grundstücke oder Gewerbe.
+<sup>2</sup> Bei der Berechnung der Gebühren kann die Kantonale Behörde für Grundstückverkehr den Erwerbspreis bzw. den Wert der landwirtschaftlichen Grundstücke oder Gewerbe berücksichtigen.
 
 ###### Art. 8 …
 
 ###### Art. 9 Direktion
 
-<sup>1</sup> Die Direktion ist die in Artikel 83 Abs. 3 BGBB vorgesehene Aufsichtsbehörde. Sie kann die Entscheide der Kantonalen Behörde für Grundstückverkehr mit Beschwerde anfechten.
+<sup>1</sup> Die Direktion ist die in Artikel 83 Abs. 3 BGBB[^12] vorgesehene Aufsichtsbehörde. Sie kann die Entscheide der Kantonalen Behörde für Grundstückverkehr mit Beschwerde anfechten.
 
 ###### Art. 10 …
 
 ###### Art. 11 Beschwerde
 
-<sup>1</sup> Die in Anwendung dieses Gesetzes gefällten Entscheide sind mit Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege anfechtbar.
+<sup>1</sup> Die in Anwendung dieses Gesetzes gefällten Entscheide sind mit Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege[^13] anfechtbar.
 
 # 3 Schlussbestimmungen
 
@@ -143,23 +150,57 @@ BL/AGS 1993 f 442 / d 445
 | 03.10.2006 | Art. 4 | geändert | 01.03.2007 | 2006_111 |
 | 03.10.2006 | Art. 8 | aufgehoben | 01.03.2007 | 2006_111 |
 | 02.04.2019 | Art. 4 Abs. 2<sup>bis</sup> | geändert | 01.04.2019 | 2019_023 |
+| 27.06.2023 | Art. 2 Abs. 2 | geändert | 01.09.2023 | 2023_057 |
+| 27.06.2023 | Art. 4 Abs. 2, e) | eingefügt | 01.09.2023 | 2023_057 |
+| 27.06.2023 | Art. 4 Abs. 3 | geändert | 01.09.2023 | 2023_057 |
+| 27.06.2023 | Art. 4 Abs. 4 | eingefügt | 01.09.2023 | 2023_057 |
+| 27.06.2023 | Art. 5 Abs. 1 | geändert | 01.09.2023 | 2023_057 |
+| 27.06.2023 | Art. 5 Abs. 3 | geändert | 01.09.2023 | 2023_057 |
+| 27.06.2023 | Art. 5 Abs. 4 | geändert | 01.09.2023 | 2023_057 |
+| 27.06.2023 | Art. 5a | eingefügt | 01.09.2023 | 2023_057 |
+| 27.06.2023 | Art. 6 Abs. 2 | geändert | 01.09.2023 | 2023_057 |
+| 27.06.2023 | Art. 6 Abs. 3 | geändert | 01.09.2023 | 2023_057 |
+| 27.06.2023 | Art. 7 Abs. 2 | geändert | 01.09.2023 | 2023_057 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 28.09.1993 | 01.01.1994 | BL/AGS 1993 f 442 / d 445 |
+| Art. 2 Abs. 2 | geändert | 27.06.2023 | 01.09.2023 | 2023_057 |
 | Art. 4 | geändert | 02.03.1999 | 01.11.1999 | BL/AGS 1999 f 58 / d 59 |
 | Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | geändert | 03.10.2006 | 01.03.2007 | 2006_111 |
+| Art. 4 Abs. 2, e) | eingefügt | 27.06.2023 | 01.09.2023 | 2023_057 |
 | Art. 4 Abs. 2<sup>bis</sup> | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 4 Abs. 3 | geändert | 27.06.2023 | 01.09.2023 | 2023_057 |
+| Art. 4 Abs. 4 | eingefügt | 27.06.2023 | 01.09.2023 | 2023_057 |
 | Art. 5 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 5 Abs. 1 | geändert | 27.06.2023 | 01.09.2023 | 2023_057 |
+| Art. 5 Abs. 3 | geändert | 27.06.2023 | 01.09.2023 | 2023_057 |
+| Art. 5 Abs. 4 | geändert | 27.06.2023 | 01.09.2023 | 2023_057 |
+| Art. 5a | eingefügt | 27.06.2023 | 01.09.2023 | 2023_057 |
+| Art. 6 Abs. 2 | geändert | 27.06.2023 | 01.09.2023 | 2023_057 |
+| Art. 6 Abs. 3 | geändert | 27.06.2023 | 01.09.2023 | 2023_057 |
 | Art. 7 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 7 Abs. 2 | geändert | 27.06.2023 | 01.09.2023 | 2023_057 |
 | Art. 8 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 8 | aufgehoben | 03.10.2006 | 01.03.2007 | 2006_111 |
 | Art. 9 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 10 | aufgehoben | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 11 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 
-[^1]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
+[^1]: SR 211.412.11
+[^2]: SR 211.412.11
+[^3]: SR 211.412.11
+[^4]: SR 211.412.11
+[^5]: SR 211.412.11
+[^6]: SR 211.412.11
+[^7]: SR 211.412.11
+[^8]: SR 211.412.11
+[^9]: SR 211.412.11
+[^10]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
+[^11]: SR 211.412.11
+[^12]: SR 211.412.11
+[^13]: SGF 150.1
