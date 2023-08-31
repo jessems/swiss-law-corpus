@@ -4,8 +4,8 @@ sr: "810.212.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/609"
 title: "Ordonnance du 18 octobre 2017 sur le programme national pour la transplantation croisée (Ordonnance sur la transplantation croisée)"
 lang: "fr"
-version: "2017-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/609/20171115/fr/xml/fedlex-data-admin-ch-eli-cc-2017-609-20171115-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/609/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2017-609-20230901-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur le programme national pour la transplantation croisée
 
 (Ordonnance sur la transplantation croisée)
 
-du 18 octobre 2017 (Etat le 15 novembre 2017)
+du 18 octobre 2017 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -176,7 +176,7 @@ En cas de contre-indication temporaire au prélèvement ou à la transplantation
 
 <sup>2</sup> Il communique les paires de la meilleure combinaison aux centres de transplantation.
 
-###### Art. 12 Epreuve de compatibilité croisée et attribution
+###### Art. 12 Épreuve de compatibilité croisée et attribution
 
 <sup>1</sup> Les centres de transplantation déterminent au moyen d’une épreuve de compatibilité croisée si les tissus du donneur sont compatibles avec ceux du patient et informent le service national des attributions du résultat.
 
@@ -239,15 +239,15 @@ SwissKiPaDoS contient les données visées à l’art. 5 et les données génér
 
 ###### Art. 21 Tâches de l’OFSP
 
-<sup>1</sup> En sa qualité de maître du fichier, l’OFSP est responsable de SwissKiPaDoS. Il veille à la sécurité de ce système et à ce que les données personnelles soient traitées en toute légalité.
+<sup>1</sup> L’OFSP est responsable de SwissKiPaDoS.[^8] Il veille à la sécurité de ce système et à ce que les données personnelles soient traitées en toute légalité.
 
-<sup>2</sup> L’art. 34*c*, al. 2, let. b à f, de l’ordonnance du 16 mars 2007 sur l’attribution d’organes[^8] s’applique par analogie.
+<sup>2</sup> L’art. 34*c*, al. 2, let. b à f, de l’ordonnance du 16 mars 2007 sur l’attribution d’organes[^9] s’applique par analogie.
 
 ###### Art. 22 Tâches du service national des attributions
 
 <sup>1</sup> Le service national des attributions assure la programmation et, en accord avec l’OFSP, le développement de SwissKiPaDoS.
 
-<sup>2</sup> L’art. 34*d* de l’ordonnance du 16 mars 2007 sur l’attribution d’organes[^9] s’applique par analogie.
+<sup>2</sup> L’art. 34*d* de l’ordonnance du 16 mars 2007 sur l’attribution d’organes[^10] s’applique par analogie.
 
 ###### Art. 23 Enregistrement des données
 
@@ -276,11 +276,11 @@ Pour accomplir les tâches qui leur incombent, les services ci-après peuvent co
 
 ###### Art. 25 Personnes bénéficiant des droits d’accès et droits de traitement
 
-Les droits d’accès aux données de SwissKiPaDoS dont bénéficie le personnel travaillant dans le service national des attributions, dans les centres de transplantation ou à l’OFSP sont régis par l’art. 34*g*de l’ordonnance du 16 mars 2007 sur l’attribution d’organes[^10].
+Les droits d’accès aux données de SwissKiPaDoS dont bénéficie le personnel travaillant dans le service national des attributions, dans les centres de transplantation ou à l’OFSP sont régis par l’art. 34*g*de l’ordonnance du 16 mars 2007 sur l’attribution d’organes[^11].
 
 ###### Art. 26 Protection des données
 
-La sécurité des données, la documentation, la conservation des données, le droit d’être renseigné et la rectification de données, ainsi que le traitement des données à des fins de recherche sont régis par les art. 34*i*à*k* et 34*m* de l’ordonnance du 16 mars 2007 sur l’attribution d’organes[^11].
+La sécurité des données, la documentation, la conservation des données, le droit d’être renseigné et la rectification de données, ainsi que le traitement des données à des fins de recherche sont régis par les art. 34*i*à*k* et 34*m* de l’ordonnance du 16 mars 2007 sur l’attribution d’organes[^12].
 
 ###### Art. 27 Recoupement avec SOAS
 
@@ -301,7 +301,7 @@ Les centres de transplantation enregistrent les données ci-après dans SOAS:
 - d. les informations concernant le donneur de rein et le receveur correspondant;
 - e. le cas échéant, les motifs pour lesquels la transplantation n’a pas pu être effectuée ou a échoué.
 
-# Section 7 Evaluation
+# Section 7 Évaluation
 
 ###### Art. 28
 
@@ -322,7 +322,8 @@ La présente ordonnance entre en vigueur le 15 novembre 2017.
 [^5]: RS 810.212.41
 [^6]: RS 810.212.4
 [^7]: RS 810.212.4
-[^8]: RS 810.212.4
+[^8]: Nouvelle teneur selon l’annexe 2 ch. II 93 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^9]: RS 810.212.4
 [^10]: RS 810.212.4
 [^11]: RS 810.212.4
+[^12]: RS 810.212.4
