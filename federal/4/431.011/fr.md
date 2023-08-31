@@ -4,8 +4,8 @@ sr: "431.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093"
 title: "Ordonnance du 30 juin 1993 concernant l'organisation de la statistique fédérale"
 lang: "fr"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20210401-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>concernant l’organisation de la statistique fédérale
 
-du 30 juin 1993 (Etat le 1<sup>er</sup> avril 2021)
+du 30 juin 1993 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -128,15 +128,15 @@ La Commission de la statistique fédérale (commission) conseille le Conseil fé
 
 <sup>3</sup> Dans le but de coordonner et d’harmoniser la statistique fédérale, l’office peut émettre, après consultation des milieux concernés, et avec l’accord de la commission, des recommandations et des directives d’ordre technique et méthodologique concernant les travaux statistiques au sens de l’art. 3, al. 2, let. a à c.
 
-<sup>4</sup> L’office dresse un inventaire des travaux statistiques au sens de l’art. 3, al. 2, let. a à c, des ensembles de données administratives et des registres de la Confédération utilisables pour la statistique fédérale, ainsi que des réseaux d’observations et de mesures; il le met à jour annuellement.
+<sup>4</sup> L’office dresse un inventaire des travaux statistiques au sens de l’art. 3, al. 2, let. a à c, des ensembles de données administratives et des registres de la Confédération utilisables pour la statistique fédérale, ainsi que des réseaux d’observations et de mesures. Il le met à jour annuellement.[^4]
 
-<sup>5</sup> L’office coordonne les relations entre la Confédération et les organisations internationales en matière de statistique. Il assure en outre l’échange de données entre la statistique fédérale et les organisations internationales concernées, à moins que d’autres producteurs de statistiques de la Confédération ne s’en chargent. L’échange de données par réseau est effectué en collaboration avec l’Office fédéral de l’informatique et de la télécommunication[^4].
+<sup>5</sup> L’office coordonne les relations entre la Confédération et les organisations internationales en matière de statistique. Il assure en outre l’échange de données entre la statistique fédérale et les organisations internationales concernées, à moins que d’autres producteurs de statistiques de la Confédération ne s’en chargent. L’échange de données par réseau est effectué en collaboration avec l’Office fédéral de l’informatique et de la télécommunication[^5].
 
-###### Art. 10[^5] Protection et sécurité des données
+###### Art. 10[^6] Protection et sécurité des données
 
-<sup>1</sup> La protection des données est assurée par les dispositions spécifiques de la loi et de l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux[^6], ainsi que par celles de la loi fédérale du 19 juin 1992 sur la protection des données[^7] et de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^8].
+<sup>1</sup> La protection des données est assurée par les dispositions spécifiques de la loi et de l’ordonnance du 30 juin 1993 sur les relevés statistiques[^7], ainsi que par celles de la loi fédérale du 25 septembre 2020 sur la protection des données[^8] et de l’ordonnance du 31 août 2022 sur la protection des données (OPDo)[^9].
 
-<sup>2</sup> La sécurité des données est assurée par les dispositions spécifiques de la loi, ainsi que par celles de l’ordonnance du 27 mai 2020 sur les cyberrisques[^9] et de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données.
+<sup>2</sup> La sécurité des données personnelles et des données des personnes morales est assurée par les dispositions spécifiques de la loi, ainsi que par celles de l’ordonnance du 27 mai 2020 sur les cyberrisques[^10] et de l’OPDo. L’OPDo s’applique par analogie pour les personnes morales.
 
 ###### Art. 11 Diffusion
 
@@ -147,11 +147,11 @@ La Commission de la statistique fédérale (commission) conseille le Conseil fé
 L’office gère:
 
 - a. une banque intégrée et structurée de données statistiques et géographiques (datawarehouse);
-- b. un système centralisé de diffusion en ligne, qui rend accessible à des groupes cibles spécifiques des résultats statistiques et des métadonnées stockées dans des banques de données.[^10]
+- b. un système centralisé de diffusion en ligne, qui rend accessible à des groupes cibles spécifiques des résultats statistiques et des métadonnées stockées dans des banques de données.[^11]
 
-<sup>3</sup> Il met ces systèmes à la disposition des producteurs statistiques de la Confédération et d’autres fournisseurs de données pour leurs activités de diffusion.[^11]
+<sup>3</sup> Il met ces systèmes à la disposition des producteurs statistiques de la Confédération et d’autres fournisseurs de données pour leurs activités de diffusion.[^12]
 
-<sup>4</sup> Il peut établir des recommandations et des directives pour la livraison des données qui alimentent ces systèmes.[^12]
+<sup>4</sup> Il peut établir des recommandations et des directives pour la livraison des données qui alimentent ces systèmes.[^13]
 
 ###### Art. 12 Entrée en vigueur
 
@@ -183,12 +183,13 @@ Institution commune LAMal
 [^1]: RS 431.01
 [^2]: [RO 1979 114, 1983 170 931 art. 59 ch. 2, 1985 699, 1987 226 ch. II 2 808, 1989 2116, 1990 3 art. 1 1530 ch. II 1 1587 art. 1, 1991 362, 1992 2 art. 1 288 annexe ch. 2 510 581 appendice ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1 5050 annexe ch. 1, 1996 546 annexe ch. 1 1486 1498 annexe ch. 1. RO 1997 2022 art. 63]. Voir actuellement «la LF du 21 mars 1997 sur l’organisation du gouvernement et de l’administration» (RS 172.010).
 [^3]: [RO 1973 1559, 1989 50, 1996 518 art. 72 ch. 2. RO 1996 1651 art. 21 let. b]. Voir actuellement l’O du 12 déc. 1996 sur les indemnités journalières et sur les autres indemnités versées aux membres des commissions extraparlementaires (RS 172.311).
-[^4]: Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-[^5]: Nouvelle teneur selon l’annexe ch. 10 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^6]: RS 431.012.1
-[^7]: RS 235.1
-[^8]: RS 235.11
-[^9]: RS 120.73
-[^10]: Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2799).
+[^4]: Nouvelle teneur selon l’annexe 2 ch. II 51 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^5]: Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+[^6]: Nouvelle teneur selon l’annexe 2 ch. II 51 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^7]: RS 431.012.1
+[^8]: RS 235.1
+[^9]: RS 235.11
+[^10]: RS 120.73
 [^11]: Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2799).
-[^12]: Introduit par le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2799).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2799).
+[^13]: Introduit par le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2799).

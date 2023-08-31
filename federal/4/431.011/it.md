@@ -4,8 +4,8 @@ sr: "431.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093"
 title: "Ordinanza del 30 giugno 1993 sull'organizzazione della statistica federale"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20210401/it/xml/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20210401-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sull’organizzazione della statistica federale
 
-del 30 giugno 1993 (Stato 1° aprile 2021)
+del 30 giugno 1993 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -122,21 +122,21 @@ La Commissione della statistica federale (Commissione) presta consulenza al Cons
 
 ###### Art. 9 Coordinamento
 
-<sup>1</sup> I produttori di statistiche della Confederazione devono consultare l’Ufficio federale prima di introdurre, modificare sostanzialmente e sopprimere lavori statistici ai sensi dell’articolo 3 capoverso 2 lettere a–c. L’Ufficio federale dev’essere anche consultato prima di creare, modificare sostanzialmente e sopprimere collezioni di dati amministrativi e registri della Confederazione idonei agli scopi della statistica federale.
+<sup>1</sup> I produttori di statistiche della Confederazione devono consultare l’Ufficio federale prima di introdurre, modificare sostanzialmente e sopprimere lavori statistici ai sensi dell’articolo 3 capoverso 2 lettere a–c. L’Ufficio federale dev’essere anche consultato prima di creare, modificare sostanzialmente e sopprimere insiemi di dati amministrativi e registri della Confederazione idonei agli scopi della statistica federale.[^4]
 
 <sup>2</sup> L’Ufficio federale presta consulenza ai produttori di statistiche della Confederazione e agli uffici regionali di statistica nelle questioni statistiche. Offre loro possibilità di formazione e di perfezionamento specifici.
 
 <sup>3</sup> L’Ufficio federale può, dopo aver sentito gli ambienti interessati e d’intesa con la Commissione, emanare raccomandazioni e direttive sui lavori di statistica secondo l’articolo 3 capoverso 2 lettere a–c, allo scopo di coordinare e armonizzare la statistica federale.
 
-<sup>4</sup> L’Ufficio federale allestisce un inventario dei lavori statistici secondo l’articolo 3 capoverso 2 lettere a–c, delle collezioni di dati amministrativi e dei registri della Confederazione idonei agli scopi della statistica federale, nonché delle reti di osservazione e di misura. L’inventario viene aggiornato annualmente.
+<sup>4</sup> L’Ufficio federale allestisce un inventario dei lavori statistici secondo l’articolo 3 capoverso 2 lettere a–c, degli insiemi di dati amministrativi e dei registri della Confederazione idonei agli scopi della statistica federale, nonché delle reti di osservazione e di misura. L’inventario viene aggiornato annualmente.[^5]
 
-<sup>5</sup> L’Ufficio federale coordina le relazioni della Confederazione con le organizzazioni internazionali nel settore della statistica. Inoltre, assicura lo scambio di dati tra la statistica federale e le organizzazioni internazionali competenti, a meno che ciò non sia garantito da altri produttori di statistiche della Confederazione. Lo scambio di dati via rete è effettuato in collaborazione con l’Ufficio federale dell’informatica e della telecomunicazione[^4].
+<sup>5</sup> L’Ufficio federale coordina le relazioni della Confederazione con le organizzazioni internazionali nel settore della statistica. Inoltre, assicura lo scambio di dati tra la statistica federale e le organizzazioni internazionali competenti, a meno che ciò non sia garantito da altri produttori di statistiche della Confederazione. Lo scambio di dati via rete è effettuato in collaborazione con l’Ufficio federale dell’informatica e della telecomunicazione[^6].
 
-###### Art. 10[^5] Protezione e sicurezza dei dati
+###### Art. 10[^7] Protezione e sicurezza dei dati
 
-<sup>1</sup> La protezione dei dati è assicurata dalle disposizioni della legge e dell’ordinanza del 30 giugno 1993[^6] sulle rilevazioni statistiche, nonché da quelle della legge del 19 giugno 1992[^7] sulla protezione dei dati e dell’ordinanza del 14 giugno 1993[^8] relativa alla legge federale sulla protezione dei dati.
+<sup>1</sup> La protezione dei dati personali è assicurata dalle disposizioni della legge e dell’ordinanza del 30 giugno 1993<sup>[^8]</sup> sull’esecuzione di rilevazioni statistiche federali, nonché da quelle della legge federale del 25 settembre 2020[^9] sulla protezione dei dati e dell’ordinanza del 31 agosto 2022<sup>[^10]</sup> sulla protezione dei dati (OPDa).
 
-<sup>2</sup> La sicurezza dei dati è garantita dalle disposizioni della legge e da quelle dell’ordinanza del 27 maggio 2020[^9] sui ciber-rischi, nonché da quelle dell’ordinanza del 14 giugno 1993 relativa alla legge federale sulla protezione dei dati.
+<sup>2</sup> La sicurezza dei dati personali dei dati delle persone giuridiche è garantita dalle disposizioni della legge nonché da quelle dell’ordinanza del 27 maggio 2020[^11] sui ciber-rischi e dell’OPDa. Le disposizioni dell’OPDa si applicano per analogia ai dati delle persone giuridiche.
 
 ###### Art. 11 Diffusione
 
@@ -147,11 +147,11 @@ La Commissione della statistica federale (Commissione) presta consulenza al Cons
 L’Ufficio federale gestisce:
 
 - a. una raccolta integrata e strutturata di dati statistici e geografici (Datawarehouse);
-- b. un sistema di diffusione online centralizzato che rende accessibili a vari gruppi di destinatari risultati statistici e metadati provenienti dalle banche dati collegate.[^10]
+- b. un sistema di diffusione online centralizzato che rende accessibili a vari gruppi di destinatari risultati statistici e metadati provenienti dalle banche dati collegate.[^12]
 
-<sup>3</sup> Mette queste strutture a disposizione dei produttori di statistiche della Confederazione e di altri fornitori di dati per la loro diffusione.[^11]
+<sup>3</sup> Mette queste strutture a disposizione dei produttori di statistiche della Confederazione e di altri fornitori di dati per la loro diffusione.[^13]
 
-<sup>4</sup> Può emanare raccomandazioni e direttive per la fornitura di dati a queste strutture.[^12]
+<sup>4</sup> Può emanare raccomandazioni e direttive per la fornitura di dati a queste strutture.[^14]
 
 ###### Art. 12 Entrata in vigore
 
@@ -181,14 +181,16 @@ Istituto svizzero di profilassi dell’alcolismo (ISPA)
 Istituzione comune LAMal
 
 [^1]: RS 431.01
-[^2]: [RU 1979 114, 1983 170 931 art. 59 n. 2, 1985 699, 1987 226 n. II 2 808, 1989 2116, 1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 all. n. 2 510 581 all. n. 2, 1993 1770, 1995 978 4093 all. n. 2 4362 art. 1 5050 all. n. 1, 1996 546 all. n. 1 1486 1498 all. n. 1. RU 1997 2022 art. 63]. Vedi ora la L del 21 mar. 1997 sull’organizzazione del Governo e dell’Amministrazione (RS 172.010).
+[^2]: [RU 1979 114; 1983 170, 931 art. 59 n. 2; 1985 699; 1987 226 n. II 2, 808; 1989 2116; 1990 3 art. 1, 1530 n. II 1, 1587 art. 1; 1991 362 n. I; 1992 2 art. 1, 288 all. n. 2, 510, 581 all. n. 2; 1993 1770; 1995 978, 4093 all. n. 2, 4362 art. 1, 5050 all. n. 1; 1996 546 all. n. 1 1486, 1498 all. n. 1. RU 1997 2022 art. 63]. Vedi ora la L del 21 mar. 1997 sull’organizzazione del Governo e dell’Amministrazione (RS 172.010).
 [^3]: [RU 1973 1559, 1989 50, 1996 518 art. 72 n. 2. RU 1996 1651 art. 21 lett. b]. Vedi ora «l’O del 12 dic. 1996 sulle diarie e indennità dei membri delle commissioni extraparlamentari» (RS 172.311).
-[^4]: Nuova denominazione giusta il DCF del 19 dic. 1997 (non pubblicato).
-[^5]: Nuovo testo giusta l’all. n. 10 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^6]: RS 431.012.1
-[^7]: RS 235.1
-[^8]: RS 235.11
-[^9]: RS 120.73
-[^10]: Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2799).
-[^11]: Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2799).
-[^12]: Introdotto dal n. II dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2799).
+[^4]: Nuovo testo del per. giusta l’all. 2 n. II 51 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^5]: Nuovo testo giusta l’all. 2 n. II 51 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^6]: Nuova denominazione giusta il DCF del 19 dic. 1997 (non pubblicato).
+[^7]: Nuovo testo giusta l’all. 2 n. II 51 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^8]: RS 431.012.1
+[^9]: RS 235.1
+[^10]: RS 235.11
+[^11]: RS 120.73
+[^12]: Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2799).
+[^13]: Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2799).
+[^14]: Introdotto dal n. II dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2799).
