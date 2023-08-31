@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Ordinanza dell' 8 settembre 1999 relativa alla legge federale sull'archiviazione (Ordinanza sull'archiviazione, OLAr)"
 short: "OLAr"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1999-371-20230101-it-xml-5.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1999-371-20230901-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>relativa alla legge federale sull’archiviazione
 
 (Ordinanza sull’archiviazione, OLAr)
 
-dell’8 settembre 1999 (Stato 1° gennaio 2023)
+dell’8 settembre 1999 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -135,7 +135,7 @@ Il diritto di consultare gli archivi comprende in particolare:
 
 <sup>2</sup> Mezzi di ricerca sono gli inventari, gli elenchi, gli indici, gli schedari tradizionali e gli schedari numerici, nonché altri mezzi ausiliari che rendono possibile l’accesso agli archivi enumerandoli o descrivendoli.
 
-<sup>3</sup> I mezzi di ricerca contenenti come tali dati personali degni di particolare protezione o profili della personalità possono essere pubblicati soltanto dopo la scadenza del termine di protezione. Prima della scadenza del termine di protezione una pubblicazione è ammessa soltanto alle condizioni previste dagli articoli 11 e 13 della legge.
+<sup>3</sup> I mezzi di ricerca contenenti come tali dati personali degni di particolare protezione possono essere pubblicati soltanto dopo la scadenza del termine di protezione.[^5] Prima della scadenza del termine di protezione una pubblicazione è ammessa soltanto alle condizioni previste dagli articoli 11 e 13 della legge.
 
 ## Sezione 2: Termini di protezione
 
@@ -154,7 +154,7 @@ L’autorità competente può autorizzare a consultare fascicoli o pratiche per 
 
 ###### Art. 14 Proroga del termine di protezione (art. 11 e 12 LAr)
 
-<sup>1</sup> Per gli archivi classificati in base a nomi di persona e contenenti dati personali degni di particolare protezione o profili della personalità si applica il termine di protezione prorogato a 50 anni di cui all’articolo 11 della legge, che nel caso particolare può essere raccorciato conformemente agli articoli 11 e 13 della legge o prorogato conformemente all’articolo 12 capoverso 2 della legge.
+<sup>1</sup> Per gli archivi classificati in base a nomi di persona e contenenti dati personali degni di particolare protezione si applica il termine di protezione prorogato a 50 anni di cui all’articolo 11 della legge, che nel caso particolare può essere raccorciato conformemente agli articoli 11 e 13 della legge o prorogato conformemente all’articolo 12 capoverso 2 della legge.[^6]
 
 <sup>2</sup> Se un interesse pubblico o privato preponderante degno di protezione si oppone alla consultazione da parte di terzi, il termine di protezione ordinario di cui all’articolo 9 della legge può essere prorogato per determinate categorie di archivi o nel caso particolare. Per le categorie, il termine di protezione prorogato è, di principio, complessivamente di 50 anni.
 
@@ -245,7 +245,7 @@ L’autorità competente può, su richiesta dell’Archivio federale, autorizzar
 
 <sup>1</sup> Prima di una decisione negativa o parzialmente positiva, al richiedente dev’essere concesso il diritto di essere udito. Su richiesta viene emanata una decisione impugnabile con ricorso.
 
-<sup>2</sup> La procedura è disciplinata dalle disposizioni della legge del 20 dicembre 1968[^5] sulla procedura amministrativa. È fatta salva la procedura secondo l’articolo 15 capoverso 1 della legge.
+<sup>2</sup> La procedura è disciplinata dalle disposizioni della legge del 20 dicembre 1968[^7] sulla procedura amministrativa. È fatta salva la procedura secondo l’articolo 15 capoverso 1 della legge.
 
 # Capitolo 4: Utilizzazione degli archivi a fini commerciali
 
@@ -271,7 +271,7 @@ L’autorizzazione può essere rilasciata se:
 
 <sup>5</sup> Per l’utilizzazione a fini commerciali di archivi di servizi che archiviano in maniera autonoma i loro documenti, è necessario il consenso dell’Archivio federale.
 
-<sup>6</sup> La procedura è disciplinata dalle disposizioni della legge del 20 dicembre 1968[^6] sulla procedura amministrativa.
+<sup>6</sup> La procedura è disciplinata dalle disposizioni della legge del 20 dicembre 1968[^8] sulla procedura amministrativa.
 
 ###### Art. 25 Eccezioni all’inalienabilità degli archivi (art. 20 LAr)
 
@@ -281,13 +281,13 @@ Gli archivi non possono essere alienati, salvo se essi sono disponibili in due o
 
 ###### Art. 26 Diritto vigente: abrogazione
 
-<sup>1</sup> Il regolamento del 15 luglio 1966[^7] per l’Archivio federale è abrogato.
+<sup>1</sup> Il regolamento del 15 luglio 1966[^9] per l’Archivio federale è abrogato.
 
-<sup>2</sup> L’articolo 15 dell’ordinanza del 14 giugno 1993[^8] relativa alla legge federale sulla protezione dei dati è abrogato.
+<sup>2</sup> ...[^10]
 
 ###### Art. 27 Diritto vigente: modifica
 
-...[^9]
+...[^11]
 
 ###### Art. 28 Entrata in vigore
 
@@ -303,13 +303,13 @@ Allegato 1
 
 ## a. Unità amministrative dell’Amministrazione federale centrale:
 
-Conformemente all’allegato dell’ordinanza del 25 novembre 1998[^10] sull’organizzazione del Governo e dell’Amministrazione.
+Conformemente all’allegato dell’ordinanza del 25 novembre 1998[^12] sull’organizzazione del Governo e dell’Amministrazione.
 
 ## b. Unità amministrative dell’Amministrazione federale decentralizzate:
 
 Cancelleria federale
 
-- – Incaricato federale della protezione dei dati e della trasparenza[^11]
+- – Incaricato federale della protezione dei dati e della trasparenza[^13]
 
 Dipartimento federale degli affari esteri
 
@@ -324,9 +324,9 @@ Dipartimento federale di giustizia e polizia
 Dipartimento federale delle finanze
 
 - – Controllo federale delle finanze
-- – Autorità federale di sorveglianza dei mercati finanziari[^12]
+- – Autorità federale di sorveglianza dei mercati finanziari[^14]
 
-Dipartimento federale dell'economia, della formazione e della ricerca[^13]
+Dipartimento federale dell'economia, della formazione e della ricerca[^15]
 
 - – Commissione della concorrenza
 
@@ -398,8 +398,8 @@ Allegato 3
 
 | Segnatura | Titolo | Osservazioni |
 |---|---|---|
-| E1010D | Bundeskanzlei: <br>Zentrale Ablage (2010–) | 100 anni; vale solo per le posizioni 173.1 e 173.2 |
-| E1030.2 | Bundeskanzlei: <br>Handakten Karl Huber, Bundeskanzler (1968–1981) | 50 anni |
+| E1010D | Bundeskanzlei:<br>Zentrale Ablage (2010–) | 100 anni; vale solo per le posizioni 173.1 e 173.2 |
+| E1030.2 | Bundeskanzlei:<br>Handakten Karl Huber, Bundeskanzler (1968–1981) | 50 anni |
 | E1030.3 | Bundeskanzlei:<br>Handakten Walter Buser, Bundeskanzler (1981–1991) | 50 anni |
 | E1030.4 | Bundeskanzlei: <br>Handakten François Couchepin, Bundeskanzler (1991–1999) | 50 anni |
 | E1030.5 | Bundeskanzlei:<br>Handakten Hanna Muralt Müller, Vizekanzlerin (1991–2005) | 50 anni |
@@ -413,7 +413,7 @@ Allegato 3
 | E1050.3C | Bundesversammlung: <br>Finanzkommissionen und Finanzdelegation (2001–) | 50 anni; vale solo per il versamento 2006/34 |
 | E1050.7A | Bundesversammlung: <br>Geschäftsprüfungskommissionen <br>(1969–1994) | 50 anni; vale solo per i versamenti 1987/184, 2011/113 e i volumi 60 e 61 del versamento 1999/272 |
 | E1050.7B | Bundesversammlung: <br>Geschäftsprüfungskommissionen (1995–) | 50 anni; vale solo per i gruppi principali 6 (delegazione) e 7 (istanze indirizzate all’autorità di vigilanza) e le relazioni annuali sulle esportazioni di materiale bellico (pos. 211.513) |
-| E1050.8 | Bundesversammlung: <br>Militärkommissionen (1946–1991)[^14] | 50 anni; vale solo se i relativi documenti contenuti nei fondi del DDPS sono soggetti al termine di protezione prorogato |
+| E1050.8 | Bundesversammlung: <br>Militärkommissionen (1946–1991)[^16] | 50 anni; vale solo se i relativi documenti contenuti nei fondi del DDPS sono soggetti al termine di protezione prorogato |
 | E1050.31-01A | Nationalrat: <br>Sicherheitspolitische Kommission <br>(1996–2001) | 50 anni |
 | E1050.32-01A | Ständerat: <br>Sicherheitspolitische Kommission <br>(1996–2001) | 50 anni |
 | E1060.1 | Parlamentarische Untersuchungskommission des Eidgenössischen Justiz‑ und Polizeidepartements: <br>Zentrale Ablage (1989–1990) | 50 anni |
@@ -483,7 +483,7 @@ Allegato 3
 | E4264-03 | Bundesamt für Polizeiwesen: <br>Polizeifahndungssystem RIPOL – Système de recherche informatisée de la police <br>(1980–1999) | 50 anni; vale solo per i documenti nella <br>posizione 1 (dossier quotidiani delle persone) |
 | E4268-01 | Bundesamt für Polizei: <br>Informatisiertes Personennachweis-, Aktennachweis- und Verwaltungssystem (IPAS) (2000–) | 50 anni; vale solo per i documenti nella posizione 2 (raccolta di dati) |
 | E4268-02 | Bundesamt für Polizei: <br>Informatisiertes Staatsschutz-Informations‑System (ISIS) (1994–) | 50 anni |
-| E4268-03 | Bundesamt für Polizei: <br>Informationssystem der Bundeskriminalpolizei JANUS (2000–) | 50 anni; vale solo per i documenti nella posizione 2 (Daten) |
+| E4268-03 | Bundesamt für Polizei:<br>Nationales Ermittlungssystem <br>(NES) (2000–) | 50 anni; vale solo per i documenti nella posizione 2 (dati) |
 | E4268-05 | Bundesamt für Polizei: <br>Dienst für Analyse und Prävention (2000–) | 50 anni |
 | E4268-06 | Bundesamt für Polizei: <br>Ablage Registratur (2000–) | 80 anni; vale solo per il versamento 2014/25 50 anni; vale solo per i documenti del gruppo principale 1 (categorie di fatti) |
 | E4268-07 | Bundesamt für Polizei: <br>Meldestelle für Geldwäscherei, Datenverarbeitungssystem zur Bekämpfung der Geldwäscherei (GEWA) | 50 anni; vale solo per i documenti nella posizione 2 (Daten) |
@@ -729,13 +729,15 @@ Allegato 3
 [^2]: Abrogato dall’art. 20 n. 2 dell’O del 3 apr. 2019 sulla gestione elettronica degli affari nell’Amministrazione federale, con effetto dal 1° apr. 2020 (RU 2019 1311).
 [^3]: Nuovo testo giusta l’art. 20 n. 2 dell’O del 3 apr. 2019 sulla gestione elettronica degli affari nell’Amministrazione federale, in vigore dal 1° apr. 2020 (RU 2019 1311).
 [^4]: Nuovo testo giusta il n. IV 2 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2007 4477, 2008 3453).
-[^5]: RS 172.021
-[^6]: RS 172.021
-[^7]: [RU 1966 934, 1973 1591]
-[^8]: RS 235.11
-[^9]: Le mod. possono essere consultate alla RU 1999 2424.
-[^10]: RS 172.010.1
-[^11]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
-[^12]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
-[^13]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
-[^14]: Fatto salvo l’art. 7 cpv. 1 dell’ordinanza del 3 ott. 2003 sull’amministrazione parlamentare (RS 171.115), ossia a condizione che i verbali delle deliberazioni in merito ad atti contenenti norme di diritto siano disponibili per scopi scientifici e per l’applicazione del diritto dopo la votazione finale, se del caso dopo la scadenza del termine di referendum o dopo la votazione popolare.
+[^5]: Nuovo testo giusta l’all. 2 n. II 12 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^6]: Nuovo testo giusta l’all. 2 n. II 12 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^7]: RS 172.021
+[^8]: RS 172.021
+[^9]: [RU 1966 934, 1973 1591]
+[^10]: Abrogato dall’all. 2 n. II 12 dell’O del 31 ago. 2022 sulla protezione dei dati, con effetto dal 1° set. 2023 (RU 2022 568).
+[^11]: Le mod. possono essere consultate alla RU 1999 2424.
+[^12]: RS 172.010.1
+[^13]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
+[^14]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
+[^15]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
+[^16]: Fatto salvo l’art. 7 cpv. 1 dell’ordinanza del 3 ott. 2003 sull’amministrazione parlamentare (RS 171.115), ossia a condizione che i verbali delle deliberazioni in merito ad atti contenenti norme di diritto siano disponibili per scopi scientifici e per l’applicazione del diritto dopo la votazione finale, se del caso dopo la scadenza del termine di referendum o dopo la votazione popolare.
