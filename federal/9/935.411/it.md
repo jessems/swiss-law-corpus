@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/451"
 title: "Ordinanza del 24 giugno 2015 sulle prestazioni di sicurezza private fornite all'estero (OPSP)"
 short: "OPSP"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/451/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2015-451-20210101-it-xml-9.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/451/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2015-451-20230901-it-xml-11.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulle prestazioni di sicurezza private fornite all’estero
 
 (OPSP)
 
-del 24 giugno 2015 (Stato 1° gennaio 2021)
+del 24 giugno 2015 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -178,7 +178,7 @@ L’impresa è tenuta a documentare le sue attività. Deve essere in grado di me
 
 <sup>1</sup>
 
-Ai fini dell’adempimento dei suoi compiti legali, la Segreteria di Stato DFAE è autorizzata a trattare dati degni di particolare protezione relativi a perseguimenti e sanzioni penali o amministrativi nonché altri dati personali, se riguardano le persone seguenti:
+Ai fini dell’adempimento dei suoi compiti legali, la Segreteria di Stato del DFAE è autorizzata a trattare dati personali degni di particolare protezione concernenti perseguimenti e sanzioni amministrativi e penali nonché altri dati personali, se riguardano le persone seguenti:[^20]
 
 - a. i membri della direzione e degli organi di sorveglianza;
 - b. il personale dell’impresa;
@@ -195,7 +195,7 @@ Possono essere trattati i dati personali seguenti:
 
 <sup>3</sup>
 
-La Segreteria di Stato DFAE è inoltre autorizzata a trattare i seguenti dati degni di particolare protezione relativi a perseguimenti e sanzioni penali o amministrativi:
+La Segreteria di Stato del DFAE è inoltre autorizzata a trattare i seguenti dati personali degni di particolare protezione concernenti perseguimenti e sanzioni amministrativi e penali:[^21]
 
 - a. cognome, nome, data di nascita, domicilio e nazionalità della persona interessata;
 - b. identità dell’impresa interessata;
@@ -204,7 +204,7 @@ La Segreteria di Stato DFAE è inoltre autorizzata a trattare i seguenti dati de
 - e. designazione delle autorità coinvolte;
 - f. copia della sentenza e ogni altra informazione ad essa correlata.
 
-<sup>4</sup> I dati personali e i dati degni di particolare protezione sono offerti per archiviazione all’Archivio federale 15 anni dopo l’ultimo trattamento (art. 21 della LF del 19 giu. 1992[^20] sulla protezione dei dati).
+<sup>4</sup> I dati personali e i dati personali degni di particolare protezione sono offerti per archiviazione all’Archivio federale 15 anni dopo l’ultimo trattamento (art. 38 della legge federale del 25 settembre 2020<sup>[^22]</sup> sulla protezione dei dati).[^23]
 
 # Sezione 4: Assistenza amministrativa in Svizzera
 
@@ -261,7 +261,7 @@ Il contratto contiene inoltre:
 
 ###### Art. 15 Contratto tipo
 
-<sup>1</sup> Il DFAE allestisce un contratto tipo.[^21]
+<sup>1</sup> Il DFAE allestisce un contratto tipo.[^24]
 
 <sup>2</sup> Il contratto tipo è reperibile online.
 
@@ -277,7 +277,7 @@ Nelle regioni in cui non vi sono imprese che abbiano aderito all’ICoCA, il DFA
 
 ###### Art. 18 Disposizione transitoria
 
-<sup>1</sup> Entro il 1° settembre 2018 l’autorità committente adegua i contratti in corso che non soddisfano le condizioni della LPSP.
+Entro il 1° settembre 2018 l’autorità committente adegua i contratti in corso che non soddisfano le condizioni della LPSP.
 
 ###### Art. 19 Entrata in vigore
 
@@ -287,20 +287,23 @@ La presente ordinanza entra in vigore il 1° settembre 2015.
 [^2]: RS 0.518.12,0.518.23,0.518.42,0.518.51
 [^3]: RS 0.518.521,0.518.522
 [^4]: RS 124
-[^5]: Introdotto dal n. I dell’O dell’11 novembre 2020, in vigore dal 1° gennaio 2021 (RU 2020 5323).
+[^5]: Introdotto dalla cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5323).
 [^6]: RS 514.51
 [^7]: RS 946.202
-[^8]: Introdotto dal n. I dell’O dell’11 novembre 2020, in vigore dal 1° gennaio 2021 (RU 2020 5323).
+[^8]: Introdotto dalla cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5323).
 [^9]: RS 514.51
-[^10]: Introdotto dal n. I dell’O dell’11 novembre 2020, in vigore dal 1° gennaio 2021 (RU 2020 5323).
+[^10]: Introdotto dalla cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5323).
 [^11]: Il Codice di condotta internazionale per i servizi privati di sicurezza è reperibile sul sito www.icoc-psp.org
-[^12]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ottobre 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gennaio 2021. Di detta mod. è tenuto conto in tutto il presente testo.
+[^12]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ottobre 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2021. Di detta mod. è tenuto conto in tutto il presente testo.
 [^13]: RS 0.518.12,0.518.23,0.518.42,0.518.51
 [^14]: RS 0.518.521,0.518.522
-[^15]: Introdotto dal n. I dell’O dell’11 novembre 2020, in vigore dal 1° gennaio 2021 (RU 2020 5323).
+[^15]: Introdotto dalla cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5323).
 [^16]: RS 514.51
 [^17]: RS 946.202
-[^18]: Introdotto dal n. I dell’O dell’11 novembre 2020, in vigore dal 1° gennaio 2021 (RU 2020 5323).
+[^18]: Introdotto dalla cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5323).
 [^19]: RS 172.041.1
-[^20]: RS 235.1
-[^21]: Nuovo testo giusta n. I dell’O dell’11 novembre 2020, in vigore dal 1° gennaio 2021 (RU 2020 5323).
+[^20]: Nuovo testo giusta l’all. 2 cifra II 132 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^21]: Nuovo testo giusta l’all. 2 cifra II 132 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^22]: RS 235.1
+[^23]: Nuovo testo giusta l’all. 2 cifra II 132 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^24]: Nuovo testo giusta cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5323).
