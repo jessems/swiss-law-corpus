@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/713"
 title: "Ordonnance du 14 novembre 2012 sur l'établissement de documents de voyage pour étrangers (ODV)"
 short: "ODV"
 lang: "fr"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20230201/fr/xml/fedlex-data-admin-ch-eli-cc-2012-713-20230201-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2012-713-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur l’établissement de documents de voyage pour étrangers
 
 (ODV)
 
-du 14 novembre 2012 (État le 1<sup>er</sup> février 2023)
+du 14 novembre 2012 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -344,19 +344,19 @@ L’autorisation de consulter ou de traiter des données du système ISR visé �
 
 ###### Art. 30 Protection des données
 
-<sup>1</sup> Tout étranger peut demander par écrit au SEM si des données le concernant sont traitées dans le système ISR.
+<sup>1</sup> Tout étranger peut demander au SEM, dans la forme prévue à l’art. 16 de l’ordonnance du 31 août 2022 sur la protection des données[^43], si des données le concernant sont traitées dans le système ISR.[^44]
 
 <sup>2</sup> Les renseignements sont fournis par écrit et gratuitement. Ils comprennent toutes les données sur l’étranger qui sont enregistrées dans le système ISR.
 
-<sup>3</sup> Le refus, la restriction et le report de la communication des renseignements sont régis par l’art. 9 de la loi fédérale du 19 juin 1992 sur la protection des données[^43].
+<sup>3</sup> Le refus, la restriction et le report de la communication des renseignements sont régis par l’art. 26 de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^45].[^46]
 
 <sup>4</sup> Toute personne peut demander la rectification des données inexactes la concernant.
 
-<sup>5</sup> Les autres droits des intéressés sont régis par l’art. 25 de la loi fédérale du 19 juin 1992 sur la protection des données.
+<sup>5</sup> Les autres droits des intéressés sont régis par l’art. 41 LPD.[^47]
 
 ###### Art. 31 Abrogation et modification du droit en vigueur
 
-<sup>1</sup> L’ordonnance du 20 janvier 2010 sur l’établissement de documents de voyage pour étrangers[^44] est abrogée.
+<sup>1</sup> L’ordonnance du 20 janvier 2010 sur l’établissement de documents de voyage pour étrangers[^48] est abrogée.
 
 <sup>2</sup> La modification du droit en vigueur est réglée dans l’annexe 4.
 
@@ -422,7 +422,7 @@ C = Consultation; T = Traitement et consultation
 
 Abréviations
 
-Organes fédérauxfedpol Office fédéral de la police, bureau SIRENE (art. 7*a*, al. 3, let. g, et 9, al. 1, let. c et p, et al. 2, let. c, de la loi fédérale du 20 juin 2003 sur le système d’information commun aux domaines des étrangers et de l’asile[^45])SEM Admin Secrétariat d’État aux migrations, Section Documents de voyage de la Division Admission Séjour (art. 1)SEM Utilisateur Secrétariat d’État aux migrations, Direction et suppléance de la Direction de la Division Admission Séjour et Section Documents de voyage de la Division Admission Séjour (art. 1 de la présente ordonnance et 111, al. 4, LEI)SEM Lecteur Secrétariat d’État aux migrations, Direction et suppléance de la Direction de la Division Admission Séjour et Section Documents de voyage de la Division Admission Séjour (art. 1)OFCL Office fédéral des constructions et de la logistique, service chargé de fabriquer les documents de voyage (art. 111, al. 5, let. a, LEI)Cgfr Corps des gardes-frontière et postes-frontière des polices cantonales (art. 111, al. 5, let. b, LEI)
+Organes fédérauxfedpol Office fédéral de la police, bureau SIRENE (art. 7*a*, al. 3, let. g, et 9, al. 1, let. c et p, et al. 2, let. c, de la loi fédérale du 20 juin 2003 sur le système d’information commun aux domaines des étrangers et de l’asile[^49])SEM Admin Secrétariat d’État aux migrations, Section Documents de voyage de la Division Admission Séjour (art. 1)SEM Utilisateur Secrétariat d’État aux migrations, Direction et suppléance de la Direction de la Division Admission Séjour et Section Documents de voyage de la Division Admission Séjour (art. 1 de la présente ordonnance et 111, al. 4, LEI)SEM Lecteur Secrétariat d’État aux migrations, Direction et suppléance de la Direction de la Division Admission Séjour et Section Documents de voyage de la Division Admission Séjour (art. 1)OFCL Office fédéral des constructions et de la logistique, service chargé de fabriquer les documents de voyage (art. 111, al. 5, let. a, LEI)Cgfr Corps des gardes-frontière et postes-frontière des polices cantonales (art. 111, al. 5, let. b, LEI)
 
 Organes cantonaux et communaux[tab]Autorités migratoires et bureaux des passeportsAutorités cantonales et communales compétentes (art. 14 à 16)Postes de police Postes de police désignés par les cantons pour les vérifications d’identité et l’enregistrement des déclarations de perte de documents de voyage (art. 20, al. 5, let. a, de la présente ordonnance et 111, al. 5, let. c, LEI)
 
@@ -443,7 +443,7 @@ Annexe 2
 
 |  | EUR |
 |---|---|
-| 2.1 Enfants de moins de 6 ans (art. 13 du tarif des émoluments LEI du 24 octobre 2007[^46]) | gratuit |
+| 2.1 Enfants de moins de 6 ans (art. 13 du tarif des émoluments LEI du 24 octobre 2007[^50]) | gratuit |
 | 2.2 Enfants de 6 à 12 ans | 40.– |
 | 2.3 Personnes de 13 ans et plus | 80.– |
 
@@ -456,7 +456,7 @@ Annexe 2
 |  | CHF |
 |---|---|
 | 4.1 Émolument pour la réception de la demande | 25.– |
-| 4.2 Émolument pour l’établissement d’une décision de refus (art. 2 de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^47]) | 150.– |
+| 4.2 Émolument pour l’établissement d’une décision de refus (art. 2 de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^51]) | 150.– |
 
 Annexe 3
 
@@ -477,8 +477,8 @@ Annexe 3
 | Personnes de 13 ans et plus |  | 80 euros | 25 francs | – |
 | Visa de retour avec données biométriques |  |  |  |  |
 | Enfants de moins de 6 ans |  | – | – | – |
-| Enfants de 6 à 12 ans |  | Solde[^48] | – | 20 francs |
-| Personnes de 13 ans et plus |  | Solde<sup>[^49]</sup> | 25 francs | 20 francs |
+| Enfants de 6 à 12 ans |  | Solde[^52] | – | 20 francs |
+| Personnes de 13 ans et plus |  | Solde<sup>[^53]</sup> | 25 francs | 20 francs |
 
 Annexe 4
 
@@ -488,7 +488,7 @@ Annexe 4
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-...[^50]
+...[^54]
 
 [^1]: RS 142.20
 [^2]: RS 142.31
@@ -532,11 +532,15 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^40]: Introduite par le ch. I 8 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
 [^41]: [RO 2006 5321. RO 2015 3849 art. 17]. Voir actuellement l’O du 7 oct. 2015 sur les émoluments du DFAE (RS 191.11).
 [^42]: RS 172.041.1
-[^43]: RS 235.1
-[^44]: [RO 2010 621]
-[^45]: RS 142.51
-[^46]: RS 142.209
-[^47]: RS 172.041.1
-[^48]: Les 20 francs payés au canton sont déduits des 40 euros perçus pour le visa.
-[^49]: Les 20 francs payés au canton sont déduits des 80 euros perçus pour le visa.
-[^50]: Les mod. peuvent être consultées au RO 2012 6049.
+[^43]: RS 235.11
+[^44]: Nouvelle teneur selon l’annexe 2 ch. II 10 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^45]: RS 235.1
+[^46]: Nouvelle teneur selon l’annexe 2 ch. II 10 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^47]: Nouvelle teneur selon l’annexe 2 ch. II 10 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^48]: [RO 2010 621]
+[^49]: RS 142.51
+[^50]: RS 142.209
+[^51]: RS 172.041.1
+[^52]: Les 20 francs payés au canton sont déduits des 40 euros perçus pour le visa.
+[^53]: Les 20 francs payés au canton sont déduits des 80 euros perçus pour le visa.
+[^54]: Les mod. peuvent être consultées au RO 2012 6049.
