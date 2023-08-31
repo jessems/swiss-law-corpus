@@ -4,8 +4,8 @@ sr: "824.095"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/482"
 title: "Ordonnance du 20 août 2014 sur le système d'information du service civil"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/482/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-482-20220101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/482/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2014-482-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>sur le système d’information du service civil
 
-du 20 août 2014 (Etat le 1<sup>er</sup> janvier 2022)
+du 20 août 2014 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -144,15 +144,15 @@ Le CIVI exerce la surveillance:
 
 La sécurité des données est régie par les dispositions suivantes:
 
-- a. les art. 8 à 12 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^13];
-- b.[^14] l’ordonnance du 27 mai 2020 sur les cyberrisques[^15];
-- c.[^16] …[^17]
+- a.[^13] les art. 1 à 6 de l’ordonnance du 31 août 2022 sur la protection des données[^14];
+- b.[^15] l’ordonnance du 27 mai 2020 sur les cyberrisques[^16];
+- c.[^17] …[^18]
 
 <sup>2</sup> Les autorités, les particuliers et les institutions privées autorisées en vertu de l’art. 7 prennent les mesures organisationnelles et techniques requises, conformément au droit de la protection des données, afin de protéger les données personnelles contre toute perte ou tout vol et contre tout traitement ou consultation non autorisés.
 
 <sup>3</sup> Le CIVI édicte un règlement de traitement qui contient les dispositions requises sur les mesures organisationnelles, les mesures de sécurité et le contrôle du traitement des données.
 
-<sup>4</sup> Il veille à l’établissement automatique d’un historique indiquant quel est l’utilisateur à l’origine de l’état des données du moment et quand il est intervenu.
+<sup>4</sup> Tout traitement de données figurant dans le système E-ZIVI est consigné dans un procès-verbal de journalisation. Celui-ci est conservé durant un an, séparément du système dans lequel les données personnelles sont traitées.[^19]
 
 # Section 4 Conservation, archivage et statistiques
 
@@ -166,7 +166,7 @@ Sont conservées pendant cinq ans:
 
 ###### Art. 13 Archivage
 
-- [tab] <sup>1</sup> A l’échéance de la durée de conservation, le CIVI transmet aux Archives fédérales, rend anonymes ou détruit toutes les données, conformément à l’art. 21 de la loi fédérale du 19 juin 1992 sur la protection des données[^18].
+- [tab] <sup>1</sup> À l’échéance de la durée de conservation, le CIVI transmet aux Archives fédérales, rend anonymes ou détruit toutes les données, conformément à l’art. 38 de la loi fédérale du 25 septembre 2020 sur la protection des données[^20].[^21]
 - [tab] <sup>2</sup> Les données transmises aux Archives fédérales sont détruites dans le système E‑ZIVI.
 
 ###### Art. 14 Statistiques
@@ -185,7 +185,7 @@ Le CIVI communique à l’Office fédéral de la statistique les données dont c
 
 ###### Art. 16 Abrogation d’autres actes
 
-L’ordonnance du 30 juin 2004 sur le système d’information du service civil[^19] est abrogée.
+L’ordonnance du 30 juin 2004 sur le système d’information du service civil[^22] est abrogée.
 
 ###### Art. 17 Dispositions transitoires
 
@@ -197,7 +197,7 @@ L’ordonnance du 30 juin 2004 sur le système d’information du service civil[
 
 ###### Art. 18 Régime transitoire en cas de perturbations importantes pendant la période d’introduction
 
-Si, après l’entrée en vigueur de la présente ordonnance, le système d’information ZIVI+ doit être maintenu ou remis en fonction en vue de surmonter de graves perturbations techniques ou organisationnelles, l’ordonnance du 30 juin 2004 sur le système d’information du service civil[^20] demeure applicable pendant neuf mois au plus à compter de l’entrée en vigueur de la présente ordonnance.
+Si, après l’entrée en vigueur de la présente ordonnance, le système d’information ZIVI+ doit être maintenu ou remis en fonction en vue de surmonter de graves perturbations techniques ou organisationnelles, l’ordonnance du 30 juin 2004 sur le système d’information du service civil[^23] demeure applicable pendant neuf mois au plus à compter de l’entrée en vigueur de la présente ordonnance.
 
 ###### Art. 19 Entrée en vigueur
 
@@ -387,11 +387,14 @@ Annexe
 [^10]: Introduite par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1927).
 [^11]: Introduite par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1927).
 [^12]: Introduite par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6699).
-[^13]: RS 235.11
-[^14]: Nouvelle teneur selon l’annexe ch. 31 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^15]: RS 120.73
-[^16]: Abrogée par l’annexe ch. 31 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
-[^17]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6699).
-[^18]: RS 235.1
-[^19]: [RO 2004 3633, 2007 4525, 2009 1119]
-[^20]: [RO 2004 3633, 2007 4525, 2009 1119]
+[^13]: Nouvelle teneur selon l’annexe 2 ch. II 115 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^14]: RS 235.11
+[^15]: Nouvelle teneur selon l’annexe ch. 31 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^16]: RS 120.73
+[^17]: Abrogée par l’annexe ch. 31 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6699).
+[^19]: Nouvelle teneur selon l’annexe 2 ch. II 115 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^20]: RS 235.1
+[^21]: Nouvelle teneur selon l’annexe 2 ch. II 115 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^22]: [RO 2004 3633, 2007 4525, 2009 1119]
+[^23]: [RO 2004 3633, 2007 4525, 2009 1119]
