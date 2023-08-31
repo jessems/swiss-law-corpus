@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/701"
 title: "Ordonnance du 5 novembre 2014 sur les domaines Internet (ODI)"
 short: "ODI"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/701/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-701-20210101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/701/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2014-701-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les domaines Internet
 
 (ODI)
 
-du 5 novembre 2014 (Etat le 1<sup>er</sup> janvier 2021)
+du 5 novembre 2014 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -282,7 +282,7 @@ Le registre a l’obligation de conclure un contrat de registraire lorsque le de
 - c. il maîtrise les matériels et logiciels ainsi que les règles techniques permettant d’effectuer les enregistrements et autres opérations administratives auprès du registre;
 - d. il a mis en place une procédure de vérification des données d’identification fournies par les requérants de noms de domaine;
 - e. il dispose des ressources humaines et techniques nécessaires pour assurer la tenue ainsi que la mise à jour des données administratives et techniques fournies par les requérants ou titulaires de noms de domaine;
-- f. il dispose des matériels et logiciels informatiques nécessaires pour assurer la sécurité des données personnelles fournies par les requérants de noms de domaine et conserve ces dernières dans le respect des dispositions de la loi fédérale du 19 juin 1992 sur la protection des données[^20];
+- f.[^20] il dispose des matériels et logiciels informatiques nécessaires pour assurer la sécurité des données personnelles fournies par les requérants de noms de domaine et conserve ces dernières dans le respect des dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données[^21];
 - g. il s’est acquitté des sûretés exigibles en cas de solvabilité douteuse ou de non-paiement; le montant de ces sûretés, rémunérées au taux d’intérêt appliqué aux comptes d’épargne, ne peut excéder la couverture du risque vraisemblable auquel s’expose le registre.
 
 <sup>3</sup> La demande de conclure un contrat de registraire est adressée au registre. Elle comporte l’ensemble des documents, indications et informations permettant d’apprécier le respect par le demandeur des conditions fixées.
@@ -330,9 +330,9 @@ Les registraires sont tenus:
 
 <sup>2</sup> Ils annoncent immédiatement au registre toute perturbation technique qu’ils constatent de leurs systèmes, des services d’enregistrement du registre ou de l’exploitation du DNS.
 
-<sup>3</sup> Ils sont tenus de transmettre ou de faire transmettre aux titulaires ou aux requérants dans les meilleurs délais les informations émanant du registre pour ces derniers. Ils veillent à ce que leurs clients concernés soient informés de tout refus d’attribuer des noms de domaine au plus tard dans les 3 jours qui suivent la communication de ce refus qui leur a été faite par le registre.[^21]
+<sup>3</sup> Ils sont tenus de transmettre ou de faire transmettre aux titulaires ou aux requérants dans les meilleurs délais les informations émanant du registre pour ces derniers. Ils veillent à ce que leurs clients concernés soient informés de tout refus d’attribuer des noms de domaine au plus tard dans les 3 jours qui suivent la communication de ce refus qui leur a été faite par le registre.[^22]
 
-<sup>4</sup> Ils n’examinent pas de manière générale et continue les activités des titulaires. Ils ne sont pas tenus de rechercher activement des faits ou des circonstances révélant des activités illicites commises au moyen de noms de domaine.[^22]
+<sup>4</sup> Ils n’examinent pas de manière générale et continue les activités des titulaires. Ils ne sont pas tenus de rechercher activement des faits ou des circonstances révélant des activités illicites commises au moyen de noms de domaine.[^23]
 
 ###### Art. 22 Relations juridiques
 
@@ -348,7 +348,7 @@ Les registraires sont tenus:
 
 <sup>2</sup> Ils signalent aux services spécialisés de la Confédération les incidents en matière de sécurité de l’information qui touchent leurs systèmes et infrastructures de gestion ou le DNS. Ils peuvent traiter et communiquer aux services concernés des données personnelles en rapport avec ces incidents, au besoin à l’insu des personnes concernées.
 
-<sup>3</sup> ...[^23]
+<sup>3</sup> ...[^24]
 
 <sup>4</sup> Les registraires transmettent sur demande au service de règlement des différends saisi toutes les données personnelles en leur possession qui sont nécessaires à la résolution d’un litige.
 
@@ -376,7 +376,7 @@ L’OFCOM détermine les informations, éléments et documents nécessaires qui 
 - a. si le requérant est une personne physique: une copie d’un document d’identité national ou d’un passeport valable et une attestation de domicile actuelle;
 - b. si le requérant est une association ou une fondation ayant son siège en Suisse et non inscrite auprès du registre du commerce: une copie certifiée conforme des statuts de l’association ou de l’acte de fondation;
 - c. si le requérant est une personne morale ou une société de personnes ayant son siège à l’étranger: un extrait actuel attesté conforme du registre du commerce étranger ou, lorsque l’extrait ne contient pas d’indications suffisantes ou qu’il n’existe pas d’institution correspondant au registre du commerce, une pièce officielle attestant que l’entité existe légalement conformément aux dispositions du droit étranger applicable;
-- d. le numéro d’identification des entreprises (IDE) au sens de la loi fédérale du 18 juin 2010 sur le numéro d’identification des entreprises[^24].
+- d. le numéro d’identification des entreprises (IDE) au sens de la loi fédérale du 18 juin 2010 sur le numéro d’identification des entreprises[^25].
 
 <sup>4</sup> Il règle au besoin les modalités du dépôt des demandes d’enregistrement. Il peut imposer le recours à des formulaires d’enregistrement et de mutation préétablis.
 
@@ -386,20 +386,20 @@ L’OFCOM détermine les informations, éléments et documents nécessaires qui 
 
 Un nom de domaine est attribué lorsque:
 
-- a.[^25] la dénomination requise, respectivement l’ACE-String correspondant, comprend de 3 à 63 caractères autorisés; l’OFCOM détermine les caractères autorisés et peut prévoir des exceptions concernant le nombre minimum de caractères lorsqu’un intérêt public prépondérant le justifie; les abréviations comportant deux caractères qui désignent les cantons suisses, d’une part, et les noms de communes politiques ou de localités suisses formés de deux caractères qui sont réservés conformément à l’art. 26, al. 1, let. b, d’autre part, peuvent être attribués aux collectivités publiques concernées;
+- a.[^26] la dénomination requise, respectivement l’ACE-String correspondant, comprend de 3 à 63 caractères autorisés; l’OFCOM détermine les caractères autorisés et peut prévoir des exceptions concernant le nombre minimum de caractères lorsqu’un intérêt public prépondérant le justifie; les abréviations comportant deux caractères qui désignent les cantons suisses, d’une part, et les noms de communes politiques ou de localités suisses formés de deux caractères qui sont réservés conformément à l’art. 26, al. 1, let. b, d’autre part, peuvent être attribués aux collectivités publiques concernées;
 - b. la dénomination requise ne fait pas l’objet d’une réservation conformément à la présente ordonnance, à moins que la demande n’émane d’une personne en faveur de laquelle la réservation est prévue;
 - c. les conditions particulières mises à une attribution dans le domaine concerné sont remplies.
 
-<sup>1bis</sup> Le registre attribue un nom de domaine en empêchant toute configuration, dans le fichier de zone des serveurs de noms qui y sont liés, qui permet l’activation du nom de domaine lorsqu’une autorité compétente lui communique que des raisons fondées permettent de supposer que le requérant utilisera le nom de domaine demandé à une fin ou d’une manière illicite.[^26]
+<sup>1bis</sup> Le registre attribue un nom de domaine en empêchant toute configuration, dans le fichier de zone des serveurs de noms qui y sont liés, qui permet l’activation du nom de domaine lorsqu’une autorité compétente lui communique que des raisons fondées permettent de supposer que le requérant utilisera le nom de domaine demandé à une fin ou d’une manière illicite.[^27]
 
 <sup>1ter</sup>
 
 Il peut attribuer un nom de domaine en empêchant toute configuration, dans le fichier de zone des serveurs de noms qui y sont liés, qui permet l’activation du nom de domaine si des raisons fondées lui permettent de supposer que le requérant:
 
 - a. recourt manifestement à de fausses données d’identification ou usurpe l’identité d’un tiers, et
-- b. utilisera le nom de domaine demandé à une fin ou d’une manière illicite.[^27]
+- b. utilisera le nom de domaine demandé à une fin ou d’une manière illicite.[^28]
 
-<sup>1quater</sup> Si le titulaire ne s’identifie pas correctement dans un délai de 30 jours dans les cas visés aux al. 1<sup>bis</sup> et 1<sup>ter</sup>, le registre révoque l’attribution du nom de domaine.[^28]
+<sup>1quater</sup> Si le titulaire ne s’identifie pas correctement dans un délai de 30 jours dans les cas visés aux al. 1<sup>bis</sup> et 1<sup>ter</sup>, le registre révoque l’attribution du nom de domaine.[^29]
 
 <sup>2</sup>
 
@@ -407,8 +407,8 @@ Le registre refuse d’attribuer un nom de domaine lorsque:
 
 - a. la dénomination choisie est contraire à l’ordre public, aux bonnes mœurs ou au droit en vigueur;
 - b. des motifs techniques l’exigent;
-- c.[^29] une autorité compétente lui communique que des raisons fondées permettent de supposer que le requérant utilisera le nom de domaine demandé à une fin ou d’une manière illicite;
-- d.[^30] le requérant demande l’attribution d’un même nom de domaine ayant été révoqué conformément à l’art. 15*c*, al. 2, ou 16, al. 3, sans indiquer une adresse de correspondance valable en Suisse.
+- c.[^30] une autorité compétente lui communique que des raisons fondées permettent de supposer que le requérant utilisera le nom de domaine demandé à une fin ou d’une manière illicite;
+- d.[^31] le requérant demande l’attribution d’un même nom de domaine ayant été révoqué conformément à l’art. 15*c*, al. 2, ou 16, al. 3, sans indiquer une adresse de correspondance valable en Suisse.
 
 <sup>3</sup> Il peut refuser d’attribuer un nom de domaine lorsque le requérant se trouve en état de faillite, en liquidation ou dans une procédure concordataire.
 
@@ -416,10 +416,10 @@ Le registre refuse d’attribuer un nom de domaine lorsque:
 
 <sup>1</sup>
 
-Les dénominations ou catégories de dénominations suivantes font l’objet d’une réservation:[^31]
+Les dénominations ou catégories de dénominations suivantes font l’objet d’une réservation:[^32]
 
 - a. les désignations d’institutions fédérales et d’unités de l’administration fédérale, les noms des conseillers fédéraux ainsi que des chanceliers de la Confédération, les désignations de bâtiments officiels et les autres dénominations liées à l’État qui figurent dans la liste centrale des désignations dignes d’être protégées en tant que noms de domaine; cette liste est établie par la Chancellerie fédérale;
-- b.[^32] les noms des cantons, des communes politiques et des localités suisses au sens de l’art. 3 de l’ordonnance du 21 mai 2008 sur les noms géographiques[^33], ainsi que les abréviations comportant deux caractères qui désignent les cantons suisses;
+- b.[^33] les noms des cantons, des communes politiques et des localités suisses au sens de l’art. 3 de l’ordonnance du 21 mai 2008 sur les noms géographiques[^34], ainsi que les abréviations comportant deux caractères qui désignent les cantons suisses;
 - c. les noms et les abréviations des organisations internationales protégés par la législation suisse;
 - d. les dénominations qui doivent être réservées dans les domaines génériques de premier niveau conformément aux règles qui s’appliquent à l’échelon international;
 - e. les dénominations nécessaires à l’activité du registre, en particulier à sa communication.
@@ -432,11 +432,11 @@ Les dénominations ou catégories de dénominations suivantes font l’objet d�
 
 <sup>2</sup> Le registre attribue le droit d’utilisation d’un nom de domaine. L’attribution prend effet dès sa confirmation sous forme électronique par l’intermédiaire du système d’enregistrement au registraire opérant pour le compte du requérant concerné.
 
-<sup>3</sup> Il communique sous forme électronique le refus d’attribuer un nom de domaine par l’intermédiaire du système d’enregistrement ou au besoin par d’autres moyens au registraire opérant pour le compte du requérant concerné. Il communique directement au requérant, par un moyen approprié, le refus d’attribuer un nom de domaine qui doit être attribué sous mandat de nommage selon l’art. 56.[^34]
+<sup>3</sup> Il communique sous forme électronique le refus d’attribuer un nom de domaine par l’intermédiaire du système d’enregistrement ou au besoin par d’autres moyens au registraire opérant pour le compte du requérant concerné. Il communique directement au requérant, par un moyen approprié, le refus d’attribuer un nom de domaine qui doit être attribué sous mandat de nommage selon l’art. 56.[^35]
 
 <sup>4</sup>
 
-L’OFCOM rend une décision sur le refus d’attribuer un nom de domaine si, dans les 40 jours suivant la communication de ce refus conformément à l’al. 3, le requérant:[^35]
+L’OFCOM rend une décision sur le refus d’attribuer un nom de domaine si, dans les 40 jours suivant la communication de ce refus conformément à l’al. 3, le requérant:[^36]
 
 - a. demande une telle décision, et
 - b. indique une adresse de correspondance valable en Suisse lorsqu’il est établi à l’étranger.
@@ -458,7 +458,7 @@ L’OFCOM rend une décision sur le refus d’attribuer un nom de domaine si, da
 Le droit d’utiliser un nom de domaine passe de plein droit:
 
 - a. à l’entreprise née d’une fusion, qui devient titulaire des noms de domaine attribués aux entreprises fusionnées;
-- b. en cas de scission ou de transfert de patrimoine régis par la loi du 3 octobre 2003 sur la fusion[^36], à la société reprenante, qui devient titulaire des noms de domaine attribués à la société transférante mentionnés dans l’inventaire;
+- b. en cas de scission ou de transfert de patrimoine régis par la loi du 3 octobre 2003 sur la fusion[^37], à la société reprenante, qui devient titulaire des noms de domaine attribués à la société transférante mentionnés dans l’inventaire;
 - c. aux héritiers du titulaire décédé.
 
 <sup>6</sup> Il tombe dans la masse en faillite du titulaire failli.
@@ -469,7 +469,7 @@ Le droit d’utiliser un nom de domaine passe de plein droit:
 
 <sup>2</sup> Il est tenu de prendre part à une procédure de règlement des différends engagée par le titulaire d’un droit attaché à un signe distinctif.
 
-###### Art. 30 Mesures[^37]
+###### Art. 30 Mesures[^38]
 
 <sup>1</sup>
 
@@ -504,14 +504,14 @@ Un expert mandaté par un service de règlement des différends, un tribunal, un
 - e. corriger, modifier, rendre anonyme ou supprimer toute information qui figure dans la banque de données RDDS (WHOIS);
 - f. s’attribuer un nom de domaine ou l’attribuer à une personne désignée;
 - g. rediriger à des fins d’analyse le trafic destiné à un nom de domaine ou transitant par ce nom de domaine;
-- h.[^38] rediriger le trafic destiné à un nom de domaine ou transitant par ce nom de domaine vers une page d’information.[^39]
+- h.[^39] rediriger le trafic destiné à un nom de domaine ou transitant par ce nom de domaine vers une page d’information.[^40]
 
 <sup>4</sup>
 
 Le registre peut prendre des mesures préliminaires au sens de l’al. 3:
 
 - a. si cela s’avère nécessaire afin de protéger l’intégrité ou la stabilité du DNS et s’il est urgent de prévenir la survenance d’un préjudice imminent et difficilement réparable;
-- b. durant 5 jours ouvrables au maximum si des raisons fondées permettent de supposer que le titulaire utilise le nom de domaine à une fin ou d’une manière illicite et s’il est urgent de prévenir la survenance d’un préjudice imminent et difficilement réparable.[^40]
+- b. durant 5 jours ouvrables au maximum si des raisons fondées permettent de supposer que le titulaire utilise le nom de domaine à une fin ou d’une manière illicite et s’il est urgent de prévenir la survenance d’un préjudice imminent et difficilement réparable.[^41]
 
 ###### Art. 31 Effet de la révocation
 
@@ -528,7 +528,7 @@ L’OFCOM rend une décision sur la révocation d’un nom de domaine si, dans l
 
 # Chapitre 3 Délégation de la fonction de registre
 
-###### Art. 32[^41] Procédure et conditions de délégation
+###### Art. 32[^42] Procédure et conditions de délégation
 
 <sup>1</sup>
 
@@ -578,7 +578,7 @@ Le délégataire ne peut confier à des tiers des activités ou prestations cons
 
 <sup>2</sup>
 
-Lorsque la délégation des tâches résulte d’un appel d’offres public ou d’une invitation à soumissionner selon l’art. 32, les règles suivantes s’appliquent:[^42]
+Lorsque la délégation des tâches résulte d’un appel d’offres public ou d’une invitation à soumissionner selon l’art. 32, les règles suivantes s’appliquent:[^43]
 
 - a. le prix correspond à l’offre;
 - b. le prix offert peut être adapté pendant la durée de la délégation si la tâche déléguée est modifiée; la différence de prix est calculée d’après les modifications de coûts découlant de l’adaptation des prestations; le délégataire soumet une offre à l’OFCOM et apporte la preuve des modifications de coûts; pour examiner l’offre, l’OFCOM peut recourir à des valeurs de comparaison et exiger la fourniture de tout document utile.
@@ -589,7 +589,7 @@ Lorsque la délégation des tâches résulte d’un appel d’offres public ou d
 
 <sup>1</sup> Les délégataires ont l’obligation de fournir à l’OFCOM tous les renseignements et les documents nécessaires à l’exécution de la présente ordonnance et de ses dispositions d’application.
 
-<sup>2</sup> Ils sont tenus de transmettre gratuitement à l’OFCOM les renseignements nécessaires à l’établissement d’une statistique officielle. Pour le surplus, les art. 97 à 103 de l’ordonnance du 9 mars 2007 sur les services de télécommunication[^43] sont applicables par analogie.
+<sup>2</sup> Ils sont tenus de transmettre gratuitement à l’OFCOM les renseignements nécessaires à l’établissement d’une statistique officielle. Pour le surplus, les art. 97 à 103 de l’ordonnance du 9 mars 2007 sur les services de télécommunication[^44] sont applicables par analogie.
 
 ###### Art. 40 Surveillance
 
@@ -626,7 +626,7 @@ S’il s’avère qu’un délégataire ne respecte pas ses obligations, l’OFC
 
 <sup>2</sup> Il peut résilier le contrat de délégation en indemnisant de façon appropriée le délégataire si les conditions de fait ou de droit ont changé et si la résiliation est nécessaire pour préserver des intérêts publics prépondérants. L’indemnité ne comprend pas la compensation du gain manqué. Elle tient compte du montant reçu par le délégataire selon l’al. 5, let. b, pour l’assistance fournie.
 
-<sup>3</sup> L’OFCOM reprend la fonction ou la tâche déléguée ou charge directement un nouveau délégataire de la reprendre.[^44]
+<sup>3</sup> L’OFCOM reprend la fonction ou la tâche déléguée ou charge directement un nouveau délégataire de la reprendre.[^45]
 
 <sup>4</sup> Les titulaires conservent envers le nouveau registre leurs prétentions sur les noms de domaine qui leur ont été attribués.
 
@@ -657,7 +657,7 @@ Le domaine «.ch» présente les caractéristiques suivantes:
 
 <sup>2</sup> Le registre institue un service de règlement des différends au sens de l’art. 14.
 
-###### Art. 46[^45] Mise à disposition de données
+###### Art. 46[^46] Mise à disposition de données
 
 <sup>1</sup>
 
@@ -721,9 +721,9 @@ Dans l’exercice de sa fonction, le registre a les tâches particulières suiva
 
 - a. offrir un dispositif unique (single point of contact) permettant à toute personne de porter à la connaissance du registre un nom de domaine dont l’attribution ou l’utilisation sont susceptibles de présenter un caractère illicite ou contraire à l’ordre public;
 - b. contrôler par sondages que les noms de domaine attribués respectent effectivement les conditions d’attribution et que leur utilisation ne présente manifestement pas un caractère illicite ou contraire à l’ordre public;
-- c.[^46] prendre des mesures de communication commerciale ou de sponsoring afin de promouvoir le domaine «.swiss»; à cet effet, il peut collaborer avec les autorités compétentes, en particulier l’Institut fédéral de la propriété intellectuelle, l’Office fédéral de la statistique et les registres cantonaux du commerce.
+- c.[^47] prendre des mesures de communication commerciale ou de sponsoring afin de promouvoir le domaine «.swiss»; à cet effet, il peut collaborer avec les autorités compétentes, en particulier l’Institut fédéral de la propriété intellectuelle, l’Office fédéral de la statistique et les registres cantonaux du commerce.
 
-###### Art. 52[^47] Mise à disposition de données
+###### Art. 52[^48] Mise à disposition de données
 
 <sup>1</sup> Le registre publie dans la banque de données RDDS (WHOIS) les données requises par les règles qui s’appliquent à l’échelon international.
 
@@ -772,15 +772,15 @@ Un nom de domaine est attribué lorsque les conditions particulières suivantes 
 
 Le registre peut refuser l’attribution d’un nom de domaine:
 
-- a.[^48] lorsque la dénomination choisie peut manifestement prêter à confusion avec un nom de domaine déjà attribué ou une dénomination réservée en vertu de l’art. 26;
+- a.[^49] lorsque la dénomination choisie peut manifestement prêter à confusion avec un nom de domaine déjà attribué ou une dénomination réservée en vertu de l’art. 26;
 - b. lorsqu’il est manifeste, sur la base d’un examen succinct, que la dénomination choisie viole les droits attachés à un signe distinctif de tiers; pour le reste, le bien-fondé des droits d’utiliser les dénominations alphanumériques des noms de domaine n’est pas vérifié; les litiges relatifs aux droits attachés à des signes distinctifs en relation avec des noms de domaine sont régis par le droit civil;
 - c. lorsque les caractéristiques ou les valeurs qui sous-tendent le domaine s’opposent à cette attribution.
 
 <sup>3</sup> Dans des cas exceptionnels, le registre peut attribuer des noms de domaine qui ne remplissent pas les conditions particulières mises à l’attribution lorsque l’intérêt de cette attribution pour la communauté suisse le justifie.
 
-###### Art. 54[^49]
+###### Art. 54[^50]
 
-###### Art. 55[^50] Éligibilité
+###### Art. 55[^51] Éligibilité
 
 Sont éligibles à l’attribution d’un nom de domaine:
 
@@ -804,10 +804,10 @@ Le registre peut attribuer des noms de domaine sous mandat de nommage:
 Tout candidat à un nom de domaine devant être attribué sous mandat de nommage doit:
 
 - a. démontrer qu’il respecte les conditions générales et particulières mises à l’attribution d’un nom de domaine;
-- b.[^51] démontrer qu’il représente tout ou partie importante de la communauté concernée par la dénomination requise ou que sa candidature bénéficie du soutien de tout ou partie importante de cette communauté; des garanties de neutralité concurrentielle, de non-discrimination et de transparence peuvent suppléer la représentation ou le soutien de la communauté lorsque la dénomination requise ne se réfère à aucune communauté particulière ou n’est pas représentée par une communauté organisée ou constituée;
+- b.[^52] démontrer qu’il représente tout ou partie importante de la communauté concernée par la dénomination requise ou que sa candidature bénéficie du soutien de tout ou partie importante de cette communauté; des garanties de neutralité concurrentielle, de non-discrimination et de transparence peuvent suppléer la représentation ou le soutien de la communauté lorsque la dénomination requise ne se réfère à aucune communauté particulière ou n’est pas représentée par une communauté organisée ou constituée;
 - c. indiquer les éventuels noms de domaine apparentés en allemand, français, italien ou anglais qu’il souhaite intégrer dans le mandat de nommage;
 - d. démontrer que l’utilisation envisagée du nom de domaine et les prestations ou services offerts en lien avec ce nom bénéficient à l’ensemble de la communauté concernée;
-- e. montrer de quelle manière il veillera à ce que les exigences prévues au titre 2 de la loi du 28 août 1992 sur la protection des marques[^52] sont respectées par tous les produits proposés à l’aide d’un nom de domaine dont la dénomination se réfère à un produit, à ses caractéristiques ou à une catégorie de produits;
+- e. montrer de quelle manière il veillera à ce que les exigences prévues au titre 2 de la loi du 28 août 1992 sur la protection des marques[^53] sont respectées par tous les produits proposés à l’aide d’un nom de domaine dont la dénomination se réfère à un produit, à ses caractéristiques ou à une catégorie de produits;
 - f. démontrer dans quelle mesure son projet apporte une plus-value pour la communauté concernée et pour la communauté suisse;
 - g. démontrer qu’il remplit les conditions prévues par l’OFCOM en fonction des qualités attendues du nom de domaine ou du projet souhaité;
 - h. proposer un projet de mandat de nommage.
@@ -884,7 +884,7 @@ Elles respectent les principes suivants:
 
 ## Section 2 ...
 
-###### Art. 61 à 64[^53]
+###### Art. 61 à 64[^54]
 
 ## Section 3 Entrée en vigueur
 
@@ -903,7 +903,7 @@ Au sens de la présente ordonnance, on entend par:
 - a. *DNS (système des noms de domaine [Domain Name System]):* système mettant en œuvre une organisation collective et une gestion structurée de manière hiérarchique des noms de domaine et de leur résolution en une adresse IP (et vice-versa);
 - b. *domaine ou domaine Internet:* sous-ensemble de la structure hiérarchique du DNS faisant l’objet d’une gestion commune des noms de domaine qui lui sont subordonnés;
 - c. *nom de domaine:* paramètre de communication unique, composé d’une suite de caractères alphanumériques, idéographiques ou autres qui permet d’identifier un domaine;
-- d. *ACE-String (ASCII [American Standard Code for Information Interchange] Compatible E**n**coding-String):* chaîne de caractères composée des caractères a à z (sans accents ni voyelles infléchies) et numériques 0 à 9 ainsi que de traits d’union qui est établie au moyen de processus techniques. Un nom de domaine est enregistré sous la forme de l’ACE-String dans le DNS;
+- d. *ACE-String (ASCII [American Standard Code for Information Interchange] Compatible Encoding-String):* chaîne de caractères composée des caractères a à z (sans accents ni voyelles infléchies) et numériques 0 à 9 ainsi que de traits d’union qui est établie au moyen de processus techniques. Un nom de domaine est enregistré sous la forme de l’ACE-String dans le DNS;
 - e. *adresse de protocole Internet ou adresse IP (IP ou Internet Protocol**Address**):* paramètre de communication numérique, défini dans le protocole IP, qui identifie un élément du réseau Internet;
 - f. *ICANN (Internet Corporation for Assigned Names and Numbers):* société de droit californien à but non lucratif qui a en particulier pour tâche d’allouer l’espace des adresses IP, de gérer les domaines de premier niveau du DNS et d’assurer le fonctionnement de ses serveurs racines;
 - g. *ISO (International Organisation for Standardization):* organisation internationale de normalisation;
@@ -941,37 +941,38 @@ Au sens de la présente ordonnance, on entend par:
 [^17]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017 (RO 2017 5225).
 [^18]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017 (RO 2017 5225).
 [^19]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017 (RO 2017 5225).
-[^20]: RS 235.1
-[^21]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017 (RO 2017 5225).
-[^22]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
-[^23]: Abrogé par le ch. I de l’O du 15 sept. 2017, avec effet au 1er nov. 2017 (RO 2017 5225).
-[^24]: RS 431.03
-[^25]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
-[^26]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
+[^20]: Nouvelle teneur selon l’annexe 2 ch. II 89 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^21]: RS 235.1
+[^22]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017 (RO 2017 5225).
+[^23]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
+[^24]: Abrogé par le ch. I de l’O du 15 sept. 2017, avec effet au 1er nov. 2017 (RO 2017 5225).
+[^25]: RS 431.03
+[^26]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
 [^27]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
 [^28]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
-[^29]: Introduite par le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017 (RO 2017 5225).
+[^29]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
 [^30]: Introduite par le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017 (RO 2017 5225).
-[^31]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
+[^31]: Introduite par le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017 (RO 2017 5225).
 [^32]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
-[^33]: RS 510.625
-[^34]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
+[^34]: RS 510.625
 [^35]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
-[^36]: RS 221.301
-[^37]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
-[^38]: Introduite par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
-[^39]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017 (RO 2017 5225).
-[^40]: Introduit par le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017 (RO 2017 5225).
-[^41]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
+[^37]: RS 221.301
+[^38]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
+[^39]: Introduite par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017 (RO 2017 5225).
+[^41]: Introduit par le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017 (RO 2017 5225).
 [^42]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
-[^43]: RS 784.101.1
-[^44]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
+[^43]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
+[^44]: RS 784.101.1
 [^45]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
 [^46]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
 [^47]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
 [^48]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
-[^49]: Abrogé par le ch. I de l’O du 15 sept. 2017, avec effet au 1er nov. 2017 (RO 2017 5225).
-[^50]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017 (RO 2017 5225).
-[^51]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
-[^52]: RS 232.11
-[^53]: Abrogés par ch. I de l’O du 15 sept. 2017, avec effet au 1er nov. 2017 (RO 2017 5225).
+[^49]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
+[^50]: Abrogé par le ch. I de l’O du 15 sept. 2017, avec effet au 1er nov. 2017 (RO 2017 5225).
+[^51]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017 (RO 2017 5225).
+[^52]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6251).
+[^53]: RS 232.11
+[^54]: Abrogés par ch. I de l’O du 15 sept. 2017, avec effet au 1er nov. 2017 (RO 2017 5225).
