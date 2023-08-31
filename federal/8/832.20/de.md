@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676"
 title: "Bundesgesetz vom 20. März 1981 über die Unfallversicherung (UVG)"
 short: "UVG"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20230101-de-xml-8.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20230901-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Unfallversicherung
 
 (UVG)
 
-vom 20. März 1981 (Stand am 1. Januar 2023)
+vom 20. März 1981 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1110,7 +1110,9 @@ In Abweichung von Artikel 49 ATSG[^209] haben die Versicherer nach Artikel 68 f�
 
 ###### Art. 96[^213] Bearbeiten von Personendaten
 
-Die mit der Durchführung, der Kontrolle oder der Beaufsichtigung der Durchführung dieses Gesetzes betrauten Organe sind befugt, die Personendaten, einschliesslich besonders schützenswerter Daten und Persönlichkeitsprofile, zu bearbeiten oder bearbeiten zu lassen, die sie benötigen, um die ihnen nach diesem Gesetz übertragenen Aufgaben zu erfüllen, namentlich um:[^214]
+<sup>1</sup>
+
+Die mit der Durchführung oder mit der Kontrolle oder Beaufsichtigung der Durchführung dieses Gesetzes betrauten Organe sind befugt, die Personendaten, einschliesslich besonders schützenswerter Personendaten, zu bearbeiten oder bearbeiten zu lassen, die sie benötigen, um die ihnen nach diesem Gesetz übertragenen Aufgaben zu erfüllen, namentlich um:[^214]
 
 - a. die Prämien zu berechnen und zu erheben;
 - b. Leistungsansprüche zu beurteilen sowie Leistungen zu berechnen, zu gewähren und mit Leistungen anderer Sozialversicherungen zu koordinieren;
@@ -1120,34 +1122,36 @@ Die mit der Durchführung, der Kontrolle oder der Beaufsichtigung der Durchführ
 - f. Statistiken zu führen;
 - g.[^215] die AHV-Nummer zuzuweisen oder zu verifizieren.
 
-###### Art. 97[^216] Datenbekanntgabe
+<sup>2</sup> Zur Erfüllung dieser Aufgaben sind sie darüber hinaus zum Profiling, einschliesslich zum Profiling mit hohem Risiko, nach dem Datenschutzgesetz vom 25. September 2020[^216] (DSG) und zum Erlass von automatisierten Einzelentscheidungen nach Artikel 21 DSG befugt.[^217]
+
+###### Art. 97[^218] Datenbekanntgabe
 
 <sup>1</sup>
 
-Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Organe, die mit der Durchführung, der Kontrolle oder der Beaufsichtigung der Durchführung dieses Gesetzes betraut sind, Daten in Abweichung von Artikel 33 ATSG[^217] bekannt geben:[^218]
+Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Organe, die mit der Durchführung, der Kontrolle oder der Beaufsichtigung der Durchführung dieses Gesetzes betraut sind, Daten in Abweichung von Artikel 33 ATSG[^219] bekannt geben:[^220]
 
 - a. anderen mit der Durchführung sowie der Kontrolle oder der Beaufsichtigung der Durchführung dieses Gesetzes betrauten Organen, wenn die Daten für die Erfüllung der ihnen nach diesem Gesetz übertragenen Aufgaben erforderlich sind;
 - b. Organen einer anderen Sozialversicherung, wenn sich in Abweichung von Artikel 32 Absatz 2 ATSG eine Pflicht zur Bekanntgabe aus einem Bundesgesetz ergibt;
-- [tab] b<sup>bis</sup>.[^219]Organen einer anderen Sozialversicherung für die Zuweisung oder Verifizierung der AHV-Nummer;
-- c. den für die Erhebung der Quellensteuer zuständigen Behörden, nach den Artikeln 88 und 100 des Bundesgesetzes vom 14. Dezember 1990[^220] über die direkte Bundessteuer sowie den entsprechenden kantonalen Bestimmungen;
-- d. den mit der Durchführung des Bundesgesetzes vom 12. Juni 1959[^221] über den Wehrpflichtersatz betrauten Behörden, nach Artikel 24 des genannten Gesetzes;
-- e. den Organen der Bundesstatistik, nach dem Bundesstatistikgesetz vom 9. Oktober 1992[^222];
-- f. den Vollzugsorganen des Bundesgesetzes vom 19. März 1976[^223] über die Sicherheit von technischen Einrichtungen und Geräten, des Giftgesetzes vom 21. März 1969[^224], des Umweltschutzgesetzes vom 7. Oktober 1983[^225] sowie der Strahlenschutzverordnung vom 22. Juni 1994[^226], wenn die Daten für die Erfüllung der ihnen nach diesen Erlassen übertragenen Aufgaben erforderlich sind;
+- [tab] b<sup>bis</sup>.[^221]Organen einer anderen Sozialversicherung für die Zuweisung oder Verifizierung der AHV-Nummer;
+- c. den für die Erhebung der Quellensteuer zuständigen Behörden, nach den Artikeln 88 und 100 des Bundesgesetzes vom 14. Dezember 1990[^222] über die direkte Bundessteuer sowie den entsprechenden kantonalen Bestimmungen;
+- d. den mit der Durchführung des Bundesgesetzes vom 12. Juni 1959[^223] über den Wehrpflichtersatz betrauten Behörden, nach Artikel 24 des genannten Gesetzes;
+- e. den Organen der Bundesstatistik, nach dem Bundesstatistikgesetz vom 9. Oktober 1992[^224];
+- f. den Vollzugsorganen des Bundesgesetzes vom 19. März 1976[^225] über die Sicherheit von technischen Einrichtungen und Geräten, des Giftgesetzes vom 21. März 1969[^226], des Umweltschutzgesetzes vom 7. Oktober 1983[^227] sowie der Strahlenschutzverordnung vom 22. Juni 1994[^228], wenn die Daten für die Erfüllung der ihnen nach diesen Erlassen übertragenen Aufgaben erforderlich sind;
 - g. der nach Artikel 88 Absatz 1 mit der Förderung der Verhütung von Nichtberufsunfällen betrauten Institution, wenn die Daten für die Wahrnehmung dieser Aufgabe erforderlich sind;
 - h. den Strafuntersuchungsbehörden, wenn die Anzeige oder die Abwendung eines Verbrechens die Datenbekanntgabe erfordert;
-- [tab] h<sup>bis</sup>.[^227] dem Nachrichtendienst des Bundes (NDB) oder den Sicherheitsorganen der Kantone zuhanden des NDB, wenn eine konkrete Bedrohung der inneren oder äusseren Sicherheit nach Artikel 19 Absatz 2 des Nachrichtendienstgesetzes vom 25. September 2015[^228] gegeben ist;
+- [tab] h<sup>bis</sup>.[^229] dem Nachrichtendienst des Bundes (NDB) oder den Sicherheitsorganen der Kantone zuhanden des NDB, wenn eine konkrete Bedrohung der inneren oder äusseren Sicherheit nach Artikel 19 Absatz 2 des Nachrichtendienstgesetzes vom 25. September 2015[^230] gegeben ist;
 - i.
   im Einzelfall und auf schriftlich begründetes Gesuch hin:
   - 1. Sozialhilfebehörden, wenn die Daten für die Festsetzung, Änderung oder Rückforderung von Leistungen beziehungsweise für die Verhinderung ungerechtfertigter Bezüge erforderlich sind,
   - 2. Zivilgerichten, wenn die Daten für die Beurteilung eines familien- oder erbrechtlichen Streitfalles erforderlich sind,
   - 3. Strafgerichten und Strafuntersuchungsbehörden, wenn die Daten für die Abklärung eines Verbrechens oder eines Vergehens erforderlich sind,
-  - 4. Betreibungsämtern, nach den Artikeln 91, 163 und 222 des Bundesgesetzes vom 11. April 1889[^229] über Schuldbetreibung und Konkurs,
-  - 5.[^230] den Kindes- und Erwachsenenschutzbehörden nach Artikel 448 Absatz 4 ZGB[^231],
-  - 6.[^232] …
+  - 4. Betreibungsämtern, nach den Artikeln 91, 163 und 222 des Bundesgesetzes vom 11. April 1889[^231] über Schuldbetreibung und Konkurs,
+  - 5.[^232] den Kindes- und Erwachsenenschutzbehörden nach Artikel 448 Absatz 4 ZGB[^233],
+  - 6.[^234] …
 
-<sup>1bis</sup> Die zur Bekämpfung der Schwarzarbeit erforderlichen Daten dürfen nach den Artikeln 11 und 12 des Bundesgesetzes vom 17. Juni 2005[^233] gegen die Schwarzarbeit bekannt gegeben werden.[^234]
+<sup>1bis</sup> Die zur Bekämpfung der Schwarzarbeit erforderlichen Daten dürfen nach den Artikeln 11 und 12 des Bundesgesetzes vom 17. Juni 2005[^235] gegen die Schwarzarbeit bekannt gegeben werden.[^236]
 
-<sup>2</sup> Daten dürfen in Abweichung von Artikel 33 ATSG auch der zuständigen Steuerbehörde im Rahmen des Meldeverfahrens nach Artikel 19 des Bundesgesetzes vom 13. Oktober 1965[^235] über die Verrechnungssteuer bekannt gegeben werden.
+<sup>2</sup> Daten dürfen in Abweichung von Artikel 33 ATSG auch der zuständigen Steuerbehörde im Rahmen des Meldeverfahrens nach Artikel 19 des Bundesgesetzes vom 13. Oktober 1965[^237] über die Verrechnungssteuer bekannt gegeben werden.
 
 <sup>3</sup> Personendaten, die sich auf einen Unfall oder auf eine Berufskrankheit beziehen, dürfen in Abweichung von Artikel 33 ATSG ausnahmsweise Dritten bekannt gegeben werden, wenn es die Abwendung einer Gefahr für Leben oder Gesundheit erfordert. Überwiegende Privatinteressen müssen gewahrt bleiben.
 
@@ -1170,71 +1174,71 @@ In den übrigen Fällen dürfen Daten in Abweichung von Artikel 33 ATSG an Dritt
 
 <sup>10</sup> Hat ein Arbeitnehmer oder eine Arbeitnehmerin den Organen nach Artikel 85 Absatz 1 oder den Spezialisten oder Spezialistinnen der Arbeitssicherheit betriebliche oder persönliche Angelegenheiten vertraulich mitgeteilt, so ist das Stillschweigen hinsichtlich der Person des Arbeitnehmers oder der Arbeitnehmerin auch gegenüber dem Arbeitgeber zu wahren.
 
-###### Art. 98[^236] Besondere Amts- und Verwaltungshilfe
+###### Art. 98[^238] Besondere Amts- und Verwaltungshilfe
 
 Die Verwaltungs- und Rechtspflegebehörden des Bundes, der Kantone, Bezirke, Kreise und der Gemeinden sowie die Organe der anderen Sozialversicherungen geben den mit der Durchführung dieses Gesetzes betrauten Organen auf schriftliche und begründete Anfrage im Einzelfall kostenlos diejenigen Daten bekannt, die erforderlich sind für die Verhütung von Unfällen und Berufskrankheiten.
 
-## 2. Kapitel: Vollstreckung und Haftung[^237]
+## 2. Kapitel: Vollstreckung und Haftung[^239]
 
-###### Art. 99[^238] Vollstreckung von Prämienrechnungen
+###### Art. 99[^240] Vollstreckung von Prämienrechnungen
 
-Die auf rechtskräftigen Verfügungen beruhenden Prämienrechnungen werden nach Artikel 54 ATSG[^239] vollstreckbar.
+Die auf rechtskräftigen Verfügungen beruhenden Prämienrechnungen werden nach Artikel 54 ATSG[^241] vollstreckbar.
 
-###### Art. 100[^240] Haftung für Schäden
+###### Art. 100[^242] Haftung für Schäden
 
-Ersatzforderungen nach Artikel 78 ATSG[^241] sind beim Versicherer geltend zu machen; dieser entscheidet darüber durch Verfügung.
+Ersatzforderungen nach Artikel 78 ATSG[^243] sind beim Versicherer geltend zu machen; dieser entscheidet darüber durch Verfügung.
 
-###### Art. 101[^242]
+###### Art. 101[^244]
 
-###### Art. 102[^243]
+###### Art. 102[^245]
 
-###### Art. 102a[^244]
+###### Art. 102a[^246]
 
-## 3. Kapitel: Verhältnis zu anderen Sozialversicherungszweigen[^245]
+## 3. Kapitel: Verhältnis zu anderen Sozialversicherungszweigen[^247]
 
-###### Art. 103[^246] Militärversicherung
+###### Art. 103[^248] Militärversicherung
 
-<sup>1</sup> Hat ein Versicherter Anspruch auf Leistungen der Militärversicherung und der Unfallversicherung, so werden Renten, Integritäts- und Hilflosenentschädigungen sowie – in Abweichung von Artikel 65 Buchstabe a ATSG[^247] – die Bestattungsentschädigung von jedem Versicherer nach seinem Anteil am Gesamtschaden erbracht. Für alle übrigen Leistungen kommt ausschliesslich jener Versicherer auf, der nach der anwendbaren Gesetzgebung unmittelbar leistungspflichtig ist.
+<sup>1</sup> Hat ein Versicherter Anspruch auf Leistungen der Militärversicherung und der Unfallversicherung, so werden Renten, Integritäts- und Hilflosenentschädigungen sowie – in Abweichung von Artikel 65 Buchstabe a ATSG[^249] – die Bestattungsentschädigung von jedem Versicherer nach seinem Anteil am Gesamtschaden erbracht. Für alle übrigen Leistungen kommt ausschliesslich jener Versicherer auf, der nach der anwendbaren Gesetzgebung unmittelbar leistungspflichtig ist.
 
 <sup>2</sup> Der Bundesrat kann Ausnahmen vorsehen und besondere Bestimmungen über die Leistungspflicht bei Rückfällen, Schädigungen paariger Organe und Fällen von Staublungen erlassen. Er kann die Koordination des Taggeldes regeln.
 
-###### Art. 104[^248] Übrige Sozialversicherungen
+###### Art. 104[^250] Übrige Sozialversicherungen
 
 Der Bundesrat kann die Koordination des Taggeldes zu den übrigen Sozialversicherungen regeln.
 
 # Neunter Titel: Rechtspflege- und Strafbestimmungen
 
-## 1. Kapitel: Sonderbestimmungen zur Rechtspflege[^249]
+## 1. Kapitel: Sonderbestimmungen zur Rechtspflege[^251]
 
-###### Art. 105[^250] Einsprache gegen eine Prämienrechnung
+###### Art. 105[^252] Einsprache gegen eine Prämienrechnung
 
-Eine Einsprache (Art. 52 ATSG[^251]) kann auch gegen eine auf einer Verfügung beruhenden Prämienrechnung erhoben werden.
+Eine Einsprache (Art. 52 ATSG[^253]) kann auch gegen eine auf einer Verfügung beruhenden Prämienrechnung erhoben werden.
 
-###### Art. 105a[^252] Ausschluss der Einsprache
+###### Art. 105a[^254] Ausschluss der Einsprache
 
-Wenn Gefahr im Verzug ist, kann die verfügende Stelle Anordnungen zur Verhütung von Unfällen oder Berufskrankheiten ohne Einsprachemöglichkeit nach Artikel 52 ATSG[^253] erlassen. Die Beschwerde nach Artikel 109 bleibt vorbehalten.
+Wenn Gefahr im Verzug ist, kann die verfügende Stelle Anordnungen zur Verhütung von Unfällen oder Berufskrankheiten ohne Einsprachemöglichkeit nach Artikel 52 ATSG[^255] erlassen. Die Beschwerde nach Artikel 109 bleibt vorbehalten.
 
-###### Art. 106[^254]
+###### Art. 106[^256]
 
-###### Art. 107 und 108[^255]
+###### Art. 107 und 108[^257]
 
-###### Art. 109[^256] Beschwerde an das Bundesverwaltungsgericht
+###### Art. 109[^258] Beschwerde an das Bundesverwaltungsgericht
 
-Das Bundesverwaltungsgericht beurteilt in Abweichung von Artikel 58 Absatz 1 ATSG[^257] Beschwerden gegen Einspracheentscheide über:
+Das Bundesverwaltungsgericht beurteilt in Abweichung von Artikel 58 Absatz 1 ATSG[^259] Beschwerden gegen Einspracheentscheide über:
 
 - a. die Zuständigkeit der Suva zur Versicherung der Arbeitnehmer eines Betriebes;
 - b. die Zuteilung der Betriebe und der Versicherten zu den Klassen und Stufen der Prämientarife;
 - c. Anordnungen zur Verhütung von Unfällen und Berufskrankheiten.
 
-###### Art. 110[^258]
+###### Art. 110[^260]
 
-###### Art. 111[^259] Aufschiebende Wirkung
+###### Art. 111[^261] Aufschiebende Wirkung
 
 Einer Einsprache oder Beschwerde gegen eine Verfügung, welche die Einreihung von Betrieben und Versicherten in die Prämientarife, die Festlegung einheitlicher Zinsanteilssätze der Zinserträge für Rückstellungen und einheitliche Prämienzuschläge für nicht gedeckte Teuerungszulagen, eine Prämienforderung oder die Zuständigkeit eines Versicherers betrifft, kommt aufschiebende Wirkung nur zu, wenn ihr diese in der Verfügung selbst, von der Einspracheinstanz oder vom Gericht verliehen wird.
 
 ## 2. Kapitel: Strafbestimmungen
 
-###### Art. 112[^260]
+###### Art. 112[^262]
 
 <sup>1</sup>
 
@@ -1257,26 +1261,26 @@ Mit Busse wird bestraft, wer vorsätzlich:
 
 <sup>4</sup> Handelt der Täter in den Fällen nach Absatz 3 fahrlässig, so ist die Strafe Busse bis zu 5000 Franken.
 
-###### Art. 113[^261]
+###### Art. 113[^263]
 
-###### Art. 114 und 115[^262]
+###### Art. 114 und 115[^264]
 
-# Zehnter Titel:[^263] Verhältnis zum europäischen Recht
+# Zehnter Titel:[^265] Verhältnis zum europäischen Recht
 
-###### Art. 115a[^264]
+###### Art. 115a[^266]
 
 <sup>1</sup>
 
-In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz oder eines oder mehrerer EU-Mitgliedstaaten gelten oder galten und die Staatsangehörige der Schweiz oder eines EU-Mitgliedstaates sind, auf Flüchtlinge oder Staatenlose mit Wohnort in der Schweiz oder einem EU-Mitgliedstaat sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anhang II, Abschnitt A, des Abkommens vom 21. Juni 1999[^265] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) anwendbar:
+In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz oder eines oder mehrerer EU-Mitgliedstaaten gelten oder galten und die Staatsangehörige der Schweiz oder eines EU-Mitgliedstaates sind, auf Flüchtlinge oder Staatenlose mit Wohnort in der Schweiz oder einem EU-Mitgliedstaat sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anhang II, Abschnitt A, des Abkommens vom 21. Juni 1999[^267] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) anwendbar:
 
-- a. Verordnung (EG) Nr. 883/2004[^266];
-- b. Verordnung (EG) Nr. 987/2009[^267];
-- c. Verordnung (EWG) Nr. 1408/71[^268];
-- d. Verordnung (EWG) Nr. 574/72[^269].
+- a. Verordnung (EG) Nr. 883/2004[^268];
+- b. Verordnung (EG) Nr. 987/2009[^269];
+- c. Verordnung (EWG) Nr. 1408/71[^270];
+- d. Verordnung (EWG) Nr. 574/72[^271].
 
 <sup>2</sup>
 
-In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz, Islands, Norwegens oder Liechtensteins gelten oder galten und die Staatsangehörige der Schweiz, Islands, Norwegens oder Liechtensteins sind oder die als Flüchtlinge oder Staatenlose Wohnort in der Schweiz oder auf dem Gebiet Islands, Norwegens oder Liechtensteins haben, sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anlage 2 zu Anhang K des Übereinkommens vom 4. Januar 1960[^270] zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) anwendbar:
+In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz, Islands, Norwegens oder Liechtensteins gelten oder galten und die Staatsangehörige der Schweiz, Islands, Norwegens oder Liechtensteins sind oder die als Flüchtlinge oder Staatenlose Wohnort in der Schweiz oder auf dem Gebiet Islands, Norwegens oder Liechtensteins haben, sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anlage 2 zu Anhang K des Übereinkommens vom 4. Januar 1960[^272] zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) anwendbar:
 
 - a. Verordnung (EG) Nr. 883/2004;
 - b. Verordnung (EG) Nr. 987/2009;
@@ -1287,7 +1291,7 @@ In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit d
 
 <sup>4</sup> Die Ausdrücke «Mitgliedstaaten der Europäischen Union», «Mitgliedstaaten der Europäischen Gemeinschaft», «Staaten der Europäischen Union» und «Staaten der Europäischen Gemeinschaft» im vorliegenden Gesetz bezeichnen die Staaten, für die das Freizügigkeitsabkommen gilt.
 
-# Elfter Titel:[^271] Schlussbestimmungen
+# Elfter Titel:[^273] Schlussbestimmungen
 
 ## 1. Kapitel: Aufhebung und Änderung von Gesetzesbestimmungen
 
@@ -1297,9 +1301,9 @@ In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit d
 
 Es werden aufgehoben:
 
-- a. der Zweite und Dritte Titel des Bundesgesetzes vom 13. Juni 1911[^272] über die Kranken- und Unfallversicherung;
-- b. das Bundesgesetz vom 18. Juni 1915[^273] betreffend die Ergänzung des Bundesgesetzes vom 13. Juni 1911 über die Kranken- und Unfallversicherung;
-- c. das Bundesgesetz vom 20. Dezember 1962[^274] über Teuerungszulagen an Rentner der Schweizerischen Unfallversicherungsanstalt und des militärischen und zivilen Arbeitsdienstes.
+- a. der Zweite und Dritte Titel des Bundesgesetzes vom 13. Juni 1911[^274] über die Kranken- und Unfallversicherung;
+- b. das Bundesgesetz vom 18. Juni 1915[^275] betreffend die Ergänzung des Bundesgesetzes vom 13. Juni 1911 über die Kranken- und Unfallversicherung;
+- c. das Bundesgesetz vom 20. Dezember 1962[^276] über Teuerungszulagen an Rentner der Schweizerischen Unfallversicherungsanstalt und des militärischen und zivilen Arbeitsdienstes.
 
 <sup>2</sup> Es werden ebenfalls die kantonalen Erlasse über die obligatorische Unfallversicherung der Arbeitnehmer aufgehoben.
 
@@ -1324,11 +1328,11 @@ Für Versicherte der Suva gelten jedoch in den in Absatz 1 erwähnten Fällen vo
 - e. den Auskauf von Renten (Art. 35);
 - f. die Teuerungszulagen (Art. 34), wobei die Teuerung für alle Rentner durch die nach bisherigem Recht zugesprochenen Renten und allfälligen Teuerungszulagen als ausgeglichen gilt und die Zulagen für die Rentner des militärischen und zivilen Arbeitsdienstes weiterhin zu Lasten des Bundes gewährt werden.
 
-<sup>3</sup> War der verstorbene Versicherte durch gerichtliche Entscheidung oder durch Vertrag zu Unterhaltsbeiträgen an ein aussereheliches Kind im Sinne des Schweizerischen Zivilgesetzbuches in der Fassung vom 10. Dezember 1907[^275] verpflichtet, so gilt dieses für die Gewährung von Waisenrenten als Kind des Versicherten.
+<sup>3</sup> War der verstorbene Versicherte durch gerichtliche Entscheidung oder durch Vertrag zu Unterhaltsbeiträgen an ein aussereheliches Kind im Sinne des Schweizerischen Zivilgesetzbuches in der Fassung vom 10. Dezember 1907[^277] verpflichtet, so gilt dieses für die Gewährung von Waisenrenten als Kind des Versicherten.
 
-<sup>4</sup> Versicherungsleistungen für Nichtberufsunfälle, die sich vor dem Inkrafttreten der Änderung vom 9. Oktober 1998[^276] ereignet haben, werden nach dem bisherigen Recht gewährt. Die Geldleistungen werden jedoch nach dem neuen Recht ausgerichtet, sofern der Anspruch nach Inkrafttreten der Änderung vom 9. Oktober 1998 entsteht.[^277]
+<sup>4</sup> Versicherungsleistungen für Nichtberufsunfälle, die sich vor dem Inkrafttreten der Änderung vom 9. Oktober 1998[^278] ereignet haben, werden nach dem bisherigen Recht gewährt. Die Geldleistungen werden jedoch nach dem neuen Recht ausgerichtet, sofern der Anspruch nach Inkrafttreten der Änderung vom 9. Oktober 1998 entsteht.[^279]
 
-<sup>5</sup> Die Invalidenrenten, deren Anspruch vor Inkrafttreten der Änderung vom 15. Dezember 2000 entstanden ist, werden nach dem bisherigen Recht gewährt.[^278]
+<sup>5</sup> Die Invalidenrenten, deren Anspruch vor Inkrafttreten der Änderung vom 15. Dezember 2000 entstanden ist, werden nach dem bisherigen Recht gewährt.[^280]
 
 ###### Art. 119 Versicherungsverträge
 
@@ -1340,7 +1344,7 @@ Verträge über die Unfallversicherung von Arbeitnehmern für Risiken, die nach 
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-# Übergangsbestimmungen zur Änderung vom 25. September 2015[^279]
+# Übergangsbestimmungen zur Änderung vom 25. September 2015[^281]
 
 <sup>1</sup> Versicherungsleistungen für Unfälle, die sich vor dem Inkrafttreten der Änderung vom 25. September 2015 ereignet haben, und für Berufskrankheiten, die vor diesem Zeitpunkt ausgebrochen sind, werden nach bisherigem Recht gewährt.
 
@@ -1350,13 +1354,13 @@ Verträge über die Unfallversicherung von Arbeitnehmern für Risiken, die nach 
 
 <sup>4</sup> Die von den Versicherern nach Artikel 68 Absatz 1 Buchstabe a und der Ersatzkasse bis zum Inkrafttreten der vorliegenden Änderung geäufneten Mittel für die Finanzierung der Teuerungszulagen und die Anpassung der Hilflosenentschädigung werden vollumfänglich für die in den Artikeln 90*a* und 90*d* geregelte Finanzierung verwendet. Die Versicherer nach Artikel 68 Absatz 1 Buchstabe a, die bereits einmal Mitglieder des Fonds zur Sicherung künftiger Renten waren und dies beim Inkrafttreten der vorliegenden Änderung nicht mehr sind, haben mindestens den Betrag als gesonderte Rückstellungen zur Finanzierung der Teuerungszulagen gemäss Artikel 90*a* und der Anpassung der Hilflosenentschädigung gemäss Artikel 90*d* bereit zu stellen, den sie bei ihrem Austritt aus dem Fonds zur Sicherung künftiger Renten zu diesem Zweck zurückgestellt hatten.
 
-Datum des Inkrafttretens:[^280] 1. Januar 1984 <br>Art. 57 Abs. 3: 1. Oktober 1982 <br>Art. 60: 1. Oktober 1982 <br>Art. 63 Abs. 2: 1. Oktober 1982 <br>Art. 64 Abs. 1: 1. Oktober 1982 <br>Art. 68 und 69: 1. Oktober 1982 <br>Art. 72 Abs. 1 und 3: 1. Oktober 1982 <br>Art. 75: 1. Oktober 1982 <br>Art. 79 Abs. 1: 1. Oktober 1982 <br>Art. 80: 1. Oktober 1982 <br>Art. 85 Abs. 2–5: 1. Oktober 1982 <br>Art. 107 Abs. 1: 1. Oktober 1982 <br>Art. 108 Abs. 2: 1. Oktober 1982 <br>Art. 109 Abs. 2: 1. Oktober 1982
+Datum des Inkrafttretens:[^282] 1. Januar 1984 <br>Art. 57 Abs. 3: 1. Oktober 1982 <br>Art. 60: 1. Oktober 1982 <br>Art. 63 Abs. 2: 1. Oktober 1982 <br>Art. 64 Abs. 1: 1. Oktober 1982 <br>Art. 68 und 69: 1. Oktober 1982 <br>Art. 72 Abs. 1 und 3: 1. Oktober 1982 <br>Art. 75: 1. Oktober 1982 <br>Art. 79 Abs. 1: 1. Oktober 1982 <br>Art. 80: 1. Oktober 1982 <br>Art. 85 Abs. 2–5: 1. Oktober 1982 <br>Art. 107 Abs. 1: 1. Oktober 1982 <br>Art. 108 Abs. 2: 1. Oktober 1982 <br>Art. 109 Abs. 2: 1. Oktober 1982
 
 Anhang
 
 # Änderung von Bundeserlassen
 
-…[^281]
+…[^283]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015 (Unfallversicherung und Unfallverhütung), in Kraft seit 1. Jan. 2017 (AS 2016 4375; BBl 2008 5395, 2014 7911).
@@ -1571,71 +1575,73 @@ Anhang
 [^211]: Eingefügt durch Anhang Ziff. 7 des BG vom 17. Juni 2005 gegen die Schwarzarbeit, in Kraft seit 1. Jan. 2008 (AS 2007 359; BBl 2002 3605).
 [^212]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
 [^213]: Ursprünglich Art. 97a. Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2760; BBl 2000 255).
-[^214]: Fassung gemäss Anhang Ziff. 12 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
+[^214]: Fassung gemäss Anhang 1 Ziff. II 83 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^215]: Eingefügt durch Anhang Ziff. 12 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
-[^216]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
-[^217]: SR 830.1
-[^218]: Fassung gemäss Anhang Ziff. 12 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
-[^219]: Eingefügt durch Anhang Ziff. 12 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
-[^220]: SR 642.11
-[^221]: SR 661
-[^222]: SR 431.01
-[^223]: [AS 1977 2370; 1995 2766; 2006 2197 Anhang Ziff. 97. AS 2010 2573 Art. 20 Abs. 1]. Siehe heute: das BG vom 12. Juni 2009 über die Produktesicherheit (SR 930.11).
-[^224]: [AS 1972 430; 1977 2249 Ziff. I, 541; 1982 1676 Anhang Ziff. 10; 1984 1122 Art. 66 Ziff. 4; 1985 660 Ziff. I 41; 1991 362 Ziff. II, 403; 1997 1155 Anhang Ziff. 4; 1998 3033 Anhang Ziff. 7. AS 2004 4763 Anhang Ziff. I]
-[^225]: SR 814.01
-[^226]: SR 814.501
-[^227]: Eingefügt durch Anhang Ziff. 12 des BG vom 23. Dez. 2011 (AS 2012 3745; BBl 2007 5037, 2010 7841). Fassung gemäss Anhang Ziff. II 18 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-[^228]: SR 121
-[^229]: SR 281.1
-[^230]: Eingefügt durch Anhang Ziff. 29 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^231]: SR 210
-[^232]: Eingefügt durch Anhang Ziff. 12 des BG vom 23. Dez. 2011 (AS 2012 3745; BBl 2007 5037, 2010 7841). Aufgehoben durch Anhang Ziff. II 18 des Nachrichtendienstgesetzes vom 25. Sept. 2015, mit Wirkung seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-[^233]: SR 822.41
-[^234]: Eingefügt durch Anhang Ziff. 7 des BG vom 17. Juni 2005 gegen die Schwarzarbeit, in Kraft seit 1. Jan. 2008 (AS 2007 359; BBl 2002 3605).
-[^235]: SR 642.21
-[^236]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
-[^237]: Eingefügt durch Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
+[^216]: SR 235.1
+[^217]: Eingefügt durch Anhang 1 Ziff. II 83 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^218]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
+[^219]: SR 830.1
+[^220]: Fassung gemäss Anhang Ziff. 12 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
+[^221]: Eingefügt durch Anhang Ziff. 12 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
+[^222]: SR 642.11
+[^223]: SR 661
+[^224]: SR 431.01
+[^225]: [AS 1977 2370; 1995 2766; 2006 2197 Anhang Ziff. 97. AS 2010 2573 Art. 20 Abs. 1]. Siehe heute: das BG vom 12. Juni 2009 über die Produktesicherheit (SR 930.11).
+[^226]: [AS 1972 430; 1977 2249 Ziff. I, 541; 1982 1676 Anhang Ziff. 10; 1984 1122 Art. 66 Ziff. 4; 1985 660 Ziff. I 41; 1991 362 Ziff. II, 403; 1997 1155 Anhang Ziff. 4; 1998 3033 Anhang Ziff. 7. AS 2004 4763 Anhang Ziff. I]
+[^227]: SR 814.01
+[^228]: SR 814.501
+[^229]: Eingefügt durch Anhang Ziff. 12 des BG vom 23. Dez. 2011 (AS 2012 3745; BBl 2007 5037, 2010 7841). Fassung gemäss Anhang Ziff. II 18 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^230]: SR 121
+[^231]: SR 281.1
+[^232]: Eingefügt durch Anhang Ziff. 29 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^233]: SR 210
+[^234]: Eingefügt durch Anhang Ziff. 12 des BG vom 23. Dez. 2011 (AS 2012 3745; BBl 2007 5037, 2010 7841). Aufgehoben durch Anhang Ziff. II 18 des Nachrichtendienstgesetzes vom 25. Sept. 2015, mit Wirkung seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^235]: SR 822.41
+[^236]: Eingefügt durch Anhang Ziff. 7 des BG vom 17. Juni 2005 gegen die Schwarzarbeit, in Kraft seit 1. Jan. 2008 (AS 2007 359; BBl 2002 3605).
+[^237]: SR 642.21
 [^238]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
-[^239]: SR 830.1
+[^239]: Eingefügt durch Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
 [^240]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
 [^241]: SR 830.1
-[^242]: Aufgehoben durch Ziff. I der V der BVers vom 21. Juni 2002 (AS 2002 3453; BBl 2002 803).
-[^243]: Aufgehoben durch Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^244]: Eingefügt durch Ziff. I des BG vom 23. Juni 2000 (AS 2000 2760; BBl 2000 255). Aufgehoben durch Ziff. I der V der BVers vom 21. Juni 2002 (AS 2002 3453; BBl 2002 803).
-[^245]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
-[^246]: Fassung gemäss Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^247]: SR 830.1
+[^242]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
+[^243]: SR 830.1
+[^244]: Aufgehoben durch Ziff. I der V der BVers vom 21. Juni 2002 (AS 2002 3453; BBl 2002 803).
+[^245]: Aufgehoben durch Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^246]: Eingefügt durch Ziff. I des BG vom 23. Juni 2000 (AS 2000 2760; BBl 2000 255). Aufgehoben durch Ziff. I der V der BVers vom 21. Juni 2002 (AS 2002 3453; BBl 2002 803).
+[^247]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
 [^248]: Fassung gemäss Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^249]: Fassung gemäss Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^249]: SR 830.1
 [^250]: Fassung gemäss Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^251]: SR 830.1
-[^252]: Eingefügt durch Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^251]: Fassung gemäss Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^252]: Fassung gemäss Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 [^253]: SR 830.1
-[^254]: Aufgehoben durch Anhang Ziff. 111 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^255]: Aufgehoben durch Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^256]: Fassung gemäss Anhang Ziff. 111 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^257]: SR 830.1
-[^258]: Aufgehoben durch Anhang Ziff. 111 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^259]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015 (Unfallversicherung und Unfallverhütung), in Kraft seit 1. Jan. 2017 (AS 2016 4375; BBl 2008 5395, 2014 7911).
-[^260]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015 (Unfallversicherung und Unfallverhütung), in Kraft seit 1. Jan. 2017 (AS 2016 4375; BBl 2008 5395, 2014 7911).
-[^261]: Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015 (Unfallversicherung und Unfallverhütung), mit Wirkung seit 1. Jan. 2017 (AS 2016 4375; BBl 2008 5395, 2014 7911).
-[^262]: Aufgehoben durch Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^263]: Eingefügt durch Ziff. I 10 des BG vom 8. Okt. 1999 zum Abk. zwischen der Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten andererseits über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701; BBl 1999 6128).
-[^264]: Fassung gemäss Anhang Ziff. 7 des BB vom 17. Juni 2016 (Ausdehnung des Freizügigkeitsabkommens auf die Republik Kroatien), in Kraft seit 1. Jan. 2017 (AS 2016 5233; BBl 2016 2223).
-[^265]: SR 0.142.112.681
-[^266]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit (SR 0.831.109.268.1).
-[^267]: Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit (SR 0.831.109.268.11).
-[^268]: Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2004 121, 2008 4219 4273, 2009 4831) bzw. des revidierten EFTA-Übereinkommens.
-[^269]: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2005 3909, 2008 4273, 2009 621 4845) bzw. des revidierten EFTA-Übereinkommens.
-[^270]: SR 0.632.31
-[^271]: Ursprünglich Zehnter Titel.
-[^272]: [BS 8 281; AS 1959 858; 1964 965; 1968 64; 1971 1465 Schl- und UeB zum X. Tit. Art. 6 Ziff. 2; 1977 2249 Ziff. I, 611; 1978 1836 Anhang Ziff. 4; 1982 196, 2184 Art. 114; 1990 1091; 1991 362 Ziff. II, 412; 1992 288 Anhang Ziff. 37; 1995 511. AS 1995 1328 Anhang Ziff. 1]
-[^273]: [BS 8 319; AS 1969 767 SchlB Änd. vom 20. Dez. 1968 Abs. 1 Ziff. 2]
-[^274]: [AS 1963 272]
-[^275]: [BS 2 3]
-[^276]: AS 1999 1321
-[^277]: Eingefügt durch Ziff. I des BG vom 9. Okt. 1998. in Kraft seit 1. Jan. 1999 (AS 1999 1321; BBl 1997 III 619 627).
-[^278]: Eingefügt durch Ziff. I des BG vom 15. Dez. 2000, in Kraft seit 1. Juli 2001 (AS 2001 1491; BBl 2000 1320 1330).
-[^279]: AS 2016 4375; BBl 2008 5395, 2014 7911
-[^280]: Art. 1 der V vom 20. Sept. 1982 (AS 1982 1724)
-[^281]: Die Änderungen können unter AS 1982 1676 konsultiert werden.
+[^254]: Eingefügt durch Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^255]: SR 830.1
+[^256]: Aufgehoben durch Anhang Ziff. 111 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^257]: Aufgehoben durch Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^258]: Fassung gemäss Anhang Ziff. 111 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^259]: SR 830.1
+[^260]: Aufgehoben durch Anhang Ziff. 111 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^261]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015 (Unfallversicherung und Unfallverhütung), in Kraft seit 1. Jan. 2017 (AS 2016 4375; BBl 2008 5395, 2014 7911).
+[^262]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015 (Unfallversicherung und Unfallverhütung), in Kraft seit 1. Jan. 2017 (AS 2016 4375; BBl 2008 5395, 2014 7911).
+[^263]: Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015 (Unfallversicherung und Unfallverhütung), mit Wirkung seit 1. Jan. 2017 (AS 2016 4375; BBl 2008 5395, 2014 7911).
+[^264]: Aufgehoben durch Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^265]: Eingefügt durch Ziff. I 10 des BG vom 8. Okt. 1999 zum Abk. zwischen der Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten andererseits über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701; BBl 1999 6128).
+[^266]: Fassung gemäss Anhang Ziff. 7 des BB vom 17. Juni 2016 (Ausdehnung des Freizügigkeitsabkommens auf die Republik Kroatien), in Kraft seit 1. Jan. 2017 (AS 2016 5233; BBl 2016 2223).
+[^267]: SR 0.142.112.681
+[^268]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit (SR 0.831.109.268.1).
+[^269]: Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit (SR 0.831.109.268.11).
+[^270]: Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2004 121, 2008 4219 4273, 2009 4831) bzw. des revidierten EFTA-Übereinkommens.
+[^271]: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2005 3909, 2008 4273, 2009 621 4845) bzw. des revidierten EFTA-Übereinkommens.
+[^272]: SR 0.632.31
+[^273]: Ursprünglich Zehnter Titel.
+[^274]: [BS 8 281; AS 1959 858; 1964 965; 1968 64; 1971 1465 Schl- und UeB zum X. Tit. Art. 6 Ziff. 2; 1977 2249 Ziff. I, 611; 1978 1836 Anhang Ziff. 4; 1982 196, 2184 Art. 114; 1990 1091; 1991 362 Ziff. II, 412; 1992 288 Anhang Ziff. 37; 1995 511. AS 1995 1328 Anhang Ziff. 1]
+[^275]: [BS 8 319; AS 1969 767 SchlB Änd. vom 20. Dez. 1968 Abs. 1 Ziff. 2]
+[^276]: [AS 1963 272]
+[^277]: [BS 2 3]
+[^278]: AS 1999 1321
+[^279]: Eingefügt durch Ziff. I des BG vom 9. Okt. 1998. in Kraft seit 1. Jan. 1999 (AS 1999 1321; BBl 1997 III 619 627).
+[^280]: Eingefügt durch Ziff. I des BG vom 15. Dez. 2000, in Kraft seit 1. Juli 2001 (AS 2001 1491; BBl 2000 1320 1330).
+[^281]: AS 2016 4375; BBl 2008 5395, 2014 7911
+[^282]: Art. 1 der V vom 20. Sept. 1982 (AS 1982 1724)
+[^283]: Die Änderungen können unter AS 1982 1676 konsultiert werden.
