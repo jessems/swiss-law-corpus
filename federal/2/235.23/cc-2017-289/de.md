@@ -4,8 +4,8 @@ sr: "235.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/289"
 title: "Verordnung vom 26. April 2017 über das Informationssystem EDA-CV (Verordnung EDA-CV)"
 lang: "de"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/289/20170601/de/xml/fedlex-data-admin-ch-eli-cc-2017-289-20170601-de-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/289/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2017-289-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Verordnung<br>über das Informationssystem EDA-CV
 
 (Verordnung EDA-CV)
 
-vom 26. April 2017 (Stand am 1. Juni 2017)
+vom 26. April 2017 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 6 des Bundesgesetzes vom 24. März 2000[^1] <br>über die Bearbeitung von Personendaten im Eidgenössischen Departement <br>für auswärtige Angelegenheiten<br>und Artikel 27 Absatz 2 Buchstabe c des Bundespersonalgesetzes <br>vom 24. März 2000[^2],
+gestützt auf Artikel 6 des Bundesgesetzes vom 24. März 2000[^1] <br>über die Bearbeitung von Personendaten im Eidgenössischen Departement <br>für auswärtige Angelegenheiten <br>und Artikel 27 Absatz 2 Buchstabe c des Bundespersonalgesetzes <br>vom 24. März 2000[^2],
 
 verordnet:
 
@@ -59,7 +59,7 @@ Der Bereich Personal EDA trägt die Verantwortung für das EDA-CV.
 
 <sup>5</sup> Alle Bearbeitungsrechte werden im Abrufverfahren ausgeübt.
 
-###### Art. 6 Vernichtung von Datensätzen
+###### Art. 6 Vernichtung von Daten[^4]
 
 <sup>1</sup> Die im EDA-CV enthaltenen Daten mit dem Status «archiviert» werden spätestens fünf Jahre, nachdem ihnen dieser Status verliehen wurde, vernichtet.
 
@@ -97,13 +97,13 @@ Der Bereich Personal EDA erlässt ein Bearbeitungsreglement. Dieses enthält die
 
 <sup>1</sup> Die Zugriffe auf das EDA-CV und die Bearbeitungen werden laufend protokolliert.
 
-<sup>2</sup> Die Protokolle werden ein Jahr aufbewahrt.
+<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^5]
 
 # 5. Abschnitt: Schlussbestimmungen
 
 ###### Art. 12 Aufhebung eines anderen Erlasses
 
-Die Tangram-Verordnung vom 30. September 2009[^4] wird aufgehoben.
+Die Tangram-Verordnung vom 30. September 2009[^6] wird aufgehoben.
 
 ###### Art. 13 Inkrafttreten
 
@@ -175,4 +175,6 @@ Angaben zu den Familienangehörigen:
 [^1]: SR 235.2
 [^2]: SR 172.220.1
 [^3]: SR 172.010.59
-[^4]: [AS 2009 5101]
+[^4]: Fassung gemäss Anhang 2 Ziff. II 32 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^5]: Fassung gemäss Anhang 2 Ziff. II 32 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^6]: [AS 2009 5101]

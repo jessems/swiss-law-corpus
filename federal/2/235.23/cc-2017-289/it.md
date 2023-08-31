@@ -4,8 +4,8 @@ sr: "235.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/289"
 title: "Ordinanza del 26 aprile 2017 concernente il sistema d'informazione CV DFAE (Ordinanza CV DFAE)"
 lang: "it"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/289/20170601/it/xml/fedlex-data-admin-ch-eli-cc-2017-289-20170601-it-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/289/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2017-289-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente il sistema d’informazione CV DFAE
 
 (Ordinanza CV DFAE)
 
-del 26 aprile 2017 (Stato 1° giugno 2017)
+del 26 aprile 2017 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -97,13 +97,13 @@ Il Settore Personale DFAE emana un regolamento sul trattamento dei dati. Il rego
 
 <sup>1</sup> Gli accessi al CV DFAE e il trattamento dei dati sono costantemente verbalizzati.
 
-<sup>2</sup> I verbali sono conservati per un anno.
+<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^4]
 
 # Sezione 5: Disposizioni finali
 
 ###### Art. 12 Abrogazione di un altro atto normativo
 
-L’ordinanza Tangram del 30 settembre 2009<sup>[^4]</sup> è abrogata.
+L’ordinanza Tangram del 30 settembre 2009<sup>[^5]</sup> è abrogata.
 
 ###### Art. 13 Entrata in vigore
 
@@ -175,4 +175,5 @@ Indicazioni sui familiari:
 [^1]: RS 235.2
 [^2]: RS 172.220.1
 [^3]: RS 172.010.59
-[^4]: [RU 2009 5101]
+[^4]: Nuovo testo giusta l’all. 2 n. II 32 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^5]: [RU 2009 5101]
