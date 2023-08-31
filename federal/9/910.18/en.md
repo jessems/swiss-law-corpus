@@ -4,8 +4,8 @@ sr: "910.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498"
 title: "Ordinance of 22 September 1997 on Organic Farming and the Labelling of Organically Produced Products and Foodstuffs (Organic Farming Ordinance)"
 lang: "en"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20230101/en/xml/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20230101-en-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20230901/en/xml/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20230901-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance<br>on Organic Farming and the Labelling of<br>Organically Produced Pro
 
 (Organic Farming Ordinance)
 
-of 22 September 1997 (Status as of 1 January 2023)
+of 22 September 1997 (Status as of 1 September 2023)
 
 The Swiss Federal Council,
 
@@ -1007,9 +1007,9 @@ FOAG shall conduct an annual inspection of the certification bodies authorised i
   - 3. information exchange with other certification bodies or third parties commissioned by them and with the authorities responsible for enforcement,
   - 4. conduct of initial and follow-up inspections of the operators subject to their inspections,
   - 5. application and pursuance of measures taken under Article 32 paragraph 6 in case of irregularities or infringements,
-  - 6. compliance with the provisions of the Federal Act of 19 June 1992[^199] on Data Protection.
+  - 6.[^199] compliance with the provisions of the Data Protection Act of 25 September 2020[^200].
 
-###### Art. 33a[^200] Information system for organic seeds and plant propagating material
+###### Art. 33a[^201] Information system for organic seeds and plant propagating material
 
 <sup>1</sup>
 
@@ -1027,7 +1027,7 @@ The Department shall also regulate in particular:
 - a. the conditions for entry of a variety in the information system;
 - b. access to the data.
 
-###### Art. 34[^201] Cantons
+###### Art. 34[^202] Cantons
 
 <sup>1</sup> The cantonal food inspection agencies shall implement this Ordinance in accordance with the legislation on foodstuffs.
 
@@ -1039,9 +1039,9 @@ The Department shall also regulate in particular:
 
 <sup>5</sup> Failure to comply with the provisions of the legislation on animal protection, waters protection, environmental protection and nature and cultural heritage must be established by means of a legally-binding decision.
 
-###### Art. 34a[^202] Enforcement for animal feedingstuffs
+###### Art. 34a[^203] Enforcement for animal feedingstuffs
 
-<sup>1</sup> FOAG shall be responsible for enforcing the provisions of this Ordinance with regard to animal feedingstuffs at all stages of animal feedingstuffs production, processing and marketing as part of regulation under Article 70 of the Ordinance on Animal Feedingstuffs of 26 October 2011[^203].
+<sup>1</sup> FOAG shall be responsible for enforcing the provisions of this Ordinance with regard to animal feedingstuffs at all stages of animal feedingstuffs production, processing and marketing as part of regulation under Article 70 of the Ordinance on Animal Feedingstuffs of 26 October 2011[^204].
 
 <sup>2</sup> If FOAG notes infringements with regard to animal feedingstuffs, it shall take the necessary administrative measures. It shall inform the competent cantonal food inspection agency and the certification bodies.
 
@@ -1049,79 +1049,79 @@ The Department shall also regulate in particular:
 
 ###### Art. 35
 
-...[^204]
+...[^205]
 
 ## Section 3 Transitional Provisions
 
-###### Art. 36[^205]
+###### Art. 36[^206]
 
-###### Art. 36a[^206]
+###### Art. 36a[^207]
 
-###### Art. 37[^207]
+###### Art. 37[^208]
 
-###### Art. 38 Wine growing and plant production[^208]
+###### Art. 38 Wine growing and plant production[^209]
 
-<sup>1</sup> Individual parcels of land devoted to wine growing may be managed organically independently from the rest of the holding until 31 December 2008, provided proof of ecological performance in according with Articles 11–25 DPO[^209] is provided for the rest of the holding.[^210]
+<sup>1</sup> Individual parcels of land devoted to wine growing may be managed organically independently from the rest of the holding until 31 December 2008, provided proof of ecological performance in according with Articles 11–25 DPO[^210] is provided for the rest of the holding.[^211]
 
-<sup>1bis</sup> Holdings which, on the basis of paragraph 1 of the transitional provisions, managed individual wine-growing parcels organically independently of the rest of the holding in 2008, may continue to manage these parcels organically on the same conditions until 31 December 2011.[^211]
+<sup>1bis</sup> Holdings which, on the basis of paragraph 1 of the transitional provisions, managed individual wine-growing parcels organically independently of the rest of the holding in 2008, may continue to manage these parcels organically on the same conditions until 31 December 2011.[^212]
 
-<sup>2</sup> ...[^212]
+<sup>2</sup> ...[^213]
 
 <sup>3</sup> The certification body shall take appropriate inspection measures, particularly with regard to flows of goods and residues of unauthorised agrochemicals. The Department may lay down minimum requirements for these inspection measures.
 
-<sup>4</sup> The certification body shall notify FOAG of the holdings under paragraph 1 immediately following initiation of the inspection procedure.[^213]
+<sup>4</sup> The certification body shall notify FOAG of the holdings under paragraph 1 immediately following initiation of the inspection procedure.[^214]
 
-###### Art. 39[^214] Seeds and vegetative reproduction material
+###### Art. 39[^215] Seeds and vegetative reproduction material
 
 Seeds and plant propagating material which were ordered before 1 January 2004 in derogation from Article 13*a* may still be used after this date.
 
-###### Art. 39a and 39b[^215]
+###### Art. 39a and 39b[^216]
 
-###### Art. 39c[^216] Compliance with generally recognised rules of stockfarming
+###### Art. 39c[^217] Compliance with generally recognised rules of stockfarming
 
 Until stockfarming regulations laid down in Article 15 paragraph 3 are enacted, the generally recognised rules of organic farming shall be complied with.
 
-###### Art. 39d[^217] Tethering
+###### Art. 39d[^218] Tethering
 
 <sup>1</sup>
 
-Goats may be tethered until 31 December 2022 in buildings that already existed before 1 January 2001 provided that:[^218]
+Goats may be tethered until 31 December 2022 in buildings that already existed before 1 January 2001 provided that:[^219]
 
 - a. the regulations governing regular outdoor exercise are complied with; and
 - b. animals are kept in comfortably littered areas and individually managed.
 
-<sup>2</sup> ...[^219]
+<sup>2</sup> ...[^220]
 
-###### Art. 39e[^220]
+###### Art. 39e[^221]
 
-###### Art. 39f[^221]
+###### Art. 39f[^222]
 
-###### Art. 39g[^222]
+###### Art. 39g[^223]
 
-###### Art. 39h[^223] Animals from embryo transfer
+###### Art. 39h[^224] Animals from embryo transfer
 
 Animals from embryo transfer which were already kept on the holding before 1 January 2001 may still be kept until their departure according to the provisions of this Ordinance.
 
-###### Art. 39i[^224]
+###### Art. 39i[^225]
 
-###### Art. 39j[^225] Labelling
+###### Art. 39j[^226] Labelling
 
 The following transitional periods apply to the labelling of products:
 
-- a.[^226] Until 31 December 2012, the code number for the certification body under the previous law may be given. Products and packaging may continue to be supplied to consumers from 1 January 2013 until stocks run out.
+- a.[^227] Until 31 December 2012, the code number for the certification body under the previous law may be given. Products and packaging may continue to be supplied to consumers from 1 January 2013 until stocks run out.
 - b. Yeast and yeast products may be counted as ingredients of non-agricultural origin until 31 December 2013.
 
-###### Art. 39k[^227] Labelling of animal feedingstuffs
+###### Art. 39k[^228] Labelling of animal feedingstuffs
 
 <sup>1</sup> Animal feedingstuffs may be labelled in accordance with existing legislation until 31 December 2014.
 
 <sup>2</sup> Existing stocks of animal feedingstuffs on 1 January 2015 which are labelled in accordance with existing legislation may continue to be sold until stocks run out or may be fed to animals until the expiry date.
 
-###### Art. 39l[^228] Transitional provisions to the Amendment of 29 October 2014
+###### Art. 39l[^229] Transitional provisions to the Amendment of 29 October 2014
 
 If FOAG has issued an individual authorisation under Article 24 of the current legislation, the products may continue to be marketed as organic products until the individual authorisation expires. Applications for an individual authorisation which were received before 31 December 2014 shall be processed under the terms of the current legislation.
 
-###### Art. 39m[^229] Transitional provision to the Amendment of 18 October 2017
+###### Art. 39m[^230] Transitional provision to the Amendment of 18 October 2017
 
 <sup>1</sup> Until 31 December 2018, certificates of inspection may be issued under the previous law.
 
@@ -1129,7 +1129,7 @@ If FOAG has issued an individual authorisation under Article 24 of the current l
 
 <sup>3</sup> The Swiss certification bodies that were already operating under this Ordinance before the Amendment of 18 October 2017 comes into force and which are accredited under Article 28 paragraph 1 letter a are deemed to be licensed as certification bodies under Article 28 paragraph 1.
 
-###### Art. 39n[^230] Transitional provision to the Amendment of 2 November 2022
+###### Art. 39n[^231] Transitional provision to the Amendment of 2 November 2022
 
 Until 31 December 2023, certificates may be issued under Article 30*a*<sup>ter</sup> of the previous law.
 
@@ -1229,7 +1229,7 @@ A plant production record shall be compiled in the form of a register. The regis
 
 2. The measures referred to in 1.1 paragraph 1 letter b shall include the following:
 
-- a. the record laid down in Annex 1 figure 1 DPO[^231];
+- a. the record laid down in Annex 1 figure 1 DPO[^232];
 - b. as regards the spreading of livestock manure, the purchase contracts for farmyard manure referred to in Article 12 paragraphs 4 and 6 with other holdings which provide the ecological services laid down in the DPO;
 - c. a management plan for the organic-production livestock unit.
 
@@ -1245,7 +1245,7 @@ The livestock shall be identified permanently using techniques adapted to each s
 
 ## 3.3 Records
 
-Every stockfarmer shall maintain a register of animals kept as livestock that provides a full description of the herd management system. In the case of animals of the bovine or pig species, buffalo and bison, equidae and animals of the ovine and caprine species, this register may be replaced by the list from the Animal Tracing Database in accordance with Article 36 paragraph 1 letter b of the Ordinance of 3 November 2021[^232] on Identitas AG and the Animal Tracing Database. The register must be made available to the certification body. The register must contain at least the following information:
+Every stockfarmer shall maintain a register of animals kept as livestock that provides a full description of the herd management system. In the case of animals of the bovine or pig species, buffalo and bison, equidae and animals of the ovine and caprine species, this register may be replaced by the list from the Animal Tracing Database in accordance with Article 36 paragraph 1 letter b of the Ordinance of 3 November 2021[^233] on Identitas AG and the Animal Tracing Database. The register must be made available to the certification body. The register must contain at least the following information:
 
 - a. as regards livestock arriving at the holding: origin and date of arrival, conversion period, identification mark, veterinary record;
 - b. as regards livestock leaving the holding: age, number of head, weight in case of slaughter, identification mark and destination;
@@ -1587,37 +1587,38 @@ Annex 2
 [^196]: Originally in Chapter 7. Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
 [^197]: Repealed by No I of the O of 18 Oct. 2017, with effect from 1 Jan. 2018 (AS 2017 6083).
 [^198]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
-[^199]: SR 235.1
-[^200]: Inserted by No I of the O of 26 Nov. 2003, in force since 1 Jan. 2004 (AS 2003 5347).
-[^201]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
-[^202]: Inserted by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
-[^203]: SR 916.307
-[^204]: The amendments may be consulted under AS 1997 2498.
-[^205]: Repealed by No I of the O of 26 Nov. 2003, with effect from 1 Jan. 2004 (AS 2003 5347).
-[^206]: Inserted by No I of the O of 23 Aug. 2000 (AS 2000 2491). Repealed by No I of the O of 26 Nov. 2003, with effect from 1 Jan. 2004 (AS 2003 5347).
-[^207]: Repealed by No I of the O of 26 Nov. 2003, with effect from 1 Jan. 2004 (AS 2003 5347).
-[^208]: Amended by No IV 59 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, in force since 1 Jan. 2008 (AS 2007 4477).
-[^209]: SR 910.13
-[^210]: Amended by Annex 9 No 14 of the Direct Payments Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4145).
-[^211]: Inserted by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6181).
-[^212]: Repealed by No IV 59 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
-[^213]: Inserted by No I of the O of 7 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 399).
-[^214]: Amended by No I of the O of 26 Nov. 2003, in force since 1 Jan. 2004 (AS 2003 5347).
-[^215]: Inserted by No I of the O of 23 Aug. 2000 (AS 2000 2491). Repealed by No I of the O of 26 Nov. 2003, with effect from 1 Jan. 2004 (AS 2003 5347).
-[^216]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
+[^199]: Amended by Annex 2 No II 126 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^200]: SR 235.1
+[^201]: Inserted by No I of the O of 26 Nov. 2003, in force since 1 Jan. 2004 (AS 2003 5347).
+[^202]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
+[^203]: Inserted by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
+[^204]: SR 916.307
+[^205]: The amendments may be consulted under AS 1997 2498.
+[^206]: Repealed by No I of the O of 26 Nov. 2003, with effect from 1 Jan. 2004 (AS 2003 5347).
+[^207]: Inserted by No I of the O of 23 Aug. 2000 (AS 2000 2491). Repealed by No I of the O of 26 Nov. 2003, with effect from 1 Jan. 2004 (AS 2003 5347).
+[^208]: Repealed by No I of the O of 26 Nov. 2003, with effect from 1 Jan. 2004 (AS 2003 5347).
+[^209]: Amended by No IV 59 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, in force since 1 Jan. 2008 (AS 2007 4477).
+[^210]: SR 910.13
+[^211]: Amended by Annex 9 No 14 of the Direct Payments Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4145).
+[^212]: Inserted by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6181).
+[^213]: Repealed by No IV 59 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
+[^214]: Inserted by No I of the O of 7 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 399).
+[^215]: Amended by No I of the O of 26 Nov. 2003, in force since 1 Jan. 2004 (AS 2003 5347).
+[^216]: Inserted by No I of the O of 23 Aug. 2000 (AS 2000 2491). Repealed by No I of the O of 26 Nov. 2003, with effect from 1 Jan. 2004 (AS 2003 5347).
 [^217]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
-[^218]: Amended by No I of the O of 31 Oct. 2018, in force since 1 Jan. 2019 (AS 2018 4181).
-[^219]: Inserted by No I of the O of 7 Nov. 2001 (AS 2001 3542). Repealed by No I of the O of 30 Oct. 2002, with effect from 1 Jan. 2003 (AS 2002 3731).
-[^220]: Inserted by No I of the O of 23 Aug. 2000 (AS 2000 2491). Repealed by No IV 59 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
-[^221]: Inserted by No I of the O of 23 Aug. 2000 (AS 2000 2491). Repealed by No I of the O of 23 Nov. 2005, with effect from 1 Jan. 2006 (AS 2005 5527).
-[^222]: Inserted by No I of the O of 23 Aug. 2000 (AS 2000 2491). Repealed by No IV 59 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
-[^223]: Inserted by No I of the O of 7 Nov. 2001, in force since 1 Jan. 2002 (AS 2001 3542).
-[^224]: Inserted by No I of the O of 23 Nov. 2005 (AS 2005 5527). Repealed by No I of the O of 26 Oct. 2011, with effect from 1 Jan. 2012 (AS 2011 5309).
-[^225]: Inserted by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
-[^226]: Amended by No I of the O of 27 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5859).
-[^227]: Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
-[^228]: Inserted by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
-[^229]: Inserted by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
-[^230]: Inserted by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
-[^231]: SR 910.13
-[^232]: SR 916.404.1
+[^218]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
+[^219]: Amended by No I of the O of 31 Oct. 2018, in force since 1 Jan. 2019 (AS 2018 4181).
+[^220]: Inserted by No I of the O of 7 Nov. 2001 (AS 2001 3542). Repealed by No I of the O of 30 Oct. 2002, with effect from 1 Jan. 2003 (AS 2002 3731).
+[^221]: Inserted by No I of the O of 23 Aug. 2000 (AS 2000 2491). Repealed by No IV 59 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
+[^222]: Inserted by No I of the O of 23 Aug. 2000 (AS 2000 2491). Repealed by No I of the O of 23 Nov. 2005, with effect from 1 Jan. 2006 (AS 2005 5527).
+[^223]: Inserted by No I of the O of 23 Aug. 2000 (AS 2000 2491). Repealed by No IV 59 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
+[^224]: Inserted by No I of the O of 7 Nov. 2001, in force since 1 Jan. 2002 (AS 2001 3542).
+[^225]: Inserted by No I of the O of 23 Nov. 2005 (AS 2005 5527). Repealed by No I of the O of 26 Oct. 2011, with effect from 1 Jan. 2012 (AS 2011 5309).
+[^226]: Inserted by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
+[^227]: Amended by No I of the O of 27 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5859).
+[^228]: Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
+[^229]: Inserted by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
+[^230]: Inserted by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
+[^231]: Inserted by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
+[^232]: SR 910.13
+[^233]: SR 916.404.1

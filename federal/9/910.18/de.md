@@ -4,8 +4,8 @@ sr: "910.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498"
 title: "Verordnung vom 22. September 1997 über die biologische Landwirtschaft und die Kennzeichnung biologisch produzierter Erzeugnisse und Lebensmittel (Bio-Verordnung)"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20230101-de-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die biologische Landwirtschaft <br>und die Kennzeichnung bi
 
 (Bio-Verordnung)
 
-vom 22. September 1997 (Stand am 1. Januar 2023)
+vom 22. September 1997 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -1005,9 +1005,9 @@ Das BLW führt jährlich eine Inspektion der nach den Artikeln 28 und 29 in der 
   - 3. Informationsaustausch mit anderen Zertifizierungsstellen oder von diesen beauftragten Dritten und mit den mit Vollzugaufgaben beauftragten Behörden,
   - 4. Durchführung von Erst- und Folgekontrollen der ihrer Kontrolle unterliegenden Unternehmen,
   - 5. Anwendung und Weiterverfolgung der getroffenen Massnahmen nach Artikel 32 Absatz 5 im Falle von Unregelmässigkeiten oder Verstössen,
-  - 6. Einhaltung der Vorschriften des Bundesgesetzes vom 19. Juni 1992[^199] über den Datenschutz.
+  - 6.[^199] Einhaltung der Vorschriften des Datenschutzgesetzes vom 25. September 2020[^200].
 
-###### Art. 33a[^200] Informationssystem für biologisches Saatgut und vegetatives<br>Vermehrungsmaterial
+###### Art. 33a[^201] Informationssystem für biologisches Saatgut und vegetatives<br>Vermehrungsmaterial
 
 <sup>1</sup>
 
@@ -1025,7 +1025,7 @@ Das WBF regelt ausserdem insbesondere:
 - a. die Voraussetzungen für die Aufnahme einer Sorte in das Informationssystem;
 - b. den Zugang zu den Daten.
 
-###### Art. 34[^201] Kantone
+###### Art. 34[^202] Kantone
 
 <sup>1</sup> Die Organe der kantonalen Lebensmittelkontrolle vollziehen diese Verordnung gemäss der Lebensmittelgesetzgebung.
 
@@ -1037,9 +1037,9 @@ Das WBF regelt ausserdem insbesondere:
 
 <sup>5</sup> Die Nichteinhaltung von Vorschriften der Gewässerschutz-, der Umweltschutz und der Natur- und Heimatschutzgesetzgebung muss mit einem rechtskräftigen Entscheid festgestellt werden.
 
-###### Art. 34a[^202] Vollzug bei Futtermitteln
+###### Art. 34a[^203] Vollzug bei Futtermitteln
 
-<sup>1</sup> Der Vollzug der Vorschriften nach dieser Verordnung bei Futtermitteln auf allen Stufen der Produktion, der Verarbeitung und des Vertriebs der Futtermittel obliegt dem BLW im Rahmen der Regelung nach Artikel 70 der Futtermittel-Verordnung vom 26. Oktober 2011[^203].
+<sup>1</sup> Der Vollzug der Vorschriften nach dieser Verordnung bei Futtermitteln auf allen Stufen der Produktion, der Verarbeitung und des Vertriebs der Futtermittel obliegt dem BLW im Rahmen der Regelung nach Artikel 70 der Futtermittel-Verordnung vom 26. Oktober 2011[^204].
 
 <sup>2</sup> Stellt das BLW Verstösse bei Futtermitteln fest, so trifft es die erforderlichen Verwaltungsmassnahmen. Es informiert das zuständige Organ der kantonalen Lebensmittelkontrolle und die Zertifizierungsstellen.
 
@@ -1047,79 +1047,79 @@ Das WBF regelt ausserdem insbesondere:
 
 ###### Art. 35
 
-…[^204]
+…[^205]
 
 ## 3. Abschnitt: Übergangsbestimmungen
 
-###### Art. 36[^205]
+###### Art. 36[^206]
 
-###### Art. 36a[^206]
+###### Art. 36a[^207]
 
-###### Art. 37[^207]
+###### Art. 37[^208]
 
-###### Art. 38 Weinbau[^208]
+###### Art. 38 Weinbau[^209]
 
-<sup>1</sup> Bis zum 31. Dezember 2008 können im Weinbau einzelne Parzellen unabhängig vom Rest des Betriebes biologisch bewirtschaftet werden, sofern für den Rest des Betriebes der ökologische Leistungsnachweis nach den Artikeln 11–25 DZV[^209] erbracht wird.[^210]
+<sup>1</sup> Bis zum 31. Dezember 2008 können im Weinbau einzelne Parzellen unabhängig vom Rest des Betriebes biologisch bewirtschaftet werden, sofern für den Rest des Betriebes der ökologische Leistungsnachweis nach den Artikeln 11–25 DZV[^210] erbracht wird.[^211]
 
-<sup>1bis</sup> Betriebe, die gestützt auf die Übergangsbestimmung nach Absatz 1 im Jahr 2008 einzelne Parzellen im Weinbau unabhängig vom Rest des Betriebes biologisch bewirtschafteten, können diese Parzellen unter denselben Voraussetzungen noch bis zum 31. Dezember 2011 biologisch bewirtschaften.[^211]
+<sup>1bis</sup> Betriebe, die gestützt auf die Übergangsbestimmung nach Absatz 1 im Jahr 2008 einzelne Parzellen im Weinbau unabhängig vom Rest des Betriebes biologisch bewirtschafteten, können diese Parzellen unter denselben Voraussetzungen noch bis zum 31. Dezember 2011 biologisch bewirtschaften.[^212]
 
-<sup>2</sup> …[^212]
+<sup>2</sup> …[^213]
 
 <sup>3</sup> Die Zertifizierungsstelle trifft geeignete Kontrollmassnahmen, insbesondere bezüglich der Warenflüsse und der Rückstände unzulässiger Hilfsstoffe. Das WBF kann Mindestanforderungen für diese Kontrollmassnahmen erlassen.
 
-<sup>4</sup> Die Zertifizierungsstelle meldet die Betriebe nach Absatz 1 unmittelbar nach Aufnahme des Kontrollverfahrens dem BLW.[^213]
+<sup>4</sup> Die Zertifizierungsstelle meldet die Betriebe nach Absatz 1 unmittelbar nach Aufnahme des Kontrollverfahrens dem BLW.[^214]
 
-###### Art. 39[^214] Saatgut und vegetatives Vermehrungsmaterial
+###### Art. 39[^215] Saatgut und vegetatives Vermehrungsmaterial
 
 Saatgut und vegetatives Vermehrungsmaterial, das vor dem 1. Januar 2004 in Abweichung von Artikel 13*a* bestellt wurde, darf auch nach diesem Datum noch verwendet werden.
 
-###### Art. 39a und 39b[^215]
+###### Art. 39a und 39b[^216]
 
-###### Art. 39c[^216] Beachtung allgemein anerkannter Regeln der Tierhaltung
+###### Art. 39c[^217] Beachtung allgemein anerkannter Regeln der Tierhaltung
 
 Bis zum Erlass von Tierhaltungsvorschriften nach Artikel 15 Absatz 3 sind die entsprechenden allgemein anerkannten Regeln der biologischen Landwirtschaft zu beachten.
 
-###### Art. 39d[^217] Anbindehaltung
+###### Art. 39d[^218] Anbindehaltung
 
 <sup>1</sup>
 
-Ziegen dürfen bis zum 31. Dezember 2022 in bereits vor dem 1. Januar 2001 bestehenden Gebäuden angebunden gehalten werden, sofern:[^218]
+Ziegen dürfen bis zum 31. Dezember 2022 in bereits vor dem 1. Januar 2001 bestehenden Gebäuden angebunden gehalten werden, sofern:[^219]
 
 - a. die Vorschriften über den regelmässigen Auslauf im Freien eingehalten werden; und
 - b. die Tiere auf reichlich mit Einstreu versehenen Flächen gehalten und individuell betreut werden.
 
-<sup>2</sup> …[^219]
+<sup>2</sup> …[^220]
 
-###### Art. 39e[^220]
+###### Art. 39e[^221]
 
-###### Art. 39f[^221]
+###### Art. 39f[^222]
 
-###### Art. 39g[^222]
+###### Art. 39g[^223]
 
-###### Art. 39h[^223] Tiere aus Embryotransfer
+###### Art. 39h[^224] Tiere aus Embryotransfer
 
 Tiere aus Embryotransfer, welche bereits vor dem 1. Januar 2001 auf dem Betrieb gehalten wurden, können noch bis zu ihrem Abgang nach den Bestimmungen dieser Verordnung gehalten werden.
 
-###### Art. 39i[^224]
+###### Art. 39i[^225]
 
-###### Art. 39j[^225] Kennzeichnung
+###### Art. 39j[^226] Kennzeichnung
 
 Für die Kennzeichnung von Erzeugnissen gelten folgende Übergangsfristen:
 
-- a.[^226] Bis zum 31. Dezember 2012 kann die Codenummer der Zertifizierungsstelle nach bisherigem Recht angegeben werden. Erzeugnisse und Verpackungsmaterial können ab dem 1. Januar 2013 noch bis zu deren Erschöpfung an Konsumentinnen und Konsumenten abgegeben werden.
+- a.[^227] Bis zum 31. Dezember 2012 kann die Codenummer der Zertifizierungsstelle nach bisherigem Recht angegeben werden. Erzeugnisse und Verpackungsmaterial können ab dem 1. Januar 2013 noch bis zu deren Erschöpfung an Konsumentinnen und Konsumenten abgegeben werden.
 - b. Hefe und Hefeprodukte können bis zum 31. Dezember 2013 zu den Zutaten nicht landwirtschaftlichen Ursprungs gerechnet werden.
 
-###### Art. 39k[^227] Kennzeichnung von Futtermitteln
+###### Art. 39k[^228] Kennzeichnung von Futtermitteln
 
 <sup>1</sup> Futtermittel können bis zum 31. Dezember 2014 nach bisherigem Recht gekennzeichnet werden.
 
 <sup>2</sup> Am 1. Januar 2015 vorhandene Lagerbestände von Futtermitteln, die nach bisherigem Recht gekennzeichnet sind, können noch bis zur Erschöpfung der Bestände verkauft beziehungsweise bis zum Ablauf des Haltbarkeitsdatums verfüttert werden.
 
-###### Art. 39l[^228] Übergangsbestimmung zur Änderung vom 29. Oktober 2014
+###### Art. 39l[^229] Übergangsbestimmung zur Änderung vom 29. Oktober 2014
 
 Wurde vom BLW eine Einzelermächtigung nach Artikel 24 des bisherigen Rechts erteilt, so können die Erzeugnisse noch bis zum Ablauf der Einzelermächtigung als biologische Produkte vermarktet werden. Gesuche um Erteilung einer Einzelermächtigung, die bis zum 31. Dezember 2014 eingereicht wurden, werden nach bisherigem Recht behandelt.
 
-###### Art. 39m[^229] Übergangsbestimmungen zur Änderung vom 18. Oktober 2017
+###### Art. 39m[^230] Übergangsbestimmungen zur Änderung vom 18. Oktober 2017
 
 <sup>1</sup> Bis zum 31. Dezember 2018 können Kontrollbescheinigungen noch nach bisherigem Recht ausgestellt werden.
 
@@ -1127,7 +1127,7 @@ Wurde vom BLW eine Einzelermächtigung nach Artikel 24 des bisherigen Rechts ert
 
 <sup>3</sup> Die schweizerischen Zertifizierungsstellen, die vor dem Inkrafttreten der Änderung vom 18. Oktober 2017 im Rahmen dieser Verordnung bereits tätig waren und nach Artikel 28 Absatz 1 Buchstabe a akkreditiert sind, gelten als zugelassen als Zertifizierungsstelle nach Artikel 28 Absatz 1.
 
-###### Art. 39n[^230] Übergangsbestimmung zur Änderung vom 2. November 2022
+###### Art. 39n[^231] Übergangsbestimmung zur Änderung vom 2. November 2022
 
 Bis zum 31. Dezember 2023 können noch Bescheinigungen nach Artikel 30*a*<sup>ter</sup> des bisherigen Rechts ausgestellt werden.
 
@@ -1227,7 +1227,7 @@ Betreibt ein Unternehmen mehrere Produktionsstätten, so unterliegen auch die Pr
 
 2. Die in Ziffer 1.1 Absatz 1 Buchstabe b vorgesehenen Massnahmen müssen Folgendes umfassen:
 
-- a. die Aufzeichnung nach Anhang 1 Ziffer 1 DZV[^231];
+- a. die Aufzeichnung nach Anhang 1 Ziffer 1 DZV[^232];
 - b. in Bezug auf die Ausbringung der Wirtschaftsdünger tierischer Herkunft die Hofdüngerabnahmeverträge mit anderen Betrieben nach Artikel 12 Absätze 4 und 6, die den ökologischen Leistungsnachweis nach der DZV erfüllen;
 - c. einen Bewirtschaftungsplan für die biologische Tierproduktionseinheit.
 
@@ -1243,7 +1243,7 @@ Die Tiere müssen dauerhaft mit einer artgerechten Kennzeichnung versehen sein, 
 
 ## 3.3 Aufzeichnungen
 
-Jeder Tierhalter und jede Tierhalterin muss ein Verzeichnis der Tiere auf der Tierhaltung führen, das lückenlos Aufschluss über die Bestandsführung geben muss. Bei Tieren der Rindergattung, Büffeln und Bisons, Equiden sowie bei Tieren der Schaf- und der Ziegengattung kann dieses Verzeichnis durch die Auflistung aus der Tierverkehrsdatenbank nach Artikel 36 Absatz 1 Buchstabe b der Verordnung vom 3. November 2021[^232] über die Identitas AG und die Tierverkehrsdatenbank ersetzt werden. Das Verzeichnis muss der Zertifizierungsstelle zugänglich gehalten werden. Das Verzeichnis muss zumindest die folgenden Angaben umfassen:
+Jeder Tierhalter und jede Tierhalterin muss ein Verzeichnis der Tiere auf der Tierhaltung führen, das lückenlos Aufschluss über die Bestandsführung geben muss. Bei Tieren der Rindergattung, Büffeln und Bisons, Equiden sowie bei Tieren der Schaf- und der Ziegengattung kann dieses Verzeichnis durch die Auflistung aus der Tierverkehrsdatenbank nach Artikel 36 Absatz 1 Buchstabe b der Verordnung vom 3. November 2021[^233] über die Identitas AG und die Tierverkehrsdatenbank ersetzt werden. Das Verzeichnis muss der Zertifizierungsstelle zugänglich gehalten werden. Das Verzeichnis muss zumindest die folgenden Angaben umfassen:
 
 - a. Tierzugänge: Herkunft und Zeitpunkt des Zugangs, Umstellungszeitraum, Kennzeichen, tierärztliche Vorgeschichte;
 - b. Tierabgänge: Alter, Anzahl der Tiere, Gewicht im Fall der Schlachtung, Kennzeichen und Empfänger;
@@ -1585,37 +1585,38 @@ Anhang 2
 [^196]: Ursprünglich im Kap. 7. Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3969).
 [^197]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6083).
 [^198]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3969).
-[^199]: SR 235.1
-[^200]: Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5347).
-[^201]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3969).
-[^202]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3969).
-[^203]: SR 916.307
-[^204]: Die Änderungen können unter AS 1997 2498 konsultiert werden.
-[^205]: Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5347).
-[^206]: Eingefügt durch Ziff. I der V vom 23. Aug. 2000 (AS 2000 2491). Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5347).
-[^207]: Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5347).
-[^208]: Fassung gemäss Ziff. IV 59 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477).
-[^209]: SR 910.13
-[^210]: Fassung gemäss Anhang 9 Ziff. 14 der Direktzahlungsverordnung vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4145).
-[^211]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6181).
-[^212]: Aufgehoben durch Ziff. IV 59 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^213]: Eingefügt durch Ziff. I der V vom 7. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 399).
-[^214]: Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5347).
-[^215]: Eingefügt durch Ziff. I der V vom 23. Aug. 2000 (AS 2000 2491). Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5347).
-[^216]: Eingefügt durch Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2491).
+[^199]: Fassung gemäss Anhang 2 Ziff. II 126 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^200]: SR 235.1
+[^201]: Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5347).
+[^202]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3969).
+[^203]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3969).
+[^204]: SR 916.307
+[^205]: Die Änderungen können unter AS 1997 2498 konsultiert werden.
+[^206]: Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5347).
+[^207]: Eingefügt durch Ziff. I der V vom 23. Aug. 2000 (AS 2000 2491). Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5347).
+[^208]: Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5347).
+[^209]: Fassung gemäss Ziff. IV 59 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477).
+[^210]: SR 910.13
+[^211]: Fassung gemäss Anhang 9 Ziff. 14 der Direktzahlungsverordnung vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4145).
+[^212]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6181).
+[^213]: Aufgehoben durch Ziff. IV 59 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^214]: Eingefügt durch Ziff. I der V vom 7. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 399).
+[^215]: Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5347).
+[^216]: Eingefügt durch Ziff. I der V vom 23. Aug. 2000 (AS 2000 2491). Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5347).
 [^217]: Eingefügt durch Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2491).
-[^218]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4181).
-[^219]: Eingefügt durch Ziff. I der V vom 7. Nov. 2001 (AS 2001 3542). Aufgehoben durch Ziff. I der V vom 30. Okt. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3731).
-[^220]: Eingefügt durch Ziff. I der V vom 23. Aug. 2000 (AS 2000 2491). Aufgehoben durch Ziff. IV 59 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^221]: Eingefügt durch Ziff. I der V vom 23. Aug. 2000 (AS 2000 2491). Aufgehoben durch Ziff. I der V vom 23. Nov. 2005, mit Wirkung seit 1. Jan. 2006 (AS 2005 5527).
-[^222]: Eingefügt durch Ziff. I der V vom 23. Aug. 2000 (AS 2000 2491). Aufgehoben durch Ziff. IV 59 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^223]: Eingefügt durch Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2001 3542).
-[^224]: Eingefügt durch Ziff. I der V vom 23. Nov. 2005 (AS 2005 5527). Aufgehoben durch Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 5309).
-[^225]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6317).
-[^226]: Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5859).
-[^227]: Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6353).
-[^228]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3969).
-[^229]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6083).
-[^230]: Eingefügt durch Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 738).
-[^231]: SR 910.13
-[^232]: SR 916.404.1
+[^218]: Eingefügt durch Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2491).
+[^219]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4181).
+[^220]: Eingefügt durch Ziff. I der V vom 7. Nov. 2001 (AS 2001 3542). Aufgehoben durch Ziff. I der V vom 30. Okt. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3731).
+[^221]: Eingefügt durch Ziff. I der V vom 23. Aug. 2000 (AS 2000 2491). Aufgehoben durch Ziff. IV 59 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^222]: Eingefügt durch Ziff. I der V vom 23. Aug. 2000 (AS 2000 2491). Aufgehoben durch Ziff. I der V vom 23. Nov. 2005, mit Wirkung seit 1. Jan. 2006 (AS 2005 5527).
+[^223]: Eingefügt durch Ziff. I der V vom 23. Aug. 2000 (AS 2000 2491). Aufgehoben durch Ziff. IV 59 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^224]: Eingefügt durch Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2001 3542).
+[^225]: Eingefügt durch Ziff. I der V vom 23. Nov. 2005 (AS 2005 5527). Aufgehoben durch Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 5309).
+[^226]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6317).
+[^227]: Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5859).
+[^228]: Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6353).
+[^229]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3969).
+[^230]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6083).
+[^231]: Eingefügt durch Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 738).
+[^232]: SR 910.13
+[^233]: SR 916.404.1
