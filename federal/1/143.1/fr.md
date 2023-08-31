@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/441"
 title: "Loi fédérale du 22 juin 2001 sur les documents d'identité des ressortissants suisses (Loi sur les documents d'identité, LDI)"
 short: "LDI"
 lang: "fr"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/441/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2002-441-20220601-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/441/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2002-441-20230901-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur les documents d’identité des ressortissants suisses
 
 (Loi sur les documents d’identité, LDI)
 
-du 22 juin 2001 (Etat le 1<sup>er</sup> juin 2022)
+du 22 juin 2001 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -151,8 +151,6 @@ Les centres chargés de produire les documents d’identité et les entreprises 
 
 ###### Art. 6b[^25] Tâches de l’Office fédéral de la police
 
-<sup>1</sup>
-
 Outre les tâches figurant dans la présente loi et dans les dispositions d’exécution, l’Office fédéral de la police assume les tâches suivantes:
 
 - a. veiller au respect de l’art. 6*a*;
@@ -196,17 +194,17 @@ Toute perte d’un document d’identité doit être signalée à la police. Cel
 
 # Section 3 Traitement des données
 
-###### Art. 10 Principe
+###### Art. 10[^31] Principe
 
-Le traitement des données est régi dans le cadre de la présente loi par la loi fédérale du 19 juin 1992 sur la protection des données[^31].
+Le traitement des données est régi dans le cadre de la présente loi par la loi fédérale du 25 septembre 2020 sur la protection des données[^32].
 
 ###### Art. 11 Système d’information
 
 <sup>1</sup>
 
-L’Office fédéral de la police exploite un système d’information. Ce système contient les données personnelles qui figurent sur le document d’identité et celles qui y sont enregistrées ainsi que:[^32]
+L’Office fédéral de la police exploite un système d’information. Ce système contient les données personnelles qui figurent sur le document d’identité et celles qui y sont enregistrées ainsi que:[^33]
 
-- a.[^33] la mention de l’autorité qui a établi le document et du centre qui l’a produit;
+- a.[^34] la mention de l’autorité qui a établi le document et du centre qui l’a produit;
 - b. le lieu de naissance;
 - c. d’autres lieux d’origine;
 - d. le nom des parents;
@@ -215,11 +213,11 @@ L’Office fédéral de la police exploite un système d’information. Ce syst�
 - g. les inscriptions concernant les mesures de protection des mineurs ou des personnes sous curatelle de portée générale relatives à l’établissement de documents d’identité;
 - h. la signature du représentant légal pour les documents d’identité des mineurs;
 - i. les données relatives à la perte de la nationalité, par le seul effet de la loi ou par décision de l’autorité;
-- j. les particularités des documents d’identité des personnes qui jouissent de privilèges et d’immunités en vertu de la Convention de Vienne du 18 avril 1961 sur les relations diplomatiques[^34] et de la Convention de Vienne du 24 avril 1963 sur les relations consulaires[^35].
+- j. les particularités des documents d’identité des personnes qui jouissent de privilèges et d’immunités en vertu de la Convention de Vienne du 18 avril 1961 sur les relations diplomatiques[^35] et de la Convention de Vienne du 24 avril 1963 sur les relations consulaires[^36].
 
-<sup>2</sup> Le traitement des données sert à établir les documents d’identité; il vise à éviter l’établissement non autorisé de documents ainsi que tout usage abusif.[^36]
+<sup>2</sup> Le traitement des données sert à établir les documents d’identité; il vise à éviter l’établissement non autorisé de documents ainsi que tout usage abusif.[^37]
 
-###### Art. 12[^37] Traitement et communication des données
+###### Art. 12[^38] Traitement et communication des données
 
 <sup>1</sup>
 
@@ -239,13 +237,13 @@ Pour accomplir les tâches qui leur incombent de par la loi, les autorités et o
 - d. les services de police désignés par la Confédération et les cantons, exclusivement pour les vérifications d’identité;
 - e. les services de police chargés par les cantons d’enregistrer les déclarations de perte de documents d’identité;
 - f. le service de police de la Confédération désigné pour le traitement des demandes de vérification d’identité émanant de l’étranger, exclusivement pour les vérifications d’identité;
-- g.[^38] le Service de renseignement de la Confédération, exclusivement pour les vérifications d’identité.
+- g.[^39] le Service de renseignement de la Confédération, exclusivement pour les vérifications d’identité.
 
 <sup>3</sup> Les données du système d’information peuvent être transmises à des fins d’identification de victimes d’accidents, de catastrophes naturelles et d’actes de violence ainsi que de personnes disparues. La transmission de renseignements à d’autres autorités se fonde sur les principes de l’assistance administrative.
 
 <sup>4</sup> Les autorités désignées à l’al. 2, let. c et d, peuvent également consulter en ligne les données du système d’information sur la base du nom et des données biométriques de la personne concernée lorsque celle-ci ne peut présenter de document d’identité.
 
-###### Art. 13[^39] Obligation d’annoncer
+###### Art. 13[^40] Obligation d’annoncer
 
 <sup>1</sup>
 
@@ -258,9 +256,9 @@ L’autorité qui a rendu la décision annonce à l’autorité d’établisseme
 
 <sup>2</sup> L’autorité d’établissement du document d’identité introduit ces données dans le système d’information de la Confédération.
 
-###### Art. 14 Interdiction de tenir des fichiers parallèles
+###### Art. 14[^41] Interdiction de tenir des banques de données parallèles
 
-La tenue de fichiers parallèles est interdite à l’exception de la conservation, par l’autorité d’établissement, des formules de demande, pendant une durée déterminée.
+La tenue de banques de données parallèles est interdite à l’exception de la conservation, par l’autorité d’établissement, des formules de demande, pendant une durée déterminée.
 
 ###### Art. 15 Dispositions d’exécution
 
@@ -273,7 +271,7 @@ Le Conseil fédéral édicte des dispositions d’exécution concernant:
 
 # Section 4 Dispositions finales
 
-###### Art. 16[^40] Exécution
+###### Art. 16[^42] Exécution
 
 Le Conseil fédéral règle l’exécution de la présente loi. Au besoin, il prend en considération les dispositions de l’Union européenne et les recommandations et standards de l’Organisation internationale de l’aviation civile (OACI) applicables aux documents d’identité.
 
@@ -283,9 +281,9 @@ Le Conseil fédéral règle l’exécution de la présente loi. Au besoin, il pr
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> octobre 2002[^41]
+Date de l’entrée en vigueur: 1<sup>er</sup> octobre 2002[^43]
 
-# Disposition transitoire de la modification du 13 juin 2008[^42]
+# Disposition transitoire de la modification du 13 juin 2008[^44]
 
 Les cartes d’identité sans puce peuvent encore être commandées en Suisse selon l’ancienne procédure auprès de la commune de domicile dans un délai de deux ans au plus à compter de l’entrée en vigueur de la présente modification; les cantons fixent la date à partir de laquelle elles ne pourront plus être commandées qu’aux autorités d’établissement des documents d’identité.
 
@@ -319,15 +317,17 @@ Les cartes d’identité sans puce peuvent encore être commandées en Suisse se
 [^28]: Introduit par l’annexe ch. II 3 de la L du 20 juin 2014 sur la nationalité suisse, en vigueur depuis le 1er janv. 2018 (RO 2016 2561; FF 2011 2639).
 [^29]: Office fédéral de la police
 [^30]: Introduit par l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521; FF 2007 4893).
-[^31]: RS 235.1
-[^32]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521; FF 2007 4893).
+[^31]: Nouvelle teneur selon l’annexe 1 ch. II 7 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^32]: RS 235.1
 [^33]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521; FF 2007 4893).
-[^34]: RS 0.191.01
-[^35]: RS 0.191.02
-[^36]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521; FF 2007 4893).
+[^34]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521; FF 2007 4893).
+[^35]: RS 0.191.01
+[^36]: RS 0.191.02
 [^37]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521; FF 2007 4893).
-[^38]: Introduite par le ch. I 5 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
-[^39]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521; FF 2007 4893).
+[^38]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521; FF 2007 4893).
+[^39]: Introduite par le ch. I 5 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
 [^40]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521; FF 2007 4893).
-[^41]: Al. 1 de l’O du 20 sept. 2002 (RO 2002 3067)
-[^42]: RO 2009 5521; FF 2007 4893
+[^41]: Nouvelle teneur selon l’annexe 1 ch. II 7 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^42]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521; FF 2007 4893).
+[^43]: Al. 1 de l’O du 20 sept. 2002 (RO 2002 3067)
+[^44]: RO 2009 5521; FF 2007 4893

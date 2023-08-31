@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/441"
 title: "Legge federale del 22 giugno 2001 sui documenti d'identità dei cittadini svizzeri (Legge sui documenti d'identità, LDI)"
 short: "LDI"
 lang: "it"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/441/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2002-441-20220601-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/441/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2002-441-20230901-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sui documenti d’identità dei cittadini svizzeri
 
 (Legge sui documenti d’identità, LDI)
 
-del 22 giugno 2001 (Stato 1° giugno 2022) (Stato 1° giugno 2022)
+del 22 giugno 2001 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -194,17 +194,17 @@ La perdita di un documento d’identità deve sempre essere notificata alla poli
 
 # Sezione 3: Trattamento di dati
 
-###### Art. 10 Principio
+###### Art. 10[^32] Principio
 
-Il trattamento di dati nell’ambito della presente legge è retto dalla legge federale del 19 giugno 1992[^32] sulla protezione dei dati.
+Il trattamento di dati nell’ambito della presente legge è retto dalla legge federale del 25 settembre 2020[^33] sulla protezione dei dati.
 
 ###### Art. 11 Sistema d’informazione
 
 <sup>1</sup>
 
-L’Ufficio federale di polizia gestisce un sistema d’informazione. Tale sistema contiene i dati personali che figurano nel documento d’identità e quelli che vi sono registrati, nonché i dati seguenti:[^33]
+L’Ufficio federale di polizia gestisce un sistema d’informazione. Tale sistema contiene i dati personali che figurano nel documento d’identità e quelli che vi sono registrati, nonché i dati seguenti:[^34]
 
-- a.[^34] autorità di rilascio e servizio preposto all’allestimento del documento d’identità;
+- a.[^35] autorità di rilascio e servizio preposto all’allestimento del documento d’identità;
 - b. luogo di nascita;
 - c. altri luoghi d’origine;
 - d. nomi dei genitori;
@@ -213,11 +213,11 @@ L’Ufficio federale di polizia gestisce un sistema d’informazione. Tale siste
 - g. iscrizioni inerenti alle misure di protezione di minorenni o persone sotto curatela generale riferite al rilascio di documenti;
 - h. firma o firme del rappresentante legale per documenti intestati a minorenni;
 - i. iscrizioni inerenti alla perdita e all’annullamento della cittadinanza;
-- j. particolarità dei documenti d’identità i cui titolari godono di privilegi e immunità in base alla Convenzione di Vienna del 18 aprile 1961[^35] sulle relazioni diplomatiche o alla Convenzione di Vienna del 24 aprile 1963[^36] sulle relazioni consolari.
+- j. particolarità dei documenti d’identità i cui titolari godono di privilegi e immunità in base alla Convenzione di Vienna del 18 aprile 1961[^36] sulle relazioni diplomatiche o alla Convenzione di Vienna del 24 aprile 1963[^37] sulle relazioni consolari.
 
-<sup>2</sup> Il trattamento dei dati serve per rilasciare i documenti d’identità e per impedirne il rilascio non autorizzato e l’impiego abusivo.[^37]
+<sup>2</sup> Il trattamento dei dati serve per rilasciare i documenti d’identità e per impedirne il rilascio non autorizzato e l’impiego abusivo.[^38]
 
-###### Art. 12[^38] Trattamento e comunicazione dei dati
+###### Art. 12[^39] Trattamento e comunicazione dei dati
 
 <sup>1</sup>
 
@@ -237,13 +237,13 @@ Per adempiere i compiti spettanti loro per legge, le autorità o i servizi segue
 - d. i servizi di polizia designati dalla Confederazione e dai Cantoni, esclusivamente per la verifica dell’identità;
 - e. i servizi di polizia incaricati dai Cantoni di registrare le comunicazioni concernenti la perdita di documenti d’identità;
 - f. il servizio di polizia della Confederazione designato competente per le richieste di verifica dell’identità provenienti dall’estero, esclusivamente per la verifica dell’identità;
-- g.[^39] il Servizio delle attività informative della Confederazione, esclusivamente per la verifica dell’identità.
+- g.[^40] il Servizio delle attività informative della Confederazione, esclusivamente per la verifica dell’identità.
 
 <sup>3</sup> I dati del sistema d’informazione possono essere trasmessi allo scopo di identificare vittime di incidenti, di catastrofi naturali e di atti violenti nonché persone scomparse. La trasmissione di informazioni ad altre autorità è retta dai principi dell’assistenza amministrativa.
 
 <sup>4</sup> Le autorità competenti di cui al capoverso 2 lettere c e d possono anche, mediante procedura di richiamo, consultare i dati del sistema d’informazione basandosi sul nome e sui dati biometrici dell’interessato, sempre che questi non possa esibire un documento d’identità.
 
-###### Art. 13[^40] Obbligo di notifica
+###### Art. 13[^41] Obbligo di notifica
 
 <sup>1</sup>
 
@@ -271,7 +271,7 @@ Il Consiglio federale emana disposizioni esecutive in materia di:
 
 # Sezione 4: Disposizioni finali
 
-###### Art. 16[^41] Esecuzione
+###### Art. 16[^42] Esecuzione
 
 Il Consiglio federale disciplina l’esecuzione della presente legge. Per quanto necessario, tiene conto delle disposizioni dell’Unione europea e delle raccomandazioni e norme dell’Organizzazione dell’aviazione civile internazionale (OACI) concernenti i documenti d’identità.
 
@@ -281,9 +281,9 @@ Il Consiglio federale disciplina l’esecuzione della presente legge. Per quanto
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1<sup>o</sup> ottobre 2002[^42]
+Data dell’entrata in vigore: 1<sup>o</sup> ottobre 2002[^43]
 
-# Disposizione transitoria della modifica del 13 giugno 2008[^43]
+# Disposizione transitoria della modifica del 13 giugno 2008[^44]
 
 Per due anni al massimo dall’entrata in vigore della presente modifica le carte d’identità senza microchip possono ancora essere richieste in Svizzera presso il Comune di domicilio secondo la procedura previgente; i Cantoni stabiliscono la data a partire dalla quale le carte d’identità possono essere richieste soltanto presso le autorità di rilascio.
 
@@ -318,15 +318,16 @@ Per due anni al massimo dall’entrata in vigore della presente modifica le cart
 [^29]: Attualmente l’Ufficio federale di polizia.
 [^30]: Nuovo testo giusta il n. 3 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
 [^31]: Introdotto dall’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
-[^32]: RS 235.1
-[^33]: Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
+[^32]: Nuovo testo giusta l’all. 1 n. II 7 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^33]: RS 235.1
 [^34]: Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
-[^35]: RS 0.191.01
-[^36]: RS 0.191.02
-[^37]: Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
+[^35]: Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
+[^36]: RS 0.191.01
+[^37]: RS 0.191.02
 [^38]: Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
-[^39]: Introdotta dal n. I 5 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
-[^40]: Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
+[^39]: Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
+[^40]: Introdotta dal n. I 5 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
 [^41]: Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
-[^42]: Cpv. 1 dell’O del 20 set. 2002 (RU 2002 3067).
-[^43]: RU 2009 5521; FF 2007 4731
+[^42]: Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
+[^43]: Cpv. 1 dell’O del 20 set. 2002 (RU 2002 3067).
+[^44]: RU 2009 5521; FF 2007 4731

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/441"
 title: "Lescha federala dals 22 da zercladur 2001 davart ils documents d'identitad da las burgaisas e dals burgais svizzers (Lescha davart ils documents d'identitad, LDI)"
 short: "LDI"
 lang: "rm"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/441/20220601/rm/xml/fedlex-data-admin-ch-eli-cc-2002-441-20220601-rm-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/441/20230901/rm/xml/fedlex-data-admin-ch-eli-cc-2002-441-20230901-rm-xml-5.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala <br>davart ils documents d’identitad dals burgais svizzers
 
 (Lescha davart ils documents d’identitad, LDI)
 
-dals 22 da zercladur 2001 (versiun dal 1. da zercladur 2022)
+dals 22 da zercladur 2001 (versiun dal 1. da settember 2023)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -196,17 +196,17 @@ Mintga perdita d’in document d’identitad sto vegnir annunziada a la polizia.
 
 # 3. part Elavuraziun da datas
 
-###### Art. 10 Princip
+###### Art. 10[^34] Princip
 
-L’elavuraziun da datas en il rom da questa lescha sa drizza tenor la Lescha federala dals 19 da zercladur 1992[^34] davart la protecziun da datas.
+L’elavuraziun da datas en il rom da questa lescha sa drizza tenor la Lescha federala dals 25 da settember 2020[^35] davart la protecziun da datas.
 
 ###### Art. 11 Sistem d’infurmaziun
 
 <sup>1</sup>
 
-L’Uffizi federal da polizia maina in sistem d’infurmaziun. Quest sistem cuntegna las datas persunalas che figureschan sin il document d’identitad e las datas persunalas registradas ed ultra da quai las suandantas datas:[^35]
+L’Uffizi federal da polizia maina in sistem d’infurmaziun. Quest sistem cuntegna las datas persunalas che figureschan sin il document d’identitad e las datas persunalas registradas ed ultra da quai las suandantas datas:[^36]
 
-- a.[^36] l’autoritad emettenta ed il post da producziun;
+- a.[^37] l’autoritad emettenta ed il post da producziun;
 - b. lieu da naschientscha;
 - c. ulteriurs lieus d’origin;
 - d. nums dals geniturs;
@@ -215,11 +215,11 @@ L’Uffizi federal da polizia maina in sistem d’infurmaziun. Quest sistem cunt
 - g. inscripziuns davart mesiras da protecziun per persunas minorennas u per persunas avugadadas che sa refereschan a l’emissiun da documents d’identitad;
 - h. suttascripziun(s) da la represchentanza legala tar documents d’identitad per persunas minorennas;
 - i. inscripziuns davart la perdita dal dretg da burgais tras lescha u tras in conclus da l’autoritad;
-- j. particularitads dals documents d’identitad da las persunas che han privilegis ed immunitads tenor la Convenziun da Vienna dals 18 d’avrigl 1961[^37] davart las relaziuns diplomaticas u tenor la Convenziun da Vienna dals 24 d’avrigl 1963[^38] davart las relaziuns consularas.
+- j. particularitads dals documents d’identitad da las persunas che han privilegis ed immunitads tenor la Convenziun da Vienna dals 18 d’avrigl 1961[^38] davart las relaziuns diplomaticas u tenor la Convenziun da Vienna dals 24 d’avrigl 1963[^39] davart las relaziuns consularas.
 
-<sup>2</sup> L’elavuraziun da datas serva ad emetter ils documents d’identitad sco er ad evitar che tals vegnian emess nunautorisadamain ed utilisads en moda abusiva.[^39]
+<sup>2</sup> L’elavuraziun da datas serva ad emetter ils documents d’identitad sco er ad evitar che tals vegnian emess nunautorisadamain ed utilisads en moda abusiva.[^40]
 
-###### Art. 12[^40] Elavuraziun e communicaziun da las datas
+###### Art. 12[^41] Elavuraziun e communicaziun da las datas
 
 <sup>1</sup>
 
@@ -239,13 +239,13 @@ Per ademplir lur incumbensas legalas pon las suandantas autoritads u ils suandan
 - d. ils posts da polizia ch’èn vegnids designads da la Confederaziun e dals chantuns, dentant exclusivamain per sclerir l’identitad;
 - e. ils posts da polizia ch’èn vegnids designads dals chantuns per registrar las annunzias da documents d’identitad pers;
 - f. il post da polizia da la Confederaziun ch’è vegnì designà sco cumpetent per tractar quellas dumondas da sclerir l’identitad che vegnan da l’exteriur, dentant exclusivamain per sclerir l’identitad;
-- g.[^41] il Servetsch d’infurmaziun da la Confederaziun, exclusivamain per sclerir l’identitad.
+- g.[^42] il Servetsch d’infurmaziun da la Confederaziun, exclusivamain per sclerir l’identitad.
 
 <sup>3</sup> Las datas dal sistem d’infurmaziun dastgan vegnir dadas vinavant per identifitgar victimas d’accidents, da catastrofas da la natira e d’acts da violenza sco er persunas sparidas. Las infurmaziuns ad ulteriuras autoritads sa drizzan tenor ils princips da l’agid uffizial.
 
 <sup>4</sup> Las autoritads ch’èn cumpetentas tenor l’alinea 2 literas c e d pon consultar las datas dal sistem d’infurmaziun er a maun dal num e da las datas biometricas da la persuna respectiva tras la procedura d’invista, sche questa persuna na po betg preschentar in document d’identitad.
 
-###### Art. 13[^42] Obligaziun d’annunzia
+###### Art. 13[^43] Obligaziun d’annunzia
 
 <sup>1</sup>
 
@@ -258,9 +258,9 @@ L’autoritad da decisiun annunzia a l’autoritad emettent cumpetenta:
 
 <sup>2</sup> L’autoritad emettenta endatescha las datas en il sistem d’infurmaziun da la Confederaziun.
 
-###### Art. 14 Scumond da manar bancas da datas parallelas
+###### Art. 14[^44] Scumond da bancas da datas parallelas
 
-Igl è scumandà da manar bancas da datas parallelas, cun excepziun da l’archivaziun limitada areguard il temp dals formulars da dumonda tras l’autoritad emettenta.
+Igl è scumandà da manar bancas da datas parallelas, cun excepziun da l’archivaziun dals formulars da dumonda, che pon vegnir tegnids en salv durant in temp limità tar l’autoritad emettenta.
 
 ###### Art. 15 Disposiziuns executivas
 
@@ -273,7 +273,7 @@ Il Cussegl federal decretescha disposiziuns executivas davart:
 
 # 4. part Disposiziuns finalas
 
-###### Art. 16[^43] Execuziun
+###### Art. 16[^45] Execuziun
 
 Il Cussegl federal regla l’execuziun da questa lescha. Sche necessari resguarda el las disposiziuns da l’uniun europeica e las recumandaziuns da l’organisaziun da l’aviatica civila internaziunala (OACI) davart ils documents d’identitad.
 
@@ -283,9 +283,9 @@ Il Cussegl federal regla l’execuziun da questa lescha. Sche necessari resguard
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. d’october 2002[^44]
+Data da l’entrada en vigur: 1. d’october 2002[^46]
 
-# Disposiziun transitorica da la midada dals 13 da zercladur 2008<sup>[^45]</sup>
+# Disposiziun transitorica da la midada dals 13 da zercladur 2008<sup>[^47]</sup>
 
 Suenter che la midada da questa lescha è entrada en vigur, pon las cartas d’identitad senza chip da datas vegnir dumandadas en Svizra durant maximalmain 2 onns tar la vischnanca da domicil sco fin ussa; ils chantuns fixeschan la data, a partir da la quala las cartas d’identitad pon vegnir dumandadas mo pli tar las autoritads emettentas.
 
@@ -322,15 +322,17 @@ Suenter che la midada da questa lescha è entrada en vigur, pon las cartas d’i
 [^31]: Actualmain: Uffizi federal da polizia.
 [^32]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 13 da zer. 2008 davart ils sistems d’infurmaziun polizials da la Confederaziun, en vigur dapi ils 5 da dec. 2008 (SR 361).
 [^33]: Integrà tras l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
-[^34]: SR 235.1
-[^35]: Versiun tenor l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
+[^34]: Versiun tenor la cifra II 7 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^35]: SR 235.1
 [^36]: Versiun tenor l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
-[^37]: SR 0.191.01
-[^38]: SR 0.191.02
-[^39]: Versiun tenor l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
+[^37]: Versiun tenor l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
+[^38]: SR 0.191.01
+[^39]: SR 0.191.02
 [^40]: Versiun tenor l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
-[^41]: Integrà tras la cifra I 5 da la LF dals 25 da sett. 2020 davart las mesiras polizialas per cumbatter cunter il terrorissem, en vigur dapi il 1. da zer. 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^42]: Versiun tenor l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
+[^41]: Versiun tenor l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
+[^42]: Integrà tras la cifra I 5 da la LF dals 25 da sett. 2020 davart las mesiras polizialas per cumbatter cunter il terrorissem, en vigur dapi il 1. da zer. 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
 [^43]: Versiun tenor l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
-[^44]: Al. 1 da l’O dals 20 da sett. 2002 (AS 2002 3067)
-[^45]: AS 2009 5521
+[^44]: Versiun tenor la cifra II 7 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^45]: Versiun tenor l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
+[^46]: Al. 1 da l’O dals 20 da sett. 2002 (AS 2002 3067)
+[^47]: AS 2009 5521

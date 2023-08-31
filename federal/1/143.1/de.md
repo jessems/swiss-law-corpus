@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/441"
 title: "Bundesgesetz vom 22. Juni 2001 über die Ausweise für Schweizer Staatsangehörige (Ausweisgesetz, AwG)"
 short: "AwG"
 lang: "de"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/441/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2002-441-20220601-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/441/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2002-441-20230901-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Ausweise für Schweizer Staatsangehörige
 
 (Ausweisgesetz, AwG)
 
-vom 22. Juni 2001 (Stand am 1. Juni 2022)
+vom 22. Juni 2001 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -194,17 +194,17 @@ Jeder Verlust eines Ausweises ist der Polizei anzuzeigen. Diese gibt den Verlust
 
 # 3. Abschnitt: Datenbearbeitung
 
-###### Art. 10 Grundsatz
+###### Art. 10[^34] Grundsatz
 
-Die Datenbearbeitung im Rahmen dieses Gesetzes richtet sich nach dem Bundesgesetz vom 19. Juni 1992[^34] über den Datenschutz.
+Die Datenbearbeitung im Rahmen dieses Gesetzes richtet sich nach dem Datenschutzgesetz vom 25. September 2020[^35].
 
 ###### Art. 11 Informationssystem
 
 <sup>1</sup>
 
-Das Bundesamt für Polizei führt ein Informationssystem. Es enthält die im Ausweis aufgeführten und gespeicherten Daten einer Person und zusätzlich folgende Daten:[^35]
+Das Bundesamt für Polizei führt ein Informationssystem. Es enthält die im Ausweis aufgeführten und gespeicherten Daten einer Person und zusätzlich folgende Daten:[^36]
 
-- a.[^36] die ausstellende Behörde sowie die Ausfertigungsstelle;
+- a.[^37] die ausstellende Behörde sowie die Ausfertigungsstelle;
 - b. Geburtsort;
 - c. weitere Heimatorte;
 - d. Namen der Eltern;
@@ -213,11 +213,11 @@ Das Bundesamt für Polizei führt ein Informationssystem. Es enthält die im Aus
 - g. Einträge über Schutzmassnahmen für Minderjährige und Personen unter umfassender Beistandschaft, die sich auf die Ausstellung von Ausweisen beziehen;
 - h. Unterschrift/en des gesetzlichen Vertreters bei Ausweisen für minderjährige Personen;
 - i. Einträge über den Verlust des Bürgerrechts von Gesetzes wegen oder durch behördlichen Beschluss;
-- j. Besonderheiten von Ausweisen, deren Inhaberinnen und Inhaber nach dem Wiener Übereinkommen vom 18. April 1961[^37] über diplomatische Beziehungen oder nach dem Wiener Übereinkommen vom 24. April 1963[^38] über konsularische Beziehungen Vorrechte und Immunitäten besitzen.
+- j. Besonderheiten von Ausweisen, deren Inhaberinnen und Inhaber nach dem Wiener Übereinkommen vom 18. April 1961[^38] über diplomatische Beziehungen oder nach dem Wiener Übereinkommen vom 24. April 1963[^39] über konsularische Beziehungen Vorrechte und Immunitäten besitzen.
 
-<sup>2</sup> Die Datenbearbeitung dient der Ausstellung von Ausweisen, der Verhinderung einer unberechtigten Ausstellung eines Ausweises sowie der Verhinderung missbräuchlicher Verwendung.[^39]
+<sup>2</sup> Die Datenbearbeitung dient der Ausstellung von Ausweisen, der Verhinderung einer unberechtigten Ausstellung eines Ausweises sowie der Verhinderung missbräuchlicher Verwendung.[^40]
 
-###### Art. 12[^40] Datenbearbeitung und Datenbekanntgabe
+###### Art. 12[^41] Datenbearbeitung und Datenbekanntgabe
 
 <sup>1</sup>
 
@@ -237,13 +237,13 @@ Folgende Behörden oder Stellen können zur Erfüllung ihrer gesetzlichen Aufgab
 - d. die vom Bund und von den Kantonen bezeichneten Polizeistellen, ausschliesslich zur Identitätsabklärung;
 - e. die von den Kantonen bezeichneten Polizeistellen zur Aufnahme von Verlustmeldungen;
 - f. die für aus dem Ausland eingehende Anfragen zur Identitätsabklärung als zuständig bezeichnete Polizeistelle des Bundes, ausschliesslich zur Identitätsabklärung;
-- g.[^41] der Nachrichtendienst des Bundes, ausschliesslich zur Identitätsabklärung.
+- g.[^42] der Nachrichtendienst des Bundes, ausschliesslich zur Identitätsabklärung.
 
 <sup>3</sup> Zur Identifikation von Opfern von Unfällen, Naturkatastrophen und Gewalttaten sowie von vermissten Personen dürfen Daten aus dem Informationssystem weitergegeben werden. Auskünfte an weitere Behörden richten sich nach den Grundsätzen der Amtshilfe.
 
 <sup>4</sup> Die zuständigen Behörden nach Absatz 2 Buchstaben c und d können die Daten im Informationssystem auch anhand des Namens und der biometrischen Daten der betreffenden Person im Abrufverfahren abfragen, sofern diese keinen Ausweis vorlegen kann.
 
-###### Art. 13[^42] Meldepflicht
+###### Art. 13[^43] Meldepflicht
 
 <sup>1</sup>
 
@@ -256,9 +256,9 @@ Die verfügende Behörde meldet der zuständigen ausstellenden Behörde:
 
 <sup>2</sup> Die ausstellende Behörde gibt die Daten ins Informationssystem des Bundes ein.
 
-###### Art. 14 Verbot von Paralleldatensammlungen
+###### Art. 14[^44] Verbot von Paralleldatenbanken
 
-Das Führen von Paralleldatensammlungen, ausser der befristeten Aufbewahrung der Antragsformulare bei der ausstellenden Behörde, ist untersagt.
+Das Führen von Paralleldatenbanken, ausser der befristeten Aufbewahrung der Antragsformulare bei der ausstellenden Behörde, ist untersagt.
 
 ###### Art. 15 Ausführungsbestimmungen
 
@@ -271,7 +271,7 @@ Der Bundesrat erlässt Ausführungsbestimmungen über:
 
 # 4. Abschnitt: Schlussbestimmungen
 
-###### Art. 16[^43] Vollzug
+###### Art. 16[^45] Vollzug
 
 Der Bundesrat regelt den Vollzug dieses Gesetzes. Er berücksichtigt dabei soweit notwendig die Bestimmungen der Europäischen Union und die Empfehlungen und Standards der Internationalen Zivilluftfahrt-Organisation (ICAO) über Ausweise.
 
@@ -281,9 +281,9 @@ Der Bundesrat regelt den Vollzug dieses Gesetzes. Er berücksichtigt dabei sowei
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 2002[^44]
+Datum des Inkrafttretens: 1. Oktober 2002[^46]
 
-# Übergangsbestimmung der Änderung vom 13. Juni 2008<sup>[^45]</sup>
+# Übergangsbestimmung der Änderung vom 13. Juni 2008<sup>[^47]</sup>
 
 Identitätskarten ohne Datenchip können im Inland nach dem Inkrafttreten dieser Gesetzesänderung noch während längstens zweier Jahre wie bisher in der Wohnsitzgemeinde beantragt werden; die Kantone bestimmen, ab wann Identitätskarten nur noch bei den ausstellenden Behörden beantragt werden können.
 
@@ -320,15 +320,17 @@ Identitätskarten ohne Datenchip können im Inland nach dem Inkrafttreten dieser
 [^31]: Zurzeit Bundesamt für Polizei
 [^32]: Fassung gemäss Anhang 1 Ziff. 3 des BG vom 13. Juni 2008 über die polizeilichen Infor-mationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4989; BBl 2006 5061).
 [^33]: Eingefügt durch Art. 2 Ziff. 1 des BB vom 13. Juni 2008 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die biometrischen Pässe und Reisedokumente, in Kraft seit 1. März 2010 (AS 2009 5521; BBl 2007 5159).
-[^34]: SR 235.1
-[^35]: Fassung gemäss Art. 2 Ziff. 1 des BB vom 13. Juni 2008 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die biometrischen Pässe und Reisedokumente, in Kraft seit 1. März 2010 (AS 2009 5521; BBl 2007 5159).
+[^34]: Fassung gemäss Anhang 1 Ziff. II 7 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^35]: SR 235.1
 [^36]: Fassung gemäss Art. 2 Ziff. 1 des BB vom 13. Juni 2008 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die biometrischen Pässe und Reisedokumente, in Kraft seit 1. März 2010 (AS 2009 5521; BBl 2007 5159).
-[^37]: SR 0.191.01
-[^38]: SR 0.191.02
-[^39]: Fassung gemäss Art. 2 Ziff. 1 des BB vom 13. Juni 2008 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die biometrischen Pässe und Reisedokumente, in Kraft seit 1. März 2010 (AS 2009 5521; BBl 2007 5159).
+[^37]: Fassung gemäss Art. 2 Ziff. 1 des BB vom 13. Juni 2008 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die biometrischen Pässe und Reisedokumente, in Kraft seit 1. März 2010 (AS 2009 5521; BBl 2007 5159).
+[^38]: SR 0.191.01
+[^39]: SR 0.191.02
 [^40]: Fassung gemäss Art. 2 Ziff. 1 des BB vom 13. Juni 2008 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die biometrischen Pässe und Reisedokumente, in Kraft seit 1. März 2010 (AS 2009 5521; BBl 2007 5159).
-[^41]: Eingefügt durch Ziff. I 5 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^42]: Fassung gemäss Art. 2 Ziff. 1 des BB vom 13. Juni 2008 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die biometrischen Pässe und Reisedokumente, in Kraft seit 1. März 2010 (AS 2009 5521; BBl 2007 5159).
+[^41]: Fassung gemäss Art. 2 Ziff. 1 des BB vom 13. Juni 2008 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die biometrischen Pässe und Reisedokumente, in Kraft seit 1. März 2010 (AS 2009 5521; BBl 2007 5159).
+[^42]: Eingefügt durch Ziff. I 5 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
 [^43]: Fassung gemäss Art. 2 Ziff. 1 des BB vom 13. Juni 2008 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die biometrischen Pässe und Reisedokumente, in Kraft seit 1. März 2010 (AS 2009 5521; BBl 2007 5159).
-[^44]: Abs. 1 der V vom 20. Sept. 2002 (AS 2002 3067)
-[^45]: AS 2009 5521
+[^44]: Fassung gemäss Anhang 1 Ziff. II 7 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^45]: Fassung gemäss Art. 2 Ziff. 1 des BB vom 13. Juni 2008 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die biometrischen Pässe und Reisedokumente, in Kraft seit 1. März 2010 (AS 2009 5521; BBl 2007 5159).
+[^46]: Abs. 1 der V vom 20. Sept. 2002 (AS 2002 3067)
+[^47]: AS 2009 5521
