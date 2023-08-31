@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/786"
 title: "Ordinanza del 14 novembre 2018 sulle autorizzazioni nel settore dei medicamenti (Ordinanza sull'autorizzazione dei medicamenti, OAMed)"
 short: "OAMed"
 lang: "it"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/786/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2018-786-20230123-it-xml-7.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/786/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2018-786-20230901-it-xml-13.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Ordinanza<br>sulle autorizzazioni nel settore dei medicamenti<br>(Ordinanza sull’autorizzazione dei medicamenti, OAMed)
 
-del 14 novembre 2018 (Stato 23 gennaio 2023)
+del 14 novembre 2018 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -807,7 +807,7 @@ Si informano reciprocamente in merito:
 Gli organi competenti per l’esecuzione sono autorizzati a trattare i dati personali di cui necessitano per adempiere tutti i compiti loro attribuiti dalla presente ordinanza, ivi compresi:
 
 - a. i dati concernenti lo stato di salute rilevati in relazione con la sorveglianza del mercato da parte delle autorità, nel caso di sangue ed emoderivati (art. 39, 58 e 59 LATer);
-- b. i dati relativi a procedimenti e sanzioni amministrativi e penali essenziali per esaminare domande di autorizzazione, segnatamente per valutare se un responsabile tecnico è adatto a questo compito specifico.
+- b.[^19] i dati concernenti perseguimenti e sanzioni amministrativi e penali essenziali per esaminare domande di autorizzazione, segnatamente per valutare se un responsabile tecnico è adatto a questo compito specifico.
 
 ###### Art. 67 Gestione di sistemi d’informazione
 
@@ -821,7 +821,7 @@ Gli organi competenti per l’esecuzione sono autorizzati a trattare i dati pers
 
 <sup>1</sup> I collaboratori di Swissmedic ottengono l’accesso online ai sistemi d’informazione per quanto necessario all’adempimento del loro rispettivo compito.
 
-<sup>2</sup> Gli accessi ai sistemi d’informazione possono essere verbalizzati. I dati verbalizzati sono conservati al massimo per due anni.
+<sup>2</sup> Gli accessi ai sistemi d’informazione sono verbalizzati. I dati verbalizzati sono conservati per al massimo due anni separatamente dal sistema in cui sono trattati i dati personali.[^20]
 
 ###### Art. 69 Conservazione e distruzione dei dati
 
@@ -865,12 +865,12 @@ Allegato 1
 
 - 1.
   Quali norme della Buona prassi di fabbricazione (*Good Manufacturing Practice*; GMP) sono applicabili le seguenti disposizioni:
-  - a. Direttiva 2003/94/CE della Commissione, dell’8 ottobre 2003[^19], che stabilisce i principi e le linee direttrici delle buone prassi di fabbricazione relative ai medicinali per uso umano e ai medicinali per uso umano in fase di sperimentazione;
-  - b. Direttiva 91/412/CEE della Commissione, del 23 luglio 1991[^20], che stabilisce i principi e le direttrici sulle buone prassi di fabbricazione dei medicinali veterinari;
-  - c. Guida per la buona prassi di fabbricazione, medicinali per uso umano e medicinali per uso veterinario della Commissione Europea (EudraLex, volume 4)[^21];
-  - d. Principi e linee direttrici della Buona prassi di fabbricazione secondo la Convenzione dell’8 ottobre 1970[^22] per il riconoscimento reciproco delle ispezioni concernenti la fabbricazione di prodotti farmaceutici.
-- 2. *D**isposizioni particolari per i mangimi medicati:* Direttiva 90/167/CEE del Consiglio, del 26 marzo 1990[^23], che stabilisce le condizioni di preparazione, d’immissione sul mercato e di utilizzazione di mangimi medicati nella Comunità.
-- 3. *D**isposizioni particolari per il sangue e gli emoderivati labili*: linee direttrici di Buone prassi secondo l’appendice alla Raccomandazione R (95) 15 del Consiglio d’Europa del 12 ottobre 1995[^24] su preparazione, uso e garanzia di qualità degli emocomponenti.
+  - a. Direttiva 2003/94/CE della Commissione, dell’8 ottobre 2003[^21], che stabilisce i principi e le linee direttrici delle buone prassi di fabbricazione relative ai medicinali per uso umano e ai medicinali per uso umano in fase di sperimentazione;
+  - b. Direttiva 91/412/CEE della Commissione, del 23 luglio 1991[^22], che stabilisce i principi e le direttrici sulle buone prassi di fabbricazione dei medicinali veterinari;
+  - c. Guida per la buona prassi di fabbricazione, medicinali per uso umano e medicinali per uso veterinario della Commissione Europea (EudraLex, volume 4)[^23];
+  - d. Principi e linee direttrici della Buona prassi di fabbricazione secondo la Convenzione dell’8 ottobre 1970[^24] per il riconoscimento reciproco delle ispezioni concernenti la fabbricazione di prodotti farmaceutici.
+- 2. *D**isposizioni particolari per i mangimi medicati:* Direttiva 90/167/CEE del Consiglio, del 26 marzo 1990[^25], che stabilisce le condizioni di preparazione, d’immissione sul mercato e di utilizzazione di mangimi medicati nella Comunità.
+- 3. *D**isposizioni particolari per il sangue e gli emoderivati labili*: linee direttrici di Buone prassi secondo l’appendice alla Raccomandazione R (95) 15 del Consiglio d’Europa del 12 ottobre 1995[^26] su preparazione, uso e garanzia di qualità degli emocomponenti.
 
 Allegato 2
 
@@ -878,7 +878,7 @@ Allegato 2
 
 # Norme della Buona prassi di fabbricazione di medicamenti in piccole quantità
 
-Quali norme della Buona prassi di fabbricazione di medicamenti in piccole quantità sono applicabili le disposizioni dei capitoli 20.1. e 20.2. della Pharmacopoea Helvetica[^25] (Ph. Helv.).
+Quali norme della Buona prassi di fabbricazione di medicamenti in piccole quantità sono applicabili le disposizioni dei capitoli 20.1. e 20.2. della Pharmacopoea Helvetica[^27] (Ph. Helv.).
 
 Allegato 3
 
@@ -959,13 +959,13 @@ Allegato 4
 
 Quali principi della buona prassi di distribuzione (Good Distribution Practice; GDP) sono applicabili le seguenti disposizioni:
 
-- a. linee guida della Commissione europea del 5 novembre 2013[^26] sulle buone pratiche di distribuzione dei medicinali per uso umano;
-- b. regolamento di esecuzione (UE) 2021/1248[^27];
+- a. linee guida della Commissione europea del 5 novembre 2013[^28] sulle buone pratiche di distribuzione dei medicinali per uso umano;
+- b. regolamento di esecuzione (UE) 2021/1248[^29];
 - c.
   disposizioni particolari per le sostanze attive farmaceutiche*:*
-  - 1. linee guida della Commissione europea del 19 marzo 2015<sup>[^28]</sup> relative alle buone prassi di distribuzione di sostanze attive per la fabbricazione di medicinali per uso umano,
-  - 2. regolamento di esecuzione (UE) 2021/1280<sup>[^29]</sup>;
-- d. disposizioni particolari per i mangimi medicati: per analogia il regolamento (UE) 2019/4[^30].
+  - 1. linee guida della Commissione europea del 19 marzo 2015<sup>[^30]</sup> relative alle buone prassi di distribuzione di sostanze attive per la fabbricazione di medicinali per uso umano,
+  - 2. regolamento di esecuzione (UE) 2021/1280<sup>[^31]</sup>;
+- d. disposizioni particolari per i mangimi medicati: per analogia il regolamento (UE) 2019/4[^32].
 
 Allegato 5
 
@@ -975,7 +975,7 @@ Allegato 5
 
 ## 1 Valutazione dell’idoneità a donare il sangue
 
-Raccomandazione R (95) 15 del Consiglio d’Europa del 12 ottobre 1995[^31] su preparazione, uso e garanzia di qualità degli emocomponenti, incluse le appendici.
+Raccomandazione R (95) 15 del Consiglio d’Europa del 12 ottobre 1995[^33] su preparazione, uso e garanzia di qualità degli emocomponenti, incluse le appendici.
 
 ## 2 Requisiti del procedimento relativo ai test
 
@@ -1054,13 +1054,13 @@ Allegato 8
 
 I
 
-L’ordinanza del 17 ottobre 2001[^32] sull’autorizzazione dei medicamenti è abrogata.
+L’ordinanza del 17 ottobre 2001[^34] sull’autorizzazione dei medicamenti è abrogata.
 
 II
 
 Le seguenti ordinanze sono modificate come segue:
 
-...[^33]
+...[^35]
 
 [^1]: RS 812.21
 [^2]: RS 810.211
@@ -1080,18 +1080,20 @@ Le seguenti ordinanze sono modificate come segue:
 [^16]: Nuovo testo giusta il n. III 2 dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
 [^17]: Regolamento (CE) n. 1236/2005 del Consiglio, del 27 giugno 2005, relativo al commercio di determinate merci che potrebbero essere utilizzate per la pena di morte, per la tortura o per altri trattamenti o pene crudeli, inumani o degradanti, versione della GU L 200 del 30.7.2005, pag. 1.
 [^18]: RS 810.305
-[^19]: Versione della GU L 262 del 14.10.2003, pag. 22.
-[^20]: Versione della GU L 228 del 17.8.1991, pag. 70.
-[^21]: Il testo di questa guida può essere ottenuto a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch o consultato all’indirizzo https://ec.europa.eu/health/documents/eudralex/vol-4_en.
-[^22]: RS 0.812.101. Il testo di questi principi e di queste linee direttrici può essere richiesto al Segretariato PIC/S, casella postale 5695, CH-1211 Ginevra 11 o consultato all’indirizzo Internet: www.picscheme.org.
-[^23]: Versione della GU L 92 del 7.4.1990, pag. 42.
-[^24]: La raccomandazione può essere richiesta al Consiglio d’Europa, F-67075 Strasburgo (www.coe.int) o consultata all’indirizzo www.edqm.eu/en/blood-transfusion-guide.
-[^25]: La Pharmacopoea Helvetica è pubblicata da Swissmedic e può essere acquistata presso l’UFCL, Vendita pubblicazioni federali, 3003 Berna, www.pubblicazionifederali.admin.ch, alle condizioni previste dall’O del 19 nov. 2014 sugli emolumenti per le pubblicazioni (RS 172.041.11).
-[^26]: Comunicazione della Commissione europea, GU C 343 del 23.11.2013, pag. 1.
-[^27]: Regolamento di esecuzione (UE) 2021/1248 della Commissione del 29 luglio 2021 riguardante le misure in materia di buona pratica di distribuzione per i medicinali veterinari conformemente al regolamento (UE) 2019/6 del Parlamento europeo e del Consiglio, versione della GU L 272 del 30.7.2021, pag. 46.
-[^28]: Comunicazione della Commissione europea, GU C 95 del 21.3.2015, pag. 1.
-[^29]: Regolamento di esecuzione (UE) 2021/1280 della Commissione del 2 agosto 2021 riguardante le misure in materia di buona pratica di distribuzione per le sostanze attive utilizzate come materiali di partenza per i medicinali veterinari conformemente al regolamento (UE) 2019/6 del Parlamento europeo e del Consiglio, versione della GU L 279 del 3.8.2021, pag. 1.
-[^30]: Regolamento (UE) 2019/4 del Parlamento europeo e del Consiglio, dell’11 dicembre 2018, relativo alla fabbricazione, all’immissione sul mercato e all’utilizzo di mangimi medicati, che modifica il regolamento (CE) n. 183/2005 del Parlamento europeo e del Consiglio e che abroga la direttiva 90/167/CEE del Consiglio, versione della GU L 4 del 7.1.2019, pag. 1.
-[^31]: La raccomandazione può essere richiesta al Consiglio d’Europa, F-67075 Strasburgo (www.coe.int) o consultata all’indirizzo www.edqm.eu/en/blood-transfusion-guide.
-[^32]: [RU 2001 3399; 2004 4037 n. I 2; 2006 2945; 2007 1469 all. 4 n. 40, 1847 all. 3 n. 2, 1961 all. 7 n. 1, 5651 n. II 2; 2010 4031; 2015 1497 art. 27 n. 2, 1901 n. II; 2016 1171 n. I 3; 2017 2785, 5935 all. n. 2; 2018 3577 all. 6 n. II 3]
-[^33]: Le mod. possono essere consultate alla RU 2018 5029.
+[^19]: Nuovo testo giusta l’all. 2 n. II 98 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^20]: Nuovo testo giusta l’all. 2 n. II 98 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^21]: Versione della GU L 262 del 14.10.2003, pag. 22.
+[^22]: Versione della GU L 228 del 17.8.1991, pag. 70.
+[^23]: Il testo di questa guida può essere ottenuto a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch o consultato all’indirizzo https://ec.europa.eu/health/documents/eudralex/vol-4_en.
+[^24]: RS 0.812.101. Il testo di questi principi e di queste linee direttrici può essere richiesto al Segretariato PIC/S, casella postale 5695, CH-1211 Ginevra 11 o consultato all’indirizzo Internet: www.picscheme.org.
+[^25]: Versione della GU L 92 del 7.4.1990, pag. 42.
+[^26]: La raccomandazione può essere richiesta al Consiglio d’Europa, F-67075 Strasburgo (www.coe.int) o consultata all’indirizzo www.edqm.eu/en/blood-guide.
+[^27]: La Pharmacopoea Helvetica è pubblicata da Swissmedic e può essere acquistata presso l’UFCL, Vendita pubblicazioni federali, 3003 Berna, www.pubblicazionifederali.admin.ch, alle condizioni previste dall’O del 19 nov. 2014 sugli emolumenti per le pubblicazioni (RS 172.041.11).
+[^28]: Comunicazione della Commissione europea, GU C 343 del 23.11.2013, pag. 1.
+[^29]: Regolamento di esecuzione (UE) 2021/1248 della Commissione del 29 luglio 2021 riguardante le misure in materia di buona pratica di distribuzione per i medicinali veterinari conformemente al regolamento (UE) 2019/6 del Parlamento europeo e del Consiglio, versione della GU L 272 del 30.7.2021, pag. 46.
+[^30]: Comunicazione della Commissione europea, GU C 95 del 21.3.2015, pag. 1.
+[^31]: Regolamento di esecuzione (UE) 2021/1280 della Commissione del 2 agosto 2021 riguardante le misure in materia di buona pratica di distribuzione per le sostanze attive utilizzate come materiali di partenza per i medicinali veterinari conformemente al regolamento (UE) 2019/6 del Parlamento europeo e del Consiglio, versione della GU L 279 del 3.8.2021, pag. 1.
+[^32]: Regolamento (UE) 2019/4 del Parlamento europeo e del Consiglio, dell’11 dicembre 2018, relativo alla fabbricazione, all’immissione sul mercato e all’utilizzo di mangimi medicati, che modifica il regolamento (CE) n. 183/2005 del Parlamento europeo e del Consiglio e che abroga la direttiva 90/167/CEE del Consiglio, versione della GU L 4 del 7.1.2019, pag. 1.
+[^33]: La raccomandazione può essere richiesta al Consiglio d’Europa, F-67075 Strasburgo (www.coe.int) o consultata all’indirizzo www.edqm.eu/en/blood-guide
+[^34]: [RU 2001 3399; 2004 4037 n. I 2; 2006 2945; 2007 1469 all. 4 n. 40, 1847 all. 3 n. 2, 1961 all. 7 n. 1, 5651 n. II 2; 2010 4031; 2015 1497 art. 27 n. 2, 1901 n. II; 2016 1171 n. I 3; 2017 2785, 5935 all. n. 2; 2018 3577 all. 6 n. II 3]
+[^35]: Le mod. possono essere consultate alla RU 2018 5029..
