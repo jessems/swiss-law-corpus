@@ -4,8 +4,8 @@ sr: "235.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/747"
 title: "Ordonnance du 25 septembre 2020 sur le système d'information Plato (Ordonnance Plato)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/747/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-747-20220101-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/747/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2020-747-20230901-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordonnance<br>sur le système d’information Plato
 
 (Ordonnance Plato)
 
-du 25 septembre 2020 (Etat le 1<sup>er</sup> janvier 2022)
+du 25 septembre 2020 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 29 de la loi fédérale du 18 décembre 2020 sur le traitement des données personnelles par le Département fédéral des affaires étrangères[^1],[^2]<br>vu l’art. 57*h*, al. 3, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^3],
+vu l’art. 29 de la loi fédérale du 18 décembre 2020 sur le traitement des données personnelles par le Département fédéral des affaires étrangères[^1],<br>vu l’art. 57*h*<sup>ter</sup> de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)[^2],[^3]
 
 arrête:
 
@@ -118,7 +118,7 @@ La DSH et le Domaine AH/CSA édictent un règlement relatif au traitement des do
 
 <sup>1</sup> Les accès à Plato et les modifications qui y sont effectuées sont journalisés en permanence.
 
-<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an.
+<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an, séparément du système dans lequel les données personnelles sont traitées.[^6]
 
 # Section 5 Entrée en vigueur
 
@@ -154,7 +154,7 @@ Annexe
 - 18. Langue de correspondance
 - 19. Compétences linguistiques
 - 20. Diplômes et certificats de langues
-- 21. Numéro AVS au sens de l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^6]
+- 21. Numéro AVS au sens de l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^7]
 - 22. Numéro personnel
 - 23. Indications relatives aux documents officiels (date et lieu de dépôt)
 - 24. Profession et formation
@@ -261,8 +261,9 @@ Annexe
 - 28. Indemnités et allocations
 
 [^1]: RS 235.2
-[^2]: Le renvoi a été adapté au 1er déc. 2021 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^3]: RS 172.010
+[^2]: RS 172.010
+[^3]: Nouvelle teneur selon l’annexe 2 ch. II 34 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^4]: RS 193.9
 [^5]: RS 172.211.31
-[^6]: RS 831.10
+[^6]: Nouvelle teneur selon l’annexe 2 ch. II 34 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^7]: RS 831.10

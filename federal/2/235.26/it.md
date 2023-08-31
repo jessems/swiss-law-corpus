@@ -4,8 +4,8 @@ sr: "235.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/747"
 title: "Ordinanza del 25 settembre 2020 concernente il sistema d'informazione Plato (Ordinanza Plato)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/747/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2020-747-20220101-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/747/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2020-747-20230901-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordinanza<br>concernente il sistema d’informazione Plato
 
 (Ordinanza Plato)
 
-del 25 settembre 2020 (Stato 1° gennaio 2022)
+del 25 settembre 2020 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 29 della legge federale del 18 dicembre 2020[^1] sul trattamento dei dati personali da parte del Dipartimento federale degli affari esteri,[^2] <br>visto l’articolo 57*h* capoverso 3 della legge federale del 21 marzo 1997[^3] sull’organizzazione del Governo e dell’Amministrazione,
+visto l’articolo 29 della legge federale del 18 dicembre 2000[^1] sul trattamento dei dati personali da parte del Dipartimento federale degli affari esteri; <br>visto l’articolo 57*h*<sup>ter</sup> della legge del 21 marzo 1997[^2] sull’organizzazione del Governo e dell’Amministrazione (LOGA),[^3]
 
 ordina:
 
@@ -118,7 +118,7 @@ La DSU e il Settore AU/CSA emanano un regolamento sul trattamento dei dati. Esso
 
 <sup>1</sup> Gli accessi a Plato e il trattamento dei dati sono costantemente verbalizzati.
 
-<sup>2</sup> I verbali sono conservati per un anno.
+<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^6]
 
 # Sezione 5: Entrata in vigore
 
@@ -154,7 +154,7 @@ Allegato
 - 18. Lingua di corrispondenza
 - 19. Conoscenze linguistiche
 - 20. Diplomi e certificati linguistici
-- 21. Numero AVS ai sensi dell’articolo 50*c* della legge federale del 20 dicembre 1946[^6] su l’assicurazione per la vecchiaia e per i superstiti
+- 21. Numero AVS ai sensi dell’articolo 50*c* della legge federale del 20 dicembre 1946[^7] su l’assicurazione per la vecchiaia e per i superstiti
 - 22. Numero personale
 - 23. Indicazioni su documenti (data e luogo del deposito)
 - 24. Professione e formazione
@@ -261,8 +261,9 @@ Allegato
 - 28. Risarcimenti e indennità
 
 [^1]: RS 235.2
-[^2]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° dic. 2021.
-[^3]: RS 172.010
+[^2]: RS 172.010
+[^3]: Nuovo testo giusta l’all. 2 cifra II n. 34 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^4]: RS 193.9
 [^5]: RS 172.211.31
-[^6]: RS 831.10
+[^6]: Nuovo testo giusta l’all. 2 cifra II n. 34 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^7]: RS 831.10
