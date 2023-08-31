@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "411.001"
 title: "Verordnung betreffend das Gesetz über die Primarschule"
 lang: "de"
-version: "2021-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/411.001/versions/2931/show_as_json"
+version: "2023-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/411.001/versions/3337/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19621"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>betreffend das Gesetz über die Primarschule
 
 (VGPS)
 
-vom 11.02.2015 (Stand 01.08.2021)
+vom 11.02.2015 (Stand 01.09.2023)
 
 Der Staatsrat des Kantons Wallis
 
@@ -141,9 +141,15 @@ verordnet:[^1]
 
 <sup>3</sup> Die Klassenlehrperson trägt die volle Verantwortung für die Gesamtheit der Schüler ihrer Klasse auch bei Interventionen wie Stützunterricht, pädagogische Schülerhilfe, Praktika von Studierenden (PH) oder andere Hilfsformen, gemäss dem vom Departement definierten pädagogischen und organisatorischen Rahmen.
 
-<sup>4</sup> Für sämtliche Aufgaben, die das ordentliche Pflichtenheft einer Lehrperson übersteigen, erhält die Klassenlehrperson jährlich einen Betrag von 1'440 Franken, der einer halben Unterrichtslektion entspricht (Fr. 5'910.65 / 32 x 0.5 x 130% = Fr. 120.05 pro Monat / Fr. 120.05 X 12 = Fr. 1'440.60 pro Jahr).
+<sup>4</sup> Die Klassenlehrperson erhält eine Entschädigung, die dem jährlichen Betrag einer Unterrichtslektion entspricht, der auf Basis von 12 Monaten mit einem Satz von 130 Prozent berechnet wird (Durchschnitt der Erfahrungsanteile). \*
 
-<sup>5</sup> Der Stellvertreter der Klassenlehrperson kann die erwähnte Vergütung ab der 20. Woche erhalten, d. h. 1/38 für jede zusätzliche Woche. \*
+<sup>5</sup> Wenn die Klassenlehrperson während weniger als 5 aufeinanderfolgenden effektiven Wochen abwesend ist, wird die in Absatz 4 dieses Artikels vorgesehene Entschädigung nicht gekürzt. Wenn die Klassenlehrperson während 5 aufeinanderfolgenden effektiven Wochen oder länger vollständig abwesend ist, wird die Entschädigung im Verhältnis zur Dauer ihrer Abwesenheit gekürzt. Wenn die Klassenlehrperson während dieser Zeit nur teilweise abwesend ist, kann die Entschädigung für die Klassenlehrperson trotzdem im Verhältnis zur Dauer ihrer Abwesenheit gekürzt werden, je nach Entscheid der Schuldirektion. \*
+
+<sup>6</sup> Der Stellvertreter der Klassenlehrperson hat Anspruch auf die erwähnte Entschädigung, wenn er während 5 aufeinanderfolgenden effektiven Wochen oder länger gemäss Schul- und Ferienplan unterrichtet und die Aufgabe der Klassenlehrperson tatsächlich übernommen hat. Die Schuldirektion muss validieren, dass der Stellvertreter diese Aufgabe wahrgenommen hat, und die Dauer davon angeben. Die Entschädigung für den Stellvertreter wird nach der von der Schuldirektion vorgenommenen Validierung berechnet. Für Stellvertretungen von Klassenlehrpersonen während weniger als 5 aufeinanderfolgenden effektiven Wochen wird keine Entschädigung gezahlt. Die Teilentschädigung für den Stellvertreter und diejenige für die Klassenlehrperson dürfen zusammen eine volle Jahresentschädigung nicht übersteigen. \*
+
+<sup>7</sup> Die Schuldirektionen müssen monatlich die Validierungen, beziehungsweise die Auskünfte, erteilen, zu denen sie gemäss diesem Artikel verpflichtet sind, und dies innerhalb der gleichen Frist wie die Validierung der Abrechnungen für Stellvertretungen. \*
+
+<sup>8</sup> Die Entschädigung wird nach Ende des Schuljahres überwiesen. \*
 
 ###### Art. 15 Lehrpersonen, die sich eine Stelle teilen und andere Fachpersonen
 
@@ -319,6 +325,11 @@ CSW BO/Abl. 8/2015
 | 04.03.2020 | 01.08.2020 | Art. 27a | eingefügt | RO/AGS 2020-025 |
 | 04.03.2020 | 01.08.2020 | Art. 27b | eingefügt | RO/AGS 2020-025 |
 | 05.07.2021 | 01.08.2021 | Art. 31 Abs. 1 | geändert | RO/AGS 2021-100 |
+| 03.07.2024 | 01.09.2023 | Art. 14 Abs. 4 | geändert | RO/AGS 2024-080 |
+| 03.07.2024 | 01.09.2023 | Art. 14 Abs. 5 | geändert | RO/AGS 2024-080 |
+| 03.07.2024 | 01.09.2023 | Art. 14 Abs. 6 | eingefügt | RO/AGS 2024-080 |
+| 03.07.2024 | 01.09.2023 | Art. 14 Abs. 7 | eingefügt | RO/AGS 2024-080 |
+| 03.07.2024 | 01.09.2023 | Art. 14 Abs. 8 | eingefügt | RO/AGS 2024-080 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -337,7 +348,12 @@ CSW BO/Abl. 8/2015
 | Art. 12 Abs. 1, a) | 04.03.2020 | 01.08.2020 | geändert | RO/AGS 2020-025 |
 | Art. 12 Abs. 2 | 04.03.2020 | 01.08.2020 | geändert | RO/AGS 2020-025 |
 | Art. 14 Abs. 2 | 04.03.2020 | 01.08.2020 | geändert | RO/AGS 2020-025 |
+| Art. 14 Abs. 4 | 03.07.2024 | 01.09.2023 | geändert | RO/AGS 2024-080 |
 | Art. 14 Abs. 5 | 04.03.2020 | 01.08.2020 | eingefügt | RO/AGS 2020-025 |
+| Art. 14 Abs. 5 | 03.07.2024 | 01.09.2023 | geändert | RO/AGS 2024-080 |
+| Art. 14 Abs. 6 | 03.07.2024 | 01.09.2023 | eingefügt | RO/AGS 2024-080 |
+| Art. 14 Abs. 7 | 03.07.2024 | 01.09.2023 | eingefügt | RO/AGS 2024-080 |
+| Art. 14 Abs. 8 | 03.07.2024 | 01.09.2023 | eingefügt | RO/AGS 2024-080 |
 | Art. 15 Abs. 1 | 04.03.2020 | 01.08.2020 | geändert | RO/AGS 2020-025 |
 | Art. 20 Abs. 1 | 04.03.2020 | 01.08.2020 | geändert | RO/AGS 2020-025 |
 | Art. 21 Abs. 1 | 04.03.2020 | 01.08.2020 | geändert | RO/AGS 2020-025 |
