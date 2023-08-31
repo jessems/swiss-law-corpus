@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/460"
 title: "Verordnung vom 27. Mai 2020 über den Vollzug der Lebensmittelgesetzgebung (LMVV)"
 short: "LMVV"
 lang: "de"
-version: "2023-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20230801/de/xml/fedlex-data-admin-ch-eli-cc-2020-460-20230801-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2020-460-20230901-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Vollzug der Lebensmittelgesetzgebung
 
 (LMVV)
 
-vom 27. Mai 2020 (Stand am 1. August 2023)
+vom 27. Mai 2020 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -1208,7 +1208,7 @@ Die kantonalen Vollzugsbehörden bearbeiten Personendaten, die:
 
 <sup>3</sup> Das EDI kann vorsehen, dass die Datenbearbeitung in einem vom BLV vorgegebenen Informationssystem stattfindet und die Datenübermittlung ausschliesslich über vom BLV verwaltete Schnittstellen erfolgt.
 
-<sup>4</sup> Die Behörden und Dritten tauschen nur diejenigen Personendaten aus, die für die Empfängerin oder den Empfänger erforderlich sind. Enthält ein Dokument mehrere Personendaten, so werden diejenigen Daten, die für die Empfängerin oder den Empfänger nicht erforderlich sind, gelöscht oder unlesbar gemacht.[^44].
+<sup>4</sup> Die Behörden und Dritten tauschen nur diejenigen Personendaten aus, die für die Empfängerin oder den Empfänger erforderlich sind. Enthält ein Dokument mehrere Personendaten, so werden diejenigen Daten, die für die Empfängerin oder den Empfänger nicht erforderlich sind, gelöscht oder unlesbar gemacht.[^44]
 
 ###### Art. 99 Datenaustausch zwischen den Kantonen
 
