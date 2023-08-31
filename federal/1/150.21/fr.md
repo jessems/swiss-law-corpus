@@ -4,20 +4,20 @@ sr: "150.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/733"
 title: "Ordonnance du 2 novembre 2016 concernant la loi fédérale relative à la convention internationale pour la protection de toutes les personnes contre les disparitions forcées"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/733/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-733-20170101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/733/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2016-733-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
 150.21
 
-Ordonnance<br>concernant la loi fédérale relative à la convention internationale pour la protection de toutes les personnes contre les disparitions forcées
+Ordonnance<br>concernant la loi fédérale relative à la Convention internationale pour la protection de toutes les personnes contre les disparitions forcées
 
-du 2 novembre 2016 (Etat le 1<sup>er</sup> janvier 2017)
+du 2 novembre 2016 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
-vu les art. 4, al. 3, et 9, al. 3, de la loi fédérale du 18 décembre 2015 relative à la convention internationale pour la protection de toutes les personnes contre les disparitions forcées (loi),[^1]
+vu les art. 4, al. 3, et 9, al. 3, de la loi fédérale du 18 décembre 2015 relative à la Convention internationale pour la protection de toutes les personnes contre les disparitions forcées (loi),[^1]
 
 arrête:
 
@@ -63,7 +63,7 @@ La demande d’information doit contenir les renseignements suivants:
 
 ###### Art. 6 Consentement de la personne recherchée
 
-<sup>1</sup> Le consentement de la personne recherchée, requis conformément à l’art. 7, al. 2, de la loi, doit être délivré par écrit ou sous toute autre forme permettant d’en établir la preuve.
+Le consentement de la personne recherchée, requis conformément à l’art. 7, al. 2, de la loi, doit être délivré par écrit ou sous toute autre forme permettant d’en établir la preuve.
 
 # Section 2 Traitement des données par le service fédéral de coordination
 
@@ -99,7 +99,7 @@ Les collaborateurs de l’Office fédéral de la police chargés de gérer le se
 
 <sup>1</sup> Les données contenues dans le système de gestion des affaires et des dossiers sont détruites 20 ans après la première saisie.
 
-<sup>2</sup> L’archivage des données est régi par l’art. 21 de la loi fédérale du 19 juin 1992 sur la protection des données[^3] et par les dispositions de la loi fédérale du 26 juin 1998 sur l’archivage[^4].
+<sup>2</sup> L’archivage des données est régi par l’art. 38 de la loi fédérale du 25 septembre 2020 sur la protection des données[^3] et par les dispositions de la loi fédérale du 26 juin 1998 sur l’archivage[^4].[^5]
 
 # Section 3 Disposition finale
 
@@ -111,3 +111,4 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2017.
 [^2]: RS 312.0
 [^3]: RS 235.1
 [^4]: RS 152.1
+[^5]: Nouvelle teneur selon l’annexe 2 ch. II 11 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
