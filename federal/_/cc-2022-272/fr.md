@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/272"
 title: "Ordonnance du 27 avril 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire (O-SICAL)"
 short: "O-SICAL"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/272/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-272-20230101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/272/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2022-272-20230901-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>concernant les systèmes d’information de l’OSAV liés à la 
 
 (O-SICAL)
 
-du 27 avril 2022 (État le 1<sup>er</sup> janvier 2023)
+du 27 avril 2022 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -318,14 +318,14 @@ Pour évaluer et analyser les données de son domaine de compétence, l’OSAV e
 
 Les droits des personnes dont les données sont traitées dans ASAN, ARES ou Fleko, notamment le droit d’être informées sur leurs données, le droit de rectification, de destruction ou d’acquisition des données sont régis par:
 
-- a. la loi fédérale du 19 juin 1992 sur la protection des données[^24] si les personnes font valoir leurs droits auprès de l’OSAV;
+- a.[^24] la loi fédérale du 25 septembre 2020 sur la protection des données[^25] si les personnes font valoir leurs droits auprès de l’OSAV;
 - b. le droit sur la protection des données du canton concerné si les personnes font valoir leurs droits auprès d’une autorité d’exécution cantonale.
 
 ###### Art. 26 Conservation et archivage des données
 
 <sup>1</sup> Les données d’ASAN, d’ARES et de Fleko peuvent être conservées 30 ans au plus dans les systèmes d’information.
 
-<sup>2</sup> L’archivage est régi par les dispositions de la loi fédérale du 26 juin 1998 sur l’archivage[^25]. L’OSAV informe les cantons des archivages prévus et leur apporte au besoin son soutien pour exporter hors des systèmes d’information les données qu’ils ont saisies.
+<sup>2</sup> L’archivage est régi par les dispositions de la loi fédérale du 26 juin 1998 sur l’archivage[^26]. L’OSAV informe les cantons des archivages prévus et leur apporte au besoin son soutien pour exporter hors des systèmes d’information les données qu’ils ont saisies.
 
 <sup>3</sup> Les données anonymisées peuvent être conservées dans les systèmes d’information au-delà du délai prévu à l’al. 1.
 
@@ -347,7 +347,7 @@ L’abrogation et la modification d’autres actes sont réglées dans l’annex
 
 ###### Art. 29 Dispositions transitoires relatives à la modification du 27 avril 2022
 
-Le financement des systèmes d’information est régi jusqu’au 31 décembre 2022 par l’art. 29*a* de l’ordonnance du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public[^26] dans la version en vigueur jusqu’à présent.
+Le financement des systèmes d’information est régi jusqu’au 31 décembre 2022 par l’art. 29*a* de l’ordonnance du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public[^27] dans la version en vigueur jusqu’à présent.
 
 ###### Art. 30 Entrée en vigueur
 
@@ -397,7 +397,7 @@ Annexe 1
 - 2.2.3 Sécurité des denrées alimentaires
 - 2.2.4 Médicaments vétérinaires
 - **2.3** **Contrôles**
-- 2.3.1 Contrôles dont les données doivent être saisies ou téléchargées dans le système d’information pour les données de contrôle visé aux art. 6 à 9 OSIAgr[^27]
+- 2.3.1 Contrôles dont les données doivent être saisies ou téléchargées dans le système d’information pour les données de contrôle visé aux art. 6 à 9 OSIAgr[^28]
 - [tab] 2.3.2 Autres contrôles
 - **2.4** **Décisions, mesures et procédures**
 
@@ -478,7 +478,7 @@ Annexe 3
 ## 1 Données de référence
 
 - 1.1 Identification, nom et adresse des abattoirs
-- 1.2 Notifications issues de la Banque de données sur le trafic des animaux en cas d’abattage d’animaux conformément à l’annexe 1, ch. 1, let. e, ch. 2, let. e, ch. 3, let. c, et ch. 4, let. j, OId-BDTA[^28]
+- 1.2 Notifications issues de la Banque de données sur le trafic des animaux en cas d’abattage d’animaux conformément à l’annexe 1, ch. 1, let. e, ch. 2, let. e, ch. 3, let. c, et ch. 4, let. j, OId-BDTA[^29]
 - 1.3 Identification et nom de la personne compétente pour le contrôle des viandes
 
 ## 2 Données d’exécution
@@ -510,13 +510,13 @@ Annexe 4
 
 I
 
-L’ordonnance du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public[^29] est abrogée.
+L’ordonnance du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public[^30] est abrogée.
 
 II
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-...[^30]
+...[^31]
 
 [^1]: RS 916.40
 [^2]: RS 817.0
@@ -541,10 +541,11 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^21]: RS 455.61
 [^22]: Règlement (UE) 2017/625 du Parlement européen et du Conseil du 15 mars 2017 concernant les contrôles officiels et les autres activités officielles servant à assurer le respect de la législation alimentaire et de la législation relative aux aliments pour animaux ainsi que des règles relatives à la santé et au bien-être des animaux, à la santé des végétaux et aux produits phytopharmaceutiques, modifiant les règlements du Parlement européen et du Conseil (CE) no 999/2001, (CE) no 396/2005, (CE) no 1069/2009, (CE) no 1107/2009, (UE) no 1151/2012, (UE) no 652/2014, (UE) 2016/429 et (UE) 2016/2031, les règlements du Conseil (CE) no 1/2005 et (CE) no 1099/2009 ainsi que les directives du Conseil 98/58/CE, 1999/74/CE, 2007/43/CE, 2008/119/CE et 2008/120/CE, et abrogeant les règlements du Parlement européen et du Conseil (CE) no 854/2004 et (CE) no 882/2004, les directives du Conseil 89/608/CEE, 89/662/CEE, 90/425/CEE, 91/496/CEE, 96/23/CE, 96/93/CE et 97/78/CE ainsi que la décision 92/438/CEE du Conseil (règlement sur les contrôles officiels), JO L 95 du 7.4.2017, p. 1; modifié en dernier lieu par le règlement délégué (UE) 2019/2127, JO L 321 du 12.12.2019, p. 111.
 [^23]: RS 916.443.10
-[^24]: RS 235.1
-[^25]: RS 152.1
-[^26]: RO 2014 1691; 2018 4543
-[^27]: RS 919.117.71
-[^28]: RS 916.404.1
-[^29]: [RO 2014 1691; 2015 4269; 2018 4353 art. 20 ch. 3,4543; 2021 132 annexe ch. 34, 751 annexe 3 ch. II 11]
-[^30]: Les mod. peuvent être consultées au RO 2022 272.
+[^24]: Nouvelle teneur selon l’annexe 2 ch. II 129 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^25]: RS 235.1
+[^26]: RS 152.1
+[^27]: RO 2014 1691; 2018 4543
+[^28]: RS 919.117.71
+[^29]: RS 916.404.1
+[^30]: [RO 2014 1691; 2015 4269; 2018 4353 art. 20 ch. 3,4543; 2021 132 annexe ch. 34, 751 annexe 3 ch. II 11]
+[^31]: Les mod. peuvent être consultées au RO 2022 272.
