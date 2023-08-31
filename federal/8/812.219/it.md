@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/291"
 title: "Ordinanza del 4 maggio 2022 relativa ai dispositivi medico-diagnostici in vitro (ODIV)"
 short: "ODIV"
 lang: "it"
-version: "2022-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/291/20220526/it/xml/fedlex-data-admin-ch-eli-cc-2022-291-20220526-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/291/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2022-291-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>relativa ai dispositivi medico-diagnostici in vitro
 
 (ODIV)
 
-del 4 maggio 2022 (Stato 26 maggio 2022)
+del 4 maggio 2022 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero
 
@@ -1041,7 +1041,7 @@ Le espressioni qui appresso dell’UE-IVDR[^76] hanno nella presente ordinanza g
 
 | EU | Schweiz |
 |---|---|
-| *a. Deutsche Ausdrücke* |  |
+| a. Deutsche Ausdrücke |  |
 | Union | Schweiz |
 | Mitgliedstaat | Schweiz |
 | Drittstaat / Drittland | anderer Staat |
@@ -1055,7 +1055,7 @@ Le espressioni qui appresso dell’UE-IVDR[^76] hanno nella presente ordinanza g
 | Behörde | Nach schweizerischem Recht zuständige Behörde |
 | Angehörige der Gesundheitsberufe | Gesundheitsfachpersonen |
 | Aussetzung | Suspendierung |
-| *b. Espressioni in francese* |  |
+| b. Espressioni in francese |  |
 | Union | Suisse |
 | État membre | Suisse |
 | État tiers / pays tiers | autre État |
@@ -1118,7 +1118,7 @@ Se nella presente ordinanza si rimanda a disposizioni dell’UE-IVDR che, a loro
 | 4. Direttiva 2014/30/UE del Parlamento europeo e del Consiglio, del 26 febbraio 2014, concernente l’armonizzazione delle legislazioni degli Stati membri relative alla compatibilità elettromagnetica (rifusione), GU L 96 del 29.3.2014, pag. 79 | Ordinanza del 25 novembre 2015[^79] sulla compatibilità elettromagnetica |
 | 5. Direttiva 2006/42/CE del Parlamento europeo e del Consiglio, del 17 maggio 2006, relativa alle macchine e che modifica la direttiva 95/16/CE (rifusione), GU L 157 del 9.6.2006, pag. 24 | Ordinanza del 2 aprile 2008[^80] sulle macchine |
 | 6. Regolamento (UE) n. 1025/2012 del Parlamento europeo e del Consiglio, del 25 ottobre 2012, sulla normazione europea, che modifica le direttive 89/686/CEE e 93/15/CEE del Consiglio nonché le direttive 94/9/CE, 94/25/CE, 95/16/CE, 97/23/CE, 98/34/CE, 2004/22/CE, 2007/23/CE, 2009/23/CE e 2009/105/CE del Parlamento europeo e del Consiglio e che abroga la decisione 87/95/CEE del Consiglio e la decisione n. 1673/2006/CE del Parlamento europeo e del Consiglio, GU L 316 del 14.11.2012, pag. 12 | Legge del 15 dicembre 2000 sugli agenti terapeutici e legge federale del 6 ottobre 1995[^81] sugli ostacoli tecnici al commercio |
-| 7. Regolamento (CE) n. 45/2001 del Parlamento europeo e del Consiglio, del 18 dicembre 2000, concernente la tutela delle persone fisiche in relazione al trattamento dei dati personali da parte delle istituzioni e degli organismi comunitari, nonché la libera circolazione di tali dati, GU L 8 del 12.1.2001, pag. 1 | Legge federale del 19 giugno 1992[^82] sulla protezione dei dati |
+| 7. Regolamento (CE) n. 45/2001 del Parlamento europeo e del Consiglio, del 18 dicembre 2000, concernente la tutela delle persone fisiche in relazione al trattamento dei dati personali da parte delle istituzioni e degli organismi comunitari, nonché la libera circolazione di tali dati, GU L 8 del 12.1.2001, pag. 1 | Legge federale del 25 settembre 2020[^82] sulla protezione dei dati |
 | 8. Regolamento (CE) n. 765/2008 del Parlamento europeo e del Consiglio, del 9 luglio 2008, che pone norme in materia di accreditamento e vigilanza del mercato per quanto riguarda la commercializzazione dei prodotti e che abroga il regolamento (CEE) n. 339/93, GU L 218 del 13.8.2008, pag. 30 | Legge federale del 6 ottobre 1995 sugli ostacoli tecnici al commercio e legge federale del 12 giugno 2009[^83] sulla sicurezza dei prodotti |
 | 9. Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1 | Legge del 15 dicembre 2000[^84] sui prodotti chimici |
 | 10. Direttiva 80/181/CEE del Consiglio, del 20 dicembre 1979, per il ravvicinamento delle legislazioni degli Stati Membri relative alle unità di misura che abroga la direttiva 71/354/CEE, GU L 39 del 15.2.1980, pag. 40 | Legge federale del 17 giugno 2011[^85] sulla metrologia |
