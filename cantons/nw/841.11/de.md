@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "841.11"
 title: "Vollzugsverordnung zum kantonalen Jagdgesetz"
 lang: "de"
-version: "2022-04-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/841.11/versions/998/show_as_json"
+version: "2023-09-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/841.11/versions/1151/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12141"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>zum kantonalen Jagdgesetz
 
 (Kantonale Jagdverordnung, kJSV)
 
-vom 02.06.2008 (Stand 01.04.2022)
+vom 02.06.2008 (Stand 01.09.2023)
 
 Der Regierungsrat von Nidwalden,
 
@@ -49,7 +49,7 @@ beschliesst:
 
 ###### § 2 Wildschadenbericht
 
-<sup>1</sup> Das Amt für Wald und Energie erstellt jährlich über die Wildschadensituation im Wald bis zum 30. April einen schriftlichen Bericht zu Handen des Amtes.
+<sup>1</sup> Das Amt für Wald und Naturgefahren erstellt jährlich über die Wildschadensituation im Wald bis zum 30. April einen schriftlichen Bericht zu Handen des Amtes. \*
 
 ###### § 3 Jagdbetriebsvorschriften
 
@@ -564,7 +564,7 @@ Die übrige Zeit gilt als Sperrzeit.
 
 ###### § 52 Jagdkommission 1. Zusammensetzung
 
-<sup>1</sup> Die Vorsteherin oder der Vorsteher der Direktion gehört der Jagdkommission von Amtes wegen als Präsidentin oder Präsident an. Das Amt für Wald und Energie, die Landwirtschaft, der Patentjägerverein Nidwalden und die Fachstelle für Natur- und Landschaftsschutz haben je einen Sitz. Die Wahl der übrigen Mitglieder erfolgt unter angemessener Berücksichtigung der betroffenen Interessen.
+<sup>1</sup> Die Vorsteherin oder der Vorsteher der Direktion gehört der Jagdkommission von Amtes wegen als Präsidentin oder Präsident an. Das Amt für Wald und Naturgefahren, die Landwirtschaft, der Patentjägerverein Nidwalden und die Fachstelle für Natur- und Landschaftsschutz haben je einen Sitz. Die Wahl der übrigen Mitglieder erfolgt unter angemessener Berücksichtigung der betroffenen Interessen. \*
 
 ###### § 53 2. Aufgaben
 
@@ -764,12 +764,15 @@ A 2008, 1141
 | 08.02.2022 | 01.04.2022 | § 7 Abs. 3, 1. | aufgehoben | 2022-007 |
 | 08.02.2022 | 01.04.2022 | § 7 Abs. 3, 2. | aufgehoben | 2022-007 |
 | 08.02.2022 | 01.04.2022 | § 7 Abs. 4 | aufgehoben | 2022-007 |
+| 16.05.2023 | 01.09.2023 | § 2 Abs. 1 | geändert | 2023-018 |
+| 16.05.2023 | 01.09.2023 | § 52 Abs. 1 | geändert | 2023-018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.06.2008 | 15.06.2008 | Erstfassung | A 2008, 1141 |
+| § 2 Abs. 1 | 16.05.2023 | 01.09.2023 | geändert | 2023-018 |
 | § 7 Abs. 1 | 08.02.2022 | 01.04.2022 | geändert | 2022-007 |
 | § 7 Abs. 2 | 08.02.2022 | 01.04.2022 | geändert | 2022-007 |
 | § 7 Abs. 3 | 08.02.2022 | 01.04.2022 | geändert | 2022-007 |
@@ -794,6 +797,7 @@ A 2008, 1141
 | § 35 Abs. 8 | 20.08.2013 | 01.09.2013 | geändert | A 2013, 1380 |
 | § 43 Abs. 1, 3. | 22.01.2013 | 01.06.2013 | geändert | A 2013, 207 |
 | § 47a | 20.08.2013 | 01.09.2013 | eingefügt | A 2013, 1380 |
+| § 52 Abs. 1 | 16.05.2023 | 01.09.2023 | geändert | 2023-018 |
 | § 54 Abs. 1 | 20.08.2013 | 01.09.2013 | geändert | A 2013, 1380 |
 | § 54 Abs. 1, 19. | 20.08.2013 | 01.09.2013 | eingefügt | A 2013, 1380 |
 | § A1-1 Abs. 1, Tabelle, "1" | 17.12.2019 | 01.01.2020 | aufgehoben | A 2020, 12 |
