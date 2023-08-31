@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/72"
 title: "Ordonnance du 6 septembre 2006 concernant des mesures en matière de lutte contre le travail au noir (Ordonnance sur le travail au noir, OTN)"
 short: "OTN"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/72/20080101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-72-20080101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/72/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2007-72-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
 822.411
 
-Ordonnance<br>concernant des mesures en matière de lutte contre le travail au noir*
+Ordonnance<br>concernant des mesures en matière de lutte contre le travail au noir[^1]*
 
 (Ordonnance sur le travail au noir, OTN)
 
-du 6 septembre 2006 (Etat le 1<sup>er</sup> janvier 2008)
+du 6 septembre 2006 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
-vu les art. 37*a* et 83, al. 1, 2<sup>e</sup> phrase, de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct (LIFD)[^1],<br>vu les art. 11, al. 4, et 32, al. 1, de la loi fédérale du 14 décembre 1990 sur l’harmonisation des impôts directs des cantons et des communes (LHID)[^2],<br>vu les art. 3, al. 3, 4, al. 2, 7, al. 3, 12, al. 1 et 5, 16, al. 1 à 3, et 17, al. 3, de la loi du 17 juin 2005 sur le travail au noir (LTN)[^3],
+vu les art. 37*a* et 83, al. 1, 2<sup>e</sup> phrase, de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct (LIFD)[^2],<br>vu les art. 11, al. 4, et 32, al. 1, de la loi fédérale du 14 décembre 1990 sur l’harmonisation des impôts directs des cantons et des communes (LHID)[^3],<br>vu les art. 3, al. 3, 4, al. 2, 7, al. 3, 12, al. 1 et 5, 16, al. 1 à 3, et 17, al. 3, de la loi du 17 juin 2005 sur le travail au noir (LTN)[^4],
 
 arrête:
 
@@ -42,9 +42,9 @@ arrête:
 
 <sup>2</sup> Ils veillent à ce que les personnes chargées des contrôles disposent des connaissances et des compétences nécessaires en matière de contrôle du marché du travail.
 
-<sup>3</sup> L’organe de contrôle cantonal coordonne son activité avec celle d’autres institutions de contrôle, celle de la commission tripartite prévue à l’art. 360*b* du code des obligations (CO)[^4] et celle des organes paritaires institués par des conventions collectives de travail.
+<sup>3</sup> L’organe de contrôle cantonal coordonne son activité avec celle d’autres institutions de contrôle, celle de la commission tripartite prévue à l’art. 360*b* du code des obligations (CO)[^5] et celle des organes paritaires institués par des conventions collectives de travail.
 
-<sup>4</sup> Les cantons peuvent prévoir que l’organe de contrôle soit chargé de l’exécution tant de la LTN que de la loi du 8 octobre 1999 sur les travailleurs détachés[^5].
+<sup>4</sup> Les cantons peuvent prévoir que l’organe de contrôle soit chargé de l’exécution tant de la LTN que de la loi du 8 octobre 1999 sur les travailleurs détachés[^6].
 
 <sup>5</sup> Les cantons remettent aux personnes chargées des contrôles une attestation justifiant de leur qualité officielle.
 
@@ -64,19 +64,19 @@ Les documents visés à l’al. 1 comprennent en particulier:
 
 - a. les documents qui attestent des heures de travail effectuées par les travailleurs;
 - b. les documents qui indiquent le type de contrat liant les personnes concernées et la date à laquelle ce contrat prend effet;
-- c. les décomptes individuels de salaire visés à l’art. 323*b* CO[^6] et les justificatifs de versement de salaire.
+- c. les décomptes individuels de salaire visés à l’art. 323*b* CO[^7] et les justificatifs de versement de salaire.
 
 ###### Art. 5 Montant minimal des revenus qui doivent être annoncés (art. 12, al. 1, LTN)
 
-Conformément à l’art. 12, al. 1, LTN, les autorités fiscales des cantons avisent les caisses cantonales de compensation lorsqu’elles constatent que le revenu annuel d’une activité lucrative salariée qui n’a fait l’objet d’aucune déclaration est supérieur au montant fixé à l’art. 34*d*, al. 1, du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^7].
+Conformément à l’art. 12, al. 1, LTN, les autorités fiscales des cantons avisent les caisses cantonales de compensation lorsqu’elles constatent que le revenu annuel d’une activité lucrative salariée qui n’a fait l’objet d’aucune déclaration est supérieur au montant fixé à l’art. 34*d*, al. 1, du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^8].
 
 ###### Art. 6 Liste des employeurs sanctionnés (art. 13, al. 3, LTN)
 
-<sup>1</sup> Le Secrétariat d’Etat à l’économie (SECO) met en ligne une liste des sanctions qui ont été prononcées par les autorités cantonales et qui excluent des employeurs des marchés publics ou prévoient une diminution des aides financières qui leur sont accordées.
+<sup>1</sup> Le Secrétariat d’État à l’économie (SECO) met en ligne une liste des sanctions qui ont été prononcées par les autorités cantonales et qui excluent des employeurs des marchés publics ou prévoient une diminution des aides financières qui leur sont accordées.
 
 <sup>2</sup> Les décisions sont radiées de la liste au terme de la période pour laquelle les sanctions ont été prononcées.
 
-###### Art. 7 Emoluments (art. 16, al. 1, LTN)
+###### Art. 7 Émoluments (art. 16, al. 1, LTN)
 
 <sup>1</sup> Un émolument est perçu auprès des personnes contrôlées qui n’ont pas respecté leurs obligations en matière d’annonce et d’autorisation visées à l’art. 6 LTN.
 
@@ -98,20 +98,26 @@ Le canton remet chaque année au SECO un décompte attestant:
 
 La Confédération fait supporter sa part des frais aux institutions mentionnées ci‑après de la manière suivante:
 
-- a. au fonds de compensation de l’assurance-vieillesse et survivants: le montant des suppléments perçus au cours de l’année civile correspondante en application de l’art. 14<sup>bis</sup> de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^8], sous déduction de la part revenant aux caisses de compensation de l’AVS;
-- b. au fonds de l’assurance-chômage: le montant des suppléments perçus au cours de l’année civile correspondante en application de l’art. 6 de la loi du 25 juin 1982 sur l’assurance-chômage[^9] en relation avec l’art. 14<sup>bis</sup> LAVS;
+- a. au fonds de compensation de l’assurance-vieillesse et survivants: le montant des suppléments perçus au cours de l’année civile correspondante en application de l’art. 14<sup>bis</sup> de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^9], sous déduction de la part revenant aux caisses de compensation de l’AVS;
+- b. au fonds de l’assurance-chômage: le montant des suppléments perçus au cours de l’année civile correspondante en application de l’art. 6 de la loi du 25 juin 1982 sur l’assurance-chômage[^10] en relation avec l’art. 14<sup>bis</sup> LAVS;
 - c. à la Caisse nationale d’assurance en cas d’accidents: un huitième des frais à la charge de la Confédération;
-- d. à la caisse supplétive instituée en vertu de l’art. 72 de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^10]: un huitième des frais à la charge de la Confédération.
+- d. à la caisse supplétive instituée en vertu de l’art. 72 de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^11]: un huitième des frais à la charge de la Confédération.
 
-###### Art. 9 Protection des données (art. 17 LTN)
+###### Art. 9 Protection des données personnelles[^12] (art. 17 LTN)
 
-<sup>1</sup> Les organes de contrôle cantonaux visés à l’art. 17, al. 1, LTN et les autorités cantonales visées à l’art. 17, al. 2, LTN sont habilités à consulter, saisir, modifier et détruire les données mentionnées dans ces dispositions.
+<sup>1</sup> Les organes de contrôle cantonaux visés à l’art. 17, al. 1, LTN et les autorités cantonales visées à l’art. 17, al. 2, LTN sont habilités à consulter, saisir, modifier et détruire les données personnelles mentionnées dans ces dispositions.[^13]
 
 <sup>2</sup> Ils sont responsables de la sécurité des données personnelles qu’ils traitent. Ils prennent chacun dans leur domaine les mesures techniques et organisationnelles nécessaires pour protéger les données personnelles contre tout traitement non autorisé.
 
 <sup>3</sup> Les données personnelles doivent être détruites au plus tard 5 ans après leur collecte ou, lorsqu’une sanction a encore effet contre l’employeur concerné à l’échéance de ces 5 ans, au moment où l’exécution de la sanction est terminée. Les durées de conservation plus longues prévues par d’autres législations sont réservées.
 
 <sup>4</sup> Les tiers auxquels des activités de contrôle ont été déléguées sont soumis aux mêmes dispositions en matière de protection des données que les organes de contrôle cantonaux et les autorités cantonales.
+
+###### Art. 9a[^14] Protection des données des personnes morales (art. 17a LTN)
+
+<sup>1</sup> Les organes de contrôle cantonaux et les autorités cantonales sont habilités à consulter, saisir, modifier et détruire les données concernant des personnes morales mentionnées visées à l’art. 17*a*, al. 1 et 2, LTN.
+
+<sup>2</sup> L’art. 9, al. 2 à 4, s’applique par analogie aux données des personnes morales.
 
 ###### Art. 10 Modification du droit en vigueur
 
@@ -129,16 +135,20 @@ Annexe
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^11]
+…[^15]
 
-[^1]: RS 642.11
-[^2]: RS 642.14
-[^3]: RS 822.41
-[^4]: RS 220
-[^5]: RS 823.20
-[^6]: RS 220
-[^7]: RS 831.101
-[^8]: RS 831.10
-[^9]: RS 837.0
-[^10]: RS 832.20
-[^11]: Les mod. peuvent être consultées au RO 2007 373.
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 642.11
+[^3]: RS 642.14
+[^4]: RS 822.41
+[^5]: RS 220
+[^6]: RS 823.20
+[^7]: RS 220
+[^8]: RS 831.101
+[^9]: RS 831.10
+[^10]: RS 837.0
+[^11]: RS 832.20
+[^12]: Nouvelle teneur selon l’annexe 2 ch. II 112 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^13]: Nouvelle teneur selon l’annexe 2 ch. II 112 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^14]: Introduit par l’annexe 2 ch. II 112 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^15]: Les mod. peuvent être consultées au RO 2007 373.
