@@ -4,8 +4,8 @@ sr: "632.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/669"
 title: "Verordnung vom 12. Oktober 2011 über die Statistik des Aussenhandels"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/669/20160101/de/xml/fedlex-data-admin-ch-eli-cc-2011-669-20160101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/669/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2011-669-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über die Statistik des Aussenhandels
 
-vom 12. Oktober 2011 (Stand am 1. Januar 2016)
+vom 12. Oktober 2011 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -110,9 +110,9 @@ In den Zollanmeldungen sind anzugeben:
 
 In der Einfuhr- oder Ausfuhrzollanmeldung ist die Rechnungswährung anzugeben.
 
-###### Art. 13 Kontrolle
+###### Art. 13[^9] Kontrolle
 
-Die OZD kann von der anmeldepflichtigen Person alle für die Nachprüfung der gemachten Angaben erforderlichen Dokumente verlangen und bei Bedarf Einblick in die Bücher, die Geschäftspapiere und in sonstige Urkunden sowie in Datensammlungen nehmen.
+Die OZD kann von der anmeldepflichtigen Person alle für die Nachprüfung der gemachten Angaben erforderlichen Dokumente verlangen und bei Bedarf Einblick in die Bücher, die Geschäftspapiere und in sonstige Urkunden sowie in Datenbanken nehmen.
 
 ###### Art. 14 Amtsgeheimnis
 
@@ -134,7 +134,7 @@ Die OZD wendet die nationalen und internationalen Qualitätskriterien an und eva
 
 ###### Art. 17 Gebühren
 
-Die OZD erhebt für die Veröffentlichung der Ergebnisse und für die statistischen Dienstleistungen Gebühren. Die Höhe der Gebühren richtet sich nach der Verordnung vom 25. Juni 2003[^9] über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
+Die OZD erhebt für die Veröffentlichung der Ergebnisse und für die statistischen Dienstleistungen Gebühren. Die Höhe der Gebühren richtet sich nach der Verordnung vom 25. Juni 2003[^10] über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
 
 ###### Art. 18 Vollzug
 
@@ -142,7 +142,7 @@ Die OZD vollzieht diese Verordnung.
 
 ###### Art. 19 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 5. Dezember 1988[^10] über die Statistik des Aussenhandels wird aufgehoben.
+Die Verordnung vom 5. Dezember 1988[^11] über die Statistik des Aussenhandels wird aufgehoben.
 
 ###### Art. 20 Inkrafttreten
 
@@ -156,5 +156,6 @@ Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 [^6]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 3705).
 [^7]: SR 631.0
 [^8]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 3705).
-[^9]: SR 431.09
-[^10]: [AS 1988 2047, 2000 611, 2007 1469 Anhang 4 Ziff. 19, 2008 1833 Anhang Ziff. 1]
+[^9]: Fassung gemäss Anhang 2 Ziff. II 72 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^10]: SR 431.09
+[^11]: [AS 1988 2047; 2000 611; 2007 1469 Anhang 4 Ziff. 19; 2008 1833 Anhang Ziff. 1]
