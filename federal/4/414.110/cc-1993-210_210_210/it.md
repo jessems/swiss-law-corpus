@@ -4,8 +4,8 @@ sr: "414.110"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/210_210_210"
 title: "Legge federale del 4 ottobre 1991 sui politecnici federali (Legge sui PF)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20220101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20230901-it-xml-10.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Legge federale<br>sui politecnici federali
 
 (Legge sui PF)
 
-del 4 ottobre 199 (Stato 1° gennaio 2022)
+del 4 ottobre 1991 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -297,7 +297,7 @@ Nelle pubblicazioni scientifiche devono essere menzionate tutte le persone che v
 I PF conferiscono:
 
 - a. diplomi;
-- [tab] a<sup>bis</sup>.[^44] titoli di *b**achelor* e di *master*;
+- a<sup>bis</sup>.[^44] titoli di *b**achelor* e di *master*;
 - b. dottorati;
 - c. la venia legendi.
 
@@ -679,7 +679,7 @@ Nel quadro di quanto disposto dal Consiglio federale, il Consiglio dei PF, i PF 
 
 ###### Art. 36a[^98] Sistemi d’informazione concernenti il personale
 
-<sup>1</sup> Il Consiglio dei PF, i PF e gli istituti di ricerca gestiscono ognuno uno o più sistemi d’informazione concernenti il personale; in essi possono essere trattati anche dati personali degni di particolare protezione e profili della personalità. Ai sistemi d’informazione concernenti il personale si applica l’articolo 27 LPers[^99]; se il rapporto di lavoro è retto dal diritto privato, tale articolo si applica per analogia.
+<sup>1</sup> Il Consiglio dei PF, i PF e gli istituti di ricerca gestiscono ognuno un sistema d’informazione concernente il personale nel quale possono essere trattati anche dati personali degni di particolare protezione.[^99] Ai sistemi d’informazione concernenti il personale si applica l’articolo 27 LPers[^100]; se il rapporto di lavoro è retto dal diritto privato, tale articolo si applica per analogia.
 
 <sup>2</sup> Il Consiglio dei PF può delegare il trattamento dei dati del suo personale a un PF o a un istituto di ricerca.
 
@@ -689,7 +689,7 @@ Nel quadro di quanto disposto dal Consiglio federale, il Consiglio dei PF, i PF 
 
 ###### Art. 36b Sistemi di gestione degli studi
 
-<sup>1</sup> Ogni PF dispone di un sistema d’informazione per la gestione dei dati dei candidati, degli studenti, dei dottorandi e degli uditori nel quale possono essere trattati anche dati personali degni di particolare protezione e profili della personalità.
+<sup>1</sup> Ogni PF dispone di un sistema d’informazione per la gestione dei dati dei candidati, degli studenti, dei dottorandi e degli uditori nel quale possono essere trattati anche dati personali degni di particolare protezione.[^101]
 
 <sup>2</sup>
 
@@ -705,7 +705,7 @@ I sistemi d’informazione servono per:
 
 <sup>4</sup> I dati possono essere gestiti esclusivamente in forma elettronica. In tal caso i documenti cartacei, dopo essere stati inseriti nel sistema d’informazione, vengono restituiti o distrutti.
 
-<sup>5</sup> I dati contenuti nei sistemi d’informazione possono essere comunicati mediante procedura di richiamo, per quanto sia necessario per l’adempimento dei compiti di cui al capoverso 2. I dati personali degni di particolare protezione e i profili della personalità possono essere comunicati mediante procedura di richiamo unicamente ai servizi competenti per la gestione degli studi in seno a ogni PF.
+<sup>5</sup> I dati contenuti nei sistemi d’informazione possono essere comunicati mediante procedura di richiamo, per quanto sia necessario per l’adempimento dei compiti di cui al capoverso 2. I dati personali degni di particolare protezione possono essere comunicati mediante procedura di richiamo unicamente ai servizi competenti per la gestione degli studi in seno a ogni PF.[^102]
 
 <sup>6</sup>
 
@@ -718,13 +718,13 @@ I PF emanano disposizioni d’esecuzione concernenti:
 - e. le autorizzazioni d’accesso ai dati in seno ai PF;
 - f. la comunicazione a organizzazioni e persone che non fanno parte dei PF, mediante procedura di richiamo, di dati personali non degni di particolare protezione, registrati nei sistemi d’informazione.
 
-## Sezione 2:[^100] Trattamento dei dati personali nell’ambito di progetti di ricerca
+## Sezione 2:[^103] Trattamento dei dati personali nell’ambito di progetti di ricerca
 
-###### Art. 36c Trattamento dei dati
+###### Art. 36c[^104] Trattamento dei dati
 
-<sup>1</sup> Nell’ambito di progetti di ricerca i PF e gli istituti di ricerca possono trattare dati personali, inclusi dati personali degni di particolare protezione e profili della personalità, se necessario per il progetto di ricerca.
+<sup>1</sup> Nell’ambito di progetti di ricerca i PF e gli istituti di ricerca possono trattare dati personali, inclusi dati personali degni di particolare protezione, se necessario per il progetto di ricerca.
 
-<sup>2</sup> Garantiscono l’osservanza delle disposizioni della legge federale del 19 giugno 1992[^101] sulla protezione dei dati.
+<sup>2</sup> Garantiscono l’osservanza delle disposizioni della legge federale del 25 settembre 2020[^105] sulla protezione dei dati.
 
 ###### Art. 36d Anonimizzazione, conservazione e distruzione dei dati
 
@@ -732,7 +732,7 @@ I PF emanano disposizioni d’esecuzione concernenti:
 
 <sup>2</sup> Se la natura e lo scopo del progetto di ricerca non ne consentono l’anonimizzazione, i dati della ricerca riferiti a persone possono essere conservati in modo sicuro per al massimo 20 anni.
 
-<sup>3</sup> Trascorso il termine di conservazione devono essere distrutti; sono fatte salve le disposizioni della legge federale del 26 giugno 1998[^102] sull’archiviazione.
+<sup>3</sup> Trascorso il termine di conservazione devono essere distrutti; sono fatte salve le disposizioni della legge federale del 26 giugno 1998[^106] sull’archiviazione.
 
 ###### Art. 36e Obbligo d’informazione
 
@@ -740,15 +740,15 @@ I PF emanano disposizioni d’esecuzione concernenti:
 
 <sup>2</sup> Questo obbligo di informazione sussiste anche se i dati personali sono raccolti presso terzi. In tal caso i PF e gli istituti di ricerca provvedono affinché i terzi adempiano l’obbligo di informazione. Se ciò non può essere garantito, i PF e gli istituti di ricerca informano essi stessi, senza indugio, le persone interessate.
 
-## Sezione 3:[^103] Trattamento dei dati personali nell’ambito dell’insegnamento
+## Sezione 3:[^107] Trattamento dei dati personali nell’ambito dell’insegnamento
 
 ###### Art. 36f
 
 <sup>1</sup> Per lo sviluppo, l’impiego e la valutazione di metodi d’insegnamento che fanno uso di tecnologie dell’informazione, i PF e gli istituti di ricerca possono trattare dati personali, inclusi quelli degni di particolare protezione.
 
-<sup>2</sup> Garantiscono l’osservanza delle disposizioni della legge federale del 19 giugno 1992[^104] sulla protezione dei dati.
+<sup>2</sup> Garantiscono l’osservanza delle disposizioni della legge federale del 19 giugno 1992[^108] sulla protezione dei dati.
 
-# Capitolo 6b:[^105] Sicurezza
+# Capitolo 6b:[^109] Sicurezza
 
 ## Sezione 1: Servizi di sicurezza
 
@@ -770,7 +770,7 @@ I PF emanano disposizioni d’esecuzione concernenti:
 
 <sup>4</sup> I servizi di sicurezza trasmettono alle competenti autorità di polizia federali e cantonali tutte le indicazioni relative a reati.
 
-<sup>5</sup> Sono fatte salve le disposizioni concernenti i corpi di guardia conformemente alla legislazione sull’energia nucleare applicabili ai PF e agli istituti di ricerca che dispongono di una licenza secondo la legge federale del 21 marzo 2003[^106] sull’energia nucleare.
+<sup>5</sup> Sono fatte salve le disposizioni concernenti i corpi di guardia conformemente alla legislazione sull’energia nucleare applicabili ai PF e agli istituti di ricerca che dispongono di una licenza secondo la legge federale del 21 marzo 2003[^110] sull’energia nucleare.
 
 ## Sezione 2: Videosorveglianza
 
@@ -784,25 +784,25 @@ I PF emanano disposizioni d’esecuzione concernenti:
 
 <sup>4</sup> I PF e gli istituti di ricerca conservano le registrazioni salvate in un luogo a prova di furto e di abuso. Le distruggono al più tardi dopo 100 giorni, salvo che servano come mezzo di prova in un procedimento giudiziario o disciplinare pendente. Le registrazioni possono essere riutilizzate in forma anonimizzata per scopi didattici o di prevenzione degli infortuni.
 
-<sup>5</sup> Sono fatte salve le disposizioni concernenti le misure di sicurezza conformemente alla legislazione sull’energia nucleare applicabili ai PF e agli istituti di ricerca che dispongono di una licenza secondo la legge federale del 21 marzo 2003[^107] sull’energia nucleare.
+<sup>5</sup> Sono fatte salve le disposizioni concernenti le misure di sicurezza conformemente alla legislazione sull’energia nucleare applicabili ai PF e agli istituti di ricerca che dispongono di una licenza secondo la legge federale del 21 marzo 2003[^111] sull’energia nucleare.
 
-# Capitolo 7: Protezione giuridica, diritto disciplinare e disposizioni penali[^108]
+# Capitolo 7: Protezione giuridica, diritto disciplinare e disposizioni penali[^112]
 
-###### Art. 37[^109] Protezione giuridica
+###### Art. 37[^113] Protezione giuridica
 
 <sup>1</sup> Sempre che la presente legge non disponga altrimenti, la protezione giuridica è retta dalle disposizioni generali sull’amministrazione della giustizia federale.
 
 <sup>2</sup> Il Consiglio dei PF, i PF e gli istituti di ricerca sono legittimati a ricorrere contro le decisioni su ricorso nella cause in cui hanno pronunciato come autorità di prima istanza. Le assemblee delle scuole sono legittimate a ricorrere contro le decisioni in materia di cogestione.
 
-<sup>2bis</sup> I PF e gli istituti di ricerca non sono legittimati a ricorrere contro le decisioni del Consiglio dei PF secondo gli articoli 25 capoverso 1 lettera e nonché 33*a* capoverso 3.[^110]
+<sup>2bis</sup> I PF e gli istituti di ricerca non sono legittimati a ricorrere contro le decisioni del Consiglio dei PF secondo gli articoli 25 capoverso 1 lettera e nonché 33*a* capoverso 3.[^114]
 
-<sup>3</sup> Contro le decisioni dei PF e degli istituti di ricerca può essere interposto ricorso alla Commissione di ricorso dei PF. Sono eccettuate le decisioni rette dalla legge del 14 marzo 1958[^111] sulla responsabilità.[^112]
+<sup>3</sup> Contro le decisioni dei PF e degli istituti di ricerca può essere interposto ricorso alla Commissione di ricorso dei PF. Sono eccettuate le decisioni rette dalla legge del 14 marzo 1958[^115] sulla responsabilità.[^116]
 
 <sup>4</sup> Nelle procedure di ricorso contro le decisioni in materia di esito di esami e promozioni non può essere invocata l’inadeguatezza.
 
-###### Art. 37a[^113] Commissione di ricorso dei PF
+###### Art. 37a[^117] Commissione di ricorso dei PF
 
-<sup>1</sup> Il Consiglio federale nomina i sette membri della Commissione di ricorso dei PF.[^114]Almeno quattro di questi membri devono far parte del settore dei PF.
+<sup>1</sup> Il Consiglio federale nomina i sette membri della Commissione di ricorso dei PF.[^118]Almeno quattro di questi membri devono far parte del settore dei PF.
 
 <sup>2</sup> La durata della funzione è di quattro anni e la rielezione è possibile.
 
@@ -810,9 +810,9 @@ I PF emanano disposizioni d’esecuzione concernenti:
 
 <sup>4</sup> La Commissione dipende amministrativamente dal Consiglio dei PF. Essa dispone di una propria segreteria.
 
-<sup>5</sup> Il Consiglio federale emana il regolamento della Commissione.[^115]Vi disciplina segnatamente le competenze del presidente nei casi urgenti o di importanza secondaria e l’istituzione di camere con competenza decisionale autonoma.
+<sup>5</sup> Il Consiglio federale emana il regolamento della Commissione.[^119]Vi disciplina segnatamente le competenze del presidente nei casi urgenti o di importanza secondaria e l’istituzione di camere con competenza decisionale autonoma.
 
-###### Art. 37b[^116] Diritto disciplinare
+###### Art. 37b[^120] Diritto disciplinare
 
 <sup>1</sup> I PF e gli istituti di ricerca possono adottare misure disciplinari nei confronti di studenti, uditori e dottorandi.
 
@@ -834,7 +834,7 @@ In caso di infrazioni disciplinari gravi o ripetute possono adottare le seguenti
 
 <sup>1</sup>
 
-È punito con la multa chiunque:[^117]
+È punito con la multa chiunque:[^121]
 
 - a. si fregia del titolo di docente di un PF, senza essere stato nominato a tale funzione;
 - b. porta un titolo rilasciato da un PF senza averlo ottenuto;
@@ -842,11 +842,11 @@ In caso di infrazioni disciplinari gravi o ripetute possono adottare le seguenti
 
 <sup>2</sup> Il perseguimento penale spetta ai Cantoni.
 
-# Capitolo 8:[^118] Disposizioni finali
+# Capitolo 8:[^122] Disposizioni finali
 
-## Sezione 1: Alta sorveglianza, norme d’esecuzione[^119]
+## Sezione 1: Alta sorveglianza, norme d’esecuzione[^123]
 
-###### Art. 39 …[^120]
+###### Art. 39 …[^124]
 
 <sup>1</sup> Il Consiglio federale esercita l’alta sorveglianza sui PF e sugli istituti di ricerca.
 
@@ -856,23 +856,23 @@ In caso di infrazioni disciplinari gravi o ripetute possono adottare le seguenti
 
 <sup>4</sup> Consulta il Consiglio dei PF prima di emanare le norme d’esecuzione o di concludere accordi internazionali. Le associazioni del personale vanno consultate prima di emanare norme relative ai rapporti di servizio.
 
-## Sezione 2: Modifica del diritto vigente[^121]
+## Sezione 2: Modifica del diritto vigente[^125]
 
-###### Art. 40 Abrogazione e modifica del diritto vigente[^122]
+###### Art. 40 Abrogazione e modifica del diritto vigente[^126]
 
 <sup>1</sup>
 
 Sono abrogate:
 
-- 1. la legge federale del 7 febbraio 1854[^123] sull’istituzione di una Scuola politecnica svizzera;
-- 2. la legge federale dell’11 dicembre 1964[^124] concernente la competenza di stabilire le prestazioni della Confederazione agli ex-professori della Scuola politecnica federale e ai loro superstiti;
-- 3. i decreti federali del 24 giugno 1970[^125], 20 giugno 1975[^126], 21 marzo 1980[^127] e 26 giugno 1985[^128] sui politecnici federali (disciplinamento transitorio).
+- 1. la legge federale del 7 febbraio 1854[^127] sull’istituzione di una Scuola politecnica svizzera;
+- 2. la legge federale dell’11 dicembre 1964[^128] concernente la competenza di stabilire le prestazioni della Confederazione agli ex-professori della Scuola politecnica federale e ai loro superstiti;
+- 3. i decreti federali del 24 giugno 1970[^129], 20 giugno 1975[^130], 21 marzo 1980[^131] e 26 giugno 1985[^132] sui politecnici federali (disciplinamento transitorio).
 
 <sup>2</sup> Le seguenti leggi sono modificate come segue:
 
-...[^129]
+...[^133]
 
-## Sezione 3:[^130] Disposizioni transitorie relative alla modifica del 21 marzo 2003
+## Sezione 3:[^134] Disposizioni transitorie relative alla modifica del 21 marzo 2003
 
 ###### Art. 40a Passaggio al nuovo rapporto di lavoro
 
@@ -900,13 +900,13 @@ Il Consiglio federale stabilisce mediante ordinanza il momento in cui i beni mob
 
 <sup>3</sup> Dall’entrata in vigore di detto regolamento, la Commissione di ricorso dei PF è competente a statuire sui ricorsi pendenti presso il Consiglio dei PF.
 
-## Sezione 3a:[^131] Disposizioni transitorie della modifica del 5 ottobre 2007
+## Sezione 3a:[^135] Disposizioni transitorie della modifica del 5 ottobre 2007
 
 ###### Art. 40e
 
-L’articolo 17*a*si applica a tutti gli incarichi d’insegnamento esterni assegnati dopo l’entrata in vigore della modifica della presente legge del 5 ottobre 2007[^132]. Gli incarichi d’insegnamento esterni in corso di svolgimento al momento dell’entrata in vigore devono essere adeguati al nuovo diritto entro l’inizio del semestre successivo.
+L’articolo 17*a*si applica a tutti gli incarichi d’insegnamento esterni assegnati dopo l’entrata in vigore della modifica della presente legge del 5 ottobre 2007[^136]. Gli incarichi d’insegnamento esterni in corso di svolgimento al momento dell’entrata in vigore devono essere adeguati al nuovo diritto entro l’inizio del semestre successivo.
 
-## Sezione 3b:[^133] Disposizioni transitorie per il 2012
+## Sezione 3b:[^137] Disposizioni transitorie per il 2012
 
 ###### Art. 40f Limite di spesa secondo l’articolo 34b
 
@@ -926,21 +926,21 @@ L’articolo 17*a*si applica a tutti gli incarichi d’insegnamento esterni asse
 
 In deroga all’articolo 24 capoverso 1, il Consiglio federale nomina i membri del Consiglio dei PF per un periodo di cinque anni, con effetto dal 1° gennaio 2012.
 
-## Sezione 3c:[^134] Disposizione transitoria relativa alla modifica del 14 dicembre 2012
+## Sezione 3c:[^138] Disposizione transitoria relativa alla modifica del 14 dicembre 2012
 
 ###### Art. 40i
 
 La durata della funzione degli altri membri delle direzioni delle scuole (art. 28 cpv. 4) termina con la stipulazione del nuovo contratto di lavoro, al più tardi tuttavia un anno dopo l’entrata in vigore della modifica dell’articolo 28.
 
-## Sezione 4: Referendum ed entrata in vigore<sup>[^135]</sup>
+## Sezione 4: Referendum ed entrata in vigore<sup>[^139]</sup>
 
-###### Art. 41 …[^136]
+###### Art. 41 …[^140]
 
 <sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° febbraio 1993[^137]
+Data dell’entrata in vigore: 1° febbraio 1993[^141]
 
 [^1]: RS 101
 [^2]: FF 1988 I 565
@@ -987,7 +987,7 @@ Data dell’entrata in vigore: 1° febbraio 1993[^137]
 [^43]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
 [^44]: Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
 [^45]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^46]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
+[^46]: Introdotta dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
 [^47]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
 [^48]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
 [^49]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
@@ -1026,7 +1026,7 @@ Data dell’entrata in vigore: 1° febbraio 1993[^137]
 [^82]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2015 (RU 2013 389; FF 2012 2727).
 [^83]: Per. introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
 [^84]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
-[^85]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2015 (RU 2013 389; FF 2012 2727).
+[^85]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2015 (RU 2013 389; FF 2012 2727).
 [^86]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
 [^87]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
 [^88]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
@@ -1040,42 +1040,46 @@ Data dell’entrata in vigore: 1° febbraio 1993[^137]
 [^96]: Introdotto dall’all. n. 2 della LF del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
 [^97]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
 [^98]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
-[^99]: RS 172.220.1
-[^100]: Introdotta dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
-[^101]: RS 235.1
-[^102]: RS 152.1
-[^103]: Introdotta dal n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
-[^104]: RS 235.1
-[^105]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
-[^106]: RS 732.1
-[^107]: RS 732.1
-[^108]: Introdotto dal n. I della LF del 21 mar. 2003 (RU 2003 4265; FF 2002 3125). Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
-[^109]: Nuovo testo giusta l’all. n. 36 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^110]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
-[^111]: RS 170.32
-[^112]: Nuovo testo giusta il n. II cpv. 2 della LF del 25 set. 2009, in vigore dal 1° mar. 2010 (RU 2010 651; FF 2009 413).
-[^113]: Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^114]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
-[^115]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
-[^116]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
-[^117]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-[^118]: Originario capitolo 6.
-[^119]: Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^120]: Abrogata dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^121]: Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^122]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^123]: [CS 4 105; RU 1959 533, 1970 1085 art. 17 cpv. 1 e 3, 1979 114 art. 70]
-[^124]: [RU 1965 415]
-[^125]: [RU 1970 1085, 1975 1759, 1980 886, 1991 2276]
-[^126]: [RU 1975 1759]
-[^127]: [RU 1980 886]
-[^128]: [RU 1985 1452]
-[^129]: Le mod. possono essere consultate alla RU2003 4265.
-[^130]: Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^131]: Introdotta dal n. I della LF del 5 ott. 2007, in vigore dal 1° ago. 2008 (RU 2008 431; FF 2007 1131).
-[^132]: RU 2008 431
-[^133]: Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 15 nov. 2011 (RU 2011 4789; FF 2011 689).
-[^134]: Introdotto dall’all. n. 2 della LF del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^135]: Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^136]: Abrogata dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^137]: DCF del 13 gen. 1993.
+[^99]: Nuovo testo giusta l’all. 1 n. II 32 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^100]: RS 172.220.1
+[^101]: Nuovo testo giusta l’all. 1 n. II 32 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^102]: Nuovo testo del per. giusta l’all. 1 n. II 32 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^103]: Introdotta dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
+[^104]: Nuovo testo giusta l’all. 1 n. II 32 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^105]: RS 235.1
+[^106]: RS 152.1
+[^107]: Introdotta dal n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
+[^108]: RS 235.1
+[^109]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
+[^110]: RS 732.1
+[^111]: RS 732.1
+[^112]: Introdotto dal n. I della LF del 21 mar. 2003 (RU 2003 4265; FF 2002 3125). Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
+[^113]: Nuovo testo giusta l’all. n. 36 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^114]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
+[^115]: RS 170.32
+[^116]: Nuovo testo giusta il n. II cpv. 2 della LF del 25 set. 2009, in vigore dal 1° mar. 2010 (RU 2010 651; FF 2009 413).
+[^117]: Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^118]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
+[^119]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
+[^120]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
+[^121]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+[^122]: Originario capitolo 6.
+[^123]: Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^124]: Abrogata dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^125]: Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^126]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^127]: [CS 4 105; RU 1959 533, 1970 1085 art. 17 cpv. 1 e 3, 1979 114 art. 70]
+[^128]: [RU 1965 415]
+[^129]: [RU 1970 1085, 1975 1759, 1980 886, 1991, 2276]
+[^130]: [RU 1975 1759]
+[^131]: [RU 1980 886]
+[^132]: [RU 1985 1452]
+[^133]: Le mod. possono essere consultate alla RU2003 4265.
+[^134]: Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^135]: Introdotta dal n. I della LF del 5 ott. 2007, in vigore dal 1° ago. 2008 (RU 2008 431; FF 2007 1131).
+[^136]: RU 2008 431
+[^137]: Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 15 nov. 2011 (RU 2011 4789; FF 2011 689).
+[^138]: Introdotto dall’all. n. 2 della LF del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^139]: Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^140]: Abrogata dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^141]: DCF del 13 gen. 1993.

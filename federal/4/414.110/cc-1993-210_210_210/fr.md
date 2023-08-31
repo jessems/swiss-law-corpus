@@ -4,8 +4,8 @@ sr: "414.110"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/210_210_210"
 title: "Loi fédérale du 4 octobre 1991 sur les écoles polytechniques fédérales (Loi sur les EPF)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20220101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20230901-fr-xml-10.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale<br>sur les écoles polytechniques fédérales
 
 (Loi sur les EPF)
 
-du 4 octobre 1991 (Etat le 1<sup>er</sup> janvier 2022)
+du 4 octobre 1991 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -297,7 +297,7 @@ Toute personne ayant collaboré, sur le plan scientifique, à une publication sc
 Les EPF décernent:
 
 - a. des diplômes;
-- [tab] a<sup>bis</sup>.[^45] des titres de bachelor et de master;
+- a<sup>bis</sup>.[^45] des titres de bachelor et de master;
 - b. des doctorats;
 - c. la venia legendi.
 
@@ -679,7 +679,7 @@ Le Conseil des EPF, les EPF et les établissements de recherche mettent chacun e
 
 ###### Art. 36a[^99] Systèmes d’information concernant le personnel
 
-<sup>1</sup> Le Conseil des EPF, les EPF et les établissements de recherche exploitent chacun un ou plusieurs systèmes d’information concernant le personnel; le traitement de données sensibles et de profils de la personnalité au moyen de ces systèmes est autorisé. Ces systèmes sont régis par l’art. 27 LPers[^100], qui s’applique par analogie au traitement des données relatives aux rapports de travail de droit privé.
+<sup>1</sup> Le Conseil des EPF, les EPF et les établissements de recherche exploitent chacun un système d’information concernant le personnel dans lequel des données sensibles peuvent également être traitées.[^100] Ces systèmes sont régis par l’art. 27 LPers[^101], qui s’applique par analogie au traitement des données relatives aux rapports de travail de droit privé.
 
 <sup>2</sup> Le Conseil des EPF peut confier à une EPF ou à un établissement de recherche le traitement des données relatives à son personnel.
 
@@ -689,7 +689,7 @@ Le Conseil des EPF, les EPF et les établissements de recherche mettent chacun e
 
 ###### Art. 36b Systèmes de gestion des études
 
-<sup>1</sup> Pour la gestion des données concernant les candidats aux études, les étudiants, les candidats au doctorat et les auditeurs, chaque EPF exploite un système d’information permettant également de traiter les données sensibles et les profils de la personnalité.
+<sup>1</sup> Pour la gestion des données concernant les candidats aux études, les étudiants, les candidats au doctorat et les auditeurs, chaque EPF exploite un système d’information permettant également de traiter les données sensibles.[^102]
 
 <sup>2</sup>
 
@@ -705,7 +705,7 @@ Les systèmes d’information sont utilisés dans les buts suivants:
 
 <sup>4</sup> Les données peuvent n’être traitées que sous forme électronique. Dans ce cas, les documents sur papier sont restitués ou détruits après que les données ont été saisies dans le système d’information.
 
-<sup>5</sup> L’accès en ligne aux données contenues dans les systèmes d’information peut être accordé pour autant que l’exécution des tâches mentionnées à l’al. 2 l’exige. Seuls les services chargés de la gestion des études au sein de chaque EPF ont accès en ligne aux données sensibles et profils de la personnalité.
+<sup>5</sup> L’accès en ligne aux données contenues dans les systèmes d’information peut être accordé pour autant que l’exécution des tâches mentionnées à l’al. 2 l’exige. Seuls les services chargés de la gestion des études au sein de chaque EPF ont accès en ligne aux données sensibles.[^103]
 
 <sup>6</sup>
 
@@ -718,13 +718,13 @@ Les EPF édictent des dispositions d’exécution concernant les éléments suiv
 - e. les autorisations d’accès aux données au sein des EPF;
 - f. l’accès en ligne des organisations ou des personnes externes aux données non sensibles contenues dans les systèmes d’information.
 
-## Section 2[^101] Gestion de données personnelles dans le cadre de projets de recherche
+## Section 2[^104] Gestion de données personnelles dans le cadre de projets de recherche
 
-###### Art. 36c Traitement des données
+###### Art. 36c[^105] Traitement des données
 
-<sup>1</sup> Les EPF et les établissements de recherche peuvent traiter des données personnelles, y compris des données sensibles et des profils de la personnalité, dans le cadre de projets de recherche dans la mesure où cela est nécessaire pour le projet de recherche concerné.
+<sup>1</sup> Les EPF et les établissements de recherche peuvent traiter des données personnelles, y compris des données sensibles, dans le cadre de projets de recherche, dans la mesure où cela est nécessaire pour le projet de recherche concerné.
 
-<sup>2</sup> Ils assurent, ce faisant, le respect des dispositions de la loi fédérale du 19 juin 1992 sur la protection des données[^102].
+<sup>2</sup> Ils assurent, ce faisant, le respect des dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données[^106].
 
 ###### Art. 36d Anonymisation, conservation et destruction des données
 
@@ -732,7 +732,7 @@ Les EPF édictent des dispositions d’exécution concernant les éléments suiv
 
 <sup>2</sup> Si la nature et le but du projet de recherche rendent impossible l’anonymisation des données, les données de recherche liées à des personnes peuvent être conservées de manière sûre pendant 20 ans au plus.
 
-<sup>3</sup> Après échéance du délai de conservation, les données doivent être détruites, sous réserve des dispositions de la loi fédérale du 26 juin 1998 sur l’archivage[^103].
+<sup>3</sup> Après échéance du délai de conservation, les données doivent être détruites, sous réserve des dispositions de la loi fédérale du 26 juin 1998 sur l’archivage[^107].
 
 ###### Art. 36e Obligation d’informer
 
@@ -740,15 +740,15 @@ Les EPF édictent des dispositions d’exécution concernant les éléments suiv
 
 <sup>2</sup> L’obligation d’informer vaut également dans les cas où les données personnelles sont collectées auprès de tiers. En pareil cas, les EPF et les établissements de recherche veillent à ce que ces tiers respectent leur obligation d’informer. Si ceux-ci ne sont pas en mesure de le garantir, ils informent eux-mêmes sans délai les personnes concernées.
 
-## Section 3[^104] Traitement des données personnelles dans l’enseignement
+## Section 3[^108] Traitement des données personnelles dans l’enseignement
 
 ###### Art. 36f
 
 <sup>1</sup> Les EPF et les établissements de recherche peuvent traiter des données personnelles, y compris des données sensibles, pour le développement, l’utilisation et l’analyse de méthodes d’enseignement faisant appel aux technologies de l’information.
 
-<sup>2</sup> Ils s’assurent du respect des dispositions de la loi fédérale du 19 juin 1992 sur la protection des données[^105].
+<sup>2</sup> Ils s’assurent du respect des dispositions de la loi fédérale du 19 juin 1992 sur la protection des données[^109].
 
-# Chapitre 6b[^106] Sécurité
+# Chapitre 6b[^110] Sécurité
 
 ## Section 1 Services de sécurité
 
@@ -770,7 +770,7 @@ Les EPF édictent des dispositions d’exécution concernant les éléments suiv
 
 <sup>4</sup> Les services de sécurité transmettent aux autorités de police fédérales et cantonales compétentes toutes les informations dont ils disposent concernant des infractions.
 
-<sup>5</sup> Sont réservées les dispositions sur les équipes de surveillance prévues dans la législation sur l’énergie nucléaire applicables aux EPF et aux établissements de recherche détenteurs d’une autorisation délivrée en vertu de la loi fédérale du 21 mars 2003 sur l’énergie nucléaire[^107].
+<sup>5</sup> Sont réservées les dispositions sur les équipes de surveillance prévues dans la législation sur l’énergie nucléaire applicables aux EPF et aux établissements de recherche détenteurs d’une autorisation délivrée en vertu de la loi fédérale du 21 mars 2003 sur l’énergie nucléaire[^111].
 
 ## Section 2 Vidéosurveillance
 
@@ -784,25 +784,25 @@ Les EPF édictent des dispositions d’exécution concernant les éléments suiv
 
 <sup>4</sup> Les EPF et les établissements de recherche conservent les enregistrements sauvegardés dans un lieu protégé contre les risques de vol et d’utilisation abusive. Ils les détruisent après 100 jours au plus, sauf s’ils servent de moyen de preuve dans une procédure judiciaire ou disciplinaire pendante. Les enregistrements peuvent être utilisés sous une forme anonymisée à des fins d’instruction ou de prévention d’accidents.
 
-<sup>5</sup> Sont réservées les dispositions sur les mesures de sécurité prévues dans la législation sur l’énergie nucléaire applicables aux EPF et aux établissements de recherche détenteurs d’une autorisation délivrée en vertu de la loi fédérale du 21 mars 2003 sur l’énergie nucléaire[^108].
+<sup>5</sup> Sont réservées les dispositions sur les mesures de sécurité prévues dans la législation sur l’énergie nucléaire applicables aux EPF et aux établissements de recherche détenteurs d’une autorisation délivrée en vertu de la loi fédérale du 21 mars 2003 sur l’énergie nucléaire[^112].
 
-# Chapitre 7 Voies de recours, droit disciplinaire et dispositions pénales[^109]
+# Chapitre 7 Voies de recours, droit disciplinaire et dispositions pénales[^113]
 
-###### Art. 37[^110] Voies de recours
+###### Art. 37[^114] Voies de recours
 
 <sup>1</sup> La procédure de recours est régie par les dispositions générales de la procédure fédérale, à moins que la présente loi n’en dispose autrement.
 
 <sup>2</sup> Le Conseil des EPF, les EPF et les établissements de recherche ont qualité pour recourir contre les décisions rendues sur recours s’ils ont statué dans la même cause à titre de première instance. Les assemblées des écoles ont qualité pour recourir si la décision attaquée a trait à leur participation.
 
-<sup>2bis</sup> Les EPF et les établissements de recherche n’ont pas qualité pour recourir contre les décisions du Conseil des EPF prises en vertu des art. 25, al. 1, let. e et 33*a*, al. 3.[^111]
+<sup>2bis</sup> Les EPF et les établissements de recherche n’ont pas qualité pour recourir contre les décisions du Conseil des EPF prises en vertu des art. 25, al. 1, let. e et 33*a*, al. 3.[^115]
 
-<sup>3</sup> Les décisions rendues par les EPF et par les établissements de recherche peuvent faire l’objet d’un recours auprès de la Commission de recours interne des EPF. Sont exceptées les décisions relevant de la loi du 14 mars 1958 sur la responsabilité[^112].[^113]
+<sup>3</sup> Les décisions rendues par les EPF et par les établissements de recherche peuvent faire l’objet d’un recours auprès de la Commission de recours interne des EPF. Sont exceptées les décisions relevant de la loi du 14 mars 1958 sur la responsabilité[^116].[^117]
 
 <sup>4</sup> Le grief de l’inopportunité ne peut être invoqué en cas de recours contre des décisions portant sur les résultats d’examens et de promotions.
 
-###### Art. 37a[^114] Commission de recours interne des EPF
+###### Art. 37a[^118] Commission de recours interne des EPF
 
-<sup>1</sup> Le Conseil fédéral nomme les sept membres de la Commission de recours interne des EPF.[^115] Au moins quatre de ces membres doivent faire partie du domaine des EPF.
+<sup>1</sup> Le Conseil fédéral nomme les sept membres de la Commission de recours interne des EPF.[^119] Au moins quatre de ces membres doivent faire partie du domaine des EPF.
 
 <sup>2</sup> La durée de fonction est de quatre ans, le mandat étant renouvelable.
 
@@ -810,9 +810,9 @@ Les EPF édictent des dispositions d’exécution concernant les éléments suiv
 
 <sup>4</sup> La commission est rattachée administrativement au Conseil des EPF. Elle possède son propre secrétariat.
 
-<sup>5</sup> Le Conseil fédéral édicte le règlement de la commission.[^116] Il y règle notamment les compétences du président en cas d’urgence ou dans les cas d’importance secondaire ainsi que la création de chambres munies d’un pouvoir de décision indépendant.
+<sup>5</sup> Le Conseil fédéral édicte le règlement de la commission.[^120] Il y règle notamment les compétences du président en cas d’urgence ou dans les cas d’importance secondaire ainsi que la création de chambres munies d’un pouvoir de décision indépendant.
 
-###### Art. 37b[^117] Droit disciplinaire
+###### Art. 37b[^121] Droit disciplinaire
 
 <sup>1</sup> Les EPF et les établissements de recherche peuvent prononcer des mesures disciplinaires à l’encontre des étudiants, des auditeurs et des doctorants.
 
@@ -838,15 +838,15 @@ Est puni de l’amende quiconque:
 
 - a. se fait passer pour un enseignant d’une EPF sans avoir été nommé à cette fonction;
 - b. porte un titre conféré par une EPF sans l’avoir obtenu;
-- c. se sert d’un titre laissant accroire qu’il lui a été conféré par une EPF.[^118]
+- c. se sert d’un titre laissant accroire qu’il lui a été conféré par une EPF.[^122]
 
 <sup>2</sup> La poursuite pénale est du ressort des cantons.
 
-# Chapitre 8[^119] Dispositions finales
+# Chapitre 8[^123] Dispositions finales
 
-## Section 1 Haute surveillance; dispositions d’exécution[^120]
+## Section 1 Haute surveillance; dispositions d’exécution[^124]
 
-###### Art. 39 …[^121]
+###### Art. 39 …[^125]
 
 <sup>1</sup> Le Conseil fédéral exerce la haute surveillance sur les EPF et sur les établissements de recherche.
 
@@ -856,23 +856,23 @@ Est puni de l’amende quiconque:
 
 <sup>4</sup> Il consulte le Conseil des EPF avant d’édicter les dispositions d’exécution ou de conclure des conventions internationales. Il consulte les associations de personnel avant d’arrêter des dispositions concernant les rapports de service.
 
-## Section 2 Modification du droit en vigueur[^122]
+## Section 2 Modification du droit en vigueur[^126]
 
-###### Art. 40 Abrogation et modification du droit en vigueur[^123]
+###### Art. 40 Abrogation et modification du droit en vigueur[^127]
 
 <sup>1</sup>
 
 Sont abrogés:
 
-- 1. la loi fédérale du 7 février 1854 sur la création d’une école polytechnique suisse[^124];
-- 2. la loi fédérale du 11 décembre 1964 concernant la compétence de fixer les prestations de la Confédération aux anciens professeurs de l’École polytechnique fédérale et à leurs survivants[^125];
-- 3. les arrêtés fédéraux des 24 juin 1970[^126], 20 juin 1975[^127], 21 mars 1980[^128] et 26 juin 1985[^129] sur les Écoles polytechniques fédérales (Réglementation transitoire).
+- 1. la loi fédérale du 7 février 1854 sur la création d’une école polytechnique suisse[^128];
+- 2. la loi fédérale du 11 décembre 1964 concernant la compétence de fixer les prestations de la Confédération aux anciens professeurs de l’École polytechnique fédérale et à leurs survivants[^129];
+- 3. les arrêtés fédéraux des 24 juin 1970[^130], 20 juin 1975[^131], 21 mars 1980[^132] et 26 juin 1985[^133] sur les Écoles polytechniques fédérales (Réglementation transitoire).
 
 <sup>2</sup> Les lois mentionnées ci-après sont modifiées comme suit:
 
-…[^130]
+…[^134]
 
-## Section 3[^131] Dispositions transitoires de la modification du 21 mars 2003
+## Section 3[^135] Dispositions transitoires de la modification du 21 mars 2003
 
 ###### Art. 40a Passage aux nouveaux rapports de travail
 
@@ -900,13 +900,13 @@ Le Conseil fédéral fixe par voie d’ordonnance la date à laquelle les EPF et
 
 <sup>3</sup> Dès l’entrée en vigueur du règlement, la Commission de recours interne des EPF est compétente pour statuer sur les recours pendants devant le Conseil des EPF.
 
-## Section 3a[^132] Dispositions transitoires de la modification du 5 octobre 2007
+## Section 3a[^136] Dispositions transitoires de la modification du 5 octobre 2007
 
 ###### Art. 40e
 
-L’art. 17*a* s’applique à tous les mandats d’enseignement externes délivrés après l’entrée en vigueur de la modification du 5 octobre 2007[^133] de la présente loi. Les mandats d’enseignement externes en cours à cette date doivent être adaptés au nouveau droit au plus tard au début du semestre suivant.
+L’art. 17*a* s’applique à tous les mandats d’enseignement externes délivrés après l’entrée en vigueur de la modification du 5 octobre 2007[^137] de la présente loi. Les mandats d’enseignement externes en cours à cette date doivent être adaptés au nouveau droit au plus tard au début du semestre suivant.
 
-## Section 3b[^134] Dispositions transitoires pour l’année 2012
+## Section 3b[^138] Dispositions transitoires pour l’année 2012
 
 ###### Art. 40f Plafond de dépenses visé à l’art. 34b
 
@@ -926,21 +926,21 @@ L’art. 17*a* s’applique à tous les mandats d’enseignement externes déliv
 
 En dérogation à l’art. 24, al. 1, le Conseil fédéral nomme les membres du Conseil des EPF au 1<sup>er</sup> janvier 2012 pour une période de cinq ans.
 
-## Section 3c[^135] Disposition transitoire relative à la modification du 14 décembre 2012
+## Section 3c[^139] Disposition transitoire relative à la modification du 14 décembre 2012
 
 ###### Art. 40i
 
 La durée de fonction en cours des membres de la direction de l’école autres que le président (art. 28, al. 4) prend fin à l’établissement du nouveau contrat de travail, mais au plus tard un an après l’entrée en vigueur de l’art. 28 modifié.
 
-## Section 4 Référendum et entrée en vigueur[^136]
+## Section 4 Référendum et entrée en vigueur[^140]
 
-###### Art. 41 …[^137]
+###### Art. 41 …[^141]
 
 <sup>1</sup> La présente loi est sujette au référendum facultatif.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> février 1993[^138]
+Date de l’entrée en vigueur: 1<sup>er</sup> février 1993[^142]
 
 [^1]: RS 101
 [^2]: FF 1988 I 697
@@ -1041,42 +1041,46 @@ Date de l’entrée en vigueur: 1<sup>er</sup> février 1993[^138]
 [^97]: Introduit par l’annexe ch. 2 de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013 (RO 2013 1493; FF 2011 6171).
 [^98]: Introduit par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 151; FF 2016 2917).
 [^99]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 603; FF 2020 697).
-[^100]: RS 172.220.1
-[^101]: Introduite par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 151; FF 2016 2917).
-[^102]: RS 235.1
-[^103]: RS 152.1
-[^104]: Introduite par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 603; FF 2020 697).
-[^105]: RS 235.1
-[^106]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 603; FF 2020 697).
-[^107]: RS 732.1
-[^108]: RS 732.1
-[^109]: Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4265; FF 2002 3251). Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 603; FF 2020 697).
-[^110]: Nouvelle teneur selon l’annexe ch. 36 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^111]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 603; FF 2020 697).
-[^112]: RS 170.32
-[^113]: Nouvelle teneur selon le ch. II al. 2 de la LF du 25 sept. 2009, en vigueur depuis le 1er mars 2010 (RO 2010 651; FF 2009 419).
-[^114]: Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
-[^115]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 603; FF 2020 697).
-[^116]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 603; FF 2020 697).
-[^117]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 603; FF 2020 697).
-[^118]: Nouvelle teneur selon l’art. 333 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^119]: Anciennement chap. 6. Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
-[^120]: Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
-[^121]: Abrogé par le ch. I de la LF du 21 mars 2003, avec effet au 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
-[^122]: Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
-[^123]: Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
-[^124]: [RS 4 109; RO 1959 557, 1970 1085 art. 17 al. 1 et 3, 1979 114 art. 70]
-[^125]: [RO 1965 421]
-[^126]: [RO 1970 1085, 1975 1759, 1980 886]
-[^127]: [RO 1975 1759]
-[^128]: [RO 1980 886]
-[^129]: [RO 1985 1452]
-[^130]: Les mod. peuvent être consultées au RO 2003 4265.
-[^131]: Introduite par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
-[^132]: Introduite par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er août 2008 (RO 2008 431 432; FF 2007 1149).
-[^133]: RO 2008 431
-[^134]: Introduite par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 15 nov. 2011 (RO 2011 4789; FF 2011 715).
-[^135]: Introduite par l’annexe ch. 2 de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013 (RO 2013 1493; FF 2011 6171).
-[^136]: Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
-[^137]: Abrogé par le ch. I de la LF du 21 mars 2003, avec effet au 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
-[^138]: ACF du 13 janv. 1993
+[^100]: Nouvelle teneur selon l’annexe 1 ch. II 32 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^101]: RS 172.220.1
+[^102]: Nouvelle teneur selon l’annexe 1 ch. II 32 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^103]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 32 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^104]: Introduite par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 151; FF 2016 2917).
+[^105]: Nouvelle teneur selon l’annexe 1 ch. II 32 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^106]: RS 235.1
+[^107]: RS 152.1
+[^108]: Introduite par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 603; FF 2020 697).
+[^109]: RS 235.1
+[^110]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 603; FF 2020 697).
+[^111]: RS 732.1
+[^112]: RS 732.1
+[^113]: Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4265; FF 2002 3251). Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 603; FF 2020 697).
+[^114]: Nouvelle teneur selon l’annexe ch. 36 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^115]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 603; FF 2020 697).
+[^116]: RS 170.32
+[^117]: Nouvelle teneur selon le ch. II al. 2 de la LF du 25 sept. 2009, en vigueur depuis le 1er mars 2010 (RO 2010 651; FF 2009 419).
+[^118]: Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+[^119]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 603; FF 2020 697).
+[^120]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 603; FF 2020 697).
+[^121]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 603; FF 2020 697).
+[^122]: Nouvelle teneur selon l’art. 333 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^123]: Anciennement chap. 6. Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+[^124]: Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+[^125]: Abrogé par le ch. I de la LF du 21 mars 2003, avec effet au 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+[^126]: Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+[^127]: Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+[^128]: [RS 4 109; RO 1959 557, 1970 1085 art. 17 al. 1 et 3, 1979 114 art. 70]
+[^129]: [RO 1965 421]
+[^130]: [RO 1970 1085, 1975 1759, 1980 886]
+[^131]: [RO 1975 1759]
+[^132]: [RO 1980 886]
+[^133]: [RO 1985 1452]
+[^134]: Les mod. peuvent être consultées au RO 2003 4265.
+[^135]: Introduite par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+[^136]: Introduite par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er août 2008 (RO 2008 431 432; FF 2007 1149).
+[^137]: RO 2008 431
+[^138]: Introduite par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 15 nov. 2011 (RO 2011 4789; FF 2011 715).
+[^139]: Introduite par l’annexe ch. 2 de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013 (RO 2013 1493; FF 2011 6171).
+[^140]: Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+[^141]: Abrogé par le ch. I de la LF du 21 mars 2003, avec effet au 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+[^142]: ACF du 13 janv. 1993
