@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/642"
 title: "Ordonnance du 20 septembre 2013 relative à la recherche sur l'être humain à l'exception des essais cliniques (Ordonnance relative à la recherche sur l'être humain, ORH)"
 short: "ORH"
 lang: "fr"
-version: "2022-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20220526/fr/xml/fedlex-data-admin-ch-eli-cc-2013-642-20220526-fr-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2013-642-20230901-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>relative à la recherche sur l’être humain à l’exception des
 
 (Ordonnance relative à la recherche sur l’être humain, ORH)
 
-du 20 septembre 2013 (Etat le 26 mai 2022)
+du 20 septembre 2013 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -345,7 +345,7 @@ Toute opération effectuée à des fins de recherche avec du matériel biologiqu
 
 <sup>1</sup> Le matériel biologique et les données personnelles liées à la santé sont réputés correctement codés au sens de l’art. 32, al. 2, et 33, al. 2, LRH lorsqu’ils sont qualifiés d’anonymisés dans l’optique d’une personne qui n’a pas d’accès au code.
 
-<sup>2</sup> Le code doit être conservé par une personne qui est désignée dans la demande et n’est pas impliquée dans le projet de recherche, séparément du matériel biologique ou des données personnelles et conformément aux principes visés à l’art. 5, al. 1.
+<sup>2</sup> Le code doit être conservé par une personne qui est désignée dans la demande et n’est pas impliquée dans le projet de recherche, séparément du matériel biologique ou des données personnelles et conformément aux principes visés à l’art. 5, al. 1.[^11]
 
 ###### Art. 27 Conditions de décodage
 
@@ -581,7 +581,7 @@ Le Département fédéral de l’intérieur peut mettre à jour les annexes en f
 
 <sup>2</sup> L’autorité qui a autorisé un projet de recherche avant le 1<sup>er</sup> janvier 2014 peut classer un projet de recherche dans la catégorie A sur demande. En pareil cas, les obligations en matière de responsabilité, de garantie et d’annonces sont régies par le nouveau droit.
 
-<sup>3</sup> La commission d’éthique rend sa décision selon l’al. 2 en procédure simplifiée selon l’art. 6 de l’ordonnance d’organisation concernant la LRH du 20 septembre 2013[^11].
+<sup>3</sup> La commission d’éthique rend sa décision selon l’al. 2 en procédure simplifiée selon l’art. 6 de l’ordonnance d’organisation concernant la LRH du 20 septembre 2013[^12].
 
 <sup>4</sup>
 
@@ -630,7 +630,7 @@ Annexe 2
 ## 2 Documents supplémentaires requis pour les projets de recherche comportant des examens à l’aide de sources de rayonnement
 
 - 2.1 Données sur les aspects essentiels de la radioprotection, en particulier un calcul ou une estimation de la dose efficace de rayonnement, des doses délivrées aux organes et des éventuelles doses tumorales;
-- 2.2 les autorisations nécessaires en vertu de l’art. 28 de la loi du 22 mars 1991 sur la radioprotection[^12].
+- 2.2 les autorisations nécessaires en vertu de l’art. 28 de la loi du 22 mars 1991 sur la radioprotection[^13].
 
 ## 3 Documents supplémentaires requis pour les projets de recherche comportant des examens à l’aide de sources radioactives et nécessitant un avis de l’OFSP selon l’art. 19, al. 2
 
@@ -638,7 +638,7 @@ Annexe 2
 - 3.2 pour les produits radiopharmaceutiques autorisés, l’information professionnelle;
 - 3.3 pour les produits radiopharmaceutiques non autorisés, les données sur le procédé de fabrication et le contrôle qualité du produit, le nom des personnes responsables et des informations sur leurs qualifications professionnelles;
 - 3.4 le nom des personnes responsables de l’utilisation du produit radiopharmaceutique sur l’être humain et des informations sur leurs qualifications professionnelles;
-- 3.5 les données selon le formulaire de l’OFSP pour les projets de recherche de produits radiopharmaceutiques ou de substances radiomarquées[^13].
+- 3.5 les données selon le formulaire de l’OFSP pour les projets de recherche de produits radiopharmaceutiques ou de substances radiomarquées[^14].
 
 ## 4 Documents requis pour les projets de recherche portant sur la réutilisation de matériel biologique et de données personnelles liées à la santé
 
@@ -714,6 +714,7 @@ Annexe 2
 [^8]: Nouvelle expression selon l’annexe 11 ch. 5 de l’O du 26 avr. 2017 sur la radioprotection, en vigueur depuis le 1er janv. 2018 (RO 2017 4261). Il a été tenu compte de cette mod. dans tout le texte.
 [^9]: Nouvelle teneur selon l’annexe 11 ch. 5 de l’O du 26 avr. 2017 sur la radioprotection, en vigueur depuis le 1er janv. 2018 (RO 2017 4261).
 [^10]: RS 814.501
-[^11]: RS 810.308
-[^12]: RS 814.50
-[^13]: Ce formulaire peut être obtenu auprès de l’Office fédéral de la santé publique, Division de la radioprotection, 3003 Berne, ou consulté sur le site de l’office à l’adresse suivante: www.bag.admin.ch > Vivre en bonne santé > Environnement & santé > Rayonnement, radioactivité & son.
+[^11]: La mod. de l’annexe 2 ch. II 95 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023, ne concerne que les textes allemand et italien (RO 2022 568).
+[^12]: RS 810.308
+[^13]: RS 814.50
+[^14]: Ce formulaire peut être obtenu auprès de l’Office fédéral de la santé publique, Division de la radioprotection, 3003 Berne, ou consulté sur le site de l’office à l’adresse suivante: www.bag.admin.ch > Vivre en bonne santé > Environnement & santé > Rayonnement, radioactivité & son.

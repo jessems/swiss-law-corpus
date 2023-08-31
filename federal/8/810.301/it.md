@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/642"
 title: "Ordinanza del 20 settembre 2013 concernente i progetti di ricerca sull'essere umano ad eccezione delle sperimentazioni cliniche (Ordinanza sulla ricerca umana, ORUm)"
 short: "ORUm"
 lang: "it"
-version: "2022-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20220526/it/xml/fedlex-data-admin-ch-eli-cc-2013-642-20220526-it-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2013-642-20230901-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente i progetti di ricerca sull’essere umano ad <br>eccezi
 
 (Ordinanza sulla ricerca umana, ORUm)
 
-del 20 settembre 2013 (Stato 26 maggio 2022)
+del 20 settembre 2013 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -345,7 +345,7 @@ La direzione del progetto notifica alla commissione d’etica, entro 90 giorni, 
 
 <sup>1</sup> Il materiale biologico e i dati sanitari personali sono considerati correttamente codificati ai sensi degli articoli 32 capoverso 2 e 33 capoverso 2 LRUm se sono qualificati come anonimizzati nell’ottica di una persona che non ha accesso al codice.
 
-<sup>2</sup> Il codice deve essere conservato da una persona designata nella domanda che non partecipa al progetto di ricerca, separatamente dalla raccolta di materiale o di dati e conformemente ai principi di cui all’articolo 5 capoverso 1.
+<sup>2</sup> Il codice deve essere conservato da una persona designata nella domanda che non partecipa al progetto di ricerca, separatamente dal materiale biologico o dai dati personali e conformemente ai principi di cui all’articolo 5 capoverso 1.[^11]
 
 ###### Art. 27 Condizioni di decodificazione
 
@@ -581,7 +581,7 @@ Il Dipartimento federale dell’interno può aggiornare gli allegati conformemen
 
 <sup>2</sup> Su richiesta, l’autorità che ha autorizzato il progetto di ricerca prima del 1° gennaio 2014 può classificare il progetto nella categoria A. In tal caso, gli obblighi di responsabilità, garanzia e notifica sono retti dal nuovo diritto.
 
-<sup>3</sup> La commissione d’etica prende la decisione di cui al capoverso 2 secondo la procedura semplificata prevista all’articolo 6 dell’ordinanza del 20 settembre 2013[^11] sull’organizzazione relativa alla LRUm.
+<sup>3</sup> La commissione d’etica prende la decisione di cui al capoverso 2 secondo la procedura semplificata prevista all’articolo 6 dell’ordinanza del 20 settembre 2013[^12] sull’organizzazione relativa alla LRUm.
 
 <sup>4</sup>
 
@@ -630,7 +630,7 @@ Allegato 2
 ## 2 Ulteriori documenti per progetti di ricerca comprendenti esami con sorgenti di radiazioni
 
 - 2.1 Indicazioni relative ad aspetti essenziali della radioprotezione, in particolare un calcolo o una stima della dose efficace di radiazioni, delle dosi organiche e delle dosi tumorali;
-- 2.2 le licenze richieste conformemente all’articolo 28 della legge del 22 marzo 1991[^12] sulla radioprotezione.
+- 2.2 le licenze richieste conformemente all’articolo 28 della legge del 22 marzo 1991[^13] sulla radioprotezione.
 
 ## 3 Ulteriori documenti per progetti di ricerca che comprendono esami con sorgente radioattiva e richiedono un parere dell’UFSP conformemente all’articolo 19 capoverso 2
 
@@ -638,7 +638,7 @@ Allegato 2
 - 3.2 in caso di radiofarmaci omologati: l’informazione professionale;
 - 3.3 in caso di radiofarmaci non omologati: indicazioni sul procedimento di fabbricazione e sul controllo di qualità del radiofarmaco, nome delle persone responsabili e indicazioni sulle loro qualifiche specifiche;
 - 3.4 nomi delle persone responsabili dell’utilizzazione del radiofarmaco sull’essere umano e indicazioni sulle loro qualifiche specifiche;
-- 3.5 indicazioni conformemente al modulo dell’UFSP per progetti di ricerca con radiofarmaci o con sostanze contrassegnate come radioattive[^13].
+- 3.5 indicazioni conformemente al modulo dell’UFSP per progetti di ricerca con radiofarmaci o con sostanze contrassegnate come radioattive[^14].
 
 ## 4 Documenti richiesti per i progetti di ricerca per i quali sono riutilizzati materiale biologico o dati sanitari personali
 
@@ -714,6 +714,7 @@ Allegato 2
 [^8]: Nuova espr. giusta l’all. 11 n. 5 dell’O del 26 apr. 2017 sulla radioprotezione, in vigore dal 1° gen. 2018 (RU 2017 4261). Di detta mod. é tenuto conto in tutto il presente testo.
 [^9]: Nuovo testo giusta l’all. 11 n. 5 dell’O del 26 apr. 2017 sulla radioprotezione, in vigore dal 1° gen. 2018 (RU 2017 4261).
 [^10]: RS 814.501
-[^11]: RS 810.308
-[^12]: RS 814.50
-[^13]: Il modulo può essere ottenuto presso l’Ufficio federale della sanità pubblica, Divisione radioprotezione, 3003 Berna, oppure scaricato dal sito www.bag.admin.ch > Vivere in salute > Ambiente & salute > Radiazioni, radioattività & suono.
+[^11]: Nuovo testo giusta l’all. 2 n. II 95 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^12]: RS 810.308
+[^13]: RS 814.50
+[^14]: Il modulo può essere ottenuto presso l’Ufficio federale della sanità pubblica, Divisione radioprotezione, 3003 Berna, oppure scaricato dal sito www.bag.admin.ch > Vivere in salute > Ambiente & salute > Radiazioni, radioattività & suono.
