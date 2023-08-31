@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/745"
 title: "Loi fédérale du 18 juin 2004 sur les recueils du droit fédéral et la Feuille fédérale (Loi sur les publications officielles, LPubl)"
 short: "LPubl"
 lang: "fr"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2004-745-20220701-fr-xml-6.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2004-745-20230901-fr-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur les recueils du droit fédéral et la Feuille fédérale
 
 (Loi sur les publications officielles, LPubl)
 
-du 18 juin 2004 (Etat le 1<sup>er</sup> juillet 2022)
+du 18 juin 2004 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -240,34 +240,34 @@ Le Conseil fédéral arrête les mesures garantissant l’authenticité, l’int
 
 ###### Art. 16b[^41] Protection des données
 
-<sup>1</sup> Les publications au sens de la présente loi peuvent contenir des données personnelles; elles peuvent contenir en particulier des données sensibles au sens de l’art. 3, let. c, de la loi fédérale du 19 juin 1992 sur la protection des données[^42], lorsque cela est nécessaire en vertu d’une obligation de publication prévue par une loi fédérale.
+<sup>1</sup> Les publications au sens de la présente loi peuvent contenir des données personnelles; elles peuvent contenir en particulier des données sensibles au sens de l’art. 5, let. c, de la loi fédérale du 25 septembre 2020 sur la protection des données[^42], lorsque cela est nécessaire en vertu d’une obligation de publication prévue par une loi fédérale.[^43]
 
 <sup>2</sup> Les textes contenant des données sensibles ne doivent pas rester accessibles en ligne au public plus longtemps ni contenir davantage d’informations que cela n’est nécessaire au regard de leur finalité.
 
 <sup>3</sup> Le Conseil fédéral arrête les autres mesures qui sont nécessaires pour garantir la protection des données sensibles qui font l’objet d’une publication en ligne, en tenant compte de l’état de la technique.
 
-###### Art. 17[^43]
+###### Art. 17[^44]
 
-###### Art. 18[^44] Consultation
+###### Art. 18[^45] Consultation
 
 Peuvent être consultés dans les bureaux de la Chancellerie fédérale et dans ceux des services désignés par les cantons:
 
 - a. le contenu de la plate-forme;
 - b. les textes faisant l’objet d’une publication extraordinaire (art. 7, al. 4), qui ne sont pas encore publiés dans le RO.
 
-###### Art. 19[^45] Émoluments
+###### Art. 19[^46] Émoluments
 
 <sup>1</sup> La consultation de la plate-forme et la consultation au sens de l’art. 18 sont gratuites.
 
 <sup>2</sup> Le Conseil fédéral fixe les émoluments exigibles pour la remise des textes imprimés et des données électroniques visées par la présente loi.
 
-###### Art. 19a[^46] Tiers diffuseurs
+###### Art. 19a[^47] Tiers diffuseurs
 
 Le Conseil fédéral peut prévoir des conditions spéciales applicables aux tiers diffuseurs, en particulier des obligations liées à l’utilisation des données.
 
 # Section 6 Dispositions finales
 
-###### Art. 19b[^47] Exécution
+###### Art. 19b[^48] Exécution
 
 <sup>1</sup> La Chancellerie fédérale gère la plate-forme.
 
@@ -275,13 +275,13 @@ Le Conseil fédéral peut prévoir des conditions spéciales applicables aux tie
 
 ###### Art. 20 Abrogation du droit en vigueur
 
-La loi du 21 mars 1986 sur les publications officielles[^48] est abrogée.
+La loi du 21 mars 1986 sur les publications officielles[^49] est abrogée.
 
 ###### Art. 21 Modification du droit en vigueur
 
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-…[^49]
+…[^50]
 
 ###### Art. 22 Référendum et entrée en vigueur
 
@@ -289,7 +289,7 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2005[^50]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2005[^51]
 
 [^1]: RS 101
 [^2]: FF 2003 7047
@@ -333,11 +333,12 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2005[^50]
 [^40]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
 [^41]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
 [^42]: RS 235.1
-[^43]: Abrogé par le ch. I de la LF du 26 sept. 2014, avec effet au 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^44]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+[^43]: Nouvelle teneur selon l’annexe 1 ch. II 11 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^44]: Abrogé par le ch. I de la LF du 26 sept. 2014, avec effet au 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
 [^45]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^46]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+[^46]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
 [^47]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^48]: [RO 1987 600]
-[^49]: Les mod. peuvent être consultées au RO 2004 4929.
-[^50]: ACF du 17 nov. 2004
+[^48]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+[^49]: [RO 1987 600]
+[^50]: Les mod. peuvent être consultées au RO 2004 4929.
+[^51]: ACF du 17 nov. 2004
