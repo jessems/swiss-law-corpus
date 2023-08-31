@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2997_2997_2997"
 title: "Ordinanza del 16 novembre 1994 concernente l'apertura d'inventario della successione ai fini dell'imposta federale diretta (Oinv)"
 short: "Oinv"
 lang: "it"
-version: "1995-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2997_2997_2997/19950101/it/xml/fedlex-data-admin-ch-eli-cc-1994-2997_2997_2997-19950101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2997_2997_2997/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1994-2997_2997_2997-20230901-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza<br>concernente l’apertura dell’inventario <br>della successione ai fini dell’imposta federale diretta
 
-(Oinv)**[^1]**
+(Oinv)[^1]
 
-del 16 novembre 1994 (Stato 1° gennaio 1995)
+del 16 novembre 1994 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -47,7 +47,7 @@ L’inventario serve ad accertare i beni appartenenti alla successione.
 
 Possono essere equiparati a un inventario per fini fiscali:
 
-- a. il conto di chiusura allestito dal tutore al decesso del pupillo (art. 451 CC[^3]);
+- a.[^3] il conto finale allestito dal tutore al decesso di un minorenne sotto tutela o dal curatore al decesso di una persona sotto curatela (art. 327*c* cpv. 2 e 425 del Codice civile [CC][^4]);
 - b. l’inventario confezionato a titolo di provvedimento assicurativo (art. 553 CC) e quello compilato nell’ambito del beneficio d’inventario (art. 580 segg. CC).
 
 <sup>2</sup> Eventualmente, l’autorità incaricata dell’inventario completa queste compilazioni.
@@ -72,7 +72,7 @@ Tutti gli ufficiali pubblici che collaborano all’allestimento dell’inventari
 
 <sup>1</sup> L’ufficio di stato civile dell’ultimo domicilio o dell’ultima dimora fiscale del defunto avvisa del decesso, entro un termine di otto giorni, l’autorità incaricata dell’inventario.
 
-<sup>2</sup> Se una persona muore fuori del suo ultimo domicilio o dimora fiscale, l’ufficio di stato civile che stila l’atto di morte l’annuncia entro otto giorni all’ufficio di stato civile dell’ultimo domicilio o dell’ultima dimora fiscale, nel senso dell’articolo 120 capoverso 1 numero 2 dell’ordinanza del 1° giugno 1953[^4] sullo stato civile.
+<sup>2</sup> ...[^5]
 
 <sup>3</sup> L’autorità incaricata dell’inventario allega all’incartamento dell’inventario l’avviso previsto nel capoverso 1 con la menzione del giorno del suo ricevimento.
 
@@ -88,7 +88,7 @@ Se vengono apposti sigilli prima dell’apertura dell’inventario secondo le di
 
 ###### Art. 10 Obbligo degli eredi e dei terzi
 
-<sup>1</sup> Uno almeno degli eredi che hanno l’esercizio dei diritti civili e i rappresentanti legali degli eredi minorenni o sotto tutela assistono all’apertura dell’inventario.
+<sup>1</sup> Uno almeno degli eredi che hanno l’esercizio dei diritti civili e i rappresentanti legali degli eredi che hanno un esercizio limitato dei diritti civili o che non hanno alcun esercizio di tali diritti assistono all’apertura dell’inventario.[^6]
 
 <sup>2</sup>
 
@@ -268,7 +268,7 @@ L’autorità incaricata di apporre i sigilli tiene aggiornato un registro di co
 
 <sup>2</sup> Essa allestisce un attestato che precisa se i sigilli erano o no intatti al momento della loro levata. Allega questo attestato all’inventario.
 
-<sup>3</sup> Se al momento della levata i sigilli sono danneggiati, l’autorità incaricata dell’inventario stabilisce immediatamente se, da chi e in quali circostanze furono commessi atti illeciti. Essa registra il risultato dell’inchiesta in un verbale. A seconda dei casi, sporge denuncia penale per rottura di sigilli (art. 290 CP[^5]).
+<sup>3</sup> Se al momento della levata i sigilli sono danneggiati, l’autorità incaricata dell’inventario stabilisce immediatamente se, da chi e in quali circostanze furono commessi atti illeciti. Essa registra il risultato dell’inchiesta in un verbale. A seconda dei casi, sporge denuncia penale per rottura di sigilli (art. 290 CP[^7]).
 
 ###### Art. 35 Apposizione dei sigilli in corso d’inventario
 
@@ -280,7 +280,7 @@ L’autorità incaricata di apporre i sigilli tiene aggiornato un registro di co
 
 ###### Art. 36 Diritto previgente: abrogazione
 
-L’ordinanza del Dipartimento federale delle finanze e delle dogane del 7 dicembre 1944[^6] concernente l’apertura d’inventario della successione ai fini dell’imposta federale diretta è abrogata.
+L’ordinanza del Dipartimento federale delle finanze e delle dogane del 7 dicembre 1944[^8] concernente l’apertura d’inventario della successione ai fini dell’imposta federale diretta è abrogata.
 
 ###### Art. 37 Disposizione transitoria
 
@@ -292,7 +292,9 @@ La presente ordinanza entra in vigore il 1° gennaio 1995.
 
 [^1]: RU 1995 1770
 [^2]: RS 642.11
-[^3]: RS 210
-[^4]: RS 211.112.1
-[^5]: RS 311.0
-[^6]: [CS 6 406; RU 1982 1587]
+[^3]: Nuovo testo giusta il n. I dell’O del 9 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 304).
+[^4]: RS 210
+[^5]: Abrogato dal n. I dell’O del 9 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 304).
+[^6]: Nuovo testo giusta il n. I dell’O del 9 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 304).
+[^7]: RS 311.0
+[^8]: [CS 6 406; RU 1982 1587]
