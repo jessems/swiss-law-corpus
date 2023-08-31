@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Ordinanza 1 del 10 maggio 2000 concernente la legge sul lavoro (OLL 1)"
 short: "OLL 1"
 lang: "it"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2000-243-20220401-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2000-243-20230901-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza 1<br>concernente la legge sul lavoro
 
 (OLL 1)
 
-del 10 maggio 2000 (Stato 1° aprile 2022)
+del 10 maggio 2000 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 40 della legge del 13 marzo 1964[^1] sul lavoro (legge, LL);<br>visto l’articolo 83 capoverso 2 della legge federale del 20 marzo 1981[^2] <br>sull’assicurazione contro gli infortuni (LAINF)<br>e l’articolo 16 capoverso 2 della legge federale del 19 giugno 1992[^3] <br>sulla protezione dei dati (LPD),
+visto l’articolo 40 della legge del 13 marzo 1964[^1] sul lavoro (legge, LL);<br>visto l’articolo 83 capoverso 2 della legge federale del 20 marzo 1981[^2] sull’assicurazione contro gli infortuni (LAINF);<br>visto l’articolo 33 della legge federale del 25 settembre 2020[^3] sulla protezione dei dati (LPD),[^4]
 
 ordina:
 
@@ -40,7 +40,7 @@ Sono grandi aziende del commercio al minuto le aziende che, nello stesso edifici
 
 ## Sezione 2: Campo di applicazione aziendale
 
-###### Art. 3[^4]
+###### Art. 3[^5]
 
 ###### Art. 4 Aziende federali, cantonali e comunali (art. 2 cpv. 2 LL)
 
@@ -50,7 +50,7 @@ La legge è applicabile in particolare alle aziende federali, cantonali e comuna
 - b. adibite al trasporto di persone o cose, fatto salvo l’articolo 2 capoverso 1 lettera b della legge;
 - c. adibite allo sgombero, all’incinerazione o alla trasformazione delle immondizie e a quelle di approvvigionamento di acqua e di depurazione delle acque.
 
-###### Art. 4a[^5] Istituti ospedalieri e cliniche pubblici
+###### Art. 4a[^6] Istituti ospedalieri e cliniche pubblici
 
 <sup>1</sup> La legge è applicabile agli istituti ospedalieri e alle cliniche pubblici nell’ambito dei rapporti di lavoro che li legano ai medici assistenti.
 
@@ -83,7 +83,7 @@ Sono aziende prevalentemente adibite alla produzione delle piante le aziende nel
 - b. coltura di piante in vaso e di fiori da recidere;
 - c. vivai e frutticoltura, comprese le piante erbacee e gli arbusti.
 
-<sup>2</sup> ...[^6]
+<sup>2</sup> ...[^7]
 
 ###### Art. 7 Istituti e enti di diritto pubblico (art. 2 cpv. 2 e 71 lett. b LL)
 
@@ -91,7 +91,7 @@ Sono aziende prevalentemente adibite alla produzione delle piante le aziende nel
 
 <sup>2</sup> I lavoratori vincolati da un rapporto di lavoro di diritto privato a un’azienda di cui al capoverso 1 soggiacciono alle disposizioni della legge anche in materia di durata del lavoro e del riposo, sempreché lo statuto sulla funzione pubblica non preveda disposizioni più favorevoli.
 
-<sup>3</sup> Sono fatti salvi gli articoli 4 e 4*a*.[^7]
+<sup>3</sup> Sono fatti salvi gli articoli 4 e 4*a*.[^8]
 
 ## Sezione 4: Eccezioni al campo di applicazione personale
 
@@ -106,7 +106,7 @@ Il personale di organizzazioni internazionali o di amministrazioni pubbliche di 
 - c. il personale di organizzazioni internazionali con cui la Svizzera ha stipulato un accordo di sede;
 - d. il personale delle amministrazioni pubbliche estere e delle aziende estere concessionarie di trasporti ferroviari, marittimi e aerei, fatte salve le disposizioni deroganti di accordi internazionali.
 
-<sup>2</sup> D’intesa con la Direzione del diritto internazionale pubblico del Dipartimento federale degli affari esteri, la Segreteria di Stato dell’economia (SECO)[^8] stabilisce un elenco delle organizzazioni che adempiono i presupposti conformemente al capoverso 1 lettere b e c.
+<sup>2</sup> D’intesa con la Direzione del diritto internazionale pubblico del Dipartimento federale degli affari esteri, la Segreteria di Stato dell’economia (SECO)[^9] stabilisce un elenco delle organizzazioni che adempiono i presupposti conformemente al capoverso 1 lettere b e c.
 
 ###### Art. 9 Ufficio direttivo elevato (art. 3 lett. d LL)
 
@@ -124,9 +124,9 @@ Esercita un ufficio direttivo elevato chiunque, sulla base della sua posizione n
 
 Un’attività artistica indipendente nell’ambito di un rapporto di lavoro sussiste allorquando il lavoratore che esercita tale attività dispone di ampia libertà riguardo alla strutturazione, all’esecuzione e alla ripartizione del lavoro.
 
-###### Art. 12 Educatori e assistenti sociali[^9] (art. 3 lett. e LL)
+###### Art. 12 Educatori e assistenti sociali[^10] (art. 3 lett. e LL)
 
-<sup>1</sup> ...[^10]
+<sup>1</sup> ...[^11]
 
 <sup>2</sup> Sono considerate educatori le persone con una formazione pedagogica specializzata riconosciuta o con una formazione di base e una formazione complementare equivalenti.
 
@@ -144,7 +144,7 @@ Un’attività artistica indipendente nell’ambito di un rapporto di lavoro sus
 
 <sup>3</sup> A seguito del viaggio di ritorno da un luogo di lavoro esterno ai sensi del capoverso 2, lo spazio della durata giornaliera del lavoro oppure la durata massima del lavoro settimanale possono essere superati; il tempo di riposo giornaliero di 11 ore inizia così a decorrere soltanto dopo che il lavoratore è giunto nel suo luogo di domicilio.
 
-<sup>3bis</sup> Per i viaggi di servizio all’estero è considerato tempo di lavoro il tragitto di andata e ritorno effettuato in Svizzera almeno secondo le condizioni previste al capoverso 2. Se il viaggio di andata e ritorno si svolge completamente o in parte di notte o di domenica, per l’occupazione del lavoratore non è richiesta alcuna autorizzazione. Il riposo giornaliero di 11 ore deve essere accordato immediatamente dopo il viaggio di ritorno e inizia a decorrere soltanto dopo che il lavoratore è giunto nel suo luogo di domicilio.[^11]
+<sup>3bis</sup> Per i viaggi di servizio all’estero è considerato tempo di lavoro il tragitto di andata e ritorno effettuato in Svizzera almeno secondo le condizioni previste al capoverso 2. Se il viaggio di andata e ritorno si svolge completamente o in parte di notte o di domenica, per l’occupazione del lavoratore non è richiesta alcuna autorizzazione. Il riposo giornaliero di 11 ore deve essere accordato immediatamente dopo il viaggio di ritorno e inizia a decorrere soltanto dopo che il lavoratore è giunto nel suo luogo di domicilio.[^12]
 
 <sup>4</sup> Il tempo che un lavoratore dedica al perfezionamento professionale o alla formazione continua sia su ordine del datore di lavoro sia a causa della propria attività professionale, sulla base di una disposizione legale, è considerato tempo di lavoro.
 
@@ -171,7 +171,7 @@ Eccezionalmente, un lavoratore può essere di picchetto al massimo 14 giorni nel
 
 ###### Art. 16 Ripartizione delle ore di lavoro (art. 9–15a, 18–21, 25 cpv. 2, e 31 LL)
 
-<sup>1</sup> La settimana ai sensi di legge (settimana lavorativa) inizia il lunedì alle 00.00 e termina la domenica alle 24.00.[^12]
+<sup>1</sup> La settimana ai sensi di legge (settimana lavorativa) inizia il lunedì alle 00.00 e termina la domenica alle 24.00.[^13]
 
 <sup>2</sup> La settimana lavorativa del singolo lavoratore non può eccedere cinque giorni lavorativi e mezzo. Essa può essere estesa a sei giorni lavorativi, a condizione che le semigiornate libere settimanali siano sommate per quattro settimane al massimo con il consenso del lavoratore.
 
@@ -298,7 +298,7 @@ Il lavoro straordinario può essere svolto anche di notte o la domenica ed ecced
 
 ## Sezione 5: Presupposti per il lavoro notturno e domenicale e per il lavoro continuo
 
-###### Art. 27[^13] Urgente bisogno (art. 17, 19 e 24 LL)
+###### Art. 27[^14] Urgente bisogno (art. 17, 19 e 24 LL)
 
 <sup>1</sup>
 
@@ -325,7 +325,7 @@ Sussiste un urgente bisogno di ricorrere al lavoro notturno ai sensi dell’arti
 - b. non richiede più di un’ora di lavoro all’inizio o al termine del lavoro notturno; e
 - c. così può evitare di svolgere altro lavoro notturno fra le 24.00 e le 05.00.
 
-###### Art. 28[^14] Indispensabilità del lavoro notturno e domenicale (art. 17, 19 e 24 LL)
+###### Art. 28[^15] Indispensabilità del lavoro notturno e domenicale (art. 17, 19 e 24 LL)
 
 <sup>1</sup>
 
@@ -377,9 +377,9 @@ In caso di lavoro notturno temporaneo, una durata del lavoro di 10 ore, comprese
 
 <sup>1</sup>
 
-Il lavoro notturno durante più di sei settimane e fino a 12 settimane al massimo senza alternanza con il lavoro diurno conformemente all’articolo 25 capoverso 3 della legge è ammesso purché:[^15]
+Il lavoro notturno durante più di sei settimane e fino a 12 settimane al massimo senza alternanza con il lavoro diurno conformemente all’articolo 25 capoverso 3 della legge è ammesso purché:[^16]
 
-- a.[^16] esso sia indispensabile per ragioni aziendali o la maggioranza dei lavoratori interessati chieda per scritto di rinunciare all’alternanza tra lavoro diurno e notturno poiché tale alternanza non è per loro accettabile, in particolare per ragioni personali o familiari;
+- a.[^17] esso sia indispensabile per ragioni aziendali o la maggioranza dei lavoratori interessati chieda per scritto di rinunciare all’alternanza tra lavoro diurno e notturno poiché tale alternanza non è per loro accettabile, in particolare per ragioni personali o familiari;
 - b. il lavoratore abbia dato il suo consenso per scritto; e
 - c. nello spazio di 24 settimane, i periodi di lavoro diurno abbiano complessivamente almeno la stessa durata dei periodi di lavoro notturno.
 
@@ -389,14 +389,14 @@ Il lavoro notturno durante più di 12 settimane senza alternanza conformemente a
 
 - a. esso sia indispensabile per ragioni aziendali o la maggioranza dei lavoratori interessati chieda per scritto di rinunciare all’alternanza tra lavoro diurno e notturno poiché tale alternanza non è per loro accettabile, in particolare per ragioni personali o familiari;
 - b. il lavoratore abbia dato il suo consenso per scritto; e
-- c. i presupposti giusta l’articolo 29 capoverso 1 lettere a–d siano adempiuti.[^17]
+- c. i presupposti giusta l’articolo 29 capoverso 1 lettere a–d siano adempiuti.[^18]
 
 <sup>2bis</sup>
 
 Vi è indispensabilità per ragioni aziendali secondo i capoversi 1 lettera a e 2 lettera a se:
 
 - a. si tratta di un lavoro notturno per il quale non esiste un lavoro diurno e serale corrispondente; oppure
-- b. nel mercato del lavoro ordinario non può essere reclutato sufficiente personale qualificato per costituire squadre da impiegare in alternanza.[^18]
+- b. nel mercato del lavoro ordinario non può essere reclutato sufficiente personale qualificato per costituire squadre da impiegare in alternanza.[^19]
 
 <sup>3</sup>
 
@@ -438,7 +438,7 @@ Sono considerati equivalenti altri tempi di riposo compensativi nell’ambito di
 - a. che accordano specialmente al lavoratore occupato durante la notte un supplemento di tempo libero in compensazione del lavoro svolto; e
 - b. la cui durata complessiva equivale al tempo di riposo supplementare del 10 per cento.
 
-###### Art. 32a[^19] Supplemento salariale e riposo compensativo in caso di lavoro domenicale e nei giorni festivi (art. 19 cpv. 3 LL)
+###### Art. 32a[^20] Supplemento salariale e riposo compensativo in caso di lavoro domenicale e nei giorni festivi (art. 19 cpv. 3 LL)
 
 <sup>1</sup> Svolge lavoro domenicale temporaneo il lavoratore che, in un anno civile, lavora fino a sei domeniche, compresi i giorni festivi legali.
 
@@ -471,7 +471,7 @@ Sono considerati equivalenti altri tempi di riposo compensativi nell’ambito di
 In caso di sistemi di organizzazione del tempo di lavoro a tre o più squadre che prevedono la partecipazione del lavoratore a tutte le squadre, vale quanto segue:
 
 - a. la durata di una squadra non può superare 10 ore, pause incluse;
-- b.[^20] la rotazione delle squadre si effettua dal mattino verso la sera e dalla sera verso la notte (rotazione in avanti); una rotazione in senso inverso è ammessa solo in via eccezionale, se la maggioranza dei lavoratori interessati ne fa richiesta scritta;
+- b.[^21] la rotazione delle squadre si effettua dal mattino verso la sera e dalla sera verso la notte (rotazione in avanti); una rotazione in senso inverso è ammessa solo in via eccezionale, se la maggioranza dei lavoratori interessati ne fa richiesta scritta;
 - c. il lavoro straordinario giusta l’articolo 25 è ammesso solo in giorni feriali abitualmente liberi, sempreché non coincidano con un periodo di riposo o di riposo compensativo legale.
 
 ###### Art. 35 Rinuncia alla rotazione delle squadre in caso di lavoro diurno e di lavoro notturno (art. 25 cpv. 3 LL)
@@ -524,14 +524,14 @@ A condizione che la domenica comprenda il periodo che va dalle 23.00 di sabato a
 L’occupazione di lavoratori in squadre durante il fine settimana fra il giovedì sera (alle 20.00) e il lunedì mattina (dalle 05.00 alle 07.00) è ammessa purché:
 
 - a. i lavoratori, fatta eccezione per casi eccezionali quali le sostituzioni in caso di ferie, durante il restante periodo della settimana non esercitino altra attività lucrativa quali lavoratori;
-- b.[^21] nessuna squadra imponga al lavoratore più di 10 ore di lavoro su un periodo di 12 ore; un lavoratore che svolge in una notte 10 ore di lavoro su un periodo di 12 ore può essere occupato al massimo per tre notti;
+- b.[^22] nessuna squadra imponga al lavoratore più di 10 ore di lavoro su un periodo di 12 ore; un lavoratore che svolge in una notte 10 ore di lavoro su un periodo di 12 ore può essere occupato al massimo per tre notti;
 - c. la durata del riposo giornaliero di 11 ore non sia ridotta;
 - d. il lavoratore non sia chiamato a svolgere lavoro straordinario giusta l’articolo 25; e
 - e. il lavoratore disponga di almeno cinque giornate libere che cadono di domenica nel corso di un anno civile.
 
 ## Sezione 10: Permessi concernenti la durata del lavoro
 
-###### Art. 40[^22] Criteri distintivi per la competenza in materia di permessi (art. 17, 19 e 24 LL)
+###### Art. 40[^23] Criteri distintivi per la competenza in materia di permessi (art. 17, 19 e 24 LL)
 
 <sup>1</sup> Il lavoro notturno o domenicale è considerato temporaneo ai sensi degli articoli 17 e 19 della legge quando riguarda impieghi di durata limitata che non superano nel singolo caso sei mesi. Se un impiego si protrae inaspettatamente oltre i sei mesi e il ritardo non è imputabile all’azienda, l’autorità cantonale può prolungare il permesso di tre mesi al massimo.
 
@@ -542,7 +542,7 @@ Il lavoro notturno o domenicale è considerato regolare o periodico quando:
 - a. il volume dello stesso supera il limite di cui al capoverso 1; o
 - b. riguarda impieghi di natura regolare e che si ripetono per vari anni civili per lo stesso motivo; fa eccezione il lavoro notturno o domenicale svolto nell’ambito di impieghi di cui all’articolo 27 capoverso 2.
 
-###### Art. 41[^23] Domanda (art. 49 LL)
+###### Art. 41[^24] Domanda (art. 49 LL)
 
 <sup>1</sup>
 
@@ -561,7 +561,7 @@ La domanda deve essere presentata per scritto ed essere sufficientemente motivat
 - d. la durata richiesta del permesso;
 - e. la conferma del consenso del lavoratore;
 - f. la conferma che è stata o sarà effettuata una visita medica relativa all’idoneità del lavoratore, sempreché tale visita sia prevista dalla legge o da un’ordinanza;
-- g. la prova dell’urgente bisogno o dell’indispensabilità e, in caso di domanda per un permesso concernente i giovani, anche la prova dell’osservanza delle condizioni di cui agli articoli 12 capoverso 1 e 13 capoverso 1 dell’ordinanza del 28 settembre 2007[^24] sulla protezione dei giovani lavoratori;
+- g. la prova dell’urgente bisogno o dell’indispensabilità e, in caso di domanda per un permesso concernente i giovani, anche la prova dell’osservanza delle condizioni di cui agli articoli 12 capoverso 1 e 13 capoverso 1 dell’ordinanza del 28 settembre 2007[^25] sulla protezione dei giovani lavoratori;
 - h. l’assenso di terzi, sempreché sia previsto dalla legge o da un’ordinanza.
 
 ###### Art. 42 Rilascio del permesso (art. 49 LL)
@@ -573,7 +573,7 @@ Il permesso concernente la durata del lavoro indica:
 - a. la base legale;
 - b. l’azienda o la parte d’azienda oppure il tipo di attività;
 - c. il motivo;
-- d.[^25] il numero totale dei lavoratori interessati e, trattandosi di lavoro a squadre e di lavoro continuo, il loro numero nelle singole squadre;
+- d.[^26] il numero totale dei lavoratori interessati e, trattandosi di lavoro a squadre e di lavoro continuo, il loro numero nelle singole squadre;
 - e. i giorni, notti od ore permessi, l’orario permesso, la durata del riposo e le pause da osservare, la rotazione delle squadre ed eventuali deroghe;
 - f. eventuali oneri e condizioni a tutela del lavoratore;
 - g. il campo di applicazione geografico se il permesso riguarda più Cantoni.
@@ -606,19 +606,19 @@ Il permesso concernente la durata del lavoro indica:
 
 <sup>2</sup> Il lavoratore può far valere il suo diritto alla visita medica e alla consulenza a intervalli regolari di due anni. Dopo il compimento dei 45 anni, il lavoratore può far valere questo diritto a intervalli di un anno.
 
-###### Art. 45[^26] Visita medica e consulenza obbligatorie (art. 6 cpv. 2 e 17c cpv. 2 e 3 LL)
+###### Art. 45[^27] Visita medica e consulenza obbligatorie (art. 6 cpv. 2 e 17c cpv. 2 e 3 LL)
 
 <sup>1</sup>
 
 La visita medica e la consulenza sono obbligatorie per i giovani che svolgono, regolarmente o periodicamente, un lavoro notturno nonché per i lavoratori che svolgono, regolarmente o periodicamente, un lavoro notturno composto in gran parte di attività difﬁcoltose o pericolose o che sono esposti a situazioni difﬁcoltose o pericolose. Sono considerate attività o situazioni difficoltose o pericolose quelle che impongono:
 
 - a. rumori che nuocciono all’udito, forti vibrazioni e lavori a temperature calde o fredde;
-- b. inquinanti atmosferici se la loro concentrazione eccede il 50 per cento della concentrazione massima ammissibile sul posto di lavoro per le sostanze nocive alla salute secondo le direttive dell’Istituto nazionale svizzero di assicurazione contro gli infortuni emesse sulla base dell’articolo 50 capoverso 3 dell’ordinanza del 19 dicembre 1983[^27] sulla prevenzione degli infortuni;
+- b. inquinanti atmosferici se la loro concentrazione eccede il 50 per cento della concentrazione massima ammissibile sul posto di lavoro per le sostanze nocive alla salute secondo le direttive dell’Istituto nazionale svizzero di assicurazione contro gli infortuni emesse sulla base dell’articolo 50 capoverso 3 dell’ordinanza del 19 dicembre 1983[^28] sulla prevenzione degli infortuni;
 - c. sollecitazioni eccessive di natura fisica, psichica e mentale;
 - d. un’attività isolata in un’azienda o in una parte dell’azienda;
 - e. una durata prolungata del lavoro notturno o il lavoro notturno senza alternanza con il lavoro diurno.
 
-<sup>2</sup> La visita medica e la consulenza precedono, la prima volta, l’inizio di un’attività elencata nel capoverso 1 e successivamente si svolgono ogni due anni. Possono coincidere con la visita di controllo di idoneità alla guida prevista all’articolo 27 dell’ordinanza del 27 ottobre 1976[^28] sull’ammissione alla circolazione, se quest’ultima prevede gli elementi determinanti per la valutazione dell’idoneità al lavoro notturno. In questo caso, l’intervallo tra le singole visite mediche e consulenze può essere prolungato di un anno al massimo.
+<sup>2</sup> La visita medica e la consulenza precedono, la prima volta, l’inizio di un’attività elencata nel capoverso 1 e successivamente si svolgono ogni due anni. Possono coincidere con la visita di controllo di idoneità alla guida prevista all’articolo 27 dell’ordinanza del 27 ottobre 1976[^29] sull’ammissione alla circolazione, se quest’ultima prevede gli elementi determinanti per la valutazione dell’idoneità al lavoro notturno. In questo caso, l’intervallo tra le singole visite mediche e consulenze può essere prolungato di un anno al massimo.
 
 <sup>3</sup> Il medico incaricato della visita comunica le sue conclusioni quanto all’idoneità o all’inidoneità al lavoratore interessato e al datore di lavoro.
 
@@ -639,7 +639,7 @@ In caso di lavoro notturno, il datore di lavoro deve, quali ulteriori misure, in
 
 # Capitolo 4: ...
 
-###### Art. 47 a 59[^29]
+###### Art. 47 a 59[^30]
 
 # Capitolo 5: Protezione speciale delle donne
 
@@ -655,7 +655,7 @@ Alle madri allattanti devono essere concessi i tempi necessari all’allattament
 
 - a. per una durata del lavoro giornaliero fino a quattro ore: almeno 30 minuti;
 - b. per una durata del lavoro giornaliero superiore a quattro ore: almeno 60 minuti;
-- c. per una durata del lavoro giornaliero superiore a sette ore: almeno 90 minuti.[^30]
+- c. per una durata del lavoro giornaliero superiore a sette ore: almeno 90 minuti.[^31]
 
 ###### Art. 61 Alleviamento dei compiti (art. 35 LL)
 
@@ -669,7 +669,7 @@ Alle madri allattanti devono essere concessi i tempi necessari all’allattament
 
 <sup>1</sup> Il datore di lavoro può occupare donne incinte e madri allattanti nei lavori pericolosi o gravosi soltanto se, in base a una valutazione dei rischi, non risultano minacce concrete per la salute della madre e del bambino o se è possibile ovviare a tali minacce mediante adeguate misure di protezione. Sono fatti salvi ulteriori motivi di esclusione di cui al capoverso 4.
 
-<sup>2</sup> Se soltanto mediante l’adozione di adeguate misure di protezione è possibile eliminare minacce pericolose per la salute della madre e del bambino, l’efficacia di queste misure deve essere verificata periodicamente, almeno ogni trimestre. Se l’obiettivo di protezione non viene raggiunto, occorre procedere conformemente agli articoli 64 capoverso 3 e 65 della presente ordinanza.[^31]
+<sup>2</sup> Se soltanto mediante l’adozione di adeguate misure di protezione è possibile eliminare minacce pericolose per la salute della madre e del bambino, l’efficacia di queste misure deve essere verificata periodicamente, almeno ogni trimestre. Se l’obiettivo di protezione non viene raggiunto, occorre procedere conformemente agli articoli 64 capoverso 3 e 65 della presente ordinanza.[^32]
 
 <sup>3</sup>
 
@@ -684,11 +684,11 @@ Sono considerati lavori pericolosi o gravosi per le donne incinte e le madri all
 - g. i lavori sottoposti agli effetti di sostanze nocive o di microrganismi;
 - h. i lavori nell’ambito di sistemi di organizzazione del tempo di lavoro che, per esperienza, portano a un forte aggravio.
 
-<sup>4</sup> Il Dipartimento federale dell’economia, della formazione e della ricerca[^32] stabilisce in un’ordinanza i criteri di valutazione dei lavori pericolosi o gravosi elencati nel capoverso 3. Esso definisce inoltre le sostanze, i microrganismi e i lavori che, per esperienza e per lo stato della scienza, presentano un potenziale di pericolo particolarmente elevato per la madre e il bambino e per i quali è vietata ogni occupazione di donne incinte e di madri allattanti.
+<sup>4</sup> Il Dipartimento federale dell’economia, della formazione e della ricerca[^33] stabilisce in un’ordinanza i criteri di valutazione dei lavori pericolosi o gravosi elencati nel capoverso 3. Esso definisce inoltre le sostanze, i microrganismi e i lavori che, per esperienza e per lo stato della scienza, presentano un potenziale di pericolo particolarmente elevato per la madre e il bambino e per i quali è vietata ogni occupazione di donne incinte e di madri allattanti.
 
 ###### Art. 63 Valutazione dei rischi e informazione (art. 35 e 48 LL)
 
-<sup>1</sup> Un’azienda con lavori pericolosi o gravosi per la madre e il bambino giusta l’articolo 62 deve, mediante un esperto competente, procedere alla valutazione dei rischi secondo i principi dell’articolo 11*a* segg. dell’ordinanza del 19 dicembre 1983[^33] sulla prevenzione degli infortuni e delle malattie professionali e alle prescrizioni specifiche sul ricorso a specialisti in caso di maternità.
+<sup>1</sup> Un’azienda con lavori pericolosi o gravosi per la madre e il bambino giusta l’articolo 62 deve, mediante un esperto competente, procedere alla valutazione dei rischi secondo i principi dell’articolo 11*a* segg. dell’ordinanza del 19 dicembre 1983[^34] sulla prevenzione degli infortuni e delle malattie professionali e alle prescrizioni specifiche sul ricorso a specialisti in caso di maternità.
 
 <sup>2</sup> La valutazione dei rischi è effettuata prima dell’assunzione di donne in un’azienda o in una parte dell’azienda giusta l’articolo 62 e in occasione di ogni modifica importante delle condizioni di lavoro.
 
@@ -697,7 +697,7 @@ Sono considerati lavori pericolosi o gravosi per le donne incinte e le madri all
 Il risultato della valutazione dei rischi e le misure di protezione proposte dagli specialisti devono essere registrati per scritto. Nella valutazione dei rischi occorre osservare:
 
 - a. le prescrizioni giusta l’articolo 62 capoverso 4;
-- b. le prescrizioni dell’ordinanza 3 del 18 agosto 1993[^34] concernente la legge; e
+- b. le prescrizioni dell’ordinanza 3 del 18 agosto 1993[^35] concernente la legge; e
 - c. l’ordinanza del 19 dicembre 1983 sulla prevenzione degli infortuni e delle malattie professionali.
 
 <sup>4</sup> Il datore di lavoro deve provvedere a informare e istruire, in modo tempestivo, esauriente e adeguato, le donne che svolgono lavori gravosi e pericolosi sui pericoli e i provvedimenti connessi con la gravidanza e la maternità.
@@ -717,13 +717,13 @@ Il datore di lavoro deve trasferire una donna incinta o una madre allattante a u
 - a. la valutazione dei rischi rivela un pericolo per la sicurezza e la salute della mamma o del bambino, e non può essere adottata alcuna misura di protezione adeguata; o se
 - b. è accertato che la donna in questione utilizza sostanze, microrganismi o svolge lavori connessi con un elevato potenziale di pericolo giusta l’articolo 62 capoverso 4.
 
-###### Art. 65[^35] Lavori vietati durante la maternità (art. 35 LL)
+###### Art. 65[^36] Lavori vietati durante la maternità (art. 35 LL)
 
 Se non è possibile un trasferimento giusta l’articolo 64 capoverso 3, la donna in questione non può più essere occupata nell’azienda o nella parte d’azienda interessata dal pericolo.
 
-###### Art. 66 Lavori sotterranei nelle miniere[^36] (art. 36a LL)
+###### Art. 66 Lavori sotterranei nelle miniere[^37] (art. 36a LL)
 
-è vietato impiegare donne in lavori sotterranei nelle miniere, salvo che si tratti di:[^37]
+è vietato impiegare donne in lavori sotterranei nelle miniere, salvo che si tratti di:[^38]
 
 - a. attività scientifiche;
 - b. servizi di pronto soccorso o di assistenza medica urgente;
@@ -736,7 +736,7 @@ Se non è possibile un trasferimento giusta l’articolo 64 capoverso 3, la donn
 
 ###### Art. 67 Regolamento aziendale stabilito per convenzione o emanato dal datore di lavoro (art. 37 LL)
 
-<sup>1</sup> La delegazione dei lavoratori è eletta liberamente se l’elezione è avvenuta secondo i principi degli articoli 5–7 della legge del 17 dicembre 1993[^38] sulla partecipazione.
+<sup>1</sup> La delegazione dei lavoratori è eletta liberamente se l’elezione è avvenuta secondo i principi degli articoli 5–7 della legge del 17 dicembre 1993[^39] sulla partecipazione.
 
 <sup>2</sup> Se il regolamento aziendale è emanato dal datore di lavoro, un esemplare è affisso nell’azienda in luogo ben visibile o è distribuito ai lavoratori. Entro quattro settimane, i lavoratori possono esprimere per scritto il loro parere o devono essere ascoltati personalmente dal datore di lavoro.
 
@@ -744,7 +744,7 @@ Se non è possibile un trasferimento giusta l’articolo 64 capoverso 3, la donn
 
 <sup>1</sup> Il regolamento aziendale va affisso nell’azienda in luogo ben visibile o distribuito ai lavoratori.
 
-<sup>2</sup> Esso va inviato all’autorità cantonale.[^39]
+<sup>2</sup> Esso va inviato all’autorità cantonale.[^40]
 
 ## Sezione 2: Ulteriori obblighi nei confronti dei lavoratori
 
@@ -795,7 +795,7 @@ Gli elenchi e gli atti devono contenere i dati necessari all’esecuzione della 
 
 <sup>3</sup> Gli organi d’esecuzione e di vigilanza possono consultare elenchi e atti supplementari, sempreché sia necessario per l’adempimento dei loro compiti. Se necessario ai fini dell’inchiesta, l’autorità competente può disporne. Al termine dell’inchiesta, essi vanno restituiti al datore di lavoro.
 
-###### Art. 73a[^40] Rinuncia alla registrazione della durata del lavoro (art. 46 LL)
+###### Art. 73a[^41] Rinuncia alla registrazione della durata del lavoro (art. 46 LL)
 
 <sup>1</sup>
 
@@ -818,7 +818,7 @@ Il contratto collettivo di lavoro deve essere sottoscritto dalla maggioranza del
 
 <sup>5</sup> Il datore di lavoro tiene a disposizione delle autorità d’esecuzione e di vigilanza il contratto collettivo di lavoro, le convenzioni di rinuncia individuali e un elenco dei lavoratori che hanno rinunciato alla registrazione della durata del lavoro e nel quale è riportato anche il loro reddito annuo lordo.
 
-###### Art. 73b[^41] Registrazione semplificata della durata del lavoro (art. 46 LL)
+###### Art. 73b[^42] Registrazione semplificata della durata del lavoro (art. 46 LL)
 
 <sup>1</sup> La rappresentanza dei lavoratori di un settore o di un’azienda o, in sua assenza, la maggioranza dei lavoratori di un’azienda può convenire con il datore di lavoro che, per i lavoratori liberi di stabilire in misura significativa i propri orari di lavoro, debba essere registrata unicamente la durata giornaliera del lavoro effettivamente svolto. In caso di lavoro notturno e domenicale vanno inoltre documentati l’inizio e la fine degli impieghi.
 
@@ -848,7 +848,7 @@ La convenzione deve prevedere quanto segue:
 
 <sup>1</sup>
 
-La SECO è il servizio della Confederazione preposto alla protezione dei lavoratori. Esso esplica in particolare i seguenti compiti:[^42]
+La SECO è il servizio della Confederazione preposto alla protezione dei lavoratori. Esso esplica in particolare i seguenti compiti:[^43]
 
 - a. controlla e coordina l’applicazione della legge da parte dei Cantoni e vigila sull’uniformità dell’applicazione del diritto;
 - b. assicura la formazione continua e il perfezionamento professionale delle autorità d’esecuzione;
@@ -859,7 +859,7 @@ La SECO è il servizio della Confederazione preposto alla protezione dei lavorat
 - g. sostiene gli sforzi intesi a promuovere la protezione della salute sul posto di lavoro e lancia e promuove progetti di ricerca sul tema lavoro e salute;
 - h. assicura la gestione delle relazioni pubbliche e dei contatti internazionali nel settore della protezione dei lavoratori;
 - i. provvede all’esecuzione della legge e delle sue ordinanze nelle aziende e nelle amministrazioni pubbliche;
-- j. applica la procedura di approvazione dei piani giusta gli articoli 7 e 8 della legge nell’ambito del coordinamento della procedura federale giusta l’articolo 62*a* – 62*c* della legge federale del 21 marzo 1997[^43] sull’organiz-zazione del Governo e dell’Amministrazione.
+- j. applica la procedura di approvazione dei piani giusta gli articoli 7 e 8 della legge nell’ambito del coordinamento della procedura federale giusta l’articolo 62*a* – 62*c* della legge federale del 21 marzo 1997[^44] sull’organiz-zazione del Governo e dell’Amministrazione.
 
 <sup>2</sup> Sempreché lo esigano i compiti di cui al capoverso 1, la SECO ha accesso a tutte le aziende.
 
@@ -867,7 +867,7 @@ La SECO è il servizio della Confederazione preposto alla protezione dei lavorat
 
 <sup>4</sup> La SECO può prescrivere moduli uniformi per domande, permessi e approvazioni.
 
-###### Art. 76[^44]
+###### Art. 76[^45]
 
 ###### Art. 77 Decisioni della SECO e misure sostitutive (art. 42, 50, 51 e 53 LL)
 
@@ -877,7 +877,7 @@ La SECO è il servizio della Confederazione preposto alla protezione dei lavorat
 
 <sup>3</sup> Se entro il termine legale, il datore di lavoro non ottempera alle decisioni o alle misure imposte, la SECO adotta le misure che si impongono a spese del datore di lavoro e pronuncia le sanzioni penali appropriate.
 
-<sup>4</sup> ...[^45]
+<sup>4</sup> ...[^46]
 
 ###### Art. 78 Misure concernenti l’alta vigilanza (art. 42 LL)
 
@@ -921,7 +921,7 @@ I Cantoni comunicano alla SECO:
 
 <sup>3</sup> I dati richiesti dalla SECOdevono essergli trasmessi entro tre mesi dalla fine dell’anno di riferimento.
 
-<sup>4</sup> L’autorità cantonale trasmette alla SECO una copia dei permessi concernenti la durata del lavoro da essa rilasciati e lo informa delle decisioni e dei provvedimenti presi conformemente agli articoli 51 capoversi 2 e 3, 52 e 53 della legge.[^46]
+<sup>4</sup> L’autorità cantonale trasmette alla SECO una copia dei permessi concernenti la durata del lavoro da essa rilasciati e lo informa delle decisioni e dei provvedimenti presi conformemente agli articoli 51 capoversi 2 e 3, 52 e 53 della legge.[^47]
 
 ## Sezione 3: Commissione federale del lavoro
 
@@ -934,7 +934,7 @@ La Commissione federale del lavoro è composta di 19 membri. Vi sono rappresenta
 - a. i Cantoni con due membri;
 - b. gli ambienti scientifici con due membri;
 - c. le associazioni padronali e dei lavoratori, entrambe con sette membri;
-- d. le organizzazioni femminili con un membro.[^47]
+- d. le organizzazioni femminili con un membro.[^48]
 
 <sup>2</sup> La presidenza è assunta dal direttore della Direzione del lavoro della SECO o dal suo supplente.
 
@@ -972,7 +972,7 @@ La Commissione federale del lavoro è composta di 19 membri. Vi sono rappresenta
 
 ## Sezione 2: Sistemi di informazione e di documentazione
 
-###### Art. 85[^48] Sistema di informazione e di documentazione della Confederazione (art. 44b LL e 96 LAINF)
+###### Art. 85[^49] Sistema di informazione e di documentazione della Confederazione (art. 44b LL e 96 LAINF)
 
 <sup>1</sup>
 
@@ -1004,7 +1004,7 @@ Il sistema può inoltre contenere:
 - c. il motivo dell’iscrizione;
 - d. le decisioni, le valutazioni dei rischi, le perizie, le denunce e le sentenze penali.
 
-###### Art. 86[^49] Sistemi di informazione e di documentazione dei Cantoni (art. 44b LL)
+###### Art. 86[^50] Sistemi di informazione e di documentazione dei Cantoni (art. 44b LL)
 
 <sup>1</sup> L’autorità cantonale, nell’ambito della sua attività di vigilanza e di esecuzione, gestisce un sistema di informazione e di documentazione per le aziende industriali.
 
@@ -1013,7 +1013,7 @@ Il sistema può inoltre contenere:
 - b. l’indicazione delle lettere dell’articolo 5 capoverso 2 della legge in base alle quali è stata assoggettata l’azienda;
 - c. i piani, le descrizioni dei piani, le approvazioni dei piani e i permessi d’esercizio.
 
-###### Art. 87[^50] Scambio di dati e sicurezza dei dati (art. 44 cpv. 2, 44a e 44b LL)
+###### Art. 87[^51] Scambio di dati e sicurezza dei dati (art. 44 cpv. 2, 44a e 44b LL)
 
 <sup>1</sup> Le autorità della Confederazione e dei Cantoni responsabili dell’esecuzione della legge o della LAINF si scambiano reciprocamente i dati se ciò è necessario per l’adempimento dei loro compiti legali. L’autorità cantonale comunica immediatamente alla SECO in particolare i dati di cui all’articolo 86 capoverso 2 lettere a e b.
 
@@ -1029,13 +1029,13 @@ Il sistema può inoltre contenere:
 
 <sup>2</sup> I dati concernenti persone devono essere distrutti cinque anni dopo la scadenza della loro validità, sempreché non debbano essere consegnati all’Archivio federale. Tale scadenza non vale per i dati resi anonimi, elaborati per scopi di pianificazione, ricerca o statistica.
 
-###### Art. 89 Protezione dei dati (art. 16 cpv. 2 LPD, art. 44-46 LL)
+###### Art. 89[^52] Protezione dei dati (art. 33 LPD, 44–46 LL)
 
-I diritti delle persone interessate, in particolare il diritto di informazione, di rettifica e di cancellazione, sono retti dalle disposizioni della legge federale del 19 giugno 1992 sulla protezione dei dati, sempreché la legge non preveda disposizioni deroganti.
+I diritti delle persone interessate, segnatamente il diritto di accesso, rettifica e distruzione, sono retti dalle disposizioni della LPD, nella misura in cui la LL non contiene disposizioni contrarie.
 
-###### Art. 90 Disposizione penale
+###### Art. 90[^53] Disposizione penale
 
-Il perseguimento penale per violazioni della protezione dei dati e dell’obbligo di informazione è disciplinata dalla legge del 19 giugno 1992 sulla protezione dei dati.
+Il perseguimento penale per violazioni della protezione dei dati e dell’obbligo di accesso è disciplinato dalla LPD.
 
 # Capitolo 9: Disposizioni finali
 
@@ -1043,7 +1043,7 @@ Il perseguimento penale per violazioni della protezione dei dati e dell’obblig
 
 ###### Art. 91
 
-L’ordinanza 1 del 14 gennaio 1966[^51] concernente la legge sul lavoro è abrogata.
+L’ordinanza 1 del 14 gennaio 1966[^54] concernente la legge sul lavoro è abrogata.
 
 ## Sezione 2: Disposizioni transitorie
 
@@ -1051,7 +1051,7 @@ L’ordinanza 1 del 14 gennaio 1966[^51] concernente la legge sul lavoro è abro
 
 I permessi concernenti la durata del lavoro rilasciati in virtù del diritto anteriore rimangono in vigore fino alla loro scadenza, tuttavia la più tardi fino al 31 marzo 2003.
 
-###### Art. 93[^52]
+###### Art. 93[^55]
 
 ## Sezione 3: Entrata in vigore
 
@@ -1059,7 +1059,7 @@ I permessi concernenti la durata del lavoro rilasciati in virtù del diritto ant
 
 <sup>1</sup> La presente ordinanza, fatto salvo il capoverso 2, entra in vigore il 1° agosto 2000.
 
-<sup>2</sup> Le disposizioni del capitolo ottavo sulla protezione dei dati e la gestione dei dati (art. 83–91) entrano in vigore contemporaneamente alla legge federale del 24 marzo 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali[^53].
+<sup>2</sup> Le disposizioni del capitolo ottavo sulla protezione dei dati e la gestione dei dati (art. 83–91) entrano in vigore contemporaneamente alla legge federale del 24 marzo 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali[^56].
 
 Allegato
 
@@ -1149,7 +1149,7 @@ lavoro notturno e domenicale per il servizio degli impianti di trattamento termi
 
 ## 14. Costruzione di strade e di gallerie nonché trivellazioni in profondità:
 
-lavoro notturno e domenicale per effettuare, su mandato delle autorità, i seguenti lavori non contemplati nell’articolo 48*a* dell’ordinanza 2 del 10 maggio 2000[^54] concernete la legge sul lavoro:
+lavoro notturno e domenicale per effettuare, su mandato delle autorità, i seguenti lavori non contemplati nell’articolo 48*a* dell’ordinanza 2 del 10 maggio 2000[^57] concernete la legge sul lavoro:
 
 - – lavori di risanamento e di sistemazione su strade fortemente trafficate;
 - – lavori di avanzamento, di sistemazione e di sicurezza a gallerie e cunicoli in fase di costruzione o esistenti;
@@ -1174,54 +1174,57 @@ al massimo 12 impieghi all’anno di notte o di domenica per i rendiconti mensil
 [^1]: RS 822.11
 [^2]: RS 832.20
 [^3]: RS 235.1
-[^4]: Abrogato dall’art. 22 dell’O del 28 set. 2007 sulla protezione dei giovani lavoratori, con effetto dal 1° gen. 2008 (RU 2007 4959).
-[^5]: Introdotto dal n. I dell’O del 7 apr. 2004, in vigore dal 1° gen. 2005 (RU 2004 2411).
-[^6]: Abrogato dall’art. 22 dell’O del 28 set. 2007 sulla protezione dei giovani lavoratori, con effetto dal 1° gen. 2008 (RU 2007 4959).
-[^7]: Introdotto dal n. I dell’O del 7 apr. 2004, in vigore dal 1° gen. 2005 (RU 2004 2411).
-[^8]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
-[^9]: Nuovo testo giusta il n. I dell’O del 18 set. 2020, in vigore dal 1° nov. 2020 (RU 2020 4135).
-[^10]: Abrogato dal n. I dell’O del 7 apr. 2004, con effetto dal 1° gen. 2005 (RU 2004 2411).
-[^11]: Introdotto dal n. I dell’O del 18 set. 2020, in vigore dal 1° nov. 2020 (RU 2020 4135).
-[^12]: Nuovo testo giusta il n. I dell’O del 18 set. 2020, in vigore dal 1° nov. 2020 (RU 2020 4135).
-[^13]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 100).
+[^4]: Nuovo testo giusta l’all. 2 n. II 110 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^5]: Abrogato dall’art. 22 dell’O del 28 set. 2007 sulla protezione dei giovani lavoratori, con effetto dal 1° gen. 2008 (RU 2007 4959).
+[^6]: Introdotto dal n. I dell’O del 7 apr. 2004, in vigore dal 1° gen. 2005 (RU 2004 2411).
+[^7]: Abrogato dall’art. 22 dell’O del 28 set. 2007 sulla protezione dei giovani lavoratori, con effetto dal 1° gen. 2008 (RU 2007 4959).
+[^8]: Introdotto dal n. I dell’O del 7 apr. 2004, in vigore dal 1° gen. 2005 (RU 2004 2411).
+[^9]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
+[^10]: Nuovo testo giusta il n. I dell’O del 18 set. 2020, in vigore dal 1° nov. 2020 (RU 2020 4135).
+[^11]: Abrogato dal n. I dell’O del 7 apr. 2004, con effetto dal 1° gen. 2005 (RU 2004 2411).
+[^12]: Introdotto dal n. I dell’O del 18 set. 2020, in vigore dal 1° nov. 2020 (RU 2020 4135).
+[^13]: Nuovo testo giusta il n. I dell’O del 18 set. 2020, in vigore dal 1° nov. 2020 (RU 2020 4135).
 [^14]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 100).
-[^15]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3111).
+[^15]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 100).
 [^16]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3111).
 [^17]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3111).
-[^18]: Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3111).
-[^19]: Introdotto dal n. I dell’O del 18 set. 2020, in vigore dal 1° nov. 2020 (RU 2020 4135).
-[^20]: Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° dic. 2008 (RU 2008 5181).
-[^21]: Nuovo testo giusta il n. I dell’O del 18 set. 2020, in vigore dal 1° nov. 2020 (RU 2020 4135).
-[^22]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 100).
+[^18]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3111).
+[^19]: Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3111).
+[^20]: Introdotto dal n. I dell’O del 18 set. 2020, in vigore dal 1° nov. 2020 (RU 2020 4135).
+[^21]: Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° dic. 2008 (RU 2008 5181).
+[^22]: Nuovo testo giusta il n. I dell’O del 18 set. 2020, in vigore dal 1° nov. 2020 (RU 2020 4135).
 [^23]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 100).
-[^24]: RS 822.115
-[^25]: Nuovo testo giusta il n. I dell’O del 18 set. 2020, in vigore dal 1° nov. 2020 (RU 2020 4135).
+[^24]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 100).
+[^25]: RS 822.115
 [^26]: Nuovo testo giusta il n. I dell’O del 18 set. 2020, in vigore dal 1° nov. 2020 (RU 2020 4135).
-[^27]: RS 832.30
-[^28]: RS 741.51
-[^29]: Abrogati dall’art. 22 dell’O del 28 set. 2007 sulla protezione dei giovani lavoratori, con effetto dal 1° gen. 2008 (RU 2007 4959).
-[^30]: Nuovo testo giusta il n. I dell’O del 30 apr. 2014, in vigore dal 1° giu. 2014 (RU 2014 999).
+[^27]: Nuovo testo giusta il n. I dell’O del 18 set. 2020, in vigore dal 1° nov. 2020 (RU 2020 4135).
+[^28]: RS 832.30
+[^29]: RS 741.51
+[^30]: Abrogati dall’art. 22 dell’O del 28 set. 2007 sulla protezione dei giovani lavoratori, con effetto dal 1° gen. 2008 (RU 2007 4959).
 [^31]: Nuovo testo giusta il n. I dell’O del 30 apr. 2014, in vigore dal 1° giu. 2014 (RU 2014 999).
-[^32]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-[^33]: RS 832.30
-[^34]: RS 822.113
-[^35]: Nuovo testo giusta il n. I dell’O del 30 apr. 2014, in vigore dal 1° giu. 2014 (RU 2014 999).
+[^32]: Nuovo testo giusta il n. I dell’O del 30 apr. 2014, in vigore dal 1° giu. 2014 (RU 2014 999).
+[^33]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+[^34]: RS 832.30
+[^35]: RS 822.113
 [^36]: Nuovo testo giusta il n. I dell’O del 30 apr. 2014, in vigore dal 1° giu. 2014 (RU 2014 999).
 [^37]: Nuovo testo giusta il n. I dell’O del 30 apr. 2014, in vigore dal 1° giu. 2014 (RU 2014 999).
-[^38]: RS 822.14
-[^39]: Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002 1347).
-[^40]: Introdotto dal n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4809).
+[^38]: Nuovo testo giusta il n. I dell’O del 30 apr. 2014, in vigore dal 1° giu. 2014 (RU 2014 999).
+[^39]: RS 822.14
+[^40]: Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002 1347).
 [^41]: Introdotto dal n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4809).
-[^42]: Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002 1347).
-[^43]: RS 172.010
-[^44]: Abrogato dal n. I dell’O del 6 lug. 2011, con effetto dal 1° ago. 2011 (RU 2011 3381).
-[^45]: Abrogato dal n. IV 37 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^46]: Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002 1347).
-[^47]: Nuovo testo giusta il n. I dell’O del 6 lug. 2011, in vigore dal 1° ago. 2011 (RU 2011 3381).
-[^48]: Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° giu. 2009 (RU 2009 2399).
+[^42]: Introdotto dal n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4809).
+[^43]: Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002 1347).
+[^44]: RS 172.010
+[^45]: Abrogato dal n. I dell’O del 6 lug. 2011, con effetto dal 1° ago. 2011 (RU 2011 3381).
+[^46]: Abrogato dal n. IV 37 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^47]: Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002 1347).
+[^48]: Nuovo testo giusta il n. I dell’O del 6 lug. 2011, in vigore dal 1° ago. 2011 (RU 2011 3381).
 [^49]: Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° giu. 2009 (RU 2009 2399).
 [^50]: Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° giu. 2009 (RU 2009 2399).
-[^51]: [RU 1966 85, 1969 81 n. II lett. E n. 1 376, 1972 800, 1974 1817, 1977 2367, 1978 1707, 1979 643, 1989 2483, 2000 187 art. 22 cpv. 1 n. 8]
-[^52]: Abrogato dal n. IV 37 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^53]: RU 2000 1891. Questa L è entrata in vigore il 1° set. 2000.
-[^54]: RS 822.112
+[^51]: Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° giu. 2009 (RU 2009 2399).
+[^52]: Nuovo testo giusta l’all. 2 n. II 110 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^53]: Nuovo testo giusta l’all. 2 n. II 110 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^54]: [RU 1966 85, 1969 81 n. II lett. E n. 1 376, 1972 800, 1974 1817, 1977 2367, 1978 1707, 1979 643, 1989 2483, 2000 187 art. 22 cpv. 1 n. 8]
+[^55]: Abrogato dal n. IV 37 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^56]: RU 2000 1891. Questa L è entrata in vigore il 1° set. 2000.
+[^57]: RS 822.112
