@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "211.15"
 title: "Vollziehungsverordnung zum Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches betreffend das herrenlose Land und den Untergrund"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/211.15/versions/834/show_as_json"
+version: "2023-09-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/211.15/versions/1145/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13113"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollziehungsverordnung<br>zum Gesetz über die Einführung des Schweizerischen Z
 
 (Vollziehungsverordnung 2 zum EG ZGB)
 
-vom 29.06.1994 (Stand 01.01.2016)
+vom 29.06.1994 (Stand 01.09.2023)
 
 Der Landrat,
 
@@ -52,7 +52,7 @@ beschliesst:
 
 ###### § 4 Fachstelle
 
-<sup>1</sup> Das Amt für Umweltschutz ist als kantonale Fachstelle im Bereiche der Nutzung des herrenlosen Landes und des Untergrundes zuständig für die fachtechnische Beurteilung und Behandlung der Verleihungsgesuche.
+<sup>1</sup> Das Amt für Umweltschutz und Energie ist als kantonale Fachstelle im Bereiche der Nutzung des herrenlosen Landes und des Untergrundes zuständig für die fachtechnische Beurteilung und Behandlung der Verleihungsgesuche. \*
 
 ## 1.2 Verleihungsverfahren
 
@@ -183,6 +183,7 @@ A 1994, 1495, 1997
 | 21.05.2014 | 01.01.2015 | § 9 | totalrevidiert | A 2014, 874, 2227, 2228 |
 | 27.05.2015 | 01.01.2016 | § 1 | totalrevidiert | A 2015, 881, 1338 |
 | 27.05.2015 | 01.01.2016 | § 16 | aufgehoben | A 2015, 881, 1338 |
+| 16.05.2023 | 01.09.2023 | § 4 Abs. 1 | geändert | 2023-018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -191,6 +192,7 @@ A 1994, 1495, 1997
 | Erlass | 29.06.1994 | 08.09.1994 | Erstfassung | A 1994, 1495, 1997 |
 | § 1 | 27.05.2015 | 01.01.2016 | totalrevidiert | A 2015, 881, 1338 |
 | § 2 Abs. 1, 1. | 21.05.2014 | 01.01.2015 | geändert | A 2014, 874, 2227, 2228 |
+| § 4 Abs. 1 | 16.05.2023 | 01.09.2023 | geändert | 2023-018 |
 | § 7 | 21.05.2014 | 01.01.2015 | totalrevidiert | A 2014, 874, 2227, 2228 |
 | § 8 | 21.05.2014 | 01.01.2015 | totalrevidiert | A 2014, 874, 2227, 2228 |
 | § 9 | 21.05.2014 | 01.01.2015 | totalrevidiert | A 2014, 874, 2227, 2228 |
