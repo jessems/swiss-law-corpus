@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/150"
 title: "Loi fédérale du 24 mars 2006 sur la radio et la télévision (LRTV)"
 short: "LRTV"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/150/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-150-20220101-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/150/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2007-150-20230901-fr-xml-5.xml"
 format: "akn"
 ---
 
 784.40
 
-Loi fédérale<br>sur la radio et la télévision**<sup>[^1]∗</sup>**
+Loi fédérale<br>sur la radio et la télévision<sup>[^1]</sup>
 
 (LRTV)
 
-du 24 mars 2006 (Etat le 1<sup>er</sup> janvier 2022)
+du 24 mars 2006 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -911,7 +911,7 @@ L’organe de perception est habilité à rendre des décisions:
 
 ###### Art. 69f Traitement des données par l’organe de perception
 
-<sup>1</sup> Pour établir l’exonération de la redevance selon l’art. 69*b*, al. 1, let. a, l’organe de perception peut traiter des données qui permettent de tirer des conclusions sur la santé d’une personne ou sur les mesures d’aide sociale accordées à celle-ci. Le traitement des données et sa surveillance sont régis par les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données<sup>[^65]</sup> applicables aux organes fédéraux.
+<sup>1</sup> Pour établir l’exonération de la redevance selon l’art. 69*b*, al. 1, let. a, l’organe de perception peut traiter des données qui permettent de tirer des conclusions sur la santé d’une personne ou sur les mesures d’aide sociale accordées à celle-ci. Le traitement des données est régi par les dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^65] applicables aux organes fédéraux.[^66]
 
 <sup>2</sup> L’organe de perception prend les mesures organisationnelles et techniques nécessaires pour protéger les données contre tout traitement non autorisé. Il ne peut traiter les données qu’il obtient dans le cadre des activités régies par la présente loi qu’en vue de la perception et de l’encaissement de la redevance et peut communiquer ces données à des tiers dans ce but uniquement.
 
@@ -925,7 +925,7 @@ L’organe de perception est habilité à rendre des décisions:
 
 L’organe de perception acquiert les données sur les ménages et leurs membres nécessaires à la perception de la redevance dans les registres suivants:
 
-- a. les registres des habitants (art. 2, al. 2, let. a, LHR<sup>[^66]</sup>);
+- a. les registres des habitants (art. 2, al. 2, let. a, LHR<sup>[^67]</sup>);
 - b. le système d’information Ordipro du Département fédéral des affaires étrangères (art. 2, al. 1, let. c, LHR).
 
 <sup>2</sup> Il acquiert les données par le biais de la plateforme informatique et de communication de la Confédération mentionnée à l’art. 10, al. 3, LHR.
@@ -936,7 +936,7 @@ L’organe de perception acquiert les données sur les ménages et leurs membres
 
 <sup>5</sup>
 
-L’organe de perception peut utiliser systématiquement le numéro AVS[^67] au sens de l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)<sup>[^68]</sup>:
+L’organe de perception peut utiliser systématiquement le numéro AVS[^68] au sens de l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)<sup>[^69]</sup>:
 
 - a. pour remplir ses tâches en relation avec la perception de la redevance;
 - b. en cas de demandes de précision aux communes et aux cantons concernant les données fournies.
@@ -947,9 +947,9 @@ L’organe de perception peut utiliser systématiquement le numéro AVS[^67] au 
 
 ###### Art. 70 Assujettissement des entreprises
 
-<sup>1</sup> Une entreprise est assujettie à la redevance lorsqu’elle a atteint le chiffre d’affaires minimal fixé par le Conseil fédéral durant la période fiscale au sens de l’art. 34 de la loi du 12 juin 2009 sur la TVA (LTVA)<sup>[^69]</sup> close l’année civile précédente.
+<sup>1</sup> Une entreprise est assujettie à la redevance lorsqu’elle a atteint le chiffre d’affaires minimal fixé par le Conseil fédéral durant la période fiscale au sens de l’art. 34 de la loi du 12 juin 2009 sur la TVA (LTVA)<sup>[^70]</sup> close l’année civile précédente.
 
-<sup>2</sup> Est réputée entreprise toute entité enregistrée auprès de l’AFC dans le registre des personnes assujetties à la taxe sur la valeur ajoutée (TVA) et ayant son siège, son domicile ou un établissement stable sur le territoire suisse. N’est pas réputée entreprise une société simple au sens de l’art. 530 du code des obligations[^70].[^71]
+<sup>2</sup> Est réputée entreprise toute entité enregistrée auprès de l’AFC dans le registre des personnes assujetties à la taxe sur la valeur ajoutée (TVA) et ayant son siège, son domicile ou un établissement stable sur le territoire suisse. N’est pas réputée entreprise une société simple au sens de l’art. 530 du code des obligations[^71].[^72]
 
 <sup>3</sup> Est réputé chiffre d’affaires au sens de l’al. 1 le chiffre d’affaires total de l’entreprise, TVA non comprise, à déclarer conformément à la LTVA, indépendamment de sa qualification sous l’angle de la TVA. En cas d’imposition de groupe, le chiffre d’affaires total du groupe d’imposition TVA est déterminant.
 
@@ -971,15 +971,15 @@ L’organe de perception peut utiliser systématiquement le numéro AVS[^67] au 
 
 <sup>1</sup> La redevance est exigible 60 jours après l’émission de la facture et se prescrit par cinq ans après l’exigibilité. En cas de retard de paiement, un intérêt moratoire de 5 % par année est dû sans rappel préalable.
 
-<sup>2</sup> Lorsqu’un assujetti fait opposition, l’AFC rend une décision relative au montant de la redevance due et écarte parallèlement l’opposition conformément à l’art. 79 LP<sup>[^72]</sup>.
+<sup>2</sup> Lorsqu’un assujetti fait opposition, l’AFC rend une décision relative au montant de la redevance due et écarte parallèlement l’opposition conformément à l’art. 79 LP<sup>[^73]</sup>.
 
 <sup>3</sup> En cas de litige, la collocation définitive n’a lieu que lorsqu’une décision est entrée en force.
 
 <sup>4</sup> La compensation de la redevance due et facturée avec des remboursements de la TVA est admissible.
 
-<sup>5</sup> Les art. 93 à 95 LTVA<sup>[^73]</sup> sont applicables en ce qui concerne la garantie de la redevance. Les art. 15 et 16 LTVA sont applicables en ce qui concerne la responsabilité solidaire et la succession.
+<sup>5</sup> Les art. 93 à 95 LTVA<sup>[^74]</sup> sont applicables en ce qui concerne la garantie de la redevance. Les art. 15 et 16 LTVA sont applicables en ce qui concerne la responsabilité solidaire et la succession.
 
-<sup>6</sup> La procédure est régie par la PA<sup>[^74]</sup>.
+<sup>6</sup> La procédure est régie par la PA<sup>[^75]</sup>.
 
 ###### Art. 70c Rapport de l’AFC
 
@@ -989,13 +989,13 @@ L’organe de perception peut utiliser systématiquement le numéro AVS[^67] au 
 
 ###### Art. 70d Obligation de garder le secret et traitement des données
 
-<sup>1</sup> L’AFC traite les données pour autant que cela soit nécessaire à l’accomplissement des tâches prévues par la présente loi. Les dispositions de la LTVA<sup>[^75]</sup> relatives au traitement des données sont applicables.
+<sup>1</sup> L’AFC traite les données pour autant que cela soit nécessaire à l’accomplissement des tâches prévues par la présente loi. Les dispositions de la LTVA<sup>[^76]</sup> relatives au traitement des données sont applicables.
 
 <sup>2</sup> L’obligation de garder le secret ainsi que les exceptions à ce principe prévues à l’art. 74 LTVA sont également applicables dans le cadre de la perception et du recouvrement de la redevance.
 
-## Chapitre 3 Redevance pour la réception par voie hertzienne terrestre[^76]
+## Chapitre 3 Redevance pour la réception par voie hertzienne terrestre[^77]
 
-###### Art. 71 ...[^77]
+###### Art. 71 ...[^78]
 
 Les cantons peuvent prévoir une redevance pour la réception de programmes de radio et de télévision diffusés par voie hertzienne terrestre sur la base d’un mandat de desserte public.
 
@@ -1024,9 +1024,9 @@ Ils donnent au diffuseur intéressé:
 
 <sup>2</sup> Le DETEC établit et tient à jour une liste des événements nationaux et internationaux d’importance majeure pour la société.
 
-<sup>3</sup> Les listes établies par les États parties à la Convention européenne du 5 mai 1989 sur la télévision transfrontière[^78] sont contraignantes pour les diffuseurs de programmes de télévision suisses dans l’État concerné.
+<sup>3</sup> Les listes établies par les États parties à la Convention européenne du 5 mai 1989 sur la télévision transfrontière[^79] sont contraignantes pour les diffuseurs de programmes de télévision suisses dans l’État concerné.
 
-## Chapitre 2 Mesures contre la mise en péril de la diversité de l’offre et des opinions[^79]
+## Chapitre 2 Mesures contre la mise en péril de la diversité de l’offre et des opinions[^80]
 
 ###### Art. 74 Mise en péril de la diversité de l’offre et des opinions
 
@@ -1037,7 +1037,7 @@ La diversité de l’offre et des opinions est mise en péril si:
 - a. un diffuseur abuse de sa position dominante sur le marché;
 - b. un diffuseur ou une autre entreprise active sur le marché de la radio et de la télévision abuse de sa position dominante sur un ou plusieurs marchés liés aux médias.
 
-<sup>2</sup> Pour juger si un diffuseur ou une entreprise occupe une position dominante au sens de l’art. 4, al. 2, de la loi du 6 octobre 1995 sur les cartels[^80], le DETEC consulte la Commission de la concurrence. Celle-ci applique les principes relevant du droit des cartels et peut publier son avis.[^81]
+<sup>2</sup> Pour juger si un diffuseur ou une entreprise occupe une position dominante au sens de l’art. 4, al. 2, de la loi du 6 octobre 1995 sur les cartels[^81], le DETEC consulte la Commission de la concurrence. Celle-ci applique les principes relevant du droit des cartels et peut publier son avis.[^82]
 
 ###### Art. 75 Mesures
 
@@ -1051,7 +1051,7 @@ Il peut exiger que le diffuseur ou l’entreprise concernée:
 - b. prenne des mesures contre le journalisme de groupes de médias telles que l’adoption d’une charte assurant la liberté rédactionnelle;
 - c. adapte, au cas où ces mesures sont manifestement insuffisantes, les structures de l’entreprise quant à sa gestion et son organisation.
 
-## Chapitre 3 Formation et formation continue des professionnels[^82]
+## Chapitre 3 Formation et formation continue des professionnels[^83]
 
 ###### Art. 76
 
@@ -1083,7 +1083,7 @@ Le Conseil fédéral règle les conditions et les critères de calcul applicable
 
 <sup>1</sup> La fondation édicte un règlement concernant son organisation et ses activités, lequel doit être approuvé par le département.
 
-<sup>2</sup> Le conseil de fondation se compose d’un nombre égal de représentants de la SSR et des autres diffuseurs suisses. D’autres personnes sont également élues au conseil de fondation. Le choix des membres tient compte d’une représentation équilibrée des sexes et des régions linguistiques.[^83]
+<sup>2</sup> Le conseil de fondation se compose d’un nombre égal de représentants de la SSR et des autres diffuseurs suisses. D’autres personnes sont également élues au conseil de fondation. Le choix des membres tient compte d’une représentation équilibrée des sexes et des régions linguistiques.[^84]
 
 <sup>3</sup> Le DETEC nomme le conseil de fondation. À cet effet, il prend en considération les propositions des milieux concernés.
 
@@ -1093,7 +1093,7 @@ Le Conseil fédéral règle les conditions et les critères de calcul applicable
 
 <sup>2</sup> Le Conseil fédéral fixe le montant à affecter lorsqu’il détermine le montant de la redevance de radio-télévision.
 
-<sup>3</sup> La loi du 5 octobre 1990 sur les subventions[^84] est applicable. Les activités au sens des art. 78 et 79 doivent faire l’objet d’une comptabilité distincte au sein de la fondation et d’éventuelles filiales.
+<sup>3</sup> La loi du 5 octobre 1990 sur les subventions[^85] est applicable. Les activités au sens des art. 78 et 79 doivent faire l’objet d’une comptabilité distincte au sein de la fondation et d’éventuelles filiales.
 
 # Titre 6 Autorité indépendante d’examen des plaintes en matière de radio‑télévision
 
@@ -1119,7 +1119,7 @@ Ne peuvent pas faire partie de l’autorité de plainte:
 
 L’autorité de plainte est chargée:
 
-- a.[^85] de traiter les plaintes concernant le contenu des publications rédactionnelles et le refus d’accorder l’accès au programme ou aux autres services journalistiques de la SSR (art. 94 à 98);
+- a.[^86] de traiter les plaintes concernant le contenu des publications rédactionnelles et le refus d’accorder l’accès au programme ou aux autres services journalistiques de la SSR (art. 94 à 98);
 - b. d’instituer et de surveiller les organes de médiation (art. 91).
 
 <sup>2</sup> Elle présente chaque année un rapport au Conseil fédéral.
@@ -1130,7 +1130,7 @@ L’autorité de plainte est autonome et n’est soumise à aucune directive de 
 
 ###### Art. 85 Organisation
 
-<sup>1</sup> Si le Conseil fédéral n’en dispose pas autrement, l’ordonnance du 3 juin 1996 sur les commissions[^86] est applicable.
+<sup>1</sup> Si le Conseil fédéral n’en dispose pas autrement, l’ordonnance du 3 juin 1996 sur les commissions[^87] est applicable.
 
 <sup>2</sup> L’autorité de plainte s’organise elle-même. Elle édicte un règlement concernant son organisation et sa gestion. Ce règlement est soumis à l’approbation du Conseil fédéral.
 
@@ -1144,15 +1144,15 @@ L’autorité de plainte est autonome et n’est soumise à aucune directive de 
 
 ###### Art. 86 Principes
 
-<sup>1</sup> L’OFCOM veille au respect de la présente loi et de ses dispositions d’exécution, de la concession et des accords internationaux applicables. L’autorité de plainte est compétente pour le traitement des plaintes concernant le contenu des publications rédactionnelles et le refus d’accorder l’accès au programme ou aux autres services journalistiques de la SSR (art. 83, al. 1, let. a, et 94 à 98).[^87]
+<sup>1</sup> L’OFCOM veille au respect de la présente loi et de ses dispositions d’exécution, de la concession et des accords internationaux applicables. L’autorité de plainte est compétente pour le traitement des plaintes concernant le contenu des publications rédactionnelles et le refus d’accorder l’accès au programme ou aux autres services journalistiques de la SSR (art. 83, al. 1, let. a, et 94 à 98).[^88]
 
-<sup>2</sup> Aucune surveillance ne peut être exercée sur la production et la préparation des programmes et des autres services journalistiques de la SSR; les contrôles de pure opportunité ne sont pas autorisés.[^88]
+<sup>2</sup> Aucune surveillance ne peut être exercée sur la production et la préparation des programmes et des autres services journalistiques de la SSR; les contrôles de pure opportunité ne sont pas autorisés.[^89]
 
-<sup>3</sup> Les dispositions de la PA[^89] s’appliquent à la surveillance si la présente loi n’en dispose pas autrement.
+<sup>3</sup> Les dispositions de la PA[^90] s’appliquent à la surveillance si la présente loi n’en dispose pas autrement.
 
-<sup>4</sup> Aucune mesure provisionnelle ne peut être ordonnée dans le cadre de la surveillance menée par l’autorité de plainte (art. 91 à 98).[^90]
+<sup>4</sup> Aucune mesure provisionnelle ne peut être ordonnée dans le cadre de la surveillance menée par l’autorité de plainte (art. 91 à 98).[^91]
 
-<sup>5</sup> L’autorité de plainte ne statue que sur les plaintes déposées contre des publications rédactionnelles déjà parues ainsi que sur les plaintes déposées suite au refus d’accorder l’accès à un programme ou à un autre service journalistique de la SSR. Elle n’agit pas d’office.[^91]
+<sup>5</sup> L’autorité de plainte ne statue que sur les plaintes déposées contre des publications rédactionnelles déjà parues ainsi que sur les plaintes déposées suite au refus d’accorder l’accès à un programme ou à un autre service journalistique de la SSR. Elle n’agit pas d’office.[^92]
 
 ###### Art. 87 Information du public
 
@@ -1164,7 +1164,7 @@ L’autorité de plainte est autonome et n’est soumise à aucune directive de 
 
 <sup>1</sup> L’autorité de surveillance peut traiter des données sensibles lorsque cela est nécessaire à l’accomplissement des tâches qui lui incombent en vertu de la présente loi.
 
-<sup>2</sup> Le traitement des données et sa surveillance sont réglés par les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données[^92] applicables aux organes fédéraux.
+<sup>2</sup> Le traitement des données est régi par les dispositions de la LPD[^93] applicables aux organes fédéraux.[^94]
 
 ### Section 2 Mesures en cas de violation du droit
 
@@ -1181,7 +1181,7 @@ Si l’autorité de surveillance constate une violation du droit:
   - 3. qu’elle cède à la Confédération l’avantage financier illicite obtenu du fait de la violation;
 - b. elle peut proposer au DETEC de restreindre, suspendre ou retirer la concession ou encore l’assortir de charges.
 
-<sup>2</sup> Le DETEC peut, sur demande de l’autorité de plainte, conformément à l’art. 97, al. 4, interdire la diffusion du programme ou attacher certaines charges à l’activité du diffuseur.[^93]
+<sup>2</sup> Le DETEC peut, sur demande de l’autorité de plainte, conformément à l’art. 97, al. 4, interdire la diffusion du programme ou attacher certaines charges à l’activité du diffuseur.[^95]
 
 ###### Art. 90 Sanctions administratives
 
@@ -1196,7 +1196,7 @@ L’autorité de surveillance peut exiger le paiement d’un montant pouvant all
 - e. contrevient à l’obligation de fournir un extrait lors d’événements publics (art. 72);
 - f. n’accorde pas le libre accès aux événements d’une importance majeure pour la société (art. 73);
 - g. contrevient à des mesures contre la concentration des médias (art. 75);
-- h.[^94] ...
+- h.[^96] ...
 
 <sup>2</sup>
 
@@ -1219,7 +1219,7 @@ Peut être tenu au paiement d’un montant de 10 000 francs au plus quiconque ne
 
 <sup>3</sup> L’autorité de surveillance compétente prend notamment en compte la gravité de l’infraction ainsi que la situation financière de la personne morale ou physique sanctionnée pour fixer le montant de la sanction.
 
-## Chapitre 2 Surveillance exercée par l’autorité de plainte[^95]
+## Chapitre 2 Surveillance exercée par l’autorité de plainte[^97]
 
 ### Section 1 Procédure de réclamation auprès de l’organe de médiation
 
@@ -1234,12 +1234,12 @@ Peut être tenu au paiement d’un montant de 10 000 francs au plus quiconque ne
 Les organes de médiation traitent les réclamations ayant trait:
 
 - a. à la violation des art. 4 et 5 ou du droit international contraignant pour les diffuseurs suisses dans des émissions rédactionnelles diffusées;
-- a<sup>bis</sup>.[^96] à une infraction à l’art. 5*a* dans des contributions conçues par la rédaction et parues dans les autres services journalistiques de la SSR;
-- b.[^97] au refus d’accorder l’accès au programme d’un diffuseur suisse ou à la partie des autres services journalistiques de la SSR conçue par la rédaction.
+- a<sup>bis</sup>.[^98] à une infraction à l’art. 5*a* dans des contributions conçues par la rédaction et parues dans les autres services journalistiques de la SSR;
+- b.[^99] au refus d’accorder l’accès au programme d’un diffuseur suisse ou à la partie des autres services journalistiques de la SSR conçue par la rédaction.
 
 <sup>4</sup> Les organes de médiation des régions linguistiques sont soumis à la surveillance de l’autorité de plainte.
 
-###### Art. 92[^98] Réclamation
+###### Art. 92[^100] Réclamation
 
 <sup>1</sup>
 
@@ -1275,20 +1275,20 @@ L’organe de médiation examine l’affaire et agit comme médiateur entre les 
 
 <sup>5</sup> L’organe de médiation facture les frais découlant du traitement de la réclamation au diffuseur. À la demande de l’organe de médiation ou du diffuseur, l’autorité de plainte peut mettre les frais de procédure à la charge de l’auteur si la réclamation est téméraire.
 
-### Section 2 Procédure pour le dépôt d’une plainte auprès de l’autorité de plainte[^99]
+### Section 2 Procédure pour le dépôt d’une plainte auprès de l’autorité de plainte[^101]
 
 ###### Art. 94 Qualité pour agir
 
 <sup>1</sup>
 
-Peut déposer plainte contre une publication rédactionnelle déjà parue ou contre le refus d’accorder l’accès quiconque:[^100]
+Peut déposer plainte contre une publication rédactionnelle déjà parue ou contre le refus d’accorder l’accès quiconque:[^102]
 
 - a. était partie à la procédure de réclamation devant l’organe de médiation, et
-- b.[^101] prouve que l’objet de la publication rédactionnelle contestée le touche de près ou que sa demande d’accès (art. 91, al. 3, let. b) a été refusée.
+- b.[^103] prouve que l’objet de la publication rédactionnelle contestée le touche de près ou que sa demande d’accès (art. 91, al. 3, let. b) a été refusée.
 
-<sup>2</sup> Les personnes physiques qui n’apportent pas la preuve que l’objet de la publication rédactionnelle contestée les touche de près ont aussi qualité pour agir si leur plainte est cosignée par 20 personnes au moins.[^102]
+<sup>2</sup> Les personnes physiques qui n’apportent pas la preuve que l’objet de la publication rédactionnelle contestée les touche de près ont aussi qualité pour agir si leur plainte est cosignée par 20 personnes au moins.[^104]
 
-<sup>3</sup> Les personnes physiques qui cosignent une plainte selon l’al. 2 doivent être âgées de 18 ans au moins et avoir la nationalité suisse ou être titulaire d’un permis d’établissement ou de séjour.[^103]
+<sup>3</sup> Les personnes physiques qui cosignent une plainte selon l’al. 2 doivent être âgées de 18 ans au moins et avoir la nationalité suisse ou être titulaire d’un permis d’établissement ou de séjour.[^105]
 
 <sup>4</sup> Le DETEC a également qualité pour agir; les conditions mentionnées à l’al. 1 ne sont pas applicables dans ce cas.
 
@@ -1303,7 +1303,7 @@ Peut déposer plainte contre une publication rédactionnelle déjà parue ou con
 La plainte doit indiquer brièvement:
 
 - a. en quoi la publication rédactionnelle contestée enfreint les dispositions rela-tives au contenu (art. 4, 5 et 5*a*) ou le droit international contraignant pour les diffuseurs suisses;
-- b. en quoi le refus d’accorder l’accès au programme (art. 91, al. 3, let. b) est illicite.[^104]
+- b. en quoi le refus d’accorder l’accès au programme (art. 91, al. 3, let. b) est illicite.[^106]
 
 ###### Art. 96 Entrée en matière et échange d’écritures
 
@@ -1322,21 +1322,21 @@ La plainte doit indiquer brièvement:
 L’autorité de plainte établit:
 
 - a. si les publications rédactionnelles contestées enfreignent les dispositions relatives au contenu (art. 4, 5 et 5*a*) ou le droit international applicable, ou
-- b. si le refus d’accorder l’accès au programme (art. 91, al. 3, let. b) est illicite.[^105]
+- b. si le refus d’accorder l’accès au programme (art. 91, al. 3, let. b) est illicite.[^107]
 
 <sup>3</sup> Si l’autorité de plainte constate une violation, elle peut prendre les mesures prévues à l’art. 89.
 
-<sup>4</sup> En cas de violations graves et répétées des obligations prévues aux art. 4, al. 1 et 3, et art. 5 concernant le programme ou des obligations correspondantes concernant les autres services journalistiques de la SSR (art. 5*a*), l’autorité de plainte peut déposer auprès du DETEC une demande d’interdiction de diffuser (art. 89, al. 2).[^106]
+<sup>4</sup> En cas de violations graves et répétées des obligations prévues aux art. 4, al. 1 et 3, et art. 5 concernant le programme ou des obligations correspondantes concernant les autres services journalistiques de la SSR (art. 5*a*), l’autorité de plainte peut déposer auprès du DETEC une demande d’interdiction de diffuser (art. 89, al. 2).[^108]
 
 ###### Art. 98 Frais
 
 <sup>1</sup> La procédure de plainte devant l’autorité de plainte est gratuite.
 
-<sup>2</sup> Si la plainte est téméraire, les frais de procédure peuvent être mis à la charge du plaignant. Les dispositions de la PA[^107] sont applicables.
+<sup>2</sup> Si la plainte est téméraire, les frais de procédure peuvent être mis à la charge du plaignant. Les dispositions de la PA[^109] sont applicables.
 
 ## Chapitre 3 Voies de droit
 
-###### Art. 99[^108]
+###### Art. 99[^110]
 
 <sup>1</sup> Les voies de droit sont régies par les dispositions générales de la procédure fédérale.
 
@@ -1365,7 +1365,7 @@ L’autorité compétente perçoit des émoluments, en particulier pour:
 
 ###### Art. 101 Contraventions
 
-<sup>1</sup> ...[^109]
+<sup>1</sup> ...[^111]
 
 <sup>2</sup> Est puni d’une amende de 100 000 francs au plus celui qui contrevient intentionnellement à une décision exécutoire de l’autorité de surveillance compétente ou des instances de recours.
 
@@ -1375,9 +1375,9 @@ L’autorité compétente perçoit des émoluments, en particulier pour:
 
 ###### Art. 102 Compétence et procédure
 
-<sup>1</sup> La poursuite et le jugement des infractions incombent à l’OFCOM. La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^110] est applicable.
+<sup>1</sup> La poursuite et le jugement des infractions incombent à l’OFCOM. La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^112] est applicable.
 
-<sup>2</sup> ...[^111]
+<sup>2</sup> ...[^113]
 
 # Titre 10 Dispositions finales
 
@@ -1387,27 +1387,27 @@ L’autorité compétente perçoit des émoluments, en particulier pour:
 
 Le Conseil fédéral exécute la présente loi, à l’exclusion des tâches qui ont été attribuées à une autre autorité. Il édicte les dispositions d’exécution. Il peut déléguer au DETEC la compétence d’édicter des prescriptions techniques et administratives.
 
-###### Art. 104 Accords internationaux [^112]
+###### Art. 104 Accords internationaux [^114]
 
 <sup>1</sup> Le Conseil fédéral est habilité à conclure des accords internationaux de portée limitée dans le champ d’application de la présente loi.
 
-<sup>2</sup> Le Conseil fédéral peut déléguer au DETEC ou à l’OFCOM la compétence de conclure des accords internationaux portant sur des questions techniques ou administratives.[^113]
+<sup>2</sup> Le Conseil fédéral peut déléguer au DETEC ou à l’OFCOM la compétence de conclure des accords internationaux portant sur des questions techniques ou administratives.[^115]
 
 ###### Art. 105 Abrogation et modification du droit en vigueur
 
 L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
-###### Art. 106 Coordination avec la modification du 24 mars 2006[^114] de la loi fédérale du 30 avril 1997 sur les télécommunications et avec la modification du 24 mars 2006 de la loi du 17 juin 2005 sur le Tribunal fédéral
+###### Art. 106 Coordination avec la modification du 24 mars 2006[^116] de la loi fédérale du 30 avril 1997 sur les télécommunications et avec la modification du 24 mars 2006 de la loi du 17 juin 2005 sur le Tribunal fédéral
 
-<sup>1.</sup> Quel que soit l’ordre dans lequel la présente loi (LRTV) et la modification du 24 mars 2006 de la loi fédérale du 30 avril 1997 sur les télécommunications*[^115]* (LTC) entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois ou à leur entrée en vigueur simultanée, l’art. 56, al. 4, LRTV*[^116]*, a la teneur suivante:
+<sup>1.</sup> Quel que soit l’ordre dans lequel la présente loi (LRTV) et la modification du 24 mars 2006 de la loi fédérale du 30 avril 1997 sur les télécommunications[^117] (LTC) entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois ou à leur entrée en vigueur simultanée, l’art. 56, al. 4, LRTV[^118], a la teneur suivante:
 
-<sup>2.</sup> et 3....*[^117]*
+<sup>2.</sup> et 3....[^119]
 
 ## Chapitre 2 Dispositions transitoires
 
 ###### Art. 107 Concessions de radio et de télévision
 
-<sup>1</sup> Les concessions concernant les programmes de radio et de télévision fondées sur la loi fédérale du 21 juin 1991 sur la radio et la télévision (LRTV 1991)[^118] sont valables jusqu’à l’expiration de leur durée de validité, sous réserve de l’al. 2, si les diffuseurs n’y renoncent pas expressément.
+<sup>1</sup> Les concessions concernant les programmes de radio et de télévision fondées sur la loi fédérale du 21 juin 1991 sur la radio et la télévision (LRTV 1991)[^120] sont valables jusqu’à l’expiration de leur durée de validité, sous réserve de l’al. 2, si les diffuseurs n’y renoncent pas expressément.
 
 <sup>2</sup> Après l’entrée en vigueur de la présente loi, le Conseil fédéral peut résilier les concessions de la SSR, de Radio Suisse International, de Télétext SA et de tous les diffuseurs qui diffusent leurs programmes en collaboration avec la SSR selon l’art. 31, al. 3, LRTV 1991, pour la fin d’une année civile, moyennant un préavis de neuf mois.
 
@@ -1421,11 +1421,11 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 ###### Art. 108 Plans des réseaux des émetteurs
 
-Le Conseil fédéral peut prolonger les directives concernant les plans des réseaux des émetteurs selon l’art. 8, al. 1, LRTV 1991[^119] pour une durée de cinq ans au plus après l’entrée en vigueur de la présente loi, ou les modifier après consultation de la Commission de la communication.
+Le Conseil fédéral peut prolonger les directives concernant les plans des réseaux des émetteurs selon l’art. 8, al. 1, LRTV 1991[^121] pour une durée de cinq ans au plus après l’entrée en vigueur de la présente loi, ou les modifier après consultation de la Commission de la communication.
 
 ###### Art. 109 Quotes-parts de la redevance de radio-télévision
 
-<sup>1</sup> Les diffuseurs qui, au moment de l’entrée en vigueur de la présente loi, touchent une quote-part de la redevance de radio-télévision selon l’art. 17, al. 2, LRTV 1991[^120], peuvent faire valoir leur droit jusqu’à l’expiration de la durée de validité de leur concession selon l’art. 107. Le droit à la quote-part et le calcul du montant sont régis par l’art. 17, al. 2, LRTV 1991 et l’art. 10 de l’ordonnance du 6 octobre 1997 sur la radio et la télévision[^121].
+<sup>1</sup> Les diffuseurs qui, au moment de l’entrée en vigueur de la présente loi, touchent une quote-part de la redevance de radio-télévision selon l’art. 17, al. 2, LRTV 1991[^122], peuvent faire valoir leur droit jusqu’à l’expiration de la durée de validité de leur concession selon l’art. 107. Le droit à la quote-part et le calcul du montant sont régis par l’art. 17, al. 2, LRTV 1991 et l’art. 10 de l’ordonnance du 6 octobre 1997 sur la radio et la télévision[^123].
 
 <sup>2</sup> L’OFCOM peut attribuer une quote-part de la redevance aux diffuseurs titulaires d’une concession octroyée en vertu de la LRTV 1991 et qui ont commencé à diffuser leur programme après l’entrée en vigueur de la présente loi, aux conditions prévues à l’al. 1.
 
@@ -1433,7 +1433,7 @@ Le Conseil fédéral peut prolonger les directives concernant les plans des rés
 
 <sup>4</sup> La réglementation transitoire prévue à l’al. 1 s’applique jusqu’à l’octroi des concessions donnant droit à une quote-part de la redevance selon les art. 38 à 42, mais pendant cinq ans au plus après l’entrée en vigueur de la présente loi.
 
-###### Art. 109a[^122] Excédents après répartition de la quote-part de la redevance
+###### Art. 109a[^124] Excédents après répartition de la quote-part de la redevance
 
 <sup>1</sup>
 
@@ -1448,11 +1448,11 @@ Les excédents après répartition de la quote-part de la redevance destinée au
 
 <sup>4</sup> Sur demande, l’OFCOM acquitte les contributions visées à l’al. 1. Le Conseil fédéral règle les conditions d’octroi et les critères de calcul de ces contributions.
 
-###### Art. 109b[^123] Introduction de la redevance de radio-télévision
+###### Art. 109b[^125] Introduction de la redevance de radio-télévision
 
 <sup>1</sup> Le Conseil fédéral fixe la date à partir de laquelle la nouvelle redevance de radio-télévision est perçue.
 
-<sup>2</sup> Jusqu’à cette date, la redevance pour la réception des programmes à titre privé et à titre commercial est perçue sur la base de l’ancien droit (art. 68 à 70 et 101, al. 1, de la loi fédérale du 24 mars 2006 sur la radio et la télévision<sup>[^124]</sup>).
+<sup>2</sup> Jusqu’à cette date, la redevance pour la réception des programmes à titre privé et à titre commercial est perçue sur la base de l’ancien droit (art. 68 à 70 et 101, al. 1, de la loi fédérale du 24 mars 2006 sur la radio et la télévision<sup>[^126]</sup>).
 
 <sup>3</sup> L’affectation du produit de la redevance de radio-télévision est régie par les dispositions du nouveau droit sur la redevance de radio-télévision.
 
@@ -1460,7 +1460,7 @@ Les excédents après répartition de la quote-part de la redevance destinée au
 
 <sup>5</sup> Pour la première période de perception de la redevance des entreprises, il peut fixer une période de référence différente de celle prévue à l’art. 70, al. 1.
 
-###### Art. 109c[^125] Ménages privés sans moyens de réception
+###### Art. 109c[^127] Ménages privés sans moyens de réception
 
 <sup>1</sup> Tous les membres d’un ménage privé dans lequel aucun appareil destiné à la réception de programmes n’est mis en place ou exploité sont exonérés de la redevance, sur demande, pour une période d’assujettissement à la redevance.
 
@@ -1478,7 +1478,7 @@ Les excédents après répartition de la quote-part de la redevance destinée au
 
 ###### Art. 110 Concessions de lignes
 
-<sup>1</sup> Les concessions concernant la rediffusion de programmes de radio et de télévision selon l’art. 39 LRTV 1991[^126] (concessions de lignes) sont valables jusqu’à ce que leurs titulaires reçoivent une concession de services de télécommunication selon les art. 4 ss LTC[^127], mais pendant deux ans au plus après l’entrée en vigueur de la présente loi.
+<sup>1</sup> Les concessions concernant la rediffusion de programmes de radio et de télévision selon l’art. 39 LRTV 1991[^128] (concessions de lignes) sont valables jusqu’à ce que leurs titulaires reçoivent une concession de services de télécommunication selon les art. 4 ss LTC[^129], mais pendant deux ans au plus après l’entrée en vigueur de la présente loi.
 
 <sup>2</sup>
 
@@ -1491,7 +1491,7 @@ Les titulaires d’une concession de lignes restent soumis à:
 
 ###### Art. 111 Concessions de rediffusion par voie hertzienne
 
-Les concessions concernant la rediffusion par voie hertzienne de programmes de radio et de télévision selon l’art. 43 LRTV 1991[^128] (concessions de rediffusion) restent valables jusqu’à ce que leur titulaire reçoive une concession de radiocommunication et de services de télécommunication selon les art. 4 ss ou 22 ss LTC[^129], mais pendant deux ans au plus après l’entrée en vigueur de la présente loi.
+Les concessions concernant la rediffusion par voie hertzienne de programmes de radio et de télévision selon l’art. 43 LRTV 1991[^130] (concessions de rediffusion) restent valables jusqu’à ce que leur titulaire reçoive une concession de radiocommunication et de services de télécommunication selon les art. 4 ss ou 22 ss LTC[^131], mais pendant deux ans au plus après l’entrée en vigueur de la présente loi.
 
 ###### Art. 112 Structures de la SSR
 
@@ -1499,9 +1499,9 @@ La SSR doit avoir adapté ses structures (art. 31 à 33) lors du renouvellement 
 
 ###### Art. 113 Procédures de surveillance pendantes
 
-<sup>1</sup> Les procédures selon les art. 56 ss et 70 ss LRTV 1991[^130] qui sont en cours au moment de l’entrée en vigueur de la présente loi sont jugées par l’autorité compétente selon le nouveau droit. Les nouvelles règles de procédure sont applicables.
+<sup>1</sup> Les procédures selon les art. 56 ss et 70 ss LRTV 1991[^132] qui sont en cours au moment de l’entrée en vigueur de la présente loi sont jugées par l’autorité compétente selon le nouveau droit. Les nouvelles règles de procédure sont applicables.
 
-<sup>2</sup> Si un état de fait en matière de surveillance survient avant l’entrée en vigueur de la présente loi et qu’une procédure est pendante, la LRTV 1991 est applicable. Si un état de fait se poursuit après l’entrée en vigueur de la présente loi et qu’une procédure est pendante, les infractions commises avant l’entrée en vigueur de la présente loi sont jugées selon la LRTV 1991. L’art. 2, al. 2, du code pénal[^131] est réservé.
+<sup>2</sup> Si un état de fait en matière de surveillance survient avant l’entrée en vigueur de la présente loi et qu’une procédure est pendante, la LRTV 1991 est applicable. Si un état de fait se poursuit après l’entrée en vigueur de la présente loi et qu’une procédure est pendante, les infractions commises avant l’entrée en vigueur de la présente loi sont jugées selon la LRTV 1991. L’art. 2, al. 2, du code pénal[^133] est réservé.
 
 ###### Art. 114 Référendum et entrée en vigueur
 
@@ -1509,7 +1509,7 @@ La SSR doit avoir adapté ses structures (art. 31 à 33) lors du renouvellement 
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> avril 2007[^132]
+Date de l’entrée en vigueur: 1<sup>er</sup> avril 2007[^134]
 
 Annexe
 
@@ -1519,13 +1519,13 @@ Annexe
 
 I
 
-La loi fédérale du 21 juin 1991 sur la radio et la télévision (LRTV)[^133] est abrogée.
+La loi fédérale du 21 juin 1991 sur la radio et la télévision (LRTV)[^135] est abrogée.
 
 II
 
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-...[^134]
+...[^136]
 
 [^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -1592,39 +1592,39 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 [^63]: RS 172.021
 [^64]: RS 281.1
 [^65]: RS 235.1
-[^66]: RS 431.02
-[^67]: Nouvelle expression selon l’annexe ch. 16 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955).
-[^68]: RS 831.10
-[^69]: RS 641.20
-[^70]: RS 220
-[^71]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Assujettissement des entreprises), en vigueur depuis le 1er janv. 2021 (RO 2021 239; FF 2020 4385).
-[^72]: RS 281.1
-[^73]: RS 641.20
-[^74]: RS 172.021
-[^75]: RS 641.20
-[^76]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
-[^77]: Abrogé par le ch. I de la LF du 26 sept. 2014, avec effet au 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
-[^78]: RS 0.784.405
-[^79]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
-[^80]: RS 251
-[^81]: Nouvelle teneur de la phrase selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
-[^82]: La mod. selon la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017, ne concerne que le texte italien (RO 2016 689;FF 2013 3265).
-[^83]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
-[^84]: RS 616.1
-[^85]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
-[^86]: [RO 1996 1651, 2000 1157, 2008 5949 ch. II. RO 2009 6137 ch. II 1]. Voir actuellement les art. 8a ss de l'O du 25 nov. 1998 sur l’organisation du gouvernement et de l’administration (RS 172.010.1).
-[^87]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+[^66]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 69 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^67]: RS 431.02
+[^68]: Nouvelle expression selon l’annexe ch. 16 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955).
+[^69]: RS 831.10
+[^70]: RS 641.20
+[^71]: RS 220
+[^72]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Assujettissement des entreprises), en vigueur depuis le 1er janv. 2021 (RO 2021 239; FF 2020 4385).
+[^73]: RS 281.1
+[^74]: RS 641.20
+[^75]: RS 172.021
+[^76]: RS 641.20
+[^77]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+[^78]: Abrogé par le ch. I de la LF du 26 sept. 2014, avec effet au 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+[^79]: RS 0.784.405
+[^80]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+[^81]: RS 251
+[^82]: Nouvelle teneur de la phrase selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+[^83]: La mod. selon la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017, ne concerne que le texte italien (RO 2016 689;FF 2013 3265).
+[^84]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+[^85]: RS 616.1
+[^86]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+[^87]: [RO 1996 1651, 2000 1157, 2008 5949 ch. II. RO 2009 6137 ch. II 1]. Voir actuellement les art. 8a ss de l'O du 25 nov. 1998 sur l’organisation du gouvernement et de l’administration (RS 172.010.1).
 [^88]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
-[^89]: RS 172.021
-[^90]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+[^89]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+[^90]: RS 172.021
 [^91]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
-[^92]: RS 235.1
-[^93]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
-[^94]: Abrogée selon le ch. I de la LF du 26 sept. 2014, avec effet au 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+[^92]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+[^93]: RS 235.1
+[^94]: Nouvelle teneur selon l’annexe 1 ch. II 69 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
 [^95]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
-[^96]: Introduite par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+[^96]: Abrogée selon le ch. I de la LF du 26 sept. 2014, avec effet au 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
 [^97]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
-[^98]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+[^98]: Introduite par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
 [^99]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
 [^100]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
 [^101]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
@@ -1633,31 +1633,33 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 [^104]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
 [^105]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
 [^106]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
-[^107]: RS 172.021
+[^107]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
 [^108]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
-[^109]: Abrogé par le ch. I de la LF du 26 sept. 2014, avec effet au 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
-[^110]: RS 313.0
+[^109]: RS 172.021
+[^110]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
 [^111]: Abrogé par le ch. I de la LF du 26 sept. 2014, avec effet au 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
-[^112]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
-[^113]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
-[^114]: FF 2006 3439
-[^115]: RS 784.10
-[^116]: Texe inséré ci-devant.
-[^117]: Les mod. peuvent être consultées au RO 2007 737.
-[^118]: [RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790 annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9 4929 art. 21 ch. 3, 2006 1039 art. 2].
-[^119]: [RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790 annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9 4929 art. 21 ch. 3, 2006 1039 art. 2].
+[^112]: RS 313.0
+[^113]: Abrogé par le ch. I de la LF du 26 sept. 2014, avec effet au 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+[^114]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+[^115]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+[^116]: FF 2006 3439
+[^117]: RS 784.10
+[^118]: Texe inséré ci-devant.
+[^119]: Les mod. peuvent être consultées au RO 2007 737.
 [^120]: [RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790 annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9 4929 art. 21 ch. 3, 2006 1039 art. 2].
-[^121]: [RO 1997 2903, 2004 4531, 2006 4395]
-[^122]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
-[^123]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
-[^124]: RO 2007 737
+[^121]: [RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790 annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9 4929 art. 21 ch. 3, 2006 1039 art. 2].
+[^122]: [RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790 annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9 4929 art. 21 ch. 3, 2006 1039 art. 2].
+[^123]: [RO 1997 2903, 2004 4531, 2006 4395]
+[^124]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
 [^125]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
-[^126]: [RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790 annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9 4929 art. 21 ch. 3, 2006 1039 art. 2].
-[^127]: RS 784.10
+[^126]: RO 2007 737
+[^127]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
 [^128]: [RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790 annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9 4929 art. 21 ch. 3, 2006 1039 art. 2].
 [^129]: RS 784.10
 [^130]: [RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790 annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9 4929 art. 21 ch. 3, 2006 1039 art. 2].
-[^131]: RS 311.0
-[^132]: ACF du 9 mars 2007
-[^133]: [RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790 annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9 4929 art. 21 ch. 3, 2006 1039 art. 2].
-[^134]: Les mod. peuvent être consultées au RO 2007 737.
+[^131]: RS 784.10
+[^132]: [RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790 annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9 4929 art. 21 ch. 3, 2006 1039 art. 2].
+[^133]: RS 311.0
+[^134]: ACF du 9 mars 2007
+[^135]: [RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790 annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9 4929 art. 21 ch. 3, 2006 1039 art. 2].
+[^136]: Les mod. peuvent être consultées au RO 2007 737.

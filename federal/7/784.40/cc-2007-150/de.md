@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/150"
 title: "Bundesgesetz vom 24. März 2006 über Radio und Fernsehen (RTVG)"
 short: "RTVG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/150/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-150-20220101-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/150/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2007-150-20230901-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über Radio und Fernsehen
 
 (RTVG)
 
-vom 24. März 2006 (Stand am 1. Januar 2022)
+vom 24. März 2006 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -147,7 +147,7 @@ Unzulässig ist Werbung für:
 
 - a. Tabakwaren;
 - b.[^19] alkoholische Getränke, die dem Alkoholgesetz vom 21. Juni 1932[^20] unterstehen; der Bundesrat erlässt zum Schutz der Gesundheit und der Jugend weitere Einschränkungen;
-- c.[^21] ...
+- c.[^21] …
 - d. politische Parteien, für Personen, die politische Ämter innehaben oder dafür kandidieren sowie für Themen, welche Gegenstand von Volksabstimmungen sind;
 - e. religiöse Bekenntnisse und die sie vertretenden Institutionen und Personen.
 
@@ -212,7 +212,7 @@ Bei der Regelung der Abweichungen von den Grundsätzen nach den Absätzen 1 und 
 
 <sup>1</sup> In den Radioprogrammen der SRG ist Werbung verboten. Der Bundesrat kann Ausnahmen für die Eigenwerbung vorsehen.
 
-<sup>2</sup> ...[^24]
+<sup>2</sup> …[^24]
 
 <sup>3</sup> Der Bundesrat kann die Werbung und das Sponsoring in den Radio- und Fernsehprogrammen der SRG und im übrigen publizistischen Angebot, das zur Erfüllung ihres Programmauftrags notwendig ist und aus den Abgaben für Radio und Fernsehen[^25] finanziert wird (Art. 25 Abs. 3 Bst. b), ganz oder teilweise einschränken.
 
@@ -486,7 +486,7 @@ Die Konzession legt mindestens fest:
 - b. die geforderten programmlichen Leistungen und die dafür notwendigen betrieblichen und organisatorischen Anforderungen;
 - c. weitere Anforderungen und Auflagen, welche der Konzessionär zu erfüllen hat.
 
-<sup>5</sup> ...[^40]
+<sup>5</sup> …[^40]
 
 ###### Art. 39 Versorgungsgebiete
 
@@ -561,7 +561,7 @@ Eine Konzession kann erteilt werden, wenn der Bewerber:
 - d. Gewähr bietet, dass er die arbeitsrechtlichen Vorschriften und die Arbeitsbedingungen der Branche, das anwendbare Recht und namentlich die mit der Konzession verbundenen Pflichten und Auflagen einhält;
 - e. die redaktionelle Tätigkeit von den wirtschaftlichen Aktivitäten trennt;
 - f. eine natürliche Person mit Wohnsitz in der Schweiz oder eine juristische Person mit Sitz in der Schweiz ist;
-- g.[^44] ...
+- g.[^44] …
 
 <sup>2</sup> Soweit keine internationalen Verpflichtungen entgegenstehen, kann einer ausländisch beherrschten juristischen Person, einer inländischen juristischen Person mit Ausländerbeteiligung oder einer natürlichen Person ohne Schweizer Bürgerrecht die Konzession verweigert werden, falls der entsprechende ausländische Staat nicht in ähnlichem Umfang Gegenrecht gewährt.
 
@@ -652,7 +652,7 @@ Das BAKOM kann die fernmeldetechnische Übertragung eines Programms einschränke
 
 <sup>2</sup> Gegen die Verfügung des BAKOM können sich sowohl der Veranstalter des betreffenden Programms als auch die Fernmeldedienstanbieterin beschweren, welche das Programm verbreitet oder der Verbreitung zuführt.
 
-<sup>3</sup> ...[^50]
+<sup>3</sup> …[^50]
 
 ## 2. Kapitel: Drahtlos-terrestrische Verbreitung von Programmen
 
@@ -911,7 +911,7 @@ Die Erhebungsstelle kann Verfügungen erlassen:
 
 ###### Art. 69f Datenbearbeitung durch die Erhebungsstelle
 
-<sup>1</sup> Die Erhebungsstelle kann für die Abklärung der Abgabenbefreiung nach Artikel 69*b* Absatz 1 Buchstabe a Daten bearbeiten, die Rückschlüsse auf die Gesundheit sowie auf Massnahmen der sozialen Hilfe einer Person zulassen. Die Datenbearbeitung und die Aufsicht darüber richten sich nach den für Bundesorgane geltenden Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^64] über den Datenschutz.
+<sup>1</sup> Die Erhebungsstelle kann für die Abklärung der Abgabenbefreiung nach Artikel 69*b* Absatz 1 Buchstabe a Daten bearbeiten, die Rückschlüsse auf die Gesundheit sowie auf Massnahmen der sozialen Hilfe einer Person zulassen. Die Datenbearbeitung richtet sich nach den für Bundesorgane geltenden Bestimmungen des Datenschutzgesetzes vom 25. September 2020[^64] (DSG).[^65]
 
 <sup>2</sup> Sie trifft die organisatorischen und technischen Massnahmen, damit die Daten gegen unbefugte Bearbeitung gesichert sind. Sie darf Daten, an welche sie im Zusammenhang mit ihrer Tätigkeit nach diesem Gesetz gelangt, nur für die Erhebung und das Inkasso der Abgabe bearbeiten und darf diese Daten nur zu diesen Zwecken an Dritte weitergeben.
 
@@ -925,7 +925,7 @@ Die Erhebungsstelle kann Verfügungen erlassen:
 
 Die Erhebungsstelle bezieht die zur Erhebung der Abgabe notwendigen Daten zu den Haushalten und den zugehörigen Personen aus folgenden Registern:
 
-- a. den Einwohnerregistern (Art. 2 Abs. 2 Bst. a RHG[^65]);
+- a. den Einwohnerregistern (Art. 2 Abs. 2 Bst. a RHG[^66]);
 - b. dem Informationssystem Ordipro des Eidgenössischen Departements für auswärtige Angelegenheiten (Art. 2 Abs. 1 Bst. c RHG).
 
 <sup>2</sup> Sie bezieht die Daten über die Informatik- und Kommunikationsplattform des Bundes nach Artikel 10 Absatz 3 RHG.
@@ -936,7 +936,7 @@ Die Erhebungsstelle bezieht die zur Erhebung der Abgabe notwendigen Daten zu den
 
 <sup>5</sup>
 
-Die Erhebungsstelle kann die AHV-Nummer[^66] nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^67] über die Alters- und Hinterlassenenversicherung (AHVG) systematisch verwenden:
+Die Erhebungsstelle kann die AHV-Nummer[^67] nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^68] über die Alters- und Hinterlassenenversicherung (AHVG) systematisch verwenden:
 
 - a. zur Erfüllung ihrer Aufgaben in Zusammenhang mit der Erhebung der Abgabe;
 - b. bei Rückfragen an Gemeinden und Kantone zu gelieferten Daten.
@@ -947,9 +947,9 @@ Die Erhebungsstelle kann die AHV-Nummer[^66] nach Artikel 50*c* des Bundesgesetz
 
 ###### Art. 70 Abgabepflicht der Unternehmen
 
-<sup>1</sup> Abgabepflichtig ist ein Unternehmen, wenn es den vom Bundesrat festgelegten Mindestumsatz in der im vorangegangenen Kalenderjahr abgeschlossenen Steuerperiode nach Artikel 34 des Mehrwertsteuergesetzes vom 12. Juni 2009[^68] (MWSTG) erreicht hat.
+<sup>1</sup> Abgabepflichtig ist ein Unternehmen, wenn es den vom Bundesrat festgelegten Mindestumsatz in der im vorangegangenen Kalenderjahr abgeschlossenen Steuerperiode nach Artikel 34 des Mehrwertsteuergesetzes vom 12. Juni 2009[^69] (MWSTG) erreicht hat.
 
-<sup>2</sup> Als Unternehmen gilt, wer bei der ESTV im Register der mehrwertsteuerpflichtigen Personen eingetragen ist und Sitz, Wohnsitz oder Betriebsstätte in der Schweiz hat. Nicht als Unternehmen gilt eine einfache Gesellschaft nach Artikel 530 des Obligationenrechts[^69].[^70]
+<sup>2</sup> Als Unternehmen gilt, wer bei der ESTV im Register der mehrwertsteuerpflichtigen Personen eingetragen ist und Sitz, Wohnsitz oder Betriebsstätte in der Schweiz hat. Nicht als Unternehmen gilt eine einfache Gesellschaft nach Artikel 530 des Obligationenrechts[^70].[^71]
 
 <sup>3</sup> Als Umsatz im Sinne von Absatz 1 gilt der von einem Unternehmen erzielte, gemäss MWSTG zu deklarierende Gesamtumsatz ohne Mehrwertsteuer, unabhängig von seiner mehrwertsteuerlichen Qualifikation. Bei Anwendung der Gruppenbesteuerung ist der Gesamtumsatz der Mehrwertsteuergruppe massgebend.
 
@@ -971,15 +971,15 @@ Die Erhebungsstelle kann die AHV-Nummer[^66] nach Artikel 50*c* des Bundesgesetz
 
 <sup>1</sup> Die Abgabe wird jeweils 60 Tage nach Rechnungsstellung fällig und verjährt innert fünf Jahren nach Fälligkeit. Bei verspäteter Zahlung ist ohne Mahnung ein Verzugszins von 5 Prozent pro Jahr geschuldet.
 
-<sup>2</sup> Erhebt die abgabepflichtige Person Rechtsvorschlag, so erlässt die ESTV eine Verfügung über die Höhe der geschuldeten Abgabe und beseitigt gleichzeitig den Rechtsvorschlag nach Artikel 79 SchKG[^71].
+<sup>2</sup> Erhebt die abgabepflichtige Person Rechtsvorschlag, so erlässt die ESTV eine Verfügung über die Höhe der geschuldeten Abgabe und beseitigt gleichzeitig den Rechtsvorschlag nach Artikel 79 SchKG[^72].
 
 <sup>3</sup> Im Bestreitungsfall unterbleibt die endgültige Kollokation, bis eine rechtskräftige Verfügung vorliegt.
 
 <sup>4</sup> Die Verrechnung der geschuldeten und in Rechnung gestellten Abgabe mit Vergütungen der Mehrwertsteuer ist zulässig.
 
-<sup>5</sup> Für die Sicherstellung der Abgabe gelten die Artikel 93–95 MWSTG[^72]. Für die Mithaftung und die Nachfolge gelten die Artikel 15 und 16 MWSTG.
+<sup>5</sup> Für die Sicherstellung der Abgabe gelten die Artikel 93–95 MWSTG[^73]. Für die Mithaftung und die Nachfolge gelten die Artikel 15 und 16 MWSTG.
 
-<sup>6</sup> Das Verfahren richtet sich nach dem VwVG[^73].
+<sup>6</sup> Das Verfahren richtet sich nach dem VwVG[^74].
 
 ###### Art. 70c Berichterstattung durch die ESTV
 
@@ -989,13 +989,13 @@ Die Erhebungsstelle kann die AHV-Nummer[^66] nach Artikel 50*c* des Bundesgesetz
 
 ###### Art. 70d Geheimhaltung und Datenbearbeitung
 
-<sup>1</sup> Die ESTV bearbeitet Daten, soweit dies für die Erfüllung der Aufgaben nach diesem Gesetz erforderlich ist. Es gelten die Bestimmungen des MWSTG[^74] zur Datenbearbeitung.
+<sup>1</sup> Die ESTV bearbeitet Daten, soweit dies für die Erfüllung der Aufgaben nach diesem Gesetz erforderlich ist. Es gelten die Bestimmungen des MWSTG[^75] zur Datenbearbeitung.
 
 <sup>2</sup> Die Geheimhaltungspflicht und deren Ausnahmen nach Artikel 74 MWSTG gelten auch im Rahmen der Erhebung und des Bezugs der Abgabe.
 
-## 3. Kapitel: Benützungsgebühren für drahtlos-terrestrischen Empfang[^75]
+## 3. Kapitel: Benützungsgebühren für drahtlos-terrestrischen Empfang[^76]
 
-###### Art. 71 ...[^76]
+###### Art. 71 …[^77]
 
 Die Kantone können Gebühren für den Empfang von Radio- und Fernsehprogrammen vorsehen, welche gestützt auf einen öffentlichen Versorgungsauftrag drahtlos-terrestrisch verbreitet werden.
 
@@ -1024,9 +1024,9 @@ Sie geben den interessierten Programmveranstaltern:
 
 <sup>2</sup> Das UVEK führt eine Liste internationaler und nationaler Ereignisse von erheblicher gesellschaftlicher Bedeutung und aktualisiert sie regelmässig.
 
-<sup>3</sup> Für Veranstalter schweizerischer Fernsehprogramme sind die von den Vertragsstaaten des Europäischen Übereinkommens vom 5. Mai 1989[^77] über das grenzüberschreitende Fernsehen geführten Listen hinsichtlich des freien Zugangs im betreffenden Staat verbindlich.
+<sup>3</sup> Für Veranstalter schweizerischer Fernsehprogramme sind die von den Vertragsstaaten des Europäischen Übereinkommens vom 5. Mai 1989[^78] über das grenzüberschreitende Fernsehen geführten Listen hinsichtlich des freien Zugangs im betreffenden Staat verbindlich.
 
-## 2. Kapitel: Massnahmen gegen die Gefährdung der Meinungs- und Angebotsvielfalt[^78]
+## 2. Kapitel: Massnahmen gegen die Gefährdung der Meinungs- und Angebotsvielfalt[^79]
 
 ###### Art. 74 Gefährdung der Meinungs- und Angebotsvielfalt
 
@@ -1037,7 +1037,7 @@ Eine Gefährdung der Meinungs- und Angebotsvielfalt liegt vor, wenn:
 - a. ein Programmveranstalter im relevanten Markt seine beherrschende Stellung missbraucht;
 - b. ein Programmveranstalter oder eine andere im Radio- und Fernsehmarkt tätige Unternehmung ihre beherrschende Stellung in einem oder mehreren medienrelevanten Märkten missbraucht.
 
-<sup>2</sup> Das UVEK konsultiert die Wettbewerbskommission zur Beurteilung der marktbeherrschenden Stellung im Sinne von Artikel 4 Absatz 2 des Kartellgesetzes vom 6. Oktober 1995[^79]. Diese wendet dabei kartellrechtliche Grundätze an und kann ihre Stellungnahme veröffentlichen.[^80]
+<sup>2</sup> Das UVEK konsultiert die Wettbewerbskommission zur Beurteilung der marktbeherrschenden Stellung im Sinne von Artikel 4 Absatz 2 des Kartellgesetzes vom 6. Oktober 1995[^80]. Diese wendet dabei kartellrechtliche Grundätze an und kann ihre Stellungnahme veröffentlichen.[^81]
 
 ###### Art. 75 Massnahmen
 
@@ -1051,7 +1051,7 @@ Es kann vom Programmveranstalter oder von der betroffenen Unternehmung verlangen
 - b. Massnahmen gegen Konzernjournalismus ergreift, wie den Erlass eines Redaktionsstatuts zur Absicherung der redaktionellen Freiheit;
 - c. bei offensichtlichem Ungenügen solcher Massnahmen die unternehmerischen und organisatorischen Strukturen des Unternehmens anpasst.
 
-## 3. Kapitel: Aus- und Weiterbildung von Programmschaffenden[^81]
+## 3. Kapitel: Aus- und Weiterbildung von Programmschaffenden[^82]
 
 ###### Art. 76
 
@@ -1083,7 +1083,7 @@ Der Bundesrat regelt die Voraussetzungen und die Berechnungskriterien, nach dene
 
 <sup>1</sup> Die Stiftung regelt ihre Organisation und ihre Tätigkeiten in einem Reglement, das vom UVEK zu genehmigen ist.
 
-<sup>2</sup> Der Stiftungsrat besteht aus gleich vielen Vertreterinnen und Vertretern der SRG wie der übrigen schweizerischen Veranstalter. Daneben werden andere Personen in den Stiftungsrat gewählt. Dabei wird die Vertretung der Sprachregionen und der Geschlechter angemessen berücksichtigt.[^82]
+<sup>2</sup> Der Stiftungsrat besteht aus gleich vielen Vertreterinnen und Vertretern der SRG wie der übrigen schweizerischen Veranstalter. Daneben werden andere Personen in den Stiftungsrat gewählt. Dabei wird die Vertretung der Sprachregionen und der Geschlechter angemessen berücksichtigt.[^83]
 
 <sup>3</sup> Das UVEK wählt den Stiftungsrat. Es berücksichtigt dabei die Vorschläge der Betroffenen.
 
@@ -1093,7 +1093,7 @@ Der Bundesrat regelt die Voraussetzungen und die Berechnungskriterien, nach dene
 
 <sup>2</sup> Der Bundesrat legt den Betrag anlässlich der Festlegung der Höhe der Abgaben für Radio und Fernsehen fest.
 
-<sup>3</sup> Das Subventionsgesetz vom 5. Oktober 1990[^83] ist anwendbar. Tätigkeiten nach den Artikeln 78 und 79 sind von allfälligen anderen Tätigkeiten in der Buchhaltung der Stiftung und allfälliger Tochtergesellschaften zu trennen.
+<sup>3</sup> Das Subventionsgesetz vom 5. Oktober 1990[^84] ist anwendbar. Tätigkeiten nach den Artikeln 78 und 79 sind von allfälligen anderen Tätigkeiten in der Buchhaltung der Stiftung und allfälliger Tochtergesellschaften zu trennen.
 
 # 6. Titel: Unabhängige Beschwerdeinstanz für Radio und Fernsehen
 
@@ -1119,7 +1119,7 @@ Der Beschwerdeinstanz nicht angehören dürfen:
 
 Die Beschwerdeinstanz ist zuständig für:
 
-- a.[^84] die Behandlung von Beschwerden über den Inhalt redaktioneller Publikationen sowie den verweigerten Zugang zum Programm oder zum übrigen publizistischen Angebot der SRG (Art. 94–98);
+- a.[^85] die Behandlung von Beschwerden über den Inhalt redaktioneller Publikationen sowie den verweigerten Zugang zum Programm oder zum übrigen publizistischen Angebot der SRG (Art. 94–98);
 - b. die Wahl und die Beaufsichtigung der Ombudsstellen (Art. 91).
 
 <sup>2</sup> Sie erstattet dem Bundesrat jährlich einen Tätigkeitsbericht.
@@ -1130,7 +1130,7 @@ Die Beschwerdeinstanz ist unabhängig und an keine Weisungen von Bundesversammlu
 
 ###### Art. 85 Organisation
 
-<sup>1</sup> Soweit der Bundesrat keine abweichenden Regeln vorsieht, ist die Kommissionenverordnung vom 3. Juni 1996[^85] anwendbar.
+<sup>1</sup> Soweit der Bundesrat keine abweichenden Regeln vorsieht, ist die Kommissionenverordnung vom 3. Juni 1996[^86] anwendbar.
 
 <sup>2</sup> Die Beschwerdeinstanz organisiert sich selbst. Sie erlässt ein Reglement über ihre Organisation und Geschäftsführung. Dieses bedarf der Genehmigung durch den Bundesrat.
 
@@ -1144,15 +1144,15 @@ Die Beschwerdeinstanz ist unabhängig und an keine Weisungen von Bundesversammlu
 
 ###### Art. 86 Grundsätze
 
-<sup>1</sup> Das BAKOM wacht darüber, dass dieses Gesetz und die Ausführungsbestimmungen, die Konzession sowie die einschlägigen internationalen Übereinkommen eingehalten werden. Für die Behandlung von Beschwerden über den Inhalt redaktioneller Publikationen sowie den verweigerten Zugang zum Programm oder zum übrigen publizistischen Angebot der SRG (Art. 83 Abs. 1 Bst. a und Art. 94–98) ist die Beschwerdeinstanz zuständig.[^86]
+<sup>1</sup> Das BAKOM wacht darüber, dass dieses Gesetz und die Ausführungsbestimmungen, die Konzession sowie die einschlägigen internationalen Übereinkommen eingehalten werden. Für die Behandlung von Beschwerden über den Inhalt redaktioneller Publikationen sowie den verweigerten Zugang zum Programm oder zum übrigen publizistischen Angebot der SRG (Art. 83 Abs. 1 Bst. a und Art. 94–98) ist die Beschwerdeinstanz zuständig.[^87]
 
-<sup>2</sup> Aufsichtsmassnahmen, die sich auf Produktion und Vorbereitung der Programme und des übrigen publizistischen Angebots der SRG beziehen, sowie reine Zweckmässigkeitskontrollen sind nicht zulässig.[^87]
+<sup>2</sup> Aufsichtsmassnahmen, die sich auf Produktion und Vorbereitung der Programme und des übrigen publizistischen Angebots der SRG beziehen, sowie reine Zweckmässigkeitskontrollen sind nicht zulässig.[^88]
 
-<sup>3</sup> Auf das Aufsichtsverfahren sind die Bestimmungen des VwVG[^88] anwendbar, sofern das vorliegende Gesetz nicht davon abweicht.
+<sup>3</sup> Auf das Aufsichtsverfahren sind die Bestimmungen des VwVG[^89] anwendbar, sofern das vorliegende Gesetz nicht davon abweicht.
 
-<sup>4</sup> Im Verfahren der Aufsicht durch die Beschwerdeinstanz (Art. 91–98) sind keine vorsorglichen Massnahmen zulässig.[^89]
+<sup>4</sup> Im Verfahren der Aufsicht durch die Beschwerdeinstanz (Art. 91–98) sind keine vorsorglichen Massnahmen zulässig.[^90]
 
-<sup>5</sup> Die Beschwerdeinstanz beurteilt einzig Beschwerden gegen veröffentlichte redaktionelle Publikationen und Beschwerden wegen der Verweigerung des Zugangs zum Programm oder zum übrigen publizistischen Angebot der SRG. Sie wird nicht von Amtes wegen tätig.[^90]
+<sup>5</sup> Die Beschwerdeinstanz beurteilt einzig Beschwerden gegen veröffentlichte redaktionelle Publikationen und Beschwerden wegen der Verweigerung des Zugangs zum Programm oder zum übrigen publizistischen Angebot der SRG. Sie wird nicht von Amtes wegen tätig.[^91]
 
 ###### Art. 87 Öffentlichkeit
 
@@ -1164,7 +1164,7 @@ Die Beschwerdeinstanz ist unabhängig und an keine Weisungen von Bundesversammlu
 
 <sup>1</sup> Die Aufsichtsbehörden können besonders schützenswerte Daten bearbeiten, wenn dies für die Erfüllung der durch dieses Gesetz auferlegten Aufgaben notwendig ist.
 
-<sup>2</sup> Die Datenbearbeitung der Aufsichtsbehörden und die Aufsicht darüber richten sich nach den für Bundesorgane geltenden Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^91] über den Datenschutz.
+<sup>2</sup> Die Datenbearbeitung richtet sich nach den für Bundesorgane geltenden Bestimmungen des DSG[^92].[^93]
 
 ### 2. Abschnitt: Massnahmen bei Rechtsverletzungen
 
@@ -1181,7 +1181,7 @@ Stellt die Aufsichtsbehörde eine Rechtsverletzung fest, so kann sie:
   - 3. dem Bund die Einnahmen abzuliefern, welche durch die Verletzung erzielt wurden;
 - b. dem UVEK beantragen, die Konzession durch Auflagen zu ergänzen, sie einzuschränken, zu suspendieren oder zu entziehen.
 
-<sup>2</sup> Das UVEK kann auf Antrag der Beschwerdeinstanz (Art. 97 Abs. 4) das Programm verbieten oder die Sendetätigkeit an Auflagen knüpfen.[^92]
+<sup>2</sup> Das UVEK kann auf Antrag der Beschwerdeinstanz (Art. 97 Abs. 4) das Programm verbieten oder die Sendetätigkeit an Auflagen knüpfen.[^94]
 
 ###### Art. 90 Verwaltungssanktionen
 
@@ -1196,7 +1196,7 @@ Die Aufsichtsbehörde kann mit einem Betrag von bis zu 10 Prozent des in den let
 - e. die Pflicht zur Gewährung des Kurzberichterstattungsrechts bei öffentlichen Ereignissen (Art. 72) nicht einhält;
 - f. den freien Zugang zu Ereignissen von erheblicher gesellschaftlicher Bedeutung (Art. 73) nicht gewährt;
 - g. gegen Massnahmen im Sinn von Artikel 75 (Medienkonzentration) verstösst;
-- h.[^93] ...
+- h.[^95] …
 
 <sup>2</sup>
 
@@ -1219,7 +1219,7 @@ Mit einem Betrag bis zu 10 000 Franken kann belastet werden, wer einer der folge
 
 <sup>3</sup> Bei der Bemessung der Sanktion berücksichtigt die Aufsichtsbehörde insbesondere die Schwere des Verstosses sowie die finanziellen Verhältnisse der sanktionierten juristischen oder natürlichen Person.
 
-## 2. Kapitel: Aufsicht durch die Beschwerdeinstanz[^94]
+## 2. Kapitel: Aufsicht durch die Beschwerdeinstanz[^96]
 
 ### 1. Abschnitt: Beanstandungsverfahren bei der Ombudsstelle
 
@@ -1234,12 +1234,12 @@ Mit einem Betrag bis zu 10 000 Franken kann belastet werden, wer einer der folge
 Die Ombudsstellen behandeln Beanstandungen gegen:
 
 - a. ausgestrahlte redaktionelle Sendungen wegen Verletzung der Artikel 4 und 5 dieses Gesetzes oder des für die schweizerischen Programmveranstalter verbindlichen internationalen Rechts;
-- a<sup>bis</sup>.[^95] veröffentlichte, von der Redaktion gestaltete Beiträge im übrigen publizistischen Angebot der SRG wegen Verletzung von Artikel 5*a*;
-- b.[^96] die Verweigerung des Zugangs zum Programm schweizerischer Veranstalter oder zum von der Redaktion gestalteten Teil des übrigen publizistischen Angebots der SRG.
+- a<sup>bis</sup>.[^97] veröffentlichte, von der Redaktion gestaltete Beiträge im übrigen publizistischen Angebot der SRG wegen Verletzung von Artikel 5*a*;
+- b.[^98] die Verweigerung des Zugangs zum Programm schweizerischer Veranstalter oder zum von der Redaktion gestalteten Teil des übrigen publizistischen Angebots der SRG.
 
 <sup>4</sup> Die sprachregionalen Ombudsstellen stehen unter der Aufsicht der Beschwerdeinstanz.
 
-###### Art. 92[^97] Beanstandung
+###### Art. 92[^99] Beanstandung
 
 <sup>1</sup>
 
@@ -1275,20 +1275,20 @@ Die Ombudsstelle prüft die Angelegenheit und vermittelt zwischen den Beteiligte
 
 <sup>5</sup> Nach Behandlung der Beanstandung stellt die Ombudsstelle dem Programmveranstalter Rechnung. Auf Antrag der Ombudsstelle oder des Veranstalters kann die Beschwerdeinstanz im Falle einer mutwilligen Beanstandung die Verfahrenskosten der Person auferlegen, welche die Beanstandung eingereicht hat.
 
-### 2. Abschnitt: Beschwerdeverfahren bei der Beschwerdeinstanz[^98]
+### 2. Abschnitt: Beschwerdeverfahren bei der Beschwerdeinstanz[^100]
 
 ###### Art. 94 Beschwerdebefugnis
 
 <sup>1</sup>
 
-Beschwerde gegen eine veröffentlichte redaktionelle Publikation oder gegen die Verweigerung des Zugangs kann führen, wer:[^99]
+Beschwerde gegen eine veröffentlichte redaktionelle Publikation oder gegen die Verweigerung des Zugangs kann führen, wer:[^101]
 
 - a. am Beanstandungsverfahren vor der Ombudsstelle beteiligt war; und
-- b.[^100] eine enge Beziehung zum Gegenstand der beanstandeten redaktionellen Publikationen nachweist oder dessen Gesuch um Zugang (Art. 91 Abs. 3 Bst. b) abgewiesen worden ist.
+- b.[^102] eine enge Beziehung zum Gegenstand der beanstandeten redaktionellen Publikationen nachweist oder dessen Gesuch um Zugang (Art. 91 Abs. 3 Bst. b) abgewiesen worden ist.
 
-<sup>2</sup> Natürliche Personen, die keine enge Beziehung zum Gegenstand der beanstandeten redaktionellen Publikation nachweisen, können auch Beschwerde führen, wenn sie mindestens 20 Unterschriften beibringen.[^101]
+<sup>2</sup> Natürliche Personen, die keine enge Beziehung zum Gegenstand der beanstandeten redaktionellen Publikation nachweisen, können auch Beschwerde führen, wenn sie mindestens 20 Unterschriften beibringen.[^103]
 
-<sup>3</sup> Natürliche Personen, die eine Beschwerde nach Absatz 2 führen, müssen mindestens 18 Jahre alt sein und über das Schweizer Bürgerrecht oder eine Niederlassungs- oder Aufenthaltsbewilligung verfügen.[^102]
+<sup>3</sup> Natürliche Personen, die eine Beschwerde nach Absatz 2 führen, müssen mindestens 18 Jahre alt sein und über das Schweizer Bürgerrecht oder eine Niederlassungs- oder Aufenthaltsbewilligung verfügen.[^104]
 
 <sup>4</sup> Beschwerde führen kann auch das UVEK; in diesem Falle gelten die Voraussetzungen nach Absatz 1 nicht.
 
@@ -1303,7 +1303,7 @@ Beschwerde gegen eine veröffentlichte redaktionelle Publikation oder gegen die 
 In der Beschwerde muss kurz begründet werden:
 
 - a. in welcher Hinsicht die beanstandete redaktionelle Publikation Bestimmungen über den Inhalt nach den Artikeln 4, 5 und 5*a* oder des für die schweizerischen Programmveranstalter verbindlichen internationalen Rechts verletzt hat; oder
-- b. inwiefern die Verweigerung des Zugangs (Art. 91 Abs. 3 Bst. b) rechtswidrig ist.[^103]
+- b. inwiefern die Verweigerung des Zugangs (Art. 91 Abs. 3 Bst. b) rechtswidrig ist.[^105]
 
 ###### Art. 96 Eintreten und Schriftenwechsel
 
@@ -1322,21 +1322,21 @@ In der Beschwerde muss kurz begründet werden:
 Die Beschwerdeinstanz stellt fest, ob:
 
 - a. die angefochtenen redaktionellen Publikationen Bestimmungen über den Inhalt, die in den Artikeln 4, 5 und 5*a* oder im einschlägigen internationalen Recht festgelegt sind, verletzt haben; oder
-- b. eine rechtswidrige Verweigerung des Zugangs (Art. 91 Abs. 3 Bst. b) vorliegt.[^104]
+- b. eine rechtswidrige Verweigerung des Zugangs (Art. 91 Abs. 3 Bst. b) vorliegt.[^106]
 
 <sup>3</sup> Stellt sie eine Verletzung fest, so kann sie die in Artikel 89 vorgesehenen Massnahmen ergreifen oder beantragen.
 
-<sup>4</sup> Bei wiederholten schweren Verstössen gegen die Pflichten nach Artikel 4 Absätze 1 und 3 sowie Artikel 5 im Programm oder gegen die entsprechenden Pflichten im übrigen publizistischen Angebot der SRG (Art. 5*a*) kann die Beschwerdeinstanz beim UVEK ein Sendeverbot beantragen (Art. 89 Abs. 2).[^105]
+<sup>4</sup> Bei wiederholten schweren Verstössen gegen die Pflichten nach Artikel 4 Absätze 1 und 3 sowie Artikel 5 im Programm oder gegen die entsprechenden Pflichten im übrigen publizistischen Angebot der SRG (Art. 5*a*) kann die Beschwerdeinstanz beim UVEK ein Sendeverbot beantragen (Art. 89 Abs. 2).[^107]
 
 ###### Art. 98 Kosten
 
 <sup>1</sup> Das Beschwerdeverfahren vor der Beschwerdeinstanz ist kostenlos.
 
-<sup>2</sup> Für mutwillige Beschwerden können der Beschwerde führenden Person Verfahrenskosten auferlegt werden. Das VwVG[^106] ist anwendbar.
+<sup>2</sup> Für mutwillige Beschwerden können der Beschwerde führenden Person Verfahrenskosten auferlegt werden. Das VwVG[^108] ist anwendbar.
 
 ## 3. Kapitel: Rechtsschutz
 
-###### Art. 99[^107]
+###### Art. 99[^109]
 
 <sup>1</sup> Der Rechtsschutz richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
@@ -1365,7 +1365,7 @@ Die zuständige Behörde erhebt Verwaltungsgebühren insbesondere für:
 
 ###### Art. 101 Widerhandlungen
 
-<sup>1</sup> ...[^108]
+<sup>1</sup> …[^110]
 
 <sup>2</sup> Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich einer rechtskräftigen Verfügung der zuständigen Aufsichtsbehörde oder einem rechtskräftigen Entscheid der Rechtsmittelinstanzen zuwiderhandelt.
 
@@ -1375,9 +1375,9 @@ Die zuständige Behörde erhebt Verwaltungsgebühren insbesondere für:
 
 ###### Art. 102 Zuständigkeit und Verfahren
 
-<sup>1</sup> Für die Verfolgung und Beurteilung strafbarer Handlungen ist das BAKOM zuständig. Das Bundesgesetz vom 22. März 1974[^109] über das Verwaltungsstrafrecht ist anwendbar.
+<sup>1</sup> Für die Verfolgung und Beurteilung strafbarer Handlungen ist das BAKOM zuständig. Das Bundesgesetz vom 22. März 1974[^111] über das Verwaltungsstrafrecht ist anwendbar.
 
-<sup>2</sup> ...[^110]
+<sup>2</sup> …[^112]
 
 # 10. Titel: Schlussbestimmungen
 
@@ -1387,33 +1387,33 @@ Die zuständige Behörde erhebt Verwaltungsgebühren insbesondere für:
 
 Der Bundesrat vollzieht dieses Gesetz, soweit die Aufgaben nicht einer anderen Behörde übertragen sind. Er erlässt die Ausführungsbestimmungen. Er kann den Erlass der administrativen und technischen Vorschriften dem UVEK übertragen.
 
-###### Art. 104 Internationale Vereinbarungen[^111]
+###### Art. 104 Internationale Vereinbarungen[^113]
 
 <sup>1</sup> Der Bundesrat kann völkerrechtliche Verträge von beschränkter Tragweite abschliessen, die in den Anwendungsbereich dieses Gesetzes fallen.
 
-<sup>2</sup> Für internationale Verträge technischen oder administrativen Inhalts kann er diese Befugnis dem UVEK oder dem BAKOM übertragen.[^112]
+<sup>2</sup> Für internationale Verträge technischen oder administrativen Inhalts kann er diese Befugnis dem UVEK oder dem BAKOM übertragen.[^114]
 
 ###### Art. 105 Aufhebung und Änderung bisherigen Rechts
 
 Die Aufhebung und Änderung bisherigen Rechts ist im Anhang geregelt.
 
-###### Art. 106 Koordination mit der Änderung vom 24. März 2006[^113] des <br>Fernmeldegesetzes vom 30. April 1997 und mit der Änderung <br>vom 24. März 2006 des Bundesgerichtsgesetzes vom 17. Juni 2005
+###### Art. 106 Koordination mit der Änderung vom 24. März 2006[^115] des <br>Fernmeldegesetzes vom 30. April 1997 und mit der Änderung <br>vom 24. März 2006 des Bundesgerichtsgesetzes vom 17. Juni 2005
 
-<sup>1.</sup> Unabhängig davon, ob das vorliegende Gesetz (RTVG) oder die Änderung vom 24. März 2006 des Fernmeldegesetzes vom 30. April 1997*[^114]* zuerst in Kraft tritt, lautet mit Inkrafttreten des später in Kraft tretenden Gesetzes oder bei gleichzeitigem Inkrafttreten Artikel 56 Absatz 4 RTVG[^115] wie folgt:
+<sup>1.</sup> Unabhängig davon, ob das vorliegende Gesetz (RTVG) oder die Änderung vom 24. März 2006 des Fernmeldegesetzes vom 30. April 1997[^116] zuerst in Kraft tritt, lautet mit Inkrafttreten des später in Kraft tretenden Gesetzes oder bei gleichzeitigem Inkrafttreten Artikel 56 Absatz 4 RTVG[^117] wie folgt:
 
 #### Art. 56 Abs. 4
 
-...
+…
 
-<sup>2.</sup> und 3.*[^116]*
+<sup>2.</sup> und 3.[^118]
 
-...
+…
 
 ## 2. Kapitel: Übergangsbestimmungen
 
 ###### Art. 107 Radio- und Fernsehkonzessionen
 
-<sup>1</sup> Konzessionen für Radio- und Fernsehprogramme, die auf Grund des Bundesgesetzes vom 21. Juni 1991[^117] über Radio und Fernsehen (RTVG 1991) erteilt worden sind, gelten unter Vorbehalt von Absatz 2 bis zu ihrem Ablauf weiter, sofern die Veranstalter nicht ausdrücklich darauf verzichten.
+<sup>1</sup> Konzessionen für Radio- und Fernsehprogramme, die auf Grund des Bundesgesetzes vom 21. Juni 1991[^119] über Radio und Fernsehen (RTVG 1991) erteilt worden sind, gelten unter Vorbehalt von Absatz 2 bis zu ihrem Ablauf weiter, sofern die Veranstalter nicht ausdrücklich darauf verzichten.
 
 <sup>2</sup> Nach dem Inkrafttreten dieses Gesetzes kann der Bundesrat die Konzessionen der SRG, von swissinfo/SRI, der Teletext AG sowie von jenen Veranstaltern, die ihre Programme in Zusammenarbeit mit der SRG nach Artikel 31 Absatz 3 RTVG 1991 veranstalten, mit einer Frist von neun Monaten auf Ende eines Kalenderjahres kündigen.
 
@@ -1427,11 +1427,11 @@ Die Aufhebung und Änderung bisherigen Rechts ist im Anhang geregelt.
 
 ###### Art. 108 Sendernetzplan
 
-Der Bundesrat kann die Weisungen für die Sendernetzplanung nach Artikel 8 Absatz 1 RTVG 1991[^118] bis längstens fünf Jahre nach Inkrafttreten dieses Gesetzes verlängern oder nach Anhörung der Kommunikationskommission ändern.
+Der Bundesrat kann die Weisungen für die Sendernetzplanung nach Artikel 8 Absatz 1 RTVG 1991[^120] bis längstens fünf Jahre nach Inkrafttreten dieses Gesetzes verlängern oder nach Anhörung der Kommunikationskommission ändern.
 
 ###### Art. 109 Beiträge aus den Abgaben für Radio und Fernsehen
 
-<sup>1</sup> Veranstalter von Radio- und Fernsehprogrammen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes einen Anteil am Ertrag der Abgaben für Radio und Fernsehen nach Artikel 17 Absatz 2 RTVG 1991[^119] erhalten, können bis zum Ablauf ihrer Konzession nach Artikel 107 weiterhin einen Anspruch auf einen Abgabenanteil geltend machen. Die Berechtigung für einen Abgabenanteil und die Bemessung des Anteils richten sich nach Artikel 17 Absatz 2 des RTVG 1991 sowie Artikel 10 der Radio- und Fernsehverordnung vom 6. Oktober 1997[^120].
+<sup>1</sup> Veranstalter von Radio- und Fernsehprogrammen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes einen Anteil am Ertrag der Abgaben für Radio und Fernsehen nach Artikel 17 Absatz 2 RTVG 1991[^121] erhalten, können bis zum Ablauf ihrer Konzession nach Artikel 107 weiterhin einen Anspruch auf einen Abgabenanteil geltend machen. Die Berechtigung für einen Abgabenanteil und die Bemessung des Anteils richten sich nach Artikel 17 Absatz 2 des RTVG 1991 sowie Artikel 10 der Radio- und Fernsehverordnung vom 6. Oktober 1997[^122].
 
 <sup>2</sup> Im Rahmen der Voraussetzungen nach Absatz 1 kann das BAKOM Abgabenanteile an Veranstalter ausrichten, welche eine Konzession nach RTVG 1991 haben und den Sendebetrieb nach Inkrafttreten dieses Gesetzes aufgenommen haben.
 
@@ -1439,7 +1439,7 @@ Der Bundesrat kann die Weisungen für die Sendernetzplanung nach Artikel 8 Absat
 
 <sup>4</sup> Die Übergangsregelung nach Absatz 1 endet zu jenem Zeitpunkt, in welchem die Konzessionen mit Abgabenanteil nach den Artikeln 38–42 erteilt werden, spätestens aber fünf Jahre nach Inkrafttreten dieses Gesetzes.
 
-###### Art. 109a[^121] Überschüsse aus den Abgabenanteilen
+###### Art. 109a[^123] Überschüsse aus den Abgabenanteilen
 
 <sup>1</sup>
 
@@ -1454,11 +1454,11 @@ Der Bundesrat kann die Weisungen für die Sendernetzplanung nach Artikel 8 Absat
 
 <sup>4</sup> Das BAKOM gewährt die einzelnen Beiträge nach Absatz 1 auf Gesuch hin. Der Bundesrat regelt die Voraussetzungen und Berechnungskriterien, nach welchen das BAKOM die Beiträge entrichtet.
 
-###### Art. 109b[^122] Einführung der Abgabe für Radio und Fernsehen
+###### Art. 109b[^124] Einführung der Abgabe für Radio und Fernsehen
 
 <sup>1</sup> Der Bundesrat bestimmt den Zeitpunkt, ab dem die neue Abgabe für Radio und Fernsehen erhoben wird.
 
-<sup>2</sup> Bis zu diesem Zeitpunkt wird die Empfangsgebühr für den privaten und für den gewerblichen Empfang nach bisherigem Recht erhoben (Art. 68–70 und Art. 101 Abs. 1 des BG vom 24. März 2006[^123] über Radio und Fernsehen).
+<sup>2</sup> Bis zu diesem Zeitpunkt wird die Empfangsgebühr für den privaten und für den gewerblichen Empfang nach bisherigem Recht erhoben (Art. 68–70 und Art. 101 Abs. 1 des BG vom 24. März 2006[^125] über Radio und Fernsehen).
 
 <sup>3</sup> Die Verwendung des Ertrags der Empfangsgebühr richtet sich nach den Bestimmungen des neuen Rechts über die Abgabe für Radio und Fernsehen.
 
@@ -1466,7 +1466,7 @@ Der Bundesrat kann die Weisungen für die Sendernetzplanung nach Artikel 8 Absat
 
 <sup>5</sup> Er kann für die erste Periode der Unternehmensabgabe einen von Artikel 70 Absatz 1 abweichenden Bemessungszeitraum festlegen.
 
-###### Art. 109c[^124] Privathaushalte ohne Empfangsmöglichkeit
+###### Art. 109c[^126] Privathaushalte ohne Empfangsmöglichkeit
 
 <sup>1</sup> Alle Mitglieder eines Privathaushalts, in welchem kein zum Empfang von Radio- oder Fernsehprogrammen geeignetes Gerät bereitsteht oder betrieben wird, werden auf Gesuch hin für eine Abgabeperiode von der Abgabe befreit.
 
@@ -1484,7 +1484,7 @@ Der Bundesrat kann die Weisungen für die Sendernetzplanung nach Artikel 8 Absat
 
 ###### Art. 110 Leitungskonzessionen
 
-<sup>1</sup> Bestehende Konzessionen für die Weiterverbreitung von Radio- und Fernsehprogrammen über Leitungen nach Artikel 39 RTVG 1991[^125] (Leitungskonzessionen) behalten ihre Gültigkeit bis deren Inhaber eine Fernmeldedienstekonzession nach den Artikeln 4 ff. FMG[^126] erhält, längstens jedoch bis zwei Jahre nach Inkrafttreten dieses Gesetzes.
+<sup>1</sup> Bestehende Konzessionen für die Weiterverbreitung von Radio- und Fernsehprogrammen über Leitungen nach Artikel 39 RTVG 1991[^127] (Leitungskonzessionen) behalten ihre Gültigkeit bis deren Inhaber eine Fernmeldedienstekonzession nach den Artikeln 4 ff. FMG[^128] erhält, längstens jedoch bis zwei Jahre nach Inkrafttreten dieses Gesetzes.
 
 <sup>2</sup>
 
@@ -1497,7 +1497,7 @@ Leitungskonzessionäre unterliegen weiterhin:
 
 ###### Art. 111 Umsetzerkonzessionen
 
-Bestehende Konzessionen für die drahtlose Weiterverbreitung von Radio- und Fernsehprogrammen nach Artikel 43 RTVG 1991[^127] (Umsetzerkonzessionen) behalten ihre Gültigkeit bis deren Inhaber eine Funk- und Fernmeldedienstekonzession nach den Artikeln 4 ff. beziehungsweise nach den Artikeln 22 ff. FMG[^128] erhält, längstens jedoch bis zwei Jahre nach Inkrafttreten des Gesetzes.
+Bestehende Konzessionen für die drahtlose Weiterverbreitung von Radio- und Fernsehprogrammen nach Artikel 43 RTVG 1991[^129] (Umsetzerkonzessionen) behalten ihre Gültigkeit bis deren Inhaber eine Funk- und Fernmeldedienstekonzession nach den Artikeln 4 ff. beziehungsweise nach den Artikeln 22 ff. FMG[^130] erhält, längstens jedoch bis zwei Jahre nach Inkrafttreten des Gesetzes.
 
 ###### Art. 112 Organisationsstruktur der SRG
 
@@ -1505,9 +1505,9 @@ Die SRG hat die Umsetzung der Organisationsstruktur (Art. 31–33) auf den Zeitp
 
 ###### Art. 113 Hängige Aufsichtsverfahren
 
-<sup>1</sup> Im Zeitpunkt des Inkrafttretens dieses Gesetzes hängige Verfahren nach den Artikeln 56 ff. und 70 ff. des RTVG 1991[^129] werden durch die nach neuem Recht zuständige Behörde beurteilt. Das neue Verfahrensrecht ist anzuwenden.
+<sup>1</sup> Im Zeitpunkt des Inkrafttretens dieses Gesetzes hängige Verfahren nach den Artikeln 56 ff. und 70 ff. des RTVG 1991[^131] werden durch die nach neuem Recht zuständige Behörde beurteilt. Das neue Verfahrensrecht ist anzuwenden.
 
-<sup>2</sup> Hat sich ein aufsichtsrechtlicher Sachverhalt vor Inkrafttreten dieses Gesetzes ereignet und ist ein Verfahren hängig, so ist das RTVG 1991 anwendbar. Dauert ein Sachverhalt nach Inkrafttreten dieses Gesetzes an und ist ein Verfahren hängig, so beurteilen sich diejenigen Verstösse, die sich vor dem Inkrafttreten dieses Gesetzes ereignet haben, nach RTVG 1991. Vorbehalten bleibt die Anwendung von Artikel 2 Absatz 2 des Strafgesetzbuchs[^130].
+<sup>2</sup> Hat sich ein aufsichtsrechtlicher Sachverhalt vor Inkrafttreten dieses Gesetzes ereignet und ist ein Verfahren hängig, so ist das RTVG 1991 anwendbar. Dauert ein Sachverhalt nach Inkrafttreten dieses Gesetzes an und ist ein Verfahren hängig, so beurteilen sich diejenigen Verstösse, die sich vor dem Inkrafttreten dieses Gesetzes ereignet haben, nach RTVG 1991. Vorbehalten bleibt die Anwendung von Artikel 2 Absatz 2 des Strafgesetzbuchs[^132].
 
 ###### Art. 114 Referendum und Inkrafttreten
 
@@ -1515,7 +1515,7 @@ Die SRG hat die Umsetzung der Organisationsstruktur (Art. 31–33) auf den Zeitp
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. April 2007[^131]
+Datum des Inkrafttretens: 1. April 2007[^133]
 
 Anhang
 
@@ -1525,13 +1525,13 @@ Anhang
 
 I
 
-Das Bundesgesetz vom 21. Juni 1991[^132] über Radio und Fernsehen (RTVG) wird aufgehoben.
+Das Bundesgesetz vom 21. Juni 1991[^134] über Radio und Fernsehen (RTVG) wird aufgehoben.
 
 II
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-...[^133]
+…[^135]
 
 [^1]: SR 101
 [^2]: BBl 2003 1569
@@ -1597,39 +1597,39 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^62]: SR 172.021
 [^63]: SR 281.1
 [^64]: SR 235.1
-[^65]: SR 431.02
-[^66]: Ausdruck gemäss Anhang Ziff. 16 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
-[^67]: SR 831.10
-[^68]: SR 641.20
-[^69]: SR 220
-[^70]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Abgabepflicht der Unternehmen), in Kraft seit 1. Jan. 2021 (AS 2021 239; BBl 2020 4485).
-[^71]: SR 281.1
-[^72]: SR 641.20
-[^73]: SR 172.021
-[^74]: SR 641.20
-[^75]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
-[^76]: Aufgehoben durch Ziff. I des BG vom 26. Sept. 2014, mit Wirkung seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
-[^77]: SR 0.784.405
-[^78]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
-[^79]: SR 251
-[^80]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
-[^81]: Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017, betrifft nur den italienischen Text (AS 2016 689; BBl 2013 3729).
-[^82]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
-[^83]: SR 616.1
-[^84]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
-[^85]: [AS 1996 1651, 2000 1157, 2008 5949 Ziff. II. AS 2009 6137 Ziff. II 1]. Siehe heute: die Art. 8a ff. der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (SR 172.010.1).
-[^86]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
+[^65]: Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 69 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^66]: SR 431.02
+[^67]: Ausdruck gemäss Anhang Ziff. 16 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
+[^68]: SR 831.10
+[^69]: SR 641.20
+[^70]: SR 220
+[^71]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Abgabepflicht der Unternehmen), in Kraft seit 1. Jan. 2021 (AS 2021 239; BBl 2020 4485).
+[^72]: SR 281.1
+[^73]: SR 641.20
+[^74]: SR 172.021
+[^75]: SR 641.20
+[^76]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
+[^77]: Aufgehoben durch Ziff. I des BG vom 26. Sept. 2014, mit Wirkung seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
+[^78]: SR 0.784.405
+[^79]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
+[^80]: SR 251
+[^81]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
+[^82]: Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017, betrifft nur den italienischen Text (AS 2016 689; BBl 2013 3729).
+[^83]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
+[^84]: SR 616.1
+[^85]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
+[^86]: [AS 1996 1651, 2000 1157, 2008 5949 Ziff. II. AS 2009 6137 Ziff. II 1]. Siehe heute: die Art. 8a ff. der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (SR 172.010.1).
 [^87]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
-[^88]: SR 172.021
-[^89]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
+[^88]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
+[^89]: SR 172.021
 [^90]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
-[^91]: SR 235.1
-[^92]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
-[^93]: Aufgehoben durch Ziff. I des BG vom 26. Sept. 2014, mit Wirkung seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
+[^91]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
+[^92]: SR 235.1
+[^93]: Fassung gemäss Anhang 1 Ziff. II 69 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^94]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
-[^95]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
+[^95]: Aufgehoben durch Ziff. I des BG vom 26. Sept. 2014, mit Wirkung seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
 [^96]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
-[^97]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
+[^97]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
 [^98]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
 [^99]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
 [^100]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
@@ -1638,31 +1638,33 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^103]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
 [^104]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
 [^105]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
-[^106]: SR 172.021
+[^106]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
 [^107]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
-[^108]: Aufgehoben durch Ziff. I des BG vom 26. Sept. 2014, mit Wirkung seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
-[^109]: SR 313.0
+[^108]: SR 172.021
+[^109]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
 [^110]: Aufgehoben durch Ziff. I des BG vom 26. Sept. 2014, mit Wirkung seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
-[^111]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
-[^112]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
-[^113]: AS 2007 921
-[^114]: SR 784.10
-[^115]: Text eingefügt hiervor.
-[^116]: Die Änderungen können unter AS 2007 737 konsultiert werden.
-[^117]: [AS 1992 601, 1993 3354, 1997 2187 Anhang Ziff. 4, 2000 1891 Ziff. VIII 2, 2001 2790 Anhang Ziff. 2,2002 1904 Art. 36 Ziff. 2, 2004 297 Ziff. I 3 1633 Ziff. I 9 4929 Art. 21 Ziff. 3, 2006 1039 Art. 2]
-[^118]: [AS 1992 601, 1993 3354, 1997 2187 Anhang Ziff. 4, 2000 1891 Ziff. VIII 2, 2001 2790 Anhang Ziff. 2,2002 1904 Art. 36 Ziff. 2, 2004 297 Ziff. I 3 1633 Ziff. I 9 4929 Art. 21 Ziff. 3, 2006 1039 Art. 2]
+[^111]: SR 313.0
+[^112]: Aufgehoben durch Ziff. I des BG vom 26. Sept. 2014, mit Wirkung seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
+[^113]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
+[^114]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
+[^115]: AS 2007 921
+[^116]: SR 784.10
+[^117]: Text eingefügt hiervor.
+[^118]: Die Änderungen können unter AS 2007 737 konsultiert werden.
 [^119]: [AS 1992 601, 1993 3354, 1997 2187 Anhang Ziff. 4, 2000 1891 Ziff. VIII 2, 2001 2790 Anhang Ziff. 2,2002 1904 Art. 36 Ziff. 2, 2004 297 Ziff. I 3 1633 Ziff. I 9 4929 Art. 21 Ziff. 3, 2006 1039 Art. 2]
-[^120]: [AS 1997 2903, 2004 4531, 2006 4395]
-[^121]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
-[^122]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
-[^123]: AS 2007 737
+[^120]: [AS 1992 601, 1993 3354, 1997 2187 Anhang Ziff. 4, 2000 1891 Ziff. VIII 2, 2001 2790 Anhang Ziff. 2,2002 1904 Art. 36 Ziff. 2, 2004 297 Ziff. I 3 1633 Ziff. I 9 4929 Art. 21 Ziff. 3, 2006 1039 Art. 2]
+[^121]: [AS 1992 601, 1993 3354, 1997 2187 Anhang Ziff. 4, 2000 1891 Ziff. VIII 2, 2001 2790 Anhang Ziff. 2,2002 1904 Art. 36 Ziff. 2, 2004 297 Ziff. I 3 1633 Ziff. I 9 4929 Art. 21 Ziff. 3, 2006 1039 Art. 2]
+[^122]: [AS 1997 2903, 2004 4531, 2006 4395]
+[^123]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
 [^124]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
-[^125]: [AS 1992 601, 1993 3354, 1997 2187 Anhang Ziff. 4, 2000 1891 Ziff. VIII 2, 2001 2790 Anhang Ziff. 2,2002 1904 Art. 36 Ziff. 2, 2004 297 Ziff. I 3 1633 Ziff. I 9 4929 Art. 21 Ziff. 3, 2006 1039 Art. 2]
-[^126]: SR 784.10
-[^127]: [AS 1992 601, 1993 3354, 1997 2187 Anhang Ziff. 4, 2000 1891 Ziff. VIII 2, 2001 2790 Anhang Ziff. 2,2002 1904 Art. 36 Ziff. 2, 2004 297 Ziff. I 3 1633 Ziff. I 9 4929 Art. 21 Ziff. 3, 2006 1039 Art. 2]
+[^125]: AS 2007 737
+[^126]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
+[^127]: [AS 1992 601; 1993 3354; 1997 2187 Anhang Ziff. 4; 2000 1891 Ziff. VIII 2; 2001 2790 Anhang Ziff. 2;2002 1904 Art. 36 Ziff. 2; 2004 297 Ziff. I 3, 1633 Ziff. I 9, 4929 Art. 21 Ziff. 3; 2006 1039 Art. 2]
 [^128]: SR 784.10
-[^129]: [AS 1992 601, 1993 3354, 1997 2187 Anhang Ziff. 4, 2000 1891 Ziff. VIII 2, 2001 2790 Anhang Ziff. 2,2002 1904 Art. 36 Ziff. 2, 2004 297 Ziff. I 3 1633 Ziff. I 9 4929 Art. 21 Ziff. 3, 2006 1039 Art. 2]
-[^130]: SR 311.0
-[^131]: BRB vom 9. März 2007
-[^132]: [AS 1992 601, 1993 3354, 1997 2187 Anhang Ziff. 4, 2000 1891 Ziff. VIII 2, 2001 2790 Anhang Ziff. 2,2002 1904 Art. 36 Ziff. 2, 2004 297 Ziff. I 3 1633 Ziff. I 9 4929 Art. 21 Ziff. 3, 2006 1039 Art. 2]
-[^133]: Die Änderungen können unter AS 2007 737 konsultiert werden.
+[^129]: [AS 1992 601; 1993 3354; 1997 2187 Anhang Ziff. 4; 2000 1891 Ziff. VIII 2; 2001 2790 Anhang Ziff. 2;2002 1904 Art. 36 Ziff. 2; 2004 297 Ziff. I 3, 1633 Ziff. I 9, 4929 Art. 21 Ziff. 3; 2006 1039 Art. 2]
+[^130]: SR 784.10
+[^131]: [AS 1992 601; 1993 3354; 1997 2187 Anhang Ziff. 4; 2000 1891 Ziff. VIII 2; 2001 2790 Anhang Ziff. 2;2002 1904 Art. 36 Ziff. 2; 2004 297 Ziff. I 3, 1633 Ziff. I 9, 4929 Art. 21 Ziff. 3; 2006 1039 Art. 2]
+[^132]: SR 311.0
+[^133]: BRB vom 9. März 2007
+[^134]: [AS 1992 601; 1993 3354; 1997 2187 Anhang Ziff. 4; 2000 1891 Ziff. VIII 2; 2001 2790 Anhang Ziff. 2;2002 1904 Art. 36 Ziff. 2; 2004 297 Ziff. I 3, 1633 Ziff. I 9, 4929 Art. 21 Ziff. 3; 2006 1039 Art. 2]
+[^135]: Die Änderungen können unter AS 2007 737 konsultiert werden.
