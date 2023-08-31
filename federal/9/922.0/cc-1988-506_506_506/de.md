@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/506_506_506"
 title: "Bundesgesetz vom 20. Juni 1986 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz, JSG)"
 short: "JSG"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20230701-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Jagd und den Schutz <br>wildlebender Säugetiere und 
 
 (Jagdgesetz, JSG)
 
-vom 20. Juni 1986 (Stand am 1. Juli 2023)
+vom 20. Juni 1986 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -301,27 +301,27 @@ Die Jagdberechtigung kann vom Gericht für mindestens ein Jahr und höchstens ze
 
 <sup>2</sup> Das Bundesamt stellt den Kantonen eine Liste der Personen zu, denen die Jagdberechtigung entzogen wurde; diese Liste dient den Kantonen dazu, den Entzug der Jagdberechtigung auf ihrem Gebiet zu gewährleisten.
 
-<sup>3</sup> Das Bundesamt darf diese Daten in einer elektronischen Datensammlung aufbewahren. Nach Ablauf des Entzugs der Jagdberechtigung löscht es die elektronischen Einträge und vernichtet die entsprechenden kantonalen Verfügungen. Es darf letztere in anonymisierter Form zu wissenschaftlichen oder statistischen Zwecken aufbewahren.
+<sup>3</sup> Das Bundesamt darf diese Personendaten aufbewahren. Nach Ablauf des Entzugs der Jagdberechtigung löscht es sie und vernichtet die entsprechenden kantonalen Verfügungen.[^33] Es darf letztere in anonymisierter Form zu wissenschaftlichen oder statistischen Zwecken aufbewahren.
 
 ###### Art. 23 Schadenersatz
 
-In Pachtgebieten ist der Pächter, in den übrigen Gebieten der Kanton oder die Gemeinde berechtigt, für den durch ein Jagdvergehen oder eine Übertretung entstandenen Schaden Ersatz zu verlangen. Im Übrigen gelten die Bestimmungen des Obligationenrechts[^33].
+In Pachtgebieten ist der Pächter, in den übrigen Gebieten der Kanton oder die Gemeinde berechtigt, für den durch ein Jagdvergehen oder eine Übertretung entstandenen Schaden Ersatz zu verlangen. Im Übrigen gelten die Bestimmungen des Obligationenrechts[^34].
 
-# 9. Abschnitt: Vollzug und Verfahren[^34]
+# 9. Abschnitt: Vollzug und Verfahren[^35]
 
-###### Art. 24 Vollzug durch den Bund[^35]
+###### Art. 24 Vollzug durch den Bund[^36]
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-###### Art. 25 Vollzug durch die Kantone[^36]
+###### Art. 25 Vollzug durch die Kantone[^37]
 
 <sup>1</sup> Die Kantone vollziehen dieses Gesetz unter der Aufsicht des Bundes. Sie erteilen alle Bewilligungen, für die nach diesem Gesetz nicht eine Bundesbehörde zuständig ist.
 
-<sup>2</sup> Die kantonalen Ausführungsbestimmungen zur Verlängerung der Schonzeiten und Einschränkung der Liste der jagdbaren Arten (Art. 5 Abs. 4), zum Schutz der Tiere vor Störung (Art. 7 Abs. 4), zum Schutz der Muttertiere, Jungtiere und Altvögel (Art. 7 Abs. 5) sowie zu den Selbsthilfemassnahmen (Art. 12 Abs. 3) bedürfen zur Gültigkeit der Genehmigung des Bundes[^37].
+<sup>2</sup> Die kantonalen Ausführungsbestimmungen zur Verlängerung der Schonzeiten und Einschränkung der Liste der jagdbaren Arten (Art. 5 Abs. 4), zum Schutz der Tiere vor Störung (Art. 7 Abs. 4), zum Schutz der Muttertiere, Jungtiere und Altvögel (Art. 7 Abs. 5) sowie zu den Selbsthilfemassnahmen (Art. 12 Abs. 3) bedürfen zur Gültigkeit der Genehmigung des Bundes[^38].
 
 <sup>3</sup> Alle kantonalen Erlasse über die Jagd sind vor ihrem Inkrafttreten dem Bundesamt mitzuteilen.
 
-###### Art. 25a[^38]
+###### Art. 25a[^39]
 
 ###### Art. 26 Durchsuchungsrecht und Beschlagnahme
 
@@ -331,11 +331,11 @@ Die Kantone regeln für den Vollzug dieses Gesetzes die Durchsuchung von Räumen
 
 ###### Art. 27 Aufhebung und Änderung von Bundesgesetzen
 
-### Das Bundesgesetz vom 10. Juni 1925[^39] über Jagd und Vogelschutz <br>wird aufgehoben.
+### Das Bundesgesetz vom 10. Juni 1925[^40] über Jagd und Vogelschutz <br>wird aufgehoben.
 
-### und 3. …[^40]
+### und 3. …[^41]
 
-###### Art. 28[^41]
+###### Art. 28[^42]
 
 ###### Art. 29 Referendum und Inkrafttreten
 
@@ -343,7 +343,7 @@ Die Kantone regeln für den Vollzug dieses Gesetzes die Durchsuchung von Räumen
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. April 1988[^42]
+Datum des Inkrafttretens: 1. April 1988[^43]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3207; BBl 2014 4909).
@@ -377,13 +377,14 @@ Datum des Inkrafttretens: 1. April 1988[^42]
 [^30]: Fassung gemäss Anhang Ziff. II 8 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
 [^31]: Fassung gemäss Ziff. VIII 1 des BG vom 24. März 2000 über die Schaffung und die An-passung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
 [^32]: Fassung gemäss Ziff. I 12 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
-[^33]: SR 220
-[^34]: Fassung gemäss Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^33]: Fassung des ersten und zweiten Satzes gemäss Anhang 1 Ziff. II 87 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^34]: SR 220
 [^35]: Fassung gemäss Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 [^36]: Fassung gemäss Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^37]: Ausdruck gemäss Ziff. III des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^38]: Eingefügt durch Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003 (AS 2003 4803; BBl 2000 2391). Aufgehoben durch Anhang Ziff. 128 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^39]: [BS 9 544; AS 1954 559 Ziff. I 7; 1959 931 Art. 11 Bst. c; 1962 794; 1971 852; 1977 1907 Art. 1 und 2; 1981 497 Art. 1]
-[^40]: Die Änd. können unter AS 1988 506 konsultiert werden.
-[^41]: Aufgehoben durch Ziff. II 50 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^42]: BRB vom 29. Febr. 1988
+[^37]: Fassung gemäss Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^38]: Ausdruck gemäss Ziff. III des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^39]: Eingefügt durch Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003 (AS 2003 4803; BBl 2000 2391). Aufgehoben durch Anhang Ziff. 128 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^40]: [BS 9 544; AS 1954 559 Ziff. I 7; 1959 931 Art. 11 Bst. c; 1962 794; 1971 852; 1977 1907 Art. 1 und 2; 1981 497 Art. 1]
+[^41]: Die Änd. können unter AS 1988 506 konsultiert werden.
+[^42]: Aufgehoben durch Ziff. II 50 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^43]: BRB vom 29. Febr. 1988
