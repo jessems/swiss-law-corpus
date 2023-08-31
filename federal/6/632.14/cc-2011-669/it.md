@@ -4,8 +4,8 @@ sr: "632.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/669"
 title: "Ordinanza del 12 ottobre 2011 sulla statistica del commercio esterno"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/669/20160101/it/xml/fedlex-data-admin-ch-eli-cc-2011-669-20160101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/669/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2011-669-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sulla statistica del commercio esterno
 
-del 12 ottobre 2011 (Stato 1° gennaio 2016)
+del 12 ottobre 2011 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -110,7 +110,7 @@ La dichiarazione doganale deve indicare:
 
 La dichiarazione doganale d’importazione o d’esportazione deve indicare la valuta di fatturazione.
 
-###### Art. 13 Controlli
+###### Art. 13[^9] Controlli
 
 La DGD può chiedere alle persone soggette all’obbligo di dichiarazione di produrre tutti i documenti che permettono di verificare l’esattezza delle informazioni fornite e può consultare i libri, i documenti commerciali e altri documenti nonché le banche dati.
 
@@ -134,7 +134,7 @@ La DGD applica i criteri nazionali e internazionali in materia di qualità e val
 
 ###### Art. 17 Emolumenti
 
-La DGD riscuote emolumenti per la pubblicazione dei risultati e le prestazioni di servizi statistici. Il loro importo è fissato nell’ordinanza del 25 giugno 2003[^9] sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
+La DGD riscuote emolumenti per la pubblicazione dei risultati e le prestazioni di servizi statistici. Il loro importo è fissato nell’ordinanza del 25 giugno 2003[^10] sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
 
 ###### Art. 18 Esecuzione
 
@@ -142,7 +142,7 @@ La DGD è incaricata dell’esecuzione della presente ordinanza.
 
 ###### Art. 19 Diritto previgente: abrogazione
 
-L’ordinanza del 5 dicembre 1988[^10] sulla statistica del commercio esterno è abrogata.
+L’ordinanza del 5 dicembre 1988[^11] sulla statistica del commercio esterno è abrogata.
 
 ###### Art. 20 Entrata in vigore
 
@@ -153,8 +153,9 @@ La presente ordinanza entra in vigore il 1° gennaio 2012.
 [^3]: RS 0.632.14
 [^4]: RS 0.632.11
 [^5]: RS 0.431.026.81
-[^6]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 3705).
+[^6]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 3705).
 [^7]: RS 631.0
-[^8]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 3705).
-[^9]: RS 431.09
-[^10]: [RU 1988 2047, 2000611, 2007 1469 all. 4 n. 19, 2008 1833 all. n. 1]
+[^8]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 3705).
+[^9]: La mod. giusta l’all. 2 cifra II n. 72 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023, concerne soltanto il testo tedesco (RU 2022 568).
+[^10]: RS 431.09
+[^11]: [RU 1988 2047, 2000611, 2007 1469 all. 4 n. 19, 2008 1833 all. n. 1]
