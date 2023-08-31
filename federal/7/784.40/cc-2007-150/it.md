@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/150"
 title: "Legge federale del 24 marzo 2006 sulla radiotelevisione (LRTV)"
 short: "LRTV"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/150/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-150-20220101-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/150/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2007-150-20230901-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla radiotelevisione
 
 (LRTV)
 
-del 24 marzo 2006 (Stato 1° gennaio 2022)
+del 24 marzo 2006 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -911,7 +911,7 @@ L’organo di riscossione può emanare decisioni:
 
 ###### Art. 69f Trattamento dei dati da parte dell’organo di riscossione
 
-<sup>1</sup> Per accertare l’esenzione dal canone conformemente all’articolo 69*b* capoverso 1 lettera a, l’organo di riscossione può trattare dati che permettono di trarre conclusioni sullo stato di salute di una persona e sulle misure d’aiuto sociale di cui questa beneficia. Il trattamento dei dati e la relativa sorveglianza sono retti dalle disposizioni della legge federale del 19 giugno 1992[^61] sulla protezione dei dati, per quanto applicabili agli organi federali.
+<sup>1</sup> Per accertare l’esenzione dal canone conformemente all’articolo 69*b* capoverso 1 lettera a, l’organo di riscossione può trattare dati che permettono di trarre conclusioni sullo stato di salute di una persona e sulle misure d’aiuto sociale di cui questa beneficia. Il trattamento dei dati è retto dalle disposizioni della legge federale del 25 settembre 2020[^61] sulla protezione dei dati (LPD), per quanto applicabili agli organi federali.[^62]
 
 <sup>2</sup> L’organo di riscossione prende i provvedimenti tecnici e organizzativi necessari per proteggere i dati da un trattamento non autorizzato. Può trattare i dati ottenuti nell’ambito delle attività disciplinate dalla presente legge unicamente ai fini della riscossione e dell’incasso del canone e può comunicarli a terzi unicamente per tali fini.
 
@@ -925,7 +925,7 @@ L’organo di riscossione può emanare decisioni:
 
 L’organo di riscossione acquisisce i dati relativi alle economie domestiche di tipo privato e alle collettività nonché ai loro componenti, necessari alla riscossione del canone, dai registri seguenti:
 
-- a. i registri cantonali e comunali degli abitanti (art. 2 cpv. 2 lett. a LArRa[^62]);
+- a. i registri cantonali e comunali degli abitanti (art. 2 cpv. 2 lett. a LArRa[^63]);
 - b. il sistema d’informazione Ordipro del Dipartimento federale degli affari esteri (art. 2 cpv. 1 lett. c LArRa).
 
 <sup>2</sup> L’organo di riscossione acquisisce i dati tramite la piattaforma informatica e di comunicazione della Confederazione di cui all’articolo 10 capoverso 3 LArRa.
@@ -936,7 +936,7 @@ L’organo di riscossione acquisisce i dati relativi alle economie domestiche di
 
 <sup>5</sup>
 
-L’organo di riscossione può utilizzare sistematicamente il numero AVS[^63] di cui all’articolo 50*c* della legge federale del 20 dicembre 1946[^64] sull’assicurazione per la vecchiaia e per i superstiti (LAVS) per:
+L’organo di riscossione può utilizzare sistematicamente il numero AVS[^64] di cui all’articolo 50*c* della legge federale del 20 dicembre 1946[^65] sull’assicurazione per la vecchiaia e per i superstiti (LAVS) per:
 
 - a. adempiere i suoi compiti in relazione alla riscossione del canone;
 - b. ottenere precisazioni da Comuni e Cantoni riguardo ai dati forniti.
@@ -947,9 +947,9 @@ L’organo di riscossione può utilizzare sistematicamente il numero AVS[^63] di
 
 ###### Art. 70 Obbligo di pagare il canone
 
-<sup>1</sup> Un’impresa soggiace all’obbligo di pagare il canone se ha raggiunto la cifra d’affari minima stabilita dal Consiglio federale nel periodo fiscale ai sensi dell’articolo 34 della legge del 12 giugno 2009[^65] sull’IVA (LIVA) conclusosi l’anno civile precedente.
+<sup>1</sup> Un’impresa soggiace all’obbligo di pagare il canone se ha raggiunto la cifra d’affari minima stabilita dal Consiglio federale nel periodo fiscale ai sensi dell’articolo 34 della legge del 12 giugno 2009[^66] sull’IVA (LIVA) conclusosi l’anno civile precedente.
 
-<sup>2</sup> È considerato impresa chiunque sia iscritto nel registro dei contribuenti IVA dell’AFC e abbia sede, domicilio o stabilimento d’impresa in Svizzera. Non è considerata impresa la società semplice ai sensi dell’articolo 530 del Codice delle obbligazioni[^66].[^67]
+<sup>2</sup> È considerato impresa chiunque sia iscritto nel registro dei contribuenti IVA dell’AFC e abbia sede, domicilio o stabilimento d’impresa in Svizzera. Non è considerata impresa la società semplice ai sensi dell’articolo 530 del Codice delle obbligazioni[^67].[^68]
 
 <sup>3</sup> Per cifra d’affari ai sensi del capoverso 1 s’intende la cifra d’affari complessiva dell’impresa, al netto dell’IVA, da dichiararsi conformemente alla LIVA, indipendentemente dalla sua qualifica sotto il profilo dell’IVA. Se è applicata l’imposizione di gruppo, è determinante la cifra d’affari complessiva del gruppo d’imposizione IVA.
 
@@ -971,15 +971,15 @@ L’organo di riscossione può utilizzare sistematicamente il numero AVS[^63] di
 
 <sup>1</sup> Il canone è esigibile 60 giorni dopo la fatturazione e si prescrive in cinque anni dall’esigibilità. In caso di pagamento tardivo è addebitato, senza sollecito, un interesse di mora annuo del 5 per cento.
 
-<sup>2</sup> Se il debitore del canone fa opposizione, l’AFC emana una decisione sull’ammontare del canone dovuto ed elimina allo stesso tempo l’opposizione conformemente all’articolo 79 LEF[^68].
+<sup>2</sup> Se il debitore del canone fa opposizione, l’AFC emana una decisione sull’ammontare del canone dovuto ed elimina allo stesso tempo l’opposizione conformemente all’articolo 79 LEF[^69].
 
 <sup>3</sup> In caso di contestazione, la collocazione definitiva non si opera finché non sussiste una decisione passata in giudicato.
 
 <sup>4</sup> Il canone dovuto e fatturato può essere compensato con rimborsi dell’IVA.
 
-<sup>5</sup> La garanzia del canone è retta dagli articoli 93–95 LIVA[^69]. Alla responsabilità solidale e alla successione fiscale si applicano gli articoli 15 e 16 LIVA.
+<sup>5</sup> La garanzia del canone è retta dagli articoli 93–95 LIVA[^70]. Alla responsabilità solidale e alla successione fiscale si applicano gli articoli 15 e 16 LIVA.
 
-<sup>6</sup> La procedura è retta dalla PA[^70].
+<sup>6</sup> La procedura è retta dalla PA[^71].
 
 ###### Art. 70c Rapporto dell’AFC
 
@@ -989,13 +989,13 @@ L’organo di riscossione può utilizzare sistematicamente il numero AVS[^63] di
 
 ###### Art. 70d Obbligo del segreto e trattamento dei dati
 
-<sup>1</sup> L’AFC tratta i dati necessari per l’adempimento dei compiti previsti dalla presente legge. Si applicano le disposizioni della LIVA[^71] sul trattamento dei dati.
+<sup>1</sup> L’AFC tratta i dati necessari per l’adempimento dei compiti previsti dalla presente legge. Si applicano le disposizioni della LIVA[^72] sul trattamento dei dati.
 
 <sup>2</sup> L’obbligo del segreto e le relative eccezioni di cui all’articolo 74 LIVA si applicano anche nell’ambito della riscossione del canone.
 
-## Capitolo 3: Tasse d’uso per la ricezione via etere[^72]
+## Capitolo 3: Tasse d’uso per la ricezione via etere[^73]
 
-###### Art. 71 ...[^73]
+###### Art. 71 ...[^74]
 
 I Cantoni possono prevedere tasse per la ricezione di programmi radiotelevisivi diffusi via etere in base a un mandato di distribuzione pubblico.
 
@@ -1024,9 +1024,9 @@ Essi danno alle emittenti interessate:
 
 <sup>2</sup> Il DATEC tiene una lista degli avvenimenti nazionali e internazionali di grande importanza sociale e l’aggiorna periodicamente.
 
-<sup>3</sup> Le liste compilate dagli Stati membri della Convenzione europea del 5 maggio 1989[^74] sulla televisione transfrontaliera sono vincolanti per le emittenti di programmi televisivi svizzeri per quanto concerne il libero accesso nello Stato interessato.
+<sup>3</sup> Le liste compilate dagli Stati membri della Convenzione europea del 5 maggio 1989[^75] sulla televisione transfrontaliera sono vincolanti per le emittenti di programmi televisivi svizzeri per quanto concerne il libero accesso nello Stato interessato.
 
-## Capitolo 2: Misure a tutela della pluralità delle opinioni e dell’offerta[^75]
+## Capitolo 2: Misure a tutela della pluralità delle opinioni e dell’offerta[^76]
 
 ###### Art. 74 Minaccia per la pluralità delle opinioni e dell’offerta
 
@@ -1037,7 +1037,7 @@ La pluralità delle opinioni e dell’offerta risulta minacciata se:
 - a. un’emittente abusa della sua posizione dominante sul mercato interessato;
 - b. un’emittente o un’altra azienda attiva sul mercato radiotelevisivo abusa della sua posizione dominante su uno o più mercati che hanno rilevanza nel settore dei mezzi di comunicazione.
 
-<sup>2</sup> Il DATEC consulta la Commissione della concorrenza per valutare se un’emittente o un’azienda occupa una posizione dominante sul mercato ai sensi dell’articolo 4 capoverso 2 della legge del 6 ottobre 1995[^76] sui cartelli. La Commissione della concorrenza applica i principi della legislazione sui cartelli e può rendere pubblico il proprio parere.[^77]
+<sup>2</sup> Il DATEC consulta la Commissione della concorrenza per valutare se un’emittente o un’azienda occupa una posizione dominante sul mercato ai sensi dell’articolo 4 capoverso 2 della legge del 6 ottobre 1995[^77] sui cartelli. La Commissione della concorrenza applica i principi della legislazione sui cartelli e può rendere pubblico il proprio parere.[^78]
 
 ###### Art. 75 Provvedimenti
 
@@ -1051,11 +1051,11 @@ Il DATEC può esigere che l’emittente o l’azienda in questione:
 - b. prenda provvedimenti contro il giornalismo di gruppo, quali l’adozione di uno statuto redazionale a tutela della libertà redazionale;
 - c. adegui le proprie strutture imprenditoriali e organizzative, qualora i suddetti provvedimenti si rilevassero manifestamente insufficienti.
 
-## Capitolo 3: Formazione e formazione continua dei programmisti[^78]
+## Capitolo 3: Formazione e formazione continua dei programmisti[^79]
 
 ###### Art. 76
 
-La Confederazione può promuovere la formazione e la formazione continua dei programmisti, in particolare mediante contributi a istituti di formazione e di formazione continua.[^79] L’UFCOM disciplina i criteri d’attribuzione e decide in merito al versamento dei contributi.
+La Confederazione può promuovere la formazione e la formazione continua dei programmisti, in particolare mediante contributi a istituti di formazione e di formazione continua.[^80] L’UFCOM disciplina i criteri d’attribuzione e decide in merito al versamento dei contributi.
 
 ## Capitolo 4: Ricerca
 
@@ -1083,7 +1083,7 @@ Il Consiglio federale disciplina le condizioni e i criteri di calcolo in base ai
 
 <sup>1</sup> La Fondazione disciplina la propria organizzazione e le proprie attività in un regolamento che richiede l’approvazione del DATEC.
 
-<sup>2</sup> Il Consiglio di fondazione consta pariteticamente di rappresentanti della SSR e delle altre emittenti svizzere. Vi sono tuttavia elette anche altre persone. I due sessi e le regioni linguistiche vi sono adeguatamente rappresentate.[^80]
+<sup>2</sup> Il Consiglio di fondazione consta pariteticamente di rappresentanti della SSR e delle altre emittenti svizzere. Vi sono tuttavia elette anche altre persone. I due sessi e le regioni linguistiche vi sono adeguatamente rappresentate.[^81]
 
 <sup>3</sup> Il DATEC nomina il Consiglio di fondazione. Tiene conto a tal fine delle proposte degli interessati.
 
@@ -1093,7 +1093,7 @@ Il Consiglio federale disciplina le condizioni e i criteri di calcolo in base ai
 
 <sup>2</sup> Il Consiglio federale stabilisce il contributo quando determina l’ammontare del canone.
 
-<sup>3</sup> È applicabile la legge del 5 ottobre 1990[^81] sui sussidi. Le attività di cui agli articoli 78 e 79 devono essere registrate separatamente nella contabilità della Fondazione e delle eventuali filiali.
+<sup>3</sup> È applicabile la legge del 5 ottobre 1990[^82] sui sussidi. Le attività di cui agli articoli 78 e 79 devono essere registrate separatamente nella contabilità della Fondazione e delle eventuali filiali.
 
 # Titolo sesto: Autorità indipendente di ricorso in materia radiotelevisiva
 
@@ -1119,7 +1119,7 @@ Non possono far parte dell’Autorità di ricorso:
 
 L’Autorità di ricorso è competente per:
 
-- a.[^82] trattare i ricorsi riguardanti i contenuti redazionali e il rifiuto di accordare l’accesso al programma o all’ulteriore offerta editoriale della SSR (art. 94–98);
+- a.[^83] trattare i ricorsi riguardanti i contenuti redazionali e il rifiuto di accordare l’accesso al programma o all’ulteriore offerta editoriale della SSR (art. 94–98);
 - b. nominare e sorvegliare gli organi di mediazione (art. 91).
 
 <sup>2</sup> Essa presenta annualmente un rapporto d’attività al Consiglio federale.
@@ -1130,7 +1130,7 @@ L’Autorità di ricorso non è vincolata ad alcuna istruzione dell’Assemblea 
 
 ###### Art. 85 Organizzazione
 
-<sup>1</sup> Se il Consiglio federale non prevede altrimenti, è applicabile l’ordinanza del 3 giugno 1996[^83] sulle commissioni.
+<sup>1</sup> Se il Consiglio federale non prevede altrimenti, è applicabile l’ordinanza del 3 giugno 1996[^84] sulle commissioni.
 
 <sup>2</sup> L’Autorità di ricorso si organizza da sé. Adotta un regolamento sulla propria organizzazione e gestione. Il regolamento dev’essere approvato dal Consiglio federale.
 
@@ -1144,15 +1144,15 @@ L’Autorità di ricorso non è vincolata ad alcuna istruzione dell’Assemblea 
 
 ###### Art. 86 Principi
 
-<sup>1</sup> L’UFCOM vigila sull’osservanza della presente legge e delle sue disposizioni d’esecuzione, della concessione e delle pertinenti convenzioni internazionali. Per la trattazione di ricorsi riguardanti i contenuti redazionali e il rifiuto di accordare l’accesso al programma o all’ulteriore offerta editoriale della SSR (art. 83 cpv. 1 lett. a e art. 94–98), la competenza spetta all’Autorità di ricorso.[^84]
+<sup>1</sup> L’UFCOM vigila sull’osservanza della presente legge e delle sue disposizioni d’esecuzione, della concessione e delle pertinenti convenzioni internazionali. Per la trattazione di ricorsi riguardanti i contenuti redazionali e il rifiuto di accordare l’accesso al programma o all’ulteriore offerta editoriale della SSR (art. 83 cpv. 1 lett. a e art. 94–98), la competenza spetta all’Autorità di ricorso.[^85]
 
-<sup>2</sup> Non sono ammessi né provvedimenti di vigilanza che concernono la produzione e la preparazione tecnica dei programmi e dell’ulteriore offerta editoriale della SSR né meri controlli d’opportunità.[^85]
+<sup>2</sup> Non sono ammessi né provvedimenti di vigilanza che concernono la produzione e la preparazione tecnica dei programmi e dell’ulteriore offerta editoriale della SSR né meri controlli d’opportunità.[^86]
 
-<sup>3</sup> La procedura di vigilanza sottostà alle disposizioni della PA[^86], per quanto la presente legge non disponga altrimenti.
+<sup>3</sup> La procedura di vigilanza sottostà alle disposizioni della PA[^87], per quanto la presente legge non disponga altrimenti.
 
-<sup>4</sup> Nei procedimenti di vigilanza dell’Autorità di ricorso (art. 91–98) non possono essere disposti provvedimenti cautelari.[^87]
+<sup>4</sup> Nei procedimenti di vigilanza dell’Autorità di ricorso (art. 91–98) non possono essere disposti provvedimenti cautelari.[^88]
 
-<sup>5</sup> L’Autorità di ricorso giudica unicamente i ricorsi contro contenuti redazionali pubblicati e contro il rifiuto di accordare l’accesso al programma o all’ulteriore offerta editoriale della SSR. Non interviene d’ufficio.[^88]
+<sup>5</sup> L’Autorità di ricorso giudica unicamente i ricorsi contro contenuti redazionali pubblicati e contro il rifiuto di accordare l’accesso al programma o all’ulteriore offerta editoriale della SSR. Non interviene d’ufficio.[^89]
 
 ###### Art. 87 Informazione del pubblico
 
@@ -1164,7 +1164,7 @@ L’Autorità di ricorso non è vincolata ad alcuna istruzione dell’Assemblea 
 
 <sup>1</sup> Le autorità di vigilanza possono trattare dati degni di particolare protezione se è necessario per adempiere i compiti imposti dalla presente legge.
 
-<sup>2</sup> Il trattamento dei dati da parte delle autorità di vigilanza e la vigilanza sul medesimo sono disciplinati dalle disposizioni applicabili agli organi della Confederazione in virtù della legge federale del 19 giugno 1992[^89] sulla protezione dei dati.
+<sup>2</sup> Il trattamento dei dati è retto dalle disposizioni della LPD[^90], per quanto applicabili agli organi federali.[^91]
 
 ### Sezione 2: Provvedimenti in caso di violazione del diritto
 
@@ -1181,7 +1181,7 @@ Se la competente autorità di vigilanza accerta una violazione del diritto:
   - 3. versi alla Confederazione i proventi conseguiti illecitamente;
 - b. essa può chiedere al DATEC di completare con oneri la concessione, di limitarla, di sospenderla o di ritirarla.
 
-<sup>2</sup> Su proposta dell’Autorità di ricorso (art. 97 cpv. 4), il DATEC può vietare il programma o imporre oneri per la sua diffusione.[^90]
+<sup>2</sup> Su proposta dell’Autorità di ricorso (art. 97 cpv. 4), il DATEC può vietare il programma o imporre oneri per la sua diffusione.[^92]
 
 ###### Art. 90 Sanzioni amministrative
 
@@ -1196,7 +1196,7 @@ La competente autorità di vigilanza può condannare a versare un importo che pu
 - e. non osserva l’obbligo di accordare il diritto alla sintesi di avvenimenti pubblici (art. 72);
 - f. non accorda il libero accesso ad avvenimenti di grande importanza sociale (art. 73);
 - g. disattende provvedimenti ai sensi dell’articolo 75 (concentrazione dei mezzi di comunicazione).
-- h.[^91] ...
+- h.[^93] ...
 
 <sup>2</sup>
 
@@ -1219,7 +1219,7 @@ Può essere condannato a versare un importo sino a 10 000 franchi chiunque non a
 
 <sup>3</sup> Per calcolare l’importo della sanzione, la competente autorità di vigilanza tiene conto in particolare della gravità della violazione e delle condizioni finanziarie della persona fisica o giuridica sanzionata.
 
-## Capitolo 2: Vigilanza da parte dell’Autorità di ricorso[^92]
+## Capitolo 2: Vigilanza da parte dell’Autorità di ricorso[^94]
 
 ### Sezione 1: Procedura di reclamo dinanzi all’organo di mediazione
 
@@ -1234,12 +1234,12 @@ Può essere condannato a versare un importo sino a 10 000 franchi chiunque non a
 Gli organi di mediazione trattano reclami contro:
 
 - a. trasmissioni redazionali diffuse, interposti per violazione degli articoli 4–5 della presente legge o del diritto internazionale vincolante per le emittenti svizzere;
-- a<sup>bis</sup>.[^93] contributi ideati dalla redazione e pubblicati nell’ulteriore offerta editoriale della SSR, interposti per violazione dell’articolo 5*a*;
-- b.[^94] il rifiuto da parte di emittenti svizzere di accordare l’accesso al programma o alla parte dell’ulteriore offerta editoriale della SSR ideata dalla redazione.
+- a<sup>bis</sup>.[^95] contributi ideati dalla redazione e pubblicati nell’ulteriore offerta editoriale della SSR, interposti per violazione dell’articolo 5*a*;
+- b.[^96] il rifiuto da parte di emittenti svizzere di accordare l’accesso al programma o alla parte dell’ulteriore offerta editoriale della SSR ideata dalla redazione.
 
 <sup>4</sup> Gli organi di mediazione delle regioni linguistiche sono sottoposti alla vigilanza dell’Autorità di ricorso.
 
-###### Art. 92[^95] Reclamo
+###### Art. 92[^97] Reclamo
 
 <sup>1</sup>
 
@@ -1275,20 +1275,20 @@ L’organo di mediazione esamina la questione e funge da mediatore tra le parti.
 
 <sup>5</sup> Dopo la trattazione del reclamo, l’organo di mediazione fattura i costi all’emittente. Nel caso di reclamo temerario l’Autorità di ricorso può, su richiesta dell’organo di mediazione o dell’emittente, addossare le spese di procedura al reclamante.
 
-### Sezione 2: Procedura di ricorso dinanzi all’Autorità di ricorso[^96]
+### Sezione 2: Procedura di ricorso dinanzi all’Autorità di ricorso[^98]
 
 ###### Art. 94 Legittimazione
 
 <sup>1</sup>
 
-Può interporre ricorso contro un contenuto redazionale pubblicato o contro il rifiuto di accordare l’accesso chiunque:[^97]
+Può interporre ricorso contro un contenuto redazionale pubblicato o contro il rifiuto di accordare l’accesso chiunque:[^99]
 
 - a. ha partecipato alla procedura di reclamo dinanzi all’organo di mediazione; e
-- b.[^98] dimostra di avere uno stretto legame con l’oggetto dei contenuti redazionali contestati o la cui domanda di accesso (art. 91 cpv. 3 lett. b) è stata respinta.
+- b.[^100] dimostra di avere uno stretto legame con l’oggetto dei contenuti redazionali contestati o la cui domanda di accesso (art. 91 cpv. 3 lett. b) è stata respinta.
 
-<sup>2</sup> Le persone fisiche che non hanno uno stretto legame con l’oggetto del contenuto redazionale contestato possono interporre ricorso se presentano almeno 20 firme.[^99]
+<sup>2</sup> Le persone fisiche che non hanno uno stretto legame con l’oggetto del contenuto redazionale contestato possono interporre ricorso se presentano almeno 20 firme.[^101]
 
-<sup>3</sup> Le persone fisiche che interpongono un ricorso conformemente al capoverso 2 devono avere almeno 18 anni, possedere la cittadinanza svizzera o essere titolari di un permesso di domicilio o di dimora.[^100]
+<sup>3</sup> Le persone fisiche che interpongono un ricorso conformemente al capoverso 2 devono avere almeno 18 anni, possedere la cittadinanza svizzera o essere titolari di un permesso di domicilio o di dimora.[^102]
 
 <sup>4</sup> Anche il DATEC può interporre ricorso; in questo caso non si applicano le condizioni di cui al capoverso 1.
 
@@ -1303,7 +1303,7 @@ Può interporre ricorso contro un contenuto redazionale pubblicato o contro il r
 Il ricorso deve indicare brevemente:
 
 - a. in che modo il contenuto redazionale contestato ha violato le disposizioni di cui agli articoli 4, 5 e 5*a* o il diritto internazionale vincolante per le emittenti svizzere; o
-- b. in che modo il rifiuto dell’accesso (art. 91 cpv. 3 lett. b) è illegale.[^101]
+- b. in che modo il rifiuto dell’accesso (art. 91 cpv. 3 lett. b) è illegale.[^103]
 
 ###### Art. 96 Entrata nel merito e scambio di scritti
 
@@ -1322,21 +1322,21 @@ Il ricorso deve indicare brevemente:
 L’Autorità di ricorso accerta se:
 
 - a. i contenuti redazionali contestati hanno violato gli articoli 4, 5 o 5*a* o il diritto internazionale pertinente; o
-- b. il rifiuto di accordare l’accesso (art. 91 cpv. 3 lett. b) è illegale.[^102]
+- b. il rifiuto di accordare l’accesso (art. 91 cpv. 3 lett. b) è illegale.[^104]
 
 <sup>3</sup> Se accerta una violazione, l’Autorità di ricorso può adottare o proporre i provvedimenti previsti nell’articolo 89.
 
-<sup>4</sup> In caso di ripetute e gravi violazioni degli obblighi di cui all’articolo 4 capoversi 1 e 3 e all’articolo 5 riguardanti il programma o degli obblighi relativi all’ulteriore offerta editoriale della SSR (art. 5*a*), l’Autorità di ricorso può proporre al DATEC di irrogare un divieto di diffusione (art. 89 cpv. 2).[^103]
+<sup>4</sup> In caso di ripetute e gravi violazioni degli obblighi di cui all’articolo 4 capoversi 1 e 3 e all’articolo 5 riguardanti il programma o degli obblighi relativi all’ulteriore offerta editoriale della SSR (art. 5*a*), l’Autorità di ricorso può proporre al DATEC di irrogare un divieto di diffusione (art. 89 cpv. 2).[^105]
 
 ###### Art. 98 Spese
 
 <sup>1</sup> La procedura di ricorso dinanzi all’Autorità di ricorso è gratuita.
 
-<sup>2</sup> In caso di ricorso temerario, al ricorrente possono essere addossate le spese di procedura. È applicabile la PA[^104].
+<sup>2</sup> In caso di ricorso temerario, al ricorrente possono essere addossate le spese di procedura. È applicabile la PA[^106].
 
 ## Capitolo 3: Rimedi giuridici
 
-###### Art. 99[^105]
+###### Art. 99[^107]
 
 <sup>1</sup> La tutela giurisdizionale è retta dalle disposizioni generali sull’amministrazione della giustizia federale.
 
@@ -1365,7 +1365,7 @@ L’autorità competente riscuote emolumenti amministrativi in particolare per:
 
 ###### Art. 101 Infrazioni
 
-<sup>1</sup> ...[^106]
+<sup>1</sup> ...[^108]
 
 <sup>2</sup> È punito con la multa fino a 100 000 franchi chiunque viola intenzionalmente una decisione passata in giudicato della competente autorità di vigilanza o di una delle istanze di ricorso.
 
@@ -1375,9 +1375,9 @@ L’autorità competente riscuote emolumenti amministrativi in particolare per:
 
 ###### Art. 102 Competenza e procedura
 
-<sup>1</sup> L’UFCOM è competente per il perseguimento e il giudizio dei reati. È applicabile la legge federale del 22 marzo 1974[^107] sul diritto penale amministrativo.
+<sup>1</sup> L’UFCOM è competente per il perseguimento e il giudizio dei reati. È applicabile la legge federale del 22 marzo 1974[^109] sul diritto penale amministrativo.
 
-<sup>2</sup> ...[^108]
+<sup>2</sup> ...[^110]
 
 # Titolo decimo: Disposizioni finali
 
@@ -1387,31 +1387,31 @@ L’autorità competente riscuote emolumenti amministrativi in particolare per:
 
 Il Consiglio federale esegue la presente legge sempre che i relativi compiti non siano affidati a un’altra autorità. Esso emana le disposizioni d’esecuzione. Può delegare al DATEC il compito di emanare le prescrizioni amministrative e tecniche.
 
-###### Art. 104 Accordi internazionali[^109]
+###### Art. 104 Accordi internazionali[^111]
 
 <sup>1</sup> Il Consiglio federale può concludere accordi internazionali di portata limitata che rientrano nel campo d’applicazione della presente legge.
 
-<sup>2</sup> Può delegare al DATEC o all’UFCOM la facoltà di concludere accordi internazionali dal contenuto tecnico o amministrativo.[^110]
+<sup>2</sup> Può delegare al DATEC o all’UFCOM la facoltà di concludere accordi internazionali dal contenuto tecnico o amministrativo.[^112]
 
 ###### Art. 105 Abrogazione e modifica del diritto vigente
 
 L’abrogazione e la modifica del diritto vigente sono disciplinate nell’allegato.
 
-###### Art. 106 Coordinamento con la modifica del 24 marzo 2006[^111] della legge del 30 aprile 1997 sulle telecomunicazioni e con la modifica del 24 marzo 2006 della legge del 17 giugno 2005 sul Tribunale federale
+###### Art. 106 Coordinamento con la modifica del 24 marzo 2006[^113] della legge del 30 aprile 1997 sulle telecomunicazioni e con la modifica del 24 marzo 2006 della legge del 17 giugno 2005 sul Tribunale federale
 
-<sup>1.</sup> Indipendentemente dal fatto che entri prima in vigore la presente legge (LRTV) o la modifica del 24 marzo 2006 della legge del 30 aprile 1997[^112] sulle telecomunicazioni, all’atto della seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi l’articolo 56 capoverso 4 LRTV[^113] riceve il seguente tenore:
+<sup>1.</sup> Indipendentemente dal fatto che entri prima in vigore la presente legge (LRTV) o la modifica del 24 marzo 2006 della legge del 30 aprile 1997[^114] sulle telecomunicazioni, all’atto della seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi l’articolo 56 capoverso 4 LRTV[^115] riceve il seguente tenore:
 
 #### Art. 56 cpv. 4
 
 ...
 
-2. e 3*.*[^114]
+2. e 3*.*[^116]
 
 ## Capitolo 2: Disposizioni transitorie
 
 ###### Art. 107 Concessioni radiotelevisive
 
-<sup>1</sup> Le concessioni per i programmi radiotelevisivi rilasciate sulla base della legge federale del 21 giugno 1991[^115] sulla radiotelevisione (LRTV 1991) sono valide sino alla loro scadenza, fatto salvo il capoverso 2, se le emittenti non vi rinunciano espressamente.
+<sup>1</sup> Le concessioni per i programmi radiotelevisivi rilasciate sulla base della legge federale del 21 giugno 1991[^117] sulla radiotelevisione (LRTV 1991) sono valide sino alla loro scadenza, fatto salvo il capoverso 2, se le emittenti non vi rinunciano espressamente.
 
 <sup>2</sup> Dopo l’entrata in vigore della presente legge, il Consiglio federale può revocare le concessioni della SSR, di Radio Svizzera Internazionale, di Teletext SA e di tutte le emittenti che emettono i loro programmi in collaborazione con la SSR secondo l’articolo 31 capoverso 3 LRTV 1991, con un preavviso di nove mesi per la fine di un anno civile.
 
@@ -1425,11 +1425,11 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 ###### Art. 108 Piani delle reti emittenti
 
-Il Consiglio federale può prorogare le istruzioni per la pianificazione delle reti emittenti secondo l’articolo 8 capoverso 1 LRTV 1991[^116] per al massimo cinque anni dopo l’entrata in vigore della presente legge o dopo aver sentito la Commissione delle comunicazioni.
+Il Consiglio federale può prorogare le istruzioni per la pianificazione delle reti emittenti secondo l’articolo 8 capoverso 1 LRTV 1991[^118] per al massimo cinque anni dopo l’entrata in vigore della presente legge o dopo aver sentito la Commissione delle comunicazioni.
 
 ###### Art. 109 Contributi provenienti dal canone
 
-<sup>1</sup> Le emittenti di programmi radiotelevisivi che al momento dell’entrata in vigore della presente legge ricevono una quota dei proventi del canone secondo l’articolo 17 capoverso 2 LRTV 1991[^117] possono far valere un diritto a una quota del canone sino alla scadenza della loro concessione secondo l’articolo 107. Il diritto a una quota del canone e il calcolo della quota si conformano all’articolo 17 capoverso 2 LRTV 1991 e all’articolo 10 dell’ordinanza del 6 ottobre 1997[^118] sulla radiotelevisione.
+<sup>1</sup> Le emittenti di programmi radiotelevisivi che al momento dell’entrata in vigore della presente legge ricevono una quota dei proventi del canone secondo l’articolo 17 capoverso 2 LRTV 1991[^119] possono far valere un diritto a una quota del canone sino alla scadenza della loro concessione secondo l’articolo 107. Il diritto a una quota del canone e il calcolo della quota si conformano all’articolo 17 capoverso 2 LRTV 1991 e all’articolo 10 dell’ordinanza del 6 ottobre 1997[^120] sulla radiotelevisione.
 
 <sup>2</sup> Alle condizioni di cui al capoverso 1, l’UFCOM può attribuire quote del canone a emittenti titolari di una concessione rilasciata conformemente alla LRTV 1991 e che hanno iniziato a diffondere il loro programma dopo l’entrata in vigore della presente legge.
 
@@ -1437,7 +1437,7 @@ Il Consiglio federale può prorogare le istruzioni per la pianificazione delle r
 
 <sup>4</sup> Il disciplinamento transitorio di cui al capoverso 1 è applicabile sino al momento in cui sono rilasciate le concessioni con partecipazione al canone secondo gli articoli 38–42, al più tardi però cinque anni dopo l’entrata in vigore della presente legge.
 
-###### Art. 109a[^119] Eccedenze delle quote di partecipazione al canone
+###### Art. 109a[^121] Eccedenze delle quote di partecipazione al canone
 
 <sup>1</sup>
 
@@ -1452,11 +1452,11 @@ Le eccedenze delle quote di partecipazione al canone destinate alle emittenti lo
 
 <sup>4</sup> L’UFCOM accorda su richiesta i contributi di cui al capoverso 1. Il Consiglio federale determina le condizioni e i criteri di calcolo dei contributi.
 
-###### Art. 109b[^120] Introduzione del canone radiotelevisivo
+###### Art. 109b[^122] Introduzione del canone radiotelevisivo
 
 <sup>1</sup> Il Consiglio federale determina la data a decorrere dalla quale è riscosso il nuovo canone radiotelevisivo.
 
-<sup>2</sup> Sino a tale data è riscosso il canone per la ricezione privata e per quella nell’ambito dell’attività professionale (art. 68–70 e 101 cpv. 1 della LF del 24 mar. 2006[^121] sulla radiotelevisione).
+<sup>2</sup> Sino a tale data è riscosso il canone per la ricezione privata e per quella nell’ambito dell’attività professionale (art. 68–70 e 101 cpv. 1 della LF del 24 mar. 2006[^123] sulla radiotelevisione).
 
 <sup>3</sup> L’impiego dei proventi del canone di ricezione è retto dalle disposizioni del nuovo diritto in materia di canone radiotelevisivo.
 
@@ -1464,7 +1464,7 @@ Le eccedenze delle quote di partecipazione al canone destinate alle emittenti lo
 
 <sup>5</sup> Per il primo periodo di riscossione del canone per le imprese, può prevedere un periodo di riferimento diverso da quello di cui all’articolo 70 capoverso 1.
 
-###### Art. 109c[^122] Economie domestiche di tipo privato senza apparecchi di ricezione
+###### Art. 109c[^124] Economie domestiche di tipo privato senza apparecchi di ricezione
 
 <sup>1</sup> Su richiesta, i componenti di un’economia domestica di tipo privato in cui non è pronto all’uso o messo in funzione un apparecchio atto a ricevere programmi radiofonici o televisivi sono esentati dal canone per un periodo di riscossione dello stesso.
 
@@ -1482,7 +1482,7 @@ Le eccedenze delle quote di partecipazione al canone destinate alle emittenti lo
 
 ###### Art. 110 Concessioni per l’utilizzo di linee
 
-<sup>1</sup> Le concessioni per la ridiffusione su linea di programmi radiotelevisivi secondo l’articolo 39 LRTV 1991[^123] (concessioni per l’utilizzo di linee) rimangono valide sino a quando i loro titolari ricevono una concessione di servizi di telecomunicazione secondo gli articoli 4 segg. LTC[^124], ma al massimo per due anni dall’entrata in vigore della presente legge.
+<sup>1</sup> Le concessioni per la ridiffusione su linea di programmi radiotelevisivi secondo l’articolo 39 LRTV 1991[^125] (concessioni per l’utilizzo di linee) rimangono valide sino a quando i loro titolari ricevono una concessione di servizi di telecomunicazione secondo gli articoli 4 segg. LTC[^126], ma al massimo per due anni dall’entrata in vigore della presente legge.
 
 <sup>2</sup>
 
@@ -1495,7 +1495,7 @@ I titolari di una concessione per l’utilizzo di linee sottostanno a:
 
 ###### Art. 111 Concessioni di ridiffusione
 
-Le concessioni per la ridiffusione senza filo di programmi radiotelevisivi secondo l’articolo 43 LRTV 1991[^125] (concessioni di ridiffusione) rimangono valide sino a quando il loro titolare riceve una concessione di radiocomunicazione e di servizi di telecomunicazione secondo gli articoli 4 segg. o gli articoli 22 segg. LTC[^126], ma al massimo per due anni dall’entrata in vigore della presente legge.
+Le concessioni per la ridiffusione senza filo di programmi radiotelevisivi secondo l’articolo 43 LRTV 1991[^127] (concessioni di ridiffusione) rimangono valide sino a quando il loro titolare riceve una concessione di radiocomunicazione e di servizi di telecomunicazione secondo gli articoli 4 segg. o gli articoli 22 segg. LTC[^128], ma al massimo per due anni dall’entrata in vigore della presente legge.
 
 ###### Art. 112 Struttura organizzativa della SSR
 
@@ -1503,9 +1503,9 @@ La SSR deve attuare la propria struttura organizzativa (art. 31–33) al momento
 
 ###### Art. 113 Procedimenti di sorveglianza pendenti
 
-<sup>1</sup> I procedimenti secondo gli articoli 56 segg. e 70 segg. LRTV 1991[^127] in corso al momento dell’entrata in vigore della presente legge sono giudicati dall’autorità competente secondo il nuovo diritto. È applicabile il nuovo diritto in materia di procedura.
+<sup>1</sup> I procedimenti secondo gli articoli 56 segg. e 70 segg. LRTV 1991[^129] in corso al momento dell’entrata in vigore della presente legge sono giudicati dall’autorità competente secondo il nuovo diritto. È applicabile il nuovo diritto in materia di procedura.
 
-<sup>2</sup> Se una fattispecie in materia di sorveglianza è intervenuta prima dell’entrata in vigore della presente legge e un procedimento è pendente, è applicabile la LRTV 1991. Se una fattispecie perdura dopo l’entrata in vigore della presente legge e un procedimento è pendente, le infrazioni commesse prima dell’entrata in vigore della presente legge sono giudicate secondo la LRTV 1991. Rimane salva l’applicazione dell’articolo 2 capoverso 2 del Codice penale[^128].
+<sup>2</sup> Se una fattispecie in materia di sorveglianza è intervenuta prima dell’entrata in vigore della presente legge e un procedimento è pendente, è applicabile la LRTV 1991. Se una fattispecie perdura dopo l’entrata in vigore della presente legge e un procedimento è pendente, le infrazioni commesse prima dell’entrata in vigore della presente legge sono giudicate secondo la LRTV 1991. Rimane salva l’applicazione dell’articolo 2 capoverso 2 del Codice penale[^130].
 
 ###### Art. 114 Referendum ed entrata in vigore
 
@@ -1513,7 +1513,7 @@ La SSR deve attuare la propria struttura organizzativa (art. 31–33) al momento
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° aprile 2007[^129]
+Data dell’entrata in vigore: 1° aprile 2007[^131]
 
 Allegato
 
@@ -1523,13 +1523,13 @@ Allegato
 
 I
 
-La legge federale del 21 giugno 1991[^130] sulla radiotelevisione è abrogata.
+La legge federale del 21 giugno 1991[^132] sulla radiotelevisione è abrogata.
 
 II
 
 Le leggi federali qui appresso sono modificate come segue:
 
-...[^131]
+...[^133]
 
 [^1]: RS 101
 [^2]: FF 2003 1399
@@ -1592,40 +1592,40 @@ Le leggi federali qui appresso sono modificate come segue:
 [^59]: RS 172.021
 [^60]: RS 281.1
 [^61]: RS 235.1
-[^62]: RS 431.02
-[^63]: Nuova espr. giusta l’all. n. 16 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
-[^64]: RS 831.10
-[^65]: RS 641.20
-[^66]: RS 220
-[^67]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Obbligo delle imprese di pagare il canone), in vigore dal 1° gen. 2021 (RU 2021 239; FF 2020 4049).
-[^68]: RS 281.1
-[^69]: RS 641.20
-[^70]: RS 172.021
-[^71]: RS 641.20
-[^72]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
-[^73]: Abrogata dal n. I della LF del 26 set. 2014, con effetto dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
-[^74]: RS 0.784.405
-[^75]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
-[^76]: RS 251
-[^77]: Nuovo testo del per. giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
-[^78]: Nuovo testo giusta l’all. n. 28 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^62]: Nuovo testo del per. giusta l’all. 1 n. II 69 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^63]: RS 431.02
+[^64]: Nuova espr. giusta l’all. n. 16 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
+[^65]: RS 831.10
+[^66]: RS 641.20
+[^67]: RS 220
+[^68]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Obbligo delle imprese di pagare il canone), in vigore dal 1° gen. 2021 (RU 2021 239; FF 2020 4049).
+[^69]: RS 281.1
+[^70]: RS 641.20
+[^71]: RS 172.021
+[^72]: RS 641.20
+[^73]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
+[^74]: Abrogata dal n. I della LF del 26 set. 2014, con effetto dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
+[^75]: RS 0.784.405
+[^76]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
+[^77]: RS 251
+[^78]: Nuovo testo del per. giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
 [^79]: Nuovo testo giusta l’all. n. 28 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^80]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
-[^81]: RS 616.1
-[^82]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
-[^83]: [RU 1996 1651, 2000 1157, 2008 5949 n. II. RU 2009 6137 n. II 1]. Vedi ora gli art. 8a e seguenti dell’O del 25 nov. 1998 sull’organizzazione del Governo e dell’Amministrazione (RS 172.010.1).
-[^84]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
+[^80]: Nuovo testo giusta l’all. n. 28 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^81]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
+[^82]: RS 616.1
+[^83]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
+[^84]: [RU 1996 1651, 2000 1157, 2008 5949 n. II. RU 2009 6137 n. II 1]. Vedi ora gli art. 8a e seguenti dell’O del 25 nov. 1998 sull’organizzazione del Governo e dell’Amministrazione (RS 172.010.1).
 [^85]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
-[^86]: RS 172.021
-[^87]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
+[^86]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
+[^87]: RS 172.021
 [^88]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
-[^89]: RS 235.1
-[^90]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
-[^91]: Abrogata dal n. I della LF del 26 set. 2014, con effetto dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
+[^89]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
+[^90]: RS 235.1
+[^91]: Nuovo testo giusta l’all. 1 n. II 69 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^92]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
-[^93]: Introdotta dal n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
+[^93]: Abrogata dal n. I della LF del 26 set. 2014, con effetto dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
 [^94]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
-[^95]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
+[^95]: Introdotta dal n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
 [^96]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
 [^97]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
 [^98]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
@@ -1634,31 +1634,33 @@ Le leggi federali qui appresso sono modificate come segue:
 [^101]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
 [^102]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
 [^103]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
-[^104]: RS 172.021
+[^104]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
 [^105]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
-[^106]: Abrogato dal n. I della LF del 26 set. 2014, con effetto dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
-[^107]: RS 313.0
+[^106]: RS 172.021
+[^107]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
 [^108]: Abrogato dal n. I della LF del 26 set. 2014, con effetto dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
-[^109]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
-[^110]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
-[^111]: FF 2006 3309
-[^112]: RS 784.10
-[^113]: Testo inserito qui avanti.
-[^114]: Le mod. possono essere consultate alla RU2007 737.
-[^115]: [RU 1992 601, 1993 3354, 1997 2187 all. n. 4, 2000 1891 n. VIII 2, 2001 2790 all. n. 2,2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3, 2006 1039 art. 2]
-[^116]: [RU 1992 601, 1993 3354, 1997 2187 all. n. 4, 2000 1891 n. VIII 2, 2001 2790 all. n. 2,2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3, 2006 1039 art. 2]
+[^109]: RS 313.0
+[^110]: Abrogato dal n. I della LF del 26 set. 2014, con effetto dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
+[^111]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
+[^112]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
+[^113]: FF 2006 3309
+[^114]: RS 784.10
+[^115]: Testo inserito qui avanti.
+[^116]: Le mod. possono essere consultate alla RU2007 737.
 [^117]: [RU 1992 601, 1993 3354, 1997 2187 all. n. 4, 2000 1891 n. VIII 2, 2001 2790 all. n. 2,2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3, 2006 1039 art. 2]
-[^118]: [RU 1997 2903, 2004 4531, 2006 4395]
-[^119]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
-[^120]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
-[^121]: RU 2007 737
+[^118]: [RU 1992 601, 1993 3354, 1997 2187 all. n. 4, 2000 1891 n. VIII 2, 2001 2790 all. n. 2,2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3, 2006 1039 art. 2]
+[^119]: [RU 1992 601, 1993 3354, 1997 2187 all. n. 4, 2000 1891 n. VIII 2, 2001 2790 all. n. 2,2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3, 2006 1039 art. 2]
+[^120]: [RU 1997 2903, 2004 4531, 2006 4395]
+[^121]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
 [^122]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
-[^123]: [RU 1992 601, 1993 3354, 1997 2187 all. n. 4, 2000 1891 n. VIII 2, 2001 2790 all. n. 2,2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3, 2006 1039 art. 2]
-[^124]: RS 784.10
-[^125]: [RU 1992 601, 1993 3354, 1997 2187 all. n. 4, 2000 1891 n. VIII 2, 2001 2790 all. n. 2,2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3, 2006 1039 art. 2]
+[^123]: RU 2007 737
+[^124]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
+[^125]: [RU 1992 601; 1993 3354; 1997 2187 all. n. 4; 2000 1891 n. VIII 2; 2001 2790 all. n. 2;2002 1904 art. 36 n. 2; 2004 297 n. I 3, 1633 n. I 9, 4929 art. 21 n. 3; 2006 1039 art. 2]
 [^126]: RS 784.10
-[^127]: [RU 1992 601, 1993 3354, 1997 2187 all. n. 4, 2000 1891 n. VIII 2, 2001 2790 all. n. 2,2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3, 2006 1039 art. 2]
-[^128]: RS 311.0
-[^129]: DCF del 9 mar. 2007.
-[^130]: [RU 1992 601, 1993 3354, 1997 2187 all. n. 4, 2000 1891 n. VIII 2, 2001 2790 all. n. 2,2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3,2006 1039 art. 2]
-[^131]: Le mod. possono essere consultate alla RU 2007 737.
+[^127]: [RU 1992 601; 1993 3354; 1997 2187 all. n. 4; 2000 1891 n. VIII 2; 2001 2790 all. n. 2;2002 1904 art. 36 n. 2; 2004 297 n. I 3, 1633 n. I 9, 4929 art. 21 n. 3; 2006 1039 art. 2]
+[^128]: RS 784.10
+[^129]: [RU 1992 601; 1993 3354; 1997 2187 all. n. 4; 2000 1891 n. VIII 2; 2001 2790 all. n. 2;2002 1904 art. 36 n. 2; 2004 297 n. I 3, 1633 n. I 9, 4929 art. 21 n. 3; 2006 1039 art. 2]
+[^130]: RS 311.0
+[^131]: DCF del 9 mar. 2007.
+[^132]: [RU 1992 601; 1993 3354; 1997 2187 all. n. 4; 2000 1891 n. VIII 2; 2001 2790 all. n. 2;2002 1904 art. 36 n. 2; 2004 297 n. I 3, 1633 n. I 9, 4929 art. 21 n. 3; 2006 1039 art. 2]
+[^133]: Le mod. possono essere consultate alla RU 2007 737.
