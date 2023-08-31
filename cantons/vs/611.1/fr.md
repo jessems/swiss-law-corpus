@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "611.1"
 title: "Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle"
 lang: "fr"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/611.1/versions/2861/show_as_json"
+version: "2023-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/611.1/versions/3233/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19169"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur la gestion et le contrôle administratifs et financiers du canton
 
 (LGCAF)
 
-du 24.06.1980 (état 01.01.2021)
+du 24.06.1980 (état 01.09.2023)
 
 Le Grand Conseil du canton du Valais
 
@@ -651,6 +651,19 @@ arrête:
 - d) de vérifier les comptabilités et les inventaires;
 - e) \* de contrôler la réalisation des mandats de prestations.
 
+###### Art. 45a \* Révision des comptes annuels
+
+<sup>1</sup> L’Inspection des finances effectue la révision des comptes annuels de l’Etat du Valais et du fonds de financement de l’investissement et de la gestion des immeubles de l’Etat.
+
+<sup>2</sup> La révision des comptes annuels consiste à:
+
+- a) vérifier si les comptes annuels sont conformes aux dispositions légales;
+- b) planifier et exécuter des contrôles en vue d’obtenir une assurance raisonnable que les états financiers ne comportent pas d’anomalies significatives.
+
+<sup>3</sup> L’Inspection des finances remet au Conseil d’Etat et aux présidents des commissions des finances et de gestion du Grand Conseil un rapport détaillé contenant les constatations relatives à l’établissement des comptes annuels ainsi qu’à l’exécution et au résultat de la révision.
+
+<sup>4</sup> L’Inspection des finances remet au Grand Conseil, par l’intermédiaire de la commission des finances, un rapport succinct contenant une prise de position sur les comptes annuels.
+
 ###### Art. 46 Collaboration à l'élaboration des prescriptions, expertises et consultations
 
 <sup>1</sup> L'inspection des finances participe à l'élaboration des prescriptions sur les contrôles et les révisions, la comptabilité, le service des paiements et la tenue des inventaires.
@@ -998,6 +1011,7 @@ RCV RO/AGS 1980 f 9, 22 | d 11, 24
 | 13.11.2020 | 31.12.2020 | Art. 22d | introduit | RO/AGS 2021-022, 2021-023 |
 | 13.11.2020 | 31.12.2020 | Titre T3 | introduit | RO/AGS 2021-022, 2021-023 |
 | 13.11.2020 | 31.12.2020 | Art. T3-1 | introduit | RO/AGS 2021-022, 2021-023 |
+| 15.03.2023 | 01.09.2023 | Art. 45a | introduit | RO/AGS 2023-091 |
 
 # Tableau des modifications par disposition
 
@@ -1231,6 +1245,7 @@ RCV RO/AGS 1980 f 9, 22 | d 11, 24
 | Art. 44 al. 1 | 15.12.2004 | 01.05.2005 | modifié | BO/Abl. 2/2005, 17/2005 |
 | Art. 44 al. 2 | 13.05.2004 | 01.12.2004 | modifié | BO/Abl. 30/2004, 49/2004 |
 | Art. 45 al. 1, e) | 15.12.2004 | 01.05.2005 | introduit | BO/Abl. 2/2005, 17/2005 |
+| Art. 45a | 15.03.2023 | 01.09.2023 | introduit | RO/AGS 2023-091 |
 | Art. 47 al. 2 | 13.11.2020 | 01.01.2021 | modifié | RO/AGS 2020-054 |
 | Art. 50 al. 1 | 13.05.2004 | 01.12.2004 | modifié | BO/Abl. 30/2004, 49/2004 |
 | Art. 51 al. 1 | 13.05.2004 | 01.12.2004 | modifié | BO/Abl. 30/2004, 49/2004 |
