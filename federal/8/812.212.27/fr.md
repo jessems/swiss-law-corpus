@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/592"
 title: "Ordonnance du 18 août 2004 sur les médicaments vétérinaires (OMédV)"
 short: "OMédv"
 lang: "fr"
-version: "2023-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20230401/fr/xml/fedlex-data-admin-ch-eli-cc-2004-592-20230401-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2004-592-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les médicaments vétérinaires
 
 (OMédV)
 
-du 18 août 2004 (État le 1<sup>er</sup> avril 2023)
+du 18 août 2004 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -681,27 +681,27 @@ L’OSAV peut demander:
 
 <sup>2</sup> Les vétérinaires doivent déclarer à l’OSAV la prescription, la remise et l’utilisation d’antibiotiques non topiques dans le SI ABV visé dans l’O-SI ABV<sup>[^111]</sup>.[^112]
 
-###### Art. 36 Collections de données
+###### Art. 36 Traitement de données[^113]
 
-<sup>1</sup> L’OSAV traite les données personnelles visées aux art. 7 à 7*b*, 16, 33 et 35.[^113]
+<sup>1</sup> L’OSAV traite les données personnelles visées aux art. 7 à 7*b*, 16, 33 et 35.[^114]
 
 <sup>2</sup> Les organes de contrôle compétents en vertu de la présente ordonnance sont autorisés à traiter les données personnelles de leur propre chef.
 
-<sup>2bis</sup> Pour l’accomplissement de leurs tâches légales, les autorités cantonales compétentes peuvent se mettre mutuellement à disposition les données recueillies dans le cadre de l’exécution de la présente ordonnance.[^114]
+<sup>2bis</sup> Pour l’accomplissement de leurs tâches légales, les autorités cantonales compétentes peuvent se mettre mutuellement à disposition les données recueillies dans le cadre de l’exécution de la présente ordonnance.[^115]
 
-<sup>3</sup> L’OSAV et Swissmedic peuvent se transmettre les données collectées et les mettre à la disposition de l’OFSP et de l’OFAG.[^115]
+<sup>3</sup> L’OSAV et Swissmedic peuvent se transmettre les données collectées et les mettre à la disposition de l’OFSP et de l’OFAG.[^116]
 
 <sup>4</sup> Les données peuvent être publiées sous forme anonymisée.
 
-<sup>5</sup> Le traitement des données personnelles est soumis à la loi fédérale du 19 juin 1992 sur la protection des données[^116].
+<sup>5</sup> Le traitement des données personnelles est soumis à la loi fédérale du 25 septembre 2020 sur la protection des données[^117].[^118]
 
-<sup>6</sup> Le traitement des données sur la prescription, la remise et l’utilisation d’antibiotiques non topiques est soumis aux dispositions de l’O-SI ABV[^117].[^118]
+<sup>6</sup> Le traitement des données sur la prescription, la remise et l’utilisation d’antibiotiques non topiques est soumis aux dispositions de l’O-SI ABV[^119].[^120]
 
-## Section 3[^119] Mesures en cas d’augmentation de l’utilisation d’antibiotiques
+## Section 3[^121] Mesures en cas d’augmentation de l’utilisation d’antibiotiques
 
 ###### Art. 36a Évaluation des données sur l’utilisation d’antibiotiques
 
-<sup>1</sup> Sur la base des données déclarées conformément à l’art. 4, al. 2, O-SI ABV<sup>[^120]</sup>, l’OSAV calcule chaque année, pour chaque unité d’élevage d’animaux de rente et pour chaque cabinet ou clinique vétérinaire, les données comparatives visées à l’art. 2, al. 1, let. b, ch. 1, O-SI ABV.
+<sup>1</sup> Sur la base des données déclarées conformément à l’art. 4, al. 2, O-SI ABV<sup>[^122]</sup>, l’OSAV calcule chaque année, pour chaque unité d’élevage d’animaux de rente et pour chaque cabinet ou clinique vétérinaire, les données comparatives visées à l’art. 2, al. 1, let. b, ch. 1, O-SI ABV.
 
 <sup>2</sup> Sur la base des données comparatives, il définit des valeurs de signal et d’action. La valeur de signal définit la limite entre une utilisation normale et une utilisation accrue. La valeur d’action définit la limite entre une utilisation accrue et une utilisation excessive.
 
@@ -752,23 +752,23 @@ Si les données comparatives dépassent à nouveau la valeur d’action dans les
 
 La modification du droit en vigueur est réglée à l’annexe 3.
 
-###### Art. 38[^121] Modification des annexes 2 et 5
+###### Art. 38[^123] Modification des annexes 2 et 5
 
 Le DFI procède au besoin à l’adaptation de l’annexe 2 et, en accord avec le Département fédéral de l’économie, de la formation et de la recherche, à l’adaptation de l’annexe 5, en fonction de l’état des connaissances techniques et scientifiques.
 
 ###### Art. 39 Dispositions transitoires
 
-<sup>1</sup> …[^122]
+<sup>1</sup> …[^124]
 
 <sup>2</sup> Les organes de contrôle doivent satisfaire aux exigences fixées à l’art. 34 dans un délai de cinq ans à compter de l’entrée en vigueur de la présente ordonnance.
 
-<sup>3</sup> …[^123]
+<sup>3</sup> …[^125]
 
 <sup>4</sup> Les prémélanges pour aliments médicamenteux dont l’information n’indique pas si le mélange est adapté au procédé de préparation prévu (art. 19, let. c) peuvent encore être utilisés jusqu’au 1<sup>er</sup> janvier 2007.
 
 <sup>5</sup> Les médicaments conservés après le 1<sup>er</sup> janvier 2005 par une personne n’étant pas habilitée à remettre des médicaments doivent être étiquetés et munis d’instructions d’utilisation conformément aux art. 4 et 5.
 
-###### Art. 39a[^124] Dispositions transitoires relatives à la modification du 11 mars 2016
+###### Art. 39a[^126] Dispositions transitoires relatives à la modification du 11 mars 2016
 
 <sup>1</sup> Les art. 16, 17, al. 1, 35, al. 1, let. b, et 36, al. 1, s’appliquent par analogie au formulaire papier d’ordonnance de l’OSAV jusqu’à ce que le formulaire d’ordonnance électronique soit disponible.
 
@@ -780,11 +780,11 @@ Le DFI procède au besoin à l’adaptation de l’annexe 2 et, en accord avec l
 
 <sup>5</sup> Les médicaments contenant de la phénylbutazone peuvent être administrés jusqu’au 1<sup>er</sup> avril 2018 aux animaux domestiqués de la famille zoologique des *Equidae* visés à l’art. 12, al. 3. Le délai d’attente est de six mois.
 
-###### Art. 39b[^125] Disposition transitoire de la modification du 16 décembre 2016
+###### Art. 39b[^127] Disposition transitoire de la modification du 16 décembre 2016
 
 Les principes actifs qui étaient inscrits dans l’ancien droit aux listes a et b de l’annexe 2 et qui ne peuvent plus, selon le nouveau droit, être utilisés conformément aux exigences de l’ancien droit peuvent encore être administrés au titre de médicaments vétérinaires à des animaux de rente jusqu’au 31 décembre 2020.
 
-###### Art. 39c[^126] Dispositions transitoires concernant la modification du 3 juin 2022
+###### Art. 39c[^128] Dispositions transitoires concernant la modification du 3 juin 2022
 
 <sup>1</sup> Les autorisations pour l’importation de médicaments délivrées par Swissmedic avant l’entrée en vigueur de la modification du 3 juin 2022 sont valables jusqu’à leur expiration.
 
@@ -1074,7 +1074,7 @@ Annexe 3
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^127]
+…[^129]
 
 Annexe 4
 
@@ -1212,18 +1212,20 @@ Il est interdit de remettre à titre de stocks des médicaments qui contiennent 
 [^110]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 961).
 [^111]: RS 812.214.4
 [^112]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 349).
-[^113]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 349).
-[^114]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 349).
-[^115]: Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1455).
-[^116]: RS 235.1
-[^117]: RS 812.214.4
-[^118]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 349).
-[^119]: Introduite par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 349).
-[^120]: RS 812.214.4
-[^121]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 961).
-[^122]: Abrogé par l’annexe 2 ch. II 1 de l’O du 23 nov. 2005 sur les denrées alimentaires et les objets usuels, avec effet au 1er janv. 2006 (RO 2005 5451).
-[^123]: Abrogé par l’annexe 2 ch. II 1 de l’O du 23 nov. 2005 sur les denrées alimentaires et les objets usuels, avec effet au 1er janv. 2006 (RO 2005 5451).
-[^124]: Introduit par le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 961).
-[^125]: Introduit par l’annexe ch. 2 de l’O du 16 déc. 2016 sur les denrées alimentaires et les objets usuels, en vigueur depuis le 1er mai 2017 (RO 2017 283).
-[^126]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 349).
-[^127]: Les mod. peuvent être consultées au RO 2004 4057.
+[^113]: Nouvelle teneur selon l’annexe 2 ch. II 100 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^114]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 349).
+[^115]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 349).
+[^116]: Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1455).
+[^117]: RS 235.1
+[^118]: Nouvelle teneur selon l’annexe 2 ch. II 100 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^119]: RS 812.214.4
+[^120]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 349).
+[^121]: Introduite par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 349).
+[^122]: RS 812.214.4
+[^123]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 961).
+[^124]: Abrogé par l’annexe 2 ch. II 1 de l’O du 23 nov. 2005 sur les denrées alimentaires et les objets usuels, avec effet au 1er janv. 2006 (RO 2005 5451).
+[^125]: Abrogé par l’annexe 2 ch. II 1 de l’O du 23 nov. 2005 sur les denrées alimentaires et les objets usuels, avec effet au 1er janv. 2006 (RO 2005 5451).
+[^126]: Introduit par le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 961).
+[^127]: Introduit par l’annexe ch. 2 de l’O du 16 déc. 2016 sur les denrées alimentaires et les objets usuels, en vigueur depuis le 1er mai 2017 (RO 2017 283).
+[^128]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 349).
+[^129]: Les mod. peuvent être consultées au RO 2004 4057.
