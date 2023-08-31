@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "910.1"
 title: "Loi sur la promotion de l'agriculture"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182410/fr"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/232289/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11143"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur la promotion de l'agriculture (LPAgr)
 
 Etat au
-1er janvier 2020
+1er septembre 2023
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'agriculture (LAgr), du 29 avril 19981),
@@ -39,19 +39,19 @@ a) de renforcer l'agriculture en tant qu'élément essentiel de l'économie
 cantonale pour répondre aux besoins vitaux de la population;
 b) de promouvoir une agriculture rationnelle et économiquement saine en
 encourageant et en favorisant une exploitation durable des bases naturelles
-de la vie, le maintien de la biodiversité et un entretien approprié des
-paysages ruraux;
+de la vie, le maintien de la biodiversité et un entretien approprié des paysages
+ruraux;
 c) de contribuer à une occupation décentralisée du territoire par une large
 implantation de la population rurale dans le canton;
 d) d'encourager la production de produits de qualité et leur commercialisation.
 2
 
-Elle doit en outre assurer l'application de la législation fédérale agricole dans
-le canton.
+Elle doit en outre assurer l'application de la législation fédérale agricole dans le
+canton.
 Moyens privilégiés
 
-Art. 2 1Pour atteindre ces buts, l'Etat privilégie les initiatives des agriculteurs
-et de leurs organisations professionnelles, ainsi que la recherche de solutions
+Art. 2 1Pour atteindre ces buts, l'Etat privilégie les initiatives des agriculteurs et
+de leurs organisations professionnelles, ainsi que la recherche de solutions
 communes.
 2
 
@@ -62,8 +62,8 @@ alimentaire
 
 Art. 3 Dans les limites de la législation fédérale, l'Etat veille à assurer la
 souveraineté alimentaire en excluant les organismes génétiquement modifiés
-de la production des aliments, des végétaux et des produits destinés à
-protéger les plantes et soigner les animaux.
+de la production des aliments, des végétaux et des produits destinés à protéger
+les plantes et soigner les animaux.
 
 Champ
 d'application
@@ -73,8 +73,8 @@ législation fédérale, y compris la viticulture, l'arboriculture, l'horticultu
 l’apiculture et la culture maraîchère.
 2
 
-Elle concerne notamment l'ensemble des activités agricoles, de la production
-à la commercialisation.
+Elle concerne notamment l'ensemble des activités agricoles, de la production à
+la commercialisation.
 
 FO 2009 No 5
 1) RS 910.1
@@ -114,9 +114,8 @@ Au cours de chaque législature, il présente au Grand Conseil un rapport
 d'information.
 Département
 
-Art. 7 1Le département désigné par le Conseil d'Etat (ci-après: le
-département) met en œuvre et coordonne la politique cantonale en matière
-agricole.
+Art. 7 1Le département désigné par le Conseil d'Etat (ci-après: le département)
+met en œuvre et coordonne la politique cantonale en matière agricole.
 2
 
 Il est chargé de l'exécution des lois, ordonnances, arrêtés et règlements
@@ -151,13 +150,13 @@ Préposés
 régionaux
 agricoles
 
-Art. 9 1Les préposés régionaux agricoles sont chargés d'effectuer les
-contrôles prévus par la législation fédérale, notamment en matière de
-paiements directs.
+Art. 9 1Les préposés régionaux agricoles sont chargés d'effectuer les contrôles
+prévus par la législation fédérale, notamment en matière de paiements directs.
 2
 
-L'Etat peut confier certaines tâches en relation avec les contrôles effectués
-par les préposés régionaux agricoles à des organisations indépendantes.
+L'Etat peut confier certaines tâches en relation avec les contrôles effectués par
+les préposés régionaux agricoles à des organisations indépendantes.
+
 2)
 
 2
@@ -169,9 +168,9 @@ Commissaires
 viticoles
 
 Art. 103) Le Conseil d’Etat désigne des commissaires viticoles chargés
-notamment de veiller à l'application des prescriptions fédérales et cantonales
-en vigueur dans le domaine de la reconstitution du vignoble et de la plantation
-de nouvelles vignes.
+notamment de veiller à l'application des prescriptions fédérales et cantonales en
+vigueur dans le domaine de la reconstitution du vignoble et de la plantation de
+nouvelles vignes.
 
 Autres organes
 d'exécution
@@ -189,9 +188,8 @@ a) composition et
 organisation
 
 Art. 12 1Le Conseil d'Etat nomme au début de chaque période administrative
-une commission de l'agriculture de quinze membres choisis dans les
-différentes régions du canton et représentant les milieux et les organisations
-intéressés.
+une commission de l'agriculture de quinze membres choisis dans les différentes
+régions du canton et représentant les milieux et les organisations intéressés.
 2
 
 La commission est présidée par le conseiller d'Etat, chef du département. Son
@@ -202,13 +200,16 @@ Elle peut s'organiser en sous-commissions pour l'étude de questions
 particulières.
 b) compétences
 
-Art. 13 1La commission de l'agriculture est un organe consultatif et de
-conseil.
+Art. 13
+
+1
+
+La commission de l'agriculture est un organe consultatif et de conseil.
+
 2
 
-Elle est consultée sur les questions importantes intéressant la politique
-agricole et l'application de la législation. Elle préavise les projets de lois et de
-règlements.
+Elle est consultée sur les questions importantes intéressant la politique agricole
+et l'application de la législation. Elle préavise les projets de lois et de règlements.
 3
 
 Elle assiste le Conseil d'Etat dans la mise en oeuvre de la politique cantonale
@@ -217,13 +218,11 @@ en matière agricole.
 
 Elle propose les mesures qui lui paraissent nécessaires.
 
-Interprofession viti- Art. 14
+Interprofession viti- Art. 14 L'interprofession viti-vinicole est consultée pour toutes les questions
 vinicole
-
-L'interprofession viti-vinicole est consultée pour toutes les questions
 importantes touchant l'économie viti-vinicole. Le Conseil d'Etat peut lui confier
-des tâches spécifiques en la matière.
 
+des tâches spécifiques en la matière.
 Communes
 
 Art. 15 1Les communes remplissent les tâches qui leur sont confiées par la
@@ -239,9 +238,14 @@ Elles sont compétentes pour réglementer le droit de pacage sur leur territoire
 ainsi que le sort du bétail errant et sans gardien.
 4
 
-Elles peuvent instituer des commissions rurales chargées de veiller aux
-intérêts de l'agriculture et à l'exécution des lois et règlements qui la
-concernent.
+Elles peuvent instituer des commissions rurales chargées de veiller aux intérêts
+de l'agriculture et à l'exécution des lois et règlements qui la concernent.
+
+CHAPITRE 3
+Production animale
+Mesures
+d'encouragement
+a) en général
 
 3)
 
@@ -250,15 +254,9 @@ Teneur selon L du 1er octobre 2019 (FO 2019 N° 43) avec effet au 1er janvier 20
 3
 
 910.1
-CHAPITRE 3
-Production animale
-Mesures
-d'encouragement
-a) en général
-
 Art. 16 1L'Etat peut encourager des initiatives pour la promotion de l'élevage
-prises par des éleveurs agissant dans le cadre d'organisations reconnues par
-la Confédération ou le canton.
+prises par des éleveurs agissant dans le cadre d'organisations reconnues par la
+Confédération ou le canton.
 2
 
 Il peut notamment:
@@ -272,8 +270,8 @@ Le Conseil d'Etat fixe le taux des subsides et les conditions de leur octroi.
 b) bétail de
 boucherie
 
-Art. 17 L’Etat peut faciliter l'écoulement du bétail de boucherie pour en
-assurer la qualité et maintenir un marché de la viande dans le canton.
+Art. 17 L’Etat peut faciliter l'écoulement du bétail de boucherie pour en assurer
+la qualité et maintenir un marché de la viande dans le canton.
 
 Commerce du
 bétail
@@ -293,9 +291,9 @@ Production végétale agricole
 Mesures
 d'encouragement
 
-Art. 20 L'Etat applique les mesures d'encouragement prévues par la
-législation fédérale pour le maintien, l'amélioration, la protection et le
-commerce de la production végétale agricole et apicole.
+Art. 20 L'Etat applique les mesures d'encouragement prévues par la législation
+fédérale pour le maintien, l'amélioration, la protection et le commerce de la
+production végétale agricole et apicole.
 
 Erosion
 
@@ -329,20 +327,20 @@ Les moyens de prévention et de lutte biologiques sont privilégiés.
 
 Les frais sont à la charge des communes et des propriétaires intéressés, dans
 la mesure fixée par le Conseil d'Etat.
-
-4
-
-910.1
 b) en cas de
 dommages à
 caractère
 envahissant ou
 calamiteux
 
+4
+
 Art. 24 1Le Conseil d'Etat arrête les mesures nécessaires pour prévenir ou
 combattre les dommages causés par les ravageurs et les maladies des
 végétaux, lorsque ces dommages peuvent prendre ou prennent un caractère
 envahissant ou calamiteux.
+
+910.1
 2
 
 Il fixe la participation de l'Etat aux frais des mesures qu'il ordonne.
@@ -355,23 +353,22 @@ plantation de
 nouvelles vignes
 
 Art. 25 La reconstitution du vignoble et la plantation de nouvelles vignes sont
-régies par les prescriptions fédérales en vigueur et par les dispositions
-arrêtées par le Conseil d'Etat, qui fixe notamment la liste des cépages
-autorisés.
+régies par les prescriptions fédérales en vigueur et par les dispositions arrêtées
+par le Conseil d'Etat, qui fixe notamment la liste des cépages autorisés.
 
 Lutte
 antiparasitaire
 
-Art. 26 1Le service prend toutes mesures utiles pour lutter contre les
-maladies et les ravageurs de la vigne.
+Art. 26 1Le service prend toutes mesures utiles pour lutter contre les maladies
+et les ravageurs de la vigne.
 2
 
 Les viticulteurs sont tenus d'exécuter à leurs frais les traitements et mesures
 ordonnés.
 3
 
-En cas de carence, le service invite la commune à faire exécuter les
-traitements et mesures nécessaires aux frais des viticulteurs fautifs.
+En cas de carence, le service invite la commune à faire exécuter les traitements
+et mesures nécessaires aux frais des viticulteurs fautifs.
 4
 
 Dans des cas particulièrement graves, l'Etat peut fournir une aide lors de
@@ -404,14 +401,20 @@ vigueur, le contrôle obligatoire de la vendange faite sur territoire neuchâtel
 Il prend au surplus toutes mesures utiles en vue de promouvoir la qualité des
 produits viticoles. Il peut notamment:
 a) introduire des marques spéciales pour signaler les produits de qualité;
-b) encourager les partenaires à établir une échelle du prix de la vendange
-selon sa qualité.
+b) encourager les partenaires à établir une échelle du prix de la vendange selon
+sa qualité.
 Blocagefinancement des
 vins de Neuchâtel
 
 Art. 32 1Le Conseil d'Etat prend toutes mesures utiles pour ordonner en cas
 de besoin le blocage-financement des vins de Neuchâtel et garantir les prêts
 accordés à un taux réduit aux encaveurs domiciliés et vinifiant dans le canton.
+2
+
+Les actions de blocage-financement peuvent être limitées en fonction de la
+situation financière des encaveurs.
+Recherches et
+essais
 4)
 5)
 
@@ -421,18 +424,10 @@ Teneur selon L du 1er octobre 2019 (FO 2019 N° 43) avec effet au 1er janvier 20
 5
 
 910.1
-2
-
-Les actions de blocage-financement peuvent être limitées en fonction de la
-situation financière des encaveurs.
-Recherches et
-essais
-
 Art. 336) Le Conseil d'Etat prend toutes mesures utiles pour améliorer les
 méthodes de culture de la vigne et d'utilisation de ses produits par des
 recherches et par des essais d'ordre théorique et pratique. Le fonds agricole et
 viticole peut être mis à contribution.
-
 Participation
 financière
 
@@ -441,9 +436,13 @@ vitivinicoles. Le fonds agricole et viticole peut être mis à contribution.
 
 CHAPITRE 5BIS8)
 Qualité du paysage
-Contributions à la Art. 34a9) 1L'Etat applique les mesures d'encouragement prévues par la
-qualité du paysage législation fédérale pour la préservation, la promotion et le développement de
+Contributions à la Art. 34a9)
+qualité du paysage
 
+1
+
+L'Etat applique les mesures d'encouragement prévues par la
+législation fédérale pour la préservation, la promotion et le développement de
 paysages cultivés diversifiés dans les limites des crédits disponibles.
 2
 
@@ -456,9 +455,8 @@ Mesures de promotion
 En général
 
 Art. 3510) 1L'Etat peut encourager, par le versement de contributions
-financières ou d'une autre manière, les initiatives qui visent à promouvoir la
-mise en valeur et la commercialisation des produits de l'agriculture et de la
-viticulture.
+financières ou d'une autre manière, les initiatives qui visent à promouvoir la mise
+en valeur et la commercialisation des produits de l'agriculture et de la viticulture.
 2
 
 Le fonds agricole et viticole peut être mis à contribution.
@@ -466,10 +464,10 @@ Le fonds agricole et viticole peut être mis à contribution.
 Promotion des
 produits
 
-Art. 36 1En vue d'assurer la qualité et l'authenticité des produits de
-l'agriculture, l'Etat réglemente l'introduction de dénominations de qualité,
-notamment les appellations d'origine contrôlées (AOC) et les indications
-géographiques protégées (IGP).
+Art. 36 1En vue d'assurer la qualité et l'authenticité des produits de l'agriculture,
+l'Etat réglemente l'introduction de dénominations de qualité, notamment les
+appellations d'origine contrôlées (AOC) et les indications géographiques
+protégées (IGP).
 2
 
 L'utilisation de ces dénominations doit être réservée aux producteurs, ainsi
@@ -483,22 +481,22 @@ Art. 37 Le Conseil d'Etat arrête les dispositions d'exécution nécessaires,
 notamment en ce qui concerne:
 a) les modalités de soutien des initiatives visant à promouvoir les produits de
 l'agriculture;
+b) les modalités d'introduction des dénominations de qualité, en particulier la
+procédure de reconnaissance des produits, les conditions de production et le
+système de contrôle.
 
 6)
 
-Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1er janvier 2015
-Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1er janvier 2015
-8) Introduit par L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1er janvier 2015
+Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 er janvier 2015
+Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 er janvier 2015
+8) Introduit par L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 er janvier 2015
 9) Introduit par L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 er janvier 2015
-10) Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1er janvier 2015
+10) Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 er janvier 2015
 7)
 
 6
 
 910.1
-b) les modalités d'introduction des dénominations de qualité, en particulier la
-procédure de reconnaissance des produits, les conditions de production et
-le système de contrôle.
 Collaboration
 intercantonale ou
 transfrontalière
@@ -511,8 +509,8 @@ Pratique de
 l'agriculture
 biologique
 
-Art. 39 1Le Conseil d'Etat encourage la pratique de l'agriculture biologique
-par des aides à l'investissement ou à l'exploitation.
+Art. 39 1Le Conseil d'Etat encourage la pratique de l'agriculture biologique par
+des aides à l'investissement ou à l'exploitation.
 2
 
 Ces aides peuvent revêtir la forme de prêts sans intérêt ou à taux d'intérêt
@@ -526,19 +524,18 @@ notamment les conditions d'octroi des aides et leur mode de calcul.
 Organisme de
 promotion
 
-Art. 4011) L'Etat peut, par le biais d’un contrat de prestations, octroyer des
-aides financières à un organisme représentatif réunissant les filières de
-production et chargé de faire connaître les produits de la viticulture et de
-l'agriculture neuchâteloises et de favoriser leur vente.
+Art. 4011) L'Etat peut, par le biais d’un contrat de prestations, octroyer des aides
+financières à un organisme représentatif réunissant les filières de production et
+chargé de faire connaître les produits de la viticulture et de l'agriculture
+neuchâteloises et de favoriser leur vente.
 Art. 40a à 42a12)
 Art. 4313)
 Abrogé.
 
 CHAPITRE 7
 Innovation
-Art. 44 1L'Etat encourage l'effort d'innovation et de développement
-permettant de renforcer la capacité concurrentielle et la diversification de
-l'agriculture.
+Art. 44 1L'Etat encourage l'effort d'innovation et de développement permettant
+de renforcer la capacité concurrentielle et la diversification de l'agriculture.
 2
 
 Il peut notamment soutenir:
@@ -546,8 +543,8 @@ Il peut notamment soutenir:
 a) l'introduction de nouvelles productions;
 b) l'adoption de nouveaux procédés de production et de transformation,
 particulièrement ceux qui concernent les énergies renouvelables et qui
-contribuent à une meilleure protection de l'environnement ou à une
-meilleure qualité des produits;
+contribuent à une meilleure protection de l'environnement ou à une meilleure
+qualité des produits;
 c) l'obtention de nouveaux produits alimentaires ou non alimentaires;
 d) la recherche entreprise
 neuchâteloise;
@@ -563,6 +560,11 @@ de
 l'agriculture
 
 e) l'organisation d'un prix à l'innovation agricole dans le canton.
+3
+
+Le soutien de l'Etat peut revêtir la forme de prestations à fonds perdus, de prêts
+sans intérêt ou à taux d'intérêt réduit.
+
 11)
 
 Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1er janvier 2015 et L du
@@ -573,17 +575,13 @@ Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1er janvier 20
 7
 
 910.1
-3
-
-Le soutien de l'Etat peut revêtir la forme de prestations à fonds perdus, de
-prêts sans intérêt ou à taux d'intérêt réduit.
-
 CHAPITRE 8
 Mesures sociales
 Contrat-type de
 travail
 
-Art. 45 Le Conseil d'Etat édicte, conformément au droit fédéral, un contrattype de travail pour les travailleurs agricoles.
+Art. 45 Le Conseil d'Etat édicte, conformément au droit fédéral, un contrat-type
+de travail pour les travailleurs agricoles.
 Art. 4614)
 Abrogé.
 
@@ -592,10 +590,10 @@ l'activité
 a) maintien de
 l'habitat
 
-Art. 47 L'Etat favorise les mesures visant à permettre le maintien de
-l'habitation de l'exploitant sur son domaine après cessation d'activité, sous
-réserve des dispositions de la législation sur l'aménagement du territoire et sur
-le droit foncier rural.
+Art. 47 L'Etat favorise les mesures visant à permettre le maintien de l'habitation
+de l'exploitant sur son domaine après cessation d'activité, sous réserve des
+dispositions de la législation sur l'aménagement du territoire et sur le droit foncier
+rural.
 
 b) reconversion
 professionnelle
@@ -605,9 +603,9 @@ reconversion professionnelle des agriculteurs pour compléter les mesures
 fédérales d'accompagnement social dans l'agriculture.
 2
 
-Le Conseil d'Etat nomme un groupe de pilotage de la politique sociale
-agricole qui sera notamment chargé de l'application et de l'information de la
-politique cantonale d'aide aux agriculteurs en difficulté.
+Le Conseil d'Etat nomme un groupe de pilotage de la politique sociale agricole
+qui sera notamment chargé de l'application et de l'information de la politique
+cantonale d'aide aux agriculteurs en difficulté.
 Dépannage
 agricole
 
@@ -649,8 +647,8 @@ Le Conseil d'Etat arrête les dispositions d'exécution nécessaires.
 
 8
 
-Abrogé par L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1er janvier 2015
-Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1er janvier 2015
+Abrogé par L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 er janvier 2015
+Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 er janvier 2015
 
 910.1
 CHAPITRE 10
@@ -677,9 +675,9 @@ notamment les autorités compétentes, règle la procédure à suivre et fixe le
 Mesures
 d'accompagnement social
 
-Art. 55 1Le Conseil d'Etat arrête les dispositions nécessaires à l'application
-du droit fédéral en matière de crédits d'investissements dans l'agriculture et
-d'aide aux exploitations paysannes.
+Art. 55 1Le Conseil d'Etat arrête les dispositions nécessaires à l'application du
+droit fédéral en matière de crédits d'investissements dans l'agriculture et d'aide
+aux exploitations paysannes.
 2
 
 Il désigne le service cantonal compétent, éventuellement sous la forme d'une
@@ -694,16 +692,16 @@ d'investissements, ainsi que les remboursements et les intérêts des prêts
 d'investissements;
 b) d'un fonds pour l'aide en faveur des exploitations paysannes alimenté
 notamment par les parts fédérale et cantonale à l'aide financière temporaire
-en faveur des agriculteurs dans la gêne, ainsi que les remboursements et
-les intérêts des prêts accordés.
+en faveur des agriculteurs dans la gêne, ainsi que les remboursements et les
+intérêts des prêts accordés.
 Fonds agricole et
 viticole
 
-Art. 5616 1Le Conseil d'Etat dispose d'un fonds viticole destiné à intervenir
-dans les cas mentionnés par la présente loi et alimenté par:
+Art. 5616 1Le Conseil d'Etat dispose d'un fonds viticole destiné à intervenir dans
+les cas mentionnés par la présente loi et alimenté par:
 a) une contribution annuelle obligatoire, dont le montant est fixé par le Conseil
-d'Etat, mais qui ne peut dépasser 500 francs par hectare de vigne, et est
-perçue des propriétaires de vignes par l'intermédiaire de la commune;
+d'Etat, mais qui ne peut dépasser 500 francs par hectare de vigne et est
+perçue auprès des exploitant-e-s de vignes par l'Etat;
 b) une contribution annuelle obligatoire, dont le montant est fixé par le Conseil
 d'Etat, mais qui ne peut dépasser 2,50 francs par quintal de raisin, et est
 perçue sur toutes les productions auprès de tout encaveur par l'Etat;
@@ -713,15 +711,16 @@ francs par hectare de surface agricole utile. Les surfaces concernées par la
 lettre a sont exonérées;
 d) un versement porté chaque année au budget de l'Etat;
 e) les intérêts du capital;
-f) les recettes diverses provenant notamment de l'application de la présente
-loi.
+
 16)
 
-Teneur selon L du 2 septembre 2014 (FO 2014 N°38), avec effet au 1 er janvier 2015
+Teneur selon L du 2 septembre 2014 (FO 2014 N° 38), avec effet au 1er janvier 2015 et L du
+28 juin 2023 (FO 2023 N° 27) avec effet au 1er septembre 2023
 
 9
 
 910.1
+f) les recettes diverses provenant notamment de l'application de la présente loi.
 2
 
 La fortune du fonds agricole et viticole est gérée par le département désigné
@@ -745,11 +744,11 @@ CHAPITRE 11
 Voies de droit et dispositions finales
 Voies de droit
 
-Art. 58 Sous réserve des prescriptions particulières de la présente loi et de
-ses dispositions d'exécution, la procédure et les voies de droit sont régies par
-la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-197917), et la loi sur l'organisation du Conseil d'Etat et de l'administration
-cantonale, du 22 mars 198318).
+Art. 58 Sous réserve des prescriptions particulières de la présente loi et de ses
+dispositions d'exécution, la procédure et les voies de droit sont régies par la loi
+sur la procédure et la juridiction administratives (LPJA), du 27 juin 197917), et la
+loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du 22
+mars 198318).
 
 Abrogation et
 modification du
@@ -778,8 +777,8 @@ L'entrée en vigueur est fixée avec effet au 1er janvier 2015.
 Disposition transitoire à la modification législative du 1er octobre 201919)
 1
 
-Le Conseil d'Etat est chargé des opérations de liquidation de l'office des vins
-et des produits du terroir (OVPT).
+Le Conseil d'Etat est chargé des opérations de liquidation de l'office des vins et
+des produits du terroir (OVPT).
 2
 
 Les droits et obligations de l'OVPT sont repris par un organisme, au sens de
