@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "631.11"
 title: "Vollzugsverordnung zum Gewässergesetz"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/229649/de"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/231893/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12584"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Vollzugsverordnung
 zum Gewässergesetz
 (Gewässerverordnung, GewV)
-vom 13. Oktober 2020 (Stand 1. Juli 2022)
+vom 13. Oktober 2020 (Stand 1. September 2023)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung des Gesetzes vom 12. Februar 2020 über die Gewässer (Gewässergesetz,
@@ -67,7 +67,7 @@ SR 814.20
 1
 
 631.11
-Das Amt für Naturgefahren ist für die Erstellung und Nachführung zuständig. *
+Das Amt für Wald und Naturgefahren ist für die Erstellung und Nachführung zuständig. *
 3
 
 Werden Gewässerräume, Abflusswege, Abflusskorridore oder Hochwasserentlastungsgebiete im Rahmen eines Wasserbauprojektes festgelegt, haben die Gesuchstellerinnen oder Gesuchsteller die digitalen
@@ -111,9 +111,8 @@ Hinweise auf weitere sachdienliche Aktenstücke.
 
 Das Wasserrechtsverzeichnis ist öffentlich.
 
+Das Amt für Umwelt und Energie ist für die Erstellung und Nachführung zuständig. *
 4
-
-Das Amt für Umwelt ist für die Erstellung und Nachführung zuständig.
 
 2 Wasserbau
 2.1 Allgemeine Bestimmungen
@@ -126,11 +125,6 @@ Die Landwirtschafts- und Umweltdirektion ist die für den Wasserbau
 zuständige Direktion. *
 1
 
-Sie kann Richtlinien erlassen, insbesondere zu:
-1.
-den Unterhaltsplanungen;
-2
-
 3)
 
 2
@@ -138,19 +132,22 @@ den Unterhaltsplanungen;
 NG 631.1
 
 631.11
+Sie kann Richtlinien erlassen, insbesondere zu:
+1.
+den Unterhaltsplanungen;
 2.
-
 den Konzepten, der Gefahren- und Risikobeurteilung und dem
 Gesuch bei Wasserbauprojekten;
-den Mindestanforderungen des Kantons für Beiträge an Wasserbauprojekte.
-
 3.
+den Mindestanforderungen des Kantons für Beiträge an Wasserbauprojekte.
+2
+
 § 5
 
-2. Amt für Naturgefahren *
+2. Amt für Wald und Naturgefahren *
 
-Das Amt für Naturgefahren ist für alle kantonalen Aufgaben im
-Wasserbau zuständig, sofern diese nicht einer anderen Instanz übertragen sind. *
+Das Amt für Wald und Naturgefahren ist für alle kantonalen Aufgaben
+im Wasserbau zuständig, sofern diese nicht einer anderen Instanz übertragen sind. *
 1
 
 Es erteilt die Zustimmung zu Ersatzmassnahmen und Abgeltungen gemäss Art. 16 GewG4).
@@ -167,11 +164,13 @@ Die Fachkommission für Naturgefahren hat im Bereich des Wasserbaus die gleichen
 
 Zusammenarbeit
 
-Das Amt für Umwelt berät bei wichtigen Anliegen zu Oberflächengewässern das Amt für Naturgefahren. *
+Das Amt für Umwelt und Energie berät bei wichtigen Anliegen zu
+Oberflächengewässern das Amt für Wald und Naturgefahren. *
 1
 
-Das Amt für Naturgefahren holt bei Wasserbauprojekten eine Stellungnahme des Amtes für Umwelt ein; das Amt für Umwelt kann Anträge
-stellen. *
+Das Amt für Wald und Naturgefahren holt bei Wasserbauprojekten
+eine Stellungnahme des Amtes für Umwelt und Energie; dieses kann
+Anträge stellen. *
 2
 
 § 8
@@ -183,15 +182,6 @@ Uferlinie entlang des Vierwaldstättersees Ein- und Auskragungen des
 Sees mit einer Längsausdehnung von höchstens 15 m nicht berücksichtigt.
 1
 
-2.2 Wasserbauliche Massnahmen
-§ 9
-
-Übergeordnete Gefahrenbeurteilung
-
-Übergeordnete Gefahrenbeurteilungen beziehen sich auf das gesamte
-Gemeindegebiet.
-1
-
 4)
 5)
 
@@ -201,6 +191,15 @@ NG 831.1
 3
 
 631.11
+2.2 Wasserbauliche Massnahmen
+§ 9
+
+Übergeordnete Gefahrenbeurteilung
+
+Übergeordnete Gefahrenbeurteilungen beziehen sich auf das gesamte
+Gemeindegebiet.
+1
+
 Sie bestehen aus einem Karten- und einem Textteil sowie digitalen Publikationen.
 2
 
@@ -250,21 +249,23 @@ Risikobeurteilung;
 4.
 mögliche Massnahmen bezüglich Unterhalt, Raumplanung, Bau
 und Notfallplanung;
-5.
-Variantenvergleich mit Festlegung der Bestvariante;
-6.
-Nutzen-Kosten-Abschätzung;
-7.
-Kostenabschätzung und voraussichtliche Finanzierung.
 1
+
+4
+
+631.11
+5.
+6.
+7.
+
+Variantenvergleich mit Festlegung der Bestvariante;
+Nutzen-Kosten-Abschätzung;
+Kostenabschätzung und voraussichtliche Finanzierung.
 
 Die Gemeinde hat das Konzept Privater auf Vollständigkeit zu prüfen
 und dieses mit ihrer Stellungnahme der Direktion einzureichen.
 2
 
-4
-
-631.11
 § 12
 
 Risikobeurteilung
@@ -315,6 +316,9 @@ Wasserbaumassnahmen erfolgt nach der Methodik und mit den Instrumenten des Bunde
 Die Wasserbaupflichtigen haben die erforderlichen Unterlagen einzureichen.
 2
 
+5
+
+631.11
 § 15
 
 Mindestanforderungen des Kantons
@@ -327,13 +331,6 @@ GewG6).
 Im Gesuch sind die beitragsberechtigten von den nicht beitragsberechtigten Kosten abzugrenzen.
 2
 
-6)
-
-NG 631.1
-
-5
-
-631.11
 3 Gewässerschutz
 § 16
 
@@ -373,6 +370,16 @@ Die Landwirtschafts- und Umweltdirektion fördert und koordiniert die
 Zusammenarbeit zwischen dem Kanton und den Gemeinden.
 1
 
+NG 631.1
+SR 814.20
+8)
+SR 814.201
+6)
+7)
+
+6
+
+631.11
 Sie ist zuständig für:
 1.
 die Genehmigung des generellen Entwässerungsplanes (Art. 82
@@ -384,31 +391,12 @@ die Verpflichtung zur Sicherstellung eines Schadendienstes
 die Anordnung zusätzlicher Massnahmen am Gewässer zur Erfüllung der Anforderungen an die Wasserqualität (Art. 28 GSchG10));
 4.
 die Erstellung und die Anpassung des Klärschlamm-Entsorgungsplans (Art. 18 Abs. 1 GSchV11)).
-2
-
-SR 814.20
-SR 814.201
-9)
-NG 631.1
-10)
-SR 814.20
-11)
-SR 814.201
-7)
-8)
-
-6
-
-631.11
-5. *
-
-6. *
-
-die Erteilung von Ausnahmebewilligungen für die Verbauung und
+5. * die Erteilung von Ausnahmebewilligungen für die Verbauung und
 Korrektion von Fliessgewässern im überbauten Gebiet (Art. 37
 Abs. 3 GSchG) sowie die Überdeckung oder Eindolung von
 Fliessgewässern (Art. 38 Abs. 2 GSchG);
-die Bewilligung von Schüttungen in Seen (Art. 39 Abs. 2 GSchG).
+6. * die Bewilligung von Schüttungen in Seen (Art. 39 Abs. 2 GSchG).
+2
 
 § 18 *
 
@@ -416,10 +404,10 @@ die Bewilligung von Schüttungen in Seen (Art. 39 Abs. 2 GSchG).
 
 § 19
 
-4. Amt für Umwelt
+4. Amt für Umwelt und Energie *
 
-Das Amt für Umwelt ist unter Vorbehalt von § 20 die Gewässerschutzfachstelle im Sinne des Bundesrechts sowie die Ansprechstelle des
-Bundes.
+Das Amt für Umwelt und Energie ist unter Vorbehalt von § 20 die
+Gewässerschutzfachstelle im Sinne des Bundesrechts sowie die Ansprechstelle des Bundes. *
 1
 
 Es vollzieht alle dem Kanton nach der Gewässerschutzgesetzgebung
@@ -439,24 +427,31 @@ Es ist zuständig für:
 1.
 die Beratung und fachtechnische Unterstützung der mit dem
 Vollzug der Gewässerschutzgesetzgebung beauftragten Behörden und Privaten in der Landwirtschaft;
-2.
-die gewässerschutzrechtliche Bewilligung für die Erstellung und
-Änderung von landwirtschaftlichen Bauten und Anlagen ausserhalb der Bauzone einschliesslich ober- und unterirdischer Versickerungsanlagen (Art. 71 Abs. 2 Ziff. 1 und 3 GewG13) sowie
-Art. 19 Abs. 2 GSchG);
-3.
-die Sicherstellung der periodischen Kontrolle von Lagereinrichtungen und technischen Aufbereitungsanlagen für Hofdünger sowie
-von Raufuttersilos (Art. 15 Abs. 2 GSchG).
 2
 
-12)
-13)
-
-SR 814.20
 NG 631.1
+SR 814.20
+11)
+SR 814.201
+12)
+SR 814.20
+9)
+
+10)
 
 7
 
 631.11
+2.
+
+die gewässerschutzrechtliche Bewilligung für die Erstellung und
+Änderung von landwirtschaftlichen Bauten und Anlagen ausserhalb der Bauzone einschliesslich ober- und unterirdischer Versickerungsanlagen (Art. 71 Abs. 2 Ziff. 1 und 3 GewG13) sowie
+Art. 19 Abs. 2 GSchG);
+die Sicherstellung der periodischen Kontrolle von Lagereinrichtungen und technischen Aufbereitungsanlagen für Hofdünger sowie
+von Raufuttersilos (Art. 15 Abs. 2 GSchG).
+
+3.
+
 § 21
 
 Reglement über die Siedlungsentwässerung
@@ -491,18 +486,27 @@ Sie ist für alle kantonalen Aufgaben in der Gewässernutzung zuständig, sofern
 
 § 23
 
-2. Amt für Umwelt
+2. Amt für Umwelt und Energie *
 
-Das Amt für Umwelt ist unter Vorbehalt von § 24 das für die Belange
-der Gewässernutzung zuständige Amt.
+Das Amt für Umwelt und Energie ist unter Vorbehalt von § 24 das für
+die Belange der Gewässernutzung zuständige Amt. *
 1
 
+13)
+14)
+
+8
+
+NG 631.1
+NG 631.1
+
+631.11
 § 24
 
-3. Amt für Wald und Energie
+3. Amt für Wald und Naturgefahren *
 
-Das Amt für Wald und Energie ist zuständig für die Belange der
-Wasserkraftnutzung.
+Das Amt für Wald und Naturgefahren ist zuständig für die Belange der
+Wasserkraftnutzung. *
 1
 
 § 25
@@ -518,34 +522,24 @@ die Fortleitung von Gewässern über die Kantonsgrenze hinaus;
 die Entnahme von Material aus Gewässern;
 3.
 das Einbringen von Material in Gewässer;
-1
-
-14)
-
-8
-
-NG 631.1
-
-631.11
 4.
-
 die Benützung von Gewässern für Hafenanlagen mit mehr als
 zehn Schiffsstandplätzen;
+5.
 die Nutzung der Wasserkraft eines Gewässers beziehungsweise
 des aus einem Gewässer abgeleiteten Wassers;
+6.
 der Wasserbezug aus Gewässern, wenn:
 a)
 die gefasste Wassermenge grösser als 1'000 Liter pro Minute ist;
 b)
 das Wasser weder unverändert noch unmittelbar wieder
 zurückgegeben wird;
+7.
 die Errichtung und der Betrieb von Anlagen zur hydrothermalen
 Nutzung von Tiefengrundwässern.
+1
 
-5.
-6.
-
-7.
 § 26
 
 b) Direktion
@@ -570,11 +564,16 @@ Wassermenge zwischen 50 und 1'000 Litern pro Minute liegt;
 5.
 der Wasserbezug aus öffentlichen Gewässern, wenn das Wasser
 unverändert und unmittelbar wieder zurückgegeben wird;
-6.
-alle kurzzeitigen konzessionspflichtigen Nutzungen;
-7.
-alle unbekannten Nutzungsarten.
 2
+
+9
+
+631.11
+6.
+7.
+
+alle kurzzeitigen konzessionspflichtigen Nutzungen;
+alle unbekannten Nutzungsarten.
 
 § 27
 
@@ -584,13 +583,6 @@ Unterliegt die Übertragung des Gewässernutzungsrechts der Ausschreibungspflich
 entsprechende Veröffentlichung vor Erteilung der Projektierungsbewilligung zu erfolgen.
 1
 
-15)
-
-SR 943.02
-
-9
-
-631.11
 § 28
 
 3. Projektierungsbewilligung
@@ -641,9 +633,18 @@ die im Interesse der Öffentlichkeit oder anderer Berechtigter festgesetzten Auf
 die Regelung von Rückkauf und Heimfall;
 7.
 die öffentlich-rechtlichen Eigentumsbeschränkungen;
-8.
-die Konzessionsgebühren und amtlichen Kosten.
 1
+
+15)
+
+SR 943.02
+
+10
+
+631.11
+8.
+
+die Konzessionsgebühren und amtlichen Kosten.
 
 § 31
 
@@ -653,13 +654,6 @@ Der Regierungsrat kann Konzessionen gemäss § 25 im Sinne von
 Art. 118 Abs. 2 GewG16) auf höchstens 40 Jahren befristen.
 1
 
-16)
-
-NG 631.1
-
-10
-
-631.11
 § 32
 
 Ausnahmen von der Konzessionspflicht
@@ -699,6 +693,16 @@ Sind Grundstücke ausschliesslich vom See her erschlossen, können
 ausnahmsweise grössere Steganlagen erstellt werden, sofern keine öffentlichen Interessen dagegensprechen.
 2
 
+NG 631.1
+NG 631.1
+18)
+NG 631.1
+16)
+17)
+
+11
+
+631.11
 § 34
 
 Schiffsstandplätze ausserhalb von Hafenanlagen
@@ -707,23 +711,11 @@ Neue Schiffsstandplätze dürfen als Ausnahmen im Sinne von Art. 102
 Abs. 1 GewG19) ausserhalb von Hafenanlagen erstellt werden:
 1.
 innerhalb von Bauzonen mindestens ein Standplatz je Grundstück mit Seeanstoss, jedoch je Grundstück höchstens ein Standplatz je 18 m Seeanstoss;
-1
-
-NG 631.1
-NG 631.1
-19)
-NG 631.1
-17)
-18)
-
-11
-
-631.11
 2.
-
 ausserhalb der Bauzonen ein Standplatz beziehungsweise eine
 Anlegestelle je bewohntes Grundstück, das ausschliesslich vom
 See her zugänglich ist.
+1
 
 Es dürfen keine zusätzlichen Standplätze ausserhalb von Hafenanlagen erstellt werden, wenn ein Grundstück zu diesem Zweck parzelliert
 wird.
@@ -749,15 +741,24 @@ Abs. 2 VTM.
 
 § 37
 
-3. Amt für Umwelt
+3. Amt für Umwelt und Energie *
 
-Das Amt für Umwelt ist das für die Belange der Wasserversorgung zuständige Amt.
+Das Amt für Umwelt und Energie ist das für die Belange der Wasserversorgung zuständige Amt. *
 1
 
 Es ist für alle kantonalen Aufgaben der Wasserversorgung zuständig,
 sofern diese nicht einer anderen Instanz übertragen sind.
 2
 
+19)
+20)
+
+NG 631.1
+SR 531.32
+
+12
+
+631.11
 § 38
 
 Reglement der Wasserversorgungsorganisationen
@@ -776,13 +777,6 @@ die Finanzierung;
 die Trinkwasserversorgung in Notlagen.
 1
 
-20)
-
-SR 531.32
-
-12
-
-631.11
 6 Schlussbestimmungen
 § 39
 
@@ -818,6 +812,18 @@ Die Vollzugsverordnung vom 25. Mai 1999 über den Wald (Kantonale
 Waldverordnung, kWaV)24) wird wie folgt geändert: …
 1
 
+NG 261.11
+NG 265.11
+23)
+NG 611.11
+24)
+NG 831.11
+21)
+22)
+
+13
+
+631.11
 § 43
 
 5. Kantonale Umweltschutzverordnung
@@ -834,28 +840,18 @@ Die Vollzugsverordnung vom 16. Juni 2009 zum kantonalen Gewässerschutzgesetz (K
 wird aufgehoben.
 1
 
-NG 261.11
-NG 265.11
-23)
-NG 611.11
-24)
-NG 831.11
-25)
-NG 721.11
-26)
-A 2009, 1109
-21)
-22)
-
-13
-
-631.11
 § 45
 1
 
 Inkrafttreten
 
 Diese Vollzugsverordnung tritt am 1. November 2020 in Kraft.
+
+25)
+26)
+
+NG 721.11
+A 2009, 1109
 
 14
 
@@ -981,6 +977,146 @@ aufgehoben
 
 2022-023
 
+16.05.2023
+
+01.09.2023
+
+§ 2 Abs. 3
+
+geändert
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ 3 Abs. 4
+
+geändert
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§5
+
+Titel geändert
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ 5 Abs. 1
+
+geändert
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ 7 Abs. 1
+
+geändert
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ 7 Abs. 2
+
+geändert
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ 19
+
+Titel geändert
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ 19 Abs. 1
+
+geändert
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ 23
+
+Titel geändert
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ 23 Abs. 1
+
+geändert
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ 24
+
+Titel geändert
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ 24 Abs. 1
+
+geändert
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ 37
+
+Titel geändert
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ 37 Abs. 1
+
+geändert
+
+2023-018
+
 15
 
 631.11
@@ -1015,6 +1151,26 @@ geändert
 
 2022-023
 
+§ 2 Abs. 3
+
+16.05.2023
+
+01.09.2023
+
+geändert
+
+2023-018
+
+§ 3 Abs. 4
+
+16.05.2023
+
+01.09.2023
+
+geändert
+
+2023-018
+
 §4
 
 21.06.2022
@@ -1045,6 +1201,16 @@ Titel geändert
 
 2022-023
 
+§5
+
+16.05.2023
+
+01.09.2023
+
+Titel geändert
+
+2023-018
+
 § 5 Abs. 1
 
 21.06.2022
@@ -1054,6 +1220,16 @@ Titel geändert
 geändert
 
 2022-023
+
+§ 5 Abs. 1
+
+16.05.2023
+
+01.09.2023
+
+geändert
+
+2023-018
 
 § 7 Abs. 1
 
@@ -1065,6 +1241,16 @@ geändert
 
 2022-023
 
+§ 7 Abs. 1
+
+16.05.2023
+
+01.09.2023
+
+geändert
+
+2023-018
+
 § 7 Abs. 2
 
 21.06.2022
@@ -1074,6 +1260,16 @@ geändert
 geändert
 
 2022-023
+
+§ 7 Abs. 2
+
+16.05.2023
+
+01.09.2023
+
+geändert
+
+2023-018
 
 § 17 Abs. 2, 5.
 
@@ -1104,6 +1300,86 @@ eingefügt
 aufgehoben
 
 2022-023
+
+§ 19
+
+16.05.2023
+
+01.09.2023
+
+Titel geändert
+
+2023-018
+
+§ 19 Abs. 1
+
+16.05.2023
+
+01.09.2023
+
+geändert
+
+2023-018
+
+§ 23
+
+16.05.2023
+
+01.09.2023
+
+Titel geändert
+
+2023-018
+
+§ 23 Abs. 1
+
+16.05.2023
+
+01.09.2023
+
+geändert
+
+2023-018
+
+§ 24
+
+16.05.2023
+
+01.09.2023
+
+Titel geändert
+
+2023-018
+
+§ 24 Abs. 1
+
+16.05.2023
+
+01.09.2023
+
+geändert
+
+2023-018
+
+§ 37
+
+16.05.2023
+
+01.09.2023
+
+Titel geändert
+
+2023-018
+
+§ 37 Abs. 1
+
+16.05.2023
+
+01.09.2023
+
+geändert
+
+2023-018
 
 16
 
