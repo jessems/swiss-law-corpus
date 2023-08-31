@@ -4,8 +4,8 @@ sr: "366.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/466"
 title: "Verordnung vom 21. Juni 2013 über das Nationale Zentralbüro Interpol Bern (Interpol-Verordnung)"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/466/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2013-466-20190101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/466/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2013-466-20230901-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über das Nationale Zentralbüro Interpol Bern
 
 (Interpol-Verordnung)
 
-vom 21. Juni 2013 (Stand am 1. Januar 2019)
+vom 21. Juni 2013 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -73,7 +73,7 @@ Folgende Behörden können im Abrufverfahren auf die Daten im polizeilichen Info
 - c. kantonale Polizeibehörden zur Erfüllung ihrer Aufgaben nach der Strafprozessordnung sowie kantonalen Polizeigesetzen;
 - d. die Zoll- und Grenzbehörden des Bundes zur Erfüllung ihrer Aufgaben nach dem Zollgesetz vom 18. März 2005[^10] und der Kantone im Rahmen ihrer gesetzlichen Aufgaben;
 - e. die Fremdenpolizeien der Kantone, soweit sie gemäss kantonalem Recht mit gerichts- und sicherheitspolizeilichen Aufgaben betraut sind;
-- f. der oder die Datenschutz- und Informationsschutzverantwortliche von fedpol zur Erfüllung der Kontrollaufgaben;
+- f.[^11] der Datenschutzberater oder die Datenschutzberaterin von fedpol zur Erfüllung der Kontrollaufgaben;
 - g. die mit Wartungsaufgaben betrauten Stellen zur Erfüllung ihrer Aufgaben.
 
 <sup>2</sup> Fedpol erlässt ein Bearbeitungsreglement.
@@ -88,11 +88,11 @@ Folgende Behörden können im Abrufverfahren auf die Daten im polizeilichen Info
 
 <sup>1</sup> Benötigt eine kantonale Strafverfolgungsbehörde zur Verhütung oder Verfolgung von Straftaten oder für die Vollstreckung von Strafen oder Massnahmen Informationen von einer ausländischen Strafverfolgungsbehörde, so kann sie das NZB ersuchen, ihre Anfrage an Nationale Zentralbüros anderer Länder und an das Generalsekretariat von Interpol zu übermitteln.
 
-<sup>2</sup> Die Befugnis der kantonalen Polizeibehörden, in Fällen nach Artikel 35 Absatz 2 der Rechtshilfeverordnung vom 24. Februar 1982[^11] mit ausländischen Polizeibehörden direkt zu verkehren, bleibt vorbehalten.
+<sup>2</sup> Die Befugnis der kantonalen Polizeibehörden, in Fällen nach Artikel 35 Absatz 2 der Rechtshilfeverordnung vom 24. Februar 1982[^12] mit ausländischen Polizeibehörden direkt zu verkehren, bleibt vorbehalten.
 
 ###### Art. 7 Zusammenarbeit mit Bundesbehörden
 
-In Strafverfahren nach der Strafprozessordnung[^12] sowie zur Verhütung von Straftaten, die der Bundesgerichtsbarkeit unterstehen, kann die Bundesanwaltschaft über das NZB Informationen von anderen Ländern einholen.
+In Strafverfahren nach der Strafprozessordnung[^13] sowie zur Verhütung von Straftaten, die der Bundesgerichtsbarkeit unterstehen, kann die Bundesanwaltschaft über das NZB Informationen von anderen Ländern einholen.
 
 ###### Art. 8 Zusammenarbeit mit Privaten
 
@@ -103,17 +103,17 @@ Das NZB kann zur Verhinderung und Aufklärung von Straftaten juristische Persone
 - a. zur Abwendung einer drohenden Gefahr;
 - b. wenn die Mitteilung im Interesse der betroffenen Personen erfolgt und ihre Zustimmung vorliegt oder nach den Umständen vorausgesetzt werden kann.
 
-<sup>2</sup> Das NZB kann zur Verhinderung und Aufklärung von Fahrzeugdiebstählen, -entwendungen, -unterschlagungen von juristischen Personen Informationen einholen, wenn eine der unter Absatz 1 genannten Bedingungen erfüllt ist. Das Aufgeben einer Anzeige gilt in jedem Fall als Zustimmung.[^13]
+<sup>2</sup> Das NZB kann zur Verhinderung und Aufklärung von Fahrzeugdiebstählen, -entwendungen, -unterschlagungen von juristischen Personen Informationen einholen, wenn eine der unter Absatz 1 genannten Bedingungen erfüllt ist. Das Aufgeben einer Anzeige gilt in jedem Fall als Zustimmung.[^14]
 
 ###### Art. 9 Strafregister-Informationssystem VOSTRA
 
 Das NZB erteilt anderen Behörden im Rahmen der Vorschriften über das Strafregister Auskünfte aus dem Strafregister-Informationssystem VOSTRA.
 
-###### Art. 10 Informationssystem Verkehrszulassung (IVZ)[^14]
+###### Art. 10 Informationssystem Verkehrszulassung (IVZ)[^15]
 
 <sup>1</sup>
 
-Das NZB kann aus dem IVZ die folgenden Daten zum Vergleich mit Fahndungsmeldungen abfragen:[^15]
+Das NZB kann aus dem IVZ die folgenden Daten zum Vergleich mit Fahndungsmeldungen abfragen:[^16]
 
 - a. Marke, Fahrgestellnummer und zugehöriges Kennzeichen;
 - b. Nachvermerke (Diebstahlsanzeige);
@@ -125,7 +125,7 @@ Das NZB kann aus dem IVZ die folgenden Daten zum Vergleich mit Fahndungsmeldunge
 
 ###### Art. 11 Bedingungen des Informationsaustauschs
 
-<sup>1</sup> Der Informationsaustausch beschränkt sich auf polizeiliche Informationen nach Artikel 1 Absatz 2 des Interpol-Reglements[^16].
+<sup>1</sup> Der Informationsaustausch beschränkt sich auf polizeiliche Informationen nach Artikel 1 Absatz 2 des Interpol-Reglements[^17].
 
 <sup>2</sup> Die Empfängerinnen und Empfänger dürfen die Daten nur zu dem Zweck bearbeiten, für den sie ihnen weitergegeben worden sind. Bei jeder Übermittlung von Daten ist auf diese Bearbeitungsbeschränkung hinzuweisen, ebenso darauf, dass sich das NZB vorbehält, Auskunft über die Bearbeitung zu verlangen.
 
@@ -136,9 +136,9 @@ Zusätzlich unterrichtet das NZB das Generalsekretariat von Interpol und die Nat
 - a. darüber, dass die Weitergabe der Daten an andere Stellen als ausländische Behörden mit Strafverfolgungs- und Polizeiaufgaben nur mit der ausdrücklichen Zustimmung des NZB im Einzelfall zulässig ist;
 - b. über alle anderen Bearbeitungsbeschränkungen, die dem NZB nach Massgabe der Gesetzgebung von Bund und Kantonen auferlegt sind.
 
-<sup>4</sup> Die Zustimmung nach Absatz 3 Buchstabe a erfolgt nach Massgabe des schweizerischen Rechts. Zuständig ist der Chef oder die Chefin des NZB. Der oder die Datenschutz- und Informationsschutzverantwortliche von fedpol ist vorgängig anzuhören.
+<sup>4</sup> Die Zustimmung nach Absatz 3 Buchstabe a erfolgt nach Massgabe des schweizerischen Rechts. Zuständig ist der Chef oder die Chefin des NZB. Der Datenschutzberater oder die Datenschutzberaterin von fedpol ist vorgängig anzuhören.[^18]
 
-<sup>5</sup> Beabsichtigt das NZB, Daten von sich in der Schweiz befindenden Asylsuchenden, anerkannten Flüchtlingen und Schutzbedürftigen an deren Heimat- oder Herkunftsstaat bekannt zu geben, so gelten die Voraussetzungen nach Artikel 2 der Asylverordnung 3 vom 11. August 1999[^17].
+<sup>5</sup> Beabsichtigt das NZB, Daten von sich in der Schweiz befindenden Asylsuchenden, anerkannten Flüchtlingen und Schutzbedürftigen an deren Heimat- oder Herkunftsstaat bekannt zu geben, so gelten die Voraussetzungen nach Artikel 2 der Asylverordnung 3 vom 11. August 1999[^19].
 
 ###### Art. 12 Anfragen des Generalsekretariats von Interpol
 
@@ -146,11 +146,11 @@ Zusätzlich unterrichtet das NZB das Generalsekretariat von Interpol und die Nat
 
 Das NZB ist verpflichtet, Anfragen des Generalsekretariats von Interpol nach Massgabe des schweizerischen Rechts zu beantworten. Dies gilt insbesondere für Anfragen betreffend:
 
-- a. die Weitergabe von Daten der Schweiz, die beim Generalsekretariat gespeichert sind, an externe Stellen nach Artikel 27 des Interpol-Reglements[^18];
+- a. die Weitergabe von Daten der Schweiz, die beim Generalsekretariat gespeichert sind, an externe Stellen nach Artikel 27 des Interpol-Reglements[^20];
 - b. den Zugriff neuer Stellen auf Daten der Schweiz, die beim Generalsekretariat gespeichert sind;
 - c. das Abrufen und Speichern von Daten der Schweiz, die beim Generalsekretariat gespeichert sind, durch neue Stellen.
 
-<sup>2</sup> Der Entscheid über Anfragen nach Absatz 1 Buchstaben b und c bedarf der Zustimmung des Chefs oder der Chefin des NZB. Der oder die Datenschutz- und Informationsschutzverantwortliche von fedpol ist vorgängig anzuhören.
+<sup>2</sup> Der Entscheid über Anfragen nach Absatz 1 Buchstaben b und c bedarf der Zustimmung des Chefs oder der Chefin des NZB. Der Datenschutzberater oder die Datenschutzberaterin von fedpol ist vorgängig anzuhören.[^21]
 
 <sup>3</sup> Der Zugriff auf Daten der Schweiz, die beim Generalsekretariat gespeichert sind, oder das Abrufen solcher Daten ist für eine Stelle nur zulässig, wenn auch die Weitergabe der Daten an sie zulässig wäre.
 
@@ -162,19 +162,19 @@ Das NZB stellt die Richtigkeit und Aktualität der von ihm weitergegebenen poliz
 
 <sup>1</sup> Die Daten im polizeilichen Informationssystem von Interpol sind zu löschen, sobald sie nicht mehr benötigt werden.
 
-<sup>2</sup> Strafrechtlich relevante Daten nach den Artikeln 95–99 der Strafprozessordnung[^19] sind längstens bis zum Ablauf der Verfolgungs- und Vollstreckungsverjährung aufzubewahren.
+<sup>2</sup> Strafrechtlich relevante Daten nach den Artikeln 95–99 der Strafprozessordnung[^22] sind längstens bis zum Ablauf der Verfolgungs- und Vollstreckungsverjährung aufzubewahren.
 
 <sup>3</sup> Für die Löschung der Daten ist der Kontrolldienst von fedpol zuständig.
 
 ###### Art. 15 Archivierung der Daten des NZB
 
-Sämtliche vom NZB nicht mehr benötigten Daten werden gemäss Archivierungsgesetz vom 26. Juni 1998[^20] dem Bundesarchiv zur Übernahme angeboten.
+Sämtliche vom NZB nicht mehr benötigten Daten werden gemäss Archivierungsgesetz vom 26. Juni 1998[^23] dem Bundesarchiv zur Übernahme angeboten.
 
 # 3. Abschnitt: Auskunfts-, Berichtigungs- und Löschungsrecht
 
 ###### Art. 16
 
-<sup>1</sup> Will eine Person Auskunft über die sie betreffenden Informationen, diese berichtigen oder löschen lassen, so muss sie sich über ihre Identität ausweisen (Kopie des Passes oder der Identitätskarte) und ein schriftliches Gesuch bei dem oder der Datenschutz- und Informationsschutzverantwortlichen von fedpol einreichen.
+<sup>1</sup> Will eine Person Auskunft über die sie betreffenden Informationen, so muss sie in der Form nach Artikel 16 der Datenschutzverordnung vom 31. August 2022[^24] ein Gesuch beim Datenschutzberater oder bei der Datenschutzberaterin von fedpol einreichen.[^25]
 
 <sup>2</sup> Die Auskunftserteilung richtet sich nach dem Recht des Gemeinwesens (anderer Staat, Bund, Kanton), dessen Behörde die Strafuntersuchung führt oder geführt hat. Fedpol leitet das Gesuch zum Entscheid an die zuständige Behörde weiter.
 
@@ -182,15 +182,17 @@ Sämtliche vom NZB nicht mehr benötigten Daten werden gemäss Archivierungsgese
 
 <sup>4</sup> Die Auskunft kann verweigert werden, soweit die Interessen der Strafverfolgung, Strafvollstreckung oder polizeilichen Verbrechensverhütung es erfordern.
 
-<sup>5</sup> Die Auskunftserteilung über Fahndungsdaten richtet sich nach der RIPOL-Verordnung vom 15. Oktober 2008[^21].
+<sup>5</sup> Die Auskunftserteilung über Fahndungsdaten richtet sich nach der RIPOL-Verordnung vom 15. Oktober 2008[^26].
 
-<sup>6</sup> Die Auskunftserteilung über Daten von Behörden anderer Staaten richtet sich nach Artikel 18 des Interpol-Reglements[^22].
+<sup>6</sup> Die Auskunftserteilung über Daten von Behörden anderer Staaten richtet sich nach Artikel 18 des Interpol-Reglements[^27].
+
+<sup>7</sup> Die Geltendmachung weiterer Ansprüche durch die betroffene Person richtet sich nach Artikel 41 des Datenschutzgesetzes vom 25. September 2020[^28].[^29]
 
 # 4. Abschnitt: Aufsicht und Datensicherung
 
 ###### Art. 17
 
-<sup>1</sup> Der oder die Datenschutz- und Informationsschutzverantwortliche von fedpol beaufsichtigt die Bearbeitung von Personendaten im NZB.
+<sup>1</sup> Der Datenschutzberater oder die Datenschutzberaterin von fedpol beaufsichtigt die Bearbeitung von Personendaten im NZB.[^30]
 
 <sup>2</sup> Fedpol regelt die Zugriffs- und Zugangsberechtigung in einem Bearbeitungsreglement und sichert die Arbeitsräume gegen den Zutritt unbefugter Personen.
 
@@ -198,7 +200,7 @@ Sämtliche vom NZB nicht mehr benötigten Daten werden gemäss Archivierungsgese
 
 ###### Art. 18 Aufhebung bisherigen Rechts
 
-Die Interpol-Verordnung vom 1. Dezember 1986<sup>[^23]</sup> wird aufgehoben.
+Die Interpol-Verordnung vom 1. Dezember 1986<sup>[^31]</sup> wird aufgehoben.
 
 ###### Art. 19 Inkrafttreten
 
@@ -214,16 +216,24 @@ Diese Verordnung tritt am 1. August 2013 in Kraft.
 [^8]: SR 351.1
 [^9]: SR 172.213.1
 [^10]: SR 631.0
-[^11]: SR 351.11
-[^12]: SR 312.0
-[^13]: Eingefügt durch Anhang 2 Ziff. II der RIPOL-Verordnung vom 26. Okt. 2016, in Kraft seit 1. Dez. 2016 (AS 2016 3931).
-[^14]: Fassung gemäss Anhang 4 Ziff. II 4 der V vom 30. Nov. 2018 über das Informationssystem Verkehrszulassung, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
+[^11]: Fassung gemäss Anhang 2 Ziff. II 48 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^12]: SR 351.11
+[^13]: SR 312.0
+[^14]: Eingefügt durch Anhang 2 Ziff. II der RIPOL-Verordnung vom 26. Okt. 2016, in Kraft seit 1. Dez. 2016 (AS 2016 3931).
 [^15]: Fassung gemäss Anhang 4 Ziff. II 4 der V vom 30. Nov. 2018 über das Informationssystem Verkehrszulassung, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
-[^16]: Siehe Fussnote zu Art. 2 Abs. 3.
-[^17]: SR 142.314
-[^18]: Siehe Fussnote zu Art. 2 Abs. 3.
-[^19]: SR 312.0
-[^20]: SR 152.1
-[^21]: SR 361.0
-[^22]: Siehe Fussnote zu Art. 2 Abs. 3.
-[^23]: [AS 1986 2318, 1987 279, 1992 1618 Anhang Ziff. 5, 1993 1962 Art. 36 Ziff. 7, 1996 3097, 1998 1561, 2001 3316, 2005 1351, 2008 4943 I 11, 2012 6731 Anhang Ziff. 6]
+[^16]: Fassung gemäss Anhang 4 Ziff. II 4 der V vom 30. Nov. 2018 über das Informationssystem Verkehrszulassung, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
+[^17]: Siehe Fussnote zu Art. 2 Abs. 3.
+[^18]: Fassung des dritten Satzes gemäss Anhang 2 Ziff. II 48 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^19]: SR 142.314
+[^20]: Siehe Fussnote zu Art. 2 Abs. 3.
+[^21]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 48 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^22]: SR 312.0
+[^23]: SR 152.1
+[^24]: SR 235.11
+[^25]: Fassung gemäss Anhang 2 Ziff. II 48 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^26]: SR 361.0
+[^27]: Siehe Fussnote zu Art. 2 Abs. 3.
+[^28]: SR 235.1
+[^29]: Eingefügt durch Anhang 2 Ziff. II 48 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^30]: Fassung gemäss Anhang 2 Ziff. II 48 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^31]: [AS 1986 2318; 1987 279; 1992 1618 Anhang Ziff. 5; 1993 1962 Art. 36 Ziff. 7; 1996 3097; 1998 1561; 2001 3316; 2005 1351; 2008 4943 I 11; 2012 6731 Anhang Ziff. 6]
