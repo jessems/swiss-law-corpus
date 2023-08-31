@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/615"
 title: "Loi fédérale du 12 juin 2009 régissant la taxe sur la valeur ajoutée (Loi sur la TVA, LTVA)"
 short: "LTVA"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-615-20230101-fr-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2009-615-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>régissant la taxe sur la valeur ajoutée<sup>[^1]</sup>
 
 (Loi sur la TVA, LTVA)
 
-du 12 juin 2009 (Etat le 1<sup>er</sup> janvier 2023)
+du 12 juin 2009 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -461,7 +461,7 @@ N’entrent pas dans la base de calcul de l’impôt:
 
 <sup>4</sup> Le Conseil fédéral définit la notion de pièce de collection.
 
-<sup>5</sup> Si plusieurs pièces de collection sont acquises à un prix global, l’impôt peut être calculé sur la différence entre le prix de vente global et le prix d’achat global. Le Conseil fédéral fixe les conditions.
+<sup>5</sup> Si plusieurs pièces de collection sont acquises à un prix global, l’impôt peut être calculé sur la différence entre le prix de vente global et le prix d’achat global. Le Conseil fédéral fixe les conditions.**<br>**
 
 ###### Art. 25 Taux de l’impôt
 
@@ -1141,13 +1141,24 @@ L’obligation de garder le secret ne s’applique pas:
 
 ###### Art. 76[^126] Traitement des données
 
-<sup>1</sup> L’AFC est habilitée à traiter les données sensibles et les profils de la personnalité nécessaires à l’accomplissement de ses tâches légales, y compris les données relatives à des poursuites et à des sanctions administratives ou pénales.
+<sup>1</sup> L’AFC est habilitée à traiter les données sensibles nécessaires à l’accomplissement de ses tâches légales, y compris les données relatives à des poursuites et à des sanctions administratives ou pénales.[^127]
 
-<sup>2</sup> …[^127]
+<sup>2</sup> …[^128]
 
-###### Art. 76a[^128] Système d’information
+<sup>3</sup>
 
-<sup>1</sup> L’AFC exploite un système d’information pour le traitement de données personnelles et de données sensibles relatives aux poursuites et aux sanctions administratives et pénales ainsi que de profils de la personnalité.
+Elle est également habilitée à faire du profilage, y compris du profilage à risque élevé, au sens de la loi fédérale du 25 septembre 2020 sur la protection des données[^129] pour l’accomplissement de ses tâches:
+
+- a. de vérification et de contrôle;
+- b. de détermination de l’assujettissement;
+- c. de perception de l’impôt;
+- d. de prévention et de poursuite des infractions;
+- e. d’analyse et d’établissement de profils de risques;
+- f. d’établissement de statistiques.[^130]
+
+###### Art. 76a[^131] Système d’information
+
+<sup>1</sup> L’AFC exploite un système d’information pour le traitement de données personnelles et de données sensibles relatives aux poursuites et aux sanctions administratives et pénales.[^132]
 
 <sup>2</sup>
 
@@ -1175,25 +1186,27 @@ Le système d’information peut contenir les données personnelles suivantes, d
 - d. des indications concernant la situation fiscale;
 - e. des indications concernant l’état des dettes et les cessions de créances;
 - f. des indications concernant les procédures de poursuite, de faillite et de séquestre;
-- g. des profils de personnalité au sens de l’art. 3, let. d, de la loi fédérale du 19 juin 1992 sur la protection des données[^129];
+- g.[^133] ...
 - h. des indications concernant le respect d’obligations fiscales;
 - i. des indications quant à un soupçon d’infraction;
 - j. des indications concernant des actes punissables, des objets confisqués et des moyens de preuve;
 - k. des indications concernant une procédure administrative ou pénale, ou une procédure d’assistance administrative ou d’entraide judiciaire.
 
-###### Art. 76b[^130] Communication de données
+<sup>4</sup> Le Préposé fédéral à la protection des données et à la transparence a accès au système d’information de l’AFC pour l’exercice de ses tâches de surveillance.[^134]
 
-<sup>1</sup> Le Contrôle fédéral des finances a accès au système d’information de l’AFC pour l’accomplissement des tâches légales qui lui incombent en vertu de l’art. 10 de la loi du 28 juin 1967 sur le Contrôle des finances[^131].
+###### Art. 76b[^135] Communication de données
 
-<sup>2</sup> L’AFC peut communiquer les données visées à l’art. 76*a*, al. 3, aux collaborateurs de l’OFDF chargés de la perception et de l’encaissement de la TVA ou de l’exécution des procédures administratives ou pénales, ou leur donner accès à ces données en ligne, dans la mesure où l’accomplissement des tâches de ces personnes l’exige.
+<sup>1</sup> Le Contrôle fédéral des finances a accès au système d’information de l’AFC pour l’accomplissement des tâches légales qui lui incombent en vertu de l’art. 10 de la loi du 28 juin 1967 sur le Contrôle des finances[^136].
 
-###### Art. 76c[^132] Conservation des données et des documents
+<sup>2</sup> L’AFC peut communiquer les données personnelles issues d’un profilage, y compris d’un profilage à risque élevé, au sens de l’art. 76, al. 3, ainsi que les données visées à l’art. 76*a*, al. 3, aux collaborateurs de l’OFDF chargés de la perception et de l’encaissement de la TVA ou de l’exécution des procédures administratives ou pénales, ou leur donner accès à ces données en ligne, dans la mesure où l’accomplissement des tâches de ces collaborateurs l’exige.[^137]
+
+###### Art. 76c[^138] Conservation des données et des documents
 
 <sup>1</sup> Les données et documents utilisés et traités en application de la présente loi doivent faire l’objet d’une conservation soigneuse et systématique et être protégés des dommages.
 
 <sup>2</sup> Les documents conservés en vertu du présent article sont assimilés à des originaux.
 
-###### Art. 76d[^133] Dispositions d’exécution
+###### Art. 76d[^139] Dispositions d’exécution
 
 Le Conseil fédéral édicte des dispositions d’exécution portant sur:
 
@@ -1204,7 +1217,7 @@ Le Conseil fédéral édicte des dispositions d’exécution portant sur:
 - e. la durée de conservation des données;
 - f. l’archivage et la destruction des données.
 
-### Section 3 Garantie de l’acquittement correct de l’impôt[^134]
+### Section 3 Garantie de l’acquittement correct de l’impôt[^140]
 
 ###### Art. 77 Vérifications
 
@@ -1228,11 +1241,11 @@ Les constatations concernant des tiers qui sont faites lors d’un contrôle eff
 
 - a. la Banque nationale suisse;
 - b. une centrale de lettres de gage;
-- c. une banque ou une caisse d’épargne au sens de la loi du 8 novembre 1934 sur les banques[^135];
-- d. un établissement financier au sens de la loi fédérale du 15 juin 2018 sur les établissements financiers[^136];
-- e. une infrastructure des marchés financiers au sens de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers[^137].[^138]
+- c. une banque ou une caisse d’épargne au sens de la loi du 8 novembre 1934 sur les banques[^141];
+- d. un établissement financier au sens de la loi fédérale du 15 juin 2018 sur les établissements financiers[^142];
+- e. une infrastructure des marchés financiers au sens de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers[^143].[^144]
 
-<sup>7</sup> Les secrets professionnels prévus par la loi sur les banques, la loi fédérale sur les établissements financiers et la loi sur l’infrastructure des marchés financiers doivent être respectés.[^139]
+<sup>7</sup> Les secrets professionnels prévus par la loi sur les banques, la loi fédérale sur les établissements financiers et la loi sur l’infrastructure des marchés financiers doivent être respectés.[^145]
 
 ###### Art. 79 Taxation par voie d’estimation
 
@@ -1248,7 +1261,7 @@ Si l’établissement exact de faits essentiels pour le calcul de l’impôt ent
 
 ###### Art. 81 Principes
 
-<sup>1</sup> La PA[^140] est applicable, à l’exclusion de l’art. 2, al. 1.[^141]
+<sup>1</sup> La PA[^146] est applicable, à l’exclusion de l’art. 2, al. 1.[^147]
 
 <sup>2</sup> Les autorités établissent d’office les faits pertinents.
 
@@ -1287,9 +1300,9 @@ L’AFC rend, d’office ou sur demande de l’assujetti, toutes les décisions 
 
 <sup>2</sup> Quelle que soit l’issue de la procédure, les frais de procédure peuvent être mis à la charge de la personne ou de l’autorité qui les a occasionnés par sa faute.
 
-###### Art. 85[^142] Révision, interprétation et rectification
+###### Art. 85[^148] Révision, interprétation et rectification
 
-La révision, l’interprétation et la rectification des notifications d’estimation, des décisions et des décisions sur réclamation rendues par l’AFC sont régies par les art. 66 à 69 PA[^143].
+La révision, l’interprétation et la rectification des notifications d’estimation, des décisions et des décisions sur réclamation rendues par l’AFC sont régies par les art. 66 à 69 PA[^149].
 
 ## Chapitre 6 Perception
 
@@ -1305,9 +1318,9 @@ La révision, l’interprétation et la rectification des notifications d’esti
 
 <sup>5</sup> Si l’AFC a déterminé le montant provisoirement dû sur la base de son pouvoir d’appréciation en vertu de l’al. 2, la décision sur réclamation peut faire l’objet d’un recours auprès du Tribunal administratif fédéral. Ce recours n’a pas d’effet suspensif, sauf si le tribunal l’ordonne à la suite d’une requête justifiée. Le Tribunal administratif fédéral statue en dernier ressort.
 
-<sup>6</sup> L’art. 85*a* de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^144] n’est pas applicable.
+<sup>6</sup> L’art. 85*a* de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^150] n’est pas applicable.
 
-<sup>7</sup> Le recouvrement d’un montant d’impôt selon l’al. 2 n’affecte pas la fixation de la créance fiscale définitive, régie par les art. 72, 78 et 82. Si la créance fiscale n’est pas fixée en raison de l’inaction de l’assujetti, notamment parce que ce dernier ne corrige pas les erreurs conformément à l’art. 72 et ne requiert pas le prononcé d’une décision au sens de l’art. 82, les montants d’impôt déterminés par l’AFC selon l’al. 2 sont également considérés comme une créance fiscale dès l’échéance de la prescription du droit de taxation.[^145]
+<sup>7</sup> Le recouvrement d’un montant d’impôt selon l’al. 2 n’affecte pas la fixation de la créance fiscale définitive, régie par les art. 72, 78 et 82. Si la créance fiscale n’est pas fixée en raison de l’inaction de l’assujetti, notamment parce que ce dernier ne corrige pas les erreurs conformément à l’art. 72 et ne requiert pas le prononcé d’une décision au sens de l’art. 82, les montants d’impôt déterminés par l’AFC selon l’al. 2 sont également considérés comme une créance fiscale dès l’échéance de la prescription du droit de taxation.[^151]
 
 <sup>8</sup> L’assujetti peut fournir des sûretés au sens de l’art. 93, al. 7, en lieu et place du paiement de l’impôt.
 
@@ -1331,7 +1344,7 @@ Sont réservées:
 - b. l’affectation de l’excédent à la constitution des sûretés visées à l’art. 94, al. 1;
 - c. l’affectation de l’excédent à la compensation de créances entre des services fédéraux.
 
-<sup>3</sup> L’assujetti peut demander la restitution d’un montant d’impôt non dû tant que la créance fiscale n’est pas entrée en force.[^146]
+<sup>3</sup> L’assujetti peut demander la restitution d’un montant d’impôt non dû tant que la créance fiscale n’est pas entrée en force.[^152]
 
 <sup>4</sup> Si le remboursement de l’excédent selon l’al. 1 ou la restitution selon l’al. 3 a lieu plus de 60 jours après la réception par l’AFC du décompte ou de la demande de restitution, un intérêt rémunératoire est versé à partir du 61<sup>e</sup> jour et jusqu’au versement.
 
@@ -1339,13 +1352,13 @@ Sont réservées:
 
 <sup>1</sup> Si l’impôt, les intérêts, les frais ou les amendes ne sont pas versés, l’AFC engage une poursuite et prend les mesures nécessaires prévues par le droit civil et le droit de l’exécution forcée.
 
-<sup>2</sup> Si une créance fiscale qui n’est pas encore entrée en force est contestée, l’AFC rend une décision. La collocation définitive n’a lieu que lorsque cette décision est entrée en force.[^147]
+<sup>2</sup> Si une créance fiscale qui n’est pas encore entrée en force est contestée, l’AFC rend une décision. La collocation définitive n’a lieu que lorsque cette décision est entrée en force.[^153]
 
 <sup>3</sup> En faisant opposition, l’assujetti ouvre la procédure de mainlevée. La mainlevée de l’opposition relève de l’AFC.
 
-<sup>4</sup> ...[^148]
+<sup>4</sup> ...[^154]
 
-<sup>5</sup> L’AFC doit produire la créance fiscale dans les inventaires officiels ou suite à un appel aux créanciers.[^149]
+<sup>5</sup> L’AFC doit produire la créance fiscale dans les inventaires officiels ou suite à un appel aux créanciers.[^155]
 
 <sup>6</sup> Les montants d’impôt échéant dans le cadre d’une procédure d’exécution forcée constituent des frais de réalisation.
 
@@ -1373,7 +1386,7 @@ Sont réservées:
 
 <sup>5</sup> Le droit d’exiger le paiement de l’impôt se prescrit dans tous les cas par dix ans à compter de la fin de l’année pendant laquelle il est entré en force.
 
-<sup>6</sup> Lorsqu’une créance fiscale fait l’objet d’un acte de défaut de biens, la prescription du droit d’exiger le paiement de l’impôt est régie par la LP[^150].
+<sup>6</sup> Lorsqu’une créance fiscale fait l’objet d’un acte de défaut de biens, la prescription du droit d’exiger le paiement de l’impôt est régie par la LP[^156].
 
 ###### Art. 92 Remise de l’impôt
 
@@ -1393,7 +1406,7 @@ L’AFC peut accorder dans les cas suivants à l’assujetti la remise totale ou
 
 <sup>5</sup> La procédure de remise de l’impôt est gratuite. Toutefois, tout ou partie des frais peuvent être mis à la charge du demandeur s’il a déposé une demande manifestement infondée.
 
-<sup>6</sup> ...[^151]
+<sup>6</sup> ...[^157]
 
 ## Chapitre 7 Garantie de l’impôt
 
@@ -1411,7 +1424,7 @@ L’AFC peut demander dans les cas suivants des sûretés pour l’impôt, les i
 
 <sup>2</sup> Si l’assujetti renonce à être libéré de l’assujettissement (art. 11) ou s’il opte pour l’imposition de prestations exclues du champ de l’impôt (art. 22), l’AFC peut exiger qu’il fournisse des sûretés conformément à l’al. 7.
 
-<sup>3</sup> La demande de sûretés doit indiquer le motif juridique de la garantie, le montant demandé et l’institution auprès de laquelle la garantie doit être déposée; elle est considérée comme une ordonnance de séquestre au sens de l’art. 274 LP[^152]. Aucune réclamation ne peut être déposée contre la demande de sûreté.
+<sup>3</sup> La demande de sûretés doit indiquer le motif juridique de la garantie, le montant demandé et l’institution auprès de laquelle la garantie doit être déposée; elle est considérée comme une ordonnance de séquestre au sens de l’art. 274 LP[^158]. Aucune réclamation ne peut être déposée contre la demande de sûreté.
 
 <sup>4</sup> La demande de sûreté peut faire l’objet d’un recours devant le Tribunal administratif fédéral.
 
@@ -1460,7 +1473,7 @@ Est puni d’une amende de 400 000 francs au plus quiconque, intentionnellement 
 Est puni d’une amende de 800 000 francs au plus quiconque réduit la créance fiscale au détriment de l’État:
 
 - a. en ne déclarant pas des marchandises, en les déclarant de manière inexacte ou en les dissimulant, intentionnellement ou par négligence, lors de leur importation;
-- b.[^153] en ne donnant aucune indication ou en donnant des indications fausses ou incomplètes, intentionnellement, suite à une demande d’informations faite dans le cadre d’un contrôle effectué par l’autorité ou d’une procédure administrative visant à établir la créance fiscale ou la remise de l’impôt.
+- b.[^159] en ne donnant aucune indication ou en donnant des indications fausses ou incomplètes, intentionnellement, suite à une demande d’informations faite dans le cadre d’un contrôle effectué par l’autorité ou d’une procédure administrative visant à établir la créance fiscale ou la remise de l’impôt.
 
 <sup>5</sup> La tentative est punissable.
 
@@ -1468,7 +1481,7 @@ Est puni d’une amende de 800 000 francs au plus quiconque réduit la créance 
 
 ###### Art. 97 Fixation de la peine et soustraction d’impôt qualifiée
 
-<sup>1</sup> L’amende est fixée conformément à l’art. 106, al. 3, du code pénal (CP)[^154]; l’art. 34 CP peut être pris en considération par analogie. Si l’avantage obtenu est supérieur au montant maximal de la peine encourue, l’amende peut atteindre le double de l’avantage fiscal en cas d’infraction intentionnelle.
+<sup>1</sup> L’amende est fixée conformément à l’art. 106, al. 3, du code pénal (CP)[^160]; l’art. 34 CP peut être pris en considération par analogie. Si l’avantage obtenu est supérieur au montant maximal de la peine encourue, l’amende peut atteindre le double de l’avantage fiscal en cas d’infraction intentionnelle.
 
 <sup>2</sup>
 
@@ -1497,11 +1510,11 @@ Quiconque acquiert, reçoit en don ou en gage ou détient d’une autre manière
 
 ###### Art. 100 Infractions commises dans une entreprise
 
-Si l’amende prévisible ne dépasse pas 100 000 francs et qu’il apparaît que l’enquête portant sur des personnes punissables en vertu de l’art. 6 DPA[^155] implique des mesures d’instruction hors de proportion avec la peine encourue, l’autorité peut renoncer à poursuivre ces personnes et condamner l’entreprise (art. 7 DPA) au paiement de l’amende.
+Si l’amende prévisible ne dépasse pas 100 000 francs et qu’il apparaît que l’enquête portant sur des personnes punissables en vertu de l’art. 6 DPA[^161] implique des mesures d’instruction hors de proportion avec la peine encourue, l’autorité peut renoncer à poursuivre ces personnes et condamner l’entreprise (art. 7 DPA) au paiement de l’amende.
 
 ###### Art. 101 Concours d’infractions
 
-<sup>1</sup> Les art. 7, 9, 11, 12, al. 4, et 13 DPA[^156] ne sont pas applicables.
+<sup>1</sup> Les art. 7, 9, 11, 12, al. 4, et 13 DPA[^162] ne sont pas applicables.
 
 <sup>2</sup> Une condamnation en vertu de l’art. 98, let. a, de la présente loi n’exclut pas une condamnation en vertu des art. 96 et 97.
 
@@ -1522,19 +1535,19 @@ Lorsque l’assujetti dénonce une infraction à la présente loi avant que l’
 
 <sup>2</sup> Lorsqu’une personne non assujettie dénonce une infraction au sens de la présente loi qu’elle a commise ou à laquelle elle a participé, elle ne fait pas l’objet d’une poursuite pénale.
 
-<sup>3</sup> La dénonciation spontanée d’une personne morale doit être le fait de l’un de ses organes ou de ses représentants. La responsabilité solidaire (art. 12, al. 3, DPA[^157]) de cet organe ou de ce représentant est levée et il ne fait pas l’objet d’une poursuite pénale.
+<sup>3</sup> La dénonciation spontanée d’une personne morale doit être le fait de l’un de ses organes ou de ses représentants. La responsabilité solidaire (art. 12, al. 3, DPA[^163]) de cet organe ou de ce représentant est levée et il ne fait pas l’objet d’une poursuite pénale.
 
 <sup>4</sup> La correction du décompte selon l’art. 72, al. 2, est réputée dénonciation spontanée.
 
 ###### Art. 103 Poursuite pénale
 
-<sup>1</sup> La DPA[^158] est applicable à la poursuite pénale, à l’exception des art. 63, al. 1 et 2, 69, al. 2, 73, al. 1, dernière phrase et 77, al. 4.
+<sup>1</sup> La DPA[^164] est applicable à la poursuite pénale, à l’exception des art. 63, al. 1 et 2, 69, al. 2, 73, al. 1, dernière phrase et 77, al. 4.
 
 <sup>2</sup> La poursuite pénale des infractions incombe à l’AFC en matière d’impôt grevant les opérations réalisées sur le territoire suisse et d’impôt sur les acquisitions, et à l’OFDF en matière d’impôt sur les importations.
 
 <sup>3</sup> Dans les causes pénales qui portent sur des faits étroitement liés et ressortissent à la fois à l’AFC et à l’OFDF, l’AFC peut décider de joindre les procédures par-devant l’une des deux autorités en accord avec l’OFDF.
 
-<sup>4</sup> L’autorité peut renoncer à la poursuite pénale si la culpabilité de l’auteur et les conséquences de son acte sont peu importantes (art. 52 CP[^159]). Dans ce cas, elle prononce une ordonnance de non-ouverture ou de classement.
+<sup>4</sup> L’autorité peut renoncer à la poursuite pénale si la culpabilité de l’auteur et les conséquences de son acte sont peu importantes (art. 52 CP[^165]). Dans ce cas, elle prononce une ordonnance de non-ouverture ou de classement.
 
 <sup>5</sup> Si l’autorité compétente est chargée de poursuivre et de juger d’autres infractions sanctionnées par la DPA, l’al. 1 s’applique à toutes les infractions.
 
@@ -1555,13 +1568,13 @@ Lorsque l’assujetti dénonce une infraction à la présente loi avant que l’
 Le droit d’engager une poursuite pénale se prescrit:
 
 - a. pour la violation d’obligations de procédure: au moment où la créance fiscale relevant de cette violation entre en force;
-- b.[^160]
+- b.[^166]
   dans les domaines de l’impôt grevant les opérations réalisées sur le territoire suisse et de l’impôt sur les acquisitions:
   - 1. pour les contraventions visées à l’art. 96, al. 1 à 3: six mois après l’entrée en force de la créance fiscale concernée,
   - 2. pour la soustraction d’impôt visée à l’art. 96, al. 4: deux ans après l’entrée en force de la créance fiscale concernée,
-  - 3. pour les délits visés à l’art. 97, al. 2, et pour les délits visés aux art. 14 à 17 DPA[^161]: sept ans après la fin de la période fiscale concernée;
-- c.[^162] dans le domaine de l’impôt sur les importations: pour tous les délits et contraventions visés aux art. 96, 97, al. 2, et 99 et pour les délits visés aux art. 14 à 17 DPA: par sept ans;
-- [tab] d. et e.[^163]...
+  - 3. pour les délits visés à l’art. 97, al. 2, et pour les délits visés aux art. 14 à 17 DPA[^167]: sept ans après la fin de la période fiscale concernée;
+- c.[^168] dans le domaine de l’impôt sur les importations: pour tous les délits et contraventions visés aux art. 96, 97, al. 2, et 99 et pour les délits visés aux art. 14 à 17 DPA: par sept ans;
+- [tab] d. et e.[^169]...
 
 <sup>2</sup> La prescription ne court plus si une décision pénale ou un jugement de première instance a été rendu avant l’échéance du délai de prescription.
 
@@ -1576,7 +1589,7 @@ La prescription de l’assujettissement à une prestation ou à une restitution 
 
 ###### Art. 106 Recouvrement et prescription des frais et des amendes
 
-<sup>1</sup> Les amendes prononcées dans la procédure pénale fiscale et les frais résultant de cette procédure sont recouvrés selon la procédure définie aux art. 86 à 90. L’art. 36 CP[^164] est applicable.
+<sup>1</sup> Les amendes prononcées dans la procédure pénale fiscale et les frais résultant de cette procédure sont recouvrés selon la procédure définie aux art. 86 à 90. L’art. 36 CP[^170] est applicable.
 
 <sup>2</sup> L’art. 91 s’applique à la prescription du recouvrement.
 
@@ -1590,11 +1603,11 @@ La prescription de l’assujettissement à une prestation ou à une restitution 
 
 Le Conseil fédéral:
 
-- a. règle le dégrèvement de la TVA pour les bénéficiaires au sens de l’art. 2 de la loi du 22 juin 2007 sur l’État hôte[^165] qui ne sont pas assujettis;
+- a. règle le dégrèvement de la TVA pour les bénéficiaires au sens de l’art. 2 de la loi du 22 juin 2007 sur l’État hôte[^171] qui ne sont pas assujettis;
 - b. définit les conditions auxquelles l’impôt grevant les prestations fournies sur le territoire suisse et l’impôt sur les importations peuvent être remboursés à l’acquéreur qui a son domicile ou son siège dans un pays étranger, dans la mesure où ce pays accorde la réciprocité; les exigences applicables à la déduction de l’impôt préalable doivent être fondamentalement les mêmes que celles que doivent remplir les personnes assujetties sur le territoire suisse;
-- c.[^166] règle le traitement en matière de TVA des prestations fournies à des membres du personnel qui sont également des personnes étroitement liées; il tient compte à cet effet du traitement de ces prestations dans le cadre de l’impôt fédéral direct et peut prévoir des exceptions à l’art. 24, al. 2.
+- c.[^172] règle le traitement en matière de TVA des prestations fournies à des membres du personnel qui sont également des personnes étroitement liées; il tient compte à cet effet du traitement de ces prestations dans le cadre de l’impôt fédéral direct et peut prévoir des exceptions à l’art. 24, al. 2.
 
-<sup>2</sup> Le Conseil fédéral peut édicter des dispositions dérogeant à la présente loi en ce qui concerne l’imposition des opérations portant sur les monnaies d’or et l’or fin, y compris leur importation.[^167]
+<sup>2</sup> Le Conseil fédéral peut édicter des dispositions dérogeant à la présente loi en ce qui concerne l’imposition des opérations portant sur les monnaies d’or et l’or fin, y compris leur importation.[^173]
 
 <sup>3</sup> Le Conseil fédéral édicte les dispositions d’exécution.
 
@@ -1608,7 +1621,7 @@ Le DFF:
 
 ###### Art. 109 Organe consultatif
 
-<sup>1</sup> Le Conseil fédéral peut mettre en place un organe consultatif composé de représentants des assujettis, des cantons, des milieux scientifiques, des spécialistes fiscaux et des consommateurs.[^168]
+<sup>1</sup> Le Conseil fédéral peut mettre en place un organe consultatif composé de représentants des assujettis, des cantons, des milieux scientifiques, des spécialistes fiscaux et des consommateurs.[^174]
 
 <sup>2</sup> L’organe consultatif examine les révisions de la présente loi et de ses dispositions d’exécution ainsi que des pratiques quant à leurs implications pour les assujettis et pour l’économie.
 
@@ -1618,11 +1631,11 @@ Le DFF:
 
 ###### Art. 110 Abrogation du droit en vigueur
 
-La loi fédérale du 2 septembre 1999 régissant la taxe sur la valeur ajoutée (LTVA)[^169] est abrogée.
+La loi fédérale du 2 septembre 1999 régissant la taxe sur la valeur ajoutée (LTVA)[^175] est abrogée.
 
 ###### Art. 111 Modification du droit en vigueur
 
-...[^170]
+...[^176]
 
 ## Chapitre 3 Dispositions transitoires
 
@@ -1650,11 +1663,11 @@ La loi fédérale du 2 septembre 1999 régissant la taxe sur la valeur ajoutée 
 
 ###### Art. 115 Modification des taux de l’impôt
 
-<sup>1</sup> En cas de modification des taux de l’impôt, les art. 112 et 113 sont applicables par analogie. Le Conseil fédéral modifie de manière appropriée les valeurs limites fixées à l’art. 37, al. 1.[^171]
+<sup>1</sup> En cas de modification des taux de l’impôt, les art. 112 et 113 sont applicables par analogie. Le Conseil fédéral modifie de manière appropriée les valeurs limites fixées à l’art. 37, al. 1.[^177]
 
 <sup>2</sup> Pour la déclaration des montants d’impôt aux anciens taux, des délais suffisamment longs, définis selon la nature des contrats de livraison de biens et de prestations de services, devront être accordés aux contribuables.
 
-###### Art. 115a[^172] Disposition transitoire de la modification du 30 septembre 2016
+###### Art. 115a[^178] Disposition transitoire de la modification du 30 septembre 2016
 
 La déduction de l’impôt préalable ne doit pas être annulée en ce qui concerne les pièces de collection telles que des objets d’art, des antiquités ou des objets analogues pour lesquelles l’impôt préalable avait déjà été déduit lors de l’entrée en vigueur de la modification du 30 septembre 2016, dans la mesure où la vente a lieu sur le territoire suisse et où la TVA est acquittée sur la totalité du prix de vente.
 
@@ -1662,13 +1675,13 @@ La déduction de l’impôt préalable ne doit pas être annulée en ce qui conc
 
 ###### Art. 116
 
-<sup>1</sup> La présente loi est sujette au référendum[^173].
+<sup>1</sup> La présente loi est sujette au référendum[^179].
 
-<sup>2</sup> En l’absence de référendum, elle entre en vigueur le 1<sup>er</sup> janvier 2010. Le Conseil fédéral fixe la date de l’entrée en vigueur des art. 34, al. 3, et 78, al. 4.[^174]
+<sup>2</sup> En l’absence de référendum, elle entre en vigueur le 1<sup>er</sup> janvier 2010. Le Conseil fédéral fixe la date de l’entrée en vigueur des art. 34, al. 3, et 78, al. 4.[^180]
 
 <sup>3</sup> En cas de référendum et d’acceptation de la loi par le peuple, le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-# Disposition transitoire de la modification du 19 mars 2010[^175]
+# Disposition transitoire de la modification du 19 mars 2010[^181]
 
 [^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -1694,7 +1707,7 @@ La déduction de l’impôt préalable ne doit pas être annulée en ce qui conc
 [^22]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
 [^23]: RS 313.0
 [^24]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
-[^25]: [RO 1997 2452, 2000 2355 annexe ch. 23, 2003 4297, 2006 2197 annexe ch. 85, 2007 5645. RO 2012 4993 annexe ch. I]. Voir actuellement (RO 2012 4993): l’art. 18 de la LF sur la poste du 17 déc. 2010 (RS 783.0).
+[^25]: [RO 1997 2452; 2000 2355 annexe ch. 23; 2003 4297; 2006 2197 annexe ch. 85; 2007 5645. RO 2012 4993 annexe ch. I]. Voir actuellement (RO 2012 4993): l’art. 18 de la LF sur la poste du 17 déc. 2010 (RS 783.0).
 [^26]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
 [^27]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
 [^28]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
@@ -1796,52 +1809,58 @@ La déduction de l’impôt préalable ne doit pas être annulée en ce qui conc
 [^124]: RS 631.0
 [^125]: Introduit par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
 [^126]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
-[^127]: Abrogé par l’annexe ch. 18 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), avec effet au 1er janv. 2022 (RO 2021 758; FF 2019 6955).
-[^128]: Introduit par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
+[^127]: Nouvelle teneur selon l’annexe 1 ch. II 49 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^128]: Abrogé par l’annexe ch. 18 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), avec effet au 1er janv. 2022 (RO 2021 758; FF 2019 6955).
 [^129]: RS 235.1
-[^130]: Introduit par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
-[^131]: RS 614.0
-[^132]: Introduit par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
-[^133]: Introduit par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
-[^134]: Introduit par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
-[^135]: RS 952.0
-[^136]: RS 954.1
-[^137]: RS 958.1
-[^138]: Nouvelle teneur selon l’annexe ch. II 8 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^139]: Introduit par l’annexe ch. II 8 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^140]: RS 172.021
-[^141]: Nouvelle teneur selon le ch. I 2 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^142]: Nouvelle teneur selon le ch. I 2 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^143]: RS 172.021
-[^144]: RS 281.1
-[^145]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
-[^146]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
-[^147]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
-[^148]: Abrogé par le ch. I de la LF du 30 sept. 2016, avec effet au 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
-[^149]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
+[^130]: Introduit par l’annexe 1 ch. II 49 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^131]: Introduit par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
+[^132]: Nouvelle teneur selon l’annexe 1 ch. II 49 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^133]: Abrogée par l’annexe 1 ch. II 49 de la LF du 25 sept. 2020 sur la protection des données, avec effet au 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^134]: Introduit par l’annexe 1 ch. II 49 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^135]: Introduit par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
+[^136]: RS 614.0
+[^137]: Nouvelle teneur selon l’annexe 1 ch. II 49 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^138]: Introduit par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
+[^139]: Introduit par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
+[^140]: Introduit par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
+[^141]: RS 952.0
+[^142]: RS 954.1
+[^143]: RS 958.1
+[^144]: Nouvelle teneur selon l’annexe ch. II 8 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^145]: Introduit par l’annexe ch. II 8 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^146]: RS 172.021
+[^147]: Nouvelle teneur selon le ch. I 2 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^148]: Nouvelle teneur selon le ch. I 2 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^149]: RS 172.021
 [^150]: RS 281.1
-[^151]: Abrogé par le ch. I de la LF du 30 sept. 2016, avec effet au 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
-[^152]: RS 281.1
+[^151]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
+[^152]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
 [^153]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
-[^154]: RS 311.0
-[^155]: RS 313.0
-[^156]: RS 313.0
-[^157]: RS 313.0
-[^158]: RS 313.0
-[^159]: RS 311.0
-[^160]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
+[^154]: Abrogé par le ch. I de la LF du 30 sept. 2016, avec effet au 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
+[^155]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
+[^156]: RS 281.1
+[^157]: Abrogé par le ch. I de la LF du 30 sept. 2016, avec effet au 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
+[^158]: RS 281.1
+[^159]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
+[^160]: RS 311.0
 [^161]: RS 313.0
-[^162]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
-[^163]: Abrogées par le ch. I de la LF du 30 sept. 2016, avec effet au 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
-[^164]: RS 311.0
-[^165]: RS 192.12
-[^166]: Introduite par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
-[^167]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
+[^162]: RS 313.0
+[^163]: RS 313.0
+[^164]: RS 313.0
+[^165]: RS 311.0
+[^166]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
+[^167]: RS 313.0
 [^168]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
-[^169]: [RO 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 annexe ch. II 5, 2005 4545 annexe ch. 2, 2006 2197 annexe ch. 52 2673 3243 5379 annexe ch. II 5, 2007 1411 annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5]
-[^170]: Les mod. peuvent être consultées au RO 2009 5203.
-[^171]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
-[^172]: Introduit par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467). L’erratum de la CdR de l’Ass. du 30 août 2017, ne concerne que le texte italien (RO 2017 5059).
-[^173]: Le délai référendaire s’appliquant à la loi a expiré le 1er oct. 2009 sans avoir été utilisé (FF 2009 3929).
-[^174]: Art. 78, al. 4, entre en vigueur le 1er janv. 2012 (RO 2011 4737).
-[^175]: RO 2011 1167 ch. II 3; FF 2008 7029. Sans objet selon l’art. 21 al. 2 ch. 28 let. c, en vigueur depuis le 1er janv. 2018.
+[^169]: Abrogées par le ch. I de la LF du 30 sept. 2016, avec effet au 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
+[^170]: RS 311.0
+[^171]: RS 192.12
+[^172]: Introduite par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
+[^173]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
+[^174]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
+[^175]: [RO 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 annexe ch. II 5, 2005 4545 annexe ch. 2, 2006 2197 annexe ch. 52 2673 3243 5379 annexe ch. II 5, 2007 1411 annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5]
+[^176]: Les mod. peuvent être consultées au RO 2009 5203.
+[^177]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
+[^178]: Introduit par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467). L’erratum de la CdR de l’Ass. du 30 août 2017, ne concerne que le texte italien (RO 2017 5059).
+[^179]: Le délai référendaire s’appliquant à la loi a expiré le 1er oct. 2009 sans avoir été utilisé (FF 2009 3929).
+[^180]: Art. 78, al. 4, entre en vigueur le 1er janv. 2012 (RO 2011 4737).
+[^181]: RO 2011 1167 ch. II 3; FF 2008 7029. Sans objet selon l’art. 21 al. 2 ch. 28 let. c, en vigueur depuis le 1er janv. 2018.
