@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/495"
 title: "Loi fédérale du 21 mars 2014 sur les produits de construction (LPCo)"
 short: "LPCo"
 lang: "fr"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/495/20141001/fr/xml/fedlex-data-admin-ch-eli-cc-2014-495-20141001-fr-xml-5.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/495/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2014-495-20230901-fr-xml-5.xml"
 format: "akn"
 ---
 
 933.0
 
-Loi fédérale*<br>*sur les produits de construction<sup>[^1]∗</sup>
+Loi fédérale*<br>*sur les produits de construction[^1]*
 
 (LPCo)
 
-du 21 mars 2014 (État le 1<sup>er</sup> octobre 2014)
+du 21 mars 2014 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -293,7 +293,7 @@ L’organisation et les méthodes de travail de l’OFCL garantissent:
 
 <sup>3</sup> L’OFCL peut désigner par voie de décision d’autres OET établis en Suisse.
 
-4 Un organisme ne peut être désigné comme OET que s’il est accrédité. Il doit être membre de l’OOET.
+<sup>4</sup> Un organisme ne peut être désigné comme OET que s’il est accrédité. Il doit être membre de l’OOET.
 
 <sup>5</sup> Le SECO notifie les OET désignés selon les al. 2 et 3 sur la base de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif à la reconnaissance mutuelle en matière d’évaluation de la conformité[^8].
 
@@ -512,7 +512,7 @@ L’OFCL gère une banque de données centrale relative à l’exécution de la 
 - d. les poursuites et sanctions administratives et pénales visées aux art. 20 à 23, 26 et 27;
 - e. l’échange international de données et l’octroi de l’assistance administrative.
 
-<sup>2</sup> Les organes de surveillance sont habilités à traiter des données personnelles, y compris les données relatives aux poursuites et sanctions administratives ou pénales. Ils saisissent ces données dans la banque de données centrale relative à l’exécution de la surveillance du marché. Ils sont soumis aux dispositions relatives à la collecte de données personnelles au sens de l’art. 18 de la loi fédérale du 19 juin 1992 sur la protection des données[^12].
+<sup>2</sup> Les organes de surveillance sont habilités à traiter des données personnelles, y compris les données relatives aux poursuites et sanctions administratives ou pénales. Ils saisissent ces données dans la banque de données centrale relative à l’exécution de la surveillance du marché.[^12]
 
 <sup>3</sup> L’OFCL coordonne le traitement des données effectué par les organes de surveillance et vérifie qu’il est conforme aux prescriptions. Il peut rectifier les données erronées ou les faire rectifier par l’organe de surveillance concerné.
 
@@ -577,7 +577,7 @@ La loi fédérale du 8 octobre 1999 sur les produits de construction[^14] est ab
 
 Date de l’entrée en vigueur: 1<sup>er</sup> octobre 2014[^15]
 
-[^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
 [^3]: FF 2013 6677
 [^4]: RS 930.11
@@ -588,7 +588,7 @@ Date de l’entrée en vigueur: 1<sup>er</sup> octobre 2014[^15]
 [^9]: RS 0.946.526.81
 [^10]: RS 946.51
 [^11]: RS 313.0
-[^12]: RS 235.1
+[^12]: Nouvelle teneur selon l’annexe 1 ch. II 89 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
 [^13]: RS 946.51
-[^14]: [RO 2000 3104; 2008 3437 II 52; 2010 2573 art. 20 al. 2 ch. 3 2617 annexe ch. 4]
+[^14]: [RO 2000 3104, 2008 3437 II 52, 2010 2573 art. 20 al. 2 ch. 3 2617 annexe ch. 4]
 [^15]: ACF du 27 août 2014
