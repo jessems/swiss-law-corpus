@@ -4,8 +4,8 @@ sr: "172.220.111.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/655"
 title: "Ordonnance du 5 novembre 2014 sur le traitement des données personnelles sur l'Intranet et l'Extranet du DFAE (Ordonnance Web-DFAE)"
 lang: "fr"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/655/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2014-655-20210401-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/655/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2014-655-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordonnance<br>sur le traitement des données personnelles sur l’Intranet et l�
 
 (Ordonnance Web-DFAE)
 
-du 5 novembre 2014 (Etat le 1<sup>er</sup> avril 2021)
+du 5 novembre 2014 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 57*h*, al. 3, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)[^1] ,<br>vu l’art. 27, al. 2, let. c, de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)[^2] ,
+vu l’art. 57*h*<sup>ter</sup> de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)[^1], <br>vu l’art. 27, al. 2, let. c, de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)[^2],[^3]
 
 arrête:
 
@@ -56,7 +56,7 @@ Les données des personnes suivantes sont traitées dans le Web-DFAE:
 
 <sup>1</sup> Les données des personnes visées à l’art. 4 sont traitées dans le Web-DFAE conformément à l’annexe.
 
-<sup>2</sup> L’annexe précise les catégories de données des services d’annuaires pouvant être reprises automatiquement et intégrées au Web-DFAE, conformément à l’art. 8 de l’ordonnance du 6 décembre 2013 sur les services d’annuaires de la Confédération exploités par l’OFIT[^3], ainsi que celles pouvant être saisies par les personnes concernées et celles attribuées automatiquement par le Web-DFAE.
+<sup>2</sup> L’annexe précise les catégories de données des services d’annuaires pouvant être reprises automatiquement et intégrées au Web-DFAE, conformément à l’art. 8 de l’ordonnance du 6 décembre 2013 sur les services d’annuaires de la Confédération exploités par l’OFIT[^4], ainsi que celles pouvant être saisies par les personnes concernées et celles attribuées automatiquement par le Web-DFAE.
 
 <sup>3</sup> Les données des services d’annuaires exploités par l’OFIT sont actualisées chaque jour et ne peuvent pas être modifiées dans le Web-DFAE.
 
@@ -123,8 +123,8 @@ Les personnes suivantes ont accès à l’Extranet du DFAE:
 
 La sécurité des données et la sécurité informatique sont régies par:
 
-- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^4];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^5].[^6]
+- a.[^5] l’ordonnance du 31 août 2022 sur la protection des données[^6];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^7].[^8]
 
 <sup>2</sup> Le SG-DFAE édicte un règlement relatif au traitement des données qui définit les mesures techniques et organisationnelles requises pour assurer la sécurité des données ainsi que le contrôle du traitement des données.
 
@@ -132,7 +132,7 @@ La sécurité des données et la sécurité informatique sont régies par:
 
 <sup>1</sup> Les accès au Web-DFAE et les modifications apportées sont journalisés en continu.
 
-<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant six mois.
+<sup>2</sup> Les procès-verbaux de journalisation sont conservés durant un an, séparément du système dans lequel les données personnelles sont traitées.[^9]
 
 # Section 4 Conservation, archivage et destruction des données
 
@@ -260,7 +260,10 @@ D Saisie manuelle des données personnelles (obligatoire)
 
 [^1]: RS 172.010
 [^2]: RS 172.220.1
-[^3]: RS 172.010.59
-[^4]: RS 235.11
-[^5]: RS 120.73
-[^6]: Nouvelle teneur selon l’annexe ch. 8 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^3]: Nouvelle teneur selon l’annexe 2 ch. II 26 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^4]: RS 172.010.59
+[^5]: Nouvelle teneur selon l’annexe 2 ch. II 26 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^6]: RS 235.11
+[^7]: RS 120.73
+[^8]: Nouvelle teneur selon l’annexe ch. 8 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^9]: Nouvelle teneur selon l’annexe 2 ch. II 26 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).

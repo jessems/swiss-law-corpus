@@ -4,8 +4,8 @@ sr: "172.220.111.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/655"
 title: "Verordnung vom 5. November 2014 über die Bearbeitung von Personendaten im Intranet und im Extranet des EDA (Web-EDA-Verordnung)"
 lang: "de"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/655/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2014-655-20210401-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/655/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2014-655-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Verordnung<br>über die Bearbeitung von Personendaten im Intranet und im Extrane
 
 (Web-EDA-Verordnung)
 
-vom 5. November 2014 (Stand am 1. April 2021)
+vom 5. November 2014 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 57*h* Absatz 3 des Regierungs- und <br>Verwaltungsorganisationsgesetzes vom 21. März 1997[^1] (RVOG) <br>und auf Artikel 27 Absatz 2 Buchstabe c des Bundespersonalgesetzes vom <br>24. März 2000[^2] (BPG),
+gestützt auf Artikel 57*h*<sup>ter</sup> des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^1] (RVOG) <br>und auf Artikel 27 Absatz 2 Buchstabe c des Bundespersonalgesetzes vom 24. März 2000[^2] (BPG),[^3]
 
 verordnet:
 
@@ -56,7 +56,7 @@ Im Web EDA werden Daten von folgenden Personen bearbeitet:
 
 <sup>1</sup> Im Web EDA werden von den Personen nach Artikel 4 die Daten gemäss Anhang bearbeitet.
 
-<sup>2</sup> Im Anhang ist aufgeführt, welche Daten in einem automatisierten Verfahren aus den Verzeichnisdiensten nach Artikel 8 der Verordnung vom 6. Dezember 2013[^3] über die vom BIT betriebenen Verzeichnisdienste des Bundes in das Web EDA übernommen werden, welche Daten von den Betroffenen selber erfasst werden können und welche Daten vom Web EDA automatisch vergeben werden.
+<sup>2</sup> Im Anhang ist aufgeführt, welche Daten in einem automatisierten Verfahren aus den Verzeichnisdiensten nach Artikel 8 der Verordnung vom 6. Dezember 2013[^4] über die vom BIT betriebenen Verzeichnisdienste des Bundes in das Web EDA übernommen werden, welche Daten von den Betroffenen selber erfasst werden können und welche Daten vom Web EDA automatisch vergeben werden.
 
 <sup>3</sup> Die Daten aus den vom BIT betriebenen Verzeichnisdiensten werden täglich aktualisiert und können im Web EDA nicht verändert werden.
 
@@ -123,8 +123,8 @@ Folgende Personen haben Zugriff auf das Extranet EDA:
 
 Die Daten- und die Informatiksicherheit richten sich nach:
 
-- a. der Verordnung vom 14. Juni 1993[^4] zum Bundesgesetz über den Datenschutz;
-- b. der Cyberrisikenverordnung vom 27. Mai 2020[^5].[^6]
+- a.[^5] der Datenschutzverordnung vom 31. August 2022[^6];
+- b. der Cyberrisikenverordnung vom 27. Mai 2020[^7].[^8]
 
 <sup>2</sup> Das GS EDA erlässt ein Bearbeitungsreglement. Dieses regelt die organisatorischen und technischen Massnahmen zur Gewährleistung der Datensicherheit sowie die Kontrolle der Datenbearbeitung.
 
@@ -132,7 +132,7 @@ Die Daten- und die Informatiksicherheit richten sich nach:
 
 <sup>1</sup> Die Zugriffe auf das Web EDA und die Änderungen im Web EDA werden laufend protokolliert.
 
-<sup>2</sup> Die Protokolle werden sechs Monate aufbewahrt.
+<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^9]
 
 # 4. Abschnitt: Aufbewahrung, Archivierung und Vernichtung der Daten
 
@@ -257,7 +257,10 @@ Zeichenerklärung
 
 [^1]: SR 172.010
 [^2]: SR 172.220.1
-[^3]: SR 172.010.59
-[^4]: SR 235.11
-[^5]: SR 120.73
-[^6]: Fassung gemäss Anhang Ziff. 8 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^3]: Fassung gemäss Anhang 2 Ziff. II 26 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^4]: SR 172.010.59
+[^5]: Fassung gemäss Anhang 2 Ziff. II 26 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^6]: SR 235.11
+[^7]: SR 120.73
+[^8]: Fassung gemäss Anhang Ziff. 8 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^9]: Fassung gemäss Anhang 2 Ziff. II 26 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
