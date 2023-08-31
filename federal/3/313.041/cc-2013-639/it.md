@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/639"
 title: "Ordinanza del 20 settembre 2013 sul sistema d’informazione in materia penale dell’Ufficio federale della dogana e della sicurezza dei confini (OSIP-UDSC)"
 short: "OSIP-UDSC"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/639/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2013-639-20220101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/639/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2013-639-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza<br>sul sistema d’informazione in materia penale<br>dell’Ufficio federale della dogana e della sicurezza dei confini
 
-(OSIP-UDSC)**[^1]**
+(OSIP-UDSC)[^1]
 
-del 20 settembre 2013 (Stato 1° gennaio 2022)
+del 20 settembre 2013 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -42,9 +42,9 @@ La presente ordinanza disciplina per il sistema d’informazione in materia pena
 
 <sup>2</sup> Su mandato dell’UDSC, l’Ufficio federale dell’informatica e della telecomunicazione (UFIT) è responsabile dell’attuazione tecnica e dell’esercizio.
 
-###### Art. 3 Regolamento per il trattamento
+###### Art. 3[^5] Regolamento per il trattamento
 
-L’UDSC emana un regolamento per il trattamento ai sensi dell’articolo 21 dell’ordinanza del 14 giugno 1993[^5] relativa alla legge federale sulla protezione dei dati.
+L’UDSC emana un regolamento per il trattamento ai sensi dell’articolo 6 dell’ordinanza del 31 agosto 2022<sup>[^6]</sup> sulla protezione dei dati (OPDa).
 
 # Sezione 2: Scopo e contenuto del sistema d’informazione
 
@@ -82,13 +82,13 @@ Il sistema d’informazione contiene indicazioni su:
 
 <sup>1</sup> I dati memorizzati nel sistema d’informazione possono essere consultati e trattati solo nell’ambito dello scopo (art. 4).
 
-<sup>2</sup> Il sistema d’informazione è utilizzato esclusivamente dall’UDSC. Gli agenti di collegamento dell’Ufficio federale di polizia (fedpol) hanno accesso al sistema d’informazione quando adempiono all’estero compiti degli agenti di collegamento dell’UDSC e possono trattare i pertinenti dati, se necessario per l’adempimento dei compiti di cui all’articolo 4 lettere a e b.[^6]
+<sup>2</sup> Il sistema d’informazione è utilizzato esclusivamente dall’UDSC. Gli agenti di collegamento dell’Ufficio federale di polizia (fedpol) hanno accesso al sistema d’informazione quando adempiono all’estero compiti degli agenti di collegamento dell’UDSC e possono trattare i pertinenti dati, se necessario per l’adempimento dei compiti di cui all’articolo 4 lettere a e b.[^7]
 
 <sup>3</sup> Un collegamento con sistemi d’informazione al di fuori dell’UDSC non è ammesso.
 
 ###### Art. 7 Trattamento dei dati in un sistema di analisi esterno
 
-<sup>1</sup> I dati del sistema d’informazione possono essere trasferiti e trattati in un sistema di analisi esterno per eseguire un mandato di analisi. Un simile mandato può essere svolto soltanto da specialisti appositamente autorizzati della divisione principale Antifrode doganale, del Comando del Corpo delle guardie di confine o della sezione Analisi dei rischi.[^7]
+<sup>1</sup> I dati del sistema d’informazione possono essere trasferiti e trattati in un sistema di analisi esterno per eseguire un mandato di analisi. Un simile mandato può essere svolto soltanto da specialisti appositamente autorizzati della divisione principale Antifrode doganale, del Comando del Corpo delle guardie di confine o della sezione Analisi dei rischi.[^8]
 
 <sup>2</sup> I trasferimenti di dati che vanno oltre il semplice obiettivo della visualizzazione richiedono il consenso del consulente per la protezione dei dati dell’UDSC.
 
@@ -98,7 +98,7 @@ Il sistema d’informazione contiene indicazioni su:
 
 ###### Art. 8 Scambio di dati con altri sistemi d’informazione
 
-Lo scambio automatico di dati con i sistemi d’informazione Finanze e contabilità di cui all’allegato A 2 dell’ordinanza del 4 aprile 2007[^8] sul trattamento dei dati nell’AFD è ammesso.
+Lo scambio automatico di dati con i sistemi d’informazione Finanze e contabilità di cui all’allegato A 2 dell’ordinanza del 4 aprile 2007[^9] sul trattamento dei dati nell’AFD è ammesso.
 
 ###### Art. 9 Statistica
 
@@ -122,7 +122,7 @@ Gli uffici doganali possono consultare i dati:
 - b. in caso di procedimenti penali con condanna a una multa fino a 500 franchi: al massimo per due anni dalla conclusione del procedimento;
 - c. in caso di procedimenti penali con condanna a una multa superiore a 500 franchi o a pena detentiva: al massimo per cinque anni dalla conclusione del procedimento.
 
-###### Art. 11[^9] Divisione principale Antifrode doganale
+###### Art. 11[^10] Divisione principale Antifrode doganale
 
 La divisione principale Antifrode doganale può consultare e trattare tutti i dati.
 
@@ -143,17 +143,17 @@ Le persone dell’UFIT incaricate dei lavori di manutenzione possono trattare i 
 
 <sup>1</sup> Gli altri servizi dell’UDSC possono consultare i dati di cui all’articolo 5 lettere a, b, d–g e m sulla base dei dati personali (cognome, cognome e nome, cognome e data di nascita o cognome e nome e data di nascita) o della targa di controllo, se necessario per l’adempimento dei loro compiti nel quadro dell’articolo 4 lettere a e b.
 
-<sup>2</sup> Il capoverso 1 si applica anche agli agenti di collegamento di fedpol quando adempiono all’estero compiti degli agenti di collegamento dell’UDSC.[^10]
+<sup>2</sup> Il capoverso 1 si applica anche agli agenti di collegamento di fedpol quando adempiono all’estero compiti degli agenti di collegamento dell’UDSC.[^11]
 
 # Sezione 5: Protezione e sicurezza dei dati
 
 ###### Art. 14 Diritti delle persone interessate
 
-<sup>1</sup> In caso di procedimenti penali conclusi, i diritti delle persone interessate, in particolare i diritti d’informazione, di rettifica e di distruzione dei dati, sono retti dalle disposizioni della legge del 19 giugno 1992[^11] sulla protezione dei dati e della DPA.
+<sup>1</sup> In caso di procedimenti penali non pendenti, i diritti delle persone interessate, in particolare i diritti d’informazione, di rettifica e di distruzione dei dati, sono retti dalle disposizioni della legge del 25 settembre 2020<sup>[^12]</sup> sulla protezione dei dati e del DPA.[^13]
 
-<sup>2</sup> In caso di procedimenti penali pendenti, tali diritti sono retti dall’articolo 36 DPA concernente il diritto di esame degli atti.
+<sup>2</sup> In caso di procedimenti penali pendenti, tali diritti sono retti dagli articoli 18*d* e 36 DPA.[^14]
 
-<sup>3</sup> In caso di domande di assistenza amministrativa, tali diritti sono retti dalle disposizioni della legge federale del 20 dicembre 1968[^12] sulla procedura amministrativa, mentre in caso di domande di assistenza giudiziaria dalle disposizioni dell’assistenza in materia penale del 20 marzo 1981.
+<sup>3</sup> In caso di domande di assistenza amministrativa, tali diritti sono retti dalle disposizioni della legge federale del 20 dicembre 1968[^15] sulla procedura amministrativa, mentre in caso di domande di assistenza giudiziaria dalle disposizioni dell’assistenza in materia penale del 20 marzo 1981.
 
 ###### Art. 15 Rettifica dei dati
 
@@ -179,7 +179,7 @@ I dati sono conservati:
 
 ###### Art. 17 Archiviazione e distruzione dei dati
 
-<sup>1</sup> Il versamento all’Archivio federale di dati del sistema d’informazione è retto dalle disposizioni della legge del 26 giugno 1998[^13] sull’archiviazione.
+<sup>1</sup> Il versamento all’Archivio federale di dati del sistema d’informazione è retto dalle disposizioni della legge del 26 giugno 1998[^16] sull’archiviazione.
 
 <sup>2</sup> Dopo il versamento all’Archivio federale i dati vengono distrutti. I dati che non sono consegnati all’Archivio federale devono essere distrutti allo scadere del termine di conservazione.
 
@@ -187,7 +187,7 @@ I dati sono conservati:
 
 ###### Art. 18 Sicurezza dei dati
 
-<sup>1</sup> Per garantire la sicurezza dei dati sono applicabili gli articoli 20 e 21 dell’ordinanza del 14 giugno 1993[^14] relativa alla legge federale sulla protezione dei dati e le disposizioni dell’ordinanza del 27 maggio 2020[^15] sui ciber-rischi.[^16]
+<sup>1</sup> Per garantire la sicurezza dei dati sono applicabili gli articoli 1–4 e 6 OPDa[^17] e le disposizioni dell’ordinanza del 27 maggio 2020[^18] sui ciber-rischi.[^19]
 
 <sup>2</sup> I dati, i programmi e la relativa documentazione devono essere protetti dal trattamento non autorizzato nonché dalla distruzione e dal furto. Essi devono poter essere ripristinati.
 
@@ -201,7 +201,7 @@ I dati sono conservati:
 
 ###### Art. 19 Abrogazione di un altro atto normativo
 
-L’ordinanza del 6 marzo 2000<sup>[^17]</sup> sul sistema informatico dell’Amministrazione federale delle dogane in materia penale è abrogata.
+L’ordinanza del 6 marzo 2000<sup>[^20]</sup> sul sistema informatico dell’Amministrazione federale delle dogane in materia penale è abrogata.
 
 ###### Art. 20 Disposizioni transitorie
 
@@ -219,16 +219,19 @@ La presente ordinanza entra in vigore il 1° novembre 2013.
 [^2]: RS 631.0
 [^3]: RS 313.0
 [^4]: RS 351.1
-[^5]: RS 235.11
-[^6]: Nuovo testo giusta il n. I 1 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento dell’AFD, in vigore dal 1° gen. 2017 (RU 2016 4525).
-[^7]: Nuovo testo giusta l’all. n. 1 dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4671).
-[^8]: [RU 2007 1715, 2008 583 n. III 2, 2009 709 art. 10 5577 art. 44 n. 1 6233 III, 2012 3477 all. n. 3, 2013 3111 all. n. II 2 3835, 2015 4917 all. n. 1,2016 2667 all. n. 2 4525 n. I 4. 2017 4891 art. 15]. Vedi ora l’O del 23 ago. 2017 sul trattamento dei dati nell’UDSC (RS 631.061).
-[^9]: Nuovo testo giusta l’all. n. 1 dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4671).
-[^10]: Introdotto dal n. I 1 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento dell’AFD, in vigore dal 1° gen. 2017 (RU 2016 4525).
-[^11]: RS 235.1
-[^12]: RS 172.021
-[^13]: RS 152.1
-[^14]: RS 235.11
-[^15]: RS 120.73
-[^16]: Nuovo testo giusta l’all. n. 10 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
-[^17]: [RU 2000 1127, 2004 4559, 2007 1469 all. 4 n. 5]
+[^5]: Nuovo testo giusta l’all. 2 n. II 37 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^6]: RS 235.11
+[^7]: Nuovo testo giusta il n. I 1 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento dell’AFD, in vigore dal 1° gen. 2017 (RU 2016 4525).
+[^8]: Nuovo testo giusta l’all. n. 1 dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4671).
+[^9]: [RU 2007 1715; 2008 583 n. III 2; 2009 709 art. 10, 5577 art. 44 n. 1, 6233 III; 2012 3477 all. n. 3; 2013 3111 all. n. II 2, 3835; 2015 4917 all. n. 1;2016 2667 all. n. 2, 4525 n. I 4; 2017 4891 art. 15]. Vedi ora l’O del 23 ago. 2017 sul trattamento dei dati nell’UDSC (RS 631.061).
+[^10]: Nuovo testo giusta l’all. n. 1 dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4671).
+[^11]: Introdotto dal n. I 1 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento dell’AFD, in vigore dal 1° gen. 2017 (RU 2016 4525).
+[^12]: RS 235.1
+[^13]: Nuovo testo giusta l’all. 2 n. II 37 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^14]: Nuovo testo giusta l’all. 2 n. II 37 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^15]: RS 172.021
+[^16]: RS 152.1
+[^17]: RS 235.11
+[^18]: RS 120.73
+[^19]: Nuovo testo giusta l’all. 2 n. II 37 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^20]: [RU 2000 1127, 2004 4559, 2007 1469 all. 4 n. 5]
