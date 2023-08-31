@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Legge federale del 15 dicembre 2000 sui medicamenti e i dispositivi medici (Legge sugli agenti terapeutici, LATer)"
 short: "LATer"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2001-422-20230701-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2001-422-20230901-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sui medicamenti e i dispositivi medici
 
 (Legge sugli agenti terapeutici, LATer)
 
-del 15 dicembre 2000 (Stato 1° luglio 2023)
+del 15 dicembre 2000 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1117,9 +1117,11 @@ Tutte le persone incaricate dell’esecuzione della presente legge sono vincolat
 
 ###### Art. 62a[^148] Trattamento di dati personali
 
+812.21
+
 <sup>1</sup>
 
-Se necessario all’adempimento dei compiti attribuiti loro dalla presente legge, i servizi della Confederazione e dei Cantoni, i centri regionali e i terzi incaricati di compiti di esecuzione possono trattare i seguenti dati personali degni di particolare protezione:[^149]
+Se necessario all’adempimento dei compiti attribuiti loro dalla presente legge, i servizi della Confederazione e dei Cantoni, i centri regionali e i terzi incaricati di compiti d’esecuzione possono trattare i seguenti dati personali degni di particolare protezione:[^149]
 
 - a.[^150]
   dati concernenti la salute:
@@ -1146,7 +1148,7 @@ Il Consiglio federale emana disposizioni d’esecuzione concernenti:
 
 ###### Art. 62b[^151] Cooperazione con il settore privato
 
-<sup>1</sup> L’Istituto e l’Ufficio federale della dogana e della sicurezza dei confini (UDSC) sono autorizzati, previa ponderazione degli interessi, a comunicare nel singolo caso al titolare di un’autorizzazione d’esercizio o di un’omologazione di un medicamento, nonché a chiunque immette in commercio dispositivi medici, i dati confidenziali raccolti secondo la presente legge, inclusi i dati personali degni di particolare protezione di cui all’articolo 3 lettera c numero 4 della legge federale del 19 giugno 1992[^152] sulla protezione dei dati, se ritengono una simile misura necessaria per scoprire e combattere un presunto commercio illegale di agenti terapeutici.[^153]
+<sup>1</sup> L’Istituto e l’Ufficio federale della dogana e della sicurezza dei confini (UDSC) sono autorizzati, previa ponderazione degli interessi, a comunicare nel singolo caso al titolare di un’autorizzazione d’esercizio o di un’omologazione di un medicamento, nonché a chiunque immette in commercio dispositivi medici, i dati confidenziali raccolti secondo la presente legge, inclusi i dati personali degni di particolare protezione di cui all’articolo 5 lettera c numero 5 della legge federale del 25 settembre 2020[^152] sulla protezione dei dati, se ritengono una simile misura necessaria per scoprire e combattere un presunto commercio illegale di agenti terapeutici.[^153]
 
 <sup>2</sup> I dati personali dei pazienti non possono essere comunicati.
 
@@ -1912,7 +1914,7 @@ Fino alla completa fruibilità dell’elenco elettronico di cui all’articolo 6
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:[^273] 1° gennaio 2002art. 71 e 72: 1° ottobre 2001
+Data dell’entrata in vigore:[^273] 1° gennaio 2002<br>art. 71 e 72: 1° ottobre 2001
 
 Allegato
 
@@ -2076,11 +2078,11 @@ I seguenti testi di legge sono modificati come segue:
 [^146]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^147]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^148]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^149]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^149]: Nuovo testo giusta l’all. 1 n. II 74 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^150]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
 [^151]: Introdotto dall’all. n. 2 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2749).
 [^152]: RS 235.1
-[^153]: Nuovo testo giusta il n. I 30 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^153]: Nuovo testo giusta l’all. 1 n. II 74 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^154]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
 [^155]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^156]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
