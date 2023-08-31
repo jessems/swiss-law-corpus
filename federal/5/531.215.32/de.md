@@ -4,8 +4,8 @@ sr: "531.215.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/544"
 title: "Verordnung vom 12. August 2015 über die Meldestelle für lebenswichtige Humanarzneimittel"
 lang: "de"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/544/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2015-544-20210401-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/544/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2015-544-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über die Meldestelle für lebenswichtige Humanarzneimittel
 
-vom 12. August 2015 (Stand am 1. April 2021)
+vom 12. August 2015 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -138,8 +138,8 @@ Die im Datenbearbeitungssystem erfassten Daten werden ab dem Zeitpunkt der Erfas
 
 Im Übrigen gelten:
 
-- a. die Verordnung vom 14. Juni 1993[^5] zum Bundesgesetz über den Datenschutz;
-- b. die Cyberrisikenverordnung vom 27. Mai 2020[^6].[^7]
+- a.[^5] die Datenschutzverordnung vom 31. August 2022[^6];
+- b. die Cyberrisikenverordnung vom 27. Mai 2020[^7].[^8]
 
 ###### Art. 9 Finanzierung
 
@@ -165,7 +165,7 @@ Anhang
 
 # Wirkstoffliste
 
-| ATC-Code<sup>[^8]</sup> | Wirkstoff | Bemerkung |
+| ATC-Code<sup>[^9]</sup> | Wirkstoff | Bemerkung |
 |---|---|---|
 | A07A | Intestinale Antiinfektiva |  |
 | A09AA02 | Multienzyme (Lipase, Protease etc.) |  |
@@ -264,7 +264,8 @@ Anhang
 [^2]: Fassung gemäss Ziff. I 1 der V vom 10. Mai 2017, in Kraft seit 1. Juni 2017 (AS 2017 3179).
 [^3]: Ausdruck gemäss Ziff. I 1 der V vom 10. Mai 2017, in Kraft seit 1. Juni 2017 (AS 2017 3179). Diese Änd. ist im ganzen Erlass berücksichtigt.
 [^4]: SR 832.10
-[^5]: SR 235.11
-[^6]: SR 120.73
-[^7]: Fassung gemäss Anhang Ziff. 29 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^8]: Der ATC-Code (Code des Wirkstoffs im «Anatomical Therapeutic Chemical Classification System») kann in der offiziellen englischen Fassung auf der Website des «Collaborating Centre for Drug Statistics Methodology» der Weltgesundheitsorganisation (WHO) unter folgender Adresse abgerufen werden: www.whocc.no > ATC/DDD Index. Die Zuteilung der Produkte folgt der ATC-Einteilung des Schweizerischen Heilmittelinstituts.
+[^5]: Fassung gemäss Anhang 2 Ziff. II 67 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^6]: SR 235.11
+[^7]: SR 120.73
+[^8]: Fassung gemäss Anhang Ziff. 29 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^9]: Der ATC-Code (Code des Wirkstoffs im «Anatomical Therapeutic Chemical Classification System») kann in der offiziellen englischen Fassung auf der Website des «Collaborating Centre for Drug Statistics Methodology» der Weltgesundheitsorganisation (WHO) unter folgender Adresse abgerufen werden: www.whocc.no > ATC/DDD Index. Die Zuteilung der Produkte folgt der ATC-Einteilung des Schweizerischen Heilmittelinstituts.
