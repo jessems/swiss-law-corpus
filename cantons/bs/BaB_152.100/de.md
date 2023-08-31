@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 152.100"
 title: "Geschäftsordnung des Bürgergemeinderates der Stadt Basel"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225553/de"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/240825/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5000"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Bürgergemeinderat: Geschäftsordnung
 BaB 152.100
 
 Geschäftsordnung des Bürgergemeinderates der Stadt Basel
-Vom 9. September 1986 (Stand 1. Januar 2023)
+Vom 9. September 1986 (Stand 1. September 2023)
 Der Bürgergemeinderat der Stadt Basel
 erlässt in Ausführung von § 11 der Gemeindeordnung der Bürgergemeinde der Stadt Basel vom 22.
 Oktober 1985 1) folgende Geschäftsordnung:
@@ -31,7 +31,7 @@ nach Möglichkeit geeignete Plätze zur Verfügung gestellt.
 Ton- und Bildaufnahmen sind nur mit der Zustimmung des Präsidenten/der Präsidentin gestattet.
 1
 
-§ 1a 2)
+§ 1a *
 
 …
 
@@ -74,15 +74,12 @@ aus dem Saal weisen lassen.
 1
 
 1)
-2)
-3)
 
 Protokoll
 
-Über die Verhandlungen wird ein Protokoll geführt, das der Öffentlichkeit zugänglich ist. 3)
+Über die Verhandlungen wird ein Protokoll geführt, das der Öffentlichkeit zugänglich ist. *
+
 BaB 111.100.
-Eingefügt am 7. Dezember 2021, in Kraft seit 1. März 2022, befristet bis 31.12.2022 (KB 22.12.2021)
-Fassung vom 20. Juni 2017, in Kraft seit 1. Januar 2018 (KB 28.10.2017)
 
 1
 
@@ -94,7 +91,7 @@ BaB 152.100
 
 Publikationen
 
-Gesetze, Beschlüsse und Wahlen des Bürgergemeinderates werden im Kantonsblatt publiziert. 4)
+Gesetze, Beschlüsse und Wahlen des Bürgergemeinderates werden im Kantonsblatt publiziert. *
 Die Publikationen tragen die Unterschriften des Präsidenten/der Präsidentin und des Bürgerratsschreibers/der Bürgerratsschreiberin.
 3
 Bei Beschlüssen, die dem Referendum unterliegen, ist das Datum des Ablaufs der Referendumsfrist
@@ -116,7 +113,7 @@ Sitzungsgeld
 Die Mitglieder des Bürgergemeinderates erhalten für jede Sitzung im Plenum und für jede Kommissionssitzung ein angemessenes Sitzungsgeld, abgestuft nach ihren jeweiligen Funktionen als Präsident/
 Präsidentin, Protokollführer und Mitglied.
 2
-Der Bürgergemeinderat kann im Sinne einer Spesenpauschale zusätzlich einen angemessenen Grundbetrag festlegen. 5)
+Der Bürgergemeinderat kann im Sinne einer Spesenpauschale zusätzlich einen angemessenen Grundbetrag festlegen. *
 1
 
 § 8
@@ -144,7 +141,7 @@ Beschlussfähigkeit; Namensaufruf
 
 Zu Wahlen und Beschlüssen des Bürgergemeinderates ist die Anwesenheit von mindestens 21 Mit gliedern erforderlich.
 2
-Um die Beschlussfähigkeit festzustellen, kann der Präsident/die Präsidentin jederzeit einen Na mensaufruf anordnen.
+Um die Beschlussfähigkeit festzustellen, kann der Präsident/die Präsidentin jederzeit einen Namensaufruf anordnen.
 1
 
 § 11
@@ -161,19 +158,7 @@ Rückzug von Vorlagen
 Der Bürgerrat kann seine Vorlagen und Berichte, nachdem sie den Mitgliedern des Bürgergemeinderates zugestellt worden sind, ohne Zustimmung des Bürgergemeinderates nicht zurückziehen.
 1
 
-4)
-5)
-
-Fassung vom 20. Juni 2017, in Kraft seit 1. Januar 2018 (KB 28.10.2017)
-§ 7 Abs. 2 beigefügt durch BGB vom 11. 12. 2012 (wirksam seit 15. 1. 2013).
-
-2
-
-Bürgergemeinderat: Geschäftsordnung
-
-§ 13 6)
-
-BaB 152.100
+§ 13 *
 
 Budget
 
@@ -181,7 +166,13 @@ Die Produktesummenbudgets für das folgende Jahr müssen spätestens am 1. Novem
 Aufsichtskommission sein. Sie werden spätestens im Dezember vom Bürgergemeinderat behandelt.
 1
 
-§ 14 7)
+2
+
+Bürgergemeinderat: Geschäftsordnung
+
+§ 14 *
+
+BaB 152.100
 
 Rechnung
 
@@ -189,7 +180,7 @@ Die Produktesummenrechnungen für das verflossene Jahr müssen spätestens am 15
 der Aufsichtskommission sein. Diese hat bis spätestens 1. Juni ihren schriftlichen Bericht zu erstatten.
 1
 
-§ 15 8)
+§ 15 *
 
 Verwaltungsbericht
 
@@ -247,20 +238,6 @@ Erheben sich über die Frage eines Ausstandes Zweifel, so können sowohl der Bet
 oben bezeichneten Verwandten desselben an der Beratung über diese Vorfrage zur Erteilung von Erläuterungen teilnehmen; bei der Abstimmung darüber sind sie hingegen im Ausstand.
 1
 
-6)
-7)
-8)
-
-§ 13 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Betr. Übergangsbestimmung, siehe Anhang.
-§ 14 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Betr. Übergangsbestimmung, siehe Anhang.
-§ 15 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Betr. Übergangsbestimmung, siehe Anhang.
-
-3
-
-Bürgergemeinderat: Geschäftsordnung
-
-BaB 152.100
-
 3. Wahlen
 § 20
 
@@ -268,13 +245,20 @@ Vorgehen
 
 Vor den Wahlen, die im Plenum erfolgen, werden die Kandidaten bekannt gegeben. Eine Diskussion
 ist nur vor der Wahl von Mitgliedern des Bürgerrates zulässig.
-2
+1
+
+3
+
+Bürgergemeinderat: Geschäftsordnung
+
+BaB 152.100
+
 Soweit Wahlen nicht dem Büro übertragen sind, erfolgen sie geheim. Wenn nicht mehr Kandidaten
 vorgeschlagen sind, als gewählt werden können, kann der Bürgergemeinderat mit zwei Dritteln der
 Stimmen offene Wahl beschliessen.
 3
 Der Präsident/die Präsidentin gibt bei geheimen Wahlen seine/ihre Stimme ebenfalls ab.
-1
+2
 
 § 21
 
@@ -317,9 +301,12 @@ einmal gezählt.
 
 § 24
 
-Wahl des Präsidenten/der Präsidentin, des Statthalters/der Statthalterin und des Protokollführers
+Wahl der Präsidentin oder des Präsidenten, der Statthalterin oder des Statthalters und
+der Protokollführerin oder des Protokollführers *
 
-Der Bürgergemeinderat wählt in der konstituierenden Sitzung der Legislaturperiode und in der letz ten Sitzung des dritten Amtsjahres seinen Präsidenten/seine Präsidentin, seinen Statthalter/seine Statt halterin und seinen Protokollführer auf eine Amtsdauer von drei Jahren.
+Der Bürgergemeinderat wählt in der konstituierenden Sitzung der Legislaturperiode und in der letz ten Sitzung des zweiten sowie des vierten Amtsjahres seine Präsidentin oder seinen Präsidenten, seine
+Statthalterin oder seinen Statthalter und seine Protokollführerin oder seinen Protokollführer auf eine
+Amtsdauer von zwei Jahren. *
 2
 Nach Ablauf einer vollen Amtsdauer sind Präsident/Präsidentin und Statthalter/Statthalterin für die
 nächste Amtsdauer in das gleiche Amt nicht mehr wählbar.
@@ -336,18 +323,18 @@ Präsidenten/Präsidentin und Statthalter/Statthalterin des Bürgergemeinderates
 Das Büro erledigt die ihm übertragenen Sach- und Wahlgeschäfte.
 1
 
-4
-
-Bürgergemeinderat: Geschäftsordnung
-
 § 26
 1
-
-BaB 152.100
 
 Ersatzwahlen
 
 Ersatzwahlen sind für den Rest der Amtsdauer sobald als möglich vorzunehmen.
+
+4
+
+Bürgergemeinderat: Geschäftsordnung
+
+BaB 152.100
 
 III. Instrumentarium
 § 27
@@ -361,7 +348,7 @@ Stiftungen und Korporationen betreffen.
 Der Bürgerrat beantwortet Interpellationen mündlich in der Sitzung, für welche die Interpellation eingereicht wurde.
 1
 
-§ 28 9)
+§ 28 *
 
 Auftrag
 
@@ -392,10 +379,10 @@ Kleine Anfrage
 In der Form einer Kleinen Anfrage kann jedes Mitglied des Bürgergemeinderates den Bürgerrat um
 Auskunft über den in § 27 erwähnten Sachbereich ersuchen.
 2
-Kleine Anfragen sind innerhalb von sechs Monaten seit Eingabe zu beantworten. 10)
+Kleine Anfragen sind innerhalb von sechs Monaten seit Eingabe zu beantworten. *
 1
 
-§ 30 11)
+§ 30 *
 
 Antragsrecht
 
@@ -406,21 +393,7 @@ stattfinden, wenn von seiten des Bürgerrates keine Einsprache erhoben wird. Wir
 Antrag zu stellen hat.
 1
 
-9)
-10)
-11)
-
-§ 28 samt Titel in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Betr. Übergangsbestimmung, siehe Anhang.
-Fassung vom 16. Juni 2020, in Kraft seit 1. Oktober 2020 (KB 27.06.2020)
-§ 30 samt Titel in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Betr. Übergangsbestimmung, siehe Anhang.
-
-5
-
-Bürgergemeinderat: Geschäftsordnung
-
 § 31
-
-BaB 152.100
 
 Resolution
 
@@ -428,11 +401,17 @@ Jedes Mitglied ist berechtigt, eine Stellungnahme des Bürgergemeinderates in de
 gefasst werden.
 1
 
-§ 32 12)
+§ 32 *
 
 …
 
+5
+
+Bürgergemeinderat: Geschäftsordnung
+
 § 33
+
+BaB 152.100
 
 Petition
 
@@ -440,7 +419,7 @@ Eine Petition ist dem Bürgergemeinderat schriftlich einzureichen und wird seine
 1
 
 IV. Kommissionen
-§ 34 13)
+§ 34 *
 1
 
 Ständige Kommissionen
@@ -459,18 +438,18 @@ Wahlprüfungskommission
 
 Die Wahlprüfungskommission besteht aus fünf Mitgliedern des Bürgergemeinderates. Sie hat die
 Gültigkeit der Wahlen in den Bürgergemeinderat sowie die Gültigkeit von Abstimmungen zu prüfen
-und dem Bürgergemeinderat darüber zu berichten. 14)
+und dem Bürgergemeinderat darüber zu berichten. *
 2
 Die Prüfung der Gültigkeit der Wahlen in den Bürgergemeinderat wird durch die im Zeitpunkt der
 Wahlen amtierende Wahlprüfungskommission vorgenommen. Zu diesem Zweck sind ihr alle Wahlakten sofort nach Eingang zur Verfügung zu stellen. Ihren Bericht erstattet sie an der konstituierenden
 Sitzung der Legislaturperiode.
 1
 
-§ 36 15)
+§ 36 *
 
 …
 
-§ 37 16)
+§ 37 *
 
 …
 
@@ -493,21 +472,24 @@ Wahl der Kommissionen
 Die ständigen Kommissionen und ihre Präsidenten/Präsidentinnen werden in der zweiten Sitzung der
 Legislaturperiode, die spätestens innert Monatsfrist nach Konstituierung des Bürgerrates stattzufinden
 hat, vom Bürgergemeinderat für die Dauer der Legislaturperiode gewählt.
+2
+In der gleichen Sitzung werden die vom Bürgergemeinderat zu bestimmenden Mitglieder der Einbürgerungskommission für die Dauer der Legislaturperiode gewählt. *
+3
+…*
+4
+Ersatzwahlen sind sobald als möglich von der gleichen Instanz vorzunehmen, welche die Kommission gewählt hat. *
 1
 
-12)
-13)
-14)
-15)
-16)
+§ 39a *
 
-§ 32 aufgehoben durch § 87 der O betreffend die politischen Rechte in der Bürgergemeinde der Stadt Basel vom 8. 12. 1992 (wirksam seit 13. 2.
-1993).
-§ 34 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Betr. Übergangsbestimmung, siehe Anhang.
-§ 35 Abs. 1 geändert durch § 87 der O betreffend die politischen Rechte in der Bürgergemeinde der Stadt Basel vom 8. 12. 1992 (wirksam seit
-13. 2. 1993).
-§ 36 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
-§ 37 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
+Fraktionsanspruch
+
+Bei der Bestellung der ständigen Kommissionen haben die Fraktionen des Bürgergemeinderates Anspruch auf eine Vertretung, die ihrer Mitgliederzahl entspricht. *
+2
+Der Anspruch einer Fraktion auf Vertretung in einer Kommission kann auch dadurch erfüllt werden,
+dass eine von der Fraktion vorgeschlagene wählbare Person gewählt wird, die der Fraktion selbst nicht
+angehört.
+1
 
 6
 
@@ -515,23 +497,6 @@ Bürgergemeinderat: Geschäftsordnung
 
 BaB 152.100
 
-In der gleichen Sitzung werden die vom Bürgergemeinderat zu bestimmenden Mitglieder der Einbürgerungskommission für die Dauer der Legislaturperiode gewählt. 17)
-3
-… 18)
-4
-Ersatzwahlen sind sobald als möglich von der gleichen Instanz vorzunehmen, welche die Kommission gewählt hat. 19)
-2
-
-§ 39a 20)
-
-Fraktionsanspruch
-
-Bei der Bestellung der ständigen Kommissionen haben die Fraktionen des Bürgergemeinderates Anspruch auf eine Vertretung, die ihrer Mitgliederzahl entspricht. 21)
-2
-Der Anspruch einer Fraktion auf Vertretung in einer Kommission kann auch dadurch erfüllt werden,
-dass eine von der Fraktion vorgeschlagene wählbare Person gewählt wird, die der Fraktion selbst nicht
-angehört.
-3
 Bei der Feststellung des Fraktionsanspruchs in Verwaltungskommissionen werden die der Kommission angehörenden Mitglieder des Bürgerrates sowie andere Kommissionsmitglieder, die nicht vom
 Bürgergemeinderat gewählt werden, nicht mitgezählt.
 4
@@ -541,9 +506,9 @@ Unterbrechung auch in derselben Sitzung erledigt werden. Die Wahl für die vakan
 wird von Anfang an wiederholt, wobei der Vertretungsanspruch der Fraktion gewahrt bleibt. Lehnt ein
 Gewählter nach dem zweiten oder dritten Wahlgang die Wahl ab, so entfällt der Fraktionsanspruch für
 den nächsten Wahlgang. § 22 Abs. 3 dieser Geschäftsordnung ist in diesem Fall nicht anwendbar.
-1
+3
 
-§ 39b 22)
+§ 39b *
 
 Stellvertretung
 
@@ -560,74 +525,57 @@ Falls ein vom Bürgergemeinderat gewähltes Mitglied der Einbürgerungskommissio
 
 Behandlung der Geschäfte
 
-Sofern diese Geschäftsordnung und ihre Ausführungsbestimmungen keine Vorschriften für die Be handlung der Geschäfte enthalten, gelten diejenigen in den §§ 24–29 der Geschäftsordnung des Bürgerrates sinngemäss.
+Sofern diese Geschäftsordnung und ihre Ausführungsbestimmungen keine Vorschriften für die Behandlung der Geschäfte enthalten, gelten diejenigen in den §§ 24–29 der Geschäftsordnung des Bürgerrates sinngemäss.
 2
 Die Kanzleigeschäfte der Kommissionen werden mit Ausnahme der Sachkommissionen durch die
-Zentralen Dienste geführt. 23)
+Zentralen Dienste geführt. *
 3
-… 24)
+…*
 1
 
-17)
-18)
-19)
-20)
-21)
-22)
-23)
-24)
+§ 41
 
-§ 39 Abs. 2 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
-§ 39 Abs. 3 aufgehoben durch den BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
-§ 39 Abs. 4 gestrichen durch BGB vom 7. 5. 1991 (wirksam seit 15. 6. 1991); dadurch wurde der bisherige Abs. 5 zu Abs. 4.
-§ 39a eingefügt durch BGB vom 7. 5. 1991 (wirksam seit 15. 6. 1991).
-§ 39a Abs. 1 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
-§ 39b eingefügt durch BGB vom 19. 6. 2012 (wirksam seit 31. 7. 2012).
-§ 40 Abs. 2 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
-§ 40 Abs. 3 aufgehoben durch den BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
+Vertraulichkeit und Geheimhaltung *
+
+Die Verhandlungen der Kommissionen sind nicht öffentlich und unterliegen der Vertraulichkeit. *
+Die Kommissionsmitglieder sind berechtigt, ihre Fraktion über den Gang der Verhandlungen im Allgemeinen und die Beschlüsse der Kommission zu orientieren. Das Kommissionspräsidium orientiert
+die nicht in der Kommission vertretenen Fraktionen über das jeweilige Fraktionspräsidium. Diese Informationen unterstehen ebenfalls der Vertraulichkeit. *
+3
+Die Kommissionen sind berechtigt, für einzelne Geschäfte Geheimhaltung zu beschliessen. Diese ist
+zu befristen, wenn voraussehbar ist, wann die Schutzwürdigkeit dahinfällt. Nach einem solchen Beschluss dürfen über die Verhandlungen der Kommission keinerlei Informationen an andere Ratsmitglieder oder an Dritte weitergegeben werden. *
+4
+Bei Verletzung der Vertraulichkeit oder der Geheimhaltung kann der Präsident bzw. die Präsidentin
+des Bürgergemeinderates nach Abklärung des Sachverhalts durch das Büro den Bürgergemeinderat
+orientieren und allfällige Anträge stellen. Dem fehlbaren Mitglied kann ein Verweis erteilt werden. *
+1
+2
+
+V. Beiräte *
+§ 41a *
+
+…
 
 7
 
 Bürgergemeinderat: Geschäftsordnung
 
-§ 41
-
 BaB 152.100
 
-Vertraulichkeit und Geheimhaltung 25)
-
-Die Verhandlungen der Kommissionen sind nicht öffentlich und unterliegen der Vertraulichkeit. 26)
-Die Kommissionsmitglieder sind berechtigt, ihre Fraktion über den Gang der Verhandlungen im Allgemeinen und die Beschlüsse der Kommission zu orientieren. Diese Informationen unterstehen eben falls der Vertraulichkeit. 27)
-3
-Die Kommissionen sind berechtigt, für einzelne Geschäfte Geheimhaltung zu beschliessen. Diese ist
-zu befristen, wenn voraussehbar ist, wann die Schutzwürdigkeit dahinfällt. Nach einem solchen Beschluss dürfen über die Verhandlungen der Kommission keinerlei Informationen an andere Ratsmitglieder oder an Dritte weitergegeben werden. 28)
-4
-Bei Verletzung der Vertraulichkeit oder der Geheimhaltung kann der Präsident bzw. die Präsidentin
-des Bürgergemeinderates nach Abklärung des Sachverhalts durch das Büro den Bürgergemeinderat
-orientieren und allfällige Anträge stellen. Dem fehlbaren Mitglied kann ein Verweis erteilt werden. 29)
-1
-2
-
-V. Beiräte 30)
-§ 41a 31)
+VI. Verwaltungsrat der Sozialhilfe der Stadt Basel *
+§ 41b *
 
 …
 
-VI. Verwaltungsrat der Sozialhilfe der Stadt Basel 32)
-§ 41b 33)
+VII. Beratungsausschuss der Sozialhilfe der Stadt Basel *
+§ 41c *
 
 …
 
-VII. Beratungsausschuss der Sozialhilfe der Stadt Basel 34)
-§ 41c 35)
+§ 41d *
 
 …
 
-§ 41d 36)
-
-…
-
-VIII. Schlussbestimmungen 37)
+VIII. Schlussbestimmungen
 § 42
 
 Ausführungsbestimmungen
@@ -642,56 +590,853 @@ Aufhebung bisherigen Rechts
 
 Durch diese Geschäftsordnung wird diejenige vom 13. Dezember 1977 aufgehoben.
 
-§ 43a 38)
-
-25)
-26)
-27)
-28)
-29)
-30)
-31)
-32)
-33)
-34)
-35)
-36)
-37)
-38)
+§ 43a *
 
 …
 
-Fassung vom 20. Juni 2017, in Kraft seit 1. Januar 2018 (KB 28.10.2017)
-Fassung vom 20. Juni 2017, in Kraft seit 1. Januar 2018 (KB 28.10.2017)
-Fassung vom 20. Juni 2017, in Kraft seit 1. Januar 2018 (KB 28.10.2017)
-Eingefügt am 20. Juni 2017, in Kraft seit 1. Januar 2018 (KB 28.10.2017)
-Eingefügt am 20. Juni 2017, in Kraft seit 1. Januar 2018 (KB 28.10.2017)
-Abschn. V und § 41a (eingefügt durch BGB vom 27. 4. 1999, wodurch der bisherige Abschn. V zu Abschn. VI – jetzt Abschn. VIII – wurde)
-aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 41a (eingefügt durch BGB vom 27. 4. 1999) aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbe stimmung: Siehe Anhang.
-Aufgehoben am 28. März 2017, in Kraft seit 1. September 2017 (KB 24.05.2017)
-Aufgehoben am 28. März 2017, in Kraft seit 1. September 2017 (KB 24.05.2017)
-Abschn. VII aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 41c aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
-§ 41d aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
-Infolge Einfügung von neuen Abschn. wurde der bisherige Abschn. VI zu Abschn. VIII.
-§ 43a (eingefügt durch BGB vom 8. 11. 1994) aufgehoben durch BGB vom 27. 4. 1999 (wirksam seit 1. 1. 1999, publiziert am 12. 6. 1999).
-
-8
-
-Bürgergemeinderat: Geschäftsordnung
-
-BaB 152.100
-
 Schlussbestimmung
 Diese Geschäftsordnung ist zu publizieren; sie unterliegt dem Referendum.
-Der Bürgergemeinderat bestimmt den Zeitpunkt der Wirksamkeit. 39)
+Der Bürgergemeinderat bestimmt den Zeitpunkt der Wirksamkeit. 2)
 
-39)
+2)
 
 Wirksam seit 12. 11. 1986.
 
+8
+
+BaB 152.100
+
+Bürgergemeinderat: Geschäftsordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+09.09.1986
+
+12.11.1986
+
+Erlass
+
+Erstfassung
+
+KB 27.09.1986
+
+07.05.1991
+
+15.06.1991
+
+§ 39 Abs. 4
+
+geändert
+
+-
+
+07.05.1991
+
+15.06.1991
+
+§ 39a
+
+eingefügt
+
+-
+
+08.12.1992
+
+13.02.1993
+
+§ 32
+
+aufgehoben
+
+-
+
+08.12.1992
+
+13.02.1993
+
+§ 35 Abs. 1
+
+geändert
+
+-
+
+27.04.1999
+
+01.01.1999
+
+§ 43a
+
+aufgehoben
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 13
+
+totalrevidiert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 14
+
+totalrevidiert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 15
+
+totalrevidiert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 28
+
+totalrevidiert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 30
+
+totalrevidiert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 34
+
+totalrevidiert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 36
+
+aufgehoben
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 37
+
+aufgehoben
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 39 Abs. 2
+
+geändert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 39 Abs. 3
+
+aufgehoben
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 39a Abs. 1
+
+geändert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 40 Abs. 2
+
+geändert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 40 Abs. 3
+
+aufgehoben
+
+-
+
+02.11.2004
+
+06.09.2005
+
+Titel V.
+
+aufgehoben
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 41a
+
+aufgehoben
+
+-
+
+02.11.2004
+
+06.09.2005
+
+Titel VII.
+
+aufgehoben
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 41c
+
+aufgehoben
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 41d
+
+aufgehoben
+
+-
+
+19.06.2012
+
+31.07.2012
+
+§ 39b
+
+eingefügt
+
+-
+
+11.12.2012
+
+15.01.2013
+
+§ 7 Abs. 2
+
+eingefügt
+
+-
+
+28.03.2017
+
+01.09.2017
+
+Titel VI.
+
+aufgehoben
+
+KB 24.05.2017
+
+28.03.2017
+
+01.09.2017
+
+§ 41b
+
+aufgehoben
+
+KB 24.05.2017
+
+20.06.2017
+
+01.01.2018
+
+§ 4 Abs. 1
+
+geändert
+
+KB 28.10.2017
+
+20.06.2017
+
+01.01.2018
+
+§ 5 Abs. 1
+
+geändert
+
+KB 28.10.2017
+
+20.06.2017
+
+01.01.2018
+
+§ 41
+
+Titel geändert
+
+KB 28.10.2017
+
+20.06.2017
+
+01.01.2018
+
+§ 41 Abs. 1
+
+geändert
+
+KB 28.10.2017
+
+20.06.2017
+
+01.01.2018
+
+§ 41 Abs. 2
+
+geändert
+
+KB 28.10.2017
+
+20.06.2017
+
+01.01.2018
+
+§ 41 Abs. 3
+
+eingefügt
+
+KB 28.10.2017
+
+20.06.2017
+
+01.01.2018
+
+§ 41 Abs. 4
+
+eingefügt
+
+KB 28.10.2017
+
+16.06.2020
+
+01.10.2020
+
+§ 29 Abs. 2
+
+geändert
+
+KB 27.06.2020
+
+07.12.2021
+
+01.03.2022
+
+§ 1a
+
+eingefügt
+
+KB 22.12.2021
+
+20.06.2023
+
+01.09.2023
+
+§ 24
+
+Titel geändert
+
+KB 24.06.2023
+
+20.06.2023
+
+01.09.2023
+
+§ 24 Abs. 1
+
+geändert
+
+KB 24.06.2023
+
+20.06.2023
+
+01.09.2023
+
+§ 41 Abs. 2
+
+geändert
+
+KB 24.06.2023
+
 9
+
+BaB 152.100
+
+Bürgergemeinderat: Geschäftsordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+09.09.1986
+
+12.11.1986
+
+Erstfassung
+
+KB 27.09.1986
+
+§ 1a
+
+07.12.2021
+
+01.03.2022
+
+eingefügt
+
+KB 22.12.2021
+
+§ 4 Abs. 1
+
+20.06.2017
+
+01.01.2018
+
+geändert
+
+KB 28.10.2017
+
+§ 5 Abs. 1
+
+20.06.2017
+
+01.01.2018
+
+geändert
+
+KB 28.10.2017
+
+§ 7 Abs. 2
+
+11.12.2012
+
+15.01.2013
+
+eingefügt
+
+-
+
+§ 13
+
+02.11.2004
+
+06.09.2005
+
+totalrevidiert
+
+-
+
+§ 14
+
+02.11.2004
+
+06.09.2005
+
+totalrevidiert
+
+-
+
+§ 15
+
+02.11.2004
+
+06.09.2005
+
+totalrevidiert
+
+-
+
+§ 24
+
+20.06.2023
+
+01.09.2023
+
+Titel geändert
+
+KB 24.06.2023
+
+§ 24 Abs. 1
+
+20.06.2023
+
+01.09.2023
+
+geändert
+
+KB 24.06.2023
+
+§ 28
+
+02.11.2004
+
+06.09.2005
+
+totalrevidiert
+
+-
+
+§ 29 Abs. 2
+
+16.06.2020
+
+01.10.2020
+
+geändert
+
+KB 27.06.2020
+
+§ 30
+
+02.11.2004
+
+06.09.2005
+
+totalrevidiert
+
+-
+
+§ 32
+
+08.12.1992
+
+13.02.1993
+
+aufgehoben
+
+-
+
+§ 34
+
+02.11.2004
+
+06.09.2005
+
+totalrevidiert
+
+-
+
+§ 35 Abs. 1
+
+08.12.1992
+
+13.02.1993
+
+geändert
+
+-
+
+§ 36
+
+02.11.2004
+
+06.09.2005
+
+aufgehoben
+
+-
+
+§ 37
+
+02.11.2004
+
+06.09.2005
+
+aufgehoben
+
+-
+
+§ 39 Abs. 2
+
+02.11.2004
+
+06.09.2005
+
+geändert
+
+-
+
+§ 39 Abs. 3
+
+02.11.2004
+
+06.09.2005
+
+aufgehoben
+
+-
+
+§ 39 Abs. 4
+
+07.05.1991
+
+15.06.1991
+
+geändert
+
+-
+
+§ 39a
+
+07.05.1991
+
+15.06.1991
+
+eingefügt
+
+-
+
+§ 39a Abs. 1
+
+02.11.2004
+
+06.09.2005
+
+geändert
+
+-
+
+§ 39b
+
+19.06.2012
+
+31.07.2012
+
+eingefügt
+
+-
+
+§ 40 Abs. 2
+
+02.11.2004
+
+06.09.2005
+
+geändert
+
+-
+
+§ 40 Abs. 3
+
+02.11.2004
+
+06.09.2005
+
+aufgehoben
+
+-
+
+§ 41
+
+20.06.2017
+
+01.01.2018
+
+Titel geändert
+
+KB 28.10.2017
+
+§ 41 Abs. 1
+
+20.06.2017
+
+01.01.2018
+
+geändert
+
+KB 28.10.2017
+
+§ 41 Abs. 2
+
+20.06.2017
+
+01.01.2018
+
+geändert
+
+KB 28.10.2017
+
+§ 41 Abs. 2
+
+20.06.2023
+
+01.09.2023
+
+geändert
+
+KB 24.06.2023
+
+§ 41 Abs. 3
+
+20.06.2017
+
+01.01.2018
+
+eingefügt
+
+KB 28.10.2017
+
+§ 41 Abs. 4
+
+20.06.2017
+
+01.01.2018
+
+eingefügt
+
+KB 28.10.2017
+
+Titel V.
+
+02.11.2004
+
+06.09.2005
+
+aufgehoben
+
+-
+
+§ 41a
+
+02.11.2004
+
+06.09.2005
+
+aufgehoben
+
+-
+
+Titel VI.
+
+28.03.2017
+
+01.09.2017
+
+aufgehoben
+
+KB 24.05.2017
+
+§ 41b
+
+28.03.2017
+
+01.09.2017
+
+aufgehoben
+
+KB 24.05.2017
+
+Titel VII.
+
+02.11.2004
+
+06.09.2005
+
+aufgehoben
+
+-
+
+§ 41c
+
+02.11.2004
+
+06.09.2005
+
+aufgehoben
+
+-
+
+§ 41d
+
+02.11.2004
+
+06.09.2005
+
+aufgehoben
+
+-
+
+§ 43a
+
+27.04.1999
+
+01.01.1999
+
+aufgehoben
+
+-
+
+10
 
 Bürgergemeinderat: Geschäftsordnung
 
