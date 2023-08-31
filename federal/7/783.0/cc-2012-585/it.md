@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/585"
 title: "Legge del 17 dicembre 2010 sulle poste (LPO)"
 short: "LPO"
 lang: "it"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/585/20121001/it/xml/fedlex-data-admin-ch-eli-cc-2012-585-20121001-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/585/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2012-585-20230901-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge<br>sulle poste
 
 (LPO)
 
-del 17 dicembre 2010 (Stato 1° ottobre 2012)
+del 17 dicembre 2010 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -334,25 +334,25 @@ Se accerta una violazione del diritto, essa può:
 
 ###### Art. 26 Assistenza amministrativa
 
-<sup>1</sup> La PostCom e le altre autorità incaricate dell’esecuzione della presente legge trasmettono alle altre autorità federali e cantonali i dati di cui queste necessitano per adempiere i loro compiti legali. Sono inclusi anche i dati personali degni di particolare protezione e i profili della personalità ottenuti nell’ambito di procedimenti amministrativi o di procedimenti penali amministrativi.
+<sup>1</sup> La PostCom e le altre autorità incaricate dell’esecuzione della presente legge trasmettono alle altre autorità federali e cantonali i dati di cui queste necessitano per adempiere i loro compiti legali, inclusi i dati personali degni di particolare protezione raccolti nell’ambito di procedimenti amministrativi o di procedimenti penali amministrativi.[^9]
 
 <sup>2</sup>
 
-Salvo diversa disposizione di accordi internazionali, la PostCom può trasmettere dati alle autorità di vigilanza estere incaricate di compiti nel settore postale, inclusi i dati personali degni di particolare protezione e i profili della personalità ottenuti nell’ambito di procedimenti amministrativi o di procedimenti penali amministrativi, a condizione che queste autorità:
+Salvo diversa disposizione di accordi internazionali, la PostCom può trasmettere dati alle autorità di vigilanza estere incaricate di compiti nel settore postale, inclusi i dati personali degni di particolare protezione raccolti nell’ambito di procedimenti amministrativi o di procedimenti penali amministrativi, a condizione che queste autorità:[^10]
 
 - a. utilizzino i dati esclusivamente per esercitare la vigilanza sui fornitori di servizi postali e osservare il mercato;
 - b. siano vincolate al segreto d’ufficio o al segreto professionale;
 - c. trasmettano i dati ad autorità e organi incaricati di compiti di vigilanza nell’interesse pubblico, solo previa approvazione della PostCom, salvo che vi sia un’autorizzazione generale prevista da un trattato internazionale.
 
-<sup>3</sup> I servizi della Confederazione e dei Cantoni sono tenuti a collaborare agli accertamenti della PostCom e a mettere a disposizione la necessaria documentazione. Sono inclusi anche i dati personali degni di particolare protezione e i profili della personalità ottenuti nell’ambito di procedimenti amministrativi o di procedimenti penali amministrativi.
+<sup>3</sup> I servizi della Confederazione e dei Cantoni sono tenuti a collaborare agli accertamenti della PostCom e a mettere a disposizione la necessaria documentazione. Sono inclusi anche i dati personali degni di particolare protezione raccolti nell’ambito di procedimenti amministrativi o di procedimenti penali amministrativi.[^11]
 
 ###### Art. 27 Segreto d’affari e segreto professionale
 
 La PostCom non può rivelare segreti d’affari e segreti professionali.
 
-###### Art. 28 Trattamento di dati personali
+###### Art. 28[^12] Trattamento di dati personali
 
-Per adempiere i loro compiti legali, la PostCom e l’organo di conciliazione possono trattare profili della personalità e dati personali, inclusi i dati degni di particolare protezione, concernenti procedimenti e sanzioni penali.
+Per adempiere i loro compiti legali, la PostCom e l’organo di conciliazione possono trattare dati personali, inclusi i dati personali degni di particolare protezione concernenti procedimenti e sanzioni penali.
 
 ## Sezione 5: Organo di conciliazione
 
@@ -391,7 +391,7 @@ Per adempiere i loro compiti legali, la PostCom e l’organo di conciliazione po
 
 <sup>3</sup> Il Consiglio federale può comminare multe sino a 10 000 franchi per le infrazioni alle disposizioni d’esecuzione.
 
-<sup>4</sup> Le contravvenzioni sono perseguite e giudicate dalla PostCom secondo le disposizioni della legge federale del 22 marzo 1974[^9] sul diritto penale amministrativo.
+<sup>4</sup> Le contravvenzioni sono perseguite e giudicate dalla PostCom secondo le disposizioni della legge federale del 22 marzo 1974[^13] sul diritto penale amministrativo.
 
 # Capitolo 3: Servizio universale nel settore del traffico dei pagamenti
 
@@ -438,7 +438,7 @@ Esso può delegare la facoltà di concludere accordi dal contenuto tecnico e amm
 
 ###### Art. 37 Concessioni secondo il diritto anteriore
 
-<sup>1</sup> Le concessioni rilasciate dal Consiglio federale in virtù dell’articolo 5 della legge del 30 aprile 1997[^10] sulle poste rimangono valide fino alla loro scadenza.
+<sup>1</sup> Le concessioni rilasciate dal Consiglio federale in virtù dell’articolo 5 della legge del 30 aprile 1997[^14] sulle poste rimangono valide fino alla loro scadenza.
 
 <sup>2</sup> Le prescrizioni della presente legge si applicano alle concessioni secondo il diritto anteriore, per quanto non siano in contraddizione con queste ultime.
 
@@ -460,9 +460,7 @@ Il coordinamento è disciplinato nell’allegato cifra II numero 5.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 2012[^11]
-
-L’articolo 16 capoverso 7 entra retroattivamente in vigore il 1° gennaio 2012.
+Data dell’entrata in vigore: 1° ottobre 2012[^15]<br>L’articolo 16 capoverso 7 entra retroattivamente in vigore il 1° gennaio 2012.
 
 Allegato
 
@@ -472,13 +470,13 @@ Allegato
 
 I
 
-La legge del 30 aprile 1997[^12] sulle poste è abrogata.
+La legge del 30 aprile 1997[^16] sulle poste è abrogata.
 
 II
 
 Le leggi federali qui appresso sono modificate come segue:
 
-…[^13]
+...[^17]
 
 [^1]: RS 101
 [^2]: FF 2009 4493
@@ -488,8 +486,12 @@ Le leggi federali qui appresso sono modificate come segue:
 [^6]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 [^7]: Cpv. in vigore dopo il 1° gen. 2012.
 [^8]: RS 172.021
-[^9]: RS 313.0
-[^10]: [RU 1997 2452, 2003 4297]
-[^11]: DCF 29 ago. 2012
-[^12]: [RU 1997 2452, 2000 2355 all. n. 23, 2003 4297, 2006 2197 all. n. 85, 2007 5645]
-[^13]: Le modifiche possono essere consultate alla RU 2012 4993.
+[^9]: Nuovo testo giusta l’all. 1 n. II 67 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^10]: Nuovo testo giusta l’all. 1 n. II 67 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^11]: Nuovo testo del per. giusta l’all. 1 n. II 67 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^12]: Nuovo testo giusta l’all. 1 n. II 67 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^13]: RS 313.0
+[^14]: [RU 1997 2452, 2003 4297]
+[^15]: DCF 29 ago. 2012.
+[^16]: [RU 1997 2452, 2000 2355 all. n. 23, 2003 4297, 2006 2197 all. n. 85, 2007 5645]
+[^17]: Le mod. possono essere consultate alla RU 2012 4993.
