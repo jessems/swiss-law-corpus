@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/249"
 title: "Loi du 18 mars 2005 sur les douanes (LD)"
 short: "LD"
 lang: "fr"
-version: "2022-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20220901/fr/xml/fedlex-data-admin-ch-eli-cc-2007-249-20220901-fr-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2007-249-20230901-fr-xml-12.xml"
 format: "akn"
 ---
 
 631.0
 
-Loi<br>sur les douanes<sup>[^1]∗</sup>
+Loi<br>sur les douanes[^1]*
 
 (LD)
 
-du 18 mars 2005 (État le 1<sup>er</sup> septembre 2022)
+du 18 mars 2005 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -315,7 +315,8 @@ Sont assujettis à l’obligation de déclarer:
 
 ###### Art. 27 Destination douanière
 
-- [tab] En choisissant la destination douanière, la personne assujettie à l’obligation de déclarer établit si la marchandise est:
+En choisissant la destination douanière, la personne assujettie à l’obligation de déclarer établit si la marchandise est:
+
 - a. placée sous un régime douanier (art. 47 à 61);
 - b. placée dans un dépôt franc sous douane (art. 62 à 67);
 - c. réexportée hors du territoire douanier;
@@ -429,7 +430,9 @@ Le bureau de douane donne suite à la demande si la personne assujettie à l’o
 
 ###### Art. 38 Décision de taxation
 
-Le bureau de douane fixe les droits de douane, établit la décision de taxation et la notifie à la personne assujettie à l’obligation de déclarer.
+<sup>1</sup> Le bureau de douane fixe les droits de douane, établit la décision de taxation et la notifie à la personne assujettie à l’obligation de déclarer.
+
+<sup>2</sup> Il peut rendre des décisions de taxation sous la forme d’une décision individuelle automatisée au sens de l’art. 21 de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^19].[^20]
 
 ###### Art. 39 Taxation provisoire
 
@@ -472,7 +475,7 @@ Le Conseil fédéral peut prévoir des simplifications de la procédure douaniè
 
 <sup>3</sup> Les simplifications de la procédure douanière ne sont admises que si la sécurité douanière n’est pas compromise, en particulier si le montant des droits de douane n’est pas diminué.
 
-###### Art. 42a[^19] Opérateurs économiques agréés
+###### Art. 42a[^21] Opérateurs économiques agréés
 
 <sup>1</sup>
 
@@ -485,7 +488,7 @@ L’OFDF octroie, sur demande, aux personnes domiciliées dans le territoire dou
 
 <sup>2</sup> Le Conseil fédéral règle les conditions et les modalités de la procédure d’autorisation.
 
-<sup>2bis</sup> Le Conseil fédéral est habilité à conclure seul des traités internationaux portant exclusivement sur la reconnaissance mutuelle du statut d’opérateur économique agréé.[^20]
+<sup>2bis</sup> Le Conseil fédéral est habilité à conclure seul des traités internationaux portant exclusivement sur la reconnaissance mutuelle du statut d’opérateur économique agréé.[^22]
 
 <sup>3</sup> L’OFDF peut effectuer des contrôles de l’exploitation commerciale des requérants et des opérateurs économiques agréés.
 
@@ -504,7 +507,7 @@ Le trafic dans la zone frontière est l’importation ou l’exportation à l’
 
 <sup>4</sup> Le Conseil fédéral règle la procédure douanière applicable au trafic dans la zone frontière.
 
-###### Art. 44[^21] Trafic par rail, bateau et air
+###### Art. 44[^23] Trafic par rail, bateau et air
 
 <sup>1</sup> Le Conseil fédéral règle la procédure douanière applicable au trafic par rail, par bateau et par air.
 
@@ -734,7 +737,7 @@ Le régime du perfectionnement passif implique:
 
 ###### Art. 61
 
-<sup>1</sup> Les marchandises en libre pratique qui doivent être acheminées vers le territoire douanier étranger ou dans une boutique hors taxes suisse doivent être déclarées pour placement sous le régime de l’exportation. [^22]
+<sup>1</sup> Les marchandises en libre pratique qui doivent être acheminées vers le territoire douanier étranger ou dans une boutique hors taxes suisse doivent être déclarées pour placement sous le régime de l’exportation. [^24]
 
 <sup>2</sup>
 
@@ -745,7 +748,7 @@ Le régime de l’exportation implique:
 - c. une déclaration de la personne assujettie à l’obligation de déclarer assurant que l’exportation des marchandises ne fait pas l’objet d’une interdiction ou d’une restriction;
 - d. l’application des actes législatifs de la Confédération autres que douaniers.
 
-<sup>3</sup> Le régime de l’exportation est réputé apuré lorsque les marchandises ont été acheminées réglementairement vers le territoire douanier étranger, dans un dépôt franc sous douane ou dans une boutique hors taxes suisse, ou placées sous le régime du transit. [^23]
+<sup>3</sup> Le régime de l’exportation est réputé apuré lorsque les marchandises ont été acheminées réglementairement vers le territoire douanier étranger, dans un dépôt franc sous douane ou dans une boutique hors taxes suisse, ou placées sous le régime du transit. [^25]
 
 <sup>4</sup> Si le régime de l’exportation n’est pas apuré, il peut être révoqué.
 
@@ -853,23 +856,23 @@ Est débiteur de la dette douanière:
 - a. la personne qui conduit ou fait conduire les marchandises à travers la frontière douanière;
 - b. la personne assujettie à l’obligation de déclarer ou son mandataire;
 - c. la personne pour le compte de laquelle les marchandises sont importées ou exportées;
-- d.[^24] ...
+- d.[^26] ...
 
-<sup>3</sup> Les débiteurs répondent solidairement de la dette douanière. Le recours entre eux est régi par les dispositions du code des obligations[^25].
+<sup>3</sup> Les débiteurs répondent solidairement de la dette douanière. Le recours entre eux est régi par les dispositions du code des obligations[^27].
 
 <sup>4</sup>
 
 Les personnes qui établissent professionnellement des déclarations en douane ne répondent pas solidairement:
 
 - a. si la dette douanière est payée par prélèvement sur le compte de l’importateur en procédure centralisée de décompte de l’OFDF (PCD);
-- b. si la dette douanière résulte de la notification d’une décision de perception subséquente selon la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^26] et qu’aucune infraction à la législation administrative fédérale ne peut être imputée à la personne qui a établi professionnellement la déclaration en douane; dans les cas de peu de gravité, le montant de la responsabilité solidaire peut être réduit.
+- b. si la dette douanière résulte de la notification d’une décision de perception subséquente selon la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^28] et qu’aucune infraction à la législation administrative fédérale ne peut être imputée à la personne qui a établi professionnellement la déclaration en douane; dans les cas de peu de gravité, le montant de la responsabilité solidaire peut être réduit.
 
 <sup>4bis</sup>
 
 Ne répondent pas non plus solidairement les entreprises de transport et leurs employés si l’entreprise de transport concernée n’a pas été chargée de la déclaration en douane et si l’employé compétent n’est pas en mesure de discerner si la marchandise a été déclarée correctement:
 
 - a. parce qu’il n’a pas pu consulter les papiers d’accompagnement et examiner le chargement, ou
-- b. parce que la marchandise a été taxée à tort au taux du contingent tarifaire ou qu’une préférence tarifaire ou un allégement douanier a été accordé à tort à la marchandise.[^27]
+- b. parce que la marchandise a été taxée à tort au taux du contingent tarifaire ou qu’une préférence tarifaire ou un allégement douanier a été accordé à tort à la marchandise.[^29]
 
 <sup>5</sup> La dette douanière passe aux héritiers du débiteur même si elle n’était pas encore fixée au moment du décès. Les héritiers répondent solidairement de la dette du défunt à concurrence de leur part héréditaire, y compris les avances d’hoirie.
 
@@ -916,7 +919,7 @@ L’intérêt n’est pas dû:
 
 <sup>3</sup> L’interruption et la suspension ont effet à l’égard de tous les débiteurs.
 
-<sup>4</sup> La dette douanière se prescrit dans tous les cas par quinze ans à compter de la fin de l’année civile durant laquelle elle a pris naissance. Des délais de prescription plus longs selon les art. 11 et 12 DPA[^28] sont réservés.
+<sup>4</sup> La dette douanière se prescrit dans tous les cas par quinze ans à compter de la fin de l’année civile durant laquelle elle a pris naissance. Des délais de prescription plus longs selon les art. 11 et 12 DPA[^30] sont réservés.
 
 ## Chapitre 2 Garantie de la créance douanière
 
@@ -970,7 +973,7 @@ Le cautionnement douanier en tant que cautionnement solidaire garantit:
 
 <sup>1</sup> Le statut juridique du débiteur et de la caution envers la Confédération est régi par les dispositions de la présente loi.
 
-<sup>2</sup> Au surplus, les dispositions du code des obligations[^29] s’appliquent.
+<sup>2</sup> Au surplus, les dispositions du code des obligations[^31] s’appliquent.
 
 ### Section 3 Décision de réquisition de sûretés et droit de gage douanier
 
@@ -980,7 +983,7 @@ Le cautionnement douanier en tant que cautionnement solidaire garantit:
 
 <sup>2</sup> Les recours contre des décisions de réquisition de sûretés n’ont pas d’effet suspensif.
 
-<sup>3</sup> La décision de réquisition de sûretés est assimilée à un jugement au sens de l’art. 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^30]. Elle est réputée ordonnance de séquestre au sens de l’art. 274 LP. L’opposition à l’ordonnance de séquestre est exclue.
+<sup>3</sup> La décision de réquisition de sûretés est assimilée à un jugement au sens de l’art. 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^32]. Elle est réputée ordonnance de séquestre au sens de l’art. 274 LP. L’opposition à l’ordonnance de séquestre est exclue.
 
 ###### Art. 82 Contenu du droit de gage douanier
 
@@ -1033,20 +1036,20 @@ L’OFDF ne perçoit pas de droits de douane ou en rembourse tout ou partie sur 
 
 <sup>2</sup>
 
-Sur demande, l’OFDF renonce totalement ou partiellement à faire valoir les créances visées à l’art. 12 DPA[^31] ou rembourse totalement ou partiellement les créances déjà acquittées:
+Sur demande, l’OFDF renonce totalement ou partiellement à faire valoir les créances visées à l’art. 12 DPA[^33] ou rembourse totalement ou partiellement les créances déjà acquittées:
 
 - a. si aucune faute n’est imputable au requérant, et
 - b.
   si la créance ou le non-remboursement:
   - 1. représenterait, du fait de circonstances particulières, une charge disproportionnée pour le requérant, ou
-  - 2. apparaît manifestement choquant.[^32]
+  - 2. apparaît manifestement choquant.[^34]
 
 <sup>3</sup>
 
 Les demandes doivent être présentées comme suit:
 
 - a. les demandes visées à l’al. 1: à l’organe qui a procédé à la taxation, dans un délai d’un an à compter de l’entrée en force de la décision de taxation; pour les taxations assorties d’une obligation de paiement conditionnelle, le délai est d’un an à compter de l’apurement du régime douanier choisi;
-- b. les demandes visées à l’al. 2: à la Direction générale des douanes, dans un délai d’un an à compter de l’entrée en force de la décision.[^33]
+- b. les demandes visées à l’al. 2: à la Direction générale des douanes, dans un délai d’un an à compter de l’entrée en force de la décision.[^35]
 
 ## Chapitre 4 Recouvrement des créances douanières
 
@@ -1068,22 +1071,22 @@ Le gage douanier peut être réalisé:
 L’OFDF ne peut réaliser le gage de gré à gré qu’avec l’accord du propriétaire du gage, à moins:
 
 - a. que le gage n’ait pas pu être vendu aux enchères, ou
-- b. que la valeur du gage n’excède pas 5000 francs et que le propriétaire du gage ne soit pas connu.[^34]
+- b. que la valeur du gage n’excède pas 5000 francs et que le propriétaire du gage ne soit pas connu.[^36]
 
 <sup>5</sup>
 
 Le Conseil fédéral règle:
 
 - a. les conditions supplémentaires auxquelles l’OFDF peut réaliser le gage de gré à gré;
-- b. les cas dans lesquels l’OFDF peut renoncer à une réalisation du gage douanier.[^35]
+- b. les cas dans lesquels l’OFDF peut renoncer à une réalisation du gage douanier.[^37]
 
-<sup>6</sup> L’OFDF peut vendre en bourse des titres déposés.[^36]
+<sup>6</sup> L’OFDF peut vendre en bourse des titres déposés.[^38]
 
 ###### Art. 88 Poursuite pour dettes
 
 <sup>1</sup>
 
-La poursuite par voie de saisie selon l’art. 42 LP[^37] est introduite:
+La poursuite par voie de saisie selon l’art. 42 LP[^39] est introduite:
 
 - a. lorsqu’une créance douanière exécutoire n’est pas garantie par un gage douanier réalisable ou qu’elle n’est pas couverte intégralement par la réalisation du gage, et
 - b. lorsque le délai de paiement imparti au débiteur ou à la caution est échu.
@@ -1119,31 +1122,31 @@ L’OFDF peut percevoir des émoluments pour:
 
 <sup>2</sup> La disposition concernant la remise des droits de douane (art. 86) ne s’applique aux autres redevances dues en vertu d’une loi fédérale autre que douanière que si cet acte le prévoit.
 
-# Titre 5 Office fédéral de la douane et de la sécurité des frontières[^38]
+# Titre 5 Office fédéral de la douane et de la sécurité des frontières[^40]
 
 ## Chapitre 1 Organisation et personnel
 
-###### Art. 91 OFDF[^39]
+###### Art. 91 OFDF[^41]
 
 <sup>1</sup> L’OFDF est constitué de la Direction générale des douanes, des directions d’arrondissement et des bureaux de douane.
 
 <sup>2</sup> Le Corps des gardes-frontière est une formation armée et portant l’uniforme.
 
-###### Art. 91a[^40] Assermentation
+###### Art. 91a[^42] Assermentation
 
 <sup>1</sup> L’OFDF désigne le personnel autorisé à faire usage de la contrainte et de mesures policières et à exercer les compétences prévues aux art. 101 à 105.
 
 <sup>2</sup> Le personnel visé à l’al. 1 fait le serment de remplir en conscience les devoirs de sa charge. Une promesse solennelle peut être faite en lieu et place du serment.
 
-<sup>3</sup> Le refus de prêter serment ou de faire la promesse solennelle peut entraîner une résiliation ordinaire au sens de l’art. 10, al. 3, let. a, de la loi du 24 mars 2000 sur le personnel de la Confédération[^41].
+<sup>3</sup> Le refus de prêter serment ou de faire la promesse solennelle peut entraîner une résiliation ordinaire au sens de l’art. 10, al. 3, let. a, de la loi du 24 mars 2000 sur le personnel de la Confédération[^43].
 
-###### Art. 92 Engagements à l’étranger[^42]
+###### Art. 92 Engagements à l’étranger[^44]
 
 <sup>1</sup> L’OFDF peut participer à des missions à l’étranger dans le cadre de mesures internationales.
 
 <sup>2</sup> La participation du personnel de l’OFDF à ces missions est volontaire.
 
-<sup>3</sup> L’OFDF peut, dans le cadre de mesures internationales, mettre du matériel de surveillance des frontières à la disposition d’États étrangers et de l’agence de l’Union européenne compétente en matière de surveillance des frontières extérieures Schengen.[^43]
+<sup>3</sup> L’OFDF peut, dans le cadre de mesures internationales, mettre du matériel de surveillance des frontières à la disposition d’États étrangers et de l’agence de l’Union européenne compétente en matière de surveillance des frontières extérieures Schengen.[^45]
 
 <sup>4</sup>
 
@@ -1151,9 +1154,9 @@ Il peut engager des agents de liaison à l’étranger et les charger des tâche
 
 - a. collecte d’informations stratégiques, tactiques et opérationnelles dont il a besoin pour remplir ses tâches légales;
 - b. échange d’informations entre les autorités partenaires dans l’État d’accueil et auprès des organisations internationales ainsi que des autorités suisses;
-- c. promotion de la coopération policière et judiciaire.[^44]
+- c. promotion de la coopération policière et judiciaire.[^46]
 
-<sup>5</sup> Il peut, en accord avec l’Office fédéral de la police (fedpol), déléguer des tâches de ses propres agents de liaison aux agents de liaison de fedpol. Dans le cadre des tâches déléguées par l’OFDF, les agents de liaison de fedpol sont assimilés aux agents de liaison de l’OFDF en ce qui concerne l’accès aux systèmes d’information et le droit de traiter les données pour autant que cela soit nécessaire à l’accomplissement des tâches.[^45]
+<sup>5</sup> Il peut, en accord avec l’Office fédéral de la police (fedpol), déléguer des tâches de ses propres agents de liaison aux agents de liaison de fedpol. Dans le cadre des tâches déléguées par l’OFDF, les agents de liaison de fedpol sont assimilés aux agents de liaison de l’OFDF en ce qui concerne l’accès aux systèmes d’information et le droit de traiter les données pour autant que cela soit nécessaire à l’accomplissement des tâches.[^47]
 
 <sup>6</sup>
 
@@ -1161,9 +1164,9 @@ Le Conseil fédéral est autorisé à:
 
 - a. conclure des traités internationaux de coopération sur l’engagement de personnel de l’OFDF au sein de l’agence de l’Union européenne compétente en matière de surveillance des frontières extérieures Schengen;
 - b. convenir avec les autorités étrangères compétentes de l’engagement d’agents de liaison de l’OFDF;
-- c. régler l’étendue des tâches prévues à l’al. 4.[^46]
+- c. régler l’étendue des tâches prévues à l’al. 4.[^48]
 
-###### Art. 92a[^47] Compétences pour les interventions en Suisse
+###### Art. 92a[^49] Compétences pour les interventions en Suisse
 
 <sup>1</sup> Le Conseil fédéral est compétent pour l’approbation des interventions non armées, d’une durée de six mois au plus, de spécialistes étrangers de la protection des frontières, négociées chaque année avec l’Agence européenne de garde-frontières et de garde-côtes, aux frontières extérieures de l’Espace Schengen de la Suisse.
 
@@ -1185,17 +1188,17 @@ L’OFDF exécute la législation douanière et les traités internationaux dont
 
 <sup>1</sup> L’OFDF participe à l’exécution d’actes législatifs de la Confédération autres que douaniers si ces actes le prévoient.
 
-<sup>1bis</sup> Il soutient la lutte contre le blanchiment d’argent et le financement du terrorisme dans le cadre de ses tâches.[^48]
+<sup>1bis</sup> Il soutient la lutte contre le blanchiment d’argent et le financement du terrorisme dans le cadre de ses tâches.[^50]
 
 <sup>2</sup> Il déduit ses frais de perception du produit brut des redevances à affectation spéciale.
 
-###### Art. 96 Tâches de sécurité[^49]
+###### Art. 96 Tâches de sécurité[^51]
 
-<sup>1</sup> Dans le cadre de ses tâches douanières et autres que douanières, l’OFDF accomplit également des tâches de sécurité dans l’espace frontalier afin de contribuer à la sécurité intérieure du pays et à la protection de la population. Ces activités doivent être coordonnées avec celles qui sont accomplies par la police de la Confédération et des cantons.[^50]
+<sup>1</sup> Dans le cadre de ses tâches douanières et autres que douanières, l’OFDF accomplit également des tâches de sécurité dans l’espace frontalier afin de contribuer à la sécurité intérieure du pays et à la protection de la population. Ces activités doivent être coordonnées avec celles qui sont accomplies par la police de la Confédération et des cantons.[^52]
 
 <sup>2</sup> Les compétences des autorités de poursuite pénale et de la police de la Confédération et des cantons sont sauvegardées. L’art. 97 est réservé.
 
-###### Art. 97[^51] Transfert de tâches de police cantonales
+###### Art. 97[^53] Transfert de tâches de police cantonales
 
 <sup>1</sup> Sur demande d’un canton, le DFF peut conclure avec celui-ci une convention selon laquelle l’OFDF est habilité à accomplir des tâches de police liées à l’exécution d’actes législatifs de la Confédération autres que douaniers et déléguées aux cantons en vertu de la législation fédérale.
 
@@ -1227,9 +1230,9 @@ Pour exécuter les tâches qui lui sont confiées, en particulier pour garantir 
 - d. rechercher des personnes et des choses dans l’espace frontalier;
 - e. surveiller l’espace frontalier.
 
-<sup>1bis</sup> Dans la mesure où la présente loi ne contient pas de dispositions sur l’usage de la contrainte et de mesures policières, la loi du 20 mars 2008 sur l’usage de la contrainte[^52] est applicable.[^53]
+<sup>1bis</sup> Dans la mesure où la présente loi ne contient pas de dispositions sur l’usage de la contrainte et de mesures policières, la loi du 20 mars 2008 sur l’usage de la contrainte[^54] est applicable.[^55]
 
-<sup>2</sup> ...[^54]
+<sup>2</sup> ...[^56]
 
 ###### Art. 101 Interrogatoire et palpation
 
@@ -1259,14 +1262,14 @@ L’OFDF peut faire pratiquer une fouille corporelle ou un examen corporel sur u
 
 <sup>1</sup>
 
-L’OFDF peut établir l’identité d’une personne en la photographiant ou en relevant ses données biométriques:
+L’OFDF peut établir l’identité d’une personne en la photographiant ou en relevant ses données génétiques ou biométriques:[^57]
 
 - a. si cette personne est soupçonnée d’avoir commis ou de s’apprêter à commettre une infraction grave;
 - b. si un autre acte législatif prévoit l’établissement de l’identité de personnes.
 
-<sup>2</sup> Le Conseil fédéral détermine les données biométriques pouvant être relevées.
+<sup>2</sup> Le Conseil fédéral détermine les données génétiques et les données biométriques pouvant être relevées.[^58]
 
-###### Art. 104[^55] Mise en sûreté provisoire, restitution et confiscation
+###### Art. 104[^59] Mise en sûreté provisoire, restitution et confiscation
 
 <sup>1</sup>
 
@@ -1277,15 +1280,15 @@ L’OFDF peut provisoirement mettre en sûreté des objets et des valeurs patrim
 
 <sup>2</sup> Il transmet immédiatement les objets et les valeurs patrimoniales à l’autorité compétente. Celle-ci décide s’il faut ordonner le séquestre.
 
-<sup>3</sup> Si l’autorité compétente n’ordonne pas le séquestre, l’OFDF restitue à l’ayant droit les objets et valeurs patrimoniales se trouvant en sa possession. Si ce dernier ou son lieu de résidence n’est pas connu, l’art. 92 DPA[^56] s’applique par analogie.
+<sup>3</sup> Si l’autorité compétente n’ordonne pas le séquestre, l’OFDF restitue à l’ayant droit les objets et valeurs patrimoniales se trouvant en sa possession. Si ce dernier ou son lieu de résidence n’est pas connu, l’art. 92 DPA[^60] s’applique par analogie.
 
-<sup>4</sup> L’OFDF peut ordonner une confiscation autonome d’objets et de valeurs patrimoniales au sens des art. 69 et 70 du code pénal[^57]. La procédure est régie par l’art. 66 DPA.
+<sup>4</sup> L’OFDF peut ordonner une confiscation autonome d’objets et de valeurs patrimoniales au sens des art. 69 et 70 du code pénal[^61]. La procédure est régie par l’art. 66 DPA.
 
 ###### Art. 105 Conduite au poste de douane et arrestation provisoire
 
 <sup>1</sup> L’OFDF peut conduire au poste de douane aux fins de contrôle des personnes soupçonnées d’avoir commis ou de s’apprêter à commettre une infraction grave. Il peut les dénoncer à l’autorité compétente.
 
-<sup>2</sup> S’il y a péril en la demeure ou en cas de résistance, il peut arrêter provisoirement la personne conduite au poste selon l’art. 19 DPA[^58].
+<sup>2</sup> S’il y a péril en la demeure ou en cas de résistance, il peut arrêter provisoirement la personne conduite au poste selon l’art. 19 DPA[^62].
 
 <sup>3</sup> Il conduit immédiatement la personne arrêtée provisoirement à l’autorité compétente.
 
@@ -1293,7 +1296,7 @@ L’OFDF peut provisoirement mettre en sûreté des objets et des valeurs patrim
 
 <sup>1</sup>
 
-Le personnel du Corps des gardes-frontière peut faire usage d’armes au sens de l’art. 4, al. 1, de la loi du 20 juin 1997 sur les armes[^59] ou d’autres moyens d’autodéfense ou de contrainte nécessaires à l’exécution de son mandat:
+Le personnel du Corps des gardes-frontière peut faire usage d’armes au sens de l’art. 4, al. 1, de la loi du 20 juin 1997 sur les armes[^63] ou d’autres moyens d’autodéfense ou de contrainte nécessaires à l’exécution de son mandat:
 
 - a. en cas de légitime défense;
 - b. en cas de nécessité;
@@ -1312,7 +1315,7 @@ Le Conseil fédéral règle:
 
 <sup>2</sup> Il peut également perquisitionner, aux fins de contrôle, des fonds clos et des constructions contigus à la rive d’une eau frontière, hormis les logements.
 
-<sup>3</sup> Les conditions prévues à l’art. 48 DPA[^60] s’appliquent à la perquisition dans des logements et autres locaux ainsi que sur des fonds clos attenant à une maison ou dans des constructions.
+<sup>3</sup> Les conditions prévues à l’art. 48 DPA[^64] s’appliquent à la perquisition dans des logements et autres locaux ainsi que sur des fonds clos attenant à une maison ou dans des constructions.
 
 ###### Art. 108 Utilisation d’appareils de prises de vue, de relevé et d’autres appareils de surveillance
 
@@ -1337,11 +1340,9 @@ L’OFDF peut utiliser des appareils automatiques de prise de vue et de relevé,
 
 ###### Art. 110 Systèmes d’information de l’OFDF
 
-<sup>1</sup> L’OFDF peut traiter des données personnelles, y compris des données sensibles et des profils de la personnalité, lorsque cela est nécessaire à l’exécution des actes législatifs qu’il doit appliquer.
+<sup>1</sup>
 
-<sup>2</sup>
-
-Il peut gérer des systèmes d’information notamment pour:
+L’OFDF peut traiter des données personnelles, y compris des données sensibles, pour:
 
 - a. fixer et percevoir des redevances;
 - b. établir des analyses de risques;
@@ -1350,29 +1351,31 @@ Il peut gérer des systèmes d’information notamment pour:
 - e. établir des statistiques;
 - f. exécuter et analyser les activités de police dans le domaine du contrôle des personnes;
 - g. exécuter et analyser l’exécution des actes législatifs de la Confédération autres que douaniers;
-- h. exécuter et analyser les activités de lutte contre la criminalité.
+- h. exécuter et analyser les activités de lutte contre la criminalité.[^65]
 
-<sup>2bis</sup> Les systèmes d’information comportant des données personnelles, y compris des données sensibles, sont régis par les art. 110*a* à 110*f*.[^61]
+<sup>2</sup> Il peut gérer des systèmes d’information à cet effet. Il est en outre autorisé à faire du profilage, y compris du profilage à risque élevé, au sens de la LPD[^66] pour accomplir les tâches mentionnées à l’al. 1, let. a à c et e à h.[^67]
+
+<sup>2bis</sup> Les systèmes d’information comportant des données personnelles, y compris des données sensibles, sont régis par les art. 110*a* à 110*f*.[^68]
 
 <sup>3</sup>
 
-Le Conseil fédéral règle:[^62]
+Le Conseil fédéral règle:[^69]
 
 - a. l’organisation et l’exploitation des systèmes d’information;
 - b. les catalogues des données à saisir;
-- [tab] c.[^63] la reprise, dans un système d’information de l’OFDF, conformément à l’art. 111, al. 1, de données provenant d’autres systèmes d’information de la Confédération;
+- c.[^70] la reprise, dans un système d’information de l’OFDF, conformément à l’art. 111, al. 1, de données provenant d’autres systèmes d’information de la Confédération;
 - d. les autorisations de traitement;
-- d<sup>bis</sup>.[^64] la collecte et la communication des données visée aux art. 112 et 113;
+- d<sup>bis</sup>.[^71] la collecte et la communication des données visée aux art. 112 et 113;
 - e. la durée de conservation;
 - f. l’archivage et la destruction des données.
 
-###### Art. 110a[^65] Système d’information en matière pénale
+###### Art. 110a[^72] Système d’information en matière pénale
 
 <sup>1</sup> L’OFDF exploite un système d’information pour la poursuite et le jugement des auteurs d’infractions ainsi que pour le traitement des demandes d’assistance administrative et d’entraide judiciaire.
 
 <sup>2</sup>
 
-Le système d’information sert à l’exécution de la présente loi, de la DPA[^66] et de la loi du 20 mars 1981 sur l’entraide pénale internationale[^67], en particulier pour:
+Le système d’information sert à l’exécution de la présente loi, de la DPA[^73] et de la loi du 20 mars 1981 sur l’entraide pénale internationale[^74], en particulier pour:
 
 - a. la constatation d’infractions et la poursuite de leurs auteurs;
 - b. l’octroi de l’entraide judiciaire et de l’assistance administrative nationales et internationales;
@@ -1385,13 +1388,13 @@ Le système d’information sert à l’exécution de la présente loi, de la DP
 Le système d’information permet de traiter les données sensibles suivantes:
 
 - a. les indications permettant d’identifier une personne, de la localiser et de prendre contact avec elle;
-- b. les indications relatives à l’appartenance religieuse ainsi que des profils de la personnalité au sens de l’art. 3, let. d, de la loi fédérale du 19 juin 1992 sur la protection des données[^68], pour autant que cela soit nécessaire, à titre exceptionnel, à la poursuite pénale;
+- b.[^75] les indications relatives à l’appartenance religieuse, pour autant que cela soit nécessaire, à titre exceptionnel, à la poursuite pénale;
 - c. les indications relatives au soupçon d’infractions;
 - d. les indications relatives aux éléments objectifs d’infractions ainsi qu’aux objets et moyens de preuve séquestrés;
 - e. les indications relatives au déroulement de procédures pénales et de procédures d’assistance administrative et d’entraide judiciaire;
 - f. les indications relatives à la perception ou à la garantie des redevances, amendes et peines concernées.
 
-###### Art. 110b[^69] Système d’information pour la gestion des résultats des contrôles douaniers
+###### Art. 110b[^76] Système d’information pour la gestion des résultats des contrôles douaniers
 
 <sup>1</sup> L’OFDF exploite un système d’information pour la gestion des résultats des contrôles douaniers.
 
@@ -1412,7 +1415,7 @@ Le système d’information permet de traiter les données sensibles suivantes:
 - c. les indications relatives aux mesures de droit administratif pouvant être prises ou ayant été ordonnées;
 - d. les indications relatives à la procédure pénale éventuellement entraînée par le contrôle douanier.
 
-###### Art. 110c[^70] Système d’information pour l’établissement d’analyses des risques
+###### Art. 110c[^77] Système d’information pour l’établissement d’analyses des risques
 
 <sup>1</sup> Le centre de situation et d’analyse de l’OFDF exploite un système d’information pour l’établissement d’analyses des risques.
 
@@ -1436,7 +1439,7 @@ Le système d’information permet de traiter les données sensibles suivantes:
 
 <sup>4</sup> Les résultats des analyses des risques peuvent être rendus accessibles à des personnes autorisées sur les pages Intranet de l’OFDF.
 
-###### Art. 110d[^71] Système d’information pour le soutien à la conduite
+###### Art. 110d[^78] Système d’information pour le soutien à la conduite
 
 <sup>1</sup> L’OFDF exploite un système d’information pour le soutien à la conduite.
 
@@ -1450,7 +1453,7 @@ Le système d’information permet de traiter les données personnelles, y compr
 - b. les indications relatives aux événements traités par les centrales d’engagement;
 - c. les indications relatives aux ressources de l’OFDF et des autorités concernées.
 
-###### Art. 110e[^72] Système d’information pour la documentation de l’activité du Corps des gardes-frontière
+###### Art. 110e[^79] Système d’information pour la documentation de l’activité du Corps des gardes-frontière
 
 <sup>1</sup> L’OFDF exploite un système d’information pour la documentation de l’activité du Corps des gardes-frontière et l’établissement des statistiques et des analyses des risques.
 
@@ -1472,11 +1475,11 @@ Ont accès en ligne aux données visées à l’al. 2, let. a à c, les personne
   les collaborateurs de l’Office fédéral de la police compétents en matière:
   - 1. de lutte contre la criminalité, en particulier contre les infractions dont la poursuite relève de la Confédération,
   - 2. de lutte contre le blanchiment d’argent et le financement du terrorisme;
-- b. les collaborateurs du Secrétariat d’État aux migrations compétents en matière d’exécution de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration[^73] et de la loi du 26 juin 1998 sur l’asile[^74].
+- b. les collaborateurs du Secrétariat d’État aux migrations compétents en matière d’exécution de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration[^80] et de la loi du 26 juin 1998 sur l’asile[^81].
 
 <sup>4</sup> Dans le cadre de conventions au sens de l’art. 97, l’accès en ligne aux données visées à l’al. 2, let. a à c, peut être accordé aux collaborateurs des autorités cantonales de police compétents en matière de lutte contre la criminalité.
 
-###### Art. 110f[^75] Système d’information pour appareils de prises de vue, de relevé et autres appareils de surveillance
+###### Art. 110f[^82] Système d’information pour appareils de prises de vue, de relevé et autres appareils de surveillance
 
 <sup>1</sup> L’OFDF exploite un système d’information pour la gestion des enregistrements visés aux art. 108 ou 128*a*.
 
@@ -1490,13 +1493,13 @@ Le système d’information permet de traiter notamment des données concernant:
 - d. les personnes, les marchandises et les objets qui se trouvent dans des locaux où sont gardées des valeurs ou dans des dépôts francs sous douane;
 - e. les personnes et les véhicules observés secrètement en vertu de l’art. 128*a*.
 
-###### Art. 110g[^76] Interfaces
+###### Art. 110g[^83] Interfaces
 
 <sup>1</sup> Les systèmes d’information prévus aux art. 110*a* à 110*f* peuvent être reliés les uns aux autres ainsi qu’aux autres systèmes d’information de l’OFDF de telle façon que, dans le cadre de leurs droits d’accès, les utilisateurs puissent vérifier par une seule interrogation si une personne ou une organisation déterminée est enregistrée dans un système d’information.
 
 <sup>2</sup> Une liaison des systèmes d’information visés aux art. 110*a* à 110*f* avec d’autres systèmes d’information de l’administration fédérale auxquels l’OFDF a accès n’est admise que si la législation régissant ces derniers le prévoit.
 
-###### Art. 110h[^77] Plates-formes d’exploitation
+###### Art. 110h[^84] Plates-formes d’exploitation
 
 <sup>1</sup> Des plates-formes d’exploitation peuvent être mises en place pour les systèmes d’information de l’OFDF. Une plate-forme d’exploitation se compose d’une plate-forme d’exploitation sommaire et d’une plate-forme d’exploitation détaillée.
 
@@ -1516,11 +1519,11 @@ Le système d’information permet de traiter notamment des données concernant:
 
 <sup>2</sup>
 
-Peuvent en particulier être communiquées les données et connexions de données suivantes, y compris des données sensibles et des profils de la personnalité:
+Peuvent en particulier être communiquées les données et connexions de données suivantes, y compris des données sensibles et des données issues d’un profilage, y compris d’un profilage à risque élevé:[^85]
 
 - a. indications sur l’identité de personnes;
 - b. indications sur l’assujettissement aux redevances;
-- c.[^78] indications sur les procédures en suspens ou achevées relevant du droit administratif, du droit pénal administratif et du droit pénal ainsi que sur les sanctions relevant de la compétence de l’OFDF;
+- c.[^86] indications sur les procédures en suspens ou achevées relevant du droit administratif, du droit pénal administratif et du droit pénal ainsi que sur les sanctions relevant de la compétence de l’OFDF;
 - d. indications sur l’introduction dans le territoire douanier, l’importation et l’exportation de marchandises;
 - e. indications sur des infractions ou des infractions potentielles, y compris les infractions aux actes législatifs de la Confédération autres que douaniers;
 - f. indications sur des franchissements de la frontière;
@@ -1533,34 +1536,34 @@ Peuvent en particulier être communiquées les données et connexions de donnée
 L’OFDF peut rendre accessibles par procédure d’appel les données suivantes aux autorités mentionnées ci-après si elles sont nécessaires à l’exécution des actes législatifs que ces autorités doivent appliquer:
 
 - a. données des déclarations en douane, aux autorités suisses;
-- b. données des systèmes d’information de l’OFDF, aux divers services de ce dernier;
+- b.[^87] …
 - c. données des systèmes d’information du Corps des gardes-frontière, aux autorités de police compétentes.
 
 <sup>5</sup> Le Conseil fédéral fixe les modalités; il détermine en particulier les données qui peuvent être communiquées et les buts dans lesquels elles peuvent l’être.
 
-<sup>6</sup> Les données communiquées doivent être utilisées exclusivement de manière conforme au but assigné. Elles ne doivent pas être transmises à des tiers sans l’assentiment de l’OFDF. L’art. 6, al. 1, de la loi fédérale du 19 juin 1992 sur la protection des données[^79] est réservé.
+<sup>6</sup> Les données communiquées doivent être utilisées exclusivement de manière conforme au but assigné. Elles ne doivent pas être transmises à des tiers sans l’assentiment de l’OFDF. L’art. 16, al. 1, LPD[^88] est réservé.[^89]
 
-###### Art. 113 Communication de données à des autorités étrangères
+###### Art. 113[^90] Communication de données à des autorités étrangères
 
-L’OFDF ne peut communiquer des données, y compris des données sensibles et des profils de la personnalité, à des autorités d’autres États ainsi qu’à des organisations supranationales ou internationales (autorités étrangères), dans des cas d’espèce ou en procédure d’appel, que si un traité international le prévoit.
+L’OFDF ne peut communiquer des données, y compris des données sensibles et des données issues d’un profilage, y compris d’un profilage à risque élevé, à des autorités d’autres États ainsi qu’à des organisations supranationales ou internationales (autorités étrangères), dans des cas d’espèce ou en procédure d’appel, que si un traité international le prévoit.
 
-## Chapitre 2 Assistance administrative entre autorités suisses[^80]
+## Chapitre 2 Assistance administrative entre autorités suisses[^91]
 
-###### Art. 114 ...[^81]
+###### Art. 114 ...[^92]
 
 <sup>1</sup> L’OFDF et les autres autorités suisses se fournissent l’assistance administrative et se soutiennent mutuellement dans l’exécution de leurs tâches.
 
-<sup>2</sup> Les autorités suisses fournissent à l’OFDF les données, y compris des données sensibles et des profils de la personnalité, qui sont nécessaires à l’exécution des actes législatifs qu’il doit appliquer.
+<sup>2</sup> Les autorités suisses fournissent à l’OFDF les données, y compris des données sensibles et des données issues d’un profilage, y compris d’un profilage à risque élevé, qui sont nécessaires à l’exécution des actes législatifs qu’il doit appliquer.[^93]
 
-## Chapitre 3 Assistance administrative internationale[^82]
+## Chapitre 3 Assistance administrative internationale[^94]
 
-###### Art. 115[^83] Objet et champ d’application
+###### Art. 115[^95] Objet et champ d’application
 
 <sup>1</sup> L’OFDF peut, dans les limites de ses compétences, accorder à des autorités étrangères, à leur demande, l’assistance administrative nécessaire à l’exécution de leurs tâches, notamment pour assurer l’application correcte du droit douanier et pour prévenir, découvrir et poursuivre des infractions au droit douanier, si un traité international le prévoit.
 
 <sup>2</sup> Si un traité international le prévoit, il peut également accorder l’assistance administrative d’office.
 
-###### Art. 115a[^84] Compétence
+###### Art. 115a[^96] Compétence
 
 <sup>1</sup> L’OFDF exécute l’assistance administrative fondée sur les demandes de l’étranger et dépose les demandes suisses.
 
@@ -1568,17 +1571,17 @@ L’OFDF ne peut communiquer des données, y compris des données sensibles et d
 
 <sup>3</sup> Lorsque l’autorité compétente à raison de la matière n’est pas en mesure de mettre en œuvre les mesures demandées, l’OFDF exécute l’assistance administrative avec le soutien de l’autorité compétente.
 
-###### Art. 115b[^85] Demande
+###### Art. 115b[^97] Demande
 
 <sup>1</sup> La demande d’un État étranger doit être adressée par écrit, dans l’une des langues officielles suisses ou en anglais, et contenir les indications prévues par le traité international.
 
 <sup>2</sup> Lorsque ces conditions ne sont pas remplies, l’autorité compétente en informe l’autorité requérante par écrit et lui donne la possibilité de compléter sa demande par écrit.
 
-###### Art. 115c[^86] Mesures autorisées
+###### Art. 115c[^98] Mesures autorisées
 
 Pour obtenir des renseignement, des documents, des objets ou des valeurs patrimoniales, seules sont autorisées les mesures prévues par le droit suisse qui pourraient être prises en vertu du droit douanier ou d’un acte législatif fédéral autre que douanier.
 
-###### Art. 115d[^87] Obligation de coopérer
+###### Art. 115d[^99] Obligation de coopérer
 
 <sup>1</sup> L’OFDF peut, dans les limites de l’art. 115*c*, obliger la personne visée par la demande d’assistance administrative à coopérer, notamment à fournir des renseignements, et à produire des données et des documents.
 
@@ -1586,17 +1589,17 @@ Pour obtenir des renseignement, des documents, des objets ou des valeurs patrimo
 
 <sup>3</sup> Si la personne visée par la demande refuse de coopérer ou de témoigner, l’OFDF rend une décision sur l’obligation de coopérer et fournir des renseignements, des données ou des documents.
 
-###### Art. 115e[^88] Mesures de contrainte
+###### Art. 115e[^100] Mesures de contrainte
 
 <sup>1</sup> Des mesures de contrainte peuvent être ordonnées si le droit suisse ou le droit international en prévoient l’exécution.
 
-<sup>2</sup> Les art. 45 à 60 DPA[^89] sont applicables.
+<sup>2</sup> Les art. 45 à 60 DPA[^101] sont applicables.
 
-###### Art. 115f[^90] Droit de participation
+###### Art. 115f[^102] Droit de participation
 
 La personne visée par la demande d’assistance administrative peut prendre part à la procédure et consulter les pièces dans la mesure où elle a été obligée de coopérer en application de l’art. 115*d* ou que des mesures de contrainte ont été ordonnées en application de l’art. 115*e*.
 
-###### Art. 115g[^91] Procédure simplifiée
+###### Art. 115g[^103] Procédure simplifiée
 
 <sup>1</sup> Lorsque la personne visée par la demande d’assistance administrative consent à la remise de renseignements, de documents, d’objets ou de valeurs patrimoniales à l’autorité requérante, elle en informe l’autorité compétente par écrit. Le consentement est irrévocable.
 
@@ -1604,23 +1607,23 @@ La personne visée par la demande d’assistance administrative peut prendre par
 
 <sup>3</sup> Lorsque le consentement ne porte que sur une partie des renseignements, écrits, objets ou valeurs patrimoniales, la procédure ordinaire s’applique aux autres éléments.
 
-###### Art. 115h[^92] Procédure ordinaire
+###### Art. 115h[^104] Procédure ordinaire
 
 <sup>1</sup> L’autorité compétente notifie à la personne concernée par la demande d’assistance administrative une décision finale dans laquelle elle justifie l’octroi de l’assistance administrative et précise l’étendue des renseignements, documents, objets et valeurs patrimoniales à transmettre.
 
 <sup>2</sup> L’autorité compétente ne transmet pas les renseignements, écrits, objets ou valeurs patrimoniales qui ne sont vraisemblablement pas pertinents. Elle les extrait ou les rend anonymes.
 
-###### Art. 115i[^93] Voies de droit
+###### Art. 115i[^105] Voies de droit
 
 <sup>1</sup> Les décisions incidentes, y compris celles qui portent sur des mesures de contrainte, sont immédiatement exécutoires. Elles ne peuvent faire l’objet d’un recours séparé.
 
 <sup>2</sup> Les décisions incidentes qui, par le séquestre ou le gel d’avoirs ou d’objets de valeur, causent un préjudice immédiat et irréparable peuvent faire l’objet d’un recours séparé.
 
-<sup>3</sup> Un recours contre une décision incidente au sens de l’al. 2 ou contre la décision finale peut être formé auprès du Tribunal administratif fédéral, qui décide en dernière instance. La qualité pour recourir est régie par l’art. 48 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^94].
+<sup>3</sup> Un recours contre une décision incidente au sens de l’al. 2 ou contre la décision finale peut être formé auprès du Tribunal administratif fédéral, qui décide en dernière instance. La qualité pour recourir est régie par l’art. 48 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^106].
 
 # Titre 7 Voies de droit
 
-###### Art. 116[^95]
+###### Art. 116[^107]
 
 <sup>1</sup> Les décisions des bureaux de douane peuvent faire l’objet d’un recours auprès des directions d’arrondissement.
 
@@ -1653,7 +1656,7 @@ Est puni d’une amende pouvant atteindre le quintuple du montant des droits de 
 - a. soustrait tout ou partie des droits de douane en ne déclarant pas les marchandises, en les dissimulant, en les déclarant inexactement ou de toute autre manière;
 - b. se procure ou procure à un tiers un avantage douanier illicite.
 
-<sup>2</sup> L’art. 14 DPA[^96] est réservé.
+<sup>2</sup> L’art. 14 DPA[^108] est réservé.
 
 <sup>3</sup> En cas de circonstances aggravantes, le montant maximal de l’amende est augmenté de moitié. Une peine privative de liberté d’un an au plus peut également être prononcée.
 
@@ -1712,9 +1715,9 @@ Sont réputés circonstances aggravantes:
 
 ###### Art. 125 Infractions commises dans une entreprise
 
-Si l’amende prévisible ne dépasse pas 100 000 francs et que l’enquête portant sur des personnes punissables en vertu de l’art. 6 DPA[^97] implique des mesures d’instruction hors de proportion avec la peine encourue, l’autorité peut renoncer à poursuivre ces personnes et condamner l’entreprise (art. 7 DPA) au paiement de l’amende.
+Si l’amende prévisible ne dépasse pas 100 000 francs et que l’enquête portant sur des personnes punissables en vertu de l’art. 6 DPA[^109] implique des mesures d’instruction hors de proportion avec la peine encourue, l’autorité peut renoncer à poursuivre ces personnes et condamner l’entreprise (art. 7 DPA) au paiement de l’amende.
 
-###### Art. 126 Concours[^98]
+###### Art. 126 Concours[^110]
 
 <sup>1</sup> Si une infraction constitue à la fois une soustraction ou une mise en péril et un trafic prohibé, la peine encourue est celle qui est prévue pour l’infraction la plus grave; elle peut être augmentée de façon appropriée.
 
@@ -1731,15 +1734,15 @@ En tant que le fait constitutif d’une infraction douanière n’est pas réali
 
 <sup>2</sup> Quiconque contrevient aux injonctions verbales du personnel de l’OFDF ou aux ordres donnés sous forme de signaux ou de tableaux encourt une amende pouvant atteindre 2000 francs. La menace de la peine prévue au présent article n’est pas nécessaire.
 
-<sup>3</sup> Le renvoi devant le juge de l’auteur d’une infraction à l’art. 285 ou 286 du code pénal[^99] est réservé.
+<sup>3</sup> Le renvoi devant le juge de l’auteur d’une infraction à l’art. 285 ou 286 du code pénal[^111] est réservé.
 
 ###### Art. 128 Poursuite pénale
 
-<sup>1</sup> Les infractions sont poursuivies et jugées conformément à la présente loi et à la DPA[^100].
+<sup>1</sup> Les infractions sont poursuivies et jugées conformément à la présente loi et à la DPA[^112].
 
 <sup>2</sup> L’autorité compétente pour poursuivre et juger est l’OFDF.
 
-###### Art. 128a[^101] Observation
+###### Art. 128a[^113] Observation
 
 <sup>1</sup>
 
@@ -1761,7 +1764,7 @@ La communication est différée ou il y est renoncé aux conditions suivantes:
 
 ###### Art. 129 Prescription de l’action pénale
 
-La prescription de l’action pénale fixée à l’art. 11, al. 2, DPA[^102] s’applique à toutes les infractions douanières.
+La prescription de l’action pénale fixée à l’art. 11, al. 2, DPA[^114] s’applique à toutes les infractions douanières.
 
 # Titre 9 Dispositions finales
 
@@ -1771,7 +1774,7 @@ Le Conseil fédéral exécute la présente loi.
 
 ###### Art. 131 Abrogation et modification du droit en vigueur
 
-<sup>1</sup> La loi fédérale du 1<sup>er</sup> octobre 1925 sur les douanes[^103] est abrogée.
+<sup>1</sup> La loi fédérale du 1<sup>er</sup> octobre 1925 sur les douanes[^115] est abrogée.
 
 <sup>2</sup> La modification du droit en vigueur est réglée en annexe.
 
@@ -1781,7 +1784,7 @@ Le Conseil fédéral exécute la présente loi.
 
 <sup>2</sup> Les autorisations et les accords en vigueur lors de l’entrée en vigueur de la présente loi restent valables deux ans au plus.
 
-<sup>3</sup> Les entrepôts douaniers au sens des art. 42 et 46*a* de la loi fédérale du 1<sup>er</sup> octobre 1925 sur les douanes[^104] peuvent être exploités selon l’ancien droit pendant deux ans au plus à compter de l’entrée en vigueur de la présente loi.
+<sup>3</sup> Les entrepôts douaniers au sens des art. 42 et 46*a* de la loi fédérale du 1<sup>er</sup> octobre 1925 sur les douanes[^116] peuvent être exploités selon l’ancien droit pendant deux ans au plus à compter de l’entrée en vigueur de la présente loi.
 
 <sup>4</sup> Les cautionnements douaniers en cours lors de l’entrée en vigueur de la présente loi restent valables; le nouveau droit leur est applicable.
 
@@ -1789,9 +1792,9 @@ Le Conseil fédéral exécute la présente loi.
 
 <sup>6</sup> Les recours contre des décisions sur recours rendues par les directions d’arrondissement qui sont en suspens devant la Direction générale des douanes lors de l’entrée en vigueur de la présente loi sont tranchés par la Direction générale des douanes.
 
-<sup>7</sup> ...[^105]
+<sup>7</sup> ...[^117]
 
-###### Art. 132a[^106] Disposition transitoire relative à la modification du 18 mars 2016
+###### Art. 132a[^118] Disposition transitoire relative à la modification du 18 mars 2016
 
 Le personnel visé à l’art. 91*a* qui est déjà employé au moment de l’entrée en vigueur de la modification du 18 mars 2016 devra prêter serment dans l’année suivant l’entrée en vigueur de cette modification. Une promesse solennelle peut être faite en lieu et place du serment.
 
@@ -1801,7 +1804,7 @@ Le personnel visé à l’art. 91*a* qui est déjà employé au moment de l’en
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> mai 2007[^107]
+Date de l’entrée en vigueur: 1<sup>er</sup> mai 2007[^119]
 
 Annexe
 
@@ -1809,9 +1812,9 @@ Annexe
 
 # Modification du droit en vigueur
 
-...[^108]
+...[^120]
 
-[^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
 [^3]: FF 2004 517
 [^4]: Nouvelle teneur selon le ch. I 16 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
@@ -1829,93 +1832,105 @@ Annexe
 [^16]: Nouvelle teneur selon le ch. I 1 de la LF du 17 déc. 2010 sur l’achat de marchandises dans les boutiques hors taxes des aéroports, en vigueur depuis le 1er juin 2011 (RO 2011 1743; FF 2010 1971).
 [^17]: Phrase introduite par le ch. I 1 de la LF du 17 déc. 2010 sur l’achat de marchandises dans les boutiques hors taxes des aéroports, en vigueur depuis le 1er juin 2011 (RO 2011 1743; FF 2010 1971).
 [^18]: Abrogée par le ch. I de la LF du 18 mars 2016, avec effet au 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^19]: Introduit par l’art. 3 de l’AF du 18 juin 2010 portant approbation et mise en œuvre de l’Ac. entre la Suisse et la CE sur la facilitation et la sécurité douanières, en vigueur depuis le 1er avr. 2011 (RO 2011 981; FF 2009 8091).
-[^20]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^21]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^22]: Nouvelle teneur selon le ch. I 1 de la LF du 17 déc. 2010 sur l’achat de marchandises dans les boutiques hors taxes des aéroports, en vigueur depuis le 1er juin 2011 (RO 2011 1743; FF 2010 1971).
-[^23]: Nouvelle teneur selon le ch. I 1 de la LF du 17 déc. 2010 sur l’achat de marchandises dans les boutiques hors taxes des aéroports, en vigueur depuis le 1er juin 2011 (RO 2011 1743; FF 2010 1971).
-[^24]: Abrogée par le ch. I de la LF du 18 mars 2016, avec effet au 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^25]: RS 220
-[^26]: RS 313.0
-[^27]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^19]: RS 235.1
+[^20]: Introduit par l’annexe 1 ch. II 48 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^21]: Introduit par l’art. 3 de l’AF du 18 juin 2010 portant approbation et mise en œuvre de l’Ac. entre la Suisse et la CE sur la facilitation et la sécurité douanières, en vigueur depuis le 1er avr. 2011 (RO 2011 981; FF 2009 8091).
+[^22]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^23]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^24]: Nouvelle teneur selon le ch. I 1 de la LF du 17 déc. 2010 sur l’achat de marchandises dans les boutiques hors taxes des aéroports, en vigueur depuis le 1er juin 2011 (RO 2011 1743; FF 2010 1971).
+[^25]: Nouvelle teneur selon le ch. I 1 de la LF du 17 déc. 2010 sur l’achat de marchandises dans les boutiques hors taxes des aéroports, en vigueur depuis le 1er juin 2011 (RO 2011 1743; FF 2010 1971).
+[^26]: Abrogée par le ch. I de la LF du 18 mars 2016, avec effet au 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^27]: RS 220
 [^28]: RS 313.0
-[^29]: RS 220
-[^30]: RS 281.1
-[^31]: RS 313.0
-[^32]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^33]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^29]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^30]: RS 313.0
+[^31]: RS 220
+[^32]: RS 281.1
+[^33]: RS 313.0
 [^34]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^35]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^36]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^37]: RS 281.1
-[^38]: Nouvelle teneur selon le ch. I 16 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^39]: Nouvelle teneur selon le ch. I 16 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^40]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^41]: RS 172.220.1
-[^42]: Nouvelle teneur selon l’annexe ch. 3 de l’AF du 15 déc. 2017 (Reprise du règlement [UE] 2016/1624 relatif au corps européen de garde-frontières et de garde-côtes), en vigueur depuis le 15 sept. 2018 (RO 2018 3161; FF 2017 3891).
-[^43]: Introduit par l’art. 3 de l’AF du 3 oct. 2008 (Règlements FRONTEX et RABIT) (RO 2009 4583; FF 2008 1305). Nouvelle teneur selon l’annexe ch. 3 de l’AF du 15 déc. 2017 (Reprise du règlement [UE] 2016/1624 relatif au corps européen de garde-frontières et de garde-côtes), en vigueur depuis le 15 sept. 2018 (RO 2018 3161; FF 2017 3891).
-[^44]: Introduit par l’art. 3 de l’AF du 3 oct. 2008 (Règlements FRONTEX et RABIT) (RO 2009 4583; FF 2008 1305). Nouvelle teneur selon l’annexe ch. 3 de l’AF du 15 déc. 2017 (Reprise du règlement [UE] 2016/1624 relatif au corps européen de garde-frontières et de garde-côtes), en vigueur depuis le 15 sept. 2018 (RO 2018 3161; FF 2017 3891).
-[^45]: Introduit par l’annexe ch. 3 de l’AF du 15 déc. 2017 (Reprise du règlement [UE] 2016/1624 relatif au corps européen de garde-frontières et de garde-côtes), en vigueur depuis le 15 sept. 2018 (RO 2018 3161; FF 2017 3891).
-[^46]: Introduit par l’annexe ch. 3 de l’AF du 15 déc. 2017 (Reprise du règlement [UE] 2016/1624 relatif au corps européen de garde-frontières et de garde-côtes), en vigueur depuis le 15 sept. 2018 (RO 2018 3161; FF 2017 3891).
-[^47]: Introduit par l’annexe ch. 3 de l’AF du 1er oct. 2021 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et l’Union européenne concernant la reprise du règlement (UE) 2019/1896 relatif au corps européen de garde-frontières et de garde-côtes, en vigueur depuis le 1er sept. 2022 (RO 2022 462; FF 2020 6893).
-[^48]: Introduit par le ch. I 5 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations révisées du Groupe d’action financière, en vigueur depuis le 1er fév. 2009 (RO 2009 361; FF 2007 5919).
-[^49]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^50]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^35]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^36]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^37]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^38]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^39]: RS 281.1
+[^40]: Nouvelle teneur selon le ch. I 16 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^41]: Nouvelle teneur selon le ch. I 16 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^42]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^43]: RS 172.220.1
+[^44]: Nouvelle teneur selon l’annexe ch. 3 de l’AF du 15 déc. 2017 (Reprise du règlement [UE] 2016/1624 relatif au corps européen de garde-frontières et de garde-côtes), en vigueur depuis le 15 sept. 2018 (RO 2018 3161; FF 2017 3891).
+[^45]: Introduit par l’art. 3 de l’AF du 3 oct. 2008 (Règlements FRONTEX et RABIT) (RO 2009 4583; FF 2008 1305). Nouvelle teneur selon l’annexe ch. 3 de l’AF du 15 déc. 2017 (Reprise du règlement [UE] 2016/1624 relatif au corps européen de garde-frontières et de garde-côtes), en vigueur depuis le 15 sept. 2018 (RO 2018 3161; FF 2017 3891).
+[^46]: Introduit par l’art. 3 de l’AF du 3 oct. 2008 (Règlements FRONTEX et RABIT) (RO 2009 4583; FF 2008 1305). Nouvelle teneur selon l’annexe ch. 3 de l’AF du 15 déc. 2017 (Reprise du règlement [UE] 2016/1624 relatif au corps européen de garde-frontières et de garde-côtes), en vigueur depuis le 15 sept. 2018 (RO 2018 3161; FF 2017 3891).
+[^47]: Introduit par l’annexe ch. 3 de l’AF du 15 déc. 2017 (Reprise du règlement [UE] 2016/1624 relatif au corps européen de garde-frontières et de garde-côtes), en vigueur depuis le 15 sept. 2018 (RO 2018 3161; FF 2017 3891).
+[^48]: Introduit par l’annexe ch. 3 de l’AF du 15 déc. 2017 (Reprise du règlement [UE] 2016/1624 relatif au corps européen de garde-frontières et de garde-côtes), en vigueur depuis le 15 sept. 2018 (RO 2018 3161; FF 2017 3891).
+[^49]: Introduit par l’annexe ch. 3 de l’AF du 1er oct. 2021 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et l’Union européenne concernant la reprise du règlement (UE) 2019/1896 relatif au corps européen de garde-frontières et de garde-côtes, en vigueur depuis le 1er sept. 2022 (RO 2022 462; FF 2020 6893).
+[^50]: Introduit par le ch. I 5 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations révisées du Groupe d’action financière, en vigueur depuis le 1er fév. 2009 (RO 2009 361; FF 2007 5919).
 [^51]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^52]: RS 364
-[^53]: Introduit par l’annexe ch. 5 de la L du 20 mars 2008 sur l’usage de la contrainte, en vigueur depuis le 1er janv. 2009 (RO 2008 5463; FF 2006 2429).
-[^54]: Abrogé par le ch. I de la LF du 18 mars 2016, avec effet au 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^55]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^56]: RS 313.0
-[^57]: RS 311.0
-[^58]: RS 313.0
-[^59]: RS 514.54
+[^52]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^53]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^54]: RS 364
+[^55]: Introduit par l’annexe ch. 5 de la L du 20 mars 2008 sur l’usage de la contrainte, en vigueur depuis le 1er janv. 2009 (RO 2008 5463; FF 2006 2429).
+[^56]: Abrogé par le ch. I de la LF du 18 mars 2016, avec effet au 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^57]: Nouvelle teneur selon l’annexe 1 ch. II 48 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^58]: Nouvelle teneur selon l’annexe 1 ch. II 48 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^59]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
 [^60]: RS 313.0
-[^61]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^62]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^63]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^64]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^65]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^66]: RS 313.0
-[^67]: RS 351.1
-[^68]: RS 235.1
-[^69]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^70]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^71]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^61]: RS 311.0
+[^62]: RS 313.0
+[^63]: RS 514.54
+[^64]: RS 313.0
+[^65]: Nouvelle teneur selon l’annexe 1 ch. II 48 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^66]: RS 235.1
+[^67]: Nouvelle teneur selon l’annexe 1 ch. II 48 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^68]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^69]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^70]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^71]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
 [^72]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^73]: RS 142.20.Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^74]: RS 142.31
-[^75]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^73]: RS 313.0
+[^74]: RS 351.1
+[^75]: Nouvelle teneur selon l’annexe 1 ch. II 48 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
 [^76]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
 [^77]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^78]: Nouvelle teneur selon le ch. I 16 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^79]: RS 235.1
-[^80]: Nouvelle teneur selon l’annexe ch. 2 de la L du 28 sept. 2012 sur l’assistance administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
-[^81]: Abrogé par l’annexe ch. 2 de la L du 28 sept. 2012 sur l’assistance administrative fiscale, avec effet au 1er fév. 2013 (RO 2013 231; FF 2011 5771).
-[^82]: Introduit par l’annexe ch. 2 de la L du 28 sept. 2012 sur l’assistance administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
-[^83]: Nouvelle teneur selon l’annexe ch. 2 de la L du 28 sept. 2012 sur l’assistance administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
-[^84]: Introduit par l’annexe ch. 2 de la L du 28 sept. 2012 sur l’assistance administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
-[^85]: Introduit par l’annexe ch. 2 de la L du 28 sept. 2012 sur l’assistance administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
-[^86]: Introduit par l’annexe ch. 2 de la L du 28 sept. 2012 sur l’assistance administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
-[^87]: Introduit par l’annexe ch. 2 de la L du 28 sept. 2012 sur l’assistance administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
-[^88]: Introduit par l’annexe ch. 2 de la L du 28 sept. 2012 sur l’assistance administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
-[^89]: RS 313.0
-[^90]: Introduit par l’annexe ch. 2 de la L du 28 sept. 2012 sur l’assistance administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
-[^91]: Introduit par l’annexe ch. 2 de la L du 28 sept. 2012 sur l’assistance administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
-[^92]: Introduit par l’annexe ch. 2 de la L du 28 sept. 2012 sur l’assistance administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
-[^93]: Introduit par l’annexe ch. 2 de la L du 28 sept. 2012 sur l’assistance administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
-[^94]: RS 172.021
-[^95]: Nouvelle teneur selon l’art. 50 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^96]: RS 313.0
-[^97]: RS 313.0
-[^98]: Nouvelle teneur selon l’art. 44 de la LF du 6 oct. 2006 sur l’imposition de la bière, en vigueur depuis le 1er juil. 2007 (RO 2007 2895; FF 2005 5321).
-[^99]: RS 311.0
-[^100]: RS 313.0
-[^101]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^102]: RS 313.0
-[^103]: [RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7, 1980 1793 ch. I 1, 1992 1670 ch. III, 1994 1634 ch. I 3, 1995 1816, 1996 3371 annexe 2 ch. 2, 1997 2465 appendice ch. 13, 2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1 art. 41, 2004 4763 annexe ch. II 1, 2006 2197 annexe ch. 50]
-[^104]: [RS 6 469; RO 1973 644, 1995 1816, 1996 3371 annexe 2 ch. 2]
-[^105]: Abrogé par le ch. I de la LF du 18 mars 2016, avec effet au 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^106]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^107]: ACF du 4 avr. 2007
-[^108]: Les mod. peuvent être consultées au RO 2007 1411.
+[^78]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^79]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^80]: RS 142.20.Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^81]: RS 142.31
+[^82]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^83]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^84]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^85]: Nouvelle teneur selon l’annexe 1 ch. II 48 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^86]: Nouvelle teneur selon le ch. I 16 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^87]: Abrogée par l’annexe 1 ch. II 48 de la LF du 25 sept. 2020 sur la protection des données, avec effet au 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^88]: RS 235.1
+[^89]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 48 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^90]: Nouvelle teneur selon l’annexe 1 ch. II 48 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^91]: Nouvelle teneur selon l’annexe ch. 2 de la L du 28 sept. 2012 sur l’assistance administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+[^92]: Abrogé par l’annexe ch. 2 de la L du 28 sept. 2012 sur l’assistance administrative fiscale, avec effet au 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+[^93]: Nouvelle teneur selon l’annexe 1 ch. II 48 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^94]: Introduit par l’annexe ch. 2 de la L du 28 sept. 2012 sur l’assistance administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+[^95]: Nouvelle teneur selon l’annexe ch. 2 de la L du 28 sept. 2012 sur l’assistance administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+[^96]: Introduit par l’annexe ch. 2 de la L du 28 sept. 2012 sur l’assistance administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+[^97]: Introduit par l’annexe ch. 2 de la L du 28 sept. 2012 sur l’assistance administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+[^98]: Introduit par l’annexe ch. 2 de la L du 28 sept. 2012 sur l’assistance administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+[^99]: Introduit par l’annexe ch. 2 de la L du 28 sept. 2012 sur l’assistance administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+[^100]: Introduit par l’annexe ch. 2 de la L du 28 sept. 2012 sur l’assistance administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+[^101]: RS 313.0
+[^102]: Introduit par l’annexe ch. 2 de la L du 28 sept. 2012 sur l’assistance administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+[^103]: Introduit par l’annexe ch. 2 de la L du 28 sept. 2012 sur l’assistance administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+[^104]: Introduit par l’annexe ch. 2 de la L du 28 sept. 2012 sur l’assistance administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+[^105]: Introduit par l’annexe ch. 2 de la L du 28 sept. 2012 sur l’assistance administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+[^106]: RS 172.021
+[^107]: Nouvelle teneur selon l’art. 50 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^108]: RS 313.0
+[^109]: RS 313.0
+[^110]: Nouvelle teneur selon l’art. 44 de la LF du 6 oct. 2006 sur l’imposition de la bière, en vigueur depuis le 1er juil. 2007 (RO 2007 2895; FF 2005 5321).
+[^111]: RS 311.0
+[^112]: RS 313.0
+[^113]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^114]: RS 313.0
+[^115]: [RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7, 1980 1793 ch. I 1, 1992 1670 ch. III, 1994 1634 ch. I 3, 1995 1816, 1996 3371 annexe 2 ch. 2, 1997 2465 appendice ch. 13, 2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1 art. 41, 2004 4763 annexe ch. II 1, 2006 2197 annexe ch. 50]
+[^116]: [RS 6 469; RO 1973 644, 1995 1816, 1996 3371 annexe 2 ch. 2]
+[^117]: Abrogé par le ch. I de la LF du 18 mars 2016, avec effet au 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^118]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^119]: ACF du 4 avr. 2007
+[^120]: Les mod. peuvent être consultées au RO 2007 1411.

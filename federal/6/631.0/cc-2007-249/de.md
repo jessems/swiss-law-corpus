@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/249"
 title: "Zollgesetz vom 18. März 2005 (ZG)"
 short: "ZG"
 lang: "de"
-version: "2022-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20220901/de/xml/fedlex-data-admin-ch-eli-cc-2007-249-20220901-de-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2007-249-20230901-de-xml-12.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Zollgesetz
 
 (ZG)
 
-vom 18. März 2005 (Stand am 1. September 2022)
+vom 18. März 2005 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -430,7 +430,9 @@ Die Zollstelle gibt dem Gesuch statt, wenn die anmeldepflichtige Person nachweis
 
 ###### Art. 38 Veranlagungsverfügung
 
-Die Zollstelle setzt die Zollabgaben fest, stellt die Veranlagungsverfügung aus und eröffnet diese der anmeldepflichtigen Person.
+<sup>1</sup> Die Zollstelle setzt die Zollabgaben fest, stellt die Veranlagungsverfügung aus und eröffnet diese der anmeldepflichtigen Person.
+
+<sup>2</sup> Sie kann die Veranlagungsverfügung als automatisierte Einzelentscheidung nach Artikel 21 des Datenschutzgesetzes vom 25. September 2020[^17] (DSG) erlassen.[^18]
 
 ###### Art. 39 Provisorische Veranlagung
 
@@ -473,7 +475,7 @@ Der Bundesrat kann Vereinfachungen im Zollveranlagungsverfahren vorsehen. Er kan
 
 <sup>3</sup> Vereinfachungen des Zollveranlagungsverfahrens sind nur zulässig, soweit die Zollsicherheit nicht beeinträchtigt und namentlich der Zollabgabenbetrag nicht geschmälert wird.
 
-###### Art. 42a[^17] Zugelassene Wirtschaftsbeteiligte
+###### Art. 42a[^19] Zugelassene Wirtschaftsbeteiligte
 
 <sup>1</sup>
 
@@ -486,7 +488,7 @@ Das BAZG verleiht Personen, die im Zollgebiet oder in den Zollausschlussgebieten
 
 <sup>2</sup> Der Bundesrat regelt die Voraussetzungen und das Bewilligungsverfahren im Einzelnen.
 
-<sup>2bis</sup> Er ist ermächtigt, völkerrechtliche Verträge, welche nur die gegenseitige Anerkennung des Status des zugelassenen Wirtschaftsbeteiligten betreffen, selbstständig abzuschliessen.[^18]
+<sup>2bis</sup> Er ist ermächtigt, völkerrechtliche Verträge, welche nur die gegenseitige Anerkennung des Status des zugelassenen Wirtschaftsbeteiligten betreffen, selbstständig abzuschliessen.[^20]
 
 <sup>3</sup> Das BAZG kann Kontrollen des Geschäftsbetriebs der antragstellenden Personen und der zugelassenen Wirtschaftsbeteiligten durchführen.
 
@@ -505,7 +507,7 @@ Grenzzonenverkehr ist die Ein- oder Ausfuhr innerhalb der Grenzzone von:
 
 <sup>4</sup> Der Bundesrat regelt das Zollveranlagungsverfahren für den Grenzzonenverkehr.
 
-###### Art. 44[^19] Eisenbahn-, Schiffs- und Luftverkehr
+###### Art. 44[^21] Eisenbahn-, Schiffs- und Luftverkehr
 
 <sup>1</sup> Der Bundesrat regelt das Zollveranlagungsverfahren für den Eisenbahn-, den Schiffs- und den Luftverkehr.
 
@@ -673,7 +675,7 @@ Die Bewilligung kann:
 
 <sup>1</sup> Waren aus offenen Zolllagern werden ausgelagert, indem sie in ein Zollverfahren, das für solche Waren bei der Einfuhr oder beim Verbringen ins Zollgebiet zulässig wäre, übergeführt oder zum Transitverfahren angemeldet und ausgeführt werden.
 
-- [tab] <sup>2</sup> Waren aus Lagern für Massengüter werden ausgelagert, indem sie in ein anderes Zollverfahren übergeführt werden. Bei der Überführung in den zollrechtlich freien Verkehr sind die Einfuhrzollabgaben zu entrichten.
+<sup>2</sup> Waren aus Lagern für Massengüter werden ausgelagert, indem sie in ein anderes Zollverfahren übergeführt werden. Bei der Überführung in den zollrechtlich freien Verkehr sind die Einfuhrzollabgaben zu entrichten.
 
 ### 5. Abschnitt: Verfahren der vorübergehenden Verwendung
 
@@ -735,7 +737,7 @@ Im Verfahren der passiven Veredelung:
 
 ###### Art. 61
 
-<sup>1</sup> Waren des zollrechtlich freien Verkehrs, die ins Zollausland oder in einen inländischen Zollfreiladen verbracht werden sollen, sind zum Ausfuhrverfahren anzumelden.[^20]
+<sup>1</sup> Waren des zollrechtlich freien Verkehrs, die ins Zollausland oder in einen inländischen Zollfreiladen verbracht werden sollen, sind zum Ausfuhrverfahren anzumelden.[^22]
 
 <sup>2</sup>
 
@@ -746,7 +748,7 @@ Im Ausfuhrverfahren:
 - c. muss die anmeldepflichtige Person erklären, dass die Ausfuhr der Waren keinem Verbot und keiner Beschränkung unterliegt;
 - d. werden die nichtzollrechtlichen Erlasse des Bundes angewendet.
 
-<sup>3</sup> Das Ausfuhrverfahren gilt als abgeschlossen, wenn die Waren ordnungsgemäss ins Zollausland oder in ein Zollfreilager oder in einen inländischen Zollfreiladen verbracht oder ins Transitverfahren übergeführt worden sind.[^21]
+<sup>3</sup> Das Ausfuhrverfahren gilt als abgeschlossen, wenn die Waren ordnungsgemäss ins Zollausland oder in ein Zollfreilager oder in einen inländischen Zollfreiladen verbracht oder ins Transitverfahren übergeführt worden sind.[^23]
 
 <sup>4</sup> Wird das Ausfuhrverfahren nicht ordnungsgemäss abgeschlossen, so kann es widerrufen werden.
 
@@ -854,23 +856,23 @@ Zollschuldnerin oder Zollschuldner ist:
 - a. die Person, die Waren über die Zollgrenze bringt oder bringen lässt;
 - b. die Person, die zur Zollanmeldung verpflichtet oder damit beauftragt ist;
 - c. die Person, auf deren Rechnung die Waren ein- oder ausgeführt werden;
-- d.[^22] …
+- d.[^24] …
 
-<sup>3</sup> Die Zollschuldnerinnen und Zollschuldner haften für die Zollschuld solidarisch. Der Rückgriff unter ihnen richtet sich nach dem Obligationenrecht[^23].
+<sup>3</sup> Die Zollschuldnerinnen und Zollschuldner haften für die Zollschuld solidarisch. Der Rückgriff unter ihnen richtet sich nach dem Obligationenrecht[^25].
 
 <sup>4</sup>
 
 Nicht solidarisch haften Personen, die gewerbsmässig Zollanmeldungen ausstellen, sofern die Zollschuld:
 
 - a. im zentralisierten Abrechnungsverfahren des BAZG (ZAZ) über das Konto des Importeurs bezahlt wird; oder
-- b. aus dem Erlass einer Nachbezugsverfügung nach dem Bundesgesetz vom 22. März 1974[^24] über das Verwaltungsstrafrecht (VStrR) hervorgegangen ist und die Person, welche die Zollanmeldung gewerbsmässig ausgestellt hat, an der Widerhandlung gegen die Verwaltungsgesetzgebung des Bundes kein Verschulden trifft; bei nicht schwerwiegenden Widerhandlungen kann der Betrag der solidarischen Haftung verringert werden.
+- b. aus dem Erlass einer Nachbezugsverfügung nach dem Bundesgesetz vom 22. März 1974[^26] über das Verwaltungsstrafrecht (VStrR) hervorgegangen ist und die Person, welche die Zollanmeldung gewerbsmässig ausgestellt hat, an der Widerhandlung gegen die Verwaltungsgesetzgebung des Bundes kein Verschulden trifft; bei nicht schwerwiegenden Widerhandlungen kann der Betrag der solidarischen Haftung verringert werden.
 
 <sup>4bis</sup>
 
 Ebenfalls nicht solidarisch haften Transportunternehmen und ihre Angestellten, wenn das betroffene Transportunternehmen nicht mit der Zollanmeldung beauftragt worden ist und die oder der zuständige Angestellte nicht in der Lage ist zu erkennen, ob die Ware richtig angemeldet worden ist, weil:
 
 - a. sie oder er Einsicht weder in die Begleitpapiere noch in die Ladung nehmen konnte; oder
-- b. die Ware zu Unrecht zum Kontingentszollansatz veranlagt wurde oder auf der Ware zu Unrecht eine Zollpräferenz oder eine Zollbegünstigung gewährt wurde.[^25]
+- b. die Ware zu Unrecht zum Kontingentszollansatz veranlagt wurde oder auf der Ware zu Unrecht eine Zollpräferenz oder eine Zollbegünstigung gewährt wurde.[^27]
 
 <sup>5</sup> Die Zollschuld geht auf die Erben der Zollschuldnerin oder des Zollschuldners über, auch wenn sie zur Zeit des Todes noch nicht festgestellt war. Die Erben haften solidarisch für die Zollschuld der verstorbenen Person bis zur Höhe ihrer Erbteile, einschliesslich der Vorempfänge.
 
@@ -917,7 +919,7 @@ Der Verzugszins ist nicht geschuldet:
 
 <sup>3</sup> Unterbrechung und Stillstand wirken gegenüber allen Zollschuldnerinnen und Zollschuldnern.
 
-<sup>4</sup> Die Zollschuld verjährt in jedem Fall 15 Jahre nach Ablauf des Kalenderjahres, in dem sie entstanden ist. Vorbehalten bleiben längere Verjährungsfristen nach den Artikeln 11 und 12 VStrR[^26].
+<sup>4</sup> Die Zollschuld verjährt in jedem Fall 15 Jahre nach Ablauf des Kalenderjahres, in dem sie entstanden ist. Vorbehalten bleiben längere Verjährungsfristen nach den Artikeln 11 und 12 VStrR[^28].
 
 ## 2. Kapitel: Sicherstellung von Zollforderungen
 
@@ -971,7 +973,7 @@ Durch die Zollbürgschaft als Solidarbürgschaft können sichergestellt werden:
 
 <sup>1</sup> Die Rechtsstellung der Zollschuldnerin oder des Zollschuldners und der Bürgin oder des Bürgen gegenüber dem Bund richtet sich nach diesem Gesetz.
 
-<sup>2</sup> Im Übrigen gilt das Obligationenrecht[^27].
+<sup>2</sup> Im Übrigen gilt das Obligationenrecht[^29].
 
 ### 3. Abschnitt: Sicherstellungsverfügung und Zollpfandrecht
 
@@ -981,7 +983,7 @@ Durch die Zollbürgschaft als Solidarbürgschaft können sichergestellt werden:
 
 <sup>2</sup> Die Beschwerde gegen eine Sicherstellungsverfügung hat keine aufschiebende Wirkung.
 
-<sup>3</sup> Die Sicherstellungsverfügung ist einem gerichtlichen Urteil im Sinne von Artikel 80 des Bundesgesetzes vom 11. April 1889[^28] über Schuldbetreibung und Konkurs (SchKG) gleichgestellt. Sie gilt als Arrestbefehl im Sinne von Artikel 274 SchKG. Die Einsprache gegen den Arrestbefehl ist ausgeschlossen.
+<sup>3</sup> Die Sicherstellungsverfügung ist einem gerichtlichen Urteil im Sinne von Artikel 80 des Bundesgesetzes vom 11. April 1889[^30] über Schuldbetreibung und Konkurs (SchKG) gleichgestellt. Sie gilt als Arrestbefehl im Sinne von Artikel 274 SchKG. Die Einsprache gegen den Arrestbefehl ist ausgeschlossen.
 
 ###### Art. 82 Inhalt des Zollpfandrechts
 
@@ -1034,20 +1036,20 @@ Das BAZG verzichtet auf Gesuch hin auf die Erhebung von Zollabgaben oder erstatt
 
 <sup>2</sup>
 
-Es verzichtet auf Gesuch hin ganz oder teilweise auf die Einforderung von Leistungen nach Artikel 12 VStrR[^29] oder erstattet bereits beglichene Leistungen ganz oder teilweise zurück, wenn:
+Es verzichtet auf Gesuch hin ganz oder teilweise auf die Einforderung von Leistungen nach Artikel 12 VStrR[^31] oder erstattet bereits beglichene Leistungen ganz oder teilweise zurück, wenn:
 
 - a. die Gesuchstellerin oder den Gesuchsteller kein Verschulden trifft; und
 - b.
   die Leistung beziehungsweise die Nichtrückerstattung:
   - 1. die Gesuchstellerin oder den Gesuchsteller mit Rücksicht auf besondere Verhältnisse unverhältnismässig belasten würde, oder
-  - 2. als offensichtlich stossend erscheint.[^30]
+  - 2. als offensichtlich stossend erscheint.[^32]
 
 <sup>3</sup>
 
 Gesuche sind wie folgt einzureichen:
 
 - a. Gesuche nach Absatz 1: innerhalb eines Jahres nach Eintritt der Rechtskraft der Veranlagungsverfügung bei der Stelle, die die Veranlagung vorgenommen hat; bei Veranlagungen mit bedingter Zahlungspflicht beträgt die Frist ein Jahr vom Abschluss des gewählten Zollverfahrens an;
-- b. Gesuche nach Absatz 2: innerhalb eines Jahres nach Eintritt der Rechtskraft der Verfügung bei der Oberzolldirektion.[^31]
+- b. Gesuche nach Absatz 2: innerhalb eines Jahres nach Eintritt der Rechtskraft der Verfügung bei der Oberzolldirektion.[^33]
 
 ## 4. Kapitel: Vollstreckung von Zollforderungen
 
@@ -1069,22 +1071,22 @@ Ein Zollpfand kann verwertet werden, wenn:
 Das BAZG darf das Pfand nur mit dem Einverständnis der Pfandeigentümerin oder des Pfandeigentümers freihändig verkaufen, ausser:
 
 - a. das Pfand konnte nicht öffentlich versteigert werden; oder
-- b. der Pfandwert beträgt höchstens 5000 Franken und die Pfandeigentümerin oder der Pfandeigentümer ist nicht bekannt.[^32]
+- b. der Pfandwert beträgt höchstens 5000 Franken und die Pfandeigentümerin oder der Pfandeigentümer ist nicht bekannt.[^34]
 
 <sup>5</sup>
 
 Der Bundesrat regelt:
 
 - a. unter welchen zusätzlichen Voraussetzungen das BAZG das Pfand freihändig verkaufen kann;
-- b. in welchen Fällen das BAZG auf eine Zollpfandverwertung verzichten kann.[^33]
+- b. in welchen Fällen das BAZG auf eine Zollpfandverwertung verzichten kann.[^35]
 
-<sup>6</sup> Das BAZG kann hinterlegte Wertpapiere an der Börse verkaufen.[^34]
+<sup>6</sup> Das BAZG kann hinterlegte Wertpapiere an der Börse verkaufen.[^36]
 
 ###### Art. 88 Schuldbetreibung
 
 <sup>1</sup>
 
-Die Betreibung auf Pfändung nach Artikel 42 SchKG[^35] ist einzuleiten, wenn:
+Die Betreibung auf Pfändung nach Artikel 42 SchKG[^37] ist einzuleiten, wenn:
 
 - a. eine vollstreckbare Zollforderung durch kein verwertbares Zollpfand gesichert ist oder die Zollpfandverwertung keine volle Deckung ergeben hat; und
 - b. die Zahlungsfrist, die der Zollschuldnerin oder dem Zollschuldner beziehungsweise der Bürgin oder dem Bürgen gesetzt wurde, unbenützt abgelaufen ist.
@@ -1120,31 +1122,31 @@ Das BAZG kann Gebühren erheben für:
 
 <sup>2</sup> Die Bestimmung über den Erlass von Zollabgaben (Art. 86) ist auf Abgaben nach einem nichtzollrechtlichen Bundesgesetz nur anwendbar, wenn dieses es vorsieht.
 
-# 5. Titel: Bundesamt für Zoll und Grenzsicherheit[^36]
+# 5. Titel: Bundesamt für Zoll und Grenzsicherheit[^38]
 
 ## 1. Kapitel: Organisation und Personal
 
-###### Art. 91 BAZG[^37]
+###### Art. 91 BAZG[^39]
 
 <sup>1</sup> Das BAZG gliedert sich in die Oberzolldirektion, die Zollkreisdirektionen und die Zollstellen.
 
 <sup>2</sup> Das Grenzwachtkorps ist ein bewaffneter und uniformierter Verband.
 
-###### Art. 91a[^38] Vereidigung
+###### Art. 91a[^40] Vereidigung
 
 <sup>1</sup> Das BAZG bezeichnet das Personal, das polizeilichen Zwang und polizeiliche Massnahmen anwenden darf und dem die Befugnisse nach den Artikeln 101–105 zustehen.
 
 <sup>2</sup> Das nach Absatz 1 bezeichnete Personal wird auf gewissenhafte Pflichterfüllung hin vereidigt. Statt des Eids kann das Gelübde abgelegt werden.
 
-<sup>3</sup> Die Weigerung, den Eid oder das Gelübde zu leisten, kann zu einer ordentlichen Kündigung nach Artikel 10 Absatz 3 Buchstabe a des Bundespersonalgesetzes vom 24. März 2000[^39] führen.
+<sup>3</sup> Die Weigerung, den Eid oder das Gelübde zu leisten, kann zu einer ordentlichen Kündigung nach Artikel 10 Absatz 3 Buchstabe a des Bundespersonalgesetzes vom 24. März 2000[^41] führen.
 
-###### Art. 92 Einsätze im Ausland[^40]
+###### Art. 92 Einsätze im Ausland[^42]
 
 <sup>1</sup> Das BAZG kann im Rahmen internationaler Massnahmen bei Einsätzen im Ausland mitwirken.
 
 <sup>2</sup> Für das Personal des BAZG sind solche Einsätze freiwillig.
 
-<sup>3</sup> Im Rahmen internationaler Massnahmen kann das BAZG ausländischen Staaten und der für die Überwachung der Schengen-Aussengrenzen zuständigen Agentur der Europäischen Union auch Material zur Überwachung von Grenzen zur Verfügung stellen.[^41]
+<sup>3</sup> Im Rahmen internationaler Massnahmen kann das BAZG ausländischen Staaten und der für die Überwachung der Schengen-Aussengrenzen zuständigen Agentur der Europäischen Union auch Material zur Überwachung von Grenzen zur Verfügung stellen.[^43]
 
 <sup>4</sup>
 
@@ -1152,9 +1154,9 @@ Es kann im Ausland Verbindungsleute einsetzen und mit folgenden Aufgaben betraue
 
 - a. Sammeln strategischer, taktischer und operativer Informationen, die das BAZG für die Erfüllung seiner gesetzlichen Aufgaben benötigt;
 - b. Austausch von Informationen zwischen den Partnerbehörden im Empfangsstaat und bei internationalen Organisationen sowie den schweizerischen Behörden;
-- c. Förderung der polizeilichen und justiziellen Zusammenarbeit.[^42]
+- c. Förderung der polizeilichen und justiziellen Zusammenarbeit.[^44]
 
-<sup>5</sup> Das BAZG kann im Einvernehmen mit dem Bundesamt für Polizei (fedpol) Aufgaben seiner Verbindungsleute an die Polizeiverbindungsleute von fedpol delegieren. Soweit dies für die Aufgabenerfüllung erforderlich ist, sind die Polizeiverbindungsleute im Rahmen der vom BAZG übertragenen Aufgaben den Verbindungsleuten des BAZG bezüglich des Zugriffs auf die Informationssysteme und der Berechtigung zur Datenbearbeitung gleichgestellt.[^43]
+<sup>5</sup> Das BAZG kann im Einvernehmen mit dem Bundesamt für Polizei (fedpol) Aufgaben seiner Verbindungsleute an die Polizeiverbindungsleute von fedpol delegieren. Soweit dies für die Aufgabenerfüllung erforderlich ist, sind die Polizeiverbindungsleute im Rahmen der vom BAZG übertragenen Aufgaben den Verbindungsleuten des BAZG bezüglich des Zugriffs auf die Informationssysteme und der Berechtigung zur Datenbearbeitung gleichgestellt.[^45]
 
 <sup>6</sup>
 
@@ -1162,9 +1164,9 @@ Der Bundesrat wird ermächtigt:
 
 - a. völkerrechtliche Zusammenarbeitsverträge über den Einsatz von Personal des BAZG in der für die Überwachung der Schengen-Aussengrenzen zuständigen Agentur der Europäischen Union abzuschliessen;
 - b. mit den zuständigen ausländischen Behörden den Einsatz von Verbindungsleuten des BAZG zu vereinbaren;
-- c. den Umfang der Aufgaben nach Absatz 4 zu regeln.[^44]
+- c. den Umfang der Aufgaben nach Absatz 4 zu regeln.[^46]
 
-###### Art. 92a[^45] Zuständigkeiten für Einsätze in der Schweiz
+###### Art. 92a[^47] Zuständigkeiten für Einsätze in der Schweiz
 
 <sup>1</sup> Der Bundesrat ist zuständig für die Genehmigung der mit der Agentur der Europäischen Grenz- und Küstenwache jährlich verhandelten, unbewaffneten Einsätze von ausländischen Grenzschutzexpertinnen und -experten von bis zu sechs Monaten an den Schengen-Aussengrenzen der Schweiz.
 
@@ -1186,17 +1188,17 @@ Das BAZG vollzieht die Zollgesetzgebung sowie die völkerrechtlichen Verträge, 
 
 <sup>1</sup> Das BAZG wirkt beim Vollzug nichtzollrechtlicher Erlasse des Bundes mit, soweit die betreffenden Erlasse dies vorsehen.
 
-<sup>1bis</sup> Im Rahmen seiner Aufgaben unterstützt es die Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung.[^46]
+<sup>1bis</sup> Im Rahmen seiner Aufgaben unterstützt es die Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung.[^48]
 
 <sup>2</sup> Sind Abgaben zweckgebunden, so zieht das BAZG seine Erhebungskosten vom Rohertrag ab.
 
-###### Art. 96 Sicherheitsaufgaben[^47]
+###### Art. 96 Sicherheitsaufgaben[^49]
 
-<sup>1</sup> Im Rahmen seiner zollrechtlichen und nichtzollrechtlichen Aufgaben erfüllt das BAZG im Grenzraum auch Sicherheitsaufgaben, um zur inneren Sicherheit des Landes und zum Schutz der Bevölkerung beizutragen. Diese Tätigkeiten sind mit jenen der Polizei des Bundes und der Kantone zu koordinieren.[^48]
+<sup>1</sup> Im Rahmen seiner zollrechtlichen und nichtzollrechtlichen Aufgaben erfüllt das BAZG im Grenzraum auch Sicherheitsaufgaben, um zur inneren Sicherheit des Landes und zum Schutz der Bevölkerung beizutragen. Diese Tätigkeiten sind mit jenen der Polizei des Bundes und der Kantone zu koordinieren.[^50]
 
 <sup>2</sup> Die Kompetenzen der Strafverfolgungsbehörden und der Polizei von Bund und Kantonen bleiben gewahrt. Artikel 97 bleibt vorbehalten.
 
-###### Art. 97[^49] Übernahme kantonaler polizeilicher Aufgaben
+###### Art. 97[^51] Übernahme kantonaler polizeilicher Aufgaben
 
 <sup>1</sup> Das EFD kann mit einem Kanton auf dessen Begehren eine Vereinbarung abschliessen, wonach das BAZG ermächtigt wird, polizeiliche Aufgaben zu erfüllen, die im Zusammenhang mit dem Vollzug nichtzollrechtlicher Erlasse des Bundes stehen und den Kantonen durch die Gesetzgebung des Bundes übertragen worden sind.
 
@@ -1228,9 +1230,9 @@ Das BAZG ist zur Erfüllung der ihm übertragenen Aufgaben, insbesondere um den 
 - d. im Grenzraum nach Personen und Sachen zu fahnden;
 - e. den Grenzraum zu überwachen.
 
-<sup>1bis</sup> Soweit das vorliegende Gesetz keine besonderen Bestimmungen enthält, ist das Zwangsanwendungsgesetz vom 20. März 2008[^50] anwendbar.[^51]
+<sup>1bis</sup> Soweit das vorliegende Gesetz keine besonderen Bestimmungen enthält, ist das Zwangsanwendungsgesetz vom 20. März 2008[^52] anwendbar.[^53]
 
-<sup>2</sup> …[^52]
+<sup>2</sup> …[^54]
 
 ###### Art. 101 Anhalten und Abtasten
 
@@ -1260,14 +1262,14 @@ Das BAZG darf eine Person körperlich durchsuchen oder sie körperlich untersuch
 
 <sup>1</sup>
 
-Das BAZG darf durch Fotografieren oder durch Abnahme biometrischer Daten die Identität einer Person festhalten, sofern:
+Das BAZG darf durch Fotografieren oder durch Abnahme genetischer oder biometrischer Daten die Identität einer Person festhalten, sofern:[^55]
 
 - a. diese Person begangener oder möglicherweise bevorstehender schwerer Widerhandlungen verdächtigt wird; oder
 - b. ein anderer Erlass das Festhalten der Identität von Personen vorsieht.
 
-<sup>2</sup> Der Bundesrat legt fest, welche biometrischen Daten abgenommen werden dürfen.
+<sup>2</sup> Der Bundesrat legt fest, welche genetischen und biometrischen Daten abgenommen werden dürfen.[^56]
 
-###### Art. 104[^53] Vorläufige Sicherstellung, Rückgabe und Einziehung
+###### Art. 104[^57] Vorläufige Sicherstellung, Rückgabe und Einziehung
 
 <sup>1</sup>
 
@@ -1278,15 +1280,15 @@ Das BAZG kann Gegenstände und Vermögenswerte vorläufig sicherstellen, wenn di
 
 <sup>2</sup> Es übermittelt Gegenstände und Vermögenswerte unverzüglich der zuständigen Behörde. Diese entscheidet über die Anordnung einer Beschlagnahme.
 
-<sup>3</sup> Ordnet die zuständige Behörde keine Beschlagnahme an, so gibt das BAZG die in ihrem Gewahrsam befindlichen Gegenstände und Vermögenswerte der berechtigten Person zurück. Ist diese oder deren Aufenthaltsort nicht bekannt, so findet Artikel 92 VStrR[^54] sinngemäss Anwendung.
+<sup>3</sup> Ordnet die zuständige Behörde keine Beschlagnahme an, so gibt das BAZG die in ihrem Gewahrsam befindlichen Gegenstände und Vermögenswerte der berechtigten Person zurück. Ist diese oder deren Aufenthaltsort nicht bekannt, so findet Artikel 92 VStrR[^58] sinngemäss Anwendung.
 
-<sup>4</sup> Das BAZG kann eine selbstständige Einziehung von Gegenständen und Vermögenswerten nach den Artikeln 69 und 70 des Strafgesetzbuchs[^55] anordnen. Das Verfahren richtet sich nach Artikel 66 VStrR.
+<sup>4</sup> Das BAZG kann eine selbstständige Einziehung von Gegenständen und Vermögenswerten nach den Artikeln 69 und 70 des Strafgesetzbuchs[^59] anordnen. Das Verfahren richtet sich nach Artikel 66 VStrR.
 
 ###### Art. 105 Abführen und vorläufige Festnahme
 
 <sup>1</sup> Das BAZG darf eine Person, die begangener Widerhandlungen oder möglicherweise bevorstehender schwerer Widerhandlungen verdächtigt wird, zur Kontrolle abführen. Es kann der zuständigen Behörde Anzeige erstatten.
 
-<sup>2</sup> Bei Gefahr im Verzug oder im Falle von Widerstand darf das BAZG die abgeführte Person nach Artikel 19 VStrR[^56] vorläufig festnehmen.
+<sup>2</sup> Bei Gefahr im Verzug oder im Falle von Widerstand darf das BAZG die abgeführte Person nach Artikel 19 VStrR[^60] vorläufig festnehmen.
 
 <sup>3</sup> Es führt die vorläufig festgenommene Person unverzüglich der zuständigen Behörde zu.
 
@@ -1294,7 +1296,7 @@ Das BAZG kann Gegenstände und Vermögenswerte vorläufig sicherstellen, wenn di
 
 <sup>1</sup>
 
-Das Personal des Grenzwachtkorps darf Waffen nach Artikel 4 Absatz 1 des Waffengesetzes vom 20. Juni 1997[^57] oder andere Selbstverteidigungs- und Zwangsmittel, deren es zur Erfüllung seines Auftrags bedarf, einsetzen:
+Das Personal des Grenzwachtkorps darf Waffen nach Artikel 4 Absatz 1 des Waffengesetzes vom 20. Juni 1997[^61] oder andere Selbstverteidigungs- und Zwangsmittel, deren es zur Erfüllung seines Auftrags bedarf, einsetzen:
 
 - a. in Notwehr;
 - b. im Notstand; oder
@@ -1313,7 +1315,7 @@ Der Bundesrat regelt:
 
 <sup>2</sup> Zu Kontrollzwecken darf es auch Einfriedungen und Bauten, die an das Ufer eines Grenzgewässers anstossen, mit Ausnahme von Wohnungen, durchsuchen.
 
-<sup>3</sup> Für das Durchsuchen von Wohnungen und anderen Räumen sowie von unmittelbar zu einem Haus gehörenden umfriedeten Liegenschaften oder von Bauten gelten die Voraussetzungen nach Artikel 48 VStrR[^58].
+<sup>3</sup> Für das Durchsuchen von Wohnungen und anderen Räumen sowie von unmittelbar zu einem Haus gehörenden umfriedeten Liegenschaften oder von Bauten gelten die Voraussetzungen nach Artikel 48 VStrR[^62].
 
 ###### Art. 108 Einsatz von Bildaufnahme-, Bildaufzeichnungs- und anderen <br>Überwachungsgeräten
 
@@ -1338,11 +1340,9 @@ Das BAZG kann automatische Bildaufnahme- und Bildaufzeichnungsgeräte sowie ande
 
 ###### Art. 110 Informationssysteme des BAZG
 
-<sup>1</sup> Das BAZG darf Personendaten, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofile, bearbeiten, sofern dies für den Vollzug der von ihr anzuwendenden Erlasse notwendig ist.
+<sup>1</sup>
 
-<sup>2</sup>
-
-Es darf Informationssysteme führen, namentlich betreffend:
+Das BAZG darf Personendaten, einschliesslich besonders schützenswerter Personendaten, bearbeiten betreffend:
 
 - a. das Veranlagen und das Erheben von Abgaben;
 - b. das Erstellen von Risikoanalysen;
@@ -1351,29 +1351,31 @@ Es darf Informationssysteme führen, namentlich betreffend:
 - e. das Erstellen von Statistiken;
 - f. das Durchführen und das Analysieren polizeilicher Tätigkeiten im Bereich der Personenkontrolle;
 - g. das Durchführen und das Analysieren des Vollzugs der nichtzollrechtlichen Erlasse des Bundes;
-- h. das Durchführen und das Analysieren von Tätigkeiten zur Verbrechensbekämpfung.
+- h. das Durchführen und das Analysieren von Tätigkeiten zur Verbrechensbekämpfung.[^63]
 
-<sup>2bis</sup> Die Informationssysteme mit Personendaten, einschliesslich besonders schützenswerter Personendaten, werden in den Artikeln 110*a*–110*f* geregelt.[^59]
+<sup>2</sup> Es darf zu diesem Zweck Informationssysteme führen. Es ist darüber hinaus für die Erfüllung der Aufgaben nach Absatz 1 Buchstaben a–c und e–h zum Profiling, einschliesslich zum Profiling mit hohem Risiko, nach DSG[^64] befugt.[^65]
+
+<sup>2bis</sup> Die Informationssysteme mit Personendaten, einschliesslich besonders schützenswerter Personendaten, werden in den Artikeln 110*a*–110*f* geregelt.[^66]
 
 <sup>3</sup>
 
-Der Bundesrat regelt:[^60]
+Der Bundesrat regelt:[^67]
 
 - a. die Organisation und den Betrieb der Informationssysteme;
 - b. die Kataloge der zu erfassenden Daten;
-- c.[^61] die Übernahme von Daten in ein Informationssystem des BAZG aus anderen Informationssystemen des Bundes im Rahmen von Artikel 111 Absatz 1;
+- c.[^68] die Übernahme von Daten in ein Informationssystem des BAZG aus anderen Informationssystemen des Bundes im Rahmen von Artikel 111 Absatz 1;
 - d. die Berechtigung zum Bearbeiten der Daten;
-- d<sup>bis</sup>.[^62] die Beschaffung und die Bekanntgabe der Daten im Rahmen der Artikel 112 und 113;
+- d<sup>bis</sup>.[^69] die Beschaffung und die Bekanntgabe der Daten im Rahmen der Artikel 112 und 113;
 - e. die Dauer des Aufbewahrens der Daten;
 - f. das Archivieren und das Vernichten der Daten.
 
-###### Art. 110a[^63] Informationssystem für Strafsachen
+###### Art. 110a[^70] Informationssystem für Strafsachen
 
 <sup>1</sup> Das BAZG betreibt für die Verfolgung und Beurteilung von Straffällen sowie das Behandeln von Amts- und Rechtshilfeersuchen ein Informationssystem.
 
 <sup>2</sup>
 
-Das Informationssystem dient dem Vollzug dieses Gesetzes, des VStrR[^64] und des Rechtshilfegesetzes vom 20. März 1981[^65], insbesondere:
+Das Informationssystem dient dem Vollzug dieses Gesetzes, des VStrR[^71] und des Rechtshilfegesetzes vom 20. März 1981[^72], insbesondere:
 
 - a. der Feststellung und Verfolgung von Straftaten;
 - b. der Gewährung von nationaler und internationaler Rechts- und Amtshilfe;
@@ -1386,13 +1388,13 @@ Das Informationssystem dient dem Vollzug dieses Gesetzes, des VStrR[^64] und des
 Im Informationssystem können folgende besonders schützenswerte Personendaten bearbeitet werden:
 
 - a. Angaben zur Identifikation, Lokalisierung und Kontaktierung einer Person;
-- b. Angaben zur Religionszugehörigkeit sowie Persönlichkeitsprofile nach Artikel 3 Buchstabe d des Bundesgesetzes vom 19. Juni 1992[^66] über den Datenschutz, sofern dies für die Strafverfolgung ausnahmsweise notwendig ist;
+- b.[^73] Angaben zur Religionszugehörigkeit, falls dies für die Strafverfolgung ausnahmsweise erforderlich ist;
 - c. Angaben über Verdacht auf Widerhandlungen;
 - d. Angaben über objektive Elemente von Straftaten sowie über beschlagnahmte Gegenstände und Beweismittel;
 - e. Angaben über den Verlauf von Strafverfahren sowie von Amts- und Rechtshilfeverfahren;
 - f. Angaben über die Erhebung und Sicherung der betroffenen Abgaben, Bussen und Strafen.
 
-###### Art. 110b[^67] Informationssystem für die Bewirtschaftung der Resultate von Zollkontrollen
+###### Art. 110b[^74] Informationssystem für die Bewirtschaftung der Resultate von Zollkontrollen
 
 <sup>1</sup> Das BAZG betreibt für die Bewirtschaftung der Resultate von Zollkontrollen ein Informationssystem.
 
@@ -1413,7 +1415,7 @@ Im Informationssystem können folgende besonders schützenswerte Personendaten b
 - c. Angaben über möglicherweise zu ergreifende oder angeordnete verwaltungsrechtliche Massnahmen;
 - d. Hinweise über ein allfälliges Strafverfahren aufgrund von Zollkontrollen.
 
-###### Art. 110c[^68] Informationssystem für die Erstellung von Risikoanalysen
+###### Art. 110c[^75] Informationssystem für die Erstellung von Risikoanalysen
 
 <sup>1</sup> Das Lage- und Analysezentrum des BAZG betreibt für das Erstellen von Risikoanalysen ein Informationssystem.
 
@@ -1437,7 +1439,7 @@ Im Informationssystem können folgende besonders schützenswerte Personendaten b
 
 <sup>4</sup> Die Resultate von Risikoanalysen können auf den Intranetseiten des BAZG berechtigten Personen zugänglich gemacht werden.
 
-###### Art. 110d[^69] Informationssystem für die Führungsunterstützung
+###### Art. 110d[^76] Informationssystem für die Führungsunterstützung
 
 <sup>1</sup> Das BAZG betreibt für die Führungsunterstützung ein Informationssystem.
 
@@ -1451,7 +1453,7 @@ Im Informationssystem können folgende Personendaten, einschliesslich besonders 
 - b. Angaben über Ereignisse, welche die Einsatzzentralen bearbeiten;
 - c. Angaben über die Ressourcen des BAZG und der beteiligten Behörden.
 
-###### Art. 110e[^70] Informationssystem für die Dokumentation der Tätigkeit des Grenzwachtkorps
+###### Art. 110e[^77] Informationssystem für die Dokumentation der Tätigkeit des Grenzwachtkorps
 
 <sup>1</sup> Das BAZG betreibt für die Dokumentation der Tätigkeit des Grenzwachtkorps und für die Erstellung von Statistiken und Risikoanalysen ein Informationssystem.
 
@@ -1470,14 +1472,14 @@ Im Informationssystem können folgende besonders schützenswerte Personendaten b
 Auf die Daten nach Absatz 2 Buchstaben a–c haben die folgenden Personen im Abrufverfahren Zugriff:
 
 - a.
-  die Mitarbeiterinnen und Mitarbeiter von fedpol, die zuständig sind für:[^71]
+  die Mitarbeiterinnen und Mitarbeiter von fedpol, die zuständig sind für:[^78]
   - 1. die Bekämpfung der Kriminalität, insbesondere von Straftaten, für deren Verfolgung der Bund zuständig ist,
   - 2. die Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung;
-- b. die Mitarbeiterinnen und Mitarbeiter des Staatssekretariates für Migration, die für den Vollzug des Ausländer- und Integrationsgesetzes[^72] vom 16. Dezember 2005[^73] und des Asylgesetzes vom 26. Juni 1998[^74] zuständig sind.
+- b. die Mitarbeiterinnen und Mitarbeiter des Staatssekretariates für Migration, die für den Vollzug des Ausländer- und Integrationsgesetzes[^79] vom 16. Dezember 2005[^80] und des Asylgesetzes vom 26. Juni 1998[^81] zuständig sind.
 
 <sup>4</sup> Den für die Bekämpfung der Kriminalität zuständigen Mitarbeiterinnen und Mitarbeitern der kantonalen Polizeibehörden kann im Rahmen von Vereinbarungen nach Artikel 97 im Abrufverfahren Zugriff auf die Daten nach Absatz 2 Buchstaben a–c gewährt werden.
 
-###### Art. 110f[^75] Informationssystem für Bildaufnahme-, Bildaufzeichnungs- und andere Überwachungsgeräte
+###### Art. 110f[^82] Informationssystem für Bildaufnahme-, Bildaufzeichnungs- und andere Überwachungsgeräte
 
 <sup>1</sup> Das BAZG betreibt ein Informationssystem für die Bewirtschaftung von Aufzeichnungen, die gestützt auf Artikel 108 oder 128*a* erstellt werden.
 
@@ -1491,13 +1493,13 @@ Im Informationssystem können insbesondere Daten bearbeitet werden von:
 - d. Personen, Waren und Gegenstände, die sich in Räumen mit Wertsachen oder in Zollfreilagern befinden;
 - e. Personen und Fahrzeugen, die nach Artikel 128*a* verdeckt observiert werden.
 
-###### Art. 110g[^76] Schnittstellen
+###### Art. 110g[^83] Schnittstellen
 
 <sup>1</sup> Die Informationssysteme nach den Artikeln 110*a*–110*f* können so miteinander sowie mit den weiteren Informationssystemen des BAZG verbunden werden, dass die Benutzerinnen und Benutzer im Rahmen ihrer Zugriffsrechte mit einer einzigen Abfrage prüfen können, ob eine bestimmte Person oder Organisation in einem Informationssystem verzeichnet ist.
 
 <sup>2</sup> Eine Verbindung der Informationssysteme nach den Artikeln 110*a*–110*f* mit anderen Informationssystemen der Bundesverwaltung, auf die das BAZG Zugriff hat, ist nur zulässig, sofern die Gesetzgebung über die letztgenannten Informationssysteme dies vorsieht.
 
-###### Art. 110h[^77] Auswertungsplattformen
+###### Art. 110h[^84] Auswertungsplattformen
 
 <sup>1</sup> Für die Informationssysteme des BAZG können Auswertungsplattformen errichtet werden. Eine Auswertungsplattform besteht aus einer Grobauswertungsplattform und aus einer Feinauswertungsplattform.
 
@@ -1517,11 +1519,11 @@ Im Informationssystem können insbesondere Daten bearbeitet werden von:
 
 <sup>2</sup>
 
-Es dürfen namentlich folgende Daten und Datenverbindungen, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofile, bekannt gegeben werden:
+Es dürfen namentlich folgende Daten und Datenverbindungen, einschliesslich besonders schützenswerter Personendaten sowie Daten, die auf einem Profiling, einschliesslich auf einem Profiling mit hohem Risiko, beruhen, bekannt gegeben werden:[^85]
 
 - a. Angaben über die Identität von Personen;
 - b. Angaben über Abgabepflichten;
-- c.[^78] Angaben über hängige und abgeschlossene Verwaltungs-, Verwaltungsstraf- und Strafverfahren sowie über verwaltungs-, verwaltungsstraf- und strafrechtliche Sanktionen aus dem Zuständigkeitsbereich des BAZG;
+- c.[^86] Angaben über hängige und abgeschlossene Verwaltungs-, Verwaltungsstraf- und Strafverfahren sowie über verwaltungs-, verwaltungsstraf- und strafrechtliche Sanktionen aus dem Zuständigkeitsbereich des BAZG;
 - d. Angaben über das Verbringen sowie die Ein- und Ausfuhr von Waren;
 - e. Angaben über begangene oder möglicherweise bevorstehende strafbare Handlungen, einschliesslich Widerhandlungen gegen nichtzollrechtliche Erlasse des Bundes;
 - f. Angaben über Grenzübertritte;
@@ -1529,32 +1531,34 @@ Es dürfen namentlich folgende Daten und Datenverbindungen, einschliesslich beso
 - [tab] <sup>3</sup> Die Daten nach Absatz 2 Buchstabe g dürfen Dritten bekannt gegeben werden, falls diese im Auftrag des BAZG die Bonität von Schuldnerinnen und Schuldnern überprüfen sollen. Die Dritten haben dem BAZG zuzusichern, dass sie die Daten ausschliesslich im Sinne ihres Auftrags verwenden.
 - [tab] <sup>4</sup> Das BAZG darf die folgenden Daten den nachfolgend genannten Behörden im Abrufverfahren zugänglich machen, sofern die Daten für den Vollzug der von diesen Behörden anzuwendenden Erlasse notwendig sind:
 - a. Daten von Zollanmeldungen: den inländischen Behörden;
-- b. Daten aus Informationssystemen des BAZG: den Dienststellen des BAZG;
+- b.[^87] …
 - c. Daten aus Informationssystemen des Grenzwachtkorps: den zuständigen Polizeibehörden.
-- [tab] <sup>5</sup> Der Bundesrat regelt die Einzelheiten, namentlich Zweck und Inhalt der Datenbekanntgabe.
-- [tab] <sup>6</sup> Die bekannt gegebenen Daten sind ausschliesslich zweckkonform zu verwenden. Sie dürfen ohne Zustimmung des BAZG nicht an Dritte weitergeleitet werden. Artikel 6 Absatz 1 des Bundesgesetzes vom 19. Juni 1992[^79] über den Datenschutz bleibt vorbehalten.
 
-###### Art. 113 Datenbekanntgabe an ausländische Behörden
+<sup>5</sup> Der Bundesrat regelt die Einzelheiten, namentlich Zweck und Inhalt der Datenbekanntgabe.
 
-Das BAZG darf Behörden anderer Staaten sowie supranationaler und internationaler Organisationen (ausländische Behörden) Daten, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofile, im Einzelfall oder im Abrufverfahren nur bekannt geben, sofern ein völkerrechtlicher Vertrag dies vorsieht.
+<sup>6</sup> Die bekannt gegebenen Daten sind ausschliesslich zweckkonform zu verwenden. Sie dürfen ohne Zustimmung des BAZG nicht an Dritte weitergeleitet werden. Artikel 16 Absatz 1 DSG[^88] bleibt vorbehalten.[^89]
 
-## 2. Kapitel: Amtshilfe unter inländischen Behörden[^80]
+###### Art. 113[^90] Datenbekanntgabe an ausländische Behörden
 
-###### Art. 114 …[^81]
+Das BAZG darf Behörden anderer Staaten sowie supranationaler und internationaler Organisationen (ausländische Behörden) Daten, einschliesslich besonders schützenswerter Personendaten sowie Daten, die auf einem Profiling, einschliesslich auf einem Profiling mit hohem Risiko, beruhen, im Einzelfall oder im Abrufverfahren nur bekannt geben, sofern ein völkerrechtlicher Vertrag dies vorsieht.
+
+## 2. Kapitel: Amtshilfe unter inländischen Behörden[^91]
+
+###### Art. 114 …[^92]
 
 <sup>1</sup> Das BAZG und andere inländische Behörden leisten einander bei der Erfüllung ihrer Aufgaben Amtshilfe und unterstützen sich gegenseitig.
 
-<sup>2</sup> Die inländischen Behörden geben dem BAZG Daten, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofile, bekannt, sofern dies für den Vollzug der vom BAZG anzuwendenden Erlasse notwendig ist.
+<sup>2</sup> Die inländischen Behörden geben dem BAZG Daten, einschliesslich besonders schützenswerter Personendaten sowie Daten, die auf einem Profiling, einschliesslich auf einem Profiling mit hohem Risiko, beruhen, bekannt, sofern dies für den Vollzug der vom BAZG anzuwendenden Erlasse notwendig ist.[^93]
 
-## 3. Kapitel: Internationale Amtshilfe[^82]
+## 3. Kapitel: Internationale Amtshilfe[^94]
 
-###### Art. 115[^83] Gegenstand und Geltungsbereich
+###### Art. 115[^95] Gegenstand und Geltungsbereich
 
 <sup>1</sup> Das BAZG kann im Rahmen seiner Zuständigkeit ausländischen Behörden auf deren Ersuchen Amtshilfe bei der Erfüllung ihrer Aufgaben, namentlich bei der Sicherstellung der ordnungsgemässen Anwendung des Zollrechts und bei der Verhütung, Aufdeckung und Verfolgung von Widerhandlungen gegen das Zollrecht, leisten, sofern ein völkerrechtlicher Vertrag dies vorsieht.
 
 <sup>2</sup> Wenn ein völkerrechtlicher Vertrag dies vorsieht, kann es die Amtshilfe auch von Amtes wegen leisten.
 
-###### Art. 115a[^84] Zuständigkeit
+###### Art. 115a[^96] Zuständigkeit
 
 <sup>1</sup> Das BAZG vollzieht die Amtshilfe aufgrund ausländischer Ersuchen und stellt die schweizerischen Ersuchen.
 
@@ -1562,17 +1566,17 @@ Das BAZG darf Behörden anderer Staaten sowie supranationaler und internationale
 
 <sup>3</sup> Ist die zuständige Behörde nicht in der Lage, die ersuchten Massnahmen durchzuführen, so vollzieht das BAZG die Amtshilfe mit Unterstützung der zuständigen Behörde.
 
-###### Art. 115b[^85] Ersuchen
+###### Art. 115b[^97] Ersuchen
 
 <sup>1</sup> Das Ersuchen eines ausländischen Staates muss schriftlich in einer schweizerischen Amtssprache oder in Englisch gestellt werden und die im völkerrechtlichen Vertrag vorgesehenen Angaben enthalten.
 
 <sup>2</sup> Sind diese Voraussetzungen nicht erfüllt, so teilt die zuständige Behörde dies der ersuchenden Behörde schriftlich mit und gibt ihr Gelegenheit, ihr Ersuchen schriftlich zu ergänzen.
 
-###### Art. 115c[^86] Zulässige Massnahmen
+###### Art. 115c[^98] Zulässige Massnahmen
 
 Zum Zweck der Herausgabe von Informationen, Unterlagen, Gegenständen oder Vermögenswerten dürfen nur Massnahmen durchgeführt werden, die im schweizerischen Recht vorgesehen sind und die im Zollrecht oder in den nichtzollrechtlichen Erlassen des Bundes angewendet werden können.
 
-###### Art. 115d[^87] Mitwirkungspflicht
+###### Art. 115d[^99] Mitwirkungspflicht
 
 <sup>1</sup> Im Rahmen von Artikel 115*c* kann das BAZG die vom Ersuchen betroffene Person zur Mitwirkung verpflichten und von ihr insbesondere Informationen, Daten und Unterlagen verlangen.
 
@@ -1580,17 +1584,17 @@ Zum Zweck der Herausgabe von Informationen, Unterlagen, Gegenständen oder Verm�
 
 <sup>3</sup> Verweigert sie die Mitwirkung oder die Zeugenaussage, so erlässt das BAZG eine Verfügung über die Pflicht zur Mitwirkung und zur Herausgabe von Informationen, Daten und Unterlagen.
 
-###### Art. 115e[^88] Zwangsmassnahmen
+###### Art. 115e[^100] Zwangsmassnahmen
 
 <sup>1</sup> Zwangsmassnahmen können angeordnet werden, wenn das schweizerische Recht oder das Völkerrecht deren Durchführung vorsieht.
 
-<sup>2</sup> Die Artikel 45–60 VStrR[^89] sind anwendbar.
+<sup>2</sup> Die Artikel 45–60 VStrR[^101] sind anwendbar.
 
-###### Art. 115f[^90] Mitwirkungsrecht
+###### Art. 115f[^102] Mitwirkungsrecht
 
 Die vom Ersuchen betroffene Person kann sich am Verfahren beteiligen und Einsicht in die Akten nehmen, wenn sie nach Artikel 115*d* zur Mitwirkung verpflichtet worden ist oder wenn nach Artikel 115*e* Zwangsmassnahmen angeordnet worden sind.
 
-###### Art. 115g[^91] Vereinfachtes Verfahren
+###### Art. 115g[^103] Vereinfachtes Verfahren
 
 <sup>1</sup> Stimmt die vom Ersuchen betroffene Person der Übermittlung von Informationen, Unterlagen, Gegenständen oder Vermögenswerten an die ersuchende Behörde zu, so teilt sie dies der zuständigen Behörde schriftlich mit. Die Zustimmung ist unwiderruflich*.*
 
@@ -1598,23 +1602,23 @@ Die vom Ersuchen betroffene Person kann sich am Verfahren beteiligen und Einsich
 
 <sup>3</sup> Betrifft die Zustimmung nur einen Teil der Informationen, Unterlagen, Gegenstände oder Vermögenswerte, so wird für den restlichen Teil das ordentliche Verfahren durchgeführt.
 
-###### Art. 115h[^92] Ordentliches Verfahren
+###### Art. 115h[^104] Ordentliches Verfahren
 
 <sup>1</sup> Die zuständige Behörde eröffnet der vom Ersuchen betroffenen Person eine Schlussverfügung, in der die Amtshilfeleistung begründet und der Umfang der zu übermittelnden Informationen, Unterlagen, Gegenstände oder Vermögenswerte bestimmt werden.
 
 <sup>2</sup> Informationen, Unterlagen, Gegenstände oder Vermögenswerte, die voraussichtlich nicht erheblich sind, dürfen nicht übermittelt werden. Sie werden von der zuständigen Behörde ausgesondert oder unkenntlich gemacht.
 
-###### Art. 115i[^93] Rechtsmittel
+###### Art. 115i[^105] Rechtsmittel
 
 <sup>1</sup> Zwischenverfügungen, einschliesslich Verfügungen über Zwangsmassnahmen, sind sofort vollstreckbar. Sie können nicht selbstständig angefochten werden.
 
 <sup>2</sup> Zwischenverfügungen, die durch die Beschlagnahme oder Sperre von Vermögenswerten und Wertgegenständen einen unmittelbaren und nicht wiedergutzumachenden Nachteil bewirken, können selbstständig angefochten werden.
 
-<sup>3</sup> Gegen Zwischenverfügungen nach Absatz 2 und die Schlussverfügung kann Beschwerde beim Bundesverwaltungsgericht erhoben werden; dieses entscheidet endgültig. Die Beschwerdeberechtigung richtet sich nach Artikel 48 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^94].
+<sup>3</sup> Gegen Zwischenverfügungen nach Absatz 2 und die Schlussverfügung kann Beschwerde beim Bundesverwaltungsgericht erhoben werden; dieses entscheidet endgültig. Die Beschwerdeberechtigung richtet sich nach Artikel 48 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^106].
 
 # 7. Titel: Rechtsschutz
 
-###### Art. 116[^95]
+###### Art. 116[^107]
 
 <sup>1</sup> Gegen Verfügungen der Zollstellen kann bei den Zollkreisdirektionen Beschwerde geführt werden.
 
@@ -1647,7 +1651,7 @@ Mit Busse bis zum Fünffachen des hinterzogenen Zollabgabenbetrags wird bestraft
 - a. die Zollabgaben durch Nichtanmelden, Verheimlichen oder unrichtige Zollanmeldung der Waren oder in irgendeiner anderen Weise ganz oder teilweise hinterzieht; oder
 - b. sich oder einer anderen Person sonst wie einen unrechtmässigen Zollvorteil verschafft.
 
-<sup>2</sup> Artikel 14 VStrR[^96] bleibt vorbehalten.
+<sup>2</sup> Artikel 14 VStrR[^108] bleibt vorbehalten.
 
 <sup>3</sup> Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um die Hälfte erhöht. Zugleich kann auf eine Freiheitsstrafe von bis zu einem Jahr erkannt werden.
 
@@ -1706,9 +1710,9 @@ Als erschwerende Umstände gelten:
 
 ###### Art. 125 Widerhandlungen in Geschäftsbetrieben
 
-Fällt eine Busse von höchstens 100 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 VStrR[^97] strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann die Behörde von einer Verfolgung dieser Personen absehen und an ihrer Stelle den Geschäftsbetrieb (Art.7 VStrR) zur Bezahlung der Busse verurteilen.
+Fällt eine Busse von höchstens 100 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 VStrR[^109] strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann die Behörde von einer Verfolgung dieser Personen absehen und an ihrer Stelle den Geschäftsbetrieb (Art.7 VStrR) zur Bezahlung der Busse verurteilen.
 
-###### Art. 126 Konkurrenz[^98]
+###### Art. 126 Konkurrenz[^110]
 
 <sup>1</sup> Erfüllt eine Handlung gleichzeitig den Tatbestand einer Zollhinterziehung oder ‑gefährdung und eines Bannbruchs, so wird die für die schwerere Widerhandlung verwirkte Strafe verhängt; diese kann angemessen erhöht werden.
 
@@ -1725,15 +1729,15 @@ Sofern nicht der Tatbestand einer Zollwiderhandlung erfüllt ist, wird mit Busse
 
 <sup>2</sup> Widerhandlungen gegen mündliche Anordnungen des Personals des BAZG oder gegen Anordnungen, die durch Signale oder Tafeln getroffen werden, werden mit Busse bis zu 2000 Franken bestraft. Für die Anordnung ist kein Hinweis auf die Strafdrohung dieses Artikels erforderlich.
 
-<sup>3</sup> Vorbehalten bleibt die Überweisung an ein Strafgericht nach Artikel 285 oder 286 des Strafgesetzbuchs[^99].
+<sup>3</sup> Vorbehalten bleibt die Überweisung an ein Strafgericht nach Artikel 285 oder 286 des Strafgesetzbuchs[^111].
 
 ###### Art. 128 Strafverfolgung
 
-<sup>1</sup> Widerhandlungen werden nach diesem Gesetz und dem VStrR[^100] verfolgt und beurteilt.
+<sup>1</sup> Widerhandlungen werden nach diesem Gesetz und dem VStrR[^112] verfolgt und beurteilt.
 
 <sup>2</sup> Verfolgende und urteilende Behörde ist das BAZG.
 
-###### Art. 128a[^101] Observation
+###### Art. 128a[^113] Observation
 
 <sup>1</sup>
 
@@ -1755,7 +1759,7 @@ Die Mitteilung wird aufgeschoben oder unterlassen, wenn:
 
 ###### Art. 129 Verfolgungsverjährung
 
-Die Verfolgungsverjährung nach Artikel 11 Absatz 2 VStrR[^102] gilt für sämtliche Zollwiderhandlungen.
+Die Verfolgungsverjährung nach Artikel 11 Absatz 2 VStrR[^114] gilt für sämtliche Zollwiderhandlungen.
 
 # 9. Titel: Schlussbestimmungen
 
@@ -1765,7 +1769,7 @@ Der Bundesrat vollzieht dieses Gesetz.
 
 ###### Art. 131 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Das Zollgesetz vom 1. Oktober 1925[^103] wird aufgehoben.
+<sup>1</sup> Das Zollgesetz vom 1. Oktober 1925[^115] wird aufgehoben.
 
 <sup>2</sup> Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
@@ -1775,7 +1779,7 @@ Der Bundesrat vollzieht dieses Gesetz.
 
 <sup>2</sup> Bewilligungen und Vereinbarungen, die bei Inkrafttreten dieses Gesetzes bestehen, bleiben höchstens zwei Jahre lang gültig.
 
-<sup>3</sup> Zolllager nach den Artikeln 42 und 46*a* des Zollgesetzes vom 1. Oktober 1925[^104] dürfen ab Inkrafttreten des vorliegenden Gesetzes höchstens zwei Jahre lang nach bisherigem Recht weitergeführt werden.
+<sup>3</sup> Zolllager nach den Artikeln 42 und 46*a* des Zollgesetzes vom 1. Oktober 1925[^116] dürfen ab Inkrafttreten des vorliegenden Gesetzes höchstens zwei Jahre lang nach bisherigem Recht weitergeführt werden.
 
 <sup>4</sup> Zollbürgschaften, die bei Inkrafttreten dieses Gesetzes bestehen, bleiben weiterhin gültig; es gilt das neue Recht.
 
@@ -1783,9 +1787,9 @@ Der Bundesrat vollzieht dieses Gesetz.
 
 <sup>6</sup> Beschwerden gegen Beschwerdeentscheide der Zollkreisdirektionen, die bei Inkrafttreten dieses Gesetzes bei der Oberzolldirektion hängig sind, werden von dieser entschieden.
 
-<sup>7</sup> …[^105]
+<sup>7</sup> …[^117]
 
-###### Art. 132a[^106] Übergangsbestimmung zur Änderung vom 18. März 2016
+###### Art. 132a[^118] Übergangsbestimmung zur Änderung vom 18. März 2016
 
 Das Personal nach Artikel 91*a*, das im Zeitpunkt des Inkrafttretens der Änderung vom 18. März 2016 bereits angestellt ist, wird innerhalb eines Jahres seit Inkrafttreten dieser Änderung vereidigt. Statt des Eids kann das Gelübde abgelegt werden.
 
@@ -1795,7 +1799,7 @@ Das Personal nach Artikel 91*a*, das im Zeitpunkt des Inkrafttretens der Änderu
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Mai 2007[^107]
+Datum des Inkrafttretens: 1. Mai 2007[^119]
 
 Anhang
 
@@ -1805,7 +1809,7 @@ Anhang
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^108]
+…[^120]
 
 [^1]: SR 101
 [^2]: BBl 2004 567
@@ -1823,95 +1827,107 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^14]: Fassung gemäss Ziff. I 1 des BG vom 17. Dez. 2010 über den Einkauf von Waren in Zollfreiläden auf Flughäfen, in Kraft seit 1. Juni 2011 (AS 2011 1743; BBl 2010 2169).
 [^15]: Zweiter Satz eingefügt durch Ziff. I 1 des BG vom 17. Dez. 2010 über den Einkauf von Waren in Zollfreiläden auf Flughäfen, in Kraft seit 1. Juni 2011 (AS 2011 1743; BBl 2010 2169).
 [^16]: Aufgehoben durch Ziff. I des BG vom 18. März 2016, mit Wirkung seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^17]: Eingefügt durch Art. 3 des BB vom 18. Juni 2010 über die Genehmigung und die Umsetzung des Abk. zwischen der Schweiz und der EG über Zollerleichterungen und Zollsicherheit, in Kraft seit 1. April 2011 (AS 2011 981; BBl 2009 8929).
-[^18]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^19]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^20]: Fassung gemäss Ziff. I 1 des BG vom 17. Dez. 2010 über den Einkauf von Waren in Zollfreiläden auf Flughäfen, in Kraft seit 1. Juni 2011 (AS 2011 1743; BBl 2010 2169).
-[^21]: Fassung gemäss Ziff. I 1 des BG vom 17. Dez. 2010 über den Einkauf von Waren in Zollfreiläden auf Flughäfen, in Kraft seit 1. Juni 2011 (AS 2011 1743; BBl 2010 2169).
-[^22]: Aufgehoben durch Ziff. I des BG vom 18. März 2016, mit Wirkung seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^23]: SR 220
-[^24]: SR 313.0
-[^25]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^17]: SR 235.1
+[^18]: Eingefügt durch Anhang 1 Ziff. II 48 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^19]: Eingefügt durch Art. 3 des BB vom 18. Juni 2010 über die Genehmigung und die Umsetzung des Abk. zwischen der Schweiz und der EG über Zollerleichterungen und Zollsicherheit, in Kraft seit 1. April 2011 (AS 2011 981; BBl 2009 8929).
+[^20]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^21]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^22]: Fassung gemäss Ziff. I 1 des BG vom 17. Dez. 2010 über den Einkauf von Waren in Zollfreiläden auf Flughäfen, in Kraft seit 1. Juni 2011 (AS 2011 1743; BBl 2010 2169).
+[^23]: Fassung gemäss Ziff. I 1 des BG vom 17. Dez. 2010 über den Einkauf von Waren in Zollfreiläden auf Flughäfen, in Kraft seit 1. Juni 2011 (AS 2011 1743; BBl 2010 2169).
+[^24]: Aufgehoben durch Ziff. I des BG vom 18. März 2016, mit Wirkung seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^25]: SR 220
 [^26]: SR 313.0
-[^27]: SR 220
-[^28]: SR 281.1
-[^29]: SR 313.0
-[^30]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^31]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^27]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^28]: SR 313.0
+[^29]: SR 220
+[^30]: SR 281.1
+[^31]: SR 313.0
 [^32]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^33]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^34]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^35]: SR 281.1
-[^36]: Fassung gemäss Ziff. I 16 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^37]: Fassung gemäss Ziff. I 16 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^38]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^39]: SR 172.220.1
-[^40]: Fassung gemäss Anhang Ziff. 3 des BB vom 15. Dez. 2017 (Übernahme der Verordnung [EU] 2016/1624 über die Europäische Grenz- und Küstenwache), in Kraft seit 15. Sept. 2018 (AS 2018 3161; BBl 2017 4155).
-[^41]: Eingefügt durch Art. 3 des BB vom 3. Okt. 2008 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der Europäischen Gemeinschaft betreffend die Übernahme der Verordnung zur Errichtung von FRONTEX und der RABIT-Verordnung (AS 2009 4583; BBl 2008 1455). Fassung gemäss Anhang Ziff. 3 des BB vom 15. Dez. 2017 (Übernahme der Verordnung [EU] 2016/1624 über die Europäische Grenz- und Küstenwache), in Kraft seit 15. Sept. 2018 (AS 2018 3161; BBl 2017 4155).
-[^42]: Eingefügt durch Art. 3 des BB vom 3. Okt. 2008 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der Europäischen Gemeinschaft betreffend die Übernahme der Verordnung zur Errichtung von FRONTEX und der RABIT-Verordnung (AS 2009 4583; BBl 2008 1455). Fassung gemäss Anhang Ziff. 3 des BB vom 15. Dez. 2017 (Übernahme der Verordnung [EU] 2016/1624 über die Europäische Grenz- und Küstenwache), in Kraft seit 15. Sept. 2018 (AS 2018 3161; BBl 2017 4155).
-[^43]: Eingefügt durch Anhang Ziff. 3 des BB vom 15. Dez. 2017 (Übernahme der Verordnung [EU] 2016/1624 über die Europäische Grenz- und Küstenwache), in Kraft seit 15. Sept. 2018 (AS 2018 3161; BBl 2017 4155).
-[^44]: Eingefügt durch Anhang Ziff. 3 des BB vom 15. Dez. 2017 (Übernahme der Verordnung [EU] 2016/1624 über die Europäische Grenz- und Küstenwache), in Kraft seit 15. Sept. 2018 (AS 2018 3161; BBl 2017 4155).
-[^45]: Eingefügt durch Anhang Ziff. 3 des BB vom 1. Okt. 2021 betreffend die Übernahme der Verordnung (EU) 2019/1896 über die Europäische Grenz- und Küstenwache, in Kraft seit 1. Sept. 2022 (AS 2022 462; BBl 2020 7105).
-[^46]: Eingefügt durch Ziff. I 5 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
-[^47]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^48]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^33]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^34]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^35]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^36]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^37]: SR 281.1
+[^38]: Fassung gemäss Ziff. I 16 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^39]: Fassung gemäss Ziff. I 16 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^40]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^41]: SR 172.220.1
+[^42]: Fassung gemäss Anhang Ziff. 3 des BB vom 15. Dez. 2017 (Übernahme der Verordnung [EU] 2016/1624 über die Europäische Grenz- und Küstenwache), in Kraft seit 15. Sept. 2018 (AS 2018 3161; BBl 2017 4155).
+[^43]: Eingefügt durch Art. 3 des BB vom 3. Okt. 2008 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der Europäischen Gemeinschaft betreffend die Übernahme der Verordnung zur Errichtung von FRONTEX und der RABIT-Verordnung (AS 2009 4583; BBl 2008 1455). Fassung gemäss Anhang Ziff. 3 des BB vom 15. Dez. 2017 (Übernahme der Verordnung [EU] 2016/1624 über die Europäische Grenz- und Küstenwache), in Kraft seit 15. Sept. 2018 (AS 2018 3161; BBl 2017 4155).
+[^44]: Eingefügt durch Art. 3 des BB vom 3. Okt. 2008 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der Europäischen Gemeinschaft betreffend die Übernahme der Verordnung zur Errichtung von FRONTEX und der RABIT-Verordnung (AS 2009 4583; BBl 2008 1455). Fassung gemäss Anhang Ziff. 3 des BB vom 15. Dez. 2017 (Übernahme der Verordnung [EU] 2016/1624 über die Europäische Grenz- und Küstenwache), in Kraft seit 15. Sept. 2018 (AS 2018 3161; BBl 2017 4155).
+[^45]: Eingefügt durch Anhang Ziff. 3 des BB vom 15. Dez. 2017 (Übernahme der Verordnung [EU] 2016/1624 über die Europäische Grenz- und Küstenwache), in Kraft seit 15. Sept. 2018 (AS 2018 3161; BBl 2017 4155).
+[^46]: Eingefügt durch Anhang Ziff. 3 des BB vom 15. Dez. 2017 (Übernahme der Verordnung [EU] 2016/1624 über die Europäische Grenz- und Küstenwache), in Kraft seit 15. Sept. 2018 (AS 2018 3161; BBl 2017 4155).
+[^47]: Eingefügt durch Anhang Ziff. 3 des BB vom 1. Okt. 2021 betreffend die Übernahme der Verordnung (EU) 2019/1896 über die Europäische Grenz- und Küstenwache, in Kraft seit 1. Sept. 2022 (AS 2022 462; BBl 2020 7105).
+[^48]: Eingefügt durch Ziff. I 5 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
 [^49]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^50]: SR 364
-[^51]: Eingefügt durch Anhang Ziff. 5 des Zwangsanwendungsgesetzes vom 20. März 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5463; BBl 2006 2489).
-[^52]: Aufgehoben durch Ziff. I des BG vom 18. März 2016, mit Wirkung seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^53]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^54]: SR 313.0
-[^55]: SR 311.0
-[^56]: SR 313.0
-[^57]: SR 514.54
+[^50]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^51]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^52]: SR 364
+[^53]: Eingefügt durch Anhang Ziff. 5 des Zwangsanwendungsgesetzes vom 20. März 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5463; BBl 2006 2489).
+[^54]: Aufgehoben durch Ziff. I des BG vom 18. März 2016, mit Wirkung seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^55]: Fassung gemäss Anhang 1 Ziff. II 48 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^56]: Fassung gemäss Anhang 1 Ziff. II 48 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^57]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
 [^58]: SR 313.0
-[^59]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^60]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^61]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^62]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^63]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^64]: SR 313.0
-[^65]: SR 351.1
-[^66]: SR 235.1
-[^67]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^68]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^59]: SR 311.0
+[^60]: SR 313.0
+[^61]: SR 514.54
+[^62]: SR 313.0
+[^63]: Fassung gemäss Anhang 1 Ziff. II 48 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^64]: SR 235.1
+[^65]: Fassung gemäss Anhang 1 Ziff. II 48 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^66]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^67]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^68]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
 [^69]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
 [^70]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^71]: Fassung gemäss Anhang Ziff. 3 des BB vom 15. Dez. 2017 (Übernahme der Verordnung [EU] 2016/1624 über die Europäische Grenz- und Küstenwache), in Kraft seit 15. Sept. 2018 (AS 2018 3161; BBl 2017 4155).
-[^72]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
-[^73]: SR 142.20
-[^74]: SR 142.31
+[^71]: SR 313.0
+[^72]: SR 351.1
+[^73]: Fassung gemäss Anhang 1 Ziff. II 48 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^74]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
 [^75]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
 [^76]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
 [^77]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^78]: Fassung gemäss Ziff. I 16 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^79]: SR 235.1
-[^80]: Fassung gemäss Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
-[^81]: Aufgehoben durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, mit Wirkung seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
-[^82]: Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
-[^83]: Fassung gemäss Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
-[^84]: Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
-[^85]: Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
-[^86]: Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
-[^87]: Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
-[^88]: Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
-[^89]: SR 313.0
-[^90]: Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
-[^91]: Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
-[^92]: Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
-[^93]: Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
-[^94]: SR 172.021
-[^95]: Fassung gemäss Art. 50 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^96]: SR 313.0
-[^97]: SR 313.0
-[^98]: Fassung gemäss Art. 44 des Biersteuergesetzes vom 6. Okt. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2895; BBl 2005 5649).
-[^99]: SR 311.0
-[^100]: SR 313.0
-[^101]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^102]: SR 313.0
-[^103]: [BS 6 465; AS 1956 587; 1959 1343 Art. 11 Ziff. III; 1973 644; 1974 1857 Anhang Ziff. 7; 1980 1793 Ziff. I 1; 1992 1670 Ziff. III; 1994 1634 Ziff. I 3; 1995 1816; 1996 3371 Anhang 2 Ziff. 2; 1997 2465 Anhang Ziff. 13; 2000 1300 Art. 92, 1891 Ziff. VI 6; 2002 248 Ziff. I 1 Art. 41; 2004 4763 Anhang Ziff. II 1; 2006 2197 Anhang Ziff. 50]
-[^104]: [BS 6 465; AS 1973 644; 1995 1816; 1996 3371 Anhang 2 Ziff. 2]
-[^105]: Aufgehoben durch Ziff. I des BG vom 18. März 2016, mit Wirkung seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^106]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^107]: BRB vom 4. April 2007
-[^108]: Die Änderungen können unter AS 2007 1411 konsultiert werden.
+[^78]: Fassung gemäss Anhang Ziff. 3 des BB vom 15. Dez. 2017 (Übernahme der Verordnung [EU] 2016/1624 über die Europäische Grenz- und Küstenwache), in Kraft seit 15. Sept. 2018 (AS 2018 3161; BBl 2017 4155).
+[^79]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
+[^80]: SR 142.20
+[^81]: SR 142.31
+[^82]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^83]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^84]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^85]: Fassung gemäss Anhang 1 Ziff. II 48 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^86]: Fassung gemäss Ziff. I 16 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^87]: Aufgehoben durch Anhang 1 Ziff. II 48 des Datenschutzgesetzes vom 25. Sept. 2020, mit Wirkung seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^88]: SR 235.1
+[^89]: Fassung des dritten Satzes gemäss Anhang 1 Ziff. II 48 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^90]: Fassung gemäss Anhang 1 Ziff. II 48 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^91]: Fassung gemäss Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+[^92]: Aufgehoben durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, mit Wirkung seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+[^93]: Fassung gemäss Anhang 1 Ziff. II 48 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^94]: Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+[^95]: Fassung gemäss Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+[^96]: Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+[^97]: Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+[^98]: Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+[^99]: Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+[^100]: Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+[^101]: SR 313.0
+[^102]: Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+[^103]: Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+[^104]: Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+[^105]: Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+[^106]: SR 172.021
+[^107]: Fassung gemäss Art. 50 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^108]: SR 313.0
+[^109]: SR 313.0
+[^110]: Fassung gemäss Art. 44 des Biersteuergesetzes vom 6. Okt. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2895; BBl 2005 5649).
+[^111]: SR 311.0
+[^112]: SR 313.0
+[^113]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^114]: SR 313.0
+[^115]: [BS 6 465; AS 1956 587; 1959 1343 Art. 11 Ziff. III; 1973 644; 1974 1857 Anhang Ziff. 7; 1980 1793 Ziff. I 1; 1992 1670 Ziff. III; 1994 1634 Ziff. I 3; 1995 1816; 1996 3371 Anhang 2 Ziff. 2; 1997 2465 Anhang Ziff. 13; 2000 1300 Art. 92, 1891 Ziff. VI 6; 2002 248 Ziff. I 1 Art. 41; 2004 4763 Anhang Ziff. II 1; 2006 2197 Anhang Ziff. 50]
+[^116]: [BS 6 465; AS 1973 644; 1995 1816; 1996 3371 Anhang 2 Ziff. 2]
+[^117]: Aufgehoben durch Ziff. I des BG vom 18. März 2016, mit Wirkung seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^118]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^119]: BRB vom 4. April 2007
+[^120]: Die Änderungen können unter AS 2007 1411 konsultiert werden.
