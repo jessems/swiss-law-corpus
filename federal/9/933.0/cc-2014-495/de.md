@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/495"
 title: "Bundesgesetz vom 21. März 2014 über Bauprodukte (Bauproduktegesetz, BauPG)"
 short: "BauPG"
 lang: "de"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/495/20141001/de/xml/fedlex-data-admin-ch-eli-cc-2014-495-20141001-de-xml-5.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/495/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2014-495-20230901-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Bundesgesetz<br>über Bauprodukte
 
 (Bauproduktegesetz, BauPG)
 
-vom 21. März 2014 (Stand am 1. Oktober 2014)
+vom 21. März 2014 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 95, 97 und 101 der Bundesverfassung[^1],<br>nach Einsicht in die Botschaft des Bundesrates vom 4. September 2013[^2],
+gestützt auf die Artikel 95, 97 und 101 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 4. September 2013[^2],
 
 beschliesst:
 
@@ -85,7 +85,7 @@ In diesem Gesetz bedeuten:
 - 26. «werkseigene Produktionskontrolle»: die dokumentierte ständige interne Kontrolle der Produktion in einem Werk im Einklang mit den einschlägigen harmonisierten technischen Spezifikationen;
 - 27. «Kleinstunternehmen»: ein Unternehmen beliebiger Rechtsform, das eine wirtschaftliche Tätigkeit ausübt, weniger als zehn Personen beschäftigt und dessen Jahresumsatz oder dessen Jahresbilanz 3 Millionen Franken nicht übersteigt.
 
-# 2. Abschnitt: Voraussetzungen für das Inverkehrbringen und die Bereitstellung von Bauprodukten auf dem Markt
+# 2. Abschnitt: Voraussetzungen für das Inverkehrbringen und die Bereitstellung <br>von Bauprodukten auf dem Markt
 
 ###### Art. 3 Wesentliche Merkmale von Bauprodukten und Grundanforderungen an Bauwerke
 
@@ -228,7 +228,7 @@ Die Wirtschaftsakteurinnen müssen während einer vom Bundesrat festzulegenden F
 
 <sup>2</sup> Bestehen keine harmonisierten technischen Spezifikationen oder sind keine solchen in Erarbeitung, so kann das BBL nach Anhörung der mitbetroffenen Bundesämter und der Eidgenössischen Kommission für Bauprodukte andere technische Normen bezeichnen, die Bewertungsverfahren zum Nachweis der Sicherheit nach Artikel 4 Absatz 3 enthalten.
 
-###### Art. 13 Technische Bewertung auf der Grundlage eines Europäischen Bewertungsdokuments
+###### Art. 13 Technische Bewertung auf der Grundlage eines Europäischen<br>Bewertungsdokuments
 
 <sup>1</sup> Wird ein Bauprodukt nicht oder nicht vollständig von einer harmonisierten technischen Norm erfasst, so kann eine Herstellerin bei einer Technischen Bewertungsstelle (TBS) nach Artikel 17 eine ETB beantragen.
 
@@ -301,7 +301,7 @@ Es gewährleistet durch seine Organisation und Arbeitsweise, dass:
 
 <sup>7</sup> Der Bundesrat bestimmt die Anforderungen an TBS und regelt das Verfahren der Benennung solcher Stellen.
 
-###### Art. 18 Entschädigung für die Koordinierung Technischer Bewertungsstellen
+###### Art. 18 Entschädigung für die Koordinierung Technischer <br>Bewertungsstellen
 
 <sup>1</sup> Auf Antrag entschädigt der Bund die TBS für Kosten, die durch ihre Mitgliedschaft und Tätigkeit in der OTB entstehen, soweit diese Kosten nicht im Rahmen der Leistungserbringung an Dritte zu verrechnen sind.
 
@@ -512,7 +512,7 @@ Das BBL führt zum Zweck der Marktüberwachung eine zentrale Vollzugsdatenbank. 
 - d. die administrativen und strafrechtlichen Verfolgungen und Sanktionen nach den Artikeln 20–23 sowie nach den Artikeln 26 und 27;
 - e. den internationalen Informationsaustausch und die Gewährung von Amtshilfe.
 
-<sup>2</sup> Die Marktüberwachungsorgane sind berechtigt, Personendaten einschliesslich Daten über administrative und strafrechtliche Verfolgungen und Sanktionen zu bearbeiten. Sie geben die entsprechenden Daten in die zentrale Vollzugsdatenbank zur Marktüberwachung ein. Dabei gelten die Bestimmungen über die Beschaffung von Personendaten nach Artikel 18 des Bundesgesetzes vom 19. Juni 1992[^11] über den Datenschutz.
+<sup>2</sup> Die Marktüberwachungsorgane sind berechtigt, Personendaten, einschliesslich Daten über administrative und strafrechtliche Verfolgungen und Sanktionen, zu bearbeiten. Sie geben die entsprechenden Daten in die zentrale Vollzugsdatenbank zur Marktüberwachung ein.[^11]
 
 <sup>3</sup> Das BBL koordiniert die Datenbearbeitung durch die Marktüberwachungsorgane und kontrolliert, ob die Daten vorschriftsgemäss bearbeitet werden. Es kann fehlerhafte Eingaben selbstständig berichtigen oder das betreffende Marktüberwachungsorgan zur Berichtigung auffordern.
 
@@ -587,7 +587,7 @@ Inkrafttreten: 1. Oktober 2014[^14]
 [^8]: SR 0.946.526.81
 [^9]: SR 946.51
 [^10]: SR 313.0
-[^11]: SR 235.1
+[^11]: Fassung gemäss Anhang 1 Ziff. II 89 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^12]: SR 946.51
-[^13]: [AS 2000 3104; 2008 3437 Ziff. II 52; 2010 2573 Art. 20 Abs. 2 Ziff. 3 2617 Anhang Ziff. 4]
+[^13]: [AS 2000 3104; 2008 3437 Ziff. II 52; 2010 2573 Art. 20 Abs. 2 Ziff. 3, 2617 Anhang Ziff. 4]
 [^14]: BRB vom 27. Aug. 2014
