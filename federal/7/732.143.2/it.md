@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/378"
 title: "Ordinanza del 9 giugno 2006 concernente i corpi di guardia degli impianti nucleari (OCGIN)"
 short: "OCGIN"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/378/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2006-378-20230101-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/378/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2006-378-20230901-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente i corpi di guardia degli impianti nucleari
 
 (OCGIN)
 
-del 9 giugno 2006 (Stato 1° gennaio 2023)
+del 9 giugno 2006 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -242,7 +242,7 @@ Le guardie devono possedere le seguenti qualifiche:
 
 ###### Art. 18
 
-<sup>1</sup> L’IFSN può trattare dati personali dei membri dei corpi di guardia, tra cui segnatamente anche dati degni di particolare protezione o profili della personalità ai sensi dell’articolo 3 lettere c e d della legge federale del 19 giugno 1992[^14] sulla protezione dei dati, nella misura in cui tali dati risultino necessari, nell’adempimento dei compiti assegnati dalla presente ordinanza, per verificare se i membri dei corpi di guardia adempiono i requisiti richiesti.[^15]
+<sup>1</sup> L’IFSN può trattare dati personali dei congiunti dei membri dei corpi di guardia, in particolare anche dati degni di particolare protezione ai sensi dell’articolo 5 lettere c della legge federale del 25 settembre 2020[^14] sulla protezione dei dati, nella misura in cui tali dati risultino necessari all’adempimento dei compiti assegnati dalla presente ordinanza, per verificare se i congiunti dei membri dei corpi di guardia adempiono i requisiti richiesti.[^15]
 
 <sup>2</sup>
 
@@ -314,9 +314,9 @@ Il corpo di guardia può essere dotato dei seguenti mezzi da servizio d’ordine
 
 [^1]: RS 732.1
 [^2]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^3]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 20085747).
-[^4]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 20085747).
-[^5]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 20085747).
+[^3]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^4]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^5]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 [^6]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 [^7]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 [^8]: RS 412.10
@@ -326,4 +326,4 @@ Il corpo di guardia può essere dotato dei seguenti mezzi da servizio d’ordine
 [^12]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 806).
 [^13]: RS 732.143.1
 [^14]: RS 235.1
-[^15]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^15]: Nuovo testo giusta l’all. 2 n. II 76 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
