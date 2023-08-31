@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/496"
 title: "Verordnung vom 16. August 2017 über die Informations- und Speichersysteme des Nachrichtendienstes des Bundes (VIS-NDB)"
 short: "VIS-NDB"
 lang: "de"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/496/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2017-496-20210401-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/496/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2017-496-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Informations- und Speichersysteme <br>des Nachrichtendie
 
 (VIS-NDB)
 
-vom 16. August 2017 (Stand am 1. April 2021)
+vom 16. August 2017 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -190,10 +190,10 @@ Der NDB regelt die Verantwortung und die Zuständigkeiten für seine Information
 
 Für die Gewährleistung der Datensicherheit gelten:
 
-- a. Artikel 20 der Verordnung vom 14. Juni 1993[^3] zum Bundesgesetz über den Datenschutz;
-- b.[^4] die Cyberrisikenverordnung vom 27. Mai 2020[^5];
-- c. die Informationsschutzverordnung vom 4. Juli 2007[^6];
-- d.[^7] …
+- a.[^3] die Artikel 1–4 und 6 der Datenschutzverordnung vom 31. August 2022[^4];
+- b.[^5] die Cyberrisikenverordnung vom 27. Mai 2020[^6];
+- c. die Informationsschutzverordnung vom 4. Juli 2007[^7];
+- d.[^8] …
 
 <sup>2</sup> Der NDB regelt in den Bearbeitungsreglementen die organisatorischen und technischen Massnahmen gegen unbefugtes Bearbeiten der Daten.
 
@@ -209,7 +209,7 @@ Für die Gewährleistung der Datensicherheit gelten:
 
 ###### Art. 15 Datenübermittlung ausserhalb von SiLAN
 
-Für die Übermittlung von Daten des NDB ausserhalb von SiLAN gelten die Bestimmungen der Informationsschutzverordnung vom 4. Juli 2007[^8].
+Für die Übermittlung von Daten des NDB ausserhalb von SiLAN gelten die Bestimmungen der Informationsschutzverordnung vom 4. Juli 2007[^9].
 
 # 4. Abschnitt: Besondere Bestimmungen über IASA NDB
 
@@ -226,7 +226,7 @@ IASA NDB besteht aus:
 
 <sup>2</sup> Die Objekte und Quellendokumente sowie deren Relationen untereinander können bildlich dargestellt und die Darstellungen gespeichert werden.
 
-<sup>3</sup> IASA NDB kann besonders schützenswerte Personendaten und Persönlichkeitsprofile enthalten.
+<sup>3</sup> IASA NDB kann Personendaten, einschliesslich Personendaten, welche die Beurteilung des Gefährlichkeitsgrades einer Person erlauben, enthalten, unabhängig davon, ob es sich um besonders schützenswerte Personendaten handelt oder nicht.[^10]
 
 <sup>4</sup> Der Katalog der Personendaten ist in Anhang 1 aufgeführt.
 
@@ -241,7 +241,7 @@ Sie kennzeichnen Quellendokumente, die:
 - a. als Des- oder Falschinformationen beurteilt werden und die für die Beurteilung der Lage oder einer Quelle notwendig sind; oder
 - b. gestützt auf Artikel 5 Absatz 6 NDG erhoben wurden.
 
-<sup>3</sup> Sie kennzeichnen Objekte zu natürlichen oder juristischen Personen, die gestützt auf die Beobachtungsliste nach Artikel 72 NDG oder gestützt auf ein Prüfverfahren nach Artikel 37 NDV[^9] erfasst wurden.
+<sup>3</sup> Sie kennzeichnen Objekte zu natürlichen oder juristischen Personen, die gestützt auf die Beobachtungsliste nach Artikel 72 NDG oder gestützt auf ein Prüfverfahren nach Artikel 37 NDV[^11] erfasst wurden.
 
 ###### Art. 19 Zugriffsrechte
 
@@ -305,7 +305,7 @@ IASA-GEX NDB enthält Daten:
 
 <sup>2</sup> Die Objekte und Quellendokumente sowie deren Relationen untereinander können bildlich dargestellt und die Darstellungen gespeichert werden.
 
-<sup>3</sup> IASA-GEX NDB kann besonders schützenswerte Personendaten und Persönlichkeitsprofile enthalten.
+<sup>3</sup> IASA-GEX NDB kann Personendaten, einschliesslich Personendaten, welche die Beurteilung des Gefährlichkeitsgrades einer Person erlauben, enthalten, unabhängig davon, ob es sich um besonders schützenswerte Personendaten handelt oder nicht.[^12]
 
 <sup>4</sup> Der Katalog der Personendaten ist in Anhang 1 aufgeführt.
 
@@ -325,7 +325,7 @@ Die zuständigen Mitarbeiterinnen und Mitarbeiter kennzeichnen Quellendokumente,
 
 Sie kennzeichnen Objekte zu natürlichen und juristischen Personen, die:
 
-- a. gestützt auf die Beobachtungsliste nach Artikel 72 NDG oder gestützt auf ein Prüfverfahren nach Artikel 37 NDV[^10] erfasst wurden;
+- a. gestützt auf die Beobachtungsliste nach Artikel 72 NDG oder gestützt auf ein Prüfverfahren nach Artikel 37 NDV[^13] erfasst wurden;
 - b. keiner vom Bundesrat nach Artikel 70 Absatz 1 Buchstabe c NDG bezeichneten Gruppierung angehören; oder
 - c. einen erkennbaren Bezug zu einem Objekt haben, aber keine eigene Relevanz in Bezug auf das Aufgabengebiet des gewalttätigen Extremismus aufweisen (Drittpersonen).
 
@@ -393,9 +393,7 @@ Der INDEX NDB besteht aus:
 
 <sup>2</sup> Ist es aus Gründen des Quellenschutzes nach Artikel 35 NDG erforderlich, so werden die in IASA NDB oder IASA-GEX NDB bearbeiteten Daten von natürlichen und juristischen Personen ausnahmsweise nicht im IASA INDEX angezeigt.
 
-<sup>3</sup> Der INDEX NDB kann besonders schützenswerte Personendaten und Persönlichkeitsprofile enthalten.
-
-<sup>4</sup> In IASA-GEX NDB bearbeitete Daten zu Drittpersonen werden im IASA INDEX nicht angezeigt.
+<sup>3</sup> Der INDEX NDB kann Personendaten, einschliesslich Personendaten, welche die Beurteilung des Gefährlichkeitsgrades einer Person erlauben, enthalten, unabhängig davon, ob es sich um besonders schützenswerte Personendaten handelt oder nicht.[^14]
 
 <sup>5</sup> Der Katalog der Personendaten ist in Anhang 1 aufgeführt.
 
@@ -446,7 +444,7 @@ GEVER NDB besteht aus:
 
 <sup>1</sup> Der Inhalt von GEVER NDB richtet sich nach Artikel 52 Absatz 2 NDG.
 
-<sup>2</sup> In Abweichung von Artikel 11 der GEVER-Verordnung vom 3. April 2019[^11] werden in GEVER NDB Daten der Klassifizierungsstufen «vertraulich» und «geheim» unverschlüsselt abgelegt.[^12]
+<sup>2</sup> In Abweichung von Artikel 11 der GEVER-Verordnung vom 3. April 2019[^15] werden in GEVER NDB Daten der Klassifizierungsstufen «vertraulich» und «geheim» unverschlüsselt abgelegt.[^16]
 
 <sup>3</sup> Der Katalog der Personendaten ist in Anhang 1 aufgeführt.
 
@@ -498,7 +496,7 @@ ELD besteht aus nach Ereignissen und Themen geordneten Bereichen zur Ablage, Bea
 
 <sup>1</sup> Die Zugriffsrechte richten sich nach Artikel 53 Absätze 3 und 4 NDG.
 
-<sup>2</sup> Die Behörden und Amtsstellen nach Anhang 3 NDV[^13] haben zu den dort aufgeführten Zwecken und unter den dort festgelegten Bedingungen Zugriff auf ELD.
+<sup>2</sup> Die Behörden und Amtsstellen nach Anhang 3 NDV[^17] haben zu den dort aufgeführten Zwecken und unter den dort festgelegten Bedingungen Zugriff auf ELD.
 
 <sup>3</sup>
 
@@ -676,7 +674,7 @@ Die Aufbewahrungsdauer für die Daten im Restdatenspeicher beträgt höchstens f
 
 <sup>1</sup> Die Speichersysteme enthalten Daten über natürliche und juristische Personen, Gegenstände und Ereignisse.
 
-<sup>2</sup> Sie können besonders schützenswerte Personendaten und Persönlichkeitsprofile enthalten.
+<sup>2</sup> Sie können Personendaten, einschliesslich Personendaten, welche die Beurteilung des Gefährlichkeitsgrades einer Person erlauben, enthalten, unabhängig davon, ob es sich um besonders schützenswerte Personendaten handelt oder nicht.[^18]
 
 <sup>3</sup> Der Katalog der Personendaten ist in Anhang 1 aufgeführt.
 
@@ -684,7 +682,7 @@ Die Aufbewahrungsdauer für die Daten im Restdatenspeicher beträgt höchstens f
 
 <sup>1</sup> Die Zugriffsrechte richten sich nach Artikel 58 Absatz 5 NDG.
 
-<sup>2</sup> Für jede Operation nach Artikel 12 NDV[^14] sind gesonderte Zugriffsrechte einzurichten. Diese gelten für alle Daten aus Beschaffungsmassnahmen, die im Zusammenhang mit der Operation durchgeführt werden.
+<sup>2</sup> Für jede Operation nach Artikel 12 NDV[^19] sind gesonderte Zugriffsrechte einzurichten. Diese gelten für alle Daten aus Beschaffungsmassnahmen, die im Zusammenhang mit der Operation durchgeführt werden.
 
 <sup>3</sup> Die individuellen Zugriffsrechte sind in Anhang 13 geregelt und werden für jede Beschaffungsmassnahme vom NDB bewilligt.
 
@@ -714,18 +712,18 @@ Daten aus genehmigungspflichtigen Beschaffungsmassnahmen, die nicht für ein rec
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 8. Oktober 2014[^15] über die Informationssysteme des Nachrichtendienstes des Bundes;
-- 2. Verordnung des VBS vom 27. Juli 2015[^16] über die Datenfelder und die Zugriffsrechte in den Informationssystemen ISAS und ISIS.
+- 1. Verordnung vom 8. Oktober 2014[^20] über die Informationssysteme des Nachrichtendienstes des Bundes;
+- 2. Verordnung des VBS vom 27. Juli 2015[^21] über die Datenfelder und die Zugriffsrechte in den Informationssystemen ISAS und ISIS.
 
 ###### Art. 72 Übergangsbestimmung betreffend die Qualitätssicherung
 
-<sup>1</sup> Die in den Artikeln 20, 27 und 33 vorgesehenen Fristen zur periodischen Überprüfung von Personendatensätzen beginnen mit dem Zeitpunkt ihrer ursprünglichen Erfassung oder ihrer letzten periodischen Überprüfung in den Informationssystemen äussere Sicherheit (ISAS) und innere Sicherheit (ISIS) nach Artikel 1 Buchstaben a und b der Verordnung vom 8. Oktober 2014[^17] über die Informationssysteme des Nachrichtendienstes des Bundes.
+<sup>1</sup> Die in den Artikeln 20, 27 und 33 vorgesehenen Fristen zur periodischen Überprüfung von Personendatensätzen beginnen mit dem Zeitpunkt ihrer ursprünglichen Erfassung oder ihrer letzten periodischen Überprüfung in den Informationssystemen äussere Sicherheit (ISAS) und innere Sicherheit (ISIS) nach Artikel 1 Buchstaben a und b der Verordnung vom 8. Oktober 2014[^22] über die Informationssysteme des Nachrichtendienstes des Bundes.
 
 <sup>2</sup> Die in den Artikeln 38, 44 und 59 vorgesehenen jährlichen Überprüfungen sowie die periodische Überprüfung nach Artikel 54 werden erstmals 2018 durchgeführt.
 
 ###### Art. 73 Übergangsbestimmung betreffend die Aufbewahrungsdauern
 
-Die Aufbewahrungsdauern der Daten in den Informationssystemen nach Artikel 1 beginnen mit dem Zeitpunkt ihrer ursprünglichen Erfassung in den Informationssystemen nach Artikel 1 der Verordnung vom 8. Oktober 2014[^18] über die Informationssysteme des Nachrichtendienstes des Bundes.
+Die Aufbewahrungsdauern der Daten in den Informationssystemen nach Artikel 1 beginnen mit dem Zeitpunkt ihrer ursprünglichen Erfassung in den Informationssystemen nach Artikel 1 der Verordnung vom 8. Oktober 2014[^23] über die Informationssysteme des Nachrichtendienstes des Bundes.
 
 ###### Art. 74 Übergangsbestimmung für den KND INDEX
 
@@ -893,7 +891,7 @@ Anhang 6
 |---|---|---|---|
 | Applikationsmanager/in NDB (fachlich) | A | A | A |
 | Archivar/in NDB | X | X | X |
-| Behörden nach Anhang 3 NDV[^19] | E | E | – |
+| Behörden nach Anhang 3 NDV[^24] | E | E | – |
 | Erfasser/in fedpol | XX | XX | – |
 | Erfasser/in Bundeslagezentrum | X | X | X |
 | Mitarbeiter/in Qualitätssicherung NDB | S | S | S |
@@ -1085,20 +1083,25 @@ X = Lesen, Mutieren, Ablegen, Löschen
 
 [^1]: SR 121
 [^2]: SR 121.1
-[^3]: SR 235.11
-[^4]: Fassung gemäss Anhang Ziff. 2 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^5]: SR 120.73
-[^6]: SR 510.411
-[^7]: Aufgehoben durch Anhang Ziff. 2 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
-[^8]: SR 510.411
-[^9]: SR 121.1
-[^10]: SR 121.1
-[^11]: SR 172.010.441
-[^12]: Fassung gemäss Art. 20 Ziff. 1 der GEVER-Verordnung vom 3. April 2019, in Kraft seit 1. April 2020 (AS 2019 1311).
+[^3]: Fassung gemäss Anhang 2 Ziff. II 3 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^4]: SR 235.11
+[^5]: Fassung gemäss Anhang Ziff. 2 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^6]: SR 120.73
+[^7]: SR 510.411
+[^8]: Aufgehoben durch Anhang Ziff. 2 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
+[^9]: SR 510.411
+[^10]: Fassung gemäss Anhang 2 Ziff. II 3 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^11]: SR 121.1
+[^12]: Fassung gemäss Anhang 2 Ziff. II 3 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^13]: SR 121.1
-[^14]: SR 121.1
-[^15]: [AS 2014 3231]
-[^16]: [AS 2015 2685]
-[^17]: [AS 2014 3231]
-[^18]: [AS 2014 3231]
+[^14]: Fassung gemäss Anhang 2 Ziff. II 3 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^15]: SR 172.010.441
+[^16]: Fassung gemäss Art. 20 Ziff. 1 der GEVER-Verordnung vom 3. April 2019, in Kraft seit 1. April 2020 (AS 2019 1311).
+[^17]: SR 121.1
+[^18]: Fassung gemäss Anhang 2 Ziff. II 3 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^19]: SR 121.1
+[^20]: [AS 2014 3231]
+[^21]: [AS 2015 2685]
+[^22]: [AS 2014 3231]
+[^23]: [AS 2014 3231]
+[^24]: SR 121.1
