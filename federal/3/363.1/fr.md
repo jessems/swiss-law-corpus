@@ -4,8 +4,8 @@ sr: "363.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/812"
 title: "Ordonnance du 3 décembre 2004 sur l'utilisation de profils d'ADN dans les procédures pénales et sur l'identification de personnes inconnues ou disparues (Ordonnance sur les profils d'ADN)"
 lang: "fr"
-version: "2023-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/812/20230801/fr/xml/fedlex-data-admin-ch-eli-cc-2004-812-20230801-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/812/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2004-812-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur l’utilisation de profils d’ADN dans les <br>procédures p�
 
 (Ordonnance sur les profils d’ADN)
 
-du 3 décembre 2004 (État le 1<sup>er</sup> août 2023)
+du 3 décembre 2004 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -145,7 +145,7 @@ L’autorité qui ordonne la mesure informe fedpol dans les six mois à compter 
 
 ###### Art. 8[^26] Principe
 
-<sup>1</sup> Fedpol est le maître du système d’information au sens de la loi fédérale du 19 juin 1992 sur la protection des données[^27] et est responsable de son exploitation globale.
+<sup>1</sup> Fedpol est l’organe fédéral responsable du système d’information.[^27]
 
 <sup>2</sup> Il édicte un règlement sur le traitement des données.
 
@@ -220,9 +220,9 @@ Dans les cas extraordinaires survenant en dehors des heures de service réguliè
 
 <sup>3</sup> Le laboratoire établit le profil et le transmet avec le numéro de contrôle de processus au Service de coordination exclusivement.[^34]
 
-<sup>4</sup> Le Service de coordination saisit le profil dans le système d’information, vérifie si une concordance s’établit avec les profils contenus dans le système d’information (comparaison des profils) et transmet le résultat à fedpol.[^35]
+<sup>4</sup> Le Service de coordination saisit le profil dans le système d’information, vérifie si une concordance s’établit avec les profils contenus dans le système d’information (comparaison des profils) et transmet le résultat aux Services AFIS ADN.[^35]
 
-<sup>5</sup> Fedpol relie, à l’aide du numéro de contrôle de processus, les concordances de profils d’ADN ou de traces biologiques communiquées par le Service de coordination avec les données relatives à des personnes ou à des traces biologiques et les données relatives aux lieux de l’infraction déjà contenues dans IPAS. Il met le résultat de la comparaison à la disposition de l’autorité requérante et des autres autorités concernées.
+<sup>5</sup> Fedpol relie, à l’aide du numéro de contrôle de processus, les concordances de profils d’ADN ou de traces biologiques communiquées par le Service de coordination avec les données relatives à des personnes ou à des traces biologiques et les données relatives aux lieux de l’infraction déjà contenues dans IPAS. Ils mettent le résultat de la comparaison à la disposition de l’autorité requérante et des autres autorités concernées.
 
 <sup>6</sup> Le dossier concernant le cas doit contenir les informations suivantes durant toute la procédure: numéro de contrôle de processus du profil, nom, prénom et date de naissance de la personne concernée.
 
@@ -290,11 +290,11 @@ Si fedpol, dans le cadre de la coopération internationale, reçoit le profil d�
 
 ###### Art. 17 Protection des données et confidentialité des informations[^44]
 
-<sup>1</sup> Le traitement de données relevant de la présente ordonnance est régi par la loi fédérale du 19 juin 1992 sur la protection des données[^45].
+<sup>1</sup> Le traitement de données relevant de la présente ordonnance est régi par la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^45].[^46]
 
 <sup>2</sup> Toutes les personnes qui traitent des données dans le système d’information doivent s’assurer qu’elles sont correctes.
 
-<sup>3</sup> Les collaborateurs des laboratoires sont tenus de garder le secret en vertu de l’art. 35 de la loi fédérale du 19 juin 1992 sur la protection des données. S’ils occupent une fonction officielle, ils sont en outre soumis au secret de fonction au sens de l’art. 320 du code pénal[^46].[^47]
+<sup>3</sup> En cas de violation du devoir de discrétion par les collaborateurs des laboratoires, l’art. 62 LPD s’applique.[^47] S’ils occupent une fonction officielle, ils sont en outre soumis au secret de fonction au sens de l’art. 320 du code pénal[^48].[^49]
 
 ###### Art. 18 Planification et statistique
 
@@ -304,7 +304,7 @@ Si fedpol, dans le cadre de la coopération internationale, reçoit le profil d�
 
 <sup>3</sup> Fedpol tient à la disposition de l’Office fédéral de la statistique, après les avoir rendues anonymes, les données du système d’information dont cet office a besoin pour accomplir ses tâches.
 
-###### Art. 18a[^48] Mise à disposition de données du système d’information à des fins de recherche
+###### Art. 18a[^50] Mise à disposition de données du système d’information à des fins de recherche
 
 <sup>1</sup> Sur demande de l’institution chargée de mener le projet de recherche, fedpol peut mettre à disposition, à des fins de recherche et sous forme anonyme, des données issues de l’index des personnes et de l’index des traces du système d’information.
 
@@ -321,8 +321,8 @@ Il convient par écrit avec l’institution compétente:
 
 La sécurité des données est régie par:
 
-- a. les art. 20 à 23 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^49];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^50].[^51]
+- a.[^51] les art. 1 à 4 et 6 de l’ordonnance du 31 août 2022 sur la protection des données[^52];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^53].[^54]
 
 <sup>2</sup> Les cantons garantissent la sécurité des données dans leur domaine conformément aux règles visées à l’al. 1. Les dispositions cantonales plus strictes relatives à la sécurité des données sont réservées.
 
@@ -336,17 +336,17 @@ Le DFJP et les cantons exécutent la présente ordonnance dans leurs domaines d�
 
 ###### Art. 21 Modification du droit en vigueur
 
-…[^52]
+…[^55]
 
 ###### Art. 22 Dispositions transitoires
 
-<sup>1</sup> Les cantons indiquent à fedpol le 31 décembre 2009 au plus tard, la date d’effacement de chaque profil d’ADN figurant dans le système d’information qui a été établi conformément à l’ordonnance ADNS du 31 mai 2000[^53].
+<sup>1</sup> Les cantons indiquent à fedpol le 31 décembre 2009 au plus tard, la date d’effacement de chaque profil d’ADN figurant dans le système d’information qui a été établi conformément à l’ordonnance ADNS du 31 mai 2000[^56].
 
 <sup>2</sup> Dans les cas motivés, le DFJP peut accorder une prolongation de délai.
 
-###### Art. 22a[^54] Évaluation de la modification du 17 décembre 2021 de la loi sur les profils d’ADN[^55]
+###### Art. 22a[^57] Évaluation de la modification du 17 décembre 2021 de la loi sur les profils d’ADN[^58]
 
-<sup>1</sup> Les ministères publics des cantons, le Ministère public de la Confédération et l’Office de l’auditeur en chef pour la justice militaire communiquent à fedpol, en vue de l’évaluation au sens de l’art. 20*a* de la loi sur les profils d’ADN, les décisions prononcées en vertu de l’art. 255, al. 3, 256, 258*a* ou 258*b* CPP[^56] ou 73*s*, al. 2, 73*t*, 73*w* ou 73*x* de la procédure pénale militaire du 23 mars 1979[^57]. Les communications se font sous forme anonyme et doivent être munie du numéro du cas.
+<sup>1</sup> Les ministères publics des cantons, le Ministère public de la Confédération et l’Office de l’auditeur en chef pour la justice militaire communiquent à fedpol, en vue de l’évaluation au sens de l’art. 20*a* de la loi sur les profils d’ADN, les décisions prononcées en vertu de l’art. 255, al. 3, 256, 258*a* ou 258*b* CPP[^59] ou 73*s*, al. 2, 73*t*, 73*w* ou 73*x* de la procédure pénale militaire du 23 mars 1979[^60]. Les communications se font sous forme anonyme et doivent être munie du numéro du cas.
 
 <sup>2</sup> Fedpol peut recueillir des informations supplémentaires auprès des services de police scientifique des cantons, du Service de coordination et des laboratoires qui traitent des mandats d’analyse pour le compte des autorités visées à l’al. 1.
 
@@ -382,7 +382,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2005.
 [^24]: Introduit par le ch. I de l’O du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 325).
 [^25]: Nouvelle teneur selon le ch. I de l’O du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 325).
 [^26]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3467).
-[^27]: RS 235.1
+[^27]: Nouvelle teneur selon l’annexe 2 ch. II 47 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^28]: Introduit par le ch. I de l’O du 22 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3467).
 [^29]: Introduit par le ch. I de l’O du 22 oct. 2014 (RO 2014 3467). Nouvelle teneur selon le ch. I de l’O du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 325).
 [^30]: Introduit par le ch. I de l’O du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 325).
@@ -401,15 +401,18 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2005.
 [^43]: Nouvelle teneur selon le ch. I de l’O du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 325).
 [^44]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2005, en vigueur depuis le 1er août 2005 (RO 2005 3337).
 [^45]: RS 235.1
-[^46]: RS 311.0
-[^47]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2005, en vigueur depuis le 1er août 2005 (RO 2005 3337).
-[^48]: Introduit par le ch. I de l’O du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 325).
-[^49]: RS 235.11
-[^50]: RS 120.73
-[^51]: Nouvelle teneur selon l’annexe ch. 23 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^52]: La mod. peut être consultée au RO 2004 5279.
-[^53]: [RO 2000 1715; 2002 111 art. 19 ch. 1]
-[^54]: Introduit par le ch. I de l’O du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 325).
-[^55]: RO 2023 309
-[^56]: RS 312.0
-[^57]: RS 322.1
+[^46]: Nouvelle teneur selon l’annexe 2 ch. II 47 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^47]: Nouvelle teneur selon l’annexe 2 ch. II 47 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^48]: RS 311.0
+[^49]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2005, en vigueur depuis le 1er août 2005 (RO 2005 3337).
+[^50]: Introduit par le ch. I de l’O du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 325).
+[^51]: Nouvelle teneur selon l’annexe 2 ch. II 47 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^52]: RS 235.11
+[^53]: RS 120.73
+[^54]: Nouvelle teneur selon l’annexe ch. 23 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^55]: La mod. peut être consultée au RO 2004 5279.
+[^56]: [RO 2000 1715, 2002 111 art. 19 ch. 1]
+[^57]: Introduit par le ch. I de l’O du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 325).
+[^58]: RO 2023 309
+[^59]: RS 312.0
+[^60]: RS 322.1

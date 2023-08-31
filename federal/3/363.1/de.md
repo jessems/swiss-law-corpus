@@ -4,8 +4,8 @@ sr: "363.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/812"
 title: "Verordnung vom 3. Dezember 2004 über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Verordnung)"
 lang: "de"
-version: "2023-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/812/20230801/de/xml/fedlex-data-admin-ch-eli-cc-2004-812-20230801-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/812/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2004-812-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Verwendung von DNA-Profilen im <br>Strafverfahren und z
 
 (DNA-Profil-Verordnung)
 
-vom 3. Dezember 2004 (Stand am 1. August 2023)
+vom 3. Dezember 2004 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -145,7 +145,7 @@ Die anordnende Behörde informiert fedpol innerhalb von sechs Monaten ab dem Zei
 
 ###### Art. 8[^26] Grundsatz
 
-<sup>1</sup> Fedpol ist Inhaber des Informationssystems im Sinne des Bundesgesetzes vom 19. Juni 1992[^27] über den Datenschutz und für dessen Gesamtbetrieb verantwortlich.
+<sup>1</sup> Fedpol ist das für das Informationssystem verantwortliche Bundesorgan.[^27]
 
 <sup>2</sup> Es erlässt ein Bearbeitungsreglement.
 
@@ -290,11 +290,11 @@ Erhält fedpol das DNA-Profil einer Person bei der internationalen Zusammenarbei
 
 ###### Art. 17 Datenschutz und Geheimhaltung der Informationen[^44]
 
-<sup>1</sup> Die Datenbearbeitung im Rahmen dieser Verordnung richtet sich nach dem Bundesgesetz vom 19. Juni 1992[^45] über den Datenschutz.
+<sup>1</sup> Die Datenbearbeitung im Rahmen dieser Verordnung richtet sich nach dem Datenschutzgesetz vom 25. September 2020[^45] (DSG).[^46]
 
 <sup>2</sup> Jede Person, die im Informationssystem Daten bearbeitet, vergewissert sich über deren Richtigkeit.
 
-<sup>3</sup> Die Mitarbeiterinnen und Mitarbeiter der Labors sind zur Verschwiegenheit nach Artikel 35 des Bundesgesetzes vom 19. Juni 1992 über den Datenschutz verpflichtet. Sind sie in amtlicher Funktion tätig, so unterstehen sie zusätzlich dem Amtsgeheimnis nach Artikel 320 des Strafgesetzbuches[^46].[^47]
+<sup>3</sup> Bei einer Verletzung der beruflichen Schweigepflicht der Mitarbeiterinnen und Mitarbeiter der Labors findet Artikel 62 DSG Anwendung.[^47] Sind sie in amtlicher Funktion tätig, so unterstehen sie zusätzlich dem Amtsgeheimnis nach Artikel 320 des Strafgesetzbuches[^48].[^49]
 
 ###### Art. 18 Planung und Statistik
 
@@ -304,7 +304,7 @@ Erhält fedpol das DNA-Profil einer Person bei der internationalen Zusammenarbei
 
 <sup>3</sup> Das fedpol stellt dem Bundesamt für Statistik die für dessen Aufgabenerfüllung erforderlichen Daten aus dem Informationssystem anonymisiert zur Verfügung.
 
-###### Art. 18a[^48] Zurverfügungstellung von Daten aus dem Informationssystem zu Forschungszwecken
+###### Art. 18a[^50] Zurverfügungstellung von Daten aus dem Informationssystem zu Forschungszwecken
 
 <sup>1</sup> Fedpol kann Daten aus dem Personen- sowie aus dem Spuren-Index des Informationssystems auf Ersuchen der für die Durchführung des Forschungsprojekts verantwortlichen Institution in anonymisierter Form für Forschungszwecke zur Verfügung stellen.
 
@@ -321,8 +321,8 @@ Es vereinbart mit der verantwortlichen Institution schriftlich:
 
 Die Datensicherheit richtet sich nach:
 
-- a. den Artikeln 20–23 der Verordnung vom 14. Juni 1993[^49] zum Bundesgesetz über den Datenschutz;
-- b. der Cyberrisikenverordnung vom 27. Mai 2020[^50].[^51]
+- a.[^51] den Artikeln 1–4 und 6 der Datenschutzverordnung vom 31. August 2022[^52];
+- b. der Cyberrisikenverordnung vom 27. Mai 2020[^53].[^54]
 
 <sup>2</sup> Die Kantone gewährleisten die Datensicherheit in ihrem Bereich gemäss den Vorgaben nach Absatz 1. Weitergehende kantonale Bestimmungen zur Datensicherheit bleiben vorbehalten.
 
@@ -336,17 +336,17 @@ Das EJPD und die Kantone vollziehen diese Verordnung in ihrem jeweiligen Bereich
 
 ###### Art. 21 Änderung bisherigen Rechts
 
-…[^52]
+…[^55]
 
 ###### Art. 22 Übergangsbestimmungen
 
-<sup>1</sup> Die Kantone melden dem fedpol bis zum 31. Dezember 2009 das Datum der Löschung für jedes DNA-Profil im Informationssystem, das gestützt auf die EDNA-Verordnung vom 31. Mai 2000[^53] erstellt worden ist.
+<sup>1</sup> Die Kantone melden dem fedpol bis zum 31. Dezember 2009 das Datum der Löschung für jedes DNA-Profil im Informationssystem, das gestützt auf die EDNA-Verordnung vom 31. Mai 2000[^56] erstellt worden ist.
 
 <sup>2</sup> In begründeten Fällen kann das EJPD eine Fristverlängerung gewähren.
 
-###### Art. 22a[^54] Evaluation der Änderung vom 17. Dezember 2021[^55] des DNA-Profil-Gesetzes
+###### Art. 22a[^57] Evaluation der Änderung vom 17. Dezember 2021[^58] des DNA-Profil-Gesetzes
 
-<sup>1</sup> Die Staatsanwaltschaften der Kantone, die Bundesanwaltschaft sowie das Oberauditorat für die Militärjustiz melden fedpol im Hinblick auf die Evaluation nach Artikel 20*a* des DNA-Profil-Gesetzes die Verfügungen, die gestützt auf Artikel 255 Absatz 3, 256, 258*a* oder 258*b* StPO[^56] oder auf Artikel 73*s*Absatz 2, 73*t*, 73*w* oder 73*x* des Militärstrafprozesseses vom 23. März 1979[^57] erlassen wurden. Die Meldungen erfolgen in anonymisierter Form und unter Angabe der Fallnummer.
+<sup>1</sup> Die Staatsanwaltschaften der Kantone, die Bundesanwaltschaft sowie das Oberauditorat für die Militärjustiz melden fedpol im Hinblick auf die Evaluation nach Artikel 20*a* des DNA-Profil-Gesetzes die Verfügungen, die gestützt auf Artikel 255 Absatz 3, 256, 258*a* oder 258*b* StPO[^59] oder auf Artikel 73*s*Absatz 2, 73*t*, 73*w* oder 73*x* des Militärstrafprozesseses vom 23. März 1979[^60] erlassen wurden. Die Meldungen erfolgen in anonymisierter Form und unter Angabe der Fallnummer.
 
 <sup>2</sup> Fedpol kann zusätzliche Informationen bei den kriminaltechnischen Diensten der Kantone, bei der Koordinationsstelle sowie bei den Labors, die Analyseaufträge der Behörden nach Absatz 1 bearbeiten, einholen.
 
@@ -382,7 +382,7 @@ Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 [^24]: Eingefügt durch Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
 [^25]: Fassung gemäss Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
 [^26]: Fassung gemäss Ziff. I der V vom 22. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3467).
-[^27]: SR 235.1
+[^27]: Fassung gemäss Anhang 2 Ziff. II 47 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^28]: Eingefügt durch Ziff. I der V vom 22. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3467).
 [^29]: Eingefügt durch Ziff. I der V vom 22. Okt. 2014 (AS 2014 3467). Fassung gemäss Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
 [^30]: Eingefügt durch Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
@@ -401,15 +401,18 @@ Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 [^43]: Fassung gemäss Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
 [^44]: Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005 (AS 2005 3337).
 [^45]: SR 235.1
-[^46]: SR 311.0
-[^47]: Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005 (AS 2005 3337).
-[^48]: Eingefügt durch Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
-[^49]: SR 235.11
-[^50]: SR 120.73
-[^51]: Fassung gemäss Anhang Ziff. 23 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^52]: Die Änderung kann unter AS 2004 5279 konsultiert werden.
-[^53]: [AS 2000 1715; 2002 111 Art. 19 Ziff. 1]
-[^54]: Eingefügt durch Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
-[^55]: AS 2023 309
-[^56]: SR 312.0
-[^57]: SR 322.1
+[^46]: Fassung gemäss Anhang 2 Ziff. II 47 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^47]: Fassung gemäss Anhang 2 Ziff. II 47 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^48]: SR 311.0
+[^49]: Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005 (AS 2005 3337).
+[^50]: Eingefügt durch Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
+[^51]: Fassung gemäss Anhang 2 Ziff. II 47 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^52]: SR 235.11
+[^53]: SR 120.73
+[^54]: Fassung gemäss Anhang Ziff. 23 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^55]: Die Änderung kann unter AS 2004 5279 konsultiert werden.
+[^56]: [AS 2000 1715; 2002 111 Art. 19 Ziff. 1]
+[^57]: Eingefügt durch Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
+[^58]: AS 2023 309
+[^59]: SR 312.0
+[^60]: SR 322.1
