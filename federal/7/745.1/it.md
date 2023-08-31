@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/680"
 title: "Legge federale del 20 marzo 2009 sul trasporto di viaggiatori (Legge sul trasporto di viaggiatori, LTV)"
 short: "LTV"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2009-680-20230101-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2009-680-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sul trasporto di viaggiatori
 
 (Legge sul trasporto di viaggiatori, LTV)
 
-del 20 marzo 2009[^1] (Stato 1° gennaio 2023)
+del 20 marzo 2009[^1] (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -859,13 +859,11 @@ Dopo aver valutato la proporzionalità del provvedimento, l’UFT può pubblicar
 
 <sup>5</sup> Il Consiglio federale disciplina i dettagli, in particolare la forma della pubblicazione.
 
-###### Art. 54 Trattamento di dati da parte delle imprese
+###### Art. 54[^91] Trattamento di dati da parte del titolare della concessione
 
-<sup>1</sup> Per le loro attività che rientrano nella concessione o nell’autorizzazione, le imprese sottostanno agli articoli 16–25<sup>bis</sup> della legge federale del 19 giugno 1992[^91] sulla protezione dei dati (LPD). Se agiscono secondo il diritto privato, sottostanno invece agli articoli 12–15 LPD.
+<sup>1</sup> Per le loro attività che rientrano nella concessione o nell’autorizzazione, le imprese sottostanno agli articoli 33–42 della legge federale del 25 settembre 2020[^92] sulla protezione dei dati (LPD). Se agiscono secondo il diritto privato, sottostanno invece agli articoli 30–32 LPD.
 
-<sup>2</sup> Le imprese possono trattare dati personali degni di particolare protezione e profili della personalità se è necessario per il trasporto dei viaggiatori e per l’esercizio o per la sicurezza dei viaggiatori, dell’esercizio o dell’infrastruttura. Questo vale anche per terzi che svolgono compiti di un’impresa titolare di una concessione o di un’autorizzazione secondo gli articoli 6–8. L’impresa rimane responsabile del rispetto delle disposizioni della legislazione sulla protezione dei dati.
-
-<sup>3</sup> La vigilanza è retta dall’articolo 27 LPD.
+<sup>2</sup> Le imprese possono trattare dati personali degni di particolare protezione se è necessario per il trasporto dei viaggiatori e per l’esercizio o per la sicurezza dei viaggiatori, dell’esercizio o dell’infrastruttura. Ciò vale anche per terzi che assumono i compiti di un’impresa titolare di una concessione o autorizzazione secondo gli articoli 6–8. L’impresa rimane responsabile del rispetto delle disposizioni della legislazione sulla protezione dei dati.
 
 ###### Art. 55 Videosorveglianza
 
@@ -889,9 +887,9 @@ Dopo aver valutato la proporzionalità del provvedimento, l’UFT può pubblicar
 
 <sup>2</sup> Alle rimanenti controversie si applicano le disposizioni sulla giurisdizione amministrativa federale.
 
-<sup>3</sup> Nella procedura di ricorso contro le decisioni prese conformemente all’articolo 32*i* non può essere invocata l’inadeguatezza.[^92]
+<sup>3</sup> Nella procedura di ricorso contro le decisioni prese conformemente all’articolo 32*i* non può essere invocata l’inadeguatezza.[^93]
 
-###### Art. 57[^93] Contravvenzioni
+###### Art. 57[^94] Contravvenzioni
 
 <sup>1</sup>
 
@@ -920,26 +918,26 @@ A querela di parte, è punito con la multa chiunque intenzionalmente:
 
 <sup>5</sup> Il Consiglio federale può dichiarare punibili le violazioni delle disposizioni d’esecuzione o delle prescrizioni sull’uso.
 
-###### Art. 58[^94] Delitti
+###### Art. 58[^95] Delitti
 
 <sup>1</sup> Chiunque, intenzionalmente, registra, conserva, utilizza o comunica segnali video violando le prescrizioni di cui all’articolo 55 è punito con una pena detentiva fino a tre anni o con una pena pecuniaria.
 
-<sup>2</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria fino a 180 aliquote giornaliere.[^95]
+<sup>2</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria fino a 180 aliquote giornaliere.[^96]
 
 ###### Art. 59 Perseguimento d’ufficio
 
-I reati previsti dal Codice penale[^96] sono perseguiti d’ufficio se sono commessi contro le seguenti persone durante il loro servizio:
+I reati previsti dal Codice penale[^97] sono perseguiti d’ufficio se sono commessi contro le seguenti persone durante il loro servizio:
 
 - a. gli impiegati delle imprese titolari di una concessione o autorizzazione secondo gli articoli 6–8;
 - b. le persone incaricate di un compito in luogo degli impiegati di cui alla lettera a.
 
-###### Art. 60[^97] Competenze
+###### Art. 60[^98] Competenze
 
-<sup>1</sup> Il perseguimento e il giudizio delle contravvenzioni di cui all’articolo 57 capoversi 1 e 2 competono all’UFT.[^98]
+<sup>1</sup> Il perseguimento e il giudizio delle contravvenzioni di cui all’articolo 57 capoversi 1 e 2 competono all’UFT.[^99]
 
-<sup>2</sup> Il perseguimento e il giudizio delle contravvenzioni di cui all’articolo 57 capoversi 3–5 e dei delitti di cui all’articolo 58 competono ai Cantoni.[^99]
+<sup>2</sup> Il perseguimento e il giudizio delle contravvenzioni di cui all’articolo 57 capoversi 3–5 e dei delitti di cui all’articolo 58 competono ai Cantoni.[^100]
 
-<sup>3</sup> La procedura dinanzi all’UFT è retta dalla legge federale del 22 marzo 1974[^100] sul diritto penale amministrativo.
+<sup>3</sup> La procedura dinanzi all’UFT è retta dalla legge federale del 22 marzo 1974[^101] sul diritto penale amministrativo.
 
 ###### Art. 61 Misure amministrative
 
@@ -954,9 +952,9 @@ L’UFT e l’autorità di rilascio possono ritirare provvisoriamente o definiti
 
 <sup>3</sup> Su richiesta dell’UFT, gli impiegati, gli incaricati o i membri degli organi di un’impresa titolare di una concessione o di un’autorizzazione secondo gli articoli 6–8 che nell’esercizio delle loro funzioni hanno ripetutamente dato adito a reclami fondati devono essere destituiti da tali funzioni.
 
-<sup>4</sup> Se vi è il sospetto che sia stata commessa una contravvenzione di cui all’articolo 57 capoverso 1 o 2, la corsa dei veicoli in questione può essere subordinata al deposito di una somma pari alla multa presumibilmente inflitta.[^101]
+<sup>4</sup> Se vi è il sospetto che sia stata commessa una contravvenzione di cui all’articolo 57 capoverso 1 o 2, la corsa dei veicoli in questione può essere subordinata al deposito di una somma pari alla multa presumibilmente inflitta.[^102]
 
-<sup>5</sup> Le misure di cui ai capoversi 1–4 possono essere prese indipendentemente dall’avvio e dall’esito di un procedimento penale.[^102]
+<sup>5</sup> Le misure di cui ai capoversi 1–4 possono essere prese indipendentemente dall’avvio e dall’esito di un procedimento penale.[^103]
 
 ###### Art. 62 Obbligo di notifica
 
@@ -976,19 +974,19 @@ Le autorità di polizia e penali nonché gli uffici doganali notificano all’au
 
 ###### Art. 64 Diritto previgente: abrogazione
 
-La legge del 18 giugno 1993[^103] sul trasporto viaggiatori è abrogata.
+La legge del 18 giugno 1993[^104] sul trasporto viaggiatori è abrogata.
 
 ###### Art. 65 Disposizione transitoria
 
 I consigli di amministrazione o i membri di organi analoghi che non adempiono le condizioni di cui all’articolo 29 capoverso 1 lettera e possono rimanere in carica fino a tre anni dopo l’entrata in vigore della presente legge, senza che l’impresa perda il diritto alle indennità.
 
-###### Art. 66[^104]
+###### Art. 66[^105]
 
-###### Art. 67[^105] Disposizione transitoria della modifica del 17 marzo 2017
+###### Art. 67[^106] Disposizione transitoria della modifica del 17 marzo 2017
 
 Le concessioni per impianti a fune rilasciate o rinnovate per la durata massima ammessa secondo il diritto vigente prima della modifica del 17 marzo 2017 sono considerate rilasciate o rinnovate per 40 anni.
 
-Data dell’entrata in vigore: [^106] 1° gennaio 2010 <br>L’art. 29 cpv. 1 lett. d entra in vigore il 1° gennaio 2012
+Data dell’entrata in vigore: [^107] 1° gennaio 2010 <br>L’art. 29 cpv. 1 lett. d entra in vigore il 1° gennaio 2012
 
 [^1]: All. 1 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2 (RU 2009 5597).
 [^2]: RS 101
@@ -996,7 +994,7 @@ Data dell’entrata in vigore: [^106] 1° gennaio 2010 <br>L’art. 29 cpv. 1 le
 [^4]: FF 2007 2457
 [^5]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
 [^6]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^7]: Correzione della CdR dell’AF del 25 feb. 2020, concerne solamente il testo francese, pubblicata il 3 mar. 2020. (RU 2020 627).
+[^7]: Correzione della Commissione di redazione dell’AF del 25 feb. 2020, pubblicata il 3 mar. 2020, concerne soltanto il testo francese. (RU 2020 627).
 [^8]: Nuovo testo giusta il n. I 9 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
 [^9]: Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
 [^10]: RS 172.056.1
@@ -1080,19 +1078,20 @@ Data dell’entrata in vigore: [^106] 1° gennaio 2010 <br>L’art. 29 cpv. 1 le
 [^88]: RS 152.3
 [^89]: Per. introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
 [^90]: Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^91]: RS 235.1
-[^92]: Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^93]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
-[^94]: Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
-[^95]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
-[^96]: RS 311.0
-[^97]: Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
-[^98]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
+[^91]: Nuovo testo giusta l’all. 1 n. II 62 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^92]: RS 235.1
+[^93]: Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^94]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
+[^95]: Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
+[^96]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
+[^97]: RS 311.0
+[^98]: Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
 [^99]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
-[^100]: RS 313.0
-[^101]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
-[^102]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
-[^103]: [RU 1993 3128; 1997 2452 all. n. 6; 1998 2859; 2000 2877 n. I 2; 2006 5753 all. n. 2]
-[^104]: Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2 (RU 2012 5619; FF 2011 823). Abrogato dal n. I della LF del 16 giu. 2017, con effetto dal 1° mar. 2018 (RU 2018 869; FF 2016 7859).
-[^105]: Introdotto dal n. I 9 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
-[^106]: DCF del 4 nov. 2009 (RU 2009 5597).
+[^100]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
+[^101]: RS 313.0
+[^102]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
+[^103]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
+[^104]: [RU 1993 3128; 1997 2452 all. n. 6; 1998 2859; 2000 2877 n. I 2; 2006 5753 all. n. 2]
+[^105]: Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2 (RU 2012 5619; FF 2011 823). Abrogato dal n. I della LF del 16 giu. 2017, con effetto dal 1° mar. 2018 (RU 2018 869; FF 2016 7859).
+[^106]: Introdotto dal n. I 9 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
+[^107]: DCF del 4 nov. 2009 (RU 2009 5597).

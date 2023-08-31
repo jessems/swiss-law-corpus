@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/680"
 title: "Bundesgesetz vom 20. März 2009 über die Personenbeförderung (Personenbeförderungsgesetz, PBG)"
 short: "PBG"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2009-680-20230101-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2009-680-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Personenbeförderung
 
 (Personenbeförderungsgesetz, PBG)
 
-vom 20. März 2009[^1] (Stand am 1. Januar 2023)
+vom 20. März 2009[^1] (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -859,13 +859,11 @@ Es kann nach einer Verhältnismässigkeitsprüfung der Öffentlichkeit besonders
 
 <sup>5</sup> Der Bundesrat regelt die Einzelheiten, insbesondere die Form der Bekanntgabe.
 
-###### Art. 54 Datenbearbeitung durch Unternehmen
+###### Art. 54[^79] Datenbearbeitung durch Konzessionsinhaberinnen
 
-<sup>1</sup> Die Unternehmen unterstehen für ihre konzessionierten und bewilligten Tätigkeiten den Artikeln 16–25<sup>bis</sup> des Bundesgesetzes vom 19. Juni 1992[^79] über den Datenschutz (DSG). Handeln sie dabei privatrechtlich, so unterstehen sie stattdessen den Artikeln 12–15 DSG.
+<sup>1</sup> Die Unternehmen unterstehen für ihre konzessionierten und bewilligten Tätigkeiten den Artikeln 33–42 des Datenschutzgesetzes vom 25. September 2020[^80] (DSG). Handeln sie dabei privatrechtlich, so unterstehen sie stattdessen den Artikeln 30–32 DSG.
 
-<sup>2</sup> Sie können besonders schützenswerte Personendaten sowie Persönlichkeitsprofile bearbeiten, soweit dies für die Personenbeförderung und den Betrieb oder für die Sicherheit der Reisenden, des Betriebes oder der Infrastruktur erforderlich ist. Dies gilt auch für Dritte, die Aufgaben eines Unternehmens mit einer Konzession oder Bewilligung nach den Artikeln 6–8 wahrnehmen. Das Unternehmen bleibt für die Einhaltung der Datenschutzvorschriften verantwortlich.
-
-<sup>3</sup> Die Aufsicht richtet sich nach Artikel 27 DSG.
+<sup>2</sup> Sie können besonders schützenswerte Personendaten bearbeiten, soweit dies für die Personenbeförderung und den Betrieb oder für die Sicherheit der Reisenden, des Betriebes oder der Infrastruktur erforderlich ist. Dies gilt auch für Dritte, die Aufgaben eines Unternehmens mit einer Konzession oder Bewilligung nach den Artikeln 6–8 wahrnehmen. Das Unternehmen bleibt für die Einhaltung der Datenschutzvorschriften verantwortlich.
 
 ###### Art. 55 Videoüberwachung
 
@@ -889,9 +887,9 @@ Es kann nach einer Verhältnismässigkeitsprüfung der Öffentlichkeit besonders
 
 <sup>2</sup> Für die übrigen Streitigkeiten gelten die Vorschriften der Bundesverwaltungsrechtspflege.
 
-<sup>3</sup> Im Beschwerdeverfahren gegen Verfügungen nach Artikel 32*i* ist die Rüge der Unangemessenheit unzulässig.[^80]
+<sup>3</sup> Im Beschwerdeverfahren gegen Verfügungen nach Artikel 32*i* ist die Rüge der Unangemessenheit unzulässig.[^81]
 
-###### Art. 57[^81] Übertretungen
+###### Art. 57[^82] Übertretungen
 
 <sup>1</sup>
 
@@ -920,26 +918,26 @@ Auf Antrag wird mit Busse bestraft, wer vorsätzlich:
 
 <sup>5</sup> Der Bundesrat kann Widerhandlungen gegen Ausführungsbestimmungen oder Benützungsvorschriften für strafbar erklären.
 
-###### Art. 58[^82] Vergehen
+###### Art. 58[^83] Vergehen
 
 <sup>1</sup> Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer vorsätzlich Videosignale unter Verletzung der in Artikel 55 aufgestellten Vorschriften aufzeichnet, aufbewahrt, nutzt oder bekannt gibt.
 
-<sup>2</sup> Wer fahrlässig handelt, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft.[^83]
+<sup>2</sup> Wer fahrlässig handelt, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft.[^84]
 
 ###### Art. 59 Verfolgung von Amtes wegen
 
-Nach dem Strafgesetzbuch[^84] strafbare Handlungen werden von Amtes wegen verfolgt, wenn sie gegen folgende Personen während deren Dienstausübung begangen werden:
+Nach dem Strafgesetzbuch[^85] strafbare Handlungen werden von Amtes wegen verfolgt, wenn sie gegen folgende Personen während deren Dienstausübung begangen werden:
 
 - a. Angestellte von Unternehmen mit einer Konzession oder Bewilligung nach den Artikeln 6–8;
 - b. Personen, die anstelle von Angestellten nach Buchstabe a mit einer Aufgabe betraut sind.
 
-###### Art. 60[^85] Zuständigkeit
+###### Art. 60[^86] Zuständigkeit
 
-<sup>1</sup> Das BAV ist zuständig für die Verfolgung und Beurteilung von Übertretungen nach Artikel 57 Absätze 1 und 2.[^86]
+<sup>1</sup> Das BAV ist zuständig für die Verfolgung und Beurteilung von Übertretungen nach Artikel 57 Absätze 1 und 2.[^87]
 
-<sup>2</sup> Die Kantone sind zuständig für die Verfolgung und Beurteilung von Übertretungen nach Artikel 57 Absätze 3–5 sowie Vergehen nach Artikel 58.[^87]
+<sup>2</sup> Die Kantone sind zuständig für die Verfolgung und Beurteilung von Übertretungen nach Artikel 57 Absätze 3–5 sowie Vergehen nach Artikel 58.[^88]
 
-<sup>3</sup> Das Verfahren vor dem BAV richtet sich nach dem Bundesgesetz vom 22. März 1974[^88] über das Verwaltungsstrafrecht.
+<sup>3</sup> Das Verfahren vor dem BAV richtet sich nach dem Bundesgesetz vom 22. März 1974[^89] über das Verwaltungsstrafrecht.
 
 ###### Art. 61 Verwaltungsmassnahmen
 
@@ -954,9 +952,9 @@ Das BAV und die erteilende Behörde können Bewilligungen, Erlaubnisse und Auswe
 
 <sup>3</sup> Auf Begehren des BAV sind Angestellte, Beauftragte oder Mitglieder der Organe von Unternehmen mit Konzessionen oder Bewilligungen nach den Artikeln 6–8, die in der Ausübung ihrer Funktionen wiederholt zu begründeten Klagen Anlass geben, von diesen Funktionen zu entheben.
 
-<sup>4</sup> Besteht der Verdacht, dass eine Übertretung nach Artikel 57 Absatz 1 oder 2 begangen worden ist, so kann die Fahrt der betroffenen Fahrzeuge von der Hinterlegung eines Betrages in der Höhe der mutmasslich auszusprechenden Busse abhängig gemacht werden.[^89]
+<sup>4</sup> Besteht der Verdacht, dass eine Übertretung nach Artikel 57 Absatz 1 oder 2 begangen worden ist, so kann die Fahrt der betroffenen Fahrzeuge von der Hinterlegung eines Betrages in der Höhe der mutmasslich auszusprechenden Busse abhängig gemacht werden.[^90]
 
-<sup>5</sup> Massnahmen nach den Absätzen 1–4 können unabhängig von der Einleitung und vom Ausgang eines Strafverfahrens getroffen werden.[^90]
+<sup>5</sup> Massnahmen nach den Absätzen 1–4 können unabhängig von der Einleitung und vom Ausgang eines Strafverfahrens getroffen werden.[^91]
 
 ###### Art. 62 Meldepflicht
 
@@ -976,19 +974,19 @@ Polizei- und Strafbehörden sowie die Zollstellen melden der zuständigen Behör
 
 ###### Art. 64 Aufhebung bisherigen Rechts
 
-Das Personenbeförderungsgesetz vom 18. Juni 1993[^91] wird aufgehoben.
+Das Personenbeförderungsgesetz vom 18. Juni 1993[^92] wird aufgehoben.
 
 ###### Art. 65 Übergangsbestimmung
 
 Verwaltungsräte oder Mitglieder vergleichbarer Organe, die die Voraussetzungen nach Artikel 29 Absatz 1 Buchstabe e nicht erfüllen, dürfen bis drei Jahre nach Inkrafttreten dieses Gesetzes im Amt bleiben, ohne dass das Unternehmen deswegen den Anspruch auf Abgeltungen verliert.
 
-###### Art. 66[^92]
+###### Art. 66[^93]
 
-###### Art. 67[^93] Übergangsbestimmung zur Änderung vom 17. März 2017
+###### Art. 67[^94] Übergangsbestimmung zur Änderung vom 17. März 2017
 
 Konzessionen für Seilbahnen, die vor der Änderung vom 17. März 2017 für die nach bisherigem Recht höchstzulässige Dauer erteilt oder erneuert worden sind, gelten als für 40 Jahre erteilt oder erneuert.
 
-Datum des Inkrafttretens: 1. Januar 2010 <br>Art. 29 Abs. 1 Bst. d tritt am 1. Januar 2012 in Kraft[^94]
+Datum des Inkrafttretens: 1. Januar 2010 <br>Art. 29 Abs. 1 Bst. d tritt am 1. Januar 2012 in Kraft[^95]
 
 [^1]: Anhang 1 des BG vom 20. März 2009 über die Bahnreform 2 (AS 2009 5597)
 [^2]: SR 101
@@ -1068,19 +1066,20 @@ Datum des Inkrafttretens: 1. Januar 2010 <br>Art. 29 Abs. 1 Bst. d tritt am 1. J
 [^76]: SR 152.3
 [^77]: Zweiter Satz eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 [^78]: Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-[^79]: SR 235.1
-[^80]: Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-[^81]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
-[^82]: Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Dez. 2012 (AS 2012 5619; BBl 2011 911).
-[^83]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
-[^84]: SR 311.0
-[^85]: Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Dez. 2012 (AS 2012 5619; BBl 2011 911).
-[^86]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
+[^79]: Fassung gemäss Anhang 1 Ziff. II 62 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^80]: SR 235.1
+[^81]: Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+[^82]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
+[^83]: Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Dez. 2012 (AS 2012 5619; BBl 2011 911).
+[^84]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
+[^85]: SR 311.0
+[^86]: Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Dez. 2012 (AS 2012 5619; BBl 2011 911).
 [^87]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
-[^88]: SR 313.0
-[^89]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
-[^90]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
-[^91]: [AS 1993 3128; 1997 2452 Anhang Ziff. 6; 1998 2859; 2000 2877 Ziff. I 2; 2006 5753 Anhang Ziff. 2]
-[^92]: Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2 (AS 2012 5619; BBl 2011 911). Aufgehoben durch Ziff. I des BG vom 16. Juni 2017, mit Wirkung seit 1. März 2018 (AS 2018 869; BBl 2016 8817).
-[^93]: Eingefügt durch Ziff. I 9 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
-[^94]: BRB vom 4. Nov. 2009 (AS 2009 5597)
+[^88]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
+[^89]: SR 313.0
+[^90]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
+[^91]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
+[^92]: [AS 1993 3128; 1997 2452 Anhang Ziff. 6; 1998 2859; 2000 2877 Ziff. I 2; 2006 5753 Anhang Ziff. 2]
+[^93]: Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2 (AS 2012 5619; BBl 2011 911). Aufgehoben durch Ziff. I des BG vom 16. Juni 2017, mit Wirkung seit 1. März 2018 (AS 2018 869; BBl 2016 8817).
+[^94]: Eingefügt durch Ziff. I 9 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
+[^95]: BRB vom 4. Nov. 2009 (AS 2009 5597)
