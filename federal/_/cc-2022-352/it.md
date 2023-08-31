@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/352"
 title: "Legge federale del 25 settembre 2020 sui precursori di sostanze esplodenti (LPre)"
 short: "LPre"
 lang: "it"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/352/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2022-352-20230123-it-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/352/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2022-352-20230901-it-xml-9.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Legge federale<br>sui precursori di sostanze esplodenti
 
 (LPre)
 
-del 25 settembre 2020 (Stato 23 gennaio 2023)
+del 25 settembre 2020 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -266,11 +266,11 @@ Il sistema d’informazione contiene le informazioni seguenti:
 
 ###### Art. 23 Diritto di accesso e di rettifica
 
-<sup>1</sup> Il diritto di accesso e il diritto di far rettificare dati inesatti sono retti dalla legge federale del 19 giugno 1992[^16] sulla protezione dei dati.
+<sup>1</sup> Il diritto di accesso e il diritto di far rettificare dati inesatti sono retti dalla legge federale del 25 settembre 2020[^16] sulla protezione dei dati.[^17]
 
 <sup>2</sup> Fedpol fornisce le informazioni richieste dopo aver consultato l’autorità dalla quale provengono i dati.
 
-<sup>3</sup> Per i dati di cui all’articolo 18 capoverso 1 lettere b–g sono fatti salvi gli articoli 8, 8*a* e 16 LSIP[^17].
+<sup>3</sup> Per i dati di cui all’articolo 18 capoverso 1 lettere b–g sono fatti salvi gli articoli 8, 8*a* e 16 LSIP[^18].
 
 ###### Art. 24 Accesso al sistema d’informazione mediante procedura di richiamo
 
@@ -278,7 +278,7 @@ Il sistema d’informazione contiene le informazioni seguenti:
 
 Il Consiglio federale può autorizzare le autorità seguenti ad accedere, mediante procedura di richiamo, al sistema d’informazione di cui all’articolo 21 per adempiere i loro compiti:
 
-- a. le autorità competenti per l’esecuzione della LArm[^18] e della LEspl[^19], per accertare i motivi d’impedimento di cui agli articoli 8 capoverso 2 LArm e 14*a* capoverso 1 LEspl;
+- a. le autorità competenti per l’esecuzione della LArm[^19] e della LEspl[^20], per accertare i motivi d’impedimento di cui agli articoli 8 capoverso 2 LArm e 14*a* capoverso 1 LEspl;
 - b. l’UDSC e i corpi di polizia della Confederazione e dei Cantoni, per verificare se a una persona è stata rilasciata un’autorizzazione di acquisto o un’autorizzazione eccezionale e se è stata registrata la fornitura, l’importazione o l’esportazione di un precursore accessibile su autorizzazione secondo l’articolo 3 capoverso 2 lettera b o a cui è vietato l’accesso secondo l’articolo 3 capoverso 2 lettera c;
 - c. le autorità competenti per l’esecuzione della presente legge, segnatamente per i controlli di cui all’articolo 28 capoverso 3, nell’ambito dei loro accertamenti.
 
@@ -291,14 +291,14 @@ Il Consiglio federale può prevedere che fedpol conceda all’UDSC, per l’adem
 
 ###### Art. 25 Comunicazione automatica di dati alle autorità competenti per l’esecuzione della legge sulle armi
 
-Fedpol può comunicare automaticamente alle autorità competenti per l’esecuzione della LArm[^20] autorizzate ad accedere al sistema d’informazione in virtù dell’articolo 24 capoverso 1 lettera a il nome delle persone:
+Fedpol può comunicare automaticamente alle autorità competenti per l’esecuzione della LArm[^21] autorizzate ad accedere al sistema d’informazione in virtù dell’articolo 24 capoverso 1 lettera a il nome delle persone:
 
 - a. alle quali è stata rifiutata o revocata un’autorizzazione di acquisto o un’autorizzazione eccezionale per uno dei motivi d’impedimento di cui all’articolo 7 capoverso 2, oppure nei cui confronti sono state adottate misure a causa di eventi sospetti; e
 - b. che sono registrate nel sistema d’informazione sull’acquisto e il possesso di armi da fuoco di cui all’articolo 32*a* capoverso 2 LArm con il loro numero d’assicurato AVS.
 
-###### Art. 26[^21] Uso del numero AVS
+###### Art. 26[^22] Uso del numero AVS
 
-<sup>1</sup> Fedpol e le autorità autorizzate ad accedere al sistema d’informazione in virtù dell’articolo 24 capoverso 1 sono legittimati a utilizzare sistematicamente il numero AVS di cui all’articolo 50*c* della legge federale del 20 dicembre 1946[^22] sull’assicurazione per la vecchiaia e per i superstiti.
+<sup>1</sup> Fedpol e le autorità autorizzate ad accedere al sistema d’informazione in virtù dell’articolo 24 capoverso 1 sono legittimati a utilizzare sistematicamente il numero AVS di cui all’articolo 50*c* della legge federale del 20 dicembre 1946[^23] sull’assicurazione per la vecchiaia e per i superstiti.
 
 <sup>2</sup> Il numero AVS è utilizzato per lo scambio elettronico di dati con altri sistemi d’informazione nei quali il numero d’assicurato è utilizzato sistematicamente, sempre che tale scambio di dati mediante numero AVS sia retto da una legge federale.
 
@@ -394,9 +394,9 @@ Chiunque, intenzionalmente, non ottempera a una decisione a lui intimata sulla b
 
 ###### Art. 37 Perseguimento e giudizio da parte di fedpol
 
-<sup>1</sup> Il perseguimento e il giudizio dei reati di cui agli articoli 31–36 sono retti dalla legge federale del 22 marzo 1974[^23] sul diritto penale amministrativo (DPA). L’autorità amministrativa federale incaricata del perseguimento e del giudizio è fedpol.
+<sup>1</sup> Il perseguimento e il giudizio dei reati di cui agli articoli 31–36 sono retti dalla legge federale del 22 marzo 1974[^24] sul diritto penale amministrativo (DPA). L’autorità amministrativa federale incaricata del perseguimento e del giudizio è fedpol.
 
-<sup>2</sup> Se una causa penale rientra sia nella competenza di fedpol, ai sensi del capoverso 1, sia della giurisdizione federale, ai sensi dell’articolo 23 capoverso 1 lettera d del Codice di procedura penale[^24], il perseguimento penale è riunito presso il Ministero pubblico della Confederazione.
+<sup>2</sup> Se una causa penale rientra sia nella competenza di fedpol, ai sensi del capoverso 1, sia della giurisdizione federale, ai sensi dell’articolo 23 capoverso 1 lettera d del Codice di procedura penale[^25], il perseguimento penale è riunito presso il Ministero pubblico della Confederazione.
 
 <sup>3</sup>
 
@@ -417,21 +417,15 @@ La modifica di altri atti normativi è disciplinata nell’allegato.
 
 ###### Art. 40 Coordinamento con la legge del 27 settembre 2019 sull’Ie (LSIe)
 
-Indipendentemente dal fatto che entri prima in vigore la presente modifica della legge federale del 20 giugno 2003[^25] sul sistema d’informazione per il settore degli stranieri e dell’asilo (LSISA; all. n. 1) o la modifica della LSISA nel quadro della LSIe[^26] (all. n. 1), alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi la disposizione qui appresso avrà il seguente tenore:
-
-…
+... [^26]
 
 ###### Art. 41 Coordinamento con la legge federale del 25 settembre 2020 sulla protezione dei dati
 
-All’entrata in vigore della legge federale del 25 settembre 2020[^27] sulla protezione dei dati la disposizione qui appresso avrà il seguente tenore:
-
-Art. 23 cpv. 1
-
-<sup>1</sup> Il diritto di accesso e il diritto di far rettificare dati inesatti sono retti dalla legge federale del 25 settembre 2020[^28] sulla protezione dei dati.
+...[^27]
 
 ###### Art. 42 Coordinamento con la legge del 17 giugno 2016 sul casellario giudiziale
 
-…[^29]
+...[^28]
 
 ###### Art. 43 Referendum ed entrata in vigore
 
@@ -439,7 +433,7 @@ Art. 23 cpv. 1
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2023[^30]
+Data dell’entrata in vigore: 1° gennaio 2023[^29]
 
 Allegato
 
@@ -449,14 +443,14 @@ Allegato
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-…[^31]
+...[^30]
 
 [^1]: RS 101
 [^2]: FF 2020 151
 [^3]: RU 2021 589
 [^4]: RS 361
 [^5]: RS 121
-[^6]: Testo giusta l’art. 42, in vigore dal 23 gen. 2023 (RU 2022 352, 600).
+[^6]: Testo giusta l’art. 42 qui avanti, in vigore dal 23 gen. 2023 (RU 2022 600).
 [^7]: RS 330
 [^8]: RS 514.54
 [^9]: RS 143.1
@@ -467,18 +461,17 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^14]: RS 311.0
 [^15]: RS 941.41
 [^16]: RS 235.1
-[^17]: RS 361
-[^18]: RS 514.54
-[^19]: RS 941.41
-[^20]: RS 514.54
-[^21]: Nuovo testo giusta il n. 39 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2023 (RU 2021 758; FF 2019 6043).
-[^22]: RS 831.10
-[^23]: RS 313.0
-[^24]: RS 312.0
-[^25]: RS 142.51
-[^26]: FF 2019 5419. Respinta nella votazione popolare del 7 mar. 2021 (FF 2021 1185).
-[^27]: RS 235.1; FF 2020 6695
-[^28]: RS 235.1
-[^29]: Le disp. di possono essere consultate alla RU2022 352.
-[^30]: DCF del 25 mag. 2022.
-[^31]: Le mod. possono essere consultate alla RU 2022 352.
+[^17]: Testo giusta l’art. 41 qui avanti, in vigore dal 1° set. 2023 (RU 2022 491).
+[^18]: RS 361
+[^19]: RS 514.54
+[^20]: RS 941.41
+[^21]: RS 514.54
+[^22]: Nuovo testo giusta il n. 39 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2023 (RU 2021 758; FF 2019 6043).
+[^23]: RS 831.10
+[^24]: RS 313.0
+[^25]: RS 312.0
+[^26]: FF 2019 5419. Respinta nella votazione popolare del 7 marzo 2021 (FF 2021 1185).
+[^27]: La disp. di coordinamento può essere consultata alla RU 2022 352.
+[^28]: Le disp. di possono essere consultate alla RU2022 352.
+[^29]: DCF del 25 mag. 2022.
+[^30]: Le mod. possono essere consultate alla RU 2022 352.
