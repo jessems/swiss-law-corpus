@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/736"
 title: "Ordonnance du 4 novembre 2009 sur la vidéosurveillance dans les transports publics (OVid-TP)"
 short: "OVid-TP"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/736/20100101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-736-20100101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/736/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2009-736-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la vidéosurveillance dans les transports publics
 
 (OVid-TP)
 
-du 4 novembre 2009 (Etat le 1<sup>er</sup> janvier 2010)
+du 4 novembre 2009 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -72,11 +72,11 @@ Les enregistrements ne peuvent être communiqués qu’aux autorités suivantes:
 
 <sup>1</sup> Les entreprises veillent à ce que les personnes non autorisées ne puissent accéder aux données personnelles. Elles règlent le droit d’accès aux données.
 
-<sup>2</sup> Les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données[^4], notamment les art. 16 à 25<sup>bis</sup>, sont par ailleurs applicables.
+<sup>2</sup> Les dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données[^4], notamment les art. 33 à 42, sont par ailleurs applicables.[^5]
 
 ###### Art. 7 Abrogation du droit en vigueur
 
-L’ordonnance du 5 décembre 2003 sur la vidéosurveillance CFF[^5] est abrogée.
+L’ordonnance du 5 décembre 2003 sur la vidéosurveillance CFF[^6] est abrogée.
 
 ###### Art. 8 Entrée en vigueur
 
@@ -86,4 +86,5 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2010.
 [^2]: RS 745.1
 [^3]: RS 311.0
 [^4]: RS 235.1
-[^5]: [RO 2003 4751]
+[^5]: Nouvelle teneur selon l’annexe 2 ch. II 80 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^6]: [RO 2003 4751]

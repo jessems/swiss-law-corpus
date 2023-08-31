@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/736"
 title: "Verordnung vom 4. November 2009 über die Videoüberwachung im öffentlichen Verkehr (Videoüberwachungsverordnung ÖV, VüV-ÖV)"
 short: "VüV-ÖV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/736/20100101/de/xml/fedlex-data-admin-ch-eli-cc-2009-736-20100101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/736/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2009-736-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Videoüberwachung im öffentlichen Verkehr
 
 (Videoüberwachungsverordnung ÖV, VüV-ÖV)
 
-vom 4. November 2009 (Stand am 1. Januar 2010)
+vom 4. November 2009 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -72,11 +72,11 @@ Aufzeichnungen dürfen nur den folgenden Behörden bekanntgegeben werden:
 
 <sup>1</sup> Die Unternehmen sorgen dafür, dass die Personendaten vor dem Zugriff unbefugter Personen geschützt sind. Sie regeln die Zugangsberechtigung.
 
-<sup>2</sup> Im Übrigen gelten die Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^4] über den Datenschutz, insbesondere die Artikel 16–25<sup>bis</sup>.
+<sup>2</sup> Im Übrigen gelten die Bestimmungen des Datenschutzgesetzes vom 25. September 2020[^4], insbesondere die Artikel 33–42.[^5]
 
 ###### Art. 7 Aufhebung bisherigen Rechts
 
-Die Videoüberwachungsverordnung SBB vom 5. Dezember 2003[^5] wird aufgehoben.
+Die Videoüberwachungsverordnung SBB vom 5. Dezember 2003[^6] wird aufgehoben.
 
 ###### Art. 8 Inkrafttreten
 
@@ -86,4 +86,5 @@ Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 [^2]: SR 745.1
 [^3]: SR 311.0
 [^4]: SR 235.1
-[^5]: [AS 2003 4751]
+[^5]: Fassung gemäss Anhang 2 Ziff. II 80 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^6]: [AS 2003 4751]
