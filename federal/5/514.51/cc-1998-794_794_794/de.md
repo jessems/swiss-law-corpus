@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/794_794_794"
 title: "Bundesgesetz vom 13. Dezember 1996 über das Kriegsmaterial (Kriegsmaterialgesetz, KMG)"
 short: "KMG"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20230701-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20230901-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über das Kriegsmaterial
 
 (Kriegsmaterialgesetz, KMG)
 
-vom 13. Dezember 1996 (Stand am 1. Juli 2023)
+vom 13. Dezember 1996 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -372,7 +372,7 @@ Die Inhaber einer Bewilligung nach diesem Gesetz beziehungsweise die Inhaber und
 
 <sup>1</sup> Der Bundesrat bezeichnet eine Zentralstelle zur Bekämpfung illegaler Tätigkeiten im Zusammenhang mit Kriegsmaterial.
 
-<sup>2</sup> Die Zentralstelle wirkt beim Vollzug sowie bei der Deliktsverhütung mit und meldet Verstösse gegen Bestimmungen dieses Gesetzes den zuständigen Strafverfolgungsbehörden. Soweit und solange es ihre Aufgaben erfordern, ist sie befugt, Personendaten, mit Einschluss von besonders schützenswerten Personendaten und von Persönlichkeitsprofilen zu bearbeiten.[^35]
+<sup>2</sup> Die Zentralstelle wirkt beim Vollzug sowie bei der Deliktsverhütung mit und meldet Verstösse gegen Bestimmungen dieses Gesetzes den zuständigen Strafverfolgungsbehörden.[^35] Soweit und solange es der Vollzug ihrer Aufgaben erfordert, ist sie befugt, Personendaten, einschliesslich Personendaten, welche die Beurteilung der Gefahr erlauben, dass eine Person Widerhandlungen gegen dieses Gesetz begeht, zu bearbeiten, unabhängig davon, ob es sich um besonders schützenswerte Personendaten handelt oder nicht.[^36]
 
 ###### Art. 31 Gebühren
 
@@ -388,18 +388,18 @@ Der Bundesrat orientiert die Geschäftsprüfungskommissionen der eidgenössische
 
 <sup>1</sup>
 
-Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:[^36]
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:[^37]
 
 - a. ohne entsprechende Bewilligung oder entgegen den in einer Bewilligung festgesetzten Bedingungen oder Auflagen Kriegsmaterial herstellt, einführt, durchführt, ausführt, damit handelt, es vermittelt oder Verträge betreffend die Übertragung von Immaterialgütern einschliesslich Know-how, die sich auf Kriegsmaterial beziehen, oder die Einräumung von Rechten daran abschliesst;
 - b. in einem Gesuch Angaben, die für die Erteilung einer Bewilligung wesentlich sind, unrichtig oder unvollständig macht oder ein von einem Dritten verfasstes Gesuch dieser Art verwendet;
-- c.[^37] Kriegsmaterial nicht oder nicht richtig zur Ein-, Aus- oder Durchfuhr anmeldet;
+- c.[^38] Kriegsmaterial nicht oder nicht richtig zur Ein-, Aus- oder Durchfuhr anmeldet;
 - d. an einen anderen als den in der Bewilligung genannten Empfänger oder Bestimmungsort Kriegsmaterial liefert, überträgt oder vermittelt;
 - e. an einen anderen als den in der Bewilligung genannten Empfänger oder Bestimmungsort Immaterialgüter, einschliesslich Know-how, überträgt oder Rechte daran einräumt;
 - f. bei der finanziellen Abwicklung eines illegalen Kriegsmaterialgeschäfts mitwirkt oder dessen Finanzierung vermittelt.
 
-<sup>2</sup> In schweren Fällen ist die Strafe Freiheitsstrafe von einem Jahr bis zu zehn Jahren.[^38]
+<sup>2</sup> In schweren Fällen ist die Strafe Freiheitsstrafe von einem Jahr bis zu zehn Jahren.[^39]
 
-<sup>3</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Geldstrafe.[^39]
+<sup>3</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Geldstrafe.[^40]
 
 <sup>4</sup> Bei der nicht bewilligten Ein- oder Durchfuhr ist auch die im Ausland verübte Tat strafbar.
 
@@ -407,15 +407,15 @@ Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsä
 
 <sup>1</sup>
 
-Mit einer Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe wird bestraft, wer vorsätzlich und ohne dass er eine Ausnahme nach Artikel 7 Absatz 2 in Anspruch nehmen kann:[^40]
+Mit einer Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe wird bestraft, wer vorsätzlich und ohne dass er eine Ausnahme nach Artikel 7 Absatz 2 in Anspruch nehmen kann:[^41]
 
 - a. Kernwaffen, biologische oder chemische Waffen (ABC-Waffen) entwickelt, herstellt, vermittelt, erwirbt, jemandem überlässt, einführt, ausführt, durchführt, lagert oder anderweitig über sie verfügt;
 - b. jemanden zu einer der unter Buchstabe a bezeichneten Handlungen verleitet; oder
 - c. eine unter Buchstabe a bezeichnete Handlung fördert.
 
-<sup>2</sup> …[^41]
+<sup>2</sup> …[^42]
 
-<sup>3</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Freiheitsstrafe bis zu einem Jahr oder Geldstrafe.[^42]
+<sup>3</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Freiheitsstrafe bis zu einem Jahr oder Geldstrafe.[^43]
 
 <sup>4</sup>
 
@@ -424,23 +424,23 @@ Die im Ausland verübte Tat ist, unabhängig vom Recht des Tatorts, nach diesen 
 - a. sie völkerrechtliche Vereinbarungen verletzt, an welche die Schweiz gebunden ist; und
 - b. der Täter Schweizer ist oder Wohnsitz in der Schweiz hat.
 
-<sup>5</sup> Artikel 7 Absätze 4 und 5 des Strafgesetzbuches[^43] sind anwendbar.[^44]
+<sup>5</sup> Artikel 7 Absätze 4 und 5 des Strafgesetzbuches[^44] sind anwendbar.[^45]
 
 ###### Art. 35 Widerhandlungen gegen das Verbot der Antipersonenminen
 
 <sup>1</sup>
 
-Mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe wird bestraft, wer vorsätzlich und ohne dass er eine Ausnahme nach Artikel 8 Absatz 2 in Anspruch nehmen kann:[^45]
+Mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe wird bestraft, wer vorsätzlich und ohne dass er eine Ausnahme nach Artikel 8 Absatz 2 in Anspruch nehmen kann:[^46]
 
 - a. Antipersonenminen entwickelt, herstellt, vermittelt, erwirbt, jemandem überlässt, einführt, ausführt, durchführt, lagert oder anderweitig über sie verfügt;
 - b. jemanden zu einer der unter Buchstabe a bezeichneten Handlungen verleitet; oder
 - c. eine der unter Buchstabe a bezeichneten Handlungen fördert.
 
-<sup>2</sup> …[^46]
+<sup>2</sup> …[^47]
 
-<sup>3</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Freiheitsstrafe bis zu einem Jahr oder Geldstrafe.[^47]
+<sup>3</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Freiheitsstrafe bis zu einem Jahr oder Geldstrafe.[^48]
 
-###### Art. 35a[^48] Widerhandlungen gegen das Verbot der Streumunition
+###### Art. 35a[^49] Widerhandlungen gegen das Verbot der Streumunition
 
 <sup>1</sup>
 
@@ -450,15 +450,15 @@ Mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe wird bestraft, wer vorsä
 - b. jemanden zu einer der unter Buchstabe a bezeichneten Handlungen verleitet; oder
 - c. eine der unter Buchstabe a bezeichneten Handlungen fördert.
 
-<sup>2</sup> …[^49]
+<sup>2</sup> …[^50]
 
 <sup>3</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Freiheitsstrafe bis zu einem Jahr oder Geldstrafe.
 
-###### Art. 35b[^50] Widerhandlungen gegen das Finanzierungsverbot
+###### Art. 35b[^51] Widerhandlungen gegen das Finanzierungsverbot
 
 <sup>1</sup> Mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe wird bestraft, wer vorsätzlich und ohne dass er eine Ausnahme nach Artikel 7 Absatz 2, Artikel 8 Absatz 2 oder Artikel 8*a* Absatz 3 in Anspruch nehmen kann, gegen das Finanzierungsverbot nach den Artikeln 8*b* oder 8*c*verstösst.
 
-<sup>2</sup> …[^51]
+<sup>2</sup> …[^52]
 
 <sup>3</sup> Nimmt der Täter die Möglichkeit einer Widerhandlung gegen das Finanzierungsverbot gemäss den Artikeln 8*b*oder 8*c*lediglich in Kauf, so macht er sich nach dieser Bestimmung nicht strafbar.
 
@@ -466,7 +466,7 @@ Mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe wird bestraft, wer vorsä
 
 <sup>1</sup>
 
-Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:[^52]
+Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:[^53]
 
 - a. die Auskünfte, die Vorlage von Unterlagen oder den Zutritt zu den Geschäftsräumen gemäss den Artikeln 27 und 28 Absatz 1 verweigert oder in diesem Zusammenhang falsche Angaben macht;
 - b. auf andere Weise einer Bestimmung dieses Gesetzes oder einer Ausführungsvorschrift, deren Übertretung für strafbar erklärt wird, oder einer unter Hinweis auf die Strafdrohung dieses Artikels erlassenen Verfügung zuwiderhandelt, ohne dass ein strafbares Verhalten nach einem anderen Straftatbestand vorliegt.
@@ -475,19 +475,19 @@ Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:[^52]
 
 <sup>3</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 40 000 Franken.
 
-<sup>4</sup> Die Strafverfolgung verjährt in fünf Jahren.[^53]
+<sup>4</sup> Die Strafverfolgung verjährt in fünf Jahren.[^54]
 
 ###### Art. 37 Widerhandlungen in Geschäftsbetrieben
 
-Auf Widerhandlungen in Geschäftsbetrieben ist Artikel 6 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^54] anwendbar.
+Auf Widerhandlungen in Geschäftsbetrieben ist Artikel 6 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^55] anwendbar.
 
-###### Art. 38[^55] Einziehung von Kriegsmaterial
+###### Art. 38[^56] Einziehung von Kriegsmaterial
 
-Das Gericht verfügt ohne Rücksicht auf die Strafbarkeit einer bestimmten Person die Einziehung des betreffenden Kriegsmaterials, soweit keine Gewähr für eine rechtmässige weitere Verwendung geboten wird. Das eingezogene Kriegsmaterial sowie ein allfälliger Verwertungserlös fallen an den Bund; vorbehalten bleibt das Bundesgesetz vom 19. März 2004[^56] über die Teilung eingezogener Vermögenswerte.
+Das Gericht verfügt ohne Rücksicht auf die Strafbarkeit einer bestimmten Person die Einziehung des betreffenden Kriegsmaterials, soweit keine Gewähr für eine rechtmässige weitere Verwendung geboten wird. Das eingezogene Kriegsmaterial sowie ein allfälliger Verwertungserlös fallen an den Bund; vorbehalten bleibt das Bundesgesetz vom 19. März 2004[^57] über die Teilung eingezogener Vermögenswerte.
 
-###### Art. 39[^57] Einziehung von Vermögenswerten
+###### Art. 39[^58] Einziehung von Vermögenswerten
 
-Eingezogene Vermögenswerte oder Ersatzforderungen verfallen unter Vorbehalt des Bundesgesetzes vom 19. März 2004[^58] über die Teilung eingezogener Vermögenswerte dem Bund.
+Eingezogene Vermögenswerte oder Ersatzforderungen verfallen unter Vorbehalt des Bundesgesetzes vom 19. März 2004[^59] über die Teilung eingezogener Vermögenswerte dem Bund.
 
 ###### Art. 40 Gerichtsbarkeit und Anzeigepflicht
 
@@ -535,19 +535,19 @@ Hält der ausländische Staat Gegenrecht, so können die Behörden des Bundes na
 
 <sup>1</sup> Der Bundesrat erlässt die Ausführungsvorschriften.
 
-<sup>2</sup> …[^59]
+<sup>2</sup> …[^60]
 
 ###### Art. 44 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 30. Juni 1972[^60] über das Kriegsmaterial wird aufgehoben.
+Das Bundesgesetz vom 30. Juni 1972[^61] über das Kriegsmaterial wird aufgehoben.
 
 ###### Art. 45 Änderung bisherigen Rechts
 
-…[^61]
+…[^62]
 
 ###### Art. 46 Übergangsbestimmungen
 
-<sup>1</sup> …[^62]
+<sup>1</sup> …[^63]
 
 <sup>2</sup> Verträge über die Übertragung von Immaterialgütern, einschliesslich Know-how, oder der Einräumung von Rechten daran, die vor dem Inkrafttreten dieses Gesetzes abgeschlossen wurden, benötigen keine Bewilligung nach diesem Gesetz.
 
@@ -559,7 +559,7 @@ Das Bundesgesetz vom 30. Juni 1972[^60] über das Kriegsmaterial wird aufgehoben
 
 <sup>3</sup> Er regelt den Verkehr mit Schiesspulver, das für zivile Zwecke vorgesehen ist, bis entsprechende gesetzliche Bestimmungen in Kraft getreten sind.
 
-Datum des Inkrafttretens: 1. April 1998[^63]
+Datum des Inkrafttretens: 1. April 1998[^64]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. II 3 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
@@ -596,31 +596,32 @@ Datum des Inkrafttretens: 1. April 1998[^63]
 [^33]: Fassung gemäss Ziff. I 15 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
 [^34]: SR 172.021
 [^35]: Fassung gemäss Ziff. I 6 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
-[^36]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
-[^37]: Fassung gemäss Anhang Ziff. 5 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
-[^38]: Fassung gemäss Ziff. I 17 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^36]: Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 43 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^37]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
+[^38]: Fassung gemäss Anhang Ziff. 5 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
 [^39]: Fassung gemäss Ziff. I 17 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^40]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
-[^41]: Aufgehoben durch Ziff. I 17 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^42]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
-[^43]: SR 311.0
-[^44]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
-[^45]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
-[^46]: Aufgehoben durch Ziff. I 17 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^47]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
-[^48]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
-[^49]: Aufgehoben durch Ziff. I 17 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^50]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
-[^51]: Aufgehoben durch Ziff. I 17 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^52]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
+[^40]: Fassung gemäss Ziff. I 17 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^41]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
+[^42]: Aufgehoben durch Ziff. I 17 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^43]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
+[^44]: SR 311.0
+[^45]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
+[^46]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
+[^47]: Aufgehoben durch Ziff. I 17 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^48]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
+[^49]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
+[^50]: Aufgehoben durch Ziff. I 17 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^51]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
+[^52]: Aufgehoben durch Ziff. I 17 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^53]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
-[^54]: SR 313.0
-[^55]: Fassung gemäss Ziff. I 17 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^56]: SR 312.4
-[^57]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. März 2004 über die Teilung eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (AS 2004 3503; BBl 2002 441).
-[^58]: SR 312.4
-[^59]: Aufgehoben durch Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter (AS 2002 248; BBl 2000 3369).
-[^60]: [AS 1973 108]
-[^61]: Die Änderungen können konsultiert werden unter AS 1998 794.
-[^62]: Aufgehoben durch Ziff. II 23 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^63]: BRB vom 25. Febr. 1998
+[^54]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
+[^55]: SR 313.0
+[^56]: Fassung gemäss Ziff. I 17 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^57]: SR 312.4
+[^58]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. März 2004 über die Teilung eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (AS 2004 3503; BBl 2002 441).
+[^59]: SR 312.4
+[^60]: Aufgehoben durch Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter (AS 2002 248; BBl 2000 3369).
+[^61]: [AS 1973 108]
+[^62]: Die Änderungen können konsultiert werden unter AS 1998 794.
+[^63]: Aufgehoben durch Ziff. II 23 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^64]: BRB vom 25. Febr. 1998
