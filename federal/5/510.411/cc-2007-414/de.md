@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/414"
 title: "Verordnung vom 4. Juli 2007 über den Schutz von Informationen des Bundes (Informationsschutzverordnung, ISchV)"
 short: "ISchV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2007-414-20210101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2007-414-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Schutz von Informationen des Bundes
 
 (Informationsschutzverordnung, ISchV)
 
-vom 4. Juli 2007 (Stand am 1. Januar 2021)
+vom 4. Juli 2007 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -52,7 +52,7 @@ In dieser Verordnung bedeuten:
 - e. Geheimnisträgerin oder Geheimnisträger: Person, der klassifizierte Informationen anvertraut wurden;
 - f. Klassifizieren: eine konkrete Information dem Klassifizierungskatalog (Art. 8) entsprechend beurteilen und mit dem Klassifizierungsvermerk formell kennzeichnen;
 - g. Entklassifizieren: den Klassifizierungsvermerk nach Wegfall der Schutzwürdigkeit streichen;
-- h. Informatik- und Telekommunikationssysteme: Systeme und die auf ihnen vorhandenen Anwendungen und Datensammlungen;
+- h.[^4] Informatik- und Telekommunikationssysteme: Systeme und die auf ihnen vorhandenen Anwendungen und Datenbestände;
 - i. Informatiksicherheit: die Informatiksicherheit stellt die Vertraulichkeit, Verfügbarkeit, Integrität und Nachvollziehbarkeit bei der elektronischen Bearbeitung von Informationen sicher;
 - j. Codierung: Anwendung von Umschreibungen und Decknamen;
 - k. Verschlüsselung: technische Umformung von Klartext, welche eine dem Stand der Technik entsprechende Qualität aufweist.
@@ -110,11 +110,11 @@ Als VERTRAULICH werden Informationen klassifiziert, deren Kenntnisnahme durch Un
 Als INTERN werden Informationen klassifiziert:
 
 - a. deren Kenntnisnahme durch Unberechtigte den Landesinteressen einen Nachteil zufügen kann; und
-- b. die weder als GEHEIM noch als VERTRAULICH klassifiziert werden müssen.[^4]
+- b. die weder als GEHEIM noch als VERTRAULICH klassifiziert werden müssen.[^5]
 
 <sup>2</sup> Als «RESTRICTED» oder gleichwertig klassifizierte Informationen aus dem Ausland werden wie als INTERN klassifizierte Informationen bearbeitet.
 
-###### Art. 8[^5] Klassifizierungskatalog
+###### Art. 8[^6] Klassifizierungskatalog
 
 Die Generalsekretärenkonferenz legt in einem Klassifizierungskatalog fest, wie gewisse häufig anfallende schutzwürdige Informationen des Bundes zu klassifizieren sind.
 
@@ -134,7 +134,7 @@ Personen, die aufgrund ihres Aufgabenbereiches Zugang zu klassifizierten Informa
 - b. zur Geheimhaltung zu verpflichten; und
 - c. entsprechend aus- und weiterzubilden.
 
-<sup>2</sup> Ob sich Geheimnisträgerinnen und Geheimnisträger, die Zugang zu als GEHEIM oder als VERTRAULICH klassifizierten Informationen erhalten sollen, einer Personensicherheitsprüfung unterziehen müssen, richtet sich nach der Verordnung vom 19. Dezember 2001[^6] über die Personensicherheitsprüfungen.
+<sup>2</sup> Ob sich Geheimnisträgerinnen und Geheimnisträger, die Zugang zu als GEHEIM oder als VERTRAULICH klassifizierten Informationen erhalten sollen, einer Personensicherheitsprüfung unterziehen müssen, richtet sich nach der Verordnung vom 19. Dezember 2001[^7] über die Personensicherheitsprüfungen.
 
 ###### Art. 11 Aus- und Weiterbildung
 
@@ -154,7 +154,7 @@ Die Fachkenntnisse von Geheimnisträgerinnen und Geheimnisträgern im Bereich de
 
 <sup>2</sup> Klassifizierte Informationen dürfen nur jenen Personen bekannt gegeben oder zugänglich gemacht werden, die davon Kenntnis haben müssen.
 
-<sup>3</sup> Bei Gesuchen um Zugang zu amtlichen Dokumenten überprüft die zuständige Stelle, unabhängig von einem allfälligen Klassifizierungsvermerk, ob der Zugang nach dem Bundesgesetz vom 17. Dezember 2004[^7] über das Öffentlichkeitsprinzip der Verwaltung zu gewähren, zu beschränken, aufzuschieben oder zu verweigern ist.
+<sup>3</sup> Bei Gesuchen um Zugang zu amtlichen Dokumenten überprüft die zuständige Stelle, unabhängig von einem allfälligen Klassifizierungsvermerk, ob der Zugang nach dem Bundesgesetz vom 17. Dezember 2004[^8] über das Öffentlichkeitsprinzip der Verwaltung zu gewähren, zu beschränken, aufzuschieben oder zu verweigern ist.
 
 <sup>4</sup> Die Bearbeitung klassifizierter Informationen aus dem Ausland richtet sich nach dem entsprechenden Informationsschutzabkommen. Liegt kein solches vor, so richtet sich die Bearbeitung nach den Bearbeitungsvorschriften der mit der ausländischen Klassifizierungsstufe äquivalenten schweizerischen Klassifizierung.
 
@@ -182,11 +182,11 @@ Die Archivierung klassifizierter Informationen richtet sich nach den Vorschrifte
 
 <sup>1</sup> Die Bearbeitung klassifizierter Informationen und der Umgang mit entsprechenden Informationsträgern sind im Anhang geregelt.
 
-<sup>2</sup> Die Generalsekretärenkonferenz erlässt Bearbeitungsvorschriften.[^8]
+<sup>2</sup> Die Generalsekretärenkonferenz erlässt Bearbeitungsvorschriften.[^9]
 
-<sup>3</sup> Sie regelt die vereinfachte Handhabung im Bereich von Informationen der Nachrichtendienste und der Polizei nach deren Bedürfnissen; dabei wahrt sie einen hinreichenden Informationsschutz nach dieser Verordnung.[^9]
+<sup>3</sup> Sie regelt die vereinfachte Handhabung im Bereich von Informationen der Nachrichtendienste und der Polizei nach deren Bedürfnissen; dabei wahrt sie einen hinreichenden Informationsschutz nach dieser Verordnung.[^10]
 
-<sup>4</sup> Die Bearbeitung von als GEHEIM klassifizierten Informationen im Rahmen des Mitberichtsverfahrens nach Artikel 15 RVOG wird von der Bundeskanzlei geregelt; dabei wahrt sie einen hinreichenden Informationsschutz nach dieser Verordnung.[^10]
+<sup>4</sup> Die Bearbeitung von als GEHEIM klassifizierten Informationen im Rahmen des Mitberichtsverfahrens nach Artikel 15 RVOG wird von der Bundeskanzlei geregelt; dabei wahrt sie einen hinreichenden Informationsschutz nach dieser Verordnung.[^11]
 
 # 5. Abschnitt: Sicherheitsorgane
 
@@ -201,7 +201,7 @@ Die Informationsschutzbeauftragten nehmen insbesondere folgende Aufgaben wahr:
 - a. Sie sorgen für die Umsetzung des Informationsschutzes in ihrem Zuständigkeitsbereich.
 - b. Sie kontrollieren periodisch das Vorhandensein und die Vollständigkeit der als GEHEIM klassifizierten Informationsträger.
 
-###### Art. 20[^11] Koordinationsausschuss für den Informationsschutz im Bund
+###### Art. 20[^12] Koordinationsausschuss für den Informationsschutz im Bund
 
 <sup>1</sup> Die Informationsschutzbeauftragten der Departemente und der Bundeskanzlei bilden den Koordinationsausschuss für den Informationsschutz im Bund (Koordinationsausschuss).
 
@@ -213,12 +213,12 @@ Der Koordinationsausschuss hat die folgenden Aufgaben:
 - b. Er sorgt für einen einheitlichen Vollzug des Informationsschutzes im Bund.
 - c. Er koordiniert seine Tätigkeiten mit dem Ausschuss Informatiksicherheit.
 - d. Er stellt die Information der Generalsekretärenkonferenz sicher.
-- e.[^12] Er erstattet der Generalsekretärenkonferenz alle zwei Jahre über strategische Belange des Informationsschutzes Bericht.
+- e.[^13] Er erstattet der Generalsekretärenkonferenz alle zwei Jahre über strategische Belange des Informationsschutzes Bericht.
 - f. Er kann weitere Dienststellen beibeziehen.
 
 <sup>3</sup> Er gibt sich und der Koordinationsstelle im Einvernehmen mit den Departementen und der Bundeskanzlei ein Geschäftsreglement.
 
-###### Art. 20a[^13] Koordinationsstelle für den Informationsschutz im Bund
+###### Art. 20a[^14] Koordinationsstelle für den Informationsschutz im Bund
 
 <sup>1</sup>
 
@@ -230,7 +230,7 @@ Der Koordinationsausschuss wird unterstützt von der Koordinationsstelle. Diese 
 - d. Sie erstellt die notwendigen Ausbildungshilfsmittel.
 - e. Sie kann die in völkerrechtlichen Verträgen vorgesehenen Sicherheitsinspektionen und im Einvernehmen mit den Departementen und der Bundeskanzlei weitere Kontrollen durchführen.
 
-<sup>2</sup> Die Koordinationsstelle ist dem Generalsekretariat des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport administrativ zugeordnet.[^14]
+<sup>2</sup> Die Koordinationsstelle ist dem Generalsekretariat des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport administrativ zugeordnet.[^15]
 
 # 6. Abschnitt: Schlussbestimmungen
 
@@ -244,10 +244,10 @@ Die Departemente und die Bundeskanzlei vollziehen diese Verordnung.
 
 Es werden aufgehoben:
 
-- a. die Verordnung vom 10. Dezember 1990[^15] über die Klassifizierung und Behandlung von Informationen im zivilen Verwaltungsbereich;
-- b. die Verordnung vom 1. Mai 1990[^16] über den Schutz militärischer Informationen (Informationsschutzverordnung).
+- a. die Verordnung vom 10. Dezember 1990[^16] über die Klassifizierung und Behandlung von Informationen im zivilen Verwaltungsbereich;
+- b. die Verordnung vom 1. Mai 1990[^17] über den Schutz militärischer Informationen (Informationsschutzverordnung).
 
-<sup>2</sup> ...[^17]
+<sup>2</sup> …[^18]
 
 ###### Art. 23 Übergangsbestimmungen
 
@@ -259,24 +259,24 @@ Es werden aufgehoben:
 
 <sup>1</sup> Diese Verordnung tritt am 1. August 2007 in Kraft und gilt längstens bis zum 31. Dezember 2011.
 
-<sup>2</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2014 verlängert.[^18]
+<sup>2</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2014 verlängert.[^19]
 
-<sup>3</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2017 verlängert.[^19]
+<sup>3</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2017 verlängert.[^20]
 
-<sup>4</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2020 verlängert.[^20]
+<sup>4</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2020 verlängert.[^21]
 
-<sup>5</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2023 verlängert.[^21]
+<sup>5</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2023 verlängert.[^22]
 
 Anhang
 
-(Art. 18 Abs. 1)[^22]
+(Art. 18 Abs. 1)[^23]
 
 # Bearbeitungsvorschriften
 
 |  | GEHEIM | VERTRAULICH | INTERN | Zuständig |
 |---|---|---|---|---|
 | Erstellung |  |  |  |  |
-| Mittel (vorbehalten bleiben die im Rahmen des Vollzuges der V vom 29. Aug. 1990[^23] über das Geheimschutzverfahren bei Aufträgen mit militärisch klassifiziertem Inhalt vereinbarten Regelungen) | elektronisch: nur mit von der Koordinationsstelle bewilligten Mitteln | elektronisch: nur mit von der Koordinationsstelle bewilligten Mitteln (Ausnahme: Armee) | beliebig | Verfasser |
+| Mittel (vorbehalten bleiben die im Rahmen des Vollzuges der V vom 29. Aug. 1990[^24] über das Geheimschutzverfahren bei Aufträgen mit militärisch klassifiziertem Inhalt vereinbarten Regelungen) | elektronisch: nur mit von der Koordinationsstelle bewilligten Mitteln | elektronisch: nur mit von der Koordinationsstelle bewilligten Mitteln (Ausnahme: Armee) | beliebig | Verfasser |
 | Klassifizierungsvermerk | Vermerk GEHEIM auf jeder Seite | Vermerk VERTRAULICH auf jeder Seite | Vermerk INTERN auf jeder Seite |  |
 | Nummerierung | zwingend | fakultativ | keine |  |
 | Registrierung | Formulare der Koordinationsstelle | Verteiler | fakultativ |  |
@@ -307,23 +307,24 @@ Anhang
 [^1]: SR 172.010
 [^2]: SR 510.10
 [^3]: SR 172.010.1
-[^4]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3207).
+[^4]: Fassung gemäss Anhang 2 Ziff. II 61 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^5]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3207).
-[^6]: [AS 2002 377, 2005 4571, 2006 4177 Art. 13 4705 Ziff. II 1, 2008 4943 Ziff. I 3 5747 Anhang Ziff. 2, 2009 6937 Anhang 4 Ziff. II 2. AS 2011 1031 Art. 31 Abs. 1]. Siehe heute: die V vom 4. März 2011 (SR 120.4).
-[^7]: SR 152.3
-[^8]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3207).
+[^6]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3207).
+[^7]: [AS 2002 377, 2005 4571, 2006 4177 Art. 13 4705 Ziff. II 1, 2008 4943 Ziff. I 3 5747 Anhang Ziff. 2, 2009 6937 Anhang 4 Ziff. II 2. AS 2011 1031 Art. 31 Abs. 1]. Siehe heute: die V vom 4. März 2011 (SR 120.4).
+[^8]: SR 152.3
 [^9]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3207).
-[^10]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3543).
-[^11]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3207).
-[^12]: Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juni 2013 (AS 2013 1341).
-[^13]: Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3207).
-[^14]: Fassung gemäss Anhang Ziff. 2 der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1785).
-[^15]: [AS 1991 44, 1999 2424 Art. 27 Ziff. 1]
-[^16]: [AS 1990 887, 1999 2424 Art. 27 Ziff. 3]
-[^17]: Die Änderungen können unter AS 2007 3401 konsultiert werden.
-[^18]: Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3207).
-[^19]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3543).
-[^20]: Eingefügt durch Ziff. I der V vom 1. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7391).
-[^21]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6011).
-[^22]: Vgl. auch die detaillierten Bearbeitungsvorschriften der Koordinationsstelle (Art. 18 Abs. 2).
-[^23]: SR 510.413
+[^10]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3207).
+[^11]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3543).
+[^12]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3207).
+[^13]: Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juni 2013 (AS 2013 1341).
+[^14]: Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3207).
+[^15]: Fassung gemäss Anhang Ziff. 2 der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1785).
+[^16]: [AS 1991 44, 1999 2424 Art. 27 Ziff. 1]
+[^17]: [AS 1990 887, 1999 2424 Art. 27 Ziff. 3]
+[^18]: Die Änderungen können unter AS 2007 3401 konsultiert werden.
+[^19]: Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3207).
+[^20]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3543).
+[^21]: Eingefügt durch Ziff. I der V vom 1. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7391).
+[^22]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6011).
+[^23]: Vgl. auch die detaillierten Bearbeitungsvorschriften der Koordinationsstelle (Art. 18 Abs. 2).
+[^24]: SR 510.413
