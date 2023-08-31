@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/250"
 title: "Zollverordnung vom 1. November 2006 (ZV)"
 short: "ZV"
 lang: "de"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2007-250-20220601-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2007-250-20230901-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Zollverordnung
 
 (ZV)
 
-vom 1. November 2006 (Stand am 1. Juni 2022)
+vom 1. November 2006 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf das Zollgesetz vom 18. März 2005[^1] (ZG)<br>und auf Artikel 37 Absatz 3 des Bundespersonalgesetzes vom 24. März 2000[^2] (BPG),[^3]
+gestützt auf das Zollgesetz vom 18. März 2005[^1] (ZG) <br>und auf Artikel 37 Absatz 3 des Bundespersonalgesetzes vom 24. März 2000[^2] (BPG),[^3]
 
 verordnet:
 
@@ -683,7 +683,7 @@ Wer über nach Artikel 7 der Verordnung vom 7. Dezember 1998[^28] über die Ein-
 
 <sup>1</sup> Mit der Zollanmeldung muss zusätzlich eine Übersicht über die einzelnen Lagerorte der zu Beginn der Bewirtschaftungsperiode nach Artikel 7 VEAGOG[^30] auf Handelsstufe noch vorhandenen landwirtschaftlichen Erzeugnisse mit genauer Ortsangabe, Warenbezeichnung, Zolltarifnummer und Eigenmasse eingereicht werden.
 
-<sup>2</sup> ...[^31]
+<sup>2</sup> …[^31]
 
 ###### Art. 58 Liste der an Dritte gelieferten Waren (Art. 15 Abs. 2 ZG)
 
@@ -1413,7 +1413,7 @@ Es nimmt eine erneute Überprüfung insbesondere dann vor, wenn:
 - a. sich die Rechtsgrundlagen massgebend ändern; oder
 - b. ein begründeter Verdacht vorliegt, dass der AEO die Voraussetzungen und Kriterien nicht mehr erfüllt.
 
-<sup>3</sup> ...[^94]
+<sup>3</sup> …[^94]
 
 ###### Art. 112r[^95] Sistierung des AEO-Status (Art. 42a ZG)
 
@@ -1480,7 +1480,7 @@ Die Zollstelle kann bei der Beschau von im Reiseverkehr angemeldeter Ware auf da
 
 Die Zollstelle stellt im Reiseverkehr die Veranlagungsverfügung nur für abgabepflichtige Waren aus.
 
-### 5. Abschnitt: Periodische Sammelanmeldung ...[^98]
+### 5. Abschnitt: Periodische Sammelanmeldung …[^98]
 
 ###### Art. 116 Bewilligung (Art. 42 Abs. 1 Bst. c ZG)<sup>[^99]</sup>
 
@@ -2419,7 +2419,7 @@ Der Nachweis der vollständigen oder teilweisen Vernichtung kann erbracht werden
 - b. einer Behörde des Bundes, der Kantone oder der Gemeinden; oder
 - c. einer mit öffentlich-rechtlichen Aufgaben betrauten Person oder Organisation.
 
-## 4. Kapitel: Zollpfandverwertung und Verwertung von Wertpapieren ...[^139]
+## 4. Kapitel: Zollpfandverwertung und Verwertung von Wertpapieren …[^139]
 
 ###### Art. 221[^140] Sofortverwertung (Art. 87 Abs. 2 ZG)
 
@@ -2495,7 +2495,7 @@ Das BAZG kann im Ausland eigene Verbindungsleute einsetzen und mit folgenden Auf
 - b. dem Austausch dieser Informationen mit den Partnerbehörden im Empfangsstaat sowie weiteren Behörden;
 - c. der Förderung der polizeilichen und justiziellen Zusammenarbeit.
 
-<sup>2</sup> ...[^148]
+<sup>2</sup> …[^148]
 
 ###### Art. 222 Durchsuchung von Fahrzeugen und Behältnissen (Art. 100 Abs. 1 Bst. a-c ZG)
 
@@ -2556,12 +2556,9 @@ Es kann die Personalien und die Identität der Person mit Gesichtsbild, Augenfar
 Es kann die Daten über die Identität einer Person durch Abnahme biometrischer Daten festhalten oder ergänzen:
 
 - a.[^151] in den Fällen von Artikel 103 Absatz 1 Buchstaben a und b ZG durch daktyloskopische Daten; die Bearbeitung der Daten richtet sich nach der Verordnung vom 6. Dezember 2013[^152] über die Bearbeitung biometrischer erkennungsdienstlicher Daten;
-- b.
-  in den Fällen von Artikel 103 Absatz 1 Buchstabe a ZG durch:
-  - 1. ein DNA-Profil: die Bearbeitung richtet sich nach dem DNA-Profil-Gesetz vom 20. Juni 2003[^153],
-  - 2.[^154] Gesichtsbilder: die Bearbeitung richtet sich nach der Datenbearbeitungsverordnung EZV vom 4. April 2007[^155].
+- b.[^153] in den Fällen von Artikel 103 Absatz 1 Buchstabe a ZG durch Gesichtsbilder; die Bearbeitung der Daten richtet sich nach der Datenbearbeitungsverordnung für das BAZG vom 23. August 2017[^154].
 
-<sup>4</sup> Sie muss die erhobenen Daten löschen, sobald die Daten in der entsprechenden Datenbank nach Absatz 3 gespeichert worden sind.[^156]
+<sup>4</sup> Sie muss die erhobenen Daten löschen, sobald die Daten in der entsprechenden Datenbank nach Absatz 3 gespeichert worden sind.[^155]
 
 <sup>5</sup> Erhebt das BAZG biometrische Daten nach Absatz 3, ohne ermittelnde Behörde zu sein, ist es verpflichtet, die Löschungsanträge für diese Daten zu stellen, sobald dies nach den massgeblichen nichtzollrechtlichen Erlassen erforderlich ist.
 
@@ -2574,7 +2571,7 @@ Beim Waffengebrauch nach Artikel 106 ZG oder bei der Anwendung polizeilichen Zwa
 - a. Schlag- und Abwehrstöcke;
 - b. Reizstoffe;
 - c. Schusswaffen;
-- d.[^157] nicht tödlich wirkende Destabilisierungsgeräte.
+- d.[^156] nicht tödlich wirkende Destabilisierungsgeräte.
 
 <sup>2</sup>
 
@@ -2592,7 +2589,7 @@ Als Selbstverteidigungs- und Zwangsmittel dürfen namentlich eingesetzt werden:
 
 Folgendes Personal des BAZG ausserhalb des Grenzwachtkorps darf Waffen, andere Selbstverteidigungs- und Zwangsmittel einsetzen:
 
-- a.[^158] das Personal der Hauptabteilung Zollfahndung;
+- a.[^157] das Personal der Hauptabteilung Zollfahndung;
 - b. das im Reiseverkehr eingesetzte Personal;
 - c. das Personal der mobilen Teams für Kontrollen im Zollgebiet oder am Domizil.
 
@@ -2658,7 +2655,7 @@ Weigert sich eine Person, auf die sich ein Ersuchen einer ausländischen Behörd
 
 ###### Art. 235 Höhere Berufsbildung (Art. 130 ZG und Art. 37 Abs. 3 BPG)
 
-<sup>1</sup> Die Oberzolldirektion gilt für die höhere Berufsbildung für das Personal des BAZG als Organisation der Arbeitswelt im Sinne von Artikel 28 Absatz 2 des Berufsbildungsgesetzes vom 13. Dezember 2002[^159].
+<sup>1</sup> Die Oberzolldirektion gilt für die höhere Berufsbildung für das Personal des BAZG als Organisation der Arbeitswelt im Sinne von Artikel 28 Absatz 2 des Berufsbildungsgesetzes vom 13. Dezember 2002[^158].
 
 <sup>2</sup> Sie ist zuständig für den Erlass entsprechender Bestimmungen und regelt namentlich hinsichtlich der eidgenössischen Berufsprüfungen und der eidgenössischen höheren Fachprüfungen für das Personal des BAZG die Zulassungsbedingungen, Lerninhalte, Qualifikationsverfahren, Ausweise und Titel.
 
@@ -2674,13 +2671,13 @@ Zollwiderhandlungen, die bei einer schweizerischen Zollstelle im Ausland verübt
 
 ###### Art. 238 Verfügung über die Leistungspflicht (Art. 117 ZG)
 
-<sup>1</sup> Sind die von einer Widerhandlung betroffenen Zollabgaben und Abgaben nach nichtzollrechtlichen Bundesgesetzen (Art. 90 ZG) nicht bereits anlässlich einer Zollveranlagung veranlagt worden, so wird über die Leistungspflicht nach den Artikeln 12 Absätze 1 und 2 sowie 63 des Bundesgesetzes vom 22. März 1974[^160] über das Verwaltungsstrafrecht (VStrR) verfügt.
+<sup>1</sup> Sind die von einer Widerhandlung betroffenen Zollabgaben und Abgaben nach nichtzollrechtlichen Bundesgesetzen (Art. 90 ZG) nicht bereits anlässlich einer Zollveranlagung veranlagt worden, so wird über die Leistungspflicht nach den Artikeln 12 Absätze 1 und 2 sowie 63 des Bundesgesetzes vom 22. März 1974[^159] über das Verwaltungsstrafrecht (VStrR) verfügt.
 
 <sup>2</sup> Der oder dem Beschuldigten wird die Verfügung über die Leistungspflicht in der Regel gleichzeitig mit dem Schlussprotokoll eröffnet.
 
 ###### Art. 239 Feststellungsverfügung (Art. 117 ZG)
 
-<sup>1</sup> Ist die oder der Beschuldigte nicht als leistungspflichtig gemäss Artikel 12 Absätze 1 und 2 VStrR[^161] erklärt worden oder anerkennt er oder sie im Falle von blossem Bannbruch oder von blosser Ordnungswidrigkeit die im Schlussprotokoll angegebene zolltarifarische Einreihung, die Menge oder den Wert nicht, so kann sie oder er innerhalb der nach Artikel 61 Absatz 3 VStrR massgeblichen Frist eine Feststellungsverfügung beantragen.
+<sup>1</sup> Ist die oder der Beschuldigte nicht als leistungspflichtig gemäss Artikel 12 Absätze 1 und 2 VStrR[^160] erklärt worden oder anerkennt er oder sie im Falle von blossem Bannbruch oder von blosser Ordnungswidrigkeit die im Schlussprotokoll angegebene zolltarifarische Einreihung, die Menge oder den Wert nicht, so kann sie oder er innerhalb der nach Artikel 61 Absatz 3 VStrR massgeblichen Frist eine Feststellungsverfügung beantragen.
 
 <sup>2</sup> Fällt eine solidarische Leistungspflicht der oder des Beschuldigten nach Artikel 12 Absatz 3 VStrR in Betracht, so wird von Amtes wegen eine Feststellungsverfügung erlassen.
 
@@ -2688,7 +2685,7 @@ Zollwiderhandlungen, die bei einer schweizerischen Zollstelle im Ausland verübt
 
 Wird der Bannbruch nach der Zollveranlagung der Ware festgestellt und wird diese auf behördliche Anordnung zurückgewiesen oder vernichtet, so werden die bereits bezahlten Zollabgaben zurückerstattet.
 
-###### Art. 240a[^162] Ordnungswidrigkeiten (Art. 127 Abs. 1 Bst. a ZG)
+###### Art. 240a[^161] Ordnungswidrigkeiten (Art. 127 Abs. 1 Bst. a ZG)
 
 Sofern nicht der Tatbestand einer Zollwiderhandlung erfüllt ist, wird nach Artikel 127 Absatz 1 Buchstabe a ZG bestraft, wer:
 
@@ -2696,46 +2693,46 @@ Sofern nicht der Tatbestand einer Zollwiderhandlung erfüllt ist, wird nach Arti
 - b. zollpflichtige Waren mit einer falschen Tarifnummer anmeldet, wenn die richtige Tarifnummer zu einer gleichen oder tieferen Zollabgabe führt;
 - c. im grenzüberschreitenden Luftverkehr einen Flugplatz benutzt, für dessen Benutzung das BAZG keine Bewilligung ausgestellt hat;
 - d. mit einem Fahrzeug die Zollgrenze nicht über eine vom BAZG für diese Fahrt als zulässig bezeichnete Zollstrasse überquert;
-- e. die Vorschriften der Artikel 5–12 der Verordnung vom 12. Oktober 2011[^163] über die Statistik des Aussenhandels missachtet;
+- e. die Vorschriften der Artikel 5–12 der Verordnung vom 12. Oktober 2011[^162] über die Statistik des Aussenhandels missachtet;
 - f. die vom BAZG gesetzten Fristen nicht einhält;
 - g. die Hinweispflicht nach Artikel 61 missachtet;
 - h. die Aufbewahrungsvorschriften für Daten und Dokumente nach den Artikeln 94–98 nicht einhält;
 - i. Waren in offenen Zolllagern oder Zollfreilagern in unzulässiger Weise bearbeitet (Art. 161 und 181);
 - j. die nach dieser Verordnung in Bewilligungen, Vereinbarungen oder Verwendungsverpflichtungen festgesetzten Bedingungen und Auflagen nicht einhält.
 
-###### Art. 240b[^164] Zuständigkeiten (Art. 128 ZG)
+###### Art. 240b[^163] Zuständigkeiten (Art. 128 ZG)
 
 <sup>1</sup> Zuständig für die Strafverfolgung ist die Hauptabteilung Zollfahndung.
 
-<sup>2</sup> Jede Dienststelle des BAZG ist in ihrem Aufgabenbereich zuständig für den Erlass von Strafbescheiden im abgekürzten Verfahren nach Artikel 65 Absatz 1 VStrR[^165].
+<sup>2</sup> Jede Dienststelle des BAZG ist in ihrem Aufgabenbereich zuständig für den Erlass von Strafbescheiden im abgekürzten Verfahren nach Artikel 65 Absatz 1 VStrR[^164].
 
 # 6. Titel: Schlussbestimmungen
 
-###### Art. 241 Änderung von Anhängen, Anlagen und Beilagen völkerrechtlicher Verträge (Art. 48a Abs. 1 RVOG<sup>[^166]</sup>)
+###### Art. 241 Änderung von Anhängen, Anlagen und Beilagen völkerrechtlicher Verträge (Art. 48a Abs. 1 RVOG<sup>[^165]</sup>)
 
 Das EFD ist ermächtigt, die Änderungen bestehender Anhänge, Anlagen und Beilagen folgender völkerrechtlicher Verträge zu genehmigen:
 
-- 1. Internationales Übereinkommen vom 21. Oktober 1982[^167] zur Harmonisierung der Warenkontrollen an den Grenzen;
-- 2. Internationales Übereinkommen vom 18. Mai 1973[^168] zur Vereinfachung und Harmonisierung der Zollverfahren;
-- 3. Übereinkommen vom 26. Juni 1990[^169] über die vorübergehende Verwendung;
-- 4. Zollabkommen vom 6. Dezember 1961[^170] über das Carnet A.T.A für die vorübergehende Einfuhr von Waren;
-- 5. Zollabkommen vom 2. Dezember 1972[^171] über Behälter von 1972;
-- 6. Zollabkommen vom 4. Juni 1954[^172] über die vorübergehende Einfuhr privater Strassenfahrzeuge;
-- 7. Zollabkommen vom 18. Mai 1956[^173] über die vorübergehende Einfuhr von Wasserfahrzeugen und Luftfahrzeugen zum eigenen Gebrauch;
-- 8. Zollabkommen vom 14. November 1975[^174] über den internationalen Warentransport mit Carnets TIR;
-- 9. Zollabkommen vom 18. Mai 1956[^175] über die vorübergehende Einfuhr gewerblicher Strassenfahrzeuge;
-- 10. Protokoll vom 26. Juni 1999[^176] zur Änderung des internationalen Übereinkommens vom 18. Mai 1973 zur Vereinfachung und Harmonisierung der Zollverfahren.
+- 1. Internationales Übereinkommen vom 21. Oktober 1982[^166] zur Harmonisierung der Warenkontrollen an den Grenzen;
+- 2. Internationales Übereinkommen vom 18. Mai 1973[^167] zur Vereinfachung und Harmonisierung der Zollverfahren;
+- 3. Übereinkommen vom 26. Juni 1990[^168] über die vorübergehende Verwendung;
+- 4. Zollabkommen vom 6. Dezember 1961[^169] über das Carnet A.T.A für die vorübergehende Einfuhr von Waren;
+- 5. Zollabkommen vom 2. Dezember 1972[^170] über Behälter von 1972;
+- 6. Zollabkommen vom 4. Juni 1954[^171] über die vorübergehende Einfuhr privater Strassenfahrzeuge;
+- 7. Zollabkommen vom 18. Mai 1956[^172] über die vorübergehende Einfuhr von Wasserfahrzeugen und Luftfahrzeugen zum eigenen Gebrauch;
+- 8. Zollabkommen vom 14. November 1975[^173] über den internationalen Warentransport mit Carnets TIR;
+- 9. Zollabkommen vom 18. Mai 1956[^174] über die vorübergehende Einfuhr gewerblicher Strassenfahrzeuge;
+- 10. Protokoll vom 26. Juni 1999[^175] zur Änderung des internationalen Übereinkommens vom 18. Mai 1973 zur Vereinfachung und Harmonisierung der Zollverfahren.
 
-###### Art. 242 Genehmigung von Vereinbarungen über nebeneinander liegende Grenzabfertigungsstellen (Art. 48a Abs. 1 RVOG<sup>[^177]</sup>)
+###### Art. 242 Genehmigung von Vereinbarungen über nebeneinander liegende Grenzabfertigungsstellen (Art. 48a Abs. 1 RVOG<sup>[^176]</sup>)
 
 Das EFD ist ermächtigt, Vereinbarungen über nebeneinander liegende Grenzabfertigungsstellen gestützt auf die folgenden völkerrechtlichen Verträge zu genehmigen:
 
-- 1. Abkommen vom 1. Juni 1961[^178] zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Errichtung nebeneinander liegender Grenzabfertigungsstellen und die Grenzabfertigung in Verkehrsmitteln während der Fahrt;
-- 2. Abkommen vom 2. September 1963[^179] zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Errichtung nebeneinander liegender Grenzabfertigungsstellen und die Grenzabfertigung in Verkehrsmitteln während der Fahrt;
-- 3. Abkommen vom 28. September 1960[^180] zwischen der Schweiz und Frankreich über die nebeneinander liegenden Grenzabfertigungsstellen und die Grenzabfertigung während der Fahrt;
-- 4. Abkommen vom 11. März 1961[^181] zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die nebeneinander liegenden Grenzabfertigungsstellen und die Grenzabfertigung während der Fahrt.
+- 1. Abkommen vom 1. Juni 1961[^177] zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Errichtung nebeneinander liegender Grenzabfertigungsstellen und die Grenzabfertigung in Verkehrsmitteln während der Fahrt;
+- 2. Abkommen vom 2. September 1963[^178] zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Errichtung nebeneinander liegender Grenzabfertigungsstellen und die Grenzabfertigung in Verkehrsmitteln während der Fahrt;
+- 3. Abkommen vom 28. September 1960[^179] zwischen der Schweiz und Frankreich über die nebeneinander liegenden Grenzabfertigungsstellen und die Grenzabfertigung während der Fahrt;
+- 4. Abkommen vom 11. März 1961[^180] zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die nebeneinander liegenden Grenzabfertigungsstellen und die Grenzabfertigung während der Fahrt.
 
-###### Art. 242a[^182] Vollzugsbestimmungen (Art. 130 ZG)
+###### Art. 242a[^181] Vollzugsbestimmungen (Art. 130 ZG)
 
 Das EFD ist ermächtigt, Vollzugsbestimmungen zu dieser Verordnung zu erlassen.
 
@@ -2751,15 +2748,15 @@ Bei Einfuhren landwirtschaftlicher Erzeugnisse, für die Kontingentszollansätze
 
 ###### Art. 245 Übergangsbestimmungen zur passiven Veredelung von <br>landwirtschaftlichen Erzeugnissen und Grundstoffen (Art. 132 Abs. 7 ZG)
 
-<sup>1</sup> Als landwirtschaftliche Erzeugnisse und Grundstoffe nach Artikel 132 Absatz 7 ZG gelten im Zollgebiet produzierte verwertbare Erzeugnisse aus Pflanzenbau und Nutztierhaltung im Sinne von Artikel 3 Absatz 1 Buchstabe a des Landwirtschaftsgesetzes vom 29. April 1998[^183].
+<sup>1</sup> Als landwirtschaftliche Erzeugnisse und Grundstoffe nach Artikel 132 Absatz 7 ZG gelten im Zollgebiet produzierte verwertbare Erzeugnisse aus Pflanzenbau und Nutztierhaltung im Sinne von Artikel 3 Absatz 1 Buchstabe a des Landwirtschaftsgesetzes vom 29. April 1998[^182].
 
 <sup>2</sup> Die Oberzolldirektion unterbreitet ein Gesuch um Erteilung einer Bewilligung den betroffenen Organisationen und Bundesstellen zur Stellungnahme, wenn es für die Beurteilung der Voraussetzungen nach Artikel 132 Absatz 7 ZG oder nach Artikel 46 Absatz 2 dieser Verordnung erforderlich ist.
 
-###### Art. 246[^184] Übergangsbestimmung zur Änderung vom 27. Juni 2012<br>für die Schweizerische Post und die Konzessionäre
+###### Art. 246[^183] Übergangsbestimmung zur Änderung vom 27. Juni 2012<br>für die Schweizerische Post und die Konzessionäre
 
-Briefpostsendungen und Pakete, die von der Schweizerischen Post im Rahmen des Universaldienstes (Art. 3 und 4 des Postgesetzes vom 30. April 1997[^185]) oder von privaten Anbieterinnen und Anbietern im Rahmen ihrer Konzession befördert werden, dürfen bis zum 30. Juni 2013 nach dem bisherigen Recht angemeldet werden.
+Briefpostsendungen und Pakete, die von der Schweizerischen Post im Rahmen des Universaldienstes (Art. 3 und 4 des Postgesetzes vom 30. April 1997[^184]) oder von privaten Anbieterinnen und Anbietern im Rahmen ihrer Konzession befördert werden, dürfen bis zum 30. Juni 2013 nach dem bisherigen Recht angemeldet werden.
 
-###### Art. 246a[^186] Übergangsbestimmungen zur Änderung vom 18. November 2015
+###### Art. 246a[^185] Übergangsbestimmungen zur Änderung vom 18. November 2015
 
 <sup>1</sup> Auf Anträge auf Erteilung des AEO-Status, die vor Inkrafttreten der Änderung vom 18. November 2015 eingereicht wurden, findet das neue Recht Anwendung.
 
@@ -2781,7 +2778,7 @@ Die Lagerhalterin oder der Lagerhalter muss die folgenden Anforderungen spätest
 
 ###### Art. 247 Inkrafttreten
 
-Diese Verordnung tritt zusammen mit dem Zollgesetz vom 18. März 2005 in Kraft.[^187]
+Diese Verordnung tritt zusammen mit dem Zollgesetz vom 18. März 2005 in Kraft.[^186]
 
 Anhang 1
 
@@ -2823,12 +2820,12 @@ Anhang 2
 
 Als sensible Waren gelten:
 
-- 1. ...
-- 2. Tiere und Pflanzen, Teile solcher Tiere und Pflanzen sowie Erzeugnisse, die daraus hergestellt sind, nach Artikel 1 der Verordnung vom 4. September 2013[^188] über den Verkehr mit Tieren und Pflanzen geschützter Arten
-- 3. Kriegsmaterial nach Artikel 5 des Kriegsmaterialgesetzes vom 13. Dezember 1996[^189]
-- 4. Waffen, Waffenzubehör und Munition nach Artikel 4 des Waffengesetzes vom 20. Juni 1997[^190]
+- 1. …
+- 2. Tiere und Pflanzen, Teile solcher Tiere und Pflanzen sowie Erzeugnisse, die daraus hergestellt sind, nach Artikel 1 der Verordnung vom 4. September 2013[^187] über den Verkehr mit Tieren und Pflanzen geschützter Arten
+- 3. Kriegsmaterial nach Artikel 5 des Kriegsmaterialgesetzes vom 13. Dezember 1996[^188]
+- 4. Waffen, Waffenzubehör und Munition nach Artikel 4 des Waffengesetzes vom 20. Juni 1997[^189]
 - 5.
-  folgende Waren im Sinne des ZTG[^191]:
+  folgende Waren im Sinne des ZTG[^190]:
   - – alkoholische Getränke der Tarifnummern 2204–2208
   - – Tabakfabrikate der Tarifnummern 2402 und 2403
   - – Banknoten und Wertpapiere der Tarifnummer 4907
@@ -2841,14 +2838,14 @@ Als sensible Waren gelten:
   - – Möbel der Tarifnummern 9401 und 9403
   - – Kunstgegenstände, Sammlungsstücke und Antiquitäten der Tarifnummern 9701–9706
 - 6. Zur Ausfuhr veranlagte Waren nach Artikel 65 Absatz 2 ZG
-- 7. Nukleare Güter und radioaktive Abfälle nach Artikel 3 Buchstaben h und i des Kernenergiegesetzes vom 21. März 2003[^192]
-- 8. Betäubungsmittel nach Artikel 1 des Betäubungsmittelgesetzes vom 3. Oktober 1951[^193]
-- 9. Vorläuferchemikalien und andere Chemikalien nach den Artikeln 1 und 2 der Vorläuferverordnung Swissmedic vom 8. November 1996[^194]
-- 10. Arzneimittel nach Artikel 4 Absatz 1 Buchstabe a des Heilmittelgesetzes vom 15. Dezember 2000[^195]
-- 11. Sprengstoffe, Zündmittel, pyrotechnische Gegenstände und Schiesspulver nach den Artikeln 5, 6, 7 und 7*a* des Sprengstoffgesetzes vom 25. März 1977[^196]
-- 12. Güter nach Artikel 3 der Güterkontrollverordnung vom 25. Juni 1997[^197]
-- 13. Waren, für die der Bundesrat Zwangsmassnahmen nach Artikel 184 Absatz 3 der Bundesverfassung[^198] und nach Artikel 2 des Embargogesetzes vom 22. März 2002[^199] erlassen hat
-- 14. Kulturgüter nach Artikel 2 Absatz 1 des Kulturgütertransfergesetzes vom 20. Juni 2003[^200]
+- 7. Nukleare Güter und radioaktive Abfälle nach Artikel 3 Buchstaben h und i des Kernenergiegesetzes vom 21. März 2003[^191]
+- 8. Betäubungsmittel nach Artikel 1 des Betäubungsmittelgesetzes vom 3. Oktober 1951[^192]
+- 9. Vorläuferchemikalien und andere Chemikalien nach den Artikeln 1 und 2 der Vorläuferverordnung Swissmedic vom 8. November 1996[^193]
+- 10. Arzneimittel nach Artikel 4 Absatz 1 Buchstabe a des Heilmittelgesetzes vom 15. Dezember 2000[^194]
+- 11. Sprengstoffe, Zündmittel, pyrotechnische Gegenstände und Schiesspulver nach den Artikeln 5, 6, 7 und 7*a* des Sprengstoffgesetzes vom 25. März 1977[^195]
+- 12. Güter nach Artikel 3 der Güterkontrollverordnung vom 25. Juni 1997[^196]
+- 13. Waren, für die der Bundesrat Zwangsmassnahmen nach Artikel 184 Absatz 3 der Bundesverfassung[^197] und nach Artikel 2 des Embargogesetzes vom 22. März 2002[^198] erlassen hat
+- 14. Kulturgüter nach Artikel 2 Absatz 1 des Kulturgütertransfergesetzes vom 20. Juni 2003[^199]
 
 Anhang 3
 
@@ -2858,24 +2855,24 @@ Anhang 3
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 10. Juli 1926[^201] zum Zollgesetz
-- 2. Verordnung vom 3. Februar 1999[^202] über die Zollabfertigung mit elektronischer Datenübermittlung
-- 3. Bundesratsbeschlüsse vom 29. April 1892[^203], 15. Juni 1892[^204] und 3. März 1911[^205] über den Ausschluss von Samnaun und Sampuoir aus der Zolllinie
-- 4. Bundesratsbeschluss vom 21. Juli 1942[^206] betreffend Ermächtigung des Eidgenössischen Finanz- und Zolldepartements zur Schaffung unterschiedlicher Ansätze für gewisse Waren
-- 5. Verordnung vom 13. Januar 1993[^207] über das Zollverfahren für zugelassene Versender und Empfänger
-- 6. Verordnung vom 17. Mai 1995[^208] über das Zollverfahren für offene Zolllager
-- 7. Verordnung vom 30. Januar 2002[^209] über Abgabenerleichterungen im Reisendenverkehr
-- 8. Verordnung vom 19. Juli 1960[^210] über die Zwischenabfertigung von Strassenfahrzeugen
-- 9. Eisenbahnzollordnung vom 6. Dezember 1926[^211]
-- 10. Schiffszollordnung vom 1. November 1940[^212]
-- 11. Luftzollordnung vom 7. Juli 1950[^213]
-- 12. Postzollordnung vom 2. Februar 1972[^214]
-- 13. Bundesratsbeschluss vom 28. September 1962[^215] über Zollerleichterungen für frische Milch aus der ausländischen Wirtschaftszone
-- 14. Bundesratsbeschluss vom 26. August 1958[^216] über die Einfuhr von Leuchtgas in die schweizerische Wirtschaftszone
-- 15. Bundesratsbeschluss vom 21. Februar 1968[^217] über die zinsfreie Transitlagerung von Waren in den Rheinhäfen
-- 16. Verordnung vom 9. Mai 1990[^218] über Vereinfachungen im Zollverfahren
-- 17. Verordnung vom 18. Mai 2005[^219] über die Zuständigkeit der Oberzolldirektion im Bereich der höheren Berufsbildung für das Personal der EZV
-- 18. Bundesratsbeschluss vom 31. Mai 1966[^220] über die Zollfreiheit von Treibstoffen für nichtgewerbsmässige Auslandflüge
+- 1. Verordnung vom 10. Juli 1926[^200] zum Zollgesetz
+- 2. Verordnung vom 3. Februar 1999[^201] über die Zollabfertigung mit elektronischer Datenübermittlung
+- 3. Bundesratsbeschlüsse vom 29. April 1892[^202], 15. Juni 1892[^203] und 3. März 1911[^204] über den Ausschluss von Samnaun und Sampuoir aus der Zolllinie
+- 4. Bundesratsbeschluss vom 21. Juli 1942[^205] betreffend Ermächtigung des Eidgenössischen Finanz- und Zolldepartements zur Schaffung unterschiedlicher Ansätze für gewisse Waren
+- 5. Verordnung vom 13. Januar 1993[^206] über das Zollverfahren für zugelassene Versender und Empfänger
+- 6. Verordnung vom 17. Mai 1995[^207] über das Zollverfahren für offene Zolllager
+- 7. Verordnung vom 30. Januar 2002[^208] über Abgabenerleichterungen im Reisendenverkehr
+- 8. Verordnung vom 19. Juli 1960[^209] über die Zwischenabfertigung von Strassenfahrzeugen
+- 9. Eisenbahnzollordnung vom 6. Dezember 1926[^210]
+- 10. Schiffszollordnung vom 1. November 1940[^211]
+- 11. Luftzollordnung vom 7. Juli 1950[^212]
+- 12. Postzollordnung vom 2. Februar 1972[^213]
+- 13. Bundesratsbeschluss vom 28. September 1962[^214] über Zollerleichterungen für frische Milch aus der ausländischen Wirtschaftszone
+- 14. Bundesratsbeschluss vom 26. August 1958[^215] über die Einfuhr von Leuchtgas in die schweizerische Wirtschaftszone
+- 15. Bundesratsbeschluss vom 21. Februar 1968[^216] über die zinsfreie Transitlagerung von Waren in den Rheinhäfen
+- 16. Verordnung vom 9. Mai 1990[^217] über Vereinfachungen im Zollverfahren
+- 17. Verordnung vom 18. Mai 2005[^218] über die Zuständigkeit der Oberzolldirektion im Bereich der höheren Berufsbildung für das Personal der EZV
+- 18. Bundesratsbeschluss vom 31. Mai 1966[^219] über die Zollfreiheit von Treibstoffen für nichtgewerbsmässige Auslandflüge
 
 Anhang 4
 
@@ -2885,7 +2882,7 @@ Anhang 4
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^221]
+…[^220]
 
 Anhang 5
 
@@ -2895,12 +2892,12 @@ Anhang 5
 
 | schweizerisches Recht | liechtensteinisches Recht |
 |---|---|
-| Art. 662–670 Obligationenrecht[^222] | Art. 1048–1121 Personen- und <br>Gesellschaftsrecht[^223] |
+| Art. 662–670 Obligationenrecht[^221] | Art. 1048–1121 Personen- und <br>Gesellschaftsrecht[^222] |
 | Art. 957–963 Obligationenrecht | Art. 1045–1062*a* Personen- und <br>Gesellschaftsrecht |
-| Geschäftsbücherverordnung <br>vom 24. April 2002[^224] | Art. 5–15 Verordnung zum Personen- und Gesellschaftsrecht[^225] |
-| Art. 166 und 190–193 SchKG[^226] | Art. 6–9 Konkursordnung[^227] |
-| Art. 293 SchKG | Art. 1–3 Nachlassvertragsgesetz[^228] |
-| Art. 96–98 ZV | Art. 2*a* Kundmachungsgesetz[^229] i. V. m. Art. 96–98 ZV |
+| Geschäftsbücherverordnung <br>vom 24. April 2002[^223] | Art. 5–15 Verordnung zum Personen- und Gesellschaftsrecht[^224] |
+| Art. 166 und 190–193 SchKG[^225] | Art. 6–9 Konkursordnung[^226] |
+| Art. 293 SchKG | Art. 1–3 Nachlassvertragsgesetz[^227] |
+| Art. 96–98 ZV | Art. 2*a* Kundmachungsgesetz[^228] i. V. m. Art. 96–98 ZV |
 
 Anhang 6
 
@@ -2924,7 +2921,7 @@ Anhang 6
 | 1103.1199, 1919 1104.1919, 2913, 2918 | Andere Mahlprodukte von Weizen, Dinkel Roggen und Mengkorn |
 | 1104.3089 | Keime von Weizen, Roggen und Mengkorn |
 
-**Milchgrundstoffe und Getreidegrundstoffe, für die das Bewilligungsverfahren nach Artikel 165***a***gilt Anhang 6**
+**Milchgrundstoffe und Getreidegrundstoffe, für die das Bewilligungsverfahren nach Artikel 165***a***gilt****Anhang 6**
 
 [^1]: SR 631.0
 [^2]: SR 172.220.1
@@ -3078,80 +3075,79 @@ Anhang 6
 [^150]: Eingefügt durch Anhang Ziff. 3 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
 [^151]: Fassung gemäss Anhang Ziff. 3 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
 [^152]: SR 361.3
-[^153]: SR 363
-[^154]: Fassung gemäss Art. 14 der Datenbearbeitungsverordnung EZV vom 4. April 2007, in Kraft seit 1. Mai 2007 (AS 2007 1715).
-[^155]: SR 631.061
-[^156]: Fassung gemäss Anhang Ziff. 3 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
-[^157]: Eingefügt durch Anhang Ziff. 2 der Zwangsanwendungsverordnung vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5475).
-[^158]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4671).
-[^159]: SR 412.10
+[^153]: Fassung gemäss Anhang 2 Ziff. II 69 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^154]: SR 631.061
+[^155]: Fassung gemäss Anhang Ziff. 3 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
+[^156]: Eingefügt durch Anhang Ziff. 2 der Zwangsanwendungsverordnung vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5475).
+[^157]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4671).
+[^158]: SR 412.10
+[^159]: SR 313.0
 [^160]: SR 313.0
-[^161]: SR 313.0
-[^162]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
-[^163]: SR 632.14
-[^164]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4671).
-[^165]: SR 313.0
-[^166]: Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997 (SR 172.010)
-[^167]: SR 0.631.122
-[^168]: SR 0.631.20
-[^169]: SR 0.631.24
-[^170]: SR 0.631.244.57
-[^171]: SR 0.631.250.112
-[^172]: SR 0.631.251.4
-[^173]: SR 0.631.251.7
-[^174]: SR 0.631.252.512
-[^175]: SR 0.631.252.52
-[^176]: SR 0.631.21
-[^177]: SR 172.010
-[^178]: SR 0.631.252.913.690
-[^179]: SR 0.631.252.916.320
-[^180]: SR 0.631.252.934.95
-[^181]: SR 0.631.252.945.460
-[^182]: Eingefügt durch Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juni 2009 (AS 2009 1661).
-[^183]: SR 910.1
-[^184]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
-[^185]: [AS 1997 2452, 2000 2355 Anhang Ziff. 23, 2003 4297, 2006 2197 Anhang Ziff. 85, 2007 5645. AS 2012 4993 Anhang Ziff. I]. Siehe heute: das Postgesetz vom 17. Dez. 2010 (SR 783.1).
-[^186]: Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
-[^187]: Am 1. Mai 2007.
-[^188]: SR 453.0
-[^189]: SR 514.51
-[^190]: SR 514.54
-[^191]: SR 632.10
-[^192]: SR 732.1
-[^193]: SR 812.121
-[^194]: [AS 1997 211, 2001 3159 3160, 2005 4839, 2010 1239. AS 2011 2561 Art. 86]. Siehe heute: die V vom 25. Mai 2011 über die Betäubungsmittelkontrolle (SR 812.121.1).
-[^195]: SR 812.21
-[^196]: SR 941.41
-[^197]: SR 946.202.1
-[^198]: SR 101
-[^199]: SR 946.231
-[^200]: SR 444.1
-[^201]: [BS 6 514; AS 1957 1002, 1960 261, 1961 1178, 1965 915, 1972 156, 1973 651, 1974 1949, 1993 1054, 1995 1818, 1997 1630 2779 Ziff. II 35, 1999 704 Ziff. II 15, 2001 267 Art. 33 Ziff. 3, 2002 326 328 Anhang 2 Ziff. 1]
-[^202]: [AS 1999 1300]
+[^161]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
+[^162]: SR 632.14
+[^163]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4671).
+[^164]: SR 313.0
+[^165]: Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997 (SR 172.010)
+[^166]: SR 0.631.122
+[^167]: SR 0.631.20
+[^168]: SR 0.631.24
+[^169]: SR 0.631.244.57
+[^170]: SR 0.631.250.112
+[^171]: SR 0.631.251.4
+[^172]: SR 0.631.251.7
+[^173]: SR 0.631.252.512
+[^174]: SR 0.631.252.52
+[^175]: SR 0.631.21
+[^176]: SR 172.010
+[^177]: SR 0.631.252.913.690
+[^178]: SR 0.631.252.916.320
+[^179]: SR 0.631.252.934.95
+[^180]: SR 0.631.252.945.460
+[^181]: Eingefügt durch Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juni 2009 (AS 2009 1661).
+[^182]: SR 910.1
+[^183]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
+[^184]: [AS 1997 2452, 2000 2355 Anhang Ziff. 23, 2003 4297, 2006 2197 Anhang Ziff. 85, 2007 5645. AS 2012 4993 Anhang Ziff. I]. Siehe heute: das Postgesetz vom 17. Dez. 2010 (SR 783.1).
+[^185]: Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^186]: Am 1. Mai 2007.
+[^187]: SR 453.0
+[^188]: SR 514.51
+[^189]: SR 514.54
+[^190]: SR 632.10
+[^191]: SR 732.1
+[^192]: SR 812.121
+[^193]: [AS 1997 211, 2001 3159 3160, 2005 4839, 2010 1239. AS 2011 2561 Art. 86]. Siehe heute: die V vom 25. Mai 2011 über die Betäubungsmittelkontrolle (SR 812.121.1).
+[^194]: SR 812.21
+[^195]: SR 941.41
+[^196]: SR 946.202.1
+[^197]: SR 101
+[^198]: SR 946.231
+[^199]: SR 444.1
+[^200]: [BS 6 514; AS 1957 1002, 1960 261, 1961 1178, 1965 915, 1972 156, 1973 651, 1974 1949, 1993 1054, 1995 1818, 1997 1630 2779 Ziff. II 35, 1999 704 Ziff. II 15, 2001 267 Art. 33 Ziff. 3, 2002 326 328 Anhang 2 Ziff. 1]
+[^201]: [AS 1999 1300]
+[^202]: In der AS nicht veröffentlicht.
 [^203]: In der AS nicht veröffentlicht.
 [^204]: In der AS nicht veröffentlicht.
-[^205]: In der AS nicht veröffentlicht.
-[^206]: [BS 6 612; AS 1951 968 Art. 4]
-[^207]: [AS 1993 393]
-[^208]: [AS 1995 1821]
-[^209]: [AS 2002 328]
-[^210]: [AS 1960 921, 2002 1365]
-[^211]: [BS 6 643; AS 1972 877, 1978 1913, 1999 704 Ziff. II 16]
-[^212]: [BS 6 685; AS 1951 968 Art. 3, 4, 1965 1246]
-[^213]: [AS 1950 623, 1951 968 Art. 3, 1961 326, 1990 1645, 1998 1533]
-[^214]: [AS 1972 337, 1981 621, 1997 2779 Ziff. II 36, 2002 1366]
-[^215]: [AS 1962 1113]
-[^216]: [AS 1958 590]
-[^217]: [AS 1968 354]
-[^218]: [AS 1990 846]
-[^219]: [AS 2005 2205]
-[^220]: [AS 1966 753, 1987 2367]
-[^221]: Die Änderungen können unter AS 2007 1469 konsultiert werden.
-[^222]: SR 220
-[^223]: LR 216.0
-[^224]: SR 221.431
-[^225]: LR 216.01
-[^226]: SR 281.1
-[^227]: LR 282.0
-[^228]: LR 284.0
-[^229]: LR 170.550
+[^205]: [BS 6 612; AS 1951 968 Art. 4]
+[^206]: [AS 1993 393]
+[^207]: [AS 1995 1821]
+[^208]: [AS 2002 328]
+[^209]: [AS 1960 921, 2002 1365]
+[^210]: [BS 6 643; AS 1972 877, 1978 1913, 1999 704 Ziff. II 16]
+[^211]: [BS 6 685; AS 1951 968 Art. 3, 4, 1965 1246]
+[^212]: [AS 1950 623, 1951 968 Art. 3, 1961 326, 1990 1645, 1998 1533]
+[^213]: [AS 1972 337, 1981 621, 1997 2779 Ziff. II 36, 2002 1366]
+[^214]: [AS 1962 1113]
+[^215]: [AS 1958 590]
+[^216]: [AS 1968 354]
+[^217]: [AS 1990 846]
+[^218]: [AS 2005 2205]
+[^219]: [AS 1966 753, 1987 2367]
+[^220]: Die Änderungen können unter AS 2007 1469 konsultiert werden.
+[^221]: SR 220
+[^222]: LR 216.0
+[^223]: SR 221.431
+[^224]: LR 216.01
+[^225]: SR 281.1
+[^226]: LR 282.0
+[^227]: LR 284.0
+[^228]: LR 170.550
