@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/596"
 title: "Legge federale del 19 giugno 2015 sui sistemi d'informazione della Confederazione nel campo dello sport (LSISpo)"
 short: "LSISpo"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/596/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2016-596-20220101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/596/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2016-596-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale*<br>*sui sistemi d’informazione della Confederazione<br>nel cam
 
 (LSISpo)
 
-del 19 giugno 2015 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 19 giugno 2015 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -30,10 +30,10 @@ decreta:
 
 <sup>1</sup>
 
-La presente legge disciplina il trattamento dei dati personali (dati), compresi i dati personali degni di particolare protezione e i profili della personalità, nei sistemi d’informazione dell’Ufficio federale dello sport (UFSPO) da parte di:
+La presente legge disciplina il trattamento dei dati personali (dati), compresi i dati personali degni di particolare protezione, nei sistemi d’informazione dell’Ufficio federale dello sport (UFSPO) da parte di:[^3]
 
 - a. autorità federali, cantonali e comunali;
-- b. federazioni sportive e associazioni giovanili nazionali, come pure di loro organizzazioni affiliate e sottorganizzazioni, sempre che esse siano beneficiarie di un sostegno diretto o indiretto in virtù della legge del 17 giugno 2011[^3] sulla promozione dello sport (LPSpo);
+- b. federazioni sportive e associazioni giovanili nazionali, come pure di loro organizzazioni affiliate e sottorganizzazioni, sempre che esse siano beneficiarie di un sostegno diretto o indiretto in virtù della legge del 17 giugno 2011[^4] sulla promozione dello sport (LPSpo);
 - c. terzi che svolgono compiti in relazione con la promozione dello sport da parte della Confederazione.
 
 <sup>2</sup> Essa disciplina inoltre il trattamento dei dati nel sistema d’informazione dell’agenzia nazionale antidoping.
@@ -44,10 +44,10 @@ La presente legge disciplina il trattamento dei dati personali (dati), compresi 
 
 <sup>1</sup>
 
-Per l’adempimento dei compiti necessari all’esecuzione della LPSpo[^4] gli enti e le persone di cui all’articolo 1 capoverso 1 possono:
+Per l’adempimento dei compiti necessari all’esecuzione della LPSpo[^5] gli enti e le persone di cui all’articolo 1 capoverso 1 possono:
 
 - a. trattare dati e renderli accessibili mediante procedura di richiamo nella misura in cui la presente legge o unʼaltra legge federale lo preveda espressamente;
-- b.[^5] ...
+- b.[^6] ...
 - c. comunicare dati in forma elettronica, sempre che sia garantita una protezione adeguata contro lʼaccesso e il trattamento non autorizzati.
 
 <sup>2</sup> Gli enti e le persone presso cui possono essere raccolti dati sono tenuti a comunicarli gratuitamente.
@@ -62,9 +62,7 @@ Per l’adempimento dei compiti necessari all’esecuzione della LPSpo[^4] gli e
 
 LʼUFSPO è responsabile della sicurezza dei sistemi dʼinformazione e della legalità del trattamento dei dati.
 
-###### Art. 4 Trattamento dei dati per lavori ai sistemi dʼinformazione
-
-Le persone incaricate di compiti di manutenzione, esercizio o programmazione possono trattare i dati contenuti nei sistemi dʼinformazione solo se ciò è necessario per adempiere i loro compiti e se la sicurezza dei dati è garantita. Il contenuto dei dati non può essere modificato.
+###### Art. 4[^7]
 
 ###### Art. 5 Modifica dei sistemi dʼinformazione
 
@@ -88,7 +86,7 @@ L’UFSPO può comunicare i dati necessari per scopi statistici o di ricerca. I 
 
 ###### Art. 8 Scopo
 
-Il sistema nazionale dʼinformazione per lo sport serve alle autorità, alle organizzazioni e alle persone di cui all’articolo 1 capoverso 1 per l’adempimento dei compiti secondo la LPSpo[^6], segnatamente negli ambiti seguenti:
+Il sistema nazionale dʼinformazione per lo sport serve alle autorità, alle organizzazioni e alle persone di cui all’articolo 1 capoverso 1 per l’adempimento dei compiti secondo la LPSpo[^8], segnatamente negli ambiti seguenti:
 
 - a. promozione generale dello sport e dellʼattività fisica;
 - b. programma Gioventù e Sport;
@@ -99,13 +97,13 @@ Il sistema nazionale dʼinformazione per lo sport serve alle autorità, alle org
 
 ###### Art. 9 Dati
 
-Il sistema nazionale dʼinformazione per lo sport contiene tutti i dati personali e le informazioni, compresi i dati personali degni di particolare protezione e i profili della personalità, che sono necessari per lʼadempimento dei compiti negli ambiti di cui all’articolo 8, in particolare:
+Il sistema nazionale d’informazione per lo sport contiene tutti i dati personali e le informazioni, compresi i dati personali degni di particolare protezione, che sono necessari per l’adempimento dei compiti negli ambiti di cui all’articolo 8, in particolare:[^9]
 
 - a. le generalità;
-- b. il numero AVS[^7];
+- b. il numero AVS[^10];
 - c. indicazioni su attività, funzioni e appartenenza a gruppi di prestazione;
 - d. le qualifiche e i riconoscimenti di monitore di sport e indicazioni relative alla sospensione, revoca o decadenza di tali riconoscimenti;
-- e. i dati di cui allʼarticolo 10 LPSpo[^8], nella misura in cui siano necessari per motivare una decisione di rilascio, sospensione o revoca di riconoscimenti di quadro Gioventù e Sport o di quadro del programma Sport per gli adulti Svizzera;
+- e. i dati di cui allʼarticolo 10 LPSpo[^11], nella misura in cui siano necessari per motivare una decisione di rilascio, sospensione o revoca di riconoscimenti di quadro Gioventù e Sport o di quadro del programma Sport per gli adulti Svizzera;
 - f. indicazioni su inchieste e su misure pronunciate in relazione a violazioni delle norme per la correttezza e sicurezza nello sport;
 - g. i dati forniti volontariamente.
 
@@ -117,7 +115,7 @@ LʼUFSPO raccoglie i dati presso:
 - b. i docenti;
 - c. le autorità dei Cantoni, dei Comuni e del Principato del Liechtenstein competenti in materia di sport;
 - d. il casellario giudiziale e le competenti autorità di perseguimento penale e giudiziarie nel caso dei dati di cui allʼarticolo 9 lettera e;
-- e. le federazioni sportive e le associazioni giovanili nazionali, come pure le loro organizzazioni affiliate e sottorganizzazioni nonché altre organizzazioni, sempre che esse siano beneficiarie di un sostegno diretto o indiretto in virtù della LPSpo[^9] o collaborino alla realizzazione di programmi e progetti destinati a promuovere l’attività fisica e sportiva regolare;
+- e. le federazioni sportive e le associazioni giovanili nazionali, come pure le loro organizzazioni affiliate e sottorganizzazioni nonché altre organizzazioni, sempre che esse siano beneficiarie di un sostegno diretto o indiretto in virtù della LPSpo[^12] o collaborino alla realizzazione di programmi e progetti destinati a promuovere l’attività fisica e sportiva regolare;
 - f. l’agenzia nazionale antidoping di cui all’articolo 19 LPSpo;
 - g. l’Aggruppamento Difesa, per l’ambito dello sport nell’esercito.
 
@@ -128,7 +126,7 @@ LʼUFSPO raccoglie i dati presso:
 Mediante procedura di richiamo lʼUFSPO può rendere accessibili i dati:
 
 - a. alle autorità dei Cantoni, dei Comuni e del Principato del Liechtenstein competenti in materia di sport: i dati di cui all’articolo 9 lettere a–d nonché g;
-- b. alle federazioni sportive e associazioni giovanili nazionali, come pure alle loro organizzazioni affiliate e sottorganizzazioni nonché ad altre organizzazioni, sempre che esse siano beneficiarie di un sostegno diretto o indiretto in virtù della LPSpo[^10], o collaborino alla realizzazione del programma Gioventù e Sport o a programmi destinati a promuovere l’attività fisica e sportiva in generale: i dati di cui all’articolo 9 lettere a–d nonché g;
+- b. alle federazioni sportive e associazioni giovanili nazionali, come pure alle loro organizzazioni affiliate e sottorganizzazioni nonché ad altre organizzazioni, sempre che esse siano beneficiarie di un sostegno diretto o indiretto in virtù della LPSpo[^13], o collaborino alla realizzazione del programma Gioventù e Sport o a programmi destinati a promuovere l’attività fisica e sportiva in generale: i dati di cui all’articolo 9 lettere a–d nonché g;
 - c. alle scuole, scuole universitarie o università nella misura in cui partecipino alla realizzazione del programma Gioventù e Sport: i dati di cui all’articolo 9 lettere a–d nonché g;
 - d. allʼAggruppamento Difesa, per l’ambito dello sport nellʼesercito: i dati di cui all’articolo 9 lettere a–d nonché g;
 - e. all’Ufficio centrale di compensazione al fine di prevenire abusi in materia di indennità per perdita di guadagno: i dati di cui all’articolo 9 lettere a–d.
@@ -149,7 +147,7 @@ Il sistema d’informazione per i dati medici serve a garantire il servizio medi
 
 ###### Art. 14 Dati
 
-Il sistema d’informazione per i dati medici contiene tutti i dati personali e le informazioni, compresi i dati personali degni di particolare protezione e i profili della personalità, che sono necessari per l’adempimento dei compiti di cui all’articolo 13, in particolare:
+Il sistema d’informazione per i dati medici contiene tutti i dati personali e le informazioni, compresi i dati personali degni di particolare protezione, che sono necessari per l’adempimento dei compiti di cui all’articolo 13, in particolare:[^14]
 
 - a. le generalità;
 - b. i dati relativi allo stato di salute;
@@ -184,7 +182,7 @@ Il sistema d’informazione per i dati riguardanti la diagnostica delle prestazi
 
 ###### Art. 18 Dati
 
-Il sistema d’informazione per i dati riguardanti la diagnostica delle prestazioni contiene tutti i dati personali e le informazioni, compresi i dati personali degni di particolare protezione e i profili della personalità, che sono necessari per l’adempimento dei compiti di cui all’articolo 17, in particolare:
+Il sistema d’informazione per i dati riguardanti la diagnostica delle prestazioni contiene tutti i dati personali e le informazioni, compresi i dati personali degni di particolare protezione, che sono necessari per l’adempimento dei compiti di cui all’articolo 17, in particolare:[^15]
 
 - a. le generalità;
 - b. i dati riguardanti la diagnostica delle prestazioni;
@@ -228,7 +226,7 @@ Il sistema d’informazione della Scuola universitaria federale dello sport di M
 
 ###### Art. 22 Dati
 
-Il sistema d’informazione della SUFSM contiene tutti i dati personali e le informazioni, compresi i dati personali degni di particolare protezione e i profili della personalità, che sono necessari per l’adempimento dei compiti di cui all’articolo 21, in particolare:
+Il sistema d’informazione della SUFSM contiene tutti i dati personali e le informazioni, compresi i dati personali degni di particolare protezione, che sono necessari per l’adempimento dei compiti di cui all’articolo 21, in particolare:[^16]
 
 - a.
   riguardo ai docenti e agli incaricati di corsi:
@@ -275,7 +273,7 @@ Il sistema d’informazione per la valutazione dei corsi serve all’UFSPO per l
 
 ###### Art. 26 Dati
 
-Il sistema d’informazione per la valutazione dei corsi contiene tutti i dati personali e le informazioni, compresi i dati personali degni di particolare protezione e i profili della personalità, che sono necessari per la valutazione di corsi e attività didattiche, in particolare:
+Il sistema d’informazione per la valutazione dei corsi contiene tutti i dati personali e le informazioni, compresi i dati personali degni di particolare protezione, che sono necessari per la valutazione di corsi e attività didattiche, in particolare:[^17]
 
 - a. i dati relativi a singoli corsi e attività didattiche;
 - b. le generalità di partecipanti, capicorso e docenti;
@@ -307,7 +305,7 @@ Al fine di disporre dei dati relativi a corsi e attività didattiche nonché del
 
 ###### Art. 30 Scopo
 
-Il sistema d’informazione dell’agenzia nazionale antidoping serve all’adempimento dei compiti previsti dalla LPSpo[^11] nel campo della lotta al doping, segnatamente:
+Il sistema d’informazione dell’agenzia nazionale antidoping serve all’adempimento dei compiti previsti dalla LPSpo[^18] nel campo della lotta al doping, segnatamente:
 
 - a. formazione, consulenza, documentazione, ricerca e informazione;
 - b. controllo e indagine;
@@ -327,10 +325,10 @@ Il sistema d’informazione dell’agenzia nazionale antidoping serve all’adem
 
 ###### Art. 32 Dati
 
-Il sistema d’informazione dell’agenzia nazionale antidoping contiene tutti i dati personali e le informazioni, compresi i dati personali degni di particolare protezione e i profili della personalità, che sono necessari per la lotta contro il doping, in particolare:
+Il sistema d’informazione dell’agenzia nazionale antidoping contiene tutti i dati personali e le informazioni, compresi i dati personali degni di particolare protezione, che sono necessari per la lotta contro il doping, in particolare:[^19]
 
 - a. le generalità dell’atleta e indicazioni sulla sua appartenenza a una federazione sportiva;
-- b. indicazioni sul luogo di permanenza dell’atleta nella misura in cui questi sia assegnato a un pool di controllo dell’agenzia nazionale antidoping secondo l’articolo 19 capoverso 2 LPSpo[^12];
+- b. indicazioni sul luogo di permanenza dell’atleta nella misura in cui questi sia assegnato a un pool di controllo dell’agenzia nazionale antidoping secondo l’articolo 19 capoverso 2 LPSpo[^20];
 - c. informazioni su attività e funzioni dell’atleta e delle persone che lo accompagnano, lo allenano o lo sottopongono a trattamenti;
 - d. i dati medici;
 - e. i dati emersi dalle indagini o dall’analisi di campioni nei test antidoping;
@@ -369,7 +367,7 @@ L’agenzia nazionale antidoping comunica i dati del sistema:
 - a. alla persona interessata: i dati che la riguardano;
 - b. al personale curante o incaricato di una perizia;
 - c. alle organizzazioni sportive nazionali e internazionali, per svolgere controlli e valutazioni come pure infliggere sanzioni contro persone che praticano il doping;
-- d. agli organi antidoping esteri o internazionali nei limiti dell’articolo 25 LPSpo[^13];
+- d. agli organi antidoping esteri o internazionali nei limiti dell’articolo 25 LPSpo[^21];
 - e. alle competenti autorità di polizia, di perseguimento penale e giudiziarie, in relazione alle fattispecie di cui all’articolo 22 LPSpo.
 
 <sup>2</sup> Se lo ritiene necessario per lottare contro il doping, l’agenzia nazionale antidoping può rifiutare o ritardare la comunicazione di dati, in particolare di dati relativi a profili biologici, a perseguimenti penali secondo l’articolo 22 LPSpo e a sanzioni di diritto privato per violazioni delle norme antidoping.
@@ -383,7 +381,7 @@ L’agenzia nazionale antidoping comunica i dati del sistema:
 I dati del sistema possono essere conservati per tutto il tempo richiesto dallo scopo del trattamento, al massimo tuttavia per i periodi seguenti:
 
 - a. i dati di persone titolari di una licenza di una federazione sportiva per la partecipazione a competizioni sportive: dieci anni dal ritiro definitivo della licenza di competizione, al più tardi fino a quando la persona interessata ha compiuto i 70 anni;
-- b. i dati concernenti perseguimenti penali per violazioni della LPSpo[^14] che sono stati cancellati dal registro penale: fino a quando la persona interessata ne richiede la distruzione;
+- b. i dati concernenti perseguimenti penali per violazioni della LPSpo[^22] che sono stati cancellati dal registro penale: fino a quando la persona interessata ne richiede la distruzione;
 - c. altri dati: dieci anni dal loro ultimo trattamento.
 
 <sup>2</sup> I dati non più necessari e la relativa documentazione sono offerti all’Archivio federale. I dati e la documentazione che l’Archivio federale giudica privi di valore archivistico sono distrutti.
@@ -402,7 +400,7 @@ Il Consiglio federale emana le disposizioni necessarie in merito:
 
 ###### Art. 37 Abrogazione di un altro atto normativo
 
-La legge federale del 17 giugno 2011[^15] sui sistemi d’informazione della Confederazione nel campo dello sport è abrogata.
+La legge federale del 17 giugno 2011[^23] sui sistemi d’informazione della Confederazione nel campo dello sport è abrogata.
 
 ###### Art. 38 Entrata in vigore
 
@@ -410,21 +408,29 @@ La legge federale del 17 giugno 2011[^15] sui sistemi d’informazione della Con
 
 <sup>2</sup> Il Consiglio federale ne determina lʼentrata in vigore.
 
-Data dell’entrata in vigore: 1° novembre 2016[^16]
+Data dell’entrata in vigore: 1° novembre 2016[^24]
 
 [^1]: RS 101
 [^2]: FF 2014 8275
-[^3]: RS 415.0
+[^3]: Nuovo testo giusta l’all. 1 n. II 34 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^4]: RS 415.0
-[^5]: Abrogata dall’all. n. 10 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), con effetto dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
-[^6]: RS 415.0
-[^7]: Nuova espr. giusta l’all. 10 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^5]: RS 415.0
+[^6]: Abrogata dall’all. n. 10 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), con effetto dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
+[^7]: Abrogato dall’all. 1 n. II 34 della LF del 25 set. 2020 sulla protezione dei dati, con effetto dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^8]: RS 415.0
-[^9]: RS 415.0
-[^10]: RS 415.0
+[^9]: Nuovo testo giusta l’all. 1 n. II 34 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^10]: Nuova espr. giusta l’all. 10 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
 [^11]: RS 415.0
 [^12]: RS 415.0
 [^13]: RS 415.0
-[^14]: RS 415.0
-[^15]: [RU 2012 4639]
-[^16]: DCF del 12 ott. 2016.
+[^14]: Nuovo testo giusta l’all. 1 n. II 34 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^15]: Nuovo testo giusta l’all. 1 n. II 34 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^16]: Nuovo testo giusta l’all. 1 n. II 34 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^17]: Nuovo testo giusta l’all. 1 n. II 34 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^18]: RS 415.0
+[^19]: Nuovo testo giusta l’all. 1 n. II 34 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^20]: RS 415.0
+[^21]: RS 415.0
+[^22]: RS 415.0
+[^23]: [RU 2012 4639]
+[^24]: DCF del 12 ott. 2016.
