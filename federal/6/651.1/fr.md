@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/31"
 title: "Loi fédérale du 28 septembre 2012 sur l'assistance administrative internationale en matière fiscale (Loi sur l'assistance administrative fiscale, LAAF)"
 short: "LAAF"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/31/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-31-20220101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/31/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2013-31-20230901-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale*<br>*sur l’assistance administrative internationale en matière
 
 (Loi sur l’assistance administrative fiscale, LAAF)
 
-du 28 septembre 2012 (Etat le 1<sup>er</sup> janvier 2022)
+du 28 septembre 2012 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -77,11 +77,11 @@ Dans la présente loi, on entend par:
 
 ###### Art. 5a[^16] Accords sur la protection des données
 
-Si la convention applicable prévoit que l’autorité qui transmet les renseignements peut spécifier des dispositions en matière de protection des données devant être respectées par l’autorité qui reçoit les renseignements, le Conseil fédéral peut conclure des accords en la matière. Ces dispositions doivent offrir au moins le même niveau de protection que la loi fédérale du 19 juin 1992 sur la protection des données[^17].
+Si la convention applicable prévoit que l’autorité qui transmet les renseignements peut spécifier des dispositions en matière de protection des données devant être respectées par l’autorité qui reçoit les renseignements, le Conseil fédéral peut conclure des accords en la matière. Ces dispositions doivent offrir au moins le même niveau de protection que la loi fédérale du 25 septembre 2020 sur la protection des données[^17].[^18]
 
-# Chapitre 2 Échange de renseignements sur demande[^18]
+# Chapitre 2 Échange de renseignements sur demande[^19]
 
-## Section 1 Demandes d’assistance administrative de l’étranger[^19]
+## Section 1 Demandes d’assistance administrative de l’étranger[^20]
 
 ###### Art. 6 Demandes
 
@@ -99,9 +99,9 @@ Si la convention applicable ne comporte aucune disposition sur le contenu de la 
 - f. la déclaration selon laquelle la demande est conforme aux dispositions législatives et réglementaires ainsi qu’aux pratiques administratives de l’État requérant, de sorte que, si les renseignements demandés relevaient de la compétence de l’État requérant, l’autorité requérante pourrait les obtenir en vertu de son droit ou dans le cadre normal de ses pratiques administratives;
 - g. la déclaration précisant que l’État requérant a utilisé tous les moyens disponibles en vertu de sa procédure fiscale nationale.
 
-<sup>2bis</sup> Le Conseil fédéral fixe le contenu requis d’une demande groupée.[^20]
+<sup>2bis</sup> Le Conseil fédéral fixe le contenu requis d’une demande groupée.[^21]
 
-<sup>3</sup> Lorsque les conditions visées aux al. 1 et 2 ne sont pas remplies, l’AFC en informe l’autorité requérante par écrit et lui donne la possibilité de compléter sa demande par écrit.[^21]
+<sup>3</sup> Lorsque les conditions visées aux al. 1 et 2 ne sont pas remplies, l’AFC en informe l’autorité requérante par écrit et lui donne la possibilité de compléter sa demande par écrit.[^22]
 
 ###### Art. 7 Non-entrée en matière
 
@@ -111,7 +111,7 @@ Il n’est pas entré en matière lorsque la demande présente l’une des carac
 - b. elle porte sur des renseignements qui ne sont pas prévus par les dispositions régissant l’assistance administrative de la convention applicable;
 - c. elle viole le principe de la bonne foi, notamment lorsqu’elle se fonde sur des renseignements obtenus par des actes punissables au regard du droit suisse.
 
-## Section 2 Obtention de renseignements[^22]
+## Section 2 Obtention de renseignements[^23]
 
 ###### Art. 8 Principes
 
@@ -125,7 +125,7 @@ Il n’est pas entré en matière lorsque la demande présente l’une des carac
 
 <sup>5</sup> Les frais engendrés par la recherche de renseignements ne sont pas remboursés.
 
-<sup>6</sup> Les avocats qui sont autorisés à pratiquer la représentation en justice aux termes de la loi du 23 juin 2000 sur les avocats (LLCA)[^23] peuvent refuser de remettre des documents et des informations qui sont couverts par le secret professionnel.
+<sup>6</sup> Les avocats qui sont autorisés à pratiquer la représentation en justice aux termes de la loi du 23 juin 2000 sur les avocats (LLCA)[^24] peuvent refuser de remettre des documents et des informations qui sont couverts par le secret professionnel.
 
 ###### Art. 9 Obtention de renseignements auprès de la personne concernée
 
@@ -137,7 +137,7 @@ Il n’est pas entré en matière lorsque la demande présente l’une des carac
 
 <sup>4</sup> L’AFC exécute des mesures administratives telles que des expertises comptables ou des inspections locales dans la mesure où cela est nécessaire pour pouvoir répondre à la demande. Elle informe dans ce cas l’administration cantonale compétente pour la taxation de la personne concernée et lui donne l’occasion de participer à l’exécution des mesures administratives.
 
-<sup>5</sup> … [^24]
+<sup>5</sup> … [^25]
 
 ###### Art. 10 Obtention de renseignements auprès du détenteur
 
@@ -147,7 +147,7 @@ Il n’est pas entré en matière lorsque la demande présente l’une des carac
 
 <sup>3</sup> Le détenteur des renseignements doit remettre tous les renseignements pertinents en sa possession ou sous son contrôle.
 
-<sup>4</sup> …[^25]
+<sup>4</sup> …[^26]
 
 ###### Art. 11 Obtention de renseignements en possession d’administrations fiscales cantonales
 
@@ -186,13 +186,13 @@ L’AFC peut mettre en oeuvre uniquement les mesures de contrainte suivantes aux
 
 <sup>6</sup> Les administrations fiscales cantonales concernées peuvent participer à l’exécution des mesures de contrainte.
 
-<sup>7</sup> Au surplus, les art. 42 et 45 à 50, al. 1 et 2, de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^26] sont applicables.
+<sup>7</sup> Au surplus, les art. 42 et 45 à 50, al. 1 et 2, de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^27] sont applicables.
 
 ###### Art. 14 Information des personnes habilitées à recourir
 
-<sup>1</sup> L’AFC informe la personne concernée des parties essentielles de la demande.[^27]
+<sup>1</sup> L’AFC informe la personne concernée des parties essentielles de la demande.[^28]
 
-<sup>2</sup> Elle informe de la procédure d’assistance administrative les autres personnes dont elle peut supposer, sur la base du dossier, qu’elles sont habilitées à recourir en vertu de l’art. 19, al. 2.[^28]
+<sup>2</sup> Elle informe de la procédure d’assistance administrative les autres personnes dont elle peut supposer, sur la base du dossier, qu’elles sont habilitées à recourir en vertu de l’art. 19, al. 2.[^29]
 
 <sup>3</sup> Lorsqu’une personne visée à l’al. 1 ou 2 (personne habilitée à recourir) est domiciliée à l’étranger, l’AFC invite le détenteur des renseignements à faire désigner par cette personne un représentant en Suisse autorisé à recevoir des notifications. Elle lui fixe un délai pour ce faire.
 
@@ -201,11 +201,11 @@ L’AFC peut mettre en oeuvre uniquement les mesures de contrainte suivantes aux
 L’AFC peut informer directement la personne habilitée à recourir domiciliée à l’étranger, pour autant que:
 
 - a. la notification par voie postale de documents à destination du pays concerné soit admise, ou que
-- b. l’autorité requérante y consente expressément dans le cas particulier.[^29]
+- b. l’autorité requérante y consente expressément dans le cas particulier.[^30]
 
-<sup>5</sup> Lorsqu’une personne habilitée à recourir ne peut être contactée, l’AFC l’informe de la procédure d’assistance administrative par l’intermédiaire de l’autorité requérante ou par publication dans la Feuille fédérale. Elle invite la personne habilitée à recourir à désigner en Suisse un représentant autorisé à recevoir des notifications. Elle lui fixe un délai de dix jours pour ce faire.[^30]
+<sup>5</sup> Lorsqu’une personne habilitée à recourir ne peut être contactée, l’AFC l’informe de la procédure d’assistance administrative par l’intermédiaire de l’autorité requérante ou par publication dans la Feuille fédérale. Elle invite la personne habilitée à recourir à désigner en Suisse un représentant autorisé à recevoir des notifications. Elle lui fixe un délai de dix jours pour ce faire.[^31]
 
-###### Art. 14a[^31] Information en cas de demandes groupées
+###### Art. 14a[^32] Information en cas de demandes groupées
 
 <sup>1</sup> À la demande de l’AFC, le détenteur des renseignements doit identifier les personnes concernées par une demande de renseignements.
 
@@ -218,14 +218,14 @@ L’AFC peut informer directement la personne habilitée à recourir domiciliée
 L’AFC peut informer directement la personne habilitée à recourir domiciliée à l’étranger, pour autant que:
 
 - a. la notification par voie postale de documents à destination du pays concerné soit admise, ou que
-- b. l’autorité requérante y consente expressément dans le cas particulier.[^32]
+- b. l’autorité requérante y consente expressément dans le cas particulier.[^33]
 
 <sup>4</sup>
 
 Elle informe en outre par publication anonyme dans la Feuille fédérale les personnes concernées par la demande groupée:
 
 - a. de la réception et du contenu de la demande;
-- b.[^33]
+- b.[^34]
   de leur devoir d’indiquer à l’AFC l’une des adresses suivantes:
   - 1. leur adresse en Suisse, pour autant qu’elles aient leur siège en Suisse ou qu’elles y soient domiciliées,
   - 2. leur adresse à l’étranger, pour autant que la notification par voie postale de documents à destination du pays concerné soit admise, ou
@@ -233,7 +233,7 @@ Elle informe en outre par publication anonyme dans la Feuille fédérale les per
 - c. de la procédure simplifiée fixée à l’art. 16;
 - d. qu’une décision finale est établie pour chaque personne habilitée à recourir, dans la mesure où la personne n’a pas consenti à la procédure simplifiée.
 
-<sup>5</sup> Le délai accordé pour indiquer l’adresse selon l’al. 4, let. b, est de 20 jours. Il court à compter du jour qui suit la publication dans la Feuille fédérale.[^34]
+<sup>5</sup> Le délai accordé pour indiquer l’adresse selon l’al. 4, let. b, est de 20 jours. Il court à compter du jour qui suit la publication dans la Feuille fédérale.[^35]
 
 <sup>6</sup> Si l’AFC ne peut pas remettre une décision finale aux personnes habilitées à recourir, elle la leur notifie en la publiant dans la Feuille fédérale sans indiquer de nom. Le délai de recours court à compter du jour qui suit la notification dans la Feuille fédérale.
 
@@ -241,9 +241,9 @@ Elle informe en outre par publication anonyme dans la Feuille fédérale les per
 
 <sup>1</sup> Les personnes habilitées à recourir peuvent prendre part à la procédure et consulter les pièces.
 
-<sup>2</sup> Dans la mesure où l’autorité étrangère émet des motifs vraisemblables de garder le secret sur certaines pièces du dossier, l’AFC peut refuser à une personne habilitée à recourir la consultation des pièces concernées, en application de l’art. 27 PA[^35].[^36]
+<sup>2</sup> Dans la mesure où l’autorité étrangère émet des motifs vraisemblables de garder le secret sur certaines pièces du dossier, l’AFC peut refuser à une personne habilitée à recourir la consultation des pièces concernées, en application de l’art. 27 PA[^36].[^37]
 
-## Section 3 Procédure[^37]
+## Section 3 Procédure[^38]
 
 ###### Art. 16 Procédure simplifiée
 
@@ -259,7 +259,7 @@ Elle informe en outre par publication anonyme dans la Feuille fédérale les per
 
 <sup>2</sup> L’AFC ne transmet pas les renseignements qui ne sont vraisemblablement pas pertinents. Elle les extrait ou les rend anonymes.
 
-<sup>3</sup> L’AFC notifie la décision finale à une personne habilitée à recourir domiciliée à l’étranger par l’intermédiaire du représentant autorisé à recevoir des notifications ou directement, dans la mesure où la notification par voie postale de documents à destination du pays concerné est admise. À défaut, elle notifie la décision par publication dans la Feuille fédérale.[^38]
+<sup>3</sup> L’AFC notifie la décision finale à une personne habilitée à recourir domiciliée à l’étranger par l’intermédiaire du représentant autorisé à recevoir des notifications ou directement, dans la mesure où la notification par voie postale de documents à destination du pays concerné est admise. À défaut, elle notifie la décision par publication dans la Feuille fédérale.[^39]
 
 <sup>4</sup> Elle informe simultanément les administrations fiscales cantonales concernées de la décision finale et de son contenu.
 
@@ -276,7 +276,7 @@ L’AFC peut facturer en tout ou en partie les frais engendrés par l’échange
 
 <sup>3</sup> Le Conseil fédéral précise les conditions prévues à l’al. 2 et règle les modalités.
 
-###### Art. 18a[^39] Personnes décédées
+###### Art. 18a[^40] Personnes décédées
 
 L’assistance administrative peut être exécutée concernant des personnes décédées. Leurs successeurs en droit se voient conférer le statut de partie.
 
@@ -284,7 +284,7 @@ L’assistance administrative peut être exécutée concernant des personnes dé
 
 <sup>1</sup> Toute décision précédant la décision finale, y compris une décision relative à des mesures de contrainte, est immédiatement exécutoire et ne peut faire l’objet d’un recours qu’avec la décision finale.
 
-<sup>2</sup> Ont qualité pour recourir la personne concernée ainsi que les autres personnes qui remplissent les conditions prévues à l’art. 48 PA[^40].
+<sup>2</sup> Ont qualité pour recourir la personne concernée ainsi que les autres personnes qui remplissent les conditions prévues à l’art. 48 PA[^41].
 
 <sup>3</sup> Le recours a un effet suspensif. L’art. 55, al. 2 à 4, PA est applicable.
 
@@ -298,7 +298,7 @@ L’assistance administrative peut être exécutée concernant des personnes dé
 
 <sup>2</sup> Elle rappelle à l’autorité requérante les restrictions à l’utilisation des renseignements transmis et l’obligation de maintenir le secret prévue par les dispositions régissant l’assistance administrative de la convention applicable.
 
-<sup>3</sup> Lorsque la convention applicable prévoit que les renseignements obtenus dans le cadre de l’assistance administrative peuvent, pour autant que l’autorité compétente de l’État requis y consente, aussi être utilisés à des fins autres que fiscales ou transmis à un État tiers, l’AFC donne son consentement après examen.[^41] Lorsque les renseignements obtenus sont destinés à être transmis à des autorités pénales, l’AFC les donne en accord avec l’Office fédéral de la justice.
+<sup>3</sup> Lorsque la convention applicable prévoit que les renseignements obtenus dans le cadre de l’assistance administrative peuvent, pour autant que l’autorité compétente de l’État requis y consente, aussi être utilisés à des fins autres que fiscales ou transmis à un État tiers, l’AFC donne son consentement après examen.[^42] Lorsque les renseignements obtenus sont destinés à être transmis à des autorités pénales, l’AFC les donne en accord avec l’Office fédéral de la justice.
 
 ###### Art. 21 Utilisation des renseignements pour la mise en œuvre du droit fiscal suisse
 
@@ -308,7 +308,7 @@ L’assistance administrative peut être exécutée concernant des personnes dé
 
 <sup>3</sup> Si les informations ont été obtenues d’une personne qui a été obligée de coopérer, elles ne peuvent être utilisées dans une procédure pénale dirigée contre cette même personne que si elle y consent ou s’il eût été également possible de les obtenir sans sa collaboration.
 
-###### Art. 21a[^42] Procédure avec information ultérieure des personnes habilitées à recourir[^43]
+###### Art. 21a[^43] Procédure avec information ultérieure des personnes habilitées à recourir[^44]
 
 <sup>1</sup> Exceptionnellement, l’AFC n’informe d’une demande les personnes habilitées à recourir par une décision qu’après la transmission des renseignements, lorsque l’autorité requérante établit de manière vraisemblable que l’information préalable des personnes habilitées à recourir compromettrait le but de l’assistance administrative et l’aboutissement de son enquête.
 
@@ -316,9 +316,9 @@ L’assistance administrative peut être exécutée concernant des personnes dé
 
 <sup>3</sup> L’AFC informe du report de l’information les détenteurs des renseignements et les autorités qui ont été mis au courant de la demande. Les détenteurs des renseignements et les autorités ne peuvent pas informer les personnes habilitées à recourir de la demande tant que celles-ci n’ont pas reçu l’information reportée.
 
-<sup>4</sup> et <sup>5</sup> …[^44]
+<sup>4</sup> et <sup>5</sup> …[^45]
 
-## Section 4 Demandes suisses d’assistance administrative[^45]
+## Section 4 Demandes suisses d’assistance administrative[^46]
 
 ###### Art. 22
 
@@ -332,13 +332,13 @@ L’assistance administrative peut être exécutée concernant des personnes dé
 
 <sup>5</sup> L’AFC transmet les renseignements obtenus de l’étranger aux autorités fiscales intéressées et leur rappelle les limitations concernant leur utilisation et l’ obligation de maintenir le secret prévue par les dispositions régissant l’assistance administrative de la convention applicable.
 
-<sup>5bis</sup> L’AFC examine si les renseignements obtenus de l’étranger peuvent intéresser d’autres autorités suisses et transmet à celles-ci les renseignements en question, pour autant que la convention applicable l’autorise et que le droit suisse le prévoie. Le cas échéant, elle demande le consentement de l’autorité compétente de l’État requis.[^46]
+<sup>5bis</sup> L’AFC examine si les renseignements obtenus de l’étranger peuvent intéresser d’autres autorités suisses et transmet à celles-ci les renseignements en question, pour autant que la convention applicable l’autorise et que le droit suisse le prévoie. Le cas échéant, elle demande le consentement de l’autorité compétente de l’État requis.[^47]
 
 <sup>6</sup> Les demandes d’assistance administrative relatives à des renseignements bancaires sont recevables dans la mesure où le droit suisse permet d’obtenir les renseignements demandés.
 
-<sup>7</sup> L’al. 6 n’est pas applicable en ce qui concerne les États desquels la Suisse peut obtenir des renseignements sans demande préalable.[^47]
+<sup>7</sup> L’al. 6 n’est pas applicable en ce qui concerne les États desquels la Suisse peut obtenir des renseignements sans demande préalable.[^48]
 
-# Chapitre 3[^48] Échange spontané de renseignements
+# Chapitre 3[^49] Échange spontané de renseignements
 
 ###### Art. 22a Principes
 
@@ -354,7 +354,7 @@ L’assistance administrative peut être exécutée concernant des personnes dé
 
 ###### Art. 22b Information des personnes habilitées à recourir
 
-<sup>1</sup> L’AFC informe de l’échange spontané de renseignements prévu la personne concernée et les autres personnes dont elle peut supposer, sur la base du dossier, qu’elles sont habilitées à recourir en vertu de l’art. 48 PA[^49].
+<sup>1</sup> L’AFC informe de l’échange spontané de renseignements prévu la personne concernée et les autres personnes dont elle peut supposer, sur la base du dossier, qu’elles sont habilitées à recourir en vertu de l’art. 48 PA[^50].
 
 <sup>2</sup> Exceptionnellement, elle n’informe ces personnes de l’échange spontané de renseignements qu’après son exécution, si l’information préalable risque de compromettre le but de l’assistance administrative et l’aboutissement d’une enquête. Au surplus, l’art. 21*a*, al. 2 et 3, s’applique par analogie.
 
@@ -374,7 +374,7 @@ Les art. 16, 17, 19 et 20 s’appliquent par analogie aux procédures.
 
 <sup>2</sup> Lorsque la convention applicable l’y autorise et que le droit suisse le prévoit, l’AFC transmet les renseignements transmis spontanément par un État étranger à d’autres autorités suisses pour lesquelles ces renseignements présentent un intérêt. Le cas échéant, elle demande le consentement de l’autorité compétente de l’État qui lui a transmis les renseignements.
 
-# Chapitre 4[^50] Traitement des données, obligation de garder le secret et statistiques
+# Chapitre 4[^51] Traitement des données, obligation de garder le secret et statistiques
 
 ###### Art. 22f Traitement des données
 
@@ -397,7 +397,7 @@ Le système d’information a pour but de permettre à l’AFC d’accomplir les
 - e. lutter contre la commission d’infractions fiscales;
 - f. établir des statistiques.
 
-<sup>3bis</sup> L’AFC peut accorder aux autorités fiscales suisses auxquelles elle livre des renseignements transmis spontanément depuis l’étranger un accès en ligne aux données du système d’information qui sont nécessaires à l’accomplissement de leurs tâches légales.[^51]
+<sup>3bis</sup> L’AFC peut accorder aux autorités fiscales suisses auxquelles elle livre des renseignements transmis spontanément depuis l’étranger un accès en ligne aux données du système d’information qui sont nécessaires à l’accomplissement de leurs tâches légales.[^52]
 
 <sup>4</sup>
 
@@ -427,13 +427,13 @@ L’obligation de garder le secret ne s’applique pas:
 
 <sup>2</sup> Nul ne peut se prévaloir d’un droit d’accès à des informations plus détaillées que celles publiées en vertu de l’al. 1.
 
-# Chapitre 4a[^52] Transparence des entités juridiques dont le siège principal se trouve à l’étranger et l’administration effective en Suisse
+# Chapitre 4a[^53] Transparence des entités juridiques dont le siège principal se trouve à l’étranger et l’administration effective en Suisse
 
 ###### Art. 22i<sup>bis</sup>
 
 Si une entité juridique dont le siège principal se trouve à l’étranger a son administration effective en Suisse, elle doit tenir une liste de ses détenteurs au lieu de son administration effective. Cette liste doit contenir soit le prénom et le nom soit la raison sociale, ainsi que l’adresse de ces personnes.
 
-# Chapitre 5[^53] Dispositions pénales
+# Chapitre 5[^54] Dispositions pénales
 
 ###### Art. 22j Infractions à des injonctions officielles
 
@@ -445,11 +445,11 @@ Est puni d’une amende de 10 000 francs au plus quiconque enfreint intentionnel
 
 ###### Art. 22l Procédure
 
-<sup>1</sup> La loi fédérale du 22 mars 1974 sur le droit pénal administratif<sup>[^54]</sup> est applicable à la poursuite et au jugement des infractions à la présente loi.
+<sup>1</sup> La loi fédérale du 22 mars 1974 sur le droit pénal administratif<sup>[^55]</sup> est applicable à la poursuite et au jugement des infractions à la présente loi.
 
 <sup>2</sup> L’AFC est l’autorité de poursuite et de jugement.
 
-# Chapitre 6 Dispositions finales[^55]
+# Chapitre 6 Dispositions finales[^56]
 
 ###### Art. 23 Modification du droit en vigueur
 
@@ -457,9 +457,9 @@ La modification du droit en vigueur est réglée en annexe.
 
 ###### Art. 24 Disposition transitoire
 
-Les dispositions d’exécution fondées sur l’arrêté fédéral du 22 juin 1951 concernant l’exécution des conventions internationales conclues par la Confédération en vue d’éviter les doubles impositions[^56] demeurent applicables aux demandes d’assistance administrative déposées avant l’entrée en vigueur de la présente loi.
+Les dispositions d’exécution fondées sur l’arrêté fédéral du 22 juin 1951 concernant l’exécution des conventions internationales conclues par la Confédération en vue d’éviter les doubles impositions[^57] demeurent applicables aux demandes d’assistance administrative déposées avant l’entrée en vigueur de la présente loi.
 
-###### Art. 24a[^57] Dispositions transitoires relatives à la modification du 21 mars 2014
+###### Art. 24a[^58] Dispositions transitoires relatives à la modification du 21 mars 2014
 
 <sup>1</sup> Les art. 6, al. 2<sup>bis</sup>, et 14*a* s’appliquent aux demandes groupées déposées depuis le 1<sup>er</sup> février 2013.
 
@@ -471,7 +471,7 @@ Les dispositions d’exécution fondées sur l’arrêté fédéral du 22 juin 1
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> février 2013[^58]
+Date de l’entrée en vigueur: 1<sup>er</sup> février 2013[^59]
 
 Annexe
 
@@ -481,7 +481,7 @@ Annexe
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^59]
+…[^60]
 
 [^1]: RS 101
 [^2]: FF 2011 5771
@@ -500,45 +500,46 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^15]: RS 172.021
 [^16]: Introduit par l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
 [^17]: RS 235.1
-[^18]: Introduit par l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
-[^19]: Nouvelle teneur selon l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
-[^20]: Introduit par le ch. I de la LF du 21 mars 2014, en vigueur depuis le 1er août 2014 (RO 2014 2309; FF 2013 7501).
-[^21]: Nouvelle teneur selon le ch. I de la LF du 21 mars 2014, en vigueur depuis le 1er août 2014 (RO 2014 2309; FF 2013 7501).
-[^22]: Nouvelle teneur selon l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
-[^23]: RS 935.61
-[^24]: Abrogé par l’AF du 18 déc. 2015, avec effet au 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
+[^18]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 54 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^19]: Introduit par l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
+[^20]: Nouvelle teneur selon l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
+[^21]: Introduit par le ch. I de la LF du 21 mars 2014, en vigueur depuis le 1er août 2014 (RO 2014 2309; FF 2013 7501).
+[^22]: Nouvelle teneur selon le ch. I de la LF du 21 mars 2014, en vigueur depuis le 1er août 2014 (RO 2014 2309; FF 2013 7501).
+[^23]: Nouvelle teneur selon l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
+[^24]: RS 935.61
 [^25]: Abrogé par l’AF du 18 déc. 2015, avec effet au 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
-[^26]: RS 313.0
-[^27]: Nouvelle teneur selon le ch. I de la LF du 21 mars 2014, en vigueur depuis le 1er août 2014 (RO 2014 2309; FF 2013 7501).
+[^26]: Abrogé par l’AF du 18 déc. 2015, avec effet au 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
+[^27]: RS 313.0
 [^28]: Nouvelle teneur selon le ch. I de la LF du 21 mars 2014, en vigueur depuis le 1er août 2014 (RO 2014 2309; FF 2013 7501).
-[^29]: Nouvelle teneur selon l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
-[^30]: Nouvelle teneur de la phrase selon l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
-[^31]: Introduit par le ch. I de la LF du 21 mars 2014, en vigueur depuis le 1er août 2014 (RO 2014 2309; FF 2013 7501).
-[^32]: Introduit par l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
-[^33]: Nouvelle teneur selon l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
+[^29]: Nouvelle teneur selon le ch. I de la LF du 21 mars 2014, en vigueur depuis le 1er août 2014 (RO 2014 2309; FF 2013 7501).
+[^30]: Nouvelle teneur selon l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
+[^31]: Nouvelle teneur de la phrase selon l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
+[^32]: Introduit par le ch. I de la LF du 21 mars 2014, en vigueur depuis le 1er août 2014 (RO 2014 2309; FF 2013 7501).
+[^33]: Introduit par l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
 [^34]: Nouvelle teneur selon l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
-[^35]: RS 172.021
-[^36]: Nouvelle teneur selon le ch. I de la LF du 21 mars 2014, en vigueur depuis le 1er août 2014 (RO 2014 2309; FF 2013 7501).
-[^37]: Nouvelle teneur selon l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
+[^35]: Nouvelle teneur selon l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
+[^36]: RS 172.021
+[^37]: Nouvelle teneur selon le ch. I de la LF du 21 mars 2014, en vigueur depuis le 1er août 2014 (RO 2014 2309; FF 2013 7501).
 [^38]: Nouvelle teneur selon l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
-[^39]: Introduit par le ch. I 3 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er nov. 2019 (RO 2019 3161; FF 2019 277).
-[^40]: RS 172.021
-[^41]: Nouvelle teneur selon l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
-[^42]: Introduit par le ch. I de la LF du 21 mars 2014, en vigueur depuis le 1er août 2014 (RO 2014 2309; FF 2013 7501).
-[^43]: Introduit par l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
-[^44]: Abrogés par l’annexe de l’AF du 18 déc. 2015, avec effet au 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
-[^45]: Nouvelle teneur selon l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
-[^46]: Introduit par l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
-[^47]: Introduit par l’art. 40 de la LF du 18 déc. 2015 sur l’échange international automatique de renseignements en matière fiscale (RO 2016 1297; FF 2015 4975). Nouvelle teneur selon l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
-[^48]: Introduit par l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
-[^49]: RS 172.021
-[^50]: Introduit par l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
-[^51]: Introduit par le ch. I 3 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er nov. 2019 (RO 2019 3161; FF 2019 277).
+[^39]: Nouvelle teneur selon l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
+[^40]: Introduit par le ch. I 3 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er nov. 2019 (RO 2019 3161; FF 2019 277).
+[^41]: RS 172.021
+[^42]: Nouvelle teneur selon l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
+[^43]: Introduit par le ch. I de la LF du 21 mars 2014, en vigueur depuis le 1er août 2014 (RO 2014 2309; FF 2013 7501).
+[^44]: Introduit par l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
+[^45]: Abrogés par l’annexe de l’AF du 18 déc. 2015, avec effet au 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
+[^46]: Nouvelle teneur selon l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
+[^47]: Introduit par l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
+[^48]: Introduit par l’art. 40 de la LF du 18 déc. 2015 sur l’échange international automatique de renseignements en matière fiscale (RO 2016 1297; FF 2015 4975). Nouvelle teneur selon l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
+[^49]: Introduit par l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
+[^50]: RS 172.021
+[^51]: Introduit par l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
 [^52]: Introduit par le ch. I 3 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er nov. 2019 (RO 2019 3161; FF 2019 277).
-[^53]: Introduit par l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
-[^54]: RS 313.0
-[^55]: Nouvelle teneur selon l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
-[^56]: RS 672.2
-[^57]: Introduit par le ch. I de la LF du 21 mars 2014, en vigueur depuis le 1er août 2014 (RO 2014 2309; FF 2013 7501).
-[^58]: ACF du 16 janv. 2013
-[^59]: Les mod. peuvent être consultées au RO 2013 231.
+[^53]: Introduit par le ch. I 3 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er nov. 2019 (RO 2019 3161; FF 2019 277).
+[^54]: Introduit par l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
+[^55]: RS 313.0
+[^56]: Nouvelle teneur selon l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
+[^57]: RS 672.2
+[^58]: Introduit par le ch. I de la LF du 21 mars 2014, en vigueur depuis le 1er août 2014 (RO 2014 2309; FF 2013 7501).
+[^59]: ACF du 16 janv. 2013
+[^60]: Les mod. peuvent être consultées au RO 2013 231.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/31"
 title: "Legge federale del 28 settembre 2012 sull'assistenza amministrativa internazionale in materia fiscale (Legge sull'assistenza amministrativa fiscale, LAAF)"
 short: "LAAF"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/31/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2013-31-20220101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/31/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2013-31-20230901-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale*<br>*sull’assistenza amministrativa internazionale<br>in materi
 
 (Legge sull’assistenza amministrativa fiscale, LAAF)
 
-del 28 settembre 2012 (Stato 1° gennaio 2022)
+del 28 settembre 2012 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -77,11 +77,11 @@ Nella presente legge s’intende per:
 
 ###### Art. 5a[^15] Accordi sulla protezione dei dati
 
-Se la convenzione applicabile prevede che l’autorità che trasmette le informazioni può specificare le disposizioni in materia di protezione dei dati che devono essere rispettate dall’autorità che riceve le informazioni, il Consiglio federale può concludere accordi sulla protezione dei dati. Tali disposizioni garantiscono almeno il livello di protezione della legge federale del 19 giugno 1992[^16] sulla protezione dei dati.
+Se la convenzione applicabile prevede che l’autorità che trasmette le informazioni può specificare le disposizioni in materia di protezione dei dati che devono essere rispettate dall’autorità che riceve le informazioni, il Consiglio federale può concludere accordi sulla protezione dei dati. Tali disposizioni garantiscono almeno il livello di protezione della legge federale del 25 settembre 2020[^16] sulla protezione dei dati.[^17]
 
-# Capitolo 2: Scambio di informazioni su domanda[^17]
+# Capitolo 2: Scambio di informazioni su domanda[^18]
 
-## Sezione 1: Domande di assistenza amministrativa estere[^18]
+## Sezione 1: Domande di assistenza amministrativa estere[^19]
 
 ###### Art. 6 Domande
 
@@ -99,9 +99,9 @@ Se la convenzione applicabile non contiene disposizioni sul contenuto della doma
 - f. la dichiarazione che la domanda soddisfa le prescrizioni legali e normative nonché la prassi amministrativa dello Stato richiedente, cosicché l’autorità richiedente, qualora esse fossero di sua competenza, possa ricevere tali informazioni in applicazione del suo diritto o nel quadro ordinario della sua prassi amministrativa;
 - g. la dichiarazione nella quale viene precisato che lo Stato richiedente ha esaurito le fonti di informazione usuali secondo la sua procedura fiscale interna.
 
-<sup>2bis</sup> Il Consiglio federale determina il contenuto necessario di una domanda raggruppata.[^19]
+<sup>2bis</sup> Il Consiglio federale determina il contenuto necessario di una domanda raggruppata.[^20]
 
-<sup>3</sup> Se le condizioni di cui ai capoversi 1 e 2 non sono soddisfatte, l’AFC lo comunica per scritto all’autorità richiedente, dandole la possibilità di completare per scritto la domanda.[^20]
+<sup>3</sup> Se le condizioni di cui ai capoversi 1 e 2 non sono soddisfatte, l’AFC lo comunica per scritto all’autorità richiedente, dandole la possibilità di completare per scritto la domanda.[^21]
 
 ###### Art. 7 Non entrata nel merito
 
@@ -111,7 +111,7 @@ Non si entra nel merito della domanda se:
 - b. sono richieste informazioni che non sono contemplate dalle disposizioni sull’assistenza amministrativa della convenzione applicabile; oppure
 - c. viola il principio della buona fede, in particolare se si fonda su informazioni ottenute mediante reati secondo il diritto svizzero.
 
-## Sezione 2: Ottenimento di informazioni[^21]
+## Sezione 2: Ottenimento di informazioni[^22]
 
 ###### Art. 8 Principi
 
@@ -125,7 +125,7 @@ Non si entra nel merito della domanda se:
 
 <sup>5</sup> Le spese per l’ottenimento delle informazioni non sono rimborsate.
 
-<sup>6</sup> Gli avvocati legittimati a esercitare la rappresentanza in giudizio in Svizzera conformemente alla legge del 23 giugno 2000[^22] sugli avvocati (LLCA) possono negare la consegna di documenti e informazioni tutelati dal segreto professionale.
+<sup>6</sup> Gli avvocati legittimati a esercitare la rappresentanza in giudizio in Svizzera conformemente alla legge del 23 giugno 2000[^23] sugli avvocati (LLCA) possono negare la consegna di documenti e informazioni tutelati dal segreto professionale.
 
 ###### Art. 9 Ottenimento di informazioni dalla persona interessata
 
@@ -137,7 +137,7 @@ Non si entra nel merito della domanda se:
 
 <sup>4</sup> L’AFC esegue provvedimenti amministrativi, come verifiche contabili o sopralluoghi, per quanto essi siano necessari per rispondere alla domanda. Essa informa dei provvedimenti l’amministrazione cantonale delle contribuzioni cui compete la tassazione della persona interessata e le dà l’occasione di partecipare alla loro esecuzione.
 
-<sup>5</sup> ...[^23]
+<sup>5</sup> ...[^24]
 
 ###### Art. 10 Ottenimento di informazioni dal detentore delle informazioni
 
@@ -147,7 +147,7 @@ Non si entra nel merito della domanda se:
 
 <sup>3</sup> Il detentore delle informazioni deve consegnare tutte le informazioni rilevanti in suo possesso o sotto il suo controllo.
 
-<sup>4</sup> ...[^24]
+<sup>4</sup> ...[^25]
 
 ###### Art. 11 Ottenimento di informazioni detenute dalle amministrazioni cantonali delle contribuzioni
 
@@ -186,13 +186,13 @@ Per ottenere informazioni l’AFC può applicare esclusivamente i seguenti provv
 
 <sup>6</sup> Le amministrazioni cantonali delle contribuzioni interessate possono partecipare all’esecuzione dei provvedimenti coercitivi.
 
-<sup>7</sup> Per il rimanente sono applicabili gli articoli 42 e 45–50 capoversi 1 e 2 della legge federale del 22 marzo 1974[^25] sul diritto penale amministrativo.
+<sup>7</sup> Per il rimanente sono applicabili gli articoli 42 e 45–50 capoversi 1 e 2 della legge federale del 22 marzo 1974[^26] sul diritto penale amministrativo.
 
 ###### Art. 14 Informazione delle persone legittimate a ricorrere
 
-<sup>1</sup> L’AFC informa la persona interessata in merito agli elementi essenziali della domanda.[^26]
+<sup>1</sup> L’AFC informa la persona interessata in merito agli elementi essenziali della domanda.[^27]
 
-<sup>2</sup> L’AFC informa in merito al procedimento di assistenza amministrativa le altre persone che, in base agli atti, deve presumere legittimate a ricorrere secondo l’articolo 19 capoverso 2.[^27]
+<sup>2</sup> L’AFC informa in merito al procedimento di assistenza amministrativa le altre persone che, in base agli atti, deve presumere legittimate a ricorrere secondo l’articolo 19 capoverso 2.[^28]
 
 <sup>3</sup> Se una persona ai sensi del capoverso 1 o 2 (persona legittimata a ricorrere) risiede all’estero, l’AFC chiede al detentore delle informazioni di invitare tale persona a designare un rappresentante autorizzato a ricevere le notificazioni in Svizzera. Essa stabilisce un termine per la designazione del rappresentante autorizzato.
 
@@ -201,11 +201,11 @@ Per ottenere informazioni l’AFC può applicare esclusivamente i seguenti provv
 L’AFC può informare direttamente la persona legittimata a ricorrere residente all’estero se:
 
 - a. è consentito notificare documenti per posta nello Stato interessato; o
-- b. l’autorità richiedente acconsente esplicitamente a questo modo di procedere nel singolo caso.[^28]
+- b. l’autorità richiedente acconsente esplicitamente a questo modo di procedere nel singolo caso.[^29]
 
-<sup>5</sup> Se una persona legittimata a ricorrere non è raggiungibile, l’AFC la informa della domanda per il tramite dell’autorità richiedente o mediante pubblicazione nel Foglio federale. Essa la invita a designare un rappresentante autorizzato a ricevere le notificazioni. Il termine per la designazione del rappresentante autorizzato è di dieci giorni.[^29]
+<sup>5</sup> Se una persona legittimata a ricorrere non è raggiungibile, l’AFC la informa della domanda per il tramite dell’autorità richiedente o mediante pubblicazione nel Foglio federale. Essa la invita a designare un rappresentante autorizzato a ricevere le notificazioni. Il termine per la designazione del rappresentante autorizzato è di dieci giorni.[^30]
 
-###### Art. 14a[^30] Informazione in caso di domande raggruppate
+###### Art. 14a[^31] Informazione in caso di domande raggruppate
 
 <sup>1</sup> Su richiesta dell’AFC, il detentore delle informazioni identifica le persone interessate da una domanda raggruppata.
 
@@ -218,14 +218,14 @@ L’AFC può informare direttamente la persona legittimata a ricorrere residente
 L’AFC può informare direttamente la persona legittimata a ricorrere residente all’estero se:
 
 - a. è consentito notificare documenti per posta nello Stato interessato; o
-- b. l’autorità richiedente acconsente esplicitamente a questo modo di procedere nel singolo caso.[^31]
+- b. l’autorità richiedente acconsente esplicitamente a questo modo di procedere nel singolo caso.[^32]
 
 <sup>4</sup>
 
 Mediante pubblicazione in forma anonima nel Foglio federale, informa inoltre le persone interessate da una domanda raggruppata in merito:
 
 - a. alla ricezione e al contenuto della domanda;
-- b.[^32]
+- b.[^33]
   all’obbligo di indicare all’AFC uno dei seguenti indirizzi:
   - 1. il loro indirizzo svizzero, se hanno sede o domicilio in Svizzera,
   - 2. il loro indirizzo all’estero, sempre che sia consentito notificare documenti per posta nello Stato interessato, o
@@ -233,7 +233,7 @@ Mediante pubblicazione in forma anonima nel Foglio federale, informa inoltre le 
 - c. alla procedura semplificata secondo l’articolo 16; e
 - d. al fatto che emanerà una decisione finale per ogni persona legittimata a ricorrere che non abbia acconsentito alla procedura semplificata.
 
-<sup>5</sup> Il termine per indicare l’indirizzo secondo il capoverso 4 lettera b è di 20 giorni. Decorre dal giorno successivo alla pubblicazione nel Foglio federale.[^33]
+<sup>5</sup> Il termine per indicare l’indirizzo secondo il capoverso 4 lettera b è di 20 giorni. Decorre dal giorno successivo alla pubblicazione nel Foglio federale.[^34]
 
 <sup>6</sup> Se non può notificare la decisione finale alle persone legittimate a ricorrere, l’AFC la notifica mediante comunicazione in forma anonima nel Foglio federale. Il termine di ricorso decorre dal giorno successivo alla comunicazione nel Foglio federale.
 
@@ -241,9 +241,9 @@ Mediante pubblicazione in forma anonima nel Foglio federale, informa inoltre le 
 
 <sup>1</sup> Le persone legittimate a ricorrere possono partecipare al procedimento e consultare gli atti.
 
-<sup>2</sup> Se l’autorità estera rende verosimili motivi per mantenere segreti determinati atti, l’AFC può negare alle persone legittimate a ricorrere l’esame di tali atti conformemente all’articolo 27 PA[^34].[^35]
+<sup>2</sup> Se l’autorità estera rende verosimili motivi per mantenere segreti determinati atti, l’AFC può negare alle persone legittimate a ricorrere l’esame di tali atti conformemente all’articolo 27 PA[^35].[^36]
 
-## Sezione 3: Procedura[^36]
+## Sezione 3: Procedura[^37]
 
 ###### Art. 16 Procedura semplificata
 
@@ -259,7 +259,7 @@ Mediante pubblicazione in forma anonima nel Foglio federale, informa inoltre le 
 
 <sup>2</sup> Le informazioni presumibilmente irrilevanti non possono essere trasmesse. L’AFC le rimuove o le rende irriconoscibili.
 
-<sup>3</sup> L’AFC notifica la decisione finale alla persona legittimata a ricorrere residente all’estero per il tramite del suo rappresentante autorizzato o direttamente, sempre che sia consentito notificare documenti per posta nello Stato interessato. In caso contrario essa notifica la decisione mediante pubblicazione nel Foglio federale.[^37]
+<sup>3</sup> L’AFC notifica la decisione finale alla persona legittimata a ricorrere residente all’estero per il tramite del suo rappresentante autorizzato o direttamente, sempre che sia consentito notificare documenti per posta nello Stato interessato. In caso contrario essa notifica la decisione mediante pubblicazione nel Foglio federale.[^38]
 
 <sup>4</sup> L’AFC informa simultaneamente le amministrazioni cantonali delle contribuzioni interessate in merito all’emanazione e al contenuto della decisione finale.
 
@@ -276,7 +276,7 @@ L’AFC può addossare integralmente o parzialmente alla persona interessata o a
 
 <sup>3</sup> Il Consiglio federale precisa le condizioni di cui al capoverso 2 e disciplina i dettagli.
 
-###### Art. 18a[^38] Persone defunte
+###### Art. 18a[^39] Persone defunte
 
 L’assistenza amministrativa può essere eseguita in relazione a persone defunte. I loro successori ottengono la qualità di parte.
 
@@ -284,7 +284,7 @@ L’assistenza amministrativa può essere eseguita in relazione a persone defunt
 
 <sup>1</sup> Ogni decisione anteriore alla decisione finale, compresa quella relativa a provvedimenti coercitivi, è immediatamente esecutiva e può essere impugnata solo congiuntamente alla decisione finale.
 
-<sup>2</sup> È legittimata a ricorrere la persona interessata, nonché altre persone alle condizioni di cui all’articolo 48 PA[^39].
+<sup>2</sup> È legittimata a ricorrere la persona interessata, nonché altre persone alle condizioni di cui all’articolo 48 PA[^40].
 
 <sup>3</sup> Il ricorso ha effetto sospensivo. È applicabile l’articolo 55 capoversi 2‒4 PA.
 
@@ -298,7 +298,7 @@ L’assistenza amministrativa può essere eseguita in relazione a persone defunt
 
 <sup>2</sup> L’AFC segnala all’autorità richiedente le restrizioni inerenti all’impiego delle informazioni trasmesse e l’obbligo di mantenere il segreto secondo le disposizioni in materia di assistenza amministrativa della convenzione applicabile.
 
-<sup>3</sup> Se la convenzione applicabile prevede che le informazioni ottenute nel quadro della procedura di assistenza amministrativa possono essere impiegate anche a fini diversi da quelli fiscali o possono essere inoltrate a uno Stato terzo, l’AFC dà il suo consenso, previa pertinente verifica, a condizione che l’autorità competente dello Stato richiesto acconsenta a tale impiego o inoltro.[^40] Se le informazioni ottenute devono essere trasmesse ad autorità penali, l’AFC dà il suo consenso d’intesa con l’Ufficio federale di giustizia.
+<sup>3</sup> Se la convenzione applicabile prevede che le informazioni ottenute nel quadro della procedura di assistenza amministrativa possono essere impiegate anche a fini diversi da quelli fiscali o possono essere inoltrate a uno Stato terzo, l’AFC dà il suo consenso, previa pertinente verifica, a condizione che l’autorità competente dello Stato richiesto acconsenta a tale impiego o inoltro.[^41] Se le informazioni ottenute devono essere trasmesse ad autorità penali, l’AFC dà il suo consenso d’intesa con l’Ufficio federale di giustizia.
 
 ###### Art. 21 Impiego delle informazioni per fare osservare il diritto fiscale svizzero
 
@@ -308,7 +308,7 @@ L’assistenza amministrativa può essere eseguita in relazione a persone defunt
 
 <sup>3</sup> Se sono state ottenute in base all’obbligo di cooperazione di una persona, le informazioni possono essere impiegate in un procedimento penale contro tale persona soltanto dietro sua approvazione, oppure se avrebbero potuto essere ottenute anche senza la sua cooperazione.
 
-###### Art. 21a[^41] Procedura di informazione a posteriori delle persone legittimate a ricorrere[^42]
+###### Art. 21a[^42] Procedura di informazione a posteriori delle persone legittimate a ricorrere[^43]
 
 <sup>1</sup> In via eccezionale, l’AFC informa della domanda le persone legittimate a ricorrere mediante decisione soltanto dopo la trasmissione delle informazioni, qualora l’autorità richiedente renda verosimile che l’informazione preliminare vanificherebbe lo scopo dell’assistenza amministrativa e il buon esito della sua inchiesta.
 
@@ -316,9 +316,9 @@ L’assistenza amministrativa può essere eseguita in relazione a persone defunt
 
 <sup>3</sup> L’AFC informa i detentori delle informazioni e le autorità messe al corrente della domanda in merito al differimento dell’informazione. Queste persone e autorità non possono informare della domanda le persone legittimate a ricorrere fintanto che queste ultime non siano state informate a posteriori.
 
-<sup>4</sup> e <sup>5</sup> ...[^43]
+<sup>4</sup> e <sup>5</sup> ...[^44]
 
-## Sezione 4: Domande di assistenza amministrativa svizzere[^44]
+## Sezione 4: Domande di assistenza amministrativa svizzere[^45]
 
 ###### Art. 22
 
@@ -332,13 +332,13 @@ L’assistenza amministrativa può essere eseguita in relazione a persone defunt
 
 <sup>5</sup> L’AFC inoltra le informazioni ricevute dall’estero alle autorità fiscali interessate e segnala loro nel contempo le restrizioni inerenti al loro impiego e l’obbligo di mantenere il segreto secondo le disposizioni in materia di assistenza amministrativa della convenzione applicabile.
 
-<sup>5bis</sup> L’AFC verifica se le informazioni ricevute dall’estero sono interessanti per altre autorità svizzere e, se la convenzione applicabile lo consente e il diritto svizzero lo prevede, le inoltra a tali autorità. Se del caso, l’AFC chiede il consenso dell’autorità competente dello Stato richiesto.[^45]
+<sup>5bis</sup> L’AFC verifica se le informazioni ricevute dall’estero sono interessanti per altre autorità svizzere e, se la convenzione applicabile lo consente e il diritto svizzero lo prevede, le inoltra a tali autorità. Se del caso, l’AFC chiede il consenso dell’autorità competente dello Stato richiesto.[^46]
 
 <sup>6</sup> Le domande di assistenza amministrativa relative a informazioni bancarie possono essere presentate soltanto se tali informazioni potrebbero essere ottenute secondo il diritto svizzero.
 
-<sup>7</sup> Il capoverso 6 non si applica in relazione a Stati da cui la Svizzera può ricevere informazioni senza previa domanda.[^46]
+<sup>7</sup> Il capoverso 6 non si applica in relazione a Stati da cui la Svizzera può ricevere informazioni senza previa domanda.[^47]
 
-# Capitolo 3:[^47] Scambio spontaneo di informazioni
+# Capitolo 3:[^48] Scambio spontaneo di informazioni
 
 ###### Art. 22a Principi
 
@@ -354,7 +354,7 @@ L’assistenza amministrativa può essere eseguita in relazione a persone defunt
 
 ###### Art. 22b Informazione delle persone legittimate a ricorrere
 
-<sup>1</sup> L’AFC informa del previsto scambio spontaneo di informazioni la persona interessata e le altre persone di cui deve presumere, in base agli atti, il diritto a ricorrere secondo l’articolo 48 PA[^48].
+<sup>1</sup> L’AFC informa del previsto scambio spontaneo di informazioni la persona interessata e le altre persone di cui deve presumere, in base agli atti, il diritto a ricorrere secondo l’articolo 48 PA[^49].
 
 <sup>2</sup> In via eccezionale, l’AFC informa tali persone dello scambio spontaneo di informazioni soltanto dopo che questo è avvenuto, qualora l’informazione preliminare vanificherebbe lo scopo dell’assistenza amministrativa e il buon esito dell’inchiesta. Per il rimanente si applica per analogia l’articolo 21*a* capoversi 2 e 3.
 
@@ -374,7 +374,7 @@ Alle procedure si applicano per analogia gli articoli 16, 17, 19 e 20.
 
 <sup>2</sup> Se la convenzione applicabile lo consente e il diritto svizzero lo prevede, l’AFC inoltra le informazioni che le sono state trasmesse spontaneamente da un altro Stato ad altre autorità svizzere per le quali tali informazioni sono interessanti. Se del caso, l’AFC chiede il consenso dell’autorità competente dello Stato che ha trasmesso le informazioni.
 
-# Capitolo 4:[^49] Trattamento dei dati, obbligo del segreto e statistiche
+# Capitolo 4:[^50] Trattamento dei dati, obbligo del segreto e statistiche
 
 ###### Art. 22f Trattamento dei dati
 
@@ -397,7 +397,7 @@ Il sistema d’informazione serve all’AFC per l’adempimento dei suoi compiti
 - e. lottare contro i reati fiscali;
 - f. approntare statistiche.
 
-<sup>3bis</sup> L’AFC può concedere alle autorità fiscali svizzere a cui inoltra le informazioni trasmesse spontaneamente dall’estero l’accesso mediante procedura di richiamo ai dati del sistema d’informazione di cui tali autorità necessitano per l’adempimento dei loro compiti legali.[^50]
+<sup>3bis</sup> L’AFC può concedere alle autorità fiscali svizzere a cui inoltra le informazioni trasmesse spontaneamente dall’estero l’accesso mediante procedura di richiamo ai dati del sistema d’informazione di cui tali autorità necessitano per l’adempimento dei loro compiti legali.[^51]
 
 <sup>4</sup>
 
@@ -427,13 +427,13 @@ L’obbligo del segreto non si applica:
 
 <sup>2</sup> Non sussiste alcun diritto di accesso a informazioni più ampie rispetto a quelle pubblicate secondo il capoverso 1.
 
-# Capitolo 4a:[^51] Trasparenza degli enti giuridici con sede principale all’estero e amministrazione effettiva in Svizzera
+# Capitolo 4a:[^52] Trasparenza degli enti giuridici con sede principale all’estero e amministrazione effettiva in Svizzera
 
 ###### Art. 22i<sup>bis</sup>
 
 Un ente giuridico con sede principale all’estero che ha la sua amministrazione effettiva in Svizzera deve tenere, nel luogo dell’amministrazione effettiva, un elenco dei suoi titolari. L’elenco deve menzionare il nome e il cognome o la ditta nonché l’indirizzo di tali persone.
 
-# Capitolo 5:[^52] Disposizioni penali
+# Capitolo 5:[^53] Disposizioni penali
 
 ###### Art. 22j Infrazioni contro decisioni delle autorità
 
@@ -445,11 +445,11 @@ La persona interessata o il detentore delle informazioni è punito con una multa
 
 ###### Art. 22l Procedura
 
-<sup>1</sup> Il perseguimento e il giudizio di infrazioni alla presente legge sono disciplinati dalla legge federale del 22 marzo 1974[^53] sul diritto penale amministrativo.
+<sup>1</sup> Il perseguimento e il giudizio di infrazioni alla presente legge sono disciplinati dalla legge federale del 22 marzo 1974[^54] sul diritto penale amministrativo.
 
 <sup>2</sup> L’autorità di perseguimento e di giudizio è l’AFC.
 
-# Capitolo 6: Disposizioni finali[^54]
+# Capitolo 6: Disposizioni finali[^55]
 
 ###### Art. 23 Modifica del diritto vigente
 
@@ -457,9 +457,9 @@ La modifica del diritto vigente è disciplinata nell’allegato.
 
 ###### Art. 24 Disposizione transitoria
 
-Le disposizioni di esecuzione fondate sul decreto federale del 22 giugno 1951[^55] concernente l’esecuzione delle convenzioni internazionali conchiuse dalla Confederazione per evitare i casi di doppia imposizione rimangono applicabili alle domande di assistenza amministrativa presentate prima dell’entrata in vigore della presente legge.
+Le disposizioni di esecuzione fondate sul decreto federale del 22 giugno 1951[^56] concernente l’esecuzione delle convenzioni internazionali conchiuse dalla Confederazione per evitare i casi di doppia imposizione rimangono applicabili alle domande di assistenza amministrativa presentate prima dell’entrata in vigore della presente legge.
 
-###### Art. 24a[^56] Disposizioni transitorie della modifica del 21 marzo 2014
+###### Art. 24a[^57] Disposizioni transitorie della modifica del 21 marzo 2014
 
 <sup>1</sup> Gli articoli 6 capoverso 2<sup>bis</sup> e 14*a* si applicano alle domande raggruppate presentate a partire dal 1° febbraio 2013.
 
@@ -471,7 +471,7 @@ Le disposizioni di esecuzione fondate sul decreto federale del 22 giugno 1951[^5
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore[^57]: 1° febbraio 2013
+Data dell’entrata in vigore:[^58] 1° febbraio 2013
 
 Allegato
 
@@ -481,7 +481,7 @@ Allegato
 
 Gli atti legislativi qui appresso sono modificati come segue:
 
-…[^58]
+…[^59]
 
 [^1]: RS 101
 [^2]: FF 2011 5587
@@ -499,45 +499,46 @@ Gli atti legislativi qui appresso sono modificati come segue:
 [^14]: RS 172.021
 [^15]: Introdotto dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
 [^16]: RS 235.1
-[^17]: Introdotto dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
-[^18]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
-[^19]: Introdotto dal n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
-[^20]: Nuovo testo giusta il n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
-[^21]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
-[^22]: RS 935.61
-[^23]: Abrogato dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, con effetto dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
+[^17]: Nuovo testo del per. giusta l’all. 1 n. II 54 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^18]: Introdotto dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
+[^19]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
+[^20]: Introdotto dal n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
+[^21]: Nuovo testo giusta il n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
+[^22]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
+[^23]: RS 935.61
 [^24]: Abrogato dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, con effetto dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
-[^25]: RS 313.0
-[^26]: Nuovo testo giusta il n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
+[^25]: Abrogato dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, con effetto dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
+[^26]: RS 313.0
 [^27]: Nuovo testo giusta il n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
-[^28]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
-[^29]: Nuovo testo del per. giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
-[^30]: Introdotto dal n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
-[^31]: Introdotto dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
-[^32]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
+[^28]: Nuovo testo giusta il n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
+[^29]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
+[^30]: Nuovo testo del per. giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
+[^31]: Introdotto dal n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
+[^32]: Introdotto dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
 [^33]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
-[^34]: RS 172.021
-[^35]: Nuovo testo giusta il n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
-[^36]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
+[^34]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
+[^35]: RS 172.021
+[^36]: Nuovo testo giusta il n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
 [^37]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
-[^38]: Introdotto dal n. I 3 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
-[^39]: RS 172.021
-[^40]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
-[^41]: Introdotto dal n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
-[^42]: Introdotta dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
-[^43]: Abrogati dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, con effetto dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
-[^44]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
-[^45]: Introdotto dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
-[^46]: Introdotto dall’art. 40 della LF del 18 dic. 2015 sullo scambio automatico internazionale di informazioni a fini fiscali (RU 2016 1297; FF 2015 4467). Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
-[^47]: Introdotto dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
-[^48]: RS 172.021
-[^49]: Introdotto dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
-[^50]: Introdotto dal n. I 3 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
+[^38]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
+[^39]: Introdotto dal n. I 3 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
+[^40]: RS 172.021
+[^41]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
+[^42]: Introdotto dal n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
+[^43]: Introdotta dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
+[^44]: Abrogati dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, con effetto dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
+[^45]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
+[^46]: Introdotto dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
+[^47]: Introdotto dall’art. 40 della LF del 18 dic. 2015 sullo scambio automatico internazionale di informazioni a fini fiscali (RU 2016 1297; FF 2015 4467). Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
+[^48]: Introdotto dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
+[^49]: RS 172.021
+[^50]: Introdotto dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
 [^51]: Introdotto dal n. I 3 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
-[^52]: Introdotto dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
-[^53]: RS 313.0
-[^54]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
-[^55]: RS 672.2
-[^56]: Introdotta dal n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
-[^57]: DCF del 16 gen. 2013.
-[^58]: Le mod. possono essere consultate alla RU 2013 231.
+[^52]: Introdotto dal n. I 3 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
+[^53]: Introdotto dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
+[^54]: RS 313.0
+[^55]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
+[^56]: RS 672.2
+[^57]: Introdotta dal n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
+[^58]: DCF del 16 gen. 2013.
+[^59]: Le mod. possono essere consultate alla RU 2013 231.
