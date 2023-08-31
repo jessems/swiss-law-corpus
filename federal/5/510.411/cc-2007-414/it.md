@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/414"
 title: "Ordinanza del 4 luglio 2007 sulla protezione delle informazioni della Confederazione (Ordinanza sulla protezione delle informazioni, OPrI)"
 short: "OPrI"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2007-414-20210101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2007-414-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione delle informazioni della Confederazione
 
 (Ordinanza sulla protezione delle informazioni, OPrI)
 
-del 4 luglio 2007 (Stato 1° gennaio 2021)
+del 4 luglio 2007 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -52,8 +52,8 @@ Nella presente ordinanza si intende per:
 - e. detentore di segreti: persona cui sono confidate informazioni classificate;
 - f. classificare:<br> valutare un’informazione concreta sulla base del catalogo di classificazione (art. 8), contrassegnandola formalmente con una menzione di classificazione;
 - g. declassificare:<br> sopprimere la menzione di classificazione dopo che l’informazione ha cessato di essere degna di protezione;
-- h. sistemi informatici e di telecomunicazione: i sistemi nonché le applicazioni e le raccolte di dati presenti nei sistemi;
-- i. sicurezza informatica: la sicurezza informatica garantisce la confidenzialità, la disponibilità, l’integrità e la verificabilità nell’ambito del trattamento elettronico di informazioni;
+- h.[^4] sistemi informatici e di telecomunicazione: <br> i sistemi nonché le applicazioni e le raccolte di dati presenti nei sistemi;
+- i. sicurezza informatica: <br> la sicurezza informatica garantisce la confidenzialità, la disponibilità, l’integrità e la verificabilità nell’ambito del trattamento elettronico di informazioni;
 - j. codificazione:<br> impiego di trasposizioni e di nomi di copertura;
 - k. crittaggio:<br> trasformazione tecnica di testi in chiaro, di qualità conforme allo stato della tecnica.
 
@@ -110,11 +110,11 @@ Sono classificate CONFIDENZIALE le informazioni la cui conoscenza da parte di pe
 Sono classificate AD USO INTERNO le informazioni:
 
 - a. la cui conoscenza da parte di persone non autorizzate può pregiudicare gli interessi nazionali; e
-- b. che non devono essere classificate né SEGRETO né CONFIDENZIALE.[^4]
+- b. che non devono essere classificate né SEGRETO né CONFIDENZIALE.[^5]
 
 <sup>2</sup> Le informazioni provenienti dall’estero classificate «RESTRICTED» o con classificazione equivalente sono trattate come informazioni classificate AD USO INTERNO.
 
-###### Art. 8[^5] Catalogo di classificazione
+###### Art. 8[^6] Catalogo di classificazione
 
 La Conferenza dei segretari generali stabilisce in un catalogo di classificazione le modalità di classificazione di determinate informazioni frequenti della Confederazione degne di protezione.
 
@@ -134,7 +134,7 @@ Le persone che a causa dei propri compiti devono ottenere l’accesso a informaz
 - b. essere tenute alla tutela del segreto; e
 - c. beneficiare di una formazione e di un aggiornamento adeguati.
 
-<sup>2</sup> La decisione se i detentori di segreti ai quali si prevede di conferire l’accesso a informazioni classificate SEGRETO o CONFIDENZIALE debbano o meno sottoporsi a un controllo di sicurezza relativo alle persone si fonda sull’ordinanza del 19 dicembre 2001[^6] sui controlli di sicurezza relativi alle persone.
+<sup>2</sup> La decisione se i detentori di segreti ai quali si prevede di conferire l’accesso a informazioni classificate SEGRETO o CONFIDENZIALE debbano o meno sottoporsi a un controllo di sicurezza relativo alle persone si fonda sull’ordinanza del 19 dicembre 2001[^7] sui controlli di sicurezza relativi alle persone.
 
 ###### Art. 11 Formazione e aggiornamento
 
@@ -154,7 +154,7 @@ Le conoscenze specialistiche dei detentori di segreti relative alla protezione d
 
 <sup>2</sup> È consentito comunicare o rendere accessibili informazioni classificate unicamente a persone che devono averne conoscenza.
 
-<sup>3</sup> In caso di domanda di accesso a documenti ufficiali, l’organo competente verifica, indipendentemente da eventuali menzioni di classificazione, se, conformemente alla legge federale del 17 dicembre 2004[^7] sul principio di trasparenza dell’amministrazione, l’accesso va accordato, limitato, negato o prorogato.
+<sup>3</sup> In caso di domanda di accesso a documenti ufficiali, l’organo competente verifica, indipendentemente da eventuali menzioni di classificazione, se, conformemente alla legge federale del 17 dicembre 2004[^8] sul principio di trasparenza dell’amministrazione, l’accesso va accordato, limitato, negato o prorogato.
 
 <sup>4</sup> Il trattamento di informazioni classificate provenienti dall’estero si fonda sui pertinenti accordi in materia di protezione delle informazioni. In assenza di un simile accordo, il trattamento si fonda sulle prescrizioni in materia di trattamento applicabili al livello di classificazione svizzero equivalente a quello estero.
 
@@ -182,11 +182,11 @@ L’archiviazione di informazioni classificate si fonda sulle prescrizioni della
 
 <sup>1</sup> Il trattamento di informazioni classificate e le operazioni con pertinenti supporti di informazioni sono disciplinati nell’allegato.
 
-<sup>2</sup> La Conferenza dei segretari generali emana prescrizioni in materia di trattamento.[^8]
+<sup>2</sup> La Conferenza dei segretari generali emana prescrizioni in materia di trattamento.[^9]
 
-<sup>3</sup> Essa disciplina le operazioni semplificate nel settore delle informazioni dei servizi di informazione e della polizia conformemente alle loro esigenze; al riguardo garantisce una sufficiente protezione delle informazioni ai sensi della presente ordinanza.[^9]
+<sup>3</sup> Essa disciplina le operazioni semplificate nel settore delle informazioni dei servizi di informazione e della polizia conformemente alle loro esigenze; al riguardo garantisce una sufficiente protezione delle informazioni ai sensi della presente ordinanza.[^10]
 
-<sup>4</sup> La Cancelleria federale disciplina il trattamento di informazioni classificate SEGRETO nel quadro della procedura di corapporto secondo l’articolo 15 della legge del 21 marzo 1997[^10] sull’organizzazione del Governo e dell’Amministrazione; al riguardo garantisce una sufficiente protezione delle informazioni secondo la presente ordinanza.[^11]
+<sup>4</sup> La Cancelleria federale disciplina il trattamento di informazioni classificate SEGRETO nel quadro della procedura di corapporto secondo l’articolo 15 della legge del 21 marzo 1997[^11] sull’organizzazione del Governo e dell’Amministrazione; al riguardo garantisce una sufficiente protezione delle informazioni secondo la presente ordinanza.[^12]
 
 # Sezione 5: Organi di sicurezza
 
@@ -201,7 +201,7 @@ Gli incaricati della protezione delle informazioni adempiono segnatamente i comp
 - a. provvedono alla concretizzazione della protezione delle informazioni nel proprio settore di competenza;
 - b. controllano periodicamente la presenza e la completezza dei supporti di informazioni classificati SEGRETO.
 
-###### Art. 20[^12] Comitato di coordinamento per la protezione delle informazioni in seno alla Confederazione
+###### Art. 20[^13] Comitato di coordinamento per la protezione delle informazioni in seno alla Confederazione
 
 <sup>1</sup> Gli incaricati della protezione delle informazioni dei dipartimenti e della Cancelleria formano il comitato di coordinamento per la protezione delle informazioni in seno alla Confederazione (comitato di coordinamento).
 
@@ -213,12 +213,12 @@ Il comitato di coordinamento ha i compiti seguenti:
 - b. provvede a un’esecuzione uniforme della protezione delle informazioni in seno alla Confederazione;
 - c. coordina le sue attività con il Comitato per la sicurezza informatica;
 - d. assicura l’informazione della Conferenza dei segretari generali;
-- e.[^13] presenta ogni due anni alla Conferenza dei segretari generali un rapporto su questioni strategiche della protezione delle informazioni;
+- e.[^14] presenta ogni due anni alla Conferenza dei segretari generali un rapporto su questioni strategiche della protezione delle informazioni;
 - f. può far capo ad altri servizi.
 
 <sup>3</sup> D’intesa con i dipartimenti e la Cancelleria federale, il comitato di coordinamento emana un proprio regolamento interno e un regolamento interno per l’organo di coordinamento.
 
-###### Art. 20a[^14] Organo di coordinamento per la protezione delle informazioni in seno alla Confederazione
+###### Art. 20a[^15] Organo di coordinamento per la protezione delle informazioni in seno alla Confederazione
 
 <sup>1</sup>
 
@@ -230,7 +230,7 @@ L’organo di coordinamento assiste il comitato di coordinamento. Esso ha i comp
 - d. allestisce i necessari mezzi didattici;
 - e. può eseguire le ispezioni di sicurezza previste in accordi internazionali e altri controlli d’intesa con i dipartimenti e la Cancelleria federale.
 
-<sup>2</sup> L’organo di coordinamento è aggregato amministrativamente alla Segreteria generale del Dipartimento federale della difesa, della protezione della popolazione e dello sport.[^15]
+<sup>2</sup> L’organo di coordinamento è aggregato amministrativamente alla Segreteria generale del Dipartimento federale della difesa, della protezione della popolazione e dello sport.[^16]
 
 # Sezione 6: Disposizioni finali
 
@@ -244,10 +244,10 @@ I dipartimenti e la Cancelleria federale sono incaricati dell’esecuzione della
 
 Sono abrogate:
 
-- a. l’ordinanza del 10 dicembre 1990[^16] sulla classificazione e il trattamento delle informazioni nel settore civile dell’amministrazione;
-- b. l’ordinanza del 1° maggio 1990[^17] sulla protezione d’informazioni militari (Ordinanza sulla protezione d’informazioni).
+- a. l’ordinanza del 10 dicembre 1990[^17] sulla classificazione e il trattamento delle informazioni nel settore civile dell’amministrazione;
+- b. l’ordinanza del 1° maggio 1990[^18] sulla protezione d’informazioni militari (Ordinanza sulla protezione d’informazioni).
 
-<sup>2</sup> ...[^18]
+<sup>2</sup> ...[^19]
 
 ###### Art. 23 Disposizioni transitorie
 
@@ -259,24 +259,24 @@ Sono abrogate:
 
 <sup>1</sup> La presente ordinanza entra in vigore il 1° agosto 2007 e ha effetto al più tardi sino al 31 dicembre 2011.
 
-<sup>2</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2014.[^19]
+<sup>2</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2014.[^20]
 
-<sup>3</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2017.[^20]
+<sup>3</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2017.[^21]
 
-<sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2020.[^21]
+<sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2020.[^22]
 
-<sup>5</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2023.[^22]
+<sup>5</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2023.[^23]
 
 Allegato
 
-(art. 18 cpv. 1)[^23]
+(art. 18 cpv. 1)[^24]
 
 # Prescrizioni in materia di trattamento
 
 |  | SEGRETO | CONFIDENZIALE | AD USO INTERNO | Competenza |
 |---|---|---|---|---|
 | Produzione |  |  |  |  |
-| Mezzo (sono fatte salve le regolamentazioni convenute nel quadro dell’esecuzione dell’O del 29 ago. 1990[^24] sulla procedura di tutela del segreto in occasione di mandati con contenuto classificato dal punto di vista militare) | elettronicamente: unicamente con mezzi autorizzati dall’organo di coordinamento | elettronicamente: unicamente con mezzi autorizzati dall’organo di coordinamento (eccezione: esercito) | a libera scelta | autore |
+| Mezzo (sono fatte salve le regolamentazioni convenute nel quadro dell’esecuzione dell’O del 29 ago. 1990[^25] sulla procedura di tutela del segreto in occasione di mandati con contenuto classificato dal punto di vista militare) | elettronicamente: unicamente con mezzi autorizzati dall’organo di coordinamento | elettronicamente: unicamente con mezzi autorizzati dall’organo di coordinamento (eccezione: esercito) | a libera scelta | autore |
 | Menzione di classificazione | menzione SEGRETO su ogni pagina | menzione CONFIDENZIALE su ogni pagina | menzione AD USO INTERNO su ogni pagina |  |
 | Numerazione | obbligatoria | facoltativa | nessuna |  |
 | Registrazione | moduli dell’organo di coordinamento | elenco dei destinatari | facoltativa |  |
@@ -307,24 +307,25 @@ Allegato
 [^1]: RS 172.010
 [^2]: RS 510.10
 [^3]: RS 172.010.1
-[^4]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3207).
+[^4]: Nuovo testo giusta l’all. 2 n. II 61 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^5]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3207).
-[^6]: [RU 2002 377, 2005 4571 n. II, 2006 4177 art. 13 4705 n. II 1, 2008 4943 n. I 3 5747 all. n. 2, 2009 6937 all. 4 n. II 2. RU 2011 1031 art. 31 cpv. 1]. Vedi ora l’O del 4 mar. 2011 (RS 120.4).
-[^7]: RS 152.3
-[^8]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3207).
+[^6]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3207).
+[^7]: [RU 2002 377, 2005 4571 n. II, 2006 4177 art. 13 4705 n. II 1, 2008 4943 n. I 3 5747 all. n. 2, 2009 6937 all. 4 n. II 2. RU 2011 1031 art. 31 cpv. 1]. Vedi ora l’O del 4 mar. 2011 (RS 120.4).
+[^8]: RS 152.3
 [^9]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3207).
-[^10]: RS 172.010
-[^11]: Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3543).
-[^12]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3207).
-[^13]: Nuovo testo giusta il n. I del 1° mag. 2013, in vigore dal 1° giu. 2013 (RU 2013 1341).
-[^14]: Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3207).
-[^15]: Nuovo testo giusta l’all. n. 2 dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 1785).
-[^16]: [RU 1991 44, 1999 2424 art. 27 n. 1]
-[^17]: [RU 1990 887, 1999 2424 art. 27 n. 3]
-[^18]: Le mod. possono essere consultate alla RU 2007 3401.
-[^19]: Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3207).
-[^20]: Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3543).
-[^21]: Introdotto dal n. I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 2017 7391).
-[^22]: Introdotto dal n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6011).
-[^23]: Cfr. anche le prescrizioni dettagliate in materia di trattamento emanate dall’organo di coordinamento (art. 18 cpv. 2).
-[^24]: RS 510.413
+[^10]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3207).
+[^11]: RS 172.010
+[^12]: Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3543).
+[^13]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3207).
+[^14]: Nuovo testo giusta il n. I del 1° mag. 2013, in vigore dal 1° giu. 2013 (RU 2013 1341).
+[^15]: Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3207).
+[^16]: Nuovo testo giusta l’all. n. 2 dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 1785).
+[^17]: [RU 1991 44, 1999 2424 art. 27 n. 1]
+[^18]: [RU 1990 887, 1999 2424 art. 27 n. 3]
+[^19]: Le mod. possono essere consultate alla RU 2007 3401.
+[^20]: Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3207).
+[^21]: Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3543).
+[^22]: Introdotto dal n. I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 2017 7391).
+[^23]: Introdotto dal n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6011).
+[^24]: Cfr. anche le prescrizioni dettagliate in materia di trattamento emanate dall’organo di coordinamento (art. 18 cpv. 2).
+[^25]: RS 510.413

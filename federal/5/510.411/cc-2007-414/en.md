@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/414"
 title: "Ordinance on the of 4 July 2007 Protection of Federal Information (Information Protection Ordinance, IPO)"
 short: "IPO"
 lang: "en"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20210101/en/xml/fedlex-data-admin-ch-eli-cc-2007-414-20210101-en-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2007-414-20230901-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance on the <br>Protection of Federal Information
 
 (Information Protection Ordinance, IPO)
 
-of 4 July 2007 (Status as of 1 January 2021)
+of 4 July 2007 (Status as of 1 September 2023)
 
 The Swiss Federal Council,
 
@@ -54,7 +54,7 @@ In this Ordinance:
 - e. holder of classified information, confidant means a person who has been entrusted with classified information;
 - f. classification means assessing certain information according to the list of classification criteria (Art. 8) and formally marking with a classification label;
 - g. declassification means the cancellation of the classification label for information that is no longer sensitive;
-- h. IT and telecommunication systems means systems and their integrated applications and databases;
+- h[^4] IT and telecommunication systems means systems and their integrated applications and data collections;
 - i. IT security means IT security safeguards confidentiality, availability, integrity and reproducibility in electronic data processing;
 - j. codification means the use of designations and codenames;
 - k. Encryption means state-of-the-art technical transformation of plain text.
@@ -75,7 +75,9 @@ Any person who compiles or issues information requiring protection (sensitive in
 
 ###### Art. 5 «SECRET» information
 
-<sup>1</sup> Information is classified as «SECRET» if its disclosure to unauthorised persons may seriously harm national interests. The foregoing applies in particular to information, the disclosure of which may seriously compromise;
+<sup>1</sup>
+
+Information is classified as «SECRET» if its disclosure to unauthorised persons may seriously harm national interests. The foregoing applies in particular to information, the disclosure of which may seriously compromise:
 
 - a. the capacity to act of the Federal Assembly or Federal Council;
 - b. the security of the population;
@@ -110,11 +112,11 @@ Information is classified as «CONFIDENTIAL» if its disclosure to unauthorised 
 Information is classified as «INTERNAL»:
 
 - a. if its disclosure to unauthorised persons may be disadvantageous to national interests; and
-- b. if it need neither be classified as «SECRET» nor «CONFIDENTIAL».[^4]
+- b. if it need neither be classified as «SECRET» nor «CONFIDENTIAL».[^5]
 
 <sup>2</sup> Information from abroad that is classified as «RESTRICTED» or equivalent shall be processed as «INTERNAL» information.
 
-###### Art. 8[^5] List of classification criteria
+###### Art. 8[^6] List of classification criteria
 
 The General Secretaries Conference shall lay down in a list of classification criteria how certain sensitive federal data that occurs frequently must be classified.
 
@@ -134,7 +136,7 @@ Persons who due to their range of duties are to be granted access to classified 
 - b. obliged to observe secrecy; and
 - c. correspondingly trained and specialised.
 
-<sup>2</sup> Whether holders of classified information that are to be granted access to «SECRET» or «CONFIDENTIAL» information must undergo a personnel security screening procedure, is governed by the Ordinance of 19. December 2001[^6] on Personnel Security Screening.
+<sup>2</sup> Whether holders of classified information that are to be granted access to «SECRET» or «CONFIDENTIAL» information must undergo a personnel security screening procedure, is governed by the Ordinance of 19 December 2001[^7] on Personnel Security Screening.
 
 ###### Art. 11 Basic and continuing education and training
 
@@ -154,7 +156,7 @@ The specialist knowledge of holders of classified information pertaining to info
 
 <sup>2</sup> Classified information may only be disclosed or made accessible to those persons who must know about it.
 
-<sup>3</sup> In the case of requests for access to official documents, the relevant authority shall check whether access should be granted, restricted, postponed or refused in accordance with the Federal Act of 17 December 2004[^7] on Freedom of Information in the Administration, regardless of any classification.
+<sup>3</sup> In the case of requests for access to official documents, the relevant authority shall check whether access should be granted, restricted, postponed or refused in accordance with the Federal Act of 17 December 2004[^8] on Freedom of Information in the Administration, regardless of any classification.
 
 <sup>4</sup> Processing of information from abroad is governed by the relevant information protection agreement. If such an agreement does not exist, the information is processed according to the Swiss classification level that is equivalent to its classification level abroad.
 
@@ -182,11 +184,11 @@ Classified information is archived according to the legislation on archiving.
 
 <sup>1</sup> The processing of classified information and the handling of related information carriers is regulated in the Annex.
 
-<sup>2</sup> The General Secretaries Conference issues regulations on processing.[^8]
+<sup>2</sup> The General Secretaries Conference issues regulations on processing.[^9]
 
-<sup>3</sup> It regulates simplified handling of information by the intelligence services and the police according to their requirements; in doing so, it shall preserve adequate protection of information in accordance with this Ordinance.[^9]
+<sup>3</sup> It regulates simplified handling of information by the intelligence services and the police according to their requirements; in doing so, it shall preserve adequate protection of information in accordance with this Ordinance.[^10]
 
-<sup>4</sup> The processing of information classified as «SECRET» in the joint reporting procedure under Article 15 of the Government and Administration Organisation Act of 21 March 1997 is regulated by the Federal Chancellery; in doing so, it shall provide adequate information protection in accordance with this Ordinance.[^10]
+<sup>4</sup> The processing of information classified as «SECRET» in the joint reporting procedure under Article 15 of the Government and Administration Organisation Act of 21 March 1997 is regulated by the Federal Chancellery; in doing so, it shall provide adequate information protection in accordance with this Ordinance.[^11]
 
 # Section 5 Security Bodies
 
@@ -201,7 +203,7 @@ The information protection delegates have the following tasks in particular:
 - a. They ensure compliance with information protection in their area of responsibility.
 - b. They periodically check the presence and completeness of information carriers that are classified as SECRET.
 
-###### Art. 20[^11] Coordination Committee for Federal Information Protection
+###### Art. 20[^12] Coordination Committee for Federal Information Protection
 
 <sup>1</sup> The information protection delegates of the Departments and the Federal Chancellery form the Coordination Committee for Federal Information Protection (Coordination Committee).
 
@@ -213,12 +215,12 @@ The Coordination Committee has the following tasks:
 - b. It ensures a uniform information protection practice within the Confederation.
 - c. It coordinates its activities with the IT Security Committee.
 - d. It guarantees the provision of the information to the General Secretaries Conference.
-- e.[^12] Every two years, it reports to the General Secretaries Conference on strategic concerns of the Information Protection Report.
+- e.[^13] Every two years, it reports to the General Secretaries Conference on strategic concerns of the Information Protection Report.
 - f. It may consult other services.
 
 <sup>3</sup> In agreement with the Departments and the Federal Chancellery, it draws up business regulations for itself and the Coordination Agency.
 
-###### Art. 20a[^13] Coordination Agency for Federal Information Protection
+###### Art. 20a[^14] Coordination Agency for Federal Information Protection
 
 <sup>1</sup>
 
@@ -230,7 +232,7 @@ The Coordination Committee is supported by the Coordination Agency. The latter h
 - d. It creates the necessary training aids.
 - e. It may carry out the security inspections required by international treaties and further checks in consultation with the Departments and the Federal Chancellery.
 
-<sup>2</sup> The Coordination Agency is assigned in administrative terms to the General Secretariat of the Federal Department of Defence, Civil Protection and Sport.[^14]
+<sup>2</sup> The Coordination Agency is assigned in administrative terms to the General Secretariat of the Federal Department of Defence, Civil Protection and Sport.[^15]
 
 # Section 6 Final Provisions
 
@@ -244,10 +246,10 @@ The Departments and the Federal Chancellery shall implement this Ordinance.
 
 The following are repealed:
 
-- a. Ordinance of 10 December 1990<sup>[^15]</sup> on the Classification and Handling of Information from the Civilian Administrative Sector;
-- b. Ordinance of the Federal Department of Defence of 1 May 1990[^16] on the Protection of Military Information (Information Protection Ordinance).
+- a. Ordinance of 10 December 1990<sup>[^16]</sup> on the Classification and Handling of Information from the Civilian Administrative Sector;
+- b. Ordinance of the Federal Department of Defence of 1 May 1990[^17] on the Protection of Military Information (Information Protection Ordinance).
 
-<sup>2</sup> ...[^17]
+<sup>2</sup> ...[^18]
 
 ###### Art. 23 Transitional provisions
 
@@ -259,24 +261,24 @@ The following are repealed:
 
 <sup>1</sup> This Ordinance comes into force on 1 August 2007 and is valid until 31 December 2011 at the latest.
 
-<sup>2</sup> The period of validity of this Ordinance is extended until 31 December 2014.[^18]
+<sup>2</sup> The period of validity of this Ordinance is extended until 31 December 2014.[^19]
 
-<sup>3</sup> The period of validity of this Ordinance is extended until 31 December 2017.[^19]
+<sup>3</sup> The period of validity of this Ordinance is extended until 31 December 2017.[^20]
 
-<sup>4</sup> The period of validity of this Ordinance is extended until 31 December 2020.[^20]
+<sup>4</sup> The period of validity of this Ordinance is extended until 31 December 2020.[^21]
 
-<sup>5</sup> The period of validity of this Ordinance is extended until 31 December 2023.[^21]
+<sup>5</sup> The period of validity of this Ordinance is extended until 31 December 2023.[^22]
 
 Annex
 
-(Art. 18 para. 1)[^22]
+(Art. 18 para. 1)[^23]
 
 # Handling regulations
 
 |  | SECRET | CONFIDENTIAL | INTERNAL | Person Responsible |
 |---|---|---|---|---|
 | Creation |  |  |  |  |
-| Resources (the regulations agreed on implementing the Ordinance of 29 August 1990[^23] on Classification Procedure for Assignments with Classified Military Content apply. | Electronically: only with resources authorised by the Coordination Agency (exception: armed forces) | Electronically: only with resources authorised by the Coordination Agency (exception: armed forces) | Arbitrary | Author |
+| Resources (the regulations agreed on implementing the Ordinance of 29 August 1990[^24] on Classification Procedure for Assignments with Classified Military Content apply. | Electronically: only with resources authorised by the Coordination Agency (exception: armed forces) | Electronically: only with resources authorised by the Coordination Agency (exception: armed forces) | Arbitrary | Author |
 | Classification | Mark every page with: <br>«SECRET» | Mark every page with: «CONFIDENTIAL» | Mark every page with: «INTERNAL» |  |
 | Numbering | Compulsory | Optional | None |  |
 | Registration | Coordination Agency’s forms | List of recipients | Optional |  |
@@ -307,23 +309,24 @@ Annex
 [^1]: SR 172.010
 [^2]: SR 510.10
 [^3]: SR 172.010.1
-[^4]: Amended by No I of the Ordinance of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3207).
-[^5]: Amended by No I of the Ordinance of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3207).
-[^6]: SR 120.4
-[^7]: SR 152.3
-[^8]: Amended by No I of the Ordinance of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3207).
-[^9]: Amended by No I of the Ordinance of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3207).
-[^10]: Inserted by No I of the Ordinance of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3543).
-[^11]: Amended by No I of the Ordinance of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3207).
-[^12]: Amended by No I of the Ordinance of 1 May 2013, in force since 1 June 2013 (AS 2013 1341).
-[^13]: Inserted by No I of the Ordinance of 30 June 2010, in force since 1 Aug.. 2010 (AS 2010 3207).
-[^14]: Amended by Annex No 2 of the Ordinance of 3 June 2016, in force since 1 July 2016 (AS 2016 1785).
-[^15]: [AS 1991 44, 1999 2424 Art. 27 No 1]
-[^16]: [AS 1990 887, 1999 2424 Art. 27 No 3]
-[^17]: These amendments may be consulted under AS 2007 3401.
-[^18]: Inserted by No I of the Ordinance of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3207).
-[^19]: Inserted by No I of the Ordinance of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3543).
-[^20]: Inserted by No I of the Ordinance of 1 Dec. 2017, in force since 1 Jan. 2018 (AS 2017 7391).
-[^21]: Inserted by No I of the Ordinance of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6011).
-[^22]: See also detailed processing regulations for the Coordination Agency (Art. 18, para 2).
-[^23]: SR 510.413
+[^4]: Amended by Annex 2 No II 61 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^5]: Amended by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3207).
+[^6]: Amended by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3207).
+[^7]: [AS 2002 377, 2005 4571, 2006 4177 Art. 13 4705 No II 1, 2008 4943 No I 3 5747 annex No 2, 2009 6937 annex 4 No II 2. AS 2011 1031 Art. 31 para. 1]. See now: the O of 4 March 2011 (SR 120.4).
+[^8]: SR 152.3
+[^9]: Amended by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3207).
+[^10]: Amended by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3207).
+[^11]: Inserted by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3543).
+[^12]: Amended by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3207).
+[^13]: Amended by No I of the O of 1 May 2013, in force since 1 June 2013 (AS 2013 1341).
+[^14]: Inserted by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3207).
+[^15]: Amended by Annex No 2 of the O of 3 June 2016, in force since 1 July 2016 (AS 2016 1785).
+[^16]: [AS 1991 44, 1999 2424 Art. 27 No 1]
+[^17]: [AS 1990 887, 1999 2424 Art. 27 No 3]
+[^18]: These amendments may be consulted under AS 2007 3401.
+[^19]: Inserted by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3207).
+[^20]: Inserted by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3543).
+[^21]: Inserted by No I of the O of 1 Dec. 2017, in force since 1 Jan. 2018 (AS 2017 7391).
+[^22]: Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6011).
+[^23]: See also detailed processing regulations for the Coordination Agency (Art. 18 para 2).
+[^24]: SR 510.413
