@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/633"
 title: "Ordinanza del 20 ottobre 2021 concernente la restituzione, la ripresa e lo smaltimento degli apparecchi elettrici ed elettronici (ORSAE)"
 short: "ORSAE"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/633/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2021-633-20220101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/633/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2021-633-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente la restituzione, la ripresa e lo smaltimento degli appa
 
 (ORSAE)
 
-del 20 ottobre 2021 (Stato 1° gennaio 2022)
+del 20 ottobre 2021 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -89,9 +89,9 @@ Chi intende disfarsi di un apparecchio o di un componente deve restituirlo a un 
 
 Chi è soggetto all’obbligo di ripresa deve indicare che gli apparecchi e i componenti vengono ripresi gratuitamente. È escluso da questo obbligo chi è soggetto all’obbligo di ripresa di apparecchi secondo l’articolo 2 capoverso 2.
 
-###### Art. 8 Protezione dei dati
+###### Art. 8[^2] Protezione dei dati
 
-Chi è soggetto all’obbligo di ripresa, i gestori di centri pubblici di raccolta nonché le imprese di smaltimento devono, per i dispositivi di archiviazione a loro consegnati nei quali sono salvati dati personali, rispettare le disposizioni della legge federale del 19 giugno 1992[^2] sulla protezione dei dati o le rispettive disposizioni cantonali.
+Chi è soggetto all’obbligo di ripresa, i gestori di centri pubblici di raccolta nonché le imprese di smaltimento devono, per i dispositivi di archiviazione a loro consegnati nei quali sono salvati dati personali, rispettare le disposizioni della legge federale del 25 settembre 2020[^3] sulla protezione dei dati o le rispettive disposizioni cantonali.
 
 ###### Art. 9 Obbligo di smaltimento
 
@@ -116,7 +116,7 @@ Chi si occupa dello smaltimento di apparecchi e di componenti deve garantire che
 
 - a. gli apparecchi e i componenti che presentano un rischio particolare per l’uomo e per l’ambiente, come il pericolo di incendio o di esplosione o l’emissione di sostanze pericolose, devono essere smaltiti separatamente nel rispetto delle prescrizioni di sicurezza giuridiche e aziendali;
 - b.
-  i componenti che contengono sostanze particolarmente nocive secondo l’ordinanza del 18 maggio 2005[^3] sulla riduzione dei rischi inerenti ai prodotti chimici devono essere rimossi nelle prime fasi del processo di trattamento e smaltiti separatamente, al fine di prevenire la diffusione di sostanze nocive; in particolare si intendono:
+  i componenti che contengono sostanze particolarmente nocive secondo l’ordinanza del 18 maggio 2005[^4] sulla riduzione dei rischi inerenti ai prodotti chimici devono essere rimossi nelle prime fasi del processo di trattamento e smaltiti separatamente, al fine di prevenire la diffusione di sostanze nocive; in particolare si intendono:
   - 1. i componenti contenenti cadmio e mercurio,
   - 2. i gas climalteranti e i gas che impoveriscono lo strato di ozono,
   - 3. le materie plastiche contenenti sostanze ignifughe vietate o metalli pesanti,
@@ -170,16 +170,17 @@ Allegato
 
 ## I
 
-L’ordinanza del 14 gennaio 1998[^4] concernente la restituzione, la ripresa e lo smaltimento degli apparecchi elettrici ed elettronici è abrogata.
+L’ordinanza del 14 gennaio 1998[^5] concernente la restituzione, la ripresa e lo smaltimento degli apparecchi elettrici ed elettronici è abrogata.
 
 ## II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-....[^5]
+...[^6]
 
 [^1]: RS 814.01
-[^2]: RS 235.1
-[^3]: RS 814.81
-[^4]: [RU 1998 827; 1999 1408; 2000 703 n. II 10; 2004 3529; 2005 4199 all. 3 n. II 7]
-[^5]: Le mod. possono essere consultate alla RU 2021 633.
+[^2]: Nuovo testo giusta l’all. 2 n. II 105 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^3]: RS 235.1
+[^4]: RS 814.81
+[^5]: [RU 1998 827; 1999 1408; 2000 703 n. II 10; 2004 3529; 2005 4199 all. 3 n. II 7]
+[^6]: Le mod. possono essere consultate alla RU 2021 633.
