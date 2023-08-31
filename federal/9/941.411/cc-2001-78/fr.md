@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/78"
 title: "Ordonnance sur les explosifs du 27 novembre 2000 (OExpl)"
 short: "OExpl"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-78-20230101-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2001-78-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les explosifs
 
 (OExpl)[^1]
 
-du 27 novembre 2000 (État le 1<sup>er</sup> janvier 2023)
+du 27 novembre 2000 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -1301,15 +1301,15 @@ Aux émoluments s’ajoutent les frais suivants:
 
 L’OCE peut coopérer avec des services techniques et scientifiques, en particulier avec le service scientifique et de recherches de l’institut de police scientifique de Zurich[^161] («Wissenschaftlicher Forschungsdienst des Forensischen Institutes Zürich»). La coopération est réglée contractuellement.
 
-# Titre 9a[^162] Fichier électronique BARBARA
+# Titre 9a[^162] Banque de données BARBARA[^163]
 
-###### Art. 117a But
+###### Art. 117a[^164] But
 
-Le fichier électronique BARBARA est exploité aux fins de lutte contre les infractions pénales en relation avec le commerce des matières explosives, des engins pyrotechniques et de poudre de guerre. Il sert en outre au déroulement administratif du commerce de ces objets.
+La banque de données BARBARA est exploitée aux fins de lutte contre les infractions pénales en relation avec le commerce des matières explosives, des engins pyrotechniques et de poudre de guerre. Elle sert en outre au déroulement administratif du commerce de ces objets.
 
-###### Art. 117b Compétence
+###### Art. 117b[^165] Compétence
 
-L’exploitation du fichier électronique BARBARA relève de la compétence de l’Office fédéral de la police (fedpol).
+L’exploitation de la banque de données BARBARA relève de la compétence de l’Office fédéral de la police (fedpol).
 
 ###### Art. 117c Structure
 
@@ -1317,7 +1317,7 @@ BARBARA se compose de:
 
 - a. données relatives aux autorisations;
 - b. données sur les communications et les informations échangées;
-- c.[^163] ...
+- c.[^166] ...
 - d. documents techniques.
 
 ###### Art. 117d Contenu
@@ -1333,7 +1333,7 @@ L’OCE traite dans BARBARA les données personnelles suivantes:
 - e. les autorisations de vendre accordées (art. 35);
 - f. des données sur la gestion de la correspondance et des dossiers.
 
-<sup>2</sup> ...[^164]
+<sup>2</sup> ...[^167]
 
 ###### Art. 117e Droits d’accès
 
@@ -1341,8 +1341,8 @@ L’OCE traite dans BARBARA les données personnelles suivantes:
 
 Les autorités suivantes ont accès en ligne aux données enregistrées dans BARBARA:
 
-- a.[^165] l’OCE;
-- b. la Police judiciaire fédérale, aux fins d’exécution de ses tâches en vertu de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération[^166], du code de procédure pénale[^167] et de la loi fédérale du 23 décembre 2011 sur la protection extraprocédurale des témoins[^168];
+- a.[^168] l’OCE;
+- b. la Police judiciaire fédérale, aux fins d’exécution de ses tâches en vertu de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération[^169], du code de procédure pénale[^170] et de la loi fédérale du 23 décembre 2011 sur la protection extraprocédurale des témoins[^171];
 - c. les conseillers à la protection des données de fedpol aux fins d’exécution de leurs tâches de contrôle;
 - d. les personnes chargées de la maintenance et de la programmation informatiques aux fins d’exécution de leurs tâches.
 
@@ -1354,16 +1354,16 @@ Les autorités suivantes ont accès en ligne aux données enregistrées dans BAR
 
 <sup>2</sup>
 
-Il peut transmettre sur demande des données enregistrées dans le fichier électronique notamment aux autorités suivantes, pour autant qu’elles en aient besoin pour accomplir leurs tâches légales et qu’elles soient autorisées à traiter ces données:
+Il peut transmettre sur demande des données enregistrées dans la banque de données notamment aux autorités suivantes, pour autant qu’elles en aient besoin pour accomplir leurs tâches légales et qu’elles soient autorisées à traiter ces données:[^172]
 
 - a. les autorités cantonales et fédérales de poursuite pénale;
 - b. l’institut de police scientifique de Zurich;
 - c. la SUVA;
-- d.[^169] le SEFRI.
+- d.[^173] le SEFRI.
 
 ###### Art. 117g Journalisation
 
-Tout traitement de données dans BARBARA est journalisé. Les procès-verbaux sont conservés pendant un an.
+Tout traitement de données dans BARBARA est journalisé. Les procès-verbaux de journalisation sont conservés pendant un an, séparément du système dans lequel les données personnelles sont traitées.[^174]
 
 ###### Art. 117h Durée de conservation et suppression des données
 
@@ -1371,9 +1371,9 @@ Tout traitement de données dans BARBARA est journalisé. Les procès-verbaux so
 
 <sup>2</sup> À l’issue du délai de conservation, les données sont supprimées à moins qu’elles doivent être déposées auprès des Archives fédérales suisses.
 
-###### Art. 117i Archivage
+###### Art. 117i[^175] Archivage
 
-Les données du fichier sont proposées aux Archives fédérales suisses conformément à l’art. 21 de la loi fédérale du 19 juin 1992 sur la protection des données[^170] et à l’art. 6 de la loi fédérale du 26 juin 1998 sur l’archivage[^171].
+Les données sont proposées aux Archives fédérales suisses conformément à l’art. 38 de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^176] et à l’art. 6 de la loi fédérale du 26 juin 1998 sur l’archivage[^177].
 
 ###### Art. 117j Sécurité des données
 
@@ -1381,14 +1381,14 @@ Les données du fichier sont proposées aux Archives fédérales suisses conform
 
 La sécurité des données est garantie conformément à:
 
-- a. l’art. 7 de la loi fédérale du 19 juin 1992 sur la protection des données[^172];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^173].[^174]
+- a.[^178] l’art. 8 LPD[^179];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^180].[^181]
 
 <sup>2</sup> L’OCE prend les mesures nécessaires du point de vue organisationnel pour empêcher les accès non autorisés aux données.
 
-###### Art. 117k Droit d’accès des personnes concernées
+###### Art. 117k[^182] Droit d’accès des personnes concernées
 
-Le droit d’accès des personnes concernées aux données, de même que le droit à la rectification et à la suppression des données, sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^175].
+Le droit d’accès des personnes concernées aux données, de même que le droit à la rectification et à la destruction des données, sont régis par la LPD[^183].
 
 ###### Art. 117l Règlement de traitement
 
@@ -1396,19 +1396,19 @@ L’Office fédéral de la police édicte un règlement relatif au traitement de
 
 # Titre 10 Dispositions finales
 
-###### Art. 118[^176] Annexes
+###### Art. 118[^184] Annexes
 
 Le Département fédéral de justice et police peut adapter les annexes 1 à 16 aux circonstances.
 
-###### Art. 119[^177]
+###### Art. 119[^185]
 
-###### Art. 119a[^178] Dispositions transitoires relatives à la modification du 12 mai 2010
+###### Art. 119a[^186] Dispositions transitoires relatives à la modification du 12 mai 2010
 
-<sup>1</sup> et <sup>2</sup> ...[^179]
+<sup>1</sup> et <sup>2</sup> ...[^187]
 
 <sup>3</sup> Lors de l’entrée en vigueur de la modification du 12 mai 2010, aucune attestation de conformité ne doit être présentée pour les engins pyrotechniques au bénéfice d’une homologation délivrée selon l’ancien droit et non encore échue. Cette exemption ne pourra s’appliquer au-delà de la date d’expiration de l’homologation mais au plus tard jusqu’au 3 juillet 2017.
 
-<sup>4</sup> ...[^180]
+<sup>4</sup> ...[^188]
 
 <sup>5</sup> Si les normes requises pour la procédure d’évaluation de conformité prévue par l’art. 25 n’existent pas encore pour un engin pyrotechnique, l’OCE est compétent pour l’homologation selon les règles de l’annexe 16.
 
@@ -1420,15 +1420,15 @@ Le Département fédéral de justice et police peut adapter les annexes 1 à 16 
 
 <sup>9</sup> Les permis avec mention A portant une date d’examen antérieure au 1<sup>er</sup> janvier 1991, ainsi que la mention relative aux travaux de minage spéciaux déclenchement d’avalanches avec une date d’examen antérieure au 1<sup>er</sup> janvier 1988, n’autorisent toutefois l’utilisation des matières explosives que dans les limites admises jusqu’ici.
 
-###### Art. 119b[^181] Disposition transitoire relative à l’identification et à la traçabilité des explosifs
+###### Art. 119b[^189] Disposition transitoire relative à l’identification et à la traçabilité des explosifs
 
-Les exigences relatives à l’identification et à la traçabilité des explosifs formulées aux art. 20, 21 et 23, ainsi qu’à l’annexe 14, doivent être remplies dès le 5 avril 2013. Les exigences formulées à l’annexe 14, ch. 2, al. 10, et ch. 12 et 13 ne doivent toutefois être remplies qu’à partir du 5 avril 2015.[^182]
+Les exigences relatives à l’identification et à la traçabilité des explosifs formulées aux art. 20, 21 et 23, ainsi qu’à l’annexe 14, doivent être remplies dès le 5 avril 2013. Les exigences formulées à l’annexe 14, ch. 2, al. 10, et ch. 12 et 13 ne doivent toutefois être remplies qu’à partir du 5 avril 2015.[^190]
 
-###### Art. 119c[^183] Disposition transitoire relative aux étiquettes des engins pyrotechniques
+###### Art. 119c[^191] Disposition transitoire relative aux étiquettes des engins pyrotechniques
 
 Les étiquettes d’engins pyrotechniques comportant l’ancienne dénomination des catégories (1 à 4) sont tolérées sur le marché jusqu’au 31 janvier 2026 au plus tard.
 
-###### Art. 119d[^184] Dispositions transitoires relatives à la modification du 12 avril 2017
+###### Art. 119d[^192] Dispositions transitoires relatives à la modification du 12 avril 2017
 
 <sup>1</sup>
 
@@ -1439,19 +1439,19 @@ Une autorisation de fabrication ou d’importation peut être octroyée jusqu’
 
 <sup>2</sup> Les autorisations de fabrication ou d’importation octroyées avant le 3 juillet 2017 demeurent valables jusqu’à l’échéance de leur validité.
 
-<sup>3</sup> ...[^185]
+<sup>3</sup> ...[^193]
 
-###### Art. 119e[^186] Disposition transitoire relative à la modification du 18 novembre 2020
+###### Art. 119e[^194] Disposition transitoire relative à la modification du 18 novembre 2020
 
 Les engins pyrotechniques dont la fabrication ou l’importation a été autorisée conformément à l’art. 119*d*, al. 1 et 2, peuvent être mis à disposition sur le marché jusqu’au 31 janvier 2023 au plus tard.
 
-###### Art. 119f[^187] Disposition transitoire relative à la modification du 25 mai 2022
+###### Art. 119f[^195] Disposition transitoire relative à la modification du 25 mai 2022
 
-Les données visées aux art. 117*c*, let. c, et 117*d*, al. 2, qui figurent dans BARBARA lors de l’entrée en vigueur de la modification du 25 mai 2022 sont transférées dans le système d’information visé l’art. 21 de la loi fédérale du 25 septembre 2020 sur les précurseurs de substances explosibles (LPSE)[^188] (art. 22, let. f, LPSE).
+Les données visées aux art. 117*c*, let. c, et 117*d*, al. 2, qui figurent dans BARBARA lors de l’entrée en vigueur de la modification du 25 mai 2022 sont transférées dans le système d’information visé l’art. 21 de la loi fédérale du 25 septembre 2020 sur les précurseurs de substances explosibles (LPSE)[^196] (art. 22, let. f, LPSE).
 
 ###### Art. 120 Abrogation du droit en vigueur
 
-L’ordonnance du 26 mars 1980 sur les explosifs[^189] est abrogée.
+L’ordonnance du 26 mars 1980 sur les explosifs[^197] est abrogée.
 
 ###### Art. 121 Entrée en vigueur
 
@@ -1883,9 +1883,9 @@ Les entreprises peuvent joindre des copies adhésives détachables de l’étiqu
 
 <sup>3</sup> Les données collectées, y compris le numéro d’identification unique, sont enregistrées et conservées pendant 10 ans à compter de la livraison ou de la dernière date, pour autant qu’elle soit connue, après la fin de la durée de vie de la matière explosive, même si l’entreprise concernée à mis un terme à ses activités.
 
-## 13 Fichier
+## 13 Registre
 
-<sup>1</sup> Les entreprises spécialisées dans le domaine des matières explosives tiennent un fichier contenant l’ensemble des numéros d’identification des matières explosives, de même que toute information pertinente, y compris le type de matière explosive, le nom de l’entreprise détentrice ou du particulier détenteur.
+<sup>1</sup> Les entreprises spécialisées dans le domaine des matières explosives tiennent un registre contenant l’ensemble des numéros d’identification des matières explosives, de même que toute information pertinente, y compris le type de matière explosive, le nom de l’entreprise détentrice ou du particulier détenteur.
 
 <sup>2</sup> Elles répertorient le lieu où est entreposée chaque matière explosive lorsqu’elle est en leur possession ou lorsqu’elles en ont la charge, et ce jusqu’à son déplacement en vue de son transfert de possession ou de charge.
 
@@ -1905,7 +1905,7 @@ Annexe 15
 
 # Équivalences terminologiques
 
-Pour interpréter correctement les directives 2014/28/UE[^190], 2013/29/UE[^191] et 2008/43/CE[^192], auxquelles renvoie la présente ordonnance, on appliquera les équivalences terminologiques suivantes:
+Pour interpréter correctement les directives 2014/28/UE[^198], 2013/29/UE[^199] et 2008/43/CE[^200], auxquelles renvoie la présente ordonnance, on appliquera les équivalences terminologiques suivantes:
 
 ## 1 Termes allemands
 
@@ -2192,33 +2192,41 @@ Police judiciaire fédérale
 [^160]: Nouvelle teneur selon l’app. 2 ch. 3 de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
 [^161]: Nouvelle expression selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247). Il a été tenu compte de cette mod. dans tout le texte.
 [^162]: Introduit par l’app. 2 ch. 3 de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
-[^163]: Abrogée par l’annexe 2 ch. 10 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, avec effet au 1er janv. 2023 (RO 2022 353).
-[^164]: Abrogé par l’annexe 2 ch. 10 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, avec effet au 1er janv. 2023 (RO 2022 353).
-[^165]: Nouvelle teneur selon l’annexe 2 ch. 10 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
-[^166]: RS 360
-[^167]: RS 312.0
-[^168]: RS 312.2
-[^169]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^170]: RS 235.1
-[^171]: RS 152.1
-[^172]: RS 235.1
-[^173]: RS 120.73
-[^174]: Nouvelle teneur selon l’annexe ch. 37 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^175]: RS 235.1
-[^176]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^177]: Abrogé par le ch. I de l’O du 12 mai 2010, avec effet au 1er juil. 2010 (RO 2010 2229).
-[^178]: Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^179]: Abrogés par le ch. I de l’O du 12 avr. 2017, avec effet au 1er mai 2017 (RO 2017 2627).
-[^180]: Abrogé par le ch. I de l’O du 21 mars 2012, avec effet au 4 avr. 2012 (RO 2012 1485).
-[^181]: Introduit par le ch. I de l’O du 21 mars 2012, en vigueur depuis le 4 avr. 2012 (RO 2012 1485)
-[^182]: Nouvelle teneur de la phrase selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er oct. 2012 (RO 2012 5315).
-[^183]: Introduit par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^184]: Introduit par le ch. I de l’O du 12 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2627).
-[^185]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er fév. 2021 (RO 2020 5763).
-[^186]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er fév. 2020 (RO 2020 5763).
-[^187]: Introduit par l’annexe 2 ch. 10 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
-[^188]: RS 941.42
-[^189]: [RO 1980 536; 1990 1982; 1998 993; 2000 187 art. 21 ch. 9, 291 annexe ch. II 8]
-[^190]: Cf. note de bas de page relative à l’art. 1a, al. 2.
-[^191]: Cf. note de bas de page relative à l’art. 1a, al. 2.
-[^192]: Cf. note de bas de page relative à l’art. 1a, al. 2.
+[^163]: Nouvelle teneur selon l’annexe 2 ch. II 135 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^164]: Nouvelle teneur selon l’annexe 2 ch. II 135 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^165]: Nouvelle teneur selon l’annexe 2 ch. II 135 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^166]: Abrogée par l’annexe 2 ch. 10 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, avec effet au 1er janv. 2023 (RO 2022 353).
+[^167]: Abrogé par l’annexe 2 ch. 10 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, avec effet au 1er janv. 2023 (RO 2022 353).
+[^168]: Nouvelle teneur selon l’annexe 2 ch. 10 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
+[^169]: RS 360
+[^170]: RS 312.0
+[^171]: RS 312.2
+[^172]: Nouvelle teneur selon l’annexe 2 ch. II 135 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^173]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^174]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 135 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^175]: Nouvelle teneur selon l’annexe 2 ch. II 135 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^176]: RS 235.1
+[^177]: RS 152.1
+[^178]: Nouvelle teneur selon l’annexe 2 ch. II 135 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^179]: RS 235.1
+[^180]: RS 120.73
+[^181]: Nouvelle teneur selon l’annexe ch. 37 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^182]: Nouvelle teneur selon l’annexe 2 ch. II 135 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^183]: RS 235.1
+[^184]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^185]: Abrogé par le ch. I de l’O du 12 mai 2010, avec effet au 1er juil. 2010 (RO 2010 2229).
+[^186]: Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^187]: Abrogés par le ch. I de l’O du 12 avr. 2017, avec effet au 1er mai 2017 (RO 2017 2627).
+[^188]: Abrogé par le ch. I de l’O du 21 mars 2012, avec effet au 4 avr. 2012 (RO 2012 1485).
+[^189]: Introduit par le ch. I de l’O du 21 mars 2012, en vigueur depuis le 4 avr. 2012 (RO 2012 1485)
+[^190]: Nouvelle teneur de la phrase selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er oct. 2012 (RO 2012 5315).
+[^191]: Introduit par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^192]: Introduit par le ch. I de l’O du 12 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2627).
+[^193]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er fév. 2021 (RO 2020 5763).
+[^194]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er fév. 2020 (RO 2020 5763).
+[^195]: Introduit par l’annexe 2 ch. 10 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
+[^196]: RS 941.42
+[^197]: [RO 1980 536; 1990 1982; 1998 993; 2000 187 art. 21 ch. 9, 291 annexe ch. II 8]
+[^198]: Cf. note de bas de page relative à l’art. 1a, al. 2.
+[^199]: Cf. note de bas de page relative à l’art. 1a, al. 2.
+[^200]: Cf. note de bas de page relative à l’art. 1a, al. 2.
