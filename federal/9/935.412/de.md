@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/530"
 title: "Verordnung vom 12. August 2015 über das Datenbearbeitungssystem private Sicherheitsdienstleistungen (VDPS)"
 short: "VDPS"
 lang: "de"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/530/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2015-530-20210401-de-xml-7.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/530/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2015-530-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
 935.412
 
-Verordnung <br>über das Datenbearbeitungssystem private <br>Sicherheitsdienstleistungen
+Verordnung<br>über das Datenbearbeitungssystem private <br>Sicherheitsdienstleistungen
 
 (VDPS)
 
-vom 12. August 2015 (Stand am 1. April 2021)
+vom 12. August 2015 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 57*h* Absatz 3 des Regierungs- <br>und Verwaltungsorganisationsgesetzes vom 21. März 1997[^1] <br>und auf Artikel 38 des Bundesgesetzes vom 27. September 2013[^2] <br>über die im Ausland erbrachten privaten Sicherheitsdienstleistungen (BPS),
+gestützt auf Artikel 57*h*<sup>ter</sup> des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^1] (RVOG) <br>und auf Artikel 38 des Bundesgesetzes vom 27. September 2013[^2] über die im Ausland erbrachten privaten Sicherheitsdienstleistungen (BPS),[^3]
 
 verordnet:
 
@@ -52,7 +52,7 @@ Im DPS werden folgende Daten bearbeitet:
 
 - a. betreffend das meldepflichtige Unternehmen: Angaben zu den Identitäten und den beabsichtigten Tätigkeiten nach Anhang 1;
 - b. betreffend das Personal und die Mitglieder der Geschäftsleitung oder des Aufsichtsorgans des meldepflichtigen Unternehmens: die Daten nach Anhang 2;
-- c. betreffend die Auftraggeberinnen und Auftraggeber sowie die Empfängerinnen und Empfänger von privaten Sicherheitsdienstleistungen nach Artikel 5 der Verordnung vom 24. Juni 2015[^3] über die im Ausland erbrachten privaten Sicherheitsdienstleistungen: die Daten nach Anhang 3.
+- c. betreffend die Auftraggeberinnen und Auftraggeber sowie die Empfängerinnen und Empfänger von privaten Sicherheitsdienstleistungen nach Artikel 5 der Verordnung vom 24. Juni 2015[^4] über die im Ausland erbrachten privaten Sicherheitsdienstleistungen: die Daten nach Anhang 3.
 
 <sup>2</sup> Die zuständigen Mitarbeiterinnen und Mitarbeiter der PD erfassen die Daten im DPS; sie können die Daten jederzeit bearbeiten.
 
@@ -90,8 +90,8 @@ Im DPS können alle Dokumente zu elektronisch gespeicherten Geschäften erfasst 
 
 Die Daten- und die Informatiksicherheit richten sich nach:
 
-- a. der Verordnung vom 14. Juni 1993[^4] zum Bundesgesetz über den Datenschutz;
-- b. der Cyberrisikenverordnung vom 27. Mai 2020[^5].[^6]
+- a.[^5] der Datenschutzverordnung vom 31. August 2022[^6];
+- b. der Cyberrisikenverordnung vom 27. Mai 2020[^7].[^8]
 
 <sup>2</sup> Die PD erlässt ein Bearbeitungsreglement. Dieses regelt die organisatorischen und technischen Massnahmen zur Gewährleistung der Datensicherheit sowie die Kontrolle der Datenbearbeitung.
 
@@ -99,7 +99,7 @@ Die Daten- und die Informatiksicherheit richten sich nach:
 
 <sup>1</sup> Die Zugriffe auf das DPS und die Änderungen werden laufend protokolliert.
 
-<sup>2</sup> Die Protokolle werden ein Jahr aufbewahrt.
+<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^9]
 
 # 4. Abschnitt: Aufbewahrung, Archivierung und Vernichtung der Daten
 
@@ -170,7 +170,10 @@ Anhang 3
 
 [^1]: SR 172.010
 [^2]: SR 935.41
-[^3]: SR 935.411
-[^4]: SR 235.11
-[^5]: SR 120.73
-[^6]: Fassung gemäss Anhang Ziff. 36 der V vom 24. Februar 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^3]: Fassung gemäss Anhang 2 Ziff. II 133 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^4]: SR 935.411
+[^5]: Fassung gemäss Anhang 2 Ziff. II 133 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^6]: SR 235.11
+[^7]: SR 120.73
+[^8]: Fassung gemäss Anhang Ziff. 36 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^9]: Fassung gemäss Anhang 2 Ziff. II 133 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).

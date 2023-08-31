@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/530"
 title: "Ordinanza del 12 agosto 2015 sul sistema di trattamento dei dati concernenti le prestazioni di sicurezza private (ODPSP)"
 short: "ODPSP"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/530/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2015-530-20210401-it-xml-7.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/530/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2015-530-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza <br>sul sistema di trattamento dei dati concernenti <br>le prestazioni
 
 (ODPSP)
 
-del 12 agosto 2015 (Stato 1° aprile 2021) (Stato 1° aprile 2021)
+del 12 agosto 2015 (Stato 1° settembre 2023)
 
 Il Consiglio federale Svizzero,
 
-visto l’articolo 57*h* capoverso 3 della legge federale del 21 marzo 1997[^1] sull’organizzazione del Governo e dell’Amministrazione; <br>visto l’articolo 38 della legge federale del 27 settembre 2013[^2] sulle prestazioni <br>di sicurezza private fornite all’estero (LPSP),
+visto l’articolo 57*h*<sup>ter</sup> della legge federale del 21 marzo 1997[^1] sull’organizzazione del Governo e dell’Amministrazione (LOGA);<br>visto l’articolo 38 della legge federale del 27 settembre 2013[^2] sulle prestazioni di sicurezza private fornite all’estero (LPSP),[^3]
 
 ordina:
 
@@ -52,7 +52,7 @@ Nel sistema di trattamento dei dati sono trattati i dati concernenti:
 
 - a. le imprese soggette all’obbligo di notificazione: dati di cui all’allegato 1 sull’identità e le attività previste;
 - b. il personale e i membri della direzione o dell’organo di vigilanza dell’impresa soggetta all’obbligo di notificazione: dati di cui all’allegato 2;
-- c. il mandante e il destinatario delle prestazioni di sicurezza private secondo l’articolo 5 dell’ordinanza del 24 giugno 2015[^3] sulle prestazioni di sicurezza private fornite all’estero: dati di cui all’allegato 3.
+- c. il mandante e il destinatario delle prestazioni di sicurezza private secondo l’articolo 5 dell’ordinanza del 24 giugno 2015[^4] sulle prestazioni di sicurezza private fornite all’estero: dati di cui all’allegato 3.
 
 <sup>2</sup> I collaboratori competenti della DP registrano i dati nel sistema di trattamento dei dati; possono trattare i dati in qualsiasi momento.
 
@@ -90,8 +90,8 @@ Nel sistema di trattamento dei dati possono essere immessi tutti i documenti rel
 
 La sicurezza dei dati e la sicurezza informatica sono rette:
 
-- a. dall’ordinanza del 14 giugno 1993[^4] relativa alla legge federale sulla protezione dei dati;
-- b. dall’ordinanza del 27 maggio 2020[^5] sui ciber-rischi.[^6]
+- a.[^5] dall’ordinanza del 31 agosto 2022<sup>[^6]</sup> sulla protezione dei dati;
+- b. dall’ordinanza del 27 maggio 2020[^7] sui ciber-rischi.[^8]
 
 <sup>2</sup> La DP emana un regolamento sul trattamento dei dati. Il regolamento disciplina le misure organizzative e tecniche volte ad assicurare la sicurezza dei dati e il controllo del trattamento dei dati.
 
@@ -99,7 +99,7 @@ La sicurezza dei dati e la sicurezza informatica sono rette:
 
 <sup>1</sup> Gli accessi al sistema di trattamento dei dati e le modifiche sono costantemente verbalizzati.
 
-<sup>2</sup> I verbali sono conservati per un anno.
+<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^9]
 
 # Sezione 4: Conservazione, archiviazione e cancellazione dei dati
 
@@ -170,7 +170,10 @@ Allegato 3
 
 [^1]: RS 172.010
 [^2]: RS 935.41
-[^3]: RS 935.411
-[^4]: RS 235.11
-[^5]: RS 120.73
-[^6]: Nuovo testo giusta l’all. n. 36 dell’O del 24 febbraio 2021, in vigore dal 1° aprile 2021 (RU 2021 132).
+[^3]: Nuovo testo giusta l’all. 2 n. II 133 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^4]: RS 935.411
+[^5]: Nuovo testo giusta l’all. 2 n. II 133 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^6]: RS 235.11
+[^7]: RS 120.73
+[^8]: Nuovo testo giusta l’all. n. 36 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^9]: Nuovo testo giusta l’all. 2 n. II 133 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
