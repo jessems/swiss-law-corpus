@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/71"
 title: "Bundesgesetz vom 17. Juni 2005 über Massnahmen zur Bekämpfung der Schwarzarbeit (Bundesgesetz gegen die Schwarzarbeit, BGSA)"
 short: "BGSA"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/71/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2007-71-20200101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/71/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2007-71-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über Massnahmen zur Bekämpfung der Schwarzarbeit
 
 (Bundesgesetz gegen die Schwarzarbeit, BGSA)
 
-vom 17. Juni 2005 (Stand am 1. Januar 2020)
+vom 17. Juni 2005 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -140,7 +140,9 @@ Die Behörden, die für die Sanktionen und administrativen Massnahmen im Zusamme
 
 <sup>1</sup> Die kantonalen Steuerbehörden erstatten den kantonalen Ausgleichskassen Meldung, wenn sie feststellen, dass Einkommen aus unselbständiger Erwerbstätigkeit überhaupt nicht deklariert wurden. Der Bundesrat legt einen Mindestbetrag für das zu meldende Einkommen fest.
 
-<sup>2</sup> Die für die Arbeitslosenversicherung zuständigen Behörden der Kantone und des Bundes, die für den Vollzug der Sozialversicherungsgesetzgebung zuständigen Behörden der Kantone und des Bundes sowie die in diesen Bereichen zuständigen privaten Organisationen geben die Ergebnisse ihrer Kontrollen den Asyl- und Ausländerbehörden bekannt, wenn:
+<sup>2</sup>
+
+Die für die Arbeitslosenversicherung zuständigen Behörden der Kantone und des Bundes, die für den Vollzug der Sozialversicherungsgesetzgebung zuständigen Behörden der Kantone und des Bundes sowie die in diesen Bereichen zuständigen privaten Organisationen geben die Ergebnisse ihrer Kontrollen den Asyl- und Ausländerbehörden bekannt, wenn:
 
 - a.[^13] die betroffene Person aus unselbstständiger oder selbstständiger Erwerbstätigkeit ein Einkommen erzielt hat, für das die Sozialversicherungsbeiträge an die AHV, IV, EO oder ALV oder die Familienzulagen nicht entrichtet wurden; und
 - b. sich nicht sogleich ergibt, dass der Aufenthalt der betroffenen Person mit den geltenden Bestimmungen übereinstimmt.
@@ -210,18 +212,18 @@ Im Rahmen eines Weg- oder Ausweisungsverfahrens weisen die Behörden die betroff
 
 <sup>3</sup> Der Bund kann einen Teil der von ihm getragenen Kosten dem Ausgleichsfonds der AHV, dem Arbeitslosenversicherungsfonds, der Schweizerischen Unfallversicherungsanstalt und der Ersatzkasse nach dem Bundesgesetz vom 20. März 1981[^27] über die Unfallversicherung belasten. Der Bundesrat regelt die Höhe der Belastung. Der Beitrag des Ausgleichsfonds der AHV an die Kosten wird aus den Zuschlägen finanziert, die gestützt auf Artikel 14<sup>bis</sup> des Bundesgesetzes vom 20. Dezember 1946[^28] über die Alters- und Hinterlassenenversicherung erhoben werden.
 
-# 11. Abschnitt: Datenschutz und Strafbestimmungen
+# 11. Abschnitt: Datenbearbeitung und Strafbestimmungen[^29]
 
-###### Art. 17 Datenschutz
+###### Art. 17 Bearbeitung von Personendaten[^30]
 
 <sup>1</sup>
 
-Das kantonale Kontrollorgan ist befugt, folgende Daten über natürliche und juristische Personen zu bearbeiten:
+Das kantonale Kontrollorgan ist befugt, folgende Personendaten zu bearbeiten: [^31]
 
 - a. Daten, die in den Kontrollprotokollen enthalten sind, sofern die Kontrollen einen oder mehrere Fälle von Missachtung der Melde- und Bewilligungspflichten nach Artikel 6 aufgedeckt haben;
 - b. Daten aus Mitteilungen, die das kantonale Kontrollorgan von den für den Kontrollgegenstand zuständigen Behörden erhalten hat.
 
-<sup>2</sup> Die für die Sanktionen nach Artikel 13 zuständigen kantonalen Behörden sind befugt, Daten über natürliche und juristische Personen zu bearbeiten, gegen die eine administrative oder strafrechtliche Sanktion verhängt worden ist.
+<sup>2</sup> Die für die Sanktionen nach Artikel 13 zuständigen kantonalen Behörden sind befugt, Daten über natürliche Personen zu bearbeiten, gegen die eine administrative oder strafrechtliche Sanktion verhängt worden ist.[^32]
 
 <sup>3</sup>
 
@@ -232,7 +234,18 @@ Der Bundesrat erlässt die Ausführungsbestimmungen. Er regelt insbesondere:
 - c. die Dauer der Aufbewahrung der Daten;
 - d. die Anonymisierung und Vernichtung der Personendaten nach Ablauf der Aufbewahrungsdauer.
 
-<sup>4</sup> Die Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^29] über den Datenschutz betreffend die Richtigkeit der Daten und das Auskunftsrecht sind anwendbar.
+<sup>4</sup> Die Bestimmungen des Datenschutzgesetzes vom 25. September 2020[^33] betreffend die Richtigkeit der Daten und das Auskunftsrecht sind anwendbar.[^34]
+
+###### Art. 17a[^35] Bearbeitung von Daten juristischer Personen
+
+<sup>1</sup>
+
+Das kantonale Kontrollorgan ist befugt, folgende Daten juristischer Personen zu bearbeiten:
+
+- a. Daten, die in den Kontrollprotokollen enthalten sind, sofern die Kontrollen einen oder mehrere Fälle von Missachtung der Melde- und Bewilligungspflichten nach Artikel 6 aufgedeckt haben;
+- b. Daten aus Mitteilungen, die das kantonale Kontrollorgan von den für den Kontrollgegenstand zuständigen Behörden erhalten hat.
+
+<sup>2</sup> Die für die Sanktionen nach Artikel 13 zuständigen kantonalen Behörden sind befugt, Daten juristischer Personen zu bearbeiten, gegen die eine administrative oder strafrechtliche Sanktion verhängt worden ist.
 
 ###### Art. 18 Übertretungen
 
@@ -240,7 +253,7 @@ Wer vorsätzlich Kontrollen nach den Artikeln 6 und 7 erschwert oder vereitelt o
 
 ###### Art. 19 Strafbare Handlungen gegen die Amtspflicht
 
-Auf die kantonalen Kontrollorgane sind die Artikel 312 ff. des Strafgesetzbuches[^30] betreffend strafbare Handlungen gegen die Amtspflicht anwendbar.
+Auf die kantonalen Kontrollorgane sind die Artikel 312 ff. des Strafgesetzbuches[^36] betreffend strafbare Handlungen gegen die Amtspflicht anwendbar.
 
 # 12. Abschnitt: Evaluation
 
@@ -248,7 +261,7 @@ Auf die kantonalen Kontrollorgane sind die Artikel 312 ff. des Strafgesetzbuches
 
 <sup>1</sup> Der Bundesrat sorgt für die Evaluation der Massnahmen nach diesem Gesetz.
 
-<sup>2</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung[^31] erstattet nach Abschluss der Evaluation, spätestens aber fünf Jahre nach Inkrafttreten dieses Gesetzes dem Bundesrat Bericht und unterbreitet Vorschläge für das weitere Vorgehen.
+<sup>2</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung[^37] erstattet nach Abschluss der Evaluation, spätestens aber fünf Jahre nach Inkrafttreten dieses Gesetzes dem Bundesrat Bericht und unterbreitet Vorschläge für das weitere Vorgehen.
 
 # 13. Abschnitt: Schlussbestimmungen
 
@@ -262,7 +275,7 @@ Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2008[^32]
+Datum des Inkrafttretens: 1. Januar 2008[^38]
 
 Anhang
 
@@ -272,7 +285,7 @@ Anhang
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^33]
+…[^39]
 
 [^1]: SR 101
 [^2]: BBl 2002 3605
@@ -302,8 +315,14 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^26]: Fassung gemäss Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5521; BBl 2016 157).
 [^27]: SR 832.20
 [^28]: SR 831.10
-[^29]: SR 235.1
-[^30]: SR 311.0
-[^31]: Ausdruck gemäss Ziff. I 19 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655).
-[^32]: BRB vom 6. Sept. 2006
-[^33]: Die Änderungen können unter AS 2007 359 konsultiert werden.
+[^29]: Fassung gemäss Anhang 1 Ziff. II 78 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^30]: Fassung gemäss Anhang 1 Ziff. II 78 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^31]: Fassung gemäss Anhang 1 Ziff. II 78 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^32]: Fassung gemäss Anhang 1 Ziff. II 78 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^33]: SR 235.1
+[^34]: Fassung gemäss Anhang 1 Ziff. II 78 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^35]: Eingefügt durch Anhang 1 Ziff. II 78 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^36]: SR 311.0
+[^37]: Ausdruck gemäss Ziff. I 19 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655).
+[^38]: BRB vom 6. Sept. 2006
+[^39]: Die Änderungen können unter AS 2007 359 konsultiert werden.
