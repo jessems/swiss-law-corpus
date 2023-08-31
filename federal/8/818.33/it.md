@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/289"
 title: "Legge federale del 18 marzo 2016 sulla registrazione delle malattie tumorali (LRMT)"
 short: "LRMT"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/289/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2018-289-20200101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/289/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2018-289-20230901-it-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla registrazione delle malattie tumorali
 
 (LRMT)
 
-del 18 marzo 2016 (Stato 1° gennaio 2020) (Stato 1° gennaio 2020)
+del 18 marzo 2016 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -123,7 +123,7 @@ Il Consiglio federale disciplina la procedura. Stabilisce in particolare:
 
 <sup>1</sup> Il paziente può rivolgersi al servizio nazionale di registrazione dei tumori (sezione 5) per ottenere informazioni sui propri diritti, in particolare per quanto concerne la protezione dei dati e l’opposizione. Il servizio nazionale di registrazione dei tumori gli fornisce il sostegno necessario all’esercizio di tali diritti.
 
-<sup>2</sup> Il paziente può chiedere al detentore di una collezione di dati se vi sono trattati dati che lo concernono e quali sono. Non è ammessa una restrizione del suo diritto d’accesso.
+<sup>2</sup> Il paziente può chiedere al titolare del trattamento di dati se sono trattati dati che lo concernono e quali sono tali dati. Non è ammessa una restrizione del suo diritto d’accesso.[^4]
 
 <sup>3</sup> I diritti di cui ai capoversi 1 e 2 spettano anche alla persona autorizzata a rappresentare il paziente.
 
@@ -270,7 +270,7 @@ Il registro dei tumori pediatrici registra e analizza i dati dei pazienti colpit
 
 ###### Art. 22
 
-<sup>1</sup> L’UST elabora analisi statistiche a livello federale conformemente alla legge del 9 ottobre 1992[^4] sulla statistica federale sulla base dei dati e con il sostegno del servizio nazionale di registrazione dei tumori e del registro dei tumori pediatrici.
+<sup>1</sup> L’UST elabora analisi statistiche a livello federale conformemente alla legge del 9 ottobre 1992[^5] sulla statistica federale sulla base dei dati e con il sostegno del servizio nazionale di registrazione dei tumori e del registro dei tumori pediatrici.
 
 <sup>2</sup> Mette a disposizione dei registri cantonali dei tumori e del registro dei tumori pediatrici i dati necessari per completare le indicazioni sulle cause del decesso secondo l’articolo 9 capoverso 3.
 
@@ -288,7 +288,7 @@ Il registro dei tumori pediatrici registra e analizza i dati dei pazienti colpit
 
 <sup>3</sup> I registri cantonali dei tumori, il registro dei tumori pediatrici e il servizio nazionale di registrazione dei tumori possono trattare i loro dati a scopo di ricerca. Possono raccogliere ulteriori dati e raggrupparli con dati già disponibili.
 
-<sup>4</sup> Alla raccolta, alla riutilizzazione o ad altri trattamenti dei dati sanitari personali a scopo di ricerca si applicano le disposizioni della legge del 30 settembre 2011[^5] sulla ricerca umana.
+<sup>4</sup> Alla raccolta, alla riutilizzazione o ad altri trattamenti dei dati sanitari personali a scopo di ricerca si applicano le disposizioni della legge del 30 settembre 2011[^6] sulla ricerca umana.
 
 # Sezione 9: Promozione della registrazione di altre malattie
 
@@ -348,7 +348,7 @@ I registri cantonali dei tumori, il registro dei tumori pediatrici e il servizio
 
 ###### Art. 28 Rapporto con la legge sulla ricerca umana
 
-Il trattamento dei dati secondo gli articoli 3–22, 27 e 32 capoverso 5 non sottostà alle disposizioni della legge del 30 settembre 2011[^6] sulla ricerca umana.
+Il trattamento dei dati secondo gli articoli 3–22, 27 e 32 capoverso 5 non sottostà alle disposizioni della legge del 30 settembre 2011[^7] sulla ricerca umana.
 
 ###### Art. 29 Obbligo del segreto
 
@@ -408,7 +408,7 @@ La Confederazione e i Cantoni eseguono la presente legge nell’ambito delle lor
 
 ###### Art. 36 Modifica di un altro atto normativo
 
-...[^7]
+...[^8]
 
 ###### Art. 37 Disposizioni transitorie
 
@@ -424,13 +424,14 @@ La Confederazione e i Cantoni eseguono la presente legge nell’ambito delle lor
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:[^8] 1° gennaio 2020<br>Art. 31 e 33: 1° giugno 2018
+Data dell’entrata in vigore:[^9] 1° gennaio 2020<br>Art. 31 e 33: 1° giugno 2018
 
 [^1]: RS 101
 [^2]: FF 2014 7529
 [^3]: RS 831.10
-[^4]: RS 431.01
-[^5]: RS 810.30
+[^4]: Nuovo testo giusta l’all. 1 n. II 76 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^5]: RS 431.01
 [^6]: RS 810.30
-[^7]: La mod. può essere consultata alla RU 2018 2005.
-[^8]: DCF dell’11 apr. 2018.
+[^7]: RS 810.30
+[^8]: La mod. può essere consultata alla RU 2018 2005.
+[^9]: DCF dell’11 apr. 2018.

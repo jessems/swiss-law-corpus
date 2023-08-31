@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/289"
 title: "Loi fédérale du 18 mars 2016 sur l'enregistrement des maladies oncologiques (LEMO)"
 short: "LEMO"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/289/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-289-20200101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/289/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2018-289-20230901-fr-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale*<br>*sur l’enregistrement des maladies oncologiques[^1]*
 
 (LEMO)
 
-du 18 mars 2016 (Etat le 1<sup>er</sup> janvier 2020)
+du 18 mars 2016 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -123,7 +123,7 @@ Le Conseil fédéral règle la procédure. Il définit en particulier:
 
 <sup>1</sup> Le patient peut s’adresser à l’organe national d’enregistrement du cancer (section 5) au sujet de ses droits, notamment en matière de protection des données et d’opposition. L’organe national d’enregistrement du cancer le soutient dans l’exercice de ces droits.
 
-<sup>2</sup> Le patient peut demander au maître d’un fichier si des données le concernant sont traitées et, si tel est le cas, de quelles données il s’agit. Il n’est pas permis de restreindre son droit d’accès.
+<sup>2</sup> Le patient peut demander au responsable du traitement si des données le concernant sont traitées et, si tel est le cas, de quelles données il s’agit. Il n’est pas permis de restreindre son droit d’accès.[^5]
 
 <sup>3</sup> Les droits prévus aux al. 1 et 2 s’appliquent également à la personne habilitée à représenter le patient.
 
@@ -270,7 +270,7 @@ Le registre du cancer de l’enfant enregistre et évalue les données des patie
 
 ###### Art. 22
 
-<sup>1</sup> L’OFS établit, sur la base des données et avec le soutien de l’organe national d’enregistrement du cancer et du registre du cancer de l’enfant, des travaux statistiques à l’échelle fédérale conformément à la loi du 9 octobre 1992 sur la statistique fédérale[^5].
+<sup>1</sup> L’OFS établit, sur la base des données et avec le soutien de l’organe national d’enregistrement du cancer et du registre du cancer de l’enfant, des travaux statistiques à l’échelle fédérale conformément à la loi du 9 octobre 1992 sur la statistique fédérale[^6].
 
 <sup>2</sup> Il met à la disposition des registres cantonaux des tumeurs et du registre du cancer de l’enfant les données nécessaires à la complémentation des causes de décès au sens de l’art. 9, al. 3.
 
@@ -288,7 +288,7 @@ Le registre du cancer de l’enfant enregistre et évalue les données des patie
 
 <sup>3</sup> Les registres cantonaux des tumeurs, le registre du cancer de l’enfant et l’organe national d’enregistrement du cancer peuvent traiter leurs données à des fins de recherche. Ils peuvent collecter des données supplémentaires et les réunir avec les données déjà disponibles.
 
-<sup>4</sup> La collecte, la réutilisation ou tout autre traitement de données personnelles liées à la santé, à des fins de recherche, sont régis par les dispositions de la loi du 30 septembre 2011 relative à la recherche sur l’être humain[^6].
+<sup>4</sup> La collecte, la réutilisation ou tout autre traitement de données personnelles liées à la santé, à des fins de recherche, sont régis par les dispositions de la loi du 30 septembre 2011 relative à la recherche sur l’être humain[^7].
 
 # Section 9 Promotion de l’enregistrement d’autres maladies
 
@@ -348,7 +348,7 @@ Les registres cantonaux des tumeurs, le registre du cancer de l’enfant et l’
 
 ###### Art. 28 Rapport avec la loi relative à la recherche sur l’être humain
 
-Le traitement des données visé aux art. 3 à 22, 27 et 32, al. 5, n’est pas soumis aux dispositions de la loi du 30 septembre 2011 relative à la recherche sur l’être humain[^7].
+Le traitement des données visé aux art. 3 à 22, 27 et 32, al. 5, n’est pas soumis aux dispositions de la loi du 30 septembre 2011 relative à la recherche sur l’être humain[^8].
 
 ###### Art. 29 Obligation de garder le secret
 
@@ -408,7 +408,7 @@ La Confédération et les cantons exécutent la présente loi dans le cadre de l
 
 ###### Art. 36 Modification d’un autre acte
 
-…[^8]
+…[^9]
 
 ###### Art. 37 Dispositions transitoires
 
@@ -424,14 +424,15 @@ La Confédération et les cantons exécutent la présente loi dans le cadre de l
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur[^9]: 1<sup>er</sup> janvier 2020<br>Art. 31 et 33: 1<sup>er</sup> juin 2018
+Date de l’entrée en vigueur[^10]: 1<sup>er</sup> janvier 2020<br>Art. 31 et 33: 1<sup>er</sup> juin 2018
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
 [^3]: FF 2014 8547
 [^4]: RS 831.10
-[^5]: RS 431.01
-[^6]: RS 810.30
+[^5]: Nouvelle teneur selon l’annexe 1 ch. II 76 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^6]: RS 431.01
 [^7]: RS 810.30
-[^8]: La mod. peut être consultée au RO 2018 2005.
-[^9]: ACF du 11 avr. 2018
+[^8]: RS 810.30
+[^9]: La mod. peut être consultée au RO 2018 2005.
+[^10]: ACF du 11 avr. 2018

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/289"
 title: "Bundesgesetz vom 18. März 2016 über die Registrierung von Krebserkrankungen (Krebsregistrierungsgesetz, KRG)"
 short: "KRG"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/289/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2018-289-20200101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/289/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2018-289-20230901-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz*<br>*über die Registrierung von Krebserkrankungen
 
 (Krebsregistrierungsgesetz, KRG)
 
-vom 18. März 2016 (Stand am 1. Januar 2020)
+vom 18. März 2016 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -123,7 +123,7 @@ Der Bundesrat regelt das Verfahren. Er legt insbesondere fest:
 
 <sup>1</sup> Die Patientin oder der Patient kann sich bezüglich ihrer oder seiner Rechte, insbesondere hinsichtlich des Datenschutzes und des Widerspruchs, an die nationale Krebsregistrierungsstelle (5. Abschnitt) wenden. Die nationale Krebsregistrierungsstelle unterstützt sie oder ihn bei der Ausübung dieser Rechte.
 
-<sup>2</sup> Die Patientin oder der Patient kann vom Inhaber einer Datensammlung Auskunft darüber verlangen, ob und welche Daten über sie oder ihn bearbeitet werden. Eine Einschränkung des Auskunftsrechts ist nicht zulässig.
+<sup>2</sup> Die Patientin oder der Patient kann vom Verantwortlichen für die Datenbearbeitung Auskunft darüber verlangen, ob und welche Daten über sie oder ihn bearbeitet werden. Eine Einschränkung des Auskunftsrechts ist nicht zulässig.[^4]
 
 <sup>3</sup> Der Anspruch nach den Absätzen 1 und 2 steht auch der zur Vertretung berechtigten Person zu.
 
@@ -270,7 +270,7 @@ Das Kinderkrebsregister registriert die Daten von Patientinnen und Patienten, di
 
 ###### Art. 22
 
-<sup>1</sup> Das BFS erstellt auf Grundlage der Daten und mit der Unterstützung der nationalen Krebsregistrierungsstelle und des Kinderkrebsregisters statistische Auswertungen auf Bundesebene nach dem Bundesstatistikgesetz vom 9. Oktober 1992[^4].
+<sup>1</sup> Das BFS erstellt auf Grundlage der Daten und mit der Unterstützung der nationalen Krebsregistrierungsstelle und des Kinderkrebsregisters statistische Auswertungen auf Bundesebene nach dem Bundesstatistikgesetz vom 9. Oktober 1992[^5].
 
 <sup>2</sup> Es stellt den kantonalen Krebsregistern und dem Kinderkrebsregister die zur Ergänzung der Todesursachen nach Artikel 9 Absatz 3 erforderlichen Daten zur Verfügung.
 
@@ -288,7 +288,7 @@ Das Kinderkrebsregister registriert die Daten von Patientinnen und Patienten, di
 
 <sup>3</sup> Die kantonalen Krebsregister, das Kinderkrebsregister und die nationale Krebsregistrierungsstelle können ihre Daten zu Forschungszwecken bearbeiten. Sie können zusätzliche Daten erheben und diese Daten mit den bereits vorhandenen Daten zusammenführen.
 
-<sup>4</sup> Für die Erhebung, die Weiterverwendung oder die anderweitige Bearbeitung von gesundheitsbezogenen Personendaten zu Forschungszwecken gelten die Bestimmungen des Humanforschungsgesetzes vom 30. September 2011[^5].
+<sup>4</sup> Für die Erhebung, die Weiterverwendung oder die anderweitige Bearbeitung von gesundheitsbezogenen Personendaten zu Forschungszwecken gelten die Bestimmungen des Humanforschungsgesetzes vom 30. September 2011[^6].
 
 # 9. Abschnitt: Förderung der Registrierung anderer Krankheiten
 
@@ -348,7 +348,7 @@ Die kantonalen Krebsregister, das Kinderkrebsregister und die nationale Krebsreg
 
 ###### Art. 28 Verhältnis zum Humanforschungsgesetz
 
-Die Datenbearbeitung nach den Artikeln 3–22, 27 sowie 32 Absatz 5 unterliegt nicht den Bestimmungen des Humanforschungsgesetzes vom 30. September 2011[^6].
+Die Datenbearbeitung nach den Artikeln 3–22, 27 sowie 32 Absatz 5 unterliegt nicht den Bestimmungen des Humanforschungsgesetzes vom 30. September 2011[^7].
 
 ###### Art. 29 Schweigepflicht
 
@@ -408,7 +408,7 @@ Der Bund und die Kantone vollziehen dieses Gesetz im Rahmen ihrer Zuständigkeit
 
 ###### Art. 36 Änderung eines anderen Erlasses
 
-…[^7]
+…[^8]
 
 ###### Art. 37 Übergangsbestimmungen
 
@@ -424,13 +424,14 @@ Der Bund und die Kantone vollziehen dieses Gesetz im Rahmen ihrer Zuständigkeit
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten:[^8] 1. Januar 2020 <br>Artikel 31 und 33: 1. Juni 2018
+Inkrafttreten:[^9] 1. Januar 2020 <br>Artikel 31 und 33: 1. Juni 2018
 
 [^1]: SR 101
 [^2]: BBl 2014 8727
 [^3]: SR 831.10
-[^4]: SR 431.01
-[^5]: SR 810.30
+[^4]: Fassung gemäss Anhang 1 Ziff. II 76 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^5]: SR 431.01
 [^6]: SR 810.30
-[^7]: Die Änderungen können unter AS 2018 2005 konsultiert werden.
-[^8]: BRB vom 11. April 2018
+[^7]: SR 810.30
+[^8]: Die Änderungen können unter AS 2018 2005 konsultiert werden.
+[^9]: BRB vom 11. April 2018
