@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/713"
 title: "Ordinanza del 14 novembre 2012 concernente il rilascio di documenti di viaggio per stranieri (ODV)"
 short: "ODV"
 lang: "it"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20230201/it/xml/fedlex-data-admin-ch-eli-cc-2012-713-20230201-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2012-713-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente il rilascio di documenti <br>di viaggio per stranieri
 
 (ODV)
 
-del 14 novembre 2012 (Stato 1° febbraio 2023)
+del 14 novembre 2012 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -346,19 +346,19 @@ L’autorizzazione per consultare e trattare i dati dell’ISR secondo l’artic
 
 ###### Art. 30 Protezione dei dati
 
-<sup>1</sup> Ogni straniero può domandare per scritto alla SEM se nell’ISR sono elaborati dati che lo riguardano.
+<sup>1</sup> Ogni straniero può domandare alla SEM nella forma prevista dall’articolo 16 dell’ordinanza del 31 agosto 2022<sup>[^43]</sup> sulla protezione dei dati se nell’ISR sono elaborati dati che lo riguardano.[^44]
 
 <sup>2</sup> L’informazione è data per scritto ed è gratuita. Comprende tutti i dati sul richiedente memorizzati nell’ISR.
 
-<sup>3</sup> Il rifiuto, la limitazione e il differimento dell’informazione richiesta sono retti dall’articolo 9 della legge federale del 19 giugno 1992[^43] sulla protezione dei dati.
+<sup>3</sup> Il rifiuto, la limitazione e il differimento dell’informazione richiesta sono retti dall’articolo 26 della legge federale del 25 giugno 2020<sup>[^45]</sup> sulla protezione dei dati (LPD).[^46]
 
 <sup>4</sup> Ogni persona interessata può richiedere la rettifica di dati personali inesatti.
 
-<sup>5</sup> Le altre pretese degli interessati sono rette dall’articolo 25 della legge federale del 19 giugno 1992 sulla protezione dei dati.
+<sup>5</sup> Le altre pretese degli interessati sono rette dall’articolo 41 LPD.[^47]
 
 ###### Art. 31 Abrogazione e modifica del diritto vigente
 
-<sup>1</sup> L’ordinanza del 20 gennaio 2010[^44] concernente il rilascio di documenti di viaggio per stranieri è abrogata.
+<sup>1</sup> L’ordinanza del 20 gennaio 2010[^48] concernente il rilascio di documenti di viaggio per stranieri è abrogata.
 
 <sup>2</sup> La modifica del diritto vigente è disciplinata nell’allegato 4.
 
@@ -426,7 +426,7 @@ Abbreviazioni
 
 Servizi federali
 
-- fedpol Ufficio federale di polizia, Ufficio SIRENE (art. 7*a* cpv. 3 lett. g e 9 cpv. 1 lett. c e p, cpv. 2 lett. c della legge federale del 20 giungo 2003[^45] sul sistema d’informazione per il settore degli stranieri e dell’asilo)
+- fedpol Ufficio federale di polizia, Ufficio SIRENE (art. 7*a* cpv. 3 lett. g e 9 cpv. 1 lett. c e p, cpv. 2 lett. c della legge federale del 20 giungo 2003[^49] sul sistema d’informazione per il settore degli stranieri e dell’asilo)
 - SEM Admin Segreteria di Stato della migrazione, Sezione Documenti di viaggio della Divisione Ammissione Dimora (art. 1)
 - SEM User Segreteria di Stato della migrazione, Direzione e supplenza della direzione della Divisione Ammissione Dimora e Sezione Documenti di viaggio della Divisione Ammissione Dimora (art. 1 della presente ordinanza e art. 111 cpv. 4 LStrI)
 - SEM Lettori Segreteria di Stato della migrazione, Direzione e supplenza della direzione della Divisione Ammissione Dimora e Sezione Documenti di viaggio della Divisione Ammissione Dimora (art. 1)
@@ -456,7 +456,7 @@ Allegato 2
 
 |  | EUR |
 |---|---|
-| 2.1 bambini minori di sei anni (art. 13 dell’O del 24 ott. 2007[^46] sugli emolumenti LStrI) | Esente da emolumento |
+| 2.1 bambini minori di sei anni (art. 13 dell’O del 24 ott. 2007[^50] sugli emolumenti LStrI) | Esente da emolumento |
 | 2.2 bambini di età tra i sei e i 12 anni | 40.– |
 | 2.3 persone a partire dai 13 anni | 80.– |
 
@@ -469,7 +469,7 @@ Allegato 2
 |  | CHF |
 |---|---|
 | 4.1 Emolumento per la ricezione della domanda | 25.– |
-| 4.2 Emolumento per la notifica di una decisione di rifiuto della domanda (art. 2 dell’O generale dell’8 set. 2004[^47] sugli emolumenti) | 150.– |
+| 4.2 Emolumento per la notifica di una decisione di rifiuto della domanda (art. 2 dell’O generale dell’8 set. 2004[^51] sugli emolumenti) | 150.– |
 
 Allegato 3
 
@@ -490,8 +490,8 @@ Allegato 3
 | Persone a partire dai 13 anni |  | EUR 80.– | CHF 25.– | – |
 | Visto di ritorno con dati biometrici |  |  |  |  |
 | Bambini minori di sei anni |  | – | – | – |
-| Bambini di età tra i sei e i 12 anni |  | Importo <br>residuo[^48] | – | CHF 20.– |
-| Persone a partire dai 13 anni |  | Importo <br>residuo<sup>[^49]</sup> | CHF 25.– | CHF 20.– |
+| Bambini di età tra i sei e i 12 anni |  | Importo <br>residuo[^52] | – | CHF 20.– |
+| Persone a partire dai 13 anni |  | Importo <br>residuo<sup>[^53]</sup> | CHF 25.– | CHF 20.– |
 
 Allegato 4
 
@@ -501,7 +501,7 @@ Allegato 4
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^50]
+...[^54]
 
 [^1]: RS 142.20
 [^2]: RS 142.31
@@ -545,11 +545,15 @@ Le ordinanze qui appresso sono modificate come segue:
 [^40]: Introdotta dal n. I 8 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 [^41]: [RU 2006 5321. RU 2015 3849 art. 17]. Vedi ora: l’O del 7 ott. 2015 sugli emolumenti del DFAE (RS 191.11).
 [^42]: RS 172.041.1
-[^43]: RS 235.1
-[^44]: [RU 2010 621]
-[^45]: RS 142.51
-[^46]: RS 142.209
-[^47]: RS 172.041.1
-[^48]: I 20 franchi versati al Cantone sono dedotti dai 40 euro prelevati per il visto.
-[^49]: I 20 franchi versati al Cantone sono dedotti dagli 80 euro prelevati per il visto.
-[^50]: Le mod. possono essere consultate alla RU 2012 6049.
+[^43]: RS 235.11
+[^44]: Nuovo testo giusta l’all. 2 n. II 10 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^45]: RS 235.1
+[^46]: Nuovo testo giusta l’all. 2 n. II 10 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^47]: Nuovo testo giusta l’all. 2 n. II 10 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^48]: [RU 2010 621]
+[^49]: RS 142.51
+[^50]: RS 142.209
+[^51]: RS 172.041.1
+[^52]: I 20 franchi versati al Cantone sono dedotti dai 40 euro prelevati per il visto.
+[^53]: I 20 franchi versati al Cantone sono dedotti dagli 80 euro prelevati per il visto.
+[^54]: Le mod. possono essere consultate alla RU 2012 6049.
