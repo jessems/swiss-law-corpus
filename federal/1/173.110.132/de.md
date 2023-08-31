@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/835"
 title: "Reglement des Bundesgerichts vom 11. September 2006 betreffend die Aufsicht über das Bundesstrafgericht, das Bundesverwaltungsgericht und das Bundespatentgericht (Aufsichtsreglement des Bundesgerichts, AufRBGer)"
 short: "AufRBGer"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/835/20120101/de/xml/fedlex-data-admin-ch-eli-cc-2006-835-20120101-de-xml-5.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/835/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2006-835-20230901-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Reglement des Bundesgerichts<br>betreffend die Aufsicht über das Bundesstrafger
 
 (Aufsichtsreglement des Bundesgerichts, AufRBGer)
 
-vom 11. September 2006 (Stand am 1. Januar 2012)
+vom 11. September 2006 (Stand am 1. September 2023)
 
 Das Schweizerische Bundesgericht,
 
@@ -26,7 +26,7 @@ beschliesst:
 
 ###### Art. 1 Zuständigkeit
 
-<sup>1</sup> Die administrative Aufsicht obliegt der Verwaltungskommission des Bundesgerichts. Diese wird durch das Generalsekretariat des Bundesgerichts unterstützt.
+<sup>1</sup> Die administrative Aufsicht obliegt der Verwaltungskommission des Bundesgerichts. Diese wird durch das Generalsekretariat und den Datenschutzbeauftragten oder die Datenschutzbeauftragte des Bundesgerichts unterstützt.[^3]
 
 <sup>2</sup> Die Verwaltungskommission kann für die Ausübung der Aufsicht notwendige Vorarbeiten und Untersuchungen einem Gerichtsmitglied übertragen, das ihr nicht angehört.
 
@@ -34,7 +34,7 @@ beschliesst:
 
 ###### Art. 2 Gegenstand und Zweck der Aufsicht
 
-<sup>1</sup> Der Aufsicht unterstehen alle Bereiche der Geschäftsführung, insbesondere die Gerichtsleitung, die Organisation, die Fallerledigung sowie das Personal- und Finanzwesen.
+<sup>1</sup> Der Aufsicht unterstehen alle Bereiche der Geschäftsführung, insbesondere die Gerichtsleitung, die Organisation, die Fallerledigung, das Personal- und Finanzwesen sowie der Datenschutz.[^4]
 
 <sup>2</sup> Ausgenommen von der Aufsicht ist die Rechtsprechung.
 
@@ -47,19 +47,20 @@ Die Verwaltungskommission übt ihre Aufsicht insbesondere durch folgende Instrum
 - a. Prüfung des Geschäftsberichts;
 - b. Aussprachen mit den Gerichtsleitungen und Kontrollen des Geschäftsgangs;
 - c. Finanzaufsicht;
+- c<sup>bis</sup>.[^5] Datenschutzaufsicht;
 - d. Untersuchungen;
 - e. Mitteilungen an die Oberaufsicht;
 - f. Erledigung von Aufsichtseingaben.
 
 ###### Art. 4 Geschäftsbericht
 
-<sup>1</sup> Das Bundesstrafgericht, das Bundesverwaltungsgericht und das Bundespatentgericht reichen dem Bundesgericht ihren Geschäftsbericht ein.[^3]
+<sup>1</sup> Das Bundesstrafgericht, das Bundesverwaltungsgericht und das Bundespatentgericht reichen dem Bundesgericht ihren Geschäftsbericht ein.[^6]
 
 <sup>2</sup> Der Bericht gibt Auskunft über die Bildung der Spruchkörper, Art und Umfang der Fallerledigungen sowie über weitere aufsichtsrelevante Themen.
 
 ###### Art. 5 Aussprachen und Kontrollen
 
-<sup>1</sup> Die Verwaltungskommission führt mit dem Bundesstrafgericht, dem Bundesverwaltungsgericht und dem Bundespatentgericht periodisch Aussprachen und Kontrollen über den Gang der Geschäfte und gemeinsam interessierende Fragen durch.[^4]
+<sup>1</sup> Die Verwaltungskommission führt mit dem Bundesstrafgericht, dem Bundesverwaltungsgericht und dem Bundespatentgericht periodisch Aussprachen und Kontrollen über den Gang der Geschäfte und gemeinsam interessierende Fragen durch.[^7]
 
 <sup>2</sup> Die Gerichte haben die notwendigen Auskünfte zu erteilen.
 
@@ -72,6 +73,12 @@ Die Finanzaufsicht erfolgt durch:
 - a. eine mehrjährige gemeinsame Finanzplanung;
 - b. Prüfung und Besprechung der Entwürfe des Voranschlags und der Jahresrechnung;
 - c. technische Vorgaben zur Gestaltung von Budget und Rechnung.
+
+###### Art. 6a[^8] Datenschutzaufsicht
+
+<sup>1</sup> Das Bundesstrafgericht, das Bundesverwaltungsgericht und das Bundespatentgericht reichen dem Bundesgericht ihren Datenschutzbericht ein.
+
+<sup>2</sup> Der Bericht gibt Auskunft über das Verzeichnis der Bearbeitungstätigkeiten nach Artikel 12 des Datenschutzgesetzes vom 25. September 2020[^9], allfällige Verletzungen der Datensicherheit sowie über weitere aufsichtsrelevante Themen im Bereich Datenschutz.
 
 ###### Art. 7 Untersuchungen
 
@@ -89,7 +96,7 @@ Die Finanzaufsicht erfolgt durch:
 
 ###### Art. 9 Aufsichtseingaben
 
-<sup>1</sup> Die Verwaltungskommission erledigt Eingaben, mit denen der Geschäftsgang des Bundesstrafgerichts, des Bundesverwaltungsgerichts oder des Bundespatentgerichts gerügt wird.[^5]
+<sup>1</sup> Die Verwaltungskommission erledigt Eingaben, mit denen der Geschäftsgang des Bundesstrafgerichts, des Bundesverwaltungsgerichts oder des Bundespatentgerichts gerügt wird.[^10]
 
 <sup>2</sup> Das Einreichen von Aufsichtseingaben begründet keine Parteirechte.
 
@@ -107,7 +114,8 @@ Die Weisungen betreffen insbesondere folgende Bereiche:
 - b. Personalwesen;
 - c. Geschäftsbericht;
 - d. Voranschlag und Jahresrechnung;
-- e. Vorgaben für die Geschäftserledigung.
+- e. Vorgaben für die Geschäftserledigung;
+- f.[^11] Datenschutz.
 
 <sup>3</sup> Vor dem Erlass von Weisungen werden die Gerichte angehört.
 
@@ -125,7 +133,7 @@ Das Bundesgericht informiert in seinem Geschäftsbericht über seine Aufsichtst�
 
 ###### Art. 13 Verfahren
 
-Soweit dieses Reglement nichts anderes bestimmt, richtet sich das Verfahren sinngemäss nach dem Bundesgesetz vom 20. Dezember 1968[^6] über das Verwaltungsverfahren.
+Soweit dieses Reglement nichts anderes bestimmt, richtet sich das Verfahren sinngemäss nach dem Bundesgesetz vom 20. Dezember 1968[^12] über das Verwaltungsverfahren.
 
 ###### Art. 14 Inkrafttreten
 
@@ -133,7 +141,13 @@ Dieses Reglement tritt am 1. Januar 2007 in Kraft.
 
 [^1]: Fassung gemäss Ziff. I der V des BGer vom 6. Okt. 2010, in Kraft seit 1. Jan. 2012 (AS 2011 2239).
 [^2]: SR 173.110
-[^3]: Fassung gemäss Ziff. I der V des BGer vom 6. Okt. 2010, in Kraft seit 1. Jan. 2012 (AS 2011 2239).
-[^4]: Fassung gemäss Ziff. I der V des BGer vom 6. Okt. 2010, in Kraft seit 1. Jan. 2012 (AS 2011 2239).
-[^5]: Fassung gemäss Ziff. I der V des BGer vom 6. Okt. 2010, in Kraft seit 1. Jan. 2012 (AS 2011 2239).
-[^6]: SR 172.021
+[^3]: Fassung gemäss Ziff. I der V des BGer vom 12. Juni 2023, in Kraft seit 1. Sept. 2023 (AS 2023 408).
+[^4]: Fassung gemäss Ziff. I der V des BGer vom 12. Juni 2023, in Kraft seit 1. Sept. 2023 (AS 2023 408).
+[^5]: Eingefügt durch Ziff. I der V des BGer vom 12. Juni 2023, in Kraft seit 1. Sept. 2023 (AS 2023 408).
+[^6]: Fassung gemäss Ziff. I der V des BGer vom 6. Okt. 2010, in Kraft seit 1. Jan. 2012 (AS 2011 2239).
+[^7]: Fassung gemäss Ziff. I der V des BGer vom 6. Okt. 2010, in Kraft seit 1. Jan. 2012 (AS 2011 2239).
+[^8]: Eingefügt durch Ziff. I der V des BGer vom 12. Juni 2023, in Kraft seit 1. Sept. 2023 (AS 2023 408).
+[^9]: SR 235.1
+[^10]: Fassung gemäss Ziff. I der V des BGer vom 6. Okt. 2010, in Kraft seit 1. Jan. 2012 (AS 2011 2239).
+[^11]: Eingefügt durch Ziff. I der V des BGer vom 12. Juni 2023, in Kraft seit 1. Sept. 2023 (AS 2023 408).
+[^12]: SR 172.021
