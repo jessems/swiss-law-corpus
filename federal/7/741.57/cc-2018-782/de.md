@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/782"
 title: "Verordnung vom 30. November 2018 über das Informationssystem Strassenverkehrsunfälle (ISUV)"
 short: "ISUV"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/782/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2018-782-20190101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/782/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2018-782-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung<br>über das Informationssystem Strassenverkehrsunfälle
 
 (ISUV)
 
-vom 30. November 2018 (Stand am 1. Januar 2019)
+vom 30. November 2018 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 89*i* Absatz 4, 89*l* Absatz 3 und 89*n* <br>des Strassenverkehrsgesetzes vom 19. Dezember 1958[^1],<br>die Artikel 5 Absatz 1 und 7 Absatz 1 des Bundesstatistikgesetzes <br>vom 9. Oktober 1992[^2] (BstatG)<br>sowie die Artikel 7 Absatz 2, 16 Absatz 2 und 36 Absatz 1 des Bundesgesetzes <br>vom 19. Juni 1992[^3] über den Datenschutz,
+gestützt auf die Artikel 89*i* Absatz 4, 89*l* Absatz 3 und 89*n* des Strassenverkehrsgesetzes vom 19. Dezember 1958[^1] (SVG), <br>die Artikel 5 Absatz 1 und 7 Absatz 1 des Bundesstatistikgesetzes vom 9. Oktober 1992[^2] (BstatG) <br>sowie die Artikel 8 Absatz 3 und 33 des Datenschutzgesetzes vom 25. September 2020[^3] (DSG),[^4]
 
 verordnet:
 
@@ -203,12 +203,12 @@ Für eine vertiefte Analyse der Unfallfolgen und -kosten können die Daten verkn
 
 Der Zugang zu und die Nutzung von Daten zur Strasseninfrastruktur und zum Strassenverkehr richtet sich:
 
-- a. für Geodaten: nach dem Geoinformationsgesetz vom 5. Oktober 2007[^4] und der Geoinformationsverordnung vom 21. Mai 2008[^5];
-- b. für Fachdaten betreffend die Infrastruktur: nach dem Bundesgesetz vom 8. März 1960[^6] über die Nationalstrassen und der Nationalstrassenverordnung vom 7. November 2007[^7].
+- a. für Geodaten: nach dem Geoinformationsgesetz vom 5. Oktober 2007[^5] und der Geoinformationsverordnung vom 21. Mai 2008[^6];
+- b. für Fachdaten betreffend die Infrastruktur: nach dem Bundesgesetz vom 8. März 1960[^7] über die Nationalstrassen und der Nationalstrassenverordnung vom 7. November 2007[^8].
 
 <sup>4</sup> Für die Verknüpfung mit Daten des BFS (Abs. 2 Bst. a) oder mit Daten, die im Rahmen des BStatG erhoben worden sind, gilt Artikel 14*a* BStatG.
 
-<sup>5</sup> Der Zugang zu und die Nutzung von Daten der Sammelstelle für die Statistik der Unfallversicherung richtet sich nach der Verordnung, die das Eidgenössische Departement des Innern gestützt auf Artikel 105 der Verordnung vom 20. Dezember 1982[^8] über die Unfallversicherung erlassen hat.
+<sup>5</sup> Der Zugang zu und die Nutzung von Daten der Sammelstelle für die Statistik der Unfallversicherung richtet sich nach der Verordnung, die das Eidgenössische Departement des Innern gestützt auf Artikel 105 der Verordnung vom 20. Dezember 1982[^9] über die Unfallversicherung erlassen hat.
 
 ###### Art. 14 Vernichtung und Archivierung von Daten
 
@@ -236,7 +236,7 @@ Das ASTRA erstellt halbjährlich eine standardisierte Strassenverkehrsunfall-Sta
 
 <sup>3</sup> Dritten werden anonymisierte Jahresdaten erst zur Verfügung gestellt, nachdem sie in der Strassenverkehrsunfall-Statistik publiziert worden sind.
 
-<sup>4</sup> Die Bekanntgabe von Daten zu Statistik- oder Forschungszwecken richtet sich nach dem Bundesgesetz vom 19. Juni 1992 über den Datenschutz und der Verordnung vom 14. Juni 1993[^9] zum Bundesgesetz über den Datenschutz sowie nach dem BStatG und der Statistikerhebungsverordnung vom 30. Juni 1993[^10].
+<sup>4</sup> Die Bekanntgabe von Daten zu Statistik- oder Forschungszwecken richtet sich nach dem DSG und der Datenschutzverordnung vom 31. August 2022[^10] sowie nach dem BStatG und der Statistikerhebungsverordnung vom 30. Juni 1993[^11].[^12]
 
 ###### Art. 18 Datensicherheit
 
@@ -250,7 +250,7 @@ Das ASTRA erstellt halbjährlich eine standardisierte Strassenverkehrsunfall-Sta
 
 ###### Art. 19 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 14. April 2010[^11] über das Strassenverkehrsunfall-Register wird aufgehoben.
+Die Verordnung vom 14. April 2010[^13] über das Strassenverkehrsunfall-Register wird aufgehoben.
 
 ###### Art. 20 Inkrafttreten
 
@@ -349,11 +349,13 @@ Anhang
 [^1]: SR 741.01
 [^2]: SR 431.01
 [^3]: SR 235.1
-[^4]: SR 510.62
-[^5]: SR 510.620
-[^6]: SR 725.11
-[^7]: SR 725.111
-[^8]: SR 832.202
-[^9]: SR 235.11
-[^10]: SR 431.012.1
-[^11]: [AS 2010 1659, 2011 4945, 2012 7153]
+[^4]: Fassung gemäss Anhang 2 Ziff. II 78 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^5]: SR 510.62
+[^6]: SR 510.620
+[^7]: SR 725.11
+[^8]: SR 725.111
+[^9]: SR 832.202
+[^10]: SR 235.11
+[^11]: SR 431.012.1
+[^12]: Fassung gemäss Anhang 2 Ziff. II 78 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^13]: [AS 2010 1659; 2011 4945; 2012 7153]

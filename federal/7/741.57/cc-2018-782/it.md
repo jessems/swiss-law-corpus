@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/782"
 title: "Ordinanza del 30 novembre 2018 concernente il sistema d'informazione sugli incidenti stradali (OSIStr)"
 short: "OSIStr"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/782/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2018-782-20190101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/782/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2018-782-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza<br>concernente il sistema d’informazione<br>sugli incidenti stradali
 
 (OSIStr)
 
-del 30 novembre 2018 (Stato 1° gennaio 2019)
+del 30 novembre 2018 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 89*i* capoverso 4, 89*l* capoverso 3 e 89*n* <br>della legge federale del 19 dicembre 1958[^1] sulla circolazione stradale;<br>visti gli articoli 5 capoverso 1 e 7 capoverso 1 della legge del 9 ottobre 1992[^2] <br>sulla statistica federale (LStat);<br>visti gli articoli 7 capoverso 2, 16 capoverso 2 e 36 capoverso 1 della legge federale del 19 giugno 1992[^3] sulla protezione dei dati,
+visti gli articoli 89*i* capoverso 4, 89*l* capoverso 3 e 89*n* della legge federale <br>del 19 dicembre 1958[^1] sulla circolazione stradale (LCStr);<br>visti gli articoli 5 capoverso 1 e 7 capoverso 1 della legge del 9 ottobre 1992[^2] sulla statistica federale (LStat);<br>visti gli articoli 8 capoverso 3 e 33 della legge federale del 25 settembre 2020[^3] sulla protezione dei dati (LPD),[^4]
 
 ordina:
 
@@ -203,12 +203,12 @@ Per un’analisi più approfondita delle conseguenze e dei costi degli incidenti
 
 L’accesso ai dati sull’infrastruttura e sul traffico stradali e il loro utilizzo sono disciplinati:
 
-- a. per quanto riguarda i geodati, dalla legge federale del 5 ottobre 2007[^4] sulla geoinformazione e dall’ordinanza del 21 maggio 2008[^5] sulla geoinformazione;
-- b. per quanto riguarda i dati tecnici concernenti l’infrastruttura, dalla legge federale dell’8 marzo 1960[^6] sulle strade nazionali e dall’ordinanza del 7 novembre 2007[^7] sulle strade nazionali.
+- a. per quanto riguarda i geodati, dalla legge federale del 5 ottobre 2007[^5] sulla geoinformazione e dall’ordinanza del 21 maggio 2008[^6] sulla geoinformazione;
+- b. per quanto riguarda i dati tecnici concernenti l’infrastruttura, dalla legge federale dell’8 marzo 1960[^7] sulle strade nazionali e dall’ordinanza del 7 novembre 2007[^8] sulle strade nazionali.
 
 <sup>4</sup> Al collegamento con i dati dell’UST (cpv. 2 lett. a) o con dati rilevati nel quadro della LStat si applica l’articolo 14*a* LStat.
 
-<sup>5</sup> L’accesso ai dati del SSAINF e il loro utilizzo sono disciplinati dall’ordinanza emanata dal Dipartimento federale dell’interno in virtù dell’articolo 105 dell’ordinanza del 20 dicembre 1982[^8] sull’assicurazione contro gli infortuni.
+<sup>5</sup> L’accesso ai dati del SSAINF e il loro utilizzo sono disciplinati dall’ordinanza emanata dal Dipartimento federale dell’interno in virtù dell’articolo 105 dell’ordinanza del 20 dicembre 1982[^9] sull’assicurazione contro gli infortuni.
 
 ###### Art. 14 Distruzione e archiviazione dei dati
 
@@ -236,7 +236,7 @@ L’USTRA compila semestralmente una statistica standardizzata degli incidenti s
 
 <sup>3</sup> I dati annuali anonimizzati sono messi a disposizione di terzi soltanto dopo la pubblicazione nella statistica degli incidenti stradali.
 
-<sup>4</sup> La comunicazione dei dati a fini statistici o di ricerca è retta dalla legge federale del 19 giugno 1992 sulla protezione dei dati e dall’ordinanza del 14 giugno 1993[^9] relativa alla legge federale sulla protezione dei dati, nonché dalla LStat e dall’ordinanza del 30 giugno 1993[^10] sulle rilevazioni statistiche.
+<sup>4</sup> La comunicazione dei dati a fini statistici o di ricerca è retta dalla LPD e dall’ordinanza del 31 agosto 2022[^10] sulla protezione dei dati, nonché dalla LStat nonché dall’ordinanza del 30 giugno 1993<sup>[^11]</sup> sulle rilevazioni statistiche.[^12]
 
 ###### Art. 18 Sicurezza dei dati
 
@@ -250,7 +250,7 @@ L’USTRA compila semestralmente una statistica standardizzata degli incidenti s
 
 ###### Art. 19 Abrogazione di un altro atto normativo
 
-L’ordinanza del 14 aprile 2010[^11] sul registro degli incidenti stradali è abrogata.
+L’ordinanza del 14 aprile 2010[^13] sul registro degli incidenti stradali è abrogata.
 
 ###### Art. 20 Entrata in vigore
 
@@ -349,11 +349,13 @@ Allegato
 [^1]: RS 741.01
 [^2]: RS 431.01
 [^3]: RS 235.1
-[^4]: RS 510.62
-[^5]: RS 510.620
-[^6]: RS 725.11
-[^7]: RS 725.111
-[^8]: RS 832.202
-[^9]: RS 235.11
-[^10]: RS 431.012.1
-[^11]: [RU 2010 1659 6415, 2011 4945, 2012 7153]
+[^4]: Nuovo testo giusta l’all. 2 n. II 78 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^5]: RS 510.62
+[^6]: RS 510.620
+[^7]: RS 725.11
+[^8]: RS 725.111
+[^9]: RS 832.202
+[^10]: RS 235.11
+[^11]: RS 431.012.1
+[^12]: Nuovo testo giusta l’all. 2 n. II 78 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^13]: [RU 2010 1659, 6415; 2011 4945; 2012 7153]
