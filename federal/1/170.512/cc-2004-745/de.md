@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/745"
 title: "Bundesgesetz vom 18. Juni 2004 über die Sammlungen des Bundesrechts und das Bundesblatt (Publikationsgesetz, PublG)"
 short: "PublG"
 lang: "de"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2004-745-20220701-de-xml-6.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2004-745-20230901-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Sammlungen des Bundesrechts <br>und das Bundesblatt
 
 (Publikationsgesetz, PublG)
 
-vom 18. Juni 2004 (Stand am 1. Juli 2022)
+vom 18. Juni 2004 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -240,34 +240,34 @@ Der Bundesrat legt die notwendigen Massnahmen fest, um die Authentizität, die I
 
 ###### Art. 16b[^40] Datenschutz
 
-<sup>1</sup> Veröffentlichungen nach diesem Gesetz können Personendaten enthalten; insbesondere können sie auch besonders schützenswerte Personendaten nach Artikel 3 Buchstabe c des Bundesgesetzes vom 19. Juni 1992[^41] über den Datenschutz enthalten, sofern dies für eine in einem Bundesgesetz vorgesehene Veröffentlichung notwendig ist.
+<sup>1</sup> Veröffentlichungen nach diesem Gesetz können Personendaten enthalten; insbesondere können sie auch besonders schützenswerte Personendaten nach Artikel 5 Buchstabe c des Datenschutzgesetzes vom 25. September 2020[^41] enthalten, sofern dies für eine in einem Bundesgesetz vorgesehene Veröffentlichung notwendig ist.[^42]
 
 <sup>2</sup> Texte, die besonders schützenswerte Personendaten enthalten, dürfen online nicht länger öffentlich zugänglich sein und nicht mehr Informationen enthalten, als es ihr Zweck erfordert.
 
 <sup>3</sup> Der Bundesrat legt die weiteren notwendigen Massnahmen fest, um bei der Online-Veröffentlichung den Schutz von besonders schützenswerten Personendaten sicherzustellen; er berücksichtigt dabei den Stand der Technik.
 
-###### Art. 17[^42]
+###### Art. 17[^43]
 
-###### Art. 18[^43] Einsichtnahme
+###### Art. 18[^44] Einsichtnahme
 
 Bei der Bundeskanzlei und bei den von den Kantonen bezeichneten Stellen können eingesehen werden:
 
 - a. die Inhalte der Publikationsplattform; und
 - b. die ausserordentlich veröffentlichten Erlasse, die noch nicht in die AS aufgenommen worden sind (Art. 7 Abs. 4).
 
-###### Art. 19[^44] Gebühren
+###### Art. 19[^45] Gebühren
 
 <sup>1</sup> Die Konsultation der Publikationsplattform sowie die Einsichtnahme im Sinne von Artikel 18 sind unentgeltlich.
 
 <sup>2</sup> Der Bundesrat regelt die Gebühren für die Abgabe von gedruckten Texten und von elektronischen Daten nach diesem Gesetz.
 
-###### Art. 19a[^45] Drittanbieter
+###### Art. 19a[^46] Drittanbieter
 
 Der Bundesrat kann für Drittanbieter besondere Bedingungen vorsehen, insbesondere Auflagen für die Verwertung von Daten.
 
 # 6. Abschnitt: Schlussbestimmungen
 
-###### Art. 19b[^46] Vollzug
+###### Art. 19b[^47] Vollzug
 
 <sup>1</sup> Die Bundeskanzlei führt die Publikationsplattform.
 
@@ -275,13 +275,13 @@ Der Bundesrat kann für Drittanbieter besondere Bedingungen vorsehen, insbesonde
 
 ###### Art. 20 Aufhebung bisherigen Rechts
 
-Das Publikationsgesetz vom 21. März 1986[^47] wird aufgehoben.
+Das Publikationsgesetz vom 21. März 1986[^48] wird aufgehoben.
 
 ###### Art. 21 Änderung bisherigen Rechts
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^48]
+…[^49]
 
 ###### Art. 22 Referendum und Inkrafttreten
 
@@ -289,7 +289,7 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2005[^49]
+Datum des Inkrafttretens: 1. Januar 2005[^50]
 
 [^1]: SR 101
 [^2]: BBl 2003 7711
@@ -332,11 +332,12 @@ Datum des Inkrafttretens: 1. Januar 2005[^49]
 [^39]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3977; BBl 2013 7057).
 [^40]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3977; BBl 2013 7057).
 [^41]: SR 235.1
-[^42]: Aufgehoben durch Ziff. I des BG vom 26. Sept. 2014, mit Wirkung seit 1. Jan. 2016 (AS 2015 3977; BBl 2013 7057).
-[^43]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3977; BBl 2013 7057).
+[^42]: Fassung gemäss Anhang 1 Ziff. II 11 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^43]: Aufgehoben durch Ziff. I des BG vom 26. Sept. 2014, mit Wirkung seit 1. Jan. 2016 (AS 2015 3977; BBl 2013 7057).
 [^44]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3977; BBl 2013 7057).
-[^45]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3977; BBl 2013 7057).
+[^45]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3977; BBl 2013 7057).
 [^46]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3977; BBl 2013 7057).
-[^47]: [AS 1987 600]
-[^48]: Die Änd. können unter AS 2004 4929 konsultiert werden.
-[^49]: BRB vom 17. Nov. 2004
+[^47]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3977; BBl 2013 7057).
+[^48]: [AS 1987 600]
+[^49]: Die Änd. können unter AS 2004 4929 konsultiert werden.
+[^50]: BRB vom 17. Nov. 2004

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/745"
 title: "Lescha federala dals 24 da mars 1995 davart las collecziuns dal dretg federal e davart il Fegl uffizial federal (Lescha davart las publicaziuns uffizialas, LPubl)"
 short: "LPubl"
 lang: "rm"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20220701/rm/xml/fedlex-data-admin-ch-eli-cc-2004-745-20220701-rm-xml-5.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20230901/rm/xml/fedlex-data-admin-ch-eli-cc-2004-745-20230901-rm-xml-4.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala <br>davart las collecziuns dal dretg federal e davart il Fegl uf
 
 (Lescha davart las publicaziuns uffizialas, LPubl)
 
-dals 18 da zercladur 2004 (versiun dal 1. da fanadur 2022)
+dals 18 da zercladur 2004 (versiun dal 1. da settember 2023)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -128,7 +128,7 @@ La Chanzlia chantunala curregia en la CULF sbagls che midan il senn e formulaziu
 - a. en decrets da la Confederaziun, cun excepziun dals decrets da l’Assamblea federala: en atgna responsabladad;
 - b. en contracts internaziunals ed en conclus dal dretg internaziunal: en enclegientscha cun ils partenaris da contract.<sup>[^16]</sup>
 
-<sup>2</sup> Per rectifitgar decrets da l’Assamblea federala valan ils artitgels 57 alinea 1<sup>b</sup><sup>is</sup> e 58 da la Lescha dal parlament dals 13 da december 2002[^17].[^18]
+<sup>2</sup> Per rectifitgar decrets da l’Assamblea federala valan ils artitgels 57 alinea 1<sup>bis</sup> e 58 da la Lescha dal parlament dals 13 da december 2002[^17].[^18]
 
 <sup>3</sup> Sbagls en decrets da l’Assamblea federala ch’èn resultads tras la publicaziun, vegnan curregids da la Chanzlia federala en la CULF en enclegientscha cun la Cumissiun da redacziun da l’Assamblea federala.<sup>[^19]</sup>
 
@@ -163,7 +163,7 @@ En il Fegl uffizial federal vegnan publitgads:
 - d. ils conclus federals davart midadas da la Constituziun sco er davart l’approvaziun da contracts internaziunals tenor l’artitgel 140 alinea 1 litera b Cst.;
 - e. las leschas federalas ed ils conclus federals che suttastattan al referendum facultativ;
 - f. ils conclus federals simpels che na vegnan betg publitgads en la CULF tenor l’artitgel 2 litera h;
-- [tab] f<sup>bis</sup>.<sup>[^24]</sup> directivas dal Cussegl federal;
+- f<sup>bis</sup>.<sup>[^24]</sup> directivas dal Cussegl federal;
 - g. ulteriurs texts che ston vegnir publitgads tenor la legislaziun federala.
 
 <sup>2</sup>
@@ -242,34 +242,34 @@ Il Cussegl federal fixescha las mesiras necessarias per garantir l’autenticita
 
 ###### Art. 16b<sup>[^40]</sup> Protecziun da datas
 
-<sup>1</sup> Las publicaziuns tenor questa lescha pon cuntegnair datas persunalas; en spezial pon ellas er cuntegnair datas persunalas spezialmain sensiblas tenor l’artitgel 3 litera c da la Lescha federala dals 19 da zercladur 1992<sup>[^41]</sup> davart la protecziun da datas, uschenavant che quai è necessari per ina publicaziun previsa en ina lescha federala.
+<sup>1</sup> Las publicaziuns tenor questa lescha pon cuntegnair datas persunalas; en spezial pon ellas er cuntegnair datas persunalas spezialmain sensiblas tenor l’artitgel 5 litera c da la Lescha federala dals 25 da settember 2020[^41] davart la protecziun da datas, uschenavant che quai è necessari per ina publicaziun previsa en ina lescha federala.[^42]
 
 <sup>2</sup> Texts che cuntegnan datas persunalas spezialmain sensiblas na dastgan betg restar pli ditg accessibels publicamain online e betg cuntegnair dapli infurmaziuns che quai ch’i dovra tenor lur intent.
 
 <sup>3</sup> Il Cussegl federal fixescha las ulteriuras mesiras necessarias per garantir la protecziun da datas persunalas spezialmain sensiblas tar la publicaziun online; per quest intent resguarda el il stadi da la tecnica.
 
-###### Art. 17<sup>[^42]</sup>
+###### Art. 17<sup>[^43]</sup>
 
-###### Art. 18<sup>[^43]</sup> Invista
+###### Art. 18<sup>[^44]</sup> Invista
 
 Tar la Chanzlia federala e tar ils posts designads dals chantuns poi vegnir prendì invista:
 
 - a. dals cuntegns da la plattafurma da publicaziun; e
 - b. dals decrets publitgads sin via extraordinaria che n’èn betg anc vegnids integrads en la CULF (art. 7 al. 4).
 
-###### Art. 19<sup>[^44]</sup> Taxas
+###### Art. 19<sup>[^45]</sup> Taxas
 
 <sup>1</sup> La consultaziun da la plattafurma da publicaziun sco er l’invista en il senn da l’artitgel 18 èn gratuitas.
 
 <sup>2</sup> Il Cussegl federal regla las taxas per consegnar texts stampads e datas electronicas tenor questa lescha.
 
-###### Art. 19a<sup>[^45]</sup> Terzs offerents
+###### Art. 19a<sup>[^46]</sup> Terzs offerents
 
 Per terzs offerents po il Cussegl federal prevair cundiziuns spezialas, en spezial pretensiuns per l’utilisaziun da datas.
 
 # 6. secziun Disposiziuns finalas
 
-###### Art. 19b<sup>[^46]</sup> Execuziun
+###### Art. 19b<sup>[^47]</sup> Execuziun
 
 <sup>1</sup> La Chanzlia federala maina la plattafurma da publicaziun.
 
@@ -277,13 +277,13 @@ Per terzs offerents po il Cussegl federal prevair cundiziuns spezialas, en spezi
 
 ###### Art. 20 Aboliziun dal dretg vertent
 
-La Lescha da publicaziun dals 21 da mars 1986[^47] vegn abolida.
+La Lescha da publicaziun dals 21 da mars 1986[^48] vegn abolida.
 
 ###### Art. 21 Midada dal dretg vertent
 
 Las leschas federalas qua sutvart vegnan midadas sco suonda:
 
-…<sup>[^48]</sup>
+…<sup>[^49]</sup>
 
 ###### Art. 22 Referendum ed entrada en vigur
 
@@ -291,7 +291,7 @@ Las leschas federalas qua sutvart vegnan midadas sco suonda:
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. da schaner 2005<sup>[^49]</sup>
+Data da l’entrada en vigur: 1. da schaner 2005<sup>[^50]</sup>
 
 [^1]: SR 101
 [^2]: BBl 2003 7711
@@ -334,11 +334,12 @@ Data da l’entrada en vigur: 1. da schaner 2005<sup>[^49]</sup>
 [^39]: Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da schan. 2016 (AS 2015 3977; BBl 2013 7057).
 [^40]: Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da schan. 2016 (AS 2015 3977; BBl 2013 7057).
 [^41]: SR 235.1
-[^42]: Abolì tras la cifra I da la LF dals 26 da sett. 2014, cun effect dapi il 1. da schan. 2016 (AS 2015 3977; BBl 2013 7057).
-[^43]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da schan. 2016 (AS 2015 3977; BBl 2013 7057).
+[^42]: Versiun tenor la cifra II 11 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^43]: Abolì tras la cifra I da la LF dals 26 da sett. 2014, cun effect dapi il 1. da schan. 2016 (AS 2015 3977; BBl 2013 7057).
 [^44]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da schan. 2016 (AS 2015 3977; BBl 2013 7057).
-[^45]: Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da schan. 2016 (AS 2015 3977; BBl 2013 7057).
+[^45]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da schan. 2016 (AS 2015 3977; BBl 2013 7057).
 [^46]: Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da schan. 2016 (AS 2015 3977; BBl 2013 7057).
-[^47]: [AS 1987 600]
-[^48]: Las midadas pon vegnir consultadas en la AS 2004 4929.
-[^49]: COCF dals 17 da nov. 2004.
+[^47]: Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da schan. 2016 (AS 2015 3977; BBl 2013 7057).
+[^48]: [AS 1987 600]
+[^49]: Las midadas pon vegnir consultadas en la AS 2004 4929.
+[^50]: COCF dals 17 da nov. 2004
