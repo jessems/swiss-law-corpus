@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/535"
 title: "Verordnung vom 23. August 2017 über die Bearbeitung von Personendaten im Bundesamt für Zoll und Grenzsicherheit (Datenbearbeitungsverordnung für das BAZG, DBZV)"
 short: "DBZV"
 lang: "de"
-version: "2023-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20230801/de/xml/fedlex-data-admin-ch-eli-cc-2017-535-20230801-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2017-535-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung <br>über die Bearbeitung von Personendaten <br>im Bundesamt für Zol
 
 (Datenbearbeitungsverordnung für das BAZG, DBZV)[^1]
 
-vom 23. August 2017 (Stand am 1. August 2023)
+vom 23. August 2017 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 2 Absatz 2, 110 Absatz 3 und 112 Absatz 5 des Zollgesetzes vom 18. März 2005[^2] (ZG), <br>Artikel 57*h* Absatz 3 des Regierungs- und Verwaltungsorganisationsgesetzes <br>vom 21. März 1997[^3], <br>Artikel 27 Absatz 2 des Bundespersonalgesetzes vom 24. März 2000[^4], <br>und auf Artikel 19 des Edelmetallkontrollgesetzes vom 20. Juni 1933[^5], <br>in Ausführung des Übereinkommens vom 20. Mai 1987[^6] über ein gemeinsames Versandverfahren,
+gestützt auf die Artikel 2 Absatz 2, 110 Absatz 3 und 112 Absatz 5 des Zollgesetzes vom 18. März 2005[^2] (ZG), <br>Artikel 57*h*<sup>ter</sup> des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^3] (RVOG), <br>Artikel 27 Absatz 2 des Bundespersonalgesetzes vom 24. März 2000[^4] und auf Artikel 19 des Edelmetallkontrollgesetzes vom 20. Juni 1933[^5], in Ausführung des Übereinkommens vom 20. Mai 1987[^6] über ein gemeinsames Versandverfahren,[^7]
 
 verordnet:
 
@@ -30,9 +30,9 @@ verordnet:
 
 <sup>1</sup> Diese Verordnung regelt die Bearbeitung von Personendaten im Bundesamt für Zoll und Grenzsicherheit (BAZG).
 
-<sup>2</sup> Das Informationssystem für Strafsachen (Art. 110*a* ZG) wird in der Verordnung vom 20. September 2013[^7] über das Informationssystem für Strafsachen des Bundesamts für Zoll und Grenzsicherheit geregelt.
+<sup>2</sup> Das Informationssystem für Strafsachen (Art. 110*a* ZG) wird in der Verordnung vom 20. September 2013[^8] über das Informationssystem für Strafsachen des Bundesamts für Zoll und Grenzsicherheit geregelt.
 
-<sup>3</sup> Das Informationssystem für Bildaufnahme-, Bildaufzeichnungs- und andere Überwachungsgeräte (Art. 110*f* ZG) wird in der Verordnung vom 4. April 2007[^8] über den Einsatz von Bildaufnahme-, Bildaufzeichnungs- und anderen Überwachungsgeräten durch das Bundesamt für Zoll und Grenzsicherheit geregelt.
+<sup>3</sup> Das Informationssystem für Bildaufnahme-, Bildaufzeichnungs- und andere Überwachungsgeräte (Art. 110*f* ZG) wird in der Verordnung vom 4. April 2007[^9] über den Einsatz von Bildaufnahme-, Bildaufzeichnungs- und anderen Überwachungsgeräten durch das Bundesamt für Zoll und Grenzsicherheit geregelt.
 
 ###### Art. 2 Anhänge
 
@@ -86,9 +86,9 @@ Wo in den Anhängen von Personalien die Rede ist, ist darunter soweit notwendig 
 
 <sup>2</sup> Im Abrufverfahren dürfen Daten nur bekanntgegeben werden, soweit der betreffende Anhang dies ausdrücklich vorsieht.
 
-###### Art. 8 Rechte der betroffenen Personen
+###### Art. 8[^10] Rechte der betroffenen Personen
 
-Die Rechte der betroffenen Personen, insbesondere das Auskunfts-, Berichtigungs- und Vernichtungsrecht, richten sich nach dem Bundesgesetz vom 19. Juni 1992[^9] über den Datenschutz und seinen Ausführungsbestimmungen.
+Die Rechte der betroffenen Personen, insbesondere das Auskunfts-, Berichtigungs- und Vernichtungsrecht, richten sich nach dem Datenschutzgesetz vom 25. September 2020[^11] und seinen Ausführungsbestimmungen.
 
 ###### Art. 9 Pflichten des BAZG
 
@@ -104,11 +104,11 @@ Unrichtige Daten sowie Daten, die dieser Verordnung nicht entsprechen, sind von 
 
 ###### Art. 11 Archivierung von Daten
 
-Nicht mehr benötigte Daten sowie Daten, deren Aufbewahrungsfrist abgelaufen ist, werden dem Bundesarchiv zur Archivierung angeboten. Angebot, Bewertung und Ablieferung richten sich nach dem Archivierungsgesetz vom 26. Juni 1998[^10].
+Nicht mehr benötigte Daten sowie Daten, deren Aufbewahrungsfrist abgelaufen ist, werden dem Bundesarchiv zur Archivierung angeboten. Angebot, Bewertung und Ablieferung richten sich nach dem Archivierungsgesetz vom 26. Juni 1998[^12].
 
 ###### Art. 12 Datensicherheit
 
-<sup>1</sup> Für die Gewährleistung der Datensicherheit gelten die Artikel 20 und 21 der Verordnung vom 14. Juni 1993[^11] zum Bundesgesetz über den Datenschutz sowie die Cyberrisikenverordnung vom 27. Mai 2020[^12].[^13]
+<sup>1</sup> Für die Gewährleistung der Datensicherheit gelten die Artikel 1–4 und 6 der Datenschutzverordnung vom 31. August 2022[^13] sowie die Cyberrisikenverordnung vom 27. Mai 2020[^14].[^15]
 
 <sup>2</sup> Daten, Programme und dazugehörige Dokumentationen sind gegen unbefugtes Bearbeiten sowie gegen Zerstörung und Entwendung zu schützen. Sie müssen wiederhergestellt werden können.
 
@@ -136,15 +136,15 @@ Nicht mehr benötigte Daten sowie Daten, deren Aufbewahrungsfrist abgelaufen ist
 
 ###### Art. 15 Aufhebung eines anderen Erlasses
 
-Die Datenbearbeitungsverordnung für die EZV vom 4. April 2007[^14] wird aufgehoben.
+Die Datenbearbeitungsverordnung für die EZV vom 4. April 2007[^16] wird aufgehoben.
 
 ###### Art. 16 Änderung eines anderen Erlasses
 
-…[^15]
+…[^17]
 
 ###### Art. 17 Übergangsbestimmungen
 
-Daten aus den folgenden Informationssystemen nach der Datenbearbeitungsverordnung für die EZV vom 4. April 2007[^16], die im Zeitpunkt des Inkrafttretens der vorliegenden Verordnung nicht mehr betrieben werden, werden, sofern sie nicht archiviert werden, vernichtet, sobald sie nicht mehr benötigt werden, spätestens jedoch nach fünf Jahren ab der Erfassung:
+Daten aus den folgenden Informationssystemen nach der Datenbearbeitungsverordnung für die EZV vom 4. April 2007[^18], die im Zeitpunkt des Inkrafttretens der vorliegenden Verordnung nicht mehr betrieben werden, werden, sofern sie nicht archiviert werden, vernichtet, sobald sie nicht mehr benötigt werden, spätestens jedoch nach fünf Jahren ab der Erfassung:
 
 - a. Nachweise der Zollveranlagung für die Zulassung von Luftfahrzeugen; Form 15.15 (Anhang A 14);
 - b. Kontrolle der Zollveranlagung schweizerischer und ausländischer Luftfahrzeuge (Anhang A 15);
@@ -295,7 +295,7 @@ Das Informationssystem kann folgende Daten enthalten:
 - 2.1 betreffend Feststellungen und Ereignisse an der Grenze: Personalien der involvierten Personen, Gesichtsbilder, Personenbeschreibung, Video- und Tonaufzeichnungen von befragten Personen, Angaben über Fahrzeug und Waren sowie Zeitpunkt, Ort und Verkehrsart der Kontrolle, Dienststelle, Einsatzart und betroffener Rechtsbereich;
 - 2.2 betreffend Meldungen über Aufgriffe an der Grenze: Personalien der involvierten Personen, Gesichtsbilder, Personenbeschreibung, Angaben über Fahrzeug und Waren sowie Zeitpunkt, Ort und Verkehrsart der Kontrolle, Dienststelle, Einsatzart und betroffener Rechtsbereich;
 - 2.3
-  folgende nach Artikel 6 der Verordnung vom 11. Februar 2009[^17] über die Kontrolle des grenzüberschreitenden Barmittelverkehrs gemeldeten Daten:
+  folgende nach Artikel 6 der Verordnung vom 11. Februar 2009[^19] über die Kontrolle des grenzüberschreitenden Barmittelverkehrs gemeldeten Daten:
   - a. die Personalien der auskunftspflichtigen Personen,
   - b. den Betrag der Barmittel,
   - c. Angaben über Herkunft und vorgesehenen Verwendungszweck der Barmittel,
@@ -330,7 +330,7 @@ Anhang 5
   - a. Abgabenerhebung;
   - b. Bewirtschaftung von Debitoren und Kreditoren;
   - c. Bewirtschaftung der geleisteten Sicherheiten;
-  - d. Bewirtschaftung der Inkassomassnahmen nach dem Bundesgesetz vom 11. April 1889[^18] über Schuldbetreibung und Konkurs.
+  - d. Bewirtschaftung der Inkassomassnahmen nach dem Bundesgesetz vom 11. April 1889[^20] über Schuldbetreibung und Konkurs.
 - 1.2 Personendaten können zu Reporting- und Statistikzwecken sowie zur Planung von Kontrollen im Finanz- und Rechnungswesen verwendet werden.
 
 ## 2. Inhalt
@@ -530,7 +530,7 @@ Anhang 14
 
 ## 1. Zweck
 
-Das Informationssystem dient als Arbeitsinstrument, um der Überwachungspflicht nach der Verordnung vom 23. Mai 2012[^19] über das Ausstellen von Ursprungsnachweisen nachzukommen.
+Das Informationssystem dient als Arbeitsinstrument, um der Überwachungspflicht nach der Verordnung vom 23. Mai 2012[^21] über das Ausstellen von Ursprungsnachweisen nachzukommen.
 
 ## 2. Inhalt
 
@@ -672,8 +672,7 @@ Das Informationssystem kann folgende Daten enthalten:
 
 - 2.1 Personalien der Personen, die ein Gesuch um Zollbefreiungen stellen;
 - 2.2 Datum des Antrags;
-- 2.3 Angaben über das Erfüllen der Bedingungen für die Zollbefreiung nach den Artikeln 19, 20 und 21 der Zollverordnung vom 1. November 2006[^20];
-- 2.4 Dossiernummer.
+- 2.3 Angaben über das Erfüllen der Bedingungen für die Zollbefreiung nach den Artikeln 19, 20 und 21 der Zollverordnung vom 1. November 2006[^22];2.4 Dossiernummer.
 
 Anhang 21
 
@@ -1085,7 +1084,6 @@ Das Informationssystem kann folgende Daten enthalten:
 - 2.3 Marke, Typ, Chassis-Nummer und Kontrollschild der Fahrzeuge, die für den Grenz- oder Durchgangsverkehr verwendet werden;
 - 2.4 Datum der Ausstellung und Gültigkeitsdauer der Bewilligungen;
 - 2.5 Name der kontrollierenden Zollstelle.
-- [tab]
 
 Anhang 38
 
@@ -1316,7 +1314,7 @@ Anhang 48
 
 ## 1. Zweck
 
-Das Informationssystem dient der Kontrolle, ob Importeurinnen und Importeure, die im Inland steuerpflichtig sind, von der Eidgenössischen Steuerverwaltung eine Bewilligung für die Verlagerung der Entrichtung der Steuer auf der Einfuhr nach Artikel 63 des Mehrwertsteuergesetzes vom 12. Juni 2009[^21] erhalten haben.
+Das Informationssystem dient der Kontrolle, ob Importeurinnen und Importeure, die im Inland steuerpflichtig sind, von der Eidgenössischen Steuerverwaltung eine Bewilligung für die Verlagerung der Entrichtung der Steuer auf der Einfuhr nach Artikel 63 des Mehrwertsteuergesetzes vom 12. Juni 2009[^23] erhalten haben.
 
 ## 2. Inhalt
 
@@ -1462,7 +1460,7 @@ Anhang 56
 Das Informationssystem dient den folgenden Zwecken:
 
 - 1.1 Identifizierung von ausländischen Unternehmen, die mehr als 100 000 Schweizerfranken Inlandumsatz erzielen;
-- 1.2 Leistung von Amtshilfe gestützt auf Artikel 75*a* des Mehrwertsteuergesetzes vom 12. Juni 2009[^22].
+- 1.2 Leistung von Amtshilfe gestützt auf Artikel 75*a* des Mehrwertsteuergesetzes vom 12. Juni 2009[^24].
 
 ## 2. Inhalt
 
@@ -1492,7 +1490,7 @@ Das Informationssystem kann folgende Daten enthalten:
 
 - 2.1 Personalien der mineralölsteuerpflichtigen Personen;
 - 2.2 Angaben über bewilligte Lager und Mineralölsteuerwaren;
-- 2.3 Angaben über Lagerung, Handel und Besteuerung der Waren, die dem Mineralölsteuergesetz vom 21. Juni 1996[^23] und dem CO<sub>2</sub>-Gesetz vom 23. Dezember 2011[^24] unterliegen;
+- 2.3 Angaben über Lagerung, Handel und Besteuerung der Waren, die dem Mineralölsteuergesetz vom 21. Juni 1996[^25] und dem CO<sub>2</sub>-Gesetz vom 23. Dezember 2011[^26] unterliegen;
 - 2.4 Angaben im Zusammenhang mit dem Mahnwesen und der Verzinsung der nicht fristgerecht beglichenen Steuerforderungen.
 
 ## 3. Veröffentlichung
@@ -1654,7 +1652,7 @@ Das Informationssystem kann folgende Daten enthalten:
 - 2.2 Nachweisnummer;
 - 2.3 Warenbezeichnung, Tarifnummer und statistischer Schlüssel;
 - 2.4 Angaben über die Herkunft der Rohstoffe und die Herstellung der Waren sowie über die Herstellerinnen und Hersteller beziehungsweise die Lieferantinnen und Lieferanten der Waren;
-- 2.5 Datum der Mitteilung der Nachweisnummer nach Artikel 19*g* Absatz 4 der Mineralölsteuerverordnung vom 20. November 1996[^25];
+- 2.5 Datum der Mitteilung der Nachweisnummer nach Artikel 19*g* Absatz 4 der Mineralölsteuerverordnung vom 20. November 1996[^27];
 - 2.6 Dauer der gewährten Steuererleichterung;
 - 2.7 Nummer und Datum der letzten Kontrolle;
 - 2.8 Ergebnis der Kontrolle und Vermerk für eine Nachkontrolle.
@@ -1684,7 +1682,7 @@ Das Informationssystem kann folgende Daten enthalten:
 - 2.3 Angaben über die Herkunft der Rohstoffe und die Herstellung der Waren sowie über die Herstellerinnen und Hersteller beziehungsweise die Lieferantinnen und Lieferanten der Waren;
 - 2.4 Informationen über das Herstellungsverfahren und den Betrieb;
 - 2.5
-  bei Gewährung einer Steuererleichterung nach Artikel 19*b* der Mineralölsteuerverordnung vom 20. November 1996[^26]:
+  bei Gewährung einer Steuererleichterung nach Artikel 19*b* der Mineralölsteuerverordnung vom 20. November 1996[^28]:
   - a. Nachweisnummer,
   - b. Datum der Mitteilung der Nachweisnummer nach Artikel 19*g* Absatz 4 der Mineralölsteuerverordnung,
   - c. Dauer der gewährten Steuererleichterung;
@@ -1726,7 +1724,7 @@ Anhang 66
 
 Die Informationssysteme dienen den folgenden Zwecken:
 
-- 1.1 Registrierung und Kontrolle der Bewilligungen nach Artikel 21 Absatz 1<sup>bis</sup> der Verordnung vom 12. November 1997[^27] über die Lenkungsabgabe auf flüchtigen organischen Verbindungen (VOCV);
+- 1.1 Registrierung und Kontrolle der Bewilligungen nach Artikel 21 Absatz 1<sup>bis</sup> der Verordnung vom 12. November 1997[^29] über die Lenkungsabgabe auf flüchtigen organischen Verbindungen (VOCV);
 - 1.2 Registrierung und Kontrolle der Bewilligungen nach Artikel 21 Absatz 2 VOCV;
 - 1.3 Registrierung der Personen, welche im Inland VOC herstellen.
 
@@ -1751,7 +1749,7 @@ Das Informationssystem dient den folgenden Zwecken:
 - 1.3 LSVA-Rückerstattung bei Holztransporten und bei Transporten im unbegleiteten kombinierten Verkehr;
 - 1.4 Autorisierung und Kontrolle der Stellen, die LSVA-Erfassungsgeräte einbauen und warten (LSVA-Montagestellen);
 - 1.5 Verwaltung der abgegebenen LSVA-Erfassungsgeräte;
-- 1.6 bei einer Auskunftserteilung nach Artikel 36*a* der Schwerverkehrsabgabeverordnung vom 6. März 2000[^28] (SVAV): Registrierung, Verwaltung und Kontrolle der Personalien der solidarisch haftbaren Personen;
+- 1.6 bei einer Auskunftserteilung nach Artikel 36*a* der Schwerverkehrsabgabeverordnung vom 6. März 2000[^30] (SVAV): Registrierung, Verwaltung und Kontrolle der Personalien der solidarisch haftbaren Personen;
 - 1.7 Registrierung, Verwaltung und Kontrolle der im Zusammenhang mit Personen nach Ziffer. 1.6 ergriffenen Massnahmen.
 
 ## 2. Inhalt
@@ -1871,7 +1869,6 @@ Das Informationssystem kann folgende Daten enthalten:
 
 - 2.1 Personalien der natürlichen Personen, die Gegenstand von Personenkontrollen im Rahmen des Vollzugs der nichtzollrechtlichen Erlasse des Bundes und der Verbrechensbekämpfung sind;
 - 2.2 Hinweismeldungen über Personen, Fahrzeuge und Vorgänge im Zusammenhang mit Delikten, bei denen kein genügender Tatverdacht zur Einleitung einer Strafuntersuchung besteht.
-- [tab]
 
 Anhang 72a
 
@@ -1879,7 +1876,7 @@ Anhang 72a
 
 ## 1. Zweck
 
-Das Informationssystem dient den in Artikel 12*a* des Nationalstrassenabgabegesetzes vom 19. März 2010[^29] (NSAG) vorgesehenen Zwecken.
+Das Informationssystem dient den in Artikel 12*a* des Nationalstrassenabgabegesetzes vom 19. März 2010[^31] (NSAG) vorgesehenen Zwecken.
 
 ## 2. Inhalt
 
@@ -1909,7 +1906,7 @@ Das Informationssystem kann folgende Daten enthalten:
   Die Einsicht in und die Übernahme von Daten aus dem Informationssystem Verkehrszulassung (IVZ) ist zulässig für:
   - – die Überprüfung der Entrichtung der Nationalstrassenabgabe;
   - – die Verfolgung und Beurteilung von Wiederhandlungen gegen das NSAG; und
-  - – die Überprüfung der Übertragung der E-Vignette auf ein anderes Kontrollschild (Art. 5 Nationalstrassenabgabeverordnung vom 16. Juni 2023[^30]).
+  - – die Überprüfung der Übertragung der E-Vignette auf ein anderes Kontrollschild (Art. 5 Nationalstrassenabgabeverordnung vom 16. Juni 2023[^32]).
 - 4.2 Der Datenaustausch mit den Informationssystemen für Finanzen und Rechnungswesen (Anhang 5) ist zulässig für das Inkasso der Nationalstrassenabgabe.
 
 ## 5. Datenbekanntgabe
@@ -1922,24 +1919,24 @@ Die Daten werden spätestens ein Jahr nach Ablauf der Gültigkeit der E-Vignette
 
 Anhang 73
 
-# Hilfsdatensammlungen
+# Hilfsdatenbank
 
 ## 1. Zweck
 
-Die Organisationseinheiten des BAZG dürfen für die Planung und die Kontrolle ihrer Aufgaben sowie für die Berichterstattung über ihre Aufgaben die dafür notwendigen Hilfsdatensammlungen führen.
+Die Organisationseinheiten des BAZG dürfen für die Planung und die Kontrolle ihrer Aufgaben sowie für die Berichterstattung über ihre Aufgaben die dafür notwendigen Hilfsdatenbank führen.
 
 ## 2. Inhalt
 
-Die Hilfsdatensammlungen dürfen ausschliesslich die Daten enthalten, die in den für die betroffene Aufgabe vorgesehenen Informationssystemen nach den Anhängen 1– 72*a*enthalten sind.
+Die Hilfsdatenbanken dürfen ausschliesslich die Daten enthalten, die in den für die betroffene Aufgabe vorgesehenen Informationssystemen nach den Anhängen 1– 72*a*enthalten sind.
 
 ## 3. Berechtigungen und Bekanntgabe
 
 - 3.1 Die Berechtigungen richten sich nach Artikel 5 Absatz 3 und allfälligen Regelungen in den betreffenden Anhängen.
-- 3.2 Die Bekanntgabe von Daten aus den Hilfsdatensammlungen an Behörden und Personen ausserhalb des BAZG ist nicht zulässig.
+- 3.2 Die Bekanntgabe von Daten aus den Hilfsdatenbank an Behörden und Personen ausserhalb des BAZG ist nicht zulässig.
 
 ## 4. Datenaufbewahrung
 
-Die in den Hilfsdatensammlungen enthaltenen Daten dürfen nicht länger aufbewahrt werden, als dies in den Anhängen 1–72*a* für die jeweiligen Daten vorgesehen ist.
+Die in den Hilfsdatenbanken enthaltenen Daten dürfen nicht länger aufbewahrt werden, als dies in den Anhängen 1–72*a* für die jeweiligen Daten vorgesehen ist.
 
 [^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
 [^2]: SR 631.0
@@ -1947,27 +1944,29 @@ Die in den Hilfsdatensammlungen enthaltenen Daten dürfen nicht länger aufbewah
 [^4]: SR 172.220.1
 [^5]: SR 941.31
 [^6]: SR 0.631.242.04
-[^7]: SR 313.041
-[^8]: SR 631.053
-[^9]: SR 235.1
-[^10]: SR 152.1
-[^11]: SR 235.11
-[^12]: SR 120.73
-[^13]: Fassung gemäss Anhang Ziff. 17 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
-[^14]: [AS 2007 1715; 2008 583 Ziff. III 2; 2009 709 Art. 10, 5577 Art. 44 Ziff. 1,6233 Ziff. III; 2012 3477 Anhang Ziff. 3; 2013 3111 Anhang Ziff. II 2, 3835; 2015 4917 Anhang Ziff. 1; 2016 2667 Anhang Ziff. 2, 4525 Ziff. I 4]
-[^15]: Die Änderungen können unter AS 2017 4891 konsultiert werden.
+[^7]: Fassung gemäss Anhang 2 Ziff. II 71 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^8]: SR 313.041
+[^9]: SR 631.053
+[^10]: Fassung gemäss Anhang 2 Ziff. II 71 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^11]: SR 235.1
+[^12]: SR 152.1
+[^13]: SR 235.11
+[^14]: SR 120.73
+[^15]: Fassung gemäss Anhang 2 Ziff. II 71 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^16]: [AS 2007 1715; 2008 583 Ziff. III 2; 2009 709 Art. 10, 5577 Art. 44 Ziff. 1,6233 Ziff. III; 2012 3477 Anhang Ziff. 3; 2013 3111 Anhang Ziff. II 2, 3835; 2015 4917 Anhang Ziff. 1; 2016 2667 Anhang Ziff. 2, 4525 Ziff. I 4]
-[^17]: SR 631.052
-[^18]: SR 281.1
-[^19]: SR 946.32
-[^20]: SR 631.01
-[^21]: SR 641.20
-[^22]: SR 641.20
-[^23]: SR 641.61
-[^24]: SR 641.71
-[^25]: SR 641.611
-[^26]: SR 641.611
-[^27]: SR 814.018
-[^28]: SR 641.811
-[^29]: SR 741.71
-[^30]: SR 741.711
+[^17]: Die Änderungen können unter AS 2017 4891 konsultiert werden.
+[^18]: [AS 2007 1715; 2008 583 Ziff. III 2; 2009 709 Art. 10, 5577 Art. 44 Ziff. 1,6233 Ziff. III; 2012 3477 Anhang Ziff. 3; 2013 3111 Anhang Ziff. II 2, 3835; 2015 4917 Anhang Ziff. 1; 2016 2667 Anhang Ziff. 2, 4525 Ziff. I 4]
+[^19]: SR 631.052
+[^20]: SR 281.1
+[^21]: SR 946.32
+[^22]: SR 631.01
+[^23]: SR 641.20
+[^24]: SR 641.20
+[^25]: SR 641.61
+[^26]: SR 641.71
+[^27]: SR 641.611
+[^28]: SR 641.611
+[^29]: SR 814.018
+[^30]: SR 641.811
+[^31]: SR 741.71
+[^32]: SR 741.711

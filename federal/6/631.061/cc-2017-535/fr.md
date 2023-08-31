@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/535"
 title: "Ordonnance du 23 août 2017 sur le traitement des données personnelles dans l’Office fédéral de la douane et de la sécurité des frontières (Ordonnance sur le traitement des données dans l’OFDF, OTDD)"
 short: "OTDD"
 lang: "fr"
-version: "2023-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20230801/fr/xml/fedlex-data-admin-ch-eli-cc-2017-535-20230801-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2017-535-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>sur le traitement des données personnelles dans l’Office fédé
 
 (Ordonnance sur le traitement des données dans l’OFDF, OTD-OFDF)[^1]
 
-du 23 août 2017 (État le 1<sup>er</sup> août 2023)
+du 23 août 2017 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
-vu les art. 2, al. 2, 110, al. 3, et 112, al. 5, de la loi du 18 mars 2005 sur les douanes (LD)[^2],<br>vu l’art. 57*h*, al. 3, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^3],<br>vu l’art. 27, al. 2, de la loi du 24 mars 2000 sur le personnel de la Confédération[^4],<br>vu l’art. 19 de la loi du 20 juin 1933 sur le contrôle des métaux précieux[^5],<br>en exécution de la Convention du 20 mai 1987 relative à un régime de transit commun[^6],
+vu les art. 2, al. 2, 110, al. 3, et 112, al. 5, de la loi du 18 mars 2005 sur les douanes (LD)[^2],<br>vu l’art. 57*h*<sup>ter</sup> de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)[^3], <br>vu l’art. 27, al. 2, de la loi du 24 mars 2000 sur le personnel de la Confédération[^4],<br>vu l’art. 19 de la loi du 20 juin 1933 sur le contrôle des métaux précieux[^5],<br>en exécution de la Convention du 20 mai 1987 relative à un régime de transit commun[^6],[^7]
 
 arrête:
 
@@ -30,9 +30,9 @@ arrête:
 
 <sup>1</sup> La présente ordonnance règle le traitement des données personnelles dans l’Office fédéral de la douane et de la sécurité des frontières (OFDF).
 
-<sup>2</sup> Le système d’information en matière pénale (art. 110*a* LD) est régi par l’ordonnance du 20 septembre 2013 relative au système d’information en matière pénale de l’Office fédéral de la douane et de la sécurité des frontières[^7].
+<sup>2</sup> Le système d’information en matière pénale (art. 110*a* LD) est régi par l’ordonnance du 20 septembre 2013 relative au système d’information en matière pénale de l’Office fédéral de la douane et de la sécurité des frontières[^8].
 
-<sup>3</sup> Le système d’information pour appareils de prises de vue, de relevé et autres appareils de surveillance (art. 110*f* LD) est régi par l’ordonnance du 4 avril 2007 régissant l’utilisation d’appareils de prises de vue, de relevé et d’autres appareils de surveillance par l’Office fédéral de la douane et de la sécurité des frontières[^8].
+<sup>3</sup> Le système d’information pour appareils de prises de vue, de relevé et autres appareils de surveillance (art. 110*f* LD) est régi par l’ordonnance du 4 avril 2007 régissant l’utilisation d’appareils de prises de vue, de relevé et d’autres appareils de surveillance par l’Office fédéral de la douane et de la sécurité des frontières[^9].
 
 ###### Art. 2 Annexes
 
@@ -86,9 +86,9 @@ Dans les annexes, sont réputés identité en tant que de besoin:
 
 <sup>2</sup> La communication des données par procédure d’appel n’est possible que si l’annexe concernée le prévoit expressément.
 
-###### Art. 8 Droits des personnes concernées
+###### Art. 8[^10] Droits des personnes concernées
 
-Les droits des personnes concernées, en particulier le droit d’accès aux données, à leur rectification et à leur destruction, sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^9] et ses dispositions d’exécution.
+Les droits des personnes concernées, en particulier le droit d’accès aux données, à leur rectification et à leur destruction, sont régis par la loi fédérale du 25 septembre 2020 sur la protection des données[^11] et ses dispositions d’exécution.
 
 ###### Art. 9 Obligations de l’OFDF
 
@@ -104,11 +104,11 @@ Les données inexactes et celles qui ne sont pas conformes à la présente ordon
 
 ###### Art. 11 Archivage des données
 
-Les données dont on n’a plus besoin et les données dont le délai de conservation a expiré sont proposées aux Archives fédérales. La proposition, l’évaluation et la livraison des données sont régies par la loi fédérale du 26 juin 1998 sur l’archivage[^10].
+Les données dont on n’a plus besoin et les données dont le délai de conservation a expiré sont proposées aux Archives fédérales. La proposition, l’évaluation et la livraison des données sont régies par la loi fédérale du 26 juin 1998 sur l’archivage[^12].
 
 ###### Art. 12 Sécurité des données
 
-<sup>1</sup> La garantie de la sécurité des données est régie par les art. 20 et 21 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^11] et par l’ordonnance du 27 mai 2020 sur les cyberrisques[^12].[^13]
+<sup>1</sup> La garantie de la sécurité des données est régie par les art. 1 à 4 et 6 de l’ordonnance du 31 août 2022 sur la protection des données[^13] et par l’ordonnance du 27 mai 2020 sur les cyberrisques[^14].[^15]
 
 <sup>2</sup> Les données, les programmes et les documentations qui y sont rattachés doivent être protégés contre tout traitement non autorisé, la destruction et le vol. Ils doivent pouvoir être restaurés.
 
@@ -136,15 +136,15 @@ Les données dont on n’a plus besoin et les données dont le délai de conserv
 
 ###### Art. 15 Abrogation d’un autre acte
 
-L’ordonnance du 4 avril 2007 sur le traitement des données dans l’AFD[^14] est abrogée.
+L’ordonnance du 4 avril 2007 sur le traitement des données dans l’AFD[^16] est abrogée.
 
 ###### Art. 16 Modification d’un autre acte
 
-...[^15]
+…[^17]
 
 ###### Art. 17 Dispositions transitoires
 
-Les données ci-après des systèmes d’information visés par l’ordonnance du 4 avril 2007 sur le traitement des données dans l’AFD[^16] qui ne sont plus exploités au moment de l’entrée en vigueur de la présente ordonnance, sont détruites dès lors qu’elles ne sont plus nécessaires et au plus tard cinq ans après leur saisie, à moins qu’elles ne soient archivées:
+Les données ci-après des systèmes d’information visés par l’ordonnance du 4 avril 2007 sur le traitement des données dans l’AFD[^18] qui ne sont plus exploités au moment de l’entrée en vigueur de la présente ordonnance, sont détruites dès lors qu’elles ne sont plus nécessaires et au plus tard cinq ans après leur saisie, à moins qu’elles ne soient archivées:
 
 - a. les preuves du placement sous régime douanier pour l’admission d’aéronefs; formulaire 15.15 (annexe A 14);
 - b. les données relatives au contrôle du placement sous régime douanier des aéronefs suisses et étrangers (annexe A 15);
@@ -295,7 +295,7 @@ Le système d’information peut contenir les données suivantes:
 - 2.1 s’agissant des constats et événements à la frontière: l’identité des personnes impliquées, les photographies d’identité, la description des personnes, les enregistrements audio et vidéo des personnes interrogées, les indications concernant le véhicule et les marchandises ainsi que la date, l’heure et le lieu du contrôle, le genre de trafic contrôlé, l’office, le genre d’engagement et le domaine juridique concerné;
 - 2.2 s’agissant des communications sur les interceptions à la frontière: l’identité des personnes impliquées, les photographies d’identité, la description des personnes, les indications concernant le véhicule et les marchandises ainsi que la date, l’heure et le lieu du contrôle, le genre de trafic contrôlé, l’office, le genre d’engagement et le domaine juridique concerné;
 - 2.3
-  les données suivantes, transmises en vertu de l’art. 6 de l’ordonnance du 11 février 2009 sur le contrôle du trafic transfrontière de l’argent liquide[^17]:
+  les données suivantes, transmises en vertu de l’art. 6 de l’ordonnance du 11 février 2009 sur le contrôle du trafic transfrontière de l’argent liquide[^19]:
   - a. l’identité des personnes assujetties à l’obligation de renseigner,
   - b. le montant de l’argent liquide,
   - c. des indications sur l’origine et l’utilisation prévue de l’argent liquide,
@@ -330,7 +330,7 @@ Annexe 5
   - a. la perception des redevances;
   - b. la gestion des débiteurs et des créanciers;
   - c. la gestion des sûretés fournies;
-  - d. la gestion des mesures d’encaissement fondées sur la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^18].
+  - d. la gestion des mesures d’encaissement fondées sur la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^20].
 - 1.2 Les données personnelles peuvent être utilisées pour l’établissement de rapports et de statistiques ainsi que pour la planification des contrôles portant sur les finances et la comptabilité.
 
 ## 2. Contenu
@@ -530,7 +530,7 @@ Annexe 14
 
 ## 1. But
 
-Le système d’information permet de répondre au devoir de surveillance visé dans l’ordonnance du 23 mai 2012 sur la délivrance des preuves d’origine[^19].
+Le système d’information permet de répondre au devoir de surveillance visé dans l’ordonnance du 23 mai 2012 sur la délivrance des preuves d’origine[^21].
 
 ## 2. Contenu
 
@@ -672,7 +672,7 @@ Le système d’information peut contenir les données suivantes:
 
 - 2.1 l’identité des personnes qui ont présenté une demande d’admission en franchise de douane;
 - 2.2 la date de la demande;
-- 2.3 des données indiquant dans quelle mesure les conditions pour l’admission en franchise visées aux art. 19, 20 et 21 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^20] sont remplies;
+- 2.3 des données indiquant dans quelle mesure les conditions pour l’admission en franchise visées aux art. 19, 20 et 21 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^22] sont remplies;
 - 2.4 le numéro de dossier.
 
 Annexe 21
@@ -1313,7 +1313,7 @@ Annexe 48
 
 ## 1. But
 
-Le système d’information est utilisé pour contrôler si l’importateur assujetti à l’impôt sur le territoire suisse a obtenu, auprès de l’Administration fédérale des contributions, une autorisation pour le report du paiement de l’impôt à l’importation au sens de l’art. 63 de la loi du 12 juin 2009 sur la TVA[^21].
+Le système d’information est utilisé pour contrôler si l’importateur assujetti à l’impôt sur le territoire suisse a obtenu, auprès de l’Administration fédérale des contributions, une autorisation pour le report du paiement de l’impôt à l’importation au sens de l’art. 63 de la loi du 12 juin 2009 sur la TVA[^23].
 
 ## 2. Contenu
 
@@ -1459,7 +1459,7 @@ Annexe 56
 Le système d’information est utilisé pour:
 
 - 1.1 identifier les entreprises étrangères dont le chiffre d’affaires sur le territoire suisse dépasse 100 000 francs suisses;
-- 1.2 fournir une assistance administrative au sens de l’art. 75*a* de la loi du 12 juin 2009 sur la TVA[^22].
+- 1.2 fournir une assistance administrative au sens de l’art. 75*a* de la loi du 12 juin 2009 sur la TVA[^24].
 
 ## 2. Contenu
 
@@ -1489,7 +1489,7 @@ Le système d’information peut contenir les données suivantes:
 
 - 2.1 l’identité des personnes assujetties à l’impôt sur les huiles minérales;
 - 2.2 des indications relatives aux entrepôts agréés et aux marchandises soumises à l’impôt sur les huiles minérales;
-- 2.3 des indications relatives à l’entreposage, au commerce et à l’imposition des marchandises soumises à la loi du 21 juin 1996 sur l’imposition des huiles minérales[^23] ainsi qu’à la loi du 23 décembre 2011 sur le CO<sub>2</sub>[^24];
+- 2.3 des indications relatives à l’entreposage, au commerce et à l’imposition des marchandises soumises à la loi du 21 juin 1996 sur l’imposition des huiles minérales[^25] ainsi qu’à la loi du 23 décembre 2011 sur le CO<sub>2</sub>[^26];
 - 2.4 des indications relatives aux rappels et aux intérêts sur les créances fiscales non acquittées dans le délai imparti.
 
 ## 3. Publication
@@ -1651,7 +1651,7 @@ Le système d’information peut contenir les données suivantes:
 - 2.2 le numéro de preuve;
 - 2.3 la désignation des marchandises, le numéro de tarif et la clé statistique;
 - 2.4 des indications concernant la provenance des matières premières et la fabrication des marchandises ainsi que les fabricants ou les fournisseurs des marchandises;
-- 2.5 la date de la communication du numéro de preuve au sens de l’art. 19*g*, al. 4, de l’ordonnance du 20 novembre 1996 sur l’imposition des huiles minérales[^25];
+- 2.5 la date de la communication du numéro de preuve au sens de l’art. 19*g*, al. 4, de l’ordonnance du 20 novembre 1996 sur l’imposition des huiles minérales[^27];
 - 2.6 la durée de l’allégement fiscal octroyé;
 - 2.7 le numéro et la date du dernier contrôle;
 - 2.8 le résultat du contrôle et la mention d’un contrôle subséquent.
@@ -1681,7 +1681,7 @@ Le système d’information peut contenir les données suivantes:
 - 2.3 des indications concernant la provenance des matières premières et la fabrication des marchandises ainsi que les fabricants ou les fournisseurs des marchandises;
 - 2.4 des informations sur le procédé de fabrication et l’entreprise;
 - 2.5
-  si un allégement fiscal est accordé en vertu de l’art. 19*b* de l’ordonnance du 20 novembre 1996 sur l’imposition des huiles minérales[^26]:
+  si un allégement fiscal est accordé en vertu de l’art. 19*b* de l’ordonnance du 20 novembre 1996 sur l’imposition des huiles minérales[^28]:
   - a. le numéro de preuve,
   - b. la date de la communication du numéro de preuve au sens de l’art. 19*g*, al. 4, de l’ordonnance sur l’imposition des huiles minérales,
   - c. la durée de l’allégement fiscal octroyé;
@@ -1723,7 +1723,7 @@ Annexe 66
 
 Les systèmes d’information sont utilisés pour:
 
-- 1.1 l’enregistrement et le contrôle des autorisations visées à l’art. 21, al. 1<sup>bis</sup>, de l’ordonnance du 12 novembre 1997 sur la taxe d’incitation sur les composés organiques volatils (OCOV)[^27];
+- 1.1 l’enregistrement et le contrôle des autorisations visées à l’art. 21, al. 1<sup>bis</sup>, de l’ordonnance du 12 novembre 1997 sur la taxe d’incitation sur les composés organiques volatils (OCOV)[^29];
 - 1.2 l’enregistrement et le contrôle des autorisations visées à l’art. 21, al. 2, OCOV;
 - 1.3 l’enregistrement des personnes qui produisent des COV en Suisse.
 
@@ -1748,7 +1748,7 @@ Le système d’information est utilisé pour:
 - 1.3 le remboursement de la RPLP pour les transports de bois et les transports effectués dans le cadre du trafic combiné non accompagné;
 - 1.4 l’agrément et le contrôle des entreprises qui assurent l’installation et la maintenance des appareils de saisie de la RPLP (stations de montage RPLP);
 - 1.5 la gestion des appareils de saisie RPLP installés;
-- 1.6 lors de la communication d’un renseignement au sens de l’art. 36*a* de l’ordonnance du 6 mars 2000 relative à une redevance sur le trafic des poids lourds (ORPL)[^28]: l’enregistrement, la gestion et le contrôle de l’identité des personnes solidairement responsables;
+- 1.6 lors de la communication d’un renseignement au sens de l’art. 36*a* de l’ordonnance du 6 mars 2000 relative à une redevance sur le trafic des poids lourds (ORPL)[^30]: l’enregistrement, la gestion et le contrôle de l’identité des personnes solidairement responsables;
 - 1.7 l’enregistrement, la gestion et le contrôle des mesures prises en lien avec les personnes visées au ch. 1.6.
 
 ## 2. Contenu
@@ -1875,7 +1875,7 @@ Annexe 72a
 
 ## 1. But
 
-Le système d’information est utilisé aux fins prévues à l’art. 12*a* de la loi du 19 mars 2010 sur la vignette autoroutière (LVA)[^29].
+Le système d’information est utilisé aux fins prévues à l’art. 12*a* de la loi du 19 mars 2010 sur la vignette autoroutière (LVA)[^31].
 
 ## 2. Contenu
 
@@ -1905,7 +1905,7 @@ Le système d’information peut contenir les données suivantes:
   La consultation et l’importation de données du système d’information relatif à l’admission à la circulation (SIAC) sont autorisées:
   - – pour la vérification de l’acquittement de la redevance pour l’utilisation des routes nationales;
   - – pour la poursuite et le jugement d’infractions à la LVA;
-  - – pour la vérification du transfert de la vignette électronique sur une autre plaque de contrôle (art. 5 de l’ordonnance du 16 juin 2023 sur la vignette autoroutière[^30]).
+  - – pour la vérification du transfert de la vignette électronique sur une autre plaque de contrôle (art. 5 de l’ordonnance du 16 juin 2023 sur la vignette autoroutière[^32]).
 - 4.2 L’échange de données avec les systèmes d’information pour les finances et la comptabilité (annexe 5) est autorisé pour l’encaissement de la redevance pour l’utilisation des routes nationales.
 
 ## 5. Communication de données
@@ -1943,27 +1943,29 @@ Les données figurant dans les recueils auxiliaires de données ne doivent pas �
 [^4]: RS 172.220.1
 [^5]: RS 941.31
 [^6]: RS 0.631.242.04
-[^7]: RS 313.041
-[^8]: RS 631.053
-[^9]: RS 235.1
-[^10]: RS 152.1
-[^11]: RS 235.11
-[^12]: RS 120.73
-[^13]: Nouvelle teneur selon l’annexe ch. 17 de l’O du 25 nov. 2020 sur la coordination de la transformation numérique et la gouvernance de l’informatique dans l’administration fédérale, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
-[^14]: [RO 2007 1715; 2008 583 ch. III 2; 2009 709 art. 10, 5577 art. 44 ch. 1, 6233 ch. III; 2012 3477 annexe ch. 3; 2013 3111 annexe ch. II 2, 3835; 2015 4917 annexe ch. 1;2016 2667 annexe ch. 2, 4525 ch. I 4]
-[^15]: Les mod. peuvent être consultées au RO 2017 4891.
+[^7]: Nouvelle teneur selon l’annexe 2 ch. II 71 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^8]: RS 313.041
+[^9]: RS 631.053
+[^10]: Nouvelle teneur selon l’annexe 2 ch. II 71 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^11]: RS 235.1
+[^12]: RS 152.1
+[^13]: RS 235.11
+[^14]: RS 120.73
+[^15]: Nouvelle teneur selon l’annexe 2 ch. II 71 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^16]: [RO 2007 1715; 2008 583 ch. III 2; 2009 709 art. 10, 5577 art. 44 ch. 1, 6233 ch. III; 2012 3477 annexe ch. 3; 2013 3111 annexe ch. II 2, 3835; 2015 4917 annexe ch. 1;2016 2667 annexe ch. 2, 4525 ch. I 4]
-[^17]: RS 631.052
-[^18]: RS 281.1
-[^19]: RS 946.32
-[^20]: RS 631.01
-[^21]: RS 641.20
-[^22]: RS 641.20
-[^23]: RS 641.61
-[^24]: RS 641.71
-[^25]: RS 641.611
-[^26]: RS 641.611
-[^27]: RS 814.018
-[^28]: RS 641.811
-[^29]: RS 741.71
-[^30]: RS 741.711
+[^17]: Les mod. peuvent être consultées au RO 2017 4891.
+[^18]: [RO 2007 1715; 2008 583 ch. III 2; 2009 709 art. 10, 5577 art. 44 ch. 1, 6233 ch. III; 2012 3477 annexe ch. 3; 2013 3111 annexe ch. II 2, 3835; 2015 4917 annexe ch. 1;2016 2667 annexe ch. 2, 4525 ch. I 4]
+[^19]: RS 631.052
+[^20]: RS 281.1
+[^21]: RS 946.32
+[^22]: RS 631.01
+[^23]: RS 641.20
+[^24]: RS 641.20
+[^25]: RS 641.61
+[^26]: RS 641.71
+[^27]: RS 641.611
+[^28]: RS 641.611
+[^29]: RS 814.018
+[^30]: RS 641.811
+[^31]: RS 741.71
+[^32]: RS 741.711
