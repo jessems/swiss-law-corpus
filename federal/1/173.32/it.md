@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/352"
 title: "Legge del 17 giugno 2005 sul Tribunale amministrativo federale (LTAF)"
 short: "LTAF"
 lang: "it"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20210301/it/xml/fedlex-data-admin-ch-eli-cc-2006-352-20210301-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2006-352-20230901-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge<br>sul Tribunale amministrativo federale
 
 (LTAF)
 
-del 17 giugno 2005 (Stato 1° marzo 2021)
+del 17 giugno 2005 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -373,9 +373,9 @@ Il ricorso è ammissibile contro le decisioni:
   - 10.[^42] la revoca di un membro del consiglio d’amministrazione del Servizio svizzero di assegnazione delle tracce o l’approvazione della risoluzione del rapporto di lavoro del direttore da parte del consiglio d’amministrazione secondo la legge federale del 20 dicembre 1957[^43] sulle ferrovie;
 - c. del Tribunale penale federale in materia di rapporti di lavoro dei suoi giudici e del suo personale;
 - c<sup>bis</sup>.[^44] del Tribunale federale dei brevetti in materia di rapporti di lavoro dei suoi giudici e del suo personale;
-- [tab] c<sup>ter</sup>.[^45] dell’autorità di vigilanza sul Ministero pubblico della Confederazione in materia di rapporti di lavoro dei membri del Ministero pubblico della Confederazione eletti dall’Assemblea federale plenaria;
-- [tab] c<sup>quater</sup>.[^46] del procuratore generale della Confederazione in materia di rapporti di lavoro dei procuratori pubblici federali da lui nominati e del personale del Ministero pubblico della Confederazione;
-- [tab] c<sup>quinquies</sup>.[^47] dell’autorità di vigilanza sul Ministero pubblico della Confederazione in materia di rapporti di lavoro del personale della sua segreteria;
+- c<sup>ter</sup>.[^45] dell’autorità di vigilanza sul Ministero pubblico della Confederazione in materia di rapporti di lavoro dei membri del Ministero pubblico della Confederazione eletti dall’Assemblea federale plenaria;
+- c<sup>quater</sup>.[^46] del procuratore generale della Confederazione in materia di rapporti di lavoro dei procuratori pubblici federali da lui nominati e del personale del Ministero pubblico della Confederazione;
+- c<sup>quinquies</sup>.[^47] dell’autorità di vigilanza sul Ministero pubblico della Confederazione in materia di rapporti di lavoro del personale della sua segreteria;
 - d. della Cancelleria federale, dei dipartimenti e dei servizi dell’Amministrazione federale loro subordinati o aggregati amministrativamente;
 - e. degli stabilimenti e delle aziende della Confederazione;
 - f. delle commissioni federali;
@@ -392,7 +392,7 @@ Il ricorso è ammissibile contro le decisioni:
 Il Tribunale amministrativo federale giudica su azione in prima istanza:
 
 - a. le controversie derivanti da contratti di diritto pubblico sottoscritti dalla Confederazione, dai suoi stabilimenti, dalle sue aziende o dalle organizzazioni ai sensi dell’articolo 33 lettera h;
-- b. le controversie concernenti raccomandazioni nel settore del diritto privato formulate dall’Incaricato della protezione dei dati (art. 29 cpv. 4 della LF del 19 giu. 1992[^50] sulla protezione dei dati);
+- b.[^50] ...
 - c. le controversie tra la Confederazione e la Banca nazionale concernenti le convenzioni sui servizi bancari e sulla distribuzione dell’utile;
 - d. [^51] le domande di confisca di valori patrimoniali conformemente alla legge del 18 dicembre 2015[^52] sui valori patrimoniali di provenienza illecita.
 
@@ -595,7 +595,7 @@ Le leggi qui appresso sono modificate come segue:
 [^47]: Introdotta dall’all. n. II 6 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
 [^48]: Abrogato dal n. II della LF del 21 dic. 2007 (Finanziamento ospedaliero), con effetto dal 1° gen. 2009 (RU 2008 2049; FF 2004 4903).
 [^49]: Nuovo testo giusta l’all. n. 4 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^50]: RS 235.1
+[^50]: Abrogata dall’all. 1 n. II 15 della LF del 25 set. 2020 sulla protezione dei dati, con effetto dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^51]: Introdotta dall’all. n. 1 della L del 1° ott. 2010 sulla restituzione degli averi di provenienza illecita (RU 2011 275; FF 2010 2871). Nuovo testo giusta l’art. 31 cpv. 2 n. 1 della L del 18 dic. 2015 sui valori patrimoniali di provenienza illecita, in vigore dal 1° lug. 2016 (RU 2016 1803; FF 2014 4555).
 [^52]: RS 196.1
 [^53]: Introdotta dall’all. n. 4 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
