@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/585"
 title: "Lescha da posta dals 17 da december 2010 (LPO)"
 short: "LPO"
 lang: "rm"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/585/20121001/rm/xml/fedlex-data-admin-ch-eli-cc-2012-585-20121001-rm-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/585/20230901/rm/xml/fedlex-data-admin-ch-eli-cc-2012-585-20230901-rm-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha da posta
 
 (LPO)
 
-dals 17 da december 2010 (versiun dal 1. d’october 2012)
+dals 17 da december 2010 (versiun dal 1. da settember 2023)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -264,7 +264,7 @@ Exceptadas dal servetsch reservà èn:
 
 ###### Art. 20 Organisaziun
 
-<sup>1</sup> Il Cussegl federal elegia la Cumissiun da la posta (PostCom) che sa cumpona da 5 fin 7 commembers e designescha il president sco er il vicepresident da quella. Ils commembers ston esser experts independents; els na dastgan ni appartegnair ad organs da persunas giuridicas ch’èn activas en il sectur dal martgà da posta, ni avair in contract da servetsch cun talas persunas giuridicas.
+<sup>1</sup> Il Cussegl federal elegia la PostCom, che sa cumpona da tschintg fin set commembers, e designescha il president ed il vicepresident. Ils commembers ston esser experts independents; els na dastgan ni appartegnair ad organs da persunas giuridicas ch’èn activas en il sectur dal martgà da posta, ni avair in contract da servetsch cun talas persunas giuridicas.
 
 <sup>2</sup> La PostCom è independenta e n’è betg suttamessa en sias decisiuns a directivas dal Cussegl federal u d’autoritads administrativas.
 
@@ -336,25 +336,25 @@ Sch’ella constatescha ina violaziun dal dretg, po ella:
 
 ###### Art. 26 Agid uffizial
 
-<sup>1</sup> La PostCom sco er ulteriuras autoritads ch’èn incumbensadas cun l’execuziun da questa lescha transmettan ad autras autoritads da la Confederaziun e dals chantuns las datas che quellas dovran per ademplir lur incumbensas legalas. Da quai fan er part las datas persunalas spezialmain sensiblas sco er ils profils da persunalitad ch’èn vegnids procurads en proceduras administrativas u en proceduras penalas administrativas.
+<sup>1</sup> La PostCom sco er ulteriuras autoritads ch’èn incumbensadas cun l’execuziun da questa lescha transmettan ad autras autoritads da la Confederaziun e dals chantuns las datas che quellas dovran per ademplir lur incumbensas legalas; latiers tutgan er las datas persunalas spezialmain sensiblas ch’èn vegnidas procuradas en proceduras administrativas u en proceduras penalas administrativas.[^8]
 
 <sup>2</sup>
 
-Cun resalva da cunvegnas internaziunalas divergentas dastga la PostCom mo transmetter ad autoritads estras da surveglianza en ils fatgs da posta datas, inclusiv datas persunalas spezialmain sensiblas e profils da persunalitad ch’èn vegnids procurads en proceduras administrativas u en proceduras penalas administrativas, sche questas autoritads:
+Cun resalva da cunvegnas internaziunalas divergentas dastga la PostCom mo transmetter ad autoritads estras da surveglianza en ils fatgs da posta datas, inclusiv datas persunalas spezialmain sensiblas ch’èn vegnidas procuradas en proceduras administrativas u en proceduras penalas administrativas, sche questas autoritads:[^9]
 
 - a. dovran questas datas exclusivamain per exequir la surveglianza da las purschidras da servetschs postals e per observar il martgà;
 - b. èn liadas al secret d’uffizi u al secret professiunal;
 - c. transfereschan las datas mo cun il consentiment precedent da la PostCom ad autoritads ed ad organs che han incumbensas da surveglianza d’interess public, nun ch’in contract internaziunal cuntegnia in’autorisaziun generala.
 
-<sup>3</sup> Ils uffizis da la Confederaziun e dals chantuns èn obligads da cooperar tar ils scleriments da la PostCom e da la metter a disposiziun ils documents necessaris. Da quai fan part er las datas persunalas spezialmain sensiblas ed ils profils da persunalitad ch’èn vegnids procurads en proceduras administrativas u en proceduras penalas administrativas.
+<sup>3</sup> Ils uffizis da la Confederaziun e dals chantuns èn obligads da cooperar tar ils scleriments da la PostCom e da la metter a disposiziun ils documents necessaris. Latiers tutgan er las datas persunalas spezialmain sensiblas ch’èn vegnidas procuradas en proceduras administrativas u en proceduras penalas administrativas.[^10]
 
 ###### Art. 27 Secret d’affar e secret professiunal
 
 La PostCom na dastga betg tradir secrets d’affar e secrets professiunals.
 
-###### Art. 28 Elavuraziun da datas persunalas
+###### Art. 28[^11] Elavuraziun da datas persunalas
 
-Per ademplir lur incumbensas legalas dastgan la PostCom sco er il post da mediaziun elavurar profils da persunalitad e datas persunalas, inclusiv datas spezialmain sensiblas, davart persecuziuns penalas e davart sancziuns.
+Per ademplir lur incumbensas legalas dastgan la PostCom sco er il post da mediaziun elavurar datas persunalas, inclusiv datas persunalas spezialmain sensiblas concernent persecuziuns e sancziuns penalas.
 
 ## 5. part Post da mediaziun
 
@@ -393,7 +393,7 @@ Cun ina multa fin a 100 000 francs vegn chastià, tgi che intenziunadamain:
 
 <sup>3</sup> Il Cussegl federal po prevair ina multa da fin a 10 000 francs per cuntravenziuns cunter las prescripziuns executivas.
 
-<sup>4</sup> Ils surpassaments vegnan persequitads e giuditgads da la PostCom tenor las disposiziuns da la Lescha federala dals 22 da mars 1974 davart il dretg penal administrativ[^8].
+<sup>4</sup> Ils surpassaments vegnan persequitads e giuditgads da la PostCom tenor las disposiziuns da la Lescha federala dals 22 da mars 1974 davart il dretg penal administrativ[^12].
 
 # 3. chapitel Provediment da basa cun servetschs da pajament
 
@@ -440,7 +440,7 @@ El po delegar la cumpetenza da concluder cunvegnas da cuntegn tecnic ed administ
 
 ###### Art. 37 Concessiuns dal dretg vegl
 
-<sup>1</sup> Las concessiuns ch’il Cussegl federal ha fatg, sa basond sin l’artitgel 5 da la Lescha da posta dals 30 d’avrigl 1997[^9], restan valaivlas fin a la scadenza da lur durada.
+<sup>1</sup> Las concessiuns ch’il Cussegl federal ha fatg, sa basond sin l’artitgel 5 da la Lescha da posta dals 30 d’avrigl 1997[^13], restan valaivlas fin a la scadenza da lur durada.
 
 <sup>2</sup> Las prescripziuns da questa lescha èn applitgablas per concessiuns dal dretg vegl, uschenavant ch’ellas na stattan betg en cuntradicziun cun quellas.
 
@@ -462,7 +462,7 @@ La disposiziun da coordinaziun sa chatta en l’agiunta cifra II cifra 5.
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. d’october 2012[^10]<br>L’artitgel 16 alinea 7 entra en vigur retroactivamain per il 1. da schaner 2012.
+Data da l’entrada en vigur: 1. d’october 2012[^14]<br>L’artitgel 16 alinea 7 entra en vigur retroactivamain per il 1. da schaner 2012.
 
 Agiunta
 
@@ -472,23 +472,27 @@ Agiunta
 
 I
 
-La Lescha da posta dals 30 d’avrigl 1997[^11] vegn abolida.
+La Lescha da posta dals 30 d’avrigl 1997[^15] vegn abolida.
 
 II
 
 Las leschas federalas qua sutvart vegnan midadas sco suonda:
 
-…[^12]
+…[^16]
 
-[^1]: CS 101
-[^2]: Fegl uffizial federal 2009 5181
-[^3]: CS 431.02
-[^4]: CS 510.10
-[^5]: CS 942.20
-[^6]: Al. en vigur dapi il 1. da schaner 2012
-[^7]: CS 172.021
-[^8]: CS 313.0
-[^9]: [CULF 1997 2452, 2003 4297]
-[^10]: COCF dals 29 d’avust 2012
-[^11]: [CULF 1997 2452, 2000 2355 agiunta cifra 23, 2003 4297, 2006 2197 agiunta cifra 85, 2007 5645]
-[^12]: Las midadas pon vegnir consultadas en la CULF 2012 4993
+[^1]: SR 101
+[^2]: BBl 2009 5181
+[^3]: SR 431.02
+[^4]: SR 510.10
+[^5]: SR 942.20
+[^6]: Al. en vigur dapi il 1. da schan. 2012.
+[^7]: SR 172.021
+[^8]: Versiun tenor la cifra II 67 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^9]: Versiun tenor la cifra II 67 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^10]: Versiun da la segunda frasa tenor la cifra II 67 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^11]: Versiun tenor la cifra II 67 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^12]: SR 313.0
+[^13]: [AS 1997 2452; 2003 4297]
+[^14]: COCF dals 29 d’avust 2012
+[^15]: [AS 1997 2452; 2000 2355 agiunta cifra 23; 2003 4297; 2006 2197 agiunta cifra 85; 2007 5645]
+[^16]: Las midadas pon vegnir consultadas en la AS 2012 4993.

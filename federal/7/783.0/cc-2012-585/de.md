@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/585"
 title: "Postgesetz vom 17. Dezember 2010 (PG)"
 short: "PG"
 lang: "de"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/585/20121001/de/xml/fedlex-data-admin-ch-eli-cc-2012-585-20121001-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/585/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2012-585-20230901-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Postgesetz
 
 (PG)
 
-vom 17. Dezember 2010 (Stand am 1. Januar 2012)
+vom 17. Dezember 2010 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf Artikel 92 der Bundesverfassung[^1],<br>nach Einsicht in die Botschaft des Bundesrates vom 20. Mai 2009[^2],
+gestützt auf Artikel 92 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 20. Mai 2009[^2],
 
 beschliesst:
 
@@ -334,25 +334,25 @@ Stellt sie eine Rechtsverletzung fest, so kann sie:
 
 ###### Art. 26 Amtshilfe
 
-<sup>1</sup> Die PostCom sowie weitere mit dem Vollzug dieses Gesetzes betraute Behörden übermitteln anderen Behörden des Bundes und der Kantone diejenigen Daten, die diese zur Erfüllung ihrer gesetzlichen Aufgaben benötigen. Dazu gehören auch die in Verwaltungs- oder Verwaltungsstrafverfahren beschafften besonders schützenswerten Personendaten sowie Persönlichkeitsprofile.
+<sup>1</sup> Die PostCom sowie weitere mit dem Vollzug dieses Gesetzes betraute Behörden übermitteln anderen Behörden des Bundes und der Kantone diejenigen Daten, die diese zur Erfüllung ihrer gesetzlichen Aufgaben benötigen; dazu gehören auch die in Verwaltungs- oder Verwaltungsstrafverfahren beschafften besonders schützenswerten Personendaten.[^8]
 
 <sup>2</sup>
 
-Unter Vorbehalt anders lautender internationaler Vereinbarungen darf die PostCom ausländischen Aufsichtsbehörden im Postbereich Daten, einschliesslich in Verwaltungs- oder Verwaltungsstrafverfahren beschaffter besonders schützenswerter Personendaten und Persönlichkeitsprofile, nur übermitteln, sofern diese Behörden:
+Unter Vorbehalt anders lautender internationaler Vereinbarungen darf die PostCom ausländischen Aufsichtsbehörden im Postbereich Daten, einschliesslich in Verwaltungs- oder Verwaltungsstrafverfahren beschaffter besonders schützenswerter Personendaten, nur übermitteln, sofern diese Behörden:[^9]
 
 - a. die Daten ausschliesslich zur Ausübung der Aufsicht über Anbieterinnen von Postdiensten und zur Marktbeobachtung verwenden;
 - b. an das Amts- oder Berufsgeheimnis gebunden sind;
 - c. die Daten nur mit vorgängiger Zustimmung der PostCom an Behörden und Organe weiterleiten, die mit im öffentlichen Interesse liegenden Aufsichtsaufgaben betraut sind, es sei denn es liege eine generelle Ermächtigung in einem Staatsvertrag vor.
 
-<sup>3</sup> Amtsstellen des Bundes und der Kantone sind verpflichtet, an Abklärungen der PostCom mitzuwirken und die notwendigen Unterlagen zur Verfügung zu stellen. Dazu gehören auch die in Verwaltungs- oder Verwaltungsstrafverfahren beschafften besonders schützenswerten Personendaten und Persönlichkeitsprofile.
+<sup>3</sup> Amtsstellen des Bundes und der Kantone sind verpflichtet, an Abklärungen der PostCom mitzuwirken und die notwendigen Unterlagen zur Verfügung zu stellen. Dazu gehören auch die in Verwaltungs- oder Verwaltungsstrafverfahren beschafften besonders schützenswerten Personendaten.[^10]
 
 ###### Art. 27 Geschäfts- und Berufsgeheimnis
 
 Die PostCom darf keine Geschäfts- und Berufsgeheimnisse preisgeben.
 
-###### Art. 28 Bearbeitung von Personendaten
+###### Art. 28[^11] Bearbeitung von Personendaten
 
-Die PostCom sowie die Schlichtungsstelle dürfen zur Erfüllung ihrer gesetzlichen Aufgaben Persönlichkeitsprofile und Personendaten, einschliesslich besonders schützenswerter Personendaten, über strafrechtliche Verfolgungen und Sanktionen bearbeiten.
+Die PostCom sowie die Schlichtungsstelle dürfen zur Erfüllung ihrer gesetzlichen Aufgaben Personendaten, einschliesslich besonders schützenswerter Personendaten betreffend strafrechtliche Verfolgungen und Sanktionen, bearbeiten.
 
 ## 5. Abschnitt: Schlichtungsstelle
 
@@ -391,7 +391,7 @@ Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
 
 <sup>3</sup> Der Bundesrat kann Widerhandlungen gegen die Ausführungsvorschriften mit Busse bis zu 10 000 Franken bedrohen.
 
-<sup>4</sup> Die Übertretungen werden von der PostCom nach den Bestimmungen des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^8] verfolgt und beurteilt.
+<sup>4</sup> Die Übertretungen werden von der PostCom nach den Bestimmungen des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^12] verfolgt und beurteilt.
 
 # 3. Kapitel: Grundversorgung mit Dienstleistungen des Zahlungsverkehrs
 
@@ -438,7 +438,7 @@ Für Vereinbarungen technischen und administrativen Inhalts kann er die Befugnis
 
 ###### Art. 37 Altrechtliche Konzessionen
 
-<sup>1</sup> Konzessionen, welche der Bundesrat gestützt auf Artikel 5 des Postgesetzes vom 30. April 1997[^9] erteilt hat, bleiben bis zum Ablauf ihrer Dauer gültig.
+<sup>1</sup> Konzessionen, welche der Bundesrat gestützt auf Artikel 5 des Postgesetzes vom 30. April 1997[^13] erteilt hat, bleiben bis zum Ablauf ihrer Dauer gültig.
 
 <sup>2</sup> Die Vorschriften dieses Gesetzes sind auf altrechtliche Konzessionen anwendbar, soweit sie ihnen nicht widersprechen.
 
@@ -460,7 +460,7 @@ Die Koordinationsbestimmung findet sich im Anhang Ziffer II Ziffer 5.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 2012[^10]<br>Artikel 16 Absatz 7 tritt rückwirkend per 1. Januar 2012 in Kraft.
+Datum des Inkrafttretens: 1. Oktober 2012[^14] <br>Artikel 16 Absatz 7 tritt rückwirkend per 1. Januar 2012 in Kraft.
 
 Anhang
 
@@ -470,13 +470,13 @@ Anhang
 
 I
 
-Das Postgesetz vom 30. April 1997[^11] wird aufgehoben.
+Das Postgesetz vom 30. April 1997[^15] wird aufgehoben.
 
 II
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^12]
+…[^16]
 
 [^1]: SR 101
 [^2]: BBl 2009 5181
@@ -485,8 +485,12 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^5]: SR 942.20
 [^6]: Abs. in Kraft seit 1. Jan. 2012.
 [^7]: SR 172.021
-[^8]: SR 313.0
-[^9]: [AS 1997 2452, 2003 4297]
-[^10]: BRB vom 29. Aug. 2012
-[^11]: [AS 1997 2452, 2000 2355 Anhang Ziff. 23, 2003 4297, 2006 2197 Anhang Ziff. 85, 2007 5645]
-[^12]: Die Änderungen können unter AS 2012 4993 konsultiert werden.
+[^8]: Fassung gemäss Anhang 1 Ziff. II 67 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^9]: Fassung gemäss Anhang 1 Ziff. II 67 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^10]: Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 67 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^11]: Fassung gemäss Anhang 1 Ziff. II 67 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^12]: SR 313.0
+[^13]: [AS 1997 2452; 2003 4297]
+[^14]: BRB vom 29. Aug. 2012
+[^15]: [AS 1997 2452; 2000 2355 Anhang Ziff. 23; 2003 4297; 2006 2197 Anhang Ziff. 85; 2007 5645]
+[^16]: Die Änderungen können unter AS 2012 4993 konsultiert werden.
