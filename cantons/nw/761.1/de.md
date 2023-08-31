@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "761.1"
 title: "Gesetz über die Sozialhilfe"
 lang: "de"
-version: "2019-03-01"
-source: "https://www.lexfind.ch/tolv/229491/de"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/231898/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12238"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz
 über die Sozialhilfe
 (Sozialhilfegesetz, SHG)
-vom 22. Oktober 2014 (Stand 1. März 2019)
+vom 22. Oktober 2014 (Stand 1. September 2023)
 
 Der Landrat von Nidwalden,
 gestützt auf Art. 25, 26 und 60 der Kantonsverfassung,
@@ -39,9 +39,8 @@ Die Sozialhilfe gliedert sich in:
 1.
 die generelle Sozialhilfe, welche die fördernde Sozialhilfe und die
 vorbeugende Sozialhilfe umfasst;
-2.
-die individuelle Sozialhilfe, welche die persönliche Sozialhilfe, die
-wirtschaftliche Sozialhilfe und die Sonderhilfen umfasst.
+2. * die individuelle Sozialhilfe, welche die persönliche Sozialhilfe, die
+wirtschaftliche Sozialhilfe und die Alimentenhilfe umfasst.
 1
 
 Art. 3
@@ -131,6 +130,24 @@ Der Kanton hat jene Aufgaben zu erfüllen, die ihm durch die Gesetzgebung ausdr�
 Der Kanton stellt die Koordination sämtlicher Bestrebungen der öffentlichen und privaten Sozialhilfe sicher.
 2
 
+Art. 8a *
+
+Innerkantonale Zuständigkeitskonflikte
+
+Die Direktion entscheidet bei Streitigkeiten zwischen Gemeinden über
+die Zuständigkeit. Die erstangerufene Gemeinde hat ein Gesuch einzureichen.
+1
+
+Gegen den Entscheid der Direktion können die beteiligten Gemeinden
+binnen 20 Tagen Beschwerde beim Verwaltungsgericht erheben.
+2
+
+Die erstangerufene Gemeinde ist für die Sozialhilfe vorleistungspflichtig.
+3
+
+Der Regierungsrat erlässt die erforderlichen Bestimmungen zu innerkantonalen Zuständigkeitskonflikten in einer Verordnung.
+4
+
 2 Generelle Sozialhilfe
 2.1 Fördernde Sozialhilfe
 Art. 9
@@ -158,10 +175,15 @@ nichtstaatlicher Hilfe sind zuständig:
 1.
 die Politischen Gemeinden, wenn die Hilfeleistungen weder
 kantonal noch überkantonal angeboten werden;
+1
+
+3
+
+761.1
 2.
+
 der Kanton, wenn die Hilfeleistungen kantonal oder überkantonal
 angeboten werden.
-1
 
 Art. 11
 
@@ -183,9 +205,6 @@ Rechtsanspruch, Leistungsvereinbarungen
 Auf die Gewährung von fördernder Sozialhilfe besteht kein Rechtsanspruch.
 1
 
-3
-
-761.1
 Bei einer Unterstützung von nichtstaatlichen Trägern der Sozialhilfe
 sind in der Regel Leistungsvereinbarungen abzuschliessen.
 2
@@ -216,6 +235,9 @@ persönliche Sozialhilfe.
 Auf persönliche Sozialhilfe gemäss Art. 15 Ziff. 5 besteht bei gewerblichen Schwierigkeiten kein Anspruch.
 2
 
+4
+
+761.1
 Art. 15
 
 Aufgaben
@@ -239,13 +261,10 @@ die Beratung bezüglich einer Schuldensanierung.
 Art. 16
 1
 
-4
-
 2. der Gemeinden
 
 Die Gemeinden sind für die Schulsozialarbeit zuständig.
 
-761.1
 Jede Gemeinde entscheidet selbständig über die Einführung der
 Schulsozialarbeit.
 2
@@ -281,6 +300,9 @@ sich die gesuchstellende Person weigert, die zur Bedarfsbemessung nötigen Angab
 das Nichteintreten durch die Sozialbehörde angedroht wurde.
 1
 
+5
+
+761.1
 Art. 19
 
 Bedarfsbemessung
@@ -303,9 +325,6 @@ Kostengutsprachen, Sachleistungen oder Darlehen geleistet.
 Sind Leistungen Dritter sicherzustellen, wird in der Regel Kostengutsprache im Umfang von Art. 19 gewährt; für darüber hinausgehende Beträge wird keine Kostengutsprache geleistet.
 2
 
-5
-
-761.1
 Art. 21
 
 Auflagen
@@ -343,6 +362,9 @@ wiederholten Verstössen, kann die Sozialhilfe auf das bundesverfassungsmässige
 Die hilfeempfangenden Personen sind auf die Möglichkeit der Leistungskürzung aufmerksam zu machen.
 3
 
+6
+
+761.1
 Bei der Anordnung von Leistungskürzungen ist auf Minderjährige
 Rücksicht zu nehmen.
 4
@@ -362,13 +384,6 @@ ihr schriftlich und unter Androhung der Leistungseinstellung eine
 Frist zur Annahme der Arbeit beziehungsweise zur Geltendmachung des Ersatzeinkommens angesetzt worden ist.
 1
 
-2)
-
-6
-
-SR 101
-
-761.1
 Bei der Einstellung von Nothilfe ist auf Minderjährige Rücksicht zu nehmen.
 2
 
@@ -400,16 +415,28 @@ direkte Auszahlung der Nachzahlung verlangen.
 
 3.2.2 Zuständigkeit
 Art. 26
-1
 
 Grundsatz
 
+1
+
 Die Zuständigkeit richtet sich grundsätzlich nach Art. 7.
 
-Die Aufenthaltsgemeinde ist zur Leistung von wirtschaftlicher Sozialhilfe verpflichtet, solange der Unterstützungswohnsitz der hilfebedürftigen
-Person nicht feststeht oder wenn eine Person unaufschiebbarer Hilfe
-bedarf.
+2)
+
+SR 101
+
+7
+
+761.1
+Die Aufenthaltsgemeinde ist zur Leistung von wirtschaftlicher Sozialhilfe verpflichtet (Vorleistungspflicht), solange der Unterstützungswohnsitz
+der hilfebedürftigen Person nicht feststeht oder wenn eine Person unaufschiebbarer Hilfe bedarf. *
 2
+
+Bestehen zwischen Gemeinden Streitigkeiten über die Zuständigkeit
+zur Vorleistungspflicht, ist die erstangerufene Gemeinde gemäss Art. 8a
+vorleistungspflichtig. *
+3
 
 Art. 27
 
@@ -426,9 +453,6 @@ ihn ohne den behördlichen Einfluss voraussichtlich nicht aufgegeben
 hätte, längstens aber während fünf Jahren.
 2
 
-7
-
-761.1
 Für ausländische Staatsangehörige gelten Abs. 1 und 2 unter dem
 Vorbehalt der Bestimmungen über den Widerruf von Anwesenheitsbewilligungen sowie über die Aus- oder Wegweisung und die Heimschaffung.
 3
@@ -454,6 +478,9 @@ anerkannten Flüchtlingen.
 Die Politische Gemeinde ist nach Ablauf der Frist gemäss Abs. 1 zuständig.
 2
 
+8
+
+761.1
 Art. 29
 
 Grundsätze
@@ -464,53 +491,21 @@ der Nothilfe Art. 22 und Art. 23 sowie bei der Bevorschussung von Leistungen Dri
 1
 
 3.2.4 Interkantonale Verhältnisse
-Art. 30
-1
+Art. 30 *
 
-Allgemein
+…
 
-Es gelten die Bestimmungen des Zuständigkeitsgesetzes 3).
-
-Werden Personen mit Nidwaldner Kantonsbürgerrecht und mit ausserkantonalem Unterstützungswohnsitz gestützt auf Art. 16 des Zuständigkeitsgesetzes4) unterstützt, ist die Heimatgemeinde kostenersatzpflichtig.
-2
-
-Der Regierungsrat erlässt die erforderlichen Bestimmungen in einer
-Verordnung.
-3
-
-3)
-4)
-
-8
-
-SR 851.1
-SR 851.1
-
-761.1
-3.3 Sonderhilfen
+3.3 Alimentenhilfe *
 Art. 31
 
-Alimenteninkasso
+Inkassohilfe *
 
-Der Kanton hat unterhaltsberechtigten Personen Inkassohilfe zu leisten, wenn die Unterhaltspflichtigen ihrer Pflicht nicht oder nicht rechtzeitig nachkommen:
-1.
-für unterhaltsberechtigte Kinder;
-2.
-für gerichtlich getrennte oder geschiedene Ehegatten;
-3.
-für unterhaltsberechtigte Ehegatten während der Dauer des
-Scheidungsprozesses;
-4.
-für Partnerinnen oder Partner einer eingetragenen Partnerschaft
-nach gerichtlicher Aufhebung des Zusammenlebens;
-5.
-für Partnerinnen oder Partner während des Verfahrens der gerichtlichen Auflösung und nach der gerichtlichen Auflösung der
-eingetragenen Partnerschaft.
-1
-
+Der Kanton hat unterhaltsberechtigten Personen Inkassohilfe gemäss
+der Verordnung über die Inkassohilfe bei familienrechtlichen Unterhaltsansprüchen (Inkassohilfeverordnung, InkHV)3) zu leisten. *
 2
-
-Die Inkassohilfe setzt einen anerkannten Rechtstitel voraus.
+Die Inkassohilfe wird auch für die vor Einreichung des Gesuchs verfallenen Unterhaltsbeiträge und Familienzulagen geleistet, sofern diese
+nicht verjährt sind. *
+1
 
 Der Regierungsrat erlässt die erforderlichen Bestimmungen in einer
 Verordnung.
@@ -525,9 +520,9 @@ Die Politische Gemeinde hat Unterhaltsbeiträge gegenüber unterhaltsberechtigte
 des Vaters oder der Mutter nicht oder nicht rechtzeitig eingehen.
 1
 
+Die Bevorschussung setzt einen anerkannten Unterhaltstitel voraus.
+Der Regierungsrat regelt die anerkannten Unterhaltstitel in einer Verordnung. *
 2
-
-Die Bevorschussung setzt einen anerkannten Rechtstitel voraus.
 
 Bevorschusst werden die laufenden Unterhaltsbeiträge, die nach der
 Unterzeichnung der Inkassovollmacht mit Abtretungserklärung fällig
@@ -537,31 +532,36 @@ werden.
 Es besteht kein Anspruch auf Alimentenbevorschussung, wenn:
 1.
 der Lebensunterhalt des unterhaltsberechtigten Kindes anderweitig gesichert ist;
+4
+
+3)
+
+SR 211.214.32
+
+9
+
+761.1
 2.
+3.
+
 das unterhaltsberechtigte Kind sich dauernd im Ausland aufhält;
 oder
-3.
 die Eltern tatsächlich zusammen wohnen.
-4
 
 Art. 33
 
 2. Umfang
 
-Die Bevorschussung richtet sich nach dem im anerkannten Rechtstitel
-genannten und nicht geleisteten Betrag.
+Die Bevorschussung richtet sich nach dem im anerkannten Unterhaltstitel genannten und nicht geleisteten Betrag. *
 1
 
-9
-
-761.1
 Die Bevorschussung erfolgt nur bis zu jenem Betrag, der zur Deckung
 des angemessenen Lebensunterhalts des unterhaltsberechtigten Kindes erforderlich ist.
 2
 
 Der Regierungsrat regelt die Bemessung der Bevorschussung unter
 Berücksichtigung des Bundesgesetzes über Ergänzungsleistungen zur
-Alters-, Hinterlassenen- und Invalidenversicherung (ELG)5) in einer Verordnung; er kann Abweichungen vom ELG vorsehen.
+Alters-, Hinterlassenen- und Invalidenversicherung (ELG)4) in einer Verordnung; er kann Abweichungen vom ELG vorsehen.
 3
 
 Art. 34
@@ -580,13 +580,23 @@ Art. 35
 Grundsatz
 
 Die Unterstützungspflicht der Verwandten gemäss den Bestimmungen
-des Schweizerischen Zivilgesetzbuches (ZGB)6) geht der wirtschaftlichen Sozialhilfe vor.
+des Schweizerischen Zivilgesetzbuches (ZGB)5) geht der wirtschaftlichen Sozialhilfe vor.
 1
 
 Die kommunale Sozialbehörde ist zuständig, den Anspruch auf Unterstützung bei den Verwandten geltend zu machen; in Streitfällen hat sie
-eine Klage beim zuständigen Gericht gemäss Art. 329 ZGB 7) einzureichen.
+eine Klage beim zuständigen Gericht gemäss Art. 329 ZGB 6) einzureichen.
 2
 
+SR 831.30
+SR 210
+6)
+SR 210
+4)
+5)
+
+10
+
+761.1
 3.5 Rückerstattung
 Art. 36
 
@@ -596,16 +606,6 @@ Wer nach der Vollendung des 18. Altersjahres wirtschaftliche Sozialhilfe bezogen
 aus anderen Gründen in günstigen wirtschaftlichen Verhältnissen befindet.
 1
 
-SR 831.30
-SR 210
-7)
-SR 210
-5)
-6)
-
-10
-
-761.1
 Befand sich die hilfeempfangende Person nach der Vollendung des
 18. Altersjahres noch in einer Ausbildung, besteht eine Rückerstattungspflicht erst ab dem Zeitpunkt, an dem diese Ausbildung abgeschlossen
 wurde.
@@ -637,7 +637,7 @@ den eingenommenen Beträgen weiterzuleiten.
 
 2
 
-Die Bestimmungen des Zuständigkeitsgesetzes8) bleiben vorbehalten.
+Die Bestimmungen des Zuständigkeitsgesetzes7) bleiben vorbehalten.
 
 Art. 39
 
@@ -648,6 +648,13 @@ Gemeinwesen davon Kenntnis erhalten hat, spätestens mit dem Ablauf
 von 20 Jahren nach der letztmaligen Ausrichtung von Sozialhilfe.
 1
 
+7)
+
+SR 851.1
+
+11
+
+761.1
 4 Organisation
 Art. 40
 
@@ -657,19 +664,10 @@ Gemeinden
 Der Gemeinderat ist die Sozialbehörde der Politischen Gemeinde; vorbehalten bleibt Art. 41 Abs. 3.
 1
 
-Er nimmt die Aufsicht über den Vollzug der Sozialhilfegesetzgebung 9)
+Er nimmt die Aufsicht über den Vollzug der Sozialhilfegesetzgebung 8)
 in der Gemeinde wahr.
 2
 
-8)
-9)
-
-SR 851.1
-NG 761.1
-
-11
-
-761.1
 Art. 41
 
 2. kommunale Sozialkommission
@@ -711,6 +709,13 @@ der kantonalen Sozialkommission in einer Verordnung.
 Er kann Richtlinien der kantonalen Sozialkommission in einer Verordnung als verbindlich erklären. Die Gemeinden sind vorgängig anzuhören.
 4
 
+8)
+
+NG 761.1
+
+12
+
+761.1
 Art. 43
 
 Kanton
@@ -729,16 +734,11 @@ Die hilfesuchenden Personen haben über ihre wirtschaftlichen und
 persönlichen Verhältnisse den für die Sozialhilfe zuständigen Instanzen:
 1.
 vollständig und wahrheitsgetreu Auskunft zu geben;
-1
-
-12
-
-761.1
 2.
-3.
-
 die notwendigen Unterlagen beizubringen; und
+3.
 Änderungen der wirtschaftlichen Verhältnisse sofort zu melden.
+1
 
 Art. 45
 
@@ -766,9 +766,16 @@ Art. 47
 Geheimhaltungspflicht
 
 Die im Rahmen dieses Gesetzes tätigen Personen unterstehen dem
-Amtsgeheimnis im Sinne von Art. 320 des Schweizerischen Strafgesetzbuches (StGB)10).
+Amtsgeheimnis im Sinne von Art. 320 des Schweizerischen Strafgesetzbuches (StGB)9).
 1
 
+9)
+
+SR 311.0
+
+13
+
+761.1
 Art. 48
 
 Polizeiliche Zuführung
@@ -789,13 +796,6 @@ Gesetz in seiner Zuständigkeit liegen; vorbehalten bleibt Art. 50 Abs. 3
 und 4.
 1
 
-10)
-
-SR 311.0
-
-13
-
-761.1
 Er hat insbesondere für folgende Aufgaben die Kosten zu tragen:
 1.
 die fördernde Sozialhilfe, wenn die Hilfeleistungen kantonal oder
@@ -804,11 +804,10 @@ die fördernde Sozialhilfe, wenn die Hilfeleistungen kantonal oder
 die vorbeugende Sozialhilfe (Art. 13);
 3.
 die persönliche Sozialhilfe (Art. 15) unter Vorbehalt von Art. 16;
-4.
-das Alimenteninkasso (Art. 31).
+4. * die Inkassohilfe (Art. 31).
 2
 
-Muss eine Gemeinde gemäss Art. 21 ZUG11) sofortige Hilfe für Ausländerinnen und Ausländer leisten, die sich in der Schweiz aufhalten, hier
+Muss eine Gemeinde gemäss Art. 21 ZUG10) sofortige Hilfe für Ausländerinnen und Ausländer leisten, die sich in der Schweiz aufhalten, hier
 aber keinen Wohnsitz haben, entschädigt der Kanton der jeweiligen
 Gemeinde denjenigen uneinbringlichen Betrag, der je Ereignis 50'000
 Franken übersteigt. *
@@ -837,28 +836,28 @@ Abs. 3;
 die Bevorschussung von Kinderalimenten (Art. 32).
 2
 
-Sie haben dem Kanton die Kosten für die wirtschaftliche Sozialhilfe gemäss Art. 28 Abs. 1 Ziff. 4 zu ersetzen. Für die Berechnung der
-Gemeindebeiträge sind die Einwohnerzahlen gemäss der kantonalen
-Einwohnerstatistik des vorangehenden Jahres massgebend.
-3
-
-Bei der Hilfe beim Alimenteninkasso gemäss Art. 31 tragen die
-Gemeinden die nicht einbringbaren Betreibungs- und Gerichtskosten.
-4
-
-7 Rechtsschutz- und Strafbestimmungen
-Art. 51–52 *
-
-11)
+10)
 
 SR 851.1
 
 14
 
-…
-
 761.1
+Sie haben dem Kanton die Kosten für die wirtschaftliche Sozialhilfe gemäss Art. 28 Abs. 1 Ziff. 4 zu ersetzen. Für die Berechnung der
+Gemeindebeiträge sind die Einwohnerzahlen gemäss der kantonalen
+Einwohnerstatistik des vorangehenden Jahres massgebend.
+3
+
+Bei der Inkassohilfe gemäss Art. 31 tragen die Gemeinden die nicht
+einbringlichen Kosten Dritter im Zusammenhang mit bevorschussten
+Kinderalimenten. *
+4
+
+7 Rechtsschutz- und Strafbestimmungen
+Art. 51–52 *
 Art. 53
+
+…
 
 Aufschiebende Wirkung
 
@@ -869,7 +868,7 @@ Art. 54
 
 Strafantrag
 
-Das Antragsrecht im Sinne von Art. 217 StGB 12) steht der Direktion,
+Das Antragsrecht im Sinne von Art. 217 StGB 11) steht der Direktion,
 dem kantonalen Sozialamt und den kommunalen Sozialbehörden zu.
 1
 
@@ -897,6 +896,13 @@ Einfluss auf die wirtschaftliche Sozialhilfe haben könnten; oder
 mehrfach oder grob gegen Anordnungen, Weisungen oder Auflagen der Sozialbehörden verstösst.
 3
 
+11)
+
+SR 311.0
+
+15
+
+761.1
 Die Strafverfolgung verjährt mit Ablauf von fünf Jahren nach Kenntnis
 der Tat, spätestens aber nach 15 Jahren seit der letzten strafbaren
 Handlung.
@@ -917,23 +923,16 @@ Vollzug
 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen in einer Verordnung.
 1
 
-12)
-
-SR 311.0
-
-15
-
-761.1
 Art. 58
 
 Aufhebung bisherigen Rechts
 
 Die folgenden Erlasse werden aufgehoben:
 1.
-Gesetz vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz)13);
+Gesetz vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz)12);
 2.
 Vollziehungsverordnung vom 2. Juli 1997 zum Gesetz über die
-Sozialhilfe (Sozialhilfeverordnung 1)14).
+Sozialhilfe (Sozialhilfeverordnung 1)13).
 1
 
 Art. 59
@@ -942,7 +941,7 @@ Art. 59
 1. EG zum Ausländerrecht
 
 Das Einführungsgesetz vom 25. Juni 2008 zum Bundesgesetz über
-die Ausländerinnen und Ausländer sowie zum Asylgesetz (EG zum Ausländerrecht)15) wird wie folgt geändert: …
+die Ausländerinnen und Ausländer sowie zum Asylgesetz (EG zum Ausländerrecht)14) wird wie folgt geändert: …
 1
 
 Art. 60
@@ -950,16 +949,28 @@ Art. 60
 2. Krankenversicherungsgesetz
 
 Das Einführungsgesetz vom 25. Oktober 2006 zum Bundesgesetz
-über die Krankenversicherung (Krankenversicherungsgesetz, kKVG) 16)
+über die Krankenversicherung (Krankenversicherungsgesetz, kKVG) 15)
 wird wie folgt geändert: …
 1
 
+A 1997, 165, 626
+A 1997, 1045, 1538
+14)
+NG 122.2
+15)
+NG 742.1
+12)
+13)
+
+16
+
+761.1
 Art. 61
 
 3. Kantonales Spielbankengesetz
 
 Das Einführungsgesetz vom 6. Juni 2011 zum Bundesgesetz über das
-Glücksspiel und über die Spielbanken (Kantonales Spielbankengesetz)17) wird wie folgt geändert: …
+Glücksspiel und über die Spielbanken (Kantonales Spielbankengesetz)16) wird wie folgt geändert: …
 1
 
 Art. 62
@@ -971,29 +982,21 @@ Dieses Gesetz untersteht dem fakultativen Referendum.
 
 Es tritt unter dem Vorbehalt des Inkrafttretens des Gesetzes vom
 22. Oktober 2014 über die Angebote für Menschen mit besonderen
-Betreuungsbedürfnissen (Betreuungsgesetz, BetrG) 18) in Kraft.
+Betreuungsbedürfnissen (Betreuungsgesetz, BetrG) 17) in Kraft.
 2
 
 3
 
-Der Regierungsrat legt den Zeitpunkt des Inkrafttretens19) fest.
+Der Regierungsrat legt den Zeitpunkt des Inkrafttretens18) fest.
 
-A 1997, 165, 626
-A 1997, 1045, 1538
-15)
-NG 122.2
-16)
-NG 742.1
-17)
 NG 933.2
-18)
 NG 761.2
-19)
+18)
 Datum des Inkrafttretens: 1. Januar 2015
-13)
-14)
+16)
+17)
 
-16
+17
 
 761.1
 Änderungstabelle - Nach Beschluss
@@ -1047,7 +1050,187 @@ geändert
 
 A 2018, 2013; A 2019, 339
 
-17
+29.06.2023
+
+01.09.2023
+
+Art. 2 Abs. 1, 2.
+
+geändert
+
+2023-023
+
+29.06.2023
+
+01.09.2023
+
+Art. 8a
+
+eingefügt
+
+2023-023
+
+29.06.2023
+
+01.09.2023
+
+Art. 26 Abs. 2
+
+geändert
+
+2023-023
+
+29.06.2023
+
+01.09.2023
+
+Art. 26 Abs. 3
+
+eingefügt
+
+2023-023
+
+29.06.2023
+
+01.09.2023
+
+Art. 30
+
+aufgehoben
+
+2023-023
+
+29.06.2023
+
+01.09.2023
+
+Titel 3.3
+
+geändert
+
+2023-023
+
+29.06.2023
+
+01.09.2023
+
+Art. 31
+
+Titel geändert
+
+2023-023
+
+29.06.2023
+
+01.09.2023
+
+Art. 31 Abs. 1
+
+geändert
+
+2023-023
+
+29.06.2023
+
+01.09.2023
+
+Art. 31 Abs. 1, 1.
+
+aufgehoben
+
+2023-023
+
+29.06.2023
+
+01.09.2023
+
+Art. 31 Abs. 1, 2.
+
+aufgehoben
+
+2023-023
+
+29.06.2023
+
+01.09.2023
+
+Art. 31 Abs. 1, 3.
+
+aufgehoben
+
+2023-023
+
+29.06.2023
+
+01.09.2023
+
+Art. 31 Abs. 1, 4.
+
+aufgehoben
+
+2023-023
+
+29.06.2023
+
+01.09.2023
+
+Art. 31 Abs. 1, 5.
+
+aufgehoben
+
+2023-023
+
+29.06.2023
+
+01.09.2023
+
+Art. 31 Abs. 2
+
+geändert
+
+2023-023
+
+29.06.2023
+
+01.09.2023
+
+Art. 32 Abs. 2
+
+geändert
+
+2023-023
+
+29.06.2023
+
+01.09.2023
+
+Art. 33 Abs. 1
+
+geändert
+
+2023-023
+
+29.06.2023
+
+01.09.2023
+
+Art. 49 Abs. 2, 4.
+
+geändert
+
+2023-023
+
+29.06.2023
+
+01.09.2023
+
+Art. 50 Abs. 4
+
+geändert
+
+2023-023
+
+18
 
 761.1
 Änderungstabelle - Nach Artikel
@@ -1071,6 +1254,176 @@ Erstfassung
 
 A 2014, 1873, A 2015, 52
 
+Art. 2 Abs. 1, 2.
+
+29.06.2023
+
+01.09.2023
+
+geändert
+
+2023-023
+
+Art. 8a
+
+29.06.2023
+
+01.09.2023
+
+eingefügt
+
+2023-023
+
+Art. 26 Abs. 2
+
+29.06.2023
+
+01.09.2023
+
+geändert
+
+2023-023
+
+Art. 26 Abs. 3
+
+29.06.2023
+
+01.09.2023
+
+eingefügt
+
+2023-023
+
+Art. 30
+
+29.06.2023
+
+01.09.2023
+
+aufgehoben
+
+2023-023
+
+Titel 3.3
+
+29.06.2023
+
+01.09.2023
+
+geändert
+
+2023-023
+
+Art. 31
+
+29.06.2023
+
+01.09.2023
+
+Titel geändert
+
+2023-023
+
+Art. 31 Abs. 1
+
+29.06.2023
+
+01.09.2023
+
+geändert
+
+2023-023
+
+Art. 31 Abs. 1, 1.
+
+29.06.2023
+
+01.09.2023
+
+aufgehoben
+
+2023-023
+
+Art. 31 Abs. 1, 2.
+
+29.06.2023
+
+01.09.2023
+
+aufgehoben
+
+2023-023
+
+Art. 31 Abs. 1, 3.
+
+29.06.2023
+
+01.09.2023
+
+aufgehoben
+
+2023-023
+
+Art. 31 Abs. 1, 4.
+
+29.06.2023
+
+01.09.2023
+
+aufgehoben
+
+2023-023
+
+Art. 31 Abs. 1, 5.
+
+29.06.2023
+
+01.09.2023
+
+aufgehoben
+
+2023-023
+
+Art. 31 Abs. 2
+
+29.06.2023
+
+01.09.2023
+
+geändert
+
+2023-023
+
+Art. 32 Abs. 2
+
+29.06.2023
+
+01.09.2023
+
+geändert
+
+2023-023
+
+Art. 33 Abs. 1
+
+29.06.2023
+
+01.09.2023
+
+geändert
+
+2023-023
+
+Art. 49 Abs. 2, 4.
+
+29.06.2023
+
+01.09.2023
+
+geändert
+
+2023-023
+
 Art. 49 Abs. 3
 
 21.11.2018
@@ -1080,6 +1433,16 @@ Art. 49 Abs. 3
 geändert
 
 A 2018, 2013; A 2019, 339
+
+Art. 50 Abs. 4
+
+29.06.2023
+
+01.09.2023
+
+geändert
+
+2023-023
 
 Art. 51
 
@@ -1101,4 +1464,4 @@ aufgehoben
 
 A 2015, 881, 1338
 
-18
+19
