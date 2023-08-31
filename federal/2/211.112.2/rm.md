@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/362"
 title: "Ordinaziun dals 28 d'avrigl 2004 davart il stadi civil (OSC)"
 short: "OSC"
 lang: "rm"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20220701/rm/xml/fedlex-data-admin-ch-eli-cc-2004-362-20220701-rm-xml-5.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20230901/rm/xml/fedlex-data-admin-ch-eli-cc-2004-362-20230901-rm-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinaziun davart il stadi civil
 
 (OSC)
 
-dals 28 d’avrigl 2004 (versiun dal 1. da fanadur 2022)
+dals 28 d’avrigl 2004 (versiun dal 1. da settember 2023)
 
 Il Cussegl federal svizzer,
 
@@ -173,7 +173,6 @@ Las suandantas datas vegnan administradas en il register dal stadi civil:
   - 4. glistas (vischnancas, circuls dal stadi civil, stadis, adressas);
 - b.[^28] numer da la AVS;
 - b<sup>bis</sup>.[^29] …
-
 - c.
   num:
   - 1. num da famiglia,
@@ -1406,27 +1405,31 @@ Las datas vegnan registradas tenor il set da caracters (norma ISO 8859-15[^254])
 
 <sup>1</sup> Las autoritads da surveglianza ed il UFSC surveglian che la protecziun e la segirezza da las datas vegnia observada en il rom da lur activitad da surveglianza e d’inspecziun (art. 84 ed 85). Els procuran che las mancanzas en connex cun la protecziun e cun la segirezza da las datas vegnian eliminadas uschè svelt sco pussaivel.
 
-<sup>2</sup> Il UFSC consultescha l’Incumbensà federal per la protecziun da datas e per la transparenza sco er il Center naziunal per la cybersegirezza.[^257]
+<sup>2</sup> Avant ch’il UFSC prenda ina decisiun che pertutga dumondas da la protecziun e da la segirezza da datas, envida el l’Incumbensà federal per la protecziun da datas e per la transparenza (IFPDT) da prender posiziun.[^257]
 
-# 10. chapitel Surveglianza e cumpetenzas da las autoritads federalas[^258]
+<sup>3</sup> Il UFSC consultescha il Center naziunal per la cybersegirezza.[^258]
+
+<sup>4</sup> En il rom da sia surveglianza sa coordinescha il IFPDT cun il UFSC ed – en cas da basegn – cun las autoritads chantunalas per la protecziun da datas.[^259]
+
+# 10. chapitel Surveglianza e cumpetenzas da las autoritads federalas[^260]
 
 ###### Art. 84 Autoritads
 
-<sup>1</sup> Il UFSC ha la surveglianza suprema dal stadi civil svizzer.[^259]
+<sup>1</sup> Il UFSC ha la surveglianza suprema dal stadi civil svizzer.[^261]
 
 <sup>2</sup> Las autoritads da surveglianza procuran per l’execuziun fidada e professiunala dal stadi civil en lur chantun. Plirs chantuns pon prevair ina repartiziun da las incumbensas u unir lur autoritads da surveglianza. En enclegientscha cun il UFSC fan els las cunvegnas necessarias.
 
 <sup>3</sup>
 
-Il UFSC ha en spezial las suandantas incumbensas:[^260]
+Il UFSC ha en spezial las suandantas incumbensas:[^262]
 
-- a.[^261] decretar directivas, en spezial davart la documentaziun dal stadi civil, davart la preparaziun e la celebraziun da la maridaglia, davart la recepziun e la documentaziun da decleraziuns sco er davart la segirada dals registers e dals mussaments;
+- a.[^263] decretar directivas, en spezial davart la documentaziun dal stadi civil, davart la preparaziun e la celebraziun da la maridaglia, davart la recepziun e la documentaziun da decleraziuns sco er davart la segirada dals registers e dals mussaments;
 - b. inspecziunar ils uffizis dal stadi civil, las autoritads da surveglianza ed ils archivs chantunals dal stadi civil;
-- c.[^262] …
+- c.[^264] …
 
 <sup>4</sup> Per barattar e per procurar per documents dal stadi civil po el tractar directamain cun las represchentanzas da la Svizra a l’exteriur sco er cun autoritads ed uffizis esters.
 
-<sup>5</sup> Il UFG[^263] po concluder independentamain contracts internaziunals d’impurtanza limitada en il sectur dal barat e da la procuraziun da datas davart il stadi civil.[^264]
+<sup>5</sup> Il UFG[^265] po concluder independentamain contracts internaziunals d’impurtanza limitada en il sectur dal barat e da la procuraziun da datas davart il stadi civil.[^266]
 
 <sup>6</sup>
 
@@ -1436,7 +1439,7 @@ Il SIS è responsabel per il aspects tecnics da la gestiun, dal svilup e da la s
 - b. realisar inspecziuns tecnicas;
 - c. tgirar ils registers da las vischnancas e dals lieus d’origin;
 - d. barattar e procurar per documents dal stadi civil;
-- e. armonisar ils registers cun il numer da la AVS.[^265]
+- e. armonisar ils registers cun il numer da la AVS.[^267]
 
 ###### Art. 85 Inspecziun e rapport
 
@@ -1444,22 +1447,22 @@ Il SIS è responsabel per il aspects tecnics da la gestiun, dal svilup e da la s
 
 <sup>2</sup>
 
-Las autoritads da surveglianza rapportan al UFSC annualmain davart:[^266]
+Las autoritads da surveglianza rapportan al UFSC annualmain davart:[^268]
 
 - a. l’adempliment da lur incumbensas (art. 45 al. 2 CCS);
 - b. il decret e la midada da prescripziuns e da directivas chantunalas;
 - c. la gestiun dals uffizis dal stadi civil, en spezial davart ils resultats da las inspecziuns e davart las mesiras prendidas;
 - d. la giurisdicziun da princip en il stadi civil;
-- e. l’adempliment d’incumbensas, davart las qualas ins è spezialmain obligà da rapportar, sco l’observaziun da la protecziun da las datas, la garanzia da la segirezza da las datas sco er mesiras per l’integraziun da persunas cun impediments (art. 18 da la Lescha federala dals 13 da dec. 2002[^267] davart l’egualitad da persunas cun impediments);
+- e. l’adempliment d’incumbensas, davart las qualas ins è spezialmain obligà da rapportar, sco l’observaziun da la protecziun da las datas, la garanzia da la segirezza da las datas sco er mesiras per l’integraziun da persunas cun impediments (art. 18 da la Lescha federala dals 13 da dec. 2002[^269] davart l’egualitad da persunas cun impediments);
 - f. las enconuschientschas per optimar l’adempliment da las incumbensas.
 
-<sup>3</sup> …[^268]
+<sup>3</sup> …[^270]
 
 ###### Art. 86 Intervenziun d’uffizi
 
 <sup>1</sup> Las autoritads da surveglianza intervegnan d’uffizi cunter l’administraziun irregulara dals uffizis subordinads ad ellas e prendan las mesiras necessarias, eventualmain a custs da las vischnancas, dals districts u dal chantun.
 
-<sup>2</sup> Las medemas cumpetenzas ha il UFSC, sche l’autoritad chantunala da surveglianza na prenda naginas mesiras u prenda mesiras insuffizientas malgrà ch’ella è vegnida intimada da far quai.[^269]
+<sup>2</sup> Las medemas cumpetenzas ha il UFSC, sche l’autoritad chantunala da surveglianza na prenda naginas mesiras u prenda mesiras insuffizientas malgrà ch’ella è vegnida intimada da far quai.[^271]
 
 <sup>3</sup> La procedura ed ils meds legals sa drizzan tenor ils artitgels 89 e 90.
 
@@ -1469,7 +1472,7 @@ Las autoritads da surveglianza rapportan al UFSC annualmain davart:[^266]
 
 <sup>2</sup> La procedura ed ils meds legals sa drizzan tenor ils artitgels 89 e 90.
 
-###### Art. 88[^270]
+###### Art. 88[^272]
 
 # 11. chapitel Proceduras e meds legals
 
@@ -1477,39 +1480,39 @@ Las autoritads da surveglianza rapportan al UFSC annualmain davart:[^266]
 
 <sup>1</sup> Sche la Confederaziun na prevesa betg ina regulaziun definitiva, sa drizza la procedura davant ils uffizis dal stadi civil e davant las autoritads chantunalas da surveglianza tenor il dretg chantunal.
 
-<sup>2</sup> La procedura davant las autoritads federalas sa drizza tenor las disposiziuns generalas davart l’organisaziun giudiziala.[^271]
+<sup>2</sup> La procedura davant las autoritads federalas sa drizza tenor las disposiziuns generalas davart l’organisaziun giudiziala.[^273]
 
 <sup>3</sup>
 
-Ils collavuraturs dals uffizis dal stadi civil e lur persunas d’agid, cunzunt las persunas ch’intermedieschan linguisticamain en connex cun acts uffizials u che translateschan documents (art. 3 al. 2–6), ubain medis che emettan attests davart la mort u davart la naschientscha d’in uffant mort (art. 35 al. 5), prendan recusaziun, sche:[^272]
+Ils collavuraturs dals uffizis dal stadi civil e lur persunas d’agid, cunzunt las persunas ch’intermedieschan linguisticamain en connex cun acts uffizials u che translateschan documents (art. 3 al. 2–6), ubain medis che emettan attests davart la mort u davart la naschientscha d’in uffant mort (art. 35 al. 5), prendan recusaziun, sche:[^274]
 
 - a. els èn pertutgads persunalmain;
-- b.[^273] lur conjugal, lur partenari registrà ubain ina persuna, cun la quala els mainan facticamain ina communitad da vita, è pertutgada;
+- b.[^275] lur conjugal, lur partenari registrà ubain ina persuna, cun la quala els mainan facticamain ina communitad da vita, è pertutgada;
 - c. parents e quinads en lingia directa u en lingia laterala fin il terz grad èn pertutgads;
 - d. ina persuna che ha represchentà u assistì en il rom d’in mandat legal u privat, è pertutgada;
-- e. els na pon betg garantir independenza ed imparzialitad per auters motivs, particularmain en il cas d’ina stretga amicizia u d’ina inimicizia persunala.[^274]
+- e. els na pon betg garantir independenza ed imparzialitad per auters motivs, particularmain en il cas d’ina stretga amicizia u d’ina inimicizia persunala.[^276]
 
 <sup>4</sup>
 
 Proceduras tranter persunas privatas ed autoritads dal stadi civil pon vegnir exequidas sin via electronica sut las suandantas premissas:
 
 - a. l’identitad da l’autur sto esser clera;
-- b. las suttascripziuns ston ademplir las pretensiuns d’ina signatura electronica qualifitgada tenor la Lescha federala dals 18 da mars 2016[^275] davart la signatura electronica;
-- c. l’integritad e la confidenzialitad da la transmissiun ston esser garantidas.[^276]
+- b. las suttascripziuns ston ademplir las pretensiuns d’ina signatura electronica qualifitgada tenor la Lescha federala dals 18 da mars 2016[^277] davart la signatura electronica;
+- c. l’integritad e la confidenzialitad da la transmissiun ston esser garantidas.[^278]
 
-<sup>5</sup> Cun il consentiment da la partida pon disposiziuns vegnir communitgadas sin via electronica.[^277]
+<sup>5</sup> Cun il consentiment da la partida pon disposiziuns vegnir communitgadas sin via electronica.[^279]
 
 ###### Art. 90 Meds legals
 
 <sup>1</sup> Cunter disposiziuns dal funcziunari dal stadi civil poi vegnir fatg recurs tar l’autoritad da surveglianza.
 
-<sup>2</sup> Cunter disposiziuns e decisiuns da recurs da l’autoritad da surveglianza poi vegnir fatg recurs tar las autoritads chantunalas cumpetentas.[^278]
+<sup>2</sup> Cunter disposiziuns e decisiuns da recurs da l’autoritad da surveglianza poi vegnir fatg recurs tar las autoritads chantunalas cumpetentas.[^280]
 
 <sup>3</sup> Il recurs cunter disposiziuns e decisiuns da recurs d’autoritads federalas u da las ultimas instanzas chantunalas sa drizzan tenor las disposiziuns generalas da l’Organisaziun giudiziala.
 
-<sup>4</sup> Il UFG po far recurs cunter decisiuns en chaussas dal stadi civil tar las instanzas chantunalas da meds legals, cunter decisiuns chantunalas en ultima instanza tar il Tribunal federal.[^279]
+<sup>4</sup> Il UFG po far recurs cunter decisiuns en chaussas dal stadi civil tar las instanzas chantunalas da meds legals, cunter decisiuns chantunalas en ultima instanza tar il Tribunal federal.[^281]
 
-<sup>5</sup> Las decisiuns chantunalas da recurs ston vegnir communitgadas al UFSC per mauns dal UFG. Sin dumonda da questas autoritads ston las disposiziuns d’emprima instanza medemamain vegnir communitgadas.[^280]
+<sup>5</sup> Las decisiuns chantunalas da recurs ston vegnir communitgadas al UFSC per mauns dal UFG. Sin dumonda da questas autoritads ston las disposiziuns d’emprima instanza medemamain vegnir communitgadas.[^282]
 
 # 12. chapitel Disposiziun penala
 
@@ -1523,11 +1526,11 @@ Proceduras tranter persunas privatas ed autoritads dal stadi civil pon vegnir ex
 
 # 13. chapitel Disposiziuns finalas
 
-###### Art. 92[^281] Utilisaziun dals meds d’informatica vertents
+###### Art. 92[^283] Utilisaziun dals meds d’informatica vertents
 
 Suenter l’introducziun dal sistem da documentaziun Infostar na dastgan betg pli vegnir duvrads auters meds d’informatica per la documentaziun. Il UFSC regla lur utilisaziun transitorica.
 
-###### Art. 92a[^282] Access als registers dal stadi civil manads sin palpiri
+###### Art. 92a[^284] Access als registers dal stadi civil manads sin palpiri
 
 <sup>1</sup>
 
@@ -1538,17 +1541,17 @@ Ils originals dals registers dal stadi civil manads per mintga circul dal stadi 
 - c. register dals mortoris a partir dal 1. da schaner 1960;
 - d. register da famiglia e register da las renconuschientschas a partir da lur introducziun.
 
-<sup>1bis</sup> Ils originals dals registers ch’èn vegnids manads da las represchentanzas svizras a l’exteriur incumbensadas dal DFGP cun funcziuns d’uffizi dal stadi civil, ston esser accessibels al UFSC durant las periodas numnadas en l’alinea 1.[^283]
+<sup>1bis</sup> Ils originals dals registers ch’èn vegnids manads da las represchentanzas svizras a l’exteriur incumbensadas dal DFGP cun funcziuns d’uffizi dal stadi civil, ston esser accessibels al UFSC durant las periodas numnadas en l’alinea 1.[^285]
 
 <sup>2</sup> Ils originals pon vegnir remplazzads tras purtaders electronics da datas u tras purtaders electronics da datas u tras copias copias legiblas sin microfilm.
 
 <sup>3</sup> Sch’in access sin purtaders electronics da datas è pussaivel per communitgar las datas, ston vegnir actualisadas las infurmaziuns tenor l’artitgel 93 alinea 1 e las midadas tenor l’artitgel 98 mo en la versiun electronica dal register.
 
-###### Art. 92b[^284] Communicaziun da datas extratgas dals registers dal stadi civil e dals mussaments manads sin palpiri
+###### Art. 92b[^286] Communicaziun da datas extratgas dals registers dal stadi civil e dals mussaments manads sin palpiri
 
-<sup>1</sup> Las datas extratgas dals registers dal stadi civil e dals mussaments manads sin palpiri vegnan communitgadas en la furma tenor ils artitgels 47–47*b*.[^285]
+<sup>1</sup> Las datas extratgas dals registers dal stadi civil e dals mussaments manads sin palpiri vegnan communitgadas en la furma tenor ils artitgels 47–47*b*.[^287]
 
-<sup>1bis</sup> Las datas extratgas dals registers tenor l’artitgel 92*a* alinea 1<sup>bis</sup> vegnan communitgadas dal UFSC en la furma tenor ils artitgels 47–47*b*.[^286]
+<sup>1bis</sup> Las datas extratgas dals registers tenor l’artitgel 92*a* alinea 1<sup>bis</sup> vegnan communitgadas dal UFSC en la furma tenor ils artitgels 47–47*b*.[^288]
 
 <sup>2</sup> Avant che suttascriver ils documents dal stadi civil che vegnan emess sa basond sin datas arcunadas electronicamain, sto il funcziunari dal stadi civil examinar lur confurmitad cun las indicaziuns en ils registers manads sin palpiri. Resalvadas restan las infurmaziuns e las midadas tenor l’artitgel 92*a* alinea 3.
 
@@ -1556,11 +1559,11 @@ Ils originals dals registers dal stadi civil manads per mintga circul dal stadi 
 
 <sup>4</sup> Las persunas interessadas pon prender invista da lur atgnas datas en ils registers e mussaments manads sin palpiri, sch’ina autra furma da communicaziun n’è apparentamain betg raschunaivla.
 
-###### Art. 92c[^287] Preservaziun dals registers dal stadi civil manads sin palpiri
+###### Art. 92c[^289] Preservaziun dals registers dal stadi civil manads sin palpiri
 
-<sup>1</sup> Ils chantuns procuran che copias legiblas sin microfilm sajan disponiblas fin il pli tard ils 31 da december 2020 per garantir la preservaziun definitiva da las datas documentadas en ils registers da famiglia dapi il 1. da schaner 1929.[^288]
+<sup>1</sup> Ils chantuns procuran che copias legiblas sin microfilm sajan disponiblas fin il pli tard ils 31 da december 2020 per garantir la preservaziun definitiva da las datas documentadas en ils registers da famiglia dapi il 1. da schaner 1929.[^290]
 
-<sup>1bis</sup> Els pon remplazzar ils microfilms tras tecnicas da l’archivaziun digitala. En quest cas garanteschan els che las datas digitalisadas sajan legiblas a lunga vista fin il mument da lur transferiment als archivs chantunals.[^289]
+<sup>1bis</sup> Els pon remplazzar ils microfilms tras tecnicas da l’archivaziun digitala. En quest cas garanteschan els che las datas digitalisadas sajan legiblas a lunga vista fin il mument da lur transferiment als archivs chantunals.[^291]
 
 <sup>2</sup> Els garantescha ch’ils registers dal stadi civil che n’èn betg pli en possess dals uffizis dal stadi civil vegnian tegnids en salv permanentamain en in lieu adattà e vegnian protegids cunter mintga access nunautorisà, cunter midada u destrucziun nunautorisadas sco er cunter mintga enguladitsch.
 
@@ -1568,36 +1571,36 @@ Ils originals dals registers dal stadi civil manads per mintga circul dal stadi 
 
 ###### Art. 93 Re-registraziun da datas davart il stadi civil
 
-<sup>1</sup> Las datas davart il stadi civil or dal register da famiglia vegnan transferidas en la banca da datas centrala Infostar.[^290]
+<sup>1</sup> Las datas davart il stadi civil or dal register da famiglia vegnan transferidas en la banca da datas centrala Infostar.[^292]
 
 <sup>2</sup> Il UFSC decretescha las directivas necessarias.
 
-###### Art. 94[^291]
+###### Art. 94[^293]
 
-###### Art. 95 Certificat professiunal federal[^292]
+###### Art. 95 Certificat professiunal federal[^294]
 
-<sup>1</sup> Ils funcziunaris dal stadi civil ch’èn vegnids nominads u elegids avant l’entrada en vigur da questa ordinaziun, ston acquistar il certificat professiunal mo (art. 4 al. 3 lit. c), sch’els èn entrads en uffizi suenter ils 30 da zercladur 2001.[^293]
+<sup>1</sup> Ils funcziunaris dal stadi civil ch’èn vegnids nominads u elegids avant l’entrada en vigur da questa ordinaziun, ston acquistar il certificat professiunal mo (art. 4 al. 3 lit. c), sch’els èn entrads en uffizi suenter ils 30 da zercladur 2001.[^295]
 
 <sup>2</sup> Els ston acquistar il certificat entaifer 3 onns a partir da l’entrada en vigur da questa ordinaziun.
 
 <sup>3</sup> En cas excepziunals motivads po l’autoritad da surveglianza prolungar il termin tenor l’alinea 2, sche l’execuziun professiunala e fidada è garantida.
 
-###### Art. 96 Celebraziun da maridaglias tras commembers d’ina executiva communala[^294]
+###### Art. 96 Celebraziun da maridaglias tras commembers d’ina executiva communala[^296]
 
 <sup>1</sup>
 
-Il dretg chantunal po prevair che tscherts commembers d’ina executiva communala vegnian nominads sco funcziunaris dal stadi civil extraordinaris cun la cumpetenza exclusiva da celebrar maridaglias e da retschaiver las decleraziuns concernent la conversiun dal partenadi registrà en ina lètg, sche:[^295]
+Il dretg chantunal po prevair che tscherts commembers d’ina executiva communala vegnian nominads sco funcziunaris dal stadi civil extraordinaris cun la cumpetenza exclusiva da celebrar maridaglias e da retschaiver las decleraziuns concernent la conversiun dal partenadi registrà en ina lètg, sche:[^297]
 
 - a. la maridaglia tras questas persunas correspunda a la tradiziun ed è francada fermamain en la populaziun; e
 - b. la scolaziun e la furmaziun supplementara necessarias èn garantidas.
 
-<sup>1bis</sup> …[^296]
+<sup>1bis</sup> …[^298]
 
-<sup>2</sup> L’autoritad da surveglianza communitgescha al UFSC – en il rom da sia obligaziun da rapportar (art. 85 al. 2) – las persunas nominadas.[^297]
+<sup>2</sup> L’autoritad da surveglianza communitgescha al UFSC – en il rom da sia obligaziun da rapportar (art. 85 al. 2) – las persunas nominadas.[^299]
 
-###### Art. 97[^298]
+###### Art. 97[^300]
 
-###### Art. 98[^299] Remartgas marginalas ed extincziuns
+###### Art. 98[^301] Remartgas marginalas ed extincziuns
 
 <sup>1</sup>
 
@@ -1639,7 +1642,7 @@ A chaschun da la documentaziun dals suandants eveniments da stadi civil en il re
 
 <sup>6</sup> L’uffizi dal stadi civil ch’è cumpetent per la documentaziun annunzia ils eveniments ed ils fatgs da stadi civil tenor ils alineas 1–4 a l’uffizi dal stadi civil ch’è cumpetent per l’actualisaziun dals registers dal stadi civil manads sin palpiri.
 
-<sup>7</sup> Ils registers dal stadi civil che valan sco archivalias (art. 6*a* al. 3), na vegnan betg actualisads.[^300]
+<sup>7</sup> Ils registers dal stadi civil che valan sco archivalias (art. 6*a* al. 3), na vegnan betg actualisads.[^302]
 
 ###### Art. 99 Aboliziun e midada dal dretg vertent
 
@@ -1647,32 +1650,32 @@ A chaschun da la documentaziun dals suandants eveniments da stadi civil en il re
 
 Ils suandants decrets vegnan abolids:
 
-- 1. Ordinaziun dals 22 da december 1980[^301] davart l’attest d’origin;
-- 2. Ordinaziun dal 1. da zercladur 1953[^302] davart il stadi civil cun excepziun dals artitgels 130–132. Ils artitgels 130–132 da l’Ordinaziun dal 1. da zercladur 1953 davart il stadi civil vegnan abolids dal DFGP cun l’entrada en vigur dals artitgels 22 e 43 alineas 1–3 da l’Ordinaziun dals 28 d’avrigl 2004 davart il stadi (art. 100 al. 3).
+- 1. Ordinaziun dals 22 da december 1980[^303] davart l’attest d’origin;
+- 2. Ordinaziun dal 1. da zercladur 1953[^304] davart il stadi civil cun excepziun dals artitgels 130–132. Ils artitgels 130–132 da l’Ordinaziun dal 1. da zercladur 1953 davart il stadi civil vegnan abolids dal DFGP cun l’entrada en vigur dals artitgels 22 e 43 alineas 1–3 da l’Ordinaziun dals 28 d’avrigl 2004 davart il stadi (art. 100 al. 3).
 
-<sup>2</sup> …[^303]
+<sup>2</sup> …[^305]
 
-###### Art. 99a[^304] Disposiziun transitorica da la midada dals 21 da november 2007
+###### Art. 99a[^306] Disposiziun transitorica da la midada dals 21 da november 2007
 
 <sup>1</sup> Il mument da l’emprima attribuziun globala e communicaziun dal numer da la AVS tenor l’artitgel 8*a* vegnan las persunas inscrittas en il register dal stadi civil annunziadas al UCC.
 
 <sup>2</sup> Suenter questa annunzia vegn mintga persuna re-registrada tenor l’artitgel 93 alinea 1 u 2 annunziada al UCC.
 
-<sup>3</sup> La procedura per l’attribuziun, per la verificaziun e per la communicaziun dal numer da la AVS sa drizza tenor ils artitgels 133<sup>bis</sup> e 134<sup>quater</sup> da l’Ordinaziun dals 31 d’october 1947[^305] davart l’assicuranza per vegls e survivents.
+<sup>3</sup> La procedura per l’attribuziun, per la verificaziun e per la communicaziun dal numer da la AVS sa drizza tenor ils artitgels 133<sup>bis</sup> e 134<sup>quater</sup> da l’Ordinaziun dals 31 d’october 1947[^307] davart l’assicuranza per vegls e survivents.
 
-###### Art. 99b[^306] Disposiziun transitorica da la midada dals 7 da november 2012
+###### Art. 99b[^308] Disposiziun transitorica da la midada dals 7 da november 2012
 
 Sche las premissas per la furniziun da datas tenor l’artitgel 49 alinea 3 mancan tar l’administraziun communala dal domicil u dal lieu da dimora da la persuna pertutgada, vegnan communitgadas las indicaziuns fin ils 31 da december 2014 anc sin palpiri.
 
-###### Art. 99c[^307]
+###### Art. 99c[^309]
 
-###### Art. 99d[^308] Disposiziun transitorica da la midada dals 31 d’october 2018
+###### Art. 99d[^310] Disposiziun transitorica da la midada dals 31 d’october 2018
 
 Entaifer 5 onns suenter l’entrada en vigur da questa midada po la dunna che ha gì ina spersa u l’um che declera en scrit dad esser il schendrader, annunziar a l’uffizi dal stadi civil ina spersa ch’è capitada avant l’entrada en vigur da questa midada e sa laschar emetter ina conferma.
 
-###### Art. 99e[^309] Disposiziun transitorica da la midada dals 27 d’october 2021
+###### Art. 99e[^311] Disposiziun transitorica da la midada dals 27 d’october 2021
 
-Las inscripziuns en il Register svizzer dals funcziunaris da documentaziun tenor l’artitgel 6 alinea 2 ODPE[^310] ston vegnir fatgas entaifer 3 onns suenter l’entrada en vigur da la midada dals 27 d’october 2021.
+Las inscripziuns en il Register svizzer dals funcziunaris da documentaziun tenor l’artitgel 6 alinea 2 ODPE[^312] ston vegnir fatgas entaifer 3 onns suenter l’entrada en vigur da la midada dals 27 d’october 2021.
 
 ###### Art. 100 Entrada en vigur
 
@@ -1680,7 +1683,7 @@ Las inscripziuns en il Register svizzer dals funcziunaris da documentaziun tenor
 
 <sup>2</sup> L’artitgel 9 alinea 2 entra en vigur il 1. da schaner 2005.
 
-<sup>3</sup> Il DFGP fixescha la data da l’entrada en vigur dals artitgels 22 e 43 alineas 1–3.[^311]
+<sup>3</sup> Il DFGP fixescha la data da l’entrada en vigur dals artitgels 22 e 43 alineas 1–3.[^313]
 
 Agiunta
 
@@ -1707,7 +1710,7 @@ Dretgs d’access
 | 1.1 Numers dal sistem | A | A | A | A |
 | 1.2 Tip da l’inscripziun | U | E | A | A |
 | 1.3 Status da l’inscripziun | U | E | A | A |
-| 1.4 Glistas (vischnancas, circuls dal stadi civil, stadis, adressas) | A[^312] | A[^313] | A[^314] | E |
+| 1.4 Glistas (vischnancas, circuls dal stadi civil, stadis, adressas) | A[^314] | A[^315] | A[^316] | E |
 | 2 Numer d’identificaziun da persunas | A | A | A | A |
 | 3. Nums |  |  |  |  |
 | 3.1 Num da famiglia | U | E | A | A |
@@ -2014,61 +2017,63 @@ Dretgs d’access
 [^254]: La norma pon ins retrair tar l’Associaziun svizra per normas, Sulzerallee 70, 8404 Winterthur; www.snv.ch. Ella po er vegnir consultada en l’internet sin la pagina da l’Organisaziun internaziunala da normalisaziun (www.iso.org).
 [^255]: SR 172.042.110
 [^256]: Versiun tenor la cifra II 2 da l’agiunta da l’O dals 8 da dec. 2017 davart l’emissiun da documents publics electronics e da legalisaziuns electronicas, en vigur dapi il 1. da favr. 2018 (AS 2018 89).
-[^257]: Versiun tenor la cifra 9 da l’agiunta da l’O dals 24 da favr. 2021, en vigur dapi il 1. d’avr. 2021 (AS 2021 132).
-[^258]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2016, en vigur dapi il 1. da fan. 2017 (AS 2016 3925).
-[^259]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2016, en vigur dapi il 1. da fan. 2017 (AS 2016 3925).
-[^260]: Versiun tenor la cifra I da l’O dals 31 d’oct. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4309).
-[^261]: Versiun tenor la cifra I da l’O dals 30 da mars 2022, en vigur dapi il 1. da fan. 2022 (AS 2022 243).
-[^262]: Abolì tras la cifra I da l’O dals 31 d’oct. 2018, cun effect dapi il 1. da schan. 2019 (AS 2018 4309).
-[^263]: Expressiun tenor la cifra I da l’O dals 31 d’oct. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4309). Questa midada è vegnida resguardada en l’entir decret.
-[^264]: Integrà tras la cifra I da l’O dals 26 d’oct. 2016, en vigur dapi il 1. da fan. 2017 (AS 2016 3925).
-[^265]: Integrà tras la cifra I da l’O dals 31 d’oct. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4309).
-[^266]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2016, en vigur dapi il 1. da fan. 2017 (AS 2016 3925).
-[^267]: SR 151.3
-[^268]: Abolì tras la cifra I da l’O dals 26 d’oct. 2016, cun effect dapi il 1. da fan. 2017 (AS 2016 3925).
-[^269]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2016, en vigur dapi il 1. da fan. 2017 (AS 2016 3925).
-[^270]: Abolì tras la cifra II 1 da l’O dals 12 da sett. 2007 davart l’aboliziun e l’adattaziun d’ordinaziuns en il rom da la reordinaziun da las cumissiuns extraparlamentaras, cun effect dapi il 1. da schan. 2008 (AS 2007 4525).
-[^271]: Versiun tenor la cifra II 17 da l’O dals 8 da nov. 2006 davart l’adattaziun d’ordinaziuns dal Cussegl federal a la revisiun totala da l’organisaziun giudiziala, en vigur dapi il 1. da schan. 2007 (AS 2006 4705).
-[^272]: Versiun tenor la cifra I da l’O dals 28 da zer. 2006, en vigur dapi il 1. da schan. 2007 (AS 2006 2923).
-[^273]: Versiun tenor la cifra I da l’O dals 28 da zer. 2006, en vigur dapi il 1. da schan. 2007 (AS 2006 2923).
-[^274]: Versiun tenor la cifra I da l’O dals 9 da dec. 2005, en vigur dapi il 1. da schan. 2006 (AS 2005 5679).
-[^275]: SR 943.03
-[^276]: Integrà tras la cifra I da l’O dals 27 d’oct. 2021, en vigur dapi il 1. da schan. 2022 (AS 2021 666).
-[^277]: Integrà tras la cifra I da l’O dals 27 d’oct. 2021, en vigur dapi il 1. da schan. 2022 (AS 2021 666).
-[^278]: Versiun tenor la cifra II 17 da l’O dals 8 da nov. 2006 davart l’adattaziun d’ordinaziuns dal Cussegl federal a la revisiun totala da l’organisaziun giudiziala, en vigur dapi il 1. da schan. 2007 (AS 2006 4705).
-[^279]: Versiun tenor la cifra II 17 da l’O dals 8 da nov. 2006 davart l’adattaziun d’ordinaziuns dal Cussegl federal a la revisiun totala da l’organisaziun giudiziala, en vigur dapi il 1. da schan. 2007 (AS 2006 4705).
+[^257]: Versiun tenor la cifra II 27 da l’agiunta 2 da l’O dals 31 d’avust 2022 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 568).
+[^258]: Integrà tras la cifra II 27 da l’agiunta 2 da l’O dals 31 d’avust 2022 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 568).
+[^259]: Integrà tras la cifra II 27 da l’agiunta 2 da l’O dals 31 d’avust 2022 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 568).
+[^260]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2016, en vigur dapi il 1. da fan. 2017 (AS 2016 3925).
+[^261]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2016, en vigur dapi il 1. da fan. 2017 (AS 2016 3925).
+[^262]: Versiun tenor la cifra I da l’O dals 31 d’oct. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4309).
+[^263]: Versiun tenor la cifra I da l’O dals 30 da mars 2022, en vigur dapi il 1. da fan. 2022 (AS 2022 243).
+[^264]: Abolì tras la cifra I da l’O dals 31 d’oct. 2018, cun effect dapi il 1. da schan. 2019 (AS 2018 4309).
+[^265]: Expressiun tenor la cifra I da l’O dals 31 d’oct. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4309). Questa midada è vegnida resguardada en l’entir decret.
+[^266]: Integrà tras la cifra I da l’O dals 26 d’oct. 2016, en vigur dapi il 1. da fan. 2017 (AS 2016 3925).
+[^267]: Integrà tras la cifra I da l’O dals 31 d’oct. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4309).
+[^268]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2016, en vigur dapi il 1. da fan. 2017 (AS 2016 3925).
+[^269]: SR 151.3
+[^270]: Abolì tras la cifra I da l’O dals 26 d’oct. 2016, cun effect dapi il 1. da fan. 2017 (AS 2016 3925).
+[^271]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2016, en vigur dapi il 1. da fan. 2017 (AS 2016 3925).
+[^272]: Abolì tras la cifra II 1 da l’O dals 12 da sett. 2007 davart l’aboliziun e l’adattaziun d’ordinaziuns en il rom da la reordinaziun da las cumissiuns extraparlamentaras, cun effect dapi il 1. da schan. 2008 (AS 2007 4525).
+[^273]: Versiun tenor la cifra II 17 da l’O dals 8 da nov. 2006 davart l’adattaziun d’ordinaziuns dal Cussegl federal a la revisiun totala da l’organisaziun giudiziala, en vigur dapi il 1. da schan. 2007 (AS 2006 4705).
+[^274]: Versiun tenor la cifra I da l’O dals 28 da zer. 2006, en vigur dapi il 1. da schan. 2007 (AS 2006 2923).
+[^275]: Versiun tenor la cifra I da l’O dals 28 da zer. 2006, en vigur dapi il 1. da schan. 2007 (AS 2006 2923).
+[^276]: Versiun tenor la cifra I da l’O dals 9 da dec. 2005, en vigur dapi il 1. da schan. 2006 (AS 2005 5679).
+[^277]: SR 943.03
+[^278]: Integrà tras la cifra I da l’O dals 27 d’oct. 2021, en vigur dapi il 1. da schan. 2022 (AS 2021 666).
+[^279]: Integrà tras la cifra I da l’O dals 27 d’oct. 2021, en vigur dapi il 1. da schan. 2022 (AS 2021 666).
 [^280]: Versiun tenor la cifra II 17 da l’O dals 8 da nov. 2006 davart l’adattaziun d’ordinaziuns dal Cussegl federal a la revisiun totala da l’organisaziun giudiziala, en vigur dapi il 1. da schan. 2007 (AS 2006 4705).
-[^281]: Versiun tenor la cifra I da l’O dals 4 da zer. 2010, en vigur dapi il 1. da schan. 2011 (AS 2010 3061).
-[^282]: Integrà tras la cifra I da l’O dals 4 da zer. 2010, en vigur dapi il 1. da schan. 2011 (AS 2010 3061).
-[^283]: Integrà tras la cifra I da l’O dals 26 d’oct. 2016, en vigur dapi il 1. da fan. 2017 (AS 2016 3925).
+[^281]: Versiun tenor la cifra II 17 da l’O dals 8 da nov. 2006 davart l’adattaziun d’ordinaziuns dal Cussegl federal a la revisiun totala da l’organisaziun giudiziala, en vigur dapi il 1. da schan. 2007 (AS 2006 4705).
+[^282]: Versiun tenor la cifra II 17 da l’O dals 8 da nov. 2006 davart l’adattaziun d’ordinaziuns dal Cussegl federal a la revisiun totala da l’organisaziun giudiziala, en vigur dapi il 1. da schan. 2007 (AS 2006 4705).
+[^283]: Versiun tenor la cifra I da l’O dals 4 da zer. 2010, en vigur dapi il 1. da schan. 2011 (AS 2010 3061).
 [^284]: Integrà tras la cifra I da l’O dals 4 da zer. 2010, en vigur dapi il 1. da schan. 2011 (AS 2010 3061).
-[^285]: Versiun tenor la cifra II 2 da l’agiunta da l’O dals 8 da dec. 2017 davart l’emissiun da documents publics electronics e da legalisaziuns electronicas, en vigur dapi il 1. da favr. 2018 (AS 2018 89).
-[^286]: Integrà tras la cifra I da l’O dals 26 d’oct. 2016 (AS 2016 3925). Versiun tenor la cifra II 2 da l’agiunta da l’O dals 8 da dec. 2017 davart l’emissiun da documents publics electronics e da legalisaziuns electronicas, en vigur dapi il 1. da favr. 2018 (AS 2018 89).
-[^287]: Integrà tras la cifra I da l’O dals 4 da zer. 2010, en vigur dapi il 1. da schan. 2011 (AS 2010 3061).
-[^288]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2016, en vigur dapi il 1. da fan. 2017 (AS 2016 3925).
-[^289]: Integrà tras la cifra I da l’O dals 26 d’oct. 2016, en vigur dapi il 1. da fan. 2017 (AS 2016 3925).
+[^285]: Integrà tras la cifra I da l’O dals 26 d’oct. 2016, en vigur dapi il 1. da fan. 2017 (AS 2016 3925).
+[^286]: Integrà tras la cifra I da l’O dals 4 da zer. 2010, en vigur dapi il 1. da schan. 2011 (AS 2010 3061).
+[^287]: Versiun tenor la cifra II 2 da l’agiunta da l’O dals 8 da dec. 2017 davart l’emissiun da documents publics electronics e da legalisaziuns electronicas, en vigur dapi il 1. da favr. 2018 (AS 2018 89).
+[^288]: Integrà tras la cifra I da l’O dals 26 d’oct. 2016 (AS 2016 3925). Versiun tenor la cifra II 2 da l’agiunta da l’O dals 8 da dec. 2017 davart l’emissiun da documents publics electronics e da legalisaziuns electronicas, en vigur dapi il 1. da favr. 2018 (AS 2018 89).
+[^289]: Integrà tras la cifra I da l’O dals 4 da zer. 2010, en vigur dapi il 1. da schan. 2011 (AS 2010 3061).
 [^290]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2016, en vigur dapi il 1. da fan. 2017 (AS 2016 3925).
-[^291]: Abolì tras la cifra I da l’O dals 4 da zer. 2010, cun effect dapi il 1. da schan. 2011 (AS 2010 3061).
-[^292]: Versiun tenor la cifra I da l’O dals 4 da zer. 2010, en vigur dapi il 1. da schan. 2011 (AS 2010 3061).
-[^293]: Versiun tenor la cifra I da l’O dals 4 da zer. 2010, en vigur dapi il 1. da schan. 2011 (AS 2010 3061).
-[^294]: Versiun tenor la cifra I da l’O dals 30 da mars 2022, en vigur dapi il 1. da fan. 2022 (AS 2022 243).
-[^295]: Versiun tenor la cifra I da l’O dals 30 da mars 2022, en vigur dapi il 1. da fan. 2022 (AS 2022 243).
-[^296]: Integrà tras la cifra I da l’O dals 31 d’oct. 2018 (AS 2018 4309). Abolì tras la cifra I da l’O dals 30 da mars 2022, cun effect dapi il 1. da fan. 2022 (AS 2022 243).
-[^297]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2016, en vigur dapi il 1. da fan. 2017 (AS 2016 3925).
-[^298]: Abolì tras la cifra I da l’O dals 4 da zer. 2010, cun effect dapi il 1. da schan. 2011 (AS 2010 3061).
-[^299]: Versiun tenor la cifra I da l’O dals 4 da zer. 2010, en vigur dapi il 1. da schan. 2011 (AS 2010 3061).
-[^300]: Integrà tras la cifra I da l’O dals 26 d’oct. 2016, en vigur dapi il 1. da fan. 2017 (AS 2016 3925).
-[^301]: [AS 1981 34; 2000 2028]
-[^302]: [AS 1953 797; 1977 265; 1987 285; 1988 2030; 1991 1594; 1994 1384; 1997 2006; 1999 3028, 3480 art. 17 cifra 3; 2001 3068; 2004 2915 art. 99 al. 1 cifra 2. AS 2005 1823]
-[^303]: Las midadas pon vegnir consultadas sut AS 2004 2915.
-[^304]: Integrà tras la cifra 2 da l’agiunta da l’O dals 21 da nov. 2007 davart l’armonisaziun dals registers (AS 2007 6719). Versiun tenor la cifra I da l’O dals 4 da zer. 2010, en vigur dapi il 1. da schan. 2011 (AS 2010 3061).
-[^305]: SR 831.101
-[^306]: Integrà tras la cifra I da l’O dals 7 da nov. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6463).
-[^307]: Integrà tras la cifra II 2 da l’agiunta da l’O dals 8 da dec. 2017 davart l’emissiun da documents publics electronics e da legalisaziuns electronicas (AS 2018 89). Abolì tras la cifra I da l’O dals 27 d’oct. 2021, cun effect dapi il 1. da schan. 2022 (AS 2021 666).
-[^308]: Integrà tras la cifra I da l’O dals 31 d’oct. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4309 5447).
-[^309]: Integrà tras la cifra I da l’O dals 27 d’oct. 2021, en vigur dapi il 1. da schan. 2022 (AS 2021 666).
-[^310]: SR 211.435.1
-[^311]: Ils art. 22 e 43 al. 1–3 èn entrads en vigur il 1. da fan. 2005 (O dal DFGP dals 11 d’avr. 2005, AS 2005 1823).
-[^312]: E per adressas sin il stgalim SC.
-[^313]: E per adressas sin il stgalim SC.
-[^314]: E per adressas sin il stgalim ASR..
+[^291]: Integrà tras la cifra I da l’O dals 26 d’oct. 2016, en vigur dapi il 1. da fan. 2017 (AS 2016 3925).
+[^292]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2016, en vigur dapi il 1. da fan. 2017 (AS 2016 3925).
+[^293]: Abolì tras la cifra I da l’O dals 4 da zer. 2010, cun effect dapi il 1. da schan. 2011 (AS 2010 3061).
+[^294]: Versiun tenor la cifra I da l’O dals 4 da zer. 2010, en vigur dapi il 1. da schan. 2011 (AS 2010 3061).
+[^295]: Versiun tenor la cifra I da l’O dals 4 da zer. 2010, en vigur dapi il 1. da schan. 2011 (AS 2010 3061).
+[^296]: Versiun tenor la cifra I da l’O dals 30 da mars 2022, en vigur dapi il 1. da fan. 2022 (AS 2022 243).
+[^297]: Versiun tenor la cifra I da l’O dals 30 da mars 2022, en vigur dapi il 1. da fan. 2022 (AS 2022 243).
+[^298]: Integrà tras la cifra I da l’O dals 31 d’oct. 2018 (AS 2018 4309). Abolì tras la cifra I da l’O dals 30 da mars 2022, cun effect dapi il 1. da fan. 2022 (AS 2022 243).
+[^299]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2016, en vigur dapi il 1. da fan. 2017 (AS 2016 3925).
+[^300]: Abolì tras la cifra I da l’O dals 4 da zer. 2010, cun effect dapi il 1. da schan. 2011 (AS 2010 3061).
+[^301]: Versiun tenor la cifra I da l’O dals 4 da zer. 2010, en vigur dapi il 1. da schan. 2011 (AS 2010 3061).
+[^302]: Integrà tras la cifra I da l’O dals 26 d’oct. 2016, en vigur dapi il 1. da fan. 2017 (AS 2016 3925).
+[^303]: [AS 1981 34; 2000 2028]
+[^304]: [AS 1953 797; 1977 265; 1987 285; 1988 2030; 1991 1594; 1994 1384; 1997 2006; 1999 3028, 3480 art. 17 cifra 3; 2001 3068; 2004 2915 art. 99 al. 1 cifra 2. AS 2005 1823]
+[^305]: Las midadas pon vegnir consultadas sut AS 2004 2915.
+[^306]: Integrà tras la cifra 2 da l’agiunta da l’O dals 21 da nov. 2007 davart l’armonisaziun dals registers (AS 2007 6719). Versiun tenor la cifra I da l’O dals 4 da zer. 2010, en vigur dapi il 1. da schan. 2011 (AS 2010 3061).
+[^307]: SR 831.101
+[^308]: Integrà tras la cifra I da l’O dals 7 da nov. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6463).
+[^309]: Integrà tras la cifra II 2 da l’agiunta da l’O dals 8 da dec. 2017 davart l’emissiun da documents publics electronics e da legalisaziuns electronicas (AS 2018 89). Abolì tras la cifra I da l’O dals 27 d’oct. 2021, cun effect dapi il 1. da schan. 2022 (AS 2021 666).
+[^310]: Integrà tras la cifra I da l’O dals 31 d’oct. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4309 5447).
+[^311]: Integrà tras la cifra I da l’O dals 27 d’oct. 2021, en vigur dapi il 1. da schan. 2022 (AS 2021 666).
+[^312]: SR 211.435.1
+[^313]: Ils art. 22 e 43 al. 1–3 èn entrads en vigur il 1. da fan. 2005 (O dal DFGP dals 11 d’avr. 2005, AS 2005 1823).
+[^314]: E per adressas sin il stgalim SC.
+[^315]: E per adressas sin il stgalim SC.
+[^316]: E per adressas sin il stgalim ASR..

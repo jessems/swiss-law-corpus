@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/362"
 title: "Ordonnance du 28 avril 2004 sur l'état civil (OEC)"
 short: "OEC"
 lang: "fr"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2004-362-20220701-fr-xml-5.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2004-362-20230901-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’état civil
 
 (OEC)
 
-du 28 avril 2004 (Etat le 1<sup>er</sup> juillet 2022)
+du 28 avril 2004 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -922,11 +922,11 @@ En l’absence de formule ou lorsque son utilisation n’est pas adéquate, les 
 
 ###### Art. 47b[^171] Actes authentiques électroniques et légalisations électroniques
 
-<sup>1</sup> La personne nommée ou élue officier de l’état civil est autorisée à délivrer des documents d'état civil sous forme électronique, y compris des actes authentiques et des documents légalisés.
+<sup>1</sup> La personne nommée ou élue officier de l’état civil est autorisée à délivrer des documents d’état civil sous forme électronique, y compris des actes authentiques et des documents légalisés.
 
 <sup>2</sup> Les autorités cantonales de surveillance et l’OFEC peuvent autoriser leurs collaborateurs à procéder électroniquement à la légalisation selon l’art. 18*a,* al. 2.
 
-<sup>3</sup> L’OFEC peut autoriser ses collaborateurs à délivrer électroniquement des documents d'état civil au sens de l’art. 92*b*, al. 1<sup>bis</sup>*,*y compris des actes authentiques et des documents légalisés.
+<sup>3</sup> L’OFEC peut autoriser ses collaborateurs à délivrer électroniquement des documents d’état civil au sens de l’art. 92*b*, al. 1<sup>bis</sup>*,*y compris des actes authentiques et des documents légalisés.
 
 <sup>4</sup> L’OAAE[^172] est applicable.
 
@@ -1403,27 +1403,31 @@ Les données sont saisies selon le jeu de caractères ISO 8859-15[^253].
 
 <sup>1</sup> Les autorités de surveillance et l’OFEC veillent au respect de la protection et de la sécurité des données, dans le cadre de leurs activités de surveillance et d’inspection (art. 84 et 85). Elles pourvoient à ce que les carences en matière de protection et de sécurité des données soient éliminées dans les meilleurs délais.
 
-<sup>2</sup> L’OFEC peut se faire conseiller par le Préposé fédéral à la protection des données et à la transparence et par le Centre national pour la cybersécurité.[^256]
+<sup>2</sup> L’OFEC invite le Préposé fédéral à la protection des données et à la transparence (PFPDT) à prendre position avant de prendre toute mesure concernant des questions de protection et de sécurité des données.[^256]
 
-# Chapitre 10 Surveillance et compétences des autorités fédérales[^257]
+<sup>3</sup> Il consulte le Centre national pour la cybersécurité.[^257]
+
+<sup>4</sup> Dans le cadre de sa surveillance, le PFPDT assure la coordination avec l’OFEC et, en cas de besoin, avec les autorités cantonales de protection des données.[^258]
+
+# Chapitre 10 Surveillance et compétences des autorités fédérales[^259]
 
 ###### Art. 84 Autorités
 
-<sup>1</sup> L’OFEC exerce la haute surveillance sur l’état civil suisse.[^258]
+<sup>1</sup> L’OFEC exerce la haute surveillance sur l’état civil suisse.[^260]
 
 <sup>2</sup> Les autorités de surveillance veillent à l’exacte exécution des tâches de l’état civil dans leur canton. Plusieurs cantons peuvent prévoir une répartition des tâches entre eux ou unir leurs autorités de surveillance. Ils s’entendent alors avec l’OFEC avant de passer les conventions nécessaires.
 
 <sup>3</sup>
 
-L’OFEC est notamment chargé des tâches suivantes:[^259]
+L’OFEC est notamment chargé des tâches suivantes:[^261]
 
-- a.[^260] l’élaboration d’instructions concernant notamment la tenue des registres de l’état civil, la procédure préparatoire et la célébration du mariage, la réception et l’enregistrement de déclarations ainsi que la sauvegarde des registres et des pièces justificatives;
+- a.[^262] l’élaboration d’instructions concernant notamment la tenue des registres de l’état civil, la procédure préparatoire et la célébration du mariage, la réception et l’enregistrement de déclarations ainsi que la sauvegarde des registres et des pièces justificatives;
 - b. l’inspection des offices de l’état civil, des autorités de surveillance et des archives cantonales de l’état civil;
-- c.[^261] …
+- c.[^263] …
 
 <sup>4</sup> Pour l’échange et l’obtention de documents d’état civil, il peut traiter directement avec les représentations de la Suisse à l’étranger ainsi qu’avec les autorités et services étrangers.
 
-<sup>5</sup> L’OFJ[^262] peut conclure des traités internationaux de portée mineure dans le domaine de l’échange et de l’obtention de données d’état civil.[^263]
+<sup>5</sup> L’OFJ[^264] peut conclure des traités internationaux de portée mineure dans le domaine de l’échange et de l’obtention de données d’état civil.[^265]
 
 <sup>6</sup>
 
@@ -1433,7 +1437,7 @@ L’UIS est responsable des aspects techniques de l’exploitation, du développ
 - b. la réalisation d’inspections techniques;
 - c. la gestion des répertoires des communes et des lieux d’origine;
 - d. l’échange et l’obtention de documents d’état civil;
-- e. l’harmonisation des registres en lien avec le numéro AVS.[^264]
+- e. l’harmonisation des registres en lien avec le numéro AVS.[^266]
 
 ###### Art. 85 Inspection et rapport
 
@@ -1441,22 +1445,22 @@ L’UIS est responsable des aspects techniques de l’exploitation, du développ
 
 <sup>2</sup>
 
-Une fois par année, les autorités de surveillance présentent à l’OFEC un rapport portant sur:[^265]
+Une fois par année, les autorités de surveillance présentent à l’OFEC un rapport portant sur:[^267]
 
 - a. l’accomplissement de leurs tâches (art. 45, al. 2, CC);
 - b. l’adoption et la modification de prescriptions et de directives cantonales;
 - c. la gestion des offices, en particulier sur les résultats des inspections et les mesures qui ont été prises;
 - d. la jurisprudence essentielle en matière d’état civil;
-- e. l’accomplissement de tâches pour lesquelles l’obligation d’établir un rapport est prévue spécialement, comme pour ce qui a trait au respect de la protection des données et à la garantie de la sécurité des données ainsi qu’aux mesures d’intégration des personnes handicapées (art. 18 de la LF du 13 déc. 2002 sur l’élimination des inégalités frappant les personnes handicapées[^266]);
+- e. l’accomplissement de tâches pour lesquelles l’obligation d’établir un rapport est prévue spécialement, comme pour ce qui a trait au respect de la protection des données et à la garantie de la sécurité des données ainsi qu’aux mesures d’intégration des personnes handicapées (art. 18 de la LF du 13 déc. 2002 sur l’élimination des inégalités frappant les personnes handicapées[^268]);
 - f. les résultats obtenus pour optimiser les tâches à effectuer.
 
-<sup>3</sup> …[^267]
+<sup>3</sup> …[^269]
 
 ###### Art. 86 Intervention d’office
 
 <sup>1</sup> Les autorités de surveillance interviennent d’office dans les cas de gestion irrégulière des services qui leur sont subordonnés; elles prennent les mesures exigées par les circonstances, le cas échéant aux frais des communes, des districts ou du canton.
 
-<sup>2</sup> Le même droit appartient à l’OFEC si l’autorité cantonale de surveillance, invitée à prendre des mesures, n’agit pas ou a pris des mesures insuffisantes.[^268]
+<sup>2</sup> Le même droit appartient à l’OFEC si l’autorité cantonale de surveillance, invitée à prendre des mesures, n’agit pas ou a pris des mesures insuffisantes.[^270]
 
 <sup>3</sup> La procédure et les voies de droit sont régies par les art. 89 et 90.
 
@@ -1466,7 +1470,7 @@ Une fois par année, les autorités de surveillance présentent à l’OFEC un r
 
 <sup>2</sup> La procédure et les voies de droit sont régies par les art. 89 et 90.
 
-###### Art. 88[^269]
+###### Art. 88[^271]
 
 # Chapitre 11 Procédure et voies de droit
 
@@ -1474,39 +1478,39 @@ Une fois par année, les autorités de surveillance présentent à l’OFEC un r
 
 <sup>1</sup> La procédure devant les offices de l’état civil et les autorités cantonales est régie par le droit cantonal, pour autant que la Confédération ne règle pas la matière exhaustivement.
 
-<sup>2</sup> La procédure devant les autorités fédérales est régie par les dispositions générales de la procédure fédérale.[^270]
+<sup>2</sup> La procédure devant les autorités fédérales est régie par les dispositions générales de la procédure fédérale.[^272]
 
 <sup>3</sup>
 
 Le personnel des offices de l’état civil et leurs auxiliaires, en particulier les interprètes qui interviennent lors d’opérations officielles, les traducteurs de documents (art. 3, al. 2 à 6) ou les médecins qui établissent des certificats de décès ou de naissance d’enfants mort-nés (art. 35, al. 5), doivent se récuser lorsque les opérations:
 
 - a. les concernent personnellement;
-- b.[^271] concernent leur conjoint, leur partenaire enregistré ou une personne avec laquelle ils mènent de fait une vie de couple;
+- b.[^273] concernent leur conjoint, leur partenaire enregistré ou une personne avec laquelle ils mènent de fait une vie de couple;
 - c. concernent un parent ou allié en ligne directe ou, jusqu’au troisième degré inclus, en ligne collatérale;
 - d. concernent une personne qu’ils ont représentée ou assistée dans le cadre d’un mandat légal ou privé;
-- e. lorsque de toute autre manière, ils ne peuvent donner toutes les garanties d’indépendance et d’impartialité, notamment en raison d’une amitié étroite ou d’une inimitié personnelle.[^272]
+- e. lorsque de toute autre manière, ils ne peuvent donner toutes les garanties d’indépendance et d’impartialité, notamment en raison d’une amitié étroite ou d’une inimitié personnelle.[^274]
 
 <sup>4</sup>
 
 Les procédures entre les particuliers et les autorités de l’état civil peuvent se dérouler par voie électronique aux conditions suivantes:
 
 - a. l’identité de l’expéditeur doit être clairement établie;
-- b. les signatures doivent remplir les exigences d’une signature électronique qualifiée au sens de la loi du 18 mars 2016 sur la signature électronique[^273];
-- c. l’intégrité et la confidentialité de la transmission doivent être garanties.[^274]
+- b. les signatures doivent remplir les exigences d’une signature électronique qualifiée au sens de la loi du 18 mars 2016 sur la signature électronique[^275];
+- c. l’intégrité et la confidentialité de la transmission doivent être garanties.[^276]
 
-<sup>5</sup> La notification de décisions peut être faite par voie électronique aux parties qui ont accepté cette forme de transmission.[^275]
+<sup>5</sup> La notification de décisions peut être faite par voie électronique aux parties qui ont accepté cette forme de transmission.[^277]
 
 ###### Art. 90 Voies de droit
 
-<sup>1</sup> Les décisions de l’officier de l'état civil peuvent faire l’objet d'un recours devant l'autorité de surveillance.[^276]
+<sup>1</sup> Les décisions de l’officier de l’état civil peuvent faire l’objet d’un recours devant l’autorité de surveillance.[^278]
 
-<sup>2</sup> Les décisions de l’autorité de surveillance peuvent être attaquées devant les autorités cantonales compétentes; il en va de même des décisions de l’autorité de surveillance rendues sur recours.[^277]
+<sup>2</sup> Les décisions de l’autorité de surveillance peuvent être attaquées devant les autorités cantonales compétentes; il en va de même des décisions de l’autorité de surveillance rendues sur recours.[^279]
 
 <sup>3</sup> Les décisions des autorités fédérales ou des autorités cantonales de dernière instance peuvent être attaquées conformément aux dispositions générales de l’organisation judiciaire fédérale; il en va de même des décisions sur recours rendues par ces autorités.
 
-<sup>4</sup> L’OFJ peut recourir contre les décisions prises dans le domaine de l’état civil devant les instances de recours cantonales et saisir le Tribunal fédéral d’un recours contre les décisions rendues en dernière instance cantonale.[^278]
+<sup>4</sup> L’OFJ peut recourir contre les décisions prises dans le domaine de l’état civil devant les instances de recours cantonales et saisir le Tribunal fédéral d’un recours contre les décisions rendues en dernière instance cantonale.[^280]
 
-<sup>5</sup> Les décisions cantonales rendues sur recours doivent être communiquées à l’OFEC à l’intention de l’OFJ. Les décisions rendues en première instance doivent également être communiquées à ces autorités si elles en font la demande.[^279]
+<sup>5</sup> Les décisions cantonales rendues sur recours doivent être communiquées à l’OFEC à l’intention de l’OFJ. Les décisions rendues en première instance doivent également être communiquées à ces autorités si elles en font la demande.[^281]
 
 # Chapitre 12 Disposition pénale
 
@@ -1520,11 +1524,11 @@ Les procédures entre les particuliers et les autorités de l’état civil peuv
 
 # Chapitre 13 Dispositions finales
 
-###### Art. 92[^280] Utilisation des anciens moyens informatiques
+###### Art. 92[^282] Utilisation des anciens moyens informatiques
 
 Après l’introduction du système d’enregistrement Infostar, plus aucun enregistrement n’est accompli par d’autres moyens informatiques. L’OFEC règle l’utilisation transitoire.
 
-###### Art. 92a[^281] Accès aux registres de l’état civil tenus sur papier
+###### Art. 92a[^283] Accès aux registres de l’état civil tenus sur papier
 
 <sup>1</sup>
 
@@ -1535,17 +1539,17 @@ L’office de l’état civil compétent selon la législation cantonale a accè
 - c. registre des décès depuis le 1<sup>er</sup> janvier 1960;
 - d. registre des familles et registre des reconnaissances depuis leur introduction.
 
-<sup>1bis</sup> L’OFEC a accès aux originaux des registres de l’état civil des représentations de la Suisse à l’étranger qui se sont vu attribuer des fonctions d’état civil par le DFJP pour les périodes visées à l’al. 1.[^282]
+<sup>1bis</sup> L’OFEC a accès aux originaux des registres de l’état civil des représentations de la Suisse à l’étranger qui se sont vu attribuer des fonctions d’état civil par le DFJP pour les périodes visées à l’al. 1.[^284]
 
 <sup>2</sup> Les originaux peuvent être remplacés par des supports de données électroniques ou des copies lisibles sur microfilm.
 
 <sup>3</sup> Si les données peuvent être divulguées via l’accès à un support des données mentionné à l’al. 2, les renvois mentionnés à l’art. 93, al. 1, et les modifications mentionnées à l’art. 98 ne doivent être mis à jour que dans la version électronique des registres.
 
-###### Art. 92b[^283] Divulgation des données tirées des registres de l’état civil tenus sur papier
+###### Art. 92b[^285] Divulgation des données tirées des registres de l’état civil tenus sur papier
 
-<sup>1</sup> Les données tirées des registres de l’état civil tenus sur papier et des pièces justificatives sont divulguées sous la forme prévue aux art. 47 à 47*b*.[^284]
+<sup>1</sup> Les données tirées des registres de l’état civil tenus sur papier et des pièces justificatives sont divulguées sous la forme prévue aux art. 47 à 47*b*.[^286]
 
-<sup>1bis</sup> Les données tirées des registres selon l’art. 92*a*, al. 1<sup>bis</sup>, sont divulguées par l’OFEC sous la forme prévue aux art. 47 à 47*b*.[^285]
+<sup>1bis</sup> Les données tirées des registres selon l’art. 92*a*, al. 1<sup>bis</sup>, sont divulguées par l’OFEC sous la forme prévue aux art. 47 à 47*b*.[^287]
 
 <sup>2</sup> Avant de signer des documents d’état civil établis sur la base de données enregistrées sur un support électronique, l’officier de l’état civil doit s’assurer de leur conformité avec les inscriptions des registres tenus sur papier sous réserve des renvois et modifications mentionnés à l’art. 92*a*, al. 3.
 
@@ -1553,11 +1557,11 @@ L’office de l’état civil compétent selon la législation cantonale a accè
 
 <sup>4</sup> Les personnes intéressées peuvent consulter leurs propres données dans les registres tenus sur papier, ainsi que les pièces justificatives, si la divulgation ne peut manifestement pas être exigée sous une autre forme.
 
-###### Art. 92c[^286] Sécurité des registres tenus sur papier
+###### Art. 92c[^288] Sécurité des registres tenus sur papier
 
-<sup>1</sup> Les cantons veillent à ce que des copies lisibles sur microfilm soient établies au plus tard le 31 décembre 2020 pour garantir la sécurité définitive des données inscrites au registre des familles depuis le 1<sup>er</sup> janvier 1929.[^287]
+<sup>1</sup> Les cantons veillent à ce que des copies lisibles sur microfilm soient établies au plus tard le 31 décembre 2020 pour garantir la sécurité définitive des données inscrites au registre des familles depuis le 1<sup>er</sup> janvier 1929.[^289]
 
-<sup>1bis</sup> Ils peuvent remplacer les microfilms par des techniques de stockage numérique. Ils garantissent la lisibilité à long terme des données numérisées jusqu’au moment du transfert de ces données aux archives cantonales.[^288]
+<sup>1bis</sup> Ils peuvent remplacer les microfilms par des techniques de stockage numérique. Ils garantissent la lisibilité à long terme des données numérisées jusqu’au moment du transfert de ces données aux archives cantonales.[^290]
 
 <sup>2</sup> Ils s’assurent que les originaux qui ne sont plus détenus par les offices de l’état civil sont déposés en un lieu de conservation approprié et qu’ils sont protégés contre tout accès, modification ou destruction non autorisés ainsi que contre toute subtilisation.
 
@@ -1565,36 +1569,36 @@ L’office de l’état civil compétent selon la législation cantonale a accè
 
 ###### Art. 93 Ressaisie de données personnelles
 
-<sup>1</sup> Les données d’état civil figurant dans le registre des familles sont transférées dans la banque de données centrale Infostar.[^289]
+<sup>1</sup> Les données d’état civil figurant dans le registre des familles sont transférées dans la banque de données centrale Infostar.[^291]
 
 <sup>2</sup> L’OFEC édicte les directives nécessaires.
 
-###### Art. 94[^290]
+###### Art. 94[^292]
 
-###### Art. 95 Brevet fédéral[^291]
+###### Art. 95 Brevet fédéral[^293]
 
-<sup>1</sup> Les officiers de l’état civil qui ont été nommés ou élus avant l’entrée en vigueur de la présente ordonnance doivent acquérir le brevet fédéral de capacité (art. 4, al. 3, let. c) s’ils sont entrés en service après le 30 juin 2001.[^292]
+<sup>1</sup> Les officiers de l’état civil qui ont été nommés ou élus avant l’entrée en vigueur de la présente ordonnance doivent acquérir le brevet fédéral de capacité (art. 4, al. 3, let. c) s’ils sont entrés en service après le 30 juin 2001.[^294]
 
 <sup>2</sup> Ils doivent obtenir le certificat fédéral de capacité dans un délai de trois ans à partir de l’entrée en vigueur de la présente ordonnance.
 
-<sup>3</sup> L’autorité de surveillance peut exceptionnellement prolonger le délai mentionné à l’al. 2 dans des cas fondés si l’exacte exécution des tâches est garantie.[^293]
+<sup>3</sup> L’autorité de surveillance peut exceptionnellement prolonger le délai mentionné à l’al. 2 dans des cas fondés si l’exacte exécution des tâches est garantie.[^295]
 
-###### Art. 96 Célébration du mariage par un membre d’un exécutif communal [^294]
+###### Art. 96 Célébration du mariage par un membre d’un exécutif communal [^296]
 
 <sup>1</sup>
 
-Le droit cantonal peut prévoir que certains membres d’un exécutif communal soient nommés en tant qu’officiers de l’état civil extraordinaires avec l’autorisation exclusive de célébrer des mariages et de recevoir les déclarations de conversion de partenariats enregistrés en mariage:[^295]
+Le droit cantonal peut prévoir que certains membres d’un exécutif communal soient nommés en tant qu’officiers de l’état civil extraordinaires avec l’autorisation exclusive de célébrer des mariages et de recevoir les déclarations de conversion de partenariats enregistrés en mariage:[^297]
 
 - a. si la célébration des mariages par ces personnes provient d’une tradition et si elle est profondément ancrée dans la population;
 - b. si la formation et le perfectionnement de ces personnes sont garantis.
 
-<sup>1bis</sup> …[^296]
+<sup>1bis</sup> …[^298]
 
-<sup>2</sup> L’autorité de surveillance informe l’OFEC des personnes qu’elle a nommées dans son rapport (art. 85, al. 2).[^297]
+<sup>2</sup> L’autorité de surveillance informe l’OFEC des personnes qu’elle a nommées dans son rapport (art. 85, al. 2).[^299]
 
-###### Art. 97[^298]
+###### Art. 97[^300]
 
-###### Art. 98[^299] Mentions marginales et radiations
+###### Art. 98[^301] Mentions marginales et radiations
 
 <sup>1</sup>
 
@@ -1636,7 +1640,7 @@ Lors de l’enregistrement des faits d’état civil correspondants dans le regi
 
 <sup>6</sup> L’office de l’état civil compétent pour enregistrer les données de l’état civil communique à l’office de l’état civil en charge de la mise à jour des registres tenus sur papier les faits mentionnés aux al. 1 à 4.
 
-<sup>7</sup> Aucune mise à jour n’est effectuée dans les registres de l’état civil considérés comme des archives (art. 6*a*, al. 3).[^300]
+<sup>7</sup> Aucune mise à jour n’est effectuée dans les registres de l’état civil considérés comme des archives (art. 6*a*, al. 3).[^302]
 
 ###### Art. 99 Abrogation et modification du droit en vigueur
 
@@ -1644,32 +1648,32 @@ Lors de l’enregistrement des faits d’état civil correspondants dans le regi
 
 Sont abrogés:
 
-- 1. l’ordonnance du 22 décembre 1980 sur l’acte d’origine[^301];
-- 2. l’ordonnance du 1<sup>er</sup> juin 1953 sur l’état civil[^302] à l’exception des art. 130 à 132 (art. 100, al. 3). Les art. 130 à 132 de l’ordonnance du 1<sup>er</sup> juin 1953 sur l’état civil seront abrogés lors de l’entrée en vigueur des art. 22 et 43, al. 1 à 3, de la nouvelle ordonnance du 28 avril 2004 sur l’état civil, fixée par le DFJP (art. 100, al. 3).
+- 1. l’ordonnance du 22 décembre 1980 sur l’acte d’origine[^303];
+- 2. l’ordonnance du 1<sup>er</sup> juin 1953 sur l’état civil[^304] à l’exception des art. 130 à 132 (art. 100, al. 3). Les art. 130 à 132 de l’ordonnance du 1<sup>er</sup> juin 1953 sur l’état civil seront abrogés lors de l’entrée en vigueur des art. 22 et 43, al. 1 à 3, de la nouvelle ordonnance du 28 avril 2004 sur l’état civil, fixée par le DFJP (art. 100, al. 3).
 
-<sup>2</sup> …[^303]
+<sup>2</sup> …[^305]
 
-###### Art. 99a[^304] Dispositions transitoires relatives à la modification du 21 novembre 2007
+###### Art. 99a[^306] Dispositions transitoires relatives à la modification du 21 novembre 2007
 
 <sup>1</sup> Les personnes enregistrées dans le registre de l’état civil sont annoncées à la CdC à la date de la première attribution globale et de la communication du numéro AVS (art. 8*a*).
 
 <sup>2</sup> Une fois annoncée, toute personne ressaisie conformément à l’art. 93, al. 1 ou 2, est annoncée à la CdC.
 
-<sup>3</sup> La procédure relative à l’attribution, à la vérification et à la communication du numéro AVS est réglée par les art. 133<sup>bis</sup> et 134<sup>quater</sup> du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^305].
+<sup>3</sup> La procédure relative à l’attribution, à la vérification et à la communication du numéro AVS est réglée par les art. 133<sup>bis</sup> et 134<sup>quater</sup> du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^307].
 
-###### Art. 99b[^306] Dispositions transitoires relatives à la modification du 7 novembre 2012
+###### Art. 99b[^308] Dispositions transitoires relatives à la modification du 7 novembre 2012
 
 Si les conditions d’une livraison des données à l’administration communale du domicile ou du lieu de séjour de la personne concernée selon l’art. 49, al. 3, ne sont pas remplies, celles-ci sont communiquées sous forme papier encore jusqu’au 31 décembre 2014.
 
-###### Art. 99c[^307]
+###### Art. 99c[^309]
 
-###### Art. 99d[^308] Disposition transitoire de la modification du 31 octobre 2018
+###### Art. 99d[^310] Disposition transitoire de la modification du 31 octobre 2018
 
 La personne qui a mis au monde un enfant né sans vie ou qui déclare par écrit en être le géniteur peut annoncer à l’office de l’état civil, dans les cinq ans suivant l’entrée en vigueur de la modification, la venue au monde d’un enfant né sans vie qui a eu lieu avant l’entrée en vigueur de la modification pour se faire délivrer une confirmation.
 
-###### Art. 99e[^309] Disposition transitoire relative à la modification du 27 octobre 2021
+###### Art. 99e[^311] Disposition transitoire relative à la modification du 27 octobre 2021
 
-Les inscriptions dans le registre suisse des officiers publics au sens de l’art. 6, al. 2, OAAE[^310], doivent être effectuées dans les trois ans à compter de l’entrée en vigueur de la modification du 27 octobre 2021.
+Les inscriptions dans le registre suisse des officiers publics au sens de l’art. 6, al. 2, OAAE[^312], doivent être effectuées dans les trois ans à compter de l’entrée en vigueur de la modification du 27 octobre 2021.
 
 ###### Art. 100 Entrée en vigueur
 
@@ -1677,7 +1681,7 @@ Les inscriptions dans le registre suisse des officiers publics au sens de l’ar
 
 <sup>2</sup> L’art. 9, al. 2, entre en vigueur le 1<sup>er</sup> janvier 2005.
 
-<sup>3</sup> Le DFJP fixe la date de l’entrée en vigueur des art. 22 et 43, al. 1 à 3.[^311]
+<sup>3</sup> Le DFJP fixe la date de l’entrée en vigueur des art. 22 et 43, al. 1 à 3.[^313]
 
 Annexe
 
@@ -1710,7 +1714,7 @@ Droits d’accès
 | 1.1 | Numéros d’ordre dans le système | A | A | A | A |
 | 1.2 | Type d’inscription | E | S | A | A |
 | 1.3 | Statut de l’inscription | E | S | A | A |
-| 1.4 | Listes (communes, arrondissements de l’état civil, États, adresses) | A[^312] | A[^313] | A[^314] | E |
+| 1.4 | Listes (communes, arrondissements de l’état civil, États, adresses) | A[^314] | A[^315] | A[^316] | E |
 | 2 | Numéro d’identification des personnes | A | A | A | A |
 | 3. | Noms |  |  |  |  |
 | 3.1 | Nom de famille | E | S | A | A |
@@ -2016,62 +2020,64 @@ Droits d’accès
 [^253]: La norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch ou consultée sur le site Internet de l’Organisation internationale de normalisation; www.iso.org.
 [^254]: RS 172.042.110
 [^255]: Nouvelle teneur selon l’annexe ch. II 2 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
-[^256]: Nouvelle teneur selon l’annexe ch. 9 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^257]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
-[^258]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
-[^259]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
-[^260]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
-[^261]: Abrogée par le ch. I de l’O du 31 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 4309).
-[^262]: Nouvelle expression selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309). Il a été tenu compte de cette mod. dans tout le texte.
-[^263]: Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
-[^264]: Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
-[^265]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
-[^266]: RS 151.3
-[^267]: Abrogé par le ch. I de l’O du 26 oct. 2016, avec effet au 1er juil. 2017 (RO 2016 3925).
-[^268]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
-[^269]: Abrogé par le ch. II 1 de l’O du 12 sept. 2007 (Réorganisation des commissions extraparlementaires), avec effet au 1er janv. 2008 (RO 2007 4525).
-[^270]: Nouvelle teneur selon le ch. II 17 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^271]: Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2923).
-[^272]: Nouvelle teneur selon le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5679).
-[^273]: RS 943.03
-[^274]: Introduit par le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
-[^275]: Introduit par le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
-[^276]: Cette mod. a été rejetée durant la consultation des offices (RO 2016 3925 5111).
-[^277]: Nouvelle teneur selon le ch. II 17 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705, 2016 3925 5111).
-[^278]: Nouvelle teneur selon le ch. II 17 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^279]: Nouvelle teneur selon le ch. II 17 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^280]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^281]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^282]: Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
+[^256]: Nouvelle teneur selon l’annexe 2 ch. II 27 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^257]: Introduit par l’annexe 2 ch. II 27 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^258]: Introduit par l’annexe 2 ch. II 27 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^259]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
+[^260]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
+[^261]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
+[^262]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
+[^263]: Abrogée par le ch. I de l’O du 31 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 4309).
+[^264]: Nouvelle expression selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309). Il a été tenu compte de cette mod. dans tout le texte.
+[^265]: Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
+[^266]: Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
+[^267]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
+[^268]: RS 151.3
+[^269]: Abrogé par le ch. I de l’O du 26 oct. 2016, avec effet au 1er juil. 2017 (RO 2016 3925).
+[^270]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
+[^271]: Abrogé par le ch. II 1 de l’O du 12 sept. 2007 (Réorganisation des commissions extraparlementaires), avec effet au 1er janv. 2008 (RO 2007 4525).
+[^272]: Nouvelle teneur selon le ch. II 17 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^273]: Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2923).
+[^274]: Nouvelle teneur selon le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5679).
+[^275]: RS 943.03
+[^276]: Introduit par le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
+[^277]: Introduit par le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
+[^278]: Cette mod. a été rejetée durant la consultation des offices (RO 2016 3925 5111).
+[^279]: Nouvelle teneur selon le ch. II 17 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705, 2016 3925 5111).
+[^280]: Nouvelle teneur selon le ch. II 17 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^281]: Nouvelle teneur selon le ch. II 17 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^282]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
 [^283]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^284]: Nouvelle teneur selon l’annexe ch. II 2 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
-[^285]: Introduit par le ch. I de l’O du 26 oct. 2016 (RO 2016 3925). Nouvelle teneur selon l’annexe ch. II 2 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
-[^286]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^287]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
-[^288]: Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
+[^284]: Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
+[^285]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^286]: Nouvelle teneur selon l’annexe ch. II 2 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
+[^287]: Introduit par le ch. I de l’O du 26 oct. 2016 (RO 2016 3925). Nouvelle teneur selon l’annexe ch. II 2 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
+[^288]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
 [^289]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
-[^290]: Abrogé par le ch. I de l’O du 4 juin 2010, avec effet au 1er janv. 2011 (RO 2010 3061).
-[^291]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^292]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^290]: Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
+[^291]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
+[^292]: Abrogé par le ch. I de l’O du 4 juin 2010, avec effet au 1er janv. 2011 (RO 2010 3061).
 [^293]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^294]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
-[^295]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
-[^296]: Introduit par selon le ch. I de l’O du 31 oct. 2018 (RO 2018 4309). Abrogé par le ch. I de l’O du 30 mars 2022, avec effet au 1er juil. 2022 (RO 2022 243).
-[^297]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
-[^298]: Abrogé par le ch. I de l’O du 4 juin 2010, avec effet au 1er janv. 2011 (RO 2010 3061).
-[^299]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^300]: Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925 5111).
-[^301]: [RO 1981 34, 2000 2028]
-[^302]: [RO 1953 815, 1977 2065, 1987 285, 1988 2030, 1991 1594, 1994 1384, 1997 2006, 1999 3028 3480 art. 17 ch. 3, 2001 3068, 2004 2915 art. 99 al. 1 ch. 2. RO 2005 1823]
-[^303]: La mod. peut être consultée au RO 2004 2915.
-[^304]: Introduit par l’annexe ch. 2 de l’O du 21 nov. 2007 sur l’harmonisation des registres (RO 2007 6719). Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^305]: RS 831.101
-[^306]: Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
-[^307]: Introduit par l’annexe ch. II 2 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique (RO 2018 89). Abrogé par le ch. I de l’O du 27 oct. 2021, avec effet au 1er janv. 2022 (RO 2021 666).
-[^308]: Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309 5447).
-[^309]: Introduit par le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
-[^310]: RS 211.435.1
-[^311]: Les art. 22 et 43 al. 1 à 3 sont entrés en vigueur le 1er juil. 2005 (O du DFJP du 11 avr. 2005; RO 2005 1823).
-[^312]: E pour les adresses enregistrées par les EC
-[^313]: E pour les adresses enregistrées par les EC
-[^314]: E pour les adresses enregistrées par les ACS
+[^294]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^295]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^296]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
+[^297]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
+[^298]: Introduit par selon le ch. I de l’O du 31 oct. 2018 (RO 2018 4309). Abrogé par le ch. I de l’O du 30 mars 2022, avec effet au 1er juil. 2022 (RO 2022 243).
+[^299]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
+[^300]: Abrogé par le ch. I de l’O du 4 juin 2010, avec effet au 1er janv. 2011 (RO 2010 3061).
+[^301]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^302]: Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925 5111).
+[^303]: [RO 1981 34, 2000 2028]
+[^304]: [RO 1953 815, 1977 2065, 1987 285, 1988 2030, 1991 1594, 1994 1384, 1997 2006, 1999 3028 3480 art. 17 ch. 3, 2001 3068, 2004 2915 art. 99 al. 1 ch. 2. RO 2005 1823]
+[^305]: La mod. peut être consultée au RO 2004 2915.
+[^306]: Introduit par l’annexe ch. 2 de l’O du 21 nov. 2007 sur l’harmonisation des registres (RO 2007 6719). Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^307]: RS 831.101
+[^308]: Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
+[^309]: Introduit par l’annexe ch. II 2 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique (RO 2018 89). Abrogé par le ch. I de l’O du 27 oct. 2021, avec effet au 1er janv. 2022 (RO 2021 666).
+[^310]: Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309 5447).
+[^311]: Introduit par le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
+[^312]: RS 211.435.1
+[^313]: Les art. 22 et 43 al. 1 à 3 sont entrés en vigueur le 1er juil. 2005 (O du DFJP du 11 avr. 2005; RO 2005 1823).
+[^314]: E pour les adresses enregistrées par les EC
+[^315]: E pour les adresses enregistrées par les EC
+[^316]: E pour les adresses enregistrées par les ACS
