@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 13"
 title: "Loi sur l’état civil"
 lang: "fr"
-version: "2023-08-29"
-source: "https://www.lexfind.ch/tolv/231687/fr"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/239144/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30948"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 1 13: Loi sur l’état civil (LEC)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 août 2023
+Dernières modifications au 1er septembre 2023
 
 Loi sur l’état civil
 (LEC)
@@ -24,8 +24,14 @@ du 19 décembre 1953
 (Entrée en vigueur : 1er janvier 1954)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu les articles 40 et 119 du code civil;
-vu l’ordonnance fédérale sur l’état civil, du 1er juin 1953 (ci-après : ordonnance fédérale),(3)
+vu la convention de La Haye sur la protection des enfants et la coopération en matière d’adoption internationale,
+du 29 mai 1993;
+vu la loi fédérale relative à la Convention de La Haye sur l’adoption et aux mesures de protection de l’enfant en
+cas d’adoption internationale, du 22 juin 2001;
+vu les articles 75 et 76 de la loi fédérale sur le droit international privé, du 18 décembre 1987;
+vu les articles 40, 119 et 268 du code civil suisse, du 10 décembre 1907;
+vu l’ordonnance fédérale sur l’état civil, du 28 avril 2004 (ci-après : l’ordonnance fédérale);
+vu l’ordonnance fédérale sur l’adoption, du 29 juin 2011,(21)
 décrète ce qui suit :
 
 Chapitre I
@@ -71,18 +77,19 @@ Les autorités communales doivent mettre à la disposition des officiers de l’
 les locaux nécessaires.
 Art. 5(3)
 Autorité de surveillance
-Le département des institutions et du numérique(21) (ci-après : département) constitue l’autorité de surveillance
+Le département des institutions et du numérique(22) (ci-après : département) constitue l’autorité de surveillance
 de l’état civil.
+Source SILGENEVE PUBLIC, 1
+
+rsGE E 1 13: Loi sur l’état civil (LEC)
+
 Art. 6(14) Délégation de compétence
 La compétence attribuée au Conseil d'Etat par l'article 234, alinéa 1, lettre c, de la loi d'application du code civil
 suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012 (autorisations pour la célébration du
 mariage d'un étranger, art. 43, al. 2, et 44, al. 2, de la loi fédérale sur le droit international privé, du 18 décembre
 1987), peut être déléguée à l'un des départements.
-Source SILGENEVE PUBLIC, 1
-
-rsGE E 1 13: Loi sur l’état civil (LEC)
 Art. 7(3)
-Attributions du département des institutions et du numérique(21)
+Attributions du département des institutions et du numérique(22)
 Le département est l’autorité compétente dans les cas suivants :
 a) demande de rectification (art. 50, al. 2, ordonnance fédérale);(9)
 b) communication des changements de bourgeoisie et de nom (art. 131, ordonnance fédérale).(15)
@@ -93,7 +100,7 @@ a) déclaration de naissance (art. 61, al. 3, ordonnance fédérale);(9)
 b) déclaration du décès d’une personne inconnue (art. 77, ordonnance fédérale).
 Art. 9(7)
 Conservation de documents
-Le service état civil et légalisations(21), dont l’organisation et les attributions sont fixées par un règlement du
+Le service état civil et légalisations(22), dont l’organisation et les attributions sont fixées par un règlement du
 Conseil d’Etat, constitue notamment l’autorité cantonale chargée de conserver certains documents étrangers,
 ainsi que les anciens seconds exemplaires des registres, et de prendre les mesures de sécurité nécessaires
 pour cette conservation (art. 31 et 57 de l’ordonnance fédérale).
@@ -102,6 +109,25 @@ Règlement d’exécution
 Le Conseil d’Etat édicte le règlement d’exécution en matière d’état civil. Il fixe le tarif des émoluments.
 
 Chapitre II
+
+(21)
+
+Compétence en matière d’adoption
+
+Art. 10A(21) Autorité compétente
+1
+Le service état civil, naturalisations et légalisations est l’autorité compétente pour prononcer l’adoption (art.
+268, al. 1, CC).
+2
+La compétence du service état civil, naturalisations et légalisations en matière d’adoption s’étend aux
+adoptions devant être prononcées en Suisse, conformément à la Convention de La Haye sur la protection des
+enfants et la coopération en matière d’adoption internationale, du 29 mai 1993.
+Art. 10B(21) Dispositions d’application
+Le Conseil d’Etat édicte le règlement en matière d’adoption.
+
+Chapitre III
+
+(21)
 
 Procédure en changement de nom
 
@@ -125,8 +151,13 @@ civil compétents selon l’article 131, alinéa 1, chiffre 2, de l’ordonnance
 cantonaux intéressés.
 Art. 15(3) Changement de prénom
 Les dispositions du présent chapitre sont applicables au changement de prénom.
+Source SILGENEVE PUBLIC, 2
 
-Chapitre III
+rsGE E 1 13: Loi sur l’état civil (LEC)
+
+Chapitre IV
+
+(21)
 
 Dispositions finales et transitoires
 
@@ -143,11 +174,40 @@ E 1 13
 L sur l’état civil
 Modifications :
 1. n.t. : 7/c, 9
-2. n.t. : 9, 12-15
+2. n.t. : 9, 12, 13, 14, 15
 3. n. : (d. : 1/2 >> 1/3) 1/2, 11/2;
-n.t. : 2°cons., 5, 7-9, 12, 14-15;
+n.t. : 2°cons., 5, 7, 8, 9, 12, 14, 15;
 a. : 3/2
 4. n.t. : 6
+5. n.t. : 1, 2/3, 9, 11
+6. n.t. : 2/3, 6, 9
+7. n.t. : 9
+8. n.t. : dénomination du département (5,
+7 (note))
+9. n.t. : 1/1, 3/3, 7/a, 8/a
+10. n.t. : rectification selon 7C/1, B 2 05 (5,
+7)
+11. n.t. : rectification selon 7C/1, B 2 05 (5,
+7 (note))
+12. n.t. : 6
+13. n.t. : rectification selon 7C/1, B 2 05 (5,
+7 (note))
+14. n.t. : 6
+15. a. : 7/b (d. : 7/c >> 7/b)
+16. n.t. : rectification selon 7C/1, B 2 05 (5,
+7 (note), 9)
+17. n.t. : rectification selon 7C/1, B 2 05 (5,
+7 (note))
+18. n.t. : rectification selon 7C/1, B 2 05 (5,
+7 (note), 9)
+19. n.t. : rectification selon 7C/1, B 2 05 (5,
+7 (note))
+20. n.t. : rectification selon 7C/1, B 2 05 (9)
+21. n. : (d. : chap. II-III >> chap. III-IV)
+chap. II, 10A, 10B;
+n.t. : cons.
+22. n.t. : rectification selon 7C/1, B 2 05 (5,
+7 (note), 9)
 
 Date
 d'adoption
@@ -168,43 +228,12 @@ vigueur
 01.01.1978
 
 07.05.1981
-
-01.01.1982
-Source SILGENEVE PUBLIC, 2
-
-rsGE E 1 13: Loi sur l’état civil (LEC)
-5. n.t. : 1, 2/3, 9, 11
-6. n.t. : 2/3, 6, 9
-7. n.t. : 9
-8. n.t. : dénomination du département (5,
-7 note)
-9. n.t. : 1/1, 3/3, 7/a, 8/a
-10. n.t. : rectification selon 7C/1, B 2 05 (5,
-7)
-11. n.t. : rectification selon 7C/1, B 2 05 (5,
-7 (note))
-12. n.t. : 6
-13. n.t. : rectification selon 7C/1, B 2 05 (5,
-7 (note))
-14. n.t. : 6
-15. a. : 7/b (d. : 7/c >> 7/b)
-16. n.t. : rectification selon 7C/1, B 2 05 (5,
-7 (note), 9)
-17. n.t. : rectification selon 7C/1, B 2 05 (5,
-7 (note))
-18. n.t. : rectification selon 7C/1, B 2 05 (5,
-7 (note), 9)
-19. n.t. : rectification selon 7C/1, B 2 05 (5,
-7 (note))
-20. n.t. : rectification selon 7C/1, B 2 05 (9)
-21. n.t. : rectification selon 7C/1, B 2 05 (5,
-7 (note), 9)
-
 15.10.1987
 08.06.1989
 13.03.1992
 28.04.1994
 
+01.01.1982
 01.01.1988
 05.08.1989
 09.05.1992
@@ -247,9 +276,13 @@ rsGE E 1 13: Loi sur l’état civil (LEC)
 31.08.2021
 
 01.11.2022
-29.08.2023
+27.01.2023
 
 01.11.2022
+01.09.2023
+
+29.08.2023
+
 29.08.2023
 
 Source SILGENEVE PUBLIC, 3
