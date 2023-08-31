@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1999-170-20230701-de-xml-8.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1999-170-20230901-de-xml-14.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regierungs- und<br>Verwaltungsorganisationsverordnung
 
 (RVOV)
 
-vom 25. November 1998 (Stand am 1. Juli 2023)
+vom 25. November 1998 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -786,9 +786,9 @@ Die anordnende Stelle erteilt einen schriftlichen Untersuchungsauftrag. Darin wi
 
 <sup>3</sup> Es weist Personen ausserhalb der Bundesverwaltung, die befragt werden sollen, darauf hin, dass ihre Auskunftserteilung freiwillig erfolgt.
 
-###### Art. 27i Schutz von Personendaten
+###### Art. 27i[^93] Schutz von Personendaten
 
-Jede Dienststelle, die vom Untersuchungsorgan zur Bekanntgabe von Personendaten aufgefordert wird, hat in eigener Kompetenz sicherzustellen, dass dabei die Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^93] über den Datenschutz eingehalten werden.
+Jede Dienststelle, die vom Untersuchungsorgan zur Bekanntgabe von Personendaten aufgefordert wird, hat in eigener Kompetenz sicherzustellen, dass dabei die Bestimmungen des Datenschutzgesetzes vom 25. September 2020[^94] eingehalten werden.
 
 ###### Art. 27j Ergebnisse
 
@@ -802,7 +802,7 @@ Jede Dienststelle, die vom Untersuchungsorgan zur Bekanntgabe von Personendaten 
 
 <sup>5</sup> Die Ergebnisse einer Administrativuntersuchung können zum Anlass für die Einleitung anderer, insbesondere personalrechtlicher Verfahren genommen werden.
 
-# 3a. Kapitel:[^94] Genehmigung kantonaler Erlasse
+# 3a. Kapitel:[^95] Genehmigung kantonaler Erlasse
 
 ###### Art. 27k Einreichung (Art. 61b Abs. 1 RVOG)
 
@@ -830,7 +830,7 @@ In nichtstreitigen Fällen erteilt das Departement die Genehmigung innert zwei M
 
 <sup>3</sup> Andernfalls unterbreitet das Departement dem Bundesrat das Geschäft innert zwei Monaten mit einem Antrag auf Erteilung der Genehmigung mit Vorbehalt oder auf Verweigerung der Genehmigung.
 
-# 3b. Kapitel:[^95] Verträge der Kantone unter sich oder mit dem Ausland
+# 3b. Kapitel:[^96] Verträge der Kantone unter sich oder mit dem Ausland
 
 ###### Art. 27o Information des Bundes (Art. 61c Abs. 1 RVOG)
 
@@ -885,7 +885,7 @@ Der Bundesrat erlässt für jedes Departement und für die Bundeskanzlei je eine
 
 - a. die Ziele, Grundsätze und Zuständigkeiten der Departemente bzw. der Bundeskanzlei;
 - b. die Ziele, Aufgaben und Zuständigkeiten der Gruppen und Ämter;
-- c.[^96] die departementsinterne Zuordnung der dezentralen Verwaltungseinheiten und, sofern nicht anderweitig geregelt, deren Ziele, Aufgaben und Zuständigkeiten.
+- c.[^97] die departementsinterne Zuordnung der dezentralen Verwaltungseinheiten und, sofern nicht anderweitig geregelt, deren Ziele, Aufgaben und Zuständigkeiten.
 
 ###### Art. 29 Geschäftsordnungen der Departemente und der Bundeskanzlei (Art. 37 und 43 Abs. 4 RVOG)
 
@@ -896,7 +896,7 @@ Die Departemente und die Bundeskanzlei erlassen für sich Geschäftsordnungen. D
 - a. die Grundzüge der Führungsprozesse im Departement bzw. in der Bundeskanzlei;
 - b. die organisatorischen Grundzüge des Departementes bzw. der Bundeskanzlei, sofern sie nicht durch andere Vorschriften geregelt sind;
 - c. die Delegation von Unterschriften;
-- d.[^97] der Beizug von externen Beraterinnen und Beratern durch Gruppen und Ämter.
+- d.[^98] der Beizug von externen Beraterinnen und Beratern durch Gruppen und Ämter.
 
 <sup>2</sup> Für departementsübergreifende Aufgaben können die zuständigen Departemente bzw. die Bundeskanzlei eine gemeinsame Geschäftsordnung erlassen.
 
@@ -911,11 +911,11 @@ Die Departemente und die Bundeskanzlei erlassen für sich Geschäftsordnungen. D
 Die Weisungen und Arbeitshilfen regeln insbesondere:
 
 - a. die Vorbereitung von Bundesratsgeschäften;
-- b.[^98] …
+- b.[^99] …
 - c. die Gestaltung von Botschaften und Berichten des Bundesrates an die eidgenössischen Räte;
 - d. die Ausarbeitung und Gestaltung von Erlassen des Bundes;
 - e. die Grundsätze für eine stufengerechte Zuordnung von Zuständigkeiten;
-- f. das Vorverfahren der Gesetzgebung, soweit es nicht in der Verordnung vom 17. Juni 1991[^99] über das Vernehmlassungsverfahren geregelt ist;
+- f. das Vorverfahren der Gesetzgebung, soweit es nicht in der Verordnung vom 17. Juni 1991[^100] über das Vernehmlassungsverfahren geregelt ist;
 - g. den Ressourceneinsatz insbesondere in den Bereichen Personal, Finanzen, Informatik und Logistik;
 - h. die Zusammensetzung und Wahl, die Aufträge, das Verfahren und den Geschäftsverkehr von Stabs‑, Planungs- und Koordinationsorganen;
 - i. die Pflege der internationalen Beziehungen der Bundesverwaltung;
@@ -924,31 +924,31 @@ Die Weisungen und Arbeitshilfen regeln insbesondere:
 - l. Ermächtigungen der Bundespräsidentin oder des Bundespräsidenten in Anwendung von Artikel 26 Absatz 4 RVOG;
 - m. die Koordination der Information und Kommunikation.
 
-## 2. Abschnitt: Bewilligungen zur Vornahme von Handlungen für einen fremden Staat und für internationale Gerichte[^100]
+## 2. Abschnitt: Bewilligungen zur Vornahme von Handlungen für einen fremden Staat und für internationale Gerichte[^101]
 
 ###### Art. 31
 
-<sup>1</sup> Die Departemente und die Bundeskanzlei entscheiden in ihrem Bereich über Bewilligungen nach Artikel 271 Ziffer 1 des Strafgesetzbuches[^101] zur Vornahme von Handlungen für einen fremden Staat.
+<sup>1</sup> Die Departemente und die Bundeskanzlei entscheiden in ihrem Bereich über Bewilligungen nach Artikel 271 Ziffer 1 des Strafgesetzbuches[^102] zur Vornahme von Handlungen für einen fremden Staat.
 
-<sup>1bis</sup> Ermächtigungen nach Artikel 22 des Bundesbeschlusses vom 21. Dezember 1995[^102] über die Zusammenarbeit mit den internationalen Gerichten zur Verfolgung von schwer wiegenden Verletzungen des humanitären Völkerrechts erteilt das Bundesamt für Justiz.[^103]
+<sup>1bis</sup> Ermächtigungen nach Artikel 22 des Bundesbeschlusses vom 21. Dezember 1995[^103] über die Zusammenarbeit mit den internationalen Gerichten zur Verfolgung von schwer wiegenden Verletzungen des humanitären Völkerrechts erteilt das Bundesamt für Justiz.[^104]
 
 <sup>2</sup> Fälle von politischer oder anderer grundsätzlicher Bedeutung sind dem Bundesrat zu unterbreiten.
 
-<sup>3</sup> Die Entscheide sind der Bundesanwaltschaft und den mitinteressierten Departementen zuzustellen.[^104]
+<sup>3</sup> Die Entscheide sind der Bundesanwaltschaft und den mitinteressierten Departementen zuzustellen.[^105]
 
 ## 3. Abschnitt: …
 
-###### Art. 32[^105]
+###### Art. 32[^106]
 
 ## 4. Abschnitt: …
 
-###### Art. 33[^106]
+###### Art. 33[^107]
 
 ## 5. Abschnitt: Aufhebung bisherigen Rechts
 
 ###### Art. 34
 
-Der Bundesratsbeschluss vom 7. Juli 1971[^107] über die Ermächtigung der Departemente und der Bundeskanzlei zum selbstständigen Entscheid über die Bewilligungen nach Artikel 271 Ziffer 1 des Schweizerischen Strafgesetzbuches wird aufgehoben.
+Der Bundesratsbeschluss vom 7. Juli 1971[^108] über die Ermächtigung der Departemente und der Bundeskanzlei zum selbstständigen Entscheid über die Bewilligungen nach Artikel 271 Ziffer 1 des Schweizerischen Strafgesetzbuches wird aufgehoben.
 
 ## 6. Abschnitt: Inkrafttreten
 
@@ -956,19 +956,19 @@ Der Bundesratsbeschluss vom 7. Juli 1971[^107] über die Ermächtigung der Depar
 
 <sup>1</sup> Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 1999 in Kraft.
 
-<sup>2</sup> Die Artikel 26 und 27 treten gleichzeitig mit der Organisationsverordnung für die Bundeskanzlei vom 5. Mai 1999[^108] in Kraft.
+<sup>2</sup> Die Artikel 26 und 27 treten gleichzeitig mit der Organisationsverordnung für die Bundeskanzlei vom 5. Mai 1999[^109] in Kraft.
 
-# Übergangsbestimmung zur Änderung vom 26. November 2008[^109]
+# Übergangsbestimmung zur Änderung vom 26. November 2008[^110]
 
 <sup>1</sup> Ersatzwahlen in ausserparlamentarische Kommissionen, die von den Departementen vor dem 1. Januar 2009 eingesetzt wurden, werden bis zu den Gesamterneuerungswahlen 2011 weiterhin von den Departementen vorgenommen.
 
 <sup>2</sup> Artikel 8*f*über die Offenlegung der Interessenbindungen findet bis zu den Gesamterneuerungswahlen 2011 nur auf Mitglieder neu eingesetzter ausserparlamentarischer Kommissionen Anwendung.
 
-# Übergangsbestimmung zur Änderung vom 27. November 2009[^110]
+# Übergangsbestimmung zur Änderung vom 27. November 2009[^111]
 
 Die Entschädigungen der Mitglieder ausserparlamentarischer Kommissionen werden auf den nächstmöglichen Zeitpunkt, spätestens jedoch auf den Beginn der nächsten Wahlperiode den Bestimmungen der Änderung vom 27. November 2009 dieser Verordnung angepasst.
 
-# Übergangsbestimmungen zur Änderung vom 30. Juni 2010[^111]
+# Übergangsbestimmungen zur Änderung vom 30. Juni 2010[^112]
 
 Wirkt sich die Zuordnung einer Verwaltungseinheit nach Anhang 1 zur dezentralen Bundesverwaltung auf das Pensionskassenstatut der Verwaltungseinheit aus, so entfaltet sich diese Wirkung erst mit der Änderung der massgebenden Organisationsbestimmungen im Spezialgesetz.
 
@@ -1117,7 +1117,7 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 |  |  |  |  | 2.2.1 | Schweiz Tourismus (ST) Suisse Tourisme (ST) Svizzera Turismo (ST) Svizra Turissem (ST) |
 |  |  |  |  | 2.2.2 | Schweizerische Gesellschaft für Hotelkredit (SGH) Société suisse de crédit hôtelier (SCH) Società svizzera di credito alberghiero (SCA) Societad svizra da credit d’hotel (SCH) |
 |  |  |  |  | 2.2.3 | Schweizerische Exportrisikoversicherung (SERV) Assurance suisse contre les risques à l’exportation (ASRE) Assicurazione svizzera contro i rischi delle esportazioni (ASRE) Assicuranza svizra cunter las ristgas da l’export (ASRE) |
-|  |  |  |  | 2.2.4<br>[^112] | Eidgenössische Hochschule für Berufsbildung <br>(EHB) Haute école fédérale en formation professionnelle <br>(HEFP) Scuola universitaria federale per la formazione professionale (SUFFP) Institut federal da scola auta per la furmaziun professiunala (IFFP) |
+|  |  |  |  | 2.2.4<br>[^113] | Eidgenössische Hochschule für Berufsbildung <br>(EHB) Haute école fédérale en formation professionnelle <br>(HEFP) Scuola universitaria federale per la formazione professionale (SUFFP) Institut federal da scola auta per la furmaziun professiunala (IFFP) |
 |  |  |  |  | 2.2.5 | Eidgenössische Technische Hochschule Zürich (ETHZ) Ecole polytechnique fédérale de Zürich (EPFZ) Politecnico federale di Zurigo (PFZ) Scola politecnica federala Turitg (SPFT) |
 |  |  |  |  | 2.2.6 | Eidgenössische Technische Hochschule Lausanne (ETHL) Ecole polytechnique fédérale de Lausanne (EPFL) Politecnico federale di Losanna (PFL) Scola politecnica federala Losanna (SPFL) |
 |  |  |  |  | 2.2.7 | Paul-Scherrer-Institut (PSI) Institut Paul Scherrer (PSI) Istituto Paul Scherrer (PSI) Institut Paul Scherrer (PSI) |
@@ -1184,7 +1184,7 @@ Anhang 2
 | EDA | Beratende Kommission für internationale Zusammenarbeit Schweizerische UNESCO-Kommission |
 | EDI | Aufsichtskommission für die Sammlung Oskar Reinhart Am <br>Römerholz in Winterthur Eidgenössische Arzneimittelkommission Eidgenössische Designkommission Eidgenössische Ernährungskommission Eidgenössische Filmkommission Eidgenössische Kommission der Gottfried-Keller-Stiftung Eidgenössische Kommission für allgemeine Leistungen und <br>Grundsatzfragen Eidgenössische Kommission für Analysen, Mittel und Gegenstände Eidgenössische Kommission für die Alters-, Hinterlassenen- und Invalidenversicherung Eidgenössische Kommission für die Belange des Artenschutzübereinkommens CITES Eidgenössische Kommission für die berufliche Vorsorge Eidgenössische Kommission für Familienfragen Eidgenössische Kommission für Fragen zu sexuell übertragbaren Infektionen Eidgenössische Kommission für Fragen zu Sucht und Prävention nichtübertragbarer Krankheiten Eidgenössische Kommission für Frauenfragen Eidgenössische Kommission für Impffragen Eidgenössische Kommission für Kinder- und Jugendfragen Eidgenössische Kommission für Pandemievorbereitung und <br>‑bewältigung Eidgenössische Kommission gegen Rassismus Eidgenössische Kunstkommission Fachkommission Filmförderung Fachkommission für den Tabakpräventionsfonds Kommission der Schweizerischen Nationalbibliothek Kommission für die Bundesstatistik Kommission für die Vermittlung schweizerischer Bildung im Ausland Kommission für Stalleinrichtungen |
 | EFD | Kommission für die Harmonisierung der direkten Steuern des <br>Bundes, der Kantone und der Gemeinden Schlichtungskommission nach Gleichstellungsgesetz Mehrwertsteuer-Konsultativgremium |
-| EJPD | Eidgenössische Fachkommission für das Handelsregister Eidgenössische Migrationskommission[^113] Fachausschuss für die Begutachtung von Gesuchen für Beiträge an Modellversuche Eidgenössische Kommission für Schuldbetreibung und Konkurs Beratende Kommission für die Aufarbeitung der fürsorgerischen Zwangsmassnahmen und Fremdplatzierungen vor 1981 |
+| EJPD | Eidgenössische Fachkommission für das Handelsregister Eidgenössische Migrationskommission[^114] Fachausschuss für die Begutachtung von Gesuchen für Beiträge an Modellversuche Eidgenössische Kommission für Schuldbetreibung und Konkurs Beratende Kommission für die Aufarbeitung der fürsorgerischen Zwangsmassnahmen und Fremdplatzierungen vor 1981 |
 | WBF | Beratende Kommission für Landwirtschaft Tripartite eidgenössische Kommission für Angelegenheiten der IAO Eidgenössische Arbeitskommission Eidgenössische Berufsbildungskommission Eidgenössische Kommission für Konsumentenfragen Eidgenössische Kommission für Weltraumfragen Eidgenössische Kommission für Wohnungswesen Eidgenössische Akkreditierungskommission Eidgenössische Berufsmaturitätskommission Eidgenössische Einigungsstelle zur Beilegung von kollektiven Arbeitsstreitigkeiten Eidgenössische Stipendienkommission für ausländische Studierende Fachkommission für Zolltariffragen KMU-Forum Kommission für Wirtschaftspolitik Kommission für das Beschaffungswesen Bund-Kantone Landwirtschaftlicher Forschungsrat Schweizerisches nationales FAO-Komitee Tripartite Kommission des Bundes im Rahmen der flankierenden Massnahmen zum freien Personenverkehr Eidgenössische Kommission zur Beratung des Nationalen Kontaktpunktes für die OECD-Leitsätze für multinationale Unternehmen |
 | UVEK | Eidgenössische Arbeitszeitgesetzkommission Fachkommission für die VOC-Lenkungsabgabe Kommission für Forschung im Strassenwesen |
 | VBS | Eidgenössische Kommission für Jugend- und Rekrutenbefragungen Eidgenössische Kommission für Telematik im Bereich Rettung und Sicherheit Rüstungskommission |
@@ -1327,24 +1327,25 @@ Anhang 3
 [^90]: SR 172.220.111.3
 [^91]: SR 172.021
 [^92]: SR 172.021
-[^93]: SR 235.1
-[^94]: Eingefügt durch Ziff. I der V vom 5. April 2006, in Kraft seit 1. Juni 2006 (AS 2006 1269).
+[^93]: Fassung gemäss Anhang 2 Ziff. II 14 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^94]: SR 235.1
 [^95]: Eingefügt durch Ziff. I der V vom 5. April 2006, in Kraft seit 1. Juni 2006 (AS 2006 1269).
-[^96]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
-[^97]: Eingefügt durch Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002 (AS 2002 2827).
-[^98]: Aufgehoben durch Ziff. I der V vom 21. Aug. 2002, mit Wirkung seit 1. Okt. 2002 (AS 2002 2827).
-[^99]: [AS 1991 1632, 1996 1651 Art. 22. AS 2005 4103 Art. 22]. Siehe heute die Vernehmlassungsverordnung vom 17. Aug. 2005 (SR 172.061.1).
-[^100]: Fassung gemäss Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004 (AS 2004 433).
-[^101]: SR 311.0
-[^102]: SR 351.20. Heute: BG.
-[^103]: Eingefügt durch Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004 (AS 2004 433).
-[^104]: Fassung gemäss Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004 (AS 2004 433).
-[^105]: Aufgehoben durch Ziff. I der V vom 21. Aug. 2002, mit Wirkung seit 1. Okt. 2002 (AS 2002 2827).
-[^106]: Aufgehoben durch Ziff. I der V vom 16. Jan. 2008, mit Wirkung seit 1. Febr. 2008 (AS 2008 191).
-[^107]: [AS 1971 1053]
-[^108]: [AS 1999 1757, 2002 2827 Ziff. III, 2004 4521, 2007 349 4477 Ziff. IV 7. AS 2008 5153 Art. 11]. Diese V trat am 1. Juni 1999 in Kraft.
-[^109]: AS 2008 5949
-[^110]: AS 2009 6137
-[^111]: AS 2010 3175
-[^112]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. August 2021 angepasst.
-[^113]: Die Bezeichnung der Kommission wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2016 angepasst.
+[^96]: Eingefügt durch Ziff. I der V vom 5. April 2006, in Kraft seit 1. Juni 2006 (AS 2006 1269).
+[^97]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
+[^98]: Eingefügt durch Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002 (AS 2002 2827).
+[^99]: Aufgehoben durch Ziff. I der V vom 21. Aug. 2002, mit Wirkung seit 1. Okt. 2002 (AS 2002 2827).
+[^100]: [AS 1991 1632, 1996 1651 Art. 22. AS 2005 4103 Art. 22]. Siehe heute die Vernehmlassungsverordnung vom 17. Aug. 2005 (SR 172.061.1).
+[^101]: Fassung gemäss Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004 (AS 2004 433).
+[^102]: SR 311.0
+[^103]: SR 351.20. Heute: BG.
+[^104]: Eingefügt durch Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004 (AS 2004 433).
+[^105]: Fassung gemäss Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004 (AS 2004 433).
+[^106]: Aufgehoben durch Ziff. I der V vom 21. Aug. 2002, mit Wirkung seit 1. Okt. 2002 (AS 2002 2827).
+[^107]: Aufgehoben durch Ziff. I der V vom 16. Jan. 2008, mit Wirkung seit 1. Febr. 2008 (AS 2008 191).
+[^108]: [AS 1971 1053]
+[^109]: [AS 1999 1757, 2002 2827 Ziff. III, 2004 4521, 2007 349 4477 Ziff. IV 7. AS 2008 5153 Art. 11]. Diese V trat am 1. Juni 1999 in Kraft.
+[^110]: AS 2008 5949
+[^111]: AS 2009 6137
+[^112]: AS 2010 3175
+[^113]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. August 2021 angepasst.
+[^114]: Die Bezeichnung der Kommission wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2016 angepasst.

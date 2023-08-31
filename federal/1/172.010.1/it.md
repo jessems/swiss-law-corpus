@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1999-170-20230701-it-xml-8.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1999-170-20230901-it-xml-14.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Governo e dell’Amministrazione
 
 (OLOGA)
 
-del 25 novembre 1998 (Stato 1° luglio 2023)
+del 25 novembre 1998 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -780,9 +780,9 @@ L’autorità che ordina l’inchiesta rilascia un mandato d’inchiesta scritto
 
 <sup>3</sup> L’organo d’inchiesta informa le persone estranee all’Amministrazione federale che devono essere sentite che non sono obbligate a rilasciare informazioni.
 
-###### Art. 27i Protezione dei dati personali
+###### Art. 27i[^91] Protezione dei dati personali
 
-Ogni servizio amministrativo invitato dall’organo d’inchiesta a rendere noti dati personali è tenuto, nella propria sfera di competenza, a garantire l’osservanza delle disposizioni della legge federale del 19 giugno 1992[^91] sulla protezione dei dati.
+Ogni servizio amministrativo invitato dall’organo d’inchiesta a rendere noti dati personali è tenuto, nella propria sfera di competenza, a garantire l’osservanza delle disposizioni della legge federale del 25 settembre 2020[^92] sulla protezione dei dati.
 
 ###### Art. 27j Risultati
 
@@ -796,7 +796,7 @@ Ogni servizio amministrativo invitato dall’organo d’inchiesta a rendere noti
 
 <sup>5</sup> I risultati di un’inchiesta amministrativa possono essere motivo per l’apertura di altri procedimenti, segnatamente di diritto del personale.
 
-# Capitolo 3a:[^92] Approvazione di atti legislativi dei Cantoni
+# Capitolo 3a:[^93] Approvazione di atti legislativi dei Cantoni
 
 ###### Art. 27k Presentazione (art. 61b cpv. 1 LOGA)
 
@@ -824,7 +824,7 @@ Se il caso non è controverso, il dipartimento dà la sua approvazione entro due
 
 <sup>3</sup> In caso contrario il dipartimento sottopone l’oggetto al Consiglio federale entro due mesi, proponendogli di approvare l’atto con riserva o di rifiutare l’approvazione.
 
-# Capitolo 3b:[^93] Trattati intercantonali o dei Cantoni con l’estero
+# Capitolo 3b:[^94] Trattati intercantonali o dei Cantoni con l’estero
 
 ###### Art. 27o Informazione nei confronti della Confederazione (art. 61c cpv. 1 LOGA)
 
@@ -879,7 +879,7 @@ Il Consiglio federale emana un’ordinanza sull’organizzazione di ogni diparti
 
 - a. gli obiettivi, i principi e le competenze dei dipartimenti, rispettivamente della Cancelleria federale;
 - b. gli obiettivi, i compiti e le competenze dei gruppi e degli uffici;
-- c.[^94] l’attribuzione interna ai dipartimenti delle unità amministrative decentralizzate, nonché, nella misura in cui non siano disciplinati in altro modo, i loro obiettivi, compiti e competenze.
+- c.[^95] l’attribuzione interna ai dipartimenti delle unità amministrative decentralizzate, nonché, nella misura in cui non siano disciplinati in altro modo, i loro obiettivi, compiti e competenze.
 
 ###### Art. 29 Regolamenti interni dei dipartimenti e della Cancelleria federale (art. 37 e 43 cpv. 4 LOGA)
 
@@ -890,7 +890,7 @@ I dipartimenti e la Cancelleria federale emanano propri regolamenti interni. Vi 
 - a. i principi di direzione del dipartimento, rispettivamente della Cancelleria federale;
 - b. i principi d’organizzazione del dipartimento, rispettivamente della Cancelleria federale, nella misura in cui non siano disciplinati da altre prescrizioni;
 - c. la procura a firmare;
-- d.[^95] il ricorso a consulenti esterni da parte di gruppi e uffici.
+- d.[^96] il ricorso a consulenti esterni da parte di gruppi e uffici.
 
 <sup>2</sup> Per i compiti interdipartimentali, i dipartimenti competenti, rispettivamente la Cancelleria federale possono emanare un regolamento interno comune.
 
@@ -905,11 +905,11 @@ I dipartimenti e la Cancelleria federale emanano propri regolamenti interni. Vi 
 Le istruzioni e i documenti ausiliari disciplinano segnatamente:
 
 - a. la preparazione degli affari del Consiglio federale;
-- b.[^96] ...
+- b.[^97] ...
 - c. la struttura di messaggi e rapporti del Consiglio federale alle Camere federali;
 - d. l’elaborazione e l’impostazione di atti legislativi della Confederazione;
 - e. i principi dell’attribuzione delle competenze al livello adeguato;
-- f. la procedura legislativa preliminare, nella misura in cui non sia disciplinata nell’ordinanza del 17 giugno 1991[^97] sulla procedura di consultazione;
+- f. la procedura legislativa preliminare, nella misura in cui non sia disciplinata nell’ordinanza del 17 giugno 1991[^98] sulla procedura di consultazione;
 - g. l’impiego delle risorse, segnatamente nei settori del personale, delle finanze, dell’informatica e della logistica;
 - h. la composizione e la nomina, i mandati, la procedura degli organi di stato maggiore, di pianificazione e di coordinamento, nonché i loro rapporti con il resto dell’Amministrazione;
 - i. la cura dei rapporti internazionali dell’Amministrazione federale;
@@ -918,31 +918,31 @@ Le istruzioni e i documenti ausiliari disciplinano segnatamente:
 - l. le abilitazioni del presidente della Confederazione in applicazione dell’articolo 26 capoverso 4 LOGA;
 - m. il coordinamento dell’informazione e della comunicazione.
 
-## Sezione 2: Autorizzazione a compiere atti per conto di uno Stato estero e di tribunali internazionali[^98]
+## Sezione 2: Autorizzazione a compiere atti per conto di uno Stato estero e di tribunali internazionali[^99]
 
 ###### Art. 31
 
-<sup>1</sup> Nel loro ambito, i dipartimenti e la Cancelleria federale decidono in merito alle autorizzazioni secondo l’articolo 271 numero 1 del Codice penale[^99] a compiere atti per conto di uno Stato estero.
+<sup>1</sup> Nel loro ambito, i dipartimenti e la Cancelleria federale decidono in merito alle autorizzazioni secondo l’articolo 271 numero 1 del Codice penale[^100] a compiere atti per conto di uno Stato estero.
 
-<sup>1bis</sup> L’Ufficio federale di giustizia è competente per accordare le autorizzazioni ai sensi dell’articolo 22 del Decreto federale del 21 dicembre 1995[^100] concernente la cooperazione con i tribunali internazionali incaricati del perseguimento penale delle violazioni gravi del diritto internazionale umanitario.[^101]
+<sup>1bis</sup> L’Ufficio federale di giustizia è competente per accordare le autorizzazioni ai sensi dell’articolo 22 del Decreto federale del 21 dicembre 1995[^101] concernente la cooperazione con i tribunali internazionali incaricati del perseguimento penale delle violazioni gravi del diritto internazionale umanitario.[^102]
 
 <sup>2</sup> Casi di importanza fondamentale, politica o di altro genere vanno sottoposti al Consiglio federale.
 
-<sup>3</sup> Le decisioni sono comunicate al Ministero pubblico della Confederazione e ai dipartimenti cointeressati.[^102]
+<sup>3</sup> Le decisioni sono comunicate al Ministero pubblico della Confederazione e ai dipartimenti cointeressati.[^103]
 
 ## Sezione 3: ...
 
-###### Art. 32[^103]
+###### Art. 32[^104]
 
 ## Sezione 4: ...
 
-###### Art. 33[^104]
+###### Art. 33[^105]
 
 ## Sezione 5: Diritto previgente: abrogazione
 
 ###### Art. 34
 
-Il decreto del Consiglio federale del 7 luglio 1971[^105] che dà facoltà ai Dipartimenti e alla Cancelleria federale di accordare l’autorizzazione prevista dall’articolo 271 numero 1 del Codice penale svizzero è abrogato.
+Il decreto del Consiglio federale del 7 luglio 1971[^106] che dà facoltà ai Dipartimenti e alla Cancelleria federale di accordare l’autorizzazione prevista dall’articolo 271 numero 1 del Codice penale svizzero è abrogato.
 
 ## Sezione 6: Entrata in vigore
 
@@ -950,19 +950,19 @@ Il decreto del Consiglio federale del 7 luglio 1971[^105] che dà facoltà ai Di
 
 <sup>1</sup> Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 1999.
 
-<sup>2</sup> Gli articoli 26 e 27 entrano in vigore simultaneamente all’ordinanza del 5 maggio 1999[^106] sull’organizzazione della Cancelleria federale.
+<sup>2</sup> Gli articoli 26 e 27 entrano in vigore simultaneamente all’ordinanza del 5 maggio 1999[^107] sull’organizzazione della Cancelleria federale.
 
-# Disposizione transitoria relativa alla modifica del 26 novembre 2008[^107]
+# Disposizione transitoria relativa alla modifica del 26 novembre 2008[^108]
 
 <sup>1</sup> Fino al rinnovo integrale nel 2011, i dipartimenti continuano a provvedere alle nomine sostitutive dei membri delle commissioni extraparlamentari che hanno istituito prima del 1° gennaio 2009.
 
 <sup>2</sup> Fino al rinnovo integrale nel 2011, l’articolo 8*f*sull’indicazione delle relazioni d’interesse si applica solo ai membri delle commissioni extraparlamentari neocostituite.
 
-# Disposizione transitoria della modifica del 27 novembre 2009[^108]
+# Disposizione transitoria della modifica del 27 novembre 2009[^109]
 
 Le indennità dei membri delle commissioni extraparlamentari sono adeguate quanto prima alle disposizioni della modifica del 27 novembre 2009 della presente ordinanza, ma al più tardi per l’inizio del prossimo mandato.
 
-# Disposizioni transitorie della modifica del 30 giugno 2010[^109]
+# Disposizioni transitorie della modifica del 30 giugno 2010[^110]
 
 Se l’attribuzione di un’unità amministrativa all’Amministrazione federale decentralizzata conformemente all’allegato 1 ha ripercussioni sullo statuto della cassa pensioni di tale unità, queste hanno effetto soltanto con la modifica delle pertinenti disposizioni organizzative nella legge speciale.
 
@@ -1103,7 +1103,7 @@ L’Amministrazione federale consta delle seguenti unità amministrative:
 |  |  |  |  | 2.2.1 | Schweiz Tourismus (ST) Suisse Tourisme (ST) Svizzera Turismo (ST) Svizra Turissem (ST) |
 |  |  |  |  | 2.2.2 | Schweizerische Gesellschaft für Hotelkredit (SGH) Société suisse de crédit hôtelier (SCH) Società svizzera di credito alberghiero (SCA) Societad svizra da credit d’hotel (SCH) |
 |  |  |  |  | 2.2.3 | Schweizerische Exportrisikoversicherung (SERV) Assurance suisse contre les risques à l’exportation (ASRE) Assicurazione svizzera contro i rischi delle esportazioni (ASRE) Assicuranza svizra cunter las ristgas da l’export (ASRE) |
-|  |  |  |  | 2.2.4<br>[^110] | Eidgenössische Hochschule für Berufsbildung <br>(EHB) Haute école fédérale en formation professionnelle <br>(HEFP) Scuola universitaria federale per la formazione professionale (SUFFP) Institut federal da scola auta per la furmaziun professiunala (IFFP) |
+|  |  |  |  | 2.2.4<br>[^111] | Eidgenössische Hochschule für Berufsbildung <br>(EHB) Haute école fédérale en formation professionnelle <br>(HEFP) Scuola universitaria federale per la formazione professionale (SUFFP) Institut federal da scola auta per la furmaziun professiunala (IFFP) |
 |  |  |  |  | 2.2.5 | Eidgenössische Technische Hochschule Zürich (ETHZ) Ecole polytechnique fédérale de Zürich (EPFZ) Politecnico federale di Zurigo (PFZ) Scola politecnica federala Turitg (SPFT) |
 |  |  |  |  | 2.2.6 | Eidgenössische Technische Hochschule Lausanne (ETHL) Ecole polytechnique fédérale de Lausanne (EPFL) Politecnico federale di Losanna (PFL) Scola politecnica federala Losanna (SPFL) |
 |  |  |  |  | 2.2.7 | Paul-Scherrer-Institut (PSI) Institut Paul Scherrer (PSI) Istituto Paul Scherrer (PSI) Institut Paul Scherrer (PSI) |
@@ -1314,23 +1314,24 @@ Allegato 3
 [^88]: RS 172.220.111.3
 [^89]: RS 172.021
 [^90]: RS 172.021
-[^91]: RS 235.1
-[^92]: Introdotto dal n. I dell’O del 5 apr. 2006, in vigore dal 1° giu. 2006 (RU 2006 1269).
+[^91]: Introdotto dall’all. 2 n. II 14 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^92]: RS 235.1
 [^93]: Introdotto dal n. I dell’O del 5 apr. 2006, in vigore dal 1° giu. 2006 (RU 2006 1269).
-[^94]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
-[^95]: Introdotta dal n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 2827).
-[^96]: Abrogata dal n. I dell’O del 21 ago. 2002, con effetto dal 1° ott. 2002 (RU 2002 2827).
-[^97]: [RU 1991 1632, 1996 1651 art. 22. RU 2005 4103 art. 22]. Vedi ora l’O del 17 ago. 2005 sulla consultazione (RS 172.061.1).
-[^98]: Nuovo testo giusta l’all. n. 2 dell’O del 19 dic. 2003, in vigore dal 1° feb. 2004 (RU 2004 433).
-[^99]: RS 311.0
-[^100]: RS 351.20. Ora: LF.
-[^101]: Introdotto dall’all. n. 2 dell’O del 19 dic. 2003, in vigore dal 1° feb. 2004 (RU 2004 433).
-[^102]: Nuovo testo giusta l’all. n. 2 dell’O del 19 dic. 2003, in vigore dal 1° feb. 2004 (RU 2004 433).
-[^103]: Abrogato dal n. I dell’O del 21 ago. 2002, con effetto dal 1° ott. 2002 (RU 2002 2827).
-[^104]: Abrogato dal n. I dell’O del 16 gen. 2008, con effetto dal 1° feb. 2008 (RU 2008 191).
-[^105]: [RU 1971 1053]
-[^106]: [RU 1999 1757; 2002 2827 n. III; 2004 4521; 2007 349, 4477 n. IV 7. RU 2008 5153 art. 11]. In vigore dal 1° giu. 1999.
-[^107]: RU 2008 5949
-[^108]: RU 2009 6137
-[^109]: RU 2010 3175
-[^110]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° ago. 2021.
+[^94]: Introdotto dal n. I dell’O del 5 apr. 2006, in vigore dal 1° giu. 2006 (RU 2006 1269).
+[^95]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
+[^96]: Introdotta dal n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 2827).
+[^97]: Abrogata dal n. I dell’O del 21 ago. 2002, con effetto dal 1° ott. 2002 (RU 2002 2827).
+[^98]: [RU 1991 1632, 1996 1651 art. 22. RU 2005 4103 art. 22]. Vedi ora l’O del 17 ago. 2005 sulla consultazione (RS 172.061.1).
+[^99]: Nuovo testo giusta l’all. n. 2 dell’O del 19 dic. 2003, in vigore dal 1° feb. 2004 (RU 2004 433).
+[^100]: RS 311.0
+[^101]: RS 351.20. Ora: LF.
+[^102]: Introdotto dall’all. n. 2 dell’O del 19 dic. 2003, in vigore dal 1° feb. 2004 (RU 2004 433).
+[^103]: Nuovo testo giusta l’all. n. 2 dell’O del 19 dic. 2003, in vigore dal 1° feb. 2004 (RU 2004 433).
+[^104]: Abrogato dal n. I dell’O del 21 ago. 2002, con effetto dal 1° ott. 2002 (RU 2002 2827).
+[^105]: Abrogato dal n. I dell’O del 16 gen. 2008, con effetto dal 1° feb. 2008 (RU 2008 191).
+[^106]: [RU 1971 1053]
+[^107]: [RU 1999 1757; 2002 2827 n. III; 2004 4521; 2007 349, 4477 n. IV 7. RU 2008 5153 art. 11]. In vigore dal 1° giu. 1999.
+[^108]: RU 2008 5949
+[^109]: RU 2009 6137
+[^110]: RU 2010 3175
+[^111]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° ago. 2021.
