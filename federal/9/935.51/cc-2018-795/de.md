@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/795"
 title: "Bundesgesetz vom 29. September 2017 über Geldspiele (Geldspielgesetz, BGS)"
 short: "BGS"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/795/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2018-795-20210101-de-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/795/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2018-795-20230901-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über Geldspiele
 
 (Geldspielgesetz, BGS)
 
-vom 29. September 2017 (Stand am 1. Januar 2021)
+vom 29. September 2017 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -647,7 +647,14 @@ Die Bewilligung wird erteilt, wenn die Spielbank nachweist, dass die nach dem 3.
 
 <sup>1</sup> Für die Bekämpfung und die Verfolgung von Manipulationen von Sportwettkämpfen arbeitet die interkantonale Behörde mit den Veranstalterinnen von Sportwetten, mit den Organisationen nach Artikel 64 Absatz 2 sowie mit entsprechenden Organisationen mit Sitz im Ausland zusammen.
 
-<sup>2</sup> Bei einem hinreichenden Verdacht auf Manipulation eines Sportwettkampfs kann sie namentlich Daten, einschliesslich besonders schützenswerter Personendaten über Straf- oder Verwaltungsverfahren und Persönlichkeitsprofile der Wettenden, an die Veranstalterinnen und die Organisationen weitergeben. Erweist sich der Verdacht als unbegründet, so sind die Daten umgehend zu löschen.
+<sup>2</sup>
+
+Bei einem hinreichenden Verdacht auf Manipulation eines Sportwettkampfs kann sie namentlich folgende Personendaten, einschliesslich besonders schützenswerter Personendaten über Straf- oder Verwaltungsverfahren, an die Veranstalterinnen und die Organisationen weitergeben:
+
+- a. Personendaten der Wettenden;
+- b. Personendaten, die eine Beurteilung des Wettverhaltens der betroffenen Personen bei Sportwetten erlauben.[^7]
+
+<sup>2bis</sup> Erweist sich der Verdacht als unbegründet, so sind die Daten umgehend zu löschen.[^8]
 
 <sup>3</sup> Der Bundesrat regelt den Gegenstand und die Modalitäten der Datenweitergabe an diese Organisationen.
 
@@ -659,7 +666,7 @@ Die Veranstalterinnen von Grossspielen können Personen ohne Angabe von Gründen
 
 ###### Art. 67 Geltung des Geldwäschereigesetzes
 
-<sup>1</sup> Die Spielbanken und die Veranstalterinnen von Grossspielen unterstehen dem Geldwäschereigesetz vom 10. Oktober 1997[^7] (GwG).
+<sup>1</sup> Die Spielbanken und die Veranstalterinnen von Grossspielen unterstehen dem Geldwäschereigesetz vom 10. Oktober 1997[^9] (GwG).
 
 <sup>2</sup> Der Umfang der Sorgfaltspflichten im Bereich der Bekämpfung der Geldwäscherei richtet sich nach den Gefahren und Merkmalen des Spiels und des Absatzkanals.
 
@@ -671,7 +678,7 @@ Die Veranstalterinnen von Grossspielen können Personen ohne Angabe von Gründen
 
 <sup>1</sup> Bei online durchgeführten Spielen kann die Vertragspartei bei der Aufnahme von Geschäftsbeziehungen auf der Grundlage einer Selbstdeklaration identifiziert werden.
 
-<sup>2</sup> Die Vertragspartei muss nach Artikel 3 Absatz 1 GwG[^8] identifiziert werden, wenn die monatlichen Einsätze oder die einzelnen oder in einem Monat zusammengerechneten Gewinne einen erheblichen Wert erreichen.
+<sup>2</sup> Die Vertragspartei muss nach Artikel 3 Absatz 1 GwG[^10] identifiziert werden, wenn die monatlichen Einsätze oder die einzelnen oder in einem Monat zusammengerechneten Gewinne einen erheblichen Wert erreichen.
 
 <sup>3</sup> Die ESBK legt fest, welche Werte im Bereich der Spielbankenspiele als erheblich gelten, und passt sie bei Bedarf an.
 
@@ -855,7 +862,7 @@ Die Spielbanken und die Veranstalterinnen von Grossspielen reichen der zuständi
 
 <sup>1</sup> Die ESBK und die interkantonale Behörde informieren über ihre Sperrlisten auf ihrer Website mit einem Link auf die Website der anderen Behörde.
 
-<sup>2</sup> Sie setzen die im Sinne von Artikel 4 des Fernmeldegesetzes vom 30. April 1997[^9] registrierten Fernmeldedienstanbieterinnen mittels eines einfachen und gesicherten Verfahrens über die Sperrlisten in Kenntnis.[^10]
+<sup>2</sup> Sie setzen die im Sinne von Artikel 4 des Fernmeldegesetzes vom 30. April 1997[^11] registrierten Fernmeldedienstanbieterinnen mittels eines einfachen und gesicherten Verfahrens über die Sperrlisten in Kenntnis.[^12]
 
 <sup>3</sup> Die Fernmeldedienstanbieterinnen können bei der verfügenden Behörde innert 30 Tagen ab Mitteilung nach Absatz 2 schriftlich Einsprache gegen die Verfügung erheben, wenn die Massnahme, die für die Sperrung des Zugangs zu den Angeboten erforderlich ist, aus betrieblicher oder technischer Sicht unverhältnismässig wäre.
 
@@ -987,7 +994,7 @@ Der Bundesrat regelt die Einzelheiten, namentlich:
 
 ###### Art. 101 Datenbearbeitung
 
-<sup>1</sup> Zur Erfüllung ihrer gesetzlichen Aufgaben kann die ESBK Personendaten, einschliesslich besonders schützenswerter Daten über die Gesundheit, Massnahmen der sozialen Hilfe, über administrative oder strafrechtliche Verfolgungen und Sanktionen, sowie Persönlichkeitsprofile, bearbeiten.
+<sup>1</sup> Zur Erfüllung ihrer gesetzlichen Aufgaben kann die ESBK Personendaten, einschliesslich besonders schützenswerter Daten über die Gesundheit, über Massnahmen der sozialen Hilfe, über verwaltungs- oder strafrechtliche Verfolgungen und Sanktionen, sowie Daten, die eine Beurteilung der Tätigkeit von Veranstalterinnen illegaler Geldspielangebote erlauben, bearbeiten.[^13]
 
 <sup>2</sup>
 
@@ -1005,7 +1012,7 @@ Der Bundesrat regelt die Einzelheiten der Datenbearbeitung, insbesondere:
 
 <sup>2</sup> Die ESBK und die Strafverfolgungsbehörden des Bundes, der Kantone und der Gemeinden leisten sich gegenseitig Rechts- und Amtshilfe. Soweit erforderlich und möglich koordinieren sie ihre Untersuchungen.
 
-<sup>3</sup> Erhält die ESBK Kenntnis von Verbrechen und Vergehen nach dem Strafgesetzbuch[^11] (StGB), so benachrichtigt sie die zuständigen Strafverfolgungsbehörden.
+<sup>3</sup> Erhält die ESBK Kenntnis von Verbrechen und Vergehen nach dem Strafgesetzbuch[^14] (StGB), so benachrichtigt sie die zuständigen Strafverfolgungsbehörden.
 
 <sup>4</sup> Erhält sie Kenntnis von Verletzungen dieses Gesetzes, für deren Verfolgung sie nicht zuständig ist, so benachrichtigt sie die zuständigen Strafverfolgungsbehörden sowie die interkantonale Behörde.
 
@@ -1103,9 +1110,9 @@ Die interkantonale Behörde kann zur Erfüllung ihrer Aufgaben namentlich:
 
 <sup>4</sup> Regelt das Konkordat zwischen den Kantonen das Verfahren nicht, so wendet die interkantonale Behörde das Verwaltungsverfahren des Kantons an, in dem der Verstoss begangen worden ist.
 
-###### Art. 110 Datenbearbeitung
+###### Art. 110[^15] Datenbearbeitung
 
-Zur Erfüllung ihrer gesetzlichen Aufgaben kann die interkantonale Behörde Personendaten, einschliesslich besonders schützenswerter Daten über die Gesundheit, über Massnahmen der sozialen Hilfe, über administrative oder strafrechtliche Verfolgungen und Sanktionen, sowie Persönlichkeitsprofile bearbeiten.
+Zur Erfüllung ihrer gesetzlichen Aufgaben kann die interkantonale Behörde Personendaten, einschliesslich besonders schützenswerter Daten über die Gesundheit, über Massnahmen der sozialen Hilfe, über verwaltungs- oder strafrechtliche Verfolgungen und Sanktionen, sowie Daten, die eine Beurteilung der Tätigkeit von Veranstalterinnen illegaler Geldspielangebote erlauben, bearbeiten.
 
 ###### Art. 111 Amtshilfe in der Schweiz
 
@@ -1113,7 +1120,7 @@ Zur Erfüllung ihrer gesetzlichen Aufgaben kann die interkantonale Behörde Pers
 
 <sup>2</sup> Die interkantonale Behörde und die Strafverfolgungsbehörden des Bundes, der Kantone und der Gemeinden leisten sich gegenseitig Amtshilfe.
 
-<sup>3</sup> Erhält die interkantonale Behörde Kenntnis von Verbrechen und Vergehen nach dem StGB[^12] oder von Widerhandlungen nach diesem Gesetz, so benachrichtigt sie die zuständigen Strafverfolgungsbehörden.
+<sup>3</sup> Erhält die interkantonale Behörde Kenntnis von Verbrechen und Vergehen nach dem StGB[^16] oder von Widerhandlungen nach diesem Gesetz, so benachrichtigt sie die zuständigen Strafverfolgungsbehörden.
 
 ###### Art. 112 Internationale Amtshilfe
 
@@ -1168,7 +1175,7 @@ Das Koordinationsorgan kann zur Erfüllung seiner Aufgaben:
 - a. gegenüber den Vollzugsbehörden dieses Gesetzes Empfehlungen abgeben;
 - b. Sachverständige beiziehen.
 
-<sup>2</sup> Es kann keine beschwerdefähigen Verfügungen im Sinne der Artikel 5 und 44 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^13] erlassen.
+<sup>2</sup> Es kann keine beschwerdefähigen Verfügungen im Sinne der Artikel 5 und 44 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^17] erlassen.
 
 ###### Art. 116 Arbeitsweise und Beschlussfassung
 
@@ -1322,7 +1329,7 @@ Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich:
 - c. Werbung für bewilligte Geldspiele macht, die sich an gesperrte Personen oder Minderjährige richtet;
 - d. Personen, die das gesetzliche Alter nach Artikel 72 Absätze 1 und 2 nicht erreicht haben oder gestützt auf Artikel 80 mit einer Spielsperre belegt sind, spielen lässt oder einen Gewinn, der über dem Schwellenwert im Sinne von Artikel 80 Absatz 3 liegt, an solche Personen auszahlt;
 - e. bewirkt, dass ein Reingewinn, der für gemeinnützige Zwecke bestimmt ist, nicht vollumfänglich deklariert wird;
-- f. die im 5. Kapitel 4. Abschnitt dieses Gesetzes, im 2. Kapitel des GwG[^14] und in dessen Ausführungsbestimmungen vorgesehenen Sorgfaltspflichten gegen die Geldwäscherei verletzt;
+- f. die im 5. Kapitel 4. Abschnitt dieses Gesetzes, im 2. Kapitel des GwG[^18] und in dessen Ausführungsbestimmungen vorgesehenen Sorgfaltspflichten gegen die Geldwäscherei verletzt;
 - g. einer Aufforderung der zuständigen Behörde, den ordnungsgemässen Zustand wiederherzustellen oder die Missstände zu beseitigen, nicht nachkommt;
 - h. ohne Ermächtigung der Veranstalterinnen zu gewerblichen Zwecken Teilnahmen an Lotterien und Sportwetten weiterverkauft.
 
@@ -1334,7 +1341,7 @@ Wer vorsätzlich bewirkt, dass eine Veranlagung zu Unrecht unterbleibt oder dass
 
 ###### Art. 133 Widerhandlungen in Geschäftsbetrieben
 
-<sup>1</sup> Fällt eine Busse von höchstens 100 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 des Bundesgesetzes vom 22. März 1974[^15] über das Verwaltungsstrafrecht (VStrR) strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die verhängte Strafe unverhältnismässig wären, so kann die Behörde von einer Verfolgung dieser Personen absehen und an ihrer Stelle den Geschäftsbetrieb zur Bezahlung der Busse verurteilen.
+<sup>1</sup> Fällt eine Busse von höchstens 100 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 des Bundesgesetzes vom 22. März 1974[^19] über das Verwaltungsstrafrecht (VStrR) strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die verhängte Strafe unverhältnismässig wären, so kann die Behörde von einer Verfolgung dieser Personen absehen und an ihrer Stelle den Geschäftsbetrieb zur Bezahlung der Busse verurteilen.
 
 <sup>2</sup> Die Artikel 6 und 7 VStrR gelten auch bei der Strafverfolgung durch kantonale Behörden.
 
@@ -1342,7 +1349,7 @@ Wer vorsätzlich bewirkt, dass eine Veranlagung zu Unrecht unterbleibt oder dass
 
 ###### Art. 134 Widerhandlungen im Zusammenhang mit den Spielbankenspielen und Hinterziehung der Spielbankenabgabe
 
-<sup>1</sup> Bei Widerhandlungen im Zusammenhang mit den Spielbankenspielen und bei Hinterziehung der Spielbankenabgabe ist das VStrR[^16] anwendbar.
+<sup>1</sup> Bei Widerhandlungen im Zusammenhang mit den Spielbankenspielen und bei Hinterziehung der Spielbankenabgabe ist das VStrR[^20] anwendbar.
 
 <sup>2</sup> Verfolgende Behörde ist das Sekretariat der ESBK, urteilende Behörde die ESBK.
 
@@ -1386,7 +1393,7 @@ Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
 
 ###### Art. 140 Spielbanken
 
-<sup>1</sup> Auf der Grundlage des Spielbankengesetzes vom 18. Dezember 1998[^17] erteilte Konzessionen laufen sechs Kalenderjahre nach Inkrafttreten des vorliegenden Gesetzes ab.
+<sup>1</sup> Auf der Grundlage des Spielbankengesetzes vom 18. Dezember 1998[^21] erteilte Konzessionen laufen sechs Kalenderjahre nach Inkrafttreten des vorliegenden Gesetzes ab.
 
 <sup>2</sup> Die Ausübung der mit der Konzession verliehenen Rechte und Pflichten richtet sich nach dem vorliegenden Gesetz.
 
@@ -1441,7 +1448,7 @@ Die Kantone passen ihre Gesetzgebung bis spätestens zwei Jahre nach Inkrafttret
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:[^18] <br>Art. 1–85 und 94–146: 1. Januar 2019 <br>Art. 86–93: 1. Juli 2019
+Datum des Inkrafttretens:[^22] <br>Art. 1–85 und 94–146: 1. Januar 2019 <br>Art. 86–93: 1. Juli 2019
 
 Anhang
 
@@ -1453,14 +1460,14 @@ I
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. das Bundesgesetz vom 8. Juni 1923[^19] betreffend die Lotterien und die gewerbsmässigen Wetten;
-- 2. das Spielbankengesetz vom 18. Dezember 1998[^20].
+- 1. das Bundesgesetz vom 8. Juni 1923[^23] betreffend die Lotterien und die gewerbsmässigen Wetten;
+- 2. das Spielbankengesetz vom 18. Dezember 1998[^24].
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^21]
+...[^25]
 
 [^1]: SR 101
 [^2]: BBl 2015 8387
@@ -1468,18 +1475,22 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^4]: SR 241
 [^5]: SR 220
 [^6]: SR 220
-[^7]: SR 955.0
-[^8]: SR 955.0
-[^9]: SR 784.10
-[^10]: Fassung gemäss Anhang Ziff. 7 des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^11]: SR 311.0
-[^12]: SR 311.0
-[^13]: SR 172.021
-[^14]: SR 955.0
-[^15]: SR 313.0
-[^16]: SR 313.0
-[^17]: [AS 2000 677, 2006 2197 Anhang Ziff. 133 5599 Ziff. I 15]
-[^18]: BRB vom 7. Nov. 2018
-[^19]: [BS 10 255; AS 2006 2197 Anhang Ziff. 132, 2008 3437 Ziff. II 54, 2010 1881 Anhang 1 Ziff. II 31]
-[^20]: [AS 2000 677, 2006 2197 Anhang Ziff. 133 5599 Ziff. I 15]
-[^21]: Die Änderungen können unter AS 2018 5103 konsultiert werden.
+[^7]: Fassung gemäss Anhang 1 Ziff. II 90 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^8]: Eingefügt durch Anhang 1 Ziff. II 90 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^9]: SR 955.0
+[^10]: SR 955.0
+[^11]: SR 784.10
+[^12]: Fassung gemäss Anhang Ziff. 7 des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^13]: Fassung gemäss Anhang 1 Ziff. II 90 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^14]: SR 311.0
+[^15]: Fassung gemäss Anhang 1 Ziff. II 90 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^16]: SR 311.0
+[^17]: SR 172.021
+[^18]: SR 955.0
+[^19]: SR 313.0
+[^20]: SR 313.0
+[^21]: [AS 2000 677, 2006 2197 Anhang Ziff. 133 5599 Ziff. I 15]
+[^22]: BRB vom 7. Nov. 2018
+[^23]: [BS 10 255; AS 2006 2197 Anhang Ziff. 132, 2008 3437 Ziff. II 54, 2010 1881 Anhang 1 Ziff. II 31]
+[^24]: [AS 2000 677, 2006 2197 Anhang Ziff. 133 5599 Ziff. I 15]
+[^25]: Die Änderungen können unter AS 2018 5103 konsultiert werden.

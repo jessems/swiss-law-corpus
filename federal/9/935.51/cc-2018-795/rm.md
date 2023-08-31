@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/795"
 title: "Lescha federala dals 29 da settember 2017 davart gieus per daners (Lescha da gieus per daners, LGD)"
 short: "LGD"
 lang: "rm"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/795/20210101/rm/xml/fedlex-data-admin-ch-eli-cc-2018-795-20210101-rm-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/795/20230901/rm/xml/fedlex-data-admin-ch-eli-cc-2018-795-20230901-rm-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart gieus per daners
 
 (Lescha da gieus per daners, LGD)
 
-dals 29 da settember 2017 (versiun dal 1. da schaner 2021)
+dals 29 da settember 2017 (versiun dal 1. da settember 2023)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -521,7 +521,7 @@ Sch’il post da revisiun constatescha violaziuns da la lescha u autras irregula
 
 ###### Art. 51 Elavuraziun da datas
 
-Per proteger ils giugaders cunter in gieu excessiv sco er per cumbatter la criminalitad e la lavada da daners suspectus dastgan ils casinos ed ils organisaturs da gieus da gronda extensiun elavurar datas da persunas, inclusiv las datas persunalas spezialmain sensiblas.
+Per proteger ils giugaders cunter in gieu excessiv sco er per cumbatter la criminalitad e la lavada da daners suspectus dastgan ils casinos ed ils organisaturs da gieus da gronda extensiun elavurar datas persunalas, inclusiv datas persunalas spezialmain sensiblas.
 
 ## 2. secziun Manaschi da gieus da casino
 
@@ -649,7 +649,14 @@ La permissiun vegn concedida, sch’il casino cumprova che las permissiuns ch’
 
 <sup>1</sup> Per cumbatter e per persequitar manipulaziuns da concurrenzas da sport collavura l’autoritad interchantunala cun ils organisaturs da scumessas da sport, cun las organisaziuns tenor l’artitgel 64 alinea 2 sco er cun las organisaziuns correspundentas cun sedia a l’exteriur.
 
-<sup>2</sup> En cas d’in suspect suffizient da manipulaziun d’ina concurrenza da sport po ella consegnar als organisaturs ed a las organisaziuns en spezial datas, inclusiv datas persunalas spezialmain sensiblas davart proceduras penalas u administrativas e profils da persunalitad dals scumettents. Sch’i sa mussa ch’il suspect n’è betg motivà, ston las datas vegnir stizzadas immediatamain.
+<sup>2</sup>
+
+En cas d’in suspect suffizient da manipulaziun d’ina concurrenza da sport po ella consegnar als organisaturs ed a las organisaziuns en spezial las suandantas datas persunalas, inclusiv datas persunalas spezialmain sensiblas davart proceduras penalas u administrativas:
+
+- a. datas persunalas dals scumettents;
+- b. datas persunalas che permettan da giuditgar il cumportament da las persunas pertutgadas a chaschun da scumessas da sport.[^7]
+
+<sup>2bis</sup> Sch’i sa mussa ch’il suspect n’è betg motivà, ston las datas vegnir stizzadas immediatamain.[^8]
 
 <sup>3</sup> Il Cussegl federal regla l’object e las modalitads da la consegna da las datas a questas organisaziuns.
 
@@ -661,7 +668,7 @@ Ils organisaturs da gieus da gronda extensiun pon refusar a persunas la particip
 
 ###### Art. 67 Valaivladad da la Lescha davart la lavada da daners suspectus
 
-<sup>1</sup> Ils casinos ed ils organisaturs da gieus da gronda extensiun suttastattan a la Lescha dals 10 d’october 1997[^7] davart la lavada da daners suspectus (LLDS).
+<sup>1</sup> Ils casinos ed ils organisaturs da gieus da gronda extensiun suttastattan a la Lescha dals 10 d’october 1997[^9] davart la lavada da daners suspectus (LLDS).
 
 <sup>2</sup> La dimensiun da l’obligaziun d’avair quità en il sectur dal cumbat cunter la lavada da daners suspectus sa drizza tenor ils privels e tenor las caracteristicas dal gieu e dal chanal da vendita.
 
@@ -673,7 +680,7 @@ Ils organisaturs da gieus da gronda extensiun pon refusar a persunas la particip
 
 <sup>1</sup> En cas da gieus realisads online po la part contractanta vegnir identifitgada sin basa d’ina autodecleraziun, cur ch’ella etablescha relaziuns da fatschenta.
 
-<sup>2</sup> La part contractanta sto vegnir identifitgada tenor l’artitgel 3 alinea 1 LLDS[^8], sche las messas mensilas u sch’ils gudogns singuls u sche la summa mensila dals gudogns cuntanschan ina valur considerabla.
+<sup>2</sup> La part contractanta sto vegnir identifitgada tenor l’artitgel 3 alinea 1 LLDS[^10], sche las messas mensilas u sch’ils gudogns singuls u sche la summa mensila dals gudogns cuntanschan ina valur considerabla.
 
 <sup>3</sup> La CFBG fixescha, tge valurs che valan sco considerablas en il sectur dals gieus da casino, ed adatta quellas en cas da basegn.
 
@@ -857,7 +864,7 @@ Ils casinos ed ils organisaturs da gieus da gronda extensiun tramettan mintga on
 
 <sup>1</sup> La CFBG e l’autoritad interchantunala infurmeschan davart las glistas da purschidas da gieu bloccadas sin lur paginas d’internet cun in link a la pagina d’internet da l’autra autoritad.
 
-<sup>2</sup> Ellas infurmeschan ils purschiders da servetschs da telecommunicaziun ch’èn registrads en il senn da l’artitgel 4 da la Lescha da telecommunicaziun dals 30 d’avrigl 1997[^9] a maun d’ina procedura simpla e segira davart las glistas da purschidas da gieu bloccadas.[^10]
+<sup>2</sup> Ellas infurmeschan ils purschiders da servetschs da telecommunicaziun ch’èn registrads en il senn da l’artitgel 4 da la Lescha da telecommunicaziun dals 30 d’avrigl 1997[^11] a maun d’ina procedura simpla e segira davart las glistas da purschidas da gieu bloccadas.[^12]
 
 <sup>3</sup> Ils purschiders da servetschs da telecommunicaziun pon far protesta en scrit cunter la disposiziun tar l’autoritad disponenta entaifer 30 dis a partir da la communicaziun tenor l’alinea 2, sche la mesira ch’è necessaria per bloccar l’access a las purschidas fiss sproporziunada or dal puntg da vista dal manaschi e da la tecnica.
 
@@ -989,13 +996,13 @@ Il Cussegl federal regla ils detagls, en spezial:
 
 ###### Art. 101 Elavuraziun da datas
 
-<sup>1</sup> Per ademplir sias incumbensas legalas po la CFBG elavurar datas da persunas, inclusiv las datas da persunas spezialmain sensiblas davart la sanadad, davart mesiras da l’agid social, davart persecuziuns e sancziuns administrativas u penalas sco er profils da persunalitad.
+<sup>1</sup> Per ademplir sias incumbensas legalas po la CFBG elavurar datas persunalas, inclusiv datas persunalas spezialmain sensiblas davart la sanadad, davart mesiras da l’agid social, davart persecuziuns e sancziuns administrativas u penalas, sco er datas che permettan da giuditgar l’activitad dals organisaturs da purschidas da gieus per daners illegals.[^13]
 
 <sup>2</sup>
 
 Il Cussegl federal regla ils detagls da l’elavuraziun da datas, en spezial:
 
-- a. las categorias da persunas, davart las qualas vegnan registradas datas, e per mintgina da questas categorias las categorias da datas da persunas che dastgan vegnir elavuradas;
+- a. las categorias da persunas, davart las qualas vegnan registradas datas, e per mintgina da questas categorias las categorias da datas persunalas che dastgan vegnir elavuradas;
 - b. il catalog da las datas spezialmain sensiblas;
 - c. las autorisaziuns d’access;
 - d. la durada d’archivaziun e la destrucziun da las datas;
@@ -1003,17 +1010,17 @@ Il Cussegl federal regla ils detagls da l’elavuraziun da datas, en spezial:
 
 ###### Art. 102 Agid uffizial ed assistenza giudiziala en Svizra
 
-<sup>1</sup> La CFBG e las autoritads administrativas da la Confederaziun, dals chantuns e da las vischnancas sa sustegnan vicendaivlamain e communitgeschan – sin dumonda – ina a l’autra las infurmaziuns necessarias per ademplir lur incumbensas legalas respectivas, inclusiv las datas spezialmain sensiblas.
+<sup>1</sup> La CFBG e las autoritads administrativas da la Confederaziun, dals chantuns e da las vischnancas sa sustegnan vicendaivlamain e communitgeschan – sin dumonda – ina a l’autra las infurmaziuns necessarias per ademplir lur incumbensas legalas respectivas, inclusiv datas spezialmain sensiblas.
 
 <sup>2</sup> La CFBG e las autoritads da persecuziun penala da la Confederaziun, dals chantuns e da las vischnancas prestan ina a l’autra assistenza giudiziala ed agid uffizial. Sche necessari e pussaivel coordineschan ellas lur investigaziuns.
 
-<sup>3</sup> Sche la CFBG ha enconuschientscha da crims e delicts tenor il Cudesch penal (CP)[^11], infurmescha ella las autoritads da persecuziun penala cumpetentas.
+<sup>3</sup> Sche la CFBG ha enconuschientscha da crims e delicts tenor il Cudesch penal (CP)[^14], infurmescha ella las autoritads da persecuziun penala cumpetentas.
 
 <sup>4</sup> Sch’ella ha enconuschientscha da violaziuns da questa lescha e sch’ella n’è betg cumpetenta per la persecuziun da quellas, infurmescha ella las autoritads da persecuziun penala cumpetentas sco er l’autoritad interchantunala.
 
 ###### Art. 103 Agid uffizial internaziunal
 
-<sup>1</sup> La CFBG po supplitgar las autoritads estras cumpetentas da dar infurmaziuns necessarias per ademplir lur incumbensas legalas respectivas, inclusiv las datas spezialmain sensiblas.
+<sup>1</sup> La CFBG po supplitgar las autoritads estras cumpetentas da dar infurmaziuns necessarias per ademplir lur incumbensas legalas respectivas, inclusiv datas spezialmain sensiblas.
 
 <sup>2</sup>
 
@@ -1105,25 +1112,25 @@ Per ademplir sias incumbensas po l’autoritad interchantunala particularmain:
 
 <sup>4</sup> Sch’il concordat tranter ils chantuns na regla betg la procedura, applitgescha l’autoritad interchantunala la procedura administrativa da quel chantun, en il qual la cuntravenziun è vegnida commessa.
 
-###### Art. 110 Elavuraziun da datas
+###### Art. 110[^15] Elavuraziun da datas
 
-Per ademplir sias incumbensas legalas po l’autoritad interchantunala elavurar datas da persunas, inclusiv las datas da persunas spezialmain sensiblas davart la sanadad, davart mesiras da l’agid social, davart persecuziuns e sancziuns administrativas u penalas sco er profils da persunalitad.
+Per ademplir sias incumbensas legalas po l’autoritad interchantunala elavurar datas persunalas, inclusiv datas persunalas spezialmain sensiblas davart la sanadad, davart mesiras da l’agid social, davart persecuziuns e sancziuns administrativas u penalas, sco er datas che permettan da giuditgar l’activitad dals organisaturs da purschidas da gieus per daners illegals.
 
 ###### Art. 111 Agid uffizial en Svizra
 
-<sup>1</sup> L’autoritad interchantunala e las autoritads administrativas da la Confederaziun, dals chantuns e da las vischnancas sa sustegnan vicendaivlamain e communitgeschan – sin dumonda – ina a l’autra las infurmaziuns necessarias per ademplir lur incumbensas legalas respectivas, inclusiv las datas spezialmain sensiblas.
+<sup>1</sup> L’autoritad interchantunala e las autoritads administrativas da la Confederaziun, dals chantuns e da las vischnancas sa sustegnan vicendaivlamain e communitgeschan – sin dumonda – ina a l’autra las infurmaziuns necessarias per ademplir lur incumbensas legalas respectivas, inclusiv datas spezialmain sensiblas.
 
 <sup>2</sup> L’autoritad interchantunala e las autoritads da persecuziun penala da la Confederaziun, dals chantuns e da las vischnancas prestan ina a l’autra agid uffizial.
 
-<sup>3</sup> Sche l’autoritad interchantunala ha enconuschientscha da crims e da delicts tenor il CP[^12] u da cuntravenziuns tenor questa lescha, infurmescha ella las autoritads da persecuziun penala cumpetentas.
+<sup>3</sup> Sche l’autoritad interchantunala ha enconuschientscha da crims e da delicts tenor il CP[^16] u da cuntravenziuns tenor questa lescha, infurmescha ella las autoritads da persecuziun penala cumpetentas.
 
 ###### Art. 112 Agid uffizial internaziunal
 
-<sup>1</sup> L’autoritad interchantunala po supplitgar las autoritads estras cumpetentas da dar infurmaziuns necessarias per ademplir sias incumbensas legalas, inclusiv las datas spezialmain sensiblas.
+<sup>1</sup> L’autoritad interchantunala po supplitgar las autoritads estras cumpetentas da dar infurmaziuns necessarias per ademplir sias incumbensas legalas, inclusiv datas spezialmain sensiblas.
 
 <sup>2</sup>
 
-Ella po transmetter a las autoritads estras cumpetentas per ils gieus per daners infurmaziuns, inclusiv las datas spezialmain sensiblas, sche las suandantas premissas èn ademplidas:
+Ella po transmetter a las autoritads estras cumpetentas per ils gieus per daners infurmaziuns, inclusiv datas spezialmain sensiblas, sche las suandantas premissas èn ademplidas:
 
 - a. l’autoritad estra dovra las infurmaziuns exclusivamain en ina procedura administrativa che stat en connex cun ils gieus per daners;
 - b. ella è liada al secret d’uffizi;
@@ -1170,7 +1177,7 @@ Per ademplir sias incumbensas po l’organ da coordinaziun:
 - a. far recumandaziuns envers las autoritads executivas da questa lescha;
 - b. consultar experts.
 
-<sup>2</sup> El na po decretar naginas disposiziuns contestablas en il senn dals artitgels 5 e 44 da la Lescha federala dals 20 da december 1968[^13] davart la procedura administrativa.
+<sup>2</sup> El na po decretar naginas disposiziuns contestablas en il senn dals artitgels 5 e 44 da la Lescha federala dals 20 da december 1968[^17] davart la procedura administrativa.
 
 ###### Art. 116 Moda da lavurar e decisiun
 
@@ -1324,7 +1331,7 @@ Cun ina multa fin 500 000 francs vegn chastià, tgi che fa intenziunadamain il s
 - c. far reclama per gieus per daners permess, drizzond la reclama a persunas exclusas dals gieus u a persunas minorennas;
 - d. lascha giugar persunas che n’han betg cuntanschì la vegliadetgna legala tenor l’artitgel 72 alineas 1 e 2 u ch’èn exclusas dals gieus sin basa da l’artitgel 80 u paja ora a talas persunas in gudogn che surpassa la limita en il senn da l’artitgel 80 alinea 3;
 - e. procura ch’in gudogn net destinà ad intents d’utilitad publica na vegn betg declerà cumplainamain;
-- f. violescha las obligaziuns d’avair quità en il rom dal cumbat cunter la lavada da daners previsas en la 4. secziun dal 5. chapitel da questa lescha, en il 2. chapitel da la LLDS[^14] ed en sias disposiziuns executivas;
+- f. violescha las obligaziuns d’avair quità en il rom dal cumbat cunter la lavada da daners previsas en la 4. secziun dal 5. chapitel da questa lescha, en il 2. chapitel da la LLDS[^18] ed en sias disposiziuns executivas;
 - g. na resguarda betg in cumond da l’autoritad cumpetenta da restabilir il stadi legal u d’eliminar las irregularitads;
 - h. revenda participaziuns a lottarias ed a scumessas da sport per intents commerzials senza l’autorisaziun da l’organisatur.
 
@@ -1336,7 +1343,7 @@ Tgi che procura intenziunadamain ch’ina taxaziun vegn tralaschada nungiustifit
 
 ###### Art. 133 Cuntravenziuns commessas en interpresas
 
-<sup>1</sup> Sch’ina multa da maximalmain 100 000 francs vegn en consideraziun e sche la retschertga da las persunas chastiablas tenor l’artitgel 6 da la Lescha federala dals 22 da mars 1974[^15] davart il dretg penal administrativ (DPA) pretendess mesiras d’inquisiziun che fissan sproporziunadas en vista al chasti pronunzià, po l’autoritad desister da persequitar questas persunas e sentenziar – empè dad ellas – l’interpresa da pajar la multa.
+<sup>1</sup> Sch’ina multa da maximalmain 100 000 francs vegn en consideraziun e sche la retschertga da las persunas chastiablas tenor l’artitgel 6 da la Lescha federala dals 22 da mars 1974[^19] davart il dretg penal administrativ (DPA) pretendess mesiras d’inquisiziun che fissan sproporziunadas en vista al chasti pronunzià, po l’autoritad desister da persequitar questas persunas e sentenziar – empè dad ellas – l’interpresa da pajar la multa.
 
 <sup>2</sup> Ils artitgels 6 e 7 DPA valan er per la persecuziun penala tras las autoritads chantunalas.
 
@@ -1344,7 +1351,7 @@ Tgi che procura intenziunadamain ch’ina taxaziun vegn tralaschada nungiustifit
 
 ###### Art. 134 Cuntravenziuns en connex cun ils gieus da casino ed omissiun da la taxa sin casinos
 
-<sup>1</sup> En cas da cuntravenziuns en connex cun ils gieus da casino ed en cas d’omissiun da la taxa sin casinos è applitgabla la DPA[^16].
+<sup>1</sup> En cas da cuntravenziuns en connex cun ils gieus da casino ed en cas d’omissiun da la taxa sin casinos è applitgabla la DPA[^20].
 
 <sup>2</sup> L’autoritad da persecuziun è il secretariat da la CFBG, l’autoritad giuditganta è la CFBG.
 
@@ -1388,7 +1395,7 @@ L’aboliziun e la midada d’auters decrets vegnan regladas en l’agiunta.
 
 ###### Art. 140 Casinos
 
-<sup>1</sup> Concessiuns attribuidas sin basa da la Lescha dals 18 da december 1998[^17] davart las bancas da gieu scadan 6 onns chalendars suenter l’entrada en vigur da questa lescha.
+<sup>1</sup> Concessiuns attribuidas sin basa da la Lescha dals 18 da december 1998[^21] davart las bancas da gieu scadan 6 onns chalendars suenter l’entrada en vigur da questa lescha.
 
 <sup>2</sup> L’execuziun dals dretgs e da las obligaziuns surdads cun la concessiun sa drizza tenor questa lescha.
 
@@ -1443,7 +1450,7 @@ Entaifer maximalmain 2 onns suenter l’entrada en vigur da questa lescha adatta
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur:[^18]<br>Art. 1–85 e 94–146: 1. da schaner 2019<br>Art. 86–93: 1. da fanadur 2019
+Data da l’entrada en vigur:[^22]<br>Art. 1–85 e 94–146: 1. da schaner 2019<br>Art. 86–93: 1. da fanadur 2019
 
 Agiunta
 
@@ -1455,14 +1462,14 @@ I
 
 Ils suandants decrets vegnan abolids:
 
-- 1. la Lescha federala dals 8 da zercladur 1923[^19] davart las lottarias e las scumessas professiunalas;
-- 2. la Lescha dals 18 da december 1998[^20] davart las bancas da gieu.
+- 1. la Lescha federala dals 8 da zercladur 1923[^23] davart las lottarias e las scumessas professiunalas;
+- 2. la Lescha dals 18 da december 1998[^24] davart las bancas da gieu.
 
 II
 
 Ils decrets qua sutvart vegnan midads sco suonda:
 
-…[^21]
+…[^25]
 
 [^1]: SR 101
 [^2]: BBl 2015 8387
@@ -1470,18 +1477,22 @@ Ils decrets qua sutvart vegnan midads sco suonda:
 [^4]: SR 241
 [^5]: SR 220
 [^6]: SR 220
-[^7]: SR 955.0
-[^8]: SR 955.0
-[^9]: SR 784.10
-[^10]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 22 da mars 2019, en vigur dapi il 1. da schan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^11]: SR 311.0
-[^12]: SR 311.0
-[^13]: SR 172.021
-[^14]: SR 955.0
-[^15]: SR 313.0
-[^16]: SR 313.0
-[^17]: [AS 2000 677, 2006 2197 agiunta cifra 133 5599 cifra I 15]
-[^18]: COCF dals 7 da nov. 2018.
-[^19]: [BS 10 255; AS 2006 2197 agiunta cifra 132, 2008 3437 cifra II 54, 2010 1881 agiunta 1 cifra II 31]
-[^20]: [AS 2000 677, 2006 2197 agiunta cifra 133 5599 cifra I 15]
-[^21]: Las midadas pon vegnir consultadas en la AS 2018 5103.
+[^7]: Versiun tenor la cifra II 90 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^8]: Integrà tras la cifra II 90 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^9]: SR 955.0
+[^10]: SR 955.0
+[^11]: SR 784.10
+[^12]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 22 da mars 2019, en vigur dapi il 1. da schan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^13]: Versiun tenor la cifra II 90 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^14]: SR 311.0
+[^15]: Versiun tenor la cifra II 90 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^16]: SR 311.0
+[^17]: SR 172.021
+[^18]: SR 955.0
+[^19]: SR 313.0
+[^20]: SR 313.0
+[^21]: [AS 2000 677; 2006 2197 agiunta cifra 133, 5599 cifra I 15]
+[^22]: COCF dals 7 da nov. 2018.
+[^23]: [BS 10 255; AS 2006 2197 agiunta cifra 132, 2008 3437 cifra II 54, 2010 1881 agiunta 1 cifra II 31]
+[^24]: [AS 2000 677; 2006 2197 agiunta cifra 133, 5599 cifra I 15]
+[^25]: Las midadas pon vegnir consultadas en la AS 2018 5103.
