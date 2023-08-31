@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/227"
 title: "Bundesgesetz vom 7. Oktober 2005 über den eidgenössischen Finanzhaushalt (Finanzhaushaltgesetz, FHG)"
 short: "FHG"
 lang: "de"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20230201/de/xml/fedlex-data-admin-ch-eli-cc-2006-227-20230201-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2006-227-20230901-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über den eidgenössischen Finanzhaushalt
 
 (Finanzhaushaltgesetz, FHG)
 
-vom 7. Oktober 2005 (Stand am 1. Februar 2023)
+vom 7. Oktober 2005 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -797,7 +797,7 @@ Die SKB kann die Kontobeziehung insbesondere auflösen, wenn:
 
 <sup>1</sup>
 
-Die SKB bearbeitet in Papierform und in einem Informationssystem die Daten, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofile, ihrer Kundinnen und Kunden, die sie zur Erfüllung ihrer Aufgabe benötigt, namentlich um:
+Die SKB bearbeitet in Papierform und in einem Informationssystem die Daten, einschliesslich besonders schützenswerter Personendaten, ihrer Kundinnen und Kunden, die sie zur Erfüllung ihrer Aufgabe benötigt, namentlich um:[^64]
 
 - a. die Konten zu führen;
 - b. den Zahlungsverkehr abzuwickeln; und
@@ -805,9 +805,9 @@ Die SKB bearbeitet in Papierform und in einem Informationssystem die Daten, eins
 
 <sup>2</sup> Die Angestellten der SKB und die mit dem technischen Betrieb, der Abwicklung des Zahlungsverkehrs und der Datenerfassung beauftragten Dritten erhalten Zugriff auf das Informationssystem, soweit es für die Erfüllung ihrer Aufgaben notwendig ist.
 
-<sup>3</sup> Die Angestellten der SKB können für die Erfüllung ihrer Aufgaben Personendaten, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofile, an ihre direkten Vorgesetzten weitergeben, auch wenn diese nicht Angestellte der SKB sind.
+<sup>3</sup> Die Angestellten der SKB können für die Erfüllung ihrer Aufgaben Personendaten, einschliesslich besonders schützenswerter Personendaten, an ihre direkten Vorgesetzten weitergeben, auch wenn diese nicht Angestellte der SKB sind.[^65]
 
-<sup>4</sup> Die SKB tauscht regelmässig Personendaten zur Abklärung der Kontoberechtigung und zur Erfüllung der Pflichten nach dem Geldwäschereigesetz vom 10. Oktober 1997[^64] mit dem Eidgenössischen Personalamt, weiteren Arbeitgebern der Kundinnen und Kunden sowie mit PUBLICA aus. Der Datenaustausch findet gegenseitig statt.
+<sup>4</sup> Die SKB tauscht regelmässig Personendaten zur Abklärung der Kontoberechtigung und zur Erfüllung der Pflichten nach dem Geldwäschereigesetz vom 10. Oktober 1997[^66] mit dem Eidgenössischen Personalamt, weiteren Arbeitgebern der Kundinnen und Kunden sowie mit PUBLICA aus. Der Datenaustausch findet gegenseitig statt.
 
 <sup>5</sup> Die SKB ist verantwortlich für den Schutz der Daten und die Sicherheit des Informationssystems.
 
@@ -847,27 +847,25 @@ Er bestimmt insbesondere:
 - c. die Abschreibungsmethoden und -sätze;
 - d. die Unterarten der Voranschlags- und Verpflichtungskredite.
 
-###### Art. 63a[^65] Evaluation des neuen Führungsmodells des Bundes
+###### Art. 63a[^67] Evaluation des neuen Führungsmodells des Bundes
 
 Der Bundesrat legt der Bundesversammlung spätestens sechs Jahre nach Inkrafttreten der Änderung vom 26. September 2014 einen Evaluationsbericht zur Umsetzung und Wirksamkeit des neuen Führungsmodells des Bundes vor.
 
 ###### Art. 64 Aufhebung bisherigen Rechts
 
-Das Finanzhaushaltgesetz vom 6. Oktober 1989[^66] wird aufgehoben.
+Das Finanzhaushaltgesetz vom 6. Oktober 1989[^68] wird aufgehoben.
 
 ###### Art. 65 Änderung bisherigen Rechts
 
-Die nachstehenden Bundesgesetze werden wie folgt geändert:
+…[^69]
 
-…[^67]
-
-###### Art. 66[^68] Übergangsbestimmungen zur Änderung vom 20. März 2009
+###### Art. 66[^70] Übergangsbestimmungen zur Änderung vom 20. März 2009
 
 <sup>1</sup> Beim Inkrafttreten dieser Änderung reduziert sich der Stand des Ausgleichskontos nach Artikel 16 Absatz 2 um eine Milliarde Franken.
 
 <sup>2</sup> Artikel 17*a* ist auf alle ausserordentlichen Einnahmen und Ausgaben des beim Inkrafttreten dieser Änderung laufenden Rechnungsjahres anwendbar.
 
-###### Art. 66a[^69] Übergangsbestimmungen zur Änderung vom 26. September 2014
+###### Art. 66a[^71] Übergangsbestimmungen zur Änderung vom 26. September 2014
 
 <sup>1</sup>
 
@@ -878,12 +876,12 @@ Das bisherige Recht bleibt anwendbar auf:
 
 <sup>2</sup>
 
-Der Bundesrat verlängert die Ende 2015 auslaufenden Leistungsaufträge bis zum Inkrafttreten dieser Änderung für Verwaltungseinheiten, die nach Artikel 44 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^70] (RVOG) mit Leistungsauftrag und Globalbudget geführt werden. Er kann bei der Verlängerung:
+Der Bundesrat verlängert die Ende 2015 auslaufenden Leistungsaufträge bis zum Inkrafttreten dieser Änderung für Verwaltungseinheiten, die nach Artikel 44 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^72] (RVOG) mit Leistungsauftrag und Globalbudget geführt werden. Er kann bei der Verlängerung:
 
 - a. die Leistungsaufträge an die veränderten Bedingungen anpassen;
 - b. auf die in Artikel 44 Absatz 3 RVOG vorgesehene Konsultation der zuständigen parlamentarischen Kommissionen verzichten.
 
-###### Art. 66b[^71] Übergangsbestimmung zur Änderung vom 19. Juni 2015
+###### Art. 66b[^73] Übergangsbestimmung zur Änderung vom 19. Juni 2015
 
 <sup>1</sup>
 
@@ -894,13 +892,13 @@ Das bisherige Recht bleibt anwendbar auf:
 
 <sup>2</sup> Die Bundesversammlung korrigiert den Stand des Ausgleichskontos nach Artikel 16 Absatz 2 mit der Staatsrechnung 2016 um die in den Jahren 2007 bis 2016 kumulierte Abweichung gegenüber einer periodengerechten Erfassung der Agios und Disagios aus Bundesanleihen.
 
-###### Art. 66c[^72] Übergangsbestimmungen zur Änderung vom 19. März 2021
+###### Art. 66c[^74] Übergangsbestimmungen zur Änderung vom 19. März 2021
 
 <sup>1</sup> Die Bundesversammlung korrigiert den Stand des Ausgleichskontos nach Artikel 16 Absatz 2 mit der ersten Staatsrechnung nach Inkrafttreten der Änderung vom 19. März 2021. Der Umfang der Korrektur ergibt sich aus der Abweichung zwischen dem Betrag aus den bisherigen Verbuchungen und dem ermittelten Betrag, der sich bei einer Anwendung des neuen Rechts ab 2007 ergeben hätte.
 
 <sup>2</sup> Die Bundesversammlung korrigiert den Stand des Amortisationskontos nach Artikel 17*a* Absatz 1 mit der ersten Staatsrechnung nach Inkrafttreten dieser Änderung. Der Umfang der Korrektur ergibt sich aus der Abweichung zwischen dem Betrag aus den bisherigen Verbuchungen und dem ermittelten Betrag, der sich bei einer Anwendung des neuen Rechts ab 2010 ergeben hätte.
 
-###### Art. 66d[^73] Übergangsbestimmung zur Änderung vom 30. September 2022
+###### Art. 66d[^75] Übergangsbestimmung zur Änderung vom 30. September 2022
 
 Artikel 17*e* Absatz 1 findet erstmals auf den Rechnungsabschluss 2022 Anwendung.
 
@@ -910,7 +908,7 @@ Artikel 17*e* Absatz 1 findet erstmals auf den Rechnungsabschluss 2022 Anwendung
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Mai 2006[^74] <br>Art. 55: 1. Januar 2009[^75] <br>Art. 41: 1. Januar 2011[^76]
+Datum des Inkrafttretens: 1. Mai 2006[^76] <br>Art. 55: 1. Januar 2009[^77] <br>Art. 41: 1. Januar 2011[^78]
 
 [^1]: SR 101
 [^2]: BBl 2005 5
@@ -975,16 +973,18 @@ Datum des Inkrafttretens: 1. Mai 2006[^74] <br>Art. 55: 1. Januar 2009[^75] <br>
 [^61]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
 [^62]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
 [^63]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
-[^64]: SR 955.0
-[^65]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^66]: [AS 1990 985; 1995 836 Ziff. II; 1996 3042; 1997 2022 Anhang Ziff. 2, 2465 Anhang Ziff. 11; 1998 1202 Art. 7 Ziff. 3; 2847 Anhang Ziff. 5; 1999 3131; 2000 273 Anhang Ziff. 7; 2001 707 Art. 31 Ziff. 2; 2002 2471;2003 535, 3543 Anhang Ziff. II 7, 4265, 5191, 2004 1633 Ziff. I 6, 1985 Anhang Ziff. II 3, 2143]
-[^67]: Die Änderungen können unter AS 2006 1275 konsultiert werden.
-[^68]: Fassung gemäss Ziff. I des BG vom 20. März 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5941; BBl 2008 8491).
-[^69]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^70]: SR 172.010
-[^71]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
-[^72]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349).
-[^73]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2022 (Abbau der coronabedingten Verschuldung), in Kraft seit 1. Febr. 2023 (AS 2023 29; BBl 2022 943).
-[^74]: BRB vom 5. April 2006
-[^75]: V vom 5. Dez. 2008 (AS 2008 6453).
-[^76]: V vom 13. Okt. 2010 (AS 2010 5011).
+[^64]: Fassung gemäss Anhang 1 Ziff. II 46 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^65]: Fassung gemäss Anhang 1 Ziff. II 46 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^66]: SR 955.0
+[^67]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
+[^68]: [AS 1990 985; 1995 836 Ziff. II; 1996 3042; 1997 2022 Anhang Ziff. 2, 2465 Anhang Ziff. 11; 1998 1202 Art. 7 Ziff. 3; 2847 Anhang Ziff. 5; 1999 3131; 2000 273 Anhang Ziff. 7; 2001 707 Art. 31 Ziff. 2; 2002 2471;2003 535, 3543 Anhang Ziff. II 7, 4265, 5191, 2004 1633 Ziff. I 6, 1985 Anhang Ziff. II 3, 2143]
+[^69]: Die Änderungen können unter AS 2006 1275 konsultiert werden.
+[^70]: Fassung gemäss Ziff. I des BG vom 20. März 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5941; BBl 2008 8491).
+[^71]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
+[^72]: SR 172.010
+[^73]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
+[^74]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349).
+[^75]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2022 (Abbau der coronabedingten Verschuldung), in Kraft seit 1. Febr. 2023 (AS 2023 29; BBl 2022 943).
+[^76]: BRB vom 5. April 2006
+[^77]: V vom 5. Dez. 2008 (AS 2008 6453).
+[^78]: V vom 13. Okt. 2010 (AS 2010 5011).
