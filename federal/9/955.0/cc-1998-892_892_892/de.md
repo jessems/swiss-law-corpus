@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892"
 title: "Bundesgesetz vom 10. Oktober 1997 über die Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung (Geldwäschereigesetz, GwG)"
 short: "GwG"
 lang: "de"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20230123/de/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20230123-de-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20230901-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Bekämpfung der Geldwäscherei und der <br>Terrorismus
 
 (Geldwäschereigesetz, GwG)[^1]
 
-vom 10. Oktober 1997 (Stand am 23. Januar 2023)
+vom 10. Oktober 1997 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -563,7 +563,7 @@ Sie erstatten der Meldestelle unverzüglich Meldung, wenn sie den begründeten V
 
 ###### Art. 28[^168] Entzug der Anerkennung
 
-<sup>1</sup> Die FINMA entzieht einer Selbstregulierungsorganisation auf Grund von Artikel 37 FINMAG [^169] die Anerkennung nicht ohne vorgängige Androhung.
+<sup>1</sup> Die FINMA entzieht einer Selbstregulierungsorganisation auf Grund von Artikel 37 FINMAG[^169] die Anerkennung nicht ohne vorgängige Androhung.
 
 <sup>2</sup> Wird einer Selbstregulierungsorganisation die Anerkennung entzogen, so müssen die ihr angeschlossenen Finanzintermediäre innerhalb von zwei Monaten ein Gesuch um Anschluss an eine andere Selbstregulierungsorganisation einreichen.[^170]
 
@@ -577,27 +577,27 @@ Sie erstatten der Meldestelle unverzüglich Meldung, wenn sie den begründeten V
 
 <sup>1</sup> Die FINMA, die ESBK, die interkantonale Behörde, das Zentralamt und die Meldestelle können einander alle Auskünfte erteilen, die sie für die Anwendung dieses Gesetzes benötigen.[^173]
 
-<sup>2</sup> Die Behörden des Bundes, der Kantone und der Gemeinden übermitteln der Meldestelle oder den kriminalpolizeilichen Zentralstellen des Bundes auf Ersuchen hin alle erforderlichen Daten, die sie für die Analysen zur Bekämpfung der Geldwäscherei, von deren Vortaten, der organisierten Kriminalität oder der Terrorismusfinanzierung benötigen. Dazu gehören namentlich Finanzinformationen sowie andere, in Straf-, Verwaltungsstraf- und Verwaltungsverfahren beschaffte besonders schützenswerte Personendaten und Persönlichkeitsprofile, einschliesslich solcher aus hängigen Verfahren.[^174]
+<sup>2</sup> Die Behörden des Bundes, der Kantone und der Gemeinden übermitteln der Meldestelle oder den kriminalpolizeilichen Zentralstellen des Bundes auf Ersuchen hin alle erforderlichen Daten, die sie für die Analysen zur Bekämpfung der Geldwäscherei, von deren Vortaten, der organisierten Kriminalität oder der Terrorismusfinanzierung benötigen.[^174] Dazu gehören namentlich Finanzinformationen sowie andere, in Straf-, Verwaltungsstraf- und Verwaltungsverfahren beschaffte besonders schützenswerte Personendaten, einschliesslich solcher aus hängigen Verfahren.[^175]
 
-<sup>2bis</sup> Die Meldestelle kann den Behörden gemäss Absatz 2 im Einzelfall Auskunft erteilen, sofern diese die Informationen ausschliesslich zur Bekämpfung der Geldwäscherei, von deren Vortaten, der organisierten Kriminalität oder der Terrorismusfinanzierung verwenden. Artikel 30 Absätze 2–5 gilt sinngemäss.[^175]
+<sup>2bis</sup> Die Meldestelle kann den Behörden gemäss Absatz 2 im Einzelfall Auskunft erteilen, sofern diese die Informationen ausschliesslich zur Bekämpfung der Geldwäscherei, von deren Vortaten, der organisierten Kriminalität oder der Terrorismusfinanzierung verwenden. Artikel 30 Absätze 2–5 gilt sinngemäss.[^176]
 
-<sup>2ter</sup> Informationen ausländischer Meldestellen darf die Meldestelle nur mit deren ausdrücklicher Zustimmung an die Behörden nach den Absätzen 1 und 2 zu den in Absatz 2<sup>bis</sup> genannten Zwecken weitergeben.[^176]
+<sup>2ter</sup> Informationen ausländischer Meldestellen darf die Meldestelle nur mit deren ausdrücklicher Zustimmung an die Behörden nach den Absätzen 1 und 2 zu den in Absatz 2<sup>bis</sup> genannten Zwecken weitergeben.[^177]
 
-<sup>3</sup> Die Meldestelle orientiert die FINMA, die ESBK, die interkantonale Behörde und das Zentralamt über die Entscheide der kantonalen Strafverfolgungsbehörden.[^177]
+<sup>3</sup> Die Meldestelle orientiert die FINMA, die ESBK, die interkantonale Behörde und das Zentralamt über die Entscheide der kantonalen Strafverfolgungsbehörden.[^178]
 
-###### Art. 29a[^178] Strafbehörden
+###### Art. 29a[^179] Strafbehörden
 
-<sup>1</sup> Die Strafbehörden melden der Meldestelle umgehend sämtliche hängigen Verfahren im Zusammenhang mit den Artikeln 260<sup>ter</sup>, 260<sup>quinquies</sup> Absatz 1, 305<sup>bis</sup> und 305<sup>ter</sup> Absatz 1 StGB[^179].[^180] Sie stellen ihr rasch Urteile und Einstellungsverfügungen inklusive Begründung zu.
+<sup>1</sup> Die Strafbehörden melden der Meldestelle umgehend sämtliche hängigen Verfahren im Zusammenhang mit den Artikeln 260<sup>ter</sup>, 260<sup>quinquies</sup> Absatz 1, 305<sup>bis</sup> und 305<sup>ter</sup> Absatz 1 StGB[^180].[^181] Sie stellen ihr rasch Urteile und Einstellungsverfügungen inklusive Begründung zu.
 
 <sup>2</sup> Sie melden der Meldestelle zudem unverzüglich Verfügungen, die sie aufgrund einer Anzeige der Meldestelle erlassen haben.
 
-<sup>2bis</sup> Sie verwenden die von der Meldestelle weitergeleiteten Informationen nach den von dieser im Einzelfall in Übereinstimmung mit Artikel 29 Absatz 2<sup>ter</sup> festgelegten Bedingungen.[^181]
+<sup>2bis</sup> Sie verwenden die von der Meldestelle weitergeleiteten Informationen nach den von dieser im Einzelfall in Übereinstimmung mit Artikel 29 Absatz 2<sup>ter</sup> festgelegten Bedingungen.[^182]
 
-<sup>3</sup> Sie können der FINMA, der ESBK, der interkantonalen Behörde und dem Zentralamt alle Informationen erteilen und Unterlagen übermitteln, die diese im Rahmen der Erfüllung ihrer Aufgabe verlangen, sofern das Strafverfahren nicht beeinträchtigt wird.[^182]
+<sup>3</sup> Sie können der FINMA, der ESBK, der interkantonalen Behörde und dem Zentralamt alle Informationen erteilen und Unterlagen übermitteln, die diese im Rahmen der Erfüllung ihrer Aufgabe verlangen, sofern das Strafverfahren nicht beeinträchtigt wird.[^183]
 
-<sup>4</sup> Die FINMA, die ESBK, die interkantonale Behörde und das Zentralamt koordinieren allfällige Interventionen bei einem Finanzintermediär mit den zuständigen Strafverfolgungsbehörden. Sie nehmen vor einer allfälligen Weiterleitung der erhaltenen Informationen und Unterlagen Rücksprache mit den zuständigen Strafverfolgungsbehörden.[^183]
+<sup>4</sup> Die FINMA, die ESBK, die interkantonale Behörde und das Zentralamt koordinieren allfällige Interventionen bei einem Finanzintermediär mit den zuständigen Strafverfolgungsbehörden. Sie nehmen vor einer allfälligen Weiterleitung der erhaltenen Informationen und Unterlagen Rücksprache mit den zuständigen Strafverfolgungsbehörden.[^184]
 
-## 1a. Abschnitt:[^184] Zusammenarbeit mit den Aufsichtsorganisationen und den Selbstregulierungsorganisationen
+## 1a. Abschnitt:[^185] Zusammenarbeit mit den Aufsichtsorganisationen und den Selbstregulierungsorganisationen
 
 ###### Art. 29b
 
@@ -609,7 +609,7 @@ Sie erstatten der Meldestelle unverzüglich Meldung, wenn sie den begründeten V
 
 ## 2. Abschnitt: Zusammenarbeit mit ausländischen Behörden
 
-###### Art. 30[^185] Zusammenarbeit mit ausländischen Meldestellen
+###### Art. 30[^186] Zusammenarbeit mit ausländischen Meldestellen
 
 <sup>1</sup>
 
@@ -625,7 +625,7 @@ Die Meldestelle kann die Personendaten und übrigen Informationen, die bei ihr v
 
 Sie darf namentlich folgende Informationen weitergeben:
 
-- a.[^186] den Namen des Finanzintermediärs oder der Händlerin oder des Händlers, soweit dadurch die Anonymität der Person gewahrt bleibt, die eine Meldung erstattet hat oder einer Informationspflicht nach vorliegendem Gesetz nachgekommen ist;
+- a.[^187] den Namen des Finanzintermediärs oder der Händlerin oder des Händlers, soweit dadurch die Anonymität der Person gewahrt bleibt, die eine Meldung erstattet hat oder einer Informationspflicht nach vorliegendem Gesetz nachgekommen ist;
 - b. Kontoinhaber, Kontonummern und Kontosaldi;
 - c. die wirtschaftlich berechtigte Person;
 - d. Angaben zu Transaktionen.
@@ -648,7 +648,7 @@ Die Meldestelle kann einer Weiterleitung durch die ausländische Meldestelle an 
 
 <sup>6</sup> Die Meldestelle ist befugt, mit ausländischen Meldestellen die Modalitäten der Zusammenarbeit näher zu regeln.
 
-###### Art. 31[^187] Auskunftsverweigerung
+###### Art. 31[^188] Auskunftsverweigerung
 
 Dem Ersuchen einer ausländischen Meldestelle wird nicht entsprochen, wenn:
 
@@ -656,41 +656,41 @@ Dem Ersuchen einer ausländischen Meldestelle wird nicht entsprochen, wenn:
 - b. das Ersuchen die Anwendung prozessualen Zwangs oder sonstige Massnahmen und Handlungen erfordert, für die das schweizerische Recht den Rechtshilfeweg oder ein anderes spezialgesetzlich oder staatsvertraglich geregeltes Verfahren vorschreibt;
 - c. die nationalen Interessen oder die öffentliche Sicherheit und Ordnung beeinträchtigt werden.
 
-###### Art. 31a[^188] Anwendbare Bestimmungen des Bundesgesetzes vom <br>7. Oktober 1994 über kriminalpolizeiliche Zentralstellen des Bundes
+###### Art. 31a[^189] Anwendbare Bestimmungen des Bundesgesetzes vom <br>7. Oktober 1994 über kriminalpolizeiliche Zentralstellen des Bundes
 
-Soweit dieses Gesetz bezüglich Datenbearbeitung und Amtshilfe durch die Meldestelle keine Bestimmungen enthält, werden der erste und der vierte Abschnitt des Bundesgesetzes vom 7. Oktober 1994[^189] über kriminalpolizeiliche Zentralstellen des Bundes sinngemäss angewendet.
+Soweit dieses Gesetz bezüglich Datenbearbeitung und Amtshilfe durch die Meldestelle keine Bestimmungen enthält, werden der erste und der vierte Abschnitt des Bundesgesetzes vom 7. Oktober 1994[^190] über kriminalpolizeiliche Zentralstellen des Bundes sinngemäss angewendet.
 
-###### Art. 32 Zusammenarbeit mit ausländischen Strafverfolgungsbehörden[^190]
+###### Art. 32 Zusammenarbeit mit ausländischen Strafverfolgungsbehörden[^191]
 
-<sup>1</sup> Für die Meldestelle richtet sich die Zusammenarbeit mit ausländischen Strafverfolgungsbehörden nach Artikel 13 Absatz 2 des Bundesgesetzes vom 7. Oktober 1994[^191] über kriminalpolizeiliche Zentralstellen des Bundes.
+<sup>1</sup> Für die Meldestelle richtet sich die Zusammenarbeit mit ausländischen Strafverfolgungsbehörden nach Artikel 13 Absatz 2 des Bundesgesetzes vom 7. Oktober 1994[^192] über kriminalpolizeiliche Zentralstellen des Bundes.
 
-<sup>2</sup> …[^192]
+<sup>2</sup> …[^193]
 
-<sup>3</sup> Der Name der Person, die die Meldung des Finanzintermediärs oder der Händlerin oder des Händlers erstattet hat oder die der Informationspflicht nach Artikel 11*a* nachgekommen ist, darf von der Meldestelle nicht an ausländische Strafverfolgungsbehörden weitergegeben werden.[^193]
+<sup>3</sup> Der Name der Person, die die Meldung des Finanzintermediärs oder der Händlerin oder des Händlers erstattet hat oder die der Informationspflicht nach Artikel 11*a* nachgekommen ist, darf von der Meldestelle nicht an ausländische Strafverfolgungsbehörden weitergegeben werden.[^194]
 
 # 5. Kapitel: Bearbeitung von Personendaten
 
-###### Art. 33 Grundsatz
+###### Art. 33[^195] Grundsatz
 
-Die Bearbeitung von Personendaten richtet sich nach dem Bundesgesetz vom 19. Juni 1992[^194] über den Datenschutz.
+Die Bearbeitung von Personendaten richtet sich nach dem Datenschutzgesetz vom 25. September 2020[^196].
 
-###### Art. 34 Datensammlungen im Zusammenhang mit den Meldungen und den an die Meldestelle herausgegebenen Informationen[^195]
+###### Art. 34 Datenbanken und Akten im Zusammenhang mit den Meldungen und den an die Meldestelle herausgegebenen Informationen[^197]
 
-<sup>1</sup> Die Finanzintermediäre führen separate Datensammlungen mit allen Unterlagen, die im Zusammenhang mit der Meldung nach Artikel 9 dieses Gesetzes oder nach Artikel 305<sup>ter</sup> Absatz 2 StGB[^196] sowie mit Anfragen der Meldestelle nach Artikel 11*a* stehen.[^197]
+<sup>1</sup> Die Finanzintermediäre führen separate Datenbanken und Akten mit allen Unterlagen, die im Zusammenhang mit der Meldung nach Artikel 9 dieses Gesetzes oder nach Artikel 305<sup>ter</sup> Absatz 2 StGB[^198] sowie mit Anfragen der Meldestelle nach Artikel 11*a* stehen.[^199]
 
-<sup>2</sup> Sie dürfen Daten aus diesen Datensammlungen nur an die FINMA, die ESBK, die interkantonale Behörde, das Zentralamt, die Aufsichtsorganisationen, Selbstregulierungsorganisationen, die Meldestelle und Strafverfolgungsbehörden weitergeben.[^198]
+<sup>2</sup> Sie dürfen Daten aus diesen Datenbanken und Akten nur an die FINMA, die ESBK, die interkantonale Behörde, das Zentralamt, die Aufsichtsorganisationen, Selbstregulierungsorganisationen, die Meldestelle und Strafverfolgungsbehörden weitergeben.[^200]
 
-<sup>3</sup> Das Auskunftsrecht betroffener Personen nach Artikel 8 des Bundesgesetzes vom 19. Juni 1992[^199] über den Datenschutz ist gegenüber der Meldestelle geltend zu machen (Art. 35).[^200]
+<sup>3</sup> Das Auskunftsrecht betroffener Personen nach Artikel 25 des Datenschutzgesetzes vom 25. September 2020[^201] ist gegenüber der Meldestelle geltend zu machen (Art. 35).[^202]
 
 <sup>4</sup> Fünf Jahre nach erfolgter Meldung sind die Daten zu vernichten.
 
 ###### Art. 35 Bearbeitung durch die Meldestelle
 
-<sup>1</sup> Die Bearbeitung von Personendaten durch die Meldestelle richtet sich nach dem Bundesgesetz vom 7. Oktober 1994[^201] über kriminalpolizeiliche Zentralstellen des Bundes. Das Recht auf Auskunft der Privatpersonen richtet sich nach Artikel 8 des Bundesgesetzes vom 13. Juni 2008[^202] über polizeiliche Informationssysteme des Bundes.[^203]
+<sup>1</sup> Die Bearbeitung von Personendaten durch die Meldestelle richtet sich nach dem Bundesgesetz vom 7. Oktober 1994[^203] über kriminalpolizeiliche Zentralstellen des Bundes. Das Recht auf Auskunft der Privatpersonen richtet sich nach Artikel 8 des Bundesgesetzes vom 13. Juni 2008[^204] über polizeiliche Informationssysteme des Bundes.[^205]
 
-<sup>2</sup> Die Meldestelle kann Informationen mit der FINMA, der ESBK, der interkantonalen Behörde, dem Zentralamt und den Strafverfolgungsbehörden über ein Abrufverfahren austauschen.[^204]
+<sup>2</sup> Die Meldestelle kann Informationen mit der FINMA, der ESBK, der interkantonalen Behörde, dem Zentralamt und den Strafverfolgungsbehörden über ein Abrufverfahren austauschen.[^206]
 
-###### Art. 35a[^205] Überprüfung
+###### Art. 35a[^207] Überprüfung
 
 <sup>1</sup>
 
@@ -698,7 +698,7 @@ Zur Erfüllung ihrer Aufgaben kann die Meldestelle mittels Abrufverfahren überp
 
 - a. nationaler Polizeiindex;
 - b. zentrales Migrationsinformationssystem;
-- c.[^206] Strafregister-Informationssystem VOSTRA;
+- c.[^208] Strafregister-Informationssystem VOSTRA;
 - d. Staatsschutz-Informations-System;
 - e. Personen-, Akten- und Geschäftsverwaltungssystem im Bereich der Rechtshilfe für Strafsachen.
 
@@ -706,37 +706,37 @@ Zur Erfüllung ihrer Aufgaben kann die Meldestelle mittels Abrufverfahren überp
 
 # 6. Kapitel: Strafbestimmungen und Rechtspflege
 
-###### Art. 36[^207]
+###### Art. 36[^209]
 
-###### Art. 37[^208] Verletzung der Meldepflicht
+###### Art. 37[^210] Verletzung der Meldepflicht
 
 <sup>1</sup> Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich die Meldepflicht nach Artikel 9 verletzt.
 
 <sup>2</sup> Wer fahrlässig handelt, wird mit Busse bis zu 150 000 Franken bestraft.
 
-<sup>3</sup> …[^209]
+<sup>3</sup> …[^211]
 
-###### Art. 38[^210] Verletzung der Prüfpflicht
+###### Art. 38[^212] Verletzung der Prüfpflicht
 
 <sup>1</sup> Eine Händlerin oder ein Händler, die oder der vorsätzlich die Pflicht nach Artikel 15 verletzt, ein Revisionsunternehmen zu beauftragen, wird mit Busse bis zu 100 000 Franken bestraft.
 
 <sup>2</sup> Handelt sie oder er fahrlässig, so wird sie oder er mit Busse bis zu 10 000 Franken bestraft.
 
-###### Art. 39 und 40[^211]
+###### Art. 39 und 40[^213]
 
 # 7. Kapitel: Schlussbestimmungen
 
-###### Art. 41[^212] Vollzug
+###### Art. 41[^214] Vollzug
 
 <sup>1</sup> Der Bundesrat erlässt die zur Umsetzung dieses Gesetzes notwendigen Bestimmungen.
 
-<sup>2</sup> Er kann die FINMA, die ESBK, das EJPD sowie das BAZG ermächtigen, in Belangen von beschränkter Tragweite, namentlich in vorwiegend technischen Angelegenheiten, Ausführungsbestimmungen zu erlassen.[^213]
+<sup>2</sup> Er kann die FINMA, die ESBK, das EJPD sowie das BAZG ermächtigen, in Belangen von beschränkter Tragweite, namentlich in vorwiegend technischen Angelegenheiten, Ausführungsbestimmungen zu erlassen.[^215]
 
-###### Art. 42[^214] Übergangsbestimmung zur Änderung vom 15. Juni 2018
+###### Art. 42[^216] Übergangsbestimmung zur Änderung vom 15. Juni 2018
 
 <sup>1</sup> Finanzintermediäre nach Artikel 2 Absatz 3, die bei Inkrafttreten der Änderung vom 15. Juni 2018 über eine Bewilligung der FINMA gemäss Artikel 14 des bisherigen Rechts verfügen, müssen sich neu einer anerkannten Selbstregulierungsorganisation anschliessen. Sie müssen das Gesuch innert eines Jahres ab Inkrafttreten dieser Änderung stellen. Bis zum Entscheid über das Gesuch können sie ihre Tätigkeit fortführen.
 
-<sup>2</sup> Für Handelsprüfer und Gruppengesellschaften, die unter das EMKG[^215] fallen, gelten die Schlussbestimmungen des EMKG.[^216]
+<sup>2</sup> Für Handelsprüfer und Gruppengesellschaften, die unter das EMKG[^217] fallen, gelten die Schlussbestimmungen des EMKG.[^218]
 
 ###### Art. 43 Änderung bisherigen Rechts
 
@@ -748,7 +748,7 @@ Betrifft nur den französischen Text.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. April 1998[^217]
+Datum des Inkrafttretens: 1. April 1998[^219]
 
 [^1]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
 [^2]: SR 101
@@ -924,46 +924,48 @@ Datum des Inkrafttretens: 1. April 1998[^217]
 [^172]: Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
 [^173]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
 [^174]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^175]: Eingefügt durch Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^176]: Eingefügt durch Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière (AS 2015 1389; BBl 2014 605). Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^177]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^178]: Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
-[^179]: SR 311.0
-[^180]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
-[^181]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^182]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^175]: Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 95 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^176]: Eingefügt durch Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^177]: Eingefügt durch Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière (AS 2015 1389; BBl 2014 605). Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^178]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^179]: Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
+[^180]: SR 311.0
+[^181]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
+[^182]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
 [^183]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^184]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^185]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3493; BBl 2012 6941).
-[^186]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^187]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3493; BBl 2012 6941).
-[^188]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3493; BBl 2012 6941).
-[^189]: SR 360
-[^190]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3493; BBl 2012 6941).
-[^191]: SR 360
-[^192]: Aufgehoben durch Ziff. I des BG vom 21. Juni 2013, mit Wirkung seit 1. Nov. 2013 (AS 2013 3493; BBl 2012 6941).
-[^193]: Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière (AS 2009 361; BBl 2007 6269). Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^194]: SR 235.1
-[^195]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^196]: SR 311.0
-[^197]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^198]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^199]: SR 235.1
-[^200]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^201]: SR 360
-[^202]: SR 361
-[^203]: Fassung gemäss Anhang 1 Ziff. 9 des BG vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4989; BBl 2006 5061).
-[^204]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^205]: Eingefügt durch Anhang 1 Ziff. 9 des BG vom 13. Juni 2008 über die polizeilichen Infor‑ mationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4989; BBl 2006 5061).
-[^206]: Fassung gemäss Anhang 1 Ziff. 14 des Strafregistergesetzes vom 17. Juni 2016, in Kraft seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
-[^207]: Aufgehoben durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^208]: Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^209]: Aufgehoben durch Anhang Ziff. 12 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^210]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^211]: Aufgehoben durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^212]: Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2010 (AS 2009 361 6401; BBl 2007 6269).
-[^213]: Fassung gemäss Anhang 2 Ziff. 1 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^214]: Fassung gemäss Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^215]: SR 941.31
-[^216]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 656; BBl 2019 5451).
-[^217]: BRB vom 16. März 1998
+[^184]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^185]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^186]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3493; BBl 2012 6941).
+[^187]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^188]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3493; BBl 2012 6941).
+[^189]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3493; BBl 2012 6941).
+[^190]: SR 360
+[^191]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3493; BBl 2012 6941).
+[^192]: SR 360
+[^193]: Aufgehoben durch Ziff. I des BG vom 21. Juni 2013, mit Wirkung seit 1. Nov. 2013 (AS 2013 3493; BBl 2012 6941).
+[^194]: Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière (AS 2009 361; BBl 2007 6269). Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^195]: Fassung gemäss Anhang 1 Ziff. II 95 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^196]: SR 235.1
+[^197]: Fassung gemäss Anhang 2 Ziff. 2 des BG vom 19. März 2021, in Kraft seit 1. Sept. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^198]: SR 311.0
+[^199]: Fassung gemäss Anhang 2 Ziff. 2 des BG vom 19. März 2021, in Kraft seit 1. Sept. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^200]: Fassung gemäss Anhang 2 Ziff. 2 des BG vom 19. März 2021, in Kraft seit 1. Sept. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^201]: SR 235.1; BBl 2020 7639
+[^202]: Fassung gemäss Anhang 2 Ziff. 2 des BG vom 19. März 2021, in Kraft seit 1. Sept. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^203]: SR 360
+[^204]: SR 361
+[^205]: Fassung gemäss Anhang 1 Ziff. 9 des BG vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4989; BBl 2006 5061).
+[^206]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^207]: Eingefügt durch Anhang 1 Ziff. 9 des BG vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4989; BBl 2006 5061).
+[^208]: Fassung gemäss Anhang 1 Ziff. 14 des Strafregistergesetzes vom 17. Juni 2016, in Kraft seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^209]: Aufgehoben durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^210]: Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^211]: Aufgehoben durch Anhang Ziff. 12 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^212]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^213]: Aufgehoben durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^214]: Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2010 (AS 2009 361 6401; BBl 2007 6269).
+[^215]: Fassung gemäss Anhang 2 Ziff. 1 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^216]: Fassung gemäss Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^217]: SR 941.31
+[^218]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 656; BBl 2019 5451).
+[^219]: BRB vom 16. März 1998
