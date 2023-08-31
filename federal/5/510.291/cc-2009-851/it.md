@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/851"
 title: "Ordinanza del 4 dicembre 2009 sul Servizio informazioni dell'esercito (O-SIEs)"
 short: "O-SIEs"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/851/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2009-851-20200701-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/851/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2009-851-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul Servizio informazioni dell’esercito
 
 (O-SIEs)
 
-del 4 dicembre 2009 (Stato 1° luglio 2020)
+del 4 dicembre 2009 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -105,32 +105,34 @@ La ricerca e l’acquisizione di informazioni rilevanti per l’esercito avviene
 
 # Sezione 5: Trattamento e comunicazione di informazioni e dati personali
 
-###### Art. 8 Trattamento di dati personali degni di particolare protezione e di profili della personalità
+###### Art. 8 Trattamento di dati personali[^7]
 
-Il SIEs può trattare i dati personali necessari in vista di un impiego dell’esercito, compresi i dati personali degni di particolare protezione e i profili della personalità:
+Il SIEs può trattare i dati personali necessari in vista di un impiego dell’esercito, compresi i dati personali che permettono di valutare il grado di pericolosità di una persona, indipendentemente dal fatto che si tratti di dati personali degni di particolare protezione o no:[^8]
 
 - a. per proteggere i militari, i propri collaboratori, la propria infrastruttura e le proprie fonti da attività che minacciano la sicurezza o dalle attività dei servizi segreti;
 - b. per verificare gli accessi alle informazioni necessari per lo svolgimento dei compiti;
 - c. in occasione di avvenimenti all’estero rilevanti per la Svizzera dal punto di vista della politica di sicurezza.
 
-###### Art. 9 Deroga alla pubblicazione delle collezioni di dati
+###### Art. 9[^9] Deroga all’obbligo di notificare le attività di trattamento all’IFPDT
 
-<sup>1</sup> Le collezioni di dati allestite nel quadro della ricerca di informazioni giusta l’articolo 99 capoverso 2 LM non sono elencate nel registro delle collezioni di dati ai sensi dell’articolo 11*a* della legge federale del 19 giugno 1992[^7] sulla protezione dei dati qualora ciò dovesse pregiudicare la ricerca di informazioni.
+<sup>1</sup> Le attività di trattamento di dati eseguite nel quadro della ricerca di informazioni giusta l’articolo 99 capoverso 2 LM non devono essere notificate all’Incaricato federale della protezione dei dati e della trasparenza (IFPDT), qualora ciò dovesse pregiudicare la ricerca di informazioni.
 
-<sup>2</sup> Il SIEs informa in maniera generale l’Incaricato federale della protezione dei dati e della trasparenza su tali collezioni di dati.
+<sup>2</sup> Il SIEs informa in maniera generale l’IFPDT su tali attività di trattamento dati.
 
 ###### Art. 10 Comunicazione di dati personali
 
-1 Il SIEs può comunicare i dati personali da esso raccolti secondo l’articolo 99 capoverso 2 LM a servizi civili della Confederazione e dei Cantoni nonché, se del caso, ad autorità e organi di comando multinazionali, sempre che:
+<sup>1</sup>
+
+Il SIEs può comunicare i dati personali da esso raccolti secondo l’articolo 99 capoverso 2 LM a servizi civili della Confederazione e dei Cantoni nonché, se del caso, ad autorità e organi di comando multinazionali, sempre che:
 
 - a. sia necessario per l’adempimento dei suoi compiti legali; oppure
 - b. il trattamento dei corrispondenti dati personali rientri nella sfera di competenza legale dell’organo ricevente.
 
-<sup>2</sup> Con i dati personali non è consentito allestire collezioni di dati indipendenti.
+<sup>2</sup> Con i dati personali non è consentito allestire banche dati indipendenti.[^10]
 
 <sup>3</sup> I dati personali devono essere distrutti dopo la fine dell’impiego in servizio d’appoggio.
 
-# Sezione 5a:[^8] Sistema informatico Servizio informazioni militare
+# Sezione 5a:[^11] Sistema informatico Servizio informazioni militare
 
 ###### Art. 10a Organo responsabile e scopo
 
@@ -167,7 +169,7 @@ Il SIEs raccoglie i dati per il Sist infm SIM:
 
 I dati del Sist infm SIM sono conservati sino alla loro revoca, ma al massimo per una durata di 45 anni a decorrere dalla loro acquisizione.
 
-# Sezione 5b:[^9] Imagery analyst system
+# Sezione 5b:[^12] Imagery analyst system
 
 ###### Art. 10f Organo responsabile e scopo
 
@@ -226,7 +228,7 @@ Sono fonti informative in particolare:
 - a. le persone che comunicano al SIEs informazioni sensibili;
 - b. gli organi di sicurezza svizzeri ed esteri con i quali il SIEs collabora;
 - c. l’esplorazione radio;
-- d. l’imagery intelligence (IMINT).[^10]
+- d. l’imagery intelligence (IMINT).[^13]
 
 <sup>3</sup>
 
@@ -237,7 +239,7 @@ In occasione della ponderazione di cui al capoverso 1 devono essere osservati i 
   l’identità degli organi di sicurezza esteri è tenuta segreta, salvo che:
   - 1. l’organo di sicurezza estero acconsenta alla comunicazione, oppure
   - 2. la comunicazione non pregiudichi il proseguimento della collaborazione con l’organo di sicurezza estero;
-- c.[^11] per quanto concerne l’esplorazione radio e l’imagery intelligence, tutte le informazioni sull’infrastruttura, i mezzi tecnici impiegati e i metodi operativi sono tenute segrete, salvo che la loro comunicazione non pregiudichi l’adempimento del compito da parte del SIEs.
+- c.[^14] per quanto concerne l’esplorazione radio e l’imagery intelligence, tutte le informazioni sull’infrastruttura, i mezzi tecnici impiegati e i metodi operativi sono tenute segrete, salvo che la loro comunicazione non pregiudichi l’adempimento del compito da parte del SIEs.
 
 <sup>4</sup> Se il SIEs rifiuta la comunicazione, il DDPS emana una decisione impugnabile. Le controversie tra autorità sono risolte in via amichevole.
 
@@ -249,9 +251,9 @@ In occasione della ponderazione di cui al capoverso 1 devono essere osservati i 
 
 <sup>1</sup> Il SIEs assicura esso stesso un controllo della legalità del proprio operato.
 
-<sup>2</sup> La vigilanza sul SIEs in virtù dell’articolo 99 capoverso 5 LM incombe all’Autorità di vigilanza indipendente sulle attività informative.[^12]
+<sup>2</sup> La vigilanza sul SIEs in virtù dell’articolo 99 capoverso 5 LM incombe all’Autorità di vigilanza indipendente sulle attività informative.[^15]
 
-###### Art. 13 a 15[^13]
+###### Art. 13 a 15[^16]
 
 # Sezione 8: Archiviazione
 
@@ -259,7 +261,7 @@ In occasione della ponderazione di cui al capoverso 1 devono essere osservati i 
 
 <sup>1</sup> Il SIEs offre all’Archivio federale, per l’archiviazione, i dati non più necessari o destinati alla distruzione.
 
-<sup>2</sup> ...[^14]
+<sup>2</sup> ...[^17]
 
 <sup>3</sup> Distrugge i dati considerati senza valore archivistico dall’Archivio federale. Sono fatte salve altre disposizioni legali in materia di distruzione di dati.
 
@@ -283,11 +285,14 @@ La presente ordinanza entra in vigore il 1° gennaio 2010.
 [^4]: Nuovo testo giusta l’all. 4 n. II 10 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
 [^5]: Abrogato dal n. I dell’O del 21 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4619).
 [^6]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4619).
-[^7]: RS 235.1
-[^8]: Introdotta dal n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2031).
-[^9]: Introdotta dal n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2031).
-[^10]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4619).
-[^11]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4619).
-[^12]: Nuovo testo giusta l’all. n. 4 dell’O del 16 ago. 2017 concernente la vigilanza sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4231).
-[^13]: Abrogati dall’all. n. 4 dell’O del 16 ago. 2017 concernente la vigilanza sulle attività informative, con effetto dal 1° set. 2017 (RU 2017 4231).
-[^14]: Abrogato dall’all. n. 4 dell’O del 16 ago. 2017 concernente la vigilanza sulle attività informative, con effetto dal 1° set. 2017 (RU 2017 4231).
+[^7]: Nuovo testo giusta l’all. 2 n. II 59 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^8]: Nuovo testo giusta l’all. 2 n. II 59 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^9]: Nuovo testo giusta l’all. 2 n. II 59 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^10]: Nuovo testo giusta l’all. 2 n. II 59 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^11]: Introdotta dal n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2031).
+[^12]: Introdotta dal n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2031).
+[^13]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4619).
+[^14]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4619).
+[^15]: Nuovo testo giusta l’all. n. 4 dell’O del 16 ago. 2017 concernente la vigilanza sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4231).
+[^16]: Abrogati dall’all. n. 4 dell’O del 16 ago. 2017 concernente la vigilanza sulle attività informative, con effetto dal 1° set. 2017 (RU 2017 4231).
+[^17]: Abrogato dall’all. n. 4 dell’O del 16 ago. 2017 concernente la vigilanza sulle attività informative, con effetto dal 1° set. 2017 (RU 2017 4231).
