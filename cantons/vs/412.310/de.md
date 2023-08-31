@@ -3,399 +3,214 @@ jurisdiction: "VS"
 number: "412.310"
 title: "Verordnung betreffend die Organisation und die Direktionen der kantonalen Berufsfachschulen der Sekundarstufe II"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/95248/de"
+version: "2023-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/412.310/versions/3338/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18848"
-format: "pdf"
+format: "lexwork"
 ---
 
 412.310
 
-Verordnung
-betreffend die Organisation und die
-Direktionen der kantonalen
-Berufsfachschulen der Sekundarstufe II
-vom 10.01.2013 (Stand 01.09.2012)
+Verordnung<br>betreffend die Organisation und die Direktionen der kantonalen Berufsfachschulen der Sekundarstufe II \*
+
+(VODKBS)
+
+vom 10.01.2013 (Stand 01.09.2023)
 
 Der Staatsrat des Kantons Wallis
+
 eingesehen den Artikel 57 Absatz 2 der Kantonsverfassung;
+
 eingesehen das Gesetz über das Lehrpersonal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule vom 14. September 2011;
-eingesehen das Gesetz über die Besoldung des Lehrpersonals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule
-vom 14. September 2011;
-eingesehen das Gesetz über die 2. Etappe der Umsetzung der Neuordnung des Finanzausgleichs und der Aufgabenteilung zwischen Bund,
-Kanton und Gemeinden vom 15. September 2011;
+
+eingesehen das Gesetz über die Besoldung des Lehrpersonals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule vom 14. September 2011;
+
+eingesehen das Gesetz über die 2. Etappe der Umsetzung der Neuordnung des Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden vom 15. September 2011;
+
 auf Antrag des Departements für Erziehung, Kultur und Sport,
+
 verordnet:
 
-1 Allgemeines
-Art. 1
+# 1 Allgemeines
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-Diese Verordnung regelt die Organisation und die Führung der Direktionen
-der kantonalen Berufsfachschulen der Sekundarstufe II (nachstehend: die
-Schulen).
-1
+<sup>1</sup> Diese Verordnung regelt die Organisation und die Führung der Direktionen der kantonalen Berufsfachschulen der Sekundarstufe II (nachstehend: die Schulen).
 
-Art. 2
+###### Art. 2 Allgemeine Verantwortung
 
-Allgemeine Verantwortung
+<sup>1</sup> Das Departement für Erziehung, Kultur und Sport (nachstehend: das Departement) hat die pädagogische und administrative Verantwortung für die Schulen.
 
-Das Departement für Erziehung, Kultur und Sport (nachstehend: das Departement) hat die pädagogische und administrative Verantwortung für die
-Schulen.
-1
+<sup>2</sup> Es erfüllt seine Aufgabe, indem es über die Dienststelle für Berufsbildung (nachstehend: die Dienststelle) Kompetenzen an die betreffenden Schuldirektionen delegiert.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>3</sup> Das Departement teilt die nötigen Mittel für die Erziehungs-, Direktions-, Betriebs- und Entwicklungsaufgaben der Schulen zu. Diese können in Form eines Globalbudgets zugeteilt werden.
 
-1
+###### Art. 3 Aufbau
 
-412.310
-Es erfüllt seine Aufgabe, indem es über die Dienststelle für Berufsbildung
-(nachstehend: die Dienststelle) Kompetenzen an die betreffenden Schuldirektionen delegiert.
-2
+<sup>1</sup> Jede Schule umfasst:
 
-Das Departement teilt die nötigen Mittel für die Erziehungs-, Direktions-,
-Betriebs- und Entwicklungsaufgaben der Schulen zu. Diese können in Form
-eines Globalbudgets zugeteilt werden.
-3
+- a) das Gremium der Direktion bestehend aus:
+  -  dem Direktor,
+  -  den Abteilungsleitern.
+  -  …
+- b) das Lehrpersonal:
+  -  die Verantwortlichen/Koordinatoren der Bildungsgänge, Berufe, Abteilungen oder Bereiche,
+  -  die Klassenlehrer,
+  -  die Berufsschullehrer;
+- c) die administrativen und technischen Mitarbeiter;
+- d) die Lernenden und die Schüler.
 
-Art. 3
-1
+# 2 Die Führungsorgane
 
-Aufbau
+###### Art. 4 Der Direktor
 
-Jede Schule umfasst:
+<sup>1</sup> Der Direktor wird vom Staatsrat auf Antrag des Departements angestellt.
 
-a)
+<sup>2</sup> Er muss Inhaber eines Unterrichtsdiploms sein, das entweder gemäss der Gesetzgebung des Bundes und des Kantons und/oder vom Departement für diese Stufe anerkannt ist. Der Direktor übt seine Tätigkeit als Direktor in der Regel in Vollzeit aus.
 
-b)
+<sup>3</sup> Er muss eine besondere Ausbildung für seine Funktion, die vom Departement anerkannt wird, absolvieren.
 
-c)
-d)
+<sup>4</sup> Er delegiert besondere Aufgaben an seine Mitarbeiter.
 
-das Gremium der Direktion bestehend aus:
-1.
-dem Direktor,
-2.
-den Abteilungsleitern,
-3.
-Verwaltungsverantwortlichen, je nach Grösse und Struktur der
-Schule;
-das Lehrpersonal:
-1.
-die Verantwortlichen/Koordinatoren der Bildungsgänge, Berufe,
-Abteilungen oder Bereiche,
-2.
-die Klassenlehrer,
-3.
-die Berufsschullehrer;
-die administrativen und technischen Mitarbeiter;
-die Lernenden und die Schüler.
+###### Art. 5 Verantwortung und Aufgaben des Direktors
 
-2 Die Führungsorgane
-Art. 4
-1
+<sup>1</sup> Der Direktor hat die allgemeine Verantwortung für die Schule.
 
-Der Direktor
+<sup>2</sup> Die Aufgaben des Direktors werden in einem Pflichtenheft festgehalten; er ist namentlich verantwortlich für:
 
-Der Direktor wird vom Staatsrat auf Antrag des Departements angestellt.
+- a) die pädagogische Leitung;
+- b) das Personalmanagement/die Personalführung;
+- c) Zeitwirtschaft des Lehrpersonals gemäss Jahresarbeitszeit-Prinzip;
+- d) die Verwaltung, die Organisation und die Finanzen;
+- e) die Qualitätssicherung;
+- f) die Zusammenarbeit mit den Partnern;
+- g) die Vertretung der Schule und, auf Auftrag, Vertretung der Dienststelle und des Departements.
 
-Er muss Inhaber eines Unterrichtsdiploms sein, das entweder gemäss der
-Gesetzgebung des Bundes und des Kantons und/oder vom Departement
-für diese Stufe anerkannt ist. Der Direktor übt seine Tätigkeit als Direktor in
-der Regel in Vollzeit aus.
-2
+###### Art. 6 Die Abteilung
 
-Er muss eine besondere Ausbildung für seine Funktion, die vom Departe ment anerkannt wird, absolvieren.
-3
+<sup>1</sup> Die Abteilung umfasst grundsätzlich einen Bereich oder eine Gruppe von Berufen.
 
-4
+<sup>2</sup> Die Schaffung einer Abteilung erfolgt auf Entscheid des Departements hin und hängt namentlich vom Bestand der Jugendlichen in Ausbildung, der Zahl der Berufe, der Grösse des Bereichs, der Komplexität der Ausbildungsverordnungen, der Verwaltung der Werkstätten und der überbetrieblichen Kurse und vom Umfang des Tätigkeitsgebiets ab.
 
-2
+###### Art. 7 Der Abteilungsleiter
 
-Er delegiert besondere Aufgaben an seine Mitarbeiter.
+<sup>1</sup> Der Abteilungsleiter wird vom Staatsrat auf Antrag des Departements und nach Vormeinung des Direktors ernannt.
 
-412.310
-Art. 5
-1
+<sup>2</sup> Er übt seine Tätigkeit als Abteilungsleiter in der Regel in Vollzeit aus. \*
 
-Verantwortung und Aufgaben des Direktors
+<sup>3</sup> Er muss eine besondere Ausbildung für seine Funktion, die vom Departement anerkannt wird, absolvieren.
 
-Der Direktor hat die allgemeine Verantwortung für die Schule.
+###### Art. 8 Aufgaben und Kompetenzen des Abteilungsleiters
 
-Die Aufgaben des Direktors werden in einem Pflichtenheft festgehalten; er
-ist namentlich verantwortlich für:
-2
+<sup>1</sup> Der Abteilungsleiter ist der direkte Mitarbeiter des Direktors und verwaltet seine Sektion gemäss einem Pflichtenheft, in dem namentlich folgende Punkte festgehalten werden:
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
+- a) die organisatorische und administrative Leitung der Abteilung;
+- b) die pädagogische Leitung und die Arbeitsorganisation des Personals;
+- c) die Führung der Lernenden und der Schüler;
+- d) die vertikalen und transversalen Führungsaufgaben, die ihm vom Direktor übertragen werden.
 
-die pädagogische Leitung;
-das Personalmanagement/die Personalführung;
-Zeitwirtschaft des Lehrpersonals gemäss Jahresarbeitszeit-Prinzip;
-die Verwaltung, die Organisation und die Finanzen;
-die Qualitätssicherung;
-die Zusammenarbeit mit den Partnern;
-die Vertretung der Schule und, auf Auftrag, Vertretung der Dienststelle
-und des Departements.
+###### Art. 9 \* …
 
-Art. 6
+###### Art. 10 Das Direktionskollegium
 
-Die Abteilung
+<sup>1</sup> Das Direktionskollegium ist das strategische und operationelle Führungsorgan der Schule.
 
-Die Abteilung umfasst grundsätzlich einen Bereich oder eine Gruppe von
-Berufen.
-1
+<sup>2</sup> Es wird vom Direktor einberufen und behandelt wichtige Fragen zum Schulleben, namentlich zu den Infrastrukturen, zur Verwaltung, zur Organisation, zur Pädagogie, zur Erziehung und zu den Reglementen.
 
-Die Schaffung einer Abteilung erfolgt auf Entscheid des Departements hin
-und hängt namentlich vom Bestand der Jugendlichen in Ausbildung, der
-Zahl der Berufe, der Grösse des Bereichs, der Komplexität der Ausbildungsverordnungen, der Verwaltung der Werkstätten und der überbetrieblichen Kurse und vom Umfang des Tätigkeitsgebiets ab.
-2
+<sup>3</sup> Der Direktor kann für besondere Punkte, die den Schulbetrieb betreffen, weitere Verantwortliche der Schule und auswärtige Referenten einberufen.
 
-Art. 7
+# 3 Das Lehrpersonal
 
-Der Abteilungsleiter
+###### Art. 11 Die Lehrpersonen
 
-Der Abteilungsleiter wird vom Staatsrat auf Antrag des Departements und
-nach Vormeinung des Direktors ernannt.
-1
+<sup>1</sup> Der Status der Lehrpersonen wird in der einschlägigen Gesetzgebung geregelt. Ihre Aufgaben werden in einem Pflichtenheft festgehalten.
 
-Er wendet 80 Prozent seiner Zeit für die Abteilung auf, die restlichen 20
-Prozent sind für den Unterricht reserviert.
-2
+<sup>2</sup> Der Direktor ist zuständig, ihnen Aufgaben zu übertragen, die nicht ausdrücklich im Pflichtenheft erwähnt werden, aber die in Zusammenhang mit dem Schulbetrieb stehen.
 
-Er muss eine besondere Ausbildung für seine Funktion, die vom Departe ment anerkannt wird, absolvieren.
-3
+###### Art. 12 Die Leiter der Bildungsgänge
 
-3
+<sup>1</sup> Die Leiter der Bildungsgänge umfassen die Verantwortlichen/Koordinatoren der Bildungsgänge, Berufe, Abteilungen und Bereiche.
 
-412.310
-Art. 8
+<sup>2</sup> Sie werden vom Direktor auf Antrag des Abteilungsleiters bezeichnet.
 
-Aufgaben und Kompetenzen des Abteilungsleiters
+<sup>3</sup> Ihre Aufgaben werden in einem Funktionsbeschrieb festgehalten.
 
-Der Abteilungsleiter ist der direkte Mitarbeiter des Direktors und verwaltet
-seine Sektion gemäss einem Pflichtenheft, in dem namentlich folgende
-Punkte festgehalten werden:
-1
+<sup>4</sup> Es kann ihnen eine Herabsetzung der wöchentlichen Unterrichtszeit um höchstens zwei Unterrichtslektionen pro Jahr gewährt werden, damit sie diese Aufgaben erfüllen können.
 
-a)
-b)
-c)
-d)
+###### Art. 13 Versammlung des Lehrpersonals
 
-die organisatorische und administrative Leitung der Abteilung;
-die pädagogische Leitung und die Arbeitsorganisation des Personals;
-die Führung der Lernenden und der Schüler;
-die vertikalen und transversalen Führungsaufgaben, die ihm vom Direktor übertragen werden.
+<sup>1</sup> Das Lehrpersonal wird mindestens zwei Mal im Jahr vom Direktor einberufen, mit dem Ziel:
 
-Art. 9
+- a) Fragen der Erziehung, der Pädagogie und der Verwaltung zu behandeln;
+- b) dem Direktor die Möglichkeit zu geben, sein Lehrpersonal über den allgemeinen Gang der Schule und die geplanten Anlässe, zu informieren;
+- c) dem Lehrpersonal die Möglichkeit zu geben, dem Direktor Vorschläge zu unterbreiten.
 
-Der Verantwortliche der Verwaltung
+<sup>2</sup> Je nach Bedarf kann das Lehrpersonal einer Sektion auch vom Abteilungsleiter einberufen werden. Die dabei aufgeworfenen Fragen leitet der Abteilungsleiter an den Direktor weiter.
 
-Die Schaffung und der Status des Verantwortlichen der Verwaltung werden im Gesetz über das Personal des Staates Wallis und den dazugehörigen Bestimmungen geregelt. Seine Aufgaben werden in einem Pflichtenheft
-festgehalten.
-1
+###### Art. 14 Der Klassenrat
 
-Der Direktor ist zuständig, ihm Aufgaben zu übertragen, die nicht ausdrücklich im Pflichtenheft erwähnt werden, aber die in Zusammenhang mit
-dem Schulbetrieb stehen.
-2
+<sup>1</sup> Dem Klassenrat gehören der Klassenlehrer und die Berufsschullehrer, die in einer Klasse unterrichten, an.
 
-Art. 10
+<sup>2</sup> Er ist der Ort, an dem alle Fragen zum Leben einer Klasse und deren Lernenden und Schüler diskutiert werden.
 
-Das Direktionskollegium
+<sup>3</sup> Er berät über alle Fragen, die ihm vom Direktor und vom Direktionskollegium unterbreitet werden.
 
-Das Direktionskollegium ist das strategische und operationelle Führungsorgan der Schule.
-1
+<sup>4</sup> Jede Lehrperson muss an den Sitzungen der Klassenräte, die vom Klassenlehrer oder vom Abteilungsleiter einberufen wurden, teilnehmen.
 
-Es wird vom Direktor einberufen und behandelt wichtige Fragen zum
-Schulleben, namentlich zu den Infrastrukturen, zur Verwaltung, zur Organisation, zur Pädagogie, zur Erziehung und zu den Reglementen.
-2
+# 4 Die administrativen und technischen Mitarbeiter
 
-Der Direktor kann für besondere Punkte, die den Schulbetrieb betreffen,
-weitere Verantwortliche der Schule und auswärtige Referenten einberufen.
-3
+###### Art. 15 Das administrative und technische Personal
 
-3 Das Lehrpersonal
-Art. 11
+<sup>1</sup> Die Schaffung und der Status der administrativen und technischen Mitarbeiter werden im Gesetz über das Personal des Staates Wallis und den dazugehörigen Bestimmungen geregelt. Ihre Aufgaben werden in einem Pflichtenheft festgehalten.
 
-Die Lehrpersonen
+<sup>2</sup> Der Direktor ist zuständig, ihnen Aufgaben zu übertragen, die nicht ausdrücklich im Pflichtenheft erwähnt werden, aber die in Zusammenhang mit dem Schulbetrieb stehen.
 
-Der Status der Lehrpersonen wird in der einschlägigen Gesetzgebung geregelt. Ihre Aufgaben werden in einem Pflichtenheft festgehalten.
-1
+# 5 Die Lernenden und die Schüler
 
-4
+###### Art. 16 Die Lernenden und die Schüler der Schulen
 
-412.310
-Der Direktor ist zuständig, ihnen Aufgaben zu übertragen, die nicht ausdrücklich im Pflichtenheft erwähnt werden, aber die in Zusammenhang mit
-dem Schulbetrieb stehen.
-2
+<sup>1</sup> Die Schulen werden besucht von den:
 
-Art. 12
+- a) Lernenden, die einen Lehrvertrag haben;
+- b) Schülern, die in den Bildungsgängen der Berufsmaturität eingeschrieben sind;
+- c) Schülern, die besondere, vom Departement organisierte Ausbildungen absolvieren.
 
-Die Leiter der Bildungsgänge
+<sup>2</sup> Weitere Personen, können die Schulen mit einer Bewilligung der Dienststelle als Hörer besuchen.
 
-Die Leiter der Bildungsgänge umfassen die Verantwortlichen/Koordinatoren der Bildungsgänge, Berufe, Abteilungen und Bereiche.
-1
+<sup>3</sup> Für den Status von besonderen Fällen ist die Dienststelle zuständig; der Direktor und die Schulen werden angehört.
 
-2
+<sup>4</sup> Die Stellung der Lernenden, der Schüler und der Hörer werden in verschiedenen Reglementen des Staatsrats und in den internen Reglementen jeder Schule geregelt.
 
-Sie werden vom Direktor auf Antrag des Abteilungsleiters bezeichnet.
+# 6 Schlussbestimmungen
 
-3
+###### Art. 17 Aufhebung
 
-Ihre Aufgaben werden in einem Funktionsbeschrieb festgehalten.
+<sup>1</sup> Die vorliegende Verordnung hebt die Verordnung über das Anstellungsverhältnis und die Besoldung der Lehrer an den Berufsschulen vom 21. August 1991 auf.
 
-Es kann ihnen eine Herabsetzung der wöchentlichen Unterrichtszeit um
-höchstens zwei Unterrichtslektionen pro Jahr gewährt werden, damit sie
-diese Aufgaben erfüllen können.
-4
+###### Art. 18 Inkrafttreten
 
-Art. 13
+<sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und tritt rückwirkend auf den 1. September 2012 in Kraft.
 
-Versammlung des Lehrpersonals
+CSW BO/Abl. 3/2013
 
-Das Lehrpersonal wird mindestens zwei Mal im Jahr vom Direktor einberufen, mit dem Ziel:
-1
+# Änderungstabelle - Nach Beschluss
 
-a)
-b)
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 10.01.2013 | 01.09.2012 | Erlass | Erstfassung | BO/Abl. 3/2013 |
+| 03.07.2024 | 01.09.2023 | Erlasstitel | geändert | RO/AGS 2024-080 |
+| 03.07.2024 | 01.09.2023 | Art. 3 Abs. 1, a), 2. | geändert | RO/AGS 2024-080 |
+| 03.07.2024 | 01.09.2023 | Art. 3 Abs. 1, a), 3. | aufgehoben | RO/AGS 2024-080 |
+| 03.07.2024 | 01.09.2023 | Art. 7 Abs. 2 | geändert | RO/AGS 2024-080 |
+| 03.07.2024 | 01.09.2023 | Art. 9 | aufgehoben | RO/AGS 2024-080 |
 
-c)
+# Änderungstabelle - Nach Artikel
 
-Fragen der Erziehung, der Pädagogie und der Verwaltung zu behandeln;
-dem Direktor die Möglichkeit zu geben, sein Lehrpersonal über den
-allgemeinen Gang der Schule und die geplanten Anlässe, zu informieren;
-dem Lehrpersonal die Möglichkeit zu geben, dem Direktor Vorschläge
-zu unterbreiten.
-
-Je nach Bedarf kann das Lehrpersonal einer Sektion auch vom Abteilungsleiter einberufen werden. Die dabei aufgeworfenen Fragen leitet der
-Abteilungsleiter an den Direktor weiter.
-2
-
-Art. 14
-
-Der Klassenrat
-
-Dem Klassenrat gehören der Klassenlehrer und die Berufsschullehrer, die
-in einer Klasse unterrichten, an.
-1
-
-Er ist der Ort, an dem alle Fragen zum Leben einer Klasse und deren Ler nenden und Schüler diskutiert werden.
-2
-
-Er berät über alle Fragen, die ihm vom Direktor und vom Direktionskollegium unterbreitet werden.
-3
-
-5
-
-412.310
-Jede Lehrperson muss an den Sitzungen der Klassenräte, die vom Klassenlehrer oder vom Abteilungsleiter einberufen wurden, teilnehmen.
-4
-
-4 Die administrativen und technischen Mitarbeiter
-Art. 15
-
-Das administrative und technische Personal
-
-Die Schaffung und der Status der administrativen und technischen Mitarbeiter werden im Gesetz über das Personal des Staates Wallis und den dazugehörigen Bestimmungen geregelt. Ihre Aufgaben werden in einem
-Pflichtenheft festgehalten.
-1
-
-Der Direktor ist zuständig, ihnen Aufgaben zu übertragen, die nicht ausdrücklich im Pflichtenheft erwähnt werden, aber die in Zusammenhang mit
-dem Schulbetrieb stehen.
-2
-
-5 Die Lernenden und die Schüler
-Art. 16
-1
-
-Die Lernenden und die Schüler der Schulen
-
-Die Schulen werden besucht von den:
-
-a)
-b)
-c)
-
-Lernenden, die einen Lehrvertrag haben;
-Schülern, die in den Bildungsgängen der Berufsmaturität eingeschrieben sind;
-Schülern, die besondere, vom Departement organisierte Ausbildungen absolvieren.
-
-Weitere Personen, können die Schulen mit einer Bewilligung der Dienststelle als Hörer besuchen.
-2
-
-Für den Status von besonderen Fällen ist die Dienststelle zuständig; der
-Direktor und die Schulen werden angehört.
-3
-
-Die Stellung der Lernenden, der Schüler und der Hörer werden in verschiedenen Reglementen des Staatsrats und in den internen Reglementen
-jeder Schule geregelt.
-4
-
-6
-
-412.310
-6 Schlussbestimmungen
-Art. 17
-
-Aufhebung
-
-Die vorliegende Verordnung hebt die Verordnung über das Anstellungsverhältnis und die Besoldung der Lehrer an den Berufsschulen vom 21. August
-1991 auf.
-1
-
-Art. 18
-
-Inkrafttreten
-
-Diese Verordnung wird im Amtsblatt veröffentlicht und tritt rückwirkend auf
-den 1. September 2012 in Kraft.
-1
-
-7
-
-412.310
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-10.01.2013
-
-8
-
-Inkrafttreten
-01.09.2012
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 3/2013
-
-412.310
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-10.01.2013
-
-Inkrafttreten
-01.09.2012
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 3/2013
-
-9
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 10.01.2013 | 01.09.2012 | Erstfassung | BO/Abl. 3/2013 |
+| Erlasstitel | 03.07.2024 | 01.09.2023 | geändert | RO/AGS 2024-080 |
+| Art. 3 Abs. 1, a), 2. | 03.07.2024 | 01.09.2023 | geändert | RO/AGS 2024-080 |
+| Art. 3 Abs. 1, a), 3. | 03.07.2024 | 01.09.2023 | aufgehoben | RO/AGS 2024-080 |
+| Art. 7 Abs. 2 | 03.07.2024 | 01.09.2023 | geändert | RO/AGS 2024-080 |
+| Art. 9 | 03.07.2024 | 01.09.2023 | aufgehoben | RO/AGS 2024-080 |

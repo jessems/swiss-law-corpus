@@ -3,413 +3,214 @@ jurisdiction: "VS"
 number: "412.310"
 title: "Verordnung betreffend die Organisation und die Direktionen der kantonalen Berufsfachschulen der Sekundarstufe II"
 lang: "fr"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/95248/fr"
+version: "2023-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/412.310/versions/3338/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18848"
-format: "pdf"
+format: "lexwork"
 ---
 
 412.310
 
-Ordonnance
-concernant l'organisation et les directions des
-écoles cantonales du secondaire du deuxième
-degré professionnel
-du 10.01.2013 (état 01.09.2012)
+Ordonnance<br>concernant l'organisation et les directions des écoles cantonales du secondaire du deuxième degré professionnel \*
+
+(OODESP)
+
+du 10.01.2013 (état 01.09.2023)
 
 Le Conseil d'Etat du canton du Valais
+
 vu l’article 57 alinéa 2 de la Constitution cantonale;
-vu la loi sur le personnel de la scolarité obligatoire et de l’enseignement secondaire du deuxième degré général et professionnel du 14 septembre
-2011;
-vu la loi sur le traitement du personnel de la scolarité obligatoire et de l’enseignement secondaire du deuxième degré général et professionnel du 14
-septembre 2011;
-vu la loi concernant la deuxième étape de la mise en œuvre de la réforme
-de la péréquation financière et de la répartition des tâches entre la Confédération, le canton et les communes du 15 septembre 2011;
+
+vu la loi sur le personnel de la scolarité obligatoire et de l’enseignement secondaire du deuxième degré général et professionnel du 14 septembre 2011;
+
+vu la loi sur le traitement du personnel de la scolarité obligatoire et de l’enseignement secondaire du deuxième degré général et professionnel du 14 septembre 2011;
+
+vu la loi concernant la deuxième étape de la mise en œuvre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération, le canton et les communes du 15 septembre 2011;
+
 sur la proposition du Département de l’éducation, de la culture et du sport,
+
 ordonne:
 
-1 Généralités
-Art. 1
+# 1 Généralités
 
-Champ d'application
+###### Art. 1 Champ d'application
 
-La présente ordonnance règle l’organisation et les directions des écoles
-cantonales du secondaire du deuxième degré professionnel (ci-après: les
-écoles).
-1
+<sup>1</sup> La présente ordonnance règle l’organisation et les directions des écoles cantonales du secondaire du deuxième degré professionnel (ci-après: les écoles).
 
-Art. 2
+###### Art. 2 Responsabilité générale
 
-Responsabilité générale
+<sup>1</sup> Le Département de l’éducation, de la culture et du sport (ci-après: le Département) porte la responsabilité pédagogique et administrative des écoles.
 
-Le Département de l’éducation, de la culture et du sport (ci-après: le Département) porte la responsabilité pédagogique et administrative des
-écoles.
-1
+<sup>2</sup> Il assure sa tâche en déléguant, par l’intermédiaire du Service de la formation professionnelle (ci-après: le Service), des compétences aux directions des écoles concernées.
 
-* Tableaux des modifications à la fin du document
+<sup>3</sup> Le Département attribue les ressources pour les tâches d’enseignement, de direction, de fonctionnement et de développement des écoles. Celles-ci peuvent être attribuées au moyen d’une enveloppe globale.
 
-1
+###### Art. 3 Structure
 
-412.310
-Il assure sa tâche en déléguant, par l’intermédiaire du Service de la formation professionnelle (ci-après: le Service), des compétences aux directions des écoles concernées.
-2
+<sup>1</sup> Chaque école comprend:
 
-Le Département attribue les ressources pour les tâches d’enseignement,
-de direction, de fonctionnement et de développement des écoles. Celles-ci
-peuvent être attribuées au moyen d’une enveloppe globale.
-3
+- a) le collège de direction formé des organes de direction suivants:
+  -  le directeur,
+  -  les chefs de section.
+  -  …
+- b) le corps enseignant:
+  -  les responsables/coordinateurs de filières, de professions, de secteurs ou de domaines,
+  -  les titulaires,
+  -  les maîtres professionnels;
+- c) les collaborateurs administratifs et techniques;
+- d) les apprentis et les élèves.
 
-Art. 3
-1
+# 2 Les organes de direction
 
-Structure
+###### Art. 4 Le directeur
 
-Chaque école comprend:
+<sup>1</sup> Le directeur est engagé par le Conseil d’Etat, sur proposition du Département.
 
-a)
+<sup>2</sup> Il doit être porteur d’un titre d’enseignement conforme à la législation fédérale et cantonale et/ou reconnu par le Département pour ce degré. Le directeur exerce, en principe, son activité directoriale à plein temps.
 
-b)
+<sup>3</sup> Il est tenu de suivre une formation spécifique à sa fonction et reconnue par le Département.
 
-c)
-d)
+<sup>4</sup> Il délègue des tâches spécifiques à ses collaborateurs.
 
-le collège de direction formé des organes de direction suivants:
-1.
-le directeur,
-2.
-les chefs de section,
-3.
-le responsable administratif selon la taille et la structure de l'établissement;
-le corps enseignant:
-1.
-les responsables/coordinateurs de filières, de professions, de
-secteurs ou de domaines,
-2.
-les titulaires,
-3.
-les maîtres professionnels;
-les collaborateurs administratifs et techniques;
-les apprentis et les élèves.
+###### Art. 5 Responsabilités et missions du directeur
 
-2 Les organes de direction
-Art. 4
+<sup>1</sup> Le directeur porte la responsabilité générale de l’établissement.
 
-Le directeur
+<sup>2</sup> Les missions du directeur sont fixées dans un cahier des charges et portent notamment sur les responsabilités suivantes:
 
-Le directeur est engagé par le Conseil d’Etat, sur proposition du Département.
-1
+- a) direction pédagogique;
+- b) ressources humaines/conduite du personnel;
+- c) gestion du temps de travail des enseignants selon le principe de l'annualisation;
+- d) gestion administrative, organisationnelle et financière;
+- e) gestion de la qualité;
+- f) collaboration avec les partenaires;
+- g) représentation de l'école et, sur mandats, représentation du Service ou du Département.
 
-Il doit être porteur d’un titre d’enseignement conforme à la législation fédérale et cantonale et/ou reconnu par le Département pour ce degré. Le directeur exerce, en principe, son activité directoriale à plein temps.
-2
+###### Art. 6 La section
 
-Il est tenu de suivre une formation spécifique à sa fonction et reconnue
-par le Département.
-3
+<sup>1</sup> La section est rattachée principalement à un domaine ou à un groupe de professions.
 
-4
+<sup>2</sup> La création d’une section est décidée par le Département en fonction notamment de l’effectif des jeunes en formation, du nombre de professions, de la taille du domaine, de la complexité des ordonnances de formation, de la gestion des ateliers et des cours interentreprises et de la taille des champs d’activité.
 
-2
+###### Art. 7 Le chef de section
 
-Il délègue des tâches spécifiques à ses collaborateurs.
+<sup>1</sup> Le chef de section est engagé par le Conseil d’Etat, sur proposition du Département et préavis du directeur.
 
-412.310
-Art. 5
-1
+<sup>2</sup> Il exerce, en principe, son activité de chef de section à plein temps. \*
 
-Responsabilités et missions du directeur
+<sup>3</sup> Il est tenu de suivre une formation spécifique à sa fonction et reconnue par le Département.
 
-Le directeur porte la responsabilité générale de l’établissement.
+###### Art. 8 Missions et compétences du chef de section
 
-Les missions du directeur sont fixées dans un cahier des charges et
-portent notamment sur les responsabilités suivantes:
-2
+<sup>1</sup> Le chef de section est le collaborateur direct du directeur et gère sa section conformément à un cahier des charges qui comprend notamment:
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
+- a) la gestion organisationnelle et administrative de la section;
+- b) la gestion pédagogique et l'organisation du travail du personnel;
+- c) la gestion des apprentis et des élèves;
+- d) les tâches de direction verticales et transversales qui lui sont confiées par le directeur.
 
-direction pédagogique;
-ressources humaines/conduite du personnel;
-gestion du temps de travail des enseignants selon le principe de l'annualisation;
-gestion administrative, organisationnelle et financière;
-gestion de la qualité;
-collaboration avec les partenaires;
-représentation de l'école et, sur mandats, représentation du Service
-ou du Département.
+###### Art. 9 \* …
 
-Art. 6
+###### Art. 10 Le collège de direction
 
-La section
+<sup>1</sup> Le collège de direction est l’organe stratégique et opérationnel de la conduite de l’école.
 
-La section est rattachée principalement à un domaine ou à un groupe de
-professions.
-1
+<sup>2</sup> Il est convoqué par le directeur et traite des questions importantes touchant la vie de l’école, notamment les infrastructures, la gestion, l’organisation, la pédagogie, l’éducation, les règlements.
 
-La création d’une section est décidée par le Département en fonction notamment de l’effectif des jeunes en formation, du nombre de professions,
-de la taille du domaine, de la complexité des ordonnances de formation, de
-la gestion des ateliers et des cours interentreprises et de la taille des
-champs d’activité.
-2
+<sup>3</sup> Le directeur peut convoquer d'autres responsables de l’école ou des intervenants externes pour des points particuliers liés au fonctionnement de l’école.
 
-Art. 7
+# 3 Le corps enseignant
 
-Le chef de section
+###### Art. 11 Les enseignants
 
-Le chef de section est engagé par le Conseil d’Etat, sur proposition du
-Département et préavis du directeur.
-1
+<sup>1</sup> Le statut des enseignants est régi par les législations en la matière. Leurs tâches sont définies dans un cahier des charges.
 
-Il consacre 80 pour cent de son temps à la section, le solde de 20 pour
-cent étant consacré à l’enseignement.
-2
+<sup>2</sup> Le directeur est compétent pour leur attribuer des tâches qui ne sont pas explicitement mentionnées dans le cahier des charges mais qui sont en lien avec le fonctionnement de l’école.
 
-Il est tenu de suivre une formation spécifique à sa fonction et reconnue
-par le Département.
-3
+###### Art. 12 Les chefs de filières
 
-3
+<sup>1</sup> Les chefs de filières regroupent les responsables/coordinateurs de filières, de professions, de secteurs ou de domaines.
 
-412.310
-Art. 8
+<sup>2</sup> Ils sont désignés par le directeur, sur proposition du chef de section.
 
-Missions et compétences du chef de section
+<sup>3</sup> Leurs missions figurent dans un descriptif de fonction.
 
-Le chef de section est le collaborateur direct du directeur et gère sa section conformément à un cahier des charges qui comprend notamment:
-1
+<sup>4</sup> Ils bénéficient d'une réduction annuelle maximale de deux périodes d'enseignement pour assumer ces missions.
 
-a)
-b)
-c)
-d)
+###### Art. 13 Réunion du corps enseignant
 
-la gestion organisationnelle et administrative de la section;
-la gestion pédagogique et l'organisation du travail du personnel;
-la gestion des apprentis et des élèves;
-les tâches de direction verticales et transversales qui lui sont confiées
-par le directeur.
+<sup>1</sup> Le corps enseignant est convoqué au minimum deux fois par année par le directeur dans le but:
 
-Art. 9
+- a) de traiter des questions d'éducation, de pédagogie et d'administration;
+- b) de permettre au directeur de renseigner son corps enseignant sur la marche générale de l'école et sur les événements qui se préparent;
+- c) de permettre au corps enseignant de faire des propositions au directeur.
 
-Le responsable administratif
+<sup>2</sup> Selon les besoins, le corps enseignant d’une section peut également être convoqué par le chef de section. Les questions soulevées sont transmises au directeur par le chef de section.
 
-La création et le statut du responsable administratif sont régis par la loi
-sur le personnel de l’Etat du Valais et les dispositions y afférentes. Ses
-tâches sont définies dans un cahier des charges.
-1
+###### Art. 14 Le conseil de classe
 
-Le directeur est compétent pour lui attribuer des tâches qui ne sont pas
-explicitement mentionnées dans le cahier des charges mais qui sont en lien
-avec le fonctionnement de l’école.
-2
+<sup>1</sup> Le conseil de classe se compose du titulaire et des maîtres professionnels enseignant dans une même classe.
 
-Art. 10
+<sup>2</sup> Il est le lieu où sont débattues et coordonnées toutes les questions touchant à la vie d’une classe et de ses apprentis et élèves.
 
-Le collège de direction
+<sup>3</sup> Il délibère sur les questions qui lui sont soumises par le directeur et le conseil de direction.
 
-Le collège de direction est l’organe stratégique et opérationnel de la
-conduite de l’école.
-1
+<sup>4</sup> Chaque enseignant est tenu d’assister aux séances des conseils de classe convoqué par le titulaire ou le chef de section.
 
-Il est convoqué par le directeur et traite des questions importantes touchant la vie de l’école, notamment les infrastructures, la gestion, l’organisation, la pédagogie, l’éducation, les règlements.
-2
+# 4 Les collaborateurs administratifs et techniques
 
-Le directeur peut convoquer d'autres responsables de l’école ou des intervenants externes pour des points particuliers liés au fonctionnement de
-l’école.
-3
+###### Art. 15 Le personnel administratif et technique
 
-3 Le corps enseignant
-Art. 11
+<sup>1</sup> La création et le statut des collaborateurs administratifs et techniques sont régis par la loi sur le personnel de l’Etat du Valais et les dispositions y afférentes. Leurs tâches sont définies dans un cahier des charges.
 
-Les enseignants
+<sup>2</sup> Le directeur est compétent pour leur attribuer des tâches qui ne sont pas explicitement mentionnées dans le cahier des charges mais qui sont en lien avec le fonctionnement de l’école.
 
-Le statut des enseignants est régi par les législations en la matière. Leurs
-tâches sont définies dans un cahier des charges.
-1
+# 5 Les apprentis et les élèves
 
-4
+###### Art. 16 Les apprentis et les élèves des écoles
 
-412.310
-Le directeur est compétent pour leur attribuer des tâches qui ne sont pas
-explicitement mentionnées dans le cahier des charges mais qui sont en lien
-avec le fonctionnement de l’école.
-2
+<sup>1</sup> Les écoles sont fréquentées par:
 
-Art. 12
+- a) des apprentis au bénéfice d'un contrat d'apprentissage;
+- b) des élèves inscrits dans des filières de maturité professionnelle;
+- c) des élèves suivant des formations spécifiques organisées par le Département.
 
-Les chefs de filières
+<sup>2</sup> D’autres personnes peuvent fréquenter les écoles avec un statut d’auditeurs, sur autorisation du Service.
 
-Les chefs de filières regroupent les responsables/coordinateurs de filières,
-de professions, de secteurs ou de domaines.
-1
+<sup>3</sup> Les cas particuliers relèvent de la compétence du Service, directeur de l’école entendu.
 
-2
+<sup>4</sup> Les apprentis, les élèves et les auditeurs sont régis par les divers règlements du Conseil d’Etat et les règlements internes propres à chaque école.
 
-Ils sont désignés par le directeur, sur proposition du chef de section.
+# 6 Dispositions finales
 
-3
+###### Art. 17 Abrogation
 
-Leurs missions figurent dans un descriptif de fonction.
+<sup>1</sup> La présente ordonnance abroge l'ordonnance concernant le statut et le traitement du personnel de l'enseignement professionnel du 21 août 1991.
 
-Ils bénéficient d'une réduction annuelle maximale de deux périodes d'enseignement pour assumer ces missions.
-4
+###### Art. 18 Entrée en vigueur
 
-Art. 13
+<sup>1</sup> La présente ordonnance sera publiée dans le Bulletin officiel et entre en vigueur avec effet rétroactif au 1<sup>er</sup> septembre 2012.
 
-Réunion du corps enseignant
+RCV BO/Abl. 3/2013
 
-Le corps enseignant est convoqué au minimum deux fois par année par le
-directeur dans le but:
-1
+# Tableau des modifications par date de décision
 
-a)
-b)
-c)
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 10.01.2013 | 01.09.2012 | Acte législatif | première version | BO/Abl. 3/2013 |
+| 03.07.2024 | 01.09.2023 | Titre de l'acte législatif | modifié | RO/AGS 2024-080 |
+| 03.07.2024 | 01.09.2023 | Art. 3 al. 1, a), 2. | modifié | RO/AGS 2024-080 |
+| 03.07.2024 | 01.09.2023 | Art. 3 al. 1, a), 3. | abrogé | RO/AGS 2024-080 |
+| 03.07.2024 | 01.09.2023 | Art. 7 al. 2 | modifié | RO/AGS 2024-080 |
+| 03.07.2024 | 01.09.2023 | Art. 9 | abrogé | RO/AGS 2024-080 |
 
-de traiter des questions d'éducation, de pédagogie et d'administration;
-de permettre au directeur de renseigner son corps enseignant sur la
-marche générale de l'école et sur les événements qui se préparent;
-de permettre au corps enseignant de faire des propositions au directeur.
+# Tableau des modifications par disposition
 
-Selon les besoins, le corps enseignant d’une section peut également être
-convoqué par le chef de section. Les questions soulevées sont transmises
-au directeur par le chef de section.
-2
-
-Art. 14
-
-Le conseil de classe
-
-Le conseil de classe se compose du titulaire et des maîtres professionnels enseignant dans une même classe.
-1
-
-Il est le lieu où sont débattues et coordonnées toutes les questions touchant à la vie d’une classe et de ses apprentis et élèves.
-2
-
-Il délibère sur les questions qui lui sont soumises par le directeur et le
-conseil de direction.
-3
-
-Chaque enseignant est tenu d’assister aux séances des conseils de
-classe convoqué par le titulaire ou le chef de section.
-4
-
-5
-
-412.310
-4 Les collaborateurs administratifs et techniques
-Art. 15
-
-Le personnel administratif et technique
-
-La création et le statut des collaborateurs administratifs et techniques
-sont régis par la loi sur le personnel de l’Etat du Valais et les dispositions y
-afférentes. Leurs tâches sont définies dans un cahier des charges.
-1
-
-Le directeur est compétent pour leur attribuer des tâches qui ne sont pas
-explicitement mentionnées dans le cahier des charges mais qui sont en lien
-avec le fonctionnement de l’école.
-2
-
-5 Les apprentis et les élèves
-Art. 16
-1
-
-Les apprentis et les élèves des écoles
-
-Les écoles sont fréquentées par:
-
-a)
-b)
-c)
-
-des apprentis au bénéfice d'un contrat d'apprentissage;
-des élèves inscrits dans des filières de maturité professionnelle;
-des élèves suivant des formations spécifiques organisées par le Département.
-
-D’autres personnes peuvent fréquenter les écoles avec un statut d’auditeurs, sur autorisation du Service.
-2
-
-Les cas particuliers relèvent de la compétence du Service, directeur de
-l’école entendu.
-3
-
-Les apprentis, les élèves et les auditeurs sont régis par les divers règlements du Conseil d’Etat et les règlements internes propres à chaque école.
-4
-
-6 Dispositions finales
-Art. 17
-
-Abrogation
-
-La présente ordonnance abroge l'ordonnance concernant le statut et le
-traitement du personnel de l'enseignement professionnel du 21 août 1991.
-1
-
-6
-
-412.310
-Art. 18
-
-Entrée en vigueur
-
-La présente ordonnance sera publiée dans le Bulletin officiel et entre en
-vigueur avec effet rétroactif au 1er septembre 2012.
-1
-
-7
-
-412.310
-
-Tableau des modifications par date de décision
-Décision
-10.01.2013
-
-8
-
-Entrée en
-vigueur
-01.09.2012
-
-Elément
-
-Modification
-
-Source publication
-
-Acte législatif
-
-première
-version
-
-BO/Abl. 3/2013
-
-412.310
-
-Tableau des modifications par disposition
-Elément
-
-Décision
-
-Acte législatif
-
-10.01.2013
-
-Entrée en
-vigueur
-01.09.2012
-
-Modification
-
-Source publication
-
-première
-version
-
-BO/Abl. 3/2013
-
-9
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 10.01.2013 | 01.09.2012 | première version | BO/Abl. 3/2013 |
+| Titre de l'acte législatif | 03.07.2024 | 01.09.2023 | modifié | RO/AGS 2024-080 |
+| Art. 3 al. 1, a), 2. | 03.07.2024 | 01.09.2023 | modifié | RO/AGS 2024-080 |
+| Art. 3 al. 1, a), 3. | 03.07.2024 | 01.09.2023 | abrogé | RO/AGS 2024-080 |
+| Art. 7 al. 2 | 03.07.2024 | 01.09.2023 | modifié | RO/AGS 2024-080 |
+| Art. 9 | 03.07.2024 | 01.09.2023 | abrogé | RO/AGS 2024-080 |
