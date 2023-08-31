@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/600"
 title: "Legge federale del 16 marzo 2012 sulla circolazione delle specie di fauna e di flora protette (LF-CITES)"
 short: "LF-CITES"
 lang: "it"
-version: "2022-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/600/20220301/it/xml/fedlex-data-admin-ch-eli-cc-2013-600-20220301-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/600/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2013-600-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla circolazione delle specie di fauna <br>e di flora protet
 
 (LF-CITES)
 
-del 16 marzo 2012 (Stato 1° marzo 2022) (Stato 1° marzo 2022)
+del 16 marzo 2012 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -273,11 +273,7 @@ L’USAV e gli altri organi di controllo si trasmettono i dati necessari all’a
 
 <sup>1</sup> L’USAV può comunicare i dati trattati in virtù della presente legge, in particolare i dati personali degni di particolare protezione concernenti le sanzioni amministrative e penali, alle autorità di altri Stati nonché alle organizzazioni sovranazionali e internazionali, per quanto siano necessari all’esecuzione della CITES.
 
-<sup>2</sup> I dati possono essere comunicati mediante procedura di richiamo se la legislazione estera corrispondente garantisce un’adeguata tutela della personalità delle persone interessate. Il Consiglio federale designa gli Stati nonché le organizzazioni sovranazionali e internazionali che garantiscono tale tutela.
-
-<sup>3</sup> Il termine di opposizione è di 30 giorni.[^17]
-
-<sup>4</sup> La procedura di opposizione è gratuita, salvo se si tratta di un’opposizione temeraria.[^18]
+<sup>2</sup> I dati possono essere comunicati mediante procedura di richiamo se la legislazione estera corrispondente garantisce una protezione adeguata dei dati conformemente all’articolo 16 della legge federale del 25 settembre 2020[^17] sulla protezione dei dati.[^18] Il Consiglio federale designa gli Stati nonché le organizzazioni sovranazionali e internazionali che garantiscono tale tutela.
 
 # Sezione 6: Rimedi giuridici
 
@@ -383,8 +379,8 @@ Allegato 2
 [^14]: Per. introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° mar. 2022 (RU 2022 128; FF 2020 6987).
 [^15]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° mar. 2022 (RU 2022 128; FF 2020 6987).
 [^16]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° mar. 2022 (RU 2022 128; FF 2020 6987).
-[^17]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° mar. 2022 (RU 2022 128; FF 2020 6987).
-[^18]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° mar. 2022 (RU 2022 128; FF 2020 6987).
+[^17]: RS 235.1
+[^18]: Nuovo testo giusta l’all. 1 n. II 38 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^19]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° mar. 2022 (RU 2022 128; FF 2020 6987).
 [^20]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° mar. 2022 (RU 2022 128; FF 2020 6987).
 [^21]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° mar. 2022 (RU 2022 128; FF 2020 6987).
@@ -398,7 +394,7 @@ Allegato 2
 [^29]: RS 916.40
 [^30]: RS 922.0
 [^31]: RS 923.0
-[^32]: Nuovo testo giusta il n. II 1 dell’all. alla L del 20 giu. 2014 sulle derrate alimentari, in vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
+[^32]: Nuovo testo giusta l. n. II 1 della L del 20 giu. 2014 sulle derrate alimentari, in vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
 [^33]: DCF del 4 set. 2013.
 [^34]: Le mod. possono essere consultate alla RU 2013 3095.
 [^35]: RS 916.40
