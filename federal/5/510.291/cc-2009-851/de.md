@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/851"
 title: "Verordnung vom 4. Dezember 2009 über den Nachrichtendienst der Armee (V-NDA)"
 short: "V-NDA"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/851/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2009-851-20200701-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/851/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2009-851-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Nachrichtendienst der Armee
 
 (V-NDA)
 
-vom 4. Dezember 2009 (Stand am 1. Juli 2020)
+vom 4. Dezember 2009 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -69,7 +69,7 @@ Der NDA kann seine Produkte interessierten Stellen von Bund und Kantonen zur Ver
 
 <sup>1</sup> Der NDA arbeitet insbesondere in den gemeinsamen thematischen Bereichen nach dem Nachrichtendienstgesetz vom 25. September 2015[^3] und nach Artikel 99 Absatz 1 MG eng mit dem Nachrichtendienst des Bundes (NDB) zusammen.[^4] NDA und NDB pflegen einen regelmässigen Informationsaustausch und unterstützen sich gegenseitig bei der Erfüllung ihrer Aufgaben.
 
-<sup>2</sup> ...[^5]
+<sup>2</sup> …[^5]
 
 <sup>3</sup> Die Beschaffung, Auswertung und Verbreitung von für die Armee bedeutsamen Informationen liegt im Verantwortungsbereich des NDA.
 
@@ -105,19 +105,19 @@ Die Beschaffung und Gewinnung von armeerelevanten Informationen erfolgt:
 
 # 5. Abschnitt: Bearbeitung und Weitergabe von Informationen und Personendaten
 
-###### Art. 8 Bearbeitung von besonders schützenswerten Personendaten <br>und Persönlichkeitsprofilen
+###### Art. 8 Bearbeitung von Personendaten[^7]
 
-Der NDA kann die für einen Armeeeinsatz notwendigen Personendaten mit Einschluss von besonders schützenswerten Personendaten und Persönlichkeitsprofilen bearbeiten:
+Der NDA kann die für einen Armeeeinsatz notwendigen Personendaten bearbeiten, einschliesslich Personendaten, welche die Beurteilung des Gefährlichkeitsgrades einer Person erlauben, unabhängig davon, ob es sich um besonders schützenswerte Personendaten handelt oder nicht:[^8]
 
 - a. zum Schutz von Angehörigen der Armee, ihrer Mitarbeiterinnen und Mitarbeiter sowie ihrer Infrastruktur und Quellen vor sicherheitsgefährdenden oder geheimdienstlichen Tätigkeiten;
 - b. für die Überprüfung der für die Aufgabenerfüllung notwendigen Nachrichtenzugänge;
 - c. bei Vorgängen im Ausland, die von sicherheitspolitischer Bedeutung für die Schweiz sind.
 
-###### Art. 9 Ausnahme von der Publizierung der Datensammlungen
+###### Art. 9[^9] Ausnahme von der Pflicht zur Meldung der Bearbeitungstätigkeiten an den EDÖB
 
-<sup>1</sup> Datensammlungen, die im Rahmen der Informationsbeschaffung nach Artikel 99 Absatz 2 MG angelegt wurden, werden nicht im Register der Datensammlungen nach Artikel 11*a* des Bundesgesetzes vom 19. Juni 1992[^7] über den Datenschutz aufgeführt, wenn dies die Informationsbeschaffung gefährden würde.
+<sup>1</sup> Datenbearbeitungstätigkeiten, die im Rahmen der Informationsbeschaffung nach Artikel 99 Absatz 2 MG durchgeführt werden, müssen dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) nicht gemeldet werden, wenn dies die Informationsbeschaffung gefährden würde.
 
-<sup>2</sup> Der NDA informiert den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten in einer allgemeinen Form über diese Datensammlungen.
+<sup>2</sup> Der NDA informiert den EDÖB in einer allgemeinen Form über diese Datenbearbeitungstätigkeiten.
 
 ###### Art. 10 Weitergabe von Personendaten
 
@@ -128,11 +128,11 @@ Der NDA darf Personendaten, die er nach Artikel 99 Absatz 2 MG beschafft hat, an
 - a. dies zur Erfüllung seiner gesetzlichen Aufgaben notwendig ist; oder
 - b. die Bearbeitung der entsprechenden Personendaten in den gesetzlichen Zuständigkeitsbereich der empfangenden Stelle fällt.
 
-<sup>2</sup> Mit den Personendaten dürfen keine selbstständigen Datensammlungen erstellt werden.
+<sup>2</sup> Mit den Personendaten dürfen keine selbstständigen Datenbanken erstellt werden.[^10]
 
 <sup>3</sup> Personendaten sind nach Ende des Assistenzdiensteinsatzes zu vernichten.
 
-# 5a. Abschnitt:[^8] Informatiksystem Militärischer Nachrichtendienst
+# 5a. Abschnitt:[^11] Informatiksystem Militärischer Nachrichtendienst
 
 ###### Art. 10a Verantwortliches Organ und Zweck
 
@@ -169,7 +169,7 @@ Der NDA beschafft die Daten für das Ik MND:
 
 Die Daten des Ik MND werden bis auf Widerruf, längstens aber während 45 Jahren nach ihrer Beschaffung aufbewahrt.
 
-# 5b. Abschnitt:[^9] Imagery-Analyst-System
+# 5b. Abschnitt:[^12] Imagery-Analyst-System
 
 ###### Art. 10f Verantwortliches Organ und Zweck
 
@@ -228,7 +228,7 @@ Nachrichtendienstliche Informationsquellen sind insbesondere:
 - a. Personen, die dem NDA sensitive Informationen weitergeben;
 - b. inländische und ausländische Sicherheitsorgane, mit denen der NDA zusammenarbeitet;
 - c. die Funkaufklärung;
-- d. die Bildaufklärung (IMINT).[^10]
+- d. die Bildaufklärung (IMINT).[^13]
 
 <sup>3</sup>
 
@@ -239,7 +239,7 @@ Bei der Einzelfallabwägung nach Absatz 1 sind folgende Grundsätze zu berücksi
   Die Identität der ausländischen Sicherheitsorgane wird geheimgehalten, ausser wenn:
   - 1. das ausländische Sicherheitsorgan der Weitergabe der Information zustimmt; oder
   - 2. die Weitergabe der Information die Weiterführung der Zusammenarbeit mit dem ausländischen Sicherheitsorgan nicht gefährdet.
-- c.[^11] Bei der Funk- und Bildaufklärung werden alle Informationen zur Infrastruktur, zu den eingesetzten technischen Mitteln und zu den operativen Methoden geheim gehalten, ausser wenn deren Weitergabe die Auftragserfüllung des NDA nicht gefährdet.
+- c.[^14] Bei der Funk- und Bildaufklärung werden alle Informationen zur Infrastruktur, zu den eingesetzten technischen Mitteln und zu den operativen Methoden geheim gehalten, ausser wenn deren Weitergabe die Auftragserfüllung des NDA nicht gefährdet.
 
 <sup>4</sup> Lehnt der NDA eine Weitergabe ab, so erlässt das VBS eine beschwerdefähige Verfügung. Meinungsverschiedenheiten zwischen Behörden werden einvernehmlich beigelegt.
 
@@ -251,9 +251,9 @@ Bei der Einzelfallabwägung nach Absatz 1 sind folgende Grundsätze zu berücksi
 
 <sup>1</sup> Der NDA stellt die Rechtmässigkeit seines Handelns im Sinne einer Selbstkontrolle sicher.
 
-<sup>2</sup> Die Aufsicht über den NDA erfolgt gestützt auf Artikel 99 Absatz 5 MG durch die unabhängige Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten.[^12]
+<sup>2</sup> Die Aufsicht über den NDA erfolgt gestützt auf Artikel 99 Absatz 5 MG durch die unabhängige Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten.[^15]
 
-###### Art. 13–15[^13]
+###### Art. 13–15[^16]
 
 # 8. Abschnitt: Archivierung
 
@@ -261,7 +261,7 @@ Bei der Einzelfallabwägung nach Absatz 1 sind folgende Grundsätze zu berücksi
 
 <sup>1</sup> Der NDA bietet nicht mehr benötigte oder zur Vernichtung bestimmte Daten dem Bundesarchiv zur Archivierung an.
 
-<sup>2</sup> ...[^14]
+<sup>2</sup> …[^17]
 
 <sup>3</sup> Er vernichtet die vom Bundesarchiv als nicht archivwürdig bezeichneten Daten. Vorbehalten bleiben weitere gesetzliche Bestimmungen über die Datenvernichtung.
 
@@ -285,11 +285,14 @@ Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 [^4]: Fassung gemäss Anhang 4 Ziff. II 10 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
 [^5]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4619).
 [^6]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4619).
-[^7]: SR 235.1
-[^8]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2031).
-[^9]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2031).
-[^10]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4619).
-[^11]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4619).
-[^12]: Fassung gemäss Anhang Ziff. 4 der V vom 16. Aug. 2017 über die Aufsicht über die nachrichtendienstlichen Tätigkeiten, in Kraft seit 1. Sept. 2017 (AS 2017 4231).
-[^13]: Aufgehoben durch Anhang Ziff. 4 der V vom 16. Aug. 2017 über die Aufsicht über die nachrichtendienstlichen Tätigkeiten, mit Wirkung seit 1. Sept. 2017 (AS 2017 4231).
-[^14]: Aufgehoben durch Anhang Ziff. 4 der V vom 16. Aug. 2017 über die Aufsicht über die nachrichtendienstlichen Tätigkeiten, mit Wirkung seit 1. Sept. 2017 (AS 2017 4231).
+[^7]: Fassung gemäss Anhang 2 Ziff. II 59 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^8]: Fassung gemäss Anhang 2 Ziff. II 59 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^9]: Fassung gemäss Anhang 2 Ziff. II 59 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^10]: Fassung gemäss Anhang 2 Ziff. II 59 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^11]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2031).
+[^12]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2031).
+[^13]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4619).
+[^14]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4619).
+[^15]: Fassung gemäss Anhang Ziff. 4 der V vom 16. Aug. 2017 über die Aufsicht über die nachrichtendienstlichen Tätigkeiten, in Kraft seit 1. Sept. 2017 (AS 2017 4231).
+[^16]: Aufgehoben durch Anhang Ziff. 4 der V vom 16. Aug. 2017 über die Aufsicht über die nachrichtendienstlichen Tätigkeiten, mit Wirkung seit 1. Sept. 2017 (AS 2017 4231).
+[^17]: Aufgehoben durch Anhang Ziff. 4 der V vom 16. Aug. 2017 über die Aufsicht über die nachrichtendienstlichen Tätigkeiten, mit Wirkung seit 1. Sept. 2017 (AS 2017 4231).
