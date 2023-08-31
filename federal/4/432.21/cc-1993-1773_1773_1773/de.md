@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773"
 title: "Bundesgesetz vom 18. Dezember 1992 über die Schweizerische Nationalbibliothek (Nationalbibliotheksgesetz, NBibG)"
 short: "NBibG"
 lang: "de"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773/20210201/de/xml/fedlex-data-admin-ch-eli-cc-1993-1773_1773_1773-20210201-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1993-1773_1773_1773-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
 432.21
 
-Bundesgesetz<br>über die Schweizerische Nationalbibliothek**<sup>[^1]</sup>**
+Bundesgesetz<br>über die Schweizerische Nationalbibliothek<sup>[^1]</sup>
 
 (Nationalbibliotheksgesetz, NBibG)
 
-vom 18. Dezember 1992 (Stand am 1. Februar 2021)
+vom 18. Dezember 1992 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -36,7 +36,7 @@ Dieses Gesetz regelt die Aufgaben und die Organisation der Schweizerischen Natio
 
 <sup>1</sup> Die Nationalbibliothek hat zur Aufgabe, gedruckte oder auf anderen Informationsträgern gespeicherte Informationen, die einen Bezug zur Schweiz haben, zu sammeln, zu erschliessen, zu erhalten und zu vermitteln.
 
-<sup>2</sup> Sie verzeichnet öffentlich zugängliche Datensammlungen, die einen Bezug zur Schweiz aufweisen.
+<sup>2</sup> Sie verzeichnet öffentlich zugängliche Datenbanken, die einen Bezug zur Schweiz aufweisen.[^5]
 
 <sup>3</sup> Sie trägt zur Entwicklung des nationalen und internationalen Bibliothekswesens bei.
 
@@ -74,9 +74,9 @@ Die Nationalbibliothek ermöglicht ihrem Publikum, insbesondere mit den Lesesäl
 
 <sup>2</sup> Das Schweizerische Literaturarchiv hat zur Aufgabe, die Nachlässe und die persönlichen Archive von schweizerischen oder mit der Schweiz verbundenen Personen, deren Werk für die Kultur und das Geistesleben des Landes von Bedeutung ist, zu erwerben, zu sammeln, zu erschliessen und zu vermitteln.
 
-###### Art. 7 Verzeichnung von Datensammlungen
+###### Art. 7 Verzeichnung von Datenbanken[^6]
 
-Die Nationalbibliothek verzeichnet die öffentlich zugänglichen Datensammlungen, die:
+Die Nationalbibliothek verzeichnet die öffentlich zugänglichen Datenbanken, die:[^7]
 
 - a. in der Schweiz betrieben werden;
 - b. im Ausland betrieben werden und Daten enthalten, die für die Schweiz von besonderer Bedeutung sind.
@@ -85,7 +85,7 @@ Die Nationalbibliothek verzeichnet die öffentlich zugänglichen Datensammlungen
 
 Die Nationalbibliothek erbringt Dienstleistungen im Bereich der Informationsvermittlung. Sie kann Dokumentationsaufträge sowie Forschungsaufträge im Bereich des Bibliothekswesens übernehmen.
 
-###### Art. 8a[^5] Gewerbliche Leistungen
+###### Art. 8a[^8] Gewerbliche Leistungen
 
 <sup>1</sup>
 
@@ -125,12 +125,12 @@ Der Bundesrat kann die Nationalbibliothek im Rahmen ihrer Aufgaben mit weiteren 
 
 Der Bund kann Finanzhilfen ausrichten an öffentliche Institutionen der Kantone und Gemeinden, die mit der Nationalbibliothek zusammenarbeiten und:
 
-- a.[^6] ...
+- a.[^9] …
 - b. bedeutende Bestände an Druckwerken oder anderen Informationsträgern, die unter den Sammelauftrag fallen, besitzen und weitersammeln.
 
 <sup>2</sup> Die Finanzhilfen können mit der Bedingung verbunden werden, dass die mit Hilfe des Bundes erworbenen oder hergestellten gedruckten oder auf anderen Informationsträgern gespeicherten Informationen öffentlich zugänglich gemacht werden.
 
-<sup>3</sup> Finanzhilfen können auch durch einen Leistungsvertrag im Sinne von Artikel 16 Absatz 2 des Subventionsgesetzes vom 5. Oktober 1990[^7] gewährt werden.[^8]
+<sup>3</sup> Finanzhilfen können auch durch einen Leistungsvertrag im Sinne von Artikel 16 Absatz 2 des Subventionsgesetzes vom 5. Oktober 1990[^10] gewährt werden.[^11]
 
 ###### Art. 13 Angliederung
 
@@ -138,9 +138,9 @@ Der Bund kann Finanzhilfen ausrichten an öffentliche Institutionen der Kantone 
 
 <sup>2</sup> Der Bundesrat entscheidet über die Übernahme.
 
-# 5. Abschnitt: ...
+# 5. Abschnitt: …
 
-###### Art. 14[^9]
+###### Art. 14[^12]
 
 # 6. Abschnitt: Schlussbestimmungen
 
@@ -152,7 +152,7 @@ Der Bund kann Finanzhilfen ausrichten an öffentliche Institutionen der Kantone 
 
 ###### Art. 16 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 29. September 1911[^10] betreffend die Schweizerische Nationalbibliothek wird aufgehoben.
+Das Bundesgesetz vom 29. September 1911[^13] betreffend die Schweizerische Nationalbibliothek wird aufgehoben.
 
 ###### Art. 17 Referendum und Inkrafttreten
 
@@ -160,16 +160,19 @@ Das Bundesgesetz vom 29. September 1911[^10] betreffend die Schweizerische Natio
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1 Juni 1993[^11]
+Datum des Inkrafttretens: 1 Juni 1993[^14]
 
 [^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 [^2]: SR 101
 [^3]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 47; BBl 2020 3131).
 [^4]: BBl 1992 II 1441
-[^5]: Eingefügt durch Anhang Ziff. 2 des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5003; BBl 2009 7207).
-[^6]: Aufgehoben durch Anhang Ziff. II 1 des Kulturförderungsgesetzes vom 11. Dez. 2009, mit Wirkung seit 1. Jan 2012 (AS 2011 6127; BBl 2007 4819 4857).
-[^7]: SR 616.1
-[^8]: Eingefügt durch Anhang Ziff. II 1 des Kulturförderungsgesetzes vom 11. Dez. 2009, in Kraft seit 1. Jan 2012 (AS 2011 6127; BBl 2007 4819 4857).
-[^9]: Aufgehoben durch Ziff. I des BG vom 25. Sept. 2020, mit Wirkung seit 1. Febr. 2021 (AS 2001 47; BBl 2020 3131).
-[^10]: [BS 4 185 195 Art. 3 Abs. 2]
-[^11]: BRB vom 21. Mai 1993
+[^5]: Fassung gemäss Anhang 1 Ziff. II 37 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^6]: Fassung gemäss Anhang 1 Ziff. II 37 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^7]: Fassung gemäss Anhang 1 Ziff. II 37 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^8]: Eingefügt durch Anhang Ziff. 2 des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5003; BBl 2009 7207).
+[^9]: Aufgehoben durch Anhang Ziff. II 1 des Kulturförderungsgesetzes vom 11. Dez. 2009, mit Wirkung seit 1. Jan 2012 (AS 2011 6127; BBl 2007 4819 4857).
+[^10]: SR 616.1
+[^11]: Eingefügt durch Anhang Ziff. II 1 des Kulturförderungsgesetzes vom 11. Dez. 2009, in Kraft seit 1. Jan 2012 (AS 2011 6127; BBl 2007 4819 4857).
+[^12]: Aufgehoben durch Ziff. I des BG vom 25. Sept. 2020, mit Wirkung seit 1. Febr. 2021 (AS 2001 47; BBl 2020 3131).
+[^13]: [BS 4 185, 195 Art. 3 Abs. 2]
+[^14]: BRB vom 21. Mai 1993

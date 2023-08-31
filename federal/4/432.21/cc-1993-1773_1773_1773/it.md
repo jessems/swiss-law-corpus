@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773"
 title: "Legge federale del 18 dicembre 1992 sulla Biblioteca nazionale svizzera (Legge sulla Biblioteca nazionale, LBNS)"
 short: "LBNS"
 lang: "it"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773/20210201/it/xml/fedlex-data-admin-ch-eli-cc-1993-1773_1773_1773-20210201-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1993-1773_1773_1773-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla Biblioteca nazionale svizzera
 
 (Legge sulla Biblioteca nazionale, LBNS)
 
-del 18 dicembre 1992 (Stato 1° febbraio 2021)
+del 18 dicembre 1992 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -36,7 +36,7 @@ La presente legge disciplina i compiti e l’organizzazione della Biblioteca naz
 
 <sup>1</sup> La Biblioteca nazionale ha lo scopo di collezionare, inventariare, conservare, rendere accessibili e far conoscere gli stampati o altri supporti d’informazione che hanno un legame con la Svizzera.
 
-<sup>2</sup> Allestisce e aggiorna l’elenco delle banche dati che hanno un legame con la Svizzera e che sono accessibili al pubblico.
+<sup>2</sup> Allestisce e aggiorna l’elenco delle banche dati che hanno un legame con la Svizzera e che sono accessibili al pubblico.[^4]
 
 <sup>3</sup> Contribuisce allo sviluppo della biblioteconomia a livello nazionale e internazio-nale.
 
@@ -76,7 +76,7 @@ La Biblioteca nazionale permette al pubblico un facile accesso alle sue collezio
 
 ###### Art. 7 Elenco delle banche dati
 
-La Biblioteca nazionale elabora e aggiorna l’elenco delle banche dati accessibili al pubblico che:
+La Biblioteca nazionale elabora e aggiorna l’elenco delle banche dati accessibili al pubblico che:[^5]
 
 - a. sono gestite in Svizzera;
 - b. sono gestite all’estero, ma contengono dati che hanno un’importanza particolare per la Svizzera.
@@ -85,7 +85,7 @@ La Biblioteca nazionale elabora e aggiorna l’elenco delle banche dati accessib
 
 La Biblioteca nazionale fornisce prestazioni nell’ambito della diffusione dell’informazione. Può accettare mandati di documentazione o di ricerca in biblioteconomia.
 
-###### Art. 8a[^4] Prestazioni commerciali
+###### Art. 8a[^6] Prestazioni commerciali
 
 <sup>1</sup>
 
@@ -125,12 +125,12 @@ Il Consiglio federale può incaricare la Biblioteca nazionale di svolgere altre 
 
 La Confederazione può accordare aiuti finanziari a istituzioni pubbliche dei Cantoni e dei Comuni se collaborano con la Biblioteca nazionale e se:
 
-- a.[^5] ...
+- a.[^7] ...
 - b. possiedono e completano importanti fondi di stampati o di altri supporti d’informazione che rientrano nell’incarico di collezione.
 
 <sup>2</sup> Il versamento degli aiuti finanziari può avere come condizione che gli stampati o gli altri supporti d’informazione acquistati o prodotti con l’aiuto della Confederazione siano resi accessibili al pubblico.
 
-<sup>3</sup> Gli aiuti finanziari possono essere accordati anche mediante un contratto di prestazioni ai sensi dell’articolo 16 capoverso 2 della legge del 5 ottobre 1990[^6] sui sussidi.[^7]
+<sup>3</sup> Gli aiuti finanziari possono essere accordati anche mediante un contratto di prestazioni ai sensi dell’articolo 16 capoverso 2 della legge del 5 ottobre 1990[^8] sui sussidi.[^9]
 
 ###### Art. 13 Annessione di istituzioni
 
@@ -140,7 +140,7 @@ La Confederazione può accordare aiuti finanziari a istituzioni pubbliche dei Ca
 
 # Sezione 5: ...
 
-###### Art. 14[^8]
+###### Art. 14[^10]
 
 # Sezione 6: Disposizioni finali
 
@@ -152,7 +152,7 @@ La Confederazione può accordare aiuti finanziari a istituzioni pubbliche dei Ca
 
 ###### Art. 16 Diritto vigente: abrogazione
 
-La legge federale del 29 settembre 1911[^9] sulla Biblioteca nazionale svizzera è abrogata.
+La legge federale del 29 settembre 1911[^11] sulla Biblioteca nazionale svizzera è abrogata.
 
 ###### Art. 17 Referendum ed entrata in vigore
 
@@ -160,15 +160,17 @@ La legge federale del 29 settembre 1911[^9] sulla Biblioteca nazionale svizzera 
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1°giugno 1993[^10]
+Data dell’entrata in vigore: 1°giugno 1993[^12]
 
 [^1]: RS 101
 [^2]: Lemma introdotto dal n. I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 47; FF 2020 2813).
 [^3]: FF 1992 II 1205
-[^4]: Introdotto dall’all. n. 2 della LF del 18 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 5003; FF 2009 6281).
-[^5]: Abrogata dall’all. n. II 1 della LF dell’11 dic. 2009 sulla promozione della cultura, con effetto dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
-[^6]: RS 616.1
-[^7]: Introdotto dall’all. n. II 1 della LF dell’11 dic. 2009 sulla promozione della cultura, in vigore dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
-[^8]: Abrogato dal n. I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 47; FF 2020 2813).
-[^9]: [CS 4 187 197 art. 3 cpv. 2]
-[^10]: DCF del 21 mag. 1993.
+[^4]: La mod. giusta l’all. 1 n. II 37 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023, concerne soltanto il testo tedesco (RU 2022 491; FF 2017 5939).
+[^5]: La mod. giusta l’all. 1 n. II 37 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023, concerne soltanto il testo tedesco (RU 2022 491; FF 2017 5939).
+[^6]: Introdotto dall’all. n. 2 della LF del 18 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 5003; FF 2009 6281).
+[^7]: Abrogata dall’all. n. II 1 della LF dell’11 dic. 2009 sulla promozione della cultura, con effetto dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
+[^8]: RS 616.1
+[^9]: Introdotto dall’all. n. II 1 della LF dell’11 dic. 2009 sulla promozione della cultura, in vigore dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
+[^10]: Abrogato dal n. I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 47; FF 2020 2813).
+[^11]: [CS 4 187 197 art. 3 cpv. 2]
+[^12]: DCF del 21 mag. 1993.
