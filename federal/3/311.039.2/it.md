@@ -4,8 +4,8 @@ sr: "311.039.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/447"
 title: "Ordinanza del 26 giugno 2013 sulla commissione peritale federale incaricata di valutare l'idoneità alla terapia dei criminali internati a vita"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/447/20140101/it/xml/fedlex-data-admin-ch-eli-cc-2013-447-20140101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/447/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2013-447-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sulla commissione peritale federale incaricata di valutare l’idoneità alla terapia dei criminali internati a vita
 
-del 26 giugno 2013 (Stato 1° gennaio 2014)
+del 26 giugno 2013 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -124,7 +124,7 @@ Il rapporto elenca:
 
 ###### Art. 13 Protezione dei dati
 
-<sup>1</sup> Se necessario per l’adempimento dei propri compiti, la Commissione peritale può trattare dati personali, compresi quelli degni di particolare protezione secondo la legge federale del 19 giugno 1992[^3] sulla protezione dei dati.
+<sup>1</sup> Se necessario per l’adempimento dei propri compiti, la Commissione peritale può trattare dati personali, compresi quelli degni di particolare protezione secondo la legge federale del 25 settembre 2020[^3] sulla protezione dei dati.[^4]
 
 <sup>2</sup> La Commissione peritale può comunicare dati personali soltanto con il consenso esplicito dell’interessato.
 
@@ -146,13 +146,13 @@ Il rapporto elenca:
 
 <sup>1</sup> I costi della Commissione peritale sono a carico del DFGP.
 
-<sup>2</sup> Le indennità dei membri della Commissione peritale sono rette dall’articolo 8*n* capoverso 1 lettera a OLOGA[^4].
+<sup>2</sup> Le indennità dei membri della Commissione peritale sono rette dall’articolo 8*n* capoverso 1 lettera a OLOGA[^5].
 
 # Sezione 6: Disposizioni finali
 
 ###### Art. 16 Modifica del diritto vigente
 
-…[^5]
+…[^6]
 
 ###### Art. 17 Entrata in vigore
 
@@ -161,5 +161,6 @@ La presente ordinanza entra in vigore il 1° gennaio 2014.
 [^1]: RS 311.0
 [^2]: RS 172.010.1
 [^3]: RS 235.1
-[^4]: RS 172.010.1
-[^5]: Le mod. possono essere consultate alla RU 2013 2109.
+[^4]: Nuovo testo giusta l’all. 2 n. II 35 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^5]: RS 172.010.1
+[^6]: Le mod. possono essere consultate alla RU 2013 2109.

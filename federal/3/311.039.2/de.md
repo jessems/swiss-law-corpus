@@ -4,8 +4,8 @@ sr: "311.039.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/447"
 title: "Verordnung vom 26. Juni 2013 über die Eidgenössische Fachkommission zur Beurteilung der Behandelbarkeit lebenslänglich verwahrter Straftäter"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/447/20140101/de/xml/fedlex-data-admin-ch-eli-cc-2013-447-20140101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/447/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2013-447-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über die Eidgenössische Fachkommission zur Beurteilung der Behandelbarkeit lebenslänglich verwahrter Straftäter
 
-vom 26. Juni 2013 (Stand am 1. Januar 2014)
+vom 26. Juni 2013 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -86,7 +86,7 @@ Die Fachkommission bestimmt ihre Organisation und ihre Arbeitsweise in einem Reg
 
 <sup>3</sup> Erfüllt die Präsidentin oder der Präsident selber einen Ausstandsgrund, so überträgt sie oder er die Ernennung des Ausschusses an die Vizepräsidentin oder den Vizepräsidenten; erfüllt diese oder dieser ebenfalls einen Ausstandsgrund, so ernennt das nach Lebensjahren älteste Mitglied den Ausschuss.
 
-###### Art. 9 Beschlussfähigkeit undBeschlussfassung
+###### Art. 9 Beschlussfähigkeit undBeschlussfassungv
 
 <sup>1</sup> Die Fachkommission ist beschlussfähig, wenn an der Sitzung oder am Zirkulationsverfahren mindestens sieben Mitglieder teilnehmen. Sie fasst ihre Beschlüsse mit einfachem Mehr.
 
@@ -124,7 +124,7 @@ Im Bericht sind zudem aufzuführen:
 
 ###### Art. 13 Datenschutz
 
-<sup>1</sup> Die Fachkommission darf Personendaten einschliesslich besonders schützenswerter Personendaten nach dem Bundesgesetz vom 19. Juni 1992<sup>[^3]</sup> über den Datenschutz bearbeiten, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist.
+<sup>1</sup> Die Fachkommission darf Personendaten einschliesslich besonders schützenswerter Personendaten nach dem Datenschutzgesetz vom 25. September 2020[^3] bearbeiten, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist.[^4]
 
 <sup>2</sup> Sie darf Personendaten nur bekannt geben, wenn die betroffene Person ausdrücklich eingewilligt hat.
 
@@ -146,7 +146,7 @@ Im Bericht sind zudem aufzuführen:
 
 <sup>1</sup> Die Kosten für die Fachkommission werden vom EJPD getragen.
 
-<sup>2</sup> Die Mitglieder der Fachkommission werden gemäss Artikel 8*n* Absatz 1 Buchstabe a RVOV[^4] entschädigt.
+<sup>2</sup> Die Mitglieder der Fachkommission werden gemäss Artikel 8*n* Absatz 1 Buchstabe a RVOV[^5] entschädigt.
 
 # 6. Abschnitt: Schlussbestimmungen
 
@@ -154,7 +154,7 @@ Im Bericht sind zudem aufzuführen:
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^5]
+…[^6]
 
 ###### Art. 17 Inkrafttreten
 
@@ -163,5 +163,6 @@ Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 [^1]: SR 311.0
 [^2]: SR 172.010.1
 [^3]: SR 235.1
-[^4]: SR 172.010.1
-[^5]: Die Änderungen können unter AS 2013 2109 konsultiert werden.
+[^4]: Fassung gemäss Anhang 2 Ziff. II 35 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^5]: SR 172.010.1
+[^6]: Die Änderungen können unter AS 2013 2109 konsultiert werden.
