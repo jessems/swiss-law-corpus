@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/81"
 title: "Ordonnance du 26 janvier 2011 sur le numéro d'identification des entreprises (OIDE)"
 short: "OIDE"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-81-20220101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2011-81-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le numéro d’identification des entreprises
 
 (OIDE)
 
-du 26 janvier 2011 (Etat le 1<sup>er</sup> janvier 2022)
+du 26 janvier 2011 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -45,9 +45,9 @@ Les services IDE s’annoncent à l’Office fédéral de la statistique (OFS) p
 Les services IDE au sens des art. 5, al. 1, et 9, al. 1, LIDE sont prioritaires, dans l’ordre suivant, pour annoncer à l’OFS des entités IDE et les données IDE de ces dernières:
 
 - a. registre du commerce: registres cantonaux du commerce, registre central de l’Office fédéral du registre du commerce;
-- b.[^5] registres de branches économiques: registres cantonaux de l’agriculture, fichiers de données des services vétérinaires cantonaux, fichiers de données des chimistes cantonaux ou laboratoires cantonaux, registre de l’Office fédéral de l’agriculture, registre des professions médicales (MedReg), registre des professions de la santé (GesReg), registre national des professions de la santé (NAREG), registres cantonaux des avocats, registres cantonaux des notaires;
+- b.[^5] registres de branches économiques: registres cantonaux de l’agriculture, banques de données des services vétérinaires cantonaux, banques de données des chimistes cantonaux ou laboratoires cantonaux, registre de l’Office fédéral de l’agriculture, registre des professions médicales (MedReg), registre des professions de la santé (GesReg), registre national des professions de la santé (NAREG), registres cantonaux des avocats, registres cantonaux des notaires;
 - c. registres des caisses de compensation AVS, registres fiscaux cantonaux, registre des assujettis à la TVA;
-- d.[^6] autres registres: Registre des entreprises et des établissements de l’OFS, fichiers de données de l’Office fédéral de la douane et de la sécurité des frontières[^7] concernant les entreprises enregistrées sous l’appellation importatrices ou exportatrices, système d’information central sur la migration (SYMIC), registres de la caisse nationale d’assurance (Suva) et des assureurs au sens de l’art. 68 de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^8], registre des entreprises de la Principauté du Liechtenstein.
+- d.[^6] autres registres: Registre des entreprises et des établissements de l’OFS, banques de données de l’Office fédéral de la douane et la sécurité des frontières concernant les entreprises enregistrées sous l’appellation importatrices ou exportatrices, système d’information central sur la migration (SYMIC), registres de la caisse nationale d’assurance (Suva) et des assureurs au sens de l’art. 68 de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^7], registre des entreprises de la Principauté du Liechtenstein.
 
 <sup>2</sup> Les autres services IDE peuvent annoncer des entités IDE. Leur annonce est prise en compte pour autant qu’aucune annonce n’ait déjà été faite par un service IDE selon l’al. 1.
 
@@ -63,7 +63,7 @@ Les services IDE au sens des art. 5, al. 1, et 9, al. 1, LIDE sont prioritaires,
 
 <sup>3</sup> L’OFS vérifie si les données sont complètes et non redondantes. S’il y a doublon, l’OFS communique l’IDE existant aux services IDE concernés.
 
-<sup>4</sup> Il peut traiter des données concernant des mutations dans les registres au sens de l’art. 3, al. 1, si cela est nécessaire pour une identification sans équivoque d’entités IDE. Les données du registre des assujettis à la TVA sont accessibles en ligne. Les données qui ne sont pas mentionnées à l’art. 9 ne sont pas reprises dans le registre IDE.[^9]
+<sup>4</sup> Il peut traiter des données concernant des mutations dans les registres au sens de l’art. 3, al. 1, si cela est nécessaire pour une identification sans équivoque d’entités IDE. Les données du registre des assujettis à la TVA sont accessibles en ligne. Les données qui ne sont pas mentionnées à l’art. 9 ne sont pas reprises dans le registre IDE.[^8]
 
 # Section 2 IDE et ajout IDE
 
@@ -79,7 +79,7 @@ L’IDE se compose:
 
 <sup>1</sup> L’OFS attribue l’IDE sans délai à la nouvelle entité IDE.
 
-<sup>2</sup> L’OFS ou un service IDE désigné par lui communique à l’entité IDE l’IDE qui lui a été attribué et l’informe de la signification de ce dernier et des droits et devoirs qui y sont attachés.[^10]
+<sup>2</sup> L’OFS ou un service IDE désigné par lui communique à l’entité IDE l’IDE qui lui a été attribué et l’informe de la signification de ce dernier et des droits et devoirs qui y sont attachés.[^9]
 
 ###### Art. 7 Continuité de l’IDE (art. 4, al. 2, LIDE)
 
@@ -109,7 +109,7 @@ L’ajout IDE pour le registre des assujettis à la TVA est:
 
 <sup>3</sup> L’ajout IDE est postposé à l’IDE.
 
-<sup>4</sup> La gestion de l’ajout IDE dans les fichiers de données des services IDE est facultative.
+<sup>4</sup> La gestion de l’ajout IDE dans les banques de données des services IDE est facultative.[^10]
 
 <sup>5</sup> L’utilisation de l’ajout IDE par les entités IDE est facultative, sous réserve de dispositions légales spécifiques.
 
@@ -270,11 +270,11 @@ L’OFS saisit, modifie ou radie les données d’entités administratives à la
 
 <sup>2</sup> Pour une requête par lots, les prescriptions techniques de l’OFS doivent être observées.
 
-<sup>3</sup> Les particuliers ne peuvent demander la communication de l’IDE dans le cadre de requêtes par lots, que s’ils gèrent déjà les entités IDE correspondantes dans leurs fichiers de données.
+<sup>3</sup> Les particuliers ne peuvent demander la communication de l’IDE dans le cadre de requêtes par lots, que s’ils gèrent déjà les entités IDE correspondantes dans leurs banques de données.[^14]
 
 <sup>4</sup> Seuls les IDE accessibles au public peuvent être communiqués à des particuliers dans le cadre de requêtes par lots.
 
-<sup>5</sup> Un émolument est perçu auprès des particuliers qui font une requête par lots. Il est fixé conformément à l’art. 1, let. h, de l’ordonnance du 25 juin 2003 sur les émoluments et indemnités perçus pour les prestations de services statistiques des unités administratives de la Confédération[^14].
+<sup>5</sup> Un émolument est perçu auprès des particuliers qui font une requête par lots. Il est fixé conformément à l’art. 1, let. h, de l’ordonnance du 25 juin 2003 sur les émoluments et indemnités perçus pour les prestations de services statistiques des unités administratives de la Confédération[^15].
 
 ###### Art. 21 Protection des données (art. 13 LIDE)
 
@@ -341,20 +341,21 @@ Annexe
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^15]
+…[^16]
 
 [^1]: RS 431.03
 [^2]: RS 192.12
 [^3]: RS 916.401
 [^4]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 4255).
-[^5]: Nouvelle teneur selon l’art. 21 de l’O du 13 déc. 2019 concernant le registre LPSan, en vigueur depuis le 1er fév. 2020 (RO 2020 111).
-[^6]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 15 déc. 2014 (RO 2014 3675).
-[^7]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
-[^8]: RS 832.20
-[^9]: Introduit par le ch. II 1 de l’O du 8 mars 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 911).
-[^10]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6651).
+[^5]: Nouvelle teneur selon l’annexe 2 ch. II 53 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^6]: Nouvelle teneur selon l’annexe 2 ch. II 53 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^7]: RS 832.20
+[^8]: Introduit par le ch. II 1 de l’O du 8 mars 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 911).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6651).
+[^10]: Nouvelle teneur selon l’annexe 2 ch. II 53 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^11]: Introduite par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6651).
 [^12]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 15 déc. 2014 (RO 2014 3675).
 [^13]: Introduit par le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 15 déc. 2014 (RO 2014 3675).
-[^14]: RS 431.09
-[^15]: Les mod. peuvent être consultées au RO 2011 533.
+[^14]: Nouvelle teneur selon l’annexe 2 ch. II 53 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^15]: RS 431.09
+[^16]: Les mod. peuvent être consultées au RO 2011 533.
