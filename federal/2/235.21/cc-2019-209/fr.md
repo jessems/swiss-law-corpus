@@ -4,8 +4,8 @@ sr: "235.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/209"
 title: "Ordonnance du 22 mars 2019 sur le système d'information Ordipro (Ordonnance Ordipro)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/209/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-209-20220101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/209/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2019-209-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le système d’information Ordipro
 
 (Ordonnance Ordipro)
 
-du 22 mars 2019 (Etat le 1<sup>er</sup> janvier 2022)
+du 22 mars 2019 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -169,19 +169,19 @@ Le Protocole du DFAE et la Mission de Genève édictent un règlement sur le tra
 
 <sup>1</sup> Les accès au système et les traitements qui y sont effectués sont journalisés en permanence.
 
-<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an.
+<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an, séparément du système dans lequel les données personnelles sont traitées.[^9]
 
 # Section 5 Dispositions finales
 
 ###### Art. 16 Abrogation d’un autre acte
 
-L’ordonnance Ordipro du 7 juin 2004[^9] est abrogée.
+L’ordonnance Ordipro du 7 juin 2004[^10] est abrogée.
 
 ###### Art. 17 Modification d’autres actes
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^10]
+…[^11]
 
 ###### Art. 18 Entrée en vigueur
 
@@ -574,5 +574,6 @@ Droits de traitement
 [^6]: RS 431.012.1
 [^7]: RS 431.021
 [^8]: RS 784.40
-[^9]: [RO 2004 2951, 2007 6657 annexe ch. 6 6719 annexe ch. 3, 2009 6937 annexe 4 ch. II 11, 2016 2151 ch. III]
-[^10]: Les mod. peuvent être consultées au RO 2019 1089.
+[^9]: Nouvelle teneur selon l’annexe 2 ch. II 30 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^10]: [RO 2004 2951, 2007 6657 annexe ch. 6 6719 annexe ch. 3, 2009 6937 annexe 4 ch. II 11, 2016 2151 ch. III]
+[^11]: Les mod. peuvent être consultées au RO 2019 1089.

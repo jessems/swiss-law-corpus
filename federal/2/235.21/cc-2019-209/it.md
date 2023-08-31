@@ -4,8 +4,8 @@ sr: "235.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/209"
 title: "Ordinanza del 22 marzo 2019 concernente il sistema d'informazione Ordipro (Ordinanza Ordipro)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/209/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2019-209-20220101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/209/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2019-209-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente il sistema d’informazione Ordipro
 
 (Ordinanza Ordipro)
 
-del 22 marzo 2019 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 22 marzo 2019 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -169,19 +169,19 @@ Il Protocollo DFAE e la Missione di Ginevra emanano un regolamento per il tratta
 
 <sup>1</sup> Gli accessi al sistema e il trattamento dei dati sono costantemente verbalizzati.
 
-<sup>2</sup> I verbali sono conservati per un anno.
+<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^11]
 
 # Sezione 5: Disposizioni finali
 
 ###### Art. 16 Abrogazione di un altro atto normativo
 
-L’ordinanza Ordipro del 7 giugno 2004[^11] è abrogata.
+L’ordinanza Ordipro del 7 giugno 2004[^12] è abrogata.
 
 ###### Art. 17 Modifica di altri atti normativi
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^12]
+...[^13]
 
 ###### Art. 18 Entrata in vigore
 
@@ -576,5 +576,6 @@ Diritti di trattamento
 [^8]: RS 431.012.1
 [^9]: RS 431.021
 [^10]: RS 784.40
-[^11]: [RU 2004 2951, 2007 6657 all. n. 6 6719 all. n. 3, 2009 6937 all. 4 n. II 11, 2016 2151 n. III]
-[^12]: Le mod. possono essere consultate alla RU 2019 1089.
+[^11]: Nuovo testo giusta l’all. 2 n. II 30 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^12]: [RU 2004 2951, 2007 6657 all. n. 6 6719 all. n. 3, 2009 6937 all. 4 n. II 11, 2016 2151 n. III]
+[^13]: Le mod. possono essere consultate alla RU 2019 1089.
