@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/510"
 title: "Verordnung vom 26. Juni 2013 über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen (VMD)"
 short: "VMD"
 lang: "de"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/510/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2013-510-20210401-de-xml-7.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/510/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2013-510-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Meldepflicht und die Nachprüfung der <br>Berufsqualifik
 
 (VMD)
 
-vom 26. Juni 2013 (Stand am 1. April 2021)
+vom 26. Juni 2013 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -101,11 +101,11 @@ Die Meldung und deren Erneuerung gelten als zugestellt, wenn das vollständig au
 
 <sup>2</sup> Es stellt der für die Berufsausübung zuständigen Behörde in dem Kanton, in dem die Dienstleistungserbringung erstmals erfolgen wird, eine Kopie zu.
 
-# 4. Abschnitt: Datensammlung
+# 4. Abschnitt: Datenbearbeitung[^10]
 
 ###### Art. 9
 
-<sup>1</sup> Das SBFI sammelt die Daten nach den Artikeln 2–4 und bereitet sie elektronisch auf.
+<sup>1</sup> Das SBFI beschafft die Daten nach den Artikeln 2–4 und bereitet sie elektronisch auf.[^11]
 
 <sup>2</sup> Es übermittelt die Daten, einschliesslich der Begleitdokumente gemäss Artikel 3, elektronisch oder per Post an die für die Anerkennung der Berufsqualifikationen zuständige Stelle sowie an die für die Berufsausübung zuständige Behörde.
 
@@ -163,7 +163,7 @@ Sie teilt der Dienstleistungserbringerin oder dem Dienstleistungserbringer inner
 Die Dienstleistungserbringerin oder der Dienstleistungserbringer ist berechtigt, die schweizerische Berufsbezeichnung zu führen, sofern:
 
 - a. ihre oder seine Qualifikationen gemäss Artikel 3 Absatz 2 oder 3 BGMD nachgewiesen sind; oder
-- b. sie oder er im Sinne von Titel III Kapitel III der Richtlinie 2005/36/EG[^10] Anspruch auf eine automatische Anerkennung der Berufsqualifikationen hat.
+- b. sie oder er im Sinne von Titel III Kapitel III der Richtlinie 2005/36/EG[^12] Anspruch auf eine automatische Anerkennung der Berufsqualifikationen hat.
 
 <sup>2</sup> In den andern Fällen muss die Dienstleistungserbringerin oder der Dienstleistungserbringer die Berufsbezeichnung in der Amtssprache ihres oder seines Niederlassungsstaates führen. Besteht die Gefahr einer Verwechslung mit der in der Schweiz verwendeten Berufsbezeichnung oder deckt sich die Berufsbezeichnung des Herkunftslandes mit der schweizerischen, so muss die Dienstleistungserbringerin oder der Dienstleistungserbringer in Klammern den Herkunftsstaat der Berufsbezeichnung angeben.
 
@@ -197,7 +197,7 @@ Anhang 2
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^11]
+…[^13]
 
 [^1]: SR 935.01
 [^2]: Fassung gemäss Ziff. I der V vom 17. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 136).
@@ -208,5 +208,7 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^7]: Die Liste der reglementierten Berufe ist einsehbar unter: www.sbfi.admin.ch > Bildung > Anerkennung ausländischer Diplome > Dienstleistungserbringende.
 [^8]: Eingefügt durch Ziff. I der V vom 21. Aug. 2019, in Kraft seit 1. Okt. 2019 (AS 2019 2685).
 [^9]: Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. Sept. 2005 über die Anerkennung von Berufsqualifikationen, in der für die Schweiz verbindlichen Fassung gemäss Anhang III Abschnitt A Ziff. 1 des Abk. vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (SR 0.142.112.681)
-[^10]: Siehe Fussnote zu Art. 7 Abs. 2.
-[^11]: Die Änderungen können unter AS 2013 2421 konsultiert werden.
+[^10]: Fassung gemäss Anhang 2 Ziff. II 131 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^11]: Fassung gemäss Anhang 2 Ziff. II 131 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^12]: Siehe Fussnote zu Art. 7 Abs. 2.
+[^13]: Die Änderungen können unter AS 2013 2421 konsultiert werden.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/510"
 title: "Ordonnance du 26 juin 2013 sur l'obligation des prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications (OPPS)"
 short: "OPPS"
 lang: "fr"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/510/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2013-510-20210401-fr-xml-7.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/510/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2013-510-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur l’obligation des prestataires de services de <br>déclarer 
 
 (OPPS)
 
-du 26 juin 2013 (Etat le 1<sup>er</sup> avril 2021)
+du 26 juin 2013 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -101,7 +101,7 @@ La déclaration et son renouvellement sont réputés valablement déposés à r�
 
 <sup>2</sup> Il met en copie l’autorité compétente pour l’exercice de la profession du canton dans lequel la prestation de services doit avoir lieu pour la première fois.
 
-# Section 4 Collection de données
+# Section 4 Traitement des données[^10]
 
 ###### Art. 9
 
@@ -163,7 +163,7 @@ Elle communique au prestataire, dans le délai maximal d’un mois à partir du 
 Le prestataire peut porter le titre professionnel en usage en Suisse pour autant:
 
 - a. que ses qualifications aient été vérifiées au sens de l’art. 3, al. 2 ou 3, LPPS;
-- b. qu’il puisse prétendre à une reconnaissance automatique de ses qualifications professionnelles en application du titre III chap. III de la directive 2005/36/CE[^10].
+- b. qu’il puisse prétendre à une reconnaissance automatique de ses qualifications professionnelles en application du titre III chap. III de la directive 2005/36/CE[^11].
 
 <sup>2</sup> Dans les autres cas, le prestataire fait usage du titre professionnel de son État d’établissement, dans la langue officielle de cet État. En cas de risque de confusion avec un titre professionnel suisse, ou lorsque le titre étranger est identique au titre suisse, le prestataire doit indiquer entre parenthèse le pays d’origine du titre professionnel.
 
@@ -197,7 +197,7 @@ Annexe 2
 
 Les ordonnances suivantes sont modifiées comme suit:
 
-…[^11]
+…[^12]
 
 [^1]: RS 935.01
 [^2]: Nouvelle teneur selon le ch. I de l’O du 17 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 136).
@@ -208,5 +208,6 @@ Les ordonnances suivantes sont modifiées comme suit:
 [^7]: La liste est publiée à l’adresse suivante: www.sefri.admin.ch > Formation > Reconnaissance de diplômes étrangers > Prestataires de services.
 [^8]: Introduit par le ch. I de l’O du 21 août 2019, en vigueur depuis le 1er oct. 2019 (RO 2019 2685).
 [^9]: Directive 2005/36/CE du Parlement européen et du Conseil du 7 sept. 2005 relative à la reconnaissance des qualifications professionnelles. Texte présentant un intérêt pour l’EEE, JO L 225 du 30.9.2005, p. 22, dans la version qui lie la Suisse conformément à l’annexe III, section A, ch.1, de l’Ac. du 21 juin 1999 sur la libre circulation des personnes (RS 0.142.112.681).
-[^10]: Voir note relative à l’art. 7, al. 2.
-[^11]: Les mod. peuvent être consultées au RO 2013 2421.
+[^10]: Nouvelle teneur selon l’annexe 2 ch. II 131 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^11]: Voir note relative à l’art. 7, al. 2.
+[^12]: Les mod. peuvent être consultées au RO 2013 2421.
