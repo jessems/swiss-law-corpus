@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/487"
 title: "Verordnung vom 17. August 2016 über das Informationssystem E-VERA (Verordnung E-VERA, VEVERA)"
 short: "VEVERA"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2016-487-20220101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2016-487-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Informationssystem E-VERA
 
 (Verordnung E-VERA, VEVERA)
 
-vom 17. August 2016 (Stand am 1. Januar 2022)
+vom 17. August 2016 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -106,11 +106,11 @@ Den folgenden Stellen werden die Daten nach Anhang 1 automatisch und verschlüss
 
 <sup>3</sup> Die Vertretungen und die KD können im E-VERA erfasste Daten anderen Behörden bekannt geben, sofern diese die Daten zur Erfüllung ihrer Aufgaben benötigen.
 
-###### Art. 9 Vernichtung von Datensätzen
+###### Art. 9 Vernichtung von Daten[^10]
 
 <sup>1</sup>
 
-Fünf Jahre nach der Erfassung einer der folgenden Angaben, spätestens aber nach Vollendung des 115. Altersjahrs, wird der Datensatz der betreffenden Person vernichtet:
+Fünf Jahre nach der Erfassung einer der folgenden Angaben, spätestens aber nach Vollendung des 115. Altersjahrs, werden die Daten der betreffenden Person vernichtet:[^11]
 
 - a. abgemeldet;
 - b. gestorben;
@@ -154,9 +154,9 @@ Das E-VERA weist eine elektronische Schnittstelle zum Informationssystem EDAssis
 
 Die Informatiksicherheit richtet sich nach:
 
-- a. der Verordnung vom 14. Juni 1993[^10] zum Bundesgesetz über den Datenschutz;
-- b.[^11] der Cyberrisikenverordnung vom 27. Mai 2020[^12];
-- c.[^13] …
+- a.[^12] der Datenschutzverordnung vom 31. August 2022[^13];
+- b.[^14] der Cyberrisikenverordnung vom 27. Mai 2020[^15];
+- c.[^16] …
 
 <sup>2</sup> Die KD erlässt ein Bearbeitungsreglement. Dieses enthält die organisatorischen und technischen Massnahmen zur Gewährleistung der Datensicherheit sowie zur Kontrolle der Datenbearbeitung.
 
@@ -164,19 +164,19 @@ Die Informatiksicherheit richtet sich nach:
 
 <sup>1</sup> Die Zugriffe auf das E-VERA und die Bearbeitungen im E-VERA werden laufend protokolliert.
 
-<sup>2</sup> Die Protokolle werden ein Jahr aufbewahrt.
+<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^17]
 
 # 5. Abschnitt: Schlussbestimmungen
 
 ###### Art. 16 Aufhebung eines anderen Erlasses
 
-Die VERA-Verordnung vom 7. Juni 2004[^14] wird aufgehoben.
+Die VERA-Verordnung vom 7. Juni 2004[^18] wird aufgehoben.
 
 ###### Art. 17 Änderung anderer Erlasse
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^15]
+…[^19]
 
 ###### Art. 18 Inkrafttreten
 
@@ -262,9 +262,13 @@ Anhang 2
 [^7]: Ausdruck gemäss Anhang Ziff. II 11 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
 [^8]: SR 431.012.1
 [^9]: SR 431.021
-[^10]: SR 235.11
-[^11]: Fassung gemäss Anhang Ziff. 12 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^12]: SR 120.73
-[^13]: Aufgehoben durch Anhang Ziff. 12 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
-[^14]: [AS 2004 2997; 2007 6719 Anhang Ziff. 4; 2012 337 Art. 19]
-[^15]: Die Änderungen können unter AS 2016 2933 konsultiert werden.
+[^10]: Fassung gemäss Anhang 2 Ziff. II 31 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^11]: Fassung gemäss Anhang 2 Ziff. II 31 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^12]: Fassung gemäss Anhang 2 Ziff. II 31 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^13]: SR 235.11
+[^14]: Fassung gemäss Anhang Ziff. 12 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^15]: SR 120.73
+[^16]: Aufgehoben durch Anhang Ziff. 12 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
+[^17]: Fassung gemäss Anhang 2 Ziff. II 31 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^18]: [AS 2004 2997; 2007 6719 Anhang Ziff. 4; 2012 337 Art. 19]
+[^19]: Die Änderungen können unter AS 2016 2933 konsultiert werden.

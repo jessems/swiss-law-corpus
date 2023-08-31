@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/487"
 title: "Ordonnance du 17 août 2016 sur le système d'information E-VERA (O E-VERA)"
 short: "O E-VERA"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-487-20220101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2016-487-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le système d’information E-VERA
 
 (O E-VERA)
 
-du 17 août 2016 (Etat le 1<sup>er</sup> janvier 2022)
+du 17 août 2016 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -106,11 +106,11 @@ Les données mentionnées à l’annexe 1 sont transmises automatiquement et sou
 
 <sup>3</sup> Les représentations et la DC peuvent également communiquer des données saisies dans E-VERA à d’autres autorités, si ces dernières ont besoin de ces données pour accomplir leurs tâches.
 
-###### Art. 9 Destruction de fichiers de données
+###### Art. 9 Destruction des données[^9]
 
 <sup>1</sup>
 
-Le fichier des données relatives à une personne est détruit cinq ans après la saisie de l’une des indications énumérées ci-après, mais au plus tard après que la personne concernée a atteint l’âge de 115 ans:
+Les données relatives à une personne sont détruites cinq ans après la saisie de l’une des indications énumérées ci-après, mais au plus tard après que la personne concernée a atteint l’âge de 115 ans:[^10]
 
 - a. départ annoncé;
 - b. personne décédée;
@@ -154,9 +154,9 @@ E-VERA présente une interface électronique avec le système d’information ED
 
 La sécurité informatique est régie par:
 
-- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^9];
-- b.[^10] l’ordonnance du 27 mai 2020 sur les cyberrisques[^11];
-- c.[^12] …
+- a.[^11] l’ordonnance du 31 août 2022 sur la protection des données[^12];
+- b.[^13] l’ordonnance du 27 mai 2020 sur les cyberrisques[^14];
+- c.[^15] …
 
 <sup>2</sup> La DC édicte un règlement relatif au traitement des données. Ce dernier définit les mesures techniques et organisationnelles requises pour assurer la sécurité des données ainsi que le contrôle du traitement des données.
 
@@ -164,19 +164,19 @@ La sécurité informatique est régie par:
 
 <sup>1</sup> Les accès à E-VERA et les modifications qui y sont effectuées sont journalisés en permanence.
 
-<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an.
+<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an, séparément du système dans lequel les données personnelles sont traitées.[^16]
 
 # Section 5 Dispositions finales
 
 ###### Art. 16 Abrogation d’un autre acte
 
-L’ordonnance VERA du 7 juin 2004[^13] est abrogée.
+L’ordonnance VERA du 7 juin 2004[^17] est abrogée.
 
 ###### Art. 17 Modification d’autres actes
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^14]
+…[^18]
 
 ###### Art. 18 Entrée en vigueur
 
@@ -261,9 +261,13 @@ Annexe 2
 [^6]: Nouvelle teneur selon l’annexe ch. II 11 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
 [^7]: RS 431.012.1
 [^8]: RS 431.021
-[^9]: RS 235.11
-[^10]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^11]: RS 120.73
-[^12]: Abrogée par l’annexe ch. 12 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
-[^13]: [RO 2004 2997, 2007 6719 annexe ch. 4,2012 337 art. 19]
-[^14]: Les mod. peuvent être consultées au RO 2016 2933.
+[^9]: Nouvelle teneur selon l’annexe 2 ch. II 31 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^10]: Nouvelle teneur selon l’annexe 2 ch. II 31 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^11]: Nouvelle teneur selon l’annexe 2 ch. II 31 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^12]: RS 235.11
+[^13]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^14]: RS 120.73
+[^15]: Abrogée par l’annexe ch. 12 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
+[^16]: Nouvelle teneur selon l’annexe 2 ch. II 31 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^17]: [RO 2004 2997, 2007 6719 annexe ch. 4,2012 337 art. 19]
+[^18]: Les mod. peuvent être consultées au RO 2016 2933.
