@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/794_794_794"
 title: "Federal Act of 13 December 1996 on War Material (War Material Act, WMA)"
 short: "WMA"
 lang: "en"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20230701/en/xml/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20230701-en-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20230901/en/xml/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20230901-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on War Materiel
 
 (War Mat Act, WMA)
 
-of 13 December 1996 (Status as of 1 July 2023)
+of 13 December 1996 (Status as of 1 September 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -30,7 +30,7 @@ decrees:
 
 ###### Art. 1 Purpose
 
-This Act has as its aim the fulfilment of Switzerland’s international obligations and the respect of its foreign policy principles by means of controlling the manufacture and transfer of war materiel and related technology, while at the same time maintaining an industrial capacity in Switzerland that it adapted to the requirements of its national defence.
+This Act has as its aim the fulfilment of Switzerland’s international obligations and the respect of its foreign policy principles by means of controlling the manufacture and transfer of war materiel and related technology, while at the same time maintaining an industrial capacity in Switzerland that is adapted to the requirements of its national defence.
 
 ###### Art. 2 Principles
 
@@ -375,7 +375,7 @@ The holder of a licence under this Act or the proprietor and the staff of the co
 
 <sup>1</sup> The Federal Council shall designate a Central Office for combating illegal activities in connection with war materiel.
 
-<sup>2</sup> The Central Office shall participate in enforcement and in the prevention of offences and shall report violations of the provisions of this Act to the competent prosecution authorities. Insofar as and for as long as its duties require, it is entitled to process personal data, including particularly sensitive personal data and personality profiles.[^35]
+<sup>2</sup> The Central Office shall participate in enforcement and in the prevention of offences and shall report violations of the provisions of this Act to the competent prosecution authorities.[^35] Insofar as and for as long as fulfilment of its duties requires, it is entitled to process personal data, including personal data that allows the risk of a person committing offences under this act to be assessed, irrespective of whether the personal data is sensitive.[^36]
 
 ###### Art. 31 Fees
 
@@ -391,18 +391,18 @@ The Federal Council shall report to the Control Committees of the Federal Parlia
 
 <sup>1</sup>
 
-Any person who wilfully commits any of the following acts is liable to a custodial sentence or a monetary penalty:[^36]
+Any person who wilfully commits any of the following acts is liable to a custodial sentence or a monetary penalty:[^37]
 
 - a. the manufacture, import, transit, export, trade in, or brokerage of war materiel, or the conclusion of contracts for the transfer of intellectual property including know-how relating to war materiel, or for the granting of rights thereto without the relevant licence or in violation of the conditions or requirements stipulated in a licence;
 - b. the provision of incorrect or incomplete information in an application when such information is essential for the granting of a licence or the use of such an application that has been completed by a third party;
-- c.[^37] the failure to report war materiel for import, export or transit or the making of a incorrect declaration in respect of its import, export or transit;
+- c.[^38] the failure to report war materiel for import, export or transit or the making of a incorrect declaration in respect of its import, export or transit;
 - d. the delivery, transfer or brokerage of war materiel for a recipient or destination other than that named in the licence;
 - e. the transfer of intellectual property, including know-how, relating to war materiel, or the granting of rights thereto to a recipient or destination other than that named in the licence;
 - a. the participation in financial dealings relating to an illegal war materiel transaction or the procurement funding for such a transaction as an intermediary.
 
-<sup>2</sup> In serious cases the penalty is a custodial sentence of between one and ten years.[^38]
+<sup>2</sup> In serious cases the penalty is a custodial sentence of between one and ten years.[^39]
 
-<sup>3</sup> If the act is committed through negligence, a monetary penalty shall be imposed.[^39]
+<sup>3</sup> If the act is committed through negligence, a monetary penalty shall be imposed.[^40]
 
 <sup>4</sup> In the case of unauthorised import or transit, an act committed abroad is also a criminal offence.
 
@@ -410,15 +410,15 @@ Any person who wilfully commits any of the following acts is liable to a custodi
 
 <sup>1</sup>
 
-Any person who wilfully commits any of the following acts without being able to claim an exemption under Article 7 Paragraph 2 is liable to a custodial sentence not exceeding ten years or to a monetary penalty:[^40]
+Any person who wilfully commits any of the following acts without being able to claim an exemption under Article 7 Paragraph 2 is liable to a custodial sentence not exceeding ten years or to a monetary penalty:[^41]
 
 - a. the development, manufacture, brokerage, acquisition, surrender to another, imports, export, transit, stockpiling, or any other form of possession of nuclear, biological or chemical weapons (NBC weapons);
 - b. incitement to commit any of the acts listed under letter a; or
 - c. assisting in the commission of an act listed under letter a.
 
-<sup>2</sup> …[^41]
+<sup>2</sup> …[^42]
 
-<sup>3</sup> If the act is committed through negligence, the penalty is a custodial sentence not exceeding one year or a monetary penalty.[^42]
+<sup>3</sup> If the act is committed through negligence, the penalty is a custodial sentence not exceeding one year or a monetary penalty.[^43]
 
 <sup>4</sup>
 
@@ -426,23 +426,23 @@ An act committed abroad is an offence in terms of these provisions irrespective 
 
 - a. it violates international law agreements to which Switzerland is a contracting party; and
 - b. the offender is Swiss or is domiciled in Switzerland.
-- [tab] <sup>5</sup> Article 7 paragraphs 4 and 5 of the Criminal Code[^43] apply.[^44]
+- [tab] <sup>5</sup> Article 7 paragraphs 4 and 5 of the Criminal Code[^44] apply.[^45]
 
 ###### Art. 35 Offences against the prohibition of anti-personnel mines
 
 <sup>1</sup>
 
-Any person who wilfully commits any of the following acts without being able to claim an exemption under Article 8 paragraph 2 is liable to a custodial sentence not exceeding ten years or to a monetary penalty:[^45]
+Any person who wilfully commits any of the following acts without being able to claim an exemption under Article 8 paragraph 2 is liable to a custodial sentence not exceeding ten years or to a monetary penalty:[^46]
 
 - a. the development, manufacture, brokerage, acquisition, surrender to another, import, export, transit, stockpiling, or any other form of possession of anti-personnel mines;
 - b. incitement to commit any of the acts listed under letter a; or
 - c. assisting in the commission of an act listed under letter a.
 
-<sup>2</sup> …[^46]
+<sup>2</sup> …[^47]
 
-<sup>3</sup> If the act is committed through negligence, the penalty is a custodial sentence not exceeding one year or a monetary penalty.[^47]
+<sup>3</sup> If the act is committed through negligence, the penalty is a custodial sentence not exceeding one year or a monetary penalty.[^48]
 
-###### Art. 35a[^48] Offence against the prohibition of cluster munition
+###### Art. 35a[^49] Offence against the prohibition of cluster munition
 
 <sup>1</sup>
 
@@ -452,15 +452,15 @@ Any person who wilfully commits any of the following acts without being able to 
 - b. incitement to commit any of the acts listed under letter a; or
 - c. assisting in the commission of an act listed under letter a.
 
-<sup>2</sup> …[^49]
+<sup>2</sup> …[^50]
 
 <sup>3</sup> If the act is committed through negligence, the penalty is a custodial sentence not exceeding one year or a monetary penalty.
 
-###### Art. 35b[^50] Offences against the prohibition of financing
+###### Art. 35b[^51] Offences against the prohibition of financing
 
 <sup>1</sup> Any person who wilfully fails to comply with the prohibition of financing under Articles 8*b* or 8*c* without being able to claim an exemption under Article 7 paragraph 2, Article 8 paragraph 2 or Article 8*a* paragraph 3is liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
-<sup>2</sup> …[^51]
+<sup>2</sup> …[^52]
 
 <sup>3</sup> A person who merely accepts the possibility of an offence against the prohibition of financing under Articles 8*b*or 8*c* does not commit an offence.
 
@@ -468,7 +468,7 @@ Any person who wilfully commits any of the following acts without being able to 
 
 <sup>1</sup>
 
-Any person who wilfully commits any of the following acts is liable to a fine not exceeding 100,000 francs:[^52]
+Any person who wilfully commits any of the following acts is liable to a fine not exceeding 100,000 francs:[^53]
 
 - a. the refusal to provide information, submit documents or permit access to business premises in terms of Articles 27 and 28 paragraph 1 or provides false information in this connection;
 - b. the violation in any other way of a provision of this Act or of an implementing regulation, the contravention of which is declared to be an offence, or the failure to comply with an order issued with notice of the applicability of the penalties in terms of this Article, unless the criminal conduct constitutes a different offence.
@@ -477,19 +477,19 @@ Any person who wilfully commits any of the following acts is liable to a fine no
 
 <sup>3</sup> If the act is committed through negligence, the penalty is a fine of up to 40 000 francs.
 
-<sup>4</sup> The right to prosecute prescribes after five years.[^53]
+<sup>4</sup> The right to prosecute prescribes after five years.[^54]
 
 ###### Art. 37 Offences in commercial enterprises
 
-In relation to offences in commercial enterprises, Article 6 of the Federal Act of 22 March 1974[^54] on Administrative Criminal Law applies.
+In relation to offences in commercial enterprises, Article 6 of the Federal Act of 22 March 1974[^55] on Administrative Criminal Law applies.
 
-###### Art. 38[^55] Confiscation of war materiel
+###### Art. 38[^56] Confiscation of war materiel
 
-The court shall order the confiscation of the war materiel concerned, irrespective of the criminal liability of any person, to the extent that no guarantee of its lawful continued use is offered. The confiscated war materiel, together with any proceeds of sale, becomes the property of the Confederation; the foregoing is subject to the Federal Act of 19 March 2004[^56] on the Division of Confiscated Assets.
+The court shall order the confiscation of the war materiel concerned, irrespective of the criminal liability of any person, to the extent that no guarantee of its lawful continued use is offered. The confiscated war materiel, together with any proceeds of sale, becomes the property of the Confederation; the foregoing is subject to the Federal Act of 19 March 2004[^57] on the Division of Confiscated Assets.
 
-###### Art. 39[^57] Confiscation of assets
+###### Art. 39[^58] Confiscation of assets
 
-Confiscated assets or rights to compensation become the property of the Confederation subject to the reservation of the Federal Act of 19 March 2004[^58] on the Division of Confiscated Assets.
+Confiscated assets or rights to compensation become the property of the Confederation subject to the reservation of the Federal Act of 19 March 2004[^59] on the Division of Confiscated Assets.
 
 ###### Art. 40 Jurisdiction and duty to report
 
@@ -537,19 +537,19 @@ If the foreign state holds a reciprocal right, the federal authorities may in te
 
 <sup>1</sup> The Federal Council shall issue the implementation regulations.
 
-<sup>2</sup> ...[^59]
+<sup>2</sup> ...[^60]
 
 ###### Art. 44 Repeal of current law
 
-The Federal Act of 30 June 1972[^60] on War Materiel is repealed.
+The Federal Act of 30 June 1972[^61] on War Materiel is repealed.
 
 ###### Art. 45 Amendment of current legislation
 
-...[^61]
+...[^62]
 
 ###### Art. 46 Transitional provisions
 
-<sup>1</sup> ...[^62]
+<sup>1</sup> ...[^63]
 
 <sup>2</sup> Contracts on the transfer of intellectual property, including know-how, or the granting of rights thereto that were entered into prior to this Act coming into force do not require a licence under this Act.
 
@@ -561,7 +561,7 @@ The Federal Act of 30 June 1972[^60] on War Materiel is repealed.
 
 <sup>3</sup> It shall regulate trade in propellant powder that is intended for civilian purposes until related statutory provisions have come into force.
 
-Commencement Date: 1 April 1998[^63]
+Commencement Date: 1 April 1998[^64]
 
 [^1]: SR 101
 [^2]: Amended by No II 3 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
@@ -598,31 +598,32 @@ Commencement Date: 1 April 1998[^63]
 [^33]: Amended by No I 15 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
 [^34]: SR 172.021
 [^35]: Amended by No I 6 of the Ordinance of 12 Dec. 2008 on the Amendment of Statutory Provisions due to the Transfer of the Intelligence Section of the Service for Analysis and Prevention to the DDPS, in force since 1 Jan. 2009 (AS 2008 6261).
-[^36]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
-[^37]: Amended by Annex No 5 of the Customs Act of 18 March 2005, in force since 1 May 2007 (AS 2007 1411; BBl 2004 567).
-[^38]: Amended by No I 17 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^36]: Second sentence amended by Annex 1 No II 43 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^37]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
+[^38]: Amended by Annex No 5 of the Customs Act of 18 March 2005, in force since 1 May 2007 (AS 2007 1411; BBl 2004 567).
 [^39]: Amended by No I 17 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^40]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
-[^41]: Repealed by No I 17 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^42]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
-[^43]: SR 311.0
-[^44]: Inserted by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
-[^45]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
-[^46]: Repealed by No I 17 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^47]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
-[^48]: Inserted by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
-[^49]: Repealed by No I 17 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^50]: Inserted by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
-[^51]: Repealed by No I 17 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^52]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
+[^40]: Amended by No I 17 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^41]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
+[^42]: Repealed by No I 17 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^43]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
+[^44]: SR 311.0
+[^45]: Inserted by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
+[^46]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
+[^47]: Repealed by No I 17 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^48]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
+[^49]: Inserted by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
+[^50]: Repealed by No I 17 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^51]: Inserted by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
+[^52]: Repealed by No I 17 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^53]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
-[^54]: SR 313.0
-[^55]: Amended by No I 17 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^56]: SR 312.4
-[^57]: Amended by Annex No 3 of the Federal Act of 19 March 2004 on the Division of Confiscated Assets, in force since 1 Aug. 2004 (AS 2004 3503; BBl 2002 441).
-[^58]: SR 312.4
-[^59]: Repealed by No I 2 of the Federal Act of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, with effect from 1 March 2002 (AS 2002 248; BBl 2000 3369).
-[^60]: [AS 1973 108]
-[^61]: The amendments may be consulted under AS 1998 794.
-[^62]: Repealed by No II 23 of the Federal Act of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^63]: FCD of 25 Feb. 1998.
+[^54]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
+[^55]: SR 313.0
+[^56]: Amended by No I 17 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^57]: SR 312.4
+[^58]: Amended by Annex No 3 of the Federal Act of 19 March 2004 on the Division of Confiscated Assets, in force since 1 Aug. 2004 (AS 2004 3503; BBl 2002 441).
+[^59]: SR 312.4
+[^60]: Repealed by No I 2 of the Federal Act of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, with effect from 1 March 2002 (AS 2002 248; BBl 2000 3369).
+[^61]: [AS 1973 108]
+[^62]: The amendments may be consulted under AS 1998 794.
+[^63]: Repealed by No II 23 of the Federal Act of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^64]: FCD of 25 Feb. 1998.

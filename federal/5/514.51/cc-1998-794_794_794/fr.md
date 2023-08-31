@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/794_794_794"
 title: "Loi fédérale du 13 décembre 1996 sur le matériel de guerre (LFMG)"
 short: "LFMG"
 lang: "fr"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20230701-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20230901-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur le matériel de guerre
 
 (LFMG)
 
-du 13 décembre 1996 (État le 1<sup>er</sup> juillet 2023)
+du 13 décembre 1996 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -370,7 +370,7 @@ Le titulaire d’une autorisation au sens de la présente loi ainsi que les dét
 
 <sup>1</sup> Le Conseil fédéral désigne un office central chargé de réprimer les activités illicites relatives au matériel de guerre.
 
-<sup>2</sup> L’office central participe à l’exécution de la présente loi ainsi qu’à la prévention des infractions et dénonce les infractions aux dispositions de la présente loi aux autorités compétentes en matière de poursuite pénale. Il a le droit de traiter des données personnelles, y compris des données sensibles et des profils de la personnalité, dans la mesure et aussi longtemps que ses tâches l’exigent. [^36]
+<sup>2</sup> L’office central participe à l’exécution de la présente loi ainsi qu’à la prévention des infractions et dénonce les infractions aux dispositions de la présente loi aux autorités compétentes en matière de poursuite pénale.[^36] Il a le droit de traiter des données personnelles, sensibles ou non, y compris des données personnelles qui permettent d’évaluer le risque qu’une personne commette une infraction à la présente loi, dans la mesure et aussi longtemps que l’exécution de ses tâches l’exige.[^37]
 
 ###### Art. 31 Émoluments
 
@@ -386,19 +386,19 @@ Le Conseil fédéral renseigne les Commissions de gestion des Chambres fédéral
 
 <sup>1</sup>
 
-Est punie d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire toute personne qui, intentionnellement:[^37]
+Est punie d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire toute personne qui, intentionnellement:[^38]
 
 - a. sans être titulaire d’une autorisation ou en violation des conditions ou des charges fixées dans une autorisation, fabrique, importe, fait transiter, exporte, fait le commerce ou le courtage du matériel de guerre, ou encore
 - conclut des contrats sur le transfert de biens immatériels qui concernent du matériel de guerre, y compris le know-how, ou sur la concession de droits y afférents;
 - b. dans une demande, donne des indications fausses ou incomplètes alors qu’elles sont essentielles pour l’octroi d’une autorisation, ou utilise une telle demande faite par un tiers;
-- c.[^38] ne déclare pas ou déclare de manière inexacte du matériel de guerre qui est importé, exporté ou en transit;
+- c.[^39] ne déclare pas ou déclare de manière inexacte du matériel de guerre qui est importé, exporté ou en transit;
 - d. livre, transfère ou procure à titre d’intermédiaire du matériel de guerre à un destinataire ou vers un lieu de destination autre que celui qui figure dans l’autorisation;
 - e. transfère des droits immatériels, y compris le know-how, ou concède des droits y afférents à un destinataire ou vers un lieu de destination autre que celui qui figure dans l’autorisation;
 - f. participe aux opérations financières liées à un trafic illicite de matériel de guerre ou sert d’intermédiaire dans le financement d’une telle affaire.
 
-<sup>2</sup> Dans les cas graves, la peine sera une peine privative de liberté de un à dix ans.[^39]
+<sup>2</sup> Dans les cas graves, la peine sera une peine privative de liberté de un à dix ans.[^40]
 
-<sup>3</sup> L’auteur est puni d’une peine pécuniaire s’il agit par négligence.[^40]
+<sup>3</sup> L’auteur est puni d’une peine pécuniaire s’il agit par négligence.[^41]
 
 <sup>4</sup> En cas d’importation ou de transit non autorisés, l’infraction commise à l’étranger est également punissable.
 
@@ -406,15 +406,15 @@ Est punie d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 <sup>1</sup>
 
-Est punie d’une peine privative de liberté de dix ans au plus ou d’une peine pécuniaire toute personne qui, intentionnellement et sans qu’elle puisse invoquer l’une des exceptions prévues à l’art. 7, al. 2:[^41]
+Est punie d’une peine privative de liberté de dix ans au plus ou d’une peine pécuniaire toute personne qui, intentionnellement et sans qu’elle puisse invoquer l’une des exceptions prévues à l’art. 7, al. 2:[^42]
 
 - a. développe, fabrique, procure à titre d’intermédiaire, acquiert, remet à quiconque, importe, exporte, fait transiter, entrepose des armes nucléaires, biologiques ou chimiques (armes ABC) ou en dispose d’une autre manière;
 - b. incite quiconque à commettre un acte mentionné à la let. a, ou
 - c. favorise l’accomplissement d’un acte mentionné à la let. a.
 
-<sup>2</sup> …[^42]
+<sup>2</sup> …[^43]
 
-<sup>3</sup> Si l’auteur agit par négligence, il est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.[^43]
+<sup>3</sup> Si l’auteur agit par négligence, il est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.[^44]
 
 <sup>4</sup>
 
@@ -423,23 +423,23 @@ Tout acte commis à l’étranger est punissable, indépendamment du droit appli
 - a. s’il viole des accords de droit international auxquels la Suisse est partie, et
 - b. si son auteur est Suisse ou a son domicile en Suisse.
 
-<sup>5</sup> L’art. 7, al. 4 et 5, du code pénal[^44] est applicable.[^45]
+<sup>5</sup> L’art. 7, al. 4 et 5, du code pénal[^45] est applicable.[^46]
 
 ###### Art. 35 Infractions à l’interdiction des mines antipersonnel
 
 <sup>1</sup>
 
-Est punie d’une peine privative de liberté de dix ans au plus ou d’une peine pécuniaire toute personne qui, intentionnellement et sans qu’elle puisse invoquer l’une des exceptions prévues à l’art. 8, al. 2:[^46]
+Est punie d’une peine privative de liberté de dix ans au plus ou d’une peine pécuniaire toute personne qui, intentionnellement et sans qu’elle puisse invoquer l’une des exceptions prévues à l’art. 8, al. 2:[^47]
 
 - a. développe, fabrique, procure à titre d’intermédiaire, acquiert, remet à quiconque, importe, exporte, fait transiter, entrepose des mines antipersonnel ou en dispose d’une autre manière,
 - b. incite quiconque à commettre un des actes mentionnés à la let. a, ou
 - c. favorise l’accomplissement d’un des actes mentionnés à la let. a.
 
-<sup>2</sup> …[^47]
+<sup>2</sup> …[^48]
 
-<sup>3</sup> Si l’auteur agit par négligence, il est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.[^48]
+<sup>3</sup> Si l’auteur agit par négligence, il est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.[^49]
 
-###### Art. 35a[^49] Infractions à l’interdiction des armes à sous-munitions
+###### Art. 35a[^50] Infractions à l’interdiction des armes à sous-munitions
 
 <sup>1</sup>
 
@@ -449,15 +449,15 @@ Est punie d’une peine privative de liberté de dix ans au plus ou d’une pein
 - b. incite quiconque à commettre un acte mentionné à la let. a;
 - c. favorise l’accomplissement d’un acte mentionné à la let. a.
 
-<sup>2</sup> …[^50]
+<sup>2</sup> …[^51]
 
 <sup>3</sup> Si l’auteur a agi par négligence, il est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.
 
-###### Art. 35b[^51] Infractions à l’interdiction de financement
+###### Art. 35b[^52] Infractions à l’interdiction de financement
 
 <sup>1</sup> Est punie d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire toute personne qui, intentionnellement et sans qu’elle puisse invoquer l’une des exceptions prévues aux art. 7, al. 2, 8, al. 2, ou 8*a*, al*.* 3, enfreint les interdictions de financement prévues aux art. 8*b* et 8*c*.
 
-<sup>2</sup> …[^52]
+<sup>2</sup> …[^53]
 
 <sup>3</sup> Si l’auteur ne fait que s’accommoder de l’éventualité d’une infraction aux interdictions de financement prévues aux art. 8*b* et 8*c*, il n’est pas punissable au sens de la présente disposition.
 
@@ -465,7 +465,7 @@ Est punie d’une peine privative de liberté de dix ans au plus ou d’une pein
 
 <sup>1</sup>
 
-Est punie d’une amende de 100 000 francs au plus toute personne qui, intentionnellement:[^53]
+Est punie d’une amende de 100 000 francs au plus toute personne qui, intentionnellement:[^54]
 
 - a. refuse de fournir les renseignements, les documents ou l’accès aux locaux commerciaux prévus par les art. 27 et 28, al. 1, ou donne à ce sujet de fausses indications;
 - b. contrevient d’une autre manière à la présente loi, à l’une de ses dispositions d’exécution dont la violation est déclarée punissable, ou à une décision se référant aux dispositions pénales du présent art., sans que son comportement soit punissable en vertu d’une autre disposition.
@@ -474,19 +474,19 @@ Est punie d’une amende de 100 000 francs au plus toute personne qui, intention
 
 <sup>3</sup> Si l’auteur agit par négligence, la peine sera une amende de 40 000 francs au plus.
 
-<sup>4</sup> L’action pénale se prescrit par cinq ans.[^54]
+<sup>4</sup> L’action pénale se prescrit par cinq ans.[^55]
 
 ###### Art. 37 Infractions dans les entreprises
 
-L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^55] est applicable aux infractions commises dans les entreprises.
+L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^56] est applicable aux infractions commises dans les entreprises.
 
-###### Art. 38[^56] Confiscation de matériel de guerre
+###### Art. 38[^57] Confiscation de matériel de guerre
 
-Indépendamment du fait qu’une personne est punissable ou non, le juge ordonne la confiscation du matériel de guerre concerné s’il n’y a pas de garantie qu’il sera utilisé à l’avenir d’une manière conforme au droit. Le matériel de guerre confisqué ainsi que le produit éventuel de sa vente sont dévolus à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^57].
+Indépendamment du fait qu’une personne est punissable ou non, le juge ordonne la confiscation du matériel de guerre concerné s’il n’y a pas de garantie qu’il sera utilisé à l’avenir d’une manière conforme au droit. Le matériel de guerre confisqué ainsi que le produit éventuel de sa vente sont dévolus à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^58].
 
-###### Art. 39[^58] Confiscation de valeurs patrimoniales
+###### Art. 39[^59] Confiscation de valeurs patrimoniales
 
-Les valeurs patrimoniales confisquées et les créances compensatoires sont dévolues à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^59].
+Les valeurs patrimoniales confisquées et les créances compensatoires sont dévolues à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^60].
 
 ###### Art. 40 Juridiction; obligation de dénoncer
 
@@ -534,19 +534,19 @@ Si l’État étranger accorde la réciprocité, elles peuvent communiquer les d
 
 <sup>1</sup> Le Conseil fédéral arrête les dispositions d’exécution.
 
-<sup>2</sup> …[^60]
+<sup>2</sup> …[^61]
 
 ###### Art. 44 Abrogation du droit en vigueur
 
-La loi fédérale du 30 juin 1972[^61] sur le matériel de guerre est abrogée.
+La loi fédérale du 30 juin 1972[^62] sur le matériel de guerre est abrogée.
 
 ###### Art. 45 Modification du droit en vigueur
 
-…[^62]
+…[^63]
 
 ###### Art. 46 Dispositions transitoires
 
-<sup>1</sup> …[^63]
+<sup>1</sup> …[^64]
 
 <sup>2</sup> Les contrats relatifs au transfert de biens immatériels, y compris le know-how, ou à la concession de droits y afférents, qui ont été conclus avant l’entrée en vigueur de la présente loi, ne requièrent pas d’autorisation prévue par cette dernière.
 
@@ -558,7 +558,7 @@ La loi fédérale du 30 juin 1972[^61] sur le matériel de guerre est abrogée.
 
 <sup>3</sup> Le Conseil fédéral règle le commerce de poudre à tirer pour un usage civil, jusqu’à l’entrée en vigueur de dispositions légales à cet effet.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> avril 1998[^64]
+Date de l’entrée en vigueur: 1<sup>er</sup> avril 1998[^65]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon le ch. II 3 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
@@ -596,31 +596,32 @@ Date de l’entrée en vigueur: 1<sup>er</sup> avril 1998[^64]
 [^34]: Nouvelle teneur de la phrase selon le ch. I 2 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
 [^35]: Nouvelle teneur selon le ch. I 2 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
 [^36]: Nouvelle teneur selon le ch. I 6 de l’O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
-[^37]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 295; FF 2011 5495).
-[^38]: Nouvelle teneur selon l’annexe ch. 5 de la loi du 18 mars 2005 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
-[^39]: Nouvelle teneur selon le ch. I 17 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^37]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 43 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^38]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 295; FF 2011 5495).
+[^39]: Nouvelle teneur selon l’annexe ch. 5 de la loi du 18 mars 2005 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
 [^40]: Nouvelle teneur selon le ch. I 17 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^41]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 295; FF 2011 5495).
-[^42]: Abrogé par le ch. I 17 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^43]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 295; FF 2011 5495).
-[^44]: RS 311.0
-[^45]: Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 295; FF 2011 5495).
-[^46]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 295; FF 2011 5495).
-[^47]: Abrogé par le ch. I 17 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^48]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 295; FF 2011 5495).
-[^49]: Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 295; FF 2011 5495).
-[^50]: Abrogé par le ch. I 17 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^51]: Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 295; FF 2011 5495).
-[^52]: Abrogé par le ch. I 17 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^53]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 295; FF 2011 5495).
+[^41]: Nouvelle teneur selon le ch. I 17 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^42]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 295; FF 2011 5495).
+[^43]: Abrogé par le ch. I 17 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^44]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 295; FF 2011 5495).
+[^45]: RS 311.0
+[^46]: Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 295; FF 2011 5495).
+[^47]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 295; FF 2011 5495).
+[^48]: Abrogé par le ch. I 17 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^49]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 295; FF 2011 5495).
+[^50]: Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 295; FF 2011 5495).
+[^51]: Abrogé par le ch. I 17 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^52]: Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 295; FF 2011 5495).
+[^53]: Abrogé par le ch. I 17 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^54]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 295; FF 2011 5495).
-[^55]: RS 313.0
-[^56]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RO 2004 3503; FF 2002 423).
-[^57]: RS 312.4
-[^58]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RO 2004 3503; FF 2002 423).
-[^59]: RS 312.4
-[^60]: Abrogé par le ch. I 2 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, avec effet au 1er mars 2002 (RO 2002 248; FF 2000 3151).
-[^61]: [RO 1973 107]
-[^62]: La mod. peut être consultée au RO 1998 794.
-[^63]: Abrogé par le ch. II 23 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^64]: ACF du 25 fév. 1998
+[^55]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 295; FF 2011 5495).
+[^56]: RS 313.0
+[^57]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RO 2004 3503; FF 2002 423).
+[^58]: RS 312.4
+[^59]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RO 2004 3503; FF 2002 423).
+[^60]: RS 312.4
+[^61]: Abrogé par le ch. I 2 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, avec effet au 1er mars 2002 (RO 2002 248; FF 2000 3151).
+[^62]: [RO 1973 107]
+[^63]: La mod. peut être consultée au RO 1998 794.
+[^64]: Abrogé par le ch. II 23 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^65]: ACF du 25 fév. 1998
