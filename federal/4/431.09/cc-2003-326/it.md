@@ -4,8 +4,8 @@ sr: "431.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/326"
 title: "Ordinanza del 25 giugno 2003 sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione"
 lang: "it"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/326/20110401/it/xml/fedlex-data-admin-ch-eli-cc-2003-326-20110401-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/326/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2003-326-20230901-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione
 
-del 25 giugno 2003 (Stato 1° aprile 2011)
+del 25 giugno 2003 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -30,11 +30,11 @@ La presente ordinanza disciplina gli emolumenti e le indennità dell’Ufficio f
 - a. pubblicazioni (art. 18 LStat);
 - b. comunicazione di risultati non pubblicati (art. 18 cpv. 1 LStat);
 - c. esecuzione di elaborazioni statistiche particolari (art. 19 cpv. 1 LStat);
-- d. comunicazione di dati personali anonimizzati, nonché di dati anonimizzati del Registro delle imprese e degli stabilimenti e del Registro federale degli edifici e delle abitazioni dell’Ufficio federale di statistica (art. 19 cpv. 2 LStat);
+- d.[^3] comunicazione di dati personali e di dati di persone giuridiche anonimizzati, nonché di dati anonimizzati del Registro delle imprese e degli stabilimenti e del Registro federale degli edifici e delle abitazioni dell’Ufficio federale di statistica (art. 19 cpv. 2 LStat);
 - e. compiti di ricerca, analisi e consulenza (art. 19 cpv. 3 LStat);
 - f. autorizzazioni per l’utilizzazione di risultati statistici a scopo di lucro (art. 20 cpv. 2 LStat);
-- g.[^3] utilizzazione della piattaforma d’informazione e comunicazione Sedex per servizi al di fuori dell’armonizzazione dei registri (art. 4 cpv. 2 LStat);
-- h.[^4] informazioni relative a interrogazioni collettive dell’IDI ai sensi dell’articolo 11 capoverso 2 della legge federale del 18 giugno 2010[^5] sul numero d’identificazione delle imprese.
+- g.[^4] utilizzazione della piattaforma d’informazione e comunicazione Sedex per servizi al di fuori dell’armonizzazione dei registri (art. 4 cpv. 2 LStat);
+- h.[^5] informazioni relative a interrogazioni collettive dell’IDI ai sensi dell’articolo 11 capoverso 2 della legge federale del 18 giugno 2010[^6] sul numero d’identificazione delle imprese.
 
 ###### Art. 2 Obbligo di pagare gli emolumenti e le indennità
 
@@ -52,7 +52,7 @@ La presente ordinanza disciplina gli emolumenti e le indennità dell’Ufficio f
 
 In casi giustificati (ad es. domicilio all’estero, morosità, ecc.), le unità amministrative possono esigere il pagamento anticipato.
 
-###### Art. 5[^6] Decisione
+###### Art. 5[^7] Decisione
 
 Gli emolumenti sono notificati mediante decisione.
 
@@ -152,7 +152,7 @@ L’indennità può essere stabilita sotto forma di importo forfettario unico o 
 
 <sup>5</sup> Se i diritti di utilizzazione sono concessi a istituzioni o persone che non perseguono uno scopo di lucro, l’unità amministrativa che ha preso la decisione può rinunciare all’indennità.
 
-<sup>6</sup> La procedura è retta dalla legge federale del 20 dicembre 1968[^7] sulla procedura amministrativa.
+<sup>6</sup> La procedura è retta dalla legge federale del 20 dicembre 1968[^8] sulla procedura amministrativa.
 
 ###### Art. 14 Utilizzazione per scopi non commerciali
 
@@ -192,7 +192,7 @@ In caso di esenzione o riduzione degli emolumenti si può rinunciare anche alla 
 
 L’unità amministrativa competente fornisce gratuitamente pubblicazioni in singoli esemplari ai seguenti utenti:
 
-- a. alle unità amministrative della Confederazione secondo l’articolo 6 dell’ordinanza del 25 novembre 1998<sup>4</sup>[^8] sull’organizzazione del Governo e dell’Amministrazione;
+- a. alle unità amministrative della Confederazione secondo l’articolo 6 dell’ordinanza del 25 novembre 1998<sup>4</sup>[^9] sull’organizzazione del Governo e dell’Amministrazione;
 - b. ai Servizi del Parlamento;
 - c. ai membri dell’Assemblea federale e delle Commissioni federali;
 - d. ai servizi statistici soggetti parzialmente o interamente alla LStat;
@@ -203,7 +203,7 @@ L’unità amministrativa competente fornisce gratuitamente pubblicazioni in sin
 
 ###### Art. 19 Riduzione per determinati utenti
 
-- [tab] <sup>1</sup> L’unità amministrativa competente fornisce pubblicazioni in singoli esemplari con una riduzione del 50 per cento alle scuole e ai centri di formazione di tutti i livelli.
+<sup>1</sup> L’unità amministrativa competente fornisce pubblicazioni in singoli esemplari con una riduzione del 50 per cento alle scuole e ai centri di formazione di tutti i livelli.
 
 <sup>2</sup>
 
@@ -217,7 +217,7 @@ Fornisce pubblicazioni in singoli esemplari con una riduzione del 20 per cento:
 
 L’autorità amministrativa competente presta i servizi di cui all’articolo 1 lettere b–e gratuitamente fino a dieci ore di tempo impiegato e con una riduzione del 20 per cento per il tempo supplementare ai seguenti utenti:
 
-- a. alle unità amministrative della Confederazione secondo l’articolo 6 dell’ordinanza del 25 novembre 1998[^9] sull’organizzazione del Governo e dell’Amministrazione;
+- a. alle unità amministrative della Confederazione secondo l’articolo 6 dell’ordinanza del 25 novembre 1998[^10] sull’organizzazione del Governo e dell’Amministrazione;
 - b. ai Servizi del Parlamento;
 - c. ai membri dell’Assemblea federale e delle Commissioni federali;
 - d. ai servizi statistici soggetti parzialmente o interamente alla LStat;
@@ -249,7 +249,7 @@ Si può rinunciare alla riscossione degli emolumenti se:
 
 ###### Art. 23 Diritto previgente: abrogazione
 
-L’ordinanza del 30 giugno 1993[^10] sugli emolumenti per le prestazioni di servizi statistici delle unità amministrative della Confederazione è abrogata.
+L’ordinanza del 30 giugno 1993[^11] sugli emolumenti per le prestazioni di servizi statistici delle unità amministrative della Confederazione è abrogata.
 
 ###### Art. 24 Entrata in vigore
 
@@ -261,59 +261,61 @@ Allegato
 
 Nei casi in cui mancano altre indicazioni si intendono i prezzi per copia/unità.
 
-Emolumenti
+## Emolumenti
 
-| Posizione |  |  |  |  |  |
-|---|---|---|---|---|---|
-|  | Emolumenti per unità d’informazione |  |  |  |  |
-| 1 | Sono considerate unità d’informazione: |  |  |  |  |
-|  | – le celle di una tabella– i parametri secondo cui è<br>strutturata una banca dati |  |  |  | [tab]L’emolumento per cella<br>o parametro è al massimo di fr. -.005. |
-|  | – le pagine di una prestazione fornita in pagine |  |  |  | L’emolumento per pagina è al massimo di fr. –.50. |
-|  | Emolumento in base al tempo impiegato |  |  |  |  |
-| 2 | Personale amministrativo |  |  |  | fr.  90.– all’ora |
-| 3 | Personale scientifico |  |  |  | fr. 130.– all’ora |
-| 4 | Tariffa al minuto della telefonia a pagamento <br>(numeri business) |  | Tariffe secondo i fornitori di telecomunicazioni, <br>al massimo fr. 1.50 |  |  |
-|  | Emolumenti per indirizzi (estratti da registri) |  |  |  |  |
-| 5 | Elenchi di indirizzi (stampati) |  |  |  | fr. –.30 per indirizzo |
-| 6 | Indirizzi su etichette autoadesive |  |  |  | fr. –.50 per indirizzo |
-| 7 | Indirizzi elettronici |  |  |  | fr. 1.– per indirizzo |
-|  | Tassa di protezione |  |  |  |  |
-| 8 | a partire da 10 esemplari |  |  |  | almeno fr. 2.– al massimo fr. 5.–<br>per esemplare |
-|  | Tariffa per utilizzazione ripetuta di offerte digitali |  |  |  |  |
-| 9 | 2–5 utenti |  |  |  | Fattore 2 della tassa <br>per un’utilizzazione <br>senza (art. 16. cpv. 4) o con sconto <br>(art. 20 cpv. 2) |
-| 10 | 6–10 utenti |  |  |  | Fattore 3 della tassa per un’utilizzazione senza sconto. |
-| 11 | 11–20 utenti |  |  |  | Fattore 5 della tassa per un’utilizzazione senza sconto. |
-| 12 | 21–50 utenti |  |  |  | Fattore 7 della tassa per un’utilizzazione senza sconto. |
-| 13 | 51–100 utenti |  |  |  | Fattore 8 della tassa per un’utilizzazione senza sconto. |
-| 14 | Oltre 100 utenti |  |  |  | Almeno fattore 10 e al massimo fattore 50 della tassa per un’utilizzazione senza sconto. |
+| Posizione |  |
+|---|---|
+| Emolumenti per unità d’informazione |  |
+| 1 Sono considerate unità d’informazione: |  |
+| – le celle di una tabella– i parametri secondo cui è<br>strutturata una banca dati | L’emolumento per cella<br>o parametro è al massimo di fr. -.005. |
+| – le pagine di una prestazione fornita in pagine | L’emolumento per pagina è al massimo di fr. –.50. |
+| Emolumento in base al tempo impiegato |  |
+| 2 Personale amministrativo | fr.  90.– all’ora |
+| 3 Personale scientifico | fr. 130.– all’ora |
+| 4Tariffa al minuto della telefonia a pagamento <br>(numeri business) | Tariffe secondo i fornitori di telecomunicazioni, <br>al massimo fr. 1.50 |
+| Emolumenti per indirizzi (estratti da registri) |  |
+| 5 Elenchi di indirizzi (stampati) | fr. –.30 per indirizzo |
+| 6 Indirizzi su etichette autoadesive | fr. –.50 per indirizzo |
+| 7 Indirizzi elettronici | fr. 1.– per indirizzo |
+| Tassa di protezione |  |
+| [tab]A partire da 10 esemplari | almeno fr. 2.– al massimo fr. 5.–<br>per esemplare |
+| Tariffa per utilizzazione ripetuta di offerte digitali |  |
+| 9 2–5 utenti | Fattore 2 della tassa <br>per un’utilizzazione <br>senza (art. 16. cpv. 4) o con sconto (art. 20 cpv. 2) |
+| 10 6–10 utenti | Fattore 3 della tassa per un’utilizzazione senza sconto. |
+| 11 11–20 utenti | Fattore 5 della tassa per un’utilizzazione senza sconto. |
+| 12 21–50 utenti | Fattore 7 della tassa per un’utilizzazione senza sconto. |
+| 13 51–100 utenti | Fattore 8 della tassa per un’utilizzazione senza sconto. |
+| 14 Oltre 100 utenti | Almeno fattore 10 e al massimo fattore 50 della tassa per un’utilizzazione senza sconto. |
 
-Spese
+## Posizione
 
-| Posizione |  |  |  |
-|---|---|---|---|
-|  | Costi di materiale e<br>di distribuzione |  |  |
-| 50 | Fotocopie b/n A4 |  | fr. –.20 |
-|  | Fotocopie b/n A3 |  | fr. –.50 |
-|  | Fotocopie a colori A4 |  | fr. 1.– |
-|  | Fotocopie a colori A3 |  | fr. 2.– |
-|  | Tabulati b/n A4 |  | fr. –.20 |
-|  | Tabulati b/n A3 |  | fr. –.50 |
-|  | Invio fax A4 |  | fr. –.40 |
-|  | Invio fax A3 |  | fr. –.80 |
-|  | Carte plotter A4 |  | fr. 10.– |
-|  | Carte plotter A3 |  | fr. 15.– |
-|  | Carte plotter >A3 |  | fr. 60.– |
-|  | Dischetti |  | fr. 1.– |
-|  | CD-R/RW |  | fr. 2.– |
-|  | Costi di distribuzione |  | fr. 5.– |
+| Posizione |  |
+|---|---|
+| Costi di materiale e di distribuzione |  |
+| 50 Fotocopie b/n A4 | fr. –.20 |
+| Fotocopie b/n A3 | fr. –.50 |
+| Fotocopie a colori A4 | fr. 1.– |
+| Fotocopie a colori A3 | fr. 2.– |
+| Tabulati b/n A4 | fr. –.20 |
+| Tabulati b/n A3 | fr. –.50 |
+| Invio fax A4 | fr. –.40 |
+| Invio fax A3 | fr. –.80 |
+| Carte plotter A4 | fr. 10.– |
+| Carte plotter A3 | fr. 15.– |
+| Carte plotter >A3 | fr. 60.– |
+| Dischetti | fr. 1.– |
+| CD-R/RW | fr. 2.– |
+| Costi di distribuzione | fr. 5.– |
+| Fotocopie b/n A3 | fr. –.20 |
 
 [^1]: RS 431.01
 [^2]: Nuovo testo giusta il n. 9 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
-[^3]: Introdotta dal n. 6 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri, in vigore dal 1° gen. 2008 (RU 2007 6719).
-[^4]: Introdotta dal n. 9 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
-[^5]: RS 431.03
-[^6]: Nuovo testo giusta il n. II 29 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^7]: RS 172.021
-[^8]: RS 172.010.1
+[^3]: Nuovo testo giusta l’all. 2 n. II 54 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^4]: Introdotta dal n. 6 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri, in vigore dal 1° gen. 2008 (RU 2007 6719).
+[^5]: Introdotta dal n. 9 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+[^6]: RS 431.03
+[^7]: Nuovo testo giusta il n. II 29 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^8]: RS 172.021
 [^9]: RS 172.010.1
-[^10]: [RU 1993 2243, 1995 153 all. 1 n. 3, 2000 667 1555 art. 18]RU 1993 2243; 1995 153; 2000 667; 2000 1555
+[^10]: RS 172.010.1
+[^11]: [RU 1993 2243, 1995 153 all. 1 n. 3, 2000 667 1555 art. 18]RU 1993 2243; 1995 153; 2000 667; 2000 1555
