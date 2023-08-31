@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/352"
 title: "Bundesgesetz vom 25. September 2020 über Vorläuferstoffe für explosionsfähige Stoffe (Vorläuferstoffgesetz, VSG)"
 short: "VSG"
 lang: "de"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/352/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2022-352-20230123-de-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/352/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2022-352-20230901-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz <br>über Vorläuferstoffe für explosionsfähige Stoffe
 
 (Vorläuferstoffgesetz, VSG)
 
-vom 25. September 2020 (Stand am 23. Januar 2023)
+vom 25. September 2020 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -266,11 +266,11 @@ Das Informationssystem enthält die folgenden Informationen:
 
 ###### Art. 23 Auskunfts- und Berichtigungsrecht
 
-<sup>1</sup> Das Auskunftsrecht und das Recht, unrichtige Daten berichtigen zu lassen, richten sich nach dem Bundesgesetz vom 19. Juni 1992[^16] über den Datenschutz.
+<sup>1</sup> Das Auskunftsrecht und das Recht, unrichtige Daten berichtigen zu lassen, richten sich nach dem Bundesgesetz vom 25. September 2020[^16] über den Datenschutz.[^17]
 
 <sup>2</sup> Fedpol erteilt die Auskünfte nach Rücksprache mit der Behörde, von der die Daten stammen.
 
-<sup>3</sup> Bezüglich der Daten nach Artikel 18 Absatz 1 Buchstaben b–g bleiben die Artikel 8, 8*a* und 16 BPI[^17] vorbehalten.
+<sup>3</sup> Bezüglich der Daten nach Artikel 18 Absatz 1 Buchstaben b–g bleiben die Artikel 8, 8*a* und 16 BPI[^18] vorbehalten.
 
 ###### Art. 24 Zugriff auf das Informationssystem im Abrufverfahren
 
@@ -278,7 +278,7 @@ Das Informationssystem enthält die folgenden Informationen:
 
 Der Bundesrat kann den folgenden Behörden gestatten, zur Erfüllung ihrer Aufgaben im Abrufverfahren auf das Informationssystem nach Artikel 21 zuzugreifen:
 
-- a. den für den Vollzug des WG[^18] und des SprstG[^19] zuständigen Behörden zur Abklärung von Hinderungsgründen nach Artikel 8 Absatz 2 WG und Artikel 14*a* Absatz 1 SprstG;
+- a. den für den Vollzug des WG[^19] und des SprstG[^20] zuständigen Behörden zur Abklärung von Hinderungsgründen nach Artikel 8 Absatz 2 WG und Artikel 14*a* Absatz 1 SprstG;
 - b. dem BAZG und den Polizeikorps des Bundes und der Kantone zur Überprüfung, ob einer Person eine Erwerbs- oder Ausnahmebewilligungen erteilt wurde und ob die Abgabe, die Einfuhr oder die Ausfuhr eines Vorläuferstoffs nach Artikel 3 Absatz 2 Buchstabe b oder c erfasst wurde;
 - c. den am Vollzug dieses Gesetzes, namentlich an den Kontrollen nach Artikel 28 Absatz 3 beteiligten Behörden im Rahmen ihrer Abklärungen.
 
@@ -291,14 +291,14 @@ Der Bundesrat kann vorsehen, dass fedpol dem BAZG zur Erfüllung ihrer Aufgaben 
 
 ###### Art. 25 Automatische Meldung von Daten an die für den Vollzug des Waffengesetzes zuständigen Behörden
 
-Fedpol kann den für den Vollzug des WG[^20] zuständigen Behörden, die nach Artikel 24 Absatz 1 Buchstabe a zum Zugriff auf das Informationssystem berechtigt sind, die Namen von Personen automatisch melden:
+Fedpol kann den für den Vollzug des WG[^21] zuständigen Behörden, die nach Artikel 24 Absatz 1 Buchstabe a zum Zugriff auf das Informationssystem berechtigt sind, die Namen von Personen automatisch melden:
 
 - a. denen wegen eines Hinderungsgrunds nach Artikel 7 Absatz 2 eine Erwerbs- oder eine Ausnahmebewilligung verweigert oder entzogen worden ist oder gegenüber denen aufgrund verdächtiger Vorkommnisse Massnahmen ergriffen worden sind; und
 - b. die im Informationssystem über den Erwerb und den Besitz von Feuerwaffen nach Artikel 32*a* Absatz 2 WG mit ihrer AHV-Versichertennummer erfasst sind.
 
-###### Art. 26[^21] Verwendung der AHV-Nummer
+###### Art. 26[^22] Verwendung der AHV-Nummer
 
-<sup>1</sup> Fedpol und die Behörden, die nach Artikel 24 Absatz 1 zum Zugriff auf das Informationssystem berechtigt sind, sind berechtigt, die AHV-Nummer nach Artikel 50*c*des Bundesgesetzes vom 20. Dezember 1946[^22] über die Alters- und Hinterlassenenversicherung systematisch zu verwenden.
+<sup>1</sup> Fedpol und die Behörden, die nach Artikel 24 Absatz 1 zum Zugriff auf das Informationssystem berechtigt sind, sind berechtigt, die AHV-Nummer nach Artikel 50*c*des Bundesgesetzes vom 20. Dezember 1946[^23] über die Alters- und Hinterlassenenversicherung systematisch zu verwenden.
 
 <sup>2</sup> Die AHV-Nummer wird zum elektronischen Datenaustausch mit anderen Informationssystemen verwendet, in denen die Versichertennummer systematisch verwendet wird, sofern für einen solchen Datenaustausch mittels AHV-Nummer eine Grundlage in einem Bundesgesetz besteht.
 
@@ -394,9 +394,9 @@ Wer vorsätzlich einer gestützt auf dieses Gesetz an sie oder ihn erlassenen Ve
 
 ###### Art. 37 Verfolgung und Beurteilung durch fedpol
 
-<sup>1</sup> Die Verfolgung und Beurteilung der strafbaren Handlungen nach den Artikeln 31–36 richtet sich nach dem Bundesgesetz vom 22. März 1974[^23] über das Verwaltungsstrafrecht (VStrR). Verfolgende und beurteilende Verwaltungsbehörde des Bundes ist fedpol.
+<sup>1</sup> Die Verfolgung und Beurteilung der strafbaren Handlungen nach den Artikeln 31–36 richtet sich nach dem Bundesgesetz vom 22. März 1974[^24] über das Verwaltungsstrafrecht (VStrR). Verfolgende und beurteilende Verwaltungsbehörde des Bundes ist fedpol.
 
-<sup>2</sup> Sind in einer Strafsache sowohl die Zuständigkeit von fedpol nach Absatz 1 als auch Bundesgerichtsbarkeit nach Artikel 23 Absatz 1 Buchstabe d der Strafprozessordnung[^24] gegeben, so wird die Strafverfolgung in der Hand der Bundesanwaltschaft vereinigt.
+<sup>2</sup> Sind in einer Strafsache sowohl die Zuständigkeit von fedpol nach Absatz 1 als auch Bundesgerichtsbarkeit nach Artikel 23 Absatz 1 Buchstabe d der Strafprozessordnung[^25] gegeben, so wird die Strafverfolgung in der Hand der Bundesanwaltschaft vereinigt.
 
 <sup>3</sup>
 
@@ -417,15 +417,11 @@ Die Änderung anderer Erlasse wird im Anhang geregelt.
 
 ###### Art. 40 Koordination mit dem E-ID-Gesetz vom 27. September 2019
 
-…[^25]
+…[^26]
 
 ###### Art. 41 Koordination mit dem Bundesgesetz vom 25. September 2020 über den Datenschutz
 
-Mit Inkrafttreten des Datenschutzgesetzes vom 25. September 2020[^26] lautet die nachstehende Bestimmung wie folgt:
-
-Art. 23 Abs. 1
-
-<sup>1</sup> Das Auskunftsrecht und das Recht, unrichtige Daten berichtigen zu lassen, richten sich nach dem Bundesgesetz vom 25. September 2020[^27] über den Datenschutz.
+…[^27]
 
 ###### Art. 42 Koordination mit dem Strafregistergesetz vom 17. Juni 2016
 
@@ -465,17 +461,17 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^14]: SR 311.0
 [^15]: SR 941.41
 [^16]: SR 235.1
-[^17]: SR 361
-[^18]: SR 514.54
-[^19]: SR 941.41
-[^20]: SR 514.54
-[^21]: Fassung gemäss Anhang Ziff. 39 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2023 (AS 2021 758; BBl 2019 7359).
-[^22]: SR 831.10
-[^23]: SR 313.0
-[^24]: SR 312.0
-[^25]: BBl 2019 6567. In der Volksabstimmung vom 7. März 2021 abgelehnt (BBl 2021 1185).
-[^26]: SR 235.1; BBl 2020 7639
-[^27]: SR 235.1
+[^17]: Fassung gemäss Art. 41 hiernach, in Kraft seit 1. Sept. 2023.
+[^18]: SR 361
+[^19]: SR 514.54
+[^20]: SR 941.41
+[^21]: SR 514.54
+[^22]: Fassung gemäss Anhang Ziff. 39 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2023 (AS 2021 758; BBl 2019 7359).
+[^23]: SR 831.10
+[^24]: SR 313.0
+[^25]: SR 312.0
+[^26]: BBl 2019 6567. In der Volksabstimmung vom 7. März 2021 abgelehnt (BBl 2021 1185).
+[^27]: Die Koordinationsbestimmung kann unter AS 2022 352 eingesehen werden.
 [^28]: Die Koordinationsbestimmungen können unter AS 2022 352 konsultiert werden.
 [^29]: BRB vom 25. Mai 2022
 [^30]: Die Änderungen können unter AS 2022 352 konsultiert werden.
