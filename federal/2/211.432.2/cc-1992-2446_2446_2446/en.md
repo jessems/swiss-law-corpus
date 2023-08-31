@@ -4,8 +4,8 @@ sr: "211.432.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2446_2446_2446"
 title: "Ordinance of 18 November 1992 on Official Cadastral Surveying"
 lang: "en"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2446_2446_2446/20230101/en/xml/fedlex-data-admin-ch-eli-cc-1992-2446_2446_2446-20230101-en-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2446_2446_2446/20230901/en/xml/fedlex-data-admin-ch-eli-cc-1992-2446_2446_2446-20230901-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 Ordinance<br>on Official Cadastral Surveying
 
-of 18 November 1992 (Status as of 1 January 2023)
+of 18 November 1992 (Status as of 1 September 2023)
 
 The Swiss Federal Council,
 
@@ -376,7 +376,7 @@ Under the contractual arrangements described in Article 14 paragraph 3 GeoIG, da
 
 <sup>4</sup> The FDCS also ensures the coordination between official cadastral surveying and other surveying programmes of the Confederation, advises the federal authorities on the acquisition of data for official cadastral surveying, and represents the interests of the Confederation in dealings with the cantons and third parties.[^62]
 
-<sup>5</sup> In cooperation with the cantonal surveying supervision, the FDCS is entitled to collect data on individual surveying tasks and on the contractors responsible for these.[^63]
+<sup>5</sup> In cooperation with the cantonal surveying supervision, the FDCS is entitled to process data on individual surveying tasks and on the contractors responsible for these.[^63]
 
 <sup>6</sup>
 
@@ -673,7 +673,7 @@ When calculating the federal contribution to the funding for cantonal projects i
 [^60]: Amended by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2745).
 [^61]: Amended by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2745).
 [^62]: Amended by No I of the O of 7 March 2003, in force since 1 April 2003 (AS 2003 507).
-[^63]: Inserted by No I of the O of 7 March 2003, in force since 1 April 2003 (AS 2003 507).
+[^63]: Inserted by No I of the O of 7 March 2003 (AS 2003 507). Amended by Annex 2 No II 28 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
 [^64]: Inserted by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2745).
 [^65]: Repealed by No I of the O of 21 May 2008, with effect from 1 July 2008 (AS 2008 2745).
 [^66]: Amended by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2745).
