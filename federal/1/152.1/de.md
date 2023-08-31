@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/354"
 title: "Bundesgesetz vom 26. Juni 1998 über die Archivierung (Archivierungsgesetz, BGA)"
 short: "BGA"
 lang: "de"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/354/20130501/de/xml/fedlex-data-admin-ch-eli-cc-1999-354-20130501-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/354/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1999-354-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Archivierung
 
 (Archivierungsgesetz, BGA)
 
-vom 26. Juni 1998 (Stand am 1. Mai 2013)
+vom 26. Juni 1998 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -121,7 +121,7 @@ Die Schutzfrist beginnt in der Regel mit dem Datum des jüngsten Dokuments eines
 
 ###### Art. 11 Verlängerte Schutzfrist für Personendaten
 
-<sup>1</sup> Archivgut, das nach Personennamen erschlossen ist und besonders schützenswerte Personendaten oder Persönlichkeitsprofile enthält, unterliegt einer Schutzfrist von 50 Jahren, es sei denn, die betroffene Person habe einer Einsichtnahme zugestimmt.
+<sup>1</sup> Archivgut, das nach Personennamen erschlossen ist und besonders schützenswerte Personendaten enthält, unterliegt einer Schutzfrist von 50 Jahren, es sei denn, die betroffene Person habe einer Einsichtnahme zugestimmt.[^7]
 
 <sup>2</sup> Die verlängerte Schutzfrist endet drei Jahre nach dem Tod der betroffenen Person. Vorbehalten bleibt Artikel 12.
 
@@ -165,9 +165,9 @@ Bei Personendaten können die abliefernden Stellen während der Schutzfrist in d
 
 <sup>4</sup> Das Archivgut darf nicht mehr verändert werden.
 
-###### Art. 15 Auskunft an betroffene Personen; Bestreitungsvermerk
+###### Art. 15 Auskunft und Bestreitungsvermerk[^8]
 
-<sup>1</sup> Die Auskunfterteilung und Einsichtgewährung an die betroffenen Personen richten sich nach den Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^7] über den Datenschutz. Auskunftverweigerungen werden durch die abliefernden Stellen verfügt.
+<sup>1</sup> Die Auskunfterteilung und Einsichtgewährung an die betroffenen Personen richten sich nach den Bestimmungen des Datenschutzgesetzes vom 25. September 2020[^9]. Auskunfts- und Einsichtsverweigerungen werden durch die abliefernden Stellen verfügt.[^10]
 
 <sup>2</sup> Das Bundesarchiv kann zudem die Auskunfterteilung aufschieben oder einschränken, wenn sie mit einer rationellen Verwaltungsführung nicht vereinbar ist.
 
@@ -223,7 +223,7 @@ Von allen Arbeiten und Publikationen, die ganz oder teilweise auf Archivgut des 
 
 ###### Art. 23
 
-Wer Informationen aus Archivgut offenbart, das der Schutzfrist unterliegt oder auf andere Weise ausdrücklich der Veröffentlichung entzogen ist, wird mit Busse bestraft, sofern nicht ein schwererer Straftatbestand erfüllt ist.[^8]
+Wer Informationen aus Archivgut offenbart, das der Schutzfrist unterliegt oder auf andere Weise ausdrücklich der Veröffentlichung entzogen ist, wird mit Busse bestraft, sofern nicht ein schwererer Straftatbestand erfüllt ist.[^11]
 
 # 6. Abschnitt: Schlussbestimmungen
 
@@ -235,11 +235,11 @@ Wer Informationen aus Archivgut offenbart, das der Schutzfrist unterliegt oder a
 
 ###### Art. 25 Änderung bisherigen Rechts
 
-…*[^9]*
+…[^12]
 
 ###### Art. 26 Übergangsbestimmung
 
-<sup>1</sup> Nach Ablauf der Geltungsdauer des Bundesbeschlusses vom 9. Oktober 1992[^10] über die Einsicht in Akten der Bundesanwaltschaft finden für dessen Geltungsbereich die Bestimmungen dieses Gesetzes Anwendung.
+<sup>1</sup> Nach Ablauf der Geltungsdauer des Bundesbeschlusses vom 9. Oktober 1992[^13] über die Einsicht in Akten der Bundesanwaltschaft finden für dessen Geltungsbereich die Bestimmungen dieses Gesetzes Anwendung.
 
 <sup>2</sup> Die Unterlagen gemäss dem Bundesbeschluss bleiben während 50 Jahren ab dem Datum des jüngsten Dokuments eines Geschäftes oder eines Dossiers für die Einsichtnahme durch die Verwaltung gesperrt.
 
@@ -249,7 +249,7 @@ Wer Informationen aus Archivgut offenbart, das der Schutzfrist unterliegt oder a
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 1999[^11]
+Datum des Inkrafttretens: 1. Oktober 1999[^14]
 
 [^1]: [BS 1 3]. Dieser Bestimmung entspricht Art. 173 Abs. 2 der Bundesverfassung vom 18. April 1999 (SR 101).
 [^2]: BBl 1997 II 941
@@ -257,8 +257,11 @@ Datum des Inkrafttretens: 1. Oktober 1999[^11]
 [^4]: Fassung gemäss Ziff. I 1 des BG vom 28. Sept. 2012 über die Anpassung von verfahrensrechtlichen Bestimmungen zum anwaltlichen Berufsgeheimnis, in Kraft seit 1. Mai 2013 (AS 2013 847; BBl 2011 8181).
 [^5]: Fassung gemäss Ziff. II 3 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 [^6]: Fassung gemäss Ziff. I 1 des BG vom 28. Sept. 2012 über die Anpassung von verfahrensrechtlichen Bestimmungen zum anwaltlichen Berufsgeheimnis, in Kraft seit 1. Mai 2013 (AS 2013 847; BBl 2011 8181).
-[^7]: SR 235.1
-[^8]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^9]: Die Änderung kann unter AS 1999 2243 konsultiert werden.
-[^10]: [AS 1993 375, 1995 4093 Anhang Ziff. 3. AS 2001 189 Art. 1]
-[^11]: BRB vom 8. Sept. 1999
+[^7]: Fassung gemäss Anhang 1 Ziff. II 9 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^8]: Fassung gemäss Anhang 1 Ziff. II 9 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^9]: SR 235.1
+[^10]: Fassung gemäss Anhang 1 Ziff. II 9 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^11]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^12]: Die Änderung kann unter AS 1999 2243 konsultiert werden.
+[^13]: [AS 1993 375; 1995 4093 Anhang Ziff. 3. AS 2001 189 Art. 1]
+[^14]: BRB vom 8. Sept. 1999

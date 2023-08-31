@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/354"
 title: "Loi fédérale du 26 juin 1998 sur l'archivage (LAr)"
 short: "LAr"
 lang: "fr"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/354/20130501/fr/xml/fedlex-data-admin-ch-eli-cc-1999-354-20130501-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/354/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1999-354-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’archivage
 
 (LAr)
 
-du 26 juin 1998 (Etat le 1<sup>er</sup> mai 2013)
+du 26 juin 1998 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -119,7 +119,7 @@ En règle générale, le délai de protection court à partir de la date du dern
 
 ###### Art. 11 Prolongation du délai de protection pour les données personnelles
 
-<sup>1</sup> Les archives classées selon des noms de personnes et contenant des données personnelles sensibles ou des profils de la personnalité sont soumises à un délai de protection de 50 ans à moins que la personne concernée n’en ait autorisé la consultation.
+<sup>1</sup> Les archives classées selon des noms de personnes et contenant des données sensibles sont soumises à un délai de protection de 50 ans à moins que la personne concernée n’en ait autorisé la consultation.[^7]
 
 <sup>2</sup> Le délai de protection prolongé expire trois ans après le décès de la personne concernée. L’art. 12 est réservé.
 
@@ -163,9 +163,9 @@ Lorsqu’il s’agit de données personnelles, les services qui ont versé des d
 
 <sup>4</sup> Les archives ne peuvent être modifiées.
 
-###### Art. 15 Renseignements donnés aux personnes concernées et contestation
+###### Art. 15 Renseignements et contestation[^8]
 
-<sup>1</sup> La communication de renseignements aux personnes concernées et le droit d’accès de celles-ci aux archives sont régis par les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données[^7]. Il appartient au service versant de prononcer la décision de refus.
+<sup>1</sup> La communication de renseignements aux personnes concernées et le droit d’accès de celles-ci aux archives sont régis par les dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données[^9]. Il appartient au service versant de prononcer la décision de refus.[^10]
 
 <sup>2</sup> Les Archives fédérales peuvent en outre différer ou restreindre la communication de renseignements lorsqu’elle est incompatible avec une gestion administrative rationnelle.
 
@@ -219,7 +219,7 @@ Un exemplaire justificatif de tous les travaux et de toutes les publications qui
 
 # Section 5 Disposition pénale
 
-###### Art. 23[^8]
+###### Art. 23[^11]
 
 Quiconque dévoile des informations tirées des archives soumises au délai de protection ou dont la publication a été expressément interdite est puni de l’amende, s’il n’a pas commis d’infraction plus grave.
 
@@ -233,11 +233,11 @@ Quiconque dévoile des informations tirées des archives soumises au délai de p
 
 ###### Art. 25 Modifications du droit en vigueur
 
-…*[^9]*
+…[^12]
 
 ###### Art. 26 Dispositions transitoires
 
-<sup>1</sup> La présente loi remplace l’arrêté fédéral du 9 octobre 1992 sur la consultation des documents du Ministère public de la Confédération[^10], après expiration de ce dernier.
+<sup>1</sup> La présente loi remplace l’arrêté fédéral du 9 octobre 1992 sur la consultation des documents du Ministère public de la Confédération[^13], après expiration de ce dernier.
 
 <sup>2</sup> Les documents au sens de l’arrêté ne peuvent plus être consultés par l’administration pendant 50 ans à partir de la date du dernier document d’une affaire ou d’un dossier.
 
@@ -247,7 +247,7 @@ Quiconque dévoile des informations tirées des archives soumises au délai de p
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> octobre 1999[^11]
+Date de l’entrée en vigueur: 1<sup>er</sup> octobre 1999[^14]
 
 [^1]: [RS 1 3]. A la disp. mentionnée correspond actuellement l’art. 173 al. 2 de la Cst. du 18 avr. 1999 (RS 101)
 [^2]: FF 1997 II 829
@@ -255,8 +255,11 @@ Date de l’entrée en vigueur: 1<sup>er</sup> octobre 1999[^11]
 [^4]: Nouvelle teneur selon le ch. I 1 de la LF du 28 sept. 2012 sur l’adaptation de disp. de procédure relatives au secret professionnel des avocats, en vigueur depuis le 1er mai 2013 (RO 2013 847; FF 2011 7509).
 [^5]: Nouvelle teneur selon le ch. II 3 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437; FF 2007 5789).
 [^6]: Nouvelle teneur selon le ch. I 1 de la LF du 28 sept. 2012 sur l’adaptation de disp. de procédure relatives au secret professionnel des avocats, en vigueur depuis le 1er mai 2013 (RO 2013 847; FF 2011 7509).
-[^7]: RS 235.1
-[^8]: Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^9]: La mod. peut être consultée au RO 1999 2243.
-[^10]: [RO 1993 375, 1995 4093 annexe ch. 3. RO 2001 189 art. 1]
-[^11]: ACF du 8 sept. 1999
+[^7]: Nouvelle teneur selon l’annexe 1 ch. II 9 de la LF du 25 sept. 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^8]: Nouvelle teneur selon l’annexe 1 ch. II 9 de la LF du 25 sept. 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^9]: RS 235.1
+[^10]: Nouvelle teneur selon l’annexe 1 ch. II 9 de la LF du 25 sept. 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^11]: Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^12]: La mod. peut être consultée au RO 1999 2243.
+[^13]: [RO 1993 375; 1995 4093 annexe ch. 3. RO 2001 189 art. 1]
+[^14]: ACF du 8 sept. 1999
