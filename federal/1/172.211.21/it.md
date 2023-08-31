@@ -4,8 +4,8 @@ sr: "172.211.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/797"
 title: "Ordinanza del 18 novembre 2015 sul sistema d'informazione concernente il servizio VIP (Ordinanza SSVIP)"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/797/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2015-797-20210401-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/797/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2015-797-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul sistema d’informazione concernente il servizio VIP
 
 (Ordinanza SSVIP)
 
-del 18 novembre 2015 (Stato 1° aprile 2021) (Stato 1° aprile 2021)
+del 18 novembre 2015 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -124,8 +124,8 @@ I seguenti servizi possono consultare tutti i dati nel SSVIP per gli scopi indic
 
 La sicurezza dei dati e la sicurezza informatica sono rette:
 
-- a. dall’ordinanza del 14 giugno 1993[^2] relativa alla legge federale sulla protezione dei dati;
-- b. dall’ordinanza del 27 maggio 2020[^3] sui ciber-rischi.[^4]
+- a.[^2] dall’ordinanza del 31 agosto 2022[^3] sulla protezione dei dati;
+- b. dall’ordinanza del 27 maggio 2020[^4] sui ciber-rischi.[^5]
 
 <sup>2</sup> Il Protocollo del DFAE emana un regolamento sul trattamento dei dati. Il regolamento disciplina le misure tecniche e organizzative volte ad assicurare la sicurezza dei dati e il controllo del trattamento dei dati.
 
@@ -211,6 +211,7 @@ Allegato
 ## 6 Persone incaricate di proteggere le persone di cui ai numeri 1–5.
 
 [^1]: RS 172.010
-[^2]: RS 235.11
-[^3]: RS 120.73
-[^4]: Nuovo testo giusta l’all. n. 7 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^2]: Nuovo testo giusta l’all. 2 n. II 23 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^3]: RS 235.11
+[^4]: RS 120.73
+[^5]: Nuovo testo giusta l’all. n. 7 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
