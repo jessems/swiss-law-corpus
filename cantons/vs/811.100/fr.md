@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "811.100"
 title: "Verordnung über die Ausübung der Gesundheitsberufe"
 lang: "fr"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/811.100/versions/2774/show_as_json"
+version: "2023-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/811.100/versions/3235/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19419"
 format: "lexwork"
 ---
 
 811.100
 
-Ordonnance<br>sur l'exercice des professions de la santé \*
+Ordonnance<br>sur l'exercice des professions de la santé
 
-du 18.03.2009 (état 01.01.2021)
+(OEx)
+
+du 20.09.2023 (état 01.09.2023)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -21,26 +23,30 @@ vu les dispositions de la loi fédérale sur les professions médicales universi
 
 vu les dispositions de la loi fédérale sur les professions relevant du domaine de la psychologie du 18 mars 2011 (LPsy);
 
-vu les dispositions de la loi fédérale sur les professions de la santé du 30 avril 2016 (LPSan);
+vu les dispositions de la loi fédérale sur les professions de la santé du 30 septembre 2016 (LPSan);
 
 vu les dispositions de la loi sur la santé du 12 mars 2020 (LS);
 
-sur la proposition du département en charge de la santé, \*
+sur la proposition du département en charge de la santé,
 
 ordonne: [^1]
 
 # 1 Principes généraux
 
-###### Art. 1 Liste des professions de la santé
+###### Art. 1 Professions de la santé soumises à autorisation
 
-<sup>1</sup> Les professions de la santé soumises à autorisation comprennent: \*
+<sup>1</sup> Sous réserve des dispositions particulières prévues aux articles 9 et 12 suivants de la présente ordonnance, les professions de la santé soumises à autorisation comprennent:
 
-- a) \* les professions médicales au sens de la loi fédérale sur les professions médicales (LPMéd), à savoir: médecin, dentiste, chiropraticien, pharmacien;
-- b) \* les professions de la psychologie au sens de la loi fédérale sur les professions de la psychologie (LPsy), à savoir: psychologue-psychothérapeute;
-- c) \* les professions de la santé au sens de la loi fédérale sur les professions de la santé (LPSan), à savoir: infirmier, physiothérapeute, ostéopathe, ergothérapeute, sage-femme, diététicien, optométriste;
-- d) \* les autres professions de la santé au sens de la loi cantonale sur la santé (LS), à savoir: ambulancier, droguiste, hygiéniste dentaire, logopédiste-orthophoniste, naturopathe, opticien, pédicure-podologue.
+- a) les professions médicales au sens de la loi fédérale sur les professions médicales (LPMéd), à savoir: médecin, dentiste, chiropraticien, pharmacien;
+- b) les psychologues-psychothérapeutes au sens de la loi fédérale sur les professions de la psychologie (LPsy);
+- c) les professions de la santé au sens de la loi fédérale sur les professions de la santé (LPSan), à savoir: infirmier, y compris infirmier praticien spécialisé; physiothérapeute, ostéopathe, ergothérapeute, sage-femme, diététicien, optométriste;
+- d) les professions de la santé au sens de la loi cantonale sur la santé (LS) suivantes: ambulancier, droguiste, hygiéniste dentaire, logopédiste-orthophoniste, naturopathe, opticien, podologue.
 
-# 2 Exercice des professions de la santé
+<sup>2</sup> Le département en charge de la santé (ci-après: le département) peut édicter des directives qui précisent les modalités de délivrance des autorisations.
+
+<sup>3</sup> Les dispositions particulières applicables aux modalités d’autorisation pour l’exercice d’une profession de la santé au sein de l’Hôpital Riviera-Chablais Vaud Valais sont réservées.
+
+# 2 Exercices des professions de la santé
 
 ## 2.1 Professions médicales
 
@@ -48,131 +54,239 @@ ordonne: [^1]
 
 <sup>1</sup> Doit être au bénéfice d’une autorisation:
 
-- a) toute personne qui entend exercer une profession médicale à titre indépendant au sens de la LPMéd;
-- b) toute personne qui entend exercer une profession médicale à titre dépendant au sens de la LPMéd, c'est-à-dire qui perçoit une rémunération et se trouve dans un rapport de dépendance vis-à-vis d'un employeur;
-- c) toute personne qui entend exercer une profession médicale à titre dépendant au sens de la LPMéd mais dont la formation postgrade n'est pas encore achevée (ci-après: assistant).
+- a) toute personne qui entend exercer une profession médicale sous sa propre responsabilité professionnelle au sens de la LPMéd;
+- b) toute personne qui exerce une profession médicale lors de sa formation postgrade.
 
-###### Art. 3 Assistant
+###### Art. 3 Conditions d'octroi de l'autorisation
 
-<sup>1</sup> Une personne qui pratique une profession médicale tout en poursuivant une formation postgrade doit être au bénéfice d’une autorisation en tant qu’assistant. L’autorisation est limitée dans le temps, compte tenu de la durée de la formation requise pour la spécialisation choisie.
+<sup>1</sup> L’autorisation d’exercer une profession médicale est délivrée aux conditions fixées par la LPMéd.
 
-<sup>2</sup> Exceptionnellement, pour des motifs de santé publique, notamment en cas de pénurie dans une région ou dans une spécialité, le département dont relève la santé publique (ci-après: le département) peut autoriser, pour une période déterminée, l’engagement de médecins diplômés qui ne sont pas en formation postgrade en qualité d’assistants. Le département s’assure des qualifications de l’assistant et peut, au besoin, consulter la commission de surveillance des professions de la santé (ci-après: la commission de surveillance).
+<sup>2</sup> Le titre postgrade n’est pas nécessaire pour les médecins, les chiropraticiens et les pharmaciens autorisés dans le cadre de leur formation postgrade.
 
-<sup>3</sup> En principe, un seul poste équivalent plein temps d’assistant est autorisé dans le même cabinet; le département peut accorder des dérogations si les circonstances le justifient, sur préavis de la commission de surveillance.
+###### Art. 4 Exercice dans le cadre d’une formation postgrade
 
-###### Art. 4 Conditions d'octroi de l'autorisation
+<sup>1</sup> L’autorisation délivrée à une personne en formation postgrade est limitée dans le temps, compte tenu de la durée de la formation requise pour la spécialisation choisie.
 
-<sup>1</sup> L’autorisation de pratiquer une profession médicale est délivrée par le département aux conditions fixées par la LPMéd.
+<sup>2</sup> Si la formation postgrade a lieu hors institution, un seul poste équivalent plein temps en formation postgrade est autorisé par équivalent plein temps de professionnel autorisé; le département peut accorder des dérogations si les circonstances le justifient.
 
-<sup>2</sup> Le titre postgrade n’est pas nécessaire pour les médecins et chiropraticiens autorisés comme assistants dans le cadre de leur formation postgrade.
+###### Art. 5 Médecin sans titre postgrade reconnu
+
+<sup>1</sup> Exceptionnellement, pour des motifs de santé publique, notamment en cas de pénurie dans une région ou dans une spécialité, des médecins diplômés qui ne sont pas en formation postgrade peuvent être autorisés à exercer pour une période déterminée.
+
+<sup>2</sup> Le service de la santé publique (ci-après: le service) s’assure des qualifications du professionnel de la santé.
+
+###### Art. 6 Autorités compétentes
+
+<sup>1</sup> L’autorisation d’exercer une profession médicale sous sa propre responsabilité professionnelle est délivrée par le département.
+
+<sup>2</sup> L’autorisation d’exercer une profession médicale dans le cadre d’une formation postgrade au sein d’un hôpital répertorié est délivrée par l’institution qui emploie le professionnel de la santé. Demeurent réservées les autorisations, dans le cadre d’une formation postgrade suivie par un médecin qui n’est pas titulaire d’un diplôme fédéral reconnu, délivrées exclusivement par le service.
+
+<sup>3</sup> L’autorisation d’exercer une profession médicale dans le cadre d’une formation postgrade hors hôpital répertorié est délivrée par le service.
+
+<sup>4</sup> L’autorisation d’exercer une profession médicale dans le cadre d’une formation postgrade poursuivie par un professionnel de la santé titulaire d’un diplôme qui n’est pas reconnu en Suisse (MEBEKO) est délivrée par le service.
+
+<sup>5</sup> L’autorisation d’exercer pour les médecins visés par l’article 5 de la présente ordonnance est délivrée par le département.
 
 ## 2.2 Autres professions de la santé
 
-###### Art. 5 Régime d'autorisation pour l'exercice indépendant
+###### Art. 7 Régime d'autorisation
 
-<sup>1</sup> Toute personne qui entend exercer une autre profession de la santé à titre indépendant au sens de la LS, c’est-à-dire sous sa propre responsabilité, doit être au bénéfice d’une autorisation.
+<sup>1</sup> Toute personne qui entend exercer une autre profession de la santé sous sa propre responsabilité professionnelle doit, en principe, être au bénéfice d’une autorisation formelle.
 
-###### Art. 6 Conditions d'octroi de l'autorisation
+###### Art. 8 Conditions d'octroi de l'autorisation
 
-<sup>1</sup> L’autorisation de pratiquer à titre indépendant une autre profession de la santé est délivrée par le département aux conditions de l’article 67 LS.
+<sup>1</sup> L’autorisation d’exercer une autre profession de la santé est délivrée aux conditions de l’article 53 LS.
 
-<sup>2</sup> Après consultation des associations professionnelles concernées et de la commission de surveillance, le département peut préciser pour chaque profession, par voie de directives, les exigences spécifiques de formation de base, d’expérience pratique, de formation postgrade et continue.
+<sup>2</sup> Le département peut préciser pour chaque profession, par voie de directives, les exigences spécifiques de formation de base, d’expérience pratique, de formation postgrade et de formation continue.
 
-###### Art. 7 Exercice dépendant
+###### Art. 9 Exercice sous sa propre responsabilité professionnelle au sein d’un hôpital répertorié
 
-<sup>1</sup> L’exercice d’une autre profession de la santé à titre dépendant, c’est-à-dire sous la responsabilité et la surveillance directe d’un professionnel de la santé autorisé ou dans le cadre d’un établissement ou d’une institution sanitaire public ou privé, n’est pas soumis à autorisation.
+<sup>1</sup> L’hôpital doit s’assurer que le ou les professionnels de la santé qu’il emploie remplissent les conditions posées par l’article 8 de la présente ordonnance.
 
-<sup>2</sup> L’employeur doit s’assurer que le ou les professionnels de la santé dont il est responsable remplissent les conditions posées par l’article 6 de la présente ordonnance. Demeure réservé l’article 11 alinéa 3.
+###### Art. 10 Professions dispensées d’autorisation formelle
 
-## 2.3 Modalités de l'autorisation de pratique
+<sup>1</sup> Les professions d’ambulancier (à l’exception d’ambulancier responsable d’une entreprise), droguiste (à l’exception de droguiste responsable d’une droguerie), hygiéniste dentaire, opticien (à l’exception d’opticien responsable d’un commerce d'optique) sont dispensées d’autorisation formelle.
 
-###### Art. 8 Demande d'autorisation
+###### Art. 11 Autorité compétente
 
-<sup>1</sup> Les demandes d’autorisation sont adressées par écrit ou par voie électronique au département, accompagnées des documents utiles. Le département peut exiger que des documents actualisés soient présentés lorsqu’ils concernent des faits susceptibles d’évoluer avec le temps (casier judiciaire, etc.).
+<sup>1</sup> L’autorisation formelle d’exercer une profession de la santé autre qu’une profession médicale est délivrée par le service.
 
-<sup>2</sup> En cas de doute sur la réalisation des conditions d’octroi, le département peut exiger du requérant tout autre renseignement ou document justificatif utile. Dans ce but, le département peut notamment se renseigner auprès d’autres autorités sanitaires cantonales ou exiger que le requérant se soumette à une expertise médicale.
+## 2.3 Conditions particulières pour certaines professions
 
-<sup>3</sup> Lorsque le département constate que les conditions d’octroi sont remplies, il délivre l’autorisation, contre un émolument.
+###### Art. 12 Exercice dans le cadre d’une formation postgrade de psychologue-psychothérapeute
 
-<sup>4</sup> L’autorisation d’exercer est strictement personnelle.
+<sup>1</sup> Les psychologues-psychothérapeutes en formation postgrade doivent être au bénéfice d’une autorisation de pratique pour exercer sous la surveillance et la responsabilité d'un psychologue-psychothérapeute ou d’un psychiatre dûment autorisé.
 
-###### Art. 9 Refus, retrait ou limitation de l'autorisation
+<sup>2</sup> Les psychologues-psychothérapeutes en formation postgrade au sein d’un hôpital répertorié sont autorisé par ce dernier.
 
-<sup>1</sup> L'autorisation est refusée si les conditions d’octroi ne sont pas remplies.
+###### Art. 13 Ambulanciers
 
-<sup>2</sup> Elle peut être limitée ou retirée si les conditions d’octroi qui existaient à sa délivrance ne sont plus remplies.
+<sup>1</sup> Les ambulanciers qui travaillent sous la responsabilité d’un ambulancier responsable au sein d’une entreprise de secours dont l’exploitation est autorisée sur la base de la loi sur les secours sont dispensés d’obtenir une autorisation.
 
-<sup>3</sup> Lorsque le département considère que les conditions de l’autorisation n’existent pas ou n’existent plus, il transmet la demande ou le dossier, sous réserve d’éventuelles mesures provisionnelles, à la commission de surveillance des professions de la santé pour instruction et préavis avant de rendre sa décision.
+###### Art. 14 Osthéopathes
 
-###### Art. 10 Annonce
+<sup>1</sup> L’autorisation d’exercer en qualité d’ostéopathe est délivrée aux personnes titulaires du diplôme intercantonal délivré par la Conférence suisse des directrices et directeurs de la santé (CDS).
 
-<sup>1</sup> Le professionnel de la santé tenu de s’annoncer en vertu de l’article 63 LS doit faire parvenir son annonce au département avant le début de l’activité professionnelle sur le territoire cantonal.
+###### Art. 15 Naturopathes
 
-<sup>2</sup> Dans la mesure du possible, il renseigne le département sur les jours d’activité prévus dans le canton. Le département peut exiger en fin d’année civile un détail des jours d’exercice ainsi que les documents qu’il juge utiles à la bonne tenue de ses dossiers.
+<sup>1</sup> L’autorisation d’exercer en qualité de naturopathe est délivrée aux personnes titulaires du diplôme fédéral de naturopathie.
 
-<sup>3</sup> L’annonce est valable pour l’année civile uniquement et doit être renouvelée annuellement si nécessaire.
+## 2.4 Délivrance, limitation ou retrait de l'autorisation de pratique
 
-###### Art. 11 Inscription au registre
+###### Art. 16 Demande d'autorisation
+
+<sup>1</sup> Les demandes d’autorisation sont adressées par écrit ou par voie électronique au service, accompagnées des documents utiles.
+
+<sup>2</sup> Le service peut exiger que des documents actualisés soient présentés lorsqu’ils concernent des faits pouvant évoluer avec le temps (casier judiciaire, etc.).
+
+<sup>3</sup> En cas de doute, le service peut exiger du requérant tout autre renseignement ou document justificatif utile, ou se renseigner auprès d’autres autorités sanitaires cantonales. Il peut exiger qu’une expertise médicale propre à évaluer l’aptitude physique ou psychique à l’exercice de la profession soit effectuée aux frais du requérant. Le service désigne l’expert.
+
+###### Art. 17 Délivrance de l'autorisation
+
+<sup>1</sup> Lorsque l’autorité compétente constate que les conditions d’octroi sont remplies, elle délivre l’autorisation, contre un émolument ; demeurent réservées les dispositions de la loi fédérale sur le marché intérieur. Les autorisations délivrées par les hôpitaux répertoriés ne sont pas soumises à un émolument.
+
+<sup>2</sup> L'autorisation d'exercer est strictement personnelle.
+
+###### Art. 18 Refus ou limitation de l'autorisation
+
+<sup>1</sup> L'autorisation est refusée si les conditions de délivrance ne sont pas remplies.
+
+<sup>2</sup> Elle peut être limitée si certaines conditions ne sont pas entièrement remplies.
+
+###### Art. 19 Limitation ou retrait de l'autorisation après la délivrance
+
+<sup>1</sup> L’autorisation peut être limitée ou retirée lorsque les conditions qui existaient à sa délivrance ne sont plus remplies.
+
+<sup>2</sup> En cas de doute, le département peut notamment exiger qu’une expertise médicale propre à évaluer l’aptitude physique ou psychique à l’exercice de la profession soit effectuée aux frais du professionnel de la santé. Le département désigne l’expert.
+
+<sup>3</sup> Le département peut prononcer des mesures provisionnelles en cas de retrait ou de limitation; il peut requérir le préavis de la commission consultative de surveillance.
+
+###### Art. 20 Inscription au registre
 
 <sup>1</sup> La délivrance d’une autorisation entraîne l’inscription du professionnel de la santé au registre de sa profession.
 
-<sup>2</sup> Le professionnel de la santé est tenu d'informer spontanément le département de tout fait pouvant entraîner une modification de son inscription au registre. Le département peut exiger des professionnels de la santé les documents qu'il juge utiles à la bonne tenue de ses dossiers et à la gestion des professions de la santé. Les données collectées sont traitées confidentiellement, dans le respect des normes légales. \*
+<sup>2</sup> Le professionnel de la santé est tenu d'informer spontanément le service de tout fait pouvant entraîner une modification de son inscription au registre, notamment: changement de nom, d’adresse, d’adresse électronique; charges et restrictions professionnelles imposées depuis la délivrance de l’autorisation; cessation provisoire ou définitive de l’activité; grave problème de santé, etc.
 
-<sup>3</sup> Pour des motifs de santé publique, notamment dans le cadre de la lutte contre les maladies transmissibles, l'établissement ou l'institution sanitaire ainsi que le professionnel de la santé indépendant qui emploie un ou plusieurs professionnels de la santé à titre dépendant comme infirmières doit en informer le département qui en tient un registre.
+<sup>3</sup> Le service peut exiger des professionnels de la santé les documents qu'il juge utiles à la bonne tenue de ses dossiers et à la gestion des professions de la santé. Les données collectées sont traitées dans le respect des normes légales.
 
-###### Art. 12 Durée de l'autorisation
+## 2.5 Durée de l'autorisation et cessation d'activité
 
-<sup>1</sup> Dès l’âge de septante ans, le titulaire d’une autorisation qui veut poursuivre son activité professionnelle doit demander le renouvellement de son autorisation tous les deux ans, en présentant un certificat médical attestant qu’il jouit d’une santé lui permettant de continuer d’exercer sa profession en toute sécurité pour les patients.
+###### Art. 21 Durée de l'autorisation
 
-<sup>2</sup> Le département peut exiger qu’une expertise propre à évaluer l’aptitude physique ou psychique à l’exercice de la profession soit effectuée aux frais du requérant. Le département désigne l’expert.
+<sup>1</sup> L’autorisation de pratique sous sa propre responsabilité est de durée indéterminée jusqu’à l’âge de 70 ans.
 
-<sup>3</sup> Le non-renouvellement de l’autorisation vaut retrait.
+<sup>2</sup> Dès l’âge de 70 ans, le titulaire d’une autorisation qui veut poursuivre son activité professionnelle doit demander le renouvellement de son autorisation tous les 2 ans. Il doit se soumettre à une évaluation médicale auprès d’un médecin conseil reconnu par le service, selon l’article 54 LS, attestant qu’il jouit d’une santé lui permettant de continuer d’exercer sa profession en toute sécurité pour les patients.
 
-###### Art. 13 Cessation d'activité
+<sup>3</sup> Dès l’âge de 80 ans, le renouvellement de l’autorisation est annuel.
 
-<sup>1</sup> La cessation d’activité doit être annoncée au département.
+<sup>4</sup> Le non-renouvellement de l’autorisation la rend caduque.
 
-<sup>2</sup> L’annonce entraîne le retrait de l’autorisation, à moins que le professionnel de la santé précise au département qu’il cesse provisoirement son activité. Dans ce cas, le retrait de l’autorisation intervient cependant après cinq ans de cessation ininterrompue d’activité.
+###### Art. 22 Cessation d'activité
 
-## 2.4 Droits et devoirs professionnels
+<sup>1</sup> La cessation d’activité doit être annoncée au service.
 
-###### Art. 14 Professions médicales
+<sup>2</sup> L’annonce entraîne le retrait de l’autorisation, à moins que le professionnel de la santé précise qu’il cesse provisoirement son activité. Dans ce cas, le retrait de l’autorisation intervient cependant après 12 mois de cessation ininterrompue d’activité.
 
-<sup>1</sup> Toute personne qui exerce, à titre indépendant ou dépendant, une profession médicale doit respecter les devoirs professionnels prévus dans la LPMéd.
+###### Art. 23 Non-entrée en activité
 
-###### Art. 15 Autres professions de la santé
+<sup>1</sup> La non-entrée en activité dans les 12 mois après la délivrance de l’autorisation doit être annoncée et rend l’autorisation caduque.
 
-<sup>1</sup> Toute personne qui exerce, à titre indépendant ou dépendant, une autre profession de la santé doit respecter les devoirs professionnels prévus dans la LS.
+## 2.6 Devoir d’annonce des ressortissants étrangers et des titulaires d’une autorisation délivrée par un autre canton suisse
 
-###### Art. 16 Directives spécifiques
+###### Art. 24 Annonce
 
-<sup>1</sup> Après consultation des associations professionnelles concernées et de la commission de surveillance, le département peut édicter des directives précisant les devoirs professionnels attachés par la loi à l’exercice de chaque profession de la santé.
+<sup>1</sup> Le professionnel de la santé tenu de s’annoncer en vertu de l’article 48 LS doit faire parvenir son annonce au service avant le début de l’activité professionnelle sur le territoire cantonal.
 
-###### Art. 16a \* Formation continue des médecins
+<sup>2</sup> Dans la mesure du possible, il renseigne le service sur les jours d’activité prévus dans le canton.
 
-<sup>1</sup> En application de l’article 76 de la loi, chaque médecin doit suivre une formation continue.
+<sup>3</sup> L’annonce est valable pour l’année civile uniquement et doit être renouvelée annuellement si nécessaire.
 
-<sup>2</sup> La formation continue est en principe assurée par la participation aux programmes mis sur pied par les associations professionnelles. Elle peut toutefois revêtir d'autres formes, notamment un cours sur la connaissance du système de santé valaisan organisé par le service de la santé publique auquel les médecins nouvellement autorisés à pratiquer sont tenus d’assister. Demeurent réservés les cas particuliers.
+<sup>4</sup> Le professionnel de la santé livre le décompte des jours d’exercice dans le canton une fois par année jusqu’au 31 janvier de l’année suivante.
 
-<sup>3</sup> Le service de la santé publique peut procéder à des contrôles, en principe fondés sur la Réglementation pour la formation continue (RFC) de l’Institut suisse pour la formation médicale postgraduée et continue (ISFM). Le contrôle est gratuit lorsque le médecin produit les diplômes de formation continue de l’ISFM. Il est facturé 300 francs au médecin dans les autres cas.
+# 3 Droits et devoirs professionnels
 
-<sup>4</sup> Le service de la santé publique peut déléguer aux institutions sanitaires le contrôle de la formation continue des médecins qu’elles emploient. Le cas échéant, les modalités de cette délégation font l’objet d’une directive du service de la santé publique.
+## 3.1 Dispositions particulières pour certaines professions
 
-<sup>5</sup> Demeure réservée la situation particulière des médecins travaillant au sein de l’Hôpital Riviera-Chablais (HRC).
+###### Art. 25 Infirmiers praticiens spécialisés
 
-## 2.5 Service de garde
+<sup>1</sup> Les infirmiers praticiens spécialisés disposent d’une formation, de niveau master, qui leur permet d'assumer, dans leur champ de compétences et de manière autonome, les responsabilités médicales suivantes:
 
-###### Art. 17 Obligation des professionnels
+- a) prescrire et interpréter certains tests diagnostiques;
+- b) effectuer certains actes médicaux;
+- c) prescrire certains médicaments et en assurer le suivi et les ajustements.
 
-<sup>1</sup> Chaque professionnel de la santé est tenu de participer au service de garde mis en place dans la mesure prévue par les dispositions de la loi sur la santé et de la présente ordonnance sous peine des sanctions prévues à l’article 133 LS.
+<sup>2</sup> Le département peut édicter des conditions particulières dans une directive.
 
-###### Art. 18 Commission cantonale de coordination
+###### Art. 26 Opticiens, opticiens diplômés et optométristes
 
-<sup>1</sup> Le Conseil d’Etat nomme, au début de chaque période administrative, une commission de coordination pour le service de garde (ci-après: commission de coordination) composée notamment de représentants des associations professionnelles concernées, de la centrale d’appels sanitaires d’urgence, du Réseau Santé Valais et du service de la santé publique.
+<sup>1</sup> Les professionnels de l'optique sont répartis en deux groupes de praticiens:
 
-<sup>2</sup> La commission de coordination est chargée de veiller au fonctionnement optimal du service de garde mis en place pour répondre aux besoins de la population.
+- a) les opticiens ou optométristes titulaires du diplôme fédéral de formation supérieure, d'un titre d'une Haute Ecole spécialisée (HES) ou d'un titre jugé équivalent (ci-après: opticiens diplômés et optométristes);
+- b) les opticiens titulaires du certificat fédéral de capacité ou d'un titre jugé équivalent (ci-après: opticiens).
 
-<sup>3</sup> A cette fin, la commission de coordination élabore et adresse aux partenaires les instructions et directives utiles concernant notamment:
+<sup>2</sup> Sous réserve des compétences des médecins ophtalmologues, seuls les opticiens diplômés et les optométristes sont autorisés à procéder à des examens de la vue, à l'adaptation ou à la remise de tous types de lentilles de contact, ainsi qu'à effectuer des tests visuels tels que ceux exigés pour le permis de conduire, dans la mesure prévue par la législation y relative.
+
+<sup>3</sup> Seuls les opticiens diplômés, les optométristes et les opticiens sont autorisés à façonner et à délivrer les verres de lunettes destinés à une correction optique prescrite par un médecin ophtalmologue, un opticien diplômé ou un optométriste.
+
+<sup>4</sup> Chaque commerce d'optique doit être placé sous la responsabilité d'un opticien diplômé, d'un optométriste ou d'un opticien autorisé par le département. Le nom du responsable doit être inscrit lisiblement sur la porte ou la devanture du commerce. Une permanence doit être garantie durant 80 pour cent au minimum des heures d’ouverture du commerce par une ou des personnes qualifiées. Par personne qualifiée, on entend un opticien diplômé, un optométriste ou un opticien autorisé.
+
+###### Art. 27 Naturopathes
+
+<sup>1</sup> Le naturopathe ne peut fournir que les prestations pour lesquelles il a été dûment formé et possède l'expérience nécessaire.
+
+<sup>2</sup> Les naturopathes sont autorisés à poser des diagnostics individuels qui garantissent une application efficace des outils thérapeutiques de la médecine alternative.
+
+<sup>3</sup> Il est interdit aux naturopathes de délivrer des attestations et avis officiels relevant de la compétence des médecins, notamment les attestations d’incapacité de travail.
+
+###### Art. 28 Directives spécifiques
+
+<sup>1</sup> Le département peut édicter des directives précisant les devoirs professionnels attachés par la loi à l’exercice de chaque profession de la santé.
+
+## 3.2 Protection des données du patient
+
+###### Art. 29 Dossiers des patients
+
+<sup>1</sup> Tout professionnel de la santé qui dispense des soins doit tenir un dossier pour chacun de ses patients.
+
+<sup>2</sup> L'anamnèse du patient et, le cas échéant, le résultat de l'examen physique ou psychique et des analyses effectuées, l'évaluation de la situation du patient, les soins proposés et ceux qui ont été effectivement fournis doivent être consignés dans son dossier dûment daté.
+
+<sup>3</sup> Les ambulanciers sont dispensés de tenir un dossier pour chacun des patients qu’ils prennent en charge. En revanche, ils doivent établir un protocole d’intervention qui contient les informations prévues par une directive édictée par le département après consultation de l'organisation faîtière des secours.
+
+<sup>4</sup> Les droguistes sont exemptés de l’obligation de tenir un dossier.
+
+###### Art. 30 Tenue des dossiers des patients
+
+<sup>1</sup> Les dossiers des patients doivent être tenus et conservés de manière à empêcher leur consultation par des personnes non autorisées.
+
+<sup>2</sup> Au besoin, le département peut édicter des directives sur la forme, l'établissement, le traitement, la conservation et la transmission des dossiers et des pièces en faisant partie.
+
+###### Art. 31 Sort des dossiers des patients en cas de cessation d'activité
+
+<sup>1</sup> Le professionnel de la santé qui cesse ses activités en informe ses patients. A leur demande, il leur remet leur dossier ou le transmet au nouveau professionnel de la santé désigné librement par chaque patient.
+
+<sup>2</sup> En cas de décès du professionnel de la santé ou de force majeure, les dossiers sont placés sous la responsabilité du service. Il s’efforce de transmettre les dossiers aux patients concernés ou au nouveau professionnel de la santé désigné librement par chaque patient; il peut déléguer cette mission à un tiers soumis au secret médical. Le service facture ces tâches au médecin ou à la succession du défunt.
+
+## 3.3 Formation continue
+
+###### Art. 32 Principe
+
+<sup>1</sup> En application de l’article 63 alinéa 4 LS, les professionnels de la santé doivent suivre une formation continue.
+
+<sup>2</sup> L’objet de la formation continue, les modalités de contrôle et la facturation des contrôles sont régis par une directive du département.
+
+## 3.4 Service de garde
+
+###### Art. 33 Principe
+
+<sup>1</sup> Chaque professionnel de la santé est tenu de participer au service de garde mis en place dans la mesure prévue par les dispositions de la LS et de la présente ordonnance, sous peine des sanctions prévues à l’article 154 LS.
+
+###### Art. 34 Commission cantonale de coordination
+
+<sup>1</sup> Le Conseil d’Etat nomme, au début de chaque période administrative, une commission de coordination pour le service de garde (ci-après: commission de coordination) composée notamment de représentants des associations professionnelles concernées, de l’Organisation cantonale valaisanne des secours (OCVS), des hôpitaux assurant un service d’urgence et du service de la santé publique.
+
+<sup>2</sup> La commission de coordination est chargée de veiller au fonctionnement du service de garde mis en place pour répondre aux besoins de la population.
+
+<sup>3</sup> A cette fin, la commission de coordination peut élaborer et adresser aux partenaires les instructions et directives utiles concernant notamment:
 
 - a) les associations tenues de mettre sur pied un service de garde pour répondre aux besoins de la population;
 - b) la dispense ou l'obligation faite aux professionnels de la santé de participer au service de garde;
@@ -182,291 +296,38 @@ ordonne: [^1]
 
 <sup>4</sup> La commission de coordination adresse aux autorités sanitaires toutes les propositions utiles concernant notamment les contrôles à effectuer et les mesures correctrices qui leur incombent en cas de dysfonctionnement.
 
-###### Art. 19 Subventions
+###### Art. 35 Subventions
 
-<sup>1</sup> L’Etat peut couvrir, à titre subsidiaire, dans le cadre de ses compétences financières et du budget, de manière temporaire ou permanente, les dépenses retenues des services de garde mis en place pour répondre aux besoins de la population, conformément aux dispositions de la loi sur la santé et de la présente ordonnance.
+<sup>1</sup> L’Etat peut financer, à titre subsidiaire, de manière temporaire ou permanente, les dépenses retenues des services de garde mis en place pour répondre aux besoins de la population, conformément aux dispositions de la loi sur la santé et de la présente ordonnance.
 
 <sup>2</sup> Pour pouvoir bénéficier d’un subventionnement, chaque projet de service de garde, que ce soit sous la forme d’une régulation médicale, d’une maison de garde ou sous une autre forme, doit être présenté préalablement au département avec un concept, un budget, un plan de financement et une proposition chiffrée concernant le subventionnement subsidiaire de l’Etat.
 
-<sup>3</sup> Les requêtes de subventionnement sont soumises, pour préavis, à la commission de coordination. Chaque requête fait l’objet d’une décision du Conseil d’Etat fixant le taux et précisant les conditions et modalités des subventions accordées.
+<sup>3</sup> Les requêtes de subventionnement sont soumises, pour préavis, à la commission de coordination. Chaque requête fait l’objet d’une décision du Conseil d’Etat fixant les conditions et modalités des subventions accordées.
 
-## 2.6 Mesures de contrainte
+# 4 Disposition finale
 
-###### Art. 20 Mesures de contrainte
+###### Art. 36 Exécution
 
-<sup>1</sup> Après consultation des établissements et institutions concernés, de la commission de surveillance et au besoin d’experts, le département peut préciser, par voie de directives, les modalités d’application des mesures de contrainte prévues aux articles 26 et 27 LS.
+<sup>1</sup> Le département est chargé de l'application de la présente ordonnance.
 
-## 2.7 Protection des données du patient
+# T1 Disposition transitoire
 
-###### Art. 21 Dossiers des patients
+###### Art. T1-1 Disposition transitoire
 
-<sup>1</sup> Tout professionnel de la santé qui dispense des soins doit tenir un dossier pour chacun de ses patients.
+<sup>1</sup> Les professionnels de la santé qui n’étaient pas soumis à autorisation formelle jusqu’à l’entrée en vigueur de la présente ordonnance disposent d’un délai de 12 mois pour obtenir une autorisation de pratique.
 
-<sup>2</sup> L'anamnèse du patient et, cas échéant, le résultat de l'examen physique et/ou psychique et des analyses effectuées, l'évaluation de la situation du patient, les soins proposés et ceux qui ont effectivement été prodigués doivent être consignés dans son dossier dûment daté. Les droguistes sont exemptés de cette obligation. \*
-
-###### Art. 22 Tenue des dossiers des patients
-
-<sup>1</sup> Les dossiers des patients doivent être tenus et conservés de manière à empêcher leur consultation par des personnes non autorisées.
-
-<sup>2</sup> Le département fixe, par voie de directives, les modalités, notamment techniques, de tenue des dossiers informatisés des patients.
-
-<sup>3</sup> Au besoin, il édicte des directives sur la forme, l'établissement, le traitement, la conservation et la transmission des dossiers et des pièces en faisant partie.
-
-###### Art. 23 Sort des dossiers des patients en cas de cessation d'activité
-
-<sup>1</sup> Le professionnel de la santé qui cesse ses activités en informe ses patients. A leur demande, il leur remet leur dossier ou le transmet au nouveau professionnel de la santé désigné librement par chaque patient.
-
-<sup>2</sup> En cas de décès du professionnel ou de force majeure, les dossiers sont placés sous la responsabilité de la commission de surveillance.
-
-## 2.8 Dispositions spécifiques à certaines professions
-
-###### Art. 24 Formation post-diplôme
-
-<sup>1</sup> Les diététiciennes, ergothérapeutes, hygiénistes dentaires, infirmières, logopédistes/orthophonistes, physiothérapeutes, psychologues-psychothérapeutes et sages-femmes doivent avoir exercé leur profession à titre dépendant durant deux ans au moins pour pouvoir être autorisés à pratiquer à titre indépendant. \*
-
-###### Art. 25 Ambulanciers
-
-<sup>1</sup> Les ambulanciers qui travaillent à titre dépendant au sein d’une entreprise de secours dont l’exploitation est autorisée sur la base de la loi sur les secours sont dispensés d’obtenir une autorisation.
-
-<sup>2</sup> Les ambulanciers sont dispensés de tenir un dossier pour chacun des patients qu’ils prennent en charge. En revanche, ils doivent établir un protocole d’intervention qui contient les informations prévues par une directive édictée par le département après consultation de l'organisation faîtière des secours.
-
-###### Art. 26 \* Opticiens, opticiens diplômés et optométristes
-
-<sup>1</sup> Les professionnels de l'optique sont répartis en deux groupes de praticiens:
-
-- a) les opticiens ou optométristes titulaires du diplôme fédéral de formation supérieure, d'un titre d'une Haute Ecole spécialisée (HES) ou d'un titre jugé équivalent (ci-après: opticiens diplômés et optométristes);
-- b) les opticiens titulaires du certificat fédéral de capacité ou d'un titre jugé équivalent (ci-après: opticiens).
-
-<sup>2</sup> Sous réserve des compétences des médecins ophtalmologues, seuls les opticiens diplômés et les optométristes sont autorisés à procéder à des examens de la vue, à l'adaptation et/ou à la remise de tous types de lentilles de contact ainsi qu'à effectuer des tests visuels tels que ceux exigés pour le permis de conduire, dans la mesure prévue par la législation y relative.
-
-<sup>3</sup> Seuls les opticiens diplômés, les optométristes et les opticiens sont autorisés à façonner et à délivrer les verres de lunettes destinés à une correction optique prescrite par un médecin ophtalmologue, un opticien diplômé ou un optométriste.
-
-<sup>4</sup> Chaque commerce d'optique doit être placé sous la responsabilité d'un opticien diplômé, d'un optométriste ou d'un opticien autorisé par le département. Le nom du responsable doit être inscrit lisiblement sur la porte ou la devanture du commerce. Une permanence doit être garantie durant 80 pour cent au minimum des heures d’ouverture du commerce par une ou des personnes qualifiées. Par personne qualifiée, on entend opticien diplômé, optométriste ou opticien autorisé. \*
-
-###### Art. 26a \* Ostéopathes
-
-<sup>1</sup> L’autorisation de pratiquer en qualité d’ostéopathe est accordée aux personnes titulaires du diplôme intercantonal délivré par la Conférence suisse des directrices et directeurs de la santé.
-
-<sup>2</sup> L’exigence prévue au précédent alinéa est impérative à partir du 1<sup>er</sup> janvier 2013.
-
-###### Art. 26b \* Naturopathes
-
-<sup>1</sup> L’autorisation de pratiquer en qualité de naturopathe est accordée aux personnes titulaires du diplôme fédéral de naturopathie. La dénomination professionnelle est protégée.
-
-<sup>2</sup> Le naturopathe ne peut fournir que les prestations pour lesquelles il a été dûment formé et possède l'expérience nécessaire.
-
-<sup>3</sup> Les naturopathes sont autorisés à poser des diagnostics individuels qui garantissent une application efficace des outils thérapeutiques de la médecine alternative.
-
-<sup>4</sup> Il est interdit aux naturopathes de délivrer des attestations et avis officiels relevant de la compétence des médecins, notamment les attestations d’incapacité de travail.
-
-###### Art. 27 Psychologues-psychothérapeutes
-
-<sup>1</sup> Tout professionnel de la psychologie au sens de la législation fédérale qui entend exercer une activité en tant que psychologue-psychothérapeute doit être au bénéfice d'une autorisation de pratique. La dénomination professionnelle est protégée. Le département est compétent pour délivrer les autorisations. \*
-
-<sup>2</sup> Les psychologues-psychothérapeutes en formation postgrade doivent également être au bénéfice d’une autorisation de pratique pour exercer sous la surveillance et la responsabilité d'un psychologue-psychothérapeute ou d’un psychiatre dûment autorisé. Le département est compétent pour délivrer les autorisations. \*
-
-<sup>3</sup> Le département peut déléguer la compétence de délivrer les autorisations de pratique à des institutions sanitaires avec mandat public. \*
-
-# 3 … \*
-
-## 3.1 … \*
-
-###### Art. 28 \* …
-
-###### Art. 29 \* …
-
-###### Art. 30 \* …
-
-###### Art. 31 \* …
-
-###### Art. 32 \* …
-
-## 3.2 … \*
-
-###### Art. 33 \* …
-
-###### Art. 34 \* …
-
-###### Art. 35 \* …
-
-###### Art. 36 \* …
-
-###### Art. 37 \* …
-
-###### Art. 38 \* …
-
-###### Art. 39 \* …
-
-###### Art. 40 \* …
-
-###### Art. 41 \* …
-
-## 3.3 … \*
-
-###### Art. 42 \* …
-
-###### Art. 43 \* …
-
-###### Art. 44 \* …
-
-###### Art. 45 \* …
-
-###### Art. 46 \* …
-
-###### Art. 47 \* …
-
-###### Art. 48 \* …
-
-# 4 Dispositions transitoires et finales
-
-###### Art. 49 \* …
-
-###### Art. 50 Dispositions abrogatoires
-
-<sup>1</sup> Sont abrogées toutes les dispositions contraires à la présente ordonnance, notamment l’ordonnance sur l’exercice des professions de la santé et leur surveillance du 20 novembre 1996.
-
-###### Art. 51 Dispositions transitoires
-
-<sup>1</sup> Les professionnels exerçant une profession médicale à titre dépendant et non soumis à autorisation selon la loi sur la santé de 1996 disposent d’une année, à compter de l’entrée en vigueur de la loi sur la santé, pour obtenir une autorisation de pratique à titre dépendant.
-
-###### Art. 52 Entrée en vigueur
-
-<sup>1</sup> Le département est chargé de l’application de la présente ordonnance.
-
-<sup>2</sup> Celle-ci sera publiée au Bulletin officiel pour entrer en vigueur en même temps que la loi sur la santé du 14 février 2008.
-
-# T1 Disposition transitoire de la modification du 16.06.2020 \*
-
-###### Art. T1-1 \*
-
-<sup>1</sup> Dans un délai de six mois à compter de l'entrée en vigueur de l’article 26b, les personnes exerçant la naturopathie qui répondent aux exigences de l’article 26b alinéa 1 doivent s’annoncer; elles doivent présenter une demande d'autorisation d'exercer dans un délai de douze mois.
-
-<sup>2</sup> Dans un délai de six mois à compter de l'entrée en vigueur de l’article 26b, les personnes exerçant la naturopathie qui ne répondent pas aux exigences de l’article 26b alinéa 1 doivent modifier leur appellation de manière à exclure toute confusion avec les naturopathes.
-
-RCV BO/Abl. 18/2009
+RCV RO/AGS 2023-097
 
 # Tableau des modifications par date de décision
 
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
-| 18.03.2009 | 01.07.2009 | Acte législatif | première version | BO/Abl. 18/2009 |
-| 16.12.2010 | 01.01.2011 | Art. 1 al. 1, b) | modifié | BO/Abl. 2/2011 |
-| 16.12.2010 | 01.01.2011 | Art. 26a | introduit | BO/Abl. 2/2011 |
-| 18.12.2013 | 01.01.2014 | Préambule | modifié | BO/Abl. 52/2013 |
-| 18.12.2013 | 01.01.2014 | Art. 1 al. 1, b) | modifié | BO/Abl. 52/2013 |
-| 18.12.2013 | 01.01.2014 | Art. 11 al. 2 | modifié | BO/Abl. 52/2013 |
-| 18.12.2013 | 01.01.2014 | Art. 21 al. 2 | modifié | BO/Abl. 52/2013 |
-| 18.12.2013 | 01.01.2014 | Art. 24 al. 1 | modifié | BO/Abl. 52/2013 |
-| 18.12.2013 | 01.01.2014 | Art. 26 | révisé totalement | BO/Abl. 52/2013 |
-| 18.12.2013 | 01.01.2014 | Art. 27 al. 1 | modifié | BO/Abl. 52/2013 |
-| 18.12.2013 | 01.01.2014 | Art. 27 al. 2 | modifié | BO/Abl. 52/2013 |
-| 18.12.2013 | 01.01.2014 | Art. 27 al. 3 | modifié | BO/Abl. 52/2013 |
-| 23.08.2017 | 01.01.2018 | Titre 3.3 | abrogé | BO/Abl. 47/2017 |
-| 23.08.2017 | 01.01.2018 | Art. 42 | abrogé | BO/Abl. 47/2017 |
-| 23.08.2017 | 01.01.2018 | Art. 43 | abrogé | BO/Abl. 47/2017 |
-| 23.08.2017 | 01.01.2018 | Art. 44 | abrogé | BO/Abl. 47/2017 |
-| 23.08.2017 | 01.01.2018 | Art. 45 | abrogé | BO/Abl. 47/2017 |
-| 23.08.2017 | 01.01.2018 | Art. 46 | abrogé | BO/Abl. 47/2017 |
-| 23.08.2017 | 01.01.2018 | Art. 47 | abrogé | BO/Abl. 47/2017 |
-| 23.08.2017 | 01.01.2018 | Art. 48 | abrogé | BO/Abl. 47/2017 |
-| 25.10.2017 | 01.01.2018 | Art. 49 al. 2 | modifié | BO/Abl. 44/2017 |
-| 25.10.2017 | 01.01.2018 | Art. 49 al. 3 | introduit | BO/Abl. 44/2017 |
-| 25.10.2017 | 01.01.2018 | Art. 49 al. 4 | introduit | BO/Abl. 44/2017 |
-| 08.08.2018 | 01.10.2018 | Art. 16a | introduit | BO/Abl. 33/2018 |
-| 20.11.2019 | 01.03.2020 | Art. 26 al. 4 | modifié | RO/AGS 2019-104 |
-| 16.06.2020 | 01.01.2021 | Préambule | modifié | RO/AGS 2020-046 |
-| 16.06.2020 | 01.01.2021 | Art. 1 al. 1 | modifié | RO/AGS 2020-046 |
-| 16.06.2020 | 01.01.2021 | Art. 1 al. 1, a) | modifié | RO/AGS 2020-046 |
-| 16.06.2020 | 01.01.2021 | Art. 1 al. 1, b) | modifié | RO/AGS 2020-046 |
-| 16.06.2020 | 01.01.2021 | Art. 1 al. 1, c) | introduit | RO/AGS 2020-046 |
-| 16.06.2020 | 01.01.2021 | Art. 1 al. 1, d) | introduit | RO/AGS 2020-046 |
-| 16.06.2020 | 01.01.2021 | Art. 26b | introduit | RO/AGS 2020-046 |
-| 16.06.2020 | 01.01.2021 | Art. 27 al. 1 | modifié | RO/AGS 2020-046 |
-| 16.06.2020 | 01.01.2021 | Art. 27 al. 2 | modifié | RO/AGS 2020-046 |
-| 16.06.2020 | 01.01.2021 | Art. 27 al. 3 | modifié | RO/AGS 2020-046 |
-| 16.06.2020 | 01.01.2021 | Titre T1 | introduit | RO/AGS 2020-046 |
-| 16.06.2020 | 01.01.2021 | Art. T1-1 | introduit | RO/AGS 2020-046 |
-| 25.11.2020 | 01.01.2021 | Titre de l'acte législatif | modifié | RO/AGS 2020-117 |
-| 25.11.2020 | 01.01.2021 | Préambule | modifié | RO/AGS 2020-117 |
-| 25.11.2020 | 01.01.2021 | Titre 3 | abrogé | RO/AGS 2020-117 |
-| 25.11.2020 | 01.01.2021 | Titre 3.1 | abrogé | RO/AGS 2020-117 |
-| 25.11.2020 | 01.01.2021 | Art. 28 | abrogé | RO/AGS 2020-117 |
-| 25.11.2020 | 01.01.2021 | Art. 29 | abrogé | RO/AGS 2020-117 |
-| 25.11.2020 | 01.01.2021 | Art. 30 | abrogé | RO/AGS 2020-117 |
-| 25.11.2020 | 01.01.2021 | Art. 31 | abrogé | RO/AGS 2020-117 |
-| 25.11.2020 | 01.01.2021 | Art. 32 | abrogé | RO/AGS 2020-117 |
-| 25.11.2020 | 01.01.2021 | Titre 3.2 | abrogé | RO/AGS 2020-117 |
-| 25.11.2020 | 01.01.2021 | Art. 33 | abrogé | RO/AGS 2020-117 |
-| 25.11.2020 | 01.01.2021 | Art. 34 | abrogé | RO/AGS 2020-117 |
-| 25.11.2020 | 01.01.2021 | Art. 35 | abrogé | RO/AGS 2020-117 |
-| 25.11.2020 | 01.01.2021 | Art. 36 | abrogé | RO/AGS 2020-117 |
-| 25.11.2020 | 01.01.2021 | Art. 37 | abrogé | RO/AGS 2020-117 |
-| 25.11.2020 | 01.01.2021 | Art. 38 | abrogé | RO/AGS 2020-117 |
-| 25.11.2020 | 01.01.2021 | Art. 39 | abrogé | RO/AGS 2020-117 |
-| 25.11.2020 | 01.01.2021 | Art. 40 | abrogé | RO/AGS 2020-117 |
-| 25.11.2020 | 01.01.2021 | Art. 41 | abrogé | RO/AGS 2020-117 |
-| 25.11.2020 | 01.01.2021 | Art. 49 | abrogé | RO/AGS 2020-117 |
+| 20.09.2023 | 01.09.2023 | Acte législatif | première version | RO/AGS 2023-097 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
-| Acte législatif | 18.03.2009 | 01.07.2009 | première version | BO/Abl. 18/2009 |
-| Titre de l'acte législatif | 25.11.2020 | 01.01.2021 | modifié | RO/AGS 2020-117 |
-| Préambule | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
-| Préambule | 16.06.2020 | 01.01.2021 | modifié | RO/AGS 2020-046 |
-| Préambule | 25.11.2020 | 01.01.2021 | modifié | RO/AGS 2020-117 |
-| Art. 1 al. 1 | 16.06.2020 | 01.01.2021 | modifié | RO/AGS 2020-046 |
-| Art. 1 al. 1, a) | 16.06.2020 | 01.01.2021 | modifié | RO/AGS 2020-046 |
-| Art. 1 al. 1, b) | 16.12.2010 | 01.01.2011 | modifié | BO/Abl. 2/2011 |
-| Art. 1 al. 1, b) | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
-| Art. 1 al. 1, b) | 16.06.2020 | 01.01.2021 | modifié | RO/AGS 2020-046 |
-| Art. 1 al. 1, c) | 16.06.2020 | 01.01.2021 | introduit | RO/AGS 2020-046 |
-| Art. 1 al. 1, d) | 16.06.2020 | 01.01.2021 | introduit | RO/AGS 2020-046 |
-| Art. 11 al. 2 | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
-| Art. 16a | 08.08.2018 | 01.10.2018 | introduit | BO/Abl. 33/2018 |
-| Art. 21 al. 2 | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
-| Art. 24 al. 1 | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
-| Art. 26 | 18.12.2013 | 01.01.2014 | révisé totalement | BO/Abl. 52/2013 |
-| Art. 26 al. 4 | 20.11.2019 | 01.03.2020 | modifié | RO/AGS 2019-104 |
-| Art. 26a | 16.12.2010 | 01.01.2011 | introduit | BO/Abl. 2/2011 |
-| Art. 26b | 16.06.2020 | 01.01.2021 | introduit | RO/AGS 2020-046 |
-| Art. 27 al. 1 | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
-| Art. 27 al. 1 | 16.06.2020 | 01.01.2021 | modifié | RO/AGS 2020-046 |
-| Art. 27 al. 2 | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
-| Art. 27 al. 2 | 16.06.2020 | 01.01.2021 | modifié | RO/AGS 2020-046 |
-| Art. 27 al. 3 | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
-| Art. 27 al. 3 | 16.06.2020 | 01.01.2021 | modifié | RO/AGS 2020-046 |
-| Titre 3 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
-| Titre 3.1 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
-| Art. 28 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
-| Art. 29 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
-| Art. 30 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
-| Art. 31 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
-| Art. 32 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
-| Titre 3.2 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
-| Art. 33 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
-| Art. 34 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
-| Art. 35 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
-| Art. 36 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
-| Art. 37 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
-| Art. 38 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
-| Art. 39 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
-| Art. 40 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
-| Art. 41 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
-| Titre 3.3 | 23.08.2017 | 01.01.2018 | abrogé | BO/Abl. 47/2017 |
-| Art. 42 | 23.08.2017 | 01.01.2018 | abrogé | BO/Abl. 47/2017 |
-| Art. 43 | 23.08.2017 | 01.01.2018 | abrogé | BO/Abl. 47/2017 |
-| Art. 44 | 23.08.2017 | 01.01.2018 | abrogé | BO/Abl. 47/2017 |
-| Art. 45 | 23.08.2017 | 01.01.2018 | abrogé | BO/Abl. 47/2017 |
-| Art. 46 | 23.08.2017 | 01.01.2018 | abrogé | BO/Abl. 47/2017 |
-| Art. 47 | 23.08.2017 | 01.01.2018 | abrogé | BO/Abl. 47/2017 |
-| Art. 48 | 23.08.2017 | 01.01.2018 | abrogé | BO/Abl. 47/2017 |
-| Art. 49 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
-| Art. 49 al. 2 | 25.10.2017 | 01.01.2018 | modifié | BO/Abl. 44/2017 |
-| Art. 49 al. 3 | 25.10.2017 | 01.01.2018 | introduit | BO/Abl. 44/2017 |
-| Art. 49 al. 4 | 25.10.2017 | 01.01.2018 | introduit | BO/Abl. 44/2017 |
-| Titre T1 | 16.06.2020 | 01.01.2021 | introduit | RO/AGS 2020-046 |
-| Art. T1-1 | 16.06.2020 | 01.01.2021 | introduit | RO/AGS 2020-046 |
+| Acte législatif | 20.09.2023 | 01.09.2023 | première version | RO/AGS 2023-097 |
 
-[^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
+[^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction, vise indifféremment l’homme ou la femme.
