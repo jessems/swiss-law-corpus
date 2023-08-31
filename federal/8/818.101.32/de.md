@@ -4,8 +4,8 @@ sr: "818.101.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/299"
 title: "Verordnung vom 29. April 2015 über mikrobiologische Laboratorien"
 lang: "de"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/299/20221201/de/xml/fedlex-data-admin-ch-eli-cc-2015-299-20221201-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/299/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2015-299-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über mikrobiologische Laboratorien
 
-vom 29. April 2015 (Stand am 1. Dezember 2022)
+vom 29. April 2015 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -231,7 +231,7 @@ Die Liste enthält folgende Angaben:
 
 ###### Art. 23 Information der Behörden
 
-<sup>1</sup> Das Schweizerische Heilmittelinstitut informiert das BAG und die zuständige kantonale Behörde über die Erteilung, die Erneuerung, den Entzug oder die Sistierung von Bewilligungen. Es stellt dem BAG die Adressen der bewilligten Laboratorien in Form einer Adressdatei zur Verfügung.
+<sup>1</sup> Das Schweizerische Heilmittelinstitut informiert das BAG und die zuständige kantonale Behörde über die Erteilung, die Erneuerung, den Entzug oder die Sistierung von Bewilligungen. Es stellt dem BAG die Adressen der bewilligten Laboratorien in Form einer Adressdatei zur Verfügung.[^14]
 
 <sup>2</sup> Das BAG informiert das Schweizerische Heilmittelinstitut über seine Aktivitäten, sofern sie für die Erteilung von Bewilligungen und die Kontrolle der Laboratorien relevant sind.
 
@@ -239,7 +239,7 @@ Die Liste enthält folgende Angaben:
 
 ###### Art. 24
 
-Die Gebühren werden nach der Heilmittel-Gebührenverordnung vom 2. Dezember 2011[^14] bemessen.
+Die Gebühren werden nach der Heilmittel-Gebührenverordnung vom 2. Dezember 2011[^15] bemessen.
 
 # 8. Abschnitt: Anpassung von Anhängen
 
@@ -253,19 +253,19 @@ Die Gebühren werden nach der Heilmittel-Gebührenverordnung vom 2. Dezember 201
 
 ###### Art. 26 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 26. Juni 1996[^15] über die mikrobiologischen und serologischen Laboratorien wird aufgehoben.
+Die Verordnung vom 26. Juni 1996[^16] über die mikrobiologischen und serologischen Laboratorien wird aufgehoben.
 
 ###### Art. 27 Änderung anderer Erlasse
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^16]
+…[^17]
 
 ###### Art. 28 Übergangsbestimmungen
 
 <sup>1</sup> Die nach bisherigem Recht erteilten Bewilligungen bleiben bis zum Ablauf der Bewilligungsdauer gültig.
 
-<sup>2</sup> Anerkennungen nach Artikel 5 Absatz 1 des Epidemiengesetzes vom 18. Dezember 1970[^17] bleiben bis zum Ablauf der Anerkennungsdauer oder spätestens bis fünf Jahre nach Inkrafttreten dieser Verordnung gültig.
+<sup>2</sup> Anerkennungen nach Artikel 5 Absatz 1 des Epidemiengesetzes vom 18. Dezember 1970[^18] bleiben bis zum Ablauf der Anerkennungsdauer oder spätestens bis fünf Jahre nach Inkrafttreten dieser Verordnung gültig.
 
 <sup>3</sup> Das Schweizerische Heilmittelinstitut überführt nach bisherigem Recht erteilte Bewilligungen und Anerkennungen in Bewilligungen nach dieser Verordnung, sobald ihm eine Änderung gemeldet wird.
 
@@ -286,7 +286,7 @@ Anhang 1
 ## 1 Einleitung
 
 - 1.1 Die gute Praxis in mikrobiologischen Laboratorien soll den Laboratorien erlauben, nach vergleichbaren Grundregeln und messbaren Normen zu arbeiten.
-- 1.2 Die gute Praxis in mikrobiologischen Laboratorien stützt sich auf die europäischen Normen SN EN ISO/IEC 17025, 2005, «Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien» und SN EN ISO/IEC 15189, 2012, «Medizinische Laboratorien – Anforderungen an die Qualität und Kompetenz».[^18]
+- 1.2 Die gute Praxis in mikrobiologischen Laboratorien stützt sich auf die europäischen Normen SN EN ISO/IEC 17025, 2005, «Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien» und SN EN ISO/IEC 15189, 2012, «Medizinische Laboratorien – Anforderungen an die Qualität und Kompetenz».[^19]
 
 ## 2 Leitung
 
@@ -419,7 +419,7 @@ Die Ergebnisse werden der Auftraggeberin oder dem Auftraggeber, zusammen mit den
 
 ### 5.8 Material
 
-- 5.8.1 Es dürfen nur Analysenkits, Geräte und Reagenzien verwendet werden, die der Medizinprodukteverordnung vom 17. Oktober 2001[^19] entsprechen. Dies umfasst auch betriebsintern im Labor hergestellte Produkte.
+- 5.8.1 Es dürfen nur Analysenkits, Geräte und Reagenzien verwendet werden, die der Medizinprodukteverordnung vom 17. Oktober 2001[^20] entsprechen. Dies umfasst auch betriebsintern im Labor hergestellte Produkte.
 - 5.8.2 Die Qualität von Reagenzien und Verbrauchsmaterialien ist sicherzustellen.
 - 5.8.3 Die Reagenzien, Kulturmedien, Qualitätskontroll-Materialien, Kalibratoren und Verbrauchsmaterialien sind mit den erforderlichen Angaben zu etikettieren, mit dem Eingangs- und Verfalldatum zu versehen und fachgerecht zu lagern. Für jedes Analysensystem wird ein Protokoll über diese Angaben geführt.
 - 5.8.4 Bei der Prüfung von Nährsubstraten, Reagenzien, Farb- und Hilfslösungen, Hilfsmaterialien und diagnostischen Seren und der Prüfung der Wirksamkeit von Antibiotika gelten folgende Regeln:
@@ -551,12 +551,12 @@ Anhang 2
 
 # Qualitätsmanagementsysteme in Laboratorien
 
-1. Laboratorien, die diagnostische oder epidemiologische Untersuchungen und Untersuchungen zum Ausschluss von übertragbaren Krankheiten durchführen, müssen bei der Erstellung der Qualitätsmanagementsysteme die Vorgaben der folgenden Normen[^20] erfüllen:
+1. Laboratorien, die diagnostische oder epidemiologische Untersuchungen und Untersuchungen zum Ausschluss von übertragbaren Krankheiten durchführen, müssen bei der Erstellung der Qualitätsmanagementsysteme die Vorgaben der folgenden Normen[^21] erfüllen:
 
 - a. SN EN ISO/IEC 17025:2018 (Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien);
 - b. SN EN ISO 15189:2012 (Medizinische Laboratorien – Anforderungen an die Qualität und Kompetenz).
 
-2. Laboratorien, die Untersuchungen von Umweltproben durchführen, müssen bei der Erstellung der Qualitätsmanagementsysteme die Vorgaben der folgenden Norm[^21] erfüllen:
+2. Laboratorien, die Untersuchungen von Umweltproben durchführen, müssen bei der Erstellung der Qualitätsmanagementsysteme die Vorgaben der folgenden Norm[^22] erfüllen:
 
 - SN EN ISO/IEC 17025:2018 (Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien).
 
@@ -573,11 +573,12 @@ Anhang 2
 [^11]: SR 946.512
 [^12]: Eingefügt durch Anhang Ziff. 1 der V vom 16. Febr. 2022, in Kraft seit 17. Febr. 2022 (AS 2022 96).
 [^13]: Berichtigung vom 9. Juni 2015 (AS 2015 1689).
-[^14]: SR 812.214.5
-[^15]: [AS 1996 2324; 2001 3294 Ziff. II 11; 2003 4835; 2004 4037 Ziff. II Abs. 1]
-[^16]: Die Änderungen können unter AS 2015 1497 konsultiert werden.
-[^17]: AS 1974 1071
-[^18]: Der Text dieser Normen kann beim Schweizerischen Heilmittelinstitut, Hallerstrasse 7, 3000 Bern 9, eingesehen werden; er kann auch gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^19]: SR 812.213
-[^20]: Der Text dieser Normen kann kostenlos an einem der vier Standorte der Schweizerischen Normen-Vereinigung (SNV) eingesehen werden. Die Normen können gegen Bezahlung bezogen werden bei der SNV, Sulzerallee 70, 8404 Winterthur, www.snv.ch.
+[^14]: Die Änderung aus Anhang 2 Ziff. II 109 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 betrifft nur den französischen Text (AS 2022 568).
+[^15]: SR 812.214.5
+[^16]: [AS 1996 2324; 2001 3294 Ziff. II 11; 2003 4835; 2004 4037 Ziff. II Abs. 1]
+[^17]: Die Änderungen können unter AS 2015 1497 konsultiert werden.
+[^18]: AS 1974 1071
+[^19]: Der Text dieser Normen kann beim Schweizerischen Heilmittelinstitut, Hallerstrasse 7, 3000 Bern 9, eingesehen werden; er kann auch gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^20]: SR 812.213
 [^21]: Der Text dieser Normen kann kostenlos an einem der vier Standorte der Schweizerischen Normen-Vereinigung (SNV) eingesehen werden. Die Normen können gegen Bezahlung bezogen werden bei der SNV, Sulzerallee 70, 8404 Winterthur, www.snv.ch.
+[^22]: Der Text dieser Normen kann kostenlos an einem der vier Standorte der Schweizerischen Normen-Vereinigung (SNV) eingesehen werden. Die Normen können gegen Bezahlung bezogen werden bei der SNV, Sulzerallee 70, 8404 Winterthur, www.snv.ch.
