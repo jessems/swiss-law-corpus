@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/795"
 title: "Loi fédérale du 29 septembre 2017 sur les jeux d'argent (LJAr)"
 short: "LJAr"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/795/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-795-20210101-fr-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/795/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2018-795-20230901-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les jeux d’argent[^1]*
 
 (LJAr)
 
-du 29 septembre 2017 (Etat le 1<sup>er</sup> janvier 2021)
+du 29 septembre 2017 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -647,7 +647,14 @@ L’autorisation est délivrée si la maison de jeu apporte la preuve qu’elle 
 
 <sup>1</sup> L’autorité intercantonale collabore avec les exploitants de paris sportifs, les organisations visées à l’art. 64, al. 2, et les organisations concernées ayant leur siège à l’étranger pour la lutte contre les manipulations de compétitions sportives et la poursuite de ces manipulations.
 
-<sup>2</sup> Si elle a des motifs suffisants de soupçonner une manipulation de compétition sportive, elle peut notamment communiquer à ces exploitants et à ces organisations des données personnelles concernant les parieurs, y compris les données sensibles relatives à l’existence de procédures pénales ou administratives et des profils de la personnalité. Si le soupçon s’avère infondé, les données doivent être immédiatement effacées.
+<sup>2</sup>
+
+Si elle a des motifs suffisants de soupçonner une manipulation de compétition sportive, elle peut notamment communiquer les données suivantes, y compris des données sensibles relatives à l’existence de procédures pénales ou administratives, aux exploitants et organisations:
+
+- a. données personnelles concernant des parieurs;
+- b. données personnelles permettant d’évaluer le comportement des personnes concernées en matière de paris sportifs.[^9]
+
+<sup>2bis</sup> Si le soupçon s’avère infondé, les données doivent être immédiatement effacées.[^10]
 
 <sup>3</sup> Le Conseil fédéral règle l’objet et les modalités de la transmission des données à ces organisations.
 
@@ -659,7 +666,7 @@ Les exploitants de jeux de grande envergure peuvent refuser la participation de 
 
 ###### Art. 67 Application de la loi sur le blanchiment d’argent
 
-<sup>1</sup> Les maisons de jeu et les exploitants de jeux de grande envergure sont soumis à la loi du 10 octobre 1997 sur le blanchiment d’argent (LBA)[^9].
+<sup>1</sup> Les maisons de jeu et les exploitants de jeux de grande envergure sont soumis à la loi du 10 octobre 1997 sur le blanchiment d’argent (LBA)[^11].
 
 <sup>2</sup> L’étendue des obligations de diligence en matière de lutte contre le blanchiment d’argent dépend du risque et des caractéristiques du jeu et du canal de distribution.
 
@@ -671,7 +678,7 @@ Les exploitants de jeux de grande envergure peuvent refuser la participation de 
 
 <sup>1</sup> Lorsque des jeux sont exploités en ligne, l’identification du cocontractant, au moment de l’établissement de la relation d’affaires, peut avoir lieu sur la base d’une auto-déclaration.
 
-<sup>2</sup> L’identité du cocontractant doit être vérifiée conformément à l’art. 3, al. 1, LBA[^10] lorsque les mises mensuelles ou lorsque les gains, ponctuels ou cumulés sur un mois, atteignent une somme importante.
+<sup>2</sup> L’identité du cocontractant doit être vérifiée conformément à l’art. 3, al. 1, LBA[^12] lorsque les mises mensuelles ou lorsque les gains, ponctuels ou cumulés sur un mois, atteignent une somme importante.
 
 <sup>3</sup> La CFMJ fixe les sommes considérées comme importantes dans le domaine des jeux de casino et, au besoin, les adapte.
 
@@ -855,7 +862,7 @@ Les maisons de jeu et les exploitants de jeux de grande envergure présentent ch
 
 <sup>1</sup> La CFMJ et l’autorité intercantonale publient leur liste des offres de jeux bloquées sur leur site internet, en y intégrant un lien vers le site de l’autre autorité.
 
-<sup>2</sup> Elles communiquent ces listes par un moyen simple et sécurisé aux fournisseurs de services de télécommunication enregistrés au sens de l’art. 4 de la loi du 30 avril 1997 sur les télécommunications[^11].[^12]
+<sup>2</sup> Elles communiquent ces listes par un moyen simple et sécurisé aux fournisseurs de services de télécommunication enregistrés au sens de l’art. 4 de la loi du 30 avril 1997 sur les télécommunications[^13].[^14]
 
 <sup>3</sup> Les fournisseurs de services de télécommunication peuvent adresser à l’autorité de décision une opposition écrite contre la décision de blocage dans les 30 jours qui suivent la communication visée à l’al. 2 si la mesure nécessaire au blocage de l’accès à une offre ne répond pas au principe de proportionnalité sur les plans techniques ou de l’exploitation.
 
@@ -987,7 +994,7 @@ Le Conseil fédéral fixe les modalités; il définit en particulier:
 
 ###### Art. 101 Traitement des données
 
-<sup>1</sup> Pour l’accomplissement de ses tâches légales, la CFMJ peut traiter des données personnelles, y compris les données sensibles relatives à la santé, aux mesures d’aide sociale, aux poursuites ou sanctions pénales et administratives, ainsi que des profils de la personnalité.
+<sup>1</sup> Pour l’accomplissement de ses tâches légales, la CFMJ peut traiter des données personnelles, y compris des données sensibles relatives à la santé, aux mesures d’aide sociale, aux poursuites ou sanctions pénales et administratives, ainsi que des données personnelles permettant d’évaluer l’activité d’exploitants de jeux illégaux.[^15]
 
 <sup>2</sup>
 
@@ -1005,7 +1012,7 @@ Le Conseil fédéral fixe les modalités du traitement des données, notamment:
 
 <sup>2</sup> La CFMJ et les autorités de poursuite pénale de la Confédération, des cantons et des communes s’accordent mutuellement l’entraide judiciaire et l’assistance administrative. Elles coordonnent leurs enquêtes dans la mesure où cela est nécessaire et possible.
 
-<sup>3</sup> Lorsque la CFMJ a connaissance de crimes ou de délits réprimés par le code pénal (CP)[^13], elle en informe les autorités de poursuite pénale compétentes.
+<sup>3</sup> Lorsque la CFMJ a connaissance de crimes ou de délits réprimés par le code pénal (CP)[^16], elle en informe les autorités de poursuite pénale compétentes.
 
 <sup>4</sup> Lorsqu’elle a connaissance d’infractions à la présente loi dont la poursuite ne relève pas de sa compétence, elle en informe les autorités de poursuite pénale compétentes ainsi que l’autorité intercantonale.
 
@@ -1103,9 +1110,9 @@ Pour accomplir ses tâches, l’autorité intercantonale peut notamment:
 
 <sup>4</sup> Si le concordat conclu entre les cantons ne règle pas la procédure, l’autorité intercantonale applique la procédure administrative du canton dans lequel l’infraction a été commise.
 
-###### Art. 110 Traitement des données
+###### Art. 110[^17] Traitement des données
 
-Pour l’accomplissement de ses tâches légales, l’autorité intercantonale peut traiter des données personnelles, y compris les données sensibles relatives à la santé, aux mesures d’aide sociale, aux poursuites ou sanctions pénales et administratives, ainsi que des profils de la personnalité.
+Pour l’accomplissement de ses tâches légales, l’autorité intercantonale peut traiter des données personnelles, y compris des données sensibles relatives à la santé, aux mesures d’aide sociale, aux poursuites ou sanctions pénales et administratives, ainsi que des données personnelles permettant d’évaluer l’activité d’exploitants de jeux illégaux.
 
 ###### Art. 111 Assistance administrative en Suisse
 
@@ -1113,7 +1120,7 @@ Pour l’accomplissement de ses tâches légales, l’autorité intercantonale p
 
 <sup>2</sup> L’autorité intercantonale et les autorités de poursuite pénale de la Confédération, des cantons et des communes s’accordent mutuellement l’assistance administrative.
 
-<sup>3</sup> Lorsque l’autorité intercantonale a connaissance de crimes ou de délits réprimés par le CP[^14], ou d’infractions à la présente loi, elle en informe les autorités de poursuite pénale compétentes.
+<sup>3</sup> Lorsque l’autorité intercantonale a connaissance de crimes ou de délits réprimés par le CP[^18], ou d’infractions à la présente loi, elle en informe les autorités de poursuite pénale compétentes.
 
 ###### Art. 112 Assistance administrative à l’étranger
 
@@ -1168,7 +1175,7 @@ Pour l’accomplissement de ses tâches, l’organe de coordination peut:
 - a. émettre des recommandations à l’intention des autorités chargées de l’exécution de la présente loi;
 - b. mandater des experts.
 
-<sup>2</sup> Il ne peut pas prononcer de décisions sujettes à recours au sens des art. 5 et 44 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^15].
+<sup>2</sup> Il ne peut pas prononcer de décisions sujettes à recours au sens des art. 5 et 44 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^19].
 
 ###### Art. 116 Fonctionnement et décisions
 
@@ -1322,7 +1329,7 @@ Est puni d’une amende de 500 000 francs au plus quiconque, intentionnellement:
 - c. fait de la publicité pour des jeux d’argent autorisés à destination des mineurs ou des personnes frappées d’une exclusion;
 - d. autorise à jouer une personne qui n’a pas atteint l’âge légal prévu à l’art. 72, al. 1 et 2, ou qui est frappée d’une exclusion en vertu de l’art. 80, ou lui verse des gains excédant la valeur seuil prévue à l’art. 80, al. 3;
 - e. fait en sorte que les bénéfices nets qui doivent être affectés à des buts d’utilité publique ne soient pas intégralement déclarés;
-- f. manque aux obligations de diligence en matière de lutte contre le blanchiment d’argent prévues par le chapitre 5, section 4, de la présente loi, par le chapitre 2 LBA[^16] et par ses dispositions d’exécution;
+- f. manque aux obligations de diligence en matière de lutte contre le blanchiment d’argent prévues par le chapitre 5, section 4, de la présente loi, par le chapitre 2 LBA[^20] et par ses dispositions d’exécution;
 - g. n’obtempère pas à une injonction de l’autorité compétente le sommant de rétablir l’ordre légal ou de supprimer des irrégularités;
 - h. revend des participations à des loteries ou à des paris sportifs à des fins commerciales sans le consentement de l’exploitant.
 
@@ -1334,7 +1341,7 @@ Quiconque, intentionnellement, fait en sorte qu’une taxation ne soit pas effec
 
 ###### Art. 133 Infractions commises dans une entreprise
 
-<sup>1</sup> Si l’amende prévisible ne dépasse pas 100 000 francs et s’il apparaît que l’enquête portant sur des personnes punissables en vertu de l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^17] implique des mesures d’instruction hors de proportion avec la peine encourue, l’autorité peut renoncer à poursuivre ces personnes et condamner l’entreprise au paiement de l’amende.
+<sup>1</sup> Si l’amende prévisible ne dépasse pas 100 000 francs et s’il apparaît que l’enquête portant sur des personnes punissables en vertu de l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^21] implique des mesures d’instruction hors de proportion avec la peine encourue, l’autorité peut renoncer à poursuivre ces personnes et condamner l’entreprise au paiement de l’amende.
 
 <sup>2</sup> Les art. 6 et 7 DPA sont applicables également en cas de poursuite pénale par les autorités cantonales.
 
@@ -1342,7 +1349,7 @@ Quiconque, intentionnellement, fait en sorte qu’une taxation ne soit pas effec
 
 ###### Art. 134 Infraction en rapport avec des jeux de casino et soustraction de l’impôt
 
-<sup>1</sup> La DPA[^18] est applicable en cas d’infraction commise en rapport avec des jeux de casino et de soustraction de l’impôt.
+<sup>1</sup> La DPA[^22] est applicable en cas d’infraction commise en rapport avec des jeux de casino et de soustraction de l’impôt.
 
 <sup>2</sup> L’autorité de poursuite est le secrétariat de la CFMJ, l’autorité de jugement est la CFMJ.
 
@@ -1386,7 +1393,7 @@ L’abrogation et la modification d’autres actes sont réglées en annexe.
 
 ###### Art. 140 Maisons de jeu
 
-<sup>1</sup> Les concessions attribuées sur la base de la loi du 18 décembre 1998 sur les maisons de jeu[^19] expirent six années civiles après l’entrée en vigueur de la présente loi.
+<sup>1</sup> Les concessions attribuées sur la base de la loi du 18 décembre 1998 sur les maisons de jeu[^23] expirent six années civiles après l’entrée en vigueur de la présente loi.
 
 <sup>2</sup> L’exercice des droits et des devoirs attachés à la concession est régi par la présente loi.
 
@@ -1441,7 +1448,7 @@ Les cantons adaptent leur législation de manière à ce qu’elle réponde aux 
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:[^20]
+Date de l’entrée en vigueur:[^24]
 
 Art. 1 à 85, 94 à 146: 1<sup>er</sup> janvier 2019
 
@@ -1457,14 +1464,14 @@ I
 
 Sont abrogées:
 
-- 1. la loi fédérale du 8 juin 1923 sur les loteries et paris professionnels[^21];
-- 2. la loi du 18 décembre 1998 sur les maisons de jeu[^22].
+- 1. la loi fédérale du 8 juin 1923 sur les loteries et paris professionnels[^25];
+- 2. la loi du 18 décembre 1998 sur les maisons de jeu[^26].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^23]
+…[^27]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -1474,18 +1481,22 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^6]: RS 241
 [^7]: RS 220
 [^8]: RS 220
-[^9]: RS 955.0
-[^10]: RS 955.0
-[^11]: RS 784.10
-[^12]: Nouvelle teneur selon l’annexe ch. 7 de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
-[^13]: RS 311.0
-[^14]: RS 311.0
-[^15]: RS 172.021
-[^16]: RS 955.0
-[^17]: RS 313.0
-[^18]: RS 313.0
-[^19]: RO 2000 677, 2006 2197 5599
-[^20]: ACF du 7 nov. 2018
-[^21]: [RS 10 247; RO 2006 2197 annexe ch. 132, 2008 3437 ch. II 54, 2010 1881 annexe 1 ch. II 31]
-[^22]: [RO 2000 677, 2006 2197 annexe ch. 133 5599 ch. I 15]
-[^23]: Les mod. peuvent être consultées au RO 2018 5103.
+[^9]: Nouvelle teneur selon l’annexe 1 ch. II 90 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^10]: Introduit par l’annexe 1 ch. II 90 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^11]: RS 955.0
+[^12]: RS 955.0
+[^13]: RS 784.10
+[^14]: Nouvelle teneur selon l’annexe ch. 7 de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^15]: Nouvelle teneur selon l’annexe 1 ch. II 90 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^16]: RS 311.0
+[^17]: Nouvelle teneur selon l’annexe 1 ch. II 13 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^18]: RS 311.0
+[^19]: RS 172.021
+[^20]: RS 955.0
+[^21]: RS 313.0
+[^22]: RS 313.0
+[^23]: RO 2000 677, 2006 2197 5599
+[^24]: ACF du 7 nov. 2018
+[^25]: [RS 10 247; RO 2006 2197 annexe ch. 132, 2008 3437 ch. II 54, 2010 1881 annexe 1 ch. II 31]
+[^26]: [RO 2000 677, 2006 2197 annexe ch. 133 5599 ch. I 15]
+[^27]: Les mod. peuvent être consultées au RO 2018 5103.
