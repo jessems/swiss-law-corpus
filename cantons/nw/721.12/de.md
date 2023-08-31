@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "721.12"
 title: "Einführungsverordnung zur Bundesgesetzgebung über den Schutz vor gefährlichen Stoffen und Zubereitungen"
 lang: "de"
-version: "2020-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/721.12/versions/746/show_as_json"
+version: "2023-09-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/721.12/versions/1148/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32144"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsverordnung<br>zur Bundesgesetzgebung über den Schutz vor gefährlic
 
 (Kantonale Chemikalienverordnung, kChemV)
 
-vom 16.12.2008 (Stand 01.01.2020)
+vom 16.12.2008 (Stand 01.09.2023)
 
 Der Regierungsrat von Nidwalden,
 
@@ -42,9 +42,9 @@ beschliesst:
 - 7. die Kontrolle der in Verkehr gebrachten Dünger und die Einhaltung der Verwendungsverbote (Art. 29 der Verordnung über das Inverkehrbringen von Düngern, Dünger-Verordnung; DüV)[^11];
 - 8. die Organisation der Entsorgung von Chemikalien ab den Sammelstellen.
 
-###### § 3 Amt für Umwelt
+###### § 3 Amt für Umwelt und Energie \*
 
-<sup>1</sup> Das Amt für Umwelt ist zuständig für:
+<sup>1</sup> Das Amt für Umwelt und Energie ist zuständig für: \*
 
 - 1. die Kontrolle der Rücknahme- und Rückgabeverpflichtungen, mit Ausnahme der Marktüberwachung (Art. 22 ChemG[^12], Art. 44 VBP[^13], Art. 51 PSMV[^14] und Anhang 2.4 Ziff. 5, Anhang 2.5 Ziff. 2 sowie Anhang 2.15 Ziff. 5 ChemRRV[^15]);
 - 2. die subsidiäre Förderung umweltgerechten Verhaltens (Art. 103 Abs. 2 ChemV)[^16];
@@ -68,9 +68,9 @@ beschliesst:
 - 4. die Kontrolle der Sorgfaltspflicht (Art. 45 PSMV)[^29];
 - 5. die subsidiäre Marktüberwachung von Pflanzenschutzmitteln und die Kontrolle der vorschriftsgemässen Anwendung von Pflanzenschutzmitteln (Art. 64 PSMV)[^30].
 
-###### § 5 Amt für Wald und Energie
+###### § 5 Amt für Wald und Naturgefahren \*
 
-<sup>1</sup> Das Amt für Wald und Energie ist zuständig für:
+<sup>1</sup> Das Amt für Wald und Naturgefahren ist zuständig für: \*
 
 - 1. die subsidiäre Kontrolle der Sorgfaltspflicht in der Waldwirtschaft (Art. 41 VBP)[^31];
 - 2. die Verwendung von Pflanzenschutzmitteln und Düngern in der Waldwirtschaft (Art. 4 lit. c und Anhänge 2.5 und 2.6 ChemRRV)[^32], dies unter Vorbehalt von § 3 Ziff. 5–10.
@@ -101,6 +101,10 @@ A 2008, 2643
 | 03.11.2015 | 01.01.2016 | Erlasstitel | geändert | A 2015, 1771 |
 | 03.11.2015 | 01.01.2016 | § 8 | aufgehoben | A 2015, 1771 |
 | 10.12.2019 | 01.01.2020 | § 6 | totalrevidiert | A 2019, 2233 |
+| 16.05.2023 | 01.09.2023 | § 3 | Titel geändert | 2023-018 |
+| 16.05.2023 | 01.09.2023 | § 3 Abs. 1 | geändert | 2023-018 |
+| 16.05.2023 | 01.09.2023 | § 5 | Titel geändert | 2023-018 |
+| 16.05.2023 | 01.09.2023 | § 5 Abs. 1 | geändert | 2023-018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -108,6 +112,10 @@ A 2008, 2643
 |---|---|---|---|---|
 | Erlass | 16.12.2008 | 01.01.2009 | Erstfassung | A 2008, 2643 |
 | Erlasstitel | 03.11.2015 | 01.01.2016 | geändert | A 2015, 1771 |
+| § 3 | 16.05.2023 | 01.09.2023 | Titel geändert | 2023-018 |
+| § 3 Abs. 1 | 16.05.2023 | 01.09.2023 | geändert | 2023-018 |
+| § 5 | 16.05.2023 | 01.09.2023 | Titel geändert | 2023-018 |
+| § 5 Abs. 1 | 16.05.2023 | 01.09.2023 | geändert | 2023-018 |
 | § 6 | 10.12.2019 | 01.01.2020 | totalrevidiert | A 2019, 2233 |
 | § 8 | 03.11.2015 | 01.01.2016 | aufgehoben | A 2015, 1771 |
 
