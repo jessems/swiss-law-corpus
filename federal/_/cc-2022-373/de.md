@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/373"
 title: "Bundesgesetz vom 17. Dezember 2021 über den unterirdischen Gütertransport (UGüTG)"
 short: "UGüTG"
 lang: "de"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/373/20220801/de/xml/fedlex-data-admin-ch-eli-cc-2022-373-20220801-de-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/373/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2022-373-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz <br>über den unterirdischen Gütertransport
 
 (UGüTG)
 
-vom 17. Dezember 2021 (Stand am 1. August 2022)
+vom 17. Dezember 2021 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -331,11 +331,11 @@ Es kann nach einer Verhältnismässigkeitsprüfung der Öffentlichkeit besonders
 
 <sup>4</sup> Der Bundesrat regelt die Einzelheiten, insbesondere die Form der Bekanntgabe.
 
-###### Art. 36 Datenbearbeitung durch die Unternehmen
+###### Art. 36[^19] Datenbearbeitung durch die Unternehmen
 
-<sup>1</sup> Die Unternehmen unterstehen für ihre Tätigkeiten den Artikeln 12–15 des Bundesgesetzes vom 19. Juni 1992<sup>[^19]</sup> über den Datenschutz (DSG).
+<sup>1</sup> Die Unternehmen unterstehen für ihre Tätigkeiten den Artikeln 30–32 des Datenschutzgesetzes vom 25. September 2020<sup>[^20]</sup> (DSG).
 
-<sup>2</sup> Die Aufsicht richtet sich nach Artikel 29 DSG.
+<sup>2</sup> Die Aufsicht richtet sich nach den Artikeln 49–53 DSG.
 
 # 6. Abschnitt: Vorhaltekosten der Wehrdienste
 
@@ -379,13 +379,7 @@ Widerhandlungen gegen dieses Gesetz werden von den Kantonen verfolgt und beurtei
 
 ###### Art. 42 Koordination
 
-Mit Inkrafttreten des Datenschutzgesetzes vom 25. September 2020[^20] lautet Artikel 36 wie folgt:
-
-###### Art. 36 Datenbearbeitung durch die Unternehmen
-
-<sup>1</sup> Die Unternehmen unterstehen für ihre Tätigkeiten den Artikeln 30–32 des Datenschutzgesetzes vom 25. September 2020<sup>[^21]</sup> (DSG).
-
-<sup>2</sup> Die Aufsicht richtet sich nach den Artikeln 49–53 DSG.
+...[^21]
 
 ###### Art. 43 Referendum und Inkrafttreten
 
@@ -413,7 +407,7 @@ Datum des Inkrafttretens: 1. August 2022[^22]
 [^16]: SR 814.01
 [^17]: SR 711
 [^18]: SR 742.101
-[^19]: SR 235.1
-[^20]: SR 235.1; BBl 2020 7639
-[^21]: SR 235.1; BBl 2020 7639
+[^19]: Fassung gemäss Art. 42 hiernach, in Kraft seit 1. Sept. 2023 (AS 2022 491).
+[^20]: SR 235.1
+[^21]: Die Koordinationsbestimmung kann unter AS 2022 373 eingesehen werden.
 [^22]: BRB vom 22. Juni 2022
