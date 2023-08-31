@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/408_408_408"
 title: "Ordinanza del 16 gennaio 1991 sul collocamento e il personale a prestito (Ordinanza sul collocamento, OC)"
 short: "OC"
 lang: "it"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20211001/it/xml/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20211001-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul collocamento e il personale a prestito
 
 (Ordinanza sul collocamento; OC)
 
-del 16 gennaio 1991 (Stato 1° ottobre 2021)
+del 16 gennaio 1991 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -546,6 +546,7 @@ Le disposizioni concernenti la durata del lavoro disciplinano:
 - c. le ore straordinarie, il lavoro a turni, il lavoro notturno e domenicale;
 - d. le vacanze, i giorni di congedo e festivi;
 - e. le assenze;
+
 - f. i periodi di riposo e le pause;
 - g. i tempi di spostamento e di attesa.
 
@@ -748,15 +749,17 @@ Le autorità preposte al mercato del lavoro possono comunicare alle persone in c
 
 <sup>3</sup> L’emolumento può essere ridotto o condonato in caso di indigenza dell’assoggettato o per altri gravi motivi.
 
-###### Art. 58[^71] Diritto della persona interessata a essere informata (art. 34a, 34b e 35 LC)
+###### Art. 58[^71] Diritti delle persone interessate (art. 34a, 34b e 35 LC)[^72]
 
 <sup>1</sup>
 
 Le persone in cerca di lavoro e i datori di lavoro che si annunciano alle autorità preposte al mercato del lavoro sono informati su:
 
-- a. lo scopo dei sistemi d’informazione,
-- b. i dati trattati e i loro destinatari regolari,
-- c. i loro diritti.
+- a. l’identità e i dati di contatto del titolare;
+- b. lo scopo del sistema d’informazione;
+- c. i dati trattati;
+- d. se del caso, i destinatari o le categorie di destinatari i cui dati personali sono comunicati;
+- e. i loro diritti.[^73]
 
 <sup>2</sup>
 
@@ -770,7 +773,7 @@ La persona interessata può esigere dai servizi che trattano i dati che:
 
 <sup>4</sup> Qualsiasi correzione, aggiunta o distruzione di dati deve essere annunciata ai servizi ai quali questi dati sono stati comunicati, nonché ad altri servizi se la persona interessata lo desidera.
 
-###### Art. 58a[^72] Comunicazione dei dati a collocatori privati (art. 35a cpv. 2 LC)
+###### Art. 58a[^74] Comunicazione dei dati a collocatori privati (art. 35a cpv. 2 LC)
 
 I dati del sistema d'informazione di cui all'articolo 33*a* capoverso 2 LC non possono essere comunicati ai collocatori privati.
 
@@ -780,7 +783,7 @@ I dati del sistema d'informazione di cui all'articolo 33*a* capoverso 2 LC non p
 
 <sup>2</sup> Gli uffici del lavoro trasmettono i risultati delle loro rilevazioni alla SECO, il quale si assicura che tale operazione avvenga in modo uniforme e pubblica i risultati.
 
-###### Art. 59a[^73] Elenco delle imprese private di collocamento e di fornitura di personale a prestito autorizzate (art. 35b LC)
+###### Art. 59a[^75] Elenco delle imprese private di collocamento e di fornitura di personale a prestito autorizzate (art. 35b LC)
 
 Ad eccezione dei dati di cui all’articolo 35*b* capoverso 2 LC, l’elenco può essere reso accessibile al pubblico su Internet o in forma stampata.
 
@@ -795,7 +798,7 @@ Gli uffici cantonali del lavoro fanno rapporto alla SECO:
 
 <sup>2</sup> La SECO pubblica direttive riguardanti la presentazione di questi rapporti.
 
-###### Art. 61[^74]
+###### Art. 61[^76]
 
 # Capitolo 4: Disposizioni finali
 
@@ -803,11 +806,11 @@ Gli uffici cantonali del lavoro fanno rapporto alla SECO:
 
 La SECO vigila sull’esecuzione della presente ordinanza.
 
-###### Art. 63[^75] Disposizione transitoria della modifica dell’8 dicembre 2017
+###### Art. 63[^77] Disposizione transitoria della modifica dell’8 dicembre 2017
 
 In deroga all’articolo 53*a* capoverso 1, dal 1° luglio 2018 al 31 dicembre 2019 l’obbligo di annunciare i posti vacanti di cui all’articolo 21*a* capoverso 3 LStrI si applica ai generi di professioni nei quali il tasso di disoccupazione nazionale raggiunge o supera il valore soglia dell’8 per cento.
 
-###### Art. 63a[^76] Disposizione transitoria della modifica del 23 maggio 2018
+###### Art. 63a[^78] Disposizione transitoria della modifica del 23 maggio 2018
 
 In deroga all’articolo 53*a* capoverso 3, i generi di professioni nei quali il tasso di disoccupazione nazionale raggiunge o supera il valore soglia di cui all’articolo 53*a* capoverso 1 sono fissati, per il periodo dal 1° luglio 2018 al 31 dicembre 2019, nel secondo trimestre 2018.
 
@@ -886,8 +889,10 @@ La presente ordinanza entra in vigore il 1° luglio 1991.
 [^69]: RS 172.041.1
 [^70]: Nuovo testo giusta l’all. dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
 [^71]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2903).
-[^72]: Introdotto dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 841).
-[^73]: Introdotto dal n. I dell’O del 20 ott. 1999 (RU 1999 2711). Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2903).
-[^74]: Abrogato dal n. I dell’O del 9 dic. 2005, con effetto dal 15 gen. 2006 (RU 2006 5).
-[^75]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 841).
-[^76]: Introdotto dal n. I dell’O del 23 mag. 2018, in vigore dal 1° lug. 2018 (RU 2018 2285).
+[^72]: Nuovo testo giusta l’all. 2 n. II 113 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^73]: Nuovo testo giusta l’all. 2 n. II 113 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^74]: Introdotto dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 841).
+[^75]: Introdotto dal n. I dell’O del 20 ott. 1999 (RU 1999 2711). Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2903).
+[^76]: Abrogato dal n. I dell’O del 9 dic. 2005, con effetto dal 15 gen. 2006 (RU 2006 5).
+[^77]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 841).
+[^78]: Introdotto dal n. I dell’O del 23 mag. 2018, in vigore dal 1° lug. 2018 (RU 2018 2285).
