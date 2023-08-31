@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/762"
 title: "Legge federale sull'energia del 30 settembre 2016 (LEne)"
 short: "LEne"
 lang: "it"
-version: "2023-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20230315/it/xml/fedlex-data-admin-ch-eli-cc-2017-762-20230315-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2017-762-20230901-it-xml-11.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’energia
 
 (LEne)
 
-del 30 settembre 2016 (Stato 15 marzo 2023)
+del 30 settembre 2016 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -812,7 +812,7 @@ Sono considerati costi computabili:
 
 <sup>1</sup>
 
-Le informazioni e i dati personali necessari per la verifica e il monitoraggio di cui all’articolo 55 nonché per valutazioni statistiche sono forniti all’UFE, su richiesta, da:
+Le informazioni, i dati personali e i dati concernenti persone giuridiche necessari per la verifica e il monitoraggio di cui all’articolo 55 nonché per valutazioni statistiche sono forniti all’UFE, su richiesta, da:[^55]
 
 - a. l’Ufficio federale dell’ambiente (UFAM);
 - b. l’Ufficio federale dei trasporti;
@@ -820,7 +820,7 @@ Le informazioni e i dati personali necessari per la verifica e il monitoraggio d
 - d. l’Ufficio federale dello sviluppo territoriale;
 - e. l’Ufficio federale dell’aviazione civile;
 - f. la ElCom;
-- g. la società nazionale di rete (art. 18 LAEl[^55]);
+- g. la società nazionale di rete (art. 18 LAEl[^56]);
 - h. l’organo d’esecuzione;
 - i. le imprese di approvvigionamento energetico;
 - j. i Cantoni e i Comuni.
@@ -833,19 +833,19 @@ Le informazioni e i dati personali necessari per la verifica e il monitoraggio d
 
 <sup>2</sup> Gli interessati forniscono i documenti necessari alle autorità e garantiscono loro l’accesso alle installazioni durante il normale orario di lavoro.
 
-###### Art. 58 Trattamento di dati personali
+###### Art. 58 Trattamento di dati personali e di dati concernenti persone giuridiche[^57]
 
-<sup>1</sup> Le autorità federali competenti e l’organo d’esecuzione di cui all’articolo 64 possono, nell’ambito degli scopi della presente legge, trattare dati personali, compresi dati personali degni di particolare protezione concernenti sanzioni e le corrispondenti procedure.
+<sup>1</sup> Le autorità federali competenti e l’organo d’esecuzione di cui all’articolo 64 possono, nell’ambito degli scopi della presente legge, trattare dati personali e dati concernenti persone giuridiche, compresi dati personali degni di particolare protezione concernenti sanzioni e le corrispondenti procedure.[^58]
 
 <sup>2</sup> Possono conservare questi dati in forma elettronica.
 
-<sup>3</sup> Il Consiglio federale stabilisce i dati personali che possono essere trattati e per quanto tempo devono essere conservati.
+<sup>3</sup> Il Consiglio federale stabilisce i dati personali e i dati concernenti persone giuridiche che possono essere trattati e per quanto tempo devono essere conservati.[^59]
 
-###### Art. 59 Divulgazione di dati personali
+###### Art. 59 Divulgazione di dati personali e di dati concernenti persone giuridiche[^60]
 
 <sup>1</sup>
 
-Ai fini della trasparenza e dell’informazione dei consumatori finali, il Consiglio federale può obbligare le imprese del settore energetico a pubblicare dati personali anonimizzati o a trasmetterli alle autorità federali competenti. L’obbligo di pubblicazione e trasmissione può riguardare in particolare le seguenti informazioni:
+Ai fini della trasparenza e dell’informazione dei consumatori finali, il Consiglio federale può obbligare le imprese del settore energetico a pubblicare in forma anonimizzata dati personali e dati concernenti persone giuridiche o a trasmetterli alle autorità federali competenti. L’obbligo di pubblicazione e trasmissione può riguardare in particolare le seguenti informazioni:[^61]
 
 - a. consumo di energia elettrica e consumo di calore di tutti i clienti o di singoli gruppi di clienti;
 - b. offerte in materia di energie rinnovabili e dell’impiego parsimonioso ed efficiente dell’energia;
@@ -853,7 +853,7 @@ Ai fini della trasparenza e dell’informazione dei consumatori finali, il Consi
 
 <sup>2</sup>
 
-Le autorità federali competenti possono pubblicare in forma adeguata tali dati personali anonimizzati se:
+Le autorità federali competenti possono pubblicare in forma adeguata i dati anonimizzati di cui al capoverso 1 se:[^62]
 
 - a. questo corrisponde a un interesse pubblico; e
 - b. i dati non contengono segreti d’affari né di fabbricazione.
@@ -872,7 +872,7 @@ Le autorità federali competenti possono pubblicare in forma adeguata tali dati 
 
 ###### Art. 61 Emolumenti
 
-<sup>1</sup> La riscossione di emolumenti è retta dall’articolo 46*a* della legge del 21 marzo 1997[^56] sull’organizzazione del Governo e dell’Amministrazione. Il Consiglio federale prevede emolumenti segnatamente per prestazioni in rapporto con il rimborso del supplemento rete di cui agli articoli 39–43 della presente legge.
+<sup>1</sup> La riscossione di emolumenti è retta dall’articolo 46*a* della legge del 21 marzo 1997[^63] sull’organizzazione del Governo e dell’Amministrazione. Il Consiglio federale prevede emolumenti segnatamente per prestazioni in rapporto con il rimborso del supplemento rete di cui agli articoli 39–43 della presente legge.
 
 <sup>2</sup> Il Consiglio federale può inoltre prevedere emolumenti per verifiche e controlli.
 
@@ -882,7 +882,7 @@ Le autorità federali competenti possono pubblicare in forma adeguata tali dati 
 
 <sup>1</sup> L’UFE prende le misure e le decisioni previste dalla presente legge, sempre che la competenza spetti alla Confederazione e la presente legge non attribuisca la competenza a un’altra autorità.
 
-<sup>2</sup> D’intesa con il Cantone interessato, l’UFAM decide in merito all’indennizzo di cui all’articolo 34 di regola entro sei mesi dalla presentazione della domanda.[^57]
+<sup>2</sup> D’intesa con il Cantone interessato, l’UFAM decide in merito all’indennizzo di cui all’articolo 34 di regola entro sei mesi dalla presentazione della domanda.[^64]
 
 <sup>3</sup> Fatto salvo il capoverso 4, la ElCom decide in merito alle controversie derivanti dagli articoli 15, 16–18 e 73 capoversi 4 e 5.
 
@@ -903,7 +903,7 @@ L’organo d’esecuzione di cui all’articolo 64 è competente per l’esecuzi
 - b. il sistema di rimunerazione per l’immissione di elettricità (art. 19);
 - c. la rimunerazione per l’immissione di elettricità conformemente al diritto anteriore;
 - d. la rimunerazione unica per impianti fotovoltaici (art. 25);
-- e. il rimborso delle spese[^58] supplementari derivanti da contratti di cui all’articolo 73 capoverso 4;
+- e. il rimborso delle spese[^65] supplementari derivanti da contratti di cui all’articolo 73 capoverso 4;
 - f. altri compiti a esso delegati dal Consiglio federale concernenti l’impiego delle risorse derivanti dal supplemento rete o connessi alle garanzie di origine.
 
 <sup>2</sup> L’organo d’esecuzione prende le misure e le decisioni necessarie.
@@ -974,7 +974,7 @@ Tutte le persone incaricate dell’esecuzione della presente legge sottostanno a
 
 <sup>1</sup> In vista della realizzazione di impianti di interesse pubblico destinati all’impiego della geotermia e degli idrocarburi, allo stoccaggio dell’energia o al recupero e alla distribuzione del calore residuo, i Cantoni possono procedere a espropriazioni o trasferire questo diritto a terzi.
 
-<sup>2</sup> Nelle loro disposizioni, i Cantoni possono dichiarare applicabile la legge federale del 20 giugno 1930[^59] sulla espropriazione. ...[^60]
+<sup>2</sup> Nelle loro disposizioni, i Cantoni possono dichiarare applicabile la legge federale del 20 giugno 1930[^66] sulla espropriazione. ...[^67]
 
 <sup>3</sup> Per gli impianti conformemente al capoverso 1 che si estendono sul territorio di più Cantoni può essere esercitato il diritto d’espropriazione previsto dalla la legge federale del 20 giugno 1930 sulla espropriazione.
 
@@ -987,7 +987,7 @@ Tutte le persone incaricate dell’esecuzione della presente legge sottostanno a
 È punito con la multa fino a 100 000 franchi chiunque, intenzionalmente:
 
 - a. viola le prescrizioni concernenti la garanzia di origine, la contabilità dell’elettricità e l’etichettatura dell’elettricità (art. 9);
-- b.[^61] fornisce indicazioni inesatte o incomplete nell’ambito del sistema di rimunerazione per l’immissione di elettricità (art. 19) o dei contributi d’investimento (art. 25–27*b*);
+- b.[^68] fornisce indicazioni inesatte o incomplete nell’ambito del sistema di rimunerazione per l’immissione di elettricità (art. 19) o dei contributi d’investimento (art. 25–27*b*);
 - c. fornisce indicazioni inesatte o incomplete in relazione con il premio di mercato per l’elettricità proveniente da grandi impianti idroelettrici secondo gli articoli 30 e 31;
 - d. fornisce indicazioni inesatte o incomplete nell’ambito della riscossione del supplemento rete (art. 35), del rimborso del supplemento rete (art. 39–43) o in relazione con la convenzione sugli obiettivi conclusa per il rimborso del supplemento rete (art. 40 lett. a e 41);
 - e. viola le prescrizioni su impianti, veicoli e apparecchi prodotti in serie (art. 44);
@@ -998,27 +998,27 @@ Tutte le persone incaricate dell’esecuzione della presente legge sottostanno a
 
 ###### Art. 71 Perseguimento e giudizio
 
-<sup>1</sup> Le infrazioni contro la presente legge sono perseguite e giudicate conformemente alla legge federale del 22 marzo 1974[^62] sul diritto penale amministrativo (DPA). L’autorità competente è l’UFE.
+<sup>1</sup> Le infrazioni contro la presente legge sono perseguite e giudicate conformemente alla legge federale del 22 marzo 1974[^69] sul diritto penale amministrativo (DPA). L’autorità competente è l’UFE.
 
 <sup>2</sup> Se la multa applicabile non supera i 20 000 franchi e se la determinazione delle persone punibili secondo l’articolo 6 DPA esige provvedimenti d’inchiesta sproporzionati rispetto all’entità della pena, l’autorità può prescindere da un procedimento contro dette persone e, in loro vece, condannare al pagamento della multa l’azienda (art. 7 DPA).
 
 # Capitolo 14: Disposizioni finali
 
-###### Art. 71a[^63] Disposizione transitoria della modifica del 30 settembre 2022 (produzione di elettricità supplementare mediante grandi impianti fotovoltaici)
+###### Art. 71a[^70] Disposizione transitoria della modifica del 30 settembre 2022 (produzione di elettricità supplementare mediante grandi impianti fotovoltaici)
 
 <sup>1</sup>
 
-Ai grandi impianti fotovoltaici che soddisfano i requisiti di cui al capoverso 2, nonché alle relative linee di allacciamento, si applicano, fino a quando in Svizzera non sono realizzati impianti che producono complessivamente 2 TWh di energia all’anno, le condizioni seguenti:[^64]
+Ai grandi impianti fotovoltaici che soddisfano i requisiti di cui al capoverso 2, nonché alle relative linee di allacciamento, si applicano, fino a quando in Svizzera non sono realizzati impianti che producono complessivamente 2 TWh di energia all’anno, le condizioni seguenti:[^71]
 
 - a. la loro necessità è comprovata;
-- b. sono di interesse nazionale e a ubicazione vincolata; per gli impianti situati in oggetti di cui all’articolo 5 LPN[^65] l’obbligo di salvaguardare detti oggetti per quanto possibile, per mezzo di provvedimenti di ripristino o di sostituzione, rimane applicabile anche in caso di deroga al principio di conservarli intatti;
+- b. sono di interesse nazionale e a ubicazione vincolata; per gli impianti situati in oggetti di cui all’articolo 5 LPN[^72] l’obbligo di salvaguardare detti oggetti per quanto possibile, per mezzo di provvedimenti di ripristino o di sostituzione, rimane applicabile anche in caso di deroga al principio di conservarli intatti;
 - c. non sottostanno all’obbligo di pianificazione;
 - d. l’interesse alla loro realizzazione prevale in linea di principio su altri interessi nazionali, regionali e locali;
 - e.
   la loro realizzazione è esclusa:
   - 1. nelle paludi e nei paesaggi palustri di cui all’articolo 78 capoverso 5 della Costituzione federale,
   - 2. nei biotopi d’importanza nazionale di cui all’articolo 18*a* LPN, e
-  - 3. nelle riserve per uccelli acquatici e di passo di cui all’articolo 11 della legge del 20 giugno 1986[^66] sulla caccia.
+  - 3. nelle riserve per uccelli acquatici e di passo di cui all’articolo 11 della legge del 20 giugno 1986[^73] sulla caccia.
 
 <sup>2</sup>
 
@@ -1035,7 +1035,7 @@ I grandi impianti fotovoltaici devono soddisfare i requisiti seguenti:
 
 <sup>6</sup> Il presente articolo rimane applicabile alle domande depositate pubblicamente entro il 31 dicembre 2025 nonché alle eventuali procedure di ricorso.
 
-###### Art. 71b[^67] Disposizione transitoria della modifica del 30 settembre 2022 (produzione di elettricità supplementare mediante impianti idroelettrici ad accumulazione)
+###### Art. 71b[^74] Disposizione transitoria della modifica del 30 settembre 2022 (produzione di elettricità supplementare mediante impianti idroelettrici ad accumulazione)
 
 <sup>1</sup>
 
@@ -1051,7 +1051,7 @@ All’ampliamento della centrale idroelettrica ad accumulazione di cui al capove
 
 ###### Art. 72 Disposizioni transitorie relative al sistema di rimunerazione per l’immissione di elettricità e al supplemento rete
 
-<sup>1</sup> I gestori di impianti che all’entrata in vigore della presente legge ricevono già una rimunerazione conformemente al diritto anteriore (art. 7*a* della legge del 26 giugno 1998[^68] sull’energia) continuano ad avervi diritto. Per l’esercizio corrente si applica il nuovo diritto; il Consiglio federale può disporre altrimenti se interessi degni di protezione dei gestori lo richiedono.
+<sup>1</sup> I gestori di impianti che all’entrata in vigore della presente legge ricevono già una rimunerazione conformemente al diritto anteriore (art. 7*a* della legge del 26 giugno 1998[^75] sull’energia) continuano ad avervi diritto. Per l’esercizio corrente si applica il nuovo diritto; il Consiglio federale può disporre altrimenti se interessi degni di protezione dei gestori lo richiedono.
 
 <sup>2</sup>
 
@@ -1075,13 +1075,13 @@ Ai gestori ai quali la rimunerazione è stata garantita prima dell’entrata in 
 
 ###### Art. 73 Disposizioni transitorie relative ad altri impieghi del supplemento rete
 
-<sup>1</sup> e <sup>2</sup> ...[^69]
+<sup>1</sup> e <sup>2</sup> ...[^76]
 
 <sup>3</sup> Chi, tra il 1° agosto 2013 e l’entrata in vigore della presente legge, ha ricevuto una decisione di massima vincolante in merito alla concessione di una fideiussione a titolo di garanzia a copertura dei rischi per gli impianti geotermici pari al 50 per cento dei costi d’investimento, può chiedere all’UFE, entro 6 mesi dall’entrata in vigore della presente legge, che la decisione di massima sia riesaminata secondo il nuovo diritto. Non sussiste alcun diritto all’aumento della garanzia.
 
 <sup>4</sup>
 
-Per quanto concerne i contratti vigenti tra gestori di rete e produttori indipendenti per il ritiro di elettricità proveniente da impianti che sfruttano energie rinnovabili (finanziamento delle spese[^70] supplementari), le condizioni di raccordo di cui all’articolo 7 nel tenore del 26 giugno 1998[^71] si applicano:
+Per quanto concerne i contratti vigenti tra gestori di rete e produttori indipendenti per il ritiro di elettricità proveniente da impianti che sfruttano energie rinnovabili (finanziamento delle spese[^77] supplementari), le condizioni di raccordo di cui all’articolo 7 nel tenore del 26 giugno 1998[^78] si applicano:
 
 - a. agli impianti idroelettrici sino al 31 dicembre 2035;
 - b. a tutti gli altri impianti sino al 31 dicembre 2025.
@@ -1104,15 +1104,15 @@ Per quanto concerne i contratti vigenti tra gestori di rete e produttori indipen
 
 Per i consumatori finali che hanno concluso una convenzione sugli obiettivi secondo il diritto anteriore l’obbligo di impiegare almeno il 20 per cento dell’importo del rimborso per misure di efficienza energetica decade per i periodi di rimborso successivi all’entrata in vigore della presente legge.
 
-###### Art. 75a[^72] Disposizioni transitorie relative ai contributi d’investimento, ai contributi per l’esplorazione geotermica e alle garanzie per la geotermia
+###### Art. 75a[^79] Disposizioni transitorie relative ai contributi d’investimento, ai contributi per l’esplorazione geotermica e alle garanzie per la geotermia
 
-<sup>1</sup> Il gestore di un impianto che, prima dell’entrata in vigore della modifica del 1° ottobre 2021, ha ricevuto, con decisione di massima, la garanzia di una rimunerazione unica per un impianto fotovoltaico o di un contributo d’investimento per un impianto idroelettrico o a biomassa, continua ad avervi diritto. Si applicano le disposizioni del capitolo 5 del diritto anteriore nel tenore del 30 settembre 2016[^73].
+<sup>1</sup> Il gestore di un impianto che, prima dell’entrata in vigore della modifica del 1° ottobre 2021, ha ricevuto, con decisione di massima, la garanzia di una rimunerazione unica per un impianto fotovoltaico o di un contributo d’investimento per un impianto idroelettrico o a biomassa, continua ad avervi diritto. Si applicano le disposizioni del capitolo 5 del diritto anteriore nel tenore del 30 settembre 2016[^80].
 
 <sup>2</sup> Le domande complete per l’ottenimento di contributi d’investimento per impianti idroelettrici con una potenza superiore a 10 MW, presentate entro l’ultimo giorno di riferimento prima dell’entrata in vigore della modifica del 1° ottobre 2021, sono valutate secondo le disposizioni del capitolo 5 del diritto anteriore nel tenore del 30 settembre 2016.
 
 <sup>3</sup> Chi, prima dell’entrata in vigore della modifica del 1° ottobre 2021, ha presentato una domanda per l’ottenimento di un contributo per l’esplorazione geotermica o di una garanzia per la geotermia secondo l’articolo 33 del diritto anteriore nel tenore del 30 settembre 2016 o ha già concluso un contratto corrispondente, può richiedere all’UFE entro sei mesi dall’entrata in vigore della presente modifica un contributo d’investimento di cui all’articolo 27*b* capoverso 1 lettera b in luogo del contributo per l’esplorazione geotermica o della garanzia per la geotermia.
 
-###### Art. 75b[^74] Disposizione transitoria della modifica del 30 settembre 2022 (obbligo di sfruttamento dell’energia solare per gli edifici)
+###### Art. 75b[^81] Disposizione transitoria della modifica del 30 settembre 2022 (obbligo di sfruttamento dell’energia solare per gli edifici)
 
 I Cantoni emanano le disposizioni relative alle eccezioni di cui all’articolo 45*a* capoverso 2 entro il 1° gennaio 2023. Le domande presentate prima di tale data non sottostanno all’obbligo di cui all’articolo 45*a* capoverso 1.
 
@@ -1126,7 +1126,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:[^75] 1° gennaio 2018
+Data dell’entrata in vigore: 1° gennaio 2018[^82]
 
 Allegato
 
@@ -1136,13 +1136,13 @@ Allegato
 
 I
 
-La legge del 26 giugno 1998[^76] sull’energia è abrogata.
+La legge del 26 giugno 1998[^83] sull’energia è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^77]
+...[^84]
 
 [^1]: RS 101
 [^2]: FF 2013 6489
@@ -1198,26 +1198,33 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^52]: Introdotto dal n. I della LF del 30 set. 2022 (Misure urgenti volte a garantire a breve termine l’approvvigionamento elettrico durante l’inverno), in vigore dal 1° ott. 2022 dal 31 dic. 2025 (RU 2022 543; FF 2022 1536, 1540).
 [^53]: RS 641.71
 [^54]: RS 420.1
-[^55]: RS 734.7
-[^56]: RS 172.010
-[^57]: Nuovo testo giusta il n. I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 729; FF 2021 1314, 1316).
-[^58]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^59]: RS 711
-[^60]: Per. abrogato dall’all. n. 10 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^61]: Nuovo testo giusta il n. I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 729; FF 2021 1314, 1316).
-[^62]: RS 313.0
-[^63]: Introdotto dal n. I della LF del 30 set. 2022 (Misure urgenti volte a garantire a breve termine l’approvvigionamento elettrico durante l’inverno), in vigore dal 1° ott. 2022 dal 31 dic. 2025 (RU 2022 543; FF 2022 1536, 1540).
-[^64]: Correzione della CdR dell’AF del 14 mar. 2023, pubblicata il 15 mar. 2023 (RU 2023 129).
-[^65]: RS 451
-[^66]: RS 922.0
-[^67]: Introdotto dal n. I della LF del 30 set. 2022 (Misure urgenti volte a garantire a breve termine l’approvvigionamento elettrico durante l’inverno), in vigore dal 1° ott. 2022 dal 31 dic. 2025 (RU 2022 543; FF 2022 1536, 1540).
-[^68]: RU 2007 3425
-[^69]: Abrogati dal n. I della LF del 1° ott. 2021, con effetto dal 1° gen. 2023 (RU 2022 729; FF 2021 1314, 1316).
-[^70]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^71]: RU 1999 197
-[^72]: Introdotto dal n. I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 729; FF 2021 1314, 1316).
-[^73]: RU 2017 6839
-[^74]: Introdotto dal n. I della LF del 30 set. 2022 (Misure urgenti volte a garantire a breve termine l’approvvigionamento elettrico durante l’inverno), in vigore dal 1° ott. 2022 al 31 dic. 2025 (RU 2022 543, qui art. 75a; FF 2022 1536, 1540).
-[^75]: DCF del 1° nov. 2017.
-[^76]: [RU 1999 197; 2004 4719 all. n. II 6; 2006 2197 all. n. 69; 2007 3425 all. n. 2; 2010 4285 n. II 2, 5061 n. I 2, 5065; 2012 3231; 2013 4505; 2014 899 n. I;, 2016 689 all. n. 26]
-[^77]: Le mod. possono essere consultate alla RU 2017 6839.
+[^55]: Nuovo testo giusta l’all. 1 n. II 56 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^56]: RS 734.7
+[^57]: Nuovo testo giusta l’all. 1 n. II 56 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^58]: Nuovo testo giusta l’all. 1 n. II 56 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^59]: Nuovo testo giusta l’all. 1 n. II 56 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^60]: Nuovo testo giusta l’all. 1 n. II 56 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^61]: Nuovo testo giusta l’all. 1 n. II 56 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^62]: Nuovo testo giusta l’all. 1 n. II 56 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^63]: RS 172.010
+[^64]: Nuovo testo giusta il n. I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 729; FF 2021 1314, 1316).
+[^65]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^66]: RS 711
+[^67]: Per. abrogato dall’all. n. 10 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^68]: Nuovo testo giusta il n. I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 729; FF 2021 1314, 1316).
+[^69]: RS 313.0
+[^70]: Introdotto dal n. I della LF del 30 set. 2022 (Misure urgenti volte a garantire a breve termine l’approvvigionamento elettrico durante l’inverno), in vigore dal 1° ott. 2022 dal 31 dic. 2025 (RU 2022 543; FF 2022 1536, 1540).
+[^71]: Correzione della CdR dell’AF del 14 mar. 2023, pubblicata il 15 mar. 2023 (RU 2023 129).
+[^72]: RS 451
+[^73]: RS 922.0
+[^74]: Introdotto dal n. I della LF del 30 set. 2022 (Misure urgenti volte a garantire a breve termine l’approvvigionamento elettrico durante l’inverno), in vigore dal 1° ott. 2022 dal 31 dic. 2025 (RU 2022 543; FF 2022 1536, 1540).
+[^75]: RU 2007 3425
+[^76]: Abrogati dal n. I della LF del 1° ott. 2021, con effetto dal 1° gen. 2023 (RU 2022 729; FF 2021 1314, 1316).
+[^77]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^78]: RU 1999 197
+[^79]: Introdotto dal n. I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 729; FF 2021 1314, 1316).
+[^80]: RU 2017 6839
+[^81]: Introdotto dal n. I della LF del 30 set. 2022 (Misure urgenti volte a garantire a breve termine l’approvvigionamento elettrico durante l’inverno), in vigore dal 1° ott. 2022 al 31 dic. 2025 (RU 2022 543, qui art. 75a; FF 2022 1536, 1540).
+[^82]: DCF del 1° nov. 2017.
+[^83]: [RU 1999 197; 2004 4719 all. n. II 6; 2006 2197 all. n. 69; 2007 3425 all. n. 2; 2010 4285 n. II 2, 5061 n. I 2, 5065; 2012 3231; 2013 4505; 2014 899 n. I;, 2016 689 all. n. 26]
+[^84]: Le mod. possono essere consultate alla RU 2017 6839.
