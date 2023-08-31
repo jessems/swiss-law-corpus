@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.043"
 title: "Einführungsverordnung zur EU-Datenschutzrichtlinie 2016/680 über den Schutz personenbezogener Daten"
 lang: "fr"
-version: "2018-09-01"
-source: "https://www.lexfind.ch/tolv/134547/fr"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/253841/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24130"
 format: "pdf"
 ---
@@ -16,27 +16,25 @@ format: "pdf"
 Ordonnance
 portant introduction de la directive (UE) 2016/680 relative à la protection
 des données à caractère personnel (OiDPD)
-du 04.07.2018 (état au 01.09.2018)
+du 04.07.2018 (état au 01.09.2023)
 
 Le Conseil-exécutif du canton de Berne,
-vu l’article 88, alinéa 3 de la Constitution cantonale 1),
+vu l’article 88, alinéa 3 de la Constitution cantonale1),
 arrête:
-Art. 1
-Objet et champ d’application
+Art. 1 Objet et champ d’application
 1
 La présente ordonnance règle la mise en œuvre de la directive (UE)
 2016/680 du Parlement européen et du Conseil du 27 avril 2016 relative à la
 protection des personnes physiques à l’égard du traitement des données à caractère personnel par les autorités compétentes à des fins de prévention et de
 détection des infractions pénales, d’enquêtes et de poursuites en la matière ou
 d’exécution de sanctions pénales, et à la libre circulation de ces données, et
-abrogeant la décision-cadre 2008/977/JAI du Conseil 2).
+abrogeant la décision-cadre 2008/977/JAI du Conseil2).
 2
 
 Elle s’applique aux autorités compétentes pour traiter des données à caractère personnel à des fins de prévention et de détection des infractions pénales,
 d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales,
 y compris la protection contre les menaces pour la sécurité publique et la prévention de telles menaces (art. 1, al. 1 de la directive (UE) 2016/680).
-Art. 2
-Profilage
+Art. 2 Profilage
 1
 Le profilage se définit comme l’évaluation de certaines caractéristiques d’une
 personne sur la base d’un traitement automatisé de ses données personnelles
@@ -68,14 +66,11 @@ S’il porte gravement atteinte aux droits fondamentaux de la personne concerné
 
 Le champ d’application des articles 10 à 14a LCPD relatifs à la communication de données personnelles s’étend également aux résultats d’un profilage
 dès lors qu’ils contiennent des données personnelles.
-Art. 3
-Preuve du respect des dispositions sur la protection des données
+Art. 3 Preuve du respect des dispositions sur la protection des données
 1
 L’autorité responsable doit être en mesure de démontrer qu’elle applique correctement les dispositions sur la protection des données de l’article 4, alinéas 1
 à 3 de la directive (UE) 2016/680.
-Art. 4
-
-Devoir d’informer lors de la collecte de données personnelles
+Art. 4 Devoir d’informer lors de la collecte de données personnelles
 1. Principe
 1
 L’autorité responsable informe la personne concernée de toute collecte de
@@ -106,8 +101,7 @@ au moyen d’une publication librement accessible dans le registre des fichiers,
 sur le site Internet de l’autorité responsable ou
 directement à la personne concernée.
 
-Art. 5
-2. Exceptions
+Art. 5 2. Exceptions
 1
 Il peut être renoncé à l’information lorsque
 a
@@ -130,8 +124,7 @@ disproportionnés.
 La communication des informations peut au demeurant être restreinte aux
 mêmes conditions que celles régissant l’accès d’une personne à ses propres
 données.
-Art. 6
-Communication aux destinataires des données personnelles
+Art. 6 Communication aux destinataires des données personnelles
 1
 L’autorité responsable informe les autorités ou personnes privées auxquelles
 elle a communiqué les données personnelles (art. 10 à 14a LCPD) de toute
@@ -140,15 +133,12 @@ rectification ou destruction entreprise en application de l’article 23 ou 24 L
 
 Il peut être renoncé à la communication lorsqu’elle s’avère impossible ou
 qu’elle nécessite des efforts disproportionnés.
-Art. 7
-Traitement sur mandat (art. 16 LCPD)
+Art. 7 Traitement sur mandat (art. 16 LCPD)
 1
 Quiconque traite des données personnelles sur mandat d’une autorité au
 sens de l’article 16 LCPD (mandataire) ne peut pas transmettre le mandat à un
 tiers sans le consentement écrit préalable de l’autorité.
-Art. 8
-
-Notification des violations de la protection des données
+Art. 8 Notification des violations de la protection des données
 1. à l’autorité de surveillance
 1
 En cas de violation de la protection des données, l’autorité responsable la notifie sans délai à l’autorité de surveillance compétente en matière de protection
@@ -161,8 +151,7 @@ un accès non autorisé à ces données.
 3
 
 La violation de la protection des données n’est pas soumise à l’obligation d’informer lorsqu’elle ne présente probablement pas de risque pour les droits fondamentaux de la personne concernée.
-Art. 9
-2. aux personnes concernées
+Art. 9 2. aux personnes concernées
 1
 L’autorité responsable informe les personnes concernées lorsque les circonstances l’exigent ou que l’autorité de surveillance l’impose. Il convient d’informer
 les personnes concernées en particulier lorsqu'elles peuvent ainsi prendre les
@@ -187,30 +176,24 @@ lorsqu’elle nécessite des efforts disproportionnés, auquel cas la communicat
 3
 Il est en outre possible de limiter entièrement ou partiellement la communication aux personnes concernées ou de la retarder en présence d’intérêts privés
 ou publics prépondérants au maintien du secret.
-Art. 10
-3. en cas de traitement sur mandat (art. 16 LCPD)
+Art. 10 3. en cas de traitement sur mandat (art. 16 LCPD)
 1
 Quiconque traite des données personnelles sur mandat d’une autorité informe
 immédiatement cette dernière de toute violation de la protection des données.
 L’article 8, alinéa 1, 2e phrase et alinéa 2 s’applique par analogie.
-Art. 11
-Représentation en justice (art. 26 LCPD)
+Art. 11 Représentation en justice (art. 26 LCPD)
 1
 Ont qualité pour représenter en justice les organisations d’utilité publique qui,
-en vertu de leurs statuts, s’occupent des impératifs de la protection des don nées.
-Art. 12
-
-Dénonciations à l’autorité de surveillance (art. 34, al. 1,
-lit. d LCPD)
+en vertu de leurs statuts, s’occupent des impératifs de la protection des données.
+Art. 12 Dénonciations à l’autorité de surveillance (art. 34, al. 1, lit. d LCPD)
 1
 L’autorité de surveillance informe les personnes concernées sur le résultat ou
 l’avancée de l’examen relatif à la dénonciation dans un délai maximal de trois
 mois après sa réception.
-Art. 13
-Entrée en vigueur et durée de validité
+Art. 13 Entrée en vigueur et durée de validité
 1
 La présente ordonnance entre en vigueur le 1 er septembre 2018. Sa validité
-est limitée au 31 août 2023.
+est limitée au 31 août 2026. *
 
 Berne, le 4 juillet 2018
 
@@ -225,9 +208,11 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 04.07.2018
+23.08.2023
 
 Entrée en vigueur
 01.09.2018
+01.09.2023
 
 Elément
 
@@ -236,10 +221,13 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 13 al. 1
 
 première version
+modifié
 
 18-055
+23-045
 
 152.043
 
@@ -251,16 +239,21 @@ Elément
 Décision
 
 Texte législatif
+Art. 13 al. 1
 
 04.07.2018
+23.08.2023
 
 Entrée en vigueur
 01.09.2018
+01.09.2023
 
 Modification
 
 Référence ROB
 
 première version
+modifié
 
 18-055
+23-045

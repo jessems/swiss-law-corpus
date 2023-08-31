@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.043"
 title: "Einführungsverordnung zur EU-Datenschutzrichtlinie 2016/680 über den Schutz personenbezogener Daten"
 lang: "de"
-version: "2018-09-01"
-source: "https://www.lexfind.ch/tolv/134547/de"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/253841/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24130"
 format: "pdf"
 ---
@@ -15,22 +15,19 @@ format: "pdf"
 
 Einführungsverordnung zur EU-Datenschutzrichtlinie 2016/680 über den
 Schutz personenbezogener Daten (Einführungsverordnung zur EUDatenschutzrichtlinie, EV EDS)
-vom 04.07.2018 (Stand 01.09.2018)
+vom 04.07.2018 (Stand 01.09.2023)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 88 Absatz 3 der Kantonsverfassung 1),
+gestützt auf Artikel 88 Absatz 3 der Kantonsverfassung1),
 beschliesst:
-Art. 1
-Gegenstand und Geltungsbereich
+Art. 1 Gegenstand und Geltungsbereich
 1
 Diese Verordnung regelt die Einführung der EU-Richtlinie 2016/680 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher
-Personen bei der Verarbeitung personenbezogener Daten durch die zuständigen Behörden zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung sowie zum freien Datenverkehr
-und zur Aufhebung des Rahmenbeschlusses 2008/977/JI des Rates 2).
+Personen bei der Verarbeitung personenbezogener Daten durch die zuständigen Behörden zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung sowie zum freien Datenverkehr und zur Aufhebung des Rahmenbeschlusses 2008/977/JI des Rates2).
 2
 
 Sie findet Anwendung auf die Behörden, die zuständig sind für die Verarbeitung personenbezogener Daten zum Zweck der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung, einschliesslich des Schutzes vor und der Abwehr von Gefahren für die öffentliche Sicherheit (Art. 1 Abs. 1 der EU-Richtlinie 2016/680).
-Art. 2
-Profiling
+Art. 2 Profiling
 1
 Profiling ist die Bewertung bestimmter Merkmale einer Person auf der Grundlage von automatisiert bearbeiteten Personendaten, insbesondere um die
 Arbeitsleistung, die wirtschaftlichen Verhältnisse, die Gesundheit, das Verhalten, die Vorlieben, den Aufenthaltsort oder die Mobilität zu analysieren oder
@@ -60,14 +57,11 @@ BSG 152.04
 
 Die Bestimmungen der Artikel 10 bis 14a KDSG über die Bekanntgabe von
 Personendaten gelten auch für die Resultate eines Profilings, sofern sie Personendaten enthalten.
-Art. 3
-Nachweis der Einhaltung der Datenschutzbestimmungen
+Art. 3 Nachweis der Einhaltung der Datenschutzbestimmungen
 1
 Die verantwortliche Behörde muss nachweisen können, dass sie die Datenschutzbestimmungen von Artikel 4 Absätze 1 bis 3 der EU-Richtlinie 2016/680
 einhält.
-Art. 4
-
-Informationspflicht bei der Beschaffung von Personendaten
+Art. 4 Informationspflicht bei der Beschaffung von Personendaten
 1. Grundsatz
 1
 Die verantwortliche Behörde informiert die betroffene Person über jede Beschaffung von Daten. Diese Informationspflicht gilt auch, wenn die Daten bei
@@ -99,8 +93,7 @@ Datensammlungen nach Artikel 18 KDSG,
 auf der Internetseite der verantwortlichen Behörde oder
 durch Mitteilung an die betroffene Person.
 
-Art. 5
-2. Ausnahmen
+Art. 5 2. Ausnahmen
 1
 Auf die Information kann verzichtet werden, wenn
 a
@@ -121,9 +114,7 @@ ist.
 2
 
 Die Übermittlung der Informationen kann überdies unter denselben Voraussetzungen eingeschränkt werden wie der Zugang zu den eigenen Personendaten.
-Art. 6
-
-Mitteilung an die Empfängerinnen und Empfänger der Personendaten
+Art. 6 Mitteilung an die Empfängerinnen und Empfänger der Personendaten
 1
 Die verantwortliche Behörde teilt denjenigen Behörden oder Privaten, denen
 sie Personendaten bekanntgegeben hatte (Art. 10 bis 14a KDSG), mit, wenn
@@ -132,16 +123,13 @@ sind.
 2
 
 Die Mitteilung kann unterbleiben, wenn sie nicht möglich ist oder mit unverhältnismässigem Aufwand verbunden wäre.
-Art. 7
-Bearbeiten im Auftrag (Art. 16 KDSG)
+Art. 7 Bearbeiten im Auftrag (Art. 16 KDSG)
 1
 Wer im Sinne von Artikel 16 KDSG Personendaten im Auftrag einer Behörde
 bearbeitet (Auftragsdatenbearbeiterinnen und Auftragsdatenbearbeiter), darf
 ohne deren vorgängige schriftliche Zustimmung die Datenbearbeitung keiner
 weiteren Auftragsdatenbearbeiterin und keinem weiteren Auftragsdatenbearbeiter übertragen.
-Art. 8
-
-Meldung von Verletzungen des Datenschutzes
+Art. 8 Meldung von Verletzungen des Datenschutzes
 1. An die Aufsichtsstelle
 1
 Die verantwortliche Behörde meldet der zuständigen Aufsichtsstelle für Datenschutz (Aufsichtsstelle) unverzüglich, das heisst möglichst binnen 72 Stunden, eine Verletzung des Datenschutzes. Die Meldung besteht in einer Beschreibung der Verletzung und deren Auswirkungen sowie der ergriffenen und
@@ -163,8 +151,7 @@ führt.
 
 4
 
-Art. 9
-2. An die betroffenen Personen
+Art. 9 2. An die betroffenen Personen
 1
 Die verantwortliche Behörde informiert die betroffenen Personen, wenn die
 Umstände dies erfordern oder die Aufsichtsstelle es verlangt. Die Benachrichtigung hat insbesondere zu erfolgen, wenn die betroffenen Personen zur Abwendung des Schadens Massnahmen ergreifen können.
@@ -184,24 +171,20 @@ es mit unverhältnismässigem Aufwand verbunden wäre; in diesem Fall erfolgt di
 3
 Die Benachrichtigung der betroffenen Personen kann ausserdem ganz oder
 teilweise eingeschränkt oder aufgeschoben werden, wenn öffentliche oder private Geheimhaltungsinteressen überwiegen.
-Art. 10
-3. Beim Bearbeiten im Auftrag (Art. 16 KDSG)
+Art. 10 3. Beim Bearbeiten im Auftrag (Art. 16 KDSG)
 1
 Wer Personendaten im Auftrag einer Behörde bearbeitet, informiert die auftraggebende Behörde unverzüglich über eine Verletzung des Datenschutzes.
 Artikel 8 Absatz 1 Satz 2 und Absatz 2 gelten sinngemäss.
-Art. 11
-Prozessvertretung (Art. 26 KDSG)
+Art. 11 Prozessvertretung (Art. 26 KDSG)
 1
 Zur Prozessvertretung sind gemeinnützige Organisationen zugelassen, die
 sich nach ihren Statuten mit den Anliegen des Datenschutzes befassen.
-Art. 12
-Aufsichtsrechtliche Anzeigen (Art. 34 Abs. 1 Bst. d KDSG)
+Art. 12 Aufsichtsrechtliche Anzeigen (Art. 34 Abs. 1 Bst. d KDSG)
 1
 Die Aufsichtsstelle informiert die betroffenen Personen innerhalb von höchstens drei Monaten seit Eingang einer aufsichtsrechtlichen Anzeige über das Ergebnis oder den Stand der Abklärungen.
-Art. 13
-Inkrafttreten und Befristung
+Art. 13 Inkrafttreten und Befristung
 1
-Diese Verordnung tritt am 1. September 2018 in Kraft und gilt bis zum 31. August 2023.
+Diese Verordnung tritt am 1. September 2018 in Kraft und gilt bis zum 31. August 2026. *
 
 5
 Bern, 4. Juli 2018
@@ -218,18 +201,23 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 04.07.2018
+23.08.2023
 
 Inkrafttreten
 01.09.2018
+01.09.2023
 
 Element
 Erlass
+Art. 13 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 18-055
+23-045
 
 7
 
@@ -238,15 +226,20 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 13 Abs. 1
 
 Beschluss
 04.07.2018
+23.08.2023
 
 Inkrafttreten
 01.09.2018
+01.09.2023
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 18-055
+23-045
