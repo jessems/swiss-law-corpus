@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/617"
 title: "Bundesgesetz vom 30. September 2011 über die Forschung am Menschen (Humanforschungsgesetz, HFG)"
 short: "HFG"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/617/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2013-617-20230701-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/617/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2013-617-20230901-de-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz*<br>*über die Forschung am Menschen
 
 (Humanforschungsgesetz, HFG)
 
-vom 30. September 2011 (Stand am 1. Juli 2023)
+vom 30. September 2011 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -458,7 +458,7 @@ Biologisches Material oder gesundheitsbezogene Personendaten, die zu Forschungsz
 
 <sup>1</sup> Biologisches Material oder genetische Daten dürfen zu Forschungszwecken ins Ausland ausgeführt werden, wenn die betroffene Person nach hinreichender Aufklärung eingewilligt hat. Für die Einwilligung gelten die Artikel 16 und 22–24 sowie 32 sinngemäss.
 
-<sup>2</sup> Nichtgenetische gesundheitsbezogene Personendaten dürfen zu Forschungszwecken ins Ausland bekanntgegeben werden, wenn die Anforderungen von Artikel 6 des Bundesgesetzes vom 19. Juni 1992[^13] über den Datenschutz erfüllt sind.
+<sup>2</sup> Nichtgenetische gesundheitsbezogene Personendaten dürfen zu Forschungszwecken ins Ausland bekannt gegeben werden, wenn die Anforderungen der Artikel 16 und 17 des Datenschutzgesetzes vom 25. September 2020[^13] erfüllt sind.[^14]
 
 ###### Art. 43 Aufbewahrung
 
@@ -486,7 +486,7 @@ Eine Bewilligung der zuständigen Ethikkommission ist erforderlich für:
 Die Bewilligung wird erteilt, wenn die ethischen, rechtlichen und wissenschaftlichen Anforderungen dieses Gesetzes erfüllt sind. Der Entscheid muss innert zwei Monaten nach Einreichung des Gesuchs vorliegen. Der Bundesrat kann:
 
 - a. kürzere, risikoadaptierte Obergrenzen für Bearbeitungsfristen festlegen;
-- b. die Bearbeitungsfristen anpassen, wenn anerkannte internationale Regelungen das verlangen.[^14]
+- b. die Bearbeitungsfristen anpassen, wenn anerkannte internationale Regelungen das verlangen.[^15]
 
 <sup>3</sup> Der Bundesrat kann Änderungen an Forschungsprojekten einer Bewilligungspflicht unterstellen. Dabei beachtet er anerkannte internationale Regelungen.
 
@@ -524,9 +524,9 @@ Der Bundesrat kann Melde- und Informationspflichten vorsehen, insbesondere bei:
 
 ###### Art. 49 Verfahren
 
-<sup>1</sup> Die Dokumente für die Bewilligungs- und Meldeverfahren sowie für die Berichterstattung und Aufsicht sind in das Informationssystem der Kantone nach Artikel 56*a*einzugeben.[^15]
+<sup>1</sup> Die Dokumente für die Bewilligungs- und Meldeverfahren sowie für die Berichterstattung und Aufsicht sind in das Informationssystem der Kantone nach Artikel 56*a*einzugeben.[^16]
 
-<sup>1bis</sup> Der Bundesrat regelt das Verfahren, um einen einheitlichen Vollzug und die Umsetzung nationaler und internationaler Regelungen sicherzustellen. Er kann festlegen, dass die Eingabe von Gesuchen, der Schriftenverkehr und die Eröffnung von Entscheiden auf elektronischem Weg erfolgen müssen.[^16]
+<sup>1bis</sup> Der Bundesrat regelt das Verfahren, um einen einheitlichen Vollzug und die Umsetzung nationaler und internationaler Regelungen sicherzustellen. Er kann festlegen, dass die Eingabe von Gesuchen, der Schriftenverkehr und die Eröffnung von Entscheiden auf elektronischem Weg erfolgen müssen.[^17]
 
 <sup>2</sup> Er kann insbesondere für Forschungsprojekte mit biologischem Material und genetischen Daten nach Artikel 32 sowie mit nichtgenetischen gesundheitsbezogenen Personendaten nach Artikel 33 erleichterte Anforderungen an das Verfahren vorsehen.
 
@@ -561,7 +561,7 @@ Der Bundesrat kann Melde- und Informationspflichten vorsehen, insbesondere bei:
 Die Ethikkommissionen müssen so zusammengesetzt sein, dass sie über die zur Wahrnehmung ihrer Aufgaben erforderlichen Fachkompetenzen und Erfahrungen verfügen. Ihnen müssen angehören:
 
 - a. Sachverständige verschiedener Bereiche, insbesondere der Medizin, der Ethik und des Rechts; und
-- b. mindestens eine Person, welche die Patientinnen und Patienten vertritt.[^17]
+- b. mindestens eine Person, welche die Patientinnen und Patienten vertritt.[^18]
 
 <sup>2</sup> Die Ethikkommissionen können externe Fachpersonen als Gutachterinnen beziehungsweise Gutachter beiziehen.
 
@@ -593,7 +593,7 @@ Die Ethikkommissionen müssen so zusammengesetzt sein, dass sie über die zur Wa
 
 ###### Art. 56 Registrierung
 
-<sup>1</sup> Bewilligte klinische Versuche müssen in einem öffentlichen Register erfasst werden. Der Bundesrat umschreibt die klinischen Versuche näher und kann Ausnahmen von der Registrierungspflicht bezeichnen; er orientiert sich dabei an den anerkannten internationalen Regelungen.[^18]
+<sup>1</sup> Bewilligte klinische Versuche müssen in einem öffentlichen Register erfasst werden. Der Bundesrat umschreibt die klinischen Versuche näher und kann Ausnahmen von der Registrierungspflicht bezeichnen; er orientiert sich dabei an den anerkannten internationalen Regelungen.[^19]
 
 <sup>2</sup> Er bezeichnet das Register, informiert über den Zugang zu diesem und legt dessen Inhalt sowie die Meldepflicht und das Meldeverfahren fest. Er beachtet dabei anerkannte internationale Regelungen und berücksichtigt nach Möglichkeit bereits bestehende Register.
 
@@ -602,9 +602,9 @@ Die Ethikkommissionen müssen so zusammengesetzt sein, dass sie über die zur Wa
 Er kann:
 
 - a. Organisationen des öffentlichen oder des privaten Rechts mit der Einrichtung und Führung des Registers betrauen;
-- b.[^19] vorsehen, dass die Ergebnisse registrierter Forschungsprojekte auf einer anerkannten Plattform veröffentlicht werden müssen.
+- b.[^20] vorsehen, dass die Ergebnisse registrierter Forschungsprojekte auf einer anerkannten Plattform veröffentlicht werden müssen.
 
-###### Art. 56a[^20] Informationssystem der Kantone
+###### Art. 56a[^21] Informationssystem der Kantone
 
 <sup>1</sup> Die Kantone führen ein gemeinsames Informationssystem für die Durchführung der Bewilligungs- und Meldeverfahren, die Übermittlung von Berichten und die Ausübung der Aufsicht bei Forschungsprojekten.
 
@@ -680,16 +680,16 @@ Vertrauliche Daten dürfen an ausländische Behörden und Institutionen sowie an
 
 <sup>1</sup>
 
-Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch[^21] vorliegt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft, wer vorsätzlich:
+Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch[^22] vorliegt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft, wer vorsätzlich:
 
 - a. ein Forschungsprojekt ohne Bewilligung einer Ethikkommission oder abweichend von einem bewilligten Forschungsplan durchführt (Art. 45) und dadurch die Gesundheit der teilnehmenden Personen gefährdet;
 - b. ein Forschungsprojekt nach dem 2., 3., 5. oder 6. Kapitel durchführt, ohne dass die nach diesem Gesetz erforderliche Einwilligung vorliegt (Art. 16, 17, 18 Abs. 3, 22 Abs. 1, 3 Bst. a und 4, Art. 23, 24, 26, 28, 30, 36 Abs. 1 und 2, 39 Abs. 1, 40);
-- c.[^22] für den menschlichen Körper oder dessen Teile als solche ein Entgelt oder einen anderen geldwerten Vorteil anbietet, gewährt, fordert oder annimmt;
-- c<sup>bis</sup>.[^23] den menschlichen Körper oder dessen Teile verwendet, wenn damit eine strafbare Handlung nach Buchstabe c stattgefunden hat;
+- c.[^23] für den menschlichen Körper oder dessen Teile als solche ein Entgelt oder einen anderen geldwerten Vorteil anbietet, gewährt, fordert oder annimmt;
+- c<sup>bis</sup>.[^24] den menschlichen Körper oder dessen Teile verwendet, wenn damit eine strafbare Handlung nach Buchstabe c stattgefunden hat;
 - d. ein Forschungsprojekt durchführt, das eine Änderung von Eigenschaften des Embryos oder des Fötus ohne Bezug zu einer Krankheit zum Ziel hat (Art. 25);
 - e. Embryonen oder Föten aus Schwangerschaftsabbrüchen und Spontanaborten für ein Forschungsprojekt verwendet, bevor der Tod festgestellt worden ist (Art. 39 Abs. 3, 40 Abs. 2).
 
-<sup>2</sup> Wird die Tat gewerbsmässig begangen, so ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe.[^24]
+<sup>2</sup> Wird die Tat gewerbsmässig begangen, so ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe.[^25]
 
 <sup>3</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Geldstrafe bis zu 180 Tagessätzen.
 
@@ -710,9 +710,9 @@ Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:
 
 <sup>1</sup> Die Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone.
 
-<sup>2</sup> Die Artikel 6 und 7 (Widerhandlungen in Geschäftsbetrieben) sowie 15 (Urkundenfälschung, Erschleichen einer falschen Beurkundung) des Bundesgesetzes vom 22. März 1974[^25] über das Verwaltungsstrafrecht sind anwendbar.
+<sup>2</sup> Die Artikel 6 und 7 (Widerhandlungen in Geschäftsbetrieben) sowie 15 (Urkundenfälschung, Erschleichen einer falschen Beurkundung) des Bundesgesetzes vom 22. März 1974[^26] über das Verwaltungsstrafrecht sind anwendbar.
 
-<sup>3</sup> Die zuständigen Behörden teilen dem BAG sämtliche Urteile mit, die nach Artikel 62 Absatz 1 Buchstaben b–c<sup>bis</sup> oder 63 Absatz 1 Buchstabe c aufgrund einer strafbaren Handlung mit dem menschlichen Körper oder dessen Teilen ergangen sind.[^26]
+<sup>3</sup> Die zuständigen Behörden teilen dem BAG sämtliche Urteile mit, die nach Artikel 62 Absatz 1 Buchstaben b–c<sup>bis</sup> oder 63 Absatz 1 Buchstabe c aufgrund einer strafbaren Handlung mit dem menschlichen Körper oder dessen Teilen ergangen sind.[^27]
 
 # 12. Kapitel: Schlussbestimmungen
 
@@ -749,7 +749,7 @@ Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2014[^27]
+Datum des Inkrafttretens: 1. Januar 2014[^28]
 
 Anhang
 
@@ -759,7 +759,7 @@ Anhang
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^28]
+…[^29]
 
 [^1]: SR 101
 [^2]: BBl 2009 8045
@@ -774,18 +774,19 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^11]: SR 170.32
 [^12]: SR 810.21
 [^13]: SR 235.1
-[^14]: Fassung gemäss Anhang des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^14]: Fassung gemäss Anhang 1 Ziff. II 70 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^15]: Fassung gemäss Anhang des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^16]: Eingefügt durch Anhang des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^17]: Fassung gemäss Anhang des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^18]: Fassung des zweiten Satzes gemäss Anhang des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^19]: Fassung gemäss Anhang des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^20]: Eingefügt durch Anhang des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^21]: SR 311.0
-[^22]: Fassung gemäss Anhang Ziff. 2 des BB vom 19. Juni 2020 über die Genehmigung des Übereinkommens des Europarats gegen den Handel mit menschlichen Organen und über seine Umsetzung, in Kraft seit 1. Febr. 2021 (AS 2020 6567; BBl 2019 5971).
-[^23]: Eingefügt durch Anhang Ziff. 2 des BB vom 19. Juni 2020 über die Genehmigung des Übereinkommens des Europarats gegen den Handel mit menschlichen Organen und über seine Umsetzung, in Kraft seit 1. Febr. 2021 (AS 2020 6567; BBl 2019 5971).
-[^24]: Fassung gemäss Ziff. I 27 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^25]: SR 313.0
-[^26]: Eingefügt durch Anhang Ziff. 2 des BB vom 19. Juni 2020 über die Genehmigung des Übereinkommens des Europarats gegen den Handel mit menschlichen Organen und über seine Umsetzung, in Kraft seit 1. Febr. 2021 (AS 2020 6567; BBl 2019 5971).
-[^27]: BRB vom 20. Sept. 2013
-[^28]: Die Änd. können unter AS 2013 3215 konsultiert werden.
+[^16]: Fassung gemäss Anhang des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^17]: Eingefügt durch Anhang des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^18]: Fassung gemäss Anhang des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^19]: Fassung des zweiten Satzes gemäss Anhang des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^20]: Fassung gemäss Anhang des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^21]: Eingefügt durch Anhang des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^22]: SR 311.0
+[^23]: Fassung gemäss Anhang Ziff. 2 des BB vom 19. Juni 2020 über die Genehmigung des Übereinkommens des Europarats gegen den Handel mit menschlichen Organen und über seine Umsetzung, in Kraft seit 1. Febr. 2021 (AS 2020 6567; BBl 2019 5971).
+[^24]: Eingefügt durch Anhang Ziff. 2 des BB vom 19. Juni 2020 über die Genehmigung des Übereinkommens des Europarats gegen den Handel mit menschlichen Organen und über seine Umsetzung, in Kraft seit 1. Febr. 2021 (AS 2020 6567; BBl 2019 5971).
+[^25]: Fassung gemäss Ziff. I 27 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^26]: SR 313.0
+[^27]: Eingefügt durch Anhang Ziff. 2 des BB vom 19. Juni 2020 über die Genehmigung des Übereinkommens des Europarats gegen den Handel mit menschlichen Organen und über seine Umsetzung, in Kraft seit 1. Febr. 2021 (AS 2020 6567; BBl 2019 5971).
+[^28]: BRB vom 20. Sept. 2013
+[^29]: Die Änd. können unter AS 2013 3215 konsultiert werden.
