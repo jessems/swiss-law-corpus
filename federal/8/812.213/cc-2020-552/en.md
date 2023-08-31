@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/552"
 title: "Medical Devices Ordinance of 1 July 2020 (MedDO)"
 short: "MedDO"
 lang: "en"
-version: "2022-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/552/20220526/en/xml/fedlex-data-admin-ch-eli-cc-2020-552-20220526-en-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/552/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2020-552-20230901-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Medical Devices Ordinance
 
 (MedDO)
 
-of 1 July 2020 (Status as of 26 May 2022)
+of 1 July 2020 (Status as of 1 September 2023)
 
 The Swiss Federal Council,
 
@@ -1067,9 +1067,9 @@ Swissmedic is responsible for the medical devices information system required un
 
 ###### Art. 84 Data protection and security
 
-<sup>1</sup> Swissmedic shall draw up processing rules in accordance with Article 21 of the Ordinance of 14 June 1993[^122] to the Federal Act on Data Protection (OFADP).
+<sup>1</sup> Swissmedic shall draw up processing rules in accordance with Article 6 of the Data Protection Ordinance of 31 August 2022[^122] (DPO).[^123]
 
-<sup>2</sup> Articles 20 and 21 OFADP apply to data security.
+<sup>2</sup> Articles 1–4 und 6 DPO apply to data security.[^124]
 
 <sup>3</sup> Data processing must be automatically logged.
 
@@ -1090,7 +1090,7 @@ This medical devices information system contains the following data:
 
 <sup>2</sup> The medical devices information system only contains personal data where such data are required to record and process information.
 
-###### Art. 86[^123] Data exchange with other information systems
+###### Art. 86[^125] Data exchange with other information systems
 
 The medical devices information system may draw the data referred to in Article 85 from the European Database on Medical Devices and from cantonal electronic systems; it may also submit data to Eudamed and cantonal systems.
 
@@ -1112,7 +1112,7 @@ The personal data specified in Article 85 paragraph 2 must be stored in such a w
 
 Swissmedic may publish the following in the medical devices information system:
 
-- a. device data, as specified in Part B of Annex VI to EU-MDR[^124];
+- a. device data, as specified in Part B of Annex VI to EU-MDR[^126];
 - b. information on economic operators and devices, as specified in Part A of Annex VI to EU-MDR;
 - c. the general information specified in Article 35 paragraph 7 EU-MDR governing the assessment, designation and notification of conformity assessment bodies and for the monitoring of designated bodies, and on changes that have a significant impact on such tasks;
 - d. summaries of the annual report on monitoring and on-site assessment activities drawn up in accordance with Article 44 paragraph 12 EU-MDR;
@@ -1127,9 +1127,9 @@ Swissmedic may publish the following in the medical devices information system:
 
 Non-personal data may be used for the independent assessment of long-term device safety or performance or of the traceability of implantable devices.
 
-###### Art. 92 Applicability of the Data Protection Act
+###### Art. 92[^127] Applicability of the Data Protection Act
 
-All data processing activities carried out in the medical devices information system must comply with the Federal Act of 19 June 1992[^125] on Data Protection.
+All data processing activities carried out in the medical devices information system must comply with the Data Protection Act of 25 September 2020[^128].
 
 # Chapter 11 Final Provisions
 
@@ -1147,13 +1147,13 @@ Swissmedic shall provide on its website information on legal acts of the Europea
 
 ###### Art. 95 Harmonisation of enforcement
 
-<sup>1</sup> When implementing this Ordinance, Swissmedic shall respect the implementing acts adopted by the European Commission on the basis of EU-MDR[^126].
+<sup>1</sup> When implementing this Ordinance, Swissmedic shall respect the implementing acts adopted by the European Commission on the basis of EU-MDR[^129].
 
-<sup>2</sup> Regulations (EU) No 207/2012[^127] and No 722/2012[^128] shall remain in force until such time as they are repealed in the EU by implementing acts adopted by the European Commission on the basis of EU-MDR.
+<sup>2</sup> Regulations (EU) No 207/2012[^130] and No 722/2012[^131] shall remain in force until such time as they are repealed in the EU by implementing acts adopted by the European Commission on the basis of EU-MDR.
 
 ###### Art. 96 Cooperation with the European Commission and authorities of the contracting states
 
-<sup>1</sup> Where provided for by international agreements, Swissmedic, the designated bodies and economic operators as defined in Art. 47 TPA shall cooperate with the European Commission and the authorities of the contracting states.[^129]
+<sup>1</sup> Where provided for by international agreements, Swissmedic, the designated bodies and economic operators as defined in Art. 47 TPA shall cooperate with the European Commission and the authorities of the contracting states.[^132]
 
 <sup>2</sup> Swissmedic may appoint experts who are qualified to evaluate conformity assessment bodies in the field of medical devices.
 
@@ -1165,18 +1165,18 @@ Swissmedic shall provide on its website information on legal acts of the Europea
 
 <sup>2</sup> Swissmedic may mandate the customs authorities to detain devices for further inspection and to obtain samples.
 
-<sup>3</sup> It may provide the customs authorities with information about ongoing or concluded administrative or criminal proceedings and sanctions in connection with market surveillance.[^130]
+<sup>3</sup> It may provide the customs authorities with information about ongoing or concluded administrative or criminal proceedings and sanctions in connection with market surveillance.[^133]
 
 ###### Art. 98 Expert laboratories in Switzerland
 
-<sup>1</sup> Laboratories that wish to be designated an expert laboratory by the European Commission in accordance with Article 106 paragraph 7 EU-MDR[^131] may apply to Swissmedic for designation.
+<sup>1</sup> Laboratories that wish to be designated an expert laboratory by the European Commission in accordance with Article 106 paragraph 7 EU-MDR[^134] may apply to Swissmedic for designation.
 
 <sup>2</sup>
 
 They must demonstrate to Swissmedic in particular that they:
 
 - a. meet the criteria set out in Article 106 paragraph 8 EU-MDR; and
-- b. are able to assume the tasks under Article 106 paragraph 10 EU-MDR, taking account of the amendments to this provision adopted by the European Commission by means of delegated acts[^132], in accordance with the requirements in each case.
+- b. are able to assume the tasks under Article 106 paragraph 10 EU-MDR, taking account of the amendments to this provision adopted by the European Commission by means of delegated acts[^135], in accordance with the requirements in each case.
 
 <sup>3</sup>
 
@@ -1193,8 +1193,8 @@ They must operate in one of the following fields:
 
 The following ordinances are repealed:
 
-- 1. the Medical Devices Ordinance of 17 October 2001[^133];
-- 2. the Ordinance of 22 June 2006[^134] on the List of Prescription Medical Devices.
+- 1. the Medical Devices Ordinance of 17 October 2001[^136];
+- 2. the Ordinance of 22 June 2006[^137] on the List of Prescription Medical Devices.
 
 ###### Art. 100 Validity of certificates issued under the old legislation
 
@@ -1217,13 +1217,13 @@ Provided they continue as of 26 May 2021 to comply with the old legislation and 
 
 ###### Art. 102 Exemptions for non-compliant medical devices
 
-Exemptions issued by Swissmedic under Article 9 paragraph 4 of the Medical Devices Ordinance of 17 October 2001[^135] shall retain their validity.
+Exemptions issued by Swissmedic under Article 9 paragraph 4 of the Medical Devices Ordinance of 17 October 2001[^138] shall retain their validity.
 
 ###### Art. 103 Devices incorporating devitalised tissues or cells of human origin
 
 <sup>1</sup> Devices incorporating devitalised tissues or cells of human origin or their derivatives as specified in Article 1 paragraph 3 letters c no. 2 and d that were lawfully placed on the market or put into service prior to 26 May 2021 may continue to be made available on the market or put into service until 26 May 2025. Art. 101 paragraph 2 applies mutatis mutandis.
 
-<sup>2</sup> Until such time as a corresponding special Ordinance is issued, devices covered by Article 2*a* paragraph 2 TPA are subject to the Medical Devices Ordinance of 17 October 2001[^136]. Devices covered by Article 2*a* paragraph 2 TPA that were lawfully placed on the market prior to 26 May 2021 may continue to be made available on the market or put into service until such time as a corresponding special Ordinance is issued.
+<sup>2</sup> Until such time as a corresponding special Ordinance is issued, devices covered by Article 2*a* paragraph 2 TPA are subject to the Medical Devices Ordinance of 17 October 2001[^139]. Devices covered by Article 2*a* paragraph 2 TPA that were lawfully placed on the market prior to 26 May 2021 may continue to be made available on the market or put into service until such time as a corresponding special Ordinance is issued.
 
 ###### Art. 104 Affixing the UDI
 
@@ -1234,7 +1234,7 @@ The UDI required by Article 17 paragraph 2 must be affixed:
 - c. for class I devices: from 26 May 2025*;*
 - d. for reusable devices where the UDI has to be affixed to the device itself: two years after the dates given in letters a–c for the respective class of devices.
 
-###### Art. 104a[^137] Designation of an authorised representative
+###### Art. 104a[^140] Designation of an authorised representative
 
 <sup>1</sup>
 
@@ -1246,13 +1246,13 @@ If the manufacturer is domiciled in an EU or EEA state or if the manufacturer ha
 
 <sup>2</sup> For systems and procedure packs, an authorised representative in accordance with Article 51 paragraph 5 must be appointed by 31 July 2022.
 
-###### Art. 104a<sup>bis</sup>[^138] Placing information about the authorised representative
+###### Art. 104a<sup>bis</sup>[^141] Placing information about the authorised representative
 
-For class I devices and for systems and procedure packs that are placed on the market in accordance with the new legislation, the information specified in Annex 1 Chapter III Section 23.2 letter d EU-MDR[^139] about the authorised representative in accordance with Article 51 paragraph 1 or 5 of this Ordinance may be included in a document accompanying the device until 31 July 2023.
+For class I devices and for systems and procedure packs that are placed on the market in accordance with the new legislation, the information specified in Annex 1 Chapter III Section 23.2 letter d EU-MDR[^142] about the authorised representative in accordance with Article 51 paragraph 1 or 5 of this Ordinance may be included in a document accompanying the device until 31 July 2023.
 
-###### Art. 104b[^140]
+###### Art. 104b[^143]
 
-###### Art. 105[^141]
+###### Art. 105[^144]
 
 ###### Art. 106 Devices without an intended medical purpose
 
@@ -1260,32 +1260,32 @@ Unless Swissmedic has designated common specifications in accordance with Articl
 
 ###### Art. 107 Conformity assessment bodies
 
-<sup>1</sup> Conformity assessment body designations issued under Section 4 of the Medical Devices Ordinance of 17 October 2001[^142] shall become void.
+<sup>1</sup> Conformity assessment body designations issued under Section 4 of the Medical Devices Ordinance of 17 October 2001[^145] shall become void.
 
 <sup>2</sup> The conformity assessment body that issued the certificates under the old legislation shall remain responsible for the appropriate surveillance of these devices. It shall be subject to supervision by Swissmedic.
 
 <sup>3</sup> Conformity assessment body designations issued under Section 4*a* of the Medical Devices Ordinance of 17 October 2001 shall retain their validity.
 
-<sup>4</sup> ... [^143]
+<sup>4</sup> ... [^146]
 
-###### Art. 108[^144] Notification of devices, systems and procedure packs
+###### Art. 108[^147] Notification of devices, systems and procedure packs
 
 <sup>1</sup>
 
 Until Article 17 paragraph 5 enters into force, the following notification obligations shall continue to apply to natural or legal persons domiciled in Switzerland:
 
-- a. for manufacturers and natural or legal persons who assemble systems or procedure packs under Article 22 paragraphs 1 and 3 EU-MDR<sup>[^145]</sup>: the notification obligations set out in Article 6 paragraphs 1 and 4 of the Medical Devices Ordinance of 17 October 2001[^146]:
+- a. for manufacturers and natural or legal persons who assemble systems or procedure packs under Article 22 paragraphs 1 and 3 EU-MDR<sup>[^148]</sup>: the notification obligations set out in Article 6 paragraphs 1 and 4 of the Medical Devices Ordinance of 17 October 2001[^149]:
 - b. for natural or legal persons who place medical devices on the market under Article 2 paragraph 1 of the Medical Devices Ordinance of 17 October 2001: the notification obligations set out in Article 6 paragraphs 3 and 4 of the Medical Devices Ordinance of 17 October 2001.
 
-<sup>2</sup> ...[^147]
+<sup>2</sup> ...[^150]
 
-###### Art. 109[^148]
+###### Art. 109[^151]
 
 ###### Art. 110 Entry into force
 
 <sup>1</sup> Subject to the exceptions in paragraph 2, this Ordinance enters into force on 26 May 2021.
 
-<sup>2</sup> Articles 17 paragraph 5 and 108 paragraph 2 enter into force at a later date.[^149]
+<sup>2</sup> Articles 17 paragraph 5 and 108 paragraph 2 enter into force at a later date.[^152]
 
 Annex 1
 
@@ -1306,11 +1306,11 @@ Annex 2
 
 # Equivalent terms
 
-The terms listed below and used in EU MDR[^150] and this Ordinance are equivalent as follows:
+The terms listed below and used in EU MDR[^153] and this Ordinance are equivalent as follows:
 
 | EU | Switzerland |
 |---|---|
-| *a. English terms* |  |
+| a. English terms |  |
 | Union | Switzerland |
 | Member State | Switzerland |
 | Third country | Other state |
@@ -1319,12 +1319,12 @@ The terms listed below and used in EU MDR[^150] and this Ordinance are equivalen
 | Harmonised standard | Designated standard |
 | State of the art | Scientific and technological standards |
 | EU declaration of conformity | Declaration of conformity |
-| Official Journal of the European Union | Federal Gazette (*Bundesblatt*) |
+| Official Journal of the European Union | Federal Gazette (Bundesblatt) |
 | Established outside / within the Union | Domiciled in / outside Switzerland |
 | Authority | Competent authority under Swiss law |
 | Withdrawal | Revocation |
 | Transplants | Organs |
-| *a. Deutsche Ausdrücke* |  |
+| a. Deutsche Ausdrücke |  |
 | Union | Schweiz |
 | Mitgliedstaat | Schweiz |
 | Drittstaat / Drittland | anderer Staat |
@@ -1340,7 +1340,7 @@ The terms listed below and used in EU MDR[^150] and this Ordinance are equivalen
 | Aussetzung | Suspendierung |
 | Zurückziehung | Widerruf |
 | Transplantate | Organe |
-| *b. French terms* |  |
+| b. French terms |  |
 | Union | Suisse |
 | État membre | Suisse |
 | État tiers / pays tiers | autre État |
@@ -1358,7 +1358,7 @@ The terms listed below and used in EU MDR[^150] and this Ordinance are equivalen
 | autorités | autorités compétentes en vertu du droit suisse |
 | retrait des certificats | révocation des certificats |
 | retrait de la désignation | révocation de la désignation |
-| *c. Italian terms* |  |
+| c. Italian terms |  |
 | Unione | Svizzera |
 | Stato Membro | Svizzera |
 | paese terzo | altro Stato |
@@ -1388,7 +1388,7 @@ Annex 3
 
 ## 1 EU law
 
-Where this Ordinance makes reference to provisions of EU MDR [^151] that in turn make reference to the following EU law, the version below remains applicable:
+Where this Ordinance makes reference to provisions of EU MDR [^154] that in turn make reference to the following EU law, the version below remains applicable:
 
 - 1. 1 Regulation (EC) 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006, OJ L 353 of 31.12.2008, p. 1; last amended by Delegated Regulation (EU) 2021/1962, OJ L 400 of 12.11.2021, p. 16.
 - 1.2 Commission Regulation (EU) No 207/2012 of 9 March 2012 on electronic instructions for use of medical devices (OJ L 72 of 10.3.2012, p. 28).
@@ -1396,7 +1396,7 @@ Where this Ordinance makes reference to provisions of EU MDR [^151] that in turn
 
 ## 2 Swiss law
 
-Where this Ordinance makes reference to provisions of EU-MDR[^152] that in turn make reference to EU law, the Swiss law below is applicable in place of the EU law:
+Where this Ordinance makes reference to provisions of EU-MDR[^155] that in turn make reference to EU law, the Swiss law below is applicable in place of the EU law:
 
 | EU law | Swiss legislation |
 |---|---|
@@ -1404,21 +1404,21 @@ Where this Ordinance makes reference to provisions of EU-MDR[^152] that in turn 
 | 2. Regulation (EC) No 726/2004 of the European Parliament and of the Council of 31 March 2004 laying down Community procedures for the authorisation and supervision of medicinal products for human and veterinary use and establishing a European Medicines Agency, OJ L 136 of 30.4.2004, p. 1. | [tab]Therapeutic Products Act<br>of 15 December 2000 |
 | 3. Regulation (EC) No 1394/2007 of the European Parliament and of the Council of 13 November 2007 on advanced therapy medicinal products and amending Directive 2001/83/EC and Regulation (EC) No 726/2004, OJ L 324 of 10.12.2017, p. 121. | [tab]Therapeutic Products Act<br>of 15 December 2000 |
 | 4. Regulation (EU) 2017/746 of the European Parliament and of the Council of 5 April 2017 on in vitro diagnostic medical devices and repealing Directive 98/79/EC and Commission Decision 2010/227/EU, OJ L 117 of 5.5.2017, p. 176. | [tab]Therapeutic Products Act<br>of 15 December 2000 |
-| 5. Council Directive 85/374/EEC of 25 July 1985 on the approximation of the laws, regulations and administrative provisions of the Member States concerning liability for defective products, OJ L 210 of 7.8.1985, p. 29. | [tab] Product Liability Act<br>of 18 June 1993[^153] |
-| 6. Directive 2014/30/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to electromagnetic compatibility, OJ L 96 of 29.3.2001, p. 79. | [tab]Ordinance of<br>25 November 2015[^154]<br>on Electromagnetic<br>Compatibility |
-| 7. Directive 2006/42/EC of the European Parliament and of the Council of 17 May 2006 on machinery, and amending Directive 95/16/EC, OJ L 157 of 09.06.2006, p. 24. | [tab]Machine Ordinance<br>of 2 April 2008[^155] |
-| 8. Regulation (EC) No 1223/2009 of the European Parliament and of the Council of 30 November 2009 on cosmetic products, OJ L 324 of 22.12.2009, p. 59. | [tab]FDHA Ordinance<br>of 16 December 2016[^156]<br>on Cosmetics |
-| 9. Directive 2004/23/EC of the European Parliament and of the Council of 31 March 2004 on setting standards of quality and safety for the donation, procurement, testing, processing, preservation, storage and distribution of human tissues and cells, OJ L 102 of 7.4.2004, p. 48. | [tab]Therapeutic Products Act<br>of 15 December 2000<br>and Transplantation Act<br>of 8 October 2004[^157] |
+| 5. Council Directive 85/374/EEC of 25 July 1985 on the approximation of the laws, regulations and administrative provisions of the Member States concerning liability for defective products, OJ L 210 of 7.8.1985, p. 29. | [tab] Product Liability Act<br>of 18 June 1993[^156] |
+| 6. Directive 2014/30/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to electromagnetic compatibility, OJ L 96 of 29.3.2001, p. 79. | [tab]Ordinance of<br>25 November 2015[^157]<br>on Electromagnetic<br>Compatibility |
+| 7. Directive 2006/42/EC of the European Parliament and of the Council of 17 May 2006 on machinery, and amending Directive 95/16/EC, OJ L 157 of 09.06.2006, p. 24. | [tab]Machine Ordinance<br>of 2 April 2008[^158] |
+| 8. Regulation (EC) No 1223/2009 of the European Parliament and of the Council of 30 November 2009 on cosmetic products, OJ L 324 of 22.12.2009, p. 59. | [tab]FDHA Ordinance<br>of 16 December 2016[^159]<br>on Cosmetics |
+| 9. Directive 2004/23/EC of the European Parliament and of the Council of 31 March 2004 on setting standards of quality and safety for the donation, procurement, testing, processing, preservation, storage and distribution of human tissues and cells, OJ L 102 of 7.4.2004, p. 48. | [tab]Therapeutic Products Act<br>of 15 December 2000<br>and Transplantation Act<br>of 8 October 2004[^160] |
 | 10. Directive 2002/98/EC of the European Parliament and of the Council of 27 January 2003 setting standards of quality and safety for the collection, testing, processing, storage and distribution of human blood and blood components and amending Directive 2001/83/EC, OJ L 33 of 8.2.2003, p. 30. | [tab]Therapeutic Products Act of <br>15 December 2000 and <br>Transplantation Act<br>of 8 October 2004 |
-| 11. Regulation (EC) No 178/2002 of the European Parliament and of the Council of 28 January 2002 laying down the general principles and requirements of food law, establishing the European Food Safety Authority and laying down procedures in matters of food safety<br>OJ L 31 of 1.2.2002, p. 1. | [tab]Foodstuffs Act<br>of 20 June 2014[^158] |
-| 12. Regulation (EU) No 1025/2012 of the European Parliament and of the Council of 25 October 2012 on European standardisation, amending Council Directives 89/686/EEC and 93/15/EEC and Directives 94/9/EC, 94/25/EC, 95/16/EC, 97/23/EC, 98/34/EC, 2004/22/EC, 2007/23/EC, 2009/23/EC and 2009/105/EC of the European Parliament and of the Council and repealing Council Decision 87/95/EEC and Decision No 1673/2006/EC of the European Parliament and of the Council, OJ L 316 of 14.11.2021, p. 12. | [tab]Therapeutic Products Act of <br>15 December 2000 and <br>Federal Act of 6 October 1995[^159]<br>on Technical Barriers to Trade |
-| 13. Regulation (EC) No 45/2001 of the European Parliament and of the Council of 18 December 2000 on the protection of individuals with regard to the processing of personal data by the Community institutions and bodies and on the free movement of such data, OJ L 8 of 12.1.2001, p. 1 | [tab]Federal Act of 19 June 1992[^160] on Data Protection |
-| 14. Regulation (EC) No. 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93, OJ L 218 of 13.8.2008, p. 30 | [tab]Federal Act of 6 October 1995 on Technical Barriers to Trade and Product Safety Act of 12 June 2009[^161] |
-| 15. Regulation (EC) No 1907/2006 of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396, 30.12.2006, p. 1. | [tab]Chemicals Act of<br>15 December 2000[^162] |
-| 16. Regulation (EU) No 528/2012 of the European Parliament and of the Council of 22 May 2012 concerning the making available on the market and use of biocidal products, OJ L 167 of 27.6.2012, p. 1. | [tab]Ordinance on Biocidal Products<br>of 18 May 2005[^163] |
-| 17. Council Directive 80/181/EEC of 20 December 1979 on the approximation of the laws of the Member States relating to units of measurement and on the repeal of Directive 71/354/EEC, OJ L 39 of 15.2.1980, p. 40. | [tab]Metrology Act of 17 June 2011[^164] |
-| 18. Council Directive 2013/59/Euratom of 5 December 2013 laying down basic safety standards for protection against the dangers arising from exposure to ionising radiation, and repealing Directives 89/618/Euratom, 90/641/Euratom, 96/29/Euratom, 97/43/Euratom and 2003/122/Euratom, OJ L 13 of 17.1.2014, p. 1. | [tab]Radiological Protection Act<br>of 22 March 1991[^165] |
-| 19. Directive 2004/10/EC of the European Parliament and of the Council of 11 February 2004 on the harmonisation of laws, regulations and administrative provisions relating to the application of the principles of good laboratory practice and the verification of their applications for tests on chemical substances, OJ L 50 of 20.2.2004, p. 44. | [tab]Ordinance of 18 May 2005[^166]<br>on Good Laboratory Practice |
+| 11. Regulation (EC) No 178/2002 of the European Parliament and of the Council of 28 January 2002 laying down the general principles and requirements of food law, establishing the European Food Safety Authority and laying down procedures in matters of food safety<br>OJ L 31 of 1.2.2002, p. 1. | [tab]Foodstuffs Act<br>of 20 June 2014[^161] |
+| 12. Regulation (EU) No 1025/2012 of the European Parliament and of the Council of 25 October 2012 on European standardisation, amending Council Directives 89/686/EEC and 93/15/EEC and Directives 94/9/EC, 94/25/EC, 95/16/EC, 97/23/EC, 98/34/EC, 2004/22/EC, 2007/23/EC, 2009/23/EC and 2009/105/EC of the European Parliament and of the Council and repealing Council Decision 87/95/EEC and Decision No 1673/2006/EC of the European Parliament and of the Council, OJ L 316 of 14.11.2021, p. 12. | [tab]Therapeutic Products Act of <br>15 December 2000 and <br>Federal Act of 6 October 1995[^162]<br>on Technical Barriers to Trade |
+| 13. Regulation (EC) No 45/2001 of the European Parliament and of the Council of 18 December 2000 on the protection of individuals with regard to the processing of personal data by the Community institutions and bodies and on the free movement of such data, OJ L 8 of 12.1.2001, p. 1 | [tab]Data Protection Act of 25 September 2020[^163] |
+| 14. Regulation (EC) No. 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93, OJ L 218 of 13.8.2008, p. 30 | [tab]Federal Act of 6 October 1995 on Technical Barriers to Trade and Product Safety Act of 12 June 2009[^164] |
+| 15. Regulation (EC) No 1907/2006 of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396, 30.12.2006, p. 1. | [tab]Chemicals Act of<br>15 December 2000[^165] |
+| 16. Regulation (EU) No 528/2012 of the European Parliament and of the Council of 22 May 2012 concerning the making available on the market and use of biocidal products, OJ L 167 of 27.6.2012, p. 1. | [tab]Ordinance on Biocidal Products<br>of 18 May 2005[^166] |
+| 17. Council Directive 80/181/EEC of 20 December 1979 on the approximation of the laws of the Member States relating to units of measurement and on the repeal of Directive 71/354/EEC, OJ L 39 of 15.2.1980, p. 40. | [tab]Metrology Act of 17 June 2011[^167] |
+| 18. Council Directive 2013/59/Euratom of 5 December 2013 laying down basic safety standards for protection against the dangers arising from exposure to ionising radiation, and repealing Directives 89/618/Euratom, 90/641/Euratom, 96/29/Euratom, 97/43/Euratom and 2003/122/Euratom, OJ L 13 of 17.1.2014, p. 1. | [tab]Radiological Protection Act<br>of 22 March 1991[^168] |
+| 19. Directive 2004/10/EC of the European Parliament and of the Council of 11 February 2004 on the harmonisation of laws, regulations and administrative provisions relating to the application of the principles of good laboratory practice and the verification of their applications for tests on chemical substances, OJ L 50 of 20.2.2004, p. 44. | [tab]Ordinance of 18 May 2005[^169]<br>on Good Laboratory Practice |
 | 20. Council Directive 90/385/EEC of 20 June 1990 on the approximation of the laws of the Member States relating to active implantable medical devices, OJ L 189 of 20.7.1990, p. 17. | [tab]Medical Devices Ordinance<br>of 17 October 2001 |
 | 21. Council Directive 93/42/EEC of 14 June 1993 concerning medical devices, OJ L 169 of 12.7.1993, p. 1. | [tab]Medical Devices Ordinance<br>of 17 October 2001 |
 
@@ -1426,7 +1426,7 @@ Annex 4
 
 (Art. 4 para. 2, 17 para. 4, 19 para. 1 let. c, 20 para. 1, 23, 25 para. 3, 29 para. 2, 45 para. 2, 46 para. 3, 47 para. 1 and 98 para. 2 let. b)
 
-# Delegated acts of the European Commission based on EU-MDR[^167]
+# Delegated acts of the European Commission based on EU-MDR[^170]
 
 For the purposes of implementing this Ordinance, the legal acts adopted on the basis of the provisions of EU-MDR set out below shall apply in Switzerland in the binding version applicable to the EU Member States:
 
@@ -1594,48 +1594,51 @@ Long-term injectable devices may be used by qualified healthcare professionals w
 [^120]: Inserted by No I of the O of 19 May 2021, in force since 26 May 2021 (AS 2021 281).
 [^121]: Inserted by Annex 5 No 1 of the O of 4 May 2022 on In Vitro Diagnostic Medical Devices, in force since 26 May 2022 (AS 2022 291).
 [^122]: SR 235.11
-[^123]: Amended by Annex 5 No 1 of the O of 4 May 2022 on In Vitro Diagnostic Medical Devices, in force since 26 May 2022 (AS 2022 291).
-[^124]: See the footnote to Art. 4 para. 1 let. f.
-[^125]: SR 235.1
+[^123]: Amended by Annex 2 No II 101 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^124]: Amended by Annex 2 No II 101 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^125]: Amended by Annex 5 No 1 of the O of 4 May 2022 on In Vitro Diagnostic Medical Devices, in force since 26 May 2022 (AS 2022 291).
 [^126]: See the footnote to Art. 4 para. 1 let. f.
-[^127]: Commission Regulation (EU) No 207/2012 of 9 March 2012 on electronic instructions for use of medical devices, Amended by OJ L 72 of 10.3.2012, p. 28.
-[^128]: Commission Regulation (EU) No 722/2012 of 8 August 2012 concerning particular requirements as regards the requirements laid down in Council Directives 90/385/EEC and 93/42/EEC with respect to active implantable medical devices and medical devices manufactured utilising tissues of animal origin, Amended by OJ L 212 of 9.8.2012, p. 3.
-[^129]: Amended by Annex 5 No 1 of the O of 4 May 2022 on In Vitro Diagnostic Medical Devices, in force since 26 May 2022 (AS 2022 291).
-[^130]: Inserted by Annex 5 No 1 of the O of 4 May 2022 on In Vitro Diagnostic Medical Devices, in force since 26 May 2022 (AS 2022 291).
-[^131]: See the footnote to Art. 4 para. 1 let. f.
-[^132]: See Annex 4.
-[^133]: [AS 2001 3487;2004 4037 no I 5, II para. 2; 2008 4377 Annex 5 no 2; 2010 1215, 2749 no I 7; 2015 999; 2017 5935; 2019 999 Art. 28 para. 2; 2020 2975]
-[^134]: [AS 2006 3679]
-[^135]: See the footnote to Art. 99 no 1.
-[^136]: See the footnote to Art. 99 no 1.
-[^137]: Inserted by No I of the O of 19 May 2021, in force since 26 May 2021 (AS 2021 281).
-[^138]: Inserted by Annex 5 No 1 of the O of 4 May 2022 on In Vitro Diagnostic Medical Devices, in force since 26 May 2022 (AS 2022 291).
-[^139]: See the footnote to Art. 4 para. 1 let. f.
-[^140]: Inserted by No I of the O of 19 May 2021 (AS 2021 281). Repealed by Annex 5 No 1 of the O of 4 May 2022 on In Vitro Diagnostic Medical Devices, with effect from 26 Mai 2022 (AS 2022 291).
-[^141]: Repealed by Annex 5 No 1 of the O of 4 May 2022 on In Vitro Diagnostic Medical Devices, with effect from 26 May 2022 (AS 2022 291).
-[^142]: See the footnote to Art. 99 no 1.
-[^143]: Repealed by Annex 5 No 1 of the O of 4 May 2022 on In Vitro Diagnostic Medical Devices, with effect from 26 May 2022 (AS 2022 291).
-[^144]: Amended by No I of the O of 19 May 2021, in force since 26 May 2021 (AS 2021 281).
-[^145]: See the footnote to Art. 4 para. 1 let. f.
-[^146]: See the footnote to Art. 99 no 1.
-[^147]: Enters into force at a later date (Art. 110 para. 2).
-[^148]: Repealed by No I of the O of 19 May 2021, with effect from 26 May 2021 (AS 2021 281).
-[^149]: Amended by No I of the O of 19 May 2021, in force since 26 May 2021 (AS 2021 281).
-[^150]: See the footnote to Art. 4 para. 1 let. f.
-[^151]: See the footnote to Art. 4 para. 1 let. f.
-[^152]: See the footnote to Art. 4 para. 1 let. f.
-[^153]: SR 221.112.944
-[^154]: SR 734.5
-[^155]: SR 819.14
-[^156]: SR 817.023.31
-[^157]: SR 810.21
-[^158]: SR 817.0
-[^159]: SR 946.51
-[^160]: SR 235.1
-[^161]: SR 930.11
-[^162]: SR 813.1
-[^163]: SR 813.12
-[^164]: SR 941.20
-[^165]: SR 814.50
-[^166]: SR 813.112.1
-[^167]: See the footnote to Art. 4 para. 1 let. f.
+[^127]: Amended by Annex 2 No II 101 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^128]: SR 235.1
+[^129]: See the footnote to Art. 4 para. 1 let. f.
+[^130]: Commission Regulation (EU) No 207/2012 of 9 March 2012 on electronic instructions for use of medical devices, Amended by OJ L 72 of 10.3.2012, p. 28.
+[^131]: Commission Regulation (EU) No 722/2012 of 8 August 2012 concerning particular requirements as regards the requirements laid down in Council Directives 90/385/EEC and 93/42/EEC with respect to active implantable medical devices and medical devices manufactured utilising tissues of animal origin, Amended by OJ L 212 of 9.8.2012, p. 3.
+[^132]: Amended by Annex 5 No 1 of the O of 4 May 2022 on In Vitro Diagnostic Medical Devices, in force since 26 May 2022 (AS 2022 291).
+[^133]: Inserted by Annex 5 No 1 of the O of 4 May 2022 on In Vitro Diagnostic Medical Devices, in force since 26 May 2022 (AS 2022 291).
+[^134]: See the footnote to Art. 4 para. 1 let. f.
+[^135]: See Annex 4.
+[^136]: [AS 2001 3487;2004 4037 no I 5, II para. 2; 2008 4377 Annex 5 no 2; 2010 1215, 2749 no I 7; 2015 999; 2017 5935; 2019 999 Art. 28 para. 2; 2020 2975]
+[^137]: [AS 2006 3679]
+[^138]: See the footnote to Art. 99 no 1.
+[^139]: See the footnote to Art. 99 no 1.
+[^140]: Inserted by No I of the O of 19 May 2021, in force since 26 May 2021 (AS 2021 281).
+[^141]: Inserted by Annex 5 No 1 of the O of 4 May 2022 on In Vitro Diagnostic Medical Devices, in force since 26 May 2022 (AS 2022 291).
+[^142]: See the footnote to Art. 4 para. 1 let. f.
+[^143]: Inserted by No I of the O of 19 May 2021 (AS 2021 281). Repealed by Annex 5 No 1 of the O of 4 May 2022 on In Vitro Diagnostic Medical Devices, with effect from 26 Mai 2022 (AS 2022 291).
+[^144]: Repealed by Annex 5 No 1 of the O of 4 May 2022 on In Vitro Diagnostic Medical Devices, with effect from 26 May 2022 (AS 2022 291).
+[^145]: See the footnote to Art. 99 no 1.
+[^146]: Repealed by Annex 5 No 1 of the O of 4 May 2022 on In Vitro Diagnostic Medical Devices, with effect from 26 May 2022 (AS 2022 291).
+[^147]: Amended by No I of the O of 19 May 2021, in force since 26 May 2021 (AS 2021 281).
+[^148]: See the footnote to Art. 4 para. 1 let. f.
+[^149]: See the footnote to Art. 99 no 1.
+[^150]: Enters into force at a later date (Art. 110 para. 2).
+[^151]: Repealed by No I of the O of 19 May 2021, with effect from 26 May 2021 (AS 2021 281).
+[^152]: Amended by No I of the O of 19 May 2021, in force since 26 May 2021 (AS 2021 281).
+[^153]: See the footnote to Art. 4 para. 1 let. f.
+[^154]: See the footnote to Art. 4 para. 1 let. f.
+[^155]: See the footnote to Art. 4 para. 1 let. f.
+[^156]: SR 221.112.944
+[^157]: SR 734.5
+[^158]: SR 819.14
+[^159]: SR 817.023.31
+[^160]: SR 810.21
+[^161]: SR 817.0
+[^162]: SR 946.51
+[^163]: SR 235.1
+[^164]: SR 930.11
+[^165]: SR 813.1
+[^166]: SR 813.12
+[^167]: SR 941.20
+[^168]: SR 814.50
+[^169]: SR 813.112.1
+[^170]: See the footnote to Art. 4 para. 1 let. f.
