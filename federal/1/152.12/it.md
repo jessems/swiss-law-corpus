@@ -4,8 +4,8 @@ sr: "152.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/186"
 title: "Regolamento del Tribunale penale federale del 17 gennaio 2006 concernente l'archiviazione"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/186/20070101/it/xml/fedlex-data-admin-ch-eli-cc-2006-186-20070101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/186/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2006-186-20230901-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Regolamento<br>del Tribunale penale federale concernente l’archiviazione
 
-del 17 gennaio 2006 (Stato 1° gennaio 2007)
+del 17 gennaio 2006 (Stato 1° settembre 2023)
 
 Il Tribunale penale federale,
 
@@ -39,9 +39,9 @@ adotta il seguente regolamento:
 
 <sup>2</sup> Sono destinati all’archiviazione i documenti di valore giuridico, politico, economico, storico, sociale o culturale per la storia e l’evoluzione del Tribunale.
 
-###### Art. 3 Incarti penali
+###### Art. 3 Atti procedurali[^3]
 
-<sup>1</sup> Nei procedimenti in cui il Tribunale decide quale autorità di reclamo o in prima istanza gli atti procedurali sono archiviati permanentemente.
+<sup>1</sup> Gli atti procedurali relativi alle decisioni di tutte le corti del Tribunale penale federale sono archiviati permanentemente.[^4]
 
 <sup>2</sup> Il presidente del collegio giudicante può, in un caso concreto, aggiungere ulteriori atti al fascicolo.
 
@@ -51,7 +51,7 @@ Gli incarti concernenti controlli telefonici e inchieste mascherate vengono cons
 
 ###### Art. 5 Atti concernenti il personale e documenti contabili
 
-<sup>1</sup> Gli atti concernenti il personale sono archiviati secondo le disposizioni della legge federale del 19 giugno 1992[^3] sulla protezione dei dati.
+<sup>1</sup> Gli atti concernenti il personale sono archiviati secondo le disposizioni della legge federale del 25 settembre 2020[^5] sulla protezione dei dati.[^6]
 
 <sup>2</sup> I documenti contabili vengono archiviati conformemente alla legislazione federale vigente.
 
@@ -148,9 +148,9 @@ La domanda deve contenere:
 
 # Sezione 4: Rimedi giuridici, tasse, entrata in vigore
 
-###### Art. 18[^4] Ricorso
+###### Art. 18[^7] Ricorso
 
-Le possibilità di ricorso sono disciplinate dagli articoli 82–89 della legge del 17 giugno 2005[^5] sul Tribunale federale.
+Le possibilità di ricorso sono disciplinate dagli articoli 82–89 della legge del 17 giugno 2005[^8] sul Tribunale federale.
 
 ###### Art. 19 Tasse
 
@@ -158,7 +158,7 @@ Le possibilità di ricorso sono disciplinate dagli articoli 82–89 della legge 
 
 <sup>2</sup> I costi di prestazioni ulteriori, come pure della riproduzione di documenti, sono fatturati in base al dispendio di tempo e di materiale.
 
-<sup>3</sup> Per il rimanente è applicabile per analogia l’ordinanza del 24 agosto 1994[^6] sulle tasse amministrative del Tribunale federale.
+<sup>3</sup> Per il rimanente è applicabile per analogia l’ordinanza del 24 agosto 1994[^9] sulle tasse amministrative del Tribunale federale.
 
 ###### Art. 20 Entrata in vigore
 
@@ -166,7 +166,10 @@ Il presente regolamento entra retroattivamente in vigore il 1° gennaio 2006.
 
 [^1]: RS 152.1
 [^2]: RS 152.11
-[^3]: RS 235.1
-[^4]: Nuovo testo giusta il n. I dell’O del TPF del 29 ago. 2006, in vigore dal 1° gen. 2007 (RU 2006 4457).
-[^5]: RS 173.110
-[^6]: RS 173.118.2
+[^3]: Nuovo testo giusta il n. I dell’O del TPF del 9 mar. 2023, in vigore dal 1° set. 2023 (RU 2023 209).
+[^4]: Nuovo testo giusta il n. I dell’O del TPF del 9 mar. 2023, in vigore dal 1° set. 2023 (RU 2023 209).
+[^5]: RS 235.1
+[^6]: Nuovo testo giusta il n. I dell’O del TPF del 9 mar. 2023, in vigore dal 1° set. 2023 (RU 2023 209).
+[^7]: Nuovo testo giusta il n. I dell’O del TPF del 29 ago. 2006, in vigore dal 1° gen. 2007 (RU 2006 4457).
+[^8]: RS 173.110
+[^9]: RS 173.118.2
