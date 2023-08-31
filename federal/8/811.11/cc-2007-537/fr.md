@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/537"
 title: "Loi fédérale du 23 juin 2006 sur les professions médicales universitaires (Loi sur les professions médicales, LPMéd)"
 short: "LPMéd"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-537-20220101-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2007-537-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les professions médicales universitaires<sup>[^1]</sup
 
 (Loi sur les professions médicales, LPMéd)
 
-du 23 juin 2006 (Etat le 1<sup>er</sup> janvier 2022)
+du 23 juin 2006 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -615,38 +615,38 @@ La Commission des professions médicales a les tâches et les compétences suiva
 
 <sup>2</sup> Ce registre sert à l’information et à la protection des patients, à l’assurance qualité, à des fins statistiques, à l’établissement de la démographie médicale et à l’information de services étrangers. En outre, il a pour but de simplifier les procédures nécessaires à l’octroi d’une autorisation de pratiquer et de permettre aux cantons d’échanger des informations sur l’existence de mesures disciplinaires.[^86]
 
-<sup>3</sup> Le registre contient les données nécessaires pour atteindre les buts visés à l’al. 2. En font aussi partie les données sensibles au sens de l’art. 3, let. c, de la loi fédérale du 19 juin 1992 sur la protection des données[^87].
+<sup>3</sup> Le registre contient les données nécessaires pour atteindre les buts visés à l’al. 2. En font aussi partie les données sensibles au sens de l’art. 5, let. c, de la loi fédérale du 25 septembre 2020 sur la protection des données[^87].[^88]
 
-<sup>4</sup> Le registre contient notamment les informations nécessaires aux cantons et aux organes fédéraux dans le cadre de l’application de la loi fédérale du 18 mars 1994 sur l’assurance-maladie[^88].
+<sup>4</sup> Le registre contient notamment les informations nécessaires aux cantons et aux organes fédéraux dans le cadre de l’application de la loi fédérale du 18 mars 1994 sur l’assurance-maladie[^89].
 
-<sup>4bis</sup> …[^89]
+<sup>4bis</sup> …[^90]
 
 <sup>5</sup> Le Conseil fédéral édicte des dispositions sur les données personnelles contenues dans le registre et les modalités de leur traitement.
 
-###### Art. 52 Obligation de notifier[^90]
+###### Art. 52 Obligation de notifier[^91]
 
 <sup>1</sup>
 
 Les autorités cantonales compétentes notifient sans retard au DFI:
 
 - a. tout octroi, refus, retrait ou modification d’une autorisation de pratiquer, sous propre responsabilité professionnelle, notamment toute restriction à l’exercice de la profession ainsi que toute mesure disciplinaire qu’elles ordonnent en vertu de l’al. 43;
-- b. toute mesure disciplinaire fondée sur le droit cantonal et ordonnée contre une personne exerçant une profession médicale universitaire soumise à la présente loi.[^91]
+- b. toute mesure disciplinaire fondée sur le droit cantonal et ordonnée contre une personne exerçant une profession médicale universitaire soumise à la présente loi.[^92]
 
 <sup>2</sup> Les organisations responsables d’une filière de formation postgrade annoncent tout octroi d’un titre postgrade fédéral.
 
-###### Art. 53[^92] Communication de données
+###### Art. 53[^93] Communication de données
 
 <sup>1</sup> Les données concernant les mesures disciplinaires ainsi que les raisons du refus de l’autorisation ou de son retrait en vertu de l’art. 38, al. 1, ne peuvent être consultées que par les autorités chargées d’octroyer les autorisations de pratiquer et par les autorités de surveillance.
 
 <sup>2</sup> L’OFSP communique aux autorités chargées des procédures disciplinaires en cours, à leur demande, des renseignements sur les données concernant les restrictions levées et les interdictions temporaires de pratiquer signalées par la mention «radié».
 
-<sup>3</sup> Le numéro AVS n’est pas accessible au public; il est accessible uniquement au service chargé de la tenue du registre et aux autorités cantonales chargées de l’octroi des autorisations de pratiquer.[^93]
+<sup>3</sup> Le numéro AVS n’est pas accessible au public; il est accessible uniquement au service chargé de la tenue du registre et aux autorités cantonales chargées de l’octroi des autorisations de pratiquer.[^94]
 
 <sup>4</sup> Toutes les autres données sont accessibles au public en ligne.
 
 <sup>5</sup> Le Conseil fédéral peut prévoir que certaines données sont accessibles uniquement sur demande s’il n’est pas dans l’intérêt de la santé publique qu’elles soient accessibles au public en ligne.
 
-###### Art. 54[^94] Radiation et élimination d’inscriptions dans le registre
+###### Art. 54[^95] Radiation et élimination d’inscriptions dans le registre
 
 <sup>1</sup> L’inscription de restrictions est éliminée du registre cinq ans après leur levée.
 
@@ -666,7 +666,7 @@ Les autorités cantonales compétentes notifient sans retard au DFI:
 
 <sup>1</sup>
 
-Les organisations responsables des filières de formation postgrade accréditées prennent, en se conformant à la loi fédérale du 20 décembre 1968 sur la procédure administrative[^95], des décisions sur:
+Les organisations responsables des filières de formation postgrade accréditées prennent, en se conformant à la loi fédérale du 20 décembre 1968 sur la procédure administrative[^96], des décisions sur:
 
 - a. la validation de périodes de formation postgrade;
 - b. l’admission à l’examen final;
@@ -674,13 +674,13 @@ Les organisations responsables des filières de formation postgrade accréditée
 - d. l’octroi de titres postgrades;
 - e. la reconnaissance d’établissements de formation postgrade.
 
-<sup>2</sup> Sur demande du requérant, elles prennent une décision concernant l’admission dans une filière de formation postgrade accréditée.[^96]
+<sup>2</sup> Sur demande du requérant, elles prennent une décision concernant l’admission dans une filière de formation postgrade accréditée.[^97]
 
 ###### Art. 56 Modalités de la consultation des dossiers d’examen
 
 Afin de garantir la confidentialité des épreuves d’examen dans les professions médicales, la remise des dossiers d’examen peut être refusée, la production de copies ou de doubles interdite et la durée de la consultation des dossiers restreinte.
 
-###### Art. 57[^97]
+###### Art. 57[^98]
 
 ## Section 2 Dispositions pénales
 
@@ -690,7 +690,7 @@ Est punie d’une amende toute personne:
 
 - a. qui prétend être titulaire d’un diplôme ou d’un titre postgrade régi par la présente loi alors qu’elle ne l’a pas obtenu régulièrement;
 - b. qui utilise une dénomination faisant croire à tort qu’elle a terminé une formation universitaire ou une formation postgrade régie par la présente loi;
-- c.[^98] qui emploie un professionnel de la santé exerçant une profession médicale sans être inscrit au registre.
+- c.[^99] qui emploie un professionnel de la santé exerçant une profession médicale sans être inscrit au registre.
 
 # Chapitre 9 Dispositions finales
 
@@ -708,7 +708,7 @@ Le Conseil fédéral édicte les dispositions d’exécution.
 
 ###### Art. 61
 
-La loi fédérale du 19 décembre 1877 concernant l’exercice des professions de médecin, de pharmacien et de vétérinaire dans la Confédération suisse[^99] est abrogée.
+La loi fédérale du 19 décembre 1877 concernant l’exercice des professions de médecin, de pharmacien et de vétérinaire dans la Confédération suisse[^100] est abrogée.
 
 ## Section 3 Dispositions transitoires
 
@@ -740,15 +740,15 @@ La loi fédérale du 19 décembre 1877 concernant l’exercice des professions d
 
 ###### Art. 65 Titres postgrades fédéraux
 
-<sup>1</sup> Les titulaires d’un diplôme fédéral de médecin qui, le 1<sup>er</sup> juin 2002, étaient au bénéfice d’une autorisation cantonale de pratiquer à titre indépendant restent autorisés à exercer leur profession sous leur propre responsabilité professionnelle sur tout le territoire suisse sans titre postgrade fédéral. Ceux qui n’avaient pas obtenu de titre postgrade avant cette date obtiennent un titre correspondant à leur formation postgrade pratique et théorique.[^100]
+<sup>1</sup> Les titulaires d’un diplôme fédéral de médecin qui, le 1<sup>er</sup> juin 2002, étaient au bénéfice d’une autorisation cantonale de pratiquer à titre indépendant restent autorisés à exercer leur profession sous leur propre responsabilité professionnelle sur tout le territoire suisse sans titre postgrade fédéral. Ceux qui n’avaient pas obtenu de titre postgrade avant cette date obtiennent un titre correspondant à leur formation postgrade pratique et théorique.[^101]
 
-<sup>1bis</sup> Les titulaires d’un diplôme fédéral de pharmacien qui, lors de l’entrée en vigueur de la modification du 20 mars 2015, étaient au bénéfice d’une autorisation cantonale de pratiquer à titre indépendant restent autorisés à exercer sur tout le territoire suisse leur profession, sous leur propre responsabilité professionnelle sans titre postgrade fédéral. Ceux qui n’avaient pas obtenu de titre postgrade avant cette date obtiennent un titre correspondant à leur formation postgrade pratique et théorique.[^101]
+<sup>1bis</sup> Les titulaires d’un diplôme fédéral de pharmacien qui, lors de l’entrée en vigueur de la modification du 20 mars 2015, étaient au bénéfice d’une autorisation cantonale de pratiquer à titre indépendant restent autorisés à exercer sur tout le territoire suisse leur profession, sous leur propre responsabilité professionnelle sans titre postgrade fédéral. Ceux qui n’avaient pas obtenu de titre postgrade avant cette date obtiennent un titre correspondant à leur formation postgrade pratique et théorique.[^102]
 
 <sup>2</sup> Le Conseil fédéral règle les modalités.
 
 ###### Art. 66 Chiropraticiens
 
-<sup>1</sup> Les personnes qui, à l’entrée en vigueur de la présente loi, sont au bénéfice d’une autorisation cantonale d’exercer à titre indépendant la profession de chiropraticien restent autorisées à exercer la profession de chiropraticien sous leur propre responsabilité professionnelle sur tout le territoire suisse sans titre postgrade fédéral ni diplôme fédéral.[^102]
+<sup>1</sup> Les personnes qui, à l’entrée en vigueur de la présente loi, sont au bénéfice d’une autorisation cantonale d’exercer à titre indépendant la profession de chiropraticien restent autorisées à exercer la profession de chiropraticien sous leur propre responsabilité professionnelle sur tout le territoire suisse sans titre postgrade fédéral ni diplôme fédéral.[^103]
 
 <sup>2</sup> Si le Conseil fédéral use de la compétence que l’art. 2, al. 2, lui accorde, il règle le statut des personnes qui exercent déjà la profession nouvellement soumise à la présente loi.
 
@@ -758,7 +758,7 @@ La loi fédérale du 19 décembre 1877 concernant l’exercice des professions d
 
 <sup>2</sup> Une interdiction temporaire ou définitive de pratiquer sous propre responsabilité professionnelle peut être prononcée pour des actes antérieurs à l’entrée en vigueur de la présente loi qui constituent une violation du devoir professionnel visé à l’art. 40, let. a, si cette mesure répond à un motif impérieux de santé publique.
 
-###### Art. 67a[^103] Dispositions transitoires de la modification du 20 mars 2015
+###### Art. 67a[^104] Dispositions transitoires de la modification du 20 mars 2015
 
 <sup>1</sup> Les personnes qui, avant l’entrée en vigueur de la modification du 20 mars 2015, exerçaient leur profession, sous leur propre responsabilité professionnelle, sans être indépendantes au sens de l’ancien droit et sans être tenues de disposer d’une autorisation de pratiquer en vertu du droit cantonal, peuvent continuer à exercer leur profession sans autorisation au sens de la présente loi pendant cinq ans au plus après l’entrée en vigueur de la modification du 20 mars 2015.
 
@@ -766,13 +766,13 @@ La loi fédérale du 19 décembre 1877 concernant l’exercice des professions d
 
 <sup>3</sup> Toute personne exerçant une profession médicale universitaire au moment de l’entrée en vigueur de la modification du 20 mars 2015 doit, dans les deux ans suivant la date de cette entrée en vigueur, déposer une demande pour que ses connaissance linguistiques soient inscrites au registre.
 
-###### Art. 67b[^104] Dispositions transitoires relatives à la modification du 30 septembre 2016
+###### Art. 67b[^105] Dispositions transitoires relatives à la modification du 30 septembre 2016
 
 <sup>1</sup> Les autorisations de pratiquer sous propre responsabilité professionnelle dans un service public cantonal ou communal qui ont été octroyées en conformité avec le droit cantonal avant l’entrée en vigueur de la présente modification conservent leur validité dans le canton en question.
 
 <sup>2</sup> Les personnes qui, avant l’entrée en vigueur de la présente modification, n’avaient pas besoin d’une autorisation en vertu du droit cantonal pour exercer leur profession sous leur propre responsabilité professionnelle dans un service public cantonal ou communal doivent être titulaires d’une autorisation au sens de la présente loi au plus tard cinq ans après l’entrée en vigueur de la présente modification.
 
-<sup>3</sup> ...[^105]
+<sup>3</sup> ...[^106]
 
 ## Section 4 Référendum et entrée en vigueur
 
@@ -782,7 +782,7 @@ La loi fédérale du 19 décembre 1877 concernant l’exercice des professions d
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur[^106]: 1<sup>er</sup> septembre 2007<br>Art. 35 et 51 à 54: 1<sup>er</sup> septembre 2008
+Date de l’entrée en vigueur[^107]: 1<sup>er</sup> septembre 2007<br>Art. 35 et 51 à 54: 1<sup>er</sup> septembre 2008
 
 [^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -871,22 +871,23 @@ Date de l’entrée en vigueur[^106]: 1<sup>er</sup> septembre 2007<br>Art. 35 e
 [^85]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
 [^86]: Nouvelle teneur de la phrase selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
 [^87]: RS 235.1
-[^88]: RS 832.10
-[^89]: Introduit par le ch. I de la LF du 20 mars 2015 (RO 2015 5081; FF 2013 5583). Abrogé par l’annexe ch. 23 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), avec effet au 1er janv. 2022 (RO 2021 758; FF 2019 6955).
-[^90]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
+[^88]: Nouvelle teneur selon l’annexe 1 ch. II 71 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^89]: RS 832.10
+[^90]: Introduit par le ch. I de la LF du 20 mars 2015 (RO 2015 5081; FF 2013 5583). Abrogé par l’annexe ch. 23 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), avec effet au 1er janv. 2022 (RO 2021 758; FF 2019 6955).
 [^91]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
-[^92]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
-[^93]: Nouvelle teneur selon l’annexe ch. 23 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955).
-[^94]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
-[^95]: RS 172.021
-[^96]: Introduit par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5081; FF 2013 5583).
-[^97]: Abrogé par l’annexe ch. II 6 de la LF du 30 sept. 2011 sur l’encouragement et la coordination des hautes écoles, avec effet au 1er janv. 2015 (RO 2014 4103;FF 2009 4067).
-[^98]: Introduite par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
-[^99]: [RS 4 303; RO 2000 1891 ch. III 1, 2002 701 ch. I 3, 2006 2197 annexe ch. 88]
-[^100]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
-[^101]: Introduit par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
-[^102]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
-[^103]: Introduit par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
-[^104]: Introduit par l’annexe ch. 4 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
-[^105]: Entre en vigueur ultérieurement.
-[^106]: ACF du 27 juin 2007
+[^92]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
+[^93]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
+[^94]: Nouvelle teneur selon l’annexe ch. 23 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955).
+[^95]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
+[^96]: RS 172.021
+[^97]: Introduit par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5081; FF 2013 5583).
+[^98]: Abrogé par l’annexe ch. II 6 de la LF du 30 sept. 2011 sur l’encouragement et la coordination des hautes écoles, avec effet au 1er janv. 2015 (RO 2014 4103;FF 2009 4067).
+[^99]: Introduite par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
+[^100]: [RS 4 303; RO 2000 1891 ch. III 1, 2002 701 ch. I 3, 2006 2197 annexe ch. 88]
+[^101]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
+[^102]: Introduit par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
+[^103]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
+[^104]: Introduit par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
+[^105]: Introduit par l’annexe ch. 4 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
+[^106]: Entre en vigueur ultérieurement.
+[^107]: ACF du 27 juin 2007
