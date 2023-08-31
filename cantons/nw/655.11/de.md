@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "655.11"
 title: "Einführungsverordnung zur Bundesgesetzgebung über die Luftfahrt"
 lang: "de"
-version: "2019-07-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/655.11/versions/787/show_as_json"
+version: "2023-09-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/655.11/versions/1142/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13780"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsverordnung<br>zur Bundesgesetzgebung über die Luftfahrt
 
 (Kantonale Luftfahrtsverordnung, kLFV)
 
-vom 13.05.2019 (Stand 01.07.2019)
+vom 13.05.2019 (Stand 01.09.2023)
 
 Der Regierungsrat von Nidwalden,
 
@@ -57,9 +57,9 @@ beschliesst:
 - 1. die allfällige Weiterleitung von Einsprachen an das BAZL im Sicherheitszonenplanverfahren (Art. 43 Abs. 2 LFG[^9]);
 - 2. die Absprache mit den Flugbetriebsunternehmen betreffend Aussenlandungen zu Arbeitszwecken in Wohngebieten (Art. 8 Abs. 2 LFG i.V.m. Art. 31 Abs. 1 AuLaV[^10]).
 
-###### § 4 Amt für Wald und Energie
+###### § 4 Amt für Wald und Naturgefahren \*
 
-<sup>1</sup> Das Amt für Wald und Energie ist die Kontaktstelle im Sinne von Art. 59 VIL[^11] unterstützt das BAZL bei der Erhebung und Prüfung von Daten zu Luftfahrthindernissen.
+<sup>1</sup> Das Amt für Wald und Naturgefahren ist die Kontaktstelle im Sinne von Art. 59 VIL[^11] unterstützt das BAZL bei der Erhebung und Prüfung von Daten zu Luftfahrthindernissen. \*
 
 ###### § 5 Änderung der Regierungsratsverordnung
 
@@ -80,12 +80,16 @@ A 2019, 816
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 13.05.2019 | 01.07.2019 | Erlass | Erstfassung | A 2019, 816 |
+| 16.05.2023 | 01.09.2023 | § 4 | Titel geändert | 2023-018 |
+| 16.05.2023 | 01.09.2023 | § 4 Abs. 1 | geändert | 2023-018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.05.2019 | 01.07.2019 | Erstfassung | A 2019, 816 |
+| § 4 | 16.05.2023 | 01.09.2023 | Titel geändert | 2023-018 |
+| § 4 Abs. 1 | 16.05.2023 | 01.09.2023 | geändert | 2023-018 |
 
 [^1]: SR 748.0
 [^2]: SR 748.01
