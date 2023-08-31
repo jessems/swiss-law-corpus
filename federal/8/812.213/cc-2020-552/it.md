@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/552"
 title: "Ordinanza del 1° luglio 2020 relativa ai dispositivi medici (ODmed)"
 short: "ODmed"
 lang: "it"
-version: "2022-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/552/20220526/it/xml/fedlex-data-admin-ch-eli-cc-2020-552-20220526-it-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/552/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2020-552-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>relativa ai dispositivi medici
 
 (ODmed)
 
-del 1° luglio 2020 (Stato 26 maggio 2022) (Stato 26 maggio 2022)
+del 1° luglio 2020 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -1065,9 +1065,9 @@ Swissmedic è responsabile del sistema d’informazione sui dispositivi medici d
 
 ###### Art. 84 Garanzia della protezione e della sicurezza dei dati
 
-<sup>1</sup> Swissmedic emana un regolamento per il trattamento di cui all’articolo 21 dell’ordinanza del 14 giugno 1993[^122] relativa alla legge federale sulla protezione dei dati (OLPD).
+<sup>1</sup> Swissmedic emana un regolamento per il trattamento di cui all’articolo 6 dell’ordinanza del 31 agosto 2022<sup>[^122]</sup> sulla protezione dei dati (OPDa).[^123]
 
-<sup>2</sup> Al fine di garantire la sicurezza dei dati si applicano gli articoli 20 e 21 OLPD.
+<sup>2</sup> Al fine di garantire la sicurezza dei dati si applicano gli articoli 1–4 e 6 OPDa.[^124]
 
 <sup>3</sup> Il trattamento dei dati deve essere verbalizzato automaticamente.
 
@@ -1088,7 +1088,7 @@ Il sistema d’informazione sui dispositivi medici contiene i seguenti dati:
 
 <sup>2</sup> Il sistema d’informazione sui dispositivi medici contiene dati personali, sempre che ciò sia necessario a raccogliere e trattare le informazioni.
 
-###### Art. 86[^123] Scambio di dati con altri sistemi d’informazione
+###### Art. 86[^125] Scambio di dati con altri sistemi d’informazione
 
 Il sistema d’informazione sui dispositivi medici può ricevere e inviare i dati di cui all’articolo 85 da e verso la banca dati europea dei dispositivi medici e da e verso i sistemi elettronici cantonali.
 
@@ -1112,7 +1112,7 @@ I dati personali di cui all’articolo 85 capoverso 2 sono conservati in una for
 
 Swissmedic può pubblicare nel sistema d’informazione sui dispositivi medici segnatamente quanto segue:
 
-- a. i dati sui dispositivi conformemente all’allegato VI parte B UE-MDR[^124];
+- a. i dati sui dispositivi conformemente all’allegato VI parte B UE-MDR[^126];
 - b. le informazioni relative agli operatori economici e ai dispositivi di cui all’allegato VI parte A UE-MDR;
 - c. le informazioni generali di cui all’articolo 35 paragrafo 7 UE-MDR sulle proprie misure che disciplinano la valutazione, la designazione e la notifica degli organismi di valutazione della conformità e per la sorveglianza degli organismi designati, nonché sulle modifiche che hanno un impatto significativo su tali compiti;
 - d. le sintesi redatte secondo l’articolo 44 paragrafo 12 UE-MDR del rapporto annuale sulle attività di sorveglianza e le valutazioni in loco;
@@ -1127,9 +1127,9 @@ Swissmedic può pubblicare nel sistema d’informazione sui dispositivi medici s
 
 I dati diversi dai dati personali possono essere utilizzati per la valutazione indipendente della sicurezza e della prestazione a lungo termine dei dispositivi o della tracciabilità dei dispositivi impiantabili.
 
-###### Art. 92 Applicabilità della legge federale sulla protezione dei dati
+###### Art. 92[^127] Applicabilità della legge federale sulla protezione dei dati
 
-Qualsiasi trattamento dei dati effettuato nel sistema d’informazione sui dispositivi medici deve essere conforme alla legge federale del 19 giugno 1992[^125] sulla protezione dei dati.
+Qualsiasi trattamento dei dati effettuato nel sistema d’informazione sui dispositivi medici deve essere conforme alla legge federale del 25 settembre 2020[^128] sulla protezione dei dati.
 
 # Capitolo 11: Disposizioni finali
 
@@ -1147,13 +1147,13 @@ Swissmedic informa sul proprio sito Internet sugli atti della Commissione europe
 
 ###### Art. 95 Armonizzazione dell’esecuzione
 
-<sup>1</sup> Nell’esecuzione della presente ordinanza Swissmedic osserva gli atti d’esecuzione emanati dalla Commissione europea sulla base dell’UE-MDR[^126].
+<sup>1</sup> Nell’esecuzione della presente ordinanza Swissmedic osserva gli atti d’esecuzione emanati dalla Commissione europea sulla base dell’UE-MDR[^129].
 
-<sup>2</sup> I regolamenti (UE) n. 207/2012[^127] e n. 722/2012[^128] restano applicabili fino a quando sono abrogati nell’UE da atti d’esecuzione emanati dalla Commissione europea sulla base dell’UE-MDR.
+<sup>2</sup> I regolamenti (UE) n. 207/2012[^130] e n. 722/2012[^131] restano applicabili fino a quando sono abrogati nell’UE da atti d’esecuzione emanati dalla Commissione europea sulla base dell’UE-MDR.
 
 ###### Art. 96 Collaborazione con la Commissione europea e con le autorità degli Stati contraenti
 
-<sup>1</sup> Swissmedic, gli organismi designati, gli operatori economici secondo l’articolo 47 LATer, nonché i prestatori di servizi della società dell’informazione, collaborano con la Commissione europea e con le autorità degli Stati contraenti, per quanto lo preveda un accordo internazionale.[^129]
+<sup>1</sup> Swissmedic, gli organismi designati, gli operatori economici secondo l’articolo 47 LATer, nonché i prestatori di servizi della società dell’informazione, collaborano con la Commissione europea e con le autorità degli Stati contraenti, per quanto lo preveda un accordo internazionale.[^132]
 
 <sup>2</sup> Swissmedic può nominare esperti che siano qualificati nella valutazione degli organismi di valutazione della conformità nel campo dei dispositivi medici.
 
@@ -1165,18 +1165,18 @@ Swissmedic informa sul proprio sito Internet sugli atti della Commissione europe
 
 <sup>2</sup> Swissmedic può incaricare le autorità doganali di trattenere dispositivi per ulteriori chiarimenti e di raccogliere dei campioni.
 
-<sup>3</sup> Swissmedic può comunicare alle autorità doganali informazioni in merito ai procedimenti amministrativi o penali in corso o conclusi e alle sanzioni nell’ambito dell’attività di sorveglianza del mercato.[^130]
+<sup>3</sup> Swissmedic può comunicare alle autorità doganali informazioni in merito ai procedimenti amministrativi o penali in corso o conclusi e alle sanzioni nell’ambito dell’attività di sorveglianza del mercato.[^133]
 
 ###### Art. 98 Laboratori specializzati in Svizzera
 
-<sup>1</sup> I laboratori che intendono operare come laboratori specializzati designati dalla Commissione europea secondo l’articolo 106 paragrafo 7 UE-MDR[^131] possono presentarne richiesta a Swissmedic.
+<sup>1</sup> I laboratori che intendono operare come laboratori specializzati designati dalla Commissione europea secondo l’articolo 106 paragrafo 7 UE-MDR[^134] possono presentarne richiesta a Swissmedic.
 
 <sup>2</sup>
 
 Essi devono dimostrare a Swissmedic in particolare che:
 
 - a. soddisfano i criteri di cui all’articolo 106 paragrafo 8 UE-MDR; e
-- b. sono in grado di assumere, a seconda delle esigenze, i compiti di cui all’articolo 106 paragrafo 10 UE-MDR, tenendo conto delle modifiche a tale disposizione che la Commissione europea apporta mediante atti delegati[^132].
+- b. sono in grado di assumere, a seconda delle esigenze, i compiti di cui all’articolo 106 paragrafo 10 UE-MDR, tenendo conto delle modifiche a tale disposizione che la Commissione europea apporta mediante atti delegati[^135].
 
 <sup>3</sup>
 
@@ -1193,8 +1193,8 @@ I laboratori specializzati devono operare in uno dei seguenti ambiti:
 
 Sono abrogate:
 
-- 1. l’ordinanza del 17 ottobre 2001[^133] relativa ai dispositivi medici;
-- 2. l’ordinanza del 22 giugno 2006[^134] concernente la lista dei dispositivi medici soggetti a prescrizione medica.
+- 1. l’ordinanza del 17 ottobre 2001[^136] relativa ai dispositivi medici;
+- 2. l’ordinanza del 22 giugno 2006[^137] concernente la lista dei dispositivi medici soggetti a prescrizione medica.
 
 ###### Art. 100 Validità dei certificati rilasciati secondo il diritto anteriore
 
@@ -1217,13 +1217,13 @@ Possono continuare a essere immessi in commercio o messi in servizio fino al 26 
 
 ###### Art. 102 Deroghe per dispositivi medici non conformi
 
-Le deroghe concesse da Swissmedic ai sensi dell’articolo 9 capoverso 4 dell’ordinanza del 17 ottobre 2001[^135] relativa ai dispositivi medici continuano a rimanere valide.
+Le deroghe concesse da Swissmedic ai sensi dell’articolo 9 capoverso 4 dell’ordinanza del 17 ottobre 2001[^138] relativa ai dispositivi medici continuano a rimanere valide.
 
 ###### Art. 103 Dispositivi e prodotti con tessuti o cellule devitalizzati di origine umana
 
 <sup>1</sup> I dispositivi con tessuti o cellule devitalizzati di origine umana o loro derivati di cui all’articolo 1 capoverso 3 lettere c numero 2 e d, legittimamente immessi in commercio o messi in servizio prima del 26 maggio 2021, possono continuare a essere messi a disposizione sul mercato o messi in servizio fino al 26 maggio 2025. L’articolo 101 capoverso 2 si applica per analogia.
 
-<sup>2</sup> Fino all’emanazione di una specifica ordinanza in materia, ai prodotti di cui all’articolo 2*a* capoverso 2 LATer si applica l’ordinanza del 17 ottobre 2001[^136] relativa ai dispositivi medici. I prodotti di cui all’articolo 2*a* capoverso 2 LATer legittimamente immessi in commercio prima del 26 maggio 2021 possono continuare a essere messi a disposizione sul mercato o messi in servizio fino all’emanazione di una specifica ordinanza in materia.
+<sup>2</sup> Fino all’emanazione di una specifica ordinanza in materia, ai prodotti di cui all’articolo 2*a* capoverso 2 LATer si applica l’ordinanza del 17 ottobre 2001[^139] relativa ai dispositivi medici. I prodotti di cui all’articolo 2*a* capoverso 2 LATer legittimamente immessi in commercio prima del 26 maggio 2021 possono continuare a essere messi a disposizione sul mercato o messi in servizio fino all’emanazione di una specifica ordinanza in materia.
 
 ###### Art. 104 Apposizione dell’UDI
 
@@ -1234,7 +1234,7 @@ L’UDI di cui all’articolo 17 capoverso 2 deve essere apposto:
 - c. per i dispositivi della classe I: dal 26 maggio 2025;
 - d. per i dispositivi riutilizzabili nei quali l’UDI deve essere apposto sul dispositivo stesso: 2 anni dopo le date indicate alle lettere a–c per la corrispondente classe di dispositivi.
 
-###### Art. 104a[^137] Designazione di un mandatario
+###### Art. 104a[^140] Designazione di un mandatario
 
 <sup>1</sup>
 
@@ -1246,13 +1246,13 @@ Se il fabbricante ha sede in uno Stato UE o SEE o ha dato mandato a una persona 
 
 <sup>2</sup> Per i sistemi e i kit procedurali, la designazione di un mandatario secondo l’articolo 51 capoverso 5 deve avvenire entro il 31 luglio 2022.
 
-###### Art. 104a<sup>bis</sup>[^138] Apposizione delle informazioni sul mandatario
+###### Art. 104a<sup>bis</sup>[^141] Apposizione delle informazioni sul mandatario
 
-Per i dispositivi della classe I nonché i sistemi e kit procedurali che sono stati immessi in commercio secondo il nuovo diritto, le informazioni stabilite nell’allegato I capo III punto 23.2 lettera d UE-MDR[^139] sul mandatario di cui all’articolo 51 capoverso 1 o 5 della presente ordinanza possono essere apposte, fino al 31 luglio 2023, su un documento che accompagna il dispositivo.
+Per i dispositivi della classe I nonché i sistemi e kit procedurali che sono stati immessi in commercio secondo il nuovo diritto, le informazioni stabilite nell’allegato I capo III punto 23.2 lettera d UE-MDR[^142] sul mandatario di cui all’articolo 51 capoverso 1 o 5 della presente ordinanza possono essere apposte, fino al 31 luglio 2023, su un documento che accompagna il dispositivo.
 
-###### Art. 104b[^140]
+###### Art. 104b[^143]
 
-###### Art. 105[^141]
+###### Art. 105[^144]
 
 ###### Art. 106 Prodotti senza destinazione d’uso medica
 
@@ -1260,32 +1260,32 @@ Finché Swissmedic non avrà designato specifiche comuni secondo l’articolo 8 
 
 ###### Art. 107 Organismi di valutazione della conformità
 
-<sup>1</sup> La designazione di organismo di valutazione della conformità secondo la sezione 4 dell’ordinanza del 17 ottobre 2001[^142] relativa ai dispositivi medici non è più valida.
+<sup>1</sup> La designazione di organismo di valutazione della conformità secondo la sezione 4 dell’ordinanza del 17 ottobre 2001[^145] relativa ai dispositivi medici non è più valida.
 
 <sup>2</sup> L’organismo di valutazione della conformità che ha rilasciato i certificati secondo il diritto anteriore continua a essere responsabile dell’appropriata sorveglianza dei dispositivi in questione. È soggetto alla sorveglianza di Swissmedic.
 
 <sup>3</sup> La designazione di organismo di valutazione della conformità secondo la sezione 4*a* dell’ordinanza del 17 ottobre 2001 relativa ai dispositivi medici mantiene la propria validità.
 
-<sup>4</sup> ...[^143]
+<sup>4</sup> ...[^146]
 
-###### Art. 108[^144] Notifica di dispositivi, sistemi e kit procedurali
+###### Art. 108[^147] Notifica di dispositivi, sistemi e kit procedurali
 
 <sup>1</sup>
 
 Fino all’entrata in vigore dell’articolo 17 capoverso 5, alle persone con sede in Svizzera rimangono applicabili i seguenti obblighi di notifica:
 
-- a. ai fabbricanti nonché alle persone che assemblano sistemi o kit procedurali secondo l’articolo 22 paragrafi 1 e 3 UE-MDR[^145]: gli obblighi di notifica di cui all’articolo 6 capoversi 1 e 4 dell’ordinanza del 17 ottobre 2001[^146] relativa ai dispositivi medici;
+- a. ai fabbricanti nonché alle persone che assemblano sistemi o kit procedurali secondo l’articolo 22 paragrafi 1 e 3 UE-MDR[^148]: gli obblighi di notifica di cui all’articolo 6 capoversi 1 e 4 dell’ordinanza del 17 ottobre 2001[^149] relativa ai dispositivi medici;
 - b. alle persone che immettono in commercio dispositivi medici di cui all’articolo 2 capoverso 1 dell’ordinanza del 17 ottobre 2001 relativa ai dispositivi medici: gli obblighi di notifica di cui all’articolo 6 capoversi 3 e 4 dell’ordinanza del 17 ottobre 2001 relativa ai dispositivi medici.
 
-<sup>2</sup> ...[^147]
+<sup>2</sup> ...[^150]
 
-###### Art. 109[^148]
+###### Art. 109[^151]
 
 ###### Art. 110 Entrata in vigore
 
 <sup>1</sup> Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 26 maggio 2021.
 
-<sup>2</sup> Gli articoli 17 capoverso 5 e 108 capoverso 2 entrano in vigore in un secondo tempo.[^149]
+<sup>2</sup> Gli articoli 17 capoverso 5 e 108 capoverso 2 entrano in vigore in un secondo tempo.[^152]
 
 Allegato 1
 
@@ -1306,11 +1306,11 @@ Allegato 2
 
 # Equivalenze terminologiche
 
-Le espressioni qui appresso dell’UE-MDR[^150] hanno nella presente ordinanza gli equivalenti seguenti:
+Le espressioni qui appresso dell’UE-MDR[^153] hanno nella presente ordinanza gli equivalenti seguenti:
 
 | Unione europea | Svizzera |
 |---|---|
-| *a. Espressioni in tedesco* |  |
+| a. Espressioni in tedesco |  |
 | Union | Schweiz |
 | Mitgliedstaat | Schweiz |
 | Drittstaat / Drittland | anderer Staat |
@@ -1326,7 +1326,7 @@ Le espressioni qui appresso dell’UE-MDR[^150] hanno nella presente ordinanza g
 | Aussetzung | Suspendierung |
 | Zurückziehung | Widerruf |
 | Transplantate | Organe |
-| *b. Espressioni in francese* |  |
+| b. Espressioni in francese |  |
 | Union | Suisse |
 | État membre | Suisse |
 | État tiers / pays tiers | autre État |
@@ -1344,7 +1344,7 @@ Le espressioni qui appresso dell’UE-MDR[^150] hanno nella presente ordinanza g
 | autorités | autorités compétentes en vertu du droit suisse |
 | retrait des certificats | révocation des certificats |
 | retrait de la désignation | révocation de la désignation |
-| *c. Espressioni in italiano* |  |
+| c. Espressioni in italiano |  |
 | Unione | Svizzera |
 | Stato Membro | Svizzera |
 | paese terzo | altro Stato |
@@ -1374,7 +1374,7 @@ Allegato 3
 
 ## 1 Diritto UE
 
-Se nella presente ordinanza si rimanda a disposizioni dell’UE-MDR[^151] che, a loro volta, rimandano alle seguenti normative UE, valgono le seguenti versioni:
+Se nella presente ordinanza si rimanda a disposizioni dell’UE-MDR[^154] che, a loro volta, rimandano alle seguenti normative UE, valgono le seguenti versioni:
 
 - 1. 1 Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2021/1962, GU L 400 del 12.11.2021, pag. 16.
 - 1.2 Regolamento (UE) n. 207/2012 della Commissione, del 9 marzo 2012, relativo alle istruzioni per l’uso elettroniche dei dispositivi medici (GU L 72 del 10.3.2012, pag. 28);
@@ -1382,7 +1382,7 @@ Se nella presente ordinanza si rimanda a disposizioni dell’UE-MDR[^151] che, a
 
 ## 2 Diritto Svizzero
 
-Se la presente ordinanza rimanda a disposizioni dell’UE-MDR[^152] che, a loro volta, rimandano alle seguenti normative UE, in luogo di tali normative si applica il seguente diritto svizzero:
+Se la presente ordinanza rimanda a disposizioni dell’UE-MDR[^155] che, a loro volta, rimandano alle seguenti normative UE, in luogo di tali normative si applica il seguente diritto svizzero:
 
 | Diritto UE | Diritto svizzero |
 |---|---|
@@ -1390,21 +1390,21 @@ Se la presente ordinanza rimanda a disposizioni dell’UE-MDR[^152] che, a loro 
 | 2. Regolamento (CE) n. 726/2004 del Parlamento europeo e del Consiglio del 31 marzo 2004 che istituisce procedure comunitarie per l’autorizzazione e la sorveglianza dei medicinali per uso umano e veterinario, e che istituisce l’agenzia europea per i medicinali, GU L 136 del 30.4.2004, pag. 1 | [tab]Legge del 15 dicembre 2000 sugli agenti terapeutici |
 | 3. Regolamento (CE) n. 1394/2007 del Parlamento europeo e del Consiglio, del 13 novembre 2007, sui medicinali per terapie avanzate recante modifica della direttiva 2001/83/CE e del regolamento (CE) n. 726/2004, GU L 324 del 10.12.2007, pag. 121 | [tab]Legge del 15 dicembre 2000 sugli agenti terapeutici |
 | 4. Regolamento (UE) 2017/746 del Parlamento europeo e del Consiglio, del 5 aprile 2017, relativo ai dispositivi medico-diagnostici in vitro e che abroga la direttiva 98/79/CE e la decisione 2010/227/UE della Commissione, GU L 117 del 5.5.2017, pag. 176 | [tab]Legge del 15 dicembre 2000 sugli agenti terapeutici |
-| 5. Direttiva 85/374/CEE del Consiglio del 25 luglio 1985 relativa al ravvicinamento delle disposizioni legislative, regolamentari ed amministrative degli Stati Membri in materia di responsabilità per danno da prodotti difettosi, GU L 210 del 7.8.1985, pag. 29 | [tab]Legge federale del 18 giugno 1993[^153] sulla responsabilità per danno da prodotti |
-| 6. Direttiva 2014/30/UE del Parlamento europeo e del Consiglio, del 26 febbraio 2014, concernente l’armonizzazione delle legislazioni degli Stati membri relative alla compatibilità elettromagnetica (rifusione), GU L 96 del 29.3.2014, pag. 79 | [tab]Ordinanza del 25 novembre 2015[^154] sulla compatibilità elettromagnetica |
-| 7. Direttiva 2006/42/CE del Parlamento europeo e del Consiglio, del 17 maggio 2006, relativa alle macchine e che modifica la direttiva 95/16/CE (rifusione), GU L 157 del 9.6.2006, pag. 24 | [tab]Ordinanza del 2 aprile 2008[^155] sulle macchine |
-| 8. Regolamento (CE) n. 1223/2009 del Parlamento europeo e del Consiglio del 30 novembre 2009, sui prodotti cosmetici, GU L 324 del 22.12.2009, pag. 59 | [tab]Ordinanza del DFI del 16 dicembre 2016[^156] sui cosmetici |
-| 9. Direttiva 2004/23/CE del Parlamento europeo e del Consiglio, del 31 marzo 2004, sulla definizione di norme di qualità e di sicurezza per la donazione, l’approvvigionamento, il controllo, la lavorazione, la conservazione, lo stoccaggio e la distribuzione di tessuti e cellule umani, GU L 102 del 7.4.2004, pag. 48 | [tab]Legge del 15 dicembre 2000 sugli agenti terapeutici e legge dell’8 ottobre 2004[^157] sui trapianti |
+| 5. Direttiva 85/374/CEE del Consiglio del 25 luglio 1985 relativa al ravvicinamento delle disposizioni legislative, regolamentari ed amministrative degli Stati Membri in materia di responsabilità per danno da prodotti difettosi, GU L 210 del 7.8.1985, pag. 29 | [tab]Legge federale del 18 giugno 1993[^156] sulla responsabilità per danno da prodotti |
+| 6. Direttiva 2014/30/UE del Parlamento europeo e del Consiglio, del 26 febbraio 2014, concernente l’armonizzazione delle legislazioni degli Stati membri relative alla compatibilità elettromagnetica (rifusione), GU L 96 del 29.3.2014, pag. 79 | [tab]Ordinanza del 25 novembre 2015[^157] sulla compatibilità elettromagnetica |
+| 7. Direttiva 2006/42/CE del Parlamento europeo e del Consiglio, del 17 maggio 2006, relativa alle macchine e che modifica la direttiva 95/16/CE (rifusione), GU L 157 del 9.6.2006, pag. 24 | [tab]Ordinanza del 2 aprile 2008[^158] sulle macchine |
+| 8. Regolamento (CE) n. 1223/2009 del Parlamento europeo e del Consiglio del 30 novembre 2009, sui prodotti cosmetici, GU L 324 del 22.12.2009, pag. 59 | [tab]Ordinanza del DFI del 16 dicembre 2016[^159] sui cosmetici |
+| 9. Direttiva 2004/23/CE del Parlamento europeo e del Consiglio, del 31 marzo 2004, sulla definizione di norme di qualità e di sicurezza per la donazione, l’approvvigionamento, il controllo, la lavorazione, la conservazione, lo stoccaggio e la distribuzione di tessuti e cellule umani, GU L 102 del 7.4.2004, pag. 48 | [tab]Legge del 15 dicembre 2000 sugli agenti terapeutici e legge dell’8 ottobre 2004[^160] sui trapianti |
 | 10. Direttiva 2002/98/CE del Parlamento europeo e del Consiglio, del 27 gennaio 2003, che stabilisce norme di qualità e di sicurezza per la raccolta, il controllo, la lavorazione, la conservazione e la distribuzione del sangue umano e dei suoi componenti e che modifica la direttiva 2001/83/CE, GU L 33 dell’8.2.2003, pag. 30 | [tab]Legge del 15 dicembre 2000 sugli agenti terapeutici e legge dell’8 ottobre 2004 sui trapianti |
-| 11. Regolamento (CE) n. 178/2002 del Parlamento europeo e del Consiglio, del 28 gennaio 2002, che stabilisce i principi e i requisiti generali della legislazione alimentare, istituisce l’Autorità europea per la sicurezza alimentare e fissa procedure nel campo della sicurezza alimentare, GU L 31 del 1.2.2002, pag. 1 | [tab]Legge del 20 giugno 2014[^158] sulle derrate alimentari |
-| 12. Regolamento (UE) n. 1025/2012 del Parlamento europeo e del Consiglio, del 25 ottobre 2012, sulla normazione europea, che modifica le direttive 89/686/CEE e 93/15/CEE del Consiglio nonché le direttive 94/9/CE, 94/25/CE, 95/16/CE, 97/23/CE, 98/34/CE, 2004/22/CE, 2007/23/CE, 2009/23/CE e 2009/105/CE del Parlamento europeo e del Consiglio e che abroga la decisione 87/95/CEE del Consiglio e la decisione n. 1673/2006/CE del Parlamento europeo e del Consiglio, GU L 316 del 14.11.2012, pag. 12 | [tab]Legge del 15 dicembre 2000 sugli agenti terapeutici e legge federale del 6 ottobre 1995[^159] sugli ostacoli tecnici al commercio |
-| 13. Regolamento (CE) n. 45/2001 del Parlamento europeo e del Consiglio, del 18 dicembre 2000, concernente la tutela delle persone fisiche in relazione al trattamento dei dati personali da parte delle istituzioni e degli organismi comunitari, nonché la libera circolazione di tali dati, GU L 8 del 12.1.2001, pag. 1 | [tab]Legge federale del 19 giugno 1992[^160] sulla protezione dei dati |
-| 14. Regolamento (CE) n. 765/2008 del Parlamento europeo e del Consiglio, del 9 luglio 2008, che pone norme in materia di accreditamento e vigilanza del mercato per quanto riguarda la commercializzazione dei prodotti e che abroga il regolamento (CEE) n. 339/93, GU L 218 del 13.8.2008, pag. 30 | [tab]Legge federale del 6 ottobre 1995 sugli ostacoli tecnici al commercio e legge federale del 12 giugno 2009[^161] sulla sicurezza dei prodotti |
-| 15. Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1 | [tab]Legge del 15 dicembre 2000[^162] sui prodotti chimici |
-| 16. Regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio, del 22 maggio 2012, relativo alla messa a disposizione sul mercato e all’uso dei biocidi, GU L 167 del 27.6.2012, pag. 1 | [tab]Ordinanza del 18 maggio 2005[^163] sui biocidi |
-| 17. Direttiva 80/181/CEE del Consiglio, del 20 dicembre 1979, per il ravvicinamento delle legislazioni degli Stati Membri relative alle unità di misura che abroga la direttiva 71/354/CEE, GU L 39 del 15.2.1980, pag. 40 | [tab]Legge federale del 17 giugno 2011[^164] sulla metrologia |
-| 18. Direttiva 2013/59/Euratom del Consiglio, del 5 dicembre 2013, che stabilisce norme fondamentali di sicurezza relative alla protezione contro i pericoli derivanti dall’esposizione alle radiazioni ionizzanti, e che abroga le direttive 89/618/Euratom, 90/641/Euratom, 96/29/Euratom, 97/43/Euratom e 2003/122/Euratom, GU L 13 del 17.1.2014, pag. 1 | [tab]Legge federale del 22 marzo 1991[^165] sulla radioprotezione |
-| 19. Direttiva 2004/10/CE del Parlamento europeo e del Consiglio, dell’11 febbraio 2004, concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative relative all’applicazione dei principi di buona pratica di laboratorio e al controllo della loro applicazione per le prove sulle sostanze chimiche, GU L 50 del 20.2.2004, pag. 44 | [tab]Ordinanza del 18 maggio 2005[^166] <br>sulla buona prassi di laboratorio |
+| 11. Regolamento (CE) n. 178/2002 del Parlamento europeo e del Consiglio, del 28 gennaio 2002, che stabilisce i principi e i requisiti generali della legislazione alimentare, istituisce l’Autorità europea per la sicurezza alimentare e fissa procedure nel campo della sicurezza alimentare, GU L 31 del 1.2.2002, pag. 1 | [tab]Legge del 20 giugno 2014[^161] sulle derrate alimentari |
+| 12. Regolamento (UE) n. 1025/2012 del Parlamento europeo e del Consiglio, del 25 ottobre 2012, sulla normazione europea, che modifica le direttive 89/686/CEE e 93/15/CEE del Consiglio nonché le direttive 94/9/CE, 94/25/CE, 95/16/CE, 97/23/CE, 98/34/CE, 2004/22/CE, 2007/23/CE, 2009/23/CE e 2009/105/CE del Parlamento europeo e del Consiglio e che abroga la decisione 87/95/CEE del Consiglio e la decisione n. 1673/2006/CE del Parlamento europeo e del Consiglio, GU L 316 del 14.11.2012, pag. 12 | [tab]Legge del 15 dicembre 2000 sugli agenti terapeutici e legge federale del 6 ottobre 1995[^162] sugli ostacoli tecnici al commercio |
+| 13. Regolamento (CE) n. 45/2001 del Parlamento europeo e del Consiglio, del 18 dicembre 2000, concernente la tutela delle persone fisiche in relazione al trattamento dei dati personali da parte delle istituzioni e degli organismi comunitari, nonché la libera circolazione di tali dati, GU L 8 del 12.1.2001, pag. 1 | [tab]Legge federale del 25 settembre 2020[^163] sulla protezione dei dati |
+| 14. Regolamento (CE) n. 765/2008 del Parlamento europeo e del Consiglio, del 9 luglio 2008, che pone norme in materia di accreditamento e vigilanza del mercato per quanto riguarda la commercializzazione dei prodotti e che abroga il regolamento (CEE) n. 339/93, GU L 218 del 13.8.2008, pag. 30 | [tab]Legge federale del 6 ottobre 1995 sugli ostacoli tecnici al commercio e legge federale del 12 giugno 2009[^164] sulla sicurezza dei prodotti |
+| 15. Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1 | [tab]Legge del 15 dicembre 2000[^165] sui prodotti chimici |
+| 16. Regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio, del 22 maggio 2012, relativo alla messa a disposizione sul mercato e all’uso dei biocidi, GU L 167 del 27.6.2012, pag. 1 | [tab]Ordinanza del 18 maggio 2005[^166] sui biocidi |
+| 17. Direttiva 80/181/CEE del Consiglio, del 20 dicembre 1979, per il ravvicinamento delle legislazioni degli Stati Membri relative alle unità di misura che abroga la direttiva 71/354/CEE, GU L 39 del 15.2.1980, pag. 40 | [tab]Legge federale del 17 giugno 2011[^167] sulla metrologia |
+| 18. Direttiva 2013/59/Euratom del Consiglio, del 5 dicembre 2013, che stabilisce norme fondamentali di sicurezza relative alla protezione contro i pericoli derivanti dall’esposizione alle radiazioni ionizzanti, e che abroga le direttive 89/618/Euratom, 90/641/Euratom, 96/29/Euratom, 97/43/Euratom e 2003/122/Euratom, GU L 13 del 17.1.2014, pag. 1 | [tab]Legge federale del 22 marzo 1991[^168] sulla radioprotezione |
+| 19. Direttiva 2004/10/CE del Parlamento europeo e del Consiglio, dell’11 febbraio 2004, concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative relative all’applicazione dei principi di buona pratica di laboratorio e al controllo della loro applicazione per le prove sulle sostanze chimiche, GU L 50 del 20.2.2004, pag. 44 | [tab]Ordinanza del 18 maggio 2005[^169] <br>sulla buona prassi di laboratorio |
 | 20. Direttiva 90/385/CEE del Consiglio, del 20 giugno 1990, per il ravvicinamento delle legislazioni degli Stati Membri relative ai dispositivi medici impiantabili attivi, GU L 189 del 20.7.1990, pag. 17. | [tab]Ordinanza relativa ai dispositivi medici del 17 ottobre 2001 |
 | 21. Direttiva 93/42/CEE del Consiglio, del 14 giugno 1993, concernente i dispositivi medici, GU L 169 del 12.7.1993, pag. 1. | [tab]Ordinanza relativa ai dispositivi medici del 17 ottobre 2001 |
 
@@ -1412,7 +1412,7 @@ Allegato 4
 
 (art. 4 cpv. 2, 17 cpv. 4, 19 cpv. 1 lett. c, 20 cpv. 1, 23, 25 cpv. 3, 29 cpv. 2, 45 cpv. 2, 46 cpv. 3, 47 cpv. 1 e 98 cpv. 2 lett. b)
 
-# Atti della Commissione europea direttamente applicabili secondo l’UE-MDR[^167]
+# Atti della Commissione europea direttamente applicabili secondo l’UE-MDR[^170]
 
 Nell’applicazione della presente ordinanza gli atti emanati sulla base delle disposizioni dell’UE-MDR sotto elencate sono direttamente applicabili in Svizzera nella rispettiva versione vincolante per gli Stati membri dell’UE:
 
@@ -1580,48 +1580,51 @@ I dispositivi a lunga permanenza possono essere utilizzati da infermieri diploma
 [^120]: Introdotto dal n. I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
 [^121]: Introdotto dall’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
 [^122]: RS 235.11
-[^123]: Nuovo testo giusta l’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
-[^124]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
-[^125]: RS 235.1
+[^123]: Nuovo testo giusta l’all. 2 n. II 101 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^124]: Nuovo testo giusta l’all. 2 n. II 101 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^125]: Nuovo testo giusta l’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
 [^126]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
-[^127]: Regolamento (UE) n. 207/2012 della Commissione, del 9 marzo 2012, relativo alle istruzioni per l’uso elettroniche dei dispositivi medici; versione della GU L 72 del 10.03.2012, pag. 28.
-[^128]: Regolamento (UE) n. 722/2012 della Commissione, dell’8 agosto 2012 relativo ai requisiti particolari per quanto riguarda i requisiti di cui alle direttive 90/385/CEE e 93/42/CEE del Consiglio per i dispositivi medici impiantabili attivi e i dispositivi medici fabbricati con tessuti d’origine animale; versione della GU L 212 del 9.8.2012, pag. 3.
-[^129]: Nuovo testo giusta l’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
-[^130]: Introdotto dall’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
-[^131]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
-[^132]: Cfr. allegato 4.
-[^133]: [RU 2001 3487;2004 4037 n. I 5 II cpv. 2; 2008 4377 all. 5 n. 2; 2010 1215, 2749 n. I 7; 2015 999; 2017 5935; 2019 999 art. 28 cpv. 2; 2020 2975]
-[^134]: [RU 2006 3679]
-[^135]: Cfr. nota a piè di pagina relativa all’art. 99 n. 1.
-[^136]: Cfr. nota a piè di pagina relativa all’art. 99 n. 1.
-[^137]: Introdotto dal n. I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
-[^138]: Introdotto dall’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
-[^139]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
-[^140]: Introdotto dal n. I dell’O del 19 mag. 2021 (RU 2021 281). Abrogato dall’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, con effetto dal 26 mag. 2022 (RU 2022 291).
-[^141]: Abrogato dall’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, con effetto dal 26 mag. 2022 (RU 2022 291).
-[^142]: Cfr. nota a piè di pagina relativa all’art. 99 n. 1.
-[^143]: Abrogato dall’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, con effetto dal 26 mag. 2022 (RU 2022 291).
-[^144]: Nuovo testo giusta il n. I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
-[^145]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
-[^146]: Cfr. nota a piè di pagina relativa all’art. 99 n. 1.
-[^147]: Entra in vigore posteriormente (art. 110 cpv. 2).
-[^148]: Abrogato dal n. I dell’O del 19 mag. 2021, con effetto dal 26 mag. 2021 (RU 2021 281).
-[^149]: Nuovo testo giusta il n. I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
-[^150]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
-[^151]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
-[^152]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
-[^153]: RS 221.112.944
-[^154]: RS 734.5
-[^155]: RS 819.14
-[^156]: RS 817.023.31
-[^157]: RS 810.21
-[^158]: RS 817.0
-[^159]: RS 946.51
-[^160]: RS 235.1
-[^161]: RS 930.11
-[^162]: RS 813.1
-[^163]: RS 813.12
-[^164]: RS 941.20
-[^165]: RS 814.50
-[^166]: RS 813.112.1
-[^167]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
+[^127]: Nuovo testo giusta l’all. 2 n. II 101 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^128]: RS 235.1
+[^129]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
+[^130]: Regolamento (UE) n. 207/2012 della Commissione, del 9 marzo 2012, relativo alle istruzioni per l’uso elettroniche dei dispositivi medici; versione della GU L 72 del 10.03.2012, pag. 28.
+[^131]: Regolamento (UE) n. 722/2012 della Commissione, dell’8 agosto 2012 relativo ai requisiti particolari per quanto riguarda i requisiti di cui alle direttive 90/385/CEE e 93/42/CEE del Consiglio per i dispositivi medici impiantabili attivi e i dispositivi medici fabbricati con tessuti d’origine animale; versione della GU L 212 del 9.8.2012, pag. 3.
+[^132]: Nuovo testo giusta l’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
+[^133]: Introdotto dall’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
+[^134]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
+[^135]: Cfr. allegato 4.
+[^136]: [RU 2001 3487;2004 4037 n. I 5 II cpv. 2; 2008 4377 all. 5 n. 2; 2010 1215, 2749 n. I 7; 2015 999; 2017 5935; 2019 999 art. 28 cpv. 2; 2020 2975]
+[^137]: [RU 2006 3679]
+[^138]: Cfr. nota a piè di pagina relativa all’art. 99 n. 1.
+[^139]: Cfr. nota a piè di pagina relativa all’art. 99 n. 1.
+[^140]: Introdotto dal n. I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^141]: Introdotto dall’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
+[^142]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
+[^143]: Introdotto dal n. I dell’O del 19 mag. 2021 (RU 2021 281). Abrogato dall’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, con effetto dal 26 mag. 2022 (RU 2022 291).
+[^144]: Abrogato dall’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, con effetto dal 26 mag. 2022 (RU 2022 291).
+[^145]: Cfr. nota a piè di pagina relativa all’art. 99 n. 1.
+[^146]: Abrogato dall’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, con effetto dal 26 mag. 2022 (RU 2022 291).
+[^147]: Nuovo testo giusta il n. I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^148]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
+[^149]: Cfr. nota a piè di pagina relativa all’art. 99 n. 1.
+[^150]: Entra in vigore posteriormente (art. 110 cpv. 2).
+[^151]: Abrogato dal n. I dell’O del 19 mag. 2021, con effetto dal 26 mag. 2021 (RU 2021 281).
+[^152]: Nuovo testo giusta il n. I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^153]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
+[^154]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
+[^155]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
+[^156]: RS 221.112.944
+[^157]: RS 734.5
+[^158]: RS 819.14
+[^159]: RS 817.023.31
+[^160]: RS 810.21
+[^161]: RS 817.0
+[^162]: RS 946.51
+[^163]: RS 235.1
+[^164]: RS 930.11
+[^165]: RS 813.1
+[^166]: RS 813.12
+[^167]: RS 941.20
+[^168]: RS 814.50
+[^169]: RS 813.112.1
+[^170]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
