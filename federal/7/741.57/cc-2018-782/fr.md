@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/782"
 title: "Ordonnance du 30 novembre 2018 sur le système d'information relatif aux accidents de la route (OSAR)"
 short: "OSAR"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/782/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-782-20190101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/782/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2018-782-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>sur le système d’information relatif<br>aux accidents de la rou
 
 (OSAR)
 
-du 30 novembre 2018 (Etat le 1<sup>er</sup> janvier 2019)
+du 30 novembre 2018 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
-vu les art. 89*i*, al. 4, 89*l*, al. 3, et 89*n* de la loi fédérale du 19 décembre 1958 <br>sur la circulation routière[^1],<br>vu les art. 5, al. 1, et 7, al. 1, de la loi du 9 octobre 1992 sur la statistique fédérale (LSF)[^2],<br>vu les art. 7, al. 2, 16, al. 2, et 36, al. 1, de la loi fédérale du 19 juin 1992 <br>sur la protection des données[^3],
+vu les art. 89*i*, al. 4, 89*l*, al. 3, et 89*n* de la loi fédérale du 19 décembre 1958 sur la circulation routière (LCR)[^1], <br>vu les art. 5, al. 1, et 7, al. 1, de la loi du 9 octobre 1992 sur la statistique fédérale (LSF)[^2], <br>vu les art. 8, al. 3, et 33, de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^3],[^4]
 
 arrête:
 
@@ -203,12 +203,12 @@ Les données du système d’analyse peuvent être appariées avec les données 
 
 L’accès aux données relatives à l’infrastructure et à la circulation routières de même que l’utilisation de celles-ci sont régis par les actes suivants:
 
-- a. pour les géodonnées, la loi du 5 octobre 2007 sur la géoinformation[^4] et l’ordonnance du 21 mai 2008 sur la géoinformation[^5];
-- b. pour les données techniques relatives à l’infrastructure, la loi fédérale du 8 mars 1960 sur les routes nationales[^6] et l’ordonnance du 7 novembre 2007 sur les routes nationales[^7].
+- a. pour les géodonnées, la loi du 5 octobre 2007 sur la géoinformation[^5] et l’ordonnance du 21 mai 2008 sur la géoinformation[^6];
+- b. pour les données techniques relatives à l’infrastructure, la loi fédérale du 8 mars 1960 sur les routes nationales[^7] et l’ordonnance du 7 novembre 2007 sur les routes nationales[^8].
 
 <sup>4</sup> L’art. 14*a* LSF régit les appariements avec les données de l’OFS (al. 2, let. a) ou les données qui ont été recueillies dans le cadre de la LSF.
 
-<sup>5</sup> L’accès aux données du service de centralisation des statistiques de l’assurance-accidents et l’utilisation de ces données sont régis par l’ordonnance édictée par le Département fédéral de l’intérieur sur la base de l’art. 105 de l’ordonnance du 20 décembre 1982 sur l’assurance-accidents[^8].
+<sup>5</sup> L’accès aux données du service de centralisation des statistiques de l’assurance-accidents et l’utilisation de ces données sont régis par l’ordonnance édictée par le Département fédéral de l’intérieur sur la base de l’art. 105 de l’ordonnance du 20 décembre 1982 sur l’assurance-accidents[^9].
 
 ###### Art. 14 Destruction et archivage de données
 
@@ -236,7 +236,7 @@ L’OFROU établit chaque semestre une statistique normalisée des accidents de 
 
 <sup>3</sup> Les données de l’année rendues anonymes ne sont mises à la disposition de tiers qu’après leur publication dans la statistique des accidents de la route.
 
-<sup>4</sup> La communication de données à des fins de statistique ou de recherche est régie par la loi fédérale du 19 juin 1992 sur la protection des données, l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^9], la LSF et l’ordonnance du 30 juin 1993 sur les relevés statistiques[^10].
+<sup>4</sup> La communication de données à des fins de statistique ou de recherche est régie par la LPD, l’ordonnance du 31 août 2022 sur la protection des données[^10], la LSF et l’ordonnance du 30 juin 1993 sur les relevés statistiques[^11].[^12]
 
 ###### Art. 18 Sécurité des données
 
@@ -250,7 +250,7 @@ L’OFROU établit chaque semestre une statistique normalisée des accidents de 
 
 ###### Art. 19 Abrogation d’un autre acte
 
-L’ordonnance du 14 avril 2010 sur le registre des accidents de la route[^11] est abrogée.
+L’ordonnance du 14 avril 2010 sur le registre des accidents de la route[^13] est abrogée.
 
 ###### Art. 20 Entrée en vigueur
 
@@ -349,11 +349,13 @@ Annexe
 [^1]: RS 741.01
 [^2]: RS 431.01
 [^3]: RS 235.1
-[^4]: RS 510.62
-[^5]: RS 510.620
-[^6]: RS 725.11
-[^7]: RS 725.111
-[^8]: RS 832.202
-[^9]: RS 235.11
-[^10]: RS 431.012.1
-[^11]: [RO 2010 1659, 2011 4945, 2012 7153]
+[^4]: Nouvelle teneur selon l’annexe 2 ch. II 78 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^5]: RS 510.62
+[^6]: RS 510.620
+[^7]: RS 725.11
+[^8]: RS 725.111
+[^9]: RS 832.202
+[^10]: RS 235.11
+[^11]: RS 431.012.1
+[^12]: Nouvelle teneur selon l’annexe 2 ch. II 78 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^13]: [RO 2010 1659; 2011 4945; 2012 7153]
