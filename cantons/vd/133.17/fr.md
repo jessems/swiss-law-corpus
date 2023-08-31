@@ -3,306 +3,187 @@ jurisdiction: "VD"
 number: "133.17"
 title: "LOI sur les dossiers de police judiciaire"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/231648/fr"
+version: "2023-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/133.17?id=d0c8d8b2-e486-4e7c-a579-108991ea9394"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19101"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.01.2011 jusqu'au 31.08.2023 (Actuelle)
-Document généré le : 22.08.2023
-
 LOI
+
 sur les dossiers de police judiciaire
+
 (LDPJu)
 
-133.17
-
 du 1 décembre 1980
+
 LE GRAND CONSEIL DU CANTON DE VAUD
+
 vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
 
-Chapitre I
-Art. 1
+# Chapitre I Généralités
 
-Généralités
-Définition
+###### Art. 1 Définition[^1]
 
-1 Sont considérées comme dossiers de police judiciaire toutes les informations personnelles
+<sup>1</sup> Sont considérées comme dossiers de police judiciaire toutes les informations personnelles conservées par la police et relatives à un crime, un délit ou une contravention relevant du droit pénal fédéral, cantonal ou communal.
 
-conservées par la police et relatives à un crime, un délit ou une contravention relevant du droit pénal
-fédéral, exception faite des condamnations portées au registre des contraventions de circulation.
-2 Les dossiers comprennent les documents littéraux ou photographiques (dossiers proprement dits) et
+<sup>2</sup> Les dossiers comprennent les documents littéraux ou d'imagerie (dossiers proprement dits) et les fichiers, quel que soit leur support matériel.
 
-les fichiers, quel que soit leur support matériel.
+###### Art. 2 Contenu des dossiers[^2]
 
-Art. 2
+<sup>1</sup> Seules les informations utiles à la prévention, la recherche et la répression des infractions peuvent être enregistrées.
 
-Contenu des dossiers
+<sup>2</sup> Il est notamment interdit de réunir et de conserver des informations sur les convictions politiques, morales, religieuses ou concernant l'orientation sexuelle des individus, à moins que celles-ci ne soient en relation étroite avec un crime ou un délit.
 
-1 Seules les informations utiles à la prévention, la recherche et la répression des infractions peuvent
+<sup>3</sup> Les données non pertinentes ou inadéquates doivent être radiées.
 
-être enregistrées.
+###### Art. 3 Exactitude et mise à jour[^3]
 
-2 Il est notamment interdit de réunir et de conserver des informations sur les convictions politiques,
+<sup>1</sup> Les informations doivent être exactes et mises à jour.
 
-morales ou religieuses des individus, à moins que celles-ci ne soient en relation étroite avec un crime
-ou un délit.
-3 Les données non pertinentes ou inadéquates doivent être radiées.
+<sup>2</sup> Les informations inexactes seront corrigées, celles qui sont périmées éliminées.
 
-Art. 3
+###### Art. 4 Utilisation
 
-Exactitude et mise à jour 3
+<sup>1</sup> Les dossiers ne peuvent être exploités qu'à des fins de police judiciaire.
 
-1 Les informations doivent être exactes et mises à jour.
-2 Les informations inexactes seront corrigées, celles qui sont périmées éliminées.
+<sup>2</sup> Les données personnelles peuvent être utilisées à des fins statistiques, à condition que toute précaution soit prise pour que les personnes concernées ne puissent être identifiées.
 
-Art. 4
+###### Art. 5 Secret[^4]
 
-Utilisation
+<sup>1</sup> Les dossiers sont secrets.
 
-1 Les dossiers ne peuvent être exploités qu'à des fins de police judiciaire.
+<sup>2</sup> Des renseignements peuvent néanmoins en être extraits et communiqués aux autorités et administrations désignées à l'article 9, dans la mesure nécessaire à l'accomplissement de leurs tâches constitutionnelles et légales, ainsi qu'à l'intéressé dans le cadre de l'article 8a.
 
-3
+###### Art. 6 Traitement informatique
 
-Modifié par la loi du 02.02.2010 entrée en vigueur le 01.01.2011
+<sup>1</sup> Les installations électroniques de stockage et de traitement des informations de police doivent être conçues et exploitées de manière à empêcher leur utilisation abusive, en particulier l'extraction, la transmission, la modification et l'effacement des données par des personnes non autorisées.
 
-1
+# Chapitre II Consultation des dossiers, droit aux renseignements et droit de rectification
 
-2 Les données personnelles peuvent être utilisées à des fins statistiques, à condition que toute
+###### Art. 7[^5]
 
-précaution soit prise pour que les personnes concernées ne puissent être identifiées.
+<sup>1</sup> Ont seuls accès aux dossiers le personnel du bureau des dossiers, les fonctionnaires de la police judiciaire vaudoise et le juge désigné par le Tribunal cantonal (art. 8b).
 
-Art. 5
+###### Art. 8 Modalités[^6]
 
-Secret 1
+<sup>1</sup> Le droit d'accès est strictement limité aux besoins du service ou de la procédure de renseignements, de rectification ou de suppression. Les dossiers sont consultés sur place, sous réserve des exceptions consenties par le commandement de la police cantonale.
 
-1 Les dossiers sont secrets.
-2 Des renseignements peuvent néanmoins en être extraits et communiqués aux autorités et
+<sup>2</sup> Aucun document tiré directement d'un dossier ni aucune fiche ne peuvent être emportés.
 
-administrations désignées à l'article 9, dans la mesure nécessaire à l'accomplissement de leurs tâches
-constitutionnelles et légales, ainsi qu'à l'intéressé dans le cadre de l'article 8a.
+<sup>3</sup> Les photocopies sont interdites, sauf autorisation expresse du commandement de la police cantonale.
 
-Art. 6
+###### Art. 8a Droit aux renseignements ou à la constatation d'un traitement illicite de donnés[^7]
 
-Traitement informatique
+<sup>1</sup> Toute personne peut demander des renseignements sur les données personnelles la concernant qui sont contenues dans les dossiers de police judiciaire.
 
-1 Les installations électroniques de stockage et de traitement des informations de police doivent être
+<sup>1bis</sup> Toute personne peut demander la constatation du caractère illicite d'un traitement de données la concernant.
 
-conçues et exploitées de manière à empêcher leur utilisation abusive, en particulier l'extraction, la
-transmission, la modification et l'effacement des données par des personnes non autorisées.
+<sup>2</sup> Le droit d'obtenir des renseignements peut être limité, suspendu ou refusé si un intérêt public prépondérant l'exige. Il en va de même si la communication des renseignements est contraire à des intérêts prépondérants ou légitimes de tiers ou de la personne concernée elle-même.
 
-Chapitre II
-Art. 7
+<sup>3</sup> Les dispositions du Code de procédure pénale[^8] sur l'enquête sont réservées.
 
-Consultation des dossiers, droit aux renseignements et
-droit de rectification
+###### Art. 8b Autorités compétentes[^9]
 
-1
+<sup>1</sup> Hors procédure pénale, les demandes de renseignements sur les données personnelles et de constatation du caractère illicite d'un traitement de données sont traitées par un juge cantonal (ci-après: le juge) désigné à cet effet au début de chaque législature par le Tribunal cantonal.
 
-1 Ont seuls accès aux dossiers le personnel du bureau des dossiers, les fonctionnaires de la police
+###### Art. 8c Procédure[^10]
 
-judiciaire vaudoise et le juge désigné par le Tribunal cantonal (art. 8b).
+<sup>1</sup> La demande de renseignements sur les données personnelles ou de constatation du caractère illicite d'un traitement de données est adressée au juge.
 
-Art. 8
+<sup>2</sup> Le requérant doit justifier de son identité par la production d'une pièce de légitimation officielle.
 
-Modalités 1
+<sup>3</sup> Lorsque les demandes d'une personne concernée sont manifestement infondées ou excessives, notamment en raison de leur caractère répétitif, le juge peut :
 
-1 Le droit d'accès est strictement limité aux besoins du service ou de la procédure de renseignements
+- a. soit exiger le paiement de frais raisonnables qui tiennent compte des coûts administratifs supportés pour fournir les informations, procéder à la communication ou prendre les mesures demandées;
+- b. soit refuser de donner suite à la demande. Il incombe au juge de démontrer le caractère manifestement infondé ou excessif de la demande.
 
-ou de rectification. Les dossiers sont consultés sur place, sous réserve des exceptions consenties par
-le commandement de la police cantonale.
-2 Aucun document tiré directement d'un dossier ni aucune fiche ne peuvent être emportés.
-3 Les photocopies sont interdites, sauf autorisation expresse du commandement de la police
+<sup>4</sup> Si les données personnelles ont été communiquées à la police par des autorités de poursuite ou des organes de police d'autres cantons ou par la Confédération, le juge peut transmettre la requête pour décision à ces autorités ou organes.
 
-cantonale.
+<sup>5</sup> Le juge communique par écrit sa décision à la personne qui a demandé des renseignements et à la police. En cas de refus, il en indique brièvement les motifs.
 
-Art. 8a
+<sup>6</sup> La décision du juge peut faire l'objet d'un recours au Tribunal cantonal.
 
-Droit aux renseignements 1
+###### Art. 8d Droit de rectification ou de suppression[^11]
 
-1 Toute personne peut demander des renseignements sur les données personnelles la concernant qui
+<sup>1</sup> Celui qui apprend qu'une information inexacte le concernant figure dans un dossier de police judiciaire peut en demander la rectification ou la suppression.
 
-sont contenues dans les dossiers de police judiciaire.
+<sup>2</sup> L'autorité compétente et la procédure sont celles prévues aux articles 8b et 8c.
 
-2 Le droit d'obtenir des renseignements peut être limité, suspendu ou refusé si un intérêt public
+<sup>3</sup> La charge de prouver au juge l'exactitude des données enregistrées incombe à la police.
 
-prépondérant l'exige. Il en va de même si la communication des renseignements est contraire à des
-intérêts prépondérants ou légitimes de tiers ou de la personne concernée elle-même.
-3 Les dispositions du Code de procédure pénale [A] sur l'enquête sont réservées.
+<sup>4</sup> Le juge fait rectifier ou supprimer les données qui s'avèrent inexactes ou incomplètes auprès de tous les destinataires connus.
 
-[A] Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
+<sup>5</sup> Lorsque ni l'exactitude d'une donnée ni son inexactitude ne peuvent être établies, il en sera fait mention au dossier.
 
-1
+<sup>6</sup> Le juge renseigne le requérant sur les mesures qu'il a ordonnées.
 
-Modifié par la loi du 22.05.1989 entrée en vigueur le 25.07.1989
+###### Art. 8e Emolument[^12]
 
-2
+<sup>1</sup> La procédure est gratuite.
 
-Art. 8b
+<sup>2</sup> Le juge peut toutefois mettre à la charge du requérant un émolument de 50 à 150 francs en cas de renouvellement abusif d'une demande déclarée irrecevable ou rejetée.
 
-Autorités compétentes 1
+###### Art. 8f Données non pertinentes ou inadéquates[^13]
 
-1 Hors procédure pénale, la demande de renseignements est traitée par un juge cantonal (ci-après: le
+<sup>1</sup> Les articles 8b à 8e s'appliquent par analogie à la radiation des données non pertinentes ou inadéquates (art. 2).
 
-juge) désigné à cet effet au début de chaque législature par le Tribunal cantonal.
+###### Art. 8g Droit supplétif[^14]
 
-Art. 8c
+<sup>1</sup> La loi sur la protection des données et la loi sur la protection des données personnelles dans le cadre de l'application de l'acquis de Schengen dans le domaine pénal s'appliquent à titre supplétif.
 
-Procédure 1
+# Chapitre III Communication de renseignements
 
-1 La demande de renseignements est adressée au juge.
-2 Le requérant doit justifier de son identité par la production d'une pièce de légitimation officielle.
-3 A l'appui de sa demande, le requérant doit rendre vraisemblable que des renseignements personnels à
+###### Art. 9 Destinataire[^15]
 
-son sujet sont susceptibles de porter atteinte à sa liberté personnelle. A défaut, le juge pourra écarter
-préjudiciellement la demande.
+<sup>1</sup> Le commandement de la police cantonale est autorisé à renseigner:
 
-4 Si les données personnelles ont été communiquées à la police par des autorités de poursuite ou des
+- a. les membres du Conseil d'Etat et les collaborateurs de l'Administration cantonale vaudoise que ceux-ci désignent;
+- b. les autorités judiciaires et le Ministère public du canton de Vaud;
+- c. le Ministère public de la Confédération;
+- d. l'Office fédéral de la police;
+- e. La Justice militaire;
+- f. les organes de police judiciaire et les autorités judiciaires pénales d'un autre canton ou d'un Etat étranger.
 
-organes de police d'autres cantons ou par la Confédération, le juge peut transmettre la requête pour
-décision à ces autorités ou organes.
+<sup>2</sup> Aucun renseignement ne peut être communiqué à des tiers.
 
-5 Le juge communique par écrit sa décision à la personne qui a demandé des renseignements et à la
+###### Art. 10 Conditions
 
-police. En cas d'acceptation, il lui fait transmettre par écrit les renseignements personnels qui la
-concernent. En cas de refus, il en indique brièvement les motifs. Sa décision est définitive.
+<sup>1</sup> Les renseignements ne peuvent être transmis que si, dans le cadre de ses attributions légales, le destinataire justifie d'un intérêt légitime à leur obtention. Cet intérêt doit primer le besoin de protection de la personne à laquelle les renseignements se rapportent.
 
-Art. 8d
+###### Art. 11 Procédure
 
-Droit de rectification 1
+<sup>1</sup> La demande de renseignements est écrite et motivée. Il ne sera répondu à une demande téléphonique qu'en cas d'urgence et si le correspondant peut être identifié avec certitude.
 
-1 Celui qui apprend qu'une information inexacte le concernant figure dans un dossier de police
+<sup>2</sup> Demeure réservé, avec l'accord du Conseil d'Etat, l'accès direct à un système informatique fournissant des renseignements simples sur l'identité, les antécédents, le signalement et les données de détention des personnes qui font l'objet d'un dossier.
 
-judiciaire peut en demander la rectification.
+###### Art. 12 Modalités
 
-2 L'autorité compétente et la procédure sont celles prévues aux articles 8b et 8c.
-3 La charge de prouver au juge l'exactitude des données enregistrées incombe à la police.
-4 Le juge fait rectifier ou supprimer les données qui s'avèrent inexactes ou incomplètes auprès de tous
+<sup>1</sup> Les renseignements sont communiqués à titre confidentiel et ne peuvent être utilisés qu'aux fins pour lesquelles leur transmission a été autorisée. Ces renseignements ne peuvent pas être enregistrés dans un autre fichier.
 
-les destinataires connus.
+# Chapitre IV …[^16]
 
-5 Lorsque ni l'exactitude d'une donnée ni son inexactitude ne peuvent être établies, il en sera fait
+# Chapitre V Disposition finale
 
-mention au dossier.
+###### Art. 21
 
-6 Le juge renseigne le requérant sur les mesures qu'il a ordonnées. Sa décision est définitive.
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-Art. 8e
-
-Emolument 1
-
-1 La procédure est gratuite.
-2 Le juge peut toutefois mettre à la charge du requérant un émolument de 50 à 150 francs en cas de
-
-renouvellement abusif d'une demande déclarée irrecevable ou rejetée.
-
-1
-
-Modifié par la loi du 22.05.1989 entrée en vigueur le 25.07.1989
-
-3
-
-Art. 8f
-
-Données non pertinentes ou inadéquates 1
-
-1 Les articles 8b à 8e s'appliquent par analogie à la radiation des données non pertinentes ou
-
-inadéquates (art. 2).
-
-Chapitre III
-Art. 9
-
-Communication de renseignements
-
-Destinataire 2
-
-1 Le commandement de la police cantonale est autorisé à renseigner:
-
-a.
-
-les membres du Conseil d'Etat et les collaborateurs de l'Administration cantonale vaudoise que ceuxci désignent;
-
-b.
-
-les autorités judiciaires et le Ministère public du canton de Vaud;
-
-c.
-
-le Ministère public de la Confédération;
-
-d.
-
-l'Office fédéral de la police;
-
-e.
-
-La Justice militaire;
-
-f.
-
-les organes de police judiciaire et les autorités judiciaires pénales d'un autre canton ou d'un Etat
-étranger.
-
-2 Aucun renseignement ne peut être communiqué à des tiers.
-
-Art. 10
-
-Conditions
-
-1 Les renseignements ne peuvent être transmis que si, dans le cadre de ses attributions légales, le
-
-destinataire justifie d'un intérêt légitime à leur obtention. Cet intérêt doit primer le besoin de protection
-de la personne à laquelle les renseignements se rapportent.
-
-Art. 11
-
-Procédure
-
-1 La demande de renseignements est écrite et motivée. Il ne sera répondu à une demande téléphonique
-
-qu'en cas d'urgence et si le correspondant peut être identifié avec certitude.
-
-2 Demeure réservé, avec l'accord du Conseil d'Etat, l'accès direct à un système informatique fournissant
-
-des renseignements simples sur l'identité, les antécédents, le signalement et les données de détention
-des personnes qui font l'objet d'un dossier.
-
-Art. 12
-
-Modalités
-
-1 Les renseignements sont communiqués à titre confidentiel et ne peuvent être utilisés qu'aux fins pour
-
-lesquelles leur transmission a été autorisée. Ces renseignements ne peuvent pas être enregistrés dans
-un autre fichier.
-
-1
-2
-
-Modifié par la loi du 22.05.1989 entrée en vigueur le 25.07.1989
-Modifié par la loi du 18.01.2005 entrée en vigueur le 01.05.2005
-
-4
-
-Chapitre IV
-
-…1
-
-Chapitre V
-
-Disposition finale
-
-Art. 21
-1 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à
-
-l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en
-vigueur.
-
-1
-
-Modifié par la loi du 22.05.1989 entrée en vigueur le 25.07.1989
-
-5
+[^1]: Historique: Modif. 4 du 02.05.2023 (Modification Al. 1-2; entrée en vigueur au 01.09.2023)
+[^2]: Historique: Modif. 4 du 02.05.2023 (Modification Al. 2; entrée en vigueur au 01.09.2023)
+[^3]: Historique: Modif. 3 du 02.02.2010 (Modification Al. 2; entrée en vigueur au 01.01.2011)
+[^4]: Historique: Modif. 1 du 22.05.1989 (Modification Al. 2; entrée en vigueur au 25.07.1989)
+[^5]: Historique: Modif. 1 du 22.05.1989 (Modification Art. 7; entrée en vigueur au 25.07.1989)
+[^6]: Historique: Modif. 1 du 22.05.1989 (Modification Al. 1; entrée en vigueur au 25.07.1989) / Modif. 4 du 02.05.2023 (Modification Al. 1; entrée en vigueur au 01.09.2023)
+[^7]: Historique: Modif. 1 du 22.05.1989 (Introduction Art. 8a; entrée en vigueur au 25.07.1989) / Modif. 4 du 02.05.2023 (Modification tArt; entrée en vigueur au 01.09.2023; Introduction Al. 1bis; entrée en vigueur au 01.09.2023)
+[^8]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
+[^9]: Historique: Modif. 1 du 22.05.1989 (Introduction Art. 8b; entrée en vigueur au 25.07.1989) / Modif. 4 du 02.05.2023 (Modification Al. 1; entrée en vigueur au 01.09.2023)
+[^10]: Historique: Modif. 1 du 22.05.1989 (Introduction Art. 8c; entrée en vigueur au 25.07.1989) / Modif. 4 du 02.05.2023 (Modification Al. 1,3; entrée en vigueur au 01.09.2023; Introduction Al. 3, a-b; entrée en vigueur au 01.09.2023; Modification Al. 5; entrée en vigueur au 01.09.2023; Introduction Al. 6; entrée en vigueur au 01.09.2023)
+[^11]: Historique: Modif. 1 du 22.05.1989 (Introduction Art. 8d; entrée en vigueur au 25.07.1989) / Modif. 4 du 02.05.2023 (Modification tArt; entrée en vigueur au 01.09.2023; Modification Al. 1,6; entrée en vigueur au 01.09.2023)
+[^12]: Historique: Modif. 1 du 22.05.1989 (Introduction Art. 8e; entrée en vigueur au 25.07.1989)
+[^13]: Historique: Modif. 1 du 22.05.1989 (Introduction Art. 8f; entrée en vigueur au 25.07.1989)
+[^14]: Historique: Modif. 4 du 02.05.2023 (Introduction Art. 8g; entrée en vigueur au 01.09.2023)
+[^15]: Historique: Modif. 2 du 18.01.2005 (Modification Al. 1 a; entrée en vigueur au 01.05.2005)
+[^16]: Historique: Modif. 1 du 22.05.1989 (Abrogation ; entrée en vigueur au 25.07.1989)
