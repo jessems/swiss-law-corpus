@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/250"
 title: "Ordinanza del 1° novembre 2006 sulle dogane (OD)"
 short: "OD"
 lang: "it"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2007-250-20220601-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2007-250-20230901-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle dogane
 
 (OD)
 
-del 1° novembre 2006 (Stato 1° giugno 2022)
+del 1° novembre 2006 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -2537,13 +2537,10 @@ Essa può constatare i dati personali e l’identità della persona sulla base d
 
 <sup>3</sup>
 
-Essa può accertare o completare i dati sull’identità di una persona mediante il rilievo di dati biometrici:
+L’AFD può accertare o completare i dati concernenti l’identità di una persona fotografandola o rilevandone dati biometrici se:[^153]
 
-- a.[^153] nei casi previsti dall’articolo 103 capoverso 1 lettere a e b LD, mediante dati dattiloscopici; il trattamento dei dati è disciplinato dall’ordinanza del 6 dicembre 2013[^154] sul trattamento dei dati segnaletici di natura biometrica;
-- b.
-  nei casi previsti dall’articolo 103 capoverso 1 lettera a LD mediante:
-  - 1. un profilo del DNA: il trattamento dei dati è disciplinato dalla legge del 20 giugno 2003[^155] sui profili del DNA,
-  - 2.[^156] le immagini del viso: il trattamento è disciplinato dall’ordinanza del 4 aprile 2007<sup>[^157]</sup> sul trattamento dei dati UDSC.
+- a.[^154] nei casi previsti dall’articolo 103 capoverso 1 lettere a e b LD, mediante dati dattiloscopici; il trattamento dei dati è disciplinato dall’ordinanza del 6 dicembre 2013[^155] sul trattamento dei dati segnaletici di natura biometrica;
+- b.[^156] nei casi previsti dall’articolo 103 capoverso 1 lettera a LD mediante le immagini del viso; il trattamento dei dati è disciplinato dall’ordinanza del 23 agosto 2017[^157] sul trattamento dei dati nell’UDSC.
 - [tab] <sup>4</sup> Essa deve cancellare i dati rilevati non appena sono stati memorizzati nella corrispondente banca dati conformemente al capoverso 3.[^158]
 - [tab] <sup>5</sup> Se l’Amministrazione delle dogane rileva dati biometrici conformemente al capoverso 3, senza essere un’autorità preposta all’accertamento, è tenuta a presentare le domande di cancellazione di questi dati, non appena ciò si renda necessario secondo i pertinenti disposti di natura non doganale.
 
@@ -2916,7 +2913,7 @@ Allegato 6
 [^6]: RS 192.12
 [^7]: RS 631.144.0
 [^8]: RS 631.145.0
-[^9]: Nuovo testo giusta il n. 7 dell’all. dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
+[^9]: Nuovo testo giusta l’all. n. 7 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
 [^10]: Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1661).
 [^11]: RS 211.231
 [^12]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
@@ -2965,8 +2962,8 @@ Allegato 6
 [^55]: RS 632.911
 [^56]: RS 946.39
 [^57]: RS 632.10
-[^58]: Nuovo testo giusta il n. 1 dell’all. all’O del 23 mag. 2012 sul rilascio di prove dell’origine, in vigore dal 1° lug. 2012 (RU 2012 3477).
-[^59]: Introdotta dal n. 1 dell’all. all’O del 23 mag. 2012 sul rilascio di prove dell’origine, in vigore dal 1° lug. 2012 (RU 2012 3477).
+[^58]: Nuovo testo giusta l’all. n. 1 dell’O del 23 mag. 2012 sul rilascio di prove dell’origine, in vigore dal 1° lug. 2012 (RU 2012 3477).
+[^59]: Introdotta dall’all. n. 1 dell’O del 23 mag. 2012 sul rilascio di prove dell’origine, in vigore dal 1° lug. 2012 (RU 2012 3477).
 [^60]: RS 221.431
 [^61]: Nuovo testo giusta il n. I 6 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
 [^62]: Nuovo testo giusta il n. I 6 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
@@ -3010,7 +3007,7 @@ Allegato 6
 [^100]: Introdotta dal n. I 6 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
 [^101]: Introdotto dal n. I 6 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
 [^102]: Introdotto dal n. I dell’O del 22 apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1661).
-[^103]: Nuovo testo giusta il n. 2 dell’all. all’O del 14 mag. 2014 sugli atterraggi esterni, in vigore dal 1° set. 2014 (RU 2014 1339).
+[^103]: Nuovo testo giusta l’all. n. 2 dell’O del 14 mag. 2014 sugli atterraggi esterni, in vigore dal 1° set. 2014 (RU 2014 1339).
 [^104]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
 [^105]: RS 0.631.242.04
 [^106]: Abrogati dal n. I dell’O del 27 giu. 2012, con effetto dal 1° ago. 2012 (RU 2012 3837).
@@ -3058,17 +3055,17 @@ Allegato 6
 [^148]: Introdotto n. I 3 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento dell’Amministrazione federale delle dogane, in vigore dal 1° gen. 2017 (RU 2016 4525).
 [^149]: Abrogato dal n. I 11 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, con effetto dal 1° giu. 2022 (RU 2022 301).
 [^150]: Introdotto dal n. I dell’O del 27 giu. 2012 (RU 2012 3837). Abrogato dal n. I dell’O del 3 giu. 2016, con effetto dal 1° ago. 2016 (RU 2016 2443).
-[^151]: Nuovo testo giusta il n. 3 dell’all. all’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
-[^152]: Introdotto dal n. 3 dell’all. all’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
-[^153]: Nuovo testo giusta il n. 3 dell’all. all’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
-[^154]: RS 361.3
-[^155]: RS 363
-[^156]: Nuovo testo giusta l’art. 14 dell’O del 4 apr. 2007 sul trattamento dei dati AFD, in vigore dal 1° mag. 2007 (RU 2007 1715).
+[^151]: Nuovo testo giusta l’all. n. 3 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
+[^152]: Introdotto dall’all. n. 3 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
+[^153]: Nuovo testo giusta l’all. 2 n. II 69 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^154]: Nuovo testo giusta l’all. n. 3 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
+[^155]: RS 361.3
+[^156]: Nuovo testo giusta l’all. 2 n. II 69 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^157]: RS 631.061
-[^158]: Nuovo testo giusta il n. 3 dell’all. all’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
-[^159]: Introdotta dal n. 2 dell’all. all’O del 12 nov. 2008 concernente i poteri di polizia dell’esercito, in vigore dal 1° gen. 2009 (RU 2008 5475).
+[^158]: Nuovo testo giusta l’all. n. 3 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
+[^159]: Introdotta dall’all. n. 2 dell’O del 12 nov. 2008 concernente i poteri di polizia dell’esercito, in vigore dal 1° gen. 2009 (RU 2008 5475).
 [^160]: RS 364
-[^161]: Introdotto dal n. 2 dell’all. all’O del 12 nov. 2008 concernente i poteri di polizia dell’esercito, in vigore dal 1° gen. 2009 (RU 2008 5475).
+[^161]: Introdotto dall’all. n. 2 dell’O del 12 nov. 2008 concernente i poteri di polizia dell’esercito, in vigore dal 1° gen. 2009 (RU 2008 5475).
 [^162]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4671).
 [^163]: RS 412.10
 [^164]: RS 313.0
