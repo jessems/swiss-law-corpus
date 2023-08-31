@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/814"
 title: "Ordonnance du 29 novembre 2013 relative à la loi fédérale sur l'encouragement de la recherche et de l'innovation (Ordonnance sur l'encouragement de la recherche et de l'innovation, O-LERI)"
 short: "O-LERI"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-814-20230101-fr-xml-6.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2013-814-20230901-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>relative à la loi fédérale sur l’encouragement de la recherch
 
 (Ordonnance sur l’encouragement de la recherche et de l’innovation, O-LERI)
 
-du 29 novembre 2013 (État le 1<sup>er</sup> janvier 2023)
+du 29 novembre 2013 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -458,7 +458,7 @@ Si les organes d’encouragement prennent un décision au sens de l’al. 1, les
 - d. si l’établissement de recherche du domaine des hautes écoles ne prend pas de mesures pour la mise en valeur des droits de propriété intellectuelle dans le délai convenu suivant l’annonce faite par les chercheurs, ceux-ci peuvent exiger la rétrocession de ces droits;
 - e. si, dans l’exercice d’une activité cofinancée par la Confédération et par des tiers dans un établissement de recherche du domaine des hautes écoles, les chercheurs obtiennent des résultats productifs de droits de propriété intellectuelle, l’établissement de recherche du domaine des hautes écoles participe aux revenus générés par la mise en valeur des droits au moins dans la proportion où la Confédération a participé au coût total du projet de recherche concerné; l’art. 41 demeure réservé.
 
-<sup>2</sup> Si un établissement de recherche du domaine des hautes écoles ou un établissement de recherche sans but lucratif situé en dehors du domaine des hautes écoles ne remplit pas les obligations liées à l’octroi de la contribution fédérale pour l’exploitation des résultats de recherches, les organes d’encouragement peuvent réduire les contributions octroyées ou exiger le remboursement des contributions déjà versées.
+<sup>3</sup> Si un établissement de recherche du domaine des hautes écoles ou un établissement de recherche sans but lucratif situé en dehors du domaine des hautes écoles ne remplit pas les obligations liées à l’octroi de la contribution fédérale pour l’exploitation des résultats de recherches, les organes d’encouragement peuvent réduire les contributions octroyées ou exiger le remboursement des contributions déjà versées.
 
 ###### Art. 41 Réglementation concernant la propriété intellectuelle et les droits d’utilisation dans les projets d’innovation
 
@@ -499,7 +499,7 @@ Les institutions qui emploient des chercheurs ont uniquement accès aux données
 - b. la gestion des subsides;
 - c. l’évaluation de l’utilisation des fonds de tiers.
 
-<sup>3</sup> Les données sensibles et les profils de la personnalité au sens de l’art. 3, let. c et d, de la loi fédérale du 19 juin 1992 sur la protection des données[^37] ne sont pas rendus accessibles en ligne.
+<sup>3</sup> Les données sensibles au sens de l’art. 5, let. c de la loi fédérale du 25 septembre 2020 la protection des données[^37] ne sont pas rendues accessibles en ligne.[^38]
 
 # Chapitre 6 Coopération internationale
 
@@ -507,9 +507,9 @@ Les institutions qui emploient des chercheurs ont uniquement accès aux données
 
 ###### Art. 42 Accords et déclarations d’intention
 
-<sup>1</sup> Le DEFR est autorisé à conclure, dans le cadre de la coopération internationale dans les domaines de la recherche et de l’innovation, des accords internationaux de portée mineure au sens de l’art. 7*a*, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^38]. Des dispositions spéciales sont réservées.
+<sup>1</sup> Le DEFR est autorisé à conclure, dans le cadre de la coopération internationale dans les domaines de la recherche et de l’innovation, des accords internationaux de portée mineure au sens de l’art. 7*a*, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^39]. Des dispositions spéciales sont réservées.
 
-<sup>2</sup> En vertu de la compétence visée à l’al. 1, le DEFR est autorisé à conclure des déclarations d’intention relatives à l’encouragement de la coopération internationale dans les domaines de la recherche et de l’innovation.[^39]
+<sup>2</sup> En vertu de la compétence visée à l’al. 1, le DEFR est autorisé à conclure des déclarations d’intention relatives à l’encouragement de la coopération internationale dans les domaines de la recherche et de l’innovation.[^40]
 
 <sup>3</sup> Il peut déléguer au SEFRI les compétences visées aux al. 1 et 2.
 
@@ -519,7 +519,7 @@ Les institutions qui emploient des chercheurs ont uniquement accès aux données
 
 <sup>2</sup> Il invite les autres services de la Confédération ou les organes de recherche qui, de par leur domaine d’activité, pourraient être intéressés à siéger dans des délégations, à proposer des membres de délégation et des experts.
 
-###### Art. 44[^40]
+###### Art. 44[^41]
 
 ## Section 2 Contributions visant à encourager la participation de la Suisse à des projets d’organisations et de programmes internationaux; information et conseil (art. 29, al. 1, let. a, b, f et g, LERI)
 
@@ -533,15 +533,17 @@ Les contributions permettent, dans le cadre d’une institution ou d’une organ
 - b. d’intégrer des projets présentant une grande importance pour l’avenir de la politique suisse en matière de recherche et d’innovation, pour le pôle scientifique suisse ou pour la présence scientifique suisse à l’étranger;
 - c. d’utiliser les infrastructures d’organisations scientifiques internationales.
 
-<sup>2</sup> Les accords internationaux et les dispositions spéciales, notamment ceux concernant la participation aux programmes-cadres de recherche de l’Union européenne et les activités nationales dans le domaine spatial sont réservés.[^41]
+<sup>2</sup> Les accords internationaux et les dispositions spéciales, notamment ceux concernant la participation aux programmes-cadres de recherche de l’Union européenne et les activités nationales dans le domaine spatial sont réservés.[^42]
 
 ###### Art. 46 Conditions et calculs des contributions
+
+<sup>1</sup>
 
 Les contributions peuvent être octroyées aux institutions et aux organisations aux conditions suivantes:
 
 - a. le projet est d’importance nationale;
 - b. la participation de la Suisse n’est possible qu’avec une aide financière de la Confédération;
-- c. le projet est porté par une institution ou une organisation garantissant une utilisation efficace des contributions et une charge administrative réduite.[^42]
+- c. le projet est porté par une institution ou une organisation garantissant une utilisation efficace des contributions et une charge administrative réduite.[^43]
 
 <sup>2</sup> Les contributions sont accordées pour cinq ans au maximum. Le soutien peut être prolongé une ou plusieurs fois, mais au maximum pour une nouvelle durée de cinq ans. Le droit aux contributions est réexaminé avant chaque prolongation.
 
@@ -560,7 +562,7 @@ Les demandes de contributions doivent être déposées auprès du SEFRI et doive
 
 Le SEFRI consulte les autres services de la Confédération et les organes de recherche qui peuvent être concernés ou intéressés par le projet.
 
-###### Art. 49[^43] Décision
+###### Art. 49[^44] Décision
 
 <sup>1</sup> Le SEFRI décide des contributions jusqu’à hauteur de 3 millions de francs.
 
@@ -570,7 +572,7 @@ Le SEFRI consulte les autres services de la Confédération et les organes de re
 
 <sup>4</sup> Les contributions peuvent être octroyées par voie de décision ou dans le cadre d’accords.
 
-###### Art. 50[^44] Information et conseil
+###### Art. 50[^45] Information et conseil
 
 <sup>1</sup> Le SEFRI peut informer les organes de recherche, les organisations et les entreprises domiciliées en Suisse sur les activités soutenues par la Confédération concernant les programmes et projets internationaux et les conseiller dans l’élaboration et le dépôt de demandes.
 
@@ -584,7 +586,7 @@ Le SEFRI consulte les autres services de la Confédération et les organes de re
 
 ###### Art. 51 Principes
 
-<sup>1</sup> Des contributions peuvent être allouées à des établissements de recherche du domaine des hautes écoles pour encourager la coopération et les échanges avec les pays et régions définis dans le cadre de la politique internationale de recherche et d’innovation de la Suisse.[^45]
+<sup>1</sup> Des contributions peuvent être allouées à des établissements de recherche du domaine des hautes écoles pour encourager la coopération et les échanges avec les pays et régions définis dans le cadre de la politique internationale de recherche et d’innovation de la Suisse.[^46]
 
 <sup>2</sup> La coopération entre les établissements de recherche du domaine des hautes écoles et celles des pays partenaires est mise en œuvre par des programmes de recherche communs, l’utilisation commune de laboratoires, l’attribution de titresconjoints et le financement de bourses pour l’échange d’étudiants et de chercheurs, par des projets isolés et des activités pilotes.
 
@@ -592,7 +594,7 @@ Le SEFRI consulte les autres services de la Confédération et les organes de re
 
 <sup>4</sup> Il peut être dérogé au principe de la réciprocité si l’intérêt d’un projet pour la politique scientifique nationale et son excellence scientifique le justifient, dans la mesure où les promoteurs des projets ou les institutions chargées d’encourager la recherche mettent des moyens appropriés à disposition.
 
-###### Art. 52[^46] Procédure pour les mises au concours communes
+###### Art. 52[^47] Procédure pour les mises au concours communes
 
 <sup>1</sup> Le SEFRI institue un comité national de pilotage pour les pays ou régions définis dans le cadre de la politique internationale de recherche et d’innovation de la Suisse. Celui-ci décide de l’orientation du programme de coopération du point de vue national.
 
@@ -606,7 +608,7 @@ Le SEFRI consulte les autres services de la Confédération et les organes de re
 
 ###### Art. 53 Fixation des contributions, mandats de prestations
 
-<sup>1</sup> Le DEFR fixe, dans la limite des crédits ouverts, la contribution maximale allouée pour la mise en œuvre de chaque programme de coopération pendant chaque période de subventionnement.[^47]
+<sup>1</sup> Le DEFR fixe, dans la limite des crédits ouverts, la contribution maximale allouée pour la mise en œuvre de chaque programme de coopération pendant chaque période de subventionnement.[^48]
 
 <sup>2</sup> Le SEFRI conclut avec chaque leading house un contrat de prestations qui précise les objectifs de la coopération bilatérale, les prestations que doit fournir la leading house et la manière de rendre compte de l’utilisation de la contribution (reporting et controlling). Dans le contrat de prestations, le SEFRI peut transférer à la leading house une compétence décisionnelle pour le choix de projets et d’activités pilotes.
 
@@ -626,11 +628,11 @@ Le SEFRI élabore périodiquement ou au besoin un rapport à l’intention du Co
 - b. des développements dans l’espace de recherche et d’innovation européen et non européen;
 - c. des mesures au sens de l’art. 29 LERI prises dans le cadre de la coopération internationale dans les domaines de la recherche et de l’innovation.
 
-<sup>2</sup> Il coordonne cette activité avec les services responsables de la politique extérieure du Département fédéral des affaires étrangères et les autres services de la Confédération intéressés; il consulte le FNS et Innosuisse, notamment en ce qui concerne les tâches qui leur sont déléguées respectivement aux art. 30 LERI et 3, al. 3, LASEI.[^48]
+<sup>2</sup> Il coordonne cette activité avec les services responsables de la politique extérieure du Département fédéral des affaires étrangères et les autres services de la Confédération intéressés; il consulte le FNS et Innosuisse, notamment en ce qui concerne les tâches qui leur sont déléguées respectivement aux art. 30 LERI et 3, al. 3, LASEI.[^49]
 
 <sup>3</sup> Le Conseil fédéral prend acte du rapport visé à l’al. 1 et décide des mesures de coordination nécessaires.
 
-###### Art. 55[^49] Infrastructures de recherche
+###### Art. 55[^50] Infrastructures de recherche
 
 <sup>1</sup>
 
@@ -643,7 +645,7 @@ Le SEFRI rédige périodiquement ou au besoin un rapport à l’intention du DEF
 
 <sup>2</sup> Il consulte à cet effet les organes de recherche, les services fédéraux concernés et, au besoin, le CSS et s’assure de disposer des compétences scientifiques nécessaires.
 
-<sup>3</sup> Il veille en outre à la cohérence entre la planification de la politique de recherche et d’innovation selon la LERI et la coordination de la politique des hautes écoles selon la loi du 30 septembre 2011 sur l’encouragement et la coordination des hautes écoles (LEHE)[^50] dans les cas où un lien direct existe avec les domaines particulièrement onéreux au sens de la LEHE.
+<sup>3</sup> Il veille en outre à la cohérence entre la planification de la politique de recherche et d’innovation selon la LERI et la coordination de la politique des hautes écoles selon la loi du 30 septembre 2011 sur l’encouragement et la coordination des hautes écoles (LEHE)[^51] dans les cas où un lien direct existe avec les domaines particulièrement onéreux au sens de la LEHE.
 
 <sup>4</sup> Le DEFR prend connaissance du rapport.
 
@@ -691,7 +693,7 @@ Les organes de recherche renseignent, dans leurs programmes pluriannuels, sur le
 
 <sup>2</sup> Le plan d’encouragement indique la façon dont les fonds doivent être utilisés au cours de l’année à venir. Les montants sont exprimés en francs et en pour-cent des dépenses totales; les montants correspondants des deux années précédentes sont mentionnés à titre de comparaison. L’encouragement projeté doit être motivé.
 
-<sup>3</sup> Le plan d’encouragement annuel est approuvé par le SEFRI.[^51]
+<sup>3</sup> Le plan d’encouragement annuel est approuvé par le SEFRI.[^52]
 
 ## Section 3 Développement durable (art. 6, al. 3, let. a, LERI)
 
@@ -699,13 +701,13 @@ Les organes de recherche renseignent, dans leurs programmes pluriannuels, sur le
 
 <sup>1</sup> Les organes d’encouragement exigent, dans le cadre de la procédure de demande, des informations sur la contribution des projets au développement durable.
 
-<sup>2</sup> Les institutions chargées d’encourager la recherche et l’administration fédérale rendent compte, dans leurs rapports au sens de l’art. 52 LERI, de l’intégration des objectifs de la Confédération en matière de développement durable de la société, de l’économie et de l’environnement dans leur activité d’encouragement; Innosuisse en fait de même dans son rapport de gestion selon l’art. 7, al. 1, let. o, LASEI.[^52]
+<sup>2</sup> Les institutions chargées d’encourager la recherche et l’administration fédérale rendent compte, dans leurs rapports au sens de l’art. 52 LERI, de l’intégration des objectifs de la Confédération en matière de développement durable de la société, de l’économie et de l’environnement dans leur activité d’encouragement; Innosuisse en fait de même dans son rapport de gestion selon l’art. 7, al. 1, let. o, LASEI.[^53]
 
 # Chapitre 8 Conseil suisse de la science (art. 54 et 55 LERI)
 
 ###### Art. 61
 
-<sup>1</sup> Le Conseil suisse de la science (CSS)[^53] est une commission consultative permanente au sens de l’art. 8*a*, al. 2 de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^54]. Il est rattaché administrativement au DEFR.
+<sup>1</sup> Le Conseil suisse de la science (CSS)[^54] est une commission consultative permanente au sens de l’art. 8*a*, al. 2 de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^55]. Il est rattaché administrativement au DEFR.
 
 <sup>2</sup> Il gère son propre secrétariat.
 
@@ -715,25 +717,25 @@ Les organes de recherche renseignent, dans leurs programmes pluriannuels, sur le
 
 ###### Art. 62 Abrogation et modification d’autres actes
 
-<sup>1</sup> L’ordonnance du 10 juin 1985 sur l’encouragement de la recherche et de l’innovation[^55] est abrogée.
+<sup>1</sup> L’ordonnance du 10 juin 1985 sur l’encouragement de la recherche et de l’innovation[^56] est abrogée.
 
 <sup>2</sup> Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-...[^56]
+...[^57]
 
 ###### Art. 63 Dispositions transitoires
 
-<sup>1</sup> Pour l’octroi de contributions aux coûts de recherche indirects d’Innosuisse, ainsi que pour les détails concernant le calcul des contributions, sont valables, jusqu’à l’entrée en vigueur des dispositions concernant le financement et les contributions selon les chap. 7 et 8 LEHE[^57] et au plus tard jusqu’au 31 décembre 2016, le droit en vigueur au sens de l’art. 10*s*, al. 6 et 7, annexe comprise, et la disposition transitoire du 24 novembre 2010 de l’ordonnance du 10 juin 1985 sur l’encouragement de la recherche et de l’innovation s’y rapportant[^58].
+<sup>1</sup> Pour l’octroi de contributions aux coûts de recherche indirects d’Innosuisse, ainsi que pour les détails concernant le calcul des contributions, sont valables, jusqu’à l’entrée en vigueur des dispositions concernant le financement et les contributions selon les chap. 7 et 8 LEHE[^58] et au plus tard jusqu’au 31 décembre 2016, le droit en vigueur au sens de l’art. 10*s*, al. 6 et 7, annexe comprise, et la disposition transitoire du 24 novembre 2010 de l’ordonnance du 10 juin 1985 sur l’encouragement de la recherche et de l’innovation s’y rapportant[^59].
 
 <sup>2</sup> Jusqu’à l’entrée en vigueur des chap. 1 à 5 LEHE, l’art. 52, al. 2, 2<sup>e</sup> phrase, a la teneur suivante:
 
-...[^59]
+...[^60]
 
 ###### Art. 64 Entrée en vigueur
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2014, sous réserve des al. 2 et 3.
 
-<sup>2</sup> L’art. 55, al. 3, entre en vigueur en même temps que les chap. 1 à 5 LEHE[^60].
+<sup>2</sup> L’art. 55, al. 3, entre en vigueur en même temps que les chap. 1 à 5 LEHE[^61].
 
 <sup>3</sup> Les art. 37 et 38 entrent en vigueur en même temps que les dispositions concernant le financement et les contributions fédérales selon les chap. 7 et 8 LEHE, mais au plus tard le 1<sup>er</sup> janvier 2017.
 
@@ -774,26 +776,27 @@ Les organes de recherche renseignent, dans leurs programmes pluriannuels, sur le
 [^35]: RS 220
 [^36]: Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1843).
 [^37]: RS 235.1
-[^38]: RS 172.010
-[^39]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
-[^40]: Abrogé par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6607).
-[^41]: Nouvelle teneur selon l’art. 20 de l’O du 17 déc. 2021 sur l’encouragement des activités nationales dans le domaine spatial, en vigueur depuis le 1er fév. 2022 (RO 2021 929).
-[^42]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^38]: Nouvelle teneur selon l’annexe 2 ch. II 50 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^39]: RS 172.010
+[^40]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^41]: Abrogé par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6607).
+[^42]: Nouvelle teneur selon l’art. 20 de l’O du 17 déc. 2021 sur l’encouragement des activités nationales dans le domaine spatial, en vigueur depuis le 1er fév. 2022 (RO 2021 929).
 [^43]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
 [^44]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
 [^45]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
 [^46]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
 [^47]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
-[^48]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607).
-[^49]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
-[^50]: RS 414.20
-[^51]: Introduit par le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607).
-[^53]: Nouvelle expression selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607). Il a été tenu compte de cette mod. dans tout le texte.
-[^54]: RS 172.010.1
-[^55]: [RO 1985 775; 1996 1807; 2000 187 art. 21 ch. 3, 1861; 2004 4263, 4871; 2008 683, 4617, 5747 annexe ch. 8; 2010 5461; 2011 3151, 4541; 2012 3631 ch. I 8; 2013 2641]
-[^56]: Les mod. peuvent être consultées au RO 2013 4593.
-[^57]: RS 414.20
-[^58]: RO 2010 5461
-[^59]: Phrase insérée dans ledit art. jusqu’au 31 déc. 2014.
-[^60]: RS 414.20;en vigueur depuis le 1er janv. 2015.
+[^48]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^49]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607).
+[^50]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^51]: RS 414.20
+[^52]: Introduit par le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607).
+[^54]: Nouvelle expression selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607). Il a été tenu compte de cette mod. dans tout le texte.
+[^55]: RS 172.010.1
+[^56]: [RO 1985 775; 1996 1807; 2000 187 art. 21 ch. 3, 1861; 2004 4263, 4871; 2008 683, 4617, 5747 annexe ch. 8; 2010 5461; 2011 3151, 4541; 2012 3631 ch. I 8; 2013 2641]
+[^57]: Les mod. peuvent être consultées au RO 2013 4593.
+[^58]: RS 414.20
+[^59]: RO 2010 5461
+[^60]: Phrase insérée dans ledit art. jusqu’au 31 déc. 2014.
+[^61]: RS 414.20;en vigueur depuis le 1er janv. 2015.
