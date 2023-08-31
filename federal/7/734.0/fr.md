@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/19/259_252_257"
 title: "Loi fédérale du 24 juin 1902 concernant les installations électriques à faible et à fort courant (Loi sur les installations électriques, LIE)"
 short: "LIE"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/19/259_252_257/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-19-259_252_257-20210101-fr-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/19/259_252_257/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-19-259_252_257-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Loi fédérale <br>concernant les installations électriques à faible et à fort courant
 
-(Loi sur les installations électriques, LIE)**[^1]**
+(Loi sur les installations électriques, LIE)[^1]
 
-du 24 juin 1902 (Etat le 1<sup>er</sup> janvier 2021)
+du 24 juin 1902 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse
 
@@ -384,13 +384,13 @@ Les entreprises d’installations à fort courant devront fournir à l’inspect
 
 <sup>1</sup> Les autorités chargées de l’exécution traitent les données personnelles nécessaires à l’application de la présente loi, y compris les données relatives aux poursuites pénales et administratives et aux sanctions visées aux art. 55 ss.
 
-<sup>2</sup> Elles peuvent conserver ces données dans un fichier électronique et procéder aux échanges de données nécessaires à l’exécution uniforme de la présente loi.
+<sup>2</sup> Elles peuvent procéder aux échanges de données nécessaires à l’exécution uniforme de la présente loi.[^74]
 
 ###### Art. 26
 
 Le contrôle prévu au chapitre IV ne s’étend pas aux installations intérieures. Par contre, le fournisseur d’énergie électrique sera tenu de justifier qu’elles sont contrôlées d’une autre façon. Il pourra être procédé à des inspections pour vérifier les mesures prises.
 
-###### Art. 26a[^74]
+###### Art. 26a[^75]
 
 <sup>1</sup> Conformément aux exigences de l’OFEN, les exploitants documentent leurs installations électriques d’une tension nominale supérieure à 36 kV sous forme de géodonnées, qu’ils transmettent à l’OFEN.
 
@@ -398,7 +398,7 @@ Le contrôle prévu au chapitre IV ne s’étend pas aux installations intérieu
 
 <sup>3</sup> Le Conseil fédéral peut déclarer obligatoire la documentation selon l’al. 1 également pour les installations électriques d’une tension nominale inférieure ou égale à 36 kV. Il règle les autorisations d’accès à ces données.
 
-# V. Dispositions concernant la responsabilité[^75]
+# V. Dispositions concernant la responsabilité[^76]
 
 ###### Art. 27
 
@@ -419,7 +419,7 @@ Si l’installation électrique se subdivise en plusieurs parties exploitées pa
 
 ###### Art. 29
 
-Les indemnités pour dommages provenant d’un incendie causé par l’exploitation d’une installation électrique sont réglées par les dispositions du code des obligations[^76].
+Les indemnités pour dommages provenant d’un incendie causé par l’exploitation d’une installation électrique sont réglées par les dispositions du code des obligations[^77].
 
 ###### Art. 30
 
@@ -431,9 +431,9 @@ Lorsque des entreprises électriques se causent réciproquement un dommage, elle
 
 ###### Art. 32
 
-<sup>1</sup> L’entrepreneur exploitant une installation à fort ou à faible courant est tenu de dénoncer sans délai à l’autorité locale prévue à l’art. 4 de la loi fédérale du 23 mars 1877[^77] concernant le travail dans les fabriques, tout accident corporel de quelque gravité, ainsi que tout dommage important causé aux choses appartenant à des tiers.
+<sup>1</sup> L’entrepreneur exploitant une installation à fort ou à faible courant est tenu de dénoncer sans délai à l’autorité locale prévue à l’art. 4 de la loi fédérale du 23 mars 1877[^78] concernant le travail dans les fabriques, tout accident corporel de quelque gravité, ainsi que tout dommage important causé aux choses appartenant à des tiers.
 
-<sup>2</sup> Cette autorité ouvre immédiatement une enquête officielle sur la cause et les conséquences de tout accident important; dans les cas graves, elle peut se faire assister d’experts. Elle annonce l’accident au gouvernement cantonal, qui en avise le DETEC.[^78]
+<sup>2</sup> Cette autorité ouvre immédiatement une enquête officielle sur la cause et les conséquences de tout accident important; dans les cas graves, elle peut se faire assister d’experts. Elle annonce l’accident au gouvernement cantonal, qui en avise le DETEC.[^79]
 
 ###### Art. 33
 
@@ -451,15 +451,15 @@ Il ne peut être réclamé d’indemnité, dans le sens des art. 27 et 28, s’i
 
 ###### Art. 36
 
-<sup>1</sup> Le montant des indemnités est réglé suivant les dispositions du code des obligations[^79].
+<sup>1</sup> Le montant des indemnités est réglé suivant les dispositions du code des obligations[^80].
 
 <sup>2</sup> En cas de lésion corporelle, l’indemnité pour l’entretien ou le gain futur est fixée par le tribunal sous la forme d’un capital ou d’une rente annuelle.
 
 <sup>3</sup> Si les conséquences de la lésion ne peuvent être exactement appréciées au moment où le jugement est rendu, le juge pourra exceptionnellement réserver une revision ultérieure de sa décision, aussi bien pour le cas de mort ou d’aggravation que pour le cas d’une amélioration de l’état du blessé. La demande de revision doit être faite dans l’année qui suit le jugement.
 
-###### Art. 37[^80]
+###### Art. 37[^81]
 
-L’action en réparation d’un dommage se prescrit conformément aux dispositions du code des obligations[^81] sur les actes illicites.
+L’action en réparation d’un dommage se prescrit conformément aux dispositions du code des obligations[^82] sur les actes illicites.
 
 ###### Art. 38
 
@@ -469,7 +469,7 @@ Dans toute action en indemnité de cette nature, le tribunal prononce sur les fa
 
 Sont sans valeur légale les règlements, publications ou conventions spéciales qui excluraient ou limiteraient d’avance la responsabilité telle qu’elle résulte des dispositions de la présente loi.
 
-###### Art. 40[^82]
+###### Art. 40[^83]
 
 ###### Art. 41
 
@@ -477,66 +477,66 @@ Les dispositions du chapitre V touchant la responsabilité ne sont pas applicabl
 
 # VI. Expropriation
 
-###### Art. 42[^83]
+###### Art. 42[^84]
 
-###### Art. 43[^84]
+###### Art. 43[^85]
 
 <sup>1</sup> L’entreprise qui sollicite l’approbation des plans dispose du droit d’expropriation.
 
 <sup>2</sup> Le DETEC peut accorder ce droit aux preneurs d’énergie.
 
-###### Art. 44[^85]
+###### Art. 44[^86]
 
 Le droit d’expropriation peut être exercé le cas échéant pour la construction et la transformation d’installations de transport et de distribution d’énergie électrique et des installations à courant faible nécessaires à leur exploitation.
 
-###### Art. 45[^86]
+###### Art. 45[^87]
 
-<sup>1</sup> Après clôture de la procédure d’approbation des plans, des procédures de conciliation et d’estimation sont ouvertes, au besoin, devant la commission fédérale d’estimation (commission d’estimation), conformément à la LEx[^87].[^88]
+<sup>1</sup> Après clôture de la procédure d’approbation des plans, des procédures de conciliation et d’estimation sont ouvertes, au besoin, devant la commission fédérale d’estimation (commission d’estimation), conformément à la LEx[^88].[^89]
 
-<sup>2</sup> ...[^89]
+<sup>2</sup> ...[^90]
 
 <sup>3</sup> Le président de la commission d’estimation peut autoriser l’envoi en possession anticipé lorsque la décision d’approbation des plans est exécutoire. L’expropriant est présumé subir un préjudice sérieux s’il ne bénéficie pas de l’entrée en possession anticipée. Au surplus, l’art. 76 LEx est applicable.
 
-###### Art. 46 à 50[^90]
+###### Art. 46 à 50[^91]
 
-###### Art. 51 et 52[^91]
+###### Art. 51 et 52[^92]
 
-###### Art. 53[^92]
+###### Art. 53[^93]
 
-###### Art. 53<sup>bis</sup>[^93]
+###### Art. 53<sup>bis</sup>[^94]
 
-###### Art. 54[^94]
+###### Art. 54[^95]
 
 # VII. Dispositions pénales
 
-###### Art. 55[^95]
+###### Art. 55[^96]
 
 <sup>1</sup>
 
-Est puni d’une amende de 100 000 francs au plus, à moins que le code pénal[^96] prévoie une peine plus sévère, celui qui, intentionnellement:
+Est puni d’une amende de 100 000 francs au plus, à moins que le code pénal[^97] prévoie une peine plus sévère, celui qui, intentionnellement:
 
-- a.[^97] en tant qu’exploitant, construit ou modifie, ou fait construire ou modifier, une installation électrique sans avoir fait approuver les plans conformément à l’art. 16;
+- a.[^98] en tant qu’exploitant, construit ou modifie, ou fait construire ou modifier, une installation électrique sans avoir fait approuver les plans conformément à l’art. 16;
 - b. remet ou fait remettre en service de son propre chef une installation électrique qui, sur l’ordre de l’office de contrôle compétent, a été mise hors circuit pour cause de défectuosité dangereuse;
-- c.[^98] importe, offre ou met à disposition sur le marché un appareil électrique qui ne remplit pas les exigences en matière de compatibilité électromagnétique;
-- d.[^99] met en service, met en place ou utilise un appareil électrique ou une installation fixe qui ne remplit pas les exigences en matière de compatibilité électromagnétique.
+- c.[^99] importe, offre ou met à disposition sur le marché un appareil électrique qui ne remplit pas les exigences en matière de compatibilité électromagnétique;
+- d.[^100] met en service, met en place ou utilise un appareil électrique ou une installation fixe qui ne remplit pas les exigences en matière de compatibilité électromagnétique.
 
-<sup>2</sup> La négligence est punie d’une amende de 20 000 francs au plus.[^100]
+<sup>2</sup> La négligence est punie d’une amende de 20 000 francs au plus.[^101]
 
-<sup>2bis</sup> Lorsque l’amende entrant en considération ne dépasse pas 20 000 francs et que l’enquête impliquerait à l’égard des personnes punissables en vertu de l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^101] des mesures d’instruction hors de proportion avec la peine encourue, l’autorité peut renoncer à poursuivre ces personnes et condamner l’entreprise (art. 7 DPA) à leur place au paiement de l’amende.[^102]
+<sup>2bis</sup> Lorsque l’amende entrant en considération ne dépasse pas 20 000 francs et que l’enquête impliquerait à l’égard des personnes punissables en vertu de l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^102] des mesures d’instruction hors de proportion avec la peine encourue, l’autorité peut renoncer à poursuivre ces personnes et condamner l’entreprise (art. 7 DPA) à leur place au paiement de l’amende.[^103]
 
 <sup>3</sup> Le Conseil fédéral peut prévoir les mêmes peines pour les infractions aux dispositions d’exécution qui soumettent certaines activités à autorisation.
 
-###### Art. 56[^103]
+###### Art. 56[^104]
 
 <sup>1</sup> Celui qui, en dépit d’un avertissement et bien qu’il ait été menacé de la peine prévue au présent article, ne se conforme pas à une disposition de la présente loi ou d’une ordonnance d’exécution de cette loi ou à une décision officielle fondée sur une telle disposition sera puni d’une amende d’ordre de 5000 francs au plus.
 
-<sup>2</sup> Le renvoi du contrevenant devant le juge pour infraction aux art. 285 ou 286 du code pénal suisse[^104] est réservé.
+<sup>2</sup> Le renvoi du contrevenant devant le juge pour infraction aux art. 285 ou 286 du code pénal suisse[^105] est réservé.
 
-###### Art. 57[^105]
+###### Art. 57[^106]
 
 <sup>1</sup>
 
-La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^106] est applicable. L’autorité administrative compétente pour la poursuite et le jugement des infractions à la présente loi, ainsi que pour l’exécution des décisions est:
+La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^107] est applicable. L’autorité administrative compétente pour la poursuite et le jugement des infractions à la présente loi, ainsi que pour l’exécution des décisions est:
 
 - a. concernant l’art. 55, al. 1, let. a et b: l’OFEN;
 - b. concernant l’art. 55, al. 1, let. c et d: l’Office fédéral de la communication.
@@ -545,43 +545,43 @@ La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^106] est ap
 
 <sup>3</sup> L’al. 1 s’applique par analogie pour déterminer l’autorité administrative compétente dans le cas de l’art. 56.
 
-<sup>4</sup> La poursuite des infractions visées aux art. 55, al. 1, let. a et b, et 56, qui sont commises dans le domaine relevant de l’autorité de surveillance des chemins de fer, lors de la construction ou de l’exploitation de chemins de fer ou d’autres moyens de transport concessionnés est ouverte sur plainte de ladite autorité. La compétence en matière de poursuite pénale est réglée par l’art. 88*a*, de la loi fédérale du 20 décembre 1957 sur les chemins de fer[^107].
+<sup>4</sup> La poursuite des infractions visées aux art. 55, al. 1, let. a et b, et 56, qui sont commises dans le domaine relevant de l’autorité de surveillance des chemins de fer, lors de la construction ou de l’exploitation de chemins de fer ou d’autres moyens de transport concessionnés est ouverte sur plainte de ladite autorité. La compétence en matière de poursuite pénale est réglée par l’art. 88*a*, de la loi fédérale du 20 décembre 1957 sur les chemins de fer[^108].
 
-###### Art. 58 et 59[^108]
+###### Art. 58 et 59[^109]
 
-###### Art. 60[^109]
+###### Art. 60[^110]
 
 # VIII. Dispositions finales
 
 ###### Art. 61
 
-La loi fédérale du 26 juin 1889 concernant l’établissement de lignes télégraphiques et téléphoniques[^110] et l’art. 66 du code pénal fédéral du 4 février 1853[^111] sont abrogés par l’entrée en vigueur de la présente loi.
+La loi fédérale du 26 juin 1889 concernant l’établissement de lignes télégraphiques et téléphoniques[^111] et l’art. 66 du code pénal fédéral du 4 février 1853[^112] sont abrogés par l’entrée en vigueur de la présente loi.
 
-###### Art. 62[^112]
+###### Art. 62[^113]
 
-###### Art. 63[^113]
+###### Art. 63[^114]
 
 <sup>1</sup> Les demandes d’approbation des plans en cours d’examen lors de l’entrée en vigueur de la modification du 18 juin 1999 de la présente loi sont régies par les nouvelles règles de procédure. En cas d’expropriation, la procédure d’opposition est au besoin mise en œuvre a posteriori.
 
 <sup>2</sup> Les recours pendants sont régis par les anciennes règles de procédure.
 
-###### Art. 64[^114]
+###### Art. 64[^115]
 
 L’art. 15*c* n’est pas applicable aux demandes d’approbation des plans déposées avant l’entrée en vigueur de la modification du 15 décembre 2017.
 
-Date de l’entrée en vigueur:[^115] 1<sup>er</sup> février 1903
+Date de l’entrée en vigueur:[^116] 1<sup>er</sup> février 1903
 
 Art. 19: 17 octobre 1902
 
-[^1]: Parenthèse introduite par le ch. 11 de l’app. à la L du 30 avr. 1997 sur l’entreprise de télécommunications, en vigueur depuis le 1er janv. 1998 (RO 1997 2480; FF 1996 III 1260).
+[^1]: Parenthèse introduite par l’app. ch. 11 de la L du 30 avr. 1997 sur l’entreprise de télécommunications, en vigueur depuis le 1er janv. 1998 (RO 1997 2480; FF 1996 III 1260).
 [^2]: RS 101
 [^3]: Nouvelle teneur selon le ch. I 1 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
 [^4]: FF 1899 IV 441
 [^5]: Nouvelle expression selon le ch. I 1 de la LF du 15 déc. 2017, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679). Il a été tenu compte de cette modification dans tout le texte.
 [^6]: Nouvelle teneur selon le ch. I 8 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^7]: Nouvelle teneur selon le ch. 4 de l’app. à la L du 21 juin 1991 sur les télécommunications, en vigueur depuis le 1er mai 1992 (RO 1992 581; FF 1988 I 1260).
-[^8]: Nouvelle teneur selon le ch. 4 de l’app. à la L du 21 juin 1991 sur les télécommunications, en vigueur depuis le 1er mai 1992 (RO 1992 581; FF 1988 I 1260).
-[^9]: Introduite par le ch. 4 de l’app. à la L du 21 juin 1991 sur les télécommunications, en vigueur depuis le 1er mai 1992 (RO 1992 581; FF 1988 I 1260).
+[^7]: Nouvelle teneur selon l’app. ch. 4 de la L du 21 juin 1991 sur les télécommunications, en vigueur depuis le 1er mai 1992 (RO 1992 581; FF 1988 I 1260).
+[^8]: Nouvelle teneur selon l’app. ch. 4 de la L du 21 juin 1991 sur les télécommunications, en vigueur depuis le 1er mai 1992 (RO 1992 581; FF 1988 I 1260).
+[^9]: Introduite par l’app. ch. 4 de la L du 21 juin 1991 sur les télécommunications, en vigueur depuis le 1er mai 1992 (RO 1992 581; FF 1988 I 1260).
 [^10]: [RO 1992 581, 1993 901 annexe ch. 18. RO 1997 2187 art. 65]. Voir actuellement la L du 30 avr. 1997 (RS 784.10).
 [^11]: Abrogé par le ch. II 30 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 [^12]: Introduit par l’annexe ch. II 8 de la L du 30 sept. 2016 sur l’énergie (RO 2017 6839; FF 2013 6771). Nouvelle teneur selon le ch. I 1 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
@@ -640,51 +640,52 @@ Art. 19: 17 octobre 1902
 [^65]: Introduit par le ch. I 1 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
 [^66]: RS 711
 [^67]: Abrogé par l’annexe ch. 3 de la L du 23 mars 2007 sur l’approvisionnement en électricité, avec effet au 1er janv. 2008 (RO 2007 3425; FF 2005 1493).
-[^68]: Nouvelle teneur selon le ch. 11 de l’app. à la L du 30 avr. 1997 sur l’entreprise de télécommunications, en vigueur depuis le 1er janv. 1998 (RO 1997 2480; FF 1996 III 1260).
+[^68]: Nouvelle teneur selon l’app. ch. 11 de la L du 30 avr. 1997 sur l’entreprise de télécommunications, en vigueur depuis le 1er janv. 1998 (RO 1997 2480; FF 1996 III 1260).
 [^69]: Nouvelle expression selon le ch. I 8 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221). Il a été tenu compte de cette mod. dans tout le texte.
 [^70]: Nouvelle teneur selon le ch. I 8 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
 [^71]: Nouvelle teneur selon l’annexe ch. 72 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 [^72]: Nouvelle teneur selon le ch. I 8 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
 [^73]: Introduit par le ch. I 8 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^74]: Introduit par le ch. I 1 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
-[^75]: Dans la mesure où elles concernent les rapports du propriétaire de l’entreprise avec ses travailleurs assurés obligatoirement, ces disp. sont abrogées par l’art. 128 ch. 2 de la LF du 13 juin 1911 sur l’assurance-maladie [RS 8 283] et l’art. 44 al. 2 de la LF du 20 mars 1981 sur l’assurance-accidents (RS 832.20).
-[^76]: [RO 5 577, 11 449; RS 2 776 art. 103 al. 1. RS 2 3 tit. fin. art. 60 al. 2, 2 189 in fine, art. 18 disp. fin. et trans. tit. XXIV à XXXIII]. Actuellement: les dispositions du CO (RS 220). Nouvelle expression selon l’annexe ch. 11 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221). Il a été tenu compte de cette mod. dans tout le texte.
-[^77]: [RO 3 224, 21 358. RS 8 3 art. 95 al. 1]. Quoique la législation fédérale actuelle n’ait pas repris les dispositions mentionnées, le présent article est toujours applicable.
-[^78]: Nouvelle teneur selon le ch. I 8 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^79]: Actuellement: suivant les dispositions du CO (RS 220).
-[^80]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^81]: RS 220
-[^82]: Abrogé. Voir art. 128 de la LF du 13 juin 1911 sur l’assurance-maladie, avec effet au 1er avril 1918 (RS 8 283).
-[^83]: Abrogé par le ch. I 8 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, avec effet au 1er janv. 2000 (RO 1999 3071; FF 1998 3071).
-[^84]: Nouvelle teneur selon le ch. I 8 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^85]: Nouvelle teneur selon l’annexe ch. 3 de la L du 23 mars 2007 sur l’approvisionnement en électricité, en vigueur depuis le 1er janv. 2008 (RO 2007 3425; FF 2005 1493).
-[^86]: Nouvelle teneur selon le ch. I 8 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^87]: RS 711
-[^88]: Nouvelle teneur selon l’annexe ch. 12 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^89]: Abrogé par l’annexe ch. 12 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^90]: Abrogés par le ch. I 8 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, avec effet au 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^91]: Abrogés par l’art. 121 let. c de la LF du 20 juin 1930 sur l’expropriation, avec effet au 1er janv. 1932 (RO 47 701; FF 1926 II 1).
-[^92]: Abrogé par le ch. I 8 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, avec effet au 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^93]: Introduit par l’art. 121 let. e de la LF du 20 juin 1930 sur l’expropriation (RO 47 701; FF 1926 II 1). Abrogé par le ch. I 8 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, avec effet au 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^94]: Abrogé par l’art. 121 let. f de la LF du 20 juin 1930 sur l’expropriation, avec effet au 1er janv. 1932 (RO 47 701; FF 1926 II 1).
-[^95]: Nouvelle teneur selon l’annexe ch. 3 de la L du 23 mars 2007 sur l’approvisionnement en électricité, en vigueur depuis le 1er janv. 2008 (RO 2007 3425; FF 2005 1493).
-[^96]: RS 311.0
-[^97]: Nouvelle teneur selon le ch. I 1 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
-[^98]: Introduite par l’annexe ch. 3 de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^74]: Nouvelle teneur selon l’annexe 1 ch. II 58 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^75]: Introduit par le ch. I 1 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
+[^76]: Dans la mesure où elles concernent les rapports du propriétaire de l’entreprise avec ses travailleurs assurés obligatoirement, ces disp. sont abrogées par l’art. 128 ch. 2 de la LF du 13 juin 1911 sur l’assurance-maladie [RS 8 283] et l’art. 44 al. 2 de la LF du 20 mars 1981 sur l’assurance-accidents (RS 832.20).
+[^77]: [RO 5 577, 11 449; RS 2 776 art. 103 al. 1. RS 2 3 tit. fin. art. 60 al. 2, 2 189 in fine, art. 18 disp. fin. et trans. tit. XXIV à XXXIII]. Actuellement: les dispositions du CO (RS 220). Nouvelle expression selon l’annexe ch. 11 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221). Il a été tenu compte de cette mod. dans tout le texte.
+[^78]: [RO 3 224, 21 358. RS 8 3 art. 95 al. 1]. Quoique la législation fédérale actuelle n’ait pas repris les dispositions mentionnées, le présent article est toujours applicable.
+[^79]: Nouvelle teneur selon le ch. I 8 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^80]: Actuellement: suivant les dispositions du CO (RS 220).
+[^81]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^82]: RS 220
+[^83]: Abrogé. Voir art. 128 de la LF du 13 juin 1911 sur l’assurance-maladie, avec effet au 1er avril 1918 (RS 8 283).
+[^84]: Abrogé par le ch. I 8 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, avec effet au 1er janv. 2000 (RO 1999 3071; FF 1998 3071).
+[^85]: Nouvelle teneur selon le ch. I 8 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^86]: Nouvelle teneur selon l’annexe ch. 3 de la L du 23 mars 2007 sur l’approvisionnement en électricité, en vigueur depuis le 1er janv. 2008 (RO 2007 3425; FF 2005 1493).
+[^87]: Nouvelle teneur selon le ch. I 8 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^88]: RS 711
+[^89]: Nouvelle teneur selon l’annexe ch. 12 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^90]: Abrogé par l’annexe ch. 12 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^91]: Abrogés par le ch. I 8 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, avec effet au 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^92]: Abrogés par l’art. 121 let. c de la LF du 20 juin 1930 sur l’expropriation, avec effet au 1er janv. 1932 (RO 47 701; FF 1926 II 1).
+[^93]: Abrogé par le ch. I 8 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, avec effet au 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^94]: Introduit par l’art. 121 let. e de la LF du 20 juin 1930 sur l’expropriation (RO 47 701; FF 1926 II 1). Abrogé par le ch. I 8 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, avec effet au 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^95]: Abrogé par l’art. 121 let. f de la LF du 20 juin 1930 sur l’expropriation, avec effet au 1er janv. 1932 (RO 47 701; FF 1926 II 1).
+[^96]: Nouvelle teneur selon l’annexe ch. 3 de la L du 23 mars 2007 sur l’approvisionnement en électricité, en vigueur depuis le 1er janv. 2008 (RO 2007 3425; FF 2005 1493).
+[^97]: RS 311.0
+[^98]: Nouvelle teneur selon le ch. I 1 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
 [^99]: Introduite par l’annexe ch. 3 de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
-[^100]: Nouvelle teneur selon le ch. I 1 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
-[^101]: RS 313.0
-[^102]: Introduit par le ch. I 1 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
-[^103]: Nouvelle teneur selon l’annexe ch. 12 de la LF du 22 mars 1974 sur sur le droit pénal administratif, en vigueur depuis le 1er janv. 1975 (RO 54 781; FF 1971 I 1017).
-[^104]: RS 311.0
-[^105]: Nouvelle teneur selon l’annexe ch. 3 de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
-[^106]: RS 313.0
-[^107]: RS 742.101
-[^108]: Abrogés (art. 398 al. 2 let. e CP – RS 3 193). Voir actuellement l’art. 146 CP (RS 311.0).
-[^109]: Abrogé par l’annexe ch. 12 de la LF du 22 mars 1974 sur sur le droit pénal administratif, avec effet au 1er janv. 1975 (RO 54 781; FF 1971 I 1017).
-[^110]: [RO 11 231]
-[^111]: [RO III 335, VI 300 art. 5, 19 244, 28 113 art. 227 al. 1 ch. 6; RS 3 295 art. 342 al. 2 ch. 3. RO 54 781 art. 398 al. 2 let. a].
-[^112]: Abrogé par le ch. II 30 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^113]: Introduit par le ch. I 8 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^114]: Introduit par le ch. I 1 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
-[^115]: ACF du 17 oct. 1902
+[^100]: Introduite par l’annexe ch. 3 de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^101]: Nouvelle teneur selon le ch. I 1 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
+[^102]: RS 313.0
+[^103]: Introduit par le ch. I 1 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
+[^104]: Nouvelle teneur selon l’annexe ch. 12 de la LF du 22 mars 1974 sur sur le droit pénal administratif, en vigueur depuis le 1er janv. 1975 (RO 54 781; FF 1971 I 1017).
+[^105]: RS 311.0
+[^106]: Nouvelle teneur selon l’annexe ch. 3 de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^107]: RS 313.0
+[^108]: RS 742.101
+[^109]: Abrogés (art. 398 al. 2 let. e CP – RS 3 193). Voir actuellement l’art. 146 CP (RS 311.0).
+[^110]: Abrogé par l’annexe ch. 12 de la LF du 22 mars 1974 sur sur le droit pénal administratif, avec effet au 1er janv. 1975 (RO 54 781; FF 1971 I 1017).
+[^111]: [RO 11 231]
+[^112]: [RO III 335, VI 300 art. 5, 19 244, 28 113 art. 227 al. 1 ch. 6; RS 3 295 art. 342 al. 2 ch. 3. RO 54 781 art. 398 al. 2 let. a].
+[^113]: Abrogé par le ch. II 30 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^114]: Introduit par le ch. I 8 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^115]: Introduit par le ch. I 1 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
+[^116]: ACF du 17 oct. 1902
