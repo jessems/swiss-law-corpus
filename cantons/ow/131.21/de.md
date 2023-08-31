@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "131.21"
 title: "Verordnung über das Staatsarchiv"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/227546/de"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/231909/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13050"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 131.21
 Verordnung
 über das Staatsarchiv
-vom 18. Oktober 1996 (Stand 1. Juli 2005)
+vom 18. Oktober 1996 (Stand 1. September 2023)
 Der Kantonsrat des Kantons Obwalden,
 gestützt auf Artikel 72 der Kantonsverfassung vom 19. Mai 1968 1),
 beschliesst:
@@ -191,8 +191,8 @@ Art. 10
 Beschränkungen der Einsichtnahme
 
 Archivgut, das nach Personennamen erschlossen ist und besonders
-schützenswerte Personendaten oder Persönlichkeitsprofile enthält, unterliegt einer Schutzfrist von 50 Jahren, ausser wenn die betroffene Person
-einer Einsichtnahme zugestimmt hat.
+schützenswerte Personendaten enthält, unterliegt einer Schutzfrist von 50
+Jahren, ausser wenn die betroffene Person einer Einsichtnahme zugestimmt hat. *
 1
 
 Besteht bei bestimmten Kategorien von Archivgut oder im Einzelfall ein
@@ -292,7 +292,11 @@ Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 1997, 33
 geändert durch
 - das Allgemeine Gebührengesetz vom 21. April 2005, in Kraft seit 1. Juli
-2005 (OGS 2005, 29)
+2005 (OGS 2005, 29),
+- Nachtrag zum Gesetz über den Datenschutz vom 30. Juni 2023 (OGS
+2023, 21), Botschaft und Vorlage des Regierungsrats vom 27. März 2023,
+Kantonsratssitzungen vom 25. Mai und 30. Juni 2023 (22.23.01), in Kraft
+seit 1. September 2023 (OGS 2023, 26)
 
 2)
 3)
@@ -317,18 +321,23 @@ Fundstelle
 
 18.10.1996
 21.04.2005
+30.06.2023
 
 01.01.1997
 01.07.2005
+01.09.2023
 
 Erlass
 Art. 15
+Art. 10 Abs. 1
 
 Erstfassung
 aufgehoben
+geändert
 
 OGS 1997, 33
 OGS 2005, 29
+OGS 2023, 21
 
 7
 
@@ -346,18 +355,23 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 10 Abs. 1
 Art. 15
 
 18.10.1996
+30.06.2023
 21.04.2005
 
 01.01.1997
+01.09.2023
 01.07.2005
 
 Erstfassung
+geändert
 aufgehoben
 
 OGS 1997, 33
+OGS 2023, 21
 OGS 2005, 29
 
 8
