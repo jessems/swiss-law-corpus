@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/597"
 title: "Verordnung vom 2. September 2015 über die Zulassung als Strassentransportunternehmen im Personen- und Güterverkehr (STUV)"
 short: "STUV"
 lang: "de"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/597/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2015-597-20230123-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/597/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2015-597-20230901-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Zulassung als Strassentransportunternehmen <br>im Perso
 
 (STUV)
 
-vom 2. September 2015 (Stand am 23. Januar 2023)
+vom 2. September 2015 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -171,9 +171,9 @@ Zur Identifizierung der Verkehrsleiter und Verkehrsleiterinnen erfasst das BAV i
 
 <sup>2</sup> Zugang im Abrufverfahren haben die nach Artikel 18 der Verordnung (EG) Nr. 1071/2009[^7] von den EU-Mitgliedstaaten und EWR-Staaten benannten Kontaktstellen.
 
-###### Art. 14 Auskunfts- und Berichtigungsrecht
+###### Art. 14[^8] Auskunfts- und Berichtigungsrecht
 
-Verlangt eine Person Auskunft über ihre Daten oder deren Berichtigung, so muss sie beim BAV ein schriftliches Gesuch einreichen. Sie muss sich im Gesuch über ihre Identität ausweisen.
+Verlangt eine Person Auskunft über ihre Daten, so muss sie in der Form nach Artikel 16 der Datenschutzverordnung vom 31. August 2022[^9] ein Gesuch beim BAV einreichen. Die Geltendmachung des Berichtigungsrechts durch die betroffene Person richtet sich nach Artikel 41 des Datenschutzgesetzes vom 25. September 2020[^10].
 
 # 7. Abschnitt: Meldung an ausländische Behörden
 
@@ -194,7 +194,7 @@ Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig die folgenden Dokumen
 
 ###### Art. 17 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 1. November 2000[^8] über die Zulassung als Strassentransportunternehmen im Personen- und Güterverkehr wird aufgehoben.
+Die Verordnung vom 1. November 2000[^11] über die Zulassung als Strassentransportunternehmen im Personen- und Güterverkehr wird aufgehoben.
 
 ###### Art. 18 Inkrafttreten
 
@@ -207,4 +207,7 @@ Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 [^5]: Verordnung (EG) Nr. 1071/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 zur Festlegung gemeinsamer Regeln für die Zulassung zum Beruf des Kraftverkehrsunternehmers und zur Aufhebung der Richtlinie 96/26/EG des Rates, ABl. L 300 vom 14.11.2009, S. 51; zuletzt geändert durch Verordnung (EU) Nr. 517/2013, ABl. L 158 vom 10.6.2013, S. 1.
 [^6]: SR 745.11
 [^7]: Siehe Fussnote zu Art. 6 Abs. 2.
-[^8]: [AS 2000 2890; 2003 2484; 2009 5959 Ziff. I 7]
+[^8]: Fassung gemäss Anhang 2 Ziff. II 82 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^9]: SR 235.11
+[^10]: SR 235.1
+[^11]: [AS 2000 2890; 2003 2484; 2009 5959 Ziff. I 7]

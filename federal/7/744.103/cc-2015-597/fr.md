@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/597"
 title: "Ordonnance du 2 septembre 2015 sur la licence d'entreprise de transport de voyageurs et de marchandises par route (OTVM)"
 short: "OTVM"
 lang: "fr"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/597/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-2015-597-20230123-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/597/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2015-597-20230901-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la licence d’entreprise de transport <br>de voyageurs et de 
 
 (OTVM)
 
-du 2 septembre 2015 (État le 23 janvier 2023)
+du 2 septembre 2015 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -171,9 +171,9 @@ A des fins d’identification des gestionnaires de transport, l’OFT consigne d
 
 <sup>2</sup> Ont accès par procédure d’appel les points de contact nationaux désignés conformément à l’art. 18 du règlement (CE) n<sup>o</sup> 1071/2009[^7] par les États membres de l’UE et par les États membres de l’EEE.
 
-###### Art. 14 Droit d’accès et de rectification
+###### Art. 14[^8] Droit d’accès et de rectification
 
-Si une personne demande des informations sur les données la concernant ou la rectification de ces données, elle doit en faire la demande écrite à l’OFT. Dans sa demande, elle doit attester son identité.
+Si une personne demande des informations sur les données la concernant, elle doit présenter une demande à l’OFT dans la forme prévue à l’art. 16 de l’ordonnance du 31 août 2022 sur la protection des données[^9]. L’exercice du droit à la rectification par la personne concernée est régi par l’art. 41 de la loi fédérale du 25 septembre 2020 sur la protection des données[^10].
 
 # Section 7 Information des autorités étrangères
 
@@ -194,7 +194,7 @@ Sera puni de l’amende quiconque, intentionnellement ou par négligence, n’es
 
 ###### Art. 17 Abrogation d’un autre acte
 
-L’ordonnance du 1<sup>er</sup> novembre 2000 sur la licence d’entreprise de transport de voyageurs et de marchandises par route[^8] est abrogée.
+L’ordonnance du 1<sup>er</sup> novembre 2000 sur la licence d’entreprise de transport de voyageurs et de marchandises par route[^11] est abrogée.
 
 ###### Art. 18 Entrée en vigueur
 
@@ -207,4 +207,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2016.
 [^5]: Règlement (CE) no 1071/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes sur les conditions à respecter pour exercer la profession de transporteur par route, et abrogeant la directive 96/26/CE du Conseil, JO L 300 du 14.11.2009, p. 51; modifié en dernier lieu par le règlement (UE) no 517/2013, JO L 158 du 10.6.2013, p. 1.
 [^6]: RS 745.11
 [^7]: Cf. note de bas de page relative à l’art. 6, al. 2.
-[^8]: [RO 2000 2890; 2003 2484; 2009 5959 ch. I 7]
+[^8]: Nouvelle teneur selon l’annexe 2 ch. II 82 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^9]: RS 235.11
+[^10]: RS 235.1
+[^11]: [RO 2000 2890; 2003 2484; 2009 5959 ch. I 7]
