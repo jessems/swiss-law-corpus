@@ -4,8 +4,8 @@ sr: "221.213.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/60"
 title: "Verordnung des WBF vom 22. Januar 2008 über die Erhebung des für die Mietzinse massgebenden hypothekarischen Durchschnittszinssatzes (Zinssatzverordnung)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/60/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2008-60-20130101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/60/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2008-60-20230901-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,9 +15,9 @@ Verordnung des WBF <br>über die Erhebung des für die Mietzinse <br>massgebende
 
 (Zinssatzverordnung)
 
-vom 22. Januar 2008 (Stand am 1. Januar 2013)
+vom 22. Januar 2008 (Stand am 1. September 2023)
 
-Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)*<sup>[^1]</sup>*,
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)<sup>[^1]</sup>,
 
 gestützt auf Artikel 12*a* Absatz 4 der Verordnung vom 9. Mai 1990[^2] über die Miete und Pacht von Wohn- und Geschäftsräumen (VMWG),
 
@@ -60,7 +60,7 @@ Der auf den Durchschnittszinssatz gestützte Referenzzinssatz wird zwei Monate n
 
 <sup>1</sup> Alle an der Datenerhebung beteiligten Personen sind zur Verschwiegenheit verpflichtet. Zur Wahrung der Geheimhaltung werden die Daten zusammengefasst.
 
-<sup>2</sup> Die Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^5] über den Datenschutz sind anwendbar.
+<sup>2</sup> Die Bestimmungen des Datenschutzgesetzes vom 25. September 2020[^5] sind anwendbar.[^6]
 
 ###### Art. 6 Schlussbestimmungen
 
@@ -75,3 +75,4 @@ Der auf den Durchschnittszinssatz gestützte Referenzzinssatz wird zwei Monate n
 [^3]: SR 952.02
 [^4]: SR 952.0
 [^5]: SR 235.1
+[^6]: Fassung gemäss Ziff. I der V des WBF vom 28. Juni 2023, in Kraft seit 1. Sept. 2023 (AS 2023 349).
