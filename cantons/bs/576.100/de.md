@@ -1,303 +1,189 @@
 ---
 jurisdiction: "BS"
 number: "576.100"
-title: "Gesetz betreffend Einführung des Bundesgesetzes über den Zivilschutz vom 23. März 1962"
+title: "Gesetz über den Zivilschutz und den Kulturgüterschutz"
 lang: "de"
-version: "2014-01-26"
-source: "https://www.lexfind.ch/tolv/222868/de"
+version: "2023-09-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/576.100/versions/6016/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4200"
-format: "pdf"
+format: "lexwork"
 ---
 
-Einführungsgesetz zum Zivilschutzgesetz
-
 576.100
 
-Gesetz betreffend Einführung des Bundesgesetzes über den Zivilschutz vom
-23. März 1962
-Vom 4. April 1968 (Stand 26. Januar 2014)
+Gesetz über den Zivilschutz und den Kulturgüterschutz
+
+(Zivil- und Kulturgüterschutzgesetz, ZKG)
+
+Vom 21. September 2022 (Stand 1. September 2023)
+
 Der Grosse Rat des Kantons Basel-Stadt,
-auf den Antrag seiner Kommission und gestützt auf das Bundesgesetz über den Zivilschutz vom
-23. März 1962 1),
-erlässt folgendes Gesetz:
 
-I. Allgemeine Organisation
-§ 1
+gestützt auf Art. 96 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz (Bevölkerungs- und Zivilschutzgesetz, BZG) vom 20. Dezember 2019[^1] und Art. 21 Abs. 2 des Bundesgesetzes über den Schutz der Kulturgüter bei bewaffneten Konflikten, bei Katastrophen und in Notlagen (KGSG) vom 20. Juni 2014[^2], nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 20.1705.01 vom 19. Oktober 2021 sowie in den Bericht der Justiz-, Sicherheits- und Sportkommission Nr. 20.1705.02 vom 13. Juli 2022,
 
-Regierungsrat
+beschliesst:
 
-Der Regierungsrat überwacht die Massnahmen über den zivilen Schutz der Personen und Güter gegen die Auswirkungen von kriegerischen Ereignissen. Er beaufsichtigt den Vollzug der Bundesvorschriften über den Zivilschutz und regelt die Zusammenarbeit aller Stellen der kantonalen Verwaltung
-in Zivilschutzangelegenheiten.
-2
-Der Regierungsrat ist zuständig für das Aufgebot der Zivilschutzorganisationen bei einem unerwarteten Kriegsereignis und bei Katastrophen (Art. 4 Abs. 3 und 4 des BG).
-1
+# 1. Gegenstand
 
-§ 2 2)
+###### § 1
 
-Justiz- und Sicherheitsdepartement
+<sup>1</sup> Dieses Gesetz regelt den Vollzug der Bundesgesetzgebung und ihrer Ausführungserlasse über den Zivilschutz und den Kulturgüterschutz.
 
-Soweit nichts anderes bestimmt wird, ist das Justiz- und Sicherheitsdepartement zuständig für den
-Vollzug der eidgenössischen und kantonalen Vorschriften über den Zivilschutz.
-1
+<sup>2</sup> Für den Zivilschutz regelt es namentlich die Organisation, die Aufgaben und die Zuständigkeiten, den Bau und den Betrieb der Schutzbauten, die Verwaltung des Materials sowie die Finanzierung.
 
-§ 3
+<sup>3</sup> Für den Kulturgüterschutz regelt es namentlich die Organisation, die Zuständigkeiten, die Schutzmassnahmen und deren Kostentragung sowie die Meldepflichten.
 
-Bau- und Verkehrsdepartement 3)
+# 2. Zivilschutz
 
-Das Bau- und Verkehrsdepartement ist zuständig für die baulichen Massnahmen im Zivilschutz. 4)
-Der Vollzug des Bundesgesetzes über die baulichen Massnahmen im Zivilschutz vom 4. Oktober
-1963 wird durch ein besonderes Gesetz geregelt.
-1
-2
+## 2.1 Organisation und Aufgaben
 
-§ 4 5)
+###### § 2 Zuständigkeit
 
-Präsidialdepartement
+<sup>1</sup> Der Kanton ist für den Zivilschutz zuständig, soweit nicht der Bund zuständig ist.
 
-Für die Massnahmen zum Schutze kulturell wertvoller Güter vor den Auswirkungen bewaffneter
-Konflikte ist das Präsidialdepartement zuständig (Art. 87 des BG).
-2
-Der Regierungsrat kann weitere zuständige Stellen bezeichnen.
-1
+###### § 3 Organisationsstruktur
 
-§ 5 6)
+<sup>1</sup> Es besteht eine einzige Zivilschutzorganisation.
 
-Departement für Wirtschaft, Soziales und Umwelt
+<sup>2</sup> Der Regierungsrat bezeichnet die für den Zivilschutz zuständigen kantonalen Stellen.
 
-Für die in Zusammenhang mit dem Zivilschutz zu treffenden kriegswirtschaftlichen Massnahmen ist
-das Departement für Wirtschaft, Soziales und Umwelt zuständig (Art. 91 des BG).
-1
+###### § 4 Aufgaben
 
-§ 6 7)
-1)
-2)
-3)
-4)
-5)
-6)
-7)
+<sup>1</sup> Der Zivilschutz nimmt die ihm von der Bundesgesetzgebung und diesem Gesetz ausdrücklich zugewiesenen Aufgaben wahr.
 
-…
+<sup>2</sup> Der Regierungsrat kann dem Zivilschutz weitere Aufgaben des Bevölkerungsschutzes übertragen.
 
-Dieses Bundesgesetz ist aufgehoben und ersetzt worden durch das Zivilschutzgesetz vom 17. 6. 1994 (SR 520.1).
-§ 2 samt Titel: Umbenennung «Polizei- und Militärdepartement» in «Justiz- und Sicherheitsdepartement» durch Abschnitt II. 10. des GRB vom
-10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
-§ 3 Titel: Umbenennung «Baudepartement» in «Bau- und Verkehrsdepartement» durch Abschnitt II. 10. des GRB vom 10. 12. 2008 (wirksam
-seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
-§ 3 Abs. 1: Umbenennung «Baudepartement» in «Bau- und Verkehrsdepartement» durch Abschnitt II. 10. des GRB vom 10. 12. 2008 (wirksam
-seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
-§ 4 samt Titel in der Fassung von Abschnitt II. 10. des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
-§ 5 samt Titel: Umbenennung «Wirtschafts- und Sozialdepartement» in «Departement für Wirtschaft, Soziales und Umwelt» durch Abschnitt II.
-10. des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
-§ 6 aufgehoben durch Abschnitt II. 10. des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
+## 2.2 Ausbildung und Einsatz
 
-1
+###### § 5 Aufgebot
 
-Einführungsgesetz zum Zivilschutzgesetz
+<sup>1</sup> Der Regierungsrat regelt das Aufgebot zur Ausbildung und zu den Einsätzen.
 
-§ 7
+###### § 6 Ausbildung
 
-576.100
+<sup>1</sup> Der Regierungsrat legt die Dauer der in der Zuständigkeit des Kantons liegenden Ausbildungen fest.
 
-Amt für Zivilschutz
+<sup>2</sup> Freiwillig Schutzdienstleistende absolvieren die Grundausbildung.
 
-Dem Justiz- und Sicherheitsdepartement wird ein Amt für Zivilschutz angegliedert. 8)
-Das Amt für Zivilschutz versieht sowohl die Funktionen der kantonalen Zivilschutzstelle als auch
-diejenigen der Gemeinde-Zivilschutzstellen (Art. 9 und 10 des BG) und führt die Geschäfte der Ortsleitung.
-3
-Der Leiter dieses Amtes ist der Chef des Zivilschutzes; er ist zugleich Ortschef (Art. 25ff. und 29ff.
-des BG).
-1
-2
+## 2.3 Schutzbauten
 
-II. Die Schutzorganisationen
-§ 8
+###### § 7 Ersatzbeiträge für nicht erstellte Schutzplätze
 
-Örtliche Schutzorganisation
+<sup>1</sup> Der Regierungsrat legt die Höhe der Ersatzbeiträge für nicht erstellte Schutzplätze fest.
 
-Der ganze Kanton mit den Gemeinden Basel, Riehen und Bettingen bildet eine einzige örtliche
-Schutzorganisation (Art. 17 des BG).
-1
+###### § 8 Baugesuche
 
-§ 9
+<sup>1</sup> Baugesuche sind im Rahmen des Baubewilligungsverfahrens der für den Zivilschutz zuständigen kantonalen Stelle vorzulegen:
 
-Betriebsschutz
+- a) zur Prüfung der Schutzraumbaupflicht, sofern sie den Bau von Wohnhäusern, Heimen und Spitälern enthalten;
+- b) zur Überprüfung der Zulässigkeit von Änderungen an bestehenden Schutzräumen, sofern bei einer Sanierung, einem Umbau oder einer Nutzungsänderung von Gebäuden Änderungen an der Struktur eines Schutzraums oder an den technischen Schutzbausystemen vorgesehen sind;
+- c) wenn sie ein Schutzraumprojekt zum Neubau oder zur Erneuerung von Schutzräumen enthalten.
 
-Der Regierungsrat bestimmt diejenigen Betriebe, die einen Betriebsschutz zu bestellen haben (Art. 9
-des BG).
-2
-Der Regierungsrat kann die Zusammenfassung mehrerer Betriebe zu gemeinsamen Betriebsschutzorganisationen mit einheitlicher Leitung anordnen, wenn es aus praktischen oder taktischen Gründen
-zweckmässig erscheint.
-1
+## 2.4 Zivilschutzfremde Nutzungen
 
-III. Schutzdienstpflicht
-§ 10
+###### § 9 Nutzung von Schutzbauten
 
-Dispensationen
+<sup>1</sup> Die zivilschutzfremde Nutzung von Schutzbauten ist zulässig.
 
-Während der Dauer ihres Amtes sind die Mitglieder des Regierungsrates von der Schutzdienstpflicht
-befreit (Art. 34 Abs. 3 des BG).
-2
-Der Regierungsrat kann auf Gesuch hin weitere Inhaber von besonders wichtigen Ämtern von der
-Schutzdienstpflicht oder von der Pflicht, in der örtlichen Schutzorganisation Dienst zu leisten, befreien.
-1
+###### § 10 Nutzung von Material
 
-§ 11
+<sup>1</sup> Das Material des Zivilschutzes kann den Partnerorganisationen ausgeliehen werden.
 
-Einteilungs-, Entlassungs- und Ausschlussverfahren
+<sup>2</sup> Die Partnerorganisation haftet für am entliehenen Material entstandene Schäden oder dessen Verlust.
 
-Zuständig für die Einteilungen, Entlassungen und Ausschlüsse ist das Amt für Zivilschutz.
-Schutzdienstpflichtige, die öffentlichen und privaten Betrieben, Verwaltungen, Anstalten und Spitälern angehören, sind in erster Linie in die Schutzorganisation ihres Betriebes einzuteilen.
-1
-2
+## 2.5 Finanzierung und vermögensrechtliche Ansprüche
 
-§ 12
+###### § 11 Kostentragung des Kantons
 
-Einsprachen aus gesundheitlichen Gründen
+<sup>1</sup> Der Kanton trägt die Kosten für den Zivilschutz, soweit diese nicht der Bund trägt.
 
-Bei Einsprachen aus gesundheitlichen Gründen entscheidet ein vom Regierungsrat zu bezeichnender
-Vertrauensarzt aufgrund eines Arztzeugnisses.
-2
-Entscheide des Vertrauensarztes können an eine vom Regierungsrat zu bestellende ärztliche Untersuchungskommission als letzte Instanz weitergezogen werden.
-1
+###### § 12 Kostentragung für Einsätze
 
-IV. Ausbildung
-§ 13
-Für die Ausbildung der Angehörigen der Zivilschutzorganisationen ist das Amt für Zivilschutz verantwortlich (Art. 56 und 57 des BG).
-1
+<sup>1</sup> Die Kosten für Einsätze des Zivilschutzes können der Verursacherin oder dem Verursacher auferlegt werden.
 
-8)
+###### § 13 Verfahren für vermögensrechtliche Ansprüche
 
-§ 7 Abs. 1: Umbenennung «Polizei- und Militärdepartement» in «Justiz- und Sicherheitsdepartement» durch Abschnitt II. 10. des GRB vom 10.
-12. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
+<sup>1</sup> Für vermögensrechtliche Ansprüche richten sich die Verfahren über Schadenersatzansprüche und Rückgriffsforderungen betreffend Schäden nach den Vorschriften des Gesetzes über die Haftung des Staates und seines Personals (Haftungsgesetz, HG) vom 17. November 1999. Dabei gelten alle Angehörigen des Zivilschutzes als Personal des Staates.
 
-2
+# 3. Kulturgüterschutz
 
-Einführungsgesetz zum Zivilschutzgesetz
+###### § 14 Zuständigkeiten
 
-576.100
+<sup>1</sup> Der Kanton ist für den Kulturgüterschutz zuständig, soweit nicht der Bund zuständig ist.
 
-V. Ausrüstung, Material, Anlagen und Einrichtungen
-§ 14
+<sup>2</sup> Der Regierungsrat bezeichnet die für den Kulturgüterschutz zuständige kantonale Stelle.
 
-Zeughausverwaltung
+###### § 15 Inventarisierung von Kulturgütern
 
-Die Zeughausverwaltung besorgt die Lagerung, Verwaltung einschliesslich Inventarführung, Wartung und Instandstellung:
-1.
-der Reserven an persönlicher Ausrüstung,
-2.
-des Materials der Hauswehren, soweit es nicht an die Hauseigentümer abgegeben wird,
-3.
-des Materials sowie der Anlagen und Einrichtungen der örtlichen Schutzorganisation,
-4.
-des Materials für die Ausbildung.
-1
+<sup>1</sup> Kulturgüter von nationaler Bedeutung (A-Objekte) und regionaler Bedeutung (B-Objekte), die sich auf dem Kantonsgebiet befinden, werden im Schweizerischen Inventar der Kulturgüter von nationaler und regionaler Bedeutung erfasst.
 
-Soweit Material oder einzelne Anlagen und Einrichtungen der örtlichen Schutzorganisation friedensmässig benützt werden, sind Wartung und Reinigung von der nutzenden Stelle nach den Anordnungen
-der Zeughausverwaltung zu besorgen, welche weiterhin für die Verwaltung zuständig ist.
-3
-Die Zeughausverwaltung ist verantwortlich für die Einsatzbereitschaft des von ihr verwalteten Mate rials sowie der Anlagen und Einrichtungen.
-4
-Die Zeughausverwaltung hat in personeller und materieller Hinsicht alle Vorkehrungen zu treffen,
-dass der Material- und Reparaturdienst des Zivilschutzes auch im Falle einer Mobilmachung der Ar mee sichergestellt ist.
-2
+<sup>2</sup> Der Kanton erstellt und führt ein Inventar für Kulturgüter von lokaler Bedeutung (C-Objekte). Der Regierungsrat regelt das Verfahren zur Erstellung und Nachführung dieses Inventars.
 
-§ 15
+###### § 16 Verzeichnis von inventarisierten Kulturgütern
 
-Samaritervereine
+<sup>1</sup> Die Eigentümerinnen und Eigentümer von beweglichen Kulturgütern erstellen ein Verzeichnis der einzelnen Objekte, das der zuständigen kantonalen Stelle zur Verfügung gestellt wird.
 
-Das Justiz- und Sicherheitsdepartement kann den Samaritervereinen Sanitätshilfsstellen zuweisen
-und sie ermächtigen, darin Kurse und Übungen durchzuführen. 9)
-1
+###### § 17 Schutzmassnahmen für inventarisierte Kulturgüter
 
-VI. Kostentragung und Beiträge
-§ 16
+<sup>1</sup> Der Kanton, die weiteren Personen des öffentlichen Rechts sowie Private sind für den Schutz von Kulturgütern verantwortlich, die sich in ihrem Eigentum befinden.
 
-Persönliche Ausrüstung der Hauswehren
+<sup>2</sup> Die zuständige kantonale Stelle kann Schutzmassnahmen baulicher und organisatorischer Natur anordnen. Die Eigentümerinnen und Eigentümer sind verpflichtet, entsprechende Massnahmen zu treffen oder zu dulden. Sie tragen unter Vorbehalt von Abs. 3 und der Kostentragung durch den Bund die Kosten der Massnahmen.
 
-Die nach Abzug des Bundesbeitrages verbleibenden Kosten für die persönliche Ausrüstung der Hauswehren werden vom Kanton unter angemessener Beteiligung der Einwohnergemeinden getragen.
-1
+<sup>3</sup> Der Kanton stellt im Rahmen der Möglichkeiten und auf Antrag der Eigentümerinnen und Eigentümer technische und personelle Mittel des Zivilschutzes für die Planung und Durchführung von Schutzmassnahmen zur Verfügung. Diese Dienstleistungen sind kostenlos, soweit sie im Rahmen eines ordentlichen Aufgebots des Zivilschutzes erfolgen.
 
-§ 17
+<sup>4</sup> Die zuständige kantonale Stelle ist berechtigt, Kulturgüter und die getroffenen Schutzmassnahmen zu kontrollieren.
 
-Kantonsbeiträge
+###### § 18 Kulturgüterschutzräume
 
-Der Kanton leistet Beiträge an die vom Bund vorgeschriebenen und mit 55% finanziell unterstützten
-Massnahmen in der Höhe von weiteren 15% (Art. 69 und 72 des BG); sie werden ausgerichtet an: 10)
-1.
-die Hauseigentümer für die Beschaffung des gemeinsamen Materials der Hauswehren
-(Art. 66 des BG) und der für die bewohnten Gebäude vorgeschriebenen Geräte;
-2.
-die Betriebe für
-a)
-die Beschaffung der persönlichen Ausrüstung der Angehörigen der Betriebsschutzorganisationen,
-b)
-die Ausbildung der Angehörigen der Betriebsschutzorganisationen, soweit sie Sache
-der Betriebe ist (Art. 58 des BG),
-c)
-das gemeinsame Material der Betriebsschutzorganisationen (Art. 65 des BG).
-1
+<sup>1</sup> Für den Bau, den Unterhalt und die Aufhebung von Kulturgüterschutzräumen sind die Bestimmungen des Bundesrechts sowie des kantonalen Rechts betreffend Schutzbauten sinngemäss anwendbar.
 
-2
+###### § 19 Meldepflichten bei inventarisierten Kulturgütern
 
-Gemeinnützigen Betrieben kann der Regierungsrat einen höheren Beitrag gewähren.
+<sup>1</sup> Eigentümerinnen und Eigentümer melden der zuständigen kantonalen Stelle:
 
-§ 18
+- a) offensichtliche Gefahren für Schädigungen und Verlust von Kulturgütern;
+- b) den Verlust von Kulturgütern;
+- c) Schäden an Kulturgütern;
+- d) bei beweglichen Kulturgütern den Standortwechsel aus dem Kanton.
 
-Gemeinsame Betriebsschutzorganisationen
+# 4. Gemeinsame Bestimmungen
 
-Die Aufteilung der nach Abzug der Bundes- und der Kantonsbeiträge verbleibenden Kosten für
-gemeinsame Betriebsschutzorganisationen auf die einzelnen Betriebe erfolgt durch den Regierungsrat.
-1
+###### § 20 Gebühren
 
-9)
-10)
+<sup>1</sup> Die für den Zivilschutz und den Kulturgüterschutz zuständigen kantonalen Stellen können für Bewilligungen, Kontrollen und Dienstleistungen Gebühren erheben.
 
-§ 15 Umbenennung «Polizei- und Militärdepartement» in «Justiz- und Sicherheitsdepartement» durch Abschnitt II. 10. des GRB vom 10. 12.
-2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01)
-§ 17 Abs. 1 in der Fassung von § 23 Ziff. 7 des Staatsbeitragsgesetzes vom 11. 12. 2013 (wirksam seit 26. 1. 2014; Geschäftsnr. 11.1792).
+###### § 21 Rechtsmittel
 
-3
+<sup>1</sup> Gegen auf dieses Gesetz, seine Ausführungsbestimmungen und auf die Bundesgesetzgebung über den Zivilschutz und den Kulturgüterschutz gestützte Verfügungen kann nach den Vorschriften des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz, OG) vom 22. April 1976 Rekurs erhoben werden. Davon ausgenommen sind Verfügungen in Bausachen.
 
-Einführungsgesetz zum Zivilschutzgesetz
+<sup>2</sup> Gegen Verfügungen in Bausachen kann nach den Vorschriften des Gesetzes betreffend die Baurekurskommission (BRKG) vom 7. Juni 2000 bei der Baurekurskommission Rekurs erhoben werden.
 
-576.100
+###### § 22 Ausführungsbestimmungen
 
-VII. Haftung für Schäden
-§ 19 11)
-Das Justiz- und Sicherheitsdepartement ist zuständig zum Entscheid über Ersatzforderungen für
-Schäden, die infolge der vom Amt für Zivilschutz durchgeführten Kurse und Übungen oder bei sonstigen dienstlichen Verrichtungen seiner Instruktoren oder der Schutzorganisationen Drittpersonen zugefügt werden (Art. 77ff. des BG).
-1
+<sup>1</sup> Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
 
-VIII. Beschwerdeverfahren
-§ 20 12)
-Soweit das Bundesrecht oder dieses Gesetz nichts anderes bestimmt, können alle Entscheide in Zivilschutzangelegenheiten von den Betroffenen an den Regierungsrat weitergezogen werden.
-2
-Gegen Entscheide des Regierungsrates, die nicht in Vollziehung bundesrechtlicher Vorschriften getroffen wurden, kann an das Verwaltungsgericht rekurriert werden; dieses ist bei der Beurteilung des
-Rekurses frei.
-1
+###### § 23 Übergangsbestimmung
 
-IX. Verwarnungen und Verzeigungen
-§ 21
-Zur Verwarnung und zur Verzeigung nach Art. 84 und 85 des Bundesgesetzes ist das Amt für Zivilschutz zuständig.
-1
+<sup>1</sup> Mit Inkrafttreten dieses Gesetzes und seiner Ausführungsbestimmungen werden alle hängigen Verfahren nach neuem Recht beurteilt.
 
-X. Schlussbestimmungen
-§ 22
+*Schlussbestimmung*
 
-Ausführungsbestimmungen
+Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^3] Auf den gleichen Zeitpunkt werden das Gesetz betreffend Einführung des Bundesgesetzes über den Zivilschutz vom 23. März 1962 vom 4. April 1968 sowie das Gesetz betreffend den Vollzug des Bundesgesetzes über die baulichen Massnahmen im Zivilschutz vom 4. Oktober 1963 vom 4. April 1968 aufgehoben.
 
-Der Regierungsrat wird ermächtigt, die zum Vollzug dieses Gesetzes erforderlichen Ausführungsbestimmungen auf dem Verordnungswege zu erlassen.
-1
+24.09.2022
 
-Inkrafttreten
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und tritt sofort in Kraft und Wirksam keit.
+# Änderungstabelle - Nach Beschluss
 
-11)
-12)
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 21.09.2022 | 01.09.2023 | Erlass | Erstfassung | 24.09.2022 |
 
-§ 19: Umbenennung «Polizei- und Militärdepartement» in «Justiz- und Sicherheitsdepartement» durch Abschnnitt II. 10. des GRB vom 10. 12.
-2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
-§ 20 in der Fassung des § 53 Ziff. 59 des Organisationsgesetzes vom 22. 4. 1976.
+# Änderungstabelle - Nach Artikel
 
-4
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.09.2022 | 01.09.2023 | Erstfassung | 24.09.2022 |
+
+[^1]: SR 520.1
+[^2]: SR 520.3
+[^3]: In Kraft getreten am 1. September 2023 (KB: 26.08.2023).
