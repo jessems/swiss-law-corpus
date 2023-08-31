@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685"
 title: "Ordinanza dell'11 settembre 1996 sul servizio civile (OSCi)"
 short: "OSCi"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1996-2685_2685_2685-20230101-it-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1996-2685_2685_2685-20230901-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul servizio civile
 
 (OSCi)
 
-dell’11 settembre 1996 (Stato 1° gennaio 2023)
+dell’11 settembre 1996 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -1644,13 +1644,13 @@ Chiunque intenda far valere un danno fondato sulle disposizioni della LSC concer
 
 <sup>2</sup> Può sottoscrivere le proprie decisioni con firme riprodotte meccanicamente.
 
-###### Art. 110[^284] Collezione di dati del CIVI per la valutazione di giornate d’introduzione, corsi di formazione e impieghi (art. 32, 36 cpv. 3 e 45 lett. c LSC)
+###### Art. 110[^284] Banca dati del CIVI per la valutazione di giornate d’introduzione, corsi di formazione e impieghi (art. 32, 36 cpv. 3 e 45 lett. c LSC)[^285]
 
-<sup>1</sup> Il CIVI gestisce una collezione di dati per la valutazione di giornate d’introduzione, corsi di formazione e impieghi.
+<sup>1</sup> Il CIVI gestisce una banca dati per la valutazione di giornate d’introduzione, corsi di formazione e impieghi.[^286]
 
 <sup>2</sup>
 
-La collezione di dati contiene i dati rilevati tramite questionari in occasione di tali giornate, corsi o impieghi da:
+La banca dati contiene i dati rilevati tramite questionari in occasione di tali giornate, corsi o impieghi da:[^287]
 
 - a. persone richiedenti l’ammissione al servizio civile o soggette al servizio civile;
 - b. istituti d’impiego riconosciuti;
@@ -1675,7 +1675,7 @@ I questionari compilati dalle persone soggette al servizio civile dopo gli impie
 
 <sup>5</sup> I questionari compilati dai responsabili dei corsi dopo i corsi di formazione contengono i loro nominativi.
 
-###### Art. 110a[^285] Banca dati del CIVI per la gestione dei partner (art. 15a e 79 LSC)
+###### Art. 110a[^288] Banca dati del CIVI per la gestione dei partner (art. 15a e 79 LSC)
 
 <sup>1</sup>
 
@@ -1715,32 +1715,32 @@ Nella banca dati sono registrati i dati delle persone seguenti:
 Il DEFR può, senza che occorra adeguare previamente la presente ordinanza, autorizzare il CIVI a sperimentare nell’esecuzione del servizio civile le seguenti modifiche:
 
 - a. estensione dell’ambito di applicazione degli impieghi a titolo di prova (art. 33);
-- b.[^286] prolungamento e riduzione della durata minima dei periodi d’impiego (art. 37 e 38);
-- c.[^287] estensione delle possibilità di effettuare periodi d’impiego di durata inferiore ai 26 giorni (art. 38);
-- d.[^288] possibilità di suddividere ulteriormente il periodo d’impiego di lunga durata (art. 37);
-- e.[^289] estensione dei motivi di congedo e della durata del congedo (art. 71);
-- f.[^290] sperimentazione di possibilità alternative di tenere i dati destinati al controllo secondo l’articolo 75.
-- g.[^291] ...
+- b.[^289] prolungamento e riduzione della durata minima dei periodi d’impiego (art. 37 e 38);
+- c.[^290] estensione delle possibilità di effettuare periodi d’impiego di durata inferiore ai 26 giorni (art. 38);
+- d.[^291] possibilità di suddividere ulteriormente il periodo d’impiego di lunga durata (art. 37);
+- e.[^292] estensione dei motivi di congedo e della durata del congedo (art. 71);
+- f.[^293] sperimentazione di possibilità alternative di tenere i dati destinati al controllo secondo l’articolo 75.
+- g.[^294] ...
 
 <sup>2</sup> Esso delimita la durata delle regolamentazioni sperimentali.
 
-###### Art. 111a[^292]
+###### Art. 111a[^295]
 
-###### Art. 111b[^293] Tassa per le convocazioni d’ufficio[^294] (art. 46a LOGA)
+###### Art. 111b[^296] Tassa per le convocazioni d’ufficio[^297] (art. 46a LOGA)
 
-<sup>1</sup> Per l’emanazione di una convocazione d’ufficio (art. 31*a* cpv. 4) il CIVI riscuote una tassa.[^295]
+<sup>1</sup> Per l’emanazione di una convocazione d’ufficio (art. 31*a* cpv. 4) il CIVI riscuote una tassa.[^298]
 
-<sup>2</sup> La tassa è calcolata in funzione del dispendio di tempo; tuttavia, essa non può eccedere i 540 franchi. Per ogni ora impiegata è fatturato un importo di 90 franchi.[^296]
+<sup>2</sup> La tassa è calcolata in funzione del dispendio di tempo; tuttavia, essa non può eccedere i 540 franchi. Per ogni ora impiegata è fatturato un importo di 90 franchi.[^299]
 
-###### Art. 111c[^297] Applicabilità dell’ordinanza generale sugli emolumenti (art. 46a LOGA)
+###### Art. 111c[^300] Applicabilità dell’ordinanza generale sugli emolumenti (art. 46a LOGA)
 
-Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^298] sugli emolumenti.
+Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^301] sugli emolumenti.
 
 # Capitolo 13: Disposizioni transitorie
 
-###### Art. 112 e 113[^299]
+###### Art. 112 e 113[^302]
 
-###### Art. 114[^300] Disposizione transitoria relativa alla modifica del 15 ottobre 2008
+###### Art. 114[^303] Disposizione transitoria relativa alla modifica del 15 ottobre 2008
 
 <sup>1</sup> Chiunque è stato ammesso al servizio civile mediante una decisione passata in giudicato e ha compiuto 26 anni prima del 1° gennaio 2009 effettua entro la fine del 2010 almeno un numero di giorni di servizio civile tale che, nel corso degli anni successivi, gli restano in media ancora 26 giorni di servizio al massimo da prestare ogni anno fino al raggiungimento del limite d’età ordinario previsto all’articolo 11 LSC.
 
@@ -1748,7 +1748,7 @@ Per quanto la presente ordinanza non disponga altrimenti, si applicano le dispos
 
 <sup>3</sup> Il riconoscimento di istituti d’impiego attivi nel settore dell’agricoltura è valido fino alla scadenza della durata di validità limitata della decisione di riconoscimento, dei contingenti accordati o dei mansionari.
 
-###### Art. 115[^301] Disposizioni transitorie relative alla modifica del 6 marzo 2009
+###### Art. 115[^304] Disposizioni transitorie relative alla modifica del 6 marzo 2009
 
 <sup>1</sup>
 
@@ -1759,9 +1759,9 @@ Gli istituti d’impiego che sono stati riconosciuti prima del 1° aprile 2009 n
 
 <sup>2</sup> Se nella decisione di riconoscimento di un istituto d’impiego la categoria secondo l’Appendice 2*a* deve essere adeguata, l’istituto d’impiego paga il tributo fissato in base alla categoria stabilita in precedenza fino al passaggio in giudicato della modifica.
 
-###### Art. 116[^302]
+###### Art. 116[^305]
 
-###### Art. 117[^303] Disposizioni transitorie della modifica del 3 giugno 2016
+###### Art. 117[^306] Disposizioni transitorie della modifica del 3 giugno 2016
 
 <sup>1</sup> Le convenzioni d’impiego concluse e le convocazioni decise prima dell’entrata in vigore della modifica del 3 giugno 2016 rimangono valide.
 
@@ -1779,7 +1779,7 @@ Gli istituti d’impiego che sono stati riconosciuti prima del 1° aprile 2009 n
 
 <sup>8</sup> Se nella decisione di riconoscimento di un istituto d’impiego si rende necessaria la modifica della categoria di cui all’Appendice 2*a*, finché la modifica non è definitiva l’istituto d’impiego versa la tassa in base alla categoria precedente. Per gli impieghi concordati prima dell’entrata in vigore della modifica del 3 giugno 2016 si applicano le tariffe di cui all’Appendice 2*a* del diritto anteriore.
 
-###### Art. 118[^304] Disposizioni transitorie relative alla modifica del 22 novembre 2017
+###### Art. 118[^307] Disposizioni transitorie relative alla modifica del 22 novembre 2017
 
 Per le persone che sono state ammesse al servizio civile prima dell’entrata in vigore della modifica del 22 novembre 2017 si applicano le seguenti norme relative alla successione dei periodi d’impiego:
 
@@ -1790,19 +1790,19 @@ Per le persone che sono state ammesse al servizio civile prima dell’entrata in
 - e. la persona soggetta al servizio civile che ha compiuto 26 anni presta, nel corso dell’anno successivo al ritorno da un congedo all’estero o successivo al termine dell’esonero dal servizio, almeno un numero di giorni di servizio civile tale che, nel corso degli anni successivi, le restano in media ancora 26 giorni di servizio al massimo da prestare ogni anno fino al raggiungimento del limite d’età ordinario previsto all’articolo 11 LSC nella versione precedente il 1° gennaio 2018;
 - f. la persona soggetta al servizio civile può anticipare o recuperare una prestazione di servizio civile annuale secondo la lettera a, se ha concluso con un istituto d’impiego una convenzione d’impiego concernente il corrispondente numero di giorni di servizio. Non è possibile un recupero nell’anno del licenziamento dal servizio civile.
 
-###### Art. 118a[^305] Disposizioni transitorie della modifica del 20 giugno 2018
+###### Art. 118a[^308] Disposizioni transitorie della modifica del 20 giugno 2018
 
 <sup>1</sup> Se per un istituto d’impiego la categoria di cui all’Appendice 2*a* deve essere ridefinita in seguito alla modifica del 20 giugno 2018, l’istituto d’impiego paga il tributo fissato in base alla categoria precedente fino al passaggio in giudicato della modifica della decisione di riconoscimento.
 
 <sup>2</sup> Per gli impieghi concordati prima dell’entrata in vigore della modifica si applicano le tariffe di cui all’Appendice 2*a* del diritto anteriore.
 
-###### Art. 118<sup>bis</sup> [^306]
+###### Art. 118<sup>bis</sup> [^309]
 
-###### Art. 118<sup>ter</sup>[^307]
+###### Art. 118<sup>ter</sup>[^310]
 
-###### Art. 118<sup>quater</sup>[^308]
+###### Art. 118<sup>quater</sup>[^311]
 
-###### Art. 118<sup>quinquies</sup>[^309]
+###### Art. 118<sup>quinquies</sup>[^312]
 
 # Capitolo 14: Entrata in vigore (art. 84 LSC)
 
@@ -1857,7 +1857,7 @@ Negli istituti d’impiego con più di 60 posti a tempo pieno, il numero massimo
 |---|---|---|
 |  | 1 |  |
 
-| b. Aziende con pascoli comunitari e aziende d’estivazione | Numero di carichi normali (art. 39 cpv. 2 OPD[^310]) | Numero massimo di persone che prestano servizio civile |
+| b. Aziende con pascoli comunitari e aziende d’estivazione | Numero di carichi normali (art. 39 cpv. 2 OPD[^313]) | Numero massimo di persone che prestano servizio civile |
 |---|---|---|
 |  |  | Al massimo |
 |  | 0– 9 | 0 |
@@ -1952,9 +1952,9 @@ Appendice 3
 
 # Abrogazione e modifica del diritto vigente
 
-## 1. L’ordinanza del 1° luglio 1992[^311] concernente la prestazione di lavoro degli obiettori di coscienza (OPL) è abrogata.
+## 1. L’ordinanza del 1° luglio 1992[^314] concernente la prestazione di lavoro degli obiettori di coscienza (OPL) è abrogata.
 
-## 2. a 9.[^312]
+## 2. a 9.[^315]
 
 ...
 
@@ -2242,31 +2242,34 @@ Appendice 3
 [^282]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
 [^283]: Abrogati dal n. I dell’O del 3 giu. 2016, con effetto dal 1° lug. 2016 (RU 2016 1897).
 [^284]: Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6687).
-[^285]: Introdotto dal n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6687).
-[^286]: Nuovo testo giusta il n. I dell’O del 5 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5215).
-[^287]: Nuovo testo giusta il n. I dell’O del 5 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5215).
-[^288]: Nuovo testo giusta il n. I dell’O del 5 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5215).
+[^285]: Nuovo testo giusta l’all. 2 n. II 114 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^286]: Nuovo testo giusta l’all. 2 n. II 114 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^287]: Nuovo testo giusta l’all. 2 n. II 114 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^288]: Introdotto dal n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6687).
 [^289]: Nuovo testo giusta il n. I dell’O del 5 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5215).
 [^290]: Nuovo testo giusta il n. I dell’O del 5 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5215).
-[^291]: Abrogata dal n. I dell’O del 5 dic. 2003, con effetto dal 1° gen. 2004 (RU 2003 5215).
-[^292]: Introdotto dal n. I dell’O del 27 nov. 2000 (RU 2000 3083). Abrogato dal n. I dell’O del 10 dic. 2010, con effetto dal 1° feb. 2011 (RU 2011 151).
-[^293]: Introdotto n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2687).
-[^294]: Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4877).
-[^295]: Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4877).
-[^296]: Nuovo testo giusta il n. I dell’O del 10 dic. 2010, in vigore dal 1° feb. 2011 (RU 2011 151).
-[^297]: Introdotto n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2687).
-[^298]: RS 172.041.1
-[^299]: Abrogati dal n. I dell’O del 3 giu. 2016, con effetto dal 1° lug. 2016 (RU 2016 1897).
-[^300]: Nuovo testo giusta il n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009 (RU 2009 1101).
-[^301]: Nuovo testo giusta il n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009 (RU 2009 1101).
-[^302]: Abrogato dal n. I dell’O del 3 giu. 2016, con effetto dal 1° lug. 2016 (RU 2016 1897).
-[^303]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 1897).
-[^304]: Nuovo testo giusta l’all. 7 n. II 7 dell’O del 22 nov. 2017 concernente l’obbligo di prestare servizio militare, in vigore dal 1° gen. 2018 (RU 2017 7405).
-[^305]: Introdotto dal n. I dell’O del 20 giu. 2018, in vigore dal 1° gen. 2019 (RU 2018 2563).
-[^306]: Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215). Abrogato dal n. IV 41 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^307]: Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215). Abrogato dal n. I dell’O del 6 mar. 2009, con effetto dal 1° apr. 2009 (RU 2009 1101).
-[^308]: Introdotto dal n. I dell’O del 27 giu. 2007 (RU 2007 3461). Abrogato dal n. I dell’O del 6 mar. 2009, con effetto dal 1° apr. 2009 (RU 2009 1101).
-[^309]: Introdotto dal n. I dell’O del 15 ott. 2008 (RU 2008 4877). Abrogato dal n. I dell’O del 6 mar. 2009, con effetto dal 1° apr. 2009 (RU 2009 1101).
-[^310]: RS 910.13
-[^311]: [RU 1992 1516, 1994 3094, 1996 1477]
-[^312]: Le mod. possono essere consultate alla RU 1996 2685.
+[^291]: Nuovo testo giusta il n. I dell’O del 5 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5215).
+[^292]: Nuovo testo giusta il n. I dell’O del 5 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5215).
+[^293]: Nuovo testo giusta il n. I dell’O del 5 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5215).
+[^294]: Abrogata dal n. I dell’O del 5 dic. 2003, con effetto dal 1° gen. 2004 (RU 2003 5215).
+[^295]: Introdotto dal n. I dell’O del 27 nov. 2000 (RU 2000 3083). Abrogato dal n. I dell’O del 10 dic. 2010, con effetto dal 1° feb. 2011 (RU 2011 151).
+[^296]: Introdotto n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2687).
+[^297]: Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4877).
+[^298]: Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4877).
+[^299]: Nuovo testo giusta il n. I dell’O del 10 dic. 2010, in vigore dal 1° feb. 2011 (RU 2011 151).
+[^300]: Introdotto n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2687).
+[^301]: RS 172.041.1
+[^302]: Abrogati dal n. I dell’O del 3 giu. 2016, con effetto dal 1° lug. 2016 (RU 2016 1897).
+[^303]: Nuovo testo giusta il n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009 (RU 2009 1101).
+[^304]: Nuovo testo giusta il n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009 (RU 2009 1101).
+[^305]: Abrogato dal n. I dell’O del 3 giu. 2016, con effetto dal 1° lug. 2016 (RU 2016 1897).
+[^306]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 1897).
+[^307]: Nuovo testo giusta l’all. 7 n. II 7 dell’O del 22 nov. 2017 concernente l’obbligo di prestare servizio militare, in vigore dal 1° gen. 2018 (RU 2017 7405).
+[^308]: Introdotto dal n. I dell’O del 20 giu. 2018, in vigore dal 1° gen. 2019 (RU 2018 2563).
+[^309]: Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215). Abrogato dal n. IV 41 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^310]: Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215). Abrogato dal n. I dell’O del 6 mar. 2009, con effetto dal 1° apr. 2009 (RU 2009 1101).
+[^311]: Introdotto dal n. I dell’O del 27 giu. 2007 (RU 2007 3461). Abrogato dal n. I dell’O del 6 mar. 2009, con effetto dal 1° apr. 2009 (RU 2009 1101).
+[^312]: Introdotto dal n. I dell’O del 15 ott. 2008 (RU 2008 4877). Abrogato dal n. I dell’O del 6 mar. 2009, con effetto dal 1° apr. 2009 (RU 2009 1101).
+[^313]: RS 910.13
+[^314]: [RU 1992 1516, 1994 3094, 1996 1477]
+[^315]: Le mod. possono essere consultate alla RU 1996 2685.
