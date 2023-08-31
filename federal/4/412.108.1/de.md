@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/574"
 title: "Verordnung vom 15. September 2017 über die Informationssysteme im Berufsbildungs- und im Hochschulbereich (IBH-V)"
 short: "IBH-V"
 lang: "de"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/574/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2017-574-20210401-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/574/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2017-574-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Informationssysteme <br>im Berufsbildungs- und im Hochsc
 
 (IBH-V)
 
-vom 15. September 2017 (Stand am 1. April 2021)
+vom 15. September 2017 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -290,9 +290,9 @@ Den zuständigen kantonalen Migrationsämtern dürfen für die Gesuche um Aufent
 
 # 6. Abschnitt: Gemeinsame Bestimmungen
 
-###### Art. 20 Rechte der betroffenen Personen
+###### Art. 20[^17] Rechte der betroffenen Personen
 
-Die Rechte der betroffenen Personen, insbesondere das Auskunftsrecht und das Recht auf Berichtigung oder Vernichtung von Daten, richten sich nach dem Bundesgesetz vom 19. Juni 1992[^17] über den Datenschutz und seinen Ausführungsbestimmungen.
+Die Rechte der betroffenen Personen, insbesondere das Auskunftsrecht und das Recht auf Berichtigung oder Vernichtung von Daten, richten sich nach dem Datenschutzgesetz vom 25. September 2020[^18] und seinen Ausführungsbestimmungen.
 
 ###### Art. 21 Datensicherheit
 
@@ -300,8 +300,8 @@ Die Rechte der betroffenen Personen, insbesondere das Auskunftsrecht und das Rec
 
 Die Daten- und die Informatiksicherheit richten sich nach:
 
-- a. dem Bundesgesetz vom 19. Juni 1992[^18] über den Datenschutz und seinen Ausführungsbestimmungen;
-- b. der Cyberrisikenverordnung vom 27. Mai 2020[^19].[^20]
+- a.[^19] dem Datenschutzgesetz vom 25. September 2020[^20] und seinen Ausführungsbestimmungen;
+- b. der Cyberrisikenverordnung vom 27. Mai 2020[^21].[^22]
 
 <sup>2</sup> Das SBFI legt in einem Rollen- und Zugriffskonzept seine interne Organisation, das Datenbearbeitungs- und Kontrollverfahren sowie die einzelnen Sicherheitsmassnahmen fest.
 
@@ -333,7 +333,9 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 [^14]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3225).
 [^15]: SR 412.101
 [^16]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3225).
-[^17]: SR 235.1
+[^17]: Fassung gemäss Anhang 2 Ziff. II 49 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^18]: SR 235.1
-[^19]: SR 120.73
-[^20]: Fassung gemäss Anhang Ziff. 24 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^19]: Fassung gemäss Anhang 2 Ziff. II 49 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^20]: SR 235.1
+[^21]: SR 120.73
+[^22]: Fassung gemäss Anhang Ziff. 24 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
