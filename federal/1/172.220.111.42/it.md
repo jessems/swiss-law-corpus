@@ -4,8 +4,8 @@ sr: "172.220.111.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/655"
 title: "Ordinanza del 5 novembre 2014 sull'elaborazione di dati personali nell'Intranet e nell'Extranet del DFAE (Ordinanza Web DFAE)"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/655/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2014-655-20210401-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/655/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2014-655-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,13 @@ Ordinanza<br>sull’elaborazione di dati personali nell’Intranet e nell’Extr
 
 (Ordinanza Web DFAE)
 
-del 5 novembre 2014 (Stato 1° aprile 2021) (Stato 1° aprile 2021)
+del 5 novembre 2014 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 57*h* capoverso 3 della legge del 21 marzo 1997[^1] sull’organizzazione del Governo e dell’Amministrazione (LOGA);<br>visto l’articolo 27 capoverso 2 lettera c della legge del 24 marzo 2000[^2] sul <br>personale federale (LPers),
+visti l’articolo 57*h*<sup>ter</sup> della legge del 21 marzo 1997[^1] sull’organizzazione del Governo e dell’Amministrazione (LOGA);
+
+visto l’articolo 27 capoverso 2 lettera c della legge del 24 marzo 2000[^2] sul personale federale (LPers),[^3]
 
 ordina:
 
@@ -56,7 +58,7 @@ Nel Web DFAE sono trattati i dati delle seguenti persone:
 
 <sup>1</sup> Nel Web DFAE sono trattati i dati delle persone di cui all’articolo 4 elencati nell’allegato.
 
-<sup>2</sup> Nell’allegato sono elencati i dati ripresi automaticamente nel Web DFAE dai servizi di elenchi secondo l’articolo 8 dell’ordinanza del 6 dicembre 2013[^3] sui servizi di elenchi della Confederazione gestiti dall’UFIT, i dati che possono essere rilevati dagli interessati e i dati che sono attribuiti automaticamente dal Web DFAE.
+<sup>2</sup> Nell’allegato sono elencati i dati ripresi automaticamente nel Web DFAE dai servizi di elenchi secondo l’articolo 8 dell’ordinanza del 6 dicembre 2013[^4] sui servizi di elenchi della Confederazione gestiti dall’UFIT, i dati che possono essere rilevati dagli interessati e i dati che sono attribuiti automaticamente dal Web DFAE.
 
 <sup>3</sup> I dati dei servizi di elenchi gestiti dall’UFIT sono aggiornati quotidianamente e non possono essere modificati nel Web DFAE.
 
@@ -123,8 +125,8 @@ Le seguenti persone hanno accesso all’Extranet DFAE:
 
 La sicurezza dei dati e la sicurezza informatica sono disciplinate:
 
-- a. dall’ordinanza del 14 giugno 1993[^4] relativa alla legge federale sulla protezione dei dati;
-- b. dall’ordinanza del 27 maggio 2020[^5] sui ciber-rischi.[^6]
+- a.[^5] dall’ordinanza del 31 agosto 2022[^6] sulla protezione dei dati;
+- b. dall’ordinanza del 27 maggio 2020[^7] sui ciber-rischi.[^8]
 
 <sup>2</sup> La SG DFAE emana un regolamento per il trattamento dei dati. Quest’ultimo disciplina le misure organizzative e tecniche atte a garantire la sicurezza dei dati e il controllo del trattamento dei dati.
 
@@ -132,7 +134,7 @@ La sicurezza dei dati e la sicurezza informatica sono disciplinate:
 
 <sup>1</sup> Gli accessi al Web DFAE e le modifiche nel Web DFAE sono costantemente verbalizzati.
 
-<sup>2</sup> I verbali sono conservati per sei mesi.
+<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^9]
 
 # Sezione 4: Conservazione, archiviazione e distruzione dei dati
 
@@ -252,7 +254,10 @@ LegendaA Servizi di elenchi UFIT (ripresa automatica)B Attribuzione automatica d
 
 [^1]: RS 172.010
 [^2]: RS 172.220.1
-[^3]: RS 172.010.59
-[^4]: RS 235.11
-[^5]: RS 120.73
-[^6]: Nuovo testo giusta l’all. n. 8 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^3]: Nuovo testo giusta l’all. 2 n. II 26 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^4]: RS 172.010.59
+[^5]: Nuovo testo giusta l’all. 2 n. II 26 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^6]: RS 235.11
+[^7]: RS 120.73
+[^8]: Nuovo testo giusta l’all. n. 8 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^9]: Nuovo testo giusta l’all. 2 n. II 26 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
