@@ -4,20 +4,20 @@ sr: "172.010.60"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/385"
 title: "Verordnung vom 20. Juni 2018 über das Datenbearbeitungssystem des Sprachdienstes EDA"
 lang: "de"
-version: "2018-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/385/20180801/de/xml/fedlex-data-admin-ch-eli-cc-2018-385-20180801-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/385/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2018-385-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
 172.010.60
 
-Verordnung<br>über das Datenbearbeitungssystem<br>des Sprachdienstes EDA
+Verordnung <br>über das Datenbearbeitungssystem <br>des Sprachdienstes EDA
 
-vom 20. Juni 2018 (Stand am 1. August 2018)
+vom 20. Juni 2018 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 57*h* Absatz 3 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^1],
+gestützt auf Artikel 57*h*<sup>ter</sup> des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^1] (RVOG),[^2]
 
 verordnet:
 
@@ -63,7 +63,7 @@ Das System enthält Daten von folgenden Personen:
 
 ###### Art. 6 Herkunft der Daten und Bearbeitungsrechte
 
-<sup>1</sup> Für die Kundinnen und Kunden und die Angestellten des Sprachdienstes EDA stammen die E-Mail-Adresse sowie die Angaben zur Organisationseinheit aus dem vom Bundesamt für Informatik und Telekommunikation betriebenen zentralen Identitätsspeicher nach Artikel 13 Absätze 1 und 4 der Verordnung vom 19. Oktober 2016[^2] über Identitätsverwaltungs-Systeme und Verzeichnisdienste des Bundes. Diese Daten können nicht verändert werden. Die Angaben zum Einsatz der Angestellten des Sprachdienstes EDA werden durch den Sprachdienst EDA erfasst.
+<sup>1</sup> Für die Kundinnen und Kunden und die Angestellten des Sprachdienstes EDA stammen die E-Mail-Adresse sowie die Angaben zur Organisationseinheit aus dem vom Bundesamt für Informatik und Telekommunikation betriebenen zentralen Identitätsspeicher nach Artikel 13 Absätze 1 und 4 der Verordnung vom 19. Oktober 2016[^3] über Identitätsverwaltungs-Systeme und Verzeichnisdienste des Bundes. Diese Daten können nicht verändert werden. Die Angaben zum Einsatz der Angestellten des Sprachdienstes EDA werden durch den Sprachdienst EDA erfasst.
 
 <sup>2</sup> Für die externen Übersetzerinnen und Übersetzer erfolgt die Erfassung der E‑Mail-Adresse sowie der Angaben zum Einsatz durch den Sprachdienst EDA.
 
@@ -126,7 +126,7 @@ Der Sprachdienst EDA erlässt ein Bearbeitungsreglement. Dieses enthält die org
 
 <sup>1</sup> Die Zugriffe auf das System und die Bearbeitungen werden laufend protokolliert.
 
-<sup>2</sup> Die Protokolle werden längstens ein Jahr aufbewahrt.
+<sup>2</sup> Die Protokolle werden längstens ein Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^4]
 
 # 5. Abschnitt: Inkrafttreten
 
@@ -241,4 +241,6 @@ Abkürzungen und Zeichenerklärung
 | Angaben zum Einsatz (Dauer und Art) | – | A | – | – |
 
 [^1]: SR 172.010
-[^2]: SR 172.010.59
+[^2]: Fassung gemäss Anhang 2 Ziff. II 19 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^3]: SR 172.010.59
+[^4]: Fassung gemäss Anhang 2 Ziff. II 19 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
