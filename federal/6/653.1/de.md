@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/259"
 title: "Bundesgesetz vom 18. Dezember 2015 über den internationalen automatischen Informationsaustausch in Steuersachen (AIAG)"
 short: "AIAG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/259/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2016-259-20220101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/259/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2016-259-20230901-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz*<br>*über den internationalen automatischen <br>Informationsaustau
 
 (AIAG)
 
-vom 18. Dezember 2015 (Stand am 1. Januar 2022)
+vom 18. Dezember 2015 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -58,7 +58,8 @@ In diesem Gesetz bedeuten:
 - j. *Neukonto:* ein von einem meldenden schweizerischen Finanzinstitut geführtes Finanzkonto, das am Tag der Anwendbarkeit des automatischen Informationsaustauschs mit einem Partnerstaat oder später eröffnet wird;
 - k. *Konto von geringerem Wert:* ein bestehendes Konto einer natürlichen Person, das am 31. Dezember vor Beginn der Anwendbarkeit des automatischen Informationsaustauschs mit einem Partnerstaat einen Gesamtsaldo oder Gesamtwert von höchstens einer Million US-Dollar[^7] aufweist;
 - l. *Konto von hohem Wert:* ein bestehendes Konto einer natürlichen Person, das am 31. Dezember vor Beginn der Anwendbarkeit des automatischen Informationsaustauschs mit einem Partnerstaat oder am 31. Dezember eines Folgejahres einen Gesamtsaldo oder Gesamtwert von mehr als einer Million US-Dollar aufweist.
-- [tab] <sup>2</sup> Der Bundesrat kann den in den anwendbaren Abkommen verwendeten Begriff «teilnehmender Staat» für eine befristete Dauer breiter definieren als die Abkommen.
+
+<sup>2</sup> Der Bundesrat kann den in den anwendbaren Abkommen verwendeten Begriff «teilnehmender Staat» für eine befristete Dauer breiter definieren als die Abkommen.
 
 ###### Art. 3 Nicht meldende Finanzinstitute
 
@@ -105,7 +106,7 @@ Sieht das anwendbare Abkommen keine Frist vor, so erfüllen Organismen für geme
 
 <sup>9</sup> Sieht das anwendbare Abkommen es vor, so gilt ein Trust als nicht meldendes Finanzinstitut, soweit der Treuhänder oder die Treuhänderin des Trusts (Trustee) ein meldendes Finanzinstitut ist und sämtliche nach dem anwendbaren Abkommen zu meldenden Informationen zu sämtlichen meldepflichtigen Konten des Trusts meldet.
 
-<sup>10</sup> ...[^17]
+<sup>10</sup> …[^17]
 
 <sup>11</sup> Der Bundesrat kann weitere Rechtsträger als nicht meldende Finanzinstitute bezeichnen, wenn bei diesen ein geringes Risiko besteht, dass sie zur Steuerhinterziehung missbraucht werden, und die im Wesentlichen ähnliche Eigenschaften aufweisen wie die nicht meldenden Finanzinstitute nach dem anwendbaren Abkommen. Er legt die Kriterien fest, nach denen weitere Rechtsträger als nicht meldende Finanzinstitute gelten.
 
@@ -148,13 +149,13 @@ Finanzinstitute, die in keinem Staat oder Hoheitsgebiet steuerlich ansässig sin
 
 ###### Art. 6 Vereinbarungen über den Datenschutz
 
-Sieht das anwendbare Abkommen vor, dass die informierende Behörde Datenschutzbestimmungen bezeichnen kann, die von der empfangenden Behörde einzuhalten sind, so kann der Bundesrat Vereinbarungen über den Datenschutz abschliessen. Die einzuhaltenden Datenschutzbestimmungen müssen mindestens dem Schutzniveau des Bundesgesetzes vom 19. Juni 1992[^22] über den Datenschutz (DSG) und dieses Gesetzes entsprechen.
+Sieht das anwendbare Abkommen vor, dass die informierende Behörde Datenschutzbestimmungen bezeichnen kann, die von der empfangenden Behörde einzuhalten sind, so kann der Bundesrat Vereinbarungen über den Datenschutz abschliessen. Die einzuhaltenden Datenschutzbestimmungen müssen mindestens dem Schutzniveau des Datenschutzgesetzes vom 25. September 2020[^22] (DSG) und dieses Gesetzes entsprechen.[^23]
 
 # 2. Abschnitt: Gemeinsamer Meldestandard
 
 ###### Art. 7 Anwendung und Weiterentwicklung der AIA-Vereinbarung
 
-<sup>1</sup> Die Rechte und Pflichten der meldenden schweizerischen Finanzinstitute richten sich im Rahmen der Umsetzung der AIA-Vereinbarung[^23] nach der Beilage zur AIA-Vereinbarung und nach diesem Gesetz.
+<sup>1</sup> Die Rechte und Pflichten der meldenden schweizerischen Finanzinstitute richten sich im Rahmen der Umsetzung der AIA-Vereinbarung[^24] nach der Beilage zur AIA-Vereinbarung und nach diesem Gesetz.
 
 <sup>2</sup> Der Bundesrat kann Änderungen des GMS in die Beilage zur AIA-Vereinbarung aufnehmen, wenn diese von beschränkter Tragweite sind. Er unterbreitet der Bundesversammlung die übrigen Änderungen zur Genehmigung.
 
@@ -189,7 +190,7 @@ Meldende schweizerische Finanzinstitute können:
 
 ###### Art. 10 Präzisierung der allgemeinen Meldepflichten
 
-<sup>1</sup> Zur Bestimmung des Saldos oder Werts eines Finanzkontos oder eines sonstigen Betrags muss das meldende schweizerische Finanzinstitut den Betrag unter Verwendung des Kassakurses in US-Dollar umrechnen.[^24] Zum Zweck der Meldung eines Kontos ermittelt das meldende schweizerische Finanzinstitut den Kassakurs zum letzten Tag des Kalenderjahres oder eines anderen geeigneten Zeitraums, für welches oder für welchen das Konto gemeldet wird.
+<sup>1</sup> Zur Bestimmung des Saldos oder Werts eines Finanzkontos oder eines sonstigen Betrags muss das meldende schweizerische Finanzinstitut den Betrag unter Verwendung des Kassakurses in US-Dollar umrechnen.[^25] Zum Zweck der Meldung eines Kontos ermittelt das meldende schweizerische Finanzinstitut den Kassakurs zum letzten Tag des Kalenderjahres oder eines anderen geeigneten Zeitraums, für welches oder für welchen das Konto gemeldet wird.
 
 <sup>2</sup>
 
@@ -215,13 +216,13 @@ Bestehende Konten natürlicher Personen müssen ab Beginn der Anwendbarkeit des 
 
 <sup>4</sup> Das meldende schweizerische Finanzinstitut kann die Fristen nach den Absätzen 2 und 3 ab Inkrafttreten dieses Gesetzes anwenden.
 
-<sup>5</sup> ...[^25]
+<sup>5</sup> …[^26]
 
 <sup>6</sup>
 
 Bei den folgenden bestehenden Konten natürlicher Personen gilt die in den Unterlagen des meldenden schweizerischen Finanzinstituts erfasste Adresse im Rahmen des Hausanschriftverfahrens als aktuell:
 
-- a. bei Konten, die nach Artikel 37*l* Absatz 4 des Bankengesetzes vom 8. November 1934[^26] als nachrichtenlose Konten gelten;
+- a. bei Konten, die nach Artikel 37*l* Absatz 4 des Bankengesetzes vom 8. November 1934[^27] als nachrichtenlose Konten gelten;
 - b.
   bei anderen Konten, bei denen es sich nicht um Rentenversicherungsverträge handelt, wenn:
   - 1. der Kontoinhaber oder die Kontoinhaberin in den letzten drei Jahren keine Transaktion in Bezug auf dieses oder ein anderes seiner beziehungsweise ihrer Konten beim meldenden schweizerischen Finanzinstitut vorgenommen hat,
@@ -235,17 +236,17 @@ Bei den folgenden bestehenden Konten natürlicher Personen gilt die in den Unter
 Ein meldendes schweizerisches Finanzinstitut kann ein Neukonto nur dann ohne Vorliegen einer Selbstauskunft des Kontoinhabers oder der Kontoinhaberin eröffnen, wenn:
 
 - a. der Kontoinhaber ein Rechtsträger ist und es anhand der ihm vorliegenden oder der öffentlich verfügbaren Informationen in vertretbarer Weise feststellt, dass er eine nicht meldepflichtige Person ist; oder
-- b. ein anderer Ausnahmefall vorliegt; in diesem Fall muss es die Selbstauskunft innerhalb von 90 Tagen erhalten haben und plausibilisieren; der Bundesrat umschreibt die Ausnahmefälle näher.[^27]
+- b. ein anderer Ausnahmefall vorliegt; in diesem Fall muss es die Selbstauskunft innerhalb von 90 Tagen erhalten haben und plausibilisieren; der Bundesrat umschreibt die Ausnahmefälle näher.[^28]
 
-<sup>9</sup> Liegen einem meldenden schweizerischen Finanzinstitut 90 Tage nach Eröffnung eines Neukontos die nach dem anwendbaren Abkommen und diesem Gesetz zur Plausibilisierung der Selbstauskunft notwendigen Informationen oder in einem Ausnahmefall nach Absatz 8 Buchstabe b die Selbstauskunft nicht vor, so muss es das Konto schliessen oder für alle Zu- und Abgänge so lange sperren, bis ihm alle Informationen vorliegen. Es steht ihm ein ausserordentliches Kündigungsrecht zu. Vorbehalten sind Fälle nach Artikel 9 des Geldwäschereigesetzes vom 10. Oktober 1997[^28] (GwG).[^29]
+<sup>9</sup> Liegen einem meldenden schweizerischen Finanzinstitut 90 Tage nach Eröffnung eines Neukontos die nach dem anwendbaren Abkommen und diesem Gesetz zur Plausibilisierung der Selbstauskunft notwendigen Informationen oder in einem Ausnahmefall nach Absatz 8 Buchstabe b die Selbstauskunft nicht vor, so muss es das Konto schliessen oder für alle Zu- und Abgänge so lange sperren, bis ihm alle Informationen vorliegen. Es steht ihm ein ausserordentliches Kündigungsrecht zu. Vorbehalten sind Fälle nach Artikel 9 des Geldwäschereigesetzes vom 10. Oktober 1997[^29] (GwG).[^30]
 
-<sup>10</sup> ...[^30]
+<sup>10</sup> …[^31]
 
 ###### Art. 12 Präzisierung der besonderen Sorgfaltsvorschriften
 
 <sup>1</sup> Ein Konto mit einem negativen Saldo oder Wert gilt als ein Konto mit einem Saldo oder Wert von null.
 
-<sup>2–4</sup> ...[^31]
+<sup>2–4</sup> …[^32]
 
 # 3. Abschnitt: Registrierungspflicht der meldenden schweizerischen Finanzinstitute
 
@@ -264,7 +265,7 @@ In der Anmeldung hat das meldende schweizerische Finanzinstitut anzugeben:
 
 <sup>3</sup> Endet die Eigenschaft als meldendes schweizerisches Finanzinstitut nach einem Abkommen nach Artikel 1 Absatz 1 und nach diesem Gesetz oder wird die Geschäftstätigkeit aufgegeben, so hat sich das Finanzinstitut bei der ESTV unaufgefordert abzumelden.
 
-<sup>4</sup> Der oder die Trustee muss einen Trust nach Artikel 3 Absatz 9 anmelden. Der Bundesrat regelt die Einzelheiten der Anmeldung.[^32]
+<sup>4</sup> Der oder die Trustee muss einen Trust nach Artikel 3 Absatz 9 anmelden. Der Bundesrat regelt die Einzelheiten der Anmeldung.[^33]
 
 # 4. Abschnitt: Informationspflicht der meldenden schweizerischen Finanzinstitute
 
@@ -278,7 +279,7 @@ Die meldenden schweizerischen Finanzinstitute informieren die meldepflichtigen P
 - b. die Abkommen nach Artikel 1 Absatz 1 und deren Inhalt, insbesondere über die aufgrund der Abkommen auszutauschenden Informationen;
 - c. die Liste der Partnerstaaten der Schweiz und den Ort der Veröffentlichung der jeweils aktualisierten Liste;
 - d. die in Anwendung der Abkommen nach Artikel 1 Absatz 1 zulässige Nutzung dieser Informationen;
-- e. die Rechte der meldepflichtigen Personen nach dem DSG[^33] und diesem Gesetz.
+- e. die Rechte der meldepflichtigen Personen nach dem DSG[^34] und diesem Gesetz.
 
 <sup>2</sup> Bei meldepflichtigen Konten, die geschlossen worden sind, erfolgt die Information einmalig an die letzte bekannte Adresse. Bei Konten, die die Kriterien nach Artikel 11 Absatz 6 Buchstabe a oder b erfüllen, kann die Information ausbleiben.
 
@@ -312,11 +313,11 @@ Die meldenden schweizerischen Finanzinstitute informieren die meldepflichtigen P
 
 Gilt ein Trust in einem anderen Staat nach dessen Recht als meldendes Finanzinstitut, so ist jeder oder jede in der Schweiz ansässige Trustee ermächtigt, für den Trust die Meldung an die zuständige Behörde dieses Staates vorzunehmen.
 
-# 5a. Abschnitt:[^34] Aufbewahrungspflicht der meldenden schweizerischen Finanzinstitute
+# 5a. Abschnitt:[^35] Aufbewahrungspflicht der meldenden schweizerischen Finanzinstitute
 
 ###### Art. 17a
 
-Die meldenden schweizerischen Finanzinstitute müssen die zur Erfüllung der Pflichten nach der Beilage zur AIA-Vereinbarung[^35] und nach diesem Gesetz erstellten Unterlagen und eingeholten Belege gemäss den Vorgaben von Artikel 958*f*OR[^36] aufbewahren.
+Die meldenden schweizerischen Finanzinstitute müssen die zur Erfüllung der Pflichten nach der Beilage zur AIA-Vereinbarung[^36] und nach diesem Gesetz erstellten Unterlagen und eingeholten Belege gemäss den Vorgaben von Artikel 958*f*OR[^37] aufbewahren.
 
 # 6. Abschnitt: Rechte und Pflichten der meldepflichtigen Personen
 
@@ -326,9 +327,9 @@ Wer eine Selbstauskunft nach dem anwendbaren Abkommen und diesem Gesetz erteilt 
 
 ###### Art. 19 Ansprüche und Verfahren im Datenschutz
 
-<sup>1</sup> In Bezug auf Informationen, die von meldenden schweizerischen Finanzinstituten gesammelt werden, und auf deren Übermittlung an die zuständigen Behörden der Partnerstaaten stehen den meldepflichtigen Personen die Rechte nach dem DSG[^37] zu.
+<sup>1</sup> In Bezug auf Informationen, die von meldenden schweizerischen Finanzinstituten gesammelt werden, und auf deren Übermittlung an die zuständigen Behörden der Partnerstaaten stehen den meldepflichtigen Personen die Rechte nach dem DSG[^38] zu.
 
-<sup>2</sup> Gegenüber der ESTV können meldepflichtige Personen ausschliesslich das Auskunftsrecht geltend machen und verlangen, dass unrichtige Daten, die auf Übermittlungsfehlern beruhen, berichtigt werden. Sofern die Übermittlung der Daten für die meldepflichtige Person Nachteile zur Folge hätte, die ihr mangels rechtsstaatlicher Garantien nicht zugemutet werden können, stehen ihr die Ansprüche nach Artikel 25*a*des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^38] (VwVG) zu.[^39]
+<sup>2</sup> Gegenüber der ESTV können meldepflichtige Personen ausschliesslich das Auskunftsrecht geltend machen und verlangen, dass unrichtige Daten, die auf Übermittlungsfehlern beruhen, berichtigt werden. Sofern die Übermittlung der Daten für die meldepflichtige Person Nachteile zur Folge hätte, die ihr mangels rechtsstaatlicher Garantien nicht zugemutet werden können, stehen ihr die Ansprüche nach Artikel 25*a*des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^39] (VwVG) zu.[^40]
 
 <sup>3</sup> Werden die der zuständigen Behörde eines Partnerstaates übermittelten Informationen infolge eines rechtskräftigen Entscheids berichtigt, so übermittelt das meldende schweizerische Finanzinstitut die berichtigten Informationen der ESTV. Diese leitet die berichtigten Informationen der betroffenen Behörde weiter.
 
@@ -439,7 +440,7 @@ Auf Antrag erlässt die ESTV eine Feststellungsverfügung über:
 - a. die Eigenschaft als Finanzinstitut nach den anwendbaren Abkommen und diesem Gesetz;
 - b. den Inhalt der Meldungen nach den anwendbaren Abkommen und diesem Gesetz.
 
-###### Art. 28a[^40] Elektronische Verfahren
+###### Art. 28a[^41] Elektronische Verfahren
 
 <sup>1</sup> Der Bundesrat kann die elektronische Durchführung von Verfahren nach diesem Gesetz vorschreiben. Dabei regelt er die Modalitäten der Durchführung.
 
@@ -447,9 +448,9 @@ Auf Antrag erlässt die ESTV eine Feststellungsverfügung über:
 
 <sup>3</sup> Sie kann bei der elektronischen Einreichung von Eingaben, deren Unterzeichnung gesetzlich vorgeschrieben ist, anstelle der qualifizierten elektronischen Signatur eine andere elektronische Bestätigung der Angaben durch die eingebende Person anerkennen.
 
-###### Art. 29[^41] Anwendbares Verfahrensrecht
+###### Art. 29[^42] Anwendbares Verfahrensrecht
 
-Soweit dieses Gesetz nichts anderes bestimmt, ist das VwVG[^42] anwendbar.
+Soweit dieses Gesetz nichts anderes bestimmt, ist das VwVG[^43] anwendbar.
 
 ###### Art. 30 Rechtsmittel
 
@@ -472,7 +473,7 @@ Die zuständige schweizerische Behörde darf nur mit Zustimmung des Bundesrates 
 - a. den automatischen Informationsaustaustauch gegenüber einem Partnerstaat aussetzt oder kündigt;
 - b. das Abkommen kündigt.
 
-<sup>2</sup> Sie setzt den automatischen Informationsaustausch gegenüber einem Partnerstaat in eigener Kompetenz aus, solange der Partnerstaat die Anforderungen der OECD an die Vertraulichkeit und die Datensicherheit nicht erfüllt.[^43]
+<sup>2</sup> Sie setzt den automatischen Informationsaustausch gegenüber einem Partnerstaat in eigener Kompetenz aus, solange der Partnerstaat die Anforderungen der OECD an die Vertraulichkeit und die Datensicherheit nicht erfüllt.[^44]
 
 # 10. Abschnitt: Strafbestimmungen
 
@@ -491,7 +492,7 @@ Mit Busse bis zu 50 000 Franken wird bestraft, wer im Rahmen einer Überprüfung
 
 ###### Art. 34 Widerhandlungen in Geschäftsbetrieben
 
-Fällt eine Busse von höchstens 50 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 des Bundesgesetzes vom 22. März 1974[^44] über das Verwaltungsstrafrecht (VStrR) strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die angedrohte Strafe unverhältnismässig wären, so kann von einer Verfolgung dieser Personen abgesehen und an ihrer Stelle der Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilt werden.
+Fällt eine Busse von höchstens 50 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 des Bundesgesetzes vom 22. März 1974[^45] über das Verwaltungsstrafrecht (VStrR) strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die angedrohte Strafe unverhältnismässig wären, so kann von einer Verfolgung dieser Personen abgesehen und an ihrer Stelle der Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilt werden.
 
 ###### Art. 35 Falsche Selbstauskunft
 
@@ -511,7 +512,7 @@ Zeigt der Täter oder die Täterin eine Pflichtverletzung aus eigenem Antrieb an
 
 ###### Art. 37 Verfahren
 
-<sup>1</sup> Für die Verfolgung und Beurteilung von Widerhandlungen gegen dieses Gesetz ist das VStrR[^45] anwendbar.
+<sup>1</sup> Für die Verfolgung und Beurteilung von Widerhandlungen gegen dieses Gesetz ist das VStrR[^46] anwendbar.
 
 <sup>2</sup> Verfolgende und urteilende Behörde ist die ESTV.
 
@@ -525,18 +526,18 @@ Der Bundesrat analysiert die in den möglichen Partnerstaaten anwendbaren Datens
 
 Die Bundesversammlung genehmigt mit einfachem Bundesbeschluss:
 
-- a. die Aufnahme eines Staates in die Liste nach Abschnitt 7 Absatz 1 Buchstabe f der AIA-Vereinbarung[^46];
+- a. die Aufnahme eines Staates in die Liste nach Abschnitt 7 Absatz 1 Buchstabe f der AIA-Vereinbarung[^47];
 - b. in ihre Zuständigkeit fallende völkerrechtliche Verträge mit Staaten, die in diese Liste aufgenommen werden sollen, über den Marktzugang für Finanzdienstleister und über die Regularisierung der Steuersituation von Steuerpflichtigen.
 
 ###### Art. 40 Änderung eines anderen Erlasses
 
-...[^47]
+…[^48]
 
 ###### Art. 41 Koordination mit der Änderung vom 25. September 2015 des ZGB (Personalfürsorgestiftungen)
 
-Mit Inkrafttreten der Änderung vom 25. September 2015*[^48]* des ZGB*[^49]* (Personalfürsorgestiftungen) lautet Art. 3 Abs. 5 Bst. a des vorliegenden Gesetzes wie folgt:
+Mit Inkrafttreten der Änderung vom 25. September 2015[^49] des ZGB[^50] (Personalfürsorgestiftungen) lautet Art. 3 Abs. 5 Bst. a des vorliegenden Gesetzes wie folgt:
 
-...[^50]
+…[^51]
 
 ###### Art. 42 Referendum und Inkrafttreten
 
@@ -544,7 +545,7 @@ Mit Inkrafttreten der Änderung vom 25. September 2015*[^48]* des ZGB*[^49]* (Pe
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:[^51] 1. Jan. 2017 <br>Art. 39: 27. Mai 2016
+Datum des Inkrafttretens:[^52] 1. Jan. 2017 <br>Art. 39: 27. Mai 2016
 
 [^1]: SR 101
 [^2]: BBl 2015 5437
@@ -568,32 +569,33 @@ Datum des Inkrafttretens:[^51] 1. Jan. 2017 <br>Art. 39: 27. Mai 2016
 [^20]: SR 831.40
 [^21]: SR 220
 [^22]: SR 235.1
-[^23]: SR 0.653.1
-[^24]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^25]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^26]: SR 952.0
-[^27]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^28]: SR 955.0
-[^29]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^30]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^23]: Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 55 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^24]: SR 0.653.1
+[^25]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^26]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^27]: SR 952.0
+[^28]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^29]: SR 955.0
+[^30]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
 [^31]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^32]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^33]: SR 235.1
-[^34]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^35]: SR 0.653.1
-[^36]: SR 220
-[^37]: SR 235.1
-[^38]: SR 172.021
-[^39]: Fassung des zweiten Satzes gemäss Ziff. I 7 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^40]: Eingefügt durch Ziff. I 7 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^41]: Fassung gemäss Ziff. I 7 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^42]: SR 172.021
-[^43]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^44]: SR 313.0
+[^32]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^33]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^34]: SR 235.1
+[^35]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^36]: SR 0.653.1
+[^37]: SR 220
+[^38]: SR 235.1
+[^39]: SR 172.021
+[^40]: Fassung des zweiten Satzes gemäss Ziff. I 7 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^41]: Eingefügt durch Ziff. I 7 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^42]: Fassung gemäss Ziff. I 7 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^43]: SR 172.021
+[^44]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
 [^45]: SR 313.0
-[^46]: SR 0.653.1
-[^47]: Die Änderung kann unter AS 2016 1297 konsultiert werden.
-[^48]: AS 2016 935
-[^49]: SR 210
-[^50]: Eingefügt hiervor.
-[^51]: BRB vom 20. April 2016
+[^46]: SR 313.0
+[^47]: SR 0.653.1
+[^48]: Die Änderung kann unter AS 2016 1297 konsultiert werden.
+[^49]: AS 2016 935
+[^50]: SR 210
+[^51]: Eingefügt hiervor.
+[^52]: BRB vom 20. April 2016

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/259"
 title: "Federal Act of 18 December 2015 on the International Automatic Exchange of Information in Tax Matters (AEOIA)"
 short: "AEOIA"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/259/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2016-259-20220101-en-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/259/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2016-259-20230901-en-xml-5.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on the International Automatic Exchange <br>of Information in Ta
 
 (AEOIA)
 
-of 18 December 2015 (Status as of 1 January 2022)
+of 18 December 2015 (Status as of 1 September 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -60,7 +60,8 @@ In this Act:
 - j. *new account* means a financial account maintained by a reporting Swiss financial institution that was opened on or after the day that the automatic exchange of information with a partner jurisdiction came into force;
 - k. *lower value account* means a preexisting individual account with an aggregate balance or value that does not exceed USD[^7] 1,000,000 as of 31 December of the year prior to the implementation of the automatic exchange of information with a partner jurisdiction;
 - l. *high value account* means a preexisting individual account with an aggregate balance or value that exceeds USD 1,000,000 as of 31 December of the year prior to the implementation of the automatic exchange of information with a partner jurisdiction or 31 December of any subsequent year.
-- [tab] <sup>2</sup> The Federal Council may, for a limited duration, define the term «participating jurisdiction» used in applicable agreements in a broader sense than the agreements do.
+
+<sup>2</sup> The Federal Council may, for a limited duration, define the term «participating jurisdiction» used in applicable agreements in a broader sense than the agreements do.
 
 ###### Art. 3 Non-reporting financial institutions
 
@@ -150,13 +151,13 @@ Financial institutions that are not resident for tax purposes in any jurisdictio
 
 ###### Art. 6 Agreements on data protection
 
-If the applicable agreement allows the sending authority to set out data protection provisions that are to be respected by the receiving authority, the Federal Council may enter into agreements on data protection. The data protection provisions to be respected must provide at least the same level of protection as the Federal Act of 19 June 1992[^22] on Data Protection (FADP) and this Act.
+If the applicable agreement allows the sending authority to set out data protection provisions that are to be respected by the receiving authority, the Federal Council may enter into agreements on data protection. The data protection provisions to be respected must provide at least the same level of protection as the Data Protection Act of 25 September 2020[^22] (FADP) and this Act.[^23]
 
 # Section 2 Common Reporting Standard
 
 ###### Art. 7 Application and further development of the MCAA
 
-<sup>1</sup> In implementing the MCAA[^23], the rights and obligations of reporting Swiss financial institutions shall be governed by the annex to the MCAA and by this Act.
+<sup>1</sup> In implementing the MCAA[^24], the rights and obligations of reporting Swiss financial institutions shall be governed by the annex to the MCAA and by this Act.
 
 <sup>2</sup> The Federal Council may include amendments to the CRS in the annex to the MCAA, provided that the amendments are limited in scope. It shall submit any other amendments to the Federal Assembly for approval.
 
@@ -191,7 +192,7 @@ Reporting Swiss financial institutions may:
 
 ###### Art. 10 Further details on the general reporting requirements
 
-<sup>1</sup> In order to determine the balance or value of a financial account or other amount, the reporting Swiss financial institution must convert the amount into US dollars by applying a spot rate.[^24] For the purpose of account reporting, the reporting Swiss financial institution shall determine the spot rate as of the last day of the calendar year or other appropriate reporting period for which the account is being reported.
+<sup>1</sup> In order to determine the balance or value of a financial account or other amount, the reporting Swiss financial institution must convert the amount into US dollars by applying a spot rate.[^25] For the purpose of account reporting, the reporting Swiss financial institution shall determine the spot rate as of the last day of the calendar year or other appropriate reporting period for which the account is being reported.
 
 <sup>2</sup>
 
@@ -217,13 +218,13 @@ From the time the automatic exchange of information with a partner jurisdiction 
 
 <sup>4</sup> The reporting Swiss financial institution may apply the time frames in paragraphs 2 and 3 from the time this Act comes into force.
 
-<sup>5</sup> ...[^25]
+<sup>5</sup> ...[^26]
 
 <sup>6</sup>
 
 Within the framework of the residence address test, the address listed in the records of the reporting Swiss financial institution is treated as the current address for the following preexisting individual accounts:
 
-- a. accounts which are deemed to be dormant accounts under Article 37*l* paragraph 4 of the Banking Act of 8 November 1934[^26];
+- a. accounts which are deemed to be dormant accounts under Article 37*l* paragraph 4 of the Banking Act of 8 November 1934[^27];
 - b.
   other accounts which are not annuity contracts:
   - 1. if the account holder has not initiated a transaction with regard to the account or any other account held by the account holder with the reporting Swiss financial institution in the past three years,
@@ -237,17 +238,17 @@ Within the framework of the residence address test, the address listed in the re
 A reporting Swiss financial institution may only open a new account without obtaining self-certification from the account holder if:
 
 - a. the account holder is an entity and the institution reasonably establishes, based on information that is in its possession or publicly available, that it is a non-reportable person; or
-- b. another exception applies; in this case, it must receive the self-certification and check its plausibility within 90 days; the Federal Council shall describe the exceptions in more detail.[^27]
+- b. another exception applies; in this case, it must receive the self-certification and check its plausibility within 90 days; the Federal Council shall describe the exceptions in more detail.[^28]
 
-<sup>9</sup> If, within 90 days of a new account being opened, a reporting Swiss financial institution does not have the information required under the applicable agreement and this Act to check the plausibility of the self-certification or, in an exceptional case in accordance with paragraph 8 letter b, does not have the self-certification, it must close the account or block all transfers to and from the account until all the information has been received. The institution shall have an extraordinary right of termination. Cases pursuant to Article 9 of the Anti-Money Laundering Act of 10 October 1997[^28] (AMLA) are reserved.[^29]
+<sup>9</sup> If, within 90 days of a new account being opened, a reporting Swiss financial institution does not have the information required under the applicable agreement and this Act to check the plausibility of the self-certification or, in an exceptional case in accordance with paragraph 8 letter b, does not have the self-certification, it must close the account or block all transfers to and from the account until all the information has been received. The institution shall have an extraordinary right of termination. Cases pursuant to Article 9 of the Anti-Money Laundering Act of 10 October 1997[^29] (AMLA) are reserved.[^30]
 
-<sup>10</sup> ...[^30]
+<sup>10</sup> ...[^31]
 
 ###### Art. 12 Further details on the special due diligence requirements
 
 <sup>1</sup> An account with a negative balance or value is deemed to be an account with a balance or value equal to zero.
 
-<sup>2–4</sup> ...[^31]
+<sup>2–4</sup> ...[^32]
 
 # Section 3 Registration Duty for Reporting Swiss Financial Institutions
 
@@ -266,7 +267,7 @@ The reporting Swiss financial institution must include in the registration:
 
 <sup>3</sup> If its capacity as a reporting Swiss financial institution in accordance with an agreement under Article 1 paragraph 1 and this Act ceases to apply, or if it ceases its commercial activity, the financial institution is required to unsolicitedly inform the FTA.
 
-<sup>4</sup> The trustee must report a trust pursuant to Article 3 paragraph 9. The Federal Council shall regulate the reporting requirements.[^32]
+<sup>4</sup> The trustee must report a trust pursuant to Article 3 paragraph 9. The Federal Council shall regulate the reporting requirements.[^33]
 
 # Section 4 Duty of Reporting Swiss Financial Institutions to Inform
 
@@ -280,7 +281,7 @@ Reporting Swiss financial institutions shall provide reportable persons, either 
 - b. the agreements under Article 1 paragraph 1 and their content, particularly the information to be exchanged based on the agreements;
 - c. the list of Switzerland's partner jurisdictions and the place of publication of the updated list;
 - d. the permissible use of this information in application of the agreements according to Article 1 paragraph 1;
-- e. the rights of the reportable persons according to the FADP[^33] and this Act.
+- e. the rights of the reportable persons according to the FADP[^34] and this Act.
 
 <sup>2</sup> In the case of reportable accounts that have been closed, the information shall be sent once to the last known address. There is no duty to inform for accounts that meet the criteria under Article 11 paragraph 6 letter a or b.
 
@@ -314,11 +315,11 @@ Reporting Swiss financial institutions shall provide reportable persons, either 
 
 If a trust is deemed to be a reporting financial institution in another jurisdiction under that jurisdiction's law, each trustee resident in Switzerland is entitled to make reports to the competent authority of that jurisdiction on behalf of the trust.
 
-# Section 5a[^34] Retention Obligation for Reporting Swiss Financial Institutions
+# Section 5a[^35] Retention Obligation for Reporting Swiss Financial Institutions
 
 ###### Art. 17a
 
-Reporting Swiss financial institutions must retain the records issued and vouchers obtained in order to fulfil their obligations under the Annex to the MCAA[^35] and this Act in accordance with the requirements of Article 958*f*CO[^36].
+Reporting Swiss financial institutions must retain the records issued and vouchers obtained in order to fulfil their obligations under the Annex to the MCAA[^36] and this Act in accordance with the requirements of Article 958*f*CO[^37].
 
 # Section 6 Rights and Obligations of Reportable Persons
 
@@ -328,9 +329,9 @@ In the event of a change in circumstances, any person who has submitted a self-c
 
 ###### Art. 19 Data protection claims and procedure
 
-<sup>1</sup> With regard to information collected by reporting Swiss financial institutions and their transmission to the competent authorities of partner jurisdictions, the rights of the reportable persons are defined in the FADP[^37].
+<sup>1</sup> With regard to information collected by reporting Swiss financial institutions and their transmission to the competent authorities of partner jurisdictions, the rights of the reportable persons are defined in the FADP[^38].
 
-<sup>2</sup> Before the FTA, reportable persons may only assert their right to information and request that incorrect data caused by transmission errors be corrected. If the transmission of data creates disadvantages for the reportable person that could be unreasonable due to a lack of constitutional guarantees, the rights under Article 25*a* of the Administrative Procedure Act of 20 December 1968[^38] (APA) apply.[^39]
+<sup>2</sup> Before the FTA, reportable persons may only assert their right to information and request that incorrect data caused by transmission errors be corrected. If the transmission of data creates disadvantages for the reportable person that could be unreasonable due to a lack of constitutional guarantees, the rights under Article 25*a* of the Administrative Procedure Act of 20 December 1968[^39] (APA) apply.[^40]
 
 <sup>3</sup> If information transmitted to a partner jurisdiction’s competent authority is corrected by virtue of a final judgment, the reporting Swiss financial institution shall transmit the corrected information to the FTA, which shall forward the corrected information to the relevant authority.
 
@@ -441,17 +442,17 @@ On request, the FTA shall issue a declaratory ruling on:
 - a. the status of financial institution under the applicable agreements and this Act;
 - b. the content of reports made in accordance with the applicable agreements and this Act.
 
-###### Art. 28a[^40] Electronic procedures
+###### Art. 28a[^41] Electronic procedures
 
 <sup>1</sup> The Federal Council may stipulate the electronic conduct of procedures under this Act. In doing so, it shall regulate the modalities of such conduct.
 
 <sup>2</sup> The FTA shall ensure the authenticity and integrity of the data in electronic procedures.
 
-- [tab] <sup>3</sup> For the electronic filing of submissions whose signature is required by law, it may accept a different electronic confirmation of the information by the person submitting it from a qualified electronic signature.
+<sup>3</sup> For the electronic filing of submissions whose signature is required by law, it may accept a different electronic confirmation of the information by the person submitting it from a qualified electronic signature.
 
-###### Art. 29[^41] Applicable procedural law
+###### Art. 29[^42] Applicable procedural law
 
-Unless otherwise specified in this Act, the APA[^42] applies.
+Unless otherwise specified in this Act, the APA[^43] applies.
 
 ###### Art. 30 Legal remedies
 
@@ -474,7 +475,7 @@ The competent Swiss authority may only act with the approval of the Federal Coun
 - a. suspends or terminates the automatic exchange of information with a partner jurisdiction;
 - b. terminates the agreement.
 
-<sup>2</sup> It shall suspend the automatic exchange of information with a partner jurisdiction on its own authority for as long as the partner state does not meet the OECD's requirements for confidentiality and data security.[^43]
+<sup>2</sup> It shall suspend the automatic exchange of information with a partner jurisdiction on its own authority for as long as the partner state does not meet the OECD's requirements for confidentiality and data security.[^44]
 
 # Section 10 Criminal Provisions
 
@@ -493,7 +494,7 @@ A fine not exceeding CHF 50,000 shall be imposed on any person who, in the cours
 
 ###### Art. 34 Offences in businesses
 
-If a fine not exceeding CHF 50,000 is appropriate and if investigative measures against the offenders under Article 6 of the Federal Act of 22 March 1974[^44] on Administrative Criminal Law (ACLA) would require investigations that are disproportionate relative to the applicable penalty, it is possible to refrain from prosecuting the offenders and instead order the business to pay the fine (Art. 7 of the ACLA).
+If a fine not exceeding CHF 50,000 is appropriate and if investigative measures against the offenders under Article 6 of the Federal Act of 22 March 1974[^45] on Administrative Criminal Law (ACLA) would require investigations that are disproportionate relative to the applicable penalty, it is possible to refrain from prosecuting the offenders and instead order the business to pay the fine (Art. 7 of the ACLA).
 
 ###### Art. 35 Incorrect self-certification
 
@@ -513,7 +514,7 @@ An offender who voluntarily discloses a duty violation shall not be penalised if
 
 ###### Art. 37 Procedure
 
-<sup>1</sup> The ACLA[^45] applies to the prosecution and adjudication of violations of this Act.
+<sup>1</sup> The ACLA[^46] applies to the prosecution and adjudication of violations of this Act.
 
 <sup>2</sup> The FTA is the prosecuting and adjudicating authority.
 
@@ -527,18 +528,18 @@ The Federal Council shall analyse the applicable data protection provisions and 
 
 The Federal Assembly shall approve with a simple federal decree:
 
-- a. the inclusion of a jurisdiction on the list described in Section 7 paragraph 1 letter 1 of the MCAA[^46];
+- a. the inclusion of a jurisdiction on the list described in Section 7 paragraph 1 letter 1 of the MCAA[^47];
 - b. international treaties within its remit entered into with jurisdictions that are to be included on the list regarding market access for financial service providers and the regularisation of taxpayers' tax situations.
 
 ###### Art. 40 Amendment of other legislation
 
-…[^47]
+…[^48]
 
 ###### Art. 41 Coordination with the amendment of 25 September 2015 to the CC (Employee benefits schemes)
 
-With the entry into force of the amendment of 25 September 2015*[^48]*to the CC*[^49]* (Employee benefits schemes), Article 3 paragraph 5 letter a of this Act shall read as follows:
+With the entry into force of the amendment of 25 September 2015[^49]to the CC[^50] (Employee benefits schemes), Article 3 paragraph 5 letter a of this Act shall read as follows:
 
-…[^50]
+…[^51]
 
 ###### Art. 42 Referendum and commencement
 
@@ -546,7 +547,7 @@ With the entry into force of the amendment of 25 September 2015*[^48]*to the CC*
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date:[^51] 1 Jan. 2017 <br>Art. 39: 27 May 2016
+Commencement date:[^52] 1 Jan. 2017 <br>Art. 39: 27 May 2016
 
 [^1]: SR 101
 [^2]: BBl 2015 5437
@@ -570,32 +571,33 @@ Commencement date:[^51] 1 Jan. 2017 <br>Art. 39: 27 May 2016
 [^20]: SR 831.40
 [^21]: SR 220
 [^22]: SR 235.1
-[^23]: SR 0.653.1
-[^24]: Amended by No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^25]: Repealed by No I of the FA of 19 June 2020, with effect from 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^26]: SR 952.0
-[^27]: Amended by No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^28]: SR 955.0
-[^29]: Amended by No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^30]: Repealed by No I of the FA of 19 June 2020, with effect from 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^23]: Second sentence amended by Annex 1 No II 55 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^24]: SR 0.653.1
+[^25]: Amended by No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^26]: Repealed by No I of the FA of 19 June 2020, with effect from 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^27]: SR 952.0
+[^28]: Amended by No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^29]: SR 955.0
+[^30]: Amended by No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
 [^31]: Repealed by No I of the FA of 19 June 2020, with effect from 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^32]: Inserted by No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^33]: SR 235.1
-[^34]: Inserted by No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^35]: SR 0.653.1
-[^36]: SR 220
-[^37]: SR 235.1
-[^38]: SR 172.021
-[^39]: Second sentence amended by No I 7 of the FA of 18 June 2021 on Electronic Procedures in the Field of Taxation, in force since 1 Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^40]: Inserted by No I 7 of the FA of 18 June 2021 on Electronic Procedures in the Field of Taxation, in force since 1 Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^41]: Amended by No I 7 of the FA of 18 June 2021 on Electronic Procedures in the Field of Taxation, in force since 1 Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^42]: SR 172.021
-[^43]: Inserted by No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^44]: SR 313.0
+[^32]: Repealed by No I of the FA of 19 June 2020, with effect from 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^33]: Inserted by No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^34]: SR 235.1
+[^35]: Inserted by No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^36]: SR 0.653.1
+[^37]: SR 220
+[^38]: SR 235.1
+[^39]: SR 172.021
+[^40]: Second sentence amended by No I 7 of the FA of 18 June 2021 on Electronic Procedures in the Field of Taxation, in force since 1 Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^41]: Inserted by No I 7 of the FA of 18 June 2021 on Electronic Procedures in the Field of Taxation, in force since 1 Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^42]: Amended by No I 7 of the FA of 18 June 2021 on Electronic Procedures in the Field of Taxation, in force since 1 Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^43]: SR 172.021
+[^44]: Inserted by No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
 [^45]: SR 313.0
-[^46]: SR 0.653.1
-[^47]: The amendment may be consulted under AS 2016 1297.
-[^48]: AS 2016 935
-[^49]: SR 210
-[^50]: Inserted above.
-[^51]: FCD of 20 April 2016.
+[^46]: SR 313.0
+[^47]: SR 0.653.1
+[^48]: The amendment may be consulted under AS 2016 1297.
+[^49]: AS 2016 935
+[^50]: SR 210
+[^51]: Inserted above.
+[^52]: FCD of 20 April 2016.
