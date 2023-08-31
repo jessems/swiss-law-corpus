@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Verordnung vom 8. September 1999 zum Bundesgesetz über die Archivierung (Archivierungsverordnung, VBGA)"
 short: "VBGA"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1999-371-20230101-de-xml-5.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1999-371-20230901-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>zum Bundesgesetz über die Archivierung
 
 (Archivierungsverordnung, VBGA)
 
-vom 8. September 1999 (Stand am 1. Januar 2023)
+vom 8. September 1999 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -135,7 +135,7 @@ Das Recht auf Einsichtnahme in das Archivgut umfasst insbesondere:
 
 <sup>2</sup> Findmittel sind Verzeichnisse, Listen, Indices, Karteien, Dateien und andere Hilfsmittel, die den Zugang zum Archivgut ermöglichen, indem sie es aufzählen oder beschreiben.
 
-<sup>3</sup> Findmittel, die als solche besonders schützenswerte Personendaten oder Persönlichkeitsprofile enthalten, dürfen erst nach Ablauf der Schutzfrist publiziert werden. Vor Ablauf der Schutzfrist ist eine Publikation nur nach Massgabe der Artikel 11 und 13 des Gesetzes zulässig.
+<sup>3</sup> Findmittel, die als solche besonders schützenswerte Personendaten enthalten, dürfen erst nach Ablauf der Schutzfrist publiziert werden.[^5] Vor Ablauf der Schutzfrist ist eine Publikation nur nach Massgabe der Artikel 11 und 13 des Gesetzes zulässig.
 
 ## 2. Abschnitt: Schutzfristen
 
@@ -154,7 +154,7 @@ Die zuständige Behörde kann Unterlagen freigeben, obschon diese noch in die Sc
 
 ###### Art. 14 Verlängerte Schutzfrist (Art. 11 und 12 BGA)
 
-<sup>1</sup> Für nach Personennamen erschlossenes Archivgut, das besonders schützenswerte Personendaten oder Persönlichkeitsprofile enthält, gilt die 50-jährige verlängerte Schutzfrist nach Artikel 11 des Gesetzes, die im Einzelfall nach den Artikeln 11 und 13 des Gesetzes verkürzt oder nach Artikel 12 Absatz 2 des Gesetzes verlängert werden kann.
+<sup>1</sup> Für nach Personennamen erschlossenes Archivgut, das besonders schützenswerte Personendaten enthält, gilt die 50-jährige verlängerte Schutzfrist nach Artikel 11 des Gesetzes, die im Einzelfall nach den Artikeln 11 und 13 des Gesetzes verkürzt oder nach Artikel 12 Absatz 2 des Gesetzes verlängert werden kann.[^6]
 
 <sup>2</sup> Liegt ein überwiegendes schutzwürdiges öffentliches oder privates Interesse gegen die Einsichtnahme durch Dritte vor, so kann die ordentliche Schutzfrist nach Artikel 9 des Gesetzes für bestimmte Kategorien von Archivgut oder im Einzelfall verlängert werden. Die verlängerte Schutzfrist beträgt bei Kategorien von Archivgut in der Regel insgesamt 50 Jahre.
 
@@ -207,7 +207,7 @@ Die zuständige Behörde verfügt im Rahmen der Bestimmungen des Gesetzes und di
 
 Die zuständige Behörde kann auf Antrag des Bundesarchivs die Einsichtnahme während der Schutzfrist bewilligen, wenn:
 
-- a.[^5] keine gesetzlichen Vorschriften entgegenstehen; und
+- a.[^7] keine gesetzlichen Vorschriften entgegenstehen; und
 - b. keine überwiegenden schutzwürdigen öffentlichen oder privaten Interessen entgegenstehen; oder
 - c. wenn es sich um eine nicht-personenbezogene Nachforschung nach Artikel 11 Absatz 3 des Gesetzes handelt.
 
@@ -245,7 +245,7 @@ Die zuständige Behörde kann auf Antrag des Bundesarchivs die Einsichtnahme wä
 
 <sup>1</sup> Vor einem abweisenden oder nur teilweise gutheissenden Entscheid ist dem Gesuchsteller oder der Gesuchstellerin das rechtliche Gehör zu gewähren. Auf Wunsch wird eine beschwerdefähige Verfügung erlassen.
 
-<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 1968[^6] über das Verwaltungsverfahren. Vorbehalten bleibt das Verfahren nach Artikel 15 Absatz 1 des Gesetzes.
+<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 1968[^8] über das Verwaltungsverfahren. Vorbehalten bleibt das Verfahren nach Artikel 15 Absatz 1 des Gesetzes.
 
 # 4. Kapitel: Gewerbliche Nutzung des Archivguts
 
@@ -271,7 +271,7 @@ Die Bewilligung kann erteilt werden, wenn:
 
 <sup>5</sup> Für die gewerbliche Nutzung von Archivgut von selbstständig archivierenden Stellen ist die Zustimmung des Bundesarchivs erforderlich.
 
-<sup>6</sup> Das Verfahren richtet sich nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 1968[^7] über das Verwaltungsverfahren.
+<sup>6</sup> Das Verfahren richtet sich nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 1968[^9] über das Verwaltungsverfahren.
 
 ###### Art. 25 Ausnahme von der Unveräusserlichkeit von Archivgut (Art. 20 BGA)
 
@@ -281,13 +281,13 @@ Archivgut darf nicht veräussert werden, ausser wenn das Archivgut in zwei oder 
 
 ###### Art. 26 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Reglement vom 15. Juli 1966[^8] für das Bundesarchiv wird aufgehoben.
+<sup>1</sup> Das Reglement vom 15. Juli 1966[^10] für das Bundesarchiv wird aufgehoben.
 
-<sup>2</sup> Artikel 15 der Verordnung vom 14. Juni 1993[^9] zum Bundesgesetz über den Datenschutz wird aufgehoben.
+<sup>2</sup> …[^11]
 
 ###### Art. 27 Änderungen bisherigen Rechts
 
-…[^10]
+…[^12]
 
 ###### Art. 28 Inkrafttreten
 
@@ -303,13 +303,13 @@ Anhang 1
 
 ## a. Verwaltungseinheiten der zentralen Bundesverwaltung:
 
-Nach dem Anhang der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^11].
+Nach dem Anhang der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^13].
 
 ## b. Verwaltungseinheiten der dezentralen Bundesverwaltung:
 
 Die Bundeskanzlei
 
-- – Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter[^12]
+- – Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter[^14]
 
 Eidgenössisches Departement für auswärtige Angelegenheiten
 
@@ -324,9 +324,9 @@ Eidgenössisches Justiz- und Polizeidepartement
 Eidgenössisches Finanzdepartement
 
 - – Eidgenössische Finanzkontrolle
-- – Eidgenössische Finanzmarktaufsicht[^13]
+- – Eidgenössische Finanzmarktaufsicht[^15]
 
-Eidgenössische Departement für Wirtschaft, Bildung und Forschung[^14]
+Eidgenössische Departement für Wirtschaft, Bildung und Forschung[^16]
 
 - – Wettbewerbskommission
 
@@ -397,8 +397,8 @@ Anhang 3
 
 | Signatur | Titel | Bemerkungen |
 |---|---|---|
-| E1010D | Bundeskanzlei: <br>Zentrale Ablage (2010–) | 100 Jahre; gilt nur für Unterlagen unter Position 173.1 und 173.2 |
-| E1030.2 | Bundeskanzlei: <br>Handakten Karl Huber, Bundeskanzler (1968–1981) | 50 Jahre |
+| E1010D | Bundeskanzlei:<br>Zentrale Ablage (2010–) | 100 Jahre; gilt nur für Unterlagen unter Position 173.1 und 173.2 |
+| E1030.2 | Bundeskanzlei:<br>Handakten Karl Huber, Bundeskanzler (1968–1981) | 50 Jahre |
 | E1030.3 | Bundeskanzlei:<br>Handakten Walter Buser, Bundeskanzler (1981–1991) | 50 Jahre |
 | E1030.4 | Bundeskanzlei: <br>Handakten François Couchepin, Bundeskanzler (1991–1999) | 50 Jahre |
 | E1030.5 | Bundeskanzlei:<br>Handakten Hanna Muralt Müller, Vizekanzlerin (1991–2005) | 50 Jahre |
@@ -412,7 +412,7 @@ Anhang 3
 | E1050.3C | Bundesversammlung: <br>Finanzkommissionen und Finanzdelegation (2001–) | 50 Jahre; gilt nur für Ablieferung 2006/34 |
 | E1050.7A | Bundesversammlung: <br>Geschäftsprüfungskommissionen <br>(1969–1994) | 50 Jahre; gilt nur für Ablieferungen 1987/184 und 2011/113 sowie Bände 60 und 61 der Ablieferung 1999/272 |
 | E1050.7B | Bundesversammlung: <br>Geschäftsprüfungskommissionen <br>(1995–) | 50 Jahre; gilt nur für die Hauptgruppen 6 (Delegation) und 7 (Aufsichtseingaben) sowie die jährlichen Berichte zum Kriegsmaterialexport (Az. 211.513) |
-| E1050.8 | Bundesversammlung: <br>Militärkommissionen (1946–1991)[^15] | 50 Jahre; gilt nur, soweit die entsprechenden Unterlagen in den Beständen des VBS der verlängerten Schutzfrist unterstehen |
+| E1050.8 | Bundesversammlung: <br>Militärkommissionen (1946–1991)[^17] | 50 Jahre; gilt nur, soweit die entsprechenden Unterlagen in den Beständen des VBS der verlängerten Schutzfrist unterstehen |
 | E1050.31-01A | Nationalrat: <br>Sicherheitspolitische Kommission <br>(1996–2001) | 50 Jahre |
 | E1050.32-01A | Ständerat: <br>Sicherheitspolitische Kommission <br>(1996–2001) | 50 Jahre |
 | E1060.1 | Parlamentarische Untersuchungskommission des Eidgenössischen Justiz- und Polizeidepartements: <br>Zentrale Ablage (1989–1990) | 50 Jahre |
@@ -482,7 +482,7 @@ Anhang 3
 | E4264-03 | Bundesamt für Polizeiwesen: <br>Polizeifahndungssystem RIPOL – Système de recherche informatisée de la police <br>(1980–1999) | 50 Jahre, gilt nur für Planposition 1 (Tagesdossiers Personen) |
 | E4268-01 | Bundesamt für Polizei: <br>Informatisiertes Personennachweis-, Aktennachweis- und Verwaltungssystem (IPAS) (2000–) | 50 Jahre, gilt nur für Unterlagen unter der Planposition 2 (Datensammlung) |
 | E4268-02 | Bundesamt für Polizei: <br>Informatisiertes Staatsschutz-Informations-System (ISIS) (1994–) | 50 Jahre |
-| E4268-03 | Bundesamt für Polizei: <br>Informationssystem der Bundeskriminalpolizei JANUS (2000–) | 50 Jahre, gilt nur für Unterlagen unter der Planposition 2 (Daten) |
+| E4268-03 | Bundesamt für Polizei:<br>Nationales Ermittlungssystem <br>(NES) (2000–) | 50 Jahre, gilt nur für Unterlagen unter der Planposition 2 (Daten) |
 | E4268-05 | Bundesamt für Polizei: <br>Dienst für Analyse und Prävention <br>(2000–) | 50 Jahre |
 | E4268-06 | Bundesamt für Polizei: <br>Ablage Registratur (2000–) | 80 Jahre, gilt nur für Ablieferung 2014/25 50 Jahre; gilt nur für Unterlagen der Hauptgruppe 1<br>(Vorgangskategorien) |
 | E4268-07 | Bundesamt für Polizei: <br>Meldestelle für Geldwäscherei, Datenverarbeitungssystem zur Bekämpfung der Geldwäscherei (GEWA) | 50 Jahre, gilt nur für Unterlagen der Planposition 2 (Daten) |
@@ -727,14 +727,16 @@ Anhang 3
 [^2]: Aufgehoben durch Art. 20 Ziff. 2 der GEVER-Verordnung vom 3. April 2019, mit Wirkung seit 1. April 2020 (AS 2019 1311).
 [^3]: Fassung gemäss Art. 20 Ziff. 2 der GEVER-Verordnung vom 3. April 2019, in Kraft seit 1. April 2020 (AS 2019 1311).
 [^4]: Fassung gemäss Ziff. IV 2 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2007 4477, 2008 3452).
-[^5]: AS 1999 2858
-[^6]: SR 172.021
-[^7]: SR 172.021
-[^8]: [AS 1966 916; 1973 1591]
-[^9]: SR 235.11
-[^10]: Die Änderungen können unter AS 1999 2424 konsultiert werden.
-[^11]: SR 172.010.1
-[^12]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-[^13]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-[^14]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
-[^15]: Vorbehältlich Art. 7 Abs. 1 der Parlamentsverwaltungsverordnung vom 3. Oktober 2003 (SR 171.115), d.h. dass die Protokolle der Verhandlungen über rechtsetzende Erlasse nach der Schlussabstimmung, gegebenenfalls nach Ablauf der Referendumsfrist oder der Volksabstimmung, für wissenschaftliche Zwecke und für die Rechtsanwendung zur Verfügung stehen.
+[^5]: Fassung gemäss Anhang 2 Ziff. II 12 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^6]: Fassung gemäss Anhang 2 Ziff. II 12 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^7]: AS 1999 2858
+[^8]: SR 172.021
+[^9]: SR 172.021
+[^10]: [AS 1966 916; 1973 1591]
+[^11]: Aufgehoben durch Anhang 2 Ziff. II 12 der Datenschutzverordnung vom 31. Aug. 2022, mit Wirkung seit 1. Sept. 2023 (AS 2022 568).
+[^12]: Die Änderungen können unter AS 1999 2424 konsultiert werden.
+[^13]: SR 172.010.1
+[^14]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+[^15]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+[^16]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
+[^17]: Vorbehältlich Art. 7 Abs. 1 der Parlamentsverwaltungsverordnung vom 3. Oktober 2003 (SR 171.115), d.h. dass die Protokolle der Verhandlungen über rechtsetzende Erlasse nach der Schlussabstimmung, gegebenenfalls nach Ablauf der Referendumsfrist oder der Volksabstimmung, für wissenschaftliche Zwecke und für die Rechtsanwendung zur Verfügung stehen.

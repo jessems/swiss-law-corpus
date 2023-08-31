@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Ordonnance du 8 septembre 1999 relative à la loi fédérale sur l'archivage (Ordonnance sur l'archivage, OLAr)"
 short: "OLAr"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-371-20230101-fr-xml-5.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1999-371-20230901-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>relative à la loi fédérale sur l’archivage
 
 (Ordonnance sur l’archivage, OLAr)
 
-du 8 septembre 1999 (État le 1<sup>er</sup> janvier 2023)
+du 8 septembre 1999 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -135,7 +135,7 @@ Le droit de consulter les archives comprend en particulier:
 
 <sup>2</sup> Les instruments de recherche sont des inventaires, des listes, des index, des fichiers conventionnels, des fichiers numériques et d’autres moyens qui permettent l’accès aux archives en les énumérant ou en les décrivant.
 
-<sup>3</sup> Les instruments de recherche qui, en tant que tels, contiennent des données personnelles sensibles ou des profils de la personnalité ne peuvent être publiés qu’après l’expiration du délai de protection. Avant l’expiration du délai de protection, une publication n’est possible qu’aux conditions figurant aux art. 11 et 13 de la loi.
+<sup>3</sup> Les instruments de recherche qui, en tant que tels, contiennent des données personnelles sensibles ne peuvent être publiés qu’après l’expiration du délai de protection.[^5] Avant l’expiration du délai de protection, une publication n’est possible qu’aux conditions figurant aux art. 11 et 13 de la loi.
 
 ## Section 2 Délais de protection
 
@@ -154,7 +154,7 @@ L’autorité compétente peut autoriser la consultation de dossiers ou d’affa
 
 ###### Art. 14 Délai de protection prolongé (art. 11 et 12 LAr)
 
-<sup>1</sup> Les archives classées selon des noms de personnes et contenant des données personnelles sensibles ou des profils de la personnalité sont soumises au délai de protection prolongé, fixé à 50 ans d’après l’art. 11 de la loi. Ce délai peut être raccourci dans un cas particulier en vertu des art. 11 et 13 de la loi, ou prolongé conformément à l’art. 12, al. 2, de la loi.
+<sup>1</sup> Les archives classées selon des noms de personnes et contenant des données personnelles sensibles sont soumises au délai de protection prolongé, fixé à 50 ans d’après l’art. 11 de la loi. Ce délai peut être raccourci dans un cas particulier en vertu des art. 11 et 13 de la loi, ou prolongé conformément à l’art. 12, al. 2, de la loi.[^6]
 
 <sup>2</sup> Si un intérêt public ou privé prépondérant, digne de protection, s’oppose à la consultation par des tiers, le délai de protection ordinaire visé à l’art. 9 de la loi peut être prolongé pour certaines catégories d’archives ou dans un cas particulier. Le délai de protection prolongé est, pour les catégories d’archives, en règle générale de 50 ans au total.
 
@@ -245,7 +245,7 @@ L’autorité compétente peut, à la demande des Archives fédérales, autorise
 
 <sup>1</sup> Avant qu’une décision négative ou partiellement positive ne soit rendue, le requérant sera entendu. À sa demande, une décision sujette à recours sera rendue.
 
-<sup>2</sup> La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^5]. La procédure de l’art. 15, al. 1, de la loi est réservée.
+<sup>2</sup> La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^7]. La procédure de l’art. 15, al. 1, de la loi est réservée.
 
 # Chapitre 4 Utilisation des archives à des fins commerciales
 
@@ -271,7 +271,7 @@ L’autorisation peut être accordée:
 
 <sup>5</sup> L’approbation des Archives fédérales est nécessaire pour l’utilisation à des fins commerciales des archives des services qui archivent eux-mêmes leurs documents.
 
-<sup>6</sup> La procédure est régie par les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^6].
+<sup>6</sup> La procédure est régie par les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^8].
 
 ###### Art. 25 Exception à l’inaliénabilité des archives (art. 20 LAr)
 
@@ -281,13 +281,13 @@ Les archives ne peuvent pas être aliénées à moins qu’elles ne soient dispo
 
 ###### Art. 26 Abrogation du droit en vigueur
 
-<sup>1</sup> Le Règlement du 15 juillet 1966 pour les archives fédérales[^7] est abrogé.
+<sup>1</sup> Le Règlement du 15 juillet 1966 pour les archives fédérales[^9] est abrogé.
 
-<sup>2</sup> L’art. 15 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^8] est abrogé.
+<sup>2</sup> …[^10]
 
 ###### Art. 27 Modifications du droit en vigueur
 
-…[^9]
+…[^11]
 
 ###### Art. 28 Entrée en vigueur
 
@@ -303,13 +303,13 @@ Annexe 1
 
 ## a. Unités administratives de l’administration fédérale centrale
 
-Selon l’annexe de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^10].
+Selon l’annexe de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^12].
 
 ## b. Unités administratives de l’administration fédérale décentralisée
 
 Chancellerie fédérale
 
-- – Préposé fédéral à la protection des données et à la transparence[^11]
+- – Préposé fédéral à la protection des données et à la transparence[^13]
 
 Département fédéral des affaires étrangères
 
@@ -326,7 +326,7 @@ Département fédéral des finances
 - – Contrôle fédéral des finances
 - – Autorité fédérale de surveillance des marchés financiers
 
-Département fédéral de l’économie, de la formation et de la recherche[^12]
+Département fédéral de l’économie, de la formation et de la recherche[^14]
 
 - – Commission de la concurrence
 
@@ -391,8 +391,8 @@ Annexe 3
 
 | Cote du fonds | Désignation officielle du fonds | Remarques |
 |---|---|---|
-| E1010D | Bundeskanzlei: <br>Zentrale Ablage (2010– ) | 100 ans; ne vaut que pour les références 173.1 et 173.2 |
-| E1030.2 | Bundeskanzlei: <br>Handakten Karl Huber, Bundeskanzler (1968–1981) | 50 ans |
+| E1010D | Bundeskanzlei:<br>Zentrale Ablage (2010–) | 100 ans; ne vaut que pour les documents sous la référence 173.1 et 173.2 |
+| E1030.2 | Bundeskanzlei:<br>Handakten Karl Huber, Bundeskanzler (1968–1981) | 50 ans |
 | E1030.3 | Bundeskanzlei:<br>Handakten Walter Buser, Bundeskanzler (1981–1991) | 50 ans |
 | E1030.4 | Bundeskanzlei: <br>Handakten François Couchepin, Bundeskanzler (1991–1999) | 50 ans |
 | E1030.5 | Bundeskanzlei:<br>Handakten Hanna Muralt Müller, Vizekanzlerin (1991–2005) | 50 ans |
@@ -406,7 +406,7 @@ Annexe 3
 | E1050.3C | Bundesversammlung: <br>Finanzkommissionen und Finanzdelegation (2001– ) | 50 ans; ne vaut que pour le versement 2006/34 |
 | 1050.7A | Bundesversammlung: <br>Geschäftsprüfungskommissionen <br>(1969–1994) | 50 ans; ne vaut que pour les versements 1987/184 et 2011/113 et les volumes 60 et 61 du versement 1999/272 |
 | E1050.7B | Bundesversammlung: <br>Geschäftsprüfungskommissionen <br>(1995– ) | 50 ans; ne vaut que pour les groupes principaux 6 (délégation) et 7 (données de surveillance) et les rapports annuels sur les exportations de matériel de guerre (réf. 211.513) |
-| E1050.8 | Bundesversammlung: <br>Militärkommissionen (1946–1991)[^13] | 50 ans; pour autant que les documents correspondants contenus dans les fonds du DDPS soient soumis au délai de protection prolongé |
+| E1050.8 | Bundesversammlung: <br>Militärkommissionen (1946–1991)[^15] | 50 ans; pour autant que les documents correspondants contenus dans les fonds du DDPS soient soumis au délai de protection prolongé |
 | E1050.31-01A | Nationalrat: <br>Sicherheitspolitische Kommission <br>(1996–2001) | 50 ans |
 | E1050.32-01A | Ständerat: <br>Sicherheitspolitische Kommission <br>(1996–2001) | 50 ans |
 | E1060.1 | Parlamentarische Untersuchungskommission des Eidgenössischen Justiz- und Polizeidepartements: <br>Zentrale Ablage (1989–1990) | 50 ans |
@@ -476,7 +476,7 @@ Annexe 3
 | E4264-03 | Bundesamt für Polizeiwesen: <br>Polizeifahndungssystem RIPOL – Système de recherche informatisée de la police <br>(1980-1999) | 50 ans; ne vaut que pour les documents classés sous la réference 1 (dossiers quotidiens des personnes) |
 | E4268-01 | Bundesamt für Polizei: <br>Informatisiertes Personennachweis-, Aktennachweis- und Verwaltungssystem (IPAS) (2000– ) | 50 ans; ne vaut que pour les documents sous la référence 2 (Datensammlung) |
 | E4268-02 | Bundesamt für Polizei: <br>Informatisiertes Staatsschutz-Informations‑<br>System (ISIS) (1994– ) | 50 ans |
-| E4268-03 | Bundesamt für Polizei: <br>Informationssystem der Bundeskriminalpolizei JANUS (2000– ) | 50 ans; ne vaut que pour les documents sous la référence 2 (Daten) |
+| E4268-03 | Bundesamt für Polizei:<br>Nationales Ermittlungssystem <br>(NES) (2000–) | 50 ans; ne vaut que pour les documents sous la référence 2 (Daten) |
 | E4268-05 | Bundesamt für Polizei:<br>Dienst für Analyse und Prävention <br>(2000– ) | 50 ans |
 | E4268-06 | Bundesamt für Polizei:<br>Ablage Registratur (2000– ) | 80 ans; ne vaut que pour le versement 2014/25 50 ans; ne vaut que pour les documents du groupe principal 1 (catégories de faits) |
 | E4268-07 | Bundesamt für Polizei: <br>Meldestelle für Geldwäscherei, Datenverarbeitungssystem zur Bekämpfung der Geldwäscherei (GEWA) | 50 ans, pour les documents classés sous la référence 2 (Daten) |
@@ -719,12 +719,14 @@ Annexe 3
 [^2]: Abrogé par l’art. 20, ch. 2, de l’O GEVER du 3 avr. 2019, avec effet au 1er avr. 2020 (RO 2019 1311).
 [^3]: Nouvelle teneur selon l’art. 20, ch. 2, de l’O GEVER du 3 avr. 2019, en vigueur depuis le 1er avr. 2020 (RO 2019 1311).
 [^4]: Nouvelle teneur selon le ch. IV 2 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2007 4477, 2008 3452).
-[^5]: RS 172.021
-[^6]: RS 172.021
-[^7]: [RO 1966 942, 1973 1591]
-[^8]: RS 235.11
-[^9]: Les mod. peuvent être consultées au RO 1999 2424.
-[^10]: RS 172.010.1
-[^11]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^12]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^13]: Sous réserve de l’art. 7, al. 1, de l’ordonnance du 3 octobre 2003 sur l’administration du Parlement (RS 171.115), qui prévoit que les procès-verbaux des commissions relatifs à des actes législatifs sont disponibles après le vote final et, s’il y a lieu, après l’expiration du délai référendaire ou après la votation populaire, à des fins scientifiques ou à des fins d’application du droit.
+[^5]: Nouvelle teneur selon l’annexe 2 ch. II 12 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^6]: Nouvelle teneur selon l’annexe 2 ch. II 12 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^7]: RS 172.021
+[^8]: RS 172.021
+[^9]: [RO 1966 942, 1973 1591]
+[^10]: Abrogé par l’annexe 2 ch. II 12 de l’O du 31 août 2022 sur la protection des données, avec effet au 1er sept. 2023 (RO 2022 568).
+[^11]: Les mod. peuvent être consultées au RO 1999 2424.
+[^12]: RS 172.010.1
+[^13]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^14]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^15]: Sous réserve de l’art. 7, al. 1, de l’ordonnance du 3 octobre 2003 sur l’administration du Parlement (RS 171.115), qui prévoit que les procès-verbaux des commissions relatifs à des actes législatifs sont disponibles après le vote final et, s’il y a lieu, après l’expiration du délai référendaire ou après la votation populaire, à des fins scientifiques ou à des fins d’application du droit.

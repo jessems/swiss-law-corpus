@@ -4,8 +4,8 @@ sr: "152.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Ordinance of 8 September 1999 to the Federal Act on Archiving (Archiving Ordinance)"
 lang: "en"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20230101/en/xml/fedlex-data-admin-ch-eli-cc-1999-371-20230101-en-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20230901/en/xml/fedlex-data-admin-ch-eli-cc-1999-371-20230901-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance <br>to the Federal Act on Archiving
 
 (Archiving Ordinance)
 
-of 8 September 1999 (Status as of 1 January 2023)
+of 8 September 1999 (Status as of 1 September 2023)
 
 The Swiss Federal Council,
 
@@ -136,7 +136,7 @@ The right to consult the archive records shall comprise in particular:
 
 <sup>2</sup> Finding aids shall be catalogues, lists, indices, conventional files, digital files and other aids allowing access to the archive records by enumerating or describing them.
 
-<sup>3</sup> Finding aids which, as such, contain sensitive personal data or personality profiles shall only be published after expiry of the retention period. Before such expiry, publication shall only be permitted in accordance with Articles 11 and 13 of the Act.
+<sup>3</sup> Finding aids which, as such, contain sensitive personal data shall only be published after expiry of the retention period.[^5] Before such expiry, publication shall only be permitted in accordance with Articles 11 and 13 of the Act.
 
 ## Section 2 Retention Periods
 
@@ -155,7 +155,7 @@ The competent authority may release documents still covered by the retention per
 
 ###### Art. 14 Extended retention period (Arts. 11 and 12 ArchA)
 
-<sup>1</sup> Archive records that are classified according to the names of people and which contain sensitive personal data or personality profiles shall be covered by the 50‑year extended retention period in accordance with Article 11 of the Act. In an individual case, this may be reduced in accordance with Articles 11 and 13 of the Act or extended in accordance with Article 12 paragraph 2 of the Act.
+<sup>1</sup> Archive records that are classified according to the names of people and which contain sensitive personal data shall be covered by the 50‑year extended retention period in accordance with Article 11 of the Act. In an individual case, this may be reduced in accordance with Articles 11 and 13 of the Act or extended in accordance with Article 12 paragraph 2 of the Act.[^6]
 
 <sup>2</sup> If there is an overriding and legitimate public or private interest in preventing the consultation by third parties, the due retention period as per Art. 9 of the Act may be extended for certain categories of archive records or in an individual case. The extended retention period for categories of archive records shall as a rule total 50 years.
 
@@ -208,7 +208,7 @@ In terms of the Act and of this Ordinance, the competent authority shall have po
 
 The competent authority may allow consultation during the retention period at the request of the Federal Archives if:
 
-- a.[^5] there are no statutory provisions that prevent it; and
+- a.[^7] there are no statutory provisions that prevent it; and
 - b. there are no overriding and legitimate opposing public or private interests; or
 - c. the research does not relate to specific persons in accordance with Article 11 paragraph 3 of the Act.
 
@@ -246,7 +246,7 @@ The competent authority may allow consultation during the retention period at th
 
 <sup>1</sup> An applicant must be granted a hearing before any decision to reject or only partially accept and application. An appealable ruling shall be issued on request.
 
-<sup>2</sup> The procedure is governed by the provisions of the Administrative Procedure Act of 20 December 1968[^6]. The procedure under Article 15 paragraph 1 of the Act is reserved.
+<sup>2</sup> The procedure is governed by the provisions of the Administrative Procedure Act of 20 December 1968[^8]. The procedure under Article 15 paragraph 1 of the Act is reserved.
 
 # Chapter 4 Commercial Use of Archive Records
 
@@ -272,7 +272,7 @@ Such authorisation may be granted if:
 
 <sup>5</sup> The consent of the Federal Archives is required for the commercial use of archive records of independent archiving bodies.
 
-<sup>6</sup> The procedure is governed by the provisions of the Administrative Procedure Act of 20 December 1968[^7].
+<sup>6</sup> The procedure is governed by the provisions of the Administrative Procedure Act of 20 December 1968[^9].
 
 ###### Art. 25 Exemption from the prohibition of transfer of ownership of archive records (The Act. Art. 20 ArchA)
 
@@ -282,13 +282,13 @@ The ownership of archive records may not be transferred unless the archives are 
 
 ###### Art. 26 Repeal of current legislation
 
-<sup>1</sup> The Federal Archives Regulations of 15 July 1966[^8] shall be repealed.
+<sup>1</sup> The Federal Archives Regulations of 15 July 1966[^10] shall be repealed.
 
-<sup>2</sup> Article 15 of the Ordinance of 14 June 1993[^9] to the Federal Act on Data Protection shall be repealed.
+<sup>2</sup> …[^11]
 
 ###### Art. 27 Amendment of current legislation
 
-...[^10]
+...[^12]
 
 ###### Art. 28 Commencement
 
@@ -304,13 +304,13 @@ Annex 1
 
 ## a. Administrative units of the central Federal Administration
 
-In accordance with the Annex to the Government and Administration Organisation Ordinance of 25 November 1998[^11].
+In accordance with the Annex to the Government and Administration Organisation Ordinance of 25 November 1998[^13].
 
 ## b. Administrative units of the decentralised Federal Administration
 
 The Federal Chancellery
 
-- – Federal Data Protection and Information Commissioner[^12]
+- – Federal Data Protection and Information Commissioner[^14]
 
 Federal Department of Foreign Affairs
 
@@ -325,9 +325,9 @@ Federal Department of Justice and Police
 Federal Department of Finance
 
 - – Swiss Federal Audit Office
-- – Swiss Financial Market Supervisory Authority[^13]
+- – Swiss Financial Market Supervisory Authority[^15]
 
-Federal Department of Economic Affairs, Education and Research[^14]
+Federal Department of Economic Affairs, Education and Research[^16]
 
 - – Competition Commission
 
@@ -396,13 +396,15 @@ Annex 3
 [^2]: Repealed by Art. 20 No 2 of the GEVER Ordinance of 3 April 2019, with effect from 1 April 2020 (AS 2019 1311).
 [^3]: Amended by Art. 20 No 2 of the GEVER Ordinance of 3 April 2019, in force since 1 April 2020 (AS 2019 1311).
 [^4]: Amended by No IV 2 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, in force since 1 Aug. 2008 (AS 2007 4477, 2008 3452).
-[^5]: AS 1999 2858
-[^6]: SR 172.021
-[^7]: SR 172.021
-[^8]: [AS 1966 942, 1973 1591]
-[^9]: SR 235.11
-[^10]: The amendments may be consulted under AS 1999 2424.
-[^11]: SR 172.010.1
-[^12]: The name of the administrative unit has been modified in application of Art. 16 para. 3 of the Publications O of 17 Nov. 2004 (AS 2004 4937).
-[^13]: The name of the administrative unit has been modified in application of Art. 16 para. 3 of the Publications O of 17 Nov. 2004 (AS 2004 4937).
-[^14]: The name of the administrative unit was modified in application of Art. 16 para. 3 of the Publications O of 17 Nov. 2004 (AS 2004 4937) on 1 Jan. 2013.
+[^5]: Amended by Annex 2 No II 12 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^6]: Amended by Annex 2 No II 12 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^7]: AS 1999 2858
+[^8]: SR 172.021
+[^9]: SR 172.021
+[^10]: [AS 1966 942, 1973 1591]
+[^11]: Repealed by Annex 2 No II 12 of the Data Protection Ordinance of 31 Aug. 2022, with effect from 1 Sept. 2023 (AS 2022 568).
+[^12]: The amendments may be consulted under AS 1999 2424.
+[^13]: SR 172.010.1
+[^14]: The name of the administrative unit has been modified in application of Art. 16 para. 3 of the Publications O of 17 Nov. 2004 (AS 2004 4937).
+[^15]: The name of the administrative unit has been modified in application of Art. 16 para. 3 of the Publications O of 17 Nov. 2004 (AS 2004 4937).
+[^16]: The name of the administrative unit was modified in application of Art. 16 para. 3 of the Publications O of 17 Nov. 2004 (AS 2004 4937) on 1 Jan. 2013.
