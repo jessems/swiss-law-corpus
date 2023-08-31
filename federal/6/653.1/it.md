@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/259"
 title: "Legge federale del 18 dicembre 2015 sullo scambio automatico internazionale di informazioni a fini fiscali (LSAI)"
 short: "LSAI"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/259/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2016-259-20220101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/259/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2016-259-20230901-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sullo scambio automatico internazionale<br>di informazioni a f
 
 (LSAI)
 
-del 18 dicembre 2015 (Stato 1° gennaio 2022)
+del 18 dicembre 2015 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -149,13 +149,13 @@ Gli istituti finanziari che non sono residenti fiscali in uno Stato o un territo
 
 ###### Art. 6 Accordi sulla protezione dei dati
 
-Se l’accordo applicabile prevede che l’autorità che trasmette le informazioni può specificare le disposizioni in materia di protezione dei dati che devono essere rispettate dall’autorità che riceve le informazioni, il Consiglio federale può concludere accordi sulla protezione dei dati. Tali disposizioni garantiscono almeno il livello di protezione della legge federale del 19 giugno 1992[^28] sulla protezione dei dati (LPD) e della presente legge.
+Se l’accordo applicabile prevede che l’autorità che trasmette le informazioni può specificare le disposizioni in materia di protezione dei dati che devono essere rispettate dall’autorità che riceve le informazioni, il Consiglio federale può concludere accordi sulla protezione dei dati. Tali disposizioni garantiscono almeno il livello di protezione della legge federale del 25 settembre 2020[^28] sulla protezione dei dati e della presente legge.[^29]
 
 # Sezione 2: Standard comune di comunicazione di informazioni
 
 ###### Art. 7 Applicazione e sviluppo dell’Accordo SAI
 
-<sup>1</sup> Nel quadro dell’attuazione dell’Accordo SAI[^29] i diritti e gli obblighi degli istituti finanziari svizzeri tenuti alla comunicazione si fondano sull’allegato all’Accordo SAI e sulla presente legge.
+<sup>1</sup> Nel quadro dell’attuazione dell’Accordo SAI[^30] i diritti e gli obblighi degli istituti finanziari svizzeri tenuti alla comunicazione si fondano sull’allegato all’Accordo SAI e sulla presente legge.
 
 <sup>2</sup> Se sono di portata limitata, il Consiglio federale può riprendere le modifiche dello SCC nell’allegato all’Accordo SAI. Il Consiglio federale sottopone le altre modifiche all’Assemblea federale per approvazione.
 
@@ -190,7 +190,7 @@ Gli istituti finanziari svizzeri tenuti alla comunicazione possono:
 
 ###### Art. 10 Precisazione degli obblighi generali di comunicazione
 
-<sup>1</sup> Per determinare il saldo o il valore di un conto finanziario o qualsiasi altro importo, l’istituto finanziario svizzero tenuto alla comunicazione converte l’importo in dollari americani applicando un tasso di cambio a pronti.[^30] Per effettuare la comunicazione del conto, l’istituto finanziario svizzero tenuto alla comunicazione stabilisce il tasso di cambio a pronti dell’ultimo giorno dell’anno civile o di un altro adeguato periodo di rendicontazione per cui il conto è comunicato.
+<sup>1</sup> Per determinare il saldo o il valore di un conto finanziario o qualsiasi altro importo, l’istituto finanziario svizzero tenuto alla comunicazione converte l’importo in dollari americani applicando un tasso di cambio a pronti.[^31] Per effettuare la comunicazione del conto, l’istituto finanziario svizzero tenuto alla comunicazione stabilisce il tasso di cambio a pronti dell’ultimo giorno dell’anno civile o di un altro adeguato periodo di rendicontazione per cui il conto è comunicato.
 
 <sup>2</sup>
 
@@ -216,17 +216,17 @@ I conti preesistenti di persone fisiche devono essere sottoposti a verifica a pa
 
 <sup>4</sup> L’istituto finanziario svizzero tenuto alla comunicazione può applicare i termini di cui ai capoversi 2 e 3 a partire dall’entrata in vigore della presente legge.
 
-<sup>5</sup> ...[^31]
+<sup>5</sup> ...[^32]
 
 <sup>6</sup>
 
 Un indirizzo registrato nei documenti dell’istituto finanziario svizzero tenuto alla comunicazione nel quadro della procedura di ricerca dell’indirizzo di residenza è considerato attuale per i seguenti conti preesistenti di persone fisiche:
 
-- a. i conti considerati non rivendicati secondo l’articolo 37*l*capoverso 4 della legge dell’8 novembre 1934[^32] sulle banche;
+- a. i conti considerati non rivendicati secondo l’articolo 37*l*capoverso 4 della legge dell’8 novembre 1934[^33] sulle banche;
 - b.
   altri conti, diversi da contratti di rendita, se:
   - 1. negli ultimi tre anni il titolare del conto non ha effettuato transazioni su questo o qualsiasi altro suo conto presso l’istituto finanziario svizzero tenuto alla comunicazione,
-  - 2.[^33] negli ultimi sei anni il titolare del conto non ha avuto contatti con l’istituto finanziario svizzero tenuto alla comunicazione presso cui il conto è aperto in relazione a questo o qualsiasi altro suo conto presso tale istituto finanziario, e
+  - 2.[^34] negli ultimi sei anni il titolare del conto non ha avuto contatti con l’istituto finanziario svizzero tenuto alla comunicazione presso cui il conto è aperto in relazione a questo o qualsiasi altro suo conto presso tale istituto finanziario, e
   - 3. nel caso di un contratto di assicurazione con valore di riscatto, negli ultimi sei anni l’istituto finanziario svizzero tenuto alla comunicazione non ha avuto contatti con il titolare del conto in relazione a questo o qualsiasi altro suo conto presso tale istituto finanziario.
 
 <sup>7</sup> Gli istituti finanziari svizzeri tenuti alla comunicazione devono adottare misure organizzative volte a garantire che essi dispongano di tutte le informazioni da rilevare nel quadro dell’apertura di un conto secondo l’accordo applicabile e la presente legge, in particolare misure volte a garantire che sia trasmessa l’autocertificazione.
@@ -236,17 +236,17 @@ Un indirizzo registrato nei documenti dell’istituto finanziario svizzero tenut
 Un istituto finanziario svizzero tenuto alla comunicazione può aprire un nuovo conto in assenza di un’autocertificazione del titolare del conto soltanto:
 
 - a. se il titolare del conto è un ente e l’istituto finanziario svizzero può ragionevolmente determinare, in base alle informazioni in suo possesso o pubblicamente disponibili, che il titolare del conto non è una persona oggetto di comunicazione; o
-- b. in presenza di un altro caso eccezionale; in tal caso deve aver ottenuto l’autocertificazione entro 90 giorni e averne confermato la plausibilità; il Consiglio federale definisce i casi eccezionali.[^34]
+- b. in presenza di un altro caso eccezionale; in tal caso deve aver ottenuto l’autocertificazione entro 90 giorni e averne confermato la plausibilità; il Consiglio federale definisce i casi eccezionali.[^35]
 
-<sup>9</sup> Se entro 90 giorni dall’apertura di un nuovo conto non dispone delle necessarie informazioni secondo l’accordo applicabile e la presente legge per la conferma della plausibilità dell’autocertificazione o, in un caso eccezionale secondo il capoverso 8 lettera b, non dispone dell’autocertificazione, l’istituto finanziario svizzero tenuto alla comunicazione deve chiudere il conto o bloccare i movimenti del conto fino all’ottenimento di tutte le informazioni. A tal fine dispone di un diritto di disdetta straordinario. Sono fatti salvi i casi di cui all’articolo 9 della legge del 10 ottobre 1997[^35] sul riciclaggio di denaro (LRD).[^36]
+<sup>9</sup> Se entro 90 giorni dall’apertura di un nuovo conto non dispone delle necessarie informazioni secondo l’accordo applicabile e la presente legge per la conferma della plausibilità dell’autocertificazione o, in un caso eccezionale secondo il capoverso 8 lettera b, non dispone dell’autocertificazione, l’istituto finanziario svizzero tenuto alla comunicazione deve chiudere il conto o bloccare i movimenti del conto fino all’ottenimento di tutte le informazioni. A tal fine dispone di un diritto di disdetta straordinario. Sono fatti salvi i casi di cui all’articolo 9 della legge del 10 ottobre 1997[^36] sul riciclaggio di denaro (LRD).[^37]
 
-<sup>10</sup> ...[^37]
+<sup>10</sup> ...[^38]
 
 ###### Art. 12 Precisazione delle regole supplementari di adeguata verifica
 
 <sup>1</sup> Un conto con un saldo o un valore negativo è considerato un conto con un saldo o un valore uguale a zero.
 
-<sup>2</sup> a <sup>4</sup> ...[^38]
+<sup>2 a <sup>4</sup></sup> ...[^39]
 
 # Sezione 3: Obbligo di iscrizione degli istituti finanziari svizzeri tenuti alla comunicazione
 
@@ -265,7 +265,7 @@ Nell’iscrizione, l’istituto finanziario svizzero tenuto alla comunicazione i
 
 <sup>3</sup> L’istituto finanziario deve informare spontaneamente l’AFC se la sua qualità di istituto finanziario svizzero tenuto alla comunicazione conformemente a un accordo secondo l’articolo 1 capoverso 1 e alla presente legge finisce oppure se esso cessa la sua attività commerciale.
 
-<sup>4</sup> Il trustee deve iscrivere un trust secondo l’articolo 3 capoverso 9. Il Consiglio federale disciplina i dettagli dell’iscrizione.[^39]
+<sup>4</sup> Il trustee deve iscrivere un trust secondo l’articolo 3 capoverso 9. Il Consiglio federale disciplina i dettagli dell’iscrizione.[^40]
 
 # Sezione 4: Obbligo di informazione degli istituti finanziari svizzeri tenuti alla comunicazione
 
@@ -279,7 +279,7 @@ Entro il 31 gennaio dell’anno in cui avviene la prima trasmissione delle infor
 - b. gli accordi secondo l’articolo 1 capoverso 1 e il loro contenuto, in particolare le informazioni da scambiare sulla base di tali accordi;
 - c. l’elenco degli Stati partner della Svizzera e il luogo di pubblicazione dell’elenco aggiornato;
 - d. l’utilizzazione autorizzata di tali informazioni in applicazione degli accordi secondo l’articolo 1 capoverso 1;
-- e. i diritti delle persone oggetto di comunicazione secondo la LPD[^40] e la presente legge.
+- e. i diritti delle persone oggetto di comunicazione secondo la LPD[^41] e la presente legge.
 
 <sup>2</sup> Se la comunicazione ha per oggetto un conto che è stato chiuso, l’informazione avviene un’unica volta, all’ultimo indirizzo conosciuto. L’informazione può non avvenire in caso di conti secondo l’articolo 11 capoverso 6 lettera a o b.
 
@@ -291,7 +291,7 @@ Entro il 31 gennaio dell’anno in cui avviene la prima trasmissione delle infor
 
 ###### Art. 15 Trasmissione e utilizzazione delle informazioni
 
-<sup>1</sup> Gli istituti finanziari svizzeri tenuti alla comunicazione trasmettono annualmente per via elettronica all’AFC, entro sei mesi dalla fine dell’anno civile interessato, le dovute informazioni secondo l’accordo applicabile e le informazioni sui loro conti non documentati. Se presso l’istituto finanziario svizzero tenuto alla comunicazione non sono aperti conti oggetto di comunicazione, esso segnala tale circostanza all’AFC entro lo stesso termine.[^41]
+<sup>1</sup> Gli istituti finanziari svizzeri tenuti alla comunicazione trasmettono annualmente per via elettronica all’AFC, entro sei mesi dalla fine dell’anno civile interessato, le dovute informazioni secondo l’accordo applicabile e le informazioni sui loro conti non documentati. Se presso l’istituto finanziario svizzero tenuto alla comunicazione non sono aperti conti oggetto di comunicazione, esso segnala tale circostanza all’AFC entro lo stesso termine.[^42]
 
 <sup>2</sup> L’AFC trasmette alle autorità competenti degli Stati partner entro i termini stabiliti nell’accordo applicabile le informazioni che ha ricevuto dagli istituti finanziari svizzeri tenuti alla comunicazione secondo l’accordo applicabile.
 
@@ -313,11 +313,11 @@ Entro il 31 gennaio dell’anno in cui avviene la prima trasmissione delle infor
 
 Se in un altro Stato un trust è considerato un istituto finanziario tenuto alla comunicazione secondo il diritto di tale Stato, ogni trustee residente in Svizzera è autorizzato a effettuare la comunicazione per il trust all’autorità competente di tale Stato.
 
-# Sezione 5a:[^42] Obbligo di conservazione applicabile agli istituti finanziari svizzeri tenuti alla comunicazione
+# Sezione 5a:[^43] Obbligo di conservazione applicabile agli istituti finanziari svizzeri tenuti alla comunicazione
 
-**Art. 17**a
+###### Art. 17a
 
-Gli istituti finanziari svizzeri tenuti alla comunicazione devono conservare, conformemente alle prescrizioni dell’articolo 958*f* CO[^43], i documenti che hanno elaborato e i giustificativi che hanno ottenuto per adempiere gli obblighi previsti dall’allegato all’Accordo SAI[^44] e dalla presente legge.
+Gli istituti finanziari svizzeri tenuti alla comunicazione devono conservare, conformemente alle prescrizioni dell’articolo 958*f* CO[^44], i documenti che hanno elaborato e i giustificativi che hanno ottenuto per adempiere gli obblighi previsti dall’allegato all’Accordo SAI[^45] e dalla presente legge.
 
 # Sezione 6: Diritti e obblighi delle persone oggetto di comunicazione
 
@@ -327,9 +327,9 @@ In caso di un cambiamento delle circostanze, chi ha rilasciato un’autocertific
 
 ###### Art. 19 Diritti e procedura in materia di protezione dei dati
 
-<sup>1</sup> Per quanto concerne le informazioni raccolte dagli istituti finanziari svizzeri tenuti alla comunicazione e la loro trasmissione alle autorità competenti degli Stati partner, le persone oggetto di comunicazione hanno i diritti sanciti nella LPD[^45].
+<sup>1</sup> Per quanto concerne le informazioni raccolte dagli istituti finanziari svizzeri tenuti alla comunicazione e la loro trasmissione alle autorità competenti degli Stati partner, le persone oggetto di comunicazione hanno i diritti sanciti nella LPD[^46].
 
-<sup>2</sup> Rispetto all’AFC, le persone oggetto di comunicazione possono esclusivamente far valere il proprio diritto d’accesso ed esigere la rettifica dei dati inesatti a causa di errori di trasmissione. Se la trasmissione dei dati comporta per la persona oggetto di comunicazione uno svantaggio non sostenibile a causa dell’assenza di garanzie dello Stato di diritto, sono applicabili i diritti di cui all’articolo 25*a*della legge federale del 20 dicembre 1968[^46] sulla procedura amministrativa (PA).[^47]
+<sup>2</sup> Rispetto all’AFC, le persone oggetto di comunicazione possono esclusivamente far valere il proprio diritto d’accesso ed esigere la rettifica dei dati inesatti a causa di errori di trasmissione. Se la trasmissione dei dati comporta per la persona oggetto di comunicazione uno svantaggio non sostenibile a causa dell’assenza di garanzie dello Stato di diritto, sono applicabili i diritti di cui all’articolo 25*a*della legge federale del 20 dicembre 1968[^47] sulla procedura amministrativa (PA).[^48]
 
 <sup>3</sup> Se le informazioni trasmesse all’autorità competente di uno Stato partner sono rettificate in seguito a una decisione passata in giudicato, l’istituto finanziario svizzero tenuto alla comunicazione trasmette le informazioni rettificate all’AFC. Quest’ultima le inoltra all’autorità competente interessata.
 
@@ -337,7 +337,7 @@ In caso di un cambiamento delle circostanze, chi ha rilasciato un’autocertific
 
 ###### Art. 20 Utilizzazione del numero d’identificazione fiscale svizzero per persone fisiche
 
-Gli istituti finanziari tenuti alla comunicazione e le autorità competenti degli Stati partner utilizzano il numero AVS[^48] per la trasmissione delle informazioni concernenti persone fisiche, necessarie ai fini dello scambio automatico di informazioni.
+Gli istituti finanziari tenuti alla comunicazione e le autorità competenti degli Stati partner utilizzano il numero AVS[^49] per la trasmissione delle informazioni concernenti persone fisiche, necessarie ai fini dello scambio automatico di informazioni.
 
 ###### Art. 21 Inoltro di informazioni
 
@@ -440,7 +440,7 @@ Su richiesta, l’AFC pronuncia una decisione di accertamento:
 - a. della qualità di istituto finanziario secondo gli accordi applicabili e la presente legge;
 - b. del contenuto delle comunicazioni secondo gli accordi applicabili e la presente legge.
 
-###### Art. 28a[^49] Procedure elettroniche
+###### Art. 28a[^50] Procedure elettroniche
 
 <sup>1</sup> Il Consiglio federale può prescrivere lo svolgimento per via elettronica delle procedure previste dalla presente legge. Ne disciplina le modalità.
 
@@ -448,9 +448,9 @@ Su richiesta, l’AFC pronuncia una decisione di accertamento:
 
 <sup>3</sup> In caso di presentazione per via elettronica di atti scritti per i quali la legge prescrive la firma, l’AFC può riconoscere, invece della firma elettronica qualificata, un’altra modalità di conferma dei dati per via elettronica da parte della persona che li trasmette.
 
-###### Art. 29[^50] Diritto procedurale applicabile
+###### Art. 29[^51] Diritto procedurale applicabile
 
-Ove la presente legge non disponga altrimenti, si applica la PA[^51].
+Ove la presente legge non disponga altrimenti, si applica la PA[^52].
 
 ###### Art. 30 Rimedi giuridici
 
@@ -473,7 +473,7 @@ L’autorità competente svizzera può agire soltanto con il consenso del Consig
 - a. sospendere o denunciare lo scambio automatico di informazioni con uno Stato partner;
 - b. denunciare l’accordo applicabile.
 
-<sup>2</sup> Finché lo Stato partner non soddisfa i requisiti dell’OCSE in materia di confidenzialità e sicurezza dei dati, l’autorità competente svizzera può sospendere di propria iniziativa lo scambio automatico di informazioni con questo Stato.[^52]
+<sup>2</sup> Finché lo Stato partner non soddisfa i requisiti dell’OCSE in materia di confidenzialità e sicurezza dei dati, l’autorità competente svizzera può sospendere di propria iniziativa lo scambio automatico di informazioni con questo Stato.[^53]
 
 # Sezione 10: Disposizioni penali
 
@@ -492,7 +492,7 @@ L’autorità competente svizzera può agire soltanto con il consenso del Consig
 
 ###### Art. 34 Infrazioni commesse nell’azienda
 
-Se la multa applicabile non supera i 50 000 franchi e se la determinazione delle persone punibili secondo l’articolo 6 della legge federale del 22 marzo 1974[^53] sul diritto penale amministrativo (DPA) esige provvedimenti d’inchiesta sproporzionati all’entità della pena, si può prescindere da un procedimento contro dette persone e, in loro vece, condannare al pagamento della multa l’azienda (art. 7 DPA).
+Se la multa applicabile non supera i 50 000 franchi e se la determinazione delle persone punibili secondo l’articolo 6 della legge federale del 22 marzo 1974[^54] sul diritto penale amministrativo (DPA) esige provvedimenti d’inchiesta sproporzionati all’entità della pena, si può prescindere da un procedimento contro dette persone e, in loro vece, condannare al pagamento della multa l’azienda (art. 7 DPA).
 
 ###### Art. 35 Falsa autocertificazione
 
@@ -512,7 +512,7 @@ L’autore che denuncia spontaneamente una violazione degli obblighi è esente d
 
 ###### Art. 37 Procedura
 
-<sup>1</sup> Il perseguimento e il giudizio di infrazioni alla presente legge sono disciplinati dalla DPA[^54].
+<sup>1</sup> Il perseguimento e il giudizio di infrazioni alla presente legge sono disciplinati dalla DPA[^55].
 
 <sup>2</sup> L’autorità di perseguimento e di giudizio è l’AFC.
 
@@ -526,18 +526,18 @@ Il Consiglio federale analizza le disposizioni in materia di protezione dei dati
 
 L’Assemblea federale approva mediante decreto federale semplice:
 
-- a. l’inclusione di uno Stato nell’elenco secondo la sezione 7 paragrafo 1 lettera f dell’Accordo SAI[^55];
+- a. l’inclusione di uno Stato nell’elenco secondo la sezione 7 paragrafo 1 lettera f dell’Accordo SAI[^56];
 - b. i trattati internazionali di sua competenza concernenti l’accesso al mercato di fornitori di servizi finanziari e la regolarizzazione fiscale di contribuenti conclusi con Stati di cui è prevista l’inclusione in detto elenco.
 
 ###### Art. 40 Modifica di un altro atto normativo
 
-...[^56]
+...[^57]
 
 ###### Art. 41 Coordinamento con la modifica del 25 settembre 2015 del CC (Fondazioni di previdenza a favore del personale)
 
-*All’entrata in vigore della modifica del 25 settembre 2015*[^57]*del CC*[^58]*(Fondazioni di previdenza a favore del personale), l’articolo 3 capoverso 5 lettera a della presente legge avrà il seguente tenore:*
+*All’entrata in vigore della modifica del 25 settembre 2015*[^58]*del CC*[^59]*(Fondazioni di previdenza a favore del personale), l’articolo 3 capoverso 5 lettera a della presente legge avrà il seguente tenore:*
 
-…[^59]
+…[^60]
 
 ###### Art. 42 Referendum ed entrata in vigore
 
@@ -545,7 +545,7 @@ L’Assemblea federale approva mediante decreto federale semplice:
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:[^60] 1° gennaio 2017<br>Art. 39 : 27 maggio 2016.
+Data dell’entrata in vigore:[^61] 1° gennaio 2017<br>Art. 39 : 27 maggio 2016.
 
 [^1]: RS 101
 [^2]: FF 2015 4467
@@ -553,8 +553,8 @@ Data dell’entrata in vigore:[^60] 1° gennaio 2017<br>Art. 39 : 27 maggio 2016
 [^4]: Nuovo testo giusta l’all. n. 21 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
 [^5]: RS 831.10
 [^6]: RS 431.03
-[^7]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^8]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^7]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^8]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
 [^9]: Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
 [^10]: RS 0.191.01
 [^11]: RS 0.191.02
@@ -565,45 +565,46 @@ Data dell’entrata in vigore:[^60] 1° gennaio 2017<br>Art. 39 : 27 maggio 2016
 [^16]: RS 220
 [^17]: RS 831.42
 [^18]: RS 951.31
-[^19]: Abrogato dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^20]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^19]: Abrogato dalla cifra I della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^20]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
 [^21]: RS 831.42
-[^22]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^22]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
 [^23]: RS 831.40
-[^24]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^25]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^24]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^25]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
 [^26]: RS 220
-[^27]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^27]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
 [^28]: RS 235.1
-[^29]: RS 0.653.1
-[^30]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^31]: Abrogato dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^32]: RS 952.0
-[^33]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^34]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^35]: RS 955.0
-[^36]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^37]: Abrogato dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^38]: Abrogati dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^39]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^40]: RS 235.1
-[^41]: Nuovo testo del per. giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^42]: Introdotta dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^43]: RS 220
-[^44]: RS 0.653.1
-[^45]: RS 235.1
-[^46]: RS 172.021
-[^47]: Nuovo testo del per. giusta il n. I 7 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673; FF 2020 4215).
-[^48]: Nuova espressione giusta l’all. n. 21 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
-[^49]: Introdotto dal n. I 7 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673; FF 2020 4215).
-[^50]: Nuovo testo giusta il n. I 7 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673; FF 2020 4215).
-[^51]: RS 172.021
-[^52]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^53]: RS 313.0
+[^29]: Nuovo testo del per. giusta l’all. 1 cifra II n. 55 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^30]: RS 0.653.1
+[^31]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^32]: Abrogato dalla cifra I della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^33]: RS 952.0
+[^34]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^35]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^36]: RS 955.0
+[^37]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^38]: Abrogato dalla cifra I della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^39]: Abrogati dalla cifra I della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^40]: Introdotto dalla cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^41]: RS 235.1
+[^42]: Nuovo testo del per. giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^43]: Introdotta dalla cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^44]: RS 220
+[^45]: RS 0.653.1
+[^46]: RS 235.1
+[^47]: RS 172.021
+[^48]: Nuovo testo del per. giusta la cifra I 7 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673; FF 2020 4215).
+[^49]: Nuova espr. giusta l’all. n. 21 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
+[^50]: Introdotto dalla cifra I n. 7 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673; FF 2020 4215).
+[^51]: Nuovo testo giusta la cifra I n. 7 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673; FF 2020 4215).
+[^52]: RS 172.021
+[^53]: Introdotto dalla cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
 [^54]: RS 313.0
-[^55]: RS 0.653.1
-[^56]: La mod. può essere consultata alla RU 2016 1297.
-[^57]: RU 2016 935
-[^58]: RS 210
-[^59]: Testo inserito qui avanti.
-[^60]: DCF del 20 apr. 2016.
+[^55]: RS 313.0
+[^56]: RS 0.653.1
+[^57]: La mod. può essere consultata alla RU 2016 1297.
+[^58]: RU 2016 935
+[^59]: RS 210
+[^60]: Testo inserito qui avanti.
+[^61]: DCF del 20 apr. 2016.
