@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/2"
 title: "Verordnung vom 18. Dezember 2013 über das zentrale Visa-Informationssystem und das nationale Visumsystem (Visa-Informationssystem-Verordnung, VISV)"
 short: "VISV"
 lang: "de"
-version: "2023-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20230615/de/xml/fedlex-data-admin-ch-eli-cc-2014-2-20230615-de-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2014-2-20230901-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das zentrale Visa-Informationssystem und<br>das nationale Vi
 
 (Visa-Informationssystem-Verordnung, VISV)
 
-vom 18. Dezember 2013 (Stand am 15. Juni 2023)
+vom 18. Dezember 2013 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -421,7 +421,7 @@ Folgende Daten des C-VIS über eine Person dürfen Drittstaaten oder internation
 
 ###### Art. 31 Recht auf Auskunft oder auf Berichtigung oder Löschung der Daten
 
-<sup>1</sup> Macht eine Person ihr Recht auf Auskunft oder auf Berichtigung oder Löschung von Daten im ORBIS oder im C-VIS geltend, so muss sie sich über ihre Identität ausweisen und ein schriftliches Gesuch beim SEM einreichen.
+<sup>1</sup> Macht eine Person ihr Recht auf Auskunft von Daten im ORBIS oder im C-VIS geltend, so muss sie in der Form nach Artikel 16 der Datenschutzverordnung vom 31. August 2022[^61] (DSV) ein Gesuch beim SEM einreichen. Die Geltendmachung weiterer Ansprüche durch die betroffene Person richtet sich nach Artikel 41 des Datenschutzgesetzes vom 25. September 2020[^62].[^63]
 
 <sup>2</sup> Das SEM bearbeitet Auskunftsgesuche im Einvernehmen mit der Behörde, die die Daten im ORBIS erfasst hat, oder mit dem Staat, der die Daten ans C-VIS übermittelt hat.
 
@@ -437,11 +437,11 @@ Folgende Daten des C-VIS über eine Person dürfen Drittstaaten oder internation
 
 <sup>1</sup>
 
-Bei der Beschaffung von biometrischen Daten und von Personendaten der gesuchstellenden Person wird diese schriftlich informiert:
+Bei der Beschaffung von Personendaten der gesuchstellenden Person, einschliesslich biometrischer Daten, wird diese schriftlich informiert:[^64]
 
-- a. über die Identität des Inhabers der Datensammlung;
+- a.[^65] über die Identität und die Kontaktdaten des Verantwortlichen;
 - b. über den Zweck der Bearbeitung der Daten im ORBIS und im C-VIS;
-- c. über die Kategorien der Datenempfänger;
+- c.[^66] über die Empfängerinnen und Empfänger oder die Kategorien von Empfängerinnen und Empfängern, denen Personendaten bekanntgegeben werden;
 - d. über die Dauer der Speicherung der Daten im ORBIS und im C-VIS;
 - e. darüber, dass die Erfassung der Daten für die Prüfung des Gesuchs vorgeschrieben ist;
 - f. über das Bestehen des Auskunfts-, des Berichtigungs- und des Löschungsrechts, die Verfahren zur Geltendmachung dieser Rechte und die Kontaktinformationen des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB).
@@ -450,7 +450,7 @@ Bei der Beschaffung von biometrischen Daten und von Personendaten der gesuchstel
 
 ###### Art. 33 Haftung
 
-Die Haftung für Schäden im Zusammenhang mit dem Betrieb des ORBIS richtet sich nach dem Verantwortlichkeitsgesetz vom 14. März 1958[^61], insbesondere nach dessen Artikeln 19*a*–19*c*, die sinngemäss anwendbar sind.
+Die Haftung für Schäden im Zusammenhang mit dem Betrieb des ORBIS richtet sich nach dem Verantwortlichkeitsgesetz vom 14. März 1958[^67], insbesondere nach dessen Artikeln 19*a*–19*c*, die sinngemäss anwendbar sind.
 
 ## 3. Abschnitt: Datensicherheit, Datenschutzberatung und Aufsicht über die Datenbearbeitung
 
@@ -458,9 +458,9 @@ Die Haftung für Schäden im Zusammenhang mit dem Betrieb des ORBIS richtet sich
 
 Die Datensicherheit richtet sich nach:
 
-- a. der Verordnung vom 14. Juni 1993[^62] zum Bundesgesetz über den Datenschutz;
-- b.[^63] der Cyberrisikenverordnung vom 27. Mai 2020[^64];
-- c.[^65] …
+- a.[^68] der DSV[^69];
+- b.[^70] der Cyberrisikenverordnung vom 27. Mai 2020[^71];
+- c.[^72] …
 
 ###### Art. 35 Statistiken
 
@@ -476,7 +476,7 @@ Die Datensicherheit richtet sich nach:
 
 ###### Art. 36 Datenschutzberatung
 
-<sup>1</sup> Die Datenschutzberaterin oder der Datenschutzberater des EJPD unterstützt die Einhaltung der Datenschutzvorschriften. Sie oder er koordiniert mit den beteiligten Bundesämtern die Erfüllung der Aufgaben nach Absatz 2.[^66]
+<sup>1</sup> Die Datenschutzberaterin oder der Datenschutzberater des EJPD unterstützt die Einhaltung der Datenschutzvorschriften. Sie oder er koordiniert mit den beteiligten Bundesämtern die Erfüllung der Aufgaben nach Absatz 2.[^73]
 
 <sup>2</sup>
 
@@ -494,13 +494,13 @@ Die Datenschutzberaterinnen und Datenschutzberater der beteiligten Bundesämter 
 
 <sup>2</sup> Der EDÖB arbeitet bei der Wahrnehmung seiner Aufgaben mit dem Europäischen Datenschutzbeauftragten zusammen; für diesen ist er nationale Ansprechstelle.
 
-<sup>3</sup> Er ist die nationale Behörde nach Artikel 41 Absatz 1 der EU-VIS-Verordnung[^67] und den Artikeln 8 Absatz 5 und 11 des EU-VIS-Beschlusses[^68]. Er ist für die Wahrnehmung der in diesen Artikeln festgelegten Aufgaben verantwortlich.
+<sup>3</sup> Er ist die nationale Behörde nach Artikel 41 Absatz 1 der EU-VIS-Verordnung[^74] und den Artikeln 8 Absatz 5 und 11 des EU-VIS-Beschlusses[^75]. Er ist für die Wahrnehmung der in diesen Artikeln festgelegten Aufgaben verantwortlich.
 
 # 6. Kapitel: Schlussbestimmungen
 
 ###### Art. 38 Aufhebung eines anderen Erlasses
 
-Die Visa-Informationssystem-Verordnung vom 6. Juli 2011[^69] wird aufgehoben.
+Die Visa-Informationssystem-Verordnung vom 6. Juli 2011[^76] wird aufgehoben.
 
 ###### Art. 39 Änderung eines anderen Erlasses
 
@@ -518,21 +518,21 @@ Anhang 1
 
 Die Schengen-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004[^70] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SAA);
-- b. Abkommen vom 26. Oktober 2004[^71] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
-- c. Vereinbarung vom 22. September 2011[^72] zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
-- d. Übereinkommen vom 17. Dezember 2004[^73] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- e. Abkommen vom 28. April 2005[^74] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
-- f. Protokoll vom 28. Februar 2008[^75] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands*.*
+- a. Abkommen vom 26. Oktober 2004[^77] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SAA);
+- b. Abkommen vom 26. Oktober 2004[^78] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
+- c. Vereinbarung vom 22. September 2011[^79] zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
+- d. Übereinkommen vom 17. Dezember 2004[^80] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- e. Abkommen vom 28. April 2005[^81] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
+- f. Protokoll vom 28. Februar 2008[^82] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands*.*
 
 # 2. Dublin-Assoziierungsabkommen
 
 Die Dublin-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004[^76] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
-- b. Übereinkommen vom 17. Dezember 2004[^77] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- c. Protokoll vom 28. Februar 2008[^78] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
-- d. Protokoll vom 28. Februar 2008[^79] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags.
+- a. Abkommen vom 26. Oktober 2004[^83] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
+- b. Übereinkommen vom 17. Dezember 2004[^84] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- c. Protokoll vom 28. Februar 2008[^85] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
+- d. Protokoll vom 28. Februar 2008[^86] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags.
 
 Anhang 2
 
@@ -545,7 +545,7 @@ Anhang 2
 Zugangsstufen:
 
 - A Online-Abfragen
-- B Bearbeiten der Daten und Übermittlung an das C-VIS nach der EU-VIS-Verordnung[^80]
+- B Bearbeiten der Daten und Übermittlung an das C-VIS nach der EU-VIS-Verordnung[^87]
 - Leer Kein Zugang
 
 Organisationseinheiten:
@@ -606,7 +606,7 @@ Organisationseinheiten:
 | Ort und Datum des Entscheids | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Im Namen eines anderen Schengen-Staats (ja/nein) | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Name und Adresse der Behörde | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Gebiet, in das die Visuminhaberin oder der der Visuminhaber nach dem Visakodex[^81] reisen darf | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
+| Gebiet, in das die Visuminhaberin oder der der Visuminhaber nach dem Visakodex[^88] reisen darf | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Zahl der erlaubten Einreisen während der Gültigkeitsdauer | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Gültigkeitsdauer des Visums: Beginn- und Ablaufdatum | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Visumkategorie | B | A | B | B | A | A | A | A | A | B | A | A | A | A | A | A |
@@ -656,7 +656,7 @@ Organisationseinheiten:
 | Dauer des durch das Visum erlaubten Aufenthalts (> 90 Tage) | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
 | Visummeldung | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Dossier VIS-Mail (Meldungen) | B |  | B | B |  |  |  |  |  | B | A | B |  |  |  |  |
-| Anhänge betreffend die Gesuchstellerin oder den Gesuchsteller[^82] | B |  | B | B |  |  |  |  |  | B | A | B |  |  |  |  |
+| Anhänge betreffend die Gesuchstellerin oder den Gesuchsteller[^89] | B |  | B | B |  |  |  |  |  | B | A | B |  |  |  |  |
 | Visagebühren und Spesen | B |  | B | B |  |  |  |  |  | B | B | B |  |  |  |  |
 
 Anhang 3
@@ -691,7 +691,7 @@ Organisationseinheiten:
 
 ## C-VIS
 
-| Bezeichnung der Datenfelder | SEM I Statistik | SEM II Visa | SEM III Asyl Anwendung EU-Dublin-Verordnung<sup>[^83]</sup> | SEM IV Asyl Asylverfahren | MIGRA und GREPO als Visa ausstellende Behörden | GREPO Grenzkontrolle | AV | EDA | KAPO im Hoheits-gebiet der Schweiz | EZ fedpol |
+| Bezeichnung der Datenfelder | SEM I Statistik | SEM II Visa | SEM III Asyl Anwendung EU-Dublin-Verordnung<sup>[^90]</sup> | SEM IV Asyl Asylverfahren | MIGRA und GREPO als Visa ausstellende Behörden | GREPO Grenzkontrolle | AV | EDA | KAPO im Hoheits-gebiet der Schweiz | EZ fedpol |
 |---|---|---|---|---|---|---|---|---|---|---|
 | I. Daten bei der Gesuchstellung |  |  |  |  |  |  |  |  |  |  |
 | Gesuchsnummer |  | A | A | A | A | A<sup>1</sup> | A | A | A<sup>1</sup> | A |
@@ -731,7 +731,7 @@ Organisationseinheiten:
 | Ort und Datum des Entscheids | A | A |  | A | A | A | A | A | A | A |
 | Im Namen eines anderen Schengen-Staats (ja/nein) |  | A | A | A | A | A | A | A | A | A |
 | Name und Adresse der Behörde | A | A | A | A | A | A | A | A | A | A |
-| Gebiet, in das die Visuminhaberin oder der Visuminhaber nach dem Visakodex[^84] reisen darf | A | A |  | A | A | A | A | A | A | A |
+| Gebiet, in das die Visuminhaberin oder der Visuminhaber nach dem Visakodex[^91] reisen darf | A | A |  | A | A | A | A | A | A | A |
 | Zahl der erlaubten Einreisen während der Gültigkeitsdauer |  | A |  | A | A | A | A | A | A | A |
 | Gültigkeitsdauer des Visums: Beginn- und Ablaufdatum |  | A | A | A | A | A | A | A | A | A |
 | Visumkategorie | A | A | A | A | A | A | A | A | A | A |
@@ -779,7 +779,7 @@ Anhang 4
 
 # Änderung eines anderen Erlasses
 
-…[^85]
+…[^92]
 
 [^1]: SR 142.20
 [^2]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
@@ -841,28 +841,35 @@ Anhang 4
 [^58]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 917).
 [^59]: Siehe Fussnote zu Art. 21 Abs. 1.
 [^60]: Siehe Fussnote zu Art. 2 Bst. a.
-[^61]: SR 170.32
-[^62]: SR 235.11
-[^63]: Fassung gemäss Anhang Ziff. 3 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
-[^64]: SR 120.73
-[^65]: Aufgehoben durch Anhang Ziff. 4 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
-[^66]: Fassung gemäss Ziff. II der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3047).
-[^67]: Siehe Fussnote zu Art. 2 Bst. a.
-[^68]: Siehe Fussnote zu Art. 21 Abs. 1.
-[^69]: [AS 2011 3861, 4379, 4451]
-[^70]: SR 0.362.31
-[^71]: SR 0.362.1
-[^72]: SR 0.362.11
-[^73]: SR 0.362.32
-[^74]: SR 0.362.33
-[^75]: SR 0.362.311
-[^76]: SR 0.142.392.68
-[^77]: SR 0.362.32
-[^78]: SR 0.142.393.141
-[^79]: SR 0.142.395.141
-[^80]: Vgl. Fussnote zu Art. 2 Bst. a.
-[^81]: Vgl. Fussnote zu Art. 6 Abs. 1.
-[^82]: Diese Anhänge (Dokumente der gesuchstellenden Person, Bemerkungen) sind im PDF-Format verfügbar und werden durch ein E-Dossier ersetzt, sobald alle Dokumente gescannt sind.
-[^83]: Vgl. Fussnote zu Art. 15 Abs. 1.
-[^84]: Vgl. Fussnote zu Art. 6 Abs. 1.
-[^85]: Die Änderung kann unter AS 2014 3 konsultiert werden.
+[^61]: SR 235.11
+[^62]: SR 235.1
+[^63]: Fassung gemäss Anhang 2 Ziff. II 7 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^64]: Fassung gemäss Anhang 2 Ziff. II 7 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^65]: Fassung gemäss Anhang 2 Ziff. II 7 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^66]: Fassung gemäss Anhang 2 Ziff. II 7 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^67]: SR 170.32
+[^68]: Fassung gemäss Anhang 2 Ziff. II 7 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^69]: SR 235.11
+[^70]: Fassung gemäss Anhang Ziff. 3 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
+[^71]: SR 120.73
+[^72]: Aufgehoben durch Anhang Ziff. 4 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
+[^73]: Fassung gemäss Ziff. II der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3047).
+[^74]: Siehe Fussnote zu Art. 2 Bst. a.
+[^75]: Siehe Fussnote zu Art. 21 Abs. 1.
+[^76]: [AS 2011 3861, 4379, 4451]
+[^77]: SR 0.362.31
+[^78]: SR 0.362.1
+[^79]: SR 0.362.11
+[^80]: SR 0.362.32
+[^81]: SR 0.362.33
+[^82]: SR 0.362.311
+[^83]: SR 0.142.392.68
+[^84]: SR 0.362.32
+[^85]: SR 0.142.393.141
+[^86]: SR 0.142.395.141
+[^87]: Vgl. Fussnote zu Art. 2 Bst. a.
+[^88]: Vgl. Fussnote zu Art. 6 Abs. 1.
+[^89]: Diese Anhänge (Dokumente der gesuchstellenden Person, Bemerkungen) sind im PDF-Format verfügbar und werden durch ein E-Dossier ersetzt, sobald alle Dokumente gescannt sind.
+[^90]: Vgl. Fussnote zu Art. 15 Abs. 1.
+[^91]: Vgl. Fussnote zu Art. 6 Abs. 1.
+[^92]: Die Änderung kann unter AS 2014 3 konsultiert werden.
