@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/388"
 title: "Bundesgesetz vom 5. Oktober 2007 über Geoinformation (Geoinformationsgesetz, GeoIG)"
 short: "GeoIG"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/388/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2008-388-20230101-de-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/388/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2008-388-20230901-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über Geoinformation
 
 (Geoinformationsgesetz, GeoIG)
 
-vom 5. Oktober 2007 (Stand am 1. Januar 2023)
+vom 5. Oktober 2007 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -136,9 +136,13 @@ Der Bundesrat regelt für Geobasisdaten des Bundesrechts:
 
 Geobasisdaten des Bundesrechts sind öffentlich zugänglich und können von jeder Person genutzt werden, sofern keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
 
-###### Art. 11 Datenschutz
+###### Art. 11[^3] Datenschutz
 
-Die Artikel 1–11, 16–25, 27, 33, 36 und 37 des Bundesgesetzes vom 19. Juni 1992[^3] über den Datenschutz finden auf alle Geobasisdaten des Bundesrechts Anwendung. Vorbehalten bleiben abweichende Vorschriften nach den Artikeln 12 Absatz 2 Buchstabe c, 14 Absätze 1 und 2 sowie 32 Absatz 2 Buchstabe d des vorliegenden Gesetzes.
+<sup>1</sup> Das Datenschutzgesetz vom 25. September 2020[^4] findet auf alle Geobasisdaten des Bundesrechts Anwendung. Die Artikel 12 Absatz 2 Buchstabe c, 14 Absätze 1 und 2 und 32 Absatz 2 Buchstabe d des vorliegenden Gesetzes und die entsprechenden Ausführungsbestimmungen bleiben vorbehalten.
+
+<sup>2</sup> Der Bundesrat kann Ausnahmen zur Pflicht, ein Register der Bearbeitungstätigkeiten zu führen, vorsehen, wenn aufgrund der Bearbeitung lediglich ein beschränktes Risiko für einen Eingriff in die Grundrechte der betroffenen Person besteht.
+
+<sup>3</sup> Er kann zwingende Zugangsberechtigungsstufen für die Geobasisdaten des Bundesrechts vorsehen.
 
 ###### Art. 12 Nutzung
 
@@ -197,7 +201,7 @@ Der Bundesrat regelt die Gebühren für den Zugang zu den Geobasisdaten des Bund
 
 ###### Art. 16 Gegenstand und Form
 
-<sup>1</sup> Gegenstand des Katasters sind öffentlich-rechtliche Eigentumsbeschränkungen, die nach den Vorschriften des Zivilgesetzbuchs (ZGB)[^4] nicht im Grundbuch angemerkt werden.
+<sup>1</sup> Gegenstand des Katasters sind öffentlich-rechtliche Eigentumsbeschränkungen, die nach den Vorschriften des Zivilgesetzbuchs (ZGB)[^5] nicht im Grundbuch angemerkt werden.
 
 <sup>2</sup> Der Bundesrat legt fest, welche Geobasisdaten des Bundesrechts Gegenstand des Katasters sind.
 
@@ -213,7 +217,7 @@ Der Inhalt des Katasters gilt als bekannt.
 
 ###### Art. 18 Haftung
 
-Die Haftung für die Führung des Katasters richtet sich nach Artikel 955 des ZGB[^5].
+Die Haftung für die Führung des Katasters richtet sich nach Artikel 955 des ZGB[^6].
 
 ## 5. Abschnitt: Gewerbliche Leistungen des Bundes
 
@@ -437,19 +441,19 @@ Bund und Kantone finanzieren die amtliche Vermessung gemeinsam. Der Bund gewähr
 - d. Massnahmen infolge von Naturereignissen;
 - e. periodische Nachführungen;
 - f. besondere Anpassungen von aussergewöhnlich hohem nationalem Interesse;
-- g. innovative Projekte zur Weiterentwicklung der amtlichen Vermessung und zur Erprobung neuer Technologien.[^6]
+- g. innovative Projekte zur Weiterentwicklung der amtlichen Vermessung und zur Erprobung neuer Technologien.[^7]
 
-<sup>1bis</sup> Die Beiträge bemessen sich nach der Bedeutung der Massnahmen und Projekte für die Flächendeckung, Homogenität und Harmonisierung der Daten der amtlichen Vermessung der Schweiz.[^7]
+<sup>1bis</sup> Die Beiträge bemessen sich nach der Bedeutung der Massnahmen und Projekte für die Flächendeckung, Homogenität und Harmonisierung der Daten der amtlichen Vermessung der Schweiz.[^8]
 
-<sup>1ter</sup> Bei einem aussergewöhnlich hohen nationalen Interesse an der Umsetzung einer Massnahme oder eines Projekts kann der Beitrag maximal 80 Prozent der Gesamtkosten decken. Für die Finanzierung eines innovativen Projekts zur Weiterentwicklung der amtlichen Vermessung oder zur Erprobung neuer Technologien kann der Beitrag höher sein.[^8]
+<sup>1ter</sup> Bei einem aussergewöhnlich hohen nationalen Interesse an der Umsetzung einer Massnahme oder eines Projekts kann der Beitrag maximal 80 Prozent der Gesamtkosten decken. Für die Finanzierung eines innovativen Projekts zur Weiterentwicklung der amtlichen Vermessung oder zur Erprobung neuer Technologien kann der Beitrag höher sein.[^9]
 
-<sup>1quater</sup> Der Bundesrat erlässt Vorschriften über die Bemessung der Beiträge.[^9]
+<sup>1quater</sup> Der Bundesrat erlässt Vorschriften über die Bemessung der Beiträge.[^10]
 
 <sup>2</sup> Die Kosten der Nachführung der amtlichen Vermessung trägt die natürliche oder juristische Person, die sie verursacht, sofern sie bestimmbar ist.
 
-<sup>3</sup> Die Kantone tragen die Kosten, die weder durch Beiträge des Bundes noch durch Gebühren gedeckt sind. Sie können bestimmen, wer sich an diesen restlichen Kosten zu beteiligen hat.[^10]
+<sup>3</sup> Die Kantone tragen die Kosten, die weder durch Beiträge des Bundes noch durch Gebühren gedeckt sind. Sie können bestimmen, wer sich an diesen restlichen Kosten zu beteiligen hat.[^11]
 
-<sup>4</sup> Der Bund finanziert die Ersatzvornahme (Art. 34 Abs. 3). Er fordert beim säumigen Kanton die Kosten ein, die nach Abzug der vereinbarten Beiträge verbleiben.[^11]
+<sup>4</sup> Der Bund finanziert die Ersatzvornahme (Art. 34 Abs. 3). Er fordert beim säumigen Kanton die Kosten ein, die nach Abzug der vereinbarten Beiträge verbleiben.[^12]
 
 ###### Art. 39 Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen
 
@@ -510,7 +514,7 @@ Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
 ###### Art. 45 Koordination mit der NFA
 
-Tritt das Bundesgesetz vom 6. Oktober 2006[^12] über die Schaffung und Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) gleichzeitig oder nach dem vorliegenden Gesetz in Kraft, so wird Ziffer II/1 der NFA-Vorlage (Art. 39 SchlT ZGB[^13]) gegenstandslos.
+Tritt das Bundesgesetz vom 6. Oktober 2006[^13] über die Schaffung und Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) gleichzeitig oder nach dem vorliegenden Gesetz in Kraft, so wird Ziffer II/1 der NFA-Vorlage (Art. 39 SchlT ZGB[^14]) gegenstandslos.
 
 ###### Art. 46 Übergangsbestimmungen
 
@@ -533,9 +537,9 @@ Die Kantone passen ihre Gesetzgebung über die Geoinformation innert drei Jahren
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Die Artikel 16−18, 34 Absatz 1 Buchstaben e und f sowie 39 werden vom Bundesrat mit der Verordnung vom 2. September 2009[^14] über die öffentlich-rechtlichen Eigentumsbeschränkungen in Kraft gesetzt. Der Bundesrat bestimmt das Inkrafttreten der übrigen Bestimmungen.
+<sup>2</sup> Die Artikel 16−18, 34 Absatz 1 Buchstaben e und f sowie 39 werden vom Bundesrat mit der Verordnung vom 2. September 2009[^15] über die öffentlich-rechtlichen Eigentumsbeschränkungen in Kraft gesetzt. Der Bundesrat bestimmt das Inkrafttreten der übrigen Bestimmungen.
 
-Datum des Inkrafttretens: 1. Juli 2008[^15]<br><br>Artikel 16–18, 34 Absatz 1 Buchstaben e und f sowie 39: 1. Oktober 2009[^16]
+Datum des Inkrafttretens: 1. Juli 2008[^16]<br>Artikel 16–18, 34 Absatz 1 Buchstaben e und f sowie 39: 1. Oktober 2009[^17]
 
 Anhang
 
@@ -545,27 +549,28 @@ Anhang
 
 I
 
-Das Bundesgesetz vom 21. Juni 1935[^17] über die Erstellung neuer Landeskarten wird aufgehoben.
+Das Bundesgesetz vom 21. Juni 1935[^18] über die Erstellung neuer Landeskarten wird aufgehoben.
 
 II
 
-…[^18]
+…[^19]
 
 [^1]: SR 101
 [^2]: BBl 2006 7817
-[^3]: SR 235.1
-[^4]: SR 210
+[^3]: Fassung gemäss Anhang 1 Ziff. II 41 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^4]: SR 235.1
 [^5]: SR 210
-[^6]: Fassung gemäss Ziff. I 3 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2023 (AS 2021 654; BBl 2020 6985).
-[^7]: Eingefügt durch Ziff. I 3 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2023 (AS 2021 654; BBl 2020 6985).
+[^6]: SR 210
+[^7]: Fassung gemäss Ziff. I 3 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2023 (AS 2021 654; BBl 2020 6985).
 [^8]: Eingefügt durch Ziff. I 3 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2023 (AS 2021 654; BBl 2020 6985).
 [^9]: Eingefügt durch Ziff. I 3 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2023 (AS 2021 654; BBl 2020 6985).
-[^10]: Fassung gemäss Ziff. I 3 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2023 (AS 2021 654; BBl 2020 6985).
+[^10]: Eingefügt durch Ziff. I 3 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2023 (AS 2021 654; BBl 2020 6985).
 [^11]: Fassung gemäss Ziff. I 3 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2023 (AS 2021 654; BBl 2020 6985).
-[^12]: AS 2007 5779. Die NFA-Vorlage trat am 1. Jan. 2008 in Kraft.
-[^13]: SR 210
-[^14]: SR 510.622.4
-[^15]: BRB vom 21. Mai 2008
-[^16]: V vom 2. Sept. 2009 (AS 2009 4721).
-[^17]: [BS 5 665; AS 1977 2249 Ziff. I 131]
-[^18]: Die Änderung kann unter AS 2008 2793 konsultiert werden.
+[^12]: Fassung gemäss Ziff. I 3 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2023 (AS 2021 654; BBl 2020 6985).
+[^13]: AS 2007 5779. Die NFA-Vorlage trat am 1. Jan. 2008 in Kraft.
+[^14]: SR 210
+[^15]: SR 510.622.4
+[^16]: BRB vom 21. Mai 2008
+[^17]: V vom 2. Sept. 2009 (AS 2009 4721).
+[^18]: [BS 5 665; AS 1977 2249 Ziff. I 131]
+[^19]: Die Änderung kann unter AS 2008 2793 konsultiert werden.
