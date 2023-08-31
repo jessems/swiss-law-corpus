@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/24"
 title: "Legge federale del 19 dicembre 1997 concernente una tassa sul traffico pesante commisurata alle prestazioni (Legge sul traffico pesante, LTTP)"
 short: "LTTP"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2000-24-20220101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2000-24-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Legge federale<br>concernente una tassa sul traffico pesante<br>commisurata alle prestazioni<br>(Legge sul traffico pesante, LTTP)
 
-del 19 dicembre 1997 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 19 dicembre 1997 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -123,6 +123,8 @@ All’introduzione della tassa e ad ogni aumento della tariffa il Consiglio fede
 
 <sup>3</sup> In mancanza di indicazioni idonee o di documenti, la tassa può essere imposta d’ufficio.
 
+<sup>4</sup> L’importo della tassa può essere stabilito sotto forma di decisione individuale automatizzata ai sensi dell’articolo 21 della legge federale del 25 settembre 2020[^6] sulla protezione dei dati.[^7]
+
 ###### Art. 12 Inizio e fine dell’obbligo fiscale
 
 <sup>1</sup> Per i veicoli svizzeri, l’obbligo fiscale inizia il giorno dell’immatricolazione ufficiale del veicolo e termina il giorno della restituzione delle targhe di controllo o dell’annullamento della licenza di circolazione.
@@ -137,11 +139,11 @@ La tassa è riscossa almeno una volta all’anno.
 
 <sup>1</sup> Il Consiglio federale può prevedere pagamenti anticipati, prestazioni di garanzia, provvedimenti cautelativi e procedure semplificate.
 
-<sup>2</sup> L’articolo 76 della legge del 18 marzo 2005[^6] sulle dogane concernente la garanzia dei crediti doganali si applica per analogia.[^7]
+<sup>2</sup> L’articolo 76 della legge del 18 marzo 2005[^8] sulle dogane concernente la garanzia dei crediti doganali si applica per analogia.[^9]
 
-<sup>3</sup> Le decisioni passate in giudicato relative al credito fiscale sono parificate alle sentenze esecutive di cui agli articoli 80 segg. della legge federale dell’11 aprile 1889[^8] sull’esecuzione e sul fallimento.
+<sup>3</sup> Le decisioni passate in giudicato relative al credito fiscale sono parificate alle sentenze esecutive di cui agli articoli 80 segg. della legge federale dell’11 aprile 1889[^10] sull’esecuzione e sul fallimento.
 
-###### Art. 14a[^9] Rifiuto e revoca della licenza di circolazione e delle targhe di controllo
+###### Art. 14a[^11] Rifiuto e revoca della licenza di circolazione e delle targhe di controllo
 
 La licenza di circolazione e le targhe di controllo sono rifiutate o ritirate quando:
 
@@ -167,7 +169,7 @@ La licenza di circolazione e le targhe di controllo sono rifiutate o ritirate qu
 
 <sup>3</sup> Gli organi amministrativi della Confederazione e dei Cantoni che nell’adempimento della loro attività di servizio constatano un’infrazione o ne vengono a conoscenza, sono tenuti a denunciarla all’autorità competente per la tassazione.
 
-<sup>4</sup> L’assistenza in materia penale tra le autorità federali e cantonali si fonda sull’articolo 30 della legge federale del 22 marzo 1974[^10] sul diritto penale amministrativo.
+<sup>4</sup> L’assistenza in materia penale tra le autorità federali e cantonali si fonda sull’articolo 30 della legge federale del 22 marzo 1974[^12] sul diritto penale amministrativo.
 
 ###### Art. 17 Condono della tassa
 
@@ -181,11 +183,11 @@ I dati relativi alle prestazioni chilometriche possono essere utilizzati a fini 
 
 # Sezione 5: Impiego della tassa
 
-###### Art. 19 Impiego della tassa da parte della Confederazione e dei Cantoni[^11]
+###### Art. 19 Impiego della tassa da parte della Confederazione e dei Cantoni[^13]
 
 <sup>1</sup> Un terzo dei proventi netti è assegnato ai Cantoni come spesa vincolata e due terzi restano alla Confederazione.
 
-<sup>2</sup> La Confederazione impiega la sua quota innanzitutto per finanziare i grandi progetti ferroviari di cui all’articolo 23 delle disposizioni transitorie della Costituzione federale[^12] e per compensare i costi non coperti del traffico stradale da essa sopportati.
+<sup>2</sup> La Confederazione impiega la sua quota innanzitutto per finanziare i grandi progetti ferroviari di cui all’articolo 23 delle disposizioni transitorie della Costituzione federale[^14] e per compensare i costi non coperti del traffico stradale da essa sopportati.
 
 <sup>3</sup> I Cantoni impiegano la loro quota innanzitutto per compensare i costi non coperti del traffico stradale da essi sopportati.
 
@@ -198,29 +200,29 @@ La ripartizione della quota dei Cantoni secondo il capoverso 1 considera le ripe
 - c. la popolazione cantonale;
 - d. l’imposizione fiscale dei veicoli a motore.
 
-###### Art. 19a[^13] Impiego dei mezzi ricavati dall’aumento della tassa a partire dal 2008
+###### Art. 19a[^15] Impiego dei mezzi ricavati dall’aumento della tassa a partire dal 2008
 
-I mezzi supplementari che dal 2008 spettano ai Cantoni in seguito all’aumento della tassa sono impiegati per versare contributi per il mantenimento del sostrato qualitativo delle strade principali nelle regioni di montagna e nelle regioni periferiche secondo l’articolo 14 della legge federale del 22 marzo 1985[^14] concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale e aereo.
+I mezzi supplementari che dal 2008 spettano ai Cantoni in seguito all’aumento della tassa sono impiegati per versare contributi per il mantenimento del sostrato qualitativo delle strade principali nelle regioni di montagna e nelle regioni periferiche secondo l’articolo 14 della legge federale del 22 marzo 1985[^16] concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale e aereo.
 
 # Sezione 6: Disposizioni penali e rimedi giuridici
 
 ###### Art. 20 Messa in pericolo o sottrazione della tassa
 
-<sup>1</sup> Chiunque intenzionalmente sottrae o mette in pericolo la tassa, procura a sé o ad altri un indebito profitto o compromette la procedura di tassazione legale, ottiene indebitamente una riduzione o un rimborso oppure fornisce dati inesatti in una domanda di rimborso, è punito con la multa fino al quintuplo della tassa sottratta o messa in pericolo o dell’indebito profitto. In caso di negligenza, la multa può raggiungere il triplo della tassa sottratta o messa in pericolo o dell’indebito profitto. Sono fatti salvi gli articoli 14–16 della legge federale del 22 marzo 1974[^15] sul diritto penale amministrativo. La multa minima ammonta a 100 franchi.
+<sup>1</sup> Chiunque intenzionalmente sottrae o mette in pericolo la tassa, procura a sé o ad altri un indebito profitto o compromette la procedura di tassazione legale, ottiene indebitamente una riduzione o un rimborso oppure fornisce dati inesatti in una domanda di rimborso, è punito con la multa fino al quintuplo della tassa sottratta o messa in pericolo o dell’indebito profitto. In caso di negligenza, la multa può raggiungere il triplo della tassa sottratta o messa in pericolo o dell’indebito profitto. Sono fatti salvi gli articoli 14–16 della legge federale del 22 marzo 1974[^17] sul diritto penale amministrativo. La multa minima ammonta a 100 franchi.
 
 <sup>2</sup> Se non può essere calcolato esattamente, l’importo della tassa messa in pericolo o sottratta è stimato.
 
 <sup>3</sup> Il tentativo e la complicità sono punibili.
 
-<sup>4</sup> Se un atto costituisce contemporaneamente una sottrazione o messa in pericolo della tassa e un’infrazione ad altre disposizioni federali sulle tasse perseguibile da parte dell’Ufficio federale della dogana e della sicurezza dei confini (UDSC) oppure un’infrazione doganale, si applica la pena corrispondente all’infrazione più grave; la pena è adeguatamente aumentata.[^16]
+<sup>4</sup> Se un atto costituisce contemporaneamente una sottrazione o messa in pericolo della tassa e un’infrazione ad altre disposizioni federali sulle tasse perseguibile da parte dell’Ufficio federale della dogana e della sicurezza dei confini (UDSC) oppure un’infrazione doganale, si applica la pena corrispondente all’infrazione più grave; la pena è adeguatamente aumentata.[^18]
 
-<sup>5</sup> Il fatto di omettere per negligenza di dichiarare il rimorchio a un apparecchio di rilevazione che funziona correttamente è esente da pena.[^17]
+<sup>5</sup> Il fatto di omettere per negligenza di dichiarare il rimorchio a un apparecchio di rilevazione che funziona correttamente è esente da pena.[^19]
 
-###### Art. 21[^18]
+###### Art. 21[^20]
 
-###### Art. 22[^19] Perseguimento penale da parte dell’UDSC
+###### Art. 22[^21] Perseguimento penale da parte dell’UDSC
 
-L’UDSC persegue e giudica le infrazioni conformemente alla legge federale del 22 marzo 1974[^20] sul diritto penale amministrativo..
+L’UDSC persegue e giudica le infrazioni conformemente alla legge federale del 22 marzo 1974[^22] sul diritto penale amministrativo..
 
 ###### Art. 23 Rimedi giuridici
 
@@ -228,21 +230,21 @@ L’UDSC persegue e giudica le infrazioni conformemente alla legge federale del 
 
 <sup>2</sup> Per quanto l’esecuzione spetti alle autorità doganali, le decisioni dell’ufficio doganale possono essere impugnate entro 30 giorni dinanzi alla Direzione generale delle dogane.
 
-<sup>3</sup> Le decisioni d’imposizione di primo grado della Direzione generale delle dogane possono essere impugnate entro 30 giorni mediante opposizione.[^21]
+<sup>3</sup> Le decisioni d’imposizione di primo grado della Direzione generale delle dogane possono essere impugnate entro 30 giorni mediante opposizione.[^23]
 
-<sup>4</sup> Per il rimanente, la protezione giuridica è retta dalle disposizioni generali sull’amministrazione della giustizia federale.[^22]
+<sup>4</sup> Per il rimanente, la protezione giuridica è retta dalle disposizioni generali sull’amministrazione della giustizia federale.[^24]
 
 # Sezione 7: Disposizioni finali
 
 ###### Art. 24 Diritto previgente: abrogazione
 
-<sup>1</sup> La tassa di cui all’articolo 21 delle disposizioni transitorie della Costituzione federale[^23] è abrogata in base al capoverso 8 di tale articolo.
+<sup>1</sup> La tassa di cui all’articolo 21 delle disposizioni transitorie della Costituzione federale[^25] è abrogata in base al capoverso 8 di tale articolo.
 
-<sup>2</sup> Con l’entrata in vigore della legge è abrogata l’ordinanza del 26 ottobre 1994[^24] concernente la tassa sul traffico pesante.
+<sup>2</sup> Con l’entrata in vigore della legge è abrogata l’ordinanza del 26 ottobre 1994[^26] concernente la tassa sul traffico pesante.
 
 ###### Art. 25 Disposizione transitoria
 
-Fino all’entrata in vigore di una base costituzionale per l’impiego della tassa ai sensi dell’articolo 19 capoverso 2, l’impiego dei proventi della tassa sul traffico pesante avviene in base all’articolo 36<sup>quater</sup> della Costituzione federale[^25].
+Fino all’entrata in vigore di una base costituzionale per l’impiego della tassa ai sensi dell’articolo 19 capoverso 2, l’impiego dei proventi della tassa sul traffico pesante avviene in base all’articolo 36<sup>quater</sup> della Costituzione federale[^27].
 
 ###### Art. 26 Referendum ed entrata in vigore
 
@@ -250,33 +252,35 @@ Fino all’entrata in vigore di una base costituzionale per l’impiego della ta
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2001[^26] <br>art. 11 cpv. 2: 1° febbraio 2000[^27]<br>art. 23: 1° aprile 2000[^28]
+Data dell’entrata in vigore: 1° gennaio 2001[^28] <br>art. 11 cpv. 2: 1° febbraio 2000[^29]<br>art. 23: 1° aprile 2000[^30]
 
-[^1]: [CS 1 3; RU 1971 905, 1994 1096 1101, 1999 742]. A queste disp. corrispondono ora gli art. 74, 84, 85 e 196 n. 3 della Cost. federale del 18 apr. 1999 (RS 101).
+[^1]: [CS 1 3; RU 1971 905; 1994 1096, 1101; 1999 742]. A queste disp. corrispondono ora gli art. 74, 84, 85 e 196 n. 3 della Cost. federale del 18 apr. 1999 (RS 101).
 [^2]: Nuovo testo giusta l’art. 6 n. 1 della LF dell’8 ott. 1999 sul trasferimento del traffico, in vigore dal 1° gen. 2001 (RU 2009 5949; FF 2007 3997).
 [^3]: FF 1996 V 407
 [^4]: Introdotto dall’art. 6 n. 1 della LF dell’8 ott. 1999 sul trasferimento del traffico, in vigore dal 1° gen. 2001 (RU 2009 5949; FF 2007 3997).
 [^5]: Introdotto dall’art. 6 n. 1 della LF dell’8 ott. 1999 sul trasferimento del traffico, in vigore dal 1° gen. 2001 (RU 2009 5949; FF 2007 3997).
-[^6]: RS 631.0
-[^7]: Nuovo testo giusta il n. 11 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
-[^8]: RS 281.1
-[^9]: Introdotto dal n. I della LF del 5 ott. 2007 concernente misure atte a migliorare le procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni, in vigore dal 1° apr. 2008 (RU 2008 765; FF 2006 8743).
-[^10]: RS 313.0
-[^11]: Introdotto dal n. II 3 dell’all. alla LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^12]: [CS 1 3; RU 1999 742]. Vedi ora l’art. 196 n. 3 della Cost. federale del 18 apr. 1999 (RS 101).
-[^13]: Introdotto dal n. II 3 dell’all. alla LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^14]: RS 725.116.2
-[^15]: RS 313.0
-[^16]: Nuovo testo giusta il n. I 24 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^17]: Introdotto dal n. I della LF del 5 ott. 2007 concernente misure atte a migliorare le procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni, in vigore dal 1° apr. 2008 (RU 2008 765; FF 2006 8743).
-[^18]: Abrogato dal n. I della LF del 5 ott. 2007 concernente misure atte a migliorare le procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni, con effetto dal 1° apr. 2008 (RU 2008 765; FF 2006 8743).
-[^19]: Nuovo testo giusta il n. I 24 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^20]: RS 313.0
-[^21]: Nuovo testo giusta il n. I della LF del 5 ott. 2007 concernente misure atte a migliorare le procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni, in vigore dal 1° apr. 2008 (RU 2008 765; FF 2006 8743).
-[^22]: Nuovo testo giusta il n. 56 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^23]: [CS 1 3; RU 1994 1101, 1999 742]. Vedi ora l’art. 196 n. 2 della Cost. federale del 18 apr. 1999 (RS 101).
-[^24]: [RU 1994 2509, 1995 4425 all. 1 n. II 12, 1998 1796 art. 1 n. 19, 1999 1750 3385]
-[^25]: [CS 1 3; RU 1994 1096]. Vedi ora l’art. 85 della Cost. federale del 18 apr. 1999 (RS 101).
-[^26]: O del 6 mar. 2000 (RU 2000 1169).
-[^27]: DCF del 23 dic. 1999.
+[^6]: RS 235.1
+[^7]: Introdotto dall’all. 1 n. II 53 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^8]: RS 631.0
+[^9]: Nuovo testo giusta l’all. n. 11 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
+[^10]: RS 281.1
+[^11]: Introdotto dal n. I della LF del 5 ott. 2007 concernente misure atte a migliorare le procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni, in vigore dal 1° apr. 2008 (RU 2008 765; FF 2006 8743).
+[^12]: RS 313.0
+[^13]: Introdotto dall’all. n. II 3 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
+[^14]: [CS 1 3; RU 1999 742]. Vedi ora l’art. 196 n. 3 della Cost. federale del 18 apr. 1999 (RS 101).
+[^15]: Introdotto dall’all. n. II 3 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
+[^16]: RS 725.116.2
+[^17]: RS 313.0
+[^18]: Nuovo testo giusta il n. I 24 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^19]: Introdotto dal n. I della LF del 5 ott. 2007 concernente misure atte a migliorare le procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni, in vigore dal 1° apr. 2008 (RU 2008 765; FF 2006 8743).
+[^20]: Abrogato dal n. I della LF del 5 ott. 2007 concernente misure atte a migliorare le procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni, con effetto dal 1° apr. 2008 (RU 2008 765; FF 2006 8743).
+[^21]: Nuovo testo giusta il n. I 24 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^22]: RS 313.0
+[^23]: Nuovo testo giusta il n. I della LF del 5 ott. 2007 concernente misure atte a migliorare le procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni, in vigore dal 1° apr. 2008 (RU 2008 765; FF 2006 8743).
+[^24]: Nuovo testo giusta l’all. n. 56 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^25]: [CS 1 3; RU 1994 1101, 1999 742]. Vedi ora l’art. 196 n. 2 della Cost. federale del 18 apr. 1999 (RS 101).
+[^26]: [RU 1994 2509; 1995 4425 all. 1 n. II 12; 1998 1796 art. 1 n. 19; 1999 1750, 3385]
+[^27]: [CS 1 3; RU 1994 1096]. Vedi ora l’art. 85 della Cost. federale del 18 apr. 1999 (RS 101).
 [^28]: O del 6 mar. 2000 (RU 2000 1169).
+[^29]: DCF del 23 dic. 1999.
+[^30]: O del 6 mar. 2000 (RU 2000 1169).

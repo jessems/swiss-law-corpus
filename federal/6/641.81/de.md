@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/24"
 title: "Bundesgesetz vom 19. Dezember 1997 über eine leistungsabhängige Schwerverkehrsabgabe (Schwerverkehrsabgabegesetz, SVAG)"
 short: "SVAG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2000-24-20220101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2000-24-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über eine leistungsabhängige Schwerverkehrsabgabe
 
 (Schwerverkehrsabgabegesetz, SVAG)
 
-vom 19. Dezember 1997 (Stand am 1. Januar 2022)
+vom 19. Dezember 1997 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -127,6 +127,8 @@ Bei der Einführung der Abgabe und den Erhöhungen des Tarifs berücksichtigt de
 
 <sup>3</sup> Fehlen taugliche Angaben oder Unterlagen, so kann die Abgabe nach Ermessen veranlagt werden.
 
+<sup>4</sup> Die Festsetzung der Abgabe kann als automatisierte Einzelentscheidung nach Artikel 21 des Datenschutzgesetzes vom 25. September 2020[^6] erfolgen.[^7]
+
 ###### Art. 12 Beginn und Ende der Abgabepflicht
 
 <sup>1</sup> Die Abgabepflicht beginnt für inländische Fahrzeuge am Tag der amtlichen Zulassung des Fahrzeuges. Sie endet mit dem Tag, an dem die Kontrollschilder zurückgegeben werden oder der Fahrzeugausweis annulliert wird.
@@ -141,11 +143,11 @@ Die Abgabe wird mindestens einmal jährlich erhoben.
 
 <sup>1</sup> Der Bundesrat kann Vorauszahlungen, Sicherheitsleistungen, Sicherungsmassnahmen und vereinfachte Verfahren vorsehen.
 
-<sup>2</sup> Artikel 76 des Zollgesetzes vom 18. März 2005[^6] betreffend Sicherstellung von Zollforderungen ist sinngemäss anwendbar.[^7]
+<sup>2</sup> Artikel 76 des Zollgesetzes vom 18. März 2005[^8] betreffend Sicherstellung von Zollforderungen ist sinngemäss anwendbar.[^9]
 
-<sup>3</sup> Die rechtskräftigen Verfügungen der Abgabeforderung sind vollstreckbaren gerichtlichen Urteilen im Sinne der Artikel 80 ff. des Bundesgesetzes vom 11. April 1889[^8] über Schuldbetreibung und Konkurs gleichgestellt.
+<sup>3</sup> Die rechtskräftigen Verfügungen der Abgabeforderung sind vollstreckbaren gerichtlichen Urteilen im Sinne der Artikel 80 ff. des Bundesgesetzes vom 11. April 1889[^10] über Schuldbetreibung und Konkurs gleichgestellt.
 
-###### Art. 14a[^9] Verweigerung und Entzug von Fahrzeugausweis <br>und Kontrollschildern
+###### Art. 14a[^11] Verweigerung und Entzug von Fahrzeugausweis <br>und Kontrollschildern
 
 Der Fahrzeugausweis und die Kontrollschilder werden verweigert oder entzogen, wenn:
 
@@ -171,7 +173,7 @@ Der Fahrzeugausweis und die Kontrollschilder werden verweigert oder entzogen, we
 
 <sup>3</sup> Verwaltungsorgane des Bundes und der Kantone, die in ihrer dienstlichen Tätigkeit eine Widerhandlung wahrnehmen oder von einer solchen Kenntnis erhalten, sind verpflichtet, sie der für die Veranlagung zuständigen Behörde anzuzeigen.
 
-<sup>4</sup> Die Gewährung der Amtshilfe in Strafsachen zwischen Bundes- und kantonalen Behörden richtet sich nach Artikel 30 des Bundesgesetzes vom 22. März 1974[^10] über das Verwaltungsstrafrecht.
+<sup>4</sup> Die Gewährung der Amtshilfe in Strafsachen zwischen Bundes- und kantonalen Behörden richtet sich nach Artikel 30 des Bundesgesetzes vom 22. März 1974[^12] über das Verwaltungsstrafrecht.
 
 ###### Art. 17 Erlass der Abgabe
 
@@ -185,11 +187,11 @@ Die Daten über die ermittelten Fahrleistungen können unter Wahrung des Datensc
 
 # 5. Abschnitt: Abgabeverwendung
 
-###### Art. 19 Verwendung der Abgabe durch Bund und Kantone[^11]
+###### Art. 19 Verwendung der Abgabe durch Bund und Kantone[^13]
 
 <sup>1</sup> Der Reinertrag wird zu einem Drittel als gebundene Ausgabe den Kantonen zugewiesen und verbleibt zu zwei Dritteln beim Bund.
 
-<sup>2</sup> Der Bund verwendet seinen Anteil am Reinertrag vorab zur Finanzierung der Eisenbahngrossprojekte nach Artikel 23 der Übergangsbestimmungen der Bundesverfassung[^12] sowie zum Ausgleich der von ihm getragenen ungedeckten Kosten im Zusammenhang mit dem Strassenverkehr.
+<sup>2</sup> Der Bund verwendet seinen Anteil am Reinertrag vorab zur Finanzierung der Eisenbahngrossprojekte nach Artikel 23 der Übergangsbestimmungen der Bundesverfassung[^14] sowie zum Ausgleich der von ihm getragenen ungedeckten Kosten im Zusammenhang mit dem Strassenverkehr.
 
 <sup>3</sup> Die Kantone verwenden ihren Anteil am Reinertrag vorab für den Ausgleich der von ihnen getragenen ungedeckten Kosten im Zusammenhang mit dem Strassenverkehr.
 
@@ -202,29 +204,29 @@ Bei der Verteilung des Anteils der Kantone nach Absatz 1 sind die besonderen Aus
 - c. der Bevölkerung der Kantone;
 - d. der steuerlichen Belastung des Motorfahrzeugverkehrs.
 
-###### Art. 19a[^13] Verwendung der Mittel aus der Erhöhung der Abgabe ab 2008
+###### Art. 19a[^15] Verwendung der Mittel aus der Erhöhung der Abgabe ab 2008
 
-Die Mittel, die den Kantonen aus der Erhöhung der Abgabe ab 2008 zusätzlich zustehen, werden für die Ausrichtung von Beiträgen zur Substanzerhaltung der Hauptstrassen in Berggebieten und Randregionen nach Artikel 14 des Bundesgesetzes vom 22. März 1985[^14] über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassen- und Luftverkehr zweckgebundener Mittel verwendet.
+Die Mittel, die den Kantonen aus der Erhöhung der Abgabe ab 2008 zusätzlich zustehen, werden für die Ausrichtung von Beiträgen zur Substanzerhaltung der Hauptstrassen in Berggebieten und Randregionen nach Artikel 14 des Bundesgesetzes vom 22. März 1985[^16] über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassen- und Luftverkehr zweckgebundener Mittel verwendet.
 
 # 6. Abschnitt: Strafbestimmungen und Rechtsmittel
 
 ###### Art. 20 Gefährdung oder Hinterziehung der Abgabe
 
-<sup>1</sup> Wer die Abgabe vorsätzlich hinterzieht oder gefährdet, sich oder einer anderen Person sonst wie einen unrechtmässigen Abgabevorteil verschafft oder die gesetzmässige Veranlagung gefährdet, wer ungerechtfertigt eine Vergünstigung oder Rückerstattung erwirkt oder in einem Rückerstattungsgesuch unrichtige Angaben macht, wird mit Busse bis zum Fünffachen der hinterzogenen oder gefährdeten Abgabe oder des unrechtmässigen Vorteils bestraft. Bei fahrlässiger Begehung beträgt die Busse bis zum Dreifachen der hinterzogenen oder gefährdeten Abgabe oder des unrechtmässigen Vorteils. Vorbehalten bleiben die Artikel 14–16 des Bundesgesetzes vom 22. März 1974[^15] über das Verwaltungsstrafrecht. Die Mindestbusse beträgt 100 Franken.
+<sup>1</sup> Wer die Abgabe vorsätzlich hinterzieht oder gefährdet, sich oder einer anderen Person sonst wie einen unrechtmässigen Abgabevorteil verschafft oder die gesetzmässige Veranlagung gefährdet, wer ungerechtfertigt eine Vergünstigung oder Rückerstattung erwirkt oder in einem Rückerstattungsgesuch unrichtige Angaben macht, wird mit Busse bis zum Fünffachen der hinterzogenen oder gefährdeten Abgabe oder des unrechtmässigen Vorteils bestraft. Bei fahrlässiger Begehung beträgt die Busse bis zum Dreifachen der hinterzogenen oder gefährdeten Abgabe oder des unrechtmässigen Vorteils. Vorbehalten bleiben die Artikel 14–16 des Bundesgesetzes vom 22. März 1974[^17] über das Verwaltungsstrafrecht. Die Mindestbusse beträgt 100 Franken.
 
 <sup>2</sup> Kann der gefährdete oder hinterzogene Abgabebetrag nicht genau ermittelt werden, so wird er geschätzt.
 
 <sup>3</sup> Versuch und Gehilfenschaft sind strafbar.
 
-<sup>4</sup> Erfüllt eine Handlung gleichzeitig den Tatbestand einer Gefährdung oder Hinterziehung der Abgabe und einer durch das Bundesamt für Zoll und Grenzsicherheit (BAZG) zu verfolgenden Widerhandlung gegen andere Abgabenerlasse des Bundes oder einer Zollwiderhandlung, so wird die für die schwerste Widerhandlung verwirkte Strafe verhängt; diese ist angemessen zu erhöhen.[^16]
+<sup>4</sup> Erfüllt eine Handlung gleichzeitig den Tatbestand einer Gefährdung oder Hinterziehung der Abgabe und einer durch das Bundesamt für Zoll und Grenzsicherheit (BAZG) zu verfolgenden Widerhandlung gegen andere Abgabenerlasse des Bundes oder einer Zollwiderhandlung, so wird die für die schwerste Widerhandlung verwirkte Strafe verhängt; diese ist angemessen zu erhöhen.[^18]
 
-<sup>5</sup> Nicht bestraft wird, wer den Anhänger am ordnungsgemäss funktionierenden Erfassungsgerät des Zugfahrzeugs fahrlässig nicht deklariert.[^17]
+<sup>5</sup> Nicht bestraft wird, wer den Anhänger am ordnungsgemäss funktionierenden Erfassungsgerät des Zugfahrzeugs fahrlässig nicht deklariert.[^19]
 
-###### Art. 21[^18]
+###### Art. 21[^20]
 
-###### Art. 22[^19] Strafverfolgung durch das BAZG
+###### Art. 22[^21] Strafverfolgung durch das BAZG
 
-Widerhandlungen werden nach dem Bundesgesetz vom 22. März 1974[^20] über das Verwaltungsstrafrecht durch das BAZG verfolgt und beurteilt.
+Widerhandlungen werden nach dem Bundesgesetz vom 22. März 1974[^22] über das Verwaltungsstrafrecht durch das BAZG verfolgt und beurteilt.
 
 ###### Art. 23 Rechtsmittel
 
@@ -232,21 +234,21 @@ Widerhandlungen werden nach dem Bundesgesetz vom 22. März 1974[^20] über das V
 
 <sup>2</sup> Soweit der Vollzug den Zollbehörden obliegt, können Verfügungen des Zollamtes innerhalb von 30 Tagen bei der Eidgenössischen Oberzolldirektion angefochten werden.
 
-<sup>3</sup> Gegen erstinstanzliche Veranlagungsverfügungen der Eidgenössischen Oberzolldirektion kann innerhalb von 30 Tagen Einsprache erhoben werden.[^21]
+<sup>3</sup> Gegen erstinstanzliche Veranlagungsverfügungen der Eidgenössischen Oberzolldirektion kann innerhalb von 30 Tagen Einsprache erhoben werden.[^23]
 
-<sup>4</sup> Im Übrigen richtet sich der Rechtsschutz nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^22]
+<sup>4</sup> Im Übrigen richtet sich der Rechtsschutz nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^24]
 
 # 7. Abschnitt: Schlussbestimmungen
 
 ###### Art. 24 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Auf die Abgabe nach Artikel 21 der Übergangsbestimmungen der Bundesverfassung[^23] wird, gestützt auf dessen Absatz 8, verzichtet.
+<sup>1</sup> Auf die Abgabe nach Artikel 21 der Übergangsbestimmungen der Bundesverfassung[^25] wird, gestützt auf dessen Absatz 8, verzichtet.
 
-<sup>2</sup> Die Schwerverkehrsabgabe-Verordnung vom 26. Oktober 1994[^24] wird mit dem Inkrafttreten des Gesetzes aufgehoben.
+<sup>2</sup> Die Schwerverkehrsabgabe-Verordnung vom 26. Oktober 1994[^26] wird mit dem Inkrafttreten des Gesetzes aufgehoben.
 
 ###### Art. 25 Übergangsbestimmung
 
-Bis zum Inkrafttreten einer Verfassungsgrundlage für die Abgabeverwendung im Sinn von Artikel 19 Absatz 2 wird der Ertrag der Abgabe nach Vorgabe von Artikel 36<sup>quater</sup> der Bundesverfassung[^25] verwendet.
+Bis zum Inkrafttreten einer Verfassungsgrundlage für die Abgabeverwendung im Sinn von Artikel 19 Absatz 2 wird der Ertrag der Abgabe nach Vorgabe von Artikel 36<sup>quater</sup> der Bundesverfassung[^27] verwendet.
 
 ###### Art. 26 Referendum und Inkrafttreten
 
@@ -254,33 +256,35 @@ Bis zum Inkrafttreten einer Verfassungsgrundlage für die Abgabeverwendung im Si
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2001[^26] <br>Artikel 11 Absatz 2: 1. Februar 2000[^27] <br>Artikel 23: 1. April 2000[^28]
+Datum des Inkrafttretens: 1. Januar 2001[^28] <br>Artikel 11 Absatz 2: 1. Februar 2000[^29] <br>Artikel 23: 1. April 2000[^30]
 
-[^1]: [BS 1 3; AS 1971 905, 1994 1096 1101, 1999 741]. Den genannten Bestimmungen entsprechen heute die Art. 74, 84, 85 und 196 Ziff. 3 der BV vom 18. April 1999 (SR 101).
+[^1]: [BS 1 3; AS 1971 905; 1994 1096, 1101; 1999 741]. Den genannten Bestimmungen entsprechen heute die Art. 74, 84, 85 und 196 Ziff. 3 der BV vom 18. April 1999 (SR 101).
 [^2]: Fassung gemäss Art. 6 Ziff. 1 des Verkehrsverlagerungsgesetzes vom 8. Okt. 1999, in Kraft seit 1. Jan. 2001 (AS 2000 2864; BBl 1999 6128).
 [^3]: BBl 1996 V 521
 [^4]: Eingefügt durch Art. 6 Ziff. 1 des Verkehrsverlagerungsgesetzes vom 8. Okt. 1999, in Kraft seit 1. Jan. 2001 (AS 2000 2864; BBl 1999 6128).
 [^5]: Eingefügt durch Art. 6 Ziff. 1 des Verkehrsverlagerungsgesetzes vom 8. Okt. 1999, in Kraft seit 1. Jan. 2001 (AS 2000 2864; BBl 1999 6128).
-[^6]: SR 631.0
-[^7]: Fassung gemäss Anhang Ziff. 11 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
-[^8]: SR 281.1
-[^9]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2007 über Massnahmen zur Verbesserung der Verfahren im Bereich der leistungsabhängigen Schwerverkehrsabgabe, in Kraft seit 1. April 2008 (AS 2008 765; BBl 2006 9539).
-[^10]: SR 313.0
-[^11]: Eingefügt durch Anhang Ziff. II 3 des BG vom 30. Sept. 2016 über den Fonds für die Nationalstrassen und den Agglomerationsverkehr, in Kraft seit 1. Jan. 2018 (AS 2017 6825; BBl 2015 2065).
-[^12]: [AS 1999 741]. Siehe heute Art. 196 Ziff. 12 der BV vom 18. April 1999 (SR 101).
+[^6]: SR 235.1
+[^7]: Eingefügt durch Anhang 1 Ziff. II 53 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^8]: SR 631.0
+[^9]: Fassung gemäss Anhang Ziff. 11 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
+[^10]: SR 281.1
+[^11]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2007 über Massnahmen zur Verbesserung der Verfahren im Bereich der leistungsabhängigen Schwerverkehrsabgabe, in Kraft seit 1. April 2008 (AS 2008 765; BBl 2006 9539).
+[^12]: SR 313.0
 [^13]: Eingefügt durch Anhang Ziff. II 3 des BG vom 30. Sept. 2016 über den Fonds für die Nationalstrassen und den Agglomerationsverkehr, in Kraft seit 1. Jan. 2018 (AS 2017 6825; BBl 2015 2065).
-[^14]: SR 725.116.2
-[^15]: SR 313.0
-[^16]: Fassung gemäss Ziff. I 24 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^17]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2007 über Massnahmen zur Verbesserung der Verfahren im Bereich der leistungsabhängigen Schwerverkehrsabgabe, in Kraft seit 1. April 2008 (AS 2008 765; BBl 2006 9539).
-[^18]: Aufgehoben durch Ziff. I des BG vom 5. Okt. 2007 über Massnahmen zur Verbesserung der Verfahren im Bereich der leistungsabhängigen Schwerverkehrsabgabe, mit Wirkung seit 1. April 2008 (AS 2008 765; BBl 2006 9539).
-[^19]: Fassung gemäss Ziff. I 24 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^20]: SR 313.0
-[^21]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2007 über Massnahmen zur Verbesserung der Verfahren im Bereich der leistungsabhängigen Schwerverkehrsabgabe, in Kraft seit 1. April 2008 (AS 2008 765; BBl 2006 9539).
-[^22]: Fassung gemäss Anhang Ziff. 56 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^23]: [AS 1994 1099, 1999 741]. Siehe heute Art. 196 Ziff. 2 der BV vom 18. April 1999 (SR 101).
-[^24]: [AS 1994 2509, 1995 4425 Anhang 1 Ziff. II 12, 1998 1796 Art. 1 Ziff. 19, 1999 1750 3585]
-[^25]: [AS 1994 1096]. Siehe heute Art. 85 der BV vom 18. April 1999 (SR 101).
-[^26]: Abs. 1 der V vom 6. März 2000 (AS 2000 1169).
-[^27]: BRB vom 23. Dez. 1999
-[^28]: Abs. 2 der V vom 6. März 2000 (AS 2000 1169).
+[^14]: [AS 1999 741]. Siehe heute Art. 196 Ziff. 12 der BV vom 18. April 1999 (SR 101).
+[^15]: Eingefügt durch Anhang Ziff. II 3 des BG vom 30. Sept. 2016 über den Fonds für die Nationalstrassen und den Agglomerationsverkehr, in Kraft seit 1. Jan. 2018 (AS 2017 6825; BBl 2015 2065).
+[^16]: SR 725.116.2
+[^17]: SR 313.0
+[^18]: Fassung gemäss Ziff. I 24 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^19]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2007 über Massnahmen zur Verbesserung der Verfahren im Bereich der leistungsabhängigen Schwerverkehrsabgabe, in Kraft seit 1. April 2008 (AS 2008 765; BBl 2006 9539).
+[^20]: Aufgehoben durch Ziff. I des BG vom 5. Okt. 2007 über Massnahmen zur Verbesserung der Verfahren im Bereich der leistungsabhängigen Schwerverkehrsabgabe, mit Wirkung seit 1. April 2008 (AS 2008 765; BBl 2006 9539).
+[^21]: Fassung gemäss Ziff. I 24 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^22]: SR 313.0
+[^23]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2007 über Massnahmen zur Verbesserung der Verfahren im Bereich der leistungsabhängigen Schwerverkehrsabgabe, in Kraft seit 1. April 2008 (AS 2008 765; BBl 2006 9539).
+[^24]: Fassung gemäss Anhang Ziff. 56 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^25]: [AS 1994 1099; 1999 741]. Siehe heute Art. 196 Ziff. 2 der BV vom 18. April 1999 (SR 101).
+[^26]: [AS 1994 2509; 1995 4425 Anhang 1 Ziff. II 12; 1998 1796 Art. 1 Ziff. 19; 1999 1750, 3585]
+[^27]: [AS 1994 1096]. Siehe heute Art. 85 der BV vom 18. April 1999 (SR 101).
+[^28]: Abs. 1 der V vom 6. März 2000 (AS 2000 1169).
+[^29]: BRB vom 23. Dez. 1999
+[^30]: Abs. 2 der V vom 6. März 2000 (AS 2000 1169).
