@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/555"
 title: "Ordinanza del 4 dicembre 2000 sulla medicina della procreazione (OMP)"
 short: "OMP"
 lang: "it"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20221201/it/xml/fedlex-data-admin-ch-eli-cc-2000-555-20221201-it-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2000-555-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla medicina della procreazione
 
 (OMP)
 
-del 4 dicembre 2000 (Stato 1° dicembre 2022)
+del 4 dicembre 2000 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -260,11 +260,11 @@ Su richiesta della coppia interessata, si aggiornano i dati figuranti nel regist
 
 <sup>1</sup> I dossier cartacei trasmessi sono digitalizzati e conservati sotto forma elettronica. Dopo la digitalizzazione, il supporto cartaceo è distrutto.
 
-<sup>2</sup> L’Ufficio può affidare questo compito a un’impresa esterna che, nel quadro di un accordo scritto, s’impegna a digitalizzare tutti i dati e a garantirne la confidenzialità e la sicurezza. Si applica per analogia l’articolo 10*a* della legge federale del 19 giugno 1992[^29] sulla protezione dei dati.
+<sup>2</sup> L’Ufficio può affidare questo compito a un’impresa esterna che, nel quadro di un accordo scritto, s’impegna a digitalizzare tutti i dati e a garantirne la confidenzialità e la sicurezza. L’articolo 9 della legge federale del 25 settembre 2020[^29] sulla protezione dei dati è applicabile per analogia.[^30]
 
 <sup>3</sup> Su richiesta, l’Ufficio conferma che i documenti digitalizzati corrispondono agli originali cartacei.
 
-###### Art. 20[^30] Archiviazione e distruzione dei dati
+###### Art. 20[^31] Archiviazione e distruzione dei dati
 
 <sup>1</sup> Scaduto il termine di conservazione di 80 anni (art. 26 della legge), i dati del registro dei donatori di sperma e i dati di cui all’articolo 15*b* capoverso 2 sono offerti all’Archivio federale per l’archiviazione.
 
@@ -276,9 +276,9 @@ Su richiesta della coppia interessata, si aggiornano i dati figuranti nel regist
 
 <sup>1</sup> Il figlio che vuole ottenere informazioni in merito al donatore di sperma deve inoltrare per scritto all’Ufficio la domanda d’informazioni di cui all’articolo 27 capoverso 1 o 2 della legge, dietro indicazione delle generalità della madre.
 
-<sup>2</sup> Deve provare la sua identità, mediante una copia del passaporto, della carta d’identità o di un documento d’identità equivalente, e l’adempimento delle condizioni di cui all’articolo 27 capoverso 1 o 2 della legge.[^31]
+<sup>2</sup> Deve provare la sua identità, mediante una copia del passaporto, della carta d’identità o di un documento d’identità equivalente, e l’adempimento delle condizioni di cui all’articolo 27 capoverso 1 o 2 della legge.[^32]
 
-<sup>3</sup> Se il figlio non è manifestamente in grado di condurre da sé la sua causa, l’Ufficio può chiedergli di designare un rappresentante.[^32]
+<sup>3</sup> Se il figlio non è manifestamente in grado di condurre da sé la sua causa, l’Ufficio può chiedergli di designare un rappresentante.[^33]
 
 ###### Art. 22 Informazione del donatore di sperma
 
@@ -288,7 +288,7 @@ Su richiesta della coppia interessata, si aggiornano i dati figuranti nel regist
 
 <sup>3</sup> L’Ufficio informa il donatore di sperma in merito al fatto che le sue generalità sono comunicate al figlio. Esso gli impartisce un termine adeguato per dichiarare se è disposto a incontrare il figlio.
 
-###### Art. 23[^33] Informazione del figlio
+###### Art. 23[^34] Informazione del figlio
 
 <sup>1</sup>
 
@@ -307,7 +307,7 @@ Se sono adempiute le condizioni di cui all’articolo 27 capoverso 1 o 2 della l
 
 <sup>6</sup> L’Ufficio informa il figlio in merito a offerte di consulenza.
 
-###### Art. 24[^34]
+###### Art. 24[^35]
 
 ###### Art. 25 Protezione dei dati
 
@@ -317,15 +317,15 @@ Se sono adempiute le condizioni di cui all’articolo 27 capoverso 1 o 2 della l
 
 ###### Art. 26 Emolumenti
 
-Gli emolumenti e i disborsi della procedura di rilascio delle informazioni sono retti dall’ordinanza del 27 ottobre 1999[^35] sugli emolumenti in materia di stato civile.
+Gli emolumenti e i disborsi della procedura di rilascio delle informazioni sono retti dall’ordinanza del 27 ottobre 1999[^36] sugli emolumenti in materia di stato civile.
 
 # Capitolo 3: Disposizioni finali
 
 ###### Art. 27 Modifica del diritto vigente
 
-…[^36]
+…[^37]
 
-###### Art. 28[^37] Disposizioni transitorie della modifica del 21 giugno 2017
+###### Art. 28[^38] Disposizioni transitorie della modifica del 21 giugno 2017
 
 <sup>1</sup> I titolari di un’autorizzazione di cui all’articolo 8 capoverso 1 lettera a della legge, i quali al momento dell’entrata in vigore della modifica del 21 giugno 2017 applicavano già metodi di procreazione e intendono continuare a esercitare tale attività, devono presentare all’autorità di vigilanza, entro tre anni, una richiesta in tal senso in cui dimostrano che i requisiti di cui all’articolo 4 capoverso 1 sono soddisfatti. Possono continuare a esercitare la loro attività fino a quando la decisione dell’autorità competente non sarà cresciuta in giudicato.
 
@@ -343,7 +343,7 @@ Allegato 2
 
 # Sistema di gestione della qualità
 
-Norma europea ISO/IEC 17025:2005 (Requisiti generali per la competenza dei laboratori di prova e di taratura) o ISO 15189:2012 (Laboratori medici – Requisiti riguardanti la qualità e la competenza)[^38]
+Norma europea ISO/IEC 17025:2005 (Requisiti generali per la competenza dei laboratori di prova e di taratura) o ISO 15189:2012 (Laboratori medici – Requisiti riguardanti la qualità e la competenza)[^39]
 
 Allegato 3
 
@@ -353,7 +353,7 @@ Allegato 3
 
 Sono in possesso delle qualifiche richieste per applicare metodi di procreazione secondo lo stato della scienza e della pratica le persone con:
 
-- a. la formazione approfondita in medicina della riproduzione ed endocrinologia ginecologica secondo il programma di perfezionamento professionale dell’Istituto svizzero per la formazione medica del 23 giugno 2022[^39] o secondo una versione anteriore di questo programma; oppure
+- a. la formazione approfondita in medicina della riproduzione ed endocrinologia ginecologica secondo il programma di perfezionamento professionale dell’Istituto svizzero per la formazione medica del 23 giugno 2022[^40] o secondo una versione anteriore di questo programma; oppure
 - b. un perfezionamento professionale estero equivalente.
 
 [^1]: RS 810.11
@@ -385,13 +385,14 @@ Sono in possesso delle qualifiche richieste per applicare metodi di procreazione
 [^27]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
 [^28]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
 [^29]: RS 235.1
-[^30]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
-[^31]: Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4681).
+[^30]: Nuovo testo del per. giusta l’all. 2 n. II 90 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^31]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
 [^32]: Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4681).
 [^33]: Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4681).
-[^34]: Abrogato dal n. I dell’O del 14 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4681).
-[^35]: RS 172.042.110
-[^36]: Le mod. possono essere consultate alla RU 2000 3068.
-[^37]: Nuovo testo giusta il n. I dell’O del 21 giu. 2017, in vigore dal 1° set. 2017 (RU 2017 3651).
-[^38]: Le norme ISO sono consultabili gratuitamente presso l’Ufficio federale della sanità pubblica, Schwarzenburgstrasse 157, 3003 Berna, o possono essere ottenute a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^39]: Consultabile in lingua tedesca all’indirizzo www.siwf.ch > Facharzttitel und Schwerpunkte > Gynäkologie und Geburtshilfe > Anhänge zum Weiterbildungsprogramm > Anhang 4 / Schwerpunkt Reproduktionsmedizin und gynäkologische Endokrinologie o in lingua francese all’indirizzo www.siwf.ch > Titres de spécialiste et formations approfondies > Gynécologie et obstétrique > Annexes aux programmes de formation postgraduée > Annexe 4 / Formation approfondie en médecine de la reproduction et endocrinologie gynécologique.
+[^34]: Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4681).
+[^35]: Abrogato dal n. I dell’O del 14 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4681).
+[^36]: RS 172.042.110
+[^37]: Le mod. possono essere consultate alla RU 2000 3068.
+[^38]: Nuovo testo giusta il n. I dell’O del 21 giu. 2017, in vigore dal 1° set. 2017 (RU 2017 3651).
+[^39]: Le norme ISO sono consultabili gratuitamente presso l’Ufficio federale della sanità pubblica, Schwarzenburgstrasse 157, 3003 Berna, o possono essere ottenute a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^40]: Consultabile in lingua tedesca all’indirizzo www.siwf.ch > Facharzttitel und Schwerpunkte > Gynäkologie und Geburtshilfe > Anhänge zum Weiterbildungsprogramm > Anhang 4 / Schwerpunkt Reproduktionsmedizin und gynäkologische Endokrinologie o in lingua francese all’indirizzo www.siwf.ch > Titres de spécialiste et formations approfondies > Gynécologie et obstétrique > Annexes aux programmes de formation postgraduée > Annexe 4 / Formation approfondie en médecine de la reproduction et endocrinologie gynécologique.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/555"
 title: "Ordonnance du 4 décembre 2000 sur la procréation médicalement assistée (OPMA)"
 short: "OPMA"
 lang: "fr"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20221201/fr/xml/fedlex-data-admin-ch-eli-cc-2000-555-20221201-fr-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2000-555-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la procréation médicalement assistée
 
 (OPMA)
 
-du 4 décembre 2000 (État le 1<sup>er</sup> décembre 2022)
+du 4 décembre 2000 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -260,11 +260,11 @@ Le couple concerné peut demander une mise à jour des données consignées dans
 
 <sup>1</sup> Les dossiers sur papier sont numérisés et conservés sous forme électronique. Après les opérations de numérisation, le support papier est détruit.
 
-<sup>2</sup> L’office peut confier ces opérations à une entreprise externe, qui s’engage à numériser l’intégralité des données et à garantir leur confidentialité et leur sécurité dans le cadre d’une convention écrite. L’art. 10*a* de la loi fédérale du 19 juin 1992 sur la protection des données[^29] est applicable par analogie.
+<sup>2</sup> L’office peut confier ces opérations à une entreprise externe, qui s’engage à numériser l’intégralité des données et à garantir leur confidentialité et leur sécurité dans le cadre d’une convention écrite. L’art. 9 de la loi fédérale du 25 septembre 2020 sur la protection des données[^29] est applicable par analogie.[^30]
 
 <sup>3</sup> L’office certifie sur demande que les documents numérisés sont conformes aux originaux figurant sur un support papier.
 
-###### Art. 20[^30] Archivage et destruction des données
+###### Art. 20[^31] Archivage et destruction des données
 
 <sup>1</sup> À l’expiration du délai de conservation de 80 ans (art. 26 de la loi), les données du registre des donneurs de sperme et les données visées à l’art. 15*b*, al. 2, sont proposées aux Archives fédérales.
 
@@ -276,9 +276,9 @@ Le couple concerné peut demander une mise à jour des données consignées dans
 
 <sup>1</sup> L’enfant qui veut obtenir des informations sur le donneur de sperme doit faire sa demande par écrit à l’office en vertu de l’art. 27, al. 1 ou al. 2, de la loi, en mentionnant l’identité de sa mère.
 
-<sup>2</sup> Il doit attester de son identité, par l’envoi d’une copie de son passeport, de sa carte d’identité ou d’un document d’identité équivalent, et prouver que les conditions fixées par l’art. 27, al. 1 ou 2, de la loi sont remplies.[^31]
+<sup>2</sup> Il doit attester de son identité, par l’envoi d’une copie de son passeport, de sa carte d’identité ou d’un document d’identité équivalent, et prouver que les conditions fixées par l’art. 27, al. 1 ou 2, de la loi sont remplies.[^32]
 
-<sup>3</sup> Si l’enfant n’est manifestement pas en mesure d’agir lui-même, l’office peut lui demander de faire appel à un représentant.[^32]
+<sup>3</sup> Si l’enfant n’est manifestement pas en mesure d’agir lui-même, l’office peut lui demander de faire appel à un représentant.[^33]
 
 ###### Art. 22 Information du donneur
 
@@ -288,7 +288,7 @@ Le couple concerné peut demander une mise à jour des données consignées dans
 
 <sup>3</sup> L’office informe le donneur que son identité va être communiquée à l’enfant. Il lui impartit un délai raisonnable pour dire s’il accepte d’avoir des contacts avec ce dernier.
 
-###### Art. 23[^33] Information de l’enfant
+###### Art. 23[^34] Information de l’enfant
 
 <sup>1</sup>
 
@@ -307,7 +307,7 @@ Si les conditions fixées à l’art. 27, al. 1 ou 2, de la loi sont remplies, l
 
 <sup>6</sup> L’office informe l’enfant des offres en matière de conseil.
 
-###### Art. 24[^34]
+###### Art. 24[^35]
 
 ###### Art. 25 Protection des données
 
@@ -317,15 +317,15 @@ Si les conditions fixées à l’art. 27, al. 1 ou 2, de la loi sont remplies, l
 
 ###### Art. 26 Émoluments
 
-Les émoluments et les débours perçus pour la communication des informations sont réglés par l’ordonnance du 27 octobre 1999 sur les émoluments en matière d’état civil[^35].
+Les émoluments et les débours perçus pour la communication des informations sont réglés par l’ordonnance du 27 octobre 1999 sur les émoluments en matière d’état civil[^36].
 
 # Chapitre 3 Dispositions finales
 
 ###### Art. 27 Modification du droit en vigueur
 
-…[^36]
+…[^37]
 
-###### Art. 28[^37] Dispositions transitoires concernant la modification du 21 juin 2017
+###### Art. 28[^38] Dispositions transitoires concernant la modification du 21 juin 2017
 
 <sup>1</sup> Les titulaires de l’autorisation visée à l’art. 8, al. 1, let. a, de la loi qui pratiquent déjà la procréation médicalement assistée au moment de l’entrée en vigueur de la modification du 21 juin 2017 et qui entendent continuer à le faire doivent, dans un délai de trois ans, soumettre une demande à l’autorité de surveillance et prouver que les conditions prévues à l’art. 4, al. 1, sont remplies. Ils peuvent poursuivre leur activité jusqu’à ce que l’autorité de surveillance rende la décision ayant force de loi.
 
@@ -343,7 +343,7 @@ Annexe 2
 
 # Système de gestion de la qualité
 
-Norme européenne ISO/IEC 17025:2005 (Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais) ou ISO 15189:2012 (Laboratoires de biologie médicale – Exigences concernant la qualité et la compétence)[^38].
+Norme européenne ISO/IEC 17025:2005 (Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais) ou ISO 15189:2012 (Laboratoires de biologie médicale – Exigences concernant la qualité et la compétence)[^39].
 
 Annexe 3
 
@@ -353,7 +353,7 @@ Annexe 3
 
 Sont réputées qualifiées pour appliquer les méthodes de procréation médicalement assistée conformément à l’état des connaissances scientifiques et de la pratique les personnes ayant:
 
-- a. une formation approfondie en médecine de la reproduction et en endocrinologie gynécologique conforme au programme de formation postgraduée de l’Institut suisse pour la formation médicale postgraduée et continue du 23 juin 2022[^39] ou à une version antérieure de ce programme, ou
+- a. une formation approfondie en médecine de la reproduction et en endocrinologie gynécologique conforme au programme de formation postgraduée de l’Institut suisse pour la formation médicale postgraduée et continue du 23 juin 2022[^40] ou à une version antérieure de ce programme, ou
 - b. une formation étrangère équivalente.
 
 [^1]: RS 810.11
@@ -385,13 +385,14 @@ Sont réputées qualifiées pour appliquer les méthodes de procréation médica
 [^27]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
 [^28]: Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
 [^29]: RS 235.1
-[^30]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
-[^31]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4681).
+[^30]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 90 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
 [^32]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4681).
 [^33]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4681).
-[^34]: Abrogé par le ch. I de l’O du 14 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 4681).
-[^35]: RS 172.042.110
-[^36]: Les mod. peuvent être consultées au RO 2000 3068.
-[^37]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2017, en vigueur depuis le 1er sept. 2017 (RO 2017 3651).
-[^38]: Ces normes peuvent être consultées auprès de l’Office fédéral de la santé publique, Schwarzenburgstrasse 157, 3003 Berne ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^39]: Ce texte peut être consulté à l’adresse suivante: www.isfm.ch > Titres de spécialistes et formations approfondies > Gynécologie et obstétrique > Annexes au programme de formation postgraduée > Annexe 4 / Formation approfondie en médecine de reproduction et endocrinologie gynécologique.
+[^34]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4681).
+[^35]: Abrogé par le ch. I de l’O du 14 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 4681).
+[^36]: RS 172.042.110
+[^37]: Les mod. peuvent être consultées au RO 2000 3068.
+[^38]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2017, en vigueur depuis le 1er sept. 2017 (RO 2017 3651).
+[^39]: Ces normes peuvent être consultées auprès de l’Office fédéral de la santé publique, Schwarzenburgstrasse 157, 3003 Berne ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^40]: Ce texte peut être consulté à l’adresse suivante: www.isfm.ch > Titres de spécialistes et formations approfondies > Gynécologie et obstétrique > Annexes au programme de formation postgraduée > Annexe 4 / Formation approfondie en médecine de reproduction et endocrinologie gynécologique.
