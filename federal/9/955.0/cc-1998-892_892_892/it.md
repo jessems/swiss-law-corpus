@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892"
 title: "Legge federale del 10 ottobre 1997 relativa alla lotta contro il riciclaggio di denaro e il finanziamento del terrorismo (Legge sul riciclaggio di denaro, LRD)"
 short: "LRD"
 lang: "it"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20230123/it/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20230123-it-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20230901-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>relativa alla lotta contro il riciclaggio di denaro<br>e il fi
 
 (Legge sul riciclaggio di denaro, LRD)[^1]
 
-del 10 ottobre 1997 (Stato 23 gennaio 2023)
+del 10 ottobre 1997 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -351,7 +351,6 @@ Se un commerciante viene meno all’obbligo di comunicazione, l’impresa di rev
 - a.[^102] è stato commesso uno dei reati di cui all’articolo 260<sup>ter</sup> o 305<sup>bis</sup> CP[^103];
 - b. i valori patrimoniali provengono da un crimine o da un delitto fiscale qualificato secondo l’articolo 305<sup>bis</sup> numero 1<sup>bis</sup> CP;
 - c.[^104] i valori patrimoniali sottostanno alla facoltà di disporre di un’organizzazione criminale o terroristica; o
-
 - d.[^105] i valori patrimoniali servono al finanziamento del terrorismo (art. 260<sup>quinquies</sup> cpv. 1 CP).
 
 ## Sezione 2:[^106] Obbligo di comunicazione delle autorità di vigilanza e degli organismi di vigilanza[^107]
@@ -507,7 +506,7 @@ La società di audit è abilitata se:
 
 - a. è abilitata dall’Autorità federale di sorveglianza dei revisori a esercitare la funzione di revisore secondo l’articolo 6 della legge del 16 dicembre 2005[^154] sui revisori;
 - b. è sufficientemente organizzata per effettuare le verifiche; e
-- c. non esercita nessun’altra attività sottoposta all’obbligo di autorizzazione conformemente alle leggi sui mercati finanziari di cui all’articolo 1 capoverso 1 LFINMA[^155] sulla vigilanza dei mercati finanziari.
+- c. non esercita nessun’altra attività sottoposta all’obbligo di autorizzazione conformemente alle leggi sui mercati finanziari di cui all’articolo 1 capoverso 1 della legge del 22 giugno 2007[^155] sulla vigilanza dei mercati finanziari.
 
 <sup>3</sup>
 
@@ -576,7 +575,7 @@ ne danno senza indugio comunicazione all’Ufficio di comunicazione.[^166]
 
 ###### Art. 28[^168] Revoca del riconoscimento
 
-<sup>1</sup> La FINMA non revoca il riconoscimento a un organismo di autodisciplina, fondandosi sull’articolo 37 LFINMA[^169] sulla vigilanza dei mercati finanziari, senza previa comminatoria.
+<sup>1</sup> La FINMA non revoca il riconoscimento a un organismo di autodisciplina, fondandosi sull’articolo 37 della legge del 22 giugno 2007[^169] sulla vigilanza dei mercati finanziari, senza previa comminatoria.
 
 <sup>2</sup> In caso di revoca del riconoscimento a un organismo di autodisciplina, gli intermediari finanziari che gli sono affiliati devono presentare entro due mesi una richiesta di affiliazione a un altro organismo di autodisciplina.[^170]
 
@@ -590,27 +589,27 @@ ne danno senza indugio comunicazione all’Ufficio di comunicazione.[^166]
 
 <sup>1</sup> La FINMA, la CFCG, l’autorità intercantonale, l’Ufficio centrale e l’Ufficio di comunicazione possono scambiarsi tutte le informazioni necessarie all’applicazione della presente legge.[^173]
 
-<sup>2</sup> Se l’Ufficio di comunicazione e gli uffici centrali di polizia giudiziaria della Confederazione ne fanno richiesta, le autorità della Confederazione, dei Cantoni e dei Comuni trasmettono loro tutti i dati di cui necessitano per svolgere le analisi riguardanti la lotta contro il riciclaggio di denaro, i reati preliminari al riciclaggio di denaro, la criminalità organizzata o il finanziamento del terrorismo. Tali dati includono segnatamente informazioni finanziarie, nonché altri dati personali degni di particolare protezione e profili della personalità acquisiti nell’ambito di procedimenti penali, penali amministrativi e amministrativi, ivi compresi i procedimenti pendenti.[^174]
+<sup>2</sup> Se l’Ufficio di comunicazione e gli uffici centrali di polizia giudiziaria della Confederazione ne fanno richiesta, le autorità della Confederazione, dei Cantoni e dei Comuni trasmettono loro tutti i dati di cui necessitano per svolgere le analisi riguardanti la lotta contro il riciclaggio di denaro, i reati preliminari al riciclaggio di denaro, la criminalità organizzata o il finanziamento del terrorismo.[^174] Tali dati includono segnatamente informazioni finanziarie, nonché altri dati personali degni di particolare protezione acquisiti nell’ambito di procedimenti penali, penali amministrativi e amministrativi, compresi i procedimenti pendenti.[^175]
 
-<sup>2bis</sup> L’Ufficio di comunicazione può, in casi specifici, fornire informazioni alle autorità di cui al capoverso 2, sempre che queste utilizzino tali informazioni esclusivamente per la lotta contro il riciclaggio di denaro, i suoi reati preliminari, la criminalità organizzata o il finanziamento del terrorismo. L’articolo 30 capoversi 2–5 si applica per analogia.[^175]
+<sup>2bis</sup> L’Ufficio di comunicazione può, in casi specifici, fornire informazioni alle autorità di cui al capoverso 2, sempre che queste utilizzino tali informazioni esclusivamente per la lotta contro il riciclaggio di denaro, i suoi reati preliminari, la criminalità organizzata o il finanziamento del terrorismo. L’articolo 30 capoversi 2–5 si applica per analogia.[^176]
 
-<sup>2ter</sup> L’Ufficio di comunicazione può trasmettere alle autorità di cui ai capoversi 1 e 2 le informazioni provenienti da uffici di comunicazione esteri unicamente con l’esplicito consenso di questi ultimi e per gli scopi menzionati nel capoverso 2<sup>bis</sup>.[^176]
+<sup>2ter</sup> L’Ufficio di comunicazione può trasmettere alle autorità di cui ai capoversi 1 e 2 le informazioni provenienti da uffici di comunicazione esteri unicamente con l’esplicito consenso di questi ultimi e per gli scopi menzionati nel capoverso 2<sup>bis</sup>.[^177]
 
-<sup>3</sup> L’Ufficio di comunicazione comunica alla FINMA, alla CFCG, all’autorità intercantonale e all’Ufficio centrale le decisioni delle autorità cantonali di perseguimento penale.[^177]
+<sup>3</sup> L’Ufficio di comunicazione comunica alla FINMA, alla CFCG, all’autorità intercantonale e all’Ufficio centrale le decisioni delle autorità cantonali di perseguimento penale.[^178]
 
-###### Art. 29a[^178] Autorità penali
+###### Art. 29a[^179] Autorità penali
 
-<sup>1</sup> Le autorità penali comunicano quanto prima all’Ufficio di comunicazione tutti i procedimenti pendenti relativi agli articoli 260<sup>ter</sup>, 260<sup>quinquies</sup> capoverso 1, 305<sup>bis</sup> e 305<sup>ter</sup> capoverso 1 CP[^179].[^180] Gli inviano quanto prima le loro sentenze e decisioni di non luogo a procedere, con le relative motivazioni.
+<sup>1</sup> Le autorità penali comunicano quanto prima all’Ufficio di comunicazione tutti i procedimenti pendenti relativi agli articoli 260<sup>ter</sup>, 260<sup>quinquies</sup> capoverso 1, 305<sup>bis</sup> e 305<sup>ter</sup> capoverso 1 CP[^180].[^181] Gli inviano quanto prima le loro sentenze e decisioni di non luogo a procedere, con le relative motivazioni.
 
 <sup>2</sup> Le autorità penali comunicano inoltre senza indugio all’Ufficio di comunicazione le decisioni che hanno pronunciato in base alle denunce loro trasmesse dallo stesso.
 
-<sup>2bis</sup> Le autorità penali utilizzano le informazioni trasmesse dall’Ufficio di comunicazione conformemente alle condizioni da esso stabilite nel caso specifico in conformità con l’articolo 29 capoverso 2<sup>ter</sup>.[^181]
+<sup>2bis</sup> Le autorità penali utilizzano le informazioni trasmesse dall’Ufficio di comunicazione conformemente alle condizioni da esso stabilite nel caso specifico in conformità con l’articolo 29 capoverso 2<sup>ter</sup>.[^182]
 
-<sup>3</sup> Le autorità penali possono trasmettere alla FINMA, alla CFCG, all’autorità intercantonale e all’Ufficio centrale tutte le informazioni e tutti i documenti di cui questi necessitano per l’adempimento dei loro compiti, sempreché il procedimento penale non ne sia intralciato.[^182]
+<sup>3</sup> Le autorità penali possono trasmettere alla FINMA, alla CFCG, all’autorità intercantonale e all’Ufficio centrale tutte le informazioni e tutti i documenti di cui questi necessitano per l’adempimento dei loro compiti, sempreché il procedimento penale non ne sia intralciato.[^183]
 
-<sup>4</sup> La FINMA, la CFCG, l’autorità intercantonale e l’Ufficio centrale coordinano gli eventuali interventi nei confronti di un intermediario finanziario con le competenti autorità di perseguimento penale. Consultano le competenti autorità di perseguimento penale prima di un’eventuale trasmissione delle informazioni e dei documenti ricevuti.[^183]
+<sup>4</sup> La FINMA, la CFCG, l’autorità intercantonale e l’Ufficio centrale coordinano gli eventuali interventi nei confronti di un intermediario finanziario con le competenti autorità di perseguimento penale. Consultano le competenti autorità di perseguimento penale prima di un’eventuale trasmissione delle informazioni e dei documenti ricevuti.[^184]
 
-## Sezione 1a:[^184] Collaborazione con gli organismi di vigilanza e gli organismi di autodisciplina
+## Sezione 1a:[^185] Collaborazione con gli organismi di vigilanza e gli organismi di autodisciplina
 
 ###### Art. 29b
 
@@ -622,7 +621,7 @@ ne danno senza indugio comunicazione all’Ufficio di comunicazione.[^166]
 
 ## Sezione 2: Collaborazione con autorità straniere
 
-###### Art. 30[^185] Collaborazione con uffici di comunicazione esteri
+###### Art. 30[^186] Collaborazione con uffici di comunicazione esteri
 
 <sup>1</sup>
 
@@ -638,7 +637,7 @@ L’Ufficio di comunicazione può trasmettere a un ufficio di comunicazione este
 
 L’Ufficio di comunicazione è autorizzato a trasmettere segnatamente le informazioni seguenti:
 
-- a.[^186] il nome dell’intermediario finanziario o del commerciante, a condizione che sia garantito l’anonimato dell’autore della comunicazione o della persona che ha adempiuto l’obbligo d’informare sancito dalla presente legge;
+- a.[^187] il nome dell’intermediario finanziario o del commerciante, a condizione che sia garantito l’anonimato dell’autore della comunicazione o della persona che ha adempiuto l’obbligo d’informare sancito dalla presente legge;
 - b. il nome del titolare del conto, il numero del conto e il saldo del conto;
 - c. l’avente economicamente diritto;
 - d. indicazioni sulle transazioni.
@@ -661,7 +660,7 @@ L’Ufficio di comunicazione può autorizzare l’ufficio di comunicazione ester
 
 <sup>6</sup> L’Ufficio di comunicazione può disciplinare in modo più particolareggiato con gli uffici di comunicazione esteri le modalità di collaborazione.
 
-###### Art. 31[^187] Rifiuto di fornire informazioni
+###### Art. 31[^188] Rifiuto di fornire informazioni
 
 L’Ufficio di comunicazione non dà seguito alla richiesta di un ufficio di comunicazione estero se:
 
@@ -669,41 +668,39 @@ L’Ufficio di comunicazione non dà seguito alla richiesta di un ufficio di com
 - b. per rispondervi è necessario applicare la coercizione processuale o eseguire altre misure e azioni per le quali il diritto svizzero prevede si faccia capo all’assistenza giudiziaria o a un’altra procedura disciplinata da una legge speciale o da un trattato internazionale;
 - c. la richiesta compromette gli interessi nazionali o la sicurezza e l’ordine pubblici.
 
-###### Art. 31a[^188] Disposizioni applicabili della legge federale del 7 ottobre 1994 sugli Uffici centrali di polizia giudiziaria della Confederazione
+###### Art. 31a[^189] Disposizioni applicabili della legge federale del 7 ottobre 1994 sugli Uffici centrali di polizia giudiziaria della Confederazione
 
-Per quanto la presente legge non contenga disposizioni sul trattamento dei dati e l’assistenza amministrativa da parte dell’Ufficio di comunicazione, si applicano per analogia le sezioni 1 e 4 della legge federale del 7 ottobre 1994[^189] sugli Uffici centrali di polizia giudiziaria della Confederazione.
+Per quanto la presente legge non contenga disposizioni sul trattamento dei dati e l’assistenza amministrativa da parte dell’Ufficio di comunicazione, si applicano per analogia le sezioni 1 e 4 della legge federale del 7 ottobre 1994[^190] sugli Uffici centrali di polizia giudiziaria della Confederazione.
 
-###### Art. 32 Collaborazione con autorità estere di perseguimento penale[^190]
+###### Art. 32 Collaborazione con autorità estere di perseguimento penale[^191]
 
-<sup>1</sup> Per l’Ufficio di comunicazione, la collaborazione con le autorità estere di perseguimento penale è disciplinata dall’articolo 13 capoverso 2 della legge federale del 7 ottobre 1994[^191] sugli uffici centrali di polizia giudiziaria della Confederazione.
+<sup>1</sup> Per l’Ufficio di comunicazione, la collaborazione con le autorità estere di perseguimento penale è disciplinata dall’articolo 13 capoverso 2 della legge federale del 7 ottobre 1994[^192] sugli uffici centrali di polizia giudiziaria della Confederazione.
 
-<sup>2</sup> ...[^192]
+<sup>2</sup> ...[^193]
 
-<sup>3</sup> L’Ufficio di comunicazione non è autorizzato a trasmettere ad autorità estere di perseguimento penale il nome della persona che ha trasmesso la comunicazione dell’intermediario finanziario o del commerciante oppure della persona che ha adempiuto l’obbligo d’informare di cui all’articolo 11*a*.[^193]
+<sup>3</sup> L’Ufficio di comunicazione non è autorizzato a trasmettere ad autorità estere di perseguimento penale il nome della persona che ha trasmesso la comunicazione dell’intermediario finanziario o del commerciante oppure della persona che ha adempiuto l’obbligo d’informare di cui all’articolo 11*a*.[^194]
 
 # Capitolo 5: Trattamento di dati personali
 
-###### Art. 33 Principio
+###### Art. 33[^195] Principio
 
-Il trattamento di dati personali è disciplinato dalla legge federale del 19 giugno 1992[^194] sulla protezione dei dati.
+Il trattamento di dati personali è disciplinato dalla legge federale del 25 settembre 2020[^196] sulla protezione dei dati.
 
-###### Art. 34 Collezioni di dati in rapporto con le comunicazioni e le informazioni trasmesse all’Ufficio di comunicazione[^195]
+###### Art. 34 Banche dati e incarti in rapporto con le comunicazioni e le informazioni trasmesse all’Ufficio di comunicazione[^197]
 
-<sup>1</sup> Gli intermediari finanziari tengono collezioni separate di dati che contengono tutti i documenti relativi alla comunicazione di cui all’articolo 9 della presente legge o all’articolo 305<sup>ter</sup> capoverso 2 CP[^196] e alle richieste dell’Ufficio di comunicazione di cui all’articolo 11*a*.[^197]
+<sup>1</sup> Gli intermediari finanziari tengono banche dati o incarti separati che contengono tutti i documenti relativi alle comunicazioni di cui all’articolo 9 della presente legge o all’articolo 305<sup>ter</sup> capoverso 2 CP[^198] e alle richieste dell’Ufficio di comunicazione di cui all’articolo 11*a*.[^199]
 
-<sup>2</sup> Possono trasmettere dati provenienti da tali collezioni unicamente alla FINMA, alla CFCG, all’autorità intercantonale, all’Ufficio centrale, agli organismi di vigilanza, agli organismi di autodisciplina, all’Ufficio di comunicazione e alle autorità di perseguimento penale.[^198]
+<sup>2</sup> Possono trasmettere dati provenienti da tali banche dati e incarti unicamente alla FINMA, alla CFCG, all’autorità intercantonale, all’Ufficio centrale, agli organismi di vigilanza, agli organismi di autodisciplina, all’Ufficio di comunicazione e alle autorità di perseguimento penale.[^200]
 
-<sup>3</sup> Il diritto d’accesso delle persone interessate previsto dall’articolo 8 della legge federale del 19 giugno 1992[^199] sulla protezione dei dati deve essere fatto valere nei confronti dell’Ufficio di comunicazione (art. 35).[^200]
+<sup>3</sup> Il diritto d’accesso delle persone interessate previsto dall’articolo 25 della legge federale del 25 settembre 2020[^201] sulla protezione dei dati deve essere fatto valere nei confronti dell’Ufficio di comunicazione (art. 35).[^202]
 
 <sup>4</sup> I dati devono essere distrutti cinque anni dopo l’avvenuta comunicazione.
 
 ###### Art. 35 Trattamento dei dati da parte dell’Ufficio di comunicazione
 
-<sup>1</sup> Il trattamento di dati personali da parte dell’Ufficio di comunicazione è disciplinato dalla legge federale del 7 ottobre 1994[^201] sugli Uffici centrali di polizia giudiziaria della Confederazione. Il diritto d’accesso dei privati è disciplinato dall’articolo 8 della legge federale del 13 giugno 2008[^202] sui sistemi d’informazione di polizia della Confederazione.[^203]
+<sup>1</sup> Il trattamento di dati personali da parte dell’Ufficio di comunicazione è disciplinato dalla legge federale del 7 ottobre 1994[^203] sugli Uffici centrali di polizia giudiziaria della Confederazione. Il diritto d’accesso dei privati è disciplinato dall’articolo 8 della legge federale del 13 giugno 2008[^204] sui sistemi d’informazione di polizia della Confederazione.[^205]
 
-<sup>2</sup> L’Ufficio di comunicazione può scambiare informazioni con la FINMA, la CFCG, l’autorità intercantonale, l’Ufficio centrale e le autorità di perseguimento penale mediante una procedura di richiamo.[^204]
-
-<sup>2</sup> Lo scambio di informazioni tra l’Ufficio di comunicazione e la FINMA, la CFCG, l’autorità intercantonale di vigilanza e d’esecuzione secondo l’articolo 105 LGD[^205] e le autorità di perseguimento penale può essere effettuato mediante una procedura di richiamo.[^206]
+<sup>2</sup> L’Ufficio di comunicazione può scambiare informazioni con la FINMA, la CFCG, l’autorità intercantonale, l’Ufficio centrale e le autorità di perseguimento penale mediante una procedura di richiamo.[^206]
 
 ###### Art. 35a[^207] Verifica
 
@@ -717,7 +714,7 @@ Per svolgere i suoi compiti, l’Ufficio di comunicazione può verificare, media
 - d. sistema per il trattamento dei dati relativi alla protezione dello Stato;
 - e. sistema di gestione delle persone, degli atti e delle pratiche nel settore dell’assistenza giudiziaria internazionale in materia penale.
 
-<sup>2</sup> L’accesso a ulterior955.0i informazioni è disciplinato dalle disposizioni applicabili a ciascun sistema d’informazione.
+<sup>2</sup> L’accesso a ulteriori informazioni è disciplinato dalle disposizioni applicabili a ciascun sistema d’informazione.
 
 # Capitolo 6: Disposizioni penali e rimedi giuridici
 
@@ -735,7 +732,7 @@ Per svolgere i suoi compiti, l’Ufficio di comunicazione può verificare, media
 
 <sup>1</sup> Il commerciante che viola intenzionalmente l’obbligo di cui all’articolo 15 di incaricare un’impresa di revisione è punito con la multa sino a 100 000 franchi.
 
-## <sup>2</sup> Se ha agito per negligenza, è punito con la multa sino a 10 000 franchi.
+<sup>2</sup> Se ha agito per negligenza, è punito con la multa sino a 10 000 franchi.
 
 ###### Art. 39 e 40[^213]
 
@@ -873,7 +870,7 @@ Data dell’entrata in vigore: 1° aprile 1998[^219]
 [^106]: Nuovo testo giusta l’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
 [^107]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
 [^108]: Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
-[^109]: Nuovo testo giusta l’all. 2 n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^109]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
 [^110]: Nuovo testo giusta l’all. n. II 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
 [^111]: RS 311.0
 [^112]: Nuovo testo giusta il n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
@@ -939,40 +936,40 @@ Data dell’entrata in vigore: 1° aprile 1998[^219]
 [^172]: Introdotto dal n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
 [^173]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
 [^174]: Nuovo testo giusta il n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
-[^175]: Introdotta dal n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
-[^176]: Introdotto dal n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 (RU 2015 1389; FF 2014 563). Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^177]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^178]: Introdotto dal n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
-[^179]: RS 311.0
-[^180]: Nuovo testo giusta l’all. n. II 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
-[^181]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^182]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^175]: Nuovo testo del per. giusta l’all. 1 n. II 95 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^176]: Introdotta dal n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
+[^177]: Introdotto dal n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 (RU 2015 1389; FF 2014 563). Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^178]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^179]: Introdotto dal n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
+[^180]: RS 311.0
+[^181]: Nuovo testo giusta l’all. n. II 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
+[^182]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
 [^183]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^184]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^185]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° nov. 2013 (RU 2013 3493; FF 2012 6199).
-[^186]: Nuovo testo giusta il n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
-[^187]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° nov. 2013 (RU 2013 3493; FF 2012 6199).
-[^188]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° nov. 2013 (RU 2013 3493; FF 2012 6199).
-[^189]: RS 360
-[^190]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° nov. 2013 (RU 2013 3493; FF 2012 6199).
-[^191]: RS 360
-[^192]: Abrogato dal n. I della LF del 21 giu. 2013, con effetto dal 1° nov. 2013 (RU 2013 3493; FF 2012 6199).
-[^193]: Introdotto dal n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria (RU 2009 361; FF 2007 5687). Nuovo testo giusta il n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
-[^194]: RS 235.1
-[^195]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^196]: RS 311.0
-[^197]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^198]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^199]: RS 235.1
-[^200]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^201]: RS 360
-[^202]: RS 361
-[^203]: Nuovo testo giusta l’all. 1 n. 9 della LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
-[^204]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^205]: RS 935.51
-[^206]: Nuovo testo giusta l’all. n. II 8 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
+[^184]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^185]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^186]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° nov. 2013 (RU 2013 3493; FF 2012 6199).
+[^187]: Nuovo testo giusta il n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
+[^188]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° nov. 2013 (RU 2013 3493; FF 2012 6199).
+[^189]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° nov. 2013 (RU 2013 3493; FF 2012 6199).
+[^190]: RS 360
+[^191]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° nov. 2013 (RU 2013 3493; FF 2012 6199).
+[^192]: RS 360
+[^193]: Abrogato dal n. I della LF del 21 giu. 2013, con effetto dal 1° nov. 2013 (RU 2013 3493; FF 2012 6199).
+[^194]: Introdotto dal n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria (RU 2009 361; FF 2007 5687). Nuovo testo giusta il n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
+[^195]: Nuovo testo giusta l’all. 1 n. II 95 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^196]: RS 235.1
+[^197]: Nuovo testo giusta l’all. 2 n. 2 della LF del 19 mar. 2021, in vigore dal 1° set. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^198]: RS 311.0
+[^199]: Nuovo testo giusta l’all. 2 n. 2 della LF del 19 mar. 2021, in vigore dal 1° set. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^200]: Nuovo testo giusta l’all. 2 n. 2 della LF del 19 mar. 2021, in vigore dal 1° set. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^201]: RS 235.1; FF 2020 6695
+[^202]: Nuovo testo giusta l’all. 2 n. 2 della LF del 19 mar. 2021, in vigore dal 1° set. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^203]: RS 360
+[^204]: RS 361
+[^205]: Nuovo testo giusta l’all. 1 n. 9 della LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
+[^206]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
 [^207]: Introdotto dall’all. 1 n. 9 della LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
-[^208]: Nuovo testo giusta l’all. 1 n. 14 della L del 17 giu. 2016 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 600; FF 2014 4929).
+[^208]: Nuovo testo giusta l’all. 1 n. 14 della LF del 17 giu. 2016 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 600; FF 2014 4929).
 [^209]: Abrogato dall’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
 [^210]: Nuovo testo giusta l’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
 [^211]: Abrogato dall’all. n. 12 della L del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).

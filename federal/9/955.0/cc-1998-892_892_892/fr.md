@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892"
 title: "Loi fédérale du 10 octobre 1997 concernant la lutte contre le blanchiment d'argent et le financement du terrorisme (Loi sur le blanchiment d'argent, LBA)"
 short: "LBA"
 lang: "fr"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20230123-fr-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20230901-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>concernant la lutte contre le blanchiment d’argent et le fin
 
 (Loi sur le blanchiment d’argent, LBA)[^1]
 
-du 10 octobre 1997 (État le 23 janvier 2023)
+du 10 octobre 1997 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -215,6 +215,7 @@ Le négociant informe immédiatement le bureau de communication s’il sait ou p
 - a.[^54] ont un rapport avec une des infractions mentionnées aux art. 260<sup>ter</sup> ou 305<sup>bis</sup> CP;
 - b. proviennent d’un crime ou d’un délit fiscal qualifié au sens de l’art. 305<sup>bis</sup>, ch. 1<sup>bis</sup>, CP,
 - c.[^55] sont soumises au pouvoir de disposition d’une organisation criminelle ou terroriste, ou
+
 - d.[^56] servent au financement du terrorisme (art. 260<sup>quinquies</sup>, al. 1, CP).[^57]
 
 <sup>1ter</sup> Dans les communications effectuées en vertu des al. 1 et 1<sup>bis</sup>, le nom de l’intermédiaire financier ou du négociant doit apparaître. En revanche, le nom des employés de l’intermédiaire financier ou du négociant chargés du dossier peut ne pas être mentionné, pour autant que le bureau de communication et l’autorité de poursuite pénale gardent la possibilité de prendre rapidement contact avec eux.[^58]
@@ -577,27 +578,27 @@ Ils préviennent immédiatement le bureau de communication lorsque des soupçons
 
 <sup>1</sup> La FINMA, la CFMJ, l’autorité intercantonale, le bureau central et le bureau de communication peuvent échanger tous les renseignements nécessaires à l’application de la présente loi.[^172]
 
-<sup>2</sup> Si le bureau de communication ou les offices centraux de police criminelle de la Confédération en font la demande, les autorités fédérales, cantonales et communales leur transmettent toutes les données dont ils ont besoin pour effectuer les analyses en relation avec la lutte contre le blanchiment d’argent, les infractions préalables au blanchiment d’argent, la criminalité organisée ou le financement du terrorisme. Ces données comprennent notamment des informations financières ainsi que d’autres données sensibles et profils de la personnalité collectés dans des procédures pénales, pénales administratives ou administratives, y compris dans des procédures pendantes.[^173]
+<sup>2</sup> Si le bureau de communication ou les offices centraux de police criminelle de la Confédération en font la demande, les autorités fédérales, cantonales et communales leur transmettent toutes les données dont ils ont besoin pour effectuer les analyses en relation avec la lutte contre le blanchiment d’argent, les infractions préalables au blanchiment d’argent, la criminalité organisée ou le financement du terrorisme.[^173] Ces données comprennent notamment des informations financières ainsi que d’autres données sensibles collectées dans des procédures pénales, pénales administratives ou administratives, y compris dans des procédures pendantes.[^174]
 
-<sup>2bis</sup> Le bureau de communication peut, au cas par cas, donner des renseignements aux autorités visées à l’al. 2, pour autant qu’ils soient utilisés exclusivement aux fins de la lutte contre le blanchiment d’argent, les infractions préalables au blanchiment d’argent, la criminalité organisée ou le financement du terrorisme. L’art. 30, al. 2 à 5, est applicable par analogie.[^174]
+<sup>2bis</sup> Le bureau de communication peut, au cas par cas, donner des renseignements aux autorités visées à l’al. 2, pour autant qu’ils soient utilisés exclusivement aux fins de la lutte contre le blanchiment d’argent, les infractions préalables au blanchiment d’argent, la criminalité organisée ou le financement du terrorisme. L’art. 30, al. 2 à 5, est applicable par analogie.[^175]
 
-<sup>2ter</sup> Le bureau de communication ne peut transmettre aux autorités visées aux al. 1 et 2 des informations provenant d’un homologue étranger qu’aux fins mentionnées à l’al. 2<sup>bis</sup> et avec l’autorisation expresse de ce dernier.[^175]
+<sup>2ter</sup> Le bureau de communication ne peut transmettre aux autorités visées aux al. 1 et 2 des informations provenant d’un homologue étranger qu’aux fins mentionnées à l’al. 2<sup>bis</sup> et avec l’autorisation expresse de ce dernier.[^176]
 
-<sup>3</sup> Le bureau de communication informe la FINMA, la CFMJ, l’autorité intercantonale et le bureau central des décisions rendues par les autorités cantonales de poursuite pénale.[^176]
+<sup>3</sup> Le bureau de communication informe la FINMA, la CFMJ, l’autorité intercantonale et le bureau central des décisions rendues par les autorités cantonales de poursuite pénale.[^177]
 
-###### Art. 29a[^177] Autorités pénales
+###### Art. 29a[^178] Autorités pénales
 
-<sup>1</sup> Les autorités pénales annoncent sans délai au bureau de communication toutes les procédures pendantes en rapport avec les art. 260<sup>ter</sup>, 260<sup>quinquies</sup>, al. 1, 305<sup>bis</sup> et 305<sup>ter</sup>, al. 1, CP[^178].[^179] Elles lui font parvenir sans délai les jugements et les décisions de non-lieu correspondants, y compris leur motivation.
+<sup>1</sup> Les autorités pénales annoncent sans délai au bureau de communication toutes les procédures pendantes en rapport avec les art. 260<sup>ter</sup>, 260<sup>quinquies</sup>, al. 1, 305<sup>bis</sup> et 305<sup>ter</sup>, al. 1, CP[^179].[^180] Elles lui font parvenir sans délai les jugements et les décisions de non-lieu correspondants, y compris leur motivation.
 
 <sup>2</sup> De plus, elles annoncent sans délai au bureau de communication les décisions qu’elles ont prises sur les dénonciations qu’il leur a adressées.
 
-<sup>2bis</sup> Elles utilisent les informations transmises par le bureau de communication selon les conditions définies par ce dernier au cas par cas, en conformité avec l’art. 29, al. 2<sup>ter</sup>.[^180]
+<sup>2bis</sup> Elles utilisent les informations transmises par le bureau de communication selon les conditions définies par ce dernier au cas par cas, en conformité avec l’art. 29, al. 2<sup>ter</sup>.[^181]
 
-<sup>3</sup> Elles peuvent donner à la FINMA, à la CFMJ, à l’autorité intercantonale et au bureau central les renseignements et les documents nécessaires à l’accomplissement de leur tâche, dans la mesure où la procédure pénale n’est pas entravée.[^181]
+<sup>3</sup> Elles peuvent donner à la FINMA, à la CFMJ, à l’autorité intercantonale et au bureau central les renseignements et les documents nécessaires à l’accomplissement de leur tâche, dans la mesure où la procédure pénale n’est pas entravée.[^182]
 
-<sup>4</sup> La FINMA, la CFMJ, l’autorité intercantonale et le bureau central coordonnent les interventions éventuelles à l’encontre d’un intermédiaire financier avec les autorités de poursuite pénale compétentes. Ils consultent les autorités de poursuite pénale compétentes avant une transmission éventuelle des renseignements et des documents qu’ils ont reçus.[^182]
+<sup>4</sup> La FINMA, la CFMJ, l’autorité intercantonale et le bureau central coordonnent les interventions éventuelles à l’encontre d’un intermédiaire financier avec les autorités de poursuite pénale compétentes. Ils consultent les autorités de poursuite pénale compétentes avant une transmission éventuelle des renseignements et des documents qu’ils ont reçus.[^183]
 
-## Section 1a[^183] Collaboration avec les organismes de surveillance et les organismes d’autorégulation
+## Section 1a[^184] Collaboration avec les organismes de surveillance et les organismes d’autorégulation
 
 ###### Art. 29b
 
@@ -609,7 +610,7 @@ Ils préviennent immédiatement le bureau de communication lorsque des soupçons
 
 ## Section 2 Collaboration avec les autorités étrangères
 
-###### Art. 30[^184] Collaboration avec les homologues étrangers
+###### Art. 30[^185] Collaboration avec les homologues étrangers
 
 <sup>1</sup>
 
@@ -625,7 +626,7 @@ Le bureau de communication peut transmettre à un homologue étranger les donné
 
 Il peut notamment transmettre les informations suivantes:
 
-- a.[^185] le nom de l’intermédiaire financier ou du négociant, dans la mesure où l’anonymat de la personne qui a adressé une communication ou qui a respecté le devoir d’informer visé par la présente loi est garanti;
+- a.[^186] le nom de l’intermédiaire financier ou du négociant, dans la mesure où l’anonymat de la personne qui a adressé une communication ou qui a respecté le devoir d’informer visé par la présente loi est garanti;
 - b. le nom du titulaire du compte, le numéro de compte et le montant des avoirs déposés;
 - c. l’identité des ayants droit économiques;
 - d. des indications sur les transactions.
@@ -648,7 +649,7 @@ Il peut autoriser un homologue étranger à transmettre les informations à des 
 
 <sup>6</sup> Le bureau de communication est habilité à régler les modalités de la collaboration avec ses homologues étrangers.
 
-###### Art. 31[^186] Refus d’informer
+###### Art. 31[^187] Refus d’informer
 
 Le bureau de communication refuse d’informer son homologue étranger:
 
@@ -656,41 +657,41 @@ Le bureau de communication refuse d’informer son homologue étranger:
 - b. si la requête implique l’emploi de moyens de contrainte prévus par le droit de procédure ou la prise d’autres mesures ou actions pour lesquelles le droit suisse exige le dépôt d’une demande d’entraide judiciaire ou une autre procédure réglée par une loi spéciale ou par un accord international;
 - c. si les intérêts nationaux ou la sécurité et l’ordre publics sont compromis.
 
-###### Art. 31a[^187] Dispositions applicables de la loi fédérale du 7 octobre 1994 <br>sur les Offices centraux de police criminelle de la Confédération
+###### Art. 31a[^188] Dispositions applicables de la loi fédérale du 7 octobre 1994 <br>sur les Offices centraux de police criminelle de la Confédération
 
-Les dispositions des sections 1 et 4 de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération[^188] s’appliquent par analogie dans la mesure où la présente loi ne règle pas le traitement des données et l’octroi de l’assistance administrative par le bureau de communication.
+Les dispositions des sections 1 et 4 de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération[^189] s’appliquent par analogie dans la mesure où la présente loi ne règle pas le traitement des données et l’octroi de l’assistance administrative par le bureau de communication.
 
-###### Art. 32 Collaboration avec les autorités de poursuite pénale étrangères[^189]
+###### Art. 32 Collaboration avec les autorités de poursuite pénale étrangères[^190]
 
-<sup>1</sup> La collaboration du bureau de communication avec les autorités étrangères de poursuite pénale est régie par l’art. 13, al. 2, de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération[^190].
+<sup>1</sup> La collaboration du bureau de communication avec les autorités étrangères de poursuite pénale est régie par l’art. 13, al. 2, de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération[^191].
 
-<sup>2</sup> ...[^191]
+<sup>2</sup> ...[^192]
 
-<sup>3</sup> Le bureau de communication n’est pas autorisé à transmettre aux autorités de poursuite pénale étrangères le nom de la personne qui lui a adressé la communication de l’intermédiaire financier ou du négociant ou qui a respecté le devoir d’informer visé à l’art. 11*a*.[^192]
+<sup>3</sup> Le bureau de communication n’est pas autorisé à transmettre aux autorités de poursuite pénale étrangères le nom de la personne qui lui a adressé la communication de l’intermédiaire financier ou du négociant ou qui a respecté le devoir d’informer visé à l’art. 11*a*.[^193]
 
 # Chapitre 5 Traitement des données personnelles
 
-###### Art. 33 Principe
+###### Art. 33[^194] Principes
 
-Le traitement des données personnelles est régi par la loi fédérale du 19 juin 1992 sur la protection des données[^193].
+Le traitement des données personnelles est régi par la loi fédérale du 25 septembre 2020 sur la protection des données[^195].
 
-###### Art. 34 Fichiers en rapport avec les communications et les informations transmises au bureau de communication[^194]
+###### Art. 34 Dossiers et banques de données en rapport avec les communications et les informations transmises au bureau de communication[^196]
 
-<sup>1</sup> Les intermédiaires financiers gèrent des fichiers séparés contenant tous les documents se rapportant aux communications visées à l’art. 9 de la présente loi ou à l’art. 305<sup>ter</sup>, al. 2, CP[^195] ainsi qu’aux demandes du bureau de communication visées à l’art. 11*a*.[^196]
+<sup>1</sup> Les intermédiaires financiers gèrent des dossiers ou des banques de données séparés contenant tous les documents se rapportant aux communications visées à l’art. 9 de la présente loi ou à l’art. 305<sup>ter</sup>, al. 2, CP[^197] ainsi qu’aux demandes du bureau de communication visées à l’art. 11*a*.[^198]
 
-<sup>2</sup> Ils ne peuvent transmettre des données de ces fichiers qu’à la FINMA, à la CFMJ, à l’autorité intercantonale, au bureau central, aux organismes de surveillance, aux organismes d’autorégulation, au bureau de communication et aux autorités de poursuite pénale.[^197]
+<sup>2</sup> Ils ne peuvent transmettre des données de ces dossiers et de ces banques de données qu’à la FINMA, à la CFMJ, à l’autorité intercantonale, au bureau central, aux organismes de surveillance, aux organismes d’autorégulation, au bureau de communication et aux autorités de poursuite pénale.[^199]
 
-<sup>3</sup> Les personnes concernées doivent faire valoir leur droit d’accès au sens de l’art. 8 de la loi fédérale du 19 juin 1992 sur la protection des données[^198] auprès du bureau de communication (art. 35).[^199]
+<sup>3</sup> Les personnes concernées doivent faire valoir leur droit d’accès au sens de l’art. 25 de la loi fédérale du 25 septembre 2020 sur la protection des données[^200] auprès du bureau de communication (art. 35).[^201]
 
 <sup>4</sup> Les données doivent être détruites cinq ans après avoir été communiquées aux autorités compétentes.
 
 ###### Art. 35 Traitement des données par le bureau de communication
 
-<sup>1</sup> Le traitement des données personnelles par le bureau de communication est régi par la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération[^200]. Le droit des particuliers d’obtenir des renseignements est régi par l’art. 8 de la loi fédérale du 13 juin 2008 sur les systèmes d’information de police de la Confédération[^201].[^202]
+<sup>1</sup> Le traitement des données personnelles par le bureau de communication est régi par la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération[^202]. Le droit des particuliers d’obtenir des renseignements est régi par l’art. 8 de la loi fédérale du 13 juin 2008 sur les systèmes d’information de police de la Confédération[^203].[^204]
 
-<sup>2</sup> Le bureau de communication peut échanger des informations avec la FINMA, la CFMJ, l’autorité intercantonale, le bureau central et les autorités de poursuite pénale au moyen d’une procédure d’appel.[^203]
+<sup>2</sup> Le bureau de communication peut échanger des informations avec la FINMA, la CFMJ, l’autorité intercantonale, le bureau central et les autorités de poursuite pénale au moyen d’une procédure d’appel.[^205]
 
-###### Art. 35a[^204] Vérification
+###### Art. 35a[^206] Vérification
 
 <sup>1</sup>
 
@@ -698,7 +699,7 @@ Pour accomplir ses tâches, le bureau de communication peut vérifier en ligne s
 
 - a. index national de police;
 - b. système d’information central sur la migration;
-- c.[^205] casier judiciaire informatique VOSTRA;
+- c.[^207] casier judiciaire informatique VOSTRA;
 - d. système de traitement des données relatives à la protection de l’État;
 - e. système de gestion de personnes, de dossiers et d’affaires dans le cadre de l’entraide judiciaire internationale en matière pénale.
 
@@ -706,41 +707,41 @@ Pour accomplir ses tâches, le bureau de communication peut vérifier en ligne s
 
 # Chapitre 6 Dispositions pénales et voies de droit
 
-###### Art. 36[^206]
+###### Art. 36[^208]
 
-###### Art. 37[^207] Violation de l’obligation de communiquer
+###### Art. 37[^209] Violation de l’obligation de communiquer
 
 <sup>1</sup> Est puni d’une amende de 500 000 francs au plus celui qui, intentionnellement, enfreint l’obligation de communiquer prévue à l’art. 9.
 
 <sup>2</sup> Si l’auteur agit par négligence, il est puni d’une amende de 150 000 francs au plus.
 
-<sup>3</sup> ...[^208]
+<sup>3</sup> ...[^210]
 
-###### Art. 38[^209] Violation de l’obligation de contrôler
+###### Art. 38[^211] Violation de l’obligation de contrôler
 
 <sup>1</sup> Le négociant qui enfreint intentionnellement l’obligation prévue à l’art. 15 de mandater une entreprise de révision est puni d’une amende de 100 000 francs au plus.
 
 <sup>2</sup> S’il agit par négligence, il est puni d’une amende de 10 000 francs au plus.
 
-###### Art. 39 et 40[^210]
+###### Art. 39 et 40[^212]
 
 # Chapitre 7 Dispositions finales
 
-###### Art. 41[^211] Mise en œuvre
+###### Art. 41[^213] Mise en œuvre
 
 <sup>1</sup> Le Conseil fédéral édicte les dispositions nécessaires à la mise en œuvre de la présente loi.
 
-<sup>2</sup> Il peut autoriser la FINMA, la CFMJ, le DFJP et l’OFDF à édicter des dispositions d’exécution dans les domaines de portée restreinte, notamment de nature essentiellement technique.[^212]
+<sup>2</sup> Il peut autoriser la FINMA, la CFMJ, le DFJP et l’OFDF à édicter des dispositions d’exécution dans les domaines de portée restreinte, notamment de nature essentiellement technique.[^214]
 
-###### Art. 42[^213] Dispositions transitoires de la modification du 15 juin 2018
+###### Art. 42[^215] Dispositions transitoires de la modification du 15 juin 2018
 
 <sup>1</sup> Les intermédiaires financiers au sens de l’art. 2, al. 3, qui, au moment de l’entrée en vigueur de la modification du 15 juin 2018, disposent d’une autorisation de la FINMA en vertu de l’art. 14 de l’ancien droit doivent s’affilier à un organisme d’autorégulation reconnu. Ils doivent déposer une demande correspondante dans un délai d’un an à compter de l’entrée en vigueur de cette modification. Ils peuvent poursuivre leur activité jusqu’à ce qu’une décision concernant leur demande soit rendue.
 
-<sup>2</sup> Les dispositions finales de la LCMP[^214] sont applicables aux essayeurs du commerce et aux sociétés de groupe qui sont visés par cette loi.[^215]
+<sup>2</sup> Les dispositions finales de la LCMP[^216] sont applicables aux essayeurs du commerce et aux sociétés de groupe qui sont visés par cette loi.[^217]
 
 ###### Art. 43 Modification du droit en vigueur
 
-...[^216]
+...[^218]
 
 ###### Art. 44 Référendum et entrée en vigueur
 
@@ -748,7 +749,7 @@ Pour accomplir ses tâches, le bureau de communication peut vérifier en ligne s
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> avril 1998[^217]
+Date de l’entrée en vigueur: 1<sup>er</sup> avril 1998[^219]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes. Nouvelle teneur selon le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016 (RO 2015 1389; FF 2014 585).
 [^2]: RS 101
@@ -923,47 +924,49 @@ Date de l’entrée en vigueur: 1<sup>er</sup> avril 1998[^217]
 [^171]: Introduit par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations révisées du Groupe d’action financière, en vigueur depuis le 1er fév. 2009 (RO 2009 361; FF 2007 5919).
 [^172]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
 [^173]: Nouvelle teneur selon le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016 (RO 2015 1389; FF 2014 585).
-[^174]: Introduit par le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016 (RO 2015 1389; FF 2014 585).
-[^175]: Introduit par le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012 (RO 2015 1389; FF 2014 585). Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
-[^176]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
-[^177]: Introduit par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations révisées du Groupe d’action financière, en vigueur depuis le 1er fév. 2009 (RO 2009 361; FF 2007 5919).
-[^178]: RS 311.0
-[^179]: Nouvelle teneur selon l’annexe ch. II 6 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe pour la prévention du terrorisme et de son Protocole additionnel et concernant le renforcement des normes pénales contre le terrorisme et le crime organisé, en vigueur depuis le 1er juil. 2021 (RO 2021 360; FF 2018 6469).
-[^180]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
-[^181]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
+[^174]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 95 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^175]: Introduit par le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016 (RO 2015 1389; FF 2014 585).
+[^176]: Introduit par le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012 (RO 2015 1389; FF 2014 585). Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
+[^177]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
+[^178]: Introduit par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations révisées du Groupe d’action financière, en vigueur depuis le 1er fév. 2009 (RO 2009 361; FF 2007 5919).
+[^179]: RS 311.0
+[^180]: Nouvelle teneur selon l’annexe ch. II 6 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe pour la prévention du terrorisme et de son Protocole additionnel et concernant le renforcement des normes pénales contre le terrorisme et le crime organisé, en vigueur depuis le 1er juil. 2021 (RO 2021 360; FF 2018 6469).
+[^181]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
 [^182]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
-[^183]: Introduite par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
-[^184]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3493; FF 2012 6449).
-[^185]: Nouvelle teneur selon le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016 (RO 2015 1389; FF 2014 585).
-[^186]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3493; FF 2012 6449).
-[^187]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3493; FF 2012 6449).
-[^188]: RS 360
-[^189]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3493; FF 2012 6449).
-[^190]: RS 360
-[^191]: Abrogé par le ch. I de la LF du 21 juin 2013, avec effet au 1er nov. 2013 (RO 2013 3493; FF 2012 6449).
-[^192]: Introduit par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations révisées du Groupe d’action financière (RO 2009 361; FF 2007 5919). Nouvelle teneur selon le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016 (RO 2015 1389; FF 2014 585).
-[^193]: RS 235.1
-[^194]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
-[^195]: RS 311.0
-[^196]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
-[^197]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
-[^198]: RS 235.1
-[^199]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
-[^200]: RS 360
-[^201]: RS 361
-[^202]: Nouvelle teneur selon l’annexe 1 ch. 9 de la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
-[^203]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
-[^204]: Introduit par l’annexe 1 ch. 9 de la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
-[^205]: Nouvelle teneur selon l’annexe 1 ch. 14 de la L du 17 juin 2016 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 600; FF 2014 5525).
-[^206]: Abrogé par l’annexe ch. 17 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-[^207]: Nouvelle teneur selon l’annexe ch. 17 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-[^208]: Abrogé par l’annexe ch. 12 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^209]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
-[^210]: Abrogés par l’annexe ch. 17 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-[^211]: Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations révisées du Groupe d’action financière, en vigueur depuis le 1er janv. 2010 (RO 2009 361 6401; FF 2007 5919).
-[^212]: Nouvelle teneur selon l’annexe 2 ch. 1 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
-[^213]: Nouvelle teneur selon l’annexe ch. II 15 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^214]: RS 941.31
-[^215]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 656; FF 2019 5237).
-[^216]: La mod. peut être consultée au RO 1998 892.
-[^217]: ACF du 16 mars 1998
+[^183]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
+[^184]: Introduite par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
+[^185]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3493; FF 2012 6449).
+[^186]: Nouvelle teneur selon le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016 (RO 2015 1389; FF 2014 585).
+[^187]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3493; FF 2012 6449).
+[^188]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3493; FF 2012 6449).
+[^189]: RS 360
+[^190]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3493; FF 2012 6449).
+[^191]: RS 360
+[^192]: Abrogé par le ch. I de la LF du 21 juin 2013, avec effet au 1er nov. 2013 (RO 2013 3493; FF 2012 6449).
+[^193]: Introduit par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations révisées du Groupe d’action financière (RO 2009 361; FF 2007 5919). Nouvelle teneur selon le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016 (RO 2015 1389; FF 2014 585).
+[^194]: Nouvelle teneur selon l’annexe 1 ch. II 95 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^195]: RS 235.1
+[^196]: Nouvelle teneur selon l’annexe 2 ch. 2 de la LF du 19 mars 2021, en vigueur depuis le 1er sept. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
+[^197]: RS 311.0
+[^198]: Nouvelle teneur selon l’annexe 2 ch. 2 de la LF du 19 mars 2021, en vigueur depuis le 1er sept. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
+[^199]: Nouvelle teneur selon l’annexe 2 ch. 2 de la LF du 19 mars 2021, en vigueur depuis le 1er sept. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
+[^200]: RS 235.1; FF 2020 7397
+[^201]: Nouvelle teneur selon l’annexe 2 ch. 2 de la LF du 19 mars 2021, en vigueur depuis le 1er sept. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
+[^202]: RS 360
+[^203]: RS 361
+[^204]: Nouvelle teneur selon l’annexe 1 ch. 9 de la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
+[^205]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
+[^206]: Introduit par l’annexe 1 ch. 9 de la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
+[^207]: Nouvelle teneur selon l’annexe 1 ch. 14 de la L du 17 juin 2016 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 600; FF 2014 5525).
+[^208]: Abrogé par l’annexe ch. 17 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+[^209]: Nouvelle teneur selon l’annexe ch. 17 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+[^210]: Abrogé par l’annexe ch. 12 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^211]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
+[^212]: Abrogés par l’annexe ch. 17 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+[^213]: Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations révisées du Groupe d’action financière, en vigueur depuis le 1er janv. 2010 (RO 2009 361 6401; FF 2007 5919).
+[^214]: Nouvelle teneur selon l’annexe 2 ch. 1 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
+[^215]: Nouvelle teneur selon l’annexe ch. II 15 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^216]: RS 941.31
+[^217]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 656; FF 2019 5237).
+[^218]: La mod. peut être consultée au RO 1998 892.
+[^219]: ACF du 16 mars 1998

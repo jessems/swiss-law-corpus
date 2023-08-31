@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892"
 title: "Federal Act of 10 October 1997 on Combating Money Laundering and Terrorist Financing in the Financial Sector (Anti-Money Laundering Act, AMLA)"
 short: "AMLA"
 lang: "en"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20230123/en/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20230123-en-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20230901/en/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20230901-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on Combating Money Laundering and<br>Terrorist Financing
 
 (Anti-Money Laundering Act, AMLA)<sup>[^1]</sup>
 
-of 10 October 1997 (Status as of 23 January 2023)
+of 10 October 1997 (Status as of 1 September 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -579,27 +579,27 @@ They shall immediately submit a report to the Reporting Office if they have reas
 
 <sup>1</sup> FINMA, the FGB, the intercantonal authority, the Central Office and the Reporting Office may provide each other with any information they require for the application of this Act.[^173]
 
-<sup>2</sup> The federal, cantonal and communal authorities shall if requested by the Reporting Office or the central offices of the Federal Criminal Police pass on to the Reporting Office or the said central offices all the data required for the analyses in relation to combating money laundering, its predicate offences, organised crime or the financing of terrorism. The data include in particular financial information and other sensitive personal data and personality profiles obtained in criminal, administrative criminal and administrative proceedings, including those from pending proceedings.[^174]
+<sup>2</sup> The federal, cantonal and communal authorities shall if requested by the Reporting Office or the central offices of the Federal Criminal Police pass on to the Reporting Office or the said central offices all the data required for the analyses in relation to combating money laundering, its predicate offences, organised crime or the financing of terrorism.[^174] The data include in particular financial information and other sensitive personal data obtained in criminal, administrative criminal and administrative proceedings, including those from pending proceedings.[^175]
 
-<sup>2bis</sup> The Reporting Office may provide, on a case-by-case basis, the authorities referred to in paragraph 2 with information in individual cases provided the authorities use the information exclusively for combating money laundering, its predicate offences, organised crime or the financing of terrorism. Article 30 paragraphs 2–5 applies by analogy.[^175]
+<sup>2bis</sup> The Reporting Office may provide, on a case-by-case basis, the authorities referred to in paragraph 2 with information in individual cases provided the authorities use the information exclusively for combating money laundering, its predicate offences, organised crime or the financing of terrorism. Article 30 paragraphs 2–5 applies by analogy.[^176]
 
-<sup>2ter</sup> The Reporting Office may only pass on information from foreign reporting offices with their express consent to the authorities referred to in paragraphs 1 and 2 for the purposes specified in paragraph 2<sup>bis</sup>.[^176]
+<sup>2ter</sup> The Reporting Office may only pass on information from foreign reporting offices with their express consent to the authorities referred to in paragraphs 1 and 2 for the purposes specified in paragraph 2<sup>bis</sup>.[^177]
 
-<sup>3</sup> The Reporting Office shall inform FINMA, the FGB, the intercantonal authority and the Central Office of the decisions of the cantonal prosecution authorities.[^177]
+<sup>3</sup> The Reporting Office shall inform FINMA, the FGB, the intercantonal authority and the Central Office of the decisions of the cantonal prosecution authorities.[^178]
 
-###### Art. 29a[^178] Prosecution authorities
+###### Art. 29a[^179] Prosecution authorities
 
-<sup>1</sup> The prosecution authorities shall notify the Reporting Office without delay of any pending proceedings connected with Articles 260<sup>ter</sup>, 260<sup>quinquies</sup> paragraph 1, 305<sup>bis</sup> and 305<sup>ter</sup> paragraph 1 SCC[^179].[^180] They shall provide the Reporting Office without delay with judgements and decisions on the closure of proceedings, including the grounds therefor.
+<sup>1</sup> The prosecution authorities shall notify the Reporting Office without delay of any pending proceedings connected with Articles 260<sup>ter</sup>, 260<sup>quinquies</sup> paragraph 1, 305<sup>bis</sup> and 305<sup>ter</sup> paragraph 1 SCC[^180].[^181] They shall provide the Reporting Office without delay with judgements and decisions on the closure of proceedings, including the grounds therefor.
 
 <sup>2</sup> They shall also notify the Reporting Office without delay of rulings that they have issued on the basis of a report from the Reporting Office.
 
-<sup>2bis</sup> They shall use the information passed on by the Reporting Office in accordance with the conditions laid down by the Reporting Office in each individual case in accordance with Article 29 paragraph 2<sup>ter</sup>.[^181]
+<sup>2bis</sup> They shall use the information passed on by the Reporting Office in accordance with the conditions laid down by the Reporting Office in each individual case in accordance with Article 29 paragraph 2<sup>ter</sup>.[^182]
 
-<sup>3</sup> They may provide FINMA, the FGB, the intercantonal authority and the Central Office with all the information and documents they request in the course of performing their task, provided that this is not prejudicial to the criminal proceedings.[^182]
+<sup>3</sup> They may provide FINMA, the FGB, the intercantonal authority and the Central Office with all the information and documents they request in the course of performing their task, provided that this is not prejudicial to the criminal proceedings.[^183]
 
-<sup>4</sup> FINMA, the FGB, the intercantonal authority and the Central Office shall coordinate any interventions in relation to a financial intermediary with the competent prosecution authorities. They shall consult the competent prosecution authorities before passing on any information or documents received.[^183]
+<sup>4</sup> FINMA, the FGB, the intercantonal authority and the Central Office shall coordinate any interventions in relation to a financial intermediary with the competent prosecution authorities. They shall consult the competent prosecution authorities before passing on any information or documents received.[^184]
 
-## Section 1a[^184] Cooperation with Supervisory Organisations and Self-Regulatory Organisations
+## Section 1a[^185] Cooperation with Supervisory Organisations and Self-Regulatory Organisations
 
 ###### Art. 29b
 
@@ -611,7 +611,7 @@ They shall immediately submit a report to the Reporting Office if they have reas
 
 ## Section 2 Cooperation with Foreign Authorities
 
-###### Art. 30[^185] Cooperation with foreign reporting offices
+###### Art. 30[^186] Cooperation with foreign reporting offices
 
 <sup>1</sup>
 
@@ -627,7 +627,7 @@ The Reporting Office may pass on the personal data and other information that ar
 
 It may pass on the following information in particular:
 
-- [tab] a.[^186]the name of the financial intermediary or the dealer, provided the anonymity is preserved of the person making the report or who has complied with a duty to provide information under this Act;
+- [tab] a.[^187]the name of the financial intermediary or the dealer, provided the anonymity is preserved of the person making the report or who has complied with a duty to provide information under this Act;
 - b. account holders, account numbers and account balances;
 - c. beneficial owners;
 - d. details of transactions.
@@ -650,7 +650,7 @@ The Reporting Office may consent to information being passed on by the foreign r
 
 <sup>6</sup> The Reporting Office is entitled to make more detailed arrangements on the modalities of cooperation with foreign reporting offices.
 
-###### Art. 31[^187] Refusal to provide information
+###### Art. 31[^188] Refusal to provide information
 
 A request for information from a foreign reporting office shall not be granted if:
 
@@ -658,41 +658,41 @@ A request for information from a foreign reporting office shall not be granted i
 - b. the request requires the application of procedural compulsion or other measures or acts for which Swiss law stipulates mutual assistance procedures or another procedure regulated in special legislation or an international treaty;
 - c. national interests or public security and order will be prejudiced.
 
-###### Art. 31a[^188] Applicable provisions of the Federal Act of 7 October 1994 on Central Offices of the Federal Criminal Police
+###### Art. 31a[^189] Applicable provisions of the Federal Act of 7 October 1994 on Central Offices of the Federal Criminal Police
 
-Unless this Act provides otherwise in relation to data processing and administrative assistance provided by the Reporting Office, the first and fourth sections of the Federal Act of 7 October 1994[^189] on the Central Offices of the Federal Criminal Police apply by analogy.
+Unless this Act provides otherwise in relation to data processing and administrative assistance provided by the Reporting Office, the first and fourth sections of the Federal Act of 7 October 1994[^190] on the Central Offices of the Federal Criminal Police apply by analogy.
 
-###### Art. 32 Cooperation with foreign prosecution authorities[^190]
+###### Art. 32 Cooperation with foreign prosecution authorities[^191]
 
-<sup>1</sup> The cooperation of the Reporting Office with foreign prosecution authorities is governed by Article 13 paragraph 2 of the Federal Act of 7 October 1994[^191] on the Central Offices of the Federal Criminal Police.
+<sup>1</sup> The cooperation of the Reporting Office with foreign prosecution authorities is governed by Article 13 paragraph 2 of the Federal Act of 7 October 1994[^192] on the Central Offices of the Federal Criminal Police.
 
-<sup>2</sup> ...[^192]
+<sup>2</sup> ...[^193]
 
-<sup>3</sup> The name of the person who made the report on behalf of the financial intermediary or the dealer or who complied with the duty to provide information under Article 11*a* may not be passed on by the Reporting Office to foreign prosecution authorities.[^193]
+<sup>3</sup> The name of the person who made the report on behalf of the financial intermediary or the dealer or who complied with the duty to provide information under Article 11*a* may not be passed on by the Reporting Office to foreign prosecution authorities.[^194]
 
 # Chapter 5 Processing of Personal Data
 
-###### Art. 33 Principle
+###### Art. 33[^195] Principle
 
-The processing of personal data is governed by the Federal Act of 19 June 1992[^194] on Data Protection.
+The processing of personal data is governed by the Data Protection Act of 25 September 2020[^196].
 
-###### Art. 34 Data collections in connection with the reports and the information submitted to the Reporting Office[^195]
+###### Art. 34 Databases and files in connection with the reports and the information submitted to the Reporting Office[^197]
 
-<sup>1</sup> Financial intermediaries must maintain separate data collections containing all documentation relating to reports made in accordance with Article 9 of this Act or Article 305<sup>ter</sup> paragraph 2 of the SCC[^196] and to enquiries made by the Reporting Office in accordance with Article 11*a*.[^197]
+<sup>1</sup> Financial intermediaries must maintain separate databases and files containing all documentation relating to reports made in accordance with Article 9 of this Act or Article 305<sup>ter</sup> paragraph 2 of the SCC[^198] and to enquiries made by the Reporting Office in accordance with Article 11*a*.[^199]
 
-<sup>2</sup> They may pass on data from these data collections solely to FINMA, the FGB, the intercantonal authority, the Central Office, supervisory organisations, self-regulatory organisations, the Reporting Office and the prosecution authorities.[^198]
+<sup>2</sup> They may pass on data from these databases and files solely to FINMA, the FGB, the intercantonal authority, the Central Office, supervisory organisations, self-regulatory organisations, the Reporting Office and the prosecution authorities.[^200]
 
-<sup>3</sup> The right to information of persons concerned in accordance with Article 8 of the Federal Act of 19 June 1992[^199] on Data Protection must be asserted vis-à-vis the Reporting Office (Art. 35).[^200]
+<sup>3</sup> The right to information of data subjects in accordance with Article 25 of the Data Protection Act of 25 September 2020[^201] on must be asserted vis-à-vis the Reporting Office (Art. 35).[^202]
 
 <sup>4</sup> The data must be destroyed five years after the report is filed.
 
 ###### Art. 35 Processing by the Reporting Office
 
-<sup>1</sup> The processing of personal data by the Reporting Office is governed by the Federal Act of 7 October 1994[^201] on the Central Offices of the Federal Criminal Police. The right of private individuals to information is governed by Article 8 of the Federal Act of 13 June 2008[^202] on Federal Police Information Systems.[^203]
+<sup>1</sup> The processing of personal data by the Reporting Office is governed by the Federal Act of 7 October 1994[^203] on the Central Offices of the Federal Criminal Police. The right of private individuals to information is governed by Article 8 of the Federal Act of 13 June 2008[^204] on Federal Police Information Systems.[^205]
 
-<sup>2</sup> The Reporting Office may exchange information with FINMA, the FGB, the intercantonal authority, the Central Office and the prosecution authorities via remote access.[^204]
+<sup>2</sup> The Reporting Office may exchange information with FINMA, the FGB, the intercantonal authority, the Central Office and the prosecution authorities via remote access.[^206]
 
-###### Art. 35a[^205] Verification
+###### Art. 35a[^207] Verification
 
 <sup>1</sup>
 
@@ -700,7 +700,7 @@ In order to fulfil its duties, the Reporting Office may by means of a computeris
 
 - a. the National Police Index;
 - b. the Central Migration Information System;
-- c.[^206] the Register of Criminal Records Information System VOSTRA;
+- c.[^208] the Register of Criminal Records Information System VOSTRA;
 - d. the State Security Information System;
 - e. the person, file and case management system used in the field of mutual assistance in criminal matters.
 
@@ -708,37 +708,37 @@ In order to fulfil its duties, the Reporting Office may by means of a computeris
 
 # Chapter 6 Criminal Provisions and Procedure
 
-###### Art. 36[^207]
+###### Art. 36[^209]
 
-###### Art. 37[^208] Violation of the duty to report
+###### Art. 37[^210] Violation of the duty to report
 
 <sup>1</sup> Any person who fails to comply with the duty to report in terms of Article 9 shall be liable to a fine not exceeding 500,000 francs.
 
 <sup>2</sup> If the offender acts through negligence, he or she shall be liable to a fine not exceeding 150,000 francs.
 
-<sup>3</sup> ...[^209]
+<sup>3</sup> ...[^211]
 
-###### Art. 38[^210] Violation of the duty to verify
+###### Art. 38[^212] Violation of the duty to verify
 
 <sup>1</sup> Any dealer that wilfully violates the duty under Article 15 to appoint an audit firm shall be liable to a fine not exceeding 100,000 francs.
 
 <sup>2</sup> If the dealer acts through negligence, it shall be liable to a fine not exceeding 10,000 francs.
 
-###### Art. 39 and 40[^211]
+###### Art. 39 and 40[^213]
 
 # Chapter 7 Final Provisions
 
-###### Art. 41[^212] Implementation
+###### Art. 41[^214] Implementation
 
 <sup>1</sup> The Federal Council shall issue the provisions required for the implementation of this Act.
 
-<sup>2</sup> It may authorise FINMA, the FGB, the FDJP and the FOCBS to issue implementing provisions on matters of limited scope and in particular on matters of a primarily technical nature.[^213]
+<sup>2</sup> It may authorise FINMA, the FGB, the FDJP and the FOCBS to issue implementing provisions on matters of limited scope and in particular on matters of a primarily technical nature.[^215]
 
-###### Art. 42[^214] Transitional provision to the Amendment of 15 June 2018
+###### Art. 42[^216] Transitional provision to the Amendment of 15 June 2018
 
 <sup>1</sup> Financial intermediaries as defined in Article 2 paragraph 3 which at the time of the entry into force of the amendment to this Act of 15 June 2018 have FINMA authorisation in accordance with Article 14 must join a recognised self-regulatory organisation. They must submit their request within one year. They may continue to perform their activity until a decision has been made concerning their request.
 
-<sup>2</sup> The final provisions of the PMCA[^215] apply to trade assayers and group companies subject to the PMCA.[^216]
+<sup>2</sup> The final provisions of the PMCA[^217] apply to trade assayers and group companies subject to the PMCA.[^218]
 
 ###### Art. 43 Amendment of current legislation
 
@@ -750,7 +750,7 @@ Relevant to the French Text only
 
 <sup>2</sup> The Federal Council determines the date on which this Act comes into force.
 
-Commencement Date: 1 April 1998[^217]
+Commencement Date: 1 April 1998[^219]
 
 [^1]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
 [^2]: SR 101
@@ -926,46 +926,48 @@ Commencement Date: 1 April 1998[^217]
 [^172]: Inserted by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361; BBl 2007 6269).
 [^173]: Amended by No I of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
 [^174]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^175]: Inserted by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^176]: Inserted by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force (AS 2015 1389; BBl 2014 605). Amended by No I of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^177]: Amended by No I of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^178]: Inserted by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361; BBl 2007 6269).
-[^179]: SR 311.0
-[^180]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
-[^181]: Inserted by No I of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^182]: Amended by No I of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^175]: Second sentence amended by Annex 1 No II 95 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^176]: Inserted by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^177]: Inserted by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force (AS 2015 1389; BBl 2014 605). Amended by No I of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^178]: Amended by No I of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^179]: Inserted by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361; BBl 2007 6269).
+[^180]: SR 311.0
+[^181]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^182]: Inserted by No I of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
 [^183]: Amended by No I of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^184]: Inserted by No I of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^185]: Amended by No I of the FA of 21 June 2013, in force since 1 Nov. 2013 (AS 2013 3493; BBl 2012 6941).
-[^186]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^187]: Amended by No I of the FA of 21 June 2013, in force since 1 Nov. 2013 (AS 2013 3493; BBl 2012 6941).
-[^188]: Inserted by No I of the FA of 21 June 2013, in force since 1 Nov. 2013 (AS 2013 3493; BBl 2012 6941).
-[^189]: SR 360
-[^190]: Amended by No I of the FA of 21 June 2013, in force since 1 Nov. 2013 (AS 2013 3493; BBl 2012 6941).
-[^191]: SR 360
-[^192]: Repealed by No I of the FA of 21 June 2013, with effect from 1 Nov. 2013 (AS 2013 3493; BBl 2012 6941).
-[^193]: Inserted by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force (AS 2009 361; BBl 2007 6269). Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^194]: SR 235.1
-[^195]: Amended by No I of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^196]: SR 311.0
-[^197]: Amended by No I of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^198]: Amended by No I of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^199]: SR 235.1
-[^200]: Amended by No I of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^201]: SR 360
-[^202]: SR 361
-[^203]: Amended by Annex 1 No 9 of the FA of 13 June 2008 on Federal Police Information Systems, in force since 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
-[^204]: Amended by No I of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^205]: Inserted by Annex 1 No 9 of the FA of 13 June 2008 on Federal Police Information Systems, in force since 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
-[^206]: Amended by Annex 1 No 14 of the Criminal Records Register Act of 17 June 2016, in force since 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
-[^207]: Repealed by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^208]: Amended by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^209]: Repealed by Annex No 12 of the Financial Market Infrastructure Act of 19 June 2015, with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^210]: Amended by No I of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^211]: Repealed by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^212]: Amended by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Jan. 2010 (AS 2009 361 6401; BBl 2007 6269).
-[^213]: Amended by Annex 2 No 1 of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^214]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^215]: SR 941.31
-[^216]: Inserted by No I of the FA of 19 March 2021, in force since 1 Jan. 2022 (AS 2021 656; BBl 2019 5451).
-[^217]: FCD of 16 March 1998.
+[^184]: Amended by No I of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^185]: Inserted by No I of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^186]: Amended by No I of the FA of 21 June 2013, in force since 1 Nov. 2013 (AS 2013 3493; BBl 2012 6941).
+[^187]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^188]: Amended by No I of the FA of 21 June 2013, in force since 1 Nov. 2013 (AS 2013 3493; BBl 2012 6941).
+[^189]: Inserted by No I of the FA of 21 June 2013, in force since 1 Nov. 2013 (AS 2013 3493; BBl 2012 6941).
+[^190]: SR 360
+[^191]: Amended by No I of the FA of 21 June 2013, in force since 1 Nov. 2013 (AS 2013 3493; BBl 2012 6941).
+[^192]: SR 360
+[^193]: Repealed by No I of the FA of 21 June 2013, with effect from 1 Nov. 2013 (AS 2013 3493; BBl 2012 6941).
+[^194]: Inserted by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force (AS 2009 361; BBl 2007 6269). Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^195]: Amended by Annex 1 No II 95 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^196]: SR 235.1
+[^197]: Amended by Annex 2 No 2 of the FA of 19 March 2021, in force since 1 Sept. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^198]: SR 311.0
+[^199]: Amended by Annex 2 No 2 of the FA of 19 March 2021, in force since 1 Sept. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^200]: Amended by Annex 2 No 2 of the FA of 19 March 2021, in force since 1 Sept. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^201]: SR 235.1
+[^202]: Amended by Annex 2 No 2 of the FA of 19 March 2021, in force since 1 Sept. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^203]: SR 360
+[^204]: SR 361
+[^205]: Amended by Annex 1 No 9 of the FA of 13 June 2008 on Federal Police Information Systems, in force since 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
+[^206]: Amended by No I of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^207]: Inserted by Annex 1 No 9 of the FA of 13 June 2008 on Federal Police Information Systems, in force since 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
+[^208]: Amended by Annex 1 No 14 of the Criminal Records Register Act of 17 June 2016, in force since 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^209]: Repealed by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^210]: Amended by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^211]: Repealed by Annex No 12 of the Financial Market Infrastructure Act of 19 June 2015, with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^212]: Amended by No I of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^213]: Repealed by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^214]: Amended by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Jan. 2010 (AS 2009 361 6401; BBl 2007 6269).
+[^215]: Amended by Annex 2 No 1 of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^216]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^217]: SR 941.31
+[^218]: Inserted by No I of the FA of 19 March 2021, in force since 1 Jan. 2022 (AS 2021 656; BBl 2019 5451).
+[^219]: FCD of 16 March 1998.
