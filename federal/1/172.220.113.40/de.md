@@ -4,8 +4,8 @@ sr: "172.220.113.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/747"
 title: "Verordnung des ETH-Rates vom 18. September 2003 über die Professorinnen und Professoren der Eidgenössischen Technischen Hochschulen (Professorenverordnung ETH)"
 lang: "de"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20220801/de/xml/fedlex-data-admin-ch-eli-cc-2003-747-20220801-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2003-747-20230901-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des ETH-Rates <br>über die Professorinnen und Professoren <br>der Ei
 
 (Professorenverordnung ETH)
 
-vom 18. September 2003 (Stand am 1. August 2022)
+vom 18. September 2003 (Stand am 1. September 2023)
 
 vom Bundesrat genehmigt am 26. November 2003
 
@@ -477,27 +477,27 @@ Sie haben offen zu legen:
 
 # 8. Abschnitt: Schutz von Personen- und Gesundheitsdaten
 
-###### Art. 33
+###### Art. 33[^72]
 
-Für den Schutz von Personen- und Gesundheitsdaten sind die Artikel 59–61 PVO-ETH[^72] anwendbar.
+Für den Schutz von Personen- und Gesundheitsdaten gilt die Personendatenschutzverordnung ETH-Bereich vom 8. Dezember 2022[^73].
 
 # 9. Abschnitt: Verfahrensbestimmungen
 
 ###### Art. 34 Verjährung
 
-Die Verjährungsfristen für Ansprüche aus dem Arbeitsverhältnis richten sich nach den Artikeln 127 und 128 des Obligationenrechts[^73].
+Die Verjährungsfristen für Ansprüche aus dem Arbeitsverhältnis richten sich nach den Artikeln 127 und 128 des Obligationenrechts[^74].
 
 ###### Art. 35 Interne Beschwerde
 
 <sup>1</sup> Verfügungen von Organen der ETH unterliegen der Beschwerde an die ETH-Beschwerdekommission.
 
-<sup>2</sup> Gegen Verfügungen des ETH-Rates und Entscheide der ETH-Beschwerdekommission kann Beschwerde beim Bundesverwaltungsgericht geführt werden.[^74]
+<sup>2</sup> Gegen Verfügungen des ETH-Rates und Entscheide der ETH-Beschwerdekommission kann Beschwerde beim Bundesverwaltungsgericht geführt werden.[^75]
 
-<sup>3</sup> Das Verfahren richtet sich nach dem Bundesgesetz vom 20. Dezember 1968[^75] über das Verwaltungsverfahren.
+<sup>3</sup> Das Verfahren richtet sich nach dem Bundesgesetz vom 20. Dezember 1968[^76] über das Verwaltungsverfahren.
 
-###### Art. 36[^76] Verletzung arbeitsrechtlicher Pflichten
+###### Art. 36[^77] Verletzung arbeitsrechtlicher Pflichten
 
-Bei Verletzung arbeitsrechtlicher Pflichten finden die Artikel 58–58*b* PVO-ETH[^77] Anwendung.
+Bei Verletzung arbeitsrechtlicher Pflichten finden die Artikel 58–58*b* PVO-ETH[^78] Anwendung.
 
 # 10. Abschnitt: Übergangsbestimmungen
 
@@ -507,7 +507,7 @@ Bei Verletzung arbeitsrechtlicher Pflichten finden die Artikel 58–58*b* PVO-ET
 
 <sup>2</sup> Der ETH-Rat unterbreitet auf Antrag der Präsidentin oder des Präsidenten der ETH den ordentlichen und ausserordentlichen Professorinnen und Professoren sowie den Assistenzprofessorinnen und Assistenzprofessoren bis zum 15. Januar 2004 einen schriftlichen Arbeitsvertrag nach Artikel 8 BPG und setzt für die Unterzeichnung eine Frist von mindestens zwei Monaten.
 
-<sup>3</sup> Kommt bis zum 30. Juni 2004 kein schriftlicher Arbeitsvertrag nach Artikel 7 zu Stande, so beendigt der ETH-Rat das Arbeitsverhältnis vor dem 31. Dezember 2004 spätestens auf den 30. Juni 2005 durch schriftlichen Auflösungsvertrag oder durch Verfügung. Artikel 13 findet keine Anwendung.[^78]
+<sup>3</sup> Kommt bis zum 30. Juni 2004 kein schriftlicher Arbeitsvertrag nach Artikel 7 zu Stande, so beendigt der ETH-Rat das Arbeitsverhältnis vor dem 31. Dezember 2004 spätestens auf den 30. Juni 2005 durch schriftlichen Auflösungsvertrag oder durch Verfügung. Artikel 13 findet keine Anwendung.[^79]
 
 ###### Art. 38 Weitergeltung des alten Rechts
 
@@ -525,7 +525,7 @@ Für ordentliche und ausserordentliche Professorinnen und Professoren, die am 31
 
 Bei der Berechnung der erlaubten Maximaldauer der Anstellung der Assistenzprofessorinnen und Assistenzprofessoren wird die Dauer des bisherigen Dienstverhältnisses angerechnet.
 
-###### Art. 40a[^79] Übergangsbestimmung zur Änderung vom 29. Juni 2005
+###### Art. 40a[^80] Übergangsbestimmung zur Änderung vom 29. Juni 2005
 
 <sup>1</sup> Die Präsidentin oder der Präsident der ETH bestimmt den Zeitpunkt der Anwendung der Artikel 4*a* und 17. Spätester Zeitpunkt ist der 1. Januar 2008.
 
@@ -571,7 +571,7 @@ Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 [^32]: Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4811).
 [^33]: Fassung gemäss Ziff. III der V des ETH-Rates vom 12. Dez. 2019, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Jan. 2020 (AS 2020 3617).
 [^34]: Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4811).
-[^35]: Eingefügt durch Ziff. I der V des ETH-Rates vom 10. März 2022, vom BR genehmigt am 29. Juni 2022 und in Kraft seit 1. Aug. 2022 (AS 2022 398).
+[^35]: Fassung gemäss Ziff. I der V des ETH-Rates vom 10. März 2022, vom BR genehmigt am 29. Juni 2022 und in Kraft seit 1. Aug. 2022 (AS 2022 398).
 [^36]: SR 172.220.113
 [^37]: Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4811).
 [^38]: Eingefügt durch Ziff. I der V des ETH-Rates vom 8. Dez. 2016, vom BR genehmigt am 1. Febr. 2017 und in Kraft seit 1. März 2017 (AS 2017 533).
@@ -608,11 +608,12 @@ Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 [^69]: Eingefügt durch Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR genehmigt am 14. Mai 2008 (AS 2008 2291). Fassung gemäss Ziff. I der V des ETH-Rates vom 10. März 2022, vom BR genehmigt am 29. Juni 2022 und in Kraft seit 1. Aug. 2022 (AS 2022 398).
 [^70]: SR 831.441.1
 [^71]: Eingefügt durch Ziff. III der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
-[^72]: SR 172.220.113
-[^73]: SR 220
-[^74]: Fassung gemäss Ziff. III der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
-[^75]: SR 172.021
-[^76]: Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4811).
-[^77]: SR 172.220.113
-[^78]: AS 2004 725
-[^79]: Eingefügt durch Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4811).
+[^72]: Fassung gemäss Art. 49 Ziff. 2 der Personendatenschutzverordnung ETH-Bereich vom 8. Dez. 2022, vom BR genehmigt am 22. Febr. 2023 und in Kraft seit 1. Sept. 2023 (AS 2023 124).
+[^73]: SR 172.220.113.42
+[^74]: SR 220
+[^75]: Fassung gemäss Ziff. III der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
+[^76]: SR 172.021
+[^77]: Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4811).
+[^78]: SR 172.220.113
+[^79]: AS 2004 725
+[^80]: Eingefügt durch Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4811).

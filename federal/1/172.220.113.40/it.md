@@ -4,8 +4,8 @@ sr: "172.220.113.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/747"
 title: "Ordinanza del Consiglio dei PF del 18 settembre 2003 sul corpo professorale dei politecnici federali (Ordinanza sul corpo professorale dei PF)"
 lang: "it"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20220801/it/xml/fedlex-data-admin-ch-eli-cc-2003-747-20220801-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2003-747-20230901-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del Consiglio dei PF<br>sul corpo professorale dei politecnici federal
 
 (Ordinanza sul corpo professorale dei PF)
 
-del 18 settembre 2003 (Stato 1° agosto 2022)
+del 18 settembre 2003 (Stato 1° settembre 2023)
 
 Approvata dal Consiglio federale il 26 novembre 2003
 
@@ -145,7 +145,7 @@ Alla proposta si allega:
 Il contratto di lavoro contiene in particolare:
 
 - a. la descrizione del campo d’insegnamento e di ricerca;
-- a. l’importo dello stipendio iniziale.
+- b. l’importo dello stipendio iniziale.
 
 <sup>3</sup> Il contratto di lavoro stabilisce un’eventuale partecipazione del datore di lavoro al riscatto di anni di assicurazione presso la Cassa pensioni della Confederazione (PUBLICA).[^12]
 
@@ -477,27 +477,27 @@ I professori devono dichiarare:
 
 # Sezione 8: Protezione dei dati personali e dei dati relativi alla salute
 
-###### Art. 33
+###### Art. 33[^72]
 
-Per la protezione dei dati personali e dei dati relativi alla salute sono applicabili gli articoli 59–61 OPers PF[^72].
+Alla protezione dei dati personali e dei dati relativi alla salute si applica l’ordinanza dell’8 dicembre 2022[^73] sulla protezione dei dati personali nel settore dei PF.
 
 # Sezione 9: Disposizioni procedurali
 
 ###### Art. 34 Prescrizione
 
-I termini di prescrizione per diritti derivanti dal rapporto di lavoro sono retti dagli articoli 127 e 128 CO[^73].
+I termini di prescrizione per diritti derivanti dal rapporto di lavoro sono retti dagli articoli 127 e 128 CO[^74].
 
 ###### Art. 35 Ricorsi interni
 
 <sup>1</sup> Contro le decisioni degli organi dei PF può essere interposto ricorso presso la commissione di ricorso dei PF.
 
-<sup>2</sup> Contro le decisioni del Consiglio dei PF e della commissione di ricorso dei PF può essere interposto ricorso al Tribunale amministrativo federale.[^74]
+<sup>2</sup> Contro le decisioni del Consiglio dei PF e della commissione di ricorso dei PF può essere interposto ricorso al Tribunale amministrativo federale.[^75]
 
-<sup>3</sup> La procedura è retta dalla legge federale del 20 dicembre 1968[^75] sulla procedura amministrativa.
+<sup>3</sup> La procedura è retta dalla legge federale del 20 dicembre 1968[^76] sulla procedura amministrativa.
 
-###### Art. 36[^76] Violazione degli obblighi derivanti dal diritto del lavoro
+###### Art. 36[^77] Violazione degli obblighi derivanti dal diritto del lavoro
 
-In caso di violazione degli obblighi derivanti dal diritto del lavoro si applicano gli articoli 58–58*b* OPers PF[^77].
+In caso di violazione degli obblighi derivanti dal diritto del lavoro si applicano gli articoli 58–58*b* OPers PF[^78].
 
 # Sezione 10: Disposizioni transitorie
 
@@ -507,7 +507,7 @@ In caso di violazione degli obblighi derivanti dal diritto del lavoro si applica
 
 <sup>2</sup> Su proposta del presidente del PF, il Consiglio dei PF sottopone entro il 15 gennaio 2004 ai professori ordinari e straordinari e ai professori assistenti un contratto di lavoro in forma scritta, conformemente all’articolo 8 LPers, e fissa un termine di almeno due mesi per la firma.
 
-<sup>3</sup> Se entro il 30 giugno 2004 non si arriva ad un accordo su un contratto di lavoro in forma scritta ai sensi dell’articolo 7, il Consiglio dei PF risolve il rapporto di lavoro prima del 31 dicembre 2004 con effetto a partire al più tardi dal 30 giugno 2005. La risoluzione avviene mediante contratto di disdetta scritto o mediante decisione. L’articolo 13 non si applica.[^78]
+<sup>3</sup> Se entro il 30 giugno 2004 non si arriva ad un accordo su un contratto di lavoro in forma scritta ai sensi dell’articolo 7, il Consiglio dei PF risolve il rapporto di lavoro prima del 31 dicembre 2004 con effetto a partire al più tardi dal 30 giugno 2005. La risoluzione avviene mediante contratto di disdetta scritto o mediante decisione. L’articolo 13 non si applica.[^79]
 
 ###### Art. 38 Mantenimento in vigore del diritto previgente
 
@@ -525,7 +525,7 @@ Per i professori ordinari e straordinari pensionati il 31 marzo 2004, il rapport
 
 Per il calcolo della durata massima consentita dell’impiego dei professori assistenti si tiene conto degli anni di servizio già prestati.
 
-###### Art. 40a[^79] Disposizione transitoria della modifica del 29 giugno 2005
+###### Art. 40a[^80] Disposizione transitoria della modifica del 29 giugno 2005
 
 <sup>1</sup> Il presidente del PF stabilisce la data di applicazione degli articoli 4*a* e 17. Il termine ultimo è il 1° gennaio 2008.
 
@@ -608,11 +608,12 @@ La presente ordinanza entra in vigore il 1° gennaio 2004.
 [^69]: Introdotto dal n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF il 14 mag. 2008 (RU 2008 2291). Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 10 mar. 2022, approvata dal CF il 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 398).
 [^70]: RS 831.441.1
 [^71]: Introdotto dal n. III dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-[^72]: RS 172.220.113
-[^73]: RS 220
-[^74]: Nuovo testo giusta in n. III dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-[^75]: RS 172.021
-[^76]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
-[^77]: RS 172.220.113
-[^78]: RU 2004 725
-[^79]: Introdotto dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
+[^72]: Nuovo testo giusta l’art. 49 n. 2 dell’O dell’8 dic. 2022 sulla protezione dei dati personali nel settore dei PF, approvata dal CF il 22 feb. 2023, in vigore dal 1° set. 2023 (RU 2023 124).
+[^73]: RS 172.220.113.42
+[^74]: RS 220
+[^75]: Nuovo testo giusta in n. III dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
+[^76]: RS 172.021
+[^77]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
+[^78]: RS 172.220.113
+[^79]: RU 2004 725
+[^80]: Introdotto dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
